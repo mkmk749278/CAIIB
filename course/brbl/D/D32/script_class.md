@@ -34,7 +34,7 @@ N006 · The Right to Information.
 > 2 C: "RTI ( section 22 )"
 
 N007 · And does it count in all of India? In old books there stands, except Jammu and Kashmir.
-> 2 C: "applies in JAMMU and KASHMIR?" · H: 3 s
+> 2 C: "applies in JAMMU and KASHMIR?" · H: 4 s
 
 N008 · Today it counts there, too. Since the thirty-first of October, twenty nineteen.
 > 2 C: "✓ WHOLE of India since 31 OCTOBER 2019"
@@ -49,13 +49,13 @@ N010 · Only Nagaveni. Only citizens.
 > 3 C: "only CITIZENS of India ( section 3 )"
 
 N011 · And if Raghu asks, as Raghu, and not as the company?
-> 3 C: "RAGHU in his OWN name → ?" · H: 3 s
+> 3 C: "RAGHU in his OWN name → ?" · H: 4 s
 
 N012 · Then he may.
 > 3 C: "✓"
 
 N013 · Does she have to say why she wants to know?
-> 3 C: "must she give a REASON?" · H: 3 s
+> 3 C: "must she give a REASON?" · H: 4 s
 
 N014 · No. Mr. Rao mayn't even ask.
 > 3 C: "✗ no reason needed ( section 6 )"
@@ -94,7 +94,7 @@ N023 · Yes, and yes.
 > 5 C: "✓ · ✓"
 
 N024 · An association for the blind, that gets nearly all its money from the State?
-> 5 C: "an NGO mostly paid by the STATE → ?" · H: 3 s
+> 5 C: "an NGO mostly paid by the STATE → ?" · H: 4 s
 
 N025 · That, too.
 > 5 C: "✓"
@@ -109,7 +109,7 @@ N028 · But what a private bank had to tell the RBI, you can ask the RBI for.
 > 5 C: "but ask the RBI what the private bank FILED with it"
 
 N029 · Which Government is the right one for the State Bank, the Centre or the State?
-> 5 C: "STATE BANK belongs under the CENTRE or a STATE?" · H: 3 s
+> 5 C: "STATE BANK belongs under the CENTRE or a STATE?" · H: 4 s
 
 N030 · The Centre.
 > 5 C: "CENTRAL Government"
@@ -130,7 +130,7 @@ N034 · And for human rights the commission has to agree, and it takes up to for
 > 6 C: "HUMAN RIGHTS: with the COMMISSION's approval, in 45 DAYS"
 
 N035 · May a State have such a list as well?
-> 6 C: "may a STATE list its own secret offices?" · H: 3 s
+> 6 C: "may a STATE list its own secret offices?" · H: 4 s
 
 N036 · Yes, with the same two exceptions.
 > 6 C: "✓ same 2 exceptions"
@@ -154,7 +154,7 @@ N041 · Within a hundred twenty days.
 > 7 C: "120 DAYS"
 
 N042 · And how often is it made new?
-> 7 C: "UPDATED every ?" · H: 3 s
+> 7 C: "UPDATED every ?" · H: 4 s
 
 N043 · Every year.
 > 7 C: "YEAR"
@@ -169,7 +169,7 @@ N046 · So the money for the bridge should've been on its website long ago.
 > 7 C: "bridge MONEY = should be published already"
 
 N047 · And in which language?
-> 7 C: "LANGUAGE?" · H: 3 s
+> 7 C: "LANGUAGE?" · H: 4 s
 
 N048 · In the one that people there speak.
 > 7 C: "the LOCAL language"
@@ -181,24 +181,24 @@ N049 · A case, five marks. In Bagepalli, Naseema wants to know from the governm
 > 8 C: "BAGEPALLI: NASEEMA asks the GOVERNMENT hospital: how much MEDICINE was bought?"
 
 N050 · One. Is it a public authority?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N051 · Yes.
 > 8 C: "✓"
 
-N052 · Two. They say, first tell us why.
-> 8 C: "Q2. = ?" · H: 3 s
+N052 · Two. They say, first tell us why. Does she have to?
+> 8 C: "Q2. = ?" · H: 4 s
 
 N053 · She needn't.
 > 8 C: "✗ no REASON"
 
-N054 · Three. She'd like to see the store room.
+N054 · Three. She'd like to see the store room. May she?
 > 8 C: "Q3. = ?" · H: 4 s
 
 N055 · She may.
 > 8 C: "✓ INSPECT"
 
-N056 · Four. The company that sold the medicine asks for the same, as a company.
+N056 · Four. The company that sold the medicine asks for the same, as a company. May it?
 > 8 C: "Q4. = ?" · H: 4 s
 
 N057 · No.
@@ -214,31 +214,31 @@ N059 · That isn't in any file.
 ## The quick round
 
 N060 · Six short ones. One. The year of the Act?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N061 · Two thousand five.
 > 9 C: "2005"
 
 N062 · Two. Who has the right?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N063 · Citizens.
 > 9 C: "CITIZENS"
 
 N064 · Three. How many kinds have to be published without asking?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N065 · Seventeen.
 > 9 C: "17"
 
 N066 · Four. In how many days?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N067 · A hundred twenty.
 > 9 C: "120"
 
 N068 · Five. Is an opinion in a file information?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N069 · Yes.
 > 9 C: "✓"

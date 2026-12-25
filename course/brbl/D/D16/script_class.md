@@ -34,7 +34,7 @@ N006 · No. The company's another person. He has nothing to do with its debts.
 > 2 C: "✗ company = SEPARATE LEGAL ENTITY, distinct from its members"
 
 N007 · This name, Salomon, was asked again and again. Which principle belongs to it?
-> 2 C: "SALOMON → principle = ?" · H: 3 s
+> 2 C: "SALOMON → principle = ?" · H: 4 s
 
 N008 · The separate legal entity.
 > 2 C: "SEPARATE LEGAL ENTITY"
@@ -49,7 +49,7 @@ N010 · No. Unless she's signed as a guarantor. You know that from the third cla
 ## What it can do
 
 N011 · Since when does the person live? Since the first biscuit? No, since the day on a certain paper.
-> 3 C: "BORN on the date in ?" · H: 3 s
+> 3 C: "BORN on the date in ?" · H: 4 s
 
 N012 · On the certificate of incorporation.
 > 3 C: "CERTIFICATE OF INCORPORATION"
@@ -79,7 +79,7 @@ N020 · Yes. Two different persons can make a contract.
 > 3 C: "✓"
 
 N021 · Is it a citizen of India, with a vote?
-> 3 C: "company = CITIZEN?" · H: 3 s
+> 3 C: "company = CITIZEN?" · H: 4 s
 
 N022 · No. A person, but no citizen.
 > 3 C: "✗ not a citizen"
@@ -136,18 +136,18 @@ N037 · And also those who've left, if they got their shares while they worked t
 > 5 C: "also FORMER employees who got shares while EMPLOYED"
 
 N038 · A husband and wife hold a share together. One or two?
-> 5 C: "JOINT holders of a share = ?" · H: 3 s
+> 5 C: "JOINT holders of a share = ?" · H: 4 s
 
 N039 · One.
 > 5 C: "1"
 
 N040 · And the unregistered crowd that only trades together? You know the number.
-> 5 C: "unregistered PARTNERSHIP: at most ?" · H: 3 s
+> 5 C: "unregistered PARTNERSHIP: at most ?" · H: 4 s
 
 N041 · Fifty. A hundred's the ceiling.
 > 5 C: "50 · ceiling 100"
 
-N042 · Public company, there were seven, now there are only five, and they know it and go on for eight months.
+N042 · Public company, there were seven, now there are only five, and they know it and go on for eight months. What's the danger?
 > 5 C: "PUBLIC, 7 → 5 members, they know it, go on beyond 6 MONTHS → ?" · H: 5 s
 
 N043 · Then those who know it are liable themselves for the debts after those six months.
@@ -180,32 +180,32 @@ N050 · And if it was founded with false papers, the Tribunal may even order, yo
 
 ## Firm and company
 
-N051 · Put the two side by side. Nagaveni's firm, Raghu's company. I'll name a thing, and you say firm or company. A person of its own.
-> 7 C: "separate PERSON = FIRM / COMPANY?" · H: 3 s
+N051 · Put the two side by side. Nagaveni's firm, Raghu's company. I'll name a thing, and you say firm or company. A person of its own. Firm, or company?
+> 7 C: "separate PERSON = FIRM / COMPANY?" · H: 4 s
 
 N052 · Company.
 > 7 C: "COMPANY"
 
-N053 · Each one can bind the others.
-> 7 C: "each binds the others = ?" · H: 3 s
+N053 · Each one can bind the others. Which one's that?
+> 7 C: "each binds the others = ?" · H: 4 s
 
 N054 · Firm. A shareholder binds nobody.
 > 7 C: "FIRM · a SHAREHOLDER isn't an agent"
 
-N055 · An auditor from the very first year, whatever the turnover.
-> 7 C: "AUDITOR compulsory, whatever the turnover = ?" · H: 3 s
+N055 · An auditor from the very first year, whatever the turnover. Which one?
+> 7 C: "AUDITOR compulsory, whatever the turnover = ?" · H: 4 s
 
 N056 · Company.
 > 7 C: "COMPANY"
 
-N057 · You may sell your share to anybody, without asking.
+N057 · You may sell your share to anybody, without asking. Where's that possible?
 > 7 C: "share sold FREELY, nobody asked = ?" · H: 4 s
 
 N058 · A public company. In a firm all have to say yes.
 > 7 C: "PUBLIC COMPANY · FIRM: consent of all"
 
-N059 · You can be made to pay with your own house.
-> 7 C: "own HOUSE at risk = ?" · H: 3 s
+N059 · You can be made to pay with your own house. Where?
+> 7 C: "own HOUSE at risk = ?" · H: 4 s
 
 N060 · Firm.
 > 7 C: "FIRM"
@@ -237,31 +237,31 @@ N066 · Twenty, and forty.
 N067 · A case, five marks. In Karwar, Vimala has a private company that builds boats. She holds ninety-nine per cent.
 > 9 C: "KARWAR: VIMALA holds 99 % of a PRIVATE company that builds BOATS"
 
-N068 · One. The company owes a timber merchant eight lakh. He sues Vimala.
+N068 · One. The company owes a timber merchant eight lakh. He sues Vimala. Does she have to pay?
 > 9 C: "Q1. can he?" · H: 4 s
 
 N069 · No.
 > 9 C: "✗ SEPARATE ENTITY"
 
 N070 · Two. Which old case would she quote?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N071 · Salomon.
 > 9 C: "SALOMON v. SALOMON"
 
 N072 · Three. She dies. What about the company?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N073 · It lives on.
 > 9 C: "PERPETUAL SUCCESSION"
 
-N074 · Four. She'd used it to hide money from the timber merchant that she'd already collected.
+N074 · Four. She'd used it to hide money from the timber merchant that she'd already collected. What does the court do?
 > 9 C: "Q4. hid money through it → ?" · H: 4 s
 
 N075 · The veil's lifted.
 > 9 C: "VEIL lifted, FRAUD"
 
-N076 · Five. It has two hundred and three members, and four of them work there.
+N076 · Five. It has two hundred and three members, and four of them work there. Is that still allowed for a private company?
 > 9 C: "Q5. allowed?" · H: 4 s
 
 N077 · Yes. A hundred ninety-nine count.
@@ -277,19 +277,19 @@ N079 · Eighteen ninety-seven.
 > 10 C: "1897"
 
 N080 · Two. The minimum for a public company?
-> 10 C: "Q2. = ?" · H: 3 s
+> 10 C: "Q2. = ?" · H: 4 s
 
 N081 · Seven.
 > 10 C: "7"
 
 N082 · Three. Is a co-operative society a body corporate under this Act?
-> 10 C: "Q3. = ?" · H: 3 s
+> 10 C: "Q3. = ?" · H: 4 s
 
 N083 · No.
 > 10 C: "✗"
 
 N084 · Four. Is a common seal compulsory?
-> 10 C: "Q4. = ?" · H: 3 s
+> 10 C: "Q4. = ?" · H: 4 s
 
 N085 · No, since twenty fifteen.
 > 10 C: "✗ since 2015"
@@ -301,7 +301,7 @@ N087 · No.
 > 10 C: "✗ not an AGENT"
 
 N088 · Six. Which section has the definition of a company?
-> 10 C: "Q6. = ?" · H: 3 s
+> 10 C: "Q6. = ?" · H: 4 s
 
 N089 · Two, clause twenty.
 > 10 C: "2 ( 20 )"

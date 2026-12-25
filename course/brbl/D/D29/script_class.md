@@ -90,7 +90,7 @@ N022 · Now to the money. The paper's registered, and she still owes four lakh. 
 N023 · A charge on the land. The law gives it to him by itself.
 > 4 C: "a CHARGE on the land for the unpaid price"
 
-N024 · And the other way round. She's paid eight in advance, and he won't hand over.
+N024 · And the other way round. She's paid eight in advance, and he won't hand over. What has she got for her eight lakh?
 > 4 C: "paid in ADVANCE, seller won't deliver → buyer has ?" · H: 4 s
 
 N025 · She's got one, too.
@@ -103,7 +103,7 @@ N027 · He does. She may see them.
 > 4 C: "the SELLER"
 
 N028 · And if he sells it all in three pieces, to three people?
-> 4 C: "sold in 3 lots → deeds go to ?" · H: 3 s
+> 4 C: "sold in 3 lots → deeds go to ?" · H: 4 s
 
 N029 · To the one who buys the most valuable piece.
 > 4 C: "buyer of the lot of GREATEST VALUE"
@@ -127,12 +127,12 @@ N034 · No. It has to be a certain one.
 > 5 C: "✗ must be SPECIFIC"
 
 N035 · Also for a loan that's only coming? For an old debt?
-> 5 C: "for a FUTURE loan? an OLD debt?" · H: 3 s
+> 5 C: "for a FUTURE loan? an OLD debt?" · H: 4 s
 
 N036 · For both.
 > 5 C: "✓ both"
 
-N037 · Whoever gives is the mortgagor. Whoever receives, the mortgagee.
+N037 · Whoever gives is the mortgagor. Whoever receives, the mortgagee. Nagaveni gives her land for the loan. What's she, and what's the bank?
 > 5 C: "gives = MORTGAGOR · receives = MORTGAGEE → Nagaveni = ? · bank = ?" · H: 5 s
 
 N038 · Mortgagor, mortgagee.
@@ -157,7 +157,7 @@ N043 · And one single kind needs no registration at all. The one where only the
 > 6 C: "exception: DEPOSIT OF TITLE DEEDS → no registration"
 
 N044 · Do the two witnesses have to be there at the same time?
-> 6 C: "both WITNESSES present at the SAME time?" · H: 3 s
+> 6 C: "both WITNESSES present at the SAME time?" · H: 4 s
 
 N045 · No. Each of them must've seen her sign, or heard from her that it's her signature.
 > 6 C: "✗ each saw the signing, or she acknowledged it"
@@ -184,7 +184,7 @@ N051 · There's an old saying for it. Once a mortgage, always a mortgage.
 > 7 C: "ONCE A MORTGAGE, ALWAYS A MORTGAGE"
 
 N052 · A man's paid off his housing loan of twelve lakh. By which right does he ask for his deeds back?
-> 7 C: "housing loan ₹12 LAKH repaid, wants his DEEDS → by which right?" · H: 3 s
+> 7 C: "housing loan ₹12 LAKH repaid, wants his DEEDS → by which right?" · H: 4 s
 
 N053 · Redemption.
 > 7 C: "RIGHT OF REDEMPTION"
@@ -205,7 +205,7 @@ N058 · No.
 > 7 C: "✗ all or nothing"
 
 N059 · May she look at her deeds in the meantime, and copy them?
-> 7 C: "see and COPY the deeds during the loan?" · H: 3 s
+> 7 C: "see and COPY the deeds during the loan?" · H: 4 s
 
 N060 · She may, at her own cost.
 > 7 C: "✓ at her COST"
@@ -241,12 +241,12 @@ N069 · An interest in it.
 > 8 C: "an INTEREST"
 
 N070 · Four. How many witnesses on the mortgage deed?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N071 · Two.
 > 8 C: "2"
 
-N072 · Five. In the deed it says, never to be redeemed.
+N072 · Five. In the deed it says, never to be redeemed. Does that count?
 > 8 C: "Q5. = ?" · H: 4 s
 
 N073 · Void.
@@ -256,37 +256,37 @@ N073 · Void.
 ## The quick round
 
 N074 · Six short ones. One. Which section defines a mortgage?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N075 · Fifty-eight, a.
 > 9 C: "58 ( a )"
 
 N076 · Two. Which section's the right of redemption?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N077 · Sixty.
 > 9 C: "60"
 
 N078 · Three. From how many rupees on must a sale of land be registered?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N079 · A hundred.
 > 9 C: "₹100"
 
 N080 · Four. Are growing crops immovable property?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N081 · No.
 > 9 C: "✗"
 
 N082 · Five. A contract to sell. Does it give a right in the land?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N083 · No.
 > 9 C: "✗"
 
 N084 · Six. The year of the Act?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N085 · Eighteen eighty-two.
 > 9 C: "1882"

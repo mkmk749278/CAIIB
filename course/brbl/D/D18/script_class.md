@@ -48,14 +48,14 @@ N009 · The articles.
 N010 · In the memorandum there are six drawers. We'll fill them for Tengina. The first one. What's it called?
 > 3 C: "1. NAME clause"
 
-N011 · At the end of the name one word must stand. For Raghu's private one it's two.
+N011 · At the end of the name something must stand. For a public one it's the word Limited. And for Raghu's private one?
 > 3 C: "name ends with: private = ? · public = ?" · H: 4 s
 
 N012 · Private Limited. And for a public one, Limited.
 > 3 C: "PRIVATE LIMITED · LIMITED"
 
 N013 · Which ones needn't?
-> 3 C: "needn't write it = ?" · H: 3 s
+> 3 C: "needn't write it = ?" · H: 4 s
 
 N014 · The section eight ones.
 > 3 C: "SECTION 8 companies"
@@ -78,10 +78,10 @@ N019 · Gone. There's only the object, and what's needed for it. That's why he c
 N020 · The fourth. How much do the members lose?
 > 3 C: "4. LIABILITY clause: limited by SHARES, GUARANTEE or not"
 
-N021 · The fifth. How much capital may it issue at the most? That's called authorised capital. It has a second name, and that one's asked, too.
-> 3 C: "5. CAPITAL clause: AUTHORISED capital = also called ?" · H: 4 s
+N021 · The fifth. How much capital may it issue at the most? That's called authorised capital, or nominal capital. The company has issued only half of it. Which of the two numbers stands in the memorandum?
+> 3 C: "5 CAPITAL: AUTHORISED = NOMINAL capital · in the memorandum: the most allowed, or what's issued?" · H: 5 s
 
-N022 · Nominal capital.
+N022 · The most that it's allowed. The authorised one.
 > 3 C: "NOMINAL capital = the MAXIMUM it may issue"
 
 N023 · Raghu's written ten lakh, in shares of ten rupees. How many shares can he issue at the most?
@@ -105,7 +105,7 @@ N028 · The office with its State, and the objects. Then liability and capital. 
 
 ## Beyond the wall
 
-N029 · Tengina may make biscuits. The directors sign a contract to build a railway. Everybody's for it, even all the shareholders.
+N029 · Tengina may make biscuits. The directors sign a contract to build a railway. Everybody's for it, even all the shareholders. Is it bound?
 > 4 C: "company for BISCUITS signs a RAILWAY contract, ALL shareholders agree → valid?" · H: 5 s
 
 N030 · No. What's outside the objects is void, from the beginning. Nobody can put it right, not even all of them together.
@@ -130,7 +130,7 @@ N035 · The Act first. Then the memorandum. Then the articles.
 ## A name of one's own
 
 N036 · Raghu wants a name. There's a Tengina Food in Kochi already. May he?
-> 5 C: "too LIKE an existing company → allowed?" · H: 3 s
+> 5 C: "too LIKE an existing company → allowed?" · H: 4 s
 
 N037 · No.
 > 5 C: "✗ IDENTICAL or too nearly RESEMBLING"
@@ -190,7 +190,7 @@ N053 · A special resolution, and the Registrar has to register it.
 > 7 C: "SPECIAL RESOLUTION ( section 13 ) + registered with the REGISTRAR"
 
 N054 · Until it's registered, does it count?
-> 7 C: "before it's REGISTERED → effective?" · H: 3 s
+> 7 C: "before it's REGISTERED → effective?" · H: 4 s
 
 N055 · No.
 > 7 C: "✗ only from REGISTRATION"
@@ -213,7 +213,7 @@ N060 · He's moving from Karnataka to Goa. Who has to agree, and who has to be a
 N061 · The Central Government. And the creditors have to be paid, or secured, or have said yes. That's you.
 > 7 C: "CENTRAL Government ( Regional Director ), in 60 days · CREDITORS paid, secured or consenting"
 
-N062 · And one that's got money from the public, for one purpose, and hasn't used it up yet. It wants another purpose.
+N062 · And one that's got money from the public, for one purpose, and hasn't used it up yet. It wants another purpose. What has to happen first?
 > 7 C: "money raised by PROSPECTUS still UNUSED, wants new objects → also needs ?" · H: 5 s
 
 N063 · Notice in the newspapers, and whoever's against it must be able to get out.
@@ -237,7 +237,7 @@ N067 · One. It buys a jeep for the tours. Allowed?
 N068 · Yes, it's needed for that.
 > 8 C: "✓ NECESSARY for the object"
 
-N069 · Two. It buys a granite quarry, and all the members clap.
+N069 · Two. It buys a granite quarry, and all the members clap. Is that contract good?
 > 8 C: "Q2. = ?" · H: 4 s
 
 N070 · Void.
@@ -255,7 +255,7 @@ N073 · Four. In its memorandum there's no street, only Karnataka. Is there some
 N074 · No.
 > 8 C: "✗ only the STATE"
 
-N075 · Five. It moves to Hyderabad, and owes the bank five lakh.
+N075 · Five. It moves to Hyderabad, and owes the bank five lakh. What must happen with the bank's five lakh first?
 > 8 C: "Q5. the bank must be ?" · H: 4 s
 
 N076 · Paid, secured, or have agreed.
@@ -265,37 +265,37 @@ N076 · Paid, secured, or have agreed.
 ## The quick round
 
 N077 · Six short ones. One. How many clauses?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N078 · Six.
 > 9 C: "6"
 
 N079 · Two. What's the maximum of shares called that it may issue?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N080 · Authorised capital.
 > 9 C: "AUTHORISED or NOMINAL"
 
 N081 · Three. The memorandum against the articles. Which one wins?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N082 · The memorandum.
 > 9 C: "MEMORANDUM"
 
 N083 · Four. The name held for a new company. How many days?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N084 · Twenty.
 > 9 C: "20"
 
 N085 · Five. Can members approve an ultra vires contract later?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N086 · No.
 > 9 C: "✗"
 
 N087 · Six. Must every company write Limited behind its name?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N088 · No, section eight ones needn't.
 > 9 C: "✗ not SECTION 8"

@@ -30,8 +30,8 @@ N004 · Mr. Bhat works for the State. Clear. And a judge? A teacher at a univers
 N005 · Both of them.
 > 2 C: "✓ · ✓"
 
-N006 · And now you. The bank belongs to the Government.
-> 2 C: "employee of a PUBLIC SECTOR BANK?" · H: 3 s
+N006 · And now you. The bank belongs to the Government. Are you a public servant?
+> 2 C: "employee of a PUBLIC SECTOR BANK?" · H: 4 s
 
 N007 · Yes. You're a public servant.
 > 2 C: "✓ PUBLIC SERVANT"
@@ -48,14 +48,14 @@ N010 · And the head of a private factory for switches, without a rupee from the
 N011 · He isn't. That was in the exam.
 > 2 C: "✗ NOT a public servant"
 
-N012 · Somebody was appointed wrongly, there's a mistake in his papers, but he sits in the chair.
-> 2 C: "appointed with a MISTAKE, but in the chair → ?" · H: 3 s
+N012 · Somebody was appointed wrongly, there's a mistake in his papers, but he sits in the chair. Does he count?
+> 2 C: "appointed with a MISTAKE, but in the chair → ?" · H: 4 s
 
 N013 · Counts as well.
 > 2 C: "✓"
 
 N014 · Does the Act reach an Indian who takes something in Singapore?
-> 2 C: "INDIAN CITIZEN, abroad → Act applies?" · H: 3 s
+> 2 C: "INDIAN CITIZEN, abroad → Act applies?" · H: 4 s
 
 N015 · Yes.
 > 2 C: "✓"
@@ -91,19 +91,19 @@ N024 · Old books say, six months to five years.
 > 3 C: "✗ old: 6 months to 5 years, before 16 JANUARY 2014"
 
 N025 · Does it make a difference if he takes it through his driver?
-> 3 C: "through a THIRD person → different?" · H: 3 s
+> 3 C: "through a THIRD person → different?" · H: 4 s
 
 N026 · None.
 > 3 C: "✗"
 
 N027 · And the man at the tea stall who says, I know Mr. Bhat, give me ten thousand, and I'll do it for you?
-> 3 C: "MIDDLEMAN "I'll arrange it" ( 7A ) → ? YEARS" · H: 3 s
+> 3 C: "MIDDLEMAN "I'll arrange it" ( 7A ) → ? YEARS" · H: 4 s
 
 N028 · Three to seven, too.
 > 3 C: "3 to 7"
 
 N029 · And whoever helps with it?
-> 3 C: "HELPS or pushes somebody to it ( 12 ) → ?" · H: 3 s
+> 3 C: "HELPS or pushes somebody to it ( 12 ) → ?" · H: 4 s
 
 N030 · Also three to seven.
 > 3 C: "3 to 7"
@@ -121,13 +121,13 @@ N033 · He. The law presumes it.
 ## And the one who gives?
 
 N034 · Now Raghu's hand. If he gives, is he punished?
-> 4 C: "RAGHU GIVES → punished?" · H: 3 s
+> 4 C: "RAGHU GIVES → punished?" · H: 4 s
 
 N035 · Yes. Up to seven years, or a fine, or both.
 > 4 C: "✓ SECTION 8: up to 7 YEARS, or fine, or both"
 
 N036 · And at least?
-> 4 C: "at least ?" · H: 3 s
+> 4 C: "at least ?" · H: 4 s
 
 N037 · No minimum there.
 > 4 C: "no MINIMUM"
@@ -142,7 +142,7 @@ N040 · Seven.
 > 4 C: "7 DAYS"
 
 N041 · And if he tells the police first, and then gives the envelope, so that they can catch Mr. Bhat?
-> 4 C: "tells the police FIRST, then gives, to help them → ?" · H: 3 s
+> 4 C: "tells the police FIRST, then gives, to help them → ?" · H: 4 s
 
 N042 · Then he isn't punished either.
 > 4 C: "✗ not punished"
@@ -157,12 +157,12 @@ N045 · Unless it had done everything to prevent such things.
 > 4 C: "defence: adequate PROCEDURES to prevent it"
 
 N046 · And the director who knew it and nodded?
-> 4 C: "DIRECTOR who agreed ( section 10 ) → ?" · H: 3 s
+> 4 C: "DIRECTOR who agreed ( section 10 ) → ?" · H: 4 s
 
 N047 · Three to seven years.
 > 4 C: "3 to 7 YEARS + fine"
 
-N048 · Now both sides. Takes. Gives. Company. Director who nodded.
+N048 · Now both sides. The one who takes. The one who gives. The company. The director who nodded. What does each one risk?
 > 4 C: "TAKES = ? · GIVES = ? · COMPANY = ? · DIRECTOR who agreed = ?" · H: 8 s
 
 N049 · Three to seven. Up to seven. A fine. Three to seven.
@@ -171,7 +171,7 @@ N049 · Three to seven. Up to seven. A fine. Three to seven.
 
 ## Where did he get the house?
 
-N050 · Mr. Bhat's never taken an envelope from anybody that one could see. But he's got two houses and a hotel. In fifteen years he earned forty lakh, and spent twenty-five of it on living.
+N050 · Mr. Bhat's never taken an envelope from anybody that one could see. But he's got two houses and a hotel. In fifteen years he earned forty lakh, and spent twenty-five of it on living. How much could he have saved?
 > 5 B: "income 40 − living 25 = ? LAKH could be SAVED" · H: 7 s
 
 N051 · Fifteen lakh. But they find forty-eight. How much can he not explain?
@@ -193,7 +193,7 @@ N056 · Four to ten.
 > 5 C: "4 to 10 YEARS + fine"
 
 N057 · Before twenty eighteen there were more kinds. The option with, obtained by corrupt means, for a third person?
-> 5 C: "old clauses ( c ), ( d ) before 26 JULY 2018 → still there?" · H: 3 s
+> 5 C: "old clauses ( c ), ( d ) before 26 JULY 2018 → still there?" · H: 4 s
 
 N058 · Gone.
 > 5 C: "✗ deleted"
@@ -210,7 +210,7 @@ N061 · And whoever does it again, after he's been punished once?
 N062 · Five to ten.
 > 5 C: "5 to 10 YEARS + fine"
 
-N063 · Now all the ladders. Attempt to misappropriate. The envelope. Misconduct. Again.
+N063 · Now all the ladders. Attempt to misappropriate. The envelope. Misconduct. The one who does it again. From how many years to how many?
 > 5 C: "ATTEMPT to misappropriate = ? · ENVELOPE = ? · MISCONDUCT = ? · AGAIN = ?" · H: 10 s
 
 N064 · Two to five. Three to seven. Four to ten. Five to ten.
@@ -235,24 +235,24 @@ N069 · Yes.
 > 6 C: "✓ ATTEMPT"
 
 N070 · Two. How many years at least?
-> 6 C: "Q2. = ?" · H: 3 s
+> 6 C: "Q2. = ?" · H: 4 s
 
 N071 · Three.
 > 6 C: "3"
 
-N072 · Three. She pays, out of fear, and goes to the police after four days.
+N072 · Three. She pays, out of fear, and goes to the police after four days. Does that still protect her?
 > 6 C: "Q3. punished?" · H: 4 s
 
 N073 · No. Within seven.
 > 6 C: "✗ 7 DAYS"
 
-N074 · Four. Her cousin takes two thousand for his good words with the officer.
+N074 · Four. Her cousin takes two thousand for his good words with the officer. What's he, and what does he risk?
 > 6 C: "Q4. = ?" · H: 4 s
 
 N075 · A middleman. Three to seven years.
 > 6 C: "MIDDLEMAN, 3 to 7"
 
-N076 · Five. The officer was already in prison once for this.
+N076 · Five. The officer was already in prison once for this. What does he risk now?
 > 6 C: "Q5. = ?" · H: 4 s
 
 N077 · Five to ten.
@@ -262,37 +262,37 @@ N077 · Five to ten.
 ## The quick round
 
 N078 · Six short ones. One. The year of the Act?
-> 7 C: "Q1. = ?" · H: 3 s
+> 7 C: "Q1. = ?" · H: 4 s
 
 N079 · Nineteen eighty-eight.
 > 7 C: "1988"
 
 N080 · Two. A clerk in a public sector bank. Public servant?
-> 7 C: "Q2. = ?" · H: 3 s
+> 7 C: "Q2. = ?" · H: 4 s
 
 N081 · Yes.
 > 7 C: "✓"
 
 N082 · Three. The lowest punishment for taking a bribe?
-> 7 C: "Q3. = ?" · H: 3 s
+> 7 C: "Q3. = ?" · H: 4 s
 
 N083 · Three years.
 > 7 C: "3 YEARS"
 
 N084 · Four. What's a company punished with?
-> 7 C: "Q4. = ?" · H: 3 s
+> 7 C: "Q4. = ?" · H: 4 s
 
 N085 · A fine.
 > 7 C: "FINE"
 
 N086 · Five. Forced to give. Report within?
-> 7 C: "Q5. = ?" · H: 3 s
+> 7 C: "Q5. = ?" · H: 4 s
 
 N087 · Seven days.
 > 7 C: "7 DAYS"
 
 N088 · Six. Criminal misconduct, at the most?
-> 7 C: "Q6. = ?" · H: 3 s
+> 7 C: "Q6. = ?" · H: 4 s
 
 N089 · Ten years.
 > 7 C: "10 YEARS"

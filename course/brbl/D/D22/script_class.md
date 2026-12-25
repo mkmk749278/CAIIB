@@ -31,7 +31,7 @@ N005 · How can a company get money for new shares? It asks everybody. It asks a
 > 2 C: "PUBLIC OFFER · PRIVATE PLACEMENT · RIGHTS or BONUS issue"
 
 N006 · Which one's shut for a private company?
-> 2 C: "PRIVATE company can't use ?" · H: 3 s
+> 2 C: "PRIVATE company can't use ?" · H: 4 s
 
 N007 · The public offer.
 > 2 C: "✗ PUBLIC OFFER"
@@ -43,7 +43,7 @@ N009 · And who watches over it now? If the shares are to be traded on the excha
 > 2 C: "LISTED or going to be: SEBI · others: CENTRAL Government"
 
 N010 · And the new shares, on paper or electronic?
-> 2 C: "shares in a PUBLIC offer: paper or ELECTRONIC?" · H: 3 s
+> 2 C: "shares in a PUBLIC offer: paper or ELECTRONIC?" · H: 4 s
 
 N011 · Only electronic.
 > 2 C: "only DEMATERIALISED"
@@ -61,7 +61,7 @@ N014 · What must be on it? A date, the signatures, and everything that somebody
 > 3 C: "must be DATED and SIGNED, with all prescribed information ( section 26 )"
 
 N015 · A copy goes to the Registrar first. When, before it's published, or after?
-> 3 C: "copy to the REGISTRAR: before or after it's published?" · H: 3 s
+> 3 C: "copy to the REGISTRAR: before or after it's published?" · H: 4 s
 
 N016 · Before, or on the same day.
 > 3 C: "on or BEFORE publication"
@@ -82,7 +82,7 @@ N021 · And if you've promised, I'll build a biscuit factory with it, and then y
 > 3 C: "change the PROMISED use: SPECIAL RESOLUTION + 2 NEWSPAPERS ( 1 English, 1 local ) + EXIT for those against it"
 
 N022 · May he use the money meanwhile to play with shares of other listed companies?
-> 3 C: "use the money to TRADE in other listed shares → ?" · H: 3 s
+> 3 C: "use the money to TRADE in other listed shares → ?" · H: 4 s
 
 N023 · No.
 > 3 C: "✗"
@@ -109,13 +109,13 @@ N029 · Three.
 > 4 C: "3 DAYS"
 
 N030 · Is he bound by it as he'd be by a full one?
-> 4 C: "same OBLIGATIONS as a full prospectus?" · H: 3 s
+> 4 C: "same OBLIGATIONS as a full prospectus?" · H: 4 s
 
 N031 · Just as much.
 > 4 C: "✓ the SAME"
 
-N032 · And if something's different in the end, it has to be marked in the final one. When everything's closed, the final one goes to two places.
-> 4 C: "differences HIGHLIGHTED in the final one · final → REGISTRAR and ?" · H: 3 s
+N032 · And if something's different in the end, it has to be marked in the final one. When everything's closed, the final one goes to two places. Where?
+> 4 C: "differences HIGHLIGHTED in the final one · final → REGISTRAR and ?" · H: 4 s
 
 N033 · The Registrar and SEBI.
 > 4 C: "SEBI"
@@ -130,13 +130,13 @@ N035 · The fourth.
 ## One on the shelf
 
 N036 · A big finance company brings out bonds four times a year. Does it have to write everything new each time?
-> 5 C: "4 offers a YEAR → 4 full prospectuses?" · H: 3 s
+> 5 C: "4 offers a YEAR → 4 full prospectuses?" · H: 4 s
 
 N037 · No. It puts one on the shelf.
 > 5 C: "✗ SHELF PROSPECTUS ( section 31 )"
 
 N038 · For how long does this one count?
-> 5 C: "SHELF prospectus valid for ?" · H: 3 s
+> 5 C: "SHELF prospectus valid for ?" · H: 4 s
 
 N039 · For one year at the most.
 > 5 C: "up to 1 YEAR"
@@ -147,10 +147,10 @@ N040 · Since when? Since it was filed, or since the first offer opened?
 N041 · Since the first offer opened.
 > 5 C: "opening of the FIRST offer"
 
-N042 · And before the second offer it only tells what's new. New debts, new charges. That small paper has a name.
-> 5 C: "before each NEXT offer, what's new = ?" · H: 4 s
+N042 · And before the second offer it only tells what's new, in a small paper, the information memorandum. New debts, new charges. Does it need the four hundred pages all over again?
+> 4 C: "SHELF: before each new offer only an INFORMATION MEMORANDUM ( what's new ) → full prospectus again?" · H: 4 s
 
-N043 · Information memorandum.
+N043 · No. Only the changes.
 > 5 C: "INFORMATION MEMORANDUM"
 
 N044 · Somebody's applied already, and reads that, and doesn't want to any more. In how many days does he get his money back?
@@ -162,7 +162,7 @@ N045 · Fifteen.
 
 ## Two more
 
-N046 · On the application form nobody wants to read four hundred pages. There a short one goes along with it.
+N046 · On the application form nobody wants to read four hundred pages. There a short one goes along with it. Red herring, or abridged prospectus?
 > 6 C: "short form with every APPLICATION = ? prospectus" · H: 4 s
 
 N047 · Abridged prospectus.
@@ -177,7 +177,7 @@ N049 · Yes. It's deemed to be one.
 N050 · It's taken to be so if he offers them within six months, or before the company's got its whole money.
 > 6 C: "if offered within 6 MONTHS of allotment, or before the company is fully PAID"
 
-N051 · Price missing. For a whole year. Short, with the form. Through a middleman. Say the four names.
+N051 · Price missing. For a whole year. Short, with the form. Through a middleman. Say the four names. Which four are these?
 > 6 C: "PRICE missing = ? · for a YEAR = ? · SHORT = ? · through a MIDDLEMAN = ?" · H: 9 s
 
 N052 · Red herring, shelf, abridged, deemed.
@@ -193,7 +193,7 @@ N054 · No. Everything goes back.
 > 7 C: "✗ no ALLOTMENT, all REFUNDED ( section 39 )"
 
 N055 · How long does he have to reach it?
-> 7 C: "must be reached within ? days" · H: 3 s
+> 7 C: "must be reached within ? days" · H: 4 s
 
 N056 · Thirty days.
 > 7 C: "30 DAYS of issue"
@@ -229,7 +229,7 @@ N065 · A case, five marks. In Ballari there's a public company, Devi Solar. It 
 > 8 C: "BALLARI: DEVI SOLAR LTD., PUBLIC, wants ₹50 CRORE from the public"
 
 N066 · One. It doesn't know its price yet. Which prospectus?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N067 · Red herring.
 > 8 C: "RED HERRING"
@@ -240,20 +240,20 @@ N068 · Two. The offer opens on the tenth of June. By when must it be filed?
 N069 · By the seventh.
 > 8 C: "7 JUNE"
 
-N070 · Three. The prospectus went to the Registrar on the first of January. In May it's published.
+N070 · Three. The prospectus went to the Registrar on the first of January. In May it's published. Is it still good?
 > 8 C: "Q3. valid?" · H: 4 s
 
 N071 · No. More than ninety days.
 > 8 C: "✗ beyond 90 DAYS"
 
-N072 · Four. The minimum's forty crore, and thirty-eight come in.
+N072 · Four. The minimum's forty crore, and thirty-eight come in. What happens to the money?
 > 8 C: "Q4. = ?" · H: 4 s
 
 N073 · All of it back.
 > 8 C: "REFUND"
 
-N074 · Five. Next year it wants to offer bonds five times.
-> 8 C: "Q5. use a ?" · H: 3 s
+N074 · Five. Next year it wants to offer bonds five times. Which prospectus fits?
+> 8 C: "Q5. use a ?" · H: 4 s
 
 N075 · Shelf prospectus.
 > 8 C: "SHELF"
@@ -262,31 +262,31 @@ N075 · Shelf prospectus.
 ## The quick round
 
 N076 · Six short ones. One. Red herring, how many days before?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N077 · Three.
 > 9 C: "3"
 
 N078 · Two. Shelf, how long?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N079 · One year.
 > 9 C: "1 YEAR"
 
 N080 · Three. How many days after filing may a prospectus still be issued?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N081 · Ninety.
 > 9 C: "90"
 
 N082 · Four. Application money at least?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N083 · Five per cent.
 > 9 C: "5 %"
 
 N084 · Five. May a private company issue a prospectus to the public?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N085 · No.
 > 9 C: "✗"

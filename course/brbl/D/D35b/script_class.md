@@ -67,7 +67,7 @@ N016 · No. The Supreme Court struck it down in twenty fifteen, and in twenty tw
 > 3 C: "✗ struck down 2015, SHREYA SINGHAL · omitted 30 NOVEMBER 2023"
 
 N017 · And the letter F. Somebody attacks the power stations of the country by computer, to spread terror. How long for that?
-> 3 C: "66F: CYBER TERRORISM → up to ?" · H: 3 s
+> 3 C: "66F: CYBER TERRORISM → up to ?" · H: 4 s
 
 N018 · For life. It's the only one in this Act.
 > 3 C: "LIFE imprisonment"
@@ -102,7 +102,7 @@ N026 · The Government may have messages read, or a website blocked, for the saf
 N027 · Seven years.
 > 4 C: "7 YEARS + fine"
 
-N028 · Now put them in order. Password theft. Protected system. Terror. Refusing to decrypt.
+N028 · Now put them in order. Password theft. Protected system. Terror. Refusing to decrypt. How many years each?
 > 4 C: "PASSWORD theft = ? · PROTECTED system = ? · TERROR = ? · refuses to DECRYPT = ?" · H: 9 s
 
 N029 · Three, ten, life, seven.
@@ -111,14 +111,14 @@ N029 · Three, ten, life, seven.
 
 ## Prison became money
 
-N030 · And here again the old books are dangerous. For some things there was prison, and since November twenty twenty-three there's only a penalty. A company gives out customers' data against the contract.
+N030 · And here again the old books are dangerous. For some things there was prison, and since November twenty twenty-three there's only a penalty. A company gives out customers' data against the contract. What does that cost today?
 > 5 C: "since 30 NOVEMBER 2023, only PENALTY, no prison: gives out data against the CONTRACT ( 72A ) → up to ₹ ?" · H: 4 s
 
 N031 · Up to twenty-five lakh.
 > 5 C: "₹25 LAKH"
 
 N032 · And an officer who tells what he's read in secret?
-> 5 C: "OFFICER breaks CONFIDENTIALITY ( 72 ) → ?" · H: 3 s
+> 5 C: "OFFICER breaks CONFIDENTIALITY ( 72 ) → ?" · H: 4 s
 
 N033 · Up to five lakh. No prison any more.
 > 5 C: "₹5 LAKH, ✗ no prison"
@@ -148,7 +148,7 @@ N040 · Yes. But not the second time, and not if it's against a woman or a child
 > 6 C: "✓ · ✗ repeat · ✗ against a WOMAN or CHILD ( 77A )"
 
 N041 · The computer that he did it with?
-> 6 C: "the COMPUTER used → ?" · H: 3 s
+> 6 C: "the COMPUTER used → ?" · H: 4 s
 
 N042 · Is taken away.
 > 6 C: "CONFISCATED"
@@ -160,13 +160,13 @@ N043 · And if a company did it? Then whoever's in charge is liable, unless he d
 ## The cheque that became a picture
 
 N044 · Now to your counter. Nagaveni gives in a cheque from Bengaluru. Does the paper travel there?
-> 7 C: "cheque on BENGALURU given in at TUMAKURU → paper travels?" · H: 3 s
+> 7 C: "cheque on BENGALURU given in at TUMAKURU → paper travels?" · H: 4 s
 
 N045 · No. It's cut short here, and only a picture goes on its way.
 > 7 C: "✗ TRUNCATED: only the IMAGE travels"
 
 N046 · Is the picture a cheque before the law?
-> 7 C: "IMAGE of a truncated cheque = CHEQUE?" · H: 3 s
+> 7 C: "IMAGE of a truncated cheque = CHEQUE?" · H: 4 s
 
 N047 · Yes. And also a cheque that was born on the screen.
 > 7 C: "✓ NEGOTIABLE INSTRUMENTS ACT, section 6 · also a cheque in ELECTRONIC form"
@@ -184,7 +184,7 @@ N051 · Yours. The collecting one.
 > 7 C: "the COLLECTING bank ( section 81 )"
 
 N052 · So who has to look first whether it's forged?
-> 7 C: "first check for FORGERY = ?" · H: 3 s
+> 7 C: "first check for FORGERY = ?" · H: 4 s
 
 N053 · Also yours.
 > 7 C: "the COLLECTING bank ( section 131 )"
@@ -196,7 +196,7 @@ N055 · That's a material alteration.
 > 7 C: "MATERIAL ALTERATION ( section 89 )"
 
 N056 · How the IT Act counts for cheques is laid down by the Government. After asking whom?
-> 7 C: "IT Act for cheques: rules by CENTRAL Government with ?" · H: 3 s
+> 7 C: "IT Act for cheques: rules by CENTRAL Government with ?" · H: 4 s
 
 N057 · The Reserve Bank.
 > 7 C: "the RBI ( section 81A )"
@@ -211,24 +211,24 @@ N059 · A case, five marks. In Hosadurga, Vinay uses the password of Rosy, who l
 > 8 C: "HOSADURGA: VINAY uses ROSY's PASSWORD to shop"
 
 N060 · One. Which section?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N061 · Sixty-six C.
 > 8 C: "66C"
 
 N062 · Two. How many years at the most?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N063 · Three.
 > 8 C: "3 YEARS"
 
 N064 · Three. Who may investigate it, at least?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N065 · An inspector.
 > 8 C: "INSPECTOR"
 
-N066 · Four. Then he tries to get into the computer of the power grid, which is protected.
+N066 · Four. Then he tries to get into the computer of the power grid, which is protected. How many years can that bring?
 > 8 C: "Q4. = ?" · H: 4 s
 
 N067 · Up to ten years.
@@ -244,37 +244,37 @@ N069 · The bank that collected it.
 ## The quick round
 
 N070 · Six short ones. One. Cyber terrorism?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N071 · Up to life.
 > 9 C: "LIFE"
 
 N072 · Two. Hacking under section sixty-six, how many years?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N073 · Three.
 > 9 C: "3"
 
 N074 · Three. Is sixty-six A in force?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N075 · No.
 > 9 C: "✗"
 
 N076 · Four. Who names those who may enter a protected system?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N077 · The Government.
 > 9 C: "GOVERNMENT"
 
 N078 · Five. Cheating by pretending to be somebody. Which section?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N079 · Sixty-six D.
 > 9 C: "66D"
 
 N080 · Six. Is the picture of a cheque a cheque?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N081 · Yes.
 > 9 C: "✓"

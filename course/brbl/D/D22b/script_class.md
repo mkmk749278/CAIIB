@@ -64,7 +64,7 @@ N015 · Can he get out of this? Yes, if the sentence didn't matter at all. Or if
 > 3 C: "DEFENCE: not MATERIAL · or had reasonable grounds and BELIEVED it true"
 
 N016 · Raghu knows it's false. Does this help him?
-> 3 C: "RAGHU knows it's false → defence?" · H: 3 s
+> 3 C: "RAGHU knows it's false → defence?" · H: 4 s
 
 N017 · No.
 > 3 C: "✗"
@@ -78,7 +78,7 @@ N018 · Now the teacher from Nagpur. She paid in fifty thousand, and now the sha
 N019 · From all of them. The company, the directors, the promoters. And the expert who said yes to it.
 > 4 C: "COMPANY · DIRECTORS · PROMOTERS · EXPERTS · all who AUTHORISED it"
 
-N020 · A director says, I'd resigned before it came out.
+N020 · A director says, I'd resigned before it came out. Is he out of it?
 > 4 C: "director WITHDREW his consent before the issue → liable?" · H: 4 s
 
 N021 · Then he's out.
@@ -112,7 +112,7 @@ N029 · Unless it was meant to draw people on the exchange as well.
 > 5 C: "exception: meant to attract MARKET buyers too"
 
 N030 · And eight hundred small people, each with a small loss. Does each one have to sue for himself?
-> 5 C: "800 small investors → each sues ALONE?" · H: 3 s
+> 5 C: "800 small investors → each sues ALONE?" · H: 4 s
 
 N031 · No. Together, as a group.
 > 5 C: "✗ CLASS ACTION ( section 37 )"
@@ -129,7 +129,7 @@ N033 · A company gives you a false balance sheet for a credit limit. Which puni
 N034 · Four hundred forty-seven, too.
 > 6 C: "SECTION 447"
 
-N035 · And on the other side of the counter somebody applies for shares under five invented names, so that he gets more.
+N035 · And on the other side of the counter somebody applies for shares under five invented names, so that he gets more. Is that fraud, too?
 > 6 C: "applies under INVENTED names, or many times in different names → ?" · H: 4 s
 
 N036 · That's fraud as well. And this warning has to stand on every application form.
@@ -141,7 +141,7 @@ N037 · The gain he made's taken away from him. Where does it go?
 N038 · Into the fund for the education and protection of investors.
 > 6 C: "INVESTOR EDUCATION and PROTECTION FUND"
 
-N039 · Three sections side by side. False prospectus, punishment. False prospectus, damages. False promises to a bank.
+N039 · Three sections side by side. False prospectus, punishment. False prospectus, damages. False promises to a bank. Which section is which?
 > 6 C: "prospectus, PUNISHED = ? · prospectus, DAMAGES = ? · tricks a BANK = ?" · H: 7 s
 
 N040 · Thirty-four, thirty-five, thirty-six.
@@ -171,13 +171,13 @@ N046 · Three. Kamala took shares from the company and lost a lakh. From whom?
 N047 · Company, directors, promoters.
 > 7 C: "COMPANY + DIRECTORS + PROMOTERS"
 
-N048 · Four. One director had stepped down two weeks before the issue.
+N048 · Four. One director had stepped down two weeks before the issue. Is he liable?
 > 7 C: "Q4. liable?" · H: 4 s
 
 N049 · No.
 > 7 C: "✗"
 
-N050 · Five. Joseph bought the shares on the exchange next year.
+N050 · Five. Joseph bought the shares on the exchange next year. Can he claim?
 > 7 C: "Q5. claim?" · H: 4 s
 
 N051 · As a rule, no.
@@ -187,31 +187,31 @@ N051 · As a rule, no.
 ## The quick round
 
 N052 · Six short ones. One. The highest prison term for fraud?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N053 · Ten years.
 > 8 C: "10 YEARS"
 
 N054 · Two. The fine, at the most how many times?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N055 · Three times.
 > 8 C: "3 TIMES"
 
 N056 · Three. Can leaving something out be a misstatement?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N057 · Yes.
 > 8 C: "✓"
 
 N058 · Four. Is an expert liable for his part?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N059 · Yes.
 > 8 C: "✓"
 
 N060 · Five. Investors sue together. What's that called?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N061 · Class action.
 > 8 C: "CLASS ACTION"

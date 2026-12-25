@@ -37,7 +37,7 @@ N007 · Table F, by itself.
 > 2 C: "TABLE F applies AUTOMATICALLY"
 
 N008 · And may he change it to suit himself?
-> 2 C: "change TABLE F to suit him → allowed?" · H: 3 s
+> 2 C: "change TABLE F to suit him → allowed?" · H: 4 s
 
 N009 · He may.
 > 2 C: "✓ may EXCLUDE or MODIFY it"
@@ -61,13 +61,13 @@ N014 · In a private one, all the members. In a public one, a special resolution
 > 3 C: "PRIVATE = ALL members · PUBLIC = SPECIAL RESOLUTION"
 
 N015 · And whom do they tell?
-> 3 C: "and give notice to ?" · H: 3 s
+> 3 C: "and give notice to ?" · H: 4 s
 
 N016 · The Registrar.
 > 3 C: "the REGISTRAR"
 
 N017 · Does the memorandum have such padlocks, too?
-> 3 C: "ENTRENCHMENT also in the MEMORANDUM?" · H: 3 s
+> 3 C: "ENTRENCHMENT also in the MEMORANDUM?" · H: 4 s
 
 N018 · No, only the articles.
 > 3 C: "✗ only ARTICLES"
@@ -76,7 +76,7 @@ N018 · No, only the articles.
 ## Changing the rules
 
 N019 · Next year they want a new rule, meetings only on Sundays. What do they need?
-> 4 C: "change the ARTICLES → ?" · H: 3 s
+> 4 C: "change the ARTICLES → ?" · H: 4 s
 
 N020 · A special resolution.
 > 4 C: "SPECIAL RESOLUTION ( section 14 )"
@@ -133,7 +133,7 @@ N036 · No. What isn't in the articles doesn't bind it.
 > 5 C: "✗ must be IN the ARTICLES"
 
 N037 · So you're lending to a family company, and they promise you that nobody will sell his shares. Where do you want to see it?
-> 5 C: "BANKER wants "no share transfers" → written where?" · H: 3 s
+> 5 C: "BANKER wants "no share transfers" → written where?" · H: 4 s
 
 N038 · In the articles.
 > 5 C: "in the ARTICLES"
@@ -147,7 +147,7 @@ N039 · A question from the exam, asked in two ways. Tengina wants to take in an
 N040 · The articles. How members come in is a house rule.
 > 6 C: "ARTICLES"
 
-N041 · And now the other way round. Tengina itself wants to become a member of another company, or of an LLP.
+N041 · And now the other way round. Tengina itself wants to become a member of another company, or of an LLP. Is it enough if the articles allow it, or must it stand in the memorandum?
 > 6 C: "Tengina wants to BECOME a member of another company or LLP → which?" · H: 5 s
 
 N042 · The memorandum. It has to be allowed to do this at all.
@@ -178,18 +178,18 @@ N049 · A case, five marks. In Gokak, Mahesh and Lalitha make wooden toys, a pri
 > 7 C: "GOKAK: MAHESH + LALITHA, wooden TOYS, PRIVATE company by shares, no articles of their own"
 
 N050 · One. Which rules count?
-> 7 C: "Q1. = ?" · H: 3 s
+> 7 C: "Q1. = ?" · H: 4 s
 
 N051 · Table F.
 > 7 C: "TABLE F"
 
-N052 · Two. They want one rule that only all together can change.
+N052 · Two. They want one rule that only all together can change. What's that called, and who must agree?
 > 7 C: "Q2. called ? · needs ?" · H: 5 s
 
 N053 · Entrenchment, and all the members have to agree.
 > 7 C: "ENTRENCHMENT · ALL members"
 
-N054 · Three. Lalitha hasn't paid ten thousand for her shares.
+N054 · Three. Lalitha hasn't paid ten thousand for her shares. What is that, in law?
 > 7 C: "Q3. = ?" · H: 4 s
 
 N055 · A debt to the company.
@@ -201,7 +201,7 @@ N056 · Four. They've changed a rule on the first of March. The Registrar must h
 N057 · By the sixteenth. Fifteen days.
 > 7 C: "15 DAYS → 16 MARCH"
 
-N058 · Five. They'd like to sell shares to the public.
+N058 · Five. They'd like to sell shares to the public. What has to come out of the articles?
 > 7 C: "Q5. what must go out of the articles?" · H: 5 s
 
 N059 · The private restrictions. Then it's public.
@@ -211,37 +211,37 @@ N059 · The private restrictions. Then it's public.
 ## The quick round
 
 N060 · Six short ones. One. The model articles for a company limited by shares?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N061 · Table F.
 > 8 C: "TABLE F"
 
 N062 · Two. Do the articles bind outsiders?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N063 · No.
 > 8 C: "✗"
 
 N064 · Three. By which resolution are they changed?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N065 · A special one.
 > 8 C: "SPECIAL"
 
 N066 · Four. Articles against the memorandum. Which one gives way?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N067 · The articles.
 > 8 C: "ARTICLES"
 
 N068 · Five. Public to private. Who approves?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N069 · The Central Government.
 > 8 C: "CENTRAL Government"
 
 N070 · Six. Rules for managing the inside. Which paper?
-> 8 C: "Q6. = ?" · H: 3 s
+> 8 C: "Q6. = ?" · H: 4 s
 
 N071 · Articles.
 > 8 C: "ARTICLES"

@@ -18,7 +18,7 @@ N001 · Raghu crumbles the copra between his fingers. It's small, broken, and a 
 N002 · Nagaveni counts on her fingers what they've said to each other. There's no paper, only a handshake, and a price. Was that a contract at all?
 > 1 S: a cut sack of green, broken copra, three people around it
 
-N003 · Before you can send something back, you have to know what was sold. For this there's an Act of its own, from nineteen thirty. Today it's about three simple words, that the exam loves to twist. Goods. Papers. Price.
+N003 · Before you can send something back, you have to know what was sold. For this there's an Act of its own, the Sale of Goods Act of nineteen thirty. Today it's about three simple words, that the exam loves to twist. Goods. Papers. Price.
 > 1 C: "SALE OF GOODS ACT, 1930: what are GOODS? · which PAPERS stand for them? · what's the PRICE?"
 
 
@@ -75,23 +75,23 @@ N018 · Then it's goods.
 
 ## There, not there, perhaps
 
-N019 · Nagaveni can sell her forty sacks. Those exist. She can also sell copra that her nuts will only give in May.
-> 4 C: "EXISTING goods · made or got LATER = ? goods" · H: 4 s
+N019 · Nagaveni can sell her forty sacks. Those are existing goods. And copra that her nuts will only give in May, those are future goods. Raghu sells biscuits that he still has to bake. Existing, or future?
+> 4 C: "EXISTING goods · FUTURE goods: made or got later · biscuits not yet baked = ?" · H: 4 s
 
-N020 · Future goods.
+N020 · Future.
 > 4 C: "FUTURE GOODS"
 
-N021 · And, I'll sell you the machine, if the ship arrives with it?
-> 4 C: ""if the ship ARRIVES" = ? goods" · H: 4 s
+N021 · And, I'll sell you the machine, if the ship arrives with it? That hangs on something, so it's called contingent goods. The ship sinks. Does he have to deliver?
+> 4 C: "CONTINGENT GOODS: depend on an uncertain event · the ship SINKS → must he deliver?" · H: 4 s
 
-N022 · Contingent goods. It depends on something.
-> 4 C: "CONTINGENT GOODS"
+N022 · No. It was only for the case that it arrives.
+> 4 C: "✗ the event never happened"
 
-N023 · And if she points at one certain sack and says, this one?
-> 4 C: ""THIS sack", pointed out at the contract = ? goods" · H: 4 s
+N023 · And if she points at one certain sack and says, this one, those are specific goods. Any ten of the forty. Is that specific, too?
+> 4 C: "SPECIFIC GOODS: pointed out at the contract · "any 10 of the 40" → specific?" · H: 4 s
 
-N024 · Specific goods.
-> 4 C: "SPECIFIC GOODS"
+N024 · No. Nobody knows yet which ten.
+> 4 C: "✗ not yet pointed out"
 
 N025 · In the shop you hear, the goods are ready, you've got to take them now. For that there's a word, too. They're in a deliverable state.
 > 4 C: "DELIVERABLE STATE = the buyer is BOUND to take them"
@@ -108,10 +108,10 @@ N027 · No.
 N028 · Now to your counter, Priyanka. A merchant puts a railway receipt in front of you. The goods are sitting in a wagon near Nagpur, and yet you've got them in your hand.
 > 5 C: "DOCUMENT OF TITLE: whoever holds the PAPER controls the GOODS ( section 2 ( 4 ) )"
 
-N029 · Whoever has such a paper can fetch the goods with it, and can pass it on. The ship has one, it's the bill of lading. The dock has one, the warehouse, the wharf, the railway.
+N029 · Whoever has such a paper can fetch the goods with it, and can pass it on. The ship's paper is the bill of lading. The dock has its warrant, the warehouse and the wharf their certificates. And the railway has its receipt.
 > 5 C: "✓ BILL OF LADING · DOCK WARRANT · WAREHOUSE KEEPER'S certificate · WHARFINGER'S certificate · RAILWAY RECEIPT"
 
-N030 · And there are two more for today. One for goods that travel by lorry and rail and ship on one paper. And the order, hand him the goods.
+N030 · And there are two more for today. The multimodal transport document, for goods that go by lorry and rail and ship on one paper. And the delivery order, hand him the goods.
 > 5 C: "✓ MULTIMODAL TRANSPORT document · DELIVERY ORDER or warrant"
 
 N031 · And by plane? The airway bill looks just the same. But it's only a receipt. Whoever's named in it gets the goods, with the paper or without. So is it a document of title?
@@ -186,7 +186,7 @@ N051 · Raghu phones the carpenter, send me ten crates, and forgets to ask what 
 N052 · No. He pays a reasonable price.
 > 7 C: "✗ REASONABLE PRICE ( section 9 )"
 
-N053 · Or they say, let old Thimmappa value it. And he doesn't want to.
+N053 · Or they say, let old Thimmappa value it, and then he doesn't want to. What about the contract?
 > 7 C: "price to be fixed by a THIRD person, who can't or won't → ?" · H: 4 s
 
 N054 · Then the contract's off.
@@ -207,7 +207,7 @@ N058 · Then he owes damages.
 
 ## Burnt before the handshake
 
-N059 · At ten in the morning they agree on a certain heap of copra in the shed. Neither of them knows that it burnt in the night.
+N059 · And if the goods are gone? At ten in the morning they agree on a certain heap of copra in the shed. Neither of them knows that it burnt in the night. What's the contract worth?
 > 8 C: "SPECIFIC goods, already PERISHED, seller didn't know → contract = ?" · H: 5 s
 
 N060 · Void.
@@ -252,7 +252,7 @@ N071 · Four. A second lot goes by plane, with an airway bill. May the bank trea
 N072 · No.
 > 9 C: "✗ only a receipt"
 
-N073 · Five. They forgot the price for the second lot.
+N073 · Five. They forgot the price for the second lot. How much does he pay?
 > 9 C: "Q5. = ?" · H: 4 s
 
 N074 · A reasonable one.
@@ -303,7 +303,7 @@ N086 · Yes.
 N087 · It was a contract, says Nagaveni. You did that properly. Tell me what goods are and what they aren't, which papers stand for the goods and which three don't, and what a price is.
 > 11 C: "GOODS: in? out? · PAPERS: yes? no? · PRICE?" · H: 22 s
 
-N088 · Everything that can be moved, even shares and grass. Not money and not a debt. The papers of ship, dock, godown and railway do. The airway bill doesn't. The price is money.
+N088 · Everything that can be moved, even shares and grass. Not money and not a debt. The papers of ship, dock, godown and railway do. The airway bill doesn't, nor the invoice, nor the bill of exchange. The price is money.
 > 11 M: "ACT 1930 ( 1 July ) + Contract Act | GOODS ( 2 ( 7 ) ): movable · ✓ shares, crops, grass · ✗ money, actionable claims, land | KINDS: existing, future, contingent · specific | DOCUMENTS OF TITLE ( 2 ( 4 ) ): bill of lading, dock warrant, warehouse, wharfinger, railway receipt, multimodal, delivery order · ✗ airway bill, invoice, bill of exchange | SALE ( 4 ): property for a PRICE in money · oral ok · no price = reasonable | PERISHED before = void ( 7 ) · after agreement = avoided ( 8 )"
 
 N089 · Look for one paper in your house that stands for a thing, and one that only says that something was paid.

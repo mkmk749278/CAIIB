@@ -27,13 +27,13 @@ N003 · Both of them believe they're right. And it hangs on one single question,
 N004 · If the ownership passes to you at once, it's a sale. If it's only to pass later, or only when something's happened, then it's an agreement to sell.
 > 2 C: "PROPERTY passes NOW = SALE · LATER or on a CONDITION = AGREEMENT TO SELL ( section 4 )"
 
-N005 · Take this sack here, says the trader. Done, says Kavya.
-> 2 C: ""this sack" · "done" = ?" · H: 3 s
+N005 · Take this sack here, says the trader. Done, says Kavya. Sale, or agreement to sell?
+> 2 C: ""this sack" · "done" = ?" · H: 4 s
 
 N006 · Sale.
 > 2 C: "SALE"
 
-N007 · I'll sell you my harvest in May.
+N007 · I'll sell you my harvest in May. And that?
 > 2 C: ""my harvest in May" = ?" · H: 4 s
 
 N008 · Agreement to sell. What doesn't exist yet can't change its owner.
@@ -69,13 +69,13 @@ N016 · And if you're only paying on Friday, and only fetching it on Saturday?
 N017 · Yes, still.
 > 3 C: "✓ payment and delivery don't matter"
 
-N018 · Rule two. The table's still to be polished before you take it.
+N018 · Rule two. The table's still to be polished before you take it. When's it mine?
 > 3 C: "2. seller still has to FINISH it → passes when?" · H: 5 s
 
 N019 · When it's done, and you've heard of it. Both.
 > 3 C: "when DONE and the buyer has NOTICE ( section 21 )"
 
-N020 · Rule three. The whole heap's sold, but by weight, and the seller still has to weigh it.
+N020 · Rule three. The whole heap's sold, but by weight, and the seller still has to weigh it. When does it pass?
 > 3 C: "3. seller still has to WEIGH, MEASURE or TEST for the price → ?" · H: 4 s
 
 N021 · The same. Weighed, and told.
@@ -87,7 +87,7 @@ N022 · Polished on Monday, but the message only comes on Wednesday. On Tuesday 
 N023 · Still the seller's.
 > 3 C: "the SELLER'S"
 
-N024 · Rule four. Twenty sacks out of the two hundred in the shed, any twenty.
+N024 · Rule four. Twenty sacks out of the two hundred in the shed, any twenty. Has anything passed yet?
 > 3 C: "4. 20 out of 200 sacks, not picked out → property passed?" · H: 4 s
 
 N025 · No. Nobody knows which ones. First they have to be set apart.
@@ -114,7 +114,7 @@ N030 · Now we can answer the telephone. As long as nobody says anything else, t
 N031 · Mr. Sadashiva asks Kavya only one thing. Did the trader set your twenty aside, with a mark? Or were they any twenty out of his big heap?
 > 4 C: "were the 20 sacks SET APART for you?"
 
-N032 · He wanted to pick them out in the evening, says Kavya. The fire was at four.
+N032 · He wanted to pick them out in the evening, says Kavya. The fire was at four. Whose loss is it?
 > 4 C: "to be picked out in the EVENING · fire at FOUR → whose loss?" · H: 5 s
 
 N033 · His. They weren't hers yet.
@@ -126,7 +126,7 @@ N034 · And if he'd put them on one side in the morning, twenty sacks with a red
 N035 · Then hers. Although they were still at his place.
 > 4 C: "NAGAVENI'S, though he still had them"
 
-N036 · But she'd wanted to fetch them on Monday, and he had put her off, because his lorry was broken. Then there's the fire on Wednesday.
+N036 · But she'd wanted to fetch them on Monday, and he had put her off, because his lorry was broken. Then there's the fire on Wednesday. Who bears it now?
 > 4 C: "property passed, but SELLER delays delivery → loss from the delay = ?" · H: 5 s
 
 N037 · Then he bears it, for without his delay they wouldn't have been there any more.
@@ -144,7 +144,7 @@ N039 · No. You know that. He's a bailee.
 N040 · What can the seller demand if the buyer won't pay? If it's already the buyer's, then the price. If it isn't yet, he's only got the damage.
 > 5 C: "buyer refuses: SALE → sue for the PRICE ( 55 ) · AGREEMENT TO SELL → DAMAGES ( 56 )"
 
-N041 · There's one exception. They've agreed, you'll pay on the tenth, whatever happens.
+N041 · There's one exception. They've agreed, you'll pay on the tenth, whatever happens. Can he sue for the price before he hands over?
 > 5 C: "price due on a FIXED DAY, whatever happens → may sue for PRICE?" · H: 4 s
 
 N042 · Then he may sue for the price even so.
@@ -192,7 +192,7 @@ N054 · What does Kavya's father learn from that?
 N055 · Take away what you've bought. Or take the paper.
 > 6 C: "take POSSESSION, or the DOCUMENT OF TITLE"
 
-N056 · And the other way round. Somebody's bought, has the goods, but hasn't paid yet. He sells them on to an honest man.
+N056 · And the other way round. Somebody's bought, has the goods, but hasn't paid yet. He sells them on to an honest man. Is that sale good?
 > 6 C: "BUYER has goods with the seller's consent, NOT paid, sells on to an honest man → valid?" · H: 5 s
 
 N057 · It's valid. The first seller can't take them away from him any more.
@@ -216,7 +216,7 @@ N061 · Two. On Wednesday the battery's in. She only rings him on Thursday. Sinc
 N062 · Since Thursday.
 > 7 C: "THURSDAY, on NOTICE"
 
-N063 · Three. On Friday lightning strikes it, in her yard.
+N063 · Three. On Friday lightning strikes it, in her yard. Whose loss?
 > 7 C: "Q3. whose loss?" · H: 4 s
 
 N064 · His.
@@ -228,7 +228,7 @@ N065 · Four. He refuses to pay. What does she sue for?
 N066 · For the price.
 > 7 C: "the PRICE"
 
-N067 · Five. Another time. She sells the same one again to an honest man, who takes it away at once.
+N067 · Five. Another time. She sells the same one again to an honest man, who takes it away at once. Whose are they now?
 > 7 C: "Q5. whose now?" · H: 4 s
 
 N068 · The second one's.
@@ -238,13 +238,13 @@ N068 · The second one's.
 ## The quick round
 
 N069 · Six short ones. One. Property passes in future. What's it called?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N070 · Agreement to sell.
 > 8 C: "AGREEMENT TO SELL"
 
 N071 · Two. Risk goes along with what?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N072 · With the ownership.
 > 8 C: "PROPERTY"
@@ -256,18 +256,18 @@ N074 · The sale's executed, the agreement's executory.
 > 8 C: "SALE executed · AGREEMENT executory"
 
 N075 · Four. Ten litres out of a tank of oil. Has it passed?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N076 · No.
 > 8 C: "✗ unascertained"
 
 N077 · Five. May an honest buyer keep stolen goods?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N078 · No.
 > 8 C: "✗"
 
-N079 · Six. Kept for two months without a word, though it was a week on approval.
+N079 · Six. Kept for two months without a word, though it was a week on approval. Whose is it?
 > 8 C: "Q6. = ?" · H: 4 s
 
 N080 · It's his.

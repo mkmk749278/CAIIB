@@ -64,12 +64,12 @@ N015 · Nine and a half lakh. Not free, but free to the extent of the gold.
 > 3 B: "₹9.5 LAKH · discharged only UP TO THE VALUE of the security"
 
 N016 · Many write, he's quite free.
-> 3 C: ""fully discharged" → ?" · H: 3 s
+> 3 C: ""fully discharged" → ?" · H: 4 s
 
 N017 · No.
 > 3 C: "✗"
 
-N018 · And if the bank only got the gold a year after he signed, and then gives it back?
+N018 · Now the date's different. The bank only got the gold a year after he signed, and then gives it back. Is he free to that extent?
 > 3 C: "security taken LATER, then given back → surety's burden smaller?" · H: 5 s
 
 N019 · No. It wasn't there when he signed. He didn't count on it.
@@ -90,11 +90,11 @@ N022 · Now to several people. Two neighbours stand for the same loan. They don'
 N023 · Yes, half. A lakh and a half.
 > 4 C: "₹1.5 LAKH · EQUAL shares ( section 146 )"
 
-N024 · Which section was that? It's asked for alone.
-> 4 C: "equal contribution of co-sureties = SECTION ?" · H: 4 s
+N024 · That's section a hundred forty-six, and it's asked for alone. Three neighbours, one loan of six lakh. How much does each one bear?
+> 4 C: "SECTION 146: co-sureties share EQUALLY · 3 sureties, ₹6 lakh → each ?" · H: 5 s
 
-N025 · A hundred forty-six.
-> 4 C: "146"
+N025 · Two lakh.
+> 4 C: "₹2 LAKH each"
 
 N026 · They may also agree on something else among themselves. One a quarter, the other three quarters. Does that concern the bank?
 > 4 C: "agreed 1/4 and 3/4 among THEMSELVES → bank bound?" · H: 4 s
@@ -108,7 +108,7 @@ N027 · No. From each of them it can still ask for everything.
 N028 · And now the sum. Slowly, twice. Three people stand for one debt, but each has written a limit. The first two lakh, the second four, the third eight. The debtor doesn't pay six lakh. Who bears how much?
 > 5 C: "CAPS: ₹2 LAKH · ₹4 LAKH · ₹8 LAKH · default ₹6 LAKH → each pays? ( section 147 )"
 
-N029 · The trap lies there like a banana skin. Their limits grow like one part, two parts and four parts, so many divide it like that. No. The Act says, equally, as far as everybody's limit goes. Try it.
+N029 · The trap lies there like a banana skin. Their limits grow like one part, two parts and four parts, so many divide it like that. No. The Act says, in section a hundred forty-seven, equally, as far as everybody's limit goes. Try it. How much does each one pay?
 > 5 B: "EQUAL, up to each cap: 6 ÷ 3 = ? each · within the caps?" · H: 10 s
 
 N030 · Two lakh each. The first's just at his limit, the others are far below.
@@ -181,7 +181,7 @@ N050 · Yes.
 ## The quick round
 
 N051 · Six short ones. One. Stepping into the creditor's shoes?
-> 7 C: "Q1. = ?" · H: 3 s
+> 7 C: "Q1. = ?" · H: 4 s
 
 N052 · Subrogation.
 > 7 C: "SUBROGATION"
@@ -193,19 +193,19 @@ N054 · Up to its value.
 > 7 C: "UP TO ITS VALUE"
 
 N055 · Three. Must he have known about the security?
-> 7 C: "Q3. = ?" · H: 3 s
+> 7 C: "Q3. = ?" · H: 4 s
 
 N056 · No.
 > 7 C: "✗"
 
 N057 · Four. Section for equal shares?
-> 7 C: "Q4. = ?" · H: 3 s
+> 7 C: "Q4. = ?" · H: 4 s
 
 N058 · A hundred forty-six.
 > 7 C: "146"
 
 N059 · Five. Section for different limits?
-> 7 C: "Q5. = ?" · H: 3 s
+> 7 C: "Q5. = ?" · H: 4 s
 
 N060 · A hundred forty-seven.
 > 7 C: "147"

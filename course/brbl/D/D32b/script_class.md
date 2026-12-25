@@ -49,7 +49,7 @@ N011 · Five.
 > 2 C: "+ 5 DAYS"
 
 N012 · Nagaveni can't write well. Must Mrs. Kulkarni help her?
-> 2 C: "can't WRITE → officer must ?" · H: 3 s
+> 2 C: "can't WRITE → officer must ?" · H: 4 s
 
 N013 · Yes. She writes down what Nagaveni says.
 > 2 C: "HELP, put it in WRITING"
@@ -75,14 +75,14 @@ N018 · But who appoints the people in it?
 N019 · The President.
 > 3 C: "the PRESIDENT"
 
-N020 · On the proposal of three people. The Prime Minister. A minister. And a third one, so that it isn't only the Government.
+N020 · On the proposal of three people. The Prime Minister. A minister. And a third one, so that it isn't only the Government. Who's the third?
 > 3 C: "on advice of 3: PRIME MINISTER · a CABINET MINISTER · ?" · H: 4 s
 
 N021 · The Leader of the Opposition.
 > 3 C: "LEADER OF OPPOSITION in the Lok Sabha"
 
 N022 · And in the State?
-> 3 C: "STATE commission: appointed by ?" · H: 3 s
+> 3 C: "STATE commission: appointed by ?" · H: 4 s
 
 N023 · The Governor. On the proposal of the Chief Minister, a minister, and the Leader of the Opposition there.
 > 3 C: "the GOVERNOR · Chief Minister, minister, Leader of Opposition"
@@ -94,13 +94,13 @@ N025 · The Central Government. The President. The office itself.
 > 3 C: "CENTRAL GOVERNMENT · PRESIDENT · the OFFICE"
 
 N026 · How many are there, besides the chief?
-> 3 C: "besides the CHIEF at most ?" · H: 3 s
+> 3 C: "besides the CHIEF at most ?" · H: 4 s
 
 N027 · Ten.
 > 3 C: "10"
 
 N028 · And where does the central one sit?
-> 3 C: "sits in ?" · H: 2 s
+> 3 C: "sits in ?" · H: 4 s
 
 N029 · In Delhi.
 > 3 C: "DELHI"
@@ -112,13 +112,13 @@ N030 · In old books it says, five years. Since twenty nineteen the Government s
 > 4 C: "TERM since 2019: ? years · old 5" · H: 4 s
 
 N031 · Three years. And at the latest until which age?
-> 4 C: "3 YEARS · up to age ?" · H: 3 s
+> 4 C: "3 YEARS · up to age ?" · H: 4 s
 
 N032 · Sixty-five.
 > 4 C: "65"
 
 N033 · May the chief be appointed again afterwards?
-> 4 C: "CHIEF re-appointed?" · H: 3 s
+> 4 C: "CHIEF re-appointed?" · H: 4 s
 
 N034 · No. A member can't come back as a member, but can become chief.
 > 4 C: "✗ · a MEMBER may become CHIEF, 5 years in all"
@@ -130,13 +130,13 @@ N036 · The Supreme Court.
 > 4 C: "the SUPREME COURT"
 
 N037 · And if he's insolvent, or was convicted?
-> 4 C: "INSOLVENT or convicted → inquiry needed?" · H: 3 s
+> 4 C: "INSOLVENT or convicted → inquiry needed?" · H: 4 s
 
 N038 · Then without.
 > 4 C: "✗ directly"
 
 N039 · Once a year the commission writes a report. Before whom is it laid?
-> 4 C: "yearly REPORT laid before ?" · H: 3 s
+> 4 C: "yearly REPORT laid before ?" · H: 4 s
 
 N040 · Parliament.
 > 4 C: "PARLIAMENT, or the State LEGISLATURE"
@@ -145,19 +145,19 @@ N040 · Parliament.
 ## A sheet and ten rupees
 
 N041 · And now her question. In which language may she write it? English, Hindi, and?
-> 5 C: "written in ENGLISH, HINDI or ?" · H: 3 s
+> 5 C: "written in ENGLISH, HINDI or ?" · H: 4 s
 
 N042 · The language of the place. By e-mail as well.
 > 5 C: "the LOCAL official language · also electronic"
 
 N043 · What does it cost with a Central office?
-> 5 C: "fee for a CENTRAL office: ₹ ?" · H: 3 s
+> 5 C: "fee for a CENTRAL office: ₹ ?" · H: 4 s
 
 N044 · Ten rupees.
 > 5 C: "₹10"
 
 N045 · And if she's got a card for people below the poverty line?
-> 5 C: "BELOW POVERTY LINE → fee?" · H: 3 s
+> 5 C: "BELOW POVERTY LINE → fee?" · H: 4 s
 
 N046 · Nothing.
 > 5 C: "✗ FREE"
@@ -205,19 +205,19 @@ N058 · The post office department itself.
 > 7 C: "the PUBLIC AUTHORITY itself"
 
 N059 · Two. How many days are added?
-> 7 C: "Q2. = ?" · H: 3 s
+> 7 C: "Q2. = ?" · H: 4 s
 
 N060 · Five.
 > 7 C: "5"
 
 N061 · Three. It should've gone to the railways. By when's it sent on?
-> 7 C: "Q3. within ?" · H: 3 s
+> 7 C: "Q3. within ?" · H: 4 s
 
 N062 · Five days.
 > 7 C: "5 DAYS"
 
 N063 · Four. She's got a card for below the poverty line. What does she pay?
-> 7 C: "Q4. = ?" · H: 3 s
+> 7 C: "Q4. = ?" · H: 4 s
 
 N064 · Nothing.
 > 7 C: "✗"
@@ -232,31 +232,31 @@ N066 · The President.
 ## The quick round
 
 N067 · Six short ones. One. Who appoints in the State?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N068 · The Governor.
 > 8 C: "GOVERNOR"
 
 N069 · Two. Officers named within how many days?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N070 · A hundred.
 > 8 C: "100"
 
 N071 · Three. The fee?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N072 · Ten rupees.
 > 8 C: "₹10"
 
 N073 · Four. The term of a commissioner today?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N074 · Three years.
 > 8 C: "3 YEARS"
 
 N075 · Five. Whose inquiry before he's removed?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N076 · The Supreme Court's.
 > 8 C: "SUPREME COURT"

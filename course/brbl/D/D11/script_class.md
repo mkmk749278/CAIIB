@@ -39,7 +39,7 @@ N007 · So is a Hindu Undivided Family that has a shop a partnership?
 N008 · It isn't.
 > 2 C: "✗ arises by BIRTH"
 
-N009 · Next, a business. Chandrappa and three friends run a free kitchen at the temple.
+N009 · Next, a business. Chandrappa and three friends run a free kitchen at the temple. Is that a partnership?
 > 2 C: "4 friends run a FREE kitchen → partnership?" · H: 4 s
 
 N010 · No. There's no business and no profit.
@@ -63,14 +63,14 @@ N015 · No. One can do it for all.
 
 ## The heart of it
 
-N016 · And that last part's the most important one. Chandrappa orders, and Nagaveni's bound. Nagaveni sells, and he's bound. Each of them is agent and principal at once. How did we call it, when somebody acts for another?
-> 3 C: "each one binds the others and is bound by them = MUTUAL ?" · H: 4 s
+N016 · And that last part's the most important one. Chandrappa orders, and Nagaveni's bound. Nagaveni sells, and he's bound. It's called mutual agency. Two men share a profit, but neither can sign for the other. Is that a partnership?
+> 3 C: "MUTUAL AGENCY: each one binds the others · share profit, but can't bind each other → partners?" · H: 5 s
 
-N017 · Agency. Mutual agency.
+N017 · No. Mutual agency is the true test.
 > 3 C: "MUTUAL AGENCY = the TRUE TEST"
 
 N018 · And there's his answer on the bench. If one of them orders for the shop, who pays?
-> 3 C: "CHANDRAPPA orders for the shop → who's bound?" · H: 3 s
+> 3 C: "CHANDRAPPA orders for the shop → who's bound?" · H: 4 s
 
 N019 · Both.
 > 3 C: "BOTH"
@@ -84,7 +84,7 @@ N021 · And now a trap. Somebody gets a share of the profit. Is he a partner bec
 N022 · Not for sure. It's a sign, but no proof.
 > 3 C: "✗ only a sign, not conclusive"
 
-N023 · Two sisters have inherited a house, and share the rent.
+N023 · Two sisters have inherited a house, and share the rent. Are they partners?
 > 3 C: "2 sisters share the RENT of an inherited house → partners?" · H: 4 s
 
 N024 · No. They only own it together.
@@ -93,7 +93,7 @@ N024 · No. They only own it together.
 N025 · And four more people who get a share of the profit and still aren't partners. You'll recognise them. The one who's lent money and takes a share instead of interest.
 > 3 C: "✗ 1. LENDER paid by a share of profit"
 
-N026 · The salesman who gets ten per cent of the profit as his wage. The widow of a dead partner, who gets a yearly sum. And the one who's sold them his good name.
+N026 · Three more get a share and aren't partners. The salesman who gets ten per cent of the profit as his wage. The widow of a dead partner, who gets a yearly sum. And the one who's sold them the goodwill, his good name.
 > 3 C: "✗ 2. EMPLOYEE or agent · 3. WIDOW or CHILD of a dead partner · 4. seller of GOODWILL"
 
 N027 · Your bank lends to a firm, and gets a share of the profit as well. Is it a partner now?
@@ -138,14 +138,14 @@ N037 · The Contract Act.
 N038 · Its own Act came into force on the first of October, nineteen thirty-two. Only one section came a year later, sixty-nine, about firms that aren't registered. You'll need this one soon.
 > 5 C: "ACT 1932 in force 1 OCTOBER 1932 · SECTION 69 from 1 OCTOBER 1933"
 
-N039 · And what isn't in it, you look for in the old house again.
+N039 · And what isn't in this Act, you look for in the old house again, in the Contract Act.
 > 5 C: "else: CONTRACT ACT still applies ( section 3 )"
 
 
 ## How many chairs?
 
 N040 · How few partners can there be?
-> 6 C: "MINIMUM partners = ?" · H: 3 s
+> 6 C: "MINIMUM partners = ?" · H: 4 s
 
 N041 · Two.
 > 6 C: "2"
@@ -183,14 +183,14 @@ N051 · And if sixty people trade together without being registered as a company
 
 ## How long?
 
-N052 · Nagaveni and Chandrappa say nothing about how long it's to last, and nothing about how it ends. What's that called?
-> 7 C: "no DURATION fixed, no way of ENDING fixed = ?" · H: 4 s
+N052 · Nagaveni and Chandrappa say nothing about how long it's to last, and nothing about how it ends. That's a partnership at will. Can one of them simply end it by a notice?
+> 7 C: "PARTNERSHIP AT WILL ( section 7 ): no DURATION, no way of ENDING fixed → end it by notice?" · H: 4 s
 
-N053 · A partnership at will.
+N053 · Yes. That's what at will means.
 > 7 C: "PARTNERSHIP AT WILL ( section 7 )"
 
 N054 · And if they've written, for three years?
-> 7 C: ""for 3 YEARS" → at will?" · H: 3 s
+> 7 C: ""for 3 YEARS" → at will?" · H: 4 s
 
 N055 · Then not.
 > 7 C: "✗ FIXED TERM"
@@ -201,10 +201,10 @@ N056 · And after three years they simply go on, without a word?
 N057 · Then it's at will.
 > 7 C: "becomes AT WILL ( section 17 )"
 
-N058 · Two builders join up for one bridge only. When the bridge stands, it's over.
-> 7 C: "for ONE bridge only = ? partnership" · H: 4 s
+N058 · Two builders join up for one bridge only. That's a particular partnership. When the bridge stands, what happens to it?
+> 7 C: "PARTICULAR PARTNERSHIP ( section 8 ): for ONE bridge only → the bridge stands: ?" · H: 4 s
 
-N059 · Particular partnership.
+N059 · It's over.
 > 7 C: "PARTICULAR PARTNERSHIP ( section 8 )"
 
 
@@ -237,8 +237,8 @@ N067 · And if only one's left over, and he knows it, and goes on for more than 
 N068 · Then he's liable with his own house.
 > 8 C: "he's PERSONALLY liable"
 
-N069 · Firm, or LLP? A person of its own. Fifty at the most. Limited. Each one binds the others.
-> 8 C: "own person = ? · 50 at most = ? · LIMITED = ? · binds the others = ?" · H: 8 s
+N069 · Firm, or LLP? One is a person of its own. One has fifty at the most. In one your loss is limited. In one each binds the others. Take your time. Which is which?
+> 8 C: "own person = ? · 50 at most = ? · LIMITED = ? · binds the others = ?" · H: 11 s
 
 N070 · LLP, firm, LLP, firm.
 > 8 C: "LLP · FIRM · LLP · FIRM"
@@ -283,7 +283,7 @@ N081 · No.
 ## The quick round
 
 N082 · Six short ones. One. The true test of a partnership?
-> 10 C: "Q1. = ?" · H: 3 s
+> 10 C: "Q1. = ?" · H: 4 s
 
 N083 · Mutual agency.
 > 10 C: "MUTUAL AGENCY"
@@ -295,19 +295,19 @@ N085 · In the Companies Act and its rules.
 > 10 C: "COMPANIES ACT, 2013"
 
 N086 · Three. How does a partnership arise, by contract or by status?
-> 10 C: "Q3. = ?" · H: 3 s
+> 10 C: "Q3. = ?" · H: 4 s
 
 N087 · By contract.
 > 10 C: "CONTRACT"
 
 N088 · Four. The maximum for an LLP?
-> 10 C: "Q4. = ?" · H: 3 s
+> 10 C: "Q4. = ?" · H: 4 s
 
 N089 · None.
 > 10 C: "none"
 
 N090 · Five. The collective name for the partners?
-> 10 C: "Q5. = ?" · H: 3 s
+> 10 C: "Q5. = ?" · H: 4 s
 
 N091 · Firm.
 > 10 C: "FIRM"

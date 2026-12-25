@@ -31,7 +31,7 @@ N005 · No. It's free to do it. An unregistered firm's a real firm, and its cont
 > 2 C: "✗ OPTIONAL · unregistered firm = VALID firm"
 
 N006 · And when can it be done? At the start, later, in ten years?
-> 2 C: "WHEN?" · H: 3 s
+> 2 C: "WHEN?" · H: 4 s
 
 N007 · At any time.
 > 2 C: "at ANY TIME"
@@ -43,7 +43,7 @@ N009 · On the form there are six things. The name. The main place. The other pl
 > 2 C: "STATEMENT: firm NAME · PRINCIPAL place · OTHER places · date each JOINED · partners' NAMES, ADDRESSES · DURATION"
 
 N010 · And who signs?
-> 2 C: "signed and verified by ?" · H: 3 s
+> 2 C: "signed and verified by ?" · H: 4 s
 
 N011 · All the partners, or their agents.
 > 2 C: "ALL partners or their agents"
@@ -64,7 +64,7 @@ N016 · And everybody may look into it. So may you, Priyanka, before you lend.
 > 2 C: "register OPEN to all, copies for a fee"
 
 N017 · A new branch, a new address, one goes, one comes?
-> 2 C: "changes: name, place, branch, partner → tell ?" · H: 3 s
+> 2 C: "changes: name, place, branch, partner → tell ?" · H: 4 s
 
 N018 · Tell the Registrar.
 > 2 C: "the REGISTRAR"
@@ -117,7 +117,7 @@ N031 · But a few windows stay open. It's a very small sum. How small?
 N032 · A hundred rupees. Not five hundred, not a thousand.
 > 4 C: "₹100"
 
-N033 · Chandrappa wants the firm to be dissolved, and wants his accounts of what's left.
+N033 · Chandrappa wants the firm to be dissolved, and wants his accounts of what's left. May he ask for that in court?
 > 4 C: "partner sues for DISSOLUTION or ACCOUNTS of a dissolved firm → ?" · H: 4 s
 
 N034 · He may.
@@ -168,25 +168,25 @@ N046 · One. Is their contract with the yarn dealer valid?
 N047 · Yes.
 > 6 C: "✓ valid"
 
-N048 · Two. The yarn dealer sues them for forty thousand.
+N048 · Two. The yarn dealer sues them for forty thousand. Can he?
 > 6 C: "Q2. allowed?" · H: 4 s
 
 N049 · Yes.
 > 6 C: "✓ OUTSIDER"
 
-N050 · Three. A shop owes them sixty thousand for sarees. They sue.
+N050 · Three. A shop owes them sixty thousand for sarees. They sue. Can they?
 > 6 C: "Q3. allowed?" · H: 4 s
 
 N051 · No.
 > 6 C: "✗"
 
-N052 · Four. Yusuf wants to end the firm, and goes to court.
+N052 · Four. Yusuf wants to end the firm, and goes to court. Is he heard?
 > 6 C: "Q4. allowed?" · H: 4 s
 
 N053 · Yes.
 > 6 C: "✓ DISSOLUTION"
 
-N054 · Five. They register on Monday, and sue the shop on Friday.
+N054 · Five. They register on Monday, and sue the shop on Friday. Can they now?
 > 6 C: "Q5. allowed?" · H: 4 s
 
 N055 · Yes.
@@ -196,31 +196,31 @@ N055 · Yes.
 ## The quick round
 
 N056 · Six short ones. One. Who appoints the Registrar of Firms?
-> 7 C: "Q1. = ?" · H: 3 s
+> 7 C: "Q1. = ?" · H: 4 s
 
 N057 · The State Government.
 > 7 C: "STATE Government"
 
 N058 · Two. Which section's the effect of not registering?
-> 7 C: "Q2. = ?" · H: 3 s
+> 7 C: "Q2. = ?" · H: 4 s
 
 N059 · Sixty-nine.
 > 7 C: "69"
 
 N060 · Three. The small claim that's still allowed?
-> 7 C: "Q3. = ?" · H: 3 s
+> 7 C: "Q3. = ?" · H: 4 s
 
 N061 · A hundred rupees.
 > 7 C: "₹100"
 
 N062 · Four. Is an unregistered firm illegal?
-> 7 C: "Q4. = ?" · H: 3 s
+> 7 C: "Q4. = ?" · H: 4 s
 
 N063 · No.
 > 7 C: "✗"
 
 N064 · Five. A false statement. How long in prison at the most?
-> 7 C: "Q5. = ?" · H: 3 s
+> 7 C: "Q5. = ?" · H: 4 s
 
 N065 · Three months.
 > 7 C: "3 MONTHS"

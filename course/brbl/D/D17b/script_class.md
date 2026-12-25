@@ -37,7 +37,7 @@ N007 · In the memorandum. And he has to have agreed beforehand, in writing.
 > 2 C: "MEMORANDUM · with his prior WRITTEN consent"
 
 N008 · Raghu writes, Kavya. She agrees. Raghu dies. What's she now?
-> 2 C: "sole member DIES → nominee = ?" · H: 3 s
+> 2 C: "sole member DIES → nominee = ?" · H: 4 s
 
 N009 · The member.
 > 2 C: "the new MEMBER"
@@ -85,7 +85,7 @@ N022 · Wrong, since April twenty twenty-one.
 > 3 C: "✗ WRONG since 1 APRIL 2021"
 
 N023 · And how much capital does it need at least?
-> 3 C: "MINIMUM capital = ?" · H: 3 s
+> 3 C: "MINIMUM capital = ?" · H: 4 s
 
 N024 · Nothing.
 > 3 C: "none"
@@ -108,13 +108,13 @@ N028 · Now try. Capital eight crore, turnover ninety. Small?
 N029 · Yes.
 > 4 C: "✓"
 
-N030 · Capital three, turnover a hundred thirty.
+N030 · Capital three, turnover a hundred thirty. Is it small?
 > 4 C: "capital 3, turnover 130 → small?" · H: 4 s
 
 N031 · No. It needs both.
 > 4 C: "✗ BOTH limits"
 
-N032 · A public company, capital two crore, turnover ten.
+N032 · A public company, capital two crore, turnover ten. Is this one small?
 > 4 C: "a PUBLIC company, 2 and 10 → small?" · H: 4 s
 
 N033 · No. A public one's never small.
@@ -139,19 +139,19 @@ N038 · Fifty-one per cent, or more.
 > 5 C: "not less than 51 % of paid-up capital"
 
 N039 · Is it more than fifty-one, or at least fifty-one? The exam puts both side by side.
-> 5 C: ""MORE than 51" / "NOT LESS than 51" → ?" · H: 3 s
+> 5 C: ""MORE than 51" / "NOT LESS than 51" → ?" · H: 4 s
 
 N040 · Not less than. So exactly fifty-one's enough.
 > 5 C: "NOT LESS than 51"
 
-N041 · The Centre has thirty, Karnataka has twenty-one.
+N041 · The Centre has thirty, Karnataka has twenty-one. Is it a Government company?
 > 5 C: "CENTRE 30 + KARNATAKA 21 → Government company?" · H: 5 s
 
 N042 · Yes. They're added together.
 > 5 C: "✓ 51, counted TOGETHER"
 
 N043 · And its daughter?
-> 5 C: "its SUBSIDIARY → ?" · H: 3 s
+> 5 C: "its SUBSIDIARY → ?" · H: 4 s
 
 N044 · Is one as well.
 > 5 C: "✓ also a GOVERNMENT COMPANY"
@@ -174,7 +174,7 @@ N048 · In two ways. They decide who sits on the board. Or they have more than h
 N049 · More than half.
 > 6 C: "MORE than HALF"
 
-N050 · They've got forty per cent, but by contract they may name four of the six directors.
+N050 · They've got forty per cent, but by contract they may name four of the six directors. Is it a subsidiary all the same?
 > 6 C: "40 % of votes, but names 4 of 6 DIRECTORS → subsidiary?" · H: 4 s
 
 N051 · Yes. The board's enough.
@@ -244,7 +244,7 @@ N070 · Yes. Both are below.
 > 8 C: "✓ 6 ≤ 10 and 70 ≤ 100"
 
 N071 · Three. Kiran dies. Who comes?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N072 · The nominee.
 > 8 C: "NOMINEE"
@@ -265,37 +265,37 @@ N076 · No. A subsidiary's never small.
 ## The quick round
 
 N077 · Six short ones. One. How many members has a One Person Company?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N078 · One.
 > 9 C: "1"
 
 N079 · Two. Small company, the turnover limit?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N080 · A hundred crore.
 > 9 C: "₹100 CRORE"
 
 N081 · Three. The Government's share, at least?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N082 · Fifty-one per cent.
 > 9 C: "51 %"
 
 N083 · Four. Associate, from?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N084 · Twenty per cent.
 > 9 C: "20 %"
 
 N085 · Five. How many days for a resident in a One Person Company?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N086 · A hundred twenty.
 > 9 C: "120"
 
 N087 · Six. A subsidiary buys shares in its holding company. The allotment is?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N088 · Void.
 > 9 C: "VOID"

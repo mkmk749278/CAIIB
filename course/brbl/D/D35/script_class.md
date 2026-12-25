@@ -34,7 +34,7 @@ N006 · Damages.
 > 2 C: "COMPENSATION to the person affected"
 
 N007 · Up to one crore, it said in old books. And today?
-> 2 C: "old limit ₹1 CRORE → today?" · H: 3 s
+> 2 C: "old limit ₹1 CRORE → today?" · H: 4 s
 
 N008 · There's no limit in it any more.
 > 2 C: "✗ no upper LIMIT"
@@ -61,7 +61,7 @@ N014 · Not if he only carries it, doesn't change it, is careful, and takes it o
 > 3 C: "✗ if it only CARRIES, doesn't choose or change, is CAREFUL, removes on notice ( section 79 )"
 
 N015 · And if he helped the thief?
-> 3 C: "HELPED the thief → protected?" · H: 2 s
+> 3 C: "HELPED the thief → protected?" · H: 4 s
 
 N016 · Then he is.
 > 3 C: "✗ no protection"
@@ -130,7 +130,7 @@ N034 · Forty-five.
 > 6 C: "45 DAYS ( section 57 )"
 
 N035 · And if both had agreed to the order before?
-> 6 C: "both had AGREED to the order → appeal?" · H: 3 s
+> 6 C: "both had AGREED to the order → appeal?" · H: 4 s
 
 N036 · Then there's no appeal.
 > 6 C: "✗ CONSENT order"
@@ -142,18 +142,18 @@ N038 · To the High Court, in sixty.
 > 6 C: "HIGH COURT · 60 DAYS ( section 62 )"
 
 N039 · And with a good reason it may give him some more. How many at the most?
-> 6 C: "+ at most ? days more" · H: 3 s
+> 6 C: "+ at most ? days more" · H: 4 s
 
 N040 · Sixty more.
 > 6 C: "60 MORE"
 
 N041 · On facts as well, or only on law?
-> 6 C: "on FACTS too, or only LAW?" · H: 3 s
+> 6 C: "on FACTS too, or only LAW?" · H: 4 s
 
 N042 · On both.
 > 6 C: "both"
 
-N043 · The three steps. Say them with their days.
+N043 · The three steps, one above the other. Who decides first, who second, who third? And how many days for each appeal?
 > 6 C: "1. = ? · 2. = ? ( ? days ) · 3. = ? ( ? days )" · H: 8 s
 
 N044 · Adjudicating officer. TDSAT, forty-five. High Court, sixty.
@@ -163,13 +163,13 @@ N045 · Which other matters go to this tribunal? Telecom, of course. The tariffs
 > 6 C: "TDSAT also hears: TELECOM ( TRAI Act ) · AIRPORT tariffs · AADHAAR"
 
 N046 · And may an ordinary court put its hand in?
-> 6 C: "ordinary CIVIL COURT stops it?" · H: 3 s
+> 6 C: "ordinary CIVIL COURT stops it?" · H: 4 s
 
 N047 · No.
 > 6 C: "✗ barred ( section 61 )"
 
 N048 · One last thing on this Act. Where did the idea come from? From a model law of the United Nations.
-> 6 C: "based on the UN model law on ELECTRONIC COMMERCE = ?" · H: 3 s
+> 6 C: "based on the UN model law on ELECTRONIC COMMERCE = ?" · H: 4 s
 
 N049 · UNCITRAL.
 > 6 C: "UNCITRAL MODEL LAW, UN resolution of 1997"
@@ -181,7 +181,7 @@ N050 · A case, five marks. In Sirsi, Doctor Fathima has a clinic. A former assi
 > 7 C: "SIRSI: DOCTOR FATHIMA's CLINIC · ex-assistant COPIES all patient files"
 
 N051 · One. Which section, for damages?
-> 7 C: "Q1. = ?" · H: 3 s
+> 7 C: "Q1. = ?" · H: 4 s
 
 N052 · Forty-three.
 > 7 C: "43"
@@ -199,7 +199,7 @@ N056 · The fifteenth of June.
 > 7 C: "45 DAYS → 15 JUNE"
 
 N057 · Four. To whom?
-> 7 C: "Q4. = ?" · H: 3 s
+> 7 C: "Q4. = ?" · H: 4 s
 
 N058 · TDSAT.
 > 7 C: "TDSAT"
@@ -214,25 +214,25 @@ N060 · Damages, under forty-three A.
 ## The quick round
 
 N061 · Six short ones. One. The adjudicating officer's limit?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N062 · Five crore.
 > 8 C: "₹5 CRORE"
 
 N063 · Two. The appeal to TDSAT within?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N064 · Forty-five days.
 > 8 C: "45 DAYS"
 
 N065 · Three. Then to the High Court within?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N066 · Sixty days.
 > 8 C: "60 DAYS"
 
 N067 · Four. No special penalty. How much at the most?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N068 · One lakh.
 > 8 C: "₹1 LAKH"
@@ -244,7 +244,7 @@ N070 · The Cyber Appellate Tribunal.
 > 8 C: "CYBER APPELLATE TRIBUNAL"
 
 N071 · Six. A site that only carries. Which section protects it?
-> 8 C: "Q6. = ?" · H: 3 s
+> 8 C: "Q6. = ?" · H: 4 s
 
 N072 · Seventy-nine.
 > 8 C: "79"

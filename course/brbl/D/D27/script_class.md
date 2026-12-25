@@ -51,8 +51,8 @@ N011 · Conclusive.
 
 ## A name with three letters
 
-N012 · At the end of the name there has to be something.
-> 3 C: "LLP's name ends with ?" · H: 3 s
+N012 · At the end of the name there has to be something. What?
+> 3 C: "LLP's name ends with ?" · H: 4 s
 
 N013 · Limited Liability Partnership, or LLP.
 > 3 C: ""LIMITED LIABILITY PARTNERSHIP" or "LLP""
@@ -63,8 +63,8 @@ N014 · Can she have a name kept for her? For how long? With a company it was tw
 N015 · Three months.
 > 3 C: "3 MONTHS"
 
-N016 · There's a Kite Graphic LLP in Pune already, and a trade mark Kite as well.
-> 3 C: "too like another LLP, a COMPANY or a registered TRADE MARK → ?" · H: 3 s
+N016 · There's a Kite Graphic LLP in Pune already, and a trade mark Kite as well. May they have it?
+> 3 C: "too like another LLP, a COMPANY or a registered TRADE MARK → ?" · H: 4 s
 
 N017 · Not allowed.
 > 3 C: "✗"
@@ -72,7 +72,7 @@ N017 · Not allowed.
 N018 · And if it's got through all the same? The owner of the trade mark has three years. And the LLP then has three months to change it.
 > 3 C: "trade mark owner: 3 YEARS to complain · LLP: 3 MONTHS to change"
 
-N019 · Two boys at the bus station write LLP on their board, and there isn't one.
+N019 · Two boys at the bus station write LLP on their board, and there isn't one. What can that cost them?
 > 3 C: "writes "LLP" without being one → ?" · H: 4 s
 
 N020 · That costs them from fifty thousand up to five lakh.
@@ -108,7 +108,7 @@ N027 · Only if it isn't listed.
 N028 · For each of them there's its own page at the back of the Act. The firm's in the second schedule, the private company in the third, the unlisted public one in the fourth.
 > 5 C: "SCHEDULES: FIRM = 2nd · PRIVATE = 3rd · UNLISTED PUBLIC = 4th"
 
-N029 · Say it. Second, third, fourth.
+N029 · Three may turn into an LLP, says the Act, in the second, the third and the fourth schedule. Which kind stands in which?
 > 5 C: "2nd = ? · 3rd = ? · 4th = ?" · H: 5 s
 
 N030 · Firm, private, unlisted public.
@@ -121,19 +121,19 @@ N032 · No. All partners of the firm, and nobody else.
 > 5 C: "✗ ALL partners of the firm and NO ONE ELSE"
 
 N033 · May Raghu come in later?
-> 5 C: "RAGHU later, after conversion → ?" · H: 3 s
+> 5 C: "RAGHU later, after conversion → ?" · H: 4 s
 
 N034 · Then he may.
 > 5 C: "✓"
 
-N035 · And a private company? The same thing with the shareholders. And there's one more condition, for you. The bank has a mortgage on the factory.
+N035 · And a private company? The same thing with the shareholders. And there's one more condition, for you. The bank has a mortgage on the factory. Can it change over all the same?
 > 5 C: "PRIVATE company: ALL shareholders become partners + bank has a CHARGE on its assets → conversion?" · H: 5 s
 
 N036 · Not as long as there's a charge on it.
 > 5 C: "✗ no SECURITY INTEREST may exist"
 
 N037 · Must a firm be free of a charge as well? That condition isn't in the page for firms.
-> 5 C: "same condition in the FIRM's schedule?" · H: 3 s
+> 5 C: "same condition in the FIRM's schedule?" · H: 4 s
 
 N038 · No.
 > 5 C: "✗ only for COMPANIES"
@@ -148,7 +148,7 @@ N040 · No. Everything goes over by itself. Things that can be touched, and thin
 > 6 C: "✗ all vests AUTOMATICALLY ( section 58 ) · tangible and intangible, rights and DEBTS"
 
 N041 · And the old firm?
-> 6 C: "old FIRM → ?" · H: 3 s
+> 6 C: "old FIRM → ?" · H: 4 s
 
 N042 · It counts as dissolved.
 > 6 C: "deemed DISSOLVED"
@@ -157,7 +157,7 @@ N043 · What does the Registrar do if everything's in order? He enters it, and g
 > 6 C: "REGISTRAR: registers + CERTIFICATE of conversion"
 
 N044 · And if he refuses, whom can they go to?
-> 6 C: "REFUSED → appeal to ?" · H: 3 s
+> 6 C: "REFUSED → appeal to ?" · H: 4 s
 
 N045 · The Tribunal.
 > 6 C: "NCLT"
@@ -181,7 +181,7 @@ N050 · And if one of them pays, he gets it back from the LLP.
 > 7 C: "who pays is INDEMNIFIED by the LLP"
 
 N051 · And for a new loan from tomorrow?
-> 7 C: "NEW loan after conversion → brothers personally?" · H: 3 s
+> 7 C: "NEW loan after conversion → brothers personally?" · H: 4 s
 
 N052 · No longer.
 > 7 C: "✗ only the LLP"
@@ -204,7 +204,7 @@ N056 · Twelve months.
 N057 · A case, five marks. In Hassan, four friends sell flowers as a firm, and want to be an LLP.
 > 8 C: "HASSAN: a firm of 4 friends, FLOWERS → LLP"
 
-N058 · One. Three of them go along, the fourth doesn't.
+N058 · One. Three of them go along, the fourth doesn't. Is that possible?
 > 8 C: "Q1. = ?" · H: 4 s
 
 N059 · Not possible.
@@ -223,13 +223,13 @@ N063 · From the LLP, and from the friends themselves.
 > 8 C: "LLP + the PARTNERS personally"
 
 N064 · Four. Do they need a deed for the cold store?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N065 · No.
 > 8 C: "✗ automatic"
 
 N066 · Five. Their neighbour's a listed company. Can it do this as well?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N067 · No.
 > 8 C: "✗ LISTED"
@@ -238,37 +238,37 @@ N067 · No.
 ## The quick round
 
 N068 · Six short ones. One. How many days until the certificate?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N069 · Fourteen.
 > 9 C: "14"
 
 N070 · Two. Which schedule's for a firm?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N071 · The second.
 > 9 C: "2nd"
 
 N072 · Three. How long's a name kept?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N073 · Three months.
 > 9 C: "3 MONTHS"
 
 N074 · Four. The certificate's what kind of evidence?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N075 · Conclusive.
 > 9 C: "CONCLUSIVE"
 
 N076 · Five. The section on turning a firm into an LLP?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N077 · Fifty-five.
 > 9 C: "55"
 
 N078 · Six. After it, what's the old firm?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N079 · Dissolved.
 > 9 C: "DISSOLVED"

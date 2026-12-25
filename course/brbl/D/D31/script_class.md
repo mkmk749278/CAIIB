@@ -55,13 +55,13 @@ N013 · Three months.
 > 2 C: "3 MONTHS"
 
 N014 · Or he's owed interest, for three months, of at least how much? The sum's from eighteen eighty-two.
-> 2 C: "or INTEREST of at least ₹ ? unpaid for 3 MONTHS" · H: 3 s
+> 2 C: "or INTEREST of at least ₹ ? unpaid for 3 MONTHS" · H: 4 s
 
 N015 · Five hundred rupees.
 > 2 C: "₹500"
 
-N016 · Your bank has another way without the court, a stronger one. You know it from Module C.
-> 2 C: "banks also have = ?" · H: 3 s
+N016 · Your bank has another way without the court, a stronger one. You know it from Module C. Which Act?
+> 2 C: "banks also have = ?" · H: 4 s
 
 N017 · The SARFAESI Act.
 > 2 C: "SARFAESI ACT, section 13 ( 4 )"
@@ -99,7 +99,7 @@ N025 · What may he keep for it, at the most?
 N026 · Five per cent.
 > 4 C: "5 % of GROSS receipts"
 
-N027 · He's collected eighty thousand.
+N027 · He's collected eighty thousand. How much may he keep for his work?
 > 4 B: "80,000 × 5 % = ?" · H: 6 s
 
 N028 · Four thousand.
@@ -109,7 +109,7 @@ N028 · Four thousand.
 ## Through the court
 
 N029 · Now the usual way. There are two things you can ask the court for. Either, sell it. Or, take away his right to redeem for ever, so that it's mine. This second one's called?
-> 5 C: "SUIT ( section 67 ): "SELL it" = sale · "end his right to REDEEM for ever" = ?" · H: 3 s
+> 5 C: "SUIT ( section 67 ): "SELL it" = sale · "end his right to REDEEM for ever" = ?" · H: 4 s
 
 N030 · Foreclosure.
 > 5 C: "FORECLOSURE"
@@ -121,19 +121,19 @@ N032 · Sale. All three of them.
 > 5 C: "SALE"
 
 N033 · Conditional sale?
-> 5 C: "CONDITIONAL SALE → ?" · H: 3 s
+> 5 C: "CONDITIONAL SALE → ?" · H: 4 s
 
 N034 · Foreclosure.
 > 5 C: "FORECLOSURE"
 
 N035 · And the one with the coconuts?
-> 5 C: "USUFRUCTUARY → ?" · H: 3 s
+> 5 C: "USUFRUCTUARY → ?" · H: 4 s
 
 N036 · Neither.
 > 5 C: "✗ NEITHER"
 
 N037 · And when can he go to court? Before the day of payment, or after it?
-> 5 C: "suit BEFORE or AFTER the money's due?" · H: 3 s
+> 5 C: "suit BEFORE or AFTER the money's due?" · H: 4 s
 
 N038 · After it, and only till a judgment on redemption.
 > 5 C: "after it's DUE"
@@ -145,7 +145,7 @@ N040 · No. Both in one.
 > 5 C: "✗ ONE suit for ALL ( section 67A )"
 
 N041 · And may you foreclose a railway?
-> 5 C: "mortgage on a RAILWAY or CANAL → foreclose, sell?" · H: 3 s
+> 5 C: "mortgage on a RAILWAY or CANAL → foreclose, sell?" · H: 4 s
 
 N042 · No. The public needs it.
 > 5 C: "✗ PUBLIC interest"
@@ -193,24 +193,24 @@ N053 · Twelve.
 > 8 C: "12 YEARS"
 
 N054 · And for a foreclosure?
-> 8 C: "suit for FORECLOSURE: within ? YEARS" · H: 3 s
+> 8 C: "suit for FORECLOSURE: within ? YEARS" · H: 4 s
 
 N055 · Thirty.
 > 8 C: "30 YEARS"
 
 N056 · And how long can the debtor get his land back?
-> 8 C: "debtor's suit to REDEEM: within ? YEARS" · H: 3 s
+> 8 C: "debtor's suit to REDEEM: within ? YEARS" · H: 4 s
 
 N057 · Thirty as well.
 > 8 C: "30 YEARS"
 
-N058 · An ordinary loan without security, you know this one.
-> 8 C: "ordinary DEBT = ? YEARS" · H: 3 s
+N058 · An ordinary loan without security, you know this one. How many years?
+> 8 C: "ordinary DEBT = ? YEARS" · H: 4 s
 
 N059 · Three.
 > 8 C: "3 YEARS"
 
-N060 · Now all four. Ordinary, sale, foreclosure, redemption.
+N060 · Now all four. Ordinary, sale, foreclosure, redemption. How many years for each?
 > 8 C: "ORDINARY = ? · SALE = ? · FORECLOSURE = ? · REDEMPTION = ?" · H: 7 s
 
 N061 · Three, twelve, thirty, thirty.
@@ -235,7 +235,7 @@ N066 · Foreclosure.
 > 9 C: "FORECLOSURE"
 
 N067 · Two. Meena doesn't pay. What does the bank ask for?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N068 · Sale.
 > 9 C: "SALE"
@@ -252,7 +252,7 @@ N071 · Four. It only brings five. Can the bank ask Meena for the rest?
 N072 · Yes. She promised personally.
 > 9 C: "✓ PERSONAL promise"
 
-N073 · Five. Fifteen years after it was due, the bank comes for the sale.
+N073 · Five. Fifteen years after it was due, the bank comes for the sale. Is it in time?
 > 9 C: "Q5. = ?" · H: 4 s
 
 N074 · Too late.
@@ -262,37 +262,37 @@ N074 · Too late.
 ## The quick round
 
 N075 · Six short ones. One. The section for a sale without court?
-> 10 C: "Q1. = ?" · H: 3 s
+> 10 C: "Q1. = ?" · H: 4 s
 
 N076 · Sixty-nine.
 > 10 C: "69"
 
 N077 · Two. How many months' notice before it?
-> 10 C: "Q2. = ?" · H: 3 s
+> 10 C: "Q2. = ?" · H: 4 s
 
 N078 · Three.
 > 10 C: "3 MONTHS"
 
 N079 · Three. The highest pay for a receiver?
-> 10 C: "Q3. = ?" · H: 3 s
+> 10 C: "Q3. = ?" · H: 4 s
 
 N080 · Five per cent.
 > 10 C: "5 %"
 
 N081 · Four. For ever shut out from redeeming. What's this?
-> 10 C: "Q4. = ?" · H: 3 s
+> 10 C: "Q4. = ?" · H: 4 s
 
 N082 · Foreclosure.
 > 10 C: "FORECLOSURE"
 
 N083 · Five. Which mortgage has neither sale nor foreclosure?
-> 10 C: "Q5. = ?" · H: 3 s
+> 10 C: "Q5. = ?" · H: 4 s
 
 N084 · Usufructuary.
 > 10 C: "USUFRUCTUARY"
 
 N085 · Six. The years for a suit for sale?
-> 10 C: "Q6. = ?" · H: 3 s
+> 10 C: "Q6. = ?" · H: 4 s
 
 N086 · Twelve.
 > 10 C: "12"

@@ -33,14 +33,14 @@ N005 · Can your bank be a director, as a bank? Or a firm?
 N006 · No. Only a human being.
 > 2 C: "✗ only an INDIVIDUAL"
 
-N007 · Two things he is at once. He signs for the company, that's one role you know. And he looks after other people's money, that's the second.
+N007 · Two things he is at once. He signs for the company, that's one role you know. And he looks after other people's money, that's the second. Which two?
 > 2 C: "signs FOR the company = ? · looks after its MONEY = ?" · H: 5 s
 
 N008 · Agent, and trustee.
 > 2 C: "AGENT · TRUSTEE of the company"
 
 N009 · Trustee for the company, or for each single shareholder?
-> 2 C: "trustee for the COMPANY or each SHAREHOLDER?" · H: 3 s
+> 2 C: "trustee for the COMPANY or each SHAREHOLDER?" · H: 4 s
 
 N010 · For the company.
 > 2 C: "the COMPANY"
@@ -64,19 +64,19 @@ N015 · Two and two.
 > 3 C: "2 · 2"
 
 N016 · So is Nagaveni right, that two are enough?
-> 3 C: "TENGINA's public now, 2 directors → enough?" · H: 3 s
+> 3 C: "TENGINA's public now, 2 directors → enough?" · H: 4 s
 
 N017 · Not any more. A third one's missing.
 > 3 C: "✗ needs 3"
 
 N018 · And at the most? The same number for all of them.
-> 3 C: "MAXIMUM = ?" · H: 3 s
+> 3 C: "MAXIMUM = ?" · H: 4 s
 
 N019 · Fifteen.
 > 3 C: "15"
 
 N020 · And if a company really wants more?
-> 3 C: "more than 15 → needs ?" · H: 3 s
+> 3 C: "more than 15 → needs ?" · H: 4 s
 
 N021 · A special resolution.
 > 3 C: "SPECIAL RESOLUTION"
@@ -108,7 +108,7 @@ N028 · No. At least one director has to have been here for how many days?
 N029 · A hundred eighty-two.
 > 4 C: "182 DAYS in the financial year"
 
-N030 · Careful. With an LLP it was fewer.
+N030 · Careful. With an LLP it was fewer. How many days for a company, and how many for an LLP?
 > 4 C: "resident: COMPANY director = ? · LLP partner = ?" · H: 5 s
 
 N031 · A hundred eighty-two, and a hundred twenty.
@@ -117,8 +117,8 @@ N031 · A hundred eighty-two, and a hundred twenty.
 
 ## A woman on the board
 
-N032 · The third chair's still empty at Tengina. Nagaveni's sitting on the first one. That's good, because some companies must have at least one woman.
-> 5 C: "WOMAN DIRECTOR: at least ?" · H: 3 s
+N032 · The third chair's still empty at Tengina. Nagaveni's sitting on the first one. That's good, because some companies must have at least one woman. How many women at least?
+> 5 C: "WOMAN DIRECTOR: at least ?" · H: 4 s
 
 N033 · One.
 > 5 C: "1"
@@ -130,12 +130,12 @@ N035 · And a public one that isn't listed? If it's large. There are two numbers
 > 5 C: "other PUBLIC company: capital ₹100 CRORE or more OR turnover ₹300 CRORE or more"
 
 N036 · And small private ones?
-> 5 C: "PRIVATE company → woman director compulsory?" · H: 3 s
+> 5 C: "PRIVATE company → woman director compulsory?" · H: 4 s
 
 N037 · No. One printed answer said yes. That was wrong.
 > 5 C: "✗ not required"
 
-N038 · Public, unlisted, capital ninety crore, turnover three hundred ten.
+N038 · Public, unlisted, capital ninety crore, turnover three hundred ten. Does it need a woman on the board?
 > 5 C: "PUBLIC, unlisted, capital ₹90 CRORE, turnover ₹310 CRORE → must?" · H: 5 s
 
 N039 · Yes. One of the two is enough.
@@ -144,7 +144,7 @@ N039 · Yes. One of the two is enough.
 N040 · The thousand largest on the exchange need even more. Theirs has to be independent as well.
 > 5 C: "top 1,000 LISTED ( SEBI ): an INDEPENDENT woman director"
 
-N041 · And now one with dates. The only woman resigns on the fifteenth of July. The next board meeting's on the tenth of November. By when must her chair be filled? By the next meeting, or in three months, whichever's later.
+N041 · And now one with dates. The only woman resigns on the fifteenth of July. The next board meeting's on the tenth of November. The chair must be filled by the next meeting, or in three months, whichever's later. So by when?
 > 5 C: "resigned 15 JULY · next board meeting 10 NOVEMBER · rule: next MEETING or 3 MONTHS, whichever LATER → by ?" · H: 8 s
 
 N042 · Three months would be the fifteenth of October. The later one's the tenth of November.
@@ -172,7 +172,7 @@ N048 · And large public ones that aren't listed need two of them. That's from t
 > 6 C: "unlisted PUBLIC, large: at least 2 · capital ₹10 CRORE or turnover ₹100 CRORE or loans above ₹50 CRORE"
 
 N049 · A private company?
-> 6 C: "PRIVATE company: independent directors = ?" · H: 3 s
+> 6 C: "PRIVATE company: independent directors = ?" · H: 4 s
 
 N050 · None.
 > 6 C: "0"
@@ -190,7 +190,7 @@ N054 · But he sold them the flour machine. How large may such business be? Up t
 > 6 C: "small dealings up to 10 % of HIS total income ✓"
 
 N055 · May they give him shares of the company as a present, for good work?
-> 6 C: "stock OPTIONS for an independent director?" · H: 3 s
+> 6 C: "stock OPTIONS for an independent director?" · H: 4 s
 
 N056 · No. Then he wouldn't be independent any more.
 > 6 C: "✗ no STOCK OPTIONS"
@@ -232,7 +232,7 @@ N066 · A case, five marks. In Madikeri, a public company, not listed, sells hon
 > 8 C: "MADIKERI: HONEY, PUBLIC, unlisted, capital ₹120 CRORE"
 
 N067 · One. How many directors at least?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N068 · Three.
 > 8 C: "3"
@@ -249,13 +249,13 @@ N071 · Three. How many independent ones?
 N072 · Two.
 > 8 C: "2"
 
-N073 · Four. All of its directors live in Singapore.
+N073 · Four. All of its directors live in Singapore. Is that allowed?
 > 8 C: "Q4. = ?" · H: 4 s
 
 N074 · One must be here, a hundred eighty-two days.
 > 8 C: "✗ 1 RESIDENT, 182 DAYS"
 
-N075 · Five. It wants sixteen directors.
+N075 · Five. It wants sixteen directors. What does it need for that?
 > 8 C: "Q5. = ?" · H: 4 s
 
 N076 · A special resolution.
@@ -265,25 +265,25 @@ N076 · A special resolution.
 ## The quick round
 
 N077 · Six short ones. One. Minimum in a private company?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N078 · Two.
 > 9 C: "2"
 
 N079 · Two. Maximum without a resolution?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N080 · Fifteen.
 > 9 C: "15"
 
 N081 · Three. Can an LLP be a director?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N082 · No.
 > 9 C: "✗"
 
 N083 · Four. Independent directors in a listed company?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N084 · A third.
 > 9 C: "1/3"
@@ -295,7 +295,7 @@ N086 · Three hundred crore.
 > 9 C: "₹300 CRORE"
 
 N087 · Six. The section on the board's size?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N088 · A hundred forty-nine.
 > 9 C: "149"

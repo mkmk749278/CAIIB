@@ -43,7 +43,7 @@ N009 · The third.
 > 2 C: "3"
 
 N010 · Is Nagaveni's little calculator a computer under this Act?
-> 2 C: "simple CALCULATOR = computer system?" · H: 3 s
+> 2 C: "simple CALCULATOR = computer system?" · H: 4 s
 
 N011 · No. It can't be programmed.
 > 2 C: "✗"
@@ -70,7 +70,7 @@ N017 · With the private one.
 > 3 C: "PRIVATE key"
 
 N018 · And you check it with?
-> 3 C: "you VERIFY with ?" · H: 3 s
+> 3 C: "you VERIFY with ?" · H: 4 s
 
 N019 · The public one.
 > 3 C: "PUBLIC key"
@@ -78,7 +78,7 @@ N019 · The public one.
 N020 · Why not the other way round? If she signed with the public one, everybody could be her.
 > 3 C: "public key to sign → ANYBODY could sign as her"
 
-N021 · The exam swaps these two again and again. Creates the signature. Checks it. Stands in the certificate.
+N021 · The exam swaps these two again and again. Creates the signature. Checks it. Stands in the certificate. The private key, or the public one?
 > 3 C: "CREATES = ? · VERIFIES = ? · listed in the CERTIFICATE = ?" · H: 7 s
 
 N022 · Private, public, public.
@@ -106,19 +106,19 @@ N028 · It's only counted as reliable if it's tied to one person alone, if he ha
 ## Does it count?
 
 N029 · A law says, this has to be in writing. An e-mail, is that writing?
-> 4 C: "law says "in WRITING" → electronic record?" · H: 3 s
+> 4 C: "law says "in WRITING" → electronic record?" · H: 4 s
 
 N030 · Yes.
 > 4 C: "✓ section 4: electronic RECORDS recognised"
 
-N031 · A law says, it has to be signed.
-> 4 C: "law says "SIGNED" → electronic signature?" · H: 3 s
+N031 · A law says, it has to be signed. Is an electronic signature enough?
+> 4 C: "law says "SIGNED" → electronic signature?" · H: 4 s
 
 N032 · Also yes.
 > 4 C: "✓ section 5: electronic SIGNATURES recognised"
 
 N033 · Raghu offers biscuits by e-mail, and the shop answers, yes, please. Is that a contract?
-> 4 C: "offer and yes by E-MAIL → contract?" · H: 3 s
+> 4 C: "offer and yes by E-MAIL → contract?" · H: 4 s
 
 N034 · It is. It isn't worth less because it was electronic.
 > 4 C: "✓ section 10A"
@@ -130,7 +130,7 @@ N036 · Records, signatures, contracts.
 > 4 C: "RECORDS · SIGNATURES · CONTRACTS"
 
 N037 · May the Government take papers, give licences, and take money by computer?
-> 4 C: "GOVERNMENT: take forms, give LICENCES, take MONEY electronically → allowed?" · H: 3 s
+> 4 C: "GOVERNMENT: take forms, give LICENCES, take MONEY electronically → allowed?" · H: 4 s
 
 N038 · It may. That's called electronic governance.
 > 4 C: "✓ ELECTRONIC GOVERNANCE ( section 6 )"
@@ -156,19 +156,19 @@ N044 · Wednesday. The first one.
 
 ## Where it doesn't count
 
-N045 · Now the list of papers for which this Act doesn't count. It stands in the first schedule. Two are easy. Somebody types his last will on the phone.
-> 5 C: "a WILL typed on the phone → this Act?" · H: 3 s
+N045 · Now the list of papers for which this Act doesn't count. It stands in the first schedule. Two are easy. Somebody types his last will on the phone. Does that count?
+> 5 C: "a WILL typed on the phone → this Act?" · H: 4 s
 
 N046 · No. A will has to be on paper.
 > 5 C: "✗ WILL"
 
 N047 · And a trust?
-> 5 C: "a TRUST?" · H: 2 s
+> 5 C: "a TRUST?" · H: 4 s
 
 N048 · Neither.
 > 5 C: "✗ TRUST"
 
-N049 · And now the three where the old answers are wrong since the twenty-sixth of September, twenty twenty-two. A paper for selling a house.
+N049 · And now the three where the old answers are wrong since the twenty-sixth of September, twenty twenty-two. A paper for selling a house. Does this Act count for it today?
 > 5 C: "changed on 26 SEPTEMBER 2022: contract to sell a HOUSE → electronic today?" · H: 4 s
 
 N050 · Before, it was shut out. Today it's in.
@@ -187,19 +187,19 @@ N054 · Today that's in as well.
 > 5 C: "✓ in favour of or endorsed by a REGULATED entity"
 
 N055 · And a promissory note from Raghu to his cousin?
-> 5 C: "PROMISSORY NOTE to a COUSIN → ?" · H: 3 s
+> 5 C: "PROMISSORY NOTE to a COUSIN → ?" · H: 4 s
 
 N056 · Not.
 > 5 C: "✗"
 
-N057 · Go through them. Will. House sale. Cheque. Trust. A demand note to your bank.
+N057 · Go through them. Will. House sale. Cheque. Trust. A demand note to your bank. For which of them does the Act count?
 > 5 C: "WILL / HOUSE sale / CHEQUE / TRUST / DEMAND NOTE to a bank → covered = ?" · H: 8 s
 
 N058 · House, cheque, and the note to the bank.
 > 5 C: "✓ HOUSE sale, CHEQUE, NOTE to the bank · ✗ WILL, TRUST"
 
 N059 · And if this Act and another one disagree?
-> 5 C: "IT ACT against another law → ?" · H: 3 s
+> 5 C: "IT ACT against another law → ?" · H: 4 s
 
 N060 · This one goes first. Only copyright and patents stay untouched.
 > 5 C: "IT ACT prevails · except COPYRIGHT, PATENT rights"
@@ -211,31 +211,31 @@ N061 · A case, five marks. In Moodbidri, Lydia exports stone, and does everythi
 > 6 C: "MOODBIDRI: LYDIA exports STONE, all by computer"
 
 N062 · One. She signs an invoice digitally. With which key?
-> 6 C: "Q1. = ?" · H: 3 s
+> 6 C: "Q1. = ?" · H: 4 s
 
 N063 · Her private one.
 > 6 C: "PRIVATE"
 
-N064 · Two. The buyer in Lisbon checks it.
-> 6 C: "Q2. with ?" · H: 3 s
+N064 · Two. The buyer in Lisbon checks it. With which key?
+> 6 C: "Q2. with ?" · H: 4 s
 
 N065 · The public one.
 > 6 C: "PUBLIC"
 
-N066 · Three. She gives her bank a demand promissory note, electronically.
+N066 · Three. She gives her bank a demand promissory note, electronically. Is that allowed today?
 > 6 C: "Q3. = ?" · H: 4 s
 
 N067 · Allowed, since twenty twenty-two.
 > 6 C: "✓"
 
-N068 · Four. She writes her will in an e-mail.
-> 6 C: "Q4. = ?" · H: 3 s
+N068 · Four. She writes her will in an e-mail. Does that count?
+> 6 C: "Q4. = ?" · H: 4 s
 
 N069 · That doesn't count.
 > 6 C: "✗"
 
 N070 · Five. The port office doesn't want e-mails. Can she force it?
-> 6 C: "Q5. = ?" · H: 3 s
+> 6 C: "Q5. = ?" · H: 4 s
 
 N071 · No.
 > 6 C: "✗ section 9"
@@ -244,31 +244,31 @@ N071 · No.
 ## The quick round
 
 N072 · Six short ones. One. The two keys. Which one's secret?
-> 7 C: "Q1. = ?" · H: 3 s
+> 7 C: "Q1. = ?" · H: 4 s
 
 N073 · The private one.
 > 7 C: "PRIVATE"
 
 N074 · Two. A signature with keys and hash is called?
-> 7 C: "Q2. = ?" · H: 3 s
+> 7 C: "Q2. = ?" · H: 4 s
 
 N075 · A digital signature.
 > 7 C: "DIGITAL SIGNATURE"
 
 N076 · Three. Is a payment site an addressee?
-> 7 C: "Q3. = ?" · H: 3 s
+> 7 C: "Q3. = ?" · H: 4 s
 
 N077 · No, an intermediary.
 > 7 C: "✗ INTERMEDIARY"
 
 N078 · Four. The section for electronic governance?
-> 7 C: "Q4. = ?" · H: 3 s
+> 7 C: "Q4. = ?" · H: 4 s
 
 N079 · Six.
 > 7 C: "6"
 
 N080 · Five. Does the Act count for somebody abroad?
-> 7 C: "Q5. = ?" · H: 3 s
+> 7 C: "Q5. = ?" · H: 4 s
 
 N081 · Yes.
 > 7 C: "✓"
