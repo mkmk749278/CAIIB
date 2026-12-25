@@ -1,0 +1,1556 @@
+[
+  {
+    "t": 0.86,
+    "band": 3,
+    "line_id": "N001",
+    "word": "Nine",
+    "what": "Before Lunch"
+  },
+  {
+    "t": 14.4,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Eleven,",
+    "what": "Before Lunch"
+  },
+  {
+    "t": 23.14,
+    "band": 3,
+    "line_id": "N003",
+    "word": "Four",
+    "what": "Four events before lunch: how many risks?"
+  },
+  {
+    "t": 36.72,
+    "band": 3,
+    "line_id": "N004",
+    "word": "By",
+    "what": "Module B"
+  },
+  {
+    "t": 50.38,
+    "band": 3,
+    "line_id": "N005",
+    "word": "These",
+    "what": "Exam Trap"
+  },
+  {
+    "t": 57.42,
+    "band": 3,
+    "line_id": "N006",
+    "word": "So",
+    "what": "Ready to answer out loud?"
+  },
+  {
+    "t": 66.14,
+    "band": 3,
+    "line_id": "N007",
+    "word": "First,",
+    "what": "Company books dollar rate for 3 months ahead:"
+  },
+  {
+    "t": 78.96,
+    "band": 3,
+    "line_id": "N008",
+    "word": "Hedging.",
+    "what": "Answer"
+  },
+  {
+    "t": 87.24,
+    "band": 3,
+    "line_id": "N009",
+    "word": "And",
+    "what": "Bank guarantee issued: asset on balance sheet today?"
+  },
+  {
+    "t": 99.48,
+    "band": 3,
+    "line_id": "N010",
+    "word": "No.",
+    "what": "Answer"
+  },
+  {
+    "t": 108.62,
+    "band": 3,
+    "line_id": "N017",
+    "word": "We",
+    "what": "Is risk the same as loss?"
+  },
+  {
+    "t": 118.52,
+    "band": 3,
+    "line_id": "N018",
+    "word": "No.",
+    "what": "Risk vs Loss"
+  },
+  {
+    "t": 127.0,
+    "band": 3,
+    "line_id": "N019",
+    "word": "And",
+    "what": "Banking Job"
+  },
+  {
+    "t": 138.1,
+    "band": 3,
+    "line_id": "N020",
+    "word": "RBI",
+    "what": "RBI Financial Risks"
+  },
+  {
+    "t": 150.02,
+    "band": 3,
+    "line_id": "N021",
+    "word": "And",
+    "what": "RBI Non-Financial Risks"
+  },
+  {
+    "t": 160.02,
+    "band": 3,
+    "line_id": "N022",
+    "word": "Now,",
+    "what": "Expected Loss"
+  },
+  {
+    "t": 169.92,
+    "band": 3,
+    "line_id": "N023",
+    "word": "The",
+    "what": "Covers Expected Loss"
+  },
+  {
+    "t": 178.38,
+    "band": 3,
+    "line_id": "N024",
+    "word": "Then",
+    "what": "Unexpected Loss"
+  },
+  {
+    "t": 186.38,
+    "band": 3,
+    "line_id": "N025",
+    "word": "What",
+    "what": "What covers the unexpected loss spike?"
+  },
+  {
+    "t": 195.72,
+    "band": 3,
+    "line_id": "N026",
+    "word": "Capital.",
+    "what": "Answer"
+  },
+  {
+    "t": 202.92,
+    "band": 3,
+    "line_id": "N027",
+    "word": "Once",
+    "what": "Core Rule"
+  },
+  {
+    "t": 211.0,
+    "band": 3,
+    "line_id": "N028",
+    "word": "And",
+    "what": "Sudden huge fraud loss far above normal eats into:"
+  },
+  {
+    "t": 222.18,
+    "band": 3,
+    "line_id": "N029",
+    "word": "Capital.",
+    "what": "Risk · Capital · Return"
+  },
+  {
+    "t": 229.34,
+    "band": 3,
+    "line_id": "N030",
+    "word": "More",
+    "what": "Why Higher Return"
+  },
+  {
+    "t": 240.96,
+    "band": 3,
+    "line_id": "N031",
+    "word": "Banks",
+    "what": "One Scale"
+  },
+  {
+    "t": 252.56,
+    "band": 3,
+    "line_id": "N032",
+    "word": "Now",
+    "what": "Write RBI's 4 reasons to manage risk:"
+  },
+  {
+    "t": 271.095,
+    "band": 3,
+    "line_id": "N033",
+    "word": "And",
+    "what": "RBI's 4 Verbs"
+  },
+  {
+    "t": 279.92,
+    "band": 3,
+    "line_id": "N034",
+    "word": "Two",
+    "what": "Average yearly loan loss: which type, what covers it?"
+  },
+  {
+    "t": 294.16,
+    "band": 3,
+    "line_id": "N035",
+    "word": "Expected",
+    "what": "Second check: is risk the same as loss?"
+  },
+  {
+    "t": 305.315,
+    "band": 3,
+    "line_id": "N036",
+    "word": "No.",
+    "what": "Answer: No"
+  },
+  {
+    "t": 313.48,
+    "band": 3,
+    "line_id": "N037",
+    "word": "Keep",
+    "what": "The Risk Map"
+  },
+  {
+    "t": 330.2,
+    "band": 3,
+    "line_id": "N038",
+    "word": "First",
+    "what": "Before Door 1: what does capital cover?"
+  },
+  {
+    "t": 339.42,
+    "band": 3,
+    "line_id": "N039",
+    "word": "The",
+    "what": "Can a bank lose money without any default?"
+  },
+  {
+    "t": 352.5,
+    "band": 3,
+    "line_id": "N040",
+    "word": "The",
+    "what": "Hold That Thought"
+  },
+  {
+    "t": 358.96,
+    "band": 3,
+    "line_id": "N041",
+    "word": "Credit",
+    "what": "RBI Definition"
+  },
+  {
+    "t": 370.42,
+    "band": 3,
+    "line_id": "N042",
+    "word": "Notice",
+    "what": "Two Causes"
+  },
+  {
+    "t": 378.08,
+    "band": 3,
+    "line_id": "N043",
+    "word": "And",
+    "what": "Three Levels"
+  },
+  {
+    "t": 389.6,
+    "band": 3,
+    "line_id": "N044",
+    "word": "Across",
+    "what": "Portfolio Risk"
+  },
+  {
+    "t": 405.24,
+    "band": 3,
+    "line_id": "N045",
+    "word": "Now",
+    "what": "RBI 2002 Note"
+  },
+  {
+    "t": 418.16,
+    "band": 3,
+    "line_id": "N046",
+    "word": "So",
+    "what": "Yes · No Default Needed"
+  },
+  {
+    "t": 429.88,
+    "band": 3,
+    "line_id": "N047",
+    "word": "Next,",
+    "what": "Basel Definition"
+  },
+  {
+    "t": 438.4,
+    "band": 3,
+    "line_id": "N048",
+    "word": "Here's",
+    "what": "Counterparty Risk"
+  },
+  {
+    "t": 451.96,
+    "band": 3,
+    "line_id": "N049",
+    "word": "And",
+    "what": "Settlement Risk"
+  },
+  {
+    "t": 461.44,
+    "band": 3,
+    "line_id": "N049a",
+    "word": "And",
+    "what": "Two Risks at Once"
+  },
+  {
+    "t": 470.58,
+    "band": 3,
+    "line_id": "N050",
+    "word": "It's",
+    "what": "Germany · 1974"
+  },
+  {
+    "t": 480.72,
+    "band": 3,
+    "line_id": "N050a",
+    "word": "This",
+    "what": "FX Time-Zone Gap"
+  },
+  {
+    "t": 492.74,
+    "band": 3,
+    "line_id": "N051",
+    "word": "Here",
+    "what": "Tell Them Apart"
+  },
+  {
+    "t": 504.92,
+    "band": 3,
+    "line_id": "N051a",
+    "word": "While",
+    "what": "Before Settlement Day"
+  },
+  {
+    "t": 517.5,
+    "band": 3,
+    "line_id": "N052",
+    "word": "Quick",
+    "what": "Paid dollars; other bank collapses before euros arrive:"
+  },
+  {
+    "t": 529.76,
+    "band": 3,
+    "line_id": "N052a",
+    "word": "Settlement",
+    "what": "Answer"
+  },
+  {
+    "t": 535.7,
+    "band": 3,
+    "line_id": "N053",
+    "word": "Last",
+    "what": "Lending Abroad"
+  },
+  {
+    "t": 544.38,
+    "band": 3,
+    "line_id": "N054",
+    "word": "Picture",
+    "what": "Transfer Risk"
+  },
+  {
+    "t": 553.94,
+    "band": 3,
+    "line_id": "N055",
+    "word": "That's",
+    "what": "Country Sub-Types"
+  },
+  {
+    "t": 562.14,
+    "band": 3,
+    "line_id": "N055a",
+    "word": "And",
+    "what": "Other Cross-Border Risks"
+  },
+  {
+    "t": 579.54,
+    "band": 3,
+    "line_id": "N056",
+    "word": "Let's",
+    "what": "Bond downgraded, price falls, zero default. Credit risk?"
+  },
+  {
+    "t": 594.04,
+    "band": 3,
+    "line_id": "N057",
+    "word": "Yes.",
+    "what": "Answer: Yes"
+  },
+  {
+    "t": 601.26,
+    "band": 3,
+    "line_id": "N058",
+    "word": "Second.",
+    "what": "Foreign borrower has cash, govt blocks remittance:"
+  },
+  {
+    "t": 612.52,
+    "band": 3,
+    "line_id": "N059",
+    "word": "Transfer",
+    "what": "Answer"
+  },
+  {
+    "t": 615.6,
+    "band": 3,
+    "line_id": "N060",
+    "word": "Third.",
+    "what": "Why is forward counterparty risk called bilateral?"
+  },
+  {
+    "t": 624.06,
+    "band": 3,
+    "line_id": "N061",
+    "word": "Because",
+    "what": "Answer: Bilateral"
+  },
+  {
+    "t": 629.3,
+    "band": 3,
+    "line_id": "N061a",
+    "word": "Fourth,",
+    "what": "USD floating-rate loan abroad: name 4 risks!"
+  },
+  {
+    "t": 642.6,
+    "band": 3,
+    "line_id": "N061b",
+    "word": "Credit",
+    "what": "Four Risks in One Loan"
+  },
+  {
+    "t": 657.18,
+    "band": 3,
+    "line_id": "N062",
+    "word": "So",
+    "what": "Door 1 Complete"
+  },
+  {
+    "t": 666.551,
+    "band": 3,
+    "line_id": "N063",
+    "word": "Two",
+    "what": "Herstatt risk = ? Unexpected loss covered by = ?"
+  },
+  {
+    "t": 682.631,
+    "band": 3,
+    "line_id": "N064",
+    "word": "Settlement",
+    "what": "Door 2 · Basel"
+  },
+  {
+    "t": 692.131,
+    "band": 3,
+    "line_id": "N065",
+    "word": "It",
+    "what": "Four Market Prices"
+  },
+  {
+    "t": 702.171,
+    "band": 3,
+    "line_id": "N065c",
+    "word": "Watch",
+    "what": "Basel Capital Scope"
+  },
+  {
+    "t": 722.431,
+    "band": 3,
+    "line_id": "N065d",
+    "word": "So",
+    "what": "Exam Statement Trap"
+  },
+  {
+    "t": 731.051,
+    "band": 3,
+    "line_id": "N065e",
+    "word": "Basel",
+    "what": "Price Risk Split"
+  },
+  {
+    "t": 746.891,
+    "band": 3,
+    "line_id": "N065a",
+    "word": "And",
+    "what": "RBI 5 Market Risk Forms"
+  },
+  {
+    "t": 761.131,
+    "band": 3,
+    "line_id": "N065b",
+    "word": "We",
+    "what": "Exam Note"
+  },
+  {
+    "t": 773.951,
+    "band": 3,
+    "line_id": "N066",
+    "word": "Now",
+    "what": "Can a profitable bank with good loans still fail?"
+  },
+  {
+    "t": 785.351,
+    "band": 3,
+    "line_id": "N067",
+    "word": "Yes,",
+    "what": "Liquidity Mismatch"
+  },
+  {
+    "t": 797.691,
+    "band": 3,
+    "line_id": "N068",
+    "word": "And",
+    "what": "Form 1"
+  },
+  {
+    "t": 808.691,
+    "band": 3,
+    "line_id": "N069",
+    "word": "Time",
+    "what": "Form 2"
+  },
+  {
+    "t": 816.091,
+    "band": 3,
+    "line_id": "N070",
+    "word": "Call",
+    "what": "Form 3"
+  },
+  {
+    "t": 829.211,
+    "band": 3,
+    "line_id": "N071",
+    "word": "Hold",
+    "what": "One Line Memory"
+  },
+  {
+    "t": 843.971,
+    "band": 3,
+    "line_id": "N073a",
+    "word": "Before",
+    "what": "Under RBI 1999 guidance, is liquidity a market risk?"
+  },
+  {
+    "t": 857.891,
+    "band": 3,
+    "line_id": "N073b",
+    "word": "Yes.",
+    "what": "Answer: Yes"
+  },
+  {
+    "t": 866.891,
+    "band": 3,
+    "line_id": "N073c",
+    "word": "Second.",
+    "what": "Good loan turns NPA and instalments stop:"
+  },
+  {
+    "t": 877.911,
+    "band": 3,
+    "line_id": "N073d",
+    "word": "Time",
+    "what": "Answer"
+  },
+  {
+    "t": 880.871,
+    "band": 3,
+    "line_id": "N073e",
+    "word": "So",
+    "what": "Doors 2 & 3 Complete"
+  },
+  {
+    "t": 895.076,
+    "band": 3,
+    "line_id": "N073f",
+    "word": "Now",
+    "what": "A guarantee is invoked. Which liquidity risk?"
+  },
+  {
+    "t": 910.031,
+    "band": 3,
+    "line_id": "N073g",
+    "word": "Call",
+    "what": "Door 4 · Impact On"
+  },
+  {
+    "t": 922.471,
+    "band": 3,
+    "line_id": "N073h",
+    "word": "The",
+    "what": "Market Value of Equity"
+  },
+  {
+    "t": 928.771,
+    "band": 3,
+    "line_id": "N074",
+    "word": "RBI",
+    "what": "RBI List"
+  },
+  {
+    "t": 937.251,
+    "band": 3,
+    "line_id": "N075",
+    "word": "First,",
+    "what": "Key Word"
+  },
+  {
+    "t": 946.451,
+    "band": 3,
+    "line_id": "N076",
+    "word": "One.",
+    "what": "1. Gap / Mismatch Risk"
+  },
+  {
+    "t": 958.291,
+    "band": 3,
+    "line_id": "N077",
+    "word": "Two.",
+    "what": "Is basis risk just another name for interest rate risk?"
+  },
+  {
+    "t": 971.831,
+    "band": 3,
+    "line_id": "N078",
+    "word": "Its",
+    "what": "2. Basis Risk"
+  },
+  {
+    "t": 981.311,
+    "band": 3,
+    "line_id": "N079",
+    "word": "Picture",
+    "what": "Margin Shrinks"
+  },
+  {
+    "t": 995.331,
+    "band": 3,
+    "line_id": "N080",
+    "word": "RBI",
+    "what": "RBI Note"
+  },
+  {
+    "t": 1005.411,
+    "band": 3,
+    "line_id": "N081",
+    "word": "Three.",
+    "what": "3. Embedded Option"
+  },
+  {
+    "t": 1015.691,
+    "band": 3,
+    "line_id": "N082",
+    "word": "Four.",
+    "what": "4. Yield Curve Risk"
+  },
+  {
+    "t": 1029.171,
+    "band": 3,
+    "line_id": "N083",
+    "word": "Sort",
+    "what": "Sort First Four"
+  },
+  {
+    "t": 1045.991,
+    "band": 3,
+    "line_id": "N084",
+    "word": "Five.",
+    "what": "5. Price Risk"
+  },
+  {
+    "t": 1060.591,
+    "band": 3,
+    "line_id": "N085",
+    "word": "Careful,",
+    "what": "Narrow vs Broad"
+  },
+  {
+    "t": 1072.911,
+    "band": 3,
+    "line_id": "N085a",
+    "word": "Six.",
+    "what": "6. Reinvestment Risk"
+  },
+  {
+    "t": 1079.451,
+    "band": 3,
+    "line_id": "N085b",
+    "word": "Seven.",
+    "what": "7. Net Interest Position"
+  },
+  {
+    "t": 1095.151,
+    "band": 3,
+    "line_id": "N085c",
+    "word": "RBI",
+    "what": "Without looking: name all 7 interest-rate risks!"
+  },
+  {
+    "t": 1112.091,
+    "band": 3,
+    "line_id": "N085d",
+    "word": "Gap.",
+    "what": "Write all 7 in your notebook:"
+  },
+  {
+    "t": 1130.991,
+    "band": 3,
+    "line_id": "N086",
+    "word": "Let's",
+    "what": "Equal amounts, same reset day, different benchmark rises more:"
+  },
+  {
+    "t": 1151.471,
+    "band": 3,
+    "line_id": "N087",
+    "word": "Basis",
+    "what": "Answer"
+  },
+  {
+    "t": 1163.851,
+    "band": 3,
+    "line_id": "N088",
+    "word": "Second.",
+    "what": "Loans off 1-year rate, deposits off 3-month rate; 3-month jumps:"
+  },
+  {
+    "t": 1183.851,
+    "band": 3,
+    "line_id": "N089",
+    "word": "Yield",
+    "what": "Answer"
+  },
+  {
+    "t": 1196.891,
+    "band": 3,
+    "line_id": "N089a",
+    "word": "Watch",
+    "what": "Exam Wording Test"
+  },
+  {
+    "t": 1214.691,
+    "band": 3,
+    "line_id": "N090",
+    "word": "Third.",
+    "what": "Rates fall and home-loan borrowers prepay:"
+  },
+  {
+    "t": 1223.931,
+    "band": 3,
+    "line_id": "N091",
+    "word": "Embedded",
+    "what": "Answer"
+  },
+  {
+    "t": 1228.131,
+    "band": 3,
+    "line_id": "N092",
+    "word": "Keep",
+    "what": "Door 4 Complete"
+  },
+  {
+    "t": 1238.391,
+    "band": 3,
+    "line_id": "N093",
+    "word": "Now",
+    "what": "Short and long rates move differently. Which risk?"
+  },
+  {
+    "t": 1253.131,
+    "band": 3,
+    "line_id": "N094",
+    "word": "Yield",
+    "what": "Transfer risk is the core of which bigger risk?"
+  },
+  {
+    "t": 1263.051,
+    "band": 3,
+    "line_id": "N095",
+    "word": "Country",
+    "what": "Door 5 · Basel"
+  },
+  {
+    "t": 1278.551,
+    "band": 3,
+    "line_id": "N096",
+    "word": "Four",
+    "what": "Four Sources"
+  },
+  {
+    "t": 1289.491,
+    "band": 3,
+    "line_id": "N097",
+    "word": "Then",
+    "what": "Basel Boundary"
+  },
+  {
+    "t": 1298.891,
+    "band": 3,
+    "line_id": "N097a",
+    "word": "Legal",
+    "what": "Inside Legal Risk"
+  },
+  {
+    "t": 1307.811,
+    "band": 3,
+    "line_id": "N097b",
+    "word": "Papers",
+    "what": "Document Failure"
+  },
+  {
+    "t": 1319.381,
+    "band": 3,
+    "line_id": "N098",
+    "word": "Now",
+    "what": "Fraud hits news: is reputation damage operational risk?"
+  },
+  {
+    "t": 1334.221,
+    "band": 3,
+    "line_id": "N099",
+    "word": "Outside.",
+    "what": "Answer: Outside"
+  },
+  {
+    "t": 1344.021,
+    "band": 3,
+    "line_id": "N100a",
+    "word": "RBI's",
+    "what": "Top Operational Risk"
+  },
+  {
+    "t": 1356.798,
+    "band": 3,
+    "line_id": "N101",
+    "word": "Now,",
+    "what": "Weather 1"
+  },
+  {
+    "t": 1374.218,
+    "band": 3,
+    "line_id": "N102",
+    "word": "Reputational",
+    "what": "Weather 2"
+  },
+  {
+    "t": 1384.958,
+    "band": 3,
+    "line_id": "N102a",
+    "word": "Negative",
+    "what": "Recurring Favourite"
+  },
+  {
+    "t": 1394.418,
+    "band": 3,
+    "line_id": "N103",
+    "word": "And",
+    "what": "Domino Link"
+  },
+  {
+    "t": 1404.878,
+    "band": 3,
+    "line_id": "N103a",
+    "word": "Some",
+    "what": "Direct vs Indirect"
+  },
+  {
+    "t": 1421.138,
+    "band": 3,
+    "line_id": "N103b",
+    "word": "And",
+    "what": "Reputation Cost"
+  },
+  {
+    "t": 1429.158,
+    "band": 3,
+    "line_id": "N104",
+    "word": "Strategic",
+    "what": "Weather 3"
+  },
+  {
+    "t": 1438.678,
+    "band": 3,
+    "line_id": "N104a",
+    "word": "Strategic",
+    "what": "Recent Cycles"
+  },
+  {
+    "t": 1445.498,
+    "band": 3,
+    "line_id": "N104b",
+    "word": "Watch",
+    "what": "Strategic Risk Cues"
+  },
+  {
+    "t": 1457.738,
+    "band": 3,
+    "line_id": "N105",
+    "word": "Systemic",
+    "what": "Weather 4 · Dominoes"
+  },
+  {
+    "t": 1464.958,
+    "band": 3,
+    "line_id": "N105a",
+    "word": "Pause",
+    "what": "Exam Trap Pair 1"
+  },
+  {
+    "t": 1474.198,
+    "band": 3,
+    "line_id": "N105b",
+    "word": "Systemic",
+    "what": "Clear Distinction"
+  },
+  {
+    "t": 1490.858,
+    "band": 3,
+    "line_id": "N105c",
+    "word": "Its",
+    "what": "Opposite"
+  },
+  {
+    "t": 1499.858,
+    "band": 3,
+    "line_id": "N105d",
+    "word": "One",
+    "what": "Exam Trap Pair 2"
+  },
+  {
+    "t": 1510.158,
+    "band": 3,
+    "line_id": "N106",
+    "word": "Model",
+    "what": "Weather 5 · RBI Dec 2026"
+  },
+  {
+    "t": 1524.338,
+    "band": 3,
+    "line_id": "N106a",
+    "word": "RBI's",
+    "what": "Three Sources"
+  },
+  {
+    "t": 1542.278,
+    "band": 3,
+    "line_id": "N107",
+    "word": "And",
+    "what": "Weather 6 · Climate"
+  },
+  {
+    "t": 1557.158,
+    "band": 3,
+    "line_id": "N108",
+    "word": "Transition",
+    "what": "Hits Old Doors"
+  },
+  {
+    "t": 1572.378,
+    "band": 3,
+    "line_id": "N108a",
+    "word": "Some",
+    "what": "Extra Climate Terms"
+  },
+  {
+    "t": 1589.638,
+    "band": 3,
+    "line_id": "N109",
+    "word": "Now",
+    "what": "Branch morning: flood, bond, cash short, viral story. Count?"
+  },
+  {
+    "t": 1608.118,
+    "band": 3,
+    "line_id": "N110",
+    "word": "The",
+    "what": "First Two Events"
+  },
+  {
+    "t": 1619.958,
+    "band": 3,
+    "line_id": "N111",
+    "word": "The",
+    "what": "Next Two Events"
+  },
+  {
+    "t": 1632.978,
+    "band": 3,
+    "line_id": "N112",
+    "word": "So",
+    "what": "Verdict"
+  },
+  {
+    "t": 1647.058,
+    "band": 3,
+    "line_id": "N113",
+    "word": "Three",
+    "what": "Under Basel, is strategic risk part of operational risk?"
+  },
+  {
+    "t": 1659.078,
+    "band": 3,
+    "line_id": "N114",
+    "word": "No.",
+    "what": "Answer: No"
+  },
+  {
+    "t": 1665.038,
+    "band": 3,
+    "line_id": "N115",
+    "word": "Second.",
+    "what": "Bank breaks KYC, fined, loses name: which overall risk?"
+  },
+  {
+    "t": 1679.538,
+    "band": 3,
+    "line_id": "N116",
+    "word": "Compliance",
+    "what": "Answer"
+  },
+  {
+    "t": 1689.518,
+    "band": 3,
+    "line_id": "N117",
+    "word": "Third.",
+    "what": "New carbon rules hurt coal borrower's value:"
+  },
+  {
+    "t": 1701.358,
+    "band": 3,
+    "line_id": "N118",
+    "word": "Transition",
+    "what": "Answer"
+  },
+  {
+    "t": 1707.118,
+    "band": 3,
+    "line_id": "N118a",
+    "word": "And",
+    "what": "Exam Twist"
+  },
+  {
+    "t": 1720.518,
+    "band": 3,
+    "line_id": "N119",
+    "word": "So",
+    "what": "Door 5 & Weather Done"
+  },
+  {
+    "t": 1732.498,
+    "band": 3,
+    "line_id": "N120",
+    "word": "Now",
+    "what": "Gap risk in a few words?"
+  },
+  {
+    "t": 1743.453,
+    "band": 3,
+    "line_id": "N121",
+    "word": "A",
+    "what": "Legal risk: inside or outside Basel operational risk?"
+  },
+  {
+    "t": 1753.978,
+    "band": 3,
+    "line_id": "N122",
+    "word": "Inside.",
+    "what": "Banking book vs Trading book: what decides the shelf?"
+  },
+  {
+    "t": 1771.258,
+    "band": 3,
+    "line_id": "N123",
+    "word": "The",
+    "what": "Trading Book (Basel)"
+  },
+  {
+    "t": 1786.998,
+    "band": 3,
+    "line_id": "N124",
+    "word": "Everything",
+    "what": "Banking Book"
+  },
+  {
+    "t": 1796.038,
+    "band": 3,
+    "line_id": "N125",
+    "word": "Now",
+    "what": "RBI 3 Main Buckets"
+  },
+  {
+    "t": 1812.298,
+    "band": 3,
+    "line_id": "N126",
+    "word": "Take",
+    "what": "Inside FVTPL"
+  },
+  {
+    "t": 1826.858,
+    "band": 3,
+    "line_id": "N127",
+    "word": "HTM.",
+    "what": "Bucket 1 · HTM"
+  },
+  {
+    "t": 1834.158,
+    "band": 3,
+    "line_id": "N128",
+    "word": "Marked",
+    "what": "MTM vs Accrual"
+  },
+  {
+    "t": 1846.978,
+    "band": 3,
+    "line_id": "N129",
+    "word": "AFS.",
+    "what": "Bucket 2 · AFS"
+  },
+  {
+    "t": 1858.398,
+    "band": 3,
+    "line_id": "N130",
+    "word": "FVTPL",
+    "what": "Bucket 3 · FVTPL"
+  },
+  {
+    "t": 1867.258,
+    "band": 3,
+    "line_id": "N131",
+    "word": "And",
+    "what": "Sub-Category · HFT"
+  },
+  {
+    "t": 1877.058,
+    "band": 3,
+    "line_id": "N132",
+    "word": "Now",
+    "what": "Which make up the trading book for capital today?"
+  },
+  {
+    "t": 1890.538,
+    "band": 3,
+    "line_id": "N133",
+    "word": "Only",
+    "what": "Since 1 April 2024"
+  },
+  {
+    "t": 1902.878,
+    "band": 3,
+    "line_id": "N134",
+    "word": "The",
+    "what": "Out of Date!"
+  },
+  {
+    "t": 1909.538,
+    "band": 3,
+    "line_id": "N135",
+    "word": "Looking",
+    "what": "RBI Directions"
+  },
+  {
+    "t": 1925.958,
+    "band": 3,
+    "line_id": "N136",
+    "word": "So",
+    "what": "Banking vs Trading"
+  },
+  {
+    "t": 1938.318,
+    "band": 3,
+    "line_id": "N137",
+    "word": "Trading",
+    "what": "Write the card: Banking vs Trading Book"
+  },
+  {
+    "t": 1952.038,
+    "band": 3,
+    "line_id": "N137a",
+    "word": "That",
+    "what": "Tested Repeatedly"
+  },
+  {
+    "t": 1961.138,
+    "band": 3,
+    "line_id": "N137b",
+    "word": "Watch",
+    "what": "Statement Trap"
+  },
+  {
+    "t": 1974.078,
+    "band": 3,
+    "line_id": "N138",
+    "word": "Quick",
+    "what": "Buys govt bonds to trade next week's rate move:"
+  },
+  {
+    "t": 1984.498,
+    "band": 3,
+    "line_id": "N139",
+    "word": "Trading",
+    "what": "Answer"
+  },
+  {
+    "t": 1988.438,
+    "band": 3,
+    "line_id": "N140",
+    "word": "Now",
+    "what": "Off-Balance-Sheet Promises"
+  },
+  {
+    "t": 2001.718,
+    "band": 3,
+    "line_id": "N141",
+    "word": "But",
+    "what": "Promise Crystallises"
+  },
+  {
+    "t": 2015.758,
+    "band": 3,
+    "line_id": "N142",
+    "word": "So",
+    "what": "When a guarantee crystallises, which 2 risks arrive?"
+  },
+  {
+    "t": 2025.488,
+    "band": 3,
+    "line_id": "N143",
+    "word": "Credit",
+    "what": "Two Risks Arrive"
+  },
+  {
+    "t": 2035.677,
+    "band": 3,
+    "line_id": "N144",
+    "word": "How",
+    "what": "Capital Charge"
+  },
+  {
+    "t": 2041.217,
+    "band": 3,
+    "line_id": "N145",
+    "word": "Now",
+    "what": "Bond in AFS category: which book for capital today?"
+  },
+  {
+    "t": 2053.117,
+    "band": 3,
+    "line_id": "N146",
+    "word": "Banking",
+    "what": "Answer"
+  },
+  {
+    "t": 2060.257,
+    "band": 3,
+    "line_id": "N147",
+    "word": "Second.",
+    "what": "Which investment category is valued every day?"
+  },
+  {
+    "t": 2067.557,
+    "band": 3,
+    "line_id": "N148",
+    "word": "HFT.",
+    "what": "Answer: HFT Daily"
+  },
+  {
+    "t": 2075.157,
+    "band": 3,
+    "line_id": "N149",
+    "word": "Third.",
+    "what": "A letter of credit devolves on the bank:"
+  },
+  {
+    "t": 2084.397,
+    "band": 3,
+    "line_id": "N150",
+    "word": "Call",
+    "what": "Answer"
+  },
+  {
+    "t": 2088.037,
+    "band": 3,
+    "line_id": "N151",
+    "word": "Put",
+    "what": "Two Shelves Complete"
+  },
+  {
+    "t": 2096.477,
+    "band": 3,
+    "line_id": "N151a",
+    "word": "Now",
+    "what": "Given · Bond Lots"
+  },
+  {
+    "t": 2120.957,
+    "band": 3,
+    "line_id": "N151k",
+    "word": "Second,",
+    "what": "Given · Retail Loans"
+  },
+  {
+    "t": 2135.157,
+    "band": 3,
+    "line_id": "N151b",
+    "word": "Step",
+    "what": "Trading book lot & P&L bond loss? (HFT ₹200 Cr −1.5%)"
+  },
+  {
+    "t": 2154.237,
+    "band": 3,
+    "line_id": "N151c",
+    "word": "Under",
+    "what": "Step 1 · Trading Book & P&L"
+  },
+  {
+    "t": 2183.517,
+    "band": 3,
+    "line_id": "N151d",
+    "word": "Step",
+    "what": "Valuation loss to AFS Reserve? (AFS ₹300 Cr −2%)"
+  },
+  {
+    "t": 2196.597,
+    "band": 3,
+    "line_id": "N151e",
+    "word": "Two",
+    "what": "Step 2 · AFS Reserve"
+  },
+  {
+    "t": 2209.437,
+    "band": 3,
+    "line_id": "N151f",
+    "word": "Step",
+    "what": "Loans ₹1,000 Cr · EL 1.2% · Actual ₹27 Cr. Find EL & UL!"
+  },
+  {
+    "t": 2229.797,
+    "band": 3,
+    "line_id": "N151g",
+    "word": "First,",
+    "what": "Step 3 · EL & UL"
+  },
+  {
+    "t": 2249.037,
+    "band": 3,
+    "line_id": "N151h",
+    "word": "Step",
+    "what": "Combined HFT (₹3 Cr) + UL (₹15 Cr) & flood risk type?"
+  },
+  {
+    "t": 2269.257,
+    "band": 3,
+    "line_id": "N151i",
+    "word": "Three",
+    "what": "Step 4 · Combined Hit"
+  },
+  {
+    "t": 2278.457,
+    "band": 3,
+    "line_id": "N151j",
+    "word": "One",
+    "what": "Core Capital Link"
+  },
+  {
+    "t": 2292.277,
+    "band": 3,
+    "line_id": "N152",
+    "word": "Before",
+    "what": "AAA corporate bond, near-zero default. Main risk?"
+  },
+  {
+    "t": 2308.097,
+    "band": 3,
+    "line_id": "N153",
+    "word": "Market",
+    "what": "Answer: Market risk (bond price moves with rates)"
+  },
+  {
+    "t": 2317.577,
+    "band": 3,
+    "line_id": "N157a",
+    "word": "Before",
+    "what": "Final Drill"
+  },
+  {
+    "t": 2323.417,
+    "band": 3,
+    "line_id": "N157b",
+    "word": "Question",
+    "what": "Which market-risk statements are correct?"
+  },
+  {
+    "t": 2349.737,
+    "band": 3,
+    "line_id": "N157c",
+    "word": "Statements",
+    "what": "Answer"
+  },
+  {
+    "t": 2358.517,
+    "band": 3,
+    "line_id": "N157d",
+    "word": "Question",
+    "what": "Which model-risk statements are correct?"
+  },
+  {
+    "t": 2383.277,
+    "band": 3,
+    "line_id": "N157e",
+    "word": "One",
+    "what": "Answer"
+  },
+  {
+    "t": 2391.037,
+    "band": 3,
+    "line_id": "N157f",
+    "word": "Question",
+    "what": "NOT inside Basel operational risk?"
+  },
+  {
+    "t": 2412.897,
+    "band": 3,
+    "line_id": "N157g",
+    "word": "Damage",
+    "what": "Answer"
+  },
+  {
+    "t": 2423.197,
+    "band": 3,
+    "line_id": "N157h",
+    "word": "Question",
+    "what": "40 branches fail (no study) + global recession hits book:"
+  },
+  {
+    "t": 2445.357,
+    "band": 3,
+    "line_id": "N157i",
+    "word": "Strategic",
+    "what": "Answer"
+  },
+  {
+    "t": 2457.377,
+    "band": 3,
+    "line_id": "N157j",
+    "word": "Question",
+    "what": "Swap fails week early; spot INR paid before USD arrives:"
+  },
+  {
+    "t": 2479.577,
+    "band": 3,
+    "line_id": "N157k",
+    "word": "Pre-settlement,",
+    "what": "Answer"
+  },
+  {
+    "t": 2485.677,
+    "band": 3,
+    "line_id": "N157l",
+    "word": "Question",
+    "what": "Which book-classification statements are correct?"
+  },
+  {
+    "t": 2511.397,
+    "band": 3,
+    "line_id": "N157m",
+    "word": "Statements",
+    "what": "Answer"
+  },
+  {
+    "t": 2516.797,
+    "band": 3,
+    "line_id": "N158",
+    "word": "Now",
+    "what": "Closing Map · 6 Branches"
+  },
+  {
+    "t": 2532.857,
+    "band": 3,
+    "line_id": "N159",
+    "word": "Expected",
+    "what": "Branch 1 Revealed"
+  },
+  {
+    "t": 2549.332,
+    "band": 3,
+    "line_id": "N160",
+    "word": "Default,",
+    "what": "Branch 2 Revealed"
+  },
+  {
+    "t": 2565.637,
+    "band": 3,
+    "line_id": "N161",
+    "word": "Market",
+    "what": "Branch 3 Revealed"
+  },
+  {
+    "t": 2585.397,
+    "band": 3,
+    "line_id": "N161a",
+    "word": "Gap,",
+    "what": "Branch 4 Revealed"
+  },
+  {
+    "t": 2607.097,
+    "band": 3,
+    "line_id": "N162",
+    "word": "Processes,",
+    "what": "Branch 5 Revealed"
+  },
+  {
+    "t": 2627.977,
+    "band": 3,
+    "line_id": "N163",
+    "word": "Intention",
+    "what": "Full Class Mind Map"
+  },
+  {
+    "t": 2643.517,
+    "band": 3,
+    "line_id": "N164",
+    "word": "So",
+    "what": "Full Class Mind Map"
+  },
+  {
+    "t": 2655.037,
+    "band": 3,
+    "line_id": "N165",
+    "word": "You",
+    "what": "Full Class Mind Map"
+  },
+  {
+    "t": 2668.817,
+    "band": 3,
+    "line_id": "N166",
+    "word": "If",
+    "what": "Sketch Tonight · 2 Min"
+  },
+  {
+    "t": 2679.937,
+    "band": 3,
+    "line_id": "N167",
+    "word": "And",
+    "what": "Who manages risk?"
+  },
+  {
+    "t": 2689.977,
+    "band": 3,
+    "line_id": "N168",
+    "word": "That's",
+    "what": "OfficerOS"
+  }
+]
