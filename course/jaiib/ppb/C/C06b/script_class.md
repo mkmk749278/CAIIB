@@ -18,7 +18,7 @@ N002 · It is a phone with real buttons. There is a message on it, a row of lett
 
 > 1 C: "Homework: a benefit by SMS on a simple phone → how is it used?"
 
-N003 · We shall read it to him. But first Gowri must finish something. It is the first of the month, and the machine is paying half the town.
+N003 · We shall read it to him. But first our manager Gowri must finish something. It is the first of the month, and the machine is paying half the town.
 
 > 1 C: "First: payments in thousands"
 

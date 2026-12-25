@@ -18,7 +18,7 @@ N002 · He is Rudresh, he has a bakery behind the bus stand, and he smells of ca
 
 > 1 C: "Rudresh, bakery · wants Rs 8 lakh for an oven"
 
-N003 · Keerthana looks at his honest face and would like to say yes at once. Gowri puts a hand on her arm. Whose money is it, that you want to give him?
+N003 · Keerthana looks at his honest face and would like to say yes at once. Our manager Gowri puts a hand on her arm. Whose money is it, that you want to give him?
 
 > 1 C: "Whose money is it?"
 

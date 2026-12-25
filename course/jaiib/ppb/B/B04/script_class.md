@@ -240,7 +240,7 @@ N054 · No. It stays alone.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper. One. How many parts does the M-C-L-R have?
+N055 · Five from the paper. One. How many parts has the M-C-L-R?
 
 > 1 C: "1. MCLR: components?" · H: 4 s
 
@@ -306,7 +306,7 @@ N070 · Rudresh does the sum himself, on a paper bag. RBI's rate is six, that is
 
 > 1 M: centre "B04: the price of a loan" · "Rate = benchmark + spread (mark-up + risk premium)" · "BPLR 2003 → base rate July 2010 (floor) → MCLR April 2016 → external Oct 2019" · "MCLR: internal, 4 parts, 5 tenors, monthly" · "External: repo, 3 or 6-month T-bill, FBIL · retail, MSME floating · reset 3 months" · "Exempt: own deposit, staff · not gold loans" · "Monthly rests, farm yearly / crop · penal charge, never compounded"
 
-N071 · He is content. But Mrs D'Souza calls, and she wants more. Eleven hundred crore, all from our bank. Gowri says no before she has finished. Why can a bank be too small for a customer?
+N071 · He is content. But Mrs D'Souza calls, and she wants more. Eleven hundred crore, all from our bank. Our manager Gowri says no before she has finished. Why can a bank be too small for a customer?
 
 > 1 C: "Homework: why may a bank say no to a very good customer who wants very much?"
 

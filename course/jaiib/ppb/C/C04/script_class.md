@@ -352,6 +352,6 @@ N081 · The customer draws five hundred. It is his sixth time this month. The ma
 
 > 1 C: "Homework: the sixth time at the ATM in one month → what happens?"
 
-N082 · Annappa has a note under his chair: machine empty, call Gowri. He hopes that he will not need it.
+N082 · Annappa has a note under his chair: machine empty, call our manager Gowri. He hopes that he will not need it.
 
 > 1 C: "Next: free use, charges, and an empty machine"

@@ -196,7 +196,7 @@ N044 · Permissioned.
 
 ## A computer that one rents
 
-N045 · Our computer room needs a new cooling, forty lakh. Gowri asks, why do we not rent?
+N045 · Our computer room needs a new cooling, forty lakh. Our manager Gowri asks, why do we not rent?
 
 > 1 C: "Rent instead of buy"
 

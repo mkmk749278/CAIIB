@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · A calendar lies on Gowri's desk at Kadamba Bank in Hosapete, and she has drawn a red circle on it. Come round to her side and count with us, because today every single day matters.
+N001 · A calendar lies on the desk of our manager Gowri at Kadamba Bank in Hosapete, and she has drawn a red circle on it. Come round to her side and count with us, because today every single day matters.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

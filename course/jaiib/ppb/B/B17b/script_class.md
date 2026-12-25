@@ -100,7 +100,7 @@ N021 · Behind Jayaraj waits his cousin Selvam. He has a bill too, for two lakh,
 
 > 1 C: "Bill Rs 2 lakh on a friend"
 
-N022 · Gowri asks one question. What did you sell him? Selvam looks at his shoes. Nothing. He signed it for me, because I need money.
+N022 · Our manager Gowri asks one question. What did you sell him? Selvam looks at his shoes. Nothing. He signed it for me, because I need money.
 
 > 1 C: "No goods, no service behind it"
 

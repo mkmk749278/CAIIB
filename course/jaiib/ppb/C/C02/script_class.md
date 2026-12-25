@@ -116,7 +116,7 @@ N025 · In the cupboard there are flat boxes with many holes. Three of them look
 
 > 1 C: "HUB · SWITCH · ROUTER (asked over 40 times)"
 
-N026 · The oldest one is the hub. You send a letter for Gowri into it, and it copies the letter and throws it to all.
+N026 · The oldest one is the hub. You send a letter for our manager Gowri into it, and it copies the letter and throws it to all.
 
 > 1 C: "HUB: sends every signal to ALL ports (broadcast)"
 

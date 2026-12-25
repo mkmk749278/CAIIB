@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Ruth has not slept, one can see that. She stands at Gowri's desk with a letter from a university in Rotterdam, and you move your chair a little, so that she can sit.
+N001 · Ruth has not slept, one can see that. She stands at the desk of our manager Gowri with a letter from a university in Rotterdam, and you move your chair a little, so that she can sit.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 

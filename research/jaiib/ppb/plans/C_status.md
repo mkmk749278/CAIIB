@@ -15,7 +15,8 @@ Plans: `PLAN_C*.md`. **This file wins over the plans.** Machine check (`make_pla
 | C06 Law, clearing, NEFT, RTGS | written | | C06b NACH, e-RUPI, citizen apps | written |
 | C07 NPCI, IMPS (split 25 Dec) | written | | C07b UPI | written |
 | C08 Digital rupee, crypto, sandbox | written | | C08b AI, blockchain, cloud, wearables | written |
-| C10 What attackers do to machines | 1-3 | | C10b What attackers do to people, and the controls | 4-7 of C10 |
+| C09 Data of a bank (split 25 Dec) | written | | C09b Consent, open banking, fintech | written |
+| C10 Tricks on people (order changed 25 Dec: people first) | written | | C10b Attacks on machines, controls | written |
 | C11 Audit, security committees, cryptography | 1-4 | | C11b Disaster recovery, IT Act, incidents | 5-8 of C11 |
 
 All others stay one class (18 in Module C). A revision class (CR) comes from the finished scripts. The case, round and homework of a split class are written new for its half.

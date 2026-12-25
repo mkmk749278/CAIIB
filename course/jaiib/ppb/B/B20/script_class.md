@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Eight sheets of paper hang on a string across the hall of Kadamba Bank in Hosapete, like washing. Duck your head. Gowri has written one word on each, and we will put a number under every word.
+N001 · Eight sheets of paper hang on a string across the hall of Kadamba Bank in Hosapete, like washing. Duck your head. Our manager Gowri has written one word on each, and we will put a number under every word.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

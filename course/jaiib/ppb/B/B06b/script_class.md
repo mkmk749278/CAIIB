@@ -78,7 +78,7 @@ N016 · But sometimes a customer only asks us to fetch his goods, without any lo
 
 ## Not every receipt
 
-N017 · Back to the maize. Gowri asks four questions, before she says yes.
+N017 · Back to the maize. Our manager Gowri asks four questions, before she says yes.
 
 > 1 C: "WAREHOUSE RECEIPT: 4 checks"
 

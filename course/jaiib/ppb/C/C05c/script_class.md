@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · You have never seen Gowri run. Now she runs. Vidya's card must be blocked, before the next message comes, and you hold the telephone while she types.
+N001 · You have never seen our manager Gowri run. Now she runs. Vidya's card must be blocked, before the next message comes, and you hold the telephone while she types.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 

@@ -32,7 +32,7 @@ N005 · Then the sanction, that is our yes, with the papers. And at the end the 
 
 > 1 C: "STAGE 3: SANCTION and documents · STAGE 4: DISBURSEMENT and MONITORING"
 
-N006 · We are at the second one. Here Gowri asks four questions about the cups.
+N006 · We are at the second one. Here our manager Gowri asks four questions about the cups.
 
 > 1 C: "Four tests of appraisal"
 

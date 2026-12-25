@@ -104,7 +104,7 @@ N022 · Then Lingaraju comes in, the tailor, and he is proud. I have digital mon
 
 > 1 C: "Bitcoin"
 
-N023 · Gowri asks him the question of today. Who owes it to you?
+N023 · Our manager Gowri asks him the question of today. Who owes it to you?
 
 > 1 C: "Who owes it to you?"
 

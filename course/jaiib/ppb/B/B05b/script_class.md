@@ -98,7 +98,7 @@ N021 · Ninety thousand.
 
 > 1 C: "15 % = Rs 90,000"
 
-N022 · Her father looks at the floor. Then Gowri says, does she have a scholarship? She does. That counts as her part. And it need not all be there on the first day, she brings it year by year.
+N022 · Her father looks at the floor. Then our manager Gowri says, does she have a scholarship? She does. That counts as her part. And it need not all be there on the first day, she brings it year by year.
 
 > 1 C: "SCHOLARSHIP counts as margin · brought in step by step, with each payment"
 

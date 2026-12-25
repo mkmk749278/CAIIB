@@ -1,6 +1,6 @@
 # C01b · "One Zero Too Many" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C01 (a transaction in CBS, end of day, files, access controls)
+- Status: **c2 LOCKED (25 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.2 to C2.10 (transactions, EOD / BOD, passwords, files, logical access, security, roles).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Somashekhar (tyre shop), Pampapati (retired clerk). Case: Bakhla Commercial Bank, Kuhi: Yogita, Raghunath, Ashfaq.
@@ -44,7 +44,7 @@ N008 · Now it is right, and Gowri agrees. In the same moment it stands in Somas
 
 > 1 C: "Stage 3: POSTED to the account and the GENERAL LEDGER (GL)"
 
-N009 · Always on two sides. What comes in here must go out there. A one-sided entry the system does not take.
+N009 · Always on two sides. What comes in here must go out there. The system does not accept a one-sided entry.
 
 > 1 C: "DOUBLE ENTRY: debits = credits, or no posting"
 
@@ -92,7 +92,7 @@ N019 · First the branch cleans its own house. Is something still waiting that n
 
 > 1 C: "Branch check 1: no pending transactions"
 
-N020 · Is the cash in the drawer as much as the screen says? Are the waiting-room accounts empty?
+N020 · Is the cash in the drawer as much as the screen says? Are the suspense accounts empty, where money only waits for its right place?
 
 > 1 C: "Branch check 2: physical cash = system cash · 3: suspense and office accounts reconciled"
 
@@ -100,7 +100,7 @@ N021 · Only when all branches are clean, does the data centre begin its night w
 
 > 1 C: "One pending entry can delay the bank-wide EOD"
 
-N022 · At night it counts the interest of each account. It looks who has become overdue. It takes the charges, and it makes a copy of everything.
+N022 · At night it calculates the interest of each account. It looks who has become overdue. It takes the charges, and it makes a copy of everything.
 
 > 1 C: "Data centre at night: INTEREST · overdue days / NPA · CHARGES · trial balance · BACKUP"
 
@@ -112,7 +112,7 @@ N024 · And on Gowri's table lies a list of everything that was unusual yesterda
 
 > 1 C: "EXCEPTIONAL TRANSACTIONS REPORT (ETR): checked daily"
 
-N025 · Now the paper likes this case. The light goes out in the middle of the End of Day. Charges are not taken, reports are missing. What should the manager do the next morning?
+N025 · Now the paper likes this case. The power goes out in the middle of the End of Day. Charges are not taken, reports are missing. What should the manager do the next morning?
 
 > 1 C: "Power cut during EOD, jobs incomplete → next morning?"
 
@@ -130,7 +130,7 @@ N028 · No. First it must be authorised or cancelled.
 
 ## Three drawers
 
-N029 · Pampapati shakes his head. But where does the machine know from that a senior citizen gets half a per cent more? Good question. Think of three drawers.
+N029 · Pampapati shakes his head. But how does the machine know that a senior citizen gets half a per cent more? Good question. Think of three drawers.
 
 > 1 C: "Where do the rules come from?"
 
@@ -230,7 +230,7 @@ N052 · Old Pampapati had every sum looked at by a head clerk. Today banks did n
 
 > 1 C: "Work itself is planned anew"
 
-N053 · That is business process re-engineering. New ways of work that fit the new machines, for the good of the customer. It does not mean, to do the old handwork again.
+N053 · That is business process re-engineering. New ways of work that fit the new machines, for the good of the customer. It does not mean doing the same old manual work on a computer.
 
 > 1 C: "BUSINESS PROCESS RE-ENGINEERING (BPR): processes fitted to new technology, more value for the customer · NOT traditional manual work"
 

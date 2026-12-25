@@ -150,7 +150,7 @@ N033 · None.
 
 ## The other children
 
-N034 · The rice is served. Gowri counts on her fingers what else this family has made. You have met many of them already.
+N034 · The rice is served. Our manager Gowri counts on her fingers what else this family has made. You have met many of them already.
 
 > 1 C: "The NPCI family"
 

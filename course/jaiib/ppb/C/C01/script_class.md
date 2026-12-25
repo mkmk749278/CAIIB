@@ -24,7 +24,7 @@ N003 · No. It is not in this room at all. How it moved out of this room, that i
 
 ## A book as heavy as a child
 
-N004 · On the bench sits Pampapati. He was a clerk here until nineteen ninety-two, and he comes for the cool air. In my time, he says, the lights could go off as they liked.
+N004 · On the bench sits Pampapati. He was a clerk here until nineteen ninety-two, and he comes for the cool air. In my time, he says, the power could go off as it liked.
 
 > 1 C: "Pampapati, retired clerk"
 
@@ -124,7 +124,7 @@ N027 · The other one turns it back, for the computer. That is the inverter.
 
 > 1 C: "2. INVERTER: DC → AC"
 
-N028 · There are three kinds. The simple one sleeps, and wakes up when the light goes. That takes the blink of an eye. It is the offline U-P-S.
+N028 · There are three kinds. The simple one sleeps, and wakes up when the power fails. That takes the blink of an eye. It is the offline U-P-S.
 
 > 1 C: "OFFLINE (standby): switches to battery, a few milliseconds' gap"
 
@@ -154,7 +154,7 @@ N034 · The inverter.
 
 ## One heart for all branches
 
-N035 · The light is back, everybody says ah, and Keerthana types on. Where does it go, what she types? Into another city, to our data centre.
+N035 · The power is back, everybody says ah, and Keerthana types on. Where does it go, what she types? Into another city, to our data centre.
 
 > 1 C: "DATA CENTRE (DC): the live central computers"
 
@@ -204,7 +204,7 @@ N046 · He has one number for all his accounts, the customer number. So we see h
 
 > 1 C: "ONE CUSTOMER VIEW: Customer Information File (CIF)"
 
-N047 · The interest counts itself at night. A new kind of deposit is opened in one evening, for all branches.
+N047 · The interest is calculated by itself at night. A new kind of deposit is opened in one evening, for all branches.
 
 > 1 C: "Automatic INTEREST · new PRODUCTS launched centrally"
 
@@ -244,7 +244,7 @@ N056 · Adobe. It makes programs for pictures and P-D-F files.
 
 > 1 C: "Adobe"
 
-N057 · Of these three, which one does core banking not do: pay out a loan, sort the e-mails, or count the interest?
+N057 · Of these three, which one does core banking not do: pay out a loan, sort the e-mails, or calculate the interest?
 
 > 1 C: "Loan disbursal · e-mails · interest → not CBS?" · H: 5 s
 
@@ -254,7 +254,7 @@ N058 · Sort the e-mails.
 
 ## Samudrapur, Kolar Commercial Bank
 
-N059 · In another town the light stays on, but the questions are the same. In Samudrapur, Meenal at Kolar Commercial Bank must explain her work to a school class.
+N059 · In another town the power stays on, but the questions are the same. In Samudrapur, Meenal at Kolar Commercial Bank must explain her work to a school class.
 
 > 1 C: "Case: Kolar Commercial Bank, Samudrapur · Meenal"
 
@@ -286,7 +286,7 @@ N066 · And a girl asks what the humming box does. In one sentence?
 
 > 1 C: "Q4. UPS: purpose?" · H: 7 s
 
-N067 · It gives clean current when the light goes, so that no payment is spoiled.
+N067 · It gives clean current when the power fails, so that no payment is spoiled.
 
 > 1 C: "Backup + clean power"
 

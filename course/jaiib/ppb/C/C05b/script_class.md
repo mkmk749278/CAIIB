@@ -112,7 +112,7 @@ N024 · No. Other companies may too.
 
 ## The big wallet
 
-N025 · Gowri says, then show your papers now, and you have peace. With full papers it becomes a full-K-Y-C one.
+N025 · Our manager Gowri says, then show your papers now, and you have peace. With full papers it becomes a full-K-Y-C one.
 
 > 1 C: "FULL-KYC PPI"
 

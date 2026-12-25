@@ -1,6 +1,6 @@
 # B26b · "A Mill for Kariyamma" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B26 (group loans under DAY-NRLM, default, joint liability groups); last class of Module B before its revision
+- Status: **c2 LOCKED (25 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B20.4, B20.5 (SHG finance, limits, default).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Kariyamma and Yellamma, Yellamma's husband. Case: Nand Commercial Bank, Bhiwapur: Prabhakar, Girijabai, Sarubai.
@@ -40,7 +40,7 @@ N007 · Everything that the group owns together is called its corpus. The saving
 
 > 1 C: "CORPUS = own savings + revolving fund + interest earned"
 
-N008 · Keep that word. The bank will count with it.
+N008 · Keep that word. The bank will use it to work out the limit.
 
 > 1 C: "Corpus → basis of the loan"
 
@@ -138,7 +138,7 @@ N030 · He may not. For loans up to ten lakh there is no collateral, no margin, 
 
 > 1 C: "Up to Rs 10 LAKH: no collateral · no margin · NO LIEN on the savings account"
 
-N031 · A lien would mean that we hold their money fast. And it is just this money that they lend to each other.
+N031 · A lien would mean that we lock their savings. And it is just this money that they lend to each other.
 
 > 1 C: "Lien = the bank holds the money back"
 
@@ -154,7 +154,7 @@ N034 · Fourteen thousand rupees.
 
 > 1 C: "Rs 14,000"
 
-N035 · In older questions you may meet four per cent. At that time one got three per cent back if one paid in time.
+N035 · In older questions you may meet four per cent. At that time a group got three per cent back if it paid in time.
 
 > 1 C: "Old: 7 % − 3 % for prompt repayment = 4 %"
 
@@ -202,7 +202,7 @@ N045 · There each one takes his own loan. But all stand for each other. If one 
 
 > 1 C: "Individual loans · each guarantees the others"
 
-N046 · So hold them apart. In a self help group they save first, and the group borrows. In a joint liability group they borrow at once, each for himself.
+N046 · So do not mix them up. In a self help group they save first, and the group borrows. In a joint liability group they borrow at once, each for himself.
 
 > 1 C: "SHG: 10-20, saves first, group borrows · JLG: 4-10, borrows individually"
 

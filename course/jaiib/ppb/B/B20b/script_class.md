@@ -138,7 +138,7 @@ N030 · The priority certificate.
 
 ## The map of India
 
-N031 · Then Gowri unrolls a map. In some districts there are many banks and much credit. In others a farmer walks for a day to find one.
+N031 · Then our manager Gowri unrolls a map. In some districts there are many banks and much credit. In others a farmer walks for a day to find one.
 
 > 1 C: "Credit is uneven between districts"
 

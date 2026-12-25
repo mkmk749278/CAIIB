@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Take off your shoes, we are going into the field. Nagappa walks in front, then Gowri, then Keerthana from Kadamba Bank with a notebook, and the mud of Hosapete is warm.
+N001 · Take off your shoes, we are going into the field. Nagappa walks in front, then our manager Gowri, then Keerthana from Kadamba Bank with a notebook, and the mud of Hosapete is warm.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

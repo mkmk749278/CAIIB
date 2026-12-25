@@ -78,7 +78,7 @@ N016 · The same if he types the wrong secret number. It costs nothing.
 
 > 1 C: "NOT counted: invalid PIN"
 
-N017 · Gowri looks again. Of his six turns, one had failed. So he had only five, and he gets his twenty-three rupees back.
+N017 · Our manager Gowri looks again. Of his six turns, one had failed. So he had only five, and he gets his twenty-three rupees back.
 
 > 1 C: "6 − 1 failed = 5 → free"
 

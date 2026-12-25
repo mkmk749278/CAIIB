@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Somebody is singing at the counter of Kadamba Bank in Hosapete, and it is only eleven in the morning. It is Somappa, who owns a brick kiln. He would like to sign a loan. He would like to sign anything.
+N001 · Somebody is singing at the counter of Kadamba Bank in Hosapete, and he can hardly stand. He is drunk, at eleven in the morning. It is Somappa, who owns a brick kiln. He would like to sign a loan. He would like to sign anything.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -72,7 +72,7 @@ N015 · Some websites say voidable, that means, it is good until he objects. Tak
 
 > 1 C: "Trap: "voidable" ✗"
 
-N016 · And with a child it is the same, void from the first day. But who sold food or clothes to the child is paid out of the child's own property.
+N016 · And with a child it is the same, void from the first day. But whoever sold the child what it needs, like food or clothes, is paid out of the child's own property.
 
 > 1 C: "MINOR: void ab initio · necessaries: from the minor's PROPERTY (s. 68)"
 
@@ -94,7 +94,7 @@ N020 · So agency is the second. Kashamma's brother goes to the market for her a
 
 > 1 C: "Contract of AGENCY, s. 182"
 
-N021 · The law begins with it in Section one hundred and eighty-two. He is the agent. She is the principal. And the buyer is the third person.
+N021 · In the Contract Act agency begins in Section one hundred and eighty-two. He is the agent. She is the principal. And the buyer is the third person.
 
 > 1 C: "AGENT acts for the PRINCIPAL with THIRD PERSONS"
 
@@ -102,7 +102,7 @@ N022 · Must she pay him for that? No. An agency is valid without any considerat
 
 > 1 C: "s. 185: NO consideration needed to create an agency"
 
-N023 · And where do you find an agent in our hall? Look at Keerthana. A customer gives her a cheque of another bank, and she collects the money for him. At this moment the bank is his agent.
+N023 · And where do you find an agent in our branch? Look at Keerthana at the counter. A customer gives her a cheque of another bank, and she collects the money for him. At this moment the bank is his agent.
 
 > 1 C: "Bank as AGENT: collecting cheques and bills, standing instructions, buying / selling securities"
 
@@ -118,13 +118,13 @@ N026 · She must. He acted in good faith, on her word. So she pays him back what
 
 > 1 C: "s. 223: PRINCIPAL indemnifies the agent who acted in GOOD FAITH"
 
-N027 · And for all that he does lawfully inside his job, Section two hundred and twenty-two says the same.
+N027 · And for every lawful act that he does as part of his job, Section two hundred and twenty-two says the same. The principal must make good what it cost him.
 
 > 1 C: "s. 222: consequences of all LAWFUL acts within authority"
 
 ## Somebody keeps your thing
 
-N028 · Back to the bangles in the safe. Whose are they now?
+N028 · Now to the third kind of contract, bailment. Go back to the bangles in the safe. Whose are they now?
 
 > 1 C: "Who owns the pledged bangles?" · H: 4 s
 
@@ -152,7 +152,7 @@ N034 · If he pledges this paper, it is as if the onions lay in our safe. Thank 
 
 > 1 C: "Pledge of the receipt = CONSTRUCTIVE possession"
 
-N035 · Such a loan can count as farm credit, up to ninety lakh rupees on a negotiable receipt from an official warehouse, and up to sixty lakh on an ordinary one.
+N035 · Such a loan can count as farm credit, up to ninety lakh rupees on a negotiable receipt from an official warehouse, that is one which can be passed on to a buyer. On an ordinary receipt it is up to sixty lakh.
 
 > 1 C: "Priority sector: up to Rs 90 lakh against NWR / e-NWR · Rs 60 lakh against others · max 12 months"
 
@@ -236,7 +236,7 @@ N054 · One hundred and forty-eight, and one hundred and eighty-two.
 
 > 1 C: "148 · 182"
 
-N055 · Five. A sale, a pledge, a safe custody. Which one is no bailment?
+N055 · Five. A sale, a pledge, or safe custody. Which one is not a bailment?
 
 > 1 C: "5. No bailment: sale · pledge · safe custody" · H: 4 s
 
@@ -266,7 +266,7 @@ N061 · Kashamma has listened to all of it. So if I say yes and you say yes, we 
 
 > 1 M: centre "B08: contract, agency, bailment" · "Contract: s. 2(h), s. 10: offer + acceptance, free consent, competent, consideration, lawful object · writing not needed" · "Void: minor, drunk · minor's necessaries from property" · "Agency s. 182: no consideration s. 185, principal indemnifies s. 222–223" · "Bailment s. 148: bailor, bailee, prudent care s. 151, possession only" · "No consideration: love and affection s. 25(1), agency"
 
-N062 · Tomorrow Somappa will come back, sober, and he wants eight lakh. Gowri will put a whole heap of papers in front of him. One of them must have a stamp. When do we put it on: before he signs, or can it wait until next week?
+N062 · Tomorrow Somappa will come back, sober, and he wants eight lakh. Our manager Gowri will put a whole heap of papers in front of him. One of them must have a stamp. When do we put it on: before he signs, or can it wait until next week?
 
 > 1 C: "Homework: loan paper → stamp before signing, or later?"
 
