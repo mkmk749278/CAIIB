@@ -39,7 +39,7 @@ N007 · What's in it? What kinds of shares there are. How long the clock's runni
 N008 · In GIFT City the sponsor must show beforehand that he means it, with money of his own. Ten million dollars, or two and a half percent of the issue. Whichever's less. Say he wants to collect two hundred million. How much is it?
 > 2 B: "GIFT CITY, before the IPO: 10 million dollars or 2.5% of the issue, the LOWER · issue 200 million → ?" · H: 9 s
 
-N009 · Two and a half percent of two hundred are five. Less than ten. So five million.
+N009 · Two and a half percent of two hundred is five. Less than ten. So five million dollars.
 > 2 B: "200 × 2.5% = 5 < 10 → 5 MILLION DOLLARS"
 
 
@@ -57,7 +57,7 @@ N012 · The money comes in, and on the same day it goes into the locked account.
 N013 · So what are the two important steps after it's been founded? Collect the money and lock it away. And then?
 > 3 C: "2 KEY STEPS after formation: 1 IPO + money into TRUST · 2 = ?" · H: 5 s
 
-N014 · Look for a firm, and join with it. That came three times, in just these words.
+N014 · Look for a firm, and join with it. That came three times, in just these words. And one rule goes with it. In the offer paper he must declare that he hasn't chosen a firm yet.
 > 3 C: "2 FIND a TARGET and merge"
 
 N015 · In GIFT City there are numbers for the listing. It must collect at least fifty million dollars. Whoever takes part does so with at least a hundred thousand. So for whom's that made, for you and me?
@@ -70,7 +70,7 @@ N017 · The sale's open for at least one working day, and for ten at most. And f
 > 3 C: "open 1 to 10 WORKING DAYS · offer within 12 MONTHS of the authority's observations · allotment and refunds in 8 working days"
 
 N018 · How much at least from one buyer? How long's it open at most?
-> 3 C: "one application ≥ ? · open ≤ ?" · H: 5 s
+> 3 C: "one application ≥ ? · open ≤ ?" · H: 8 s
 
 N019 · A hundred thousand dollars. Ten working days.
 > 3 C: "100,000 dollars · 10 working days"
@@ -93,7 +93,7 @@ N023 · Long past the search. That's why his voice is so friendly.
 N024 · Now the great question. How long does a SPAC have? The choices are six months, twelve months, eighteen to twenty-four months, five years.
 > 4 C: "TIME to complete the merger: 6 / 12 / 18 to 24 MONTHS / 5 years ?" · H: 5 s
 
-N025 · Eighteen to twenty-four. In GIFT City it's what stands in the offer paper, thirty-six at the very most.
+N025 · Eighteen to twenty-four. In GIFT City it's the time that's written in the offer paper, thirty-six months at the very most.
 > 4 C: "18 to 24 MONTHS ( US practice ) · GIFT CITY: as disclosed, ≤ 36 MONTHS"
 
 N026 · And a sentence that came three times. A SPAC is taken off the exchange if it hasn't bought anything within one year. Right or wrong?
@@ -135,7 +135,7 @@ N035 · And if he finds nobody? Then the last day comes. What happens? He pays a
 N036 · The box is opened, and everybody gets his part, with the interest. The company's dissolved, and it's taken off the exchange.
 > 6 C: "TRUST paid out: principal + INTEREST, to PUBLIC holders · company dissolved, delisted"
 
-N037 · Who goes away empty-handed? The sponsor with his cheap shares. The tickets. And the bank that was still waiting for the rest of its fee.
+N037 · Who goes away empty-handed? The sponsor with his cheap shares. The holders of the warrants, the tickets. And the bank that was still waiting for the rest of its fee.
 > 6 C: "ZERO: sponsor's shares · WARRANTS · bank's DEFERRED fee"
 
 N038 · Can he stretch the time? Only if the shareholders agree. And whoever doesn't want to wait may take his money at that point, too.
@@ -144,10 +144,10 @@ N038 · Can he stretch the time? Only if the shareholders agree. And whoever doe
 N039 · So what's Mr. Whitcombe afraid of?
 > 6 C: "month 19 of 24: he fears ?" · H: 5 s
 
-N040 · That in five months his fifth is worth nothing.
+N040 · That in five months his fifth of the shares is worth nothing.
 > 6 C: "losing his whole PROMOTE"
 
-N041 · And one name from the ordinary listing comes in here, although it doesn't belong here at all. The green shoe. If many more want shares than there are, the bank may sell up to fifteen percent more. We'll look at that once more at the end.
+N041 · And one name from ordinary share sales comes up in this chapter, although it doesn't belong here. The green shoe. If many more want shares than there are, the bank may sell up to fifteen percent more. We'll look at that once more at the end.
 > 6 C: "GREEN SHOE: option to sell up to 15% MORE shares in an IPO · ✗ not "selling before the listing""
 
 

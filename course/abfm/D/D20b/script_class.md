@@ -48,7 +48,7 @@ N010 · Now a sum. The branch has collected eighty crore in green deposits. Sixt
 N011 · Eighteen crore. May the bank buy shares with it meanwhile?
 > 2 B: "₹18 crore not yet allocated → buy SHARES?" · H: 4 s
 
-N012 · No. Only quite safe papers, level one, that it can turn into money at once, for a year at most.
+N012 · No. Only very safe papers, level one, that it can turn into money at once, and for a year at most.
 > 2 C: "park only in LEVEL 1 liquid assets · original term ≤ 1 YEAR"
 
 N013 · Collected eighty, lent sixty-two, waiting eighteen. That's what the bank has to publish. A minus B is C.
@@ -69,14 +69,14 @@ N016 · Chronic.
 N017 · The second way's quieter. It's called transition risk, because the world is changing over. No drop of water, no storm. But the State puts a tax on coal. A firm with old boilers can't bear it. Or everybody buys electric scooters, and the garage closes.
 > 3 C: "2 TRANSITION RISK: new LAW, carbon TAX, new TECHNOLOGY, changed taste"
 
-N018 · And a coal plant that nobody needs any more, although it could still run for twenty years, is a stranded asset. Which of the two ways did that to it, the weather or the change?
+N018 · And there's a word for a plant that could still run for twenty years, but nobody needs it any more. A stranded asset. A coal plant closes because of a new tax. Which way did that to it, the first or the second?
 > 3 C: "STRANDED ASSET: still works, but worth nothing now → PHYSICAL or TRANSITION?" · H: 5 s
 
-N019 · The change. There it lies, like a ship on the sand.
+N019 · The second one, the change. There it lies, like a ship on the sand.
 > 3 C: "TRANSITION"
 
-N020 · Sort them. A cyclone. A tax on smoke. Less rain every year. A new battery that makes the old ones worthless.
-> 3 C: "cyclone · smoke tax · less rain every year · new battery → PHYSICAL or TRANSITION?" · H: 10 s
+N020 · Sort them, first way or second way. A cyclone. A tax on smoke. Less rain every year. And a new battery that makes the old ones worthless.
+> 3 C: "cyclone · smoke tax · less rain every year · new battery → PHYSICAL or TRANSITION?" · H: 13 s
 
 N021 · Physical, transition, physical, transition.
 > 3 C: "PHYSICAL · TRANSITION · PHYSICAL · TRANSITION"
@@ -90,25 +90,25 @@ N023 · Everybody wants his deposit back after the flood. Which door's that?
 N024 · Liquidity.
 > 3 C: "LIQUIDITY"
 
-N025 · There are two directions, too. What does the climate do to the firm? And what does the firm do to the climate? Whoever looks at both, looks double.
+N025 · There are two directions, too. What does the climate do to the firm? And what does the firm do to the climate? If you look at both, that's double materiality.
 > 3 C: "DOUBLE MATERIALITY: climate → FIRM + FIRM → climate"
 
 
 ## A lie with a leaf
 
-N026 · And if a bank tells the aunt, it's all for sun, and lends it for a car park? You know the word from the class about the standards.
+N026 · And if a bank tells the aunt, it's all for sun, and lends it for a car park? It looks green, and it isn't. What's that called?
 > 4 C: ""green", but a car park = ?" · H: 4 s
 
 N027 · Greenwashing. That can cost the bank a fine, a court case, and the aunt.
 > 4 C: "GREENWASHING → fine, court case, lost trust"
 
-N028 · So that the whole thing holds, you need four legs. A list of what's green. Reports that everybody writes in the same way. Papers and guarantees that fit. And somebody from outside who checks. Which leg was missing with the car park?
+N028 · So that the whole thing holds, you need four legs. One, a list of what's green. Two, reports that everybody writes in the same way. Three, bonds, loans and guarantees that fit. Four, somebody from outside who checks. Which leg was missing with the car park?
 > 4 C: "4 LEGS: 1 TAXONOMY · 2 DISCLOSURE · 3 INSTRUMENTS, guarantees · 4 VERIFICATION → car park: which was missing?" · H: 7 s
 
 N029 · The fourth. Nobody checked.
 > 4 C: "4 VERIFICATION"
 
-N030 · Sometimes the State or a foundation takes the first loss on itself, so that others dare to come in. That's called blended finance. Public money, that brings private money along.
+N030 · And if a green project looks too risky for a bank? Sometimes the Government or a foundation takes the first loss on itself, so that others dare to come in. That's called blended finance. Public money, that brings private money along.
 > 4 C: "BLENDED FINANCE: public or gift money takes the first risk → private money follows"
 
 
@@ -237,7 +237,7 @@ N068 · Good. It pays for itself.
 
 ## The letter to the aunt
 
-N069 · In April Swathi writes to the aunt where her money is. In six dryers, near Dindigul. What are the rules for her deposit, the two risks, and the sum with the tonne?
+N069 · And Yazhini's aunt? In April Swathi writes to her where her money is. In six dryers, near Dindigul. What are the rules for her deposit, the two risks, and the sum with the tonne?
 > 8 C: "DEPOSIT: 5 rules? · 2 RISKS? · TONNE = ? ÷ ?" · H: 22 s
 
 N070 · First the money, then the loan. A plan, an outside eye, a yearly report, and a safe place to wait. The weather, and the change. And real cost, divided by tonnes.

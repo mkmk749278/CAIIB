@@ -11,7 +11,7 @@
 
 ## A hand over the telephone
 
-N001 · Say something, whispers Shailaja, he's waiting. Under her hand the dealer from Belagavi is humming a song. Tejas looks at the cost sheet. Eight thousand five hundred per pump, it says. So at seven thousand we lose fifteen hundred on each. Say no.
+N001 · Say something, whispers Shailaja, he's waiting. She holds her hand over the phone, and in it the dealer from Belagavi is humming a song. Tejas looks at the cost sheet. Eight thousand five hundred per pump, it says. So at seven thousand we lose fifteen hundred on each. Say no.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Say yes, says Dattatreya. And eats a groundnut.
@@ -77,8 +77,8 @@ N019 · Four lakh gone. One lakh gained, four lost. So this time?
 N020 · Minus three lakh. No.
 > 3 B: "−₹3,00,000 → REJECT"
 
-N021 · The same price, the same pump. Only the hall was full. What was the lowest price then?
-> 3 C: "Full: 6,000 + 500 + 4,00,000 ÷ 200 = ?" · H: 10 s
+N021 · The same price, the same pump. Only the hall was full. What was the lowest price then? Six thousand five hundred, and each of his two hundred pumps carries its share of the four lakh.
+> 3 C: "Full: 6,000 + 500 + 4,00,000 ÷ 200 = ?" · H: 14 s
 
 N022 · Eight thousand five hundred. The lost four lakh sit on his two hundred pumps, two thousand each.
 > 3 B: "6,000 + 500 + 2,000 = ₹8,500"
@@ -89,11 +89,11 @@ N023 · And one thing that isn't on any sheet. If the old customers hear that he
 
 ## What's gone is gone
 
-N024 · In the corner stands a press which nobody uses. Three years ago it cost nine lakh. We can't give it away, says Shailaja, I paid so much for it.
+N024 · Now to another trap. In the corner stands an old press which nobody uses. Three years ago it cost nine lakh. We can't give it away, says Shailaja, I paid so much for it.
 > 4 S: a dusty press in a corner
 
-N025 · That hurts, but it's spent. No decision of today brings it back. It is a sunk cost. Does it count?
-> 4 C: "Spent three years ago: SUNK COST → relevant?" · H: 5 s
+N025 · That hurts, but it's spent. No decision of today brings it back. It is a sunk cost. How often may such a cost count in a decision, always, sometimes or never?
+> 4 C: "Paid 3 years ago: SUNK COST → counts always / sometimes / never ?" · H: 5 s
 
 N026 · Never.
 > 4 C: "✗ ALWAYS irrelevant · words to watch: PRIOR, ALREADY SPENT, BOOK VALUE"
@@ -134,7 +134,7 @@ N036 · The third.
 N037 · Each pump sits in a casing. Our sheet says, it costs four hundred sixty if we make it. A firm in Hubballi offers it for four hundred twenty. Buy, calls Tejas.
 > 5 C: "MAKE OR BUY: our sheet ₹460 · outside ₹420"
 
-N038 · Slowly. What is in the four hundred sixty? Three hundred eighty for material and wages. Eighty is again a share of the rent, which stays anyway.
+N038 · Slowly. What is in the four hundred sixty? Three hundred eighty for material and wages. Eighty is again a share of the rent, which stays anyway. So, make it or buy it?
 > 5 C: "460 = 380 avoidable + 80 fixed share that continues → make or buy?" · H: 8 s
 
 N039 · Make it. Three hundred eighty against four hundred twenty.
@@ -152,7 +152,7 @@ N042 · He wants to be praised for it. Nobody does it.
 
 ## When something is scarce
 
-N043 · The big lathe runs only so many hours. The solar pump leaves four thousand, but it needs five hours on it. The hand pump leaves just one thousand, and needs one hour. Which one first?
+N043 · And now something is short. The big lathe runs only so many hours. The solar pump leaves four thousand, but it needs five hours on it. The hand pump leaves just one thousand, and needs one hour. Which one first?
 > 6 C: "Solar: 4,000, 5 hours · hand: 1,000, 1 hour → which first, if hours are SCARCE?" · H: 11 s
 
 N044 · The hand pump. A thousand an hour, against eight hundred.
@@ -161,7 +161,7 @@ N044 · The hand pump. A thousand an hour, against eight hundred.
 N045 · So what counts is not the contribution per piece, but the contribution per unit of what is scarce. Hours, steel, sheets.
 > 6 C: "LIMITING (KEY) FACTOR: rank by CONTRIBUTION per unit of the LIMITING FACTOR · ✗ per product"
 
-N046 · A rough spade can be sold for three hundred. Polished, it brings four hundred. Polishing costs sixty. Polish it?
+N046 · One more decision, sell a thing as it is, or work on it further. A rough spade can be sold for three hundred. Polished, it brings four hundred. Polishing costs sixty. Polish it?
 > 6 C: "SELL OR PROCESS FURTHER: 300 → 400 · extra cost 60 → ?" · H: 7 s
 
 N047 · Yes, forty more. What the spade had cost up to that point doesn't matter any more. It's sunk.
@@ -182,7 +182,7 @@ N050 · The firm would be two lakh poorer. So the shop stays.
 N051 · When does one shut something then? When the contribution is smaller than what one saves by shutting.
 > 7 C: "CLOSE only if CONTRIBUTION < AVOIDABLE fixed cost"
 
-N052 · And if somebody is still under the break-even point, but over the shut-down point?
+N052 · And a shop that makes a loss, but still brings in more than you'd save by shutting it? What do you do with it?
 > 7 C: "Below break-even, contribution > avoidable fixed → ?" · H: 5 s
 
 N053 · Carry on, for the time being.

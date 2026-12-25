@@ -59,7 +59,7 @@ N013 · And you can go around. Three months loans, three months cash, three mont
 N014 · And then there is the other way. You learn first, and do it later, away from the work. Off the job.
 > 3 C: "OFF THE JOB: learning BEFORE doing, away from the workplace"
 
-N015 · Lectures, films and seminars, you know them. A case study with a real problem of a real manager. A course on the computer, which you do in the evening, at your own speed, with small tests in it.
+N015 · Lectures, films and seminars, you know them. A case study with a real problem of a real manager. A course on the computer, which you do in the evening, at your own speed, with small tests in it. That is e-learning, or computer-based training.
 > 3 C: "Lectures, films, workshops · CASE STUDY · E-LEARNING / CBT: self-paced, tests inside · computer modelling · PROGRAMMED INSTRUCTION: small units with questions"
 
 N016 · And one has a strange name, and for this reason it is the favourite of the examiner. Vestibule. Imagine that Ranjani puts a real counter into a back room, with a real machine and real files, but without customers. There Akash may make mistakes.

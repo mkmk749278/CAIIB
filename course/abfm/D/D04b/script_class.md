@@ -12,7 +12,7 @@
 
 ## A day when nobody wants to change
 
-N001 · The drawing hangs on the wall now, beside the calendar. Swathi stands in front of it. Suppose the share goes down to three hundred, she says. Nobody'll want to change his paper for two of them. Is the cocoon worth nothing then?
+N001 · The drawing of the convertible bond hangs on the wall now, beside the calendar. Swathi stands in front of it. Suppose the share goes down to three hundred, she says. Nobody'll want to change his bond for two shares. Is the bond worth nothing then?
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · No, says Kabir at once. It still pays interest. So then it's simply a bond, says Swathi. And a bond I can value.
@@ -33,7 +33,7 @@ N005 · Without the right to shares, nobody would give Thulir money for six per 
 N006 · At ten. Six is only what it pays. This is the mistake that's made most often.
 > 2 C: "at 10%, the yield of an ordinary bond of the same firm"
 
-N007 · Now you know this sum from the debentures. Sixty rupees a year, for three years, the factor for that's two point four eight seven. And the thousand at the end, times zero point seven five one.
+N007 · Now you know this sum from the debentures. Sixty rupees a year, for three years, the factor for that's two point four eight seven. And the thousand at the end, times zero point seven five one. What's the plain bond worth?
 > 2 C: "60 × 2.487 + 1,000 × 0.751 = ?" · H: 20 s
 
 N008 · A hundred forty-nine and seven hundred fifty-one. Nine hundred rupees. So the bond alone is worth nine hundred.
@@ -82,10 +82,10 @@ N020 · The shares. The interest takes the rate of a debt, the shares take the r
 > 4 C: "interest: cost of DEBT · shares: cost of EQUITY"
 
 N021 · Let's do it once. A hundred rupees of interest a year, for two years, at ten per cent. What are they worth today, both together?
-> 4 C: "100 ÷ 1.10 + 100 ÷ 1.10 ÷ 1.10 = ?" · H: 14 s
+> 4 C: "100 ÷ 1.10 + 100 ÷ 1.10 ÷ 1.10 = ?" · H: 18 s
 
-N022 · Ninety point nine one and eighty-two point six four. A hundred seventy-three rupees fifty-five. And after two years ten shares, which are expected to cost one hundred forty-four each. Owners want twenty per cent.
-> 4 C: "173.55 · 10 × 144 = 1,440 · ÷ 1.20 ÷ 1.20 = ?" · H: 12 s
+N022 · Ninety point nine one and eighty-two point six four. A hundred seventy-three rupees fifty-five. And after two years you get ten shares, which should then be worth one hundred forty-four each. Owners want twenty per cent. What are they worth today?
+> 4 C: "173.55 · 10 × 144 = 1,440 · ÷ 1.20 ÷ 1.20 = ?" · H: 18 s
 
 N023 · One thousand. And both together?
 > 4 C: "173.55 + 1,000 = ?" · H: 6 s
@@ -126,7 +126,7 @@ N033 · Then nobody changes, and the firm sits there with the debt.
 N034 · The third did risky things. An ordinary lender hates that. He only gets his interest, and if it goes wrong, he loses everything. So he writes twenty conditions into the contract. But somebody who may become an owner, how does he feel about risk?
 > 5 C: "3 RISKY growth: plain lender → many covenants · convertible holder → ?" · H: 6 s
 
-N035 · He may win along, so he's calmer. He asks for fewer conditions. The books call it a smaller quarrel between lenders and owners.
+N035 · He may win along, so he's calmer. He asks for fewer conditions. The books call it less agency conflict between lenders and owners.
 > 5 C: "fewer COVENANTS · less AGENCY CONFLICT"
 
 N036 · And the fourth needed money in steps. A little now, more in two years, when the second factory's built. Which paper brings new money just when things are going well?
@@ -261,7 +261,7 @@ N075 · Above.
 
 ## Beside the calendar
 
-N076 · Look at the drawing once more. Which two pieces does it consist of? What's its floor? What's different if it must turn? And when does the dollar hurt?
+N076 · Think of the drawing once more. Which two pieces does a convertible bond consist of? What's its floor? What's different if it must turn? And when does the dollar hurt?
 > 9 C: "2 PIECES · FLOOR · if it MUST turn · the DOLLAR" · H: 20 s
 
 N077 · A plain bond and a right to shares. The floor's the better one of the two. If it must turn, no money comes back, only interest and shares. And the dollar hurts if nobody converts.
