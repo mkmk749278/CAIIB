@@ -24,6 +24,7 @@ Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_pla
 | B15 The surety: rights and discharge | written 25 Dec | | B15b Bank guarantees, DPG, co-acceptance | written 25 Dec |
 | B16 Letters of credit: idea, parties, limit | | | B16b Kinds | |
 | B16c Documents (split in three, 25 Dec) | | | | |
+| B17 Kinds of bills | | | B17b Bill finance (split 25 Dec) | |
 | B21 Farm loans and KCC | 1-4 | | B21b Crop insurance and the other farm schemes | 5-7 of B21 |
 | B22 NBFCs: kinds and rules | 1-4 | | B22b MFIs and co-lending | 5-8 of B22 |
 | B24 TReDS and credit guarantee | 1-4 | | B24b MUDRA, KVIC, PMEGP | 5-7 of B24 |
