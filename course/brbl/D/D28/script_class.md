@@ -159,10 +159,10 @@ N045 · Neither. He only gets money.
 
 ## Two yearly papers
 
-N046 · Now to the numbers that are asked. Each year two papers have to go to the Registrar. The first says, what have we got, and can we pay? For this they have how many months after the year's end? Six.
+N046 · Now to the numbers that are asked. Each year two papers have to go to the Registrar. The first is the statement of account and solvency. It says, what have we got, and can we pay? For this they have how many months after the year's end? Six.
 > 5 C: "6 MONTHS → by 30 SEPTEMBER, Form 8"
 
-N048 · The second one says, who are we? Its time's much shorter. How many days after the year's end? Sixty.
+N048 · The second is the annual return. It says, who are we? Its time's much shorter. How many days after the year's end? Sixty.
 > 5 C: "60 DAYS → by 30 MAY, Form 11 ( section 35 )"
 
 N050 · If the second one's late, what does each day cost? A hundred rupees.
@@ -177,7 +177,7 @@ N052 · Forty days late. How much for the LLP?
 N053 · Four thousand.
 > 5 B: "₹4,000"
 
-N054 · The books, may they be kept by cash, or only by what's due?
+N054 · The books, may they be kept on a cash basis, or only on an accrual basis, by what's due?
 > 5 C: "BOOKS: CASH or ACCRUAL basis?" · H: 4 s
 
 N055 · Either of them. But double entry.
@@ -189,16 +189,16 @@ N056 · And must an auditor check them? Kite's small. With a turnover of up to f
 N057 · No.
 > 5 C: "✗ exempt"
 
-N058 · Can you look at an LLP's papers at the Registrar's, Priyanka?
+N058 · Can a bank look at an LLP's papers at the Registrar's?
 > 5 C: "papers open to ANYBODY?" · H: 4 s
 
 N059 · Yes, for a fee.
 > 5 C: "✓ for a FEE"
 
-N060 · And if somebody knowingly writes something false in them?
-> 5 C: "knowingly FALSE → prison up to ?" · H: 4 s
+N060 · And if somebody knowingly writes something false in them? Up to two years of prison, and a fine of one to five lakh. So what's worse here, to be late, or to lie?
+> 6 C: "FALSE statement, knowingly: up to 2 YEARS + ₹1 to 5 LAKH · late or false, what's worse?" · H: 4 s
 
-N061 · Two years, and a fine of one to five lakh.
+N061 · To lie. For being late you only pay.
 > 5 C: "2 YEARS + fine ₹1 to ₹5 LAKH"
 
 
@@ -222,7 +222,7 @@ N066 · Does she stay liable for what was before?
 N067 · Yes.
 > 6 C: "✓"
 
-N068 · What does she get? What she'd put in, and her share of the saved-up profit.
+N068 · What does she get? What she'd put in, and her share of the profit that was saved up.
 > 6 C: "gets: her CONTRIBUTION + share of accumulated PROFITS"
 
 N069 · Two more periods that get mixed up. She moves house. She tells the LLP within fifteen days. And the LLP tells the Registrar of a change of partners within?

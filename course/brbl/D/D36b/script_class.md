@@ -24,10 +24,10 @@ N003 · Then a whole machine starts. Police, a permission, a judge. And somewher
 
 ## Who may investigate
 
-N004 · In every police force somebody else may do it. In the CBI, at least an inspector. In a big city?
-> 2 C: "may INVESTIGATE ( section 17 ): CBI = INSPECTOR · METROPOLITAN city = ? · elsewhere = ?" · H: 5 s
+N004 · Each police force has a lowest rank that may do it. In the CBI, at least an inspector. In a big city? An assistant commissioner.
+> 2 C: "ASSISTANT COMMISSIONER · DEPUTY SUPERINTENDENT"
 
-N005 · An assistant commissioner. And everywhere else a deputy superintendent.
+N005 · And everywhere else a deputy superintendent.
 > 2 C: "ASSISTANT COMMISSIONER · DEPUTY SUPERINTENDENT"
 
 N006 · At the C-B-I. In Bengaluru. In Tumakuru. From which rank on may a police officer investigate?
@@ -42,7 +42,7 @@ N008 · May an inspector in Tumakuru do it as well?
 N009 · Yes, if the State Government's authorised him.
 > 2 C: "✓ if AUTHORISED by the STATE Government"
 
-N010 · And under the IT Act, who could investigate there?
+N010 · And from the class before, under the IT Act, who could investigate?
 > 2 C: "under the IT ACT = ?" · H: 4 s
 
 N011 · An inspector.
@@ -57,25 +57,22 @@ N012 · An officer gave a permit, and later people say, that was dishonest. May 
 N013 · No. They first need an approval.
 > 3 C: "✗ PRIOR APPROVAL ( section 17A )"
 
-N014 · From whom? From his Government, or from whoever can dismiss him. How long do they have for the answer?
-> 3 C: "from GOVERNMENT or whoever can REMOVE him, within ?" · H: 4 s
-
-N015 · Three months, and one more if it's necessary.
+N014 · From whom? From his Government, or from whoever can dismiss him. How long do they have for the answer? Three months, and one more if it's necessary.
 > 3 C: "3 MONTHS + 1"
 
 N016 · And if Mr. Bhat's caught with the envelope in his hand?
 > 3 C: "caught RED-HANDED taking a bribe → approval needed?" · H: 4 s
 
-N017 · Then they needn't ask.
+N017 · Then they need no approval.
 > 3 C: "✗ not needed"
 
 
 ## Into your books
 
-N018 · Now they come to your bank. They want to see the account of Mr. Bhat. What rank do they need for that? Higher than before.
-> 4 C: "to inspect BANKERS' BOOKS ( section 18 ): rank ?" · H: 4 s
+N018 · Now they come to your bank. They want to see the account of Mr. Bhat. What rank do they need for that? Higher than before. Superintendent of police.
+> 4 C: "SUPERINTENDENT OF POLICE, or officer AUTHORISED by him"
 
-N019 · Superintendent of police. Or somebody whom he's specially authorised.
+N019 · Or somebody whom he's specially authorised.
 > 4 C: "SUPERINTENDENT OF POLICE, or officer AUTHORISED by him"
 
 N020 · They'd like to see his wife's account as well. She's suspected of keeping it for him. May they?
@@ -117,7 +114,7 @@ N030 · Mr. Bhat's been retired since last year. Is it needed for him as well?
 N031 · Yes, since twenty eighteen.
 > 5 C: "✓ also for RETIRED, since 2018"
 
-N032 · There was a small mistake in this yes. Does the whole judgment fall because of that?
+N032 · Say there was a small mistake in the sanction. Does the whole judgment fall because of that?
 > 5 C: "small MISTAKE in the sanction → judgment falls?" · H: 4 s
 
 N033 · Only if there really was an injustice.
@@ -186,7 +183,7 @@ N051 · There's another door besides, in Delhi. The Lokpal, for complaints again
 N053 · And how does the complaint get there?
 > 7 C: "complaint how?" · H: 4 s
 
-N054 · On the screen, by post, or by hand.
+N054 · Online, by post, or by hand.
 > 7 C: "ELECTRONICALLY · by POST · in PERSON"
 
 
@@ -270,7 +267,7 @@ N077 · Seven.
 N078 · On Sunday they're all sitting under the tamarind. Nagaveni and her brother, with Raghu, Kavya and Priyanka. The coconut biscuits are going round. Now for the last time, says Mr. Sadashiva. Who may investigate? What are the two yeses? And who judges?
 > 10 C: "INVESTIGATE: 3 ranks? · 2 × YES? · BOOKS? · JUDGE, 2 / 4 years?" · H: 24 s
 
-N079 · An inspector in the CBI, an assistant commissioner in a big city. Else a deputy superintendent. There's an approval before the investigation, and a sanction before the court. For the bank's books it's a superintendent.
+N079 · An inspector in the CBI, an assistant commissioner in a big city. And everywhere else a deputy superintendent. There's an approval before the investigation, and a sanction before the court. For the bank's books it's a superintendent.
 > 10 M: "INVESTIGATE ( 17 ): CBI inspector · metro assistant commissioner · else deputy superintendent | APPROVAL ( 17A ) for decisions, not if caught red-handed · SANCTION ( 19 ), also retired · each 3 + 1 months | BANKERS' BOOKS ( 18 ): superintendent or authorised, also who holds money for him | SPECIAL JUDGE ( 3, 4 ): day to day, 2 years, max 4 · transfer, appeal: High Court | LOKPAL: 7 years, screen, post, hand"
 
 N080 · And your task for this time? Go back to the very first scene of this module, to the promise on the road, and see how much more you see in it now.

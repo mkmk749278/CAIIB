@@ -36,16 +36,10 @@ N006 · And in the smaller places there's an assistant. Who names him? In the pa
 N007 · That's wrong as well. The office.
 > 2 C: "✗ not the Government · the OFFICE itself"
 
-N008 · In how many days after the Act did they have to be there? For the seventeen things it was a hundred twenty.
-> 2 C: "officers named within ? days of the Act" · H: 4 s
-
-N009 · A hundred.
+N008 · Within how many days after the Act did every office have to name them? For the seventeen things it was a hundred twenty. A hundred.
 > 2 C: "100 DAYS"
 
-N010 · What does the assistant do? He only takes it in and passes it on. And that takes time. So how many days are added?
-> 2 C: "question given to the ASSISTANT → + ? days" · H: 4 s
-
-N011 · Five.
+N010 · What does the assistant do? He only takes it in and passes it on. And that takes time. So how many days are added? Five.
 > 2 C: "+ 5 DAYS"
 
 N012 · Nagaveni can't write well. Must Mrs. Kulkarni help her?
@@ -57,7 +51,7 @@ N013 · Yes. She writes down what Nagaveni says.
 N014 · Mrs. Kulkarni asks the engineer for the papers, and he doesn't give them. Who's to blame then?
 > 2 C: "another OFFICER asked for help doesn't give the papers → liable = ?" · H: 4 s
 
-N015 · He. He counts as the information officer himself.
+N015 · The engineer. He then counts as the information officer himself.
 > 2 C: "HE, treated as information officer"
 
 
@@ -93,10 +87,7 @@ N024 · Now quickly. The commission's set up by? Its members are appointed by? T
 N025 · The Central Government. The President. The office itself.
 > 3 C: "CENTRAL GOVERNMENT · PRESIDENT · the OFFICE"
 
-N026 · How many are there, besides the chief?
-> 3 C: "besides the CHIEF at most ?" · H: 4 s
-
-N027 · Ten.
+N026 · How many are there, besides the chief? Ten.
 > 3 C: "10"
 
 N028 · And where does the central one sit?
@@ -108,10 +99,10 @@ N029 · In Delhi.
 
 ## For how long?
 
-N030 · In old books it says, five years. Since twenty nineteen the Government sets it, and it's set it at how long?
-> 4 C: "TERM since 2019: ? years · old 5" · H: 4 s
+N030 · In old books it says, five years. Since twenty nineteen the Government sets it, and it's set it at how long? Three years.
+> 4 C: "65"
 
-N031 · Three years. And at the latest until which age? Sixty-five.
+N031 · And at the latest until which age? Sixty-five.
 > 4 C: "65"
 
 N033 · May the chief be appointed again afterwards?
@@ -129,7 +120,7 @@ N036 · The Supreme Court.
 N037 · And if he's insolvent, or was convicted?
 > 4 C: "INSOLVENT or convicted → inquiry needed?" · H: 4 s
 
-N038 · Then without.
+N038 · Then he can do it without the Supreme Court.
 > 4 C: "✗ directly"
 
 N039 · Once a year the commission writes a report. Before whom is it laid?
@@ -159,7 +150,7 @@ N045 · And if she's got a card for people below the poverty line?
 N046 · Nothing.
 > 5 C: "✗ FREE"
 
-N047 · Mrs. Kulkarni writes, the copies cost two hundred and forty. Nagaveni only pays after twelve days. Do these twelve days count in her time?
+N047 · Mrs. Kulkarni writes, the copies cost two hundred and forty. Nagaveni only pays after twelve days. Do these twelve days count in the thirty that the office has?
 > 5 C: "asked for more FEE, paid 12 days later → do they count in the officer's time?" · H: 4 s
 
 N048 · No. They're taken out.
@@ -174,13 +165,10 @@ N049 · Mrs. Kulkarni reads it and says, that isn't our bridge. That belongs to 
 N050 · No. The office has to send it on, and tell her.
 > 6 C: "✗ the office TRANSFERS it and informs her ( section 6 ( 3 ) )"
 
-N051 · Within how many days? This one's been asked many times.
-> 6 C: "TRANSFER within ? days" · H: 4 s
-
-N052 · Five.
+N051 · Within how many days? This one's been asked many times. Five.
 > 6 C: "5 DAYS from receipt"
 
-N053 · In one paper the answer was thirty-five. Where does that come from? That's thirty plus the five of the assistant, for the answer itself.
+N053 · In one paper the answer was thirty-five. Where does that come from? That's the thirty days for the answer, plus the five that the assistant has to pass it on.
 > 6 C: "✗ "35 days" = the ANSWER through an assistant officer, not the transfer"
 
 N054 · She handed it in on the second of June. By when must it be with the public works?

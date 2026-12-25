@@ -27,7 +27,7 @@ N003 · We'll come to this price in the second half. First Tejas needs something
 N004 · A hundred lakh. First the State over there takes its tax. In our example thirty per cent. Seventy are left.
 > 2 B: "Nairobi earns ₹100 lakh − 30 tax = 70"
 
-N005 · Then the fence that we know. Only sixty per cent may leave. That makes forty-two.
+N005 · Then the fence that we know, the limit on sending money home. Only sixty per cent may leave the country. That makes forty-two.
 > 2 B: "70 × 60% = 42"
 
 N006 · At the border there's a tax on what goes out, ten per cent. It's called withholding tax. Thirty-seven point eight is what comes through.
@@ -81,7 +81,7 @@ N020 · The third, the whole group.
 N021 · And whose glasses decide? The parent company's. For she pays the dividend to her own shareholders.
 > 3 C: "Decision: the PARENT'S perspective"
 
-N022 · And how should one not do it? Two old habits. Just add something to the rate. Or just say, it must be back in two years instead of four.
+N022 · And how should one not do it? There are two bad old habits. Some just add something to the discount rate. Others just say, the money must be back in two years instead of four.
 > 3 C: "✗ raise the DISCOUNT RATE by feel · ✗ shorten the PAYBACK by feel"
 
 N023 · Now the money for it. Where should she borrow? A finance head once proposed, half there and half here. What's the use of this?
@@ -105,7 +105,7 @@ N027 · The first brick is the naked business. As if Shailaja had no debts at al
 N028 · A bad business? Wait. The second brick, the tax that is saved because the machines are written off. Twelve. The third, the tax that interest saves. Eight.
 > 4 B: "2 DEPRECIATION tax shield +12 · 3 INTEREST tax shield +8"
 
-N029 · The fourth is the cheap loan. A crore for one year, at two per cent. Normally she would pay ten. So how much is this favour worth? What she pays back, one hundred and two, discounted at the normal ten. What's that worth today?
+N029 · The fourth is the cheap loan. A crore for one year, at two per cent. Normally she would pay ten. So how much is this favour worth? After a year she pays back one hundred and two lakh. Discount that at the normal ten per cent. What's that worth today?
 > 4 C: "CONCESSIONARY loan ₹100 lakh, 2%, 1 year · normal rate 10%" · H: 14 s
 
 N030 · Ninety-two point seven three. She got a hundred, and gives back only ninety-two point seven three in today's money. A present of seven point two seven.
@@ -159,7 +159,7 @@ N044 · Ten thousand rupees. With a million motors one buys a palace from it. An
 N045 · They say, take the price which two strangers would have agreed on. At arm's length. As if you held each other off with an outstretched arm.
 > 5 C: "ARM'S LENGTH PRICE: as between UNRELATED parties"
 
-N046 · In the new income tax Act it stands from section one hundred sixty-one on.
+N046 · In the new income tax Act these rules start at section one hundred sixty-one.
 > 5 C: "INCOME-TAX ACT, 2025: s. 161 (income at arm's length) · s. 165 (how it is found) · old Act: ss. 92 to 92F"
 
 
@@ -264,7 +264,7 @@ N076 · Comparable uncontrolled price.
 
 ## Six motors
 
-N077 · There are six motors on the shelf.
+N077 · There are six motors on the shelf, and a quick question on each.
 > 9 S: six motors on a shelf
 
 N078 · One. The three stages. Which one looks at the whole group?

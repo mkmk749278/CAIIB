@@ -24,10 +24,10 @@ N003 · How many years does he get? Today it's about numbers. But only few of th
 
 ## Three years, nearly always
 
-N004 · You know section forty-three, for damages. If he does the very same things dishonestly or in order to cheat, it becomes a crime. That's sixty-six. How many years at the most?
-> 2 C: "acts of SECTION 43 done DISHONESTLY = SECTION 66 → up to ? YEARS" · H: 4 s
+N004 · You know section forty-three, for damages. If he does the very same things dishonestly or in order to cheat, it becomes a crime. That's sixty-six. How many years at the most? Three.
+> 2 C: "3 YEARS, or ₹5 LAKH, or both"
 
-N005 · Three. Or a fine of up to five lakh, or both.
+N005 · Or a fine of up to five lakh, or both.
 > 2 C: "3 YEARS, or ₹5 LAKH, or both"
 
 N006 · Somebody changes the program itself, the source code. Sixty-five. Also three years, and up to two lakh.
@@ -42,14 +42,11 @@ N008 · Somebody phones and says, I'm from your bank, and does it by computer. T
 N009 · How much for both? Three years again, and up to one lakh.
 > 2 C: "66C, 66D → 3 YEARS and up to ₹1 LAKH"
 
-N010 · Somebody buys a phone that he knows was stolen.
-> 2 C: "knowingly keeps a STOLEN phone or computer = 66B → 3 YEARS or ₹1 LAKH"
+N010 · Somebody buys a phone that he knows was stolen. That's sixty-six B. So now all three. Pretending to be the bank. A stolen phone. A stolen password. Which letter for each?
+> 2 C: "plays the BANK = ? · stolen PHONE = ? · stolen PASSWORD = ?" · H: 8 s
 
-N011 · Which letter? Stolen password. Plays the bank. Stolen phone.
-> 2 C: "stolen PASSWORD = ? · plays the BANK = ? · stolen PHONE = ?" · H: 8 s
-
-N012 · C, D, B.
-> 2 C: "66C · 66D · 66B"
+N012 · D for the false bank, B for the phone, C for the password.
+> 2 C: "66D · 66B · 66C"
 
 N013 · And secret pictures of somebody's body, without consent? Three years as well, and up to two lakh.
 > 2 C: "66E: violating PRIVACY by pictures → 3 YEARS or ₹2 LAKH"
@@ -60,7 +57,7 @@ N014 · Spreading indecent things is punished too, three years the first time, a
 
 ## One that's gone, and one for life
 
-N015 · Between them there was once a section with the letter A, for hurtful messages. Is it still there?
+N015 · Before them there was once a section sixty-six A, for offensive messages. Is it still there?
 > 3 C: "66A, offensive messages → still in force?" · H: 4 s
 
 N016 · No. The Supreme Court struck it down in twenty fifteen, and in twenty twenty-three it was taken out.
@@ -81,10 +78,7 @@ N019 · Some computers are so important that the country would stand still witho
 N020 · Who may go in there? Whom the Government allows, in writing.
 > 4 C: "who may enter? named by the GOVERNMENT, in WRITING"
 
-N021 · And who only tries to go in without permission? How many years at the most?
-> 4 C: "enters or TRIES to enter a PROTECTED system → up to ? YEARS" · H: 4 s
-
-N022 · Ten.
+N021 · And who only tries to go in without permission? How many years at the most? Ten.
 > 4 C: "10 YEARS + fine"
 
 N023 · There's a team for the whole country that looks after attacks. Whom does your bank report to?
@@ -108,16 +102,13 @@ N029 · Three, ten, life, seven.
 
 ## Prison became money
 
-N030 · And here again the old books are dangerous. For some things there was prison, and since November twenty twenty-three there's only a penalty. A company gives out customers' data against the contract. What does that cost today?
-> 5 C: "since 30 NOVEMBER 2023, only PENALTY, no prison: gives out data against the CONTRACT ( 72A ) → up to ₹ ?" · H: 4 s
-
-N031 · Up to twenty-five lakh.
+N030 · And here again the old books are dangerous. For some things there was prison, and since November twenty twenty-three there's only a penalty. A company gives out customers' data against the contract. What does that cost today? Up to twenty-five lakh.
 > 5 C: "₹25 LAKH"
 
-N032 · And an officer who tells what he's read in secret?
-> 5 C: "OFFICER breaks CONFIDENTIALITY ( 72 ) → ?" · H: 4 s
+N032 · And an officer who tells what he's read in secret? Up to five lakh.
+> 5 C: "₹5 LAKH, ✗ no prison"
 
-N033 · Up to five lakh. No prison any more.
+N033 · No prison any more.
 > 5 C: "₹5 LAKH, ✗ no prison"
 
 
@@ -132,7 +123,7 @@ N035 · Inspector. In old books it says deputy superintendent.
 N036 · In a cafe she may even search and arrest without a warrant.
 > 6 C: "PUBLIC place: search and arrest WITHOUT warrant ( section 80 )"
 
-N037 · An offence with exactly three years. May she arrest at once? And does he get bail?
+N037 · An offence with three years of prison. May she arrest without a warrant? And does he get bail?
 > 6 C: "offence of exactly 3 YEARS → COGNIZABLE? · BAILABLE?" · H: 5 s
 
 N038 · Yes, and yes.
@@ -159,7 +150,7 @@ N043 · And if a company did it? Then whoever's in charge is liable, unless he d
 N044 · Now to your counter. Nagaveni gives in a cheque from Bengaluru. Does the paper travel there?
 > 7 C: "cheque on BENGALURU given in at TUMAKURU → paper travels?" · H: 4 s
 
-N045 · No. It's cut short here, and only a picture goes on its way.
+N045 · No. The cheque's stopped here, that's called truncation, and only a picture of it goes on its way.
 > 7 C: "✗ TRUNCATED: only the IMAGE travels"
 
 N046 · Is the picture a cheque before the law?
@@ -198,7 +189,7 @@ N056 · How the IT Act counts for cheques is laid down by the Government. After 
 N057 · The Reserve Bank.
 > 7 C: "the RBI ( section 81A )"
 
-N058 · And this Act changed others when it came. The law of evidence, the penal code, the one on bankers' books. And that of the RBI.
+N058 · And when this Act came, it changed four others. The Evidence Act, the Penal Code, the Bankers' Books Evidence Act. And the RBI Act.
 > 7 C: "IT ACT also changed: PENAL CODE · EVIDENCE ACT · BANKERS' BOOKS EVIDENCE ACT · RBI ACT"
 
 

@@ -51,7 +51,7 @@ N011 · He isn't. That was in the exam.
 N012 · Somebody was appointed wrongly, there's a mistake in his papers, but he sits in the chair. Does he count?
 > 2 C: "appointed with a MISTAKE, but in the chair → ?" · H: 4 s
 
-N013 · Counts as well.
+N013 · Yes, he counts as well.
 > 2 C: "✓"
 
 N014 · Does the Act reach an Indian who takes something in Singapore?
@@ -81,10 +81,7 @@ N020 · Four statements. An attempt isn't punished. An attempt's punished. It de
 N021 · Two and three.
 > 3 C: "2 and 3"
 
-N022 · How many years? This has been asked again and again, at least and at most.
-> 3 C: "SECTION 7: from ? to ? YEARS + fine" · H: 4 s
-
-N023 · Three to seven.
+N022 · How many years? This has been asked again and again, at least and at most. Three to seven.
 > 3 C: "3 to 7 YEARS + fine"
 
 N024 · Old books say, six months to five years.
@@ -114,7 +111,7 @@ N031 · And a present that isn't even asked for? Mr. Bhat gets a refrigerator fr
 N032 · In court they prove that he took it. Who must now show that it wasn't for a favour?
 > 3 C: "proved: he TOOK it → who must show it wasn't a bribe?" · H: 4 s
 
-N033 · He. The law presumes it.
+N033 · Mr. Bhat must. The law presumes that it was for a favour.
 > 3 C: "HE: PRESUMPTION ( section 20 )"
 
 
@@ -186,10 +183,10 @@ N054 · And there's a second kind. A public servant puts something aside that wa
 N055 · How many years? More than for the envelope. Four to ten.
 > 5 C: "4 to 10 YEARS + fine"
 
-N057 · Before twenty eighteen there were more kinds. The option with, obtained by corrupt means, for a third person?
+N057 · Before twenty eighteen there were more kinds. One was, to get an advantage by corrupt means for a third person. Is that one still there?
 > 5 C: "old clauses ( c ), ( d ) before 26 JULY 2018 → still there?" · H: 4 s
 
-N058 · Gone.
+N058 · No, it's gone.
 > 5 C: "✗ deleted"
 
 N059 · And who only tried to put something aside? Two to five years.
@@ -228,10 +225,10 @@ N070 · Two. How many years at least?
 N071 · Three.
 > 6 C: "3"
 
-N072 · Three. She pays, out of fear, and goes to the police after four days. Does that still protect her?
+N072 · Three. She pays, out of fear, and goes to the police after ten days. Does that still protect her?
 > 6 C: "Q3. punished?" · H: 4 s
 
-N073 · No. Within seven.
+N073 · No. It had to be within seven days.
 > 6 C: "✗ 7 DAYS"
 
 N074 · Four. Her cousin takes two thousand for his good words with the officer. What's he, and what does he risk?

@@ -45,10 +45,10 @@ N009 · And now the other side. The customers ask Raghu, how could anybody get a
 N010 · Then he has to pay damages to them, too.
 > 2 C: "COMPENSATION ( section 43A )"
 
-N011 · That section's going to disappear. The new law on personal data takes its place. From when?
-> 2 C: "section 43A ends when the new DATA PROTECTION law fully applies = from ?" · H: 4 s
+N011 · That section, forty-three A, is going to disappear. The new law on personal data takes its place. From when? From the thirteenth of May, twenty twenty-seven.
+> 2 C: "13 MAY 2027 · in force till then"
 
-N012 · From the thirteenth of May, twenty twenty-seven. Till then it counts.
+N012 · Till then it counts.
 > 2 C: "13 MAY 2027 · in force till then"
 
 
@@ -75,7 +75,7 @@ N017 · For many breaches the Act has a number of its own. Somebody doesn't hand
 N018 · Is it only late, then fifty thousand for each day. No books kept, a lakh for each day.
 > 4 C: "LATE → up to ₹50,000 a DAY · no BOOKS → up to ₹1 LAKH a DAY"
 
-N019 · And if nothing's written there for it at all? For this there's a last drawer. A penalty of up to?
+N019 · And if nothing's written there for it at all? For this there's a clause for everything that's left over. A penalty of up to?
 > 4 C: "no special penalty written ( section 45 ) → up to ₹ ? + compensation" · H: 4 s
 
 N020 · One lakh. And damages on top, up to ten lakh.
@@ -93,10 +93,7 @@ N023 · It's collected like unpaid land tax.
 
 ## Who judges?
 
-N024 · Who decides now how much Raghu gets? Not the ordinary court. An adjudicating officer. How high must he be in rank, at least?
-> 5 C: "ADJUDICATING OFFICER ( section 46 ): at least rank of ?" · H: 4 s
-
-N025 · Director to the Government of India, or the same in a State.
+N024 · Who decides now how much Raghu gets? Not the ordinary court. An adjudicating officer. How high must he be in rank, at least? Director to the Government of India, or the same in a State.
 > 5 C: "DIRECTOR to the Government of India or equal STATE rank"
 
 N026 · Up to which sum may he decide? Five crore.
@@ -120,7 +117,7 @@ N031 · Raghu isn't satisfied. Where does he go? This has been asked at least el
 N032 · A court for telephones? Yes, since twenty seventeen. Before, there was one of its own, the Cyber Appellate Tribunal. They were put together.
 > 6 C: "✗ old: CYBER APPELLATE TRIBUNAL, merged in 2017"
 
-N033 · In how many days must he be there? Forty-five.
+N033 · Within how many days must he appeal? Forty-five.
 > 6 C: "45 DAYS ( section 57 )"
 
 N035 · And if both had agreed to the order before?
@@ -129,10 +126,7 @@ N035 · And if both had agreed to the order before?
 N036 · Then there's no appeal.
 > 6 C: "✗ CONSENT order"
 
-N037 · It should be finished in six months. And if he doesn't like that either, he goes on. To whom, and in how many days?
-> 6 C: "after TDSAT → ? within ? days" · H: 5 s
-
-N038 · To the High Court, in sixty.
+N037 · It should be finished in six months. And if he doesn't like that either, he goes on. To whom, and in how many days? To the High Court, in sixty.
 > 6 C: "HIGH COURT · 60 DAYS ( section 62 )"
 
 N039 · And with a good reason it may give him some more. How many at the most?
@@ -156,7 +150,7 @@ N044 · Adjudicating officer. TDSAT, forty-five. High Court, sixty.
 N045 · Which other matters go to this tribunal? Telecom, of course. The tariffs of airports. And Aadhaar.
 > 6 C: "TDSAT also hears: TELECOM ( TRAI Act ) · AIRPORT tariffs · AADHAAR"
 
-N046 · And may an ordinary court put its hand in?
+N046 · And may an ordinary civil court interfere?
 > 6 C: "ordinary CIVIL COURT stops it?" · H: 4 s
 
 N047 · No.
@@ -186,8 +180,8 @@ N053 · Two. The damage is forty lakh. Who decides?
 N054 · The adjudicating officer.
 > 7 C: "ADJUDICATING OFFICER"
 
-N055 · Three. The order comes on the first of May. The last day for the appeal?
-> 7 C: "Q3. = ?" · H: 5 s
+N055 · Three. The order comes on the first of May, and he's got forty-five days. The last day for the appeal?
+> 7 C: "Q3. = ?" · H: 11 s
 
 N056 · The fifteenth of June.
 > 7 C: "45 DAYS → 15 JUNE"

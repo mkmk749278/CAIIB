@@ -18,7 +18,7 @@ N001 · Ashok's already got the keys of the jeep in his hand. Six months without
 N002 · Put the keys down, says Mr. Sadashiva.
 > 1 S: a young banker with jeep keys, an old lawyer pointing at a chair
 
-N003 · Whose shop is it? Still the shopkeeper's. You've only got an interest in it. So normally the way goes through the court. Only three times you can go without it. And after that come two words, foreclosure and sale, and one that you lose if you wait too long.
+N003 · Whose shop is it? Still the shopkeeper's. You've only got an interest in it. So normally the way goes through the court. Only in three cases can you sell without it. And after that come two words, foreclosure and sale, and one that you lose if you wait too long.
 > 1 C: "SELL without the COURT? 3 cases · SUIT: FORECLOSURE or SALE? · TIME limit"
 
 
@@ -30,11 +30,8 @@ N004 · It's all in section sixty-nine. The first case. An English mortgage, and
 N005 · The second. The Government's the lender, and the deed allows it.
 > 2 C: "2. GOVERNMENT is the lender + power in the DEED"
 
-N006 · And the third. The property lies in Kolkata, Chennai, Mumbai or a notified town. And in the deed there stands?
-> 2 C: "3. property in CALCUTTA, MADRAS, BOMBAY or a NOTIFIED town + ?" · H: 4 s
-
-N007 · That the lender may sell it without the court.
-> 2 C: "express POWER in the deed"
+N006 · And the third. The property lies in Kolkata, Chennai, Mumbai or a notified town. And the deed says that the lender may sell it without the court.
+> 2 C: "3. property in KOLKATA, CHENNAI, MUMBAI or a NOTIFIED TOWN + the DEED gives the power"
 
 N008 · The shop's in Tumakuru, that's a notified town. In the deed there's nothing about it. May Ashok sell?
 > 2 C: "shop in a NOTIFIED town, nothing in the DEED → sell without court?" · H: 4 s
@@ -42,16 +39,13 @@ N008 · The shop's in Tumakuru, that's a notified town. In the deed there's noth
 N009 · No.
 > 2 C: "✗"
 
-N010 · Here it's the place of the property that counts. And with the deposit of title deeds?
+N010 · Here it's the place of the property that counts. And when title deeds are deposited, which place must be notified there, the place of the land or of the deposit?
 > 2 C: "place of the PROPERTY counts here · with title deeds: place of ?" · H: 4 s
 
-N011 · Of the deposit.
+N011 · The place of the deposit.
 > 2 C: "the DEPOSIT"
 
-N012 · And even then not at once. Either a written notice, and then how long a wait?
-> 2 C: "first: written NOTICE + ? of waiting" · H: 4 s
-
-N013 · Three months.
+N012 · And even then not at once. Either a written notice, and then how long a wait? Three months.
 > 2 C: "3 MONTHS"
 
 N014 · Or he's owed interest, for three months, of at least how much? The sum's from eighteen eighty-two. Five hundred rupees.
@@ -70,7 +64,7 @@ N018 · It's been sold, lawfully, for ten lakh. Who gets what, one after the oth
 > 3 C: "PROCEEDS in order: 1. OLDER mortgage · 2. COSTS · 3. own MORTGAGE money · 4. REST to the owner"
 
 N019 · Then your own six lakh. What's left for the shopkeeper?
-> 3 B: "10 − 2 − 0.5 − 6 = ?" · H: 8 s
+> 3 B: "10 − 2 − 0.5 − 6 = ?" · H: 11 s
 
 N020 · One and a half lakh.
 > 3 B: "₹1.5 LAKH → to the MORTGAGOR"
@@ -90,10 +84,7 @@ N023 · Instead of selling, he may put somebody in who collects the rents. A rec
 N024 · No. The mortgagor's.
 > 4 C: "the MORTGAGOR'S"
 
-N025 · What may he keep for it, at the most?
-> 4 C: "his pay at most ? % of the money collected" · H: 4 s
-
-N026 · Five per cent.
+N025 · What may he keep for it, at the most? Five per cent.
 > 4 C: "5 % of GROSS receipts"
 
 N027 · He's collected eighty thousand. How much may he keep for his work?
@@ -111,22 +102,22 @@ N029 · Now the usual way. There are two things you can ask the court for. Eithe
 N030 · Foreclosure.
 > 5 C: "FORECLOSURE"
 
-N031 · You can't choose freely. It depends on the sheet. You remember the six. Simple?
+N031 · You can't choose freely. It depends on the kind of mortgage. You remember the six. For the simple one, the English one and the title deeds, which is it?
 > 5 C: "SIMPLE, ENGLISH, TITLE DEEDS → ?" · H: 4 s
 
-N032 · Sale. All three of them.
+N032 · Sale, for all three.
 > 5 C: "SALE"
 
-N033 · Conditional sale?
+N033 · And the conditional sale?
 > 5 C: "CONDITIONAL SALE → ?" · H: 4 s
 
 N034 · Foreclosure.
 > 5 C: "FORECLOSURE"
 
-N035 · And the one with the coconuts?
+N035 · And the usufructuary one, with the coconuts?
 > 5 C: "USUFRUCTUARY → ?" · H: 4 s
 
-N036 · Neither.
+N036 · Neither of the two.
 > 5 C: "✗ NEITHER"
 
 N037 · And when can he go to court? Before the day of payment, or after it?
@@ -189,10 +180,7 @@ N052 · And now the clock. The bank wants the property sold. How many years does
 N054 · And for a foreclosure? Thirty.
 > 8 C: "30 YEARS"
 
-N056 · And how long can the debtor get his land back?
-> 8 C: "debtor's suit to REDEEM: within ? YEARS" · H: 4 s
-
-N057 · Thirty as well.
+N056 · And how long can the debtor get his land back? Thirty as well.
 > 8 C: "30 YEARS"
 
 N058 · An ordinary loan without security, you know this one. How many years?

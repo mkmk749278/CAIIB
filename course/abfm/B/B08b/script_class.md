@@ -117,7 +117,7 @@ N030 · Before he approves her new pump-line loan, Tejas needs another paper: th
 N031 · First, preliminary expenses, what you spend beforehand. Then the land. The buildings. The machine. And the small things around it, like pipes and power lines.
 > 5 C: "1 ADVANCE expenditure · 2 LAND, site · 3 BUILDINGS · 4 PLANT and machinery · 5 ANCILLARY assets"
 
-N032 · Then five you don't see. Know-how and patents. Pre-operative costs before production starts. Overheads. A reserve for rising prices. And the margin money.
+N032 · Then five that you can't see or touch. Know-how and patents. Pre-operative costs before production starts. Overheads. A reserve for rising prices. And the margin money.
 > 5 C: "6 INVISIBLE (patents, know-how) · 7 PRE-OPERATIVE · 8 OVERHEADS · 9 ESCALATION, CONTINGENCIES · 10 MARGIN MONEY"
 
 N033 · If a machine comes from abroad, it costs more than on the bill. Freight, insurance, customs, fitting. All that is the landed cost.
@@ -135,7 +135,7 @@ N036 · This half crore is called the margin money for working capital. It's the
 N037 · Now you. Current assets ninety lakh, suppliers thirty. How much is margin, and how much does the bank give?
 > 5 C: "Current assets ₹90 L · suppliers ₹30 L → margin 25%? bank?" · H: 14 s
 
-N038 · The gap is sixty. Fifteen, and forty-five.
+N038 · The gap is sixty lakh. Fifteen is her margin money, and forty-five comes from the bank.
 > 5 B: "60 × 25% = ₹15 L · 60 − 15 = ₹45 L"
 
 
@@ -150,10 +150,10 @@ N040 · With first drawings it's fifteen. And with every screw on paper it's fiv
 N041 · Thirty-five, fifteen, five. The more you know, the narrower.
 > 6 C: "35 → 15 → 5"
 
-N042 · And when it's built, you ask, did we stay within it? This is cost efficiency. What was allowed, by what was really spent. Sixty-three lakh allowed, sixty spent. One hundred and five per cent. More than a hundred is good here.
+N042 · And when it's built, you ask, did we stay within it? This is cost efficiency. What the budget allowed, divided by what was really spent. Sixty-three lakh allowed, sixty spent. One hundred and five per cent. More than a hundred is good here.
 > 6 B: "COST EFFICIENCY = ALLOWED ÷ ACTUAL × 100 = 63 ÷ 60 × 100 = 105% → under budget"
 
-N043 · And one last ratio, it was asked with a small hook. Gross profit is net sales less the cost of the goods, and one divides it by the net sales. Sales eight lakh forty thousand. Forty thousand came back. The goods cost five lakh twenty thousand. The gross profit ratio?
+N043 · And one last ratio, and it was asked with a small trap in it. Gross profit is net sales less the cost of the goods, and one divides it by the net sales. Sales eight lakh forty thousand. Forty thousand came back. The goods cost five lakh twenty thousand. The gross profit ratio?
 > 6 C: "Sales ₹8,40,000 · returns ₹40,000 · cost of goods ₹5,20,000 → gross profit ratio?" · H: 22 s
 
 N044 · First take off the returns, eight lakh. Two lakh eighty thousand is left. Thirty-five per cent.
@@ -201,7 +201,7 @@ N056 · Four lakh.
 
 ## Six orders for June
 
-N057 · Six more pumps are to be loaded.
+N057 · Six more pumps are to be loaded, so six quick ones.
 > 8 S: six pumps on a small lorry
 
 N058 · One. The cash budget, operating or financial?

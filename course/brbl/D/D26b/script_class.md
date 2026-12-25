@@ -30,7 +30,7 @@ N004 · An ordinary partner looks after his work. A designated partner does this
 N005 · All the papers for the authorities. And if there's a penalty on the LLP, he's liable for it, too.
 > 2 C: "all legal FILINGS + liable for PENALTIES on the LLP ( section 8 )"
 
-N006 · When he's appointed he must first say yes, and he gets a number of his own, the D-P-I-N. How many days do they then have to tell the Registrar? Thirty.
+N006 · Before he's appointed he must agree in writing, and he gets a number of his own, the D-P-I-N. How many days do they then have to tell the Registrar? Thirty.
 > 2 C: "30 DAYS"
 
 N008 · Now a designated partner leaves. Within how many days must there be a new one?
@@ -78,10 +78,10 @@ N020 · And who else gets this half?
 N021 · Start-ups.
 > 3 C: "START-UP LLPs"
 
-N022 · Two of the yearly papers have a grace. If you hand them in within thirty days of the officer's letter, what happens?
+N022 · The two yearly papers have a second chance. If you hand them in within thirty days of the officer's letter, do you still pay a penalty?
 > 3 C: "yearly ACCOUNT and RETURN handed in within 30 DAYS of notice → penalty?" · H: 4 s
 
-N023 · Nothing.
+N023 · No, nothing.
 > 3 C: "✗ NO penalty"
 
 N024 · Kavya thinks the officer's wrong. Whom can she turn to, and how long does she have?
@@ -117,7 +117,7 @@ N032 · Four.
 
 ## How it ends
 
-N033 · And an end? There are two ways. They want it themselves, or the Tribunal wants it.
+N033 · And an end? There are two ways. The partners want it themselves, or the Tribunal orders it.
 > 5 C: "LLP ends: 1. VOLUNTARY · 2. by the TRIBUNAL"
 
 N034 · If they want it themselves, how many of the partners have to be for it?
@@ -162,7 +162,7 @@ N046 · No.
 
 ## Sarees in Ilkal
 
-N047 · A case, five marks. In Ilkal, Hema, Basha, Kiran and nine others weave sarees as an LLP.
+N047 · A case, five marks. In Ilkal, Hema, Basha, Kiran and seven others weave sarees as an LLP.
 > 6 C: "ILKAL: LLP of 12 partners weaves SAREES"
 
 N048 · One. Both designated partners leave on the first of March. By when must there be new ones?
@@ -240,7 +240,7 @@ N069 · The designated partners.
 N070 · Now there are two names on the kite, under the four numbers. Papers, Kavya. Taxes, Nilofer. Tell me what a designated partner answers for, the two times thirty days, who pays if there's none, and the two ends.
 > 8 C: "ANSWERS for? · 30 + 30 DAYS? · NONE = who? · ENDS: 3/4? TRIBUNAL?" · H: 22 s
 
-N071 · For all the papers and the penalties. Thirty days to report him, thirty to replace him. If there's none, everybody's it. Three quarters may end it, or the Tribunal does.
+N071 · For all the papers and the penalties. Thirty days to report him, thirty to replace him. If there's none, every partner is liable. Three quarters may end it, or the Tribunal does.
 > 8 M: "DESIGNATED ( 8 ): filings + penalties · report in 30 days · vacancy 30 days ( 9 ), else EVERY partner | PENALTY: ₹10,000 + ₹100 a day, max 1 lakh / 50,000 · late consent ₹5,000 · small, start-up half · appeal Regional Director 60 days | INSPECTOR: court, Tribunal, 1/5 of partners | END: 3/4 vote, file in 30 days · Tribunal: debts, alone > 6 months, no papers 5 years, just and equitable · ✗ one insolvent partner"
 
 N072 · What in your home or office does everybody think the other one's done? Put a name to it.
