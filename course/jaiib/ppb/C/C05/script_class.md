@@ -64,7 +64,7 @@ N013 · The first one a credit card, the second one a charge card.
 
 > 1 C: "Credit · charge"
 
-N014 · A list says, credit card, debit card, prepaid card, cheque. Which one is no plastic money?
+N014 · A list says, credit card, debit card, prepaid card, cheque. Which one is not plastic money?
 
 > 1 C: "Credit · debit · prepaid · cheque → not plastic money?" · H: 4 s
 
@@ -94,7 +94,7 @@ N020 · And the shop pays nothing for a RuPay debit card, you know that from Sav
 
 > 1 C: "Zero MDR on RuPay debit · free with Jan Dhan"
 
-N021 · And with the wave sign on it, one can also pay for the bus and the metro with it. One card for all cities.
+N021 · And with the wave sign on it, you can also pay for the bus and the metro with it. One card for all cities.
 
 > 1 C: "NATIONAL COMMON MOBILITY CARD (NCMC): bus, metro"
 
@@ -162,7 +162,7 @@ N036 · Four small waves are printed on it. The card and the machine speak by ra
 
 > 1 C: "NFC = NEAR FIELD COMMUNICATION"
 
-N037 · Up to five thousand rupees one needs no PIN for that. In old books it is two thousand.
+N037 · Up to five thousand rupees you need no PIN for that. In old books it is two thousand.
 
 > 1 C: "Up to Rs 5,000 per transaction WITHOUT PIN · old: Rs 2,000"
 
@@ -222,7 +222,7 @@ N050 · A bank must not send you a card that you have not asked for.
 
 > 1 C: "UNSOLICITED cards: not allowed"
 
-N051 · Before an old one is renewed, one must ask you too, whether you still want it.
+N051 · And before an old one is renewed, the bank must ask you if you still want it.
 
 > 1 C: "Before renewal: option to decline"
 
@@ -344,7 +344,7 @@ N079 · Shekharappa explains it to Vidya as he once did in class. This one takes
 
 > 1 M: centre "C05: cards" · "Debit own · credit borrowed, part payment · charge full payment, annual fee · prepaid loaded · cash deposit card" · "RuPay: NPCI, zero MDR on debit, NCMC" · "Chip and PIN mandatory (EMV), ISO 7816 · stripe can be copied · PCI-DSS protects card data" · "NFC tap: up to Rs 5,000 without PIN" · "New card: domestic ATM and PoS only · tokens online" · "Close in 7 working days or Rs 500 a day"
 
-N080 · One is left over in his hand. It is for his grandson's birthday, five thousand rupees are on it, and it is from a company that is no bank. May one do that?
+N080 · One is left over in his hand. It is for his grandson's birthday, five thousand rupees are on it, and it is from a company that is not a bank. Is that allowed?
 
 > 1 C: "Homework: a gift card from a non-bank company → allowed? how much?"
 

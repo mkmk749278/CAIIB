@@ -148,7 +148,7 @@ N033 · With which card? With a debit card, or with U-P-I. Never with a credit c
 
 > 1 C: "Allowed: DEBIT card, full-KYC prepaid card, UPI · NOT with a CREDIT CARD"
 
-N034 · For that is no money that he has, it is money that he borrows.
+N034 · Because that is not his own money, it is money that he borrows.
 
 > 1 C: "Credit card = borrowed money"
 

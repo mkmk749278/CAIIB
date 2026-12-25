@@ -36,7 +36,7 @@ N006 · The machine here. The app on the phone. The website. The small machine i
 
 > 1 C: "ATM · mobile banking · internet banking · PoS · phone banking · kiosks"
 
-N007 · With the telephone one can do more than most people think. Annappa's wife cannot read well. She calls, a voice answers, and she stops a lost cheque.
+N007 · With the telephone you can do more than most people think. Annappa's wife cannot read well. She calls, a voice answers, and she stops a lost cheque.
 
 > 1 C: "TELEBANKING / IVR: stop a cheque · transfer between own accounts · make an ATM PIN · interest certificate"
 
@@ -44,7 +44,7 @@ N008 · There are even branches where a customer meets almost only machines, the
 
 > 1 C: "DIGITAL BANKING UNIT (DBU): counts as a banking outlet, own entrance"
 
-N009 · Whoever has done digital banking before, needs no new permission from RBI for each of them.
+N009 · A bank that has done digital banking before needs no new permission from RBI for each of them.
 
 > 1 C: "General permission for domestic commercial banks, Tier 1 to 6"
 
@@ -142,7 +142,7 @@ N031 · And then there is one on the highway, without the name of any bank. Ther
 
 > 1 C: "No bank's name on it"
 
-N032 · It is the White Label A-T-M. It belongs to a company that is no bank. It sets it up, owns it, and runs it.
+N032 · It is the White Label A-T-M. It belongs to a company that is not a bank. It sets it up, owns it, and runs it.
 
 > 1 C: "WHITE LABEL ATM (WLA): set up, OWNED and OPERATED by a NON-BANK company"
 
@@ -192,7 +192,7 @@ N043 · Which cards may one use there? Those of all banks.
 
 > 1 C: "Cards of ALL banks"
 
-N044 · But one cannot bring money to it. It takes no deposits.
+N044 · But you cannot bring money to it. It takes no deposits.
 
 > 1 C: "NO cash DEPOSITS"
 

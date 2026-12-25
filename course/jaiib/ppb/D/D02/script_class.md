@@ -88,7 +88,7 @@ N018 · In special companies.
 
 ## The second fall: a whole world
 
-N019 · Two thousand seven, two thousand eight. In America everybody bought houses, because houses always get dearer. So people thought.
+N019 · Two thousand seven, two thousand eight. In America everybody bought houses, because the price of a house always goes up. So people thought.
 
 > 1 C: "GLOBAL FINANCIAL CRISIS, 2007-08"
 

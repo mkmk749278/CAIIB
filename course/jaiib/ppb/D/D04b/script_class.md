@@ -14,7 +14,7 @@ N001 · Our manager Gowri has not signed anything for an hour. On the desk lies 
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
 
-N002 · It is her brother. You had to think what one does if one's own family wants a loan.
+N002 · It is her brother. You had to think what to do if your own family wants a loan.
 
 > 1 C: "Homework: my own relative applies for a loan → what do I do?"
 
@@ -150,7 +150,7 @@ N033 · Why, asks Keerthana? Because it was always like that.
 
 > 1 C: ""It was always like that""
 
-N034 · Unequal pay for the same work, only because one is a woman, is forbidden. It is in the Code on Wages of twenty nineteen.
+N034 · Unequal pay for the same work, only because she is a woman, is forbidden. It is in the Code on Wages of twenty nineteen.
 
 > 1 C: "CODE ON WAGES, 2019: same work → same pay, no difference by GENDER"
 
@@ -222,11 +222,11 @@ N050 · At the door stands Halamma, and an old man asks her for the way to the p
 
 > 1 C: "Halamma helps an old man"
 
-N051 · At this moment she is the bank. Whoever wears our sign, is our ambassador.
+N051 · At this moment she is the bank. Everybody who wears our sign is our ambassador.
 
 > 1 C: "Every employee = AMBASSADOR of the bank's ethics"
 
-N052 · So one does not promise what one may not promise. That loan will surely come, says the clerk, and he does not know it at all.
+N052 · So you do not promise what you may not promise. That loan will surely come, says the clerk, and he does not know it at all.
 
 > 1 C: "No promises without authority"
 

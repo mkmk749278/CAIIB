@@ -170,7 +170,7 @@ N038 · That is another rule. Here nobody asks who was to blame. It is only aske
 
 > 1 C: "TURNAROUND TIME (TAT) for failed transactions"
 
-N039 · The day of the payment is called T. From there one counts days of the calendar, Sundays too.
+N039 · The day of the payment is called T. From there we count calendar days, Sundays too.
 
 > 1 C: "T = day of the transaction · CALENDAR days"
 

@@ -44,7 +44,7 @@ N008 · You know its famous sisters. Siri, Alexa, Cortana. Those are virtual ass
 
 > 1 C: "SIRI (Apple) · ALEXA (Amazon) · CORTANA (Microsoft) · Google Now = VIRTUAL ASSISTANTS / chatbots"
 
-N009 · Alexa, Siri, PowerPoint, Cortana. Which one is no chatbot?
+N009 · Alexa, Siri, PowerPoint, Cortana. Which one is not a chatbot?
 
 > 1 C: "Alexa · Siri · PowerPoint · Cortana → not a chatbot?" · H: 5 s
 
@@ -94,7 +94,7 @@ N020 · Natural language processing.
 
 > 1 C: "NLP"
 
-N021 · Computer vision, remote learning, machine learning. Which one is no part of A-I?
+N021 · Computer vision, remote learning, machine learning. Which one is not a part of A-I?
 
 > 1 C: "Computer vision · remote learning · machine learning → not AI?" · H: 5 s
 
@@ -108,7 +108,7 @@ N023 · At three in the morning somebody pays with Puttamma's card in a town whe
 
 > 1 C: "FRAUD and money-laundering alerts"
 
-N024 · It also helps with the question if one should give a loan. And it guesses in advance which customer is about to leave us. That is predictive analysis.
+N024 · It also helps to decide if a loan should be given. And it guesses in advance which customer is about to leave us. That is predictive analysis.
 
 > 1 C: "CREDIT SCORING · predictive analysis (who may leave)"
 
@@ -116,7 +116,7 @@ N025 · Should it take the place of all of us, asks Thimmaiah? In the paper that
 
 > 1 C: "Aims of AI: do dull, repeated work · better service ✓ · REPLACE human intelligence ✗"
 
-N026 · But one must watch it. If it refuses a loan, somebody must be able to say why. So RBI set up a committee, and in August twenty twenty-five it wrote a report. FREE-AI.
+N026 · But you must watch it. If it refuses a loan, somebody must be able to say why. So RBI set up a committee, and in August twenty twenty-five it wrote a report. FREE-AI.
 
 > 1 C: "RBI's FREE-AI COMMITTEE (August 2025): Framework for Responsible and Ethical Enablement of AI"
 
@@ -150,7 +150,7 @@ N033 · Puttamma lends flour to eleven neighbours. She writes it into her notebo
 
 > 1 C: "One ledger, one owner → distrust"
 
-N034 · Now think that all twelve of them have the same notebook. If one writes something, it appears in all of them. And nobody can tear out a page, because the other eleven would see it.
+N034 · Now imagine that all twelve of them have the same notebook. If one writes something, it appears in all of them. And nobody can tear out a page, because the other eleven would see it.
 
 > 1 C: "All have the same ledger, nobody can change it secretly"
 
@@ -200,7 +200,7 @@ N045 · Our computer room needs a new cooling, forty lakh. Our manager Gowri ask
 
 > 1 C: "Rent instead of buy"
 
-N046 · That is what the cloud is. The computers of somebody else, to which you go through the internet. One pays for what one uses.
+N046 · That is what the cloud is. The computers of somebody else, to which you go through the internet. You pay for what you use.
 
 > 1 C: "CLOUD COMPUTING: rented computers over the internet"
 
@@ -220,7 +220,7 @@ N050 · And who may live there? Everybody, that is the public cloud. Only we, th
 
 > 1 C: "PUBLIC · PRIVATE · COMMUNITY · HYBRID"
 
-N051 · But the data of our customers lie in a strange house. So of all these new things, the cloud needs the most care for data security.
+N051 · But then the data of our customers lie in somebody else's house. So of all these new things, the cloud needs the most care for data security.
 
 > 1 C: "CLOUD: greatest focus on DATA SECURITY"
 
@@ -254,7 +254,7 @@ N058 · Mostly people use such a watch for their health, steps and pulse. For pa
 
 > 1 C: "Main use: HEALTH and FITNESS · payment: NFC + TOKEN"
 
-N059 · Google Glass, a smartwatch, a wall clock. Which one is no wearable?
+N059 · Google Glass, a smartwatch, a wall clock. Which one is not a wearable?
 
 > 1 C: "Google Glass · smartwatch · wall clock → not wearable?" · H: 4 s
 

@@ -44,7 +44,7 @@ N008 · And they work like a ruler inside us. With it we measure what is good an
 
 > 1 C: "INTERNAL STANDARD: what is desirable"
 
-N009 · Those that one does not give up at any price, we call core values. They hold also when nobody is looking.
+N009 · Those that you do not give up at any price, we call core values. They hold also when nobody is looking.
 
 > 1 C: "CORE VALUES: NOT negotiable, even when nobody watches"
 
@@ -86,7 +86,7 @@ N018 · Freedom is the terminal one, honesty is the instrumental one.
 
 > 1 C: "Goal · way"
 
-N019 · If a bank wants to be led by values, three things are needed. One must find them. One must tell them to everybody. And one must do what they say.
+N019 · If a bank wants to be led by values, three things are needed. First find them. Then tell them to everybody. And then act by them, every day.
 
 > 1 C: "Organisation led by VALUES: 1. IDENTIFY · 2. COMMUNICATE · 3. ALIGN practice with them"
 
@@ -102,7 +102,7 @@ N022 · Punish. The third is to act by them.
 
 > 1 C: "Align with practice"
 
-## What one does here
+## What we do here
 
 N023 · In Ballari, where our cashier Gurubasava comes from, nobody waits in a queue. Here everybody does. Nobody has ever told him. He just noticed it.
 
@@ -146,7 +146,7 @@ N032 · A belief says, how the world is. A value says, what is good.
 
 > 1 C: "BELIEF: what is TRUE · VALUE: what is GOOD"
 
-N033 · And beliefs sit deep. They are a part of us, and one does not change them quickly.
+N033 · And beliefs sit deep. They are a part of us, and you do not change them quickly.
 
 > 1 C: "Part of our IDENTITY, not easily changed"
 
@@ -154,7 +154,7 @@ N034 · How we feel about somebody, comes mostly from them. Before he has even o
 
 > 1 C: "Beliefs and perceptions shape our REACTION to people"
 
-N035 · So they are dangerous in a bank as well. All customers cheat a little. Everybody bends the rules before March. Who believes that, soon does it himself.
+N035 · So they are dangerous in a bank as well. All customers cheat a little. Everybody bends the rules before March. Somebody who believes that soon does it himself.
 
 > 1 C: ""Everybody bends the rules" → excuse for wrong"
 
@@ -168,7 +168,7 @@ N037 · The second one.
 
 ## Right and wrong
 
-N038 · At four o'clock Keerthana's little nephew comes, he is five. Did you eat biscuits? No, he says. And then, because one gets punished for it.
+N038 · At four o'clock Keerthana's little nephew comes, he is five. Did you eat biscuits? No, he says. And then, because you get punished for it.
 
 > 1 C: "The nephew, 5 years"
 
@@ -200,7 +200,7 @@ N045 · On the middle one, of what the others think, and of the law. That is the
 
 > 1 C: "2. CONVENTIONAL: approval of others · law and order"
 
-N046 · And on the highest one follows a principle that one has understood oneself. That is Halamma.
+N046 · And on the highest level people follow a principle that they have understood for themselves. That is Halamma.
 
 > 1 C: "3. POST-CONVENTIONAL: social contract · UNIVERSAL PRINCIPLES"
 
@@ -348,7 +348,7 @@ N080 · The tin is full again, and three things. One. Value, norm, belief. What 
 
 > 1 C: "Memory 1: value, norm, belief?" · H: 9 s
 
-N081 · A value says what is good, a norm what one does here, a belief what is true. Second. The three levels of Kohlberg?
+N081 · A value says what is good, a norm what you do here, a belief what is true. Second. The three levels of Kohlberg?
 
 > 1 C: "Memory 2: three levels?" · H: 8 s
 

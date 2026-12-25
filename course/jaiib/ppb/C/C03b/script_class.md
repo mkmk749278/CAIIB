@@ -180,7 +180,7 @@ N040 · Two more for the place.
 
 > 1 C: "Characters 7-8: LOCATION"
 
-N041 · That makes eight. And if one wants to be exact, three more, for the branch.
+N041 · That makes eight. And for the exact branch, three more.
 
 > 1 C: "Characters 9-11: BRANCH"
 

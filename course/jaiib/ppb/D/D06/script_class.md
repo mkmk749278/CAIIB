@@ -116,15 +116,15 @@ N025 · The rules for it came in November twenty twenty-five. Its great duties b
 
 > 1 C: "Rules: 14 November 2025 · main duties from MAY 2027"
 
-N026 · Until then, the old section holds, forty-three A of the Information Technology Act. Who is careless with such data, pays.
+N026 · Until then, the old section holds, forty-three A of the Information Technology Act. A company that is careless with such data must pay compensation.
 
 > 1 C: "Till then: IT Act s. 43A, compensation"
 
-N027 · In the new Act the fines are large. Who does not guard the data, up to two hundred and fifty crore rupees.
+N027 · In the new Act the fines are large. For not guarding the data, up to two hundred and fifty crore rupees.
 
 > 1 C: "No proper safeguards → penalty up to Rs 250 CRORE"
 
-N028 · And who has lost them and tells nobody, up to two hundred crore.
+N028 · And for losing them and telling nobody, up to two hundred crore.
 
 > 1 C: "Breach not reported → up to Rs 200 CRORE"
 
@@ -154,7 +154,7 @@ N034 · Praveen's nephew has made a programme that finds false notes. He is prou
 
 > 1 C: "A new idea: how to protect it?"
 
-N035 · What he has made, one cannot touch. It is intangible, a creation of the mind. And yet it belongs to him. That is intellectual property.
+N035 · What he has made cannot be touched. It is intangible, a creation of the mind. And yet it belongs to him. That is intellectual property.
 
 > 1 C: "INTELLECTUAL PROPERTY: creations of the MIND, INTANGIBLE"
 
@@ -182,7 +182,7 @@ N041 · All those four are industrial property. The paper asks for it with the l
 
 > 1 C: "Designs and geographical indications = INDUSTRIAL PROPERTY"
 
-N042 · And in the second room is the copyright. It protects how one has said something, and not the idea. Programmes for computers belong there too.
+N042 · And in the second room is the copyright. It protects the way in which something is said, and not the idea. Programmes for computers belong there too.
 
 > 1 C: "COPYRIGHT: books, music, films, SOFTWARE"
 
@@ -212,7 +212,7 @@ N048 · A patent lives for twenty years. And one counts from the day on which on
 
 > 1 C: "PATENT: 20 YEARS from the date of FILING (asked 16 times)"
 
-N049 · A trademark lives for ten, and one may renew it again and again.
+N049 · A trademark lives for ten, and you may renew it again and again.
 
 > 1 C: "TRADEMARK: 10 years, renewable for ever"
 
@@ -236,7 +236,7 @@ N054 · Until twenty thirty.
 
 > 1 C: "2010 + 20"
 
-N055 · And we ourselves? On our computers there must be no stolen programme. Who wants to be honest, pays for his software.
+N055 · And we ourselves? On our computers there must be no stolen programme. An honest bank pays for its software.
 
 > 1 C: "Banks: only LICENSED software"
 
@@ -250,11 +250,11 @@ N057 · Can we say, the computer has decided it? No. Somebody built it, and some
 
 > 1 C: ""The computer decided" ✗ → people stay RESPONSIBLE"
 
-N058 · So it must be fair, one must be able to explain it, and a person must be able to correct it.
+N058 · So it must be fair, we must be able to explain it, and a person must be able to correct it.
 
 > 1 C: "FAIR · EXPLAINABLE · human control"
 
-N059 · And one must not forget those who have no clever phone.
+N059 · And you must not forget those who have no clever phone.
 
 > 1 C: "Do not shut out people without smartphones"
 
@@ -330,7 +330,7 @@ N076 · No.
 
 > 1 C: "No"
 
-N077 · Four. Is intellectual property something one can touch?
+N077 · Four. Is intellectual property something you can touch?
 
 > 1 C: "4. Intellectual property: tangible?" · H: 4 s
 

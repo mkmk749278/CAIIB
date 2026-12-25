@@ -40,7 +40,7 @@ N007 · Everywhere in the world such money is called Central Bank Digital Curren
 
 > 1 C: "CBDC = CENTRAL BANK DIGITAL CURRENCY"
 
-N008 · So it is real money. A shop may not say that it is no money. It is legal tender.
+N008 · So it is real money. A shop may not say that it is not money. It is legal tender.
 
 > 1 C: "LEGAL TENDER · a LIABILITY of the central bank"
 
@@ -200,7 +200,7 @@ N045 · And one round of tests should be over within nine months.
 
 > 1 C: "One cohort: ordinarily within 9 MONTHS"
 
-N046 · Whoever is sent home, may come back with the same idea only after six months.
+N046 · Anyone who is sent home may come back with the same idea only after six months.
 
 > 1 C: "Rejected or exited: 6 months' COOLING period"
 

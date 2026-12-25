@@ -162,7 +162,7 @@ N036 · Two. Which school must he have passed? None. There was no such condition
 
 > 1 C: "Old: NO minimum EDUCATION"
 
-N037 · Do not mix that with the gift for Devamma. There, for bigger projects, one needs the eighth class.
+N037 · Do not mix that with the gift for Devamma. There, for bigger projects, you need the eighth class.
 
 > 1 C: "PMEGP: class VIII for bigger projects · NULM: none"
 
@@ -174,7 +174,7 @@ N039 · For persons with a disability it was five per cent.
 
 > 1 C: "Old: persons with disability 5 %"
 
-N040 · Four. The loan was paid back in five to seven years, and one could begin a few months later.
+N040 · Four. The loan was paid back in five to seven years, and the first instalment came only a few months later.
 
 > 1 C: "Old: repayment 5 to 7 YEARS, after a holiday of 6 to 18 months"
 
@@ -224,7 +224,7 @@ N051 · The first two thousand without any condition.
 
 > 1 C: "Up to Rs 2,000: NO CONDITIONS"
 
-N052 · For this one must be between eighteen and sixty-five.
+N052 · For this you must be between eighteen and sixty-five.
 
 > 1 C: "Age 18 to 65"
 
