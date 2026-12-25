@@ -45,7 +45,7 @@ N009 · And the recipe? And what the board said to each other?
 N010 · No. That's for the management.
 > 2 C: "✗ management belongs to the BOARD ( section 179 )"
 
-N011 · He gets the accounts, checked by an auditor. How many days before the yearly meeting? Twenty-one.
+N011 · He gets the accounts, checked by an auditor. They must reach him twenty-one days before the annual general meeting, the A-G-M.
 > 2 C: "21 DAYS"
 
 N013 · All those books lie at the registered office. Half the members live in Mangaluru, and they'd like to have the register there. More than how much of the members must live there?
@@ -84,7 +84,7 @@ N023 · No.
 N024 · And now the trap. May the proxy speak? May he raise his hand?
 > 3 C: "proxy may SPEAK? · vote by show of HANDS? · on a POLL?" · H: 5 s
 
-N025 · He mayn't speak, and mayn't raise his hand. He can only vote on a poll.
+N025 · He can't speak, and he can't raise his hand. He can only vote on a poll.
 > 3 C: "✗ SPEAK · ✗ HANDS · ✓ only on a POLL"
 
 N026 · For how many members at the most can one driver come?
@@ -168,11 +168,11 @@ N050 · And if the board does nothing?
 N051 · They call it themselves, within three months. And the company pays.
 > 5 C: "they CALL it themselves within 3 MONTHS · company pays"
 
-N052 · Twenty-one, forty-five, three. What's what?
-> 5 C: "21 DAYS = ? · 45 DAYS = ? · 3 MONTHS = ?" · H: 7 s
+N052 · Once more, mixed up. Forty-five days, three months, twenty-one days. Which one's for what?
+> 5 C: "45 DAYS = ? · 3 MONTHS = ? · 21 DAYS = ?" · H: 7 s
 
-N053 · The board calls, the meeting's held, they do it themselves.
-> 5 C: "board CALLS · meeting HELD · members THEMSELVES"
+N053 · Within forty-five days the meeting's held. Within three months they do it themselves. And within twenty-one days the board must call it.
+> 5 C: "45: meeting HELD · 3 MONTHS: members THEMSELVES · 21: board CALLS"
 
 N054 · And if the big ones are really treating the small ones badly? Then the way's to?
 > 5 C: "OPPRESSION and mismanagement → complain to ?" · H: 4 s
@@ -219,7 +219,7 @@ N065 · And sometimes the name in the book isn't the real owner. The shares stan
 N066 · Declare it, both of them, within thirty days. Otherwise he can't claim any right.
 > 7 C: "DECLARE within 30 DAYS ( section 89 )"
 
-N067 · And a human being who really controls ten per cent from behind has to come out into the light.
+N067 · And a human being who holds ten per cent or more from behind has to declare it too. He's called a significant beneficial owner.
 > 7 C: "holds 10 % or more INDIRECTLY = SIGNIFICANT BENEFICIAL OWNER → must DECLARE"
 
 N068 · And whoever pretends to be the owner of somebody else's shares goes to prison. For one year at least, and up to three.

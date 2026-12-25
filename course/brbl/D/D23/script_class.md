@@ -87,7 +87,7 @@ N024 · A company for one person. May it have two directors?
 N025 · Yes, even up to fifteen. Only one member, but more than one director.
 > 3 C: "✓ 1 member, 1 to 15 directors"
 
-N026 · Two kinds have no upper limit at all.
+N026 · Two kinds have no upper limit of fifteen at all, Government companies and section eight companies.
 > 3 C: "no limit of 15: GOVERNMENT companies · SECTION 8 companies"
 
 
@@ -99,7 +99,7 @@ N027 · Two Indians in Dubai want to start a private company here, and be its tw
 N028 · No. At least one director has to have been here for how many days? A hundred eighty-two.
 > 4 C: "182 DAYS in the financial year"
 
-N030 · Careful. With an LLP it was fewer. How many days for a company, and how many for an LLP?
+N030 · Careful. For a partner in an LLP it was fewer days than for a company's director. How many days for each?
 > 4 C: "resident: COMPANY director = ? · LLP partner = ?" · H: 5 s
 
 N031 · A hundred eighty-two, and a hundred twenty.
@@ -123,7 +123,7 @@ N035 · And a public one that isn't listed? If it's large. There are two numbers
 N036 · And small private ones?
 > 5 C: "PRIVATE company → woman director compulsory?" · H: 4 s
 
-N037 · No. One printed answer said yes. That was wrong.
+N037 · No. The answer key of one old paper said yes. That was wrong.
 > 5 C: "✗ not required"
 
 N038 · Public, unlisted, capital ninety crore, turnover three hundred ten. Does it need a woman on the board?
@@ -186,17 +186,17 @@ N055 · May they give him shares of the company as a present, for good work?
 N056 · No. Then he wouldn't be independent any more.
 > 6 C: "✗ no STOCK OPTIONS"
 
-N057 · When does he have to say, I'm independent?
-> 6 C: "declares INDEPENDENCE: at his first meeting, and ?" · H: 4 s
+N057 · He has to declare, I'm independent. He does it at the first board meeting he sits in, and at the first one of every financial year. Is that enough, if something changes in between?
+> 6 C: "declares INDEPENDENCE: at his FIRST board meeting · first one of every financial YEAR · something changes → ?" · H: 4 s
 
-N058 · At the first one of each year as well. And whenever something changes.
+N058 · No. Then he has to declare it again.
 > 6 C: "+ first meeting of every YEAR + on any CHANGE"
 
-N059 · And for how long? Five years, and then once more by a special resolution. After that he has to stay away for how long?
-> 6 C: "term: 5 YEARS + 5 more by SPECIAL RESOLUTION · then away for ?" · H: 4 s
+N059 · And for how long? Five years, and then once more by a special resolution. After that he has to stay away for three years. So how long can he sit there in one stretch?
+> 6 C: "term: 5 YEARS + 5 more by SPECIAL RESOLUTION · then 3 YEARS away → longest stretch = ?" · H: 5 s
 
-N060 · Three years.
-> 6 C: "3 YEARS of cooling off"
+N060 · Ten years.
+> 6 C: "10 YEARS, then 3 YEARS of cooling off"
 
 N061 · If the company does something wrong, is he always liable?
 > 6 C: "company breaks the law → independent director liable?" · H: 4 s
