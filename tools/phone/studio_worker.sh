@@ -18,7 +18,7 @@ RETRY_STEP=${RETRY_STEP:-15}
 HEAVY_QUIET=${HEAVY_QUIET:-1200}; HEAVY_JOB_MAX=${HEAVY_JOB_MAX:-14400}
 RCLONE_FLAGS=(--retries 10 --low-level-retries 20 --retries-sleep 10s --contimeout 30s)
 mkdir -p "$WORK/inbox" "$WORK/logs"
-LANE=main
+LANE=main; LOST=""
 
 say() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] [$LANE] $*"; }
 
@@ -57,6 +57,7 @@ run_with_retry() {
     fi
     echo "[$(date '+%H:%M:%S')] [WARN] Attempt $attempt failed (network/upload hiccup)."
     if tail -n 12 "${LOG_FILE:-/dev/null}" 2>/dev/null | grep -q "Too Many Requests"; then echo "YouTube is busy; asking again now makes it worse."; return 1; fi
+    if tail -n 12 "${LOG_FILE:-/dev/null}" 2>/dev/null | grep -q "NO SIGN-IN INSIDE A JOB\|Google Drive did not answer"; then echo "A Google Drive problem, not the network; no quick retry."; return 1; fi
     if [ "$attempt" -lt "$max_attempts" ]; then
       local wait_s=$((attempt * RETRY_STEP))
       echo "[$(date '+%H:%M:%S')] [WAIT] Retrying in ${wait_s}s..."
@@ -111,8 +112,50 @@ lane_of() { case "$1" in fetch_*|upload_vo) echo heavy;; *) echo quick;; esac; }
 use_conf() {
   local main; main=$(unset RCLONE_CONFIG; rclone config file </dev/null | tail -1)
   local mine="$WORK/rclone_$LANE.conf"
-  if [ ! -f "$mine" ] || [ "$main" -nt "$mine" ]; then (umask 077; cp "$main" "$mine"); fi
+  if [ ! -f "$mine" ] || [ "$main" -nt "$mine" ]; then (umask 077; cp "$main" "$mine"); one_signin "$mine"; fi
   export RCLONE_CONFIG="$mine"
+}
+
+# One Google sign-in for every project (2026-12-26). Two projects' scripts kept sign-ins of their own ("moe", "bob"); one expired unseen, and finished
+# downloads could not go up while "creator" worked all along. In this lane's copy every other Drive remote gets creator's sign-in and keeps its folder,
+# so an old script works too. The phone's own rclone settings are never touched.
+one_signin() {
+  python3 - "$1" <<'PY' || say "could not share the Drive sign-in with the other remotes"
+import configparser, os, sys
+p = sys.argv[1]; c = configparser.RawConfigParser(delimiters=("=",)); c.optionxform = str; c.read(p, encoding="utf-8")
+if c.has_section("creator") and "refresh_token" in c.get("creator", "token", fallback=""):
+    for r in c.sections():
+        if r == "creator" or c.get(r, "type", fallback="") != "drive": continue
+        for k in ("client_id", "client_secret", "token"):
+            v = c.get("creator", k, fallback="")
+            if v: c.set(r, k, v)
+            else: c.remove_option(r, k)
+    with open(os.open(p + ".new", os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600), "w", encoding="utf-8") as h: c.write(h)
+    os.replace(p + ".new", p)
+PY
+}
+
+# A project's script runs with nobody at the screen: a sign-in page there froze the download lane twice (24 and 25 Dec 2026). So inside a job "rclone"
+# refuses to open one, and the script's input is empty.
+project_script() {
+  local real; real=$(command -v rclone); mkdir -p "$WORK/bin"
+  cat > "$WORK/bin/rclone.$LANE" <<EOF
+#!$(command -v bash)
+case "\${1:-} \${2:-}" in "config reconnect"|"config create"|"config update"|"authorize "*) echo "NO SIGN-IN INSIDE A JOB: use the remote creator." >&2; exit 3;; esac
+exec "$real" "\$@"
+EOF
+  chmod +x "$WORK/bin/rclone.$LANE" && mv "$WORK/bin/rclone.$LANE" "$WORK/bin/rclone"
+  logged env PATH="$WORK/bin:$PATH" STUDIO_WORKER=1 "$@" </dev/null
+}
+
+# Projects and folders come fresh from Drive every 10 minutes: a new project needs no line from the owner. A broken file never replaces a good one.
+sync_routes() {
+  local now; now=$(date +%s); [ $((now - ${ROUTES_LAST:-0})) -ge "${ROUTES_SEC:-600}" ] || return 0
+  ROUTES_LAST=$now
+  timeout 60 rclone copyto "${QUEUE}worker/routes.tsv" "$ROUTES.new" --retries 1 </dev/null 2>/dev/null || return 0
+  if awk -F'\t' '/^#/ || /^[[:space:]]*$/ {next} NF<2 {bad=1} {n++} END {exit !(n && !bad)}' "$ROUTES.new"; then
+    cmp -s "$ROUTES.new" "$ROUTES" && rm -f "$ROUTES.new" || { mv "$ROUTES.new" "$ROUTES"; say "Project list renewed from Drive."; }
+  else rm -f "$ROUTES.new"; say "The project list in Drive is broken; keeping the old one."; fi
 }
 
 drive_ok() { timeout 120 rclone lsf "${QUEUE}pending" --max-depth 1 --retries 1 --contimeout 20s </dev/null >/dev/null 2>"$WORK/drive_err_$LANE"; }
@@ -128,7 +171,7 @@ check_drive() {
   # An unfinished sign-in wipes the login from this lane's copy of the settings while the main one is fine: take the main one again (2026-12-24).
   local main; main=$(unset RCLONE_CONFIG; timeout 20 rclone config file </dev/null | tail -1)
   if [ -s "$main" ] && ! cmp -s "$main" "$RCLONE_CONFIG"; then
-    (umask 077; cp "$main" "$RCLONE_CONFIG"); if drive_ok; then say "Drive login of this lane repaired from the main one."; return 0; fi
+    (umask 077; cp "$main" "$RCLONE_CONFIG"); one_signin "$RCLONE_CONFIG"; if drive_ok; then say "Drive login of this lane repaired from the main one."; return 0; fi
   fi
   say "Drive does not answer this lane; next try in $((DOWN_SEC / 60)) minutes. $(tail -c 160 "$WORK/drive_err_$LANE" | tr '\n' ' ')"
   if [ "$LANE" = quick ] && [ ! -f "$WORK/drive_down" ]; then
@@ -161,7 +204,7 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
   case "$ACTION" in
     ping)
       {
-        echo "STATUS=ONLINE"; echo "VERSION=v3.1"
+        echo "STATUS=ONLINE"; echo "VERSION=v3.2"
         echo "REMOTES=$(rclone listremotes </dev/null | tr '\n' ' ')"
         echo "YT_DLP=$(yt-dlp --version 2>/dev/null || echo missing)"
         echo "GH_AUTH=$(gh auth status >/dev/null 2>&1 && echo OK || echo NOT_LOGGED_IN)"
@@ -190,14 +233,14 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
       local script target tmp; script=$(route "$REPO" 5); target=$(route "$REPO" 3); tmp="$WORK/fetch_${REPO}.sh"
       [ -n "$script" ] && [ -n "$target" ] || { reject "fetch_media not offered for $REPO"; return; }
       safe_urls || return
-      do_fetch() { fetch_repo_script "$REPO" "$script" "$tmp" && logged bash "$tmp" "$target" "${SAFE_URLS[@]}"; }
+      do_fetch() { fetch_repo_script "$REPO" "$script" "$tmp" && project_script bash "$tmp" "$target" "${SAFE_URLS[@]}"; }
       run_with_retry do_fetch || STATUS=failed ;;
 
     fetch_captions)  # a list file in the project's repo, a slice at a time: {"list": "research/x/videos.tsv", "dest": "<Drive folder>"}
       local script list dest tmp rc; script=$(route "$REPO" 6); list=$(field '.list // ""'); dest=$(field '.dest // ""'); tmp="$WORK/caps_${REPO}.sh"
       [ -n "$script" ] || { reject "fetch_captions not offered for $REPO"; return; }
       [[ "$list" =~ ^[A-Za-z0-9._/-]+$ && "$dest" =~ ^[A-Za-z0-9._/-]+$ && "$list$dest" != *..* ]] || { reject "list or dest"; return; }
-      fetch_repo_script "$REPO" "$script" "$tmp" && logged env MAX="${CAPTIONS_SLICE:-10}" bash "$tmp" "$dest" "@$list"; rc=$?
+      fetch_repo_script "$REPO" "$script" "$tmp" && project_script MAX="${CAPTIONS_SLICE:-10}" bash "$tmp" "$dest" "@$list"; rc=$?
       case $rc in 0) ;; 75) STATUS=again;; *) STATUS=failed;; esac ;;
 
     fetch_transcript)
@@ -274,6 +317,8 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
 come_back() {
   local n waits=(${BACK_MIN:-20 60 180}); [[ $STATUS == failed && $ACTION == fetch_* ]] || return 0
   grep -q "^REJECTED" "$LOG_FILE" && return 0
+  # Drive itself is away: the job waits for it and loses none of its tries
+  if ! drive_ok; then echo "Google Drive is away; this job waits for it." | tee -a "$LOG_FILE"; STATUS=again; return 0; fi
   mkdir -p "$WORK/later"; n=$(sed -n 1p "$WORK/later/$JOB" 2>/dev/null || echo 0); n=${n:-0}
   if [ "$n" -ge "${#waits[@]}" ]; then rm -f "$WORK/later/$JOB"; return 0; fi
   printf '%s\n%s\n' $((n + 1)) $(( $(date +%s) + waits[n] * 60 )) > "$WORK/later/$JOB"
@@ -291,7 +336,7 @@ finish() {  # log up, job out of running/
   wait_for_net
   timeout 600 rclone copyto "$LOG_FILE" "${QUEUE}logs/${JOB%.json}.log" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null
   local to=$STATUS; [ "$STATUS" = again ] && to=pending
-  timeout 600 rclone moveto "${QUEUE}running/$JOB" "${QUEUE}$to/$JOB" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null || say "could not move $JOB to $to/"
+  timeout 600 rclone moveto "${QUEUE}running/$JOB" "${QUEUE}$to/$JOB" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null || { say "could not move $JOB to $to/"; LOST=1; }
   say "Finished $JOB -> $STATUS"
   [ "$ACTION" = gemini_alert ] || case $STATUS in
     done) notify_phone "Studio OK: $ACTION" "${REPO:+$REPO }${SLUG:-$JOB} finished cleanly." "studio-$JOB" ;;
@@ -396,6 +441,7 @@ post_status() {
     for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done
     if [ -f "$WORK/busy_heavy" ]; then j=$(cat "$WORK/busy_log" 2>/dev/null); echo "Download lane: in a job, last line $(( (now - $(stat -c %Y "$j" 2>/dev/null || echo "$now")) / 60 )) min ago: $(grep -h '^List: ' "$j" 2>/dev/null | tail -1), $(grep -hc '^== [0-9]' "$j" 2>/dev/null) asked in this round"; fi
     if command -v termux-battery-status >/dev/null; then echo "Battery: $(timeout 5 termux-battery-status 2>/dev/null | jq -r '"\(.percentage)% \(.status)"' 2>/dev/null)"; fi
+    echo "Worker v3.2. Google sign-in: one for all projects (creator), $([ -f "$WORK/drive_down" ] && echo LOST || echo working). Never ask the owner for another remote (moe, bob)."
     echo "Free space: $(df -h "$HOME" | awk 'END {print $4}')"
     echo "Now: $(timeout 60 rclone lsf "${QUEUE}running" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
     echo "Waiting: $(timeout 60 rclone lsf "${QUEUE}pending" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
@@ -432,7 +478,8 @@ case "${1:-start}" in
     [ "$LANE" = quick ] && every=$QUICK_SEC || every=$HEAVY_SEC
     while true; do
       [ "$LANE" = heavy ] && touch "$WORK/beat_heavy"
-      if check_drive; then round; [ "$LANE" = quick ] && { revive_heavy; wake_pool; post_status; }; sleep "$every"; else sleep "$DOWN_SEC"; fi
+      # a job stranded in running/ while Drive was away goes back to the queue (heavy lane only: the quick lane may have workflows in work beside it)
+      if check_drive; then [ "$LANE" = heavy ] && [ -n "$LOST" ] && { LOST=""; recover; }; [ "$LANE" = quick ] && sync_routes; round; [ "$LANE" = quick ] && { revive_heavy; wake_pool; post_status; }; sleep "$every"; else LOST=1; sleep "$DOWN_SEC"; fi
     done ;;
   status)
     for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done

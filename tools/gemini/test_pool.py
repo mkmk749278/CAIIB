@@ -93,4 +93,9 @@ ok('a stage video goes before an older listen', gives(pool.decide(J, s, T + 20))
 s = state('1', '2'); pool.CFG['hold'] = 4; J = {'a': job(T, slug='STAGE_AR'), 'b': job(T + 1, slug='STAGE_B01')}
 s['held'] = {k: dict(g='1', asked=J[k]['asked'], given=T) for k in J}; s['held']['l'] = dict(g='1', asked=T, given=T - 9 * MIN); J['l'] = job(T, slug='BRBL_LISTEN_D01')
 pool.decide(J, s, T + 31 * MIN); ok('two videos behind a listen with one Gemini: they do not both stay there', len({s['held'][k]['g'] for k in 'ab' if k in s['held']} - {'1'}), 1)
+s = state('1', '2'); pool.CFG['hold'] = 4; s['geminis']['1']['free_at'] = T; s['geminis']['2']['free_at'] = T - 9 * 3600
+J = {f'j{i}': job(T + i) for i in range(4)}; J['v'] = job(T + 9, slug='STAGE_B01'); s['held'] = {k: dict(g='2', asked=J[k]['asked'], given=T + 9) for k in J}
+pool.decide(J, s, T + 20); ok('a Gemini silent for hours keeps one job as a test, and no video', [k for k in s['held'] if s['held'][k]['g'] == '2'], ['j0'])
+ok('the video goes to the one that saves', s['held']['v']['g'], '1')
+J['j0']['answered'] = T + 60; J.update({f'n{i}': job(T + 61 + i) for i in range(6)}); pool.decide(J, s, T + 70); ok('after its next answer it gets a full list again', sum(h['g'] == '2' for h in s['held'].values()) > 1, True)
 print(f'pool: {n} cases PASS')
