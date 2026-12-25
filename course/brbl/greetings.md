@@ -76,3 +76,6 @@
 | C08b | He has it with him, in a plastic sleeve. The certificate of… | Only one of them hurts. | Anegundi Stone Bank (Neelakantha, Rehana): fund 290 < 300; cancellation told 3 March → 2 April |
 | C09 | The napkin is still lying there. Twenty-two per cent of the debt,… | Imran sits down. | Mundgod Lamp Bank (Dorji, Sangeetha): payment ₹4 crore after the sale; receipts 50 crore, holder 30 = 60 % < 75 % |
 | C15b | Eight lakh rupees. Shivappa's written it out neatly, with a stamp under… | But the lift costs something. | Jalahalli Granite Bank (Lakshmana): admitted 60 of 85 lakh; set-off 5 → 80; sale 72 − 4 = 68 → short 12 |
+| B17 | Nikhil has put on two jackets, and still his teeth chatter. Around… | You have three. | Uppunda Shore Bank, Uppunda (Zohra, Gilbert) |
+| C12 | It's behind the mill. Two acres, a well, and at the moment… | How long does it take there, asks Shivappa. | Navali Farm Bank, an RRB (Jayashree, Clement of Navali Cold Stores Private Limited): 5 ÷ 25 = 20 % ✓ |
+| C15 | She doesn't know our case, so she reads it from the first… | He wants money from you. | Turvihal Cotton Bank (Eramma, Sadiq): 10 August → 9 September → 24 September; 30 September is day 51 |
