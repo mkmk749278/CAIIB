@@ -48,7 +48,7 @@ N010 · Now a sum. The branch has collected eighty crore in green deposits. Sixt
 N011 · Eighteen crore. May the bank buy shares with it meanwhile?
 > 2 B: "₹18 crore not yet allocated → buy SHARES?" · H: 4 s
 
-N012 · No. Only quite safe things that it can turn into money at once, for a year at most.
+N012 · No. Only quite safe papers, level one, that it can turn into money at once, for a year at most.
 > 2 C: "park only in LEVEL 1 liquid assets · original term ≤ 1 YEAR"
 
 N013 · Collected eighty, lent sixty-two, waiting eighteen. That's what the bank has to publish. A minus B is C.
@@ -66,14 +66,14 @@ N015 · That's the first way. The weather itself does the damage. It's called ph
 N016 · Chronic.
 > 3 C: "CHRONIC: sea level, changed rainfall"
 
-N017 · The second way's quieter. No drop of water, no storm. But the State puts a tax on coal. A firm with old boilers can't bear it. Or everybody buys electric scooters, and the garage closes.
+N017 · The second way's quieter. It's called transition risk, because the world is changing over. No drop of water, no storm. But the State puts a tax on coal. A firm with old boilers can't bear it. Or everybody buys electric scooters, and the garage closes.
 > 3 C: "2 TRANSITION RISK: new LAW, carbon TAX, new TECHNOLOGY, changed taste"
 
-N018 · A coal plant that nobody needs any more, although it could still run for twenty years. What do you call such a thing?
-> 3 C: "still works, but worth nothing now = ? ASSET" · H: 5 s
+N018 · And a coal plant that nobody needs any more, although it could still run for twenty years, is a stranded asset. Which of the two ways did that to it, the weather or the change?
+> 3 C: "STRANDED ASSET: still works, but worth nothing now → PHYSICAL or TRANSITION?" · H: 5 s
 
-N019 · A stranded asset. Like a ship on the sand.
-> 3 C: "STRANDED ASSET"
+N019 · The change. There it lies, like a ship on the sand.
+> 3 C: "TRANSITION"
 
 N020 · Sort them. A cyclone. A tax on smoke. Less rain every year. A new battery that makes the old ones worthless.
 > 3 C: "cyclone · smoke tax · less rain every year · new battery → PHYSICAL or TRANSITION?" · H: 10 s
@@ -114,7 +114,7 @@ N030 · Sometimes the State or a foundation takes the first loss on itself, so t
 
 ## What does a tonne cost?
 
-N031 · Kabir wants new motors for the dryers, better ones. They cost forty lakh. Every year they save six lakh in electricity, for five years. And every year four hundred tonnes of smoke don't go into the air.
+N031 · Now back to Thulir, for the sum. Take your calculator. Kabir wants new motors for the dryers, better ones. They cost forty lakh. Every year they save six lakh in electricity, for five years. And every year four hundred tonnes of smoke don't go into the air.
 > 5 C: "NEW MOTORS: ₹40 LAKH · saves ₹6 LAKH a year · 5 YEARS · 400 TONNES of CO₂ a year"
 
 N032 · How much does he save on electricity altogether? And what do the motors really cost, then?
@@ -139,16 +139,16 @@ N038 · Minus five lakh. The smoke's saved, and you earn on top of it. A minus i
 > 5 B: "NEGATIVE cost = it PAYS for itself"
 
 N039 · Now for the careful ones. Money in five years is worth less than money today. At ten percent, five yearly amounts of one rupee are worth three point seven nine zero eight rupees today. You get this factor in the exam. What are the six lakh a year worth today?
-> 5 B: "factor at 10%, 5 years = 3.7908 · 6,00,000 × 3.7908 = ?" · H: 10 s
+> 5 B: "factor at 10%, 5 years = 3.7908 · 6,00,000 × 3.7908 = ?" · H: 16 s
 
 N040 · Twenty-two lakh seventy-four thousand four hundred eighty. So how much do the motors really cost?
-> 5 B: "40,00,000 − 22,74,480 = ?" · H: 8 s
+> 5 B: "40,00,000 − 22,74,480 = ?" · H: 12 s
 
-N041 · Seventeen lakh twenty-five thousand five hundred twenty. And now comes the trap. You've got to weigh the tonnes with the same factor, too.
-> 5 B: "₹17,25,520 · tonnes: 400 × 3.7908 = ?" · H: 8 s
+N041 · Seventeen lakh twenty-five thousand five hundred twenty. And now comes the trap. The tonnes have to be weighed with the same factor, too. Four hundred tonnes a year, times three point seven nine zero eight. How many is that?
+> 5 B: "₹17,25,520 · tonnes: 400 × 3.7908 = ?" · H: 13 s
 
-N042 · One thousand five hundred sixteen point three two. And what's one tonne?
-> 5 B: "17,25,520 ÷ 1,516.32 = ?" · H: 10 s
+N042 · One thousand five hundred sixteen point three two. And what does one tonne cost now?
+> 5 B: "17,25,520 ÷ 1,516.32 = ?" · H: 17 s
 
 N043 · One thousand one hundred thirty-eight rupees, a little less. Money and tonnes, always both by the same factor.
 > 5 B: "≈ ₹1,138 A TONNE · discount MONEY and TONNES"
