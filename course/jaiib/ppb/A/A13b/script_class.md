@@ -28,11 +28,11 @@ N004 · The rule begins with a no. A person who lives in India may not buy land 
 
 > 1 C: "Resident: may NOT acquire immovable property outside India, except ... (FEM Overseas Investment Rules 2022, r. 21)"
 
-N005 · You know the largest one already. Out of his yearly pot, the two hundred and fifty thousand dollars of the L-R-S, he may buy a flat. So may Philomina, with what she brought home in her R-F-C account.
+N005 · You know the largest one already. Out of his yearly limit, the two hundred and fifty thousand dollars of the Liberalised Remittance Scheme, L-R-S, he may buy a flat. So may Philomina, with what she brought home in her Resident Foreign Currency account, R-F-C.
 
 > 1 C: "Allowed: out of LRS money · out of an RFC account · by inheritance"
 
-N006 · Devaraj asks what his island costs in such pots. Forty years, says Thimmaiah after some counting.
+N006 · Devaraj asks how many years he must save up this limit for his island. Forty, says Thimmaiah after some counting.
 
 > 1 C: "LRS: USD 2,50,000 a year"
 
@@ -56,13 +56,13 @@ N011 · Mark the one who needs to think again. Pauline, a French teacher who liv
 
 > 1 C: "Pauline: French national, cottage in France · Devaraj: 3-year lease · brother: hotel, USD 2 million → not free?" · H: 9 s
 
-N012 · The brother. Two million is eight times his yearly pot.
+N012 · The brother. Two million is eight times his yearly limit.
 
 > 1 C: "Brother: far above the LRS limit"
 
 ## The old engineer goes home
 
-N013 · On the bench by the window waits Mr Walker, seventy, from Australia. He built the steel plant at Toranagallu and retired here. Now he wants to go home to his daughter, with everything that he has saved.
+N013 · Now, what about a foreigner who lived here and wants to take his savings back home? On the bench by the window waits Mr Walker, seventy, from Australia. He built the steel plant at Toranagallu and retired here. Now he wants to go home to his daughter, with everything that he has saved.
 
 > 1 C: "Mr Walker · Australian · retired from a job in India"
 
@@ -80,7 +80,7 @@ N016 · Two groups cannot use this door: citizens of Nepal and Bhutan. And a Per
 
 ## Ten thousand dollars from Ohio
 
-N017 · Devaraj goes away to think about a boat instead. Now the letter of Meenakshi. Why should anybody object to a gift for a school?
+N017 · Devaraj goes away to think about a boat instead. Now let us look at Meenakshi's letter. Why should anybody object to a gift for a school?
 
 > 1 C: "Why control foreign donations?"
 
@@ -186,7 +186,7 @@ N039 · If it is cancelled for good, she loses all of it. What was not used goes
 
 > 1 C: "CANCELLATION: unspent contribution and assets vest in the prescribed authority"
 
-N040 · You hear perhaps of a new Bill about this, says Thimmaiah. A Bill is only a wish. As long as Parliament has not passed it, you do not write it into your answer.
+N040 · You may hear about a new FCRA Bill in the news, says Thimmaiah. A Bill is only a wish. As long as Parliament has not passed it, you do not write it into your answer.
 
 > 1 C: "FCRA Amendment BILL 2026: not law (re-check before the exam)"
 
@@ -228,7 +228,7 @@ N049 · No. The ministry must be asked. A bed is also hospitality.
 
 > 1 C: "Hospitality in kind counts"
 
-N050 · And at last Marta, from Poland. Her husband was from here, and he has died. She inherits ninety lakh rupees, and she wants to take them home to Kraków this year. Is it allowed?
+N050 · And at last Marta, from Poland. Her husband was from here, and he has died. She inherits ninety lakh rupees, and she wants to take that money home to Kraków this year. Is it allowed?
 
 > 1 C: "Q4. Foreign widow · Rs 90 lakh → allowed?" · H: 7 s
 
@@ -288,7 +288,7 @@ N063 · The one of nineteen seventy-six. Second. A registration is suspended. Ho
 
 > 1 C: "1976 Act · Memory 2: during suspension?" · H: 7 s
 
-N064 · A quarter, with the yes of the central government. Third. Before which day must a house abroad have been bought, so that no rule touches it?
+N064 · A quarter, with the central government's approval. Third. Before which day must a house abroad have been bought, so that no rule touches it?
 
 > 1 C: "25 %, Central Government · Memory 3: old property abroad, date?" · H: 6 s
 
@@ -300,7 +300,7 @@ N066 · One million US dollars.
 
 > 1 C: "USD 1 million"
 
-N067 · Meenakshi tells it to her trustees in the evening. First the paper from the Home Ministry, then the account in Delhi, then the school. Four fifths for the children, nothing for the sister, and in nine months the books are open. And if a politician or a newspaper asks for some of it: never.
+N067 · Meenakshi tells it to her trustees in the evening. First the paper from the Home Ministry, then the account in Delhi, then the school. Four fifths for the children, nothing for the sister, and in nine months the books are open. And a politician or a newspaper may never take such money at all.
 
 > 1 M: centre "A13b: land abroad, gifts from abroad" · "Resident + house abroad: no, except LRS, RFC, inherited · free: foreign national, before 8 Jul 1947, lease ≤ 5 years · proceeds back in 180 days" · "Foreign national: retired here, or widow(er): USD 1 mn a year · not Nepal, Bhutan, PIO" · "FCRA 2010 (old 1976), in force 1 May 2011, Home Ministry · never: candidates, legislators, parties, judges, public servants, press" · "Registration 5 years, renew in the last 6 months, purpose + State on it (June 2026) · SBI New Delhi" · "20 % office · no transfer · FC-4 in 9 months · bank 48 hours · suspension 25 % · cancellation: vests"
 
