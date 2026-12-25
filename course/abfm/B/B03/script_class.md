@@ -1,6 +1,6 @@
 # B03 · "One Price for All the Money: Newer Ways and the WACC" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/8/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 8 / 9 (r1); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 8 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: B1.6 — Sources of finance: other methods of financing and alternative financing strategies; weighted average cost of capital.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Hoysala Coir, Tiptur (Bharati, Samuel).

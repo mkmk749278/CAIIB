@@ -1,6 +1,6 @@
 # A06 · "Who Decided This Target? The Parts of a Plan, and Management by Objectives" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/8.5/8.5/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, rewritten by Claude · fresh blind listens: r1 8/8.5/8.5/9, points fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 8.5 / 8.5 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A2.6, A2.5 — Components of planning; Management by Objectives, SMART goals.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan) and Kundgol branch (Vaishali); see `story_A.md`. Case: Vedavati Commercial Bank, Davangere (Pavithra, Lalitha).
