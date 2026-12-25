@@ -1,6 +1,6 @@
 # A06b · "Accounts of Companies, Trusts and Societies" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2, live rewrite by Claude on a Gemini draft**
+- Status: **c2 LOCKED (25 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.2 Non-individual accounts (Steps 5–6): Companies (OPC, Private, Public, Government, MOA/AOA, Form INC-20A, Board Resolution, joint operation, corporate partner), Trusts, and Cooperative Societies.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Srinivas (spice-packing company director), Meenakshi (temple & school trustee), Hanumantha (weavers' cooperative secretary). Case: Tungabhadra Bank, Ballari: Deepa (branch officer), Kiran, Anitha, Ramesh, Padma.
@@ -178,7 +178,7 @@ N034 · How does a trust show that it exists? With its registration certificate 
 
 > 1 C: "Trust KYC (RBI KYC Directions, 2025, Para 35): Regn Cert · Trust Deed · PAN / Form 60"
 
-N034a · Then the people again. The trustees, and anybody with an interest of ten per cent or more. It was fifteen, till March twenty twenty-three. And we write down all names: the settlor, the trustees, the beneficiaries, and the protector, if somebody was named to watch over the trustees.
+N034a · Then the people again. The trustees, and any beneficial owner with an interest of ten per cent or more. It was fifteen, till March twenty twenty-three. And we write down all names: the settlor, the trustees, the beneficiaries, and the protector, if somebody was named to watch over the trustees.
 
 > 1 C: "Trust BO: >=10% interest (lowered from 15% in Mar 2023) · List settlor, trustees, protector, beneficiaries"
 
