@@ -279,7 +279,7 @@ N080 · Outsiders.
 
 ## The second signature
 
-N081 · Raghu pays the machine. And Nagaveni, the second director, scolds him for half an hour. Tell me the three doctrines, each one with whom it protects, and the four times when the door doesn't help.
+N081 · Raghu pays for the machine. And Nagaveni, the second director, scolds him for half an hour. Tell me the three doctrines, each one with whom it protects, and the four times when the door doesn't help.
 > 10 C: "ULTRA VIRES? · CONSTRUCTIVE NOTICE? · INDOOR MANAGEMENT + 4 ✗?" · H: 22 s
 
 N082 · Beyond the objects it's void. What's public, you're taken to know, and that protects the company. What's inside, you may assume, and that protects you. But not if you knew better. Not with a forgery, or when it smelt. And not if you'd never read the articles.

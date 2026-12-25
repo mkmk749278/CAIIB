@@ -18,7 +18,7 @@ N001 · There are biscuit crumbs on the form. Mr. Pinto's written three names on
 N002 · All three of them want to be members of Tengina.
 > 1 S: a share form with crumbs and three names written on it
 
-N003 · How many of the three can be? Today you'll sort people at a door. Who comes in, how he comes in, how he goes out again. And at the end two numbers about a book that's closed.
+N003 · How many of the three can be? Today you'll sort people at a door. Who comes in, how he comes in, how he goes out again. And at the end three numbers about a book that's closed.
 > 1 C: "who CAN be a member? · how IN? · how OUT? · the REGISTER closed: how long?"
 
 
@@ -81,7 +81,7 @@ N020 · And a company, can that be a member of another company?
 N021 · Yes. It's a person. But its own papers have to allow it.
 > 3 C: "✓ if its memorandum, articles AUTHORISE it"
 
-N022 · And a daughter company in her mother?
+N022 · And a subsidiary, a daughter company, in the holding company above it?
 > 3 C: "SUBSIDIARY in its HOLDING company?" · H: 4 s
 
 N023 · No.
@@ -123,11 +123,11 @@ N033 · Two, one, six.
 
 ## Sold, or inherited
 
-N034 · How do you get out? The usual way is, you sell. For this there's a form. Both sides sign it, it's stamped, and then it has to be with the company within how many days?
-> 5 C: "SELL: transfer form, stamped, signed → to the company within ? days" · H: 4 s
+N034 · How do you get out? The usual way is, you sell. For this there's a form. Both sides sign it, it's stamped, and then it has to be with the company within sixty days. Signed on the first of April, handed in on the tenth of June. In time?
+> 5 C: "SELL: transfer form, stamped, signed → to the company within 60 DAYS · 1 April → 10 June: in time?" · H: 5 s
 
-N035 · Sixty.
-> 5 C: "60 DAYS"
+N035 · No. That's seventy days.
+> 5 C: "✗ 70 days"
 
 N036 · The form's got lost. Is all lost?
 > 5 C: "form LOST or late → ?" · H: 4 s
@@ -171,16 +171,16 @@ N048 · And there are other ways out. He doesn't pay, and the company takes them
 
 ## No, says the company
 
-N049 · Mr. Pinto's sold to a man whom Raghu can't stand. A private company may say no. But it has to say it, with reasons, within how many days?
-> 6 C: "PRIVATE company REFUSES a transfer → notice with REASONS within ? days" · H: 4 s
+N049 · Mr. Pinto's sold to a man whom Raghu can't stand. A private company may say no. But it has to say it within thirty days, and with reasons. Raghu writes on the tenth day, only one word, no. Is that enough?
+> 6 C: "PRIVATE company REFUSES a transfer → notice within 30 DAYS, with REASONS · only "no" → enough?" · H: 4 s
 
-N050 · Thirty.
-> 6 C: "30 DAYS"
+N050 · No. The reasons are missing.
+> 6 C: "✗ REASONS needed"
 
-N051 · And the buyer may complain. To whom?
-> 6 C: "buyer APPEALS to ?" · H: 4 s
+N051 · And the buyer may complain, to the Tribunal, the N-C-L-T. Does he have for ever?
+> 6 C: "buyer APPEALS to the NCLT → time limit?" · H: 4 s
 
-N052 · To the Tribunal, the NCLT.
+N052 · No. There's a clock again.
 > 6 C: "NCLT"
 
 N053 · From a private one he's got thirty days. If they never answered, sixty. With a public one he's got longer, sixty, and ninety if they were silent.
@@ -198,11 +198,11 @@ N055 · No. Its shares go freely from hand to hand.
 N056 · All the members stand in one book. The register. For each kind of shares by itself.
 > 7 C: "REGISTER OF MEMBERS ( section 88 ): each CLASS of shares separately · debentures too"
 
-N057 · Its entries are proof, until somebody shows the opposite. What do we call this proof?
-> 7 C: "entry in the register = ? evidence" · H: 4 s
+N057 · Its entries are proof, until somebody shows the opposite. In Latin, prima facie, at first sight. So may somebody still show that an entry's wrong?
+> 7 C: "entry in the register = PRIMA FACIE evidence → can be disproved?" · H: 4 s
 
-N058 · Prima facie. Not conclusive.
-> 7 C: "PRIMA FACIE evidence, can be disproved"
+N058 · He may. It isn't conclusive.
+> 7 C: "✓ not conclusive"
 
 N059 · If there are fifty members or more, it needs a list of names at the front. An index.
 > 7 C: "INDEX of names if 50 or more members"
@@ -213,23 +213,17 @@ N060 · And if the name's wrong, who orders it to be put right?
 N061 · The Tribunal.
 > 7 C: "NCLT ( section 59 )"
 
-N062 · Now the question that's been asked most here. Before a dividend the company closes the book for a while, so that nobody comes in or goes out. For how many days at a time, at the most?
-> 7 C: "REGISTER CLOSED ( section 91 ): at most ? days at ONE time" · H: 4 s
+N062 · Now the question that's been asked most here. Before a dividend the company closes the book for a while, so that nobody comes in or goes out. At most thirty days at one time, and forty-five in the whole year. And it has to tell the members seven days before. It closed for thirty days in May. How many are left for this year?
+> 7 C: "REGISTER CLOSED ( section 91 ): ≤ 30 DAYS at one time · ≤ 45 DAYS a year · 7 DAYS' notice · 30 used → left = ?" · H: 6 s
 
-N063 · Thirty.
-> 7 C: "30 DAYS at one time"
+N063 · Fifteen.
+> 7 B: "45 − 30 = 15 DAYS"
 
-N064 · And in the whole year?
-> 7 C: "in a YEAR, together at most ?" · H: 4 s
+N064 · Now the three numbers from memory. At one time, in the year, and the notice before.
+> 7 C: "at ONE time = ? · in the YEAR = ? · NOTICE = ?" · H: 6 s
 
-N065 · Forty-five.
-> 7 C: "45 DAYS a year"
-
-N066 · And how many days before does it have to tell them?
-> 7 C: "NOTICE before closing = ? days" · H: 4 s
-
-N067 · Seven.
-> 7 C: "7 DAYS"
+N065 · Thirty, forty-five, seven.
+> 7 C: "30 · 45 · 7"
 
 N068 · It closes for twenty days in May, and for twenty-eight in October. Allowed?
 > 7 C: "20 days in MAY + 28 in OCTOBER → allowed?" · H: 6 s

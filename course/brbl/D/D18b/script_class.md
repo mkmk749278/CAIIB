@@ -195,7 +195,7 @@ N054 · Three. Lalitha hasn't paid ten thousand for her shares. What is that, in
 N055 · A debt to the company.
 > 7 C: "DEBT"
 
-N056 · Four. They've changed a rule on the first of March. The Registrar must have it until?
+N056 · Four. They've changed a rule on the first of March. By when must the Registrar have it?
 > 7 C: "Q4. by ?" · H: 5 s
 
 N057 · By the sixteenth. Fifteen days.

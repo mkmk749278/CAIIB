@@ -60,17 +60,17 @@ N013 · Yes. Every paper that invites the public to take shares. A notice, a cir
 N014 · What must be on it? A date, the signatures, and everything that somebody has to know before he gives you his money.
 > 3 C: "must be DATED and SIGNED, with all prescribed information ( section 26 )"
 
-N015 · A copy goes to the Registrar first. When, before it's published, or after?
+N015 · A copy has to go to the Registrar. When, before it's published, or after?
 > 3 C: "copy to the REGISTRAR: before or after it's published?" · H: 4 s
 
 N016 · Before, or on the same day.
 > 3 C: "on or BEFORE publication"
 
-N017 · And from then on it doesn't keep for ever, like milk. For how many days may you still bring it out?
-> 3 C: "must be issued within ? days of giving it to the REGISTRAR" · H: 4 s
+N017 · And from then on it doesn't keep for ever, like milk. Ninety days, and it's sour. Raghu files it on the first of March. May he still bring it out in July?
+> 3 C: "must be issued within 90 DAYS of giving it to the REGISTRAR · filed 1 MARCH → issue in JULY?" · H: 4 s
 
-N018 · Ninety.
-> 3 C: "90 DAYS"
+N018 · No. The ninety days are over at the end of May.
+> 3 C: "✗ 90 days end in May"
 
 N019 · A soil expert writes in it, the ground's excellent. He's Raghu's partner in the company. May his report go in?
 > 3 C: "an EXPERT's report: he has an interest in the company → allowed?" · H: 4 s
@@ -90,7 +90,7 @@ N023 · No.
 
 ## The red herring
 
-N024 · Now the most asked one. Raghu doesn't know yet at what price people will buy. Ninety rupees, a hundred? So he brings out a prospectus with something missing. What?
+N024 · Now the most asked one, the red herring prospectus. Raghu doesn't know yet at what price people will buy. Ninety rupees, a hundred? So he brings out this one, with something missing. What?
 > 4 C: "RED HERRING PROSPECTUS: what's MISSING in it?" · H: 5 s
 
 N025 · The price, or the number of the shares.
@@ -102,11 +102,11 @@ N026 · Why's it called that? On its first page there's a warning printed in red
 N027 · People then bid, between ninety and a hundred, and so he finds out the price. That's called book building.
 > 4 C: "people BID in a price band = BOOK BUILDING"
 
-N028 · And how many days before the opening does it have to be with the Registrar? A key in one paper said thirty. That's wrong.
-> 4 C: "RED HERRING filed with the REGISTRAR at least ? days before the offer OPENS" · H: 4 s
+N028 · And three days before the offer opens it has to be with the Registrar. A key in one paper said thirty. That's wrong. The offer opens on the tenth. By when must it be there?
+> 4 C: "RED HERRING filed with the REGISTRAR at least 3 DAYS before the offer OPENS · opens on the 10th → by ?" · H: 5 s
 
-N029 · Three.
-> 4 C: "3 DAYS"
+N029 · By the seventh.
+> 4 C: "the 7th"
 
 N030 · Is he bound by it as he'd be by a full one?
 > 4 C: "same OBLIGATIONS as a full prospectus?" · H: 4 s
@@ -120,7 +120,7 @@ N032 · And if something's different in the end, it has to be marked in the fina
 N033 · The Registrar and SEBI.
 > 4 C: "SEBI"
 
-N034 · Four statements. The price is missing. It's filed three days before. It binds like a full one. It's filed after the offer has closed. Which one's wrong?
+N034 · Four statements about the red herring. The price is missing. It's filed three days before. It binds like a full one. It's filed after the offer has closed. Which one's wrong?
 > 4 C: "1. price missing · 2. filed 3 days before · 3. binds like a full one · 4. filed after closing → wrong = ?" · H: 7 s
 
 N035 · The fourth.
@@ -132,16 +132,16 @@ N035 · The fourth.
 N036 · A big finance company brings out bonds four times a year. Does it have to write everything new each time?
 > 5 C: "4 offers a YEAR → 4 full prospectuses?" · H: 4 s
 
-N037 · No. It puts one on the shelf.
-> 5 C: "✗ SHELF PROSPECTUS ( section 31 )"
+N037 · No. It puts one on the shelf, a shelf prospectus, and that holds for a whole year.
+> 5 C: "✗ SHELF PROSPECTUS ( section 31 ): valid for up to 1 YEAR"
 
-N038 · For how long does this one count?
-> 5 C: "SHELF prospectus valid for ?" · H: 4 s
+N038 · Its first offer opened in January. It'd like to offer again in March, in June and in October. How many new full ones does it need?
+> 5 C: "first offer in JANUARY · more in MARCH, JUNE, OCTOBER → new full prospectuses = ?" · H: 4 s
 
-N039 · For one year at the most.
-> 5 C: "up to 1 YEAR"
+N039 · None. They all lie within the year.
+> 5 C: "0"
 
-N040 · Since when? Since it was filed, or since the first offer opened?
+N040 · And careful from where you count. Since it was filed, or since the first offer opened?
 > 5 C: "counted from FILING or from the opening of the FIRST offer?" · H: 4 s
 
 N041 · Since the first offer opened.
@@ -153,11 +153,11 @@ N042 · And before the second offer it only tells what's new, in a small paper, 
 N043 · No. Only the changes.
 > 5 C: "INFORMATION MEMORANDUM"
 
-N044 · Somebody's applied already, and reads that, and doesn't want to any more. In how many days does he get his money back?
-> 5 C: "applicant WITHDRAWS on the news → refund in ? days" · H: 4 s
+N044 · Somebody's applied already, and reads that, and doesn't want to any more. He gets his money back in fifteen days. Does he need a reason for it?
+> 5 C: "applicant WITHDRAWS on the news → refund in 15 DAYS · must he give a reason?" · H: 4 s
 
-N045 · Fifteen.
-> 5 C: "15 DAYS"
+N045 · No. The news is reason enough.
+> 5 C: "✗ no reason needed"
 
 
 ## Two more
@@ -177,7 +177,7 @@ N049 · Yes. It's deemed to be one.
 N050 · It's taken to be so if he offers them within six months, or before the company's got its whole money.
 > 6 C: "if offered within 6 MONTHS of allotment, or before the company is fully PAID"
 
-N051 · Price missing. For a whole year. Short, with the form. Through a middleman. Say the four names. Which four are these?
+N051 · Price missing. For a whole year. Short, with the form. Through a middleman. Which four are these?
 > 6 C: "PRICE missing = ? · for a YEAR = ? · SHORT = ? · through a MIDDLEMAN = ?" · H: 9 s
 
 N052 · Red herring, shelf, abridged, deemed.
@@ -192,19 +192,16 @@ N053 · He's written in it, I need at least a crore and a half, otherwise it doe
 N054 · No. Everything goes back.
 > 7 C: "✗ no ALLOTMENT, all REFUNDED ( section 39 )"
 
-N055 · How long does he have to reach it?
-> 7 C: "must be reached within ? days" · H: 4 s
+N055 · He's got thirty days to reach it. What if he does it on the fortieth?
+> 7 C: "must be reached within 30 DAYS of issue · reached on day 40 → ?" · H: 4 s
 
-N056 · Thirty days.
-> 7 C: "30 DAYS of issue"
+N056 · Too late. The money goes back.
+> 7 C: "✗ REFUND"
 
-N057 · And how much does somebody have to pay with his application, at least?
-> 7 C: "APPLICATION money at least ? % of the share's face value" · H: 4 s
+N057 · And with his application somebody has to pay at least five per cent of the face value.
+> 7 C: "APPLICATION money at least 5 % of the share's face value"
 
-N058 · Five per cent.
-> 7 C: "5 %, or more if SEBI says"
-
-N059 · A share of ten rupees. How much is that?
+N059 · A share of ten rupees. How much is five per cent of that?
 > 7 B: "10 × 5 % = ?" · H: 6 s
 
 N060 · Fifty paise.
