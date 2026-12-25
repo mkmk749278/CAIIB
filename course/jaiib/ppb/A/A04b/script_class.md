@@ -1,6 +1,6 @@
 # A04b · "KYC: video onboarding, the central registry, watching the account" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c4, one more listener needed (25 Dec 2026)** · 11 of 11 past questions · last two listens 8 / 8 / 9 / 8 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching) · both listens were by the same Gemini, so the lock was taken back
 - Syllabus: A3.1–A3.5 (Steps 4–8 of A04: V-CIP, periodic KYC updation & PEPs, wire transfers, stale instruments, DD cash rule, PAN & UCIC, CKYCR, transaction monitoring, MLM accounts, Highly Suspicious Account SOP).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Savithri (software engineer from Hosapete working in Bengaluru), Veeresh (local hardware shop owner). Case: Netravati Commercial Bank, Mangaluru: Rohan (officer), Hema, Firoz, Sudhakar.
