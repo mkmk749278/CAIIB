@@ -152,7 +152,7 @@ N034 · The tea is cold, and the round is over. But one lady stays. Farhana has 
 
 > 1 C: "Farhana · DD Rs 25,000"
 
-N035 · Keerthana writes it, and Gowri draws two lines across it. From twenty thousand rupees upwards every draft must be crossed account payee. If somebody steals it, he cannot take cash for it.
+N035 · Keerthana writes it, good for three months, and Gowri draws two lines across it. From twenty thousand rupees upwards every draft must be crossed account payee. If somebody steals it, he cannot take cash for it.
 
 > 1 C: "DD of Rs 20,000 and above: account payee crossed · valid 3 months"
 

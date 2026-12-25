@@ -18,7 +18,7 @@ N002 · The old railwayman is the first at the glass. His name is Siddappa, and 
 
 > 1 C: "Siddappa · savings account untouched for 26 months"
 
-N003 · Behind him wait Harini and Manoj, with their four names on a paper. First we wake up the old man's account. Then we see where the four names may go.
+N003 · Behind him wait Harini and Manoj, with their four names on a paper. First we wake up the old man's account. Then we see where the four names may go, and what happens when a lawyer asks for our bank's books.
 
 > 1 C: "Two questions: a sleeping account · four nominees at once"
 
