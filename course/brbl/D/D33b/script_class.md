@@ -27,7 +27,7 @@ N003 · No. Now it goes up two steps. And at the top somebody's sitting who can 
 N004 · The first step's still inside the same office. To somebody who's above Mrs. Kulkarni in rank.
 > 2 C: "FIRST APPEAL → an officer SENIOR in rank, in the SAME office ( section 19 )"
 
-N005 · For how many days does Nagaveni have the time? Thirty.
+N005 · She has thirty days for it.
 > 2 C: "30 DAYS"
 
 N007 · From when? She never got any letter.
@@ -48,19 +48,16 @@ N011 · She was ill, and only comes on the fifteenth. Is it too late?
 N012 · He may accept it all the same.
 > 2 C: "✓ delay may be EXCUSED"
 
-N013 · And how long does he have to decide?
-> 2 C: "he decides within ?" · H: 4 s
-
-N014 · Thirty days. And with written reasons how many at the most? Forty-five.
+N013 · And how long does he have to decide? Thirty days.
 > 2 C: "45 DAYS in all, not 30 + 45"
 
-N015 · Altogether, not on top.
+N014 · And with written reasons how many at the most? Forty-five.
 > 2 C: "45 DAYS in all, not 30 + 45"
 
-N016 · The contractor may appeal as well, if his papers are to be given out. In which time?
-> 2 C: "THIRD PARTY against giving it out: within ?" · H: 4 s
+N015 · Forty-five altogether, not on top of the thirty.
+> 2 C: "45 DAYS in all, not 30 + 45"
 
-N017 · Thirty days, too.
+N016 · The contractor may appeal as well, if his papers are to be given out. Within how many days? Thirty days, too.
 > 2 C: "30 DAYS from the ORDER"
 
 
@@ -139,7 +136,7 @@ N040 · Two hundred fifty rupees for each day. And at the most? Twenty-five thou
 > 5 C: "₹25,000"
 
 N042 · The engineer held back the papers for sixty days. How much does he pay?
-> 5 B: "60 × 250 = ?" · H: 6 s
+> 5 B: "60 × 250 = ?" · H: 9 s
 
 N043 · Fifteen thousand.
 > 5 B: "₹15,000"
@@ -168,7 +165,7 @@ N050 · If he does it again and again, what else can the commission propose?
 N051 · That his office takes disciplinary steps.
 > 5 C: "DISCIPLINARY action"
 
-N052 · And if he gave something out by mistake, but honestly?
+N052 · And if he gave something out by mistake, but in good faith? Is he punished?
 > 5 C: "gave out something in GOOD FAITH → punished?" · H: 4 s
 
 N053 · No. He's protected.
@@ -252,7 +249,7 @@ N076 · The information officer.
 
 ## In September
 
-N077 · In September there's a thick envelope in the box. Twenty-nine pages, and one with a black strip. And in October a yellow machine stands at the bridge. Tell me the two steps with their times, the side door, and the penalty.
+N077 · In September there's a thick envelope in the box. Twenty-nine pages, and one with a black strip over the private lines. And in October a yellow machine stands at the bridge. Tell me the two steps with their times, the side door, and the penalty.
 > 8 C: "FIRST: whom? days? · SECOND: whom? days? · COMPLAINT when? · PENALTY?" · H: 22 s
 
 N078 · First to somebody higher up in the same office, in thirty days. Then to the commission, in ninety. Straight there, if they don't even take the sheet. And two hundred fifty a day, up to twenty-five thousand, out of his own pocket.

@@ -1,6 +1,6 @@
 # CAIIB ABFM — Class A02b
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/6.5/8.5/7.5; r2 Gemini 5 7/7.5/8.5/8; r3 Gemini 4 7/7/7/7.5; r4 Gemini 4 7/7/8.5/8; r5 Gemini 3 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 / 9 (r5), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r5: 8.5 / 8.5 / 9 / 9 · Gemini 1 r6: 8 / 8 / 9 / 9; their points mended
 
 # Title: The third boss looks out of the window
 
@@ -69,7 +69,7 @@ N018 · Meanwhile, Mr. Deshmukh treated Belgaum as an open system. Fresh talent,
 N019 · Watch the loop they traced. Inputs come in: people, money, information. Then comes the work in the middle, where each desk depends on the next one. The books call it the interdependent throughput process. Services go out as outputs. And what customers say comes back as feedback for the next round.
 > 1 C: "Open-system loop: inputs → throughput → outputs → feedback"
 
-N020 · Ranjani puts the two branches side by side. The shut one ran down like an old clock. Belgaum keeps bringing in something fresh, people, tools, and what customers say, and so it does not run down. Systems thinkers call that negative entropy, or negentropy.
+N020 · Ranjani puts the two branches side by side. The shut one ran down like an old clock. Belgaum keeps bringing in fresh people, new tools, and what its customers say. So it does not run down. Systems thinkers call that negative entropy, or negentropy.
 > 1 C: "Negative entropy (negentropy): import energy to prevent decay"
 
 N021 · But a branch is not only money and information, says Harsha. It is people, and people can say no. He remembers a veteran clerk at Belgaum. The man cleared stacks of vouchers all morning without a word. Then somebody told him to skip a customer verification, and he politely refused.
@@ -126,13 +126,13 @@ N034 · Maslow comes first, in nineteen forty-three, with the Hierarchy of Needs
 N035 · Then two books in two years. Frederick Herzberg, in nineteen fifty-nine, has the Two-Factor Theory: what makes us unhappy at work, and what really drives us. And Douglas McGregor, in nineteen sixty, has Theory X and Theory Y: a worker is lazy, or a worker is willing.
 > 1 C: "1959 Herzberg Two-Factor (popularised 1968) · 1960 McGregor Theory X & Y"
 
-N036 · Ranjani covers the board with a newspaper and makes two claims. One, Drucker wrote before Maslow. Two, McGregor wrote after Herzberg. Which claim is right?
-> 1 C: "Drucker before Maslow? · McGregor after Herzberg?" · H: 11 s
+N036 · Ranjani covers the four years on the board with a newspaper, and makes two claims. One, Drucker wrote before Maslow. Two, McGregor wrote after Herzberg. Which claim is right?
+> 1 C: "Drucker before Maslow? · McGregor after Herzberg?" · H: 14 s
 
 N037 · Only the second. McGregor came in nineteen sixty, one year after Herzberg. Drucker, in nineteen fifty-four, came eleven years after Maslow.
 > 1 C: "✗ Drucker (1954) after Maslow (1943) · ✓ McGregor (1960) after Herzberg (1959)"
 
-N037b · The line on the board ends in nineteen sixty, says Ranjani, and we do not. She pulls the blinds all the way open. If Mr. Deshmukh stood at this window today, what would he see?
+N037b · The time line on the board ends in nineteen sixty, says Ranjani, but banking does not. She pulls the blinds all the way open. If Mr. Deshmukh stood at this window today, what would he see?
 > 1 S: "Hubballi window, blinds fully open"
 
 N038 · Harsha looks out and names what he sees. Foreign banks: that is globalisation. Phones that change every year: technology. Customers and staff of every age and place: diversity. And people who ask whether we are honest: ethics, with corporate social responsibility. These are the four core forces.
@@ -156,7 +156,7 @@ N043 · What does cross-cultural mean in daily work? Ranjani gives him Geert Hof
 N044 · Some teams want every rule written down before they start. That is Uncertainty Avoidance. Some cultures prize winning, and others prize care. Hofstede named these two Masculinity and Femininity. Those are the four original dimensions.
 > 1 C: "Hofstede: Uncertainty Avoidance · Masculinity vs Femininity = 4 original"
 
-N044a · Two were added later. Does a team save for tomorrow or spend today? Long-Term Orientation. Does it enjoy itself freely or hold back? Indulgence versus Restraint. Harsha adds Span of Control to the list, and Ketan crosses it out. That is only how many people report to one manager.
+N044a · Two were added later. Does a team save for tomorrow or spend today? Long-Term Orientation. Does it enjoy itself freely or hold back? Indulgence versus Restraint. Harsha wants to add Span of Control to Hofstede's list, and Ketan crosses it out. That is only how many people report to one manager.
 > 1 C: "+ Long-Term Orientation · Indulgence vs Restraint · ✗ Span of Control"
 
 N045 · For the second, technology, Harsha points across the road to a pump factory that borrows from our branch. Even a small client like that has a computer now that tells it what to order and when.

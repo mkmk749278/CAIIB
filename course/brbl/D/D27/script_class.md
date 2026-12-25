@@ -18,7 +18,7 @@ N001 · Mr. Gowda has a firm with his two brothers. For thirty years. One lorry,
 N002 · And what happens to the lorry? he asks. And to the bank?
 > 1 S: an old lorry in front of a house with three brothers
 
-N003 · So today there are two births. Kavya's, out of nothing. And Mr. Gowda's, out of something that's there already. The second one's in the exam nearly every time, with one sentence in it. All of them, and nobody else.
+N003 · So today there are two births. Kavya's, out of nothing. And Mr. Gowda's, out of something that's there already. The second one's in the exam nearly every time, with one rule in it. All the partners come along, and nobody else.
 > 1 C: "LLP is BORN: 1. NEW · 2. by CONVERSION of a firm or company"
 
 
@@ -54,7 +54,7 @@ N012 · At the end of the name there has to be something. What?
 N013 · Limited Liability Partnership, or LLP.
 > 3 C: ""LIMITED LIABILITY PARTNERSHIP" or "LLP""
 
-N014 · Can she have a name kept for her? For how long? With a company it was twenty days. Three months.
+N014 · Can she have a name kept for her? Yes. With a company it was for twenty days. Here it's three months.
 > 3 C: "3 MONTHS"
 
 N016 · There's a Kite Graphic LLP in Pune already, and a trade mark Kite as well. May they have it?
@@ -84,7 +84,7 @@ N022 · Only when it's been filed with the Registrar.
 N023 · And on each bill of Kite there stand four things. The name, the address, the number. And the sentence that its liability's limited.
 > 4 C: "every INVOICE: NAME · ADDRESS · registration NUMBER · "registered with LIMITED LIABILITY""
 
-N024 · Why's this important for you, Priyanka?
+N024 · Why's this important for a bank?
 > 4 C: "why does a BANKER care?" · H: 4 s
 
 N025 · You see at once whom you can't hold on to. The partners.
@@ -126,10 +126,10 @@ N035 · And a private company? The same thing with the shareholders. And there's
 N036 · Not as long as there's a charge on it.
 > 5 C: "✗ no SECURITY INTEREST may exist"
 
-N037 · Must a firm be free of a charge as well? That condition isn't in the page for firms.
+N037 · And a firm that wants to become an LLP? Is there the same condition, that no charge may be left on it?
 > 5 C: "same condition in the FIRM's schedule?" · H: 4 s
 
-N038 · No.
+N038 · No. That condition isn't on the page for firms.
 > 5 C: "✗ only for COMPANIES"
 
 
@@ -150,10 +150,10 @@ N042 · It counts as dissolved.
 N043 · What does the Registrar do if everything's in order? He enters it, and gives him a certificate that it's changed.
 > 6 C: "REGISTRAR: registers + CERTIFICATE of conversion"
 
-N044 · And if he refuses, whom can they go to?
+N044 · And if he refuses? Whom can they go to, a civil court or the Tribunal?
 > 6 C: "REFUSED → appeal to ?" · H: 4 s
 
-N045 · The Tribunal.
+N045 · The Tribunal, the N-C-L-T.
 > 6 C: "NCLT"
 
 N046 · Now they have to tell the Registrar of Firms, too, or the one for companies. Within how many days? Fifteen.

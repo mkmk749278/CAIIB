@@ -24,7 +24,7 @@ N003 · Today only two questions. Why does this law exist, and who may use it? B
 
 ## Without a judge
 
-N004 · A bank has lent money and gets nothing back. In the old days it had to go to a court. That took ten years, sometimes twenty. In the meantime, the machines were rusting. Two committees of a man named Narasimham said, this can't go on. A third committee, under Andhyarujina, wrote down how. What's new in this law, in one sentence?
+N004 · A bank has lent money and gets nothing back. In the old days it had to go to a court. That took ten years, sometimes twenty. In the meantime, the machines were rusting. Two committees under M. Narasimham said, this can't go on. A third committee, under Andhyarujina, wrote down how. What's new in this law, in one sentence?
 > 2 C: "Idea: NARASIMHAM I and II, ANDHYARUJINA committees · the bank takes the security WITHOUT ?" · H: 6 s
 
 N005 · Without a court. The bank may take the security itself, and sell it. But by exact steps, and each one has its paper.
@@ -36,7 +36,7 @@ N006 · The long name consists of three pieces. Turning loans into tradeable pap
 N007 · It enforces it. Enforcement of security interest. In twenty sixteen a fourth thing was added, a central register, so that nobody can pledge the same house twice.
 > 2 C: "3 ENFORCEMENT · 4 since 2016: CENTRAL DATABASE of security interests"
 
-N008 · And from when does the law count? Here the examiner has laid out two dates. In June two thousand two there was an ordinance, on the twenty-first. In December the President signed the Act. Which day counts?
+N008 · And from which date does the law hold? Here the examiner has laid out two dates. In June two thousand two there was an ordinance, on the twenty-first. In December the President signed the Act. Which day counts?
 > 2 C: "In force from: 21 JUNE 2002 / 17 DECEMBER 2002?" · H: 5 s
 
 N009 · The twenty-first of June. The law reaches back to that day.
@@ -54,11 +54,8 @@ N011 · It stayed. Only one piece was cut out. The borrower was allowed to compl
 N012 · Three crore. A man who can't pay an instalment should put down three crore, only to be heard.
 > 3 B: "₹3 crore"
 
-N013 · The court said, that's oppressive. It's against equality before the law. Which article of the Constitution is that?
-> 3 C: "s. 17(2) struck down: against EQUALITY = Article ?" · H: 5 s
-
-N014 · Article fourteen. So which section was struck down? Not the whole Act. Only seventeen, two.
-> 3 C: "ARTICLE 14 · only s. 17(2) fell"
+N013 · The court said, that's oppressive. It's against equality before the law, and that's article fourteen of the Constitution. So section seventeen, two, was struck down. The rest of the Act stayed.
+> 3 C: "s. 17(2) struck down: against EQUALITY = ARTICLE 14 · the rest of the Act stayed"
 
 N015 · And today? How much does he deposit before the tribunal hears him the first time?
 > 3 C: "Today, first tribunal ( DRT ): deposit = ?" · H: 5 s
@@ -69,7 +66,7 @@ N016 · Nothing. Only one floor higher, at the appellate tribunal, the D-R-A-T, 
 N017 · Two crore, or at least one.
 > 3 B: "50% = ₹2 crore · 25% = ₹1 crore · DRT = NIL"
 
-N018 · So keep three numbers apart. Seventy-five is dead. Fifty and twenty-five are alive, but upstairs. And the court said one more thing. If the borrower answers a notice, the bank has to do what with his letter?
+N018 · So keep three numbers apart. Seventy-five is dead. Fifty and twenty-five are alive, but only at the appellate tribunal. And the court said one more thing. If the borrower answers a notice, the bank has to do what with his letter?
 > 3 C: "Borrower objects to the notice → the bank must ?" · H: 6 s
 
 N019 · Read it, think about it, and write back with its reasons if it says no. May he go straight to the tribunal with this answer?
@@ -99,11 +96,8 @@ N025 · The Central Government.
 
 ## Not every finance company
 
-N026 · And the ones that aren't banks? Here the word is financial institution. Inside are the big ones, and two from abroad. One belongs to the World Bank, I-F-C. The other was added in two thousand three, and it sits in Manila. Which bank is that?
-> 5 C: "FINANCIAL INSTITUTION: public institutions · IFC · debenture trustees · reconstruction companies · and from Manila = ?" · H: 6 s
-
-N027 · The Asian Development Bank. And the finance companies, the N-B-F-Cs? Every one of them that's registered with the RBI?
-> 5 C: "ASIAN DEVELOPMENT BANK · NBFC registered with RBI → automatically?" · H: 5 s
+N026 · And the ones that aren't banks? Here the word is financial institution. Inside are the big ones, and two from abroad. One belongs to the World Bank, I-F-C. The other was added in two thousand three, and it sits in Manila, the Asian Development Bank. And the finance companies, the N-B-F-Cs? Every one of them that's registered with the RBI?
+> 5 C: "FINANCIAL INSTITUTION: public institutions · IFC · ASIAN DEVELOPMENT BANK · debenture trustees · reconstruction companies · NBFC registered with RBI → automatically?" · H: 5 s
 
 N028 · No. Only those which the government has named. And they need a certain size. A hundred crore of assets.
 > 5 C: "✗ only NOTIFIED NBFCs · assets ≥ ₹100 CRORE"
@@ -111,7 +105,7 @@ N028 · No. Only those which the government has named. And they need a certain s
 N029 · And even then not for each small loan. For a bank, one lakh is the floor, more or less. For such a finance company the loan must be larger. Since twenty twenty-one, at least twenty lakh. In the old books it's fifty.
 > 5 C: "NBFC: loan ≥ ₹20 LAKH, since February 2021 ( old: 50 ) · bank: above ₹1 lakh"
 
-N031 · So take a finance company with four hundred crore, notified, and a loan of fifteen lakh. May it?
+N031 · So take a finance company, notified, with assets of four hundred crore, and a loan of fifteen lakh. May it use this law?
 > 5 C: "NBFC ₹400 crore, notified · loan ₹15 lakh → SARFAESI?" · H: 6 s
 
 N032 · No. The company is big enough, but the loan's too small.
@@ -126,11 +120,11 @@ N033 · Two short points are left. Fathima comes in with a folder under her arm.
 N034 · No. Both roads may run side by side. The Supreme Court said that in two thousand eight. Remember the name, Transcore.
 > 6 C: "✗ TRANSCORE ( 2008 ): both remedies together"
 
-N035 · And the second. If a word in this Act isn't explained, you look it up in four others. The Contract Act, the Transfer of Property Act, the Companies Act. The fourth one is about the securities market. Which Act is that?
-> 6 C: "Undefined words: CONTRACT ACT · TRANSFER OF PROPERTY ACT · COMPANIES ACT · ?" · H: 6 s
+N035 · And the second. If a word in this Act isn't explained, you look it up in four others. The Contract Act, the Transfer of Property Act, the Companies Act. And the SEBI Act. One option says, the Banking Regulation Act. Is it on the list?
+> 6 C: "Undefined words: CONTRACT ACT · TRANSFER OF PROPERTY ACT · COMPANIES ACT · SEBI ACT · BANKING REGULATION ACT?" · H: 5 s
 
-N036 · The SEBI Act. The trap in the options is the Banking Regulation Act. It isn't on this list.
-> 6 C: "SEBI ACT · ✗ Banking Regulation Act, ✗ RBI Act"
+N036 · No. That's the trap.
+> 6 C: "✗ Banking Regulation Act, ✗ RBI Act"
 
 
 ## Case: Gangavathi Paddy Bank
@@ -213,7 +207,7 @@ N060 · Nothing.
 
 ## Look at the ceiling
 
-N061 · Look up at the ceiling and tell the story once. Why does the law exist? Which three judgments go with it? And who's in the circle?
+N061 · Close your eyes and tell the story once. Why does the law exist? Which three judgments go with it? And who's in the circle?
 > 9 C: "WHY · 3 JUDGMENTS · WHO → ?" · H: 22 s
 
 N062 · Because the courts took too long. Mardia Chemicals, the deposit fell. Transcore, two roads at once. Chaugule, the co-operative banks. And in the circle are the banks, the Gramin banks too, and finance companies from a hundred crore, for loans from twenty lakh.

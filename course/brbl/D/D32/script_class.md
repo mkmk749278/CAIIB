@@ -33,7 +33,7 @@ N005 · There's the Official Secrets Act from nineteen twenty-three. If the two 
 N006 · The Right to Information.
 > 2 C: "RTI ( section 22 )"
 
-N007 · And does it count in all of India? In old books there stands, except Jammu and Kashmir.
+N007 · And does it count in all of India? In old books it still says, except Jammu and Kashmir.
 > 2 C: "applies in JAMMU and KASHMIR?" · H: 4 s
 
 N008 · Today it counts there, too. Since the thirty-first of October, twenty nineteen.
@@ -48,7 +48,7 @@ N009 · Three people stand at the counter. Nagaveni. A tourist from France. And 
 N010 · Only Nagaveni. Only citizens.
 > 3 C: "only CITIZENS of India ( section 3 )"
 
-N011 · And if Raghu asks, as Raghu, and not as the company?
+N011 · And if Raghu asks in his own name, and not for the company?
 > 3 C: "RAGHU in his OWN name → ?" · H: 4 s
 
 N012 · Then he may.
@@ -57,13 +57,13 @@ N012 · Then he may.
 N013 · Does she have to say why she wants to know?
 > 3 C: "must she give a REASON?" · H: 4 s
 
-N014 · No. Mr. Rao mayn't even ask.
+N014 · No. Mr. Rao isn't even allowed to ask.
 > 3 C: "✗ no reason needed ( section 6 )"
 
 
 ## What's information?
 
-N015 · She'd like the contract for the bridge. The e-mails about it. And a handful of the cement. Is that all information?
+N015 · She'd like the contract for the bridge. The e-mails about it. And a handful of the cement. Do all three count as information?
 > 4 C: "the CONTRACT · E-MAILS · a handful of CEMENT → information?" · H: 5 s
 
 N016 · Yes, all three. Papers and e-mails, opinions and orders. But models and samples, too. In any form.
@@ -144,22 +144,16 @@ N037 · And now the best thing. For many things nobody should even have to ask. 
 N039 · What the office does. Who works there, and what they earn. How much money it's got, and what for.
 > 7 C: "its DUTIES · its OFFICERS and their PAY · its BUDGET · its RULES"
 
-N040 · When did all this have to be out, after the Act came?
-> 7 C: "within ? days of the Act" · H: 4 s
-
-N041 · Within a hundred twenty days.
+N040 · When did all this have to be out, after the Act came? Within a hundred twenty days.
 > 7 C: "120 DAYS"
 
-N042 · And how often is it made new?
-> 7 C: "UPDATED every ?" · H: 4 s
-
-N043 · Every year.
+N042 · And how often must it be updated? Every year.
 > 7 C: "YEAR"
 
-N044 · And when an office decides about you, to whom does it have to explain it?
+N044 · And when an office takes a decision that touches you, must it tell you the reasons?
 > 7 C: "office DECIDES about you → must give REASONS to ?" · H: 4 s
 
-N045 · To the one whom it concerns.
+N045 · Yes, everybody whom it concerns.
 > 7 C: "the AFFECTED person"
 
 N046 · So the money for the bridge should've been on its website long ago.

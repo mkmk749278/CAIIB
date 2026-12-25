@@ -1,6 +1,6 @@
 # CAIIB ABFM — Class A02
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7/8.5/8; r2 Gemini 3 7/7/8/8; r3 Gemini 5 8/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, mended by Claude · fresh blind listens: r1, r2 7 / 7 / exam 8, r3 8 / 9 / exam 9 / keep watching 9, its last points fixed · every past question and fact of its plan steps placed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r3: 8 / 9 / 9 / 9 · Gemini 1 r4: 9 / 9 / 9 / 9; their points mended
 
 # Title: Two bosses: the stopwatch and the family
 
@@ -16,7 +16,7 @@ N001 · Morning sun slips through the Hubballi window as Ranjani lays two branch
 
 > 1 C: "Two reports: cash hub | quiet semi-urban branch"
 
-N002 · Harsha leans forward and asks whether Mandovi Bank should pick one universal best method for every branch across the region.
+N002 · Harsha leans forward and asks whether Mandovi Bank should use one single best method for every branch across the region.
 
 > 1 C: "Question: one universal method?"
 
@@ -144,7 +144,7 @@ N033 · Still in Dharwad, a local dignitary once walked in asking Mr. Kulkarni t
 
 > 1 C: "Written rule beats nephew's request"
 
-N034 · No favour, no mood, no family name could override the rulebook, the clear hierarchy, or promotion on merit. The rule looks at the case and never at the person. That is called impersonality.
+N034 · No favour, no mood, no family name could override the rulebook, the clear hierarchy, or promotion on merit. The rule looks at the case and never at the person. To look at the case and never at the person, that is called impersonality.
 
 > 1 C: "Hierarchy · written rules · impersonality · merit"
 

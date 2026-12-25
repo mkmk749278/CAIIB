@@ -18,7 +18,7 @@ N001 · In the corridor sits a young man, Anil, with a sheet on his knees. My fa
 N002 · How long do they have to answer? he asks. Thirty days, says somebody. By then he's dead, says Anil.
 > 1 S: a young man on a corridor bench with a sheet of paper
 
-N003 · There's a shorter clock. There are five clocks, and the exam mixes them. And there's a list of things that they may keep to themselves, and this list changed last year.
+N003 · There's a shorter clock. There are five clocks, and the exam mixes them. And there's a list of things that they may keep to themselves, and this list was changed in twenty twenty-five.
 > 1 C: "the CLOCKS: 30 DAYS · 48 HOURS · 35 · 40 · 45 · and when may they say NO?"
 
 
@@ -39,7 +39,7 @@ N008 · You handed it to the assistant officer. How many days come on top? So al
 N009 · Thirty-five.
 > 2 B: "35 DAYS, through the ASSISTANT officer"
 
-N010 · And if it's about somebody else, who has to be asked first? A third party. Then it's how many?
+N010 · And if it's about somebody else, a third party, he has to be asked first. Then the office has ten days more than the thirty. How many is that?
 > 2 C: "a THIRD PARTY must be asked first → within ?" · H: 4 s
 
 N011 · Forty.
@@ -58,7 +58,7 @@ N015 · Thirty days, forty-eight hours, thirty-five, forty.
 > 2 C: "30 · 48 HOURS · 35 · 40"
 
 N016 · Nagaveni's sheet came on the first of June, by hand. Mrs. Kulkarni asked for two hundred forty rupees on the tenth, and it was paid on the twentieth. Ten days don't count. So by when?
-> 2 B: "1 JUNE + 30 days = 1 JULY · + 10 days = ?" · H: 8 s
+> 2 B: "1 JUNE + 30 days = 1 JULY · + 10 days = ?" · H: 12 s
 
 N017 · By the eleventh of July.
 > 2 B: "11 JULY"
@@ -117,7 +117,7 @@ N032 · No. When it's decided and finished, they come out.
 
 ## New since last November
 
-N033 · And now the change. A man wants to see the certificates and the salary slip of an officer. Before, one had to weigh up, does it have to do with his public work? Since the thirteenth of November twenty twenty-five the sentence is quite short.
+N033 · And now the change. A man wants to see the certificates and the salary slip of an officer. Before, one had to weigh up, does it have to do with his public work? Since the thirteenth of November twenty twenty-five the sentence is quite short. Personal information need not be given.
 > 5 C: "section 8 ( 1 )( j ), since 13 NOVEMBER 2025: "information which relates to PERSONAL information" = exempt"
 
 N034 · The old test in this clause is gone. Is there any way at all to get at it?
@@ -126,7 +126,7 @@ N034 · The old test in this clause is gone. Is there any way at all to get at i
 N035 · Yes, one. If the public interest is greater than the harm, the office may still open it. That's another section, and it stands above all of them.
 > 5 C: "✓ section 8 ( 2 ): PUBLIC INTEREST greater than the harm → may be disclosed"
 
-N036 · An old key says, it comes out if it has to do with his public activity. By which law was that changed?
+N036 · An old answer key says, it comes out if it has to do with his public activity. By which law was that changed?
 > 5 C: "changed by the ? Act" · H: 4 s
 
 N037 · By the one on the protection of digital personal data.
@@ -174,7 +174,7 @@ N049 · May he simply forbid it?
 N050 · No. The office weighs it up. But with real trade secrets even the public interest doesn't help.
 > 6 C: "✗ PUBLIC INTEREST decides · except TRADE SECRETS protected by law"
 
-N051 · And a book that somebody else has the rights to?
+N051 · And a book on which somebody else has the copyright?
 > 6 C: "COPYRIGHT of a private person → ?" · H: 4 s
 
 N052 · That may be refused.

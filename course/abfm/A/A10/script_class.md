@@ -1,6 +1,6 @@
 # A10 · "Up to Five Lakh: Authority, Power, Delegation and the Key Issues in a Structure" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/7.5/8; r2 Gemini 5 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 8.5 / 8.5 / 9 / 9
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r2: 8.5 / 8.5 / 9 / 9 · Gemini 1 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: A3.10, A3.11 — Authority and responsibility; key issues in organisation structures.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and Prema, who runs a pickle business; see `story_A.md`. Case: Bennihalla Commercial Bank, Gadag (Umesh, Geeta, Farooq).
@@ -59,7 +59,7 @@ N013 · Both have their price. With rewards people begin to count, what do I get
 N014 · The third one is the chair itself. She is the boss, so she has the right to say it. Legitimate power.
 > 3 C: "LEGITIMATE: right that comes with the position or rank"
 
-N015 · The fourth is knowledge. Ketan knows why the old software does strange things. But only if he shares it. Who keeps it to himself soon has no power. This is expert power.
+N015 · The fourth is knowledge. Ketan knows why the old software does strange things. But only if he shares it. Whoever keeps it to himself soon loses his power. This is expert power.
 > 3 C: "EXPERT: special knowledge, and the willingness to share it"
 
 N016 · And then there are people whom you simply want to be like. You like to be near them, and you do it for them. Referent power. For that, you need neither a chair nor a certificate.
@@ -80,7 +80,7 @@ N019 · Back to the five lakh. When Ranjani wrote this letter, she did three thi
 N020 · The right went down to him. But the answer goes up. He answers to her for every loan, and she still answers for him to Panaji. If one of these loans goes bad, she cannot say, but he had the letter.
 > 4 C: "Authority flows DOWN · responsibility and accountability flow UP · accountability can NEVER be delegated"
 
-N021 · And the two must have the same size. Suppose she had written, you answer for all loans in the town, but you may sign only for ten thousand. Then she would have given him a stone, and no hammer. The books call this parity, authority and responsibility must be equal.
+N021 · And the two must have the same size. Suppose she had written, you answer for all loans in the town, but you may sign only for ten thousand. Then he would have to break a stone, and she gave him no hammer. The books call this parity, authority and responsibility must be equal.
 > 4 C: "PARITY: authority commensurate with responsibility"
 
 N022 · If it is so good, why do so few people do it? Ranjani needed half a year for this letter. If he can do it, what do they need me for, she thought. That is the fear of losing power.
@@ -140,7 +140,7 @@ N037 · Why does it become too much so fast? Say Ranjani has only three officers
 N038 · For three people it goes like this. Three direct ones, six cross ones, and nine in groups. Together eighteen.
 > 6 C: "n = 3: 3 + 6 + 9 = 18 · all in one: R = n(2ⁿ⁻¹ + n − 1)"
 
-N039 · With five people it is one hundred. Now one more comes. Here is his formula, slowly. Take one person less, and multiply two by itself that many times. Add the smaller number again. Then multiply all of it by the number of people. For six, two to the power of five is thirty-two. Add five, and then times six. What do you get?
+N039 · With five people it is one hundred. Now one more comes. Here is his formula, slowly. Take one person less, and raise two to that power. Add the smaller number again. Then multiply all of it by the number of people. For six, two to the power of five is thirty-two. Add five, and then times six. What do you get?
 > 6 C: "n = 6: 6 × (32 + 6 − 1) = ?" · H: 16 s
 
 N040 · Two hundred and twenty-two. One person more to help you, and more than double the relations.
@@ -182,13 +182,13 @@ N050 · Formalised, yes. Centralised, no.
 
 ## Which house for which bank?
 
-N051 · And now the big question from Panaji, which structure is the right one? A man called Alfred Chandler looked at large companies, and he found an order. First they changed what they wanted to do. And then, usually too late, they changed the structure.
+N051 · And now the big question from Panaji, which structure is the right one? Alfred Chandler studied large companies, and he found a pattern. First they changed what they wanted to do. And then, usually too late, they changed the structure.
 > 8 C: "Alfred CHANDLER: STRUCTURE FOLLOWS STRATEGY"
 
 N052 · So his famous sentence is, structure follows strategy. A small bank with one product lives well with a functional structure, with a credit department and an accounts department. Then it sells insurance and mutual funds as well. The centre is choking, and the bank changes to a divisional structure. Each business gets its own division. If an option says that strategy follows structure, it is wrong.
 > 8 C: "One product: functional, centralised → many products, markets: multi-divisional · ✗ 'strategy follows structure'"
 
-N053 · And a woman, Joan Woodward, looked at the machines. A tailor sews one dress for one bride, that is unit production. A factory makes a million soaps, mass production. And an oil refinery never stops, that is process production. Each of them needs a different structure.
+N053 · And Joan Woodward studied the machines and the way of making things. A tailor sews one dress for one bride, that is unit production. A factory makes a million soaps, mass production. And an oil refinery never stops, that is process production. Each of them needs a different structure.
 > 8 C: "Joan WOODWARD: structure depends on TECHNOLOGY: unit / small batch · mass production · continuous process"
 
 N054 · Then there is the size. And how quickly the environment changes, the world outside. So the answer for Panaji has four words, and none of them is a number. Strategy, technology, size, environment.
