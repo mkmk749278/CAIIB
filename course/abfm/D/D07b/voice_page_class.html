@@ -1,0 +1,150 @@
+<title>D07b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D07b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D07b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The paper at the bottom + Three out of ten + Four locks on the gift + One crore, four lakh + What a loss is worth + The engineer's tax bill + Two doors that are gone + The name on the dryer + Pictures of a knee (N001–N067)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N067", "text": "Loss, fifty lakh. That's written on the small paper, with the stamp of the tax office. Kabir wanted to throw it away. Mr. Ponnappa smooths it out on the table with his hand. Do you know what this is worth? he asks. If the tax is twenty-six percent, thirteen lakh. For a loss? asks Yazhini. For a loss. Today it's about four things that a young firm gets from the tax law, and about two that aren't there any more, although the books still sell them. And the law itself is new. First the great gift. A start-up that earns something may take off its whole profit from the business. A hundred percent. For three years, no income tax on it. Which three? It may choose them itself. But they must follow one after the other, and they must lie in the first ten years. The first of the ten is the year in which the firm was born, its year of incorporation. Thulir was founded in the tax year twenty twenty-three to twenty-four. Kabir would like to take year five, six and seven. Allowed? And year nine, ten and eleven? The first, yes. The second, no, because year eleven is outside. And a sly question: year four, six and eight? Also no. One after the other. When do you choose them, then? Think of Thulir now, with its loss. If it chose the three years today, what would it save? Nothing. Where there's no profit, there's no tax. That's why the law gives you ten years. You wait until there's something to earn. Now the name. In every old book it's section eighty IAC. In the new Income-tax Act of twenty twenty-five, in force since April twenty twenty-six, it's section one hundred forty. The rule is nearly the same, only the house number is new. And instead of assessment year you say tax year. Of course not everybody gets it. There are four locks on the door. The first is the form. Only a private limited company or an LLP. In the class about the box on the form, a registered partnership and a co-operative could also be a start-up. Do they get the tax gift? No. They're start-ups, but not for this. The second is a paper. The number from the DPIIT isn't enough. A second committee looks at the firm again, the Inter-Ministerial Board. In short IMB. The third is the birthday. From the first of April twenty sixteen until the end of March twenty thirty. In older books the door closes earlier. It's been extended several times, the last time by five years. And the fourth is the sales. Here's the best trap of the whole chapter. You may be a start-up with up to two hundred crore, that's new since February twenty twenty-six. But for the tax gift, the limit has stayed. In the year in which you want it, one hundred crore at most. A firm has a hundred forty crore in sales this year. Is it still a start-up? And does it get the tax gift this year? Start-up, yes. Tax gift, no. Four locks. Form, paper, birthday, sales. What's behind each one? Private limited or LLP. The IMB. Before April twenty thirty. A hundred crore. And nobody may dress up an old firm as a new one. So the firm mustn't come from splitting up an old one, and its machines should be new. Should be. A bit may be used. Up to a fifth of the value. Yazhini has machines for fifty lakh. She bought a used welding machine from a closed workshop, for eight lakh. Is that a problem? Sixteen percent. No problem. How much is that in money? Let's say that Thulir earns four crore in its fifth year. For a firm of this size we take a tax rate of twenty-five percent. And on the tax comes four percent more, for health and education. What would it pay without the gift? One crore in tax. Four percent of that, four lakh. Together one crore four lakh. And with the gift? The whole profit is taken off, before you calculate any tax. So nothing. She keeps one crore four lakh, in one single year. In short you can calculate with twenty-six percent. Twenty-five times one point zero four. Check it. Kabir has found something. There's a lower rate for companies, he says, only twenty-two percent. We take both. The low rate and the gift. Good idea? A good idea that others had too. The law says no. Whoever takes the twenty-two percent must give up most deductions, and this one is among them. Either, or. So in the three years without tax, which one do you take? The gift. Twenty-two percent of something is always more than nothing. Now to the small paper. A loss of fifty lakh. The law lets you carry it into later years. If you earn something there, you take the loss off first, and then you pay tax only on the rest. In a normal private company there's a snag. The loss belongs, as it were, to the people who were there when it arose. If more than half of the votes change hands, the loss is gone. Why do they do that? Otherwise people would buy empty firms only for their losses. But think of a start-up. Every round brings new owners. After the third round the founders have thirty percent. By the normal rule every loss would be lost, just in the firms that have the most of them. So there's an extra door for them. The old shareholders must still be there. All of them who had votes on the last day of the loss year must keep their shares. How small their part is by now doesn't matter. And the loss must be from the first ten years. Older books say seven. Thulir takes in Charulata. The founders have eighty percent after that, and later perhaps forty. They've sold none of their own shares. Is the loss still alive? Yes. And if Yazhini sells all of hers to an uncle? Then this door is closed. That's why Mr. Ponnappa was so quick with the paper. Thulir has a young engineer, Tamilselvan. The firm can't pay him much. So it promised him shares. That's a stock option plan, an ESOP. He may buy them for ten rupees each, although they're worth four hundred. When he does it, the tax office comes. You've received three hundred ninety for each share. That's salary. So pay tax. From what? He has shares and not a rupee more in his pocket, and nobody can sell shares of Thulir at the corner. So for start-ups with the IMB paper the tax may wait. Until one of three things happens. He sells the shares. Or he leaves the firm. Or forty-eight months have gone by since the end of that tax year. Whatever comes first. In the exam it says five years, and that sounds good too. How many months is it, and how many years? Forty-eight. That's four years. Tamilselvan takes his shares, and two years later he goes to another firm. He's sold nothing. When does he have to pay? When he leaves. That came first. Now the old ones. The most famous is the angel tax. Assume that the tax office thinks that a share is worth three hundred, and Charulata pays four hundred. Then the hundred on top was taxed as income of the firm. Money from an investor, taxed like a profit. In twenty twenty-three it was even extended to foreign investors. That's what's in many books. And then it was abolished. For all, from here and from abroad, since the first of April twenty twenty-five. Charulata pays four hundred, the office thinks three hundred. How much angel tax? Nothing. The second one is a gift that has expired. Whoever sold his house and put the money into a start-up could save tax on the gain. That was section fifty-four GB. It ended with sales up to the end of March twenty twenty-two. And it had a small sister, fifty-four double E. Up to fifty lakh into the units of a fund for start-ups. Both numbers belong to the old Act. If the exam asks for the sister's limit, what do you say? Fifty lakh. One thing is left, a small one. Yazhini has registered the name Thulir as a trademark. She paid a fee and a lawyer. Now two things get mixed up here, and the exam likes that. The first is a discount. A recognised start-up pays only half of the official fee. It doesn't pay the rest, neither now nor later. The second is quite ordinary. What a firm spends for its business, it takes off its profit. A start-up may do that, and so may the tea shop. It's not a present, it's how profit is calculated. Private expenses are not allowed, and neither are big purchases that last many years. Fee cut in half. Costs taken off the profit. Which of the two does the tea shop get as well? The costs. The half fee is only for start-ups. A case, five marks. Dewas Scan Labs in Dewas builds a program that reads X-ray pictures of knees. Shreya and Devendra founded it in twenty twenty-three as a private limited company, and it has the IMB paper. This year it has eighty-five crore in sales and ten crore profit. Fifteen percent of its machines were bought used. One. Does it get the three years without tax? Yes. Form, paper, birthday, and eighty-five is below a hundred. And fifteen is below twenty. Two. How much tax does it save this year, at twenty-five percent and four percent on top? Two crore sixty lakh. Three. Next year it expects a hundred twenty crore in sales. The gift, and its place on the list of start-ups? It loses the gift for that year, it keeps the recognition. Four. An investor pays far more than the calculated value. Angel tax? None. Abolished since April twenty twenty-five. Five. It has a loss from its second year. Sixty percent now belongs to funds, but the founders have sold nothing. What about the loss? It lives on."}]}, {"file": "part_2.mp3", "section": "The quick round + Back in the box (N068–N083)", "turns": [{"speaker": "Teacher", "first": "N068", "last": "N083", "text": "Six short ones. One. The new number for the old eighty IAC? One hundred forty. Two. Who gives the second paper? The Inter-Ministerial Board. Three. From which year do you count the ten? From the year of incorporation. Four. The extra four percent, on what is it calculated? On the tax, not on the profit. Five. Until which date must the firm be born? Thirty-first of March twenty thirty. Six. The gift is in a new Act. Of which year? Twenty twenty-five. In force since April twenty twenty-six. Kabir writes on a new envelope. Tax. What does he put in, and what does he tear up? He keeps the three years, the loss, the shares of the staff and the half fee. He tears up the angel tax and the house. Take the number one hundred with you today. Two hundred to be a start-up, one hundred for the tax. Say it to somebody at breakfast. Swathi has written along the whole time. Tax is fine when you earn something, she says. But what does the State do for those who have nothing yet, and what does my bank get if it lends? Mr. Ponnappa takes a new sheet and draws four boxes on it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

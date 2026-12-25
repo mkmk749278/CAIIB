@@ -1,6 +1,6 @@
 # B18 · "Which Loan Does This Money Go To? Appropriation and Assignment" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 9 / 8.5 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9 / 9; their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8/7; r2 Gemini 4 9/8.5/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: B6.1, B6.2 — Appropriation of payments; assignment of actionable claims.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), Lobo (net mender, he); see `story_B.md`. Case: Shiroor Toll Bank, Shiroor (Kusuma, Rafiq).

@@ -1,6 +1,6 @@
 # C14 · "How Much of It Is Mine?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7.5/9/9.5/9; r2 Gemini 1 9/9/9.5/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9.5 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9.5 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: C5.3, C5.4 — Mechanics of a merger; costs and benefits of a merger (synergy).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -45,7 +45,7 @@ N009 · Door four, the vote. And here one has to pass two tests at the same time
 N010 · No. Both must be right. Old Mr. Bhat with ten shares counts as one head, just like the fund with a million.
 > 2 C: "✗ DUAL TEST"
 
-N011 · And door five is only for listed ones, like Malnad. There SEBI wants to see too that the lenders agree. Three quarters of the secured ones, by value.
+N011 · And door five is only for listed ones, like Malnad. There SEBI also wants to see that the lenders agree. Three quarters of the secured ones, by value.
 > 2 C: "5 LISTED company: SEBI / stock exchange · NO-OBJECTION from lenders with ≥ 75% of SECURED debt"
 
 N012 · And then in some schemes, the small outside shareholders are asked on their own, by electronic voting. What's enough there?
@@ -66,7 +66,7 @@ N015 · Since September twenty twenty-five, more may use it, for instance unlist
 N016 · Nine tenths. Ninety per cent of all shares, not only of those that came to the meeting.
 > 3 C: "90% of TOTAL SHARES + creditors with 90% in value"
 
-N017 · And the long way. One of the two sits in another country. Who has to agree beforehand?
+N017 · And the long way, across the border. One of the two companies sits in another country. Who has to agree beforehand?
 > 3 C: "CROSS-BORDER merger, s. 234 → prior approval of ?" · H: 5 s
 
 N018 · The RBI. Before, not afterwards.
@@ -123,7 +123,7 @@ N032 · This was asked at least eight times, always the same way. Bank A twenty-
 N033 · Four thousand. The twelve hundred are already a part of it.
 > 5 B: "TOTAL SYNERGY = ₹4,000 crore · 1,200 is only the COST part"
 
-N034 · In another paper, the same rule was written with present values. The present value of both, greater than the first plus the second. The same thing. And one more little word, the profit before all debts. Kudla, eight crore of operating profit, a quarter for tax?
+N034 · In another paper, the same rule was written with present values. The present value of both, greater than the first plus the second. The same thing. And one more figure, the operating profit after tax, as if there were no debt. Kudla, eight crore of operating profit, a quarter for tax?
 > 5 C: "PV(A+B) > PV(A) + PV(B) · NOPAT = 8 × ( 1 − 0.25 ) = ?" · H: 6 s
 
 N035 · Six crore. The NOPAT, you know that one.
@@ -306,7 +306,7 @@ N087 · The synergy trap.
 N088 · Lean back. First the five doors, with their numbers. Then three subtractions. Which are they?
 > 11 C: "5 doors · synergy, cost, gain → ?" · H: 20 s
 
-N089 · Tribunal. Thirty days. A tenth or a twentieth to object. Three quarters and half of the heads. And SEBI. Then, together less apart. Paid less its worth. And synergy less cost.
+N089 · Tribunal. Thirty days. Ten per cent of the shares or five per cent of the debt to object. Three quarters and half of the heads. And SEBI. Then, together less apart. Paid less its worth. And synergy less cost.
 > 11 M: "s. 230: NCLT → notice 30 days → objection 10% shares / 5% debt → 75% value + majority of heads → SEBI | s. 233 Central Govt 90% · s. 234 RBI prior · CCI > ₹2,000 crore · HHI > 1,800 (old 2,500) | SYNERGY = AB − (A + B) · COST cash = paid − B; shares = part × AB − B · NPV = synergy − cost | max = B + synergy − costs · saving × multiple"
 
 N090 · Take two shops in your street and imagine them behind one door. What would they save? Write one number, and don't believe it at first.

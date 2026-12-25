@@ -1,6 +1,6 @@
 # A15b · "Two Men Without an Umbrella: The Inspection" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9 / 9; their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/9/8/9; r2 Gemini 3 9/9/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: A4.6, A4.7 — Inspection and scrutiny; Board for Financial Supervision.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant) and two RBI officers; see `story_A.md`. Case: Horsley Commercial Bank, Madanapalle (Revathi, Prabhakar).

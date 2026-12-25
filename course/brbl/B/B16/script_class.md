@@ -1,6 +1,6 @@
 # B16 · "My Mother's Land: The Mortgage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r1: 8.5 / 9 / 9 / 9.5 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 8.5/9/9/9.5; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: B5.1 to B5.3 — Transfer of Property Act: mortgage; equitable mortgage; documents of title.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Amasebail Forest Bank, Amasebail (Ganga, Victor).

@@ -1,6 +1,6 @@
-# D10 · "Twenty Percent or Everything" · CLASS EDITION (r1, with cue sheet)
+# D10 · "Twenty Percent or Everything" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 9 / 9 · Gemini 5 r2: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: D3.2, D3.3 — venture capital and private equity compared; stages of financing; instruments; roles.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); Charulata, investor (she); Mr. Saldanha of a private equity house (he); see `story_D.md` and `D_status.md`.
@@ -267,7 +267,7 @@ N076 · Management buyout.
 
 ## The quick round
 
-N077 · Six short ones. One. Category one or two, private equity?
+N077 · Six short ones. One. Private equity, is it an A-I-F of category one or two?
 > 10 C: "Q1. = ?" · H: 4 s
 
 N078 · Two. Venture capital is one.
