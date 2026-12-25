@@ -1,6 +1,6 @@
 # C04b · "The Sixth Time" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C04 (what an ATM can do, free use, charges, cash-out penalty, cardless cash)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8.5 / 9 / 9.5 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C3.1, C3.2 (ATM services, NFS value-added services, limits and charges).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Annappa (watchman), Murugesh (bus driver). Case: Shipra Commercial Bank, Mahidpur: Vinita, Heena, Mukesh.
@@ -40,7 +40,7 @@ N007 · Why fewer in the metro? Because there is one of our own around the next 
 
 > 1 C: "Metro: many machines"
 
-N008 · And he may not add them. If he is in Bengaluru today and in Hosapete tomorrow, it is not three plus five. Five is the end, both together.
+N008 · And he may not add them. If he uses the machines of other banks in Bengaluru and in Hosapete in the same month, it is not three plus five. Five is the end, both together.
 
 > 1 C: "Metro + non-metro together: at most 5"
 
@@ -108,7 +108,7 @@ N023 · Ten thousand rupees, for each machine. Flat, whether it was eleven hours
 
 > 1 C: "Rs 10,000 per ATM, flat"
 
-N024 · And for a white one on the highway? Its company has no cash of its own, a bank brings it. So the bank that brings the cash pays, and may ask the company for it.
+N024 · And for a White Label A-T-M on the highway? Its company has no cash of its own, a bank brings it. So the bank that brings the cash pays, and may ask the company for it.
 
 > 1 C: "White Label ATM: penalty on the BANK that supplies the cash → may recover it from the operator"
 
@@ -130,7 +130,7 @@ N028 · Murugesh waits for the van with the cash, and he plays on the screen. Wh
 
 > 1 C: "More than cash"
 
-N029 · You can order a cheque book there. Pay the electricity bill. Send money. Pay an insurance premium. Even open a fixed deposit.
+N029 · You can order a cheque book there. Pay the electricity bill. Send money. Pay an insurance premium. Even open a fixed deposit. Some machines sell tickets, or give out more than one currency.
 
 > 1 C: "Cheque book request · bills · transfer · insurance premium · term deposit · statement"
 
@@ -138,7 +138,7 @@ N030 · And for us it is a small shop window. It shows what the bank sells.
 
 > 1 C: "For the bank: publicity, cross-selling"
 
-N031 · What it cannot do is to think about you. It cannot give you a new overdraft limit. For that somebody must look at your papers.
+N031 · What it cannot do is to judge if you are good for a loan. It cannot give you a new overdraft limit. For that somebody must look at your papers.
 
 > 1 C: "NOT at an ATM: SANCTION of a new overdraft or loan limit"
 
@@ -154,7 +154,7 @@ N034 · You send money from card to card. You link your Aadhaar number. You ask 
 
 > 1 C: "CARD-TO-CARD transfer · AADHAAR SEEDING · STATEMENT REQUEST · mobile banking registration"
 
-N035 · But a PAN card you do not get there. In the paper they like to hide that among the others.
+N035 · But you cannot get a PAN card from an A-T-M. In the paper they like to hide that among the others.
 
 > 1 C: "NOT a service on NFS: PAN registration"
 
@@ -228,11 +228,11 @@ N051 · He had only looked at his balance.
 
 ## Mahidpur, Shipra Commercial Bank
 
-N052 · In another town somebody else stands there with a small paper in the fist. In Mahidpur, Vinita at Shipra Commercial Bank must explain it.
+N052 · In another town another customer stands there with such a slip in the hand. In Mahidpur, Vinita at Shipra Commercial Bank must explain it.
 
 > 1 C: "Case: Shipra Commercial Bank, Mahidpur · Vinita"
 
-N053 · Heena lives in this small town. This month she was five times at the machines of other banks. Must she pay for the fifth?
+N053 · Heena lives in this small town. This month she used other banks' A-T-Ms five times. Must she pay for the fifth?
 
 > 1 C: "Q1. 5 times at other banks, non-metro → charged?" · H: 7 s
 

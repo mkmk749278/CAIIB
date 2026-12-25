@@ -1,6 +1,6 @@
 # A09 · "Cash, Fake Notes and the Vault" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 24 of 24 past questions · last two fresh listeners 9/9/9/9 and 8/9/9/9 (clarity, flow, exam, keep watching)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.3, A6.4, A17.1–A17.8 (notes and coins, clean note policy, soiled and mutilated notes, counterfeit notes, note sorting machines, bulk note acceptors, recyclers, strong room, currency chest, cash in transit, ATM security).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Husna (vegetable wholesaler), Prema (cloth shop). Case: Bhima Commercial Bank, Kalaburagi: Vishwanath, Sumitra, Dastagir.
@@ -132,7 +132,7 @@ N029 · You put a bundle in, it counts, it tests every note, and the money is in
 
 > 1 C: "Bulk Note Acceptor (BNA): counts, checks, instant credit"
 
-N030 · The notes may be mixed. But not more than two hundred at a time. The paper likes to say three hundred.
+N030 · The notes may be mixed. But not more than two hundred at a time. The paper likes to write three hundred. That is the trap.
 
 > 1 C: "BNA: up to 200 mixed notes at a time (300 = wrong)"
 
@@ -170,7 +170,7 @@ N038 · The half. In a small town it is three quarters. The rest is fine.
 
 ## When the shutter comes down
 
-N039 · Four o'clock. Keerthana counts her cash, and she counts it again. Two hundred rupees are missing.
+N039 · Four o'clock. Keerthana counts her cash, and she counts it again. Two hundred rupees is missing.
 
 > 1 C: "Day-end: cash short by Rs 200"
 
@@ -218,11 +218,11 @@ N050 · And how does the money travel? In a van, with armed guards, with two off
 
 > 1 C: "Cash in transit: box chained and locked to a fixed object · armed guard · dual custody · insurance"
 
-N051 · One last thing stands outside alone in the rain, the A-T-M. A thief does not need a hammer today. He needs a U-S-B stick. So these holes are closed, and a password protects the computer when it starts.
+N051 · One last thing stands outside alone in the rain, the A-T-M. A thief does not need a hammer today. He needs a U-S-B stick. So the U-S-B ports are closed, and a password protects the computer when it starts.
 
 > 1 C: "ATM: USB ports and auto-run disabled · BIOS password"
 
-N052 · Only programs from a list may run in it. The software is always the newest. And at the card slot there is something that stops a thief from copying your card.
+N052 · Only programs from an approved list may run in it, the white list. The software is always the newest. And at the card slot there is something that stops a thief from copying your card.
 
 > 1 C: "Whitelisting · updated operating system · anti-skimming device"
 
@@ -230,7 +230,7 @@ N053 · And when the money is filled in, nobody counts notes in the street. The 
 
 > 1 C: "Lockable cassettes swapped at refilling"
 
-N054 · Three sentences from a report of our inspector. The cash was two hundred too much, and the cashier put it into the tea box. The camera pictures of the vault were deleted after ninety days. And the second pair of keys lies in our branch in the next street. Which of them is all right?
+N054 · Three sentences from a report of our inspector. There were two hundred rupees too much in the cash, and the cashier put them into the tea box. The C-C-T-V pictures of the vault were deleted after ninety days. And the second pair of keys lies in our branch in the next street. Which of them is all right?
 
 > 1 C: "1. Excess → tea box · 2. CCTV deleted after 90 days · 3. Duplicate keys in the next branch → which is correct?" · H: 10 s
 
@@ -248,7 +248,7 @@ N057 · Dastagir deals in pulses. He pays in one bundle, and in it are seven fal
 
 > 1 C: "Dastagir · one deposit · 7 counterfeit notes · refuses to sign"
 
-N058 · Question one. Does Vishwanath give them back, and does he give him a paper?
+N058 · Question one. Does Vishwanath return the fake notes, and does he give Dastagir a receipt?
 
 > 1 C: "Q1. Return? Receipt?" · H: 6 s
 

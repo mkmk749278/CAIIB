@@ -28,7 +28,7 @@ N004 · For most of his work we may lend. He finances lorries, machines, small s
 
 > 1 C: "ALLOWED: working capital and term loans to registered NBFCs for equipment leasing, hire purchase, loans, infrastructure, second-hand assets"
 
-N005 · In old times there was a rule, so many times his own funds and not more. RBI has taken that away. The bank decides with its own head.
+N005 · Earlier the loan was tied to his own funds: so many times his own money, and not more. RBI has removed that limit. Now the bank itself decides.
 
 > 1 C: "Old ceiling linked to his NET OWNED FUND: WITHDRAWN"
 
@@ -44,7 +44,7 @@ N008 · And no bridge loan. That is money until he has sold his own bonds or sha
 
 > 1 C: "NOT: BRIDGE LOANS against a coming share or bond issue"
 
-N009 · His bills we do not buy either. You know the exception from the umbrella maker's class, lorries and two- and three-wheelers.
+N009 · We do not buy his bills either, that is, his customers' written promises to pay. There is one exception: bills from the sale of lorries, and of two- and three-wheelers.
 
 > 1 C: "NOT: bills discounted by him, except sale of commercial vehicles and two / three-wheelers"
 
@@ -62,7 +62,7 @@ N012 · The lorries.
 
 ## How much?
 
-N013 · Now the second fence. A bank may not put all its eggs into one basket. Its basket is measured by its own best capital, tier one.
+N013 · Now the second fence. A bank may not put all its eggs into one basket. The limit is measured by its own capital. And first by the best part of it, the shareholders' money and the reserves. That is called tier one.
 
 > 1 C: "LARGE EXPOSURES FRAMEWORK: measured on TIER 1 capital"
 
@@ -78,7 +78,7 @@ N016 · For a whole family of such companies, twenty-five.
 
 > 1 C: "GROUP of connected NBFCs: 25 % of Tier 1"
 
-N017 · But for a company that lives from gold loans, it is much less. Seven and a half per cent, and here of all the bank's capital, tier one and tier two.
+N017 · For a company that mostly gives gold loans, the limit is much lower. Seven and a half per cent. And please notice, here we measure with all the capital of the bank. That is tier one, and also tier two, the second-best part, like long bonds.
 
 > 1 C: "GOLD LOAN NBFC: 7.5 % of the bank's CAPITAL FUNDS (Tier 1 + Tier 2)"
 
@@ -100,7 +100,7 @@ N021 · Two thousand, and two thousand five hundred crore.
 
 N022 · And all its capital together is twelve thousand crore. How much for a gold loan company?
 
-> 1 C: "Capital funds Rs 12,000 crore → gold loan NBFC?" · H: 10 s
+> 1 C: "Capital funds Rs 12,000 crore → gold loan NBFC?" · H: 14 s
 
 N023 · Nine hundred crore.
 
@@ -116,7 +116,7 @@ N025 · We could promise to jump in for a part, if he cannot pay. Then the ratin
 
 > 1 C: "PARTIAL CREDIT ENHANCEMENT (PCE): non-funded promise of the bank"
 
-N026 · But only for larger companies, from one thousand crore, that take no deposits. And only for bonds of three years or more.
+N026 · But only for larger companies, with assets of one thousand crore or more, that take no deposits. And only for bonds of three years or more.
 
 > 1 C: "Only NBFCs without deposits, assets Rs 1,000 CRORE or more · bonds of at least 3 YEARS"
 
@@ -138,7 +138,7 @@ N030 · No.
 
 ## Two special kinds
 
-N031 · In the waiting room sit two more who are no banks. The first one buys bills. A factory has sold goods and waits for its money. This company takes over the claims and pays at once. It is a factor.
+N031 · There are two more kinds of such companies, and the paper asks for both. The first one buys unpaid bills. A factory has sold goods and waits for its money. This company takes over the unpaid bills, and pays the factory at once. It is a factor.
 
 > 1 C: "FACTOR (NBFC-Factor): buys RECEIVABLES"
 
@@ -268,7 +268,7 @@ N061 · Of its income and of its assets.
 
 > 1 C: "Income + assets"
 
-N062 · He goes home with thirty crore, and tells his cashier what he has learned. For lorries they gave it to me, for shares they laughed. They measure me by their own capital, not by mine. If I lived only from gold, I would get a third of it. And if I sell bonds, they may put a hand under them, but only a small one.
+N062 · He goes home with thirty crore, and tells his cashier what he has learned. For lorries they gave it to me, for shares they laughed. They measure me by their own capital, not by mine. If I gave only gold loans, my limit would be much smaller. And if I sell bonds, they may promise for a small part of them.
 
 > 1 M: centre "B22b: bank finance to NBFCs" · "Allowed: lorries, machines, second-hand, infrastructure · not: shares, IPO, unsecured to companies, group, bridge" · "Limits: single 20 %, group 25 % of Tier 1 · gold 7.5 % of capital funds (12.5)" · "PCE: 1 %, NBFC 1,000 crore+, bonds 3 years+" · "Factor: 50 % income + assets, Act of 2011" · "Leasing: rent = expense"
 
@@ -276,6 +276,6 @@ N063 · At the door he turns round. In the villages, he says, there are women wh
 
 > 1 C: "Homework: loans for the poorest, without security → who may get them?"
 
-N064 · The calendar on his wall is from last year. Thimmaiah gives him two new ones.
+N064 · He asks for a calendar of our bank for his office. Thimmaiah gives him two.
 
 > 1 C: "Next: microfinance and co-lending"
