@@ -1,6 +1,6 @@
 # A11b · "Money In and Money Out: MTSS, LRS, Nepal" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Steps 4 to 6 of the plan of A11
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A8.4–A8.6 (inward remittance, MTSS, Rupee Drawing Arrangement, LRS, current account rules, Form A2, Indo-Nepal facility).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Philomina (son in Germany), Iqbal (exports stone lamps), Jnanesh (dance troupe), Bahadur (cook from Nepal). Case: Varahi Commercial Bank, Kundapura: Shanthala, Rajeev, Fernandes, Dil.
@@ -86,7 +86,7 @@ N018 · Each person, does that include my niece, she asks. She is nine. It does.
 
 > 1 C: "LRS: every resident INDIVIDUAL, minors too"
 
-N019 · But only people of flesh and blood. A company cannot use it. A partnership cannot, a trust cannot. And not even the joint family that you met with Kavya.
+N019 · But only people of flesh and blood. A company cannot use it. A partnership cannot, a trust cannot. And not even a Hindu Undivided Family, an H-U-F, like the joint family you met with Kavya.
 
 > 1 C: "NOT for companies · partnership firms · HUFs · trusts"
 
@@ -110,7 +110,7 @@ N024 · A family in Hosapete wants to send three lakh dollars to a daughter in C
 
 > 1 C: "USD 3 lakh to Canada · through the HUF?" · H: 9 s
 
-N025 · Not through the family as such. But father and mother may each send one lakh fifty thousand. Each of them has a pot of his own.
+N025 · Not through the H-U-F. But father and mother may each send one lakh fifty thousand. Each of them has a limit of their own.
 
 > 1 C: "HUF: no · two individuals: USD 1,50,000 each"
 
@@ -170,11 +170,11 @@ N038 · The last one today is quiet. Bahadur cooks in a hotel near the ruins of 
 
 > 1 C: "Bahadur · cook · money to Nepal"
 
-N039 · For him there is a road of its own, since May two thousand and eight. It runs on the same rails as NEFT, and it goes only one way, from India to Nepal.
+N039 · For him there is a special channel, the Indo-Nepal Remittance Facility, running since May two thousand and eight on NEFT rails, one way only, from India to Nepal.
 
 > 1 C: "Indo-Nepal Remittance Facility: since May 2008 · through NEFT · one way, India → Nepal"
 
-N040 · Has he an account? If he had one with any bank that has NEFT, he could send up to two lakh rupees each time, as often as he likes.
+N040 · Does he have a bank account? If he had one with any bank that has NEFT, he could send up to two lakh rupees each time, as often as he likes.
 
 > 1 C: "With an account (any NEFT branch): up to Rs 2 lakh per transfer · no limit on number"
 
@@ -190,7 +190,7 @@ N043 · Compare them. A hotel owner with an account sends one lakh eighty thousa
 
 > 1 C: "Account holder: Rs 1,80,000, 20th time · walk-in: Rs 60,000 cash → allowed?" · H: 9 s
 
-N044 · The owner is. For the waiter sixty thousand is too much for one time.
+N044 · The owner is. For the waiter, sixty thousand is above the single-transfer cash limit of fifty thousand.
 
 > 1 C: "Owner: yes (≤ Rs 2 lakh) · waiter: no (> Rs 50,000)"
 
@@ -254,7 +254,7 @@ N058 · Three. Which of these is not on the forbidden list? A: football pools. B
 
 > 1 C: "3. NOT prohibited under Schedule I?" · H: 7 s
 
-N059 · C. Real transport is no gambling.
+N059 · C. Real cargo freight is not gambling.
 
 > 1 C: "Multimodal transport operators: allowed"
 
