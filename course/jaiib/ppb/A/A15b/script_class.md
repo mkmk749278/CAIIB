@@ -242,7 +242,7 @@ N055 · A, at the place of the payee's bank.
 
 > 1 C: "Payee's collecting branch"
 
-N056 · Five. Money paid by mistake must be given back. In which Act does that stand?
+N056 · Five. Money paid by mistake must be given back. In which Act is that?
 
 > 1 C: "5. s. 72 of which Act?" · H: 5 s
 

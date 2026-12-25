@@ -166,7 +166,7 @@ N037 · For this he can give up to thirty lakh. In the old scheme it was twenty 
 
 > 1 C: "Consequential loss: up to Rs 30 LAKH (2021 scheme: Rs 20 lakh)"
 
-N038 · And for his time, for the running about and the sleepless nights, up to three lakh more. Once it was one lakh.
+N038 · And for his time, for the running about and the sleepless nights, which the scheme calls harassment and mental anguish, up to three lakh more. Once it was one lakh.
 
 > 1 C: "Time, expenses, harassment, mental anguish: up to Rs 3 LAKH (old: Rs 1 lakh)"
 

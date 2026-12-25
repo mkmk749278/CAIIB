@@ -184,7 +184,7 @@ N041 · What do you get there? You ask for your balance, you put money in and ta
 
 > 1 C: "Balance · deposit · withdrawal · cheque deposit · basic account (BSBD / no-frills)"
 
-N042 · And what do you not get? A decision on a big loan. For that somebody must look at papers, and that does not happen between the onions.
+N042 · And what do you not get? A decision on a big loan. That is loan appraisal, and for that somebody must look at papers, and that does not happen between the onions.
 
 > 1 C: "NOT at a kiosk: loan appraisal"
 

@@ -170,11 +170,11 @@ N038 · And a man who sells carpets to France needs money before the ship leaves
 
 > 1 C: "EXPORT PACKING CREDIT (pre-shipment): against a confirmed order or letter of credit"
 
-N039 · Sometimes his foreign buyer helps him too. In the letter of credit there is a line in red ink, and with it he gets an advance before he ships.
+N039 · Sometimes his foreign buyer helps him too. In the letter of credit there is a line in red ink, and with it he gets an advance before he ships. That is the red clause.
 
 > 1 C: "RED CLAUSE letter of credit: advance before shipment"
 
-N040 · If the line is green, he gets even the storage at the port paid.
+N040 · With a green clause he gets even the storage at the port paid.
 
 > 1 C: "GREEN CLAUSE: advance + storage at the port"
 

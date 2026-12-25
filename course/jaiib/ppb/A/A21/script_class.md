@@ -124,11 +124,11 @@ N027 · The middle one. Sell me only what suits me. Nobody needs a share fund at
 
 > 1 C: "3. Right to SUITABILITY"
 
-N028 · Then the ring finger. Keep my things to yourself. That was Vithal's lesson.
+N028 · Then the ring finger. Keep my things to yourself. That is privacy, and it was Vithal's lesson.
 
 > 1 C: "4. Right to PRIVACY"
 
-N029 · And the small finger. If you made a mistake, hear me, and make it good.
+N029 · And the small finger. If you made a mistake, hear my complaint, and compensate me.
 
 > 1 C: "5. Right to GRIEVANCE REDRESS and COMPENSATION"
 

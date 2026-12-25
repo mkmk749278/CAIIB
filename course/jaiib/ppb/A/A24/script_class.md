@@ -138,15 +138,15 @@ N030 · Now comes the other side. Some doors stay closed, and Gowri knows them w
 
 > 1 C: "EXEMPTIONS, s. 8"
 
-N031 · The first are the big ones. What would hurt the safety of the country, or what the Parliament has kept for itself.
+N031 · The first are the big ones. What would hurt the safety of the country, or what the Parliament or a State Legislature has kept for itself. That is called its privilege.
 
 > 1 C: "Security of the State · breach of PRIVILEGE of Parliament or State Legislature"
 
-N032 · The papers of the ministers, as long as they are still talking about them. When all is decided and done, they are opened.
+N032 · The papers of the ministers, the Cabinet papers, as long as they are still talking about them. When all is decided and done, they are opened.
 
 > 1 C: "CABINET PAPERS: closed · decision and reasons public after the matter is complete"
 
-N033 · Then the secrets of a business, a recipe, a price that is not yet known. A rival would be happy.
+N033 · Then trade secrets, the secrets of a business, a recipe, a price that is not yet known. A rival would be happy.
 
 > 1 C: "COMMERCIAL CONFIDENCE · trade secrets · intellectual property"
 

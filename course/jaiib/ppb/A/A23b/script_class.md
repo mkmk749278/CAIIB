@@ -198,7 +198,7 @@ N044 · It wants two things together. Your right to protect your data, and the n
 
 > 1 C: "Balance: the person's right + lawful processing"
 
-N045 · Whoever wants your data must have your yes. And not every yes is good. It must be free, it must be for one thing, and you must know what you say yes to.
+N045 · Whoever wants your data must have your yes. And not every yes is good. It must be free. It must be specific, for one thing only. It must be informed, so you know what you say yes to. And it must be unconditional and unambiguous, a clear yes.
 
 > 1 C: "CONSENT: free · specific · informed · unconditional · unambiguous"
 

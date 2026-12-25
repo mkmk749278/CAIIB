@@ -78,7 +78,7 @@ N016 · But two people who are standing at a car do not want to wait for a bus. 
 
 > 1 C: "RTGS"
 
-N017 · R-T-G-S. Real Time, that means now. Gross, that means each payment alone, nobody is counted against anybody. Settlement.
+N017 · R-T-G-S. Real Time, that means now. Gross, that means each payment alone, nobody is counted against anybody. There is no netting. Settlement, right in the books of RBI.
 
 > 1 C: "RTGS = REAL TIME GROSS SETTLEMENT · one by one, no netting"
 
