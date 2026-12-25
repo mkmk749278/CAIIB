@@ -56,10 +56,10 @@ N012 · And may the firm, Varada Tools, use this scheme?
 N013 · No. It's only for individuals. So today it's her private money.
 > 3 C: "✗ individuals only"
 
-N014 · The other direction is there as well. A pension fund from Canada buys shares of a listed firm in India. Up to which share is it only a guest, a foreign portfolio investor?
-> 3 C: "Foreign investor in a LISTED Indian company: portfolio investment BELOW ?" · H: 5 s
+N014 · The other direction is there as well. A pension fund from Canada buys shares of a listed firm in India. Below ten per cent it's only a guest, a foreign portfolio investor. From ten on, it's direct investment. The fund holds nine point six, and buys another one per cent. Guest or direct?
+> 3 C: "Foreign investor in a LISTED Indian company: portfolio investment BELOW ?" · H: 6 s
 
-N015 · Below ten per cent. From ten on, it's direct investment.
+N015 · Direct. It has crossed the ten.
 > 3 C: "FPI: BELOW 10% of paid-up capital · FDI: 10% or more"
 
 N016 · Governments love the second more than the first. A factory stays. The other money packs its bag in one night. So which of the two do people call hot money?
@@ -80,7 +80,7 @@ N019 · Exchange control means, the government says how much money may go out or
 N020 · The front door is what Shailaja did. An account with a foreign broker, and buy there. Direct.
 > 4 C: "DIRECT: foreign broker account · currency conversion, custody, tax forms"
 
-N021 · But then one has two tax forms, foreign letters and a time difference. That's why there are side doors. You stay at home, and buy something that has the foreign share inside it.
+N021 · But then you have two tax forms, foreign paperwork, and a time difference. That's why there are side doors. You stay at home, and buy something that has the foreign share inside it.
 > 4 C: "INDIRECT: buy at HOME · international MUTUAL FUND · ETF · COUNTRY FUND · DEPOSITARY RECEIPTS · shares of multinationals"
 
 N022 · A depositary receipt works like a cloakroom ticket. A bank keeps the shares, and hands out tickets. And these tickets are traded.
@@ -203,7 +203,7 @@ N056 · And only once. Either in the discount rate, or in the cash flows. Both t
 N057 · Now to the surprise. The American share has gained ten per cent in the year. But in the same time the dollar has lost twelve per cent against the rupee.
 > 8 C: "Share +10% in dollars · dollar −12% against the rupee"
 
-N058 · Many simply say, ten minus twelve, that's minus two. Nearly. One must multiply. One point one, times zero point eight eight.
+N058 · Many simply say, ten minus twelve, that's minus two. Nearly. You have to multiply. One point one, times zero point eight eight.
 > 8 C: "( 1 + home return ) = ( 1 + foreign return ) × ( 1 + currency change )"
 
 N059 · Type it in, and take one away. What return is left?
@@ -260,7 +260,7 @@ N074 · Question three. Her firm must pay fifty thousand euros in sixty days. Wh
 N075 · Transaction.
 > 9 C: "TRANSACTION"
 
-N076 · Question four. Basil fears that the government there will stop all transfers to foreign countries. Which risk is that?
+N076 · Question four. Her partner Basil fears that the government there will stop all transfers to foreign countries. Which risk is that?
 > 9 C: "4. Transfers abroad may be frozen → which risk?" · H: 5 s
 
 N077 · Political risk. And that's a part of country risk.
@@ -317,7 +317,7 @@ N092 · Two hundred and fifty thousand dollars.
 
 ## Without the telephone
 
-N093 · Lean back. What are the three exposures? And how does one get from the dollar return to the rupee return?
+N093 · Lean back. What are the three exposures? And how do you get from the dollar return to the rupee return?
 > 11 C: "3 exposures? · formula?" · H: 12 s
 
 N094 · Transaction, translation, economic. And multiply one plus the share return by one plus the currency move, then subtract one.

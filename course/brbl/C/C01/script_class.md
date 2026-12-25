@@ -18,7 +18,7 @@ N001 · It's ten in the morning in Raichur, and already hot. A man puts a bank s
 N002 · This is Shivappa, from Krishna Rice Mills. He told the bank about it three weeks ago, in writing. Nobody's answered. Imran's been in the recovery team for four days. Then you'll have to go to court, sir, he says.
 > 1 S: a rice miller at a bank counter, a statement with one line circled
 
-N003 · Behind him somebody clears her throat. Savitri runs the recovery department, and she's got one sentence that you'll hear often from now on. First be fair, then be quick. Before we ask anybody for money, she says, let's see how one complains about us.
+N003 · Behind him somebody clears her throat. Savitri runs the recovery department, and she's got one sentence that you'll hear often from now on. First be fair, then be quick. Before we ask anybody for money, she says, let's see how customers complain about us.
 > 1 C: "MODULE C · recovery, and the borrower's rights · first: a complaint against the BANK"
 
 N004 · So today it's about the RBI's Ombudsman. In many papers there were five to eight questions on it, more than on almost anything else. Who's covered, who sits there, and how does one get to him?
@@ -39,7 +39,7 @@ N007 · Keep this date in mind. Almost all the numbers have changed with it, and
 N008 · The scheme stands on four Acts. The RBI Act. The Banking Regulation Act. The Act on payment systems. The fourth has to do with the people who keep your credit score. Which Act is that?
 > 2 C: "4 Acts: RBI Act 1934 · Banking Regulation Act 1949 · Payment and Settlement Systems Act 2007 · ?" · H: 7 s
 
-N009 · The Act on credit information companies, two thousand five. And in one option there was the Consumer Protection Act. Does that belong to it?
+N009 · The Credit Information Companies Act, two thousand five. And in one option there was the Consumer Protection Act. Does that belong to it?
 > 2 C: "CREDIT INFORMATION COMPANIES ( REGULATION ) ACT 2005 · Consumer Protection Act?" · H: 5 s
 
 N010 · No. That's another road, it comes later in this module.
@@ -126,7 +126,7 @@ N033 · And do I have to travel to Bengaluru? No. It's all the same where you li
 
 ## Three ways, and one that isn't
 
-N034 · How does one get there? Over the RBI's website. By email. Or by letter, to a city in the north where all letters arrive. Which one?
+N034 · How do you file a complaint? Over the RBI's website. By email. Or by letter, to a city in the north where all letters arrive. Which one?
 > 6 C: "1 cms.rbi.org.in · 2 crpc@rbi.org.in · 3 letter to the CENTRALISED RECEIPT AND PROCESSING CENTRE, ?" · H: 6 s
 
 N035 · Chandigarh.
@@ -255,7 +255,7 @@ N071 · Three. Finance company, from what size of assets?
 N072 · A hundred crore.
 > 10 C: "₹100 CRORE"
 
-N073 · Four. After the bank's last answer, how long may one still go to the Ombudsman?
+N073 · Four. After the bank's final answer, how long can you still go to the Ombudsman?
 > 10 C: "Q4. File within ? days" · H: 4 s
 
 N074 · Ninety days.

@@ -249,8 +249,11 @@ N072 · From rent, real estate. Rebuild and sell, private equity.
 
 ## Case: Kuppalli Coffee
 
-N073 · Five marks, a case from the hills where the poet Kuvempu was born. Leena sells coffee with her name on the packet, and Hanumanth from the bank should value it. Sales forty crore. A royalty for such a name would be five per cent, tax is twenty-five. No growth, and one wants twelve and a half. She also has a shop building, rent fifty lakh, a tenth of it vacant, and costs of nine lakh. The cap rate is nine per cent.
-> 8 C: "Case · Kuppalli Coffee · Leena, Hanumanth · sales ₹40 crore · royalty 5% · tax 25% · rate 12.5%, no growth · building: rent ₹50 lakh · vacancy 10% · costs ₹9 lakh · cap rate 9%"
+N073 · Five marks, a case from the hills where the poet Kuvempu was born. Leena sells coffee with her name on the packet, and Hanumanth from the bank should value it. Sales forty crore. A royalty for such a name would be five per cent, and tax is twenty-five. No growth, and one wants twelve and a half.
+> 8 C: "Case · Kuppalli Coffee · Leena, Hanumanth · sales ₹40 crore · royalty 5% · tax 25% · rate 12.5%, no growth"
+
+N073a · She also owns a shop building. The rent is fifty lakh, a tenth of it stands vacant, and the costs are nine lakh. The cap rate is nine per cent. First the name, then the building.
+> 8 C: "Building: rent ₹50 lakh · vacancy 10% · costs ₹9 lakh · cap rate 9%"
 
 N074 · Question one. The royalty saved a year, after tax?
 > 8 C: "1. 40 × 5% × 0.75 = ?" · H: 10 s

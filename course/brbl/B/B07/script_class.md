@@ -32,7 +32,7 @@ N005 · A promissory note says, I promise. It is in writing, without an if, and 
 N006 · Your hundred rupee note also says, I promise to pay. But the Act takes bank notes out expressly.
 > 2 C: "✗ BANK NOTES and currency notes are excluded"
 
-N007 · A bill of exchange says, you there, pay. So it isn't a promise, but an order. And therefore three people. Whoever gives the order, the drawer. Whoever is to pay, the drawee. And the payee.
+N007 · A bill of exchange, under section five, says, you there, pay. So it isn't a promise, but an order. And therefore three people. Whoever gives the order, the drawer. Whoever is to pay, the drawee. And the payee.
 > 2 C: "BILL OF EXCHANGE (s. 5): UNCONDITIONAL ORDER · DRAWER + DRAWEE + PAYEE"
 
 N008 · Would you please be so kind as to pay? Is that a bill?
@@ -44,7 +44,7 @@ N009 · No. A request isn't an order.
 N010 · And the cheque is a special bill. The drawee is always a bank, and it is always payable at once, on demand. Section six.
 > 2 C: "CHEQUE (s. 6): a BILL OF EXCHANGE on a specified BANKER, payable only ON DEMAND"
 
-N011 · Even without paper. A cheque written on a computer with an electronic signature is one. And so is the picture of a paper cheque that stayed behind.
+N011 · Even without paper. A cheque written on a computer with an electronic signature is one. And so is a truncated cheque, the picture of a paper cheque that stayed behind.
 > 2 C: "+ ELECTRONIC CHEQUE · + electronic image of a TRUNCATED CHEQUE"
 
 N012 · Who may take the paper out of the journey and send only the picture? The clearing house, or the bank that pays or the one that collects.
@@ -92,7 +92,7 @@ N023 · No. The holder may as well. It only becomes safer by it.
 N024 · But the other way round? From order to bearer it becomes more dangerous. So only the drawer may do that, with his full signature.
 > 4 C: "Order → BEARER: ONLY the DRAWER, full signature"
 
-N025 · More safe, both. Less safe, only the drawer. This was asked four times.
+N025 · Safer with both. With less safety, only the drawer.
 > 4 C: "Safer: drawer or holder · riskier: drawer only"
 
 N026 · And if both words stand there, order and bearer, and neither is struck out?
@@ -146,7 +146,7 @@ N039 · And if a note is paid in instalments, each instalment has its own three 
 N040 · And now the heart. Jacinta has a good cheque for forty thousand. Let's send it on three journeys.
 > 6 S: one cheque, three arrows
 
-N041 · First journey. She gives it to her daughter for her birthday. The daughter may have it and may collect the money, in her own name. She is the holder.
+N041 · First journey. She gives it to her daughter for her birthday. The daughter may have it and may collect the money, in her own name. She is the holder, under section eight.
 > 6 C: "HOLDER (s. 8): entitled in his OWN NAME to POSSESSION and to RECEIVE the amount"
 
 N042 · A thief has it in his hand too. Is he the holder?
@@ -155,7 +155,7 @@ N042 · A thief has it in his hand too. Is he the holder?
 N043 · No. Having it in the hand isn't enough. He has no right to it.
 > 6 C: "✗ possession without TITLE"
 
-N044 · Second journey. She buys ice for it from the ice factory. The factory gave something for it, got it before it was due, and knew nothing bad about it. It is a holder in due course.
+N044 · Second journey. She buys ice for it from the ice factory. The factory gave something for it, got it before it was due, and knew nothing bad about it. It is a holder in due course, under section nine.
 > 6 C: "HOLDER IN DUE COURSE (s. 9)"
 
 N045 · Four things must come together. Something was given for it, consideration. He really has possession of it, as the bearer, or by a signature as payee or indorsee. Before the day on which it was due, before maturity. And without a reason for suspicion, in good faith.
@@ -179,7 +179,7 @@ N050 · Now it isn't only a messenger any more. It has a right of its own on the
 N051 · And if the ice factory, which has the clean title, gives the cheque to its accountant as a gift? He gets the good title along with it. As under an umbrella. This is the shelter rule.
 > 6 C: "SHELTER RULE (s. 53): title derived from a holder in due course = the same rights (unless party to the fraud)"
 
-N052 · Whoever takes a paper only after its due date gets no more than the one before him had. With one exception, a bill that was only written as a favour.
+N052 · Whoever takes a paper only after its due date gets no more than the one before him had. With one exception, an accommodation bill written only as a favour.
 > 6 C: "After MATURITY: only the transferor's rights · exception: ACCOMMODATION BILL, good faith and value"
 
 N053 · Now say the four things again.
@@ -191,7 +191,7 @@ N054 · Consideration. Possession, or payee, or indorsee. Before maturity. Good 
 
 ## The bank pays, or it doesn't
 
-N055 · And when has a bank paid in the right way? Section ten. As the paper looks, in good faith, without negligence, and to the one who holds it.
+N055 · And when has a bank made a payment in due course? Section ten. As the paper looks, in good faith, without negligence, and to the one who holds it.
 > 7 C: "PAYMENT IN DUE COURSE (s. 10): APPARENT TENOR + GOOD FAITH + WITHOUT NEGLIGENCE + to the person in POSSESSION"
 
 N056 · If nobody pays, the holder must tell all those from whom he wants something. This is the notice of dishonour. Only for bills?

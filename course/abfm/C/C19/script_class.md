@@ -120,14 +120,14 @@ N030 · Now the two are really pulling in different directions. Rohini wants to 
 N031 · In the share sale. The firm stays the same, it only gets another owner.
 > 6 C: "SHARE SALE: company unchanged, liabilities travel along"
 
-N032 · So why does he want the things? He pays sixty for them, and in the books they stand at forty. He can write off that higher cost through depreciation, and that saves tax. And who pays for this?
+N032 · So why does he want the machines all the same? He pays sixty for them, and in the books they stand at forty. He can write off that higher cost through depreciation, and that saves tax. But selling them at a profit is also taxed. Who pays that tax?
 > 6 C: "ASSET SALE: price 60, books 40 → gain 20 taxed at 25% = ?" · H: 7 s
 
-N033 · Kudla. Twenty of gain, a quarter of it. Five crore today.
+N033 · Kudla. Twenty crore of gain, and a quarter of it is tax. Five crore, today.
 > 6 B: "TAX PAID BY KUDLA = ₹5 crore"
 
-N034 · And what does Nazeer save? He writes off fifteen per cent of the rest each year, and money costs ten. The five crore of tax, times fifteen divided by twenty-five. That's his fifteen, plus the ten for the money. How much is it worth today?
-> 6 C: "Saving: 20 × 25% × 0.15 ÷ ( 0.15 + 0.10 ) = 5 × 0.6 = ?" · H: 11 s
+N034 · And what does Nazeer save? In the end the same five crore. But slowly, year by year, because he writes off only fifteen per cent of the rest each year, and money costs ten. There's a short way to today's value. Fifteen, divided by fifteen plus ten. That part of the five crore. How much is it?
+> 6 C: "Saving: 20 × 25% × 0.15 ÷ ( 0.15 + 0.10 ) = 5 × 0.6 = ?" · H: 18 s
 
 N035 · Three crore. So she pays five, and he saves only three.
 > 6 B: "PRESENT VALUE OF BUYER'S TAX SAVING = ₹3 crore"
@@ -141,7 +141,7 @@ N037 · No, they lose two. Better a share sale, and he pays a little less for it
 
 ## Notes, shares, or a bit of both
 
-N038 · How would she like it? In cash, all at once, she's got everything safely. What does she pay at once then?
+N038 · And in what would she like to be paid? In cash, all at once, she's got everything safely. What does she pay at once then?
 > 7 C: "ALL CASH → seller pays at once ?" · H: 5 s
 
 N039 · Tax on the gain. With shares in a proper merger she pays only when she sells them later. But she carries the risk of Malnad.
@@ -156,7 +156,7 @@ N041 · A part in cash, a part in shares.
 N042 · And now a small trap. They've agreed on zero point seven of his shares for each of hers. That's fixed. Three months later his share falls from a hundred to eighty. Who takes the hit?
 > 7 C: "FIXED RATIO 0.7 · buyer's share 100 → 80 → who loses?" · H: 7 s
 
-N043 · She has. Seven tenths of eighty, that's fifty-six instead of seventy.
+N043 · She does. Seven tenths of eighty, that's fifty-six instead of seventy.
 > 7 B: "0.7 × 80 = ₹56 → SELLER bears the price risk"
 
 N044 · And if it had been agreed, shares worth seventy rupees, whatever the price?
@@ -192,17 +192,17 @@ N052 · Then the Competition Commission. May one marry first, and tell it afterw
 N053 · No, before. Whoever's too fast pays a penalty, gun-jumping.
 > 8 C: "BEFORE closing · GUN-JUMPING is penalised"
 
-N054 · Small targets are free of it. Assets up to four hundred fifty crore, or sales up to one thousand two hundred fifty. Now careful. The target has only three hundred crore of assets. But the deal is worth two thousand four hundred crore, and it does big business in India. Must one ask?
+N054 · Small targets are free of it. Assets up to four hundred fifty crore, or sales up to one thousand two hundred fifty. But a small firm can have a huge price, think of an app. So above two thousand crore, the deal value itself counts, if the firm does big business in India. Now a target with three hundred crore of assets, sold for two thousand four hundred. Must one ask?
 > 8 C: "Small target exempt: assets ≤ ₹450 crore or turnover ≤ ₹1,250 crore · but DEAL VALUE ₹2,400 crore → notify?" · H: 9 s
 
-N055 · Yes. Over two thousand crore, the deal value itself counts. That's called the deal value threshold.
+N055 · Yes. That's called the deal value threshold.
 > 8 C: "✓ DEAL VALUE > ₹2,000 crore"
 
-N056 · The Commission had two hundred ten days in the old book. Today?
-> 8 C: "CCI time limit: 210 days ( old ) → now ?" · H: 5 s
+N056 · The Commission had two hundred ten days in the old book. Now it's one hundred fifty. And if it says nothing at all in the first thirty?
+> 8 C: "CCI time limit: 210 days ( old ) → 150 DAYS · silent for 30 days → ?" · H: 6 s
 
-N057 · One hundred fifty. And if it says nothing at all in the first thirty, it counts as agreed.
-> 8 C: "150 DAYS · first view in 30 days, else deemed approved"
+N057 · Then it counts as agreed.
+> 8 C: "First view in 30 days, else DEEMED APPROVED"
 
 N058 · And if a foreigner's involved, there's FEMA. Rohini sells to a firm in Dubai. Fair value is seventy. May she sell at sixty?
 > 8 C: "FEMA: resident SELLS to non-resident, fair value 70 → sell at 60?" · H: 6 s
@@ -216,7 +216,7 @@ N060 · And if two banks merge of their own will?
 N061 · The RBI, by section forty-four A of the Banking Regulation Act. For other firms, the tribunal. All these laws stand side by side. Does the yes of the Competition Commission replace the order of the tribunal?
 > 8 C: "RBI, s. 44A · does CCI's approval replace the NCLT's order?" · H: 6 s
 
-N062 · No. Each one gives his own yes.
+N062 · No. Each authority gives its own yes.
 > 8 C: "✗ all apply IN PARALLEL"
 
 
@@ -301,7 +301,7 @@ N086 · Ceiling.
 ## Unfolded
 
 N087 · Put your pencil down. Walk round the table once. Which papers, in which order? Which three ways of paying? And which offices?
-> 11 C: "PAPERS · PAYMENT · OFFICES → ?" · H: 20 s
+> 11 C: "PAPERS · PAYMENT · OFFICES → ?" · H: 28 s
 
 N088 · First silence, then the intent. Then one looks closely, and only then comes the big contract. One pays in cash, in shares or in both. And the offices are the tribunal and the stock exchange. Then the competition office and FEMA. And for banks, the RBI.
 > 11 M: "ZONE: floor 60, ceiling 76 | NDA → letter of intent → due diligence → agreement: no-shop, break-up fee, adverse change, warranty, indemnity, escrow | LOCKED BOX seller, CLOSING ACCOUNTS buyer | SHARE sale: liabilities along; ASSET sale: seller's tax, buyer's step-up | cash taxed now, shares later; fixed ratio → seller's risk, fixed value → buyer's | COMPANIES ACT + NCLT · SEBI ACT · exchange letter first · CCI before, 150 days, > ₹2,000 crore · FEMA floor / ceiling · banks s. 44A"

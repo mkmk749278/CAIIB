@@ -24,16 +24,16 @@ N003 · That's exactly the question. There's a law that protects her, but only i
 
 ## Six chapters
 
-N004 · The law's from two thousand six. In short everybody says M-S-M-E Act. It has six chapters, and the papers have asked which one contains what. The first is the beginning, with the words. The second is about the National Board in Delhi. Then come the sizes. In which chapter, then?
-> 2 C: "MSMED ACT, 2006 · I words · II National Board · ? sizes and registration" · H: 5 s
+N004 · The law's from two thousand six. In short everybody says M-S-M-E Act. It has six chapters, and the papers have asked which one contains what. The first has the definitions. The second is about the National Board in Delhi. The third has the sizes. The fourth is about help from the State.
+> 2 C: "MSMED ACT, 2006 · I words · II National Board · ? sizes and registration"
 
-N005 · In the third. The fourth is about help from the State. And the fifth is Rukmini's. It's about bills which are paid too late. The sixth has the rest, penalties too. Which is the most important number for a supplier?
-> 2 C: "III CLASSIFICATION · IV promotion · V ? · VI miscellaneous" · H: 5 s
+N005 · And the fifth is Rukmini's. It's about bills which are paid too late. The sixth has the rest, penalties too. Sizes, late bills, National Board. Which chapter has which?
+> 2 C: "III CLASSIFICATION · IV promotion · V DELAYED PAYMENTS · VI miscellaneous → sizes ? · late bills ? · Board ?" · H: 8 s
 
-N006 · Five. Chapter five, delayed payments.
+N006 · Three, five and two. If you keep only one of them, keep the five.
 > 2 C: "V DELAYED PAYMENTS, ss. 15 to 25"
 
-N007 · In the first chapter there are words behind which something else is hidden. National Bank, that's not the bank round the corner. It's NABARD. And who's the Small Industries Bank?
+N007 · The first chapter also has short names, and behind each stands a certain institution. National Bank, that's not the bank round the corner. It's NABARD. And who's the Small Industries Bank?
 > 2 C: "Act's words: NATIONAL BANK = NABARD · SMALL INDUSTRIES BANK = ?" · H: 5 s
 
 N008 · SIDBI. Since October twenty twenty-six there's one more word in it, the Development Commissioner.
@@ -66,11 +66,11 @@ N015 · So, times ten, times five. This has been so since the first of April twe
 N016 · Fifty and two hundred fifty.
 > 3 C: "OLD medium: 50 / 250"
 
-N017 · If the question says, according to the change of twenty twenty, then the old ones are right. If it says nothing, then what?
-> 3 C: "No date in the question → old / new?" · H: 5 s
+N017 · If the question says, according to the change of twenty twenty, then the old ones are right. If it says nothing, the new ones. A firm has machines for twenty crore, and sales of ninety. The question has no date. Which size?
+> 3 C: "No date → NEW limits · machines 20, sales 90 → ?" · H: 7 s
 
-N018 · The new ones.
-> 3 C: "NEW limits, from 1 April 2025"
+N018 · Small. By the old numbers it would've been medium.
+> 3 C: "NEW: SMALL ( ≤ 25, ≤ 100 ) · OLD: medium"
 
 N019 · Now Rukmini. Her machines cost twelve lakh, and she sells for forty-eight lakh a year. What is she?
 > 3 C: "Rukmini: machines ₹12 lakh · sales ₹48 lakh → ?" · H: 5 s
@@ -99,13 +99,13 @@ N025 · And if one wants to go back down?
 N026 · Both have to be below.
 > 4 C: "BOTH below → DOWN"
 
-N027 · Not everything is counted either. The land isn't a machine, and neither is the building. Nor is what one buys so that the river stays clean, for safety at work, or for research. All of it comes off. And from the sales, one thing comes off too. What one sells where?
+N027 · Not everything is counted either. The land isn't a machine, and neither is the building. Nor is equipment bought for pollution control, safety at work, or research. All of it comes off. And from the sales, one thing comes off too. What one sells where?
 > 4 C: "NOT COUNTED: land, building, furniture · pollution control, safety, research · from sales, what goes ?" · H: 6 s
 
 N028 · Abroad. Exports don't count.
 > 4 C: "EXPORTS excluded"
 
-N029 · And somebody who has two workshops under the same tax number? Does one count each by itself?
+N029 · And what if somebody has two workshops under the same PAN? Does one count each by itself?
 > 4 C: "Two units, SAME PAN → separate / together?" · H: 5 s
 
 N030 · Together.
@@ -126,20 +126,20 @@ N034 · Small. Without what comes off, it would've been medium.
 
 ## Who gets the shield?
 
-N035 · Not everybody who's in the law gets the shield of chapter five. There one has to be a supplier. And a supplier is micro or small. What's missing?
+N035 · Not everybody who's in the law gets the shield of chapter five. There one has to be a supplier. And the law says, a supplier is micro or small. So what about a medium firm that isn't paid for a year?
 > 5 C: "SUPPLIER for delayed payment = MICRO or SMALL · missing: ?" · H: 5 s
 
-N036 · Medium. A medium one gets nothing here, even if it waits for a year.
+N036 · It gets nothing from this chapter.
 > 5 C: "✗ MEDIUM is not a supplier"
 
-N037 · Besides, a body that sells the goods of small firms counts as one too, a co-operative for example. And goods, that's everything one can move. Except money, and except a mere claim against somebody.
+N037 · Besides, a body that sells the goods of small firms counts as one too, a co-operative for example. And goods, that's everything one can move. Except money, and except an actionable claim, that's a mere claim against somebody for money.
 > 5 C: "Also: bodies selling the goods of micro and small firms · GOODS: movable, not money, not actionable claims"
 
-N038 · And from when does the clock run? From the day on which the mill accepts the bags. It looks at them, says nothing, puts them away. How many days does it have for a complaint?
-> 5 C: "Buyer may object, in writing, within ? days" · H: 5 s
+N038 · And from when does the clock run? From the day on which the mill accepts the bags. It has fifteen days to complain, and it must do so in writing. The mill looks at them, says nothing, puts them away. On the twentieth day it writes, the thread is too thin. Does that help it?
+> 5 C: "Buyer may object IN WRITING within 15 DAYS · letter on day 20 → ?" · H: 6 s
 
-N039 · Fifteen. In writing. Shivappa told her on the third day over the fence that the thread was too thin. Does that count?
-> 5 C: "Objection BY MOUTH on day 3 → counts?" · H: 5 s
+N039 · No, too late. And in truth Shivappa did say something on the third day, over the fence. Does that count?
+> 5 C: "✗ day 20 · objection BY MOUTH on day 3 → counts?" · H: 5 s
 
 N040 · No. So the bags count as accepted, and on the day when they came.
 > 5 C: "✗ DEEMED ACCEPTANCE = day of DELIVERY"
@@ -147,13 +147,13 @@ N040 · No. So the bags count as accepted, and on the day when they came.
 N041 · And if he does write in time, and she mends the thread? Then the day counts on which it was mended. After the acceptance, fifteen days go by. The next day is called the appointed day. The bags came on the first of June. Which day is the appointed day?
 > 5 C: "Accepted 1 June + 15 days = 16 June → APPOINTED DAY = ?" · H: 9 s
 
-N042 · The seventeenth of June. Next time you'll see what happens from then on.
+N042 · The seventeenth of June. Fifteen full days bring you to the sixteenth, and then comes the next one. Next time you'll see what happens from then on.
 > 5 B: "17 JUNE"
 
 
 ## How much may the bank give?
 
-N043 · Now Rukmini asks for something herself. She needs money for thread and jute until the bills are paid. Imran takes out a calculator. For small firms there's a simple rule, from the Nayak Committee, up to five crore of limit. In all, a quarter of the yearly sales is needed. She sells for forty-eight lakh. A quarter?
+N043 · Now Rukmini asks for something herself. She needs money for thread and jute until the bills are paid. Imran takes out a calculator. For the running money of small firms there's a simple rule, from the Nayak Committee, for limits up to five crore. In all, a quarter of the yearly sales is needed. She sells for forty-eight lakh. A quarter?
 > 6 C: "NAYAK COMMITTEE ( limit ≤ ₹5 crore ): working capital = 25% of yearly sales · 48 × 25% = ?" · H: 7 s
 
 N044 · Twelve lakh. Of that, the bank gives at least twenty per cent of the sales. How much is it?
@@ -162,20 +162,17 @@ N044 · Twelve lakh. Of that, the bank gives at least twenty per cent of the sal
 N045 · Nine lakh sixty thousand. The rest, five per cent of the sales, she brings herself.
 > 6 B: "BANK 20% = ₹9.60 lakh · OWN 5% = ₹2.40 lakh · together ₹12 lakh"
 
-N046 · From this comes a number that was asked as well. Everything that's needed, by what the bank gives. Twenty-five by twenty?
+N046 · From this comes the current ratio, and it was asked as well. Everything that's needed, divided by what the bank gives. Twenty-five by twenty?
 > 6 C: "CURRENT RATIO: 25 ÷ 20 = ?" · H: 7 s
 
-N047 · One point two five. Above five crore, one takes another method, and gets one point three three.
+N047 · One point two five. Above five crore, banks take a stricter method, and there it's one point three three.
 > 6 B: "1.25 : 1 · above ₹5 crore: 1.33 : 1"
 
 
 ## Is the shed perhaps his?
 
-N048 · Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore. Which of the two counts, the smaller one or the bigger one?
-> 7 C: "SUBSTANTIAL INTEREST ( Banking Regulation Act ): more than 10% of paid-up capital or ₹2 crore, the LESSER / GREATER?" · H: 6 s
-
-N049 · The smaller one. Try it. Paid-up capital of fifteen crore. From where on?
-> 7 C: "Paid-up ₹15 crore: 10% = ? · against 2 → ?" · H: 8 s
+N048 · Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore, whichever is less. Paid-up capital of fifteen crore. From where on?
+> 7 C: "SUBSTANTIAL INTEREST ( Banking Regulation Act ): > 10% of paid-up capital or ₹2 crore, whichever is LESS · paid-up ₹15 crore → ?" · H: 9 s
 
 N050 · One and a half crore. It's less than two.
 > 7 B: "₹1.50 crore"
@@ -183,7 +180,7 @@ N050 · One and a half crore. It's less than two.
 N051 · And with thirty crore of capital?
 > 7 C: "Paid-up ₹30 crore: 10% = 3 · against 2 → ?" · H: 6 s
 
-N052 · Two crore. Up to August twenty twenty-five it was five lakh, that's the old answer. His wife and his small children count with him, by the way. And in a partnership, it's simply more than ten per cent.
+N052 · Two crore. Up to August twenty twenty-five it was five lakh, that's the old answer. His wife and his minor children count with him, by the way. And in a partnership, it's simply more than ten per cent.
 > 7 B: "₹2 crore · old: ₹5 LAKH · self, spouse, minor child together · FIRM: > 10% of capital"
 
 N053 · Rukmini laughs. His wife? She buys her bags from me herself. In the market, and she pays cash.

@@ -21,7 +21,7 @@ N002 · That's how it begins, says Padmini. And because it can go wrong between 
 
 ## Asked or not asked
 
-N003 · One goes to the board and says, I'd like to buy you, and the board recommends it to its shareholders. The other one goes past the board, straight to the shareholders. Which of them is hostile?
+N003 · One buyer goes to the board and says, I'd like to buy you, and the board recommends it to its shareholders. The other one goes past the board, straight to the shareholders. Which of them is hostile?
 > 2 C: "Through the BOARD / past the board, to the SHAREHOLDERS → hostile = ?" · H: 6 s
 
 N004 · The second one. It doesn't matter how politely he does it. Nazeer had tea.
@@ -57,10 +57,10 @@ N012 · The second poison is in another contract. It says, if this firm gets a n
 N013 · The bondholder. That's the poison put. Suddenly the raider needs much more cash.
 > 3 C: "POISON PUT = BONDHOLDERS may demand EARLY REPAYMENT"
 
-N014 · Almost word for word from a paper. The firm issues bonds which the holder may give back early if there's a takeover. Pill or put?
-> 3 C: "Redeemable bonds, holders may redeem early on a takeover = pill / put?" · H: 5 s
+N014 · Almost word for word from a paper. One firm gives its present shareholders the right to buy new shares cheaply. Another issues bonds which the holder may give back early if there's a takeover. Which of the two is the put?
+> 3 C: "A: cheap new shares for present holders · B: bonds, holders may redeem early on a takeover → PUT = ?" · H: 6 s
 
-N015 · Put. Remember, the pill has to do with shares, the put with bonds.
+N015 · The one with the bonds. The pill has to do with shares, the put with bonds.
 > 3 C: "PILL = shares · PUT = bonds"
 
 N016 · And the third. If you throw me out, says the managing director, then you pay me so much that it hurts. What's it called?
@@ -135,7 +135,7 @@ N036 · Thirty rupees, if it works out. That's called risk arbitrage. Why risk?
 N037 · Because the deal may collapse. Then the share falls far below four seventy.
 > 5 C: "DEAL COLLAPSES → big loss"
 
-N038 · And if the buyer pays in his own shares? Then one buys the target's share, and at the same time sells the buyer's share short, that means borrowed, to make sure of the gap between the two. So long in the target, and short in the buyer.
+N038 · And if the buyer pays in his own shares? Then the trader buys the target's share, and at the same time sells the buyer's share short, that means borrowed, to make sure of the gap between the two. So long in the target, and short in the buyer.
 > 5 C: "SHARE deal: LONG the target · SHORT the acquirer"
 
 
@@ -147,7 +147,7 @@ N039 · Now for the listed ones, whether friendly or hostile. For a listed firm,
 N040 · SEBI. With the takeover regulations of twenty eleven. Kudla isn't listed, so Nazeer may drink tea as much as he likes. But if somebody came for Malnad, everything we do now would apply.
 > 6 C: "SEBI ( Substantial Acquisition of Shares and Takeovers ) Regulations, 2011"
 
-N041 · First, one has to tell the market that one is there. From which share on? Two, five or ten per cent?
+N041 · First, a buyer has to tell the market that he is there. From which stake on? Two, five or ten per cent?
 > 6 C: "First DISCLOSURE at 2% / 5% / 10%?" · H: 5 s
 
 N042 · Five per cent. Within two working days. And after that, at every two per cent up or down.
@@ -183,7 +183,7 @@ N051 · Yes. Control triggers it as well, without any percentage.
 
 ## Which price, and is the money there?
 
-N052 · Third, the price. The small shareholder shouldn't be paid worse than the big one. So SEBI looks at four prices. What he agreed with the big seller, four hundred sixty. What he paid on average in the last year, four hundred ten. The most he paid in the last twenty-six weeks, four hundred eighty. And the market of the last sixty trading days, four hundred fifty. Which one counts, the average or the highest?
+N052 · Third, the price. The small shareholder shouldn't be paid worse than the big one. So SEBI looks at four prices. What he agreed with the big seller, four hundred sixty. What he paid on average in the last year, four hundred ten. The most he paid in the last twenty-six weeks, four hundred eighty. And the market price of the last sixty trading days, four hundred fifty. Which one counts, the average or the highest?
 > 7 C: "Agreed 460 · own average, 52 weeks 410 · own highest, 26 weeks 480 · market, 60 trading days 450 → offer price ?" · H: 9 s
 
 N053 · The highest. Four hundred eighty.
@@ -207,7 +207,7 @@ N058 · And fifth, paying. The shareholders have ten working days to offer their
 N059 · Ten per cent interest a year. Three times ten, that's easy to remember.
 > 7 C: "10 · 10 · 10% interest a year"
 
-N060 · Where does one hand in the shares, in an envelope to the buyer?
+N060 · Where do shareholders hand in their shares, in an envelope to the buyer?
 > 7 C: "Shares tendered through → ?" · H: 5 s
 
 N061 · Over the stock exchange. It has its own window for that, the acquisition window. Two papers wanted to know this.

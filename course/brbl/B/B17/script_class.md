@@ -35,7 +35,7 @@ N006 · Must the bank carry forty tons of fish to the counter for that?
 N007 · No. The key is enough. Whoever has the key of the store has the goods. That is called constructive possession.
 > 2 C: "ACTUAL or CONSTRUCTIVE possession: KEY of the godown · WAREHOUSE RECEIPT"
 
-N008 · A borrower gives the bank the key of his godown. What has come about?
+N008 · A borrower gives the bank the key of his godown. What kind of security is this?
 > 2 C: "Godown KEYS handed to the bank → ?" · H: 5 s
 
 N009 · A pledge.
@@ -59,11 +59,11 @@ N014 · Wrong. It does fall. That's why one never lends the full value.
 
 ## What may the bank keep it for?
 
-N015 · Ramesh pledged computers at ten per cent, and after six months he can't pay. The lender has also paid for the store and the insurance. Until what is paid may he keep the computers?
-> 3 C: "Principal · interest · storage, insurance → may retain for which?" · H: 7 s
+N015 · Ramesh pledged computers at ten per cent, and after six months he can't pay. The lender has also paid for the store and the insurance. He may keep the computers for the debt, the interest, and the necessary costs. Is the insurance a necessary cost?
+> 3 C: "Principal · interest · storage, insurance → may retain for which?" · H: 5 s
 
-N016 · For all three. Debt, interest, and the necessary costs.
-> 3 C: "s. 173: RETAIN for DEBT + INTEREST + NECESSARY EXPENSES"
+N016 · Yes. Without it, a fire would take everything from both of them.
+> 3 C: "s. 173: RETAIN for DEBT + INTEREST + NECESSARY EXPENSES ✓"
 
 N017 · But suppose there's a flood, and he has to have the computers carried to the hill by night, for a lot of money. An extraordinary cost. May he keep the goods for that?
 > 3 C: "EXTRAORDINARY expense → keep the goods?" · H: 6 s
@@ -71,14 +71,11 @@ N017 · But suppose there's a flood, and he has to have the computers carried to
 N018 · No. This money he may only claim, in court if he must.
 > 3 C: "s. 175: only a right to RECOVER by suit, ✗ no right to retain"
 
-N019 · And now the finest trap here. Jacinta still has an old debt from last year. May the bank keep the fish for that one too?
-> 3 C: "OLDER, other debt → keep the pledged goods?" · H: 5 s
+N019 · Jacinta still has an old debt from last year. For that one the bank may not keep the fish, without an agreement. For a new loan, which she takes afterwards from the same bank, it may. It is presumed that both meant it so. Now you. A loan from March, a pledge in May, another loan in July. For which of the two others does the fish answer as well?
+> 3 C: "s. 174 · loan in March · PLEDGE in May · loan in July → fish also answers for ?" · H: 8 s
 
-N020 · Not without an agreement. And for a new loan, which she takes afterwards from the same bank?
-> 3 C: "✗ s. 174 · LATER loan by the same lender?" · H: 5 s
-
-N021 · For that, yes. It is presumed that both meant it so.
-> 3 C: "✓ SUBSEQUENT advances: PRESUMED"
+N020 · Only for the one in July. The later one.
+> 3 C: "LATER advance ✓ presumed · OLDER debt ✗"
 
 N022 · Older, no. Later, yes. Unless the contract says something else. That is the rule for everybody who takes a pledge. Bankers have one right more, the lien, and it gets a class of its own.
 > 3 C: "PRIOR debt ✗ · LATER advance ✓"
@@ -98,10 +95,10 @@ N025 · Jacinta doesn't pay. What now? The bank has two roads. It goes to court 
 N026 · But before it sells, something is missing. What?
 > 4 C: "Before the sale → ?" · H: 5 s
 
-N027 · Reasonable notice. She must be told in good time. Without that, the sale is bad.
+N027 · Reasonable notice. She must be told in good time. Without that, the sale is invalid.
 > 4 C: "REASONABLE NOTICE of the sale: mandatory"
 
-N028 · The debt is nine lakh. The fish brings ten and a half. And if it had only brought seven?
+N028 · The debt is nine lakh. The fish brings ten and a half. What happens to the rest? And what if it had only brought seven?
 > 4 C: "Debt ₹9 lakh · sale 10.5 → ? · sale 7 → ?" · H: 8 s
 
 N029 · Of the ten and a half, she gets one and a half back. With seven, she still owes two.
@@ -134,10 +131,10 @@ N035 · Now back to the cold store. Each morning six boxes go out, and in the ev
 N036 · So the key stays with Jacinta. The fish remains hers, it remains in her store, and yet it answers for the loan. This is hypothecation.
 > 6 C: "HYPOTHECATION: charge on MOVABLE property, existing or FUTURE, WITHOUT delivery of possession"
 
-N037 · And who has the ownership, who the possession?
-> 6 C: "Hypothecation: OWNERSHIP? · POSSESSION?" · H: 5 s
+N037 · Compare it with the pledge. There the bank got one thing, and Jacinta kept another. What does the bank get now, the possession, or only a right?
+> 6 C: "PLEDGE: bank gets POSSESSION · HYPOTHECATION: bank gets ?" · H: 6 s
 
-N038 · Both stay with the borrower.
+N038 · Only a right, a charge on the fish. Ownership and possession both stay with the borrower.
 > 6 C: "both with the BORROWER"
 
 N039 · And where does it stand? In the Contract Act you'll look for it in vain. The only definition is in the SARFAESI Act, section two, one, n.
@@ -203,7 +200,7 @@ N056 · Hypothecation.
 N057 · Question three. He doesn't pay. Zohra sells the ropes in the store on the next morning, without telling him.
 > 8 C: "3. Sold the next day without notice?" · H: 5 s
 
-N058 · Wrong. Without reasonable notice the sale is bad.
+N058 · Wrong. Without reasonable notice, the sale is invalid.
 > 8 C: "✗ s. 176"
 
 N059 · Question four. The auction is on Friday at eleven. On Friday at ten, Gilbert comes with all the money. Too late?

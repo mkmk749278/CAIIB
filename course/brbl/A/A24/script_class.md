@@ -80,7 +80,7 @@ N019 · No. Both must be above fifty.
 N020 · Whoever is one needs a certificate. From whom, and under which law? This came three times. From the RBI, under section forty-five I-A of the RBI Act. Not the Banking Regulation Act.
 > 4 C: "CERTIFICATE OF REGISTRATION from RBI · s. 45-IA, RBI ACT, 1934 (✗ Banking Regulation Act)"
 
-N021 · And the RBI can take it away again. If the company stops its business, breaks the conditions, or hides its books. Then it may complain within thirty days to the Central Government.
+N021 · And the RBI can take it away again. If the company stops its business, breaks the conditions, or hides its books. Then it may appeal within thirty days to the Central Government.
 > 4 C: "Cancelled by RBI, after a hearing · APPEAL: CENTRAL GOVERNMENT, 30 DAYS"
 
 N022 · There is a new exception, and it came up already. Some companies only move the money of one family. They take no money from the public, and they have no customers. If their group stays below one thousand crore, they need no certificate.
@@ -164,7 +164,7 @@ N044 · Why are they allowed to stay below? Because they hardly risk anything of
 N045 · Always on the middle floor, two. The infrastructure debt fund, and the standalone primary dealer, who trades in Government paper.
 > 7 C: "ALWAYS MIDDLE: INFRASTRUCTURE DEBT FUND (IDF) · STANDALONE PRIMARY DEALER (SPD)"
 
-N046 · And three can live on the middle or upper floor, but never on the ground floor. Core investment companies, infrastructure finance companies, housing finance companies.
+N046 · And three can live on the middle or upper floor, but never on the ground floor. Core investment companies, that hold shares in their own group, infrastructure finance companies, housing finance companies.
 > 7 C: "MIDDLE or UPPER, never base: CIC (core investment) · IFC (infrastructure finance) · HFC (housing finance)"
 
 N047 · All others go by their size.
@@ -200,13 +200,13 @@ N055 · Third, the platform. It lends nothing itself, and promises nothing. One 
 N056 · From one lender to one borrower fifty thousand rupees, and for three years at the longest.
 > 8 C: "one lender → one borrower: ₹50,000 · max 36 MONTHS"
 
-N057 · And fourth, the aggregator. With your yes, and only with it, he brings your account data to the one who needs them.
+N057 · And fourth, the aggregator. With your consent, and only with it, he brings your account data to the one who needs them.
 > 8 C: "ACCOUNT AGGREGATOR: shares data only with the customer's CONSENT"
 
 N058 · And the factor, who buys unpaid bills, has his own fifty-fifty. Half of the assets and half of the income must come from factoring.
 > 8 C: "NBFC-FACTOR: at least 50% of assets AND 50% of income from factoring"
 
-N059 · One last number, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches in one computer.
+N059 · One last number, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system.
 > 8 C: "CORE SYSTEM (CFSS, like CBS): middle and upper layer, 10 OR MORE branches · by 30 September 2025"
 
 N060 · How many branches, before it is a must? And how much may a family earn for a micro loan?
@@ -242,7 +242,7 @@ N068 · Question three. Does it need a core system?
 N069 · Yes. It has more than ten branches.
 > 9 C: "✓ 10 or more"
 
-N070 · Question four. How much own money does Shivaprasad need, and on which floor will he live?
+N070 · Question four. How much net owned fund does Shivaprasad need, and on which floor will he live?
 > 9 C: "4. P2P: net owned fund? · layer?" · H: 7 s
 
 N071 · Two crore. And on the ground floor, for ever.
@@ -251,7 +251,7 @@ N071 · Two crore. And on the ground floor, for ever.
 N072 · Question five. Shivaprasad wants to promise the lenders a fixed return.
 > 9 C: "5. P2P promises a fixed return → ?" · H: 5 s
 
-N073 · He may not. He is only the one in between.
+N073 · He may not. He is only an intermediary connecting lenders and borrowers.
 > 9 C: "✗ no assured return"
 
 

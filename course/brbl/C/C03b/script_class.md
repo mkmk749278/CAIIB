@@ -90,7 +90,7 @@ N021 · Now the fourth chapter, the help. Who can start programmes for small fir
 N022 · The Central Government. It also sets up funds for it, and this money may be used for nothing else.
 > 5 C: "CENTRAL GOVERNMENT · FUNDS, ss. 12 to 14: only for these programmes"
 
-N023 · And when an office buys uniforms or chairs, it can be told to take them from small firms first. From all three sizes?
+N023 · And when a Government office buys uniforms or chairs, it can be told to take them from small firms first. From all three sizes?
 > 5 C: "GOVERNMENT PURCHASES, s. 11: preference for ?" · H: 6 s
 
 N024 · Only from micro and small. The medium ones go away empty-handed again.
@@ -192,10 +192,10 @@ N052 · Question four. And how many accounts of micro firms should it have, by t
 N053 · Four hundred forty.
 > 8 B: "440"
 
-N054 · Question five. Of the ninety-six crore, fifty have gone to the micro ones. Is that enough?
+N054 · Question five. Of the ninety-six crore, fifty has gone to the micro ones. Is that enough?
 > 8 C: "5. 96 × 60% = ? · given 50 → enough?" · H: 13 s
 
-N055 · No. Fifty-seven point six are needed. Seven point six crore are missing.
+N055 · No. Fifty-seven point six crore is needed. Seven point six crore is missing.
 > 8 B: "57.60 − 50 = ₹7.60 crore short"
 
 

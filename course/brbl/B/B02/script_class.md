@@ -11,7 +11,7 @@
 
 ## Three empty lines
 
-N001 · Name, he has written down. The rest of the form is white. Address, white. Proof, white. Nikhil turns the form round, as if there might be something on the back.
+N001 · Name, he has written down. The rest of the form is blank. Address, blank. Proof, blank. Nikhil turns the form round, as if there might be something on the back.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · But everybody at the harbour knows him, he says. Everybody but the bank, says Leelavathi.
@@ -56,7 +56,7 @@ N012 · The tea shop.
 N013 · In the evening the fish trader comes back. Aadhaar, please, says Nikhil. The man shakes his head. He has a passport, he says, but his Aadhaar he won't give.
 > 3 S: a passport on the counter
 
-N014 · May Nikhil send him away?
+N014 · What does your feeling say, may Nikhil send him away?
 > 3 C: "Offers a passport, refuses Aadhaar → may the bank refuse?" · H: 6 s
 
 N015 · No. The customer chooses, not the bank. Section eleven A.
@@ -176,7 +176,7 @@ N047 · Not reporting is dangerous. Reporting isn't.
 
 ## Case: Someshwara Bank, Ullal
 
-N048 · Five marks from the beach below Mangaluru. Hemalatha runs the branch of the Someshwara Bank. A money transfer company sits in the same house, with Denzil as its principal officer.
+N048 · Five marks from the beach below Mangaluru. Hemalatha runs the branch of the Someshwara Bank. A money transfer company is in the same building, with Denzil as its principal officer.
 > 9 C: "Case · Someshwara Bank, Ullal · Hemalatha · a money transfer agent · Denzil, principal officer"
 
 N049 · The company was found to have four failures. It didn't report suspicious transactions. And it has made Denzil the designated director as well.
@@ -263,7 +263,7 @@ N073 · Now without the board. The four kinds of reporting entities, and the fou
 N074 · Banking company, financial institution, intermediary, designated business. And acceptance, risk, identification, monitoring.
 > 11 M: "Chapter IV: bank, financial institution (posts, chit), intermediary, designated business | s. 11A: client chooses; no Aadhaar number stored | 4 legs: acceptance, risk, identification, monitoring | Designated Director ≠ Principal Officer | s. 12 records + reports to FIU-IND | s. 13: ₹10,000 to ₹1 lakh per failure, audit paid by Government | s. 14 immunity"
 
-N075 · Look at your own bank's website and find the name of its principal officer. It must stand there somewhere.
+N075 · Look at your own bank's website and find the name of its principal officer. It must be listed there somewhere.
 > 11 C: "Your task: find your bank's principal officer"
 
 N076 · The fish trader signs, with a thick thumb and a thin pen. Now all lines are full. Nikhil lays the form on top of the pile and is content with himself.

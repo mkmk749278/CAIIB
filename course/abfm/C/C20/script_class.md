@@ -51,7 +51,7 @@ N011 · The old book values. It's called pooling of interests, and no goodwill c
 
 ## What's left over
 
-N012 · Narahari writes. Seventy crore paid. The things of Kudla, at today's price and less its debts, are worth forty. Then he stops. And the name on the carton?
+N012 · Kudla's net assets, at today's price and less its debts, are worth forty.
 > 3 C: "Paid 70 · net assets at fair value 40 · brand?"
 
 N013 · Rohini's brand never stood in her own books. But whoever buys it has to write it down. Padmini's given it fifteen crore, you remember. So what's come in altogether?
@@ -114,7 +114,7 @@ N030 · Seventy crore too little paid. A bargain purchase, negative goodwill. Fi
 N031 · In India, no. It goes past the profit, into the capital reserve. By the international rule it'd go into the profit, that's the trap.
 > 4 C: "Ind AS 103: other comprehensive income → CAPITAL RESERVE · IFRS 3: profit and loss"
 
-N032 · And the valuer has rules of her own, the International Valuation Standards. The newest edition has counted since January of which year?
+N032 · And the valuer has rules of her own, the International Valuation Standards. The newest edition has been in force since January of which year?
 > 4 C: "INTERNATIONAL VALUATION STANDARDS, latest edition in force from 31 January ?" · H: 5 s
 
 N033 · Twenty twenty-five. Since April twenty twenty-six they also count for valuations in insolvency.
@@ -216,7 +216,7 @@ N062 · Two languages in one sum. Euros with a euro rate, or first turn everythi
 
 ## Case: Bedti Diagnostics
 
-N063 · Five marks from Haliyal. A listed hospital chain with a net worth of six hundred crore buys Bedti Diagnostics whole, for four hundred forty crore. The net things there are worth five hundred at fair value. The advisers cost fifteen. Zubeida does the books, Cletus the money.
+N063 · Five marks from Haliyal. A listed hospital chain with a net worth of six hundred crore buys Bedti Diagnostics whole, for four hundred forty crore. The net assets there are worth five hundred at fair value. The advisers cost fifteen. Zubeida does the books, Cletus the money.
 > 7 C: "Case · listed hospital chain, net worth ₹600 crore · Bedti Diagnostics, 100% for ₹440 crore · net assets at fair value ₹500 crore · advisers ₹15 crore · Zubeida, Cletus"
 
 N064 · Question one. Which standard?
@@ -261,7 +261,7 @@ N075 · One. A-S fourteen or A-S nineteen for amalgamations?
 N076 · Fourteen.
 > 8 C: "AS 14"
 
-N077 · Two. Paid ninety, net things eighty. The goodwill?
+N077 · Two. Paid ninety, net assets eighty. The goodwill?
 > 8 C: "Q2. 90 − 80 = ?" · H: 4 s
 
 N078 · Ten.
@@ -273,7 +273,7 @@ N079 · Three. Parent and its own subsidiary merge. Which method?
 N080 · Pooling of interests.
 > 8 C: "POOLING"
 
-N081 · Four. How long may one correct the first values?
+N081 · Four. How long can you correct the initial values?
 > 8 C: "Q4. ≤ ? months" · H: 4 s
 
 N082 · Twelve months.

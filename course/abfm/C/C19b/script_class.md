@@ -54,11 +54,11 @@ N012 · No. Only sixty per cent would go along.
 
 ## Four doors with new numbers
 
-N013 · The law on exempt transfers was section forty-seven. Now it's section seventy. Say it once, forty-seven becomes?
-> 3 C: "EXEMPT TRANSFER: old s. 47 → new s. ?" · H: 5 s
+N013 · The law on exempt transfers was section forty-seven. Now it's section seventy. In the options you find both, and the question says, under the Income-tax Act, twenty twenty-five. Which one?
+> 3 C: "EXEMPT TRANSFER: old s. 47 → new s. 70 · 'Income-tax Act, 2025' → ?" · H: 6 s
 
-N014 · Seventy.
-> 3 C: "s. 70"
+N014 · Seventy. If it says nineteen sixty-one, then forty-seven.
+> 3 C: "2025 Act: s. 70 · 1961 Act: s. 47"
 
 N015 · And the losses of a firm that's taken over, we'll come to them in a minute, were seventy-two A. Now one hundred sixteen. Once a paper asked, which section makes a merger free of tax? And printed seventy-two A as the answer. What's wrong with it?
 > 3 C: "'Tax neutrality of amalgamation = s. 72A' ( printed key ) → wrong because ?" · H: 7 s
@@ -66,12 +66,8 @@ N015 · And the losses of a firm that's taken over, we'll come to them in a minu
 N016 · Seventy-two A is about the losses. Free of tax comes from forty-seven, today seventy.
 > 3 C: "s. 47 → 70: NO CAPITAL GAINS TAX · s. 72A → 116: LOSSES CARRIED FORWARD"
 
-N017 · In that paper there was no forty-seven among the options, so seventy-two A was the only one that had to do with mergers at all. Two others were put in as bait. Fifty-four, the sale of one's own house, and eighty-I-A-C, for start-ups. Do they have to do with mergers?
-> 3 C: "s. 54 ( house ) · s. 80-IAC ( start-ups ) → merger sections?" · H: 5 s
-
-N018 · No.
-> 3 C: "✗ DECOYS"
-
+N017 · In that paper there was no forty-seven among the options, so seventy-two A was the only one that had to do with mergers at all. The other two were fifty-four, that's for selling one's own house, and eighty-I-A-C, that's for start-ups.
+> 3 C: "s. 54 ( house ) · s. 80-IAC ( start-ups ) · s. 72A ( losses in a merger )"
 
 ## The price from ninety-four
 
@@ -93,7 +89,7 @@ N023 · She's got a thousand old ones, for example, bought in nineteen ninety-fo
 N024 · Twelve, the higher. Then less gain is left to tax. So for a thousand, twelve thousand rupees.
 > 4 B: "1,000 × ₹12 = ₹12,000 · meaning of COST: old s. 55 → new s. 90"
 
-N025 · For it, she gets seven hundred new ones. What do these seven hundred cost her in all?
+N025 · In exchange, she gets seven hundred new shares. What do these seven hundred cost her in all?
 > 4 C: "700 new shares → total cost = ?" · H: 5 s
 
 N026 · Still twelve thousand. The number of shares has changed, but not the cost.
@@ -105,7 +101,7 @@ N027 · And the name on the carton, Kudla Crisp? She thought it up on a bus. Wha
 N028 · Nothing. Zero. For bonus shares too. A bought one costs what one paid for it.
 > 4 C: "SELF-GENERATED goodwill, brand = NIL · BONUS shares = NIL · purchased = purchase price"
 
-N029 · Four doors, then. Seventy, free of tax. Ninety, what cost means. One hundred sixteen, the losses. And which number belongs to the cost taken over?
+N029 · Four main sections, then. Seventy, free of tax. Ninety, what cost means. One hundred sixteen, the losses. And which number belongs to the cost taken over?
 > 4 C: "70 · 73 · 90 · 116 → cost carried over = ?" · H: 6 s
 
 N030 · Seventy-three.
@@ -120,19 +116,19 @@ N032 · Thirty-six. Not twelve, as with shares on the stock exchange.
 
 ## Buying a loss
 
-N033 · Now something that sounds crazy. An ice-cream factory in Davangere has lost forty crore in the last years. Nazeer wouldn't mind having just this loss. Why?
+N033 · Now something that sounds crazy. An ice-cream factory in Davangere has lost forty crore over the last few years. Nazeer wouldn't mind having just this loss. Why?
 > 5 C: "Target has past losses of ₹40 crore → useful to a profitable buyer because ?" · H: 7 s
 
 N034 · He can set it off against his own profit, and pays less tax.
 > 5 C: "SET OFF against the buyer's profits"
 
-N035 · First the ordinary rule. A firm makes a loss, and carries it forward itself. For how many years?
-> 5 C: "BUSINESS LOSS carried forward: ? years" · H: 5 s
+N035 · First the ordinary rule. A firm makes a loss, and may carry it forward itself for eight years. It lost money in the year up to March twenty twenty-seven. Nine years later it finally earns something. Does the old loss still help?
+> 5 C: "BUSINESS LOSS carried forward: 8 YEARS · loss of year 1, profit after 9 years → ?" · H: 6 s
 
-N036 · Eight. This was asked just like that. The section was seventy-two, now one hundred twelve.
+N036 · No, eight years are over. The number was asked just like that. The section was seventy-two, now one hundred twelve.
 > 5 C: "8 YEARS · old s. 72 → new s. 112"
 
-N037 · Seventy-two and seventy-two A, only one letter apart. Which one is for a merger?
+N037 · Losses were one thing. There's a second thing to know about tax, when a whole business is sold in one go, for one single price, without putting a price on each machine.
 > 5 C: "s. 72 / s. 72A → merger = ?" · H: 5 s
 
 N038 · Seventy-two A.
@@ -172,7 +168,7 @@ N048 · And if the government merges a sick bank by force into another one? This
 ## Three small numbers
 
 N049 · In the year of the wedding, Kudla's machines lose two crore in value. Who may write this off? Kudla used them for seventy-three days, Malnad the other two hundred ninety-two. What's Kudla's share?
-> 6 C: "DEPRECIATION in the merger year: 2.00 × 73 ÷ 365 = ?" · H: 13 s
+> 6 C: "DEPRECIATION in the merger year: 2.00 × 73 ÷ 365 = ?" · H: 16 s
 
 N050 · Forty lakh. And Malnad gets one crore sixty. By days, and never both of them the whole.
 > 6 B: "KUDLA ₹0.40 crore · MALNAD ₹1.60 crore"
@@ -255,7 +251,7 @@ N073 · Three. Ninety per cent of the assets go across. Free of tax?
 N074 · No. All of them.
 > 8 C: "✗ ALL"
 
-N075 · Four. A brand one built up oneself. Its cost?
+N075 · A brand you built up yourself. Its cost?
 > 8 C: "Q4. Self-made brand → cost = ?" · H: 4 s
 
 N076 · Nil.

@@ -35,7 +35,7 @@ N006 · Why also for sending her away? Because the first auditor that a bad bank
 N007 · In the public sector banks there is one step more. The Comptroller and Auditor General keeps a list of good firms. The RBI sends this list to the banks, and the audit committee chooses from it. And then it asks the RBI for its yes.
 > 2 C: "PUBLIC SECTOR BANK: C&AG panel → RBI sends the list → AUDIT COMMITTEE selects → RBI approval"
 
-N008 · How many firms does one need? For a small bank, one is enough. From fifteen thousand crore of assets, it must be two at least, and they do it together.
+N008 · How many audit firms does a bank need? For a small bank, one is enough. From fifteen thousand crore of assets, it must be two at least, and they do it together.
 > 2 C: "JOINT AUDIT: assets ₹15,000 CRORE and above → at least 2 audit firms"
 
 N009 · And for how long? Three years, and then she must go, for six years. After three years one knows each other too well.
@@ -62,10 +62,10 @@ N014 · Did I get everything that I asked for? Did the bank do only what it is a
 N015 · And there is a second report, a much longer one. There she writes in detail what is weak in the bank. The long form audit report.
 > 3 C: "LFAR: Long Form Audit Report: detailed weaknesses"
 
-N016 · The Board reads it and says what it thinks about it. And within sixty days all of this goes to the RBI. The question is only, sixty days from when?
-> 3 C: "LFAR + Board's views → RBI, Department of Supervision, within 60 DAYS of … ?" · H: 5 s
+N016 · The Board reads it and says what it thinks about it. And within sixty days all of this goes to the RBI. The sixty days begin when she hands it over, not on the thirty-first of March. She hands it over on the twentieth of May. Is the tenth of July still in time?
+> 3 C: "LFAR + Board's views → RBI, Department of Supervision, within 60 DAYS of … ?" · H: 7 s
 
-N017 · From the day on which she handed it over. Not from the thirty-first of March.
+N017 · Yes. That's only fifty-one days.
 > 3 C: "… SUBMISSION of the LFAR by the auditors (✗ not from 31 March)"
 
 

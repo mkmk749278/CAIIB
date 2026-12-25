@@ -12,7 +12,7 @@
 
 ## Two pencils
 
-N001 · Red for dollars, blue for rupees. Dattatreya has sharpened both, and laid a sheet across the table that hangs down on both sides. Now nobody may say a word, he says, until I've drawn the house.
+N001 · Red for dollars, blue for rupees. Dattatreya has sharpened both pencils, and laid a sheet across the table that hangs down on both sides. Now nobody may say a word, he says, until I've drawn the house.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · The house is one single number. What is the factory in Kenya worth today, in rupees?
@@ -72,10 +72,10 @@ N016 · Now the red pencil. Everything stays in dollars, and we discount in doll
 N017 · But which rate? Not the twelve per cent. That's a blue number. We need its red twin.
 > 4 C: "Home 12% → dollar rate = ?"
 
-N018 · The bridge is again one plus over one plus. The dollar has four per cent where the rupee has eight. So one point one two, times one point zero four, divided by one point zero eight. One point zero seven eight five.
+N018 · The bridge is again one plus over one plus. The dollar has a four per cent interest rate where the rupee has eight. So one point one two, times one point zero four, divided by one point zero eight. One point zero seven eight five.
 > 4 B: "1.12 × 1.04 ÷ 1.08 = 1.0785 → 7.85%"
 
-N019 · This bridge has a name. The international Fisher effect. One may take interest rates for it, or inflation.
+N019 · This bridge has a name. The international Fisher effect. You can use interest rates for it, or inflation.
 > 4 C: "INTERNATIONAL FISHER EFFECT: (1 + r foreign) = (1 + r home) × (1 + i foreign) ÷ (1 + i home)"
 
 N020 · Now six hundred thousand by one point zero seven eight five. Six hundred fifty thousand by the same, twice.
@@ -126,10 +126,10 @@ N032 · Twenty-five.
 N033 · And what is one rupiah worth after the first year?
 > 6 C: "0.005 × 0.95 = ?" · H: 8 s
 
-N034 · Zero point zero zero four seven five. So the first payment is nine and a half million rupees. The next two go the same way, eleven point two eight and twelve point eight six.
+N034 · Zero point zero zero four seven five. So the first payment is nine and a half million rupees.
 > 6 B: "Year 1: 0.00475 × 2,000 = ₹9.5 million"
 
-N035 · The next two on the card.
+N035 · The next two years go the same way. Eleven point two eight, and twelve point eight six.
 > 6 B: "Year 2: 0.0045125 × 2,500 = 11.28 · Year 3: 0.004286875 × 3,000 = 12.86"
 
 N036 · Discounted at twelve per cent, all three together are twenty-six point six three. The net present value?
@@ -138,16 +138,16 @@ N036 · Discounted at twelve per cent, all three together are twenty-six point s
 N037 · One point six three million rupees. Take it.
 > 6 B: "NPV = +₹1.63 million"
 
-N038 · An old answer key says three point zero three. There somebody forgot that the currency falls in the very first year already.
+N038 · An old answer key says three point zero three. There somebody forgot that the currency falls in the very first year itself.
 > 6 C: "Trap: the FIRST year's rate has already fallen"
 
 
 ## Money behind a fence
 
-N039 · Now the letter once more. Shailaja has found a sentence quite far down. Sixty per cent of the profit may leave Kenya each year. Forty per cent stay in the country until the end.
+N039 · Now Shailaja checks the Kenya approval letter again, and finds a sentence quite far down. Sixty per cent of the profit may leave Kenya each year. Forty per cent stay in the country until the end.
 > 7 C: "BLOCKED FUNDS: 60% may leave each year · 40% stay until the end of year 4"
 
-N040 · Is money that one may not touch worth just as much? No. It counts only in the year in which it's set free. And if it earns nothing meanwhile, it loses value every year.
+N040 · Is money that you cannot touch worth just as much? No. It counts only in the year in which it's set free. And if it earns nothing meanwhile, it loses value every year.
 > 7 C: "Discount from the year of RELEASE, not the year it was earned"
 
 N041 · The sum from the paper. Five lakh a year, four years, ten per cent. Three lakh are free every year. The factor for four years is three point one seven.
@@ -177,7 +177,7 @@ N048 · A project can be good for the subsidiary over there, and bad for the par
 
 ## Risk travels with you
 
-N049 · One last kind of sum, and it came more than ten times. An investment in India must bring twelve per cent. Seven of them one would get without any risk. The rest is for the fear.
+N049 · One last kind of sum, and it came more than ten times. An investment in India must bring twelve per cent. Seven per cent you would get without any risk at all. The rest is for the fear.
 > 8 C: "INDIA: required 12% · risk-free 7%"
 
 N050 · In America there are five per cent without risk. The fear is the same. How much must it bring there?
@@ -204,7 +204,7 @@ N056 · And a firm in London looks at Mumbai. Six per cent, and nine for the cou
 N057 · Fifteen point five four. Not fifteen.
 > 8 B: "1.06 × 1.09 = 1.1554 → 15.54%"
 
-N058 · And if the question says, Fisher approximation? Then you may simply add and subtract. At home ten per cent. Inflation at home four, over there seven?
+N058 · And if the question says, Fisher approximation? Then you simply add the foreign inflation and subtract the home inflation. At home ten per cent. Inflation at home four, over there seven?
 > 8 C: "Fisher APPROXIMATION: home 10%, inflation home 4%, foreign 7% → ?" · H: 10 s
 
 N059 · Thirteen.
@@ -219,7 +219,7 @@ N060 · Tejas says, my boss just adds two per cent for Africa. Dattatreya makes 
 N061 · This is called adjusted present value, A-P-V. Each stream has its own rate. The money from the business, at the rate that a firm without debts would need. The savings of tax are safer, so they take the ordinary borrowing rate.
 > 9 C: "OPERATING flows: ALL-EQUITY rate · TAX SHIELDS (depreciation, interest): before-tax BORROWING rate"
 
-N062 · A cheap loan which the State over there gives only for this factory belongs into the value of the project. If one would get it anyway, not.
+N062 · A cheap loan which the government over there gives only for this factory adds to the value of the project. If you would get it anyway, it doesn't.
 > 9 C: "Subsidised loan: count it only if TIED to the project"
 
 
@@ -294,10 +294,10 @@ N083 · Five. Blocked money without interest, does it become worth more or less?
 N084 · Less.
 > 11 C: "LESS"
 
-N085 · Six. Whose money counts, that of the daughter abroad or of the mother?
+N085 · Six. Whose money counts, that of the subsidiary abroad or of the parent company?
 > 11 C: "Q6. Judge from whose side?" · H: 5 s
 
-N086 · Of the mother, the parent company.
+N086 · The parent company's.
 > 11 C: "PARENT"
 
 

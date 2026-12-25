@@ -30,19 +30,19 @@ N004 · They're in each other's way. The boss understands cloth, and decides abo
 N005 · The stock exchange sees it, and gives such mixed firms a lower price. What's this called, conglomerate premium or conglomerate discount?
 > 2 C: "Mixed group valued lower = CONGLOMERATE ?" · H: 5 s
 
-N006 · Discount. So it can be worth more when you let go. The simplest way is to sell a part to a stranger, for cash. A sell-off, or a partial sell-off. Does that always mean the firm is in need?
+N006 · Discount. So it can be worth more when you let go. The simplest way is to sell a part to a stranger, for cash. A sell-off, or a partial sell-off. Is it only firms in trouble that do this?
 > 2 C: "DISCOUNT · PARTIAL SELL-OFF ( divestiture ): a unit sold to an outsider for CASH → always distress?" · H: 6 s
 
-N007 · No. Healthy firms do it too. So why would one sell a mill? Which three reasons can you find?
+N007 · No. Healthy firms do it too. So why would a company sell a mill? Which three reasons can you find?
 > 2 C: "✗ · REASONS = ?" · H: 10 s
 
-N008 · It makes losses. One needs cash, for debts for example. Or it simply doesn't fit any more. And sometimes the competition office demands it.
+N008 · It makes losses. The company needs cash, to pay off a loan for example. Or it simply doesn't fit any more. And sometimes the competition office demands it.
 > 2 C: "LOSS-MAKING unit · CASH, repay debt · FOCUS, reverse synergy · REGULATOR's order"
 
 
 ## Expensive apart, cheap together
 
-N009 · And now a sum that shows how selling makes one rich. A group earns fifty crore of EBITDA, and the market pays six times for it. One of its divisions earns ten of these. Somebody offers nine times for the division. What does he pay?
+N009 · And now a sum that shows how selling can make the shareholders richer. A group earns fifty crore of EBITDA, and the market pays six times for it. One of its divisions earns ten of these. Somebody offers nine times for the division. What does he pay?
 > 3 C: "Group: EBITDA 50, valued at 6 times · division: EBITDA 10, sold at 9 times = ?" · H: 6 s
 
 N010 · Ninety crore. It's sold as a whole, for one lump sum. What's the word for such a sale?
@@ -66,11 +66,11 @@ N014 · Twenty-five crore. Nobody's sold one more packet for that.
 N015 · Second way. You keep the division, but take it to the stock exchange, and sell a fifth of it to the public. The money comes in, and you still give the orders. That was the most asked word in this whole chapter. Equity carve-out.
 > 4 C: "EQUITY CARVE-OUT = partial IPO of a subsidiary, usually 15% to 30% · parent keeps CONTROL"
 
-N016 · Say it once more by yourself. A firm sells twenty per cent of a subsidiary through an I-P-O, and keeps the control. What's that?
-> 4 C: "20% sold by IPO, control kept = ?" · H: 5 s
+N016 · Say it once more by yourself. One firm sells the whole mill to a stranger for cash. Another sells twenty per cent of its subsidiary in an I-P-O, and keeps the control. What are the two called?
+> 3 C: "Whole unit to a stranger · 20% of a subsidiary by IPO, control kept → ? · ?" · H: 8 s
 
-N017 · Equity carve-out.
-> 4 C: "EQUITY CARVE-OUT"
+N017 · The first a sell-off. The second, an equity carve-out.
+> 4 C: "SELL-OFF · EQUITY CARVE-OUT"
 
 N018 · Then a tricky one came. A group lists thirty per cent of its battery business. It gets cash. The market gives the business a price of its own. The group keeps control. And, last option, the group is now completely free of all its risk. Which of the four is wrong?
 > 4 C: "30% carve-out: cash ✓ · market price ✓ · control ✓ · completely free of risk?" · H: 8 s
@@ -93,14 +93,14 @@ N023 · The parent, and it keeps sixty of eighty. Seventy-five per cent. And bec
 
 ## Three times split
 
-N024 · Third way, without any stranger and without cash. One simply gives the shares to one's own shareholders. That's what demerger means, one big firm is divided into several independent ones. And here come the three splits.
+N024 · Third way, without any stranger and without cash. The company simply gives the shares to its own shareholders. That's what demerger means, one big firm is divided into several independent ones. And here come the three splits.
 > 5 C: "DEMERGER: a company divided into independent businesses, shares go to ITS OWN shareholders"
 
-N025 · Spin-off. You have a hundred shares of Malnad. On Monday you find new ones of the mill in your account as well. The old ones stay with you. How much cash has Malnad got from it?
-> 5 C: "SPIN-OFF: keep old shares, get new ones pro rata → cash to the parent = ?" · H: 6 s
+N025 · Spin-off. You have a hundred shares of Malnad, the parent. On Monday you find new shares of the mill in your account as well, and you've paid nothing. What happens to your old hundred?
+> 5 C: "SPIN-OFF: new shares of the mill, pro rata · your old 100 → ?" · H: 6 s
 
-N026 · None.
-> 5 C: "✗ NO CASH · parent lives on"
+N026 · They stay with you. So now you own two firms, and no money has moved.
+> 5 C: "KEEP the old, get the new · ✗ NO CASH · parent lives on"
 
 N027 · Split-off. Now you must choose. If you want shares of the mill, what must you give away for them?
 > 5 C: "SPLIT-OFF: to get new shares, you give up ?" · H: 6 s
@@ -132,7 +132,7 @@ N034 · By the cash. Carve-out, money comes in from the public. Spin-off, none.
 N035 · A demerger can be free of tax. It has to go through the tribunal, by the same doors as a merger, and keep four conditions. First, it must be a real business that's running. Would a piece of land alone do?
 > 6 C: "TAX-NEUTRAL DEMERGER: 1 a running UNDERTAKING · land alone?" · H: 5 s
 
-N036 · No. Second, everything that belongs to it goes along, the things and the debts. At what value, market or book?
+N036 · No. Second, everything that belongs to it goes along, all the assets and the debts. At what value, market or book?
 > 6 C: "✗ · 2 ALL its assets and liabilities at ? value" · H: 5 s
 
 N037 · At book value. Third, the shareholders get shares, each by his part. And cash instead of shares?
@@ -165,7 +165,7 @@ N044 · A quarter. And a quarter of one lakh sixty thousand?
 N045 · Forty thousand. For the old shares, one lakh twenty thousand stays.
 > 7 B: "COST OF NEW SHARES = OLD COST × NET BOOK VALUE MOVED ÷ NET WORTH BEFORE = ₹40,000 · old ₹1,20,000"
 
-N046 · The second is Akash's worry. The firm had a loan of three hundred crore for everything together. Which part of it goes along? Here one looks at the assets. Fifteen hundred crore in all, and four hundred fifty go. What part of the loan goes along?
+N046 · The second worry is the bank's, so Akash bends over the sheet. The firm had a loan of three hundred crore for everything together. Which part of it goes along? Here one looks at the assets. Fifteen hundred crore in all, and four hundred fifty go. What part of the loan goes along?
 > 7 C: "GENERAL LOAN 300 × 450 ÷ 1,500 = ?" · H: 14 s
 
 N047 · Thirty per cent, so ninety crore. If the books were once written up, that doesn't count.
@@ -177,7 +177,7 @@ N048 · And a loan that was taken only for the mill's machines?
 N049 · That goes along whole.
 > 7 C: "moves IN FULL"
 
-N050 · Two divisions, two different bottoms. For the shareholder, which one? The net worth or all the assets?
+N050 · Two divisions, two different bases. For the shareholder, which base do you use? The net worth or all the assets?
 > 7 C: "Your share cost: divide by NET WORTH / TOTAL ASSETS?" · H: 6 s
 
 N051 · The net worth. For the loan, all the assets.
@@ -186,10 +186,10 @@ N051 · The net worth. For the loan, all the assets.
 
 ## And if there's money left over?
 
-N052 · Suppose Nazeer sells the mill, and doesn't need the money. Then the firm can buy back its own shares. From what may it pay for that? From its free reserves, from the securities premium, or from an issue of another kind of shares. From a new issue of the same kind too?
+N052 · Suppose Nazeer sells the mill, and doesn't need the money. Then the firm can buy back its own shares. From what may it pay for that? From its free reserves, or from the securities premium. And may it bring out new shares of the same kind, and pay with that money?
 > 8 C: "BUY-BACK ( Companies Act s. 68 ) from: FREE RESERVES, SECURITIES PREMIUM, issue of a DIFFERENT kind of share · same kind?" · H: 6 s
 
-N053 · No. That would only be going round in a circle.
+N053 · No. The same kind, no. Only shares of another kind. Otherwise you'd be going round in a circle.
 > 8 C: "✗ same kind"
 
 N054 · How much? The board alone may go up to ten per cent of capital and free reserves. And with a special resolution of the shareholders?
@@ -198,13 +198,13 @@ N054 · How much? The board alone may go up to ten per cent of capital and free 
 N055 · Twenty-five.
 > 8 C: "25%"
 
-N056 · And afterwards, at most how many rupees of debt to one of its own?
+N056 · And after the buy-back, how many rupees of debt may stand against each rupee of its own?
 > 8 C: "After buy-back DEBT : CAPITAL + FREE RESERVES ≤ ?" · H: 5 s
 
 N057 · Two to one. And then one year of rest before the next.
 > 8 C: "≤ 2 : 1 · ONE YEAR gap"
 
-N058 · And over the stock exchange? Many books say, abolished since twenty twenty-five. SEBI has allowed it again, since August twenty twenty-six. At most sixty-six trading days. The promoters, may they sell along?
+N058 · And over the stock exchange? Many books say, abolished since twenty twenty-five. SEBI has allowed it again, since August twenty twenty-six. At most sixty-six trading days. Can the promoters sell their shares there too?
 > 8 C: "OPEN-MARKET buy-back: allowed again since 1 Aug 2026 · ≤ 66 working days · ≥ 40% used in the first half · promoters?" · H: 5 s
 
 N059 · No.

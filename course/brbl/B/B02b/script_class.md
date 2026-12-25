@@ -14,7 +14,7 @@
 N001 · The young man has brought sweets for the staff. He praises the new counter. And then he lays the cheque down, five crore rupees, and asks whether it might be done by noon.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · From what is the money, asks Nikhil? He has learnt that now. The young man goes on smiling, but only with his mouth.
+N002 · Where is the money from, asks Nikhil? He has learnt that now. The young man goes on smiling, but only with his mouth.
 > 1 S: a box of sweets, a cheque for five crore
 
 N003 · What do you do? Take it, send him away, call the police, close the account? This case came five times, always a little differently. Today you learn the answer that is right each time.
@@ -32,7 +32,7 @@ N005 · There are four kinds. Cash, paid in or taken out, above a certain sum. F
 N006 · Imports or money sent abroad, if the value is high. And whatever else the Government names.
 > 2 C: "(c) HIGH-VALUE import or remittance · (d) any other class PRESCRIBED"
 
-N007 · The exam always hides the same mouse in it. A low-value remittance. That isn't one. Only high ones are.
+N007 · The exam always hides the same wrong word in it. A low-value remittance. That isn't one. Only high ones are.
 > 2 C: "✗ LOW-value import or remittance"
 
 N008 · Cash above the sum, foreign currency above the sum, low-value import. Which isn't a specified transaction?
@@ -71,7 +71,7 @@ N017 · And something separate, which is easily mixed up. How often must a bank 
 
 ## What do I say to him?
 
-N018 · So back to the smile. He won't say where the five crore come from. If it's a specified transaction, it isn't carried out. That's clear.
+N018 · So back to the smile. He won't say where the five crore comes from. If it's a specified transaction, it isn't carried out. That's clear.
 > 4 C: "Specified + no explanation → DO NOT carry out"
 
 N019 · But another customer comes with a cheque for five thousand. Asked about it, he gets angry, and shouts, then close my account. What now?
@@ -134,7 +134,7 @@ N035 · In force since the same day as the Act, the first of July two thousand a
 N036 · If a bank belongs to a group, the whole group needs one programme, and may share what it has noticed. But again so that no customer gets wind of it.
 > 6 C: "GROUP-WIDE anti-money-laundering programme · information sharing · no tipping off"
 
-N037 · And if the director has ordered the bank to report on its improvement, this report is due every month, on the tenth of the next.
+N037 · And if the Director of F-I-U has ordered the bank to report on its improvement, this report is due every month, on the tenth of the next.
 > 6 C: "Compliance report ordered under s. 13: monthly, by the 10TH of the next month"
 
 N038 · Rules must be laid before Parliament, for thirty days.
@@ -197,7 +197,7 @@ N054 · Five years from the date of the transaction.
 
 ## Six sweets
 
-N055 · Nobody has touched the box. Six are in it.
+N055 · Nobody has touched the box of sweets. Six pieces are in it.
 > 9 S: a box with six sweets
 
 N056 · One. Which section demands the enhanced check?

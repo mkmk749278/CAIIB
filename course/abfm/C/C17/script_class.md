@@ -42,11 +42,11 @@ N008 · A Danish pump maker wants to come to India. He's got the technology. Wha
 N009 · The customers, the shops, the permits. And in some industries he isn't allowed to own everything at all.
 > 2 C: "LOCAL MARKET, LICENCES · FDI limits in some sectors ( insurance, defence )"
 
-N010 · The Companies Act has a word for a firm in which one has a say, without commanding. Associate company. And a joint venture counts as one. From what share of the votes on? Ten, twenty or fifty per cent?
-> 2 C: "ASSOCIATE COMPANY = significant influence, from ? % of total VOTING POWER · Companies Act s. 2(6)" · H: 6 s
+N010 · The Companies Act has a word for a firm in which one has a say, without commanding. Associate company. It begins at twenty per cent of the votes, and a joint venture counts as one too. Somebody holds eighteen per cent of the votes, and has no agreement. Associate or not?
+> 2 C: "ASSOCIATE COMPANY = significant influence: ≥ 20% of total VOTING POWER · Companies Act s. 2(6) · 18% → ?" · H: 6 s
 
-N011 · Twenty. Of the votes. The old text had share capital there, that's the trap.
-> 2 C: "≥ 20% of total VOTING POWER · ✗ 'total share capital' ( old wording )"
+N011 · Not. Twenty, and of the votes. The old text had share capital there, that's the trap.
+> 2 C: "18% → ✗ · ≥ 20% of total VOTING POWER · ✗ 'total share capital' ( old wording )"
 
 
 ## Fifty and fifty
@@ -124,15 +124,15 @@ N033 · Fifteen crore sixty-one. With that he commands a firm worth sixty.
 > 5 B: "PYRAMID: ₹15.61 crore controls ₹60 crore"
 
 N034 · Does he also get half of the profit? Kudla earns five and a quarter crore. His real part is fifty-one per cent of fifty-one per cent. How much is that, and how much profit?
-> 5 C: "51% × 51% = ? · then × 5.25" · H: 15 s
+> 5 C: "51% × 51% = ? · then × 5.25" · H: 22 s
 
 N035 · Twenty-six per cent. So one crore thirty-seven. The power is whole, the profit's a quarter.
 > 5 B: "26.01% × 5.25 = ₹1.37 crore · the rest belongs to outside holders"
 
-N036 · And because one could go on like that for ever, there's a limit. How many floors of subsidiaries may lie under a company?
-> 5 C: "Maximum LAYERS of subsidiaries = ?" · H: 5 s
+N036 · And because one could go on like that for ever, the law allows only two floors of subsidiaries under a company. Malnad stands on top, then the middle one, then Kudla. May Kudla now buy its own daughter company?
+> 5 C: "Maximum 2 LAYERS of subsidiaries · Malnad → holding firm → Kudla → one more?" · H: 7 s
 
-N037 · Two. Banks and insurers are exempt from that.
+N037 · No, that would be the third floor. Banks and insurers are exempt from that.
 > 5 C: "2 LAYERS ( rules of 2017 ) · exempt: banks, insurers, large NBFCs, government companies"
 
 N038 · Akash has his own question. If a subsidiary can't pay, may I take the parent's factory?
@@ -225,7 +225,7 @@ N064 · Question four. The motor factory earns thirty crore. How much of it belo
 N065 · Twelve crore.
 > 7 B: "NON-CONTROLLING INTEREST = ₹12 crore"
 
-N066 · Question five. Terence's clever engineers love their freedom. Which of the four fields fits?
+N066 · Question five. Terence's clever engineers love their freedom. Which of the four approaches fits?
 > 7 C: "5. Creative team, needs freedom = ?" · H: 6 s
 
 N067 · Preservation.
