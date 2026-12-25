@@ -30,7 +30,8 @@ Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_pla
 | B20 Categories and limits | | | B20b PSLC, co-lending, on-lending (split 25 Dec) | |
 | B21 Farm loans, interest | written | | B21b Kisan Credit Card | written |
 | B21c Crop insurance, drip, MSP (split in three, 25 Dec) | written | | | |
-| B22 NBFCs: kinds and rules | 1-4 | | B22b MFIs and co-lending | 5-8 of B22 |
+| B22 NBFCs, layers, capital | written | | B22b Bank finance to NBFCs | written |
+| B22c Microfinance, co-lending (split in three, 25 Dec) | written | | | |
 | B24 TReDS and credit guarantee | 1-4 | | B24b MUDRA, KVIC, PMEGP | 5-7 of B24 |
 
 All others stay one class (35 in Module B). A revision class (BR) comes from the finished scripts. The case, round and homework of a split class are written new for its half.
