@@ -1,6 +1,6 @@
 # A02 · "Banker and Customer: How Many Relationships in One Passbook" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2.1 LOCKED (25 Dec 2026)** · 33 of 33 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c2.1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 33 of 33 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.2–A1.7 Banker–customer relationship: definition & termination, debtor–creditor, trustee–beneficiary, bailment & pledge, principal–agent, safe deposit locker (lessor–lessee), indemnity.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Raghavendra (spice trader), Savithramma (retired headmistress). Case: Cauvery Bank, Mysuru: Vani (college lecturer).

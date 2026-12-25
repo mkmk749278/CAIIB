@@ -1,6 +1,6 @@
 # B12c · "Sixty Days on a Shop Door" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 9/9/9/9 and 8/9/8/9 (clarity, flow, exam, keep watching)
+- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 18 of 18 past questions · last two fresh listeners 9/9/9/9 and 8/9/8/9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.1, B8.2 (DRT, SARFAESI Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Proof: DRT Presiding Officer, five years or age 70: Tribunal Reforms Act 2026 s. 17(1)(a), quoted in the Department of Financial Services corrigendum of 10 Oct 2026 (F. No. 07/09/2026-DRT), read on 25 Dec 2026.

@@ -1,6 +1,6 @@
 # C07 · "The Wedding Cook Wants His Money" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (25 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
+- Status: **c1.1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 26 of 26 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C5.2 (NPCI and its products).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Keerthana, Thimmaiah and Gowri of Kadamba Bank at a wedding in Hosapete; Yallappa (cook). Case: Sabarmati Commercial Bank, Idar: Falguni, Jignesh, Damini.

@@ -1,6 +1,6 @@
 # B09d · "Two Banks, One House" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9.5 (clarity, flow, exam, keep watching)
+- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 8 of 8 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B5.4, B5.5 (registration of charges, CERSAI, transfers that need a registered paper).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Raghavendra (house), Mrs D'Souza (steel mill). Case: Wan Commercial Bank, Telhara: Shraddhanand, Kokila, Imran, Sagar Oil Limited.

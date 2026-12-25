@@ -168,11 +168,11 @@ N037 · The company. The bank looks only after cash and name.
 
 ## The rules for the white ones
 
-N038 · Can anybody put up such a white machine? No. RBI must allow it, under the Payment and Settlement Systems Act.
+N038 · Can anybody set up such a White Label A-T-M? No. RBI must authorise it under the Payment and Settlement Systems Act of two thousand seven.
 
 > 1 C: "Authorised by RBI, PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007"
 
-N039 · And the company must be worth at least one hundred crore rupees, at all times.
+N039 · And the company must maintain a net worth of at least one hundred crore rupees, at all times.
 
 > 1 C: "Minimum NET WORTH: Rs 100 CRORE, always"
 
@@ -180,7 +180,7 @@ N040 · Why did RBI want them at all? Because the banks put their machines where
 
 > 1 C: "Purpose: FINANCIAL INCLUSION"
 
-N041 · So there is a rule for where. For each machine in a city, two in small towns, and three in the villages.
+N041 · So there is a rule for where they must be placed. For each machine in a city, two in small towns, and three in the villages.
 
 > 1 C: "Ratio 1 : 2 : 3 = metro and urban : semi-urban : rural (Directions of November 2026)"
 
@@ -212,7 +212,7 @@ N048 · Twenty, and thirty.
 
 > 1 C: "1 : 2 : 3"
 
-N049 · Somebody says, white machines carry the name of a bank. Somebody else says, they belong to companies that are no banks. Who is right?
+N049 · Somebody says, White Label A-T-Ms carry the name of a bank. Somebody else says, they belong to non-bank companies. Who is right?
 
 > 1 C: ""Bank's name on it" · "owned by a non-bank" → right?" · H: 6 s
 
@@ -276,7 +276,7 @@ N063 · No. It takes no deposits.
 
 > 1 C: "No deposits"
 
-N064 · A farmer comes with the card of quite another bank to Shivani's machine. By what does it find his account?
+N064 · A farmer comes with another bank's card to Shivani's machine. Through which network does it reach his account?
 
 > 1 C: "Q4. Other bank's card → which network?" · H: 6 s
 

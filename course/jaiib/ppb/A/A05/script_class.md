@@ -1,6 +1,6 @@
 # A05 · "Opening Accounts for People" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c5 LOCKED (25 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 9/9/9/9 and 9/8/9/9 (clarity, flow, exam, keep watching)
+- Status: **c5 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 34 of 34 past questions · last two fresh listeners 9/9/9/9 and 9/8/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.1 (Competency, Minors, Special Customers, Executors/Administrators), A4.3 (Current Account & OD Discipline eff. Apr 1, 2026), A4.4 (Photographs & Digital KYC), A4.5 (Legal Entity Identifier — LEI).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Asha & 13-year-old Meghna (minor SB), Girish (executor), Bharati (visually impaired teacher), Venkatesh (bedridden pensioner), Daniel (foreign student NRO), Sandeep (steel-rolling mill, CA discipline & LEI). Case: Godavari Commercial Bank, Vijayawada: Naveen, Sujatha & 12-year-old Padma, Narasimha, Kiran (PSU CFO).

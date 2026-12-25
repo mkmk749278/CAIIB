@@ -1,6 +1,6 @@
 # B17 · "Pay Me in Ninety Days" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 9/9/9/9 and 8/8/8/9 (clarity, flow, exam, keep watching)
+- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 20 of 20 past questions · last two fresh listeners 9/9/9/9 and 8/8/8/9 (clarity, flow, exam, keep watching)
 - Syllabus: B13.1, B13.2 (bills of exchange, types of bills).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Jayaraj (makes umbrella ribs), Basamma's supplier in Hubballi. Case: Adola Commercial Bank, Mangrulpir: Seema, Mr Rathod, Nadeem, Ujwala.
