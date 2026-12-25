@@ -1,6 +1,6 @@
-# C10b · "Who Was There First?" · CLASS EDITION (r1, with cue sheet)
+# C10b · "Who Was There First?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: C7.9, C7.10, C10.1–C10.4 — inspection, other creditors, attachment, priority, registration before enforcement.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the Town Co-operative Bank also has a mortgage on Shivappa's mill, registered two years after ours; see `story_C.md` and `C_status.md`.
@@ -15,7 +15,7 @@
 N001 · The manager of the Town Co-operative Bank comes on foot. He's got a file under his arm that's much thinner than ours. We gave him eighty lakh, he says, on the mill. He told us that nobody else was on it. Did you look, asks Savitri. He studies his shoes.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Now the two sit in front of the same screen. So today it's about order. Who may look into the register, who gets his money first, and what happens to somebody who isn't in there at all. And even the tax office stands in this line.
+N002 · Now the two sit in front of the same screen. So today it's about order. Who may look into the CERSAI register, who gets his money first, and what happens to somebody who isn't in there at all. And even the tax office stands in this line.
 > 1 C: "WHO MAY LOOK · WHO COMES FIRST · NOT IN THE REGISTER · THE TAX OFFICE"
 
 
@@ -27,7 +27,7 @@ N003 · Who would've been allowed to look into the register before he gave the e
 N004 · Everybody, any person. During business hours, and also on the computer. But not for free.
 > 2 C: "s. 26: ANY PERSON · business hours · also electronic · with a FEE"
 
-N005 · A look costs ten rupees. For two looks, that's twenty. He lent eighty lakh and saved ten rupees, thinks Imran, but he doesn't say it aloud.
+N005 · A search costs ten rupees. For two searches, that's twenty. He lent eighty lakh and saved ten rupees, thinks Imran, but he doesn't say it aloud.
 > 2 C: "INSPECTION fee: ₹10 each"
 
 
@@ -36,13 +36,13 @@ N005 · A look costs ten rupees. For two looks, that's twenty. He lent eighty la
 N006 · An entry in the register is like a notice on the town hall. From that moment on, everybody's supposed to know. And from exactly when? From the day of the loan, or from the date and time of filing?
 > 3 C: "PUBLIC NOTICE from: the LOAN date / DATE and TIME of FILING?" · H: 6 s
 
-N007 · From the date and time of filing. That's why the screen shows even the minute, twenty past eleven.
+N007 · From the date and time of filing. That's why the screen shows even the minute, twenty past eleven that morning.
 > 3 C: "DATE and TIME of filing, s. 26C"
 
 N008 · We filed four years ago, they filed two years ago. Who comes first?
 > 3 C: "Ours: 4 years ago · theirs: 2 years ago → first = ?" · H: 5 s
 
-N009 · We do. Whoever's registered comes before everybody who comes later. Before the next mortgage, before a sale, before a later seizure.
+N009 · We do. Whoever registers first comes before everybody who comes later. Before the next mortgage, before a sale, before a later seizure.
 > 3 C: "registered first → PRIORITY over later security, sale, attachment"
 
 N010 · Suppose, the mill's sold one day, and after the costs, four crore sixty is left. We're owed four forty, they're owed eighty lakh. How much do they get?
@@ -78,7 +78,7 @@ N018 · Since the law was widened, others may file as well. A private lender, wh
 N019 · No. He gets his place in the line. But taking possession under this Act is still not for him.
 > 4 C: "✗ priority only, no enforcement"
 
-N020 · And the tax office, if it seizes a house? You know, it pays nothing. But the law wants it to be seen there. So must it file, or may it?
+N020 · And the tax office, if it seizes a house? It pays no fee, you know that. But the law wants it to be seen there. So must it file, or may it?
 > 4 C: "TAX ATTACHMENT → file: MUST / MAY?" · H: 5 s
 
 N021 · It must, with the name of the taxpayer, and the sum. And a private person with a court order?
@@ -210,7 +210,7 @@ N057 · Anybody may look, for ten rupees. The time of filing counts. Without an 
 N058 · Next time somebody offers you a house, or a piece of land, spend the ten rupees. Just once.
 > 9 C: "Your task: one search, ten rupees"
 
-N059 · The manager of the Town Co-operative Bank is already standing at the door. He turns round once more. And if I'd just written nobody else on it, in the form, he asks, although I knew? Savitri isn't smiling any more.
+N059 · The manager of the Town Co-operative Bank is already standing at the door. He turns round once more. And if I'd simply written in the form that there's nobody else, he asks, although I knew? Savitri isn't smiling any more.
 > 9 S: a man with his hand on the door handle
 
 N060 · Then we'd be talking about something else now, she says. About what it costs. And about the things that a bank can never touch with this Act.

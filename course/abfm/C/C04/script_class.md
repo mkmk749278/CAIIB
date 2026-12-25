@@ -45,7 +45,7 @@ N009 · The formula itself was asked seven times. Before interest or after it, w
 N010 · Before interest. Operating profit, times one minus the tax rate.
 > 2 C: "EBIT × ( 1 − T ) · ✗ not net income"
 
-N011 · Can one also come there from the net profit? Five twenty-five. Then the interest back, one crore. But the interest had saved some tax. So how much of it comes back?
+N011 · Can you also start from the net profit? That's five crore twenty-five lakh. Now you add the interest back, one crore. But the interest had saved some tax. So how much of it comes back?
 > 2 C: "5.25 + 1.00 × ( 1 − 25% ) = ?" · H: 8 s
 
 N012 · Seventy-five lakh, and there's the six again.
@@ -84,7 +84,7 @@ N021 · Seven and a half less.
 N022 · So twenty-eight, plus four and a half, minus seven and a half. How much tax is on the business alone?
 > 3 C: "28 + 4.50 − 7.50 = ?" · H: 8 s
 
-N023 · Twenty-five. And what remains is fifty-five.
+N023 · Twenty-five crore. Take that from the operating profit of eighty, and fifty-five crore remains.
 > 3 B: "ADJUSTED TAXES = 25 · 80 − 25 = ₹55 crore"
 
 N024 · Many old notes write both with a plus. Why's that wrong?
@@ -111,7 +111,7 @@ N029 · From the side of those who gave it. Lenders ten, owners thirty-two. But 
 N030 · Forty crore. The invested capital.
 > 4 B: "INVESTED CAPITAL = 10 + 32 − 2 = ₹40 crore"
 
-N031 · Now from the side of the things. All assets fifty. Off come the suppliers who are still waiting for their money, eight. They don't ask for interest. And off come two of cash. What's left?
+N031 · Now look from the other side of the balance sheet, from the assets. All assets are fifty crore. Take away what she owes to suppliers, eight, because they don't ask for interest. And take away two crore of idle cash. What's left?
 > 4 C: "OPERATING side: assets 50 − suppliers 8 − cash 2 = ?" · H: 6 s
 
 N032 · Also forty.
@@ -162,8 +162,8 @@ N044 · Usually the opening capital. Because with that the profit was earned.
 N045 · So where are the two crore, that Akash is missing? He looks at Rohini. She points through the window. There stands the new roaster, still in its plastic.
 > 6 S: a new machine wrapped in plastic
 
-N046 · It cost three crore. But the old things lost two in value. And one crore more of cashews lie in the store. The net investment?
-> 6 C: "New machine 3 − depreciation 2 + extra stock 1 = ?" · H: 7 s
+N046 · It cost three crore. In the same year the old machines lost two crore in value, that's the depreciation. And one crore more of cashews lie in the store. What's new, less what's worn out, plus the extra stock. How much is the net investment?
+> 6 C: "New machine 3 − depreciation 2 + extra stock 1 = ?" · H: 9 s
 
 N047 · Two crore more are stuck in the firm than a year ago. This is the net investment.
 > 6 B: "NET INVESTMENT = 3 − 2 + 1 = ₹2 crore"
@@ -216,7 +216,7 @@ N061 · Question three. The return on it?
 N062 · Twenty per cent.
 > 7 B: "20%"
 
-N063 · Question four. How much value does she add in a year? The return less the cost of money, times the capital. Twenty per cent, thirteen per cent, seventy-five crore.
+N063 · Question four. How much value does she add in a year? The capital earns twenty per cent, it costs thirteen, and there are seventy-five crore of it. Take the gap, times the capital.
 > 7 C: "4. ECONOMIC VALUE ADDED = ( 20% − 13% ) × 75 = ?" · H: 15 s
 
 N064 · Seven per cent on seventy-five crore. Five crore twenty-five.

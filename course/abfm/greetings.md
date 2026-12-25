@@ -86,3 +86,4 @@
 | D05 | On the form from the State there's a box. Is your firm… | A what? | Gobi Drone Sprayers (Malarvizhi, Imtiyaz) |
 | D07 | Kabir has a shoe box on top of the cupboard. In it… | Ponnappa takes it out of his hand very quickly. | Palani Prosthetics (Sivagami, Elango) |
 | D11 | Swathi tips her bag out onto the counter. Seven brochures. On one… | Nowhere, he says. | Palar fund house, Vellore (Nirmala) |
+| D25 | Kabir's done the sum twice. Thulir's worth fifty crore, he says. That's… | Kabir opens the first one, and puts the kettle on. | Bheemili Marine Robots (Srinivas, Padma), 80 − 2.5 − 1.5 |

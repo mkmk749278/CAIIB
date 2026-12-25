@@ -27,7 +27,7 @@ N004 · Today you'll go up a small staircase with him, from a word to a contract
 
 ## Five steps up
 
-N005 · Did the board promise her a loan? Think of a shop window. In it's a shirt with a price on it. Does the shopkeeper have to sell it to everybody who says, I'll take it?
+N005 · Did the board promise her a loan? Think of a shop window. Inside there's a shirt with a price on it. Does the shopkeeper have to sell it to everybody who says, I'll take it?
 > 2 C: "price in a shop window → must he sell to everybody who says yes?" · H: 5 s
 
 N006 · No. He only invites you to make him an offer. That's what the board is, too. An invitation.
@@ -39,10 +39,10 @@ N007 · So who makes the offer? Nagaveni does, when she fills in the form. I'd l
 N008 · And the bank writes, sanctioned. That's the yes. When somebody says yes to an offer, what does it become?
 > 2 C: "2 ACCEPTANCE → it becomes a ?" · H: 4 s
 
-N009 · A promise. Now there's one who's promised, that's the promisor, and one to whom something's been promised.
+N009 · A promise. The one who makes it is the promisor. The one who gets it is the promisee.
 > 2 C: "3 PROMISE · PROMISOR made the proposal · PROMISEE accepted it"
 
-N010 · But why should Nagaveni keep it? Because she gets something for it. The bank gives two lakh, she gives it back with interest. Something for something. In the Act it's called consideration.
+N010 · But why should Nagaveni keep it? Because she gets something for it. The bank gives two lakh, she gives it back with interest. Something for something. In the Act it's called consideration. A promise and a consideration together make an agreement.
 > 2 C: "4 CONSIDERATION: something for something · promise + consideration = AGREEMENT"
 
 N011 · When two people promise each other something, those are reciprocal promises. Like two mirrors that look at each other.
@@ -180,7 +180,7 @@ N049 · Raghu believes that a contract needs a stamp paper and a registration. M
 N050 · The first. Both want it freely, and they mean the same thing. If one's selling the red cow, and the other's buying the brown one, then nobody's agreed at all.
 > 7 C: "1 FREE CONSENT · same thing in the same sense ( CONSENSUS AD IDEM )"
 
-N051 · The second. Both are able to. Old enough, of sound mind. The third. What they want is lawful, and so is the price. And the fourth, the law hasn't expressly said, not this.
+N051 · The second. Both are able to. Old enough, of sound mind. The third. What they want is lawful, and so is the price. And the fourth, the law hasn't expressly called this agreement void.
 > 7 C: "2 COMPETENT parties · 3 LAWFUL consideration and object · 4 not DECLARED VOID"
 
 N052 · How many people do you need at least?
@@ -195,7 +195,7 @@ N054 · Now the question from four papers. Which of these isn't needed for a con
 N055 · Registration.
 > 7 C: "✗ REGISTRATION"
 
-N056 · In another paper it said, the consent of the largest partner. In a third it said, a vague meaning. Both wrong. If nobody knows what's meant, what's the agreement worth?
+N056 · In another paper the wrong option was, the consent of the largest partner. In a third it was, a vague meaning. If nobody knows what's meant, what's the agreement worth?
 > 7 C: ""vague and indefinite meaning" → essential, or VOID?" · H: 5 s
 
 N057 · Nothing. Void.
@@ -240,7 +240,7 @@ N068 · That's a counter-offer.
 N069 · Five. Umesh says, we've no stamp paper, so nothing counts. Is that right?
 > 8 C: "Q5. no stamp paper, no registration → ?" · H: 5 s
 
-N070 · It counts. For a dryer the law asks for neither.
+N070 · It counts. For a dryer the law asks for neither writing nor a stamp.
 > 8 C: "✓ valid"
 
 

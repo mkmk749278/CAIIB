@@ -1,6 +1,6 @@
 # B17 · "Forty for Sure, or a Hundred Perhaps" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/8.5/8; r2 Gemini 4 8/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 8.5 / 9 / 9 · Gemini 1 r3: 9 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: B5.7 to B5.10 — Corporate risk analysis; managing risk; project selection under risk; risk analysis in practice.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Rates from B14: safe 6 %, firm 14 %, pump line 16.4 %. Case: Ballupet Timber Works, Ballupet (Shobhana, Derek).
@@ -17,7 +17,7 @@ N001 · Forty rupees lie in Shailaja's palm. The coin still lies on the table, n
 N002 · Fifty perhaps, or forty for sure. For her that's worth the same.
 > 1 S: a hand with four ten-rupee notes, a coin on the table
 
-N003 · Remember this pair. Today it becomes a method, and the examiner likes it very much. Before that, two other questions. What does the pump line do to the rest of the firm? And what can one do so that it doesn't go wrong in the first place?
+N003 · Remember this pair. Today it becomes a method, and the examiner likes it very much. Before that, two other questions. What does the pump line do to the rest of the firm? And what can you do so that it doesn't go wrong in the first place?
 > 1 C: "CORPORATE RISK · MANAGING risk · RISK-ADJUSTED RATE or CERTAINTY EQUIVALENT · what firms really do"
 
 
@@ -44,7 +44,7 @@ N009 · None at all.
 N010 · Who trembles most for this risk? Not the shareholder with fifty other shares. But the fitter, who has only this one job. The steel dealer who delivers on credit. And Tejas.
 > 2 C: "Matters to: EMPLOYEES · SUPPLIERS · LENDERS · MANAGERS · undiversified OWNERS"
 
-N011 · Because long before a firm goes bankrupt, the distress already costs money. Customers stay away. The dealer wants cash. The bank wants more interest. One sells machines in a hurry.
+N011 · Because long before a firm goes bankrupt, the distress already costs money. Customers stay away. The dealer wants cash. The bank wants more interest. The firm sells machines in a hurry, far too cheaply.
 > 2 C: "COSTS OF FINANCIAL DISTRESS: lost customers · tighter credit · higher interest · FIRE SALES"
 
 N012 · So a calm firm may borrow more?
@@ -56,7 +56,7 @@ N013 · Yes. More.
 
 ## Before one signs
 
-N014 · Now to what one can do. Avoid all risk? Then one would also have no profit. But one can give parts of it to others.
+N014 · Now to what a firm can do about it. Avoid all risk? Then there'd be no profit either. But it can give parts of the risk to others.
 > 3 C: "MANAGE risk: reduce, TRANSFER, SHARE, hedge · ✗ not eliminate all"
 
 N015 · The builder of the hall might ask for more later, a cost overrun. So one signs a price that doesn't change.
@@ -86,7 +86,7 @@ N022 · And whoever does something risky should owe little, and have some cash i
 
 ## First way: a higher rate
 
-N023 · What's left over must be put into the sum. There are two ways, and one may only take one of them. The first turns at the rate.
+N023 · What's left over must be put into the sum. There are two ways, and you may take only one of them. The first changes the discount rate.
 > 4 C: "Way 1: change the RATE (below the line)"
 
 N024 · The safe rate, and something on top for the risk. The bigger the risk, the higher the rate, the smaller the value today. This is the risk-adjusted discount rate.
@@ -128,13 +128,13 @@ N035 · I take a higher rate for that one.
 
 ## Second way: a smaller cash flow
 
-N036 · The second way turns at the cash. And here are the forty rupees again. Fifty expected, forty for sure. Forty divided by fifty?
+N036 · The second way changes the cash flow. And here are the forty rupees again. Fifty expected, forty for sure. Forty divided by fifty?
 > 5 C: "Sure 40 ÷ expected 50 = ?" · H: 5 s
 
 N037 · Zero point eight. This is the certainty equivalent coefficient. It makes a sure rupee out of an unsure one.
 > 5 C: "CERTAINTY EQUIVALENT COEFFICIENT, α = SURE amount ÷ EXPECTED amount · between 0 and 1"
 
-N038 · One asks for it again and again like this. What's this coefficient good for?
+N038 · The exam asks for it again and again like this. What's this coefficient good for?
 > 5 C: "Purpose of the coefficient?" · H: 6 s
 
 N039 · It turns a risky cash flow into a safe one.
@@ -218,7 +218,7 @@ N062 · And two years after it's built, somebody should lay the old sheet next t
 
 ## Case: Ballupet Timber Works
 
-N063 · Five marks from the forest. Shobhana wants to buy a saw for a hundred and fifty lakh. It brings a hundred lakh in each of two years.
+N063 · A case, five marks. We go into the forest. Shobhana wants to buy a saw for a hundred and fifty lakh. It brings a hundred lakh in each of two years.
 > 8 C: "Case · Ballupet Timber Works · Shobhana, Derek · outlay 150 · 100 a year × 2 (₹ lakh) · safe rate 10%"
 
 N064 · Question one. Coefficients zero point nine nine and zero point eight four seven. The sure amounts?

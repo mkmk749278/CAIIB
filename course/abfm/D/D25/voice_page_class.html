@@ -1,0 +1,150 @@
+<title>D25 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D25 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D25/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Six against a hundred and sixty + Who swallows whom? + Eighty percent + Who has to say yes? + Who may leave? + Five steps to the merger + Robots under water + The quick round + A polite no (N001–N078)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N078", "text": "Kabir's done the sum twice. Thulir's worth fifty crore, he says. That's about six million dollars. And how large must it be for Mr. Whitcombe? Mr. Ponnappa writes a number underneath. A hundred and sixty. Million? asks Kabir. Million. Yazhini begins to laugh, and she can't stop. And your homework. Eight hundred crore, thirty-two crore of interest, eight crore shares. What's one worth? A hundred four rupees. Today, the merger itself. How large must the firm be, who has to say yes, and who may leave? And there's a printed key that's wrong and dangerous. Twenty percent of the votes, it said. A listed shell with money, and a private firm that isn't listed. They join. Afterwards the firm's on the exchange. On paper the shell has bought the firm. But who runs the business from now on? The firm. So it's the wrong way round, and it's called a reverse merger. If a private firm for payment apps gets onto the exchange by joining with a listed shell that collected money for just that, what was the shell? A SPAC. And the joining itself is called? De-SPAC. How do you do it in law? Mostly the shell sets up a small subsidiary. The subsidiary merges into the firm, and disappears. The firm stays alive, with all its contracts. Three companies are in it, so it's called a reverse triangular merger. Why's it good that the firm stays alive? Because the licences, the rent, and the loans go on running in its name. Now to the laughing. Imagine that Mr. Whitcombe has two hundred million, and buys a firm for six. Then he may sell his cheap shares, and he's done what he promised. The others sit on an almost empty company. So that he can't do that, there's a test. The firm must be worth at least eighty percent of what's in the box. How much is that with two hundred million? A hundred sixty million. Eighty percent of what, exactly? Not of what the SPAC's shares are worth on the exchange. Of the money in the box. In GIFT City you take two things off first. The part of the bank's fee that's paid only after the merger. And the tax that's still to be paid on the interest. Say a hundred million are in there, three of them for the bank, two for the tax. How large must the firm be at least? Seventy-six million. Ninety-five, and eighty percent of that. Whoever writes eighty has forgotten to take off the two. A SPAC in GIFT City, fifty million in the box, two and a half for the bank, nothing for the tax. A firm for thirty-six million. Is it large enough? No. It'd have to be thirty-eight. And could the sponsor buy a firm that belongs to his wife? In America he has to say so openly. In GIFT City? Not allowed at all. No link between the sponsor and the firm. The offer's on the table. Whose approval does it need? The sponsor's? The bank's? The State's? The shareholders of the SPAC. They vote. How many of them? In the exam somebody remembered, twenty percent. Now think. Can a fifth decide for all? No. The majority, more than half. The twenty percent was the share of the sponsor. Two numbers that somebody has mixed up. But the twenty play along. In America the sponsor's promised in writing to vote yes. There are a hundred shares, twenty are his, eighty belong to the public. Fifty and one more are needed. How many yeses does he still need from the eighty? Thirty, and one. How many percent of the eighty is that? A little over thirty-seven and a half. So in America he needs a yes from fewer than four out of ten of the public. In GIFT City they saw that. There the sponsor doesn't count at all. Only the eighty vote. How many are needed now? More than forty. In which place does the sponsor's vote help him, and in which doesn't it? In America it helps, in GIFT City it doesn't. And whoever doesn't want it takes his money. You know the difference. In America, everybody from the public. In GIFT City? Only whoever voted against. Then there's a third kind, the ones who didn't vote at all. They were on holiday. In GIFT City, may the company refuse them? Yes, it may say no. So stay awake. And if the SPAC itself gets a new owner before the merger? Then everybody in GIFT City, apart from the sponsors, may take his money. Now suppose so many leave that hardly anything's left in the box. The firm wanted to build a factory. May it say, then I won't? Yes, if it's written in the contract. At least so many millions must be there on the day. A minimum cash condition. And who can fill the gap, the bank that sold the shares, or fresh investors who buy privately? The PIPE investors. How does it go, then? First you sign, and at the same moment the fresh investors sign too. Then come the papers. In America the firm has to have its last years' accounts audited all over again, by stricter rules. That often takes the longest. In GIFT City the papers must show the audited accounts of the last three years. Third, the vote, and those who leave. Fourth, the money moves, and the name on the exchange changes. And fifth, America wants a large report after that, within four working days. The money moved on a Thursday. Is Tuesday still in time? Yes. Friday, Monday, Tuesday, that's three. And since twenty twenty-four one more thing. The firm itself has to sign the papers, and also its bosses. If there's something wrong in it, who's liable? They are, just as in an ordinary listing. So is it still a short cut with a SPAC? Quicker, yes. But no longer more lenient. A case, five marks. Bheemili Marine Robots builds diving robots. A SPAC in GIFT City wants to join with it. In its account are eighty million dollars. Two and a half of these are waiting for the bank, one and a half for the tax. There are eight million public shares, and two million belong to the sponsor. One. How much must the firm be worth at least? Sixty million eight hundred thousand. Two. How many shares have to vote yes? More than four million, and without the sponsor. Three. Srinivas discovers that the sponsor owns fifteen percent of his firm. We'll just write that into the paper, says Padma. Is that enough? That isn't enough. In GIFT City it's forbidden. Four. A shareholder was ill and didn't vote. Now he wants his money. Does he get it? The company may refuse. Five. Would it have been easier in America with the vote? Yes. There he only needs three million of the eight, that's thirty-seven and a half percent. Six short ones. One. Who has to agree to the merger? The SPAC's shareholders. Two. Whose is the twenty percent? The sponsor's. Three. The eighty percent, measured by what? By the money in the box. Four. Which two things do you take off first in GIFT City? The bank's waiting fee, and the tax. Five. At least so many millions must be there on the day. What's that called? Minimum cash condition. Six. How many years of checked accounts in GIFT City? Three. Yazhini writes to New York. We're too small for you, by a hundred fifty-four million. Before she sends it: how large, how many votes, and who may go? Eighty percent of the box. More than half, in GIFT City without the sponsor. And there only those who said no may leave. A hundred twenty shares, thirty belong to the sponsor. How many from the public does he need, in America and in GIFT City? The answer comes quickly. What a pity, writes Mr. Whitcombe. Then perhaps he knows somebody larger? And he attaches the contracts, just so that they've seen some. Seven files. Kabir opens the first one, and puts the kettle on."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

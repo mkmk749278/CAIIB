@@ -102,3 +102,5 @@
 | C28b | On the front there's a temple. On the back, in the uncle's… | How are we to remember all that? | Gurmitkal Bank (Lalitamma, Joseph) |
 | C29 | Savitri takes a hammer. She never explains anything with a hammer otherwise.… | From the income tax office, says Imran. | Alampur Bank (Vittal, Sakina): 2016 + 3 / 12 / 30 = 2019 / 2028 / 2046 |
 | D09b | Your sacks, says the trader on the telephone. Bad luck. Twenty sacks… | Then he says, you should've looked. | Ballari generator (Nandini, Suresh) |
+| D18b | On Nagaveni's kitchen door there's a sheet of paper. Whoever cooks doesn't… | In our articles it says, two must sign. | Gokak toys ( Mahesh, Lalitha ) |
+| C10b | The manager of the Town Co-operative Bank comes on foot. He's got… | And about the things that a bank can never touch with this Act. | Koppal used; Hattikuni Spice Bank (Chennamma, Rafeeq): bank filed 18 May, private lender 22 April; tax attachment June |

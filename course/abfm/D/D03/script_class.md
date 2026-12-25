@@ -93,10 +93,10 @@ N023 · And in which case does the firm have less debt afterwards? This is the f
 N024 · With the conversion. The warrant leaves the bond just as it was.
 > 4 C: "CONVERSION ✓ · WARRANT ✗ the debt lives on"
 
-N025 · Three more, only so you've heard them. You can take a warrant off and sell it, the convertible's right you can't. A warrant can be sold quite alone, without any bond. And a firm can often force the owner of a convertible to choose, but with a warrant hardly ever.
+N025 · Three more, only so you've heard them. You can take a warrant off and sell it, the convertible's right you can't. A warrant can be sold quite alone, without any bond. And a firm can often force the holder of a convertible to convert early, but with a warrant it hardly ever can.
 > 4 C: "WARRANT: detachable, can stand alone, rarely callable · CONVERTIBLE: one single paper, often FORCED by a call"
 
-N026 · And there's one rule that only belongs to one of the two. Pay a quarter now, or lose it. That's how the man from Mumbai would have to do it, if Thulir were listed.
+N026 · And SEBI has one rule only for warrants. Pay a quarter of the price at once, and lose it if you don't come back. That's how the man from Mumbai would have to do it, if Thulir were listed.
 > 4 C: "25% UPFRONT rule → belongs to WARRANTS"
 
 
@@ -162,7 +162,7 @@ N044 · So a warrant's never worth less than its intrinsic value. And can it eve
 N045 · No. Who'd pay three hundred for the right to a thing that costs two hundred fifty?
 > 6 C: "INTRINSIC VALUE ≤ WARRANT ≤ price of the SHARE"
 
-N046 · One key had an odd formula, strike price is the share price minus the highest value of the warrant. That'd give two hundred fifty minus two hundred fifty. Leave it lying.
+N046 · One old key had an odd formula. Strike price is the share price less the highest value of the warrant. That'd give two hundred fifty minus two hundred fifty, nothing at all. Leave it alone.
 > 6 C: "✗ 'strike = share price − maximum value of warrant'"
 
 
@@ -171,7 +171,7 @@ N046 · One key had an odd formula, strike price is the share price minus the hi
 N047 · Why do people like such slips? With fifty rupees you hold on to a share for two hundred fifty. How many times is that?
 > 7 C: "250 ÷ 50 = ?" · H: 6 s
 
-N048 · Five times. This is called gearing, or leverage. Suppose the share goes up by a fifth, to three hundred. On the last day the slip's worth eighty. You'd paid fifty. What per cent have you won?
+N048 · Five times. This is called gearing, or leverage. Suppose the share goes up by a fifth, to three hundred. He pays two hundred twenty for it, so on the last day the slip's worth eighty. You'd paid fifty. What per cent have you won?
 > 7 C: "GEARING 5 · share + 20% → ₹300 · warrant 50 → 80 = + ?%" · H: 9 s
 
 N049 · Sixty per cent, where the share brought twenty. And if the share falls to two hundred, how much is left of your fifty?
@@ -219,8 +219,8 @@ N060 · And what makes it worth less? One you know, a higher strike. The other's
 N061 · Because the money leaves the firm, the share falls, and he doesn't get any of it.
 > 9 C: "the share price falls, the holder gets no dividend"
 
-N062 · One last step for warrants. The formula knows nothing about new shares. If it says fifty rupees, and Palani has ten old shares for each new one, you take ten parts out of eleven.
-> 9 C: "DILUTION: 50 × 10 ÷ 11 = ?" · H: 9 s
+N062 · One last step for warrants. The formula forgets that new shares are printed, and the cake is cut into more pieces. Say it gives fifty rupees, and Palani has ten old shares for each new one. Fifty times ten, divided by eleven. How much is it?
+> 9 C: "DILUTION: 50 × 10 ÷ 11 = ?" · H: 14 s
 
 N063 · Forty-five and a half, roughly.
 > 9 B: "₹45.45"
