@@ -62,6 +62,7 @@
   // Stepped subtle milestone highlight wash inside a Band 3 container (monotonic, stays filled once reached)
   // Splits container width into K equal milestone strips (~every 3.5s) that light up one by one as the voice advances.
   function milestoneBands(x, y, w, h, s, t, col) {
+    return ''; // clean look: no movement only to pass a check (Claude, 25 Dec 2026)
     const { start, dur } = speakWindow(s);
     if (dur < 4.5) return '';
     const n = Math.max(2, Math.min(12, Math.ceil(dur / 2.8)));
@@ -95,7 +96,7 @@
     const vSize = vStr.length > 22 ? Math.min(valueSize, 36) : (vStr.length > 15 ? Math.min(valueSize, 42) : valueSize);
     const tStr = String(title || '');
     const tSize = tStr.length > 20 ? Math.min(titleSize, 34) : titleSize;
-    const fillH = Math.max(0, h * clamp(hiFrac, 0, 1));
+    const fillH = 0; // clean look: no rising tint
     return `
       <g opacity="${clamp(progress, 0, 1).toFixed(3)}">
         <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="${bg}" stroke="${col}" stroke-width="3" data-card="1"/>
