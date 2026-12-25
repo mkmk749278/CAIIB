@@ -43,7 +43,7 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 Public pages of pw.live, bankersadda, adda247, oliveboard, careerpower, edutap, ambitiousbaba, learningsessions, one page at a time (no refusals on 2026-12-23).
 Guidely's papers need a login: left out. All raw text is in Drive, never in git.
 Request files: `tasks/make.py`; pull with `tools/gemini/handoff.py pull JAIIB_<PAPER>_PAPERS r1`.
-**Stop point (owner, 2026-12-23): JAIIB pauses Fri 25 Dec 12:30 PM IST; everything merged by 12:00 PM.**
+**No stop point (owner, 25 Dec 2026, in the JAIIB session: "Remove the pause and carry on"). The pause of 25 Dec 12:30 PM IST is lifted.**
 
 ## Rules for the facts (2026-12-24)
 - **An exact quote does not prove a current rule** (found by the CAIIB session: gold auction floor, loan spread). Before a script uses an RBI figure, open the newest Direction and its amendment notes.
