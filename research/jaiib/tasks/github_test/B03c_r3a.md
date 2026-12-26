@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/B03c_r2a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/B03c_r3a.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -50,7 +50,7 @@ It said how much stock each trade may hold. It asked for regular reports. And it
 
 What comes out at the end has a long name. Maximum permissible bank finance. We say M-P-B-F. It is only a ceiling. She has no right to all of it.
 
-We take easy figures first, not hers. A firm has current assets of one hundred lakh. Its suppliers and others wait for twenty.
+We take easy figures first, not hers. A firm has current assets of one hundred lakh. It owes twenty lakh to its suppliers and others.
 
 So eighty is still open, and somebody must finance it. This is the working capital gap.
 
@@ -70,7 +70,7 @@ Sixty. And she brings twenty.
 
 Now check how healthy she is after that. We take her current ratio, current assets divided by everything she owes within the year, our money too. Assets one hundred. She owes twenty to the suppliers and sixty to us.
 
-One hundred divided by eighty, that is one and a quarter. In this method it depends on the figures. The books say it is at least one point one seven.
+One hundred divided by eighty, that is one and a quarter. In this first method the ratio changes with the figures. The books say it is at least one point one seven.
 
 Try one on your own. Current assets one lakh. Others are owed seventy-five thousand. How much may the bank give by the first way? (pause 18 seconds)
 
@@ -92,11 +92,11 @@ One point three three. Always, whatever the figures are. That is where the famou
 
 Now a sum that comes again and again. Current assets twenty-eight lakh, others eight lakh. First way and second way, please. What do you get each time? (pause 24 seconds)
 
-Fifteen by the first, and thirteen by the second. The gap is twenty. Three quarters of it are fifteen. For the second, a quarter of twenty-eight is seven, and twenty less seven is thirteen.
+Fifteen by the first, and thirteen by the second. The gap is twenty. Three quarters of it is fifteen. For the second, a quarter of twenty-eight is seven, and twenty less seven is thirteen.
 
 The third method is the strictest of all, and hardly any bank ever used it. It says, some stock never leaves the store. Without it the mill cannot run for one day.
 
-These are the core current assets, and they are really as fixed as a machine. So she pays all of it herself. And of the rest again a quarter.
+These are the core current assets, and they are really as fixed as a machine. So she pays for all of the core herself, and also for a quarter of the other current assets.
 
 Let forty of the hundred be the core. How much must she bring? (pause 11 seconds)
 
@@ -110,7 +110,7 @@ The first one, madam. And we would like the second.
 
 Now we have four tools on the table. Let us put them in order.
 
-A small firm with a limit up to five crore: the sales. A business with a season: the cash budget.
+For a small firm with a limit up to five crore, we take the sales. For a business with a season, the cash budget.
 
 Bigger, and busy all year: Tandon, mostly the second way. And if you want to see where the money gets stuck, you count the days. That was the operating cycle.
 
@@ -154,7 +154,7 @@ Five. In which method does she pay for all the core assets herself? (pause 5 sec
 
 In the third.
 
-The rain has stopped, and we are home again. Four more. One. What does M-P-B-F stand for? (pause 6 seconds)
+The rain has stopped, and we are back in our branch. Four quick questions. One. What does M-P-B-F stand for? (pause 6 seconds)
 
 Maximum permissible bank finance. Second. In the first method, a quarter of what? (pause 5 seconds)
 
@@ -164,7 +164,7 @@ Three quarters of the current assets, less the other liabilities. And the last. 
 
 The cash budget, and the sales.
 
-Mrs D'Souza writes it on the back of her ticket. What my suppliers do not finance is the gap. First way: I bring a quarter of the gap. Second way: a quarter of everything, and my ratio is one point three three. Third way: I pay the core myself. And I still have to send you my stock list.
+Mrs D'Souza writes it on the back of her folder. What my suppliers do not finance is the gap. First way: I bring a quarter of the gap. Second way: a quarter of everything, and my ratio is one point three three. Third way: I pay the core myself. And I still have to send you my stock list.
 
 So we know how much. But at what price? She wants to know why the bakery pays ten per cent, and her mill only eight and a half. Is that fair? What would you answer?
 

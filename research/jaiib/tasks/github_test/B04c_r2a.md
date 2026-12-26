@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/B04c_r1a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/B04c_r2a.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -72,7 +72,7 @@ She also has a cash credit, and each month we count her drawing power. We did th
 
 Wood and tables for eighty lakh. Twenty of that she has not paid for. The margin on stock is a quarter. How much does the stock give her? (pause 13 seconds)
 
-Forty-five. Now the bills that shops owe her, forty lakh. There the margin is forty per cent. What do they give? (pause 10 seconds)
+Forty-five. Eighty less twenty is sixty, and a quarter of that is the margin. Now the bills that shops owe her, forty lakh. There the margin is forty per cent. What do they give? (pause 10 seconds)
 
 Twenty-four. Together sixty-nine. But her limit is sixty-five. How much may she draw? (pause 7 seconds)
 
@@ -86,7 +86,7 @@ Ten times. That is a healthy account.
 
 Once a year the limit comes up for a new look. If we forget it, we have three months to put it right.
 
-And there is somebody in the bank who checks old loans, but never gave one himself. He asks, was it done as the letter of sanction says, and do we see a crack somewhere? This is the loan review.
+And there is somebody in the bank who checks old loans, but never gave one himself. He asks three things. Was it done as the letter of sanction says, are the papers right, and do we see a crack somewhere? This is the loan review.
 
 RBI wants to see the big loans as well. From five crore on, counted over loans and guarantees, we send the borrower's name every month to its register for large credits. The register is called CRILC.
 
@@ -98,13 +98,13 @@ Yes. Together it is five and a half.
 
 For a bad loan of five crore or more somebody from outside counts the stock once a year.
 
-Who says how a bank writes its books? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
+Now to the other side of the loan. How does the bank write it in its own books, and who says how? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
 
 From a healthy loan we may count the interest before it is in our hand. From a sick one only when it has come.
 
-Even for healthy loans we put a little money aside, a provision. It has its own place in Schedule five, and we do not hide it by making the loans look smaller.
+Even for healthy loans we put a little money aside, a provision. The bank's balance sheet has numbered lists, called Schedules. The provision goes into Schedule five, and we do not hide it by making the loans look smaller.
 
-And a penal charge is not interest. It goes to other income, Schedule fourteen.
+And a penal charge is not interest. In the profit and loss account it goes to other income, Schedule fourteen.
 
 A clerk books a penal charge as interest earned. Is it right? (pause 5 seconds)
 
