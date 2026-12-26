@@ -14,91 +14,91 @@ N001 · Vanajakshi has kept every receipt since nineteen eighty-eight, with a cl
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · What may one take off, in the old regime? Is there a list? That was the question at the end of our last class.
+N002 · What can you deduct in the old regime, and is there a list? That was the question at the end of our last class.
 
 > 1 C: "Homework: what may one take off in the old regime?"
 
-N003 · There is. And each line has two numbers, an old and a new one.
+N003 · There is a list. And each deduction has two section numbers, one from the old Act and one from the new Act.
 
 > 1 C: "Yes: each with an OLD and a NEW section number"
 
-N004 · All of it holds only on the old staircase. Do not forget this for a moment.
+N004 · But all of it is only for the old tax regime. Please do not forget this for a moment.
 
 > 1 C: "ALL of this: OLD REGIME only"
 
 ## The great one
 
-N005 · The best known is eighty C. In the new law it is section a hundred and twenty-three.
+N005 · The most famous one is section eighty C. In the new Act it is section one hundred and twenty-three.
 
 > 1 C: "OLD 80C → NEW SECTION 123"
 
-N006 · One and a half lakh a year. For everything in this drawer together.
+N006 · You can deduct up to one and a half lakh a year, for everything in this section together.
 
 > 1 C: "Up to Rs 1.5 LAKH a year, ALL TOGETHER"
 
-N007 · What is inside? The provident fund. Life insurance. The fund with the three years.
+N007 · What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme.
 
 > 1 C: "PROVIDENT FUND (EPF, PPF) · LIFE INSURANCE · ELSS"
 
-N008 · The deposit over five years. The account for a daughter. The unit-linked policy.
+N008 · The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan.
 
 > 1 C: "5-year tax-saving DEPOSIT · SUKANYA · ULIP"
 
-N009 · School fees for two children. And that part of the home loan which pays back the loan itself.
+N009 · Tuition fees for two children. And the principal of a home loan, the part of the instalment that repays the loan itself.
 
 > 1 C: "TUITION fees, 2 children · home loan PRINCIPAL"
 
-N010 · And what is not? The interest on the home loan, and the health insurance. They have drawers of their own.
+N010 · What does not belong here? The interest on the home loan, and health insurance. They have sections of their own.
 
 > 1 C: "NOT here: home loan INTEREST · HEALTH insurance"
 
-N011 · Who can use it? People, and Hindu families. No companies.
+N011 · Only individuals and Hindu undivided families can use this section, no companies.
 
 > 1 C: "For INDIVIDUALS and HUFs"
 
-N012 · Shalini has paid ninety thousand into the provident fund, and one lakh into a fund with three years. How much can she take off?
+N012 · Shalini pays ninety thousand into the provident fund, and one lakh into an Equity Linked Savings Scheme. How much can she deduct?
 
 > 1 C: "EPF 90,000 + ELSS 1,00,000 → deduction?" · H: 9 s
 
-N013 · One and a half lakh. No more.
+N013 · One and a half lakh. That is the limit.
 
 > 1 C: "Rs 1.50 lakh (limit)"
 
-N014 · Does a unit-linked policy have a limit of its own, of one lakh?
+N014 · Does a unit-linked plan have a separate limit of one lakh?
 
 > 1 C: "ULIP: own limit of Rs 1 lakh?" · H: 5 s
 
-N015 · No. It is in the same one and a half lakh.
+N015 · No. It is inside the same one and a half lakh.
 
 > 1 C: "No: within Rs 1.5 lakh"
 
-N016 · With such a policy, by the way, what comes at the end is free only if the premium is not above two and a half lakh a year.
+N016 · One more point about the unit-linked plan. The money at maturity is tax-free only if the yearly premium is not more than two and a half lakh.
 
 > 1 C: "ULIP maturity tax-free only if yearly premium ≤ Rs 2.5 LAKH (from February 2021)"
 
 ## Two old friends
 
-N017 · In this drawer there are two old friends which are often asked by themselves.
+N017 · Two of these savings are often asked by themselves, so let us look at them more closely.
 
 > 1 C: "Two savings accounts"
 
-N018 · The public provident fund. From five hundred, to one and a half lakh a year. And it lasts for fifteen years.
+N018 · The first is the Public Provident Fund, P-P-F. You can put in five hundred rupees to one and a half lakh a year, and it runs for fifteen years.
 
 > 1 C: "PUBLIC PROVIDENT FUND (PPF): Rs 500 to 1.5 LAKH a year · 15 YEARS"
 
-N019 · And Sukanya Samriddhi, for a girl. One opens it before she is ten.
+N019 · The second is the Sukanya Samriddhi account, for a girl. You must open it before she is ten years old.
 
 > 1 C: "SUKANYA SAMRIDDHI: girl BELOW 10 YEARS"
 
-N020 · It lasts for twenty-one years. A family can have two of them.
+N020 · It runs for twenty-one years. A family can open it for two girls.
 
 > 1 C: "21 YEARS · at most 2 girls in a family (more only for twins, triplets)"
 
-N021 · And if she wants to study? From eighteen on, or after the tenth class, one can take out half.
+N021 · And if she wants to study? When she is eighteen, or has passed the tenth class, half of the money can be withdrawn.
 
 > 1 C: "At 18, or after class 10: up to 50 % for studies"
 
-N022 · In Vanajakshi's village a man has three daughters, no twins. For how many can he open such an account?
+N022 · A man in Vanajakshi's village has three daughters, and there are no twins among them. For how many can he open this account?
 
 > 1 C: "3 daughters, no twins → accounts?" · H: 5 s
 
@@ -108,57 +108,57 @@ N023 · For two.
 
 ## The drawer for health
 
-N024 · Now eighty D. New, a hundred and twenty-six. For health insurance.
+N024 · The next one is section eighty D, for health insurance. In the new Act it is section one hundred and twenty-six.
 
 > 1 C: "OLD 80D → NEW SECTION 126: HEALTH insurance"
 
-N025 · For yourself, husband or wife, and children, up to twenty-five thousand.
+N025 · For yourself, your husband or wife, and your children, you can deduct up to twenty-five thousand rupees.
 
 > 1 C: "SELF and family: Rs 25,000"
 
-N026 · If one of them is sixty or older, fifty.
+N026 · If one of you is a senior citizen, sixty or older, it is up to fifty thousand.
 
 > 1 C: "Senior citizen: Rs 50,000"
 
-N027 · And for your parents once more. Twenty-five, or if they are old, fifty.
+N027 · For your parents there is an extra amount. Twenty-five thousand, or fifty thousand if they are senior citizens.
 
 > 1 C: "PARENTS extra: Rs 25,000 · senior: Rs 50,000"
 
-N028 · And in all this there are five thousand for a check-up when one is not even ill. Not on top. Inside.
+N028 · These limits also include five thousand rupees for a preventive health check-up. It is not on top of the limit, it is inside it.
 
 > 1 C: "PREVENTIVE CHECK-UP: Rs 5,000, INSIDE the limit (asked 7 times)"
 
-N029 · Shalini pays twenty-two thousand premium for herself and the children, and five thousand for a check-up. How much can she take off?
+N029 · Shalini pays a premium of twenty-two thousand for herself and her children, and five thousand for a check-up. How much can she deduct?
 
 > 1 C: "Premium 22,000 + check-up 5,000 → deduction?" · H: 9 s
 
-N030 · Twenty-five thousand.
+N030 · Twenty-five thousand. That is the limit.
 
 > 1 C: "Rs 25,000 (limit)"
 
-N031 · And if she also pays forty thousand for her mother, who is sixty-one?
+N031 · She also pays a premium of forty thousand for her mother, who is sixty-one. How much more can she deduct for that?
 
 > 1 C: "+ mother, 61: premium Rs 40,000 → how much more?" · H: 7 s
 
-N032 · Forty thousand more.
+N032 · The full forty thousand. The limit for her mother is fifty thousand.
 
 > 1 C: "Rs 40,000 (limit 50,000)"
 
 ## For studying
 
-N033 · Eighty E. New, a hundred and twenty-nine. The interest on an education loan.
+N033 · Section eighty E is for the interest on an education loan. In the new Act it is section one hundred and twenty-nine.
 
 > 1 C: "OLD 80E → NEW SECTION 129: INTEREST on EDUCATION LOAN"
 
-N034 · And here there is no lid. All the interest, for eight years.
+N034 · Here there is no upper limit. You can deduct the full interest, for up to eight years.
 
 > 1 C: "FULL interest, NO upper limit · up to 8 YEARS"
 
-N035 · But only the interest, not what you pay back.
+N035 · But only the interest, not the principal.
 
 > 1 C: "Interest only, NOT the principal"
 
-N036 · A son pays back a loan for his studies. Sixty thousand, and seventy thousand interest. How much is taken off?
+N036 · A son repays his education loan. This year he pays sixty thousand of principal, and seventy thousand of interest. How much can he deduct?
 
 > 1 C: "Principal 60,000 · interest 70,000 → deduction?" · H: 7 s
 
@@ -168,23 +168,23 @@ N037 · Seventy thousand.
 
 ## Interest from the bank
 
-N038 · And finally, something for everyone who has an account with us.
+N038 · And the last ones are for people with a bank account.
 
 > 1 C: "Bank interest"
 
-N039 · Eighty T-T-A. For the interest on the savings account, ten thousand.
+N039 · Section eighty T-T-A is for the interest on a savings account. You can deduct up to ten thousand rupees.
 
 > 1 C: "OLD 80TTA: SAVINGS account interest: Rs 10,000"
 
-N040 · Eighty T-T-B. For people from sixty on, fifty thousand. And there the interest on fixed deposits counts, too.
+N040 · Section eighty T-T-B is for senior citizens. They can deduct up to fifty thousand, and for them the interest on fixed deposits counts too.
 
 > 1 C: "OLD 80TTB: SENIOR citizens: Rs 50,000, also FIXED and RECURRING deposits"
 
-N041 · Both are now in section a hundred and fifty-three.
+N041 · In the new Act both are in section one hundred and fifty-three.
 
 > 1 C: "Both → NEW SECTION 153"
 
-N042 · Vanajakshi has forty-four thousand from deposits, and three thousand from her savings account. How much can she take off?
+N042 · Vanajakshi is a senior citizen. She has forty-four thousand of interest from fixed deposits, and three thousand from her savings account. How much can she deduct?
 
 > 1 C: "Aged 61: deposits 44,000 + savings 3,000 → ?" · H: 8 s
 
@@ -192,41 +192,41 @@ N043 · All of it. Forty-seven thousand.
 
 > 1 C: "Rs 47,000"
 
-N044 · And Shalini, with nine thousand from a fixed deposit?
+N044 · Shalini is thirty-four, and she has nine thousand of interest from a fixed deposit. How much can she deduct?
 
 > 1 C: "Aged 34: fixed deposit interest 9,000 → ?" · H: 6 s
 
-N045 · Nothing. For her only the savings account counts.
+N045 · Nothing. Below sixty, only the interest from a savings account counts.
 
 > 1 C: "Nil: only savings interest"
 
 ## When somebody dies
 
-N046 · Vanajakshi lowers her voice. And when I am no more, does the well have to pay tax?
+N046 · Then Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on the house?
 
 > 1 C: "Tax and the will"
 
-N047 · When she leaves the house to her daughter by a will, nobody pays tax on that day. This is no sale.
+N047 · When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. Nothing was sold.
 
 > 1 C: "Property passing by WILL or GIFT: NO capital gains tax then"
 
-N048 · Only if Shalini sells it some day, does it count. And then the years of the mother count too.
+N048 · Only if Shalini sells it later, the gain is taxed. And then the years of her mother are counted as well.
 
 > 1 C: "On later sale: the previous owner's YEARS are added"
 
-N049 · And a father who has a disabled son? He can found a trust in his will, only for him.
+N049 · And a father who worries about a disabled son can create a trust in his will, only for him.
 
 > 1 C: "TRUST made by WILL, only for a DEPENDENT relative"
 
-N050 · What it earns is taxed on the ordinary staircase, and not at the highest rate.
+N050 · The income of such a trust is taxed at the normal slab rates, and not at the maximum rate. This has been asked.
 
 > 1 C: "→ taxed at NORMAL SLAB rates, not the maximum rate (asked)"
 
-N051 · A will takes effect after death, and one can tear it up until then. A trust can begin while one is alive.
+N051 · A will works only after death, and can be changed until then. A trust can also begin during a person's life.
 
 > 1 C: "WILL: after death, can be changed · TRUST: can start in life"
 
-N052 · Shalini inherits the house in March. Does she pay capital gains tax in this March?
+N052 · Shalini inherits the house in March. Does she pay capital gains tax in that month?
 
 > 1 C: "Inherits a house in March → capital gains tax now?" · H: 5 s
 
@@ -236,11 +236,11 @@ N053 · No. Only when she sells it.
 
 ## Mulugu, Akeru Commercial Bank
 
-N054 · Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a bundle of receipts. Old staircase.
+N054 · Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. He is in the old regime.
 
 > 1 C: "Case: Akeru Commercial Bank, Mulugu · Srinidhi (old regime)"
 
-N055 · Provident fund, one lakh. School fees for two children, seventy thousand. How much counts?
+N055 · He paid one lakh into the Public Provident Fund, and seventy thousand in school fees for two children. How much can he deduct under eighty C?
 
 > 1 C: "Q1. PPF 1,00,000 + school fees 70,000 → ?" · H: 8 s
 
@@ -248,15 +248,15 @@ N056 · One and a half lakh.
 
 > 1 C: "Rs 1.50 lakh"
 
-N057 · Interest on a home loan. In the same drawer?
+N057 · Is the interest on his home loan also deducted under eighty C?
 
 > 1 C: "Q2. Home loan interest: in 80C?" · H: 5 s
 
-N058 · No.
+N058 · No. Only the principal is.
 
 > 1 C: "No"
 
-N059 · A widow of seventy has sixty-two thousand of interest on deposits. How much may she take off?
+N059 · A widow of seventy has sixty-two thousand of interest from deposits. How much can she deduct?
 
 > 1 C: "Q3. Aged 70: deposit interest Rs 62,000 → ?" · H: 7 s
 
@@ -264,17 +264,17 @@ N060 · Fifty thousand.
 
 > 1 C: "Rs 50,000"
 
-N061 · And Mr Dsouza, the manager, says, she can take that off on the new staircase as well. Is that right?
+N061 · And Mr Dsouza, the manager, says, she can deduct that in the new regime as well. Is that right?
 
 > 1 C: "Q4. Same deduction in the new regime?" · H: 5 s
 
-N062 · No. Only in the old one.
+N062 · No. Only in the old regime.
 
 > 1 C: "No"
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. What is the limit of eighty C?
+N063 · Five from the paper. One. What is the limit of section eighty C?
 
 > 1 C: "1. 80C limit?" · H: 5 s
 
@@ -282,7 +282,7 @@ N064 · One and a half lakh.
 
 > 1 C: "Rs 1.5 lakh"
 
-N065 · Two. How much for the health insurance of a young family?
+N065 · Two. How much can a family below sixty deduct for its own health insurance?
 
 > 1 C: "2. 80D: self and family, under 60?" · H: 5 s
 
@@ -290,7 +290,7 @@ N066 · Twenty-five thousand.
 
 > 1 C: "Rs 25,000"
 
-N067 · Three. How much for a check-up?
+N067 · Three. How much of that limit can be used for a preventive check-up?
 
 > 1 C: "3. Preventive check-up?" · H: 5 s
 
@@ -298,7 +298,7 @@ N068 · Five thousand.
 
 > 1 C: "Rs 5,000"
 
-N069 · Four. What does eighty E stand for?
+N069 · Four. For what is the deduction under section eighty E?
 
 > 1 C: "4. 80E?" · H: 6 s
 
@@ -306,7 +306,7 @@ N070 · The interest on an education loan.
 
 > 1 C: "Interest on education loan"
 
-N071 · Five. For how long does the public provident fund run?
+N071 · Five. For how many years does the Public Provident Fund run?
 
 > 1 C: "5. PPF: years?" · H: 5 s
 
@@ -316,30 +316,30 @@ N072 · Fifteen years.
 
 ## From memory
 
-N073 · All the clips are back in place, so let us check three things from memory. One. The new numbers for eighty C, and eighty D?
+N073 · All the clips are back in place, so let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D?
 
 > 1 C: "Memory 1: new sections: 80C · 80D?" · H: 8 s
 
-N074 · A hundred and twenty-three, and a hundred and twenty-six. Two. What part of a home loan is in eighty C?
+N074 · One hundred and twenty-three, and one hundred and twenty-six. Two. Which part of a home loan instalment belongs to eighty C?
 
 > 1 C: "Memory 2: home loan in 80C: which part?" · H: 6 s
 
-N075 · What one pays back. The principal. And the last one. Up to what age can one open an account for a daughter?
+N075 · The principal. And the last one. Before what age must the Sukanya account be opened?
 
 > 1 C: "Memory 3: Sukanya: girl below?" · H: 5 s
 
-N076 · Ten years.
+N076 · Before the girl is ten years old.
 
 > 1 C: "10 years"
 
-N077 · Mr Srinivas returns the bundle with both hands. There is not one receipt too few, he says. That happened to me once before, in nineteen ninety-seven.
+N077 · Mr Srinivas returns the bundle with both hands. Not one receipt is missing, he says. That has happened to me only once before, in nineteen ninety-seven.
 
 > 1 M: centre "D07b: the list (old regime)" · "80C → 123: 1.5 lakh" · "80D → 126: 25,000 / 50,000, check-up 5,000 inside" · "80E → 129: full interest" · "80TTA 10,000 · 80TTB 50,000 → 153" · "PPF 15 years · Sukanya 21" · "Will: no tax until sale"
 
-N078 · And she did sell something, after all. The factory. And her brother a flat. What does one pay on such a gain?
+N078 · Vanajakshi has also sold her factory, and her brother has sold a flat. How much tax do you pay on such a gain?
 
 > 1 C: "Homework: sold a flat at a profit: what does one pay?"
 
-N079 · It was she herself, that time in nineteen ninety-seven.
+N079 · It was she, that time in nineteen ninety-seven.
 
 > 1 C: "Next: capital gains"
