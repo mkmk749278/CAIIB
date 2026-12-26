@@ -93,6 +93,31 @@ def scan(days=2):
     return jobs
 
 
+def pickup(st, jobs, box_files):
+    """A Gemini whose safety check refuses our folder (shared with several people) saves in a folder of its own Drive that is shared
+    with the owner only (pool.json "box"; owner, 26 Dec 2026). Returns [(gemini, file id, name, target folder)] of new answers to
+    CAIIB requests; box_files = {gemini: files of its folder, or None while the folder is not shared yet}."""
+    out = []; seen = st.setdefault('picked', [])
+    for g, files in box_files.items():
+        st['geminis'][g]['box'] = files is not None
+        for f in files or []:
+            for k, j in jobs.items():
+                if f['ID'] not in seen and j['repo'] == 'CAIIB' and not j['stage'] and f['t'] > j['asked'] and re.match(rf"from_gemini_{re.escape(j['slug'])}([._]|$)", f['Name']):
+                    out.append((g, f['ID'], f['Name'], j['folder'])); seen.append(f['ID'])
+    return out
+
+
+def boxes():
+    out = {}
+    for g, c in CFG['geminis'].items():
+        if not c.get('box'): continue
+        try: fs = json.loads(rc('lsjson', '--files-only', '--no-mimetype', '--max-age', '2d', f"gd,shared_with_me=true:{c['box']}") or '[]')
+        except RuntimeError: out[g] = None; continue  # not shared yet
+        for f in fs: f['t'] = dt.datetime.fromisoformat(f['ModTime'].replace('Z', '+00:00')).timestamp()
+        out[g] = fs
+    return out
+
+
 # ---------- who does what (no Drive, no mail: tested by tools/gemini/test_pool.py)
 def cls(slug):
     """BRBL_LISTEN_C29 and JAIIB_PPB_LISTEN_A05_r4a -> the class that is heard; other jobs -> ''."""
@@ -189,7 +214,7 @@ def decide(jobs, st, now):
         turn = lambda g: (G[g].get('last_given', 0), g != j['home'], g)  # true rotation: whose last job was longest ago (owner, 2026-12-23)
         old = heard_by(k, jobs, st); new_ears = [g for g in G if G[g].get('signed_in') and g not in old]
         if not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
-        can = [g for g in G if ready(g) and len(on(g)) < cap(g) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
+        can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and len(on(g)) < cap(g) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]
         if not fresh and not [g for g in G if ready(g) and g not in tried and g not in old]: fresh = free  # back to one that left it only when nobody else is awake
@@ -234,6 +259,11 @@ Only these jobs are yours. Do them from the top, one at a time.
    line per job: its name, saved or not saved.
 6. Save as few files as you can, for each save may wait for the owner's tap on "Allow": no other file than the ones named above. The wake-up file in `Studio-Queue/pending/`
    that some requests ask for is now written by the dispatcher itself within two minutes of your answer: do not save it.
+
+"""
+    if st['geminis'].get(g, {}).get('box'):
+        head += f"""**Where Gemini {g} saves:** only in the folder `{CFG['geminis'][g]['box']}` of its own Drive, never in the folder of the request. The file name is `from_gemini_<job name>_<round>`,
+for example `from_gemini_BRBL_LISTEN_D01_r3`. The owner's dispatcher collects it from there. If a save is refused there too, point 4 above holds.
 
 """
     return head + ('\n'.join(line(n, k, jobs[k], st['held'][k]) for n, k in enumerate(mine, 1)) or 'Nothing now. Wait for the next email.\n')
@@ -360,6 +390,11 @@ def load():
 
 def round_(dry=False):
     now = time.time(); st, jobs = load(), scan(); before = json.dumps(st, sort_keys=True)
+    try:
+        new = pickup(st, jobs, boxes())
+        for g, i, name, folder in ([] if dry else new): rc('backend', 'copyid', 'gd:', i, f'gd:{folder}/{name}'); print(f'collected {name} of Gemini {g}')
+        if new and not dry: jobs = scan()
+    except RuntimeError as e: print(f'collecting failed, next round: {e}', file=sys.stderr); st = load()
     if not CFG['live']: jobs = {k: j for k, j in jobs.items() if j['slug'].startswith('POOL_HELLO_G')}
     acts = decide(jobs, st, now)
     for kind, k, g in acts:
