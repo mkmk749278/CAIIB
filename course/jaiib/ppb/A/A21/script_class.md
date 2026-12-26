@@ -22,7 +22,7 @@ N003 · And on the bench behind him sits Parvathi from Devalapura, with her new 
 
 > 1 C: "Homework: who hears Parvathi? Does it cost anything?"
 
-N004 · There is somebody above the bank, and it costs her nothing at all. But the way there goes through our own house first. We walk that part today.
+N004 · There is somebody above the bank, and it costs her nothing at all. But the path there goes through our own bank first. We walk that part today.
 
 > 1 C: "RBI Ombudsman: free of cost · FIRST the bank itself"
 
@@ -78,7 +78,7 @@ N016 · When a cheque goes out, we check the signature, and we follow what the c
 
 > 1 C: "PAYING: verify signature · follow the mandate · pay if funds are sufficient"
 
-N017 · And if we send back a good cheque by mistake, we pay for the damage.
+N017 · And if we return a valid cheque by mistake, we must pay compensation for the loss.
 
 > 1 C: "Wrongful dishonour → bank compensates the loss"
 
@@ -98,7 +98,7 @@ N021 · Suppose a customer reads his secret number out to a stranger on the phon
 
 > 1 C: "Shared OTP: Rs 30,000 before the report · Rs 5,000 after → who bears?" · H: 10 s
 
-N022 · The thirty thousand he carries himself, because he was careless. The five thousand are ours, because then we knew it.
+N022 · He bears the thirty thousand himself, because he was careless. The five thousand is our loss, because by then we knew it.
 
 > 1 C: "Before report: CUSTOMER · after report: BANK"
 
@@ -140,7 +140,7 @@ N031 · Suitability, and transparency.
 
 > 1 C: "Suitability + Transparency"
 
-N032 · In old books you will read of a board that watched over such codes, the B-C-S-B-I. It does not exist any more. It was dissolved, that was decided in twenty nineteen.
+N032 · In old books you will read of a board that watched over such codes, the B-C-S-B-I. It does not exist any more. The decision to dissolve it was taken in twenty nineteen.
 
 > 1 C: "BCSBI: dissolved (decided 2019) · old books show it as active"
 
@@ -194,7 +194,7 @@ N044 · The first two.
 
 > 1 C: "Fair treatment + clear escalation path"
 
-N045 · A complaint can also be spoken in a group. You remember our tea round, where customers sit with us once a month. Its official name is the Branch Level Committee. It writes a report too, every three months, to the Standing Committee.
+N045 · And customers can also speak about their complaints together, in a meeting. You remember our tea round, where customers sit with us once a month. Its official name is the Branch Level Committee. It writes a report too, every three months, to the Standing Committee.
 
 > 1 C: "Branch Level Committee: monthly · with customers, also senior citizens · QUARTERLY report to the Standing Committee"
 

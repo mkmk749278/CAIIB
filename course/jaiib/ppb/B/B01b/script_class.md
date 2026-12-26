@@ -1,6 +1,6 @@
 # B01b · "An Oven and a Sack of Flour" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B01 (fund based and non-fund based, term and working capital, leasing)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B1.5, B1.6 (types of credit facilities).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Sharanamma (road contractor). Case: Indrayani Commercial Bank, Alandi: Tejaswini, Namdev, Ruksana, Baburao.
@@ -32,7 +32,7 @@ N005 · So he gets a term loan. Term means that it runs for a fixed time, and ev
 
 > 1 C: "TERM LOAN: repaid after a fixed term, in INSTALMENTS"
 
-N006 · For what is it? For things that stay. Land, a building, a machine.
+N006 · What is it used for? For things that stay. Land, a building, a machine.
 
 > 1 C: "Purpose: FIXED ASSETS (land, building, machinery)"
 
@@ -44,11 +44,11 @@ N008 · And in the first months, while the oven is still in its box? Then he nee
 
 > 1 C: "MORATORIUM: repayment holiday at the start"
 
-N009 · From what does he pay? From what is left over in the year. The profit, and also the depreciation, because that one is only a figure in the books, and no money leaves the house.
+N009 · And where does the money for the instalments come from? From what is left over in the year. The profit, and also the depreciation, because that one is only a figure in the books, and no money leaves the bakery.
 
 > 1 C: "Repaid from CASH ACCRUALS = net profit + depreciation"
 
-N010 · His bakery made a profit of one lakh sixty thousand, and the depreciation was forty thousand. How much has he in his hand for the instalments?
+N010 · His bakery made a profit of one lakh sixty thousand, and the depreciation was forty thousand. How much cash does he have in hand for the instalments?
 
 > 1 C: "Profit Rs 1,60,000 + depreciation Rs 40,000 → cash accrual?" · H: 9 s
 
@@ -56,7 +56,7 @@ N011 · Two lakh rupees.
 
 > 1 C: "Rs 2,00,000"
 
-N012 · When the last instalment is paid, it is over. One cannot fill it up again. For a second oven he needs a second loan.
+N012 · When the last instalment is paid, the loan is over. He cannot draw from it again. For a second oven he needs a second loan.
 
 > 1 C: "Term loan: NOT renewable, no refilling"
 
@@ -102,7 +102,7 @@ N022 · The van and the operation room. The cotton is working capital.
 
 > 1 C: "Van, operation room: term · cotton: working capital"
 
-N023 · And a family that wants a car or a kitchen? It can have a car loan or a loan on its house. But working capital it cannot have, because it runs no business.
+N023 · And a family that wants a car or a kitchen? It can have a car loan or a loan on its house. But a family cannot get working capital, because it does not run a business.
 
 > 1 C: "Individual retail customer: vehicle loan, home equity loan · NOT working capital / business cash credit"
 
@@ -140,7 +140,7 @@ N031 · Or a buyer accepts a bill, and we put our name beside his. That is co-ac
 
 > 1 C: "CO-ACCEPTANCE of a bill"
 
-N032 · What have these three in common? Look into our cash box. Not one rupee has left it. We have lent our name. These are called non-fund based limits.
+N032 · What do these three have in common? Look into our cash box, not one rupee has left it. We have lent our name. These are called non-fund based limits.
 
 > 1 C: "NON-FUND BASED: no immediate outlay of the bank's money"
 
@@ -190,7 +190,7 @@ N043 · There are two sorts. In the first one he takes it for a short time and c
 
 > 1 C: "OPERATING LEASE: short, cancellable · owner bears maintenance and ageing"
 
-N044 · In the second one he keeps it for nearly its whole life, cannot stop, and must repair it himself. That is a finance lease.
+N044 · In the second one he keeps it for nearly its whole life, cannot cancel it early, and must repair it himself. That is a finance lease.
 
 > 1 C: "FINANCE LEASE: long, NON-cancellable · user bears the risks"
 

@@ -36,11 +36,11 @@ N006 · Then there are seventeen things that it must publish. Who works here, wh
 
 > 1 C: "s. 4(1)(b): 17 categories · organisation, powers, rules, names of information officers"
 
-N007 · For that it had a hundred and twenty days, after the Act was made. And every year it must be renewed.
+N007 · For that it had a hundred and twenty days after the Act was made, and every year it must be updated.
 
 > 1 C: "Within 120 DAYS of enactment · updated EVERY YEAR"
 
-N008 · When it makes an important new rule for all, it must lay the facts on the table. And if it decides something about you alone, it must tell you why, without a letter.
+N008 · When it makes an important new rule for all, it must lay the facts on the table. And if it decides something about you alone, it must tell you why, and you need not write a letter for that.
 
 > 1 C: "Policies: publish the relevant FACTS · decisions: give REASONS to the persons affected"
 
@@ -120,7 +120,7 @@ N026 · Nothing.
 
 > 1 C: "Rs 0"
 
-N027 · And if he has sent it to the wrong office? The road belongs to the district, and he wrote to the State. Then they may not send it back to him. They must send it on, at the latest in five days.
+N027 · And if he has sent it to the wrong office? The road belongs to the district, and he wrote to the State. Then they may not send it back to him. They must transfer it to the right office, within five days.
 
 > 1 C: "Wrong authority → TRANSFER within 5 DAYS"
 
@@ -166,7 +166,7 @@ N037 · And if they simply say nothing? In the consumer commission silence meant
 
 > 1 C: "No reply in time = DEEMED REFUSAL"
 
-N038 · But he gets something for it. If they are late, then they must give him the paper for nothing.
+N038 · But he gets something for it. If they are late, then they must give him the information free of cost.
 
 > 1 C: "Late → information FREE OF CHARGE"
 
@@ -192,7 +192,7 @@ N043 · No. The officer must help him.
 
 > 1 C: "PIO must help to write it down"
 
-N044 · Philomena wrote to the bank, but the paper lies at the insurance company of the State. When must it be sent on?
+N044 · Philomena wrote to the bank, but the paper lies with the State insurance company. Within how many days must it be transferred?
 
 > 1 C: "Q3. Wrong authority → transfer within?" · H: 5 s
 

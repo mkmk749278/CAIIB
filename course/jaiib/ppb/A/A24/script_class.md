@@ -1,6 +1,6 @@
 # A24 · "The Road That Is Not There" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of the Right to Information Act (who may ask, whom, what, and what stays closed)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A21.1–A21.3 (Act, definitions, right, exemptions).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Ningappa (farmer). Case: Penganga Commercial Bank, Adilabad: Sravani, Mr Collins, Laxman, Tabassum.
@@ -58,7 +58,7 @@ N011 · How do you recognise one? Ask who gave birth to it. The Constitution, or
 
 > 1 C: "Set up by the CONSTITUTION, by Parliament or State LAW, or by Government NOTIFICATION"
 
-N012 · Or ask who feeds it. If the government owns it, controls it or pays a large part of it, then it is one too. Even a small N-G-O, if it lives from government money.
+N012 · Or ask who feeds it. If the government owns it, controls it or pays a large part of it, then it is one too. Even a small N-G-O, if it runs on government funds.
 
 > 1 C: "or OWNED, CONTROLLED or SUBSTANTIALLY FINANCED by the Government (also an NGO)"
 
@@ -82,7 +82,7 @@ N017 · Then there is a word that looks very much the same, and the exam sets it
 
 > 1 C: "COMPETENT AUTHORITY ≠ public authority"
 
-N018 · That is only the highest person of a house. In the Lok Sabha the Speaker, in the Supreme Court the Chief Justice of India, in a High Court its Chief Justice.
+N018 · That is only the head of an institution. In the Lok Sabha the Speaker, in the Supreme Court the Chief Justice of India, in a High Court its Chief Justice.
 
 > 1 C: "Speaker / Chairman · Chief Justice of India · Chief Justice of the High Court"
 
@@ -100,7 +100,7 @@ N021 · The Governor.
 
 ## What may he see?
 
-N022 · Information is nearly everything that lies there. Letters, contracts, reports, e-mails, even a sample of something.
+N022 · Information is nearly everything that an office holds. Letters, contracts, reports, e-mails, even a sample of something.
 
 > 1 C: "INFORMATION: any material in any form · records, e-mails, contracts, reports, samples"
 
@@ -142,7 +142,7 @@ N031 · The first are the big ones. What would hurt the safety of the country, o
 
 > 1 C: "Security of the State · breach of PRIVILEGE of Parliament or State Legislature"
 
-N032 · The papers of the ministers, the Cabinet papers, as long as they are still talking about them. When all is decided and done, they are opened.
+N032 · The papers of the ministers, the Cabinet papers, as long as they are still under discussion. When all is decided and done, they are opened.
 
 > 1 C: "CABINET PAPERS: closed · decision and reasons public after the matter is complete"
 
@@ -174,7 +174,7 @@ N039 · And if somebody has a copyright on it, a writer for example? Then they m
 
 > 1 C: "Copyright of a person OTHER THAN THE STATE → may be refused"
 
-N040 · Do the secret services have to answer? In general not. The Act has a list of them. But if it is about corruption or about human rights, then even they must.
+N040 · Do the intelligence and secret services have to answer? In general, no. The Act has a list of them. But if it is about corruption or about human rights, then even they must.
 
 > 1 C: "Second Schedule (intelligence, security): exempt EXCEPT corruption and human-rights violations"
 
