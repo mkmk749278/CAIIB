@@ -116,7 +116,7 @@ N025 · Above one lakh, the rates may be different.
 
 > 1 C: "Above Rs 1 lakh: DIFFERENT rates allowed"
 
-N026 · The balance of each evening counts. Even if the money was there for only four days, those four days bring interest.
+N026 · The daily balance at the end of each evening counts. Even if the money was there for only four days, those four days earn interest.
 
 > 1 C: "Calculated on the DAILY balance (end of day)"
 
@@ -150,7 +150,7 @@ N033 · It came in August twenty twelve, and took the place of the no-frills acc
 
 > 1 C: "Since AUGUST 2012 · replaced the "NO-FRILLS" account · asked 26 times"
 
-N034 · Its heart is, no minimum balance. She may have zero in it.
+N034 · Its main feature is zero minimum balance. She may keep zero rupees in it.
 
 > 1 C: "ZERO minimum balance"
 
@@ -258,7 +258,7 @@ N059 · For people from eighteen to sixty-five.
 
 > 1 C: "Age 18 to 65"
 
-N060 · Three doors. No minimum balance, no document, or an overdraft of ten thousand. Which of the three belongs to the small account?
+N060 · Three features: no minimum balance, no document, or an overdraft of ten thousand. Which of the three is special to the small account?
 
 > 1 C: "No minimum balance · no document · overdraft Rs 10,000: which is special for the SMALL account?" · H: 7 s
 
@@ -306,7 +306,7 @@ N070 · The bank itself, by the policy of its board.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. The largest balance in a small account? How much is it?
+N071 · Five from the paper. One. What is the maximum balance allowed in a small account?
 
 > 1 C: "1. Small account: maximum balance?" · H: 5 s
 

@@ -58,7 +58,7 @@ So she has had almost fifty days for nothing. This is the interest-free period.
 
 Vasanthi bought on the ninth of June. One day before the bill. How many days does she have until the thirtieth of June? (pause 8 seconds)
 
-Twenty-one. It depends on the day on which you buy.
+Twenty-one. So the interest-free period usually runs from twenty to fifty days, depending on the day you buy.
 
 And if the tenth does not suit somebody, because his salary comes on the first? Then the bank must let him move the billing date, at least once.
 
@@ -98,7 +98,7 @@ Vasanthi says, all right, I pay interest from the thirtieth on. No, says Rahmath
 
 If you do not pay everything by the due date, the free days are gone. All of them, also those behind you.
 
-Interest is counted from the day of the purchase.
+Interest, or the finance charge, is counted from the day of the purchase.
 
 And the new things that she buys now have no free days either, until all has been paid.
 
@@ -116,7 +116,7 @@ The first one is the simple yearly rate, and the second is the effective rate.
 
 By today's rule of RBI, the A-P-R must show even more, the rate with all fees.
 
-A bank takes three and a half per cent a month. What is it in a year, simply multiplied? (pause 8 seconds)
+A bank takes three and a half per cent a month. What is that as a simple yearly rate? (pause 8 seconds)
 
 Forty-two per cent.
 
@@ -216,7 +216,7 @@ Two hundred and fifty.
 
 Both bills lie open now, so let us check three things from memory. One. Two per cent a month. How much is it in a year, simply? (pause 6 seconds)
 
-Twenty-four. Two. How often may you change the billing date, at least? (pause 5 seconds)
+Twenty-four. Two. At least how many times must the bank let you change your billing date? (pause 5 seconds)
 
 Once. And the last one. On what is the minimum amount calculated, on the bill or on the limit? (pause 5 seconds)
 

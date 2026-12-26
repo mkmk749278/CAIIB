@@ -62,13 +62,13 @@ If she lives outside in a room, that too, as long as it is reasonable. And for s
 
 Then the books, instruments, a computer. But not more than twenty per cent of the whole tuition fee.
 
-And the deposit that the college keeps until the end, up to ten per cent.
+And the caution deposit that the college keeps until the end, up to ten per cent.
 
 The tuition fee of another boy is six lakh in all. How much may be for books and the computer, at the most? (pause 10 seconds)
 
 One lakh twenty thousand.
 
-A list says, tuition, books, and the loan does not cover a room outside the college. What is wrong in it? (pause 6 seconds)
+An exam option says the loan covers tuition and books, but not a room outside the college. What is wrong with it? (pause 6 seconds)
 
 The last one. A reasonable room outside is covered.
 
@@ -96,13 +96,13 @@ Why can a bank be so generous? Because somebody else stands behind it. If she do
 
 In old papers, there is a step in between. From four to seven and a half lakh, a third person had to sign as a guarantor.
 
-And above seven and a half lakh? Then the bank wants something in its hand, land, a deposit, a house.
+And above seven and a half lakh? Then the bank wants tangible collateral, land, a deposit, or a house.
 
 And one thing more, which I find moving. She promises a part of her future salary.
 
 Sowmya needs more than seven and a half lakh. But her college is on a special list, so there is another road for her. Wait a moment.
 
-One student takes four lakh, one seven lakh, and one twelve lakh. Who of them needs a security that can be touched? (pause 8 seconds)
+One student takes four lakh, one seven lakh, and one twelve lakh. Which of them needs tangible collateral? (pause 8 seconds)
 
 Only the one with twelve lakh.
 
@@ -162,7 +162,7 @@ Up to seven and a half lakh. It used to be one and a half.
 
 And if a student falls ill before the last examination?
 
-Then the bank does not run away with a red pencil. It looks at the reason, and gives more time.
+Then the bank does not immediately cancel or recall the loan. It looks at the reason, and gives more time.
 
 But if he has given up his studies for good, it stops paying, and the family begins to repay.
 

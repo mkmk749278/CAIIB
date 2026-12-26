@@ -42,135 +42,135 @@ In his papers it says, the rate is repo plus two and a half per cent.
 
 Who decides the repo rate, and why must a loan hang on it? Our last class ended with this question.
 
-The pumpkin, says Rahmath, is the same for everybody. The price for it is written at the market. And the spices are ours.
+Rahmath begins with the pumpkin. Its price is written at the market, and it is the same for everybody. That is the repo rate. The spices are what our bank adds.
 
-But first look into the old kitchen. There the bank cooked the whole rate itself.
+To understand this, first look at the old way. There the bank cooked the whole rate in its own kitchen.
 
-The recipe had a long name, marginal cost of funds based lending rate, M-C-L-R. Since April twenty sixteen.
+The recipe was called the marginal cost of funds based lending rate, M-C-L-R. It has been used since April twenty sixteen.
 
-Marginal means, what does the next rupee cost us? The one that we have to borrow today.
+Marginal means, what does the next rupee cost us, the one that we must borrow today?
 
-Four things went into the pot. The first and largest one is just this cost of new money.
+The M-C-L-R has four parts. The first and largest one is this cost of new money, the marginal cost of funds.
 
-The second, you will remember from the C-R-R. A part of the money lies at RBI and earns nothing. That costs us too.
+The second is the negative carry on C-R-R, the Cash Reserve Ratio. A part of the money lies at RBI and earns nothing, and that costs us too.
 
-The third, our people and our rooms. The fourth, a little more if the loan runs longer.
+The third is operating costs, our people and our rooms. The fourth is the tenor premium, a little more if the loan runs longer.
 
-Each month the bank looked at the recipe again. But the customer noticed it perhaps only once a year.
+The bank calculated it again every month. But the customer's own rate often changed only once a year.
 
-And there was the problem. RBI lowered its rate, and the banks said, our costs are still high. Nobody could look into the pot.
+And that was the problem. RBI lowered its rate, and the banks said, our own costs are still high. No customer could check that.
 
-Cost of new money, idle money at RBI, running costs, the price of gold, and a premium for time. Which of these does not go into the M-C-L-R? (pause 8 seconds)
+Marginal cost of funds, negative carry on C-R-R, operating costs, the price of gold, tenor premium. Which of these is not a part of the M-C-L-R? (pause 8 seconds)
 
 The price of gold.
 
-So RBI said, for ordinary people, take something that everybody can see. An external benchmark.
+So RBI said, use a rate that everybody can see, and that the bank cannot change. This is an external benchmark.
 
 The most common one is the repo rate. That is the rate at which RBI lends to banks. A committee of RBI decides it, and on the same day it is in every newspaper.
 
-Or the return on treasury bills of three or six months. Or another benchmark that is published.
+A bank may also use the yield on Treasury Bills of three or six months, or another published benchmark.
 
-For whom is it a must? For all new floating loans to people, for house, car, or a personal loan.
+For which loans is it compulsory? For all new floating rate loans to individuals, like a home loan, a car loan or a personal loan.
 
-And for floating loans to small and medium businesses.
+And for floating rate loans to micro, small and medium enterprises.
 
-On top come the spices, the spread. For our costs, and for the risk of this one man.
+To this benchmark the bank adds its spread. The spread covers its costs, and the risk of this customer.
 
 The repo rate is six per cent. With Suresh's spread of two and a half, what does he pay? (pause 7 seconds)
 
 Eight and a half per cent.
 
-Now RBI raises the repo rate to six and a quarter. When does he feel it? At the latest after three months.
+Now RBI raises the repo rate to six and a quarter. The bank must reset the customer's rate at least once in three months.
 
-What is his new rate? (pause 8 seconds)
+With the same spread of two and a half, what is his new rate? (pause 8 seconds)
 
-Eight and three quarters. Nobody has cheated him, and he can check it with the newspaper.
+Eight and three quarters per cent. And he can check it himself in the newspaper.
 
 A large steel company takes a floating loan. Must the bank use the external benchmark for it? (pause 7 seconds)
 
-No. The duty is for individuals, and for micro, small and medium enterprises.
+No. It is compulsory only for individuals, and for micro, small and medium enterprises.
 
-A bank gives a home loan with a floating rate, on its own M-C-L-R, from last month. What is wrong? (pause 6 seconds)
+Last month a bank gave a home loan with a floating rate, and linked it to its own M-C-L-R. What is wrong? (pause 6 seconds)
 
-New floating home loans must hang on an external benchmark.
+A new floating rate home loan must be linked to an external benchmark.
 
-Suresh asks, and what is this E-M-I? It is a piece of the loan and the interest, the same amount every month.
+The rate is clear now. Suresh asks, and what is this E-M-I in my papers? It is the equated monthly instalment, the same amount every month. It contains a part of the loan and the interest.
 
-If it is not paid each month, but for example each quarter, the general word is E-P-I, equated periodic instalment.
+If the payment is not monthly, but for example every quarter, the general word is E-P-I, equated periodic instalment.
 
-In the beginning, most of it is interest. At the end, most of it is loan.
+In the beginning, most of it is interest. Towards the end, most of it is principal.
 
 A farmer pays the same amount twice a year, after each harvest. Is that an E-M-I? (pause 5 seconds)
 
 No, an E-P-I. An E-M-I is monthly.
 
-At eleven, Mr D'Costa comes, from a finance company. He knows every village within a hundred kilometres. What he does not have is cheap money.
+At eleven, Mr D'Costa from a finance company comes in. He knows every village within a hundred kilometres. But he has no cheap money.
 
-And we have cheap money, but we do not know these villages.
+We have cheap money, but we do not know these villages.
 
-So we lend together. He finds the customer, and both of us put money into one and the same loan. This is co-lending.
+So we lend together. He finds the customer, and both of us put money into the same loan. This is co-lending.
 
-What does each one win? We reach people whom we never see. He gets our cheap money.
+What does each side gain? We reach customers whom we would never meet, and he gets our cheap money.
 
 And both share the interest, and the risk.
 
-They agree on it before, not after.
+And the two agree on all this before the loan is given, not after.
 
 A bank buys finished loans from a finance company, a year after they were made. Is that co-lending? (pause 7 seconds)
 
 No. Co-lending is agreed before, and both fund the loan from the beginning.
 
-Now be careful. The rules have changed since January twenty twenty-six, and past questions know the old ones.
+Now be careful. The co-lending rules have changed since January twenty twenty-six, and past questions still use the old ones.
 
-How much must each of the two keep in its own books? Today at least ten per cent.
+How much of the loan must each partner keep in its own books? Today, at least ten per cent.
 
 By the old rule, the finance company had to keep twenty, and the bank took up to eighty.
 
-For which loans? Today for all, with or without security.
+Which loans can be given in this way? Today all kinds of loans, with or without security.
 
-Before, only for the priority sector.
+Under the old rule, only priority sector loans.
 
-Each of the two may still count its own share as priority sector, if the loan is of that kind.
+If the loan is a priority sector loan, each partner can count its own share.
 
-And the time. After the loan has been paid out, the share must go over to the partner within fifteen days.
+And there is a time limit. After the loan has been paid out, the partner's share must be transferred within fifteen days.
 
-The one who found the customer may take over a small part of the losses, up to five per cent.
+The partner who found the customer may also promise to bear a small part of the losses, up to five per cent.
 
 Who may take part? Banks and finance companies, also those for housing.
 
 But not the small finance banks, the payments banks, and the regional rural banks.
 
-And who checks the customer? We may rely on the check that our partner has made.
+And who checks the customer? We may rely on the K-Y-C check that our partner has made.
 
 A co-lending loan of ten lakh is given today. What is the smallest amount that Mr D'Costa must keep? (pause 10 seconds)
 
 One lakh.
 
-And in a past question from twenty twenty-three? (pause 7 seconds)
+And by the old rule, in a question from twenty twenty-three, what is the smallest amount that he must keep? (pause 7 seconds)
 
 Two lakh.
 
-A sentence says, co-lending is only for home loans. What do you think of it? (pause 5 seconds)
+Suppose an exam statement says co-lending is only for home loans. What do you think of it? (pause 5 seconds)
 
-Wrong. It was never only for housing.
+It is wrong. It was never only for home loans.
 
-Now some practice. Another pumpkin, another kitchen. In Srivilliputhur, Jeeva calculates rates for Arjuna Commercial Bank.
+Now some practice. In Srivilliputhur, Jeeva calculates loan rates for Arjuna Commercial Bank.
 
-A car loan hangs on the repo rate of six per cent, with a spread of three. RBI lowers the rate by half a per cent. What does the customer pay after the reset? (pause 14 seconds)
+A car loan is linked to the repo rate, with a spread of three per cent. The repo rate falls from six to five and a half. What does the customer pay after the reset? (pause 14 seconds)
 
 Eight and a half per cent.
 
-The bank waits eight months until it passes the change on. Which rule does it break? (pause 7 seconds)
+The bank waits eight months before it passes on the change. Which rule does it break? (pause 7 seconds)
 
-The reset at least once in three months.
+The rate must be reset at least once in three months.
 
-Mrs Lourdes, the manager, wants to lend together with a small finance bank, under the co-lending rules. Is that possible? (pause 6 seconds)
+Mrs Lourdes, the manager, wants to lend together with a small finance bank, under the co-lending rules. Is that allowed? (pause 6 seconds)
 
-No. They are not in it.
+No. Small finance banks are not included.
 
-And in a new co-lending loan of forty lakh, her bank wants to take over everything except four lakh. Is that allowed today? (pause 11 seconds)
+In a new co-lending loan of forty lakh, her bank wants to take everything except four lakh. Is that allowed today? (pause 11 seconds)
 
-Yes, just. Four of forty is ten per cent.
+Yes. Four lakh is exactly ten per cent of forty.
 
 Five from the paper. One. Which benchmark is compulsory for new floating loans to individuals? (pause 6 seconds)
 
@@ -192,9 +192,9 @@ Five. What is the smallest share that each partner must keep today? (pause 5 sec
 
 Ten per cent.
 
-The pumpkin has been cut, so let us check three things from memory. One. What do we add to the benchmark to get the rate? (pause 5 seconds)
+The pumpkin has been cut, so let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate? (pause 5 seconds)
 
-The spread. Two. Within how many days must a share go over to the partner? (pause 5 seconds)
+The spread. Two. In co-lending, within how many days must the partner's share be transferred? (pause 5 seconds)
 
 Fifteen. And the last one. What does the negative carry in the M-C-L-R come from? (pause 6 seconds)
 
@@ -202,6 +202,6 @@ From the C-R-R, which earns nothing.
 
 At noon there is pumpkin curry for everybody. Mr D'Costa brings the rice. Ten per cent of the plates are his, he says, that is the rule.
 
-Look at the plastic in your purse until we meet again. With one card you spend your own money, and with the other one you spend ours. How do you know which is which?
+Look at the cards in your wallet until we meet again. With one card you spend your own money, and with the other one you spend ours. How do you know which is which?
 
 Suresh asks for the recipe. Repo plus two and a half, says Rahmath, and salt.

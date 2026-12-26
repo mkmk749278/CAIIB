@@ -32,7 +32,7 @@ N005 · On the top shelf is everything that brings money in. The deposits. We ow
 
 > 1 C: "1. LIABILITY products = DEPOSITS: bring funds in"
 
-N006 · On the middle shelf is everything that takes money out. Loans and credit cards. The asset products.
+N006 · On the middle shelf is everything that takes money out and brings it back to us. Loans and credit cards. Since customers owe this to us, these are the asset products.
 
 > 1 C: "2. ASSET products = LOANS, CREDIT CARDS: put funds to work"
 
@@ -62,7 +62,7 @@ N012 · How many kinds of things do I have? Rice, oil, soap. That is the width.
 
 > 1 C: "WIDTH = number of product LINES"
 
-N013 · How many things are there in all, if I count each packet? The length.
+N013 · How many different items do I have in all, if I count every variety across all my shelves? That is the length.
 
 > 1 C: "LENGTH = total number of products in all lines"
 
@@ -146,11 +146,11 @@ N032 · The interest is calculated on the balance of each single day. And it is 
 
 > 1 C: "Interest on DAILY balance · credited QUARTERLY or more often"
 
-N033 · Up to one lakh, all customers get the same rate in a bank. Above it, the bank may pay other rates.
+N033 · Up to one lakh, all customers in a bank get the same rate. Above one lakh, the bank may pay different rates.
 
 > 1 C: "Up to Rs 1 lakh: UNIFORM rate · above: may differ"
 
-N034 · An old book tells you something of the lowest balance between the tenth and the last day of the month. That has been over since twenty ten.
+N034 · If an old book talks about the lowest balance between the tenth and the last day of the month, leave it aside, that rule ended in twenty ten.
 
 > 1 C: "Old: lowest balance 10th to last day ✗ (till 2010)"
 
@@ -222,7 +222,7 @@ N050 · Three per cent, the lower one.
 
 ## A little more for some people
 
-N051 · Shivanna is seventy. On his term deposit he gets a higher rate than I, says Chethan. Yes, a bank may do that for senior citizens.
+N051 · Shivanna is seventy. On his term deposit he gets a higher rate than me, says Chethan. Yes, a bank may offer a higher rate for senior citizens.
 
 > 1 C: "SENIOR CITIZENS: higher rate on TERM deposits"
 
@@ -260,7 +260,7 @@ N059 · No. In a treasury bill the government borrows. In a commercial paper a l
 
 > 1 C: "TREASURY BILL: government borrows · COMMERCIAL PAPER: company borrows"
 
-N060 · Look always at the one who owes. Only if the bank owes, it is a liability product of the bank.
+N060 · Always check who owes the money. Only if the bank owes it is it a liability product of the bank.
 
 > 1 C: "Who owes? The BANK → liability product"
 

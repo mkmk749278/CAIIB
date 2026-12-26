@@ -24,7 +24,7 @@ N003 · We shall slow these three seconds down, until each of them can be seen.
 
 ## An address instead of a number
 
-N004 · What was in the small square? Not her account number. An address, mahadevi, and then the sign at, and the name of a bank.
+N004 · What was in that small QR code? Not her account number. An address, mahadevi, and then the sign at, and the name of a bank.
 
 > 1 C: "VIRTUAL PAYMENT ADDRESS (VPA), UPI ID: name@bank"
 
@@ -78,7 +78,7 @@ N016 · Four. And in the middle, connecting them all, N-P-C-I.
 
 > 1 C: "FOUR parties, linked by NPCI"
 
-N017 · How does the bank know that it was really Chethan? By two things. The phone, which is known to it, and the secret number that he typed.
+N017 · How does the bank know that it was really Chethan? By two things. The registered phone, and the U-P-I PIN that he typed.
 
 > 1 C: "TWO FACTORS: registered PHONE + UPI PIN"
 
@@ -278,7 +278,7 @@ N063 · Yes. Account number and I-F-S-C are enough.
 
 ## When it hangs
 
-N064 · Once it did not call out. Forty rupees were gone from Chethan's account, and Mahadevi had nothing.
+N064 · Once it did not call out. Forty rupees was gone from Chethan's account, and Mahadevi received nothing.
 
 > 1 C: "Debited, not received"
 
@@ -362,7 +362,7 @@ N083 · Five lakh.
 
 > 1 C: "Rs 5 lakh"
 
-N084 · Four. In how many languages does the BHIM app speak?
+N084 · Four. How many languages does the BHIM app support?
 
 > 1 C: "4. BHIM: languages?" · H: 5 s
 

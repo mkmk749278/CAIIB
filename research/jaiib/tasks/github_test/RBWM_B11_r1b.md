@@ -80,9 +80,9 @@ The first one tells you the network. Four is Visa, five is Mastercard, six is Ru
 
 The first six or eight together tell you which bank it is from.
 
-Then comes her own number. And the last digit is a test. If somebody makes a typing mistake, the test fails.
+Then comes her own number. And the last digit is a check digit. If somebody makes a typing mistake, the check fails.
 
-And the small gold square? That is a chip, a tiny computer. It has a processor and its own memory.
+And the small gold square? That makes it a smart card, a chip, like a tiny computer. It has a processor and its own memory.
 
 Old cards had only a black stripe. A thief could copy it. A chip cannot be copied so easily.
 
@@ -96,7 +96,7 @@ To shops only. Not to your cousin, and not to draw cash.
 
 Imran has seen many cards in thirty years. Do you know who invented it, he asks?
 
-In nineteen fifty in New York, a man sat in a restaurant and had forgotten his purse. So he founded a club whose members eat first and pay later. Diners Club.
+In nineteen fifty in New York, a man sat in a restaurant and had forgotten his wallet. So he founded a club whose members eat first and pay later. Diners Club.
 
 It was not a bank. And you had to pay the whole bill each month. We call that a charge card.
 
@@ -116,7 +116,7 @@ Imran laughs. Then I shall found a card too. The Imran card.
 
 Not so quickly. A commercial bank may do it, if it has a net worth of a hundred crore at least, and its board agrees.
 
-It does not have to ask RBI for that. Only if it wants to found a separate company for it.
+It does not have to ask RBI for that. Only if it wants to set up a separate company for it.
 
 A finance company always has to ask RBI before.
 

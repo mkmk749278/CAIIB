@@ -110,7 +110,7 @@ Two lakh.
 
 At twelve a shopkeeper comes. I do not want a loan, he says. I want money that comes and goes.
 
-For him there are two sisters. The overdraft, where he may draw more than he has in the current account, up to a limit.
+For him there are two closely related options. The overdraft, where he may draw more than he has in the current account, up to a limit.
 
 And the cash credit, usually against his goods. The more goods there are in the shop, the more he may draw.
 
@@ -118,9 +118,9 @@ In both, he pays interest only on what he really uses, and only for those days.
 
 For cash credit no bank is excluded, however large his loans are. For an overdraft or a current account, the ten crore rule holds, which you know.
 
-And with such an account he gets no debit card.
+And on a cash credit or overdraft loan account, he gets no debit card.
 
-Except for the Jan Dhan account and for the farmers' credit card.
+Except for the Jan Dhan account and the Kisan Credit Card for farmers.
 
 His limit is three lakh. He uses one lakh for ten days, and then nothing. On how much does he pay interest? (pause 7 seconds)
 
@@ -128,7 +128,7 @@ On one lakh, for ten days.
 
 A few more are on this shelf. A loan for a fridge, the consumer durable loan.
 
-A loan on a life insurance policy, as long as it already has a value.
+A loan on a life insurance policy, as long as it has acquired a surrender value.
 
 And for old people who have a house, but no money. The bank pays them each month, and one day the house pays it back. The reverse mortgage. We have a class of its own for it.
 

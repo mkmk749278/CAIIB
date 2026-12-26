@@ -150,7 +150,7 @@ N033 · And how do you fill it? By U-P-I, by card, or with cash. But cash only u
 
 > 1 C: "Loading with CASH: up to Rs 50,000 a month, within the limit of the PPI"
 
-N034 · And your wallet must be able to talk with the others. By U-P-I, or by the card network.
+N034 · And your wallet must work with other wallets too, called interoperability, through U-P-I or the card network.
 
 > 1 C: "INTEROPERABLE: through UPI (wallets) or card networks (cards)"
 
@@ -180,11 +180,11 @@ N040 · For Harsha's birthday, his aunt buys a gift card. Up to ten thousand rup
 
 > 1 C: "GIFT PPI: at most Rs 10,000"
 
-N041 · When it is empty, it is empty. You cannot fill it again.
+N041 · When it is empty, it is empty. You cannot reload it.
 
 > 1 C: "NOT reloadable"
 
-N042 · And you cannot make cash from it. The issuer must know who bought it, but not who gets it.
+N042 · And you cannot withdraw cash from it. The issuer must know who bought it, but not who gets it.
 
 > 1 C: "No cash · KYC of the BUYER"
 
@@ -358,7 +358,7 @@ N082 · The bus has reached the last stop, so let us check three things from mem
 
 > 1 C: "Memory 1: four parties?" · H: 10 s
 
-N083 · Issuer, holder, merchant, network. Two. For how long is an instrument valid at the least, after the last filling?
+N083 · Issuer, holder, merchant, network. Two. For how long is an instrument valid at the least, after the last loading?
 
 > 1 C: "Memory 2: validity?" · H: 5 s
 

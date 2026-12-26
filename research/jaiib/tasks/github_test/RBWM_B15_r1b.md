@@ -44,117 +44,117 @@ Our last class ended with this question. The branch computer burns. Are the acco
 
 No. Not one rupee of it was in this box.
 
-In former times Shivappa would have been right to worry. Each branch had its own machine, with its own accounts, and only that branch knew them.
+Many years ago Shivappa would have been right to worry. Each branch had its own machine with its own accounts, and only that branch could see them.
 
-Whoever had his account in Davanagere was a stranger in Hubballi.
+If your account was in Davanagere, the branch in Hubballi could not help you.
 
-Then the banks took all these accounts, and put them together in one place. Every branch is now only a window to it.
+Then the banks moved all these accounts into one central database. Now every branch only looks into it.
 
 This is core banking. The full name is core banking solution, C-B-S.
 
-So Shivappa can draw money in any branch, at any hour, on any machine. He is a customer of the bank, no longer of a branch.
+So Shivappa can draw money in any branch, or at any ATM, at any hour. He is a customer of the bank, and no longer of one branch.
 
 Lokesh sits down at the first counter, and there is the balance, to the paisa. Shivappa puts the passbook away.
 
 A bank gives each of its forty branches a fast new computer, and each keeps the accounts of its own customers there. Is that core banking? (pause 7 seconds)
 
-No. It is fast, but the accounts are apart. That is only an automated branch.
+No. The computers are fast, but there is no central database. That is only branch automation.
 
-Shivappa has a wish. Fifteen thousand to his daughter, every month.
+Core banking also makes something else possible. Shivappa wants to send fifteen thousand rupees to his daughter every month.
 
-In former times, that was like the letters he used to carry. One wrote the slip, a second typed it, a third typed it again in another office.
+Earlier such an order went from hand to hand, like the letters that he used to carry. One clerk wrote the slip, a second one typed it, and a third one typed it again in another office.
 
-And each time someone could make a mistake. Today he types it once on his telephone, and it runs through to her account, without anybody touching it.
+And each time somebody could make a mistake. Today he types it once on his phone, and it goes into her account without anybody touching it.
 
-From one end to the other, straight through. So the name is straight-through processing.
+It goes from one end to the other without a stop. So it is called straight-through processing, S-T-P.
 
-What is saved? Time, and mistakes.
+It saves time, and it avoids mistakes.
 
-A customer fills in a form on the web. A clerk prints it, and types the figures into the bank's system. Is this straight-through? (pause 6 seconds)
+A customer fills in a form on the website. A clerk prints it, and types the figures into the bank's system. Is this straight-through processing? (pause 6 seconds)
 
-No. There is a hand in between.
+No. Somebody has to type it a second time.
 
-Poornima, our manager, tells a story from another bank. They scanned all the forms, all nine pages, with the same six signatures. And they called it digital.
+But technology alone does not make a process good. Poornima, our manager, tells us about another bank. It had an account opening form with nine pages and six signatures. They scanned all of it, and called it digital.
 
-What has become better? Nothing. The same way, only with a plug.
+What has become better? Nothing. It is the same slow process, only on a screen.
 
-You have to ask first, why nine pages at all? Why six signatures? And then build the way anew.
+First you must ask, why do we need nine pages? Why six signatures? And then you design the whole process again.
 
 This is called business process re-engineering, B-P-R.
 
-Opening an account took nine pages. A bank scans them. A second bank asks for the Aadhaar number, checks it at once, and needs no page at all. Which one has re-engineered? (pause 7 seconds)
+Opening an account took nine pages. One bank scans them. A second bank asks for the Aadhaar number, checks it online, and needs no pages at all. Which bank has re-engineered its process? (pause 7 seconds)
 
-The second.
+The second bank.
 
-Shivappa begins a request for a new cheque book on his telephone, on the bus. The signal is gone.
+Now look at it from the customer's side. On the bus, Shivappa starts a request for a new cheque book on his phone. Then the signal is gone.
 
-At the counter Rahmath asks him, on which page did you stop? She sees it. She goes on where he stopped.
+At the counter, Rahmath sees his request on her screen. She goes on exactly where he stopped.
 
-All the doors lead into the same house. This is omni-channel.
+The app, the branch and the call centre all share the same information. This is called omni-channel banking.
 
-And if each door has its own house? The app knows nothing about the branch, and the branch nothing about the app. Then there are many channels, but only side by side. Multi-channel.
+And if they do not share it? The app knows nothing about the branch, and the branch knows nothing about the app. Then the bank has many channels, but they are not connected. That is multi-channel banking.
 
-A customer explains his trouble in the app, then on the phone, then in the branch. Each time he starts from the beginning. Which of the two is this? (pause 7 seconds)
+A customer explains his problem in the app, then on the phone, then in the branch. Each time he must start from the beginning. Is this omni-channel, or multi-channel? (pause 7 seconds)
 
 Multi-channel.
 
-And what makes a good app? You sign in once, for everything. With a finger or a face, if you like. You switch your own card on and off. It speaks your language, and it tells you at once when money leaves.
+And what does a good banking app offer? One login for everything, with a fingerprint or your face if you like. You can switch your card on and off, choose your language, and get an alert when money leaves.
 
-A small question from the past keeps coming back. Which bank let people into its app with a fingerprint, in twenty fifteen? It was Bank of America.
+One small question comes back again and again. Which bank brought fingerprint login into its app in twenty fifteen? It was Bank of America.
 
-If you can do everything on the telephone, why do we still need the counter?
+If the app can do so much, why do banks want even more digital banking?
 
-Digital banking is open day and night. Money moves in seconds. It reaches people who have no branch. And each payment costs the bank less.
+Because it is open day and night, money moves in seconds, and it reaches people who have no branch nearby. And each payment costs the bank less.
 
-For the customer the first of these counts most. Any time, any place.
+For the customer, the main advantage is the first one. He can bank at any time, from any place.
 
-There are banks which have no branches at all, only screens. That is virtual banking.
+Some banks have no branches at all. That is called virtual banking.
 
-It saves rent, and it can be fast. But if the screen is attacked, there is no door to go to.
+It saves rent, and it can be fast. But if its system is attacked, the customer has no branch to go to.
 
-And between the two there is something new. A small room of the bank, full of machines, where you do everything yourself, and one person stands there and helps.
+Between the two there is something new. It is a small office of the bank with machines, where you do everything yourself, and a staff member is there to help.
 
 This is a digital banking unit, D-B-U. It has a fixed place, so it counts as a banking outlet.
 
-Who may open one? The commercial banks with some experience in digital banking. The regional rural banks, the payments banks and the local area banks are not among them.
+Who may open one? Commercial banks with some experience in digital banking. But not regional rural banks, payments banks and local area banks.
 
-And an old exam question asks with what one advertises digital products. By S-M-S, by email, in the social media. A D-B-U is a place, and no advertisement.
+An old question asks how banks advertise digital products. By S-M-S, by e-mail, and on social media. A digital banking unit is a place, and not an advertisement.
 
-In a shopping street there is a room with machines and one helper of the bank. In another town there is a bank that exists only as an app. Which is which? (pause 7 seconds)
+In a shopping street, a bank has a small office with machines and one helper. In another town, a bank exists only as an app. Which one is a digital banking unit, and which one is virtual banking? (pause 7 seconds)
 
-The room is a digital banking unit. The app alone is virtual banking.
+The office is the digital banking unit, and the bank that is only an app is virtual banking.
 
-Shivappa's daughter wants an account too, but she lives far away. Must she come?
+Now a last use of technology. Shivappa's daughter wants an account too, but she lives far away. Must she come to the branch?
 
 No. A bank officer calls her by video. This is the video-based customer identification process, V-C-I-P.
 
-It must be live. A film from yesterday does not count.
+The call must be live. A recorded video does not count.
 
-Her telephone shows where she is, and she must be in India.
+The bank checks the location of her phone, because she must be in India.
 
-She shows her PAN and her proof. The electronic PAN is enough, nobody needs it on paper.
+She shows her PAN card and her proof of address. An electronic PAN is also accepted.
 
-And everything is stored, the film as well, so that later one can look at who said what. This is the audit trail.
+And everything is saved, including the video recording, so anyone can check later who said what. This is the audit trail.
 
-An officer says, the call was fine, I need not keep the film. Is he right? (pause 5 seconds)
+An officer says, the call was fine, so I need not keep the recording. Is he right? (pause 5 seconds)
 
-No. The audit trail is a must.
+No. The audit trail is compulsory.
 
-Now some practice. In Kodumur, Niharika works for Hundri Commercial Bank. Today, five people want something from her before lunch.
+Now some practice. In Kodumur, Niharika works for Hundri Commercial Bank. Today, four situations come to her desk before lunch.
 
-A farmer has his account in Adoni, and wants to draw money here. She does it in one minute. What makes this possible? (pause 6 seconds)
+A farmer has his account in Adoni, and he wants to draw money here. She does it in one minute. Which system makes this possible? (pause 6 seconds)
 
 Core banking. One central database.
 
-A loan request comes from the app, is checked by the system and is paid out. Nobody has typed anything twice. The name? (pause 6 seconds)
+A loan request comes through the app. The system checks it and pays it out, and nobody types anything twice. What is this called? (pause 6 seconds)
 
 Straight-through processing.
 
-Mr Dass, the manager, wants to scan the old loan file, all forty steps, and call it re-engineering. What does she say? (pause 6 seconds)
+Mr Dass, the manager, wants to scan the old loan process with all its forty steps, and call it re-engineering. Is he right? (pause 6 seconds)
 
-No. First ask which steps we need.
+No. First he must ask which of the steps are needed at all.
 
-And a woman wants an account by video, but she is in Dubai today. May Niharika do it? (pause 6 seconds)
+And a woman wants to open an account by video call, but she is in Dubai today. May Niharika do it? (pause 6 seconds)
 
 No. For that she must be in India.
 
@@ -162,7 +162,7 @@ Five from the paper. One. What links all branches to one database? (pause 5 seco
 
 The core banking solution.
 
-Two. All services by screen, and no branches. What is this called? (pause 5 seconds)
+Two. A bank offers all its services online, and has no branches. What is this called? (pause 5 seconds)
 
 Virtual banking.
 
@@ -174,20 +174,20 @@ Four. Which bank brought the fingerprint to the mobile app in twenty fifteen? (p
 
 Bank of America.
 
-Five. In the video identification, is an audit trail necessary? (pause 5 seconds)
+Five. In a video-based customer identification, is an audit trail necessary? (pause 5 seconds)
 
 Yes.
 
-The smoke has gone, so let us check three things from memory. One. What does it mean if a customer need not begin again when he changes from app to branch? (pause 6 seconds)
+The smoke has gone, so let us check three things from memory. One. A customer starts in the app and goes on in the branch, without starting again. What is this called? (pause 6 seconds)
 
-Omni-channel. Two. What must a bank ask, before it puts old steps on a screen? (pause 6 seconds)
+Omni-channel banking. Two. Before a bank puts an old process on a screen, what must it ask? (pause 6 seconds)
 
-Whether it needs them at all. And the last one. Where did Shivappa's money live? (pause 5 seconds)
+Whether all the steps are needed. And the last one. Where was Shivappa's money recorded? (pause 5 seconds)
 
-In the central database.
+In the central database of the bank.
 
 Lokesh lifts the towel. The box is black, and in the middle sits a melted sweet. He had always hidden them there.
 
-But if all accounts are in one far place, on which road do they come to us? The open internet?
+But if all the accounts are in one central place far away, how does the data travel to our branch? Over the open internet?
 
 Shivappa was a postman for thirty-four years. He would like to know that road.

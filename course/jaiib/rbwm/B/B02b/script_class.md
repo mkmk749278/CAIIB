@@ -124,7 +124,7 @@ N027 · One short sentence for the order. Find it, sieve it, describe it, count 
 
 ## And after the launch?
 
-N028 · Are we finished then, asks Chethan? No, then the real work begins. After some months we look back.
+N028 · Are we finished then, asks Chethan? No, then the real work begins. After some months we do a post-launch review and look back.
 
 > 1 C: "POST-LAUNCH REVIEW"
 
@@ -184,11 +184,11 @@ N041 · So the lead of the first one is short.
 
 > 1 C: "Short FIRST-MOVER advantage"
 
-N042 · And there are other stones on the road. The old computer system, that does not like anything new. The rules, the costs, the capital that a loan needs.
+N042 · And there are other hurdles on the road: old bank software that resists anything new, strict rules, high costs, and the bank capital that every loan requires.
 
 > 1 C: "Constraints: old CORE BANKING system · regulation · cost · CAPITAL"
 
-N043 · Some stones lie inside our own house. Every department works for itself, like towers without doors.
+N043 · Some hurdles lie inside our own bank. Every department works on its own, without talking to the others.
 
 > 1 C: "Departmental SILOS"
 
@@ -256,7 +256,7 @@ N058 · The board of the bank has approved it. It tells us how products are desi
 
 > 1 C: "Approved by the BOARD: broad guidelines to design, approve, price, distribute, review, withdraw"
 
-N059 · In it is written for whom a product is suitable. How much risk we can bear. That charges must be open.
+N059 · This policy lays down who a product is suitable for, how much risk we can bear, and that all charges must be open.
 
 > 1 C: "Target customers · risk limits · open charges · SUITABILITY"
 

@@ -42,7 +42,7 @@ What did you find? Same tea, same price, and still nineteen in the queue.
 
 You may have three or four. Together we shall find all seven.
 
-What does one get? The tea. And if you like, ginger in it. This is the product.
+The first P is the product. What do you get here? The tea. And if you like, with ginger in it.
 
 What does it cost? Price.
 
@@ -52,7 +52,7 @@ And how do I hear of it? Govinda shouts. Promotion.
 
 Four words, all with P. For soap and biscuits they are enough.
 
-Which one does not belong to these four? Promotion, place, people, or price? (pause 7 seconds)
+Promotion, place, people, price. Which one does not belong to the first four Ps? (pause 7 seconds)
 
 People. That comes in a moment.
 
@@ -72,7 +72,7 @@ No.
 
 The place, once this was only the building. Today it is also the telephone in your hand.
 
-So of all the Ps, this one has no walls any more.
+So of all the Ps, place has changed the most. It no longer needs walls.
 
 And promotion? The poster, the talk at the counter, the gift at the opening, the newspaper, the message.
 
@@ -94,7 +94,7 @@ And what do I see? She wipes the counter, and the glasses shine. Physical eviden
 
 In the bank this is the hall, the card, the app, the receipt.
 
-Why does it matter? Because the service itself is invisible. One must see something that one can trust.
+Why does it matter? Because the service itself is invisible. The customer wants to see something that he can trust.
 
 So four and three, that is seven.
 
@@ -120,7 +120,7 @@ It is different each time. In the morning she is fresh, and in the evening tired
 
 You cannot store it. An hour without a customer is gone.
 
-And with a bank, one thing more. One gives it one's savings.
+And with a bank there is one thing more. You give it your savings.
 
 From two to three nobody came to the counter. Can Chethan save up this hour for Monday? Which trait is this? (pause 7 seconds)
 
@@ -136,11 +136,11 @@ And whether people run away if the price goes up.
 
 In the paper the answer was that it is above all the risk which decides, on the advice of the risk department.
 
-Whoever has five things with the same bank, sometimes gets it cheaper. Relationship pricing.
+A customer who has five products with the same bank may get a better price. This is relationship pricing.
 
 And whatever it costs, it must be stated openly.
 
-Two teachers ask for the same personal loan. One has always paid on the day, the other was often late. The second pays two per cent more. What has made the difference? (pause 7 seconds)
+Two teachers ask for the same personal loan. One always paid on time, the other was often late, and she pays two per cent more. What has made the difference? (pause 7 seconds)
 
 The risk.
 
@@ -176,7 +176,7 @@ Price.
 
 Four. What does physical evidence mean? (pause 7 seconds)
 
-What one can see and touch of an invisible service.
+Everything that a customer can see and touch, although the service itself is invisible.
 
 Five. Is presence one of the seven? (pause 5 seconds)
 

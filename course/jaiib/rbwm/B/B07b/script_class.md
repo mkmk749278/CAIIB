@@ -120,7 +120,7 @@ N026 · Unless both of them had signed, on some earlier day, that the survivor a
 
 > 1 C: "EXCEPT: JOINT MANDATE given by both earlier → survivor ALONE"
 
-N027 · Then she needs nobody. We always ask for this paper now, says Rahmath, at the very beginning.
+N027 · Then she needs nobody. We always ask for this written mandate now, says Rahmath, at the very beginning.
 
 > 1 C: "Best: sign it at the start"
 
@@ -192,7 +192,7 @@ N043 · And the rate? A little more than he gets on the deposit. One or two per 
 
 > 1 C: "Rate = deposit rate + a little more"
 
-N044 · For such loans, the usual rules on loan rates do not hold.
+N044 · For loans against deposits, the usual benchmark rules on loan rates do not apply.
 
 > 1 C: "Exempt from MCLR / external benchmark rules"
 
@@ -234,7 +234,7 @@ N053 · It is paid too, at the old rate. For an ordinary deposit, on the origina
 
 > 1 C: "Holiday interest: at the CONTRACTED rate, on the PRINCIPAL"
 
-N054 · For a recurring deposit, or one where the interest stayed in, on the whole final amount.
+N054 · For a recurring deposit, or one where the interest stayed in, on the whole final amount, the maturity value.
 
 > 1 C: "RECURRING and REINVESTMENT deposits: on the MATURITY VALUE"
 
@@ -404,7 +404,7 @@ N093 · The margin.
 
 > 1 C: "Margin"
 
-N094 · Three weeks later, Lokesh finds the bucket in front of the door. It is full of water, right up to the brim, and a coconut is swimming in it.
+N094 · Three weeks later, Lokesh finds the bucket in front of the door. It is full of water, right up to the brim, and a coconut is floating in it.
 
 > 1 M: centre "B07b: breaking a deposit" · "Up to Rs 1 cr: allowed · rate for the time run, minus penalty if told · < 7 days: nothing" · "Joint: before the date both sign · one died: heirs agree, or mandate · no penalty" · "Dead nominees' shares → heirs" · "Loan: own deposits only, lien, margin" · "Holiday: old rate · overdue: LOWER of savings and old rate" · "Rs 20,000 and more: not in cash"
 

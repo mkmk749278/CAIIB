@@ -1,6 +1,6 @@
 # A05b · "A bad year, and nobody's fault" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Three groups of factors behind a bank's profit; what presses on margins today; how a branch improves its profit and keeps it; steps 3, 5 and 6 of the plan of A05
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A4.13, A4.15, A4.16 (factors affecting profitability; steps to improve; continuous improvement).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Lokesh (cashier), Mrs Deshpande (retired teacher). Case: Gangolli Commercial Bank, Byndoor: Dinesh, Mrs Kini.
@@ -22,7 +22,7 @@ N003 · You took this question with you from our last class. What can happen out
 
 > 1 C: "Homework: what happened outside?"
 
-N004 · The rain, says Lokesh, the cashier. People laugh, but our manager Poornima does not. Write that down, she tells our new sales officer Chethan. Lokesh is on the right road.
+N004 · The rain, says Lokesh, the cashier. People laugh, but our manager Poornima does not. Write that down, she tells our new sales officer Chethan. Lokesh is on the right track.
 
 > 1 C: "The rain?"
 
@@ -66,7 +66,7 @@ N013 · Now come one step nearer. Look out of the window, says Poornima. When I 
 
 > 1 C: "Two banks, long ago"
 
-N014 · Today there are seven, and a finance company, and an app that gives loans at midnight. They all want the same customer.
+N014 · Today there are seven, a finance company, and a fintech app that gives loans at midnight. They all want the same customer.
 
 > 1 C: "Seven banks, an NBFC, an app"
 
@@ -178,7 +178,7 @@ N040 · Lockers, insurance, mutual funds, cards, and the pension product N-P-S, 
 
 > 1 C: "Lockers · insurance · mutual funds · cards · NPS"
 
-N041 · Third, stop the leak before the roof falls in. Look carefully before you lend. And when an instalment is one day late, phone.
+N041 · Third, stop the leak before the roof falls in. Look carefully before you lend. And when an instalment is even one day late, call the borrower immediately.
 
 > 1 C: "Good appraisal BEFORE · follow-up from day 1 (SMA) · quick recovery"
 
@@ -196,7 +196,7 @@ N044 · For the loan.
 
 ## The cheapest mistake
 
-N045 · Chethan has a fifth idea. We save the second counter, he says. It costs us four lakh a year.
+N045 · Chethan has a fifth idea. Let us close the second counter, he says. It costs us four lakh a year.
 
 > 1 C: "Close the second counter?"
 
@@ -288,7 +288,7 @@ N066 · To the macroeconomic ones.
 
 > 1 C: "Macroeconomic"
 
-N067 · A boat loan of twenty lakh at nine per cent has gone bad. He needs a provision of three lakh. How much does this cost his year, together?
+N067 · A boat loan of twenty lakh at nine per cent has gone bad. He needs a provision of three lakh. How much does this hurt his profit for the year in total?
 
 > 1 C: "Q2. 9 % of 20 lakh + 3 lakh = ?" · H: 18 s
 

@@ -28,7 +28,7 @@ N004 · A buyer of shoes puts his foot in, walks up and down, and then he pays. 
 
 > 1 C: "Shoes: try, then pay"
 
-N005 · No. You cannot touch a service, and you cannot try it before. The word is intangible.
+N005 · No. You cannot touch a service, and you cannot try it before buying. The word is intangible.
 
 > 1 C: "A banking service is INTANGIBLE"
 
@@ -78,7 +78,7 @@ N016 · You can depend on him. That is the R, reliability.
 
 > 1 C: "R = RELIABILITY: correct and dependable, each time"
 
-N017 · Now she asks him about a deposit for old people. He knows the answer, he says it politely, and she believes him. That is the A, assurance.
+N017 · Now she asks him about a senior citizen deposit. He knows the answer, he says it politely, and she believes him. That is the A, assurance.
 
 > 1 C: "A = ASSURANCE: staff who know their work, are polite, and can be trusted"
 
@@ -272,7 +272,7 @@ N062 · A schoolteacher has an ordinary savings account. By the older rule, she 
 
 > 1 C: "Ordinary savings, 5th working day → nothing to bear?" · H: 9 s
 
-N063 · No. That holds only up to three working days. After that she can lose up to ten thousand, so here the whole nine.
+N063 · No. That holds only up to three working days. After that she can lose up to ten thousand, so here she bears the whole nine thousand.
 
 > 1 C: "4 to 7 days: up to Rs 10,000"
 
@@ -340,7 +340,7 @@ N078 · Assurance.
 
 > 1 C: "Assurance"
 
-N079 · Four. How many dimensions does SERVQUAL have in the end?
+N079 · Four. How many dimensions does SERVQUAL have in the final model?
 
 > 1 C: "4. SERVQUAL: how many dimensions?" · H: 4 s
 

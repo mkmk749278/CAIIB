@@ -104,11 +104,11 @@ N022 · The first six or eight together tell you which bank it is from.
 
 > 1 C: "First 6 or 8 digits: the ISSUER (BIN / IIN)"
 
-N023 · Then comes her own number. And the last digit is a test. If somebody makes a typing mistake, the test fails.
+N023 · Then comes her own number. And the last digit is a check digit. If somebody makes a typing mistake, the check fails.
 
 > 1 C: "Middle: the ACCOUNT · LAST digit: CHECK digit"
 
-N024 · And the small gold square? That is a chip, a tiny computer. It has a processor and its own memory.
+N024 · And the small gold square? That makes it a smart card, a chip, like a tiny computer. It has a processor and its own memory.
 
 > 1 C: "CHIP (smart card): MICROPROCESSOR + MEMORY (ROM, RAM)"
 
@@ -138,7 +138,7 @@ N030 · Imran has seen many cards in thirty years. Do you know who invented it, 
 
 > 1 C: "Who invented it?"
 
-N031 · In nineteen fifty in New York, a man sat in a restaurant and had forgotten his purse. So he founded a club whose members eat first and pay later. Diners Club.
+N031 · In nineteen fifty in New York, a man sat in a restaurant and had forgotten his wallet. So he founded a club whose members eat first and pay later. Diners Club.
 
 > 1 C: "DINERS CLUB, 1950, New York: world's first TRAVEL AND ENTERTAINMENT card"
 
@@ -180,7 +180,7 @@ N040 · Not so quickly. A commercial bank may do it, if it has a net worth of a 
 
 > 1 C: "COMMERCIAL BANK: net worth at least Rs 100 CRORE + Board approval"
 
-N041 · It does not have to ask RBI for that. Only if it wants to found a separate company for it.
+N041 · It does not have to ask RBI for that. Only if it wants to set up a separate company for it.
 
 > 1 C: "No RBI approval · separate SUBSIDIARY: RBI approval"
 

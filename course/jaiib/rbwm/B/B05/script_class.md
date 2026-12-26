@@ -52,7 +52,7 @@ N010 · Recurring and fixed.
 
 > 1 C: "Recurring · fixed"
 
-N011 · And why does each bank run after CASA? Because it is the cheapest money there is. For the one we pay nothing, and for the other a little.
+N011 · And why does each bank run after CASA? Because it is the cheapest money there is. On current accounts we pay nothing, and on savings accounts very little.
 
 > 1 C: "CASA = LOW-COST deposits: least cost of funds"
 
@@ -158,7 +158,7 @@ N035 · Fifteen thousand. But the family got the money after seventy-three days.
 
 > 1 C: "× 73 ÷ 365"
 
-N036 · Fifteen thousand, times seventy-three, divided by three hundred and sixty-five. How much is it?
+N036 · Fifteen thousand, times seventy-three, divided by three hundred and sixty-five, and remember, seventy-three is exactly one-fifth of three hundred and sixty-five. How much is it?
 
 > 1 C: "15,000 × 73 ÷ 365 = ?" · H: 20 s
 
@@ -200,11 +200,11 @@ N045 · Per depositor and per bank. If he has three accounts in his own name wit
 
 > 1 C: "Per BANK · all accounts in the SAME RIGHT AND CAPACITY are added"
 
-N046 · But an account in his own name, and one that he runs as the guardian of his son, those are two different capacities. Each one is insured for itself.
+N046 · But an account in his own name, and one that he runs as the guardian of his son, are two different capacities. Each one is insured separately.
 
 > 1 C: "Own account · as guardian of a child → insured SEPARATELY"
 
-N047 · And he does not even have to wait until the bank is quite dead. If RBI stops all its business, the insurance must pay within ninety days.
+N047 · And he does not even have to wait until the bank is finally closed down. If RBI stops all its business, the insurance must pay within ninety days.
 
 > 1 C: "RBI stops the bank (all-inclusive directions) → payment within 90 DAYS"
 

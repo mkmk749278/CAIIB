@@ -90,7 +90,7 @@ N019 · It is hers. She owns it, and she has it. But we have a right to it, if s
 
 > 1 C: "HYPOTHECATION: OWNERSHIP and POSSESSION with the borrower · bank has a CHARGE"
 
-N020 · Not a pledge, or the car would stand in our cellar. Not a mortgage either, that is for land and houses.
+N020 · Not a pledge, or the car would have to stay parked in our custody. Not a mortgage either, that is for land and houses.
 
 > 1 C: "Not pledge · not mortgage"
 
@@ -98,7 +98,7 @@ N021 · So that nobody buys it from her without knowing, our right is written in
 
 > 1 C: "Bank's charge noted in the REGISTRATION CERTIFICATE (RC) at the RTO"
 
-N022 · And the car must be fully insured, with our name in the policy. If it burns, the money comes to us first.
+N022 · And the car must have comprehensive insurance, with our bank's name noted in the policy. If it burns, the money comes to us first.
 
 > 1 C: "COMPREHENSIVE INSURANCE with the bank's clause: compulsory"
 
@@ -158,7 +158,7 @@ N035 · Because nobody knows what the grey one has been through.
 
 > 1 C: "More risk"
 
-N036 · In the paper, three sentences. New cars need a margin of thirty per cent. Used ones need fifty. The security is hypothecation. Which one is right?
+N036 · In the exam paper, you see three statements. New cars need a margin of thirty per cent. Used ones need fifty. The security is hypothecation. Which one is right?
 
 > 1 C: "New: 30 % · used: 50 % · hypothecation: which is RIGHT?" · H: 9 s
 
@@ -204,7 +204,7 @@ N046 · For a wedding there is no single shop. So it goes into his account.
 
 > 1 C: "Otherwise into the borrower's ACCOUNT"
 
-N047 · A sentence says, a personal loan is always paid into the borrower's account. What is wrong with it?
+N047 · Suppose an exam statement says a personal loan is always paid into the borrower's account. What is wrong with it?
 
 > 1 C: ""ALWAYS into the borrower's account" → ?" · H: 6 s
 

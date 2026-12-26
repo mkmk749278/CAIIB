@@ -92,7 +92,7 @@ N019 · And on its way, the message is locked, so that nobody can read it. For s
 
 > 1 C: "Without END-TO-END ENCRYPTION: only up to Rs 5,000"
 
-N020 · How much may one spend by phone in a day? RBI has set no daily limit for purchases. The bank decides. More exactly, its board.
+N020 · How much may you spend by phone in a day? RBI has set no daily limit for purchases. The board of each bank decides.
 
 > 1 C: "Purchases: NO daily cap by RBI · limits set by the bank's BOARD (asked)"
 
@@ -100,7 +100,7 @@ N021 · But if someone gets cash at the other end, without an account, there is 
 
 > 1 C: "CASH-OUT remittance: Rs 10,000 each time · Rs 25,000 a MONTH per beneficiary"
 
-N022 · Who decides how much one may pay by phone in a day, RBI, the telephone company, or the board of the bank?
+N022 · Who decides how much a customer may pay by phone in a day: RBI, the telephone company, or the board of the bank?
 
 > 1 C: "Daily cap: RBI · phone company · bank's Board?" · H: 6 s
 
@@ -202,7 +202,7 @@ N045 · A last thing. Stopping a payment. With a cheque you have a day. Here it 
 
 > 1 C: "STOP PAYMENT: very little scope · bank must tell the customer"
 
-N046 · How much may one transfer over the internet without the lock, and how much by phone?
+N046 · Without this lock, how much can a customer transfer over the internet, and how much by phone?
 
 > 1 C: "Without encryption: internet banking · mobile banking?" · H: 8 s
 
@@ -232,7 +232,7 @@ N052 · Not in the ordinary way.
 
 > 1 C: "Usually not allowed"
 
-N053 · Mr Peters, the manager, says, the telephone company decides how much one may pay. Is that right?
+N053 · Mr Peters, the manager, says, the telephone company decides how much a customer may pay. Is that right?
 
 > 1 C: "Q3. Phone company sets the cap?" · H: 5 s
 
@@ -266,7 +266,7 @@ N060 · No.
 
 > 1 C: "No"
 
-N061 · Three. What may one do by mobile bank? Balance, statement, transfer, or all of it?
+N061 · Three. What can you do by mobile banking: balance, statement, transfer, or all three?
 
 > 1 C: "3. Balance · statement · transfer · all?" · H: 5 s
 
@@ -274,7 +274,7 @@ N062 · All of it.
 
 > 1 C: "All"
 
-N063 · Four. On which level of a website can one transfer money?
+N063 · Four. On which level of a bank's website can you transfer money?
 
 > 1 C: "4. Transfers: which level?" · H: 5 s
 

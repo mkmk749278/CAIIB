@@ -90,13 +90,13 @@ Techfin. The technology was there first.
 
 Fintechs sell to whom? Some directly to you and me. Business to consumer.
 
-Others you never see. They sell their machines to the banks, for checking customers, for deciding on loans. Business to business.
+Others you never see. They sell their software to banks, for checking customers and deciding on loans. Business to business.
 
 And some look like a bank, with a name, colours and an app, but no counter. The neobanks. In India they have no licence of their own. Behind each one stands a real bank.
 
 Is such a company the bank's enemy? Both. It takes customers away, and it brings some.
 
-A company sells to nineteen banks a program that reads salary slips. Is that business to consumer, or business to business? (pause 6 seconds)
+A company sells a program that reads salary slips to nineteen banks. Is that business to consumer, or business to business? (pause 6 seconds)
 
 Business to business.
 
@@ -110,7 +110,7 @@ RBI has set limits. Whoever lends, may give fifty lakh in all, on all such platf
 
 Whoever borrows, may take ten lakh in all.
 
-From one to the same other, no more than fifty thousand.
+From one lender to the same borrower, no more than fifty thousand.
 
 And for thirty-six months at the longest.
 
@@ -130,7 +130,7 @@ Several banks and factors look at it and offer him money, each with its price. H
 
 Tomorrow he has the money, a little less than six lakh. And in ninety days the company pays the bank.
 
-And if the company does not pay? Then that is the trouble of the bank, not Sudeep's. Nobody comes back to him.
+And if the company does not pay? That is the bank's problem, not Sudeep's, nobody comes back to him. This is called without recourse.
 
 Who sells there? Small and medium firms. Who buys from them? Companies, and government offices.
 
@@ -180,7 +180,7 @@ Five. What is the main gain of TReDS for a small firm? (pause 7 seconds)
 
 Money at once for its bills, without recourse.
 
-Chethan is picking up slips, so let us check three things from memory. One. Who are the four in the round of the aggregator? (pause 9 seconds)
+Chethan is picking up slips, so let us check three things from memory. One. Who are the four participants in the account aggregator system? (pause 9 seconds)
 
 The customer, the provider, the user, and the aggregator. Two. How much may one lend to one and the same borrower? (pause 6 seconds)
 

@@ -1,6 +1,6 @@
 # B04 · "Three digits" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · The credit score: scale, no history, how lending was judged before, five things that move it, good habits and warning signs, what a score cannot do; first half of the plan of B04
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.1 to B3.7 (credit scoring: concept, evolution, factors, benefits, warning signs).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Akash (delivery driver), Megha (22, first loan). Case: Kunthi Commercial Bank, Mannarkkad: Biju, Mrs Warrier.
@@ -174,7 +174,7 @@ N039 · And the fifth. If you ask six banks for a loan in one month, it looks as
 
 > 1 C: "5. NEW CREDIT, many enquiries: about 10 %"
 
-N040 · What does not count at all? Your age, your savings account, your fixed deposit, and the street in which your branch is.
+N040 · What does not count at all? Your age, your savings account, your fixed deposit, or where your branch is located.
 
 > 1 C: "NOT counted: savings · fixed deposits · investments · branch location · age"
 
@@ -192,7 +192,7 @@ N043 · Megha is afraid now to look at her own report. If I ask, will it go down
 
 > 1 C: "Does my own look hurt my score?"
 
-N044 · No. Looking at yourself is a soft enquiry. It costs nothing.
+N044 · No. Checking your own report is a soft enquiry, and it does not hurt your score.
 
 > 1 C: "SOFT enquiry: you look yourself → NO effect"
 
@@ -214,7 +214,7 @@ N048 · Rahmath has a second paper, of a customer who was refused last week. The
 
 > 1 C: "Warning signs in a report"
 
-N049 · Here, days past due. So many days late, and the number is growing.
+N049 · First, days past due, how many days past the due date a payment is late, and here the number is growing.
 
 > 1 C: "DAYS PAST DUE (DPD) rising"
 
@@ -276,7 +276,7 @@ N063 · When the loan is new, we speak of application scoring. When we watch how
 
 > 1 C: "APPLICATION scoring: at the start · BEHAVIOURAL scoring: during the loan"
 
-N064 · And with such a score, do I certainly get the loan? Now Rahmath takes off her glasses.
+N064 · And with a score like this, am I guaranteed to get the loan? Now Rahmath takes off her glasses.
 
 > 1 C: "Does a high score guarantee a loan?"
 

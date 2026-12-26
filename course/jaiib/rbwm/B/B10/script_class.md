@@ -70,7 +70,7 @@ N014 · In former times the file never left the branch. The manager knew the man
 
 > 1 C: "STAND-ALONE model: branch level, manager's judgement, relationship"
 
-N015 · Today it travels to a central office. There sits Usha, who has never seen Suresh. She judges by the same rules as with everybody.
+N015 · Today it travels to a central office, under the centralised model. There sits Usha, who has never seen Suresh. She judges by the same rules as with everybody.
 
 > 1 C: "CENTRALISED model: RETAIL LOAN PROCESSING CENTRE (RLPC)"
 
@@ -154,7 +154,7 @@ N034 · Forty-five per cent. So by this ratio, Nagesh is a little better, althou
 
 > 1 C: "47.5 % · 45 % → LOWER is better"
 
-N035 · Suresh would still have more in his purse at the end of the month, of course. A lakh and five thousand. But the ratio asks for the share, and not for the rupees.
+N035 · Suresh would still have more money in hand at the end of the month, of course. A lakh and five thousand. But the ratio asks for the share, and not for the rupees.
 
 > 1 C: "The ratio looks at the SHARE"
 
@@ -166,7 +166,7 @@ N037 · Forty per cent. Twenty-four thousand of sixty.
 
 > 1 C: "(9,000 + 15,000) ÷ 60,000 = 40 %"
 
-N038 · What is it good for? It leaves people enough to live on. A sentence said, it encourages people to borrow more. That was the wrong one.
+N038 · What is it good for? It leaves people enough to live on. In an exam question, one option said it encourages people to borrow more, and that was wrong.
 
 > 1 C: "FOIR prevents over-borrowing ("encourages borrowing" ✗)"
 
@@ -298,7 +298,7 @@ N068 · Fifty per cent.
 
 > 1 C: "50 %"
 
-N069 · Mr Arulraj, the manager, wants to pay out first and to have the papers signed next week. Which two stops has he exchanged?
+N069 · Mr Arulraj, the manager, wants to pay out first and to have the papers signed next week. Which two stops has he swapped?
 
 > 1 C: "Q2. Pay first, sign later → which two stages are exchanged?" · H: 9 s
 

@@ -168,7 +168,7 @@ N037 · What can she do there? Draw cash, put cash in, see her balance, get a sm
 
 > 1 C: "Cash OUT · cash IN · BALANCE · mini STATEMENT · TRANSFER · Aadhaar Pay in shops"
 
-N038 · Her account must be linked with her Aadhaar. And it does not have to be a bank of Lakshman's.
+N038 · Her account must be linked with her Aadhaar. And her account does not have to be with Lakshman's bank.
 
 > 1 C: "Account LINKED with Aadhaar · INTEROPERABLE: any bank"
 
@@ -194,7 +194,7 @@ N043 · Yes. Her number and her finger are enough.
 
 ## All bills in one place
 
-N044 · In the evening Gurumurthy pays his bills. Water, electricity, gas, the school. In former times, he stood in four queues.
+N044 · In the evening Gurumurthy pays his bills. Water, electricity, gas, the school. Earlier, he stood in four queues.
 
 > 1 C: "Four queues"
 
@@ -206,7 +206,7 @@ N046 · In an app, on the web, or at an agent, with cash if he likes. And he get
 
 > 1 C: "App · web · agent · one receipt"
 
-N047 · Above it stands a daughter of N-P-C-I, for the bills alone.
+N047 · Above it stands a subsidiary of N-P-C-I, called N-P-C-I Bharat Bill Pay, for bills alone.
 
 > 1 C: "Run by NPCI BHARAT BILLPAY LTD (NBBL), subsidiary of NPCI"
 

@@ -28,15 +28,15 @@ N004 · No. Not one rupee of it was in this box.
 
 ## Where the accounts live
 
-N005 · In former times Shivappa would have been right to worry. Each branch had its own machine, with its own accounts, and only that branch knew them.
+N005 · Many years ago Shivappa would have been right to worry. Each branch had its own machine with its own accounts, and only that branch could see them.
 
 > 1 C: "Before: each branch had its OWN machine and ledger"
 
-N006 · Whoever had his account in Davanagere was a stranger in Hubballi.
+N006 · If your account was in Davanagere, the branch in Hubballi could not help you.
 
 > 1 C: "Customer of ONE BRANCH"
 
-N007 · Then the banks took all these accounts, and put them together in one place. Every branch is now only a window to it.
+N007 · Then the banks moved all these accounts into one central database. Now every branch only looks into it.
 
 > 1 C: "One CENTRAL DATABASE, all branches linked to it"
 
@@ -44,7 +44,7 @@ N008 · This is core banking. The full name is core banking solution, C-B-S.
 
 > 1 C: "CORE BANKING SOLUTION (CBS)"
 
-N009 · So Shivappa can draw money in any branch, at any hour, on any machine. He is a customer of the bank, no longer of a branch.
+N009 · So Shivappa can draw money in any branch, or at any ATM, at any hour. He is a customer of the bank, and no longer of one branch.
 
 > 1 C: "ANYWHERE, ANYTIME banking · customer of the BANK"
 
@@ -56,51 +56,51 @@ N011 · A bank gives each of its forty branches a fast new computer, and each ke
 
 > 1 C: "40 branches, 40 fast machines, separate ledgers → CBS?" · H: 7 s
 
-N012 · No. It is fast, but the accounts are apart. That is only an automated branch.
+N012 · No. The computers are fast, but there is no central database. That is only branch automation.
 
 > 1 C: "No: branch automation (old), not CBS"
 
 ## Without a second hand
 
-N013 · Shivappa has a wish. Fifteen thousand to his daughter, every month.
+N013 · Core banking also makes something else possible. Shivappa wants to send fifteen thousand rupees to his daughter every month.
 
 > 1 C: "Shivappa: Rs 15,000 to his daughter"
 
-N014 · In former times, that was like the letters he used to carry. One wrote the slip, a second typed it, a third typed it again in another office.
+N014 · Earlier such an order went from hand to hand, like the letters that he used to carry. One clerk wrote the slip, a second one typed it, and a third one typed it again in another office.
 
 > 1 C: "Typed once, typed twice, typed three times"
 
-N015 · And each time someone could make a mistake. Today he types it once on his telephone, and it runs through to her account, without anybody touching it.
+N015 · And each time somebody could make a mistake. Today he types it once on his phone, and it goes into her account without anybody touching it.
 
 > 1 C: "Entered ONCE → runs to the end"
 
-N016 · From one end to the other, straight through. So the name is straight-through processing.
+N016 · It goes from one end to the other without a stop. So it is called straight-through processing, S-T-P.
 
 > 1 C: "STRAIGHT-THROUGH PROCESSING (STP): no re-keying, no hand in between"
 
-N017 · What is saved? Time, and mistakes.
+N017 · It saves time, and it avoids mistakes.
 
 > 1 C: "Fewer errors · less time"
 
-N018 · A customer fills in a form on the web. A clerk prints it, and types the figures into the bank's system. Is this straight-through?
+N018 · A customer fills in a form on the website. A clerk prints it, and types the figures into the bank's system. Is this straight-through processing?
 
 > 1 C: "Web form → printed → typed in again → STP?" · H: 6 s
 
-N019 · No. There is a hand in between.
+N019 · No. Somebody has to type it a second time.
 
 > 1 C: "No: re-keyed"
 
 ## Paper with a plug
 
-N020 · Poornima, our manager, tells a story from another bank. They scanned all the forms, all nine pages, with the same six signatures. And they called it digital.
+N020 · But technology alone does not make a process good. Poornima, our manager, tells us about another bank. It had an account opening form with nine pages and six signatures. They scanned all of it, and called it digital.
 
 > 1 C: "9 pages, 6 signatures, now scanned"
 
-N021 · What has become better? Nothing. The same way, only with a plug.
+N021 · What has become better? Nothing. It is the same slow process, only on a screen.
 
 > 1 C: "The same steps, only on a screen"
 
-N022 · You have to ask first, why nine pages at all? Why six signatures? And then build the way anew.
+N022 · First you must ask, why do we need nine pages? Why six signatures? And then you design the whole process again.
 
 > 1 C: "Ask WHY first · then design the way anew"
 
@@ -108,33 +108,33 @@ N023 · This is called business process re-engineering, B-P-R.
 
 > 1 C: "BUSINESS PROCESS RE-ENGINEERING (BPR): redesign the work, do not just automate the old steps"
 
-N024 · Opening an account took nine pages. A bank scans them. A second bank asks for the Aadhaar number, checks it at once, and needs no page at all. Which one has re-engineered?
+N024 · Opening an account took nine pages. One bank scans them. A second bank asks for the Aadhaar number, checks it online, and needs no pages at all. Which bank has re-engineered its process?
 
 > 1 C: "Bank 1 scans 9 pages · Bank 2 needs none → BPR?" · H: 7 s
 
-N025 · The second.
+N025 · The second bank.
 
 > 1 C: "Bank 2"
 
 ## Many doors, one house
 
-N026 · Shivappa begins a request for a new cheque book on his telephone, on the bus. The signal is gone.
+N026 · Now look at it from the customer's side. On the bus, Shivappa starts a request for a new cheque book on his phone. Then the signal is gone.
 
 > 1 C: "Request begun on the phone, bus, no signal"
 
-N027 · At the counter Rahmath asks him, on which page did you stop? She sees it. She goes on where he stopped.
+N027 · At the counter, Rahmath sees his request on her screen. She goes on exactly where he stopped.
 
 > 1 C: "At the branch: goes on where he STOPPED"
 
-N028 · All the doors lead into the same house. This is omni-channel.
+N028 · The app, the branch and the call centre all share the same information. This is called omni-channel banking.
 
 > 1 C: "OMNI-CHANNEL: channels know of each other"
 
-N029 · And if each door has its own house? The app knows nothing about the branch, and the branch nothing about the app. Then there are many channels, but only side by side. Multi-channel.
+N029 · And if they do not share it? The app knows nothing about the branch, and the branch knows nothing about the app. Then the bank has many channels, but they are not connected. That is multi-channel banking.
 
 > 1 C: "MULTI-CHANNEL: many channels, each in its own silo"
 
-N030 · A customer explains his trouble in the app, then on the phone, then in the branch. Each time he starts from the beginning. Which of the two is this?
+N030 · A customer explains his problem in the app, then on the phone, then in the branch. Each time he must start from the beginning. Is this omni-channel, or multi-channel?
 
 > 1 C: "Tells the story three times → omni or multi?" · H: 7 s
 
@@ -142,37 +142,37 @@ N031 · Multi-channel.
 
 > 1 C: "Multi-channel"
 
-N032 · And what makes a good app? You sign in once, for everything. With a finger or a face, if you like. You switch your own card on and off. It speaks your language, and it tells you at once when money leaves.
+N032 · And what does a good banking app offer? One login for everything, with a fingerprint or your face if you like. You can switch your card on and off, choose your language, and get an alert when money leaves.
 
 > 1 C: "Good app: single sign-on · BIOMETRIC login · card switch · many languages · instant alerts"
 
-N033 · A small question from the past keeps coming back. Which bank let people into its app with a fingerprint, in twenty fifteen? It was Bank of America.
+N033 · One small question comes back again and again. Which bank brought fingerprint login into its app in twenty fifteen? It was Bank of America.
 
 > 1 C: "Fingerprint login in the mobile app, 2015: BANK OF AMERICA (asked 5 times)"
 
 ## A bank without a door
 
-N034 · If you can do everything on the telephone, why do we still need the counter?
+N034 · If the app can do so much, why do banks want even more digital banking?
 
 > 1 C: "Digital banking: services end to end by app, web, ATM, point of sale"
 
-N035 · Digital banking is open day and night. Money moves in seconds. It reaches people who have no branch. And each payment costs the bank less.
+N035 · Because it is open day and night, money moves in seconds, and it reaches people who have no branch nearby. And each payment costs the bank less.
 
 > 1 C: "24 × 7 · INSTANT · wider INCLUSION · LOWER COST for the bank"
 
-N036 · For the customer the first of these counts most. Any time, any place.
+N036 · For the customer, the main advantage is the first one. He can bank at any time, from any place.
 
 > 1 C: "Key benefit for the customer: 24 × 7 convenience"
 
-N037 · There are banks which have no branches at all, only screens. That is virtual banking.
+N037 · Some banks have no branches at all. That is called virtual banking.
 
 > 1 C: "VIRTUAL BANKING: only electronic channels, NO branches"
 
-N038 · It saves rent, and it can be fast. But if the screen is attacked, there is no door to go to.
+N038 · It saves rent, and it can be fast. But if its system is attacked, the customer has no branch to go to.
 
 > 1 C: "Gain: low cost, reach · Danger: cyber attack, no face to face"
 
-N039 · And between the two there is something new. A small room of the bank, full of machines, where you do everything yourself, and one person stands there and helps.
+N039 · Between the two there is something new. It is a small office of the bank with machines, where you do everything yourself, and a staff member is there to help.
 
 > 1 C: "Self-service + ASSISTED service"
 
@@ -180,25 +180,25 @@ N040 · This is a digital banking unit, D-B-U. It has a fixed place, so it count
 
 > 1 C: "DIGITAL BANKING UNIT (DBU): fixed place, 24 × 7, counts as a BANKING OUTLET"
 
-N041 · Who may open one? The commercial banks with some experience in digital banking. The regional rural banks, the payments banks and the local area banks are not among them.
+N041 · Who may open one? Commercial banks with some experience in digital banking. But not regional rural banks, payments banks and local area banks.
 
 > 1 C: "Scheduled commercial banks with digital experience · NOT: RRBs, payments banks, local area banks"
 
-N042 · And an old exam question asks with what one advertises digital products. By S-M-S, by email, in the social media. A D-B-U is a place, and no advertisement.
+N042 · An old question asks how banks advertise digital products. By S-M-S, by e-mail, and on social media. A digital banking unit is a place, and not an advertisement.
 
 > 1 C: "Marketing: bulk SMS · email · social media (odd one out in the options: DBU)"
 
-N043 · In a shopping street there is a room with machines and one helper of the bank. In another town there is a bank that exists only as an app. Which is which?
+N043 · In a shopping street, a bank has a small office with machines and one helper. In another town, a bank exists only as an app. Which one is a digital banking unit, and which one is virtual banking?
 
 > 1 C: "Room with machines · bank only as an app → names?" · H: 7 s
 
-N044 · The room is a digital banking unit. The app alone is virtual banking.
+N044 · The office is the digital banking unit, and the bank that is only an app is virtual banking.
 
 > 1 C: "DBU · virtual banking"
 
 ## A face on the screen
 
-N045 · Shivappa's daughter wants an account too, but she lives far away. Must she come?
+N045 · Now a last use of technology. Shivappa's daughter wants an account too, but she lives far away. Must she come to the branch?
 
 > 1 C: "Open an account from far away?"
 
@@ -206,37 +206,37 @@ N046 · No. A bank officer calls her by video. This is the video-based customer 
 
 > 1 C: "VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)"
 
-N047 · It must be live. A film from yesterday does not count.
+N047 · The call must be live. A recorded video does not count.
 
 > 1 C: "LIVE, by an officer of the bank"
 
-N048 · Her telephone shows where she is, and she must be in India.
+N048 · The bank checks the location of her phone, because she must be in India.
 
 > 1 C: "GPS location · must be IN INDIA"
 
-N049 · She shows her PAN and her proof. The electronic PAN is enough, nobody needs it on paper.
+N049 · She shows her PAN card and her proof of address. An electronic PAN is also accepted.
 
 > 1 C: "PAN / proof · e-PAN is enough, NO printout"
 
-N050 · And everything is stored, the film as well, so that later one can look at who said what. This is the audit trail.
+N050 · And everything is saved, including the video recording, so anyone can check later who said what. This is the audit trail.
 
 > 1 C: "AUDIT TRAIL: recorded and STORED"
 
-N051 · An officer says, the call was fine, I need not keep the film. Is he right?
+N051 · An officer says, the call was fine, so I need not keep the recording. Is he right?
 
 > 1 C: "No need to keep the recording?" · H: 5 s
 
-N052 · No. The audit trail is a must.
+N052 · No. The audit trail is compulsory.
 
 > 1 C: "Wrong: audit trail is mandatory"
 
 ## Kodumur, Hundri Commercial Bank
 
-N053 · Now some practice. In Kodumur, Niharika works for Hundri Commercial Bank. Today, five people want something from her before lunch.
+N053 · Now some practice. In Kodumur, Niharika works for Hundri Commercial Bank. Today, four situations come to her desk before lunch.
 
 > 1 C: "Case: Hundri Commercial Bank, Kodumur · Niharika"
 
-N054 · A farmer has his account in Adoni, and wants to draw money here. She does it in one minute. What makes this possible?
+N054 · A farmer has his account in Adoni, and he wants to draw money here. She does it in one minute. Which system makes this possible?
 
 > 1 C: "Q1. Account in another branch, cash here → thanks to?" · H: 6 s
 
@@ -244,7 +244,7 @@ N055 · Core banking. One central database.
 
 > 1 C: "CBS"
 
-N056 · A loan request comes from the app, is checked by the system and is paid out. Nobody has typed anything twice. The name?
+N056 · A loan request comes through the app. The system checks it and pays it out, and nobody types anything twice. What is this called?
 
 > 1 C: "Q2. No hand from start to end → ?" · H: 6 s
 
@@ -252,15 +252,15 @@ N057 · Straight-through processing.
 
 > 1 C: "STP"
 
-N058 · Mr Dass, the manager, wants to scan the old loan file, all forty steps, and call it re-engineering. What does she say?
+N058 · Mr Dass, the manager, wants to scan the old loan process with all its forty steps, and call it re-engineering. Is he right?
 
 > 1 C: "Q3. 40 old steps, scanned → BPR?" · H: 6 s
 
-N059 · No. First ask which steps we need.
+N059 · No. First he must ask which of the steps are needed at all.
 
 > 1 C: "No: redesign first"
 
-N060 · And a woman wants an account by video, but she is in Dubai today. May Niharika do it?
+N060 · And a woman wants to open an account by video call, but she is in Dubai today. May Niharika do it?
 
 > 1 C: "Q4. Video identification from Dubai?" · H: 6 s
 
@@ -278,7 +278,7 @@ N063 · The core banking solution.
 
 > 1 C: "CBS"
 
-N064 · Two. All services by screen, and no branches. What is this called?
+N064 · Two. A bank offers all its services online, and has no branches. What is this called?
 
 > 1 C: "2. Only screens, no branches?" · H: 5 s
 
@@ -302,7 +302,7 @@ N069 · Bank of America.
 
 > 1 C: "Bank of America"
 
-N070 · Five. In the video identification, is an audit trail necessary?
+N070 · Five. In a video-based customer identification, is an audit trail necessary?
 
 > 1 C: "5. V-CIP: audit trail?" · H: 5 s
 
@@ -312,19 +312,19 @@ N071 · Yes.
 
 ## From memory
 
-N072 · The smoke has gone, so let us check three things from memory. One. What does it mean if a customer need not begin again when he changes from app to branch?
+N072 · The smoke has gone, so let us check three things from memory. One. A customer starts in the app and goes on in the branch, without starting again. What is this called?
 
 > 1 C: "Memory 1: goes on where he stopped?" · H: 6 s
 
-N073 · Omni-channel. Two. What must a bank ask, before it puts old steps on a screen?
+N073 · Omni-channel banking. Two. Before a bank puts an old process on a screen, what must it ask?
 
 > 1 C: "Memory 2: before automating?" · H: 6 s
 
-N074 · Whether it needs them at all. And the last one. Where did Shivappa's money live?
+N074 · Whether all the steps are needed. And the last one. Where was Shivappa's money recorded?
 
 > 1 C: "Memory 3: where were the accounts?" · H: 5 s
 
-N075 · In the central database.
+N075 · In the central database of the bank.
 
 > 1 C: "Central database"
 
@@ -332,7 +332,7 @@ N076 · Lokesh lifts the towel. The box is black, and in the middle sits a melte
 
 > 1 M: centre "B15: technology at the counter" · "CBS: one database, anywhere, anytime" · "STP: entered once, no hand" · "BPR: redesign, not scan" · "Omni (linked) and multi (silos)" · "Digital 24 × 7 · virtual: no branch · DBU: outlet, no RRB / payments bank / LAB" · "V-CIP: live, in India, audit trail"
 
-N077 · But if all accounts are in one far place, on which road do they come to us? The open internet?
+N077 · But if all the accounts are in one central place far away, how does the data travel to our branch? Over the open internet?
 
 > 1 C: "Homework: from the centre to the branch: over the open internet?"
 

@@ -74,11 +74,11 @@ Now the big question. Kavya drives, and we paid most of it. Whose car is it?
 
 It is hers. She owns it, and she has it. But we have a right to it, if she does not pay. That is hypothecation.
 
-Not a pledge, or the car would stand in our cellar. Not a mortgage either, that is for land and houses.
+Not a pledge, or the car would have to stay parked in our custody. Not a mortgage either, that is for land and houses.
 
 So that nobody buys it from her without knowing, our right is written into the registration book of the car.
 
-And the car must be fully insured, with our name in the policy. If it burns, the money comes to us first.
+And the car must have comprehensive insurance, with our bank's name noted in the policy. If it burns, the money comes to us first.
 
 A man bought a scooter with our loan, and sells it to his cousin, without a word. Where could the cousin have seen that the bank has a right to it? (pause 7 seconds)
 
@@ -106,7 +106,7 @@ The rate is higher, and the time is shorter, three to five years.
 
 Because nobody knows what the grey one has been through.
 
-In the paper, three sentences. New cars need a margin of thirty per cent. Used ones need fifty. The security is hypothecation. Which one is right? (pause 9 seconds)
+In the exam paper, you see three statements. New cars need a margin of thirty per cent. Used ones need fifty. The security is hypothecation. Which one is right? (pause 9 seconds)
 
 Only the third.
 
@@ -128,7 +128,7 @@ And how does he get the money? If it is for a thing, for example a fridge, we pa
 
 For a wedding there is no single shop. So it goes into his account.
 
-A sentence says, a personal loan is always paid into the borrower's account. What is wrong with it? (pause 6 seconds)
+Suppose an exam statement says a personal loan is always paid into the borrower's account. What is wrong with it? (pause 6 seconds)
 
 The word always. If it is possible, the bank pays the seller directly.
 

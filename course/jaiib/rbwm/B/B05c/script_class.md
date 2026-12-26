@@ -104,7 +104,7 @@ N022 · It cannot come to the counter. Its brain is the board of directors. So w
 
 > 1 C: "Its brain = BOARD OF DIRECTORS"
 
-N023 · The board resolution. In it is written, we open an account with this bank, and these two people may sign.
+N023 · The board resolution. It states that the company is opening an account with this bank, and names the two people who may sign.
 
 > 1 C: "BOARD RESOLUTION: opens the account and names who may sign"
 
@@ -314,7 +314,7 @@ N072 · The board resolution.
 
 > 1 C: "Board resolution"
 
-N073 · Two. From which total of loans on does RBI limit the current account?
+N073 · Two. From what total loan amount onwards does RBI restrict opening a current account?
 
 > 1 C: "2. Current account rule from?" · H: 6 s
 

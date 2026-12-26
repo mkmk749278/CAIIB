@@ -214,7 +214,7 @@ N048 · The loans. Accumulated losses are left out.
 
 ## Money that comes every month
 
-N049 · Chethan has an idea for more fees. Could we not take a small sum every month, like the people with the films on the phone?
+N049 · Chethan has an idea for more fees. Could we not charge a small fee every month, like movie streaming apps on the phone?
 
 > 1 C: "A monthly fee?"
 
@@ -256,7 +256,7 @@ N058 · A hundred and twenty-five. This is a price index. And what does it say? 
 
 > 1 C: "PRICE INDEX = current price ÷ base price × 100 = 125 → 25 % rise"
 
-N059 · A software cost four thousand in the base year, and six thousand now. What is the index, and how large is the rise?
+N059 · A software package cost four thousand in the base year, and six thousand now. What is the index, and what is the percentage rise?
 
 > 1 C: "4,000 → 6,000: index? rise?" · H: 16 s
 
@@ -336,7 +336,7 @@ N077 · Cost to income.
 
 > 1 C: "Cost to income"
 
-N078 · Three. A price index stands at a hundred and eight. By how many per cent have prices risen since the base year?
+N078 · Three. A price index stands at a hundred and eight. By what percentage have prices risen since the base year?
 
 > 1 C: "3. Index 108 → rise?" · H: 6 s
 

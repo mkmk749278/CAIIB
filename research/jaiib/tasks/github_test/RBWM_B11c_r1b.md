@@ -50,7 +50,7 @@ And if it does so all the same, makes it active, and sends a bill? Then it must 
 
 And it pays him a penalty. Twice the amount.
 
-Five hundred were on Thippeswamy's bill. How much must he get as a penalty? (pause 7 seconds)
+Five hundred rupees was on Thippeswamy's bill. How much must he get as a penalty? (pause 7 seconds)
 
 One thousand. And the bill itself is gone.
 
@@ -114,7 +114,7 @@ A bill of thirty thousand. With a credit card, somebody pays two thousand, and t
 
 No. He must pay all thirty thousand.
 
-Vasanthi shows her father something. In her app there is a card that does not exist. It has a number, a date, and a secret code, but no plastic.
+Vasanthi shows her father something. In her app there is a virtual card, a card with no plastic. It has a number, a date, and a secret code, but no plastic.
 
 It is only for buying on the internet. She can say, only for eight hundred rupees, and only today.
 
@@ -134,7 +134,7 @@ Now it is a secured card. If she does not pay, we have the deposit.
 
 As long as the card lives, she cannot break the deposit.
 
-And if she pays on time, she builds up a good name. In a year she may not need the net any more.
+And if she pays on time, she builds up a good name. In a year she may not need the fixed deposit as a safety net any more.
 
 Forty thousand, and our bank gives eighty per cent. What is her limit? (pause 10 seconds)
 
@@ -146,7 +146,7 @@ A farmer got a card that he had never ordered, with a bill of eight hundred. Wha
 
 Sixteen hundred rupees.
 
-A teacher used her card last in the spring of last year. The bank wants to close it today, without a word. What is missing? (pause 8 seconds)
+A teacher used her card last more than a year ago. The bank wants to close it today, without a word. What is missing? (pause 8 seconds)
 
 A message to her, and thirty days of time.
 

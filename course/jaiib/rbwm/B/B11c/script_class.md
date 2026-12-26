@@ -40,7 +40,7 @@ N007 · And it pays him a penalty. Twice the amount.
 
 > 1 C: "+ PENALTY: TWICE the amount reversed"
 
-N008 · Five hundred were on Thippeswamy's bill. How much must he get as a penalty?
+N008 · Five hundred rupees was on Thippeswamy's bill. How much must he get as a penalty?
 
 > 1 C: "Bill Rs 500 → penalty?" · H: 7 s
 
@@ -176,7 +176,7 @@ N039 · No. He must pay all thirty thousand.
 
 ## A card without plastic
 
-N040 · Vasanthi shows her father something. In her app there is a card that does not exist. It has a number, a date, and a secret code, but no plastic.
+N040 · Vasanthi shows her father something. In her app there is a virtual card, a card with no plastic. It has a number, a date, and a secret code, but no plastic.
 
 > 1 C: "VIRTUAL CARD: number, expiry date, CVV, NO plastic"
 
@@ -218,7 +218,7 @@ N049 · As long as the card lives, she cannot break the deposit.
 
 > 1 C: "Deposit cannot be broken meanwhile"
 
-N050 · And if she pays on time, she builds up a good name. In a year she may not need the net any more.
+N050 · And if she pays on time, she builds up a good name. In a year she may not need the fixed deposit as a safety net any more.
 
 > 1 C: "Builds a CREDIT SCORE"
 
@@ -244,7 +244,7 @@ N055 · Sixteen hundred rupees.
 
 > 1 C: "2 × 800 = Rs 1,600"
 
-N056 · A teacher used her card last in the spring of last year. The bank wants to close it today, without a word. What is missing?
+N056 · A teacher used her card last more than a year ago. The bank wants to close it today, without a word. What is missing?
 
 > 1 C: "Q2. Unused for over a year, closed without a word → missing?" · H: 8 s
 

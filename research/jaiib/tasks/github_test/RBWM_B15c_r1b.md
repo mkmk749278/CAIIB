@@ -36,145 +36,145 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 B15c narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-The catalogue is as thick as a brick, and it is lying open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman with a very white shirt, has already poured himself some tea. You too shall have a cup, and a chair next to Chethan.
+The catalogue is as thick as a brick, and it lies open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman in a very white shirt, has already poured himself some tea. There is a cup for you too, and a chair next to Chethan.
 
 This system does everything, says Mr Kiran. You could sign today.
 
 Last time we left this question open. A bank buys technology. What is the first step?
 
-Not the signature. And not the installation. The first step is to ask whether it is worth it at all.
+It is not the signature, and not the installation. The first step is to ask whether the bank should buy it at all.
 
-Poornima takes a sheet of paper. What do we want with it? Can it be done? What does it cost, and what does it bring?
+Poornima takes a sheet of paper. What do we need it for? Can it be done? What does it cost, and what do we gain?
 
 This is the feasibility study. It comes first.
 
-Then she asks the people who will work with it, what must it be able to do? The requirements.
+Second, she asks the people who will work with it what the system must be able to do. This is called gathering the requirements.
 
-Then it is planned and built.
+Third, the system is designed and built.
 
-And before it goes to the customers, those who will use it try it out. Rahmath, on an ordinary Tuesday.
+And before it goes to customers, the bank staff who will actually use it test it, like Rahmath on an ordinary Tuesday. This is called user acceptance testing.
 
 Only then is it installed for all.
 
-In the paper there was a sentence. Installation is the first stage of evaluation. Is it right? (pause 5 seconds)
+The paper once said, installation is the first stage of evaluating new technology. Is that right? (pause 5 seconds)
 
-No. The feasibility study is.
+No. The first stage is the feasibility study.
 
-And if you find no feasibility study among the four answers, take the next one, gathering the requirements.
+And if the feasibility study is not among the options, choose the next step, gathering the requirements.
 
-How much is it, asks Rahmath. Eight lakh, says Mr Kiran.
+Now to the money. How much is it, asks Rahmath. Eight lakh, says Mr Kiran.
 
-And after that? He drinks some tea.
+And after that, she asks? He drinks some tea.
 
-The yearly care, one lakh. The training. The next version. And in seven years someone must dispose of it.
+There is annual maintenance of one lakh, plus staff training, upgrades to the next version, and disposal after seven years.
 
-All together, over the whole life, that is the total cost of ownership.
+All these costs together, over the whole life of the system, are called the total cost of ownership.
 
-So let us reckon. One system costs eight lakh, and one lakh in each of seven years. The other costs eleven lakh, and thirty thousand a year. Which one is cheaper over seven years? (pause 14 seconds)
+Let us calculate. The first system costs eight lakh, and then one lakh every year. The second costs eleven lakh, and then thirty thousand a year. Both run for seven years. Which one is cheaper over the seven years? (pause 14 seconds)
 
-The first comes to fifteen lakh. The second to thirteen lakh ten thousand. The second is cheaper, though its price is higher.
+The first comes to fifteen lakh, the second to thirteen lakh ten thousand. So the second is cheaper, although its price is higher.
 
-For a whole bank such things are the greatest hurdle. The machines, the data centres, the protection, the people who understand it.
+For a whole bank, the high cost of machines, data centres, security and trained people is the biggest hurdle.
 
-But once it stands, each further payment costs almost nothing.
+But once the system is running, each further payment costs almost nothing.
 
-We look after everything for you, says Mr Kiran. That sounds good. And what if your company has a fire?
+Mr Kiran has another offer. We can run the whole system for you, he says. That is outsourcing. It sounds good, but what if his company has a fire?
 
-Then our app stands still too. Or someone steals our customers' names from you. Or you raise the price, and we cannot get away.
+Then our app stops as well. Or somebody steals our customers' data from his company. Or he raises the price, and we cannot easily leave.
 
-And if half the banks of the country sit with the same company, one fire hits them all. This is concentration risk.
+And if half the banks in the country use the same company, one failure hits all of them. This is concentration risk.
 
-The work may be given away. The responsibility may not. Towards RBI, the bank answers for everything.
+A bank can outsource the work, but not the responsibility. To RBI, the bank answers for everything.
 
-So check the company first, write down what it must deliver, look in from time to time, and know how to get out.
+So the bank must check the company before it signs, write down what the company must deliver, inspect it regularly, and have a plan to leave.
 
-Through a mistake of the software company, customers' data gets out. To whom does RBI turn, the company, or the bank? (pause 5 seconds)
+By a mistake of the software company, customers' data is leaked. Whom does RBI hold responsible, the company or the bank? (pause 5 seconds)
 
 The bank.
 
-Mr Kiran draws how systems can be built. Think of shelves.
+Before Poornima decides, she wants to know how the new system stores our data. You remember the two models from the beginning of our course.
 
-In one house each product has its own shelf, with its own customer cards. The deposits know nothing of the loans. That is horizontal.
+In a horizontal organisation, each product has its own system, with its own customer data. The deposit system knows nothing about the loans.
 
-In another there is a single shelf for all, and in the middle one card for each customer. That is vertical.
+In a vertical organisation, all products share one system, and there is one record for each customer.
 
-And in between there are two mixtures. Mostly own shelves, with a few common cards. Predominantly horizontal. And the reverse, predominantly vertical.
+And between them there are two mixtures. Mostly separate systems with some common data is called predominantly horizontal. Mostly common data with some separate systems is called predominantly vertical.
 
-A bank works with separate product systems, but some building blocks and some customer data are used together. Which of the four is it? (pause 7 seconds)
+A bank has separate product systems, but it shares a few parts and some customer data. Which of the four models is it? (pause 7 seconds)
 
 Predominantly horizontal.
 
-Girija comes in for change. She has a sweet shop. And while Lokesh counts coins, Poornima asks, what do we really know about her?
+And what can a bank do with such data? Girija comes in for change. She has a sweet shop. While Lokesh counts the coins, Poornima asks, what do we really know about her?
 
-A great deal, but in nine places. So the bank brings it together in one great store. The data warehouse.
+We know a lot, but it lies in nine different systems. So the bank brings it together in one large store, the data warehouse.
 
-Who she is, what she pays, how she behaves. This is what customer analytics looks at.
+Customer analytics then studies who she is, what she pays, and how she behaves.
 
-And what she tells us herself, if we ask her. Nothing sharpens the picture as much as feedback.
+It also uses what she tells us herself. Her feedback makes the picture much clearer.
 
-It asks four questions, one after another. What has happened? Her deposits have fallen. Descriptive.
+Analytics has four levels, and each one answers a question. What has happened? Her deposits have fallen. That is descriptive analytics.
 
-Why? The rent of the shop has gone up. Diagnostic.
+Why did it happen? The rent of her shop has gone up. That is diagnostic analytics.
 
-What will happen? In May she will be short of money. Predictive.
+What will happen? In May she will be short of money. That is predictive analytics.
 
-And what should we do? Offer her a small limit in April. Prescriptive.
+And what should we do? Offer her a small limit in April. That is prescriptive analytics.
 
-A program says, this customer will probably leave us in three months. Which of the four? (pause 6 seconds)
+A programme says, this customer will probably leave us within three months. Which of the four levels is that? (pause 6 seconds)
 
 Predictive.
 
-How do you find the good customers among one lakh? With three letters. R, F and M.
+Analytics can also find the best customers among one lakh. It uses three letters, R, F and M.
 
-When was she last here? How often does she come? And how much money moves? Recency, frequency, monetary value.
+R is recency, when was she here last? F is frequency, how often does she come? And M is monetary value, how much money does she bring?
 
-A customer also has a path with us. We win her, she grows, and we keep her.
+Each customer also goes through a life cycle with us. We acquire her, she grows, and we retain her.
 
-In the paper there was a fourth word beside them, termination. That one is not a stage.
+An old question put a fourth word beside them, termination. That one is not a stage.
 
-Girija has a savings account, and the bank offers her an insurance for the shop. A second thing beside the first. You remember, that is cross-selling.
+Girija has a savings account, and now the bank offers her insurance for her shop. You remember what that is called, cross-selling.
 
-With masses of data it works better. Banks see trends, they notice early who wants to go, and they find the fraud among the payments.
+With very large amounts of data, all this works even better. Banks can see trends, notice early who wants to leave, and find fraud among the payments.
 
-Yesterday a customer paid eleven times, for two lakh in all. Another came last in March. By which letter do you see first that the second one is slipping away? (pause 6 seconds)
+One customer paid eleven times yesterday, two lakh in all. Another one was last here in March. Which of the three letters shows first that the second customer is slipping away? (pause 6 seconds)
 
-R. Recency.
+R, for recency.
 
-Mr Kiran's company wants to test the new program with real customers. With real names, asks Rahmath?
+But customer data must also be protected. Mr Kiran's company wants to test the new system with real customers. With their real names, asks Rahmath?
 
-No. You change the names and numbers, so that they look real, but belong to nobody. This is data masking.
+No. The names and numbers are changed, so that they look real, but belong to nobody. This is called data masking.
 
-And Mr Kiran has one more thing on page two hundred and twelve. A book that belongs to nobody.
+And Mr Kiran has one more thing on page two hundred and twelve, called blockchain, a digital record book that belongs to nobody.
 
-Every entry hangs on the one before, like a chain, and many computers keep the same copy. Whoever changes one page must change all the pages after it, in all the copies.
+Every entry is linked to the one before it, like a chain, and many computers keep the same copy. If somebody wants to change one entry, he must change all the later ones too, in every copy.
 
-So nobody can quietly rewrite it, and all can see it. Immutable and transparent.
+So nobody can secretly change it, and everybody can see it. We say, it is immutable and transparent.
 
-Banks try it for letters of credit, for money sent across borders, for shared customer checks.
+Banks try it for letters of credit, for payments to other countries, and for sharing K-Y-C data.
 
-But it is slow with many payments, and eats power.
+But it is slow when there are many payments, and it needs a lot of electricity.
 
-Two banks want a common record of trade papers that neither can secretly change. Masking or blockchain? (pause 6 seconds)
+Two banks want a common record of trade documents that neither of them can secretly change. Do they need data masking, or blockchain? (pause 6 seconds)
 
 Blockchain.
 
-And for customers with savings, there are programs that ask a few questions, and then spread the money by themselves. Robo-advisors. Cheap, and always awake. For a difficult inheritance, one still wants a human.
+Finally, for customers with savings, banks also use robo-advisors, programs that ask a few questions and invest the money automatically. They are cheap and work round the clock, though for a complicated inheritance, you still need a human advisor.
 
 Now some practice. In Koilkuntla, Vamsi of Kundu Commercial Bank has got the task of finding a new loan program.
 
-Mrs Pinto, the manager, says, install it in one branch first, and then we will see if it makes sense. What is wrong? (pause 6 seconds)
+Mrs Pinto, the manager, says, install it in one branch first, then we will see whether we need it. What should come first? (pause 6 seconds)
 
-First comes the feasibility study.
+The feasibility study.
 
-The program costs six lakh, the yearly care fifty thousand, for five years. What does it cost over its life? (pause 9 seconds)
+The system costs six lakh, and the annual maintenance is fifty thousand, for five years. What is the total cost of ownership? (pause 9 seconds)
 
 Eight and a half lakh.
 
-The supplier wants a list of real customers, for a test. What does Vamsi give? (pause 6 seconds)
+The supplier wants a list of real customers for a test. What kind of data should Vamsi give him? (pause 6 seconds)
 
 Masked data.
 
-And the program tells him not only who may default, but also whom he should call on Monday, and with what offer. Which level of analytics is it? (pause 7 seconds)
+The system tells him not only who may stop paying, but also whom he should call on Monday, and with what offer. Which level of analytics is that? (pause 7 seconds)
 
 Prescriptive.
 
@@ -186,21 +186,21 @@ Two. Which technology makes records immutable and transparent? (pause 5 seconds)
 
 Blockchain.
 
-Three. Where do banks keep all customer data in one place? (pause 6 seconds)
+Three. Where does a bank bring all its customer data together? (pause 6 seconds)
 
-In the data warehouse.
+In a data warehouse.
 
-Four. An account holder is offered a credit card. What is this called? (pause 5 seconds)
+Four. A customer with a savings account is offered a credit card. What is this called? (pause 5 seconds)
 
 Cross-selling.
 
-Five. Who tests in user acceptance testing? (pause 5 seconds)
+Five. In user acceptance testing, who tests the system? (pause 5 seconds)
 
-The users themselves.
+The people who will use it.
 
-The tea is cold, so let us check three things from memory. One. What belongs to the total cost besides the price? (pause 7 seconds)
+The tea is cold, so let us check three things from memory. One. Besides the price, what else belongs to the total cost of ownership? (pause 7 seconds)
 
-Care, training, new versions, and the end. Two. The four levels of analytics, in order? (pause 10 seconds)
+Annual maintenance, training, upgrades, and disposal at the end. Two. The four levels of analytics, in order? (pause 10 seconds)
 
 Descriptive, diagnostic, predictive, prescriptive. And the last one. If a supplier makes a mistake, who answers to RBI? (pause 5 seconds)
 
@@ -208,6 +208,6 @@ The bank.
 
 Poornima closes the catalogue. She will not sign today. Mr Kiran finishes his tea, and asks for the recipe.
 
-Girija has got a message meanwhile. A loan in five minutes, from an app nobody knows. Who stands behind such an app?
+Meanwhile Girija has got a message. A loan in five minutes, from an app that nobody knows. Who is really behind such an app?
 
 She has read it out aloud, and the whole queue has turned round.

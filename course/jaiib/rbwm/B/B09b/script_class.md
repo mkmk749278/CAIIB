@@ -66,7 +66,7 @@ N013 · Then the books, instruments, a computer. But not more than twenty per ce
 
 > 1 C: "BOOKS, equipment, computer, uniforms: up to 20 % of the total tuition fee"
 
-N014 · And the deposit that the college keeps until the end, up to ten per cent.
+N014 · And the caution deposit that the college keeps until the end, up to ten per cent.
 
 > 1 C: "CAUTION DEPOSIT: up to 10 % of the tuition fee"
 
@@ -78,7 +78,7 @@ N016 · One lakh twenty thousand.
 
 > 1 C: "Rs 1.2 lakh"
 
-N017 · A list says, tuition, books, and the loan does not cover a room outside the college. What is wrong in it?
+N017 · An exam option says the loan covers tuition and books, but not a room outside the college. What is wrong with it?
 
 > 1 C: ""Room outside the college: not covered" → ?" · H: 6 s
 
@@ -138,7 +138,7 @@ N030 · In old papers, there is a step in between. From four to seven and a half
 
 > 1 C: "Old: above Rs 4 up to 7.5 LAKH a THIRD-PARTY GUARANTEE (asked 13 times)"
 
-N031 · And above seven and a half lakh? Then the bank wants something in its hand, land, a deposit, a house.
+N031 · And above seven and a half lakh? Then the bank wants tangible collateral, land, a deposit, or a house.
 
 > 1 C: "Above Rs 7.5 LAKH: TANGIBLE COLLATERAL + parents"
 
@@ -150,7 +150,7 @@ N033 · Sowmya needs more than seven and a half lakh. But her college is on a sp
 
 > 1 C: "Another road, soon"
 
-N034 · One student takes four lakh, one seven lakh, and one twelve lakh. Who of them needs a security that can be touched?
+N034 · One student takes four lakh, one seven lakh, and one twelve lakh. Which of them needs tangible collateral?
 
 > 1 C: "4 lakh · 7 lakh · 12 lakh: who needs collateral?" · H: 8 s
 
@@ -278,7 +278,7 @@ N063 · And if a student falls ill before the last examination?
 
 > 1 C: "Student ill before the final exam"
 
-N064 · Then the bank does not run away with a red pencil. It looks at the reason, and gives more time.
+N064 · Then the bank does not immediately cancel or recall the loan. It looks at the reason, and gives more time.
 
 > 1 C: "Genuine reason → EXTEND the period"
 

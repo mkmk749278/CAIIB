@@ -38,7 +38,7 @@ B08b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 A goat is looking at us, and we are standing in a field outside Davanagere, in good shoes. Rahmath from the loan desk has a camera, and Chethan has mud up to his ankles. Walk on the stones, please.
 
-Here the house of Basavanna will stand, with eleven windows. Thirty-two lakh are sanctioned. Do we give him everything today?
+Here the house of Basavanna will stand, with eleven windows. Thirty-two lakh is sanctioned. Do we give him everything today?
 
 Look around you. If we did, we would have lent thirty-two lakh on a goat.
 
@@ -92,7 +92,7 @@ Chethan asks, he is young, and will earn more later. Can we begin with small ins
 
 Low at first, and higher every few years. The step-up plan.
 
-And if somebody will retire in eight years? The other way round. High now, low later.
+And if somebody will retire in eight years? The other way round, high now, low later, called the step-down plan.
 
 A teacher of twenty-six, a clerk of fifty-four. Whom do we offer step-up, and whom step-down? (pause 8 seconds)
 
@@ -116,7 +116,7 @@ A good customer comes. The bank opposite is cheaper, I am leaving, he says. He h
 
 Lower his rate, by its own policy, and keep him.
 
-Because we cannot even hold him with a fine. If a person has a floating loan, not for business, closing it early costs him nothing.
+Because we cannot even hold him with a prepayment penalty. If a person has a floating loan, not for business, closing it early costs him nothing.
 
 No matter where the money comes from, and no matter after how many months.
 
@@ -126,7 +126,7 @@ Nothing.
 
 One day it is paid, all of it. Then he wants his papers back. The sale deed, and everything else that lies in our safe.
 
-Within thirty days. And the note at the registrar's office, that the house belongs to a loan, we must remove as well.
+Within thirty days. And the mortgage charge at the registrar's office must be removed as well.
 
 The last instalment was paid on the second of May. On the tenth of June the deed still lies with the bank. Is that in order? (pause 6 seconds)
 

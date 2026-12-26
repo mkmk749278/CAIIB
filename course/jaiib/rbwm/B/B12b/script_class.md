@@ -104,7 +104,7 @@ N022 · At those of other banks, three times in the large metro cities, and five
 
 > 1 C: "OTHER banks: 3 in METRO cities · 5 elsewhere"
 
-N023 · But together not more than five. Three plus five does not make eight.
+N023 · At other banks, metro and non-metro together cannot cross five. Three plus five does not make eight.
 
 > 1 C: "Together at most 5 (not 3 + 5)"
 
@@ -226,7 +226,7 @@ N051 · The technique is called near field communication, N-F-C. It works over a
 
 > 1 C: "NEAR FIELD COMMUNICATION (NFC): short range"
 
-N052 · And now the number. Up to five thousand rupees, without the secret number.
+N052 · And now the number. Up to five thousand rupees, without entering your PIN.
 
 > 1 C: "CONTACTLESS without PIN: up to Rs 5,000 a payment"
 
@@ -238,11 +238,11 @@ N054 · Only in shops. Never at the cash machine, and never on the internet.
 
 > 1 C: "Only at a SHOP's machine · not ATM · not online"
 
-N055 · Nobody may force you to it. If you would rather put in the card and type the number, the shop must accept it.
+N055 · Nobody can force you to use tap and pay. If you would rather put in the card and type the number, the shop must accept it.
 
 > 1 C: "Contactless is a CHOICE"
 
-N056 · And when the card is new, the beep is asleep. A new card can only do two things, cash and shops, in India, with contact.
+N056 · And when a card is new, tap and pay is switched off. It only works at ATMs and shops in India when you insert the card.
 
 > 1 C: "NEW card: only DOMESTIC, CONTACT use at ATMs and shops"
 

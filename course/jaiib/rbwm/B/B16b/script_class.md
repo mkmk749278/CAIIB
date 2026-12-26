@@ -124,7 +124,7 @@ N027 · Fintechs sell to whom? Some directly to you and me. Business to consumer
 
 > 1 C: "B2C: apps for people: payments, loans, investments, insurance"
 
-N028 · Others you never see. They sell their machines to the banks, for checking customers, for deciding on loans. Business to business.
+N028 · Others you never see. They sell their software to banks, for checking customers and deciding on loans. Business to business.
 
 > 1 C: "B2B: tools sold to banks and companies"
 
@@ -136,7 +136,7 @@ N030 · Is such a company the bank's enemy? Both. It takes customers away, and i
 
 > 1 C: "To banks: COMPETITOR and PARTNER"
 
-N031 · A company sells to nineteen banks a program that reads salary slips. Is that business to consumer, or business to business?
+N031 · A company sells a program that reads salary slips to nineteen banks. Is that business to consumer, or business to business?
 
 > 1 C: "Program sold to 19 banks → B2C or B2B?" · H: 6 s
 
@@ -166,7 +166,7 @@ N037 · Whoever borrows, may take ten lakh in all.
 
 > 1 C: "BORROWER: Rs 10 LAKH in all"
 
-N038 · From one to the same other, no more than fifty thousand.
+N038 · From one lender to the same borrower, no more than fifty thousand.
 
 > 1 C: "One lender → one borrower: Rs 50,000"
 
@@ -208,7 +208,7 @@ N047 · Tomorrow he has the money, a little less than six lakh. And in ninety da
 
 > 1 C: "3. Seller paid now, less discount · buyer pays the financier later"
 
-N048 · And if the company does not pay? Then that is the trouble of the bank, not Sudeep's. Nobody comes back to him.
+N048 · And if the company does not pay? That is the bank's problem, not Sudeep's, nobody comes back to him. This is called without recourse.
 
 > 1 C: "WITHOUT RECOURSE to the seller"
 
@@ -314,7 +314,7 @@ N072 · Money at once for its bills, without recourse.
 
 ## From memory
 
-N073 · Chethan is picking up slips, so let us check three things from memory. One. Who are the four in the round of the aggregator?
+N073 · Chethan is picking up slips, so let us check three things from memory. One. Who are the four participants in the account aggregator system?
 
 > 1 C: "Memory 1: four parties?" · H: 9 s
 

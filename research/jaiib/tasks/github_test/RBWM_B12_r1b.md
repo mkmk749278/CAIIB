@@ -102,7 +102,7 @@ In past papers there were false numbers, fifty thousand, five thousand. The righ
 
 And how do you fill it? By U-P-I, by card, or with cash. But cash only up to fifty thousand a month.
 
-And your wallet must be able to talk with the others. By U-P-I, or by the card network.
+And your wallet must work with other wallets too, called interoperability, through U-P-I or the card network.
 
 How long does it live? At least one year. We count from the last time that you filled it.
 
@@ -116,9 +116,9 @@ Until June of the next year.
 
 For Harsha's birthday, his aunt buys a gift card. Up to ten thousand rupees may be on it.
 
-When it is empty, it is empty. You cannot fill it again.
+When it is empty, it is empty. You cannot reload it.
 
-And you cannot make cash from it. The issuer must know who bought it, but not who gets it.
+And you cannot withdraw cash from it. The issuer must know who bought it, but not who gets it.
 
 Harsha would like to have five hundred rupees of it in notes. Is that possible? (pause 5 seconds)
 
@@ -200,7 +200,7 @@ Ten thousand.
 
 The bus has reached the last stop, so let us check three things from memory. One. Who are the four parties? (pause 10 seconds)
 
-Issuer, holder, merchant, network. Two. For how long is an instrument valid at the least, after the last filling? (pause 5 seconds)
+Issuer, holder, merchant, network. Two. For how long is an instrument valid at the least, after the last loading? (pause 5 seconds)
 
 One year. And the last one. Which instrument is not regulated by RBI? (pause 5 seconds)
 

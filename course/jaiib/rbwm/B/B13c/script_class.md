@@ -44,7 +44,7 @@ N008 · A small program that is built into the phone. And one that works with a 
 
 > 1 C: "3. App in the feature phone · 4. PROXIMITY SOUND"
 
-N009 · Scanning a square does not belong to it. For that you need a camera and an app.
+N009 · Scanning a QR code does not belong to it. For that you need a camera and an app.
 
 > 1 C: "NOT: scanning a QR code · smartphone app"
 
@@ -142,7 +142,7 @@ N031 · Rahmath takes a note out of her purse, and then she shows a picture in h
 
 > 1 C: "The DIGITAL RUPEE (e₹)"
 
-N032 · Not money in a bank. It is cash, only without paper. RBI issues it, and it is worth the same.
+N032 · Not money in a bank. It is Central Bank Digital Currency, C-B-D-C, cash without paper, issued by RBI and worth the same.
 
 > 1 C: "CENTRAL BANK DIGITAL CURRENCY (CBDC): issued by RBI, legal tender, same value as cash"
 
@@ -194,7 +194,7 @@ N043 · On the way back in the bus, Chethan asks, and how do the others do it?
 
 > 1 C: "How do others do it?"
 
-N044 · In America, the central bank opened a road in the summer of twenty twenty-three, that is always open, day and night. FedNow.
+N044 · In America, the Federal Reserve opened a road in mid twenty twenty-three that is always open, day and night. FedNow.
 
 > 1 C: "USA: FEDNOW, July 2023, Federal Reserve, instant, 24 × 7"
 
@@ -220,7 +220,7 @@ N049 · And are we good, or do we only think so? RBI has measured it, twice.
 
 > 1 C: "BENCHMARKING India's payment systems: RBI, 2019 and 2022"
 
-N050 · It compared us with twenty other countries, by forty signs. In twenty-five of them we were a leader, or strong.
+N050 · It compared us with twenty other countries, on forty indicators. In twenty-five of them we were a leader, or strong.
 
 > 1 C: "2022: 21 countries, 40 indicators · LEADER or STRONG in 25"
 

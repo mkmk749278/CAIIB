@@ -50,7 +50,7 @@ So it takes a part at the place where the money comes from. We are the source, a
 
 It is not an extra tax. It is an advance. We hand it to the government, in the name of the customer.
 
-And it holds for all, people, families, firms and companies. In one question it says, only for people. That was the wrong sentence.
+And it holds for all, people, families, firms and companies. In one exam question, an option said it applies only to individuals, and that was wrong.
 
 A bank deducts four thousand rupees from the interest of a shopkeeper. To whom do these four thousand belong in the end, to the bank? (pause 5 seconds)
 
@@ -84,13 +84,13 @@ He looks at his paper. There it says twelve thousand. Why?
 
 Because he never gave us his PAN. Without this number, it is twenty per cent. This has been asked fourteen times.
 
-He turns red, and takes the card out of his purse. It had been behind a photograph for two years.
+He turns red, and takes the card out of his wallet. It had been behind a photograph for two years.
 
 A teacher of fifty has eighty thousand of interest, with PAN. A trader of sixty-five has one lakh twenty thousand, without PAN. How much is deducted from each? (pause 20 seconds)
 
 Eight thousand from the teacher. Twenty-four thousand from the trader.
 
-A sentence says, senior citizens never have any tax deducted. True? (pause 5 seconds)
+Suppose an exam statement says senior citizens never have any tax deducted. True? (pause 5 seconds)
 
 No. Above one lakh they do.
 
@@ -144,7 +144,7 @@ If we are late, we pay from our own pocket. One and a half per cent for every mo
 
 And if we forgot to deduct at all? Then it is one per cent a month.
 
-A bank deducted one lakh in June, and paid it so late that three months had begun. How much interest must it pay? (pause 14 seconds)
+A bank deducted one lakh in June, and paid it late, stretching into the third month. How much interest must it pay? (pause 14 seconds)
 
 Four thousand five hundred rupees.
 

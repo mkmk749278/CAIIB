@@ -110,7 +110,7 @@ This is the Aadhaar enabled payment system, AePS. Made by N-P-C-I, and led by th
 
 What can she do there? Draw cash, put cash in, see her balance, get a small statement, and send money.
 
-Her account must be linked with her Aadhaar. And it does not have to be a bank of Lakshman's.
+Her account must be linked with her Aadhaar. And her account does not have to be with Lakshman's bank.
 
 RBI looks closely at people like Lakshman. If he does nothing for three months, his papers are checked anew.
 
@@ -122,13 +122,13 @@ Honnamma has forgotten her passbook, and never had a card. Can she still draw fi
 
 Yes. Her number and her finger are enough.
 
-In the evening Gurumurthy pays his bills. Water, electricity, gas, the school. In former times, he stood in four queues.
+In the evening Gurumurthy pays his bills. Water, electricity, gas, the school. Earlier, he stood in four queues.
 
 Today there is one place for all. The Bharat bill payment system.
 
 In an app, on the web, or at an agent, with cash if he likes. And he gets a receipt at once.
 
-Above it stands a daughter of N-P-C-I, for the bills alone.
+Above it stands a subsidiary of N-P-C-I, called N-P-C-I Bharat Bill Pay, for bills alone.
 
 It settles between all, and it guarantees that the money arrives.
 

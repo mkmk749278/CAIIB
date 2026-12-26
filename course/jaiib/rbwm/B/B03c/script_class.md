@@ -230,7 +230,7 @@ N052 · Now Poornima draws a second line, with three rules. First, you may offer
 
 > 1 C: "Offer, never force"
 
-N053 · No insurance, no loan. This sentence is forbidden. The customer decides freely.
+N053 · Saying no insurance, no loan is strictly forbidden. The customer decides freely.
 
 > 1 C: ""No insurance, no loan" ✗ · purchase must be VOLUNTARY"
 
@@ -264,7 +264,7 @@ N060 · Now some practice. The next strong room is in Manjeri. There Shihab carr
 
 > 1 C: "Case: Kadalundi Commercial Bank, Manjeri · Shihab"
 
-N061 · A fire in the strong room. A customer paid two thousand five hundred a year. He had gold for nine lakh in it. How much must the bank pay at the most?
+N061 · A fire breaks out in the strong room. A customer paid two thousand five hundred a year, and he had gold worth nine lakh in it. How much must the bank pay at the most?
 
 > 1 C: "Q1. Rent Rs 2,500 a year, gold Rs 9 lakh, fire → ?" · H: 13 s
 
@@ -330,7 +330,7 @@ N076 · Two thousand rupees.
 
 > 1 C: "Rs 2,000"
 
-N077 · Five. In agency business, who bears the risk of the product, the bank or not?
+N077 · Five. In agency business, does the bank bear the risk of the product, or not?
 
 > 1 C: "5. Agency business: does the bank bear risk?" · H: 5 s
 

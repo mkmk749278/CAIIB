@@ -62,7 +62,7 @@ N012 · Zeenath puts four boxes on the table, each a little bigger than the one 
 
 > 1 C: "Levitt's FOUR LEVELS"
 
-N013 · In the smallest box is the bare thing itself. A piece of soap without a name, that makes clean. This is the generic product. The core.
+N013 · In the smallest box is the bare thing itself. A plain piece of soap without a brand name, just to clean. This is the generic product. The core.
 
 > 1 C: "1. GENERIC product (core): the bare thing, no name"
 
@@ -90,7 +90,7 @@ N019 · Augmented means, made larger. In the book it says, unsolicited value-add
 
 > 1 C: "AUGMENTED = UNSOLICITED, value-added features"
 
-N020 · With us, a boy who collects the cheque at the customer's door, free of charge. A lounge at the airport. An officer of one's own.
+N020 · With us, free doorstep cheque collection, a lounge at the airport, or a dedicated relationship manager.
 
 > 1 C: "DOORSTEP cheque collection · airport LOUNGE · relationship manager = AUGMENTED"
 
@@ -110,11 +110,11 @@ N024 · And the fourth box is empty. Zeenath says, for what I do not know yet. A
 
 > 1 C: "4. POTENTIAL product: all that it may BECOME"
 
-N025 · Cash from the machine without a card, with the finger only. Paying by voice. Or a program that knows your need before you do.
+N025 · Cash from the ATM without a card, using just your fingerprint. Paying by voice. Or a program that knows your need before you do.
 
 > 1 C: "Cardless, biometric ATM · voice payment · AI-driven banking = POTENTIAL"
 
-N026 · But one thing to think about. The boxes move. Internet banking was a present twenty years ago. Today everybody expects it.
+N026 · But one thing to remember. The boxes shift over time. Internet banking was a bonus extra twenty years ago. Today everybody expects it.
 
 > 1 C: "Yesterday's AUGMENTED = today's EXPECTED (internet banking)"
 
