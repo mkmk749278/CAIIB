@@ -14,41 +14,41 @@ N001 · Purushottam has sold a flat, and he is in a splendid mood. He has brough
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · What does one pay on such a gain? We closed our last class with this question.
+N002 · How much tax does he pay on such a gain? We closed our last class with this question.
 
 > 1 C: "Homework: sold a flat at a profit: what does one pay?"
 
-N003 · It depends on what one has sold. And on how long one has had it.
+N003 · It depends on two things. What did he sell, and how long did he hold it?
 
 > 1 C: "1. WHAT was sold? · 2. HOW LONG was it held?"
 
 ## What counts at all?
 
-N004 · Not everything that one sells brings a capital gain. It must be a capital asset.
+N004 · First, what did he sell? A capital gain comes only from the sale of a capital asset.
 
 > 1 C: "CAPITAL ASSET"
 
-N005 · A house, land, shares, a patent, jewellery. All these count.
+N005 · A house, land, shares, a patent, jewellery and paintings are capital assets.
 
 > 1 C: "YES: house, LAND, shares, PATENT, JEWELLERY, paintings"
 
-N006 · What does not? What a dealer has on his shelf to sell. That is business.
+N006 · The goods of a trader are not. They are his stock-in-trade, and the profit on them is business income.
 
 > 1 C: "NO: STOCK-IN-TRADE, raw materials"
 
-N007 · What one uses oneself. The shirt, the sofa, the scooter.
+N007 · Personal things are not capital assets either. A shirt, a sofa, a scooter.
 
 > 1 C: "NO: PERSONAL things: clothes, furniture"
 
-N008 · But gold and pictures count, even if one wears them, or looks at them.
+N008 · But jewellery and paintings count, even if you wear them or hang them on your wall.
 
 > 1 C: "but jewellery, art: YES"
 
-N009 · And a field in the village does not count.
+N009 · Agricultural land in a village is not a capital asset. Agricultural land in a town is.
 
 > 1 C: "NO: RURAL farm land · URBAN farm land: YES"
 
-N010 · And money in the bank is no such thing either.
+N010 · And cash, or money in the bank, is not one either.
 
 > 1 C: "NO: cash, bank balance"
 
@@ -62,57 +62,57 @@ N012 · The necklace.
 
 ## Twelve or twenty-four
 
-N013 · Now, how long? One wants to know whether it was a long-term gain, or a short-term one.
+N013 · Second, how long did he hold it? That decides whether the gain is long-term or short-term.
 
 > 1 C: "LONG-TERM or SHORT-TERM? (asked 14 times)"
 
-N014 · There are only two numbers left today. For what is traded on the stock exchange, twelve months.
+N014 · Today there are only two limits. For listed shares, equity mutual funds and zero coupon bonds, it is twelve months.
 
 > 1 C: "12 MONTHS: LISTED shares, equity FUNDS, ZERO COUPON bonds"
 
-N015 · And for everything else, twenty-four.
+N015 · For everything else, a house, land, gold, unlisted shares, it is twenty-four months.
 
 > 1 C: "24 MONTHS: house, land, GOLD, UNLISTED shares, all else"
 
-N016 · More than that is long. That, or less, is short.
+N016 · If you held it for longer than the limit, the gain is long-term. If not, it is short-term.
 
 > 1 C: "MORE than that = long-term"
 
-N017 · Gold for eighteen months. Listed shares for eighteen months. Which one is long-term?
+N017 · One man held gold for eighteen months. Another held listed shares for eighteen months. Which of the two has a long-term gain?
 
 > 1 C: "Gold 18 months · listed shares 18 months → long-term?" · H: 7 s
 
-N018 · The shares.
+N018 · The one with the listed shares.
 
 > 1 C: "Listed shares"
 
-N019 · And a case from the paper. A flat in Mumbai. Bought in June twenty twenty-two, and sold in March twenty twenty-four.
+N019 · And a case from the paper. A flat in Mumbai was bought in June twenty twenty-two, and sold in March twenty twenty-four.
 
 > 1 C: "Flat: bought 1 June 2022, sold 15 March 2024"
 
-N020 · Long, or short?
+N020 · Is that gain long-term, or short-term?
 
 > 1 C: "Long or short?" · H: 7 s
 
-N021 · Short. That is not quite twenty-two months.
+N021 · Short-term. It is less than twenty-two months.
 
 > 1 C: "Short-term: 21½ months"
 
 ## How one reckons
 
-N022 · How large is the gain? One takes what one got for it.
+N022 · Now, how do we calculate the gain? We start with the sale price.
 
 > 1 C: "SALE PRICE"
 
-N023 · One takes off the broker, what one paid for it, and what one has built on.
+N023 · We subtract the costs of selling, like the broker's fee. Then the purchase price, and the cost of any improvements.
 
 > 1 C: "− selling costs − COST − IMPROVEMENTS"
 
-N024 · Purushottam bought in the year twenty twenty, for forty lakh. He sold in August twenty twenty-six for sixty-five. And the broker took one lakh.
+N024 · Purushottam bought his flat in twenty twenty for forty lakh. He sold it in August twenty twenty-six for sixty-five lakh, and paid one lakh to the broker.
 
 > 1 C: "Bought 2020: 40 · sold August 2026: 65 · broker 1 (lakh)"
 
-N025 · How large is his gain?
+N025 · How much is his capital gain?
 
 > 1 C: "65 − 1 − 40 = ?" · H: 9 s
 
@@ -120,229 +120,229 @@ N026 · Twenty-four lakh.
 
 > 1 C: "Rs 24 lakh"
 
-N027 · He had it for about six years. So it is long-term.
+N027 · He held the flat for about six years, so the gain is long-term.
 
 > 1 C: "Over 24 months → LONG-TERM"
 
-N028 · And what does he pay? Twelve and a half per cent. That is an eighth.
+N028 · The rate for a long-term gain is twelve and a half per cent. That is one eighth.
 
 > 1 C: "Long-term: 12.5 % = one eighth"
 
-N029 · Three lakh. And with the cess, three lakh twelve thousand.
+N029 · So his tax is three lakh rupees. With the four per cent cess it is three lakh twelve thousand.
 
 > 1 C: "Rs 3,00,000 + 4 % = Rs 3,12,000"
 
-N030 · On your calculator, twenty-four lakh, divided by eight.
+N030 · On your calculator, type twenty-four lakh, divided by eight.
 
 > 1 C: "Keys: 24,00,000 ÷ 8 ="
 
 ## The rates
 
-N031 · Let us put the rates in order. Long-term, always twelve and a half.
+N031 · Let us put all the rates in order. A long-term gain is taxed at twelve and a half per cent.
 
 > 1 C: "LONG-TERM: 12.5 %, NO indexation"
 
-N032 · But with shares from the exchange, and with equity funds, the first one lakh twenty-five thousand a year is free.
+N032 · For listed shares and equity funds, the first one lakh twenty-five thousand rupees of long-term gain in a year is free.
 
 > 1 C: "Listed shares, equity funds: first Rs 1.25 LAKH a year FREE"
 
-N033 · Short-term with such shares, twenty per cent.
+N033 · A short-term gain on listed shares and equity funds is taxed at twenty per cent.
 
 > 1 C: "SHORT-TERM, listed shares, equity funds: 20 %"
 
-N034 · And short-term with everything else? Then it goes onto the staircase, like a wage.
+N034 · And a short-term gain on anything else is added to your income, and taxed at your slab rate.
 
 > 1 C: "SHORT-TERM, all else: your SLAB rate"
 
-N035 · Somebody made two lakh with listed shares, in two years. On how much does he pay?
+N035 · A man held listed shares for two years, and he gained two lakh rupees. On how much of it does he pay tax?
 
 > 1 C: "Listed shares, held 2 years, gain Rs 2 lakh → taxed on?" · H: 8 s
 
-N036 · On seventy-five thousand.
+N036 · On seventy-five thousand. One lakh twenty-five thousand is free.
 
 > 1 C: "2.00 − 1.25 = Rs 75,000"
 
-N037 · And how much is that?
+N037 · And at twelve and a half per cent, how much tax is that?
 
 > 1 C: "12.5 % of 75,000 = ?" · H: 8 s
 
-N038 · Nine thousand three hundred and seventy-five.
+N038 · Nine thousand three hundred and seventy-five rupees, before the cess.
 
 > 1 C: "Rs 9,375 (+ cess)"
 
-N039 · And someone else made one lakh with such shares in five months?
+N039 · A woman sold listed shares after five months, and she gained one lakh rupees. How much tax does she pay?
 
 > 1 C: "Listed shares, 5 months, gain Rs 1 lakh → tax?" · H: 7 s
 
-N040 · Twenty thousand. For the short ones there is nothing free.
+N040 · Twenty thousand rupees. For a short-term gain there is no free amount.
 
 > 1 C: "20 % = Rs 20,000"
 
-N041 · In old books you will find ten and fifteen per cent, and one lakh free. That was so until July twenty twenty-four.
+N041 · In old books you will find ten per cent for long-term, fifteen per cent for short-term, and one lakh free. That was the rule until July twenty twenty-four.
 
 > 1 C: "OLD (before 23 July 2024): 10 % above Rs 1 lakh · short 15 %"
 
 ## The index
 
-N042 · And now the word which has been asked more often than any other here. Indexation.
+N042 · And now the word that is asked more often than any other in this chapter, indexation.
 
 > 1 C: "INDEXATION (asked 31 times)"
 
-N043 · Forty lakh in twenty twenty was worth more than forty lakh today. So one said, let us raise the old price, as prices have risen.
+N043 · Forty lakh rupees in twenty twenty could buy more than forty lakh today. So the old law allowed you to raise your old cost, because prices had risen.
 
 > 1 C: "Raise the OLD COST by inflation"
 
-N044 · For this there is a number for each year. The cost inflation index. It began in two thousand one, with a hundred.
+N044 · For that there is an index number for every year, the Cost Inflation Index. It starts with one hundred in the year two thousand one to two.
 
 > 1 C: "COST INFLATION INDEX (CII): 2001-02 = 100"
 
-N045 · One takes the cost, times the number of the year of sale, divided by the number of the year of purchase.
+N045 · You multiply the cost by the index of the year of sale, and divide by the index of the year of purchase. The result is the indexed cost.
 
 > 1 C: "INDEXED COST = cost × index of SALE year ÷ index of PURCHASE year"
 
-N046 · Bought for ten lakh, when the index was one hundred and sixty-seven. Sold when it was three hundred and forty-eight. What is the raised cost?
+N046 · A plot was bought for ten lakh, when the index was one hundred and sixty-seven. It was sold when the index was three hundred and forty-eight. What is the indexed cost?
 
 > 1 C: "10,00,000 × 348 ÷ 167 = ?" · H: 14 s
 
-N047 · About twenty lakh eighty-four thousand.
+N047 · About twenty lakh eighty-four thousand rupees.
 
 > 1 C: "Rs 20,83,832"
 
-N048 · So the gain becomes smaller, and the tax, too.
+N048 · A higher cost means a smaller gain, and less tax.
 
 > 1 C: "Smaller gain, less tax"
 
-N049 · But this is over. Since the twenty-third of July twenty twenty-four one no longer raises. Instead the rate is only twelve and a half.
+N049 · But since the twenty-third of July twenty twenty-four, indexation is gone. Instead, the rate has come down from twenty per cent to twelve and a half.
 
 > 1 C: "Since 23 JULY 2024: indexation GONE, rate 12.5 % (old: 20 % with indexation)"
 
-N050 · With one exception. Land and houses, bought before that day, by a person who lives here.
+N050 · There is one exception. Land or a building, bought before that day, by a person who is resident in India.
 
 > 1 C: "EXCEPTION: LAND, BUILDING bought BEFORE 23 July 2024, RESIDENT person or HUF"
 
-N051 · He may choose. Twelve and a half on the plain gain, or twenty on the raised one. Whichever is less.
+N051 · This person may calculate both ways, and pay the lower tax. Twelve and a half per cent without indexation, or twenty per cent with it.
 
 > 1 C: "LOWER of: 12.5 % plain · 20 % with indexation"
 
-N052 · Purushottam's plain tax was three lakh. With the index, the gain would be fifteen lakh, say. What is twenty per cent of that, and which does he take?
+N052 · Purushottam's tax without indexation was three lakh. Suppose that with indexation his gain is only fifteen lakh. How much is twenty per cent of that?
 
 > 1 C: "20 % of 15 lakh = ? · or 3 lakh → which?" · H: 10 s
 
-N053 · Three lakh, too. Then it makes no difference to him.
+N053 · Also three lakh. So for him it makes no difference.
 
 > 1 C: "Rs 3 lakh: the same"
 
-N054 · And if he had bought in twenty twenty-five, could he choose?
+N054 · And if he had bought the flat in twenty twenty-five, could he use indexation?
 
 > 1 C: "Bought in 2025 → choice?" · H: 5 s
 
-N055 · No.
+N055 · No. Only for land and buildings bought before the twenty-third of July twenty twenty-four.
 
 > 1 C: "No: 12.5 % only"
 
 ## What one has inherited
 
-N056 · A woman inherits her father's house, and sells it after five months. Short-term?
+N056 · Now a special case. A woman inherits her father's house, and sells it after five months. Is her gain short-term?
 
 > 1 C: "Inherited, sold after 5 months → short-term?"
 
-N057 · No. The years of her father count too. He had it for thirty.
+N057 · No. Her father's years are added to hers. He owned the house for thirty years, so it is long-term.
 
 > 1 C: "Previous owner's years are ADDED → LONG-TERM"
 
-N058 · And his price is taken as the cost.
+N058 · And her cost is the price that her father once paid.
 
 > 1 C: "Cost = what the previous owner paid"
 
-N059 · On the day when she inherited, nothing was due. Only now, when she sells.
+N059 · On the day when she inherited it, she paid no tax. The tax comes only when she sells.
 
 > 1 C: "Inheriting: no tax · selling: tax"
 
-N060 · And one more thing. Somebody makes a shop out of what he owns. A collector begins to deal with his paintings.
+N060 · One more case. Somebody turns his own asset into stock for a business. A collector, for example, starts to deal in his paintings.
 
 > 1 C: "Asset turned into STOCK of a business"
 
-N061 · Then he pays the capital gain. But only in the year when he sells the picture.
+N061 · Then there is a capital gain too, but it is taxed only in the year in which he sells the painting.
 
 > 1 C: "Gain taxed in the year of actual SALE"
 
-N062 · A son inherits land which his mother had bought twenty years ago, and sells it after a month. Long, or short?
+N062 · A mother owned a plot for twenty years. Her son inherits it, and sells it after one month. Is his gain long-term, or short-term?
 
 > 1 C: "Mother held 20 years, son 1 month → ?" · H: 6 s
 
-N063 · Long.
+N063 · Long-term.
 
 > 1 C: "Long-term"
 
 ## Sangareddy, Haldi Commercial Bank
 
-N064 · Now some practice. In Sangareddy, Tejasvi of Haldi Commercial Bank has a customer who has sold all sorts of things this year.
+N064 · Now some practice. In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax.
 
 > 1 C: "Case: Haldi Commercial Bank, Sangareddy · Tejasvi"
 
-N065 · Gold, after three years, with a gain of eight lakh. How much, without the cess?
+N065 · He sold gold after three years, with a gain of eight lakh. How much tax is that, before the cess?
 
 > 1 C: "Q1. Gold, 3 years, gain Rs 8 lakh → tax?" · H: 9 s
 
-N066 · One lakh.
+N066 · One lakh rupees.
 
 > 1 C: "12.5 % = Rs 1 lakh"
 
-N067 · Listed shares, after eight months, with a gain of fifty thousand. How much of that is tax?
+N067 · He sold listed shares after eight months, with a gain of fifty thousand. How much tax is that?
 
 > 1 C: "Q2. Listed shares, 8 months, gain Rs 50,000 → tax?" · H: 8 s
 
-N068 · Ten thousand.
+N068 · Ten thousand rupees.
 
 > 1 C: "20 % = Rs 10,000"
 
-N069 · A field in a village, far from any town, sold with a gain of nine lakh. What does he pay?
+N069 · He sold a field in a village, far from any town, with a gain of nine lakh. How much tax does he pay on that?
 
 > 1 C: "Q3. Rural field, gain Rs 9 lakh → tax?" · H: 6 s
 
-N070 · Nothing.
+N070 · Nothing. Such land is not a capital asset.
 
 > 1 C: "Nil: not a capital asset"
 
-N071 · And Mr Vaz, the manager, says, for gold one can still raise the old price by the index. Is that right?
+N071 · And Mr Vaz, the manager, says, for gold you can still use indexation. Is that right?
 
 > 1 C: "Q4. Gold: indexation today?" · H: 5 s
 
-N072 · No. Only for land and houses from before.
+N072 · No. Only for land and buildings that were bought before July twenty twenty-four.
 
 > 1 C: "No"
 
 ## Five questions, the way they come in the paper
 
-N073 · Five from the paper. One. After how many months is a house long-term?
+N073 · Five from the paper. One. After how many months is the gain on a house long-term?
 
 > 1 C: "1. House: long-term after?" · H: 5 s
 
-N074 · After more than twenty-four.
+N074 · After more than twenty-four months.
 
 > 1 C: "More than 24 months"
 
-N075 · Two. And listed shares?
+N075 · Two. And after how many months for listed shares?
 
 > 1 C: "2. Listed shares?" · H: 5 s
 
-N076 · Twelve.
+N076 · After more than twelve months.
 
 > 1 C: "More than 12 months"
 
-N077 · Three. What is the long-term rate for shares, and from what gain on?
+N077 · Three. At what rate is a long-term gain on listed shares taxed, and how much of it is free each year?
 
 > 1 C: "3. Long-term, listed shares: rate, above?" · H: 7 s
 
-N078 · Twelve and a half per cent, above one lakh twenty-five thousand.
+N078 · At twelve and a half per cent, and one lakh twenty-five thousand is free.
 
 > 1 C: "12.5 % above Rs 1.25 lakh"
 
-N079 · Four. Which is the first year of the index?
+N079 · Four. In which year does the Cost Inflation Index start with one hundred?
 
 > 1 C: "4. Index: base year?" · H: 6 s
 
-N080 · Two thousand one to two.
+N080 · In two thousand one to two.
 
 > 1 C: "2001-02 = 100"
 
@@ -356,27 +356,27 @@ N082 · No.
 
 ## From memory
 
-N083 · The box of sweets is half empty, so let us check three things from memory. One. The rate for short-term gains with listed shares?
+N083 · The box of sweets is half empty, so let us check three things from memory. One. What is the rate for a short-term gain on listed shares?
 
 > 1 C: "Memory 1: short-term, listed shares?" · H: 5 s
 
-N084 · Twenty per cent. Two. Whose years count when one has inherited something?
+N084 · Twenty per cent. Two. When you sell something that you inherited, whose years are counted?
 
 > 1 C: "Memory 2: inherited: whose years count?" · H: 6 s
 
-N085 · Those of the one before, too. And the last one. For what can one still choose the index?
+N085 · Yours, and those of the previous owner. And the last one. For which assets can indexation still be used?
 
 > 1 C: "Memory 3: indexation still possible for?" · H: 7 s
 
-N086 · For land and houses bought before the twenty-third of July twenty twenty-four.
+N086 · For land and buildings bought before the twenty-third of July twenty twenty-four.
 
 > 1 C: "Land, building bought before 23 July 2024"
 
-N087 · Three lakh and twelve thousand. Purushottam takes a sweet himself now, and chews it for a long time.
+N087 · Three lakh twelve thousand. Purushottam takes a sweet himself now, and he chews it for a long time.
 
 > 1 M: centre "D08: capital gains" · "Asset: not stock, own things, rural field" · "Listed 12 months, all else 24" · "Gain = price − costs" · "Long 12.5 % (shares: 1.25 lakh free) · short: shares 20 %, else slab" · "Index: 2001-02 = 100, only old land, houses" · "Inherited: add the years"
 
-N088 · Is there no way of saving it, he asks. And I would like to buy another flat, a smaller one.
+N088 · Is there no way to save this tax, he asks. I would like to buy another flat, a smaller one.
 
 > 1 C: "Homework: a new flat with the money: does this save the tax?"
 
