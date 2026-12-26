@@ -94,7 +94,7 @@ N020 · For a whole bank, the high cost of machines, data centres, security and 
 
 > 1 C: "Digital banking's big hurdle: INFRASTRUCTURE COST (hardware, data centre, security, skilled staff)"
 
-N021 · But once the system is running, each further payment costs almost nothing.
+N021 · But once the system is up and running, each extra transaction costs almost nothing.
 
 > 1 C: "High FIXED cost · low cost per transaction"
 
@@ -210,7 +210,7 @@ N047 · Each customer also goes through a life cycle with us. We acquire her, sh
 
 > 1 C: "Customer life cycle: ACQUISITION · DEVELOPMENT · RETENTION"
 
-N048 · An old question put a fourth word beside them, termination. That one is not a stage.
+N048 · An old exam question put a fourth word beside them, termination, and that one is not a stage of the customer life cycle.
 
 > 1 C: "TERMINATION: not a stage (asked)"
 

@@ -40,7 +40,7 @@ N007 · Before we draw, one word on who decides. The board of the bank looks at 
 
 > 1 C: "What decides the business model?"
 
-N008 · What does the bank want to become? Those are the corporate objectives. What does it expect to sell in the next years? Those are the business projections.
+N008 · What does the bank want to become? Those are the corporate objectives. What does it expect to sell in the coming years? Those are the business projections.
 
 > 1 C: "1. CORPORATE OBJECTIVES · 2. BUSINESS PROJECTIONS"
 
@@ -318,7 +318,7 @@ N073 · So look at what the question speaks of. If it speaks of data and product
 
 > 1 C: "Data, products → process model · authority → structure"
 
-N074 · In a small office, five officers have equal rights, and nobody is above the others. What kind of structure is this?
+N074 · In a small office, five officers have equal authority, and nobody is above the others. What kind of structure is this?
 
 > 1 C: "Five officers, equal rights → structure?" · H: 5 s
 

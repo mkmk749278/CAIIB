@@ -1,6 +1,6 @@
 # B11 · "Whose money is it?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · What a credit card is, the parties of a payment, the number on the card, the chip, history, who may issue cards, risk weight, benefits, the XYZ Bank case; first part of the plan of B11
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1 (credit cards).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vasanthi (24, software company), at Imran's shoe shop. Case: Kousika Commercial Bank, Sivakasi: Ramya, Mr Pandian.
@@ -184,7 +184,7 @@ N041 · It does not have to ask RBI for that. Only if it wants to set up a separ
 
 > 1 C: "No RBI approval · separate SUBSIDIARY: RBI approval"
 
-N042 · A finance company always has to ask RBI before.
+N042 · A finance company always has to get RBI's approval first.
 
 > 1 C: "NBFC: only with PRIOR APPROVAL of RBI"
 
@@ -218,7 +218,7 @@ N049 · But they do not come into her account by themselves. She has to ask for 
 
 > 1 C: "Not credited automatically · must be REDEEMED"
 
-N050 · With some premium cards, she can even take them as money.
+N050 · With some premium cards, she can even redeem them as cash.
 
 > 1 C: "Some premium cards: points → cash"
 
@@ -354,7 +354,7 @@ N081 · The right shoe fits too, so let us check three things from memory. One. 
 
 > 1 C: "Memory 1: issuing bank = whose?" · H: 6 s
 
-N082 · The card holder's. Two. What is the last of the sixteen digits good for?
+N082 · The card holder's. Two. What is the last of the sixteen digits used for?
 
 > 1 C: "Memory 2: last digit?" · H: 5 s
 

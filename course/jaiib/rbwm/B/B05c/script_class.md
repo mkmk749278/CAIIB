@@ -1,6 +1,6 @@
 # B05c · "A customer without a face" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Accounts of a sole proprietor, partnership, LLP, company, trust, HUF; who may not have a current account; power of attorney; the ten crore rule; moving and closing an account; part of the plan of B05
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B4.5, B4.6, B4.8, B4.10 (types of customers, opening, transfer and closure of current accounts).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Ashok and Farida (partners in a printing press), Mr Patil (textile mill). Case: Kallar Commercial Bank, Adimali: Jincy, Mr Unni.
@@ -124,7 +124,7 @@ N027 · A trust is similar. Somebody gave money for a purpose, a school or a tem
 
 > 1 C: "TRUST: money for a purpose, looked after by TRUSTEES"
 
-N028 · We want the registration, the trust deed, the PAN, and the names of all, the one who gave, the trustees, and those for whom it is.
+N028 · We want the registration, the trust deed, the PAN, and the names of everyone involved: the person who created the trust, the trustees, and the beneficiaries.
 
 > 1 C: "REGISTRATION certificate · TRUST DEED · PAN · names of settlor, trustees, beneficiaries"
 
@@ -132,7 +132,7 @@ N029 · And one thing you must never do. If a trustee owes us money himself, we 
 
 > 1 C: "Trustee's own debt ✗ not from the trust's money"
 
-N030 · And the joint family, H-U-F. Its head is the Karta. A cheque in his name may go into the family's account, if the family has agreed in writing, and with care.
+N030 · And the Hindu Undivided Family, H-U-F, whose head is the Karta. A cheque in his name may go into the family's account only if the family has agreed in writing and the bank exercises due care.
 
 > 1 C: "HUF: head = KARTA · cheque in the Karta's name into the HUF account: with a mandate, with care"
 
@@ -150,7 +150,7 @@ N033 · A boy of sixteen comes, with a good idea for T-shirts. I want a current 
 
 > 1 C: "A boy of 16 wants a current account"
 
-N034 · A minor cannot make a binding contract. And because he may never go below zero, a current account is generally not for him.
+N034 · A minor cannot make a binding contract. And because his account may never go below zero into an overdraft, a current account is generally not for him.
 
 > 1 C: "MINOR ✗ generally no current account: no contract, NO OVERDRAFT"
 
@@ -250,7 +250,7 @@ N057 · Term deposits can move as well.
 
 > 1 C: "Term deposits: freely transferable too"
 
-N058 · And if she wants to leave us? Then she gives back the unused cheques and the card, and pays what is still open.
+N058 · And if she wants to leave us? Then she gives back the unused cheques and the card, and clears any pending dues.
 
 > 1 C: "CLOSING: unused CHEQUES + CARD back · charges and overdraft paid"
 

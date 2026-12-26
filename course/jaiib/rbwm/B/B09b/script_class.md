@@ -1,6 +1,6 @@
 # B09b · "The stone breaker's daughter" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Education loans: IBA model scheme, how much, which costs, margin with sums, security in three steps, pause, interest during study, government help (CSIS, guarantee, PM-Vidyalaxmi), skill loan, when a student stops; part of the plan of B09
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B5.7 (educational loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Sowmya (medical student) and her father Hanumappa. Case: Gadananathi Commercial Bank, Alangulam: Stella, Mr Raja.
@@ -176,7 +176,7 @@ N039 · If a student pays this interest during the study period itself, the bank
 
 > 1 C: "Interest paid during study → 1 % CONCESSION"
 
-N040 · Who does not, finds it added to the loan at the end.
+N040 · If a student does not pay it during the study period, it is added to the loan at the end.
 
 > 1 C: "Not paid → added to the principal before the EMIs"
 
@@ -324,7 +324,7 @@ N074 · Not needed. Up to seven and a half lakh there is the guarantee of the go
 
 > 1 C: "No collateral up to Rs 7.5 lakh"
 
-N075 · The girl pays the interest already during her course. What does she get for it?
+N075 · The girl pays the interest during her course itself. What does she get for it?
 
 > 1 C: "Q4. Pays interest during the course → ?" · H: 6 s
 
@@ -380,7 +380,7 @@ N087 · The letter is folded again, so let us check three things from memory. On
 
 > 1 C: "Memory 1: guarantee covers?" · H: 5 s
 
-N088 · Seventy-five per cent. Two. Up to what part of the tuition fee may books and computer cost?
+N088 · Seventy-five per cent. Two. Up to what percentage of the tuition fee can books and a computer cost?
 
 > 1 C: "Memory 2: books, computer: up to?" · H: 5 s
 
