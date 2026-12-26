@@ -1,6 +1,6 @@
 # B05 · "The Man at the Door" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B05 (recovery agents, fair practices, selling agents, operating manual)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 3 of 3 past questions · last two fresh listeners 8 / 8 / 9 / 8.5 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.7–B3.9, B3.11, B3.12 (operating instructions, recovery agents, Fair Practices Code).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rohini (furniture maker), Doddappa (late with his tempo loan). Case: Waghur Commercial Bank, Jamner: Pournima, Ashok, Shameem, Mr Lele.
@@ -24,7 +24,7 @@ N003 · Before this class, you were asked whether a recovery agent is allowed to
 
 ## Eight in the morning, seven in the evening
 
-N004 · A bank may ask for its money. It may also send somebody. But this somebody has a clock.
+N004 · A bank can ask for its money, and it can also send someone to collect it. But that person must follow strict timings.
 
 > 1 C: "RECOVERY AGENT: may contact the borrower only within fixed hours"
 
@@ -70,11 +70,11 @@ N014 · Our clerk Thimmaiah has to go there this afternoon, with an apology, and
 
 ## Fair from the first day
 
-N015 · It begins long before somebody is late. RBI wants us to be fair from the first form on. This is the Fair Practices Code for lenders.
+N015 · RBI's rules on fairness begin long before anyone misses a payment, right from the very first loan form. This is the Fair Practices Code for lenders.
 
 > 1 C: "FAIR PRACTICES CODE FOR LENDERS"
 
-N016 · Think of a customer like Rohini applying for her loan, and see what the code guarantees her. The form showed every fee, and what she would get back if we said no.
+N016 · Think of a customer like Rohini applying for her loan, and see what the code guarantees her. The form showed every fee, and how much of that fee she would get back if we refused the loan.
 
 > 1 C: "APPLICATION FORM: all fees, refund if not sanctioned, prepayment charge, late payment penalty, ALL-IN COST"
 
@@ -98,7 +98,7 @@ N021 · No. That would apply the change to the past, which is not allowed.
 
 > 1 C: "Not retrospective"
 
-N022 · Suppose another bank offers her a better loan and wants to take her over. It asks us if we agree. We may not sit on that letter for months.
+N022 · Suppose another bank offers her a better deal and wants to take over her loan. It asks us if we agree. We may not sit on that letter for months.
 
 > 1 C: "TAKEOVER by another bank"
 
@@ -170,7 +170,7 @@ N038 · For a business loan like cash credit, the manual says the borrower must 
 
 > 1 C: "Cash credit: stock and debtors' statement by the 10TH of the next month → new drawing power"
 
-N039 · And who decides when a loan is bad? No clerk decides it by his feeling. The computer does it, by a rule that is written down.
+N039 · And who decides when a loan has gone bad? No clerk decides that by guesswork. The computer marks it using a written rule.
 
 > 1 C: "NPA marking: by the SYSTEM · written Standard Operating Procedure"
 
@@ -238,7 +238,7 @@ N054 · Twenty-one.
 
 > 1 C: "21"
 
-N055 · Four. Change of a fee. A: only from a day that is still to come. B: also for the past. Which one is allowed?
+N055 · Four. Change of a fee. A: only from a future date. B: also for the past. Which one is allowed?
 
 > 1 C: "4. New fee: A only for the future · B also for the past" · H: 6 s
 

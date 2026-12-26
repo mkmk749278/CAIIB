@@ -170,7 +170,7 @@ In the United Kingdom.
 
 Now the new things, one after the other. The digital rupee. Whose liability is it, and does it earn interest? (pause 6 seconds)
 
-RBI's debt, and no interest. It is legal tender. Bitcoin is not.
+RBI's liability, and no interest. It is legal tender. Bitcoin is not.
 
 Siri, Alexa, and the voice of our bank. What are they? (pause 4 seconds)
 

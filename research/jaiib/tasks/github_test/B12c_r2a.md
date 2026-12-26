@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/B12c_r2a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/B12c_r2a.md` on the branch `gemini/listen-2`.
 
 ---
 

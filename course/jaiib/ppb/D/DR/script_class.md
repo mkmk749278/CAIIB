@@ -1,6 +1,6 @@
 # DR · "The New Officer" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Revision of Module D and farewell of the paper; every figure taken from the finished classes
+- Status: **c2.1 LOCKED (26 Dec 2026)** · revision class, its questions belong to its lessons · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: D1 to D5 (revision; the points that past papers asked most).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager), Halamma (cleaner), Ashwini (new officer).
@@ -102,7 +102,7 @@ N022 · Write it again, with the dangers and the fees.
 
 > 1 C: "REVISE: clear and balanced"
 
-N023 · And who asked for better governance in twenty seventeen, for SEBI?
+N023 · And who headed SEBI's twenty seventeen committee on corporate governance?
 
 > 1 C: "SEBI committee 2017?" · H: 5 s
 
@@ -120,7 +120,7 @@ N026 · In special companies, outside its books. The Sarbanes-Oxley Act came aft
 
 > 1 C: "OFF BALANCE SHEET → SARBANES-OXLEY ACT 2002"
 
-N027 · Two thousand eight. Which loans began it?
+N027 · In the two thousand eight financial crisis, which loans triggered it?
 
 > 1 C: "Crisis of 2008: which loans?" · H: 5 s
 
@@ -136,7 +136,7 @@ N030 · At the top. The auditors failed as well.
 
 > 1 C: "TOP management · auditors not independent"
 
-N031 · A clerk in a private bank sees that two directors steal. To whom does he write, and must he give his name?
+N031 · A clerk in a private bank discovers that two directors are stealing money. To whom should he write, and must he give his name?
 
 > 1 C: "Private bank, whistleblower → to? name?" · H: 7 s
 
@@ -212,7 +212,7 @@ N048 · Twenty-five crore, or three times the profit, whichever is higher.
 
 > 1 C: "Rs 25 CRORE or 3 × PROFIT, higher"
 
-N049 · Whose is the list of customers, if you change the bank?
+N049 · Who owns the customer list if you leave for another bank?
 
 > 1 C: "Customer list belongs to?" · H: 4 s
 
@@ -220,7 +220,7 @@ N050 · The bank's. It is the bank's proprietary data, so you cannot take it wit
 
 > 1 C: "PROPRIETARY DATA = employer's"
 
-N051 · Our manager Gowri gets an application from her own brother. Two words?
+N051 · Our manager Gowri gets a loan application from her own brother. Which two steps must she take?
 
 > 1 C: "Own brother applies → two steps?" · H: 7 s
 

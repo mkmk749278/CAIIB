@@ -44,7 +44,7 @@ Say yes? Then people will talk. Say no? Then she is unjust to him. Both are wron
 
 Gowri is sitting on two chairs today. On one, she is his sister. On the other, she is the manager. And the two chairs want different things.
 
-That is a conflict of interest. What is good for me or mine, stands against what is good for the bank or the customer.
+That is a conflict of interest. What is good for me or my family stands against what is good for the bank or the customer.
 
 Is it already something bad? No. It is not her fault that he is her brother. Only hiding it is wrong.
 
@@ -86,9 +86,9 @@ Not if it is quite an everyday business, and at the same price as for a stranger
 
 That is called arm's length. You keep the other one as far away as a stranger.
 
-And everybody must be able to read it in the accounts. The accounting standard for that has the number eighteen.
+And everybody must be able to read it in the accounts. The accounting standard for that is Accounting Standard eighteen, or A-S eighteen.
 
-In the large companies with the new standards it is number twenty-four.
+For large companies following Ind A-S, it is Ind A-S twenty-four.
 
 A company sells flour to its director's wife, on a normal day, at the normal price. Must the Board vote on it? (pause 6 seconds)
 
@@ -118,7 +118,7 @@ And one thing we do not talk about with a smile. A senior man makes remarks abou
 
 He says, but I did not touch her. It does not need a touch. Words are enough, if they are not welcome.
 
-Each office with ten people or more must have an Internal Committee. A woman leads it, and at least half of its members are women.
+Each office with ten people or more must have an Internal Committee. A senior woman leads it, and at least half of its members are women.
 
 She can go there within three months.
 
@@ -166,7 +166,7 @@ Discrimination.
 
 And the bank has rented a hall from the firm of its own director, at a price far above all others, and nobody asked the Board. Which two rules were broken? (pause 8 seconds)
 
-The price must be as for a stranger, and the Board must agree.
+The price must be at arm's length, like for a stranger, and the Board must agree.
 
 Five from the paper. One. What do you do first in a conflict of interest? (pause 4 seconds)
 
@@ -184,7 +184,7 @@ Four. Between whom can a conflict arise: only bank and customer, or also between
 
 Also between employees.
 
-Five. From how many employees upwards must an office have an Internal Committee? (pause 5 seconds)
+Five. What is the minimum number of employees for an office to need an Internal Committee? (pause 5 seconds)
 
 From ten.
 

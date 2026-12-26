@@ -28,7 +28,7 @@ N004 · Gowri is sitting on two chairs today. On one, she is his sister. On the 
 
 > 1 C: "Sister ↔ manager"
 
-N005 · That is a conflict of interest. What is good for me or mine, stands against what is good for the bank or the customer.
+N005 · That is a conflict of interest. What is good for me or my family stands against what is good for the bank or the customer.
 
 > 1 C: "CONFLICT OF INTEREST: PERSONAL interest ↔ DUTY to bank or customer"
 
@@ -116,11 +116,11 @@ N025 · That is called arm's length. You keep the other one as far away as a str
 
 > 1 C: "ARM'S LENGTH = as with a stranger"
 
-N026 · And everybody must be able to read it in the accounts. The accounting standard for that has the number eighteen.
+N026 · And everybody must be able to read it in the accounts. The accounting standard for that is Accounting Standard eighteen, or A-S eighteen.
 
 > 1 C: "AS 18 = RELATED PARTY DISCLOSURES"
 
-N027 · In the large companies with the new standards it is number twenty-four.
+N027 · For large companies following Ind A-S, it is Ind A-S twenty-four.
 
 > 1 C: "Ind AS 24"
 
@@ -184,7 +184,7 @@ N041 · He says, but I did not touch her. It does not need a touch. Words are en
 
 > 1 C: "SEXUAL HARASSMENT: also remarks, pictures, requests · POSH Act, 2013"
 
-N042 · Each office with ten people or more must have an Internal Committee. A woman leads it, and at least half of its members are women.
+N042 · Each office with ten people or more must have an Internal Committee. A senior woman leads it, and at least half of its members are women.
 
 > 1 C: "INTERNAL COMMITTEE: from 10 employees · chaired by a senior WOMAN · at least HALF women"
 
@@ -284,7 +284,7 @@ N065 · And the bank has rented a hall from the firm of its own director, at a p
 
 > 1 C: "Q4. Hall from the director's firm, too dear → missing?" · H: 8 s
 
-N066 · The price must be as for a stranger, and the Board must agree.
+N066 · The price must be at arm's length, like for a stranger, and the Board must agree.
 
 > 1 C: "Arm's length · Board approval"
 
@@ -322,7 +322,7 @@ N074 · Also between employees.
 
 > 1 C: "All of these"
 
-N075 · Five. From how many employees upwards must an office have an Internal Committee?
+N075 · Five. What is the minimum number of employees for an office to need an Internal Committee?
 
 > 1 C: "5. Internal Committee from?" · H: 5 s
 

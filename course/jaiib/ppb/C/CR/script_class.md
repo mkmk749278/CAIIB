@@ -290,7 +290,7 @@ N067 · Now the new things, one after the other. The digital rupee. Whose liabil
 
 > 1 C: "e₹: whose liability? interest?" · H: 6 s
 
-N068 · RBI's debt, and no interest. It is legal tender. Bitcoin is not.
+N068 · RBI's liability, and no interest. It is legal tender. Bitcoin is not.
 
 > 1 C: "e₹: RBI, LEGAL TENDER, no interest"
 
