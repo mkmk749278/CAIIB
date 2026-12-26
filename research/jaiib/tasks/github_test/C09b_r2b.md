@@ -50,7 +50,7 @@ Think of a postman with a sealed letter. He takes it from our bank, and he bring
 
 There are three parties in this. We hold the data and give it, so we are the financial information provider.
 
-The other bank, which wants to use them, is the financial information user.
+The other bank, which wants to use it, is the financial information user, or F-I-U.
 
 And the postman between them.
 
@@ -58,7 +58,7 @@ He is a company, not a bank, and RBI has given him a certificate.
 
 He needs two crore of his own funds. RBI sorts the N-B-F-Cs into four layers, and he is always in the lowest one, the base layer.
 
-One paper said, he may keep the data for ninety days. How long may he really keep them? (pause 5 seconds)
+One paper said he may keep the data for ninety days. How long may he really keep it? (pause 5 seconds)
 
 Not for one minute.
 
@@ -90,7 +90,7 @@ And you use it every day. Your U-P-I app is mostly not from your bank at all. It
 
 For loans there is a similar plan, OCEN, the Open Credit Enablement Network.
 
-Two countries. In one the law orders every bank to open the window. In ours there are rules and there is help, both. What is our way called? (pause 5 seconds)
+Two countries. In one the law orders every bank to open the window. In ours, rules and the market work together. What is our approach called? (pause 5 seconds)
 
 Hybrid.
 
@@ -152,7 +152,7 @@ It may not read them at all.
 
 Mannan calls the software that checks new customers' papers suptech. What is it really? (pause 5 seconds)
 
-A regtech.
+Regtech.
 
 A customer asks openly under a photo how much balance is in his account, and writes his account number too. What does she do? (pause 6 seconds)
 
@@ -178,9 +178,9 @@ Five. Which approach has India taken to open banking? (pause 5 seconds)
 
 The hybrid one.
 
-There is a trail of flour to the door, and three things. One. Who are the three parties around Puttamma's data? (pause 8 seconds)
+There is a trail of flour to the door. Before we finish, three quick recap questions. One. Who are the three parties around Puttamma's data? (pause 8 seconds)
 
-Provider, aggregator, user. Second. What is written in her yes? Two of the things? (pause 7 seconds)
+Provider, aggregator, user. Second. What details are written in her consent? Name any two. (pause 7 seconds)
 
 Who gets it, what for, and until when. And the last. Who uses regtech? (pause 4 seconds)
 

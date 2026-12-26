@@ -70,7 +70,7 @@ N014 · No. That is its greatest advantage.
 
 ## The card and the cable
 
-N015 · Praveen pulls out a small plate from a computer. Without it the computer is alone. It is the network interface card, the N-I-C.
+N015 · Praveen pulls out a small circuit card from a computer. Without it the computer is alone. It is the network interface card, the N-I-C.
 
 > 1 C: "NIC = NETWORK INTERFACE CARD: joins a computer to the network"
 
@@ -112,7 +112,7 @@ N024 · No. It ends at one hundred metres.
 
 ## Three boxes that look the same
 
-N025 · In the cupboard there are flat boxes with many holes. Three of them look like brothers. In past exams these three have come more than forty times.
+N025 · In the cupboard there are flat boxes with many ports. Three of them look like brothers. In past exams these three have come more than forty times.
 
 > 1 C: "HUB · SWITCH · ROUTER (asked over 40 times)"
 
@@ -128,7 +128,7 @@ N028 · It is not clever, it only knows electricity. So we say, it works on laye
 
 > 1 C: "HUB = LAYER 1, PHYSICAL layer"
 
-N029 · Wait, what is a layer? People have cut the work of a network into seven floors. On the lowest floor there is only wire and current. The higher the floor, the cleverer the work.
+N029 · Wait, what is a layer? Network engineers divide the work into seven layers, called the OSI model, like seven floors of a building. On the lowest floor there is only wire and current. The higher the floor, the cleverer the work.
 
 > 1 C: "OSI MODEL: 7 LAYERS, from the wire (1) up to the program (7)"
 
@@ -218,7 +218,7 @@ N050 · And a V-P-N, a virtual private network? That is not a box at all. It is 
 
 > 1 C: "VPN = VIRTUAL PRIVATE NETWORK: encrypted tunnel, amplifies nothing"
 
-N051 · A signal gets weak on a long way. Which helper do you take: the modem, the repeater, or the firewall?
+N051 · A signal gets weak over a long distance. Which device do you use: the modem, the repeater, or the firewall?
 
 > 1 C: "Weak signal → modem · repeater · firewall?" · H: 5 s
 
@@ -240,7 +240,7 @@ N055 · Now some practice. You could open such a cupboard yourself by now. Do it
 
 > 1 C: "Case: Jamb Commercial Bank, Selu · Komal"
 
-N056 · The branch can print, and all its computers can see each other. But the data centre does not answer. On which box does she look first?
+N056 · The branch can print, and all its computers can see each other. But the data centre does not answer. Which box does she check first?
 
 > 1 C: "Q1. LAN works, no data centre → which box?" · H: 7 s
 
@@ -316,7 +316,7 @@ N073 · No, only one after the other.
 
 ## From memory
 
-N074 · Praveen closes the cupboard, and three things. One. The three brothers, and on which layer each of them works?
+N074 · Praveen closes the cupboard. Before we finish, three quick recap questions. One. The three brothers, and on which layer each of them works?
 
 > 1 C: "Memory 1: three boxes, three layers?" · H: 10 s
 

@@ -40,7 +40,7 @@ N007 · And there is a second pocket in it, for the pump and the well. That is a
 
 > 1 C: "TERM LOAN part: separate account, for investments"
 
-N008 · The cheap interest that you know, with the Government's help, is only for the first pocket.
+N008 · The subsidised interest rate, with the Government's help, is only for the first pocket.
 
 > 1 C: "Interest subvention: only for the short-term part"
 
@@ -48,11 +48,11 @@ N009 · Who can have such a card? The same people as in the field: owners, tenan
 
 > 1 C: "Who: OWNERS, TENANTS, ORAL LESSEES, SHARECROPPERS, farmers' SHGs / JLGs"
 
-N010 · And who is not eligible for this card?
+N010 · Between a sharecropper and a trader, who is not eligible for this card?
 
-> 1 C: "A cloth trader → KCC?" · H: 4 s
+> 1 C: "Sharecropper · trader → who is NOT eligible?" · H: 5 s
 
-N011 · Not the trader.
+N011 · The trader. The card is only for those who farm.
 
 > 1 C: "Non-farmers: no"
 
@@ -66,9 +66,9 @@ N013 · This year it says: paddy eleven thousand for an acre, sugarcane twenty-t
 
 > 1 C: "Paddy Rs 11,000 · sugarcane Rs 22,000 per acre"
 
-N014 · One and a half acres of each. What do the two cost together?
+N014 · One and a half acres of each. Take out your own calculator too. What do the two cost together?
 
-> 1 C: "1.5 × 11,000 + 1.5 × 22,000 = ?" · H: 13 s
+> 1 C: "1.5 × 11,000 + 1.5 × 22,000 = ?" · H: 18 s
 
 N015 · Forty-nine thousand five hundred.
 
@@ -84,7 +84,7 @@ N017 · And his pump breaks, and his fence falls. For the repair of such farm as
 
 N018 · Ten and twenty per cent of forty-nine thousand five hundred. How much is each, and what is the sum of all three?
 
-> 1 C: "10 % · 20 % of 49,500 · total?" · H: 15 s
+> 1 C: "10 % · 20 % of 49,500 · total?" · H: 22 s
 
 N019 · Four thousand nine hundred and fifty, and nine thousand nine hundred. All together sixty-four thousand three hundred and fifty.
 
@@ -112,9 +112,9 @@ N024 · At the counter, Keerthana presses the keys for the next two years. Year 
 
 > 1 C: "Year 2: 70,785 · year 3: 77,863.50"
 
-N025 · Now you. Take year three and add ten per cent. What is year four?
+N025 · Now you try, with your own calculator. Take year three, seventy-seven thousand eight hundred and sixty-three, and add ten per cent. What is year four?
 
-> 1 C: "77,863.50 + 10 % = ?" · H: 13 s
+> 1 C: "77,863.50 + 10 % = ?" · H: 20 s
 
 N026 · Eighty-five thousand six hundred and fifty.
 
@@ -162,7 +162,7 @@ N036 · Look at the date in the question. A loan of twenty twenty-six, five. A l
 
 > 1 C: "Loan in 2026: 5 years · from 2027: 6 years"
 
-N037 · The second rule, the security. Up to two lakh rupees there is no security, as for every farm loan. And up to three lakh, if a sugar mill or a dairy promises to pay us directly from his money.
+N037 · The second rule, the security. Up to two lakh rupees there is no security, as for every farm loan. And up to three lakh under a tie-up arrangement, where a sugar mill or a dairy promises to pay us directly from his sale money.
 
 > 1 C: "No collateral up to Rs 2 LAKH · up to Rs 3 LAKH with TIE-UP for recovery"
 
@@ -190,15 +190,15 @@ N042 · Now take the calculator to another town. In Wani, among cotton and coal,
 
 N043 · Pandurang has one and a half hectares of paddy, at forty-three thousand each. And one hectare of bajra, at twenty-eight thousand. What does the crop cost?
 
-> 1 C: "Q1. 1.5 × 43,000 + 1 × 28,000 = ?" · H: 13 s
+> 1 C: "Q1. 1.5 × 43,000 + 1 × 28,000 = ?" · H: 18 s
 
 N044 · Ninety-two thousand five hundred.
 
 > 1 C: "64,500 + 28,000 = Rs 92,500"
 
-N045 · The insurance is one thousand. What is his first-year limit?
+N045 · Now his first-year limit. Ninety-two thousand five hundred, plus ten per cent, plus twenty per cent, and one thousand for the insurance. What comes out?
 
-> 1 C: "Q2. 92,500 + 10 % + 20 % + 1,000 = ?" · H: 17 s
+> 1 C: "Q2. 92,500 + 10 % + 20 % + 1,000 = ?" · H: 25 s
 
 N046 · One lakh twenty-one thousand two hundred and fifty.
 
@@ -250,7 +250,7 @@ N057 · Four. The maximum permissible limit is the limit of which year, plus the
 
 > 1 C: "4. MPL = limit of which year + term loan?" · H: 5 s
 
-N058 · Of the fifth.
+N058 · The fifth year.
 
 > 1 C: "Year 5"
 
@@ -264,7 +264,7 @@ N060 · A cash credit.
 
 ## From memory
 
-N061 · Put the calculator face down, and three things. One. The formula of the first year, in words?
+N061 · Put the calculator face down. Before we wrap up, three quick recap questions. One. The formula of the first year, in words?
 
 > 1 C: "Memory 1: year 1?" · H: 10 s
 

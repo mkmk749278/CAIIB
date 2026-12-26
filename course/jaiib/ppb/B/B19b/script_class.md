@@ -44,7 +44,7 @@ N008 · Second, the money that we once had to deposit, because we missed the tar
 
 > 1 C: "+ deposits for past PSL SHORTFALL (RIDF and similar funds)"
 
-N009 · Third, certificates. A bank that has too much of these loans can sell its surplus to a bank that has too little. The net balance of such buying and selling comes in.
+N009 · Third, Priority Sector Lending Certificates, or P-S-L-Cs. A bank with a surplus of these loans can sell certificates to a bank that has too little. The net balance of such buying and selling comes in.
 
 > 1 C: "+ net outstanding PRIORITY SECTOR LENDING CERTIFICATES (PSLCs)"
 
@@ -60,7 +60,7 @@ N012 · And third, recapitalisation bonds, the special papers the Government use
 
 > 1 C: "− RECAPITALISATION BONDS of the Government in public sector banks"
 
-N013 · Look at three. Bonds that we keep to the end. Recapitalisation bonds. Money that we once had to deposit because of a shortfall. Which one goes out?
+N013 · Consider these three items: non-S-L-R bonds held to maturity, recapitalisation bonds, and past shortfall deposits. Which one is subtracted?
 
 > 1 C: "HTM non-SLR bonds · recapitalisation bonds · shortfall deposits → goes out?" · H: 8 s
 
@@ -78,33 +78,33 @@ N016 · Nine hundred and fifty.
 
 > 1 C: "NBC = 950"
 
-N017 · Now add thirty that we had to deposit, and eighty in bonds that we keep.
+N017 · Now add thirty that we had to deposit, and eighty in bonds held to maturity. That makes one thousand and sixty.
 
-> 1 C: "+ 30 (shortfall deposits) + 80 (HTM bonds)"
+> 1 C: "+ 30 (shortfall deposits) + 80 (HTM bonds) = 1,060"
 
 N018 · And take off forty for the long bonds, and twenty for the deposits from abroad.
 
 > 1 C: "− 40 (infrastructure / housing bonds) − 20 (exempt FCNR(B) / NRE)"
 
-N019 · What comes out?
+N019 · So one thousand and sixty, minus forty, minus twenty. What comes out?
 
-> 1 C: "950 + 30 + 80 − 40 − 20 = ?" · H: 12 s
+> 1 C: "1,060 − 40 − 20 = ?" · H: 10 s
 
 N020 · One thousand crore again. And forty per cent of it is four hundred.
 
 > 1 C: "ANBC = Rs 1,000 crore · 40 % = Rs 400 crore"
 
-N021 · This sum has been asked seventeen times, always with different numbers. So here is one for you to try on your own.
+N021 · This sum has been asked seventeen times, always with different numbers. So here is one for you to try on your own. Take a pen and a calculator, and write with me.
 
 > 1 C: "One more, as in the paper"
 
-N022 · Loans one lakh eighty thousand crore, and no bills passed on. Three thousand crore come in for old shortfalls, and two thousand seven hundred for bonds. Fourteen thousand crore go out, for exempt deposits. What is the A-N-B-C?
+N022 · The loans are one lakh eighty thousand crore, and no bills are passed on. Three thousand crore come in for old shortfalls, and two thousand crore for bonds held to maturity. And fifteen thousand crore go out, for exempt deposits. One lakh eighty thousand, plus three thousand, plus two thousand, minus fifteen thousand. What is the A-N-B-C?
 
-> 1 C: "1,80,000 + 3,000 + 2,700 − 14,000 = ?" · H: 16 s
+> 1 C: "1,80,000 + 3,000 + 2,000 − 15,000 = ?" · H: 20 s
 
-N023 · One lakh seventy-one thousand seven hundred crore.
+N023 · One lakh seventy thousand crore.
 
-> 1 C: "Rs 1,71,700 crore"
+> 1 C: "Rs 1,70,000 crore"
 
 N024 · Write down first what comes in, then what goes out. Most mistakes happen because somebody takes off a bond that belongs in.
 
@@ -128,7 +128,7 @@ N028 · It lies with NABARD, the bank for the villages. With this money roads an
 
 > 1 C: "RIDF: maintained by NABARD"
 
-N029 · Some of it can go to others too. To the bank for housing, to the bank for small industry, or to MUDRA.
+N029 · Some of it can go to other institutions too, the National Housing Bank, SIDBI for small industry, or MUDRA.
 
 > 1 C: "and other funds with NHB, SIDBI, MUDRA Ltd"
 
@@ -136,7 +136,7 @@ N030 · And what does the lazy bank get for it? Less than the Bank Rate. The lar
 
 > 1 C: "Interest: BANK RATE minus …"
 
-N031 · If less than five points are missing, two per cent less than the Bank Rate.
+N031 · If the shortfall is less than five percentage points, the bank gets two per cent below the Bank Rate.
 
 > 1 C: "Shortfall under 5 percentage points: Bank Rate − 2 %"
 
@@ -144,7 +144,7 @@ N032 · From five up to ten, three per cent less. And for ten or more, four per 
 
 > 1 C: "5 to under 10 points: − 3 % · 10 points and more: − 4 %"
 
-N033 · And if the forty is reached, but the farmers got too little? Then also two per cent less, for that part.
+N033 · And what if the forty per cent target is reached, but agriculture falls short? Then the bank also earns two per cent below the Bank Rate on that shortfall.
 
 > 1 C: "Total reached, only a SUB-TARGET missed: − 2 %"
 
@@ -250,7 +250,7 @@ N057 · Two per cent.
 
 ## From memory
 
-N058 · He hangs the sponge back, and three things. One. What comes in, besides the net bank credit?
+N058 · He hangs the sponge back. Before we finish, three quick recap questions. One. What comes in, besides the net bank credit?
 
 > 1 C: "Memory 1: additions?" · H: 9 s
 

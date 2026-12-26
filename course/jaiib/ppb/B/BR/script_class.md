@@ -76,7 +76,7 @@ N015 · The debt service coverage ratio. One and a half to two is good.
 
 N016 · His projected turnover is two hundred lakh. He is small, so we use the Nayak Committee turnover method. How much does the bank give at the least?
 
-> 1 C: "Projected sales Rs 200 lakh → bank's minimum?" · H: 10 s
+> 1 C: "Projected sales Rs 200 lakh → bank's minimum?" · H: 14 s
 
 N017 · Forty lakh, twenty per cent. And he himself must bring five per cent, ten lakh.
 
@@ -100,7 +100,7 @@ N021 · Up to five crore rupees.
 
 N022 · For the large ones there is Tandon. Current assets one hundred, other liabilities twenty. How much does the second method give?
 
-> 1 C: "Tandon II: current assets 100, other current liabilities 20 → bank?" · H: 12 s
+> 1 C: "Tandon II: current assets 100, other current liabilities 20 → bank?" · H: 16 s
 
 N023 · Fifty-five. Seventy-five per cent of one hundred, less twenty.
 
@@ -108,7 +108,7 @@ N023 · Fifty-five. Seventy-five per cent of one hundred, less twenty.
 
 N024 · The stock in his shop is worth ten lakh, but he has not paid two of them yet. The margin is a quarter. What is the drawing power?
 
-> 1 C: "Stock 10 lakh, unpaid 2, margin 25 % → drawing power?" · H: 12 s
+> 1 C: "Stock 10 lakh, unpaid 2, margin 25 % → drawing power?" · H: 16 s
 
 N025 · Six lakh. Eight lakh is really his, and a quarter of that is kept aside as margin.
 
@@ -324,7 +324,7 @@ N074 · The letter of credit. The bank deals with papers, not with goods.
 
 N075 · He buys for three hundred and sixty lakh a year, and one letter runs for ninety days. What should his limit be?
 
-> 1 C: "Purchases 360 lakh · 90 days → LC limit?" · H: 12 s
+> 1 C: "Purchases 360 lakh · 90 days → LC limit?" · H: 18 s
 
 N076 · Ninety lakh. Four rounds in a year.
 
@@ -374,7 +374,7 @@ N086 · Of the adjusted net bank credit. Or of the off-balance exposures, if the
 
 N087 · Net bank credit is nine hundred crore. The bank holds non-S-L-R bonds till maturity for one hundred, and has issued infrastructure bonds for fifty. What is the A-N-B-C?
 
-> 1 C: "NBC 900 + HTM bonds 100 − infrastructure bonds 50 → ANBC?" · H: 12 s
+> 1 C: "NBC 900 + HTM bonds 100 − infrastructure bonds 50 → ANBC?" · H: 16 s
 
 N088 · Nine hundred and fifty crore. The first is added, the second is taken away.
 
@@ -384,7 +384,7 @@ N088 · Nine hundred and fifty crore. The first is added, the second is taken aw
 
 N089 · The farmer comes first there. Nagappa gets a Kisan Credit Card. His crop costs one lakh by the scale of finance. We add ten per cent for the house, and twenty for repairs. What is the limit in the first year, without the insurance?
 
-> 1 C: "KCC year 1: 1,00,000 + 10 % + 20 % → ?" · H: 10 s
+> 1 C: "KCC year 1: 1,00,000 + 10 % + 20 % → ?" · H: 16 s
 
 N090 · One lakh thirty thousand.
 

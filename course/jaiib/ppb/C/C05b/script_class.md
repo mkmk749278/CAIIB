@@ -150,7 +150,7 @@ N033 · Both have two rooms. In the first one you may only look. The balance, a 
 
 > 1 C: "VIEW ONLY facility: balance, statement"
 
-N034 · In the second one you may also move something. Send money, pay a bill.
+N034 · In the second one, transaction mode, you can also make payments, send money or pay a bill.
 
 > 1 C: "TRANSACTIONAL facility: transfers, payments"
 
@@ -188,7 +188,7 @@ N042 · Vidya wants to send three hundred rupees. She types her password. That i
 
 > 1 C: "One proof is not enough"
 
-N043 · For a payment there must be two proofs of two kinds. Something that you know, something that you have, or something that you are.
+N043 · For a payment there must be two-factor authentication, two proofs of two different kinds: something you know, something you have, or something that you are.
 
 > 1 C: "TWO FACTORS: something you KNOW (password, PIN) · HAVE (phone, card) · ARE (fingerprint, face)"
 
@@ -200,7 +200,7 @@ N045 · An S-M-S code is one example. But it is not the only one any more. A fin
 
 > 1 C: "SMS OTP = one way, others allowed: app, fingerprint"
 
-N046 · And at the library computer? Who knows what sits in that keyboard. So the bank shows letters on the screen, and he clicks them with the mouse. That is the virtual keyboard.
+N046 · And at the library computer? Who knows if a hidden programme is recording every key pressed on that public keyboard. So the bank shows letters on the screen, and he clicks them with the mouse. That is the virtual keyboard.
 
 > 1 C: "VIRTUAL KEYBOARD: safer on a shared computer"
 
@@ -242,7 +242,7 @@ N055 · A company wants to give each worker a gift card with twelve thousand for
 
 > 1 C: "Q3. Gift card of Rs 12,000 → ?" · H: 5 s
 
-N056 · Two thousand too much.
+N056 · That is two thousand rupees over the ten-thousand-rupee limit.
 
 > 1 C: "Max Rs 10,000"
 
@@ -298,7 +298,7 @@ N068 · The one in the browser.
 
 ## From memory
 
-N069 · Only crumbs are left, and three things. One. Three kinds of prepaid money, and their limits?
+N069 · Only crumbs are left. Before we wrap up, three quick recap questions. One. Three kinds of prepaid money, and their limits?
 
 > 1 C: "Memory 1: three PPIs, limits?" · H: 9 s
 
@@ -318,7 +318,7 @@ N073 · Vidya writes it on the back of the birthday card. This here can be fille
 
 > 1 M: centre "C05b: prepaid money, digital banking" · "PPI by banks and authorised non-banks" · "Gift: Rs 10,000, once, no cash" · "Small: 10,000 a month, 1.2 lakh a year, balance 10,000, full-KYC in 24 months" · "Full-KYC: 2 lakh" · "Internet = browser · mobile = app, USSD, SMS" · "View only / transactional · explicit consent · not recovery of loans" · "Two factors, one dynamic · virtual keyboard · log-out"
 
-N074 · Then her phone buzzes. Four thousand rupees debited, at a shop in Surat. She has never been in Surat.
+N074 · Then her phone buzzes. Four thousand rupees debited, at a shop in Surat. She has never been to Surat.
 
 > 1 C: "Homework: money gone, customer did nothing → who bears the loss?"
 

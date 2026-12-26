@@ -102,7 +102,7 @@ If Vidya does the same in the app on her phone, it is mobile banking. It also wo
 
 Both have two rooms. In the first one you may only look. The balance, a statement.
 
-In the second one you may also move something. Send money, pay a bill.
+In the second one, transaction mode, you can also make payments, send money or pay a bill.
 
 Nobody may be pushed into it. He must say yes, clearly, before the bank opens it for him. And it must be written down.
 
@@ -120,13 +120,13 @@ The recovery.
 
 Vidya wants to send three hundred rupees. She types her password. That is not enough.
 
-For a payment there must be two proofs of two kinds. Something that you know, something that you have, or something that you are.
+For a payment there must be two-factor authentication, two proofs of two different kinds: something you know, something you have, or something that you are.
 
 And if no card is held to a machine, one of the two must be dynamic. It is made fresh, for this payment only.
 
 An S-M-S code is one example. But it is not the only one any more. A fingerprint can do it too.
 
-And at the library computer? Who knows what sits in that keyboard. So the bank shows letters on the screen, and he clicks them with the mouse. That is the virtual keyboard.
+And at the library computer? Who knows if a hidden programme is recording every key pressed on that public keyboard. So the bank shows letters on the screen, and he clicks them with the mouse. That is the virtual keyboard.
 
 And if he falls asleep in front of it, the bank closes the door by itself.
 
@@ -146,7 +146,7 @@ No. It is only for buying.
 
 A company wants to give each worker a gift card with twelve thousand for the festival. What does Gurpreet say? (pause 5 seconds)
 
-Two thousand too much.
+That is two thousand rupees over the ten-thousand-rupee limit.
 
 A colleague has opened internet banking for forty customers, as a surprise for them. Was that good? (pause 5 seconds)
 
@@ -172,7 +172,7 @@ Five. A bank in the browser, a bank in the app. Which one is internet banking? (
 
 The one in the browser.
 
-Only crumbs are left, and three things. One. Three kinds of prepaid money, and their limits? (pause 9 seconds)
+Only crumbs are left. Before we wrap up, three quick recap questions. One. Three kinds of prepaid money, and their limits? (pause 9 seconds)
 
 Gift, ten thousand. Small, ten thousand. Full, two lakh. Second. What is not on a bank's website? (pause 5 seconds)
 
@@ -182,6 +182,6 @@ Two, of two kinds.
 
 Vidya writes it on the back of the birthday card. This here can be filled only once. My wallet takes ten thousand a month, until I bring my papers. Grandfather looks at his pension in the browser, and may only look. And if I send something, I must prove twice that it is me.
 
-Then her phone buzzes. Four thousand rupees debited, at a shop in Surat. She has never been in Surat.
+Then her phone buzzes. Four thousand rupees debited, at a shop in Surat. She has never been to Surat.
 
 Nobody eats now. Gowri has already taken the receiver off the hook.

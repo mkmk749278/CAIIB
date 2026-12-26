@@ -108,7 +108,7 @@ N023 · Time-variant.
 
 ## How it gets there
 
-N024 · Each night the data travel like a caravan, from the core banking to the store. It has three steps.
+N024 · Each night the data travels like a caravan, from core banking to the warehouse. It has three steps.
 
 > 1 C: "ETL: three steps"
 
@@ -140,7 +140,7 @@ N031 · In the second one, transform.
 
 > 1 C: "Transform"
 
-N032 · E-T-L brings the data in, and O-L-A-P asks them questions. Which of the two comes first?
+N032 · E-T-L brings the data in, and O-L-A-P asks questions of it. Which of the two comes first?
 
 > 1 C: "ETL or OLAP first?" · H: 4 s
 
@@ -256,7 +256,7 @@ N058 · To ask the data warehouse. Otherwise the counters stand still.
 
 > 1 C: "Warehouse (OLAP)"
 
-N059 · Passang delivers names, some in capitals, some with a full stop, some twice. In which step is that put right?
+N059 · Passang sends a list of customer names, some in capitals, some with full stops, some repeated twice. In which step is that cleaned up?
 
 > 1 C: "Q2. Doubles, different spellings → step?" · H: 5 s
 
@@ -324,7 +324,7 @@ N074 · Data mining.
 
 ## From memory
 
-N075 · The statement goes back into its envelope, and now three quick things to remember. One. The four properties?
+N075 · The statement goes back into its envelope, and now three quick things to remember. One. What are the four properties of a data warehouse?
 
 > 1 C: "Memory 1: four properties?" · H: 11 s
 
@@ -336,7 +336,7 @@ N077 · The mart. And the last. What does integrity mean?
 
 > 1 C: "Memory 3: data integrity?" · H: 6 s
 
-N078 · That the data are right, whole, and unspoiled.
+N078 · That the data is accurate, complete, and unspoiled.
 
 > 1 C: "Accurate, complete, consistent"
 

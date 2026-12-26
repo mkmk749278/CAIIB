@@ -86,7 +86,7 @@ N018 · In the paper somebody says, optical fibre is disturbed by electromagneti
 
 > 1 C: ""Fibre is affected by EMI" ✗"
 
-N019 · The cable to the server runs beside the lift motor, and the data has faults. Which cable should they pull: unshielded twisted pair, coaxial, or optical fibre?
+N019 · The cable to the server runs beside the lift motor, and the data keeps getting corrupted. Which cable should they install: unshielded twisted pair, coaxial, or optical fibre?
 
 > 1 C: "Beside a motor → UTP · coaxial · fibre?" · H: 6 s
 
@@ -128,7 +128,7 @@ N028 · And if there is no tower? Then up to a satellite, and down again.
 
 > 1 C: "May be relayed by SATELLITE"
 
-N029 · That is what Hemlatha's dish does. It is a very small station for a satellite, a VSAT.
+N029 · That is what Hemlatha's dish does. It is a Very Small Aperture Terminal, or VSAT, a small satellite dish station on the roof.
 
 > 1 C: "VSAT = VERY SMALL APERTURE TERMINAL: satellite dish for remote branches"
 
@@ -136,7 +136,7 @@ N030 · In a wide area network, if radio is used at all, it is mostly microwave.
 
 > 1 C: "Radio signals in a WAN → MICROWAVE"
 
-N031 · The weather is its enemy. When a storm comes, Hemlatha drinks tea. And because everybody could listen, the data is encrypted, sent in secret writing.
+N031 · The weather is its enemy. When a storm comes, Hemlatha drinks tea. And because anyone nearby could try to listen, the data is encrypted, converted into secret code.
 
 > 1 C: "Weak in bad weather · must be ENCRYPTED"
 
@@ -208,7 +208,7 @@ N047 · And if a bank wants a line only for itself, it rents one, a leased line.
 
 > 1 C: "LEASED LINE: fixed line only for one customer"
 
-N048 · Most branches use something that is called M-P-L-S. Each packet gets a small label, and the important ones go first.
+N048 · Most branches use Multi-Protocol Label Switching, or M-P-L-S. Each data packet gets a small label, so the important ones go first.
 
 > 1 C: "MPLS (Multi-Protocol Label Switching): packets with labels, important traffic first · main network of banks"
 
@@ -234,7 +234,7 @@ N053 · Because of the noise. The generator disturbs it.
 
 > 1 C: "EMI"
 
-N054 · Jayashri wants the best one from there to the data room, and money does not matter. What does she take?
+N054 · Jayashri wants the best cable from the branch floor to the data room, and budget does not matter. Which cable should she choose?
 
 > 1 C: "Q2. Best cable, cost no matter → ?" · H: 5 s
 
@@ -302,7 +302,7 @@ N069 · The multiplexer.
 
 ## From memory
 
-N070 · The jeep waits, and three things. One. The three cables, from the weakest to the best?
+N070 · The jeep is waiting to go back. Before we leave, three quick recap questions. One. The three cables, from the weakest to the best?
 
 > 1 C: "Memory 1: three guided media?" · H: 8 s
 
@@ -310,7 +310,7 @@ N071 · Twisted pair, coaxial, optical fibre. Second. What does microwave need b
 
 > 1 C: "Memory 2: microwave needs?" · H: 5 s
 
-N072 · A free line of sight. And the last. Simplex, half-duplex, full-duplex. Which one is the walkie-talkie?
+N072 · A clear line of sight. And the last. Simplex, half-duplex, full-duplex. Which one is the walkie-talkie?
 
 > 1 C: "Memory 3: walkie-talkie?" · H: 5 s
 

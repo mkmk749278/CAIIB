@@ -182,7 +182,7 @@ N040 · And they need to bring only five per cent.
 
 N041 · Devamma is a woman, and she lives in a village. Her project costs twenty lakh. How much is her gift?
 
-> 1 C: "Woman, village, project 20 lakh → subsidy?" · H: 9 s
+> 1 C: "Woman, village, project 20 lakh → subsidy?" · H: 13 s
 
 N042 · Thirty-five per cent, seven lakh rupees.
 
@@ -198,7 +198,7 @@ N044 · So does she get the seven lakh in her hand? No. The money lies in the ba
 
 N045 · Now you. Her neighbour is a man of the general category, in the same village. His project costs ten lakh. What is his gift, and what must he bring?
 
-> 1 C: "General, village, 10 lakh → subsidy? own money?" · H: 12 s
+> 1 C: "General, village, 10 lakh → subsidy? own money?" · H: 18 s
 
 N046 · His margin money subsidy is two lakh fifty thousand, and he brings one lakh himself.
 
@@ -262,7 +262,7 @@ N059 · Tarun.
 
 N060 · Mrs Khandare wants to make candles in the town. The project costs eight lakh. How much margin money does she get?
 
-> 1 C: "Q2. PMEGP, woman, town, 8 lakh → subsidy?" · H: 10 s
+> 1 C: "Q2. PMEGP, woman, town, 8 lakh → subsidy?" · H: 14 s
 
 N061 · Two lakh. Women in a town get twenty-five per cent.
 

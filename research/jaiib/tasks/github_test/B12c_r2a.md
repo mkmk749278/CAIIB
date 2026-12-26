@@ -156,7 +156,7 @@ Five. For which security does the SARFAESI Act not work: a shop, a pledge, or a 
 
 For a pledge.
 
-We walk back, and while we walk, three things. One. Sixty, forty-five, thirty: what is each of them? (pause 10 seconds)
+We walk back, and while we walk, let us check three things from memory. One. Sixty, forty-five, thirty: what is each of them? (pause 10 seconds)
 
 The bank's notice, his application to the tribunal, and the appeal. Second. Where does the Act not reach? Give me two. (pause 7 seconds)
 
