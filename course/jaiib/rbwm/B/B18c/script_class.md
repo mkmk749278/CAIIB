@@ -232,7 +232,7 @@ N052 · It is substandard. Four lakh fifty thousand.
 
 > 1 C: "15 % = Rs 4.50 lakh"
 
-N053 · A healthy loan for a shopping centre, two crore.
+N053 · A healthy loan for a shopping centre, two crore. What does she put aside here?
 
 > 1 C: "Q2. Shopping centre, standard, Rs 2 crore → ?" · H: 9 s
 

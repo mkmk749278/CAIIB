@@ -224,7 +224,7 @@ N050 · Now some practice. In Molakalmuru, Kavana of Jinigi Commercial Bank is s
 
 > 1 C: "Case: Jinigi Commercial Bank, Molakalmuru · Kavana"
 
-N051 · A car loan has been N-P-A for eleven months.
+N051 · A car loan has been N-P-A for eleven months. In which room is it?
 
 > 1 C: "Q1. NPA for 11 months → class?" · H: 6 s
 
@@ -248,7 +248,7 @@ N056 · No. For a short crop it takes two.
 
 > 1 C: "No: two seasons"
 
-N057 · And of a loan of ten lakh, only a broken machine is left, worth sixty thousand.
+N057 · And of a loan of ten lakh, only a broken machine is left, worth sixty thousand. Which room is that?
 
 > 1 C: "Q4. Dues 10 lakh, security Rs 60,000 → class?" · H: 9 s
 

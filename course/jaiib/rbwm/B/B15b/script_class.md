@@ -244,7 +244,7 @@ N055 · It is a closed user group.
 
 > 1 C: "Closed user group"
 
-N056 · Mrs Fernandes, the manager, asks who runs the switch between the cash machines today.
+N056 · Mrs Fernandes, the manager, asks who runs the switch between the cash machines today. Who is it?
 
 > 1 C: "Q3. Runs NFS today?" · H: 5 s
 

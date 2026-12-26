@@ -230,7 +230,7 @@ N052 · To the Lok Adalat.
 
 > 1 C: "Lok Adalat"
 
-N053 · A dealer owes thirty-one lakh, and does not open the door.
+N053 · A dealer owes thirty-one lakh, and does not open the door. Where to with him?
 
 > 1 C: "Q2. Owes 31 lakh, does not open the door → where?" · H: 6 s
 
