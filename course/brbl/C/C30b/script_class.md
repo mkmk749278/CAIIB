@@ -15,7 +15,7 @@
 N001 · Rukmini has written it on the back of a bill. Interest on her deposit, sixty-two thousand rupees. What arrived in her account, fifty-five thousand eight hundred. So six thousand two hundred are missing. Who has them?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · The Government has them, says Savitri. We only took them off and passed them on, in your name. You haven't lost them. They're already paid tax of yours.
+N002 · The Government has them, says Savitri. We only took them off and passed them on, in your name. You haven't lost them. It is tax already paid on your behalf.
 > 1 C: "₹62,000 interest − ₹6,200 = TAX already paid for her"
 
 N003 · Today we'll see why the bank does this, when it mustn't, and what we do when the tax office itself writes to us. There's an envelope on the desk already, and this time it's for the mill.
@@ -57,7 +57,7 @@ N013 · No. It's counted for the whole bank, one lakh twenty thousand.
 
 ## Please don't deduct
 
-N014 · But my whole income is so small that I pay no tax at all, says a woman at the next counter. Then she may tell us that in writing, at the start of the year. Once there were two papers for that. Fifteen G for the younger, fifteen H for those from sixty.
+N014 · But my whole income is so small that I pay no tax at all, says a woman at the next counter. Then she may tell us that in writing, at the start of the year. Once there were two papers for that. Fifteen G for younger depositors, and fifteen H for those aged sixty and above.
 > 3 C: "'No tax on my income' = DECLARATION · old: FORM 15G ( below 60 ), 15H ( 60+ )"
 
 N015 · Since April twenty twenty-six there's only one, form one hundred twenty-one. She hands it in on the twenty-eighth of May. For which year does it count, the one that's running, or the one that ended in March?
@@ -69,7 +69,7 @@ N016 · The one that's running. It can only stop what hasn't been deducted yet.
 
 ## A number for the one who deducts
 
-N017 · Whoever deducts tax needs a number of his own for it. Not the PAN, everybody has that. This one's called TAN. Tax Deduction and Collection Account Number. Ten places, letters and figures.
+N017 · Whoever deducts tax needs a number of his own for it. Not the PAN, everybody has that. This one's called TAN. Tax Deduction and Collection Account Number. Ten characters, made up of letters and numbers.
 > 4 C: "TAN = TAX DEDUCTION AND COLLECTION ACCOUNT NUMBER · 10 characters · s. 397 ( old s. 203A )"
 
 N018 · Shivappa pays his accountant, and has to deduct. Which number must he have for that, PAN or TAN?
@@ -135,7 +135,7 @@ N034 · And interest on a bad loan. Krishna Rice Mills owes us interest that we'
 N035 · No. Only when it really comes in, or when we've written it into our profit. Whichever is first.
 > 7 C: "✗ s. 56: when RECEIVED or CREDITED to profit and loss, the earlier"
 
-N036 · And two things for our customers. A shop with a turnover of over one crore needs a tax audit, an accountant who checks the books. If nearly nothing goes in cash, only above ten crore. A doctor or a lawyer, from fifty lakh.
+N036 · And two things for our customers. A shop with a turnover of over one crore needs a tax audit, an accountant who checks the books. If almost all transactions are non-cash, a tax audit is needed only above ten crore. A doctor or a lawyer, from fifty lakh.
 > 7 C: "TAX AUDIT, s. 63: turnover > ₹1 CRORE · > ₹10 crore if cash ≤ 5% · PROFESSION > ₹50 LAKH"
 
 N037 · And nobody may borrow twenty thousand rupees or more in cash. Shivappa's uncle gave sixty thousand, in notes. Was that allowed?
@@ -267,5 +267,5 @@ N073 · Above fifty thousand of interest, or above one lakh for people of sixty 
 N074 · Look at your last deposit statement. Is there a small line with T-D-S on it? Now you know where it went.
 > 12 C: "Your task: find the TDS line on a statement"
 
-N075 · Rukmini folds the bill. So it's still mine, she says. Then she takes out another one, from the bank this time. Processing fee, two thousand. And under it, three hundred sixty. For what's that, if you please?
+N075 · Rukmini folds the bill. So it's still mine, she says. Then she takes out another one, from the bank this time. Processing fee, two thousand. And under it, three hundred sixty. What is that extra amount for?
 > 12 C: "Next time: GST on what a bank does"

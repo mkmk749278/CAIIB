@@ -1,0 +1,150 @@
+<title>D22 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D22 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D22/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Ask the whole country + Who may ask? + What's a prospectus? + The red herring + One on the shelf + Two more + Not enough came + Sun for everybody + The quick round + Down from the chair (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Two crore. Raghu stands on a chair in the yard and shouts, who'd like to have a share of Tengina? The hens run away. Is that allowed? asks Kavya. No, says Mr. Sadashiva. For two reasons. You're a private company. And whoever asks strangers for money has to tell them the truth first, in writing. This paper's called a prospectus. There are four kinds of it. And round it there are a few numbers, and one of them, for the red herring, was asked nearly every time. How can a company get money for new shares? It asks everybody. It asks a few chosen ones. Or it asks those who already have some. Which one's shut for a private company? The public offer. So first Raghu turns Tengina into a public company. You know how. Special resolution, new articles. And who watches over it now? If the shares are to be traded on the exchange, it's SEBI. For all the others the Central Government. And the new shares, on paper or electronic? Only electronic. Raghu prints a poster, tasty biscuits, buy our shares now. Is that a prospectus? Yes. Every paper that invites the public to take shares. A notice, a circular, an advertisement. What must be on it? A date, the signatures, and everything that somebody has to know before he gives you his money. A copy has to go to the Registrar. When, before it's published, or after? Before, or on the same day. And from then on it doesn't keep for ever, like milk. Ninety days, and it's sour. Raghu files it on the first of March. May he still bring it out in July? No. The ninety days are over at the end of May. A soil expert writes in it, the ground's excellent. He's Raghu's partner in the company. May his report go in? No. The expert has to be independent, and agree in writing. And if you've promised, I'll build a biscuit factory with it, and then you want a hotel? You need a special resolution, a notice in two newspapers, and an exit offer for the shareholders who are against it. May he use the money in the meantime to buy or trade shares of other listed companies? No. Now the most asked one, the red herring prospectus. Raghu doesn't know yet at what price people will buy. Ninety rupees, a hundred? So he brings out this one, with something missing. What? The price, or the number of the shares. Why's it called that? On its first page there's a warning printed in red. People then bid, between ninety and a hundred, and so he finds out the price. That's called book building. And three days before the offer opens it has to be with the Registrar. The answer key of one old paper said thirty. That's wrong. The offer opens on the tenth. By when must it be there? By the seventh. Is he bound by it as he'd be by a full one? Just as much. And if something's different in the end, it has to be marked in the final one. When everything's closed, the final one goes to two places. Where? The Registrar and SEBI. Four statements about the red herring. The price is missing. It's filed three days before. It binds like a full one. It's filed after the offer has closed. Which one's wrong? The fourth. A big finance company brings out bonds four times a year. Does it have to write everything new each time? No. It puts one on the shelf, a shelf prospectus, and that holds for a whole year. Its first offer opened in January. It'd like to offer again in March, in June and in October. How many new full ones does it need? None. They all lie within the year. Be careful about when that one year starts. Since it was filed, or since the first offer opened? Since the first offer opened. And before the second offer it only tells what's new, in a small paper, the information memorandum. New debts, new charges. Does it need the four hundred pages all over again? No. Only the changes. Someone has already applied, reads those changes, and decides to pull out. He gets his money back in fifteen days. Does he need a reason for it? No. The news is reason enough. On the application form nobody wants to read four hundred pages. There a short one goes along with it. Red herring, or abridged prospectus? Abridged prospectus. And now a clever man. He doesn't offer the shares to the public. He allots them all to a merchant, and that merchant sells them on to the public. Is the paper of the merchant a prospectus? Yes. It's deemed to be one. It's taken to be so if he offers them within six months, or before the company has received the full payment. Price missing. For a whole year. Short, with the form. Through a middleman. Which four are these? Red herring, shelf, abridged, deemed. He's written in it, I need at least a crore and a half, otherwise it doesn't work. That's the minimum subscription. Only ninety lakh come. May he keep them? No. Everything goes back. He's got thirty days to reach it. What if he does it on the fortieth? Too late. The money goes back. And with his application somebody has to pay at least five per cent of the face value. A share of ten rupees. How much is five per cent of that? Fifty paise. And where does all this money lie in the meantime? In Raghu's current account? In a separate account, with a scheduled bank. That's where you come in. And before going ahead, he must apply to a stock exchange for permission to list the shares. Then he allots the shares, and he files a return of allotment with the Registrar. A case, five marks. In Ballari there's a public company, Devi Solar. It wants fifty crore from the public. One. It doesn't know its price yet. Which prospectus? Red herring. Two. The offer opens on the tenth of June. By when must it be filed? By the seventh. Three. The prospectus went to the Registrar on the first of January. In May it's published. Is it still good? No. More than ninety days. Four. The minimum's forty crore, and thirty-eight come in. What happens to the money? All of it back. Five. Next year it wants to offer bonds five times. Which prospectus fits? Shelf prospectus. Six short ones. One. Red herring, how many days before? Three. Two. Shelf, how long? One year. Three. How many days after filing may a prospectus still be issued? Ninety. Four. Application money at least? Five per cent. Five. May a private company issue a prospectus to the public? No. Six. Which prospectus helps to find the price? The red herring. Raghu gets down from the chair, and the hens come back. A prospectus, then. Tell me the four kinds, and the numbers three, ninety, fifteen, thirty and five. Red herring without the price, shelf for a year, abridged with the form, deemed through a middleman. And three days, ninety days. Fifteen for the refund, thirty for the minimum, and five per cent. Look up a company that's just offering its shares. Which kind of prospectus is it, and on which day does it open? Raghu writes his first sentence. We already sell all over India. Nagaveni reads over his shoulder. But that isn't true yet. Oh, says Raghu, but soon it will be."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

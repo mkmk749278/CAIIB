@@ -108,3 +108,5 @@
 | C27 | Yes, it matters. In the old law, Huliyappa would've had to go… | We don't agree, it says. | Bellundagi Homes Private Limited (Vasantha, Pasha): flat ₹50 lakh, damages ₹12 lakh; filed 4 May + 21 = 25 May |
 | C20 | Shivappa writes it by hand. He's got beautiful writing, with long tails.… | At the same moment, somebody in there starts a very big clock. | Rattihalli Cotton Mills Limited (Sudhamani, Anwar): term loan 0.85 + 0.20 = 1.05 crore ✓; 600 flats → 60 |
 | D09 | Raghu crumbles the copra between his fingers. It's small, broken, and a… | Bad luck. | Raichur rice (Fathima, Govind) |
+| D15b | Sue me. You aren't even registered. Nagaveni reads the letter aloud. Ninety… | Then you need somebody who doesn't exist. | Bagalkot weavers (Lakkamma, Yusuf) |
+| D22 | Two crore. Raghu stands on a chair in the yard and shouts,… | Oh, says Raghu, but soon it will be. | Ballari solar panels ( Devi Solar Ltd ) |
