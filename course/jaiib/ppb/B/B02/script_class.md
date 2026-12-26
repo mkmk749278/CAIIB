@@ -1,6 +1,6 @@
 # B02 · "How Much May He Draw Today?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B02 (cash credit, drawing power, overdraft, bills, packing credit)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 9 / 8.5 / 9 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B1.4, B2.3 (working capital facilities).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Vanaja (saree shop). Case: Ghod Commercial Bank, Shirur: Pallavi, Santosh, Mumtaz, Dnyaneshwar.
@@ -14,7 +14,7 @@ N001 · Rudresh the baker is on the phone, and he is shouting. My limit is three
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Last time you had to think about the size of that limit. For a small business there is a simple rule: one fifth of a year's sales. If he sells for fifteen lakh in a year, his limit is three lakh.
+N002 · Last time you had to think about the size of that limit. For a small business there is a simple rule: one fifth of a year's sales. If his sales in a year are fifteen lakh, his limit is three lakh.
 
 > 1 C: "Homework: small business → limit = 20 % of a year's expected sales · Rs 15 lakh → Rs 3 lakh"
 
@@ -36,7 +36,7 @@ N006 · Where does a business mostly get this money? Not from its shares, and no
 
 > 1 C: "Main source for current assets: BANK working capital finance"
 
-N007 · It comes in four shapes. Cash credit, overdraft, a short loan for a fixed time, and bills that we buy.
+N007 · It comes in four forms. Cash credit, overdraft, a working capital loan for a fixed time, and bills that we buy.
 
 > 1 C: "CASH CREDIT · OVERDRAFT · WCDL (working capital demand loan) · BILLS purchased / discounted"
 
@@ -144,7 +144,7 @@ N032 · Now a cheque. This sum has come up more than once. Her sister has a limi
 
 > 1 C: "Limit 80,000 · drawn 18,000 · cheque 60,000 → pay?" · H: 12 s
 
-N033 · Yes. Sixty-two thousand are still free, and sixty is less. Two thousand are left.
+N033 · Yes. Sixty-two thousand is still free, and sixty is less. Two thousand is left.
 
 > 1 C: "80,000 − 18,000 = 62,000 → PAY · Rs 2,000 left"
 
@@ -162,7 +162,7 @@ N036 · So how do you tell the two apart? The cash credit lives on stock and bil
 
 ## Bills, and money before the ship
 
-N037 · Now the fourth shape, the bills. Rudresh also has a big bill on a hotel, for ninety days. We can buy it from him. He gets the money today, less the interest, and we collect it later.
+N037 · Now the fourth form, the bills. Rudresh also has a big bill drawn on a hotel, payable in ninety days. We can buy it from him. He gets the money today, less the interest, and we collect it later.
 
 > 1 C: "BILL PURCHASE / DISCOUNTING: money now, less discount"
 
@@ -174,7 +174,7 @@ N039 · Sometimes his foreign buyer helps him too. The buyer's bank promises to 
 
 > 1 C: "RED CLAUSE letter of credit: advance before shipment"
 
-N040 · With a green clause he gets even the storage at the port paid.
+N040 · With a green clause, his storage at the port is covered as well.
 
 > 1 C: "GREEN CLAUSE: advance + storage at the port"
 
@@ -280,7 +280,7 @@ N064 · Three months. Third. After how many days without credits is an overdraft
 
 > 1 C: "3 months · Memory 3: out of order after?" · H: 5 s
 
-N065 · Ninety. And the last. Name the four shapes of working capital.
+N065 · Ninety. And the last. Name the four forms of working capital.
 
 > 1 C: "90 days · Memory 4: four forms?" · H: 10 s
 
