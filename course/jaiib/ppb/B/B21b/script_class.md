@@ -18,7 +18,7 @@ N002 · His father has three acres. Half of it carries paddy, the other half sug
 
 > 1 C: "Homework: 1.5 acres paddy + 1.5 acres sugarcane → limit?"
 
-N003 · Not by asking Nagappa. He would say, as much as possible. There is a list, and we will calculate with it, on a card that every farmer can have.
+N003 · Not by asking Nagappa. He would say, as much as possible. There is a list, and we will calculate with it, for a card that every farmer can have. The Kisan Credit Card, K-C-C.
 
 > 1 C: "KISAN CREDIT CARD (KCC)"
 
@@ -78,7 +78,7 @@ N016 · But he must also eat, and bring the harvest home. For that we add ten pe
 
 > 1 C: "+ 10 % POST-HARVEST and HOUSEHOLD"
 
-N017 · And his pump breaks, and his fence falls. Twenty per cent for that.
+N017 · And his pump breaks, and his fence falls. For the repair of such farm assets we add twenty per cent.
 
 > 1 C: "+ 20 % REPAIR and MAINTENANCE of farm assets"
 
@@ -104,7 +104,7 @@ N022 · This formula has been asked more than ten times. The trap is that some p
 
 ## Five years
 
-N023 · Everything gets dearer. So from the second year we add ten per cent each year, on the limit of the year before.
+N023 · Everything gets costlier. So from the second year we add ten per cent each year, on the limit of the year before.
 
 > 1 C: "From year 2: + 10 % each year on the LAST limit"
 
@@ -150,7 +150,7 @@ N033 · One lakh fifty thousand.
 
 ## Old card, new card
 
-N034 · How long does a card live? Five years, by the rules of today. And the term loan in it too.
+N034 · How long is a card valid? Five years, by the rules of today. And the term loan in it too.
 
 > 1 C: "Rules in force on 31 Dec 2026: KCC valid 5 YEARS, term loan 5 years"
 

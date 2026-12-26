@@ -28,7 +28,7 @@ N004 · Nagappa bends down. Seed, he says, manure, wages, and diesel for the pum
 
 > 1 C: "Seed, fertiliser, wages, diesel"
 
-N005 · For that he takes a crop loan. It lives as long as the crop, from sowing until he has sold it, at most twelve months.
+N005 · For that he takes a crop loan. It runs as long as the crop, from sowing until he has sold it, at most twelve months.
 
 > 1 C: "CROP LOAN (short-term): from sowing to marketing, up to 12 MONTHS"
 
@@ -58,7 +58,7 @@ N011 · There is a woman at the edge of the field, Huligemma. She has no land. S
 
 > 1 C: "Farm labourer without land → farm loan?"
 
-N012 · Yes. For farm credit you need not own the earth.
+N012 · Yes. For farm credit you need not own the land.
 
 > 1 C: "Yes"
 
@@ -88,7 +88,7 @@ N018 · Nagappa scratches his neck. My father had to pawn his bullocks for every
 
 > 1 C: "Security?"
 
-N019 · For small loans, nothing. Up to two lakh rupees a bank may ask for no security, and for no money of his own.
+N019 · For small loans, nothing. Up to two lakh rupees a bank may ask for no security, and for no margin, no money of his own.
 
 > 1 C: "Up to Rs 2 LAKH per borrower: NO COLLATERAL, NO MARGIN (since 1 January 2025)"
 
@@ -154,7 +154,7 @@ N034 · Eight thousand rupees.
 
 > 1 C: "4 % = Rs 8,000"
 
-N035 · And if he forgets the date?
+N035 · And if he misses the date?
 
 > 1 C: "Repaid late → interest?" · H: 8 s
 
