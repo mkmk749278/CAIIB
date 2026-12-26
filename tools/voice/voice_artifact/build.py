@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the voice-pages + progress artifact into .cache/voice_artifact/.
 
-Usage: build.py <state.json> [abm <folder that holds course/abm>]
-  "abm" builds the private ABM page (slug in PLAYBOOK §9) into .cache/voice_artifact_abm/.
+Usage: build.py <state.json> [abm|abfm|brbl [<folder that holds course/<paper>>]]
+  a paper name builds that paper's private page (slugs in PLAYBOOK §9) into .cache/voice_artifact_<paper>/.
   state.json = the live tick state. ALWAYS take it from the live artifact first
   (read index.html of slug 8890be13-c503-4cdf-899c-2307549f769c and copy the JSON
   in <script id="state">), or the owner's ticks are lost. Then set "enh" / "vid"
@@ -14,11 +14,18 @@ import glob, json, os, re, shutil, sys
 H = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(os.path.dirname(os.path.dirname(H)))
 OUT = R + '/.cache/voice_artifact'
-ABM = 'abm' in sys.argv[2:3]
+MODS = {'abm': ('Statistics', 'Human Resource Management', 'Credit Management', 'Compliance and Governance'),
+        'abfm': ('The Management Process', 'Advanced Financial Management', 'Valuation, Mergers and Acquisitions', 'Emerging Business Solutions'),
+        'brbl': ('Regulations and Compliance', 'Banking Laws, Part A', 'Banking Laws, Part B', 'Commercial and Other Laws')}
+PAPER = (sys.argv[2:3] or [''])[0]
+if PAPER and PAPER not in MODS:
+    sys.exit(f'unknown paper {PAPER}: use ' + ', '.join(MODS))
 COURSE = R + '/course/bfm'
 TITLE = 'BFM voice pages: Modules A, B, C and D'
-if ABM:
-    OUT += '_abm'; COURSE = (sys.argv[3] if len(sys.argv) > 3 else R) + '/course/abm'; TITLE = 'ABM voice pages'
+if PAPER:
+    OUT += '_' + PAPER; COURSE = (sys.argv[3] if len(sys.argv) > 3 else R) + '/course/' + PAPER; TITLE = PAPER.upper() + ' voice pages'
+WAIT = os.environ.get('WAIT', '').split()  # classes the owner should not record yet
+NAMES = {('abm', 'C01'): 'Credit: Importance, History, Principles'}
 SPECIAL = {'A/A1': 'A01', 'A/A9_incoterms': 'A07', '00_start': '00'}
 
 def key(i):
@@ -31,13 +38,20 @@ def lessons():
         f, s = p + '/voice_page_class.html', p + '/script_class.md'
         if not (os.path.exists(f) and os.path.exists(s)):
             continue
-        if ABM and 'LOCKED' not in open(s).read(3000):
+        if PAPER and 'LOCKED' not in open(s).read(3000):
             continue
         i = SPECIAL.get(os.path.relpath(p, COURSE), os.path.basename(p))
         head = next(l for l in open(s) if l.startswith('# '))
         m = re.search(r'"([^"]+)"', head)
         name = m.group(1) if m else re.split(r'\s·\s*CLASS EDITION', head[2:])[0].split('·', 1)[-1].strip()
         name = re.sub(r'\s*[—-]+\s*Class Script\s*$', '', name)
+        if PAPER:  # file-style headings: take the title out, or use the plan's
+            name = re.sub(r'^(Module \w · )?(Lesson )?[A-D]\d+\w* *[·—-] *|^(CAIIB )?AB\w+ (Script|[A-D]\d+)?[^—]*— *|^Module \w · Lesson \w+( *[·—] *|$)|\s*\(r\d\)', '', name).strip()
+            if not name or re.match(r'(Class|Lesson) ', name):
+                t = re.search(r'^# Title: (.+)$', open(s).read(), re.M)
+                name = t.group(1) if t else NAMES.get((PAPER, i), i)
+            if i in WAIT:
+                name += ' (WAIT: still being polished)'
         parts = len(re.findall(r'^## part_\d+', open(p + '/voice_class.md').read(), re.M))
         out.append([i, name, parts, f])
     return sorted(out, key=lambda x: key(x[0]))
@@ -45,19 +59,30 @@ def lessons():
 def main():
     state = json.load(open(sys.argv[1]))
     shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
-    les = lessons()
+    les = lessons(); packs = {}
     for i, _, _, f in les:
-        shutil.copy(f, f'{OUT}/{i}.html')
         h = open(f).read()
         parts = json.loads(re.search(r'^const PARTS = (.*);$', h, re.M).group(1))
-        json.dump([{'file': x['file'], 'section': x['section'], 'text': ' '.join(t['text'] for t in x['turns'])}
-                   for x in parts], open(f'{OUT}/{i}.json', 'w'), ensure_ascii=False)
+        parts = [{'file': x['file'], 'section': x['section'], 'text': ' '.join(t['text'] for t in x['turns'])} for x in parts]
+        if PAPER:  # one file per module (A.json …): a paper has up to 324 files otherwise
+            packs.setdefault(i[0], {})[i] = parts
+        else:
+            shutil.copy(f, f'{OUT}/{i}.html')
+            json.dump(parts, open(f'{OUT}/{i}.json', 'w'), ensure_ascii=False)
+    for m, d in packs.items():
+        json.dump(d, open(f'{OUT}/{m}.json', 'w'), ensure_ascii=False, indent=0)
     shutil.copy(H + '/officeros.webp', OUT + '/officeros.webp')
     app = open(H + '/app.js').read().replace('__LESSONS__', json.dumps([l[:3] for l in les])).replace('BFM voice pages: Modules A, B, C and D', TITLE)
-    if ABM:
-        app = app.replace('BFM voice pages and progress', 'ABM voice pages and progress')
-        for a, b in (('International Banking', 'Statistics'), ('Risk Management', 'Human Resource Management'), ('Treasury Management', 'Credit Management'), ('Balance Sheet Management', 'Compliance and Governance')):
+    if PAPER:
+        app = app.replace('BFM voice pages and progress', PAPER.upper() + ' voice pages and progress')
+        for a, b in (("fetch(id+'.json').then(function(r){return r.json()}).then(function(j){cache[id]=j;render()}",
+                      "fetch(id[0]+'.json').then(function(r){return r.json()}).then(function(j){for(var q in j)cache[q]=j[q];render()}"),
+                     ("var f=el('a','full','Open the full voice page ›');f.href=id+'.html';p.appendChild(f);", ''),
+                     ('Could not load. Open the full page below.', 'Could not load. Close the lesson and open it again.')):
+            assert app.count(a) == 1, a
             app = app.replace(a, b)
+        for a, b in zip(('International Banking', 'Risk Management', 'Treasury Management', 'Balance Sheet Management'), MODS[PAPER]):
+            app = app.replace('· ' + a, '· ' + b)
     js = json.dumps(state).replace('<', '\\u003c')
     html = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" '
             'content="width=device-width,initial-scale=1">\n<title>' + TITLE + '</title>\n'
