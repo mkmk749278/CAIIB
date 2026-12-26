@@ -40,7 +40,7 @@ Six small glasses of tea stand on the wall outside Bhadra Bank, and one of them 
 
 Basanna has had this tea stall at our gate for eleven years. Last year he earned three lakh, after all his costs. The textile mill at the edge of the town earned three crore.
 
-Which is the better business? That was your question. Chethan, our new sales officer, laughs. Three crore, of course.
+Which is the better business, the mill with three crore, or the tea stall with three lakh? Our last class ended with this question. Chethan, our new sales officer, laughs. Three crore, of course.
 
 Poornima, our manager, drinks her tea and says only one sentence. Ask them how much they needed for it.
 
@@ -108,13 +108,13 @@ Shanta pays her shop assistant ninety thousand a year. Between which two profits
 
 Between gross profit and operating profit.
 
-And in the options you may meet a netted profit. There is no such thing.
+And in exam options you may meet a netted profit. It is a trap, there is no such thing.
 
-Today we stay on the first step. The other two are waiting for the next class.
+Today we stay mostly on the first step. The other two get their full turn in the next class.
 
 The cost of what was sold has a name of its own. Cost of goods sold, C-O-G-S. For Shanta it is milk, sugar, gas, and the man who stirs the pot.
 
-Sales minus the cost of goods sold. That is the gross profit.
+Net sales minus the cost of goods sold. That is the gross profit.
 
 Net sales only means, without what was brought back.
 

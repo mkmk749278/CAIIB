@@ -14,7 +14,7 @@ N001 · On the loan desk of Bhadra Bank, a number is lying face down. Akash, who
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · He wants a loan of three lakh for a small delivery van. And you had to think, whom can a bank ask about a man like him?
+N002 · He wants a loan of three lakh for a small delivery van. Last time you were asked, whom can a bank ask about a man like him?
 
 > 1 C: "Homework: whom does a bank ask about you?"
 

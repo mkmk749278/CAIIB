@@ -40,7 +40,7 @@ Two men sit on the bench at the loan desk of Bhadra Bank, and each of them is ho
 
 Jayaram wants to build a house. Sadiq's daughter is getting married. Both ask for ten lakh.
 
-You had to say who pays the lower rate, and why.
+At the end of our last class you were asked who pays the lower rate, and why.
 
 Jayaram does. And the reason is not that we like houses better than weddings.
 

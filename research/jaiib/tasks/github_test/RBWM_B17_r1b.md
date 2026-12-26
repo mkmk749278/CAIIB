@@ -38,7 +38,7 @@ B17 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Two hundred rupees, in blue ink, on a slip as thin as onion skin. Chethan has put it on the counter of Bhadra Bank, and an old man bends over it with a magnifying glass. That is my handwriting, says Venkoba. He was head cashier here for thirty years. You may touch it, but carefully.
 
-You were to say what came first. The cash machine, the credit card, or the internet bank?
+Our last class left you with a question, what came first. The cash machine, the credit card, or the internet bank?
 
 The credit card. In the fifties, in America, and in India in nineteen eighty.
 

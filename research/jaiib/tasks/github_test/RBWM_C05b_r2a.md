@@ -38,7 +38,7 @@ C05b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 There are two Rahmaths in the computer. Both live in Davanagere, both were born in May. One has a savings account and the other a locker. Rahmath of Bhadra Bank looks at the screen and says, that is me, twice. Hello, whichever of you that may be.
 
-At the end of our last class you were asked, where does a bank with four million customers begin?
+Our last class left you with a question, where does a bank with four million customers begin?
 
 It begins here, by finding out who is who. Before we send anybody a birthday card, we must know that there is only one of her.
 

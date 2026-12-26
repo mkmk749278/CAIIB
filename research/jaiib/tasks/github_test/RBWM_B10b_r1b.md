@@ -40,7 +40,7 @@ Rahmath of Bhadra Bank has put a pumpkin on the loan desk, and next to it a smal
 
 In his papers it says, the rate is repo plus two and a half per cent.
 
-Who decides the repo rate, and why must a loan hang on it? That was your question.
+Who decides the repo rate, and why must a loan hang on it? Our last class ended with this question.
 
 The pumpkin, says Rahmath, is the same for everybody. The price for it is written at the market. And the spices are ours.
 

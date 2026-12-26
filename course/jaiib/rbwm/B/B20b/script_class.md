@@ -14,7 +14,7 @@ N001 · The paddy stands up to the knee, and is so green that it hurts the eyes.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · This field stands as security for a loan. You were asked whether SARFAESI helps here.
+N002 · This field stands as security for a loan. Our last class left you with a question, whether SARFAESI helps here.
 
 > 1 C: "Homework: a paddy field as security?"
 

@@ -38,7 +38,7 @@ B19 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Ten minutes to seven in the evening. Nataraj, a man with a brown folder and polished shoes, stands before the house where Mahantesh rehearses with his wedding band. From inside comes a march. Chethan from Bhadra Bank is with him, to learn. Come along, but quietly, it is not our house.
 
-May he go in, in the evening? This was your question.
+May he go in, in the evening? That was the question at the end of our last class.
 
 Until seven, yes. After seven he may not even ring up. He has ten minutes.
 

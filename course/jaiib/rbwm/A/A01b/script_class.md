@@ -22,7 +22,7 @@ N003 · He looks around the hall. In all my years, he says, no bank ever asked m
 
 > 1 C: ""Now they telephone me during my nap""
 
-N004 · What happened in between? You took that question home with you. Let us find out, and he will tell us the first half himself.
+N004 · What changed in between? That was the question at the end of our last class. Let us find out, and Somashekhar will tell us the first half himself.
 
 > 1 C: "Homework: what changed in 1991?"
 
@@ -170,7 +170,7 @@ N038 · And who stayed? Standard Chartered and H-S-B-C still serve ordinary cust
 
 > 1 C: "STAYED: Standard Chartered · HSBC"
 
-N039 · A list says, B-N-P Paribas, Citibank, Punjab National Bank, A-B-N Amro. Which one never was a foreign bank that left?
+N039 · A list says, B-N-P Paribas, Citibank, Punjab National Bank, A-B-N Amro. Which one is not a foreign bank that left Indian retail banking?
 
 > 1 C: "BNP Paribas · Citibank · Punjab National Bank · ABN Amro → odd one out?" · H: 6 s
 
@@ -242,7 +242,7 @@ N055 · And the answer must come fast. The time between the application and the 
 
 > 1 C: "TAT = turnaround time"
 
-N056 · The third is control. We check who the customer is, that is K-Y-C, know your customer. We give points to every borrower by one and the same method. That is credit scoring. And we collect in time.
+N056 · The third is control. We check who the customer is, that is K-Y-C, know your customer. We give points to every borrower by the same method. That is credit scoring. And we follow up, so that repayments come in on time.
 
 > 1 C: "3. CONTROL: KYC, fraud checks · CREDIT SCORING · collections"
 
@@ -258,7 +258,7 @@ N059 · The book adds two from outside the bank. Customers who are creditworthy,
 
 > 1 C: "Also: CREDITWORTHINESS of customers · CONSUMER PROTECTION environment"
 
-N060 · And channels where the customer serves himself without a clerk. That is direct banking.
+N060 · And inside the bank there are channels where the customer serves himself without a clerk. That is direct banking.
 
 > 1 C: "DIRECT BANKING channels · efficient delivery mechanism"
 

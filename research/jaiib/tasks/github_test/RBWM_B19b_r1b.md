@@ -38,7 +38,7 @@ B19b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Under a neem tree behind the court of Davanagere there are twelve tables, and four hundred people waiting for their names to be called. At table seven sits a judge, who is eating an orange. Rahmath of Bhadra Bank and Mahantesh share a bench. There is room on it for you.
 
-You were to find a place where a settlement counts like a judgment, and costs nothing.
+At the end of our last class you were asked to find a place where a settlement counts like a judgment, and costs nothing.
 
 It is here. The people's court. The Lok Adalat.
 

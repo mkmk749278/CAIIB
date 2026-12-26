@@ -14,7 +14,7 @@ N001 · Congratulations Girija, your loan is ready, five minutes, no papers. Gir
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Your question was, who is really lending, when an app offers a loan?
+N002 · Last time you were asked, who is really lending, when an app offers a loan?
 
 > 1 C: "Homework: who is really lending?"
 

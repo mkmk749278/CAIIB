@@ -38,7 +38,7 @@ D01b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Today Vanajakshi has brought biscuits, and a man with rimless glasses is sitting beside her. This is Mr Hegde. He does not work for Bhadra Bank. He works for a subsidiary, a company that the bank owns. Take one, they are with cashew.
 
-Why a separate company? At the end of our last class you were asked, may the bank itself manage her funds and shares?
+Why a separate company? Last time you were asked, may the bank itself manage her funds and shares?
 
 No. RBI does not allow it. If shares fall, the people with savings at the counter must not suffer.
 

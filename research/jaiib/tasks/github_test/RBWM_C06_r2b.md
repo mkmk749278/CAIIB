@@ -40,7 +40,7 @@ Eknath has drawn a calendar on the back of an invoice, and he has crossed off th
 
 He paid seventy-five thousand to a supplier for spare parts. The money left us, and never arrived there. And we had not answered him.
 
-At the end of our last class you were asked, where can such a customer go, and what does it cost him?
+When we parted last time, you were asked, where can such a customer go, and what does it cost him?
 
 He can go to the RBI Ombudsman. And it costs him nothing.
 

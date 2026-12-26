@@ -38,7 +38,7 @@ B16b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Girija puts three plastic bags on Rahmath's desk. In each one are the papers of one bank. The third bag has a hole, and behind her a trail of slips leads through Bhadra Bank to the door. Good morning, mind the slips, you are standing on one.
 
-Must she do that? That was your question.
+Must she do that? This was the last question of the class before.
 
 No. Not any more. There is somebody who can carry it for her, without looking inside.
 

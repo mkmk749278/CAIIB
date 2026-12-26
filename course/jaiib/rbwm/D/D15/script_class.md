@@ -14,7 +14,7 @@ N001 · Mr Anantha is lying on his stomach in the empty flat, and is looking alo
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · How does he find out what a house is worth? You were to think about it.
+N002 · How does he find out what a house is worth? We closed our last class with this question.
 
 > 1 C: "Homework: how does a valuer find out what a house is worth?"
 

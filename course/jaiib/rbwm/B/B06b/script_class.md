@@ -18,7 +18,7 @@ N002 · This is Roopa, eleven years old. She has won three thousand rupees in a 
 
 > 1 C: "Roopa, 11, prize money Rs 3,000"
 
-N003 · Can a child of eleven have an account that she runs by herself? You had time to think.
+N003 · Can a child of eleven have an account that she runs by herself? That was the question at the end of our last class.
 
 > 1 C: "Homework: a child of eleven: an account of her own?"
 

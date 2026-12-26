@@ -18,7 +18,7 @@ N002 · He earns two and a half lakh a year. A house for such a man? With help o
 
 > 1 C: "Homework: how much does the government add?"
 
-N003 · You were asked how much of the interest it pays. We shall calculate it, together with him.
+N003 · Our last class left you with a question, how much of the interest it pays. We shall calculate it, together with him.
 
 > 1 C: "We shall calculate it with him"
 

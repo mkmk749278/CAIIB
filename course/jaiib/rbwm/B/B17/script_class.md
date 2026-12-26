@@ -14,7 +14,7 @@ N001 · Two hundred rupees, in blue ink, on a slip as thin as onion skin. Chetha
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · You were to say what came first. The cash machine, the credit card, or the internet bank?
+N002 · Our last class left you with a question, what came first. The cash machine, the credit card, or the internet bank?
 
 > 1 C: "Homework: ATM, credit card, internet banking: first?"
 

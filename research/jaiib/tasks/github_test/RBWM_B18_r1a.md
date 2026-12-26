@@ -38,7 +38,7 @@ B18 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 On the fifth of the month, nothing came. On the sixth, Farida of the vegetable cart sends her son to Bhadra Bank, with a cauliflower and a message. My mother says, she has not forgotten you. Good morning, Junaid, and good morning to you as well.
 
-Her first loan, and the first gap. You were to say what the bank may do now.
+Her first loan, and the first gap. When we parted last time, you were asked what the bank may do now.
 
 Take her cart away? No. It may ring up and ask what has happened. For a long time it can do nothing more, and it need not.
 

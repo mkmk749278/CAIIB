@@ -38,7 +38,7 @@ B04 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 On the loan desk of Bhadra Bank, a number is lying face down. Akash, who brings parcels on his scooter, does not dare to turn it over. You may stand behind him, but please do not read it aloud.
 
-He wants a loan of three lakh for a small delivery van. And you had to think, whom can a bank ask about a man like him?
+He wants a loan of three lakh for a small delivery van. Last time you were asked, whom can a bank ask about a man like him?
 
 Not the neighbours, and not his boss. It asks a company that he has never heard of, and there he is a number with three digits.
 

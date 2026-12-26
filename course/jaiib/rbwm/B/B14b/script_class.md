@@ -18,7 +18,7 @@ N002 · Every month I need a whole day for this, says Gurumurthy. And if I do it
 
 > 1 C: "Eighty envelopes, one day"
 
-N003 · Must he? That was your question.
+N003 · Must he? We closed our last class with this question.
 
 > 1 C: "Homework: 80 salaries: 80 payments?"
 

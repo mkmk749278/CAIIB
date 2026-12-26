@@ -14,7 +14,7 @@ N001 · On the fifth of the month, nothing came. On the sixth, Farida of the veg
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Her first loan, and the first gap. You were to say what the bank may do now.
+N002 · Her first loan, and the first gap. When we parted last time, you were asked what the bank may do now.
 
 > 1 C: "Homework: one instalment is missed: what may the bank do?"
 

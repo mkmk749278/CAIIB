@@ -18,7 +18,7 @@ N002 · Basanna has had this tea stall at our gate for eleven years. Last year h
 
 > 1 C: "Tea stall: Rs 3 lakh · mill: Rs 3 crore"
 
-N003 · Which is the better business? That was your question. Chethan, our new sales officer, laughs. Three crore, of course.
+N003 · Which is the better business, the mill with three crore, or the tea stall with three lakh? Our last class ended with this question. Chethan, our new sales officer, laughs. Three crore, of course.
 
 > 1 C: "Homework: which is the better business?"
 
@@ -160,11 +160,11 @@ N036 · Between gross profit and operating profit.
 
 > 1 C: "Operating expense"
 
-N037 · And in the options you may meet a netted profit. There is no such thing.
+N037 · And in exam options you may meet a netted profit. It is a trap, there is no such thing.
 
 > 1 C: ""Netted profit" ✗"
 
-N038 · Today we stay on the first step. The other two are waiting for the next class.
+N038 · Today we stay mostly on the first step. The other two get their full turn in the next class.
 
 > 1 C: "Today: gross profit"
 
@@ -174,7 +174,7 @@ N039 · The cost of what was sold has a name of its own. Cost of goods sold, C-O
 
 > 1 C: "COST OF GOODS SOLD (COGS)"
 
-N040 · Sales minus the cost of goods sold. That is the gross profit.
+N040 · Net sales minus the cost of goods sold. That is the gross profit.
 
 > 1 C: "GROSS PROFIT = NET SALES − COGS"
 

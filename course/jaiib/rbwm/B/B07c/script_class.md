@@ -18,7 +18,7 @@ N002 · T-D-S, it says there. And behind it an amount with a minus.
 
 > 1 C: "TDS, with a minus"
 
-N003 · You had Parvathi's case with you. She is sixty-one, with ninety thousand rupees of interest in this year. Does the bank take tax away from it?
+N003 · At the end of our last class you heard of Parvathi's case. She is sixty-one, with ninety thousand rupees of interest in this year. Does the bank take tax away from it?
 
 > 1 C: "Homework: 61 years, Rs 90,000 of interest: TDS?"
 

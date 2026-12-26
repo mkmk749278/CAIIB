@@ -18,7 +18,7 @@ N002 · His well is dry. A deeper one costs a lakh and a half. And his money is 
 
 > 1 C: "Fixed deposit: Rs 2 lakh, 5 months to go"
 
-N003 · What does he lose, if he breaks it? The interest, or his own money? You had this question with you.
+N003 · What does he lose, if he breaks it? The interest, or his own money? We closed our last class with this question.
 
 > 1 C: "Homework: does he lose interest, or his own money?"
 

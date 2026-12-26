@@ -38,7 +38,7 @@ B16 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Congratulations Girija, your loan is ready, five minutes, no papers. Girija holds her phone away from her as if it were hot. The whole queue in Bhadra Bank has heard it, and an old man asks, where do you get that? Come closer, we shall look at it together.
 
-Your question was, who is really lending, when an app offers a loan?
+Last time you were asked, who is really lending, when an app offers a loan?
 
 There are three. And you must be able to tell them apart.
 

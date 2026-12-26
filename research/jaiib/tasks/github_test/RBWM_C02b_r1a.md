@@ -38,7 +38,7 @@ C02b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Zubeida the tailor puts her ear against the cash machine outside Bhadra Bank. It is counting, she says. I can hear it. But it gives nothing. On her phone it says that four thousand have gone. Come and listen, too.
 
-Your question was, how long must she wait, and what does she get for it?
+In our last class I asked you at the end, how long must she wait, and what does she get for it?
 
 Five days at the most. After that it is a hundred rupees for every day.
 

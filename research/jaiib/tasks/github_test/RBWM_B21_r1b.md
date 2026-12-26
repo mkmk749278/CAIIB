@@ -38,7 +38,7 @@ B21 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 By noon, please, says a voice on the telephone. Poornima, the manager of Bhadra Bank, looks at the clock. It is twenty to eleven. The regional office wants to know how many loans are more than thirty days late. Good day, we need every eye.
 
-Your question was, how does she get this number by noon?
+When we parted last time, you were asked, how does she get this number by noon?
 
 Rahmath has already fetched the first folder. There are nine hundred. Chethan says, wait. And he presses a button.
 

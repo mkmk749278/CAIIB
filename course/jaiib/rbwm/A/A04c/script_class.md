@@ -48,7 +48,7 @@ N009 · Forty crore.
 
 > 1 C: "(35 + 45) ÷ 2 = Rs 40 crore"
 
-N010 · It earned sixty lakh, net. Mind the units. Forty crore are four thousand lakh. So what is the return on assets?
+N010 · It earned sixty lakh, net. Mind the units. Forty crore is four thousand lakh. So what is the return on assets?
 
 > 1 C: "60 ÷ 4,000 lakh = ?" · H: 15 s
 
@@ -214,7 +214,7 @@ N048 · Fifteen per cent. Now it looks quite different.
 
 > 1 C: "ROE = 15 %"
 
-N049 · So the return on assets looks at the whole box, and the return on equity only at the owners' part.
+N049 · These two are the main traditional measures of profitability. The return on assets looks at the whole box, and the return on equity only at the owners' part.
 
 > 1 C: "ROA: all assets · ROE: owners' funds only"
 
@@ -334,7 +334,7 @@ N077 · Tier one capital, divided by the total exposure. This is the leverage ra
 
 > 1 C: "BASEL III LEVERAGE RATIO = TIER 1 CAPITAL ÷ TOTAL EXPOSURE"
 
-N078 · A safe loan and a risky loan count the same here. It does not look at the risk.
+N078 · A safe loan and a risky loan count the same here. It does not use any risk weights.
 
 > 1 C: "NOT risk-based: no risk weights"
 

@@ -18,7 +18,7 @@ N002 · Shivappa, a retired postman, holds his passbook to his chest. My money w
 
 > 1 C: "Was the money in there?"
 
-N003 · That was your question too. The branch computer burns. Are the accounts gone?
+N003 · Our last class ended with this question. The branch computer burns. Are the accounts gone?
 
 > 1 C: "Homework: are the accounts gone?"
 

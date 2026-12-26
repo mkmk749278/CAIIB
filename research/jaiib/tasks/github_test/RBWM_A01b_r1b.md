@@ -42,7 +42,7 @@ He is Somashekhar, the father of Chethan, our new sales officer. He worked in th
 
 He looks around the hall. In all my years, he says, no bank ever asked me if I wanted a loan. Now they telephone me during my nap.
 
-What happened in between? You took that question home with you. Let us find out, and he will tell us the first half himself.
+What changed in between? That was the question at the end of our last class. Let us find out, and Somashekhar will tell us the first half himself.
 
 In nineteen eighty, says Somashekhar, the bank manager came to our mill twice a month. To the owner. He never looked at us.
 
@@ -112,7 +112,7 @@ Why did they fail? Think like a shopkeeper. They had perhaps forty branches in a
 
 And who stayed? Standard Chartered and H-S-B-C still serve ordinary customers here.
 
-A list says, B-N-P Paribas, Citibank, Punjab National Bank, A-B-N Amro. Which one never was a foreign bank that left? (pause 6 seconds)
+A list says, B-N-P Paribas, Citibank, Punjab National Bank, A-B-N Amro. Which one is not a foreign bank that left Indian retail banking? (pause 6 seconds)
 
 Punjab National Bank. It is one of our own public sector banks.
 
@@ -146,7 +146,7 @@ Its price must be clear, and fair to the risk. A safe borrower pays less. That i
 
 And the answer must come fast. The time between the application and the decision has a name, turnaround time, T-A-T.
 
-The third is control. We check who the customer is, that is K-Y-C, know your customer. We give points to every borrower by one and the same method. That is credit scoring. And we collect in time.
+The third is control. We check who the customer is, that is K-Y-C, know your customer. We give points to every borrower by the same method. That is credit scoring. And we follow up, so that repayments come in on time.
 
 Many banks do this in one central office for all branches, so that Rahmath can look after people and not after paper.
 
@@ -154,7 +154,7 @@ And the fourth pillar is sitting here and eating holige. People. Staff who are t
 
 The book adds two from outside the bank. Customers who are creditworthy, that means they can be trusted to repay. And laws that protect the consumer.
 
-And channels where the customer serves himself without a clerk. That is direct banking.
+And inside the bank there are channels where the customer serves himself without a clerk. That is direct banking.
 
 A bank has the best app in town. But its staff laugh at complaints, and customers leave. Which of the four pillars is broken? (pause 6 seconds)
 

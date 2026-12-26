@@ -14,7 +14,7 @@ N001 · Under Poornima's desk at Bhadra Bank stands an umbrella, though it has n
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · You were asked how much a bank must put aside for a bad loan.
+N002 · In our last class I asked you at the end how much a bank must put aside for a bad loan.
 
 > 1 C: "Homework: how much to set aside?"
 

@@ -14,7 +14,7 @@ N001 · There are seven steps up to the roof of Bhadra Bank, and Mr Srinivas has
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Five lakh and forty thousand. What does he pay on it? This you were to work out.
+N002 · Five lakh and forty thousand. What does he pay on it? This was the last question of the class before.
 
 > 1 C: "Homework: total income Rs 5.40 lakh: how much tax?"
 

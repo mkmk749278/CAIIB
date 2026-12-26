@@ -40,7 +40,7 @@ It is seven minutes past three, and Gurumurthy the builder is running into Bhadr
 
 The builder has forty lakh, for a piece of land, and the other one four hundred rupees, for his grandson.
 
-Which road do you give to whom? You had that question with you.
+Which road do you give to whom? That was the question at the end of our last class.
 
 There are two, and both belong to RBI. One is a bus, and one is a taxi.
 

@@ -14,7 +14,7 @@ N001 · Shalini has brought two receipts for fixed deposits to Bhadra Bank. Both
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Interest every quarter, instead of every year. Is there more in the end? This was your question.
+N002 · Interest every quarter, instead of every year. Is there more in the end? This was the last question of the class before.
 
 > 1 C: "Homework: interest every quarter instead of every year: more or less?"
 

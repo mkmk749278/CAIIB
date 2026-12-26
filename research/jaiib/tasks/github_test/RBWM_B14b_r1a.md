@@ -40,7 +40,7 @@ Eighty brown envelopes lie in rows on a wall at the building site, each with a s
 
 Every month I need a whole day for this, says Gurumurthy. And if I do it by phone, I must send eighty payments.
 
-Must he? That was your question.
+Must he? We closed our last class with this question.
 
 No. One file, one debit, eighty credits.
 

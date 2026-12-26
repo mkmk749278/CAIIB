@@ -18,7 +18,7 @@ N002 · Both have bought much. Deepika has paid everything, and Vasanthi only a 
 
 > 1 C: "Deepika paid ALL · Vasanthi paid a PART"
 
-N003 · You had to think, what does the rest cost her, and from which day on?
+N003 · You went home from our last class with a question, what does the rest cost her, and from which day on?
 
 > 1 C: "Homework: what does the rest cost, from which day?"
 

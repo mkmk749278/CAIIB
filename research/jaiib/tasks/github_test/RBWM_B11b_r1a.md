@@ -40,7 +40,7 @@ Vasanthi has put her bill on the desk of Bhadra Bank, and she has turned it over
 
 Both have bought much. Deepika has paid everything, and Vasanthi only a part.
 
-You had to think, what does the rest cost her, and from which day on?
+You went home from our last class with a question, what does the rest cost her, and from which day on?
 
 From an earlier day than she believes.
 

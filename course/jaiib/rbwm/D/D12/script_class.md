@@ -14,7 +14,7 @@ N001 · The deeds of the flat are lying on the table of Bhadra Bank, held togeth
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · What must he hand over, so that the house stands good for the loan? This you were asked.
+N002 · What must he hand over, so that the house stands good for the loan? Our last class ended with this question.
 
 > 1 C: "Homework: what does he hand over, so that the house secures the loan?"
 

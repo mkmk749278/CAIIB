@@ -38,7 +38,7 @@ C03b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 The telephone of Noorjahan, Zubeida's mother, is nineteen years old, and is held together by a rubber band. She puts it on Rahmath's desk in Bhadra Bank and says, it has never been ill. Come nearer, it does not bite.
 
-It has keys, and no internet. Can she see her balance on it? This was your question.
+It has keys, and no internet. Can she see her balance on it? Last time we left this question open.
 
 Yes. Rahmath presses star, nine, nine, hash. And there it stands.
 

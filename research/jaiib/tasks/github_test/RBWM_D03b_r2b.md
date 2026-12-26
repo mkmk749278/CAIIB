@@ -38,7 +38,7 @@ D03b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Four hundred-rupee notes, two five-hundreds, and the rest in tens. Shalini has counted her two thousand twice on the desk in Bhadra Bank. Is this not ridiculous, she asks, next to my mother's one crore? Good morning. We think, not in the least.
 
-At the end of our last class you were asked, are two thousand rupees a month enough to invest?
+In our last class I asked you at the end, are two thousand rupees a month enough to invest?
 
 Yes, if many people like Shalini put their money together.
 

@@ -14,7 +14,7 @@ N001 · Ten minutes to seven in the evening. Nataraj, a man with a brown folder 
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · May he go in, in the evening? This was your question.
+N002 · May he go in, in the evening? That was the question at the end of our last class.
 
 > 1 C: "Homework: may a collector go in the evening?"
 

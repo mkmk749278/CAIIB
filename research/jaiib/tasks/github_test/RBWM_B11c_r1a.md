@@ -40,7 +40,7 @@ A golden card is sticking to a letter with two drops of glue. Thippeswamy holds 
 
 Dear customer, it says, your gold card is active. And below, yearly fee, five hundred rupees.
 
-He never asked for one. What must the bank do now? That was your question.
+He never asked for one. What must the bank do now? You took this question with you from our last class.
 
 More than he hopes for.
 

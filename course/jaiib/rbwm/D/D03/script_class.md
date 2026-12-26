@@ -14,7 +14,7 @@ N001 · Vanajakshi has not come alone today. Her daughter Shalini sits beside he
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked, what is still missing on her page, if somebody falls ill or dies tomorrow?
+N002 · You went home from our last class with a question, what is still missing on her page, if somebody falls ill or dies tomorrow?
 
 > 1 C: "Homework: illness or death: what is missing on her page?"
 

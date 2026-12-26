@@ -14,7 +14,7 @@ N001 · Venkoba has polished his shoes. For thirty years he was head cashier her
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Can an old couple live on their house, without selling it? You were to think about this.
+N002 · Can an old couple live on their house, without selling it? You took this question with you from our last class.
 
 > 1 C: "Homework: an old couple with a house and no income: can the house pay them?"
 

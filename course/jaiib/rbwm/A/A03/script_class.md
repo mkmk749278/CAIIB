@@ -18,7 +18,7 @@ N002 · The next word is Bank. Mr Kothari sells gold there, and for years his cu
 
 > 1 C: "Mr Kothari's new board: GOLD BANK"
 
-N003 · You had this question with you. May he do that? Chethan, our young sales officer, thinks, why not, it is his own wall.
+N003 · We closed our last class with this question. May he do that? Chethan, our young sales officer, thinks, why not, it is his own wall.
 
 > 1 C: "Homework: may he call his shop a bank?"
 
@@ -94,7 +94,7 @@ N020 · The second comes from the market. We hold bonds and shares, and their pr
 
 > 1 C: "MARKET RISK: prices move: interest rates · shares · foreign exchange · commodities"
 
-N021 · The third is in our own house. A clerk types one zero too many. The system stops. A cashier steals, or a stranger with a false cheque. This is operational risk.
+N021 · The third is in our own house. A clerk types one zero too many. The system stops. A cashier steals, or a stranger comes with a false cheque. This is operational risk.
 
 > 1 C: "OPERATIONAL RISK: failed PROCESSES, PEOPLE, SYSTEMS, or EXTERNAL events"
 
@@ -122,7 +122,7 @@ N027 · Market risk. Credit risk. Operational risk.
 
 > 1 C: "Market · credit · operational"
 
-N028 · In the options you may also find volume risk. It is not one of the main risks. And business risk only means that we earn less than we hoped, because a rival is better or the times are bad.
+N028 · In exam options you may also find volume risk. It is not one of the main risks. And business risk only means that we earn less than we hoped, because a rival is better or the times are bad.
 
 > 1 C: ""Volume risk" ✗ · BUSINESS (strategic) risk: lower income than expected"
 
@@ -172,7 +172,7 @@ N039 · No. Under the co-operative societies law of its State.
 
 > 1 C: "State Co-operative Societies Act"
 
-N040 · There is one more name to place. The Industrial Finance Corporation of India, I-F-C-I, lent to industry from nineteen forty-eight. People think that RBI founded it. No, it was the central government.
+N040 · Before we go into history, one exam trap about who founded what. The Industrial Finance Corporation of India, I-F-C-I, lent to industry from nineteen forty-eight. People think that RBI founded it. No, it was the central government.
 
 > 1 C: "IFCI, 1948: set up by the GOVERNMENT OF INDIA, not by RBI (asked 3 times)"
 

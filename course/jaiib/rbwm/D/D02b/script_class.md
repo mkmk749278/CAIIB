@@ -14,7 +14,7 @@ N001 · Vanajakshi has drawn a line down the middle of a page. On the left it sa
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked, if she lends her money to the government for ten years, can she lose?
+N002 · When we parted last time, you were asked, if she lends her money to the government for ten years, can she lose?
 
 > 1 C: "Homework: lend to the Government for 10 years: can she lose?"
 

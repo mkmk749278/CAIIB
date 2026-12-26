@@ -14,7 +14,7 @@ N001 · Mallanna has put a road map of India on the counter of Bhadra Bank in Da
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · He wants to send eleven thousand rupees to his son. And it was your question too. Who watches over all these roads?
+N002 · He wants to send eleven thousand rupees to his son. In our last class I asked you at the end, who watches over all these roads?
 
 > 1 C: "Homework: who watches over the roads of money?"
 

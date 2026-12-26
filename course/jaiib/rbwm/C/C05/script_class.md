@@ -14,7 +14,7 @@ N001 · The notebook of Basheer Ahmed the tailor has a page for every customer. 
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · At the end of our last class you were asked, how do you keep a customer for twenty years? Basheer puts his hand on the notebook. With this, he says.
+N002 · Last time you were asked, how do you keep a customer for twenty years? Basheer puts his hand on the notebook. With this, he says.
 
 > 1 C: "Homework: how to keep a customer for twenty years?"
 

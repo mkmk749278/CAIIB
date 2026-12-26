@@ -38,7 +38,7 @@ C05 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 The notebook of Basheer Ahmed the tailor has a page for every customer. Chest, waist, shoulder, left arm a little shorter. Married in March. Does not like brown. Chethan of Bhadra Bank is having his first suit made, and reads his own page upside down. There is another stool, do sit.
 
-At the end of our last class you were asked, how do you keep a customer for twenty years? Basheer puts his hand on the notebook. With this, he says.
+Last time you were asked, how do you keep a customer for twenty years? Basheer puts his hand on the notebook. With this, he says.
 
 A bank has a notebook like this too. Only, it is too big for any table.
 

@@ -38,7 +38,7 @@ B13b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Mahadevi cuts open a coconut with two strokes, in front of Bhadra Bank. Chethan holds his phone over a small square on her cart, and before she has put the straw in, her phone calls out, forty rupees received. Drink first, then we look what happened there.
 
-Three seconds. And you had to think, who took part in it, although you see only one?
+Three seconds. At the end of our last class you were asked, who took part in it, although you see only one?
 
 We shall slow these three seconds down, until each of them can be seen.
 

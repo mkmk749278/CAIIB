@@ -40,7 +40,7 @@ Four bangles roll across Rahmath's desk at Bhadra Bank, and the last one goes on
 
 Zubeda needs cash for ten days, until her husband's lorry money comes. She will not sell the bangles. They are from her mother.
 
-And your question was, how much of their value may we lend her, and is it the same for a little gold and for a lot?
+When we parted last time, you were asked, how much of their value may we lend her, and is it the same for a little gold and for a lot?
 
 Little gold, more. Much gold, less. Let us weigh.
 

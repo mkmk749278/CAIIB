@@ -40,7 +40,7 @@ Chethan is asking a chair for its passport. He is only practising, but at Bhadra
 
 Today companies and firms are coming to open current accounts. They have no face, no voice, and no date of birth in the family book.
 
-How do you find out who they are? That was your question.
+How do you find out who they are? This was the last question of the class before.
 
 In a very simple way. You ask for two things. The paper with which it was born. And the people who speak for it.
 

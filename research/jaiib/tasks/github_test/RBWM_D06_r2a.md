@@ -38,7 +38,7 @@ D06 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Ganesh has a shoebox under his arm. In it is his whole year. Bills for milk and sugar, for umbrellas, a parking ticket, and an ice cream spoon. He empties it out over the desk of Bhadra Bank, in front of a man with sleeve guards. This is Mr Srinivas. He understands taxes. Take care of the spoon.
 
-At the end of our last class you were asked, does Ganesh have to pay tax, and for which year?
+In our last class I asked you at the end, does Ganesh have to pay tax, and for which year?
 
 Whether he must pay, we shall see in the next classes. But the year we can answer now.
 

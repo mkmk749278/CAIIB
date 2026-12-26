@@ -18,7 +18,7 @@ N002 · The builder has forty lakh, for a piece of land, and the other one four 
 
 > 1 C: "Rs 40 lakh · Rs 400"
 
-N003 · Which road do you give to whom? You had that question with you.
+N003 · Which road do you give to whom? That was the question at the end of our last class.
 
 > 1 C: "Homework: which road for whom?"
 

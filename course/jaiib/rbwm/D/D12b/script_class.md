@@ -14,7 +14,7 @@ N001 · Two people are holding the deed of the same house in Bhadra Bank this mo
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · How can one find out that a house is already pledged? You were to think about it.
+N002 · How can one find out that a house is already pledged? You took this question with you from our last class.
 
 > 1 C: "Homework: how does another bank find out that the house is already pledged?"
 

@@ -14,7 +14,7 @@ N001 · Mrs Kamath has slept for three hours. She came by the night train from M
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked, who helps a company to sell its shares for the first time?
+N002 · Our last class left you with a question, who helps a company to sell its shares for the first time?
 
 > 1 C: "Homework: who helps a company to sell its shares for the first time?"
 

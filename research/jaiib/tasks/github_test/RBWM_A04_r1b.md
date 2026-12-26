@@ -38,7 +38,7 @@ A04 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 It smells of cardamom at the loan desk of Bhadra Bank this morning. Shanta from the sweet shop is here, with a paper bag of peda and a paper bag full of bills. Take a peda, and take your calculator.
 
-On the way home you had a question. Our branch has forty-five lakh of net interest income. Salaries, rent, bad loans and tax must still be paid. In which order do we take them away?
+At the end of our last class you were left with a question. Our branch has forty-five lakh of net interest income. Salaries, rent, bad loans and tax must still be paid. In which order do we take them away?
 
 Chethan, our new sales officer, says, does the order matter? At the end the same amount is left.
 
@@ -122,7 +122,7 @@ Forty-five plus five minus twenty-eight. What is our operating profit? (pause 12
 
 Twenty-two lakh.
 
-And now, what about the loans that will never come back? For those we put money aside. It is called a provision. And we pay income tax. Both come after the operating profit, never before it.
+And now, what about the loans that will never come back? For those we put money aside. The accounts call this provisions and contingencies. And we pay income tax. Both come after the operating profit, never before it.
 
 Provisions seven lakh and tax five lakh. What is our net profit? (pause 9 seconds)
 
@@ -156,7 +156,7 @@ Eighty crore. And for the margin, eighty by eight hundred, the total income. How
 
 Ten per cent. The tax came last, on what was left after the provisions.
 
-Head office has its own short way to say all this. Only two words. The first is the spread, the interest earned minus the interest paid.
+Head office has its own short way to say all this. Only two words. The first is the spread. Here it means an amount in rupees, the interest earned minus the interest paid.
 
 For us, forty-five.
 
@@ -212,7 +212,7 @@ Five from the paper. One. Gross profit minus operating expenses. What is that? (
 
 Operating profit.
 
-Two. For the net profit margin of a bank, by what do we divide the net profit? (pause 6 seconds)
+Two. For the net profit margin of a bank, what do we divide the net profit by? (pause 6 seconds)
 
 By the total income, interest and other income together.
 

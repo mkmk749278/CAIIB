@@ -40,7 +40,7 @@ Iqbal drives the car of Bhadra Bank. He knows every house in Davanagere, and non
 
 He earns two and a half lakh a year. A house for such a man? With help of the government, perhaps.
 
-You were asked how much of the interest it pays. We shall calculate it, together with him.
+Our last class left you with a question, how much of the interest it pays. We shall calculate it, together with him.
 
 The scheme is called Pradhan Mantri Awas Yojana, P-M-A-Y. Awas is a dwelling.
 

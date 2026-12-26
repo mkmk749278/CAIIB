@@ -14,7 +14,7 @@ N001 · Basavanna has drawn his future house on the back of a wedding card, with
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Three numbers you had to remember on your way. Ninety, eighty, seventy-five per cent. And up to which amounts?
+N002 · At the end of our last class you heard three numbers. Ninety, eighty, seventy-five per cent. And up to which amounts?
 
 > 1 C: "Homework: 90, 80, 75 per cent: up to which amounts?"
 

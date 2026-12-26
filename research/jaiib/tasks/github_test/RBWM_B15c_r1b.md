@@ -40,7 +40,7 @@ The catalogue is as thick as a brick, and it is lying open at page two hundred o
 
 This system does everything, says Mr Kiran. You could sign today.
 
-That was your question. A bank buys technology. What is the first step?
+Last time we left this question open. A bank buys technology. What is the first step?
 
 Not the signature. And not the installation. The first step is to ask whether it is worth it at all.
 

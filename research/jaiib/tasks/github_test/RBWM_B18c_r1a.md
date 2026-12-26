@@ -38,7 +38,7 @@ B18c narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Under Poornima's desk at Bhadra Bank stands an umbrella, though it has not rained in Davanagere for four months. The auditor Savitha pulls it out and says, that is my whole profession. Welcome, and take the dry chair.
 
-You were asked how much a bank must put aside for a bad loan.
+In our last class I asked you at the end how much a bank must put aside for a bad loan.
 
 It depends on two things. In which room does it lie, and is there a security?
 

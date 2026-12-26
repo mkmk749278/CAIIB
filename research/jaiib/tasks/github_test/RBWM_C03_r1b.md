@@ -38,7 +38,7 @@ C03 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Your account will be blocked today, press here. Zubeida the tailor pressed. That was at ten past nine last night, and now it is ten in the morning, and she is standing in front of the shutter of Bhadra Bank before it goes up. Good morning. Let her go in first, please.
 
-Who bears the loss when money is stolen through a false link? You have had it to think about.
+Who bears the loss when money is stolen through a false link? You took this question with you from our last class.
 
 It depends on two things. Whose fault was it? And how quickly did she tell us?
 

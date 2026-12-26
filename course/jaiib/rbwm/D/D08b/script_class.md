@@ -14,7 +14,7 @@ N001 · On the floor of Bhadra Bank a flat is being laid out with chalk. Here is
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · If he buys a new flat with the money, does this save the tax? You had this question.
+N002 · If he buys a new flat with the money, does this save the tax? Our last class ended with this question.
 
 > 1 C: "Homework: a new flat with the money: does this save the tax?"
 

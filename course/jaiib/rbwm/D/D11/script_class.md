@@ -14,7 +14,7 @@ N001 · Purushottam has put on a tie for the first time in nine years. He sits v
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · What does the bank look at first? The flat, or the man? You were to think about it.
+N002 · What does the bank look at first? The flat, or the man? That was the question at the end of our last class.
 
 > 1 C: "Homework: a home loan: what does the bank look at first?"
 

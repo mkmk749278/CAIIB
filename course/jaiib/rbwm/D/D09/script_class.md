@@ -14,7 +14,7 @@ N001 · Purushottam is turning over his insurance policy on the desk of Bhadra B
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · The policies and funds that a bank sells, are they its own? This was your question.
+N002 · The policies and funds that a bank sells, are they its own? You took this question with you from our last class.
 
 > 1 C: "Homework: insurance and funds sold in a bank: whose products are they?"
 

@@ -38,7 +38,7 @@ D04 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Lokesh, the cashier of Bhadra Bank, has a share. Just one. It hangs in a frame above his bed, and he bought it with his first salary, for a thousand rupees. Today he has brought it along to show it to Mr Hegde. Hold it up to the light, and you can see the watermark.
 
-At the end of our last class you were asked, what is the difference between a lender and an owner?
+Last time you were asked, what is the difference between a lender and an owner?
 
 A lender gets his interest, whether the company does well or badly. An owner is promised nothing, but he shares in the profit.
 

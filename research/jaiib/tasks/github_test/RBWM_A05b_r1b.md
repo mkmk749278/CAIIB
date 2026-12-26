@@ -40,7 +40,7 @@ A letter from head office lies on the counter of Bhadra Bank in Davanagere, face
 
 Our profit is lower than last year. Everybody has worked as before, nobody has made a mistake.
 
-That was your question on the way home. What can happen outside our doors that takes away our profit?
+You took this question with you from our last class. What can happen outside our doors that takes away our profit?
 
 The rain, says Lokesh, the cashier. People laugh, but our manager Poornima does not. Write that down, she tells our new sales officer Chethan. Lokesh is on the right road.
 

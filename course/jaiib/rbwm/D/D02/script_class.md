@@ -14,7 +14,7 @@ N001 · The painting shows a cow, or perhaps a mountain. Purushottam, Vanajakshi
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked, is a painting an investment?
+N002 · Our last class left you with a question, is a painting an investment?
 
 > 1 C: "Homework: a painting, old wine: is that an investment?"
 

@@ -38,7 +38,7 @@ D02b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Vanajakshi has drawn a line down the middle of a page. On the left it says, sleeps well, and on the right, sleeps badly. She has written shares on the right. Now she holds the pen over the word bond, and looks at Mr Hegde in Bhadra Bank. Sit where you can see the page.
 
-At the end of our last class you were asked, if she lends her money to the government for ten years, can she lose?
+When we parted last time, you were asked, if she lends her money to the government for ten years, can she lose?
 
 If she keeps the bond for ten years, no. If she must sell it earlier, yes, she can.
 

@@ -14,7 +14,7 @@ N001 · A trumpet, two drums and a set of cymbals are lying on the visitors' ben
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Your question was, what happens on the ninety-first day?
+N002 · You went home from our last class with a question, what happens on the ninety-first day?
 
 > 1 C: "Homework: day 91?"
 

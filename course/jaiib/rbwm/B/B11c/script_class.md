@@ -18,7 +18,7 @@ N002 · Dear customer, it says, your gold card is active. And below, yearly fee,
 
 > 1 C: ""Your gold card is active. Fee: Rs 500""
 
-N003 · He never asked for one. What must the bank do now? That was your question.
+N003 · He never asked for one. What must the bank do now? You took this question with you from our last class.
 
 > 1 C: "Homework: what must the bank do?"
 

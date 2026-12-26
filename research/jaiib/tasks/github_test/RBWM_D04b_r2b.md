@@ -38,7 +38,7 @@ D04b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Mrs Kamath has slept for three hours. She came by the night train from Mumbai, and now she sits in Bhadra Bank with her fourth coffee, and a coffee ring on her folder. She helps companies to get onto the stock exchange. Good morning, there is a cup for you too.
 
-At the end of our last class you were asked, who helps a company to sell its shares for the first time?
+Our last class left you with a question, who helps a company to sell its shares for the first time?
 
 Somebody like her, an investment banker.
 

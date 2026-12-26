@@ -40,7 +40,7 @@ It has not rained in Davanagere since December, and Siddappa is standing at the 
 
 His well is dry. A deeper one costs a lakh and a half. And his money is with us in a fixed deposit, still for five months.
 
-What does he lose, if he breaks it? The interest, or his own money? You had this question with you.
+What does he lose, if he breaks it? The interest, or his own money? We closed our last class with this question.
 
 Come in, both of you, says Rahmath. And put the bucket down.
 

@@ -14,7 +14,7 @@ N001 · Shivappa has brought his old postbag to Bhadra Bank. The leather is worn
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · You had the same question. The accounts are far away in one place. Do they come to us over the open internet?
+N002 · You took this question with you from our last class. The accounts are far away in one place. Do they come to us over the open internet?
 
 > 1 C: "Homework: over the open internet?"
 
