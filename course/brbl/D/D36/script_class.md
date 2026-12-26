@@ -1,6 +1,6 @@
-# D36 · "It's Hot Today, Isn't It" · CLASS EDITION (r1, with cue sheet)
+# D36 · "It's Hot Today, Isn't It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 2 r4: 9 / 9 / 9 / 9 · Gemini 1 r5: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D28.1, D28.3, D28.4 — Prevention of Corruption Act, 1988: public servant, undue advantage, offences and punishment.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Raghu (he), Tengina Foods; the officer Mr. Bhat (he); Nagaveni (she); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · Nobody's said a word about money. Is this already a crime? If Raghu give
 
 ## Who's a public servant?
 
-N004 · Mr. Bhat works for the State. Clear. And a judge? A teacher at a university?
+N004 · Mr. Bhat works for the State, so he's clearly a public servant. And a judge? A teacher at a university? Are they public servants, too?
 > 2 C: "OFFICER of the State ✓ · JUDGE? · UNIVERSITY teacher?" · H: 4 s
 
 N005 · Both of them.
@@ -72,7 +72,7 @@ N017 · It's the same. Any gratification beyond lawful pay—that's been called 
 N018 · And now the most important thing. He's only asked for it. Raghu hasn't given anything. He hasn't stamped anything either. Is it already an offence, or only when he takes the money?
 > 3 C: "only TRIED to get it, nothing given, no stamp → crime?" · H: 5 s
 
-N019 · It's already done. To try is enough. What counts is what he wanted, and what proves it.
+N019 · It's already an offence. To try is enough. What counts is what he wanted, and what proves it.
 > 3 C: "✓ ATTEMPT is enough ( section 7 )"
 
 N020 · Four statements. One: an attempt isn't punished. Two: an attempt is punished. Three: it depends on what he wanted and what proves it. Four: he goes free because he was caught in time. Which are right?
@@ -81,7 +81,7 @@ N020 · Four statements. One: an attempt isn't punished. Two: an attempt is puni
 N021 · Two and three.
 > 3 C: "2 and 3"
 
-N022 · How many years? This has been asked again and again, at least and at most. Three to seven.
+N022 · How many years? The exam asks again and again for both, the least and the most. Three to seven.
 > 3 C: "3 to 7 YEARS + fine"
 
 N024 · Old books say, six months to five years.
@@ -105,7 +105,7 @@ N029 · And someone who helps or abets the bribe?
 N030 · Also three to seven.
 > 3 C: "3 to 7"
 
-N031 · And a present that isn't even asked for? Mr. Bhat gets a refrigerator from somebody who has a file with him, for a tenth of the price.
+N031 · And what about a gift that nobody asked for? Mr. Bhat gets a refrigerator from somebody who has a file with him, for a tenth of the price.
 > 3 C: "buys a REFRIGERATOR for 1/10 of its price from someone with a FILE at his desk ( 11 ) → 6 MONTHS to 5 YEARS"
 
 N032 · In court they prove that he took it. Must the police now show that it was for a favour, or must Mr. Bhat show that it wasn't?
@@ -232,7 +232,7 @@ N073 · No. It had to be within seven days.
 > 6 C: "✗ 7 DAYS"
 
 N074 · Four. Her cousin takes two thousand for putting in a good word with the officer. What is his role called, and what does he risk?
-> 6 C: "Q4. = ?" · H: 4 s
+> 6 C: "Q4. = ?" · H: 7 s
 
 N075 · A middleman. Three to seven years.
 > 6 C: "MIDDLEMAN, 3 to 7"

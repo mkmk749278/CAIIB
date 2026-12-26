@@ -70,7 +70,6 @@ N011 · Remember Taylor's scientific management from nineteen eleven. Taylor bel
 > 1 N: "Taylor (1911): scientific task + planned rest + higher pay for higher output" [F1]
 
 N011a · His tool was the time and motion study. Somebody stands beside the worker with a stopwatch and counts every movement. Now, what does such a study never see?
-> 1 C: "TIME AND MOTION STUDY = stopwatch + every movement · what does it NOT see?" · H: 5 s
 
 > 1 S: man with a stopwatch beside a worker "time and motion study" · H: 8 s
 
@@ -134,7 +133,7 @@ N027a · Before we go on, one pair that papers like to mix up: motivation and mo
 
 > 1 C: "Motivation: one person's drive · Morale: the mood of the team"
 
-N027b · Four things lift morale, and a past paper gave all four. Tell people the goal. Take their ideas seriously. Notice it when they reach a milestone. And care for their health, and let them take part.
+N027b · Four things lift morale, and a past paper gave all four. Tell people the goal. Take their ideas seriously. Notice it when they reach a milestone. And care for their well-being while letting them take part in decisions.
 
 > 1 C: "Morale: share goals · value ideas · recognise milestones · wellness and participation"
 
@@ -142,7 +141,7 @@ N027c · Papers also speak of motivation at two levels: individual level and org
 
 > 1 C: "Individual level: one person's needs · Organisation level: rewards, culture, shared goal for all"
 
-N028 · Now back to McGregor, with our first memory line: X watches the clock, Y trusts the mind.
+N028 · To lock McGregor in before we move on, take our first memory line: X watches the clock, Y trusts the mind.
 > 1 C: Hook 1 — "X watches the clock, Y trusts the mind"
 
 N029 · Quick check before we move on. Manoj, a branch head, believes his clerks will slack off unless he locks the attendance register at nine-thirty sharp and signs off every voucher himself. Which of McGregor's theories matches Manoj's belief?
@@ -278,10 +277,10 @@ N070 · And note one bridge forward: Herzberg's research directly inspired job e
 N071 · Before we move to our next thinker, one Herzberg rule trips up many candidates. In his model, the opposite of satisfaction is no satisfaction, not dissatisfaction. And the opposite of dissatisfaction is no dissatisfaction, not satisfaction — two separate scales.
 > 1 B: "Satisfaction ↔ No Satisfaction · Dissatisfaction ↔ No Dissatisfaction"
 
-N071i · One more thinker wanted real, grown-up work for people, just like Herzberg: Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
+N071i · Before we leave this idea of meaningful work, note one more thinker who stood beside Herzberg: Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
 > 1 C: "Chris Argyris: Immaturity–Maturity theory · passive → active · dependent → independent · short view → long view"
 
-N071k · And here is a question from past papers. Is motivation the same as performance appraisal? No. Motivation is the wish to work. Appraisal looks at what came out of it. And remember the two levels. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
+N071k · And here is a question from past papers. Is motivation the same as performance appraisal? No. Motivation is the wish to work. Appraisal looks at what came out of it. Keep these two levels of motivation in mind. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
 > 1 C: "Motivation = the wish to work · Appraisal = measuring the result · Individual level: needs, goals · Organisation level: rewards, leadership, job design"
 
 N072 · And for Herzberg, our fourth memory line: Hygiene stops the ache, Motivators light the spark.
@@ -434,7 +433,7 @@ N119 · Content theories ask what motivates people; Process theories ask how mot
 
 ## Close
 
-N120 · Before we pack up, picture an empty map with Coimbatore branch at the centre and four blank arms. Say the four big blocks to yourself first.
+N120 · Before we pack up, let us recall the four big blocks of today. Picture an empty map with Coimbatore branch at the centre and four blank arms. Say the four big blocks to yourself first.
 > 1 S: blank Mind Map with "Coimbatore Branch · What Do People Want?" at centre and 4 empty branches · H: 18 s
 
 N121 · First, the shift from Taylor and the rabble hypothesis to Mayo and McGregor's Theory X and Theory Y. Second, Maslow's five steps — with his own non-rigid caveat — and Alderfer's three-band ERG bridge. Third, Herzberg's two separate scales of hygiene and motivators. Fourth, McClelland's three learned drives and the line separating content from process.

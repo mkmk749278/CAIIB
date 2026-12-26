@@ -19,13 +19,13 @@ N002 · The ABM paper has four modules: Statistics in Module A and Human Resourc
 
 > 1 N: "4-row table — ABM Paper Map | Module A: Statistics (heavy numerical caselets) | Module B: Human Resource Management | Module C: Credit Management | Module D: Compliance & Corporate Governance"
 
-N003 · Here is our promise for Module A. We start from zero. Even if you have not touched mathematics since school, you will not be left behind. Every sum we solve uses only the six basic keys on the plain twelve-digit exam calculator — such as plus, divide, and square root — with no brackets and no square key. Whenever we pick up the calculator, I will call out every key in order, one step to a line.
+N003 · Here is our promise for Module A. We start from zero. Even if you have not touched mathematics since school, you will not be left behind. Every sum we solve uses only the six basic keys on the plain twelve-digit exam calculator. Plus and minus, multiply and divide, equals and square root. There are no brackets and no square key. Whenever we pick up the calculator, I will call out every key in order, one step at a time.
 
 > 1 N: "Calculator card — Basic 12-digit calculator keys highlighted: + − × ÷ % √ | No brackets · No x² key"
 
 ## Chapter 1 · One page of figures
 
-N004 · Let us step into the Gomti Bank branch in Lucknow on a Monday morning. Alka, the branch manager, places a single sheet of paper in front of two officers — Dheeraj from credit and Farooq from operations. On that page sit four branch numbers from last week: new savings balances, gold-loan sanctions, customer ages, and a quick survey on mobile banking.
+N004 · Let us step into the Gomti Bank branch in Lucknow on a Monday morning. Alka, the branch manager, places a single sheet of paper in front of two officers — Dheeraj from credit and Farooq from operations. On that page sit four branch items from last week: new savings balances, gold-loan sanctions, customer ages, and a quick survey on mobile banking.
 
 > 1 N: "Story card — Gomti Bank, Lucknow branch · Monday 9:45 AM | Alka (Branch Manager), Dheeraj (Credit Officer), Farooq (Operations Officer) | One branch sheet on the desk"
 
@@ -141,18 +141,18 @@ N028 · Third pair, which past papers have asked directly: attribute versus vari
 
 > 1 N: "Split card — Attribute (Qualitative) vs Variate (Quantitative) | Attribute: non-numerical trait that varies across individuals (occupation, gender, district, NPA status) | Variate: numerical variable"
 
-N028a · One exam tip here, some old papers dropped the word non numerical and simply asked what we call a characteristic that varies from person to person. If the word variable is not among the options, choose attribute.
+N028a · Here is one exam tip: some old papers dropped the word non-numerical and simply asked what we call a characteristic that varies from person to person. If the word variable is not among the options, choose attribute.
 
 
 > 1 C: "Varies from person to person = ? · no 'variable' in the options → attribute"
 
-N029 · Now split that numerical variate into two kinds. A discrete variable takes countable whole number jumps with gaps between values, like the number of customers entering Gomti Bank today, cheques bounced this month, or how many students in a group of one hundred become doctors. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval — such as percentage of marks, income, or time taken to finish a test.
+N029 · Now split that numerical variate into two kinds. A discrete variable takes countable whole-number jumps with gaps between values, like the number of customers entering Gomti Bank today, cheques bounced this month, or — as a past exam put it — how many students in a group of one hundred become doctors. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval — such as percentage of marks, income, or time taken to finish a test.
 
 > 1 N: "Split card — Discrete vs Continuous Variates | Discrete (counted in whole jumps): daily branch visitors, bounced cheques, doctors among 100 students | Continuous (measured; takes any decimal/fraction in a range): income, expenditure, % marks, time, height, weight"
 
 N030 · Now four items for you: customers visiting the branch, time taken to clear a cheque, percentage of marks, and a borrower's district. Which is discrete, which are continuous, and which is an attribute?
 
-> 1 N: "Quick sort check — Classify each: (1) Customers visiting branch (2) Time to clear a cheque (3) Percentage of marks (4) Borrower's district" · H: 12 s
+> 1 N: "Quick sort check — Classify each: (1) Customers visiting branch (2) Time to clear a cheque (3) Percentage of marks (4) Borrower's district" · H: 16 s
 
 N031 · Check your list. Customers visiting the branch is discrete — you count whole people. Time taken to clear a cheque and percentage of marks are both continuous — they can take decimals and fractions inside a range. And a borrower's district is an attribute. It is a quality, not a measured number.
 
@@ -164,13 +164,13 @@ N032 · Before we close our very first class, three quick questions.
 
 > 1 N: "Recall check · 3 questions | Pause after each"
 
-N033 · Question one: Alka works out the average balance of all five thousand accounts. Is that number a parameter or a statistic?
+N033 · Question one: Alka picks two hundred accounts out of the five thousand and works out their average balance. Is that number a parameter or a statistic?
 
-> 1 N: "Average of all 5,000 accounts: parameter or statistic?" · H: 6 s
+> 1 N: "Average of 200 accounts picked from 5,000: parameter or statistic?" · H: 6 s
 
-N034 · A parameter. P for population, P for parameter.
+N034 · A statistic. S for sample, S for statistic. If she had taken all five thousand, it would be a parameter.
 
-> 1 N: "Parameter · P for population, P for parameter"
+> 1 N: "Statistic · S for sample, S for statistic"
 
 N035 · Question two: a dataset reads five, seven, three, four, and ninety-eight. What is ninety-eight called?
 
@@ -180,9 +180,9 @@ N036 · An outlier.
 
 > 1 N: "A2 — Outlier"
 
-N037 · Question three: Alka copies state deposit growth from a published Reserve Bank bulletin. Is that primary or secondary data?
+N037 · Question three: Farooq takes the number of small shops in Lucknow from last year's census report. Is that primary or secondary data?
 
-> 1 N: "State deposit growth copied from an RBI bulletin: primary or secondary?" · H: 6 s
+> 1 N: "Number of small shops, taken from the census report: primary or secondary?" · H: 6 s
 
 N038 · Secondary data. Somebody else had already collected and published it.
 

@@ -21,7 +21,7 @@ N002 · Last class ended with one yes-or-no trial: one borrower pays the EMI, or
 
 N003 · Now Branch Manager Alka puts the exact follow-up question on the conference table: what happens when Gomti Bank repeats that same yes-or-no check across ten independent loans in a row?
 
-> 1 S: "Alka, Dheeraj, and Farooq at Lucknow conference table"
+> 1 S: "Alka, Dheeraj, and Farooq at Lucknow conference table" · H: 4 s
 
 N004 · Right beside Alka's loan batch sits a second counting problem from Operations Officer Farooq: unexpected breakdowns at the lobby ATM, averaging three breakdowns a day, with no fixed upper limit on how many could strike.
 
@@ -71,7 +71,7 @@ N014 · Suppose Dheeraj checks a fixed batch of five independent retail loans, w
 
 N015 · First, what is the probability that exactly two loans out of five default?
 
-> 1 B: "Find P(X = 2) = 5C2 × (0.10)² × (0.90)³"
+> 1 B: "Find P(X = 2) = 5C2 × (0.10)² × (0.90)³" · H: 10 s
 
 N016 · Step one: compute five C two—five times four divided by two equals ten. Jot down ten.
 
@@ -91,7 +91,7 @@ N019 · Step four: multiply zero point one by zero point seven two nine—your d
 
 N020 · Now watch how fast the complement rule handles the follow-up question often paired with this: what is the probability that at least one loan defaults?
 
-> 1 B: "Find P(X ≥ 1) = 1 − P(X = 0)"
+> 1 B: "Find P(X ≥ 1) = 1 − P(X = 0)" · H: 8 s
 
 N021 · Instead of adding every positive default count from one up to five separately, compute zero defaults first: five C zero is one and zero point one to the zero is one, so P of zero is simply zero point nine to the fifth power.
 
@@ -107,7 +107,7 @@ N023 · Subtract from one: press one, minus, zero point five nine zero four nine
 
 N024 · One more slice from the same five-loan batch: what is the probability of at most one default, meaning X less than or equal to one?
 
-> 1 B: "Find P(X ≤ 1) = P(0) + P(1)"
+> 1 B: "Find P(X ≤ 1) = P(0) + P(1)" · H: 8 s
 
 N025 · Never forget zero. At most one always means zero defaults plus one default.
 
@@ -161,7 +161,7 @@ N036 · If an exam option claims a Binomial distribution has a Mean of five and 
 
 N037 · That exact relationship—Variance equals Mean times q—unlocks a classic reverse exam problem: what if a question gives you only the Mean and the Variance, and asks you to recover q, p, and the sample size n?
 
-> 1 S: "Teacher Sum 3: Reverse Binomial — Mean = 6, Variance = 4.2"
+> 1 S: "Teacher Sum 3: Reverse Binomial — Mean = 6, Variance = 4.2" · H: 4 s
 
 N038 · Suppose Regional Credit Head Kalpana hands Dheeraj a Binomial summary showing a Mean of six and a Variance of four point two, and asks how many loans were in the batch.
 
@@ -295,7 +295,7 @@ N069 · And P of at least one uses the complement rule—one minus P of zero: pr
 
 N070 · Now watch a very common time-window twist in Poisson problems: what if the question gives an hourly rate, yet asks for a twenty-minute window or a six-hour shift?
 
-> 1 C: "Interval Scaling Rule: Scale λ FIRST, NEVER scale final probabilities!"
+> 1 C: "Interval Scaling Rule: Scale λ FIRST, NEVER scale final probabilities!" · H: 4 s
 
 N071 · Suppose Farooq's call desk receives an average of six calls per hour, and Alka asks for the probability of receiving exactly two calls in a twenty-minute window, given e to the minus two equal to zero point one three five three.
 
@@ -331,7 +331,7 @@ N078 · Remember this simple order: when the time window changes, scale lambda f
 
 N079 · Finally, what connects our two worlds—Binomial and Poisson—into one bridge?
 
-> 1 C: "Bridge Card: Large n, Small p → Poisson approximates Binomial with λ = n × p"
+> 1 C: "Bridge Card: Large n, Small p → Poisson approximates Binomial with λ = n × p" · H: 4 s
 
 N080 · Whenever a Binomial problem has a very large number of trials n and a very small success probability p, computing huge powers like zero point nine nine to the two hundredth power is painful on a basic calculator, so Poisson steps in cleanly by setting lambda equal to n times p.
 
@@ -511,7 +511,7 @@ N115 · Watch two slips: picking four point five as the Binomial mode for eight 
 
 N116 · Here is your homework sum for our next class: if a Poisson random variable has a variance of sixteen, what are its mean and standard deviation?
 
-> 1 C: "Homework for A12: Poisson Variance = 16 → Find Mean & SD"
+> 1 C: "Homework for A12: Poisson Variance = 16 → Find Mean & SD" · H: 3 s
 
 N117 · Today we counted discrete whole numbers; next class, Alka opens a file of continuous measurements—exact borrower wait times and asset returns—as we enter the Normal distribution and the Z-table.
 

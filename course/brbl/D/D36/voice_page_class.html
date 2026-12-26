@@ -1,0 +1,150 @@
+<title>D36 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D36 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D36/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The empty envelope + Who's a public servant? + What's an envelope? + And the one who gives? + Where did he get the house? + Water in Shahapur + The quick round + A sweet (N001–N093)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N093", "text": "It's hot today, isn't it, says the officer, Mr. Bhat, and looks out of the window. Beside the file lies an envelope, open and empty. Raghu needs only a stamp. All his papers are all right. And he feels his hand moving to his wallet. Nobody's said a word about money. Is this already a crime? If Raghu gives something, who goes to prison then? He, too? And you, Priyanka, on your side of the counter, does this law, the Prevention of Corruption Act of nineteen eighty-eight, treat you the same as Mr. Bhat? Mr. Bhat works for the State, so he's clearly a public servant. And a judge? A teacher at a university? Are they public servants, too? Both of them. And now you. The bank belongs to the Government. Are you a public servant? Yes. You're a public servant. And the managing director of a private bank? Is he a public servant, too? People think, no. He is. The Supreme Court decided that in twenty sixteen. And the head of a private factory for switches, without a rupee from the State? He isn't. That was in the exam. Somebody was appointed with a mistake in his papers, but he does the job. Does he count as a public servant? Yes, he counts as well. Does the Act stop at the border, or does it reach an Indian who takes something in Singapore? It reaches him there, too. Mr. Bhat doesn't take money. He'd like his son to get a job at Tengina. Is that nothing? It's the same. Any gratification beyond lawful pay: that's been called undue advantage since twenty eighteen. And now the most important thing. He's only asked for it. Raghu hasn't given anything. He hasn't stamped anything either. Is it already an offence, or only when he takes the money? It's already an offence. To try is enough. What counts is what he wanted, and what proves it. Four statements. One: an attempt isn't punished. Two: an attempt is punished. Three: it depends on what he wanted and what proves it. Four: he goes free because he was caught in time. Which are right? Two and three. How many years? The exam asks again and again for both, the least and the most. Three to seven. Old books say, six months to five years. Does it make a difference if he takes it through his driver? None. And the man at the tea stall who says, I know Mr. Bhat, give me ten thousand, and I'll do it for you? He's no public servant. Is he free, or punished like Mr. Bhat? Punished like him. Three to seven, too. Such a man's called a middleman. And someone who helps or abets the bribe? Also three to seven. And what about a gift that nobody asked for? Mr. Bhat gets a refrigerator from somebody who has a file with him, for a tenth of the price. In court they prove that he took it. Must the police now show that it was for a favour, or must Mr. Bhat show that it wasn't? Mr. Bhat must. The law presumes that it was for a favour. Now Raghu's hand. If he gives, is he punished, or is he only a victim? He's punished. Up to seven years, or a fine, or both. For the one who takes there's a minimum, three years. Is there one for the giver as well? No minimum there. But if he was forced? If they said, without it you'll never get the stamp? Then he's safe. If he reports it. Within seven days, or within thirty? Seven. And if he tells the police first, and then gives the envelope, so that they can catch Mr. Bhat? Then he isn't punished either. And if Tengina's manager gives a bribe for the company? What does the company get, prison? A fine. A company can't sit in prison. Unless it had done everything to prevent such things. And the director who knew it and nodded? Three to seven years. Now both sides. The one who takes. The one who gives. The company. The director who nodded. What does each one risk? Three to seven. Up to seven. A fine. Three to seven. Mr. Bhat has never been caught taking an envelope from anyone. But he's got two houses and a hotel. In fifteen years he earned forty lakh, and spent twenty-five of it on living. How much could he have saved? Fifteen lakh. But they find forty-eight. How much can he not explain? Thirty-three lakh. The law then presumes that he's enriched himself. That's called criminal misconduct. And there's a second kind. A public servant dishonestly misappropriates property or money that was entrusted to him. You're in charge of the cash, for example. How many years? More than for the envelope. Four to ten. Before twenty eighteen there were more kinds. One was, to get an advantage by corrupt means for a third person. Is that one still there, or is it gone? It's gone. And someone who only attempted to misappropriate property or money? Two to five years. And whoever does it again, after he's been punished once? Five to ten. Now all four punishment ladders, from lowest to highest. Attempt to misappropriate. The envelope. Misconduct. The one who does it again. From how many years to how many? Two to five. Three to seven. Four to ten. Five to ten. How high is the fine? What does the judge look at? At how much he got, or the value of assets he can't explain. A case, five marks. In Shahapur, Renuka wants a water connection. The officer says, five thousand, otherwise nothing. One. She hasn't paid anything yet. Has he already committed a crime? Yes. Two. How many years at least? Three. Three. She pays, out of fear, and goes to the police after ten days. Does that still protect her? No. It had to be within seven days. Four. Her cousin takes two thousand for putting in a good word with the officer. What is his role called, and what does he risk? A middleman. Three to seven years. Five. The officer was already in prison once for this. What does he risk now? Five to ten. Six short ones. One. The year of the Act? Nineteen eighty-eight. Two. A clerk in a public sector bank. Public servant? Yes. Three. The lowest punishment for taking a bribe? Three years. Four. What's a company punished with? A fine. Five. Forced to give. Report within? Seven days. Six. Criminal misconduct, at the most? Ten years. Raghu takes his hand out of his pocket. Yes, it's hot, he says. And I'll wait. He sits down on the chair and takes out a biscuit. Tell me who's a public servant, what the envelope can be, the four ladders, and the seven days. Whoever does a public job, even the head of a private bank. Everything beyond the lawful pay, and to try is enough. Two to five for trying to put something aside, three to seven for the envelope, four to ten for the house, and five to ten if he does it again. And whoever's forced reports it in seven days. What have customers wanted to give you at your counter? A sweet, a watch? Where's the line in your bank's rules? After two hours Mr. Bhat stamps it. And Raghu goes down the stairs, and in the entrance there's a notice on the wall. Have you been asked for a bribe? And below it a number. Raghu takes out his phone."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

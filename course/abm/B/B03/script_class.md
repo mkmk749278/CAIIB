@@ -24,7 +24,7 @@ N002 · A soft knock brings in Imran, a young Scale One officer sent to Chennai 
 > 1 S: Imran stepping into Lakshmi's office with a thick training file
 
 N003 · Welcome to our class on how banks actually grow their people on the job. When a sharp training session ends with glowing feedback sheets, why do the same mistakes still show up at the branch counter?
-> 1 N: title bar "HRD Subsystems, Learning & Development" · goal line "HRD Subsystems → OCTAPACE & Climate → L&D → Adult Learning → Kirkpatrick"
+> 1 N: title bar "HRD Subsystems, Learning & Development" · goal line "HRD Subsystems → OCTAPACE & Climate → L&D → Adult Learning → Kirkpatrick" · H: 4 s
 
 N004 · Last time I left you with a question: which subsystems does Human Resource Development actually use to grow people on the job? Lakshmi opens Imran's folder right on her desk, and the answer is staring right back at him — performance review, counselling, training, job rotation, and career planning are all clipped together as one connected system.
 > 1 S: Lakshmi opens Imran's HRD folder showing linked tabs · 2 M: five connected subsystem tabs lighting up
@@ -82,7 +82,7 @@ N028 · Potential Appraisal. Performance appraisal looks backward at the year go
 ## Chapter 2 · OCTAPACE Culture and Nine Climate Dimensions
 
 N029 · Imran looks at the ten cards and sighs. Ma'am, my branch has appraisal forms and job rotation on paper, yet nobody tells me when I am making a mistake until the quarterly audit lands. Why do the same subsystems work in one branch and fail in another?
-> 1 S: Imran tapping the appraisal card on Lakshmi's desk
+> 1 S: Imran tapping the appraisal card on Lakshmi's desk · H: 4 s
 
 N030 · That question takes us from systems to culture. Udai Pareek saw culture in three layers, from deepest to shallowest. Deepest is ethos, the values a bank truly lives by such as honesty. Above it is climate, the way things are done every day such as speaking up in meetings. On top is atmosphere, the mood you feel when you walk in.
 > 1 M: three concentric layers "Ethos (Values) → Climate → Atmosphere"
@@ -150,7 +150,7 @@ N050 · Reward, Risk, and Conflict. And Conflict here is the healthy kind: peopl
 ## Chapter 3 · Training, Learning, Education, and Development
 
 N051 · Now Lakshmi brings the conversation straight back to Imran's own journey. Imran says, Ma'am, everyone at my branch uses training, learning, education, and development as if they are four words for the same workshop. Are they really different?
-> 1 S: Imran pointing at four stacked notebooks on the learning centre table
+> 1 S: Imran pointing at four stacked notebooks on the learning centre table · H: 4 s
 
 N052 · Lakshmi picks up two markers. First, separate Training from Learning — one is what the bank gives, and the other is what happens inside the officer.
 > 1 M: two-box split "Training (Giving)" vs "Learning (Absorbing)"
@@ -206,7 +206,7 @@ N064 · So is this money a cost? Lakshmi answers with a little history. In the a
 ## Chapter 4 · How Adults Learn, Learning Theories, SAT, and Delivery
 
 N069 · The next day at Chennai's learning centre, Lakshmi refuses to hand Imran a three-hundred-page printed manual and lecture at him for six hours. Imran looks surprised — isn't that how we studied in school?
-> 1 S: Lakshmi setting aside a heavy manual and opening a live branch case file with Imran
+> 1 S: Lakshmi setting aside a heavy manual and opening a live branch case file with Imran · H: 4 s
 
 N070 · Exactly, says Lakshmi, and that is the mistake. In the late nineteen sixties and the nineteen seventies, Malcolm Knowles drew a line between two ways of teaching: Pedagogy and Andragogy.
 > 1 M: split screen "Pedagogy (Child)" left · "Andragogy (Adult)" right
@@ -245,7 +245,7 @@ N079 · The second puts the document on the table and says, you tell me what is 
 > 1 M: col 2 "Cognitive: Active Mind, Reasoning & Problem-Solving"
 
 N079a · And the third puts the document aside and asks, what kind of officer do you want to become?
-> 1 S: third trainer closing the circular, facing Imran
+> 1 S: third trainer closing the circular, facing Imran · H: 4 s
 
 N080 · That is the Humanistic theory, also called Organismic, from organism, a living thing. A plant grows from inside; you cannot pull it up by the leaves. Learning here is the growth of the whole person, self-directed, and driven from within.
 > 1 M: col 3 "Humanistic / Organismic: whole person, self-directed, from within" · C: "exam label: Humanistic = Organismic (some authors also count Cognitive as organismic)"
@@ -311,7 +311,7 @@ N090 · False. Humanistic theory is about growth that comes from within. Control
 ## Chapter 5 · Measuring What Worked — Kirkpatrick's Four Levels
 
 N091 · Now Lakshmi walks Imran back to the mystery we opened with. Remember those green feedback sheets from last quarter's Know Your Customer workshop — four point eight out of five — while branch audit errors stayed completely flat?
-> 1 S: Lakshmi pointing back to the 4.8/5 feedback stack and the flat audit chart
+> 1 S: Lakshmi pointing back to the 4.8/5 feedback stack and the flat audit chart · H: 4 s
 
 N092 · To explain why, Lakshmi draws a ladder with four rungs. Donald Kirkpatrick gave it to the training world in nineteen fifty-nine, and the order of the rungs matters.
 > 1 M: four-rung vertical Kirkpatrick Ladder appearing on the whiteboard
@@ -329,7 +329,7 @@ N096 · Now climb outside the classroom to Rung three: Behaviour. Behaviour meas
 > 1 G: Rung 3 "Behaviour (On-the-Job Transfer at Branch)"
 
 N097 · And at the top sits Rung four: Results. Results measure hard organisational impact — did branch Know Your Customer audit exceptions drop, did turnaround times shrink, did customer complaints fall, or did business productivity rise?
-> 1 G: Rung 4 "Results (Branch KPIs & Audit Errors)" · audit report pinned to Rung 4
+> 1 G: Rung 4 "Results (Branch KPIs & Audit Errors)" · audit report pinned to Rung 4 · H: 4 s
 
 N098 · Rungs three and four — Behaviour and Results — are external criteria, measured back in the real workplace. That is why Lakshmi's mystery happened: the bank celebrated Rung one Reaction, never tested Rung two Learning, and forgot to support Rung three Behaviour back at the branch — so Rung four Results never moved.
 > 1 B: bracket around Rungs 3 & 4 labelled "External (Back at Branch)" · glowing gap between Rung 2 and Rung 3
@@ -421,10 +421,10 @@ N127 · Back at Narmada Bank's Chennai learning centre, three months later, Laks
 > 1 M: centre "HRD, Culture and Training" · "HRD and 10 Subsystems: Four qualities excellence, imagination, creativity, interest; Appraisal, Potential, Counselling, Training, Career, Rotation; OD, Rewards, QWL, and HRIS subsystems; Recruitment, Development, Appraisal, Promotion order (trap)" · "Culture and OCTAPACE: Pareek layers ethos, climate, and atmosphere; Openness, Confrontation, Trust, Authenticity not Authority (trap); Pro-action, Autonomy, Collaboration, and Experimentation" · "Climate Dimensions: Litwin and Stringer 1968 nine dimensions; Rules Structure, Responsibility, and Standards; Fuels Reward, Risk, and Conflict; Bonds Warmth, Support, Identity, not Audit" · "Training, Education, Development: Training is giving, Learning is absorbing; Nadler 1970 Training fits present job; Education fits named future job; Development broad growth, no named job" · "Adult Learning Theories: Knowles Pedagogy child vs Andragogy adult; Need, Self-Concept, Experience, Readiness, Orientation, Motivation; Behaviouristic passive, Cognitive active, Humanistic growth; VAK Visual, Auditory, Kinaesthetic and mentorship" · "SAT and Delivery: SAT Needs Analysis, Design, Delivery, Evaluation; Company, Job, and Position functions; On-job coaching, mentorship, apprenticeship, rotation, demonstration; Off-job lectures, cases, roleplay, vestibule, e-learning" · "Kirkpatrick 1959 Evaluation: Level 1 Reaction internal trainee feedback; Level 2 Learning internal classroom test; Level 3 Behaviour external job transfer; Level 4 Results external branch numbers"
 
 N128 · One small thing for your own branch. Take the last training you attended. Was it Training for today's desk, Education for a named next desk, or broad Development? And did anybody measure it beyond the feedback sheet?
-> 1 N: "Your last workshop: which of Nadler's three? Measured beyond rung 1?"
+> 1 N: "Your last workshop: which of Nadler's three? Measured beyond rung 1?" · H: 7 s
 
 N129 · Before we close, carry one puzzle with you for next time: same training, same skills — why do two officers handle an angry customer so differently?
-> 1 S: transition card "Same training, same skills — why do two officers react so differently?"
+> 1 S: transition card "Same training, same skills — why do two officers react so differently?" · H: 3 s
 
 N130 · Keep Lakshmi's four-rung ladder in your pocket, and we will see what happens inside two officers' heads when a tough customer walks up to the counter.
 > 1 C: closing card "Next: Attitudes & Self-Development" · fade out
