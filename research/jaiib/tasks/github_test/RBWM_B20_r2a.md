@@ -78,7 +78,7 @@ Veerabhadra writes back. You have counted wrongly, two payments are missing.
 
 He has a right to that. And the bank must read it, and answer. Within fifteen days, with reasons.
 
-In one option there is thirty. Fifteen is right.
+In exam questions, one tempting option says thirty days. Remember, fifteen is right.
 
 And if it says no to him, may he run to the tribunal at once, because of this answer? No. Only when the bank really acts.
 
@@ -116,7 +116,7 @@ What happens with the rest? (pause 7 seconds)
 
 Ten lakh go back to him. The bank may not keep a rupee of it.
 
-May the bank take a little from his savings account too, for what is owed? It may set off, but it must tell him.
+May the bank take a little from his savings account too, for what is owed? It may adjust that balance against the loan, which is called set-off, but it must inform him.
 
 Has he no protection, then? He has.
 

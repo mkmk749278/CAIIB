@@ -1,6 +1,6 @@
 # B18c · "Money for a rainy day" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Provisions: standard assets (0.25, 0.40, 0.75, 1, 2 %), substandard 15 and 25 %, doubtful, loss; sums; unsecured; Schedule 5; income tax; third part of B18
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.4 (provisioning).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahantesh (wedding band); Savitha (auditor). Case: Jayamangali Commercial Bank, Madhugiri: Namratha, Mr Rozario.
@@ -54,7 +54,7 @@ N010 · For most other healthy loans, cars, personal loans, and medium firms, it
 
 > 1 C: "0.40 %: ALL OTHERS (car, personal, MEDIUM enterprises)"
 
-N011 · For those who build houses to sell them, nought point seven five.
+N011 · For builders who build homes to sell them, zero point seven five per cent.
 
 > 1 C: "0.75 %: commercial real estate, RESIDENTIAL housing (CRE-RH)"
 
@@ -122,7 +122,7 @@ N026 · One piece is covered by the security. The other one hangs in the air.
 
 > 1 C: "SECURED part · UNSECURED part"
 
-N027 · What hangs in the air, is put aside wholly. A hundred per cent, in each corner.
+N027 · For the part that hangs in the air, the unsecured part, the bank puts aside all of it. A hundred per cent, in every stage.
 
 > 1 C: "UNSECURED part: 100 %, always"
 
@@ -154,7 +154,7 @@ N034 · Forty per cent.
 
 > 1 C: "40 %"
 
-## Reckoning
+## Now a full sum
 
 N035 · Now all together. The bus loan has become doubtful, in the first year. Six lakh are owed, and the bus now brings only four.
 
@@ -176,7 +176,7 @@ N039 · Together three lakh. So half of the whole debt.
 
 > 1 C: "Total Rs 3 lakh"
 
-N040 · Now you. The same loan a year later, in the second corner. The bus is worth three lakh by now. How much?
+N040 · Now you. The same loan a year later, in stage D-two. The bus is worth three lakh by now. How much?
 
 > 1 C: "Owed 6 · bus 3 · D2 → provision?" · H: 16 s
 
@@ -188,7 +188,7 @@ N042 · A question from the paper has a house. Ten lakh are owed, and the house 
 
 > 1 C: "House loan: owed Rs 10 lakh, house Rs 14 lakh → fully covered (asked 5 times)"
 
-N043 · Healthy, substandard, then the three corners. How much each time?
+N043 · Healthy, substandard, then doubtful in D-one, D-two and D-three. How much each time?
 
 > 1 C: "Standard · substandard · D1 · D2 · D3 → ?" · H: 18 s
 
@@ -244,7 +244,7 @@ N055 · Mr Rozario, the manager, puts a medium firm among those with a quarter p
 
 > 1 C: "Q3. MEDIUM enterprise: 0.25 %?" · H: 6 s
 
-N056 · No. Nought point four.
+N056 · No. Zero point four per cent.
 
 > 1 C: "No: 0.40 %"
 
@@ -274,7 +274,7 @@ N062 · Ten per cent more, twenty-five in all.
 
 > 1 C: "+ 10 % = 25 %"
 
-N063 · Three. The covered part in the second corner of doubtful?
+N063 · Three. The secured part of a doubtful loan, in stage D-two?
 
 > 1 C: "3. D2, secured part?" · H: 5 s
 

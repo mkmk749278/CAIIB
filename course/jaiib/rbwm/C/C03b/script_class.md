@@ -18,7 +18,7 @@ N002 · It has keys, and no internet. Can she see her balance on it? Last time w
 
 > 1 C: "Homework: keys, no internet: can she see her balance?"
 
-N003 · Yes. Rahmath presses star, ninety-nine, hash, and there it stands.
+N003 · Yes. Rahmath dials star, ninety-nine, hash, and her balance appears right on the screen.
 
 > 1 C: "*99# → balance"
 
@@ -182,7 +182,7 @@ N040 · The couple.
 
 ## Walls and guards
 
-N041 · How is the bank's system guarded? Between the internet and the bank there stands a wall, the firewall.
+N041 · How is the bank's system guarded? Between the internet and the bank sits a security wall called a firewall.
 
 > 1 C: "FIREWALL (at least a proxy server): no direct link from internet to the bank's system"
 
@@ -296,7 +296,7 @@ N067 · The rubber band is back on, so let us check three things from memory. On
 
 > 1 C: "Memory 1: one operator only: how long?" · H: 5 s
 
-N068 · Six months. Two. What is the monthly limit for cash at the other end?
+N068 · Six months. Two. What is the monthly limit for sending cash to someone without a bank account?
 
 > 1 C: "Memory 2: cash-out: a month?" · H: 5 s
 

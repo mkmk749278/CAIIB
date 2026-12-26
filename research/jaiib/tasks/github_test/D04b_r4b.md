@@ -70,7 +70,7 @@ Then it turns out, the firm belongs to his nephew. What is right?
 
 The bank compares all offers by the same points, price, quality, service.
 
-And the director says whose nephew it is, and leaves the room when they decide.
+And the director declares that the firm belongs to his nephew, and leaves the room when they decide.
 
 The nephew has the best offer, really. May the bank buy from him? (pause 6 seconds)
 
@@ -124,13 +124,13 @@ She can complain there within three months.
 
 And the committee must finish its inquiry within ninety days.
 
-And ten days later its report is on the desk of the employer.
+Within ten days after finishing the inquiry, its report must be on the employer's desk.
 
 It happened on the second of May. Until when can she complain? (pause 5 seconds)
 
 Until the second of August.
 
-A bank wants to make its oldest director the head of that committee, a man. Can he be? (pause 4 seconds)
+A bank wants to make its oldest director, a man, the head of that committee. Can he head it? (pause 4 seconds)
 
 No. It must be a woman.
 
@@ -138,7 +138,7 @@ All that happens behind the counter. What does the customer see of it? Halamma, 
 
 At this moment she is the bank. Everybody who wears our bank's logo is our ambassador.
 
-So you do not make promises that you cannot keep. That loan will surely come, says the clerk, and he does not know it at all.
+So you do not make promises that you cannot keep, like a clerk saying a loan will surely be approved when he has no idea.
 
 For the seniors it counts twice. People do what they do, and not what they say.
 

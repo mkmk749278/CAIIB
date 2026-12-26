@@ -60,7 +60,7 @@ And out of order for ninety days means N-P-A.
 
 With the farmer, ninety days make no sense. In ninety days, nothing has been harvested yet.
 
-So one counts harvests. With a short crop, such as rice, two crop seasons.
+So the bank counts crop seasons. With a short crop, such as rice, two crop seasons.
 
 With a long crop, such as sugar cane, one season is enough.
 
@@ -72,9 +72,9 @@ Yes. A long crop, one season.
 
 What changes now? First, the bank may no longer count money which it has not got.
 
-Until day ninety it wrote down the interest of Mahantesh as income, although it had not come.
+Until day ninety, the bank counted the interest of Mahantesh as income, although the money had not come in.
 
-From now on, only what is really paid. In cash, so to speak.
+From now on, only what is really paid. This is called the cash basis.
 
 Mahantesh owes nine thousand rupees of interest for this quarter, and has paid two thousand. The loan is N-P-A. How much is income? (pause 7 seconds)
 
@@ -82,7 +82,7 @@ Two thousand.
 
 One loan is spared. If someone borrows against his own fixed deposit or his life insurance, and enough of it is left, it does not become N-P-A.
 
-Now the sick loan goes through three rooms. The longer it is there, the further back.
+Now the bad loan goes through three rooms, three classes of N-P-A. The longer it stays unpaid, the further back it goes.
 
 The first is called substandard. There it stays for up to twelve months.
 
@@ -100,21 +100,21 @@ Doubtful, in the first year. Until the end of June it was substandard.
 
 And in August twenty twenty-seven? (pause 9 seconds)
 
-Still doubtful, but in the second corner.
+Still doubtful, but now in D-two.
 
-Is there a way back to the healthy ones? Yes, one.
+Is there a way back to a standard loan? Yes, there is one.
 
 Mahantesh says, I shall pay one instalment today. Is it then healthy again?
 
 No. All that is overdue must be paid, the interest and the principal.
 
-And a new plan, with smaller instalments? We said it already. By itself, this does not heal it.
+And a new plan, with smaller instalments? We said it already. By itself, a new plan does not make the loan standard.
 
 He is five instalments behind, and pays four. Is the loan standard again? (pause 5 seconds)
 
 No. One is still missing.
 
-A bank shows two figures. First, how much is sick in all. Gross.
+A bank shows two figures. First, Gross N-P-A, all the bad loans together.
 
 Second, Net N-P-A, what remains after subtracting provisions, the money set aside for losses, and any interest parked in a suspense account.
 
@@ -128,7 +128,7 @@ The borrower still owes everything, and the bank goes on running after him.
 
 That is different from an actual write-off, where the bank really gives up the debt, after a settlement, for example, and the borrower owes nothing more.
 
-And if it writes off only a part, the rest does not become healthy.
+And if the bank writes off only a part, the rest does not become a standard loan.
 
 A paper reports, bank writes off three hundred crore. Your uncle says, now they do not have to pay any more. It was a technical one. Is he right? (pause 6 seconds)
 
@@ -140,9 +140,9 @@ A car loan has been N-P-A for eleven months. In which room is it? (pause 6 secon
 
 Substandard.
 
-A shop loan was doubtful for two and a half years. Which corner? (pause 6 seconds)
+A shop loan has been doubtful for two and a half years. Is it D-one, D-two or D-three? (pause 6 seconds)
 
-The second.
+D-two.
 
 A groundnut farmer, a short crop, has been overdue for one season. Mr Paul, the manager, says, N-P-A. Is he right? (pause 7 seconds)
 
@@ -174,9 +174,9 @@ The bank, its auditors, or RBI.
 
 Two weddings are waiting, so let us check three things from memory. One. Short crop and long crop, how many seasons each? (pause 7 seconds)
 
-Two and one. Two. What must be paid so that a loan is healthy again? (pause 6 seconds)
+Two and one. Two. What must be paid so that an N-P-A becomes standard again? (pause 6 seconds)
 
-All arrears. And the last one. Which write-off lets the borrower go free? (pause 6 seconds)
+Everything that is overdue, interest and principal. And the last one. Which write-off lets the borrower go free? (pause 6 seconds)
 
 The actual one.
 

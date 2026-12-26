@@ -62,7 +62,7 @@ N012 · With the farmer, ninety days make no sense. In ninety days, nothing has 
 
 > 1 C: "90 days: no harvest yet"
 
-N013 · So one counts harvests. With a short crop, such as rice, two crop seasons.
+N013 · So the bank counts crop seasons. With a short crop, such as rice, two crop seasons.
 
 > 1 C: "SHORT duration crop: overdue for TWO crop seasons"
 
@@ -88,11 +88,11 @@ N018 · What changes now? First, the bank may no longer count money which it has
 
 > 1 C: "Income"
 
-N019 · Until day ninety it wrote down the interest of Mahantesh as income, although it had not come.
+N019 · Until day ninety, the bank counted the interest of Mahantesh as income, although the money had not come in.
 
 > 1 C: "Standard loan: interest counted when DUE (accrual)"
 
-N020 · From now on, only what is really paid. In cash, so to speak.
+N020 · From now on, only what is really paid. This is called the cash basis.
 
 > 1 C: "NPA: income only when ACTUALLY RECEIVED (cash basis)"
 
@@ -110,7 +110,7 @@ N023 · One loan is spared. If someone borrows against his own fixed deposit or 
 
 ## Three rooms
 
-N024 · Now the sick loan goes through three rooms. The longer it is there, the further back.
+N024 · Now the bad loan goes through three rooms, three classes of N-P-A. The longer it stays unpaid, the further back it goes.
 
 > 1 C: "Three classes"
 
@@ -146,13 +146,13 @@ N032 · And in August twenty twenty-seven?
 
 > 1 C: "August 2027 → class?" · H: 9 s
 
-N033 · Still doubtful, but in the second corner.
+N033 · Still doubtful, but now in D-two.
 
 > 1 C: "D2 (doubtful for more than 1 year)"
 
 ## The way back
 
-N034 · Is there a way back to the healthy ones? Yes, one.
+N034 · Is there a way back to a standard loan? Yes, there is one.
 
 > 1 C: "Back to STANDARD?"
 
@@ -164,7 +164,7 @@ N036 · No. All that is overdue must be paid, the interest and the principal.
 
 > 1 C: "ALL arrears of interest AND principal paid → standard"
 
-N037 · And a new plan, with smaller instalments? We said it already. By itself, this does not heal it.
+N037 · And a new plan, with smaller instalments? We said it already. By itself, a new plan does not make the loan standard.
 
 > 1 C: "New plan alone → not standard"
 
@@ -178,7 +178,7 @@ N039 · No. One is still missing.
 
 ## What the bank shows
 
-N040 · A bank shows two figures. First, how much is sick in all. Gross.
+N040 · A bank shows two figures. First, Gross N-P-A, all the bad loans together.
 
 > 1 C: "GROSS NPA: all bad loans"
 
@@ -206,7 +206,7 @@ N046 · That is different from an actual write-off, where the bank really gives 
 
 > 1 C: "ACTUAL WRITE-OFF: the claim is GIVEN UP"
 
-N047 · And if it writes off only a part, the rest does not become healthy.
+N047 · And if the bank writes off only a part, the rest does not become a standard loan.
 
 > 1 C: "Partly written off: the rest is NOT standard"
 
@@ -232,11 +232,11 @@ N052 · Substandard.
 
 > 1 C: "Substandard"
 
-N053 · A shop loan was doubtful for two and a half years. Which corner?
+N053 · A shop loan has been doubtful for two and a half years. Is it D-one, D-two or D-three?
 
 > 1 C: "Q2. Doubtful for 2½ years → D?" · H: 6 s
 
-N054 · The second.
+N054 · D-two.
 
 > 1 C: "D2"
 
@@ -304,11 +304,11 @@ N069 · Two weddings are waiting, so let us check three things from memory. One.
 
 > 1 C: "Memory 1: short crop · long crop?" · H: 7 s
 
-N070 · Two and one. Two. What must be paid so that a loan is healthy again?
+N070 · Two and one. Two. What must be paid so that an N-P-A becomes standard again?
 
 > 1 C: "Memory 2: to become standard again?" · H: 6 s
 
-N071 · All arrears. And the last one. Which write-off lets the borrower go free?
+N071 · Everything that is overdue, interest and principal. And the last one. Which write-off lets the borrower go free?
 
 > 1 C: "Memory 3: borrower free after which write-off?" · H: 6 s
 

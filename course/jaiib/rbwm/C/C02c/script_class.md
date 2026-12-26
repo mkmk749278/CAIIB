@@ -66,7 +66,7 @@ N013 · For Zubeida, it works just like another bank's A-T-M. Her visits count a
 
 > 1 C: "Counts among the free visits to OTHER banks"
 
-N014 · The company may not charge her anything itself. It lives on the interchange fee, which her bank pays it, and on advertisements.
+N014 · The company may not charge her anything itself. It earns its income from the interchange fee, which her bank pays it, and from advertisements.
 
 > 1 C: "NO direct charge to the customer · earns the INTERCHANGE FEE, advertising"
 
@@ -74,7 +74,7 @@ N015 · She can take money out, with a card or without one. She can also put mon
 
 > 1 C: "Cash out, also cardless · cash deposit · bill payment"
 
-N016 · Only one thing it may not sell, recharge vouchers for the phone.
+N016 · There is only one thing it cannot sell: mobile recharge vouchers.
 
 > 1 C: "NOT: mobile recharge vouchers"
 
@@ -162,7 +162,7 @@ N036 · Do you have to buy something for it? No. But if you do, the receipt must
 
 > 1 C: "No purchase needed · if both: cash shown SEPARATELY on the receipt"
 
-N037 · Zubeida has already fetched two thousand here four times this month. How much can she still get?
+N037 · Zubeida has already withdrawn two thousand rupees here four times this month. How much more can she get?
 
 > 1 C: "4 × Rs 2,000 this month → still possible?" · H: 9 s
 
@@ -218,7 +218,7 @@ N049 · Why? Because a thief could open a shop which sells nothing, and collect 
 
 > 1 C: "Why? To stop fake shops"
 
-N050 · A new shop for lamps wants to take payments on the internet. What must the company do first?
+N050 · A new lamp shop wants to accept online payments. What must the bank or payment provider do first?
 
 > 1 C: "New online shop → first?" · H: 6 s
 

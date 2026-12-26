@@ -68,7 +68,7 @@ A new interest rate for the whole bank. Into which file does it go? (pause 5 sec
 
 The parameter file. A new address goes into the master file.
 
-A password proves who I am. What is that called, and what is the other word, for what I may do? (pause 7 seconds)
+A password proves who I am. What is that called, and what is the word for what I am allowed to do? (pause 7 seconds)
 
 Authentication, and authorisation.
 
@@ -112,7 +112,7 @@ The ATM is out of cash for eleven hours in a month. What is the penalty? (pause 
 
 Ten thousand rupees.
 
-One machine only takes notes, two hundred at a time. The other one also gives them out again. Names? (pause 6 seconds)
+One machine only accepts cash, two hundred notes at a time, while the other also dispenses notes. What are the two machines called? (pause 6 seconds)
 
 Bulk Note Acceptor, and cash recycler.
 
@@ -164,7 +164,7 @@ Pensions for eleven thousand people, in one file? (pause 4 seconds)
 
 NACH credit.
 
-And CHAPS. In which country? (pause 4 seconds)
+And one foreign payment system that shows up in the exam: CHAPS belongs to which country? (pause 4 seconds)
 
 In the United Kingdom.
 
@@ -212,7 +212,7 @@ You sign with a key. The private one, or the public one? (pause 4 seconds)
 
 The private one. The public one checks it.
 
-The data centre burns. How long may we stand still, and how much may we lose. Two short names? (pause 7 seconds)
+Suppose the data centre burns. How long can our systems stay down, and how much data can we afford to lose? What are those two short terms? (pause 7 seconds)
 
 R-T-O, and R-P-O.
 

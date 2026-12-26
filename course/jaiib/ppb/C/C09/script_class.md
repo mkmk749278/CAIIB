@@ -154,11 +154,11 @@ N034 · One big warehouse serves the whole bank. But the loan department says, w
 
 > 1 C: "DATA MART: small part for ONE department"
 
-N035 · And then there is much that does not fit on any shelf. The voice of Puttamma on the telephone, the picture of a cheque, her long message about a wrong entry.
+N035 · And then there is a lot of data that does not fit neatly on any shelf. The voice of Puttamma on the telephone, the picture of a cheque, her long message about a wrong entry.
 
 > 1 C: "Voice, pictures, messages = UNSTRUCTURED data"
 
-N036 · All that is poured in as it is, unwashed, like water into a lake. The data lake.
+N036 · All of that is poured in raw and unfiltered, just like water flowing into a lake. That is a data lake.
 
 > 1 C: "DATA LAKE: RAW data, structured AND unstructured, in its original form"
 
@@ -204,7 +204,7 @@ N046 · So the warehouse is the mine, and mining is the digging.
 
 > 1 C: "Warehouse = storage · mining = analysis"
 
-N047 · One name belongs to all this. Who recommended data warehouses and data mining to our banks? The Vasudevan Committee, in nineteen ninety-nine.
+N047 · For the exam, remember one committee name here. Who recommended data warehouses and data mining to our banks? The Vasudevan Committee, in nineteen ninety-nine.
 
 > 1 C: "VASUDEVAN COMMITTEE, 1999: data warehousing and data mining in banks"
 

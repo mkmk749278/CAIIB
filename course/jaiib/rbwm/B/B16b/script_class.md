@@ -14,37 +14,37 @@ N001 · Girija puts three plastic bags on Rahmath's desk. In each one are the pa
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Must she do that? This was the last question of the class before.
+N002 · Must she carry them from bank to bank? This was the last question of our last class.
 
 > 1 C: "Homework: must she collect the papers?"
 
-N003 · No. Not any more. There is somebody who can carry it for her, without looking inside.
+N003 · No, not any more. Somebody can carry the data for her, without looking inside.
 
 > 1 C: "No: a carrier who does not look inside"
 
 ## The messenger with closed eyes
 
-N004 · RBI permits certain companies to do only this. They fetch your data from one place and bring it to another, if you say yes. The account aggregator.
+N004 · RBI permits certain companies to do only this. If you say yes, they fetch your data from one place and bring it to another. Such a company is called an account aggregator.
 
 > 1 C: "ACCOUNT AGGREGATOR (AA): an NBFC licensed by RBI"
 
-N005 · Four people take part. Girija, whose data it is.
+N005 · Four parties take part. The first is Girija, the customer, whose data it is.
 
 > 1 C: "1. The CUSTOMER: gives consent"
 
-N006 · Her other banks, which have the data. The financial information provider.
+N006 · The second is her other bank, which has the data. It is called the financial information provider.
 
 > 1 C: "2. FINANCIAL INFORMATION PROVIDER (FIP): has the data"
 
-N007 · Bhadra Bank, which needs it. The financial information user.
+N007 · The third is Bhadra Bank, which needs the data. It is the financial information user.
 
 > 1 C: "3. FINANCIAL INFORMATION USER (FIU): needs the data"
 
-N008 · And in the middle the aggregator, who carries it.
+N008 · And in the middle is the account aggregator, who carries it.
 
 > 1 C: "4. The ACCOUNT AGGREGATOR: carries it"
 
-N009 · Provider gives, user uses. You see, the names say it.
+N009 · The names tell you who is who. The provider gives, and the user uses.
 
 > 1 C: "Provider GIVES · user USES"
 
@@ -58,7 +58,7 @@ N011 · Bhadra Bank.
 
 ## What the messenger may not do
 
-N012 · Now four things that the examiner likes. The messenger must not keep a copy.
+N012 · Now four things that the examiner likes, all of them forbidden to the aggregator. It must not keep a copy.
 
 > 1 C: "1. Must NOT STORE the customer's data"
 
@@ -74,7 +74,7 @@ N015 · And it must not do any other business. No loans, no insurance, no sweets
 
 > 1 C: "4. NO OTHER BUSINESS, financial or not"
 
-N016 · And if its sheet and the bank's book do not agree? Then the bank's book is right. The book from which the data came.
+N016 · And if the aggregator's statement and the bank's own book do not agree? Then the bank's book is right, because the data came from there.
 
 > 1 C: "Difference: the FIP's records PREVAIL"
 
@@ -82,7 +82,7 @@ N017 · An aggregator would like to sell loans as well, since it knows the custo
 
 > 1 C: "Aggregator sells loans too?" · H: 5 s
 
-N018 · No.
+N018 · No. It may do no other business.
 
 > 1 C: "No"
 
@@ -96,19 +96,19 @@ N020 · The people who build such things are often young companies. They come fr
 
 > 1 C: "FINTECH: starts from FINANCIAL services, uses technology"
 
-N021 · The past papers name Paytm, Pine Labs, Policybazaar.
+N021 · Past papers name Paytm, Pine Labs and Policybazaar.
 
 > 1 C: "Examples: Paytm · Pine Labs · PolicyBazaar (asked 9 times)"
 
-N022 · And then there are giants who had something quite different first. A search page, or a shop. They have millions of users already, and now they offer payments too. Techfin.
+N022 · And then there are giants who had something quite different first, a search page or an online shop. They have millions of users already, and now they offer payments too. That is techfin.
 
 > 1 C: "TECHFIN: a big TECHNOLOGY company that adds finance"
 
-N023 · As with Google Pay, or Amazon Pay.
+N023 · Google Pay and Amazon Pay are examples.
 
 > 1 C: "Examples: Google Pay · Amazon Pay"
 
-N024 · So ask, what was there first? Money, or the machine?
+N024 · So ask yourself, what came first? Finance, or technology?
 
 > 1 C: "What was there first?"
 
@@ -120,19 +120,19 @@ N026 · Techfin. The technology was there first.
 
 > 1 C: "TechFin"
 
-N027 · Fintechs sell to whom? Some directly to you and me. Business to consumer.
+N027 · To whom do fintechs sell? Some sell directly to you and me. That is business to consumer.
 
 > 1 C: "B2C: apps for people: payments, loans, investments, insurance"
 
-N028 · Others you never see. They sell their software to banks, for checking customers and deciding on loans. Business to business.
+N028 · Others you never see. They sell their software to banks, for checking customers and deciding on loans. That is business to business.
 
 > 1 C: "B2B: tools sold to banks and companies"
 
-N029 · And some look like a bank, with a name, colours and an app, but no counter. The neobanks. In India they have no licence of their own. Behind each one stands a real bank.
+N029 · And some look like a bank, with a name, colours and an app, but they have no branch. They are called neobanks. In India they have no licence of their own, so behind each one stands a real bank.
 
 > 1 C: "NEOBANK: digital only · in India it works WITH a licensed bank"
 
-N030 · Is such a company the bank's enemy? Both. It takes customers away, and it brings some.
+N030 · Is a fintech the bank's enemy, or its partner? It can be both. It takes some customers away, and it brings some.
 
 > 1 C: "To banks: COMPETITOR and PARTNER"
 
@@ -150,31 +150,31 @@ N033 · Girija's brother Sudeep asks, can't I simply lend a little to others, th
 
 > 1 C: "Lend to a stranger through an app?"
 
-N034 · You can. It is called peer to peer. A platform brings those who have together with those who need.
+N034 · You can. It is called peer-to-peer lending. A platform brings people who have money together with people who need it.
 
 > 1 C: "PEER-TO-PEER (P2P) lending: platform licensed by RBI as an NBFC"
 
-N035 · It does not lend from its own purse, and it does not promise that you get your money back.
+N035 · The platform does not lend its own money, and it does not promise that you get yours back.
 
 > 1 C: "Platform does NOT lend its own money · gives NO guarantee"
 
-N036 · RBI has set limits. Whoever lends, may give fifty lakh in all, on all such platforms together.
+N036 · RBI has set limits. One person may lend fifty lakh in all, on all such platforms together.
 
 > 1 C: "LENDER: Rs 50 LAKH in all, on all platforms"
 
-N037 · Whoever borrows, may take ten lakh in all.
+N037 · One person may borrow ten lakh in all.
 
 > 1 C: "BORROWER: Rs 10 LAKH in all"
 
-N038 · From one lender to the same borrower, no more than fifty thousand.
+N038 · And one lender may give the same borrower no more than fifty thousand.
 
 > 1 C: "One lender → one borrower: Rs 50,000"
 
-N039 · And for thirty-six months at the longest.
+N039 · The loan can run for thirty-six months at the longest.
 
 > 1 C: "Longest term: 36 MONTHS"
 
-N040 · A little ladder. Fifty lakh to give, ten lakh to take, fifty thousand from hand to hand.
+N040 · So remember three numbers. Fifty lakh to lend, ten lakh to borrow, fifty thousand from one person to one person.
 
 > 1 C: "50 lakh · 10 lakh · 50,000"
 
@@ -188,11 +188,11 @@ N042 · No. Fifty thousand at most.
 
 ## The bill that waits
 
-N043 · But in truth Sudeep has quite another trouble. He makes tin boxes, and sold some to a big company for six lakh. It pays in ninety days. And his workers eat today.
+N043 · But Sudeep really has another problem. He makes tin boxes, and he sold some to a big company for six lakh. It will pay in ninety days. And his workers must eat today.
 
 > 1 C: "Sudeep: invoice of Rs 6 lakh, paid in 90 days"
 
-N044 · There is a market for such bills. The trade receivables discounting system, TReDS.
+N044 · There is a market for such bills. It is called the trade receivables discounting system, TReDS.
 
 > 1 C: "TRADE RECEIVABLES DISCOUNTING SYSTEM (TReDS)"
 
@@ -200,7 +200,7 @@ N045 · He puts the bill there, and the company confirms it.
 
 > 1 C: "1. Seller uploads · buyer accepts"
 
-N046 · Several banks and factors look at it and offer him money, each with its price. He takes the best.
+N046 · Several banks and specialised bill-buying companies called factors look at it and offer him money, each with its price. He takes the best.
 
 > 1 C: "2. Several FINANCIERS bid"
 
@@ -212,15 +212,15 @@ N048 · And if the company does not pay? That is the bank's problem, not Sudeep'
 
 > 1 C: "WITHOUT RECOURSE to the seller"
 
-N049 · Who sells there? Small and medium firms. Who buys from them? Companies, and government offices.
+N049 · Who sells on TReDS? Micro, small and medium enterprises. Who buys goods from them and pays the bill later? Companies, and government offices.
 
 > 1 C: "Sellers: MSMEs · buyers: companies, PSUs, government · financiers: banks, factors"
 
-N050 · RBI has permitted it as a payment system, under the act of two thousand seven.
+N050 · RBI has permitted TReDS as a payment system, under the Payment and Settlement Systems Act of two thousand seven.
 
 > 1 C: "Authorised by RBI under the PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007"
 
-N051 · And each sale of a bill is entered in a central register, so that nobody sells it twice.
+N051 · And each sale of a bill is entered in a central register, so that nobody can sell it twice.
 
 > 1 C: "Registered with CERSAI: no double financing"
 
@@ -228,7 +228,7 @@ N052 · The big company goes bankrupt after two months. Must Sudeep pay the mone
 
 > 1 C: "Buyer fails: must the seller pay back?" · H: 6 s
 
-N053 · No. Without recourse.
+N053 · No. He sold the bill without recourse.
 
 > 1 C: "No"
 
@@ -238,7 +238,7 @@ N054 · Now some practice. In Kusumanchi, Harika of Paleru Commercial Bank has f
 
 > 1 C: "Case: Paleru Commercial Bank, Kusumanchi · Harika"
 
-N055 · The first one's aggregator statement shows eighty thousand, his bank's book shows eighteen thousand. Which one counts for her?
+N055 · The first one's aggregator statement shows eighty thousand, but his bank's own book shows eighteen thousand. Which one counts?
 
 > 1 C: "Q1. AA: Rs 80,000 · bank's book: Rs 18,000 → counts?" · H: 7 s
 
@@ -246,11 +246,11 @@ N056 · The bank's book.
 
 > 1 C: "FIP's record"
 
-N057 · The second has borrowed eight lakh on one platform, and wants another four on a second. Can that be?
+N057 · The second has borrowed eight lakh on one peer-to-peer platform, and wants another four on a second one. Is that possible?
 
 > 1 C: "Q2. P2P: 8 lakh + 4 lakh → ?" · H: 8 s
 
-N058 · No. Ten lakh is the limit, over all the platforms.
+N058 · No. Ten lakh is the limit on all platforms together.
 
 > 1 C: "Limit Rs 10 lakh"
 
@@ -262,11 +262,11 @@ N060 · TReDS.
 
 > 1 C: "TReDS"
 
-N061 · And the fourth says, my app is a bank, it has no branches. Harika asks, and who holds your money? What does she mean?
+N061 · And the fourth says, my app is a bank, it has no branches. What must stand behind this app?
 
 > 1 C: "Q4. "My app is a bank" → what must be behind it?" · H: 7 s
 
-N062 · A bank with a licence.
+N062 · A real bank with a licence.
 
 > 1 C: "A licensed bank"
 
@@ -304,7 +304,7 @@ N070 · Fifty lakh.
 
 > 1 C: "Rs 50 lakh"
 
-N071 · Five. What is the main gain of TReDS for a small firm?
+N071 · Five. What does a small firm gain from TReDS?
 
 > 1 C: "5. TReDS: main gain?" · H: 7 s
 
@@ -318,15 +318,15 @@ N073 · Chethan is picking up slips, so let us check three things from memory. O
 
 > 1 C: "Memory 1: four parties?" · H: 9 s
 
-N074 · The customer, the provider, the user, and the aggregator. Two. How much may one lend to one and the same borrower?
+N074 · The customer, the provider, the user, and the aggregator. Two. How much may one person lend to the same borrower?
 
 > 1 C: "Memory 2: one lender, one borrower?" · H: 6 s
 
-N075 · Fifty thousand. And the last one. What was there first in a techfin?
+N075 · Fifty thousand. And the last one. In a techfin, what came first, finance or technology?
 
 > 1 C: "Memory 3: TechFin: first came?" · H: 5 s
 
-N076 · The technology.
+N076 · Technology.
 
 > 1 C: "Technology"
 
