@@ -1,6 +1,6 @@
-# D32 · "The Clerk Doesn't Look Up" · CLASS EDITION (r1, with cue sheet)
+# D32 · "The Clerk Doesn't Look Up" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 9 / 8 · Gemini 3 r3: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D25.1, D25.2, D26.1, D26.2 — Right to Information Act, 2005: purpose, who may ask, information, public authority, proactive disclosure.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Nagaveni (she) asks about the broken bridge; Raghu (he); Priyanka (she); Mr. Sadashiva (he); the clerk Mr. Rao (he); see `story_D.md` and `D_status.md`.
@@ -24,19 +24,19 @@ N003 · Before two thousand five that would've been the end of it. Today she's g
 
 ## Why this Act
 
-N004 · What's it for? For citizens to get at information that's in the hands of public offices. In place of an older Act, that was weaker.
+N004 · What is this Act for? It lets citizens get information that is in the hands of public offices. In place of an older Act, that was weaker.
 > 2 C: "PURPOSE: CITIZENS get information held by PUBLIC AUTHORITIES · replaced the FREEDOM OF INFORMATION ACT, 2002"
 
-N005 · There's the Official Secrets Act from nineteen twenty-three. If the two disagree, which one wins, the old Act about secrets, or the new one?
+N005 · Now compare it with another one, the Official Secrets Act from nineteen twenty-three. If the two disagree, which one wins, the old Act about secrets, or the new one?
 > 2 C: "OFFICIAL SECRETS ACT, 1923 against RTI → which wins?" · H: 4 s
 
 N006 · The Right to Information.
 > 2 C: "RTI ( section 22 )"
 
-N007 · And does it apply across all of India? In old books it still says, except Jammu and Kashmir.
+N007 · And in the exam it said, this Act applies to all of India except Jammu and Kashmir. Right or wrong today?
 > 2 C: "applies in JAMMU and KASHMIR?" · H: 4 s
 
-N008 · Today it counts there, too. Since the thirty-first of October, twenty nineteen.
+N008 · Wrong today. It applies there, too, since the thirty-first of October, twenty nineteen.
 > 2 C: "✓ WHOLE of India since 31 OCTOBER 2019"
 
 
@@ -87,7 +87,7 @@ N020 · No. Only what's there.
 N021 · Whom may you ask? Whatever's set up by the Constitution. By a law of Parliament or of the State. Or by an order of the Government.
 > 5 C: "PUBLIC AUTHORITY ( section 2 ( h ) ): set up by CONSTITUTION · by LAW · by Government NOTIFICATION"
 
-N022 · Or whatever belongs to the Government, or is controlled by it, or mostly paid by it. The village office? The Reserve Bank?
+N022 · Or any body owned, controlled, or mostly funded by the Government. The village office? The Reserve Bank?
 > 5 C: "or OWNED, CONTROLLED, SUBSTANTIALLY FINANCED by the Government → VILLAGE office? · RBI?" · H: 4 s
 
 N023 · Yes, and yes.
@@ -114,14 +114,14 @@ N029 · Which Government is the right one for the State Bank, the Centre or the 
 N030 · The Centre.
 > 5 C: "CENTRAL Government"
 
-N031 · And a third party? That's somebody who's neither she nor the office. The contractor, for example.
+N031 · One more term you will see in exam questions: a third party. That's somebody who is neither the applicant nor the public office — the bridge contractor, for example.
 > 5 C: "THIRD PARTY = anybody other than the one who ASKS · the CONTRACTOR"
 
 
 ## The secret ones
 
 N032 · There's one list of offices that needn't answer. The secret services, and the ones who guard the border. But with two subjects they have to. Choose two of these four. Salaries, bribes, holidays, human rights. Which ones?
-> 6 C: "SECRET SERVICES needn't answer ( section 24 ) · except 2 subjects → ?" · H: 5 s
+> 6 C: "SECRET SERVICES needn't answer ( section 24 ) · except 2 subjects → ?" · H: 8 s
 
 N033 · Bribes, and human rights.
 > 6 C: "CORRUPTION · HUMAN RIGHTS violations"
@@ -162,7 +162,7 @@ N046 · So the money for the bridge should've been on its website long ago.
 N047 · And in which language? Only in English, or in the language of the place?
 > 7 C: "LANGUAGE?" · H: 4 s
 
-N048 · In the one that people there speak.
+N048 · In the local language that people there speak.
 > 7 C: "the LOCAL language"
 
 

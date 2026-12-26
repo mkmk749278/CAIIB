@@ -18,7 +18,7 @@ N001 · The miller nodded, and rolled the fifty sacks into his shed. Nagaveni's 
 N002 · Hers, of course. Or his, because they're standing in his shed?
 > 1 S: fifty sacks in a mill shed, a woman stopping on the road
 
-N003 · Mr. Sadashiva asks his question. Who promised what to whom? You gave him the sacks so that he presses them, and he's promised to give you back the oil. The law calls that bailment, section a hundred forty-eight, and it was asked more than fifty times. Whoever understands the sacks understands the locker in your bank, too.
+N003 · Mr. Sadashiva asks his question. Who promised what to whom? You gave him the sacks so that he presses them, and he's promised to give you back the oil. The Indian Contract Act calls that bailment, under section a hundred forty-eight, and it was asked more than fifty times. Whoever understands the sacks understands the locker in your bank, too.
 > 1 C: "BAILMENT: who OWNS, who HOLDS? · CARE · used WRONGLY · MIXED up"
 
 
@@ -42,11 +42,11 @@ N008 · Only the possession. He has them, but they aren't his.
 N009 · Must it be exactly the same thing that comes back? If you give gold to a goldsmith and he makes a bangle out of it, that's still your gold. But if you deposit money, do you get the same notes back?
 > 2 C: "gold → bangle: bailment ✓ · MONEY in an account → bailment?" · H: 5 s
 
-N010 · No. The bank owes you the sum, not these notes. That's a loan to the bank.
+N010 · No. The bank owes you the sum, not these notes. That's a loan to the bank, so the relationship is debtor and creditor.
 > 2 C: "✗ money deposit: DEBTOR – CREDITOR"
 
 N011 · And your house? Can you bail that?
-> 2 C: "a HOUSE → bailment?" · H: 3 s
+> 2 C: "a HOUSE → bailment?" · H: 5 s
 
 N012 · No. Only things that can be moved.
 > 2 C: "✗ only MOVABLE goods"
@@ -75,7 +75,7 @@ N018 · Bailee and bailor. Lessor and lessee. Debtor and creditor.
 N019 · Now, how do you hand over the goods in a bailment? You don't always have to carry them physically. If somebody gives the bank the key of a godown, or the railway receipt, has he handed over the goods?
 > 3 C: "hands over the godown KEY or railway RECEIPT → delivered?" · H: 4 s
 
-N020 · Yes. You've got them in your power.
+N020 · Yes. You have the goods under your control.
 > 3 C: "✓ CONSTRUCTIVE delivery"
 
 N021 · You sell your cow, and the buyer says, keep her till Sunday. She's standing in the same stall. What are you now?
@@ -93,7 +93,7 @@ N024 · Yes. You've got to look after it like a bailee.
 
 ## The horse with the bad leg
 
-N025 · Now to the duties. First of the one who gives. I'm lending you my moped, for nothing. The brake pulls to the left, and I know that. What do I have to do?
+N025 · Now let us look at the duties of both sides, starting with the bailor, the one who gives. I'm lending you my moped, for nothing. The brake pulls to the left, and I know that. What do I have to do?
 > 4 C: "lends FREE · KNOWS the brake is bad → must ?" · H: 4 s
 
 N026 · Tell you.
@@ -186,7 +186,7 @@ N051 · Now he does it without asking. But his sacks have a red stripe, you can 
 N052 · Everybody keeps his own, and he pays for the sorting and for any damage.
 > 7 C: "each keeps his own · BAILEE pays separation and damage"
 
-N053 · And now it's flour. Her fine flour is mixed into his coarse flour, and nobody asked her. Nobody can get that apart any more. What does he owe her?
+N053 · And now it's flour. Her fine flour is mixed into his coarse flour, and nobody asked her. Nobody can separate them any more. What does he owe her?
 > 7 C: "WITHOUT consent, can NOT be separated → ?" · H: 5 s
 
 N054 · Then he has to replace all of it for her.

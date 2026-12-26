@@ -27,7 +27,7 @@ N003 · This one was asked more than fifty times. What it may do, when it gets a
 N004 · Why is it called preference? Because it comes first, two times. The first time every year. Before Yazhini gets any dividend, the aunt gets hers, a fixed one. And the second time, when?
 > 2 C: "PREFERENCE: 1 fixed DIVIDEND before equity · 2 when ?" · H: 5 s
 
-N005 · When the firm's closed and everything's sold. Then her forty lakh come back before Yazhini sees anything. The section's forty-three of the Companies Act.
+N005 · When the firm's closed and everything's sold. Then her forty lakh comes back before Yazhini sees anything. The section's forty-three of the Companies Act.
 > 2 C: "2 CAPITAL back on WINDING-UP before equity · Companies Act 2013, s. 43(b)"
 
 N006 · But first come all those who only lent money, the bank too. So put them in a row for me. Yazhini, the aunt, Mandovi Bank. Who's paid first, second and third?
@@ -99,7 +99,7 @@ N024 · No.
 N025 · So a redeemable preference share is one that's issued on the condition that the company buys it back after a certain time. In four papers the right option was that sentence.
 > 5 C: "REDEEMABLE = issued on condition of being bought back after a SPECIFIED PERIOD"
 
-N026 · And from what does the firm pay it back? Not from anything. From its profits, or from money that comes in by new shares made for this. Why can't the company simply borrow money to pay them back?
+N026 · And from what does the firm pay it back? Not from anything. From its profits, or from money that comes in by new shares made for this. Why isn't the company allowed to simply borrow a loan to pay back preference shares?
 > 5 C: "REDEEM only from: PROFITS · proceeds of a FRESH ISSUE → why not from a loan?" · H: 7 s
 
 N027 · Because capital protects the lenders. If shares go out, something of the same kind must come in. So if it pays from profits, it locks away the same amount, in a reserve of its own, the capital redemption reserve.
@@ -120,8 +120,8 @@ N030 · Now a sum, and it's the easiest of the whole module. A share pays twelve
 N031 · One hundred twenty. Ten per cent of a hundred twenty is twelve, so it's right.
 > 6 B: "P = D ÷ r = ₹120 · check: 120 × 10% = 12 ✓"
 
-N032 · Now suppose the share isn't for ever, and gets paid back: a share of a hundred pays eight rupees a year. After three years, the firm gives back one hundred ten. People want ten per cent. Take it year by year. Divide the first eight rupees by one point one—what are they worth today, one year away?
-> 6 C: "8% share of ₹100 · back at ₹110 after 3 years · wants 10% · year 1: 8 ÷ 1.1 = ?" · H: 12 s
+N032 · Now a redeemable share, one that gets paid back. A share of a hundred pays eight rupees a year. After three years, the firm gives back one hundred ten. People want ten per cent. Take it year by year. Divide the first eight rupees by one point one—what are they worth today, one year away?
+> 6 C: "8% share of ₹100 · back at ₹110 after 3 years · wants 10% · year 1: 8 ÷ 1.1 = ?" · H: 15 s
 
 N033 · Seven twenty-seven. The second eight, two years away. Divide by one point one twice. What's that?
 > 6 C: "7.27 · year 2: 8 ÷ 1.1 ÷ 1.1 = ?" · H: 14 s
@@ -147,7 +147,7 @@ N038 · Its name says everything, if you read it slowly. Perpetual, so it has no
 N039 · Never paid back, but the bank may call it back by itself if it likes. Only after five years, and only if the RBI says yes. A bank would like to do it after three. May it?
 > 7 C: "CALL by the bank: after ≥ 5 YEARS, with RBI's approval · after 3 → ?" · H: 5 s
 
-N040 · No. And can the investor demand his money? There's no put option. No date at which it ends. And no higher rate later, to tempt the bank into paying back.
+N040 · No. And can the investor demand his money? There's no put option. No date at which it ends. And no step-up, meaning no higher rate later to tempt the bank into calling it back.
 > 7 C: "✗ · ✗ PUT option · ✗ maturity date · ✗ STEP-UP"
 
 N041 · It's sold only in rupees. And foreigners may only take a part of it. Foreign funds together up to forty-nine per cent of the issue, and one alone up to ten. Indians who live abroad, together twenty-four, and one alone five.
@@ -174,7 +174,7 @@ N046 · One hundred fifty crore.
 N047 · Now for the strange cousins—other hybrid papers and convertible notes that sit beside preference shares. Mr. Ponnappa explains them like small bets.
 > 8 C: "INNOVATIVE HYBRIDS"
 
-N048 · The first bet. The interest moves with the market. But it never falls below seven, and never rises above eleven. A floor below, and a cap above, like a dog on a short lead. What do they call this note?
+N048 · The first bet. The interest moves with the market. But it never falls below seven, and never rises above eleven. A floor below, and a cap above, like a dog on a short lead. Is this note called collared, or convertible?
 > 8 C: "floating rate + FLOOR 7% + CAP 11% = ? floating rate note" · H: 6 s
 
 N049 · A collared floating rate note. It came five times. If it only has the floor, it's a floored note. With both, it has a collar.
@@ -207,13 +207,13 @@ N057 · One last cousin is a bond whose interest goes up if the firm misses a pr
 
 ## Sections that get mixed up
 
-N058 · Four sections of the Companies Act stand close together in the options. You know forty-three, what a preference share is. Section forty-seven is the one for the vote we just discussed. Fifty-five, paying back. And one's new. Every paper share has a number of its own, section forty-five. Shares in a demat account don't need it.
+N058 · Before our practice case, let us quickly group four Companies Act sections that often sit side by side in exam options. You know forty-three, what a preference share is. Section forty-seven is the one for the vote we just discussed. Fifty-five, paying back. And one's new. Every paper share has a number of its own, section forty-five. Shares in a demat account don't need it.
 > 9 C: "s. 43 KINDS of capital · s. 45 NUMBER on each share ( not in demat ) · s. 47 VOTE · s. 55 ISSUE and REDEMPTION"
 
 N059 · And two for bringing out new shares. Section sixty-two, first to the present owners, in proportion. That's a rights issue. And section forty-two, only to a small chosen circle, not more than two hundred people a year. What's that one called?
 > 9 C: "s. 62: RIGHTS ISSUE to present holders · s. 42: chosen people, ≤ 200 a year = ?" · H: 6 s
 
-N060 · Private placement. One key said about forty-two, issue of fresh shares. That's too wide, and it was wrong.
+N060 · Private placement. One exam answer key described section forty-two as simply 'issue of fresh shares', which is too broad and was wrong.
 > 9 C: "s. 42 = PRIVATE PLACEMENT · ✗ 'issue of fresh shares'"
 
 
@@ -265,7 +265,7 @@ N074 · Participating.
 > 11 C: "PARTICIPATING"
 
 N075 · Two. Five rupees a year for ever, and people want eight per cent. Its worth?
-> 11 C: "Q2. 5 ÷ 0.08 = ?" · H: 7 s
+> 11 C: "Q2. 5 ÷ 0.08 = ?" · H: 10 s
 
 N076 · Sixty-two and a half.
 > 11 B: "₹62.50"

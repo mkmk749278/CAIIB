@@ -1,0 +1,150 @@
+<title>D32 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D32 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D32/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A bridge without a bridge + Why this Act + Who may ask? + What's information? + Which office must answer? + The secret ones + What must be there without asking + A hospital in Bagepalli + The quick round + He looks up (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "For a year there's been a gap in the road to the new land, and a board beside it. Bridge under construction. But nobody's constructing. Who got the money for it? asks Nagaveni at the counter. The clerk, Mr. Rao, doesn't look up. That's internal, he says. Before two thousand five that would've been the end of it. Today she's got a right to an answer. And your own bank, Priyanka, sits on the other side of this counter. Today, who may ask, whom, and for what. What is this Act for? It lets citizens get information that is in the hands of public offices. In place of an older Act, that was weaker. Now compare it with another one, the Official Secrets Act from nineteen twenty-three. If the two disagree, which one wins, the old Act about secrets, or the new one? The Right to Information. And in the exam it said, this Act applies to all of India except Jammu and Kashmir. Right or wrong today? Wrong today. It applies there, too, since the thirty-first of October, twenty nineteen. Three people stand at the counter. Nagaveni. A tourist from France. And Tengina Foods, as a company. Who has the right? Only Nagaveni. Only citizens. And if Raghu asks in his own name, and not for the company? Then he may. Does she have to say why she wants to know, or is that her own business? No. Mr. Rao isn't even allowed to ask. She'd like the contract for the bridge. The e-mails about it. And a handful of the cement. Do only the papers count as information, or all three? All three. Papers and e-mails, opinions and orders. But models and samples, too. In any form. And what may she do with it? Only read it there, or take copies home as well? Take copies home as well. She may look at the work itself, and copy things out. She may take stamped copies, and samples. And have it on a pen drive. And here is a question that goes too far. Mr. Rao, what do you personally think: why is nobody building the bridge? Must he sit down now and write an essay? No. Only what's there. Whom may you ask? Whatever's set up by the Constitution. By a law of Parliament or of the State. Or by an order of the Government. Or any body owned, controlled, or mostly funded by the Government. The village office? The Reserve Bank? Yes, and yes. An association for the blind, that gets nearly all its money from the State? That, too. And now banks. The State Bank? A private bank? The State Bank, yes. A private one as such, no. But what a private bank had to tell the RBI, you can ask the RBI for. Which Government is the right one for the State Bank, the Centre or the State? The Centre. One more term you will see in exam questions: a third party. That's somebody who is neither the applicant nor the public office: the bridge contractor, for example. There's one list of offices that needn't answer. The secret services, and the ones who guard the border. But with two subjects they have to. Choose two of these four. Salaries, bribes, holidays, human rights. Which ones? Bribes, and human rights. And for human rights, the Information Commission has to approve it first, and it takes up to forty-five days. May only the Centre have such a list, or a State as well? A State as well, with the same two exceptions. And now the best thing. For many things nobody should even have to ask. The office has to put them out by itself. How many kinds of things are there? Seventeen. What the office does. Who works there, and what they earn. How much money it's got, and what for. When did all this have to be out, after the Act came? Within a hundred twenty days. And how often must it be updated? Every year. And when an office takes a decision that touches you, must it tell you the reasons, or may it keep them to itself? It must tell them, to everybody whom it concerns. So the money for the bridge should've been on its website long ago. And in which language? Only in English, or in the language of the place? In the local language that people there speak. A case, five marks. In Bagepalli, Naseema wants to know from the government hospital how much medicine it bought. One. Is a government hospital a public authority under the Act? Yes. Two. They say, first tell us why. Does she have to? She needn't. Three. She'd like to see the store room. May she? She may. Four. The company that sold the medicine asks for the same, as a company. May it? No. Five. She asks, why doesn't the doctor smile? That isn't in any file. Six short ones. One. The year of the Act? Two thousand five. Two. Who has the right? Citizens. Three. How many kinds have to be published without asking? Seventeen. Four. In how many days? A hundred twenty. Five. Is an opinion in a file information? Yes. Six. When must a secret service answer? When it is about bribes or human rights. I'm a citizen, says Nagaveni, and I don't have to give a reason. Now Mr. Rao looks up. Tell me who may ask, whom, what information is, and what has to be there without asking. Citizens, and without a reason. Whatever the Government set up, owns or mostly pays. Everything that's there, in any form. And seventeen things, within a hundred twenty days, new every year. What would you like to know from an office in your town? One question, that surely has a paper behind it. All right, says Mr. Rao, and what do I do now? I'm only the clerk. Who's in charge of questions here? He looks in the drawer. There's a little sign in there, with dust on it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

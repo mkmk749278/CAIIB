@@ -133,3 +133,6 @@
 | D33 | In the corridor sits a young man, Anil, with a sheet on… | That, he says, and takes out a new sheet, is where it starts. | Manvi irrigation ( Rudresh ) |
 | D23 | Three thousand strangers have paid in two crore. And at Nagaveni's kitchen… | Raghu looks at Nagaveni, and Nagaveni looks at the ceiling. | Madikeri honey ( two in Dubai ) |
 | D30 | Six sheets lie side by side on the table. On each of… | Only in three cases. | Kodagu coffee ( five sheets ) |
+| D32 | For a year there's been a gap in the road to the… | There's a little sign in there, with dust on it. | Bagepalli hospital ( Naseema ) |
+| D36b | Have you been asked for a bribe? it says on the wall.… | Then answer the past questions, one after the other, and you'll meet all these… | Chintamani silk office ( Mr |
+| D27 | Mr. Gowda has a firm with his two brothers. For thirty years.… | asks Kavya. | Hassan flowers ( a firm of four ) |
