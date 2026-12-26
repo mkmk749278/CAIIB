@@ -15,7 +15,7 @@
 N001 · Eleven people have looked at the page. Nine left after four seconds. Kabir's looking at the screen as if they were standing in the room.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Yazhini opens the page on her telephone. It takes seven seconds until the picture's there. And after four they'd gone.
+N002 · Yazhini opens the page on her phone. It takes seven seconds until the picture's there. And after four they'd gone.
 > 1 S: a phone with a half-loaded picture of a dryer
 
 N003 · So nobody was bored. They never saw anything. For that you don't have to ask anybody, the page tells you itself. Today, how you count on a website, how in an app, and what all this counting is good for. In the last part there are two mean questions, and they came four times.
@@ -75,7 +75,7 @@ N018 · Thulir also has an app. In it the farmer sees how damp his chillies are.
 N019 · Yazhini's proud. Ten thousand people have downloaded it. Mr. Ponnappa asks, but do they also use it?
 > 3 C: "10,000 DOWNLOADS → success?"
 
-N020 · Downloads are for showing off. What counts is who uses it. Every day three hundred fifty farmers look in. In the whole month it's a thousand different ones. Divide the daily ones by the monthly ones, that's called stickiness.
+N020 · Downloads are for showing off. What counts is who uses it. Every day three hundred fifty farmers look in. In the whole month it's a thousand different ones. Divide daily active users by monthly active users—D-A-U by M-A-U—and that is called stickiness.
 > 3 C: "DOWNLOADS = vanity · DAU ( daily active users ) 350 · MAU ( monthly ) 1,000"
 
 N021 · How sticky is the app, then?
@@ -84,7 +84,7 @@ N021 · How sticky is the app, then?
 N022 · Thirty-five percent. On an ordinary day a third are there.
 > 3 B: "35%"
 
-N023 · And do they stay? On the first of March, four hundred farmers installed it. On day thirty, a hundred twelve of these are still there. Altogether six hundred people are using the app on this day. How high is the share of those who stayed?
+N023 · And do they stay? On the first of March, four hundred farmers installed it. On day thirty, a hundred twelve of these are still there. Altogether six hundred people are using the app on this day. That share of users who stayed is called the retention rate—so how high is day-thirty retention here?
 > 3 B: "1 March: 400 installed · day 30: 112 of THEM active ( all users that day: 600 ) → ?" · H: 10 s
 
 N024 · A hundred twelve out of four hundred, twenty-eight percent. The six hundred is the trap. You follow only the group that began together.
@@ -96,7 +96,7 @@ N025 · And the share of those who leave? That's called churn. Out of these four
 N026 · Seventy-two percent. What stays and what leaves, that's always a hundred together.
 > 3 B: "72% · 28% + 72% = 100%"
 
-N027 · Next he sees where they get lost. In the bank's app, a hundred people start opening an account. Ninety type in their name. Seventy upload their documents. And at the video K-Y-C, only thirty are left. Where do you repair?
+N027 · Next he sees where they get lost. In the bank's app, a hundred people start opening an account. Ninety type in their name. Seventy upload their documents. And at the video K-Y-C, only thirty are left. Where do you fix the drop-off?
 > 3 C: "FUNNEL: 100 → 90 → 70 → 30 at VIDEO KYC → repair where?" · H: 6 s
 
 N028 · At the video. That picture's called a funnel, wide at the top and narrow at the bottom.
@@ -117,7 +117,7 @@ N031 · Page and app, side by side. In the office, Swathi looks at Thulir's page
 N032 · Two. Each browser has its own cookie. In the app she's logged in, there she's one.
 > 4 C: "WEB: 2 · APP: logged in, 1"
 
-N033 · Out in the field, there's no network. The farmer reads off his dryer all the same. What does the page do without a network, and what does the app do?
+N033 · Out in the field, there's no network. The farmer still checks his dryer readings on the app anyway. What does the page do without a network, and what does the app do?
 > 4 C: "no network: PAGE → ? · APP → ?" · H: 6 s
 
 N034 · The page counts nothing. The app writes it down, and sends it later, when there's a network again. That's worth a lot in villages.
@@ -147,7 +147,7 @@ N040 · At the end you join the two, so that nobody's counted twice. One custome
 N041 · Kabir wants to spend three lakh on it. Mr. Ponnappa asks him, what for? And Kabir tells what's changed in this year.
 > 5 C: "ADVANTAGES of business analytics = ?"
 
-N042 · We don't quarrel by feeling any more. We look. The two hundred sensors on the coast, not the thousand.
+N042 · We don't quarrel by feeling any more. We look. The numbers showed that we only need two hundred sensors on the coast, and not a thousand everywhere.
 > 5 C: "1 better, faster DECISIONS, by evidence"
 
 N043 · And that saved nearly nine lakh. In a bank it'd be the cash in the machines, or how many people sit at the counter.

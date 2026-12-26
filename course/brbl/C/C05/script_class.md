@@ -1,6 +1,6 @@
 # C05 · "The Red Line" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8/7.5/9/8.5; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8 / 9 / 9 / 9 · Gemini 3 r4: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C3.1, C4.1, C4.4, C4.12 — why SARFAESI; who may use it.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -24,19 +24,19 @@ N003 · Today only two questions. Why does this law exist, and who may use it? B
 
 ## Without a judge
 
-N004 · A bank has lent money and gets nothing back. In the old days it had to go to a court. That took ten years, sometimes twenty. In the meantime, the machines were rusting. Two committees under M. Narasimham said, this can't go on. A third committee, under Andhyarujina, wrote down how. What's new in this law, in one sentence?
+N004 · A bank has lent money and gets nothing back. In the old days it had to go to a court. That took ten years, sometimes twenty. In the meantime, the machines were rusting. Two committees under M. Narasimham said, this can't go on. A third committee, under Andhyarujina, worked out the legal framework for how to do it. What's new in this law, in one sentence?
 > 2 C: "Idea: NARASIMHAM I and II, ANDHYARUJINA committees · the bank takes the security WITHOUT ?" · H: 6 s
 
 N005 · Without a court. The bank may take the security itself, and sell it. But by exact steps, and each one has its paper.
 > 2 C: "WITHOUT A COURT, by notice and steps"
 
-N006 · The long name consists of three pieces. Turning loans into tradeable papers and selling them, that's securitisation. To put sick loans in order, reconstruction. And the third piece, that's the one with the mill. What does the bank do with the security?
+N006 · The long name consists of three pieces. Turning loans into tradeable papers and selling them, that's securitisation. Rebuilding and recovering sick loans, that is asset reconstruction. And the third piece, that's the one with the mill. What does the bank do with the security?
 > 2 C: "1 SECURITISATION · 2 RECONSTRUCTION of financial assets · 3 ? of SECURITY INTEREST" · H: 6 s
 
 N007 · It enforces it. Enforcement of security interest. In twenty sixteen a fourth thing was added, a central register, so that nobody can pledge the same house twice.
 > 2 C: "3 ENFORCEMENT · 4 since 2016: CENTRAL DATABASE of security interests"
 
-N008 · And from which date does the law hold? Here the examiner has laid out two dates. In June two thousand two there was an ordinance, on the twenty-first. In December the President signed the Act. Which day counts?
+N008 · And from which date did the law come into force? Here the examiner has laid out two dates. In June two thousand two there was an ordinance, on the twenty-first. In December the President signed the Act. Which day counts?
 > 2 C: "In force from: 21 JUNE 2002 / 17 DECEMBER 2002?" · H: 5 s
 
 N009 · The twenty-first of June. The law reaches back to that day.
@@ -72,7 +72,7 @@ N018 · So keep three numbers apart. Seventy-five is dead. Fifty and twenty-five
 N019 · Read it, think about it, and write back with its reasons if it says no. May he go straight to the tribunal with this answer?
 > 3 C: "CONSIDER it, REASONS in writing · against that reply: tribunal at once?" · H: 5 s
 
-N020 · No. Only when the bank really does something. You'll see that next time.
+N020 · No. Only when the bank takes an actual enforcement measure. You'll see that next time.
 > 3 C: "✗ only after ACTION under s. 13(4)"
 
 
@@ -102,7 +102,7 @@ N026 · And the ones that aren't banks? Here the word is financial institution. 
 N028 · No. Only those which the government has named. And they need a certain size. A hundred crore of assets.
 > 5 C: "✗ only NOTIFIED NBFCs · assets ≥ ₹100 CRORE"
 
-N029 · And even then not for each small loan. For a bank, one lakh is the floor, more or less. For such a finance company the loan must be larger. Since twenty twenty-one, at least twenty lakh. In the old books it's fifty.
+N029 · And even then not for each small loan. For a bank, the threshold is over one lakh. For such a finance company the loan must be larger. Since twenty twenty-one, at least twenty lakh. In the old books it's fifty.
 > 5 C: "NBFC: loan ≥ ₹20 LAKH, since February 2021 ( old: 50 ) · bank: above ₹1 lakh"
 
 N031 · So take a finance company, notified, with assets of four hundred crore, and a loan of fifteen lakh. May it use this law?
@@ -120,7 +120,7 @@ N033 · Two short points are left. Fathima comes in with a folder under her arm.
 N034 · No. Both roads may run side by side. The Supreme Court said that in two thousand eight. Remember the name, Transcore.
 > 6 C: "✗ TRANSCORE ( 2008 ): both remedies together"
 
-N035 · And the second. If a word in this Act isn't explained, you look it up in four others. The Contract Act, the Transfer of Property Act, the Companies Act. And the SEBI Act. One option says, the Banking Regulation Act. Is it on the list?
+N035 · And the second. If a word in this Act is not defined, you look it up in four other Acts. The Contract Act, the Transfer of Property Act, the Companies Act. And the SEBI Act. One option says, the Banking Regulation Act. Is it on the list?
 > 6 C: "Undefined words: CONTRACT ACT · TRANSFER OF PROPERTY ACT · COMPANIES ACT · SEBI ACT · BANKING REGULATION ACT?" · H: 5 s
 
 N036 · No. That's the trap.

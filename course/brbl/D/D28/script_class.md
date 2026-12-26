@@ -18,7 +18,7 @@ N001 · Forty thousand for Nilofer, twenty for Kavya. I put in more, says Nilofe
 N002 · Did we ever write that down? asks Kavya. No. They never did.
 > 1 S: two unequal piles of money under a paper kite
 
-N003 · It's the same quarrel as with Nagaveni and her brother. And there the Act had answers ready. Here as well, only they stand at the back, on the first page of the appendix, in the first schedule.
+N003 · It's the same quarrel as with Nagaveni and her brother. And there the Act had answers ready. Here as well, the default rules appear at the end of the Act, in the First Schedule.
 > 1 C: "no LLP AGREEMENT → FIRST SCHEDULE decides"
 
 
@@ -90,7 +90,7 @@ N023 · For whom's she an agent?
 N024 · Of the LLP. Not of the others.
 > 3 C: "agent of the LLP · ✗ not of other PARTNERS ( section 26 )"
 
-N025 · The LLP owes a printer three lakh. Does he get to Kavya's scooter?
+N025 · The LLP owes a printer three lakh. Can he claim Kavya's personal scooter?
 > 3 C: "LLP owes ₹3 LAKH → KAVYA's scooter?" · H: 4 s
 
 N026 · No.
@@ -108,7 +108,7 @@ N029 · And the LLP?
 N030 · Also, if it was in the course of its business.
 > 3 C: "✓ in the ordinary COURSE"
 
-N031 · And now the mask again. They do it all in order to cheat their creditors. How far are they liable now?
+N031 · Now what if they use the LLP to cheat their creditors? How far are they liable then?
 > 3 C: "business run to CHEAT creditors → liability?" · H: 4 s
 
 N032 · Then it's unlimited, for the LLP and for those who cheated.
@@ -132,7 +132,7 @@ N037 · Whoever tells the truth inside, a whistle-blower, may get a smaller pena
 N038 · No.
 > 3 C: "✗ PROTECTED"
 
-N039 · And somebody who only pretends to be a partner?
+N039 · And what do we call it when somebody pretends to be a partner, and who pays?
 > 3 C: "pretends to be a PARTNER, gets credit → ?" · H: 4 s
 
 N040 · Holding out. He pays, and the LLP pays back what it got from it.
@@ -204,7 +204,7 @@ N061 · To lie. For being late you only pay.
 
 ## Going away
 
-N062 · Nilofer would like to go to Kochi. Nothing's written about it. How many days before does she tell Kavya?
+N062 · Now suppose Nilofer wants to leave the LLP and move to Kochi, and nothing is written about notice in their agreement. How many days in advance must she inform Kavya?
 > 6 C: "wants to LEAVE, nothing agreed → written notice ? days" · H: 4 s
 
 N063 · Thirty.
@@ -309,7 +309,7 @@ N093 · Five.
 
 ## Thirty and thirty
 
-N094 · Two piles, equal ones. And then they write it down after all, sixty for Nilofer, forty for Kavya, from next month. Both sign. Tell me what counts without a paper, who's liable for whom, and the two yearly papers with their times.
+N094 · They split the sixty thousand into two equal piles. And then they write it down after all, sixty for Nilofer, forty for Kavya, from next month. Both sign. Tell me what counts without a paper, who's liable for whom, and the two yearly papers with their times.
 > 9 C: "NOTHING written: share? wage? · LIABLE for whom? · FRAUD? · 6 MONTHS / 60 DAYS?" · H: 24 s
 
 N095 · Equal shares, no wage. Everybody only for his own wrong, and nobody for the other. With fraud there's no limit. The accounts in six months, and the return in sixty days.

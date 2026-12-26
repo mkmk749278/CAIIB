@@ -1,6 +1,6 @@
 # A16 · "All the Chairs: When the Government Takes Over a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 8.5/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r1: 8.5 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: A4.8 — Acquisition of undertakings of banking companies.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, the uncle) and the neighbour, Payaswini Bank; see `story_A.md`. Case: Biligiri Commercial Bank, Yelandur (Devaki, Chandrasekhar).
@@ -14,7 +14,7 @@
 N001 · On the other side of the river, a man is changing the locks. Payaswini Bank, sixty years old. The old chairman stands on the pavement with a plant in his arms. It is the only thing that belongs to him.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Anasuya has seen it from the bridge, and now she is cold, although it is April. Can they simply do that, she asks? Take away a whole bank? Not simply, says Mubina. But yes, they can.
+N002 · Anasuya watches it from the bridge and feels a chill, even though it is April. Can they simply do that, she asks? Take away a whole bank? Not simply, says Mubina. But yes, they can.
 > 1 S: a man with a potted plant on the pavement
 
 N003 · When may the Government do it? What happens to the deposits, and to the people who work there? And what do the owners get? Let us go through it, step by step.
@@ -35,7 +35,7 @@ N006 · Who begins? The RBI. It writes a report to the Government. And in this r
 N007 · Either the bank has not obeyed the RBI's orders, and not only once. More than once. Or it is run in a way that hurts the depositors.
 > 2 C: "1. failed MORE THAN ONCE to follow RBI policy or directions (ss. 21, 35A) · 2. run to the DETRIMENT of depositors"
 
-N008 · And even then, the bank may speak first. Why should we not do it, tell us. Only after that comes the order.
+N008 · And even then, the bank may speak first. The Government asks the bank to explain why it should not be taken over. Only after that comes the order.
 > 2 C: "Bank gets an opportunity to SHOW CAUSE"
 
 N009 · A bank has once, one single time, sent a paper too late. Can the Government take it for that?
@@ -59,7 +59,7 @@ N013 · Seethamma's cousin has a deposit there. Will she get her money? Yes. Eve
 N014 · And a customer had gone to court against Payaswini Bank. Does the case die? No. It goes on, now against the new owner.
 > 3 C: "Pending SUITS do NOT end; they continue against the new owner"
 
-N015 · And the people? They keep their jobs, and their pensions too. The Government may leave out some officers, but only by name, and never a workman.
+N015 · And the people? They keep their jobs, and their pensions too. The Government may leave out some officers, but only by naming them, and it can never leave out a workman.
 > 3 C: "EMPLOYEES continue, pension too · exception: persons NAMED in the scheme, not workmen"
 
 N016 · How all of this goes is written down in a plan, the scheme. The Government makes it, after it has asked the RBI. It is printed in the Gazette, and Parliament gets to see it.
@@ -89,10 +89,10 @@ N022 · Now we walk through the strong room and put a price on each thing. The l
 N023 · Government paper. If it ends within five years, you take the face value or the market value, whichever is higher. The law is friendly here.
 > 4 C: "GOVERNMENT SECURITIES maturing within 5 YEARS: face value or market value, whichever is HIGHER"
 
-N024 · Dollar notes, at the market rate of the day. The chairs and tables, what they are still worth. And for shares without a market price, one looks at the company and what it has paid in the last five years.
+N024 · Dollar notes, at the market rate of the day. The chairs and tables, what they are still worth. And for shares without a market price, we look at the company and what it has paid out in the last five years.
 > 4 C: "FOREIGN CURRENCY: market rate · FURNITURE: written down or realisable value · unquoted shares: issuer's position + dividends of 5 years"
 
-N025 · And for one thing, there is nothing at all. Old expenses that stand on the sheet like a treasure. The preliminary expenses, so what it cost to found the bank. Commissions, and losses. They look like assets, but they are only smoke.
+N025 · And for one thing, there is nothing at all. Old expenses that sit on the balance sheet as if they were real assets, such as preliminary expenses, which is what it cost to set up the bank. Commissions, and losses. They look like assets, but they are only smoke.
 > 4 C: "✗ NO value: capitalised expenses, preliminary expenses, share commission, losses"
 
 N026 · On the other side stand all the debts. Also the guarantees, if the bank will probably have to pay for them.
@@ -113,7 +113,7 @@ N030 · And it is shared among the shareholders, in proportion to their paid-up 
 
 ## A quarter, and a quarter
 
-N031 · The amount is first set by the Government, or by the new bank, together with the RBI. And if the owners say, that is a joke? Then there is a tribunal. But not for each one who shouts.
+N031 · The amount is first set by the Government, or by the new bank, together with the RBI. And if the owners say, that is a joke? Then there is a tribunal. But not every single shareholder who complains can take it there.
 > 5 C: "First fixed by Central Government or transferee bank, in CONSULTATION with RBI"
 
 N032 · At least a quarter of the shareholders must ask for it. And they must own at least a quarter of the capital. Both together.
@@ -128,7 +128,7 @@ N034 · No. By number they are enough, thirty per cent. But by value, it needs t
 N035 · With a foreign bank it is simpler. There the bank itself may ask.
 > 5 C: "FOREIGN bank: the acquired bank itself may ask"
 
-N036 · Three people sit in this tribunal. In the middle a judge, from a High Court or the Supreme Court, still in office or already retired. Then somebody who knows banking. And a chartered accountant.
+N036 · Three people sit in this tribunal. First, a judge from a High Court or the Supreme Court, either sitting or retired. Then somebody who knows banking. And a chartered accountant.
 > 5 C: "TRIBUNAL, s. 36AH: 1 JUDGE (HC or SC, sitting or retired), chairman · 1 COMMERCIAL BANKER · 1 CHARTERED ACCOUNTANT"
 
 N037 · They may call experts, and they may also meet behind closed doors. What they say is final. And if nobody asks in time, then the first offer is final.

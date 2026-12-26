@@ -18,7 +18,7 @@ N001 · Ashok's already got the keys of the jeep in his hand. Six months without
 N002 · Put the keys down, says Mr. Sadashiva.
 > 1 S: a young banker with jeep keys, an old lawyer pointing at a chair
 
-N003 · Whose shop is it? Still the shopkeeper's. You've only got an interest in it. So normally the way goes through the court. Only in three cases can you sell without it. And after that come two words, foreclosure and sale, and one that you lose if you wait too long.
+N003 · Whose shop is it? Still the shopkeeper's. You've only got an interest in it. So normally the way goes through the court. Only in three cases can you sell without it. And after that come two court remedies, foreclosure and sale, plus the time limits you lose if you wait too long.
 > 1 C: "SELL without the COURT? 3 cases · SUIT: FORECLOSURE or SALE? · TIME limit"
 
 
@@ -78,7 +78,7 @@ N022 · No. He keeps it. The shopkeeper only gets damages from you.
 
 ## Somebody who collects the rent
 
-N023 · Instead of selling, he may put somebody in who collects the rents. A receiver. Whose agent does he count as? The bank's?
+N023 · Instead of selling, the lender may appoint somebody to collect the rents — a receiver. Whose agent does he count as? The bank's?
 > 4 C: "may appoint a RECEIVER of the income ( section 69A ) → whose AGENT?" · H: 4 s
 
 N024 · No. The mortgagor's.
@@ -114,7 +114,7 @@ N033 · And the conditional sale?
 N034 · Foreclosure.
 > 5 C: "FORECLOSURE"
 
-N035 · And the usufructuary one, with the coconuts?
+N035 · And the usufructuary mortgage, where the lender takes the produce of the land?
 > 5 C: "USUFRUCTUARY → ?" · H: 4 s
 
 N036 · Neither of the two.
@@ -132,7 +132,7 @@ N039 · He has two mortgages with you, and he's stopped paying both. One suit to
 N040 · No. Both in one.
 > 5 C: "✗ ONE suit for ALL ( section 67A )"
 
-N041 · And may you foreclose a railway?
+N041 · And what about a public utility like a railway — may you foreclose a railway?
 > 5 C: "mortgage on a RAILWAY or CANAL → foreclose, sell?" · H: 4 s
 
 N042 · No. The public needs it.
@@ -141,7 +141,7 @@ N042 · No. The public needs it.
 
 ## Only the man himself
 
-N043 · You could also leave the shop alone, and simply go after him for the money. That isn't always possible. When is it?
+N043 · You could also leave the mortgaged shop aside and simply sue the borrower personally for the money. That isn't always possible. When is it?
 > 6 C: "sue him PERSONALLY for the money ( section 68 ): when?" · H: 5 s
 
 N044 · When he promised it himself.
@@ -195,7 +195,7 @@ N060 · Now all four. Ordinary, sale, foreclosure, redemption. How many years fo
 N061 · Three, twelve, thirty, thirty.
 > 8 C: "3 · 12 · 30 · 30"
 
-N062 · And the one with the fruit in his basket, when does he have to give the land back?
+N062 · And in a usufructuary mortgage, when does the lender have to give the land back?
 > 8 C: "USUFRUCTUARY: land back when ?" · H: 4 s
 
 N063 · When the fruits have paid for everything. Or at the end of the time, when she's paid the rest.

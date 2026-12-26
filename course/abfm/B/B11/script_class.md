@@ -30,7 +30,7 @@ N004 · Thirty-two old questions ask only for this one number. By the end of the
 N005 · First the names. If you build abroad, or buy a big piece of a firm, that's a direct investment. You stay, and you have a say.
 > 2 C: "DIRECT INVESTMENT: long term, control · stable money, brings technology"
 
-N006 · Now turned round, somebody from abroad buys shares of an Indian company on the exchange. Ten per cent or more is direct investment, F-D-I. Below that it's portfolio, F-P-I.
+N006 · Now the other way round—somebody from abroad buys shares of an Indian company on the exchange. Ten per cent or more is direct investment, F-D-I. Below that it's portfolio, F-P-I.
 > 2 C: "Into a LISTED Indian company: 10% or more = FDI · less than 10% = FPI · UNLISTED: always FDI"
 
 N007 · And portfolio money is called hot money. Why?
@@ -57,7 +57,7 @@ N013 · She buys a rubber plantation in Kenya, for her seals. Which kind?
 N014 · Vertical.
 > 2 C: "VERTICAL"
 
-N015 · Why does anybody go so far at all? Because it's cheaper there, or because there are new customers. And usually step by step. First one exports, then one opens a sales office, then gives out a licence, and only then builds.
+N015 · Why does anybody go so far at all? Because it's cheaper there, or because there are new customers. And usually step by step. First a company exports, then opens a sales office, then gives out a licence, and only then builds a factory.
 > 2 C: "MOTIVES: lower cost · new markets · spread of risk · PATH: export → sales subsidiary → licence → production"
 
 N016 · And before anybody calculates, three questions. Will the government leave us the factory? Does the law let the money out? And is it worth it?
@@ -82,7 +82,7 @@ N021 · Or she changes them into one dollar, and leaves it over there. It become
 > 3 B: "USD 1 × 1.04 = USD 1.04"
 
 N022 · Both roads must be worth the same. Otherwise everybody would run to the better one. So a dollar and four cents must be ninety-seven twenty. And one dollar?
-> 3 B: "1.04 dollars = ₹97.20 → 1 dollar = ?" · H: 8 s
+> 3 B: "1.04 dollars = ₹97.20 → 1 dollar = ?" · H: 12 s
 
 N023 · Ninety-three rupees forty-six.
 > 3 B: "97.20 ÷ 1.04 = ₹93.46"
@@ -147,7 +147,7 @@ N039 · Interest gives the forward rate. Prices give the spot rate that one expe
 N040 · The machines for Kenya come from Germany, and cost euros. The bank only knows two prices. A dollar is ninety rupees. A euro is one dollar ten. So what's a euro in rupees?
 > 6 C: "USD 1 = ₹90 · EUR 1 = USD 1.10 → EUR 1 = ₹ ?" · H: 10 s
 
-N041 · Ninety-nine. One goes over the dollar, as if over a bridge. This is a cross rate.
+N041 · Ninety-nine. You go through the dollar, like crossing a bridge. This is a cross rate.
 > 6 B: "90 × 1.10 = ₹99 · CROSS RATE through the dollar"
 
 N042 · And if the bank gives two prices, a bid rate at which it buys and an ask rate at which it sells? Then small times small, and large times large.
@@ -156,7 +156,7 @@ N042 · And if the bank gives two prices, a bid rate at which it buys and an ask
 N043 · Eighty-four, and eighty-four twenty, for the dollar. The euro, one point zero eight, and one point zero eight two. The two prices for the euro in rupees?
 > 6 C: "USD/INR 84.00 / 84.20 · EUR/USD 1.0800 / 1.0820 → EUR/INR ?" · H: 25 s
 
-N044 · Ninety point seven two, and ninety-one point one nought.
+N044 · Ninety point seven two, and ninety-one point one zero.
 > 6 B: "84.00 × 1.0800 = 90.72 · 84.20 × 1.0820 = 91.10"
 
 N045 · But watch out. Sometimes both rates are given for one dollar. Eighty-four rupees for a dollar, a hundred and fifty yen for a dollar. Then you don't multiply. You divide.
@@ -279,7 +279,7 @@ N079 · Greenfield.
 N080 · Tell it now to somebody who wasn't here. A hundred rupees for a dollar, India ten per cent, America four, two years. Say the chain of keys.
 > 10 C: "Spot 100 · 10% · 4% · 2 years → keys?" · H: 14 s
 
-N081 · A hundred, times one point one, by one point zero four. And once more.
+N081 · A hundred, times one point one, divided by one point zero four. And once more.
 > 10 M: "F = S × (1 + home) ÷ (1 + foreign), each year again | higher interest → discount | PPP: inflation | cross: multiply through the $; same base → divide; bid × bid, ask × ask | cost = (1 + r)(1 + e) − 1 | FDI ≥ 10%, FPI < 10% | greenfield, brownfield | horizontal, vertical, conglomerate"
 
 N082 · Look up today's dollar rate and two interest rates, and work out the next two years for yourself.

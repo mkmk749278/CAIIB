@@ -1,6 +1,6 @@
-# D16 · "Four Questions to a Heap of Numbers" · CLASS EDITION (r1, with cue sheet)
+# D16 · "Four Questions to a Heap of Numbers" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: D5.1, D5.2 — business analytics; business analyst; descriptive, diagnostic, predictive and prescriptive analytics.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Kabir (he); Yazhini (she); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -15,7 +15,7 @@
 N001 · Kabir puts a small blue pen drive on the table, from some trade fair. On it are the numbers of a thousand dryers for three months. He's looked at it for two evenings. I see numbers, he says. Only numbers.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Mr. Ponnappa doesn't look at the stick at all. He looks at Kabir. What do you want to know? he asks.
+N002 · Mr. Ponnappa doesn't look at the pen drive at all. He looks at Kabir. What do you want to know? he asks.
 > 1 S: a small blue memory stick on a wooden table
 
 N003 · That's the first question of all, and most people forget it. After it come four more, and these four are among the most asked things in the whole paper, about fifty times. What, why, what next, and what to do.
@@ -84,7 +84,7 @@ N022 · The fifth, the digging. It's only one step on this road, not the whole o
 
 ## Who does it?
 
-N023 · Yazhini asks, whom do I have to hire? There are three trades. The data engineer lays the pipes through which the data run. The data scientist builds the models. The data analyst makes tables and pictures out of it, and explains them to you.
+N023 · Yazhini asks, whom do I have to hire? There are three roles. The data engineer lays the pipes through which the data run. The data scientist builds the models. The data analyst makes tables and pictures out of it, and explains them to you.
 > 4 C: "DATA ENGINEER: pipes, stores · DATA SCIENTIST: models · DATA ANALYST: queries, dashboards, explains"
 
 N024 · Kabir wants a picture for Monday that shows where the calls come from. Whom does he ask? And who guesses next month's calls with a model?
@@ -180,7 +180,7 @@ N051 · A bank calculates how likely every borrower is to fail. That's which one
 N052 · Predictive, then prescriptive.
 > 6 C: "PREDICTIVE · PRESCRIPTIVE"
 
-N053 · Uses the past to recommend how you should handle similar situations in future. Read it carefully.
+N053 · Uses the past to recommend how you should handle similar situations in future. Listen to that carefully.
 > 6 C: ""past performance → RECOMMEND how to handle similar situations" = ?" · H: 6 s
 
 N054 · Prescriptive. The word recommend decides.
@@ -219,7 +219,7 @@ N063 · One. A bill takes fourteen days today, it should take five. They write d
 N064 · As is, to be, gap.
 > 7 C: "AS-IS · TO-BE · GAP"
 
-N065 · Two. They join the lists of both houses, and strike out double names and old addresses. Which stage?
+N065 · Two. They merge the lists from both organisations, and remove duplicate names and old addresses. Which stage?
 > 7 C: "Q2. = ?" · H: 4 s
 
 N066 · Cleaning.
@@ -249,7 +249,7 @@ N072 · Prescriptive.
 N073 · Six short ones. One. The very first step of all, before you collect?
 > 8 C: "Q1. = ?" · H: 4 s
 
-N074 · Define the problem.
+N074 · The question. In the exam it's called, define the problem.
 > 8 C: "DEFINE THE PROBLEM"
 
 N075 · Two. Data that you buy from outside?
@@ -294,5 +294,5 @@ N086 · What, why, what next, what to do. And how is it, how should it be, what'
 N087 · Take one number from your branch at work, and ask it all four questions.
 > 9 C: "Your task: 1 number → what? why? what next? what to do?"
 
-N088 · Kabir pulls the stick out. That was three months, he says. In the autumn there'll be five thousand dryers, and every one of them sends something every minute, and pictures too. My stick's full. And my spreadsheet has just said goodbye.
+N088 · Kabir pulls the stick out. That was three months, he says. In the autumn there'll be five thousand dryers, and every one of them sends something every minute, and pictures too. My pen drive is full. And my spreadsheet has just crashed.
 > 9 C: "Next time: BIG DATA and DATA MINING"

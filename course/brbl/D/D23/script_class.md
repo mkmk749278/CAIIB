@@ -33,7 +33,7 @@ N005 · Can your bank be a director, as a bank? Or a firm?
 N006 · No. Only a human being.
 > 2 C: "✗ only an INDIVIDUAL"
 
-N007 · Two things he is at once. He signs for the company, that's one role you know. And he looks after other people's money, that's the second. Which two?
+N007 · He plays two roles at once. He signs for the company, that's one role you know. And he looks after other people's money, that's the second. Which two?
 > 2 C: "signs FOR the company = ? · looks after its MONEY = ?" · H: 5 s
 
 N008 · Agent, and trustee.
@@ -108,7 +108,7 @@ N031 · A hundred eighty-two, and a hundred twenty.
 
 ## A woman on the board
 
-N032 · The third chair's still empty at Tengina. Nagaveni's sitting on the first one. That's good, because some companies must have at least one woman. How many women at least?
+N032 · The third chair's still empty at Tengina. Nagaveni's sitting on the first one. That's good, because some companies must have a woman on the board. How many at least?
 > 5 C: "WOMAN DIRECTOR: at least ?" · H: 4 s
 
 N033 · One.
@@ -141,13 +141,13 @@ N041 · And now one with dates. The only woman resigns on the fifteenth of July.
 N042 · Three months would be the fifteenth of October. The later one's the tenth of November.
 > 5 C: "15 OCTOBER or 10 NOVEMBER → 10 NOVEMBER"
 
-N043 · And a new company that has to have a woman has six months for it from its birth.
+N043 · And a new company that needs a woman director gets six months from incorporation to appoint her.
 > 5 C: "NEW company: within 6 MONTHS of incorporation"
 
 
 ## One who doesn't belong to anybody
 
-N044 · Now the third chair. It shouldn't be a brother or a friend. A listed company must have people on its board who depend on nobody. How many?
+N044 · Now the third chair. It shouldn't be a brother or a friend. A listed company must have people on its board who depend on nobody. How many, a third or a half?
 > 6 C: "LISTED company: INDEPENDENT directors at least ? of the board" · H: 4 s
 
 N045 · A third.
@@ -168,7 +168,7 @@ N049 · A private company?
 N050 · None.
 > 6 C: "0"
 
-N051 · And what does independent mean? Mr. Pinto would like to. He's an honest man, and knows the trade. He holds a hundred shares. How much may he and his relatives have at the most?
+N051 · And what does independent mean? Mr. Pinto would like to take that seat. He's an honest man, and knows the trade. He holds a hundred shares. May he and his relatives have up to ten per cent, or must they stay under two?
 > 6 C: "INDEPENDENT: honest, expert · he and relatives together below ? % of VOTES" · H: 4 s
 
 N052 · Under two per cent.
@@ -207,7 +207,7 @@ N062 · Only if he knew it, and agreed, or didn't look carefully.
 
 ## One for the small ones
 
-N063 · And the three thousand little ones? In a listed company they can choose one director of their own. Who's a small shareholder? Whoever has shares with a face value up to how much? Twenty thousand.
+N063 · And what about the three thousand small shareholders? In a listed company they can choose one director of their own. Who's a small shareholder? Whoever has shares with a face value up to how much? Twenty thousand.
 > 7 C: "₹20,000 face value, not market price"
 
 N065 · It takes a thousand of them, or a tenth of them, whichever's fewer.
@@ -291,7 +291,7 @@ N088 · A hundred forty-nine.
 
 ## The third chair
 
-N089 · On the third chair there's a retired headmistress now, Mrs. Fernandes. She owes nobody anything, and she's not afraid of Raghu. Tell me the least and the most, who has to be here, when it needs a woman, and what makes one independent.
+N089 · On the third chair there's a retired headmistress now, Mrs. Fernandes. She owes nobody anything, and she's not afraid of Raghu. Tell me the minimum and maximum directors, the resident director rule, when a woman director is needed, and what makes a director independent.
 > 10 C: "LEAST: 3 / 2 / 1? · MOST? · RESIDENT? · WOMAN? · INDEPENDENT?" · H: 22 s
 
 N090 · Three, two, one, and at the most fifteen. One's here for a hundred eighty-two days. A woman if it's listed or large. And whoever's independent has under two per cent, and no favours.

@@ -1,6 +1,6 @@
-# D17 · "Digging in Bills and Letters" · CLASS EDITION (r1, with cue sheet)
+# D17 · "Digging in Bills and Letters" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 8 / 9 / 9 · Gemini 3 r3: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: D5.3, D5.4 — data mining, aggregation, classification, clustering, association, text mining, visualisation.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Mandovi Bank and Thulir Dryers, Coimbatore: Swathi (she); Kabir (he); Mr. Ponnappa (he); see `story_D.md` and `D_status.md`.
@@ -57,7 +57,7 @@ N012 · And if the bank is looking for dirty money, and nobody can say what that
 N013 · Upstairs in the branch somebody pays in money. In that second the computer writes one line. Fast, small, all day long. The man with the torch has something else. He wants to know how the deposits of all women under thirty have grown in five years.
 > 3 C: "upstairs: one quick entry at a time · downstairs: one HUGE question"
 
-N014 · If he asks that upstairs, the counter stands still. So the bank has two houses. The shop on top for the daily entries. And the warehouse below for the questions.
+N014 · If he asks that upstairs, the counter stands still. So the bank has two houses. The shop on top for daily transactions—called O-L-T-P, Online Transaction Processing—and the warehouse below for big analytical questions—called O-L-A-P, Online Analytical Processing.
 > 3 C: "OLTP: live transactions ( core banking ) · OLAP: analysis, in the DATA WAREHOUSE"
 
 N015 · Swathi pays out four thousand rupees. The boss wants a table of all branches over five years. Upstairs or downstairs?
@@ -111,7 +111,7 @@ N029 · A bank has old loans marked paid or not paid, and sorts a new one. A ban
 N030 · Classification, clustering.
 > 4 C: "CLASSIFICATION · CLUSTERING"
 
-N031 · The fourth finds what goes together. Whoever buys onions takes chillies too. Whoever takes a home loan, takes a home insurance?
+N031 · The fourth tool is association rule mining—it finds what goes together, like whoever buys onions taking chillies too. Whoever takes a home loan, takes a home insurance?
 > 4 C: "4 ASSOCIATION RULES: what goes TOGETHER? · home loan → home insurance?"
 
 N032 · Of a thousand customers, two hundred have a home loan. A hundred of them also have the insurance. How likely is it that somebody with the loan also has the insurance?
@@ -129,7 +129,7 @@ N035 · Twice. That's called lift. Above one they belong together. And exactly o
 N036 · Then the two have nothing to do with each other.
 > 4 C: "LIFT 1: no link"
 
-N037 · The fifth finds the one that fits nowhere. The payment at three in the morning.
+N037 · The fifth tool is anomaly detection—it spots the odd one that fits nowhere, like a payment at three in the morning.
 > 4 C: "5 ANOMALY DETECTION: the case that fits nowhere"
 
 N038 · And classification, regression, clustering, are these ways of data aggregation, or of data mining?
@@ -153,13 +153,13 @@ N042 · Only the interest rises by one percent. Everything goes wrong at the sam
 N043 · The first. One screw.
 > 5 C: "ONE INPUT"
 
-N044 · In a neural network the same idea asks, which sign was the most important one for the result? The income, the age, the arrears? You turn each one by itself, and look.
+N044 · In a neural network, the same idea asks which input feature mattered most for the final result. The income, the age, the arrears? You turn each one by itself, and look.
 > 5 C: "in a MODEL: which input matters MOST? = importance of variables · slow when there are many"
 
 
 ## Letters
 
-N045 · In the third heap are the letters, four hundred of them, in Tamil and English. The machine is not working, sir. A table can't be made out of that, can it? It can. That's text mining.
+N045 · Not all data sits in neat tables—here is a heap of four hundred customer letters, in Tamil and English. The machine is not working, sir. A table can't be made out of that, can it? It can. That's text mining.
 > 6 C: "TEXT MINING: UNSTRUCTURED text → STRUCTURED data"
 
 N046 · First it cuts the letter into words. Then it marks what's a noun, what's a verb. Then it finds names and places. You remember what the marking was called.
@@ -192,7 +192,7 @@ N053 · The histogram.
 N054 · And there's a way to lie with a true picture. The bars don't begin at zero, they begin at ninety. Then ninety-two against ninety-four looks like a mountain beside a hill.
 > 7 C: "axis cut off at 90: 92 v. 94 looks huge ✗ · start at ZERO"
 
-N055 · And what comes next year? A curve like that has four parts. It rises over the years. It has its months, the harvest. It swings with the good and bad times. And the rest is chance.
+N055 · And what comes next year? A time-series curve has four parts: the long-term trend rising over years, the seasonal pattern like harvest months, the business cycle of good and bad times, and random chance.
 > 7 C: "FORECASTING, 4 parts: TREND · SEASON · CYCLE · RANDOM · tools: moving average, exponential smoothing, ARIMA"
 
 N056 · Every November the dryers sell better. Which of the four?

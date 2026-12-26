@@ -1,6 +1,6 @@
-# D21 · "Three Hundred Thousand Megawatts" · CLASS EDITION (r1, with cue sheet)
+# D21 · "Three Hundred Thousand Megawatts" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 9 / 9 · Gemini 3 r3: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D6.4, D6.5, D6.6 — green finance in India: policy, progress, obstacles.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Mandovi Bank and Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi (she); see `story_D.md` and `D_status.md`.
@@ -18,13 +18,13 @@ N001 · In the head office of Mandovi Bank a map of India hangs on the wall. A t
 N002 · Yazhini's allowed to stick one in too. For six dryers near Dindigul. It's the smallest pin on the whole map.
 > 1 S: a wall map of India full of coloured pins
 
-N003 · Three hundred thousand megawatts, Swathi had said. What's the country promised, what's it managed, and why does it go so slowly with the money all the same? The exam asks a lot of old numbers here, so we put the old beside the new.
+N003 · Three hundred thousand megawatts, Swathi had said. What has India promised, how far has it reached, and why is green funding still moving so slowly? The exam asks a lot of old numbers here, so we put the old beside the new.
 > 1 C: "INDIA: what's PROMISED? · how does the State HELP? · what's REACHED? · 6 OBSTACLES"
 
 
 ## The five promises
 
-N004 · You remember Paris. Every country wrote down its own promise. India first did it in twenty fifteen, and again in twenty twenty-two, a good deal bolder.
+N004 · Under the Paris Agreement, every country submitted its own climate promise—called an N-D-C, Nationally Determined Contribution. India filed its first in twenty fifteen, and a bolder update in twenty twenty-two.
 > 2 C: "INDIA'S PROMISES ( NDC ): 2015 → raised in 2022"
 
 N005 · The first promise. For every rupee that the country earns, it wants to make less smoke. In the old paper it said a third less by twenty thirty, thirty-three to thirty-five percent. Now it says forty-five.
@@ -102,7 +102,7 @@ N026 · The money goes into the State's large pot, the Consolidated Fund. A comm
 N027 · Nuclear power.
 > 4 C: "✗ NUCLEAR"
 
-N028 · An independent firm from Norway checked the plan and gave it a colour. Not dark green, only medium green. For a bank, these papers are practical. They count towards S-L-R, and you can use them for repo. May you sell them on?
+N028 · An independent firm from Norway checked the plan and gave it a colour. Not dark green, only medium green. For a bank, these papers are practical. They count towards S-L-R, and you can use them for repo. Can banks sell them in the secondary market?
 > 4 C: "rated MEDIUM GREEN by CICERO, governance GOOD · count for SLR and REPO · tradable?" · H: 4 s
 
 N029 · Yes, like any other paper of the Government.
@@ -145,12 +145,12 @@ N040 · The Bureau of Energy Efficiency, B-E-E. The people who save energy.
 ## What's been reached?
 
 N041 · Now to the pins. At the end of July twenty twenty-six there were three hundred thousand megawatts without coal, in short three hundred gigawatts. Altogether there were about five hundred fifty-two. How many percent is that?
-> 6 B: "31 JULY 2026: 300.5 GW of about 552 GW → 300.5 ÷ 552 × 100 = ?" · H: 9 s
+> 6 B: "31 JULY 2026: 300.5 GW of about 552 GW → 300.5 ÷ 552 × 100 = ?" · H: 12 s
 
 N042 · Fifty-four percent. So the half has been reached, years earlier than promised.
 > 6 B: "54% · promise: about 50% by 2030 ✓"
 
-N043 · Does more than half of our current come from sun, wind and water, then?
+N043 · Does more than half of our actual electricity generation come from sun, wind and water, then?
 > 6 C: "54% of the CAPACITY → 54% of the CURRENT?" · H: 6 s
 
 N044 · No. The sun doesn't shine at night. The coal plant runs day and night. That's the difference between what a plant could do and what it really makes.
@@ -198,10 +198,10 @@ N056 · Fourth, everybody wants to build solar plants, because you can sell curr
 N057 · A wall earns nothing. It only saves you from damage. That's why the list says, adaptation first.
 > 7 C: "ADAPTATION earns no income → too little money → "adaptation first""
 
-N058 · Fifth, the money from abroad comes in dollars. Thulir earns rupees. If you insure yourself against the fall of the rupee, it costs three to five percent more. Green deposits don't help here, a bank may take them only in rupees.
+N058 · Fifth, the money from abroad comes in dollars. Thulir earns rupees. If you hedge against a fall in the rupee, that hedging cost adds three to five percent. Green deposits don't help here, a bank may take them only in rupees.
 > 7 C: "5 foreign money: HEDGING costs 3% to 5% more → Masala bonds, GIFT City"
 
-N059 · And sixth, what becomes of the town in which everybody lives off the coal mine? If it closes, they have nothing, and the bank's loans there are gone, too. It has to be fair.
+N059 · And sixth, what becomes of the town in which everybody lives off the coal mine? If the mine closes, they have nothing and the bank's loans go bad too—so the shift has to be a just transition.
 > 7 C: "6 coal towns and old plants: STRANDED assets · JUST TRANSITION = a fair change"
 
 
@@ -244,7 +244,7 @@ N070 · On the first.
 ## The quick round
 
 N071 · Six short ones. One. Net zero, in which year?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N072 · Twenty seventy.
 > 9 C: "2070"

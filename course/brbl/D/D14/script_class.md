@@ -1,6 +1,6 @@
-# D14 · "Seventeen, and Better than His Father" · CLASS EDITION (r1, with cue sheet)
+# D14 · "Seventeen, and Better than His Father" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D13.1 to D13.4 — partnership: minor admitted to benefits, retirement, expulsion, insolvency and death of a partner.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); partners: her brother Chandrappa (he) and the cousin Basappa (he); Basappa's son Vikas, 17 (he); see `story_D.md` and `D_status.md`.
@@ -15,7 +15,7 @@
 N001 · Vikas is seventeen. In three weeks he's found eleven new shops that take the oil. Take me in, he says. I want to be your partner.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · His father, the cousin Basappa, is glowing with pride.
+N002 · His father, cousin Basappa, is glowing with pride.
 > 1 S: a boy with an order book, three grown-ups at a shop table
 
 N003 · And at the bank Priyanka asks only one thing. If the firm goes under next year, does Vikas lose his moped, or his whole future? That's what it's about today. How you come in while you're still a child. And how you get out again.
@@ -72,7 +72,7 @@ N018 · Only benefits, everybody's consent, only his share, only the accounts.
 
 ## Six months to think
 
-N019 · In May Vikas turns eighteen. Now he's got to say what he wants. In or out? He's got a time for it, and this number was asked more than twenty times. How many months has he got? Six months.
+N019 · In May Vikas turns eighteen. Now he's got to say what he wants. In or out? He gets a fixed time limit to decide, and this number has been asked more than twenty times. How many months has he got? Six months.
 > 3 C: "6 MONTHS"
 
 N021 · Six months from when? From the day on which he's become a major. Or from the day on which he's learnt that he was admitted at all. Whichever's later.
@@ -84,7 +84,7 @@ N022 · How does he say it? With a letter to his father?
 N023 · Not enough. By public notice.
 > 3 C: "PUBLIC NOTICE"
 
-N024 · Now the best question of all. He forgets it. Six months pass, and he says nothing. What is he now?
+N024 · Now the best question of all. He forgets it. Six months pass, and he says nothing. Is he out, or is he a partner?
 > 3 C: "says NOTHING for 6 months → ?" · H: 4 s
 
 N025 · Then he's a partner, automatically, by law.
@@ -99,10 +99,10 @@ N027 · The one who says it. So he has to prove it himself.
 
 ## From when does he pay?
 
-N028 · He's a full partner now. For which debts is he liable? Only for the new ones?
+N028 · He's a full partner now. For which debts is he liable? Only for the new ones, or also for the old ones?
 > 4 C: "becomes a partner → liable for debts since ?" · H: 5 s
 
-N029 · No. Back to the first day, when he was admitted to the benefits.
+N029 · For the old ones, too. Back to the first day, when he was admitted to the benefits.
 > 4 C: "back to the day he was ADMITTED to the benefits"
 
 N030 · An ordinary new partner isn't liable for the old debts. He is. That's why this comes up in the exam with dates. Listen. K was admitted on the seventh of July. In November he comes of age. In December he signs. Since when's he liable?
@@ -159,7 +159,7 @@ N045 · And a debt from May, after he's gone? You haven't heard anything.
 N046 · Still liable, as long as there's been no public notice.
 > 5 C: "✓ until PUBLIC NOTICE"
 
-N047 · So he gives notice, quickly. For a registered firm it goes to three places. The Registrar of Firms, the official gazette, and a newspaper in the language of the place.
+N047 · So he gives notice, quickly. For a registered firm it goes to three places. The Registrar of Firms, the official gazette, and a newspaper in the local language.
 > 5 C: "PUBLIC NOTICE, registered firm: REGISTRAR of Firms · OFFICIAL GAZETTE · a local VERNACULAR newspaper"
 
 N048 · And a sleeping partner? He was in the firm, but nobody outside ever knew it. Does he need to give notice when he goes?
@@ -192,7 +192,7 @@ N055 · And if he's out, or has gone, may he open his own oil shop across the ro
 N056 · Yes. But he may not use the firm's name, or act as if he were the firm. And he may not run after the old customers.
 > 6 C: "✓ but ✗ firm NAME · ✗ pose as the FIRM · ✗ solicit OLD customers ( section 36 )"
 
-N057 · May the deed forbid him the shop, for two years, in this town?
+N057 · May the deed stop him from opening a competing shop for two years in this town?
 > 6 C: "deed: no rival shop for 2 years in this town → valid?" · H: 4 s
 
 N058 · If it's reasonable, yes.
@@ -216,7 +216,7 @@ N063 · Unless the deed lets the others buy his share, and they've done exactly 
 
 ## Broke, or dead
 
-N064 · Chandrappa's brother-in-law was a partner somewhere, and was declared insolvent. When did he stop being a partner? When he asked for it, or on the day of the order?
+N064 · Chandrappa's brother-in-law was a partner somewhere, and was declared insolvent. When did he stop being a partner? When he filed for insolvency, or on the day the court passes the order?
 > 7 C: "INSOLVENT partner: ceases on the day of the PETITION or the ORDER?" · H: 4 s
 
 N065 · On the day of the order.

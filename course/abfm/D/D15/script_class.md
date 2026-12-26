@@ -33,7 +33,7 @@ N005 · A vegetable seller gets eighty payments by U-P-I every day, for two year
 N006 · That she earns regularly. So such people get a loan for the first time. That's the good side.
 > 2 C: ""THIN-FILE" borrowers get a chance"
 
-N007 · Second, somebody pays with her card at three in the morning, in a town where she's never been. The machine sees that in a thousandth of a second. It also looks for dirty money, and rings less often without a reason than the old rules did.
+N007 · Second, somebody pays with her card at three in the morning, in a town where she's never been. The machine sees that in a thousandth of a second. It also scans for money laundering, and triggers far fewer false alarms than the old rule-based systems did.
 > 2 C: "2 FRAUD and MONEY LAUNDERING: odd payments in milliseconds, fewer false alarms"
 
 N008 · Third, she writes at night, my card is gone. Somebody answers at once, in Tamil, and blocks it. A person?
@@ -45,7 +45,7 @@ N009 · A chatbot. Its great-grandmother you know already, ELIZA.
 N010 · And fourth, it warns early. A firm pays its G-S-T late. A supplier takes it to court. The money comes in more slowly. It isn't a bad loan yet. But a red lamp lights up. That's an early warning signal.
 > 2 C: "4 EARLY WARNING SIGNALS: before the account becomes SMA or NPA"
 
-N011 · Two words in this corner sound alike. If the bank uses machines to keep to the rules, that's RegTech. If R-B-I uses machines to watch over the banks?
+N011 · Two words in this corner sound alike. If the bank uses machines to keep to the rules, that's RegTech. If R-B-I uses machines to watch over the banks, it's supervision. What's that called, then?
 > 2 C: "bank keeps rules by machine = REGTECH · regulator watches banks by machine = ?" · H: 5 s
 
 N012 · SupTech. From supervisor.
@@ -60,7 +60,7 @@ N014 · RegTech. The bank is using it.
 
 ## The adviser without a chair
 
-N015 · Upstairs in the bank there's a department for people with savings. There used to be a man in a tie there. Now you fill in a page on your telephone, and a program does the rest. That's a robo-advisor. It came more than ten times.
+N015 · Upstairs in the bank there's a department for people with savings. There used to be a man in a tie there. Now you fill in a form on your phone, and a program does the rest. That's a robo-advisor. It came more than ten times.
 > 3 C: "ROBO-ADVISOR: automatic investment advice, WITHOUT human intervention"
 
 N016 · Swathi tries it out with her own two lakh. First it asks, how old are you, and do you sleep badly when prices fall? That's profiling. Then it divides the money, say sixty percent into shares and forty into bonds. That's asset allocation.
@@ -108,7 +108,7 @@ N029 · What's in the seven? You can work them out from the tailor. He must be a
 N030 · The third is about courage. The bank should try out new things. The report says, innovation over restraint. The guidance puts it more carefully, innovation with safeguards.
 > 4 C: "3 INNOVATION over restraint ( 2025 ) → INNOVATION WITH SAFEGUARDS ( 2026 )"
 
-N031 · The fourth, everybody's treated alike. The fifth, somebody answers for it. The sixth, you can understand why. And the seventh? Safe, tough and lasting. Which of these seven did the letter to the tailor break first of all?
+N031 · The fourth, everybody's treated alike. The fifth, somebody answers for it. The sixth, you can understand why. And the seventh? Safe, resilient, and sustainable. Which of these seven did the letter to the tailor break first of all?
 > 4 C: "4 FAIRNESS · 5 ACCOUNTABILITY · 6 UNDERSTANDABLE by design · 7 SAFETY, resilience · letter without a reason → breaks ?" · H: 7 s
 
 N032 · The sixth. Nobody understands it.
@@ -156,7 +156,7 @@ N044 · So give each its name. Postal code instead of caste. An old model in a n
 N045 · Proxy, drift, deepfake.
 > 5 C: "PROXY · DRIFT · DEEPFAKE"
 
-N046 · And can a machine be guilty at all? A philosopher called Moor made four steps. A thing that does harm or good. A thing into which safety's been built. A thing that follows moral rules. And only on the fourth step stands somebody with a conscience. Who?
+N046 · And can a machine ever be morally responsible? A philosopher called Moor made four steps. A thing that does harm or good. A thing into which safety's been built. A thing that follows moral rules. And only on the fourth step stands somebody with a conscience. Who?
 > 5 C: "JAMES MOOR, 4 steps: impact · built-in safety · follows rules · FULL ETHICAL AGENT = ?" · H: 5 s
 
 N047 · A person. No machine to this day.
@@ -174,7 +174,7 @@ N049 · On the first. In the exam, too. It looks as if it could do everything.
 N050 · It'll come closer to you. If the program runs in the dryer itself, and not far away in a large computer, that's called edge A-I. What's good about it?
 > 6 C: "EDGE AI: runs ON the device → 2 gains?" · H: 6 s
 
-N051 · It's fast, and your data stay at home.
+N051 · It is fast, and your data stays on the device.
 > 6 C: "FAST · PRIVATE"
 
 N052 · And it'll act by itself. You say, order the spare part. It looks for it, compares, orders, and pays. That's agentic A-I. So before the paying, there should be a person.

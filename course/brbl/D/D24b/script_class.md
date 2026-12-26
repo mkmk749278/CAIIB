@@ -63,7 +63,7 @@ N015 · He appeals against it. At once gone, or does he have some time?
 N016 · Thirty days, and longer if he's appealed.
 > 3 C: "✗ not for 30 DAYS, or while the appeal runs"
 
-N017 · And he's got his chair here only because he works in the mother company, and there he's dismissed?
+N017 · And suppose he holds his chair here only because he works in the holding company, and he is dismissed from there?
 > 3 C: "director because of his JOB in the holding company, loses the job → ?" · H: 4 s
 
 N018 · Then this chair's gone, too.
@@ -135,13 +135,13 @@ N038 · And a private company that's the subsidiary of a public one? Does it cou
 N039 · As public.
 > 6 C: "PUBLIC"
 
-N040 · She's got nine public ones, and eight private ones. One of these is the daughter of a public one. May she take one more public one?
+N040 · She holds nine public ones and eight private ones, and one of those private ones is the subsidiary of a public company. May she take one more public one?
 > 6 B: "9 + 1 = ? PUBLIC → one more?" · H: 7 s
 
 N041 · Ten already. No.
 > 6 B: "10 ✗ full"
 
-N042 · Do stand-in chairs count, too?
+N042 · Do alternate directorships — stand-in chairs — count too?
 > 6 C: "ALTERNATE seats count?" · H: 4 s
 
 N043 · Yes.
@@ -156,7 +156,7 @@ N045 · A special one.
 
 ## What may he earn?
 
-N046 · A public company makes a net profit of four crore. For all its leaders together it may pay at the most eleven per cent. How much is that?
+N046 · Now let us look at managerial pay. A public company makes a net profit of four crore, and for all its directors and managers together it may pay at most eleven per cent. How much is that?
 > 7 B: "4,00,00,000 × 11 % = ?" · H: 8 s
 
 N047 · Forty-four lakh.
@@ -168,7 +168,7 @@ N048 · And Raghu alone, as the only managing director? For him the limit is fiv
 N049 · Twenty lakh.
 > 7 B: "₹20 LAKH · ONE managing director 5 %, several 10 %"
 
-N050 · And all those who only come to the meetings, together? One per cent, if there's a managing director.
+N050 · And all the non-executive directors who only attend meetings, together? One per cent, if there is a managing director.
 > 7 C: "NON-EXECUTIVE directors together 1 % · 3 % if there's no managing director"
 
 N051 · Is the fee for a meeting inside that?
@@ -204,7 +204,7 @@ N059 · An ordinary one. More than half.
 N060 · But it needs a special notice beforehand, and he has the right to be heard.
 > 8 C: "+ SPECIAL NOTICE + he must be HEARD"
 
-N061 · Can they put him back in on the same day as a gap filler?
+N061 · Can the board put him back on the same day to fill the casual vacancy?
 > 8 C: "removed one re-appointed by the board → allowed?" · H: 4 s
 
 N062 · No.
@@ -228,7 +228,7 @@ N066 · Of the workers, the town and the environment as well.
 N067 · He's made a lakh for himself out of his chair. What happens?
 > 9 C: "UNDUE GAIN of ₹1 LAKH → ?" · H: 4 s
 
-N068 · He gives as much to the company.
+N068 · He must pay that amount back to the company.
 > 9 C: "pays an EQUAL sum to the company"
 
 N069 · And may he hand his chair on to his son?

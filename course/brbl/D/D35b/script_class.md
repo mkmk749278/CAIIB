@@ -18,7 +18,7 @@ N001 · On Tuesday Inspector Bano comes, with a notebook made of paper. That can
 N002 · She's got a name already. The man sits in a room in the next town, twenty-two years old, and he's locked eleven shops.
 > 1 S: a police inspector with a paper notebook in front of a computer
 
-N003 · How many years does he get? Today it's about numbers. But only few of them are really different, and one's for life. And at the end you'll see why your cheques, Priyanka, don't travel any more, though they still arrive.
+N003 · How many years does he get? Today it's about penalties and prison terms. Only a few of them are really different, and one is for life. And at the end you'll see why your cheques, Priyanka, don't travel any more, though they still arrive.
 > 1 C: "how many YEARS? · who may INVESTIGATE? · PROTECTED systems · the CHEQUE as a picture"
 
 
@@ -57,10 +57,10 @@ N014 · Spreading indecent things is punished too, three years the first time, a
 
 ## One that's gone, and one for life
 
-N015 · Before them there was once a section sixty-six A, for offensive messages. Is it still there?
+N015 · Before them there was once a section sixty-six A, for offensive messages. Is it still there, or is it gone?
 > 3 C: "66A, offensive messages → still in force?" · H: 4 s
 
-N016 · No. The Supreme Court struck it down in twenty fifteen, and in twenty twenty-three it was taken out.
+N016 · It's gone. The Supreme Court struck it down in twenty fifteen, and in twenty twenty-three it was taken out.
 > 3 C: "✗ struck down 2015, SHREYA SINGHAL · omitted 30 NOVEMBER 2023"
 
 N017 · And the letter F. Somebody attacks the power stations of the country by computer, to spread terror. How long for that?
@@ -75,16 +75,16 @@ N018 · For life. It's the only one in this Act.
 N019 · Some computers are so important that the country would stand still without them. Electricity. Payments. The Government can declare them protected.
 > 4 C: "computers the COUNTRY can't do without = CRITICAL INFORMATION INFRASTRUCTURE → notified as PROTECTED SYSTEM ( section 70 )"
 
-N020 · Who may go in there? Whom the Government allows, in writing.
+N020 · Who may go in there? Only somebody whom the Government has allowed in writing.
 > 4 C: "who may enter? named by the GOVERNMENT, in WRITING"
 
-N021 · And who only tries to go in without permission? How many years at the most? Ten.
+N021 · And somebody who only tries to go in without permission? Even that costs up to ten years.
 > 4 C: "10 YEARS + fine"
 
-N023 · There's a team for the whole country that looks after attacks. Whom does your bank report to?
+N023 · There's a team for the whole country that looks after attacks. It's called CERT-In. Your bank's been attacked. Is it enough to tell the police, or must this team know as well?
 > 4 C: "national team for cyber incidents = ?" · H: 4 s
 
-N024 · CERT-In.
+N024 · This team as well. Every attack is reported to CERT-In.
 > 4 C: "CERT-In ( section 70B )"
 
 N025 · And whoever doesn't answer it? Up to a year of prison, or a fine of up to one crore.
@@ -93,8 +93,8 @@ N025 · And whoever doesn't answer it? Up to a year of prison, or a fine of up t
 N026 · The Government may have messages read, or a website blocked, for the safety of the country. Whoever doesn't help there? Seven years.
 > 4 C: "7 YEARS + fine"
 
-N028 · Now put them in order. Password theft. Protected system. Terror. Refusing to decrypt. How many years each?
-> 4 C: "PASSWORD theft = ? · PROTECTED system = ? · TERROR = ? · refuses to DECRYPT = ?" · H: 9 s
+N028 · Now put them in order. Password theft. Protected system. Terror. Refusing to help read a message or block a site. How many years each?
+> 4 C: "PASSWORD theft = ? · PROTECTED system = ? · TERROR = ? · refuses to DECRYPT = ?" · H: 14 s
 
 N029 · Three, ten, life, seven.
 > 4 C: "3 · 10 · LIFE · 7"
@@ -105,7 +105,7 @@ N029 · Three, ten, life, seven.
 N030 · And here again the old books are dangerous. For some things there was prison, and since November twenty twenty-three there's only a penalty. A company gives out customers' data against the contract. What does that cost today? Up to twenty-five lakh.
 > 5 C: "₹25 LAKH"
 
-N032 · And an officer who tells what he's read in secret? Up to five lakh.
+N032 · And an officer who tells others what he's read in secret under this Act? He pays up to five lakh.
 > 5 C: "₹5 LAKH, ✗ no prison"
 
 N033 · No prison any more.
@@ -114,31 +114,31 @@ N033 · No prison any more.
 
 ## The one with the notebook
 
-N034 · May Mrs. Bano investigate this at all? Of what rank must one be, at least?
+N034 · May Mrs. Bano investigate this at all? Must one be a deputy superintendent for that, or is inspector enough?
 > 6 C: "may INVESTIGATE ( section 78 ): at least ?" · H: 4 s
 
-N035 · Inspector. In old books it says deputy superintendent.
+N035 · Inspector's enough. In old books it says deputy superintendent.
 > 6 C: "INSPECTOR · ✗ old: DEPUTY SUPERINTENDENT"
 
 N036 · In a cafe she may even search and arrest without a warrant.
 > 6 C: "PUBLIC place: search and arrest WITHOUT warrant ( section 80 )"
 
-N037 · An offence with three years of prison. May she arrest without a warrant? And does he get bail?
-> 6 C: "offence of exactly 3 YEARS → COGNIZABLE? · BAILABLE?" · H: 5 s
+N037 · Remember one line, three years of prison. From three years on, the police may arrest without a warrant. And up to three years, there's a right to bail. Now an offence with exactly three years. May she arrest without a warrant? And does he get bail?
+> 6 C: "offence of exactly 3 YEARS → COGNIZABLE? · BAILABLE?" · H: 6 s
 
 N038 · Yes, and yes.
 > 6 C: "✓ cognizable · ✓ bailable ( section 77B )"
 
-N039 · Can they settle it in court, with a sum of money?
+N039 · Can they settle it in court, with a sum of money, or is that never allowed?
 > 6 C: "offences up to 3 YEARS → may be COMPOUNDED by the court?" · H: 4 s
 
-N040 · Yes. But not the second time, and not if it's against a woman or a child.
+N040 · They can. But not the second time, and not if it's against a woman or a child.
 > 6 C: "✓ · ✗ repeat · ✗ against a WOMAN or CHILD ( 77A )"
 
-N041 · The computer that he did it with?
+N041 · And the computer that he did it with? Does he get it back, or is it taken away?
 > 6 C: "the COMPUTER used → ?" · H: 4 s
 
-N042 · Is taken away.
+N042 · It's taken away.
 > 6 C: "CONFISCATED"
 
 N043 · And if a company did it? Then whoever's in charge is liable, unless he didn't know it or was careful.
@@ -153,10 +153,10 @@ N044 · Now to your counter. Nagaveni gives in a cheque from Bengaluru. Does the
 N045 · No. The cheque's stopped here, that's called truncation, and only a picture of it goes on its way.
 > 7 C: "✗ TRUNCATED: only the IMAGE travels"
 
-N046 · Is the picture a cheque before the law?
+N046 · Is the picture a cheque before the law, or only a copy of one?
 > 7 C: "IMAGE of a truncated cheque = CHEQUE?" · H: 4 s
 
-N047 · Yes. And also a cheque that was born on the screen.
+N047 · It's a cheque. And so is a cheque that was born on the screen.
 > 7 C: "✓ NEGOTIABLE INSTRUMENTS ACT, section 6 · also a cheque in ELECTRONIC form"
 
 N048 · The bank in Bengaluru finds the picture strange. What may it ask for?
@@ -177,13 +177,13 @@ N052 · So who has to look first whether it's forged?
 N053 · Also yours.
 > 7 C: "the COLLECTING bank ( section 131 )"
 
-N054 · And if the picture says fifty thousand and the paper says five?
+N054 · And if the picture says fifty thousand and the paper says five? Is that a slip of the pen, or a material alteration?
 > 7 C: "image and paper DIFFER = ?" · H: 4 s
 
-N055 · That's a material alteration.
+N055 · It counts as a material alteration.
 > 7 C: "MATERIAL ALTERATION ( section 89 )"
 
-N056 · How the IT Act counts for cheques is laid down by the Government. After asking whom?
+N056 · How the IT Act applies to cheques is laid down by the Government. After asking whom, the Reserve Bank or SEBI?
 > 7 C: "IT Act for cheques: rules by CENTRAL Government with ?" · H: 4 s
 
 N057 · The Reserve Bank.

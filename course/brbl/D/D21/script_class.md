@@ -48,7 +48,7 @@ N010 · No. That's for the management.
 N011 · He gets the accounts, checked by an auditor. They must reach him twenty-one days before the annual general meeting, the A-G-M.
 > 2 C: "21 DAYS"
 
-N013 · All those books lie at the registered office. Half the members live in Mangaluru, and they'd like to have the register there. More than how much of the members must live there?
+N013 · All those books lie at the registered office. Half the members live in Mangaluru, and they'd like to have the register there. That's allowed, by a special resolution, if enough of the members live there. Must it be more than a half, or is more than a tenth enough?
 > 2 C: "keep the REGISTER in another place in India: if more than ? of members live there + special resolution" · H: 5 s
 
 N014 · A tenth.
@@ -87,7 +87,7 @@ N024 · And now the trap. May the proxy speak? May he raise his hand?
 N025 · He can't speak, and he can't raise his hand. He can only vote on a poll.
 > 3 C: "✗ SPEAK · ✗ HANDS · ✓ only on a POLL"
 
-N026 · For how many members at the most can one driver come?
+N026 · And one driver can't come for everybody. For how many members at the most, fifty or a hundred?
 > 3 C: "one proxy for at most ? members" · H: 4 s
 
 N027 · Fifty.
@@ -102,7 +102,7 @@ N030 · A company's a member as well. It doesn't send a proxy. It sends a repres
 N031 · Yes. He counts as if he were the member.
 > 3 C: "✓ like a MEMBER himself"
 
-N032 · Whoever has preference shares normally doesn't vote. When does he, on everything? When his dividend's stayed away for how long?
+N032 · Whoever has preference shares normally doesn't vote. But if his dividend has stayed unpaid for long enough, he votes on everything. How long is that, one year or two?
 > 3 C: "PREFERENCE shareholder votes on ALL only if dividend unpaid for ?" · H: 4 s
 
 N033 · Two years.
@@ -153,7 +153,7 @@ N046 · Conclusive evidence. The register was only prima facie.
 
 ## A few make it move
 
-N047 · Mr. Pinto and two friends want a meeting now, and not next year. How many votes must they have together?
+N047 · Mr. Pinto and two friends want a meeting now, and not next year. How many votes must they have together, a tenth or a quarter?
 > 5 C: "members demand an EXTRA meeting ( section 100 ): at least ? of votes" · H: 4 s
 
 N048 · A tenth.
@@ -183,7 +183,7 @@ N055 · The Tribunal.
 
 ## Rights of one class
 
-N056 · Tengina has equity and preference shares. The board wants to take something away from the preference people. Who must agree?
+N056 · Tengina has equity and preference shares. The board wants to vary the rights of the preference shareholders. How many of that class must agree, a half or three quarters?
 > 6 C: "change the RIGHTS of one CLASS of shares → consent of ? of that class" · H: 4 s
 
 N057 · Three quarters of that class.
@@ -213,13 +213,13 @@ N063 · He's sold his shares, and eight months later the company's wound up. The
 N064 · Yes, up to one year. For debts from his time.
 > 7 C: "✓ within 1 YEAR, for debts from HIS time"
 
-N065 · And sometimes the name in the book isn't the real owner. The shares stand in the driver's name, and belong to Mr. Pinto. What do the two of them have to do?
+N065 · And sometimes the name in the book isn't the real owner. The shares stand in the driver's name, and belong to Mr. Pinto. Must only the driver declare that, or both of them?
 > 7 C: "name in the book ≠ real OWNER = BENEFICIAL interest → both must ?" · H: 4 s
 
-N066 · Declare it, both of them, within thirty days. Otherwise he can't claim any right.
+N066 · Both of them, within thirty days. Otherwise he can't claim any right.
 > 7 C: "DECLARE within 30 DAYS ( section 89 )"
 
-N067 · And a human being who holds ten per cent or more from behind has to declare it too. He's called a significant beneficial owner.
+N067 · And an individual who indirectly holds ten per cent or more has to declare it too. He's called a significant beneficial owner.
 > 7 C: "holds 10 % or more INDIRECTLY = SIGNIFICANT BENEFICIAL OWNER → must DECLARE"
 
 N068 · And whoever pretends to be the owner of somebody else's shares goes to prison. For one year at least, and up to three.
@@ -252,7 +252,7 @@ N075 · Two hundred ten. Passed.
 N076 · Four. His son comes as a proxy, and wants to make a speech. May he?
 > 8 C: "Q4. = ?" · H: 4 s
 
-N077 · He mayn't.
+N077 · He cannot.
 > 8 C: "✗"
 
 N078 · Five. He'd like to see the register. What does it cost him?

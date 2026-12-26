@@ -1,6 +1,6 @@
 # B19 · "Two Hundred Pumps at Seven Thousand: Which Cost Counts?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9/9.5/9.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9.5 (r1); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9.5 / 9.5 · Gemini 5 r3: 9 / 9.5 / 9.5 / 9.5; their points mended
 - Syllabus: B6.2 — Relevant cost; sunk, avoidable and opportunity cost; special order, make or buy, product mix, keep or drop.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md` and `B_status.md` 6 and 7 (pump 10,000 / 6,000; fixed share 2,500; dealer 7,000 for 200; special cost ₹1,00,000; casing 420 outside, 460 on our sheet). Case: Sirimane Fans, Sringeri taluk (Renuka, Ashfaq).
@@ -17,7 +17,7 @@ N001 · Say something, whispers Shailaja, he's waiting. She holds her hand over 
 N002 · Say yes, says Dattatreya. And eats a groundnut.
 > 1 S: a telephone covered by a hand
 
-N003 · Two men, one sheet, two answers. Who's right hangs on a single question. Which of these costs changes at all, if I say yes? By the end you'll ask that by yourself, with every special offer, and with every old machine.
+N003 · Two men, one sheet, two answers. Who's right hangs on a single question. Which of these costs will actually change if I say yes? By the end you'll ask that by yourself, with every special offer, and with every old machine.
 > 1 C: "RELEVANT COST: which cost CHANGES with this decision?"
 
 
@@ -29,7 +29,7 @@ N004 · Eight thousand five hundred. Dattatreya takes it apart. Six thousand for
 N005 · Does the hall's rent go up because two hundred more pumps are made in it?
 > 2 C: "200 more pumps in an idle hall → rent?" · H: 5 s
 
-N006 · No. Whether yes or no, the rent stays the same. So it has no say in it.
+N006 · No. Whether yes or no, the rent stays the same. So it does not affect the decision.
 > 2 C: "same either way → IRRELEVANT"
 
 N007 · So a cost must pass two tests. One, it still lies in the future. Two, it's different, depending on how I decide.
@@ -50,7 +50,7 @@ N011 · And in ten years? Even a rent contract ends some day. In the long run al
 
 ## Yes or no to Belagavi
 
-N012 · Now we calculate the call. The hall is half empty just now. He wants two hundred pumps and pays seven thousand for each. Each pump costs six thousand more. How much does the order bring?
+N012 · Now let us work out the numbers for this order. The hall is half empty just now. He wants two hundred pumps and pays seven thousand for each. Each pump costs six thousand more. How much does the order bring?
 > 3 C: "SPECIAL ORDER: 200 pumps × ( 7,000 − 6,000 ) = ?" · H: 7 s
 
 N013 · Two lakh.
@@ -68,7 +68,7 @@ N016 · What's the lowest price at which it still doesn't hurt? Six thousand, an
 N017 · Six thousand five hundred.
 > 3 B: "6,000 + 500 = ₹6,500"
 
-N018 · And now the same call in the harvest season. The hall is full. To make his pumps, she would have to send a hundred of her own customers away. At each she earns four thousand. How much does that cost her?
+N018 · And now the same call in the harvest season. The hall is full. To make his pumps, she would have to send a hundred of her own customers away. On each pump, she earns four thousand. How much does that cost her?
 > 3 C: "FULL capacity: 100 regular pumps lost × 4,000 = ?" · H: 6 s
 
 N019 · Four lakh gone. One lakh gained, four lost. So this time?
@@ -98,7 +98,7 @@ N025 · That hurts, but it's spent. No decision of today brings it back. It is a
 N026 · Never.
 > 4 C: "✗ ALWAYS irrelevant · words to watch: PRIOR, ALREADY SPENT, BOOK VALUE"
 
-N027 · A bank spent eight lakh last year on trying out an app. Now it would have to pay twenty-five more to bring it out. Which number counts?
+N027 · A bank spent eight lakh last year testing an app. Now it would have to spend twenty-five lakh more to launch it. Which number counts?
 > 4 C: "₹8 lakh spent last year · ₹25 lakh to launch → relevant?" · H: 6 s
 
 N028 · Only the twenty-five.
@@ -188,7 +188,7 @@ N052 · And a shop that makes a loss, but still brings in more than you'd save b
 N053 · Carry on, for the time being.
 > 7 C: "CONTINUE in the short run"
 
-N054 · Go on or shut down. For this decision, which concept is used? It came four times in this way.
+N054 · Go on or shut down. For this decision, which concept is used? It came four times in this way. Standard costing, or relevant costing?
 > 7 C: "Continue or shut down → which costing concept?" · H: 5 s
 
 N055 · Relevant costing.
@@ -207,7 +207,7 @@ N058 · Yes. Ninety thousand more.
 > 8 B: "300 × ( 1,500 − 1,200 ) = +₹90,000"
 
 N059 · Question two. And if she had to turn away a hundred normal customers for it?
-> 8 C: "2. 100 regular fans lost → ?" · H: 10 s
+> 8 C: "2. 100 regular fans lost → ?" · H: 14 s
 
 N060 · Eighty thousand are lost. Still ten thousand more.
 > 8 B: "90,000 − 100 × 800 = +₹10,000"

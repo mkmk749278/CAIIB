@@ -13,7 +13,7 @@
 ## Seventy-two lakh
 
 N001 · Five thousand dryers. Each one sends a number every minute. How many is that in one day? Take your calculator.
-> 1 B: "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026" · H: 12 s
+> 1 B: "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026" · H: 18 s
 
 N002 · Seventy-two lakh. In one day. And that's without the pictures. Kabir writes the number on the wall, and Yazhini wipes it off, because it frightens her.
 > 1 B: "5,000 × 60 × 24 = 72,00,000"
@@ -48,7 +48,7 @@ N010 · Listen, and tell me the V for each. A thousand new pictures a second. Th
 N011 · Velocity, veracity, variety.
 > 2 C: "VELOCITY · VERACITY · VARIETY"
 
-N012 · Many mix up two of them. Variety means many kinds. Veracity means true. And now an exam question. Which isn't a mark of big data, volume, velocity, variety, or veracity?
+N012 · Many mix up two of them. Variety means many kinds. Veracity means true. And now an exam question. Which of these is not a characteristic of big data: volume, velocity, variety, or veracity?
 > 2 C: "NOT a mark of big data: volume / velocity / variety / veracity ?" · H: 6 s
 
 N013 · None of them. All four are marks, the question itself was wrong. If you see that, look for something that isn't on the list of five.
@@ -72,7 +72,7 @@ N017 · What if one of the hundred breaks? So every block is lying on several ma
 N018 · In this kitchen there are two kinds of helpers. One, the NameNode, has a book in which it says which block's lying where. She doesn't cook at all. The others, the DataNodes, have the blocks, and hand them out when somebody asks.
 > 3 C: "NAMENODE: the BOOK, which block is where · DATANODES: hold the BLOCKS, serve reading and writing"
 
-N019 · The exam only asks for the second. A customer's photo has to be read. Who gives the block out, the NameNode or a DataNode?
+N019 · The exam most often asks about the second one. A customer's photo has to be read. Who gives the block out, the NameNode or a DataNode?
 > 3 C: "read a block → who hands it out: NAMENODE / DATANODE ?" · H: 5 s
 
 N020 · The DataNode. It stores the real blocks, reads them and writes them. That's its main job.
@@ -150,7 +150,7 @@ N041 · What's the main advantage when a bank joins its old system with the clou
 N042 · Flexible and safe, both at once. It's not free, though. Two worlds have to fit together.
 > 5 C: "FLEXIBILITY, scale + SECURITY · price: harder to connect and watch"
 
-N043 · And the worries with big data? Bad data. High costs. Many heaps that don't fit together. Too few people who can do it. And data protection. In the exam it says at the end, limited privacy concerns. Is that a worry?
+N043 · And the worries with big data? Bad data. High costs. Separate data silos that do not fit together. Too few people who can do it. And data protection. In the exam it says at the end, limited privacy concerns. Is that a worry?
 > 5 C: "WORRIES: quality · cost · joining silos · too few experts · PRIVACY · "limited privacy concerns" = a challenge?" · H: 6 s
 
 N044 · No. Limited worries aren't worries. Privacy is a large one. That was the wrong option.
@@ -159,7 +159,7 @@ N044 · No. Limited worries aren't worries. Privacy is a large one. That was the
 
 ## What's it good for?
 
-N045 · And what do you do with it? Catch fraud within seconds. Know every customer, over all counters. Send lorries by the shortest way. Repair a machine before it breaks.
+N045 · And what do you do with it? Catch fraud within seconds. Know every customer across all counters and channels. Send lorries by the shortest way. Repair a machine before it breaks.
 > 6 C: "USES: FRAUD in seconds · one view of each CUSTOMER · SUPPLY CHAIN routes, stock · PREDICTIVE MAINTENANCE · dynamic pricing"
 
 N046 · Serving customers, catching fraud, or a better supply chain. For which of them do you use it?
@@ -258,7 +258,7 @@ N073 · Yazhini writes the number on the wall again. Seventy-two lakh. It doesn'
 N074 · How much, how fast and how mixed. How true, and what for. The book, the blocks and the man at the door. The lake is raw, the bottle's clean. And you have a kitchen of your own, with a rented one for the festival.
 > 9 M: "5 Vs: volume, velocity, variety ( LANEY 2001 ) + veracity, value | HADOOP: blocks, 3 copies · NAMENODE book · DATANODE blocks · YARN schedules · MapReduce disk · SPARK memory · NoSQL | STORE: warehouse clean, ETL, on write · LAKE raw, ELT, on read · lakehouse · swamp | CLOUD: hybrid = flexible + secure | USES: fraud, customers, supply chain, maintenance | WORRIES: quality, cost, silos, skills, PRIVACY"
 
-N075 · Think of your own telephone. How many pictures are on it, and how many do you ever look at? Which V is missing?
+N075 · Think of your own phone. How many pictures are on it, and how many do you ever look at? Which V is missing?
 > 9 C: "Your task: your phone's pictures → which V is weak?"
 
 N076 · A hundred small machines, says Yazhini. And who looks at all that? Kabir turns his screen round. A page with the name Thulir on it. Since this morning, eleven people have looked at it, he says. And nine of them left after four seconds.

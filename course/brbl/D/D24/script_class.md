@@ -15,7 +15,7 @@
 N001 · Mrs. Fernandes is sitting in the aeroplane to Toronto. And Mr. Hebbar, who sat beside her, has written, I'm resigning. Two empty chairs at one table.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Can't I just put somebody there? asks Raghu. Yes, says Mr. Sadashiva. But for each chair another word. And the exam knows all of these words.
+N002 · Can't I just put somebody there? asks Raghu. Yes, says Mr. Sadashiva. But each of these chairs has its own legal name. And the exam knows all of these words.
 > 1 S: a boardroom table with two empty chairs
 
 N003 · You'll meet four people today who come in between two meetings. And then the one who's there all day.
@@ -72,7 +72,7 @@ N017 · Till the next yearly meeting. And till the end of the other one's term.
 
 ## The chair of Mrs. Fernandes
 
-N018 · Mrs. Fernandes hasn't resigned. She's only away. For five months. For her the board can appoint a stand-in, called an alternate director. How long must she be out of India for this, at least?
+N018 · Mrs. Fernandes hasn't resigned. She's only away. For five months. For her the board can appoint a stand-in, called an alternate director. How long must she be out of India for this, at least, one month or three?
 > 4 C: "director away from INDIA: stand-in possible if absent at least ?" · H: 4 s
 
 N019 · Three months.
@@ -111,7 +111,7 @@ N028 · And the fourth, the nominee director. Your bank's lent a lot, and by the
 N029 · The company too. He's a director like the others.
 > 5 C: "NOMINEE DIRECTOR ( 161 ( 3 ) )"
 
-N030 · Now all four. A bank sends him. He's one more. He's there for somebody in Canada. He takes over a rest. Which of the four is which?
+N030 · Now all four. A bank sends him. He's one more. He's there for somebody in Canada. He serves out the rest of someone's term. Which of the four is which?
 > 5 C: "sent by a BANK = ? · one MORE = ? · for someone ABROAD = ? · the REST of a term = ?" · H: 9 s
 
 N031 · Nominee, additional, alternate, casual vacancy.
@@ -123,7 +123,7 @@ N031 · Nominee, additional, alternate, casual vacancy.
 N032 · Before anybody sits down, he needs three papers. His DIN, that's his director number. A declaration that he isn't disqualified. And his consent in writing.
 > 6 C: "before sitting down: DIN · DECLARATION not disqualified · written CONSENT"
 
-N033 · He gets the number from the Central Government. In how long?
+N033 · He gets the number from the Central Government. Within one month, or within three?
 > 6 C: "DIN from the CENTRAL Government within ?" · H: 4 s
 
 N034 · One month.
@@ -132,7 +132,7 @@ N034 · One month.
 N035 · He's going to be a director in three companies. How many numbers does he need?
 > 6 C: "3 companies → how many DINs?" · H: 4 s
 
-N036 · One. For life. A second one's punished.
+N036 · One. For life. Holding a second DIN is punishable.
 > 6 C: "1, for LIFE · a second one = penalty"
 
 N037 · His yes goes to the company, on Form DIR-two. And then to the Registrar, within how many days? Thirty.
@@ -153,7 +153,7 @@ N041 · And one who works there full time, but only for one part, say for the fa
 N042 · A whole-time director.
 > 7 C: "WHOLE-TIME DIRECTOR"
 
-N043 · For how many years at a time may Raghu be appointed? This one comes again and again.
+N043 · This one comes again and again. For how many years at a time may Raghu be appointed, at the most, three or five?
 > 7 C: "MD, WHOLE-TIME director, MANAGER: at most ? years at a TIME" · H: 4 s
 
 N044 · Five.
@@ -183,7 +183,7 @@ N051 · A managing director and a manager, both at once?
 N052 · No. One or the other.
 > 7 C: "✗ only ONE of them"
 
-N053 · May he run a second company at the same time?
+N053 · May he run a second company at the same time? Never, or in one special case?
 > 7 C: "whole-time in TWO companies → allowed?" · H: 4 s
 
 N054 · Only in its subsidiary company.
@@ -198,7 +198,7 @@ N056 · No. Whoever was ever insolvent can't.
 
 ## In your own bank
 
-N057 · In a private bank there are stricter clocks. The chief, together with all his terms, at the most how long? Fifteen years.
+N057 · In a private bank, there are stricter tenure limits. The chief, together with all his terms, at the most how long? Fifteen years.
 > 8 C: "15 YEARS"
 
 N059 · And if he's a promoter or a large shareholder of the bank himself? Then twelve years at the most.
@@ -291,7 +291,7 @@ N085 · The next general meeting.
 N086 · In September there are two new faces at the table. One goes when the aeroplane from Toronto lands. The other one stays till Mr. Hebbar's term is over. Tell me the four who come in between, each one with his time, and the clock of the managing director.
 > 11 C: "ADDITIONAL until? · CASUAL until? · ALTERNATE when, until? · NOMINEE by? · MD how long?" · H: 24 s
 
-N087 · One more, till the yearly meeting. The gap, till the term's over. The stand-in, from three months on, till she's back. The bank's man. And five years at a time.
+N087 · One more, till the yearly meeting. The gap, till the term's over. The stand-in, when a director is abroad for at least three months, until she returns. The bank's man. And five years at a time.
 > 11 M: "BY THE BOARD ( 161 ): ADDITIONAL = next yearly meeting, not a defeated one · CASUAL = rest of term, meeting + members approve · ALTERNATE = 3 months abroad, goes on return · NOMINEE = bank, Government | PAPERS: DIN, one for life · DIR-2 consent · Registrar 30 days | MD, WHOLE-TIME: 5 years at a time, renew in the last year, age 21 to 70, never insolvent, not MD + manager | PRIVATE BANK: 15 years, promoter 12, age 70"
 
 N088 · Who's standing in for whom in your branch this week? Until when?

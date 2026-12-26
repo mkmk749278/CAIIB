@@ -27,13 +27,13 @@ N003 · Before two thousand five that would've been the end of it. Today she's g
 N004 · What's it for? For citizens to get at information that's in the hands of public offices. In place of an older Act, that was weaker.
 > 2 C: "PURPOSE: CITIZENS get information held by PUBLIC AUTHORITIES · replaced the FREEDOM OF INFORMATION ACT, 2002"
 
-N005 · There's the Official Secrets Act from nineteen twenty-three. If the two disagree, which one wins?
+N005 · There's the Official Secrets Act from nineteen twenty-three. If the two disagree, which one wins, the old Act about secrets, or the new one?
 > 2 C: "OFFICIAL SECRETS ACT, 1923 against RTI → which wins?" · H: 4 s
 
 N006 · The Right to Information.
 > 2 C: "RTI ( section 22 )"
 
-N007 · And does it count in all of India? In old books it still says, except Jammu and Kashmir.
+N007 · And does it apply across all of India? In old books it still says, except Jammu and Kashmir.
 > 2 C: "applies in JAMMU and KASHMIR?" · H: 4 s
 
 N008 · Today it counts there, too. Since the thirty-first of October, twenty nineteen.
@@ -54,7 +54,7 @@ N011 · And if Raghu asks in his own name, and not for the company?
 N012 · Then he may.
 > 3 C: "✓"
 
-N013 · Does she have to say why she wants to know?
+N013 · Does she have to say why she wants to know, or is that her own business?
 > 3 C: "must she give a REASON?" · H: 4 s
 
 N014 · No. Mr. Rao isn't even allowed to ask.
@@ -63,19 +63,19 @@ N014 · No. Mr. Rao isn't even allowed to ask.
 
 ## What's information?
 
-N015 · She'd like the contract for the bridge. The e-mails about it. And a handful of the cement. Do all three count as information?
+N015 · She'd like the contract for the bridge. The e-mails about it. And a handful of the cement. Do only the papers count as information, or all three?
 > 4 C: "the CONTRACT · E-MAILS · a handful of CEMENT → information?" · H: 5 s
 
-N016 · Yes, all three. Papers and e-mails, opinions and orders. But models and samples, too. In any form.
+N016 · All three. Papers and e-mails, opinions and orders. But models and samples, too. In any form.
 > 4 C: "✓ any MATERIAL in any FORM: records, memos, e-mails, opinions, samples, models ( section 2 ( f ) )"
 
-N017 · And what may she do with it? Only read it?
+N017 · And what may she do with it? Only read it there, or take copies home as well?
 > 4 C: "may she only READ?" · H: 4 s
 
-N018 · More than that. She may look at the work itself, and copy things out. She may take stamped copies, and samples. And have it on a pen drive.
+N018 · Take copies home as well. She may look at the work itself, and copy things out. She may take stamped copies, and samples. And have it on a pen drive.
 > 4 C: "INSPECT works, papers · NOTES · certified COPIES · SAMPLES · ELECTRONIC copies ( section 2 ( j ) )"
 
-N019 · And a question that goes too far. Mr. Rao, what do you yourself think, why does nobody build? Must he sit down now and write an essay?
+N019 · And here is a question that goes too far. Mr. Rao, what do you personally think—why is nobody building the bridge? Must he sit down now and write an essay?
 > 4 C: "must the office CREATE new information, write an opinion?" · H: 4 s
 
 N020 · No. Only what's there.
@@ -120,19 +120,19 @@ N031 · And a third party? That's somebody who's neither she nor the office. The
 
 ## The secret ones
 
-N032 · There's one list of offices that needn't answer. The secret services, and the ones who guard the border. But with two subjects they have to. Which ones?
+N032 · There's one list of offices that needn't answer. The secret services, and the ones who guard the border. But with two subjects they have to. Choose two of these four. Salaries, bribes, holidays, human rights. Which ones?
 > 6 C: "SECRET SERVICES needn't answer ( section 24 ) · except 2 subjects → ?" · H: 5 s
 
 N033 · Bribes, and human rights.
 > 6 C: "CORRUPTION · HUMAN RIGHTS violations"
 
-N034 · And for human rights the commission has to agree, and it takes up to forty-five days.
+N034 · And for human rights, the Information Commission has to approve it first, and it takes up to forty-five days.
 > 6 C: "HUMAN RIGHTS: with the COMMISSION's approval, in 45 DAYS"
 
-N035 · May a State have such a list as well?
+N035 · May only the Centre have such a list, or a State as well?
 > 6 C: "may a STATE list its own secret offices?" · H: 4 s
 
-N036 · Yes, with the same two exceptions.
+N036 · A State as well, with the same two exceptions.
 > 6 C: "✓ same 2 exceptions"
 
 
@@ -150,16 +150,16 @@ N040 · When did all this have to be out, after the Act came? Within a hundred t
 N042 · And how often must it be updated? Every year.
 > 7 C: "YEAR"
 
-N044 · And when an office takes a decision that touches you, must it tell you the reasons?
+N044 · And when an office takes a decision that touches you, must it tell you the reasons, or may it keep them to itself?
 > 7 C: "office DECIDES about you → must give REASONS to ?" · H: 4 s
 
-N045 · Yes, everybody whom it concerns.
+N045 · It must tell them, to everybody whom it concerns.
 > 7 C: "the AFFECTED person"
 
 N046 · So the money for the bridge should've been on its website long ago.
 > 7 C: "bridge MONEY = should be published already"
 
-N047 · And in which language?
+N047 · And in which language? Only in English, or in the language of the place?
 > 7 C: "LANGUAGE?" · H: 4 s
 
 N048 · In the one that people there speak.
@@ -171,7 +171,7 @@ N048 · In the one that people there speak.
 N049 · A case, five marks. In Bagepalli, Naseema wants to know from the government hospital how much medicine it bought.
 > 8 C: "BAGEPALLI: NASEEMA asks the GOVERNMENT hospital: how much MEDICINE was bought?"
 
-N050 · One. Is it a public authority?
+N050 · One. Is a government hospital a public authority under the Act?
 > 8 C: "Q1. = ?" · H: 4 s
 
 N051 · Yes.
@@ -237,7 +237,7 @@ N069 · Yes.
 N070 · Six. When must a secret service answer?
 > 9 C: "Q6. = ?" · H: 4 s
 
-N071 · With bribes and human rights.
+N071 · When it is about bribes or human rights.
 > 9 C: "CORRUPTION · HUMAN RIGHTS"
 
 
