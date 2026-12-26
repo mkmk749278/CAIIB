@@ -88,7 +88,7 @@ N018 · Then it gave each bank a rating. There were four grades: high, above ave
 
 > 1 C: "CODE COMPLIANCE RATING: HIGH · ABOVE AVERAGE · AVERAGE · BELOW AVERAGE"
 
-N019 · An old question asks, which grade is seventy-five out of a hundred? The answer was above average. Below sixty was below average, from sixty to seventy-five average, from there to eighty-five above average, and more than that was high.
+N019 · An old question asks, which grade is seventy-five out of a hundred? The answer was above average. Below sixty was below average, from sixty to just under seventy-five was average, from seventy-five to eighty-five was above average, and more than that was high.
 
 > 1 C: "75 out of 100 → ABOVE AVERAGE (as recalled) · bands: below 60 · 60 to 75 · 75 to 85 · 85 to 100"
 
@@ -144,7 +144,7 @@ N031 · RBI has written down five of them, in the Charter of Customer Rights.
 
 > 1 C: "CHARTER OF CUSTOMER RIGHTS (RBI): 5 rights"
 
-N032 · The first is the right to fair treatment. Nobody may be treated worse because of religion, sex, age or illness.
+N032 · The first is the right to fair treatment. Nobody may be discriminated against because of religion, sex, age or illness.
 
 > 1 C: "1. FAIR TREATMENT"
 
@@ -160,7 +160,7 @@ N035 · The fourth is the right to privacy. Your data stays with the bank.
 
 > 1 C: "4. PRIVACY"
 
-N036 · And the fifth is the right to grievance redress and compensation. If something goes wrong, the bank listens and makes it good.
+N036 · And the fifth is the right to grievance redress and compensation. If something goes wrong, the bank listens, puts it right, and compensates you.
 
 > 1 C: "5. GRIEVANCE REDRESS and COMPENSATION"
 
@@ -190,7 +190,7 @@ N042 · The right to privacy.
 
 ## The department
 
-N043 · Now a closer look at that department of RBI. It began in two thousand six as the Customer Service Department. It has had its present name since twenty fourteen.
+N043 · Now let us take a closer look at RBI's Consumer Education and Protection Department. It began in two thousand six as the Customer Service Department. It has had its present name since twenty fourteen.
 
 > 1 C: "CEPD: 2006 as Customer Service Department · renamed 2014"
 

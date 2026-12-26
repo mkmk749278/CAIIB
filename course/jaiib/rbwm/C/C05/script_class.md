@@ -48,7 +48,7 @@ N009 · Now it sees the person, from all sides. This is called the single view, 
 
 > 1 C: "Now: SINGLE, 360-DEGREE VIEW of the customer"
 
-N010 · A clerk must open five programmes to see everything that one woman has with the bank. What is missing in this bank?
+N010 · A clerk has to open five different systems just to see everything that one customer holds with the bank. What is missing in this bank?
 
 > 1 C: "5 programs for one customer → what is missing?" · H: 6 s
 
@@ -88,7 +88,7 @@ N018 · This big notebook has three layers. The first one does the daily work. I
 
 > 1 C: "1. OPERATIONAL CRM: automates sales, marketing, service"
 
-N019 · One part of it is only for advertising, for example an e-mail to everybody with a pre-approved loan. That part is called marketing C-R-M.
+N019 · One part of it focuses on campaigns and promotions, for example sending an e-mail to eligible customers with a pre-approved loan. That part is called marketing C-R-M.
 
 > 1 C: "MARKETING CRM (inside it): targeted e-mails, pre-approved loan offers"
 
@@ -184,7 +184,7 @@ N041 · The depth is how much of his money he keeps with us, and how often he de
 
 > 1 C: "DEPTH: share of his money, how often he deals with us"
 
-N042 · Some things we cannot count. Trust, for example, and whether we really listen to him.
+N042 · Beyond numbers, some parts of a relationship cannot be counted, such as trust and whether we truly listen to the customer.
 
 > 1 C: "+ TRUST · commitment · communication · empathy · loyalty"
 

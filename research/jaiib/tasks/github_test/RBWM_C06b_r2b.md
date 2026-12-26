@@ -72,7 +72,7 @@ A code is only paper if nobody checks it. So the board visited branches, and it 
 
 Then it gave each bank a rating. There were four grades: high, above average, average, and below average.
 
-An old question asks, which grade is seventy-five out of a hundred? The answer was above average. Below sixty was below average, from sixty to seventy-five average, from there to eighty-five above average, and more than that was high.
+An old question asks, which grade is seventy-five out of a hundred? The answer was above average. Below sixty was below average, from sixty to just under seventy-five was average, from seventy-five to eighty-five was above average, and more than that was high.
 
 Another old question asks for the points of the five parts. Customer centricity had the most, thirty. That is, whether the bank puts the customer first. Then came transparency with twenty-two and information with twenty, grievance redressal with fifteen, and customer feedback with thirteen.
 
@@ -98,7 +98,7 @@ In the meantime the promise has become something stronger. It was voluntary, and
 
 RBI has written down five of them, in the Charter of Customer Rights.
 
-The first is the right to fair treatment. Nobody may be treated worse because of religion, sex, age or illness.
+The first is the right to fair treatment. Nobody may be discriminated against because of religion, sex, age or illness.
 
 The second is the right to transparency, and to fair and honest dealing. The bank must tell the truth, in words that you understand.
 
@@ -106,7 +106,7 @@ The third is the right to suitability. The bank must sell you only what suits yo
 
 The fourth is the right to privacy. Your data stays with the bank.
 
-And the fifth is the right to grievance redress and compensation. If something goes wrong, the bank listens and makes it good.
+And the fifth is the right to grievance redress and compensation. If something goes wrong, the bank listens, puts it right, and compensates you.
 
 Each bank needs a policy for these rights, approved by its board.
 
@@ -120,7 +120,7 @@ And a clerk tells a neighbour how much money Eknath has in his account. Which ri
 
 The right to privacy.
 
-Now a closer look at that department of RBI. It began in two thousand six as the Customer Service Department. It has had its present name since twenty fourteen.
+Now let us take a closer look at RBI's Consumer Education and Protection Department. It began in two thousand six as the Customer Service Department. It has had its present name since twenty fourteen.
 
 It supervises the offices of the ombudsman, twenty-four of them.
 

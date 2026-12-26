@@ -66,13 +66,13 @@ The first is strategy, the goal that we want to reach.
 
 The second is people. They must be trained, and they must want it.
 
-The third is process, the way the work runs from the call to the answer.
+The third is process, the way work flows from a customer's first request to the final resolution.
 
 And the fourth is technology.
 
 Technology comes last in this list, and that is no accident.
 
-A bank buys the best programme in the world. But nobody trained the clerks, so they still write on slips of paper. Which pillar is weak here? (pause 6 seconds)
+A bank buys the best C-R-M software in the world. But nobody trained the clerks, so they still write on slips of paper. Which pillar is weak here? (pause 6 seconds)
 
 People.
 
@@ -120,7 +120,7 @@ It helps the people on the phone. When you call, your page is already open in fr
 
 And it can show an offer or a branch near the place where you are, if you allow it. Those are geolocation services.
 
-In the paper, all four of them were correct.
+Remember all four, because in an earlier exam question, every single one of them was marked as a valid C-R-M function.
 
 The system also gives small signals, called triggers. A deposit matures on Friday. A salary has doubled. An instalment is late for the first time.
 
@@ -154,7 +154,7 @@ And the customer gets quicker answers, and does not have to tell her story three
 
 Why do banks start with C-R-M in the first place? Because competition is strong, margins are thin, bad loans have grown, and they want to use their staff better.
 
-One answer in the options is wrong. Better regulatory compliance is not a direct benefit of C-R-M.
+Watch out for one common exam trap: better regulatory compliance is not a direct benefit of C-R-M.
 
 Higher fee income, lower costs, regulatory compliance, profit per customer. Which one is not a direct benefit? (pause 8 seconds)
 
