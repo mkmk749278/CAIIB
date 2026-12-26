@@ -18,17 +18,17 @@ N002 · He paid seventy-five thousand to a supplier for spare parts. The money l
 
 > 1 C: "Rs 75,000 left the bank, never arrived · no answer for 30 days"
 
-N003 · Where can he go now, and what does it cost him? Your question.
+N003 · At the end of our last class you were asked, where can such a customer go, and what does it cost him?
 
 > 1 C: "Homework: where to, and at what cost?"
 
-N004 · To the ombudsman of RBI. And it costs him nothing.
+N004 · He can go to the RBI Ombudsman. And it costs him nothing.
 
 > 1 C: "RBI OMBUDSMAN · FREE"
 
 ## First the bank
 
-N005 · But he had to be here first. That is the rule. Whoever complains must first give his own bank a chance.
+N005 · But he had to come to us first. That is the rule. Whoever complains must first give his own bank a chance.
 
 > 1 C: "FIRST the bank itself"
 
@@ -36,45 +36,45 @@ N006 · The bank has thirty days.
 
 > 1 C: "30 DAYS for the bank"
 
-N007 · Some matters have a longer time of their own, by the rules of N-P-C-I or of the card networks. Then that one counts.
+N007 · For some payments, RBI, N-P-C-I or the card network allows a longer time. Then that longer time counts.
 
 > 1 C: "Or the longer time set by RBI, NPCI or card network"
 
-N008 · It must be quick, it must put right what was wrong, and pay for the damage. But nobody says that everything must be done in twenty-four hours.
+N008 · In this time the bank must correct the mistake, and pay for the damage if there is any. The paper once said that every complaint must be solved in twenty-four hours. That is wrong.
 
 > 1 C: "Prompt · correct errors · compensate · tell of other avenues · "all in 24 hours" = wrong (asked)"
 
-N009 · A woman has a quarrel with her bank since this morning, and wants to write to the ombudsman this evening. May she?
+N009 · A woman complained to her bank this morning, and this evening she wants to write to the ombudsman. May she?
 
 > 1 C: "Complaint this morning, ombudsman this evening?" · H: 5 s
 
-N010 · No. The bank first, and thirty days.
+N010 · No. She must first give the bank thirty days.
 
 > 1 C: "No: bank first, 30 days"
 
 ## The judge in the house
 
-N011 · Before a bank says no to a complaint, it must ask somebody in its own house.
+N011 · Now, what if the bank wants to say no? Then it may not decide alone. It must first ask its own internal ombudsman.
 
 > 1 C: "Before the bank says NO"
 
-N012 · The internal ombudsman. He sits right at the top, and is independent.
+N012 · The internal ombudsman is a senior person inside the bank, but independent of it.
 
 > 1 C: "INTERNAL OMBUDSMAN: independent, at the top of the bank"
 
-N013 · If the bank wants to refuse, or give only a part, the complaint goes to him by itself. Within twenty days.
+N013 · If the bank wants to reject a complaint, or accept only a part of it, the complaint must go to him automatically, within twenty days.
 
 > 1 C: "Rejected or partly accepted → AUTO-ESCALATED within 20 DAYS"
 
-N014 · Which banks need one? The commercial banks with ten outlets or more.
+N014 · Which banks need an internal ombudsman? Commercial banks with ten or more banking outlets.
 
 > 1 C: "Commercial banks with 10 or MORE outlets (not small finance, payments, local area banks)"
 
-N015 · And does the customer write to him? No. The bank does this.
+N015 · And the customer does not write to him. The bank itself sends him the case.
 
 > 1 C: "The BANK sends it, not the customer"
 
-N016 · The bank wants to pay back only half of a fee, and refuse the rest. Must the internal ombudsman see it?
+N016 · The bank wants to pay back only half of a fee, and refuse the rest. Must the internal ombudsman see this case?
 
 > 1 C: "Half accepted, half refused → internal ombudsman?" · H: 5 s
 
@@ -84,11 +84,11 @@ N017 · Yes.
 
 ## One for the whole country
 
-N018 · Now to the great one. The Reserve Bank Integrated Ombudsman Scheme.
+N018 · If that does not help either, the customer goes outside, to the scheme of RBI. It is called the Reserve Bank Integrated Ombudsman Scheme.
 
 > 1 C: "RESERVE BANK – INTEGRATED OMBUDSMAN SCHEME (RB-IOS)"
 
-N019 · Integrated, because once there were three. One for banks, from two thousand six. One for finance companies, from twenty eighteen. And one for digital payments, from twenty nineteen.
+N019 · Why integrated? Because earlier there were three separate schemes. One for banks from two thousand six, one for finance companies from twenty eighteen, and one for digital transactions from twenty nineteen.
 
 > 1 C: "Three old schemes: BANKS 2006 · NBFCs 2018 · DIGITAL transactions 2019"
 
@@ -96,23 +96,23 @@ N020 · In twenty twenty-one they became one. One nation, one ombudsman.
 
 > 1 C: "Merged in 2021: "ONE NATION ONE OMBUDSMAN""
 
-N021 · And since the first of July twenty twenty-six there is a new one, with better limits. That is the one which counts for you.
+N021 · And since the first of July twenty twenty-six there is a new version, with better limits. For your exam, this is the one that counts.
 
 > 1 C: "NEW: RB-IOS 2026, from 1 JULY 2026"
 
-N022 · It costs nothing, and it does not matter in which town you live.
+N022 · It is free, and you can complain from any place in India.
 
 > 1 C: "FREE · from ANY place in India"
 
-N023 · Eknath writes online. Or by email, or he sends a letter. They all arrive in Chandigarh.
+N023 · Eknath can complain online, by e-mail, or by post. E-mails and letters go to one centre in Chandigarh, the Centralised Receipt and Processing Centre.
 
 > 1 C: "Online: cms.rbi.org.in · e-mail · post to the CENTRALISED RECEIPT AND PROCESSING CENTRE (CRPC), CHANDIGARH"
 
-N024 · There is also a telephone number. But it only gives advice. You cannot complain there.
+N024 · There is also a phone number, but it is only for guidance. You cannot file a complaint there.
 
 > 1 C: "Phone 14448: guidance only, NO complaints"
 
-N025 · Which of these three was not among the old schemes? For banks, for insurance, for digital payments?
+N025 · Banks, insurance, digital transactions. Which one of these did not have one of the three old schemes?
 
 > 1 C: "Banks · insurance · digital payments → not one of the merged?" · H: 6 s
 
@@ -122,53 +122,53 @@ N026 · Insurance.
 
 ## Thirty and ninety
 
-N027 · Now the times. Thirty days for the bank. That is the waiting.
+N027 · Now the time limits. First, the thirty days for the bank.
 
 > 1 C: "Wait: 30 DAYS"
 
-N028 · And then you have ninety days to go to the ombudsman. No longer.
+N028 · After that you have ninety days to go to the ombudsman.
 
 > 1 C: "Then file within 90 DAYS"
 
-N029 · In old books it says one year. That was so until June.
+N029 · Old books say one year. That was the rule until June twenty twenty-six.
 
 > 1 C: "Old scheme (2021): 1 YEAR"
 
-N030 · Thirty to wait, ninety to write.
+N030 · So remember, thirty days to wait, ninety days to file.
 
 > 1 C: "30 to wait · 90 to write"
 
-N031 · Eknath complained on the first of March. The bank kept silent until the thirty-first. Until about when can he write to the ombudsman?
+N031 · Eknath complained on the first of March, and the bank was silent until the thirty-first. Until about when can he go to the ombudsman?
 
 > 1 C: "Bank silent till 31 March → ombudsman until?" · H: 10 s
 
-N032 · Until the end of June. Ninety days from then on.
+N032 · Until about the end of June, ninety days later.
 
 > 1 C: "90 days → 29 June"
 
 ## How much?
 
-N033 · May the quarrel be about any sum? Yes. There is no upper limit.
+N033 · How big may the dispute be? There is no limit on the amount.
 
 > 1 C: "Amount in dispute: NO LIMIT"
 
-N034 · But what the ombudsman can award as damages has a lid. For the loss that followed from it, thirty lakh.
+N034 · But there is a limit on the compensation that the ombudsman can award. For a financial loss, up to thirty lakh rupees.
 
 > 1 C: "Compensation for LOSS: up to Rs 30 LAKH"
 
-N035 · And for the trouble, the time and the anger, three lakh more.
+N035 · And for lost time, expenses, harassment and mental anguish, up to three lakh more.
 
 > 1 C: "For time, expenses, harassment, mental anguish: up to Rs 3 LAKH"
 
-N036 · Earlier it was twenty and one.
+N036 · Under the old scheme it was twenty lakh and one lakh.
 
 > 1 C: "Old (2021): Rs 20 lakh and Rs 1 lakh"
 
-N037 · Thirty and three today.
+N037 · Today it is thirty and three.
 
 > 1 C: "30 + 3"
 
-N038 · Someone wants four lakh, because he could not sleep for weeks. How much can he get for that, at the most?
+N038 · A man could not sleep for weeks because of the bank, and he claims four lakh for this mental anguish. How much can the ombudsman award him at most?
 
 > 1 C: "Rs 4 lakh for mental anguish → at most?" · H: 7 s
 
@@ -178,87 +178,87 @@ N039 · Three lakh.
 
 ## What he will not take
 
-N040 · What must have happened? The bank has not done something that it ought to have done. Deficiency in service.
+N040 · Which complaints does the ombudsman accept? The bank must have failed in its service. The scheme calls it deficiency in service.
 
 > 1 C: "Ground: DEFICIENCY IN SERVICE, with or without money loss"
 
-N041 · He throws out what is only meant to annoy.
+N041 · And which ones does he refuse? First, a complaint that is only meant to annoy the bank.
 
 > 1 C: "NO: abusive, frivolous complaints"
 
-N042 · What was not at the bank first.
+N042 · Second, one that was never sent to the bank first.
 
 > 1 C: "NO: not first taken to the bank"
 
-N043 · What is already in court.
+N043 · Third, one that is already before a court, or has been decided there.
 
 > 1 C: "NO: pending or decided in COURT, tribunal, arbitration"
 
-N044 · And why did you not give me the loan? That is the bank's own decision.
+N044 · Fourth, a complaint like, why did you not give me the loan? That is a commercial decision of the bank.
 
 > 1 C: "NO: COMMERCIAL decision (e.g. loan refused)"
 
-N045 · And a quarrel of a clerk with his bank about his wage.
+N045 · And fifth, a dispute between an employee and his own bank.
 
 > 1 C: "NO: EMPLOYEE against employer · vendors · bank against bank"
 
-N046 · But if the police are looking into it, that is no hindrance.
+N046 · But if the police are investigating the same matter, the ombudsman can still take it.
 
 > 1 C: "Police inquiry: NOT a bar"
 
-N047 · A shop owner complains, because the bank gave him no loan. A pensioner complains, because her pension was credited twelve days late. Whose complaint will he take?
+N047 · A shop owner complains because the bank refused him a loan. A pensioner complains because her pension came twelve days late. Whose complaint does the ombudsman accept?
 
 > 1 C: "No loan given · pension 12 days late → which is accepted?" · H: 7 s
 
-N048 · That of the pensioner.
+N048 · The pensioner's.
 
 > 1 C: "Late pension: deficiency"
 
 ## He decides
 
-N049 · First he tries to bring the two together. Only if that fails, does he decide. An award.
+N049 · What does he do with it? First he tries for a settlement between the two sides. Only if that fails, he decides, and his decision is called an award.
 
 > 1 C: "First SETTLEMENT · then an AWARD"
 
-N050 · At the bank there is one who speaks for it. The principal nodal officer.
+N050 · The bank is represented there by its principal nodal officer.
 
 > 1 C: "Bank represented by: PRINCIPAL NODAL OFFICER"
 
-N051 · And who is not content, can appeal. In thirty days. And with a good reason thirty more.
+N051 · And if the customer is not satisfied with the decision, he can appeal within thirty days. With a good reason, he gets thirty days more.
 
 > 1 C: "APPEAL within 30 DAYS (+ 30 for good reason)"
 
-N052 · To whom? To an executive director of RBI, who is in charge of the department for customers.
+N052 · The appeal goes to the appellate authority. That is the executive director of RBI who is in charge of the Consumer Education and Protection Department.
 
 > 1 C: "APPELLATE AUTHORITY: EXECUTIVE DIRECTOR in charge of the Consumer Education and Protection Department"
 
-N053 · But one thing the bank may not do. If it did not send its papers in time, and so lost, it may not appeal.
+N053 · The bank may appeal too, but with one exception. If it lost because it did not send its papers in time, it may not appeal.
 
 > 1 C: "Bank gave no papers in time → NO APPEAL for the bank"
 
-N054 · The bank ignored three letters of the ombudsman, and has lost. Now it wants to appeal. May it?
+N054 · A bank ignored three letters from the ombudsman, and it lost the case. Now it wants to appeal. May it?
 
 > 1 C: "Ignored 3 letters, lost → bank may appeal?" · H: 5 s
 
-N055 · No.
+N055 · No. It did not send its papers in time.
 
 > 1 C: "No"
 
 ## Peddapuram, Pampanadi Commercial Bank
 
-N056 · Now some practice. In Peddapuram, Sahasra of Pampanadi Commercial Bank has the folder with the complaints.
+N056 · Now some practice. In Peddapuram, Sahasra of Pampanadi Commercial Bank has four complaints in her folder.
 
 > 1 C: "Case: Pampanadi Commercial Bank, Peddapuram · Sahasra"
 
-N057 · A customer has waited for twelve days, and threatens with the ombudsman. Can he go there today?
+N057 · A customer complained twelve days ago, and now he threatens to go to the ombudsman. Can he go there today?
 
 > 1 C: "Q1. After 12 days → ombudsman today?" · H: 5 s
 
-N058 · Not yet.
+N058 · Not yet. The bank has thirty days.
 
 > 1 C: "No: 30 days"
 
-N059 · Mr Moraes, the manager, wants to refuse a complaint himself, without asking anybody. What has he forgotten?
+N059 · Mr Moraes, the manager, wants to reject a complaint himself, without asking anybody. Whom has he forgotten?
 
 > 1 C: "Q2. Manager refuses alone → what is missing?" · H: 6 s
 
@@ -266,15 +266,15 @@ N060 · The internal ombudsman.
 
 > 1 C: "Internal Ombudsman"
 
-N061 · Someone comes after five months. The bank had said no to him at that time. Is he still in time?
+N061 · A customer comes after five months. The bank had rejected his complaint at that time. Can he still go to the ombudsman?
 
 > 1 C: "Q3. Bank refused 5 months ago → still in time?" · H: 7 s
 
-N062 · No. Ninety days.
+N062 · No. He had only ninety days.
 
 > 1 C: "No: 90 days"
 
-N063 · And a man claims fifty lakh for a loss. The ombudsman believes him. How much can he award?
+N063 · And a man claims fifty lakh for a loss, and the ombudsman believes him. How much can he be awarded for it at most?
 
 > 1 C: "Q4. Loss Rs 50 lakh → award at most?" · H: 7 s
 
@@ -284,7 +284,7 @@ N064 · Thirty lakh.
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. How long must one wait after complaining to the bank?
+N065 · Five from the paper. One. How many days must a customer wait after complaining to the bank?
 
 > 1 C: "1. Wait after complaining to the bank?" · H: 5 s
 
@@ -292,7 +292,7 @@ N066 · Thirty days.
 
 > 1 C: "30 days"
 
-N067 · Two. What does it cost?
+N067 · Two. What fee does the ombudsman charge?
 
 > 1 C: "2. Ombudsman: fee?" · H: 5 s
 
@@ -304,11 +304,11 @@ N069 · Three. Who is the appellate authority?
 
 > 1 C: "3. Appellate Authority?" · H: 7 s
 
-N070 · The executive director in charge of the customer department of RBI.
+N070 · The executive director of RBI in charge of consumer education and protection.
 
 > 1 C: "Executive Director in charge of CEPD"
 
-N071 · Four. Within how many days does one write to the ombudsman?
+N071 · Four. After the bank's thirty days, within how many days can he go to the ombudsman?
 
 > 1 C: "4. File with the ombudsman within?" · H: 5 s
 
@@ -316,7 +316,7 @@ N072 · Ninety.
 
 > 1 C: "90 days"
 
-N073 · Five. Where do letters and emails arrive?
+N073 · Five. In which city is the centre that receives letters and e-mails?
 
 > 1 C: "5. Letters, e-mails go to?" · H: 5 s
 
@@ -326,19 +326,19 @@ N074 · In Chandigarh.
 
 ## From memory
 
-N075 · Poornima is already on the phone, so let us check three things from memory. One. The two lids, for loss and for trouble?
+N075 · Poornima is already on the phone, so let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish?
 
 > 1 C: "Memory 1: caps: loss · trouble?" · H: 7 s
 
-N076 · Thirty lakh and three lakh. Two. Within how many days must a refused complaint go to the internal ombudsman?
+N076 · Thirty lakh and three lakh. Two. Within how many days must a rejected complaint go to the internal ombudsman?
 
 > 1 C: "Memory 2: to the internal ombudsman within?" · H: 5 s
 
-N077 · Twenty. And the last one. Name one thing that the ombudsman does not take.
+N077 · Twenty. And the last one. Which complaint does the ombudsman refuse? Can you name one kind?
 
 > 1 C: "Memory 3: not accepted: one example?" · H: 7 s
 
-N078 · What is already in court, for example.
+N078 · One that is already before a court, for example.
 
 > 1 C: "Court case · commercial decision · not first at the bank"
 
@@ -346,7 +346,7 @@ N079 · After eleven minutes the money has been found. It was in Hubballi, in an
 
 > 1 M: centre "C06: complaints" · "Bank first: 30 days" · "Internal ombudsman: refused → 20 days" · "RB-IOS 2026: free, any place, file in 90 days" · "Loss 30 lakh · anguish 3 lakh" · "Not: court, loan refused, staff" · "Award → appeal 30 days, Executive Director"
 
-N080 · Before there was all this, the banks once gave themselves a promise. It was kept by a board with six letters. What has become of it?
+N080 · Long before this scheme, the banks once gave themselves a promise. A board with six letters watched over it. What has become of that board?
 
 > 1 C: "Homework: BCSBI: what has become of it?"
 

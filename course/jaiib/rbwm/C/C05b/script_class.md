@@ -14,79 +14,79 @@ N001 · There are two Rahmaths in the computer. Both live in Davanagere, both we
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · You were asked where one begins, with four million customers.
+N002 · At the end of our last class you were asked, where does a bank with four million customers begin?
 
 > 1 C: "Homework: 4 million customers: where does one begin?"
 
-N003 · Here. With finding out who is who. Before one sends anybody a birthday card, one must know that there is only one of her.
+N003 · It begins here, by finding out who is who. Before we send anybody a birthday card, we must know that there is only one of her.
 
 > 1 C: "First: WHO is who"
 
 ## Four stages
 
-N004 · Sowmya from the head office is building the system. She has drawn four circles on the board, in a row.
+N004 · Sowmya from the head office is building our new C-R-M system. She draws four circles on the board, in a row. These are the four stages.
 
 > 1 C: "Four stages, in this order"
 
-N005 · Who are you? Identify.
+N005 · The first stage is identify. Who is this customer, across all our accounts?
 
 > 1 C: "1. IDENTIFY: know who the customer is, across all accounts"
 
-N006 · What sort of customer are you, and what do you need? Differentiate.
+N006 · The second is differentiate. What kind of customer is she, and what does she need?
 
 > 1 C: "2. DIFFERENTIATE: group by value and need"
 
-N007 · Then one speaks to them. Interact.
+N007 · The third is interact. We talk to her, in the branch, on the phone, in the app.
 
 > 1 C: "3. INTERACT: talk, on every channel"
 
-N008 · And only at the end, one makes something that fits. Customise.
+N008 · And only at the end comes customise. We make an offer that fits her.
 
 > 1 C: "4. CUSTOMISE: fitting product, price, service"
 
-N009 · Know, sort, talk, tailor.
+N009 · Identify, differentiate, interact, customise. The order is what the paper asks.
 
 > 1 C: "Know · sort · talk · tailor"
 
-N010 · What happens if one begins at the back? Then Rahmath gets the same letter twice, for a loan that she does not want.
+N010 · What happens if a bank skips the first stage? Then Rahmath gets the same letter twice, for a loan that she does not want.
 
 > 1 C: "Skip the first → double letters, wrong offers"
 
-N011 · A bank sends every customer a tailor-made offer, but it has not yet tidied up its lists. Which circle did it leave out?
+N011 · A bank sends tailor-made offers to all its customers, but many of them are in its lists two or three times. Which stage did it skip?
 
 > 1 C: "Tailored offers, untidy lists → which stage was skipped?" · H: 6 s
 
-N012 · The first one. Identify.
+N012 · The first one, identify.
 
 > 1 C: "Identification"
 
 ## Four pillars
 
-N013 · Such a system stands on four pillars.
+N013 · The stages tell us what to do. To carry them out, the system stands on four pillars.
 
 > 1 C: "Four pillars"
 
-N014 · What do we want? Strategy.
+N014 · The first is strategy, the goal that we want to reach.
 
 > 1 C: "1. STRATEGY: clear aims"
 
-N015 · Who does it, and do they like to do it? People.
+N015 · The second is people. They must be trained, and they must want it.
 
 > 1 C: "2. PEOPLE: training, attitude, rewards"
 
-N016 · How does it run, from the call to the answer? Process.
+N016 · The third is process, the way the work runs from the call to the answer.
 
 > 1 C: "3. PROCESS: steps from end to end"
 
-N017 · And with what? Technology.
+N017 · And the fourth is technology.
 
 > 1 C: "4. TECHNOLOGY: database, analysis, tools"
 
-N018 · It is interesting that technology is the last one in the row.
+N018 · Technology comes last in this list, and that is no accident.
 
 > 1 C: "Technology comes last"
 
-N019 · A bank buys the best program in the world, but the clerks go on writing on slips of paper, because nobody trained them. Which pillar has broken?
+N019 · A bank buys the best programme in the world. But nobody trained the clerks, so they still write on slips of paper. Which pillar is weak here?
 
 > 1 C: "Best program, untrained clerks → which pillar?" · H: 6 s
 
@@ -96,107 +96,107 @@ N020 · People.
 
 ## Step by step
 
-N021 · And how does Sowmya go about it? First she writes down what it is for, and whether it is worth it.
+N021 · Now, how does Sowmya bring this system into the bank? In seven steps. First she writes down the aims, and whether they are worth the cost.
 
 > 1 C: "1. AIMS and business case"
 
-N022 · Then she fetches people from all departments to one table.
+N022 · Second, she builds a team from all departments.
 
 > 1 C: "2. A team from ALL departments"
 
-N023 · Then she tidies up the data, and looks at the steps.
+N023 · Third, she cleans the data and designs the processes.
 
 > 1 C: "3. Clean the DATA, design the steps"
 
-N024 · Only now does she choose a program.
+N024 · Only then, in the fourth step, does she choose the technology.
 
 > 1 C: "4. Choose, adapt the TECHNOLOGY"
 
-N025 · Then she tries it in a few branches.
+N025 · Fifth, she tries it out in a few branches. That is the pilot.
 
 > 1 C: "5. PILOT"
 
-N026 · Then everywhere, with training.
+N026 · Sixth, she rolls it out to all branches, with training.
 
 > 1 C: "6. ROLL OUT with training"
 
-N027 · And then she measures, and improves.
+N027 · And seventh, she measures the results, and improves the system.
 
 > 1 C: "7. MONITOR, improve"
 
-N028 · At the third step, there is one thing which is asked by name. Information processes. One looks at how knowledge about customers flows today, puts it into the new system, and arranges it anew.
+N028 · One part of the third step is asked by name, the information processes. She studies how customer information flows through the bank today, brings it into the new system, and restructures it.
 
 > 1 C: "INFORMATION PROCESSES: study today's flow of customer information → bring into CRM → RESTRUCTURE"
 
-N029 · What comes first, trying it in a few branches, or choosing the program?
+N029 · Which one comes first, the pilot in a few branches, or choosing the technology?
 
 > 1 C: "Pilot or choosing the technology: first?" · H: 5 s
 
-N030 · Choosing the program.
+N030 · Choosing the technology.
 
 > 1 C: "Choose technology → pilot"
 
 ## The great store
 
-N031 · What is the backbone of it all? Not the screen. The store behind it, clean, and with each customer only once.
+N031 · What is the backbone of the whole system? Not the screen. It is the customer database behind it, clean, and with each customer in it only once.
 
 > 1 C: "Backbone: ONE CLEAN customer database"
 
-N032 · The data warehouse. It collects from all the systems of the bank, and it also keeps what was long ago.
+N032 · A large store of this kind is called a data warehouse. It collects data from all the systems of the bank, and it also keeps the old data.
 
 > 1 C: "DATA WAREHOUSE: central store, from all systems, with HISTORY"
 
-N033 · And then somebody goes through it with a lamp, and looks for patterns. Data mining.
+N033 · And data mining searches this store for patterns.
 
 > 1 C: "DATA MINING: finds PATTERNS in it"
 
-N034 · Look, those whose salary suddenly stops leave us after four months. Aha.
+N034 · For example, it finds that customers whose salary suddenly stops leave us after four months.
 
 > 1 C: ""Salary stops → leaves in 4 months""
 
-N035 · Then one tries something, sees whether it works, and learns. And goes down again. A circle of learning.
+N035 · So the bank calls the next one in time, sees whether that helps, and learns from it. This is a continuous learning cycle.
 
 > 1 C: "A continuous LEARNING CYCLE → better sales and service"
 
-N036 · The one keeps, the other finds.
+N036 · The warehouse keeps the data, the mining finds the patterns.
 
 > 1 C: "Warehouse KEEPS · mining FINDS"
 
-N037 · A computer discovers that customers who buy a car often take a gold loan a year later. Was that the warehouse, or the mining?
+N037 · A computer discovers that customers who buy a car often take a gold loan a year later. Is that data warehousing, or data mining?
 
 > 1 C: ""Car buyers take gold loans a year later" → warehouse or mining?" · H: 6 s
 
-N038 · The mining.
+N038 · Data mining.
 
 > 1 C: "Data mining"
 
 ## What such a program can do
 
-N039 · What does one get to see of it? It sends out advertising by itself.
+N039 · And what can such a system do for the staff every day? Four things. It sends out offers by itself. That is marketing automation.
 
 > 1 C: "MARKETING AUTOMATION"
 
-N040 · It leads the sellers through their day.
+N040 · It plans the day of the sales people. That is sales force automation.
 
 > 1 C: "SALES FORCE AUTOMATION"
 
-N041 · It helps the ones on the telephone. The moment it rings, your page is open.
+N041 · It helps the people on the phone. When you call, your page is already open in front of them. That is contact centre automation.
 
 > 1 C: "CONTACT CENTRE AUTOMATION"
 
-N042 · And it knows where you are, if you allow it.
+N042 · And it can show an offer or a branch near the place where you are, if you allow it. Those are geolocation services.
 
 > 1 C: "GEOLOCATION services"
 
-N043 · In the paper, all four belonged to it.
+N043 · In the paper, all four of them were correct.
 
 > 1 C: "All four (asked)"
 
-N044 · And it reports small signs. A deposit matures on Friday. A salary has doubled. An instalment is late for the first time.
+N044 · The system also gives small signals, called triggers. A deposit matures on Friday. A salary has doubled. An instalment is late for the first time.
 
 > 1 C: "Triggers: deposit maturing · salary jump · first late instalment"
 
-N045 · You ring up, and the person already knows your name and your last complaint. Which of the four abilities was that?
+N045 · You ring up the bank, and the person already knows your name and your last complaint. Which of the four functions is that?
 
 > 1 C: "Caller's page opens at once → which feature?" · H: 6 s
 
@@ -206,113 +206,113 @@ N046 · Contact centre automation.
 
 ## Why it often fails
 
-N047 · Sowmya has seen three such systems die. Why?
+N047 · All that sounds wonderful. But Sowmya has seen three such systems fail. Why did they fail?
 
 > 1 C: "Why CRM fails"
 
-N048 · The boss was not interested. That is the most frequent reason.
+N048 · The most common reason is that the top management did not support it.
 
 > 1 C: "1. No support from the TOP"
 
-N049 · One had thought it was a matter for the computer people.
+N049 · The second is that everybody treated it as a project of the I-T department.
 
 > 1 C: "2. Treated as an IT project only"
 
-N050 · Nobody took the staff along.
+N050 · The third is that the staff did not accept it.
 
 > 1 C: "3. STAFF resist"
 
-N051 · The data was dirty.
+N051 · The fourth is dirty data, with wrong and double entries.
 
 > 1 C: "4. DIRTY data"
 
-N052 · Or one had forgotten to ask the customers. Their data belongs to them.
+N052 · And the fifth is that nobody asked the customers for their consent. Their data belongs to them.
 
 > 1 C: "5. PRIVACY, CONSENT forgotten"
 
-N053 · The head of the bank says, let the computer department see to it, and then goes to lunch. Which two mistakes are these?
+N053 · The head of a bank says, let the I-T department do it, and goes to lunch. Which two of these mistakes does he make?
 
 > 1 C: ""Let the IT department do it" → which two mistakes?" · H: 7 s
 
-N054 · No support from the top, and a mere computer project.
+N054 · No support from the top, and treating it as an I-T project.
 
 > 1 C: "No sponsor · IT project"
 
 ## What does it bring?
 
-N055 · And if it lives?
+N055 · And if the system works, who gains from it?
 
 > 1 C: "Benefits"
 
-N056 · For the bank, more sold to the same people, lower costs, fewer who leave, and it sees early who will not pay.
+N056 · The bank sells more to the same customers, its costs fall, fewer customers leave, and it sees early who may not pay.
 
 > 1 C: "BANK: cross-selling · more FEE income · lower COST · less loss of customers · early warning"
 
-N057 · And it knows on whom it earns.
+N057 · It also sees how much profit each customer brings.
 
 > 1 C: "Profit CUSTOMER by customer"
 
-N058 · For you, quicker answers, and you need not tell your story three times.
+N058 · And the customer gets quicker answers, and does not have to tell her story three times.
 
 > 1 C: "CUSTOMER: faster · not repeating · fitting offers"
 
-N059 · And why do banks begin with it at all? Many rivals, thin margins, bad loans, and staff from whom one wants to get more.
+N059 · Why do banks start with C-R-M in the first place? Because competition is strong, margins are thin, bad loans have grown, and they want to use their staff better.
 
 > 1 C: "Why: COMPETITION · rising NPAs · fee income · better use of staff and channels"
 
-N060 · One thing in the options is no direct gain of it. That one obeys the rules better.
+N060 · One answer in the options is wrong. Better regulatory compliance is not a direct benefit of C-R-M.
 
 > 1 C: "NOT a direct benefit: better REGULATORY COMPLIANCE (asked)"
 
-N061 · Higher fee income, lower costs, better compliance with rules, profit per customer. Which one does not belong here?
+N061 · Higher fee income, lower costs, regulatory compliance, profit per customer. Which one is not a direct benefit?
 
 > 1 C: "Fee income · lower cost · compliance · profit per customer → not a direct benefit?" · H: 8 s
 
-N062 · The compliance with rules.
+N062 · Regulatory compliance.
 
 > 1 C: "Regulatory compliance"
 
 ## Yelamanchili, Varaha Commercial Bank
 
-N063 · Now some practice. In Yelamanchili, Akshay of Varaha Commercial Bank is to prepare the new system.
+N063 · Now some practice. In Yelamanchili, Akshay of Varaha Commercial Bank has to prepare the new C-R-M system.
 
 > 1 C: "Case: Varaha Commercial Bank, Yelamanchili · Akshay"
 
-N064 · He finds Mr Venkata Rao four times, spelt in four ways. What must he do before anything else?
+N064 · He finds Mr Venkata Rao in the lists four times, spelt in four ways. What must he do first?
 
 > 1 C: "Q1. One customer, four records → first?" · H: 6 s
 
-N065 · Make one of them.
+N065 · Clean the data, and make one record out of the four.
 
 > 1 C: "Identify, clean the data"
 
-N066 · Mrs Menezes, the manager, wants to start in all ninety branches tomorrow. What does he suggest?
+N066 · Mrs Menezes, the manager, wants to start in all ninety branches tomorrow. What does he suggest instead?
 
 > 1 C: "Q2. All 90 branches tomorrow?" · H: 6 s
 
-N067 · First a few of them.
+N067 · A pilot in a few branches.
 
 > 1 C: "Pilot"
 
-N068 · The system says that a deposit will be due on Friday. What is this for?
+N068 · The system tells him that a customer's deposit matures on Friday. What should he do with this trigger?
 
 > 1 C: "Q3. "Deposit matures on Friday" → what for?" · H: 7 s
 
-N069 · So that one rings up before he takes it elsewhere.
+N069 · Call the customer before she takes the money to another bank.
 
 > 1 C: "Trigger: call before it leaves"
 
-N070 · And she asks, how can we tell whether it works? Name one measure.
+N070 · And she asks, how can we measure whether the system works? Can you name one measure?
 
 > 1 C: "Q4. Does it work? One measure?" · H: 7 s
 
-N071 · How many customers stay, for example.
+N071 · How many customers stay with us, for example, or the net promoter score.
 
 > 1 C: "Retention · cross-sell ratio · NPS · complaint time"
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. What are the four stages, in order?
+N072 · Five from the paper. One. What are the four stages, in the right order?
 
 > 1 C: "1. Four stages, in order?" · H: 9 s
 
@@ -324,11 +324,11 @@ N074 · Two. What is the backbone of C-R-M?
 
 > 1 C: "2. Backbone of CRM?" · H: 6 s
 
-N075 · A clean, common customer database.
+N075 · A clean customer database.
 
 > 1 C: "Unified customer database / warehouse"
 
-N076 · Three. What does one call the search for patterns in the data?
+N076 · Three. What is the search for patterns in data called?
 
 > 1 C: "3. Finding patterns in data?" · H: 5 s
 
@@ -336,7 +336,7 @@ N077 · Data mining.
 
 > 1 C: "Data mining"
 
-N078 · Four. What are the four pillars?
+N078 · Four. What are the four pillars of C-R-M?
 
 > 1 C: "4. Four pillars?" · H: 9 s
 
@@ -344,25 +344,25 @@ N079 · Strategy, people, process, technology.
 
 > 1 C: "Strategy · People · Process · Technology"
 
-N080 · Five. What is the first step when introducing it?
+N080 · Five. What is the first step when a bank introduces C-R-M?
 
 > 1 C: "5. First step of implementation?" · H: 6 s
 
-N081 · To set the aims.
+N081 · It sets the aims.
 
 > 1 C: "Objectives, business case"
 
 ## From memory
 
-N082 · One Rahmath has been deleted, so let us check three things from memory. One. What does the warehouse do, and what does the mining do?
+N082 · One Rahmath has been deleted, so let us check three things from memory. One. What does the data warehouse do, and what does data mining do?
 
 > 1 C: "Memory 1: warehouse · mining?" · H: 7 s
 
-N083 · It keeps, and it finds. Two. What is the most frequent reason for failure?
+N083 · The warehouse keeps the data, and mining finds the patterns. Two. What is the most common reason why C-R-M fails?
 
 > 1 C: "Memory 2: main reason for failure?" · H: 6 s
 
-N084 · No support from the top. And the last one. Which stage comes just before talking to the customer?
+N084 · No support from the top. And the last one. Which stage comes just before interact?
 
 > 1 C: "Memory 3: before "interact"?" · H: 5 s
 
@@ -374,7 +374,7 @@ N086 · Which one of me did you delete, asks Rahmath. The one with the locker, s
 
 > 1 M: centre "C05b: building it" · "Identify, differentiate, interact, customise" · "Strategy, people, process, technology" · "Aims, team, data, tool, pilot, roll out, monitor" · "Warehouse keeps, mining finds" · "Fails: no boss, only IT, dirty data" · "Not direct: compliance"
 
-N087 · And if we make a mistake with a customer all the same, and do not answer him? To whom can he go, and what does it cost him?
+N087 · But what if a customer complains, and the bank does not answer at all? Where can he go, and what does it cost him?
 
 > 1 C: "Homework: the bank does not answer a complaint: where to, and at what cost?"
 
