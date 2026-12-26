@@ -66,7 +66,7 @@ N013 · The second one you know from the television. One thick wire in the middl
 
 > 1 C: "2. COAXIAL CABLE: faster and better shielded than twisted pair"
 
-N014 · And the third one is no copper at all. It is a thread of glass, as thin as a hair, and light runs through it. Optical fibre.
+N014 · And in the third one there is no copper at all. It is a thread of glass, as thin as a hair, and light runs through it. Optical fibre.
 
 > 1 C: "3. OPTICAL FIBRE: LIGHT through a thin thread of glass or plastic"
 
@@ -82,7 +82,7 @@ N017 · So it carries the most, it makes the fewest mistakes, and it is hard to 
 
 > 1 C: "HIGHEST bandwidth · very LOW error rate · secure"
 
-N018 · In the paper somebody says, optical fibre is disturbed by electromagnetic interference. That is the wrong sentence.
+N018 · In the paper somebody says, optical fibre is disturbed by electromagnetic interference. That statement is false.
 
 > 1 C: ""Fibre is affected by EMI" ✗"
 
@@ -112,7 +112,7 @@ N024 · Radio waves are omnidirectional, they spread to all sides, like the ligh
 
 > 1 C: "RADIO WAVES: OMNIDIRECTIONAL, in all directions"
 
-N025 · They carry the data on electromagnetic energy. Your mobile phone and the wireless in your house live from that.
+N025 · They carry the data on electromagnetic energy. Your mobile phone and your Wi-Fi at home work that way.
 
 > 1 C: "Electromagnetic energy · Wi-Fi, mobile phone"
 
@@ -120,7 +120,7 @@ N026 · Microwaves are different. They are also radio waves, but very short, and
 
 > 1 C: "MICROWAVE: high frequency radio waves, straight, LINE OF SIGHT"
 
-N027 · From one tower to the next. Each tower must see the other one. On the way the signal is made strong again, and sent on.
+N027 · From one tower to the next. Each tower must see the other one, with a clear line of sight. On the way the signal is made strong again, and sent on.
 
 > 1 C: "Antenna to antenna · AMPLIFIED and RETRANSMITTED at each tower"
 
@@ -148,7 +148,7 @@ N033 · Microwave.
 
 > 1 C: "Microwave: line of sight"
 
-N034 · Long before there were apps, a simple phone could open a small page of the bank. That worked with W-A-P, the Wireless Application Protocol.
+N034 · One older wireless word still comes in the exam. Long before there were apps, a simple phone could open a small page of the bank. That worked with W-A-P, the Wireless Application Protocol.
 
 > 1 C: "WAP = WIRELESS APPLICATION PROTOCOL: internet on early mobile phones"
 
@@ -184,7 +184,7 @@ N041 · Half-duplex.
 
 ## Many on one line
 
-N042 · One more thing, and we go down again. A line costs a lot of money. So you do not leave it to one person.
+N042 · One more thing, before we go down again. How do many people share one line? A line costs a lot of money. So you do not leave it to one person.
 
 > 1 C: "Lines are expensive → share"
 
@@ -250,7 +250,7 @@ N057 · With a satellite dish, a VSAT.
 
 > 1 C: "VSAT"
 
-N058 · Between two towers a new house has been built, twelve floors high. Since then the line is dead. Which kind of wave was that?
+N058 · Between two towers a new building of twelve floors has come up. Since then the line is dead. Which kind of wave was that?
 
 > 1 C: "Q4. Building between the towers → which wave?" · H: 6 s
 

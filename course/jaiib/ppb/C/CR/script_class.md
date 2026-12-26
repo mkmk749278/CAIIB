@@ -86,7 +86,7 @@ N018 · Authentication, and authorisation.
 
 ## The cables
 
-N019 · How does her entry get to the centre? Inside the house, and then outside. Two short names?
+N019 · How does her entry get to the centre? Inside the branch, and then outside. Two short names?
 
 > 1 C: "Inside the house · across the country → networks?" · H: 6 s
 

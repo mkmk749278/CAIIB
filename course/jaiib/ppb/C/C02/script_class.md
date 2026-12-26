@@ -18,13 +18,13 @@ N002 · Each time Keerthana presses a key, one of them blinks. You were asked wh
 
 > 1 C: "Homework: from the branch to the data centre → by which way?"
 
-N003 · It begins here, and it has two parts. A short way inside the house, and a long way outside.
+N003 · It begins here, and it has two parts. A short way inside the branch, and a long way outside.
 
 > 1 C: "Inside the house · outside the house"
 
 ## Inside and outside
 
-N004 · All the computers of our branch are tied together, and to the printer too. That is a network. And because it stays in one house, it is a local one.
+N004 · All the computers of our branch are tied together, and to the printer too. That is a network. And because it stays in one building, it is a local one.
 
 > 1 C: "LAN = LOCAL AREA NETWORK: one branch, one building"
 
@@ -36,7 +36,7 @@ N006 · And why do we do it at all? Because then one printer is enough for eight
 
 > 1 C: "ADVANTAGE: sharing of printers, files, data · one backup"
 
-N007 · It has weak sides too. It ends at the wall. Somebody must look after it. And in a large house it costs money to keep it running.
+N007 · It has disadvantages too. It ends at the wall. Somebody must look after it. And in a large building it costs money to keep it running.
 
 > 1 C: "LIMITS: small area · needs an administrator · upkeep in large buildings"
 
@@ -48,7 +48,7 @@ N009 · For that we cannot pull our own cable across the fields. We rent lines, 
 
 > 1 C: "WAN: LEASED LINES · MPLS · satellite (VSAT) · VPN"
 
-N010 · Between the two there is one for a city. A Metropolitan Area Network.
+N010 · Between the two there is one for a city. A Metropolitan Area Network, M-A-N, MAN.
 
 > 1 C: "MAN = METROPOLITAN AREA NETWORK: one city or campus"
 
@@ -82,7 +82,7 @@ N017 · This is the MAC address. MAC stands for Media Access Control.
 
 > 1 C: "MAC = MEDIA ACCESS CONTROL"
 
-N018 · From the card goes a cable. It looks like a telephone wire, only thicker. Inside there are pairs of copper wires, twisted around each other. That is why it is called twisted pair. The older coaxial cable, a thick one like behind a television, is hardly used in a house any more.
+N018 · From the card goes a cable. It looks like a telephone wire, only thicker. Inside there are pairs of copper wires, twisted around each other. That is why it is called twisted pair. The older coaxial cable, a thick one like behind a television, is hardly used in an office network any more.
 
 > 1 C: "TWISTED PAIR cable, e.g. Cat 5e: the usual LAN cable"
 
@@ -94,11 +94,11 @@ N020 · And if the store room is one hundred and sixty metres away? Then you put
 
 > 1 C: "Longer → something in between"
 
-N021 · The common language in such a house is called Ethernet. It is a technology, a way of speaking. It is not a shape.
+N021 · The common language in a branch network is called Ethernet. It is a technology, a way of speaking. It does not say how the cables are laid.
 
 > 1 C: "ETHERNET = LAN technology / standard, not a topology"
 
-N022 · Must there be a cable at all? No. Printer, computer, even the thermostat on the wall can do it by radio.
+N022 · Must there be a cable at all? No. A printer, a laptop, a phone can do it by radio. That is Wi-Fi.
 
 > 1 C: "WIRELESS: printer, PC, thermostat, all of them"
 
@@ -136,11 +136,11 @@ N030 · You need only the lowest three.
 
 > 1 C: "Layers 1, 2, 3"
 
-N031 · The second one is the switch. He reads the number of the card, the MAC address, and gives the letter only to Gowri.
+N031 · The second one is the switch. It reads the number of the card, the MAC address, and gives the letter only to Gowri.
 
 > 1 C: "SWITCH: reads the MAC ADDRESS, sends ONLY to the right port"
 
-N032 · No crash, and both sides can speak at once. He lives on layer two.
+N032 · No crash, and both sides can speak at once. With a hub, only one can speak at a time. The switch works on layer two, the data link layer.
 
 > 1 C: "SWITCH = LAYER 2, DATA LINK layer · full-duplex"
 
@@ -148,19 +148,19 @@ N033 · So today a branch buys switches, and no hubs.
 
 > 1 C: "In a branch LAN: SWITCH"
 
-N034 · The third one stands at the door to the outside. He does not know Gowri. He knows other networks, and he finds the best way to them. That is the router.
+N034 · The third one stands at the door to the outside. It does not know Gowri. It knows other networks, and it finds the best way to them. That is the router.
 
 > 1 C: "ROUTER: connects DIFFERENT NETWORKS, finds the best path"
 
-N035 · He does not look at the number of the card. He looks at another address, the I-P address. It says in which network somebody lives.
+N035 · It does not look at the number of the card. It looks at another address, the I-P address. It says in which network somebody lives.
 
 > 1 C: "Router reads the IP ADDRESS"
 
-N036 · He lives on layer three, the network layer.
+N036 · It works on layer three, the network layer.
 
 > 1 C: "ROUTER = LAYER 3, NETWORK layer · full-duplex"
 
-N037 · One throws to all. One gives to the right person. One finds the way to another house. In this order, who are they?
+N037 · One throws to all. One gives to the right person. One finds the way to another network. In this order, who are they?
 
 > 1 C: "To all · to one · to another network → names?" · H: 9 s
 
@@ -168,7 +168,7 @@ N038 · Hub, switch, router.
 
 > 1 C: "Hub (1) · switch (2) · router (3)"
 
-N039 · Somebody has written, a hub is more clever and faster than a switch. Is that right?
+N039 · Somebody has written, a hub is cleverer and faster than a switch. Is that right?
 
 > 1 C: ""Hub better than switch" → right?" · H: 4 s
 
@@ -194,7 +194,7 @@ N044 · The next one joins two pieces of the same network. The bridge.
 
 > 1 C: "BRIDGE: joins two parts of ONE network (layer 2)"
 
-N045 · Do not confuse it with the router. A bridge joins two rooms of one house. The router joins two houses.
+N045 · Do not confuse it with the router. A bridge joins two parts of one network. The router joins two different networks.
 
 > 1 C: "Bridge: same network · router: different networks"
 
@@ -206,15 +206,15 @@ N047 · If two networks speak different languages, you need an interpreter. That
 
 > 1 C: "GATEWAY: translates between different protocols"
 
-N048 · And the last one is a guard. It looks at everything that comes in, and throws out what is not allowed. The firewall.
+N048 · And the next one is a guard. It looks at everything that comes in, and throws out what is not allowed. The firewall.
 
 > 1 C: "FIREWALL: checks the traffic, blocks what is not allowed"
 
-N049 · And one thing hides in the paper among them, and does not belong there. The hardware security module, H-S-M. It is a safe for secret keys, not a network device.
+N049 · And one more name hides among them in the exam, and does not belong there. The hardware security module, H-S-M. It is a safe for secret keys, not a network device.
 
 > 1 C: "HSM = HARDWARE SECURITY MODULE: keeps secret keys, NOT a network device"
 
-N050 · And a V-P-N? It is no box that makes signals strong. It is a secret tunnel through the open internet.
+N050 · And a V-P-N, a virtual private network? That is not a box at all. It is a secret tunnel through the open internet.
 
 > 1 C: "VPN = VIRTUAL PRIVATE NETWORK: encrypted tunnel, amplifies nothing"
 
@@ -244,7 +244,7 @@ N056 · The branch can print, and all its computers can see each other. But the 
 
 > 1 C: "Q1. LAN works, no data centre → which box?" · H: 7 s
 
-N057 · On the router. He is the door to the outside.
+N057 · On the router. It is the door to the outside.
 
 > 1 C: "Router / WAN link"
 
@@ -332,7 +332,7 @@ N077 · The switch the MAC address, the router the I-P address.
 
 > 1 C: "MAC · IP"
 
-N078 · Thimmaiah explains it to Gowri, and for once he is right. Inside the house everything goes to one box, and it knows us by our cards. If something must go out, a second box takes it and looks for the way. The old one shouted to everybody. A little like me, he says, before I had a telephone.
+N078 · Thimmaiah, our oldest clerk, explains it to our manager Gowri. Inside the branch everything goes to one box. It knows us by our cards. If something must go out, a second box finds the way. The old one shouted to everybody. A little like me, he says, before I had a telephone.
 
 > 1 M: centre "C02: the network of a branch" · "LAN: one building · MAN: city · WAN: branches and data centre" · "NIC with MAC address · Cat 5e, 100 m · Ethernet = technology" · "Hub: layer 1, to all, half-duplex · switch: layer 2, MAC, to one · router: layer 3, IP, between networks" · "Repeater strengthens · bridge joins parts · modem digital ↔ analog · gateway translates · firewall guards" · "HSM is not a network device"
 
@@ -340,6 +340,6 @@ N079 · All eight cables of our desks run to one box in the middle. Is that the 
 
 > 1 C: "Homework: other shapes → which one is best for a bank?"
 
-N080 · He forgets his screwdriver on Gowri's desk. She puts it into the vault. Found property, she says.
+N080 · Praveen forgets his screwdriver on Gowri's desk. She puts it into the vault. Found property, she says.
 
 > 1 C: "Next: the shapes of a network"

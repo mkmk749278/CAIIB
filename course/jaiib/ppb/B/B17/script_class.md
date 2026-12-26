@@ -1,6 +1,6 @@
 # B17 · "Pay Me in Ninety Days" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 20 of 20 past questions · last two fresh listeners 9/9/9/9 and 8/8/8/9 (clarity, flow, exam, keep watching)
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B17 (kinds of bills, acceptance, dishonour)
 - Syllabus: B13.1, B13.2 (bills of exchange, types of bills).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Jayaraj (makes umbrella ribs), Basamma's supplier in Hubballi. Case: Adola Commercial Bank, Mangrulpir: Seema, Mr Rathod, Nadeem, Ujwala.
@@ -24,7 +24,7 @@ N003 · You were asked what a bank can do for him. It can buy his bill. But befo
 
 ## The paper itself
 
-N004 · You met the bill with Basavaraj and his cotton. One man writes to another: pay so much, on that day. It is an order, in writing, signed, and without any if.
+N004 · You met the bill with Basavaraj and his cotton. One man writes to another: pay so much, on that day. It is an unconditional order, in writing and signed, without any if.
 
 > 1 C: "BILL OF EXCHANGE, Negotiable Instruments Act s. 5: written, UNCONDITIONAL ORDER to pay a certain sum"
 
@@ -96,7 +96,7 @@ N020 · May the factory think about it first? Yes, for forty-eight hours, and ho
 
 > 1 C: "Time to consider: 48 HOURS, without public holidays (s. 63)"
 
-N021 · And what if Jayaraj is kind and gives them a whole week, and asks nobody? Sometimes others have signed the bill before him, and they are liable too. If they did not agree to the extra time, they are free, and need not pay any more. So he should not be too kind.
+N021 · And what if Jayaraj is kind and gives them a whole week, and asks nobody? Sometimes others have signed the bill earlier, when it passed through their hands, and they are liable too. If they did not agree to the extra time, they are free, and need not pay any more. So he should not be too kind.
 
 > 1 C: "More than 48 hours without consent → earlier parties who did not agree are DISCHARGED (s. 83)"
 
@@ -114,7 +114,7 @@ N024 · On the counter lies a bill all alone. No invoice, no paper of the railwa
 
 > 1 C: "CLEAN BILL: no trade or transport documents with it"
 
-N025 · Another one has a whole tail. The invoice, and the lorry receipt or railway receipt, or the bill of lading of a ship. That is a documentary bill.
+N025 · Another one comes with papers attached to it. The invoice, and the lorry receipt or railway receipt, or the bill of lading of a ship. That is a documentary bill.
 
 > 1 C: "DOCUMENTARY BILL: with documents of title / transport documents"
 
@@ -140,7 +140,7 @@ N030 · With acceptance. There the bank has given the papers away for a signatur
 
 ## From here, or from abroad
 
-N031 · The last pair you know from Gokak. A bill made in India, and to be paid here, or written on somebody who lives here, is an inland bill.
+N031 · The last pair you know from Gokak. A bill must be made in India. And it must also be payable in India, or be drawn on somebody who lives in India. Then it is an inland bill.
 
 > 1 C: "INLAND BILL, s. 11: made in India + payable in India OR drawn on a person resident in India"
 
@@ -250,7 +250,7 @@ N056 · Foreign.
 
 ## From memory
 
-N057 · Jayaraj has stopped scratching, so three things. One. After date, after sight: from when do we count?
+N057 · Jayaraj has stopped scratching, so three quick questions. One. After date, after sight: from when do we count?
 
 > 1 C: "Memory 1: after date · after sight?" · H: 7 s
 

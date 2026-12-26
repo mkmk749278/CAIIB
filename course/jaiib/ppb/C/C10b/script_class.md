@@ -132,7 +132,7 @@ N029 · And one pretends to be another sender, like a man with a false beard. Sp
 
 > 1 C: "SPOOFING: false sender, false address"
 
-## The thief in our own house
+## The thief in our own bank
 
 N030 · But not all of them come from outside, says Gowri. Most of the frauds that I have seen were done from one of our own desks.
 
@@ -164,7 +164,7 @@ N036 · Yes, its good name.
 
 ## Before, during, after
 
-N037 · How do you defend a house? Praveen shows three kinds of things.
+N037 · How do you defend a bank? Praveen shows three kinds of things.
 
 > 1 C: "Three kinds of CONTROLS"
 
@@ -200,7 +200,7 @@ N045 · The firewall prevents, the bell detects, the backup corrects.
 
 > 1 C: "Firewall · IDS · backup"
 
-N046 · Camera, scanner, firewall. Which one is no physical security?
+N046 · Camera, scanner, firewall. Which one is not physical security?
 
 > 1 C: "Camera · scanner · firewall → not physical?" · H: 5 s
 

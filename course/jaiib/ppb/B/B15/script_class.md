@@ -1,6 +1,6 @@
 # B15 · "The Man Who Paid for His Friend" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · no past question of its own; 0683 and 1718 are answered here · last two fresh listeners 9/9/9/9 and 9/9.5/9.5/9.5 (clarity, flow, exam, keep watching)
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B15 (the surety: rights, and when he is free)
 - Syllabus: B10.5 to B10.16 (continuing guarantee, discharge, subrogation, co-sureties).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Gurunath (paid for Prahlad), Manohari (surety for her brother's cash credit). Case: Nag Commercial Bank, Umred: Tushar, Bhagwat, Shirin, three brothers.
@@ -28,7 +28,7 @@ N004 · The first right. When a surety has paid everything that he owed, he gets
 
 > 1 C: "SUBROGATION, s. 140: surety who has PAID IN FULL gets all the creditor's rights against the borrower"
 
-N005 · So he can sue Prahlad, and he can take the chain. But only after he has paid all, not after half.
+N005 · So he can sue Prahlad, just as the bank could. But only after he has paid the full amount, not after half.
 
 > 1 C: "Only after full payment of what he guaranteed"
 
@@ -44,7 +44,7 @@ N008 · Then Gurunath would have had to pay one lakh less. Not nothing, only one
 
 > 1 C: "Surety is free to the extent of the VALUE of that security"
 
-N009 · And the third right, the indemnity. The law says, Prahlad has promised to pay him back, even if no paper says so. So he owes him the six lakh. But Gurunath may ask only for what he really had to pay, not for a pointless case in court.
+N009 · And the third right, the indemnity. The law says, Prahlad has promised to pay him back, even if no paper says so. So he owes him the six lakh. But Gurunath may ask only for what he really had to pay. If he fought a pointless case in court, he bears those lawyer's fees himself.
 
 > 1 C: "INDEMNITY, s. 145: borrower owes him what he RIGHTFULLY paid"
 
@@ -120,7 +120,7 @@ N026 · If the account went on, the money that comes in would pay off the old de
 
 > 1 C: "Otherwise new credits wipe out the guaranteed debt"
 
-N027 · And if she dies? The same, by itself. For the future it is over, unless the paper says otherwise. For the old balance her family pays from what she left.
+N027 · And if she dies? Then it ends by itself for the future, without any letter, unless the contract says otherwise. For the old balance her family pays from what she left.
 
 > 1 C: "DEATH, s. 131: ends for the future, unless agreed otherwise · her ESTATE pays the old balance"
 
@@ -134,7 +134,7 @@ N029 · For three lakh.
 
 ## When the bank makes a mistake
 
-N030 · Now the part where banks lose their sureties. There are four doors, and each time the bank itself opens them.
+N030 · Now the part where a bank loses its surety. The law calls it the discharge of the surety. There are four doors, and each time the bank itself opens them.
 
 > 1 C: "DISCHARGE of the surety by the bank's own act"
 
@@ -142,7 +142,7 @@ N031 · Door one. We change the contract, and do not ask her. A higher limit, a 
 
 > 1 C: "1. VARIANCE without consent, s. 133: free as to SUBSEQUENT transactions"
 
-N032 · It does not even matter if the change hurts her.
+N032 · And it does not matter whether the change hurts her or not. She is free.
 
 > 1 C: "Even if not harmful"
 

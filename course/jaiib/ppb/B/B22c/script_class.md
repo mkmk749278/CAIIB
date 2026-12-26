@@ -14,7 +14,7 @@ N001 · Twenty women sit in a circle under a neem tree, half an hour from Hosape
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · This is Lalitamma's group. Each of them has borrowed a little, twenty thousand, thirty thousand, and none of them gave any security. You were asked if there is a rule for how poor one must be.
+N002 · This is Lalitamma's group. Each of them has borrowed a little, twenty thousand, thirty thousand, and none of them gave any security. At home you had to think whether there is a rule for how poor a family must be.
 
 > 1 C: "Homework: loans without security for the poorest → who may get them?"
 
@@ -32,7 +32,7 @@ N005 · Together they may earn up to three lakh rupees a year. In the village an
 
 > 1 C: "Yearly household income up to Rs 3 LAKH, rural and urban"
 
-N006 · In older books there are two numbers, one lakh twenty-five thousand, and two lakh.
+N006 · In older books you find two other limits, one lakh twenty-five thousand, and two lakh. Do not use them.
 
 > 1 C: "Old: Rs 1.25 lakh rural · Rs 2 lakh urban"
 
@@ -58,7 +58,7 @@ N011 · Three thousand. Half is ten thousand, and seven are gone already.
 
 ## The company that only does this
 
-N012 · Some finance companies do mostly this kind of lending. They are called N-B-F-C, M-F-I. M-F-I stands for microfinance institution.
+N012 · Some finance companies do mostly this kind of lending. They are called N-B-F-C, M-F-I. That is a non-banking financial company, microfinance institution.
 
 > 1 C: "NBFC-MFI: NBFC – MICROFINANCE INSTITUTION"
 
@@ -78,7 +78,7 @@ N016 · Lalitamma has a question. The company takes twenty-four per cent interes
 
 > 1 C: "INTEREST: no fixed cap any more (old: margin cap)"
 
-N017 · But the board of the company must fix the price, and it may not be usurious, that is, cruelly high. RBI looks at it.
+N017 · But the board of the company must fix the interest rate, and it may not be usurious, that is, cruelly high. RBI keeps a watch on it.
 
 > 1 C: "BOARD-approved pricing · not USURIOUS · RBI's supervision"
 
@@ -86,7 +86,7 @@ N018 · They lend to groups like this one, and also to a single woman. But they 
 
 > 1 C: "Lend to INDIVIDUALS and groups · NO public deposits"
 
-N019 · There are small banks for the poor too. A Small Finance Bank lends. A Regional Rural Bank lends. And which one may not?
+N019 · Besides these companies, there are small banks that serve the poor. A Small Finance Bank lends. A Regional Rural Bank lends. And which kind of small bank may not lend at all?
 
 > 1 C: "Who does NOT give small loans: Small Finance Bank · Regional Rural Bank · Payments Bank?" · H: 5 s
 
@@ -128,7 +128,7 @@ N028 · We give eighty per cent at ten, and he gives twenty per cent at twenty. 
 
 > 1 C: "80 % at 10 % + 20 % at 20 % → blended rate?" · H: 11 s
 
-N029 · Twelve per cent. Eight from us, and four from him.
+N029 · Twelve per cent. Eighty per cent of ten is eight, from us. Twenty per cent of twenty is four, from him.
 
 > 1 C: "8 + 4 = 12 %"
 
@@ -234,7 +234,7 @@ N053 · Fifteen.
 
 ## From memory
 
-N054 · The blue book is closed, and three things. One. The two rules for a microfinance household?
+N054 · The blue book is closed, and three quick questions. One. The two rules for a microfinance household?
 
 > 1 C: "Memory 1: two rules?" · H: 8 s
 

@@ -218,7 +218,7 @@ N049 · Noorjahan has a loan of thirty lakh. The security is her brother's promi
 
 > 1 C: "Q2. Only a guarantee → secured?" · H: 6 s
 
-N050 · No. A promise is no tangible security.
+N050 · No. A promise is not a tangible security.
 
 > 1 C: "Unsecured"
 

@@ -96,7 +96,7 @@ We use it where nothing may ever fail. Between the great data centres.
 
 And the last one is simple. The head teacher tells it to two teachers, and each one of them tells it to four children. That is a tree.
 
-It is good for a house with many departments. You add a branch to the tree when you need one.
+It is good for an office with many departments. You add a branch to the tree when you need one.
 
 Four children all hold a string to each of the others. One string is cut. Can all still talk to each other? (pause 5 seconds)
 
@@ -132,7 +132,7 @@ And two that you use every day. H-T-T-P brings you a web page. S-M-T-P carries y
 
 In the paper there was a list. T-C-P, B-P-P, S-M-T-P, H-T-T-P. One of them does not exist.
 
-Which of the four is no internet protocol? (pause 5 seconds)
+Which of the four is not an internet protocol? (pause 5 seconds)
 
 B-P-P.
 
@@ -174,7 +174,7 @@ Four. In a simple ring, how does the data run: in one direction, or in both at o
 
 In one direction.
 
-Five. Which one is no topology: star, Ethernet, or bus? (pause 5 seconds)
+Five. Which one is not a topology: star, Ethernet, or bus? (pause 5 seconds)
 
 Ethernet.
 

@@ -124,7 +124,7 @@ N027 · There can never be more than twenty-one million of them.
 
 > 1 C: "Maximum: 21 MILLION bitcoins"
 
-N028 · In our country it is no legal tender. A shop may say no to it, and most of them do.
+N028 · In our country it is not legal tender. A shop may say no to it, and most of them do.
 
 > 1 C: "NOT legal tender in India"
 
@@ -264,7 +264,7 @@ N060 · He asks for a loan, and he offers his bitcoin as money that everybody mu
 
 > 1 C: "Q3. Bitcoin: must everybody accept it?" · H: 5 s
 
-N061 · No. It is no legal tender.
+N061 · No. It is not legal tender.
 
 > 1 C: "Not legal tender"
 
