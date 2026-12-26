@@ -1,6 +1,6 @@
 # C02 · "The Cupboard with the Blinking Lights" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of C02 (LAN, WAN, hub, switch, router and the other devices)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 33 of 33 past questions · last two fresh listeners 8.5 / 8.5 / 8.5 / 8.5 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1.2 (LAN, WAN, networking devices, cables of a LAN).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Praveen (technician). Case: Jamb Commercial Bank, Selu: Komal, Kusum, Aniket.
@@ -98,11 +98,11 @@ N021 · The common language in a branch network is called Ethernet. It is a tech
 
 > 1 C: "ETHERNET = LAN technology / standard, not a topology"
 
-N022 · Must there be a cable at all? No. A printer, a laptop, a phone can do it by radio. That is Wi-Fi.
+N022 · Must there be a cable at all? No. A printer, a laptop, a phone, even a smart thermostat can do it by radio. That is Wi-Fi.
 
 > 1 C: "WIRELESS: printer, PC, thermostat, all of them"
 
-N023 · A new desk stands one hundred and thirty metres from the cupboard. Can one simple Cat five e cable reach it?
+N023 · A new desk stands one hundred and thirty metres from the cupboard. Can a single Cat five e cable reach it?
 
 > 1 C: "130 m, one Cat 5e cable → ?" · H: 5 s
 
@@ -112,7 +112,7 @@ N024 · No. It ends at one hundred metres.
 
 ## Three boxes that look the same
 
-N025 · In the cupboard there are flat boxes with many ports. Three of them look like brothers. In past exams these three have come more than forty times.
+N025 · In the cupboard there are flat boxes with rows of sockets for cables, called ports. Three of these boxes look almost alike. In past exams these three have come more than forty times.
 
 > 1 C: "HUB · SWITCH · ROUTER (asked over 40 times)"
 
@@ -178,7 +178,7 @@ N040 · No, it is the other way round.
 
 ## Five more helpers
 
-N041 · Praveen has a bag with small things, and he lays them on the table. Each one has only one job.
+N041 · Besides these three boxes there are some smaller helpers, and Praveen has a few of them in his bag. Each one has only one job.
 
 > 1 C: "Five more devices"
 
@@ -244,7 +244,7 @@ N056 · The branch can print, and all its computers can see each other. But the 
 
 > 1 C: "Q1. LAN works, no data centre → which box?" · H: 7 s
 
-N057 · On the router. It is the door to the outside.
+N057 · The router. It is the door to the outside.
 
 > 1 C: "Router / WAN link"
 
@@ -336,7 +336,7 @@ N078 · Thimmaiah, our oldest clerk, explains it to our manager Gowri. Inside th
 
 > 1 M: centre "C02: the network of a branch" · "LAN: one building · MAN: city · WAN: branches and data centre" · "NIC with MAC address · Cat 5e, 100 m · Ethernet = technology" · "Hub: layer 1, to all, half-duplex · switch: layer 2, MAC, to one · router: layer 3, IP, between networks" · "Repeater strengthens · bridge joins parts · modem digital ↔ analog · gateway translates · firewall guards" · "HSM is not a network device"
 
-N079 · All eight cables of our desks run to one box in the middle. Is that the only way to do it? We could also hang them all on one long cable, or lay them in a circle.
+N079 · All eight cables of our desks run to one box in the middle. Is that the only way to do it? We could also join them all to one long cable, or link them in a circle.
 
 > 1 C: "Homework: other shapes → which one is best for a bank?"
 
