@@ -4,7 +4,7 @@
  "hold": 6,
  "geminis": {
   "1": {"tag": "GEMINI-1", "to": "HANDOFF_TO"},
-  "2": {"tag": "GEMINI-2", "to": "GEMINI2_TO"},
+  "2": {"tag": "GEMINI-2", "to": "GEMINI2_TO", "box": "Gemini2_Answers"},
   "3": {"tag": "GEMINI-3", "to": "HANDOFF_TO"},
   "4": {"tag": "GEMINI-4", "to": "GEMINI4_TO"},
   "5": {"tag": "GEMINI-5", "to": "GEMINI5_TO"}
