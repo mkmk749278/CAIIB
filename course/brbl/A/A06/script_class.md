@@ -1,6 +1,6 @@
 # A06 · "The Owners' Money: Capital, the Ladder, and the Reserve Fund" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A2.2 — Minimum capital and reserves (s. 11), regulation of capital (s. 12), brokerage (s. 13), dividend (s. 15), reserve fund (s. 17); licensing capital of Universal and Small Finance Banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Varada Commercial Bank, Haveri (Chaitra, Dhanesh).
@@ -176,7 +176,7 @@ N050 · Now I ask for my fourteen people, says Anasuya. We open, we work, and af
 N051 · There are two locks on that door, says Mubina. The first is this. Before you open, you spend money that nobody sees any more. The lawyer for the papers. The commission of the man from Bengaluru. Perhaps you also make a loss in the first year.
 > 5 C: "Lock 1: money spent that nobody can see any more"
 
-N052 · All of this still stands in your books as if it were something that you own. But you cannot touch it, and you cannot sell it. First you write it off, every rupee of it. Only then you may pay a dividend. That is section fifteen.
+N052 · All of this still stands in your books as if it were something that you own. But you cannot touch it, and you cannot sell it. The exam calls these capitalised expenses. First you write them off, every rupee. Only then you may pay a dividend. That is section fifteen.
 > 5 C: "s. 15(1): no dividend until ALL capitalised expenses are written off (preliminary, organisation, share-selling commission, brokerage, losses, anything not represented by tangible assets)"
 
 N053 · Is there anything that need not be written off first? Three things. Government bonds and other approved securities that have lost some value. Other shares and bonds that have lost value. And bad loans.

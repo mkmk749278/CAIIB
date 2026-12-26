@@ -1,6 +1,6 @@
 # B01 · "The Owners' Money: Equity and Internal Accruals" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9.5 / 9.5 · Gemini 3 r2: 8 / 8 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9.5 / 9.5 · Gemini 3 r2: 8 / 8 / 9 / 9; their points mended
 - Syllabus: B1.1, B1.2 — Sources of finance: equity capital; internal accruals.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Hemagiri Pipes, Krishnarajpet (Suma, Iqbal).
@@ -180,7 +180,7 @@ N048 · Dattatreya has been waiting for this. We've only spoken of strangers' mo
 N049 · So three crore stayed here, says Tejas. No, says Dattatreya, more. In our costs there was one crore of depreciation. The machine gets older, so we write it down. But nobody takes this money from the bank.
 > 8 C: "DEPRECIATION ₹1 crore: a cost WITHOUT cash going out"
 
-N050 · So it is still there. Six plus one, minus three. Four crore. We call it internal accrual.
+N050 · So it is still there. Six plus one, minus three. Four crore. We call it internal accrual. The profit we kept, the reserves, the depreciation, and the provisions we made in the books and haven't paid out yet.
 > 8 B: "INTERNAL ACCRUAL = profit after tax + depreciation − dividend = 6 + 1 − 3 = ₹4 crore"
 
 N051 · Now you. Profit after tax nine crore, depreciation three and a half, dividend two and a half. What is the accrual?

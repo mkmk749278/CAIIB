@@ -1,6 +1,6 @@
 # A20 · "Seventy-Two Out of Two Hundred and Forty: Controlling" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 9 / 9 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 9 / 9 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A6.1 to A6.7 — Controlling: nature, importance, limitations, types, process; planning and controlling.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Kodachadri Commercial Bank, Hosanagara (Sharada, Vittal).
@@ -46,6 +46,9 @@ N010 · Somebody watches the figures of the branches and compares them with what
 
 N011 · Controlling.
 > 2 C: "Controlling"
+
+N011a · One old question put a second word beside it. A manager looks outside, at the interest rates and at a new bank across the street. That isn't controlling. It's environmental scanning. Controlling looks at our own results, and corrects them.
+> 2 C: "LOOKING OUTSIDE (rates, rivals, people) = ENVIRONMENTAL SCANNING · OWN RESULTS against the plan = CONTROL"
 
 
 ## Five steps for forty-eight accounts

@@ -27,6 +27,9 @@ N003 · A preference share is a share with a fixed dividend. Ten per cent, for e
 N004 · And for this its owner keeps quiet. He normally has no vote. That's the uncle.
 > 2 C: "Normally NO VOTE"
 
+N004a · In an old paper the American names came. There an ordinary share is called common stock, and the preference share is called preferred stock. If a sentence turns the two round, it's wrong.
+> 1 C: "Equity share = COMMON STOCK · Preference share = PREFERRED STOCK (the paper swaps them)"
+
 N005 · In which way is it like a loan? The fixed rate. And in which way like a share? If there is no profit, nothing must be paid. And nobody can drive the company into bankruptcy for it.
 > 2 C: "Like DEBT: fixed rate · like EQUITY: paid only out of PROFIT, no bankruptcy → HYBRID security"
 
@@ -161,6 +164,9 @@ N043 · Seven by three and a half. Two.
 
 N044 · And don't confuse it with interest cover. There one only looks at the interest, and here also at the principal.
 > 7 C: "INTEREST COVER = EBIT ÷ interest · DSCR also counts PRINCIPAL"
+
+N044a · The officer looks at three more figures. How much of the machine she pays from her own pocket, that's the promoter's margin. How big the loans are against her own money, the debt-equity ratio. And whether the pumps and the hall are worth more than the loan on them, the fixed asset coverage ratio.
+> 7 C: "Also checked: PROMOTER'S MARGIN · DEBT-EQUITY RATIO · FIXED ASSET COVERAGE RATIO (FACR) = fixed assets charged ÷ term loan"
 
 N045 · And how is the rate itself set? If a small or medium firm takes a floating rate, it must be linked to a benchmark outside the bank, such as the repo rate. A large company may still have the bank's own rate, M-C-L-R.
 > 7 C: "FLOATING loans to MICRO, SMALL, MEDIUM firms and retail: EXTERNAL BENCHMARK (repo...) · others: may be MCLR"

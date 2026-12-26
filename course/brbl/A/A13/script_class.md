@@ -59,7 +59,7 @@ N013 · They ask for the figures of both again and again, and the good thing is,
 N014 · Earlier a C-D began at one lakh. And if an option says that commercial paper runs up to three years, it is wrong.
 > 3 C: "Old CD minimum: ₹1 lakh · ✗ CP up to 3 years"
 
-N015 · One exception to remember. The big financial institutions, like NABARD, may give out a C-D as well, but a long one. From one year up to three.
+N015 · So who may give out a C-D? The normal banks, the regional rural banks and the small finance banks. And one exception to remember. The big financial institutions, like NABARD, may give out a C-D as well, but a long one. From one year up to three.
 > 3 C: "CD of all-India financial institutions: 1 to 3 YEARS · banks (commercial, RRB, small finance): 7 days to 1 year"
 
 N016 · Now the extra rules, only for commercial paper. It needs a net worth of one hundred crore. And a rating, at least A three. Not triple A. A three is enough.
@@ -95,10 +95,10 @@ N025 · The first and the third.
 
 ## A bet on something else
 
-N026 · And then there is a paper which has no value of its own. It looks at something else, at the interest rate, or at the dollar or a share. And it is settled only on a later day. That is a derivative.
+N026 · And then there is a paper which has no value of its own. It looks at something else, at the interest rate, or at the dollar or a share. And it is settled only on a later day. That is a derivative, says section forty-five U.
 > 4 C: "DERIVATIVE (s. 45U, RBI Act): settled at a FUTURE date · value derived from interest rate, FX rate, credit rating or index, price of securities"
 
-N027 · Between two private people, such a contract can be a wager, and a court does not help you with a wager. So the RBI Act says, it is valid if at least one of the two is a bank or somebody else under the eye of the RBI.
+N027 · Between two private people, such a contract can be a wager, and a court does not help you with a wager. So the RBI Act says in section forty-five V, it is valid if at least one of the two is a bank or somebody else under the eye of the RBI.
 > 4 C: "s. 45V: valid if at least ONE party is RBI, a scheduled bank or an agency regulated by RBI"
 
 N028 · And who sets the rules for all this, for call money and C-D and derivatives? The RBI, by section forty-five W of the RBI Act. One answer key said, section forty-five M-A of the Banking Regulation Act. Don't believe it.
@@ -188,7 +188,7 @@ N051 · By the middle of July. And the money within ninety days, so by the end o
 N052 · Seethamma has gone, and she is content. But Mubina is not. An insurance is good, she says. It is better if we do not need it. So how do you see early that a bank is standing on thin ice?
 > 8 S: Mubina draws a line under the numbers
 
-N053 · You compare the best capital, tier one, with everything that the bank has lent or promised, its total exposure, without any weighting for risk. This is the leverage ratio. In India, three and a half per cent is enough for a normal bank. For the biggest ones it is four.
+N053 · You compare the best capital, tier one, with everything that the bank has lent or promised, its total exposure, without any weighting for risk. This is the leverage ratio. The world rules of Basel ask for three per cent. In India, three and a half per cent is enough for a normal bank. For the biggest ones it is four.
 > 8 C: "LEVERAGE RATIO = TIER 1 capital ÷ total EXPOSURE · India: 3.5% · D-SIBs: 4% · (world minimum 3%)"
 
 N054 · In corporate finance, the word leverage means something else. You divide all assets by the owners' equity, which is the equity multiplier. Or the debt by the owners' equity. Look at what they give you in the question.
@@ -205,6 +205,9 @@ N057 · And if a bank does slip, the RBI takes it by the hand early. This is pro
 
 N058 · One quick exam point from the reserves side before we move to bank profits: when a bank sorts what it owes, an overdue fixed deposit and an unpaid draft can be claimed any time, so they are demand liabilities, whereas staff security deposits are a time liability.
 > 8 C: "NDTL: overdue FD, outstanding DD = DEMAND · staff security deposit = TIME · refinance from NABARD, SIDBI, NHB, EXIM: not in NDTL · securities pledged under repo: not SLR"
+
+N058a · Two small things are left out of the count. Money that a bank gets from NABARD as refinance is not in it. And a bond that it has given away in a repo does not count for its S-L-R.
+> 8 C: "NOT in NDTL: refinance from NABARD, SIDBI, NHB, EXIM · NOT for SLR: securities given in a REPO"
 
 
 ## May the owners have something?
