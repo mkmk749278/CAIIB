@@ -102,7 +102,7 @@ N022 · Hub, switch, router. They live on the first, second and third layer.
 
 > 1 C: "HUB layer 1 · SWITCH layer 2 · ROUTER layer 3"
 
-N023 · Which shape do most branches have?
+N023 · Which network shape, or topology, do most branches use?
 
 > 1 C: "Topology in bank branches?" · H: 4 s
 
@@ -186,7 +186,7 @@ N042 · Two thousand rupees. And not with a credit card.
 
 ## The cards
 
-N043 · Four cards. Which one must be paid in full on the day of the bill?
+N043 · Among debit, credit, prepaid, and charge cards, which one must be paid in full on the bill date?
 
 > 1 C: "Pay in full on the due date → ?" · H: 4 s
 
@@ -226,7 +226,7 @@ N052 · Three. From January twenty twenty-seven it is five calendar days.
 
 > 1 C: "3 WORKING DAYS (from 1 Jan 2027: 5 calendar days)"
 
-N053 · A failed withdrawal. When must it be back?
+N053 · A failed ATM withdrawal. Within how many days must the money be back?
 
 > 1 C: "Failed ATM withdrawal → back by?" · H: 4 s
 
@@ -286,7 +286,7 @@ N066 · In the United Kingdom.
 
 ## New things
 
-N067 · Now the new things, one after the other. The digital rupee. Whose debt is it, and does it earn interest?
+N067 · Now the new things, one after the other. The digital rupee. Whose liability is it, and does it earn interest?
 
 > 1 C: "e₹: whose liability? interest?" · H: 6 s
 
@@ -384,7 +384,7 @@ N090 · R-T-O, and R-P-O.
 
 > 1 C: "RTO time · RPO data"
 
-N091 · And within how many hours must a bank report an attack to RBI?
+N091 · And within how many hours must a bank report a cyber incident to RBI?
 
 > 1 C: "Cyber incident → RBI within?" · H: 4 s
 
