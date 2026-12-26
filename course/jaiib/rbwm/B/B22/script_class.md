@@ -290,7 +290,7 @@ N066 · Four crore.
 
 > 1 C: "10 % = Rs 4 crore"
 
-N067 · Home loans for two hundred and forty months, also forty crore.
+N067 · Home loans for two hundred and forty months, also forty crore. How much here?
 
 > 1 C: "Home loans, 240 months, Rs 40 crore → keeps?" · H: 9 s
 
@@ -332,7 +332,7 @@ N076 · Fifty lakh. Five per cent.
 
 > 1 C: "5 % = Rs 50 lakh"
 
-N077 · The second, eight crore, for thirty months.
+N077 · The second, eight crore, for thirty months. How much of this one?
 
 > 1 C: "Q2. Rs 8 crore, 30 months → keeps?" · H: 10 s
 
@@ -340,7 +340,7 @@ N078 · Eighty lakh. Ten per cent.
 
 > 1 C: "10 % = Rs 80 lakh"
 
-N079 · The third, two crore, for twenty months, everything payable at the end.
+N079 · The third, two crore, for twenty months, everything payable at the end. And here?
 
 > 1 C: "Q3. Rs 2 crore, 20 months, one payment at the end → keeps?" · H: 10 s
 

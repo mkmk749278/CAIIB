@@ -230,7 +230,7 @@ N052 · Now some practice. In Navalgund, Aishwarya of Bennihalla Commercial Bank
 
 > 1 C: "Case: Bennihalla Commercial Bank, Navalgund · Aishwarya"
 
-N053 · A shop, eleven lakh due out of twenty.
+N053 · A shop, eleven lakh due out of twenty. Yes or no?
 
 > 1 C: "Q1. Shop, 11 of 20 lakh due → ?" · H: 6 s
 
@@ -238,7 +238,7 @@ N054 · Yes.
 
 > 1 C: "Yes"
 
-N055 · A field of chillies, six lakh due out of seven.
+N055 · A field of chillies, six lakh due out of seven. What about this one?
 
 > 1 C: "Q2. Chilli field → ?" · H: 5 s
 
@@ -246,7 +246,7 @@ N056 · No. Farm land.
 
 > 1 C: "No"
 
-N057 · A small shed, ninety thousand due.
+N057 · A small shed, ninety thousand due. And this?
 
 > 1 C: "Q3. Shed, Rs 90,000 → ?" · H: 6 s
 
@@ -254,7 +254,7 @@ N058 · No. It is not above one lakh.
 
 > 1 C: "No: not above Rs 1 lakh"
 
-N059 · A house, one lakh fifty thousand due out of fifteen lakh. And Mr Mascarenhas, the manager, already has the padlock in his hand.
+N059 · A house, one lakh fifty thousand due out of fifteen lakh. And Mr Mascarenhas, the manager, already has the padlock in his hand. May he go?
 
 > 1 C: "Q4. House, 1.50 of 15 lakh due → ?" · H: 9 s
 

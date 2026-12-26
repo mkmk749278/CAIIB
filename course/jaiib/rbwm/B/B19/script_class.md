@@ -274,7 +274,7 @@ N062 · Not until the complaint is settled.
 
 > 1 C: "No"
 
-N063 · An agent has written to a borrower's sister.
+N063 · An agent has written to a borrower's sister. May he?
 
 > 1 C: "Q3. Message to the sister → ?" · H: 5 s
 

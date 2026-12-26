@@ -260,7 +260,7 @@ N059 · Computers for the banks.
 
 > 1 C: "Bank computerisation"
 
-N060 · A visitor asks what the earliest bank technology in the world was, among card, cash machine and internet.
+N060 · A visitor asks what the earliest bank technology in the world was, among card, cash machine and internet. What was it?
 
 > 1 C: "Q3. Earliest: card, ATM, internet?" · H: 5 s
 

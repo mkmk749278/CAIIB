@@ -242,7 +242,7 @@ N055 · S-M-A zero.
 
 > 1 C: "SMA-0"
 
-N056 · The second has an overdraft that has stood above its limit for fifty days.
+N056 · The second has an overdraft that has stood above its limit for fifty days. Which mark here?
 
 > 1 C: "Q2. Overdraft above the limit for 50 days → ?" · H: 6 s
 
