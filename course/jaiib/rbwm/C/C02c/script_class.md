@@ -334,4 +334,4 @@ N076 · And at night somebody writes to Zubeida, your account is blocked, press 
 
 N077 · The goat now lies in front of the flour mill. There it is even cooler.
 
-> 1 C: "Next: mobile and internet banking"
+> 1 C: "Next: when money is stolen"
