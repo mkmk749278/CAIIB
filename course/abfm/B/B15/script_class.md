@@ -1,6 +1,6 @@
 # B15 · "If One Number Is Wrong: Sensitivity and Scenarios" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/9/9/9; r2 Gemini 4 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini 3 r4: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: B5.1 to B5.3 — Risk in capital budgeting; sensitivity analysis; scenario analysis.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Pump line as in B07 to B09: outlay ₹10 crore, sales ₹8 crore, cash costs ₹4.6 crore (variable 4.0, fixed 0.6), cash flow 3, 3, 3, 3, 4; 12 %; NPV ₹1.38 crore. Case: Ettinabhuja Lamps, Mudigere (Nagma, Cyrus).
@@ -47,16 +47,16 @@ N009 · Risk means that what comes may be far away from what one expected. How f
 N010 · Two projects. The first brings fifty lakh on average, and it swings by twenty. The second brings two hundred, and it swings by sixty. Which one is riskier? Don't say sixty too fast.
 > 3 C: "A: expected 50, SD 20 · B: expected 200, SD 60 → riskier?" · H: 10 s
 
-N011 · The first. Twenty of fifty is zero point four. Sixty of two hundred is only zero point three.
+N011 · The first. Twenty divided by fifty is zero point four. Sixty divided by two hundred is only zero point three.
 > 3 B: "A: 20 ÷ 50 = 0.40 · B: 60 ÷ 200 = 0.30"
 
-N012 · Swing per rupee that one expects. That is the coefficient of variation. One needs it whenever two projects are of different size.
+N012 · That's the swing per rupee of expected return—called the coefficient of variation. You use it whenever two projects are of different sizes.
 > 3 C: "COEFFICIENT OF VARIATION = SD ÷ EXPECTED value · for projects of DIFFERENT size · lower = less risk"
 
-N013 · And one can look at the same risk through three windows. The project by itself, that is stand-alone risk. Then what it does to the whole firm, corporate risk. And what it does to a shareholder who has fifty other shares as well, that is market risk.
+N013 · And one can look at the same risk through three windows. The project by itself, that is stand-alone risk. Then what it does to the whole firm, corporate risk. And what it adds to an investor's whole well-mixed portfolio, that is market risk.
 > 3 C: "STAND-ALONE risk · CORPORATE (within-firm) risk · MARKET (beta) risk"
 
-N014 · Which window counts for the shareholder with fifty shares?
+N014 · Now somebody holds fifty other shares besides this one. Which window counts for them?
 > 3 C: "Well-diversified shareholder → which risk?" · H: 5 s
 
 N015 · The third. Market risk.
@@ -89,7 +89,7 @@ N022 · Second finger, the number of pumps. Ten per cent fewer. But then one nee
 N023 · Plus thirty lakh. It still stands.
 > 4 B: "1.38 − 1.08 = +₹0.30 crore"
 
-N024 · Third finger. The machine costs ten per cent more, that's another ninety-five lakh. What's left now?
+N024 · Third finger. Suppose the machine costs ten per cent more, an extra ninety-five lakh paid upfront today—so no five-year factor needed. Subtract that straight from one crore thirty-eight: what's left now?
 > 4 C: "Machine +10%: 0.95 more (tax saving left out) → NPV = ?" · H: 8 s
 
 N025 · Plus forty-three lakh.
@@ -110,11 +110,11 @@ N028 · And you can also draw it, each number as a line on a graph. It looks lik
 N029 · Now turn the question round. How much may the price fall until nothing is left?
 > 5 C: "Maximum fall until NPV = 0?"
 
-N030 · Take what the project earns, one point three eight. And divide it by what the whole sales are worth today, after tax. Eight, times zero point seven five, times three point six zero five. That is twenty-one point six three.
+N030 · Take what the project earns, one point three eight. And divide it by what the whole sales are worth today, after tax. This time we take the five-year factor exactly, three point six zero five, and not the rounded three point six. Eight, times zero point seven five, times three point six zero five. That is twenty-one point six three.
 > 5 C: "SENSITIVITY % = NPV ÷ PRESENT VALUE of that variable · 8 × 0.75 × 3.605 = 21.63"
 
-N031 · How many per cent is that?
-> 5 C: "1.38 ÷ 21.63 = ?" · H: 11 s
+N031 · So one point three eight out of twenty-one point six three. How many per cent is that?
+> 5 C: "1.38 ÷ 21.63 = ?" · H: 16 s
 
 N032 · Six point four per cent. That's all.
 > 5 B: "1.38 ÷ 21.63 × 100 = 6.4%"
@@ -137,10 +137,10 @@ N036 · Nineteen. A hundred and ten, minus sixty-six, minus twenty-five. The fix
 N037 · Tejas has a doubt. If the price falls, don't they usually sell fewer as well, because times are bad?
 > 6 S: two fingers on the same sheet
 
-N038 · That's the weak point. In life the numbers move together. And sensitivity analysis also doesn't say how probable something is. And not whether one should do it or leave it.
+N038 · That's the weak point. In life the numbers move together. Sensitivity analysis also doesn't tell you how likely a change is, or whether you should go ahead with the project.
 > 6 C: "SENSITIVITY, limits: ignores CORRELATION · no PROBABILITIES · no accept / reject RULE"
 
-N039 · So one takes the whole hand. A bad year, in which the price falls, and also the number of pumps. And a good year in which both rise. This is scenario analysis.
+N039 · So now we use the whole hand. A bad year, in which the price falls, and also the number of pumps. And a good year in which both rise. This is scenario analysis.
 > 6 C: "SCENARIO ANALYSIS: SEVERAL linked variables change TOGETHER"
 
 N040 · Three pictures are usual. The good one, the normal one, the bad one.
@@ -177,7 +177,7 @@ N049 · And how much does it swing? How far is each picture away from one point 
 > 7 B: "4.8 − 1.5 = 3.3 · 1.4 − 1.5 = −0.1 · −1.6 − 1.5 = −3.1"
 
 N050 · Each multiplied by itself, then by its chance, then added. That's the variance, five point one three. And now take the square root. What do you get?
-> 7 C: "0.25 × 10.89 + 0.50 × 0.01 + 0.25 × 9.61 = 5.13 → √ = ?" · H: 10 s
+> 7 C: "0.25 × 10.89 + 0.50 × 0.01 + 0.25 × 9.61 = 5.13 → √ = ?" · H: 14 s
 
 N051 · Two point two six.
 > 7 B: "√5.13 = 2.26 = STANDARD DEVIATION"

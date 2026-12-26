@@ -1,6 +1,6 @@
-# D20 · "Which Paper Has a Leaf?" · CLASS EDITION (r1, with cue sheet)
+# D20 · "Which Paper Has a Leaf?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 8 / 9 / 8 · Gemini 3 r3: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D6.2 — green finance: instruments, green bonds, Masala bonds, benefits and costs.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -66,7 +66,7 @@ N015 · A bank raises five hundred crore with green bonds. Three hundred fifty g
 N016 · No. A hundred fifty crore stay in the box, until there's another green project.
 > 3 C: "✗ ₹150 crore waits for ELIGIBLE green projects"
 
-N017 · And who sells such papers? Companies. Banks. States and cities. Which one of these isn't there: a company, a bank, a town, a private person?
+N017 · And who sells such papers? Companies. Banks. States and cities. Which one of these cannot issue a green bond: a company, a bank, a city, or a private individual?
 > 3 C: "ISSUERS: companies · banks, development banks · governments, cities → not = PRIVATE PERSON ?" · H: 5 s
 
 N018 · The private person.
@@ -120,7 +120,7 @@ N031 · The second is the green revenue bond. It's paid back from fees. A city s
 N032 · The third is the green project bond. It hangs on one single project. A solar park, and if this one park earns nothing, the investor bears the loss.
 > 5 C: "3 GREEN PROJECT bond: paid from ONE project's income, its risk is yours"
 
-N033 · The fourth is the asset-backed one. Behind it stand certain things and what they earn, solar panels, or loans for electric cars. Now you. If these bonds aren't paid, investors can take the solar farm itself. Which of the four is it?
+N033 · The fourth is the asset-backed one. Behind it stand things that already exist, and the money they bring in, like a pool of solar panels, or of loans for electric cars. Now you. If these bonds aren't paid, investors can take the solar farm itself. Which of the four is it?
 > 5 C: "4 SECURED / ASSET-BACKED green bond · not paid → investors take the SOLAR FARM = ?" · H: 6 s
 
 N034 · The asset-backed one. In the exam it said, backed by the assets and the income of a solar farm. That came three times.
@@ -171,21 +171,21 @@ N046 · So in the exam it says, bonds for renewable energy in which the investor
 N047 · Green Masala bonds.
 > 7 C: "GREEN MASALA BONDS"
 
-N048 · And one short form was asked in full. S-E-C-I, the government company that puts out tenders for solar power. That's the Solar Energy Corporation of India. The trap in the options is the word securities.
+N048 · Before we look at the costs and benefits, one quick full form that showed up in the exam: S-E-C-I, the government body that floats solar power tenders. That's the Solar Energy Corporation of India. The trap in the options is the word securities.
 > 7 C: "SECI = SOLAR ENERGY CORPORATION OF INDIA · ✗ Securities"
 
 ## What does the leaf cost?
 
-N050 · Is it worth it? There's a small present. Because many want to buy green papers, they're content with a bit less interest. This little bit's been given a name, green and premium stuck together.
+N050 · So is the extra paperwork worth it? For the borrower, there's a small interest-rate bonus. Because many want to buy green papers, they're content with a bit less interest. This little bit's been given a name, green and premium stuck together.
 > 8 C: "lower interest on a green bond = ? ( green + premium )" · H: 4 s
 
-N051 · Greenium. And who's pleased about it, the one who sells the paper, or the one who buys it?
+N051 · Greenium. And who benefits from greenium—the issuer who sells the bond, or the investor who buys it?
 > 8 C: "GREENIUM helps: ISSUER or INVESTOR?" · H: 5 s
 
 N052 · The one who sells it. He pays less. The buyer gets a little less, and a good conscience with it.
 > 8 C: "the ISSUER"
 
-N053 · And there's a gain that you don't see in the accounts. The firm shows that it means it. New buyers come who only want such papers.
+N053 · And there's a gain that you don't see in the accounts. The company builds real credibility with sustainability-focused investors. New buyers come who only want such papers.
 > 8 C: "+ REPUTATION: shows real commitment · + new ESG investors · + long-term money"
 
 N054 · And the green label costs money. Somebody has to check, somebody has to give a stamp, every year somebody has to report. That's the disadvantage that the exam asks for.

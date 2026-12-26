@@ -30,7 +30,7 @@ N005 · Today the machine gets hands and legs. First, how it keeps itself in ord
 
 ## The man at the helm
 
-N006 · The dryer should always have fifty-five degrees. How does it do that? A small sensor measures. It compares, fifty-two, too cold. The heating goes up. It measures again.
+N006 · The dryer should always stay at fifty-five degrees. How does it do that? A small sensor measures. It compares, fifty-two, too cold. The heating goes up. It measures again.
 > 2 C: "SENSOR measures → COMPARES with 55° → CONTROLLER → heater up or down → measures again"
 
 N007 · That's a loop. It goes round and round. In the old kitchen in the canteen there's a toaster. It heats for two minutes, whatever happens. Does it look at the bread?
@@ -105,7 +105,7 @@ N028 · There are five kinds, each a little cleverer. The first one only sees th
 N029 · The second one remembers. A child ran behind the parked bus. I can't see it any more, but it's still there. A model-based agent.
 > 3 C: "2 MODEL-BASED: keeps a picture of what it can't see now"
 
-N030 · The third has a goal. Get to the market. Arrived or not arrived. A goal-based agent. The fourth weighs up. Fast, but dangerous, or slower and safe? It gives every way a mark. A utility-based agent.
+N030 · The third has a goal. Get to the market. Arrived or not arrived. A goal-based agent. The fourth weighs up. Fast, but dangerous, or slower and safe? It gives every route a score. A utility-based agent.
 > 3 C: "3 GOAL-BASED: reached or not · 4 UTILITY-BASED: how GOOD is each way?"
 
 N031 · And the fifth gets better from its own mistakes. What would you call that one?
@@ -114,7 +114,7 @@ N031 · And the fifth gets better from its own mistakes. What would you call tha
 N032 · A learning agent.
 > 3 C: "5 LEARNING AGENT"
 
-N033 · A car knows two ways to the station. Both arrive. It takes the one with fewer holes, although it's four minutes longer. Which kind?
+N033 · A car knows two ways to the station. Both arrive. It takes the one with fewer potholes, although it is four minutes longer. Which kind?
 > 3 C: "2 ways both arrive · takes the smoother one → kind ?" · H: 6 s
 
 N034 · It weighs up. Utility-based. For goal-based both would've been equally good.
@@ -153,10 +153,10 @@ N043 · How many ways can such an arm move? Hold your hand in the air. Forwards 
 N044 · Six. That's called six degrees of freedom.
 > 4 C: "6 DEGREES OF FREEDOM"
 
-N045 · If you know all the angles of the joints, you can easily work out where the hand is. The other way round it's hard. The onion lies there, so how do the joints have to stand? There are many answers, or none at all.
+N045 · If you know all the angles of the joints, you can easily work out where the hand is. The other way round it's hard. The onion lies there, so at what angles should the joints be set? There are many answers, or none at all.
 > 4 C: "angles → hand position = FORWARD, easy · position → angles = INVERSE KINEMATICS, hard"
 
-N046 · Next the machine should drive through the store alone. It's never been there. It has to draw a map, and at the same time know where it is on the map. Like you in a strange town at night. That's called SLAM.
+N046 · Next the machine should drive through the store alone. It's never been there. It has to draw a map, and at the same time know where it is on the map. Like you in a strange town at night. That is called SLAM—simultaneous localisation and mapping.
 > 4 C: "SLAM: SIMULTANEOUS LOCALISATION and MAPPING · build the map and find yourself on it, at the same time"
 
 N047 · And there are machines that work right beside people, without a cage. If they touch you, they stop at once. Collaborative robots. In short?
@@ -177,10 +177,10 @@ N050 · Kabir says, Swathi's bank has robots too, doesn't it? I read that, they'
 N051 · Nowhere. They're programs. They copy numbers from one screen to the next, check K-Y-C papers, compare accounts. Robotic process automation, R-P-A.
 > 5 C: "ROBOTIC PROCESS AUTOMATION ( RPA ): SOFTWARE that repeats rule-based office steps"
 
-N052 · Does such a program learn?
+N052 · Does such a program learn, or does it only follow its rules?
 > 5 C: "RPA learns by itself?" · H: 4 s
 
-N053 · No. It follows its rules, click by click. If a button moves two centimetres, it's lost.
+N053 · It only follows its rules, click by click. If a button moves two centimetres, it's lost.
 > 5 C: "✗ fixed rules"
 
 N054 · Only when you give it something that learns does it become clever. Hands and brain. Then it's called intelligent automation.

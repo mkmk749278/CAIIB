@@ -1,6 +1,6 @@
-# D24 · "Five Months Left" · CLASS EDITION (r1, with cue sheet)
+# D24 · "Five Months Left" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 9 / 8.5 / 9; their points mended
 - Syllabus: D7.3, D7.7 — formation and timeline of a SPAC; steps in the process.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); Mr. Whitcombe, sponsor of a SPAC (he); see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · Whoever knows the calendar of a SPAC knows how strong the other one is. 
 
 ## The birth
 
-N004 · In the first two months the company's only founded. The sponsor buys his cheap shares. And there has to be a paper that says who has what rights and what the company's for. A kind of birth certificate.
+N004 · In the first two months, the SPAC is simply formed and registered. The sponsor buys his cheap shares. And there has to be a paper that says who has what rights and what the company's for. A kind of birth certificate.
 > 2 C: "MONTHS 0 to 2: FORMATION · sponsor takes FOUNDER SHARES"
 
 N005 · What do you call this paper in America? The contract with the bank? The advertising paper? Or the certificate of incorporation?
@@ -51,7 +51,7 @@ N010 · Months two to four. He travels round and doesn't talk about a product, b
 N011 · With himself. With the firms that he's bought before.
 > 3 C: "the SPONSOR'S record"
 
-N012 · The money comes in, and on the same day it goes into the locked account. All of it. The sponsor pays for lawyers and flights out of his own pocket.
+N012 · The money comes in, and on the very same day all of it goes into a locked escrow or trust account. The sponsor pays for lawyers and flights out of his own pocket.
 > 3 C: "100% of the IPO money → TRUST / ESCROW account · costs: the sponsor's own money"
 
 N013 · So what are the two important steps after it's been founded? Collect the money and lock it away. And then?
@@ -66,7 +66,7 @@ N015 · In GIFT City there are numbers for the listing. It must collect at least
 N016 · No. For large investors.
 > 3 C: "✗ large investors only"
 
-N017 · The sale's open for at least one working day, and for ten at most. And from the moment the authority's given its answer, he has a year to begin.
+N017 · The sale's open for at least one working day, and for ten at most. And once I-F-S-C-A gives its approval, he has one year to launch the issue.
 > 3 C: "open 1 to 10 WORKING DAYS · offer within 12 MONTHS of the authority's observations · allotment and refunds in 8 working days"
 
 N018 · How much at least from one buyer? How long's it open at most?
@@ -81,7 +81,7 @@ N019 · A hundred thousand dollars. Ten working days.
 N020 · And now the long part begins. From the fourth month on he looks. He looks at fifty firms, signs that he'll keep quiet, checks accounts. Then he writes a letter of intent to one of them. Is that already binding?
 > 4 C: "MONTHS 4 to 18: SEARCH · due diligence · LETTER OF INTENT → binding?" · H: 5 s
 
-N021 · Not yet. Only the merger agreement's binding. Before that, he quickly fetches large investors who put in fresh money. You know them, private money in a public company.
+N021 · Not yet. Only the merger agreement's binding. Before that, he brings in large institutional investors for fresh cash—that's PIPE funding, Private Investment in Public Equity.
 > 4 C: "LETTER OF INTENT: not binding · then PIPE investors · then the binding MERGER AGREEMENT"
 
 N022 · Mr. Whitcombe's in month nineteen. Where should he be by now?
@@ -108,13 +108,13 @@ N027 · Wrong. One year's too short.
 N028 · Months eighteen to twenty-four. The deal's announced. The authority reads the papers. The shareholders must have at least twenty days to look at everything. That's a new rule in America.
 > 5 C: "MONTHS 18 to 24: announcement → regulator reads → papers with holders ≥ 20 DAYS ( US rule 2024 )"
 
-N029 · Then they vote. And everybody decides whether to stay or take his money. And if it's gone well, the firms join, and the empty company takes on the name of the full one. What's this step called? The shell takes off its shell.
+N029 · Then they vote. And everybody decides whether to stay or take his money. And if it's gone well, the firms join, and the empty company takes on the name of the full one. What's this step called? The empty shell merges into the real operating business.
 > 5 C: "VOTE + REDEMPTION → MERGER closes → new name = ?-SPAC" · H: 4 s
 
 N030 · De-SPAC. The money from the box now flows to the firm.
 > 5 C: "DE-SPAC: trust money + PIPE money → the company"
 
-N031 · In America, within four working days, it has to file a large paper with everything that an ordinary listing would've shown. And in GIFT City it has a hundred eighty days to fulfil all the rules of a normal listed company.
+N031 · In America, within four working days, it has to submit a detailed disclosure filing covering everything an ordinary IPO would have shown. And in GIFT City it has a hundred eighty days to fulfil all the rules of a normal listed company.
 > 5 C: "US: "Super 8-K" within 4 business days · GIFT CITY: full listing conditions within 180 DAYS"
 
 N032 · May the sponsor sell on the same day? No. He has to wait for a year. In GIFT City that's also true for the new bosses and the large owners.
@@ -202,7 +202,7 @@ N056 · Fifty million dollars.
 > 8 C: "50 MILLION DOLLARS"
 
 N057 · Three. A letter of intent, binding or not?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N058 · Not.
 > 8 C: "NOT binding"
@@ -214,13 +214,13 @@ N060 · At least twenty days.
 > 8 C: "≥ 20 DAYS"
 
 N061 · Five. The joining, what's it called?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N062 · De-SPAC.
 > 8 C: "DE-SPAC"
 
 N063 · Six. If it fails, what comes back besides the money?
-> 8 C: "Q6. = ?" · H: 3 s
+> 8 C: "Q6. = ?" · H: 4 s
 
 N064 · The interest.
 > 8 C: "INTEREST"

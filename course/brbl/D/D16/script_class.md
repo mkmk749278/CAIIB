@@ -42,7 +42,7 @@ N008 · The separate legal entity.
 N009 · And now back to Raghu. If his biscuit company goes under, may the bank take Amma's house?
 > 2 C: "RAGHU's company fails → his mother's HOUSE?" · H: 4 s
 
-N010 · No. Unless she's signed as a guarantor. A guarantee is a contract of its own, and then she's promised herself.
+N010 · No. Unless she's signed as a guarantor. A guarantee is a separate contract, where she has bound herself personally.
 > 2 C: "✗ unless she signed a GUARANTEE"
 
 
@@ -105,13 +105,13 @@ N027 · Your bank's a company, too. Now the Companies Act says one thing and the
 N028 · The banking one.
 > 4 C: "BANKING REGULATION ACT, 1949"
 
-N029 · It's the same with insurance and electricity. Their own Act goes first.
+N029 · It's the same with insurance and electricity. Their special Act prevails.
 > 4 C: "also INSURANCE, ELECTRICITY, special-Act companies: own Act first"
 
 N030 · There's a wider word, body corporate. It takes in foreign companies as well. One's expressly left out. Your old friend, the co-operative society.
 > 4 C: "BODY CORPORATE: + FOREIGN companies · ✗ registered CO-OPERATIVE SOCIETY"
 
-N031 · Members. Who's one? Whoever signed at the start. Whoever asked in writing and stands in the register. And whoever has his shares in the depository, in electronic form.
+N031 · Members. Who's one? Whoever signed at the start. Whoever agreed in writing and has his name entered in the register. And whoever has his shares in the depository, in electronic form.
 > 4 C: "MEMBER = signed the MEMORANDUM · or agreed in writing + in the REGISTER · or beneficial owner in a DEPOSITORY"
 
 
@@ -138,13 +138,13 @@ N038 · A husband and wife hold a share together. One or two?
 N039 · One.
 > 5 C: "1"
 
-N040 · And the crowd that trades together without registering? How many people may it have at the most today?
+N040 · And what about an unregistered association of people doing business together? It has a limit, too, and old books say twenty. How many people may it have at the most today, twenty or fifty?
 > 5 C: "unregistered PARTNERSHIP: at most ?" · H: 4 s
 
 N041 · Fifty. A hundred's the ceiling.
 > 5 C: "50 · ceiling 100"
 
-N042 · A public company needs seven members. Say two leave, and only five are left. They know it, and they go on for more than six months. What's the danger for those five?
+N042 · A public company needs seven members. Say two leave, and only five are left. They know it, and they go on for more than six months. Does only the company pay the new debts, or do those five have to pay as well?
 > 5 C: "PUBLIC, 7 → 5 members, they know it, go on beyond 6 MONTHS → ?" · H: 5 s
 
 N043 · Then those who know it are liable themselves for the debts after those six months.
@@ -210,7 +210,7 @@ N060 · Firm.
 
 ## Who pulls the strings?
 
-N061 · The ones who start a company and hold the strings are called promoters. Does the Companies Act say how many per cent they must hold at least?
+N061 · The ones who start a company and hold the strings are called promoters. Does the Companies Act set a minimum percentage that promoters must hold?
 > 8 C: "PROMOTER: named so, or CONTROLS it · minimum share under the COMPANIES ACT = ?" · H: 4 s
 
 N062 · No. It gives no number at all.

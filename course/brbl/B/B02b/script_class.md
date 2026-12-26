@@ -1,6 +1,6 @@
 # B02b · "Five Crore and No Answer: Closer Checks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/8.5/9/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 8.5 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8.5 / 9 / 9.5 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: B1.5, B1.6 — PMLA: enhanced due diligence; the Maintenance of Records Rules, 2005; information sharing.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Kaup Lighthouse Bank, Kaup (Savita, Naveen).
@@ -32,7 +32,7 @@ N005 · There are four kinds. Cash, paid in or taken out, above a certain sum. F
 N006 · Imports or money sent abroad, if the value is high. And whatever else the Government names.
 > 2 C: "(c) HIGH-VALUE import or remittance · (d) any other class PRESCRIBED"
 
-N007 · The exam always hides the same wrong word in it. A low-value remittance. That isn't one. Only high ones are.
+N007 · In the exam options, they always hide the same wrong choice: a low-value remittance. That isn't one. Only high ones are.
 > 2 C: "✗ LOW-value import or remittance"
 
 N008 · Somebody pays in cash above the sum. Somebody changes dollars above the sum. Somebody sends nine thousand rupees to his sister in Nepal. Which of the three isn't a specified transaction?
@@ -56,7 +56,7 @@ N012 · First, it looks once more at who he is. Then behind him. Who owns the fi
 N013 · Third, it writes down what the whole thing is for, and what the two sides have to do with each other.
 > 3 C: "3 RECORD the PURPOSE and the intended RELATIONSHIP between the parties"
 
-N014 · And if he doesn't play along? Then the rule is short. The bank shall not allow the transaction.
+N014 · And if he refuses to cooperate? Then the rule is strict: the bank shall not allow the transaction.
 > 3 C: "Client fails → the bank SHALL NOT ALLOW the transaction"
 
 N015 · And if he does answer, but it still smells? Then you look more closely in future.
@@ -113,7 +113,7 @@ N029 · Money may come in, but nothing goes out. That's a debit hold. And at onc
 N030 · The customer has seven days to explain. Then the bank has seven days to decide.
 > 5 C: "Customer: 7 calendar DAYS to explain · bank: 7 calendar DAYS to decide"
 
-N031 · If the police were told, one waits for thirty days. If no order has come by then, and the bank is satisfied, the hold falls on the thirty-first day.
+N031 · If the police were informed, the bank waits for thirty days. If no order has come by then, and the bank is satisfied, the hold is lifted on the thirty-first day.
 > 5 C: "Reported to POLICE: no direction in 30 days + bank satisfied → hold removed on the 31st DAY"
 
 N032 · Seven, seven, thirty. The bank itself has been told everything on day four. Who has to move now?
@@ -134,7 +134,7 @@ N035 · In force since the same day as the Act, the first of July two thousand a
 N036 · If a bank belongs to a group, the whole group needs one programme against money laundering, and may share what it has noticed. But again so that no customer gets wind of it.
 > 6 C: "GROUP-WIDE anti-money-laundering programme · information sharing · no tipping off"
 
-N037 · And if the Director of F-I-U has ordered the bank to report on its improvement, this report is due every month, on the tenth of the next.
+N037 · And if the Director of F-I-U has ordered the bank to submit a monthly progress report on its compliance improvements, it is due by the tenth of the following month.
 > 6 C: "Compliance report ordered under s. 13: monthly, by the 10TH of the next month"
 
 N038 · Rules must be laid before Parliament, for thirty days.
@@ -152,7 +152,7 @@ N040 · If F-I-U sees something that breaks another law, tax for instance, it mu
 N041 · And a committee of several ministries sees to it that they all speak with each other.
 > 7 C: "s. 72A: INTER-MINISTERIAL CO-ORDINATION COMMITTEE"
 
-N042 · And whoever isn't content with a decision goes to the Appellate Tribunal. It is the one under the smugglers' Act, SAFEMA. P-M-L-A no longer has one of its own.
+N042 · And anyone aggrieved by an order under the Act can appeal to the Appellate Tribunal. It is the one under the smugglers' Act, SAFEMA. P-M-L-A no longer has one of its own.
 > 7 C: "APPELLATE TRIBUNAL: the one under SAFEMA"
 
 
@@ -240,7 +240,7 @@ N067 · From the first of July twenty twenty-seven.
 ## One answer for five cases
 
 N068 · Turn the phone face down. A customer won't say where the money comes from. Which question do you ask yourself first, and what then?
-> 10 C: "No source explained → first question? then?" · H: 14 s
+> 10 C: "No source explained → first question? then?" · H: 18 s
 
 N069 · Is it a specified transaction? If yes, it isn't carried out. If no, I write it down, give it to the principal officer, and say nothing.
 > 10 M: "s. 12AA: cash, forex, high-value import / remittance, prescribed | before: identity, ownership, money, source, purpose | fails → not allowed; 5 years | ordinary: escalate → STR promptly, no tipping off, no block merely for the STR | debit hold 7 + 7 + 30, from 1 July 2027 | Rules 2005: Government + RBI | s. 54, 66, 72A; SAFEMA tribunal"

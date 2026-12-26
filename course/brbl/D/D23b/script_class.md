@@ -24,13 +24,13 @@ N003 · Who chooses them? How old may they be? And who stands up when? There's a
 
 ## The very first ones
 
-N004 · On the first day there's been no meeting yet. Who are the first directors?
+N004 · On the first day there's been no meeting yet. Are the first directors the ones whose names are in the articles, or does the biggest shareholder pick them?
 > 2 C: "FIRST directors = ?" · H: 4 s
 
 N005 · Those whose names are in the articles.
 > 2 C: "named in the ARTICLES"
 
-N006 · And if there's nothing in there?
+N006 · And if there are no names in there? Then it's the people who signed a certain paper on the day of the birth. Which paper?
 > 2 C: "no names there → ?" · H: 4 s
 
 N007 · Then those who signed the memorandum.
@@ -87,7 +87,7 @@ N024 · The members choose in the annual general meeting, the A-G-M. The financi
 N025 · So by the end of September.
 > 4 C: "6 MONTHS → by 30 SEPTEMBER"
 
-N026 · And the very first one of a new company?
+N026 · And the very first one of a new company? It gets a little longer than six months. Nine, or twelve?
 > 4 C: "the FIRST one: within ? months" · H: 4 s
 
 N027 · Nine.
@@ -114,13 +114,13 @@ N034 · Which kind of company doesn't need this meeting?
 N035 · The one-person company.
 > 4 C: "ONE PERSON company"
 
-N036 · How long before do they have to be invited?
+N036 · How many days before the meeting must the notice go out, fourteen or twenty-one?
 > 4 C: "invitation at least ? days before" · H: 4 s
 
-N037 · Twenty-one.
+N037 · Twenty-one days.
 > 4 C: "21 DAYS"
 
-N038 · And how many must be there, so that the meeting counts? That's the quorum. In a private one two. In a public one with up to a thousand members?
+N038 · And how many must be there, so that the meeting counts? That's the quorum. In a private one two. In a public one it goes by the number of members. Up to a thousand members, is it five or fifteen?
 > 4 C: "QUORUM: PRIVATE 2 · PUBLIC up to 1,000 members = ?" · H: 4 s
 
 N039 · Five. Up to five thousand members fifteen, and above that thirty.
@@ -138,7 +138,7 @@ N042 · Tengina has three thousand members. How many then?
 N043 · Fifteen.
 > 4 C: "15"
 
-N044 · After half an hour there are only nine. What happens to the meeting?
+N044 · After half an hour there are only nine. Does the meeting go on with nine, or is it put off?
 > 4 C: "after HALF an hour not enough → ?" · H: 4 s
 
 N045 · The meeting's put off to the same day of the next week.
@@ -150,7 +150,7 @@ N046 · And there are four things that are always on the table there. The accoun
 
 ## Who stands up?
 
-N047 · Now the sum. In a public company at least two thirds of the directors have to be the kind that goes in turns. Before that you take away the independent ones.
+N047 · Now the sum. In a public company, at least two thirds of the directors must be liable to retire by rotation. Before that you take away the independent ones.
 > 5 C: "PUBLIC: at least 2/3 of directors ( without INDEPENDENT ones ) go by ROTATION"
 
 N048 · Twelve directors, three of them independent. How many are left? Of them two thirds?
@@ -183,7 +183,7 @@ N056 · May they be chosen again?
 N057 · They may.
 > 5 C: "✓"
 
-N058 · They forgot to vote about Raghu's chair. The meeting's put off for a week. They forget it again. Is he out?
+N058 · They didn't fill Raghu's seat at the meeting. The meeting's put off for a week. They forget it again. Is he out, or does he stay?
 > 5 C: "chair not filled → next WEEK → still not filled → retiring director ?" · H: 5 s
 
 N059 · Then he counts as chosen again.
@@ -198,7 +198,7 @@ N060 · But not if they'd voted against him, or he doesn't want to, or isn't all
 N061 · Mr. Pinto stands up. I'd like to be a director, too. He isn't one of those who are retiring. How many days before the meeting does he have to say it in writing? Fourteen.
 > 6 C: "14 DAYS ( section 160 )"
 
-N063 · And he puts something on the table with it, so that not everybody tries it for fun. How much?
+N063 · And he must put down a deposit with it, so that not everybody stands just for fun. Ten thousand rupees, or a lakh?
 > 6 C: "+ DEPOSIT of ₹ ?" · H: 4 s
 
 N064 · One lakh.
@@ -309,5 +309,5 @@ N096 · The members choose. Twenty-one to seventy for whoever runs it, seventy-f
 N097 · When does your own bank have its yearly meeting? Count, is it inside the six months?
 > 9 C: "Your task: your bank's yearly MEETING: date → within 6 MONTHS?"
 
-N098 · In August Mrs. Fernandes flies to her daughter in Canada, for five months. And in the same week a director resigns. Two empty chairs, says Raghu. And the next yearly meeting's only in a year.
+N098 · In August Mrs. Fernandes flies to her daughter in Canada, for five months. And in the same week a director resigns. Two empty chairs, says Raghu. And the next annual general meeting is a whole year away.
 > 9 C: "Next time: filling a chair in BETWEEN"

@@ -1,6 +1,6 @@
-# D24b · "The Locked Box" · CLASS EDITION (r1, with cue sheet)
+# D24b · "The Locked Box" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 1 r2: 8 / 8 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: D7.5, D7.9 — stakeholders of a SPAC; the trust account.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); Mr. Whitcombe, sponsor of a SPAC (he); see `story_D.md` and `D_status.md`.
@@ -72,7 +72,7 @@ N018 · Now the exam's joke. Which of these doesn't sit at the table: sponsor, t
 N019 · The club with the coins. The other three are the basic ones.
 > 2 C: "✗ DAO, liquidity pool · FOUNDATIONAL: sponsor, target, public investors"
 
-N020 · And who may not found a SPAC in GIFT City at all? Somebody who deliberately doesn't pay back his loans. Somebody who's been shut out of the market. Somebody who's run away from the law. One such sponsor out of three, is that enough?
+N020 · And who is barred from sponsoring a SPAC in GIFT City? A wilful defaulter who deliberately refuses to repay loans, someone debarred from the market, or a fugitive economic offender. One such sponsor out of three, is that enough?
 > 2 C: "GIFT CITY, not allowed: WILFUL DEFAULTER · DEBARRED · FUGITIVE offender · 1 of 3 sponsors → enough?" · H: 5 s
 
 N021 · Yes. One's enough, and the whole company can't be listed.
@@ -85,12 +85,12 @@ N022 · And before the merger the sponsor may not sell a single share.
 ## The box
 
 N023 · Now to the box in the middle. How much of the money from the listing goes in there? Half? Ninety percent?
-> 3 C: "IPO money into the TRUST ACCOUNT: ? %" · H: 3 s
+> 3 C: "IPO money into the TRUST ACCOUNT: ? %" · H: 4 s
 
 N024 · All of it. In America it's called a trust account, in GIFT City an escrow account. It's held by somebody independent.
 > 3 C: "100% · US: TRUST account · GIFT CITY: interest-bearing ESCROW account with an INDEPENDENT CUSTODIAN"
 
-N025 · What may the keeper do with it? He may put it only into short-term Government papers. Quite safe, and quickly turned into money.
+N025 · What may the keeper do with it? He may invest it only in short-term Government securities—very safe and easy to convert into cash.
 > 3 C: "may hold only: short GOVERNMENT papers, money-market funds ( US: ≤ 185 days ) · GIFT CITY: short-term, investment grade"
 
 N026 · Mr. Whitcombe says, shares are doing so well right now, let's put half of it into shares until we've found a firm. May he do that?
@@ -126,7 +126,7 @@ N035 · As bait. When investors are hard to find.
 
 ## How much for one share?
 
-N036 · Now calculate. There's a SPAC with two thousand five hundred crore in the box, and twenty-five crore public shares. By now, seventy-five crore of interest have come in. What's one share worth, if you give it back?
+N036 · Now calculate. There's a SPAC with two thousand five hundred crore in the box, and twenty-five crore public shares. By now, seventy-five crore of interest has come in. What's one share worth, if you give it back?
 > 4 B: "₹2,500 crore + ₹75 crore = ? · ÷ 25 crore shares = ?" · H: 13 s
 
 N037 · Two thousand five hundred seventy-five, divided by twenty-five. A hundred three rupees.
@@ -168,7 +168,7 @@ N048 · And that's exactly why so many do it. As long as the share's cheaper out
 
 ## Dholera Bay
 
-N049 · A case, five marks. The Dholera Bay Acquisition's listed in GIFT City. In its account lie one thousand two hundred crore, with twelve crore public shares. So far sixty crore of interest have come in. Zarine's the sponsor, Kunal looks after the rules.
+N049 · A case, five marks. The Dholera Bay Acquisition's listed in GIFT City. In its account lie one thousand two hundred crore, with twelve crore public shares. So far sixty crore of interest has come in. Zarine's the sponsor, Kunal looks after the rules.
 > 5 C: "DHOLERA BAY ACQUISITION: escrow ₹1,200 crore · interest ₹60 crore · 12 crore PUBLIC shares"
 
 N050 · One. What's a share worth from the box?

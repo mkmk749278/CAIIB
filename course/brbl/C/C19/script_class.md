@@ -84,7 +84,7 @@ N019 · The fourth tree's the one with the judges. You drew it last time, the tw
 N020 · The Adjudicating Authority. In the company law tribunal there's more than one chair, not like in room four. It's got a President. And two kinds of members. The judicial members come from the courts. And the other kind, what do they know?
 > 5 C: "ADJUDICATING AUTHORITY · NCLT: PRESIDENT + JUDICIAL + ? MEMBERS" · H: 5 s
 
-N021 · The subject. Technical members, for example accountants with fifteen years behind them. And the President must've been a judge of the High Court, for five years.
+N021 · The subject. Technical members, for example accountants with fifteen years of experience. And the President must've been a judge of the High Court, for five years.
 > 5 C: "TECHNICAL · PRESIDENT: HIGH COURT JUDGE for 5 years · set up under the COMPANIES ACT, 2013"
 
 N022 · Say all four now, because this is the question. Which four pillars are there?
@@ -102,10 +102,10 @@ N025 · No. Creditors sit in the house, but they don't hold it up.
 
 ## If one of them does wrong
 
-N026 · A professional has sold a firm's lorries to his brother-in-law. To whom do you complain, to the tribunal, or to the Board?
+N026 · Now suppose a professional misbehaves — say, he sells a firm's lorries to his brother-in-law. To whom do you complain, to the tribunal, or to the Board?
 > 6 C: "Complaint about a professional, agency or utility → NCLT / IBBI?" · H: 5 s
 
-N027 · To the Board. It has somebody look into it. And then a committee decides. In it sit only members of the Board who work there full time. Would the man from the Reserve Bank sit there, who comes to Delhi four times a year?
+N027 · To the Board. It has somebody look into it. And then a committee decides. In it sit only members of the Board who work there full time. Would the Reserve Bank nominee, who comes to Delhi four times a year, sit on that committee?
 > 6 C: "IBBI · DISCIPLINARY COMMITTEE: only WHOLE-TIME members · RBI's nominee → ?" · H: 6 s
 
 N028 · No. They can take the professional's registration away, or have him pay. Three times the loss that he caused, or three times what he gained unfairly. Whichever's higher.
@@ -147,7 +147,7 @@ N039 · Forty-five, and with fifteen more, sixty at most. And only for a questio
 N040 · No. One step at a time.
 > 7 C: "✗ through the NCLAT"
 
-N041 · And there's an order that one can hardly attack. If the tribunal says, the firm's going to be wound up, one can't come and say, but I think it's worth more. Only two reasons count there. Something was done badly wrong in the process. Or somebody cheated.
+N041 · And there is one order that is very hard to challenge. If the tribunal orders the firm to be wound up, you cannot simply appeal saying you think it is worth more. Only two reasons count there. Either there was a material irregularity, meaning something went badly wrong in the process, or somebody committed fraud.
 > 7 C: "Appeal against a LIQUIDATION order only for: MATERIAL IRREGULARITY or FRAUD"
 
 

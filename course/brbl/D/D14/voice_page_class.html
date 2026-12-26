@@ -1,0 +1,150 @@
+<title>D14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Better than his father + A partner, or almost one + Six months to think + From when does he pay? + I'm going + Throw him out + Broke, or dead + Boats in Udupi + The quick round + A calendar for Vikas (N001–N098)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N098", "text": "Vikas is seventeen. In three weeks he's found eleven new shops that take the oil. Take me in, he says. I want to be your partner. His father, cousin Basappa, is glowing with pride. And at the bank Priyanka asks only one thing. If the firm goes under next year, does Vikas lose his moped, or his whole future? That's what it's about today. How you come in while you're still a child. And how you get out again. You know what a contract with a minor's worth. Can he be a partner, then? No. But there's a side door, section thirty. He may be admitted to the benefits of the partnership. He gets the good side, without the whole danger. And who has to agree? All the partners. The majority isn't enough. So what does he get? His agreed share of the profit and the property. And he may look at the accounts, and copy them. A grown-up partner may see all the books. The boy may see what? Only the accounts. Secret papers stay shut. And now Priyanka's question. The firm fails, and owes nine lakh. What does Vikas lose? His share in the firm? His moped as well? The share, yes. The moped, no. He isn't liable himself. And who's liable with everything he's got? The full partners. He's quarrelled with his uncle, and wants to sue for his share, but he'd like to stay on in the firm. Can he? No. Only if he leaves altogether. Say it once in one breath. Partner or benefits, whose consent, what does he lose, what may he see? Only benefits, everybody's consent, only his share, only the accounts. In May Vikas turns eighteen. Now he's got to say what he wants. In or out? He gets a fixed time limit to decide, and this number has been asked more than twenty times. How many months has he got? Six months. Six months from when? From the day on which he's become a major. Or from the day on which he's learnt that he was admitted at all. Whichever's later. How does he say it? With a letter to his father? Not enough. By public notice. Now the best question of all. He forgets it. Six months pass, and he says nothing. Is he out, or is he a partner? Then he's a partner, automatically, by law. And he says afterwards, but I never knew that I was in it. Who has to prove that? The one who says it. So he has to prove it himself. He's a full partner now. For which debts is he liable? Only for the new ones, or also for the old ones? For the old ones, too. Back to the first day, when he was admitted to the benefits. An ordinary new partner isn't liable for the old debts. He is. That's why this comes up in the exam with dates. Listen. K was admitted on the seventh of July. In November he comes of age. In December he signs. Since when's he liable? Since the seventh of July. And how large is his share now? As large as before. And if he says, I'm out, by public notice? Until then everything stays as it was. After that his share's not liable for anything new. And now he may sue for it. Until which day exactly? His birthday, or the notice? The notice. And if afterwards he sits in the shop and lets people call him partner? What's that called, and does he pay? It's called holding out. And yes, he pays. Now to the other door. Basappa's back hurts, and he'd like to stop. There are three ways to go. Everybody agrees. Or it's in the deed. Or it's a partnership at will. Then what's enough? A written notice to all the others. He goes on the thirty-first of March. The bank still has nine lakh to get from February. Is he out of that? No, he isn't. The old debts stay with him. Unless three people agree that he's free. He, the firm, and who else? The creditor. That's you. And a debt from May, after he's gone? You haven't heard anything. Still liable, as long as there's been no public notice. So he gives notice, quickly. For a registered firm it goes to three places. The Registrar of Firms, the official gazette, and a newspaper in the local language. And a sleeping partner? He was in the firm, but nobody outside ever knew it. Does he need to give notice when he goes? Not needed. And what do you do at the bank, on the day you hear that Basappa's going? The cash credit runs on, money comes in, and money goes out. Do you let the account run on? You stop it. Rule it off, and open a new one for the new firm. Otherwise every deposit first wipes out his old debt. That's the rule from Clayton's case. Two partners can't stand the third. They're the majority. Can they simply throw him out? No. Three things have to be there. It's in the deed. The majority wants it. And it's meant honestly, not to steal his share. And if he's out, or has gone, may he open his own oil shop across the road? Yes. But he may not use the firm's name, or act as if he were the firm. And he may not run after the old customers. May the deed stop him from opening a competing shop for two years in this town? If it's reasonable, yes. They haven't paid him out his five lakh yet, and go on working with it. He may choose. The profit that was made with it. Or interest. How much? Six per cent. You know that number. For a year on five lakh? Thirty thousand. Unless the deed lets the others buy his share, and they've done exactly that. Chandrappa's brother-in-law was a partner somewhere, and was declared insolvent. When did he stop being a partner? When he filed for insolvency, or on the day the court passes the order? On the day of the order. If the firm goes on, is his estate liable for new debts? And the firm for what he does now? Neither. And a partner dies, and the deed says, the firm goes on. Is there a public notice needed, to free his family? None. So for whom is there public notice? Retired. Dead. Insolvent. Sleeping. Only for the retired one. A case, five marks. In Udupi, Agnes and Felix build boats. In January they admit Rohit, sixteen, to the benefits. One. The firm goes bankrupt while he's sixteen. What does he lose? Only his share. Two. He turns eighteen, knows everything, and says nothing for seven months. What is he now? He's a partner. Three. For which debts is he liable? Since that January. Four. Felix retires, and tells only Agnes. The timber merchant delivers on credit. Can he go to Felix? Yes. There was no public notice. Five. Agnes wants to expel somebody. There's nothing in the deed. Can she? She can't. Six short ones. One. How long does he have to choose? Six months. Two. The section on minors? Thirty. Three. Can the majority admit a minor? No. All of them. Four. Partnership at will. How do you retire? By written notice. Five. An outgoing partner writes to his old customers, come to me. Allowed? No. Six. When does an insolvent partner stop being one? On the day of the order. Priyanka gives Vikas a calendar. She's circled one day in it, half a year after his birthday. Don't forget it, she says. Tell me what he may do and what he risks, what happens in those six months, and how a partner gets out. He gets his share, and risks only that. If he keeps silent he's a partner, right back to the first day. And whoever goes keeps the old debts, and the new ones until the notice. When did you or your child turn eighteen, or when will it be? Add six months. That would be Vikas's last day. At Deepavali there's a quarrel, a loud one. Then I'll dissolve the whole thing. shouts Chandrappa, and tears the sheet of paper in two. Nagaveni looks at the two halves. Can he do that, all alone?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

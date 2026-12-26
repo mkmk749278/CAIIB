@@ -18,7 +18,7 @@ N001 · On the wall of a little room over the chemist's there hangs a paper kite
 N002 · Our first big customer, says Nilofer. Four lakh. And if we make a mistake, asks Kavya, does he take your father's house, or mine?
 > 1 S: a small room, a paper kite on the wall, two young women at one computer
 
-N003 · In a firm, both. In a company, neither, but there are two books and a board. So they take the thing in between, the Limited Liability Partnership. Its Act is from two thousand eight. It was asked more than eighty times. And most of these questions are only about four numbers.
+N003 · In a firm, both. In a company, neither, but you need formal charter documents and a board of directors. So they take the thing in between, the Limited Liability Partnership. Its Act is from two thousand eight. It was asked more than eighty times. And most of these questions are only about four numbers.
 > 1 C: "LLP: 2 PARTNERS · 6 MONTHS alone · 2 DESIGNATED partners · 120 DAYS"
 
 
@@ -63,7 +63,7 @@ N015 · There's one of those words, for example. Can one LLP be the subsidiary o
 N016 · May it run a free kitchen?
 > 2 C: "LLP for CHARITY only → allowed?" · H: 4 s
 
-N017 · No. It has to want a profit.
+N017 · No. It must be formed for a lawful business with a view to profit.
 > 2 C: "✗ must be for PROFIT"
 
 
@@ -135,7 +135,7 @@ N038 · Also. As long as one other one lives here.
 N039 · And does the RBI have to agree beforehand?
 > 4 C: "prior RBI approval needed?" · H: 4 s
 
-N040 · No, if foreigners may own a hundred per cent in this trade, and there are no conditions tied to it. But he has to bring in his money by the foreign exchange law.
+N040 · No, provided hundred per cent foreign investment is permitted in that sector without extra conditions, though he must bring in his contribution under FEMA.
 > 4 C: "✗ if 100 % foreign investment is allowed without conditions · ✓ must follow FEMA"
 
 N041 · Four statements. An NRI may be a designated partner. His money comes under FEMA. The register has to show that he lives abroad. The RBI must approve every one. Which one's wrong?
@@ -150,7 +150,7 @@ N043 · Two partners in Dubai, one in Tumakuru, and only one of them's designate
 N044 · No. There have to be two.
 > 4 C: "✗ 2 needed"
 
-N045 · If all the partners are companies, who's then the designated one?
+N045 · If all the partners are companies, who act as the designated partners?
 > 4 C: "ALL partners are COMPANIES → who's designated?" · H: 4 s
 
 N046 · Two people whom they send.
@@ -162,7 +162,7 @@ N046 · Two people whom they send.
 N047 · And who can't be a partner? You know these from the class about members.
 > 5 C: "can't be a PARTNER: ?" · H: 5 s
 
-N048 · Somebody of unsound mind. An insolvent who isn't discharged. And one who's just asked to be declared insolvent.
+N048 · Somebody of unsound mind. An insolvent who isn't discharged. And someone who has applied to be declared insolvent.
 > 5 C: "✗ UNSOUND mind · ✗ undischarged INSOLVENT · ✗ insolvency application PENDING"
 
 N049 · And a co-operative society, is that a body corporate here?
@@ -192,13 +192,13 @@ N055 · Contribution ten, turnover forty-five?
 N056 · No.
 > 6 C: "✗ BOTH"
 
-N057 · What does she get from it? If she forgets something, she only pays half the penalty.
+N057 · What benefit does a small LLP get? If it misses a compliance, it pays only half the penalty.
 > 6 C: "benefit: HALF the penalty"
 
 N058 · The Government may raise these numbers. Up to five crore and fifty crore. But those are only the ceilings. Where do the limits for a small one stand today? Twenty-five and forty lakh.
 > 6 C: "₹25 LAKH · ₹40 LAKH"
 
-N060 · And don't confuse it with the small company. That one has ten crore of capital and a hundred crore of turnover. The small LLP, you've just heard. So what are its two numbers?
+N060 · And don't confuse it with the small company. That one has ten crore of capital and a hundred crore of turnover. Now back to the small LLP. Which of its two numbers is for the contribution, and which one for the turnover?
 > 8 C: "small COMPANY: ₹10 crore · ₹100 crore → small LLP: contribution ? · turnover ?" · H: 6 s
 
 N061 · Twenty-five lakh of contribution, and forty lakh of turnover.

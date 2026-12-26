@@ -54,7 +54,7 @@ N012 · Till then it counts.
 
 ## Somebody who only carries
 
-N013 · The stolen addresses turn up on a market place in the internet. Is the owner of the market liable for it?
+N013 · The stolen addresses turn up on an online marketplace. Is the intermediary who runs the platform liable for it?
 > 3 C: "stolen data offered on a MARKETPLACE site → the site liable?" · H: 4 s
 
 N014 · Not if he only carries it, doesn't change it, is careful, and takes it off when he hears of it. That's section seventy-nine.
@@ -69,13 +69,13 @@ N016 · Then he is.
 
 ## If there's no number
 
-N017 · For many breaches the Act has a number of its own. Somebody doesn't hand in a paper to the Controller that he has to. Up to fifteen lakh.
+N017 · For many breaches the Act has a number of its own. Somebody has to hand in a paper to the Controller, and doesn't do it. That costs up to fifteen lakh.
 > 4 C: "must give a PAPER or report, doesn't → up to ₹15 LAKH"
 
-N018 · Is it only late, then fifty thousand for each day. No books kept, a lakh for each day.
+N018 · If it's only late, up to fifty thousand for each day. And if he doesn't keep the books he has to keep, up to a lakh for each day.
 > 4 C: "LATE → up to ₹50,000 a DAY · no BOOKS → up to ₹1 LAKH a DAY"
 
-N019 · And if nothing's written there for it at all? For this there's a clause for everything that's left over. A penalty of up to?
+N019 · And if no specific penalty is written for a breach, there is a residuary clause for everything else. A penalty of up to?
 > 4 C: "no special penalty written ( section 45 ) → up to ₹ ? + compensation" · H: 4 s
 
 N020 · One lakh. And damages on top, up to ten lakh.
@@ -87,7 +87,7 @@ N021 · Old books say twenty-five thousand here. That was changed in November tw
 N022 · And if somebody doesn't pay the penalty?
 > 4 C: "PENALTY not paid → recovered like ?" · H: 4 s
 
-N023 · It's collected like unpaid land tax.
+N023 · It is recovered as arrears of land revenue.
 > 4 C: "arrears of LAND REVENUE"
 
 
@@ -99,7 +99,7 @@ N024 · Who decides now how much Raghu gets? Not the ordinary court. An adjudica
 N026 · Up to which sum may he decide? Five crore.
 > 5 C: "₹5 CRORE"
 
-N028 · Tengina's loss was eleven lakh. And if it had been six crore?
+N028 · Raghu's loss was eleven lakh. And if it had been six crore, who decides each one?
 > 5 C: "₹11 LAKH → ? · ₹6 CRORE → ?" · H: 5 s
 
 N029 · Eleven lakh, the officer. Six crore, the civil court.
@@ -111,7 +111,7 @@ N030 · What does he look at? How much the man gained. How much Raghu lost. And 
 
 ## Five letters
 
-N031 · Raghu isn't satisfied. Where does he go? This has been asked at least eleven times. The Telecom Disputes Settlement and Appellate Tribunal.
+N031 · Raghu isn't satisfied. Where does he go? This has been asked at least eleven times. The Telecom Disputes Settlement and Appellate Tribunal, or T-D-S-A-T.
 > 6 C: "APPEAL → TELECOM DISPUTES SETTLEMENT and APPELLATE TRIBUNAL = TDSAT ( section 48 )"
 
 N032 · A court for telephones? Yes, since twenty seventeen. Before, there was one of its own, the Cyber Appellate Tribunal. They were put together.
@@ -156,7 +156,7 @@ N046 · And may an ordinary civil court interfere?
 N047 · No.
 > 6 C: "✗ barred ( section 61 )"
 
-N048 · One last thing on this Act. Where did the idea come from? From a model law of the United Nations.
+N048 · One last exam fact on this Act: it is based on a model law from which United Nations body?
 > 6 C: "based on the UN model law on ELECTRONIC COMMERCE = ?" · H: 4 s
 
 N049 · UNCITRAL.

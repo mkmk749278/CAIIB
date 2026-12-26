@@ -72,7 +72,7 @@ N020 · Yes, small ones. If more than half say yes. But if a third want a meetin
 N021 · But the weighty ones only at the table. New shares, borrowing, lending, the accounts.
 > 2 C: "only in a MEETING ( 179 ): issue SHARES · BORROW · LEND · INVEST · approve ACCOUNTS"
 
-N022 · Three of these it may hand on to a manager. Borrowing, investing, lending. The accounts, may it hand those on?
+N022 · Three of these it may delegate to a manager. Borrowing, investing, lending. The accounts, may it hand those on?
 > 2 C: "may DELEGATE: borrow, invest, lend · ACCOUNTS?" · H: 4 s
 
 N023 · No.
@@ -99,7 +99,7 @@ N028 · Now to the shed. Tengina's whole baking happens in it. If the whole busi
 N029 · The members, by a special resolution.
 > 3 C: "SPECIAL RESOLUTION ( section 180 )"
 
-N030 · From which part on is a business part so large? From twenty per cent of the net worth, or of the income.
+N030 · How big must a business unit be to count as an undertaking? From twenty per cent of the net worth, or of the income.
 > 3 C: ""UNDERTAKING" = more than 20 % of NET WORTH or 20 % of INCOME"
 
 N031 · And now the five crore. Up to where may the board borrow alone? Up to the company's own money. Capital, free reserves, and the premium on the shares.
@@ -138,7 +138,7 @@ N041 · A director owes the company two lakh, and asks for more time. May the bo
 N042 · No. That's for the members, too.
 > 3 C: "✗ SPECIAL RESOLUTION"
 
-N043 · And the company wants to buy back its own shares. Up to ten per cent of its own money, who decides?
+N043 · And the company wants to buy back its own shares. Up to ten per cent of its own money, who decides, the board or the members?
 > 3 C: "BUY-BACK of own shares up to 10 % → who? · up to 25 %?" · H: 5 s
 
 N044 · The board. Above that, up to twenty-five, a special resolution.
@@ -153,7 +153,7 @@ N046 · The buy-back.
 
 ## Giving away
 
-N047 · A temple asks for a gift, a school, a party. For good causes the board may give up to how much per cent of the average profit?
+N047 · A temple asks for a gift, a school, a party. For good causes the board may give a part of the average profit by itself. Up to five per cent, or up to ten?
 > 4 C: "CHARITY: board alone up to ? % of average profit of 3 years" · H: 4 s
 
 N048 · Five.
@@ -207,7 +207,7 @@ N062 · He keeps silent, and they sign. Is the contract void?
 N063 · Voidable. The company can choose to cancel it.
 > 5 C: "VOIDABLE by the COMPANY"
 
-N064 · How large must his share in the other company be, for it to count? More than how much?
+N064 · How large must his share in the other company be, for it to count? More than two per cent, or more than ten?
 > 5 C: "counts if he holds more than ? % of the other company" · H: 4 s
 
 N065 · Two per cent.
@@ -222,13 +222,13 @@ N067 · Then it needs no special consent.
 
 ## Money for going
 
-N068 · Another company buys Tengina, and Raghu's to go. He'd get a nice sum for it. May he simply take it?
+N068 · Another company buys Tengina, and Raghu loses his office and is offered compensation. May he simply take it?
 > 6 C: "payment for LOSS OF OFFICE when the company is sold → may just take it?" · H: 4 s
 
 N069 · Only if the members know it, and agree. Otherwise he only holds it for them.
 > 6 C: "✗ needs GENERAL MEETING approval · else held in TRUST"
 
-N070 · Who can get something like that at all?
+N070 · Can every director get something like that, or only the ones who really run the company?
 > 6 C: "who can get it: EVERY director?" · H: 4 s
 
 N071 · Only the managing director, the whole-time one and the manager.
@@ -324,7 +324,7 @@ N098 · Four.
 
 ## Once more, slowly
 
-N099 · They sit down again. The shed goes to the members, the five crore, too. And Raghu says, before we get to the flour, there's something I have to tell you. Mrs. Fernandes nods for the first time. Tell me how the board meets, what goes to the members, and what's near the pocket.
+N099 · They sit down again. The shed goes to the members, the five crore, too. And Raghu says, before we get to the flour, there's something I have to tell you. Mrs. Fernandes nods for the first time. Tell me how the board meets, which decisions need the members, and the rules on loans and personal interest.
 > 9 C: "MEETS: 30 / 4 / 120 / 7? · to MEMBERS: 3? · OWN POCKET: loan? contract? leaving?" · H: 24 s
 
 N100 · Within thirty days, then four times, never more than a hundred twenty apart. Selling it all and borrowing beyond its own money go to the members. No loan to directors, and every interest on the table.

@@ -87,3 +87,11 @@
 | D07 | Kabir has a shoe box on top of the cupboard. In it… | Ponnappa takes it out of his hand very quickly. | Palani Prosthetics (Sivagami, Elango) |
 | D11 | Swathi tips her bag out onto the counter. Seven brochures. On one… | Nowhere, he says. | Palar fund house, Vellore (Nirmala) |
 | D25 | Kabir's done the sum twice. Thulir's worth fifty crore, he says. That's… | Kabir opens the first one, and puts the kettle on. | Bheemili Marine Robots (Srinivas, Padma), 80 − 2.5 − 1.5 |
+| D08 | At half past nine Yazhini stood in the first queue. At eleven… | Behind her there's a whole house full of funds, and I still don't understand… | Boyanika Loomtech (Smita, Arnab) |
+| D20 | Swathi has five sheets with her, green, blue, yellow, red and white.… | She was with me on Tuesday. | Nashik Surya Jal (Anirudh, Savita) |
+| D21 | In the head office of Mandovi Bank a map of India hangs… | What about the thousand and first? | Harit Pumps, Jaipur (Bhavesh, Kalyani) |
+| D24 | Nineteen months gone, says the voice from America. Swathi has a five… | And who else sits at your table, she asks, and where's the money lying? | Narmada First Acquisition (Rustom, Leena) |
+| D16 | Kabir puts a small blue pen drive on the table, from some… | And my spreadsheet has just crashed. | Bhavani Spice Union and Noyyal Bank (Revathi, Senthil), 14 days → 5 days |
+| D24b | Mr. Whitcombe has sent a picture. A long table with seven chairs,… | Yazhini puts down her pencil. | Dholera Bay Acquisition (Zarine, Kunal) |
+| D01 | The onions on the tray were wet in the morning, and now,… | First somebody will offer Yazhini something that's called a share, and isn't one. | Nallur Bakery Ovens (Tamilarasi, George) |
+| D17 | Kabir's screen shows one single word. Memory. Then it goes dark. He's… | You need a hundred cellars that work together. | Alleppey Coir Mats (Dinesh, Annamma) |

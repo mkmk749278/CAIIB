@@ -90,7 +90,7 @@ N023 · Subrogation.
 
 ## Is it worth enough?
 
-N024 · You look at the grove now. Say the debt's nine lakh. Land counts as enough only if it's worth a third more than the debt. How much is that here?
+N024 · Now let us check when security counts as sufficient. Say the debt is nine lakh — land counts as enough only if it is worth a third more than the debt. How much is that here?
 > 4 B: "land: 9 + 9 ÷ 3 = ?" · H: 7 s
 
 N025 · Twelve lakh.
@@ -102,16 +102,16 @@ N026 · And if it's a house? Then it's half as much again.
 N027 · Thirteen and a half.
 > 4 B: "₹13.5 LAKH ( section 66 )"
 
-N028 · Land, building. A third, a half. How much margin for each?
+N028 · Once more, without looking. How much more than the debt must land be worth? And a building?
 > 4 C: "LAND = ? more · BUILDING = ? more" · H: 4 s
 
-N029 · A third, a half.
+N029 · Land a third more, a building half as much again.
 > 4 C: "1/3 · 1/2"
 
 
 ## What the two may do
 
-N030 · She lives in it, and you've only got the paper. Who pays the land tax?
+N030 · Now, who looks after the property? She still lives on it, and you only hold the mortgage deed. Who pays the land tax?
 > 5 C: "mortgagor in POSSESSION → land TAX paid by ?" · H: 4 s
 
 N031 · She does.
@@ -156,7 +156,7 @@ N043 · She's mortgaged two pieces to you for one loan, the grove and the shop. 
 N044 · Yes. That's called marshalling.
 > 6 C: "✓ MARSHALLING ( section 56 )"
 
-N045 · And if the two pieces belong to two different people, for one debt? Then each one carries his part by its value.
+N045 · And if the two pieces belong to two different people for one debt, each contributes in proportion to the value of his property.
 > 6 C: "2 OWNERS, 1 debt → each pays by the VALUE of his land = CONTRIBUTION ( section 82 )"
 
 N046 · She wants to pay, and you're not to be found, or you say no. Where can she put the money?
@@ -168,7 +168,7 @@ N047 · In court. And then the interest stops.
 N048 · Who else may redeem, besides her? Whoever has a right in it, the guarantor, and whoever has a judgment.
 > 6 C: "also may REDEEM: anyone with an INTEREST · SURETY · decree holder ( section 91 )"
 
-N049 · Three lenders one behind the other. The middle one wants everything. What does he do with the one before him, and with the one behind him?
+N049 · Now suppose three lenders stand in a row, and the middle lender wants to enforce his rights. What does he do with the lender before him, and with the lender behind him?
 > 6 C: "MIDDLE lender: with the one BEFORE? · the one BEHIND?" · H: 5 s
 
 N050 · He pays off the one before him. And he shuts out the one behind him.
@@ -177,7 +177,7 @@ N050 · He pays off the one before him. And he shuts out the one behind him.
 
 ## A charge is less
 
-N051 · There's one more word that sounds like a mortgage, a charge. A seller has one, for example, for the part of the price that wasn't paid. There no interest passes over, it's only a claim on the land. And if an honest buyer knows nothing about it?
+N051 · There's one more word that sounds like a mortgage, a charge. A seller has one, for example, for the part of the price that wasn't paid. In a charge, no interest in the property is transferred; it is only a claim on the land. And if an honest buyer knows nothing about it?
 > 7 C: "CHARGE ( section 100 ): no interest passes · buyer who paid, without NOTICE → bound?" · H: 5 s
 
 N052 · Then it doesn't bind him.

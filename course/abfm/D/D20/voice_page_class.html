@@ -1,0 +1,150 @@
+<title>D20 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D20 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D20/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Five coloured papers + Three boxes, one in the other + The green sheet + The colourful relatives + Who's got to pay if it goes wrong? + Who was first? + Chilli in London + What does the leaf cost? + Pumps by the Godavari + The quick round + The white sheet (N001–N083)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N083", "text": "Swathi has five sheets with her, green, blue, yellow, red and white. She lays them on the workbench beside the chillies. Each one's a loan, she says. And only one of them lets you do what you like with the money. Yazhini reaches for the green one at once. Kabir reaches for the white one. Green bonds and green finance were asked more than fifty times. The question behind it's always the same. What's the money for, and who may not touch it? First three words that people mix up. The largest box is sustainable. Everything that's good for people, nature and honest management goes in there. In short, ESG. Environmental, social, governance. A hospital belongs there, too. In it is a smaller one, green. Only nature. Clean water, forests, clean power. And in that one there's the smallest, climate. Only things against the warming, or for living with it. A school for girls. A plant that cleans dirty water. Yazhini's solar dryer. What's the smallest box for each? The school's in the large one, sustainable. The water's in the green one. The dryer's in the climate one. And one easy mark from an old paper. Which of these isn't an aim of green finance? Clean energy. Less waste. Or ignoring what a project does to nature? Ignoring it. Who pays for it, by the way? Banks, governments and funds. And foundations. If a foundation from abroad helps Yazhini, how does it usually do that? By a loan? By shares? Or by a grant for one project? A grant for one project. Nobody has to pay it back, but it's only for this one thing. A bond is a loan from many people. You buy the paper, you get interest, and at the end you get your money back. And if it's green? Then it's the same paper. Only the money lies in a locked box. What makes it different from an ordinary company bond, then? The interest? The issuer? Or what the money's for? What it's for. Only for green projects, and you've got to report on it. A bank raises five hundred crore with green bonds. Three hundred fifty go into solar plants. With the rest, the boss wants to have the head office painted. In green, he says. May he? No. A hundred fifty crore stay in the box, until there's another green project. And who sells such papers? Companies. Banks. States and cities. Which one of these cannot issue a green bond: a company, a bank, a city, or a private individual? The private person. Now to the other sheets. Blue is for water, the sea and the rivers. Yellow's for solar power, and in India SEBI's rules name the yellow bond as a kind of its own. And there's one for smoky industries that want to get cleaner step by step. A steel works can't become green overnight. But it can burn less coal. For the way there, there's a transition bond. The red sheet's for people. Homes for the poor, clinics, schools. A social bond. Is that a kind of green bond? No. That's one of the most frequent traps. And if somebody mixes, half the money for schools, half for solar roofs? That one's called a sustainability bond. So what must be in it, green projects, social projects, or both? Both. Now the white sheet, Kabir's. You can do what you like with the money. But you make a promise. In four years our factory makes thirty percent less smoke. If we don't manage it, we pay more interest. That one's called a sustainability-linked bond. So the mixed one's a sustainability bond, and the one with the promise is sustainability-linked. Which of the two may pay wages with it? The linked one. There it's not the money that's tied, it's the promise. A paper for a sewage plant at the coast. A paper for two hundred clinics. A paper with the promise of less smoke. Which three labels fit? Blue, social, linked. Within the green ones there are four kinds. And the question's always the same, where does the money come from that pays you back? The first is the standard green bond. There the whole firm pays you back. If the solar plant fails, the firm pays all the same. The second is the green revenue bond. It's paid back from fees. A city sells a bond for its metro, and pays it back from the tickets. The third is the green project bond. It hangs on one single project. A solar park, and if this one park earns nothing, the investor bears the loss. The fourth is the asset-backed one. Behind it stand things that already exist, and the money they bring in, like a pool of solar panels, or of loans for electric cars. Now you. If these bonds aren't paid, investors can take the solar farm itself. Which of the four is it? The asset-backed one. In the exam it said, backed by the assets and the income of a solar farm. That came three times. Somebody had to begin. The European Investment Bank, in two thousand seven. A year later came the World Bank, and for the first time the word green was on the paper. And in India? The first was Yes Bank, in February twenty fifteen, with a thousand crore, for sun and wind. The first city was Ghaziabad, in twenty twenty-one. And the Central Government itself came only at the beginning of twenty twenty-three, with sixteen thousand crore. Bank, city, Central Government. Which year for each? Fifteen, twenty-one, twenty-three. Yazhini's quite cheeky. Can I get the money in London, too? You can. The question's only, in which currency do you owe it? Say you borrow in dollars, and the rupee falls. Who bears the loss? You. You need more rupees for each dollar. And if you sell a paper in London, but it says rupees on it? Then the buyer from London bears it. Such a paper is called a Masala bond. And if the money's for something green, what do you call it then? A green Masala bond. Take it with numbers. A firm sells Masala bonds for a thousand crore rupees. When it has to pay back, the rupee has fallen by fifteen percent. How many rupees does it pay back? A thousand crore. Not a rupee more. The fifteen percent hurt the investor in London. So in the exam it says, bonds for renewable energy in which the investors bear the exchange risk. What are they? Green Masala bonds. Before we look at the costs and benefits, one quick full form that showed up in the exam: SECI, the government body that floats solar power tenders. That's the Solar Energy Corporation of India. The trap in the options is the word securities. So is the extra paperwork worth it? For the borrower, there's a small interest-rate bonus. Because many want to buy green papers, they're content with a bit less interest. This little bit's been given a name, green and premium stuck together. Greenium. And who benefits from greenium: the issuer who sells the bond, or the investor who buys it? The one who sells it. He pays less. The buyer gets a little less, and a good conscience with it. And there's a gain that you don't see in the accounts. The company builds real credibility with sustainability-focused investors. New buyers come who only want such papers. And the green label costs money. Somebody has to check, somebody has to give a stamp, every year somebody has to report. That's the disadvantage that the exam asks for. Now Yazhini's question. Should she sell green bonds for ten crore? The check from outside alone can cost up to a hundred thousand dollars. And large buyers want issues of a hundred million dollars and more. What do you advise her? No. Too small, too expensive. For somebody like her there's the green loan from the bank. A case, five marks. Nashik Surya Jal builds solar pumps, and wants to borrow five hundred crore. Anirudh would like to have the money from London, in rupees. Savita keeps the accounts. One. What's this paper called? A green Masala bond. Two. The rupee falls by a tenth. How much more does the firm pay? Nothing. Three. A hundred twenty crore are still left. Anirudh would like to pay wages with it. May he? No. Only for green projects. Four. With which paper would he have been allowed to? With a sustainability-linked one. But then with a promise. Five. It gets the money a little cheaper than with an ordinary paper. What's that called? Greenium. Six short ones. One. Which box is the largest: green, climate, sustainable? Sustainable. Two. Which colour has the bond for water? Blue. Three. India's first green bond, who? Yes Bank. Four. A paper that's paid back from metro tickets? Green revenue bond. Five. The first letter in ESG? Environmental. Six. Who can't sell a green bond? A private person. Kabir puts the white sheet back. We need the money for dryers anyway, he says. Before you go: the three boxes, the colours, and who bears what in London. Sustainable, green, climate. Water, sun, people, and the promise. In London the buyer bears it. And the green label brings trust, and costs money. If you had five hundred crore, for which colour would you borrow? Yazhini keeps the green sheet. And where does your bank get the money that it lends me, green? she asks. Swathi blushes a little. From your aunt, she says. She was with me on Tuesday."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

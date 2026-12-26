@@ -1,0 +1,150 @@
+<title>D34b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D34b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D34b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Any name at all + Two storeys + The licence + Lydia's certificate + Whose e-mail's that? + When, and where? + Pepper from Sagara + The quick round + Who's behind it (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "Anybody can hang a key on his door and write Lydia on it. That's true, says Kavya. So who tells me that it's really hers? How do you do it at the bank? asks Mr. Sadashiva. You look at an identity card. And who's put the stamp on it? The same thing's needed on the screen. Somebody who vouches for the key. And somebody else who watches over the one that vouches. That's two names the exam mixes up. And after that, when's an e-mail really there? At the first level, there is an authority you can go to. You prove who you are, and it issues you a certificate. This public key belongs to Lydia. That's the certifying authority. And above it there's one for the whole country, who gives them their licence and watches their work. What's he called? The Controller. The Controller of Certifying Authorities. Who appoints him? The Central Government. Now one question that came three times. Who lays down what a certificate must look like, its form and its content? The Controller. And who gives Lydia her certificate? The certifying authority. And the one whose name's in the certificate is called? Subscriber. Whoever wants to become a certifying authority has to apply to the Controller, with a fee of at most twenty-five thousand. He may say no, but first he's got to hear him. Before the licence expires, he must apply for renewal in time. How many days before? Forty-five. And if something looks wrong? For how many days may the Controller suspend the licence without hearing him first? Ten. And if a certifying authority stops Lydia's certificate? There it's a little longer. Fifteen. Ten and fifteen. What's what? The licence, the certificate. Where can everybody see that a licence has been suspended or revoked? On a website that's open day and night. And a certifying authority from abroad? The Controller may recognise it, if the Government's agreed before. Lydia's fallen ill, her firm's closed. When does a certificate end? If she asks for it herself. If she dies. If the firm's dissolved. If something in it was false. And before it's taken away from her for good, if she didn't want it herself, what must they do? Hear her. And what's Lydia's own duty? Look after which key? The private one. On Monday her laptop's stolen, with the key in it. On Thursday she tells the authority. On Wednesday somebody signs in her name. Who's liable? She is. Till she's told them. You know that from a bank card. So what's the first thing she does on Monday? Report it. Now let us move to electronic records and e-mails themselves. Raghu's assistant sends an order from the company's address with proper authorisation. Whose order is it? The company's. And a computer system places an order automatically each night, as it was programmed to. Whose message is that? Also the company's. Raghu writes, this offer only counts if you confirm that you've got it. Nobody confirms. Has the offer been sent at all? Then it's as if it had never been sent. And if he didn't write that, and he hears nothing? He writes again, please confirm by Friday. And only if there's nothing by then does he count it as not sent. When's an e-mail sent? When you've pressed the button? When it's left your own system, and you can't fetch it back any more. And received? The shop told you, send everything to this address. You send it there on Friday evening, and they read it on Monday. When did it arrive? Friday. When it's come in, not when it's read. And you send it to some other address of theirs. They find it on Tuesday. And when did that one arrive? On Tuesday. They hadn't named any address at all. Then it counts as received when it comes into any system of theirs. So it lands in Ayesha's private mailbox on Sunday, and she opens it on Tuesday. When was it received? On Sunday. And from where was it sent? Raghu's sitting in the train to Pune, but his business is in Tumakuru. From where, then? From Tumakuru. The place of business counts. If he's got two places? The main one. None at all? Where he lives. A case, five marks. In Sagara, Deepak sells pepper to Ayesha in Kochi, by e-mail. One. He sends it on the ninth of June at eleven at night, to the address that she named. She reads it on the tenth. When's it received? On the ninth. Two. He wrote, it counts only if you confirm. She never did. Was it sent? Not sent. Three. Who gave Deepak his certificate? A certifying authority. Four. His certificate was stopped for twenty days, and nobody heard him. May they do that? That's too long. Fifteen. Five. He was sitting in a hotel in Goa. Sent from? Sagara. Six short ones. One. Who supervises the certifying authorities? The Controller. Two. Who appoints him? The Central Government. Three. The licence can be stopped without hearing for? Ten days. Four. The one in whose name the certificate is? Subscriber. Five. Does an e-mail only count as received when it's read? No. Six. Renewing the licence, how many days before? Forty-five. So behind each key there's somebody, and behind him another one, says Nagaveni. That's exactly like with people. Tell me the two levels, the ten and the fifteen days, what Lydia has to guard, and when an e-mail counts as received. The authority gives the certificate, and the Controller watches it. Ten days for a licence, fifteen for a certificate. She guards her private key, and reports it at once. And it's there when it comes in, not when it's read. Where would you report it, if your phone with all your codes was stolen today? Do you know the number? At night Tengina's website goes black. Pay two lakh, it says, white on black. Then you get everything back. Raghu's hands are shaking. Is that a crime? he asks. Or only a very bad joke?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

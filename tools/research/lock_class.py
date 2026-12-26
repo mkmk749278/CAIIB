@@ -5,6 +5,7 @@
 import concurrent.futures as cf, json, re, subprocess, sys, tempfile
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; D = str(R / 'tools/drive/drive.sh')
+import datetime as dt; TODAY = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5.5)).strftime('%-d %b %Y')  # IST
 rc = lambda *a: subprocess.run([D, 'rclone', *a], capture_output=True, text=True, cwd=R).stdout
 def score(t):
     o = []; t = re.sub(r'\(\s*1\s*[–-]\s*10\s*\)', '', t)  # 'Clarity (1–10): 9 / 10' (BRBL A19 r2)
@@ -39,8 +40,8 @@ def lock(a):
         k = subprocess.run([sys.executable, 'tools/gemini/script_check.py', str(p)], capture_output=True, text=True, cwd=R)
         if k.returncode: print(i, 'NOT LOCKED', k.stdout[-300:]); continue
         t = p.read_text(); t = re.sub(r'CLASS EDITION \(\w+, with', 'CLASS EDITION (c4, with', t, count=1)
-        t, n = re.subn(r'(?m)^- Status: .*$', f'- Status: **LOCKED (25 Dec 2026)** · two different listeners: {sc}; their points mended', t, count=1)
-        if not n: t = re.sub(r'(?m)^(# .*\n)', rf'\1\n- Status: **LOCKED (25 Dec 2026)** · two different listeners: {sc}; their points mended\n', t, count=1)
+        t, n = re.subn(r'(?m)^- Status: .*$', f'- Status: **LOCKED ({TODAY})** · two different listeners: {sc}; their points mended', t, count=1)
+        if not n: t = re.sub(r'(?m)^(# .*\n)', rf'\1\n- Status: **LOCKED ({TODAY})** · two different listeners: {sc}; their points mended\n', t, count=1)
         p.write_text(t)
         v = subprocess.run([sys.executable, 'tools/video/voice_blocks.py', str(p), str(d / 'voice_class.md'), str(d / 'voice_page_class.html')], capture_output=True, text=True, cwd=R)
         L = re.findall(r'(?m)^[NRM]\d+\w* · (.*)$', t); w = lambda x, z: ' '.join(x.split()[:z]) + ('…' if len(x.split()) > z else '')

@@ -18,7 +18,7 @@ N001 · It's hot today, isn't it, says the officer, Mr. Bhat, and looks out of t
 N002 · Raghu needs only a stamp. All his papers are all right. And he feels how his hand goes to his wallet.
 > 1 S: an open empty envelope beside a file, a hand near a wallet
 
-N003 · Nobody's said a word about money. Is this already a crime? If Raghu gives something, who goes to prison then? He, too? And you, Priyanka, on your side of the counter, are you as good as Mr. Bhat before this law, the Prevention of Corruption Act of nineteen eighty-eight?
+N003 · Nobody's said a word about money. Is this already a crime? If Raghu gives something, who goes to prison then? He, too? And you, Priyanka, on your side of the counter, does this law—the Prevention of Corruption Act of nineteen eighty-eight—treat you the same as Mr. Bhat?
 > 1 C: "PREVENTION OF CORRUPTION ACT, 1988: WHO's a public servant? · who's PUNISHED? · how many YEARS?"
 
 
@@ -36,7 +36,7 @@ N006 · And now you. The bank belongs to the Government. Are you a public servan
 N007 · Yes. You're a public servant.
 > 2 C: "✓ PUBLIC SERVANT"
 
-N008 · And the managing director of a private bank? People think, no.
+N008 · And the managing director of a private bank? Is he a public servant, too? People think, no.
 > 2 C: "MD of a PRIVATE BANK → public servant?" · H: 4 s
 
 N009 · He is. The Supreme Court decided that in twenty sixteen.
@@ -54,10 +54,10 @@ N012 · Somebody was appointed wrongly, there's a mistake in his papers, but he 
 N013 · Yes, he counts as well.
 > 2 C: "✓"
 
-N014 · Does the Act reach an Indian who takes something in Singapore?
+N014 · Does the Act stop at the border, or does it reach an Indian who takes something in Singapore?
 > 2 C: "INDIAN CITIZEN, abroad → Act applies?" · H: 4 s
 
-N015 · Yes.
+N015 · It reaches him there, too.
 > 2 C: "✓"
 
 
@@ -69,14 +69,14 @@ N016 · Mr. Bhat doesn't take money. He'd like his son to get a job at Tengina. 
 N017 · It's the same. Everything that he isn't allowed to have. That's been called undue advantage since twenty eighteen.
 > 3 C: "✓ UNDUE ADVANTAGE: anything beyond LEGAL pay, not only MONEY"
 
-N018 · And now the most important thing. He's only asked for it. Raghu hasn't given anything. He hasn't stamped anything either. Is it already done?
+N018 · And now the most important thing. He's only asked for it. Raghu hasn't given anything. He hasn't stamped anything either. Is it already done, or only when he takes the money?
 > 3 C: "only TRIED to get it, nothing given, no stamp → crime?" · H: 5 s
 
-N019 · Yes. To try is enough.
+N019 · It's already done. To try is enough. What counts is what he wanted, and what proves it.
 > 3 C: "✓ ATTEMPT is enough ( section 7 )"
 
 N020 · Four statements. An attempt isn't punished. An attempt's punished. It depends on what he wanted, and what proves it. And he goes free because he was caught in time. Which are right?
-> 3 C: "1. attempt not punished · 2. attempt punished · 3. depends on intent, proof · 4. caught in time = free → right = ?" · H: 8 s
+> 3 C: "1. attempt not punished · 2. attempt punished · 3. depends on intent, proof · 4. caught in time = free → right = ?" · H: 14 s
 
 N021 · Two and three.
 > 3 C: "2 and 3"
@@ -93,10 +93,10 @@ N025 · Does it make a difference if he takes it through his driver?
 N026 · None.
 > 3 C: "✗"
 
-N027 · And the man at the tea stall who says, I know Mr. Bhat, give me ten thousand, and I'll do it for you?
+N027 · And the man at the tea stall who says, I know Mr. Bhat, give me ten thousand, and I'll do it for you? He's no public servant. Is he free, or punished like Mr. Bhat?
 > 3 C: "MIDDLEMAN "I'll arrange it" ( 7A ) → ? YEARS" · H: 4 s
 
-N028 · Three to seven, too.
+N028 · Punished like him. Three to seven, too. Such a man's called a middleman.
 > 3 C: "3 to 7"
 
 N029 · And whoever helps with it?
@@ -108,7 +108,7 @@ N030 · Also three to seven.
 N031 · And a present that isn't even asked for? Mr. Bhat gets a refrigerator from somebody who has a file with him, for a tenth of the price.
 > 3 C: "buys a REFRIGERATOR for 1/10 of its price from someone with a FILE at his desk ( 11 ) → 6 MONTHS to 5 YEARS"
 
-N032 · In court they prove that he took it. Who must now show that it wasn't for a favour?
+N032 · In court they prove that he took it. Must the police now show that it was for a favour, or must Mr. Bhat show that it wasn't?
 > 3 C: "proved: he TOOK it → who must show it wasn't a bribe?" · H: 4 s
 
 N033 · Mr. Bhat must. The law presumes that it was for a favour.
@@ -117,10 +117,10 @@ N033 · Mr. Bhat must. The law presumes that it was for a favour.
 
 ## And the one who gives?
 
-N034 · Now Raghu's hand. If he gives, is he punished?
+N034 · Now Raghu's hand. If he gives, is he punished, or is he only a victim?
 > 4 C: "RAGHU GIVES → punished?" · H: 4 s
 
-N035 · Yes. Up to seven years, or a fine, or both.
+N035 · He's punished. Up to seven years, or a fine, or both.
 > 4 C: "✓ SECTION 8: up to 7 YEARS, or fine, or both"
 
 N036 · And at least?
@@ -132,7 +132,7 @@ N037 · No minimum there.
 N038 · But if he was forced? If they said, without it you'll never get the stamp?
 > 4 C: "he was FORCED to give → a way out?" · H: 4 s
 
-N039 · Then he's safe. If he reports it. In how many days?
+N039 · Then he's safe. If he reports it. Within seven days, or within thirty?
 > 4 C: "reports to the POLICE within ?" · H: 4 s
 
 N040 · Seven.
@@ -165,7 +165,7 @@ N049 · Three to seven. Up to seven. A fine. Three to seven.
 
 ## Where did he get the house?
 
-N050 · Mr. Bhat's never taken an envelope from anybody that one could see. But he's got two houses and a hotel. In fifteen years he earned forty lakh, and spent twenty-five of it on living. How much could he have saved?
+N050 · Mr. Bhat has never been caught taking an envelope from anyone. But he's got two houses and a hotel. In fifteen years he earned forty lakh, and spent twenty-five of it on living. How much could he have saved?
 > 5 B: "income 40 − living 25 = ? LAKH could be SAVED" · H: 7 s
 
 N051 · Fifteen lakh. But they find forty-eight. How much can he not explain?
@@ -177,16 +177,16 @@ N052 · Thirty-three lakh.
 N053 · The law then presumes that he's enriched himself. That's called criminal misconduct.
 > 5 C: "more than KNOWN SOURCES of income, can't explain = CRIMINAL MISCONDUCT ( section 13 )"
 
-N054 · And there's a second kind. A public servant puts something aside that was entrusted to him. You're in charge of the cash, for example.
+N054 · And there's a second kind. A public servant dishonestly misappropriates property or money that was entrusted to him. You're in charge of the cash, for example.
 > 5 C: "2 kinds: MISAPPROPRIATES what was entrusted · ILLICIT ENRICHMENT"
 
 N055 · How many years? More than for the envelope. Four to ten.
 > 5 C: "4 to 10 YEARS + fine"
 
-N057 · Before twenty eighteen there were more kinds. One was, to get an advantage by corrupt means for a third person. Is that one still there?
+N057 · Before twenty eighteen there were more kinds. One was, to get an advantage by corrupt means for a third person. Is that one still there, or is it gone?
 > 5 C: "old clauses ( c ), ( d ) before 26 JULY 2018 → still there?" · H: 4 s
 
-N058 · No, it's gone.
+N058 · It's gone.
 > 5 C: "✗ deleted"
 
 N059 · And who only tried to put something aside? Two to five years.
@@ -196,12 +196,12 @@ N061 · And whoever does it again, after he's been punished once? Five to ten.
 > 5 C: "5 to 10 YEARS + fine"
 
 N063 · Now all the ladders. Attempt to misappropriate. The envelope. Misconduct. The one who does it again. From how many years to how many?
-> 5 C: "ATTEMPT to misappropriate = ? · ENVELOPE = ? · MISCONDUCT = ? · AGAIN = ?" · H: 10 s
+> 5 C: "ATTEMPT to misappropriate = ? · ENVELOPE = ? · MISCONDUCT = ? · AGAIN = ?" · H: 14 s
 
 N064 · Two to five. Three to seven. Four to ten. Five to ten.
 > 5 C: "2 to 5 · 3 to 7 · 4 to 10 · 5 to 10"
 
-N065 · How high's the fine? The judge looks at what?
+N065 · How high is the fine? What does the judge look at?
 > 5 C: "FINE depends on ?" · H: 4 s
 
 N066 · On how much he got, or what he can't explain.
@@ -231,7 +231,7 @@ N072 · Three. She pays, out of fear, and goes to the police after ten days. Doe
 N073 · No. It had to be within seven days.
 > 6 C: "✗ 7 DAYS"
 
-N074 · Four. Her cousin takes two thousand for his good words with the officer. What's he, and what does he risk?
+N074 · Four. Her cousin takes two thousand for putting in a good word with the officer. What is his role called, and what does he risk?
 > 6 C: "Q4. = ?" · H: 4 s
 
 N075 · A middleman. Three to seven years.

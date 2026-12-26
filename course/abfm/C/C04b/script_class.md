@@ -27,7 +27,7 @@ N003 · What does money cost? The lender's, the owner's, and the two mixed. This
 N004 · Why does anyone want more back than they gave? First, for waiting, and because prices rise. That's the safe rate. Second, because it can go wrong.
 > 2 C: "DISCOUNT RATE = RISK-FREE rate (time + inflation) + RISK PREMIUM"
 
-N005 · What must a security be like so that one may call it risk-free? Two things. The one who owes pays with certainty. And no coupon comes in between, that one would have to invest again.
+N005 · What makes a security truly risk-free? Two things. The borrower is certain to pay you back, and there is no coupon in between that you have to reinvest.
 > 2 C: "RISK-FREE: ZERO DEFAULT risk + ZERO REINVESTMENT risk"
 
 N006 · And it must have the same currency as the cash. Rupee cash, with an American safe rate?
@@ -69,7 +69,7 @@ N016 · Today's. The yield to maturity.
 N017 · There's a rough formula for debentures that are paid back. Face value one hundred, interest twelve. After costs only ninety-six came in. Four years, tax twenty-five per cent.
 > 3 C: "Redeemable debenture: pays 12, face 100, net proceeds 96, 4 years, tax 25%"
 
-N018 · On top stands the interest after tax, that's nine. And the four rupees that are missing, spread over four years. Together?
+N018 · In the numerator, take the after-tax interest—that's nine—and add the four-rupee discount spread over four years. Together?
 > 3 C: "12 × 0.75 + ( 100 − 96 ) ÷ 4 = ?" · H: 9 s
 
 N019 · Ten.
@@ -117,8 +117,8 @@ N030 · And if the question had said market premium eight? Would one have to tak
 N031 · No. In the premium it's off already.
 > 5 C: "✗ PREMIUM = already market − safe"
 
-N032 · Kudla isn't listed at all. Where does the beta come from? From the neighbours. One takes theirs without debt, the unlevered beta, and puts Kudla's debt back on. For that, times one plus the debt to equity after tax. Without debt the beta is zero point eight. Debt to equity is one to three. After tax only three quarters of that count, so a quarter. What does the beta become?
-> 5 C: "Neighbours' beta WITHOUT debt 0.8 · × ( 1 + 0.75 × 1 ÷ 3 ) = ?" · H: 12 s
+N032 · Kudla isn't listed at all. Where does the beta come from? From the neighbours. One takes theirs without debt, the unlevered beta, and puts Kudla's debt back on. You multiply the unlevered beta by one plus the after-tax debt-to-equity ratio. Here, without debt the beta is zero point eight, and debt to equity is one to three. After tax, three quarters of one-third is one quarter—so add one to get one point two five, and multiply by zero point eight. What does the beta become?
+> 5 C: "Neighbours' beta WITHOUT debt 0.8 · × ( 1 + 0.75 × 1 ÷ 3 ) = ?" · H: 18 s
 
 N033 · One. That's where it came from.
 > 5 B: "0.8 × 1.25 = 1.0 = LEVERED BETA"
@@ -141,7 +141,7 @@ N038 · And if one issues new shares, the issue costs something. Four per cent. 
 N039 · Fifteen point three three. New shares cost more than profits that one has kept.
 > 5 B: "8.33 + 7 = 15.33% · new equity costs MORE than retained earnings"
 
-N040 · Nazeer sees his chance. Then we take the profits that Rohini has left in the firm. They cost nothing. What does Padmini say?
+N040 · Nazeer sees a shortcut. Why don't we simply use the profits that Rohini has left in the firm? They cost nothing, he says. What does Padmini say?
 > 5 C: "RETAINED EARNINGS are free → ?" · H: 6 s
 
 N041 · They cost as much as other equity. For the owners could have earned it elsewhere.
@@ -187,7 +187,7 @@ N053 · Twelve point seven.
 > 6 B: "8.8 + 1.1 + 2.8 = 12.7%"
 
 N054 · And one with tax. Equity sixty-five per cent at fourteen. Debt thirty-five at ten before tax. Tax thirty. The weighted average?
-> 6 C: "0.65 × 14 + 0.35 × 10 × 0.70 = ?" · H: 16 s
+> 6 C: "0.65 × 14 + 0.35 × 10 × 0.70 = ?" · H: 22 s
 
 N055 · Eleven point five five.
 > 6 B: "9.1 + 2.45 = 11.55%"
@@ -219,7 +219,7 @@ N063 · Two and three.
 
 ## And how fast does it grow?
 
-N064 · Earlier we said, Kudla grows five per cent for ever. Who told us that? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
+N064 · One more piece behind that dividend formula: earlier we assumed a growth rate, like five per cent a year for Kudla. Where does that growth number actually come from? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
 > 7 C: "GROWTH from: 1 HISTORICAL · 2 ANALYST forecasts · 3 FUNDAMENTALS"
 
 N065 · The third one is the most honest. What a firm wants to grow, it must first put in. Kudla puts two of its six crore back in. A third. And earns fifteen per cent on what is stuck in it. How fast does it grow?
@@ -265,7 +265,7 @@ N077 · Two crore ten.
 > 8 B: "0.72 + 1.38 = ₹2.10 crore"
 
 N078 · Question three. The cost of debt after tax?
-> 8 C: "3. 2.10 ÷ 20 × 0.70 = ?" · H: 14 s
+> 8 C: "3. 2.10 ÷ 20 × 0.70 = ?" · H: 18 s
 
 N079 · Seven point three five per cent.
 > 8 B: "10.5% × 0.70 = 7.35%"
@@ -277,7 +277,7 @@ N081 · Eighteen.
 > 8 B: "18%"
 
 N082 · Question five. And together?
-> 8 C: "5. 0.40 × 7.35 + 0.60 × 18 = ?" · H: 14 s
+> 8 C: "5. 0.40 × 7.35 + 0.60 × 18 = ?" · H: 20 s
 
 N083 · Thirteen point seven four per cent.
 > 8 B: "2.94 + 10.80 = 13.74%"
