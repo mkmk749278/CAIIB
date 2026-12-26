@@ -32,7 +32,7 @@ N005 · Eighteen must lie in cash, gold, or government securities. That is the s
 
 > 1 C: "STATUTORY LIQUIDITY RATIO (SLR) 18 %: cash, gold, government securities (Banking Regulation Act s. 24)"
 
-N006 · The rest we may lend. But not only to those whom we like best. If every bank chose freely, all the money would go to steel mills, and Nagappa with his two acres of onions would get nothing.
+N006 · The rest we can lend out. But not only to the borrowers we like best. If every bank chose freely, all the money would go to steel mills, and Nagappa with his two acres of onions would get nothing.
 
 > 1 C: "The rest: loans · but not only to the biggest"
 
@@ -48,7 +48,7 @@ N009 · Schools and hospitals, which are called social infrastructure. Solar and
 
 > 1 C: "6. SOCIAL INFRASTRUCTURE · 7. RENEWABLE ENERGY · 8. OTHERS"
 
-N010 · Each group gets its own rules next time. Today we only count. The rules in this shape have been in force since the first of April twenty twenty-five.
+N010 · Each group gets its own rules next time. Today we only look at the targets. These updated rules have been in force since the first of April twenty twenty-five.
 
 > 1 C: "Present framework: since 1 APRIL 2025 (reissued in 2026)"
 
@@ -74,7 +74,7 @@ N015 · Urban Cooperative Banks, also sixty.
 
 > 1 C: "URBAN CO-OPERATIVE BANKS: 60 %"
 
-N016 · And the Regional Rural Banks, who live among the villages, seventy-five. That is the highest.
+N016 · And the Regional Rural Banks, which work right in the villages, seventy-five. That is the highest.
 
 > 1 C: "REGIONAL RURAL BANKS: 75 %, the highest"
 
@@ -154,7 +154,7 @@ N034 · You will calculate it in the next class. For today, think of it as the l
 
 > 1 C: "Loans, with some additions and deductions (next class)"
 
-N035 · A bank also has promises, guarantees and letters of credit. These are its off-balance sheet exposures. If their credit equivalent is larger than the A-N-B-C, we take that figure instead.
+N035 · A bank also has promises like guarantees and letters of credit. These are its off-balance sheet exposures. If their loan-equivalent value, called the credit equivalent, is larger than the A-N-B-C, we take that figure instead.
 
 > 1 C: "or the CREDIT EQUIVALENT of off-balance-sheet exposures (CEOBSE), whichever is HIGHER"
 
@@ -176,7 +176,7 @@ N039 · Four hundred, one hundred and eighty, and seventy-five crore.
 
 ## Balapur Road, Mun Commercial Bank
 
-N040 · Now help somebody who is new to this. Vikas at Mun Commercial Bank on Balapur Road has been given the report for four banks, because he once said that he likes numbers.
+N040 · Now help somebody who is new to this. Vikas at Mun Commercial Bank on Balapur Road has been given the report for two banks, because he once said that he likes numbers.
 
 > 1 C: "Case: Mun Commercial Bank, Balapur Road · Vikas"
 
@@ -188,7 +188,7 @@ N042 · Three thousand one hundred and twenty.
 
 > 1 C: "60 % = 3,120"
 
-N043 · And how much of that must go to the weaker sections?
+N043 · And of that five thousand two hundred A-N-B-C, how much must go to the weaker sections?
 
 > 1 C: "Q2. Same bank → weaker sections?" · H: 9 s
 
@@ -204,7 +204,7 @@ N046 · Three hundred and ninety.
 
 > 1 C: "7.5 % = 390"
 
-N047 · The last one is a foreign bank with eleven branches. It has given thirty-two per cent as export credit, and nothing else. Has it done its duty?
+N047 · The second one is a foreign bank with eleven branches. It has given thirty-two per cent as export credit, and nothing else. Has it done its duty?
 
 > 1 C: "Q4. Foreign bank, 11 branches: export 32 %, other 0 → done?" · H: 7 s
 

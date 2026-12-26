@@ -40,7 +40,7 @@ N007 · Fifty, forty-five, thirty-five. This has come thirteen times.
 
 > 1 C: "50 · 45 · 35"
 
-N008 · And the house itself may not be too costly. Sixty-three lakh in the largest towns, fifty-seven in the middle ones, forty-four in the small ones.
+N008 · And the house itself cannot be too costly. Sixty-three lakh in the largest towns, fifty-seven in the middle ones, forty-four in the small ones.
 
 > 1 C: "Maximum COST of the house: Rs 63 · 57 · 44 lakh"
 
@@ -116,7 +116,7 @@ N025 · Renewable energy, solar and wind. Thirty-five crore for a plant. And ten
 
 > 1 C: "RENEWABLE ENERGY: Rs 35 CRORE per borrower · Rs 10 LAKH per household"
 
-N026 · And each loan hangs on one sheet only. You may not count the farmer's solar pump twice.
+N026 · And each loan hangs on one sheet only. You cannot count the farmer's solar pump twice toward the forty per cent total.
 
 > 1 C: "One loan = ONE category only"
 
@@ -162,7 +162,7 @@ N036 · No. They are priority sector, but they are not weak as a group.
 
 > 1 C: "MSME as a whole: NOT weaker section"
 
-N037 · And the small farmer? He hangs on two pegs. He counts for the ten per cent of the small farmers, and for the twelve of the weaker sections.
+N037 · And the small farmer? Within the sub-targets, he hangs on two pegs. He counts for the ten per cent small-farmer sub-target and also for the twelve per cent weaker-sections sub-target.
 
 > 1 C: "Small and marginal farmer: counts for BOTH sub-targets"
 
@@ -206,7 +206,7 @@ N046 · It does not count.
 
 ## Five questions, the way they come in the paper
 
-N047 · Five from the paper. One. Up to which sum does an education loan count?
+N047 · Five from the paper. One. Up to what amount does an education loan count?
 
 > 1 C: "1. Education loan up to?" · H: 5 s
 
@@ -230,7 +230,7 @@ N052 · Medium enterprises.
 
 > 1 C: "Medium enterprises"
 
-N053 · Four. What is the line for agriculture infrastructure?
+N053 · Four. What is the limit for agriculture infrastructure?
 
 > 1 C: "4. Agriculture infrastructure?" · H: 5 s
 
@@ -260,7 +260,7 @@ N059 · Eight, twelve, thirty-five crore. And the last. Whose housing loan never
 
 > 1 C: "Memory 3: never counts?" · H: 5 s
 
-N060 · That of the bank's own people.
+N060 · The bank's own staff.
 
 > 1 C: "Own employees"
 

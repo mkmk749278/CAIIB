@@ -10,11 +10,11 @@
 
 ## Opening
 
-N001 · Listen. You hear nothing, and that is the trouble. In Latha's hall behind the railway station of Hosapete forty sewing machines have stopped, and we from Kadamba Bank stand between them, our manager Gowri, Keerthana and you.
+N001 · Listen. You hear nothing, and that is the trouble. In Latha's workshop behind Hosapete railway station, forty sewing machines have stopped, and our team from Kadamba Bank, manager Gowri, Keerthana, and you, is standing among them.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Her company makes shirts. It can pay nobody any more, not us, not the workers, not the tax. If each of them pulls out one machine, forty machines are gone, and nobody makes a shirt again. You were asked who decides then.
+N002 · Her company makes shirts. It cannot pay anyone anymore, not us, not the workers, not the tax. If each of them pulls out one machine, forty machines are gone, and nobody makes a shirt again. You were asked who decides then.
 
 > 1 C: "Homework: a company cannot pay anybody → who decides?"
 
@@ -62,7 +62,7 @@ N012 · Latha's company is late with two crore. We go to the tribunal, and it sa
 
 > 1 C: "Tribunal admits the case → insolvency commencement date"
 
-N013 · Nobody may sue her now. Nobody may take a machine out. Not even we, with our SARFAESI letter. The word for it is moratorium.
+N013 · Nobody can sue her now. Nobody can take a machine out, not even us, with our SARFAESI notice. The word for it is moratorium.
 
 > 1 C: "MORATORIUM, s. 14: no suits, no transfer of assets, no SARFAESI action"
 
@@ -80,7 +80,7 @@ N016 · No. It must wait like everybody else.
 
 ## Who is the boss now?
 
-N017 · Latha may not run the company in this time. The tribunal gives the keys to a professional, the resolution professional.
+N017 · Latha cannot run the company during this time. The tribunal hands the keys to an outside specialist, the resolution professional.
 
 > 1 C: "RESOLUTION PROFESSIONAL: runs the company and conducts the process"
 
@@ -126,7 +126,7 @@ N027 · Old papers ask for one more, the fast-track process, ninety days. That w
 
 > 1 C: "FAST-TRACK process: 90 days · OMITTED since 26 May 2026"
 
-N028 · And a new one came in with the same Act, a process that creditors start. If you see that name, it is not a printing mistake.
+N028 · And a new one came in with the same Act, a creditor-initiated process that lenders can start. If you see that phrase in the paper, it is not a printing mistake.
 
 > 1 C: "NEW 2026: CREDITOR-INITIATED Insolvency Resolution Process (CIIRP)"
 
@@ -218,7 +218,7 @@ N049 · In one hundred and twenty.
 
 > 1 C: "120 days"
 
-N050 · Five. May one appeal against a plan because it breaks a law?
+N050 · Five. Can someone appeal against a plan because it breaks a law?
 
 > 1 C: "5. Plan contravenes a law → appeal?" · H: 5 s
 

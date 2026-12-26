@@ -70,7 +70,7 @@ N014 · There we ask, is it out of order? And there are three ways, each for nin
 
 > 1 C: ""OUT OF ORDER" for 90 days, 3 tests"
 
-N015 · First. He has taken more than he may, and he stays above that line for ninety days.
+N015 · First. He has taken more than his allowed limit, and he stays above that limit for ninety days.
 
 > 1 C: "1. Balance CONTINUOUSLY above the limit or drawing power for 90 days"
 
@@ -90,11 +90,11 @@ N019 · He is inside, and it is out of order all the same. Six is less than ten.
 
 > 1 C: "Test 3 → out of order → NPA"
 
-N020 · There is also a sleepy way. Such a limit is given for one year, then we look at it again. Suppose nobody does that. After one hundred and eighty days it becomes an N-P-A, even if he pays every rupee on time.
+N020 · There is also a renewal rule for overdraft and cash credit accounts. Such a limit is given for one year, then we review and renew it. Suppose nobody renews it. After one hundred and eighty days from the due date, it becomes an N-P-A, even if he pays every rupee on time.
 
 > 1 C: "Limit not REVIEWED / RENEWED within 180 DAYS from the due date → NPA"
 
-N021 · And what if we bought a bill from him, and the buyer does not pay it? There it is again more than ninety days.
+N021 · And what if Channappa gives us a buyer's bill to get money upfront, and the buyer does not pay on time? There it is again more than ninety days.
 
 > 1 C: "BILLS purchased / discounted: overdue more than 90 days"
 
@@ -142,7 +142,7 @@ N031 · No. All of them turn bad together. We do not judge the loan, we judge th
 
 > 1 C: "BORROWER-WISE, not facility-wise: all facilities become NPA"
 
-N032 · And that is true for every kind where we have given money. Term loans, overdrafts, bills, leased machines.
+N032 · And that is true for every facility where we have given money. Term loans, overdrafts, bills, leased machines.
 
 > 1 C: "Any FUND-BASED facility can become an NPA"
 
@@ -164,7 +164,7 @@ N036 · And if it is a State Government's guarantee? Then nothing is different. 
 
 > 1 C: "STATE Government guarantee: normal rule, more than 90 days"
 
-N037 · But the bank may not cheat itself. As long as no money comes, it may not count any interest as income, even with the Central guarantee.
+N037 · But the bank cannot fool itself. As long as no money comes in, it cannot count any interest as income, even with the Central guarantee.
 
 > 1 C: "Income: only when RECEIVED, even here"
 
@@ -266,7 +266,7 @@ N060 · Over the limit, no credits, or credits below the interest, each for nine
 
 > 1 C: "Memory 2: whose guarantee?" · H: 5 s
 
-N061 · That of the Central Government, until it refuses. And the last. One of four loans turns bad. How many are bad now?
+N061 · The Central Government's guarantee, until it refuses to pay. And the last. One of four loans turns bad. How many are bad now?
 
 > 1 C: "Central, until repudiated · Memory 3: one of four → how many NPAs?" · H: 5 s
 

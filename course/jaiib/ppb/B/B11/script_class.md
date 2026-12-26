@@ -48,15 +48,15 @@ N009 · For medium enterprises, and for most others, point four.
 
 > 1 C: "0.40 %: MEDIUM enterprises + most other loans"
 
-N010 · Then buildings that are built to be sold or rented, shops, offices, malls. That is commercial real estate, and it turns bad more often. So one per cent.
+N010 · Then loans to builders putting up shops, offices, and malls to sell or rent. That is commercial real estate, and it turns bad more often. So one per cent.
 
 > 1 C: "1.00 %: COMMERCIAL REAL ESTATE (CRE)"
 
-N011 · If they build flats for families, point seven five.
+N011 · If a builder is putting up residential flats for families, point seven five.
 
 > 1 C: "0.75 %: CRE – RESIDENTIAL HOUSING (CRE-RH)"
 
-N012 · As long as they are still building, it is a quarter more in both cases.
+N012 · As long as the project is still under construction, it is a quarter per cent more in both cases.
 
 > 1 C: "During CONSTRUCTION: CRE 1.25 % · CRE-RH 1.00 %"
 
@@ -78,7 +78,7 @@ N016 · A quarter, point four, and one.
 
 ## The first box
 
-N017 · Channappa's loan lies in the box substandard. He owes twelve lakh, and his drilling machine covers it. How much do we put aside?
+N017 · Channappa's loan lies in the substandard box. He owes twelve lakh, and his drilling machine covers it. How much do we put aside?
 
 > 1 C: "Substandard, secured, Rs 12 lakh → 15 % = ?" · H: 8 s
 
@@ -104,7 +104,7 @@ N022 · Two lakh fifty thousand.
 
 ## The box with three shelves
 
-N023 · After twelve months comes the box doubtful. And here one new idea is important. We cut the loan into two pieces. The piece that the security covers, the secured part. And the piece that hangs in the air, the unsecured part.
+N023 · After twelve months it moves into the doubtful box. And here one new idea is important. We cut the loan into two pieces. The piece that the security covers, the secured part. And the piece that hangs in the air, the unsecured part.
 
 > 1 C: "DOUBTFUL: split into SECURED part and UNSECURED part"
 
@@ -158,7 +158,7 @@ N035 · Second shelf. One lakh twenty thousand, and three lakh. Together four la
 
 ## What comes next year
 
-N036 · One more thing from RBI, and it is already printed. From April twenty twenty-seven banks will not wait until a loan turns bad. They will calculate from the first day how much could be lost.
+N036 · One more thing from RBI, and the rules are already out. From April twenty twenty-seven banks will not wait until a loan turns bad. They will calculate from the first day how much could be lost.
 
 > 1 C: "Issued, in force from 1 APRIL 2027: EXPECTED CREDIT LOSS (ECL)"
 
