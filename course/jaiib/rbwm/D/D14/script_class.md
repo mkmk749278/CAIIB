@@ -228,146 +228,150 @@ N052 · Less.
 
 > 1 C: "Less"
 
+N053 · The same formula tells us how much somebody still owes. We simply take n as the months that are left.
+
+> 1 C: "OUTSTANDING balance = instalment × (F − 1) ÷ (r × F), with n = months LEFT (asked: 60 of 240 paid)"
+
 ## If the rate changes
 
-N053 · Purushottam has a floating rate. What happens if it rises?
+N054 · Purushottam has a floating rate. What happens if it rises?
 
 > 1 C: "Floating rate rises"
 
-N054 · Then he has a choice. A higher instalment, a longer time, or a bit of both.
+N055 · Then he has a choice. A higher instalment, a longer time, or a bit of both. For the new instalment we use the same formula again. But P is now what he still owes, r is the new rate, and n is only the months that are left.
 
 > 1 C: "Borrower's CHOICE: higher EMI · longer TERM · both"
 
-N055 · But the time cannot be stretched so far that the instalment does not even cover the interest. Then the debt would grow, and that is not allowed.
+N056 · But the time cannot be stretched so far that the instalment does not even cover the interest. Then the debt would grow, and that is not allowed.
 
 > 1 C: "NO negative amortisation: EMI must cover the interest"
 
-N056 · And while the house is still under construction? The bank has paid out only a part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
+N057 · And while the house is still under construction? The bank has paid out only a part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
 
 > 1 C: "PRE-EMI INTEREST: only interest, on the part paid out"
 
-N057 · Eight lakh of his loan have been paid out, at nine per cent a year. How much interest does he pay for one month?
+N058 · Eight lakh of his loan have been paid out, at nine per cent a year. How much interest does he pay for one month?
 
 > 1 C: "Rs 8 lakh paid out, 9 % → one month?" · H: 9 s
 
-N058 · Six thousand rupees.
+N059 · Six thousand rupees.
 
 > 1 C: "8,00,000 × 0.75 % = Rs 6,000"
 
-N059 · When he pays only this pre-E-M-I interest, does his debt become smaller?
+N060 · When he pays only this pre-E-M-I interest, does his debt become smaller?
 
 > 1 C: "Pre-EMI: does the debt fall?" · H: 5 s
 
-N060 · No. He has not paid back any principal.
+N061 · No. He has not paid back any principal.
 
 > 1 C: "No"
 
 ## Karempudi, Naguleru Commercial Bank
 
-N061 · Now some practice. In Karempudi, Sushma of Naguleru Commercial Bank has a loan for a shoemaker. It is one lakh rupees, at ten per cent, for one year.
+N062 · Now some practice. In Karempudi, Sushma of Naguleru Commercial Bank has a loan for a shoemaker. It is one lakh rupees, at ten per cent, for one year.
 
 > 1 C: "Case: Naguleru Commercial Bank, Karempudi · Sushma · loan Rs 1 lakh, 10 %, 12 months"
 
-N062 · His instalment is eight thousand seven hundred and ninety-two rupees. How much of the first one is interest?
+N063 · His instalment is eight thousand seven hundred and ninety-two rupees. How much of the first one is interest?
 
 > 1 C: "Q1. EMI 8,792 · interest in month 1 = 1,00,000 × 10 % ÷ 12 = ?" · H: 10 s
 
-N063 · Eight hundred and thirty-three rupees.
+N064 · Eight hundred and thirty-three rupees.
 
 > 1 C: "Rs 833"
 
-N064 · And how much of the first instalment is principal?
+N065 · And how much of the first instalment is principal?
 
 > 1 C: "Q2. 8,792 − 833 = ?" · H: 7 s
 
-N065 · Seven thousand nine hundred and fifty-nine.
+N066 · Seven thousand nine hundred and fifty-nine.
 
 > 1 C: "Rs 7,959"
 
-N066 · He pays twelve such instalments. How much interest does he pay in the whole year?
+N067 · He pays twelve such instalments. How much interest does he pay in the whole year?
 
 > 1 C: "Q3. 8,792 × 12 − 1,00,000 = ?" · H: 10 s
 
-N067 · Five thousand five hundred and four.
+N068 · Five thousand five hundred and four.
 
 > 1 C: "Rs 5,504"
 
-N068 · And Mr D'Costa Rao, the manager, puts ten per cent into the formula for r. What is wrong with that?
+N069 · And Mr D'Costa Rao, the manager, puts ten per cent into the formula for r. What is wrong with that?
 
 > 1 C: "Q4. r = 10 % in the EMI formula → ?" · H: 6 s
 
-N069 · That is the rate for a year. He must use the rate for one month.
+N070 · That is the rate for a year. He must use the rate for one month.
 
 > 1 C: "Rate per month: 10 ÷ 12"
 
 ## Five questions, the way they come in the paper
 
-N070 · Five from the paper. One. What does n stand for in the E-M-I formula?
+N071 · Five from the paper. One. What does n stand for in the E-M-I formula?
 
 > 1 C: "1. n = ?" · H: 5 s
 
-N071 · The number of months.
+N072 · The number of months.
 
 > 1 C: "Number of monthly instalments"
 
-N072 · Two. Which part of the instalment becomes smaller every month, the interest or the principal?
+N073 · Two. Which part of the instalment becomes smaller every month, the interest or the principal?
 
 > 1 C: "2. Falls every month: interest or principal?" · H: 5 s
 
-N073 · The interest.
+N074 · The interest.
 
 > 1 C: "Interest"
 
-N074 · Three. While the house is under construction, what does the borrower pay?
+N075 · Three. While the house is under construction, what does the borrower pay?
 
 > 1 C: "3. During construction: pays?" · H: 6 s
 
-N075 · Pre-E-M-I interest, on the amount that has been paid out.
+N076 · Pre-E-M-I interest, on the amount that has been paid out.
 
 > 1 C: "Pre-EMI interest"
 
-N076 · Four. How do you calculate the total interest on a loan?
+N077 · Four. How do you calculate the total interest on a loan?
 
 > 1 C: "4. Total interest = ?" · H: 7 s
 
-N077 · The instalment, multiplied by the number of months, minus the loan.
+N078 · The instalment, multiplied by the number of months, minus the loan.
 
 > 1 C: "EMI × n − P"
 
-N078 · Five. If the loan runs longer, does the instalment become higher or lower?
+N079 · Five. If the loan runs longer, does the instalment become higher or lower?
 
 > 1 C: "5. Longer term → EMI?" · H: 5 s
 
-N079 · Lower. But the total interest becomes higher.
+N080 · Lower. But the total interest becomes higher.
 
 > 1 C: "Falls (total interest rises)"
 
 ## From memory
 
-N080 · The ink is still on his palm, so let us check three things from memory. One. The rate is twelve per cent a year. What is r in the formula?
+N081 · The ink is still on his palm, so let us check three things from memory. One. The rate is twelve per cent a year. What is r in the formula?
 
 > 1 C: "Memory 1: 12 % a year → r?" · H: 5 s
 
-N081 · Zero point zero one. Two. When a floating rate rises, which three choices does the borrower have?
+N082 · Zero point zero one. Two. When a floating rate rises, which three choices does the borrower have?
 
 > 1 C: "Memory 2: rate rises: three choices?" · H: 7 s
 
-N082 · A higher instalment, a longer time, or both. And the last one. What is the E-M-I formula?
+N083 · A higher instalment, a longer time, or both. And the last one. What is the E-M-I formula?
 
 > 1 C: "Memory 3: EMI = ?" · H: 9 s
 
-N083 · P multiplied by r multiplied by F, divided by F minus one.
+N084 · P multiplied by r multiplied by F, divided by F minus one.
 
 > 1 C: "P × r × F ÷ (F − 1)"
 
-N084 · In ten years, says Purushottam, I shall be seventy-seven, and then the balcony is mine. He washes only the other hand.
+N085 · In ten years, says Purushottam, I shall be seventy-seven, and then the balcony is mine. He washes only the other hand.
 
 > 1 M: centre "D14: the instalment" · "EMI = P r F ÷ (F − 1), r per month, n in months" · "First month: interest = P × r" · "Interest falls, principal rises" · "Total interest = EMI × n − P" · "Loan = EMI (F − 1) ÷ (r F)" · "Rate up: EMI, term, both · pre-EMI: interest only"
 
-N085 · But is the flat worth the price that he pays? How does a valuer find that out?
+N086 · But is the flat worth the price that he pays? How does a valuer find that out?
 
 > 1 C: "Homework: how does a valuer find out what a house is worth?"
 
-N086 · On the soap there is a blue stripe now.
+N087 · On the soap there is a blue stripe now.
 
 > 1 C: "Next: valuing a house"

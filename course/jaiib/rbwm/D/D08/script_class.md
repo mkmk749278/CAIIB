@@ -98,7 +98,7 @@ N021 · Short-term. It is less than twenty-two months.
 
 > 1 C: "Short-term: 21½ months"
 
-## How one reckons
+## How large is the gain?
 
 N022 · Now, how do we calculate the gain? We start with the sale price.
 
@@ -188,7 +188,7 @@ N042 · And now the word that is asked more often than any other in this chapter
 
 > 1 C: "INDEXATION (asked 31 times)"
 
-N043 · Forty lakh rupees in twenty twenty could buy more than forty lakh today. So the old law allowed you to raise your old cost, because prices had risen.
+N043 · Forty lakh rupees in twenty twenty could buy more than forty lakh today. So the old law allowed you to raise your old cost on paper, because prices had risen.
 
 > 1 C: "Raise the OLD COST by inflation"
 
@@ -196,7 +196,7 @@ N044 · For that there is an index number for every year, the Cost Inflation Ind
 
 > 1 C: "COST INFLATION INDEX (CII): 2001-02 = 100"
 
-N045 · You multiply the cost by the index of the year of sale, and divide by the index of the year of purchase. The result is the indexed cost.
+N045 · You multiply the old cost, or the cost of an improvement, by the index of the year of sale, and divide by the index of the year of purchase. The result is the indexed cost.
 
 > 1 C: "INDEXED COST = cost × index of SALE year ÷ index of PURCHASE year"
 
@@ -240,7 +240,7 @@ N055 · No. Only for land and buildings bought before the twenty-third of July t
 
 > 1 C: "No: 12.5 % only"
 
-## What one has inherited
+## An inherited house
 
 N056 · Now a special case. A woman inherits her father's house, and sells it after five months. Is her gain short-term?
 
@@ -274,112 +274,124 @@ N063 · Long-term.
 
 > 1 C: "Long-term"
 
+N064 · And if fire or a flood destroys a house, the money from the insurance also counts as a capital gain. It is taxed in the year in which it comes.
+
+> 1 C: "INSURANCE money for a destroyed asset (fire, flood, riot): capital gain in the year of RECEIPT"
+
 ## Sangareddy, Haldi Commercial Bank
 
-N064 · Now some practice. In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax.
+N065 · Now some practice. In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax.
 
 > 1 C: "Case: Haldi Commercial Bank, Sangareddy · Tejasvi"
 
-N065 · He sold gold after three years, with a gain of eight lakh. How much tax is that, before the cess?
+N066 · He sold gold after three years, with a gain of eight lakh. How much tax is that, before the cess?
 
 > 1 C: "Q1. Gold, 3 years, gain Rs 8 lakh → tax?" · H: 9 s
 
-N066 · One lakh rupees.
+N067 · One lakh rupees.
 
 > 1 C: "12.5 % = Rs 1 lakh"
 
-N067 · He sold listed shares after eight months, with a gain of fifty thousand. How much tax is that?
+N068 · He sold listed shares after eight months, with a gain of fifty thousand. How much tax is that?
 
 > 1 C: "Q2. Listed shares, 8 months, gain Rs 50,000 → tax?" · H: 8 s
 
-N068 · Ten thousand rupees.
+N069 · Ten thousand rupees.
 
 > 1 C: "20 % = Rs 10,000"
 
-N069 · He sold a field in a village, far from any town, with a gain of nine lakh. How much tax does he pay on that?
+N070 · He sold a field in a village, far from any town, with a gain of nine lakh. How much tax does he pay on that?
 
 > 1 C: "Q3. Rural field, gain Rs 9 lakh → tax?" · H: 6 s
 
-N070 · Nothing. Such land is not a capital asset.
+N071 · Nothing. Such land is not a capital asset.
 
 > 1 C: "Nil: not a capital asset"
 
-N071 · And Mr Vaz, the manager, says, for gold you can still use indexation. Is that right?
+N072 · And Mr Vaz, the manager, says, for gold you can still use indexation. Is that right?
 
 > 1 C: "Q4. Gold: indexation today?" · H: 5 s
 
-N072 · No. Only for land and buildings that were bought before July twenty twenty-four.
+N073 · No. Only for land and buildings that were bought before July twenty twenty-four.
 
 > 1 C: "No"
 
+N074 · His sister can sell her plot today for fifty-seven lakh, or in a year for seventy lakh. A fund would give her eight per cent on the fifty-seven. Tax aside, should she sell now, or wait?
+
+> 1 C: "Case: 57 lakh now + fund at 8 % · or 70 lakh in a year? (tax aside)" · H: 7 s
+
+N075 · Wait. Fifty-seven lakh would grow only to about sixty-one lakh fifty-six thousand.
+
+> 1 C: "57 × 1.08 = Rs 61.56 lakh < 70 lakh"
+
 ## Five questions, the way they come in the paper
 
-N073 · Five from the paper. One. After how many months is the gain on a house long-term?
+N076 · Five from the paper. One. After how many months is the gain on a house long-term?
 
 > 1 C: "1. House: long-term after?" · H: 5 s
 
-N074 · After more than twenty-four months.
+N077 · After more than twenty-four months.
 
 > 1 C: "More than 24 months"
 
-N075 · Two. And after how many months for listed shares?
+N078 · Two. And after how many months for listed shares?
 
 > 1 C: "2. Listed shares?" · H: 5 s
 
-N076 · After more than twelve months.
+N079 · After more than twelve months.
 
 > 1 C: "More than 12 months"
 
-N077 · Three. At what rate is a long-term gain on listed shares taxed, and how much of it is free each year?
+N080 · Three. At what rate is a long-term gain on listed shares taxed, and how much of it is free each year?
 
 > 1 C: "3. Long-term, listed shares: rate, above?" · H: 7 s
 
-N078 · At twelve and a half per cent, and one lakh twenty-five thousand is free.
+N081 · At twelve and a half per cent, and one lakh twenty-five thousand is free.
 
 > 1 C: "12.5 % above Rs 1.25 lakh"
 
-N079 · Four. In which year does the Cost Inflation Index start with one hundred?
+N082 · Four. In which year does the Cost Inflation Index start with one hundred?
 
 > 1 C: "4. Index: base year?" · H: 6 s
 
-N080 · In two thousand one to two.
+N083 · In two thousand one to two.
 
 > 1 C: "2001-02 = 100"
 
-N081 · Five. Is stock-in-trade a capital asset?
+N084 · Five. Is stock-in-trade a capital asset?
 
 > 1 C: "5. Stock-in-trade = capital asset?" · H: 5 s
 
-N082 · No.
+N085 · No.
 
 > 1 C: "No"
 
 ## From memory
 
-N083 · The box of sweets is half empty, so let us check three things from memory. One. What is the rate for a short-term gain on listed shares?
+N086 · The box of sweets is half empty, so let us check three things from memory. One. What is the rate for a short-term gain on listed shares?
 
 > 1 C: "Memory 1: short-term, listed shares?" · H: 5 s
 
-N084 · Twenty per cent. Two. When you sell something that you inherited, whose years are counted?
+N087 · Twenty per cent. Two. When you sell something that you inherited, whose years are counted?
 
 > 1 C: "Memory 2: inherited: whose years count?" · H: 6 s
 
-N085 · Yours, and those of the previous owner. And the last one. For which assets can indexation still be used?
+N088 · Yours, and those of the previous owner. And the last one. For which assets can indexation still be used?
 
 > 1 C: "Memory 3: indexation still possible for?" · H: 7 s
 
-N086 · For land and buildings bought before the twenty-third of July twenty twenty-four.
+N089 · For land and buildings bought before the twenty-third of July twenty twenty-four.
 
 > 1 C: "Land, building bought before 23 July 2024"
 
-N087 · Three lakh twelve thousand. Purushottam takes a sweet himself now, and he chews it for a long time.
+N090 · Three lakh twelve thousand. Purushottam takes a sweet himself now, and he chews it for a long time.
 
 > 1 M: centre "D08: capital gains" · "Asset: not stock, own things, rural field" · "Listed 12 months, all else 24" · "Gain = price − costs" · "Long 12.5 % (shares: 1.25 lakh free) · short: shares 20 %, else slab" · "Index: 2001-02 = 100, only old land, houses" · "Inherited: add the years"
 
-N088 · Is there no way to save this tax, he asks. I would like to buy another flat, a smaller one.
+N091 · Is there no way to save this tax, he asks. I would like to buy another flat, a smaller one.
 
 > 1 C: "Homework: a new flat with the money: does this save the tax?"
 
-N089 · Now Mr Srinivas takes one, too. That, he says, is a much better question.
+N092 · Now Mr Srinivas takes one, too. That, he says, is a much better question.
 
 > 1 C: "Next: saving the tax on a gain"

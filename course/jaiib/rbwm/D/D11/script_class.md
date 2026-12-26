@@ -60,292 +60,296 @@ N012 · And if she refuses the loan, she must give him the reasons in writing. T
 
 > 1 C: "Rejection: REASONS IN WRITING, for every loan"
 
-## How much of his wage?
+N013 · Not only banks give home loans. Housing finance companies do it too, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen. Before that it was the National Housing Bank.
 
-N013 · Now a sum that comes in almost every paper. It shows how much of a person's income already goes into fixed payments. It is the fixed obligation to income ratio, F-O-I-R, FOIR.
+> 1 C: "HOUSING FINANCE COMPANY: a kind of NBFC, mainly home loans · regulator RBI since 2019 (before: NHB)"
+
+## How much of his income?
+
+N014 · Now a sum that comes in almost every paper. It shows how much of a person's income already goes into fixed payments. It is the fixed obligation to income ratio, F-O-I-R, FOIR.
 
 > 1 C: "FIXED OBLIGATION TO INCOME RATIO (FOIR) (asked 12 times)"
 
-N014 · Add up all the instalments of a month, the old ones and the new one, and divide by the net monthly income.
+N015 · Add up all the instalments of a month, the old ones and the new one, and divide by the net monthly income.
 
 > 1 C: "(old instalments + new instalment) ÷ net monthly income"
 
-N015 · Banks usually allow fifty to sixty per cent, because he also has to eat.
+N016 · Banks usually allow fifty to sixty per cent, because he also has to eat.
 
 > 1 C: "Usual limit: 50 to 60 %"
 
-N016 · Purushottam has a net income of one lakh a month. He already pays ten thousand for a car, and five thousand for a television. The new instalment would be thirty-five thousand.
+N017 · Purushottam has a net income of one lakh a month. He already pays ten thousand for a car, and five thousand for a television. The new instalment would be thirty-five thousand.
 
 > 1 C: "Income 1,00,000 · old 10,000 + 5,000 · new 35,000"
 
-N017 · What is his FOIR, in per cent?
+N018 · What is his FOIR, in per cent?
 
 > 1 C: "50,000 ÷ 1,00,000 = ?" · H: 10 s
 
-N018 · Fifty per cent. If the bank allows sixty, he can get the loan.
+N019 · Fifty per cent. If the bank allows sixty, he can get the loan.
 
 > 1 C: "50 % ≤ 60 % → eligible"
 
-N019 · And now two customers. The first earns two lakh, and pays ninety-five thousand in instalments. The second earns one lakh, and pays forty-five thousand. Who has the better ratio?
+N020 · And now two customers. The first earns two lakh, and pays ninety-five thousand in instalments. The second earns one lakh, and pays forty-five thousand. Who has the better ratio?
 
 > 1 C: "95,000 of 2 lakh · 45,000 of 1 lakh → who is better?" · H: 11 s
 
-N020 · The second one. Forty-five per cent is better than forty-seven and a half.
+N021 · The second one. Forty-five per cent is better than forty-seven and a half.
 
 > 1 C: "45 % is better than 47.5 %"
 
-N021 · So look at the share of the income, and not at the rupees.
+N022 · So look at the share of the income, and not at the rupees.
 
 > 1 C: "Look at the RATIO"
 
 ## How much of the house?
 
-N022 · Now the second sum. What part of the price may the bank lend at most? This is the loan to value ratio, and RBI has fixed it.
+N023 · Now the second sum. What part of the price may the bank lend at most? This is the loan to value ratio, and RBI has fixed it.
 
 > 1 C: "LOAN TO VALUE (LTV): highest share of the price"
 
-N023 · For loans up to thirty lakh, it is ninety per cent of the price.
+N024 · For loans up to thirty lakh, it is ninety per cent of the price.
 
 > 1 C: "Loan up to Rs 30 LAKH: 90 %"
 
-N024 · For loans above thirty lakh and up to seventy-five lakh, it is eighty per cent.
+N025 · For loans above thirty lakh and up to seventy-five lakh, it is eighty per cent.
 
 > 1 C: "above 30 to 75 LAKH: 80 %"
 
-N025 · And for loans above seventy-five lakh, it is seventy-five per cent.
+N026 · And for loans above seventy-five lakh, it is seventy-five per cent.
 
 > 1 C: "above Rs 75 LAKH: 75 %"
 
-N026 · Ninety, eighty, seventy-five. The larger the loan, the smaller the share.
+N027 · Ninety, eighty, seventy-five. The larger the loan, the smaller the share.
 
 > 1 C: "90 · 80 · 75"
 
-N027 · The rest of the price is his own money, the margin.
+N028 · The rest of the price is his own money, the margin.
 
 > 1 C: "The rest: his own margin"
 
-N028 · A flat costs one crore. What is the largest loan that he can get?
+N029 · A flat costs one crore. What is the largest loan that he can get?
 
 > 1 C: "House Rs 1 crore → highest loan?" · H: 10 s
 
-N029 · Seventy-five lakh rupees.
+N030 · Seventy-five lakh rupees.
 
 > 1 C: "75 %, or 80 % up to 75 lakh = Rs 75 lakh"
 
-N030 · A house costs twenty lakh. What is the largest loan for that?
+N031 · A house costs twenty lakh. What is the largest loan for that?
 
 > 1 C: "House Rs 20 lakh → highest loan?" · H: 8 s
 
-N031 · Eighteen lakh.
+N032 · Eighteen lakh.
 
 > 1 C: "90 % = Rs 18 lakh"
 
-N032 · Stamp duty and registration charges do not count as part of the price. He must pay them himself.
+N033 · Stamp duty and registration charges do not count as part of the price. He must pay them himself.
 
 > 1 C: "STAMP DUTY, registration: NOT part of the price"
 
-N033 · There is one exception, a house that costs up to ten lakh rupees.
+N034 · There is one exception, a house that costs up to ten lakh rupees.
 
 > 1 C: "Except: house up to Rs 10 LAKH"
 
-N034 · And who says what the house is worth? A valuer from the bank's own list. If there is any doubt, the bank asks for a second valuation.
+N035 · And who says what the house is worth? A valuer from the bank's own list. If there is any doubt, the bank asks for a second valuation.
 
 > 1 C: "VALUER from the bank's panel · doubt → SECOND valuation, check title and tax dues"
 
-N035 · A man says that his land is worth one crore. The papers show unpaid property tax, and the first valuer was in a hurry. What should Rahmath ask for?
+N036 · A man says that his land is worth one crore. The papers show unpaid property tax, and the first valuer was in a hurry. What should Rahmath ask for?
 
 > 1 C: "Claimed value 1 crore, tax dues, doubts → bank?" · H: 7 s
 
-N036 · A second valuation. And she must look into the unpaid tax.
+N037 · A second valuation. And she must look into the unpaid tax.
 
 > 1 C: "Fresh independent valuation + inquiry"
 
-## If one builds oneself
+## If he builds it himself
 
-N037 · Somebody who wants to build on his own plot needs a building plan, approved by the town, in his own name.
+N038 · Somebody who wants to build on his own plot needs a building plan, approved by the town, in his own name.
 
 > 1 C: "Building on a plot: SANCTIONED PLAN in his name, before the loan"
 
-N038 · He also signs an affidavit that he will follow the plan. And within three months after the building is finished, he must bring the completion certificate.
+N039 · He also signs an affidavit that he will follow the plan. And within three months after the building is finished, he must bring the completion certificate.
 
 > 1 C: "AFFIDAVIT: no breach of the plan · COMPLETION CERTIFICATE within 3 MONTHS"
 
-N039 · If he breaks the plan, and builds one floor more, the bank can recall the whole loan.
+N040 · If he breaks the plan, and builds one floor more, the bank can recall the whole loan.
 
 > 1 C: "Breach → bank may recall the whole loan"
 
-N040 · The bank pays out the loan only when all the permissions are there.
+N041 · The bank pays out the loan only when all the permissions are there.
 
 > 1 C: "Loan paid out only after all clearances"
 
-N041 · And if he buys from a builder, the project must be registered with RERA, the real estate authority. That holds for land above five hundred square metres, or for more than eight flats.
+N042 · And if he buys from a builder, the project must be registered with RERA, the real estate authority. That holds for land above five hundred square metres, or for more than eight flats.
 
 > 1 C: "RERA: projects above 500 SQ. METRES or more than 8 FLATS"
 
-N042 · The builder may take at most ten per cent of the price before there is a registered agreement.
+N043 · The builder may take at most ten per cent of the price before there is a registered agreement.
 
 > 1 C: "Builder: at most 10 % advance without a registered agreement"
 
-N043 · A builder wants twenty per cent of the price on a mere handshake. Is that allowed?
+N044 · A builder wants twenty per cent of the price on a mere handshake. Is that allowed?
 
 > 1 C: "Builder wants 20 % on a handshake → ?" · H: 5 s
 
-N044 · No. At most ten per cent.
+N045 · No. At most ten per cent.
 
 > 1 C: "No: at most 10 %"
 
 ## Paper
 
-N045 · Before he signs, Purushottam gets a page with all the costs of the loan. This is the key fact statement. It also shows the annual percentage rate.
+N046 · Before he signs, Purushottam gets a page with all the costs of the loan. This is the key fact statement. It also shows the annual percentage rate.
 
 > 1 C: "KEY FACT STATEMENT (KFS) with the ANNUAL PERCENTAGE RATE"
 
-N046 · The offer is valid for at least three working days, so that he can think about it.
+N047 · The offer is valid for at least three working days, so that he can think about it.
 
 > 1 C: "Valid at least 3 WORKING DAYS (loans of 7 days or more)"
 
-N047 · And he gets a copy of everything that he signs.
+N048 · And he gets a copy of everything that he signs.
 
 > 1 C: "COPY of the agreement and all enclosures"
 
-N048 · The loan papers must be stamped before he signs, or at the same time. Not on the next day.
+N049 · The loan papers must be stamped before he signs, or at the same time. Not on the next day.
 
 > 1 C: "STAMP: BEFORE or AT signing"
 
-N049 · But what about a document that was signed abroad? It must be stamped within three months after it arrives in India.
+N050 · But what about a document that was signed abroad? It must be stamped within three months after it arrives in India.
 
 > 1 C: "Signed ABROAD: stamp within 3 MONTHS of arrival in India (asked)"
 
-N050 · A lawyer also checks the title. Does the seller really own the flat, and is there any other loan on it?
+N051 · A lawyer also checks the title. Does the seller really own the flat, and is there any other loan on it?
 
 > 1 C: "LEGAL check: clear TITLE, 13 to 30 years · no other loan, no court case"
 
-N051 · His nephew Karthik lives in Canada, and he is buying the flat together with him. He cannot come. So he gives his uncle a power of attorney, and his uncle signs for him.
+N052 · His nephew Karthik lives in Canada, and he is buying the flat together with him. He cannot come. So he gives his uncle a power of attorney, and his uncle signs for him.
 
 > 1 C: "Cannot come: POWER OF ATTORNEY"
 
-N052 · A special power of attorney is for one act only. A general one covers many matters.
+N053 · A special power of attorney is for one act only. A general one covers many matters.
 
 > 1 C: "SPECIAL: one act (banks prefer it) · GENERAL: many matters"
 
-N053 · Karthik signs it at the Indian embassy. Then it comes to India, and must be stamped here within three months.
+N054 · Karthik signs it at the Indian embassy. Then it comes to India, and must be stamped here within three months.
 
 > 1 C: "Signed before the INDIAN EMBASSY or consulate → stamped here within 3 months"
 
-N054 · His document arrived in Bengaluru on the fifth of May. Until which date must it be stamped?
+N055 · His document arrived in Bengaluru on the fifth of May. Until which date must it be stamped?
 
 > 1 C: "Arrived on 5 May → stamped until?" · H: 7 s
 
-N055 · Until the fifth of August.
+N056 · Until the fifth of August.
 
 > 1 C: "5 August"
 
 ## Yeleswaram, Yeleru Commercial Bank
 
-N056 · Now some practice. In Yeleswaram, Sindhu of Yeleru Commercial Bank has three loan applications on her desk.
+N057 · Now some practice. In Yeleswaram, Sindhu of Yeleru Commercial Bank has three loan applications on her desk.
 
 > 1 C: "Case: Yeleru Commercial Bank, Yeleswaram · Sindhu"
 
-N057 · A teacher has a net income of eighty thousand. With the new loan, all his instalments would be forty-four thousand. What is his FOIR, in per cent?
+N058 · A teacher has a net income of eighty thousand. With the new loan, all his instalments would be forty-four thousand. What is his FOIR, in per cent?
 
 > 1 C: "Q1. 44,000 ÷ 80,000 = ?" · H: 9 s
 
-N058 · Fifty-five per cent.
+N059 · Fifty-five per cent.
 
 > 1 C: "55 %"
 
-N059 · A house costs fifty lakh. What is the largest loan for it?
+N060 · A house costs fifty lakh. What is the largest loan for it?
 
 > 1 C: "Q2. House Rs 50 lakh → highest loan?" · H: 9 s
 
-N060 · Forty lakh rupees. That is eighty per cent.
+N061 · Forty lakh rupees. That is eighty per cent.
 
 > 1 C: "80 % = Rs 40 lakh"
 
-N061 · The third application is refused. The customer asks why, and the answer is, that is our policy. Is this enough?
+N062 · The third application is refused. The customer asks why, and the answer is, that is our policy. Is this enough?
 
 > 1 C: "Q3. "Refused, our policy" → enough?" · H: 6 s
 
-N062 · No. He must get the reasons in writing.
+N063 · No. He must get the reasons in writing.
 
 > 1 C: "No: written reasons"
 
-N063 · And Mr Mendonca, the manager, says, let him sign today, we will stamp the papers tomorrow. Is that right?
+N064 · And Mr Mendonca, the manager, says, let him sign today, we will stamp the papers tomorrow. Is that right?
 
 > 1 C: "Q4. Sign today, stamp tomorrow?" · H: 6 s
 
-N064 · No. They must be stamped before he signs, or at the same time.
+N065 · No. They must be stamped before he signs, or at the same time.
 
 > 1 C: "Before or at signing"
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. FOIR compares two things. What are they?
+N066 · Five from the paper. One. FOIR compares two things. What are they?
 
 > 1 C: "1. FOIR = ?" · H: 7 s
 
-N066 · All the monthly instalments, and the net monthly income.
+N067 · All the monthly instalments, and the net monthly income.
 
 > 1 C: "Fixed obligations ÷ net monthly income"
 
-N067 · Two. For a loan above seventy-five lakh, what is the highest loan to value ratio?
+N068 · Two. For a loan above seventy-five lakh, what is the highest loan to value ratio?
 
 > 1 C: "2. LTV above Rs 75 lakh?" · H: 5 s
 
-N068 · Seventy-five per cent.
+N069 · Seventy-five per cent.
 
 > 1 C: "75 %"
 
-N069 · Three. A document was signed abroad. Within how many months after its arrival must it be stamped?
+N070 · Three. A document was signed abroad. Within how many months after its arrival must it be stamped?
 
 > 1 C: "3. Signed abroad: stamp within?" · H: 5 s
 
-N070 · Within three months.
+N071 · Within three months.
 
 > 1 C: "3 months"
 
-N071 · Four. Which power of attorney is for one act only, the special or the general one?
+N072 · Four. Which power of attorney is for one act only, the special or the general one?
 
 > 1 C: "4. One act only: which power of attorney?" · H: 5 s
 
-N072 · The special one.
+N073 · The special one.
 
 > 1 C: "Special"
 
-N073 · Five. Can a good security replace the appraisal of the borrower?
+N074 · Five. Can a good security replace the appraisal of the borrower?
 
 > 1 C: "5. Security instead of appraisal?" · H: 5 s
 
-N074 · No.
+N075 · No.
 
 > 1 C: "No"
 
 ## From memory
 
-N075 · He has loosened his tie, so let us check three things from memory. One. What are the three loan to value ratios?
+N076 · He has loosened his tie, so let us check three things from memory. One. What are the three loan to value ratios?
 
 > 1 C: "Memory 1: LTV: three steps?" · H: 8 s
 
-N076 · Ninety, eighty, seventy-five per cent. Two. Which costs are not part of the price of a house?
+N077 · Ninety, eighty, seventy-five per cent. Two. Which costs are not part of the price of a house?
 
 > 1 C: "Memory 2: not part of the price?" · H: 6 s
 
-N077 · Stamp duty and registration charges. And the last one. For how many days is the key fact statement valid, at least?
+N078 · Stamp duty and registration charges. And the last one. For how many days is the key fact statement valid, at least?
 
 > 1 C: "Memory 3: KFS valid for?" · H: 5 s
 
-N078 · For three working days.
+N079 · For three working days.
 
 > 1 C: "3 working days"
 
-N079 · Rahmath has asked him forty-one questions. But nobody has asked me whether I like it there, he says. Do you like it there? Yes, he says. The balcony.
+N080 · Rahmath has asked him forty-one questions. But nobody has asked me whether I like it there, he says. Do you like it there? Yes, he says. The balcony.
 
 > 1 M: centre "D11: home loan" · "Able, willing, risk · security is no substitute" · "FOIR up to 50 to 60 %" · "LTV 90, 80, 75 · stamp duty outside" · "Plan, affidavit, completion certificate 3 months · RERA" · "KFS 3 days · stamp before signing, abroad 3 months · special power"
 
-N080 · And does he save tax with such a loan? And if Karthik pays half of it, does he save tax too?
+N081 · And does he save tax with such a loan? And if Karthik pays half of it, does he save tax too?
 
 > 1 C: "Homework: a joint home loan: who saves how much tax?"
 
-N081 · The tie stays with us, on the back of the chair.
+N082 · The tie stays with us, on the back of the chair.
 
 > 1 C: "Next: tax and the home loan"

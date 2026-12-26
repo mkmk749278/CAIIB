@@ -118,7 +118,7 @@ One year.
 
 And how long until it is one lakh sixty thousand? You multiply by one point zero six, again and again. After eight years you are almost there.
 
-To find when money doubles, you already know the rule of seventy-two.
+To find when money doubles, you already know the rule of seventy-two. It works best for rates between six and twelve per cent.
 
 The rule of a hundred and fifteen is for three times, and the rule of a hundred and forty-four for four times.
 

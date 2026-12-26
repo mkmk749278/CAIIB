@@ -26,7 +26,7 @@ N004 · But all of it is only for the old tax regime. Please do not forget this 
 
 > 1 C: "ALL of this: OLD REGIME only"
 
-## The great one
+## The famous one
 
 N005 · The most famous one is section eighty C. In the new Act it is section one hundred and twenty-three.
 

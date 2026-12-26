@@ -140,7 +140,7 @@ So far every box had something in it. But what if there is a loss?
 
 A loss from house property can be set off against other heads, for example against a salary. But only up to two lakh rupees a year.
 
-What is left can be carried forward for eight years.
+What is left can be carried forward for eight years. An ordinary business loss, too, can be carried forward for eight years.
 
 But a loss from speculation can be carried forward only for four years.
 

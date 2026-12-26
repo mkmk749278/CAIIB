@@ -232,7 +232,7 @@ N052 · A loss from house property can be set off against other heads, for examp
 
 > 1 C: "HOUSE loss against other heads: up to Rs 2 LAKH a year"
 
-N053 · What is left can be carried forward for eight years.
+N053 · What is left can be carried forward for eight years. An ordinary business loss, too, can be carried forward for eight years.
 
 > 1 C: "Carry forward: 8 YEARS (house, capital, business)"
 

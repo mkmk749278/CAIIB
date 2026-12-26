@@ -174,7 +174,7 @@ N039 · For the interest.
 
 > 1 C: "Interest"
 
-## If one lets it
+## If he rents it out
 
 N040 · So far the owner lived in his house. If he rents it out, the calculation is different. We start with the rent.
 
@@ -322,7 +322,7 @@ N074 · A loan of thirty-five lakh, and a house of fifty lakh.
 
 > 1 C: "Rs 35 lakh · Rs 50 lakh"
 
-N075 · Then I shall take the balcony, says Karthik out of the telephone. No, says Purushottam.
+N075 · Then I shall take the balcony, says Karthik from the phone. No, says Purushottam.
 
 > 1 M: centre "D11b: home loan and tax (old regime)" · "Interest 24(b) → 22: 2 lakh" · "Principal 80C → 123" · "Joint owners: each" · "Before completion: 5 parts · late or repair: 30,000" · "80EE → 130: 50,000 · 80EEA → 131: 1.5 lakh" · "Let out: 30 %, all interest"
 

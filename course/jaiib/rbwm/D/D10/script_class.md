@@ -224,7 +224,7 @@ N051 · If the claim is too high, it pays penal interest at two per cent above t
 
 > 1 C: "Wrong claim: BANK RATE + 2 %"
 
-N052 · It can run a pension fund through a subsidiary, if its net worth is at least five hundred crore.
+N052 · It can run a pension fund through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand. It must have made a profit for three years, and its net bad loans may be at most three per cent.
 
 > 1 C: "PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %"
 
