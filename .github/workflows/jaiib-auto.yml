@@ -1,0 +1,30 @@
+# JAIIB listening jobs without the owner (research/jaiib/tasks/auto.py; owner, 2026-12-26: "Make it seamlessly automatic").
+# GitHub is the fast lane; when a Gemini's chat has stopped, its open jobs go to the Gemini pool through Drive.
+name: jaiib-auto
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'yes = only show what it would do'
+        default: ''
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: jaiib-auto
+  cancel-in-progress: false
+jobs:
+  auto:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 14
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      DRY: ${{ inputs.dry }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 research/jaiib/tasks/auto.py ${DRY:+--dry}
