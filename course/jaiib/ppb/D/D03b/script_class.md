@@ -116,7 +116,7 @@ N025 · Through the first one you count. What helps most people, and hurts the f
 
 > 1 C: "1. ENDS-BASED (utilitarian): greatest good for the greatest number"
 
-N026 · Through the second one you ask for the rule. What if everybody did it? If a rule is right, it holds also when it hurts.
+N026 · Through the second one you ask for the rule. What if everybody did it? If a rule is right, it applies even when it hurts.
 
 > 1 C: "2. RULE-BASED (deontology, duty): right = follows a valid rule"
 
@@ -136,7 +136,7 @@ N030 · One says, I never lie, whatever happens. The other one says, this lie sa
 
 > 1 C: ""I never lie" · "it saves 40 jobs" → rule? ends?" · H: 8 s
 
-N031 · The first one those of the rule, the second one those of the end.
+N031 · The first one wears the rule-based glasses, and the second one wears the ends-based glasses.
 
 > 1 C: "Rule-based · ends-based"
 
@@ -166,7 +166,7 @@ N037 · And now you can see the way. We write the truth. And before that Gowri c
 
 > 1 C: "Decision: TRUE report + legal help (new instalments, same rules for all)"
 
-N038 · Do you see it? It was not a or b. It was a third thing, that we had not seen in the beginning.
+N038 · Do you see it? It was neither of the two. It was a third way that we had not seen at first.
 
 > 1 C: "Look for the THIRD way"
 
@@ -220,11 +220,11 @@ N050 · So not only those who own the shares. In a good decision all others are 
 
 > 1 C: "Not only SHAREHOLDERS' profit"
 
-N051 · And if it has gone wrong all the same, and everybody shouts? A crisis has three phases. Before, during, and after.
+N051 · And if things still go wrong, and everybody shouts? A crisis has three phases. Before, during, and after.
 
 > 1 C: "ETHICAL CRISIS: 1. PRE-CRISIS (prepare) · 2. CRISIS (tell the truth, act) · 3. POST-CRISIS (repair trust)"
 
-N052 · A crisis has a before, a during and an after. How many phases are that?
+N052 · An ethical crisis has a before, a during, and an after. How many phases are there?
 
 > 1 C: "Phases of a crisis?" · H: 4 s
 
@@ -334,7 +334,7 @@ N077 · The Golden Rule.
 
 > 1 C: "Golden Rule"
 
-N078 · Four. In the compass with four P, who are the people?
+N078 · Four. In the four-P compass, who are the people?
 
 > 1 C: "4. 4P: "People" = ?" · H: 5 s
 

@@ -74,7 +74,7 @@ N015 · Yes.
 
 ## What it costs
 
-N016 · The watchman here is SEBI, with its regulations of twenty fifteen.
+N016 · The regulator here is SEBI, under its regulations of twenty fifteen.
 
 > 1 C: "SEBI (Prohibition of Insider Trading) Regulations, 2015"
 
@@ -86,7 +86,7 @@ N018 · And there is prison too, up to ten years.
 
 > 1 C: "Also PRISON up to 10 YEARS"
 
-N019 · And if somebody reports such a thing? SEBI pays him a reward, a tenth of what comes in. Up to ten crore rupees. In older papers it is one crore.
+N019 · And if somebody reports such a thing? SEBI pays him a reward, a tenth of the money it recovers. Up to ten crore rupees. In older papers it is one crore.
 
 > 1 C: "INFORMANT REWARD: 10 %, up to Rs 10 CRORE (old: Rs 1 crore)"
 
@@ -108,7 +108,7 @@ N023 · She knows them. But the list is not hers.
 
 > 1 C: "Whose is the list?"
 
-N024 · What a firm has thought out and collected, belongs to the firm. Its customers, its way to judge a loan, its programmes, its plans. Those are proprietary data.
+N024 · What a firm has thought out and collected, belongs to the firm. Its customers, its way to judge a loan, its programmes, its plans, its trade secrets and intellectual property. Those are proprietary data.
 
 > 1 C: "PROPRIETARY DATA: customer lists, credit models, source code, plans, TRADE SECRETS, intellectual property"
 
@@ -120,7 +120,7 @@ N026 · If somebody copies it from the computer without permission, he must pay 
 
 > 1 C: "IT Act, s. 43: copying data without permission → compensation"
 
-N027 · And if somebody has got data under a contract, and gives them away to hurt or to earn, the prison is up to three years.
+N027 · And if somebody gets data under a contract, and leaks it to cause harm or make money, the jail term is up to three years.
 
 > 1 C: "IT Act, s. 72A: disclosure in breach of contract → up to 3 YEARS or Rs 5 LAKH"
 
@@ -132,7 +132,7 @@ N029 · What should she say?
 
 > 1 C: "Right answer?" · H: 6 s
 
-N030 · She says kindly that she may not speak about it. Not to a friend, not to a mother.
+N030 · She politely says that she cannot speak about it. Not to a friend, not to a mother.
 
 > 1 C: "Politely REFUSE: confidential, even to family and friends"
 
@@ -192,7 +192,7 @@ N043 · Within seven days, until the next Monday.
 
 ## Those who do not work for us
 
-N044 · In the afternoon a young man stands before our door and shouts at a borrower. He has a shirt with our sign on it. Is he one of us?
+N044 · In the afternoon a young man stands before our door and shouts at a borrower. He is wearing a shirt with our bank's logo on it. Is he one of us?
 
 > 1 C: "Recovery agent shouts in our name"
 
@@ -292,7 +292,7 @@ N067 · Proprietary data.
 
 > 1 C: "Proprietary data"
 
-N068 · Five. May you tell a close friend how high the rise of his salary will be?
+N068 · Five. Can you tell a close friend how much his salary hike will be?
 
 > 1 C: "5. Tell a friend about the pay rise?" · H: 4 s
 

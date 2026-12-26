@@ -14,7 +14,7 @@ N001 · Our clerk Thimmaiah has laid a ten-rupee note next to his telephone, and
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · Bheemappa, the tea man, asked it. Could the money itself live in the phone, like a note in the pocket, without a bank in between?
+N002 · Bheemappa, the tea seller, asked it. Could the money itself live in the phone, like a note in the pocket, without a bank in between?
 
 > 1 C: "Homework: a note that lives in the phone → is there such a thing?"
 
@@ -74,7 +74,7 @@ N015 · And a note does not tell anybody where you spent it. With small sums the
 
 > 1 C: "MANAGED ANONYMITY: small payments anonymous, large ones traceable"
 
-N016 · You have it in pieces, from fifty paise up to two thousand rupees.
+N016 · It comes in denominations, from fifty paise up to two thousand rupees.
 
 > 1 C: "Denominations: 50 PAISE to Rs 2,000 (retail)"
 
@@ -136,7 +136,7 @@ N030 · It must look closely at such a customer all the same.
 
 > 1 C: "KYC and anti-money-laundering checks stay"
 
-N031 · Bitcoin and the digital rupee. For which of them does somebody promise you to pay?
+N031 · Bitcoin and the digital rupee. In which one does someone promise to pay you?
 
 > 1 C: "Somebody promises to pay: bitcoin or e₹?" · H: 4 s
 
@@ -208,7 +208,7 @@ N047 · His company has a net worth of fourteen lakh. In an old book he reads tw
 
 > 1 C: "Net worth Rs 14 lakh → sandbox today?" · H: 6 s
 
-N048 · Yes. Today ten are enough.
+N048 · Yes. Today ten lakh is enough.
 
 > 1 C: "Rs 10 lakh"
 
@@ -302,7 +302,7 @@ N069 · The Bahamas.
 
 > 1 C: "Bahamas"
 
-N070 · Four. Under which name did somebody invent bitcoin?
+N070 · Four. Under what name was bitcoin invented?
 
 > 1 C: "4. Bitcoin: creator?" · H: 5 s
 
@@ -328,7 +328,7 @@ N075 · Who owes it to you? Second. Small payments and large ones. What does the
 
 > 1 C: "Memory 2: anonymity?" · H: 6 s
 
-N076 · Small ones stay silent, large ones can be traced. And the last. What is a sandbox good for?
+N076 · Small ones stay silent, large ones can be traced. And the last one. What is a regulatory sandbox used for?
 
 > 1 C: "Memory 3: sandbox?" · H: 6 s
 

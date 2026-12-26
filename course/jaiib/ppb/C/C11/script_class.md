@@ -130,7 +130,7 @@ N028 · And then one person, the C-I-S-O, whom you know already. The Chief Infor
 
 > 1 C: "CISO: CHIEF INFORMATION SECURITY OFFICER"
 
-N029 · He may not work under the head of the computer department either. A watchman must not get his wages from the man whom he watches, says our clerk Thimmaiah.
+N029 · He cannot work under the head of the computer department either, and he cannot have any business targets. A watchman must not get his wages from the man whom he watches, says our clerk Thimmaiah.
 
 > 1 C: "CISO does NOT report to the head of IT · no business targets"
 
@@ -142,7 +142,7 @@ N031 · Among other things it said, each bank needs a separate department for in
 
 > 1 C: "Separate security function · CLASSIFY data by how sensitive they are"
 
-N032 · In one paper they asked what is not from it. Give somebody access for ever. Or let everybody use the data sticks. Those are never good rules.
+N032 · In one paper they asked what is not from it. Giving someone permanent access, or letting everyone use pen drives. Those are never good rules.
 
 > 1 C: "NOT a guideline: access for an INDEFINITE period · unrestricted use of media"
 
@@ -156,11 +156,11 @@ N034 · Access for ever.
 
 ## A pot of honey
 
-N035 · At ten o'clock Bhargavi laughs for the first time. On our network there is a server with the name, salaries of directors. And it is empty.
+N035 · The rules are one thing, the traps are another. At ten o'clock Bhargavi laughs for the first time. On our network there is a server with the name, salaries of directors. And it is empty.
 
 > 1 C: "An empty server with a tempting name"
 
-N036 · It is a trap. A pot of honey. Anyone who goes there is a thief, because nobody honest has any business there.
+N036 · It is a trap, a honeypot. A pot of honey for thieves. Anyone who goes there is a thief, because nobody honest has any business there.
 
 > 1 C: "HONEYPOT: decoy system to attract attackers"
 
@@ -176,7 +176,7 @@ N039 · Security Information and Event Management. The I is information, not inc
 
 > 1 C: "I = INFORMATION · E = EVENT"
 
-N040 · Who puts an empty server with a tempting name into his network, what has he built?
+N040 · If someone puts an empty server with a tempting name on the network as a trap, what has he built?
 
 > 1 C: "Empty tempting server → ?" · H: 4 s
 
@@ -186,7 +186,7 @@ N041 · A honeypot.
 
 ## Something that you are
 
-N042 · Keerthana's keyboard has a small glass for the finger. Why, asks Bhargavi, is that better than a password?
+N042 · And how does the computer know who is sitting there? Keerthana's keyboard has a small glass for the finger. Why, asks Bhargavi, is that better than a password?
 
 > 1 C: "BIOMETRIC"
 
@@ -202,7 +202,7 @@ N045 · And the habit, how somebody signs, or how fast he types.
 
 > 1 C: "BEHAVIOUR: signature movement, typing rhythm"
 
-N046 · But there is one disadvantage. If somebody steals your password, you make a new one. A new finger you cannot make.
+N046 · But there is one disadvantage. If somebody steals your password, you make a new one. You cannot create a new fingerprint.
 
 > 1 C: "Cannot be changed if stolen"
 
@@ -216,7 +216,7 @@ N048 · Yes, one of habit.
 
 ## Two keys
 
-N049 · And at the very end she shows us the most beautiful thing. Our manager Gowri sends a letter to the head office, on the computer. How do they know that it is from Gowri?
+N049 · And if two people never see each other? At the very end she shows us the most beautiful thing. Our manager Gowri sends a letter to the head office, on the computer. How do they know that it is from Gowri?
 
 > 1 C: "Who really sent it?"
 
@@ -290,11 +290,11 @@ N066 · No. He may have no business targets.
 
 > 1 C: "No business targets"
 
-N067 · And somebody signs his letters with his public key. What is wrong?
+N067 · And someone signs his electronic messages with his public key. What is wrong?
 
 > 1 C: "Q4. Signs with the public key → wrong?" · H: 6 s
 
-N068 · Everybody has that one. He must take the private key.
+N068 · Everybody has that one. He must use the private key.
 
 > 1 C: "Private key signs"
 
@@ -358,7 +358,7 @@ N082 · That the sender cannot deny it afterwards.
 
 > 1 C: "Cannot deny"
 
-N083 · Bhargavi drinks her tea in the end, and says to Keerthana, you did well. I follow footprints. I report to the Board and to nobody in between. My honey pot is empty, and still it catches flies. And your secret key, my dear, you do not write under the keyboard.
+N083 · Bhargavi drinks her tea in the end, and says to Keerthana, you did well. I follow footprints. I report to the Board and to nobody in between. My honey pot is empty, and still it catches flies. And you do not write your password under the keyboard, my dear.
 
 > 1 M: centre "C11: who watches the machines" · "IS audit: evidence, safe + efficient, not designing · letter of audit first · around, through, with" · "Audit trail: user, terminal, time, action · not CPU" · "ACB · IT Strategy Committee · Information Security Committee · CISO" · "Gopalakrishna 2010 · honeypot · SIEM" · "Biometric: something you are" · "Private key signs, public key checks · non-repudiation"
 

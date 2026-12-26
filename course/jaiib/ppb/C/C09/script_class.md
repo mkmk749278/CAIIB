@@ -24,7 +24,7 @@ N003 · A great deal. Who may see it is the subject of the next lesson. First we
 
 ## The counter and the store
 
-N004 · Our manager Gowri has a question for the core banking. Did our customers save more before Diwali in the last ten years? She types it in. And at the counter Keerthana's screen freezes.
+N004 · Our manager Gowri has a question for the core banking system. Did our customers save more before Diwali in the last ten years? She types it in. And at the counter Keerthana's screen freezes.
 
 > 1 C: "One system for both → slow"
 
@@ -154,7 +154,7 @@ N034 · The loan department says, we need only our own shelf. So it gets a small
 
 > 1 C: "DATA MART: small part for ONE department"
 
-N035 · And then there is much that does not fit on any shelf. The voice of Puttamma on the telephone, the picture of a cheque, her message about the goat.
+N035 · And then there is much that does not fit on any shelf. The voice of Puttamma on the telephone, the picture of a cheque, her long message about a wrong entry.
 
 > 1 C: "Voice, pictures, messages = UNSTRUCTURED data"
 
@@ -204,7 +204,7 @@ N046 · So the warehouse is the mine, and mining is the digging.
 
 > 1 C: "Warehouse = storage · mining = analysis"
 
-N047 · Who told our banks to do all that? The Vasudevan Committee, in nineteen ninety-nine.
+N047 · One name belongs to all this. Who recommended data warehouses and data mining to our banks? The Vasudevan Committee, in nineteen ninety-nine.
 
 > 1 C: "VASUDEVAN COMMITTEE, 1999: data warehousing and data mining in banks"
 
@@ -212,7 +212,7 @@ N048 · Not Rangarajan. He brought the machines to the counter.
 
 > 1 C: "Rangarajan 1983 / 1988: computers in branches"
 
-N049 · A bank finds out by a machine that customers who call twice in a week often close their account. Is that data warehousing, or data mining?
+N049 · A bank's system discovers that customers who call twice in a week often close their account. Is that data warehousing, or data mining?
 
 > 1 C: "Hidden pattern in calls → warehousing or mining?" · H: 5 s
 
@@ -234,7 +234,7 @@ N053 · It does not mean secret. That is confidentiality. Integrity means unspoi
 
 > 1 C: "Integrity = unspoiled · confidentiality = secret"
 
-N054 · A file came to us without two lines, although nobody has read it. What was hurt: secrecy, or integrity?
+N054 · A file reached us with two lines missing, even though nobody read it. What was hurt: confidentiality, or integrity?
 
 > 1 C: "Two lines missing, nobody read it → what is hurt?" · H: 6 s
 
@@ -244,7 +244,7 @@ N055 · Integrity.
 
 ## Rangpo, Teesta Commercial Bank
 
-N056 · Now some practice, up in the mountains. In Rangpo, where the lorries wait for the bridge, Pema of Teesta Commercial Bank must explain the word warehouse to a man with a warehouse.
+N056 · Now some practice, up in the mountains. In Rangpo, where the lorries wait for the bridge, Pema of Teesta Commercial Bank has four questions on her desk.
 
 > 1 C: "Case: Teesta Commercial Bank, Rangpo · Pema"
 
@@ -298,7 +298,7 @@ N068 · For O-L-T-P.
 
 > 1 C: "OLTP"
 
-N069 · Three. Where does raw data lie, also pictures and voices?
+N069 · Three. Where is raw data stored, including pictures and voice recordings?
 
 > 1 C: "3. Raw data, also unstructured?" · H: 4 s
 
@@ -314,7 +314,7 @@ N072 · The Vasudevan Committee.
 
 > 1 C: "Vasudevan Committee"
 
-N073 · Five. Finding hidden patterns in much data. What is that called?
+N073 · Five. Finding hidden patterns in a large amount of data. What is that called?
 
 > 1 C: "5. Hidden patterns in large data?" · H: 5 s
 
@@ -324,7 +324,7 @@ N074 · Data mining.
 
 ## From memory
 
-N075 · The statement goes back into its envelope, and three things. One. The four properties?
+N075 · The statement goes back into its envelope, and now three quick things to remember. One. The four properties?
 
 > 1 C: "Memory 1: four properties?" · H: 11 s
 

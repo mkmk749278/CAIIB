@@ -24,7 +24,7 @@ N003 · Say yes? Then people will talk. Say no? Then she is unjust to him. Both 
 
 ## Two chairs at once
 
-N004 · Gowri sits on two chairs today. On the one she is his sister. On the other one she is the manager. And the two chairs want different things.
+N004 · Gowri is sitting on two chairs today. On one, she is his sister. On the other, she is the manager. And the two chairs want different things.
 
 > 1 C: "Sister ↔ manager"
 
@@ -142,7 +142,7 @@ N031 · Number eighteen.
 
 ## Fair among ourselves
 
-N032 · After lunch there is a quarrel in the staff room. Two new guards do the same work. The man gets eighteen thousand, the woman sixteen.
+N032 · A bank must be fair to its own people too. After lunch there is a quarrel in the staff room. Two new guards do the same work. The man gets eighteen thousand, the woman sixteen.
 
 > 1 C: "Same work, different pay"
 
@@ -158,7 +158,7 @@ N035 · And the same holds when people are chosen for a job.
 
 > 1 C: "Also in RECRUITMENT"
 
-N036 · That is open discrimination. There is a quieter one. A rule that sounds the same for all, but hits only some.
+N036 · That is open, or direct, discrimination. There is a quieter one, called indirect discrimination, a rule that sounds the same for all, but hits only some.
 
 > 1 C: "DIRECT (open) · INDIRECT (a neutral rule that shuts some out)"
 
@@ -192,7 +192,7 @@ N043 · She can go there within three months.
 
 > 1 C: "Complaint within 3 MONTHS"
 
-N044 · And the committee must be ready within ninety days.
+N044 · And the committee must finish its inquiry within ninety days.
 
 > 1 C: "Inquiry finished within 90 DAYS"
 
@@ -218,15 +218,15 @@ N049 · No. It must be a woman.
 
 ## A face for the bank
 
-N050 · At the door stands Halamma, and an old man asks her the way to the pension desk. She puts down her bucket, and she goes with him.
+N050 · And what does the customer see of all this? At the door stands Halamma, and an old man asks her the way to the pension desk. She puts down her bucket, and she goes with him.
 
 > 1 C: "Halamma helps an old man"
 
-N051 · At this moment she is the bank. Everybody who wears our sign is our ambassador.
+N051 · At this moment she is the bank. Everybody who wears our bank's logo is our ambassador.
 
 > 1 C: "Every employee = AMBASSADOR of the bank's ethics"
 
-N052 · So you do not promise what you may not promise. That loan will surely come, says the clerk, and he does not know it at all.
+N052 · So you do not make promises that you cannot keep. That loan will surely come, says the clerk, and he does not know it at all.
 
 > 1 C: "No promises without authority"
 
@@ -280,11 +280,11 @@ N064 · Discrimination.
 
 > 1 C: "Discrimination in recruitment"
 
-N065 · And the bank has rented a hall from the firm of its own director, at a price far above all others. Which two things are missing?
+N065 · And the bank has rented a hall from the firm of its own director, at a price far above all others, and nobody asked the Board. Which two rules were broken?
 
 > 1 C: "Q4. Hall from the director's firm, too dear → missing?" · H: 8 s
 
-N066 · The price for a stranger, and the vote of the Board.
+N066 · The price must be as for a stranger, and the Board must agree.
 
 > 1 C: "Arm's length · Board approval"
 
@@ -322,7 +322,7 @@ N074 · Also between employees.
 
 > 1 C: "All of these"
 
-N075 · Five. From how many employees on must there be an Internal Committee?
+N075 · Five. From how many employees upwards must an office have an Internal Committee?
 
 > 1 C: "5. Internal Committee from?" · H: 5 s
 
@@ -332,7 +332,7 @@ N076 · From ten.
 
 ## From memory
 
-N077 · The desk is empty, and three things. One. The two words for the manager and the brother?
+N077 · The desk is empty, and three quick questions. One. The two words for the manager and the brother?
 
 > 1 C: "Memory 1: two steps?" · H: 7 s
 

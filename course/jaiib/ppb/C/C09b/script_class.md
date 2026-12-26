@@ -36,7 +36,7 @@ N006 · Think of a postman with a sealed letter. He takes it from our bank, and 
 
 > 1 C: "DATA-BLIND: cannot read, cannot store"
 
-N007 · There are three in it. We, who have the data, give them. We are the financial information provider.
+N007 · There are three parties in this. We hold the data and give it, so we are the financial information provider.
 
 > 1 C: "FIP = FINANCIAL INFORMATION PROVIDER: gives the data (our bank)"
 
@@ -52,7 +52,7 @@ N010 · He is a company, not a bank, and RBI has given him a certificate.
 
 > 1 C: "AA = NBFC, regulated by RBI (Account Aggregator Directions 2025)"
 
-N011 · He needs two crore of his own funds. You know his place in the building with the four floors, the layers for N-B-F-Cs. He is always on the ground floor, the base layer.
+N011 · He needs two crore of his own funds. RBI sorts the N-B-F-Cs into four layers, and he is always in the lowest one, the base layer.
 
 > 1 C: "Net owned fund: Rs 2 CRORE · always in the BASE LAYER"
 
@@ -108,7 +108,7 @@ N023 · If you want it, the bank must open a window, and let others in through i
 
 > 1 C: "Customer-permitted sharing of bank data with third parties"
 
-N024 · Such a window between two computers is called an A-P-I.
+N024 · Such a window between two computers is called an A-P-I, an Application Programming Interface.
 
 > 1 C: "API = APPLICATION PROGRAMMING INTERFACE: a fixed door between two programmes"
 
@@ -178,7 +178,7 @@ N040 · The bank's tool is regtech, RBI's tool is suptech.
 
 > 1 C: "RegTech · SupTech"
 
-N041 · RBI has had a department only for fintech since January twenty twenty-two. And in August twenty twenty-four it recognised a body in which the fintechs watch over each other. It is called FACE.
+N041 · And who looks after the fintechs themselves? RBI has had a department only for fintech since January twenty twenty-two. And in August twenty twenty-four it recognised a self-regulatory body, in which the fintechs watch over each other. It is called FACE.
 
 > 1 C: "RBI FINTECH DEPARTMENT: January 2022 · self-regulatory body FACE: 28 August 2024"
 
@@ -208,7 +208,7 @@ N047 · Before that you must register the account with the bank. And for a payme
 
 > 1 C: "Register first · payments only with OTP / PIN on a secure page"
 
-N048 · Now a case from the paper. A bank lets people pay by voice through social media, and then there are worries about safety. Should it close the thing?
+N048 · Now a case from the paper. A bank lets people pay by voice through social media, and then safety worries come up. Should it shut down the service?
 
 > 1 C: "Voice payments on social media, security worries → close it?" · H: 7 s
 
@@ -216,7 +216,7 @@ N049 · No. It should make it safer, for example by checking the voice, and with
 
 > 1 C: "Keep it, add VOICE BIOMETRICS + two factors"
 
-N050 · And one very strange question. Twitter, YouTube, LinkedIn, Ning. Which one is hardly known? It is Ning. The textbook says so.
+N050 · One strange question from an old paper, before we go on. Twitter, YouTube, LinkedIn, Ning. Which one is hardly known? It is Ning. The textbook says so.
 
 > 1 C: "Social networks: NING = the less popular one"
 
@@ -250,7 +250,7 @@ N057 · It may not read them at all.
 
 > 1 C: "Data-blind"
 
-N058 · Mannan calls the programme that checks the papers of new customers a suptech. What is it really?
+N058 · Mannan calls the software that checks new customers' papers suptech. What is it really?
 
 > 1 C: "Q3. Bank's KYC tool → ?" · H: 5 s
 
@@ -258,7 +258,7 @@ N059 · A regtech.
 
 > 1 C: "RegTech"
 
-N060 · And a customer asks her openly under a photo, how much is on my account, and he writes the number too. What does she do?
+N060 · A customer asks openly under a photo how much balance is in his account, and writes his account number too. What does she do?
 
 > 1 C: "Q4. Account number in a public post → ?" · H: 6 s
 
@@ -310,7 +310,7 @@ N071 · The hybrid one.
 
 ## From memory
 
-N072 · There is a trail of flour to the door, and three things. One. The three around Puttamma's data?
+N072 · There is a trail of flour to the door, and three things. One. Who are the three parties around Puttamma's data?
 
 > 1 C: "Memory 1: three roles?" · H: 8 s
 
@@ -330,7 +330,7 @@ N076 · Puttamma rings up the other bank by herself. I gave you a letter, she sa
 
 > 1 M: centre "C09b: who may see my data" · "AA: NBFC under RBI, data-blind, no storage, NOF 2 crore, base layer" · "FIP gives → AA carries → FIU uses" · "Consent: explicit, for a purpose, for a time, can be revoked" · "Open banking: customer-permitted sharing by API, India hybrid, UPI, OCEN" · "FinTech serves · RegTech banks obey · SupTech regulator watches (DAKSH)" · "Hashtag banking: #bal, #mini, second proof"
 
-N077 · Then her phone shows a new message. Dear customer, your account will be closed today, press here. It has our sign on it. And it is not from us.
+N077 · Then her phone shows a new message. Dear customer, your account will be closed today, press here. It has our logo on it. And it is not from us.
 
 > 1 C: "Homework: a false message with the bank's sign → what kind of attack is that?"
 

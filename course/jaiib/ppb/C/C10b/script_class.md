@@ -112,7 +112,7 @@ N024 · The last one is quiet. It only looks, and writes down each key that you 
 
 > 1 C: "SPYWARE / KEYLOGGER: watches, records the keys"
 
-N025 · A free film programme opens a back door for thieves. Another programme runs through forty computers in one night, although nobody clicked. What are the two called?
+N025 · A free movie app opens a back door for thieves. Another programme spreads across forty computers in one night, even though nobody clicked. What are the two called?
 
 > 1 C: "Free programme with a trap · spreads alone → names?" · H: 8 s
 
@@ -134,11 +134,11 @@ N029 · And one pretends to be another sender, like a man with a false beard. Sp
 
 ## The thief in our own bank
 
-N030 · But not all of them come from outside, says Gowri. Most of the frauds that I have seen were done from one of our own desks.
+N030 · So far the thieves came from outside. But not all of them do, says Gowri. Most of the frauds that I have seen were done from one of our own desks.
 
 > 1 C: "INSIDE frauds"
 
-N031 · When does it become easy? When data lie around on sticks. When everybody gets in everywhere. And when nobody reads the lists that come out.
+N031 · When does it become easy? When data lies around on pen drives. When everyone has access everywhere. And when nobody checks the reports that come out.
 
 > 1 C: "Weak control over DATA and media · easy ACCESS · unchecked OUTPUT"
 
@@ -176,7 +176,7 @@ N039 · Those that notice him, like a bell. They are detective. The intrusion de
 
 > 1 C: "2. DETECTIVE: INTRUSION DETECTION SYSTEM (IDS) · logs · exception reports"
 
-N040 · The intrusion prevention system rings and also shuts the door.
+N040 · The intrusion prevention system rings and also shuts the door, so it is a preventive one.
 
 > 1 C: "INTRUSION PREVENTION SYSTEM (IPS): detects AND blocks"
 
@@ -218,7 +218,7 @@ N049 · First, we write them in a secret code, and only somebody with the key ca
 
 > 1 C: "ENCRYPTION: unreadable without the KEY"
 
-N050 · Second, we add a small number that is calculated from all the others. If something changes, the number does not fit. The checksum, you know it.
+N050 · Second, we add a small number that is calculated from all the others. If something changes, the number does not fit. This is called the checksum.
 
 > 1 C: "CHECKSUM: finds errors and changes"
 
@@ -230,11 +230,11 @@ N052 · And fourth, we keep a second copy. That is the backup.
 
 > 1 C: "BACKUP: a second copy"
 
-N053 · And how do we know whether all this holds? We test it. Every six months we look for holes, that is the vulnerability assessment. And every twelve months somebody really tries to break in, with our permission. That is the penetration test.
+N053 · One last thing, and it has two numbers. How do we know whether all this holds? We test it. Every six months we look for holes, that is the vulnerability assessment. And every twelve months somebody really tries to break in, with our permission. That is the penetration test.
 
 > 1 C: "VULNERABILITY ASSESSMENT: every 6 MONTHS · PENETRATION TEST: every 12 MONTHS"
 
-N054 · On your receipt only four digits of the card are to be seen. Is that encryption, or masking?
+N054 · On your receipt only four digits of the card are shown. Is that encryption, or masking?
 
 > 1 C: "XXXX 4821 on the receipt → ?" · H: 5 s
 
@@ -264,7 +264,7 @@ N060 · The backup.
 
 > 1 C: "Corrective control"
 
-N061 · Hibu opened a file with holiday photos, and since then his computer is ill. Virus, or worm?
+N061 · Hibu opened a file with holiday photos, and since then his computer is infected. Virus, or worm?
 
 > 1 C: "Q3. He opened a file → virus or worm?" · H: 5 s
 
@@ -314,7 +314,7 @@ N072 · The load balancer.
 
 > 1 C: "Load balancer"
 
-N073 · Five. How often must a bank look for holes, the vulnerability assessment?
+N073 · Five. How often must a bank do a vulnerability assessment to look for holes?
 
 > 1 C: "5. Vulnerability assessment: how often?" · H: 5 s
 
