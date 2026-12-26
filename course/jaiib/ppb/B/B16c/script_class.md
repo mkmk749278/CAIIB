@@ -1,6 +1,6 @@
 # B16c · "The Paper That Is Worth a Ship" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B16 (documents under a letter of credit)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 7 of 7 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 9 / 9 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B11.4, B11.5 (documents under LC, bill of lading).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siraj (imports dates), Hassan's envelope from Basra. Case: Arunavati Commercial Bank, Digras: Bhavna, Mr Jaiswal, Rehana, Digras Pumps.
@@ -24,7 +24,7 @@ N003 · It is the bill of lading. And we take it out last, like the best sweet.
 
 ## The small ones first
 
-N004 · On top lies a short paper, the bill of exchange. It says, pay so much. Who wrote that? The one who wants money, the seller. That is Hassan. The letter of credit calls him the beneficiary. In the exam somebody will tell you that Siraj, the buyer, draws it. No.
+N004 · On top lies a short paper, the bill of exchange. It says, pay so much. Who wrote that? The one who wants money, the seller. That is Hassan. The letter of credit calls him the beneficiary. In the exam, a wrong option will say that Siraj, the buyer, draws it. No.
 
 > 1 C: "BILL OF EXCHANGE (draft): drawn by the BENEFICIARY / exporter, not by the importer"
 
@@ -44,7 +44,7 @@ N008 · Next, the certificate of origin. It says, these dates grew in Iraq. The 
 
 > 1 C: "CERTIFICATE OF ORIGIN"
 
-N009 · And if the ship sinks? There is a paper for that as well, the insurance.
+N009 · And if the ship sinks? There is a paper for that as well, the insurance policy.
 
 > 1 C: "INSURANCE document (Article 28)"
 
@@ -152,7 +152,7 @@ N033 · Only the bill of lading.
 
 ## How long, and what then?
 
-N034 · How long may we read? Five banking days, not more. We begin to count on the day after the papers have come.
+N034 · How long may we take to check the papers? Five banking days, not more. We begin to count on the day after the papers have come.
 
 > 1 C: "Examination: max 5 BANKING DAYS (Article 14)"
 
@@ -160,7 +160,7 @@ N035 · We look only at the papers, at their face. Not at the harbour, not at th
 
 > 1 C: "On their FACE alone"
 
-N036 · If something is wrong, we must say so within this time, and say everything at once. Then Siraj may still say, it does not matter, I will accept them.
+N036 · If something does not match, that is a discrepancy. We must say so within this time, and name every discrepancy at once. Then Siraj may still say, it does not matter, I will accept them.
 
 > 1 C: "DISCREPANCY: one notice, all points (Article 16) · applicant may WAIVE it"
 
@@ -172,13 +172,13 @@ N038 · By the next Monday. The days after the arrival count.
 
 > 1 C: "Tuesday to Friday = 4, Monday = 5"
 
-N039 · One small rule of our own branch, before we leave the desk. Our empty letter of credit forms lie in the safe, like blank cheques. They are counted every day, and two of us sign.
+N039 · One small rule of our own branch, before we leave the desk. Our blank letter of credit forms lie in the safe, like blank cheques. They are counted every day, and two of us sign.
 
 > 1 C: "Blank LC forms: SAFE CUSTODY, balanced DAILY, JOINT signatures"
 
 ## Digras, Arunavati Commercial Bank
 
-N040 · Your turn with another envelope. In Digras, at the lake, Bhavna works for Arunavati Commercial Bank, and she reads papers with a ruler.
+N040 · Now some practice, with another envelope. In Digras, at the lake, Bhavna works for Arunavati Commercial Bank, and she reads papers with a ruler.
 
 > 1 C: "Case: Arunavati Commercial Bank, Digras · Bhavna"
 

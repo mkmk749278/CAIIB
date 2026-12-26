@@ -1,6 +1,6 @@
 # B03b · "One Rule for All Small Shops" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B03 (turnover method, cash budget)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.4 (assessment of working capital).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Mallikarjun (jaggery maker). Case: Manar Commercial Bank, Deglur: Prajakta, Gangadhar, Shaista, Yeshwant.
@@ -14,11 +14,11 @@ N001 · There is a queue at Kadamba Bank in Hosapete, right out to the sugarcane
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · She could count the days for each one, paper and shelf and bills. She would still be sitting here at Holi. So somebody found a rule that needs one figure only.
+N002 · She could count the days for each shop, how long the goods lie on the shelf and how long the bills stay unpaid. She would still be sitting here at Holi. So somebody found a rule that needs one figure only.
 
 > 1 C: "One figure: the YEAR'S SALES"
 
-N003 · You were asked where the fifth of the sales comes from. Think of a shop whose money goes round four times a year.
+N003 · At home you had to think where the fifth of the sales comes from. Think of a shop whose money goes round four times a year.
 
 > 1 C: "Homework: why one fifth?"
 
@@ -124,7 +124,7 @@ N027 · Twenty-eight. We never give more than what is missing.
 
 > 1 C: "Own money above 5 % → bank share is LESS: 40 − 12 = Rs 28 lakh"
 
-N028 · A limit for a need of three crore. Which method would you take? Counting the days, the sales, or something for giants?
+N028 · A small unit needs working capital of three crore. Which method would you take? Counting the days, the sales, or something for giants?
 
 > 1 C: "Working capital requirement Rs 3 crore, small enterprise → method?" · H: 6 s
 
@@ -170,7 +170,7 @@ N038 · Who else is like him? Sugar mills and tea gardens. Builders too, and sof
 
 > 1 C: "SUGAR · TEA · COFFEE · CONSTRUCTION · SOFTWARE"
 
-N039 · Why not count the days for him, as we did with the cups? Because that needs a business that is the same all year.
+N039 · Why not count the days for him, as in the operating cycle method? Because that needs a business that is the same all year.
 
 > 1 C: "Operating cycle method: needs even activity all year"
 
@@ -184,7 +184,7 @@ N041 · The fans. The other two bring a cash budget.
 
 ## Deglur, Manar Commercial Bank
 
-N042 · Our road goes east, to Deglur. Prajakta from Manar Commercial Bank has a very small office and a very large fan.
+N042 · Now some practice. Our road goes east, to Deglur. Prajakta from Manar Commercial Bank has a very small office and a very large fan.
 
 > 1 C: "Case: Manar Commercial Bank, Deglur · Prajakta"
 

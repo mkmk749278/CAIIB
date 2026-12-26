@@ -32,7 +32,7 @@ N005 · In a draft one office of the bank writes to another office of the same b
 
 > 1 C: "DD = drawn by one office of a bank on ANOTHER office of the SAME bank"
 
-N006 · Is it a cheque, then? No. A cheque is written by a customer, on his own account. A draft is written by the bank itself, one branch on another. But it is a negotiable instrument all the same, and the law protects a bank with it as if it were a cheque. You met the two Sections with an A behind them.
+N006 · Is it a cheque, then? No. A cheque is written by a customer, on his own account. A draft is written by the bank itself, one branch on another. But it is a negotiable instrument all the same, and the law protects a bank that pays it, just as with a cheque. You met the two Sections for that, the ones with an A behind them.
 
 > 1 C: "DD: not a cheque · but a NEGOTIABLE INSTRUMENT · ss. 85A (paying), 131A (collecting)"
 
@@ -128,11 +128,11 @@ N028 · If the paper has forgotten fourteen, take the nearest, fifteen. But the 
 
 > 1 C: "If 14 is missing among the options: 15 is the nearest"
 
-N029 · And if we are slower, we pay him interest. Which rate? Not the small one of the savings account. The one of a fixed deposit for that time.
+N029 · And if we are slower, we pay him interest. Which rate? Not the low savings account rate, but the fixed deposit rate for that period.
 
 > 1 C: "Delay: interest at the TERM DEPOSIT rate of corresponding maturity"
 
-N030 · This holds for the purchaser who bought it, and for the payee who should get the money. Somebody to whom the draft was only passed on is not covered.
+N030 · This rule of the fortnight holds for the purchaser who bought it, and for the payee who should get the money. Somebody to whom the draft was only passed on is not covered.
 
 > 1 C: "Only purchaser or beneficiary · not a later endorsee"
 
@@ -162,7 +162,7 @@ N036 · Both are dead inside India. The computer moves the money before you have
 
 > 1 C: "MT, TT: replaced by core banking, NEFT, RTGS, IMPS"
 
-N037 · But a name can live longer than the thing. On the board for foreign money you still read T-T buying and T-T selling. And money that goes abroad by wire is the grandchild of this form.
+N037 · But a name can live longer than the thing. On the bank's foreign exchange rate board you still read T-T buying and T-T selling. T-T is telegraphic transfer. And money that goes abroad by wire is the grandchild of this form.
 
 > 1 C: "TT lives on: TT buying / TT selling rates · abroad: SWIFT wire"
 
@@ -174,17 +174,17 @@ N039 · No. It was only between branches of one bank, inside the country.
 
 > 1 C: "Domestic only · abroad: SWIFT / TT"
 
-N040 · Back to our counter of today, and to small sums. Anybody may ask for a draft or a remittance up to ten thousand rupees, and the bank may not force him to buy an insurance policy first.
+N040 · Now back to our counter of today. What if somebody wants to send only a small sum? Any customer may ask for a draft or a remittance up to ten thousand rupees, and the bank may not force him to buy an insurance policy first.
 
 > 1 C: "Basic remittance for individuals: up to Rs 10,000 per instance · not bundled · reasonable charge"
 
-N041 · And above all these ways of sending money there is one guard. RBI, with a new board since May twenty twenty-five, the Payments Regulatory Board. Old books call it B-P-S-S.
+N041 · And who watches over all these ways of sending money? RBI, through a board of its own. Since May twenty twenty-five it is called the Payments Regulatory Board. Old books call it B-P-S-S.
 
 > 1 C: "Payment systems: RBI, PSS Act 2007 · Payments Regulatory Board since 9 May 2025 (old: BPSS)"
 
 ## Talikota, Doni Commercial Bank
 
-N042 · Now let us use all this, in Talikota, where a great battle was lost once. At Doni Commercial Bank, Hajira has four people with drafts today.
+N042 · Now let us use all this, in Talikota, where a great battle was lost once. At Doni Commercial Bank, Hajira has three people with drafts today.
 
 > 1 C: "Case: Doni Commercial Bank, Talikota · Hajira"
 

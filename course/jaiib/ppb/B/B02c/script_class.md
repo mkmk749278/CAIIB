@@ -1,6 +1,6 @@
 # B02c · "Can the Cups Carry the Loan?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B02 (project cost, means of finance, break-even, DSCR, benchmarks)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8.5 / 8 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.5 (term loan appraisal).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Imtiaz (paper cups). Case: Terna Commercial Bank, Latur: Shraddha, Balaji, Nasreen, Manohar.
@@ -70,7 +70,7 @@ N014 · His own thirteen lakh, and our loan of forty. In other projects a subsid
 
 > 1 C: "Promoter's money · term loan · subsidy · unsecured loans"
 
-N015 · How much must a man put in himself? For the fixed things we ask for a quarter as a rule. Three quarters can be the loan.
+N015 · How much must a man put in himself? For the fixed things we ask for a quarter as a rule. Three quarters can be the loan. And such a term loan usually runs for three to ten years.
 
 > 1 C: "Usual MARGIN 25 % → term loan up to 75 % of fixed assets"
 
@@ -104,7 +104,7 @@ N022 · No. It is a little over three. So Gowri tells him to find more money of 
 
 ## How many cups must he sell?
 
-N023 · Now the next cup. The rent, the watchman and the insurance cost six lakh a year, even if he makes no single cup. Those are the fixed costs.
+N023 · Now the next cup. The rent, the watchman and the insurance cost six lakh a year, even if he does not make a single cup. Those are the fixed costs.
 
 > 1 C: "FIXED COSTS: Rs 6,00,000 a year"
 
@@ -130,7 +130,7 @@ N028 · Here comes the one that is asked every time, the Debt Service Coverage R
 
 > 1 C: "DEBT SERVICE COVERAGE RATIO (DSCR)"
 
-N029 · What does he have in his hand? Not only the profit. The depreciation too, because no money leaves the house for it.
+N029 · What does he have in his hand? Not only the profit. The depreciation too, because it is a non-cash expense. No money goes out for it.
 
 > 1 C: "Profit after tax + DEPRECIATION"
 
@@ -192,11 +192,11 @@ N043 · No. It is about the long loan, instalment and interest.
 
 ## Three words for the end
 
-N044 · How well is our loan covered by his land and machines? That is the Fixed Assets Coverage Ratio. We divide what the fixed things are worth by the long loan. A good value is about one and a quarter or more.
+N044 · How well is our loan covered by his land and machines? That is the Fixed Assets Coverage Ratio. We divide the value of the fixed assets by the long-term loan. A good value is about one and a quarter or more.
 
 > 1 C: "FIXED ASSETS COVERAGE RATIO = net fixed assets ÷ long-term loan · 1.25 or more"
 
-N045 · Big projects are also judged by what future money is worth today. The Net Present Value, or N-P-V. If more comes back than goes in, it is above zero, and we are pleased.
+N045 · Big projects are also judged by what future money is worth today. The Net Present Value, or N-P-V. If what comes back is worth more today than what goes in, it is above zero, and the project is good.
 
 > 1 C: "NET PRESENT VALUE above 0 · INTERNAL RATE OF RETURN above the cost of capital"
 
@@ -248,7 +248,7 @@ N056 · Too low.
 
 ## Five questions, the way they come in the paper
 
-N057 · Five from the paper. One. What does this ratio tell us? A: if he can pay instalment and interest. B: if he has cash today.
+N057 · Five from the paper. One. What does the D-S-C-R tell us? A: if he can pay instalment and interest. B: if he has cash today.
 
 > 1 C: "1. DSCR shows: A ability to pay instalment + interest · B cash today" · H: 5 s
 
