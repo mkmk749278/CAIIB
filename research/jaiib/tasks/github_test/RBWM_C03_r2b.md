@@ -60,7 +60,7 @@ And by S-M-S, as with her, smishing.
 
 The trick is always the same. Fear, or a gift, and hurry.
 
-Your parcel is waiting, pay two rupees here. This stands in a text message. What is its name? (pause 5 seconds)
+Your parcel is waiting, pay two rupees here. This arrives in a text message. What is it called? (pause 5 seconds)
 
 Smishing.
 

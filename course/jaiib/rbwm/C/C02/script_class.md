@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Yallappa the carpenter has a tape measure in his hand, and he is measuring the three steps in front of Bhadra Bank. He does this from his wheelchair. One metre and four, he says, then you will need twelve of ramp. Good day, please walk round us, on the left.
+N001 · Yallappa the carpenter has a tape measure in his hand, and he is measuring the three steps in front of Bhadra Bank. He does this from his wheelchair. One metre and four centimetres high, he says, so you will need twelve metres of ramp. Good day, please walk round us, on the left.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
@@ -180,7 +180,7 @@ N040 · The passbook, or a sheet each month, costs nothing.
 
 > 1 C: "PASSBOOK or monthly statement: FREE"
 
-N041 · And once a month customers and staff sit together, at a table, and talk about what is going wrong. An older customer is there, too.
+N041 · And once a month, the branch customer committee meets, customers and staff sit together, with a senior citizen included, to talk about what is going wrong.
 
 > 1 C: "BRANCH LEVEL CUSTOMER SERVICE COMMITTEE: every MONTH, with a senior citizen"
 
@@ -194,7 +194,7 @@ N043 · Take the cheque, and give her the receipt.
 
 ## The talking cupboard
 
-N044 · In the corner there stands a cupboard with a screen. The kiosk. Balance, statement, sometimes cash.
+N044 · In the corner of the branch stands a self-service machine with a screen, called a kiosk, where you can check your balance, get a statement, or sometimes draw cash.
 
 > 1 C: "KIOSK: self-service or assisted terminal: balance, statement, cash, information"
 
