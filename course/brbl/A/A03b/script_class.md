@@ -1,6 +1,6 @@
 # A03b · "RBI over everyone: public banks, cooperatives, finance companies" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 8.5 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 8.5 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A1.5 — RBI as regulator of banks and NBFCs (what RBI does not do, Lender of Last Resort under s. 18, Trend and Progress report under BR Act s. 36(2), Chapter IIIB entry/reserves/directions, 2019 NBFC enforcement powers, and penalties).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`), plus the group's existing finance company, Kumaradhara Finance.
@@ -153,13 +153,17 @@ N034 · The Administrator is not left alone. The RBI can give him a committee of
 
 > 1 C: "s. 45-IE(5)-(9) · Advisory committee ≥ 3 members · Paid by NBFC (not RBI) · No compensation"
 
-N035 · And if the company cannot be healed as it is? Then the RBI may draw up a plan for it, a scheme of resolution, to keep the damage away from everybody else.
+N035 · And if the company cannot be healed as it is? Then the RBI may draw up a plan for it, a scheme of resolution. That is section forty-five M-B-A. It keeps the damage away from everybody else.
 
 > 1 C: "Step 4 · s. 45MBA (2019): statutory resolution schemes for NBFCs"
 
 N036 · In that plan it can join the company with another one. It can put the good loans on one side and the bad ones on the other, and hold the good part in a Bridge Institution until a buyer comes. It can cut the pay of the top people and cancel their shares. And here too, nobody can ask for compensation.
 
 > 1 C: "s. 45MBA: amalgamation · reconstruction · Bridge Institutions · pay cut / share cancellation · no compensation"
+
+N036a · And it may look at the whole family of the company. By section forty-five N double A, it can ask for the papers of the other companies in the group, and it can send inspectors there too.
+
+> 1 C: "s. 45NAA: papers, inspection and audit of GROUP COMPANIES of the NBFC"
 
 N037 · And then there is the punishment. The worst is for the man who never asked for a certificate at all, and simply opened his shop. He goes to prison for one year at the least and five at the most, and pays a fine from one lakh up to twenty-five lakh.
 

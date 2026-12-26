@@ -162,7 +162,7 @@ N044 · And with Tejas's five crore, at twelve percent? The interest is sixty la
 N045 · One more sentence that was asked. A firm takes debentures, and pays thirty-two thousand rupees more interest each year. Which leverage rises, the financial or the operating one?
 > 6 C: "+ ₹32,000 debenture interest → which leverage rises?" · H: 7 s
 
-N046 · Only the financial one. In the workshop nothing has changed.
+N046 · Only the financial one. In the workshop nothing has changed, so the operating one stays. But the combined one is the two multiplied, so it goes up with the financial one.
 > 6 C: "FINANCIAL ↑ (and the combined one) · OPERATING unchanged"
 
 

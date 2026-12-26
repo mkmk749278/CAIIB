@@ -1,6 +1,6 @@
 # A16 · "Six Tables: Directing, Supervision and Communication" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8 / 9 / 8.5 / 8.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8 / 9 / 8.5 / 8.5; their points mended
 - Syllabus: A5.1, A5.2, A5.3, A5.6, A5.7 — Directing: nature, importance, elements; communication; supervision.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Brahmagiri Commercial Bank, Ponnampet (Lalitha, Thimmaiah).
@@ -122,7 +122,7 @@ N032 · A manager reads a mail and thinks, he wants to get rid of me. But nobody
 N033 · At the decoding.
 > 5 C: "Decoding, by the receiver"
 
-N034 · You can also sort it by how many people take part. First, you talk with yourself. Then with one other person, or a few. Then in a small group. Then in front of a hall. And the fifth, to thousands whom you never see, by newspaper or television or the internet.
+N034 · You can also sort it by how many people take part. First, you talk with yourself. Then with one other person, or a few. Then in a small group. Then in front of a hall, that's public communication. And the fifth goes to thousands whom you never see, by newspaper or television or the internet. That's mass communication.
 > 5 C: "5 LEVELS: INTRApersonal (with oneself) → INTERpersonal → SMALL GROUP → PUBLIC → MASS communication (media, large anonymous audience, delayed feedback)"
 
 N035 · Intra is inside you, intrapersonal. Inter is between us, interpersonal. This pair is asked again and again.

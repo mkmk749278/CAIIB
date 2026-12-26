@@ -1,6 +1,6 @@
 # A24 · "The Lion on the Newspaper: Finance Companies and Their Four Floors" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 9 / 9 / 9 · Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 3 r4: 9 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 9 / 9 / 9 · Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 3 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A6.1 to A6.5 — NBFCs: who regulates them, their role, registration, scale-based regulation, important points.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur, which was a finance company before it was a bank (Anasuya, Mubina, Vikrant, Girija); see `story_A.md`. Case: Savandurga Finance, Magadi (Pankaja, Shivaprasad).
@@ -44,11 +44,14 @@ N008 · Now careful, because here sits a trap. Many companies look like an N-B-F
 N009 · A chit fund belongs to the State Government. An insurance company to the I-R-D-A-I. A stock broker, a merchant bank, a collective investment scheme, all of them belong to SEBI.
 > 3 C: "CHIT FUND → STATE GOVERNMENT · INSURANCE → IRDAI · BROKER, MERCHANT BANK, COLLECTIVE INVESTMENT SCHEME, AIF → SEBI"
 
-N010 · And a Nidhi, where only the members save and borrow among themselves, belongs to the Ministry of Corporate Affairs.
+N010 · And a Nidhi, where only the members save and borrow among themselves, belongs to the Ministry of Corporate Affairs. A mutual benefit company needn't register with the RBI either. And a stock exchange needn't, as long as it takes no deposits from the public.
 > 3 C: "NIDHI (mutual benefit of members) → MINISTRY OF CORPORATE AFFAIRS"
 
 N011 · And housing finance companies? They once belonged to the National Housing Bank. Since August twenty nineteen the RBI makes the rules for them.
 > 3 C: "HOUSING FINANCE COMPANY → RBI (since August 2019; before: NHB)"
+
+N011a · So what does count as finance in the RBI Act? Giving loans. Buying shares and other securities. And hire purchase, where somebody pays for his lorry month by month.
+> 3 C: "s. 45-I (c), FINANCIAL INSTITUTION: loans and advances · acquiring shares, securities · HIRE PURCHASE · insurance · chits"
 
 N012 · And there are firms which aren't finance companies at all, even if they lend something now and then. A company that mainly farms, makes things, trades in goods, or builds houses is not an N-B-F-C.
 > 3 C: "✗ Not an NBFC: main business = FARMING · INDUSTRY · TRADE in goods or services · REAL ESTATE"
@@ -134,7 +137,7 @@ N035 · One floor up, the middle layer. From one thousand crore on. And a compan
 N036 · Above it the upper layer. Here something important has changed. Before, the RBI counted points, and the ten largest were always in. Since June twenty twenty-six it is simple. One lakh crore and more.
 > 6 C: "UPPER LAYER (UL): assets ₹1,00,000 CRORE and above (since 24 June 2026) · ✗ 'top 10' and scoring = old rule"
 
-N037 · A company that comes up there must stay for at least five years. Within three months its Board needs a plan for the move. And within two years it must meet all the rules of the upper layer.
+N037 · A company that comes up there must stay for at least five years. Within three months its Board needs a plan for the move. Within two years it must meet all the rules of the upper layer. And within three years it must be listed on the stock exchange.
 > 6 C: "UL: Board policy in 3 MONTHS · full compliance in 24 MONTHS · stays at least 5 YEARS"
 
 N038 · And right at the top there is a floor where nobody lives. The top layer is to stay empty. Only if the RBI sees that a company on the upper floor has become a danger for the whole system, it must move up there.
@@ -206,7 +209,7 @@ N057 · And fourth, the aggregator. With your consent, and only with it, it brin
 N058 · And one more to remember. The factor, who buys unpaid bills, has a fifty-fifty rule of his own. Half of the assets and half of the income must come from factoring.
 > 8 C: "NBFC-FACTOR: at least 50% of assets AND 50% of income from factoring"
 
-N059 · And one rule for all kinds, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system.
+N059 · And one rule for all kinds, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system. They had three years for that, until the thirtieth of September twenty twenty-five. On the upper floor, seventy per cent of the branches had to be ready one year earlier.
 > 8 C: "CORE SYSTEM (CFSS, like CBS): middle and upper layer, 10 OR MORE branches · by 30 September 2025"
 
 N060 · Kanakapura Finance is on the middle floor and has nine branches. In June it opens two more. Does it need the core system then? And how much may a family earn for a micro loan?

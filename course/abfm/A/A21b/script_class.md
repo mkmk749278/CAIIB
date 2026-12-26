@@ -1,6 +1,6 @@
 # A21b · "One Evening, Forty Branches: Projects, Quality, Scorecard and IT" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8.5 / 8.5 / 9 · Gemini 3 r2: 9 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8.5 / 8.5 / 9 · Gemini 3 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A6.8 (part 2), A6.9 — PERT and CPM, TQM, balanced scorecard; controlling and information technology.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Noor, Deepa, Ganapati); see `story_A.md`. Case: Bababudan Commercial Bank, Kadur (Vanitha, Suresh).
@@ -101,7 +101,7 @@ N026 · You go about it with a plan. You never stop getting better. You decide b
 N027 · And what doesn't belong to it, though it sounds so good? Profitability. And customization, making everything different for everybody. In past exams, both were the odd one out.
 > 4 C: "✗ PROFITABILITY ✗ CUSTOMIZATION: not elements of TQM"
 
-N028 · Then Crosby. For him, quality means conformance to requirements. You deliver exactly what was agreed. Right the first time. Zero defects.
+N028 · Then Crosby. For him, quality means conformance to requirements. You deliver exactly what was agreed. Right the first time. He has four rules, he calls them absolutes. Quality is conformance. You get it by prevention, not by checking afterwards. The target is zero defects. And you measure it in money, by what the mistakes cost.
 > 4 C: "CROSBY: ZERO DEFECTS · conformance to requirements · right the FIRST time"
 
 N029 · Six Sigma counts it. Three point four mistakes in a million chances. And it goes in five steps, in short D-M-A-I-C. Define, measure, analyse, improve, control.
