@@ -1,6 +1,6 @@
 # A09 · "The Chart on the Wall: Types of Organisation, Structures, Charts and Manuals" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): first listen 8 / 9 / 9 / 9, points applied
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 1 r3: 8 / 8.5 / 9 / 8.5 · Gemini 5 r4: 8.5 / 8 / 9 / 8.5; their points mended
 - Syllabus: A3.6 to A3.8 — Types of organisation; organisation structure; charts and manuals.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Ganapati the peon); see `story_A.md`. Case: Ghataprabha Commercial Bank, Bagalkot (Nirmala, Prashant, Shabana).
@@ -38,7 +38,7 @@ N007 · And who leads? On the sheet, the manager leads, because of his chair. At
 N008 · So put them side by side, because the exam does it again and again. Where do they come from, how stiff are they, and what guides the people? The first is planned and stiff, and rules guide it. The second grows by itself, it bends easily, and the habits of the group guide it.
 > 2 C: "FORMAL | made by rules · rigid · scalar chain · behaviour by rules ‖ INFORMAL | grows from contact · flexible · any direction · group norms"
 
-N009 · Why do we need the first one? Everybody knows his work, and nothing is done twice. If something goes wrong, you know whom to ask. Each one has one boss, and the house stands firmly, also when somebody leaves.
+N009 · Why do we need the first one? Everybody knows his work, and nothing is done twice. If something goes wrong, you know whom to ask. Each person has one boss, and the organisation keeps running smoothly even when somebody leaves.
 > 2 C: "Formal, advantages: responsibility easy to fix · no duplication · unity of command · stability · goals are reached"
 
 N010 · And what does it do badly? You need a signature from the third floor, and that takes a week. A clever idea dies on the way. And it forgets the human being. That a person is lonely or angry, no box on the sheet shows it.
@@ -71,7 +71,7 @@ N017 · Nobody is responsible, and nobody can show that the rules were kept. Tha
 N018 · Back to the sheet. How should the lines run? The oldest way comes from the army. One line from the top to the bottom, everybody orders the one below him, and that is all. The line organisation. It is quick and clear. But the one boss must know everything.
 > 3 C: "LINE organisation: oldest · authority straight down · quick decisions, unity of command · one boss must master everything"
 
-N019 · As the house grows, he does not know everything any more. So he takes people beside him who know one thing really well, a lawyer or an IT woman. They stand beside the line, not in it. This is called line and staff.
+N019 · As the house grows, he does not know everything any more. So he brings in specialists beside him who know one area really well—like a lawyer or an IT expert. They stand beside the line, not in it. This is called line and staff.
 > 3 C: "LINE AND STAFF: line managers command + staff SPECIALISTS advise"
 
 N020 · And now the trap. The word staff here does not mean all employees. It means the advisers. The lawyer says to the branch manager, I would not sign that. May she forbid it? No. She advises, and he decides.
@@ -80,7 +80,7 @@ N020 · And now the trap. The word staff here does not mean all employees. It me
 N021 · One man wanted it differently, and you know him, with his stopwatch. Taylor called it functional foremanship. Let every specialist give orders in his field. So one worker has four bosses, one for speed, one for repair, and so on. That is a lot of knowledge. And it breaks unity of command.
 > 3 C: "FUNCTIONAL organisation (F. W. TAYLOR): several specialist supervisors for one worker · expertise, but violates UNITY OF COMMAND"
 
-N022 · Some things you do not want to leave to one single person. A very big loan, for example. Then five of them sit down together and decide as a group. That is the committee. You see more sides. But it takes long, and one loud voice can win. And if it goes wrong, it was nobody.
+N022 · Some things you do not want to leave to one single person. A very big loan, for example. Then five of them sit down together and decide as a group. That is the committee. You see more sides. But decisions take a long time, one loud voice can dominate, and if things go wrong, nobody takes responsibility.
 > 3 C: "COMMITTEE: a group decides or advises · balanced, many views · slow, weak compromise, one may dominate, no single person accountable"
 
 N023 · And some work has an end. We change the software in all branches, and that takes one year. For it you put a team together, and after a year it goes home again. The project organisation. It is temporary, and that is its mark.
@@ -155,7 +155,7 @@ N043 · Three of them you can write on paper. Strategy, structure, systems. They
 N044 · And four of them sit in the people. Who they are, what they can do, how they are led. That is staff, skills and style. And in the middle of everything stands what they all believe in, the shared values. These four are called soft.
 > 5 C: "SOFT S (4): STAFF · SKILLS · STYLE · SHARED VALUES (in the centre)"
 
-N045 · They like to push one over to the wrong side. Systems, skills, style. Which one of these three is hard?
+N045 · Exam questions love to mix up the two sides. Systems, skills, style—which one of these three is a hard S?
 > 5 C: "Systems · skills · style → which is HARD?" · H: 6 s
 
 N046 · Systems.
@@ -231,7 +231,7 @@ N066 · In the third week, Shabana from IT gets two orders for the same day. She
 > 8 C: "Shabana: two orders, one day · news spread a week before the circular"
 
 N067 · Question one. Which structure did the bank have before, and what was its weakness?
-> 8 C: "1. Old structure = ? · weakness?" · H: 8 s
+> 8 C: "1. Old structure = ? · weakness?" · H: 11 s
 
 N068 · Functional. Departments in silos, and poor coordination between them.
 > 8 C: "Functional · silos, poor cross-departmental coordination"
@@ -305,7 +305,7 @@ N088 · Look away from the screen, and draw it in your head. On the left the hou
 N089 · One is planned, and the other grows. One goes along the line, and the other in all directions. In one the chair leads, and in the other a person whom people trust.
 > 10 C: "Origin · communication · leadership"
 
-N090 · And the structures. Who has one trade, who has its own profit, and who has two bosses?
+N090 · And the structures. Which structure groups people by their trade, which one runs with its own profit, and which one gives you two bosses?
 > 10 C: "One trade ? · own profit ? · two bosses ?" · H: 9 s
 
 N091 · Functional, divisional, matrix.

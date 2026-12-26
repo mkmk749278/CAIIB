@@ -1,6 +1,6 @@
-# D05b · "In the Bank's Shoes" · CLASS EDITION (r1, with cue sheet)
+# D05b · "In the Bank's Shoes" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D3.11, D3.12, D3.14, D3.15 — rights of surety: subrogation, securities, indemnity; co-sureties, contribution.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); cousin Manjunath (he); see `story_D.md` and `D_status.md`.
@@ -48,7 +48,7 @@ N011 · He doesn't get that.
 
 ## The gold that's gone
 
-N012 · And the third right's the key. Everything that the bank had as security on the day on which he signed is for him, too. Even if he never knew about it.
+N012 · And the third right is the benefit of all securities. Everything that the bank held as security on the day Raghu signed the guarantee belongs to him too. Even if he never knew about it.
 > 3 C: "3 SECURITIES the creditor held when the guarantee was given → surety gets the benefit, even if he didn't KNOW ( section 141 )"
 
 N013 · Now it gets exciting. What if the bank's given the chain back to Manjunath in the meantime, because he asked so nicely? Then something's missing that Raghu was counting on.
@@ -81,13 +81,13 @@ N021 · Six. Only the shop's taken off.
 
 ## Two neighbours, one debt
 
-N022 · Now to several people. Two neighbours stand for the same loan. They don't even know each other, and signed on different days. The bank takes three lakh from the first. Does he get something from the second?
+N022 · Now, what if several co-sureties guarantee the same loan? Suppose two neighbours stand for the same loan. They don't even know each other, and signed on different days. The bank takes three lakh from the first. Does he get something from the second?
 > 4 C: "2 co-sureties, separate papers, don't know each other · one pays ₹3 LAKH → from the other = ?" · H: 6 s
 
 N023 · Yes, half. A lakh and a half.
 > 4 C: "₹1.5 LAKH · EQUAL shares ( section 146 )"
 
-N024 · That's section a hundred forty-six, and it's asked for alone. Three neighbours, one loan of six lakh. How much does each one bear?
+N024 · That's section a hundred forty-six, and the exam often asks for that section number directly. Three neighbours, one loan of six lakh. How much does each one bear?
 > 4 C: "SECTION 146: co-sureties share EQUALLY · 3 sureties, ₹6 lakh → each ?" · H: 5 s
 
 N025 · Two lakh.
@@ -105,7 +105,7 @@ N027 · No. From each of them it can still ask for everything.
 N028 · And now the sum. We do it slowly, and more than once. Three people stand for one debt, but each one has written a limit into his paper. The first two lakh, the second four, the third eight. The debtor doesn't pay six lakh. Who bears how much?
 > 5 C: "CAPS: ₹2 LAKH · ₹4 LAKH · ₹8 LAKH · default ₹6 LAKH → each pays? ( section 147 )"
 
-N029 · The trap lies there like a banana skin. Their limits grow like one part, two parts and four parts, so many divide it like that. No. The Act says, in section a hundred forty-seven, equally, as far as everybody's limit goes. Try it. How much does each one pay?
+N029 · The trap lies there like a banana skin. Their limits are in the ratio one to two to four, so many candidates mistakenly divide the debt in that ratio. No. The Act says, in section a hundred forty-seven, equally, as far as everybody's limit goes. Try it. How much does each one pay?
 > 5 B: "EQUAL, up to each cap: 6 ÷ 3 = ? each · within the caps?" · H: 10 s
 
 N030 · Two lakh each. The first's just at his limit, the others are far below.
@@ -150,7 +150,7 @@ N041 · One. How much does each of them bear?
 N042 · One, then two and a half each.
 > 6 B: "1 · ( 6 − 1 ) ÷ 2 = 2.5 · 2.5 → 1 + 2.5 + 2.5 = 6 ✓"
 
-N043 · Two. The bank takes all it may from the third. How much is that?
+N043 · Two. The bank decides to recover as much as it can from the third aunt alone. How much can it take?
 > 6 C: "Q2. bank asks only the 3rd aunt → up to ?" · H: 5 s
 
 N044 · Six lakh, her limit. Then she gets it back from the others.
@@ -162,7 +162,7 @@ N045 · Three. She's paid it all. By which right may she now go against the neph
 N046 · Subrogation.
 > 6 C: "SUBROGATION"
 
-N047 · Four. On the day of signing the bank had a plot of land worth two lakh. Later it gave the plot back. How much less do the aunts have to pay now?
+N047 · Four. On the day of signing, the bank held a plot of land worth two lakh, and later gave it back without telling them. By how much is the aunts' liability reduced?
 > 6 C: "Q4. plot ₹2 LAKH given back → less by ?" · H: 5 s
 
 N048 · By two lakh.

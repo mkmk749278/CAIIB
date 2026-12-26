@@ -1,6 +1,6 @@
 # A15b · "Two Men Without an Umbrella: The Inspection" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/9/8/9; r2 Gemini 3 9/9/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 3 r4: 8 / 9 / 9 / 9 · Gemini 5 r5: 8.5 / 8 / 9 / 9; their points mended
 - Syllabus: A4.6, A4.7 — Inspection and scrutiny; Board for Financial Supervision.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant) and two RBI officers; see `story_A.md`. Case: Horsley Commercial Bank, Madanapalle (Revathi, Prabhakar).
@@ -11,7 +11,7 @@
 
 ## A wet letter
 
-N001 · The letter is wet at one corner, but one can read it. Reserve Bank of India, Department of Supervision. Anasuya reads it twice. Then she says, please come in, you are dripping.
+N001 · The letter is wet at one corner, but you can still read it. Reserve Bank of India, Department of Supervision. Anasuya reads it twice. Then she says, please come in, you are dripping.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Vikrant has gone pale. What have we done, he whispers? Nothing, says Mubina. They are allowed to come at any time. They need no reason.
@@ -47,7 +47,7 @@ N009 · Must he give them? Yes. Every director, every officer, every employee mu
 N010 · They can even put him on oath, like in a court. If he keeps quiet or hides something, there is a punishment.
 > 3 C: "s. 35(3): may examine ON OATH · refusal is punishable"
 
-N011 · And if the bank has a branch in Singapore, or a subsidiary bank there? They may look into this as well. And with a foreign bank, into all its branches in India.
+N011 · And if the bank has a branch in Singapore, or a subsidiary bank there? They may look into those as well. And with a foreign bank, into all its branches in India.
 > 3 C: "INDIAN bank: branches abroad + foreign banking subsidiaries · FOREIGN bank: all branches in India"
 
 N012 · What about a sister company, an insurance company for example? It has its own regulator. So the RBI goes there together with that regulator, and not alone.
@@ -101,7 +101,7 @@ N025 · The Central Government. And first the bank must be heard.
 
 ## Who else knocks?
 
-N026 · Not every door is opened by the RBI. For regional rural banks, and for the co-operative banks of a state or a district, NABARD may do the visit. The RBI can still come too.
+N026 · Now, the RBI is not the only body that inspects financial institutions—not every door is opened by the RBI. For regional rural banks, and for the co-operative banks of a state or a district, NABARD may do the visit. The RBI can still come too.
 > 6 C: "s. 35(6): NABARD inspects RRBs, STATE and CENTRAL CO-OPERATIVE BANKS · RBI keeps its power"
 
 N027 · SEBI looks after the stock market. For the books of a bank it has no power under this section.
@@ -122,7 +122,7 @@ N031 · NABARD and the RBI. Not SEBI.
 
 ## Letters on a screen
 
-N032 · In the afternoon the younger one opens his computer. Everything that Kumaradhara has to mend goes into a system, with a date behind it. It is called DAKSH.
+N032 · In the afternoon the younger one opens his computer. Everything that Kumaradhara Bank has to mend goes into a tracking system, with a deadline for each item. It is called DAKSH.
 > 7 C: "DAKSH: RBI's Advanced SUPERVISORY MONITORING SYSTEM · web-based · launched 6 October 2022"
 
 N033 · One answer key says that it belongs to the state of Assam. There is a portal in Assam with this name, but it isn't meant here.
@@ -213,7 +213,7 @@ N058 · Under the Banking Regulation Act, nineteen forty-nine.
 > 10 C: "Banking Regulation Act, 1949"
 
 N059 · Two. SPARC. What does it stand for?
-> 10 C: "Q2. SPARC = ?" · H: 7 s
+> 10 C: "Q2. SPARC = ?" · H: 10 s
 
 N060 · Supervisory Programme for Assessment of Risk and Capital.
 > 10 C: "Supervisory Programme for Assessment of Risk and Capital"

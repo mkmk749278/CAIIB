@@ -1,6 +1,6 @@
-# D13b · "Thirty-Seven Little Screws" · CLASS EDITION (r1, with cue sheet)
+# D13b · "Thirty-Seven Little Screws" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8.5 / 9 / 9 / 9 · Gemini 5 r3: 9.5 / 9.5 / 9.5 / 9.5 · Gemini 3 r4: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D4.5 — neural networks: layers, weights, learning, kinds, overfitting, black box.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -34,7 +34,7 @@ N006 · Then a small number is added, or taken off, no matter what came in. That
 > 2 C: "+ BIAS: a fixed number, always added"
 
 N007 · Calculate it. The dryness is zero point eight, its weight is two. The brightness is zero point five, its weight is minus one, because bright speaks against dry. And the bias is minus zero point three. What comes out?
-> 2 B: "0.8 × 2 = ? · 0.5 × 1 = ? to subtract · then − 0.3 → ?" · H: 13 s
+> 2 B: "0.8 × 2 = ? · 0.5 × 1 = ? to subtract · then − 0.3 → ?" · H: 18 s
 
 N008 · One point six, minus a half, minus zero point three. Zero point eight.
 > 2 B: "1.6 − 0.5 − 0.3 = 0.8"
@@ -60,7 +60,7 @@ N014 · One. Dry.
 
 ## Three rows
 
-N015 · One cell can't do much. So you put many next to each other, and in rows one behind the other. In front the signs come in, in the back the answer comes out. And the rows in between are called hidden, because nobody sees them from outside.
+N015 · One cell can't do much. So you put many next to each other, and in rows one behind the other. At the front the input signals come in, at the back the answer comes out, and the rows in between are called hidden because nobody sees them from outside.
 > 3 C: "3 LAYERS: INPUT ( signs ) → HIDDEN ( calculates ) → OUTPUT ( answer )"
 
 N016 · And if there are many hidden rows, one behind the other? What does the exam call learning with such a network?
@@ -102,7 +102,7 @@ N026 · How does it learn, then? In the beginning all the screws are set by chan
 N027 · How wrong? For that there's a number, the loss. Large means very wrong.
 > 4 C: "2 LOSS = how wrong the guess is"
 
-N028 · And now the trick. The mistake runs backwards through the network, from the back to the front. At every screw it asks, how much are you to blame? In English that's back, and propagation.
+N028 · And now the trick. The mistake runs backwards through the network, from the back to the front. At every screw it asks, how much are you to blame? Because the error travels backwards through the layers, the method is called back, and propagation.
 > 4 C: "3 BACKPROPAGATION: the error goes BACKWARDS · the share of each weight in it"
 
 N029 · Then each screw is turned a little, in the direction in which the mistake gets smaller. Imagine that you're standing on a hill in fog and want to get down. You feel with your foot where it slopes, and take a step. That's called gradient descent.
@@ -144,7 +144,7 @@ N039 · Thulir's camera. The hourly temperature in the dryer. The chat with the 
 N040 · C-N-N, R-N-N, transformer.
 > 5 C: "CNN · RNN · TRANSFORMER"
 
-N041 · Two more, with nice stories. In the one, two networks play against each other. One paints false banknotes, the other has to spot them. Both get better and better, until the pictures look real. That's a G-A-N, a generative adversarial network.
+N041 · Two more, with nice stories. In the first one, two networks play against each other. One paints false banknotes, the other has to spot them. Both get better and better, until the pictures look real. That's a G-A-N, a generative adversarial network.
 > 5 C: "GAN ( generative adversarial network ): a FORGER against a DETECTIVE → makes new, real-looking data"
 
 N042 · The other packs a suitcase. It squeezes a picture down to a few numbers and unpacks it again. If what comes out doesn't look like before, something was odd. An autoencoder.
@@ -153,7 +153,7 @@ N042 · The other packs a suitcase. It squeezes a picture down to a few numbers 
 N043 · A bank wants to find payments that don't look like all the others. The forger or the suitcase?
 > 5 C: "find odd payments → GAN or AUTOENCODER?" · H: 5 s
 
-N044 · The suitcase. What can't be rebuilt well is odd.
+N044 · The suitcase, the autoencoder. Whatever cannot be rebuilt well is odd.
 > 5 C: "AUTOENCODER"
 
 
@@ -189,7 +189,7 @@ N053 · Because it has to be new. Otherwise you test only its memory.
 
 ## Why did you say no?
 
-N054 · And now to you, Swathi. Your bank wants such a network to decide on loans. A tailor gets a no. He stands at your counter and asks, why?
+N054 · Now there is one big worry for banks using these networks, so over to you, Swathi. Suppose your bank wants such a network to decide on loans. A tailor gets a no. He stands at your counter and asks, why?
 > 7 C: "network refuses a loan → customer asks WHY → you?" · H: 5 s
 
 N055 · You don't know. In there are a million numbers, and none of them is called, too little income. That's why it's called a black box.
@@ -207,14 +207,14 @@ N057 · Or you take something simpler, a decision tree that everybody can read. 
 N058 · A case, five marks. Haveri Spice Eye builds a camera for spices. A second program monitors the moisture in the store every hour for thirty days. Its small network has three signs in front, six cells in the middle, two in the back. At home it's right ninety-eight times out of a hundred, in Hubballi only sixty-one.
 > 8 C: "HAVERI SPICE EYE: camera · hourly damp, 30 days · network 3 – 6 – 2 · home 98%, Hubballi 61%"
 
-N059 · One. Which kind for the camera, which for the damp?
+N059 · One. Which kind of network for the spice camera, and which for the hourly moisture?
 > 8 C: "Q1. camera = ? · hourly damp = ?" · H: 6 s
 
 N060 · C-N-N, and R-N-N.
 > 8 C: "CNN · RNN"
 
 N061 · Two. How many numbers does the small network have to learn?
-> 8 B: "Q2. 3 × 6 + 6 = ? · 6 × 2 + 2 = ? · sum = ?" · H: 14 s
+> 8 B: "Q2. 3 × 6 + 6 = ? · 6 × 2 + 2 = ? · sum = ?" · H: 20 s
 
 N062 · Twenty-four and fourteen, thirty-eight.
 > 8 B: "24 + 14 = 38"

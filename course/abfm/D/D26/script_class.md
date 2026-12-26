@@ -66,8 +66,8 @@ N016 · Then you leave it in the drawer. Nobody pays eleven fifty for something 
 N017 · If the share rises above eighteen for a while, the company may call the tickets in. Then you have to use them. But the sponsor's own tickets are usually left out of that.
 > 2 C: "company may CALL public warrants when the share ≥ 18 DOLLARS for 20 of 30 days · sponsor's private warrants: not"
 
-N018 · There's a trick, too, without paying. The share's at twenty. Instead of paying eleven fifty, you say, give me the difference in shares. Eight dollars fifty out of twenty. How many shares is that per ticket?
-> 2 B: "CASHLESS: ( 20 − 11.50 ) ÷ 20 = ?" · H: 9 s
+N018 · There is also a cashless exercise option, where you do not pay any cash. The share's at twenty. Instead of paying eleven fifty, you say, give me the difference in shares. Eight dollars fifty out of twenty. How many shares is that per ticket?
+> 2 B: "CASHLESS: ( 20 − 11.50 ) ÷ 20 = ?" · H: 13 s
 
 N019 · Zero point four two five. So for a thousand tickets you get four hundred twenty-five shares, and you pay no cash.
 > 2 B: "0.425 · 1,000 warrants → 425 SHARES"
@@ -114,7 +114,7 @@ N031 · What's the reason? Two things that don't get smaller when the others lea
 N032 · The sponsor's shares and the fees.
 > 3 C: "SPONSOR'S shares · FEES"
 
-N033 · In accounting there's one more trap. Many of these tickets aren't simple, so they're booked as a debt, and valued again every three months. When the share price rises, this debt grows. So the firm shows a loss just when its share does well.
+N033 · In accounting there's one more trap. Many SPAC warrants have complex terms, so accounting rules book them as a liability rather than equity, and revalue them every three months. When the share price rises, this debt grows. So the firm shows a loss just when its share does well.
 > 3 C: "many WARRANTS are booked as a LIABILITY at fair value ( US guidance, 2021 ) → profit swings"
 
 
@@ -123,7 +123,7 @@ N033 · In accounting there's one more trap. Many of these tickets aren't simple
 N034 · How do you protect yourself against an empty box? You find somebody before. Right at the listing, when nobody knows yet which firm it'll be, a large fund signs. If there's a merger, I'll buy shares for twenty million at ten dollars.
 > 4 C: "FORWARD PURCHASE AGREEMENT ( FPA ): signed AT or BEFORE the IPO, target unknown · buys at the merger"
 
-N035 · How's that different from a PIPE? When does a PIPE investor sign?
+N035 · How is this early agreement different from a PIPE? Think about timing: when does a PIPE investor sign?
 > 4 C: "PIPE signs when?" · H: 5 s
 
 N036 · Late, when the firm's known. The forward purchase is early, and blind.
@@ -168,7 +168,7 @@ N047 · And a fourth thing. If a printer wasn't paid, and wants to get at the bo
 N048 · With the sponsor, its officers and directors.
 > 5 C: "SPONSOR, OFFICERS, DIRECTORS"
 
-N049 · In the fifth he buys his own tickets, and with that money he pays the running costs. The sixth pays a small monthly rent for his office. Does he get a salary, too?
+N049 · In the fifth file, the sponsor buys his own private warrants, and that cash pays the SPAC's running costs. The sixth file is an office services agreement that pays a small monthly rent for the sponsor's office. Does he get a salary, too?
 > 5 C: "5 PRIVATE PLACEMENT + registration rights · 6 ADMINISTRATIVE SERVICES: small office fee → salary for the sponsor?" · H: 4 s
 
 N050 · No. His wages are the cheap shares.
@@ -180,8 +180,8 @@ N051 · And the seventh is the oldest, the birth paper. What the company's for, 
 N052 · Certificate of incorporation. In the exam it's also called the charter.
 > 5 C: "CERTIFICATE OF INCORPORATION ( CHARTER ) · India: MEMORANDUM and ARTICLES"
 
-N053 · Eleven fifty. The locked box. The promise to vote yes. The green shoe. Which file for each?
-> 5 C: "11.50 = ? · locked box = ? · promise to vote yes = ? · green shoe = ?" · H: 10 s
+N053 · Eleven fifty, the locked box, the promise to vote yes, and the green shoe: can you match each one to its file number from one to four?
+> 5 C: "11.50 = ? · locked box = ? · promise to vote yes = ? · green shoe = ?" · H: 15 s
 
 N054 · Three, two, four, one.
 > 5 C: "WARRANT · TRUST · SPONSOR LETTER · UNDERWRITING"
@@ -199,7 +199,7 @@ N057 · Twenty.
 > 6 B: "20%"
 
 N058 · Two. Three quarters of the public take their money. Two and a half million shares stay, with twenty-five million dollars. How much money's behind each share?
-> 6 B: "Q2. ( 25 − 6 ) ÷ ( 2.5 + 2.5 ) = ?" · H: 11 s
+> 6 B: "Q2. ( 25 − 6 ) ÷ ( 2.5 + 2.5 ) = ?" · H: 16 s
 
 N059 · Three dollars eighty.
 > 6 B: "19 ÷ 5 = 3.80"

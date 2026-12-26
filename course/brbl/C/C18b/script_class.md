@@ -1,6 +1,6 @@
 # C18b · "Two Houses on a Sheet of Paper" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8/8/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 5 r4: 8.5 / 8 / 9.5 / 9; their points mended
 - Syllabus: C16.2 — the NCLT and the DRT, civil court bar, Part III, appeals, overriding effect, offences.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice and cannot pay; Shivappa is an operational creditor; his mill is his own (no company); see `story_C.md` and `C_status.md`.
@@ -60,7 +60,7 @@ N014 · But one old law it lets come in. If a debt is too old, can you start ins
 N015 · No. The Limitation Act counts here as well. For an ordinary debt, three years.
 > 3 C: "✗ LIMITATION ACT applies, s. 238A"
 
-N016 · And two very old laws it sent into retirement. They dealt with bankrupt people, one for the big cities from nineteen hundred nine, one for the provinces from nineteen twenty.
+N016 · And it repealed two very old insolvency laws for individuals—one for the presidency towns from nineteen hundred nine, and one for the provinces from nineteen twenty.
 > 3 C: "REPEALED: Presidency-Towns Insolvency Act, 1909 · Provincial Insolvency Act, 1920"
 
 
@@ -72,7 +72,7 @@ N017 · Now to the small house. How small may a debt be there, so that a person'
 N018 · No, one lakh is the ceiling.
 > 4 C: "✗ ≤ ₹1 LAKH"
 
-N019 · For very poor people, the Code has a way of their own. It's called a fresh start. The debts are wiped away. But you must have really very little. An income of up to sixty thousand a year. Things worth up to twenty thousand. Debts of up to thirty-five thousand. And no house of your own.
+N019 · For very poor people, the Code has a way of their own. It's called a fresh start. The debts are wiped away. But you must have really very little. An annual income of up to sixty thousand rupees, assets worth up to twenty thousand rupees, and debts of up to thirty-five thousand rupees. And no house of your own.
 > 4 C: "FRESH START: INCOME ≤ ₹60,000 · ASSETS ≤ ₹20,000 · DEBTS ≤ ₹35,000 · no own house"
 
 N021 · A potter earns fifty-four thousand a year. She owns assets worth eighteen thousand, and owes forty-two thousand. Does she get the fresh start?
@@ -117,7 +117,7 @@ N033 · The fifteenth of April. And the very last one, the thirtieth of April.
 
 ## Who punishes, who's protected
 
-N034 · If somebody lies or hides things in the insolvency, who tries him? Not the company tribunal itself. It's a court under the Companies Act, a Special Court. And can any creditor complain there?
+N034 · Now, what if someone commits an offence like hiding assets or lying during insolvency—who tries him? Not the company law tribunal itself. It's a court under the Companies Act, a Special Court. And can any creditor complain there?
 > 6 C: "OFFENCES under the IBC → SPECIAL COURT · complaint by any creditor?" · H: 5 s
 
 N036 · No. Only the Board, the Central Government, or somebody whom it has authorised.
@@ -126,13 +126,13 @@ N036 · No. Only the Board, the Central Government, or somebody whom it has auth
 N037 · And whoever works under the Code in good faith is protected from being sued. And if the firm has a warehouse in Dubai? Then the tribunal can write to a court there. This is called a letter of request. Can the tribunal simply send its own people to Dubai instead?
 > 6 C: "Assets abroad → LETTER OF REQUEST to a foreign court · or send own people?" · H: 5 s
 
-N038 · No. Its word ends at the border. So it asks.
+N038 · No. Its jurisdiction ends at the Indian border, so it sends a letter of request.
 > 6 C: "LETTER OF REQUEST, s. 235"
 
-N039 · And two things from the new Act of twenty twenty-six stand on paper, but they don't work yet. An electronic portal, and rules for cases that go across borders. If the question is, are they already in force, what do you say?
+N039 · And two things are new in the Act of twenty twenty-six, an electronic portal, and rules for cases that go across borders. They were passed. But are they already in force, or only on paper?
 > 6 C: "2026 Act: electronic PORTAL · CROSS-BORDER rules → in force by 31 December 2026?" · H: 6 s
 
-N040 · Not yet.
+N040 · Only on paper, so far.
 > 6 C: "✗ enacted, not yet in force"
 
 
@@ -156,7 +156,7 @@ N045 · To the same company law tribunal.
 N046 · Question three. She files for herself in August twenty twenty-six, and says, now nobody can touch me. Is she right?
 > 7 C: "3. INTERIM MORATORIUM for her?" · H: 6 s
 
-N047 · No. Since May twenty twenty-six, it doesn't exist for her any more.
+N047 · No. Since May twenty twenty-six, the interim moratorium no longer applies to personal guarantors.
 > 7 C: "✗ since 26 May 2026"
 
 N048 · Question four. And Nagesh, where does he go?

@@ -1,6 +1,6 @@
-# D17b · "A Box for Lonely People" · CLASS EDITION (r1, with cue sheet)
+# D17b · "A Box for Lonely People" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r4: 8 / 8 / 9.5 / 8.5; their points mended
 - Syllabus: D17.2 to D17.4 — one person company, small, Government and foreign companies, holding, subsidiary and associate companies.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Tengina Foods; see `story_D.md` and `D_status.md`.
@@ -18,7 +18,7 @@ N001 · One person company, says the box. Raghu reads it twice. A company with o
 N002 · Nobody, says Mr. Sadashiva. But one question you have to answer today. Who gets the company if a coconut falls on your head?
 > 1 S: a young man alone at a long meeting table
 
-N003 · And that's the start of the last boxes. The one for one. The small one. The one that belongs to the State. And the family of companies, with mothers and daughters.
+N003 · That brings us to the last four types of companies: the One Person Company, the small company, the Government company, and the family of holding, subsidiary, and associate companies.
 > 1 C: "ONE PERSON · SMALL · GOVERNMENT · FOREIGN · HOLDING and SUBSIDIARY"
 
 
@@ -90,7 +90,7 @@ N024 · No. There's no minimum any more.
 
 ## Small, and what small is
 
-N025 · Raghu's is small. But the law has its own idea of small, and small companies have less paperwork. There are two numbers, and both have to be right.
+N025 · Now let's move to the second type, the small company. Raghu's business is small, but the law has its own definition, and small companies enjoy less paperwork. There are two numbers, and both have to be right.
 > 4 C: "SMALL COMPANY ( section 2 ( 85 ) ): PAID-UP CAPITAL up to ? AND TURNOVER up to ?"
 
 N026 · Since the first of December twenty twenty-five it's ten crore of capital, and a hundred crore of turnover.
@@ -117,7 +117,7 @@ N032 · A public company, capital two crore, turnover ten. Is this one small?
 N033 · No. A public one's never small.
 > 4 C: "✗ only NON-PUBLIC"
 
-N034 · And neither is a mother or a daughter of another company, nor a section eight one.
+N034 · And neither is a holding company, a subsidiary company, nor a section eight non-profit company.
 > 4 C: "✗ HOLDING · SUBSIDIARY · SECTION 8 · special-Act company"
 
 N035 · Ten and a hundred. Which one's the capital, which one's the turnover?
@@ -147,13 +147,13 @@ N041 · The Centre has thirty, Karnataka has twenty-one. Is it a Government comp
 N042 · Yes. They're added together.
 > 5 C: "✓ 51, counted TOGETHER"
 
-N043 · And its daughter?
+N043 · And what about a subsidiary of a Government company?
 > 5 C: "its SUBSIDIARY → ?" · H: 4 s
 
 N044 · Is one as well.
 > 5 C: "✓ also a GOVERNMENT COMPANY"
 
-N045 · And what do you call a company that was born in Singapore, and sells here only through a website?
+N045 · One quick related type before we look at holding and subsidiary companies: what do you call a company incorporated in Singapore that sells in India only through a website?
 > 5 C: "born ABROAD, does business in India through a WEBSITE = ?" · H: 4 s
 
 N046 · A foreign company. An electronic place of business is enough.
@@ -213,7 +213,7 @@ N061 · Can Tengina buy shares in Kaveri? The daughter a piece of the mother?
 N062 · No. That's void. Otherwise they'd own themselves in a circle.
 > 7 C: "✗ VOID ( section 19 )"
 
-N063 · Three exceptions. She's got them as an heir's representative. She's only holding them for somebody, as a trustee. Or she already had them before she became the daughter.
+N063 · Three exceptions. It holds them as a legal representative of a deceased member, or as a trustee for someone else, or it already held them before becoming a subsidiary.
 > 7 C: "except: LEGAL REPRESENTATIVE of a dead member · TRUSTEE · held BEFORE becoming a subsidiary"
 
 N064 · With the shares from before, may she vote?

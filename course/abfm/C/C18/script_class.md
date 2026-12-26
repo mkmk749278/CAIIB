@@ -42,10 +42,10 @@ N008 · It makes losses. The company needs cash, to pay off a loan for example. 
 
 ## Expensive apart, cheap together
 
-N009 · And now a sum that shows how selling can make the shareholders richer. A group earns fifty crore of EBITDA, and the market pays six times for it. One of its divisions earns ten of these. Somebody offers nine times for the division. What does he pay?
+N009 · And now a sum that shows how selling can make the shareholders richer. A group earns fifty crore of EBITDA, and the market pays six times for it. One of its divisions earns ten crore of that EBITDA. Somebody offers nine times for the division. What does he pay?
 > 3 C: "Group: EBITDA 50, valued at 6 times · division: EBITDA 10, sold at 9 times = ?" · H: 6 s
 
-N010 · Ninety crore. It's sold as a whole, for one lump sum. What's the word for such a sale?
+N010 · Ninety crore. It's sold as a whole, for one lump sum. Is that called a slump sale, or a spin-off?
 > 3 C: "₹90 crore · one lump sum = ?" · H: 5 s
 
 N011 · Slump sale. The net worth of the division is fifty. So the gain?
@@ -54,7 +54,7 @@ N011 · Slump sale. The net worth of the division is fifty. So the gain?
 N012 · Forty crore. The question gives a tax rate of twelve and a half per cent. How much tax is that?
 > 3 C: "40 × 12.5% = ?" · H: 8 s
 
-N013 · Five. Now the short way. Inside the group, these ten crore were worth six times, so sixty. Outside, ninety. And five goes in tax. How much richer are the shareholders?
+N013 · Five. Now look at the net gain to the shareholders in one quick step. Inside the group, these ten crore were worth six times, so sixty. Outside, ninety. And five goes in tax. How much richer are the shareholders?
 > 3 C: "90 − 60 − 5 = ?" · H: 9 s
 
 N014 · Twenty-five crore. Nobody's sold one more packet for that.
@@ -129,7 +129,7 @@ N034 · By the cash. Carve-out, money comes in from the public. Spin-off, none.
 
 ## So that the State doesn't share in it
 
-N035 · A demerger can be free of tax. It has to go through the tribunal, just like a merger, and keep four conditions. First, it must be a real business that's running. Would a piece of land alone do?
+N035 · A demerger can be free of tax. Just like a merger, it has to go through the tribunal, and it must meet four conditions. First, it must be a real business that's running. Would a piece of land alone do?
 > 6 C: "TAX-NEUTRAL DEMERGER: 1 a running UNDERTAKING · land alone?" · H: 5 s
 
 N036 · No. Second, everything that belongs to it goes along, all the assets and the debts. At what value, market or book?
@@ -138,7 +138,7 @@ N036 · No. Second, everything that belongs to it goes along, all the assets and
 N037 · At book value. Third, the shareholders get shares, each by his part. And cash instead of shares?
 > 6 C: "BOOK VALUE · 3 SHARES in proportion · cash instead?" · H: 5 s
 
-N038 · Then it isn't free of tax any more. And fourth, not all shareholders must go along. How many must, by value?
+N038 · Then it isn't free of tax any more. And fourth, not every shareholder has to join the new company. By value, must half of them go along, or three quarters?
 > 6 C: "✗ · 4 holders of at least ? of the value become shareholders of the new company" · H: 5 s
 
 N039 · Three quarters of the value.
@@ -186,25 +186,25 @@ N051 · The net worth. For the loan, all the assets.
 
 ## And if there's money left over?
 
-N052 · Suppose Nazeer sells the mill, and doesn't need the money. Then the firm can buy back its own shares. From what may it pay for that? From its free reserves, or from the securities premium. And may it bring out new shares of the same kind, and pay with that money?
+N052 · Now let us step back from demergers to our first idea: suppose Nazeer sells the mill, has extra cash left over, and does not need it in the business. One way to return that cash is for the firm to buy back its own shares. From what may it pay for that? From its free reserves, or from the securities premium. And may it bring out new shares of the same kind, and pay with that money?
 > 8 C: "BUY-BACK ( Companies Act s. 68 ) from: FREE RESERVES, SECURITIES PREMIUM, issue of a DIFFERENT kind of share · same kind?" · H: 6 s
 
 N053 · No. The same kind, no. Only shares of another kind. Otherwise you'd be going round in a circle.
 > 8 C: "✗ same kind"
 
-N054 · How much? The board alone may go up to ten per cent of capital and free reserves. And with a special resolution of the shareholders?
+N054 · How much? The board alone may go up to ten per cent of capital and free reserves. With a special resolution of the shareholders it can be more. Up to twenty-five per cent, or up to fifty?
 > 8 C: "BOARD up to 10% · SPECIAL RESOLUTION up to ? % of paid-up capital + free reserves" · H: 5 s
 
 N055 · Twenty-five.
 > 8 C: "25%"
 
-N056 · And after the buy-back, how many rupees of debt may stand against each rupee of its own?
+N056 · And after the buy-back, how many rupees of debt may stand against each rupee of its own, two or four?
 > 8 C: "After buy-back DEBT : CAPITAL + FREE RESERVES ≤ ?" · H: 5 s
 
 N057 · Two to one. And then a gap of one year before the next buy-back.
 > 8 C: "≤ 2 : 1 · ONE YEAR gap"
 
-N058 · And over the stock exchange? Many books say, abolished since twenty twenty-five. SEBI has allowed it again, since August twenty twenty-six. It may stay open for sixty-six trading days at the most. Can the promoters sell their shares there too?
+N058 · What about buying back shares through the open market on the stock exchange? Many older books say this route was abolished from twenty twenty-five. SEBI has allowed it again, since August twenty twenty-six. It may stay open for sixty-six trading days at the most. Can the promoters sell their shares there too?
 > 8 C: "OPEN-MARKET buy-back: allowed again since 1 Aug 2026 · ≤ 66 working days · ≥ 40% used in the first half · promoters?" · H: 5 s
 
 N059 · No.
@@ -217,13 +217,13 @@ N060 · Five marks from Yellapur. The Sahasralinga Group makes cloth and chemica
 > 9 C: "Case · Sahasralinga Group · cloth: EBITDA 60, peers 10 times · chemicals: EBITDA 90, peers 5 times · group at 6 times · Fathima Bi, Digambar"
 
 N061 · Question one. What's the group worth today?
-> 9 C: "1. ( 60 + 90 ) × 6 = ?" · H: 8 s
+> 9 C: "1. ( 60 + 90 ) × 6 = ?" · H: 13 s
 
 N062 · Nine hundred crore.
 > 9 B: "₹900 crore"
 
 N063 · Question two. And what would the two be worth apart?
-> 9 C: "2. 60 × 10 + 90 × 5 = ?" · H: 11 s
+> 9 C: "2. 60 × 10 + 90 × 5 = ?" · H: 17 s
 
 N064 · Six hundred and four hundred fifty. One thousand fifty.
 > 9 B: "₹1,050 crore"
@@ -303,5 +303,5 @@ N086 · Think of a group whose name everybody knows, and which split itself in t
 N087 · Nazeer telephones Sirsi. The man who's worked there for forty years would like to buy the mill himself. Nazeer listens, and his voice becomes quite soft. Good, he says. But keep the smell.
 > 11 S: an old mill, pepper drying on a cloth
 
-N088 · Then he puts the phone away, and pulls his chair up to the table. So, Rohini. The price. She's got her pencil ready already.
+N088 · Then he puts the phone away, and pulls his chair up to the table. So, Rohini. The price. She already has her pencil ready.
 > 11 C: "Next time: AT THE TABLE, negotiating the price and the way of paying"

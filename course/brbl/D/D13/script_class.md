@@ -48,7 +48,7 @@ N010 · No. It has to be the firm's name, or it has to be clear that he means th
 N011 · So what do you look for on every paper of a firm, Priyanka?
 > 2 C: "banker checks: signed FOR ?" · H: 4 s
 
-N012 · For the firm.
+N012 · The words 'for' and the firm's name, showing he signed on behalf of the firm.
 > 2 C: ""FOR the FIRM""
 
 
@@ -108,13 +108,13 @@ N027 · And if a partner admits something in the ordinary business, it's evidenc
 N028 · A story from the paper. Rahul's a partner in a fruit firm. Strike, no electricity, the fruit's rotting. He rents a cold store and a lorry, at a high price, without asking anybody. Was he allowed to?
 > 5 C: "RAHUL, partner, strike and power cut, FRUIT rotting → cold store without asking → allowed?" · H: 5 s
 
-N029 · Yes. In need he may do what a sensible person would do with his own things. And the firm pays it back to him.
+N029 · Yes. In an emergency, a partner may do whatever a sensible person would do to protect his own goods. And the firm pays it back to him.
 > 5 C: "✓ EMERGENCY ( section 21 ) · binds the firm, repaid"
 
 
 ## The whole debt from one
 
-N030 · The firm owes your bank nine lakh. There are three partners, and only Nagaveni has a house. How much may you ask her for?
+N030 · Now let's look at who pays when the firm defaults. Suppose the firm owes your bank nine lakh, there are three partners, and only Nagaveni has a house. How much may you ask her for?
 > 6 B: "3 partners, debt 9 lakh → from NAGAVENI alone = ?" · H: 6 s
 
 N031 · All nine. All of them together, and each one alone.
@@ -138,7 +138,7 @@ N036 · All of them.
 
 ## If a partner does harm
 
-N037 · A firm looks after people's houses, XYZ and Company. Suresh, one of the partners, is careless with a customer's property. The other two never knew anything about it. Who pays the customer?
+N037 · What if a partner causes loss through carelessness or fraud? Take a firm that looks after people's houses, XYZ and Company, where one partner, Suresh, is careless with a customer's property. The other two never knew anything about it. Who pays the customer?
 > 7 C: "XYZ and CO.: partner SURESH is NEGLIGENT with a client's property → who pays?" · H: 5 s
 
 N038 · The firm. Because he did it in the ordinary course of its business.
@@ -192,7 +192,7 @@ N052 · Estoppel.
 N053 · And he needn't even know that this salesman heard of it.
 > 8 C: "liable even if he doesn't know that this person HEARD it"
 
-N054 · And the firm? Its own partner stood there and played along. Then it can't creep out of it either.
+N054 · And the firm? Its own partner stood there and played along, so the firm can't escape liability either.
 > 8 C: "the FIRM too: its partner let it happen"
 
 N055 · Now an important exception. A partner dies. The signboard still has his name on it for ten years. Does his widow have to pay for new debts?
@@ -204,7 +204,7 @@ N056 · No. One printed answer said yes, if there was no notice in the paper. Th
 
 ## Who's bought a share
 
-N057 · Now suppose that a partner sells his place in the profit. Chandrappa's short of money, and gives his share of the profit to a neighbour. May the neighbour now look into the books, or have his say?
+N057 · One last topic: what if a partner transfers his share in the firm to an outsider? Suppose Chandrappa is short of money and transfers his share of the profit to a neighbour. May the neighbour now look into the books, or have his say?
 > 9 C: "partner TRANSFERS his interest → buyer may: look into books? · decide? · get the profit share?" · H: 5 s
 
 N058 · He gets the money. Nothing else.

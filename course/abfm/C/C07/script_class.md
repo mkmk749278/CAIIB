@@ -1,6 +1,6 @@
 # C07 · "The Price in Three Seconds" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8/8.5/8.5; r2 Gemini 1 8.5/9/9.5/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 9 / 9.5 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8.5 / 9 / 9.5 / 9 · Gemini 1 r3: 8 / 9 / 9 / 9 · Gemini 5 r4: 8.5 / 9 / 9.5 / 9; their points mended
 - Syllabus: C3.1, C3.2 — Relative valuation: comparable firms, consistency, median; earnings per share, price-to-earnings, justified P/E, PEG.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -39,7 +39,7 @@ N007 · Comparing the ratios of similar firms, or of the nearest competitor.
 N008 · Is it one of the discounted cash flow models?
 > 2 C: "DCF or NON-DCF?" · H: 4 s
 
-N009 · No. It's the first of the non-D-C-F ones. The syllabus names two families in it. Equity multiples, for the shares. And enterprise multiples, for the whole firm. And the syllabus names two more ways beside them, book value, and stock and debt.
+N009 · No. It's the first of the non-D-C-F ones. The syllabus names two families in it. Equity multiples, for the shares. And enterprise multiples, for the whole firm. And the syllabus names two more non-D-C-F approaches beside them: the book value approach, and the stock and debt approach, which adds the market value of shares and debt.
 > 2 C: "NON-DCF: EQUITY MULTIPLES (P/E, P/B, P/S) · ENTERPRISE VALUE MULTIPLES (EV/EBITDA, EV/EBIT, EV/Sales) · BOOK VALUE · STOCK AND DEBT"
 
 N010 · Now, which neighbours count? Rohini roasts cashews. Is a biscuit giant with fifty factories really a neighbour of hers? Or the big bank from Mumbai, because it earns the same amount?
@@ -102,7 +102,7 @@ N027 · Whoever has many firms can also let the computer draw a line through all
 
 ## How much of it is mine?
 
-N028 · Before price comes profit, per share. Earnings per share, E-P-S. The profit after tax, by the number of shares. What was it for Kudla? You've heard it already.
+N028 · Before price comes profit, per share. Earnings per share, E-P-S. The profit after tax, divided by the number of equity shares. What was it for Kudla? You've heard it already.
 > 4 C: "5.25 crore ÷ 1 crore shares = ?" · H: 5 s
 
 N029 · Five twenty-five.
@@ -153,7 +153,7 @@ N042 · One hundred ninety-eight.
 N043 · Next, all steps in one. Profit after tax fourteen crore, two of it for the preference shareholders. Sixty lakh equity shares, and one costs three hundred. The price-earnings ratio?
 > 5 C: "Profit 14 cr · preference 2 cr · 60 lakh shares · price ₹300 → P/E?" · H: 18 s
 
-N044 · Twelve crore by sixty lakh, twenty rupees. And three hundred by twenty, fifteen times.
+N044 · Twelve crore divided by sixty lakh gives twenty rupees. And three hundred divided by twenty gives fifteen times.
 > 5 B: "EPS ₹20 · P/E 15"
 
 N045 · Whose profit goes in there, though? Last year's, or next year's? With last year's it's called trailing. And with the expected one, forward or backward?
@@ -177,7 +177,7 @@ N050 · And hole number two, debt. With borrowed money one can push up the profi
 
 ## What does she deserve?
 
-N051 · Kudla, sixteen times, says Nazeer. Padmini pulls out the dividend growth formula from the earlier class once more. Do you remember it? Price is next dividend, by return less growth. Now divide both sides by the profit.
+N051 · Kudla, sixteen times, says Nazeer. Padmini pulls out the dividend growth formula from the earlier class once more. Do you remember it? Price is next year's dividend, divided by the required return minus growth. Now divide both sides by the profit.
 > 6 C: "PRICE = NEXT DIVIDEND ÷ ( k − g ) → ÷ EARNINGS"
 
 N052 · Then in the numerator, you're left with only the part of the profit that's paid out. The payout ratio. With this one has the ratio that a firm deserves, all by itself.
@@ -213,7 +213,7 @@ N061 · Forty, that's paid out. Ten times.
 N062 · Retained goes into the growth, paid out goes above the line. That's the trap in all of these questions. One more, all by yourself. Return on equity eighteen per cent, half is kept, and required return is fourteen per cent. The justified leading ratio?
 > 6 C: "ROE 18% · retention 50% · required 14% → leading P/E?" · H: 16 s
 
-N063 · Growth nine. One half by five per cent. Ten times.
+N063 · Growth is nine per cent. Divide zero point five by zero point zero five, and you get ten times.
 > 6 B: "0.50 ÷ ( 0.14 − 0.09 ) = 10 times"
 
 N064 · Now an old question that has a wrong answer in print. A higher price-earnings ratio than the neighbours. Then the share is overvalued, it says there. Is that so?

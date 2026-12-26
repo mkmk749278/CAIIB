@@ -1,0 +1,150 @@
+<title>D19 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D19 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D19/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "One signature + The outer wall, once more + Your money beyond the wall + Three walls, not one + You could've read it + What happens behind the door + When Mr. Pinto loses all the same + Weaving in Davanagere + The quick round + The second signature (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "Six lakh for a flour machine. Raghu signed the order alone. In the articles it says two directors must sign. On the telephone Mr. Pinto, the seller, says very politely, that's your problem, isn't it? Is it Raghu's problem, or Mr. Pinto's? Today you'll get two walls to look at, an outer one and an inner one. If the outer one's broken, the outsider loses. If the inner one's broken, the outsider wins. And you, Priyanka, are such an outsider every day. You know the outer wall. Tengina's there for foods from coconut. Suppose it had ordered a cinema. What's a contract beyond the objects called, and what's it worth? Ultra vires, and void. The old case for it is Ashbury, about a railway. In which Act does this idea live? In the Companies Act. The members, all of them, say, but we like the cinema. Does that save it? No. A textile mill starts to take deposits and lend money, and never changed its memorandum. Which doctrine would you name in the exam? Ultra vires. And who can sue on such a contract, the outsider, the company, or neither? Neither of them. Then who's going to pay for the damage? The directors who did it. And a member who sees it coming can go to court, stop them. Now it gets serious for you. Your bank lent five lakh for this cinema. The loan's ultra vires. Is the money gone? On the contract you can't sue. But the law doesn't want anybody to get rich for nothing. If the money's still there, it can be traced and fetched back. And with a part of it the company paid its old, honest flour bills. Then you step into the shoes of the flour merchant, up to that sum. Do you get his security as well? No, you only take his place as an ordinary creditor, not his security. So what's the first thing you read before you lend to a company? The objects in the memorandum. Ultra vires means, beyond the powers. But beyond whose? There are four steps. One, beyond the Act. Two, beyond the memorandum. Three, beyond the articles. Four, only beyond what the board itself is allowed. Which of them can the members ratify later? Three and four. Never the first two. For the articles you need a special resolution. For the directors' powers the members simply say yes in a meeting. Now comes the second doctrine. How should I know what's in their papers? asks a supplier. Mr. Sadashiva would answer, you could've read them. The memorandum and the articles lie with the Registrar, and anybody can look at them, even on a screen. So the law acts as if you'd read them. Whether you did or not. That's called constructive notice. You lend for the cinema, and you say, I didn't know their objects. Does that help you? No. Whom does constructive notice protect, the company or the outsider? The company. There's a third thing that you're taken to know. Another bank's got a charge on the biscuit oven, and it's registered. From which day are you taken to know it? From the day of its registration. And a certified copy from the Registrar, is it worth as much in court as the original? Just as much. But now to Mr. Pinto. He's read the articles. Two directors must sign, or one, if the board's allowed it. He sees one signature. Must he go and ask whether the board has allowed it? No. That happened behind a closed door, and he can't see it. So he may assume that it's been done properly inside. That's an old bank case, from eighteen fifty-six. A company borrowed from the Royal British Bank. The articles demanded a resolution, and there hadn't been one. The bank didn't know. Who won? The bank. Since then it's called the doctrine of indoor management, or Turquand's rule. Whom does it protect? The outsider. Now both. You could've read the papers. You couldn't look behind the door. Which doctrine protects whom? Constructive notice, the company. Indoor management, the outsider. An example from the paper. XYZ has a contract with ABC. Inside something went wrong with the approval, but all the public papers fit. The company's bound. Which doctrine? Indoor management. And the same idea's in the Act. A director's appointed wrongly, nobody notices it for a year, and he signs. Do his acts count? They count. But what he signs after they've noticed it doesn't. There are four exceptions where indoor management does not protect the outsider. First. He knew it. Raghu had told him, there was no meeting. Second. The signature's not Raghu's at all, somebody forged it. Third. It looks suspicious. A night watchman wants to borrow a crore in the company's name. And fourth. He never even read the articles, so he cannot claim he relied on a power written inside them. A forged resolution, very well done. Your bank noticed nothing. Does indoor management help? No. Something forged is nothing at all. And the director says, put the loan into my own account, please. Does indoor management still protect you? Not then. You should've asked. A case, five marks. In Davanagere, a mill that weaves cloth wants a loan. Rekha's the banker. One. The loan's for a new loom. The articles ask for a board resolution. She's shown one, properly signed, but the board had too few people that day. May she trust it? Yes. Two. The loan's for a chit fund. It isn't in the objects. What's the loan worth? Void. Three. She says, I hadn't seen the memorandum. Does that help her? She's taken to have seen it. Four. The secretary has forged the resolution. Does indoor management protect Rekha here? No. Five. The directors did the chit fund and lost four lakh. Who pays the mill? The directors. Six short ones. One. The case for indoor management? Turquand. Two. The case for ultra vires? Ashbury. Three. Knowledge of public papers is assumed. What's it called? Constructive notice. Four. Can acts beyond the articles be ratified? Yes. Five. An ultra vires contract. Voidable or void? Void. Six. Whom does indoor management protect? Outsiders. The company has to take the machine from Mr. Pinto, and Raghu pays for it out of his own pocket. Nagaveni, the second director, scolds him for half an hour. Tell me the three doctrines, whom each one protects, and the four exceptions where indoor management does not help. Beyond the objects it's void. What's public, you're taken to know, and that protects the company. What's inside, you may assume, and that protects you. But not if you knew better. Not with a forgery, or when it looked suspicious. And not if you'd never read the articles. When you last opened an account for a company, what did you read, and what did you only believe? Mr. Pinto's no enemy, by the way. He tastes a biscuit, and then another. I'd like to have a share in this, he says. And my son would like one, too, he's sixteen. And my brother's firm."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
