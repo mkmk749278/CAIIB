@@ -1,6 +1,6 @@
 # B07 · "Diversity at Work, and a Safe Workplace: Who and Where" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · blind listening r2 9/8/9/9 · · blind listening r1 7/8/9/8, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · blind listening r2 9/8/9/9 · · blind listening r1 7/8/9/8, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2 · second listen before recording, 26 Dec 2026, r7: 9 / 9 / 9 / 9, mended
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B06 → B07 → B07b → B08.
 
@@ -56,7 +56,7 @@ N007 · We will walk Kavya to the right door in a few minutes. First, let us loo
 N008 · Look at the fourteen people working together in Ujjain. Young graduates sit beside clerks two years from retirement, speaking three regional languages, men and women from very different homes.
 > 1 S: Iceberg of Diversity appears · waterline divides top (visible) and bottom (unseen)
 
-N009 · That mix is workplace diversity: identity-based differences among people that shape how they experience work as applicants, staff, and customers.
+N009 · That mix is workplace diversity: the differences in background and identity that shape how applicants, staff, and customers experience the workplace.
 > 1 N: "Workplace Diversity: identity-based differences affecting applicants, staff, and customers" [F1]
 
 N010 · Picture an iceberg floating in water. Above the waterline sits what you see at a first glance: gender, age, or visible physical traits.
@@ -166,7 +166,7 @@ N043 · Next, what behaviour counts as sexual harassment? Any unwelcome physical
 N044 · It also covers showing pornography, or any other unwelcome physical, verbal, or non-verbal conduct of a sexual nature, whether direct or implied.
 > 1 N: "s. 2(n) contd.: showing pornography · any other unwelcome physical/verbal/non-verbal sexual conduct" [F6]
 
-N045 · It also covers pressure tied to such conduct, like promising her special favour in her job, or threatening harm to her present or future career.
+N045 · It also covers pressure at work tied to such conduct, like promising her special favour in her job, or threatening harm to her present or future career.
 > 1 N: "s. 3(2) quid pro quo: promise of preferential treatment · threat to employment status" [F6]
 
 N046 · And it covers interfering with her work to create an intimidating or hostile environment, or humiliating treatment likely to affect her health or safety.
@@ -175,7 +175,7 @@ N046 · And it covers interfering with her work to create an intimidating or hos
 N046a · Which section puts that protection into law? Section three. It says plainly that no woman shall be subjected to sexual harassment at any workplace. Past papers have asked for that section number.
 > 1 C: "s. 3: No woman shall be subjected to sexual harassment at any workplace" · 1 N: "Asked in past exams: which section?"
 
-N047 · Prakash's repeated remarks make Kavya dread walking past the operations counter. So her complaint fits twice: unwelcome remarks, and a hostile place to work.
+N047 · Prakash's repeated remarks make Kavya dread walking past the operations counter. So her complaint stands on two legs: unwelcome remarks, and a hostile place to work.
 > 1 N: "Kavya's case: squarely covered under s. 2(n) + s. 3(2)" [F6]
 
 N048 · Now change the scene for a moment. Suppose Prakash made those remarks during an outstation borrower inspection, or inside the bank-hired cab returning from a review. Is that still the workplace?
@@ -232,7 +232,7 @@ N064 · Now look quickly at the Local Committee under section six. The State Gov
 N065 · The District Officer appoints a Nodal Officer in every block, taluka, or ward to receive complaints and forward them to the Local Committee within seven days.
 > 1 N: "Nodal Officer (s. 6(2)): block/taluka/tehsil/ward · forwards complaints to LC within 7 days" [F7]
 
-N066 · Five members sit on the Local Committee. The Chairperson is a woman respected for her social work. With her sits a woman working in a block, taluka, or ward of that district, along with the district's social welfare officer. That makes three.
+N066 · Five members sit on the Local Committee. The Chairperson is a woman respected for her social work. The second member is a woman working in a block, taluka, or ward of that district. The third is the district's social welfare officer.
 > 1 N: "LC (s. 7): Chairperson (eminent woman) + 1 local woman + ex-officio District Social Welfare/WCD officer" [F7]
 
 N067 · Two more members come from women's organisations or know this subject well. At least one of the two is a woman. And here too, nobody serves for more than three years.
@@ -322,8 +322,8 @@ N093 · Diversity sensitivity. Enlargement changes headcount, sensitivity trains
 
 ## Close
 
-N094 · Pause for a moment and replay Kavya's day in Ujjain before we close.
-> 1 S: Ujjain branch recap card · H: 8 s
+N094 · Pause for a moment and trace Kavya's day in Ujjain, from the branch floor to the POSH Act, before we close.
+> 1 S: Ujjain branch recap card · H: 14 s
 
 N095 · Her fourteen-member branch showed how surface-level, deep-level, and hidden differences make a team stronger when inclusion replaces stereotyping and the glass ceiling.
 > 1 M: "1. Diversity layers & inclusion vs stereotyping / glass ceiling"

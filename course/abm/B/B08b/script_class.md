@@ -1,6 +1,6 @@
 # B08b · "How Does Effort Start, and How Is a Job Built?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 all 8 or 9, every fix made · · Gemini r1, read in full and corrected by Claude
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 all 8 or 9, every fix made · · Gemini r1, read in full and corrected by Claude · second listen before recording, 26 Dec 2026, r7: 9 / 9 / 9 / 9, mended
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B08 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B08 → B08b → B09.
 
@@ -93,7 +93,7 @@ N018 · Now keep Padma's skill at zero point eight and her desire at plus eight,
 N019 · And what if the reward for top performance is a sudden transfer she dreads — Valence of minus five? Zero point eight times zero point nine times minus five gives minus three point six. Instead of working harder, a rational officer slows down to avoid the unwanted outcome.
 > 1 N: "Negative Valence: 0.8 × 0.9 × (−5) = −3.6 (effort moves backward)"
 
-N019a · We used minus ten to plus ten there just to keep the mental maths easy, whereas textbooks use a smaller range. Expectancy and instrumentality go from zero to one. Valence goes from minus one to plus one.
+N019a · We used minus ten to plus ten there just to keep the mental maths easy, but the textbooks, and so the exam, use a smaller range. Expectancy and instrumentality go from zero to one. Valence goes from minus one to plus one.
 
 > 1 C: "Expectancy 0 to 1 · Instrumentality 0 to 1 · Valence −1 to +1"
 
@@ -101,7 +101,7 @@ N020 · Past exams test Vroom's VIE model heavily — both the three definitions
 > 1 C: Hook 1 — "Can I do it, will it pay, do I want it — multiply V, I, and E"
 
 N021 · Quick check. Asha, a branch officer, knows she can easily meet her retail-deposit target, and she badly wants the annual performance bonus. Yet last year three top performers received nothing because of a freeze, so Asha believes hitting the target will not lead to any bonus. Which exact link in Vroom's model has broken for Asha?
-> 1 N: "Check 1: Asha can hit target & wants bonus, but doubts target leads to bonus — E, I, or V?" · H: 4 s
+> 1 N: "Check 1: Asha can hit target & wants bonus, but doubts target leads to bonus — E, I, or V?" · H: 7 s
 
 N022 · Instrumentality. Her Effort-to-Performance belief is strong and her Valence is high, yet her Performance-to-Reward link has snapped to zero.
 > 1 N: "Check 1 Answer: Instrumentality (Performance → Reward) ✓" [F9]
@@ -120,7 +120,7 @@ N025 · Inputs are what you bring to the desk — like hours worked, effort, and
 N026 · Let us run one clean number example so you can feel how Adams' scale tips. Picture two officers at the same grade, Kiran and Nikhil. Both earn sixty thousand rupees a month.
 > 1 M: Adams Two-Pan Equity Scale — Left pan: Kiran · Right pan: Nikhil
 
-N027 · Kiran works forty hours a week. To compare the two cleanly, divide his sixty thousand of monthly pay by his forty weekly hours: that gives an index of one thousand five hundred rupees per weekly hour of effort.
+N027 · Kiran works forty hours a week. To compare the two cleanly, divide his sixty thousand of monthly pay by his forty weekly hours. That gives a simple index: one thousand five hundred rupees for each weekly hour.
 > 1 N: "Kiran: 60,000 ÷ 40 = 1,500 per weekly hour (check: 1,500 × 40 = 60,000)"
 
 N028 · Nikhil earns the same sixty thousand, yet because his desk is overloaded, he puts in fifty hours every week. Divide sixty thousand by fifty: one thousand two hundred rupees per weekly hour. Check backward: one thousand two hundred times fifty gives sixty thousand.
@@ -212,7 +212,7 @@ N055 · Now connect these four designs straight back to Herzberg's Two-Factor Th
 N056 · Job Enrichment. Simplification strips meaning away. Rotation moves you from one routine chair to another. Enlargement adds more same-level tasks, and Herzberg said the arithmetic there is adding zero to zero. Only job enrichment builds his true motivators directly into the job: responsibility, achievement, meaningful work, and growth.
 > 1 G: highlight "Job Enrichment = Herzberg's Motivators built into the job" [F6] [F14]
 
-N057 · To make job enrichment practical for managers, Hackman and Oldham turned it in the nineteen seventies into a five part checklist called the Job Characteristics Model.
+N057 · To help managers use job enrichment in practice, Hackman and Oldham turned it in the nineteen seventies into a five part checklist called the Job Characteristics Model.
 > 1 C: "Hackman & Oldham (1975/1976): 5 Core Job Dimensions" [F14]
 
 N058 · They said a job motivates naturally when it scores well on five traits: Skill Variety (using several real skills), Task Identity (completing a whole piece of work from start to finish), Task Significance (knowing your work matters to others), Autonomy (freedom to decide how to do it), and Feedback (seeing clearly how well you did).
@@ -221,7 +221,7 @@ N058 · They said a job motivates naturally when it scores well on five traits: 
 N059 · One honest caveat too: job enrichment is not magic for everyone. Researchers noted that if an employee does not want extra autonomy, or feels handed heavier responsibility with zero fair recognition, enrichment can actually cause frustration.
 > 1 N: "Caveat: enrichment works best when employee wants growth & perceives fair support" [F14]
 
-N060 · Keep our fourth memory line: Rotate shifts seats, Enlarge widens the desk, Enrich deepens the power.
+N060 · Keep our fourth memory line: Rotation shifts seats, Enlargement widens the desk, Enrichment deepens the power.
 > 1 C: Hook 4 — "Rotate shifts seats, Enlarge widens the desk, Enrich deepens the power"
 
 N061 · Quick check. Gopal has spent four years doing only cheque-clearing entries at his branch. To reduce monotony, his manager keeps him at the same desk and adds debit card issuance and passbook printing — both at the same clerical level, with no change in approval authority. Which job design technique is this?
@@ -323,7 +323,7 @@ N091 · Job Enrichment.
 
 ## Close
 
-N092 · Pause and picture our empty map: Coimbatore in the centre, and four arms waiting for your voice. Call them out first.
+N092 · Pause, and picture Coimbatore in the centre, with today's four big ideas around it. Call out all four before I do.
 > 1 S: blank Mind Map with "Coimbatore · How Effort Starts & How Jobs Are Built" at centre and 4 empty branches · H: 13 s
 
 N093 · First is Vroom's three-link VIE chain and its zero-collapse multiplication. Second is Adams' two-pan equity scale comparing Outcomes over Inputs. Third is Porter and Lawler's complete loop — plus Skinner's reinforcement and the Pygmalion effect. Fourth is one counter job changed four ways: Simplification, Rotation, Enlargement, and Enrichment.
