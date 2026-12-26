@@ -78,7 +78,7 @@ N016 · After that we watch the account more closely for six months, because thi
 
 > 1 C: "Watched for 6 MONTHS"
 
-N017 · A bank asks two hundred rupees for waking up an account. Is this right?
+N017 · A farmer's account slept for three years. The bank wakes it up, and takes two hundred rupees as a fee. Is this right?
 
 > 1 C: "Rs 200 for activation → right?" · H: 5 s
 
@@ -120,7 +120,7 @@ N026 · After more than two years it is inoperative. After ten years the money g
 
 > 1 C: "2: inoperative · 10: unclaimed → DEAF"
 
-N027 · One more case looks the same, but it is not. A retired teacher had not renewed his K-Y-C for ten years, and answered no message. Suddenly his transfer failed, although he used the account every month. What was the reason?
+N027 · An account can also stop for a quite different reason, although the customer uses it. Every few years the bank must check his K-Y-C papers again. A retired teacher used his account every month. But for ten years he had not renewed his papers, and he answered no message. Suddenly his transfer failed. What was the reason?
 
 > 1 C: "KYC not renewed after 10 years, transfer fails → why?" · H: 9 s
 
@@ -186,7 +186,7 @@ N042 · And if two people have rented a locker together, both must sign the nomi
 
 > 1 C: "JOINT locker: nomination by ALL hirers together"
 
-N043 · And you can always change your mind. Make it, cancel it, change it. Earlier there were separate forms for each of the three actions.
+N043 · And you can always change your mind. You can make a nomination, cancel it, or change it. Earlier the bank had three forms for that, one for each, and today one form is enough.
 
 > 1 C: "MAKE · CANCEL · CHANGE (old forms DA1, DA2, DA3; since Nov 2025 one form)"
 
@@ -204,11 +204,11 @@ N046 · If it takes longer, and it is the bank's fault, then it pays interest. T
 
 > 1 C: "Late by the bank's fault → BANK RATE + 4 % a year"
 
-N047 · For a locker the compensation is different. You remember it, five thousand rupees for each day.
+N047 · If the bank is late with opening a locker for the family, it pays a fixed amount, five thousand rupees for each day.
 
 > 1 C: "LOCKER: Rs 5,000 A DAY"
 
-N048 · And if there is no nominee? Up to fifteen lakh, the bank makes it easy. A simple claim, without a court.
+N048 · And if there is no nominee? Then the family would normally need a paper from the court, to prove that they are the heirs. But up to fifteen lakh, the bank makes it easy. A simple claim is enough, without the court.
 
 > 1 C: "NO nominee: up to Rs 15 LAKH: simple procedure, no court paper"
 
@@ -226,7 +226,7 @@ N051 · No. The mother is still alive.
 
 ## Three small rules from the counter
 
-N052 · While Gulzar Begum fills in her form, Lokesh at the cash counter has three customers. Each of them asks about a small rule that also belongs to savings accounts.
+N052 · Now the money is safe, asleep or awake, and the family is cared for. What is left are the small questions of every day. While Gulzar Begum fills in her form, three customers bring them to Lokesh at the cash counter.
 
 > 1 C: "Three rules at the counter"
 
@@ -234,7 +234,7 @@ N053 · A man brings a cheque from the first of February. Today is the twentieth
 
 > 1 C: "CHEQUE, DEMAND DRAFT: valid 3 MONTHS from the date"
 
-N054 · A woman without an account wants cash for a cheque. She can have it if the cheque is not crossed, and only at the branch of the bank on which it was drawn.
+N054 · A woman without an account wants cash for a cheque. She can have it if the cheque is not crossed, and only at the bank whose name is on the cheque, at the branch that keeps the account.
 
 > 1 C: "Cash without an account: only an OPEN (uncrossed) cheque, at the DRAWEE bank"
 

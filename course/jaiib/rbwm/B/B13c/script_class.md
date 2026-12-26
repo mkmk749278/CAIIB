@@ -138,7 +138,7 @@ N030 · Five thousand, ten thousand, and one thousand.
 
 ## A rupee that is not paper
 
-N031 · Rahmath takes a note out of her purse, and then she shows a picture on her phone that looks just like it. This is the digital rupee, she says.
+N031 · So we can pay without the internet. Can we also have cash without paper? Rahmath takes a note out of her purse, and then she shows a picture on her phone that looks just like it. This is the digital rupee, she says.
 
 > 1 C: "The DIGITAL RUPEE (e₹)"
 
@@ -164,7 +164,7 @@ N036 · RBI, just as with a note.
 
 ## Money from far away
 
-N037 · Basamma's younger son works in Doha. He goes to a shop there and pays in the money, and half an hour later she collects it in the next town.
+N037 · All this was money inside India. And what if it comes from abroad? Basamma's younger son works in Doha. He goes to a shop there and pays in the money, and half an hour later she collects it in the next town.
 
 > 1 C: "Money from Doha"
 
@@ -316,7 +316,7 @@ N072 · Five thousand.
 
 > 1 C: "Rs 5,000"
 
-N073 · Four. What is the base of the digital payments index?
+N073 · Four. What is the base period of the digital payments index?
 
 > 1 C: "4. RBI-DPI: base period?" · H: 6 s
 

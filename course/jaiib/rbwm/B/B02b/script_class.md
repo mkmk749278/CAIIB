@@ -1,6 +1,6 @@
 # B02b · "Chethan's idea" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · The seven steps from an idea to a product; why banks need new ones and what stands in the way; business risk; product manager; product policy
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B2.8 to B2.12 (new product development, constraints, product management, product policy).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Iyengar (product manager at head office). Case: Valapattanam Commercial Bank, Taliparamba: Sreeja, Mr Koshy.
@@ -70,7 +70,7 @@ N014 · From the idea to the counter, there are seven steps. This has been asked
 
 > 1 C: "NEW PRODUCT DEVELOPMENT (NPD): SEVEN steps, asked for the ORDER"
 
-N015 · Step one, the idea itself. It can come from a customer, a clerk, or a rival. We collect as many as we can.
+N015 · Step one is idea generation, getting the idea itself. It can come from a customer, a clerk, or a rival, and we collect as many as we can.
 
 > 1 C: "1. IDEA GENERATION"
 
