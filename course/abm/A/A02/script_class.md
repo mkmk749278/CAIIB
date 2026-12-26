@@ -50,7 +50,7 @@ N004 · Good to have you back at the desk. Pull your basic calculator within rea
 
 > 1 C: "Allowed exam calculator: + − × ÷ % √ · 12 digits · no brackets · no x²"
 
-N005 · By the time we finish, you will choose the right way to gather and sort branch data, calculate class width, boundaries, class mark, relative frequency and frequency density on a basic calculator, and read frequency charts without getting tripped up by a less-than table.
+N005 · By the time we finish, you will know how to gather and sort branch data, turn it into a clean frequency table on your basic calculator, and read frequency charts without getting tripped up by a less-than table.
 
 > 1 C: "Goal: Raw drawer → Clean frequency table → Calculator sums → Histogram, Polygon & Ogive"
 
@@ -170,7 +170,7 @@ N033 · Now Dheeraj opens the quantitative file of forty-two loans to group them
 
 > 1 S: Lucknow loan list showing 41 loans in ₹12L–₹48L and one stray ₹90L loan
 
-N034 · A value that sits far away from the rest of the observations — whether it is ninety lakh sitting way past forty-eight lakh, or a small list with ninety sitting beside three, seven, and nine — is called an outlier. This has come up in past exams: an outlier is an unusual data point far removed from the rest of the dataset, and spotting it early stops it from distorting your whole table.
+N034 · A value that sits far away from the rest of the observations — like ninety lakh sitting way past forty-eight lakh — is called an outlier. In a small exam list, it could even be ninety sitting beside three, seven, and nine. This has come up in past exams: an outlier is an unusual data point far removed from the rest of the dataset, and spotting it early stops it from distorting your whole table.
 
 > 1 C: "Outlier = unusual value far from the rest (e.g. 3, 7, 9, 90 → 90)"
 
@@ -218,7 +218,7 @@ N045 · In the first style — thirty to forty, forty to fifty, fifty to sixty �
 
 > 1 N: "Exclusive Method: upper limit repeats as next lower limit · upper limit is EXCLUDED from that row" [F7]
 
-N045a · There is one small exception, only for the very highest value in the table. If it sits exactly on the last upper limit, nobody opens a new class for one value. The last class keeps both its ends, and a small note goes under the table.
+N045a · Keep one tiny side note for the very highest value in the whole table: if it sits exactly on the last upper limit, nobody opens a new class for one value, so the last class keeps both ends with a small note underneath. Now, back to our fifty-year-old borrower.
 
 > 1 N: "Highest value = last upper limit → the last class includes it (note under the table)"
 
@@ -321,7 +321,7 @@ N068 · Now answer Kalpana's second question: what share of Lucknow's sixty hous
 
 > 1 C: "Relative Frequency (RF) = Class Frequency ÷ Total Observations (N)" [F1]
 
-N069 · On your basic calculator, press two four divide six zero equals — zero point four zero, which is forty per cent of the branch's housing book. Checking a second way, all five relative frequencies on the card add cleanly to one point zero zero.
+N069 · On your basic calculator, press two four divide six zero equals — zero point four zero, which is forty per cent of the branch's housing book. Checking a second way, when you work out the relative frequency for all five slabs, they always add cleanly to one point zero zero.
 
 > 1 B: "Calc (40–60L RF): 24 ÷ 60 = 0.40 (40%) ✓ · 0.10 + 0.15 + 0.25 + 0.40 + 0.10 = 1.00 ✓" [F1]
 
@@ -361,7 +361,7 @@ N076a · Exam papers also use two quick alternate names here: relative frequency
 N076b · Eighteen loans out of sixty fall in one class, and the class is six lakh wide. What is the percentage frequency, and what is the class density?
 
 
-> 1 C: "18 of 60 loans · width 6 · percentage = ? · density = ?" · H: 12 s
+> 1 C: "18 of 60 loans · width 6 · percentage = ? · density = ?" · H: 16 s
 
 N076c · Eighteen divided by sixty times one hundred gives thirty per cent for percentage frequency, and eighteen divided by six gives three loans per lakh for class density.
 
@@ -446,7 +446,7 @@ N094 · Unpack the frequency first: press seven two minus five two equals — tw
 
 N095 · Question two: twenty-seven deposits are below five lakh, and fifty-two below ten lakh. Compare the five-to-ten lakh slab against the ten-to-twenty lakh slab. On a properly drawn histogram, which bar stands taller, and how many times taller is it?
 
-> 1 N: "Case Q2: Compare 5–10L (<5L = 27, <10L = 52) vs 10–20L (FD = 2.0) → Which histogram bar is taller, and how many times taller?" · H: 20 s
+> 1 N: "Case Q2: Compare 5–10L (<5L = 27, <10L = 52) vs 10–20L (FD = 2.0) → Which histogram bar is taller, and how many times taller?" · H: 26 s
 
 N096 · First find the five-to-ten lakh frequency: press five two minus two seven equals — twenty-five deposits. Width is ten minus five, which is five lakh. Press two five divide five equals — frequency density five point zero. Now press five divide two equals — two point five. So the five-to-ten lakh bar stands two point five times taller. The near miss is comparing raw counts twenty-five against twenty — that falsely looks like one point two five times because it ignores that ten to twenty lakh is twice as wide.
 
@@ -520,7 +520,7 @@ N112 · Stub for the row headings, and caption for the column headings.
 
 N113 · Question six: when drawing a less-than ogive and a more-than ogive on the same chart, which class boundary goes on the horizontal axis for each curve?
 
-> 1 N: "Q6: Horizontal axis boundaries for Less-than ogive vs More-than ogive?" · H: 5 s
+> 1 N: "Q6: Horizontal axis boundaries for Less-than ogive vs More-than ogive?" · H: 8 s
 
 N114 · Upper class boundaries for the less-than ogive, and lower class boundaries for the more-than ogive.
 
@@ -532,7 +532,7 @@ N115 · Before we wrap up, four steps took us from a messy drawer to a finished 
 
 > 1 S: blank 4-branch Mind Map with "Lucknow Loan Table" at centre · H: 12 s
 
-N116 · Let us review the four steps on the card in front of you. First comes gathering and sorting your data. Second comes building the frequency table with proper limits and class marks. Third comes unpacking cumulative tables into relative frequency and frequency density. Fourth comes turning that table into histograms, polygons, and ogives that meet at the median.
+N116 · Let us review the four steps together. First comes gathering and sorting your data. Second comes building the frequency table with proper limits and class marks. Third comes unpacking cumulative tables into relative frequency and frequency density. Fourth comes turning that table into histograms, polygons, and ogives that meet at the median.
 
 > 1 M: reveal all 4 nodes "Collect & Classify" · "Width, Limits & Midpoint" · "CF, RF & Density" · "Histogram, Polygon & Ogive"
 

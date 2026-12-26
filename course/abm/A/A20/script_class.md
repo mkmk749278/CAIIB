@@ -64,7 +64,7 @@ N013 · Force three is Cyclical Variation, capital C: wave-like business swings 
 
 > 1 B: "C · Cyclical Variation (> 1 year): Prosperity → Recession → Depression → Recovery"
 
-N014 · Every business cycle moves through four classic phases: prosperity, recession, depression, and recovery. When a past exam lists these phases, the answer is always cyclical variation. And the standard way to isolate it, after removing trend and season, is the residual method, meaning what is left over.
+N014 · Every business cycle moves through four classic phases. First prosperity, then recession. After that depression, and then recovery. When a past exam lists these phases, the answer is always cyclical variation. And the standard way to isolate it, after removing trend and season, is the residual method, meaning what is left over.
 
 > 1 N: "Cyclical measurement: Residual Method (remove T and S to leave C × I, then smooth I)"
 

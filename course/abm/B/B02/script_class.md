@@ -21,7 +21,7 @@ N001 · On a busy Monday at Narmada Bank's Regional Human Resource office in Ben
 > 0 C: edition card "CAIIB ABM · HR Professionals, Strategic HRM & HR in India · May / June 2027" · 1 S: Narmada Bank Bengaluru Regional HR desk; Joseph looking at 3 folders (Transfers, Hiring Plan, Burnout)
 
 N002 · Six months ago, Joseph sat in a credit branch sanctioning loans. Now he turns to his boss, Shanthi, the Regional Human Resource Manager, and asks: are we clerks who process files, or are we supposed to shape where this region goes?
-> 1 S: Shanthi walking up to Joseph's desk with a notepad, smiling calmly
+> 1 S: Shanthi walking up to Joseph's desk with a notepad, smiling calmly · H: 4 s
 
 N003 · Good to have you in class. Joseph's question is the exact spine of today's lesson: what an HR professional actually does, how Strategic Human Resource Management ties people work to business goals, and how India's HR function grew from old factory welfare laws into the Four Labour Codes in force today.
 > 1 N: title bar "HR Professionals, Strategic HRM & HR in India" · goal line "HR Roles → Strategic HRM → HR Evolution & Four Labour Codes"
@@ -35,7 +35,7 @@ N005 · Every single pile on Joseph's table belongs to one of those hats. Once y
 ## Role of HR Professionals
 
 N006 · Shanthi turns to the whiteboard. Joseph remembers the two circles from last class: HRM runs the whole house, and HRD, inside it, grows the people. So today they go one step further: what does the person who runs all this actually do?
-> 1 M: nested circles from the last class, HRD inside HRM · N "What does the HR professional do?"
+> 1 M: nested circles from the last class, HRD inside HRM · N "What does the HR professional do?" · H: 4 s
 
 N011 · Now Joseph points back at his three messy piles and asks: how do textbooks organise all the roles an HR professional plays? Shanthi puts up the most famous map in the subject, built by Dave Ulrich in nineteen ninety-seven.
 > 1 S: Shanthi drawing a clean 2×2 grid titled "Dave Ulrich (1997) · Four HR Roles"
@@ -89,7 +89,7 @@ N022 · Hear each one on Shanthi's desk. Core is the daily foundation: hiring, p
 > 1 M: two cards side by side "Ulrich: strategic HR · infrastructure · contribution · change" and "Exam titles: Core · People · Organisational Value · Business Transformation"
 
 N024 · One more role question pops up again and again, and it has been asked in past exams directly: what is the primary role of an HR professional as an enabler?
-> 1 N: "Exam favourite: HR professional as an Enabler"
+> 1 N: "Exam favourite: HR professional as an Enabler" · H: 4 s
 
 N025 · Joseph thought an HR officer runs branches from the regional office. Shanthi corrects him gently: HR does not run the cash counter or sanction loans. HR's primary role as an enabler is to support the managers who run the business, and their staff, with the right tools, training, policies and work climate, so that they can do their best work.
 > 1 S: Shanthi sketching HR supporting a branch manager who leads branch staff
@@ -98,7 +98,7 @@ N026 · Look at the difference between a controller and an enabler. A controller
 > 1 N: "Controller = blocks · Enabler = equips line managers & staff to deliver"
 
 N027 · That branch manager has a name in management books: a line manager. And that brings us to a favourite distinction, line functions and staff functions. Who is on the line at Narmada Bank?
-> 1 S: two columns on board "Line Function" vs "Staff / Corporate Function"
+> 1 S: two columns on board "Line Function" vs "Staff / Corporate Function" · H: 4 s
 
 N028 · A branch manager, a regional business head, or a credit-sanctioning head performs a line function — they directly deliver the bank's core business of deposits, loans, and customer service, and hold direct authority over branch teams.
 > 1 N: left column "Line Function: direct business delivery & branch authority"
@@ -166,7 +166,7 @@ N046 · What is Strategic Human Resource Management, or SHRM? It is the delibera
 > 1 N: "SHRM = linking HR strategy with business goals to improve performance" [F2]
 
 N047 · Look at the difference in starting point. Traditional HR starts inside the HR office — what training calendar did we run last year? Strategic HRM starts in the boardroom — where is the bank trying to win three years from now, and what people capabilities will make that win possible?
-> 1 C: 2-column compare "Traditional HR: starts with HR routines · Strategic HRM: starts with business strategy"
+> 1 C: 2-column compare "Traditional HR: starts with HR routines · Strategic HRM: starts with business strategy" · H: 4 s
 
 N048 · In nineteen ninety, Dave Ulrich and Dale Lake captured this link in three interlocking elements: business strategy, organisational capabilities, and HR practices.
 > 1 M: triangle "Business Strategy ↔ Organisational Capabilities ↔ HR Practices (Ulrich & Lake, 1990)" [F1]
@@ -311,7 +311,7 @@ N087 · Second, the old inspector who came to find faults becomes an Inspector-c
 > 1 N: "OSHWC shift 2: Inspector-cum-Facilitator + randomised web-based inspection" [F6]
 
 N088 · Third, and go slowly here, because this one is easy to get half right. What happened to the Welfare Officer rule from Section forty-nine of the old Factories Act?
-> 1 S: warning badge on whiteboard "Welfare Officer Rule — Old vs New"
+> 1 S: warning badge on whiteboard "Welfare Officer Rule — Old vs New" · H: 4 s
 
 N089 · Under the old Factories Act of nineteen forty-eight, a factory needed a Welfare Officer at five hundred or more workers. Under the OSHWC Code of two thousand and twenty and Rule fifty-seven of the OSHWC Central Rules of two thousand and twenty-six — notified on the eighth of May, two thousand and twenty-six — that headcount threshold was lowered to two hundred and fifty or more workers.
 > 1 C: comparison card "Old (Factories Act 1948, s. 49): Factory ≥ 500 workers → New (OSHWC Central Rules 2026, Rule 57): Factory, Mine, or Plantation ≥ 250 workers" [F4, F7]
@@ -383,7 +383,7 @@ N105 · The Hub employs two hundred and eighty full-time and fixed-term staff un
 > 1 N: "Case facts: 280 staff · Digital goal + tech hiring · Old appraisal still rewards physical file archiving"
 
 N106 · Two notes land on Shanthi's table from the Hub head on the same day. The first says: we have crossed two hundred and fifty staff, so please appoint a Welfare Officer. And by the way, our new recruits joined on a phone message with the date and the salary; they have asked for something on paper, is that really needed?
-> 1 N: "Note 1: 280 staff, appoint a Welfare Officer? · New recruits: only a phone message, no paper"
+> 1 N: "Note 1: 280 staff, appoint a Welfare Officer? · New recruits: only a phone message, no paper" · H: 4 s
 
 N107 · The second note is about Meera, a bright Fixed-Term Employee hired for fourteen months for digital onboarding. Her contract ends next week. The payroll clerk tells her she gets no gratuity, because she has not completed five years.
 > 1 N: "Note 2: Meera, fixed term of 14 months ends · clerk: no gratuity before 5 years"
@@ -475,7 +475,7 @@ N134 · Before your next study session, look at one recent policy or circular at
 > 1 C: homework card "Pick 1 branch circular · tag its Ulrich role + check Vertical & Horizontal fit" · C: "You can now (B1.3, B1.4 & B1.5): Map Ulrich & IIBF HR roles · Distinguish Vertical vs Horizontal fit · Apply 2025/2026 Labour Codes cleanly"
 
 N135 · And one question to carry with you into our next class: once Shanthi aligns HR strategy with Narmada Bank's goals, which exact subsystems inside Human Resource Development does she use on the job to grow an officer like Joseph or Meera year after year?
-> 1 S: preview card "Strategy set — which HRD subsystems grow officers on the job?"
+> 1 S: preview card "Strategy set — which HRD subsystems grow officers on the job?" · H: 3 s
 
 N136 · In our next class, we open Shanthi's HRD toolkit and walk through every one of those subsystems in action.
 > 1 S: closing card with complete Ulrich 2×2 grid + Vertical/Horizontal bridge + Four Labour Codes badge

@@ -166,7 +166,7 @@ N038 · Plus zero point nine eight eight eight. Dheeraj tells Alka, Lucknow's fi
 
 > 1 C: result "Lucknow 5 months: r = +0.9888 (very strong positive linear correlation)"
 
-N039 · Your turn on the board. Five nearby branches track monthly staff training hours as X against monthly customer complaints as Y. Training hours are one, two, three, four and five. Complaints, in the same order, are ten, nine, six, four and one. Work out Pearson r using the deviation method. Because this takes more than three calculator steps, pause the video if you want extra time.
+N039 · Your turn on the board. Five nearby branches track monthly staff training hours as X against monthly customer complaints as Y. Training hours rise from one to five, one more at each branch. Complaints in the same order are ten, nine and six. Then four and one. Work out Pearson r using the deviation method. Because this takes more than three calculator steps, pause the video if you want extra time.
 
 > 1 C: learner sum on board "X (Training hrs): 1, 2, 3, 4, 5 · Y (Complaints): 10, 9, 6, 4, 1 · Find Pearson r" · H: 25 s
 
@@ -294,7 +294,7 @@ N064 · Now add the tie adjustment for that one tied pair: zero point five. Two 
 
 > 1 N: "2.5 + 0.5 = 3 · 6 × 3 = 18 · 18 ÷ 120 = 0.15 · ρ = 1 − 0.15 = +0.85"
 
-N065 · Your turn on the board. Five loan officers are ranked on audit quality and recovery speed, with one tied pair in the first column so m equals two. In column X the ranks are one, two point five, two point five, four and five. In column Y, in the same order, they are one, four, two, five and three. Compute Spearman rho with the tie adjustment. Pause the video if you need a few extra moments.
+N065 · Your turn on the board. Five loan officers are ranked on audit quality and recovery speed, with one tied pair in the first column so m equals two. In column X the ranks are one, and two point five twice. Then four and five. In column Y in the same order they are one, four and two. Then five and three. Compute Spearman rho with the tie adjustment. Pause the video if you need a few extra moments.
 
 > 1 C: learner sum on board "n = 5 · R_x: 1, 2.5, 2.5, 4, 5 · R_y: 1, 4, 2, 5, 3 · Find Spearman ρ (with tie)" · H: 25 s
 

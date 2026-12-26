@@ -92,7 +92,7 @@ N020 · Now check what happens when a small borrower receives a share of its sal
 
 > 1 S: Faizan showing Kolhapur Foundry Works' GST and digital bank receipts to Omkar
 
-N021 · Twenty per cent is the Nayak floor, and RBI asked every commercial bank to follow the Nayak Committee. The Indian Banks' Association, IBA for short, and many banks' own policies go a step further to reward digital receipts.
+N021 · Twenty per cent is the Nayak floor, and RBI asked every commercial bank to follow the Nayak Committee norms. The Indian Banks' Association, IBA for short, and many banks' own policies go a step further to reward digital receipts.
 
 > 1 C: "Digital Turnover Enhancement (IBA advisory / Bank MSME Policies — not in RBI Master Direction 11060): up to 30% bank finance on digital portion of projected turnover"
 
@@ -132,7 +132,7 @@ N029a · Three hundred times twenty per cent gives sixty lakh rupees of minimum 
 
 > 1 B: "Bank = 300 × 20% = ₹60 lakh · Margin = 300 × 5% = ₹15 lakh · Check: 60 + 15 = 75"
 
-N030 · Now a small question before we leave the turnover method. Which current ratio is hidden in it? The working capital is twenty-five parts and the bank gives twenty. Twenty-five divided by twenty is one point two five. So for the turnover method the papers say one point two five, and for the ideal one, one point three three.
+N030 · Now a small question before we leave the turnover method. Which current ratio is hidden in it? The current assets are twenty-five parts, and the bank's loan, a current liability, is twenty. Twenty-five divided by twenty is one point two five. So for the turnover method the exam papers quote a current ratio of one point two five, compared to the standard benchmark of one point three three that we will see next.
 
 > 1 C: "Turnover method: current ratio 25 ÷ 20 = 1.25 · ideal (Method Two) = 1.33"
 
@@ -162,7 +162,7 @@ N036 · Now watch how Tandon Method One and Tandon Method Two divide that single
 
 > 1 S: two parallel columns drawn on Omkar's notepad — Method I on the left, Method II on the right
 
-N037 · From Sarang Pumps' cleaned banker figures, projected Total Current Assets stand at four hundred lakh rupees, and Other Current Liabilities excluding bank borrowing stand at one hundred twenty lakh rupees.
+N037 · From Sarang Pumps' verified balance-sheet figures, projected Total Current Assets stand at four hundred lakh rupees, and Other Current Liabilities excluding bank borrowing stand at one hundred twenty lakh rupees.
 
 > 1 B: "Teacher Sum 2 · Sarang Pumps · TCA = ₹400 lakh · OCL = ₹120 lakh"
 
@@ -170,7 +170,7 @@ N038 · Step one is identical for both methods: subtract one hundred twenty from
 
 > 1 B: "WCG = 400 − 120 = ₹280 lakh"
 
-N039 · Now look at Tandon Method One on the left column. Under Method One, the borrower must bring at least twenty-five per cent of the Working Capital Gap from long-term funds as Net Working Capital, and the bank funds the remaining seventy-five per cent of the gap.
+N039 · Let us work through Tandon Method One first. Under Method One, the borrower must bring at least twenty-five per cent of the Working Capital Gap from long-term funds as Net Working Capital, and the bank funds the remaining seventy-five per cent of the gap.
 
 > 1 C: "Tandon Method I: Min NWC = 25% of WCG → MPBF = 75% of WCG (Min Current Ratio ≈ 1.17:1)"
 
@@ -186,7 +186,7 @@ N042 · Check the resulting Current Ratio under Method One: Total Current Assets
 
 > 1 B: "Method I Current Ratio = 400 ÷ (120 + 210) = 400 ÷ 330 = 1.21 : 1 (≥ 1.17)"
 
-N043 · Now shift your eyes to Tandon Method Two on the right column, using the very same four hundred lakh rupees of Total Current Assets and one hundred twenty lakh rupees of OCL.
+N043 · Now let us apply Tandon Method Two to the very same four hundred lakh rupees of Total Current Assets and one hundred twenty lakh rupees of OCL.
 
 > 1 B: "Same data for Method II: TCA = ₹400 lakh · OCL = ₹120 lakh · WCG = ₹280 lakh"
 
@@ -318,7 +318,7 @@ N074 · One line for the counter: the limit is fixed once a year, the drawing po
 
 N075 · Your turn on Drawing Power, with a twist at the end. A Kolhapur fastener maker has a sanctioned limit of ninety lakh rupees. Its monthly statement shows stock of one hundred lakh rupees, sundry creditors of twenty lakh rupees with a twenty-five per cent stock margin, and total debtors of seventy lakh rupees of which ten lakh rupees are older than ninety days, with a forty per cent debtor margin. Find the Drawing Power and the operative limit.
 
-> 1 C: "Learner Sum 3 · Limit ₹90L · Stock ₹100L (Cred ₹20L, 25% margin) · Debtors ₹70L (>90d ₹10L, 40% margin) · Find DP & Operative Limit" · H: 30 s
+> 1 C: "Learner Sum 3 · Limit ₹90L · Stock ₹100L (Cred ₹20L, 25% margin) · Debtors ₹70L (>90d ₹10L, 40% margin) · Find DP & Operative Limit" · H: 40 s
 
 N076 · Let us check each step. First, paid stock is one hundred minus twenty, which is eighty lakh rupees.
 
@@ -384,7 +384,7 @@ N090 · So the peak is one hundred thirty lakh rupees, in December. Whoever look
 
 N091 · Try one quick Cash Budget check yourself. A tea-processing unit submits its spring cash budget: in April, receipts are thirty lakh rupees and payments are seventy-five lakh rupees; in May, receipts are forty-five lakh rupees and payments are one hundred ten lakh rupees; in June, receipts are ninety lakh rupees and payments are eighty lakh rupees. The unit starts with no cash. Which month sets the peak need, and how much is it?
 
-> 1 C: "Learner Sum 4 · Apr (30 / 75) · May (45 / 110) · Jun (90 / 80) · Find peak month & peak deficit" · H: 20 s
+> 1 C: "Learner Sum 4 · Apr (30 / 75) · May (45 / 110) · Jun (90 / 80) · Find peak month & peak deficit" · H: 30 s
 
 N092 · April is short by seventy-five minus thirty: forty-five lakh rupees.
 
@@ -446,7 +446,7 @@ N105 · Now Girish opens Mr. Kadu's latest monthly stock statement against a san
 
 N106 · Question four: calculate the monthly Drawing Power for Vidarbha Agro Tools.
 
-> 1 C: "Q4: Calculate Drawing Power" · H: 25 s
+> 1 C: "Q4: Calculate Drawing Power" · H: 35 s
 
 N107 · Paid stock is one hundred sixty minus forty, which is one hundred twenty lakh rupees. Multiply one hundred twenty by zero point seven five to get ninety lakh rupees.
 
@@ -492,7 +492,7 @@ N116 · Twenty-five per cent total working capital, twenty per cent minimum bank
 
 > 1 M: centre "Working Capital Assessment" · "Nayak Turnover Method: MSE limits up to Rs 5 crore; 25% need: 20% bank, 5% owner (trap); Digital turnover: up to 30% IBA policy; Turnover current ratio 1.25, ideal 1.33" · "Tandon Method One: Working Capital Gap = TCA minus OCL; Never put Cash Credit inside OCL; Owner brings 25% of Working Capital Gap; Bank funds 75% gap, ratio floor 1.17" · "Tandon Two and Three: Chore Committee standard: 25% of TCA; Deduct higher of required or actual NWC; Method Two minimum Current Ratio 1.33; Method Three: 100% core assets, never used" · "Drawing Power Monthly: Paid stock = total stock minus creditors; Strip out debtors overdue beyond 90 days; Apply stock and debtor margins to net; Draw lower of DP or limit (trap)" · "Cash Budget Method: For seasonal sugar, tea, construction, software; Monthly projected cash receipts minus payments; Limit set from cumulative peak deficit; Surplus months pay the bank account down"
 
-N117 · Here is your homework puzzle before we meet again: what if the borrower is an information technology or software firm with zero raw material and zero factory stock — how do banks finance its working capital? We will answer that right at the start of our next class.
+N117 · Here is your homework puzzle before we meet again: what if the borrower is an information technology or software firm with zero raw material and zero factory stock? Which figures does the bank then look at? We will answer that right at the start of our next class.
 
 > 1 C: "Homework for C12: How do banks finance an IT/software firm with zero raw material and zero factory stock?" · H: 2 s
 

@@ -115,7 +115,7 @@ N022c · Three short names look alike in the options, so sort them now. PMF, pro
 
 > 1 C: "PMF · counted · chance of each exact value"
 
-N022d · PDF, probability density function, is for things you measure. It is the height of the smooth curve. The height is not a chance. The area under the curve is the chance, and the whole area is one.
+N022d · PDF, probability density function, is for things you measure. It is the height of the smooth curve. For a continuous curve, the height at one point is not a probability. The area under the curve is the chance, and the whole area is one.
 
 
 > 1 C: "PDF · measured · height of the curve · area = probability · total area = 1"
@@ -135,7 +135,7 @@ N022g · While continuous curves are fresh in your mind, note one smooth curve t
 
 > 1 S: a curve that starts high and falls away · "exponential: waiting time, lifetime"
 
-N022h · The chance that it lasts longer than a certain time is e to the power minus time over mean. For less than that time, take it away from one.
+N022h · The chance that it lasts longer than a certain time is e — a fixed mathematical number whose value the exam gives you — to the power minus time over mean. For less than that time, take it away from one.
 
 
 > 1 C: "P(X > t) = e to the power −(t ÷ mean) · P(X < t) = 1 − that" · 2 N: "mean = SD in this curve"
@@ -214,7 +214,7 @@ N037 · On a basic exam calculator that has no x-squared key, the cleanest short
 
 > 1 C: "No-x² Shortcut: (1) Find E(X²) = ∑ (x × x × P) · (2) Find μ × μ · (3) Subtract · (4) Press √"
 
-N038 · Keep our third memory hook sharp: Square each x times p, then drop the mean squared.
+N038 · Keep this memory hook sharp: Square x first, multiply by p, add them up, and then subtract the mean squared.
 
 > 1 C: "Hook: Square each x times p, then drop the mean squared"
 
@@ -278,7 +278,7 @@ N053 · Finally, press the square-root key on one point four eight seven five: y
 
 > 1 B: "SD(X) = √1.4875 ≈ 1.22 outages"
 
-N053x · One quick exam extension on this same standard deviation: if a paper gives you forty days and asks for the standard error of that average, simply divide the standard deviation by the square root of forty, so one point two one nine six divided by six point three two four six gives zero point one nine two eight.
+N053x · One quick exam extension on this same standard deviation: if a paper asks for the standard error of a forty-day average — meaning how much the sample mean itself can vary — divide the standard deviation by the square root of forty, so one point two one nine six divided by six point three two four six gives zero point one nine two eight.
 
 > 1 B: "n = 40: SE = 1.2196 ÷ √40 = 1.2196 ÷ 6.3246 = 0.1928 · (÷ 40 ✗)"
 
@@ -325,7 +325,7 @@ N058a · Books change the letters. One writes a times X plus b, another writes a
 
 > 1 C: "aX + b or a + bX: the ADDED number drops out · the MULTIPLIER stays (squared in variance)"
 
-N058b · And how does such a table look as a picture? When any discrete probability table is drawn as a bar chart, the height of each bar is the probability of that value, and all the bar heights together make one.
+N058b · And how does such a table look as a picture? When any discrete probability table is drawn as a bar chart, the height of each bar shows the probability of that value, and all the bar heights together add up to one.
 
 > 1 C: "Probability chart: bar height = P(X = x) · heights add to 1"
 
@@ -381,7 +381,7 @@ N070 · Multiply each row: zero times zero point two zero is zero; one times zer
 
 N071 · Question three. Using E of X equal to one point one, calculate the variance and standard deviation of daily POS tickets X on your basic calculator.
 
-> 1 C: "Case Q3: X = 0 (0.20), 1 (0.50), 2 (0.30) · E(X) = 1.1 · Find Var(X) and SD(X)" · H: 15 s
+> 1 C: "Case Q3: X = 0 (0.20), 1 (0.50), 2 (0.30) · E(X) = 1.1 · Find Var(X) and SD(X)" · H: 30 s
 
 N072 · First find E of X squared: zero times zero times zero point two zero is zero; one times one times zero point five zero is zero point five zero; two times two times zero point three zero is one point two zero. Add them: zero point five zero plus one point two zero equals one point seven zero.
 
@@ -429,7 +429,7 @@ N082 · The number of coins landing heads when three coins are flipped — that 
 
 > 1 B: "RF 2 Answer: Number of heads in 3 coin flips (Discrete)"
 
-N083 · Three. The Normal distribution is the smooth bell curve of measured things, like exact waiting times. Is it an example of a discrete probability distribution or a continuous probability distribution?
+N083 · Three. The Normal distribution is the familiar bell curve. Is it a discrete probability distribution, or a continuous one?
 
 > 1 C: "RF 3: Normal distribution — Discrete or Continuous?" · H: 5 s
 

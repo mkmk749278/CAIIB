@@ -14,7 +14,7 @@ N001 · At Gomti Bank's Lucknow branch, Credit Officer Dheeraj closes the skewne
 
 > 1 S: title card "What Are the Odds?" · subtitle "CAIIB Advanced Bank Management · Module A · May / June 2027"
 
-N002 · Before filing it away, he checks the kurtosis homework sum from last time: twenty-five times twenty-five is six hundred twenty-five, and one thousand eight hundred seventy-five divided by that is three. Exactly three, so the excess is zero: mesokurtic, the normal shape.
+N002 · Before we start today's topic, let us quickly check the kurtosis homework from our last class: twenty-five times twenty-five is six hundred twenty-five, and one thousand eight hundred seventy-five divided by that gives three. Exactly three, so the excess is zero: mesokurtic, the normal shape.
 
 > 1 N: "Last class check: σ = 2 → σ⁴ = 16 · β₂ = 64 ÷ 16 = 4 (> 3, leptokurtic)"
 
@@ -249,7 +249,7 @@ N056 · Notice the practical branch lesson: even a modest ten per cent failure r
 
 ## Conditional Probability from a Two-Way Table
 
-N057 · Now Kalpana's review email arrives with Lucknow's quarterly loan-review table — two hundred active retail loans split into two borrower types and two payment statuses. The table is up on the board now.
+N057 · Now Kalpana's review email arrives with Lucknow's quarterly loan-review table — two hundred active retail loans split into two borrower types and two payment statuses. Listen to the four numbers from that table.
 
 > 1 S: Lucknow 200-Loan Two-Way Table on board: Salaried (108 On-Time, 12 Overdue, Total 120) · Self-Employed (62 On-Time, 18 Overdue, Total 80) · Totals (170 On-Time, 30 Overdue, Grand Total 200)
 
@@ -273,7 +273,7 @@ N062 · Press eighteen, divided by, eighty, equals zero point two two five, or t
 
 > 1 B: "P(Overdue | Self-Employed) = 18 ÷ 80 = 0.225 (22.5%)"
 
-N062a · As a formula it is short. Both together, divided by the condition. Eighteen by two hundred, divided by eighty by two hundred.
+N062a · As a formula it is short. Both together, divided by the condition. That is eighteen out of two hundred for being both self-employed and overdue, divided by eighty out of two hundred for being self-employed — and when the two hundreds cancel out, you are back to eighteen divided by eighty.
 
 > 1 B: "P(B|A) = P(A and B) ÷ P(A) = 0.09 ÷ 0.40 = 0.225"
 
@@ -348,7 +348,7 @@ N077 · Remember our fourth memory hook: Given shrinks the room; Bayes builds a 
 
 > 1 C: "Hook: Given shrinks the room; Bayes builds a thousand-loan tree"
 
-N078 · Your turn with the thousand-loan tree, and the four numbers are on the board. Next quarter, suppose Branch Desk originates fifty per cent of loans with a four per cent NPA rate, and Direct Selling Agents originate fifty per cent with a six per cent NPA rate. If a loan turns NPA, what is the probability it came from a Direct Selling Agent?
+N078 · Your turn with the thousand-loan tree — listen carefully to the four numbers. Next quarter, suppose Branch Desk originates fifty per cent of loans with a four per cent NPA rate, and Direct Selling Agents originate fifty per cent with a six per cent NPA rate. If a loan turns NPA, what is the probability it came from a Direct Selling Agent?
 
 > 1 C: "Board: 1,000 loans · Branch 50% (4% NPA) · DSA 50% (6% NPA) · Find P(DSA | NPA)" · H: 20 s
 
@@ -422,7 +422,7 @@ N092 · Now let us leave Lucknow for a moment and test every tool on a fresh bra
 
 > 1 S: Shipra Bank, Gwalior branch · Mukesh, Vandana and Tarun reviewing inspection sheets
 
-N093 · All figures for Gwalior sit cleanly on the board. First, out of one thousand retail loans at Gwalior, the Branch Counter originated seven hundred loans, of which fourteen turned NPA, a two per cent rate. The Digital App originated three hundred loans, of which twenty-one turned NPA, a seven per cent rate.
+N093 · Listen to the three sets of figures for Gwalior. First, out of one thousand retail loans at Gwalior, the Branch Counter originated seven hundred loans, of which fourteen turned NPA, a two per cent rate. The Digital App originated three hundred loans, of which twenty-one turned NPA, a seven per cent rate.
 
 > 1 C: "Gwalior 1,000 Loans: Branch Counter 700 (14 NPA, 2%) · Digital App 300 (21 NPA, 7%) · Total NPA = 35"
 
@@ -464,7 +464,7 @@ N102 · Use the complement rule. The chance all three stay up is zero point nine
 
 N103 · Question five. Tarun randomly picks two officers from his five-officer team — two senior and three junior — to inspect a vault. Using combinations, what is the probability the pair has one senior and one junior officer?
 
-> 1 C: "Case Q5: 5 officers (2 senior, 3 junior) · Pick 2 · Find P(1 senior and 1 junior)" · H: 10 s
+> 1 C: "Case Q5: 5 officers (2 senior, 3 junior) · Pick 2 · Find P(1 senior and 1 junior)" · H: 16 s
 
 N104 · Total pairs is five C two: five times four divided by two equals ten. Favorable pairs is two C one times three C one: two times three equals six. Divide six by ten: zero point six zero, or sixty per cent. A common slip is dividing six by twenty — using permutations five P two when committee order does not matter.
 
@@ -508,9 +508,9 @@ N113 · Permutations, because the two posts are distinct; six times five equals 
 
 > 1 B: "RF 4 Answer: Permutations · 6P2 = 6 × 5 = 30 ways"
 
-N114 · Five, a quick counting puzzle that past papers pair with this bulb question. A box holds ten bulbs: four working and six defective. Each day three bulbs are tested, any defective ones found are replaced with working bulbs, and all are returned. Under the best case, how many bulbs are working after four consecutive days?
+N114 · Five, a quick counting puzzle that past papers often pair with our earlier ten-bulb problem. A box holds ten bulbs: four working and six defective. Each day three bulbs are tested, any defective ones found are replaced with working bulbs, and all are returned. Under the best case, how many bulbs are working after four consecutive days?
 
-> 1 C: "RF 5: 10 bulbs (4 working, 6 defective) · Test 3/day & replace defective · Best case after 4 days?" · H: 10 s
+> 1 C: "RF 5: 10 bulbs (4 working, 6 defective) · Test 3/day & replace defective · Best case after 4 days?" · H: 18 s
 
 N115 · All ten bulbs. In the best case, day one catches three defective bulbs and replaces them, bringing working bulbs to seven; day two replaces the remaining three defective bulbs, reaching ten; and days three and four stay at ten.
 
@@ -528,7 +528,7 @@ N117 · Prior probability before the new evidence, and posterior probability aft
 
 N118 · Before we close today's notebook, take a quiet breath and recall the four core rules we put to work today.
 
-> 1 C: "Final Recall: Name the 4 core rules from today's class" · H: 8 s
+> 1 C: "Final Recall: Name the 4 core rules from today's class" · H: 12 s
 
 N119 · Those four rules are the Addition Rule for either-or, the Multiplication Rule for and, the Complement Rule for at least one, and Bayes' Theorem for updating odds with a thousand-account tree.
 
