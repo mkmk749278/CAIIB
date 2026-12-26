@@ -186,7 +186,7 @@ Five. What is the standard provision for an individual home loan? (pause 5 secon
 
 A quarter of one per cent.
 
-The wedding card is in the file, so let us check three things from memory. One. What is the longest time for a home loan, usually? (pause 5 seconds)
+The wedding card is in the file. Before we finish, let us check three things from memory. One. What is the longest time for a home loan, usually? (pause 5 seconds)
 
 Thirty years. Two. How do we find the risk weighted assets of a loan? (pause 7 seconds)
 

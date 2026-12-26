@@ -186,7 +186,7 @@ Five. Can a good security replace the appraisal of the borrower? (pause 5 second
 
 No.
 
-He has loosened his tie, so let us check three things from memory. One. What are the three loan to value ratios? (pause 8 seconds)
+He has loosened his tie. Before we finish, let us check three things from memory. One. What are the three loan to value ratios? (pause 8 seconds)
 
 Ninety, eighty, seventy-five per cent. Two. Which costs are not part of the price of a house? (pause 6 seconds)
 

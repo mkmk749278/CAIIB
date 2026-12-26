@@ -198,7 +198,7 @@ Five. Which fund simply copies an index? (pause 5 seconds)
 
 An index fund.
 
-The notes are in the envelope, so let us check three things from memory. One. How do you calculate the net asset value? (pause 8 seconds)
+The notes are in the envelope. Before we finish, let us check three things from memory. One. How do you calculate the net asset value? (pause 8 seconds)
 
 Assets minus what the fund owes, divided by the number of units. Two. For whom is a systematic withdrawal plan useful? (pause 6 seconds)
 

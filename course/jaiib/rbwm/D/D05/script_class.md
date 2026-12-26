@@ -320,7 +320,7 @@ N073 · SEBI.
 
 ## From memory
 
-N074 · Her hair is dry now, so let us check three things from memory. One. In portfolio management, in whose name are the shares?
+N074 · Her hair is dry now. Before we finish, let us check three things from memory. One. In portfolio management, in whose name are the shares?
 
 > 1 C: "Memory 1: PMS: shares in whose name?" · H: 5 s
 

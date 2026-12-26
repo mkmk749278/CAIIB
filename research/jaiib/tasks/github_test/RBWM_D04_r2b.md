@@ -188,7 +188,7 @@ Five. Which style only copies an index, active or passive? (pause 5 seconds)
 
 The passive one.
 
-The share is wrapped up again, so let us check three things from memory. One. Which risk can you reduce by diversification? (pause 6 seconds)
+The share is wrapped up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification? (pause 6 seconds)
 
 Unsystematic risk. Two. In the Treynor ratio, what do we divide by? (pause 5 seconds)
 

@@ -348,7 +348,7 @@ N080 · For three months.
 
 ## From memory
 
-N081 · The letter lies open, so let us check three things from memory. One. Which kind of nomination works with shares in per cent?
+N081 · The letter lies open. Before we finish, let us check three things from memory. One. Which kind of nomination works with shares in per cent?
 
 > 1 C: "Memory 1: with shares in per cent = ?" · H: 6 s
 

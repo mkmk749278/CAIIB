@@ -294,7 +294,7 @@ N067 · Ordinarily resident, not ordinarily resident, and non-resident.
 
 ## From memory
 
-N068 · The pencil is blunt, so let us check three things from memory. One. For whom do only the hundred and eighty-two days count?
+N068 · The pencil is blunt. Before we finish, let us check three things from memory. One. For whom do only the hundred and eighty-two days count?
 
 > 1 C: "Memory 1: only the 182-day test: who?" · H: 7 s
 

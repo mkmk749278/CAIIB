@@ -206,7 +206,7 @@ Five. Which life of a building is shorter, the physical or the economic one? (pa
 
 The economic life.
 
-The bucket is half full, so let us check three things from memory. One. How do you calculate straight line depreciation? (pause 8 seconds)
+The bucket is half full. Before we finish, let us check three things from memory. One. How do you calculate straight line depreciation? (pause 8 seconds)
 
 Cost minus scrap value, divided by the years. Two. In which method does the value never become zero? (pause 5 seconds)
 

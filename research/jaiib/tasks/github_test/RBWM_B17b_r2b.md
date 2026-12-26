@@ -192,7 +192,7 @@ Five. What is the main difference between automation and A-I? (pause 8 seconds)
 
 Automation follows fixed rules, A-I learns from data.
 
-The balloon man is packing up, so let us check three things from memory. One. What was the motto of the plan of NITI Aayog? (pause 6 seconds)
+The balloon man is packing up. Before we finish, let us check three things from memory. One. What was the motto of the plan of NITI Aayog? (pause 6 seconds)
 
 A-I for all. Two. How many Sutras has the committee of RBI? (pause 5 seconds)
 

@@ -40,7 +40,7 @@ N007 · What does he get in his hand? A receipt. He may not sell it or pass it o
 
 > 1 C: "FIXED DEPOSIT RECEIPT: not a NEGOTIABLE instrument"
 
-N008 · Negotiable means, that by handing it over, the money changes its owner.
+N008 · Negotiable means, whoever gets the paper in his hand gets the right to the money. With a deposit receipt that does not work.
 
 > 1 C: "Negotiable = passes on by delivery"
 
@@ -66,7 +66,7 @@ N013 · Both have been asked again and again. Seven days, ten years.
 
 > 1 C: "7 days · 10 years: asked often"
 
-N014 · How large must a single deposit be, so that it counts as bulk? Three crore rupees.
+N014 · Siddappa's two lakh is a normal deposit. For very large ones, a bank may offer a rate of its own. They are called bulk deposits, and they begin at three crore rupees in one deposit.
 
 > 1 C: "BULK deposit: Rs 3 CRORE and above in one deposit"
 
@@ -74,11 +74,11 @@ N015 · And there is a close cousin for people who do not know the exact withdra
 
 > 1 C: "NOTICE deposit: at least ONE full banking day's notice"
 
-N016 · A cousin from Muscat wants to join in. With money from there, in an N-R-E deposit, he must stay at least one year.
+N016 · A cousin working in Muscat wants to join in. With foreign earnings from there, in an N-R-E, Non-Resident External, deposit, he must keep the money for at least one year.
 
 > 1 C: "NRE term deposit: at least 1 YEAR · free of Indian income tax · may go back abroad"
 
-N017 · With his rent from Davanagere, in an N-R-O deposit, seven days are enough.
+N017 · For his Indian income, like rent from Davanagere, in an N-R-O, Non-Resident Ordinary, deposit, seven days are enough.
 
 > 1 C: "NRO: 7 DAYS · Indian income · interest is taxed"
 
@@ -116,7 +116,7 @@ N025 · But it must be linked to an external benchmark that everybody can see ou
 
 > 1 C: "Linked to an EXTERNAL benchmark: visible, from the market"
 
-N026 · And there is the green deposit. The bank may use this money only for things that are good for the climate, like solar power, wind energy, and clean transport.
+N026 · So with the floating deposit it is the rate that is special. With the next one it is the use of the money. It is called the green deposit. The bank may use this money only for things that are good for the climate, like solar power, wind energy, and clean transport.
 
 > 1 C: "GREEN DEPOSIT (RBI, April 2023): only for renewable energy, energy saving, clean transport ..."
 
@@ -166,7 +166,7 @@ N037 · In a formula, you take one plus the quarterly rate, multiply it by itsel
 
 > 1 C: "A = P × (1 + r ÷ 4) ^ (number of quarters)"
 
-N038 · On your calculator you press one point zero two, and then multiply and equals, again and again.
+N038 · On your calculator you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit.
 
 > 1 C: "Keys: 1.02 × = = = ... × P"
 
@@ -182,7 +182,7 @@ N041 · Where it is added each month.
 
 > 1 C: "Monthly"
 
-N042 · And in the advertisement, the bank may not only shout the large final number. It must also show the plain yearly rate.
+N042 · Because interest on interest makes the final number look large, there is a rule for advertisements. The bank must always show the plain yearly rate too, not only the large final number.
 
 > 1 C: "Advertisement: show the SIMPLE rate a year, not only the compounded yield"
 
@@ -204,7 +204,7 @@ N046 · How much will it be? Think about it. Her first thousand lies there for t
 
 > 1 C: "First instalment: 12 months ... last: 1 month"
 
-N047 · Twelve plus eleven plus ten, down to one. That is seventy-eight months in all, for one thousand rupees.
+N047 · Twelve plus eleven plus ten, down to one. That is seventy-eight months in all, for one thousand rupees. There is a quick way to add such a row. Take the number of months, multiply it by the next number, and divide by two. Twelve times thirteen is a hundred and fifty-six, and half of that is seventy-eight.
 
 > 1 C: "n × (n + 1) ÷ 2 = 12 × 13 ÷ 2 = 78"
 
@@ -220,7 +220,7 @@ N050 · This is the simple way, as in past exams. The bank adds the interest eac
 
 > 1 C: "Exam method: simple interest · bank: quarterly compounding, slightly more"
 
-N051 · Now you. Two thousand a month, for twenty-four months, at six per cent. First, what is twenty-four times twenty-five, divided by two?
+N051 · Now you. Two thousand a month, for twenty-four months, at six per cent. First add up the months in the quick way. What is twenty-four times twenty-five, divided by two?
 
 > 1 C: "24 × 25 ÷ 2 = ?" · H: 12 s
 
@@ -340,7 +340,7 @@ N078 · The bank itself.
 
 ## From memory
 
-N079 · His pockets are empty, so let us check three things from memory. One. How long must an N-R-E deposit stay at the least?
+N079 · His pockets are empty. Before we finish, let us check three things from memory. One. How long must an N-R-E deposit stay at the least?
 
 > 1 C: "Memory 1: NRE term deposit: at least?" · H: 5 s
 

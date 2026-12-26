@@ -356,7 +356,7 @@ N082 · Within two years.
 
 ## From memory
 
-N083 · Lokesh has left the bathroom, so let us check three things from memory. One. For a new house, how many years do you have before the sale, after the sale, and for building?
+N083 · Lokesh has left the bathroom. Before we finish, let us check three things from memory. One. For a new house, how many years do you have before the sale, after the sale, and for building?
 
 > 1 C: "Memory 1: before · after · build?" · H: 7 s
 

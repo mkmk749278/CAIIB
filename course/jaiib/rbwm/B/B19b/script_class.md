@@ -298,7 +298,7 @@ N068 · The Legal Services Authorities Act of nineteen eighty-seven.
 
 ## From memory
 
-N069 · The judge has finished his orange, so let us check three things from memory. One. At what levels are there Lok Adalats?
+N069 · The judge has finished his orange. Before we finish, let us check three things from memory. One. At what levels are there Lok Adalats?
 
 > 1 C: "Memory 1: levels?" · H: 8 s
 

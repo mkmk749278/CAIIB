@@ -170,7 +170,7 @@ Five. What are the three kinds of residential status? (pause 8 seconds)
 
 Ordinarily resident, not ordinarily resident, and non-resident.
 
-The pencil is blunt, so let us check three things from memory. One. For whom do only the hundred and eighty-two days count? (pause 7 seconds)
+The pencil is blunt. Before we finish, let us check three things from memory. One. For whom do only the hundred and eighty-two days count? (pause 7 seconds)
 
 For somebody who leaves for a job abroad. Two. In how many of the last ten years was he a non-resident, if he is now not ordinarily resident? (pause 5 seconds)
 

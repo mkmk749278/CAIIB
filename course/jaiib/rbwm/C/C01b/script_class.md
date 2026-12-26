@@ -318,7 +318,7 @@ N073 · No.
 
 ## From memory
 
-N074 · The napkin has dried, so let us check three things from memory. One. The first four Ps?
+N074 · The napkin has dried. Before we finish, let us check three things from memory. One. The first four Ps?
 
 > 1 C: "Memory 1: the 4 Ps?" · H: 9 s
 

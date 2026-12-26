@@ -342,7 +342,7 @@ N078 · At the current market price.
 
 ## From memory
 
-N079 · The marble has reached the kitchen, so let us check three things from memory. One. In the belting method, how much do the second and the third belt count?
+N079 · The marble has reached the kitchen. Before we finish, let us check three things from memory. One. In the belting method, how much do the second and the third belt count?
 
 > 1 C: "Memory 1: 2nd · 3rd belt?" · H: 6 s
 

@@ -306,7 +306,7 @@ N070 · An owner of the house.
 
 ## From memory
 
-N071 · In Canada it is midnight now, so let us check three things from memory. One. If a house is not complete within five years, what does the limit of two lakh become?
+N071 · In Canada it is midnight now. Before we finish, let us check three things from memory. One. If a house is not complete within five years, what does the limit of two lakh become?
 
 > 1 C: "Memory 1: not ready in 5 years → limit?" · H: 6 s
 

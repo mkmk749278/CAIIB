@@ -122,9 +122,9 @@ Sixty crore of bad loans, twenty-two crore put aside, two crore of interest park
 
 Thirty-six crore.
 
-And someday the bank clears up. It takes such a loan off its books, though it has not given it up. A technical write-off.
+And someday the bank cleans up its balance sheet. It takes such a loan off its books, though it has not given it up. A technical write-off.
 
-The borrower still owes everything, and the bank goes on running after him.
+The borrower still owes everything, and the bank continues its recovery efforts against him.
 
 That is different from an actual write-off, where the bank really gives up the debt, after a settlement, for example, and the borrower owes nothing more.
 
@@ -172,7 +172,7 @@ Five. Who can say that an asset is a loss? (pause 7 seconds)
 
 The bank, its auditors, or RBI.
 
-Two weddings are waiting, so let us check three things from memory. One. Short crop and long crop, how many seasons each? (pause 7 seconds)
+Two weddings are waiting. Before we finish, let us check three things from memory. One. Short crop and long crop, how many seasons each? (pause 7 seconds)
 
 Two and one. Two. What must be paid so that an N-P-A becomes standard again? (pause 6 seconds)
 

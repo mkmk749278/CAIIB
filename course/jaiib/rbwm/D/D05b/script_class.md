@@ -334,7 +334,7 @@ N077 · On asset allocation.
 
 ## From memory
 
-N078 · The rain has stopped, so let us check three things from memory. One. What are the four tools of the manager?
+N078 · The rain has stopped. Before we finish, let us check three things from memory. One. What are the four tools of the manager?
 
 > 1 C: "Memory 1: four elements?" · H: 10 s
 

@@ -198,7 +198,7 @@ Five. What is the first step when a bank introduces C-R-M? (pause 6 seconds)
 
 It sets the aims.
 
-One Rahmath has been deleted, so let us check three things from memory. One. What does the data warehouse do, and what does data mining do? (pause 7 seconds)
+One Rahmath has been deleted. Before we finish, let us check three things from memory. One. What does the data warehouse do, and what does data mining do? (pause 7 seconds)
 
 The warehouse keeps the data, and mining finds the patterns. Two. What is the most common reason why C-R-M fails? (pause 6 seconds)
 

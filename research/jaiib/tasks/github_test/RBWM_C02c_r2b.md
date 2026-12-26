@@ -176,7 +176,7 @@ Five. What must a merchant pass before he gets a card machine? (pause 6 seconds)
 
 K-Y-C, the customer check.
 
-The goat has got up, so let us check three things from memory. One. Who brings the cash for a brown label A-T-M? (pause 6 seconds)
+The goat has got up. Before we finish, let us check three things from memory. One. Who brings the cash for a brown label A-T-M? (pause 6 seconds)
 
 The sponsor bank. Two. How much net worth must a white label company have? (pause 5 seconds)
 

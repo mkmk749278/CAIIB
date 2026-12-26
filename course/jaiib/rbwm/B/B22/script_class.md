@@ -164,7 +164,7 @@ N036 · Second, it sells them to the box, the special purpose vehicle.
 
 > 1 C: "2. TRANSFER to the SPE"
 
-N037 · Third, the box makes the layers, puts the cushion under them, and gets them rated.
+N037 · Third, the box makes the layers, puts the cushion under them, and gets them rated for safety by a rating agency.
 
 > 1 C: "3. TRANCHES, enhancement, rating"
 
@@ -202,7 +202,7 @@ N045 · Loans which have less than a year to run cannot go in either.
 
 > 1 C: "NO: less than 365 DAYS left"
 
-N046 · Nor can loans to other lenders, or loans that have just been restructured.
+N046 · Nor can loans to other lenders, or loans that have just been restructured after a borrower had trouble paying.
 
 > 1 C: "NO: loans to other lenders · recently RESTRUCTURED loans"
 
@@ -400,7 +400,7 @@ N092 · It is bankruptcy remote.
 
 ## From memory
 
-N093 · The shade has moved, so let us check three things from memory. One. Which loans have ten per cent, though they are short?
+N093 · The shade has moved. Before we finish, let us check three things from memory. One. Which loans have ten per cent, though they are short?
 
 > 1 C: "Memory 1: short, but 10 %?" · H: 7 s
 

@@ -354,7 +354,7 @@ N081 · It sets the aims.
 
 ## From memory
 
-N082 · One Rahmath has been deleted, so let us check three things from memory. One. What does the data warehouse do, and what does data mining do?
+N082 · One Rahmath has been deleted. Before we finish, let us check three things from memory. One. What does the data warehouse do, and what does data mining do?
 
 > 1 C: "Memory 1: warehouse · mining?" · H: 7 s
 

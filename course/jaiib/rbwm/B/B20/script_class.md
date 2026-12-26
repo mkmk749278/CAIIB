@@ -146,7 +146,7 @@ N032 · And within seven days it must be published in two newspapers, one of the
 
 > 1 C: "In TWO NEWSPAPERS within 7 DAYS, one in the LOCAL language (asked 13 times)"
 
-N033 · Why two? So that nobody buys the house without knowing.
+N033 · Why two? So that nobody buys the property without knowing.
 
 > 1 C: "So that nobody buys it unknowingly"
 
@@ -198,7 +198,7 @@ N044 · Within forty-five days from the day on which the bank acted.
 
 > 1 C: "Within 45 DAYS of the bank's measure"
 
-N045 · And if the tribunal says no? One floor higher, in thirty days. You know that.
+N045 · And if the tribunal says no? He can appeal one floor higher, to the appellate tribunal, within thirty days. You know that.
 
 > 1 C: "Then DRAT: Section 18, within 30 DAYS"
 
@@ -228,7 +228,7 @@ N051 · He gets sixty days to pay. The bank gets fifteen days to reply. And seve
 
 > 1 C: "60 to pay · 15 to answer · 7 to print"
 
-N052 · Forty-five, he defends himself. Thirty, he goes higher. And half he puts down.
+N052 · Forty-five, he defends himself. Thirty, he goes higher. And half the debt he deposits.
 
 > 1 C: "45 to DRT · 30 to DRAT · 50 % deposit"
 
@@ -330,7 +330,7 @@ N075 · Security is enforced without a court.
 
 ## From memory
 
-N076 · The rickshaw is on its way back, so let us check three things from memory. One. In how many newspapers, and in what language must one be?
+N076 · The rickshaw is on its way back. Before we finish, let us check three things from memory. One. In how many newspapers, and in what language must one be?
 
 > 1 C: "Memory 1: newspapers? language?" · H: 7 s
 

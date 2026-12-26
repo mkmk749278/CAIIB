@@ -320,7 +320,7 @@ N073 · The direct selling agent.
 
 ## From memory
 
-N074 · Vikram folds up his table, so let us check three things from memory. One. What are the three ways to reach the customer?
+N074 · Vikram folds up his table. Before we finish, let us check three things from memory. One. What are the three ways to reach the customer?
 
 > 1 C: "Memory 1: three delivery models?" · H: 8 s
 

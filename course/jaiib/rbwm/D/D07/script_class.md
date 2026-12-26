@@ -322,7 +322,7 @@ N074 · Corporate tax.
 
 ## From memory
 
-N075 · Ganesh has come down again, so let us check three things from memory. One. What are the seven rates of the new regime?
+N075 · Ganesh has come down again. Before we finish, let us check three things from memory. One. What are the seven rates of the new regime?
 
 > 1 C: "Memory 1: new regime: rates?" · H: 10 s
 

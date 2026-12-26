@@ -316,7 +316,7 @@ N072 · Fifteen years.
 
 ## From memory
 
-N073 · All the clips are back in place, so let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D?
+N073 · All the clips are back in place. Before we finish, let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D?
 
 > 1 C: "Memory 1: new sections: 80C · 80D?" · H: 8 s
 

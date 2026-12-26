@@ -326,7 +326,7 @@ N075 · No.
 
 ## From memory
 
-N076 · He has loosened his tie, so let us check three things from memory. One. What are the three loan to value ratios?
+N076 · He has loosened his tie. Before we finish, let us check three things from memory. One. What are the three loan to value ratios?
 
 > 1 C: "Memory 1: LTV: three steps?" · H: 8 s
 

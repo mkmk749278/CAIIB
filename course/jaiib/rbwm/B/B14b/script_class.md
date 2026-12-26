@@ -338,7 +338,7 @@ N077 · N-P-C-I Bharat Bill Pay.
 
 ## From memory
 
-N078 · The wall is empty, so let us check three things from memory. One. When did E-C-S end?
+N078 · The wall is empty. Before we finish, let us check three things from memory. One. When did E-C-S end?
 
 > 1 C: "Memory 1: ECS ended?" · H: 6 s
 

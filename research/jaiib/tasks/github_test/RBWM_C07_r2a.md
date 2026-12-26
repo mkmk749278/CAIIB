@@ -192,7 +192,7 @@ Five. A good system is unified, and what else? (pause 6 seconds)
 
 Centralised.
 
-The jasmine is nearly gone, so let us check three things from memory. One. What are the five jobs of the system? (pause 11 seconds)
+The jasmine is nearly gone. Before we finish, let us check three things from memory. One. What are the five jobs of the system? (pause 11 seconds)
 
 Collect, process, analyse, store, disseminate. Two. Which part shows results, and which part shows happenings? (pause 7 seconds)
 

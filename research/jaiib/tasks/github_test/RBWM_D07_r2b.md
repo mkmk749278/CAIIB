@@ -184,7 +184,7 @@ Five. What is the tax on the profit of a company called? (pause 5 seconds)
 
 Corporate tax.
 
-Ganesh has come down again, so let us check three things from memory. One. What are the seven rates of the new regime? (pause 10 seconds)
+Ganesh has come down again. Before we finish, let us check three things from memory. One. What are the seven rates of the new regime? (pause 10 seconds)
 
 Zero, five, ten, fifteen, twenty, twenty-five, thirty. Two. How large is the standard deduction in the new and in the old regime? (pause 6 seconds)
 

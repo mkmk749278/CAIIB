@@ -180,7 +180,7 @@ Five. For how many years does the Public Provident Fund run? (pause 5 seconds)
 
 Fifteen years.
 
-All the clips are back in place, so let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D? (pause 8 seconds)
+All the clips are back in place. Before we finish, let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D? (pause 8 seconds)
 
 One hundred and twenty-three, and one hundred and twenty-six. Two. Which part of a home loan instalment belongs to eighty C? (pause 6 seconds)
 

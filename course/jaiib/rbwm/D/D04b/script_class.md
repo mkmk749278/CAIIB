@@ -334,7 +334,7 @@ N076 · Fifteen per cent.
 
 ## From memory
 
-N077 · Her cup is empty again, so let us check three things from memory. One. How does book building find the price of a share?
+N077 · Her cup is empty again. Before we finish, let us check three things from memory. One. How does book building find the price of a share?
 
 > 1 C: "Memory 1: book building?" · H: 8 s
 

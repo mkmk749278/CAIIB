@@ -336,7 +336,7 @@ N077 · One day.
 
 ## From memory
 
-N078 · The queue has grown shorter, so let us check three things from memory. One. Through whose account does the loan pass on its way to Girija?
+N078 · The queue has grown shorter. Before we finish, let us check three things from memory. One. Through whose account does the loan pass on its way to Girija?
 
 > 1 C: "Memory 1: money passes through whose account?" · H: 6 s
 

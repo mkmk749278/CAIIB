@@ -320,7 +320,7 @@ N073 · No. It tries to minimise it.
 
 ## From memory
 
-N074 · Chethan has been measured, so let us check three things from memory. One. C-R-M is a strategy that brings together which three things?
+N074 · Chethan has been measured. Before we finish, let us check three things from memory. One. C-R-M is a strategy that brings together which three things?
 
 > 1 C: "Memory 1: strategy of three things?" · H: 8 s
 

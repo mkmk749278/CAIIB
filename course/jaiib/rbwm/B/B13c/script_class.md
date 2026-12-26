@@ -1,6 +1,6 @@
 # B13c · "The phone with buttons" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · UPI 123PAY, the star ninety-nine hash service, UPI Lite and offline payments; the digital rupee; money transfer into India; FedNow, CHAPS, SEPA; RBI's digital payments index and benchmarking; part of the plan of B13
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 60 of 60 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8.5 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.1, B7.8 (electronic payment systems; benchmarking India's payment system).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basamma (Mahadevi's mother, village without signal). Case: Papagni Commercial Bank, Rayachoti: Swarna, Mr Khan.
@@ -172,7 +172,7 @@ N038 · This is the money transfer service scheme, M-T-S-S. It brings personal m
 
 > 1 C: "MONEY TRANSFER SERVICE SCHEME (MTSS): only INWARD, personal"
 
-N039 · One payment can be up to two thousand five hundred dollars, and one person can receive thirty in a year.
+N039 · One payment can be up to two thousand five hundred dollars, and one person can receive up to thirty such transfers in a year.
 
 > 1 C: "USD 2,500 each · at most 30 a calendar year per person"
 
@@ -228,7 +228,7 @@ N051 · We are a leader in fast payments, in low cost, and in supervision.
 
 > 1 C: "LEADER: fast payments · low cost · supervision"
 
-N052 · In eight of them we are weak. We still use too much cash, and too many cheques.
+N052 · In eight of them we were weak, because we still use too much cash and too many cheques.
 
 > 1 C: "WEAK in 8: much CASH · many CHEQUES · few card machines per person"
 
@@ -334,7 +334,7 @@ N076 · America.
 
 ## From memory
 
-N077 · The bus rattles, so let us check three things from memory. One. How much can one completely offline payment be, and how much in all?
+N077 · The bus rattles. Before we finish, let us check three things from memory. One. How much can one completely offline payment be, and how much in all?
 
 > 1 C: "Memory 1: offline: each? in all?" · H: 8 s
 

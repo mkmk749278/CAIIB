@@ -330,7 +330,7 @@ N076 · The passive one.
 
 ## From memory
 
-N077 · The share is wrapped up again, so let us check three things from memory. One. Which risk can you reduce by diversification?
+N077 · The share is wrapped up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification?
 
 > 1 C: "Memory 1: goes away by diversification?" · H: 6 s
 

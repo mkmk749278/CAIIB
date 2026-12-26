@@ -48,9 +48,9 @@ What was behind that button? A management information system, M-I-S for short. T
 
 Management means planning, organising, directing and controlling the work.
 
-Information is not the same as data. Nine hundred payment dates are only data, raw figures.
+Information is not the same as data. Nine hundred payment dates are only data, raw figures that nobody has processed.
 
-Forty-one loans are late, that is information, because Poornima can do something with it.
+When the machine has processed them, it says, forty-one loans are late. That is information, because Poornima can use it for a decision.
 
 And a system means many parts working together for one aim.
 
@@ -124,9 +124,9 @@ Some decisions follow a fixed rule, so the machine takes them itself. If the lim
 
 Others need human judgment, like whether to open a branch in Harihar. That is an unstructured decision. Here the system gives numbers, and lets you test what-if cases. What happens to our profit if the rent goes up?
 
-Other systems help with decisions as well, the marketing information system and the computer information system.
+Alongside M-I-S, banks also use a marketing information system for customer and product decisions, and a computer information system for wider data handling.
 
-First, for RBI. The cash reserve, the bad loans, the priority sector loans, the capital, all these returns come from the M-I-S.
+Now let us see where a bank really uses all this. It serves RBI, the bank itself and the branch. We begin with RBI. It wants regular returns, for example on the cash reserve, on bad loans and on capital, and all of them come from the M-I-S.
 
 The part that watches these legal requirements has a name of its own in old papers, the index monitoring system.
 
@@ -156,7 +156,7 @@ Then there is poor data quality. Someone typed in a wrong birthday years ago, an
 
 And someone copies the numbers into a spreadsheet by hand, and slips by one line.
 
-A textbook names one more weakness. M-I-S reports a lot, but puts little emphasis on implementation and control, on whether something is really done afterwards.
+There is one more weakness that often comes up in exams. M-I-S reports a lot, but puts little emphasis on implementation and control, on whether something is really done afterwards.
 
 The reasons fall into three groups: humanistic, about the people; organisational, about the bank itself; and environmental, about the world outside.
 
@@ -166,7 +166,7 @@ RBI changes a rule, and all the reports must be rebuilt. Which of the three grou
 
 Environmental, because it comes from the world outside.
 
-And if the M-I-S does not work properly at all? The answer is not new staff, and not a new institute. The bank forms an M-I-S committee, with people from all departments, to find the cause.
+And if the M-I-S does not work properly at all? The answer is not hiring new staff or setting up a separate institute. The bank forms an M-I-S committee, with people from all departments, to find the cause.
 
 The committee will bring all data into one data warehouse, have it checked when it is typed in, and train the people.
 
@@ -192,7 +192,7 @@ Five questions from past papers now. One. Name the five elements of an M-I-S. (p
 
 Hardware, software, data, procedures, people.
 
-Two. Which level mainly takes decisions with M-I-S? (pause 5 seconds)
+Two. Who mainly takes decisions with M-I-S, the junior staff, the middle managers, or the senior management? (pause 5 seconds)
 
 Senior management.
 
@@ -208,7 +208,7 @@ Five. The M-I-S does not work properly. What does the bank form? (pause 5 second
 
 An M-I-S committee.
 
-It is six minutes to twelve, so let us check three things from memory. One. What are Simon's four steps? (pause 10 seconds)
+It is six minutes to twelve. Before we finish, let us check three things from memory. One. What are Simon's four steps? (pause 10 seconds)
 
 Intelligence, design, choice, review. Two. What does an exception report leave out? (pause 7 seconds)
 

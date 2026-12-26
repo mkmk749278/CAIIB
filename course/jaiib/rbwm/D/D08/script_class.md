@@ -368,7 +368,7 @@ N085 · No.
 
 ## From memory
 
-N086 · The box of sweets is half empty, so let us check three things from memory. One. What is the rate for a short-term gain on listed shares?
+N086 · The box of sweets is half empty. Before we finish, let us check three things from memory. One. What is the rate for a short-term gain on listed shares?
 
 > 1 C: "Memory 1: short-term, listed shares?" · H: 5 s
 

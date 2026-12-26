@@ -330,7 +330,7 @@ N075 · For three to six months.
 
 ## From memory
 
-N076 · Her hand has left the lid, so let us check three things from memory. One. What are the four pillars?
+N076 · Her hand has left the lid. Before we finish, let us check three things from memory. One. What are the four pillars?
 
 > 1 C: "Memory 1: four pillars?" · H: 9 s
 

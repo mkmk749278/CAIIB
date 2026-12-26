@@ -170,7 +170,7 @@ Five. Is a kiosk a banking outlet? (pause 5 seconds)
 
 No.
 
-The first plank is already sawn, so let us check three things from memory. One. For how many hours at least is a branch open on a weekday? (pause 5 seconds)
+The first plank is already sawn. Before we finish, let us check three things from memory. One. For how many hours at least is a branch open on a weekday? (pause 5 seconds)
 
 Four. Two. From what age does the bank come home? (pause 5 seconds)
 

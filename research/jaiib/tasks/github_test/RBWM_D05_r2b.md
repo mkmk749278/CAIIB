@@ -182,7 +182,7 @@ Five. Who regulates portfolio managers? (pause 5 seconds)
 
 SEBI.
 
-Her hair is dry now, so let us check three things from memory. One. In portfolio management, in whose name are the shares? (pause 5 seconds)
+Her hair is dry now. Before we finish, let us check three things from memory. One. In portfolio management, in whose name are the shares? (pause 5 seconds)
 
 In the name of the client. Two. Can you name one thing that the manager may never do for her? (pause 7 seconds)
 

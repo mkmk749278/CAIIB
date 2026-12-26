@@ -180,7 +180,7 @@ Five. Within how many days must a bank report a fraud to RBI? (pause 5 seconds)
 
 Within fourteen days.
 
-The gentleman is waiting for the police now, so let us check three things from memory. One. What does the CERSAI register prevent? (pause 6 seconds)
+The gentleman is waiting for the police now. Before we finish, let us check three things from memory. One. What does the CERSAI register prevent? (pause 6 seconds)
 
 That somebody gets several loans on the same property. Two. After the last instalment, within how many days must the deeds go back? (pause 5 seconds)
 

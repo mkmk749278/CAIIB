@@ -126,13 +126,13 @@ There is a market for such bills. It is called the trade receivables discounting
 
 He puts the bill there, and the company confirms it.
 
-Several banks and specialised bill-buying companies called factors look at it and offer him money, each with its price. He takes the best.
+Several banks and specialised bill-buying companies called factors look at the bill and bid to buy it, each quoting its own discount rate. He takes the best.
 
 Tomorrow he has the money, a little less than six lakh. And in ninety days the company pays the bank.
 
 And if the company does not pay? That is the bank's problem, not Sudeep's, nobody comes back to him. This is called without recourse.
 
-Who sells on TReDS? Micro, small and medium enterprises. Who buys goods from them and pays the bill later? Companies, and government offices.
+Who sells their unpaid bills on TReDS? Micro, small and medium enterprises. Who buys goods from them and pays the bill later? Companies, and government offices.
 
 RBI has permitted TReDS as a payment system, under the Payment and Settlement Systems Act of two thousand seven.
 
@@ -180,7 +180,7 @@ Five. What does a small firm gain from TReDS? (pause 7 seconds)
 
 Money at once for its bills, without recourse.
 
-Chethan is picking up slips, so let us check three things from memory. One. Who are the four participants in the account aggregator system? (pause 9 seconds)
+Chethan is picking up slips. Before we finish, let us check three things from memory. One. Who are the four participants in the account aggregator system? (pause 9 seconds)
 
 The customer, the provider, the user, and the aggregator. Two. How much may one person lend to the same borrower? (pause 6 seconds)
 

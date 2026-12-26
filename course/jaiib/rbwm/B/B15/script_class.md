@@ -1,6 +1,6 @@
 # B15 · "Smoke in the branch" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Core banking, straight-through processing, process re-engineering, many channels, digital banking, virtual banking, digital banking units, video identification; first part of the plan of B15
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 24 of 24 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 9 / 9 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B8.1 to B8.4 (technology and processes in retail banking; digital banking).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Shivappa (retired postman). Case: Hundri Commercial Bank, Kodumur: Niharika, Mr Dass.
@@ -146,7 +146,7 @@ N032 · And what does a good banking app offer? One login for everything, with a
 
 > 1 C: "Good app: single sign-on · BIOMETRIC login · card switch · many languages · instant alerts"
 
-N033 · One small question comes back again and again. Which bank brought fingerprint login into its app in twenty fifteen? It was Bank of America.
+N033 · One small question comes back again and again. Which bank introduced fingerprint login in its app in twenty fifteen? It was Bank of America.
 
 > 1 C: "Fingerprint login in the mobile app, 2015: BANK OF AMERICA (asked 5 times)"
 
@@ -302,7 +302,7 @@ N069 · Bank of America.
 
 > 1 C: "Bank of America"
 
-N070 · Five. In a video-based customer identification, is an audit trail necessary?
+N070 · Five. In a video-based customer identification process, is an audit trail necessary?
 
 > 1 C: "5. V-CIP: audit trail?" · H: 5 s
 
@@ -312,7 +312,7 @@ N071 · Yes.
 
 ## From memory
 
-N072 · The smoke has gone, so let us check three things from memory. One. A customer starts in the app and goes on in the branch, without starting again. What is this called?
+N072 · The smoke has gone. Before we finish, let us check three things from memory. One. A customer starts in the app and goes on in the branch, without starting again. What is this called?
 
 > 1 C: "Memory 1: goes on where he stopped?" · H: 6 s
 

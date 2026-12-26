@@ -334,7 +334,7 @@ N077 · The depository participant.
 
 ## From memory
 
-N078 · The frame hangs straight again, so let us check three things from memory. One. Who gets the dividend on electronic shares, the depository or you?
+N078 · The frame hangs straight again. Before we finish, let us check three things from memory. One. Who gets the dividend on electronic shares, the depository or you?
 
 > 1 C: "Memory 1: dividend goes to?" · H: 5 s
 

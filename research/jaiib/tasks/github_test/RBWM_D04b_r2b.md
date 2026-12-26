@@ -188,7 +188,7 @@ Five. How large can a green shoe option be at most? (pause 5 seconds)
 
 Fifteen per cent.
 
-Her cup is empty again, so let us check three things from memory. One. How does book building find the price of a share? (pause 8 seconds)
+Her cup is empty again. Before we finish, let us check three things from memory. One. How does book building find the price of a share? (pause 8 seconds)
 
 Investors bid within a price band, and the demand decides. Two. How much of the offer is reserved for small investors, at least? (pause 5 seconds)
 

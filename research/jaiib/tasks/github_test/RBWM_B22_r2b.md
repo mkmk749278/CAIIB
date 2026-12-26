@@ -108,7 +108,7 @@ So, in order. First, the bank picks out similar loans and pools them together.
 
 Second, it sells them to the box, the special purpose vehicle.
 
-Third, the box makes the layers, puts the cushion under them, and gets them rated.
+Third, the box makes the layers, puts the cushion under them, and gets them rated for safety by a rating agency.
 
 Fourth, it sells the securities to the investors.
 
@@ -126,7 +126,7 @@ And what cannot be securitised? Revolving credit that turns over again and again
 
 Loans which have less than a year to run cannot go in either.
 
-Nor can loans to other lenders, or loans that have just been restructured.
+Nor can loans to other lenders, or loans that have just been restructured after a borrower had trouble paying.
 
 And loans where everything is paid at the end, in one sum, are also not allowed. But there is one exception, farm loans to individuals, up to twenty-four months.
 
@@ -220,7 +220,7 @@ Five. The bank fails, and the box is still safe. What is this called? (pause 6 s
 
 It is bankruptcy remote.
 
-The shade has moved, so let us check three things from memory. One. Which loans have ten per cent, though they are short? (pause 7 seconds)
+The shade has moved. Before we finish, let us check three things from memory. One. Which loans have ten per cent, though they are short? (pause 7 seconds)
 
 Farm loans that are paid in one sum at the end. Two. How many layers must there be at least? (pause 5 seconds)
 

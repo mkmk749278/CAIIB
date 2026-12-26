@@ -182,7 +182,7 @@ Five. An ATM, or a direct selling agent. Which one is a channel with human inter
 
 The direct selling agent.
 
-Vikram folds up his table, so let us check three things from memory. One. What are the three ways to reach the customer? (pause 8 seconds)
+Vikram folds up his table. Before we finish, let us check three things from memory. One. What are the three ways to reach the customer? (pause 8 seconds)
 
 Own staff, outsourced agents, and partnerships. Two. Which work may a bank never outsource? Can you name one? (pause 7 seconds)
 

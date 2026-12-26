@@ -352,7 +352,7 @@ N081 · When it is above zero.
 
 ## From memory
 
-N082 · Shalini puts both receipts away, so let us check three things from memory. One. With quarterly compounding, what do you do with the yearly rate, and with the number of years?
+N082 · Shalini puts both receipts away. Before we finish, let us check three things from memory. One. With quarterly compounding, what do you do with the yearly rate, and with the number of years?
 
 > 1 C: "Memory 1: quarterly: rate? · years?" · H: 7 s
 

@@ -186,7 +186,7 @@ Five. For how many months of expenses should the emergency fund last? (pause 5 s
 
 For three to six months.
 
-Her hand has left the lid, so let us check three things from memory. One. What are the four pillars? (pause 9 seconds)
+Her hand has left the lid. Before we finish, let us check three things from memory. One. What are the four pillars? (pause 9 seconds)
 
 Create, protect, grow, transfer. Two. What is the difference between risk capacity and risk tolerance? (pause 8 seconds)
 

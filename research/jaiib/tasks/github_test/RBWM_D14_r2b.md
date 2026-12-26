@@ -196,7 +196,7 @@ Five. If the loan runs longer, does the instalment become higher or lower? (paus
 
 Lower. But the total interest becomes higher.
 
-The ink is still on his palm, so let us check three things from memory. One. The rate is twelve per cent a year. What is r in the formula? (pause 5 seconds)
+The ink is still on his palm. Before we finish, let us check three things from memory. One. The rate is twelve per cent a year. What is r in the formula? (pause 5 seconds)
 
 Zero point zero one. Two. When a floating rate rises, which three choices does the borrower have? (pause 7 seconds)
 

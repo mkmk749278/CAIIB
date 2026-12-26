@@ -196,7 +196,7 @@ Five. For how long is a demand draft valid? (pause 5 seconds)
 
 For three months.
 
-The letter lies open, so let us check three things from memory. One. Which kind of nomination works with shares in per cent? (pause 6 seconds)
+The letter lies open. Before we finish, let us check three things from memory. One. Which kind of nomination works with shares in per cent? (pause 6 seconds)
 
 The simultaneous one. Two. How many years until a deposit is unclaimed? (pause 5 seconds)
 

@@ -206,7 +206,7 @@ Five. Is stock-in-trade a capital asset? (pause 5 seconds)
 
 No.
 
-The box of sweets is half empty, so let us check three things from memory. One. What is the rate for a short-term gain on listed shares? (pause 5 seconds)
+The box of sweets is half empty. Before we finish, let us check three things from memory. One. What is the rate for a short-term gain on listed shares? (pause 5 seconds)
 
 Twenty per cent. Two. When you sell something that you inherited, whose years are counted? (pause 6 seconds)
 

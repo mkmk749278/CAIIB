@@ -190,7 +190,7 @@ Five. At least how long is the cooling-off period? (pause 5 seconds)
 
 One day.
 
-The queue has grown shorter, so let us check three things from memory. One. Through whose account does the loan pass on its way to Girija? (pause 6 seconds)
+The queue has grown shorter. Before we finish, let us check three things from memory. One. Through whose account does the loan pass on its way to Girija? (pause 6 seconds)
 
 Nobody's. It comes directly from the lender. Two. Which three things may the app use once, for the check at the start? (pause 8 seconds)
 

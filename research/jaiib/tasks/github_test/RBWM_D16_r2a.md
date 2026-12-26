@@ -206,7 +206,7 @@ Five. When does the loan become due? (pause 7 seconds)
 
 When the last borrower dies, sells the house, or moves out for good.
 
-Savitramma is holding the pen, so let us check three things from memory. One. How many years of life must the building still have? (pause 5 seconds)
+Savitramma is holding the pen. Before we finish, let us check three things from memory. One. How many years of life must the building still have? (pause 5 seconds)
 
 At least twenty years. Two. Which formula do we use for the yearly payment, the one for the E-M-I, or the one for the sinking fund? (pause 6 seconds)
 

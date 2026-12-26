@@ -366,7 +366,7 @@ N085 · The economic life.
 
 ## From memory
 
-N086 · The bucket is half full, so let us check three things from memory. One. How do you calculate straight line depreciation?
+N086 · The bucket is half full. Before we finish, let us check three things from memory. One. How do you calculate straight line depreciation?
 
 > 1 C: "Memory 1: straight line = ?" · H: 8 s
 

@@ -438,7 +438,7 @@ N101 · The public sector banks.
 
 ## From memory
 
-N102 · The table is clear again, so let us check three things from memory. One. How large should an S-B-U be? Small enough for what, and large enough for what?
+N102 · The table is clear again. Before we finish, let us check three things from memory. One. How large should an S-B-U be? Small enough for what, and large enough for what?
 
 > 1 C: "Memory 1: small enough to be ... , large enough to ... ?" · H: 9 s
 

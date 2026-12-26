@@ -178,7 +178,7 @@ Five. What is the minimum investment in an alternative investment fund? (pause 5
 
 One crore rupees.
 
-The cow is packed up again, so let us check three things from memory. One. Which category of alternative investment fund may borrow for its trading? (pause 5 seconds)
+The cow is packed up again. Before we finish, let us check three things from memory. One. Which category of alternative investment fund may borrow for its trading? (pause 5 seconds)
 
 Category three. Two. Why did the government create the gold bond? (pause 7 seconds)
 

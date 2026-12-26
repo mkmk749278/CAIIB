@@ -342,7 +342,7 @@ N078 · Centralised.
 
 ## From memory
 
-N079 · The jasmine is nearly gone, so let us check three things from memory. One. What are the five jobs of the system?
+N079 · The jasmine is nearly gone. Before we finish, let us check three things from memory. One. What are the five jobs of the system?
 
 > 1 C: "Memory 1: five functions?" · H: 11 s
 

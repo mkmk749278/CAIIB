@@ -354,7 +354,7 @@ N081 · No.
 
 ## From memory
 
-N082 · Our tea has come, so let us check three things from memory. One. Name the three legs of marketing.
+N082 · Our tea has come. Before we finish, let us check three things from memory. One. Name the three legs of marketing.
 
 > 1 C: "Memory 1: three dimensions?" · H: 9 s
 

@@ -178,7 +178,7 @@ Five. A card against a fixed deposit. Is it secured or unsecured? (pause 5 secon
 
 Secured.
 
-The letter goes back today, so let us check three things from memory. One. What is the penalty for a card that nobody ordered? (pause 6 seconds)
+The letter goes back today. Before we finish, let us check three things from memory. One. What is the penalty for a card that nobody ordered? (pause 6 seconds)
 
 Twice the bill. Two. Which fee can a bank waive, the yearly fee or the tax on it? (pause 5 seconds)
 

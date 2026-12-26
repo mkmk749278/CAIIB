@@ -194,7 +194,7 @@ Five. Money has doubled in ten years. What was the interest rate, roughly? (paus
 
 Seven point two per cent.
 
-The chocolate is gone, so let us check three things from memory. One. Why is a rupee today worth more than a rupee tomorrow? Can you give two reasons? (pause 8 seconds)
+The chocolate is gone. Before we finish, let us check three things from memory. One. Why is a rupee today worth more than a rupee tomorrow? Can you give two reasons? (pause 8 seconds)
 
 Prices rise, and money can earn in the meantime. Two. To find the future value we multiply. And what do we do to find the present value? (pause 5 seconds)
 

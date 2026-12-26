@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The catalogue is as thick as a brick, and it lies open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman in a very white shirt, has already poured himself some tea. There is a cup for you too, and a chair next to Chethan.
+N001 · The catalogue is as thick as a brick, and it lies open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman in a white shirt, has already poured himself some tea. There is a cup for you too, and a chair next to Chethan.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -70,7 +70,7 @@ N014 · Now to the money. How much is it, asks Rahmath. Eight lakh, says Mr Kira
 
 > 1 C: "Price: Rs 8 lakh"
 
-N015 · And after that, asks Rahmath. He drinks some tea.
+N015 · And what costs come after that, asks Rahmath, while Mr Kiran takes a sip of tea.
 
 > 1 C: "And after that?"
 
@@ -206,7 +206,7 @@ N046 · R is recency, when she was here last. F is frequency, how often she come
 
 > 1 C: "RECENCY · FREQUENCY · MONETARY value"
 
-N047 · Each customer also goes through a life cycle with us. We acquire her, she grows, and we retain her.
+N047 · These letters show where a customer stands today. But she also moves on with us over the years, through a life cycle. We acquire her, she grows, and we retain her.
 
 > 1 C: "Customer life cycle: ACQUISITION · DEVELOPMENT · RETENTION"
 
@@ -214,11 +214,11 @@ N048 · An old exam question put a fourth word beside them, termination, and tha
 
 > 1 C: "TERMINATION: not a stage (asked)"
 
-N049 · Girija has a savings account, and now the bank offers her insurance for her shop. You remember what that is called, cross-selling.
+N049 · Girija is in the second stage, she grows with us. She has a savings account, and now the bank offers her insurance for her shop. You remember what that is called, cross-selling.
 
 > 1 C: "A different product to the same customer: CROSS-SELLING"
 
-N050 · With very large amounts of data, all this works even better. Banks can see trends, notice early who wants to leave, and find fraud among the payments.
+N050 · With very large amounts of data, all this works even better. Banks can spot trends, notice early who might leave, and catch fraudulent payments.
 
 > 1 C: "BIG DATA: trends · who may leave · personal offers · fraud · credit risk"
 
@@ -236,11 +236,11 @@ N053 · But customer data must also be protected. Mr Kiran's company wants to te
 
 > 1 C: "Test with real customer data?"
 
-N054 · No. The names and numbers are changed, so that they look real, but belong to nobody. This is called data masking.
+N054 · No. The names and numbers are changed. They look real, but there is no such person. This is called data masking.
 
 > 1 C: "DATA MASKING: real-looking, but not real values · for tests, analysis, vendors"
 
-N055 · And Mr Kiran has one more thing on page two hundred and twelve, called blockchain, a digital record book that belongs to nobody.
+N055 · So masking keeps data secret. But sometimes the problem is the other way round. Several banks want to share one record, and none of them trusts the other to keep it. For that Mr Kiran shows us blockchain, a digital record book that no single bank controls.
 
 > 1 C: "Blockchain"
 
@@ -252,7 +252,7 @@ N057 · So nobody can secretly change it, and everybody can see it. We say, it i
 
 > 1 C: "IMMUTABLE + TRANSPARENT (asked 5 times)"
 
-N058 · Banks try it for letters of credit, for payments to other countries, and for sharing K-Y-C data.
+N058 · Banks try it for trade documents like letters of credit, for payments to other countries, and for sharing K-Y-C data.
 
 > 1 C: "Uses: trade finance · cross-border payments · shared KYC"
 
@@ -268,7 +268,7 @@ N061 · Blockchain.
 
 > 1 C: "Blockchain"
 
-N062 · Finally, for customers with savings, banks also use robo-advisors, programs that ask a few questions and invest the money automatically. They are cheap and work round the clock, though for a complicated inheritance, you still need a human advisor.
+N062 · So far the technology worked for the bank. The last page of the catalogue is for customers with savings. There are robo-advisors, programs that ask a few questions and invest the money automatically. They are cheap and work round the clock, though for a complicated inheritance, you still need a human advisor.
 
 > 1 C: "ROBO-ADVISOR: questionnaire + algorithm → low-cost portfolio · hybrid: plus a human adviser"
 
@@ -354,7 +354,7 @@ N081 · The people who will use it.
 
 ## From memory
 
-N082 · The tea is cold, so let us check three things from memory. One. Besides the price, what else belongs to the total cost of ownership?
+N082 · The tea is cold. Before we finish, let us check three things from memory. One. Besides the price, what else belongs to the total cost of ownership?
 
 > 1 C: "Memory 1: TCO, besides the price?" · H: 7 s
 

@@ -348,7 +348,7 @@ N080 · Lower. But the total interest becomes higher.
 
 ## From memory
 
-N081 · The ink is still on his palm, so let us check three things from memory. One. The rate is twelve per cent a year. What is r in the formula?
+N081 · The ink is still on his palm. Before we finish, let us check three things from memory. One. The rate is twelve per cent a year. What is r in the formula?
 
 > 1 C: "Memory 1: 12 % a year → r?" · H: 5 s
 

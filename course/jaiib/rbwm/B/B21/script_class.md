@@ -36,11 +36,11 @@ N006 · Management means planning, organising, directing and controlling the wor
 
 > 1 C: "MANAGEMENT: plan, organise, direct, control"
 
-N007 · Information is not the same as data. Nine hundred payment dates are only data, raw figures.
+N007 · Information is not the same as data. Nine hundred payment dates are only data, raw figures that nobody has processed.
 
 > 1 C: "DATA: raw figures"
 
-N008 · Forty-one loans are late, that is information, because Poornima can do something with it.
+N008 · When the machine has processed them, it says, forty-one loans are late. That is information, because Poornima can use it for a decision.
 
 > 1 C: "INFORMATION: data worked up, useful for a decision"
 
@@ -196,13 +196,13 @@ N044 · Others need human judgment, like whether to open a branch in Harihar. Th
 
 > 1 C: "UNSTRUCTURED decision: judgment + figures · "WHAT IF" analysis"
 
-N045 · Other systems help with decisions as well, the marketing information system and the computer information system.
+N045 · Alongside M-I-S, banks also use a marketing information system for customer and product decisions, and a computer information system for wider data handling.
 
 > 1 C: "Also: MARKETING information system · computer information system"
 
 ## What a bank uses it for
 
-N046 · First, for RBI. The cash reserve, the bad loans, the priority sector loans, the capital, all these returns come from the M-I-S.
+N046 · Now let us see where a bank really uses all this. It serves RBI, the bank itself and the branch. We begin with RBI. It wants regular returns, for example on the cash reserve, on bad loans and on capital, and all of them come from the M-I-S.
 
 > 1 C: "RETURNS to RBI: CRR, SLR · NPA · priority sector · capital"
 
@@ -266,7 +266,7 @@ N060 · And someone copies the numbers into a spreadsheet by hand, and slips by 
 
 > 1 C: "Manual SPREADSHEETS → errors, delay"
 
-N061 · A textbook names one more weakness. M-I-S reports a lot, but puts little emphasis on implementation and control, on whether something is really done afterwards.
+N061 · There is one more weakness that often comes up in exams. M-I-S reports a lot, but puts little emphasis on implementation and control, on whether something is really done afterwards.
 
 > 1 C: "Textbook drawback: LITTLE EMPHASIS on IMPLEMENTATION and CONTROL"
 
@@ -286,7 +286,7 @@ N065 · Environmental, because it comes from the world outside.
 
 > 1 C: "Environmental"
 
-N066 · And if the M-I-S does not work properly at all? The answer is not new staff, and not a new institute. The bank forms an M-I-S committee, with people from all departments, to find the cause.
+N066 · And if the M-I-S does not work properly at all? The answer is not hiring new staff or setting up a separate institute. The bank forms an M-I-S committee, with people from all departments, to find the cause.
 
 > 1 C: "Not working properly → form an MIS COMMITTEE (not an institute, not new staff)"
 
@@ -342,7 +342,7 @@ N078 · Hardware, software, data, procedures, people.
 
 > 1 C: "Hardware · software · data · procedures · people"
 
-N079 · Two. Which level mainly takes decisions with M-I-S?
+N079 · Two. Who mainly takes decisions with M-I-S, the junior staff, the middle managers, or the senior management?
 
 > 1 C: "2. Mainly decides with MIS?" · H: 5 s
 
@@ -376,7 +376,7 @@ N086 · An M-I-S committee.
 
 ## From memory
 
-N087 · It is six minutes to twelve, so let us check three things from memory. One. What are Simon's four steps?
+N087 · It is six minutes to twelve. Before we finish, let us check three things from memory. One. What are Simon's four steps?
 
 > 1 C: "Memory 1: Simon's four steps?" · H: 10 s
 

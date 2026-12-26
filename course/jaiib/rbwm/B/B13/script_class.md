@@ -370,7 +370,7 @@ N085 · In two thousand eight.
 
 ## From memory
 
-N086 · The map is rolled up, so let us check three things from memory. One. Which law is about payment systems?
+N086 · The map is rolled up. Before we finish, let us check three things from memory. One. Which law is about payment systems?
 
 > 1 C: "Memory 1: law on payment systems?" · H: 6 s
 

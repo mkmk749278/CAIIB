@@ -198,7 +198,7 @@ Five. Who regulates the Atal Pension Yojana? (pause 5 seconds)
 
 P-F-R-D-A, the pension authority.
 
-The note is still on the counter, so let us check three things from memory. One. After joining Jeevan Jyoti, for how many days is a death by illness not covered? (pause 5 seconds)
+The note is still on the counter. Before we finish, let us check three things from memory. One. After joining Jeevan Jyoti, for how many days is a death by illness not covered? (pause 5 seconds)
 
 For thirty days. Two. On which date does the insurance year begin? (pause 5 seconds)
 

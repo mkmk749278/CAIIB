@@ -182,7 +182,7 @@ Five. Does C-R-M try to maximise the response time to a customer? (pause 5 secon
 
 No. It tries to minimise it.
 
-Chethan has been measured, so let us check three things from memory. One. C-R-M is a strategy that brings together which three things? (pause 8 seconds)
+Chethan has been measured. Before we finish, let us check three things from memory. One. C-R-M is a strategy that brings together which three things? (pause 8 seconds)
 
 People, processes, technology. Two. What is up-selling? (pause 6 seconds)
 

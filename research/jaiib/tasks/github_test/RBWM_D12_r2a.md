@@ -180,7 +180,7 @@ Five. Which mortgage must be registered, the simple one or the equitable one? (p
 
 The simple one.
 
-The ribbon has been tied again, so let us check three things from memory. One. What are the six kinds of mortgage? (pause 14 seconds)
+The ribbon has been tied again. Before we finish, let us check three things from memory. One. What are the six kinds of mortgage? (pause 14 seconds)
 
 Simple, conditional sale, usufructuary, English, deposit of title deeds, anomalous. Two. Which two letters does the bank take for an equitable mortgage? (pause 6 seconds)
 

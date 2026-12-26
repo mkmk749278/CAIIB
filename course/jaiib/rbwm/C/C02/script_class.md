@@ -296,7 +296,7 @@ N067 · No.
 
 ## From memory
 
-N068 · The first plank is already sawn, so let us check three things from memory. One. For how many hours at least is a branch open on a weekday?
+N068 · The first plank is already sawn. Before we finish, let us check three things from memory. One. For how many hours at least is a branch open on a weekday?
 
 > 1 C: "Memory 1: public hours, weekday?" · H: 5 s
 

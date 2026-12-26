@@ -326,7 +326,7 @@ N074 · One for customers, one for micro and small enterprises.
 
 ## From memory
 
-N075 · The frame is clean, so let us check three things from memory. One. What are the five customer rights?
+N075 · The frame is clean. Before we finish, let us check three things from memory. One. What are the five customer rights?
 
 > 1 C: "Memory 1: five rights?" · H: 14 s
 

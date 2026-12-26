@@ -348,7 +348,7 @@ N080 · Dying intestate.
 
 ## From memory
 
-N081 · The letter is back in its envelope, so let us check three things from memory. One. Which numbers do you use for two times, three times and four times your money?
+N081 · The letter is back in its envelope. Before we finish, let us check three things from memory. One. Which numbers do you use for two times, three times and four times your money?
 
 > 1 C: "Memory 1: 2, 3, 4 times?" · H: 8 s
 
