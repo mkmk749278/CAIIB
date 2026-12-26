@@ -114,8 +114,8 @@ N030 · Now calculate. A small fund with a hundred crore. After one year, ten cr
 N031 · Above the bar lie two crore. Twenty percent of two crore, forty lakh. It's called a hard hurdle.
 > 4 B: "10 − 8 = 2 · 2 × 20% = ₹0.40 crore → HARD HURDLE · investors 9.60"
 
-N032 · In the second kind, the bar is only a door. Once he's through, he may catch up, until he has twenty percent of the whole profit. The two crore above the bar go to him alone. How much does he have now, out of ten?
-> 4 B: "SOFT HURDLE with full CATCH-UP: the 2 crore above the hurdle → manager · share of 10 = ?" · H: 8 s
+N032 · The second kind is called a full catch-up, where the bar is only a door. Once he clears eight percent, the extra profit goes to him until he reaches twenty percent of the whole profit. How much does he get out of ten crore?
+> 4 B: "SOFT HURDLE with full CATCH-UP: the 2 crore above the hurdle → manager · share of 10 = ?" · H: 12 s
 
 N033 · Two crore, exactly twenty percent of ten. Same fund, same profit, and five times as much. That's why Charulata's investors read this line three times.
 > 4 B: "2 ÷ 10 = 20% → ₹2 crore · investors 8"
@@ -168,10 +168,10 @@ N047 · And there's a guest at the window with a laptop, the entrepreneur in res
 N048 · What does the letter R in E-I-R stand for?
 > 5 C: "EIR gets a desk → the fund gets = ?" · H: 5 s
 
-N049 · Residence. He lives in the house for a while, so to speak. The State has a scheme with the same name, under NIDHI, but there young founders get a monthly grant.
+N049 · Residence. He lives in the house for a while, so to speak. The government also runs a scheme with the same name under NIDHI, where young founders get a monthly grant.
 > 5 C: "EIR in a fund: adviser · NIDHI-EIR: a State fellowship for new founders"
 
-N050 · And what's the job of such a house, all in all? Raise money, invest it, help the firms grow, or prepare the exit?
+N050 · And what is the job of a venture capital firm, all in all—to raise money, invest it, help the firms grow, or prepare the exit?
 > 5 C: "JOB of a VC: raise / invest / grow / exit → which?" · H: 5 s
 
 N051 · All of it.
@@ -198,7 +198,7 @@ N056 · Forty-one point four percent. Check it. One point four one four, multipl
 N057 · And if it goes badly? Then she has a liquidation preference, the right to get her money back first. Her share is twenty percent, she put in ten crore, and Thulir is sold for thirty. She has to choose. Ten back, or twenty percent of thirty?
 > 6 B: "1 × non-participating: ₹10 crore or 20% × 30 = ? → she takes ?" · H: 9 s
 
-N058 · Ten. The other would be only six. And if she participates? Then she takes the ten, and twenty percent of the twenty that are left. How much is that?
+N058 · Ten. The other would be only six. And if she has participating preference? Then she takes her ten crore back first, plus twenty percent of the twenty crore that are left. How much is that?
 > 6 B: "participating: 10 + 20% × 20 = ?" · H: 6 s
 
 N059 · Fourteen.
@@ -228,7 +228,7 @@ N065 · Half a percent would be one lakh, and that's more than fifty thousand. S
 N066 · Three more things about angel funds. They may only put money into start-ups that don't belong to a large group. If the group has a turnover of more than three hundred crore, it is out.
 > 7 C: "ANGEL FUND → start-ups NOT related to a group with turnover above ₹300 CRORE"
 
-N067 · Old angel funds that had investors without that accreditation have time to change until the end of March twenty twenty-seven. And since July twenty twenty-six they can file their offer document without a merchant banker.
+N067 · Older angel funds that still have non-accredited investors have time until the end of March twenty twenty-seven to comply. And since July twenty twenty-six they can file their offer document without a merchant banker.
 > 7 C: "funds registered up to 10 Sept 2025: time to 31 MARCH 2027 · placement memorandum: no MERCHANT BANKER needed since 14 July 2026"
 
 
@@ -312,7 +312,7 @@ N090 · Twenty crore.
 N091 · In the lift Yazhini asks you quickly. Whose money is it? What does Charulata live on? What's the bar? And whom do I have to convince?
 > 10 C: "WHOSE? · LIVES ON? · BAR? · WHOM?" · H: 20 s
 
-N092 · The money of the pension funds. Two and twenty. A minimum return for them first. And first the associate, then the principal, and at the end the partner.
+N092 · The money of the limited partners, like pension funds. Two percent fee and twenty percent carried interest. A minimum return for investors first. And first the associate, then the principal, and finally the partner.
 > 10 M: "VC: young, unlisted, minority, equity or CCPS · high risk, active, staged, illiquid · exit 3 to 7 years | FUND: LP ( money, passive, limited ) · GP ( manages ) · 2% fee + 20% carry | HURDLE about 8% · hard: only above · catch-up: 50%, 100% · European whole fund · American deal by deal + clawback | DESKS: analyst, associate, principal, partner · EIR | SUMS: MOIC = exit ÷ in · IRR by roots | SEBI: Cat I, ₹20 crore, ₹1 crore, own money: lower of 2.5% or ₹5 crore · angel: higher of 0.5% or ₹50,000"
 
 N093 · Take your calculator once more. A fund, two hundred crore, twenty crore profit in a year, bar at eight percent, hard, share twenty. What does the manager get? Write it down, we'll look at it next time.

@@ -51,13 +51,13 @@ N011 · Its own.
 
 ## The papers for the birth
 
-N012 · What does the Registrar want from Raghu? First two books. The memorandum, that's what the company's for, and the articles, that's how it's run inside. Everybody who's founding it signs both.
+N012 · What does the Registrar want from Raghu? First, two core documents: the memorandum, which states what the company is for, and the articles, which state how it is run inside. Everybody who's founding it signs both.
 > 3 C: "to the REGISTRAR: 1. MEMORANDUM + ARTICLES, signed by ALL subscribers"
 
-N013 · Next, two people have to swear that everything's been done by the law. An expert, that's a lawyer, a chartered accountant, a cost accountant or a company secretary. Is he enough by himself?
+N013 · Next, somebody has to swear that everything's been done by the law. An expert, that's a lawyer, a chartered accountant, a cost accountant or a company secretary. Is this expert enough, or must somebody from the company sign as well?
 > 3 C: "2. COMPLIANCE declaration by an EXPERT ( advocate, CA, cost accountant, CS ) → enough alone?" · H: 4 s
 
-N014 · No. A director, manager or secretary of the company has to sign as well. Both.
+N014 · Somebody from the company as well. A director, a manager or the secretary. Both sign.
 > 3 C: "✗ AND a DIRECTOR, manager or secretary"
 
 N015 · Third, each founder and each first director declares, in the last five years I haven't been punished for cheating with a company.
@@ -81,10 +81,10 @@ N020 · As long as it lives.
 N021 · Now it's born. May Raghu bake tomorrow, or come to you for a loan? Not yet. First a director has to declare, everybody's really paid in what he promised.
 > 3 C: "before BUSINESS or a LOAN: director declares every subscriber has PAID for his shares"
 
-N022 · He has a hundred eighty days for it. If he misses them?
+N022 · He has a hundred eighty days for it. If he misses them, does it cost the company five thousand, or fifty thousand?
 > 3 C: "within 180 DAYS of incorporation, else ?" · H: 4 s
 
-N023 · A fine of fifty thousand for the company, and a daily one for the officers.
+N023 · A penalty of fifty thousand rupees for the company, plus a daily fine for the officers in default.
 > 3 C: "company ₹50,000 · officers ₹1,000 a day, at most ₹1 LAKH"
 
 N024 · So in the bank, before the first loan to a new company, which paper do you ask for?
@@ -123,7 +123,7 @@ N033 · Mr. Arasu's a member of XYZ Limited. It's limited by guarantee, and he's
 N034 · Thirty. No more.
 > 4 C: "₹30 LAKH, the most he promised"
 
-N035 · He left last March, eight months ago. The debts are older. The law still holds on to him for some time after he leaves. For six months, or for a year?
+N035 · Now suppose he had left last March, eight months ago, and the debts are from before he left. The law still holds on to him for some time after he leaves. For six months, or for a year?
 > 4 C: "left 8 MONTHS ago, older debts → still liable?" · H: 4 s
 
 N036 · For one year. So yes, he still has to pay.
@@ -168,7 +168,7 @@ N047 · Plenty.
 N048 · Then what's a public company? Simply one that isn't private.
 > 5 C: "PUBLIC COMPANY ( 2 ( 71 ) ) = NOT private"
 
-N049 · You know the least numbers from last time. How many members at least, for private and for public?
+N049 · You already know the minimum member limits from last time. What is the minimum number of members for a private company and for a public company?
 > 5 C: "minimum: PRIVATE = ? · PUBLIC = ?" · H: 4 s
 
 N050 · Two, seven.
@@ -180,7 +180,7 @@ N051 · A public company buys a private one, and it stays private in its own pap
 N052 · Public.
 > 5 C: "PUBLIC"
 
-N053 · And how much capital does Raghu need at least? In the old books it says one lakh for private, five lakh for public. Is that still so?
+N053 · And what is the minimum paid-up capital Raghu needs to start? In the old books it says one lakh for private, five lakh for public. Is that still so?
 > 5 C: "MINIMUM paid-up capital today = ?" · H: 4 s
 
 N054 · Nothing at all. That requirement was removed in twenty fifteen.
@@ -216,13 +216,13 @@ N062 · A partnership firm isn't a person, so normally it can't be a member of a
 N063 · No. That's the exception. In a section eight company, a firm may be a member.
 > 6 C: "✓ in a SECTION 8 company"
 
-N064 · And if it's shut one day and there's money left?
+N064 · And if it's shut one day and there's money left? Do the members share it, or does it go on to another good cause?
 > 6 C: "closed, money LEFT → goes to ?" · H: 4 s
 
-N065 · Not to the members. To another one of its kind, or into the insolvency fund.
+N065 · The members get nothing. It goes to another one of its kind, or into the insolvency fund.
 > 6 C: "another SECTION 8 company · or the INSOLVENCY fund · ✗ members"
 
-N066 · And what about a company that's only waiting for a future project, with no real business yet? It can be registered as dormant, that means sleeping. After five years of sleep the Registrar strikes it off.
+N066 · Before we test ourselves, two quick special rules. First, if a company is only waiting for a future project with no real business yet, it can be registered as dormant, which means sleeping, and after five years of sleep the Registrar strikes it off.
 > 6 C: "DORMANT company: no real business yet · struck off after 5 YEARS"
 
 N067 · And can you change from one kind into another later?
@@ -310,9 +310,9 @@ N091 · The Central Government.
 ## The first cross
 
 N092 · Raghu ticks his first box. By shares. And his second one, private. Tell me the three ways a company is born, the three types of liability, the three restrictions on a private company, and what's special about section eight.
-> 9 C: "3 BIRTHS? · 3 LIABILITIES? · PRIVATE: 3 doors? · SECTION 8?" · H: 22 s
+> 9 C: "3 BIRTHS? · 3 LIABILITIES? · PRIVATE: 3 doors? · SECTION 8?" · H: 28 s
 
-N093 · Charter, special Act, register. Unpaid shares, a promise, no limit. Shares not free, two hundred, no public. And section eight pays nobody anything.
+N093 · By charter, by special Act, or by registration. Liability by unpaid shares, by guarantee, or unlimited. For a private company: shares not freely transferable, at most two hundred members, and no public invitation. And a section eight company pays no profit to its members.
 > 9 M: "BORN: chartered · statutory ( SBI, LIC ) · registered | PAPERS: memorandum, articles · expert AND director · no fraud 5 years · start: declaration in 180 DAYS | LIABILITY: by shares = unpaid · by guarantee = promised, on winding up, 1 year after leaving · unlimited | PRIVATE ( 2 ( 68 ) ): 2 to 200, no free transfer, no public · PUBLIC: 7+ · no minimum capital | SECTION 8: licence, no dividend, no "Limited""
 
 N094 · Which company do you have a share, an account or a policy with? Which three boxes would it tick?

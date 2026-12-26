@@ -72,34 +72,34 @@ N017 · The second. Thirteen is less than fifteen.
 N018 · And if somebody plays against you, like in chess? Then the machine assumes that you always make the best move. That's called minimax.
 > 3 C: "against an OPPONENT: MINIMAX"
 
-N019 · A third way is borrowed from nature. You take a hundred timetables, keep the best ones, mix two of them, and change something by chance. After many rounds you've got a good one. Genetic algorithm.
+N019 · A third search method is borrowed from nature. You take a hundred timetables, keep the best ones, mix two of them, and change something by chance. After many rounds you've got a good one. Genetic algorithm.
 > 3 C: "GENETIC ALGORITHM: SELECT the best · MIX two · small random CHANGE → good answers to huge puzzles"
 
 
 ## Reading and rules
 
-N020 · Then there's a tool for language, natural language processing, N-L-P. A letter from a farmer comes in. The machine cuts it up into words. It marks the nouns and the verbs. It finds names and places. And at the end it notices the farmer's mood. My dryer has broken for the third time, he writes. Is he pleased, or angry?
+N020 · Then there's a tool for language, natural language processing, N-L-P. A letter from a farmer comes in. The machine cuts it up into words. It marks the nouns and the verbs. It finds names and places. And at the end it notices the farmer's mood. My dryer has broken for the third time, he writes. What does it find?
 > 4 C: "NATURAL LANGUAGE PROCESSING ( NLP ): cuts into words · marks nouns, verbs · finds names · and at the end ?" · H: 5 s
 
-N021 · That he's angry.
+N021 · He's angry.
 > 4 C: "the MOOD"
 
-N022 · And if the letter's only a photo, another tool reads the letters off the picture first. That's optical character recognition, O-C-R. Marking the parts of speech was asked by itself, POS tagging. And finding the mood is called sentiment analysis. A bank lets it run over its complaints. What does it want to find?
+N022 · And if the letter's only a photo, another tool reads the letters off the picture first. That's optical character recognition, O-C-R. Marking the parts of speech has been asked as a separate exam question—it is called POS tagging. And finding the mood is called sentiment analysis. A bank lets it run over its complaints. What does it want to find?
 > 4 C: "POS TAGGING = noun, verb, adjective · SENTIMENT ANALYSIS on complaints → finds ?" · H: 5 s
 
 N023 · Who's furious, and has to be rung up first.
 > 4 C: "the ANGRY ones first"
 
-N024 · You know the old doctor with his rules already. An expert system. It has two parts inside, the rules, and a motor that applies them. The inference engine can run in two directions.
+N024 · You know the old doctor with his rules already. An expert system. It has two parts inside: the rules, and a motor that applies them, called the inference engine. This inference engine can run in two directions.
 > 4 C: "EXPERT SYSTEM: KNOWLEDGE BASE ( rules ) + INFERENCE ENGINE"
 
-N025 · Forwards, there's fever and a rash, so what is it? Backwards, I suspect measles, so do the signs fit? Which one starts from the suspicion?
-> 4 C: "signs → conclusion · suspicion → check the signs · BACKWARD = ?" · H: 5 s
+N025 · Forwards, there's fever and a rash, so what is it? Backwards, the doctor thinks of one illness first, and then looks whether the signs fit. A program suspects a broken fan, and checks one sign after the other. Which direction is that?
+> 4 C: "signs → conclusion · suspicion → check the signs · BACKWARD = ?" · H: 6 s
 
 N026 · Backward. It begins with the goal.
 > 4 C: "FORWARD: from facts · BACKWARD: from the goal"
 
-N027 · And chat programs like to invent things. That's called hallucination. A bank doesn't want that. So before it answers, the program has to look it up in the bank's own circulars. Three letters, R-A-G, retrieval-augmented generation.
+N027 · Now, moving from rule-based systems to modern AI chat programs—these chat programs have a habit of inventing things. That's called hallucination. A bank doesn't want that. So before it answers, the program has to look it up in the bank's own circulars. Three letters, R-A-G, retrieval-augmented generation.
 > 4 C: "RAG ( retrieval-augmented generation ): first look up TRUE papers, then answer → fewer inventions"
 
 
@@ -114,8 +114,8 @@ N029 · Most say ninety percent. Let's count. Take a thousand trays. Mould is ra
 N030 · Forty-five. And of the nine hundred fifty clean ones, for how many does it ring by mistake?
 > 5 B: "950 clean × 10% = ?" · H: 6 s
 
-N031 · Ninety-five. So altogether it rings a hundred forty times, and only forty-five of them are real. Take the calculator. How many percent is that?
-> 5 B: "45 ÷ ( 45 + 95 ) × 100 = ?" · H: 10 s
+N031 · Ninety-five. So altogether it rings a hundred forty times, and only forty-five of them are real. If you work out forty-five divided by one hundred forty, what percentage is that?
+> 5 B: "45 ÷ ( 45 + 95 ) × 100 = ?" · H: 16 s
 
 N032 · Thirty-two. Only every third alarm is real. Because mould is rare. The same thing happens in your bank with fraud alarms.
 > 5 B: "45 ÷ 140 = 32.1%"
@@ -132,7 +132,7 @@ N035 · Will it rain tomorrow, with thirty percent? Is the water rather warm, ze
 N036 · The water. For rain it's chance, for the water it's a matter of degree.
 > 5 C: "chance = PROBABILITY · degree = FUZZY"
 
-N037 · Now the exam's favourite sentence. Which of these belong to the tools of artificial intelligence? Search and optimisation, logic, probability, classifiers?
+N037 · Before we see how to run these tools at scale, here is a favourite exam question. Which of these belong to the tools of artificial intelligence? Search and optimisation, logic, probability, classifiers?
 > 5 C: "TOOLS OF AI: search and optimisation / logic / probability / classifiers → ?" · H: 5 s
 
 N038 · All of them.
@@ -144,10 +144,10 @@ N038 · All of them.
 N039 · The camera runs on Yazhini's laptop. Now it's supposed to run in a thousand dryers, and get better every week. Fetching the pictures, checking them, learning, testing, sending out. That's a chain, and it's called a pipeline.
 > 6 C: "PIPELINE: fetch data → check → train → test → send out, again and again"
 
-N040 · Google has a ready-made one for that. You know TensorFlow, the tool of the Google Brain team. The long chain around it is TensorFlow Extended, T-F-X. Is it only for learning?
+N040 · Google has a ready-made one for that. You know TensorFlow, the tool of the Google Brain team. Around it there's TensorFlow Extended, T-F-X. Does that one only train the model, or does it do more?
 > 6 C: "TENSORFLOW EXTENDED ( TFX ) → only for training?" · H: 4 s
 
-N041 · No, for the whole chain, from the data to sending it out.
+N041 · It does more, it runs the whole chain, from the data to sending it out.
 > 6 C: "✗ the WHOLE production pipeline"
 
 N042 · The second name. Imagine that every step of the chain sits in its own steel box, like on a ship. In the box is everything it needs. You can put it on any ship, it always works the same. Such a box is called a container.
@@ -171,7 +171,7 @@ N047 · For your own firm. You can share your parts among yourselves, and nobody
 
 ## Onions and chillies in one bag
 
-N048 · Thulir sells through a shop. Yazhini wants to know what people buy together. Whoever takes onions often takes chillies too. For that you need a tool that finds such pairs in a mountain of bills.
+N048 · Next is a tool for spotting shopping patterns in sales bills. Thulir sells through a shop, and Yazhini wants to know what people buy together. Whoever takes onions often takes chillies too. For that you need a tool that finds such pairs in a mountain of bills.
 > 7 C: "which items are bought TOGETHER? = FREQUENT ITEMSETS"
 
 N049 · The old way is called Apriori. It writes down all possible pairs first, and then counts them. With a thousand goods that's half a million pairs.
@@ -180,11 +180,11 @@ N049 · The old way is called Apriori. It writes down all possible pairs first, 
 N050 · The clever way packs all the bills into one tree, and reads the pairs off it. It makes no list of candidates. F-P-Growth.
 > 7 C: "FP-GROWTH: packs the data into a FREQUENT PATTERN TREE · NO candidate list"
 
-N051 · In the exam it says, builds a compressed tree, without candidate generation. Which one?
-> 7 C: "compressed tree, no candidate generation = ?" · H: 5 s
+N051 · Now both ways side by side. One makes a list of candidates, round after round. The other builds a compressed tree, without any candidates. What's each one called?
+> 7 C: "compressed tree, no candidate generation = ?" · H: 7 s
 
-N052 · F-P-Growth.
-> 7 C: "FP-GROWTH"
+N052 · Apriori makes the list. F-P-Growth builds the tree.
+> 7 C: "APRIORI: candidate lists · FP-GROWTH: compressed tree"
 
 
 ## Two honest numbers
@@ -195,8 +195,8 @@ N053 · And now test the camera. A hundred trays. Fifty times it said, dry. Fort
 N054 · Eighty percent. That's called precision. Can I trust you when you say yes?
 > 8 B: "PRECISION = 40 ÷ ( 40 + 10 ) = 80%"
 
-N055 · But it also missed five that were dry. It said, wet. So altogether forty-five were really dry. How many of these did it find?
-> 8 B: "really dry: 40 + 5 = 45 · found 40 → 40 ÷ 45 = ?" · H: 8 s
+N055 · But it also missed five that were dry. It said, wet. So altogether forty-five were really dry. Out of those forty-five, roughly what percentage did it find?
+> 8 B: "really dry: 40 + 5 = 45 · found 40 → 40 ÷ 45 = ?" · H: 12 s
 
 N056 · Eighty-eight point nine percent. That's recall. Have you found everybody?
 > 8 B: "RECALL = 40 ÷ ( 40 + 5 ) = 88.9%"

@@ -1,6 +1,6 @@
-# D23 · "Not at the Kitchen Table Any More" · CLASS EDITION (r1, with cue sheet)
+# D23 · "Not at the Kitchen Table Any More" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 9 / 9 / 9 · Gemini 3 r3: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: D22.1 — directors: definition, number, resident, woman and independent directors.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Mr. Pinto (he); Tengina Foods Ltd (public, listed); see `story_D.md` and `D_status.md`.
@@ -18,7 +18,7 @@ N001 · Three thousand strangers have paid in two crore. And at Nagaveni's kitch
 N002 · Stop, says Mr. Sadashiva. That was you before. Now a board decides.
 > 1 S: a kitchen table with papers, an old lawyer raising one hand
 
-N003 · And how many are on it? asks Nagaveni. Two of us, that's enough, isn't it? This question, how many at least, came more than fifty times in the papers. So today we'll fill the chairs of this board, one after the other.
+N003 · And how many are on it? asks Nagaveni. Two of us, that's enough, isn't it? This question—the minimum number of directors—has come more than fifty times in the exam papers. So today we'll fill the chairs of this board, one after the other.
 > 1 C: "the BOARD: how MANY at least? · at most? · who MUST be on it?"
 
 
@@ -48,7 +48,7 @@ N010 · For the company.
 
 ## Three, two, one
 
-N011 · Now the most asked numbers, all from section a hundred forty-nine. A public company needs three directors at least, a private one two, and one for a single person needs one.
+N011 · Now the most asked numbers, all from section a hundred forty-nine. A public company needs at least three directors, a private company needs two, and a one-person company needs one.
 > 3 C: "MINIMUM ( section 149 ): PUBLIC 3 · PRIVATE 2 · ONE PERSON 1"
 
 N012 · Don't mix it up with the members. A public company has how many members at least, and how many directors?
@@ -99,10 +99,10 @@ N027 · Two Indians in Dubai want to start a private company here, and be its tw
 N028 · No. At least one director has to have been here for how many days? A hundred eighty-two.
 > 4 C: "182 DAYS in the financial year"
 
-N030 · Careful. For a partner in an LLP it was fewer days than for a company's director. How many days for each?
+N030 · Careful. For a partner in an LLP it's fewer days than for a company's director. Is it a hundred, or a hundred twenty?
 > 4 C: "resident: COMPANY director = ? · LLP partner = ?" · H: 5 s
 
-N031 · A hundred eighty-two, and a hundred twenty.
+N031 · A hundred twenty. And for the company's director a hundred eighty-two.
 > 4 C: "182 · 120"
 
 
@@ -132,7 +132,7 @@ N038 · Public, unlisted, capital ninety crore, turnover three hundred ten. Does
 N039 · Yes. One of the two is enough.
 > 5 C: "✓ OR, not AND"
 
-N040 · The thousand largest on the exchange need even more. Theirs has to be independent as well.
+N040 · For the thousand largest listed companies, there is one extra condition: their woman director must be independent as well.
 > 5 C: "top 1,000 LISTED ( SEBI ): an INDEPENDENT woman director"
 
 N041 · And now one with dates. The only woman resigns on the fifteenth of July. The next board meeting's on the tenth of November. The chair must be filled by the next meeting, or in three months, whichever's later. So by when?
@@ -147,7 +147,7 @@ N043 · And a new company that needs a woman director gets six months from incor
 
 ## One who doesn't belong to anybody
 
-N044 · Now the third chair. It shouldn't be a brother or a friend. A listed company must have people on its board who depend on nobody. How many, a third or a half?
+N044 · Now the third chair. It shouldn't be a brother or a friend. A listed company must have independent directors on its board—people who depend on nobody. How many, a third or a half?
 > 6 C: "LISTED company: INDEPENDENT directors at least ? of the board" · H: 4 s
 
 N045 · A third.
@@ -159,7 +159,7 @@ N046 · Ten directors. A third of that would be three and a bit. How many then?
 N047 · Four. A fraction counts as one.
 > 6 B: "4 · fraction rounded UP"
 
-N048 · And large public ones that aren't listed need two of them. That's from ten crore of capital, a hundred crore of turnover, or fifty crore of debts.
+N048 · And large public ones that aren't listed need two of them. Any one of three limits triggers it: ten crore of capital, a hundred crore of turnover, or fifty crore of debts.
 > 6 C: "unlisted PUBLIC, large: at least 2 · capital ₹10 CRORE or turnover ₹100 CRORE or loans above ₹50 CRORE"
 
 N049 · A private company?
@@ -198,10 +198,10 @@ N059 · And for how long? Five years, and then once more by a special resolution
 N060 · Ten years.
 > 6 C: "10 YEARS, then 3 YEARS of cooling off"
 
-N061 · If the company does something wrong, is he always liable?
+N061 · If the company does something wrong, is he always liable? Or only if he knew it, or didn't look carefully?
 > 6 C: "company breaks the law → independent director liable?" · H: 4 s
 
-N062 · Only if he knew it, and agreed, or didn't look carefully.
+N062 · Only then. If he knew it and agreed, or if he didn't look carefully.
 > 6 C: "only with his KNOWLEDGE and consent, or no DILIGENCE"
 
 
@@ -294,7 +294,7 @@ N088 · A hundred forty-nine.
 N089 · On the third chair there's a retired headmistress now, Mrs. Fernandes. She owes nobody anything, and she's not afraid of Raghu. Tell me the minimum and maximum directors, the resident director rule, when a woman director is needed, and what makes a director independent.
 > 10 C: "LEAST: 3 / 2 / 1? · MOST? · RESIDENT? · WOMAN? · INDEPENDENT?" · H: 22 s
 
-N090 · Three, two, one, and at the most fifteen. One's here for a hundred eighty-two days. A woman if it's listed or large. And whoever's independent has under two per cent, and no favours.
+N090 · Three for public, two for private, one for a one-person company, and at most fifteen. One's here for a hundred eighty-two days. A woman if it's listed or large. And whoever's independent has under two per cent, and no favours.
 > 10 M: "DIRECTOR ( 2 ( 34 ) ): individual, agent + trustee | NUMBER ( 149 ): public 3 · private 2 · one person 1 · max 15, more by special resolution | RESIDENT: 1, 182 days | WOMAN: listed · public with ₹100 cr capital OR ₹300 cr turnover · vacancy: next meeting or 3 months, later · top 1,000 independent | INDEPENDENT: listed 1/3 · large public 2 · private 0 · below 2 % votes, no stock options, 5 + 5 years, 3 off"
 
 N091 · Whose name do you know from the board of your own bank? Is that one independent?
