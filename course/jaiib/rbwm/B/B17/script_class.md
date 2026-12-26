@@ -1,0 +1,349 @@
+# B17 · "A slip from 1991" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · How bank technology grew in the world and in India; its parts; front, middle and back office; benefits, hurdles; embedded finance, open banking, public digital infrastructure; which bank uses how much; first part of the plan of B17
+- Syllabus: B9.1 to B9.9 and B9.17 (technology in banking, its evolution, India, challenges, benefits).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Venkoba (75, former head cashier). Case: Dindi Commercial Bank, Devarakonda: Akhila, Mr Fredrick.
+- Greeting / goodbye: fresh for B17.
+
+---
+
+## Opening
+
+N001 · Two hundred rupees, in blue ink, on a slip as thin as onion skin. Chethan has put it on the counter of Bhadra Bank, and an old man bends over it with a magnifying glass. That is my handwriting, says Venkoba. He was head cashier here for thirty years. You may touch it, but carefully.
+
+> 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
+
+N002 · You were to say what came first. The cash machine, the credit card, or the internet bank?
+
+> 1 C: "Homework: ATM, credit card, internet banking: first?"
+
+N003 · The credit card. In the fifties, in America, and in India in nineteen eighty.
+
+> 1 C: "CREDIT CARD: 1950s in the world, 1980 in India"
+
+## From the ledger to the screen
+
+N004 · In Venkoba's time, there was a ledger as heavy as a child. Who wanted his balance, waited until one had turned the pages.
+
+> 1 C: "Stage 0: HAND-WRITTEN LEDGERS"
+
+N005 · Then the machines came. First single computers, each for itself.
+
+> 1 C: "1. Single computers, then MAINFRAMES"
+
+N006 · Then the cash machine. For the first time one could get money when the bank was asleep.
+
+> 1 C: "2. ATM: cash outside banking hours"
+
+N007 · Then the clearing by wire. Then the internet bank, and the mobile bank. And now the customer had the machine himself, at home.
+
+> 1 C: "3. ELECTRONIC CLEARING · 4. INTERNET BANKING · 5. MOBILE BANKING: the customer's own device"
+
+N008 · And today machines which learn.
+
+> 1 C: "6. AI-driven platforms"
+
+N009 · What came first, second and third? Mobile banking, cash machine, internet banking?
+
+> 1 C: "Order: mobile banking · ATM · internet banking?" · H: 8 s
+
+N010 · Cash machine, internet banking, mobile banking.
+
+> 1 C: "ATM → internet → mobile"
+
+## In India
+
+N011 · In India it began with a professor. In the eighties a committee under Dr Rangarajan said, the banks need computers.
+
+> 1 C: "DR C. RANGARAJAN COMMITTEE (1984 and 1989): computerisation of banks"
+
+N012 · Not everybody was pleased. Venkoba smiles. We thought it would eat us up.
+
+> 1 C: "Staff were afraid for their jobs"
+
+N013 · First came a machine at the counter which printed the ledger.
+
+> 1 C: "1. ADVANCED LEDGER POSTING MACHINE (ALPM)"
+
+N014 · Then a whole branch ran on computers, but only for itself. Total branch automation.
+
+> 1 C: "2. TOTAL BRANCH AUTOMATION (TBA)"
+
+N015 · And then all branches together. That you have seen, in the smoke.
+
+> 1 C: "3. CORE BANKING (CBS): all branches linked"
+
+N016 · At the same time there grew what all banks share. The code line on the cheque, the network from Hyderabad, NEFT and RTGS, and then the works of N-P-C-I.
+
+> 1 C: "Shared rails: MICR · IDRBT, INFINET, SFMS · RTGS, NEFT, CTS · NPCI: NFS, IMPS, UPI"
+
+N017 · And above it something that belongs to the whole country. Aadhaar, the electronic signature, the folder for documents on the phone, UPI. The India stack.
+
+> 1 C: "INDIA STACK (digital public infrastructure): Aadhaar · e-KYC · e-Sign · DigiLocker · Account Aggregator · UPI"
+
+N018 · With it one opens an account without a sheet of paper.
+
+> 1 C: "Paperless account in minutes"
+
+N019 · Two committees, do not mix them up. One wanted computers in the banks, and the other the institute in Hyderabad. Which name belongs to the computers?
+
+> 1 C: "Computers in banks: Rangarajan or Saraf?" · H: 6 s
+
+N020 · Rangarajan.
+
+> 1 C: "Rangarajan (Saraf = IDRBT)"
+
+## What it is made of
+
+N021 · If you take bank technology apart, three heaps lie on the table.
+
+> 1 C: "Three dimensions"
+
+N022 · What you can kick. The machines.
+
+> 1 C: "1. HARDWARE: machines, data centre"
+
+N023 · What you cannot see. The programs.
+
+> 1 C: "2. SOFTWARE: programs"
+
+N024 · And what joins them. The lines.
+
+> 1 C: "3. COMMUNICATION NETWORKS: lines"
+
+N025 · And over all three someone must watch. Rules, safety, and who is responsible.
+
+> 1 C: "Over all: GOVERNANCE · cyber SECURITY · compliance"
+
+N026 · You can also cut it another way, by the work. In front the customer, with app and counter.
+
+> 1 C: "FRONT OFFICE: customer channels"
+
+N027 · Behind him those who watch the risk.
+
+> 1 C: "MIDDLE OFFICE: risk, analysis"
+
+N028 · And quite at the back, where the books are made to agree.
+
+> 1 C: "BACK OFFICE: processing, reconciliation"
+
+N029 · A colleague compares all night what came in with what was entered. Front, middle or back office?
+
+> 1 C: "Matches entries every night → which office?" · H: 6 s
+
+N030 · Back office.
+
+> 1 C: "Back office"
+
+## What it brings
+
+N031 · Why do all this? Venkoba says, we made mistakes too. Once I looked for four rupees for three days.
+
+> 1 C: "Looking for four rupees, three days"
+
+N032 · Machines make fewer mistakes, they are faster, each payment costs less, and one can tell the customer something at once.
+
+> 1 C: "For the bank: EFFICIENCY · ACCURACY · lower COST · faster CONTACT with customers"
+
+N033 · And for the customer? Any time, any place. And he sees what is happening.
+
+> 1 C: "For the customer: 24 × 7 · quick · TRANSPARENT · wider access"
+
+N034 · A small thing from everyday life. In State Bank of India you put your passbook into a machine, it reads the bars on it, and prints. It is called Swayam.
+
+> 1 C: "SWAYAM: SBI's machine that prints passbooks by BARCODE"
+
+N035 · And what remains for the branch? Less counting of notes, and more talking.
+
+> 1 C: "Branch: from counting cash to ADVICE and relationships"
+
+N036 · But one thing has not changed. A bank deals in information, and it lives on trust.
+
+> 1 C: "Banking = information + TRUST"
+
+N037 · Better accuracy, lower cost, faster contact, more paper. Which one is no benefit?
+
+> 1 C: "Accuracy · lower cost · faster contact · more paper → not a benefit?" · H: 7 s
+
+N038 · More paper.
+
+> 1 C: "More paper"
+
+## What makes it hard
+
+N039 · If it is so good, why has not everyone done it long ago?
+
+> 1 C: "Hurdles"
+
+N040 · Old systems, on which one builds and builds. They cost a lot of money. There are too few people who understand it. And the thieves do not sleep.
+
+> 1 C: "OLD (legacy) systems · high COST · few skilled PEOPLE · CYBER attacks"
+
+N041 · And India is not one country, for a programmer. Many languages, villages without signal, people who have never held such a telephone.
+
+> 1 C: "Digital LITERACY · many LANGUAGES · weak rural NETWORK"
+
+N042 · And then the staff itself. If they do not come along, the best machine stands in the corner.
+
+> 1 C: "CHANGE MANAGEMENT: staff must come along"
+
+N043 · A bank buys a splendid program, but no one in the branches uses it, because nobody explained it. Which hurdle is it?
+
+> 1 C: "Splendid program, nobody uses it → which hurdle?" · H: 6 s
+
+N044 · Change management.
+
+> 1 C: "Change management"
+
+N045 · Not all go at the same pace. The large banks, public and private, are ahead with clouds and learning machines. The small co-operative banks and rural banks follow slowly.
+
+> 1 C: "Ahead: LARGE public and private banks · slower: co-operative banks, RRBs"
+
+N046 · The public banks have the many branches and the Jan Dhan accounts. The new private ones and the small finance banks were born digital.
+
+> 1 C: "Public banks: REACH · new private banks, SFBs: digital-first"
+
+N047 · RBI sets the same floor for all of them. Who watches the technology, how one protects it, how one gives work away.
+
+> 1 C: "RBI's base for all: IT GOVERNANCE · cyber security · outsourcing · digital lending"
+
+## What is coming
+
+N048 · Two new words, then you can put away the magnifying glass.
+
+> 1 C: "Two new words"
+
+N049 · You book a train ticket, and in the same moment you can insure the journey, or pay later. The bank sits inside another app. Embedded finance.
+
+> 1 C: "EMBEDDED FINANCE: loan, payment, insurance INSIDE a non-financial app"
+
+N050 · How does it get in there? Through small doors between the programs. They are called A-P-I, application programming interface.
+
+> 1 C: "APPLICATION PROGRAMMING INTERFACE (API): a door between two programs"
+
+N051 · And if banks open these doors to others, with your permission, that is open banking.
+
+> 1 C: "OPEN BANKING: data and services shared through APIs, with consent"
+
+N052 · So the offer becomes different for each person. It fits like a shirt from the tailor.
+
+> 1 C: "HYPER-PERSONALISATION: an offer for one person"
+
+N053 · A shop for tractors offers the farmer a loan right at the till of its app. What is this called?
+
+> 1 C: "Loan at the till of a tractor app → ?" · H: 6 s
+
+N054 · Embedded finance.
+
+> 1 C: "Embedded finance"
+
+## Devarakonda, Dindi Commercial Bank
+
+N055 · Now some practice. In Devarakonda, Akhila of Dindi Commercial Bank is putting up a small exhibition, seventy years of the bank.
+
+> 1 C: "Case: Dindi Commercial Bank, Devarakonda · Akhila"
+
+N056 · On the table lie a printing ledger machine, a photo of a branch on its own computers, and one of the central data room. In which order does she put the names?
+
+> 1 C: "Q1. Order: CBS · ALPM · TBA?" · H: 9 s
+
+N057 · Ledger machine, branch automation, core banking.
+
+> 1 C: "ALPM → TBA → CBS"
+
+N058 · Mr Fredrick, the manager, hangs up a picture of Dr Rangarajan. What should she write under it?
+
+> 1 C: "Q2. Dr Rangarajan's committee: what for?" · H: 6 s
+
+N059 · Computers for the banks.
+
+> 1 C: "Bank computerisation"
+
+N060 · A visitor asks what the earliest bank technology in the world was, among card, cash machine and internet.
+
+> 1 C: "Q3. Earliest: card, ATM, internet?" · H: 5 s
+
+N061 · The credit card.
+
+> 1 C: "Credit card"
+
+N062 · And an old weaver says, your app speaks only English, and I do not. Which hurdle is that?
+
+> 1 C: "Q4. App only in English → which hurdle?" · H: 7 s
+
+N063 · Many languages.
+
+> 1 C: "Language and digital literacy"
+
+## Five questions, the way they come in the paper
+
+N064 · Five from the paper. One. Which bank has the passbook machine Swayam?
+
+> 1 C: "1. SWAYAM belongs to?" · H: 5 s
+
+N065 · State Bank of India.
+
+> 1 C: "SBI"
+
+N066 · Two. What is the greatest gain of digital banking for the customer?
+
+> 1 C: "2. Greatest gain for the customer?" · H: 6 s
+
+N067 · That it is open day and night.
+
+> 1 C: "24 × 7 convenience"
+
+N068 · Three. When did credit cards come to India?
+
+> 1 C: "3. Credit cards in India?" · H: 5 s
+
+N069 · In nineteen eighty.
+
+> 1 C: "1980"
+
+N070 · Four. What are the three dimensions of bank technology?
+
+> 1 C: "4. Three dimensions?" · H: 8 s
+
+N071 · Hardware, software and networks.
+
+> 1 C: "Hardware · software · networks"
+
+N072 · Five. Whose committee recommended computers for the banks?
+
+> 1 C: "5. Computers: whose committee?" · H: 5 s
+
+N073 · Rangarajan's.
+
+> 1 C: "Rangarajan"
+
+## From memory
+
+N074 · Venkoba puts his glass away, so let us check three things from memory. One. Name three parts of the India stack.
+
+> 1 C: "Memory 1: India Stack, three parts?" · H: 9 s
+
+N075 · For example Aadhaar, DigiLocker, UPI. Two. Who watches the risk, the front, the middle or the back office?
+
+> 1 C: "Memory 2: risk watched by?" · H: 6 s
+
+N076 · The middle office. And the last one. What is the little door between two programs called?
+
+> 1 C: "Memory 3: door between programs?" · H: 6 s
+
+N077 · A-P-I.
+
+> 1 C: "API"
+
+N078 · We thought it would eat us up, says Venkoba once more. And then? It ate the ledger, he says.
+
+> 1 M: centre "B17: how bank technology grew" · "Credit card 1950s / 1980 → ATM → internet → mobile → AI" · "India: Rangarajan, ALPM, TBA, CBS, shared rails, India Stack" · "Hardware, software, networks · front, middle, back" · "Gains: efficient, accurate, cheaper, 24 × 7" · "Hurdles: legacy, cost, people, cyber, literacy" · "Embedded finance, API, open banking"
+
+N079 · Machines that learn, we said. Who first gave this child its name, artificial intelligence?
+
+> 1 C: "Homework: who coined "artificial intelligence"?"
+
+N080 · Chethan sticks the slip from nineteen ninety-one to the back of his phone.
+
+> 1 C: "Next: artificial intelligence in the bank"
