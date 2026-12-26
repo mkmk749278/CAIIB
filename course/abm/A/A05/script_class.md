@@ -117,7 +117,7 @@ N025a · When the data is a plain list, not a table, count a position. Arrange i
 
 > 1 C: "Plain list: Q1 at (n + 1) ÷ 4 · Q3 at 3(n + 1) ÷ 4"
 
-N025b · Here are eleven customer waiting times, already sorted. Two, three, five, six, eight, nine. Then ten, twelve, fifteen, eighteen, twenty. What are the first and third quartiles?
+N025b · Here are eleven customer waiting times, already sorted. First two, three and five. Then six, eight and nine. Then ten, twelve and fifteen. And last eighteen and twenty. What are the first and third quartiles?
 
 
 > 1 B: "2, 3, 5, 6, 8, 9, 10, 12, 15, 18, 20 · n = 11 · Q1 = ? · Q3 = ?" · H: 15 s
