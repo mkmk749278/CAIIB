@@ -250,132 +250,136 @@ N056 · There is the real estate investment trust, R-E-I-T, called a reet. It ow
 
 > 1 C: "REAL ESTATE INVESTMENT TRUST (REIT): owns, lets, shares the RENT"
 
-N057 · Even small investors can join, with little money.
+N057 · Do not mix it up with a real estate fund. The trust owns the buildings itself, and shares the rent. The fund usually only buys shares of property companies.
+
+> 1 C: "REIT: owns buildings, pays out rent · REAL ESTATE FUND: buys shares of property companies"
+
+N058 · Even small investors can join, with little money.
 
 > 1 C: "For SMALL investors, too (asked)"
 
-N058 · It is regulated by SEBI, not by RBI.
+N059 · It is regulated by SEBI, not by RBI.
 
 > 1 C: "Regulator: SEBI"
 
-N059 · By the rules, such a trust has at least two hundred investors and fifty crore rupees, and at least eighty per cent of its money is in property.
+N060 · By the rules, such a trust has at least two hundred investors and fifty crore rupees, and at least eighty per cent of its money is in property.
 
 > 1 C: "At least 200 investors · Rs 50 CRORE · 80 % in real estate"
 
-N060 · Who regulates such a trust, RBI or SEBI?
+N061 · Who regulates such a trust, RBI or SEBI?
 
 > 1 C: "REIT: RBI or SEBI?" · H: 5 s
 
-N061 · SEBI.
+N062 · SEBI.
 
 > 1 C: "SEBI"
 
 ## Mandasa, Mahendratanaya Commercial Bank
 
-N062 · Now some practice. In Mandasa, Tarun of Mahendratanaya Commercial Bank has a list of customers and their wishes.
+N063 · Now some practice. In Mandasa, Tarun of Mahendratanaya Commercial Bank has a list of customers and their wishes.
 
 > 1 C: "Case: Mahendratanaya Commercial Bank, Mandasa · Tarun"
 
-N063 · A coconut trader wants a regular income, and some growth. Which fund suits him?
+N064 · A coconut trader wants a regular income, and some growth. Which fund suits him?
 
 > 1 C: "Q1. Regular income + some growth → ?" · H: 5 s
 
-N064 · A hybrid fund.
+N065 · A hybrid fund.
 
 > 1 C: "Hybrid"
 
-N065 · A young teacher is in the old tax regime. She wants to save tax, and she can leave the money for three years. Which fund suits her?
+N066 · A young teacher is in the old tax regime. She wants to save tax, and she can leave the money for three years. Which fund suits her?
 
 > 1 C: "Q2. Tax saving, 3 years → ?" · H: 5 s
 
-N066 · An Equity Linked Savings Scheme.
+N067 · An Equity Linked Savings Scheme.
 
 > 1 C: "ELSS (old regime)"
 
-N067 · A man has units of a close-ended fund, and he needs money after one year. Where can he sell them?
+N068 · A man has units of a close-ended fund, and he needs money after one year. Where can he sell them?
 
 > 1 C: "Q3. Close-ended, needs money now → ?" · H: 6 s
 
-N068 · On the stock exchange.
+N069 · On the stock exchange.
 
 > 1 C: "Stock exchange"
 
-N069 · And Mrs Pires, the manager, asks for a net asset value. The fund has assets of ninety crore, no debts, and three crore units. What is the answer?
+N070 · And Mrs Pires, the manager, asks for a net asset value. The fund has assets of ninety crore, no debts, and three crore units. What is the answer?
 
 > 1 C: "Q4. 90 crore ÷ 3 crore units → ?" · H: 7 s
 
-N070 · Thirty rupees.
+N071 · Thirty rupees.
 
 > 1 C: "Rs 30"
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. What is the main advantage of a mutual fund over a single share?
+N072 · Five from the paper. One. What is the main advantage of a mutual fund over a single share?
 
 > 1 C: "1. Fund against single shares: main gain?" · H: 6 s
 
-N072 · Diversification.
+N073 · Diversification.
 
 > 1 C: "Diversification"
 
-N073 · Two. When can you buy units of a close-ended fund directly from the fund?
+N074 · Two. When can you buy units of a close-ended fund directly from the fund?
 
 > 1 C: "2. Close-ended: buy from the fund when?" · H: 6 s
 
-N074 · Only at the start, during the new fund offer.
+N075 · Only at the start, during the new fund offer.
 
 > 1 C: "Only during the new fund offer"
 
-N075 · Three. What does S-I-P stand for?
+N076 · Three. What does S-I-P stand for?
 
 > 1 C: "3. SIP?" · H: 6 s
 
-N076 · Systematic investment plan.
+N077 · Systematic investment plan.
 
 > 1 C: "Systematic Investment Plan"
 
-N077 · Four. What is the price of one unit called?
+N078 · Four. What is the price of one unit called?
 
 > 1 C: "4. Price of a unit?" · H: 5 s
 
-N078 · Net asset value.
+N079 · Net asset value.
 
 > 1 C: "NAV"
 
-N079 · Five. Which fund simply copies an index?
+N080 · Five. Which fund simply copies an index?
 
 > 1 C: "5. Copies an index?" · H: 5 s
 
-N080 · An index fund.
+N081 · An index fund.
 
 > 1 C: "Index fund"
 
 ## From memory
 
-N081 · The notes are in the envelope, so let us check three things from memory. One. How do you calculate the net asset value?
+N082 · The notes are in the envelope, so let us check three things from memory. One. How do you calculate the net asset value?
 
 > 1 C: "Memory 1: NAV?" · H: 8 s
 
-N082 · Assets minus what the fund owes, divided by the number of units. Two. For whom is a systematic withdrawal plan useful?
+N083 · Assets minus what the fund owes, divided by the number of units. Two. For whom is a systematic withdrawal plan useful?
 
 > 1 C: "Memory 2: withdrawal plan: for?" · H: 6 s
 
-N083 · For somebody who needs a regular income, like a retired person. And the last one. Which charge has been abolished, the entry load or the exit load?
+N084 · For somebody who needs a regular income, like a retired person. And the last one. Which charge has been abolished, the entry load or the exit load?
 
 > 1 C: "Memory 3: abolished: entry or exit load?" · H: 5 s
 
-N084 · The entry load.
+N085 · The entry load.
 
 > 1 C: "Entry load"
 
-N085 · Shalini has filled in the form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon.
+N086 · Shalini has filled in the form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon.
 
 > 1 M: centre "D03b: mutual funds" · "One pot, spread risk, no guarantee" · "NAV = (assets − debts) ÷ units" · "Open: any day · close-ended: exchange · interval" · "Equity, debt, hybrid, money market, sector, index, ELSS 3 years" · "SIP in, SWP out" · "REIT: SEBI, rent"
 
-N086 · If your money grows by eight per cent a year, asks Mr Hegde, in how many years will it double? You can do that in your head.
+N087 · If your money grows by eight per cent a year, asks Mr Hegde, in how many years will it double? You can do that in your head.
 
 > 1 C: "Homework: 8 % a year: doubled in how many years?"
 
-N087 · The balloon has been bought from the man with the parrot.
+N088 · The balloon has been bought from the man with the parrot.
 
 > 1 C: "Next: old age, wills, and three small rules"

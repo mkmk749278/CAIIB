@@ -70,6 +70,8 @@ A retirement plan, tax advice, a trust, a will, and stock trading. Which one is 
 
 Stock trading.
 
+And what does such a firm offer? Mutual funds, portfolio management, alternative assets, insurance. In one option stood E-P-S. That is only a number, earnings per share, and not a product.
+
 Ordinary banking at the counter for everybody is not wealth management either. That is retail banking.
 
 How does it work in practice? Poornima takes a sheet of paper and writes down six steps, always in the same order.

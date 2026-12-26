@@ -86,7 +86,7 @@ She can start with ten thousand rupees.
 
 And is the interest tax-free, because it comes from the government? Many people think so. But no, it is taxable.
 
-There was once a savings bond of the government with seven point seven five per cent. It was sold from January twenty eighteen to May twenty twenty, and the word taxable was even in its name.
+There was once a savings bond of the government with seven point seven five per cent. It was sold from January twenty eighteen to May twenty twenty, from one thousand rupees upwards, and the word taxable was even in its name.
 
 The savings bond that followed it has a floating rate, a rate that changes.
 

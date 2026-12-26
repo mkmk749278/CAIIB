@@ -218,7 +218,7 @@ N049 · What is the advantage? It costs less to win each customer. And the loan 
 
 > 1 C: "Lower cost per customer · faster loans"
 
-N050 · The bank may be called the preferred financier, and it may keep a counter in the showroom. Both are allowed.
+N050 · The bank may be called the preferred financier, and it may keep a counter in the showroom. It may also lend the dealer money for the cars that he has not sold yet. All of this is allowed.
 
 > 1 C: "Preferred financier, counter in the showroom: valid"
 

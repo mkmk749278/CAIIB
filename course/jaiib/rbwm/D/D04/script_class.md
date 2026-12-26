@@ -44,11 +44,11 @@ N008 · Before you buy anything, look at four things. The return, the risk, the 
 
 > 1 C: "Elements: RETURN · RISK · SAFETY · LIQUIDITY"
 
-N009 · Also think about the time and the tax.
+N009 · Also think about the time and the tax, although the textbook does not count them among the basic elements.
 
 > 1 C: "+ time, tax"
 
-N010 · The options often contain one word that does not belong to these elements. Hedging, for example. It is a tool against risk, and not an element of an investment.
+N010 · The options often contain one word that does not belong to these elements. Hedging, for example. It is a tool against risk, and not an element of an investment. And if hedging is not there, but taxability is, then taxability is the odd one out.
 
 > 1 C: "Odd one out: HEDGING (a tool) · if only risk, return, safety and tax are given: tax"
 

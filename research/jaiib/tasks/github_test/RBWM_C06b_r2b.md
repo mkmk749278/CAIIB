@@ -72,9 +72,9 @@ A code is only paper if nobody checks it. So the board visited branches, and it 
 
 Then it gave each bank a rating. There were four grades: high, above average, average, and below average.
 
-An old question asks, which grade is seventy-five out of a hundred? The answer was above average.
+An old question asks, which grade is seventy-five out of a hundred? The answer was above average. Below sixty was below average, from sixty to seventy-five average, from there to eighty-five above average, and more than that was high.
 
-Another old question asks where most of the points came from. From customer centricity, that is, whether the bank puts the customer first.
+Another old question asks for the points of the five parts. Customer centricity had the most, thirty. That is, whether the bank puts the customer first. Then came transparency with twenty-two and information with twenty, grievance redressal with fifteen, and customer feedback with thirteen.
 
 Today there is no such rating any more. If an option says that the board rates the banks, it speaks of the past.
 
