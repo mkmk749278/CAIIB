@@ -96,7 +96,7 @@ Now all three together. Star ninety-nine hash, one two three pay, U-P-I Lite. Wh
 
 Five thousand, ten thousand, and one thousand.
 
-Rahmath takes a note out of her purse, and then she shows a picture on her phone that looks just like it. This is the digital rupee, she says.
+So we can pay without the internet. Can we also have cash without paper? Rahmath takes a note out of her purse, and then she shows a picture on her phone that looks just like it. This is the digital rupee, she says.
 
 It is not money in a bank account. It is issued by RBI itself, and it is worth the same as cash. Its full name is Central Bank Digital Currency, C-B-D-C.
 
@@ -108,7 +108,7 @@ If I hold a digital rupee, who owes me this money, my bank or RBI? (pause 5 seco
 
 RBI, just as with a note.
 
-Basamma's younger son works in Doha. He goes to a shop there and pays in the money, and half an hour later she collects it in the next town.
+All this was money inside India. And what if it comes from abroad? Basamma's younger son works in Doha. He goes to a shop there and pays in the money, and half an hour later she collects it in the next town.
 
 This is the money transfer service scheme, M-T-S-S. It brings personal money into India, and never out.
 
@@ -180,7 +180,7 @@ Three. How much may be in a U-P-I Lite pocket? (pause 5 seconds)
 
 Five thousand.
 
-Four. What is the base of the digital payments index? (pause 6 seconds)
+Four. What is the base period of the digital payments index? (pause 6 seconds)
 
 March twenty eighteen.
 
