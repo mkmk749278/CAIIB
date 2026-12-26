@@ -1,6 +1,6 @@
 # B09c · "Four bangles" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Gold loans in three steps with sums, gold bonds, loans against shares and for new shares, overdraft and cash credit, other small loans, the choice of the right loan; part of the plan of B09
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B5.8 (other retail loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Loans against securities: RBI rules in force since 1 July 2026.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeda (four bangles), Mr Kulkarni (retired, owns shares). Case: Karumeni Commercial Bank, Sathankulam: Peter, Mrs Fathima.
@@ -60,7 +60,7 @@ N012 · One lakh seventy thousand.
 
 > 1 C: "Rs 1,70,000"
 
-N013 · A jeweller's widow brings gold for ten lakh. How much is it for her?
+N013 · A jeweller's widow brings gold worth ten lakh. How much can she borrow at the most?
 
 > 1 C: "75 % of Rs 10 lakh = ?" · H: 12 s
 
@@ -204,7 +204,7 @@ N046 · A few more are on this shelf. A loan for a fridge, the consumer durable 
 
 > 1 C: "CONSUMER DURABLE loan"
 
-N047 · A loan on a life insurance policy, as long as it has acquired a surrender value.
+N047 · A loan on a life insurance policy, as long as it has built up a surrender value, the cash value you get if you close it early.
 
 > 1 C: "Loan against a LIFE INSURANCE policy"
 
@@ -280,7 +280,7 @@ N064 · A pledge.
 
 > 1 C: "Pledge"
 
-N065 · Two. A gold loan of two lakh. How high may the loan be, in per cent of the value?
+N065 · Two. For a gold loan of two lakh, what is the maximum percentage of the gold's value the bank may lend?
 
 > 1 C: "2. Gold loan Rs 2 lakh: LTV?" · H: 6 s
 

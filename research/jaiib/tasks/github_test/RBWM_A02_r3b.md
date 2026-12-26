@@ -50,7 +50,7 @@ So today we draw two things on this sheet. First, how a bank arranges its people
 
 Before we draw, one word on who decides. The board of the bank looks at three things inside the bank.
 
-What does the bank want to become? Those are the corporate objectives. What does it expect to sell in the next years? Those are the business projections.
+What does the bank want to become? Those are the corporate objectives. What does it expect to sell in the coming years? Those are the business projections.
 
 And how much of its business is retail, how much is companies, how much is farmers? That is the business mix.
 
@@ -182,7 +182,7 @@ A vertical structure is a ladder. The one above gives the order, and the one bel
 
 So look at what the question speaks of. If it speaks of data and products, it is the staircase. If it speaks of authority, it is the structure.
 
-In a small office, five officers have equal rights, and nobody is above the others. What kind of structure is this? (pause 5 seconds)
+In a small office, five officers have equal authority, and nobody is above the others. What kind of structure is this? (pause 5 seconds)
 
 A horizontal one.
 

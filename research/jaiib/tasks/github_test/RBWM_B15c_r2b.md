@@ -76,7 +76,7 @@ The first comes to fifteen lakh, the second to thirteen lakh ten thousand. So th
 
 For a whole bank, the high cost of machines, data centres, security and trained people is the biggest hurdle.
 
-But once the system is running, each further payment costs almost nothing.
+But once the system is up and running, each extra transaction costs almost nothing.
 
 Mr Kiran has another offer. We can run the whole system for you, he says. That is outsourcing. It sounds good, until his company has a fire.
 
@@ -130,7 +130,7 @@ R is recency, when she was here last. F is frequency, how often she comes. And M
 
 Each customer also goes through a life cycle with us. We acquire her, she grows, and we retain her.
 
-An old question put a fourth word beside them, termination. That one is not a stage.
+An old exam question put a fourth word beside them, termination, and that one is not a stage of the customer life cycle.
 
 Girija has a savings account, and now the bank offers her insurance for her shop. You remember what that is called, cross-selling.
 

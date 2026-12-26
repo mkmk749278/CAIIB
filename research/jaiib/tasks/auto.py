@@ -8,7 +8,7 @@ import base64, json, os, re, subprocess, sys, tempfile, time
 from datetime import datetime
 from pathlib import Path
 R = Path(__file__).resolve().parents[3]; D = 'research/jaiib/tasks/github_test'; REPO = 'mkmk749278/caiib'; DRY = '--dry' in sys.argv
-QUIET, KEEP = int(os.environ.get('QUIET', 20)), int(os.environ.get('KEEP', 10))  # minutes without an answer; jobs of one lane in Drive at a time
+QUIET, KEEP = int(os.environ.get('QUIET', 20)), int(os.environ.get('KEEP', 16))  # minutes without an answer; jobs of one lane in Drive at a time
 H = 'gd:_gemini/handoff'; BR = 'gemini/listen-drive'
 def run(*a, ok=False):
     r = subprocess.run(a, capture_output=True, text=True, timeout=240, cwd=R)
@@ -52,7 +52,9 @@ for g in (1, 2):  # 2. a quiet lane goes to Drive
         s = slug(x); n = 1
         while any(f.startswith('from_gemini') for f in drive.get(s, [])): n += 1; s = f'{slug(x)}_T{n}'
         t = (R / D / f'{x}.md').read_text()
+        twin = x[:-1] + 'ab'['a' == x[-1]]; both = twin in jobs[3 - g] and twin not in done  # both listens still open: the pool itself gives them to two Geminis, so nobody needs to refuse
         t, k = re.subn(r'(?m)^Save your answer as .*$', f'Save `from_gemini_{s}` in this folder, then wake Claude.\n\nThis lesson needs two different listeners, and Gemini {3 - g} is the other one. If you are Gemini {3 - g}, do not listen: save only the words `already heard`.', t); assert k == 1, x
+        if both: t = re.sub(r'\n\nThis lesson needs two different listeners, and Gemini \d is the other one\. If you are .*?`already heard`\.', '', t)
         print('SEND ', x)
         if DRY: continue
         with tempfile.NamedTemporaryFile('w', suffix='.md') as f: f.write(t); f.flush(); r = run('python3', 'tools/gemini/handoff.py', 'task', s, 'r1', '--file', f.name, '--pr', '490', ok=True)
