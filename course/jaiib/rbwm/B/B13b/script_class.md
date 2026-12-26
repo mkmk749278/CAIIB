@@ -58,7 +58,7 @@ N011 · No. He only sees her address.
 
 ## Who is in these three seconds?
 
-N012 · Now slowly. The app of Chethan sends the wish.
+N012 · Now slowly. Chethan's app sends the payment request.
 
 > 1 C: "1. PAYER'S app (payment service provider, PSP)"
 
@@ -200,7 +200,7 @@ N045 · If he gets the shares, it goes. If not, it is free again.
 
 > 1 C: "Allotted → debited · not allotted → released"
 
-N046 · Up to five lakh. He needs a Demat account and his PAN for it.
+N046 · Up to five lakh. He needs his PAN and a Demat account to hold the shares.
 
 > 1 C: "Up to Rs 5 LAKH · Demat account + PAN"
 
@@ -264,7 +264,7 @@ N060 · But by S-M-S, or by a telephone call, only five thousand.
 
 > 1 C: "By SMS or phone call (IVR): Rs 5,000"
 
-N061 · Must the receiver be registered for mobile banking? No, not any more. And at a cash machine or on the computer, you need not be either.
+N061 · Must the receiver be registered for mobile banking? No, not any more. And if you send from an ATM or a computer, you do not need mobile banking registration either.
 
 > 1 C: "Mobile banking registration NOT needed for account + IFSC, ATM, internet"
 
@@ -282,7 +282,7 @@ N064 · Once it did not call out. Forty rupees was gone from Chethan's account, 
 
 > 1 C: "Debited, not received"
 
-N065 · With IMPS and U-P-I between people, it must come back within one day after the day itself.
+N065 · With IMPS and U-P-I between people, the money must come back by the next day, within T plus one day.
 
 > 1 C: "Failed IMPS: back within T + 1 DAY"
 

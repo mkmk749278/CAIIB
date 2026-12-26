@@ -28,7 +28,7 @@ N004 · There are two, and both belong to RBI. One is a bus, and one is a taxi.
 
 ## The bus
 
-N005 · The bus is called NEFT. National electronic funds transfer. Asked twenty-one times, already for its name.
+N005 · The bus is called NEFT, National Electronic Funds Transfer. It has been asked twenty-one times just for its full form.
 
 > 1 C: "NEFT = NATIONAL ELECTRONIC FUNDS TRANSFER · owned and operated by RBI (asked 21 times)"
 
@@ -116,7 +116,7 @@ N025 · At the counter it costs a little. From two and a half rupees for small s
 
 > 1 C: "At the branch: at most Rs 2.50 (to 10,000) · 5 (to 1 lakh) · 15 (to 2 lakh) · 25 (above 2 lakh) + tax"
 
-N026 · Who receives money, never pays.
+N026 · The person who receives money never pays a charge.
 
 > 1 C: "INWARD: always free"
 
@@ -206,7 +206,7 @@ N046 · But a taxi does not go for four hundred rupees. The smallest amount is t
 
 > 1 C: "MINIMUM: Rs 2 LAKH"
 
-N047 · And upwards? No limit.
+N047 · And is there an upper limit? No limit.
 
 > 1 C: "NO MAXIMUM"
 
@@ -244,7 +244,7 @@ N055 · For the taxi, twenty-two characters. For the bus, sixteen.
 
 > 1 C: "RTGS: 22 characters · NEFT: 16"
 
-N056 · In the long one you can even read which bank it was, and on what day.
+N056 · In the twenty-two-character RTGS number, you can even read which bank it was and on what day.
 
 > 1 C: "RTGS UTR: bank · date · serial number"
 
