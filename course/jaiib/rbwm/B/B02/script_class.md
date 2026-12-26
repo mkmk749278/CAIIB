@@ -1,6 +1,6 @@
 # B02 · "A bar of soap" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · What a product is; Levitt's four levels, Kotler's three; the product life cycle; break-even point with sums
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 33 of 33 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.1, B2.2 (product concepts; product life cycle).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zeenath (sells soap she makes at home). Case: Chandragiri Commercial Bank, Kasaragod: Althaf, Mrs Menon.

@@ -1,6 +1,6 @@
 # A02b · "One mill, twenty weavers" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Retail beside corporate and investment banking; how a retail loan is made in a hub; services without lending; when a borrower pays late; steps 3 to 5 of the plan of A02
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A3.1, A3.2 (applying retail banking concepts; retail and corporate banking compared).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Patil (textile mill owner), Shankrappa (weaver). Case: Dandavathi Commercial Bank, Soraba: Rukmini, Mr Quadri.

@@ -1,6 +1,6 @@
 # B06 · "The biscuit tin at home" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Savings accounts: why, who may have one, how the interest works, CASA ratio; basic savings account, small account, Jan Dhan account; part of the plan of B06
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B4.11, B4.12, B4.14 to B4.16 (savings account: features, opening, interest, basic and small accounts).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Yellamma (cleans houses, keeps her money in a tin). Case: Manimala Commercial Bank, Mallappally: Shanthi, Mr Thomas.

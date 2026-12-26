@@ -1,6 +1,6 @@
 # B08c · "A house for the driver" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Pradhan Mantri Awas Yojana: city and village, income groups, interest subsidy today and in the old scheme, who is a family, who lends, National Housing Bank; part of the plan of B08
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B5.2 (Pradhan Mantri Awas Yojana).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". PMAY-U 2.0, in force since 1 September 2024; old PMAY 1.0 figures only as traps.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Iqbal (the bank's driver), his wife Noorjahan. Case: Chittar Commercial Bank, Courtallam: Selvam, Mrs Rosy.

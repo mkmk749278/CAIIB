@@ -1,6 +1,6 @@
 # B09 · "The red car" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Car loans: on-road price, margin, hypothecation, insurance, time, no pause, new and used, dealers, with sums; personal loans: unsecured, rate, paying out; part of the plan of B09
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 9 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B5.5, B5.6 (auto loans; personal loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Kavya (nurse, wants a car), Mahadeva (needs money for a wedding). Case: Manimuthar Commercial Bank, Ambasamudram: Kumaran, Mrs Devaki.

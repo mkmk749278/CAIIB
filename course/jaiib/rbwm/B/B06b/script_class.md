@@ -1,6 +1,6 @@
 # B06b · "A signature with the foot" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Minors, visually impaired customers, illiterate customers, customers who cannot sign, third gender, old and sick people; part of the plan of B06
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B4.13 (savings accounts of special types of customers).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Minor accounts: rules in force since 1 July 2025.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Roopa (11), Venkatesh (blind music teacher), Mallesh (lost both hands), Akkavva (cannot read). Case: Achankovil Commercial Bank, Konni: Bindu, Mr Rajan.
@@ -154,188 +154,192 @@ N034 · She puts her thumb print instead of a signature. We need her photograph,
 
 > 1 C: "ILLITERATE customer: THUMB IMPRESSION + PHOTOGRAPH"
 
-N035 · If she takes a loan, somebody must explain the paper to her. And there must be a witness who does not belong to our bank.
+N035 · Does she get a cheque book like Venkatesh? Usually not, because anybody could fill in a cheque that she cannot read. The bank decides this by its own policy.
+
+> 1 C: "Illiterate: cheque book generally NOT given (bank's policy) · blind customer: ALWAYS offered"
+
+N036 · If she takes a loan, somebody must explain the paper to her. And there must be a witness who does not belong to our bank.
 
 > 1 C: "LOAN to an illiterate person: explained before a WITNESS who is NOT a bank employee"
 
-N036 · Why not one of us? Because if there is a quarrel later, he would be on our side.
+N037 · Why not one of us? Because if there is a quarrel later, he would be on our side.
 
 > 1 C: "Independent witness"
 
-N037 · Venkatesh and Akkavva both take a small loan. For whom is an outside witness necessary?
+N038 · Venkatesh and Akkavva both take a small loan. For whom is an outside witness necessary?
 
 > 1 C: "Venkatesh (blind) · Akkavva (illiterate) → outside witness for whom?" · H: 7 s
 
-N038 · For Akkavva.
+N039 · For Akkavva.
 
 > 1 C: "Illiterate borrower"
 
 ## Mallesh signs in his own way
 
-N039 · Shortly after twelve a man comes in, and Chethan does not know where to look. He has lost both his hands in the mill.
+N040 · Shortly after twelve a man comes in, and Chethan does not know where to look. He has lost both his hands in the mill.
 
 > 1 C: "Mallesh lost both hands in an accident"
 
-N040 · Look at my face, says Mallesh, and give me the form. He puts it on the floor, takes off his sandal, and dips his big toe into the ink.
+N041 · Look at my face, says Mallesh, and give me the form. He puts it on the floor, takes off his sandal, and dips his big toe into the ink.
 
 > 1 C: "His toe"
 
-N041 · That is a valid signature. Any mark counts, if his body has touched the paper.
+N042 · That is a valid signature. Any mark counts, if his body has touched the paper.
 
 > 1 C: "TOE IMPRESSION or any MARK with physical contact = VALID"
 
-N042 · The Supreme Court has explained it like that, long ago.
+N043 · The Supreme Court has explained it like that, long ago.
 
 > 1 C: "Mark = by physical contact of the person"
 
-N043 · Two independent witnesses must know him and confirm it. One of them must be an officer of the bank.
+N044 · Two independent witnesses must know him and confirm it. One of them must be an officer of the bank.
 
 > 1 C: "TWO independent WITNESSES, one a responsible BANK OFFICIAL"
 
-N044 · It is the same with old and sick people who cannot sign any more.
+N045 · It is the same with old and sick people who cannot sign any more.
 
 > 1 C: "Also for OLD, SICK, INCAPACITATED customers"
 
-N045 · And if somebody can come neither with hand nor foot? Then the bank sends somebody to the bedside. The rule is the same.
+N046 · And if somebody can come neither with hand nor foot? Then the bank sends somebody to the bedside. The rule is the same.
 
 > 1 C: "Cannot come → officer visits"
 
-N046 · An old man in hospital can only put his thumb. Two nurses who know him will sign as witnesses. Is that enough?
+N047 · An old man in hospital can only put his thumb. Two nurses who know him will sign as witnesses. Is that enough?
 
 > 1 C: "Thumb print + two nurses → enough?" · H: 8 s
 
-N047 · No. One of the two must be an officer of the bank.
+N048 · No. One of the two must be an officer of the bank.
 
 > 1 C: "One witness = bank official"
 
 ## One more box in the form
 
-N048 · In the afternoon Chethan looks for a pen. In front of him stands Kaveri, in a green sari, and the form has two boxes, man and woman. Neither is right for me, she says.
+N049 · In the afternoon Chethan looks for a pen. In front of him stands Kaveri, in a green sari, and the form has two boxes, man and woman. Neither is right for me, she says.
 
 > 1 C: "Two boxes in the form"
 
-N049 · Rahmath brings the new form. It has three. The Supreme Court has recognised the third gender, and RBI says, all forms must show it.
+N050 · Rahmath brings the new form. It has three. The Supreme Court has recognised the third gender, and RBI says, all forms must show it.
 
 > 1 C: "THIRD GENDER: in ALL forms of the bank (Supreme Court → RBI)"
 
-N050 · Not only in the form for an account, but in every form where the bank asks for it.
+N051 · Not only in the form for an account, but in every form where the bank asks for it.
 
 > 1 C: "Wherever gender is asked"
 
-N051 · May a bank leave the third box out, if nobody in the town has asked for it?
+N052 · May a bank leave the third box out, if nobody in the town has asked for it?
 
 > 1 C: "No request so far → leave the box out?" · H: 5 s
 
-N052 · No. It must be there.
+N053 · No. It must be there.
 
 > 1 C: "Mandatory"
 
 ## Konni, Achankovil Commercial Bank
 
-N053 · Now some practice. Another high chair, in the forest town of Konni. There Bindu works for Achankovil Commercial Bank.
+N054 · Now some practice. Another high chair, in the forest town of Konni. There Bindu works for Achankovil Commercial Bank.
 
 > 1 C: "Case: Achankovil Commercial Bank, Konni · Bindu"
 
-N054 · A boy of ten wants to run his account alone, and also wants a debit card. What may Bindu do?
+N055 · A boy of ten wants to run his account alone, and also wants a debit card. What may Bindu do?
 
 > 1 C: "Q1. Boy of 10: alone, with a debit card → ?" · H: 8 s
 
-N055 · Both, if her bank's policy allows the card.
+N056 · Both, if her bank's policy allows the card.
 
 > 1 C: "Allowed, as per bank policy"
 
-N056 · Because of a school trip he wants to draw two hundred more than he has. What does she say?
+N057 · Because of a school trip he wants to draw two hundred more than he has. What does she say?
 
 > 1 C: "Q2. Rs 200 more than the balance → ?" · H: 5 s
 
-N057 · No. A minor's account may not be overdrawn.
+N058 · No. A minor's account may not be overdrawn.
 
 > 1 C: "No overdraft"
 
-N058 · Mr Rajan, the manager, wants a witness each time a blind lawyer opens the app at the counter. What is wrong?
+N059 · Mr Rajan, the manager, wants a witness each time a blind lawyer opens the app at the counter. What is wrong?
 
 > 1 C: "Q3. Witness for a blind lawyer's app → ?" · H: 7 s
 
-N059 · He needs none. Being blind does not mean being unable to read.
+N060 · He needs none. Being blind does not mean being unable to read.
 
 > 1 C: "No witness needed"
 
-N060 · A wood worker without hands signs with a pen in his mouth. Is this valid?
+N061 · A wood worker without hands signs with a pen in his mouth. Is this valid?
 
 > 1 C: "Q4. Pen held in the mouth → valid?" · H: 7 s
 
-N061 · Yes. He is in contact with the paper through the pen. Two witnesses confirm it.
+N062 · Yes. He is in contact with the paper through the pen. Two witnesses confirm it.
 
 > 1 C: "Mark by physical contact + 2 witnesses"
 
 ## Five questions, the way they come in the paper
 
-N062 · Five from the paper. One. From which age on may a minor run an account alone?
+N063 · Five from the paper. One. From which age on may a minor run an account alone?
 
 > 1 C: "1. Minor alone: from age?" · H: 5 s
 
-N063 · From ten.
+N064 · From ten.
 
 > 1 C: "10"
 
-N064 · Two. A minor's account, and an overdraft. Is it allowed with the guardian's consent?
+N065 · Two. A minor's account, and an overdraft. Is it allowed with the guardian's consent?
 
 > 1 C: "2. Overdraft with guardian's consent?" · H: 5 s
 
-N065 · No, never.
+N066 · No, never.
 
 > 1 C: "No"
 
-N066 · Three. May third-party cheques be given to a blind customer?
+N067 · Three. May third-party cheques be given to a blind customer?
 
 > 1 C: "3. Blind: third-party cheques?" · H: 5 s
 
-N067 · Yes.
+N068 · Yes.
 
 > 1 C: "Yes"
 
-N068 · Four. A loan to somebody who cannot read. May the bank's own clerk be the witness?
+N069 · Four. A loan to somebody who cannot read. May the bank's own clerk be the witness?
 
 > 1 C: "4. Illiterate borrower: bank clerk as witness?" · H: 6 s
 
-N069 · No.
+N070 · No.
 
 > 1 C: "No"
 
-N070 · Five. A customer has lost both hands. With what can he sign?
+N071 · Five. A customer has lost both hands. With what can he sign?
 
 > 1 C: "5. No hands: signs with?" · H: 5 s
 
-N071 · With his toe, or any other mark.
+N072 · With his toe, or any other mark.
 
 > 1 C: "Toe impression or any mark"
 
 ## From memory
 
-N072 · The high chair is empty, so let us check three things from memory. One. What does a bank need when a child turns eighteen?
+N073 · The high chair is empty, so let us check three things from memory. One. What does a bank need when a child turns eighteen?
 
 > 1 C: "Memory 1: at 18, the bank needs?" · H: 10 s
 
-N073 · A new signature, a new photograph, and new instructions. Two. Can the mother be the guardian if the father is alive?
+N074 · A new signature, a new photograph, and new instructions. Two. Can the mother be the guardian if the father is alive?
 
 > 1 C: "Memory 2: mother as guardian, father alive?" · H: 5 s
 
-N074 · Yes. And the last one. How many witnesses are needed for a toe print?
+N075 · Yes. And the last one. How many witnesses are needed for a toe print?
 
 > 1 C: "Memory 3: toe impression: witnesses?" · H: 5 s
 
-N075 · Two.
+N076 · Two.
 
 > 1 C: "2, one a bank official"
 
-N076 · Roopa has got her passbook. She has drawn a small elephant on the cover. The manager says, that is actually not allowed. And then she asks if she could have one too.
+N077 · Roopa has got her passbook. She has drawn a small elephant on the cover. The manager says, that is actually not allowed. And then she asks if she could have one too.
 
 > 1 M: centre "B06b: special customers" · "Minor: any age with guardian or mother · from 10 alone · never an overdraft · at 18 new signature, photo" · "Blind ≠ illiterate: all services, no outside witness; cash before a second employee" · "Illiterate: thumb + photo · loan: outside witness" · "No hands: toe or any mark, 2 witnesses, one bank official" · "Third gender in all forms"
 
-N077 · Now the older question is due, the account that has been sleeping for eleven years. Where is that money? Next time we wake it up.
+N078 · Now the older question is due, the account that has been sleeping for eleven years. Where is that money? Next time we wake it up.
 
 > 1 C: "Homework: asleep for 11 years: where is the money?"
 
-N078 · In the evening, there is ink on the floor, and the print of a big toe. Lokesh, our cashier, does not wipe it off.
+N079 · In the evening, there is ink on the floor, and the print of a big toe. Lokesh, our cashier, does not wipe it off.
 
 > 1 C: "Next: the sleeping account"

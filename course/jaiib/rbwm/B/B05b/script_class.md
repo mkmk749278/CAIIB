@@ -1,6 +1,6 @@
 # B05b · "Six papers" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · KYC: why, the four pillars, six officially valid documents, what is not one, address proof, risk groups and 2 / 8 / 10 years, central registry, video KYC, refusal; part of the plan of B05
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B4.7 (KYC and account opening).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Manjula (nurse, new in town), a man with a gold watch. Case: Mangalam Commercial Bank, Vaikom: Rafeeq, Mrs Das.
@@ -154,7 +154,7 @@ N034 · No. It is more than two months old.
 
 ## How dangerous are you?
 
-N035 · Now the account is open, and nobody sees it, but on the screen we make a small mark. Low, medium, or high.
+N035 · Now the account is open, and nobody sees it, but on the screen we make a small mark, her risk category. Low, medium, or high.
 
 > 1 C: "RISK CATEGORY: LOW · MEDIUM · HIGH"
 
@@ -232,184 +232,192 @@ N053 · CERSAI.
 
 > 1 C: "CERSAI"
 
-N054 · And within our own bank it is easier still. If she opens a second account here, or moves to another branch, we need nothing new.
+N054 · And when her K-Y-C number goes to the credit bureau too, nobody mixes her up with another Manjula.
+
+> 1 C: "CKYC number to credit bureaus: fewer mix-ups"
+
+N055 · And within our own bank it is easier still. If she opens a second account here, or moves to another branch, we need nothing new.
 
 > 1 C: "Second account or transfer in the SAME bank → no fresh KYC"
 
-N055 · Unless it was just time for the new check anyway.
+N056 · Unless it was just time for the new check anyway.
 
 > 1 C: "Unless updation is already due"
 
 ## Without a visit
 
-N056 · Her sister works in Kuwait on a ship and cannot come. For her there is the video.
+N057 · Her sister works in Kuwait on a ship and cannot come. For her there is the video.
 
 > 1 C: "VIDEO KYC (V-CIP)"
 
-N057 · An officer of the bank sees her live, she shows her papers, and she agrees to it. It counts as much as a visit here.
+N058 · An officer of the bank sees her live, she shows her papers, and she agrees to it. It counts as much as a visit here.
 
 > 1 C: "Live video with a bank officer · consent · EQUAL to face-to-face"
 
-N058 · Everything is recorded, with date and place, so that it can be checked later. That is an audit trail.
+N059 · Everything is recorded, with date and place, so that it can be checked later. That is an audit trail.
 
 > 1 C: "AUDIT TRAIL is REQUIRED · checked by a second person"
 
-N059 · An exam question once claimed that an audit trail is not necessary for video K-Y-C. That is wrong.
+N060 · An exam question once claimed that an audit trail is not necessary for video K-Y-C. That is wrong.
 
 > 1 C: ""No audit trail needed" ✗"
 
-N060 · May we give this work to another company? Its people may carry papers. But the decision, is this customer all right, stays with us.
+N061 · And the account itself? In many banks, the branch only scans the papers. One central office checks them, opens the account, and sends out the passbook and the cheque book. If the customer agrees, it can also take her details electronically from the Aadhaar system.
+
+> 1 C: "CENTRALISED account opening: up to passbook and cheque book · Aadhaar e-KYC with consent"
+
+N062 · May we give this work to another company? Its people may carry papers. But the decision, is this customer all right, stays with us.
 
 > 1 C: "DECISION on KYC may NOT be outsourced"
 
-N061 · A software company offers to check the faces and decide who gets accepted. What must the bank answer?
+N063 · A software company offers to check the faces and decide who gets accepted. What must the bank answer?
 
 > 1 C: "Outside company decides who is accepted → ?" · H: 6 s
 
-N062 · No. The bank itself must decide.
+N064 · No. The bank itself must decide.
 
 > 1 C: "Bank decides"
 
 ## The man with the gold watch
 
-N063 · At a quarter to four, a man with a heavy watch sits down. An account, quickly please, and in the name of my dog. No, he says, only a joke. In the name of a friend.
+N065 · At a quarter to four, a man with a heavy watch sits down. An account, quickly please, and in the name of my dog. No, he says, only a joke. In the name of a friend.
 
 > 1 C: "An account in somebody else's name"
 
-N064 · An account in a false name, or for somebody who does not know of it, is called benami, and it is forbidden.
+N066 · An account in a false name, or for somebody who does not know of it, is called benami, and it is forbidden.
 
 > 1 C: "ANONYMOUS, FICTITIOUS or BENAMI name ✗"
 
-N065 · Chethan asks for his papers. Why do you want to know so much, says the man. Either you open it, or I go.
+N067 · Chethan asks for his papers. Why do you want to know so much, says the man. Either you open it, or I go.
 
 > 1 C: "He does not cooperate"
 
-N066 · Then he must go. If somebody refuses to cooperate with KYC, we do not open the account.
+N068 · Then he must go. If somebody refuses to cooperate with KYC, we do not open the account.
 
 > 1 C: "No cooperation → do NOT OPEN (or close) the account"
 
-N067 · And when he is outside, Poornima, our manager, thinks about a report. Such a case may be suspicious.
+N069 · And when he is outside, Poornima, our manager, thinks about a suspicious transaction report. The papers of such a case must not simply be forgotten.
 
 > 1 C: "Consider a SUSPICIOUS TRANSACTION REPORT (STR)"
 
-N068 · Mobile wallets follow the same KYC logic: without full KYC, at most ten thousand rupees may be in it; with full KYC, two lakh.
+N070 · Mobile wallets follow the same KYC logic: without full KYC, at most ten thousand rupees may be in it; with full KYC, two lakh.
 
 > 1 C: "WALLET (prepaid): small, minimum details: Rs 10,000 · FULL KYC: up to Rs 2 lakh"
 
-N069 · An old customer refuses again and again to show his new papers. May the bank just go on as before?
+N071 · An old customer refuses again and again to show his new papers. May the bank just go on as before?
 
 > 1 C: "Old customer refuses updation → go on?" · H: 6 s
 
-N070 · No. It has to stop the relationship in the end.
+N072 · No. It has to stop the relationship in the end.
 
 > 1 C: "Close / discontinue"
 
 ## Vaikom, Mangalam Commercial Bank
 
-N071 · Now some practice. Another desk with nine papers. In Vaikom, Rafeeq opens accounts for Mangalam Commercial Bank.
+N073 · Now some practice. Another desk with nine papers. In Vaikom, Rafeeq opens accounts for Mangalam Commercial Bank.
 
 > 1 C: "Case: Mangalam Commercial Bank, Vaikom · Rafeeq"
 
-N072 · A boatman shows his PAN card and his ration card. Is that enough?
+N074 · A boatman shows his PAN card and his ration card. Is that enough?
 
 > 1 C: "Q1. PAN card + ration card → enough?" · H: 6 s
 
-N073 · No. Neither of them is an officially valid document.
+N075 · No. Neither of them is an officially valid document.
 
 > 1 C: "No OVD"
 
-N074 · Then he takes out the job card from the village, but nobody has signed it. What is missing?
+N076 · Then he takes out the job card from the village, but nobody has signed it. What is missing?
 
 > 1 C: "Q2. Job card without a signature → what is missing?" · H: 7 s
 
-N075 · The signature of an officer of the State Government.
+N077 · The signature of an officer of the State Government.
 
 > 1 C: "State Government officer's signature"
 
-N076 · Mrs Das, the manager, says, bring two old customers who know you. What is wrong with that?
+N078 · Mrs Das, the manager, says, bring two old customers who know you. What is wrong with that?
 
 > 1 C: "Q3. "Bring two old customers" → ?" · H: 6 s
 
-N077 · A bank may not ask for introductions.
+N079 · A bank may not ask for introductions.
 
 > 1 C: "No introduction"
 
-N078 · A customer with medium risk was checked in twenty twenty-one. In which year at the latest is he due again?
+N080 · A customer with medium risk was checked in twenty twenty-one. In which year at the latest is he due again?
 
 > 1 C: "Q4. Medium risk, checked 2021 → due again?" · H: 8 s
 
-N079 · In twenty twenty-nine.
+N081 · In twenty twenty-nine.
 
 > 1 C: "2021 + 8 = 2029"
 
 ## Five questions, the way they come in the paper
 
-N080 · Five from the paper. One. How many officially valid documents are there?
+N082 · Five from the paper. One. How many officially valid documents are there?
 
 > 1 C: "1. How many OVDs?" · H: 4 s
 
-N081 · Six.
+N083 · Six.
 
 > 1 C: "6"
 
-N082 · Two. How old may an electricity bill be?
+N084 · Two. How old may an electricity bill be?
 
 > 1 C: "2. Utility bill: how old?" · H: 5 s
 
-N083 · Not more than two months.
+N085 · Not more than two months.
 
 > 1 C: "2 months"
 
-N084 · Three. After how many years is a customer with high risk checked again?
+N086 · Three. After how many years is a customer with high risk checked again?
 
 > 1 C: "3. High risk: every ?" · H: 5 s
 
-N085 · After two.
+N087 · After two.
 
 > 1 C: "2 years"
 
-N086 · Four. Who operates the central K-Y-C register?
+N088 · Four. Who operates the central K-Y-C register?
 
 > 1 C: "4. CKYCR operated by?" · H: 5 s
 
-N087 · CERSAI.
+N089 · CERSAI.
 
 > 1 C: "CERSAI"
 
-N088 · Five. Does a video K-Y-C need an audit trail?
+N090 · Five. Does a video K-Y-C need an audit trail?
 
 > 1 C: "5. V-CIP: audit trail?" · H: 4 s
 
-N089 · Yes.
+N091 · Yes.
 
 > 1 C: "Yes"
 
 ## From memory
 
-N090 · Nine papers, two piles, so let us check three things from memory. One. Name four of the six documents.
+N092 · Nine papers, two piles, so let us check three things from memory. One. Name four of the six documents.
 
 > 1 C: "Memory 1: four of the six OVDs?" · H: 14 s
 
-N091 · Passport, driving licence, Aadhaar, voter card, job card, letter of the population register. Any four. Two. Within how many days must the bank send the data to the register?
+N093 · Passport, driving licence, Aadhaar, voter card, job card, letter of the population register. Any four. Two. Within how many days must the bank send the data to the register?
 
 > 1 C: "Memory 2: upload within ?" · H: 5 s
 
-N092 · Ten. And the last one. May we tell a customer that he is high risk?
+N094 · Ten. And the last one. May we tell a customer that he is high risk?
 
 > 1 C: "Memory 3: tell him he is high risk?" · H: 5 s
 
-N093 · No. It is confidential.
+N095 · No. It is confidential.
 
 > 1 C: "Confidential"
 
-N094 · Manjula has her account. When she goes, she turns back once more. And who has checked you, she asks? Chethan shows her the badge on his shirt. She reads it twice.
+N096 · Manjula has her account. When she goes, she turns back once more. And who has checked you, she asks? Chethan shows her the badge on his shirt. She reads it twice.
 
 > 1 M: centre "B05b: KYC" · "PMLA 2002 · policy by the board · 4 elements: acceptance, identification, risk, monitoring" · "6 OVDs: passport, licence, Aadhaar, voter ID, NREGA card, NPR letter" · "NOT: PAN, ration card" · "Bill ≤ 2 months · no introduction" · "2 / 8 / 10 years · category secret" · "CKYCR: CERSAI, 10 days" · "Video = equal, audit trail · decision not outsourced" · "No cooperation → no account, think of STR"
 
-N095 · And you, think of this until we meet again. A company comes to the counter. It has no face and no passport. How do you find out who it is?
+N097 · And you, think of this until we meet again. A company comes to the counter. It has no face and no passport. How do you find out who it is?
 
 > 1 C: "Homework: how do you identify a company?"
 
-N096 · The dog of the man with the watch is sitting outside in the car. It has a gold collar.
+N098 · The dog of the man with the watch is sitting outside in the car. It has a gold collar.
 
 > 1 C: "Next: accounts of firms and companies"
