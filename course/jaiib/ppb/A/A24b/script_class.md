@@ -1,6 +1,6 @@
 # A24b · "The Ten-Rupee Letter" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of the Right to Information Act (duties of the office, information officers, request, fee, time)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9 / 9 / 9.5 / 9.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A21.4–A21.7 (public authorities' duties, PIO, request and disposal).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Ningappa (farmer), his son Mahantesh. Case: Musi Commercial Bank, Suryapet: Naveen, Anjamma, Karim, Philomena.
@@ -32,7 +32,7 @@ N005 · First it must keep its papers in order, with a list, so that every file 
 
 > 1 C: "Records CATALOGUED and INDEXED · computerised, networked"
 
-N006 · Then there are seventeen things that it must publish. Who works here, who decides what, what the rules are, whom one can ask.
+N006 · Then there are seventeen things that it must publish. Who works here, who decides what, what the rules are, and whom to contact.
 
 > 1 C: "s. 4(1)(b): 17 categories · organisation, powers, rules, names of information officers"
 
@@ -40,7 +40,7 @@ N007 · For that it had a hundred and twenty days after the Act was made, and ev
 
 > 1 C: "Within 120 DAYS of enactment · updated EVERY YEAR"
 
-N008 · When it makes an important new rule for all, it must lay the facts on the table. And if it decides something about you alone, it must tell you why, and you need not write a letter for that.
+N008 · When it makes an important new rule for all, it must publish the relevant facts. And if it decides something about you alone, it must tell you why, and you need not write a letter for that.
 
 > 1 C: "Policies: publish the relevant FACTS · decisions: give REASONS to the persons affected"
 
@@ -74,7 +74,7 @@ N015 · All of them had to be named within a hundred days. The papers in a hundr
 
 > 1 C: "PIOs designated within 100 DAYS · (disclosure 120 days)"
 
-N016 · Can the officer hide behind a colleague? Suppose he says, I asked him, but he did not send me the file. That does not help. Whoever was asked for help is then treated as if he were the officer himself.
+N016 · Can the officer hide behind a colleague? Suppose he says, I asked him, but he did not send me the file. That does not help. Whoever was asked for help is then treated just like the P-I-O himself.
 
 > 1 C: "Officer asked for assistance = DEEMED PIO"
 
@@ -138,7 +138,7 @@ N030 · If he gave his letter to the assistant, it needs time on the way. So fiv
 
 > 1 C: "Through an APIO: +5 → 35 DAYS"
 
-N031 · Then there is a case in which the paper is about somebody else. The building company, for example, has written on it, confidential.
+N031 · What if the paper is about a third party? The building company, for example, has written on it, confidential.
 
 > 1 C: "Confidential THIRD-PARTY information"
 
@@ -162,7 +162,7 @@ N036 · Ningappa by the first of May. Mahantesh by the sixth of May. And Revamma
 
 > 1 C: "1 May (30) · 6 May (35) · 3 April (48 hours)"
 
-N037 · And if they simply say nothing? In the consumer commission silence meant, your complaint is admitted. Here it is the other way round. Silence means no.
+N037 · And if they simply say nothing? In the consumer commission silence meant, your complaint is admitted. Here it is the other way round. Silence means a refusal.
 
 > 1 C: "No reply in time = DEEMED REFUSAL"
 
@@ -172,7 +172,7 @@ N038 · But he gets something for it. If they are late, then they must give him 
 
 ## Suryapet, Musi Commercial Bank
 
-N039 · Now the other side of the desk, and you decide. We are in Suryapet. Naveen has become the assistant for information at Musi Commercial Bank, and he is a little proud of it.
+N039 · Now the other side of the desk, and you decide. We are in Suryapet. Naveen has become the A-P-I-O at Musi Commercial Bank, and he is a little proud of it.
 
 > 1 C: "Case: Musi Commercial Bank, Suryapet (public sector) · Naveen, APIO"
 

@@ -1,6 +1,6 @@
 # AR · "One Day at the Counter" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Revision of Module A, from its finished classes; every figure taken from them
+- Status: **c1.1 LOCKED (26 Dec 2026)** · revision class, its questions belong to its lessons · last two fresh listeners 9 / 9 / 10 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: A1 to A21 (revision; the points that past papers asked most).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027 · rules as on 31 December 2026".
 - Story: Kadamba Bank, Hosapete, one working day from nine to five: Keerthana, Thimmaiah, Gowri (manager) and the customers of Module A.
@@ -36,7 +36,7 @@ N006 · The first one is Savithramma, she pays in her pension. From now on, who 
 
 > 1 C: "Deposit: debtor? creditor?" · H: 6 s
 
-N007 · The bank is the debtor. She is the creditor. If she takes a loan, it turns round.
+N007 · The bank is the debtor. She is the creditor. If she takes a loan, the roles reverse.
 
 > 1 C: "Deposit: BANK = DEBTOR · loan: bank = creditor"
 
@@ -82,7 +82,7 @@ N017 · The PAN card. It is asked for, but it proves no address.
 
 > 1 C: "PAN is NOT an OVD"
 
-N018 · And one who has no such document at all? He gets a small account. How much may be in it at the most?
+N018 · And one who has no such document at all? He gets a small account. What is the maximum balance allowed in it?
 
 > 1 C: "Small account: maximum balance?" · H: 5 s
 
@@ -136,7 +136,7 @@ N030 · Eleven o'clock. Meghna is eleven, too, and she wants to run her account 
 
 > 1 C: "Age 11, alone → ?" · H: 4 s
 
-N031 · Yes, from ten years on. But it may never go into minus.
+N031 · Yes, from age ten on. But the account may never go into a negative balance.
 
 > 1 C: "From 10 YEARS · never overdrawn"
 
@@ -180,7 +180,7 @@ N041 · By birth, not by a contract. The Karta signs, the eldest adult member, a
 
 > 1 C: "By BIRTH · KARTA, daughter too"
 
-N042 · A company brings two papers. Which one is its constitution, which one are its house rules?
+N042 · A company brings two documents. Which one is its constitution, and which one sets out its house rules?
 
 > 1 C: "Constitution? house rules?" · H: 7 s
 
@@ -250,11 +250,11 @@ N058 · Only the order from the income tax office also takes what comes in later
 
 > 1 C: "TAX attachment: existing AND future credits"
 
-## One o'clock: lunch, and a false note
+## One o'clock: lunch, and a fake note
 
-N059 · One o'clock. The fan turns, the tiffins are open, and Keerthana finds three false notes in one bundle. Must she call the police?
+N059 · One o'clock. The fan turns, the tiffins are open, and Keerthana finds three fake notes in one bundle. Must she call the police?
 
-> 1 C: "3 false notes in one transaction → FIR?" · H: 5 s
+> 1 C: "3 fake notes in one transaction → FIR?" · H: 5 s
 
 N060 · No. Up to four go into the monthly list. From five on there is an F-I-R.
 
@@ -262,7 +262,7 @@ N060 · No. Up to four go into the monthly list. From five on there is an F-I-R.
 
 N061 · Does the customer get them back?
 
-> 1 C: "False note back to the customer?" · H: 4 s
+> 1 C: "Fake note back to the customer?" · H: 4 s
 
 N062 · Never. He gets a receipt.
 
@@ -376,7 +376,7 @@ N088 · The rent goes into N-R-O, the salary into N-R-E.
 
 > 1 C: "NRO: Indian income · NRE: foreign income, tax-free, freely out"
 
-N089 · He fears that the rupee falls. Which account keeps his dollars as dollars?
+N089 · He worries that the rupee might fall. Which account keeps his dollars as dollars?
 
 > 1 C: "No exchange risk → account?" · H: 5 s
 
@@ -404,7 +404,7 @@ N095 · An exporter keeps his dollars in an account here. Which one, and does it
 
 > 1 C: "Exporter's dollar account → name? interest?" · H: 6 s
 
-N096 · E-E-F-C. No interest, and it must be changed by the end of the next month.
+N096 · E-E-F-C. No interest, and the balance must be converted by the end of the next month.
 
 > 1 C: "EEFC: 100 %, no interest, convert by end of next month"
 
@@ -422,7 +422,7 @@ N099 · Four o'clock, and everybody wants to send money. Three lakh to Pune, at 
 
 > 1 C: "RTGS minimum?" · H: 4 s
 
-N100 · Two lakh. Each payment alone.
+N100 · Two lakh. Each payment is settled on its own.
 
 > 1 C: "Rs 2 LAKH, gross, one by one"
 
