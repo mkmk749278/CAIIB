@@ -111,8 +111,11 @@ def boxes():
     out = {}
     for g, c in CFG['geminis'].items():
         if not c.get('box'): continue
-        try: fs = json.loads(rc('lsjson', '--files-only', '--no-mimetype', '--max-age', '2d', f"gd,shared_with_me=true:{c['box']}") or '[]')
-        except RuntimeError: out[g] = None; continue  # not shared yet
+        fs = None
+        for where in ('gd:', 'gd,shared_with_me=true:'):  # in the owner's own Drive (Gemini 1), or shared with the owner by another account (Gemini 2)
+            try: fs = json.loads(rc('lsjson', '--files-only', '--no-mimetype', '--max-age', '2d', where + c['box']) or '[]'); break
+            except RuntimeError: pass
+        if fs is None: out[g] = None; continue  # not there yet
         for f in fs: f['t'] = dt.datetime.fromisoformat(f['ModTime'].replace('Z', '+00:00')).timestamp()
         out[g] = fs
     return out
@@ -262,8 +265,8 @@ Only these jobs are yours. Do them from the top, one at a time.
 
 """
     if st['geminis'].get(g, {}).get('box'):
-        head += f"""**Where Gemini {g} saves:** only in the folder `{CFG['geminis'][g]['box']}` of its own Drive, never in the folder of the request. The file name is `from_gemini_<job name>_<round>`,
-for example `from_gemini_BRBL_LISTEN_D01_r3`. The owner's dispatcher collects it from there. If a save is refused there too, point 4 above holds.
+        head += f"""**Where Gemini {g} saves:** only in the folder `{CFG['geminis'][g]['box']}` at the top of its own My Drive, never in the folder of the request. The file name is `from_gemini_<job name>_<round>`,
+for example `from_gemini_BRBL_LISTEN_D01_r3`. That folder is private: nobody but the owner sees it. The owner's own dispatcher takes the answer from there to the request. If a save is refused there too, point 4 above holds.
 
 """
     return head + ('\n'.join(line(n, k, jobs[k], st['held'][k]) for n, k in enumerate(mine, 1)) or 'Nothing now. Wait for the next email.\n')
