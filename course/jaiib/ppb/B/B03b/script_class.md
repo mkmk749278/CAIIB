@@ -22,7 +22,7 @@ N003 · You were asked where the fifth of the sales comes from. Think of a shop 
 
 > 1 C: "Homework: why one fifth?"
 
-N004 · Then at any moment a quarter of the year's sales is out on the road. One part of that quarter the owner carries himself. The rest is a fifth of the sales, and that is ours.
+N004 · Then at any moment a quarter of the year's sales, twenty-five per cent, is tied up in the business. The owner carries five per cent of the sales himself. The rest is twenty per cent, a fifth of the sales, and that is ours.
 
 > 1 C: "Money turns 4 times a year → needs 25 % of sales = 5 % owner + 20 % bank"
 
@@ -44,7 +44,7 @@ N008 · And we do not take last year's sales. We take what he will sell next yea
 
 > 1 C: "PROJECTED annual turnover"
 
-N009 · Let us do Rudresh. He expects to sell for one crore sixty lakh. What does he need in all?
+N009 · Let us work out Rudresh's limit. He expects to sell for one crore sixty lakh. What does he need in all?
 
 > 1 C: "Turnover Rs 160 lakh × 25 % → need?" · H: 8 s
 
@@ -64,7 +64,7 @@ N013 · Look at the forty now. His eight is a fifth of it, ours is four fifths. 
 
 > 1 C: "Bank: 20 % of SALES = 80 % of the NEED · owner: 5 % of sales = 20 % of the need"
 
-N014 · The trap is to give the whole twenty-five. How much would the bank then give too much to a shop that sells for one crore?
+N014 · The trap is to give the whole twenty-five. A shop sells for one crore. How much extra would the bank then lend by mistake?
 
 > 1 C: "Turnover Rs 100 lakh: 25 % given instead of 20 % → too much by?" · H: 9 s
 
@@ -94,7 +94,7 @@ N020 · Watch the words when they say, sales will be one hundred and twenty-five
 
 > 1 C: ""125 % of this year" = × 1.25"
 
-N021 · This year three crore twenty lakh. Next year one hundred and twenty-five per cent of it. How much do we give at the least?
+N021 · This year's sales are three crore twenty lakh. Next year's will be one hundred and twenty-five per cent of that. The rule sets a minimum. So how much do we give at the least?
 
 > 1 C: "3.20 crore × 1.25 → sales? × 20 % → bank?" · H: 16 s
 
@@ -104,7 +104,7 @@ N022 · Eighty lakh. The sales are four crore, and a fifth of that is ours.
 
 ## What if his own money does not fit?
 
-N023 · Rudresh should bring eight lakh. Keerthana looks into his balance sheet, and there are only six.
+N023 · Rudresh should bring eight lakh of his own money. Keerthana looks into his balance sheet, and he has only six in the business.
 
 > 1 C: "Need: own 8 lakh · actual NWC 6 lakh"
 
@@ -166,7 +166,7 @@ N037 · Thirty-five lakh, for the worst month. The peak decides, not the last mo
 
 > 1 C: "LIMIT = PEAK cumulative cash deficit = Rs 35 lakh"
 
-N038 · Who else is like him? Sugar mills and tea gardens. Builders too, and firms that write software, because their money comes in big pieces.
+N038 · Who else is like him? Sugar mills and tea gardens. Builders too, and software firms, because they are paid in big lumps, and not day by day.
 
 > 1 C: "SUGAR · TEA · COFFEE · CONSTRUCTION · SOFTWARE"
 
@@ -284,7 +284,7 @@ N065 · Eighty per cent.
 
 > 1 C: "80 %"
 
-N066 · Rudresh explains it to the man behind him in the queue. Take what you will sell next year. A quarter of it is on the road. You bring five, they bring twenty. But if you sell only in winter, bring a list, and they look for your worst month.
+N066 · Rudresh explains it to the man behind him in the queue. Take what you will sell next year. A quarter of it is tied up in the business. You bring five, they bring twenty. But if you sell only in winter, bring a list, and they look for your worst month.
 
 > 1 M: centre "B03b: small shops and seasons" · "Nayak / turnover method: MSE, limits to Rs 5 crore" · "Need 25 % of PROJECTED sales = owner 5 % + bank 20 % (bank = 80 % of need)" · "Growth: 120 + 15 % = 138 → 6.90 own, 27.60 bank" · "Own money short: bring it · more: bank gives less" · "Cash budget: seasonal, sugar, tea, builders, software · limit = peak gap"
 

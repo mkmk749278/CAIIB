@@ -22,7 +22,7 @@ N003 · You said his income, and his papers, and maybe his neighbours. All good.
 
 > 1 C: "Homework → CREDIT APPRAISAL: checking the proposal before the yes"
 
-## Four doors
+## Four questions
 
 N004 · A loan goes through four stages. First the application, with his KYC and his credit report. Then the appraisal.
 
@@ -52,7 +52,7 @@ N010 · And can this man in the suit run a factory?
 
 > 1 C: "4. MANAGEMENT competence"
 
-N011 · The machine is good, the figures are good, and he worked nine years in a cup factory. But a new law will forbid such cups in our State next year. Which of the four doors is shut?
+N011 · The machine is good, the figures are good, and he worked nine years in a cup factory. But a new law will forbid such cups in our State next year. Which of Gowri's four questions fails here?
 
 > 1 C: "Good machine, good figures, experienced · cups to be banned next year → which test fails?" · H: 8 s
 
@@ -62,7 +62,7 @@ N012 · The second one. Nobody will be allowed to buy them.
 
 ## The words that begin with C
 
-N013 · You know five words for the borrower himself. Character, capacity, capital, collateral, conditions. Some books make seven out of them.
+N013 · To judge the borrower himself, bankers use the five Cs. Character, capacity, capital, collateral, conditions. Some books make seven Cs out of them.
 
 > 1 C: "5 Cs: character · capacity · capital · collateral · conditions"
 
@@ -146,7 +146,7 @@ N032 · He has brought a balance sheet from his old firm. Keerthana looks for on
 
 > 1 C: "Balance sheet → ratios"
 
-N033 · For that we take what will become money within the year, and divide it by what he must pay within the year. This is the current ratio.
+N033 · For that we take what will become money within the year, his current assets. We divide it by what he must pay within the year, his current liabilities. This is the current ratio.
 
 > 1 C: "CURRENT RATIO = current assets ÷ current liabilities"
 
@@ -174,13 +174,13 @@ N039 · How much has he borrowed for each rupee of his own? That is debt to equi
 
 > 1 C: "DEBT–EQUITY ratio · INTEREST COVERAGE · TOL / TNW"
 
-N040 · And one ratio is only for long loans. The exam loves it so much that it gets a class of its own. D-S-C-R.
+N040 · And one ratio is only for long loans. The Debt Service Coverage Ratio, D-S-C-R. The exam loves it so much that it gets a class of its own.
 
 > 1 C: "DSCR → next class"
 
 ## Is he a good customer as a whole?
 
-N041 · Suppose the cups go well, and we earn little on the loan, but he keeps his salaries with us, and his guarantees, and his foreign bills. Is he a good customer?
+N041 · Now look away from the ratios, at all the business he does with us. Suppose the cups go well, and we earn little on the loan. But his workers have their salary accounts with us, and his guarantees, and his foreign bills. Is he a good customer?
 
 > 1 C: "Small margin on the loan, much other business"
 
@@ -192,7 +192,7 @@ N043 · Then we know what rate we can give him, and what else we can offer him.
 
 > 1 C: "Use: pricing · cross-selling · credit decisions"
 
-N044 · And one thing Gowri never lets go. He offers his uncle's land, worth one crore. Can Keerthana now stop reading his figures?
+N044 · One last rule at Keerthana's desk, and Gowri never bends it. Imtiaz offers his uncle's land as security, worth one crore. Can Keerthana now stop reading his figures?
 
 > 1 C: "Land worth Rs 1 crore offered → skip the appraisal?" · H: 5 s
 
@@ -306,7 +306,7 @@ N070 · Imtiaz repeats it, as if he were the banker. Can I make it, can I sell i
 
 > 1 M: centre "B02b: checking a stranger" · "Stages: application, appraisal, sanction, disbursement, monitoring" · "4 tests: technical, commercial, financial, management" · "7 Cs = 5 + cash flow, creditworthiness · NOT commitment, constitution · CAMPARI" · "4 CICs: CIBIL, Equifax, Experian, CRIF · join all · Rs 10,000 once, Rs 5,000 a year" · "Rating agencies: CRISIL, ICRA, CARE · not IFCI" · "Current ratio 1.33 · cash ratio: cash only" · "CPA: whole customer"
 
-N071 · He passes three of the four doors. The financial door still needs figures. His factory costs fifty-three lakh, and he has thirteen. How do you find out if the cups can carry a loan of forty lakh?
+N071 · Three of Gowri's four questions have a yes. The one about the money still needs figures. His factory costs fifty-three lakh, and he has thirteen. How do you find out if the cups can carry a loan of forty lakh?
 
 > 1 C: "Homework: factory Rs 53 lakh, own money Rs 13 lakh → can the business carry a loan of Rs 40 lakh?"
 
