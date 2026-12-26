@@ -181,7 +181,7 @@ N041 · Now compare that against ninety-nine per cent confidence on the same six
 
 > 1 G: "99% CI = [₹39.84L, ₹50.16L] (width = ₹10.32L) | 90% CI = [₹41.71L, ₹48.29L] (width = ₹6.58L)"
 
-N042 · Before you try one yourself, notice three guardrails Dheeraj writes in red at the bottom of the board.
+N042 · Before you try one yourself, keep three strict guardrails in mind.
 
 > 1 C: "Three Guardrails Card: (1) SE not σ | (2) FPC if n/N > 5% | (3) t-distribution if n < 30 & σ unknown"
 
@@ -295,7 +295,7 @@ N064 · Multiply zero point zero two four by one point nine six to get a Margin 
 
 > 1 G: "95% CI = [59.30%, 68.70%]"
 
-N064s · One quick twist from an older exam paper used forty files where fifteen per cent were defective, and asked for two Standard Errors. The Standard Error of the proportion — square root of zero point one five times zero point eight five divided by forty — is zero point zero five six five, while the Standard Error of the count of defective files is simply forty times that, about two point two six files.
+N064s · One quick twist from an older exam paper used forty files where fifteen per cent were defective, and asked for both Standard Errors—one for the proportion and one for the count. The Standard Error of the proportion — square root of zero point one five times zero point eight five divided by forty — is zero point zero five six five, while the Standard Error of the count of defective files is simply forty times that, about two point two six files.
 
 > 1 B: "n = 40 · p = 0.15 · SE of the share = √(0.15 × 0.85 ÷ 40) = 0.0565 · SD of the count = √(40 × 0.15 × 0.85) = 2.26"
 
@@ -313,7 +313,7 @@ N067 · Rearranging the Margin of Error formula gives sample size equal to the s
 
 > 1 C: "Formula (Mean): n = (Z × σ ÷ E)²"
 
-N068 · On a basic calculator without a squaring key, compute the inside first: press one point nine six, times sixteen, divided by two point five, equals twelve point five four four; then multiply twelve point five four four by itself—press times equals—and you get one hundred and fifty-seven point three five.
+N068 · On a basic calculator without a squaring key, compute the inside first: press one point nine six, times sixteen, divided by two point five, equals twelve point five four four; then multiply twelve point five four four by itself to get one hundred and fifty-seven point three five.
 
 > 1 B: "Keys: 1.96 × 16 ÷ 2.5 = (12.544) → × = → 157.3519"
 
@@ -391,7 +391,7 @@ N083 · Fifty-four plus sixty-six is one hundred and twenty, divided by two give
 
 ## Part 7 · One Quick Card: Type One Error and Type Two Error
 
-N084 · Before we move to our five-question case study, let us put one clean card on the board for two error terms that sit right beside confidence intervals and showed up directly in a past exam.
+N084 · Before we move to our five-question case study, notice how the tail risk outside a confidence interval connects directly to two hypothesis-testing error terms that showed up in a past exam.
 
 > 1 C: "Error Card (2×2): Type I Error (α) vs Type II Error (β)"
 
@@ -403,7 +403,7 @@ N086 · A Type Two error occurs when you fail to reject a null hypothesis that i
 
 > 1 G: "Type II Error (β): Fail to reject a FALSE null hypothesis (Missed Defect)"
 
-N087 · Quick check: if an audit test rejects a true null hypothesis, is that a Type One error or a Type Two error?
+N087 · Quick check with a branch. The starting assumption says, this branch is clean. It really is clean, but the audit team calls it dirty. Is that a Type One error or a Type Two error?
 
 > 1 C: "Rejecting a true null hypothesis = ?" · H: 5 s
 
@@ -411,7 +411,7 @@ N088 · That is a Type One error—rejecting what is true is always Type One.
 
 > 1 B: "Reject true H₀ → Type I Error (α)"
 
-N088a · One final test name to keep ready before our case study: to compare the means of two groups, a t-test or Z-test is enough, while to compare three or more groups at once, such as average deposits across three branches, we use Analysis of Variance, or ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
+N088a · And while we are on hypothesis tests, keep one final test name ready before our case study. To compare the means of two groups, a t-test or Z-test is enough. To compare three or more groups at once, say the average deposits of three branches, we use Analysis of Variance, or ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
 
 
 > 1 C: "ANOVA: 3 or more means at once · F = variation between groups ÷ variation within groups"
@@ -500,7 +500,7 @@ N105 · Let us do a fast three-point closing recall while the board is still fre
 
 N106 · First: name the three two-sided critical Z values for ninety per cent, ninety-five per cent, and ninety-nine per cent confidence, and state what happens to interval width as confidence rises.
 
-> 1 C: "Recall 1: 90% / 95% / 99% Z values + width direction" · H: 8 s
+> 1 C: "Recall 1: 90% / 95% / 99% Z values + width direction" · H: 12 s
 
 N107 · One point six four five for ninety per cent, one point nine six for ninety-five per cent, and two point five eight for ninety-nine percent—and as confidence rises, the interval gets wider while Standard Error stays unchanged.
 

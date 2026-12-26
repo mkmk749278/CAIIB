@@ -71,7 +71,7 @@ N014 · Suppose Dheeraj checks a fixed batch of five independent retail loans, w
 
 N015 · First, what is the probability that exactly two loans out of five default?
 
-> 1 B: "Find P(X = 2) = 5C2 × (0.10)² × (0.90)³" · H: 10 s
+> 1 B: "Find P(X = 2) = 5C2 × (0.10)² × (0.90)³" · H: 25 s
 
 N016 · Step one: compute five C two—five times four divided by two equals ten. Jot down ten.
 
@@ -91,7 +91,7 @@ N019 · Step four: multiply zero point one by zero point seven two nine—your d
 
 N020 · Now watch how fast the complement rule handles the follow-up question often paired with this: what is the probability that at least one loan defaults?
 
-> 1 B: "Find P(X ≥ 1) = 1 − P(X = 0)" · H: 8 s
+> 1 B: "Find P(X ≥ 1) = 1 − P(X = 0)" · H: 15 s
 
 N021 · Instead of adding every positive default count from one up to five separately, compute zero defaults first: five C zero is one and zero point one to the zero is one, so P of zero is simply zero point nine to the fifth power.
 
@@ -107,7 +107,7 @@ N023 · Subtract from one: press one, minus, zero point five nine zero four nine
 
 N024 · One more slice from the same five-loan batch: what is the probability of at most one default, meaning X less than or equal to one?
 
-> 1 B: "Find P(X ≤ 1) = P(0) + P(1)" · H: 8 s
+> 1 B: "Find P(X ≤ 1) = P(0) + P(1)" · H: 20 s
 
 N025 · Never forget zero. At most one always means zero defaults plus one default.
 
@@ -125,7 +125,7 @@ N028 · Now pick up your basic calculator and try a four-loan batch yourself.
 
 > 1 S: "Learner Practice 1: n = 4 loans, p = 0.20, q = 0.80"
 
-N029 · Out of four independent loans, each has a zero point two zero chance of late payment and a zero point eight zero chance of timely payment; pause the video and take a minute to find the probability of zero late loans, exactly one late loan, at least one late loan, and at most one late loan.
+N029 · Out of four independent loans, each has a zero point two zero chance of late payment and a zero point eight zero chance of timely payment. Pause the video for a minute and find four probabilities in order: zero late loans, exactly one, at least one, and at most one.
 
 > 1 B: "Given: n = 4, p = 0.20, q = 0.80 | Find: P(0), P(1), P(≥1), P(≤1)" · H: 15 s
 
@@ -253,7 +253,7 @@ N059 · One quick warning about the letter e in this formula: e is not an error 
 
 > 1 G: "e ≈ 2.718 (mathematical constant, NEVER 'error'!)"
 
-N060 · Usually the exam prints e to the minus lambda right inside the question, and if it ever omits it, you can still compute e to the minus lambda on a basic calculator by dividing one by two point seven one eight multiplied by itself lambda times.
+N060 · Usually the exam prints e to the minus lambda right inside the question. If it is ever missing, multiply two point seven one eight by itself lambda times, jot that down, and divide one by that number.
 
 > 1 B: "If omitted: e to the power −λ = 1 ÷ (2.718 × 2.718 × ... λ times)"
 
@@ -277,7 +277,7 @@ N065 · Finally, for at most two breakdowns, add all three counts—never forget
 
 > 1 G: "P(X ≤ 2) = 0.0498 + 0.1494 + 0.2241 = 0.4233"
 
-N066 · Quick check by factoring out e to the minus three: one, plus three, plus three squared over two — which is four point five — equals eight point five, times zero point zero four nine eight equals zero point four two three three.
+N066 · As a quick check, factor out e to the minus three: add one, plus three, plus three squared over two — which is four point five — to get eight point five, and multiply by zero point zero four nine eight to reach zero point four two three three again.
 
 > 1 B: "Verify: 0.0498 × (1 + 3 + 4.5) = 0.0498 × 8.5 = 0.4233"
 
@@ -385,7 +385,7 @@ N087d · So even the most likely number has only a four per cent chance. In the 
 
 > 1 N: "past option: 0.0398 · choose the nearest"
 
-N087e · And how far can the crowd go on a normal day? For a large lambda, you can also approximate the spread with the bell curve, which we will study in full next class. The standard deviation is the square root of lambda, which is ten, and under that curve ninety-five per cent of days lie within one point nine six times ten, from about eighty to about one hundred twenty visitors.
+N087e · And how far can the crowd go on a normal day? For a large lambda, you can also approximate the spread with the bell curve, which we will study in full next class. The standard deviation is the square root of lambda, which is ten, and under the bell curve ninety-five per cent of days lie within roughly two standard deviations — one point nine six times ten, or about twenty visitors on either side — from around eighty to one hundred twenty visitors.
 
 > 1 B: "95 % range for large λ: λ ± 1.96 × √λ = 100 ± 19.6 → 80.4 to 119.6"
 
@@ -395,11 +395,11 @@ N088 · Past exams also ask how the Binomial and Poisson curves are shaped, star
 
 > 1 C: "Shape Card: Binomial vs Poisson Skewness & Kurtosis"
 
-N089 · For a Binomial distribution, skewness equals q minus p divided by the square root of n times p times q—so when p equals zero point five, q minus p is zero and the Binomial curve is perfectly symmetrical—and kurtosis beta-two equals three, plus the fraction one minus six p q divided by n p q.
+N089 · For a Binomial distribution, skewness is q minus p divided by the square root of n p q — so whenever p equals zero point five, skewness is zero and the curve is perfectly symmetrical. Its kurtosis, written beta-two, is three plus the fraction one minus six p q divided by n p q.
 
 > 1 B: "Binomial: Skewness = (q − p) ÷ √(npq) | Kurtosis β₂ = 3 + (1 − 6pq) ÷ (npq)"
 
-N090 · For a Poisson distribution, skewness equals one divided by the square root of lambda—meaning Poisson is always positively skewed and becomes more symmetrical as lambda grows larger—and kurtosis beta-two equals three plus one divided by lambda.
+N090 · For a Poisson distribution, skewness is one divided by the square root of lambda — so Poisson is always positively skewed and grows more symmetrical as lambda increases. Its kurtosis, beta-two, is simply three plus one divided by lambda.
 
 > 1 B: "Poisson: Skewness = 1 ÷ √λ (always > 0) | Kurtosis β₂ = 3 + (1 ÷ λ)"
 

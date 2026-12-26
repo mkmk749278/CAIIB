@@ -1,6 +1,6 @@
 # A13 · "Money for One Night: Money Market, Deposit Insurance and the Dividend" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9.5/9; r2 Gemini 2 7/7/8/8; r3 Gemini 1 9/8.5/9.5/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 8.5 / 9.5 (r3); every point fixed
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r3: 9 / 8.5 / 9.5 / 9 · Gemini 2 r8: 9 / 8 / 9 / 9; their points mended
 - Syllabus: A3.8, A3.10 — Money market instruments and derivatives; deposit insurance, leverage, dividend.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Seethamma); see `story_A.md`. Case: Jenukal Commercial Bank, Arsikere (Vimala, Suresh).
@@ -59,13 +59,13 @@ N013 · They ask for the figures of both again and again, and the good thing is,
 N014 · Earlier a C-D began at one lakh. And if an option says that commercial paper runs up to three years, it is wrong.
 > 3 C: "Old CD minimum: ₹1 lakh · ✗ CP up to 3 years"
 
-N015 · So who may give out a C-D? The normal banks, the regional rural banks and the small finance banks. And one exception to remember. The big financial institutions, like NABARD, may give out a C-D as well, but a long one. From one year up to three.
+N015 · So who may issue a C-D? The normal banks, the regional rural banks and the small finance banks. And one exception to remember. The big financial institutions, like NABARD, may give out a C-D as well, but a long one. From one year up to three.
 > 3 C: "CD of all-India financial institutions: 1 to 3 YEARS · banks (commercial, RRB, small finance): 7 days to 1 year"
 
 N016 · Now the extra rules, only for commercial paper. It needs a net worth of one hundred crore. And a rating, at least A three. Not triple A. A three is enough.
 > 3 C: "CP: net worth ≥ ₹100 CRORE · minimum rating A3"
 
-N017 · It is issued through an agent, always a bank, the issuing and paying agent. The buyer has to pay within four working days. And individuals together may not buy more than a quarter of it.
+N017 · It is issued through an agent, always a bank, the issuing and paying agent. The buyer has to pay within four working days of the deal. And individuals together may not buy more than a quarter of it.
 > 3 C: "Through an ISSUING AND PAYING AGENT (IPA) · settlement within T+4 · individuals and HUFs together ≤ 25%"
 
 N018 · Now take a guess, because I haven't told you this yet. Vikrant has bought a C-D from us, and wants a loan from us against it. Can he have it?
@@ -80,7 +80,7 @@ N020 · But the bank can buy back its own paper. In the old rules this was forbi
 N021 · And a company that does not pay back its paper? It cannot give out a new one until everything is paid. But the ban ends after six months at the latest, even if the debt is still there.
 > 3 C: "CP default → no new CP / NCD until full repayment or 6 MONTHS from default, whichever is earlier"
 
-N022 · There is a third paper, the debenture of a company. Normally it runs for many years, and belongs to the capital market. But if it runs only from ninety days to a year, it belongs here. And it is secured.
+N022 · There is a third instrument, the short-term debenture of a company. Normally it runs for many years, and belongs to the capital market. But if it runs only from ninety days to a year, it belongs here. And it is secured.
 > 3 C: "NCD, 90 days to 1 year: money market, SECURED · over 1 year: capital market"
 
 N023 · So what is a money market instrument? Everything from call money to commercial paper, if it began with a life of not more than one year. How long it still has to run does not matter.
@@ -143,7 +143,7 @@ N038 · What is not insured? The money of governments, ours and foreign ones. Th
 N039 · So who is this DICGC, the Deposit Insurance and Credit Guarantee Corporation? One paper asked who runs it, and offered the Finance Ministry and the insurance regulator. It is neither. All its shares belong to the RBI, and the chairman of its Board is the Governor or a Deputy Governor.
 > 6 C: "DICGC: statutory corporation (DICGC Act, 1961) · 100% owned by RBI · chair: RBI Governor or a DEPUTY GOVERNOR"
 
-N040 · Its directors are appointed for three years, and may serve six at most. And it keeps three separate pots. One for the insurance, one for credit guarantees, and one general.
+N040 · Its directors are appointed for three years, and may serve six at most. And it keeps three separate funds: one for deposit insurance, one for credit guarantees, and one general fund.
 > 6 C: "Nominated directors: 3 years, max 6 · 3 FUNDS: Deposit Insurance, Credit Guarantee, General · RBI may advance up to ₹5 crore"
 
 N041 · Now to the banks in it. Every new bank must be registered there, and within thirty days it gets the confirmation. If a bank may not take deposits any more, or loses its licence, the registration ends by itself.
@@ -170,7 +170,7 @@ N046 · These ninety have three pieces. The bank makes a list, for that it has f
 N047 · If the RBI is just trying to join the bank with a stronger one, it can take ninety days more. And if the bank recovers before the payment, and may pay everybody again, then the corporation does not have to pay.
 > 7 C: "+ up to 90 days (merger under way) · restrictions lifted before payment → no payment due"
 
-N048 · And if the bank is really closed for good, or merged with another one? Then it goes by months. Three months for the list, and two more for the money.
+N048 · And if the bank is really closed for good, or merged with another one? Then the timeline runs in months: three months for the list, and two more months to pay the depositors.
 > 7 C: "WINDING UP or merger scheme: list within 3 MONTHS + payment within 2 MONTHS"
 
 N049 · The corporation gets this money back from the bank later. Whoever is late with it pays two per cent above the repo rate. So there are two separate penalties—one for paying the premium late, and one for repaying the corporation late. Don't mix them up.
@@ -188,7 +188,7 @@ N051 · By the middle of July. And the money within ninety days, so by the end o
 N052 · Seethamma has gone, and she is content. But Mubina is not. An insurance is good, she says. It is better if we do not need it. So how do you see early that a bank is standing on thin ice?
 > 8 S: Mubina draws a line under the numbers
 
-N053 · You compare the best capital, tier one, with everything that the bank has lent or promised, its total exposure, without any weighting for risk. This is the leverage ratio. The world rules of Basel ask for three per cent. In India, three and a half per cent is enough for a normal bank. For the biggest ones it is four.
+N053 · You compare the best capital, tier one, with everything that the bank has lent or promised, its total exposure, without any weighting for risk. This is the leverage ratio. The world rules of Basel ask for three per cent. In India, three and a half per cent is the minimum for a normal bank. For the biggest ones it is four.
 > 8 C: "LEVERAGE RATIO = TIER 1 capital ÷ total EXPOSURE · India: 3.5% · D-SIBs: 4% · (world minimum 3%)"
 
 N054 · Careful with this word if the question is about an ordinary company. There leverage means something else. You divide all assets by the owners' equity, which is the equity multiplier. Or the debt by the owners' equity. Look at what they give you in the question.

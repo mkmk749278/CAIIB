@@ -52,7 +52,7 @@ N010 · We will use six short symbols today. Do not memorise them now.
 
 > 1 B: Symbol key on board: μ = population mean · σ = population SD · x̄ = sample mean · n = sample size · N = population size · SE = Standard Error
 
-N011 · Mu is the true population mean. Sigma is the population standard deviation. SE is the Standard Error. The others are on the card, and every time one comes up, I will say the plain words beside it.
+N011 · Mu is the true population mean. Sigma is the population standard deviation. SE is the Standard Error. We will meet the remaining three symbols as we go, and every time any symbol comes up, I will say its plain words beside it.
 
 > 1 G: Highlight each symbol as spoken: μ, σ, x̄, n, N, SE
 
@@ -195,7 +195,7 @@ N044a · One more shape of this question. Not above, not below, but between. Tak
 
 > 1 S: the bell, centre 18, marks at 16 and 21, the middle part empty
 
-N044b · The two marks sit on two sides of the centre. So find each side alone. Sixteen is one Standard Error below, area zero point three four one three. Twenty-one is one point five above, area zero point four three three two. Now, do we add them or subtract them?
+N044b · These two values sit on opposite sides of the mean of eighteen lakh. So find each side alone. Sixteen lakh is one Standard Error below the mean, which gives a table area of zero point three four one three. Twenty-one lakh is one point five Standard Errors above the mean, which gives a table area of zero point four three three two. Now, do we add them or subtract them?
 
 
 > 1 B: left slice "0.3413" · 2 B: right slice "0.4332" · 3 C: "Add or subtract?" · H: 6 s
@@ -363,7 +363,7 @@ N081 · On your calculator: press four hundred minus one hundred equals three hu
 
 N082 · Question three: first find the plain infinite-population Standard Error, and then compute the finite-population Standard Error of the sample mean in lakh rupees.
 
-> 1 B: "Case Q3: Find Infinite SE and Finite SE (σ = ₹20L, n = 100, FPC = 0.8671)" · H: 15 s
+> 1 B: "Case Q3: Find Infinite SE and Finite SE (σ = ₹20L, n = 100, FPC = 0.8671)" · H: 22 s
 
 N083 · First, the plain Standard Error: twenty divided by the square root of one hundred is twenty divided by ten, which is exactly two lakh rupees.
 
@@ -427,7 +427,7 @@ N097 · Let us verify the keys together. First, nine hundred divided by six thou
 
 > 1 N: "Check: 900 ÷ 6,250 = 14.4% > 5% ⇒ Use FPC"
 
-N098 · Now press six thousand two hundred fifty minus nine hundred equals five thousand three hundred fifty. Press divided by six thousand two hundred forty-nine equals zero point eight five six one three seven. Press the square root key once: you get zero point nine two five three — or zero point nine two five two if you truncated the fraction at four decimals before taking the root. On your exam screen, pick the closest four-decimal option right there at zero point nine two five.
+N098 · Now press six thousand two hundred fifty minus nine hundred equals five thousand three hundred fifty. Press divided by six thousand two hundred forty-nine equals zero point eight five six one three seven. Press the square root key once: you get zero point nine two five three — or zero point nine two five two if you truncated the fraction at four decimals before taking the root. On your exam screen, pick the closest four-decimal option starting with zero point nine two five.
 
 > 1 B: "Keys: 6250 [−] 900 [=] 5350 [÷] 6249 [=] 0.856137 [√] → 0.9253 (0.9252 if truncated)"
 
@@ -447,7 +447,7 @@ N101 · And since nine out of five thousand is zero point one eight per cent —
 
 N102 · Now set your pen down and say all four rules back to yourself from memory: what happens to single loans versus averages, the size rule for normal versus skewed populations, how the Finite Population Multiplier works, and the two keys required to turn it on.
 
-> 1 C: "8-Second Active Recall: 1. Single vs averages · 2. Normal vs skewed n · 3. FPC action · 4. Two keys" · H: 15 s
+> 1 C: "8-Second Active Recall: 1. Single vs averages · 2. Normal vs skewed n · 3. FPC action · 4. Two keys" · H: 20 s
 
 N103 · Let us check your four rules. One: single loans stay lopsided; only their averages grow a bell. Two: normal parent, any size; skewed parent, thirty or more.
 

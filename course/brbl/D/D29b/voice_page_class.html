@@ -1,0 +1,150 @@
+<title>D29b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D29b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D29b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Hot and cold + First come + When the first one goes to the back + Is it worth enough? + What the two may do + Two pieces, one debt + A charge is less + A godown in Yadgir + The quick round + Two lakh, off the table (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "The grove's already mortgaged? Priyanka looks for the file with cold fingers. Two lakh, to the co-operative bank in Tiptur. From three years ago. Nagaveni had forgotten to say it. Or she hadn't thought that it was important. Now two lenders have a right in the same coconut trees. Who gets his money first? For this there's an old rule. And three cases that cost banks a lot of money. The rule's simple. Whoever was there first. Tiptur's from three years ago, you're from this week. Who's paid first? Tiptur. But what if Tiptur had only a simple paper, never registered, and yours is registered? You. The registered one goes before the unregistered one. But one kind of mortgage needs no registration at all. If Nagaveni had left her title deeds with Tiptur, as security, that's a mortgage by deposit of title deeds. It stays first. And two registered ones? Deed A was signed on the first of March and registered on the twentieth. Deed B was signed on the tenth, and registered on the twelfth. Which of the two comes first? Deed A. The date of signing counts, not the date of registration. Now the three cases. The first is a lie. Nagaveni asked Tiptur, please say nothing about it to the other bank. And when you phoned, they said, no, no, there's nothing. So you lent. Who comes first now? You. Whoever tricks somebody else into lending by fraud or gross carelessness goes to the back. The second case is a running account. Tiptur gives a cash credit on it, and in the deed it says, up to ten lakh. Today only three are used. Then you come and lend five, and Tiptur knows it. Afterwards it lets her draw up to ten. For how much is Tiptur before you? For the whole ten. Because the maximum was written in it. Then the land's sold, for thirteen. What's left for you? Three lakh, of your five. And without a maximum in the deed? Then whatever they lent after your loan, once they knew about your mortgage, would stand behind you. So you write a cash credit deed yourself next week. Which one figure must you not forget in it? The maximum, up to which she may draw. The third case is a clever trick. Three banks have a mortgage on the same grove. The third pays off the first, because it wants to pull its own new loan ahead of the bank in the middle. May it do that? No. That's called tacking, and it's forbidden. Its own loan stays in the third place. But for the old sum that it paid off, it does take the first place. It steps into the shoes of the first bank, for exactly that sum and not a rupee more. You know the word from the guarantee. What's the word? Subrogation. So now you know who's first in the queue. That helps you only if there's enough in the pot. When does the law say that your security is enough? Say the debt is nine lakh. Land counts as sufficient security only if it's worth a third more than the debt. How much is that here? Twelve lakh. And if it's a house? Houses get old, so the law wants more. Half more than the debt. How much is that? Thirteen and a half. And if the value falls below that? Then you ask her for more security. And if she doesn't give any, what can you do, only wait, or sue for the money? Sue for the money. So keep the two margins, land a third more, a building half more. And so that it keeps its value, somebody has to look after it. Nagaveni still lives on the land, and you only hold the mortgage deed. In the exam she's the mortgagor, who gives the mortgage, and the bank's the mortgagee. Who pays the land tax? She does. May she rent out the shed to somebody? Yes, at a proper rent, and without taking money for years in advance. For a building, she can lease it out for at most three years. A storm tears off the roof. She doesn't do anything. You pay for the repair, so that your security isn't washed away. Do you get it back? Yes, on top of the loan. And with interest at nine per cent, if no rate was agreed. And now the other way round. The loan isn't paid, and the bank itself has taken the land with the house. It collects the rents. How careful must it be, as with its own things, or less? As a careful owner would be. It repairs, it pays the taxes, and it keeps clear accounts. And if the bank planted new trees while it held the land? She pays off her loan, and gets the land back. Who do the trees belong to? To her, the mortgagor. And what if the land itself is gone? The Government takes the grove for a road, and pays for it. Where's your security now? In the money that the Government pays. And now suppose there are two properties. She's mortgaged the grove and also a shop to you, both for the same loan. Then she sells the shop to a tailor. The tailor says, first take the money out of the grove, please. May he ask that? Yes. That's called marshalling. And if the two pieces belong to two different people? Say, the grove to Nagaveni and the shop to her brother, and both stand for one debt. Then each of them pays his part, in proportion to the value of his property. That's called contribution. Now, how does a mortgage end well? She has the money, and wants to pay. But the lender says no, or nobody can find him. Where can she put the money? In court. And then the interest stops. To pay it off and get the land back, that's called redeeming. Who else may redeem, besides her? Anyone who holds a right in the property, the guarantor, and any creditor who holds a court judgment against her. And a lender may do it, too. Go back to the three banks in a row. The one in the middle goes to court. It has one bank before it and one behind it. One of them it must pay off, that's redeem. The other one it may shut out for ever, that's foreclose. Which one does it pay off, the older or the younger? The older one, for that one stands before it. And the younger one is shut out, if it doesn't pay. The exam says it in four words, redeem up, foreclose down. There's still another right that someone else can have on a piece of land, and people mix it up with a mortgage. It's called a charge. A seller has one, for example, for the part of the price that wasn't paid. With a charge, no part of the ownership passes to him. He only has a claim that's tied to the land. And if an honest buyer knows nothing about it? Then it doesn't bind him. So a buyer who knew nothing is free of a charge. And of a registered mortgage, is he free of that, too? No. A mortgage holds against everybody. So for a loan you take a mortgage. A case, five marks. In Yadgir, Salma has a godown. Bank A has a mortgage on it from January, maximum fifteen lakh. Bank B lends her six in June. One. In August A lets her draw up to twelve. For how much is A in front? Twelve. Two. It's sold for sixteen. What's left for B? Four lakh. Three. Now suppose A had told B, there's nothing on it. What happens to A? A goes to the back. Four. The debt's twelve lakh, and it's a building. What must it be worth? Eighteen. Five. B repairs the roof for forty thousand. Interest, if nothing was agreed? Nine per cent. Six short ones. One. Registered against unregistered. Who wins? The registered one. Two. Does a registered deed count from its registration? No, from its signing. Three. The buyer of one piece asks, take the other one first. What's that? Marshalling. Four. Jumping over the middle one? Tacking. Not allowed. Five. The margin for land? A third. Six. Can a guarantor redeem? Yes. Nagaveni pays off the two lakh in Tiptur, out of the first oil money. Now you're first, Priyanka. And from today on you look into the register before you lend. Tell me the rule for who's first, and the three cases. Then the two margins, and what marshalling means. Whoever was first, and registered before unregistered. Fraud goes to the back. A written maximum stays in front. And nobody jumps over the middle. A third more for land, a half more for houses: and marshalling means the buyer of one mortgaged piece can ask the lender to recover from the other piece first. And a small task for the way home. How would you find out whether a piece of land in your town's already mortgaged? Think of two places where you'd look. Next time it gets even stranger. There are six kinds of mortgage, says Mr. Sadashiva, and lays six sheets on the table. All of them for the same grove. In one of them the bank eats her coconuts. Priyanka looks up. Eats?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

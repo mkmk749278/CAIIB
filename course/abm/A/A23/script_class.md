@@ -24,7 +24,7 @@ N003 · Now look at Farooq's morning headache. Every weekday at nine thirty he h
 
 > 3 S: Gomti Bank Cash-Packet Demand · 10, 20, 30, or 40 packets/day (random)
 
-N004 · Alka steps over and asks why Dheeraj cannot simply run linear programming like he did last week. Dheeraj shakes his head: linear programming is a deterministic model, meaning every input is fixed and known with certainty, so algebra hands you one exact best answer. Here, customer demand changes by chance every single day; you need a stochastic model, meaning a model where inputs follow probability chances rather than fixed numbers.
+N004 · Alka steps over and asks why Dheeraj cannot simply run linear programming like he did last week. Dheeraj shakes his head: linear programming is a deterministic model, meaning every input is fixed and known with certainty, so algebra hands you one exact best answer. Here, customer demand changes by chance every single day; you need a stochastic model, meaning a model where inputs follow probabilities rather than fixed numbers.
 
 > 4 S: Deterministic Model (fixed inputs → exact optimum, e.g. LP) vs Stochastic Model (random inputs → "what-if" outcomes)
 
@@ -90,7 +90,7 @@ N018 · Now pick up your basic exam calculator and add the five demands: ten, th
 
 N019 · Now it is your turn on the same Lucknow table in front of you. Simulate the next five days using the five random numbers on the board: zero five, eighty-nine, sixty-four, ninety-two, and fifty-eight. Map each number to its packet demand, add the five demands, and divide by five to get your simulated average.
 
-> 19 S: Your Turn (Lucknow Table: 10: 00–19 | 20: 20–54 | 30: 55–84 | 40: 85–99) · RNs: 05, 89, 64, 92, 58 · Find 5-day average · H: 30 s
+> 19 S: Your Turn (Lucknow Table: 10: 00–19 | 20: 20–54 | 30: 55–84 | 40: 85–99) · RNs: 05, 89, 64, 92, 58 · Find 5-day average · H: 40 s
 
 N020 · Let us check every day together. Zero five falls in zero zero to one nine, giving ten packets. Eighty-nine falls in eight five to nine nine, giving forty packets. Sixty-four falls in five five to eight four, giving thirty packets. Ninety-two falls in eight five to nine nine, giving forty packets. Fifty-eight falls in five five to eight four, giving thirty packets.
 
@@ -132,7 +132,7 @@ N028 · No. Simulation does not find the best answer on its own, and papers ask 
 
 > 28 S: TRAP · Simulation ≠ Optimisation · It evaluates the policy you test ("what-if" tool)
 
-N028a · What else goes against it? It takes time, money, and people who know computers. Every run is only an estimate. And if the chances you put in are wrong, the answer is wrong.
+N028a · What else goes against it? It takes time, money, and people who know computers. Every run is only an estimate. And if the probabilities you feed into the table are wrong, the simulated answer will be wrong too.
 
 
 > 1 C: "Limits: needs computer skill · costs time and money · only an estimate · wrong inputs → wrong answer"
@@ -140,7 +140,7 @@ N028a · What else goes against it? It takes time, money, and people who know co
 N028b · A paper may give you three statements. One, it studies a real system through a model. Two, it needs computer knowledge. Three, it imitates the real system. Which are true?
 
 
-> 1 B: "1 studies through a model · 2 needs computer knowledge · 3 imitates the real system" · H: 5 s
+> 1 B: "1 studies through a model · 2 needs computer knowledge · 3 imitates the real system" · H: 8 s
 
 N028c · All three. And if they ask where it is not used, look for the job where a plain formula gives the exact answer, like simple interest. Queues, stock, traffic and weather are all uncertain, so simulation helps there.
 
@@ -155,7 +155,7 @@ N030 · First, every simulation separates controllable inputs, the ones Farooq d
 
 > 30 S: Controllable Inputs (decision levers: servers, stock) vs Uncontrollable Inputs (random demand, weather)
 
-N030a · Before anyone trusts those inputs and the model, two look-alike checks matter in exams. Verification asks: did we build the model correctly, with no mistakes in the program? Validation asks: does it behave like the real branch?
+N030a · Right alongside those inputs, watch out for two look-alike model checks that come up in exams. Verification asks: did we build the model correctly, with no mistakes in the program? Validation asks: does it behave like the real branch?
 
 
 > 1 C: "Verification = model built correctly · Validation = model matches the real world"
@@ -174,7 +174,7 @@ N033 · Time to put all of this to work in a five-question exam-style case at a 
 
 > 33 S: Case · Musi Commercial Bank, Warangal · Stock = 30 cards/day · Profit/sold = ₹80 · Loss/unsold = ₹20
 
-N034 · Over the past fifty working days, daily demand for travel cards across the four rows on the board was twenty cards on fifteen days, thirty cards on twenty days, forty cards on ten days, and fifty cards on five days. That table stays on the board for all five questions, along with the four random numbers for a four-day trial — starting with eighteen and ending with ninety-five.
+N034 · Over the past fifty working days, daily demand for travel cards across the four rows on the board was twenty cards on fifteen days, thirty cards on twenty days, forty cards on ten days, and fifty cards on five days. That table stays on the board for all five questions, along with four random numbers for a four-day trial — starting with eighteen and ending with ninety-five, which I will read out in full when we need them.
 
 > 34 S: Warangal Demand (50 days) · 20: 15d | 30: 20d | 40: 10d | 50: 5d · 4-Day RNs: 18, 74, 42, 95
 
@@ -202,7 +202,7 @@ N040 · Question three. Remember that Warangal stocks exactly thirty cards each 
 
 > 40 S: Q3 · Stock = 30/day · Demands: 20, 40, 30, 50 · Profit ₹80/sold, Loss ₹20/unsold · Find 4-day net profit · H: 25 s
 
-N041 · Go day by day. On day one only twenty are asked for: twenty sold, ten left over. On the other three days demand reaches the stock or passes it, so all thirty are sold. That makes one hundred ten cards sold and ten left. One hundred ten times eighty is eight thousand eight hundred. Ten times twenty is two hundred. The profit is eight thousand six hundred rupees. Whoever answers eight thousand eight hundred forgot the ten cards nobody bought.
+N041 · Go day by day. On day one only twenty are asked for: twenty sold, ten left over. On the other three days, demand reaches or passes thirty, so all thirty cards are sold each day — ninety cards in all. That makes one hundred ten cards sold and ten left. One hundred ten times eighty is eight thousand eight hundred. Ten times twenty is two hundred. The profit is eight thousand six hundred rupees. Whoever answers eight thousand eight hundred forgot the ten cards nobody bought.
 
 > 41 S: Q3 Answer · Sold = 110 (×₹80 = ₹8,800) · Unsold = 10 (×₹20 = ₹200) · Net Profit = ₹8,600
 

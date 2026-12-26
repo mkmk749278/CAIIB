@@ -181,17 +181,17 @@ N040 · Ask this question to separate Sufficiency from Efficiency: Efficiency as
 
 > 1 N: "Separating question: Efficient = smallest variance; Sufficient = uses ALL sample information"
 
-N041 · One more link from the textbooks: when an estimator with the smallest possible variance exists, it is built from a sufficient statistic.
+N041 · One quick exam link to keep in mind: whenever an estimator with the smallest possible variance exists, it is always built from a sufficient statistic.
 
 > 1 N: "Textbook link: Sufficiency powers efficiency"
 
-N042 · Put all four qualities on one clean line: Unbiased aims at the center, Efficient clusters tightest, Consistent shrinks with bigger small n, Sufficient wastes no file.
+N042 · Put all four qualities on one clean line: Unbiased aims at the center, Efficient clusters tightest, Consistent closes in as the sample grows, Sufficient wastes no file.
 
 > 1 G: "Anchor banner: 'Unbiased = center · Efficient = tightest · Consistent = shrinks as n grows · Sufficient = wastes no file'"
 
 N043 · Let us run a two-part conceptual check right now. Part one: as Dheeraj increases his audit sample from twenty files to two thousand files, his sample mean closes in on the true branch mean—which property is that? Part two: between two unbiased estimators of the same parameter, the one with smaller variance is preferred—which property is that?
 
-> 1 C: "the question stays on the board" · H: 7 s
+> 1 C: "the question stays on the board" · H: 10 s
 
 N044 · Part one is Consistency—accuracy improving toward the true parameter as sample size grows large. Part two is Efficiency—smallest variance among unbiased estimators.
 
@@ -207,7 +207,7 @@ N046 · Now let us put the calculator to work on Dheeraj's desk at Gomti Bank.
 
 > 1 M: "Roadmap glow: Part 3 — Computing Point Estimates (x̄, s², s, p̂)"
 
-N047 · Here are Dheeraj's six random vehicle loans on the board, ranging from twenty lakh to thirty-eight lakh rupees.
+N047 · Here are Dheeraj's six random vehicle loans in lakh rupees: twenty, twenty-four, twenty-eight, thirty, thirty-four, and thirty-eight.
 
 > 1 C: "Board table (6 rows): Loan 1: ₹20L | Loan 2: ₹24L | Loan 3: ₹28L | Loan 4: ₹30L | Loan 5: ₹34L | Loan 6: ₹38L"
 
@@ -255,11 +255,11 @@ N058 · Now press the square root key right away on forty-two point eight: you g
 
 > 1 B: "Keys: 42.8 √ (6.542171) → s ≈ ₹6.54 lakh ✓"
 
-N059 · There is a second way to reach two hundred fourteen, and it is only a check. Square the six loans and add them: five thousand two hundred sixty. Then take away six times the mean squared, five thousand forty-six. Two hundred fourteen again.
+N059 · If you want an optional shortcut check, adding the squares of the six loans gives five thousand two hundred sixty, and subtracting six times the mean squared—five thousand forty-six—also gives two hundred fourteen.
 
 > 1 B: "Method 2 Check: Σx² = 400 + 576 + 784 + 900 + 1,156 + 1,444 = 5,260"
 
-N061 · Why does dividing by six go wrong? Check what two hundred fourteen divided by six gives: thirty-five point six seven—much smaller than forty-two point eight. Because a sample's values always huddle slightly closer to their own sample mean than to the true population mean, dividing by small n makes the spread look artificially too small. Remember: divide by n minus one so the spread does not shrink short.
+N061 · Why does dividing by six go wrong? Check what two hundred fourteen divided by six gives: thirty-five point six seven—much smaller than forty-two point eight. Because a sample's values always huddle slightly closer to their own sample mean than to the true population mean, dividing by small n makes the spread look artificially too small. Remember: divide by n minus one so the spread does not come out too small.
 
 > 1 G: "Anchor: 'Divide by n − 1 so the spread does not shrink short' | Biased (÷6) = 35.67 (too small) vs Unbiased (÷5) = 42.80"
 
