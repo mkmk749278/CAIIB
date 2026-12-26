@@ -282,7 +282,7 @@ N064 · C.
 
 ## From memory
 
-N065 · It is quiet again in that office. Four from memory. One. Put them in order, from the first to the last: base rate, external benchmark, prime rate, M-C-L-R.
+N065 · It is quiet again in that office. Four from memory. One. What is the right order, from the first to the last: base rate, external benchmark, prime rate, M-C-L-R?
 
 > 1 C: "Memory 1: order in time?" · H: 9 s
 
