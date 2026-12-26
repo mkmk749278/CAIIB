@@ -1,6 +1,6 @@
 # C17 · "Without a Wedding" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8.5/8.5/8; r2 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8 / 8 / 9 / 8 · Gemini 5 r4: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C5.10, C5.11, C5.13 — Business alliances; managing acquisitions; holding company.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -102,7 +102,7 @@ N026 · To change your own gain. All three have to be a yes.
 N027 · What's the advantage over a merger? The name on the carton stays, the licences stay. Malnad owns seventy per cent, say. What about the other thirty, whose profit is that?
 > 4 C: "Parent owns 70% → 30% of profit belongs to ?" · H: 6 s
 
-N028 · That of the outsiders. In the group accounts it stands separately, as non-controlling interest.
+N028 · That of the outsiders. In the group accounts, it is shown separately as non-controlling interest.
 > 4 C: "NON-CONTROLLING INTEREST ( minority interest )"
 
 N029 · And a firm that owns nothing but shares in other firms, without a factory of its own? Is that an operating company, or a pure holding company?
@@ -114,11 +114,11 @@ N030 · A pure holding company. It only sits on the roof. If it's big, it may ne
 
 ## A little money, a lot of power
 
-N031 · Now a trick which one should have seen once. Kudla's shares are worth sixty crore. A company in the middle buys fifty-one per cent of them. Take the calculator. What does it need?
+N031 · Now let's look at a control trick that every banker should see at least once. Kudla's shares are worth sixty crore. A company in the middle buys fifty-one per cent of them. Take the calculator. What does it need?
 > 5 C: "60 × 51% = ?" · H: 12 s
 
 N032 · Thirty crore sixty. And Nazeer doesn't buy the middle one whole, but again only fifty-one per cent. What does he need?
-> 5 C: "30.60 × 51% = ?" · H: 9 s
+> 5 C: "30.60 × 51% = ?" · H: 13 s
 
 N033 · Fifteen crore sixty-one. With that he commands a firm worth sixty.
 > 5 B: "PYRAMID: ₹15.61 crore controls ₹60 crore"
@@ -183,7 +183,7 @@ N051 · Preservation. Like a jam that one doesn't stir. If one swallowed Kudla w
 N052 · The brand, and the people who make it. So for Kudla, preservation. The other two are quick. If both learn from each other and each keeps its own will, it's symbiosis. And if you only hold it as an investment, it's holding.
 > 6 C: "Need for each other LOW, freedom HIGH = PRESERVATION · both HIGH = SYMBIOSIS · need HIGH, freedom LOW = ABSORPTION · both LOW = HOLDING"
 
-N053 · For two or three years one compares every month what was promised, and what's come. Beside each planned saving stands somebody's name. Why a name?
+N053 · For two or three years one compares every month what was promised, and what's come. Beside each planned saving, somebody's name is written down. Why a name?
 > 6 C: "TRACK SYNERGIES 2 to 3 years, each with a NAMED owner → why?" · H: 6 s
 
 N054 · Because otherwise nobody's responsible.
@@ -198,7 +198,7 @@ N056 · The people, thousands of employees from different houses. And the bad lo
 
 ## Case: Ramtirtha Pumps
 
-N057 · Five marks from Honnavar. Ramtirtha Pumps, under Gulabi, wants to build pumps with a Danish firm. They found a company for it, half and half. At the same time Gulabi buys sixty per cent of a small motor factory, which has two hundred crore of equity. Terence is its founder.
+N057 · Now let's test five marks with a case study from Honnavar. Ramtirtha Pumps, under Gulabi, wants to build pumps with a Danish firm. They found a company for it, half and half. At the same time Gulabi buys sixty per cent of a small motor factory, which has two hundred crore of equity. Terence is its founder.
 > 7 C: "Case · Ramtirtha Pumps · 50 : 50 company with a Danish firm · 60% of a motor factory with equity ₹200 crore · Gulabi, Terence"
 
 N058 · Question one. What's the company with the Danes called?
@@ -207,7 +207,7 @@ N058 · Question one. What's the company with the Danes called?
 N059 · Joint venture.
 > 7 C: "JOINT VENTURE"
 
-N060 · Question two. The right to say no on dividends stands only in the contract between the two, not in the articles. Can Gulabi enforce it against the company?
+N060 · Question two. The right to say no on dividends is written only in the contract between the two, not in the articles. Can Gulabi enforce it against the company?
 > 7 C: "2. Veto only in the shareholders' agreement → binds the company?" · H: 6 s
 
 N061 · No. It has to be in the articles.

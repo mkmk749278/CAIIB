@@ -1,6 +1,6 @@
-# D05 · "Am I Free Now?" · CLASS EDITION (r1, with cue sheet)
+# D05 · "Am I Free Now?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9 / 9 · Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 3 r3: 9 / 9.5 / 9 / 9.5; their points mended
 - Syllabus: D3.6 to D3.10, D3.13, D3.16 — discharge of surety: revocation, death, variance, release of debtor, time, forbearance, release of co-surety, misrepresentation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); cousin Manjunath (he); see `story_D.md` and `D_status.md`.
@@ -18,7 +18,7 @@ N001 · Half a year's rest they gave him, says the barber, and holds the razor s
 N002 · Fifteen minutes later he's at Mr. Sadashiva's table, still with some foam behind his ear. Am I free now?
 > 1 S: a man with shaving foam behind one ear at a coffee table
 
-N003 · The old man asks who promised what to whom. Raghu had promised to stand for a loan with twelve instalments. And now there's another loan, one with a pause in it. Today, what sets a surety free, and what doesn't, although it looks just the same.
+N003 · The old man asks who promised what to whom. Raghu had promised to stand for a loan with twelve instalments. And now there's another loan, one with a pause in it. Today, what legally discharges a surety—sets him free—and what doesn't, even though it looks just the same.
 > 1 C: "what FREES a surety? · what does NOT? · look-alike pairs"
 
 
@@ -30,7 +30,7 @@ N004 · Think of it like this. You stand for a rope that's five metres long. The
 N005 · If the bank changes something in the deal with the debtor, and the surety hasn't agreed, he's free. But only for what comes after that.
 > 2 C: "✓ surety DISCHARGED for transactions AFTER the change ( section 133 )"
 
-N006 · Raghu also stands for Nagaveni's account, up to five lakh. She's drawn four and a half lakh. Then the bank raises the limit to eight, and nobody asks Raghu. For what does he still stand?
+N006 · Raghu also stands for Nagaveni's account, up to five lakh. She's drawn four and a half lakh. Then the bank raises the limit to eight, and nobody asks Raghu. How much is he still liable for?
 > 2 C: "cash credit ₹5 LAKH, drawn ₹4.5 LAKH · bank raises to ₹8 LAKH, Raghu not asked → he stands for ?" · H: 7 s
 
 N007 · For the four and a half that were there before. Not for a rupee that she draws after that.
@@ -81,7 +81,7 @@ N019 · With the court.
 N020 · And now the barber's news. Half a year's rest. Everything hangs on one word. Did the bank promise it to Manjunath? Or did it simply not do anything?
 > 4 C: "did the bank PROMISE time, or only WAIT?"
 
-N021 · In the first case there's an agreement. You needn't pay until November. Raghu wasn't asked. Free or not?
+N021 · In the first case there's an agreement. You don't have to pay until November. Raghu wasn't asked. Free or not?
 > 4 C: "binding PROMISE to give time, or not to sue, surety not asked → ?" · H: 5 s
 
 N022 · Free. Because now he couldn't go to Manjunath himself and say, pay.
@@ -120,7 +120,7 @@ N031 · Sometimes two people stand for one loan. The bank likes the second one, 
 N032 · He stays. Many think that he must be free, because Manjunath's release frees everybody.
 > 5 C: "✗ the other stays liable ( section 138 )"
 
-N033 · Debtor released, surety free. Fellow surety released, surety?
+N033 · Debtor released, surety free. Co-surety released, is the other surety free?
 > 5 C: "DEBTOR released → surety free · CO-SURETY released → surety ?" · H: 4 s
 
 N034 · Not free.
@@ -144,7 +144,7 @@ N038 · The first, and we're coming to that now.
 N039 · Raghu stands for Nagaveni's account, day after day. Can he say one morning, from today, not any more?
 > 6 C: "CONTINUING guarantee: surety wants to stop → possible?" · H: 4 s
 
-N040 · Yes. By a message to the bank, and for the future. What was drawn up to then stays.
+N040 · Yes. By giving notice to the bank, and only for future transactions. What was drawn up to then stays.
 > 6 C: "✓ NOTICE to the creditor · only FUTURE transactions ( section 130 )"
 
 N041 · With a loan that's been paid out once, he can't.
@@ -162,7 +162,7 @@ N044 · And for the four and a half lakh from before?
 N045 · Yes. What he's left behind stands for that.
 > 6 C: "✓ ESTATE liable for the PAST"
 
-N046 · Alive, he has to write. Dead, he needn't.
+N046 · While alive, he has to give written notice; on death, no notice is needed.
 > 6 C: "LIVING: notice · DEATH: automatic"
 
 N047 · A dealer sends flour, and Raghu stands for the bill. The bill's been signed already. On the next day Raghu writes, I'm revoking it. Does he have to stand for this bill?
@@ -238,31 +238,31 @@ N067 · For what comes after.
 > 9 C: "FUTURE transactions"
 
 N068 · Two. Bank releases the debtor?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N069 · Surety free.
 > 9 C: "FREE"
 
 N070 · Three. Bank only waits?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N071 · Not free.
 > 9 C: "NOT FREE"
 
 N072 · Four. Surety dies. Is a letter needed?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N073 · No.
 > 9 C: "✗"
 
 N074 · Five. Time promised to a third person?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N075 · Not free.
 > 9 C: "NOT FREE"
 
 N076 · Six. Can a continuing guarantee be stopped?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N077 · Yes, for the future.
 > 9 C: "✓ by NOTICE"

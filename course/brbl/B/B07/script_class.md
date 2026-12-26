@@ -77,13 +77,13 @@ N019 · The third is four months old. A cheque lives for three months from its d
 N020 · Afterwards it's stale. Whoever wrote it can wake it up again, with a new date and his full signature. Only once? No, as often as he likes.
 > 3 C: "STALE cheque: REVALIDATED by the drawer, any number of times"
 
-N021 · And if somebody wants a demand draft and puts down sixty thousand in cash for it? For fifty thousand and more, cash isn't allowed. Only from the account, or against a cheque.
+N021 · Speaking of drafts, what if somebody comes for a demand draft and puts down sixty thousand in cash? For fifty thousand and more, cash isn't allowed — it must come from the account, or against a cheque.
 > 3 C: "DRAFT, NEFT, IMPS, travellers cheque of ₹50,000 AND ABOVE: ✗ cash · ✓ debit to account or cheque"
 
 
 ## Two small words
 
-N022 · On the fourth stands, pay Jacinta or bearer. And with a pen, somebody has struck out, or bearer. Now it is an order cheque. May only the drawer do that?
+N022 · Now back to Jacinta's fourth cheque — it says, pay Jacinta or bearer. And with a pen, somebody has struck out, or bearer. Now it is an order cheque. May only the drawer do that?
 > 4 C: "Bearer → ORDER (strike out 'or bearer'): who may do it?" · H: 5 s
 
 N023 · No. The holder may as well. It only becomes safer by it.
@@ -95,7 +95,7 @@ N024 · But the other way round? From order to bearer it becomes more dangerous.
 N025 · To make it safer, either of them. To make it less safe, only the drawer.
 > 4 C: "Safer: drawer or holder · riskier: drawer only"
 
-N026 · And if both words stand there, order and bearer, and neither is struck out?
+N026 · And what if both words, order and bearer, are printed on the cheque and neither is struck out?
 > 4 C: "'order' and 'bearer', neither struck out → ?" · H: 5 s
 
 N027 · Then it is a bearer cheque.
@@ -191,7 +191,7 @@ N054 · Consideration. Possession, or payee, or indorsee. Before maturity. Good 
 
 ## The bank pays, or it doesn't
 
-N055 · And when has a bank made a payment in due course? Section ten. As the paper looks, in good faith, without negligence, and to the one who holds it.
+N055 · And when has a bank made a payment in due course? Section ten. When the bank pays according to what is written on the face of the instrument, in good faith, without negligence, and to the person who holds it.
 > 7 C: "PAYMENT IN DUE COURSE (s. 10): APPARENT TENOR + GOOD FAITH + WITHOUT NEGLIGENCE + to the person in POSSESSION"
 
 N056 · If nobody pays, the holder must inform everyone from whom he wants payment. This is the notice of dishonour. Only for bills?
@@ -206,7 +206,7 @@ N058 · And if no interest rate is written on it, the law gives eighteen per cen
 
 ## Case: Moodbidri Pillars Bank
 
-N059 · Five marks from the town of the thousand pillars. Wilson has a bill of exchange from the tenth of May, payable four months after date. He bought it honestly in June from a trader.
+N059 · Now let's test five marks with a quick case study from the town of the thousand pillars. Wilson has a bill of exchange from the tenth of May, payable four months after date. He bought it honestly in June from a trader.
 > 8 C: "Case · Moodbidri Pillars Bank · Prema · Wilson: bill of 10 May, 4 months after date, bought in June"
 
 N060 · It comes out that the trader had got it by a trick.
@@ -236,7 +236,7 @@ N067 · Question four. Wilson gives the bill to his sister as a present. How goo
 N068 · As good as his. The shelter rule.
 > 8 C: "SHELTER RULE"
 
-N069 · Question five. It isn't paid. No interest rate stands in it. How much may be asked for?
+N069 · Question five. It isn't paid, and no interest rate is written on it. How much may be asked for?
 > 8 C: "5. Interest?" · H: 5 s
 
 N070 · Eighteen per cent.
@@ -288,7 +288,7 @@ N083 · Three months.
 ## Four, five, six. Eight, nine, ten.
 
 N084 · Suppose the light goes out, and the screen is black. The numbers of the sections make it easy. Four, five, six. And eight, nine, ten. What is what?
-> 10 C: "s. 4? 5? 6? · s. 8? 9? 10?" · H: 15 s
+> 10 C: "s. 4? 5? 6? · s. 8? 9? 10?" · H: 19 s
 
 N085 · Note, bill, cheque. Holder, holder in due course, payment in due course.
 > 10 M: "s. 4 note (2) · s. 5 bill (3) · s. 6 cheque (bank, demand, electronic, truncated) | 3 months, revalidate any time | ₹50,000 draft not in cash | bearer → order: anyone; order → bearer: drawer | grace 3 days, preceding business day | s. 8 holder · s. 9 consideration, possession, before maturity, good faith · holder for value · shelter | s. 10 | s. 93 all three | s. 80: 18%"

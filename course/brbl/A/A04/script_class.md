@@ -1,6 +1,6 @@
 # A04 · "The others above a bank: Government, SEBI, IRDAI and co-operative control" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/9; r2 Gemini 3 9/8/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 9 / 8 / 9 / 9
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 8 / 9 / 9 · Gemini 3 r3: 9 / 9 / 9 / 9 · Gemini 5 r4: 8.5 / 8 / 9 / 8.5; their points mended
 - Syllabus: A1.6, A1.7, A1.8, A4.3 — Central Government powers under the RBI Act and BR Act, co-operative bank dual control and 2020/2025 amendments, sectoral regulators (SEBI, IRDAI, PFRDA, NABARD, IFSCA), and Competition Commission of India (CCI).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).
@@ -41,6 +41,7 @@ N007 · Many people in town say that, and it is wrong. To own a bank is one thin
 > 1 C: "Primary regulator of banks in India = RBI · the Central Government is an OWNER of public sector banks"
 
 N008 · But there is one letter that even the RBI has to open. Suppose that many finance companies have run dry. The Government thinks that the RBI should give them money at once, and the RBI is not so sure. Can Delhi order it?
+ · H: 4 s
 
 > 1 C: "Can the Central Government give the RBI an order?" · H: 2 s
 
@@ -64,7 +65,8 @@ N013 · One thing nobody can do. No creditor can go to a High Court and have the
 
 > 1 C: "RBI Act s. 57: Companies Act does not apply · liquidation only by order of the Central Government"
 
-N014 · Vikrant holds up one letter that does not belong here at all. A policeman has arrested a man without a warrant, and his brother has gone to the court. How long may they keep him before a magistrate sees him?
+N014 · Before we leave the Government and the Constitution, Vikrant holds up one odd letter that does not belong to banking at all. A policeman has arrested a man without a warrant, and his brother has gone to the court. How long may they keep him before a magistrate sees him, twenty-four hours or a week?
+ · H: 4 s
 
 > 1 C: "Arrested without a warrant: how soon before the nearest magistrate?" · H: 2 s
 
@@ -72,7 +74,7 @@ N015 · What does that have to do with banks, asks Vikrant? Very little. But it 
 
 > 1 C: "Art. 22(2): produce before nearest magistrate within 24 hours EXCLUDING journey time"
 
-N016 · There are two exceptions, an enemy alien, and somebody under a law of preventive detention. And now this letter goes back to the postman.
+N016 · There are two exceptions: an enemy alien, meaning a citizen of a country at war with India, and somebody held under a preventive detention law, where a person is detained to stop a future offence. And now this letter goes back to the postman.
 
 > 1 C: "Art. 22(3): not for enemy aliens or preventive detention"
 
@@ -188,7 +190,7 @@ N043 · In August twenty twenty-five something changed for the directors. A dire
 
 > 1 C: "1 Aug 2025 (Act 16 of 2025): Co-op bank director max tenure rose 8 → 10 years (excl. Chair/WTD)"
 
-N044 · And for a bank like ours, asks Anasuya? For you it stays at eight. So ten for the co-operative bank, eight for the other one. The option will have both.
+N044 · And for a bank like ours, asks Anasuya? For you it stays at eight. So ten years for a co-operative bank director, and eight years for a commercial bank like ours. The option will have both.
 
 > 1 C: "Continuous tenure (not chair, not whole-time): CO-OPERATIVE bank 10 years · COMMERCIAL bank 8 years"
 
@@ -230,7 +232,7 @@ N053 · You open pension accounts, the National Pension System. Then PFRDA write
 
 > 1 C: "NPS (Point of Presence) → PFRDA · foreign exchange licence → RBI under FEMA, NOT SEBI"
 
-N054 · And on the day when Kumaradhara itself is on the stock exchange? Then you must show your figures to the public, even before the auditor has finished with them.
+N054 · And on the day when our own bank, Kumaradhara, is listed on the stock exchange? Then you must show your figures to the public, even before the auditor has finished with them.
 
 > 1 C: "Listed bank: how often to file unaudited financial results?"
 
@@ -264,7 +266,7 @@ N061 · One envelope is left. It is still far away for you, says Mubina. Say tha
 
 > 1 C: "Acquiring a large fintech: who checks market competition?"
 
-N062 · The Competition Commission of India, CCI. Its law is of two thousand two. But a law on paper is not yet a law in force. The part against secret agreements and against bullies in the market started only in May two thousand nine.
+N062 · The Competition Commission of India, CCI. Its law is of two thousand two. But a law on paper is not yet a law in force. The rules against anti-competitive secret agreements and big firms bullying the market started only in May two thousand nine.
 
 > 1 C: "Competition Act, 2002 (passed 2002) · Anti-competitive & dominance rules notified 20 May 2009"
 

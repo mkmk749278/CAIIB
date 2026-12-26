@@ -35,7 +35,7 @@ N006 · One old answer key says that call money is from one to fourteen days, an
 N007 · How much may a bank borrow there? The commercial banks set the limit in their own Board, since twenty twenty-three. The small finance banks may do this too now, but only since the thirtieth of November twenty twenty-six. All of it stays inside the RBI's ceiling for debts between banks.
 > 2 C: "Limit set by the bank's own BOARD (inside RBI's inter-bank liability limits): commercial banks since 2023 · SMALL FINANCE BANKS since 30 NOVEMBER 2026"
 
-N008 · Before that, a small finance bank had two fixed figures. On average its own capital funds, one hundred per cent, and on a single day at most one hundred and twenty-five. Today only the payments banks and the regional rural banks still have them.
+N008 · Before that, a small finance bank had two fixed figures. On average it could borrow up to one hundred per cent of its own capital funds, and on any single day at most one hundred and twenty-five per cent. Today only the payments banks and the regional rural banks still have them.
 > 2 C: "100% of capital funds (fortnight average), 125% on any day: today only PAYMENTS BANKS and RRBs (old rule for SFBs)"
 
 N009 · Three loans between banks. One runs for five days, one for a night, and one for sixty days. What do you call each one?
@@ -152,7 +152,7 @@ N041 · Now to the banks in it. Every new bank must be registered there, and wit
 N042 · The premium can be fifteen paise a year for one hundred rupees, at most. And since April twenty twenty-six, not every bank pays the same. Whoever is safer pays less.
 > 6 C: "PREMIUM: ceiling 15 PAISE per ₹100 a year · RISK-BASED premium from 1 April 2026"
 
-N043 · Whoever pays late pays interest on it, eight per cent above the Bank Rate. And whoever does not pay three times in a row can be thrown out, after one month's notice. If there is a dispute about it, the Central Government decides.
+N043 · Whoever pays late pays interest on it, eight per cent above the Bank Rate. And any bank that fails to pay the premium three times in a row can have its registration cancelled, after one month's notice. If there is a dispute about it, the Central Government decides.
 > 6 C: "Late premium: up to 8% ABOVE BANK RATE · 3 consecutive defaults + 1 month's notice → registration cancelled · dispute: Central Government"
 
 N044 · Whoever gives false statements can go to prison, up to three years. And for other breaches, since January twenty twenty-four, the corporation itself can set a penalty of up to one and a half lakh.
@@ -203,7 +203,7 @@ N056 · Four per cent. That is enough.
 N057 · And if a bank does slip, the RBI takes it by the hand early. This is prompt corrective action. Already on the first step there are two things that it must do. It may pay out less dividend. And the owners must bring money.
 > 8 C: "PROMPT CORRECTIVE ACTION, Risk Threshold 1: limit on DIVIDEND / remittance · promoters bring in CAPITAL"
 
-N058 · One small thing before we come to the profit. For its reserves, a bank sorts what it owes to people. An overdue fixed deposit and an unpaid draft are money that somebody can take at any time. So they are demand liabilities. The security deposit of the staff is a time liability.
+N058 · One quick exam point from the reserves side before we move to bank profits: when a bank sorts what it owes, an overdue fixed deposit and an unpaid draft can be claimed any time, so they are demand liabilities, whereas staff security deposits are a time liability.
 > 8 C: "NDTL: overdue FD, outstanding DD = DEMAND · staff security deposit = TIME · refinance from NABARD, SIDBI, NHB, EXIM: not in NDTL · securities pledged under repo: not SLR"
 
 
@@ -215,13 +215,13 @@ N059 · At the end of the year Anasuya's fourteen friends, the shareholders, wil
 N060 · First, the bank must have its capital in order, before the payment and after it. And then you do not take the whole profit. You take away half of the net bad loans. This is the adjusted profit.
 > 9 C: "1. Capital requirement met before AND after · 2. ADJUSTED PAT = PAT − 50% of net NPA, must be positive"
 
-N061 · And how much of it? It depends on the best capital, common equity Tier one, or C-E-T one. Up to eight per cent, nothing may be paid. Up to ten, twenty per cent. And from there it goes up by slabs, always ten more, up to a hundred.
+N061 · And how much of it? It depends on the best capital, common equity Tier one, or C-E-T one. Up to eight per cent, nothing may be paid. Above eight up to ten per cent, up to twenty per cent of adjusted profit. From there, each higher slab of C-E-T one adds ten per cent more, all the way up to a hundred per cent.
 > 9 C: "CET1: ≤ 8%: 0 · to 10%: 20% · to 12%: 30% · to 14%: 40% · to 16%: 50% · to 17%: 60% · to 18%: 70% · to 19%: 80% · to 20%: 90% · above: 100% (D-SIB: + its buffer)"
 
 N062 · And over everything lies one lid. Never more than seventy-five per cent of the real profit.
 > 9 C: "OVERALL CAP: 75% of PAT"
 
-N063 · A bank earns one thousand crore. Its net bad loans are four hundred. So half of them, two hundred, goes away. Eight hundred. Its C-E-T one is thirteen per cent, that is the step with forty.
+N063 · A bank earns one thousand crore. Its net bad loans are four hundred. So half of them, two hundred, goes away. Eight hundred. Suppose its C-E-T one is thirteen per cent, which falls in the forty per cent payout slab.
 > 9 C: "PAT ₹1,000 cr − 50% × ₹400 cr = ₹800 cr · CET1 13% → 40%"
 
 N064 · How much may it pay at most?
@@ -288,13 +288,13 @@ N082 · Ten past ten, the money is back in Mangaluru, and Vikrant breathes out. 
 > 11 S: the clock in the hall at ten past ten
 
 N083 · One. The smallest piece of a certificate of deposit?
-> 11 C: "Q1. CD: minimum?" · H: 4 s
+> 11 C: "Q1. CD: minimum?" · H: 5 s
 
 N084 · Five lakh.
 > 11 C: "₹5 lakh"
 
 N085 · Two. The lowest rating for commercial paper?
-> 11 C: "Q2. CP: minimum rating?" · H: 4 s
+> 11 C: "Q2. CP: minimum rating?" · H: 5 s
 
 N086 · A three.
 > 11 C: "A3"
@@ -306,7 +306,7 @@ N088 · Forty-five W, of the RBI Act.
 > 11 C: "s. 45W, RBI Act, 1934"
 
 N089 · Four. The leverage ratio for the biggest banks of India?
-> 11 C: "Q4. D-SIB leverage ratio?" · H: 4 s
+> 11 C: "Q4. D-SIB leverage ratio?" · H: 5 s
 
 N090 · Four per cent.
 > 11 C: "4%"

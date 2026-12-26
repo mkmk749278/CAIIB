@@ -23,7 +23,7 @@ N003 · Is it him? With one man, that's soon done. But what if a company stands 
 
 ## When do I have to look?
 
-N004 · Not for each person who only asks for a pen. Three moments are in the rule.
+N004 · Now, when do you actually have to check K-Y-C? Not for every person who walks in to ask for a pen — three moments are in the rule.
 > 2 C: "CUSTOMER DUE DILIGENCE (CDD): when? (PML Rule 9)"
 
 N005 · Somebody opens an account. Somebody sends money abroad, or receives money from abroad. Here any amount counts.
@@ -89,7 +89,7 @@ N023 · If the customer is a non-profit association, the bank must check that it
 
 ## He has no papers
 
-N024 · A boat boy, nineteen. No passport, no licence, no Aadhaar. Only his hands, and his pay for the month. Must he go back without an account?
+N024 · Now let's move to customers who don't have standard papers — imagine a boat boy, nineteen, with no passport, no licence, and no Aadhaar. Only his hands, and his pay for the month. Must he go back without an account?
 > 4 S: a young man with empty hands
 
 N025 · No. There's a small account for him. A self-signed photo is enough to begin with. But it has narrow walls.
@@ -119,7 +119,7 @@ N031 · And within three months he must bring the proper paper with the new addr
 N032 · And somebody who sits on a ship and opens the account with an O-T-P on the phone? It is possible, with Aadhaar. But the bank has never seen him. So there are walls again.
 > 5 C: "AADHAAR OTP e-KYC: opened without a face"
 
-N033 · Not more than one lakh in it. Not more than two lakh coming in within a year. Loans of sixty thousand a year. And after one year at the latest, he must be properly identified.
+N033 · Not more than one lakh in it. Not more than two lakh coming in within a year. And total loans of not more than sixty thousand rupees in a year. And after one year at the latest, he must be properly identified.
 > 5 C: "Balance ₹1 LAKH · credits ₹2 LAKH a year · term loans ₹60,000 a year · full CDD within 1 YEAR"
 
 N034 · It can be done by video too, the video-based customer identification process. The officer sees him live, on the screen. V-C-I-P.
@@ -164,7 +164,7 @@ N044 · And what if the bank finds an old account with no papers at all? It asks
 
 ## And how long does it lie in the cupboard?
 
-N045 · That was asked most of all. You know the two five-year clocks. For a slip, from the day of the slip. And for the papers about him?
+N045 · That was asked most of all. Remember the two five-year record-keeping clocks: for a transaction slip, five years from the day of the transaction. And for the customer's K-Y-C papers?
 > 8 C: "Identity records: 5 years from?" · H: 6 s
 
 N046 · From the end. From the end of the relationship or the closing of the account, whichever is later.
@@ -182,7 +182,7 @@ N049 · No. It keeps it as well.
 
 ## Case: Mulki Merchants Bank
 
-N050 · Five marks from the river mouth at Mulki. A trust wants to open an account. Yamuna is the manager, Ronald the officer.
+N050 · Now let's test five marks with a case study from the river mouth at Mulki. A trust wants to open an account. Yamuna is the manager, Ronald the officer.
 > 9 C: "Case · Mulki Merchants Bank · Yamuna, Ronald · a family trust"
 
 N051 · The grandfather founded it. An uncle manages it. The money goes to four grandchildren. Forty per cent, thirty, twenty, and ten.

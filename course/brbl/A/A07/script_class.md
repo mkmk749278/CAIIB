@@ -1,6 +1,6 @@
 # A07 · "A Chair for Life: the Board, the Chairman and Who May Not Work in a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9.5/9; r2 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 9 / 9 / 9 / 9
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 9 / 8 / 9 / 9 · Gemini 5 r4: 8.5 / 9 / 9.5 / 9; their points mended
 - Syllabus: A2.5 to A2.8 — Board of Directors; Chairman and Managing Director; additional directors; restrictions on employment.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Papagni Commercial Bank, Kadiri (Lavanya, Raghunath, Sirisha).
@@ -80,7 +80,7 @@ N020 · And how long may somebody sit on a plastic chair? If you sit for twenty 
 N021 · In a co-operative bank it is ten years, since the first of August twenty twenty-five. Before that, eight stood there too. And the eight years are not for the chairman and not for the whole-time directors. They have clocks of their own.
 > 3 C: "Co-operative bank: 10 years (since 1 Aug 2025; earlier 8) · chairman and whole-time directors: other rules"
 
-N022 · One old answer key says, there is no limit, only after nine years he is not independent any more. That is wrong for a bank. For all other companies there is a law for the independent director, somebody who has no ties with the company. He may stay five years, and once more five. Then he must stay away for three.
+N022 · One old answer key says, there is no limit, only after nine years he is not independent any more. That is wrong for a bank. For all other companies there is a law for the independent director, somebody who has no ties with the company. He may stay for five years, and then one more term of five years. After that, he must stay away for three years.
 > 3 C: "Companies Act s. 149: independent director 5 + 5 years, then 3 years away · bank director: 8 years"
 
 N023 · And who works there the whole day? Of the directors, a few are not only guests at the meeting. They run the bank every day, and these are the whole-time directors. A private bank needs at least two of them, and the Managing Director counts as one of them. Older answer keys still say, only one.
@@ -176,7 +176,7 @@ N049 · There is a second case. Nobody was removed, the chair is simply empty, a
 N050 · He is counted as a director, even if he never was one. And who pays him? The bank. But the RBI says how much.
 > 6 C: "Deemed to be a director · pay from the BANK, as fixed by RBI"
 
-N051 · And must such people first buy shares of the bank? Some companies want that from every director. No, neither the whole-time chairman nor the people of the RBI.
+N051 · And must such people first buy shares of the bank? Some companies want that from every director. No, neither the whole-time chairman nor the directors appointed by the RBI have to buy qualification shares.
 > 6 C: "No qualification shares: whole-time chairman / MD, and directors appointed by RBI"
 
 N052 · Now keep them apart. The Board appoints a Managing Director. And another time, the RBI fills an empty chair. How many years at most?
@@ -191,7 +191,7 @@ N053 · Five, and three. Each of them at a time.
 N054 · And there is a third way for the RBI to come to the table. It does not remove anybody. It takes a chair, puts it beside the others, and says, this lady sits here from now on. She is an additional director.
 > 7 C: "ADDITIONAL DIRECTOR, s. 36AB: appointed by the RBI by order in writing"
 
-N055 · Why? Because the depositors need it, or the bank itself, or banking policy. Who appoints her? The RBI. Not the government, not the shareholders. That was asked just like that.
+N055 · Why? Because it is in the interest of the depositors, the bank itself, or banking policy. Who appoints her? The RBI. Not the government, not the shareholders. That was asked just like that.
 > 7 C: "In the interest of: the bank, its depositors, banking policy, the public"
 
 N056 · How long? As long as the RBI likes, but three years at the most, and then again if it is necessary. And if she decides something in good faith and it goes wrong, she is not liable for it.
@@ -221,13 +221,13 @@ N062 · And somebody who is paid by a share of the profit or by commission. Why?
 N063 · Besides these three, a bank may also not employ somebody whose pay is far too high. Who says what is too high? The RBI, and its word is final. It looks at salary, fees and everything else that he gets. But if he is given back the taxi money which he really spent, that is not counted.
 > 8 C: "… pay EXCESSIVE in the opinion of the RBI (final) · pay = salary, fees, perquisites, not refund of actual expenses"
 
-N064 · The one who manages the bank has three strict limits, like the Managing Director before. He cannot be a director in another company. He has no other business beside it. And his contract runs for five years, not more. It may be renewed, but not too early. Not more than two years before the new time begins.
+N064 · Any person who manages the whole business of the bank, such as a chief executive or manager, faces the same three strict limits as a Managing Director. He cannot be a director in another company. He has no other business beside it. And his contract runs for five years, not more. It may be renewed, but not too early. Not more than two years before the new time begins.
 > 8 C: "Person managing the bank: no other company directorship · no other business · 5 years at a time, renewal not sanctioned over 2 YEARS early"
 
 N065 · And if on his first day he still sits on the Board of another company? He gets some time to finish it. Three months, and the RBI can add up to nine.
 > 8 C: "Other directorship: up to 3 months, + up to 9 months if RBI allows"
 
-N066 · Be careful with one thing. These three fences are for the one who manages. The lady on the plastic chair may keep her own business. These fences do not touch her only because she is a director.
+N066 · Be careful with one thing. These three fences are for the one who manages. The lady on the plastic chair may keep her own business. These restrictions do not apply to her merely because she is an ordinary director.
 > 8 C: "Section 10(1)(c) limits do not hit an ordinary director merely for being a director"
 
 N067 · Three people apply. A cashier, who gets the bonus of the bank every year. An agent, who wants two per cent of the profit instead of a salary. And a man who was punished for cheating. Who may work here?

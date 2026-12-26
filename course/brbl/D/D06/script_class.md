@@ -1,6 +1,6 @@
-# D06 · "Fifty Sacks at the River" · CLASS EDITION (r1, with cue sheet)
+# D06 · "Fifty Sacks at the River" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 5 r3: 8.5 / 8 / 9 / 9; their points mended
 - Syllabus: D4.1 to D4.5 — bailment: definition, possession, faults, care, unauthorised use, mixing.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); the miller Doddappa (he); see `story_D.md` and `D_status.md`.
@@ -57,7 +57,7 @@ N012 · No. Only things that can be moved.
 N013 · A customer brings a sealed box with jewellery and papers. Please keep it in your strong room. What's the bank now, and what's he?
 > 3 C: "sealed box for SAFE CUSTODY → bank = ? · customer = ?" · H: 5 s
 
-N014 · The bank's the bailee, he's the bailor. In one paper it said trustee. That was a wrong key.
+N014 · The bank's the bailee, he's the bailor. In one past exam paper, the answer key said trustee, but that answer key was wrong.
 > 3 C: "bank = BAILEE · customer = BAILOR · ✗ not trustee"
 
 N015 · And if he hires a locker, puts something in himself, and takes the key home? The bank doesn't even know what's in it. What are the two of them now?
@@ -72,7 +72,7 @@ N017 · Sealed box, locker, savings account. Say all three.
 N018 · Bailee and bailor. Lessor and lessee. Debtor and creditor.
 > 3 C: "BAILEE–BAILOR · LESSOR–LESSEE · DEBTOR–CREDITOR"
 
-N019 · And you don't always have to carry it. If somebody gives the bank the key of a godown, or the railway receipt, has he handed over the goods?
+N019 · Now, how do you hand over the goods in a bailment? You don't always have to carry them physically. If somebody gives the bank the key of a godown, or the railway receipt, has he handed over the goods?
 > 3 C: "hands over the godown KEY or railway RECEIPT → delivered?" · H: 4 s
 
 N020 · Yes. You've got them in your power.
@@ -111,7 +111,7 @@ N029 · But if I rent it to you, for two hundred rupees a day?
 N030 · Then I am, even if I didn't know. Whoever takes rent must have looked first.
 > 4 C: "✓ HIRE: liable for KNOWN and UNKNOWN faults"
 
-N031 · Free, he didn't know. For money, he didn't know. In which case does he pay?
+N031 · So compare both: he didn't know the fault when lending it free, and he didn't know when renting it for money. In which case does he pay?
 > 4 C: "unknown fault: FREE / for HIRE → pays = ?" · H: 4 s
 
 N032 · For money.
@@ -156,7 +156,7 @@ N042 · Then no.
 N043 · And the owner has a second right. He can say on the spot, the contract's over, give me my horse.
 > 6 C: "also: bailor may END the bailment · VOIDABLE at his option ( section 153 )"
 
-N044 · Now the same thing in a new coat. Royal Furniture gives old furniture worth fifty lakh to a carrier, for a cool warehouse. The carrier moves it to a hot one without asking. Ten lakh damage. It says, but we took reasonable care. Does that help it?
+N044 · Now let's see the same unauthorised-use rule in a bank exam case. Royal Furniture gives old furniture worth fifty lakh to a carrier, for a cool warehouse. The carrier moves it to a hot one without asking. Ten lakh damage. The carrier says, we took reasonable care. Does that save them?
 > 6 C: "ROYAL FURNITURE → FASTTRACK MOVERS · agreed: cooled warehouse · moved to a HOT one, not asked · damage ₹10 LAKH → "we took care" ?" · H: 6 s
 
 N045 · That doesn't help it. It's the horse in Khandala. Ten lakh.
@@ -175,7 +175,7 @@ N048 · Now to the sacks. The miller has thirty of his own, and Nagaveni's fifty
 > 7 C: "50 + 30 sacks mixed WITH consent → whose?" · H: 5 s
 
 N049 · Both of theirs, by their shares. If eighty sacks bring four hundred tins of oil, how many are hers?
-> 7 B: "400 × 50 ÷ 80 = ?" · H: 7 s
+> 7 B: "400 × 50 ÷ 80 = ?" · H: 10 s
 
 N050 · Two hundred fifty.
 > 7 B: "250 tins"

@@ -1,6 +1,6 @@
-# D23 · "A Company That Has Nothing but Money" · CLASS EDITION (r1, with cue sheet)
+# D23 · "A Company That Has Nothing but Money" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 9 / 8 / 9 · Gemini 3 r3: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D7.1, D7.2, D7.6 — SPAC: features, advantages, disadvantages.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); Mr. Whitcombe, sponsor of a SPAC (he); see `story_D.md` and `D_status.md`.
@@ -27,10 +27,10 @@ N003 · It's the last subject of this paper, and one of the most reliable ones. 
 N004 · Special Purpose Acquisition Company. S-P-A-C. A company for one single purpose. It's founded to buy another one.
 > 2 C: "SPECIAL PURPOSE ACQUISITION COMPANY = SPAC"
 
-N005 · Imagine that Mr. Ponnappa's cousin has bought and sold many firms, and always well. He says, give me your money. I'm going to buy a good firm with it. Which one, I don't know yet. You sign a cheque, and leave the name open.
+N005 · Imagine that Mr. Ponnappa's cousin has bought and sold many firms, and always well. He says, give me your money. I'm going to buy a good firm with it. Which one, I don't know yet. You sign a cheque and leave the name blank—that's why a SPAC is also called a blank-check company.
 > 2 C: "BLANK CHEQUE company: money first, target later"
 
-N006 · Then this empty company goes to the stock exchange, collects money from everybody, and lays it into a locked box. After that it looks for a firm that isn't listed yet. What does it do with that firm, when it's found one?
+N006 · Then this empty company lists on the stock exchange, raises money from investors, and locks it safely into an escrow or trust account. After that it looks for a firm that isn't listed yet. What does it do with that firm, when it's found one?
 > 2 C: "empty shell → IPO → money LOCKED AWAY → finds a private company → ?" · H: 5 s
 
 N007 · It joins with it. And with that, the firm's on the stock exchange, without ever having gone there itself.
@@ -69,7 +69,7 @@ N016 · The cousin who's founded it is called the sponsor. He puts in only a lit
 N017 · In GIFT City the sponsor must hold between fifteen and twenty percent.
 > 3 C: "GIFT CITY: sponsor holds 15% to 20% after the issue"
 
-N018 · Third, the clock. In America he usually has eighteen to twenty-four months. In GIFT City, what stands in the offer paper, at most thirty-six. And if he finds nothing by then?
+N018 · Next, the clock. In America he usually has eighteen to twenty-four months. In GIFT City, what stands in the offer paper, at most thirty-six. And if he finds nothing by then?
 > 3 C: "TIME: US usually 18 to 24 MONTHS · GIFT City ≤ 36 MONTHS → nothing found?" · H: 5 s
 
 N019 · Then the company's wound up, and everybody gets his money back out of the box, with interest.
@@ -99,7 +99,7 @@ N025 · In GIFT City, though, it's allowed. The authority there is a different o
 N026 · Has an Indian firm ever done it? Yes, in America. A company for wind and sun, in August twenty twenty-one. ReNew Power.
 > 4 C: "RENEW POWER → NASDAQ through a SPAC, AUGUST 2021"
 
-N027 · And because the letters look alike, two others get mixed in. An S-P-V is a box, too, but it's not listed, and nobody votes in it. You put one single project into it, a motorway, so that if it fails it doesn't pull the parent down with it.
+N027 · And because the letters look alike, two others get mixed in. An S-P-V is a box, too, but it's not listed, and nobody votes in it. You ring-fence one single project inside a Special Purpose Vehicle—say, a highway—so if it fails it doesn't pull the parent company down with it.
 > 4 C: "SPV = SPECIAL PURPOSE VEHICLE: separate box for ONE project · protects both sides if one fails · NOT a listed shell"
 
 N028 · And S-F-A-C has nothing to do with either, it works for small farmers. Now put the names to them. A road project in a company of its own. An empty listed company looking for a firm. Small farmers and e-NAM.
@@ -129,7 +129,7 @@ N034 · And for the one who puts in money? He comes to a young firm that he coul
 N035 · All of them.
 > 5 C: "ALL"
 
-N036 · And which is no advantage of a SPAC over an ordinary listing? Faster. The price is known early. Or, much stricter supervision?
+N036 · And which of these is not an advantage of a SPAC over an ordinary IPO: faster listing, price known early, or much stricter supervision?
 > 5 C: "NOT an advantage: faster / early price / STRICTER SUPERVISION ?" · H: 5 s
 
 N037 · Stricter supervision. That isn't one.
@@ -225,7 +225,7 @@ N063 · Three. How much does the sponsor hold in GIFT City?
 N064 · Fifteen to twenty percent.
 > 8 C: "15% to 20%"
 
-N065 · Four. Which Indian firm got to New York by this way?
+N065 · Four. Which Indian firm listed in New York through a SPAC?
 > 8 C: "Q4. = ?" · H: 4 s
 
 N066 · ReNew Power.

@@ -1,6 +1,6 @@
-# D06b · "No Money, No Oil" · CLASS EDITION (r1, with cue sheet)
+# D06b · "No Money, No Oil" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 9 / 9.5 / 9 · Gemini 5 r3: 8.5 / 8 / 9.5 / 9; their points mended
 - Syllabus: D4.6, D4.7 — bailment: return of goods, finder, suits, rights of bailee, particular and general lien.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); the miller Doddappa (he); see `story_D.md` and `D_status.md`.
@@ -12,7 +12,7 @@
 
 ## Chalk on the door
 
-N001 · Pressing charge eleven thousand. No money, no oil. It stands on the miller's door in chalk, and Nagaveni reads it twice. Her two hundred fifty tins are standing in there, and it's her oil.
+N001 · Pressing charge eleven thousand. No money, no oil. It's written on the miller's door in chalk, and Nagaveni reads it twice. Her two hundred fifty tins are standing in there, and it's her oil.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Can he do that? she asks. She rattles at the door.
@@ -69,7 +69,7 @@ N017 · You don't decide that. He's got to go to court.
 
 ## The ring in the bus
 
-N018 · Raghu finds a ring in the bus. He takes it with him, and he's now like a bailee. He puts a notice in the paper, and that costs him three hundred. The owner comes. Must she pay the three hundred?
+N018 · Now what about a finder of lost goods? Suppose Raghu finds a ring in the bus. He takes it with him, and he's now like a bailee. He puts a notice in the paper, and that costs him three hundred. The owner comes. Must she pay the three hundred?
 > 3 C: "FINDER spent ₹300 on a notice, nobody promised a reward → can he SUE for it?" · H: 5 s
 
 N019 · He can't sue for it. But he may keep the ring until she pays.
@@ -96,7 +96,7 @@ N025 · Sixteen thousand.
 
 ## Two may sue
 
-N026 · A drunkard drives into the miller's shed and crushes twenty tins. They belong to Nagaveni, but they were with the miller. Who can sue the drunkard?
+N026 · Now suppose a third party damages the bailed goods — a drunkard drives into the miller's shed and crushes twenty tins. They belong to Nagaveni, but they were with the miller. Who can sue the drunkard?
 > 4 C: "a THIRD person damages bailed goods → who may sue: bailor / bailee?" · H: 5 s
 
 N027 · Both of them. Either she or he. Section a hundred eighty.
@@ -120,7 +120,7 @@ N031 · The one who holds has rights, too. If he looks after your cow for nothin
 N032 · You.
 > 5 C: "the BAILOR"
 
-N033 · If you hid a fault, and he was hurt by it, he gets that replaced. And if you lend him your boat for a month, for nothing, and take it back after a week, because you feel like it?
+N033 · If you hid a fault, and he was hurt by it, you must compensate him for the injury. And if you lend him your boat for a month, for nothing, and take it back after a week, because you feel like it?
 > 5 C: "lent FREE for a month, taken back after a week, he loses by it → ?" · H: 5 s
 
 N034 · You may. But if his damage is larger than his benefit, you have to pay the difference.
@@ -130,7 +130,7 @@ N035 · And a loan like that, for nothing, ends if one of the two dies.
 > 5 C: "FREE bailment ends on the DEATH of either"
 
 N036 · Which of these are rights of a bailee? Money for hidden faults. Money for expenses. Keeping it until he's paid.
-> 5 C: "BAILEE'S rights: compensation for faults / expenses / keep until paid → ?" · H: 4 s
+> 5 C: "BAILEE'S rights: compensation for faults / expenses / keep until paid → ?" · H: 6 s
 
 N037 · All of them.
 > 5 C: "ALL"
@@ -273,7 +273,7 @@ N078 · Particular.
 
 ## Eleven thousand
 
-N079 · Nagaveni pays, and the chalk's wiped off. For last year she owes him nothing, she checks that. Tell me the two kinds of lien, who has the great one, and the three things that the bank can't keep.
+N079 · Nagaveni pays, and the chalk's wiped off. For last year she owes him nothing, she checks that. Tell me the two kinds of lien, which five people get the general lien by law, and the three things that the bank can't keep.
 > 10 C: "2 LIENS? · 5 who have the great one? · bank can NOT keep: 3?" · H: 22 s
 
 N080 · The small one's for work on this one thing, the great one's for everything that's owed. Bankers, factors, wharf owners, High Court lawyers and policy brokers. Not the sealed box, not the locker, and not what was left by mistake.

@@ -1,0 +1,150 @@
+<title>D01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The board on the counter + Five steps up + Thirty pounds a month + Three words that look alike + Yes, but + The letter on its way + The four pillars + Drying coffee in Hassan + The quick round + A form instead of a nod (N001–N086)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N086", "text": "In the branch near the market there's a board on the counter. Loans for small firms, ten and a half percent. Nagaveni reads it, still with oil on her hands. She nods. I accept, she says. Two lakh, please. Priyanka looks up. You accept what? Your loan, says Nagaveni. It's written there. At the next table an old man puts down his coffee. Mr. Sadashiva taught law for thirty-four years, and he asks only one question, always the same one. Who promised what to whom? Today you'll go up a small staircase with him, from a word to a contract. The Indian Contract Act came up more than thirty times, and it's older than your bank. First of September eighteen seventy-two. Did the board promise her a loan? Think of a shop window. Inside there's a shirt with a price on it. Does the shopkeeper have to sell it to everybody who says, I'll take it? No. He only invites you to make him an offer. That's what the board is, too. An invitation. So who makes the offer? Nagaveni does, when she fills in the form. I'd like two lakh, and I'll pay it back. In the Act that's called a proposal. And the bank writes, sanctioned. That's the yes. When somebody says yes to an offer, what does it become? A promise. The one who makes it is the promisor. The one who gets it is the promisee. But why should Nagaveni keep it? Because she gets something for it. The bank gives two lakh, she gives it back with interest. Something for something. In the Act it's called consideration. A promise and a consideration together make an agreement. When two people promise each other something, those are reciprocal promises. Like two mirrors that look at each other. And the last step. If you don't keep it, can the other one go to court? Only then is it a contract. Now the equation that came in three exams. Contract is? Agreement plus what? Enforceability. The law stands behind it. Raghu, her cousin, says at once, so every agreement's a contract. Yes? No. The other way round. Every contract's an agreement, but not every agreement's a contract. Which agreements aren't one, then? Mr. Sadashiva tells an old story. An engineer called Balfour works in Ceylon. His wife's ill and stays in England. He says to her, I'll send you thirty pounds a month. Then they part, and he stops paying. She goes to court. Does she get the money? No. In a family people promise each other a lot, and nobody means the court by that. They never wanted to bind themselves by law. And if he'd promised it to a landlord for a warehouse? Then yes. In business, people assume that you mean it. Now three things that everybody mixes up. Take one paper, and change only one thing each time. In the first, Raghu buys something that nobody's allowed to sell. That paper was dead from the first day. A void agreement. In the second, somebody lied to him. Now he may choose. He can tear it up, or he can keep it. That's called voidable. And the one who lied, may he choose too? No. Only the one who was wronged. In the third, everything was fine. He's rented a boat for the festival, and the night before, lightning sets it on fire. It was a good contract, and now it's dead. A contract that's become void. A paper about stolen goods. A shed that burns down before the lease begins. A machine that somebody sold with a lie. Which is which? Void from the start. Become void. Voidable. Now let's see what happens when someone says yes with a condition. Raghu wants to buy a hundred chairs for the reading room. The dealer offers them, fifty thousand. Raghu writes, I'll take them, but delivery's free. Has he said yes? No. A yes with a but is a no with a new offer. It's called a counter-offer. And then the dealer says nothing, but he delivers the chairs. Now Raghu doesn't want to pay. Is there a contract? Yes. The dealer said yes to the new offer, with his hands. So Raghu must pay, and delivery's free. You can say yes in three ways. With your mouth, on paper, or by doing it. When you withdraw cash from an ATM, you've signed nothing, yet you've entered into a contract by conduct. So can a contract be only spoken? Yes. Unless a law asks for paper, for example with a mortgage. A company advertises in the paper, old servers for sale, offers from two lakh, by the fifteenth of March. Mr. Sharma writes on the tenth, two lakh twenty thousand. The company sells to somebody else. May it do that? Yes, it may. The advertisement only invited offers. The offer came from Mr. Sharma, and nobody accepted it. Now, when an offer and acceptance travel by post, when is each side bound? Raghu writes a letter to a farmer in Tiptur, I'll buy your copra for eighty thousand. On Monday the farmer reads it, and with that the offer is complete. On Tuesday he posts his yes. On Thursday it arrives at Raghu's. When's Raghu bound? On Tuesday. As soon as the yes is in the post and the farmer can't get it back, the one who made the offer is tied. And the farmer himself? He's only tied when Raghu's read it. So on Thursday. On Wednesday Raghu gets a better offer. Can he still take his own back? No. Too late since Tuesday. And on Wednesday the farmer changes his mind, and rings Raghu up. Stop, I don't want to. Can he? Yes. His letter hasn't arrived yet. His call was quicker. Post ties the one who offered. Arrival ties the one who accepted. Say the two days once more. Tuesday, and Thursday. And how does an offer die? You take it back in time. The time that you set runs out. The other one doesn't do what you made a condition. Or you die, but then only if the other one knew about it before he said yes. The farmer posts his yes on Tuesday. Raghu had died on Monday, and the farmer didn't know. Contract? Yes. He didn't know it. Raghu believes that a contract needs a stamp paper and a registration. Mr. Sadashiva shakes his head. It needs four pillars, and they're in section ten. The first. Both want it freely, and they mean the same thing. If one's selling the red cow, and the other's buying the brown one, then nobody's agreed at all. The second pillar: both parties must be legally competent: old enough and of sound mind. The third. What they want is lawful, and so is the price. And the fourth, the law hasn't expressly called this agreement void. How many people do you need at least? Two. Nobody can promise himself something before a court. Now the question from four papers. Which of these isn't needed for a contract? Lawful object. Able parties. Registration. Free consent. Registration. In another exam paper, the option that wasn't needed for a valid contract was the consent of the largest partner. In a third it was, a vague meaning. If nobody knows what's meant, what's the agreement worth? Nothing. Void. Section ten. Say the four pillars. Free consent, competent parties, lawful consideration and object. And not declared void. A case, five marks. In Hassan, Chandrakala wants to buy a used coffee dryer. Umesh writes to her on the first of April, one lakh sixty thousand, valid until the tenth. She posts her yes on the eighth. It reaches him on the eleventh. One. Is Umesh bound, and since when? Since the eighth. She posted it in time. Two. On the ninth he sells it to somebody else and writes to her, my offer's withdrawn. In time? Too late. Three. On the tenth she'd like to get out herself. Can she? Yes, if her message is there before her letter. So before the eleventh. Four. Suppose she'd written, yes, for one lakh fifty. Is that a yes? That's a counter-offer. Five. Umesh says, we've no stamp paper, so nothing counts. Is that right? It counts. For a dryer the law asks for neither writing nor a stamp. Six short ones. One. From which day does the Act apply? First of September eighteen seventy-two. Two. Proposal plus acceptance makes? A promise. Three. Promise plus consideration? An agreement. Four. The one who makes the proposal, what's he called? The promisor. Five. In which case did a wife not get her thirty pounds? Balfour and Balfour. Six. When's an offer itself complete, when it's posted or when it's read? When the other one knows of it. Priyanka gives Nagaveni a form and a cloth for her hands. Go up the staircase once more, from the board to the court. And who's bound when, with a letter? The board invites. She offers, the bank says yes, that's a promise. With something for something it's an agreement, and with the law behind it a contract. The one who offered is tied by the post, the one who said yes by the arrival. Look at three things today that you agreed to without a word. A bus, a parking place, a cup of tea. Who promised what to whom? Nagaveni signs. And because she can't press oil and sell it at the same time, she needs a helper. Raghu knows one, he's strong and he's cheap. He's bringing him in the evening. The boy has just turned seventeen."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

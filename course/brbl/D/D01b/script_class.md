@@ -18,7 +18,7 @@ N001 · The boy lifts a sack of copra as if it was a pillow. Raghu beams. And he
 N002 · It's December.
 > 1 S: a boy with a sack on his shoulder and a wall calendar showing December
 
-N003 · Mr. Sadashiva closes his newspaper. This is the most asked case in the whole paper, he says. It came more than twenty times, and always under the same name. Today, who may sign at all, whether his yes was free, and what you can't promise anybody even if you both want to.
+N003 · Mr. Sadashiva closes his newspaper. This is the most asked case in the whole paper, he says. It came more than twenty times, and always under the same name. Today we cover four pillars of a valid contract: who may sign at all, whether his yes was free, what each side gives in return, and what you can't promise anybody even if you both want to.
 > 1 C: "WHO may sign? · was the YES free? · what may NOBODY promise?"
 
 
@@ -64,7 +64,7 @@ N016 · Nothing.
 > 2 B: "₹0"
 
 N017 · So what's the case about, in one sentence? And which section says who may make a contract?
-> 2 C: "MOHORI BIBEE = ? · section = ?" · H: 6 s
+> 2 C: "MOHORI BIBEE = ? · section = ?" · H: 9 s
 
 N018 · A minor's agreement is void from the beginning. Section eleven.
 > 2 C: "MINOR'S agreement VOID AB INITIO · SECTION 11"
@@ -102,7 +102,7 @@ N027 · Neither. There the partners sign, and the trustees.
 
 ## Was the yes free?
 
-N028 · Now the second pillar. Somebody's of age and clear in his head, and says yes. But why? Mr. Sharma, a branch manager, says to Mr. Gupta, sign the guarantee for your brother, or I'll see that you're charged with a crime. Mr. Gupta signs. Is he bound?
+N028 · That finishes our first pillar, who can sign. Now let's move to the second pillar: free consent. Somebody's of age and clear in his head, and says yes. But why? Mr. Sharma, a branch manager, says to Mr. Gupta, sign the guarantee for your brother, or I'll see that you're charged with a crime. Mr. Gupta signs. Is he bound?
 > 4 C: ""sign, or I'll file a criminal case" → bound?" · H: 6 s
 
 N029 · No, if he doesn't want to be. That was coercion, a threat with something that's forbidden. He may choose.
@@ -129,7 +129,7 @@ N035 · Now one for you, Priyanka. Money's scarce, and your bank asks for fourte
 N036 · No. That's the market, and the Act gives it as its own example.
 > 4 C: "✗ ordinary business when money is TIGHT"
 
-N037 · Third and fourth are both about something untrue. The dealer says, this press is two years old. He knows that it's nine. That's fraud.
+N037 · Now for the third and fourth ways a yes stops being free — both are about something untrue. The dealer says, this press is two years old. He knows that it's nine. That's fraud.
 > 4 C: "FRAUD ( section 17 ): untrue, and he KNOWS it, wants to deceive"
 
 N038 · Another one says the same. But he believes it himself, because it was in his papers. That's misrepresentation. What's the one thing that makes it different from fraud?
@@ -171,13 +171,13 @@ N048 · The third pillar is called consideration. Raghu says to the temple, I'm 
 N049 · No. Consideration means something in return. Nothing for nothing.
 > 5 C: "✗ no CONSIDERATION, no contract"
 
-N050 · And if she sells her old press for a thousand rupees, although it's worth ten thousand? Nobody forced her. Is it a good contract?
+N050 · And what if Nagaveni sells her old press for a thousand rupees, although it's worth ten thousand? Nobody forced her. Is it a good contract?
 > 5 C: "press worth ₹10,000 sold for ₹1,000, freely → valid?" · H: 4 s
 
 N051 · Yes. The law asks whether there's something in return, not whether it's enough.
 > 5 C: "✓ small price is enough, if the consent was free"
 
-N052 · There are three exceptions. The first is out of love, for near relatives, in writing and registered. The second is a promise to thank somebody for what he's already done for you.
+N052 · There are three exceptions. The first is out of love, for near relatives, in writing and registered. The second is a promise to pay or reward somebody for something he has already done for you voluntarily.
 > 5 C: "3 EXCEPTIONS ( section 25 ): 1 love, near relatives, written + registered · 2 past voluntary service · 3 = ?"
 
 N053 · Now a loan that's four years old. The time to sue is over. Then the customer writes, I'll pay it back, and signs it. He gets no new rupee for it. Does his paper count?
@@ -189,7 +189,7 @@ N054 · Yes. That's the third exception. A signed promise to pay a debt that's r
 
 ## Tiger skin
 
-N055 · And the fourth pillar. Diksha promises to supply tiger skins, five hundred ninety-nine rupees each. Both are of age, both want it, the price is clear. Is it a contract?
+N055 · Now the fourth pillar: the agreement itself must be lawful. Suppose Diksha promises to supply tiger skins, five hundred ninety-nine rupees each. Both are of age, both want it, the price is clear. Is it a contract?
 > 6 C: "DIKSHA: tiger skins, ₹599 each → valid?" · H: 5 s
 
 N056 · No. It's void, because the thing itself is forbidden. This one came five times, sometimes with elephant tusks.
@@ -207,7 +207,7 @@ N059 · And that matters for the bank. Somebody borrows money from you for the t
 N060 · Nothing, either. What's illegal stains everything beside it.
 > 6 C: "void too: ILLEGAL taints side agreements"
 
-N061 · And then the Contract Act has a short list of things that nobody can promise. Never to marry. Never to open an oil press again. Never to go to court. And bets.
+N061 · Beyond illegal deals, the Contract Act also lists a few promises that are void: a promise never to marry, a promise never to do your trade or open an oil press again, a promise never to go to court, and bets.
 > 6 C: "EXPRESSLY VOID: no MARRIAGE · no TRADE · no COURT · too VAGUE · BETS ( sections 26 to 30 )"
 
 N062 · Nagaveni buys the shop of an old oil dealer, with the good name it has in the town, its goodwill. He promises not to open one in the same street. Is that allowed?

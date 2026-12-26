@@ -1,6 +1,6 @@
 # C04 · "When the Season Allows It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/8/9.5/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 8 / 9.5 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 9 / 8.5 / 9.5 / 9.5 · Gemini 5 r4: 8.5 / 8 / 9.5 / 9; their points mended
 - Syllabus: C2.6, C2.7, C2.8 (first half) — delayed payment: the clock, the interest, the council.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". MSMED (Amendment) Act, 2026: from 15 October 2026 (the council's new composition from 15 December 2026); new section 18 not yet in force; old rules as traps only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Rukmini, jute bags (she); see `story_C.md` and `C_status.md`.
@@ -39,7 +39,7 @@ N007 · And shops, which only buy and sell? They can get an Udyam number too. Bu
 
 ## Fifteen, or forty-five
 
-N008 · Back to the bags. Shivappa took them on the first of June, and didn't write a word. So they count as accepted. You know this from the class with the staircase. On which day are they accepted?
+N008 · Back to the bags. Shivappa took them on the first of June, and didn't write a word. So they count as accepted. Remember from our earlier class: if the buyer takes delivery and raises no objection in writing, the goods count as accepted. On which day are they accepted?
 > 3 C: "Delivered 1 June, no written objection → accepted on ?" · H: 5 s
 
 N009 · On the same day. Now you look into the contract. Is there a date in it? When the season allows it, that isn't a date. So it's as if nothing was agreed. How many days does he have then?
@@ -60,7 +60,7 @@ N014 · So the latest day, from the first of June on?
 N015 · The sixteenth of July. Twenty-nine more days in June, and sixteen in July. Fifteen if nobody says anything, forty-five at the most.
 > 3 B: "29 + 16 = 45 → 16 JULY · 15 if silent, 45 if signed"
 
-N016 · Now once with a repair. It was asked like this. A small factory brings machine parts on the fifth of March. The buyer writes that one is broken. On the fifteenth it is repaired. When were they accepted?
+N016 · Now let's try one where the buyer objects and there is a repair — the exam actually asked it like this. A small factory brings machine parts on the fifth of March. The buyer writes that one is broken. On the fifteenth it is repaired. When were they accepted?
 > 3 C: "Delivered 5 March · written objection · repaired 15 March → accepted on ?" · H: 7 s
 
 N017 · On the fifteenth. Now fifteen days, and then the next one. Which is the appointed day?
@@ -85,7 +85,7 @@ N022 · One and a half per cent. Two lakh is unpaid. What does the first month c
 > 4 C: "Month 1: 2,00,000 × 1.5% = ?" · H: 8 s
 
 N023 · Three thousand. In the second month, the interest runs on the two lakh and also on the three thousand. Take the calculator. What does the second month cost?
-> 4 C: "Month 2: 2,03,000 × 1.5% = ?" · H: 12 s
+> 4 C: "Month 2: 2,03,000 × 1.5% = ?" · H: 15 s
 
 N024 · Three thousand forty-five. Together?
 > 4 C: "3,000 + 3,045 = ?" · H: 6 s
@@ -114,7 +114,7 @@ N030 · And the two lakh for the bags themselves? They're an ordinary expense. B
 N031 · In the year in which he really pays. In the old tax law that was section forty-three B, clause h. In the new one it's section thirty-seven.
 > 5 C: "year of ACTUAL PAYMENT · old s. 43B(h) → Income-tax Act 2025, s. 37(2)(g)"
 
-N032 · And the big companies of the Central Government have had a duty of their own since October twenty twenty-six. They have to pay the bills of small firms over a platform where small firms can sell their bills. It starts with a T. What's the platform called?
+N032 · Before we return to Rukmini, note one more recent rule: since October twenty twenty-six, big Central Government companies have had a payment duty of their own. They have to pay the bills of small firms over a platform where small firms can sell their bills. It starts with a T. What's the platform called?
 > 5 C: "Government companies: bills of MSMEs through an RBI-authorised platform = T…?" · H: 6 s
 
 N033 · TReDS.
@@ -141,7 +141,7 @@ N038 · At hers. The one who waits for her money shouldn't have to travel as wel
 N039 · And who sits there? The wrong option was three to seven people. From three to how many is it really?
 > 6 C: "MEMBERS: 3 to ?" · H: 5 s
 
-N040 · Five. In the chair there's been somebody new since the fifteenth of December twenty twenty-six. Before, it was the Director of Industries. That's how it is in all the old books. Now it's an officer of the State who's at least a Joint Director. A Deputy Director from Kalaburagi, may he take the chair?
+N040 · Five. And who chairs this council? There's been a change since the fifteenth of December twenty twenty-six. Before, it was the Director of Industries. That's how it is in all the old books. Now it's an officer of the State who's at least a Joint Director. A Deputy Director from Kalaburagi, may he take the chair?
 > 6 C: "Chair, old: DIRECTOR OF INDUSTRIES → since 15 December 2026: JOINT DIRECTOR or above · a Deputy Director?" · H: 6 s
 
 N041 · No, he's one step too low. And now at least one must be there who knows something about law, and one from an association of small firms.
@@ -192,7 +192,7 @@ N054 · At Neelamma's, in Karnataka.
 
 ## Six knots
 
-N055 · Six knots in the red thread. Undo each one with an answer.
+N055 · Now six quick questions — six knots in the red thread, undo each one with an answer.
 > 8 S: a red thread with six knots
 
 N056 · One. Without an agreement, within how many days?

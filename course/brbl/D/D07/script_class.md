@@ -75,10 +75,10 @@ N019 · Every pledge is a bailment. And is every bailment a pledge?
 N020 · No.
 > 3 C: "✗"
 
-N021 · One more case out of the bank. A customer takes a loan against his own fixed deposit. The exam offers you, is that an indemnity?
+N021 · One more everyday bank case. A customer takes a loan against his own fixed deposit. In the exam, one option asks: is that an indemnity?
 > 3 C: "loan against a FIXED DEPOSIT → indemnity?" · H: 4 s
 
-N022 · No. It's a secured loan, with a lien or pledge on the deposit, and the bank may set the one off against the other.
+N022 · No. It's a secured loan, with a lien or pledge on the deposit, and the bank can set off the unpaid loan against the deposit.
 > 3 C: "✗ LIEN / PLEDGE on the deposit + SET-OFF"
 
 
@@ -153,7 +153,7 @@ N043 · No. Until it's really sold she may redeem it, with the costs that her de
 
 ## The van that stays outside
 
-N044 · Raghu's delivery van is financed by the bank as well. But he drives it every day. Is that a pledge?
+N044 · Now, what if the bank finances something the borrower must keep using? Raghu's delivery van is financed by the bank as well. But he drives it every day. Is that a pledge?
 > 6 C: "van on loan, RAGHU drives it → pledge?" · H: 4 s
 
 N045 · No. Nobody's handed over anything. It's hypothecation.
@@ -189,7 +189,7 @@ N054 · Rather not.
 
 ## If they weren't hers
 
-N055 · Now something unpleasant. What if the bangles belonged to her sister? As a rule nobody can pledge what isn't his. But three times the law protects the bank, if it was honest and knew nothing.
+N055 · Now something unpleasant. What if the bangles belonged to her sister? As a rule nobody can pledge what isn't his. But in three exceptions the law still protects the bank, if it acted honestly and knew nothing.
 > 7 C: "pledge by a NON-OWNER: normally ✗ · 3 exceptions, pawnee in GOOD FAITH, no notice"
 
 N056 · The first one's a dealer who sells for others, the mercantile agent. The owner gave him the goods himself, and he pledges them in his ordinary business.
@@ -198,7 +198,7 @@ N056 · The first one's a dealer who sells for others, the mercantile agent. The
 N057 · What a mercantile agent is, stands in another Act, the one on the sale of goods.
 > 7 C: "defined in the SALE OF GOODS ACT, 1930"
 
-N058 · The second one got the thing by a trick. The contract can be cancelled, but nobody's done it yet.
+N058 · The second exception is someone who got the goods by a trick, under a voidable contract that can be cancelled, but nobody has cancelled it yet.
 > 7 C: "2. holds under a VOIDABLE contract, not yet rescinded ( section 178A )"
 
 N059 · And if it's stolen? Can the thief pledge it to the bank?
@@ -208,13 +208,13 @@ N060 · No. With a thief there never was a contract.
 > 7 C: "✗"
 
 N061 · The third one only has a small right in it. A pledges gold worth one lakh with B, for forty thousand. B goes on to C with it, and takes sixty thousand. For how much is C secured?
-> 7 C: "3. LIMITED INTEREST ( section 179 ): A → B ₹40,000 · B → C ₹60,000 · C is secured for ?" · H: 6 s
+> 7 C: "3. LIMITED INTEREST ( section 179 ): A → B ₹40,000 · B → C ₹60,000 · C is secured for ?" · H: 9 s
 
 N062 · Forty thousand. B couldn't give more than he had.
 > 7 C: "₹40,000"
 
-N063 · And Raghu with the ring from the bus? May he pledge it? In one paper the printed answer said yes.
-> 7 C: "a FINDER → may he pledge?" · H: 4 s
+N063 · What about a finder of lost goods, like Raghu with the ring he found on the bus? May he pledge it? One exam paper even printed yes.
+> 7 C: "a FINDER → may he pledge?" · H: 6 s
 
 N064 · No. He may only keep it till he gets his money.
 > 7 C: "✗ FINDER can't pledge"
@@ -243,7 +243,7 @@ N070 · Three. She doesn't pay. The bank sells next morning, without a word. Was
 N071 · That was wrong.
 > 8 C: "✗ WRONGFUL sale"
 
-N072 · Four. Another time. Notice given, debt five lakh forty thousand, sold for five lakh ninety. How much is over, and whose is it?
+N072 · Four. Take a fresh case. Notice is given, the debt is five lakh forty thousand, and the cotton sells for five lakh ninety thousand. How much is left over, and whose is it?
 > 8 C: "Q4. 5,90,000 − 5,40,000 = ? → whose?" · H: 7 s
 
 N073 · Fifty thousand, hers.

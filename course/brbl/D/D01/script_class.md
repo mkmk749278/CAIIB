@@ -1,6 +1,6 @@
-# D01 · "I Accept Your Loan" · CLASS EDITION (r1, with cue sheet)
+# D01 · "I Accept Your Loan" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 8 / 9.5 / 9; their points mended
 - Syllabus: D1.1, D1.2 — Indian Contract Act: definitions, offer, acceptance, revocation, essentials of a contract.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -105,7 +105,7 @@ N027 · Void from the start. Become void. Voidable.
 
 ## Yes, but
 
-N028 · Raghu wants to buy a hundred chairs for the reading room. The dealer offers them, fifty thousand. Raghu writes, I'll take them, but delivery's free. Has he said yes?
+N028 · Now let's see what happens when someone says yes with a condition. Raghu wants to buy a hundred chairs for the reading room. The dealer offers them, fifty thousand. Raghu writes, I'll take them, but delivery's free. Has he said yes?
 > 5 C: "offer: 100 chairs, ₹50,000 · answer: "yes, WITH free delivery" → acceptance?" · H: 5 s
 
 N029 · No. A yes with a but is a no with a new offer. It's called a counter-offer.
@@ -117,7 +117,7 @@ N030 · And then the dealer says nothing, but he delivers the chairs. Now Raghu 
 N031 · Yes. The dealer said yes to the new offer, with his hands. So Raghu must pay, and delivery's free.
 > 5 C: "✓ acceptance BY CONDUCT · on Raghu's terms: pay, free delivery"
 
-N032 · You can say yes in three ways. With your mouth, on paper, or by doing it. When you take money out of the machine, you've signed nothing, and still you've agreed to something.
+N032 · You can say yes in three ways. With your mouth, on paper, or by doing it. When you withdraw cash from an A-T-M, you've signed nothing, yet you've entered into a contract by conduct.
 > 5 C: "EXPRESS: spoken or written · IMPLIED: by conduct ( cash machine )"
 
 N033 · So can a contract be only spoken?
@@ -135,7 +135,7 @@ N036 · Yes, it may. The advertisement only invited offers. The offer came from 
 
 ## The letter on its way
 
-N037 · Raghu writes a letter to a farmer in Tiptur, I'll buy your copra for eighty thousand. On Monday the farmer reads it, and with that the offer is complete. On Tuesday he posts his yes. On Thursday it arrives at Raghu's. When's Raghu bound?
+N037 · Now, when an offer and acceptance travel by post, when is each side bound? Raghu writes a letter to a farmer in Tiptur, I'll buy your copra for eighty thousand. On Monday the farmer reads it, and with that the offer is complete. On Tuesday he posts his yes. On Thursday it arrives at Raghu's. When's Raghu bound?
 > 6 C: "offer read Monday · yes POSTED Tuesday · yes ARRIVES Thursday → Raghu bound from ?" · H: 7 s
 
 N038 · On Tuesday. As soon as the yes is in the post and the farmer can't get it back, the one who made the offer is tied.
@@ -180,7 +180,7 @@ N049 · Raghu believes that a contract needs a stamp paper and a registration. M
 N050 · The first. Both want it freely, and they mean the same thing. If one's selling the red cow, and the other's buying the brown one, then nobody's agreed at all.
 > 7 C: "1 FREE CONSENT · same thing in the same sense ( CONSENSUS AD IDEM )"
 
-N051 · The second. Both are able to. Old enough, of sound mind. The third. What they want is lawful, and so is the price. And the fourth, the law hasn't expressly called this agreement void.
+N051 · The second pillar: both parties must be legally competent — old enough and of sound mind. The third. What they want is lawful, and so is the price. And the fourth, the law hasn't expressly called this agreement void.
 > 7 C: "2 COMPETENT parties · 3 LAWFUL consideration and object · 4 not DECLARED VOID"
 
 N052 · How many people do you need at least?
@@ -195,7 +195,7 @@ N054 · Now the question from four papers. Which of these isn't needed for a con
 N055 · Registration.
 > 7 C: "✗ REGISTRATION"
 
-N056 · In another paper the wrong option was, the consent of the largest partner. In a third it was, a vague meaning. If nobody knows what's meant, what's the agreement worth?
+N056 · In another exam paper, the option that wasn't needed for a valid contract was the consent of the largest partner. In a third it was, a vague meaning. If nobody knows what's meant, what's the agreement worth?
 > 7 C: ""vague and indefinite meaning" → essential, or VOID?" · H: 5 s
 
 N057 · Nothing. Void.

@@ -1,0 +1,150 @@
+<title>D05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "At the barber's + Another deal + The debtor walks free + Waiting, or promising to wait + One of two is let go + I don't want to any more + Said wrong, or not said + Boats in Udupi + The quick round + The other cheek (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "Half a year's rest they gave him, says the barber, and holds the razor still. Didn't you know? Raghu sits there with foam on one cheek, and he had no idea. Fifteen minutes later he's at Mr. Sadashiva's table, still with some foam behind his ear. Am I free now? The old man asks who promised what to whom. Raghu had promised to stand for a loan with twelve instalments. And now there's another loan, one with a pause in it. Today, what legally discharges a surety, sets him free, and what doesn't, even though it looks just the same. Think of it like this. You stand for a rope that's five metres long. Then somebody makes it eight, and doesn't tell you. You never promised that. If the bank changes something in the deal with the debtor, and the surety hasn't agreed, he's free. But only for what comes after that. Raghu also stands for Nagaveni's account, up to five lakh. She's drawn four and a half lakh. Then the bank raises the limit to eight, and nobody asks Raghu. How much is he still liable for? For the four and a half that were there before. Not for a rupee that she draws after that. In the exam somebody writes, he's free of everything, the old and the new. Right, or wrong? Wrong. And what if the change is kind? The bank pays the loan out two months earlier than agreed. That's nice, isn't it? He's free. Kind or not, it's a different deal. So what does Priyanka do before she changes anything? She gets the surety's signature. The second way. The bank writes to Manjunath, you're free, we don't want anything more. What about Raghu? He's free as well. If there's no debt any more, nobody has to stand behind it. But if Manjunath goes bankrupt, and a court frees him from his debts? Then it wasn't the bank. It was the law. Is Raghu free? No. That's exactly what a surety's for. Bank lets him go. Court lets him go. In which case does Raghu keep on paying? With the court. And now the barber's news. Half a year's rest. Everything hangs on one word. Did the bank promise it to Manjunath? Or did it simply not do anything? In the first case there's an agreement. You don't have to pay until November. Raghu wasn't asked. Free or not? Free. Because now he couldn't go to Manjunath himself and say, pay. In the second case the bank's just lazy. The instalment doesn't come, and the file lies there for a year. Free? No. Waiting isn't a promise. And there's a third one, for the very sharp. The bank promises the time not to Manjunath, but to his father-in-law. Does that make Raghu free? Not free. Manjunath himself can't rely on it. Agreed with the debtor. Agreed with somebody else. Just waited. Which one frees him? Only the first. So what was it at the barber's? A letter, signed by both sides, six months more. So is Raghu free? He's free. He jumps up, and wipes the foam off. Sometimes two people stand for one loan. The bank likes the second one, and writes to him, you're out. What about the first? He stays. Many think that he must be free, because Manjunath's release frees everybody. Debtor released, surety free. Co-surety released, is the other surety free? Not free. And the one who was let go, is he quite free now? Towards the bank, yes. And if the first one has to pay it all? Then he still has to give him his part. The bank can only give away what belongs to it. Which statement's wrong? A continuing guarantee can't be revoked. A released fellow surety still has to share. The first, and we're coming to that now. Raghu stands for Nagaveni's account, day after day. Can he say one morning, from today, not any more? Yes. By giving notice to the bank, and only for future transactions. What was drawn up to then stays. With a loan that's been paid out once, he can't. What if he dies? His widow doesn't write to the bank, she's got other worries. And on the next day Nagaveni draws fifty thousand. Does his estate stand for that? No. Death ends it by itself, for everything new. No letter's needed. And for the four and a half lakh from before? Yes. What he's left behind stands for that. While alive, he has to give written notice; on death, no notice is needed. A dealer sends flour, and Raghu stands for the bill. The bill's been signed already. On the next day Raghu writes, I'm revoking it. Does he have to stand for this bill? Yes. That one came first. And finally, a guarantee can be invalid from the beginning. The bank says to Raghu, the shop's running very well. It knows that it isn't true. Does the guarantee count? It doesn't count. Nor if the bank keeps quiet about something important. Somebody stands for the honesty of a cashier. The bank knows that there was money missing two years ago, and says nothing. Does that guarantee count? Doesn't count. And if Manjunath himself lied to his cousin, and the bank didn't know anything about it? Then it counts. The bank isn't responsible for the family's lies. A case, five marks. In Udupi, Vasanti stands for her neighbour Keshava. He has an account for his boats, up to six lakh, and he's drawn four. In May the bank raises it to ten, without asking her. In July he draws three more. One. For how much does she stand? For the four lakh from before May. Two. The bank lets eight months pass, and doesn't go to court. Does that free her? No. Three. Suppose the bank had agreed with Keshava in writing, no instalments until next monsoon. Would she be free then? Then yes. Four. Keshava goes bankrupt, and the court frees him. Is she free, too? She stays liable. Five. A second neighbour had signed too, and the bank let him go. Vasanti pays the four lakh. Does she get something from him? Yes, his half. Six short ones. One. The deal's changed without asking. For what is he free? For what comes after. Two. Bank releases the debtor? Surety free. Three. Bank only waits? Not free. Four. Surety dies. Is a letter needed? No. Five. Time promised to a third person? Not free. Six. Can a continuing guarantee be stopped? Yes, for the future. Raghu goes back to the barber, for the other cheek. Which four things set him free, and which four look like it and don't? Free by a change without his word, by the release of the debtor, by time that was promised, and by silence about something serious. Not free by waiting, by insolvency, by the release of a fellow surety, or by time promised to somebody else. Look for the word consent in any guarantee form of your bank. What's the surety agreeing to there in advance? Priyanka's quite pale that day. The bank's lost two lakh through one letter. And in the evening she hears that Raghu's paid all the same, voluntarily, because it's his cousin. Now he stands in front of her and says, and what do I get from it?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

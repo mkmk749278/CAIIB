@@ -69,7 +69,7 @@ N016 · Let's clean one up. Profit before tax ninety crore. In it, fifteen of in
 N017 · Eighty. The interest back in, the other income out.
 > 3 B: "90 + 15 − 25 = ₹80 crore"
 
-N018 · The firm paid twenty-eight crore in tax. Without the fifteen crore of interest it would have had less to take off, so it would have paid more. How much more, at thirty per cent?
+N018 · The firm paid twenty-eight crore in tax. Without the fifteen crore of interest expense, the firm would have had less to deduct from its taxable profit, so it would have paid more tax. How much more, at thirty per cent?
 > 3 C: "Tax paid 28 · tax saved by interest: 15 × 30% = ?" · H: 7 s
 
 N019 · Four and a half more.
@@ -87,7 +87,7 @@ N022 · So twenty-eight, plus four and a half, minus seven and a half. How much 
 N023 · Twenty-five crore. Take that from the operating profit of eighty, and fifty-five crore remains.
 > 3 B: "ADJUSTED TAXES = 25 · 80 − 25 = ₹55 crore"
 
-N024 · Many old notes write both with a plus. Why's that wrong?
+N024 · Many old notes add both tax adjustments with a plus sign. Why is that wrong?
 > 3 C: "28 + 4.50 + 7.50 = 40 → ✗ why?" · H: 7 s
 
 N025 · That tax belongs to the securities, not to the business. It comes off.
@@ -102,7 +102,7 @@ N027 · Add. Fifty-eight.
 
 ## What's stuck in it
 
-N028 · Now six crore is earned. Is that a lot? If somebody earns six crore with a tea stall, it's a wonder. With an airport it's a disaster. So one has to know how much money is stuck in it.
+N028 · Now come back to Kudla Foods, where six crore of NOPAT is earned. Is that a lot? If somebody earns six crore with a tea stall, it's a wonder. With an airport it's a disaster. So one has to know how much money is stuck in it.
 > 4 C: "₹6 crore: good or poor? → on how much CAPITAL?"
 
 N029 · From the side of those who gave it. Lenders ten, owners thirty-two. But two of it lie in the bank and don't work. How much works?
@@ -111,7 +111,7 @@ N029 · From the side of those who gave it. Lenders ten, owners thirty-two. But 
 N030 · Forty crore. The invested capital.
 > 4 B: "INVESTED CAPITAL = 10 + 32 − 2 = ₹40 crore"
 
-N031 · Now look from the other side of the balance sheet, from the assets. All assets are fifty crore. Take away what she owes to suppliers, eight, because they don't ask for interest. And take away two crore of idle cash. What's left?
+N031 · Now look from the other side of the balance sheet, from the assets. All assets are fifty crore. Take away what Kudla owes to suppliers, eight crore, because they don't ask for interest. And take away two crore of idle cash. What's left?
 > 4 C: "OPERATING side: assets 50 − suppliers 8 − cash 2 = ?" · H: 6 s
 
 N032 · Also forty.
@@ -159,7 +159,7 @@ N044 · Usually the opening capital. Because with that the profit was earned.
 
 ## The roasters that ate the cash
 
-N045 · So where are the two crore, that Akash is missing? He looks at Rohini. She points through the window. There stands the new roaster, still in its plastic.
+N045 · Now we have Kudla's six crore of NOPAT, but only four crore of cash. So where are the two crore that Akash is missing? He looks at Rohini. She points through the window. There stands the new roaster, still in its plastic.
 > 6 S: a new machine wrapped in plastic
 
 N046 · It cost three crore. In the same year the old machines lost two crore in value, that's the depreciation. And one crore more of cashews lie in the store. What's new, less what's worn out, plus the extra stock. How much is the net investment?
@@ -195,7 +195,7 @@ N055 · No. In the net value it's off already.
 
 ## Case: Sathodi Motors
 
-N056 · Five marks from the waterfall road. Rekha makes small motors, and Bosco from the bank wants to know if it's worth it. All numbers in crore. Operating profit twenty, tax twenty-five per cent. Debt forty, equity fifty, cash fifteen. And the money costs thirteen per cent.
+N056 · Now a five-mark case study. Rekha makes small motors, and Bosco from the bank wants to know if her business is worth financing. All numbers in crore. Operating profit twenty, tax twenty-five per cent. Debt forty, equity fifty, cash fifteen. And the money costs thirteen per cent.
 > 7 C: "Case · Sathodi Motors, Yellapur · Rekha, Bosco (₹ crore) · EBIT 20 · tax 25% · debt 40 · equity 50 · cash 15 · cost of capital 13%"
 
 N057 · Question one. The net operating profit after tax?
@@ -259,7 +259,7 @@ N075 · Forty-five.
 > 8 B: "45"
 
 N076 · Five. NOPAT twenty-four, average capital one hundred sixty. The return on it?
-> 8 C: "Q5. 24 ÷ 160 = ?" · H: 6 s
+> 8 C: "Q5. 24 ÷ 160 = ?" · H: 9 s
 
 N077 · Fifteen per cent.
 > 8 B: "15%"

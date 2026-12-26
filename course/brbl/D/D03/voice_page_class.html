@@ -1,0 +1,150 @@
+<title>D03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The draft that isn't there + Two people, one sentence + What may he ask for? + Must the bank pay first? + The shop that burns + Promises nobody spoke + Fire in Kundapura + The quick round + Found (N001–N077)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N077", "text": "A man from Gubbi has lost a paper. A demand draft for eighteen thousand. He's turned out every pocket, and his bag, and he's even looked in the well. Please make me a second one, he says. Priyanka hesitates. And if somebody turns up tomorrow with the first? Then I've paid twice. Then I'll stand for the loss, says the man. Mr. Sadashiva puts his spoon down. He's just said something that has a section of its own. It came in more than sixty questions, and most of them ask only how many people are in it. Who promised what to whom? The man to the bank, that he'll save it from a loss. More people aren't needed. The one who promises is the indemnifier. The one who's protected is the indemnity holder. So how many parties are there? This question came sixteen times without any choices. Two. If somewhere it says three, it's wrong. And the section? A hundred twenty-four. The one after it, a hundred twenty-five, says what the protected one may ask for. Where does the loss come from, in the Act? From the promiser himself, or from what some other person does. A says to B, if C goes to court against you, I'll stand for it. Who's the indemnifier, and who's the holder? And who's C? A's the indemnifier, B's the holder. C isn't in the contract at all. Does it have to be in writing? The bank wants a paper with a stamp, of course. But the Act? No. Spoken's enough. It can even be there without anybody saying it. Now think of Raghu's cousin again, from Saturday. Raghu said to Priyanka, if there's a loss, I'll stand for it. And then he said, if my cousin doesn't pay, I will. Listen closely. Is that the same? No. In the second sentence there are suddenly three. That's a guarantee, and it's got the next class. The man with the draft. A father who signs for his son's loan. Which is which? Indemnity, guarantee. And if the exam asks for the number of parties in all the special contracts of this chapter? Guarantee has three; all the others have two. Suppose that two months later somebody really turns up with the first draft. The bank's sued, and has to pay. What does it get from the man from Gubbi? First, what the court made it pay. Second, what the lawyer cost. If it's defended itself sensibly, and he hadn't forbidden it. And third, if the bank agreed with the other side, for less? That too. A compromise, if it was sensible and not against his orders. The claim was two lakh. The lawyer cost fifteen thousand. How much may the bank ask for? Two lakh fifteen thousand. And if it's gone to court against his clear no, and lost? Then it bears the costs itself. Now the question that came again and again. The court's decided, the bank has to pay two lakh. It hasn't paid yet. May it already go to the man and say, now it's your turn? Or does it have to pay first? It may already. A judge in Bombay said that in nineteen forty-two. If you first had to be ruined yourself, what good would the promise be? The case is called Gajanan Moreshwar against Moreshwar Madan. So the list of rights in the Act isn't the whole list. And if somebody only threatens, I'm going to sue you one day? Not yet. A threat alone is only talk. When does the liability of the indemnifier begin, then? When he's signed? When the loss is certain? Or when the money's gone? When it's certain. From then on the time for going to court runs. Indemnity has no period of its own, so the general one counts, three years. The liability was certain in March twenty twenty-four. Until when can the bank go to court? Until March twenty twenty-seven. And now to insurance. A shopkeeper insures his shop against fire. The company says, if it burns, we'll stand for the loss. Who's the company in our words? The indemnifier. And the shopkeeper's the holder. That came in ten different forms. Fire, ships, cars, burglary. All of that makes good a loss. And if it only cost four lakh, he gets four, even if he's insured for ten. Now compare that with life insurance. Suppose your grandfather has a policy with LIC. He dies, and the family gets ten lakh. Did somebody work out what he was worth? No. You can't make good a life. A fixed sum was promised. So life insurance is no indemnity. Sort them. A godown against fire. A life. A ship. Which of them are indemnities? Yes, no, yes. And the exam sometimes asks simply, which of these is an indemnity: a loan, an insurance policy, a sale, a lease? The insurance policy. They mean the ordinary kind. And whoever insures his shop must say everything that matters. If he keeps quiet about the gas bottles in the back room? The insurance company can cancel the policy and refuse to pay, because insurance rests on utmost good faith. Now let's leave insurance and look at implied indemnity: where an indemnity exists by law even though nobody said a word. A father pays the bank, because his son hasn't. What may he ask of his son? That he gives it back. The son's promised it, by law, silently. Priyanka sends a messenger to sell an old scooter for the bank. He's sued, because it wasn't the bank's at all. He did it in good faith. Who stands for it? The bank. And if she'd told him, go and beat up the man from Gubbi? Then no promise in the world would count. Because an indemnity's an ordinary contract. Free consent, people who are able to make a contract, a lawful aim. If one of these is missing, the bond's only waste paper. A case, five marks. In Kundapura, Savithri has a shop for fishing nets, insured against fire for ten lakh. In March it burns. The loss is six lakh. Ganapayya looks at it for the insurance. One. How much does she get? Six lakh, the real loss. Two. Who's the indemnity holder here? Savithri. Three. Her husband dies in the fire. He had a life policy for fifteen lakh. Do they calculate his loss, too? No. Fifteen lakh, that's not an indemnity. Four. She lost a deposit receipt in the fire. For a new one, the bank asks for a paper that she'll make good any loss. How many parties? Two. Five. A court orders the bank to pay twenty thousand because of the old receipt. It hasn't paid yet. May it ask Savithri already? Yes. Six short ones. One. The section with the definition? A hundred twenty-four. Two. The one who promises, what's he called? Indemnifier. Three. Must it be written? No. Four. Is LIC's life policy an indemnity? No. Five. How long can you sue? Three years. Six. A sensible compromise, does the holder get it back? Yes. The man signed, and he got his second draft. Tell me for the last time: how many parties are in an indemnity, which section defines it, when can the holder claim, and which insurance does not count as indemnity? Two. A hundred twenty-four. As soon as it's certain. And life insurance. Which papers of yours contain the sentence, I'll make good the loss? Look at the one for your locker. Three days later the man's back, quite red in the face. The first draft was in his best shoes. Priyanka laughs, and tears it up. And Raghu? His cousin's sitting there again, and this time Raghu says the other sentence. If he doesn't pay, I will."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

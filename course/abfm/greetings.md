@@ -95,3 +95,5 @@
 | D24b | Mr. Whitcombe has sent a picture. A long table with seven chairs,… | Yazhini puts down her pencil. | Dholera Bay Acquisition (Zarine, Kunal) |
 | D01 | The onions on the tray were wet in the morning, and now,… | First somebody will offer Yazhini something that's called a share, and isn't one. | Nallur Bakery Ovens (Tamilarasi, George) |
 | D17 | Kabir's screen shows one single word. Memory. Then it goes dark. He's… | You need a hundred cellars that work together. | Alleppey Coir Mats (Dinesh, Annamma) |
+| D23 | We're a company without a product, says the mail. No factory, no… | Five left, then. | Surat Grid Cells (Bhavin, Nidhi) |
+| D03 | I don't want any shares today, says the voice on the telephone.… | A loan, it says there, that wakes up one day and is a share. | Udumalai Windmill Parts Limited (Kalpana, Yasin) |

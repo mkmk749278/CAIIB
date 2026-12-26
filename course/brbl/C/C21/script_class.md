@@ -1,6 +1,6 @@
 # C21 · "A Very Big Clock" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/9/9.5/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 9 / 9.5 / 9 · Gemini 1 r3: 8 / 9 / 9 / 9 · Gemini 5 r4: 8.5 / 9 / 9.5 / 9; their points mended
 - Syllabus: C16.5, C16.9 — the time limits, withdrawal, who may not bid, what a plan must pay, approval and effect.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice and is in insolvency; Shivappa is an operational creditor; two banks have lent it ₹26 crore and ₹14 crore; see `story_C.md` and `C_status.md`.
@@ -60,16 +60,16 @@ N014 · Ninety. But since May twenty twenty-six, it's only possible in a certain
 N015 · Before the first call for offers has gone out. Because after that, strangers have already started to put work into it.
 > 3 C: "BEFORE the first INVITATION FOR RESOLUTION PLANS"
 
-N016 · In the old books it's different. Earlier you could turn back even before the committee existed. If that's in the options today?
+N016 · What if they'd wanted to turn back even before there was a committee? Old books say that's allowed. Is it right today?
 > 3 C: "Withdrawal BEFORE the committee is formed → today ?" · H: 5 s
 
-N017 · Wrong.
+N017 · Not any more.
 > 3 C: "✗ old rule"
 
 
 ## Who may not buy
 
-N018 · Now somebody wants to have the firm. He makes an offer, and this offer's called a resolution plan. On the fourth day a man in a fine suit came in, says the woman at the desk. He wanted to buy Golden Grain very cheaply, without its debts. It was the owner himself.
+N018 · Now suppose somebody wants to buy and revive the firm. He makes an offer, and this offer's called a resolution plan. On the fourth day a man in a fine suit came in, says the woman at the desk. He wanted to buy Golden Grain very cheaply, without its debts. It was the owner himself.
 > 4 C: "RESOLUTION PLAN = an offer to take over and rescue the firm"
 
 N019 · Shivappa laughs so loudly that the cardboard number falls off. The Code thought of that. Section twenty-nine A. Who is not allowed to make an offer? Whoever could pay but doesn't want to. What do banks call him?
@@ -99,7 +99,7 @@ N025 · A plan's come in. Before anybody else gets anything, it has to pay somet
 N026 · The costs of the process.
 > 5 C: "PROCESS COSTS"
 
-N027 · Then it's about those who can't defend themselves. Shivappa has no vote at the first table. So the law looks after him. It works out two amounts. What would he get if the firm were sold off? And what would he get if the money of the plan were shared out in the order of the law? As a supplier, he gets at least one of them. The higher or the lower one?
+N027 · Next, the law protects those who have no vote in the creditors' committee — operational creditors like Shivappa. So the law looks after him. It works out two amounts. What would he get if the firm were sold off? And what would he get if the money of the plan were shared out in the order of the law? As a supplier, he gets at least one of them. The higher or the lower one?
 > 5 C: "OPERATIONAL CREDITOR gets at least the ? of: LIQUIDATION VALUE | share of the plan money by the legal order" · H: 7 s
 
 N028 · The higher one. And now a lender that voted against the plan. Since May twenty twenty-six, it's protected too, but only with the lower of its two amounts. That's how you remember it. No vote, higher. Voted against it, lower.
@@ -147,7 +147,7 @@ N041 · No. The clean sheet's for the firm, not for him. And if he broke the law
 
 ## Case: Savanur Cold Store
 
-N042 · Five marks from Savanur. Savanur Cold Store Private Limited is a small firm in insolvency. Neelima runs the process. On day a hundred seventy, the committee wants ninety days more. The first call for offers has gone out, and then the owner makes peace with ninety-two per cent of the lenders. There are two bidders. Yusuf's a wilful defaulter. The other plan would pay a supplier either forty or fifty-five lakh, by the two ways of counting. For a lender that votes against it, it's three crore twenty lakh or two crore eighty.
+N042 · Now let's test five marks with a case study from Savanur. Savanur Cold Store Private Limited is a small firm in insolvency. Neelima runs the process. On day a hundred seventy, the committee wants ninety days more. The first call for offers has gone out, and then the owner makes peace with ninety-two per cent of the lenders. There are two bidders. Yusuf's a wilful defaulter. The other plan would pay a supplier either forty or fifty-five lakh, by the two ways of counting. For a lender that votes against it, it's three crore twenty lakh or two crore eighty.
 > 7 C: "Case · Savanur Cold Store Private Limited, MSME · Neelima · day 170 · peace with 92% after the invitation · Yusuf: WILFUL DEFAULTER · supplier 40 / 55 lakh · dissenting lender 3.20 / 2.80 crore"
 
 N043 · Question one. How many per cent of the votes do the ninety days need?
@@ -183,7 +183,7 @@ N052 · Two crore eighty lakh.
 
 ## Six small numbers to stick on
 
-N053 · Take the small numbers and stick them on.
+N053 · Now six quick revision questions — take the small numbers and stick them on the clock.
 > 8 S: small paper numbers on a cardboard clock
 
 N054 · One. The normal time is how many days?
@@ -225,8 +225,8 @@ N065 · One year.
 
 ## From the first day to the clean sheet
 
-N066 · Tell me the way of a plan, from the first day until the clean sheet. Which numbers do you pass?
-> 9 C: "ADMISSION → … → CLEAN SHEET: numbers?" · H: 20 s
+N066 · Walk through the journey of a resolution plan from day one until the clean sheet. Which key numbers do you pass along the way?
+> 9 C: "ADMISSION → … → CLEAN SHEET: numbers?" · H: 25 s
 
 N067 · A hundred eighty days, ninety more with sixty-six per cent, three hundred thirty at the end. Bidders with a clean past. Suppliers the higher amount, lenders against it the lower one. Sixty-six per cent for the plan. Thirty days at the tribunal. Then it binds everybody.
 > 9 M: "CLOCK from admission: 180 + 90 ( 66%, once ) · cap 330 with court cases | WITHDRAWAL: 90%, only after the committee is formed and before the first invitation ( 26 May 2026 ) | s. 29A: wilful defaulter, NPA ≥ 1 year, insolvent, barred director, connected persons · affidavit · MSME: NPA bar lifted, wilful defaulter not | PLAN pays: process costs · supplier ≥ HIGHER · dissenting lender ≥ LOWER | COMMITTEE 66% · NCLT 30 days · Competition Commission before the NCLT | BINDS all, also tax · guarantors and old offenders not freed"
