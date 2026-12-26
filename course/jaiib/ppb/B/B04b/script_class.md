@@ -122,7 +122,7 @@ N026 · And you, asks Mrs D'Souza, how safe are you? A good question. She is abo
 
 > 1 C: "How much own capital must a bank have?"
 
-N027 · A bank counts every loan with a weight. A loan to the Central Government in rupees weighs nothing, nought per cent. A loan to a shaky company weighs much.
+N027 · A bank counts every loan with a weight. A loan to the Central Government in rupees weighs nothing, zero per cent. A loan to a shaky company weighs much.
 
 > 1 C: "RISK WEIGHT · rupee claims on the CENTRAL GOVERNMENT: 0 %"
 
@@ -192,7 +192,7 @@ N043 · Farzana lends to the Central Government in rupees. What weight does she 
 
 > 1 C: "Q3. Rupee loan to the Central Government → risk weight?" · H: 5 s
 
-N044 · Nought.
+N044 · Zero.
 
 > 1 C: "0 %"
 
