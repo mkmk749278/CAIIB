@@ -132,7 +132,7 @@ N029 · But is it forbidden? RBI once told the banks to keep away from it. The S
 
 > 1 C: "RBI's ban on banks (2018) set aside by the SUPREME COURT, 4 March 2020"
 
-N030 · It must look closely at such a customer all the same.
+N030 · Even so, the bank must still carry out strict checks on such a customer.
 
 > 1 C: "KYC and anti-money-laundering checks stay"
 
@@ -140,7 +140,7 @@ N031 · Bitcoin and the digital rupee. In which one does someone promise to pay 
 
 > 1 C: "Somebody promises to pay: bitcoin or e₹?" · H: 4 s
 
-N032 · For the digital rupee.
+N032 · The digital rupee.
 
 > 1 C: "e₹: RBI"
 
@@ -214,7 +214,7 @@ N048 · Yes. Today ten lakh is enough.
 
 ## What technology has changed for us
 
-N049 · Gowri looks around in our own room. When I began, she says, there were nineteen of us, and people waited for an hour.
+N049 · So money has changed, from the note to the chip. And with it the whole bank has changed. Gowri looks around in our own room. When I began, she says, there were nineteen of us, and people waited for an hour.
 
 > 1 C: "IT in banking"
 
@@ -222,7 +222,7 @@ N050 · Cheap internet and the phone have changed that. A payment at the counter
 
 > 1 C: "Affordable internet + mobile → lower cost per transaction, wider reach"
 
-N051 · But it also brings new worries. If two banks become one, and their computers do not understand each other, it takes years.
+N051 · But it also brings a new worry, and the paper asks for it. If two banks become one, and their computers do not understand each other, it takes years.
 
 > 1 C: "MERGERS: incompatible IT systems = a real problem"
 
@@ -230,7 +230,7 @@ N052 · So nobody can say any more that computers are only an extra for a bank.
 
 > 1 C: ""IT is optional" ✗ · "IT is only for communication" ✗"
 
-N053 · Two banks merge. One uses Finacle, the other one something quite different. What is the biggest problem: the furniture, or the systems?
+N053 · Two banks merge. One runs a core banking software called Finacle, and the other runs a different one. What is the biggest problem: the branches, or the computer systems?
 
 > 1 C: "Merger: biggest problem?" · H: 4 s
 
@@ -320,7 +320,7 @@ N073 · The wholesale one, on the first of November twenty twenty-two.
 
 ## From memory
 
-N074 · The note goes back into the purse, and three things. One. Which question separates the digital rupee from bitcoin?
+N074 · The note goes back into the purse, so let us quickly check three things from memory. One. Which question separates the digital rupee from bitcoin?
 
 > 1 C: "Memory 1: the one question?" · H: 6 s
 
@@ -328,7 +328,7 @@ N075 · Who owes it to you? Second. Small payments and large ones. What does the
 
 > 1 C: "Memory 2: anonymity?" · H: 6 s
 
-N076 · Small ones stay silent, large ones can be traced. And the last one. What is a regulatory sandbox used for?
+N076 · Small ones stay anonymous, and large ones can be traced. And the last one. What is a regulatory sandbox used for?
 
 > 1 C: "Memory 3: sandbox?" · H: 6 s
 

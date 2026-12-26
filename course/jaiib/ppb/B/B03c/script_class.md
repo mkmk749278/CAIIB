@@ -1,6 +1,6 @@
 # B03c · "A Limit for a Giant" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B03 (working capital gap, Tandon's three methods, choosing a method)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.4 (assessment of working capital).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Mrs D'Souza (finance head of a steel mill). Case: Vashishti Commercial Bank, Chiplun: Aditi, Konkan Foods, Rahim Castings, Mr Joglekar.
@@ -14,7 +14,7 @@ N001 · Her car is longer than our parking space. Mrs D'Souza looks after the mo
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · You know why the two rules that you have do not help. The one with the sales ends at five crore. And her mill is busy all year, so there is no worst month.
+N002 · You know why the two rules that you have do not help. The turnover method ends at five crore. And her mill is busy all year, so there is no worst month.
 
 > 1 C: "Homework: turnover method ends at Rs 5 crore · cash budget is for seasons"
 
@@ -244,7 +244,7 @@ N055 · Of all current assets.
 
 > 1 C: "Total current assets"
 
-N056 · Four. Which current ratio belongs to the second method?
+N056 · Four. Which current ratio do you get in the second method?
 
 > 1 C: "4. Method II: minimum current ratio?" · H: 5 s
 

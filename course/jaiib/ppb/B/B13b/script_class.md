@@ -1,6 +1,6 @@
 # B13b · "Peace on a Sunday" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B13 (Lok Adalat, Limitation Act)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 7 of 7 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.4, B8.5 (Lok Adalat, Limitation Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Kumbar Eranna (old potter), his granddaughter Suma. Case: Pench Commercial Bank, Parseoni: Lokesh, Rabia, Mr Wankhede, Tekchand.
@@ -24,7 +24,7 @@ N003 · Here nobody wins. Both give a little.
 
 ## The people's court
 
-N004 · Who puts up the chairs? The legal services authorities, in the State, in the district, and down to the taluk. There is a law for it, from nineteen eighty-seven.
+N004 · Who puts up the chairs? The legal services authorities, in the State, in the district, and down to the taluk. There is a law for it, the Legal Services Authorities Act of nineteen eighty-seven.
 
 > 1 C: "LEGAL SERVICES AUTHORITIES ACT 1987 · organised by State, District, Taluk authorities (and Supreme Court / High Court committees)"
 
@@ -48,7 +48,7 @@ N009 · What is this paper worth? As much as the decree of a civil court.
 
 > 1 C: "AWARD = DECREE of a civil court"
 
-N010 · And tomorrow, when Eranna's nephew tells him that he should have paid less? Can he appeal?
+N010 · What do you think, tomorrow, if Eranna's nephew tells him he should have paid less, can he appeal?
 
 > 1 C: "Next day: appeal against the award?" · H: 5 s
 
@@ -78,7 +78,7 @@ N016 · You know this clock from the loan papers. It is the limitation period, a
 
 > 1 C: "Ordinary loan, promissory note: 3 YEARS"
 
-N017 · And if the bank comes after four years, and Eranna says nothing about it in court? Does the judge have to spot it himself?
+N017 · What would you guess, if the bank comes after four years and Eranna says nothing about it in court, does the judge have to spot it himself?
 
 > 1 C: "Suit filed too late, borrower does not object → judge?" · H: 6 s
 
@@ -166,7 +166,7 @@ N037 · Mister Wankhede owes twenty-six lakh. He would like to go to the Lok Ada
 
 > 1 C: "Q2. Bank debt Rs 26 lakh → Lok Adalat?" · H: 6 s
 
-N038 · That it is too much. The line is twenty.
+N038 · That is too high. The limit is twenty lakh.
 
 > 1 C: "Limit Rs 20 lakh"
 
@@ -230,7 +230,7 @@ N052 · No. It came too late.
 
 ## From memory
 
-N053 · The tea pot is empty, so three things. One. What is an award of the Lok Adalat equal to?
+N053 · The tea pot is empty, so let us quickly check three things from memory. One. What is an award of the Lok Adalat equal to?
 
 > 1 C: "Memory 1: award = ?" · H: 5 s
 
@@ -238,7 +238,7 @@ N054 · To the decree of a civil court. Second. How can a borrower start the clo
 
 > 1 C: "Memory 2: two ways to a fresh period?" · H: 7 s
 
-N055 · He signs that he owes it, or he pays a part in writing, both in time. And the last. Three numbers: a note, a mortgaged house, foreclosure?
+N055 · He signs a written acknowledgement that he owes it, or makes a part payment recorded in writing, both before the time expires. And the last. Three numbers: a note, a mortgaged house, foreclosure?
 
 > 1 C: "Memory 3: note · sale of house · foreclosure?" · H: 7 s
 

@@ -1,6 +1,6 @@
 # C08b · "Please Press One" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C08 (artificial intelligence, chatbots, robots, blockchain, cloud, wearables)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C6.4, C6.5 (AI, chatbots, blockchain, cloud computing, smartwatch, robotics).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Puttamma (flour mill). Case: Tawi Commercial Bank, Akhnoor: Shamima, Karnail, Neelima.
@@ -204,7 +204,7 @@ N046 · That is what the cloud is. The computers of somebody else, to which you 
 
 > 1 C: "CLOUD COMPUTING: rented computers over the internet"
 
-N047 · You can rent in three ways. Think of a house. The empty house, with walls and electricity. That is infrastructure as a service.
+N047 · You can rent in three ways. Think of a house. The empty house, with walls and electricity: that is infrastructure as a service, or I-a-a-S.
 
 > 1 C: "IaaS = INFRASTRUCTURE AS A SERVICE: servers, storage, network"
 
@@ -220,7 +220,7 @@ N050 · And who may live there? Everybody, that is the public cloud. Only we, th
 
 > 1 C: "PUBLIC · PRIVATE · COMMUNITY · HYBRID"
 
-N051 · But then the data of our customers lie in somebody else's house. So of all these new things, the cloud needs the most care for data security.
+N051 · But then our customers' data lies in somebody else's house. So of all these new things, the cloud needs the most care for data security.
 
 > 1 C: "CLOUD: greatest focus on DATA SECURITY"
 
@@ -344,11 +344,11 @@ N079 · No.
 
 ## From memory
 
-N080 · Kaveri says goodbye, and three things. One. The four abilities of A-I?
+N080 · Kaveri says goodbye, so let us quickly check three things from memory. One. The four abilities of A-I?
 
 > 1 C: "Memory 1: four parts of AI?" · H: 10 s
 
-N081 · It learns, it understands language, it sees, it hears. Second. The three service models of the cloud?
+N081 · Machine learning, natural language processing, computer vision, and voice recognition, it learns, understands language, sees, and hears. Second. The three service models of the cloud?
 
 > 1 C: "Memory 2: three service models?" · H: 8 s
 

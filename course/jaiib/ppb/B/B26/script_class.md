@@ -1,6 +1,6 @@
 # B26 · "Twelve Women, One Notebook" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B26 (what a self help group is, members, five rules, first loan)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B20.1, B20.2, B20.3 (micro-finance, self help groups, bank linkage).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Kariyamma (leader of the group), Yellamma (the new woman). Case: Bor Commercial Bank, Pulgaon: Tanuja, Shantabai, Radhabai.
@@ -136,7 +136,7 @@ N030 · And the little one. Our books are up to date.
 
 > 1 C: "5. UP-TO-DATE BOOKS"
 
-N031 · The mission calls them the Panchasutras, five threads.
+N031 · The National Rural Livelihoods Mission calls them the Panchasutras, the five threads.
 
 > 1 C: "Panchasutras = five principles"
 
@@ -162,7 +162,7 @@ N036 · Now be careful, here many go wrong. From which day do we count? Not from
 
 > 1 C: "Counted from the BOOKS OF ACCOUNTS, not from the opening of the savings account"
 
-N037 · And a group that had stopped, and has been revived? For it three months are enough.
+N037 · And for a group that had stopped and has been revived, three months is enough.
 
 > 1 C: "Defunct group, REVIVED: 3 MONTHS"
 
@@ -274,7 +274,7 @@ N063 · No. For a revived group three months are enough.
 
 > 1 C: "Revived: 3 months"
 
-N064 · A group has saved forty-five thousand. What can it get at the most in the normal way?
+N064 · A group has saved forty-five thousand. What is the maximum it can get under the normal ratio?
 
 > 1 C: "Q4. Savings Rs 45,000 → maximum?" · H: 9 s
 
@@ -326,7 +326,7 @@ N075 · No.
 
 ## From memory
 
-N076 · The tea is cold, and three things. One. Your five fingers?
+N076 · The tea has gone cold, so let us quickly revise three things from memory. One. What are the five Panchasutras, your five fingers?
 
 > 1 C: "Memory 1: five habits?" · H: 11 s
 
