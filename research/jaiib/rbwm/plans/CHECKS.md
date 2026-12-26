@@ -22,11 +22,13 @@ This file wins over the plans. The proven answer of each question is in `recalls
 | RBWM-0491 | B17 | garbled recall: teach narrow and general AI, name no strange letters |
 | RBWM-0492, 1418 | B17 | names of the banks' chatbots: open each bank's own page first; not proven, not spoken |
 | RBWM-1410 | B11 | credit card as the first step: N3-31, N13-4 |
+| RBWM-0564, 1408 | B21 | one line each, from the proven answer (helps to meet CRR, SLR and returns; little emphasis on implementation and control) |
+| RBWM-1488, 1490 | C01 | one line each: market development is an old product for new customers; PROPAGATE in full, on a card |
 | RBWM-1576 | C06 | the old BCSBI weights on a card as history, only if a BCSBI paper proves them |
 | RBWM-1579 | C06 | principal nodal officer, appellate authority, CRPC: open the 2026 scheme for the officer's name |
 | RBWM-1590, 1591 | C07 | one line each (CSO is a government office; SWOT) |
 
-Machine check (`make_plan.py RBWM --check`): A01 to A05 345 of 345 facts and questions placed, B01 to B04 289, B05 to B07 306, B08 to B10 198, B11 to B14 370, B15 to B17 216, C05 to C07 181.
+Machine check (`make_plan.py RBWM --check`): A01 to A05 345 of 345 facts and questions placed, B01 to B04 289, B05 to B07 306, B08 to B10 198, B11 to B14 370, B15 to B17 216, C01 to C04 264, C05 to C07 181, D01 to D05 377, D06 to D08 192, D09 to D12 288, D13 to D16 180, none missing. **B18 to B20 are open:** Gemini 3 saved only part 2 (B21, B22); ask for these three again..
 
 Points Gemini raised about old and new figures, followed in the scripts:
 - current accounts: ₹10 crore line from 1 April 2026 (F2-21, F2-22); the ₹5 to 50 crore band is the old rule (trap card).
