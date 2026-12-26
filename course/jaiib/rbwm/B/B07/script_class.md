@@ -112,7 +112,7 @@ N024 · Now something new. A rate that moves. If the market rises, his rate rise
 
 > 1 C: "FLOATING RATE term deposit"
 
-N025 · But it must hang on something that everybody can see, from outside the bank. Not on what the manager feels in the morning.
+N025 · But it must be linked to an external benchmark that everybody can see outside the bank. Not on what the manager feels in the morning.
 
 > 1 C: "Linked to an EXTERNAL benchmark: visible, from the market"
 
@@ -162,7 +162,7 @@ N036 · One lakh four thousand and forty. The forty rupees are the interest on t
 
 > 1 C: "1,04,040"
 
-N037 · In a formula, you take one plus the rate for a quarter, and multiply as many times as there are quarters.
+N037 · In a formula, you take one plus the quarterly rate, multiply it by itself for as many quarters as there are, and then multiply by the deposit amount.
 
 > 1 C: "A = P × (1 + r ÷ 4) ^ (number of quarters)"
 
@@ -288,7 +288,7 @@ N066 · A bulk deposit.
 
 > 1 C: "Bulk deposit"
 
-N067 · Mr Mohan, the manager, writes on a poster, your money grows by eighteen per cent. Below it, in tiny letters, stands nothing. What is missing?
+N067 · Mr Mohan, the manager, writes on a poster, your money grows by eighteen per cent. Below it, in small print, there is nothing else written. What is missing?
 
 > 1 C: "Q4. "Grows by 18 %" → what is missing?" · H: 7 s
 

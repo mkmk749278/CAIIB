@@ -40,15 +40,15 @@ Across the road from Bhadra Bank there are two tea stalls, eleven steps apart. T
 
 Why should a customer come to us at all? Our last class ended with this question. Chethan has been looking for the answer since eight o'clock, in this queue.
 
-Govinda shouts, tea, tea, hot tea. Shakuntala says to the bus driver, less sugar today, wasn't it, because of your doctor.
+Govinda shouts, tea, tea, hot tea. Shakuntala says to the bus driver, less sugar today, right, because of your doctor?
 
-There you have it.
+And there you have the whole lesson.
 
-Govinda has tea, and wants to be rid of it. That is selling. It begins with the thing.
+Govinda has tea, and wants to get rid of it. That is selling. It begins with the product.
 
-Shakuntala looks at who stands in front of her, and then she makes the tea. That is marketing. It begins with the person.
+Shakuntala looks at who stands in front of her, and then she makes the tea. That is marketing. It begins with the customer's need.
 
-And she earns well with it. That belongs to it. One finds out what somebody needs, and satisfies it, and lives on it.
+And she makes a profit from it, that is part of marketing too: finding what people need, satisfying it, and earning a profit.
 
 Marketing is not only advertising, and it is not saving money either.
 
@@ -56,107 +56,107 @@ Our head office says, sell two hundred insurance policies by Friday, no matter t
 
 Selling.
 
-And what is the key to it? One word from the queue. She has been talking to them every day for eleven years.
+And what is the key to it? One word, relationship. She has been talking to them every day for eleven years.
 
-The banks did not always think like this. There were five ages, one after another.
+The banks did not always think like this. They went through five orientations, one after another.
 
-In the first, one was glad if there was any bank at all. Production.
+In the first, people were glad if there was any bank at all. That is the production orientation.
 
-In the second, one made the passbook more beautiful. Product.
+In the second, the bank made the passbook more beautiful. That is the product orientation.
 
-In the third, one went from door to door. Selling.
+In the third, it went from door to door. That is the selling orientation.
 
-In the fourth, one asked, what do you need? Marketing.
+In the fourth, it asked, what do you need? That is the marketing orientation.
 
-And in the fifth, one thinks of the whole life of the customer, and of the town in which he lives. Relationship.
+And in the fifth, it thinks of the customer's whole life, and of the town in which he lives. That is the relationship, or societal, orientation.
 
-A bank writes on its wall, ask us what you need. In which of the five ages does it live? (pause 6 seconds)
+A bank writes on its wall, ask us what you need. Which of the five orientations is that? (pause 6 seconds)
 
-In the fourth, marketing.
+The fourth, marketing.
 
-A stool stands on three legs, and so does this idea. The first, everything begins with the customer.
+A stool stands on three legs, and so does marketing. The first is customer orientation. Everything begins with the customer.
 
-The second, all work together. What use is Chethan's smile, if the loan desk lets him wait for nine weeks?
+The second is integrated effort. All departments work together. What use is Chethan's smile, if the loan desk makes the customer wait for nine weeks?
 
-And the third, in the end something must be left over.
+And the third is the goal, profit.
 
-So that all know the same about Shakuntala, the bank needs one store for all it knows. One central system.
+For this, everybody in the bank must know the same about a customer, so all of it is kept in one central system.
 
 The counter knows nothing of the complaint that a customer made in the app. Which leg is broken? (pause 7 seconds)
 
-The second. They do not work together.
+The second, integrated effort. The departments do not work together.
 
-Now a small thing which is asked. A father opens an account for his daughter, and she uses it. Who is the customer?
+Now a small thing which is often asked. A father opens an account for his daughter, and she uses it. Who is the customer?
 
-The one who buys. The one who uses it is the consumer.
+The one who buys, so the father. The one who uses it, the daughter, is the consumer.
 
-And there are customers inside, too. Chethan needs an answer from the loan office. He is its customer.
+And there are customers inside the bank, too. Chethan needs an answer from the loan office, so he is its internal customer.
 
-Why is this important? Whoever is treated badly inside, will not smile outside.
+Why is this important? If a clerk is treated badly inside, he will not smile at the counter.
 
 Chethan asks the computer department for a new password. What kind of customer is he? (pause 5 seconds)
 
 An internal one.
 
-How does a bank go about it? In four steps, and always in this order.
+How does a bank go about its marketing? In four stages, and always in this order.
 
-First it looks. What are we good at, and what do others do? Analysis.
+The first is analysis. What are we good at, and what do others do?
 
-Then it plans. Whom do we want, and with what? Planning.
+The second is planning. Which customers do we want, and with what product?
 
-Then it does it. Implementation.
+The third is implementation. Now the plan is carried out.
 
-And then it checks whether it has worked. Control.
+And the fourth is control. Has it worked?
 
-Look, plan, do, check.
+Analysis, planning, implementation, control.
 
-In the first step you need a tool with four boxes. What is strong in us, what is weak? That is inside.
+In the analysis you need a tool with four boxes. Two of them look inside the bank, strengths and weaknesses.
 
-What chance is there outside, and what threatens?
+And two look outside, opportunities and threats.
 
-SWOT.
+The four first letters make its name, SWOT.
 
 A new college is being built next door. In which box does Chethan write that? (pause 5 seconds)
 
-Opportunities.
+In opportunities.
 
-In the third step it is about people. How they work together, who decides, what is rewarded, what sort of house this is.
+The third stage, implementation, is about people, how they work together, who decides, what is rewarded, and the culture of the bank.
 
 What comes after planning? (pause 5 seconds)
 
 Implementation.
 
-You cannot cook for all. So in the plan there are again three small steps.
+You cannot make one tea for everybody. So inside the plan there are three small steps.
 
-You sort the people into groups. By age, by income, by place, by how they behave. Segmentation.
+First you sort the people into groups, by age, by income, by place, by how they behave. That is segmentation.
 
-You choose one or two of them. Targeting.
+Then you choose one or two of the groups. That is targeting.
 
-And you make sure that they have a picture in mind when they hear your name. Positioning.
+And then you make sure that they have a clear picture in mind when they hear your name. That is positioning.
 
-Shakuntala is the one who knows about your sugar. That is her place in all the heads.
+Shakuntala is the one who remembers your sugar. That is her place in every customer's mind.
 
-Now for a new credit card. What does one look at first? Who are they, how old, what do they earn, what do they spend?
+Now take a new credit card. What does the bank look at first? The customers' demographics, who they are, how old, and what they earn and spend.
 
 A bank says, we are the bank for nurses. Which of the three steps is this last one, segmentation, targeting or positioning? (pause 7 seconds)
 
 Positioning.
 
-If you want to sell more, there are four ways. The same to the same people, only more of it.
+If you want to sell more, there are four ways. The first is more of the same product to the same customers. That is market penetration.
 
-Something new to the same people.
+The second is a new product for the same customers. That is product development.
 
-The same to new people.
+The third is the same product for new customers. That is market development.
 
-Or new to new, that is the boldest.
+And the fourth is a new product for new customers, the boldest one. That is diversification.
 
 In a case from the paper, a bank wants to sell its credit cards to more people than now, to groups that have none yet.
 
-It has the card already, and only the people are new. Which way is it? (pause 7 seconds)
+It has the card already, and only the people are new. Which of the four ways is it? (pause 7 seconds)
 
 Market development.
 
-Now some practice. In Hunsur, Deeksha of Samudravalli Commercial Bank is to bring life into a sleepy branch.
+Now some practice. In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch.
 
 Mr Pais, the manager, wants to print two thousand leaflets today. What does she ask him to do first? (pause 6 seconds)
 
@@ -166,11 +166,11 @@ She finds that the branch is the only one with a counter for tobacco growers. Wh
 
 A strength.
 
-She sorts the customers into growers, teachers and pensioners. What is the name for it? (pause 6 seconds)
+She sorts the customers into growers, teachers and pensioners. What is this called? (pause 6 seconds)
 
 Segmentation.
 
-And in the end she counts whether more have come. Which step? (pause 5 seconds)
+And in the end she counts whether more customers have come. Which stage is that? (pause 5 seconds)
 
 Control.
 
@@ -182,7 +182,7 @@ Two. In which stage does SWOT belong? (pause 5 seconds)
 
 Analysis.
 
-Three. In which stage does one bring people, culture and rewards together? (pause 5 seconds)
+Three. In which stage does the bank bring people, culture and rewards together? (pause 5 seconds)
 
 Implementation.
 
@@ -194,11 +194,11 @@ Five. Does marketing consist only of advertising? (pause 5 seconds)
 
 No.
 
-Our tea has come, so let us check three things from memory. One. Name the three legs. (pause 9 seconds)
+Our tea has come, so let us check three things from memory. One. Name the three legs of marketing. (pause 9 seconds)
 
-Customer, working together, and profit. Two. Who is the customer, the one who buys, or the one who uses? (pause 5 seconds)
+Customer orientation, integrated effort, and profit. Two. Who is the customer, the one who buys, or the one who uses? (pause 5 seconds)
 
-The one who buys. And the last one. What do we call it if the same product goes to new people? (pause 6 seconds)
+The one who buys. And the last one. What do we call it if the same product goes to new customers? (pause 6 seconds)
 
 Market development.
 
@@ -206,6 +206,6 @@ One long word may also turn up, propagate. It is a list, and its letters stand f
 
 Shakuntala puts a glass down in front of Chethan. You are the one who burns his tongue, she says, so I have cooled it.
 
-What exactly does she do better than he? The tea is the same, and so is the price. Count it up.
+What exactly does she do better than he does? The tea is the same, and so is the price. Make a list for our next class.
 
 Govinda has stopped shouting. He is looking across, and counts too.

@@ -70,7 +70,7 @@ And in between, there is a box. For what?
 
 Imagine that the bank fails in three years. Then its creditors come and take everything. The loans of the investors too?
 
-No. That is why they were put beforehand into a box which does not belong to the bank. A company or a trust, made for this one purpose.
+No. That is why they are moved into a separate company or trust, a special purpose vehicle, like a box that does not belong to the bank.
 
 If the bank falls, the box stays standing. This is called bankruptcy remote.
 
@@ -104,7 +104,7 @@ From the borrowers comes one crore less than expected. Whose money is missing fi
 
 Of the lower.
 
-So, in order. First the bank picks out its loans, alike ones to alike ones, and puts them together.
+So, in order. First, the bank picks out similar loans and pools them together.
 
 Then it sells them to the box.
 
@@ -122,7 +122,7 @@ Good loans, for houses, for cars, for persons. They must be standard, no sick on
 
 If it is made of loans on houses, the slip has a name of its own. Mortgage-backed security.
 
-And what may not? Anything that turns over again and again, such as credit cards and cash credit.
+And what cannot be securitised? Revolving credit that turns over again and again, like credit cards and cash credit.
 
 Loans which have less than a year to run.
 
@@ -144,7 +144,7 @@ The first is time. The bank must first hold each loan itself for some months.
 
 For a house it counts from the day when all the money is paid out, or when it is entered in the central register. Whichever is later.
 
-The second is a share. The bank must keep a piece of the basket itself, till the end. If it goes bad, it hurts the bank too.
+The second is the minimum retention requirement, or M-R-R. The bank must keep a share of the pool itself till the end, so if it goes bad, it hurts the bank too.
 
 A house loan was fully paid out on the third of March, and registered on the ninth of April. From when does the time count? (pause 7 seconds)
 
@@ -164,7 +164,7 @@ And the farm loans that are paid in one sum at the end. They are short, and stil
 
 So the house is mild, and the one sum at the end is strict.
 
-Let us reckon. Car loans for sixty months, forty crore. How much does the bank keep? (pause 9 seconds)
+Let us calculate. Car loans for sixty months, forty crore. How much does the bank keep? (pause 9 seconds)
 
 Four crore.
 

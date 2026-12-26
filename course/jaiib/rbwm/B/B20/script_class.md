@@ -58,7 +58,7 @@ N011 · No. Without security, there is nothing to take.
 
 ## The letter
 
-N012 · Veerabhadra has a printing press. For its house he took a loan, and it is N-P-A.
+N012 · Veerabhadra has a printing press. He took a loan against the printing press building, and the loan has turned N-P-A.
 
 > 1 C: "Loan is an NPA first"
 
@@ -74,7 +74,7 @@ N015 · In these sixty days nobody may touch his house.
 
 > 1 C: "No possession before the 60 days are over"
 
-N016 · But he may not run away with it either. He may no longer sell it, or let it, unless the bank agrees.
+N016 · But he may not run away with it either. He can no longer sell the property or rent it out unless the bank agrees.
 
 > 1 C: "Borrower may NOT sell or lease it without the bank's written CONSENT: Section 13(13)"
 
@@ -142,7 +142,7 @@ N031 · Now the poster. Rahmath glues it to the door. Possession has been taken.
 
 > 1 C: "Possession notice on the property"
 
-N032 · And within seven days it must be in two newspapers. One of them in the language of the place.
+N032 · And within seven days it must be published in two newspapers, one of them in the local language.
 
 > 1 C: "In TWO NEWSPAPERS within 7 DAYS, one in the LOCAL language (asked 13 times)"
 
@@ -202,7 +202,7 @@ N045 · And if the tribunal says no? One floor higher, in thirty days. You know 
 
 > 1 C: "Then DRAT: Section 18, within 30 DAYS"
 
-N046 · There the borrower puts down half, and at least a quarter.
+N046 · There the borrower normally deposits half the debt, though the appellate tribunal can reduce it, never below a quarter.
 
 > 1 C: "Deposit 50 %, not less than 25 %"
 
@@ -224,7 +224,7 @@ N050 · There are many numbers. Tell them as a story, and they stay.
 
 > 1 C: "One story, six numbers"
 
-N051 · Sixty days he has. Fifteen, the bank answers. Seven, the newspaper.
+N051 · He gets sixty days to pay. The bank gets fifteen days to reply. And seven days for the newspaper notice.
 
 > 1 C: "60 to pay · 15 to answer · 7 to print"
 

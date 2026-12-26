@@ -174,7 +174,7 @@ N039 · But we check for ourselves, whatever he says. And we want the bill of th
 
 > 1 C: "Own appraisal · invoice from an AUTHORISED dealer"
 
-N040 · If the rate is floating, it hangs on an outside benchmark, like with the house, and closing early is free.
+N040 · If the rate is floating, it is linked to an external benchmark, like a home loan, and closing it early is free.
 
 > 1 C: "FLOATING: external benchmark · no prepayment charge for individuals"
 
@@ -184,7 +184,7 @@ N041 · The car drives away, and Mahadeva remains. Three lakh for the wedding, h
 
 > 1 C: "Mahadeva: Rs 3 lakh for a wedding"
 
-N042 · Here is nothing that we could write into any book. It is a personal loan.
+N042 · Here there is no asset to take as security; it is an unsecured personal loan.
 
 > 1 C: "PERSONAL LOAN: for any purpose, generally UNSECURED"
 
@@ -238,7 +238,7 @@ N054 · Five lakh forty thousand. Ninety per cent of six lakh.
 
 > 1 C: "Rs 5,40,000"
 
-N055 · The buyer asks for three months of rest before the first instalment, as with his brother's house. What does Kumaran say?
+N055 · The buyer asks for a three-month moratorium before the first instalment, like his brother got for his house. What does Kumaran say?
 
 > 1 C: "Q2. Three months' pause for a car → ?" · H: 6 s
 
@@ -254,7 +254,7 @@ N058 · A pledge.
 
 > 1 C: "Pledge (possession with the bank)"
 
-N059 · And the buyer has an insurance only for damage to others. Is that enough?
+N059 · And the buyer has only third-party insurance, covering damage to others. Is that enough?
 
 > 1 C: "Q4. Only third-party insurance → enough?" · H: 6 s
 

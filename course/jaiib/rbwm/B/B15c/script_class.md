@@ -28,7 +28,7 @@ N004 · It is not the signature, and not the installation. The first step is to 
 
 ## Before you buy
 
-N005 · Poornima takes a sheet of paper. What do we need it for? Can it be done? What does it cost, and what do we gain?
+N005 · Poornima takes a sheet of paper. She writes down what the bank needs it for, whether it can be done, what it costs, and what the bank gains.
 
 > 1 C: "Aim · possible? · cost · benefit"
 
@@ -70,7 +70,7 @@ N014 · Now to the money. How much is it, asks Rahmath. Eight lakh, says Mr Kira
 
 > 1 C: "Price: Rs 8 lakh"
 
-N015 · And after that, she asks? He drinks some tea.
+N015 · And after that, asks Rahmath. He drinks some tea.
 
 > 1 C: "And after that?"
 
@@ -100,7 +100,7 @@ N021 · But once the system is running, each further payment costs almost nothin
 
 ## Someone else's hands
 
-N022 · Mr Kiran has another offer. We can run the whole system for you, he says. That is outsourcing. It sounds good, but what if his company has a fire?
+N022 · Mr Kiran has another offer. We can run the whole system for you, he says. That is outsourcing. It sounds good, until his company has a fire.
 
 > 1 C: "Vendor: "we look after everything""
 
@@ -156,7 +156,7 @@ N034 · Predominantly horizontal.
 
 ## What do we know about Girija?
 
-N035 · And what can a bank do with such data? Girija comes in for change. She has a sweet shop. While Lokesh counts the coins, Poornima asks, what do we really know about her?
+N035 · And what can a bank do with such data? Girija comes in for change. She has a sweet shop. While Lokesh counts the coins, Poornima wonders what we really know about her.
 
 > 1 C: "What do we know about a customer?"
 
@@ -202,7 +202,7 @@ N045 · Analytics can also find the best customers among one lakh. It uses three
 
 > 1 C: "RFM"
 
-N046 · R is recency, when was she here last? F is frequency, how often does she come? And M is monetary value, how much money does she bring?
+N046 · R is recency, when she was here last. F is frequency, how often she comes. And M is monetary value, how much money she brings.
 
 > 1 C: "RECENCY · FREQUENCY · MONETARY value"
 
@@ -232,7 +232,7 @@ N052 · R, for recency.
 
 ## Black bars and chains
 
-N053 · But customer data must also be protected. Mr Kiran's company wants to test the new system with real customers. With their real names, asks Rahmath?
+N053 · But customer data must also be protected. Mr Kiran's company wants to test the new system with real customers. With their real names, says Rahmath, shocked.
 
 > 1 C: "Test with real customer data?"
 

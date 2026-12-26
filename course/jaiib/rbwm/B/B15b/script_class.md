@@ -44,7 +44,7 @@ N008 · There, they think about what banks will need tomorrow. Blockchain, for e
 
 > 1 C: "Research and innovation in banking technology · also BLOCKCHAIN research"
 
-N009 · It also has a duty under the information technology act. It gives out the electronic signatures for the banks.
+N009 · Under the Information Technology Act, it also serves as the certifying authority for banks, giving out their electronic signatures.
 
 > 1 C: "CERTIFYING AUTHORITY for banks under the IT Act, 2000"
 
@@ -126,7 +126,7 @@ N027 · Now all machines were joined together. The national financial switch, N-
 
 > 1 C: "NATIONAL FINANCIAL SWITCH (NFS): joins the ATMs of ALL banks"
 
-N028 · Your card from Davanagere, in a machine of a strange bank in Guwahati. The switch asks your bank, is there enough? And the machine counts.
+N028 · You use your Davanagere card at another bank's A-T-M in Guwahati. The switch asks your bank if there is enough balance, and the A-T-M counts out the cash.
 
 > 1 C: "ATM of any bank → switch → your bank → cash"
 
@@ -138,7 +138,7 @@ N030 · So who built it, and who runs it, are two questions. In the exam, both c
 
 > 1 C: "BUILT by IDRBT (2004) · RUN by NPCI (2009)"
 
-N031 · For this service, the bank of the machine takes a small fee from your bank. For cash, and also if you only look at the balance. For a new PIN or a mobile top-up there is none.
+N031 · For this service, the other bank charges your bank an interchange fee, for cash withdrawal and balance enquiry, though not for a new PIN or a mobile top-up.
 
 > 1 C: "INTERCHANGE FEE: cash withdrawal, balance enquiry · not: PIN change, mobile recharge"
 
@@ -180,7 +180,7 @@ N040 · Or you order the meal, ready on the plate. Software as a service.
 
 > 1 C: "SOFTWARE as a Service (SaaS): ready programme"
 
-N041 · Whose kitchen is it? It can be open for all, or only yours. It can belong to a group, or be a mixture.
+N041 · Whose kitchen is it? That is the deployment model, public for all, private for only you, community for a group, or hybrid as a mixture.
 
 > 1 C: "Four forms: PUBLIC · PRIVATE · COMMUNITY · HYBRID"
 
@@ -312,7 +312,7 @@ N071 · The road, INFINET. Two. Who owns IFTAS?
 
 > 1 C: "Memory 2: IFTAS belongs to?" · H: 5 s
 
-N072 · RBI. And the last one. Community cloud. Is that a service model, or a form of who may use it?
+N072 · RBI. And the last one. Community cloud. Is that a service model, or a deployment model?
 
 > 1 C: "Memory 3: "community": service model or form?" · H: 7 s
 

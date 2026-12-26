@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 B18b narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-A trumpet, two drums and a set of cymbals are lying on the visitors' bench of Bhadra Bank. Mahantesh leads a wedding band, and he has come straight from work. His loan for the bus of the band has not been paid since spring. Sit down beside the big drum, but do not lean on it.
+A trumpet, two drums and a set of cymbals are lying on the visitors' bench of Bhadra Bank. Mahantesh leads a wedding band, and he has come straight from work. His loan for the band's bus has not been paid since March. Sit down beside the big drum, but do not lean on it.
 
 You went home from our last class with a question, what happens on the ninety-first day?
 
@@ -64,7 +64,7 @@ So one counts harvests. With a short crop, such as rice, two crop seasons.
 
 With a long crop, such as sugar cane, one season is enough.
 
-Short crop, two. Long crop, one. The wrong way round, they like to put it in the options.
+Short crop, two seasons; long crop, one season. Examiners love swapping these two in the options.
 
 A farmer has not paid his loan for sugar cane. One season after the due date is over. Is it N-P-A? (pause 6 seconds)
 
@@ -88,7 +88,7 @@ The first is called substandard. There it stays for up to twelve months.
 
 Then it goes on. A loan that has been substandard for twelve months becomes doubtful.
 
-This room has three corners. The first year. The second and third year. And everything beyond three years.
+This room has three stages, D-one for the first year, D-two for the second and third years, and D-three beyond three years.
 
 And the last room is loss. Here somebody has said, nothing will come of it. The bank itself, the auditor, or RBI.
 
@@ -116,7 +116,7 @@ No. One is still missing.
 
 A bank shows two figures. First, how much is sick in all. Gross.
 
-Second, how much of it hurts, after it has put money aside. Net.
+Second, Net N-P-A, what remains after subtracting provisions, the money set aside for losses, and any interest parked in a suspense account.
 
 Sixty crore of bad loans, twenty-two crore put aside, two crore of interest parked in suspense. Net? (pause 10 seconds)
 
@@ -126,7 +126,7 @@ And someday the bank clears up. It takes such a loan off its books, though it ha
 
 The borrower still owes everything, and the bank goes on running after him.
 
-It is different if the bank really gives it up, after a settlement for example. Then the debt is gone.
+That is different from an actual write-off, where the bank really gives up the debt, after a settlement, for example, and the borrower owes nothing more.
 
 And if it writes off only a part, the rest does not become healthy.
 

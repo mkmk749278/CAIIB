@@ -52,13 +52,13 @@ On the second you look for a way together. A new plan, or a settlement.
 
 If nobody answers, you write a formal letter. Pay by this day, or we go to law.
 
-And only then the law. The people's court, the tribunal, or the security.
+And only then legal action, Lok Adalat, the tribunal, or enforcing the security.
 
 A man has a personal loan, and has not paid for three months. Two letters and one call remained without an answer. What is the next step, the tribunal, or a formal notice? (pause 8 seconds)
 
 The formal notice.
 
-Banks often give this work to others. Recovery agents. And you know this melody by now, the bank answers for them.
+Banks often give this work to others. Recovery agents. And you know this rule by now, the bank is responsible for them.
 
 So it looks at them carefully first. The company, and every single person.
 
@@ -140,11 +140,11 @@ A mill owner takes working capital, and pays for a new machine with it. And his 
 
 The machine is diversion. The wedding is siphoning.
 
-What does a wilful defaulter get? No new loans, from nobody.
+What happens to a wilful defaulter? He gets no new loans from any bank or lender.
 
 His name goes to the credit bureaus. And one may bring a criminal case.
 
-And whoever has stood surety for him, and has the money, and does not pay either? He is one himself.
+And if a guarantor has the money and still refuses to pay, he becomes a wilful defaulter too.
 
 Is it right that the bank cannot touch the guarantor? (pause 5 seconds)
 
@@ -176,7 +176,7 @@ Two. Who gives the certificate for recovery agents? (pause 5 seconds)
 
 I-I-B-F.
 
-Three. From what sum on is one a wilful defaulter? (pause 5 seconds)
+Three. From what amount onwards is a borrower treated as a wilful defaulter? (pause 5 seconds)
 
 From twenty-five lakh.
 

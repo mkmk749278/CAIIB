@@ -28,7 +28,7 @@ N004 · The scheme is called Pradhan Mantri Awas Yojana, P-M-A-Y. Awas is a dwel
 
 > 1 C: "PRADHAN MANTRI AWAS YOJANA (PMAY)"
 
-N005 · There are two of them, sisters. One for the village and one for the city.
+N005 · The scheme has two parts, one for the village and one for the city.
 
 > 1 C: "Two parts: GRAMIN (village) · URBAN (city)"
 
@@ -40,7 +40,7 @@ N007 · For the years until twenty twenty-nine, two crore more houses are planne
 
 > 1 C: "2 CRORE more houses, 2024-25 to 2028-29"
 
-N008 · In old questions the goal was the year twenty twenty-two, and later twenty twenty-four. It was made longer.
+N008 · In old questions the target year was twenty twenty-two, and later twenty twenty-four, before it was extended.
 
 > 1 C: "Old target years: 2022, 2024 → extended to 2028-29"
 

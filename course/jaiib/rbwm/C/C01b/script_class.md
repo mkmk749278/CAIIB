@@ -54,7 +54,7 @@ N010 · People. That comes in a moment.
 
 ## In the bank
 
-N011 · Now translate it into our house. The product is the account, the loan, the card, with all they can do. And the policies that we sell for others.
+N011 · Now let us apply this to a bank. The product is the account, the loan, and the card, with all their features. And the policies that we sell for others.
 
 > 1 C: "PRODUCT: deposits, loans, cards, third-party insurance and funds"
 
@@ -140,7 +140,7 @@ N031 · So four and three, that is seven.
 
 > 1 C: "4 + 3 = 7 Ps: PEOPLE · PROCESS · PHYSICAL EVIDENCE added"
 
-N032 · A loan takes nineteen days, as a file must go through six hands. Which P is ill?
+N032 · A loan takes nineteen days because the file passes through six hands. Which P has a problem?
 
 > 1 C: "19 days, six hands → which P?" · H: 5 s
 
@@ -174,7 +174,7 @@ N039 · You cannot touch it before you have it.
 
 > 1 C: "1. INTANGIBLE: no physical form"
 
-N040 · It is made at the moment when you get it. Shakuntala cannot stay at home.
+N040 · It is made and used at the same moment, Shakuntala cannot stay at home. That makes a service inseparable.
 
 > 1 C: "2. INSEPARABLE: made and used together"
 
@@ -182,11 +182,11 @@ N041 · It is different each time. In the morning she is fresh, and in the eveni
 
 > 1 C: "3. VARIABLE: depends on who serves, and when"
 
-N042 · You cannot store it. An hour without a customer is gone.
+N042 · You cannot store it, an hour without a customer is gone forever. That is called perishability.
 
 > 1 C: "4. PERISHABLE: cannot be stored"
 
-N043 · And with a bank there is one thing more. You give it your savings.
+N043 · And with a bank there is one more trait, fiduciary trust, because people hand over their savings to you.
 
 > 1 C: "5. TRUST (fiduciary)"
 

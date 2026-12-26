@@ -14,7 +14,7 @@ N001 · A letter with a maple leaf on the stamp has come to Bhadra Bank in Davan
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · It is from Prabhakar, who lives in Toronto. In twenty fifteen he drew two hundred rupees here, and then he flew away.
+N002 · It is from Prabhakar, who lives in Toronto. In twenty fifteen he withdrew two hundred rupees here, and then he moved abroad.
 
 > 1 C: "Last withdrawal: 2015"
 
@@ -174,7 +174,7 @@ N039 · Why? Because you can divide money. But how do you divide a necklace into
 
 > 1 C: "A necklace cannot be shared in per cent"
 
-N040 · Gulzar Begum wants for her locker, my two daughters, half each. Can we write that down?
+N040 · For her locker, Gulzar Begum wants to name her two daughters with a fifty per cent share each. Can we write that down?
 
 > 1 C: "Locker: two daughters, 50 % each → possible?" · H: 7 s
 
@@ -230,7 +230,7 @@ N052 · While Gulzar Begum fills in her form, Lokesh at the cash counter has thr
 
 > 1 C: "Three rules at the counter"
 
-N053 · A man brings a cheque from the first of February. Today is the twentieth of May. Too old. A cheque and a draft live for three months.
+N053 · A man brings a cheque from the first of February. Today is the twentieth of May. Too old. A cheque and a demand draft stay valid for three months.
 
 > 1 C: "CHEQUE, DEMAND DRAFT: valid 3 MONTHS from the date"
 

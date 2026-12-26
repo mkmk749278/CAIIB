@@ -42,69 +42,69 @@ Our last class left you with a question, what came first. The cash machine, the 
 
 The credit card. In the fifties, in America, and in India in nineteen eighty.
 
-In Venkoba's time, there was a ledger as heavy as a child. Who wanted his balance, waited until one had turned the pages.
+In Venkoba's time, there was a ledger as heavy as a child. Whoever wanted his balance had to wait until someone turned through the pages.
 
-Then the machines came. First single computers, each for itself.
+Then the machines came. First single computers, each one alone, and then mainframes, very large ones.
 
-Then the cash machine. For the first time one could get money when the bank was asleep.
+Then the A-T-M. For the first time, you could get money when the bank was closed.
 
-Then the clearing by wire. Then the internet bank, and the mobile bank. And now the customer had the machine himself, at home.
+Then electronic clearing, then internet banking, and then mobile banking. Now the customer had the machine himself, at home.
 
-And today machines which learn.
+And today there are machines that learn, artificial intelligence.
 
-What came first, second and third? Mobile banking, cash machine, internet banking? (pause 8 seconds)
+Put these three in order. Which came first, second and third, mobile banking, the A-T-M or internet banking? (pause 8 seconds)
 
-Cash machine, internet banking, mobile banking.
+The A-T-M, then internet banking, then mobile banking.
 
 In India it began with a professor. In the eighties a committee under Dr Rangarajan said, the banks need computers.
 
 Not everybody was pleased. Venkoba smiles. We thought it would eat us up.
 
-First came a machine at the counter which printed the ledger.
+First came a machine at the counter which printed the ledger, the advanced ledger posting machine, A-L-P-M.
 
-Then a whole branch ran on computers, but only for itself. Total branch automation.
+Then a whole branch ran on computers, but only for itself. That is total branch automation, T-B-A.
 
-And then all branches together. That you have seen, in the smoke.
+And then all branches were joined together. That is core banking, C-B-S.
 
-At the same time there grew what all banks share. The code line on the cheque, the network from Hyderabad, NEFT and RTGS, and then the works of N-P-C-I.
+At the same time, the systems that all banks share were growing. The code line on the cheque, the I-D-R-B-T network from Hyderabad, NEFT and RTGS, and then the systems of N-P-C-I.
 
-And above it something that belongs to the whole country. Aadhaar, the electronic signature, the folder for documents on the phone, UPI. The India stack.
+And above it sits the India Stack, built for the whole country: Aadhaar, electronic signatures, DigiLocker for documents on your phone, and UPI.
 
-With it one opens an account without a sheet of paper.
+With it you open an account without a sheet of paper.
 
-Two committees, do not mix them up. One wanted computers in the banks, and the other the institute in Hyderabad. Which name belongs to the computers? (pause 6 seconds)
+Two committees, do not mix them up. Rangarajan and Saraf. One wanted computers in the banks, and the other wanted the institute in Hyderabad. Which one stands for the computers? (pause 6 seconds)
 
 Rangarajan.
 
-If you take bank technology apart, three heaps lie on the table.
+Bank technology has three dimensions.
 
-What you can kick. The machines.
+The first is hardware, the machines you can touch.
 
-What you cannot see. The programs.
+The second is software, the programs that run on them.
 
-And what joins them. The lines.
+And the third is the network, the lines that connect them.
 
-And over all three someone must watch. Rules, safety, and who is responsible.
+And over all three there must be governance, which means rules, security, and somebody who is responsible.
 
-You can also cut it another way, by the work. In front the customer, with app and counter.
+You can also divide it by the work. In front, facing the customer, with app and counter, is the front office.
 
-Behind him those who watch the risk.
+Behind it is the middle office, the people who watch the risk.
 
-And quite at the back, where the books are made to agree.
+And at the very back is the back office, where the entries are processed and the books are made to agree.
 
-A colleague compares all night what came in with what was entered. Front, middle or back office? (pause 6 seconds)
+A colleague compares all night what came in with what was entered. Is she in the front, middle or back office? (pause 6 seconds)
 
 Back office.
 
 Why do all this? Venkoba says, we made mistakes too. Once I looked for four rupees for three days.
 
-Machines make fewer mistakes, they are faster, each payment costs less, and one can tell the customer something at once.
+Machines make fewer mistakes and work faster. Each payment costs less, and the bank reaches the customer at once.
 
-And for the customer? Any time, any place. And he sees what is happening.
+And the customer gains too. He can bank at any time, from any place, and he can see what is happening.
 
-A small thing from everyday life. In State Bank of India you put your passbook into a machine, it reads the bars on it, and prints. It is called Swayam.
+A small thing from everyday life. In State Bank of India you put your passbook into a machine, it reads the barcode on it, and prints. It is called Swayam.
 
-And what remains for the branch? Less counting of notes, and more talking.
+And what remains for the branch? Less counting of notes, and more advice.
 
 But one thing has not changed. A bank deals in information, and it lives on trust.
 
@@ -112,41 +112,41 @@ Better accuracy, lower cost, faster contact, more paper. Which one is no benefit
 
 More paper.
 
-If it is so good, why has not everyone done it long ago?
+If it is so good, why has every bank not done it long ago? There are some hurdles.
 
-Old systems, on which one builds and builds. They cost a lot of money. There are too few people who understand it. And the thieves do not sleep.
+There are old systems, called legacy systems, which cost a lot to keep and are hard to change. There are too few skilled people. And there are cyber attacks.
 
-And India is not one country, for a programmer. Many languages, villages without signal, people who have never held such a telephone.
+And India has its own hurdles. Many languages, villages with a weak network, and people who have never held a smartphone.
 
-And then the staff itself. If they do not come along, the best machine stands in the corner.
+And then there is change management, bringing the staff along. If nobody explains the new system, the best machine sits unused in a corner.
 
 A bank buys a splendid program, but no one in the branches uses it, because nobody explained it. Which hurdle is it? (pause 6 seconds)
 
 Change management.
 
-Not all go at the same pace. The large banks, public and private, are ahead with clouds and learning machines. The small co-operative banks and rural banks follow slowly.
+Not all banks go at the same pace. The large banks, public and private, are ahead with cloud and artificial intelligence. The co-operative banks and rural banks follow more slowly.
 
 The public banks have the many branches and the Jan Dhan accounts. The new private ones and the small finance banks were born digital.
 
-RBI sets the same floor for all of them. Who watches the technology, how one protects it, how one gives work away.
+RBI sets the same minimum for all of them, on I-T governance, on cyber security, on outsourcing and on digital lending.
 
 Two new words, then you can put away the magnifying glass.
 
-You book a train ticket, and in the same moment you can insure the journey, or pay later. The bank sits inside another app. Embedded finance.
+You book a train ticket, and in the same moment you can insure the journey, or pay later. The bank sits inside another app. This is embedded finance.
 
-How does it get in there? Through small doors between the programs. They are called A-P-I, application programming interface.
+How does it get in there? Through small doors between the programs, called A-P-I, application programming interface.
 
 And if banks open these doors to others, with your permission, that is open banking.
 
-So the offer becomes different for each person. It fits like a shirt from the tailor.
+And the offer can now be made for one person alone, like a shirt from the tailor. That is hyper-personalisation.
 
-A shop for tractors offers the farmer a loan right at the till of its app. What is this called? (pause 6 seconds)
+A tractor-selling app offers the farmer a loan right at the checkout screen of its app. What is this called? (pause 6 seconds)
 
 Embedded finance.
 
 Now some practice. In Devarakonda, Akhila of Dindi Commercial Bank is putting up a small exhibition, seventy years of the bank.
 
-On the table lie a printing ledger machine, a photo of a branch on its own computers, and one of the central data room. In which order does she put the names? (pause 9 seconds)
+On the table lie a printing ledger machine, a photo of a branch on its own computers, and one of the central data room. In which order does she put the three names? (pause 9 seconds)
 
 Ledger machine, branch automation, core banking.
 
@@ -166,9 +166,9 @@ Five from the paper. One. Which bank has the passbook machine Swayam? (pause 5 s
 
 State Bank of India.
 
-Two. What is the greatest gain of digital banking for the customer? (pause 6 seconds)
+Two. What is the greatest benefit of digital banking for the customer? (pause 6 seconds)
 
-That it is open day and night.
+It is available day and night, twenty-four by seven.
 
 Three. When did credit cards come to India? (pause 5 seconds)
 
@@ -186,7 +186,7 @@ Venkoba puts his glass away, so let us check three things from memory. One. Name
 
 For example Aadhaar, DigiLocker, UPI. Two. Who watches the risk, the front, the middle or the back office? (pause 6 seconds)
 
-The middle office. And the last one. What is the little door between two programs called? (pause 6 seconds)
+The middle office. And the last one. What do we call the little door between two programs? (pause 6 seconds)
 
 A-P-I.
 

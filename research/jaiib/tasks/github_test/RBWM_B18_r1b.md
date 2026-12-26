@@ -60,7 +60,7 @@ A teacher retires in four years, and wants a loan for eight. Which form suits hi
 
 Step-down.
 
-And how does the money reach us? By a NACH mandate, by a standing instruction, or with cheques given in advance.
+And how does the money reach us? By an auto-debit NACH mandate, a standing instruction, or post-dated cheques given in advance.
 
 Whoever lends, takes a risk. That Farida does not pay is only one of four.
 
@@ -72,9 +72,9 @@ All depositors come on the same day, and the cash is lent out. Liquidity risk.
 
 Interest rates or prices jump. Market risk.
 
-And the house itself fails. A wrong entry, a power cut, a dishonest clerk. Operational risk.
+And sometimes the bank's own systems or staff fail, a wrong entry, a power cut, or a dishonest clerk. That is operational risk.
 
-This last one is often asked. Someone inside the bank cheats, and there the wrong tick goes to credit risk.
+This last one is often asked in the exam: when someone inside the bank commits fraud, many students wrongly mark credit risk.
 
 And with each risk the bank does the same. It finds it, measures it, limits it, and watches it.
 
@@ -102,7 +102,7 @@ An instalment is forty-four days late. Which mark is it? (pause 6 seconds)
 
 S-M-A one.
 
-An overdraft has no zero. An overdraft goes up and down anyway, so the count begins with one.
+Overdraft and cash credit accounts have no S-M-A zero. Their balance goes up and down anyway, so the count begins with S-M-A one.
 
 And does this hold for small loans, like Farida's? Yes, for every loan, however small.
 
@@ -114,7 +114,7 @@ It is S-M-A two. The size does not matter.
 
 On the ninth day Farida comes herself, with a plaster on her arm. I can pay, she says, but not two thousand four hundred. Not until the cart runs.
 
-For this there is rescheduling. The bank lets her pay for longer, or gives her a few months of rest.
+For this there is rescheduling. The bank extends her repayment period, or gives her a few months' payment break, called a moratorium.
 
 For whom? For people who really want to pay, and will be able to again. Illness, a job lost, a wage that is late, a house that the builder does not finish.
 

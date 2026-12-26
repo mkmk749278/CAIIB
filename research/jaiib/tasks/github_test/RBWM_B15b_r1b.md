@@ -52,7 +52,7 @@ By its form it is a society. Since two thousand four it lives on its own money.
 
 There, they think about what banks will need tomorrow. Blockchain, for example.
 
-It also has a duty under the information technology act. It gives out the electronic signatures for the banks.
+Under the Information Technology Act, it also serves as the certifying authority for banks, giving out their electronic signatures.
 
 And a new one. You may have seen that the web addresses of banks now end with bank dot in. Only I-D-R-B-T gives them out, so that a thief cannot build a false bank page.
 
@@ -90,13 +90,13 @@ Until then you could draw money only at the machine of your own bank. A few bank
 
 Now all machines were joined together. The national financial switch, N-F-S.
 
-Your card from Davanagere, in a machine of a strange bank in Guwahati. The switch asks your bank, is there enough? And the machine counts.
+You use your Davanagere card at another bank's A-T-M in Guwahati. The switch asks your bank if there is enough balance, and the A-T-M counts out the cash.
 
 In December two thousand nine it moved to another owner, one that you know. N-P-C-I.
 
 So who built it, and who runs it, are two questions. In the exam, both come.
 
-For this service, the bank of the machine takes a small fee from your bank. For cash, and also if you only look at the balance. For a new PIN or a mobile top-up there is none.
+For this service, the other bank charges your bank an interchange fee, for cash withdrawal and balance enquiry, though not for a new PIN or a mobile top-up.
 
 And a trick question from a paper. If you hold your card to a shop's machine and it beeps, do you need this switch? (pause 6 seconds)
 
@@ -116,7 +116,7 @@ Or a kitchen with pots and spices, and you only cook. Platform as a service.
 
 Or you order the meal, ready on the plate. Software as a service.
 
-Whose kitchen is it? It can be open for all, or only yours. It can belong to a group, or be a mixture.
+Whose kitchen is it? That is the deployment model, public for all, private for only you, community for a group, or hybrid as a mixture.
 
 In twenty thirteen the workshop made one for a group, for the banks of India. The Indian banking community cloud.
 
@@ -178,7 +178,7 @@ The groundnuts are nearly finished, so let us check three things from memory. On
 
 The road, INFINET. Two. Who owns IFTAS? (pause 5 seconds)
 
-RBI. And the last one. Community cloud. Is that a service model, or a form of who may use it? (pause 7 seconds)
+RBI. And the last one. Community cloud. Is that a service model, or a deployment model? (pause 7 seconds)
 
 A form.
 

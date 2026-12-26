@@ -46,7 +46,7 @@ Before we look at the house, let us count its doors. How does a customer reach u
 
 There are doors with a person behind them. The branch, and the agent in the village.
 
-There are doors with a machine behind them. The cash machine, the box in the shop.
+There are channels with a machine behind them, the A-T-M, and the card swipe machine in a shop.
 
 And doors which you carry in your pocket. The app, the internet.
 
@@ -56,7 +56,7 @@ Branch, cash machine, internet banking, kiosk. Which one is not a physical chann
 
 Internet banking.
 
-And who likes which door? The young, who are quick with the thumb, like the remote ones. The careful ones like to see a face.
+And who likes which door? The young, who are quick with the thumb, like the remote ones. The more conservative customers like to see a face at the branch.
 
 An exam sentence turned this round, and was wrong.
 
@@ -66,7 +66,7 @@ A good door is open when you need it. It is easy, quick and safe.
 
 And behind every door it is the same price. If the app says seven per cent, and the counter seven and a half, trust is gone.
 
-And if the machine does not go on, there must be a human whom one can call.
+And if the machine fails or gets stuck, there must be a human you can call.
 
 Many doors, which know nothing of each other. You remember the name? Multi-channel. And if they know of each other, omni-channel.
 
@@ -92,7 +92,7 @@ Yallappa rolls to the counter. He is a customer like any other.
 
 So a ramp at the door, and at the cash machines.
 
-Every new cash machine since July twenty fourteen must be able to speak, and have the dots of the blind on its keys.
+Every new cash machine since July twenty fourteen must be a talking A-T-M, with Braille keys for the visually impaired.
 
 In the branch there lies a magnifying glass, for those who see badly.
 
@@ -108,7 +108,7 @@ A clerk tells a blind teacher, for your own safety we give you no credit card. I
 
 No.
 
-And to those who are above seventy, or ill, the bank goes home. Cash, papers, the life certificate for the pension.
+And for senior citizens above seventy, or those who are ill, the bank provides doorstep banking, cash, documents, and pension life certificates at home.
 
 Next to the door there is a box for cheques. Practical. But nobody may force you to use it.
 

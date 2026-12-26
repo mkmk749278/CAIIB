@@ -24,31 +24,31 @@ N003 · The credit card. In the fifties, in America, and in India in nineteen ei
 
 ## From the ledger to the screen
 
-N004 · In Venkoba's time, there was a ledger as heavy as a child. Who wanted his balance, waited until one had turned the pages.
+N004 · In Venkoba's time, there was a ledger as heavy as a child. Whoever wanted his balance had to wait until someone turned through the pages.
 
 > 1 C: "Stage 0: HAND-WRITTEN LEDGERS"
 
-N005 · Then the machines came. First single computers, each for itself.
+N005 · Then the machines came. First single computers, each one alone, and then mainframes, very large ones.
 
 > 1 C: "1. Single computers, then MAINFRAMES"
 
-N006 · Then the cash machine. For the first time one could get money when the bank was asleep.
+N006 · Then the A-T-M. For the first time, you could get money when the bank was closed.
 
 > 1 C: "2. ATM: cash outside banking hours"
 
-N007 · Then the clearing by wire. Then the internet bank, and the mobile bank. And now the customer had the machine himself, at home.
+N007 · Then electronic clearing, then internet banking, and then mobile banking. Now the customer had the machine himself, at home.
 
 > 1 C: "3. ELECTRONIC CLEARING · 4. INTERNET BANKING · 5. MOBILE BANKING: the customer's own device"
 
-N008 · And today machines which learn.
+N008 · And today there are machines that learn, artificial intelligence.
 
 > 1 C: "6. AI-driven platforms"
 
-N009 · What came first, second and third? Mobile banking, cash machine, internet banking?
+N009 · Put these three in order. Which came first, second and third, mobile banking, the A-T-M or internet banking?
 
 > 1 C: "Order: mobile banking · ATM · internet banking?" · H: 8 s
 
-N010 · Cash machine, internet banking, mobile banking.
+N010 · The A-T-M, then internet banking, then mobile banking.
 
 > 1 C: "ATM → internet → mobile"
 
@@ -62,31 +62,31 @@ N012 · Not everybody was pleased. Venkoba smiles. We thought it would eat us up
 
 > 1 C: "Staff were afraid for their jobs"
 
-N013 · First came a machine at the counter which printed the ledger.
+N013 · First came a machine at the counter which printed the ledger, the advanced ledger posting machine, A-L-P-M.
 
 > 1 C: "1. ADVANCED LEDGER POSTING MACHINE (ALPM)"
 
-N014 · Then a whole branch ran on computers, but only for itself. Total branch automation.
+N014 · Then a whole branch ran on computers, but only for itself. That is total branch automation, T-B-A.
 
 > 1 C: "2. TOTAL BRANCH AUTOMATION (TBA)"
 
-N015 · And then all branches together. That you have seen, in the smoke.
+N015 · And then all branches were joined together. That is core banking, C-B-S.
 
 > 1 C: "3. CORE BANKING (CBS): all branches linked"
 
-N016 · At the same time there grew what all banks share. The code line on the cheque, the network from Hyderabad, NEFT and RTGS, and then the works of N-P-C-I.
+N016 · At the same time, the systems that all banks share were growing. The code line on the cheque, the I-D-R-B-T network from Hyderabad, NEFT and RTGS, and then the systems of N-P-C-I.
 
 > 1 C: "Shared rails: MICR · IDRBT, INFINET, SFMS · RTGS, NEFT, CTS · NPCI: NFS, IMPS, UPI"
 
-N017 · And above it something that belongs to the whole country. Aadhaar, the electronic signature, the folder for documents on the phone, UPI. The India stack.
+N017 · And above it sits the India Stack, built for the whole country: Aadhaar, electronic signatures, DigiLocker for documents on your phone, and UPI.
 
 > 1 C: "INDIA STACK (digital public infrastructure): Aadhaar · e-KYC · e-Sign · DigiLocker · Account Aggregator · UPI"
 
-N018 · With it one opens an account without a sheet of paper.
+N018 · With it you open an account without a sheet of paper.
 
 > 1 C: "Paperless account in minutes"
 
-N019 · Two committees, do not mix them up. One wanted computers in the banks, and the other the institute in Hyderabad. Which name belongs to the computers?
+N019 · Two committees, do not mix them up. Rangarajan and Saraf. One wanted computers in the banks, and the other wanted the institute in Hyderabad. Which one stands for the computers?
 
 > 1 C: "Computers in banks: Rangarajan or Saraf?" · H: 6 s
 
@@ -96,39 +96,39 @@ N020 · Rangarajan.
 
 ## What it is made of
 
-N021 · If you take bank technology apart, three heaps lie on the table.
+N021 · Bank technology has three dimensions.
 
 > 1 C: "Three dimensions"
 
-N022 · What you can kick. The machines.
+N022 · The first is hardware, the machines you can touch.
 
 > 1 C: "1. HARDWARE: machines, data centre"
 
-N023 · What you cannot see. The programs.
+N023 · The second is software, the programs that run on them.
 
 > 1 C: "2. SOFTWARE: programs"
 
-N024 · And what joins them. The lines.
+N024 · And the third is the network, the lines that connect them.
 
 > 1 C: "3. COMMUNICATION NETWORKS: lines"
 
-N025 · And over all three someone must watch. Rules, safety, and who is responsible.
+N025 · And over all three there must be governance, which means rules, security, and somebody who is responsible.
 
 > 1 C: "Over all: GOVERNANCE · cyber SECURITY · compliance"
 
-N026 · You can also cut it another way, by the work. In front the customer, with app and counter.
+N026 · You can also divide it by the work. In front, facing the customer, with app and counter, is the front office.
 
 > 1 C: "FRONT OFFICE: customer channels"
 
-N027 · Behind him those who watch the risk.
+N027 · Behind it is the middle office, the people who watch the risk.
 
 > 1 C: "MIDDLE OFFICE: risk, analysis"
 
-N028 · And quite at the back, where the books are made to agree.
+N028 · And at the very back is the back office, where the entries are processed and the books are made to agree.
 
 > 1 C: "BACK OFFICE: processing, reconciliation"
 
-N029 · A colleague compares all night what came in with what was entered. Front, middle or back office?
+N029 · A colleague compares all night what came in with what was entered. Is she in the front, middle or back office?
 
 > 1 C: "Matches entries every night → which office?" · H: 6 s
 
@@ -142,19 +142,19 @@ N031 · Why do all this? Venkoba says, we made mistakes too. Once I looked for f
 
 > 1 C: "Looking for four rupees, three days"
 
-N032 · Machines make fewer mistakes, they are faster, each payment costs less, and one can tell the customer something at once.
+N032 · Machines make fewer mistakes and work faster. Each payment costs less, and the bank reaches the customer at once.
 
 > 1 C: "For the bank: EFFICIENCY · ACCURACY · lower COST · faster CONTACT with customers"
 
-N033 · And for the customer? Any time, any place. And he sees what is happening.
+N033 · And the customer gains too. He can bank at any time, from any place, and he can see what is happening.
 
 > 1 C: "For the customer: 24 × 7 · quick · TRANSPARENT · wider access"
 
-N034 · A small thing from everyday life. In State Bank of India you put your passbook into a machine, it reads the bars on it, and prints. It is called Swayam.
+N034 · A small thing from everyday life. In State Bank of India you put your passbook into a machine, it reads the barcode on it, and prints. It is called Swayam.
 
 > 1 C: "SWAYAM: SBI's machine that prints passbooks by BARCODE"
 
-N035 · And what remains for the branch? Less counting of notes, and more talking.
+N035 · And what remains for the branch? Less counting of notes, and more advice.
 
 > 1 C: "Branch: from counting cash to ADVICE and relationships"
 
@@ -172,19 +172,19 @@ N038 · More paper.
 
 ## What makes it hard
 
-N039 · If it is so good, why has not everyone done it long ago?
+N039 · If it is so good, why has every bank not done it long ago? There are some hurdles.
 
 > 1 C: "Hurdles"
 
-N040 · Old systems, on which one builds and builds. They cost a lot of money. There are too few people who understand it. And the thieves do not sleep.
+N040 · There are old systems, called legacy systems, which cost a lot to keep and are hard to change. There are too few skilled people. And there are cyber attacks.
 
 > 1 C: "OLD (legacy) systems · high COST · few skilled PEOPLE · CYBER attacks"
 
-N041 · And India is not one country, for a programmer. Many languages, villages without signal, people who have never held such a telephone.
+N041 · And India has its own hurdles. Many languages, villages with a weak network, and people who have never held a smartphone.
 
 > 1 C: "Digital LITERACY · many LANGUAGES · weak rural NETWORK"
 
-N042 · And then the staff itself. If they do not come along, the best machine stands in the corner.
+N042 · And then there is change management, bringing the staff along. If nobody explains the new system, the best machine sits unused in a corner.
 
 > 1 C: "CHANGE MANAGEMENT: staff must come along"
 
@@ -196,7 +196,7 @@ N044 · Change management.
 
 > 1 C: "Change management"
 
-N045 · Not all go at the same pace. The large banks, public and private, are ahead with clouds and learning machines. The small co-operative banks and rural banks follow slowly.
+N045 · Not all banks go at the same pace. The large banks, public and private, are ahead with cloud and artificial intelligence. The co-operative banks and rural banks follow more slowly.
 
 > 1 C: "Ahead: LARGE public and private banks · slower: co-operative banks, RRBs"
 
@@ -204,7 +204,7 @@ N046 · The public banks have the many branches and the Jan Dhan accounts. The n
 
 > 1 C: "Public banks: REACH · new private banks, SFBs: digital-first"
 
-N047 · RBI sets the same floor for all of them. Who watches the technology, how one protects it, how one gives work away.
+N047 · RBI sets the same minimum for all of them, on I-T governance, on cyber security, on outsourcing and on digital lending.
 
 > 1 C: "RBI's base for all: IT GOVERNANCE · cyber security · outsourcing · digital lending"
 
@@ -214,11 +214,11 @@ N048 · Two new words, then you can put away the magnifying glass.
 
 > 1 C: "Two new words"
 
-N049 · You book a train ticket, and in the same moment you can insure the journey, or pay later. The bank sits inside another app. Embedded finance.
+N049 · You book a train ticket, and in the same moment you can insure the journey, or pay later. The bank sits inside another app. This is embedded finance.
 
 > 1 C: "EMBEDDED FINANCE: loan, payment, insurance INSIDE a non-financial app"
 
-N050 · How does it get in there? Through small doors between the programs. They are called A-P-I, application programming interface.
+N050 · How does it get in there? Through small doors between the programs, called A-P-I, application programming interface.
 
 > 1 C: "APPLICATION PROGRAMMING INTERFACE (API): a door between two programs"
 
@@ -226,11 +226,11 @@ N051 · And if banks open these doors to others, with your permission, that is o
 
 > 1 C: "OPEN BANKING: data and services shared through APIs, with consent"
 
-N052 · So the offer becomes different for each person. It fits like a shirt from the tailor.
+N052 · And the offer can now be made for one person alone, like a shirt from the tailor. That is hyper-personalisation.
 
 > 1 C: "HYPER-PERSONALISATION: an offer for one person"
 
-N053 · A shop for tractors offers the farmer a loan right at the till of its app. What is this called?
+N053 · A tractor-selling app offers the farmer a loan right at the checkout screen of its app. What is this called?
 
 > 1 C: "Loan at the till of a tractor app → ?" · H: 6 s
 
@@ -244,7 +244,7 @@ N055 · Now some practice. In Devarakonda, Akhila of Dindi Commercial Bank is pu
 
 > 1 C: "Case: Dindi Commercial Bank, Devarakonda · Akhila"
 
-N056 · On the table lie a printing ledger machine, a photo of a branch on its own computers, and one of the central data room. In which order does she put the names?
+N056 · On the table lie a printing ledger machine, a photo of a branch on its own computers, and one of the central data room. In which order does she put the three names?
 
 > 1 C: "Q1. Order: CBS · ALPM · TBA?" · H: 9 s
 
@@ -286,11 +286,11 @@ N065 · State Bank of India.
 
 > 1 C: "SBI"
 
-N066 · Two. What is the greatest gain of digital banking for the customer?
+N066 · Two. What is the greatest benefit of digital banking for the customer?
 
 > 1 C: "2. Greatest gain for the customer?" · H: 6 s
 
-N067 · That it is open day and night.
+N067 · It is available day and night, twenty-four by seven.
 
 > 1 C: "24 × 7 convenience"
 
@@ -328,7 +328,7 @@ N075 · For example Aadhaar, DigiLocker, UPI. Two. Who watches the risk, the fro
 
 > 1 C: "Memory 2: risk watched by?" · H: 6 s
 
-N076 · The middle office. And the last one. What is the little door between two programs called?
+N076 · The middle office. And the last one. What do we call the little door between two programs?
 
 > 1 C: "Memory 3: door between programs?" · H: 6 s
 

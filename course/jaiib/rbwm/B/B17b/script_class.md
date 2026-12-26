@@ -32,7 +32,7 @@ N005 · Many write Alan Turing here. He came before, and asked whether a machine
 
 ## What is it?
 
-N006 · A machine that does something for which one normally needs a head. To learn, to conclude, to recognise, to understand speech.
+N006 · A machine that does tasks which normally need a human mind. To learn, to conclude, to recognise, to understand speech.
 
 > 1 C: "ARTIFICIAL INTELLIGENCE (AI): LEARNING · REASONING · PERCEPTION · LANGUAGE"
 
@@ -44,7 +44,7 @@ N008 · In the bank a program copies names from one list into another, every nig
 
 > 1 C: "ROBOTIC PROCESS AUTOMATION (RPA): FIXED rules, repeated work, does not learn"
 
-N009 · If a column is moved, it stands there like an ox before a new gate.
+N009 · If even one column moves, it gets completely stuck.
 
 > 1 C: "Something new → it is stuck"
 
@@ -104,7 +104,7 @@ N022 · Generative.
 
 ## Two winters
 
-N023 · The child had a hard youth. In the fifties, great hopes. In the eighties, programs with thousands of rules, the expert systems.
+N023 · Artificial intelligence had a tough early history. In the fifties there were big hopes, and in the eighties came rule-heavy programs called expert systems.
 
 > 1 C: "1950s: theory · 1980s: EXPERT SYSTEMS, rules"
 
@@ -192,7 +192,7 @@ N043 · And in twenty twenty-four came money for it, a little more than ten thou
 
 > 1 C: "INDIAAI MISSION: Rs 10,372 crore (2024)"
 
-N044 · RBI has asked how far the banks are. Of six hundred and twelve, only one fifth used or were building it.
+N044 · RBI surveyed six hundred and twelve institutions to see how far they had got, and only one fifth were using or building A-I.
 
 > 1 C: "RBI survey: 612 institutions, 20.8 % use or develop AI"
 
@@ -272,7 +272,7 @@ N062 · No. Automation is enough.
 
 > 1 C: "RPA"
 
-N063 · A weaver has no credit history, but pays his electricity on the day. How can he still be judged?
+N063 · A weaver has no credit history, but pays his electricity bill on time every month. How can he still be judged?
 
 > 1 C: "Q2. No history, bills paid on time → ?" · H: 7 s
 

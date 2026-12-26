@@ -45,7 +45,7 @@ for s, fs in sorted(drive.items()):  # 1. what came back, and what is no longer 
 for g in (1, 2):  # 2. a quiet lane goes to Drive
     todo = [x for x in jobs[g] if x not in done]; quiet = (time.time() - lane[g][1]) / 60; waiting = [x for x in todo if any(n.startswith('to_gemini') for n in drive.get(slug(x), []))]
     print(f'Gemini {g}: {len(todo)} open, last answer {quiet:.0f} min ago, {len(waiting)} in Drive')
-    if quiet < QUIET: continue
+    if quiet < QUIET: todo = [x for x in todo if '_LISTEN' not in x and not re.match('(RBWM|AFM|IEIFS)_', x)]  # a running chat keeps its list, but the last PPB classes also go to the pool at once
     if os.environ.get('LAST'): todo.reverse()  # a test: jobs that a running chat reaches last
     for x in [x for x in todo if x not in waiting][:max(0, KEEP - len(waiting))]:
         s = slug(x); t = (R / D / f'{x}.md').read_text()

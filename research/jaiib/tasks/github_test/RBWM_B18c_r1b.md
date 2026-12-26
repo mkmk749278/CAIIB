@@ -48,21 +48,21 @@ It has nothing to do with the income tax. For that there is a provision too, but
 
 And it is made even for healthy loans. Because one never knows.
 
-Today's rates hold until the end of March twenty twenty-seven. From April on, banks will reckon in a new way, by the loss they expect. For your paper, learn the rates.
+Today's rates hold until the end of March twenty twenty-seven. From April onwards, banks will calculate provisions in a new way, based on expected loss. For your exam, learn these rates.
 
 For healthy loans it is a small slice of the whole amount.
 
 For farmers, for micro and small firms, and for a person's own house, a quarter per cent. The smallest.
 
-For most of the others, nought point four. A car, a personal loan, also a medium firm.
+For most other healthy loans, cars, personal loans, and medium firms, it is zero point four per cent.
 
 For those who build houses to sell them, nought point seven five.
 
-And for shops and offices, one per cent.
+And for shops and offices, commercial real estate, it is one per cent.
 
 The more it hangs on the property market, the more.
 
-And there is a two. If a house loan tempts you with a very low rate at the start, that is a teaser.
+And there is a two per cent rate for teaser home loans, which tempt you with a very low interest rate at the start.
 
 Rahmath has a healthy personal loan of five lakh, and a healthy house loan of twenty lakh. What does the bank put aside for each? (pause 14 seconds)
 
@@ -174,7 +174,7 @@ Five.
 
 Savitha closes the umbrella, so let us check three things from memory. One. What is done first with a doubtful loan? (pause 6 seconds)
 
-One cuts it into the covered and the uncovered part. Two. The three rates for the covered part? (pause 7 seconds)
+You split it into the secured part and the unsecured part. Two. The three rates for the covered part? (pause 7 seconds)
 
 Twenty-five, forty, a hundred. And the last one. When is a loan called unsecured? (pause 7 seconds)
 

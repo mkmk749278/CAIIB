@@ -84,7 +84,7 @@ He says, fifty-eight. But my wife is sixty-one. Then put her name first, says Ra
 
 Now something new. A rate that moves. If the market rises, his rate rises too. The floating rate deposit.
 
-But it must hang on something that everybody can see, from outside the bank. Not on what the manager feels in the morning.
+But it must be linked to an external benchmark that everybody can see outside the bank. Not on what the manager feels in the morning.
 
 And there is the green deposit. The bank may use this money only for things that are good for the climate, like solar power, wind energy, and clean transport.
 
@@ -108,7 +108,7 @@ And in the next quarter it is again two per cent, but now of a hundred and two t
 
 One lakh four thousand and forty. The forty rupees are the interest on the interest.
 
-In a formula, you take one plus the rate for a quarter, and multiply as many times as there are quarters.
+In a formula, you take one plus the quarterly rate, multiply it by itself for as many quarters as there are, and then multiply by the deposit amount.
 
 On your calculator you press one point zero two, and then multiply and equals, again and again.
 
@@ -168,7 +168,7 @@ A company brings three crore ten lakh in one deposit. What is such a deposit cal
 
 A bulk deposit.
 
-Mr Mohan, the manager, writes on a poster, your money grows by eighteen per cent. Below it, in tiny letters, stands nothing. What is missing? (pause 7 seconds)
+Mr Mohan, the manager, writes on a poster, your money grows by eighteen per cent. Below it, in small print, there is nothing else written. What is missing? (pause 7 seconds)
 
 The plain rate for one year.
 

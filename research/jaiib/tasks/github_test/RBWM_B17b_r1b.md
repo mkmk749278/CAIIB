@@ -46,13 +46,13 @@ John McCarthy. An American, in nineteen fifty-five, in a letter in which he aske
 
 Many write Alan Turing here. He came before, and asked whether a machine can think. But the name is McCarthy's.
 
-A machine that does something for which one normally needs a head. To learn, to conclude, to recognise, to understand speech.
+A machine that does tasks which normally need a human mind. To learn, to conclude, to recognise, to understand speech.
 
 Now, not everything that runs by itself is intelligent.
 
 In the bank a program copies names from one list into another, every night, always the same. This is automation. Robotic process automation, R-P-A.
 
-If a column is moved, it stands there like an ox before a new gate.
+If even one column moves, it gets completely stuck.
 
 The other one looks at a million payments, and finds for itself what is strange. Nobody has written down a rule for it. It learns from the examples.
 
@@ -80,7 +80,7 @@ You write, draw me a cow with an umbrella, and there it is. Which kind is it? (p
 
 Generative.
 
-The child had a hard youth. In the fifties, great hopes. In the eighties, programs with thousands of rules, the expert systems.
+Artificial intelligence had a tough early history. In the fifties there were big hopes, and in the eighties came rule-heavy programs called expert systems.
 
 In between, twice, the money dried up, since it could do less than had been promised. These times are called winters.
 
@@ -122,7 +122,7 @@ Banking is not among the five. Banks do it by themselves.
 
 And in twenty twenty-four came money for it, a little more than ten thousand crore. The IndiaAI mission.
 
-RBI has asked how far the banks are. Of six hundred and twelve, only one fifth used or were building it.
+RBI surveyed six hundred and twelve institutions to see how far they had got, and only one fifth were using or building A-I.
 
 But of generative A-I, two thirds of the larger ones were already trying something.
 
@@ -160,7 +160,7 @@ Each evening four hundred slips are copied into a table, always in the same way.
 
 No. Automation is enough.
 
-A weaver has no credit history, but pays his electricity on the day. How can he still be judged? (pause 7 seconds)
+A weaver has no credit history, but pays his electricity bill on time every month. How can he still be judged? (pause 7 seconds)
 
 By alternate credit scoring.
 
