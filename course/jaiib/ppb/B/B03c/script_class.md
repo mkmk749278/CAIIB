@@ -78,11 +78,11 @@ N016 · Sixty. And she brings twenty.
 
 > 1 C: "MPBF = 60 · own 20"
 
-N017 · Now check how healthy she is after that. Assets one hundred. She owes twenty to the suppliers and sixty to us.
+N017 · Now check how healthy she is after that. We take her current ratio, current assets divided by everything she owes within the year, our money too. Assets one hundred. She owes twenty to the suppliers and sixty to us.
 
 > 1 C: "Current ratio = 100 ÷ (20 + 60)"
 
-N018 · One and a quarter. In this method it depends on the figures. The books say it is at least one point one seven.
+N018 · One hundred divided by eighty, that is one and a quarter. In this method it depends on the figures. The books say it is at least one point one seven.
 
 > 1 C: "= 1.25 · minimum in Method I: about 1.17"
 
@@ -116,7 +116,7 @@ N025 · Many forget the second half and write only seventy-five. That is one of 
 
 > 1 C: "WRONG: MPBF = 75 % of TCA (OCL forgotten)"
 
-N026 · And the health? One hundred, divided by twenty and fifty-five together.
+N026 · And the current ratio now? One hundred, divided by twenty and fifty-five together.
 
 > 1 C: "100 ÷ 75 → current ratio?" · H: 8 s
 
@@ -146,7 +146,7 @@ N032 · Let forty of the hundred be the core. How much must she bring?
 
 > 1 C: "Core 40 · rest 60 → own: 40 + 25 % of 60 = ?" · H: 11 s
 
-N033 · Fifty-five. And for us only twenty-five are left.
+N033 · Fifty-five. Forty for the core, and fifteen, a quarter of the other sixty. The gap was eighty, so for us only twenty-five is left.
 
 > 1 C: "Own 55 · MPBF = 80 − 55 = 25"
 
@@ -202,7 +202,7 @@ N045 · Forty. The gap is sixty, less a quarter of eighty.
 
 > 1 C: "60 − 20 = Rs 40 lakh"
 
-N046 · Rahim Castings has two hundred lakh, and fifty owed to others. The second method again. How much can the bank give?
+N046 · Rahim Castings has current assets of two hundred lakh, and it owes fifty to others. The second method again. How much can the bank give?
 
 > 1 C: "Q3. TCA 200 · OCL 50 → Method II?" · H: 16 s
 

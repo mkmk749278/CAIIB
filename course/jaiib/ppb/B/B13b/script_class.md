@@ -212,7 +212,7 @@ N048 · Thirty.
 
 > 1 C: "30 years"
 
-N049 · Four. How many days does one have for an appeal to the High Court?
+N049 · Four. How many days do you have for an appeal to the High Court?
 
 > 1 C: "4. Appeal to the High Court: days?" · H: 5 s
 

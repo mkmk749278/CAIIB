@@ -158,7 +158,7 @@ N035 · A group could get two lakh for each member, but ten lakh at the most.
 
 > 1 C: "Old: GROUP Rs 2 lakh a member, at most Rs 10 LAKH"
 
-N036 · Two. Which school must he have passed? None. There was no such condition.
+N036 · Two. Which class must he have passed at school? None. There was no such condition.
 
 > 1 C: "Old: NO minimum EDUCATION"
 

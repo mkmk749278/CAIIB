@@ -124,7 +124,7 @@ N027 · For each payment it makes a new secret number. If a thief copies it, it 
 
 > 1 C: "New code for each transaction → cannot be cloned"
 
-N028 · That is why in India every card must have a chip and a PIN. A card with only a stripe may not be given out any more.
+N028 · That is why in India every card must have a chip and a PIN. A card with only a magnetic stripe cannot be issued any more.
 
 > 1 C: "MANDATORY in India: EMV CHIP and PIN · stripe-only cards not allowed"
 
@@ -132,7 +132,7 @@ N029 · There is even a world standard for how such a chip card must be made. I-
 
 > 1 C: "ISO 7816: standard for chip cards (integrated circuit cards)"
 
-N030 · And another one for all those who store the numbers of cards, shops and banks. P-C-I D-S-S. It says how card data must be kept safe.
+N030 · And another standard applies to shops and banks that store card numbers. P-C-I D-S-S. It says how card data must be kept safe.
 
 > 1 C: "PCI-DSS (Payment Card Industry Data Security Standard): protection of CARD DATA"
 
@@ -184,11 +184,11 @@ N041 · Keerthana gives him a brand-new card. He wants to buy something on the i
 
 > 1 C: "New card, online payment refused"
 
-N042 · No, it is half asleep. A new card works only at cash machines and in shops, and only in India.
+N042 · No, it is half asleep. A new card works only at ATMs and in shops, and only in India.
 
 > 1 C: "NEW CARD: active only for ATM and PoS, in INDIA, with contact"
 
-N043 · Internet, foreign countries, and tapping, he must switch on himself. He can do that by day and by night, in the app.
+N043 · Online payments, international use, and tap-and-pay, he must switch on himself. He can do that any time, day or night, in the app.
 
 > 1 C: "Online · international · contactless: the CUSTOMER must switch on (24 × 7)"
 
@@ -196,7 +196,7 @@ N044 · Why so awkward? Because most people never need it. And what is asleep, n
 
 > 1 C: "Safety: less risk"
 
-N045 · And in a web shop his number should not be stored either. Instead the shop gets another number, which is worth something only there. It is a token.
+N045 · And an online store should not store his card number either. Instead, the store gets another number, which works only there. It is a token.
 
 > 1 C: "TOKENISATION: card number replaced by a TOKEN, valid only for this card and this merchant (or device)"
 
@@ -208,7 +208,7 @@ N047 · He has just received his new card. Can he use it at a machine in Hosapet
 
 > 1 C: "New card: ATM in Hosapete? website abroad?" · H: 7 s
 
-N048 · At the machine yes. On the website not, until he has switched it on.
+N048 · At the machine, yes. On the website, no, not until he has switched it on.
 
 > 1 C: "ATM, PoS in India: yes · rest: switch on first"
 

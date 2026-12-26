@@ -128,7 +128,7 @@ N028 · And when the bus arrives, the banks do not pay each other for each passe
 
 > 1 C: "DEFERRED NET SETTLEMENT (DNS): only the difference is paid"
 
-N029 · How much may one send? One rupee, or one crore. There is no lowest and no highest amount.
+N029 · How much may you send? One rupee, or one crore. There is no minimum and no maximum amount.
 
 > 1 C: "NO minimum, NO maximum (RBI)"
 

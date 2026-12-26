@@ -70,11 +70,11 @@ N014 · And insurance? If a warehouse burns, the insurance company pays the loss
 
 > 1 C: "FIRE, MARINE insurance: treated by the courts as indemnity"
 
-N015 · But a life insurance is different. What is a father worth? Nobody can make that loss good. The company pays a sum that was agreed. So it is no indemnity.
+N015 · But a life insurance is different. What is a father worth? Nobody can make that loss good. The company pays a sum that was agreed. So it is not an indemnity.
 
 > 1 C: "LIFE insurance: NOT a contract of indemnity"
 
-N016 · Two policies. One for a load of rice on a ship. One on the life of the captain. Which of them is no indemnity?
+N016 · Two policies. One for a load of rice on a ship. One on the life of the captain. Which of them is not an indemnity?
 
 > 1 C: "Marine policy · life policy → not an indemnity?" · H: 5 s
 
@@ -258,7 +258,7 @@ N058 · Shantamma puts her things back, one after another, and you put three thi
 
 > 1 C: "Memory 1: three sums?" · H: 8 s
 
-N059 · Damages, reasonable costs, and money paid for a compromise. Second. Which insurance is no indemnity?
+N059 · Damages, reasonable costs, and money paid for a compromise. Second. Which insurance is not an indemnity?
 
 > 1 C: "Memory 2: not an indemnity?" · H: 4 s
 

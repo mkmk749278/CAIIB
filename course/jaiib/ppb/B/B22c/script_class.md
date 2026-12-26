@@ -1,6 +1,6 @@
 # B22c · "Twenty Women and One Blue Book" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B22 (microfinance institutions, co-lending)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8 / 8 / 8.5 / 8.5 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B17.6, B17.7, B17.8 (NBFC-MFI, microfinance, co-lending).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Lalitamma (leader of a women's group), Mr Joseph. Case: Shahanur Commercial Bank, Anjangaon: Prachi, Meena and Suresh, Zubeida, Satpuda Micro Finance.
@@ -14,7 +14,7 @@ N001 · Twenty women sit in a circle under a neem tree, half an hour from Hosape
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · This is Lalitamma's group. Each of them has borrowed a little, twenty thousand, thirty thousand, and none of them gave any security. You were asked if there is a rule for how poor one must be.
+N002 · This is Lalitamma's group. Each of them has borrowed a little, twenty thousand, thirty thousand, and none of them gave any security. At home you had to think whether there is a rule for how poor a family must be.
 
 > 1 C: "Homework: loans without security for the poorest → who may get them?"
 
@@ -32,7 +32,7 @@ N005 · Together they may earn up to three lakh rupees a year. In the village an
 
 > 1 C: "Yearly household income up to Rs 3 LAKH, rural and urban"
 
-N006 · In older books there are two numbers, one lakh twenty-five thousand, and two lakh.
+N006 · In older books you find two other limits, one lakh twenty-five thousand, and two lakh. Do not use them.
 
 > 1 C: "Old: Rs 1.25 lakh rural · Rs 2 lakh urban"
 
@@ -58,7 +58,7 @@ N011 · Three thousand. Half is ten thousand, and seven are gone already.
 
 ## The company that only does this
 
-N012 · Some finance companies do mostly this kind of lending. They are called N-B-F-C, M-F-I. M-F-I stands for microfinance institution.
+N012 · Some finance companies do mostly this kind of lending. They are called N-B-F-C, M-F-I. That is a non-banking financial company, microfinance institution.
 
 > 1 C: "NBFC-MFI: NBFC – MICROFINANCE INSTITUTION"
 
@@ -66,7 +66,7 @@ N013 · To carry this name, at least sixty per cent of their total assets must b
 
 > 1 C: "QUALIFYING ASSETS: at least 60 % of total assets"
 
-N014 · Until June twenty twenty-five it was seventy-five, and long before that eighty-five. The exam has asked with both.
+N014 · Until June twenty twenty-five it was seventy-five, and long before that eighty-five. Past questions have used both numbers.
 
 > 1 C: "Old: 75 % (until June 2025) · 85 % (2011)"
 
@@ -78,7 +78,7 @@ N016 · Lalitamma has a question. The company takes twenty-four per cent interes
 
 > 1 C: "INTEREST: no fixed cap any more (old: margin cap)"
 
-N017 · But the board of the company must fix the price, and it may not be usurious, that is, cruelly high. RBI looks at it.
+N017 · But the board of the company must fix the interest rate, and it may not be usurious, that is, cruelly high. RBI keeps a watch on it.
 
 > 1 C: "BOARD-approved pricing · not USURIOUS · RBI's supervision"
 
@@ -86,7 +86,7 @@ N018 · They lend to groups like this one, and also to a single woman. But they 
 
 > 1 C: "Lend to INDIVIDUALS and groups · NO public deposits"
 
-N019 · There are small banks for the poor too. A Small Finance Bank lends. A Regional Rural Bank lends. And which one may not?
+N019 · Besides these companies, there are small banks that serve the poor. A Small Finance Bank lends. A Regional Rural Bank lends. And which kind of small bank may not lend at all?
 
 > 1 C: "Who does NOT give small loans: Small Finance Bank · Regional Rural Bank · Payments Bank?" · H: 5 s
 
@@ -104,7 +104,7 @@ N022 · No. It needs sixty.
 
 ## Two lenders, one loan
 
-N023 · Mister Joseph has come too, on his scooter. I have the people here, he says to our manager Gowri, and you have the cheap money. Let us lend together.
+N023 · Mister Joseph from a finance company has come too, on his scooter. I have the people here, he says to our manager Gowri, and you have the cheap money. Let us lend together.
 
 > 1 C: "CO-LENDING ARRANGEMENT (CLA)"
 
@@ -128,7 +128,7 @@ N028 · We give eighty per cent at ten, and he gives twenty per cent at twenty. 
 
 > 1 C: "80 % at 10 % + 20 % at 20 % → blended rate?" · H: 11 s
 
-N029 · Twelve per cent. Eight from us, and four from him.
+N029 · Twelve per cent. Eighty per cent of ten is eight, from us. Twenty per cent of twenty is four, from him.
 
 > 1 C: "8 + 4 = 12 %"
 
@@ -136,11 +136,11 @@ N030 · And in the books? He gives the loan first. Within fifteen days our part 
 
 > 1 C: "Shares in both books within 15 CALENDAR DAYS of disbursement"
 
-N031 · If she is late, both of us mark her in the same way. One cannot call her good, and the other one bad.
+N031 · If she pays late, both of us must classify her loan in the same way. One cannot call it good, and the other one bad.
 
 > 1 C: "Same classification (SMA / NPA) in both books, borrower by borrower"
 
-N032 · And he may promise us a small cushion for the first losses. Up to five per cent.
+N032 · And if borrowers do not pay, he may promise to carry the first losses for us, as a cushion. Up to five per cent.
 
 > 1 C: "DEFAULT LOSS GUARANTEE by the originating lender: up to 5 %"
 
@@ -154,7 +154,7 @@ N034 · Ten per cent.
 
 ## Anjangaon, Shahanur Commercial Bank
 
-N035 · Now to another tree and another circle. In Anjangaon, where they grow betel leaves, Prachi of Shahanur Commercial Bank sits on the ground with a notebook.
+N035 · Now some practice, under another tree. In Anjangaon, where they grow betel leaves, Prachi of Shahanur Commercial Bank sits on the ground with a notebook.
 
 > 1 C: "Case: Shahanur Commercial Bank, Anjangaon · Prachi"
 
@@ -234,7 +234,7 @@ N053 · Fifteen.
 
 ## From memory
 
-N054 · The blue book is closed, and three things. One. The two rules for a microfinance household?
+N054 · The blue book is closed, and three quick questions. One. The two rules for a microfinance household?
 
 > 1 C: "Memory 1: two rules?" · H: 8 s
 
@@ -258,6 +258,6 @@ N059 · One of the women sells pickles. She has two helpers now, and a machine t
 
 > 1 C: "Homework: when is a small business "micro", when "small", when "medium"?"
 
-N060 · At the end the women sing. Thimmaiah knows the song, and now he must sing too.
+N060 · At the end the women sing. Our clerk Thimmaiah knows the song, and now he must sing too.
 
 > 1 C: "Next: micro, small and medium enterprises"

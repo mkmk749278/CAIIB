@@ -74,11 +74,11 @@ N015 · That is E-D-I, Electronic Data Interchange. Orders and bills in a fixed 
 
 ## A bank behind five signs
 
-N016 · Now Nanjundappa. Can I see my balance with this old thing, he asks? He can hear it.
+N016 · Now Nanjundappa. Can I see my balance with this old thing, he asks? Yes, he can.
 
 > 1 C: "Simple phone, no internet"
 
-N017 · He types star, nine, nine, hash. A menu comes, on every phone, without internet.
+N017 · He types star, nine, nine, hash. A menu comes, on every phone, without internet. The service behind it is called U-S-S-D.
 
 > 1 C: "*99# : banking on simple phones (USSD), by NPCI"
 
@@ -144,7 +144,7 @@ N032 · Not everybody may issue it. Only banks.
 
 > 1 C: "Issued by: BANKS only (authorised for PPIs, in UPI), not other companies"
 
-N033 · How much can be on one? Ten thousand rupees. If a government gives it, one lakh.
+N033 · What is the highest value of one voucher? Ten thousand rupees. If a government gives it, one lakh.
 
 > 1 C: "Up to Rs 10,000 · GOVERNMENT vouchers up to Rs 1,00,000"
 
@@ -152,7 +152,7 @@ N034 · In older exam papers you find ten thousand for everybody.
 
 > 1 C: "Old: Rs 10,000 for all"
 
-N035 · And it lives for one year at most.
+N035 · And it is valid for one year at most.
 
 > 1 C: "Valid up to 1 YEAR"
 
@@ -210,7 +210,7 @@ N048 · And if he must sign something? For that there is e-Sign, a signature on 
 
 > 1 C: "e-SIGN: online electronic signature · tax, passport, telecom, banks, DigiLocker"
 
-N049 · So a certificate needs no paper any more, and a signature neither. And money itself? That exists too, the digital rupee of the Reserve Bank. It is real money, but it does not replace the notes. It stands next to them.
+N049 · So a certificate needs no paper any more, and a signature does not need it either. And money itself? That exists too, the digital rupee of the Reserve Bank. It is real money, but it does not replace the notes. It stands next to them.
 
 > 1 C: "CBDC / DIGITAL RUPEE (e₹): legal tender issued by RBI · COMPLEMENTS cash, does not replace it"
 
@@ -300,7 +300,7 @@ N069 · People who cannot see well, or not at all.
 
 ## From memory
 
-N070 · The harmonium is back in its bag, and three things. One. e-RUPI is for one what, and for one what?
+N070 · The harmonium is back in its bag, and three quick questions. One. e-RUPI is for one what, and for one what?
 
 > 1 C: "Memory 1: e-RUPI specific to?" · H: 6 s
 

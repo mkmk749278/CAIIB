@@ -1,0 +1,193 @@
+# Blind listening: JAIIB lesson "Account aggregators, open banking, fintech"
+
+Work only with the text in this file. Do not open the script, its proof, the plan or any other file of this lesson, and forget them if you have seen them: a real student only hears the voice.
+
+The students watch a video, so a picture is on the screen while the voice speaks; still, a line that makes no sense without the picture is a fault.
+
+**Part 1: the student.** Do what the student asks below, bluntly. Scoring anchors: 9 = I would share this class with a friend; 8 = clear, small bumps; 7 = I followed with effort; any place where I would stop or rewind caps the score at 7. Quote the exact line for every fault.
+**Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
+**Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
+
+Save your answer as `research/jaiib/tasks/github_test/answers/C09b_r1a.md` on the branch `gemini/listen-1`.
+
+---
+
+I am preparing for the JAIIB exam (paper: Principles and Practices of Banking), and I sit it in May 2027. This is my first attempt. I joined a bank a few months ago. I studied science, not commerce, and I have never read a book on banking. I want to pass in one attempt.
+
+I am thinking of buying a video course. Below is the full narration of one of its lessons (C09b). Please read it AS ME: a fresh candidate hearing this for the first time, in the evening after office, on a phone. You only hear the voice; you cannot rewind easily. Do not act as a teacher or an expert reviewer. React as the student.
+
+Tell me honestly:
+
+1. After listening once, what do I actually remember? Write it in your own words, as a student would, without looking back. Then say what is fuzzy.
+
+2. Does it feel like one connected class, or like separate points stuck together? Point to every place where the lesson jumps to a new topic and I would think "wait, why are we talking about this now?" Quote the line where the jump happens.
+
+3. Where would I get lost or confused? Quote the line and say what confused me (a word not explained, too fast, too many numbers, no reason given, a number that does not match, a count that does not match, etc.).
+
+4. Where does it feel clumsy, robotic, choppy or repetitive when heard aloud? Quote the lines.
+
+5. The lesson asks me questions and pauses for me to answer. Do these help me, or do they break the flow? Which ones are worth keeping, and which should go?
+
+6. For each place you found in 2 to 4, suggest how the teacher could say it better: one or two sentences, in simple Indian English, which connect it to what came before.
+
+7. Scores out of 10: clarity, flow between topics, how well it prepares me for exam questions, how likely I am to keep watching. Would I pay for a course of lessons like this? Why or why not?
+
+Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
+
+C09b narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
+
+Puttamma has not taken off her shoes. That is how angry she is. She stands on our clean floor with flour on her soles, and you are the first one whom she asks: did you tell them?
+
+Another bank had called her. It knew what goes through her account each month, and it offered her a loan.
+
+We did not tell them. She herself did. Three days ago she pressed yes on her phone, and forgot about it.
+
+Earlier she would have copied her statement twelve times, and carried it to the other bank.
+
+Today somebody carries it for her. He is called an account aggregator.
+
+Think of a postman with a sealed letter. He takes it from our bank, and he brings it to the other one. He cannot read it, and he keeps nothing.
+
+There are three in it. We, who have the data, give them. We are the financial information provider.
+
+The other bank, which wants to use them, is the financial information user.
+
+And the postman between them.
+
+He is a company, not a bank, and RBI has given him a certificate.
+
+He needs two crore of his own funds. You know his place in the building with the four floors, the layers for N-B-F-Cs. He is always on the ground floor, the base layer.
+
+One paper said, he may keep the data for ninety days. How long may he really keep them? (pause 5 seconds)
+
+Not for one minute.
+
+Our bank gives Puttamma's data. The other bank looks at them. Which one is the provider, and which one is the user? (pause 7 seconds)
+
+We are the provider, the other one is the user.
+
+And now the most important word. Consent. Without her clear yes nothing at all may move.
+
+And it is not a yes for everything and for ever. It is written down who gets the data, what for, and until when.
+
+Can she take it back? Yes, at any time. After that nothing more is sent.
+
+Puttamma takes out her phone. Keerthana shows her the place. One press, and the other bank gets nothing new from her.
+
+She has said yes to her statement of one year, for a loan. Now the other bank wants to use it for insurance too. Is that allowed? (pause 6 seconds)
+
+No. The yes was only for the loan.
+
+In all that there is an idea that comes from other countries. Your data belong to you, and not to your bank.
+
+If you want it, the bank must open a window, and let others in through it. That is called open banking.
+
+Such a window between two computers is called an A-P-I.
+
+In some countries the state orders it. In others it is left to the market. We have taken a bit of both, a hybrid way.
+
+And you use it every day. Your U-P-I app is mostly not from your bank at all. It comes in through that window.
+
+For loans there is a similar plan, OCEN, the Open Credit Enablement Network.
+
+Two countries. In one the law orders every bank to open the window. In ours there are rules and there is help, both. What is our way called? (pause 5 seconds)
+
+Hybrid.
+
+Behind Puttamma waits Tanvi. She is twenty-six, she has a company with five people, and no counter. But she does what we do, only on a screen.
+
+That is a fintech. Finance and technology. It brings financial services to people by technology.
+
+Her brother collects money for a school library on the internet. Nine hundred people give, each one a little. That is one kind of it, crowdfunding.
+
+Should we be afraid of her? Our manager Gowri says no. She has ideas and speed. We have the licence, the money, and the trust. Together we can do something good.
+
+There are two more words that end in the same way, and the paper swaps them.
+
+If a bank uses technology to obey the rules, to check papers, to report, that is regtech.
+
+And if the supervisor himself uses it, RBI, to watch over us, that is suptech.
+
+The system of RBI itself is called DAKSH.
+
+So ask only, who holds the tool? The customer's helper, the bank that must obey, or the supervisor.
+
+A bank buys a programme that writes its reports to RBI by itself. RBI builds one that finds late reports. Which one is regtech, which one is suptech? (pause 8 seconds)
+
+The bank's tool is regtech, RBI's tool is suptech.
+
+RBI has had a department only for fintech since January twenty twenty-two. And in August twenty twenty-four it recognised a body in which the fintechs watch over each other. It is called FACE.
+
+Tanvi has an idea for us. Your young customers live on social media. Why are you not there?
+
+We are. Customers can ask for a balance by message, or complain. But we must know the dangers.
+
+A thief builds a page that looks like ours. And Puttamma writes her account number under it, for all to read.
+
+So there is one verified page, a code for each payment, and never a number in public.
+
+Some banks let you write a word with a hash before it. Hash bal, and the balance comes. That is hashtag banking.
+
+Before that you must register the account with the bank. And for a payment you need a second proof, on a safe page.
+
+Now a case from the paper. A bank lets people pay by voice through social media, and then there are worries about safety. Should it close the thing? (pause 7 seconds)
+
+No. It should make it safer, for example by checking the voice, and with a second proof.
+
+And one very strange question. Twitter, YouTube, LinkedIn, Ning. Which one is hardly known? It is Ning. The textbook says so.
+
+Hash mini. What does the customer want with that? (pause 4 seconds)
+
+A mini statement.
+
+Puttamma has taken off her shoes at last, so now some practice. In Supaul, on the great flat land, Sarita works for Kosi Commercial Bank, and today everybody wants to be modern.
+
+Lakhan wants a loan. She would like to see his statements of another bank, without paper. Who may bring them? (pause 5 seconds)
+
+An account aggregator, if Lakhan says yes.
+
+The company that brings them says, we have looked at them too, he spends a lot. What is wrong with that? (pause 6 seconds)
+
+It may not read them at all.
+
+Mannan calls the programme that checks the papers of new customers a suptech. What is it really? (pause 5 seconds)
+
+A regtech.
+
+And a customer asks her openly under a photo, how much is on my account, and he writes the number too. What does she do? (pause 6 seconds)
+
+She does not answer there. She asks him to write to her in the safe channel, and to delete the number.
+
+Five from the paper. One. Without what may an account aggregator move nothing? (pause 4 seconds)
+
+Without the consent of the customer.
+
+Two. Who regulates it? (pause 4 seconds)
+
+The Reserve Bank.
+
+Three. Small sums from many people, collected online. What is that? (pause 5 seconds)
+
+Crowdfunding.
+
+Four. Which of the three does the supervisor use: fintech, regtech, or suptech? (pause 5 seconds)
+
+Suptech.
+
+Five. Which approach has India taken to open banking? (pause 5 seconds)
+
+The hybrid one.
+
+There is a trail of flour to the door, and three things. One. The three around Puttamma's data? (pause 8 seconds)
+
+Provider, aggregator, user. Second. What is written in her yes? Two of the things? (pause 7 seconds)
+
+Who gets it, what for, and until when. And the last. Who uses regtech? (pause 4 seconds)
+
+Banks, and all who must obey the rules.
+
+Puttamma rings up the other bank by herself. I gave you a letter, she says, sealed, and for one loan. I have taken it back now. The postman has not read it. And if you want to know more about me, come and buy flour.
+
+Then her phone shows a new message. Dear customer, your account will be closed today, press here. It has our sign on it. And it is not from us.
+
+Thimmaiah sweeps the floor. This data trail, he says, I shall delete without consent.

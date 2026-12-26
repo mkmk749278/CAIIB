@@ -198,11 +198,11 @@ N044 · Four per cent, twelve thousand.
 
 > 1 C: "4 % × 3,00,000 = Rs 12,000"
 
-N045 · A grain trader wants the seven per cent too. He says, I live from farmers. What does he get?
+N045 · A grain trader wants the seven per cent too. He says, farmers are my whole business. What does he get?
 
 > 1 C: "Q3. Grain trader → interest subvention?" · H: 5 s
 
-N046 · A normal loan. He is no farmer.
+N046 · A normal loan. He is not a farmer.
 
 > 1 C: "Not eligible"
 

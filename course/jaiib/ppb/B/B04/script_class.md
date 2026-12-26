@@ -14,7 +14,7 @@ N001 · Somebody has told him. Rudresh the baker now knows that the steel mill p
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · You had this question at home. Is it fair that two people pay two prices at the same bank?
+N002 · You had this question at home. Is it fair that two people pay two different rates at the same bank?
 
 > 1 C: "Bakery 10 % · steel mill 8.5 % → fair?"
 
@@ -62,7 +62,7 @@ N012 · And the big companies got loans below it. Prime was the price for the sm
 
 > 1 C: "Large companies borrowed BELOW the prime rate"
 
-N013 · So in July twenty ten came the base rate. That was a floor. Everybody could see how it was made, and below it almost nobody might lend.
+N013 · So in July twenty ten came the base rate. That was a floor. Everybody could see how it was made, and below it almost nobody could lend.
 
 > 1 C: "July 2010: BASE RATE = a floor · transparent · no lending below it (few exceptions)"
 
@@ -78,13 +78,13 @@ N016 · In April twenty sixteen the next one came. M-C-L-R, the Marginal Cost of
 
 > 1 C: "1 April 2016: MCLR = MARGINAL COST OF FUNDS BASED LENDING RATE"
 
-N017 · And since October twenty nineteen small people have a fourth one, from outside the bank. We come to it in a minute.
+N017 · And since October twenty nineteen borrowers with home loans and shop loans, and small businesses, have a fourth one, from outside the bank. We come to it in a minute.
 
 > 1 C: "1 October 2019: EXTERNAL BENCHMARK for retail and small business"
 
 ## What is inside the M-C-L-R?
 
-N018 · It is made inside the bank. So we call it an internal benchmark.
+N018 · Now back to the M-C-L-R. It is calculated inside the bank. So we call it an internal benchmark.
 
 > 1 C: "MCLR = INTERNAL benchmark"
 
@@ -100,7 +100,7 @@ N021 · The third is our operating costs, the salaries and the electricity.
 
 > 1 C: "3. OPERATING COSTS"
 
-N022 · And the fourth is about time. If you take the money for longer, it costs more.
+N022 · And the fourth is about time. If you take the money for longer, it costs more. That extra is the tenor premium.
 
 > 1 C: "4. TENOR PREMIUM"
 
@@ -138,7 +138,7 @@ N030 · Mostly that is the repo rate, the rate at which RBI lends to the banks.
 
 > 1 C: "RBI REPO RATE"
 
-N031 · Allowed is also what the government pays on its bills for three months or six months. Or another market rate published by F-B-I-L, the company that publishes India's benchmark rates.
+N031 · A bank may also use the rate on the government's treasury bills, for three months or six months. Or another market rate published by F-B-I-L, the company that publishes India's benchmark rates.
 
 > 1 C: "or 3-MONTH / 6-MONTH TREASURY BILL yield · or another FBIL benchmark"
 
@@ -170,7 +170,7 @@ N038 · Only for the giant.
 
 > 1 C: "Large corporate"
 
-N039 · Are there loans without any benchmark? A few. If you borrow against your own fixed deposit. If you work in the bank. And some schemes of the government, and some repaired old loans.
+N039 · Are there loans without any benchmark? A few. If you borrow against your own fixed deposit. If you work in the bank. And some schemes of the government, and some restructured old loans.
 
 > 1 C: "EXEMPT: loans against own deposits · staff loans · some Government schemes · certain restructured loans"
 
@@ -180,11 +180,11 @@ N040 · A gold loan? No, that one is not free of it. It has been asked.
 
 ## How the interest is counted
 
-N041 · We charge the interest once a month. Only the farmer has another clock. His money comes with the harvest, so we count once a year or once for each crop.
+N041 · And how often do we charge the interest? Once a month. Only the farmer has another clock. His money comes with the harvest, so we count once a year or once for each crop.
 
 > 1 C: "MONTHLY rests · agriculture: annual or crop season"
 
-N042 · And if Rudresh breaks his word, and sends no stock list for half a year? In the old days we made his interest two per cent higher, and then took interest on that too.
+N042 · And if Rudresh breaks a condition of the loan, and sends no stock list for half a year? In the old days we made his interest two per cent higher, and then took interest on that too.
 
 > 1 C: "Old: penal INTEREST, compounded"
 
@@ -282,11 +282,11 @@ N064 · C.
 
 ## From memory
 
-N065 · It is quiet again in that office. Four from memory. One. Put them in order: base rate, external benchmark, prime rate, M-C-L-R. Which came first, and which last?
+N065 · It is quiet again in that office. Four from memory. One. What is the right order, from the first to the last: base rate, external benchmark, prime rate, M-C-L-R?
 
 > 1 C: "Memory 1: order in time?" · H: 9 s
 
-N066 · Prime rate, base rate, M-C-L-R, external benchmark. Second. Name the five times for which a bank publishes its rate.
+N066 · Prime rate, base rate, M-C-L-R, external benchmark. Second. Name the five periods for which a bank must publish its M-C-L-R.
 
 > 1 C: "BPLR 2003 → base rate 2010 → MCLR 2016 → external 2019 · Memory 2: five tenors?" · H: 10 s
 
