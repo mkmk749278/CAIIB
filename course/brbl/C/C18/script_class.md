@@ -1,6 +1,6 @@
 # C18 · "Not Me, Not You, Not Anybody" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C16.1, C16.2 — whom the Code covers, insolvency, claim, default, financial and operational debt, dates and costs.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice and cannot pay; Shivappa is an operational creditor; his mill is his own (no company); see `story_C.md` and `C_status.md`.
@@ -15,7 +15,7 @@
 N001 · Dear sir, we regret to inform you. That's how it begins, on thick cream paper, with a golden ear of corn at the top. Shivappa's sitting on the scale with it, and the needle shows eighty-one kilos. Two crore ten lakh, he says. For rice that's long since been eaten.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · If a firm can't pay anybody any more, it's no good if everybody pulls at it. The first one gets the tables, the second one the lorry, and the rest get nothing. So since twenty sixteen there's one law for all of them together, the Insolvency and Bankruptcy Code. Up to fifteen questions in one paper have come from it. We'll need six classes, and today we start with its words.
+N002 · If a firm can no longer pay anyone, it does no good if every creditor pulls at its assets separately. The first one gets the tables, the second one the lorry, and the rest get nothing. So since twenty sixteen there's one law for all of them together, the Insolvency and Bankruptcy Code. Up to fifteen questions in one paper have come from it. We'll need six classes, and today we start with its words.
 > 1 C: "INSOLVENCY AND BANKRUPTCY CODE, 2016 ( IBC ) · today: whom it covers, and its words"
 
 
@@ -45,7 +45,7 @@ N009 · The Reserve Bank, their regulator.
 
 ## Can't, or didn't
 
-N010 · Now the words. What does insolvent mean? The paper had choices like these. That one's poor? That one owes more than one has? Or that one can't pay when it's due?
+N010 · Now the words. What does insolvent mean? The paper had choices like these. Does it mean being poor, owing more than you have, or being unable to pay when a debt is due?
 > 3 C: "INSOLVENCY = ?" · H: 6 s
 
 N011 · That one can't pay what's due when it's due.
@@ -75,7 +75,7 @@ N018 · Decree-holder.
 
 ## Made by hand, not by law
 
-N019 · One word got a new edge in May twenty twenty-six. Security interest. It arises if two people agree on it. A mortgage, a hypothecation. And if a law says, the tax has a charge on your house, without anybody having signed? Is that a security interest now?
+N019 · One word got a new edge in May twenty twenty-six. Security interest. It arises if two people agree on it. A mortgage, a hypothecation. And what if a law gives the tax department a charge on your house without any signed agreement? Is that a security interest now?
 > 4 C: "Charge only by OPERATION OF LAW → SECURITY INTEREST in the IBC?" · H: 7 s
 
 N020 · No. Since the twenty-sixth of May twenty twenty-six, it only counts if there's an agreement behind it. That settles a long quarrel. The tax office had wanted to stand beside the banks.
@@ -90,7 +90,7 @@ N022 · No. It's expressly left out.
 
 ## Two tables
 
-N023 · Now the most important thing of today. Imagine two tables in a room. At the first one sit those who gave money, so that time brings them something. In the law it's called the time value of money. With interest. What's this debt called?
+N023 · Now the most important thing of today. Imagine two tables in a room. At the first table sit those who lent money expecting a return over time. In the law it's called the time value of money. With interest. What's this debt called?
 > 5 C: "Money lent for the TIME VALUE OF MONEY = ? DEBT" · H: 5 s
 
 N024 · Financial debt. Banks sit there, and holders of bonds. And somebody whom you wouldn't expect. They've paid in advance for a flat that isn't finished. Who are they?
@@ -168,7 +168,7 @@ N046 · Question four. The State says, a law gives us a charge on the wood, so w
 N047 · No. Not without an agreement.
 > 7 C: "✗ since 26 May 2026"
 
-N048 · Question five. Can somebody go against Fakruddin with this Code too?
+N048 · Question five. Can creditors proceed against Fakruddin under this Code too?
 > 7 C: "5. PERSONAL GUARANTOR → covered?" · H: 5 s
 
 N049 · Yes.

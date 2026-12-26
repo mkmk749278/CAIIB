@@ -1,6 +1,6 @@
-# D22 · "Two Crore from Strangers" · CLASS EDITION (r1, with cue sheet)
+# D22 · "Two Crore from Strangers" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D21.1 — prospectus: meaning, contents, kinds, red herring, shelf, minimum subscription.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Tengina Foods becoming public; see `story_D.md` and `D_status.md`.
@@ -81,7 +81,7 @@ N020 · No. The expert has to be independent, and agree in writing.
 N021 · And if you've promised, I'll build a biscuit factory with it, and then you want a hotel? You need a special resolution, a notice in two newspapers, and an exit offer for the shareholders who are against it.
 > 3 C: "change the PROMISED use: SPECIAL RESOLUTION + 2 NEWSPAPERS ( 1 English, 1 local ) + EXIT for those against it"
 
-N022 · May he use the money meanwhile to play with shares of other listed companies?
+N022 · May he use the money in the meantime to buy or trade shares of other listed companies?
 > 3 C: "use the money to TRADE in other listed shares → ?" · H: 4 s
 
 N023 · No.
@@ -141,7 +141,7 @@ N038 · Its first offer opened in January. It'd like to offer again in March, in
 N039 · None. They all lie within the year.
 > 5 C: "0"
 
-N040 · And careful from where you count. Since it was filed, or since the first offer opened?
+N040 · Be careful about when that one year starts. Since it was filed, or since the first offer opened?
 > 5 C: "counted from FILING or from the opening of the FIRST offer?" · H: 4 s
 
 N041 · Since the first offer opened.
@@ -153,7 +153,7 @@ N042 · And before the second offer it only tells what's new, in a small paper, 
 N043 · No. Only the changes.
 > 5 C: "INFORMATION MEMORANDUM"
 
-N044 · Somebody's applied already, and reads that, and doesn't want to any more. He gets his money back in fifteen days. Does he need a reason for it?
+N044 · Someone has already applied, reads those changes, and decides to pull out. He gets his money back in fifteen days. Does he need a reason for it?
 > 5 C: "applicant WITHDRAWS on the news → refund in 15 DAYS · must he give a reason?" · H: 4 s
 
 N045 · No. The news is reason enough.
@@ -168,7 +168,7 @@ N046 · On the application form nobody wants to read four hundred pages. There a
 N047 · Abridged prospectus.
 > 6 C: "ABRIDGED PROSPECTUS ( section 33 )"
 
-N048 · And now a clever man. He doesn't offer the shares to the public. He gives them all to a merchant, and he sells them on to the public. Is the paper of the merchant a prospectus?
+N048 · And now a clever man. He doesn't offer the shares to the public. He allots them all to a merchant, and that merchant sells them on to the public. Is the paper of the merchant a prospectus?
 > 6 C: "shares given to a MERCHANT, who offers them to the PUBLIC → his paper = ?" · H: 5 s
 
 N049 · Yes. It's deemed to be one.
@@ -213,7 +213,7 @@ N061 · And where does all this money lie in the meantime? In Raghu's current ac
 N062 · In a separate account, with a scheduled bank. That's where you come in.
 > 7 C: "SEPARATE account in a SCHEDULED BANK ( section 40 )"
 
-N063 · And before all of it he has to ask a stock exchange for permission to list the shares.
+N063 · And before going ahead, he must apply to a stock exchange for permission to list the shares.
 > 7 C: "BEFORE the offer: apply to a STOCK EXCHANGE, name it in the prospectus"
 
 N064 · Then he allots the shares, and he files a return of allotment with the Registrar.

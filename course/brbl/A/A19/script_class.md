@@ -50,13 +50,13 @@ N011 · Only the Central Government.
 
 ## Whose is it?
 
-N012 · The State Bank has shares, and Tarun even has twenty of them. The authorised capital is five thousand crore rupees, in shares of ten rupees. And each one must be paid in full. Half-paid shares, there are none.
+N012 · The State Bank has shares, and Tarun even has twenty of them. The authorised capital is five thousand crore rupees, in shares of ten rupees. And each one must be fully paid. There are no partly paid shares.
 > 3 C: "AUTHORISED CAPITAL: ₹5,000 CRORE = 500 crore shares of ₹10 · all FULLY PAID-UP"
 
 N013 · The Government can change this sum, after it has talked with the RBI.
 > 3 C: "Central Government, in consultation with RBI: may increase or reduce it"
 
-N014 · Now suppose that somebody rich buys fifteen per cent. May he vote with fifteen? No. The votes end at ten per cent. For everybody, except one.
+N014 · Now suppose that somebody rich buys fifteen per cent. May he vote with fifteen? No. Voting rights are capped at ten per cent for everyone, with one exception.
 > 3 C: "VOTING RIGHTS: maximum 10% of issued capital · exception: the CENTRAL GOVERNMENT"
 
 N015 · Who is the exception? The Central Government itself. And whoever has preference shares only votes when it is about preference shares. There too, ten per cent is the end.
@@ -98,7 +98,7 @@ N025 · He sits for three years, and at most six years without a break. A member
 N026 · Is the Board free? For business, yes, but it must keep the public interest in mind. And the Government can give it a direction on policy, after a talk with the Governor of the RBI and the chairman.
 > 4 C: "Business principles + PUBLIC INTEREST · bound by Government POLICY DIRECTIONS (after consulting Governor and Chairman)"
 
-N027 · And if it goes completely wrong? Then the Government can send the whole Board home, if the RBI recommends it. For six months at first, twelve at the most. We know these numbers from our own class on empty chairs.
+N027 · And if things go badly wrong? Then the Government can supersede the entire Board, if the RBI recommends it. For six months at first, twelve at the most. We know these numbers from our own class on empty chairs.
 > 4 C: "SUPERSESSION: Central Government on RBI's recommendation · 6 months, max 12 in total · Administrator: not a Government officer"
 
 N028 · How many managing directors can there be at the most? And who appoints them?
@@ -113,7 +113,7 @@ N029 · Four. By the Central Government, after consulting the RBI.
 N030 · Business is business. It takes deposits and gives loans as we do. And with property it is as strict as with us. It may only own buildings to work in, or for its staff to live in. If a floor is empty, it can be rented out.
 > 5 C: "Business: as in ss. 5(b), 6(1) BR Act · PROPERTY: only for offices and staff homes, spare space may be LET"
 
-N031 · It can swallow other banks too. It may talk about that with another bank, if the Central Government allows it. And if the Government orders it, then it must.
+N031 · It can take over other banks too. It may talk about that with another bank, if the Central Government allows it. And if the Government orders it, then it must.
 > 5 C: "ACQUIRE another bank (s. 35): MAY, with Central Government's sanction · MUST, if directed"
 
 N032 · It can pay in cash, or with its own shares, or both. And employees who sign and come along don't get compensation for losing their job, because they haven't lost it.
@@ -143,7 +143,7 @@ N038 · And who decides on the dividend? With us, it's the shareholders in the m
 N039 · But since twenty ten the shareholders may do more than talk about the accounts. They adopt them. And the meeting must be held within six weeks, after the papers went out.
 > 6 C: "AGM: within 6 WEEKS of sending the accounts · shareholders discuss AND ADOPT"
 
-N040 · And whoever works there signs a declaration of fidelity and secrecy on the first day, to keep silent about the customers. It stands in the second schedule.
+N040 · And whoever works there signs a declaration of fidelity and secrecy on the first day, to keep silent about the customers. The form for it is in the Second Schedule.
 > 6 C: "SECRECY: s. 44, declaration in the SECOND SCHEDULE · exception: credit information companies"
 
 N041 · One last pair that is easily turned round. Rules, regulations. The Central Government makes the rules. The Central Board makes the regulations, if the Government has agreed.

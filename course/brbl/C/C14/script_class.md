@@ -1,6 +1,6 @@
 # C14 · "One Chair" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 9/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: C12.1–C12.6 — setting up the DRT and DRAT, who sits there, selection, term.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); they travel to the tribunal in Bengaluru; see `story_C.md` and `C_status.md`.
@@ -54,10 +54,10 @@ N010a · For the upper chair, it's one step higher. So what kind of judge is tha
 N012 · A High Court Judge. But there are two other ways up there. Three years in the first grade of the Indian Legal Service. Or three years in the lower chair. Riyaz was a Presiding Officer for two years. May he go up?
 > 3 C: "HIGH COURT JUDGE · or INDIAN LEGAL SERVICE, GRADE I, 3 years · or PRESIDING OFFICER for 3 years · only 2 years → ?" · H: 6 s
 
-N013 · Not on this way. He needs one more year.
+N013 · Not through this route. He needs one more year.
 > 3 C: "✗ 3 YEARS as Presiding Officer"
 
-N014 · That's how it stands in the Recovery of Debts and Bankruptcy Act. Since August twenty twenty-six, the Government can also fix such things by rules.
+N014 · That is what the Recovery of Debts and Bankruptcy Act provides. Since August twenty twenty-six, the Government can also prescribe these qualifications by rules.
 > 3 C: "now read with rules under the Tribunals Reforms Act, 2026"
 
 N015 · Now one of the old answers. It was asked five times, the minimum age. From twenty twenty-one on, somebody had to be fifty at least. Then it went to the Supreme Court. What do you think it did with the fifty?
@@ -72,10 +72,10 @@ N017 · So if the question's about today, it's no minimum age. If it says expres
 
 ## Who picks him?
 
-N018 · Suppose the chair's empty. In earlier times, each time a new committee was put together to look for somebody. Now there's a permanent office for this in New Delhi. It has a long name. National Tribunals?
+N018 · Suppose the chair's empty. Earlier, a separate committee was formed each time to select candidates. Now there is a permanent body for this in New Delhi. It has a long name. National Tribunals?
 > 4 C: "Selection by the NATIONAL TRIBUNALS ?" · H: 5 s
 
-N019 · Commission. Five people sit there. One leads it. And of the others, two come from the judges, two know the subject.
+N019 · Commission. Five people sit there. One leads it. And of the others, two are from the judiciary and two are subject experts.
 > 4 C: "COMMISSION, New Delhi: CHAIRPERSON + 2 JUDICIAL + 2 TECHNICAL members"
 
 N020 · It proposes somebody. Within three days, the proposal goes to the Government. And who appoints him, the Commission or the Government?
@@ -198,7 +198,7 @@ N055 · The National Tribunals Commission.
 N056 · Two chairs, one above the other. For each one, who sits in it, where does he come from, who puts him there, and for how long?
 > 8 C: "TWO CHAIRS: name · from where · by whom · how long → ?" · H: 20 s
 
-N057 · Below, the Presiding Officer, as high as a District Judge. Above, the Chairperson, as high as a High Court Judge. The Commission in Delhi chooses, the Central Government appoints. Both five years, at most until seventy.
+N057 · Below, the Presiding Officer, qualified as a District Judge. Above, the Chairperson, qualified as a High Court Judge. The Commission in Delhi chooses, the Central Government appoints. Both five years, at most until seventy.
 > 8 M: "DRT: one PRESIDING OFFICER · District Judge or qualified · 39 | DRAT: one CHAIRPERSON · High Court Judge, or Legal Service Grade I 3 years, or Presiding Officer 3 years · 5 | SET UP and APPOINTED by the CENTRAL GOVERNMENT · areas by notification | CHOSEN by the NATIONAL TRIBUNALS COMMISSION 1 + 2 + 2 · proposal in 3 days, appointment in 3 months | TERM now: 5 years or 70, both · again possible | OLD: RDB 65 / 70 · 2021: 4 years, minimum age 50 struck down November 2025 | salary never lowered"
 
 N058 · Look at the number on a judge's or an officer's door plate sometime. Since when, and until when? Somebody decided that.

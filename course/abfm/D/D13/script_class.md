@@ -42,7 +42,7 @@ N008 · So, one with the test, one with the name. Whom does the exam call the fa
 N009 · McCarthy. Nineteen fifty-six, the name. Turing, nineteen fifty, the test.
 > 2 C: "McCARTHY 1956 · TURING 1950"
 
-N010 · In nineteen fifty-nine a man writes a program that plays draughts against itself, until it plays better than he does. His name was Arthur Samuel, and he called it machine learning.
+N010 · In nineteen fifty-nine a man writes a program that plays draughts, some say checkers, against itself, until it plays better than he does. His name was Arthur Samuel, and he called it machine learning.
 > 2 C: "ARTHUR SAMUEL, 1959: "MACHINE LEARNING" · a draughts program that improves by itself"
 
 N011 · Test, name, learning. Three men. Put them in place.
@@ -90,7 +90,7 @@ N022 · Twenty eleven, a quiz on American television. The machine was called Wat
 N023 · Twenty twelve, pictures. A program recognised cats, ships and mushrooms much better than all before. With it, deep learning began. And in twenty sixteen a machine called AlphaGo won at Go, a game that's much larger than chess.
 > 4 C: "ALEXNET, 2012: images, start of DEEP LEARNING · ALPHAGO, 2016: beat LEE SEDOL at GO"
 
-N024 · And then something that isn't a game. Twenty seventeen, a new building plan for machines that work with language. The transformer. Every chat program on your telephone stands on it today.
+N024 · And then something that isn't a game. Twenty seventeen, a new design for machines that work with language. The transformer. Every chat program on your telephone stands on it today.
 > 4 C: "TRANSFORMER, 2017 → language models, chat assistants"
 
 N025 · One learned nothing and only calculated. One won a quiz. One won at a game larger than chess. Which three machines?
@@ -123,7 +123,7 @@ N032 · And who decides in the hospital in the end?
 N033 · The doctor. The machine points at it, a person signs.
 > 5 C: "a HUMAN decides"
 
-N034 · In the factory it listens to a motor, and says, in nine days the bearing will break. In the shop it changes the price when it rains. On the road it steers, and there are levels for that, from zero to five. At five there's no driver any more. On the field a drone sees which row of plants is ill.
+N034 · In the factory it listens to a motor, and says, in nine days the bearing will break. In the shop it changes the price when it rains. On the road it steers, and there are levels for that, from zero to five. At five there's no driver any more. In the field, a drone spots which row of plants is diseased.
 > 5 C: "factory: PREDICTIVE MAINTENANCE · shop: DYNAMIC PRICING · road: self-driving, levels 0 to 5 · field: PRECISION AGRICULTURE"
 
 N035 · You repair a machine every six months, whether it needs it or not. Or you repair it when the numbers show that it'll break soon. Which one is predictive maintenance?
@@ -144,7 +144,7 @@ N039 · And can one of these machines do everything? The camera sees chillies an
 
 ## Like a person, or right?
 
-N040 · And what do people want from such a machine at all? The textbook answers with a table of four boxes. Should it think or act? And like a person, or rationally, so that the best comes out?
+N040 · And what are people actually aiming for when they build AI? The textbook answers with a table of four boxes. Should it think or act? And like a person, or rationally, so that the best comes out?
 > 6 C: "4 GOALS: THINK or ACT × like a HUMAN or RATIONALLY"
 
 N041 · Turing's game with the door. Is that thinking or acting? And like a person, or rationally?
@@ -153,7 +153,7 @@ N041 · Turing's game with the door. Is that thinking or acting? And like a pers
 N042 · Acting like a person. It has to talk like us, with mistakes and all.
 > 6 C: "ACTING HUMANLY = Turing Test"
 
-N043 · And if I want to have the best result, no matter whether a person would do it like that? The dryer should switch off at the right moment. I don't care what it's thinking. Which of the four boxes?
+N043 · And what if I just want the best result, whether or not a human would do it that way? The dryer should switch off at the right moment. I don't care what it's thinking. Which of the four boxes?
 > 6 C: "best result, no matter how a person does it → which box?" · H: 5 s
 
 N044 · Acting rationally. That's the aim today.
@@ -177,7 +177,7 @@ N048 · The team. In twenty eleven a few researchers got together and called the
 N049 · And the search. You type in a question that nobody has ever asked before. RankBrain guesses what you mean, and sorts the results. It's been doing that since twenty fifteen.
 > 7 C: "GOOGLE RANKBRAIN, 2015: machine learning in SEARCH · understands unknown questions, ranks results"
 
-N050 · Now without the names. You need a ready-made part. You search for something strange. You want to work in research. Which one belongs to which?
+N050 · Now without the names. You need a ready-made part. You search for something unusual. You want to work in research. Match each one to its name.
 > 7 C: "ready-made part = ? · strange search = ? · research team = ?" · H: 8 s
 
 N051 · AI Hub, RankBrain, Google Brain.
@@ -192,7 +192,7 @@ N053 · DeepMind, the other team.
 
 ## Grains on a belt
 
-N054 · A case, five marks. Pranesh and Shaila in Gadag have a belt on which grain runs. A camera looks at every grain and blows out the bad ones. For the start they've fetched ready-made parts from Google's shelf.
+N054 · A case, five marks. Pranesh and Shaila in Gadag have a belt on which grain runs. A camera looks at every grain and blows out the bad ones. To get started, they picked ready-made parts from Google's shelf.
 > 8 C: "GADAG GRAIN VISION: camera on a belt, blows out bad grains · ready-made parts from Google"
 
 N055 · One. Which ability is it that the camera uses?

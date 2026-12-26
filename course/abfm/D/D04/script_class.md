@@ -1,6 +1,6 @@
 # D04 · "The Loan That Wakes Up as a Share" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9/9/9 (named no fault, not counted); r2 Gemini 5 9.5/9.5/9.5/9.5 · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r2: 9.5 / 9.5 / 9.5 / 9.5 · Gemini 1 r3: 8 / 8.5 / 9.5 / 8.5; their points mended
 - Syllabus: D1.5, D1.8 — Convertible debentures: kinds, rules, call and put, conversion ratio, price, value and premium.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir and his sheet (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · The convertible debenture. The bond that pays interest for some years, a
 
 ## What is a debenture at all?
 
-N004 · You know the word from pumps in Haveri. A company borrows from many people, and each gets a paper for it. The Companies Act calls that a debenture. Also if it's a bond, also if there's no security behind it.
+N004 · You know the word from pumps in Haveri. A company borrows from many people, and each gets a paper for it. The Companies Act calls that a debenture. Even if it's a bond, and even if there's no security behind it.
 > 2 C: "DEBENTURE, s. 2(30): bond or any paper of a company that shows a DEBT, with or without a charge"
 
 N005 · If there's a building or a machine behind it, it's secured. If nothing's behind it, only the good name?
@@ -108,7 +108,7 @@ N027 · Now what does the law want? If a debenture may turn into shares, then th
 N028 · The shareholders. By a special resolution, three quarters of the votes.
 > 5 C: "SHAREHOLDERS, SPECIAL RESOLUTION, s. 71(1)"
 
-N029 · Next, somebody must watch over the small people. If the paper is offered to more than five hundred, or to the public, there must be a debenture trustee beforehand. Two hundred is also in the options. You know from last time what the two hundred was for.
+N029 · Next, somebody must watch over the small investors. If the paper is offered to more than five hundred, or to the public, there must be a debenture trustee beforehand. Two hundred is also in the options. You know from last time what the two hundred was for.
 > 5 C: "DEBENTURE TRUSTEE: public or > 500 PERSONS, s. 71(5) · 200 = ?" · H: 6 s
 
 N030 · For the private placement.
@@ -120,7 +120,7 @@ N031 · Then the reserve. A firm that has to pay back debentures puts something 
 N032 · Nothing. Who's to be paid back? The reserve's only for what's paid back in cash.
 > 5 C: "✗ no reserve for the CONVERTIBLE part"
 
-N033 · And if at the end the company pays back more than it once got, let's say a hundred five for a hundred? This five is called the premium on redemption. For the company it's a loss, and it writes it into its books on the day of the sale already.
+N033 · And if at the end the company pays back more than it once got, let's say a hundred five for a hundred? This five is called the premium on redemption. For the company it's a loss, and it records it in its books right on the day of the sale.
 > 5 C: "issued at 100, repaid at 105: PREMIUM ON REDEMPTION ₹5 = loss on issue, booked at ISSUE"
 
 N034 · Now two old numbers. They come from SEBI's old guidelines, but papers still ask them. If the change comes after more than eighteen months, the investor had to have a choice. And if it comes later than thirty-six months, there had to be buttons on it, a put and a call.
@@ -147,7 +147,7 @@ N039 · The same thing the other way round. A paper of a thousand rupees, and th
 N040 · Twenty-five shares. So always read whether the forty is a price or a number of shares.
 > 6 B: "CONVERSION RATIO = FACE VALUE ÷ CONVERSION PRICE = 25"
 
-N041 · Now the one with the false track. It came three times. A bond with a face value of five hundred trades on the exchange at five hundred twenty. The ratio's twenty. What's the conversion price?
+N041 · Now the trick question with a trap in it. It came three times. A bond with a face value of five hundred trades on the exchange at five hundred twenty. The ratio's twenty. What's the conversion price?
 > 6 C: "face value ₹500 · market ₹520 · ratio 20 → CONVERSION PRICE = ?" · H: 8 s
 
 N042 · Five hundred by twenty. Twenty-five rupees. And if you took the five hundred twenty?
@@ -192,7 +192,7 @@ N052 · And be careful with the number you divide by. You divide by the conversi
 N053 · Five marks from Avinashi. Avinashi Knitwear Limited is listed. It has sold debentures of two thousand rupees each. They pay eight per cent. After four years, each owner may change his paper into shares, at two hundred fifty. Poongodi owns fifty papers. The share's at three hundred now, and a paper trades at two thousand five hundred twenty.
 > 8 C: "Case · Avinashi Knitwear Limited · debenture ₹2,000, 8% · after 4 years may convert at ₹250 · share ₹300 · paper trades at ₹2,520 · Poongodi: 50"
 
-N054 · Question one. She may, but she needn't. Which kind is it?
+N054 · Question one. She can convert, or she can choose not to. Which kind is it?
 > 8 C: "1. holder chooses = ?" · H: 5 s
 
 N055 · Optionally convertible.
@@ -267,8 +267,8 @@ N076 · C-C-D.
 
 ## The butterfly
 
-N077 · Take the sheet with the cocoon. Which four kinds, sorted by how much and by must? Whose are the two buttons? And which division gives you the price, and which multiplication the value?
-> 10 C: "4 KINDS · 2 BUTTONS · PRICE = ? ÷ ? · VALUE = ? × ?" · H: 20 s
+N077 · Take the sheet with the cocoon. There are four kinds, two by how much is converted, two by whether you must. Which? And who holds the two buttons? And which division gives you the price, and which multiplication the value?
+> 10 C: "4 KINDS · 2 BUTTONS · PRICE = ? ÷ ? · VALUE = ? × ?" · H: 26 s
 
 N078 · Fully and partly. Optionally and compulsorily. The call's the company's, the put's the investor's. Face value divided by the ratio is the price. The ratio times the price of the share is the value.
 > 10 M: "CONVERTIBLE DEBENTURE = interest now, shares later | FCD · PCD ( khoka ) · OCD ( FEMA: debt ) · CCD ( FEMA: equity ) | CALL = company, forced conversion · PUT = holder | LAW: s. 2(30) · 71(1) special resolution · 71(2) no vote · 71(3) secured or not · 71(5) trustee > 500 · DRR 10%, not on convertible part | OLD SEBI: 18 and 36 months, 2 ratings from ₹100 crore | PRICE = face ÷ ratio · RATIO = face ÷ price · VALUE = ratio × share price · PREMIUM on conversion value"

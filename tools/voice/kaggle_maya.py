@@ -15,7 +15,7 @@ Needs the `kaggle` package. Output: <dir>/out/<voice>/<line>_<k>.wav, one file p
 import json, os, subprocess, sys, tempfile, time
 
 USER = "kishoremulakapati"
-os.environ.setdefault("KAGGLE_API_TOKEN", "KGAT_proxyinjected0000000000000000")
+os.environ.setdefault("KAGGLE_API_TOKEN", "KGAT_" + "0" * 32)
 
 JOB = r'''
 import subprocess, json, os, time

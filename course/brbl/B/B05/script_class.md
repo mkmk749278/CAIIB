@@ -1,6 +1,6 @@
 # B05 · "From the Harbour to the Highest Court" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8/7; r2 Gemini 4 8.5/8.5/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8.5 / 8.5 / 9 / 9 · Gemini 5 r4: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: B1.13 — PMLA: case law; adjudication, special courts, appeals.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Basrur Traders Bank, Basrur (Sharada, Vincent).
@@ -53,7 +53,7 @@ N011 · The officer has attached the flat and must put his complaint before some
 N012 · Three people. A chairperson and two members, who know something about law, administration or accounts. The Central Government appoints them. For five years, and at most until sixty-five.
 > 3 C: "CHAIRPERSON + 2 MEMBERS · 5 YEARS · up to age 65 (✗ old 62)"
 
-N013 · Must they proceed like an ordinary civil court, with all its paper? No. They follow natural justice. Which means, hear both sides, and be fair.
+N013 · Must they follow the full procedure of an ordinary civil court? No. They follow natural justice. Which means, hear both sides, and be fair.
 > 3 C: "✗ not bound by the CODE OF CIVIL PROCEDURE · ✓ NATURAL JUSTICE"
 
 N014 · But they have the powers of such a court. They may summon somebody, put him on oath, and have papers brought.
@@ -83,7 +83,7 @@ N020 · Confirm, and confiscate. Who does which?
 N021 · The authority confirms. The Special Court confiscates.
 > 4 C: "ADJUDICATING AUTHORITY · SPECIAL COURT"
 
-N022 · From then on, the flat belongs to the Central Government, free from all burdens. That hurts a bank which has a mortgage on this flat. The bank must be heard before the flat is taken.
+N022 · From then on, the flat belongs to the Central Government, free from all claims and encumbrances. That hurts a bank which has a mortgage on this flat. The bank must be heard before the flat is taken.
 > 4 C: "s. 9: VESTS in the CENTRAL GOVERNMENT, free from encumbrances"
 
 N023 · An administrator looks after it and sells it. An officer, at least of the rank of joint secretary.
@@ -95,7 +95,7 @@ N023 · An administrator looks after it and sells it. An officer, at least of th
 N024 · And may the officer of the Directorate simply arrest him? Not on a mere suspicion. He must have material, write down why he believes him guilty, and tell him the reasons.
 > 5 C: "s. 19, ARREST: material + reasons to believe, in WRITING + GROUNDS told to the person"
 
-N025 · And then a clock runs. Within twenty-four hours, he must stand before a judge. The time on the road isn't counted.
+N025 · And then a clock runs. Within twenty-four hours, he must stand before a judge. The journey time to the court is excluded.
 > 5 C: "Before the court within 24 HOURS, excluding the journey"
 
 N026 · He was arrested at eight in the evening. The road to the court took three hours. Until when at the latest?
@@ -113,7 +113,7 @@ N028 · For this Act there are courts of their own, the Special Courts. They are
 N029 · No. The Chief Justice of the High Court.
 > 6 C: "✓ CHIEF JUSTICE of the HIGH COURT"
 
-N030 · The court doesn't begin because a policeman writes a report. It begins only when the authorised officer lodges a complaint.
+N030 · The Special Court does not take up a case on a police report; it acts only when the authorised officer files a complaint.
 > 6 C: "Starts on a COMPLAINT by the authorised authority · ✗ police report"
 
 N031 · And whoever speaks there for the State as public prosecutor must have been an advocate for at least seven years.
@@ -128,7 +128,7 @@ N032 · He isn't satisfied with what the authority decided. A bank that got a pe
 N033 · It should be done in six months. That is a goal, not a deadline.
 > 7 C: "Tribunal: endeavours to decide within 6 MONTHS"
 
-N034 · And whoever isn't content there either goes to the High Court. Sixty days. And if there's a good reason, sixty more.
+N034 · And whoever isn't satisfied with the Tribunal's order goes to the High Court. Sixty days. And if there's a good reason, sixty more.
 > 7 C: "HIGH COURT (s. 42): 60 DAYS + up to 60 more for sufficient cause"
 
 N035 · And here is the finest trap in this class. At the High Court, one may argue about the law, and also about the facts.

@@ -32,13 +32,13 @@ N005 · There are two reasons for a visit. Either the RBI wants it. Then it may 
 N006 · In the exam you also read about the annual financial inspection. It is done under this section too. But careful, the law doesn't say anywhere that it must be each year.
 > 2 C: "ANNUAL FINANCIAL INSPECTION (AFI): under s. 35 · ✗ the Act does not make it yearly"
 
-N007 · And one question asked in which schedule of the Act the inspection stands. In none of them. The Third Schedule is for the balance sheet.
+N007 · And one exam question asked which schedule of the Act covers inspection. In none of them. The Third Schedule is for the balance sheet.
 > 2 C: "Schedule for inspection? NONE · Third Schedule = balance sheet forms"
 
 
 ## What they may ask for
 
-N008 · The older one of the two sits down and asks for the loan file of the flour mill. Vikrant brings it. Then he asks for the letters about it, also the ones on which somebody has written, please don't show.
+N008 · The senior of the two inspectors sits down and asks for the flour mill's loan file. Vikrant brings it. Then he asks for the letters about it, also the ones on which somebody has written, please don't show.
 > 3 S: a file with a yellow note on it
 
 N009 · Must he give them? Yes. Every director, every officer, every employee must show the books and answer.
@@ -68,7 +68,7 @@ N015 · Now comes the finest point of this class. There are two kinds of visit, 
 N016 · The difference that they ask is the report. After an inspection the bank gets a copy. Always. The RBI must send it.
 > 4 C: "INSPECTION report: copy to the bank ALWAYS ('shall supply')"
 
-N017 · After a scrutiny, there is a copy only in two cases. The bank asks for it. Or the RBI wants to do something against the bank. Then it must know why.
+N017 · After a scrutiny, there is a copy only in two cases. The bank asks for it. Or the RBI wants to act against the bank. Then the bank must know why.
 > 4 C: "SCRUTINY report: copy only if the bank REQUESTS it, or ADVERSE ACTION is planned"
 
 N018 · Now one of three sentences is wrong. A scrutiny is done under section thirty-five. The bank gets a copy if it asks. The RBI must send a copy in every case. Which one?
@@ -89,7 +89,7 @@ N021 · And the Government first lets the bank speak. Then it can do two things.
 N022 · Look who does it. This order comes from the Government, not from the RBI.
 > 5 C: "Order by: Central Government (✗ RBI)"
 
-N023 · The report can also be printed for everybody to read. Again the Government does that, and it has to tell the bank before.
+N023 · The report can also be published for the public to read. Again, only the Central Government can do that, and it must notify the bank beforehand.
 > 5 C: "Report may be PUBLISHED by the Central Government, after notice to the bank"
 
 N024 · The report on a bank is terrible. Who can forbid it to take new deposits under this section? And what must the bank get first?
@@ -128,7 +128,7 @@ N032 · In the afternoon the younger one opens his computer. Everything that Kum
 N033 · One answer key says that it belongs to the state of Assam. There is a portal in Assam with this name, but it isn't meant here.
 > 7 C: "✗ Assam's skill portal"
 
-N034 · And how do they give marks to a bank? The old way is a word like the animal. CAMELS. Capital, asset quality, management, earnings, liquidity, and systems.
+N034 · And how do they give marks to a bank? The old rating method uses an acronym spelled like the animal: CAMELS. Capital, asset quality, management, earnings, liquidity, and systems.
 > 7 C: "CAMELS: Capital · Asset quality · Management · Earnings · Liquidity · Systems and control"
 
 N035 · Then they changed their view. They no longer ask only, what went wrong last year? They ask, where can it go wrong next year? This is supervision by risk, and its programme is called SPARC, Supervisory Programme for Assessment of Risk and Capital.
@@ -194,7 +194,7 @@ N052 · Question four. The bank has a subsidiary bank in Mauritius. May the RBI 
 N053 · Yes.
 > 9 C: "Overseas banking subsidiaries included"
 
-N054 · Question five. At the end, new deposits are forbidden after this report. Whose signature is on the order?
+N054 · Question five. At the end, the bank is barred from accepting new deposits after this report. Whose signature is on the order?
 > 9 C: "5. Ban on deposits under s. 35(4) → signed by?" · H: 5 s
 
 N055 · The Central Government's.
@@ -248,7 +248,7 @@ N068 · After an inspection, always. After a scrutiny, only if it asks, or if so
 N069 · And after a very bad report, what two things can the Government do?
 > 11 C: "s. 35(4): 2 orders?" · H: 7 s
 
-N070 · Stop new deposits. Or let the RBI ask for the closing of the bank.
+N070 · Stop new deposits. Or direct the RBI to apply to the court to wind up the bank.
 > 11 M: "s. 35: any time, or on Government's order | all books, oath | inspection: copy always, scrutiny: on request | s. 35(4) Government: no deposits, winding up | NABARD for RRBs | DAKSH, CAMELS, SPARC | BFS: Governor + 4, DoS 2019"
 
 N071 · Ask an older colleague about the last inspection in your branch. You will hear a good story.

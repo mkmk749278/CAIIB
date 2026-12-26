@@ -1,6 +1,6 @@
 # C17 · "The Man with the Ordinary Bell" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: C15.1–C15.4 — the Recovery Officer's ways, the certificate, time against a down payment, garnishee, joint accounts.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the tribunal ordered ₹4.32 crore; Shivappa does not appeal; he pays a quarter down and gets time (C17); his buyer Golden Grain Exports Private Limited, Bengaluru, owes him money and cannot pay (leads to C18); see `story_C.md` and `C_status.md`.
@@ -21,7 +21,7 @@ N002 · I am, says Shivappa. The man offers him the second half of the guava. Th
 
 ## His tools
 
-N003 · He puts four things on the table. With the first one he writes a paper, and nobody may sell the thing any more. Then he sells it himself. What's that called?
+N003 · He puts four things on the table. With the first one he issues an order stopping anyone from selling the property. Then he sells it himself. What's that called?
 > 2 C: "RECOVERY OFFICER, s. 25: 1 ? and SALE of property" · H: 5 s
 
 N004 · Attachment and sale. Second, he takes possession of the property. Third, he puts somebody in there who looks after it. Whom?
@@ -45,7 +45,7 @@ N008 · There's a mistake in it, says Imran suddenly, and points at the certific
 N009 · No. This was asked four times. Who's the only one who can do it?
 > 3 C: "✗ · only ?" · H: 5 s
 
-N010 · The Presiding Officer. The one who issued it. She can correct it, or take it back, and he's told about it.
+N010 · The Presiding Officer. The one who issued it. The Presiding Officer can correct or withdraw the certificate, and the Recovery Officer is informed about it.
 > 3 C: "PRESIDING OFFICER: issues, corrects, withdraws the certificate, s. 26"
 
 N011 · And if Shivappa says to him, I don't owe that much at all? Does he have to listen to it?
@@ -63,7 +63,7 @@ N013 · An hour later the number's right. And now the man says something that Sh
 N015 · One crore eight lakh now. And three crore twenty-four lakh later.
 > 4 B: "1.08 · 4.32 − 1.08 = 3.24 crore"
 
-N016 · For the rest he signs that he'll pay it, without any ifs. And with this he gives up something, his right to appeal. Whoever takes this door, the lift's closed for him. Now, on Monday he gets time, and on Friday his lawyer files an appeal upstairs. What will they say there?
+N016 · For the remaining amount, he signs an unconditional promise to pay. And with this he gives up something, his right to appeal. Whoever takes this door, the lift's closed for him. Now, on Monday he gets time, and on Friday his lawyer files an appeal upstairs. What will they say there?
 > 4 C: "+ UNCONDITIONAL UNDERTAKING · loses the right to APPEAL · time on Monday, appeal on Friday → ?" · H: 6 s
 
 N017 · No. He took time, so he can't fight on.
@@ -75,7 +75,7 @@ N018 · And if he then doesn't keep to it? Do they have to start again from the 
 N019 · No. The time that he was given ends by itself, and the man with the guava goes on.
 > 4 C: "stay ends automatically · recovery goes on"
 
-N020 · Watch out for the twenty-five. There are two of them now. The quarter upstairs lets you fight on. The quarter down here buys time. And it ends the fight.
+N020 · Watch out for the twenty-five. There are two of them now. The twenty-five per cent deposit upstairs lets you keep fighting your case. The quarter down here buys time. And it ends the fight.
 > 4 B: "25% at the DRAT = lowest deposit to APPEAL · 25% here = down payment for TIME, no appeal"
 
 
@@ -105,7 +105,7 @@ N027 · If the bank really owes the man nothing, it says so on oath, and doesn't
 N028 · The clerk's bank.
 > 5 C: "the BANK itself"
 
-N029 · And he can also have the borrower write down on oath what he owns. The rules for all this he borrows from an office that's good at such things, the income tax. In that text it still says assessee. Who's meant by it here?
+N029 · And he can also have the borrower write down on oath what he owns. He borrows the recovery rules for all this from the income tax department. In that text it still says assessee. Who's meant by it here?
 > 5 C: "Procedure: INCOME-TAX recovery rules · 'assessee' = ?" · H: 5 s
 
 N030 · The defendant, the one who owes the money.

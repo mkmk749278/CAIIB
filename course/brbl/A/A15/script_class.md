@@ -50,13 +50,13 @@ N010 · The first is the S-L-R. Every bank tells the RBI how much gold, cash and
 N011 · And the second is only for small banks which are not in the RBI's schedule. They keep a cash reserve as well, and they report it before the twentieth.
 > 3 C: "NON-SCHEDULED bank, s. 18: cash reserve daily · monthly return before the 20TH"
 
-N012 · If this small bank has too little, it pays interest as a punishment. Three per cent above the Bank Rate for the first day. And for every day after that, five.
+N012 · If this small bank holds too little cash reserve, it pays penal interest. Three per cent above the Bank Rate for the first day. And for every day after that, five.
 > 3 C: "Shortfall: BANK RATE + 3% for the day · + 5% for each next day"
 
 N013 · And if a scheduled bank forgets its return? That is a hundred rupees for each day. It is a small sum, and an old one. And when the RBI asks for a penalty under this rule, the bank has fourteen days to pay it.
 > 3 C: "Scheduled bank, s. 42: return not sent: ₹100 a DAY · payable within 14 DAYS of the notice"
 
-N014 · From all these papers the RBI adds up the whole country, and publishes the total, once a fortnight.
+N014 · From all these returns, the RBI combines the figures across the country and publishes the total once a fortnight.
 > 3 C: "s. 43: RBI publishes a CONSOLIDATED statement of all scheduled banks, every fortnight"
 
 
@@ -95,7 +95,7 @@ N023 · And the RBI can ask for more at any time. Every half-year, for example, 
 N024 · What it gets, it may publish. But only added up, so that nobody sees which bank it was.
 > 5 C: "s. 28: published only in CONSOLIDATED form"
 
-N025 · Section thirty-one you know from the white sheet. Three copies to the RBI, in three months. And for foreign banks there is one more thing. They hang their Indian balance sheet up in every branch here, from the first Monday in August at the latest.
+N025 · Section thirty-one covers the bank's balance sheet and accounts, which we saw earlier. Three copies to the RBI, in three months. And for foreign banks there is one more thing. They must display their Indian balance sheet in every branch here, by the first Monday in August at the latest.
 > 5 C: "s. 31: 3 copies in 3 months · s. 33, FOREIGN BANK: display Indian accounts in EVERY branch, by the FIRST MONDAY in AUGUST"
 
 N026 · Now sort it. The assets-in-India paper, and the paper with all assets and debts. Which one is for the quarter, and which one for the month? And how long does the bank have for each?
@@ -113,7 +113,7 @@ N028 · And here is the list which nobody had. Section twenty-six. It comes once
 N029 · The year here is the calendar year. And after it is over, there are thirty days. So by the thirtieth of January.
 > 6 C: "Within 30 DAYS after the close of the CALENDAR YEAR → by 30 January"
 
-N030 · This was asked four times, and twice they put sixty or ninety next to it. Thirty.
+N030 · This was asked four times, and twice the exam put sixty or ninety days as trap options. Thirty.
 > 6 C: "✓ 30 days ✗ 60 ✗ 90"
 
 N031 · But with a fixed deposit, from when do the ten years run? Vikrant takes a yellow receipt out of the trunk. It was opened in two thousand eleven, for five years. When do we begin to count?
@@ -134,7 +134,7 @@ N034 · The phone rings. A man wants a loan from us, and Vikrant would like to k
 N035 · Yes, it can collect this from all banks. It tells you how much he owes in total, but not to which bank. And it stays secret. If somebody talks about it, there can be six months in prison.
 > 7 C: "RBI ACT, ss. 45A to 45E: CREDIT INFORMATION: totals only, the lending bank is NOT named · secret · up to 6 months' jail or ₹1,000"
 
-N036 · And the RBI itself must hand in its homework too. Every week it shows its accounts to the Government. And its yearly accounts within two months.
+N036 · And not only the banks send in papers. The RBI itself must send in its accounts too. Every week it shows its accounts to the Government. And its yearly accounts within two months.
 > 7 C: "RBI → Central Government: WEEKLY account · annual accounts within 2 MONTHS (s. 53)"
 
 
@@ -146,7 +146,7 @@ N037 · Tarun has come to help, and he would like to see a fire. Can I have the 
 N038 · How long books must be kept is decided by the Central Government, after it has talked with the RBI. Not by the RBI alone.
 > 8 C: "s. 45Y: CENTRAL GOVERNMENT makes the rules, after consulting RBI"
 
-N039 · There are two numbers. The big books, in which each customer has his page, the accounts, the loans, the deposits. Those for eight years.
+N039 · There are two numbers. The ledgers, in which each customer has his page for his accounts, his loans and his deposits. Those must be kept for eight years.
 > 8 C: "8 YEARS: core ledgers: personal, loan, deposit ledgers"
 
 N040 · And the smaller ones, for five. Who got which cheque book, who opened the strong room.
