@@ -3,7 +3,8 @@
   qcheck.py make <PR> abfm A B C …      jobs <S>_QCHECK_<M><n> to the Gemini pool: every past question of the plan beside the spoken words of its class(es)
   qcheck.py open <PR> abfm A B …        jobs <S>_QOPEN_<M><n>: only the questions still open, beside the words of ALL classes of the module (many are taught in a neighbour class)
   qcheck.py read abfm A …               answers pulled; every quote is looked up in today's spoken words by this script; prints what is not proven
-A question is proven only by a quote that really stands in the voice. Classes split in two (A02, A02b) are checked together."""
+A question is proven only by a quote that really stands in the voice. Classes split in two (A02, A02b) are checked together.
+Questions with several parts stand in research/<subject>/recalls/qcheck_parts.csv (question, kind, class, exact words); each phrase is looked up again on every read."""
 import contextlib, csv, glob, importlib.util, io, json, re, subprocess, sys, tempfile
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; LIM = 78000
@@ -97,12 +98,18 @@ def read(s, mods, quiet=False):
         t = p.read_text(encoding='utf-8-sig', errors='replace'); (R / f'research/{s}/inbox/gemini_{p.parent.name}_r1.md').write_text(t)
         for z in re.finditer(r'(?m)^`?([A-D]\d+\.\d+-\d+)\s*,\s*(YES|CLASH)\s*,([^,]*),\s*(.*)$', t):
             if len(norm(z[4]).split()) > 3 and norm(z[4]) in ALL and O.get(z[1], ('',))[0] != 'YES': O[z[1]] = (z[2], z[3].strip())
+    H = {}  # answers put together from several classes, read by Claude: every phrase must still stand in its class
+    if (R / f'research/{s}/recalls/qcheck_parts.csv').exists():
+        for r in rows(f'research/{s}/recalls/qcheck_parts.csv'): H.setdefault(r['qid'], []).append((r['kind'], norm(r['words spoken there']) in norm(' '.join(x for _, x in spoken(s, r['class']))), r['class']))
+    for q, v in H.items():
+        if not all(k[1] for k in v): print(f'  parts of {q} no longer stand in', *[k[2] for k in v if not k[1]])
+    H = {q: v[0][0] for q, v in H.items() if all(k[1] for k in v)}
     for m in mods:
         A = {}
         for p in tmp.glob(f'{U}_QCHECK_{m}*/from_gemini*'):
             t = p.read_text(encoding='utf-8-sig', errors='replace'); (R / f'research/{s}/inbox/gemini_{p.parent.name}_r1.md').write_text(t)
             for z in re.finditer(r'(?m)^`?([A-D]\d+\.\d+-\d+)\s*,\s*(\w+)\s*,([^,]*),\s*(.*)$', t): A[z[1]] = (z[2].upper(), z[3].strip(), z[4].strip(' "`'))
-        tot = ok = re_ = el = 0; bad = []
+        tot = ok = re_ = el = pa = old = 0; bad = []
         for b, cl in groups(s, m).items():
             L = [norm(x) for i in cl for _, x in spoken(s, i)]; W = ' '.join(L)
             def reworded(q):  # the line was polished after the check: most of the quoted words still stand together in one line or two neighbours
@@ -113,8 +120,10 @@ def read(s, mods, quiet=False):
                 if v and v[0] == 'YES' and norm(v[2]) and norm(v[2]) in W: ok += 1
                 elif v and v[0] == 'YES' and reworded(norm(v[2])): re_ += 1
                 elif O.get(q, ('',))[0] == 'YES': el += 1
+                elif H.get(q) == 'PARTS': pa += 1
+                elif q in H: old += 1
                 else: bad.append((b, q, v))
-        print(f'== {s} {m}: {tot} questions, {ok} proven by a real quote, {re_} more by a line that was reworded since, {el} by a quote from a neighbour class, {len(bad)} open'); found[m] = [q for _, q, _ in bad]
+        print(f'== {s} {m}: {tot} questions, {ok} proven by a real quote, {re_} more by a line that was reworded since, {el} by a quote from a neighbour class, {pa} by parts in two or more places, {old} where the class is right and the old answer is not, {len(bad)} open'); found[m] = [q for _, q, _ in bad]
         if A and not quiet:
             for b, q, v in bad: print(f'  {b} {q} {v[0] + " " + v[1] + " " + v[2][:200] if v else "no answer"}')
     return found

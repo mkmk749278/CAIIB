@@ -165,6 +165,9 @@ N045 · One more sentence that was asked. A firm takes debentures, and pays thir
 N046 · Only the financial one. In the workshop nothing has changed, so the operating one stays. But the combined one is the two multiplied, so it goes up with the financial one.
 > 6 C: "FINANCIAL ↑ (and the combined one) · OPERATING unchanged"
 
+N046a · And the opposite was asked too. A firm brings in more of its owners' money and pays back loans. Then the interest gets less, and this leverage falls. More equity never lifts it.
+> 4 C: "MORE EQUITY, less debt → FINANCIAL LEVERAGE falls"
+
 
 ## How does the bank sleep?
 

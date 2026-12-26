@@ -1,0 +1,150 @@
+<title>D29 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D29 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D29/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Under the old tamarind + What can't be moved + Bought and not yet hers + What the two owe each other + Four lakh from the bank + The paper for it + Once a mortgage + A vineyard in Chikkaballapur + The quick round + The registered paper (N001–N089)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N089", "text": "Twelve lakh, says old Rangappa. He's sitting under the tamarind tree that stands on the border. And I've got eight, says Nagaveni. They've been neighbours for forty years. They shake hands on it. Now it's yours, says he. Is it hers? With a sack of copra a handshake was enough. With land? Today you'll see how land changes its owner. And how it becomes a security, without anybody carrying it to the bank. The law's old, the Transfer of Property Act of eighteen eighty-two. First, what's land by this law? Everything that can't be moved. The field, the house on it. But three things that stand on the land are left out. The timber that stands there to be cut. The crop. The grass. The tamarind, that gives fruit every year, and stays? Yes, it's a part of the land. You've met grass and crops before, in the Sale of Goods Act. What were they there, land or goods? Goods. It fits together. A sale means, the ownership goes over for a price. Paid, promised, or half and half. So can it be a sale, if she only pays eight now? Yes. And the handshake? From what value upwards does a sale of land need a registered deed? A hundred rupees. So practically always. And a paper on which it says, I'll sell you the land in June. Is she the owner then? No. It's only a promise. It creates no right in the land itself. So under the tamarind nothing happened yet, before the law. Rangappa knows that every July the stream floods the lower acre. Does he have to say it? Yes, if she can't easily see it for herself. And he shows her all the papers, answers her questions, and pays the taxes up to the day of the sale. And the other way round. She knows that a road's going to be built there, and he doesn't. The land will be worth double. She needn't tell him that, for it has nothing to do with his title. But suppose she knows that he owns more land than he thinks. Must she tell him, or may she keep quiet? She must tell him. That's about his title. Now to the money. The paper's registered, and she still owes four lakh. The land's hers. Has Rangappa got only her promise, or a right on the land as well? A right on the land. It's called a charge. The law gives it to him, nobody has to write it down. And turn it round. She's paid eight lakh in advance, and he won't hand over the land. What has she got for her eight lakh? Also a charge on the land. Suppose he sells only half of his land and keeps the rest. Who keeps the original title deed covering the whole land? He does. She may look at it whenever she needs to. And if he sells it all in three pieces, to three people? Do the deeds go to the one who paid first, or to the one with the most valuable piece? To the one who buys the most valuable piece. And now she comes to your branch for the missing four lakh. As a security she offers her old grove. She'd still live there, and pick her coconuts. What are you getting then, if you don't get the land? A right in it. An interest. That's the whole trick. So here is the mortgage in the words of section fifty-eight, clause a. Somebody transfers an interest in a specific piece of immovable property, to secure a loan. Specific. She writes, I mortgage to you all my land, wherever it is. Is that enough? No. It has to be a specific one. May it only be for a loan that's paid out today? Or also for one that's still coming, and for an old debt? Also for those two. Whoever gives is the mortgagor. Whoever receives, the mortgagee. Nagaveni gives her land for the loan. What's she, and what's the bank? Mortgagor, mortgagee. You know three words for a security by now. Gold is handed over, that's a pledge. A van stays with the owner, that's hypothecation. And land? Mortgage. Now the form. For a mortgage of a hundred rupees or more there must be a registered deed, as for the sale. And witnesses have to sign it. One, or two? At least two. And one single kind needs no registration at all. The one where only the title deeds are laid down. You'll see that in the class after the next one. Do the two witnesses have to be there at the same time, or may they come one after the other? One after the other is enough. Each of them must've seen her sign, or heard from her that it's her signature. And before you take the land, look into the register at the Sub-Registrar's office. Suppose another bank's mortgage stands there, and you never looked. Then you can't say, I didn't know. The law treats you as if you'd read it. That's called constructive notice. Five years later she's paid back everything. She says, now give me my papers. Is this right called foreclosure, or redemption? Redemption, section sixty. Your loan paper has a small sentence at the bottom. If she's one day late, the grove belongs to the bank for ever. Does this sentence count, or is it void? It's void. You can't put a chain on this right. That's called a clog. There's an old saying for it. Once a mortgage, always a mortgage. A man's paid off his housing loan of twelve lakh. By which right does he ask for his deeds back? Redemption. She has two mortgages with you, on the grove and on the shop. May she redeem one of them alone? Yes, unless something else was agreed. Section sixty-one gives her this right, to take them back one by one. Earlier the lender could insist, pay both or none. This was called consolidation, and the section ended it. A wrong option in the exam says that it abolished mortgages. Now the opposite. One mortgage, but three brothers own the land together. Is it enough for the bank if one of them pays a third and takes his third back, or must the whole debt be paid? The whole. A mortgage isn't redeemed in pieces. May she look at her deeds in the meantime, and copy them? She may, at her own cost. And what about strangers? A neighbour sends your bank a Right to Information request, and wants to see Nagaveni's papers. Must you show them? No. You hold them in trust for her. A case, five marks. In Chikkaballapur, Pushpa buys a vineyard from Aslam for thirty lakh. Twenty are paid. One. They only have a signed paper, not registered. Is she the owner? No. Two. Now it's registered. What does Aslam have for the ten? A charge. Three. She takes a loan on it. What does the bank get? An interest in it. Four. How many witnesses on the mortgage deed? Two. Five. In the deed it says, never to be redeemed. Does that count? Void. Six short ones. One. Which section defines a mortgage? Fifty-eight, a. Two. Which section's the right of redemption? Sixty. Three. From how many rupees on must a sale of land be registered? A hundred. Four. Are growing crops immovable property? No. Five. A contract to sell. Does it give a right in the land? No. Six. The year of the Act? Eighteen eighty-two. On Monday they sit side by side in the registrar's office, and Rangappa puts his thumb on it. Now it's hers. Tell me how land changes its owner, what a mortgage is, and the right that nobody can take from her. By a registered paper, from a hundred rupees on. A mortgage transfers an interest in a specific piece of land, for a loan. Two witnesses. And when it's paid it comes back, whatever's written there. Who's got the deeds of the house you're living in at the moment? You, or a bank? A week later, at the bank. Priyanka is the officer who's giving Nagaveni the loan. A colleague lays a paper on her desk. This grove, he says, isn't it already mortgaged? To the co-operative bank in Tiptur? Priyanka feels herself getting hot."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

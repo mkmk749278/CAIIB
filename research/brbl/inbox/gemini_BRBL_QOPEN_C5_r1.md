@@ -1,0 +1,61 @@
+qid,verdict,class line,quote
+C1.1-7,NO,,
+C1.1-36,NO,,
+C1.1-35,NO,,
+C1.3-6,NO,,
+C1.4-1,NO,,
+C1.4-7,NO,,
+C1.4-8,NO,,
+C1.4-9,NO,,
+C1.4-10,NO,,
+C1.4-15,NO,,
+C1.4-19,NO,,
+C1.4-20,NO,,
+C1.5-4,NO,,
+C1.5-9,NO,,
+C1.5-19,NO,,
+C2.7-2,NO,,
+C2.7-4,NO,,
+C2.7-15,NO,,
+C2.7-22,NO,,
+C2.7-23,NO,,
+C2.7-24,NO,,
+C2.8-1,NO,,
+C2.8-5,NO,,
+C2.1-30,NO,,
+C2.9-2,NO,,
+C6.1-19,NO,,
+C6.4-1,NO,,
+C7.2-3,NO,,
+C13.1-20,NO,,
+C13.1-18,NO,,
+C12.5-3,NO,,
+C12.3-1,NO,,
+C12.3-2,NO,,
+C12.3-4,NO,,
+C12.7-1,NO,,
+C14.2-13,NO,,
+C14.4-1,NO,,
+C14.4-2,NO,,
+C14.4-5,NO,,
+C16.1-3,NO,,
+C16.2-5,YES,C21b N062,"The big one's for every company, from one crore, a hundred eighty days"
+C16.3-17,NO,,
+C16.3-19,NO,,
+C16.9-11,NO,,
+C16.6-6,YES,C21 N067,"A hundred eighty days, ninety more with sixty-six per cent, three hundred thirty"
+C16.4-4,NO,,
+C16.4-7,NO,,
+C16.5-10,YES,C22 N004,"Moratorium. As long as it lasts, nobody may pull at the firm."
+C16.5-23,YES,C22 N017,"If the firm itself began it, or a supplier who named nobody"
+C16.15-14,YES,C23b N067,"Costs. Workmen for twenty-four months, with the banks that gave up their security."
+C17.4-1,YES,C24 N037,"the date is the one that the court writes into the order."
+C18.1-11,YES,C25 N006,"there's one for the whole country, the National Legal Services Authority, NALSA."
+C18.3-3,YES,C25 N012,"there's no waiting time and no last day for coming here."
+C20.2-4,NO,,
+C20.2-7,NO,,
+C20.4-7,NO,,
+C20.4-4,NO,,
+C21.1-33,NO,,
+
+rows: 58

@@ -70,6 +70,7 @@ N011 · Remember Taylor's scientific management from nineteen eleven. Taylor bel
 > 1 N: "Taylor (1911): scientific task + planned rest + higher pay for higher output" [F1]
 
 N011a · His tool was the time and motion study. Somebody stands beside the worker with a stopwatch and counts every movement. Now, what does such a study never see?
+> 1 C: "TIME AND MOTION STUDY = stopwatch + every movement · what does it NOT see?" · H: 5 s
 
 > 1 S: man with a stopwatch beside a worker "time and motion study" · H: 8 s
 
@@ -77,7 +78,7 @@ N011b · It never sees the person. It counts only the work. That he is tired, or
 
 > 1 C: "Time and motion study: only work activities · misses fatigue and informal relations"
 
-N011c · Before we leave that classical era, keep one more name beside Taylor: Henri Fayol. While Taylor studied the worker's task, Fayol studied how a manager runs the office. He gave five functions: plan, organise, command, coordinate and control. He also gave fourteen principles, such as unity of command: one person, one boss.
+N011c · Before we leave that classical era, keep one more name beside Taylor: Henri Fayol. While Taylor studied the worker's task, Fayol studied how a manager runs the office. He gave five functions. Plan and organise. Command, coordinate and control. He also gave fourteen principles. One of them is unity of command. One person, one boss.
 
 > 1 C: "Fayol: 5 functions of a manager · 14 principles · unity of command"
 
@@ -97,7 +98,7 @@ N016 · Mayo wrote that this view treats society as a horde of unorganised indiv
 > 1 N: "Mayo's critique: workers are social beings, not an unorganised self-interested rabble" [F2]
 
 N017 · Watch one exam detail carefully. Many banking exam questions link the money-only rabble hypothesis to Taylor's economic-man view and ask two things: what does the rabble hypothesis assume, and who criticised it?
-> 1 B: "Exam link: Rabble Hypothesis = disorganised crowd driven solely by self-interest / money · Criticised by Elton Mayo"
+> 1 B: "Exam link: Rabble Hypothesis = disorganised crowd driven solely by self-interest / money · Criticised by Elton Mayo" · H: 6 s
 
 N018 · Remember both parts together: the rabble hypothesis assumes workers are a disorganised crowd pursuing self-interest and money alone, and Elton Mayo is the thinker who named and tore it down.
 > 1 G: highlight "Elton Mayo criticised the Rabble Hypothesis" [F2]
@@ -153,7 +154,7 @@ N030 · Theory X. Manoj assumes people avoid work unless tightly controlled and 
 ## Chapter 2 · Maslow's Five-Step Ladder and Alderfer's Three-Band Bridge
 
 N031 · Now Ramesh asks a deeper question. If money alone did not move Vinod, and trust moved Padma, what *are* the human needs sitting inside every person on the branch floor?
-> 1 S: Coimbatore branch floor with five icons rising beside the staff desks
+> 1 S: Coimbatore branch floor with five icons rising beside the staff desks · H: 5 s
 
 N032 · In nineteen forty-three, psychologist Abraham Maslow published a famous paper called *A Theory of Human Motivation*. He arranged human needs into a five-level hierarchy, from the most basic survival needs at the bottom to personal fulfilment at the top.
 > 1 M: draw Maslow 5-step ladder from bottom to top [F4]
@@ -236,7 +237,7 @@ N055 · Keep our third memory line: Blocked at Growth, slide back down — that 
 ## Chapter 3 · Herzberg's Two Scales, McClelland's Three Drives, and Content vs Process
 
 N058 · Now let us solve Ramesh's Coimbatore mystery completely. Why did a branch-wide allowance hike stop complaints without creating any spark, while handing Padma real ownership made her stay late happily?
-> 1 S: Coimbatore Mystery Board: "Allowance hike → 0 extra drive" vs "Loan cluster ownership → stays till 6:30 PM"
+> 1 S: Coimbatore Mystery Board: "Allowance hike → 0 extra drive" vs "Loan cluster ownership → stays till 6:30 PM" · H: 7 s
 
 N059 · In nineteen fifty-nine, Frederick Herzberg and his colleagues interviewed engineers and accountants and asked two simple questions: think of a time you felt exceptionally good about your job, and think of a time you felt exceptionally bad.
 > 1 C: "Frederick Herzberg (1959): Two-Factor (Motivation-Hygiene) Theory" [F6]
@@ -329,13 +330,13 @@ N086 · Now step back and look at four thinkers from today: Maslow, Alderfer, He
 > 1 M: four names glow: Maslow · Alderfer · Herzberg · McClelland; Mayo and McGregor dim
 
 N087 · All four ask the same core question: what is inside a person that motivates them? What needs, what factors, what inner drives?
-> 1 N: "Content Theories = WHAT motivates people (needs & inner factors)" [F7]
+> 1 N: "Content Theories = WHAT motivates people (needs & inner factors)" [F7] · H: 4 s
 
 N088 · That is why these four are grouped together as Content Theories of Motivation.
 > 1 G: highlight "Content Theories = WHAT"
 
 N089 · Yet knowing *what* Padma wants is only half the story. Suppose Padma wants recognition and growth — how does her brain decide whether putting in two extra hours today will actually lead to better performance, whether performance will lead to a fair reward, and whether she is being treated fairly compared to the officer at the next desk?
-> 1 S: bridge arrow pointing right to "PROCESS THEORIES (B08b)"
+> 1 S: bridge arrow pointing right to "PROCESS THEORIES (B08b)" · H: 4 s
 
 N090 · Theories that explain how effort starts, travels through choices and fairness checks, and turns into sustained action are called Process Theories of Motivation — Vroom, Adams, and Porter and Lawler. We will walk straight into those in our next class.
 > 1 N: "Process Theories = HOW motivation works (effort → performance → reward → fairness) → next class B08b" [F9]
@@ -440,14 +441,14 @@ N121 · First, the shift from Taylor and the rabble hypothesis to Mayo and McGre
 > 1 M: reveal all 4 nodes "Taylor, Mayo, Rabble & Theory X/Y" · "Maslow 5 & Alderfer ERG" · "Herzberg 2 Scales" · "McClelland 3 Needs & Content vs Process"
 > 1 M: centre "Content Motivation Theories" · "Early Thinkers: Taylor 1911 time-motion misses the person; Fayol 5 functions, 14 principles, unity command; Elton Mayo 1945 Hawthorne criticised rabble hypothesis; Rabble hypothesis = unorganised money-only crowd" · "McGregor and Morale: Theory X controls, Theory Y trusts self-direction; Manager assumptions, not employee personality types (trap); Motivation = individual, Morale = whole team; Morale: goal, ideas, milestones, health participation" · "Maslow 1943 Hierarchy: Physiological, Safety, Social, Esteem, Self-actualisation; Satisfied need no longer motivates effort; Maslow warned order is not rigid" · "Alderfer 1969 ERG: Existence, Relatedness, Growth compress five steps; Multiple need levels activate at once; Frustration-regression slides down when Growth blocked" · "Herzberg 1959 Two-Factor: Hygiene context: pay, security, conditions, policy (trap); Motivators content: achievement, recognition, responsibility, growth; Two scales: opposite dissatisfaction is no dissatisfaction; Argyris: tight rules treat adults like children" · "McClelland Three Needs: Achievement: moderate risk, responsibility, rapid feedback; Affiliation wants warmth, avoids unpopular conflict; Institutional social power beats personal ego power; Content asks what, Process asks how"
 
-N122 · Take our four short lines with you. X watches the clock, Y trusts the mind. Bread, Shield, Bond, Pride, Peak: five steps up Maslow's ladder. Blocked at Growth, slide back down: that is Alderfer. Hygiene stops the ache, Motivators light the spark.
+N122 · Take our four short lines with you. X watches the clock, Y trusts the mind. Then five steps up Maslow's ladder. Bread and Shield. Bond, Pride and Peak. Blocked at Growth, slide back down: that is Alderfer. Hygiene stops the ache, Motivators light the spark.
 > 1 C: 4-hook summary card
 
 N123 · One small exercise before your next shift at the branch: pick one complaint you heard this week and tag it — was it a missing hygiene factor, or a missing motivator?
-> 1 C: homework card "Tag 1 branch complaint this week: Hygiene factor or Motivator?" · C: "You can now (B3.4 Part 1): Explain Rabble Hypothesis & Theory X/Y · Order Maslow's 5 needs & apply Alderfer's ERG · Separate Herzberg's Hygiene vs Motivators · Spot McClelland's 3 drives & distinguish Content vs Process"
+> 1 C: homework card "Tag 1 branch complaint this week: Hygiene factor or Motivator?" · C: "You can now (B3.4 Part 1): Explain Rabble Hypothesis & Theory X/Y · Order Maslow's 5 needs & apply Alderfer's ERG · Separate Herzberg's Hygiene vs Motivators · Spot McClelland's 3 drives & distinguish Content vs Process" · H: 5 s
 
 N124 · And carry one question into our next class. We now know *what* Padma, Vinod, Shalini, and Karim want. Yet how does a thought inside an officer's head actually turn into daily effort — and how can Ramesh redesign Vinod's dull counter desk in four different ways so the job itself becomes motivating?
-> 1 S: preview card "Next class (B08b): Vroom's Expectancy · Adams' Equity · Porter & Lawler · Job Design (4 Ways)"
+> 1 S: preview card "Next class (B08b): Vroom's Expectancy · Adams' Equity · Porter & Lawler · Job Design (4 Ways)" · H: 4 s
 
 N125 · Hold that Coimbatore branch picture steady in your mind, and I will meet you right back here for part two.
 > 1 S: closing card with complete Maslow-ERG Bridge + Herzberg Two-Scale Meter

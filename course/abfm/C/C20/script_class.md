@@ -162,6 +162,9 @@ N045 · Inbound, it's coming in. From the British chair, outbound. And from Sing
 N046 · Simply cross-border.
 > 6 C: "CROSS-BORDER"
 
+N046a · And one more word from this corner. An Indian firm of which foreigners hold more than half, or which they control, is called foreign owned or controlled, F-O-C-C. If it buys another Indian firm, the law looks through it. That counts as foreign money too, indirectly.
+> 6 C: "FOCC = FOREIGN OWNED (more than 50%) or CONTROLLED company · its purchase in India = INDIRECT foreign investment (downstream)"
+
 N047 · Now Nazeer dreams. In two years, a shop for spices in Hamburg. He buys a small unlisted firm there, or five per cent of it. Is that overseas direct investment, or only portfolio?
 > 6 C: "5% of an UNLISTED foreign company = direct / portfolio?" · H: 6 s
 
