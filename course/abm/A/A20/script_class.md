@@ -278,7 +278,7 @@ N065 · Next compute each X times Y: minus two times two hundred ten is minus fo
 
 > 1 B: "XY: −420, −235, 0, +275, +610 → ΣXY = +230"
 
-N066 · Add the positive products first: two hundred seventy-five plus six hundred ten equals eight hundred eighty-five. Subtract the negative side: minus four hundred twenty minus two hundred thirty-five equals plus two hundred thirty. Now divide two hundred thirty by ten: b equals twenty-three crore rupees per year.
+N066 · Add the positive products first: two hundred seventy-five plus six hundred ten equals eight hundred eighty-five. Subtract the negative side from eight hundred eighty-five: eight hundred eighty-five minus four hundred twenty minus two hundred thirty-five equals plus two hundred thirty. Now divide two hundred thirty by ten: b equals twenty-three crore rupees per year.
 
 > 1 B: "b = 230 ÷ 10 = 23.00 · Trend: Y_c = 255 + 23X"
 
@@ -346,7 +346,7 @@ N082 · Second, Percentage of Trend equals actual Y divided by trend value Y-c t
 
 > 1 G: Highlight both pocket cards briefly
 
-N082p · Take care, a similar name means another sum. A trend percentage against a base year has no trend line in it. Sales were two hundred crore in the base year, and now they are two hundred fifty. Fifty divided by two hundred, times one hundred: a rise of twenty-five per cent.
+N082p · Watch out for a lookalike exam term that asks for a different calculation. A trend percentage against a base year has no trend line in it. Sales were two hundred crore in the base year, and now they are two hundred fifty. Fifty divided by two hundred, times one hundred: a rise of twenty-five per cent.
 
 > 1 B: "Trend % against a base year = (current − base) ÷ base × 100 = (250 − 200) ÷ 200 × 100 = 25 %"
 
@@ -370,12 +370,12 @@ N082d · These two figures also show you an outlier, a figure that lies far away
 
 > 1 S: small bars near a line, one bar far above, circled "outlier"
 
-N082e · Now come back to the second-degree parabola for a moment. Its middle number, b, was easy. To find a and c, there are two equations. The sum of Y is n times a, plus c times the sum of X squared. And the sum of X squared Y is a times the sum of X squared, plus c times the sum of X to the power four. Both stay on the card.
+N082e · Now come back to the second-degree parabola for a moment. Its middle number, b, was easy. To find a and c, there are two equations. The sum of Y is n times a, plus c times the sum of X squared. And the sum of X squared Y is a times the sum of X squared, plus c times the sum of X to the power four. Keep both equations handy when a parabola sum appears.
 
 
 > 1 C: "ΣY = n·a + c·ΣX² · ΣX²Y = a·ΣX² + c·ΣX⁴"
 
-N082f · Five years: ten, thirteen, eighteen, twenty-five, thirty-four. The sum of Y is one hundred. The sum of X squared times Y is two hundred fourteen. X squared adds to ten, and X to the power four adds to thirty-four.
+N082f · Five years: ten, thirteen, eighteen, twenty-five, thirty-four. The sum of Y is one hundred. The sum of X squared times Y is two hundred fourteen. With X coded from minus two to plus two, X squared adds to ten, and X to the power four adds to thirty-four.
 
 
 > 1 B: table "X: −2 −1 0 1 2 · Y: 10 13 18 25 34 · ΣY 100 · ΣX²Y 214 · ΣX² 10 · ΣX⁴ 34"
@@ -401,7 +401,7 @@ N083 · The four forces, the two models and the four ways to find a trend: that 
 
 > 1 B: Six-Row Summary Board: Row 1: TSCI · S ≤ 1 yr (calendar) · C > 1 yr (Prosperity→Recession→Depression→Recovery) Row 2: Additive Y = T+S+C+I (ΣS = 0) · Multiplicative Y = T×S×C×I (ΣSI = 400 / 1200) Row 3: Semi-Averages (odd N) → Discard middle year, join half means Row 4: Moving Average → Odd fits middle · Even MUST centre (2-period CMA) Row 5: Least Squares (ΣX = 0) → a = ΣY÷n, b = ΣXY÷ΣX² (Even X: −3, −1, +1, +3) Row 6: Parabolic Y = a+bX+cX² · % of Trend = (Y ÷ Y_c) × 100
 
-N084 · Copy the board once in your own hand, and then come with me to a new branch.
+N084 · Jot down those four forces, two models, and four trend methods in your notebook, and then come with me to a new branch.
 
 > 1 G: Sweep highlight down rows 1 to 6 of the Summary Board
 

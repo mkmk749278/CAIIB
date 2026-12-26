@@ -161,7 +161,7 @@ N034a · The third way is for a question that gives the correlation. Multiply it
 
 ## Rearranging a Jumbled Line, Increments, and Units
 
-N035 · Sometimes the exam does not give you data at all. It gives a finished line, but in a jumbled form. Kalpana's analyst sends one just like that: five Y minus twenty X minus one hundred equals zero, and Alka wants to know how much extra spend X is needed to lift deposits Y by twenty-eight units.
+N035 · Once you have those three ways to build a slope from data, watch for another exam twist: sometimes the paper does not give you raw data at all. It gives a finished line, but in a jumbled form. Kalpana's analyst sends one just like that: five Y minus twenty X minus one hundred equals zero, and Alka wants to know how much extra spend X is needed to lift deposits Y by twenty-eight units.
 
 > 35 S: Alka reads analyst email · B: "5Y − 20X − 100 = 0 · Target ΔY = 28 → Find ΔX"
 
@@ -277,7 +277,7 @@ N066 · Sixteen staff hours for thirty-five files. Farooq writes it on the roste
 
 ## Finding Correlation from the Two Slopes
 
-N067 · Dheeraj looks at Lucknow's two slopes side by side and notices something neat: one slope has standard deviation of Y over X, and the other has standard deviation of X over Y, so multiplying them cancels both standard deviations completely and leaves correlation squared.
+N067 · Dheeraj looks at Lucknow's two slopes side by side and notices something neat: one slope has the standard deviation of Y divided by the standard deviation of X, and the other has the standard deviation of X divided by the standard deviation of Y, so multiplying them cancels both standard deviations completely and leaves correlation squared.
 
 > 67 B: Proof strip — "(r × s_y/s_x) × (r × s_x/s_y) = r²"
 
@@ -381,7 +381,7 @@ N089b · So if a forecast is fifty crore and the standard error is three crore, 
 
 > 1 C: "50 ± 1.96 × 3 = ? to ?" · H: 18 s
 
-N089c · Five point eight eight on each side. From forty-four point one two to fifty-five point eight eight crore.
+N089c · Multiply one point nine six by three, and you get five point eight eight on each side. From forty-four point one two to fifty-five point eight eight crore.
 
 
 > 1 B: calculator "1.96 × 3 = 5.88 · 50 − 5.88 = 44.12 · 50 + 5.88 = 55.88"
@@ -410,7 +410,7 @@ N095 · Plugging in fifty lakh is dangerous extrapolation far outside the observ
 
 > 95 N: "Extrapolation far outside observed X is a risky guess, not a forecast"
 
-N095a · One last slope shortcut shows up in past papers when a question does not give you the gaps from the mean, only plain totals. Then the slope equals n times the sum of XY, minus sum of X times sum of Y, divided by n times the sum of X squared, minus the square of the sum of X.
+N095a · One last slope shortcut shows up in past papers when a question does not give you the gaps from the mean, only plain totals. Put n times the sum of XY minus sum of X times sum of Y on top, and below it put n times the sum of X squared minus the square of the sum of X.
 
 
 > 1 C: "b = (n × ΣXY − ΣX × ΣY) ÷ (n × ΣX² − (ΣX)²)"
@@ -420,7 +420,7 @@ N095b · Pause the video and try it on five branches where the sum of X is fifte
 
 > 1 C: "n 5 · ΣX 15 · ΣY 40 · ΣXY 140 · ΣX² 55 · b = ?" · H: 30 s
 
-N095c · On top, seven hundred minus six hundred is one hundred. Below, two hundred seventy-five minus two hundred twenty-five is fifty. The slope is two.
+N095c · On top, five times one hundred forty is seven hundred, minus fifteen times forty which is six hundred, leaving one hundred. Below, two hundred seventy-five minus two hundred twenty-five is fifty. The slope is two.
 
 
 > 1 B: calculator "5 × 140 − 15 × 40 = 100 · 5 × 55 − 15 × 15 = 50 · 100 ÷ 50 = 2"
@@ -458,7 +458,7 @@ N101 · If you got twelve, you divided by five and forgot to square it. A slope 
 
 N102 · Second, Mukul plans eighteen per cent credit growth next year while a zonal circular asks about fifty per cent growth: using the line six point four zero plus two point four zero X, forecast non-performing asset growth at eighteen per cent and decide whether the line holds at fifty per cent.
 
-> 102 C: "Case Q2: Forecast ŷ at X = 18%, and judge X = 50%" · H: 15 s
+> 102 C: "Case Q2: Forecast ŷ at X = 18%, and judge X = 50%" · H: 20 s
 
 N103 · Multiply two point four zero by eighteen to get forty-three point two zero, and add six point four zero to get forty-nine point six zero per cent.
 
@@ -482,7 +482,7 @@ N107 · Many pick covariance divided by just one standard deviation and land abo
 
 N108 · Fourth, Leela wants to work backward from a capped bad-loan figure to safe credit growth and verify that both lines agree: using covariance sixty and standard deviation of Y fifteen, find the slope of X on Y and check its product with two point four zero against correlation squared.
 
-> 108 C: "Case Q4: Find slope of X on Y & verify product = r² | Cov = 60, σ_y = 15" · H: 20 s
+> 108 C: "Case Q4: Find slope of X on Y & verify product = r² | Cov = 60, σ_y = 15" · H: 26 s
 
 N109 · Square fifteen to get variance two hundred twenty-five, divide sixty by two hundred twenty-five to get zero point two six six seven, and multiply two point four zero by zero point two six six seven to get zero point six four zero zero — which matches zero point eight zero squared.
 

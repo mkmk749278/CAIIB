@@ -76,7 +76,7 @@ N016 · Step two: multiply Exposure at Default, Probability of Default, and Loss
 
 > 16 B: Calc tape — 40 × 0.025 = 1 · × 0.35 = 0.35 cr (₹35.00 lakh)
 
-N017 · Let us verify that a second way by finding the Expected Loss percentage rate first. Press zero point zero two five times zero point three five equals. That gives zero point zero zero eight seven five, or zero point eight seven five per cent of the loan. Multiply that by forty to get zero point three five crore rupees — the same figure. That tells Alka that Dheeraj must build at least eighty-seven point five basis points of expected credit cost into the loan's pricing and provisioning budget.
+N017 · Let us verify that a second way by finding the Expected Loss percentage rate first. Press zero point zero two five times zero point three five equals. That gives zero point zero zero eight seven five, or zero point eight seven five per cent of the loan. Multiply that by forty to get zero point three five crore rupees — the same figure. That tells Alka that Dheeraj must build at least eighty-seven point five basis points—remember, one per cent is one hundred basis points—of expected credit cost into the loan's pricing and provisioning budget.
 
 > 17 N: "Check: EL rate = 0.025 × 0.35 = 0.00875 (0.875%) · 40 × 0.00875 = ₹0.35 cr (₹35 lakh)"
 
@@ -125,7 +125,7 @@ N024 · That picture explains the second trap. Value at Risk only guards the lef
 
 > 24 G: Highlight trap — "VaR is ONE-TAILED (loss tail only) · NEVER use two-tailed 1.96 or 2.58" · [F3]
 
-N025 · Instead, remember the exact one-tailed z values for VaR. At ninety-five per cent confidence, textbooks and past exams use either one point six four five or one point six five — always use whichever figure the question states, and if neither is stated, default to one point six four five and check one point six five against the choices. At ninety-nine per cent confidence, the one-tailed cutoff is two point three three, rounded from two point three two six.
+N025 · Instead, remember the exact one-tailed z values for VaR. At ninety-five per cent confidence, past exams use either one point six four five or one point six five. Always use whichever the question states; if neither is given, try one point six four five first and check against the choices. At ninety-nine per cent confidence, the one-tailed cutoff is two point three three, rounded from two point three two six.
 
 > 25 C: "One-tailed VaR z-values · 95%: 1.645 or 1.65 (follow the question!) · 99%: 2.33 (2.326)"
 
@@ -243,7 +243,7 @@ N051a · What we did till now is only one way to find Value at Risk. It is calle
 
 > 1 S: three boxes "Parametric: bell curve" "Historical: past days" "Monte Carlo: computer paths"
 
-N051p · Some papers call it the correlation method. It combines each holding's sensitivity with volatilities and correlations, using a holding period and a confidence level, without generating random price paths.
+N051p · Some papers call it the correlation method. Using a chosen holding period and confidence level, it plugs each asset's sensitivity, volatility, and correlations straight into a bell-curve formula, without generating random price paths.
 
 > 1 C: "Parametric = variance-covariance = correlation method · inputs: sensitivities, volatility, correlation, holding period, confidence · Monte Carlo = random scenarios"
 
@@ -284,7 +284,7 @@ N056 · Now comes the central equation at the options desk: Put-Call Parity. Con
 
 > 56 S: Farooq draws a balance scale on the options whiteboard · [F5]
 
-N057 · On the left pan, hold one European call option plus cash equal to the Present Value — written PV — of the strike price, which is K times the discount factor e to the minus r T that the exam question gives you as a decimal. On the right pan, hold one European put option plus one unit of the underlying asset at today's spot price S.
+N057 · On the left pan, hold one European call option plus cash equal to the Present Value — written PV — of the strike price. To find that Present Value, simply multiply K by the discount factor e to the minus r T that the exam gives you as a decimal. On the right pan, hold one European put option plus one unit of the underlying asset at today's spot price S.
 
 > 57 B: Put-Call Parity Balance Scale — Left pan: C + K·e⁻ʳᵀ · Right pan: P + S · [F6]
 
@@ -320,7 +320,7 @@ N065 · Check your display. First compute the Present Value of the strike: press
 
 > 65 B: Calc tape — 300 × 0.95 = 285 · 8 + 310 − 285 = ₹33.00 · Check: 33 + 285 = 318 = 8 + 310
 
-N066 · Finally, before we leave the options desk, Farooq pins one compact reference card to the board listing the exact five inputs required by the classic European option pricing model: Spot price of the asset, Strike price, Time remaining until expiry, Risk-free interest rate, and Volatility of the asset's returns.
+N066 · Finally, before we leave the options desk, keep these exact five inputs of the classic European option pricing model handy: Spot price of the asset, Strike price, Time remaining until expiry, Risk-free interest rate, and Volatility of the asset's returns.
 
 > 66 C: "Black–Scholes 5 Inputs (European, no dividend): 1. Spot price (S) · 2. Strike price (K) · 3. Time to maturity (T) · 4. Risk-free rate (r) · 5. Volatility (σ)" · [F7]
 
@@ -406,7 +406,7 @@ N080 · Five quick questions to finish. Leave the calculator; these are about th
 
 N081 · Question one: under bank credit-risk management, which loss is meant to be covered by loan interest pricing and provisions, and which loss is meant to be absorbed by regulatory capital?
 
-> 81 C: "Exam Q1 · Pricing & provisions vs Regulatory capital: EL or UL?" · H: 5 s
+> 81 C: "Exam Q1 · Pricing & provisions vs Regulatory capital: EL or UL?" · H: 8 s
 
 N082 · Expected Loss is covered by loan pricing and provisions; Unexpected Loss is absorbed by regulatory capital.
 

@@ -14,7 +14,7 @@ N001 · At Gomti Bank's Lucknow branch, Credit Officer Dheeraj closes the skewne
 
 > 1 S: title card "What Are the Odds?" · subtitle "CAIIB Advanced Bank Management · Module A · May / June 2027"
 
-N002 · Before we start today's topic, let us quickly check the kurtosis homework from our last class: twenty-five times twenty-five is six hundred twenty-five, and one thousand eight hundred seventy-five divided by that gives three. Exactly three, so the excess is zero: mesokurtic, the normal shape.
+N002 · Before we start today's topic, let us quickly check the kurtosis homework from our last class: squaring the variance of twenty-five gives six hundred twenty-five, and dividing one thousand eight hundred seventy-five by that gives three. Exactly three, so the excess is zero: mesokurtic, the normal shape.
 
 > 1 N: "Last class check: σ = 2 → σ⁴ = 16 · β₂ = 64 ÷ 16 = 4 (> 3, leptokurtic)"
 
@@ -75,7 +75,7 @@ N014 · In exams, classical probability often shows up with a standard deck of f
 
 N015 · Now try a classic dice problem from past exams. Two fair six-sided dice are thrown together, giving thirty-six equally likely pairs. What is the probability that the sum of the two numbers is a prime number? Count the pairs that add to two, three, five, seven or eleven; then divide by thirty-six and reduce the fraction. Stop the video if you need longer.
 
-> 1 C: "Two dice (36 pairs) · Prime sums: 2, 3, 5, 7, 11 · Find P(prime sum)" · H: 15 s
+> 1 C: "Two dice (36 pairs) · Prime sums: 2, 3, 5, 7, 11 · Find P(prime sum)" · H: 25 s
 
 N016 · Let us count carefully. A sum of two happens one way; three happens two ways; five happens four ways; seven happens six ways; and eleven happens two ways. Remember that one is not prime, and nine is not prime.
 
@@ -149,7 +149,7 @@ N032 · Because whether the PAN server clears a file has zero effect on whether 
 
 > 1 C: "Independent events: Knowing A occurred does not change P(B)"
 
-N033 · Hold this memory hook close: Or adds and trims the twin; And multiplies. For two independent events, the probability of A and B happening together is simply probability of A times probability of B.
+N033 · Hold this memory hook close: Or adds and trims the overlap; And multiplies. For two independent events, the probability of A and B happening together is simply probability of A times probability of B.
 
 > 1 C: "Hook: Or adds and trims the twin; And multiplies · P(A and B) = P(A) × P(B)"
 
@@ -273,7 +273,7 @@ N062 · Press eighteen, divided by, eighty, equals zero point two two five, or t
 
 > 1 B: "P(Overdue | Self-Employed) = 18 ÷ 80 = 0.225 (22.5%)"
 
-N062a · As a formula it is short. Both together, divided by the condition. That is eighteen out of two hundred for being both self-employed and overdue, divided by eighty out of two hundred for being self-employed — and when the two hundreds cancel out, you are back to eighteen divided by eighty.
+N062a · As a formula it is short. Both together, divided by the condition. That is eighteen out of two hundred for being both self-employed and overdue, divided by eighty out of two hundred for being self-employed — both denominators of two hundred cancel out, leaving you with eighteen divided by eighty.
 
 > 1 B: "P(B|A) = P(A and B) ÷ P(A) = 0.09 ÷ 0.40 = 0.225"
 
@@ -281,7 +281,7 @@ N062b · Turn that formula round, and you get the multiplication rule for depend
 
 > 1 B: "P(A and B) = P(A) × P(B|A) = 0.40 × 0.225 = 0.09"
 
-N063 · Now watch the reverse question, and do not flip the given. The table is still on the board. Out of the thirty overdue loans in total, twelve are salaried and eighteen are self-employed. Given that a loan is already overdue, what is the probability it belongs to a salaried borrower?
+N063 · Now watch the reverse question, and do not flip the given. Stay with those same Lucknow numbers. Out of the thirty overdue loans in total, twelve are salaried and eighteen are self-employed. Given that a loan is already overdue, what is the probability it belongs to a salaried borrower?
 
 > 1 C: "Board table: 30 Overdue total (12 Salaried, 18 Self-Employed) · Find P(Salaried | Overdue)" · H: 10 s
 
@@ -340,7 +340,7 @@ N075a · Some papers print it only as a formula, so know its face. On top, one b
 
 > 1 C: "P(A₁ | B) = P(A₁) × P(B | A₁) ÷ [ P(A₁) × P(B | A₁) + P(A₂) × P(B | A₂) ]"
 
-N076 · In our Lucknow numbers, that formula is the same arithmetic in decimals. The top is zero point four zero times zero point zero five, and the bottom adds zero point six zero times zero point zero two to zero point four zero times zero point zero five. Both routes give zero point six two five.
+N076 · In our Lucknow numbers, that formula is the same arithmetic in decimals. On top goes zero point four zero times zero point zero five. On the bottom, add zero point six zero times zero point zero two, plus zero point four zero times zero point zero five. Both routes give zero point six two five.
 
 > 1 C: "Bayes Formula: P(D|NPA) = [P(D)·P(NPA|D)] ÷ [P(B)·P(NPA|B) + P(D)·P(NPA|D)]"
 
@@ -508,7 +508,7 @@ N113 · Permutations, because the two posts are distinct; six times five equals 
 
 > 1 B: "RF 4 Answer: Permutations · 6P2 = 6 × 5 = 30 ways"
 
-N114 · Five, a quick counting puzzle that past papers often pair with our earlier ten-bulb problem. A box holds ten bulbs: four working and six defective. Each day three bulbs are tested, any defective ones found are replaced with working bulbs, and all are returned. Under the best case, how many bulbs are working after four consecutive days?
+N114 · Five, a quick counting check—not a probability fraction—that past papers often pair with our earlier ten-bulb problem. A box holds ten bulbs: four working and six defective. Each day three bulbs are tested, any defective ones found are replaced with working bulbs, and all are returned. Under the best case, how many bulbs are working after four consecutive days?
 
 > 1 C: "RF 5: 10 bulbs (4 working, 6 defective) · Test 3/day & replace defective · Best case after 4 days?" · H: 18 s
 

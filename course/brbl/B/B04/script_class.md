@@ -1,6 +1,6 @@
 # B04 · "Is That Really Him? The Customer behind the Customer" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 1 r3: 8 / 9 / 9 / 9 · Gemini 2 r7: 8 / 9 / 9 / 9; their points mended
 - Syllabus: B1.11, B1.12 — PMLA: verification of the identity of clients; maintenance of identity records.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), Yusuf (compliance, he); see `story_B.md`. Case: Mulki Merchants Bank, Mulki (Yamuna, Ronald).
@@ -11,7 +11,7 @@
 
 ## A beard, five years ago
 
-N001 · The man on the photo has a beard and thick glasses. The man at the counter has neither. It's me, he says, and laughs, I got married.
+N001 · The man in the photo has a beard and thick glasses. The man at the counter has neither. It's me, he says, and laughs, I got married.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Nikhil compares ears. Leelavathi once told him that ears don't change.
@@ -59,7 +59,7 @@ N013 · For a company, the line is at more than ten per cent. Of the shares, the
 N014 · So who counts?
 > 3 C: "74% · 18% · 8% → beneficial owners?" · H: 6 s
 
-N015 · Jacinta, and her brother. The old partner doesn't. Unless he secretly decides everything. For control counts too, even without one share.
+N015 · Jacinta, and her brother. The old partner doesn't. Unless he secretly decides everything. Because control counts too, even without a single share.
 > 3 C: "✓ 74%, 18% · ✗ 8% · but CONTROL also counts"
 
 N016 · For a partnership firm it's the same line. More than ten per cent.
@@ -101,7 +101,7 @@ N026 · In a whole year, not more than one lakh may come in. In a month, not mor
 N027 · For twelve months. And twelve more, if he can show that he has applied for a real paper.
 > 4 C: "12 MONTHS + 12 more, on proof of application for a document"
 
-N028 · Say the walls again. In a year, out a month, balance.
+N028 · Say the three limits again: yearly credits, monthly withdrawals, and maximum balance.
 > 4 C: "Small account: IN a year? OUT a month? BALANCE?" · H: 9 s
 
 N029 · One lakh, ten thousand, fifty thousand.
@@ -119,7 +119,7 @@ N031 · And within three months he must bring the proper paper with the new addr
 N032 · And somebody who sits on a ship and opens the account with an O-T-P on the phone? It is possible, with Aadhaar. But the bank has never seen him. So there are walls again.
 > 5 C: "AADHAAR OTP e-KYC: opened without a face"
 
-N033 · There may never be more than one lakh in it. In a year, not more than two lakh may come in. And his loans in a year may not be more than sixty thousand rupees. And after one year at the latest, he must be properly identified.
+N033 · The balance may never be more than one lakh, and total credits in a year may not be more than two lakh. And his loans in a year may not be more than sixty thousand rupees. And after one year at the latest, he must be properly identified.
 > 5 C: "Balance ₹1 LAKH · credits ₹2 LAKH a year · term loans ₹60,000 a year · full CDD within 1 YEAR"
 
 N034 · It can be done by video too, the video-based customer identification process. The officer sees him live, on the screen. V-C-I-P.
@@ -155,7 +155,7 @@ N041 · Two, eight, ten. A customer with medium risk was checked in May twenty t
 N042 · In May twenty twenty-eight.
 > 7 B: "2020 + 8 = MAY 2028"
 
-N043 · And the bank must not simply freeze someone's account overnight. It must remind him three times before the date on which his papers are due, and three times after it. And each time at least one of the three must be a letter on paper.
+N043 · And the bank must not simply freeze someone's account overnight. It must remind him three times before the date on which his papers are due, and three times after it. And in each set of three, at least one must be a physical letter.
 > 7 C: "3 INTIMATIONS before the due date + 3 REMINDERS after · at least 1 LETTER in each set"
 
 N044 · And what if the bank finds an old account with no papers at all? It asks for them. If they don't come, it closes the account. But not without notice.
@@ -242,7 +242,7 @@ N067 · Three. The highest balance in a small account?
 N068 · Fifty thousand.
 > 10 C: "₹50,000"
 
-N069 · Four. A walk-in customer without an account. From what amount on does he need K-Y-C?
+N069 · Four. A walk-in customer without an account. From what amount onwards does he need K-Y-C?
 > 10 C: "Q4. Occasional transaction: CDD from?" · H: 5 s
 
 N070 · Fifty thousand.

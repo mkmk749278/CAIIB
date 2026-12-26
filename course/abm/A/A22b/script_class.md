@@ -139,7 +139,7 @@ N031 · One minus one is zero. Two minus zero point five is one point five. Zero
 
 > 1 B: "New s2-row: [0, 1.5, -0.5, 1 | 60]."
 
-N032 · Pause and see where we just landed. We are at X equals fifty, Y equals zero, and profit Z equals fifty times fifty, which is two thousand five hundred thousand, or twenty five lakh rupees — the exact second corner of our graphical lesson.
+N032 · Pause and see where we just landed. We are at X equals fifty, Y equals zero, and profit Z equals fifty times fifty, which is two thousand five hundred — and since Z is in thousand rupees, that is twenty five lakh rupees, the exact second corner of our graphical lesson.
 
 > 1 G: "Corner check: Table 1 = corner (50, 0), Z = 2,500 (₹25 lakh)."
 
@@ -179,7 +179,7 @@ N041 · Now check the final bottom row Z minus C with basic profits fifty for X 
 
 > 1 B: "Spotlight ONLY slack columns s1 [2/3, -1/3] and s2 [-1/3, 2/3]."
 
-N042 · Under S one: fifty times two thirds is one hundred thirds, plus forty times minus one third is minus forty thirds, giving sixty thirds, which equals plus twenty.
+N042 · Under S one, multiply each row's profit by its fraction and add: fifty times two thirds is one hundred thirds, minus forty thirds leaves sixty thirds, which simplifies cleanly to plus twenty.
 
 > 1 B: "s1: 50(2/3) + 40(-1/3) = (100 - 40) ÷ 3 = +20."
 
@@ -216,7 +216,7 @@ N049 · Now your turn to practice the two remaining table skills: first, computi
 
 > 1 C: "Learner Drill 2 (New Row Elimination)."
 
-N050 · Look at the two rows on the board. Our new pivot row for X one reads one and zero point five. Then zero point two five, and zero. Its right hand side is twenty. The old row S two reads three and five. Then zero, and one. Its right hand side is ninety. Compute the new S two row, and pause the video if you want a little extra time.
+N050 · Jot down these two rows carefully as I read them. Our new pivot row for X one reads one and zero point five. Then zero point two five, and zero. Its right hand side is twenty. The old row S two reads three and five. Then zero, and one. Its right hand side is ninety. Compute the new S two row, and pause the video if you want a little extra time.
 
 > 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 25 s
 
@@ -232,7 +232,7 @@ N053 · Now try reading a finished final table. Basic variable X one equals twen
 
 > 1 C: "Learner Drill 3 (Read Final Table): x1 = 25 (c=40), x2 = 15 (c=30), z_j - c_j = [0, 0, +15, +8]" · H: 20 s
 
-N054 · Let us check. First, every Z minus C entry is zero or positive so the table is optimal. Second, press forty times twenty five to get one thousand and thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty thousand, or fourteen point five lakh rupees. Third, the shadow price under S one is fifteen — so one extra hour of resource one is worth fifteen thousand rupees.
+N054 · Let us check. First, every Z minus C entry is zero or positive so the table is optimal. Second, press forty times twenty five to get one thousand and thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty — in thousand rupees, that is fourteen point five lakh rupees. Third, the shadow price under S one is fifteen — so one extra hour of resource one is worth fifteen thousand rupees.
 
 > 1 B: "Solution: Optimal (all >= 0) | Z = 1,000 + 450 = 1,450 (₹14.50 lakh) | Shadow price s1 = ₹12k."
 
@@ -256,7 +256,7 @@ N054d · Three. A variable is in the basis, but its value is zero. This is calle
 
 > 1 C: "Basic variable = 0 → degenerate (tie in the ratio test)"
 
-N055 · Now a new bank, and five questions in the style of the exam.
+N055 · That covers every simplex rule and special table message — now let us test them step by step at a new bank with five exam-style questions.
 
 > 1 S: "Capstone Case Study: Nagavali Bank, Srikakulam."
 
@@ -294,9 +294,9 @@ N063 · Divide eighty by four to get twenty for row S one. Divide ninety by thre
 
 N064 · Question four: pivoting on four — with old right hand sides eighty and ninety, entry three in row S two, and sixty thousand profit per crop batch — find the new right hand side of row X one, the new right hand side of row S two, and total profit Z after iteration one.
 
-> 1 C: "Case Q4: Find new x1 RHS, new s2 RHS, and Z after Iteration 1" · H: 20 s
+> 1 C: "Case Q4: Find new x1 RHS, new s2 RHS, and Z after Iteration 1" · H: 35 s
 
-N065 · First, new X one right hand side: eighty divided by pivot four equals twenty. Second, new S two right hand side: old ninety minus three times twenty, which is ninety minus sixty, equals thirty. Third, total profit Z: sixty times twenty equals one thousand two hundred thousand, or twelve lakh rupees.
+N065 · First, new X one right hand side: eighty divided by pivot four equals twenty. Second, new S two right hand side: old ninety minus three times twenty, which is ninety minus sixty, equals thirty. Third, total profit Z: sixty times twenty equals one thousand two hundred — in thousand rupees, that is twelve lakh rupees.
 
 > 1 B: "Q4 Answer: x1 RHS = 80 ÷ 4 = 20 | s2 RHS = 90 - 3(20) = 30 | Z = 60 × 20 = 1,200 (₹12.00 lakh)."
 

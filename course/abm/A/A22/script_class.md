@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · First, the smoothing sum from last time, and then a Monday morning with too many files.
+N001 · Welcome back — before we step into Monday morning's loan desk, let us quickly check the exponential smoothing homework from last time.
 
 > 1 S: "Opening board: ABM Lesson A22 — Linear Programming with a Graph. C Warm-up card: A21 Homework check."
 
@@ -146,7 +146,7 @@ N034 · Now let us test Alka's profit formula, Z equals fifty X plus forty Y, at
 
 > 1 B: "Corner evaluation table (4 rows): Z = 50x + 40y (₹ thousand)."
 
-N035 · Corner one, zero comma zero: zero profit. Corner two, fifty comma zero: press fifty times fifty, equals two thousand five hundred thousand, or twenty five lakh rupees.
+N035 · Corner one, zero comma zero: zero profit. Corner two, fifty comma zero: press fifty times fifty to get two thousand five hundred — and since Z is in thousand rupees, that is twenty five lakh rupees.
 
 > 1 B: "Row 1: (0,0) -> 0 | Row 2: (50,0) -> 50 × 50 = 2,500 (₹25.00 lakh)."
 
@@ -296,7 +296,7 @@ N069b · Step one, go row by row. In each row, find the smallest number and take
 
 > 1 B: "Row step · 7, 0, 5 · 3, 1, 0 · 4, 7, 0"
 
-N069c · Step two, do the same column by column. Only the first column has no zero. Its smallest is three, so take three away. Now see where the zeros stand. Officer one has a zero at job two. Officer two has zeros at jobs one and three. Officer three has a zero at job three.
+N069c · Step two, do the same column by column. Only the first column has no zero. Its smallest remaining number is three, so subtract three from every entry in column one, giving four, zero, and one. Now see where the zeros stand. Officer one has a zero at job two. Officer two has zeros at jobs one and three. Officer three has a zero at job three.
 
 
 > 1 B: "Column step · 4, 0, 5 · 0, 1, 0 · 1, 7, 0"
@@ -311,7 +311,7 @@ N069e · Officer one takes job two, officer two takes job one, and officer three
 
 > 1 G: "1 → job 2 · 2 → job 1 · 3 → job 3 · total 2 + 6 + 1 = 9 hours"
 
-N069f · And if the lines are fewer than the officers? Take the smallest number that no line covers. Subtract it from all the uncovered numbers, add it where two lines cross, and try the lines again.
+N069f · And if the lines are fewer than the officers? Take the smallest number that no line covers. Subtract that smallest uncovered number from every uncovered cell, add it wherever two lines cross, leave single-line cells unchanged, and draw the lines again.
 
 
 > 1 C: "Lines fewer than n: smallest uncovered number → subtract from uncovered, add at crossings, repeat"
@@ -321,7 +321,7 @@ N069g · Three exam rules on this from past papers: first, the table must be squ
 
 > 1 C: "Square table (else dummy of zeros) · one officer, one job · profits: largest − each number first"
 
-N070 · Now a new bank, and five questions.
+N070 · That wraps up our graphical method and the assignment problem — now let us test all of our linear programming steps at a new bank with five exam-style questions.
 
 > 1 S: "Capstone Case Study: Kshipra Bank, Ujjain."
 
@@ -355,13 +355,13 @@ N077 · Plug X equals twenty into X plus two Y equals eighty: eighty minus twent
 
 N078 · Question three: compute total contribution Z equals sixty X plus forty five Y at all feasible corners — zero comma zero, forty comma zero, twenty comma thirty, and zero comma forty — and tell Devendra the highest earning mix.
 
-> 1 C: "Case Q3: Evaluate Z = 60x + 45y at (0,0), (40,0), (20,30), (0,40)" · H: 25 s
+> 1 C: "Case Q3: Evaluate Z = 60x + 45y at (0,0), (40,0), (20,30), (0,40)" · H: 35 s
 
 N079 · Let us check every corner. Zero comma zero earns zero. Forty comma zero earns sixty times forty, which is two thousand four hundred thousand, or twenty four lakh rupees. Zero comma forty earns forty five times forty, which is one thousand eight hundred thousand, or eighteen lakh rupees.
 
 > 1 B: "Q3 Table: (0,0) -> 0 | (40,0) -> 2,400 | (0,40) -> 1,800."
 
-N080 · At twenty comma thirty: press sixty times twenty to get one thousand two hundred. Press forty five times thirty to get one thousand three hundred fifty. Add one thousand two hundred plus one thousand three hundred fifty, equals two thousand five hundred fifty thousand, or twenty five point five lakh rupees.
+N080 · At twenty comma thirty: press sixty times twenty to get one thousand two hundred. Press forty five times thirty to get one thousand three hundred fifty. Add one thousand two hundred plus one thousand three hundred fifty to get two thousand five hundred fifty — in thousand rupees, that is twenty five point five lakh rupees.
 
 > 1 B: "Q3 Optimal: (20, 30) -> 60 × 20 = 1,200; 45 × 30 = 1,350; Total = 2,550 (₹25.50 lakh)."
 
