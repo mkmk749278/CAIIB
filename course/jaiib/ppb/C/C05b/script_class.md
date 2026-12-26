@@ -1,6 +1,6 @@
 # C05b · "A Birthday Card with Money in It" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C05 (prepaid instruments, internet and mobile banking)
+- Status: **c1.4 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 8.5 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C3.4, C3.6 (PPIs, internet banking, digital banking channels).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Vidya (student), her grandfather Shekharappa. Case: Banas Commercial Bank, Nathdwara: Gurpreet, Champalal, Sundari.
@@ -70,7 +70,7 @@ N014 · For a small wallet it is. It is called a small P-P-I.
 
 > 1 C: "SMALL PPI: minimum details"
 
-N015 · She may put in ten thousand rupees in a month, and one lakh twenty thousand in a year.
+N015 · She may put in ten thousand rupees in a month, and one lakh twenty thousand in a financial year.
 
 > 1 C: "Load: max Rs 10,000 a MONTH · Rs 1,20,000 a financial YEAR"
 
@@ -112,7 +112,7 @@ N024 · No. Other companies may too.
 
 ## The big wallet
 
-N025 · That is why our manager Gowri says, show your papers now, and the problem is solved. With them your small wallet becomes a full-K-Y-C one.
+N025 · And the twenty-four months of the small one? Do not wait for them, says our manager Gowri, show your papers now. With them your small wallet becomes a full-K-Y-C one.
 
 > 1 C: "FULL-KYC PPI"
 
@@ -142,7 +142,7 @@ N031 · Now let us move from wallets to banking on a computer or phone. Shekhara
 
 > 1 C: "INTERNET BANKING: through a web BROWSER"
 
-N032 · If Vidya does the same in the app on her phone, it is mobile banking. It also works with a code from a simple phone, or by S-M-S.
+N032 · If Vidya does the same in the app on her phone, it is mobile banking. It also works with a short code on a basic phone, or by S-M-S.
 
 > 1 C: "MOBILE BANKING: APP, USSD code, SMS"
 
@@ -192,7 +192,7 @@ N043 · For a payment there must be two-factor authentication, two proofs of two
 
 > 1 C: "TWO FACTORS: something you KNOW (password, PIN) · HAVE (phone, card) · ARE (fingerprint, face)"
 
-N044 · And if no card is held to a machine, one of the two must be dynamic. It is made fresh, for this payment only.
+N044 · And if no card is swiped or tapped at a machine, one of the two must be dynamic. It is made fresh, for this payment only.
 
 > 1 C: "One factor DYNAMIC, new for each payment (since 1 April 2026)"
 
@@ -208,7 +208,7 @@ N047 · And if he falls asleep in front of it, the bank logs him out by itself a
 
 > 1 C: "Automatic LOG-OUT after inactivity"
 
-N048 · She types her password, and after that her PIN. Are those two proofs of two kinds?
+N048 · Vidya types her password, and after that her PIN. Are those two proofs of two kinds?
 
 > 1 C: "Password + PIN → two different factors?" · H: 7 s
 
@@ -300,7 +300,7 @@ N068 · The one in the browser.
 
 N069 · Only crumbs are left. Before we wrap up, three quick recap questions. One. Three kinds of prepaid money, and their limits?
 
-> 1 C: "Memory 1: three PPIs, limits?" · H: 9 s
+> 1 C: "Memory 1: three PPIs, limits?" · H: 12 s
 
 N070 · Gift, ten thousand. Small, ten thousand. Full, two lakh. Second. What is not on a bank's website?
 
@@ -322,6 +322,6 @@ N074 · Then her phone buzzes. Four thousand rupees debited, at a shop in Surat.
 
 > 1 C: "Homework: money gone, customer did nothing → who bears the loss?"
 
-N075 · Nobody eats now. Gowri has already taken the receiver off the hook.
+N075 · Nobody eats now. Gowri has already picked up the phone.
 
 > 1 C: "Next: when money goes wrong"

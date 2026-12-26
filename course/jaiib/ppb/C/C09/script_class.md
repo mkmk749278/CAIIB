@@ -1,6 +1,6 @@
 # C09 · "What the Bank Knows about Puttamma" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of C09 (data warehouse, ETL, data mart, data lake, data mining)
+- Status: **c1.4 LOCKED (26 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1.5 (data warehousing, data mining, OLTP and OLAP).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Puttamma (flour mill). Case: Teesta Commercial Bank, Rangpo: Pema, Bimala, Passang.
@@ -28,7 +28,7 @@ N004 · Our manager Gowri has a question for the core banking system. Did our cu
 
 > 1 C: "One system for both → slow"
 
-N005 · The machine has two kinds of work, and they do not like each other.
+N005 · The bank's computer system has two kinds of work, and they disturb each other.
 
 > 1 C: "Two kinds of processing"
 
@@ -86,7 +86,7 @@ N018 · And what is in there, stays in there. Nobody writes over it. It is non-v
 
 > 1 C: "4. NON-VOLATILE: not changed, not overwritten"
 
-N019 · Volatile means that it disappears easily, like petrol from an open can. So if they offer you volatile, that is the wrong one.
+N019 · Volatile means that it disappears easily, like petrol from an open can. So a warehouse is the opposite of that.
 
 > 1 C: "VOLATILE ✗"
 
@@ -140,7 +140,7 @@ N031 · In the second one, transform.
 
 > 1 C: "Transform"
 
-N032 · E-T-L brings the data in, and O-L-A-P asks questions of it. Which of the two comes first?
+N032 · E-T-L brings the data in, and O-L-A-P puts questions to it. Which of the two comes first?
 
 > 1 C: "ETL or OLAP first?" · H: 4 s
 
@@ -170,7 +170,7 @@ N038 · So a warehouse is clean and sorted. A mart is one small corner of it. An
 
 > 1 C: "WAREHOUSE clean, whole bank · MART one department · LAKE raw, everything"
 
-N039 · Where do you look? The treasury wants only its own figures. Another department wants recorded calls and photos.
+N039 · The treasury wants only its own figures. Another department wants recorded calls and photos. Which of the two goes to a data mart, and which to the data lake?
 
 > 1 C: "Only treasury figures · calls and photos → where?" · H: 8 s
 
@@ -180,7 +180,7 @@ N040 · The first one in a data mart, the second one in the data lake.
 
 ## Digging for gold
 
-N041 · Now we have the data, clean in the warehouse and raw in the lake. But a full store is not yet clever. Somebody must find something in it.
+N041 · Now we have the data, clean in the warehouse and raw in the lake. But a full store alone is not enough. Somebody must find something useful in it. Somebody must find something in it.
 
 > 1 C: "Data ≠ knowledge"
 
@@ -222,7 +222,7 @@ N050 · Data mining.
 
 ## Can we trust it?
 
-N051 · All this digging helps only if the numbers are true. What if somebody in the data centre changes one zero? Then a good customer looks like a bad one, and the bank decides wrongly.
+N051 · All this digging helps only if the numbers are true. What if somebody in the data centre changes one zero? Then a good customer looks like a bad one, and the bank makes the wrong decision.
 
 > 1 C: "Wrong data → wrong decisions"
 
@@ -248,11 +248,11 @@ N056 · Now some practice, up in the mountains. In Rangpo, where the lorries wai
 
 > 1 C: "Case: Teesta Commercial Bank, Rangpo · Pema"
 
-N057 · Bimala, her senior, wants to ask the core banking itself how loans have grown in the last fifteen years. What does Pema propose?
+N057 · Bimala, her senior, wants to ask the core banking system itself how loans have grown in the last fifteen years. What does Pema propose?
 
 > 1 C: "Q1. 15-year question → where to ask?" · H: 6 s
 
-N058 · To ask the data warehouse. Otherwise the counters stand still.
+N058 · To ask the data warehouse. Otherwise the counters freeze again.
 
 > 1 C: "Warehouse (OLAP)"
 
@@ -276,7 +276,7 @@ N063 · And somebody proposes to delete everything in the warehouse that is olde
 
 > 1 C: "Q4. Delete old data → against which property?" · H: 7 s
 
-N064 · Non-volatile, it should stay.
+N064 · Non-volatile. Nothing that is stored there is deleted or written over.
 
 > 1 C: "Non-volatile"
 
