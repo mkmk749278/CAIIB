@@ -98,4 +98,9 @@ J = {f'j{i}': job(T + i) for i in range(4)}; J['v'] = job(T + 9, slug='STAGE_B01
 pool.decide(J, s, T + 20); ok('a Gemini silent for hours keeps one job as a test, and no video', [k for k in s['held'] if s['held'][k]['g'] == '2'], ['j0'])
 ok('the video goes to the one that saves', s['held']['v']['g'], '1')
 J['j0']['answered'] = T + 60; J.update({f'n{i}': job(T + 61 + i) for i in range(6)}); pool.decide(J, s, T + 70); ok('after its next answer it gets a full list again', sum(h['g'] == '2' for h in s['held'].values()) > 1, True)
+s = state('1', '2'); J = {'a': job(T, slug='BRBL_LISTEN_D01', repo='CAIIB'), 'b': job(T, slug='BRBL_LISTEN_D01b', repo='CAIIB')}; F = lambda i, name, t: dict(ID=i, Name=name, t=t)
+B = [F('1', 'from_gemini_BRBL_LISTEN_D01_r3.md.docx', T + 9), F('2', 'from_gemini_BRBL_LISTEN_D01_r2.md', T - 9), F('3', 'notes.md', T + 9)]
+ok('an answer in its own folder is collected once, for the right class', [x[1] for x in pool.pickup(s, J, {'2': B})], ['1']); ok('not twice', pool.pickup(s, J, {'2': B}), [])
+pool.CFG['hold'] = 4; J['v'] = job(T, slug='STAGE_B02'); s['held'] = {}; pool.decide(J, s, T + 9); ok('no video for the one with its own folder', s['held']['v']['g'], '1')
+pool.pickup(s, J, {'2': None}); ok('folder not shared yet: nothing changes', s['geminis']['2']['box'], False)
 print(f'pool: {n} cases PASS')
