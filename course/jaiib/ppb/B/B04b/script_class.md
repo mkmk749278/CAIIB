@@ -1,6 +1,6 @@
 # B04b · "Too Big for One Bank" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B04 (large exposures, capital market exposure, directors, capital adequacy)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 8.5 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B3.2 (credit management: exposure norms, capital).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Mrs D'Souza (steel mill). Case: Koyna Commercial Bank, Patan: Nikita, Deccan Rail group, Mr Oak, Farzana.
@@ -56,7 +56,7 @@ N011 · In old books you find fifteen per cent for one, and forty for a group. T
 
 > 1 C: "Old: 15 % single, 40 % group, of Tier 1 + Tier 2 → superseded"
 
-N012 · Now a sum from the paper. A bank has a capital of one thousand crore, and one customer already has three hundred. How much is too much?
+N012 · Now a sum from the paper. A bank has a core capital of one thousand crore, and one customer already has three hundred. How much is over the limit?
 
 > 1 C: "Capital Rs 1,000 crore · one borrower has Rs 300 crore → over by?" · H: 10 s
 
@@ -130,7 +130,7 @@ N028 · All of it together is the risk-weighted assets.
 
 > 1 C: "RISK-WEIGHTED ASSETS (RWA)"
 
-N029 · Then we take the bank's own capital, and we divide it by that. This is the C-R-A-R, the capital ratio.
+N029 · Then we take the bank's own capital, and we divide it by those risk-weighted assets. This is the C-R-A-R, the Capital to Risk-Weighted Assets Ratio.
 
 > 1 C: "CRAR = (TIER 1 + TIER 2) ÷ RWA × 100"
 
@@ -146,7 +146,7 @@ N032 · How much must it be? The world says eight. RBI is stricter and says nine
 
 > 1 C: "World (Basel): 8 % · India: 9 %"
 
-N033 · Of these nine, at least seven are tier one, and of the seven, five and a half are the very best, equity.
+N033 · Of these nine, at least seven must be tier one, and of that seven, five and a half must be the very best capital, equity.
 
 > 1 C: "Tier 1 at least 7 % · of it COMMON EQUITY (CET1) at least 5.5 % · Tier 2 up to 2 %"
 
@@ -214,7 +214,7 @@ N048 · Twenty-five per cent.
 
 > 1 C: "25 % of Tier 1"
 
-N049 · Two. A: Tier one. B: Tier one and Tier two. C: deposits. On what is the limit measured?
+N049 · Two. A: Tier one. B: Tier one and Tier two. C: deposits. On what is the borrower exposure limit measured?
 
 > 1 C: "2. Limit measured on: A Tier 1 · B Tier 1 + 2 · C deposits" · H: 6 s
 
@@ -260,7 +260,7 @@ N059 · The bank's own capital, divided by its risk-weighted assets. Third. How 
 
 > 1 C: "(T1 + T2) ÷ RWA · Memory 3: CET1 with buffer?" · H: 5 s
 
-N060 · Eight per cent. And the last. From when do we call an exposure large?
+N060 · Eight per cent. And the last. From what percentage of core capital do we call an exposure large?
 
 > 1 C: "8 % · Memory 4: large exposure from?" · H: 5 s
 
