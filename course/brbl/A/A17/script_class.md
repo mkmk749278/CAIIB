@@ -1,6 +1,6 @@
 # A17 · "Somebody Has to Close It: Moratorium and Winding Up" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/8.5/8.5/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 8.5 / 8.5 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: A4.10 (part 1) — Suspension of business and winding up of banking companies.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); Mubina's first job; see `story_A.md`. Case: Talacauvery Commercial Bank, Madikeri (Kusuma, Poovaiah).
@@ -32,7 +32,7 @@ N005 · To which High Court? The one of the state in which the bank has its regi
 N006 · The judge asks one thing first. What does the RBI say? The bank should bring a report of the RBI with it, that it can pay its debts if it gets time.
 > 2 C: "Application with an RBI REPORT: the bank can pay if given time"
 
-N007 · If it doesn't have the report yet, he may help all the same, and ask for the report afterwards. And he can send somebody to take everything into his hands meanwhile, a special officer.
+N007 · If it doesn't have the report yet, the judge may still grant relief and call for the report afterwards. And he can appoint a special officer to take charge of the bank's assets in the meantime.
 > 2 C: "Without report: relief possible for good reasons, then the court CALLS for it · may appoint a SPECIAL OFFICER"
 
 N008 · And for how long? You know this number from the last class. Six months, all together.
@@ -74,10 +74,10 @@ N018 · And sometimes it may. If the bank doesn't have the minimum capital. If i
 N019 · A question had the first three of these, and below them, any of the above. You can tick that calmly.
 > 3 C: "s. 11 failure · s. 22 · deposits prohibited → 'ANY OF THE ABOVE' ✓"
 
-N020 · May the judge stop it again half way? Only if it is certain that every depositor gets everything.
+N020 · May the judge stay the winding up midway? Only if it is certain that every depositor will be paid in full.
 > 3 C: "STAY of winding up: only if depositors can be paid IN FULL"
 
-N021 · With finance companies it looks similar. There the RBI can go to the court too. Their clock runs for five working days, and it stands in the RBI Act.
+N021 · With finance companies it looks similar. There the RBI can go to the court too. Their clock runs for five working days, and that rule is in the RBI Act.
 > 3 C: "NBFC: s. 45MC, RBI ACT: RBI petition · demand not met in 5 working days + RBI certificate"
 
 N022 · In Sakleshpur there is no office of the RBI. A customer asks for his money on Monday morning. When is the clock over? And would it be faster in Bengaluru?
@@ -110,7 +110,7 @@ N029 · But before that, he writes letters. Within fifteen days, to everybody wi
 N030 · And if somebody misses it? Then he loses his place in the first row, and his claim becomes an ordinary debt. He loses his place, but not his money.
 > 4 C: "Late PREFERENTIAL claim → treated as an ORDINARY debt (✗ lost)"
 
-N031 · And if somebody has a house as security and does not say what it is worth, then the liquidator says it. And that holds.
+N031 · And if a creditor holds a house as security and does not value it, the liquidator fixes the value, and that valuation binds him.
 > 4 C: "Late SECURED creditor → liquidator values the security, BINDING"
 
 N032 · And the thousands of small depositors, must they write letters too? No. What stands in the books of the bank for them counts as proved. Only if the liquidator doubts it must he show why.

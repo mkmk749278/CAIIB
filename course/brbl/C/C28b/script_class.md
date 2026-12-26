@@ -1,6 +1,6 @@
 # C28b · "The Postcard in the Button Tin" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/8/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 8 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C20.3, C20.4 — Limitation Act, 1963: computing the period, exclusions, fraud; acknowledgment and part payment; time-barred debts; easements.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri (she); Imran (he); Fathima, the bank's lawyer (she); Shivappa (he) and his uncle's postcard; see `story_C.md` and `C_status.md`.
@@ -24,7 +24,7 @@ N002 · A postcard with a few words can wake up a debt. But only if it came in t
 N003 · The loan was from July twenty twenty-two. When the uncle wrote the card, were the three years over yet?
 > 2 C: "Loan July 2022 · card 20 March 2024 → time over?" · H: 6 s
 
-N004 · No, they weren't over. And that's exactly the first condition. The second one, it's in writing. And the third, it's signed, by him or by somebody whom he has sent. Somebody sends a voice message, yes, I owe you sixty thousand. Is that enough?
+N004 · No, they weren't over. And that's exactly the first condition. The second one, it's in writing. And the third, it is signed by him or by his authorised agent. Somebody sends a voice message, yes, I owe you sixty thousand. Is that enough?
 > 2 C: "ACKNOWLEDGMENT, s. 18: 1 BEFORE the time is over · 2 IN WRITING · 3 SIGNED · voice message → ?" · H: 6 s
 
 N005 · No. Not in writing, not signed. But if all three fit, the clock begins again, from the day of the signature. So until when does Shivappa have now?
@@ -42,7 +42,7 @@ N008 · Yes. He only has to admit that he owes it. And if he'd written it to his
 N009 · That'd count too. And if the date's missing? May you ask his neighbour when he wrote it?
 > 2 C: "✓ · no DATE → oral evidence of the date?" · H: 5 s
 
-N010 · Yes, the when. But not what was in it. For that, you need the paper.
+N010 · Yes, you may prove when it was written, but not what was written in it. For that, you need the paper.
 > 2 C: "date ✓ · contents ✗"
 
 N011 · There's a second thing that starts the clock again. The uncle pays two thousand, in time. Is it enough that he presses it into Shivappa's hand?
@@ -96,7 +96,7 @@ N025 · The tenth of July.
 N026 · Next. Somebody went to the wrong court, honestly and carefully, and lost a year there. Does he get it back?
 > 3 C: "WRONG COURT, in good faith and with diligence → time excluded?" · H: 5 s
 
-N027 · Yes. The time during which a court had stopped him too. And if the debtor's abroad?
+N027 · Yes. The time during which a court stayed the case is excluded too. And if the debtor's abroad?
 > 3 C: "✓ s. 14 · ✓ STAY or INJUNCTION, s. 15 · debtor ABROAD → ?" · H: 4 s
 
 N028 · Also left out. That was a question with a man called Shastri. He owed ten lakh, and hid on an island for four years, on Androth. It's in Lakshadweep. Was the clock stopped?
@@ -108,7 +108,7 @@ N029 · No. The island belongs to India. So it was too late. In the same questio
 N030 · And if a law says, first you must send a notice and wait for two months? These two months are left out as well.
 > 3 C: "Statutory NOTICE, or a needed SANCTION: excluded"
 
-N031 · And a special law with a number of its own, does the rest of this Act count there too?
+N031 · And if a special law sets its own time limit, do the rest of the rules in this Act still apply?
 > 3 C: "SPECIAL LAW with its own period → ss. 4 to 24 apply?" · H: 6 s
 
 N032 · Yes, unless the special law expressly shuts it out.
@@ -237,7 +237,7 @@ N068 · The karta.
 N069 · Two boxes. In the first is what helps before the time's over, in the second what helps after it. What do you put in?
 > 7 C: "BEFORE: ? · AFTER: ?" · H: 18 s
 
-N070 · Before it, a signed admission, or a part paid in writing. Each time the clock begins again. After it, a signed promise under the Contract Act. And the bank's own hold on what it has in its hands.
+N070 · Before it, a signed admission, or a part paid in writing. Each time the clock begins again. After it, a signed promise under the Contract Act. And the bank's right of lien or set-off on what it already holds.
 > 7 M: "A NEW CLOCK: acknowledgment ( written, signed, in time ), part payment ( in writing ) · one joint borrower binds only himself, karta binds the family | LEFT OUT: first day · copy · wrong court · stay · abroad · notice | FRAUD: from discovery | TOO LATE: promise, Contract Act s. 25(3) · lien, set-off · LAND: right itself gone · easement 20 / 30 years"
 
 N071 · Next time somebody says, I know I still owe you something, ask nicely if he'd write it down.

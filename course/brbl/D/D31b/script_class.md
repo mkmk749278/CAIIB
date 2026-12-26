@@ -126,10 +126,10 @@ N033 · It goes on, from month to month. That's holding over.
 N034 · He'd like to build a brick wall inside. May he?
 > 5 C: "tenant builds something PERMANENT → allowed?" · H: 4 s
 
-N035 · Not without her.
+N035 · Not without her consent.
 > 5 C: "✗ needs the lessor's CONSENT"
 
-N036 · And does this whole chapter count for fields as well?
+N036 · And does this whole chapter apply to farm fields as well?
 > 5 C: "chapter on LEASES applies to FARM land?" · H: 4 s
 
 N037 · No, unless the State's said so.
@@ -144,7 +144,7 @@ N038 · Now to Raghu's letter. The hotel owes fifty thousand, without a security
 N039 · Actionable claim.
 > 6 C: "ACTIONABLE CLAIM ( section 3 )"
 
-N040 · What else is one? A fixed deposit receipt. The money from an insurance. Rent that's still owed. But a loan with a mortgage on it?
+N040 · What else is one? A fixed deposit receipt. The money due under an insurance policy. Rent that's still owed. But a loan with a mortgage on it?
 > 6 C: "✓ BOOK DEBTS · FIXED DEPOSIT · INSURANCE money · loan with a MORTGAGE?" · H: 4 s
 
 N041 · No. Only unsecured ones.
@@ -195,7 +195,7 @@ N054 · Now a sum. The hotel owes fifty thousand. But Tengina owed the hotel eig
 N055 · Forty-two thousand. He gets the debt just as it was, with everything that hangs on it.
 > 7 B: "₹42,000 · buyer takes it with all EQUITIES ( section 132 )"
 
-N056 · The dealer paid forty-five for it. Does Raghu answer for it that the hotel can pay?
+N056 · The dealer paid forty-five for it. Does Raghu guarantee that the hotel is able to pay?
 > 7 C: "seller answers that the DEBTOR can pay?" · H: 4 s
 
 N057 · Only if he promised it, and only for the day of the sale.

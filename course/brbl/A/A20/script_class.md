@@ -1,6 +1,6 @@
 # A20 · "Whose Are We, Really? Regional Rural Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7.5/8.5/8.5; r2 Gemini 4 8.5/8.5/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8.5 / 8.5 / 9 / 9 · Gemini 5 r4: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: A5.2 — Regional Rural Banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); a visitor from a Grameen Bank; see `story_A.md`. Case: Sonda Grameen Bank, Sirsi side (Lakshmi Hegde, Moinuddin), sponsor Netrani Commercial Bank.
@@ -47,7 +47,7 @@ N009 · Now to the three letters. Whoever wants to found such a bank needs a big
 N010 · Not the RBI, and not the State. And because an Act made it, it is a statutory body, and not a company.
 > 3 C: "✗ RBI ✗ State Government · body corporate under a SPECIAL ACT (✗ company)"
 
-N011 · And the licence? Here two questions from old papers pull in different directions. Section twenty-two, the licensing section of the Banking Regulation Act, doesn't apply to these banks. They live from the notice in the Gazette.
+N011 · And the licence? Here two questions from old papers pull in different directions. Section twenty-two, the licensing section of the Banking Regulation Act, doesn't apply to these banks. They draw their authority directly from the Gazette notification.
 > 3 C: "s. 22 licence does NOT apply to RRBs (s. 51 BR Act) → the GAZETTE notification establishes them"
 
 N012 · But if a question only wants to know who gives licences to banks, and the choices are the sponsor bank, NABARD and the RBI, then tick the RBI, as the old answer key does. Never the sponsor.
@@ -56,7 +56,7 @@ N012 · But if a question only wants to know who gives licences to banks, and th
 N013 · And who gives the money? Of every hundred rupees of capital, the Central Government gives fifty. The sponsor bank thirty-five. The State Government fifteen.
 > 3 C: "CAPITAL: CENTRAL GOVERNMENT 50% · SPONSOR BANK 35% · STATE GOVERNMENT 15%"
 
-N014 · You can keep it like this. The Centre has half. Then the sponsor bank, because banks have money. And the State takes the small rest. The RBI and NABARD have nothing in it.
+N014 · You can keep it like this. The Centre has half. Then the sponsor bank, because banks have money. And the State takes the remaining small share. The RBI and NABARD have nothing in it.
 > 3 C: "50 : 35 : 15 · ✗ RBI ✗ NABARD are not shareholders"
 
 N015 · In a Union territory there is no State. There the Central Government takes its place.
@@ -83,7 +83,7 @@ N020 · Thirty-five per cent of it. Forty-two crore.
 N021 · The authorised capital today is two thousand crore rupees, in shares of ten rupees, all fully paid. Before twenty fifteen it was five crore, and old books still print it.
 > 4 C: "AUTHORISED capital: ₹2,000 CRORE = 200 crore shares of ₹10 (old: ₹5 crore, before 2015)"
 
-N022 · And what is really issued must be at least one crore. The old number there was twenty-five lakh.
+N022 · And the issued capital must be at least one crore. The old number there was twenty-five lakh.
 > 4 C: "ISSUED capital: minimum ₹1 CRORE (old: ₹25 lakh)"
 
 N023 · Can it bring in outsiders? Yes, since twenty fifteen. But the Central Government and the sponsor bank together must never go below fifty-one per cent.
@@ -143,13 +143,13 @@ N037 · Something odd now. For income tax, a rural bank counts as a cooperative 
 N038 · Its books are closed on the thirty-first of March. Within three months the shareholders get the papers, and the RBI can give three months more. The Central Government must agree to the auditors.
 > 7 C: "Books: 31 MARCH · reports to shareholders in 3 MONTHS (RBI: + up to 3) · auditors with Central Government's approval"
 
-N039 · And can such a bank be closed? Only by an order of the Central Government, as with the State Bank. Or it is put together with another one.
+N039 · And can such a bank be closed? Only by an order of the Central Government, as with the State Bank. Or it is joined with another rural bank.
 > 7 C: "LIQUIDATION: only by order of CENTRAL GOVERNMENT · AMALGAMATION: by Central Government after consulting NABARD, State, sponsor"
 
 N040 · That has happened a lot. One state, one rural bank, was the idea. On the first of May twenty twenty-five, twenty-six banks were merged into eleven. Before that there were forty-three. And now there are twenty-eight.
 > 7 C: "'One State, One RRB': 1 MAY 2025: 26 RRBs merged · 43 → 28"
 
-N041 · And if a clerk doesn't want to come along to the new bank? He has three months to say it in writing.
+N041 · And if a clerk does not want to move to the new bank? He has three months to state it in writing.
 > 7 C: "Employee opts out: written notice within 3 MONTHS"
 
 N042 · How many are there today? And for the tax office, a rural bank is what?

@@ -1,6 +1,6 @@
 # C28 · "A Debt Goes to Sleep" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C20.1, C20.2 — Limitation Act, 1963: meaning, bar of limitation, court closed, sufficient cause, legal disability, trustees.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he) and his uncle's slip; see `story_C.md` and `C_status.md`.
@@ -45,7 +45,7 @@ N009 · Is the debt gone then? No. He still owes the sixty thousand. Only one th
 N010 · The way through the court. The remedy, it's called. What you can still do with a sleeping debt comes next time.
 > 2 C: "bars the REMEDY, not the RIGHT"
 
-N011 · The Limitation Act of nineteen sixty-three counts in the whole of India. In old books it says, except Jammu and Kashmir. And today?
+N011 · The Limitation Act of nineteen sixty-three applies across the whole of India. In old books it says, except Jammu and Kashmir. And today?
 > 2 C: "Old: 'except Jammu and Kashmir' → today ?" · H: 4 s
 
 N012 · There too, since the thirty-first of October twenty nineteen.
@@ -93,7 +93,7 @@ N023 · And if the last day's a Sunday? The court's closed. Is it over?
 N024 · No. You can come on the day when it opens again. It also counts as closed if it was open only until noon.
 > 4 C: "✓ s. 4: on the day it REOPENS · closed for part of the day = closed"
 
-N025 · But this only helps for the way to the court, not for a signature that you still wanted to get.
+N025 · But this extension applies only to filing in court, not to getting a document signed outside court.
 > 4 C: "✗ does not extend time for an ACKNOWLEDGMENT"
 
 N026 · Somebody comes ten days too late, because he was in hospital. The court may forgive that, if there's sufficient cause. But not for everything. An appeal, an application, a suit. For which one never?
@@ -117,7 +117,7 @@ N030 · Lakshmi's father has died. She's eight years old, and somebody owes her 
 N031 · It waits until she's of age. The same goes for somebody who's insane. And even for a child who isn't born yet.
 > 5 C: "✗ s. 6 LEGAL DISABILITY: MINOR ( also in the womb ), INSANE, IDIOT"
 
-N032 · And after that, the clock isn't kind for ever. From the day when it's over, she gets three years at most.
+N032 · And after that, the clock isn't kind for ever. From the day her disability ends, she gets three years at most.
 > 5 C: "After the disability ends: at most 3 YEARS, s. 8"
 
 N033 · Now a sum. A claim runs for twelve years. She's eight when it begins. At what age would the twelve years be over?
@@ -210,7 +210,7 @@ N059 · Two. Against a girl of ten to whom somebody owes something. Running?
 N060 · Waiting.
 > 7 C: "WAITS"
 
-N061 · Three. The creditor falls ill in the head after a year. Running?
+N061 · Three. The creditor becomes mentally ill after a year. Running?
 > 7 C: "Q3. Insane AFTER a year → ?" · H: 5 s
 
 N062 · It keeps running.

@@ -1,6 +1,6 @@
 # A21 · "Can One Sell Half of Delhi? Public Sector Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/8/9/9; r2 Gemini 2 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r2: 8.5 / 8.5 / 9 / 9 · Gemini 5 r4: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: A5.3, A5.4, A5.5 — Nationalised banks; how the Banking Regulation Act applies to them; disinvestment of the Government's shares.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, the cousin's letter); see `story_A.md`. Case: Gersoppa National Bank, Honnavar (illustrative public sector bank; Indumati, Ravindra).
@@ -35,7 +35,7 @@ N006 · The law calls such a bank by a clumsy name, a corresponding new bank. It
 N007 · Its authorised capital may go up to three thousand crore. At the State Bank it was five thousand, and at a rural bank two thousand. And who may close it? Again only the Central Government.
 > 2 C: "Authorised capital: ₹3,000 CRORE (SBI ₹5,000 crore) · liquidation only by CENTRAL GOVERNMENT"
 
-N008 · And for votes there is the same wall, ten per cent, except for the Government. Until twenty thirteen, it was only one per cent.
+N008 · And on voting rights there is the same cap, ten per cent, except for the Government. Until twenty thirteen, it was only one per cent.
 > 2 C: "Voting cap: 10%, Central Government exempt (old: 1%, before 2013)"
 
 N009 · How many banks came in nineteen sixty-nine, how many in nineteen eighty? And what were the two lines?
@@ -47,7 +47,7 @@ N010 · Fourteen, with fifty crore. And six, with two hundred.
 
 ## Who sits there, and who said yes?
 
-N011 · At the table are first the people who really run it, all day long. The whole-time directors, that is the managing director and the executive directors, at most four. An old book says two.
+N011 · First at the Board table are the people who run the bank day to day. The whole-time directors, that is the managing director and the executive directors, at most four. An old book says two.
 > 3 C: "BOARD: WHOLE-TIME DIRECTORS: maximum 4 (old: 2, before 2006)"
 
 N012 · How does one become such a director? An office looks for good people and tests them, the F-S-I-B, the Financial Services Institutions Bureau. Then the RBI is asked. And the final yes comes from the Appointments Committee of the Cabinet, the A-C-C.
@@ -80,7 +80,7 @@ N020 · Two. And fifteen.
 
 ## The same as across the road
 
-N021 · Much is as at the State Bank. So only three things, the auditors, the dividends, and a Board that fails. The bank itself decides now what the auditors are paid. But the RBI must approve them first.
+N021 · Much is as at the State Bank. So only three things, the auditors, the dividends, and a Board that fails. The bank itself decides now what the auditors are paid. But the RBI must approve the auditors first.
 > 4 C: "AUDITORS: RBI's prior approval · pay fixed by the BANK (since 2025)"
 
 N022 · Then dividends that nobody collects. For these there are three clocks, one after the other. First, thirty days to collect it.
@@ -95,7 +95,7 @@ N024 · And if the Board fails, the Government can supersede it, on the advice o
 N025 · And for income tax? The rural bank was a cooperative there, you remember. A nationalised bank counts as an Indian company.
 > 4 C: "INCOME TAX: nationalised bank = deemed INDIAN COMPANY · RRB = deemed co-operative society"
 
-N026 · And once more, the pair of powers. Here it isn't called rules, but a scheme.
+N026 · And once more, two kinds of law-making. Only here the first one isn't called rules, but a scheme.
 > 4 C: "SCHEME: CENTRAL GOVERNMENT (s. 9) · REGULATIONS: BOARD (s. 19) · both laid before Parliament, 30 days"
 
 
@@ -146,7 +146,7 @@ N039 · And with two hundred crore? Six hundred of twelve hundred is fifty per c
 N040 · So how far may it go? Six hundred must be fifty-one per cent. Six hundred divided by fifty-one, times a hundred, is about one thousand one hundred and seventy-six, the new total. So a hundred and seventy-six crore of new shares, and not more.
 > 6 B: "600 ÷ 0.51 = 1,176.47 → new shares up to about ₹176 crore"
 
-N041 · And if it wants to make its capital smaller? Then three times as many votes must be for it as against it. And below twenty-five per cent of the old capital it may never fall.
+N041 · And if the bank wants to reduce its capital? Then three times as many votes must be in favour as against. And below twenty-five per cent of the old capital it may never fall.
 > 6 C: "REDUCE capital: votes FOR at least 3 TIMES votes against · never below 25% of the capital of 1995"
 
 N042 · The Government holds seven hundred crore of eight hundred in equity. Below which percentage may its share not go? And how much of this bank may foreigners hold at the most?

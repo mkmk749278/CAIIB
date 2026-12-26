@@ -1,6 +1,6 @@
 # C27b · "One Door Higher" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: C19.6, C19.7, C19.10, C19.11 (steps 4 to 6) — appeals, 50 per cent deposit, review, transfer, disobedience, mediation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Huliyappa, a tea seller, bought a pressure cooker for ₹4,000 for his stall; it burst and burnt his arm; an advertisement had said it never bursts; see `story_C.md` and `C_status.md`.
@@ -15,7 +15,7 @@
 N001 · We don't agree. The factory's letter has a gold edge. Huliyappa asks, does that mean it'll start all over again? Do I have to wait for another year? Imran shakes his head. If they want to go one door higher, they first have to put something on the table. You know that by now, from the lift in Bengaluru.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · How many days, how much money, and up to which door? The number of days for the first step isn't the same as for the others. Exactly this difference has been asked six times. Then, what if they simply don't pay? And can one get along without all this too?
+N002 · How many days, how much money, and up to which door? The number of days for the first step isn't the same as for the others. Exactly this difference has been asked six times. Then, what if they simply don't pay? And is there a way to settle without going through appeals at all?
 > 1 C: "APPEALS: ? days, ? % · DISOBEDIENCE · MEDIATION"
 
 
@@ -51,7 +51,7 @@ N012 · If they come later, is it over? Not quite. If there's a good reason, the
 N013 · And can one take a case up all the steps, simply because one doesn't like the result? A second appeal, to the National Commission, needs something special. A question of facts, or a question of law?
 > 2 C: "SECOND APPEAL to the NATIONAL COMMISSION only on a substantial question of ?" · H: 5 s
 
-N014 · Of law. And how long may the ones upstairs take? They should be finished ninety days after they've admitted the appeal.
+N014 · Of law. And how long may the appellate commission take? It should decide the appeal within ninety days of admitting it.
 > 3 C: "SUBSTANTIAL QUESTION OF LAW · appeal decided within 90 DAYS of admission"
 
 ## A mistake in writing
@@ -62,7 +62,7 @@ N016 · Sometimes there's only a slip in the order. Four thousand instead of for
 N017 · No. An appeal goes upstairs. A review stays in the same room.
 > 3 C: "REVIEW: same commission · APPEAL: one step higher"
 
-N018 · And if the one above sees that the one below did something against the law, it can have the files brought, even without an appeal. That's called revision. Both upper ones can do this. The district one can't. Why not?
+N018 · And if a higher commission sees that a lower commission acted against the law, it can call for the records even without an appeal. That's called revision. Both upper ones can do this. The district one can't. Why not?
 > 3 C: "REVISION: STATE and NATIONAL COMMISSION · not DISTRICT, because ?" · H: 6 s
 
 N019 · Because there's nobody below it.
@@ -74,7 +74,7 @@ N020 · And if a case is to move from one district to another? In the same State
 N021 · The National Commission.
 > 3 C: "NATIONAL COMMISSION"
 
-N022 · If the judges there are split, two against two, then they ask their President. In the State he has one month for it, in the national one, two. And an unfair term in a contract can be crossed out by both of these upper ones. The district one can't, you know that.
+N022 · If the judges there are split, two against two, then they ask their President. In the State Commission the President has one month to decide the split, and in the National Commission, two months. And an unfair term in a contract can be crossed out by both of these upper ones. The district one can't, you know that.
 > 3 C: "SPLIT bench: President's opinion in 1 MONTH ( STATE ), 2 MONTHS ( NATIONAL ) · unfair term declared VOID: STATE, NATIONAL"
 
 
@@ -110,7 +110,7 @@ N031 · No. Nobody can be forced into it.
 N032 · But if both say yes, a mediator comes, from a panel valid for five years. If he once worked for the factory, what does he have to do?
 > 5 C: "✗ · MEDIATOR on a panel for 5 YEARS · connected with one side → must ?" · H: 5 s
 
-N033 · Say so. And then he can be replaced. If they agree, they sign, and the mediator sends it to the commission. It makes an order out of it within seven days. Can one still appeal against that?
+N033 · Say so. And then he can be replaced. If they agree, they sign, and the mediator sends it to the commission. It passes a formal order recording the settlement within seven days. Can one still appeal against that?
 > 5 C: "DISCLOSE it · settlement signed → order in 7 DAYS · APPEAL?" · H: 5 s
 
 N034 · No. They wanted it that way themselves. And if they only agree about half of it? About the cooker yes, about the arm no?

@@ -1,6 +1,6 @@
 # B07 · "Cash, Not Profit: Before You Buy the Machine" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 8.5/9.5/9/9.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8.5 / 9.5 / 9 (r1); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r1: 8.5 / 9.5 / 9 / 9.5 · Gemini 3 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: B3.1, B3.2 — Capital investment decisions; investment proposals; project cash flows.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Antaragange Mills, Kolar (Asha, Mansoor).
@@ -84,7 +84,7 @@ N020 · The company. Investment appraisal.
 N021 · Nine crore for the machine. Then the lorry and the fitters, half a crore more. Does this belong to the price? Yes, everything until it runs. Nine and a half.
 > 4 B: "Machine 9.00 + freight, installation 0.50 = ₹9.50 crore"
 
-N022 · After five years somebody will pay half a crore for it. So it loses nine crore, in five years.
+N022 · After five years somebody will pay half a crore for it. So it depreciates by nine crore over five years.
 > 4 C: "SALVAGE VALUE = what it still brings at the end: ₹0.50 crore"
 
 N023 · And if you spread it evenly, that's one crore eighty lakh a year. The straight-line method.
@@ -102,19 +102,19 @@ N026 · Twelve by six, two lakh a year. And thirteen minus four is nine.
 
 ## The money that wasn't spent
 
-N027 · Now the most important sentence of today. Depreciation is a cost, but nobody gets any money. The machine was paid for in the first year. After that you only write.
+N027 · Now the most important sentence of today. Depreciation is a cost, but nobody gets any money. The machine was paid for in the first year. After that, depreciation is only a paper entry in the books.
 > 5 C: "DEPRECIATION = a NON-CASH cost"
 
 N028 · So profit isn't the same as money in the cash box. And for a project, only money counts.
 > 5 C: "✓ CASH FLOW AFTER TAX (CFAT) · ✗ accounting profit"
 
-N029 · Do it with the pumps. Eight crore more sales a year. Steel, wages and power, four crore sixty. Three crore forty are left.
+N029 · Do it with the pumps. Eight crore more sales a year. Steel, wages and power, four crore sixty. Three crore forty lakh is left.
 > 5 B: "8.00 − 4.60 = ₹3.40 crore"
 
 N030 · Minus one eighty depreciation, one sixty. A quarter of it is tax, forty lakh. So one crore twenty profit after tax.
 > 5 B: "3.40 − 1.80 = 1.60 · tax 25% = 0.40 · PAT = ₹1.20 crore"
 
-N031 · And now give back what never went out. One twenty, plus one eighty. Three crore.
+N031 · And now add back the depreciation that never actually left the cash box. One twenty, plus one eighty. Three crore.
 > 5 B: "CFAT = PAT + DEPRECIATION = 1.20 + 1.80 = ₹3.00 crore"
 
 N032 · So the books say one point two, and in the cash box there are three. This three is what we need.
@@ -177,10 +177,10 @@ N048 · But this half crore isn't eaten up. In the last year the store is emptie
 N049 · And the old machine is sold for half a crore. So the last year is richer. Three, plus half, plus half. Four crore.
 > 7 B: "TERMINAL YEAR: CFAT 3.00 + salvage 0.50 + working capital 0.50 = ₹4.00 crore"
 
-N050 · A small thorn with the salvage. It stands in the books with half a crore, and brings half a crore. No gain, no tax. But if it brings more, the tax office wants its part of the gain.
+N050 · One small catch with the salvage. In the books it is worth half a crore, and it sells for half a crore. No gain, no tax. But if it brings more, the tax office wants its part of the gain.
 > 7 C: "Net salvage = SALE PRICE − tax × (SALE PRICE − BOOK VALUE)"
 
-N051 · It brings ninety lakh, and stands in the books with fifty. Tax twenty-five per cent. What is left?
+N051 · Suppose it sells for ninety lakh, while its book value is fifty lakh. Tax twenty-five per cent. What is left?
 > 7 C: "Sold ₹90 L · book ₹50 L · tax 25% → net?" · H: 14 s
 
 N052 · Gain forty, tax ten. Eighty lakh.

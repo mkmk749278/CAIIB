@@ -23,7 +23,7 @@ N003 · Nineteen old questions ask just this. A customer pays, and says nothing 
 
 ## First the customer
 
-N004 · First comes Jacinta. If she says, this is for the scooter, it's for the scooter. The bank may take it or not, but if it takes it, then for that.
+N004 · First comes Jacinta. If she says, this is for the scooter, it's for the scooter. The bank may accept or refuse the payment, but if it accepts it, it must apply it to that loan.
 > 2 C: "1st, s. 59: the DEBTOR says which debt → creditor who accepts MUST apply it there"
 
 N005 · And if she says nothing, but lays down exactly the amount that's due on the scooter?
@@ -131,7 +131,7 @@ N035 · No.
 N036 · And the fixed deposit receipt? Somebody brings his own F-D receipt, and wants a loan on it from the same bank. Is that a pledge?
 > 5 C: "Loan against our own bank's FIXED DEPOSIT RECEIPT = pledge?" · H: 6 s
 
-N037 · No, and it's a favourite trap. A deposit isn't a thing. It's a debt that the bank owes him. The bank takes it by assignment, or it simply sets one off against the other.
+N037 · No, and it's a favourite trap. A deposit isn't a thing. It's a debt that the bank owes him. The bank takes the deposit by assignment, or exercises its right of set-off.
 > 5 C: "✗ not GOODS · ACTIONABLE CLAIM → ASSIGNMENT, LIEN, SET-OFF"
 
 
@@ -143,7 +143,7 @@ N038 · To transfer such a claim to somebody else is to assign it. Section one h
 N039 · No. In writing, and signed by the one who gives it.
 > 6 C: "WRITTEN instrument SIGNED by the transferor or his agent · ✗ oral"
 
-N040 · Whether he gets something for it doesn't matter. But one more step is missing. The hotel knows nothing yet. And if it now pays Lobo in good faith?
+N040 · Whether he's paid for it or not doesn't matter. But one more step is missing. The hotel knows nothing yet. And if it now pays Lobo in good faith?
 > 6 C: "Debtor not told, pays the OLD creditor → valid?" · H: 6 s
 
 N041 · Then it has paid, and is free. The bank can't ask the hotel for the money again. So the bank writes to the hotel at once.
@@ -167,7 +167,7 @@ N046 · But it gets nothing better than what Lobo had. The hotel says, ten thous
 N047 · Fifty thousand.
 > 6 B: "60,000 − 10,000 = ₹50,000"
 
-N048 · With a cheque it would have been different. A holder in due course gets it clean. Whoever takes a claim gets it with all its stains.
+N048 · With a cheque it would have been different. A holder in due course gets it clean. Whoever takes an assigned claim takes it subject to all existing defects and claims.
 > 6 C: "s. 132: subject to all LIABILITIES and EQUITIES at the date of transfer · contrast HOLDER IN DUE COURSE"
 
 
@@ -176,7 +176,7 @@ N048 · With a cheque it would have been different. A holder in due course gets 
 N049 · Life insurance too is given as security. But not by section one hundred thirty. It has its own rule in the Insurance Act. Which section?
 > 7 C: "LIFE INSURANCE POLICY → which law?"
 
-N050 · Section thirty-eight. And marine and fire policies are also outside.
+N050 · Section thirty-eight. And marine and fire insurance policies are also outside section one hundred thirty.
 > 7 C: "INSURANCE ACT, 1938, s. 38 · s. 130 does not apply to MARINE and FIRE policies"
 
 N051 · And then there's a policy with a curious name. A firm insures the life of its best man, because without him nothing works. The keyman policy. Who's the key man?

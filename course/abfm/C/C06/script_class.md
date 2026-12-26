@@ -1,6 +1,6 @@
 # C06 · "Four Rupees a Year" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 9 / 9 (r1), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 9 / 9.5 / 9.5 / 9.5 · Gemini 3 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: C2.4, C2.5 — Dividend discount models: zero growth, constant growth, two-stage, H-model, three-stage; when they fit.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -51,7 +51,7 @@ N010 · Nazeer clears his throat. We pay more every year, he says. Six per cent 
 N011 · What one divides is always the dividend that comes next. Four rupees he has just paid. What comes next year?
 > 3 C: "Just paid 4 · growth 6% → next: 4 × 1.06 = ?" · H: 6 s
 
-N012 · Four twenty-four. And below the line, what one wants, less the growth. So what's one share worth?
+N012 · Four twenty-four. And in the denominator, the required return minus the growth rate. So what's one share worth?
 > 3 C: "4.24 ÷ ( 0.14 − 0.06 ) = ?" · H: 8 s
 
 N013 · Fifty-three rupees.
@@ -90,7 +90,7 @@ N023 · And if somebody promises you more growth than you want as return? Fiftee
 N024 · Below the line there's a minus, and the price is nonsense. For ever, that doesn't exist.
 > 3 C: "Required return MUST be greater than growth"
 
-N025 · And one more thing with which one can frighten Padmini. One divides by a very small number, only two per cent. Ten wanted, growth eight, and four rupees next year. And then somebody says, perhaps it's only seven and a half. What's the share worth before, and what after?
+N025 · And one more thing that frightens Padmini. One divides by a very small number, only two per cent. Ten wanted, growth eight, and four rupees next year. And then somebody says, perhaps it's only seven and a half. What's the share worth before, and what after?
 > 3 C: "4 ÷ ( 0.10 − 0.08 ) = ? · 4 ÷ ( 0.10 − 0.075 ) = ?" · H: 12 s
 
 N026 · Four by two per cent is two hundred. Four by two and a half, one hundred sixty. Half a per cent, and a fifth of the price is gone.
@@ -105,7 +105,7 @@ N027 · In the past two years Nazeer has bought shops, and the dividend may jump
 N028 · Twenty per cent of growth, and one wants only sixteen. Doesn't the model break here?
 > 4 C: "20% > 16% → model breaks?" · H: 6 s
 
-N029 · No. Two years aren't for ever. Only the last growth must stay below.
+N029 · No. Two years is not forever. Only the last growth must stay below.
 > 4 C: "Only the STABLE growth must be < required return"
 
 N030 · Step one, the two dividends. How much are they?
@@ -144,7 +144,7 @@ N039 · More than thirty questions on this one alone. Half of them want only one
 N040 · In a straight line. Linearly.
 > 5 C: "LINEARLY"
 
-N041 · A cement firm grows less every year, by the same bit, and then steadily. This was asked four times. Which model?
+N041 · A cement firm's growth falls by the same bit every year, and then it stays steady. This was asked four times. Which model?
 > 5 C: "Cement firm: linear decline, then stable → ?" · H: 5 s
 
 N042 · The H-model.
@@ -180,7 +180,7 @@ N051 · H is five. Three fifteen, and three times five times fifteen per cent, t
 N052 · Whoever takes ten for H gets eighty-five. And that's among the options, I promise you.
 > 5 C: "✗ H = 10 → ₹85"
 
-N053 · One case asked for what the model takes for granted. The payout ratio stays the same all the time, and so does the return one wants. And the growth falls in a line. So does the model suit a firm that hardly pays a dividend?
+N053 · One case asked for what the model takes for granted. The payout ratio stays the same all the time, and so does the return one wants. And the growth rate falls in a straight line. So does the model suit a firm that hardly pays a dividend?
 > 5 C: "H-model assumes: constant PAYOUT · constant COST OF EQUITY · linear decline → fits firms with little or no dividend?" · H: 8 s
 
 N054 · No. Three statements were in the paper, and this was the wrong one.
@@ -213,7 +213,7 @@ N061 · That it has arrived. In the others, it's still running.
 
 ## For whom the coins are enough
 
-N062 · When does one count coins, and when does one count the pot? I name five people, and you say, coins or pot. First, someone with ten shares of Malnad. Coins or pot?
+N062 · When do you count the coins, the dividends, and when do you count the whole pot, the free cash? I name five people, and you say, coins or pot. First, someone with ten shares of Malnad. Coins or pot?
 > 7 C: "Minority shareholder → DIVIDENDS or FREE CASH?" · H: 5 s
 
 N063 · Coins. He can't change anything about the dividend.
@@ -327,7 +327,7 @@ N096 · The cost of equity.
 
 ## Three lines
 
-N097 · Lean back. No growth, steady growth, growth that brakes. What stands above the line each time, and what below?
+N097 · Lean back. No growth, steady growth, growth that brakes. What goes in the numerator each time, and what goes in the denominator?
 > 10 C: "Zero · constant · H-model → above? below?" · H: 16 s
 
 N098 · Without growth, the dividend by the return. With growth, the next dividend, by the return less growth. And when it brakes, one adds a second piece, the dividend times H times the difference.

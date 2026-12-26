@@ -54,7 +54,7 @@ N012 · And it lasts for five years after the merger. If there's no merger?
 N013 · Nothing at all. Not a cent from the box.
 > 2 C: "ZERO · no claim on the trust"
 
-N014 · The share stands at sixteen dollars. What does your ticket bring?
+N014 · The share stands at sixteen dollars. What is your warrant worth?
 > 2 B: "16 − 11.50 = ?" · H: 5 s
 
 N015 · Four dollars fifty. And if the share stands at nine?
@@ -102,7 +102,7 @@ N027 · And now you calculate why so many look sadly at such shares. In the box 
 N028 · Seven dollars sixty. And you paid ten.
 > 3 B: "190 ÷ 25 = 7.60"
 
-N029 · Now eighty percent of the public take their money. Four million shares stay, with forty million dollars. The ten million for the lawyers and banks stay the same, and so do the sponsor's five million shares. What's behind each share now?
+N029 · Now eighty percent of the public take their money. Four million shares stay, with forty million dollars. The ten million in fees stays the same, and so do the sponsor's five million shares. What's behind each share now?
 > 3 B: "80% redeem: ( 40 − 10 ) ÷ ( 4 + 5 ) = ?" · H: 16 s
 
 N030 · Three dollars thirty-three. Whoever stayed has a third of his money left behind his share.
@@ -141,10 +141,10 @@ N039 · Forward purchase, PIPE, non-redemption.
 
 ## Seven files
 
-N040 · Kabir lays the files in a row. In the first there's the contract with the bank. Price, fee, and the green shoe.
+N040 · Kabir lays the files in a row. In the first is the underwriting agreement with the bank, covering price, fee, and the green shoe.
 > 5 C: "1 UNDERWRITING AGREEMENT: unit price, fee ( 2% + 3.5% deferred ), green shoe"
 
-N041 · That's the thing I promised you. Many want shares, more than there are. Then the bank may give out up to fifteen percent more. The issue's a hundred lakh shares. How many more at most?
+N041 · That's the thing I promised you. When demand exceeds the shares on offer, the bank may issue up to fifteen percent more. The issue's a hundred lakh shares. How many more at most?
 > 5 B: "GREEN SHOE: 100 lakh shares × 15% = ?" · H: 5 s
 
 N042 · Fifteen lakh. And what for? If the price falls in the first days, the bank buys back and holds it up. In India for thirty days.
@@ -177,7 +177,7 @@ N050 · No. His wages are the cheap shares.
 N051 · And the seventh is the oldest, the birth paper. What the company's for, how long it's got, who may get his money back. You still know its name?
 > 5 C: "7 CHARTER: purpose, deadline, redemption, classes of shares = CERTIFICATE OF ?" · H: 4 s
 
-N052 · Incorporation. In the exam it's also called the charter.
+N052 · Certificate of incorporation. In the exam it's also called the charter.
 > 5 C: "CERTIFICATE OF INCORPORATION ( CHARTER ) · India: MEMORANDUM and ARTICLES"
 
 N053 · Eleven fifty. The locked box. The promise to vote yes. The green shoe. Which file for each?

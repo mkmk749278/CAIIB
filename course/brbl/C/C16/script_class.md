@@ -1,6 +1,6 @@
 # C16 · "What the Lift Costs" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/8/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 8 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: C14.2–C14.5 — appeal to the DRAT, time, deposit, after the DRAT, procedure, limitation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the tribunal ordered ₹4.32 crore; Shivappa does not appeal; he pays a quarter down and gets time (C17); his buyer Golden Grain Exports Private Limited, Bengaluru, owes him money and cannot pay (leads to C18); see `story_C.md` and `C_status.md`.
@@ -21,7 +21,7 @@ N002 · Whoever's not happy with an order can go one floor up. By when, with how
 
 ## Thirty
 
-N003 · Who may go up? The borrower, the guarantor, the bank, or anybody else whom the order hurts. And by when? In the printed Act there still stands forty-five. It was changed in twenty sixteen. To how many days?
+N003 · Who may go up? The borrower, the guarantor, the bank, or anybody else whom the order hurts. And by when? Older printed copies of the Act still say forty-five days, but it was changed in twenty sixteen. To how many days?
 > 2 C: "APPEAL to the DRAT within ? days ( old 45 )" · H: 6 s
 
 N004 · Thirty days. And from which day do you count, from the day on the order, or from the day you get the copy?
@@ -69,7 +69,7 @@ N016 · His thumb comes away from the button. Can they make it less for him? Yes
 N017 · Not below twenty-five per cent. How much would that be?
 > 3 C: "4.32 × 25% = ? crore" · H: 8 s
 
-N018 · One crore eight lakh. And nothing at all, that doesn't exist any more.
+N018 · One crore eight lakh. And nothing at all, a full waiver, that doesn't exist any more.
 > 3 B: "₹1.08 crore = the lowest possible · ✗ full waiver"
 
 N019 · In earlier times it was seventy-five per cent, and one could be let off the whole of it. If somebody puts that in front of you, what's wrong with it?
@@ -93,7 +93,7 @@ N024 · No. It's a deposit. It isn't the price of the lift.
 
 ## Upstairs, and above it
 
-N025 · What can they do up there? They can leave the order as it is, they can change it, or they can throw it out. And they should try to be done in six months. Below, for the first room, it was a hundred eighty days. Which of the two is shorter?
+N025 · What can they do up there? They can confirm the order as it is, modify it, or set it aside. And they should try to be done in six months. Below, for the first room, it was a hundred eighty days. Which of the two is shorter?
 > 4 C: "DRAT: confirm · modify · set aside · aim: 6 MONTHS · DRT: 180 DAYS → shorter?" · H: 6 s
 
 N026 · Neither. It's nearly the same time, only in other words. The exam likes to swap the words.
@@ -102,7 +102,7 @@ N026 · Neither. It's nearly the same time, only in other words. The exam likes 
 N027 · And above that? Many write the Supreme Court. Does the Act give an appeal from the second floor to the Supreme Court?
 > 4 C: "DRAT → appeal to the SUPREME COURT under this Act?" · H: 5 s
 
-N028 · No. After the appellate tribunal, there's no further appeal in this Act. The paper asked for the judgment on this, Anamika Chaurasia. But the Constitution leaves two doors open. The High Court, with a writ. And in the Supreme Court, one asks for special leave.
+N028 · No. After the appellate tribunal, there's no further appeal in this Act. The exam asked for the judgment on this, the Anamika Chaurasia case. But the Constitution leaves two doors open. The High Court, with a writ. And in the Supreme Court, one asks for special leave.
 > 4 C: "✗ no statutory appeal · HIGH COURT writ, Art. 226 / 227 · SUPREME COURT special leave, Art. 136 ( ANAMIKA )"
 
 
@@ -126,7 +126,7 @@ N033 · Yes. It counts as a judicial proceeding.
 N034 · And must a bank send a lawyer? Savitri didn't. She went in herself. The bank may send one of its own officers, and there she's called the Presenting Officer. Now don't mix her up with the one behind the desk. What's the judge called?
 > 5 C: "Bank's own officer = PRESENTING OFFICER · the judge = ? OFFICER" · H: 5 s
 
-N035 · The Presiding Officer. Presenting brings the case, presiding decides it. Shivappa could've spoken for himself as well, or he takes a lawyer.
+N035 · The Presiding Officer. Presenting brings the case, presiding decides it. Shivappa could argue his own case as well, or engage a lawyer.
 > 5 C: "PRESENTING brings it · PRESIDING decides it · the defendant: himself, or a lawyer"
 
 N036 · And one last thing. How long after the loan went bad may a bank still come to the tribunal at all? The Limitation Act counts here too. For an ordinary loan, that's how many years?

@@ -36,7 +36,7 @@ N006 · A promise on which the whole contract hangs is a condition. A promise th
 N007 · Collateral, that means, standing at the side. Your exam loves this word.
 > 2 C: "COLLATERAL = beside the main purpose"
 
-N008 · A condition's broken. You may throw the contract over, send the goods back, and ask for damages on top. And if a warranty's broken?
+N008 · A condition's broken. You may cancel the contract, send the goods back, and claim damages on top. And if a warranty's broken?
 > 2 C: "CONDITION broken: REPUDIATE + damages · WARRANTY broken: only ?" · H: 4 s
 
 N009 · Only damages. No sending back.
@@ -45,10 +45,10 @@ N009 · Only damages. No sending back.
 N010 · Now a trick. In the contract it says, warranty: the engine's from this year. But for you the whole purchase hung on it. Does the name decide?
 > 2 C: "contract CALLS it "warranty", but it's essential → what is it?" · H: 4 s
 
-N011 · A condition. The name doesn't decide.
+N011 · It's still a condition. The name doesn't decide.
 > 2 C: "CONDITION · the LABEL doesn't decide"
 
-N012 · And the day of payment? He pays on the fifth instead of the first. May the seller throw everything over?
+N012 · And the day of payment? He pays on the fifth instead of the first. May the seller cancel the whole contract?
 > 2 C: "TIME of PAYMENT → essential?" · H: 4 s
 
 N013 · As a rule, no, unless it was agreed so.
@@ -87,7 +87,7 @@ N022 · She may take the damage straight off the price. And if it's larger than 
 
 ## What's promised though nobody says it
 
-N023 · There are promises that come along by themselves, in every sale. First. The seller's allowed to sell it at all. If the pump's stolen, do you get your whole money back?
+N023 · There are promises that come along by themselves, in every sale. First. The seller has the right to sell the goods at all. If the pump's stolen, do you get your whole money back?
 > 4 C: "IMPLIED 1: seller has the RIGHT to SELL ( section 14 ( a ) ) → broken: whole price back?" · H: 4 s
 
 N024 · Yes. For that's a condition.
@@ -228,7 +228,7 @@ N064 · And if the factory isn't bankrupt, but only pays slowly?
 N065 · Then no. That's the difference from the lien.
 > 8 C: "✗ only on INSOLVENCY"
 
-N066 · How does she do it? She rings the carrier, or takes them back herself. And who pays the way back?
+N066 · How does she do it? She rings the carrier, or takes them back herself. And who pays for the return transport?
 > 8 C: "by NOTICE to the carrier or taking them → cost of return = ?" · H: 4 s
 
 N067 · She does, the seller.
@@ -240,7 +240,7 @@ N068 · How long does the journey last? Until the buyer has them. He refuses the
 N069 · No, they're still on the way.
 > 8 C: "✗ transit CONTINUES"
 
-N070 · And now you, Priyanka. The factory's got the railway receipt from her, and has pledged it with your bank. You lent in good faith. Can she still stop it over your head?
+N070 · And now you, Priyanka. The factory's got the railway receipt from her, and has pledged it with your bank. You lent in good faith. Can she still stop the goods, although you hold the paper?
 > 8 C: "DOCUMENT OF TITLE pledged to a bank in good faith → can the seller defeat the bank?" · H: 5 s
 
 N071 · No. The bank comes first. But she may ask you, take your money first out of his other securities.
@@ -249,7 +249,7 @@ N071 · No. The bank comes first. But she may ask you, take your money first out
 N072 · And if the factory had only sold them on, without a paper, and without asking her?
 > 8 C: "buyer merely SELLS ON, no paper, no consent → seller's right lost?" · H: 4 s
 
-N073 · It stays.
+N073 · Her right to stop the goods stays.
 > 8 C: "✗ stays"
 
 
@@ -339,8 +339,8 @@ N098 · Two. The stipulation beside the main purpose?
 N099 · Warranty.
 > 11 C: "WARRANTY"
 
-N100 · Three. Which year's the Act?
-> 11 C: "Q3. = ?" · H: 3 s
+N100 · Three. Which year is the Sale of Goods Act from, nineteen thirty or nineteen thirty-two?
+> 11 C: "Q3. = ?" · H: 4 s
 
 N101 · Nineteen thirty.
 > 11 C: "1930"
