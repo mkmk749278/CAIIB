@@ -1,6 +1,6 @@
 # B19 · "Not after seven" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Recovery: policy and steps, recovery agents, hours and manners, settlement, wilful defaulter, diversion and siphoning, guarantor; first part of B19
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.4, B10.5, B10.9 (recovery policy, wilful default, recovery agents).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahantesh (wedding band), Nataraj (recovery agent). Case: Kanva Commercial Bank, Magadi: Inchara, Mr Lawrence.
@@ -70,7 +70,7 @@ N014 · The police are asked too, before anyone begins. And after some years, on
 
 > 1 C: "POLICE verification before employment · checked again PERIODICALLY"
 
-N015 · Each must have learnt it, and passed an examination. It is held by the same institute that examines you.
+N015 · Each agent must complete training and pass an exam held by I-I-B-F, the same institute that examines you.
 
 > 1 C: "Certificate for DEBT RECOVERY AGENTS (DRA): from IIBF"
 
@@ -112,7 +112,7 @@ N024 · What may he not do? Shout, threaten, touch. Tell the neighbours. Ring up
 
 > 1 C: "NO threats, force · NO public shaming · NOT family, friends, referees · NO nasty messages"
 
-N025 · If the bank has no rules of its own for this, those of the banks' association apply.
+N025 · If the bank has no code of its own for this, the rules of the Indian Banks' Association, I-B-A, apply.
 
 > 1 C: "Own code, or at least the code of the INDIAN BANKS' ASSOCIATION (IBA)"
 
@@ -120,7 +120,7 @@ N026 · And if Mahantesh has complained, and nobody has answered yet? Then the b
 
 > 1 C: "Complaint OPEN → no agent until it is settled"
 
-N027 · From January twenty twenty-seven these rules stand in a new chapter, but the hours stay as they are.
+N027 · From January twenty twenty-seven, RBI has placed these rules in a new consolidated direction, but the hours stay the same.
 
 > 1 C: "From 1 January 2027: a new chapter in RBI's conduct rules · same hours"
 
@@ -278,7 +278,7 @@ N063 · An agent has written to a borrower's sister. May he?
 
 > 1 C: "Q3. Message to the sister → ?" · H: 5 s
 
-N064 · Forbidden.
+N064 · No, that is forbidden.
 
 > 1 C: "Not allowed"
 

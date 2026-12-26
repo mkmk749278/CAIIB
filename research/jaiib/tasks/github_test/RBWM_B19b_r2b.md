@@ -114,7 +114,7 @@ If a customer says, you served me badly, you broke our agreement, he cannot go t
 
 Then where? To the civil court, or to the consumer commission.
 
-And the other way round, the ordinary courts keep out of the bank's claims. Only the high courts and the supreme court may look in.
+On the other hand, ordinary civil courts cannot hear the bank's recovery claims. Only the high courts and the supreme court may look in.
 
 Now the case from the paper. A company owes the bank five crore. The bank goes to the tribunal.
 

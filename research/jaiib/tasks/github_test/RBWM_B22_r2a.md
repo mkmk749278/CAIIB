@@ -46,103 +46,103 @@ Yes. The instalments of the coming years, for money today.
 
 Take eight hundred home loans. Each month money comes from them, for fifteen years.
 
-The bank puts them into one basket. Then it cuts this basket into slips of paper, and sells these to people with money.
+The bank puts them into one basket, which is called a pool. Then it cuts this pool into many small securities, and sells these to people with money.
 
 This is securitisation. You can hear the word security in it.
 
-What does the bank gain? Fresh money for new loans. And a part of the risk goes with it.
+What does the bank gain? It gets fresh money for new loans, and a part of the risk goes away with the loans.
 
 In what form does the investor get the loans? As a deposit, as cash, or as securities? (pause 5 seconds)
 
 As securities.
 
-The bank, from which the loans originate. It is called the originator.
+The first is the bank which gave the loans. It is called the originator.
 
-The one who has borrowed, and pays his instalment. The obligor.
+The second is the person who borrowed, and who pays the instalments. He is called the obligor.
 
 Do not mix these up. The originator gave the loan. The obligor owes it.
 
-Those who buy the slips are the investors.
+The third are the people who buy the securities, the investors.
 
-And someone collects the instalments, month after month. The servicer. Often it is still the bank itself.
+And someone must collect the instalments, month after month. That is the servicer. Often it is still the bank itself.
 
-And in between, there is a box. For what?
+And between the bank and the investors there is a box. What is it for?
 
-Imagine that the bank fails in three years. Then its creditors come and take everything. The loans of the investors too?
+Imagine that the bank fails in three years. Then its creditors come and take everything. Will they take the loans of the investors too?
 
 No. That is why they are moved into a separate company or trust, a special purpose vehicle, like a box that does not belong to the bank.
 
-If the bank falls, the box stays standing. This is called bankruptcy remote.
+If the bank fails, the box stays standing. This is called bankruptcy remote.
 
-But it must be a real box, and not a side pocket of the bank. So the bank may hold no shares in it.
+But it must be a real box, and not a side pocket of the bank. So the bank may own no shares in it.
 
-It may not have a similar name.
+The box may not have a name like the bank's.
 
-It deals with it as with a stranger, at a fair price.
+The bank must deal with it as with a stranger, at a fair price.
 
-And on the board, with at least four people, only one may come from the bank. He cannot stop anything alone.
+Its board has at least four people, and only one of them may come from the bank. He cannot stop a decision alone.
 
-And the buyer must be told, this is no deposit, and nobody has insured it.
+And the buyer must be told clearly, this is not a deposit, and nobody has insured it.
 
 A bank sets up a box, owns sixty per cent of it, and gives it its own name. How many mistakes are there? (pause 7 seconds)
 
-Two. The shares and the name.
+Two. The bank may hold no shares, and the name must be different.
 
-Now something important. The slips are not all alike.
+Now something important. The securities are not all alike.
 
-Think of milk in the evening. If it stands, the cream is on top. Whoever has the cream gets his money first.
+Think of milk in the evening. If it stands, the cream comes to the top. The people who hold the top layer get their money first.
 
-Those further down get theirs later. And if some borrowers do not pay, they lose first. For this they get more interest.
+Those further down get theirs later. If some borrowers do not pay, the lower layer loses first. For this risk it gets more interest.
 
-Such a layer is called a tranche. Without at least two of them, it is not securitisation.
+Such a layer is called a tranche. There must be at least two of them, otherwise it is not securitisation.
 
-So that people buy at all, somebody stands under it with a cushion. If the first losses come, they fall on the cushion.
+And so that people buy with confidence, there is a cushion under the layers. It is called credit enhancement. The first losses fall on the cushion.
 
-It may come from the bank itself or from outside.
+The cushion may come from the bank itself, or from outside.
 
-From the borrowers comes one crore less than expected. Whose money is missing first, that of the upper layer, or of the lower? (pause 6 seconds)
+The borrowers pay one crore less than expected, and there is no cushion left. Who loses first, the upper layer or the lower one? (pause 6 seconds)
 
-Of the lower.
+The lower one.
 
 So, in order. First, the bank picks out similar loans and pools them together.
 
-Then it sells them to the box.
+Second, it sells them to the box, the special purpose vehicle.
 
-The box cuts layers, puts the cushion under them, and has them rated.
+Third, the box makes the layers, puts the cushion under them, and gets them rated.
 
-Then it sells the slips.
+Fourth, it sells the securities to the investors.
 
-And then the instalments flow, through the box, to the investors.
+And then the instalments flow through the box to the investors.
 
-Which of these comes at the very beginning? Selling the slips, choosing the loans, or making the layers? (pause 6 seconds)
+Which of these comes at the very beginning, selling the securities, choosing the loans, or making the layers? (pause 6 seconds)
 
 Choosing the loans and pooling them.
 
-Good loans, for houses, for cars, for persons. They must be standard, no sick ones.
+Good loans may go in, home loans, car loans and personal loans. They must be standard, and not N-P-A.
 
-If it is made of loans on houses, the slip has a name of its own. Mortgage-backed security.
+If the pool is made of loans on houses, the security has a name of its own, a mortgage-backed security.
 
 And what cannot be securitised? Revolving credit that turns over again and again, like credit cards and cash credit.
 
-Loans which have less than a year to run.
+Loans which have less than a year to run cannot go in either.
 
-Loans to other lenders. And loans that have just been restructured.
+Nor can loans to other lenders, or loans that have just been restructured.
 
-And loans where everything is paid at the end, in one sum. But here is an exception. Farm loans to persons, up to twenty-four months.
+And loans where everything is paid at the end, in one sum, are also not allowed. But there is one exception, farm loans to individuals, up to twenty-four months.
 
-And nobody may put slips into a basket and cut them once more.
+And nobody may take such securities, pool them and cut them once more.
 
-House loans, credit card dues, car loans. Which of them stays outside? (pause 6 seconds)
+Home loans, credit card dues, car loans. Which of them cannot be securitised? (pause 6 seconds)
 
 The credit card dues.
 
 What would a careless bank do? It would lend to anybody in the morning, and sell the loan in the evening.
 
-Why look closely, if somebody else has the damage? So RBI has put two bolts on this door.
+Why should it check the borrower, if somebody else carries the loss? So RBI has put two bolts on this door.
 
-The first is time. The bank must first hold each loan itself for some months.
+The first is time. The bank must hold each loan itself for some months, before it may sell it. This is the minimum holding period.
 
-For a house it counts from the day when all the money is paid out, or when it is entered in the central register. Whichever is later.
+For a home loan the time counts from the day when all the money has been paid out, or from the day when the mortgage is entered in the central register, whichever is later.
 
 The second is the minimum retention requirement, or M-R-R. The bank must keep a share of the pool itself till the end, so if it goes bad, it hurts the bank too.
 
@@ -150,25 +150,25 @@ A house loan was fully paid out on the third of March, and registered on the nin
 
 From the ninth of April.
 
-How big must the piece be? Five or ten per cent. That is what comes in the paper, again and again.
+How big must the bank's share be? Five or ten per cent. This is what comes in the paper, again and again.
 
-If the loans were made for two years or less, five.
+If the loans were made for two years or less, it is five per cent.
 
-For longer than two years, ten.
+For longer than two years, it is ten per cent.
 
-Because in a long time more can go wrong.
+Because over a long time, more can go wrong.
 
-But two exceptions. Home loans. They run for twenty years, and still it is only five.
+But there are two exceptions. The first is home loans. They run for twenty years, and still the share is only five per cent.
 
-And the farm loans that are paid in one sum at the end. They are short, and still it is ten.
+The second is farm loans that are paid in one sum at the end. They are short, and still the share is ten.
 
-So the house is mild, and the one sum at the end is strict.
+So the rule is easy on home loans, and strict on loans paid in one sum.
 
-Let us calculate. Car loans for sixty months, forty crore. How much does the bank keep? (pause 9 seconds)
+Let us calculate. Car loans for sixty months, forty crore. How much must the bank keep? (pause 9 seconds)
 
 Four crore.
 
-Home loans for two hundred and forty months, also forty crore. How much here? (pause 9 seconds)
+Home loans for two hundred and forty months, also forty crore. How much must it keep here? (pause 9 seconds)
 
 Two crore.
 
@@ -176,29 +176,29 @@ And personal loans for eighteen months, twenty crore? (pause 8 seconds)
 
 One crore.
 
-It keeps this piece at the bottom, where it hurts first.
+The bank keeps this share at the bottom, where the losses come first.
 
-And may it keep as much as it likes? No. Not more than twenty per cent of all that was made. Otherwise it would not really have sold.
+May it keep as much as it likes? No, not more than twenty per cent of all the securities. Otherwise it would not really have sold the loans.
 
-And you too can buy such a slip, if you happen to have a crore. This is the smallest ticket.
+You too can buy such a security, if you happen to have a crore. That is the smallest amount.
 
 Now some practice. In Hiriyur, Shruthi of Garani Commercial Bank has three heaps of farm loans on her table.
 
-The first heap, ten crore, was lent for eighteen months, payable in instalments. What does the bank have to keep? (pause 10 seconds)
+The first heap, ten crore, was lent for eighteen months, payable in instalments. How much does the bank have to keep? (pause 10 seconds)
 
 Fifty lakh. Five per cent.
 
-The second, eight crore, for thirty months. How much of this one? (pause 10 seconds)
+The second, eight crore, was lent for thirty months. How much must it keep of this one? (pause 10 seconds)
 
 Eighty lakh. Ten per cent.
 
-The third, two crore, for twenty months, everything payable at the end. And here? (pause 10 seconds)
+The third, two crore, was lent for twenty months, with everything payable at the end. How much here? (pause 10 seconds)
 
 Twenty lakh. The term is short, but it is one sum at the end.
 
-And Mr Gomes, the manager, says, then we have sold, and need keep nothing until the loans are paid. Where is he wrong? (pause 6 seconds)
+And Mr Gomes, the manager, says, we have sold the loans, so we need not keep anything. Where is he wrong? (pause 6 seconds)
 
-The bank keeps its share.
+The bank must keep its share until the loans are paid.
 
 Five from the paper. One. What does M-R-R stand for? (pause 6 seconds)
 
@@ -216,17 +216,17 @@ Four. Who is the obligor? (pause 5 seconds)
 
 The borrower of the loan.
 
-Five. What makes the box safe, if the bank fails? Give the word. (pause 6 seconds)
+Five. The bank fails, and the box is still safe. What is this called? (pause 6 seconds)
 
-Bankruptcy remote.
+It is bankruptcy remote.
 
-The shade has wandered, so let us check three things from memory. One. Which loans have ten per cent, though they are short? (pause 7 seconds)
+The shade has moved, so let us check three things from memory. One. Which loans have ten per cent, though they are short? (pause 7 seconds)
 
-Those that are paid in one sum at the end. Two. How many layers must there be at least? (pause 5 seconds)
+Farm loans that are paid in one sum at the end. Two. How many layers must there be at least? (pause 5 seconds)
 
-Two. And the last one. Which two bolts has RBI put on the door? (pause 7 seconds)
+Two. And the last one. What are the two bolts that RBI has put on the door? (pause 7 seconds)
 
-The holding period, and the share one keeps.
+The minimum holding period, and the minimum retention requirement.
 
 Eshwarappa has kept one branch for himself, by the way. The lowest. So that I water them properly, he says.
 

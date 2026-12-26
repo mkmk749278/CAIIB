@@ -1,6 +1,6 @@
 # B20b · "Where the law stops" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · What SARFAESI does not cover, consortium 60 %, CERSAI priority; asset reconstruction companies, security receipts, NARCL and IDRCL; second part of B20
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.5, B10.6 (exclusions; asset reconstruction).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Siddamma (paddy farmer). Case: Bennihalla Commercial Bank, Navalgund: Aishwarya, Mr Mascarenhas.
@@ -52,7 +52,7 @@ N010 · And the fourth, you know. Loans without a security.
 
 > 1 C: "4. UNSECURED loans"
 
-N011 · Now mind the third one. The option turns it round. What counts is what is still due, and not what has been paid.
+N011 · Now watch the third one closely, exam options often flip it around. What counts is what is still due, not what has been paid.
 
 > 1 C: "20 % still DUE, not 20 % paid"
 
@@ -122,7 +122,7 @@ N026 · No.
 
 ## Someone who buys bad loans
 
-N027 · On the way back Chethan asks, and if we have no more strength for it? Then we can sell the bad loan.
+N027 · On the way back Chethan asks, what if we do not have the time or energy to chase it? Then we can sell the bad loan.
 
 > 1 C: "Sell the bad loan"
 
