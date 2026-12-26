@@ -40,7 +40,7 @@ N007 · They must also know how thieves think at the moment, and tell the others
 
 > 1 C: "Must stay AWARE of current cyber crimes and attack patterns"
 
-N008 · And another one says, only the technicians need lessons in ethics. That is wrong too. Everybody touches the data.
+N008 · And another one says, only the technicians need lessons in ethics. That is wrong too. Everybody touches the data, so everybody is trained, and not once, but regularly.
 
 > 1 C: ""Ethics training only for IT staff" ✗ → for ALL, regularly"
 
@@ -48,7 +48,7 @@ N009 · What do we tell them in such a lesson? Who the attackers are, how they w
 
 > 1 C: "INFORMATION SECURITY ETHICS: attacker profiles · types of cyber crime · spotting threats early"
 
-N010 · And the three corners that you know. That it stays secret, that it stays right, that it is there.
+N010 · And the three pillars you already know. Confidentiality, the data stay secret. Integrity, they stay correct. And availability, they are there when we need them.
 
 > 1 C: "Confidentiality · integrity · availability"
 
@@ -74,7 +74,7 @@ N015 · So we must do two things. Look after them. And give them to nobody, unle
 
 > 1 C: "BANK'S DUTY: keep data SAFE and SECRET · NO sharing with third parties without CONSENT"
 
-N016 · Suppose that a company for refrigerators offers us money for the list. In the paper it is written, a bank may sell it, if it brings profit.
+N016 · Suppose a refrigerator company offers us money for that customer list. In the paper it is written, a bank may sell it, if it brings profit.
 
 > 1 C: ""Bank may share data without consent" ✗"
 
@@ -116,7 +116,7 @@ N025 · The rules for it came in November twenty twenty-five. Its main duties be
 
 > 1 C: "Rules: 14 November 2025 · main duties from MAY 2027"
 
-N026 · Until then, the old section holds, forty-three A of the Information Technology Act. A company that is careless with such data must pay compensation.
+N026 · Until then, the older law holds, Section forty-three A of the Information Technology Act of two thousand. A company that is careless with such data must pay compensation.
 
 > 1 C: "Till then: IT Act s. 43A, compensation"
 
@@ -132,11 +132,11 @@ N029 · And each person has rights. To have a mistake put right. And to have the
 
 > 1 C: "RIGHTS: correction · completion · ERASURE"
 
-N030 · A bank had weak locks, and the data were stolen. And it told nobody. For which of the two is the higher fine?
+N030 · A bank had weak security safeguards, and customer data was stolen. And it told nobody. For which of the two is the higher fine?
 
 > 1 C: "Weak safeguards · breach not reported → higher penalty for?" · H: 6 s
 
-N031 · For the weak locks, two hundred and fifty crore.
+N031 · For the weak safeguards, two hundred and fifty crore.
 
 > 1 C: "Rs 250 crore"
 
@@ -150,7 +150,7 @@ N033 · Justice Srikrishna.
 
 ## A thing that you cannot touch
 
-N034 · Praveen's nephew has made a programme that finds false notes. He is proud, and he is afraid. Somebody may copy it, he says.
+N034 · So customer data belong to the customer. But a computer also holds another kind of thing with an owner: ideas. That is the next part of ethics in technology. Praveen's nephew has made a programme that spots fake notes. He is proud, and he is afraid. Somebody may copy it, he says.
 
 > 1 C: "A new idea: how to protect it?"
 
@@ -158,11 +158,11 @@ N035 · What he has made cannot be touched. It is intangible, a creation of the 
 
 > 1 C: "INTELLECTUAL PROPERTY: creations of the MIND, INTANGIBLE"
 
-N036 · There are two large rooms for it. In one are the things of industry. In the other are books, songs and films.
+N036 · It has two branches. One is industrial property, for the things of industry. The other is copyright, for books, songs and films.
 
 > 1 C: "Two branches: INDUSTRIAL PROPERTY · COPYRIGHT"
 
-N037 · In the first room are inventions. An invention gets a patent, if it is new, and not obvious, and useful for industry.
+N037 · Take industrial property first. An invention gets a patent, if it is new, and not obvious, and useful for industry.
 
 > 1 C: "PATENT: invention that is NEW, NOT OBVIOUS, USEFUL in industry"
 
@@ -182,7 +182,7 @@ N041 · All those four are industrial property. In the paper, they especially te
 
 > 1 C: "Designs and geographical indications = INDUSTRIAL PROPERTY"
 
-N042 · And in the second room is the copyright. It protects the way in which something is said, and not the idea. Programmes for computers belong there too.
+N042 · Now the second branch, copyright. It protects the way in which something is said, and not the idea. Computer software belongs under copyright too.
 
 > 1 C: "COPYRIGHT: books, music, films, SOFTWARE"
 
@@ -194,7 +194,7 @@ N044 · Copyright, trademark, patent.
 
 > 1 C: "Copyright · trademark · patent"
 
-N045 · In which room is the pattern of a Kanchipuram sari: industrial property, or copyright?
+N045 · In which branch is the pattern of a Kanchipuram sari: industrial property, or copyright?
 
 > 1 C: "Industrial design → which branch?" · H: 5 s
 
@@ -204,7 +204,7 @@ N046 · Industrial property.
 
 ## How long?
 
-N047 · None of these last forever. And one number has been asked sixteen times.
+N047 · Now, how long does each right last? One of these numbers, the one for the patent, has been asked sixteen times.
 
 > 1 C: "Duration"
 
@@ -236,13 +236,13 @@ N054 · Until twenty thirty.
 
 > 1 C: "2010 + 20"
 
-N055 · And we ourselves? On our computers there must be no stolen programme. An honest bank pays for its software.
+N055 · And we ourselves? On our bank computers, there must be no pirated software. An honest bank pays for its software.
 
 > 1 C: "Banks: only LICENSED software"
 
 ## When the machine decides
 
-N056 · One last thing. A machine says, no loan for this street. Nobody knows why.
+N056 · So far we spoke of data and of ideas. The last area of ethics in technology is decisions, when a machine makes them. Suppose a bank's computer system says, no loan for this street, and nobody knows why.
 
 > 1 C: "An automatic refusal"
 
@@ -254,21 +254,21 @@ N058 · So it must be fair, we must be able to explain it, and a person must be 
 
 > 1 C: "FAIR · EXPLAINABLE · human control"
 
-N059 · And you must not forget those who have no smartphone.
+N059 · It must also be open to all. When a bank moves everything to an app, the customer without a smartphone must still be served at the counter.
 
 > 1 C: "Do not shut out people without smartphones"
 
-N060 · An app hides the button "no" so well that everybody presses "yes". Is that a real consent?
+N060 · And it must be honest. Suppose an app hides the button "no" so well that everybody presses "yes". Is that real consent?
 
 > 1 C: "App hides the "No" button → consent?" · H: 5 s
 
-N061 · No. It is a trick.
+N061 · No. It is a trick, and it is called a dark pattern.
 
 > 1 C: "Dark pattern"
 
 ## Kangeyam, Amaravathi Commercial Bank
 
-N062 · Now some practice. Lock the screen before you go. In Kangeyam, where the strong bulls come from, Ponni of Amaravathi Commercial Bank is new in the computer room.
+N062 · Now some practice. Lock the screen before you go. In Kangeyam, Ponni has just joined the I-T department of Amaravathi Commercial Bank.
 
 > 1 C: "Case: Amaravathi Commercial Bank, Kangeyam · Ponni"
 
@@ -280,11 +280,11 @@ N064 · No. The customers have not agreed.
 
 > 1 C: "No consent"
 
-N065 · Sundaram has downloaded a programme for free that costs forty thousand. It works very well. What is wrong with it?
+N065 · Sundaram has downloaded, for free, a pirated copy of a software that costs forty thousand. It works very well. What is wrong with it?
 
 > 1 C: "Q2. Pirated software → ?" · H: 5 s
 
-N066 · It is stolen. It breaks the copyright.
+N066 · It is theft. It breaks the copyright.
 
 > 1 C: "Copyright"
 
@@ -296,11 +296,11 @@ N068 · An industrial design.
 
 > 1 C: "Industrial design"
 
-N069 · And the head office plans one ethics lesson a year, only for the computer room. What does she propose?
+N069 · And the head office plans one ethics lesson a year, only for the I-T department. What does she propose?
 
 > 1 C: "Q4. Training only for IT → ?" · H: 5 s
 
-N070 · To hold it for all, and often.
+N070 · To train all employees, and regularly.
 
 > 1 C: "All employees, regularly"
 
@@ -348,7 +348,7 @@ N080 · The Digital Personal Data Protection Act.
 
 ## From memory
 
-N081 · The screen is dark now, and three things. One. How long do they last, patent, trademark, design?
+N081 · The screen is dark now, so let us quickly check three things from memory. One. How long do they last, patent, trademark, design?
 
 > 1 C: "Memory 1: patent, trademark, design?" · H: 9 s
 
