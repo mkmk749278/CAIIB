@@ -118,13 +118,13 @@ This is a digital banking unit, D-B-U. It has a fixed place, so it counts as a b
 
 Who may open one? Commercial banks with some experience in digital banking. But not regional rural banks, payments banks and local area banks.
 
-An old question asks how banks advertise digital products. By S-M-S, by e-mail, and on social media. A digital banking unit is a place, and not an advertisement.
+An old question asks how banks advertise digital products. By S-M-S, by e-mail, and on social media. Remember that a digital banking unit is a physical place to bank, not a way of advertising digital products.
 
 In a shopping street, a bank has a small office with machines and one helper. In another town, a bank exists only as an app. Which one is a digital banking unit, and which one is virtual banking? (pause 7 seconds)
 
 The office is the digital banking unit, and the bank that is only an app is virtual banking.
 
-Now a last use of technology. Shivappa's daughter wants an account too, but she lives far away. Must she come to the branch?
+Now let us look at one last use of digital technology: opening an account from far away. Shivappa's daughter wants an account too, but she lives far away. Must she come to the branch?
 
 No. A bank officer calls her by video. This is the video-based customer identification process, V-C-I-P.
 

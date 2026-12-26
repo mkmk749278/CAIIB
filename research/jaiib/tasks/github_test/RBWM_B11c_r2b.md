@@ -72,7 +72,7 @@ And the bank may not raise the limit by itself either, however kind it wants to 
 
 Interest and fees, by the way, do not count when we ask if she is over the limit.
 
-And everything that costs money must be told on the first day. Later, no new charge without her yes.
+And every charge must be disclosed on the first day, later, the bank cannot add a new fee without her consent.
 
 There is one exception, taxes of the government.
 
@@ -92,7 +92,7 @@ And a card that sleeps for more than a year? The bank writes to him. If he does 
 
 And what if the bank owes him something? He has sent the shirt back, and the shop has returned nine hundred rupees to the card.
 
-If he wants it in his account, the bank has three working days.
+If he wants that credit balance transferred to his bank account, the bank must do it within three working days.
 
 The seven working days of a customer ended on the tenth. He owes nothing. His card was closed on the fourteenth. How much does he get? (pause 11 seconds)
 

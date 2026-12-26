@@ -120,11 +120,11 @@ N026 · And there is the green deposit. The bank may use this money only for thi
 
 > 1 C: "GREEN DEPOSIT (RBI, April 2023): only for renewable energy, energy saving, clean transport ..."
 
-N027 · An outsider checks if that is true.
+N027 · An independent third party checks if that is true.
 
 > 1 C: "Checked by a THIRD PARTY"
 
-N028 · Regional rural banks and payments banks are not in it.
+N028 · Regional rural banks and payments banks are not allowed to offer green deposits.
 
 > 1 C: "Not for RRBs, local area banks, payments banks"
 
@@ -246,7 +246,7 @@ N056 · And if you need more than there is in the account, some of the deposit c
 
 > 1 C: "REVERSE SWEEP: comes back when needed"
 
-N057 · Usually the pieces that were made last, come back first.
+N057 · Usually the deposits that were created last are broken first.
 
 > 1 C: "Often LIFO: last in, first out"
 
