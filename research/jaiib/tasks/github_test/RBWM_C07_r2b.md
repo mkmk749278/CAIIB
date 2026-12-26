@@ -150,11 +150,11 @@ Studies over many years found the same thing again and again. The technology gro
 
 And most systems have too much data from inside the bank, and too little from outside.
 
-A bank buys new computers for nine crore, but its managers still decide by feeling. What is missing here? (pause 7 seconds)
+A bank buys new computers for nine crore, but its managers still decide by gut feeling. What is missing here? (pause 7 seconds)
 
 The managers do not use the information. Computers alone are not a system.
 
-Now some practice. In Salur, Rohith of Vegavathi Commercial Bank has four papers on his desk, and he must say to which part of the system each belongs.
+Now some practice. In Salur, Rohith of Vegavathi Commercial Bank has three papers on his desk and one comment from his manager, and he must sort out each one.
 
 The first is a list of all complaints of last month. Which part? (pause 5 seconds)
 
@@ -184,7 +184,7 @@ Three. I-M-R-B, MARG, or the Central Statistical Office. Which one is not a mark
 
 The Central Statistical Office.
 
-Four. By the textbook, what does the system give too little emphasis to? (pause 7 seconds)
+Four. According to the textbook, what does the system give too little emphasis to? (pause 7 seconds)
 
 Implementation and control.
 

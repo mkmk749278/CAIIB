@@ -54,7 +54,7 @@ Earlier the bank saw only accounts. A savings account here, a loan there, and no
 
 Now it sees the person, from all sides. This is called the single view, or the three hundred and sixty degree view, of the customer.
 
-A clerk must open five programmes to see everything that one woman has with the bank. What is missing in this bank? (pause 6 seconds)
+A clerk has to open five different systems just to see everything that one customer holds with the bank. What is missing in this bank? (pause 6 seconds)
 
 The single view of the customer.
 
@@ -72,7 +72,7 @@ Winning a new one.
 
 This big notebook has three layers. The first one does the daily work. It sends messages, plans visits, and notes down calls. That is operational C-R-M.
 
-One part of it is only for advertising, for example an e-mail to everybody with a pre-approved loan. That part is called marketing C-R-M.
+One part of it focuses on campaigns and promotions, for example sending an e-mail to eligible customers with a pre-approved loan. That part is called marketing C-R-M.
 
 The second layer thinks. It searches the data, and asks who will soon need a loan, and who may leave us. That is analytical C-R-M.
 
@@ -118,7 +118,7 @@ And how close is a customer to us? There are two measures. The breadth of a rela
 
 The depth is how much of his money he keeps with us, and how often he deals with us.
 
-Some things we cannot count. Trust, for example, and whether we really listen to him.
+Beyond numbers, some parts of a relationship cannot be counted, such as trust and whether we truly listen to the customer.
 
 A woman has six products of the bank, but there is little money in each of them. What is large here, the breadth or the depth? (pause 6 seconds)
 

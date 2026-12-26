@@ -252,7 +252,7 @@ N057 · And most systems have too much data from inside the bank, and too little
 
 > 1 C: "Too much INTERNAL data, too little intelligence"
 
-N058 · A bank buys new computers for nine crore, but its managers still decide by feeling. What is missing here?
+N058 · A bank buys new computers for nine crore, but its managers still decide by gut feeling. What is missing here?
 
 > 1 C: "New computers, decisions by feeling → what is missing?" · H: 7 s
 
@@ -262,7 +262,7 @@ N059 · The managers do not use the information. Computers alone are not a syste
 
 ## Salur, Vegavathi Commercial Bank
 
-N060 · Now some practice. In Salur, Rohith of Vegavathi Commercial Bank has four papers on his desk, and he must say to which part of the system each belongs.
+N060 · Now some practice. In Salur, Rohith of Vegavathi Commercial Bank has three papers on his desk and one comment from his manager, and he must sort out each one.
 
 > 1 C: "Case: Vegavathi Commercial Bank, Salur · Rohith"
 
@@ -324,7 +324,7 @@ N074 · The Central Statistical Office.
 
 > 1 C: "CSO"
 
-N075 · Four. By the textbook, what does the system give too little emphasis to?
+N075 · Four. According to the textbook, what does the system give too little emphasis to?
 
 > 1 C: "4. Textbook weakness?" · H: 7 s
 

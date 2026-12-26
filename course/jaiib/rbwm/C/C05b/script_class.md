@@ -74,7 +74,7 @@ N015 · The second is people. They must be trained, and they must want it.
 
 > 1 C: "2. PEOPLE: training, attitude, rewards"
 
-N016 · The third is process, the way the work runs from the call to the answer.
+N016 · The third is process, the way work flows from a customer's first request to the final resolution.
 
 > 1 C: "3. PROCESS: steps from end to end"
 
@@ -86,7 +86,7 @@ N018 · Technology comes last in this list, and that is no accident.
 
 > 1 C: "Technology comes last"
 
-N019 · A bank buys the best programme in the world. But nobody trained the clerks, so they still write on slips of paper. Which pillar is weak here?
+N019 · A bank buys the best C-R-M software in the world. But nobody trained the clerks, so they still write on slips of paper. Which pillar is weak here?
 
 > 1 C: "Best program, untrained clerks → which pillar?" · H: 6 s
 
@@ -188,7 +188,7 @@ N042 · And it can show an offer or a branch near the place where you are, if yo
 
 > 1 C: "GEOLOCATION services"
 
-N043 · In the paper, all four of them were correct.
+N043 · Remember all four, because in an earlier exam question, every single one of them was marked as a valid C-R-M function.
 
 > 1 C: "All four (asked)"
 
@@ -260,7 +260,7 @@ N059 · Why do banks start with C-R-M in the first place? Because competition is
 
 > 1 C: "Why: COMPETITION · rising NPAs · fee income · better use of staff and channels"
 
-N060 · One answer in the options is wrong. Better regulatory compliance is not a direct benefit of C-R-M.
+N060 · Watch out for one common exam trap: better regulatory compliance is not a direct benefit of C-R-M.
 
 > 1 C: "NOT a direct benefit: better REGULATORY COMPLIANCE (asked)"
 

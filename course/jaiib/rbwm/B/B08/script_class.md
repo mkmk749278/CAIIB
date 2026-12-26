@@ -1,6 +1,6 @@
 # B08 · "A roof over eleven people" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Home loans: loan to value with sums, stamp duty, risk weight, provision, priority sector, how large a loan the income can carry; part of the plan of B08
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.1 (home loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basavanna and Shobha (want to buy a house). Case: Karamana Commercial Bank, Nedumangad: Lekha, Mr Philip.
@@ -124,7 +124,7 @@ N027 · Thirty-six thousand a month.
 
 > 1 C: "Rs 36,000 EMI possible"
 
-N028 · Now a number from the table. For one lakh, over twenty years at nine per cent, the instalment is about nine hundred rupees a month.
+N028 · Now take one standard number from an E-M-I chart. For one lakh, over twenty years at nine per cent, the instalment is about nine hundred rupees a month.
 
 > 1 C: "Rs 1 lakh, 20 years, 9 % → EMI about Rs 900"
 
@@ -150,7 +150,7 @@ N033 · For each loan, RBI has a weight for its risk. The heavier it is, the mor
 
 > 1 C: "RISK WEIGHT: more risk → more own capital"
 
-N034 · Most of the loans have a hundred per cent. A home loan with a small L-T-V has thirty-five.
+N034 · Most ordinary loans carry a risk weight of a hundred per cent, while a home loan with a lower L-T-V carries only thirty-five per cent.
 
 > 1 C: "HOME LOAN: 35 %"
 
@@ -158,7 +158,7 @@ N035 · That holds if the loan is up to seventy-five lakh, and at most eighty pe
 
 > 1 C: "LTV up to 80 % (loan up to Rs 75 lakh) → 35 %"
 
-N036 · If a small loan goes above eighty, up to ninety per cent, it is fifty. And loans above seventy-five lakh, also fifty.
+N036 · If a loan up to thirty lakh has an L-T-V above eighty and up to ninety per cent, the risk weight is fifty per cent, and loans above seventy-five lakh also carry fifty per cent.
 
 > 1 C: "LTV above 80 to 90 % (loan up to Rs 30 lakh) → 50 % · loan above Rs 75 lakh → 50 %"
 
@@ -178,7 +178,7 @@ N040 · Fifty per cent of twenty, ten lakh.
 
 > 1 C: "20 × 50 % = Rs 10 lakh"
 
-N041 · And then, for each good loan too, the bank puts a little aside, in case. This is the provision for standard assets.
+N041 · And even for a regular, good loan, the bank sets a little money aside, just in case. This is called the provision for standard assets.
 
 > 1 C: "STANDARD ASSET PROVISION: a little for every good loan"
 
