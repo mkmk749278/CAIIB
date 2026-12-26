@@ -9,7 +9,8 @@ def one(j):
     s, i, r = j; f = f'course/{s}/{i[0]}/{i}/script_class.md'; run = lambda *c: subprocess.run([sys.executable, *c], capture_output=True, text=True)
     k = run('tools/gemini/script_check.py', f)
     if k.returncode: return f'{s} {i} NOT SENT: ' + k.stdout[k.stdout.index('FAIL'):][:300]
-    t = re.search(r'(?m)^# (?:Title: |[A-Z]\d+[a-z]? · |.* Lesson [A-Z]\d+[a-z]? — )"?([^"·\n]*)', open(f, encoding='utf-8').read())[1].strip()
+    h = re.search(r'(?m)^# (.*)', open(f, encoding='utf-8').read())[1]; m = re.search(r'"([^"]+)"', h)  # head lines differ: quoted title, else the longest piece
+    t = m[1] if m else max(re.split(r' [·—|] |: ', re.sub(r'\([^)]*\)|Lesson [A-Z]\d+[a-z]? ?', '', h)), key=len).strip()
     k = run('tools/research/abm_listen_task.py', i, r, t, s)
     if k.returncode: return f'{s} {i} NO TASK: {k.stderr[-200:]}'
     U = s.upper()

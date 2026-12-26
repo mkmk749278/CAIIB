@@ -216,7 +216,7 @@ N049 · Now your turn to practice the two remaining table skills: first, computi
 
 > 1 C: "Learner Drill 2 (New Row Elimination)."
 
-N050 · Look at the two rows on the board: our new pivot row for X one reads one, zero point five, zero point two five, zero, with right hand side twenty; and old row S two reads three, five, zero, one, with right hand side ninety. Compute the new S two row, and pause the video if you want a little extra time.
+N050 · Look at the two rows on the board. Our new pivot row for X one reads one and zero point five. Then zero point two five, and zero. Its right hand side is twenty. The old row S two reads three and five. Then zero, and one. Its right hand side is ninety. Compute the new S two row, and pause the video if you want a little extra time.
 
 > 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 25 s
 
