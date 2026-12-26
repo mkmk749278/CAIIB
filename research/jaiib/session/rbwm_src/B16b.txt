@@ -1,0 +1,96 @@
+# B16b · "Three banks, no paper" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · FinTech and TechFin, business models, neobanks, account aggregator, peer-to-peer lending, TReDS; second part of the plan of B16
+- Syllabus: B8.11 (digital lending and financial technology).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Girija (sweet shop), her brother Sudeep (makes tin boxes). Case: Paleru Commercial Bank, Kusumanchi: Harika, Mr Solomon.
+- Greeting / goodbye: fresh for B16b.
+===
+## Opening
+Girija puts three plastic bags on Rahmath's desk. In each one are the papers of one bank. The third bag has a hole, and behind her a trail of slips leads through Bhadra Bank to the door. Good morning, mind the slips, you are standing on one. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Must she carry them from bank to bank? This was the last question of our last class. || Homework: must she collect the papers?
+No, not any more. Somebody can carry the data for her, without looking inside. || No: a carrier who does not look inside
+## The messenger with closed eyes
+RBI permits certain companies to do only this. If you say yes, they fetch your data from one place and bring it to another. Such a company is called an account aggregator. || ACCOUNT AGGREGATOR (AA): an NBFC licensed by RBI
+Four parties take part. The first is Girija, the customer, whose data it is. || 1. The CUSTOMER: gives consent
+The second is her other bank, which has the data. It is called the financial information provider. || 2. FINANCIAL INFORMATION PROVIDER (FIP): has the data
+The third is Bhadra Bank, which needs the data. It is the financial information user. || 3. FINANCIAL INFORMATION USER (FIU): needs the data
+And in the middle is the account aggregator, who carries it. || 4. The ACCOUNT AGGREGATOR: carries it
+The names tell you who is who. The provider gives, and the user uses. || Provider GIVES · user USES
+Girija takes a loan from Bhadra Bank, and her savings lie with another bank, which sends the statement. Which of the two is the information user? || Loan at Bhadra Bank, statement from another bank → who is the FIU? || 7
+Bhadra Bank. || Bhadra Bank (other bank = FIP)
+## What the messenger may not do
+Now four things that the examiner likes, all of them forbidden to the aggregator. It must not keep a copy. || 1. Must NOT STORE the customer's data
+It must not ask for her password. || 2. Must NOT have her login or password
+It must not give the work to somebody else. || 3. Must NOT OUTSOURCE the aggregation
+And it must not do any other business. No loans, no insurance, no sweets. || 4. NO OTHER BUSINESS, financial or not
+And if the aggregator's statement and the bank's own book do not agree? Then the bank's book is right, because the data came from there. || Difference: the FIP's records PREVAIL
+An aggregator would like to sell loans as well, since it knows the customers so well. Is it allowed? || Aggregator sells loans too? || 5
+No. It may do no other business. || No
+Girija taps on yes. Four seconds later the statements of three banks are on Rahmath's screen. Girija looks at her three bags. || Consent given → three statements, in seconds
+## Fintech, techfin
+The people who build such things are often young companies. They come from finance, and use technology. Fintech. || FINTECH: starts from FINANCIAL services, uses technology
+Past papers name Paytm, Pine Labs and Policybazaar. || Examples: Paytm · Pine Labs · PolicyBazaar (asked 9 times)
+And then there are giants who had something quite different first, a search page or an online shop. They have millions of users already, and now they offer payments too. That is techfin. || TECHFIN: a big TECHNOLOGY company that adds finance
+Google Pay and Amazon Pay are examples. || Examples: Google Pay · Amazon Pay
+So ask yourself, what came first? Finance, or technology? || What was there first?
+A company with a taxi app for forty million people now offers its drivers small loans. Which one is it? || Taxi app, 40 million users, adds loans → which? || 7
+Techfin. The technology was there first. || TechFin
+To whom do fintechs sell? Some sell directly to you and me. That is business to consumer. || B2C: apps for people: payments, loans, investments, insurance
+Others you never see. They sell their software to banks, for checking customers and deciding on loans. That is business to business. || B2B: tools sold to banks and companies
+And some look like a bank, with a name, colours and an app, but they have no branch. They are called neobanks. In India they have no licence of their own, so behind each one stands a real bank. || NEOBANK: digital only · in India it works WITH a licensed bank
+Is a fintech the bank's enemy, or its partner? It can be both. It takes some customers away, and it brings some. || To banks: COMPETITOR and PARTNER
+A company sells a program that reads salary slips to nineteen banks. Is that business to consumer, or business to business? || Program sold to 19 banks → B2C or B2B? || 6
+Business to business. || B2B
+## Lending from one to another
+Girija's brother Sudeep asks, can't I simply lend a little to others, through an app? || Lend to a stranger through an app?
+You can. It is called peer-to-peer lending. A platform brings people who have money together with people who need it. || PEER-TO-PEER (P2P) lending: platform licensed by RBI as an NBFC
+The platform does not lend its own money, and it does not promise that you get yours back. || Platform does NOT lend its own money · gives NO guarantee
+RBI has set limits. One person may lend fifty lakh in all, on all such platforms together. || LENDER: Rs 50 LAKH in all, on all platforms
+One person may borrow ten lakh in all. || BORROWER: Rs 10 LAKH in all
+And one lender may give the same borrower no more than fifty thousand. || One lender → one borrower: Rs 50,000
+The loan can run for thirty-six months at the longest. || Longest term: 36 MONTHS
+So remember three numbers. Fifty lakh to lend, ten lakh to borrow, fifty thousand from one person to one person. || 50 lakh · 10 lakh · 50,000
+Sudeep would like to lend one lakh to a teacher in Mysuru, through such a platform. May he? || Rs 1 lakh to one borrower → ? || 7
+No. Fifty thousand at most. || No: Rs 50,000
+## The bill that waits
+But Sudeep really has another problem. He makes tin boxes, and he sold some to a big company for six lakh. It will pay in ninety days. And his workers must eat today. || Sudeep: invoice of Rs 6 lakh, paid in 90 days
+There is a market for such bills. It is called the trade receivables discounting system, TReDS. || TRADE RECEIVABLES DISCOUNTING SYSTEM (TReDS)
+He puts the bill there, and the company confirms it. || 1. Seller uploads · buyer accepts
+Several banks and specialised bill-buying companies called factors look at the bill and bid to buy it, each quoting its own discount rate. He takes the best. || 2. Several FINANCIERS bid
+Tomorrow he has the money, a little less than six lakh. And in ninety days the company pays the bank. || 3. Seller paid now, less discount · buyer pays the financier later
+And if the company does not pay? That is the bank's problem, not Sudeep's, nobody comes back to him. This is called without recourse. || WITHOUT RECOURSE to the seller
+Who sells their unpaid bills on TReDS? Micro, small and medium enterprises. Who buys goods from them and pays the bill later? Companies, and government offices. || Sellers: MSMEs · buyers: companies, PSUs, government · financiers: banks, factors
+RBI has permitted TReDS as a payment system, under the Payment and Settlement Systems Act of two thousand seven. || Authorised by RBI under the PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007
+And each sale of a bill is entered in a central register, so that nobody can sell it twice. || Registered with CERSAI: no double financing
+The big company goes bankrupt after two months. Must Sudeep pay the money back? || Buyer fails: must the seller pay back? || 6
+No. He sold the bill without recourse. || No
+## Kusumanchi, Paleru Commercial Bank
+Now some practice. In Kusumanchi, Harika of Paleru Commercial Bank has four customers on her list. || Case: Paleru Commercial Bank, Kusumanchi · Harika
+The first one's aggregator statement shows eighty thousand, but his bank's own book shows eighteen thousand. Which one counts? || Q1. AA: Rs 80,000 · bank's book: Rs 18,000 → counts? || 7
+The bank's book. || FIP's record
+The second has borrowed eight lakh on one peer-to-peer platform, and wants another four on a second one. Is that possible? || Q2. P2P: 8 lakh + 4 lakh → ? || 8
+No. Ten lakh is the limit on all platforms together. || Limit Rs 10 lakh
+The third sells pumps to a railway office, and waits for his money. What does Mr Solomon, the manager, suggest? || Q3. Small firm, unpaid bills to a government buyer → ? || 6
+TReDS. || TReDS
+And the fourth says, my app is a bank, it has no branches. What must stand behind this app? || Q4. "My app is a bank" → what must be behind it? || 7
+A real bank with a licence. || A licensed bank
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. May an account aggregator store the customer's data? || 1. AA stores data? || 5
+No. || No
+Two. Paytm and Pine Labs. Fintech or techfin? || 2. Paytm, Pine Labs? || 5
+Fintech. || FinTech
+Three. What is the longest term of a peer-to-peer loan? || 3. P2P: longest term? || 5
+Thirty-six months. || 36 months
+Four. How much may one person lend on all such platforms together? || 4. P2P: one lender, all platforms? || 6
+Fifty lakh. || Rs 50 lakh
+Five. What does a small firm gain from TReDS? || 5. TReDS: main gain? || 7
+Money at once for its bills, without recourse. || Quick working capital, without recourse
+## From memory
+Chethan is picking up slips. Before we finish, let us check three things from memory. One. Who are the four participants in the account aggregator system? || Memory 1: four parties? || 9
+The customer, the provider, the user, and the aggregator. Two. How much may one person lend to the same borrower? || Memory 2: one lender, one borrower? || 6
+Fifty thousand. And the last one. In a techfin, what came first, finance or technology? || Memory 3: TechFin: first came? || 5
+Technology. || Technology
+Girija takes her bags home again. The bottom one will hold sweets, she says, if someone sews up the hole. || M: centre "B16b: fintech" · "AA: consent, no storing, no password, no other business, FIP's book prevails" · "FinTech: finance first · TechFin: technology first" · "B2C, B2B, neobank with a licensed bank" · "P2P: 50 lakh, 10 lakh, 50,000, 36 months" · "TReDS: MSME bills, without recourse, PSS Act"
+Sudeep says, all this did not exist when I was a child. What came first, the cash machine, the credit card, or the internet bank? || Homework: first in banking technology: ATM, credit card or internet banking?
+On the floor there is still one slip. Two hundred rupees, from the year nineteen ninety-one, written by hand. || Next: how bank technology grew

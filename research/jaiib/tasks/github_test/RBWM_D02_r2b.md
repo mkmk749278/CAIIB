@@ -84,7 +84,7 @@ The angel funds belong here too. They give money to very young companies.
 
 Category three uses complex trading, and it may borrow for that. Hedge funds are in this category.
 
-Category two is everything in between, for example private equity funds. It may not borrow, except for short needs.
+Category two is everything in between, such as private equity funds. It may not borrow, except for short-term needs.
 
 So category one helps the country, category three borrows, and category two is the rest.
 
@@ -98,7 +98,7 @@ For employees and directors of the fund, twenty-five lakh is enough.
 
 SEBI also recognises accredited investors, people with a lot of money and experience. They have an income of two crore a year, or a net worth of seven and a half crore, half of it in financial assets.
 
-There is also a newer product, between the mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh.
+Aside from A-I-Fs, there is also a newer product between a regular mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh.
 
 Vanajakshi would like to put seventy lakh into an alternative investment fund. Can she join? (pause 5 seconds)
 

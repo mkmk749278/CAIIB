@@ -1,0 +1,74 @@
+# B13 · "Forty Sewing Machines Stop" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B13 (Insolvency and Bankruptcy Code)
+- Syllabus: B8.3 (IBC 2016).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Latha (garment company, sister of Jagadish). Case: Vena Commercial Bank, Hinganghat: Shalini, Firoz, Mr Deotale, Wardhini Mills Limited.
+- Greeting / goodbye: fresh for B13.
+===
+## Opening
+Listen. You hear nothing, and that is the trouble. In Latha's workshop behind the railway station of Hosapete, forty sewing machines have stopped. We from Kadamba Bank stand among them, our manager Gowri, Keerthana and you. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Her company makes shirts. It cannot pay anyone anymore, not us, not the workers, not the tax. If each of them pulls out one machine, forty machines are gone, and nobody makes a shirt again. You were asked who decides then. || Homework: a company cannot pay anybody → who decides?
+Not the strongest one. One tribunal decides for all, and one law says how. That is the Insolvency and Bankruptcy Code of twenty sixteen, the I-B-C. || INSOLVENCY AND BANKRUPTCY CODE (IBC), 2016
+## Which door?
+Which tribunal? That depends on who cannot pay. Latha has a company. For companies, and for limited liability partnerships, it is the National Company Law Tribunal, the N-C-L-T. || COMPANIES and LLPs → NATIONAL COMPANY LAW TRIBUNAL (NCLT)
+And if a single person cannot pay, or an ordinary partnership firm? Then it is a tribunal that you know already, the Debts Recovery Tribunal. || INDIVIDUALS and PARTNERSHIP FIRMS → DEBTS RECOVERY TRIBUNAL (DRT), s. 179
+The law has one name for both. It calls them the adjudicating authority, the one that decides. || = ADJUDICATING AUTHORITY
+This has come up again and again, and the wrong options are always the same: the civil court, and the High Court. || Traps: civil court ✗ · High Court ✗
+Three who cannot pay. A tailor who works alone. A firm of two brothers. A private limited company. Which door for each? || Single tailor · firm of two brothers · private limited company → NCLT or DRT? || 9
+The tailor and the brothers go to the D-R-T. The company goes to the N-C-L-T. || DRT · DRT · NCLT
+## From one crore
+Can we start this for every small sum? For a company the missed payment must be one crore rupees or more. || CORPORATE default: at least Rs 1 CRORE
+In the first years it was one lakh, and that changed in March twenty twenty during the COVID lockdown. || Old: Rs 1 lakh, until March 2020
+Latha's company is late with two crore. We go to the tribunal, and it says yes. From this day a silence falls over the hall. || Tribunal admits the case → insolvency commencement date
+Nobody can sue her now. Nobody can take a machine out, not even us, with our SARFAESI notice. The word for it is moratorium. || MORATORIUM, s. 14: no suits, no transfer of assets, no SARFAESI action
+Why? So that the forty machines stay together, until somebody has a plan for them. || Purpose: keep the company in one piece
+The bank had already put a notice on Latha's door, under SARFAESI. Yesterday the moratorium began. May the bank take the hall today? || SARFAESI notice given · moratorium began → take possession? || 6
+No. It must wait like everybody else. || NO
+## Who is the boss now?
+Latha cannot run the company during this time. The tribunal hands the keys to an outside specialist, the resolution professional. || RESOLUTION PROFESSIONAL: runs the company and conducts the process
+He is not alone. Those who have lent the money sit together in a committee, the committee of creditors. || COMMITTEE OF CREDITORS (CoC)
+Somebody offers to take over the hall, with the workers, and to pay a part of the debts. That is a resolution plan. The committee votes on it, and it needs sixty-six per cent. || RESOLUTION PLAN: approved with 66 % of the votes
+In old books you read seventy-five. And for some smaller decisions a new Act of twenty twenty-six has made fifty-one enough. || Old: 75 % · some decisions 51 % since the AMENDMENT ACT of 2026
+And how long may all this take? One hundred and eighty days. If it is hard, ninety more, but only once. || CIRP (corporate insolvency resolution process): 180 DAYS + one extension of 90
+And with all court cases included, three hundred and thirty days at the very most. || Outer limit 330 DAYS, court time included
+How many days at first, how many can be added, and what is the outer limit? || First? · extension? · outer limit? || 7
+One hundred and eighty, ninety, and three hundred and thirty. || 180 · 90 · 330
+And if one of the lenders is not happy with the plan? He may appeal. But not because he wanted more money. He must show that the plan breaks a law, or that the professional did his work badly. || APPEAL against an approved plan: only on fixed grounds (s. 61(3)): plan breaks a LAW · MATERIAL IRREGULARITY by the resolution professional
+## Shorter ways
+For micro, small, and medium companies there is a shorter way, where they bring a ready plan like a packed lunch box. It is called pre-packaged insolvency, and it must finish in one hundred and twenty days. || PRE-PACKAGED process (PPIRP), for MSMEs: 120 DAYS · plan within 90 days
+Old papers ask for one more, the fast-track process, ninety days. That was taken out of the Code in May twenty twenty-six. || FAST-TRACK process: 90 days · OMITTED since 26 May 2026
+And a new one came in with the same Act, a creditor-initiated process that lenders can start. If you see that phrase in the paper, it is not a printing mistake. || NEW 2026: CREDITOR-INITIATED Insolvency Resolution Process (CIIRP)
+And for a very poor single person the Code has a fresh start. A professional writes a report, and within fourteen days the tribunal says yes or no. || FRESH START for individuals: admit or reject within 14 DAYS of the report
+If it says yes, he has one hundred and eighty days of peace. || then moratorium of 180 DAYS
+Match them: one hundred and twenty days, fourteen days, and one hundred and eighty days. Which belongs to pre-packaged insolvency, which to the tribunal's decision, and which to the fresh-start period? || Pre-packaged · admission of a fresh start · its moratorium → 120 / 14 / 180? || 9
+One hundred and twenty for the lunch box. Fourteen for the answer. One hundred and eighty for the peace. || 120 · 14 · 180
+## Hinganghat, Vena Commercial Bank
+Now some practice. We take the road to Hinganghat, with cotton on both sides. At Vena Commercial Bank Shalini has two letters and no lunch. || Case: Vena Commercial Bank, Hinganghat · Shalini
+Firoz repairs pumps, alone, and he cannot pay his loan. A colleague wants to go to the N-C-L-T. What does she say? || Q1. Single person, insolvent → NCLT? || 6
+That it is the wrong door. For him it is the D-R-T. || DRT
+Mister Deotale's company is late with sixty lakh. Can she start the process? || Q2. Company, default Rs 60 lakh → CIRP? || 6
+No. It needs one crore. || Minimum Rs 1 crore
+Wardhini Mills has a moratorium. Its landlord wants to sue for the rent. Can he? || Q3. Moratorium · landlord wants to sue → ? || 5
+Not now. || No suits during the moratorium
+And the process of Wardhini Mills began on day one. On day two hundred there is still no plan. What must the tribunal have done before that? || Q4. Day 200, no plan → what was needed? || 6
+Given it more time, up to ninety days. || One extension of up to 90 days
+## Five questions, the way they come in the paper
+Five from the paper. One. Who decides about the insolvency of a single person? A: N-C-L-T. B: D-R-T. C: the High Court. || 1. Individual: A NCLT · B DRT · C High Court || 5
+B. || DRT
+Two. What is the first time limit for a company under the Code? || 2. CIRP, first limit? || 5
+One hundred and eighty days. || 180 days
+Three. Who conducts the whole process? || 3. Who conducts the process? || 5
+The resolution professional. || Resolution professional
+Four. In how many days must the pre-packaged process be ready? || 4. Pre-packaged process: days? || 5
+In one hundred and twenty. || 120 days
+Five. Can someone appeal against a plan because it breaks a law? || 5. Plan contravenes a law → appeal? || 5
+Yes. || Ground under s. 61(3)
+## From memory
+The machines are still silent, so let us quickly check three things from memory. One. What are the two tribunals, and who goes to each? || Memory 1: NCLT? DRT? || 8
+Companies and limited liability partnerships to the N-C-L-T. Single persons and firms to the D-R-T. Second. What does the moratorium stop? || Memory 2: moratorium stops? || 7
+Suits, the sale of assets, and also SARFAESI. And the last. What percentage of the lenders must say yes to a plan? || Memory 3: vote for a plan? || 5
+Sixty-six. || 66 %
+Latha writes it on the back of a shirt pattern. I go to the company tribunal, my tailor would go to yours. First comes the silence, and nobody takes a machine. A stranger holds my keys for half a year, or a little longer. And if two thirds of those I owe say yes, somebody will sew here again. || M: centre "B13: Insolvency Code 2016" · "NCLT: companies, LLPs · DRT: individuals, firms" · "Default Rs 1 crore (old 1 lakh)" · "Moratorium s. 14: no suits, no SARFAESI" · "Resolution professional + committee of creditors, 66 %" · "180 + 90, outer 330 days" · "Pre-pack 120 · fresh start 14 / 180 · fast track gone, CIIRP new (2026)" · "Appeal s. 61(3)"
+Not every quarrel needs a tribunal. An old potter owes us four lakh. He would pay three today, if we stop. Is there a place where both sides just sit down and make peace? And is that peace worth anything the next day? || Homework: small dispute, both want peace → where? can one of them appeal later?
+One of the women has sat down at her machine again, only to try it. It runs. Everybody looks at her. || Next: Lok Adalat, and how old a claim may be

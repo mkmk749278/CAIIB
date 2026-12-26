@@ -1,0 +1,81 @@
+# B14 · "If It Costs You Anything, I Pay" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B14 (the contract of indemnity)
+- Syllabus: B9.1, B9.2, B9.3, B9.4, B9.5, B9.6 (indemnity).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Shantamma (lost a deposit receipt), Pampanna (rides for a courier). Case: Erai Commercial Bank, Warora: Vaibhav, Zubeda, Mr Khobragade, Lalita.
+- Greeting / goodbye: fresh for B14.
+===
+## Opening
+Shantamma has turned her whole handbag over on the counter of Kadamba Bank in Hosapete. Keys, a comb, two mangoes, a temple ticket. You may help to look, but the thing is not there. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+She has lost the receipt of her fixed deposit. She needs a new one. But what if somebody has the old one, and comes with it next month? || Lost FIXED DEPOSIT RECEIPT → duplicate?
+In the yard of the court you heard a man shout about a promise for his friend. You were asked: is a promise to pay for a friend the same as a promise to make good a loss? || Homework: guarantee = indemnity?
+No. They are two different contracts. Today comes the second one, the promise to make good a loss. Shantamma will give us one in a minute. || Different · today: INDEMNITY
+## The promise
+She writes: if you lose any money because of this lost receipt, I will pay it to you. That is a contract of indemnity. || CONTRACT OF INDEMNITY
+The Contract Act has it in Section one hundred and twenty-four. One person promises to save another from a loss, a loss that he himself or some other person causes. || INDIAN CONTRACT ACT s. 124: promise to SAVE the other from LOSS caused by the promisor or ANY OTHER PERSON
+How many people are in it? Two. She, who promises, is the indemnifier. The bank, which is protected, is the indemnity holder. || 2 PARTIES: INDEMNIFIER (promises) · INDEMNITY-HOLDER (is protected)
+And one contract, between these two. Nobody else is needed. || 1 contract
+If the loss comes, she must pay. Not after somebody else has failed to pay. She is the first and the only one. We call that a primary liability. || PRIMARY liability of the indemnifier
+Shantamma signs the bond, and the bank gives her a new receipt. Who is the indemnifier? And how many people are in this contract? || Duplicate receipt → indemnifier? parties? || 6
+Shantamma. And two. || Shantamma · 2
+## Which losses?
+Now look carefully at the words of the law. A loss that a person causes. So what about lightning? What about a flood? || s. 124: loss by HUMAN CONDUCT
+The Section does not speak of them. No human being has done that. || Not covered by the words of s. 124: ACTS OF GOD, accidents without a human hand
+And insurance? If a warehouse burns, the insurance company pays the loss, and not more. So judges treat fire and marine insurance as a kind of indemnity. || FIRE, MARINE insurance: treated by the courts as indemnity
+But life insurance is different. What is a father worth? Nobody can measure that loss in money. The company pays an agreed sum. So it is not an indemnity. || LIFE insurance: NOT a contract of indemnity
+Two policies. One for a load of rice on a ship. One on the life of the captain. Which of them is not an indemnity? || Marine policy · life policy → not an indemnity? || 5
+The one on his life. || Life insurance
+## What may the bank ask for?
+Suppose it happens. A stranger comes with the old receipt and sues us. We fight, with a lawyer, and it costs money. || The indemnity-holder is sued
+Section one hundred and twenty-five gives us three things. First, all the damages that the court makes us pay. || s. 125: 1. all DAMAGES in a suit
+Second, the costs of the lawyer and the court, if we were sensible about it. || 2. reasonable COSTS of the suit
+Third, if we settle with the stranger by compromise, the sum we paid for that compromise. || 3. sums paid under a sensible COMPROMISE
+But only if we kept to what was agreed with her, and did nothing against her clear orders. || Condition: within our authority, not against the promisor's orders
+Now something that many people get wrong. Must the bank first take the money out of its own pocket, and then run after her? || Must the holder PAY FIRST?
+In old England it was like that. Our courts say no. As soon as it is certain that we must pay, she must step in. || As soon as the liability is ABSOLUTE (certain), even before he has paid
+The judgment has a name that sounds like a song, Gajanan Moreshwar. || Case: GAJANAN MORESHWAR
+The court has ordered the bank to pay the stranger one lakh. The bank has not paid yet. Can it ask Shantamma right away? || Order for Rs 1 lakh, not yet paid → may the bank ask her? || 6
+Yes, it can. The liability is certain. || Yes
+## When nobody wrote it down
+Pampanna rides for a courier. His boss told him, bring that parcel to the blue house. It was the wrong house, and the owner of the parcel sued Pampanna. || Agent followed the order in good faith, a third person was harmed
+Nobody ever wrote an indemnity for him. Yet by law, a principal must pay for an agent who acted honestly on his instructions, the law implies this promise automatically. || IMPLIED INDEMNITY: principal → agent, ss. 222, 223
+There is one more like that, and we need it in the next class. If I pay for a friend because I was his guarantor, he owes it to me. || IMPLIED: borrower → surety, s. 145
+So some indemnities are written on a bond, and some are implied, there without a word. || EXPRESS · IMPLIED
+## Where a bank uses it
+In our cupboard there is a whole folder of such bonds. Lost receipts. Lost demand drafts. || Uses: duplicate FIXED DEPOSIT RECEIPT · duplicate DEMAND DRAFT
+For a draft up to five thousand rupees we do not even ask the other branch whether it was paid. The bond is enough. || Draft up to Rs 5,000: without asking the paying branch
+Then a man dies, and there is no nominee. Up to fifteen lakh the family signs a bond of indemnity, and nobody goes to court. || Death claim without nominee, up to Rs 15 LAKH: BOND OF INDEMNITY
+And companies that send us banking instructions by email sign one too. || Instructions by email / fax
+Such a bond is a contract like any other. Free consent, competent persons, a lawful purpose, and something in return, consideration. And it needs a stamp. || Must satisfy s. 10 · must be STAMPED
+A child has lost his receipt. He is thirteen, and he signs the bond himself. Is it worth anything? || Bond signed by a minor → valid? || 5
+No. He cannot make a contract. || Not competent to contract
+## Warora, Erai Commercial Bank
+Now some practice, in Warora, among coal mines and cotton. Vaibhav at Erai Commercial Bank has a wall full of lost things. || Case: Erai Commercial Bank, Warora · Vaibhav
+Zubeda lost a demand draft of four thousand rupees. What does he need from her, and must he first ask the other branch? || Q1. Lost draft Rs 4,000 → what? ask the other branch? || 7
+An indemnity bond. And he need not ask. || Indemnity bond · up to Rs 5,000 no enquiry
+Mister Khobragade has insured his life for ten lakh. He calls that an indemnity. Is he right? || Q2. Life insurance = indemnity? || 4
+No. || Not an indemnity
+Lalita gave the bank an indemnity. The bank was sued, and paid its lawyer eight thousand. She says, I pay the claim, but not your lawyer. What does Vaibhav tell her? || Q3. Lawyer's costs → recoverable? || 6
+That she must pay the lawyer's fees too, if the cost was reasonable. || s. 125: costs included
+And a flood has washed away a customer's papers. Does Section one hundred and twenty-four, by its own words, speak of such a loss? || Q4. Loss by a flood → s. 124? || 6
+No. It speaks of what people do. || Human conduct only
+## Five questions, the way they come in the paper
+Five from the paper. One. How many parties are in a contract of indemnity? || 1. Indemnity: parties? || 4
+Two. || 2
+Two. In which Section is it defined? || 2. Section? || 4
+One hundred and twenty-four. || s. 124, Contract Act 1872
+Three. What must a customer sign before he gets a duplicate receipt? || 3. Before a duplicate receipt or draft? || 5
+An indemnity bond. || Indemnity bond
+Four. When does the liability of the indemnifier begin: when the loss is certain, or only when the other one has paid? || 4. Liability begins: when certain, or after payment? || 6
+When it is certain. || When it becomes absolute
+Five. Is the liability of the indemnifier primary or secondary? || 5. Indemnifier: primary or secondary? || 5
+Primary. || Primary
+## From memory
+As Shantamma puts her things back in her bag, let us quickly revise three things. One. Which three sums can the indemnity holder ask for? || Memory 1: three sums? || 8
+Damages, reasonable costs, and money paid for a compromise. Second. Which insurance is not an indemnity? || Memory 2: not an indemnity? || 4
+Life insurance. And the last. For whom does the law imply an indemnity without a written bond? Name one. || Memory 3: implied indemnity for? || 6
+For an agent, or for a guarantor who has paid. || Agent · surety
+On the way out Shantamma tells it to the guard. I promised them that my mistake will cost them nothing. Only they and I are in it. If a stranger comes, I pay him, and their lawyer. But for lightning, that paper was not made. || M: centre "B14: indemnity" · "s. 124: save from loss caused by people · 2 parties, 1 contract, primary" · "Life insurance: no · fire, marine: treated as indemnity" · "s. 125: damages, costs, compromise · as soon as liability is certain (Gajanan Moreshwar)" · "Implied: principal → agent s. 222–223, borrower → surety s. 145" · "Bank uses: duplicate FDR / draft (up to Rs 5,000), death claims up to Rs 15 lakh · stamped"
+And the man who shouted in the yard of the court? He never lost a receipt. He only wrote his name under his friend's loan. The friend has run away. Must the bank first look for the friend, or may it knock at his door today? || Homework: borrower has run away → may the bank go straight to the guarantor?
+At the gate she finds the old receipt, inside the book of prayers. Our clerk Thimmaiah has to lie down for a moment. || Next: the guarantee

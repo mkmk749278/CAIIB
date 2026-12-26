@@ -1,0 +1,2 @@
+# fx.sh ROUND... : short view of GitHub answers: scores + numbered fixes with the present line's quiz context
+for x in "$@"; do c=${x%_*}; echo "##### $x"; cat .cache/jaiib/listen_in/$x/* | grep -iE "(clarity|flow|exam prep|keep watching|likel)[^|]{0,60}[0-9.]+ ?/ ?10" | cut -c1-230; python3 research/jaiib/tasks/listeners.py PPB $c | tail -1; python3 research/jaiib/tasks/take_fixes.py PPB $c $(ls .cache/jaiib/listen_in/$x/*|head -1) | grep -v "^  WHY"; done

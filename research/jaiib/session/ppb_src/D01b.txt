@@ -1,0 +1,89 @@
+# D01b · "A Broom as a Present" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of D01 (business ethics, code of ethics, code of conduct, ethics committee, governance history)
+- Syllabus: D1.4, D1.5 (business ethics, codes, ethical organisation).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Shivamma's broom, Gangadhar from the marketing department. Case: Chaliyar Commercial Bank, Nilambur: Beena, Haris, Unni.
+- Greeting / goodbye: fresh for D01b.
+===
+## Opening
+There is a broom on Gowri's desk, tied with a red ribbon, and you may guess who has tied it. Our clerk Thimmaiah says it is a present. Keerthana says it is a problem. || JAIIB Principles & Practices of Banking · Module D · May / June 2027
+Shivamma brought it, because she got her two hundred rupees back. And she asked whether it is written down somewhere how a banker must behave. || Homework: is it written down somewhere how a banker must behave?
+It is written down, and even twice. In two books that look the same, and are not. || CODE OF ETHICS · CODE OF CONDUCT
+## The thin book and the thick one
+Our manager Gowri takes the thin one from the shelf. It has four pages, and beautiful words. Be honest. Be fair. Look after the money of others as if it were your mother's. || CODE OF ETHICS: broad PRINCIPLES and values: integrity, fairness, stewardship
+It is the code of ethics. It tells us who we want to be. But it says nothing about brooms. || Who we WANT to be · general
+Then she takes the thick one. There it is. Gifts, page nineteen. What you may take, up to which sum, and whom you must tell. || CODE OF CONDUCT: specific RULES: gifts, conflicts of interest, secrecy, records
+It is the code of conduct. It says, do this, do not do that. And if you still do it, there is a punishment. || DO and DO NOT · ENFORCEABLE, with DISCIPLINE
+So the thin one gives the direction, and the thick one gives the rules. || Ethics = direction · conduct = rules
+Act with integrity. Do not take gifts above five hundred rupees. Which one is from which book? || "Act with integrity" · "no gifts above Rs 500" → code of? || 8
+The first one is from the code of ethics, the second one from the code of conduct. || Ethics · conduct
+Who does the thick book apply to? Only to our salaried staff? || For whom?
+No. Also for the agents who sell for us at the door. From January twenty twenty-seven RBI wants such a code for all who sell and advertise for a bank. || Also for AGENTS (DSA, DMA) · from 1 JANUARY 2027: code of conduct for SALE and MARKETING
+A salesman is not on our payroll, he works for an agency. He tells lies at the door. Does our code apply to him? || Agency salesman → does our code apply? || 5
+Yes. || Code covers agents too
+## What business ethics means
+Thimmaiah asks what a broom has to do with business. A lot. Ethics in a shop, in a bank, in a factory, that is business ethics. || BUSINESS ETHICS: moral principles applied to business decisions
+Not only the great questions. How to set a price. How to tell bad news. To whom to give a job. || Policies · governance · daily decisions
+Most of these questions have no clear answer in any law. Some are quite uncomfortable. There business ethics begins. || Covers CONTROVERSIAL and GREY areas, not only routine legal duties
+Six words stand on the inside of the thin book, and they should hold everywhere. Honesty, integrity, fairness. || PRINCIPLES: honesty · integrity · fairness
+And three more. Accountability, you stand by what you did. Transparency, you show what you do. And respect for the law. || ACCOUNTABILITY · TRANSPARENCY · respect for LAW
+Some people laugh, and say, business and ethics, that is like dry water. || "Business ethics is a contradiction" → cynics
+They are right as long as only the target of the month counts. But a bank that cheats once, loses its customers for thirty years. || Short profit ↔ long TRUST: ethics and long-term profit go together
+An exam statement claims that business ethics looks only at things the law forbids. Is that right? || "Only what the law forbids" → right? || 4
+No. It also deals with the grey areas. || Grey areas too
+## The beautiful brochure
+At eleven Gangadhar comes from the marketing department, with a box of new brochures. On the front there is a happy family. Twelve per cent, it says, safe and simple. || Brochure: "12 %, safe and simple"
+Keerthana turns it over. At the bottom, in letters as small as ants, she reads that you can lose everything. || Risk in tiny print
+It is not a lie, says Gangadhar. All of it is there. || "Nothing is false"
+So what should he do? Throw all of it away? Or let it go, because the box is already paid for? || Throw away · let it go · or ...?
+Neither. He should write it again. The good things and the dangers, both clearly, and the fees too. || REVISE: clear, factual, BALANCED: benefits AND risks, fees, rates
+A bank advertises a fund. The profit is large on the page, the danger is missing. What should the marketing team do? || Risks missing in the advertisement → action? || 6
+Change the advertisement, so that it shows both. || Balanced material
+## Who takes care of it?
+Fine words on paper do nothing. Somebody must live them. || Paper alone is not enough
+In large banks there is an Ethics Committee, with directors and senior people. || BANK ETHICS COMMITTEE: senior executives / directors
+It writes the code and keeps it fresh. It listens to difficult cases. And it checks whether people live by it. || Frames and updates the CODE · reviews DILEMMAS and complaints · watches that it is kept
+But it does not take the place of the auditors. Those still come with their torch. || Does NOT replace audit or compliance
+How do you see that a bank is honest? Not by the poster in the hall. By its leaders, if they keep to the rules themselves. || ETHICAL ORGANISATION: 1. leaders set the EXAMPLE
+By a clear code. By fair rewards, not only for sales. And by one more thing, that people may speak without fear. || 2. clear code · 3. fair rewards · 4. people can SPEAK UP
+And the Board itself must talk about how customers are treated. RBI wants that. || BOARD: customer service is a major duty
+Does the Ethics Committee do the yearly audit of the bank? || Ethics Committee = auditor? || 4
+No. || Complements, does not replace
+## How it came to us
+It was not always so. Gowri knows it from her father, who was a stockbroker's clerk. In the eighties, he said, people did everything, if nobody saw it. || 1980s: widespread CORRUPT practices in business
+Then came the great scandals. And after them came the regulators. In nineteen ninety-two the SEBI Act was made, to protect those who buy shares. || SEBI ACT, 1992: protects investors
+Then came Clause forty-nine of the Listing Agreement, requiring listed companies to have independent directors and show their books clearly. In its strict form it came into force from the end of two thousand and five. || CLAUSE 49 of the listing agreement (revised 2004, in force by end of 2005): board, independent directors, accountability
+All that made business more ethical, not less. Watch out, because exam questions like to flip that around. || SEBI and Clause 49 STRENGTHENED ethics
+And in twenty seventeen SEBI asked a banker how it could be done still better. Uday Kotak. || UDAY KOTAK COMMITTEE, 2017 (SEBI): corporate governance of listed companies
+A statement says, Clause forty-nine weakened business ethics in India. True or false? || "Clause 49 weakened ethics" → ? || 4
+False. || Strengthened
+## Nilambur, Chaliyar Commercial Bank
+Now some practice. Take the broom along, somebody may need it. In Nilambur, among teak trees, Beena of Chaliyar Commercial Bank has three letters on her desk this morning. || Case: Chaliyar Commercial Bank, Nilambur · Beena
+In the first one the head office sends a new book, with the words, we act with respect. No punishment is in it. Which of the two books is it? || Q1. "We act with respect", no punishment → which code? || 6
+The code of ethics. || Code of ethics
+Haris sells insurance for the bank, for an agency. He told a farmer that the premium comes back double after a year. He says, your rules are not for me. Is he right? || Q2. Agent says the code is not for him → ? || 5
+No. They apply to him too. || Agents included
+Unni has made a poster, zero cost loan. The fee is on page four of the contract. What must he do? || Q3. "Zero cost loan", fee on page 4 → ? || 6
+Write it again, with the fee on the poster. || Clear and factual
+And a rich customer wants to jump the queue, he has always done so. The manager himself lets him. What does the staff learn from it? || Q4. The chief breaks the rule → what happens? || 6
+That the code is only paper. || Leaders set the tone
+## Five questions, the way they come in the paper
+Five from the paper. One. Which code has rules that can be enforced? || 1. Enforceable rules → which code? || 5
+The code of conduct. || Code of conduct
+Two. Who chaired SEBI's governance committee of twenty seventeen? || 2. SEBI committee 2017: chaired by? || 5
+Uday Kotak. || Uday Kotak
+Three. In which year was the SEBI Act passed? || 3. SEBI Act: year? || 4
+Nineteen ninety-two. || 1992
+Four. Who writes the code of ethics in a bank? || 4. Code of ethics framed by? || 5
+The Ethics Committee. || Bank Ethics Committee
+Five. Is business ethics the same as obeying the law? || 5. Business ethics = obeying the law? || 4
+No. It is more. || Goes beyond
+## From memory
+The ribbon is off, so let us quickly check three things from memory. One. The two codes, what does each of them give us? || Memory 1: two codes? || 7
+The code of ethics gives the direction, the code of conduct gives the rules. Second. By which two signs do you recognise an honest bank? || Memory 2: ethical organisation, two signs? || 7
+By leaders who keep to the rules, and by people who may speak without fear. And the last. What do you do with a brochure that hides the danger? || Memory 3: misleading brochure? || 5
+You write it again, clear and balanced. || Revise
+Gowri has looked at page nineteen. A broom costs forty rupees, that is allowed, but it must be written into the book of gifts. So Keerthana writes, one broom, from Shivamma, given with joy. In the thin book there is no page for joy, says Gowri. But it is meant there. || M: centre "D01b: business ethics and codes" · "Code of ethics: principles · code of conduct: enforceable rules, also for agents (sales code from 1 Jan 2027)" · "Honesty, integrity, fairness, accountability, transparency, law · grey areas too" · "Advertisement: benefits and risks" · "Ethics Committee: code, dilemmas, not audit" · "SEBI 1992 · Clause 49 · Uday Kotak 2017"
+Gangadhar has read the small letters aloud, and he has become quiet. Has it ever really happened, he asks, that a large firm fell because of such things? || Homework: great firms that fell because of lies → which ones?
+The broom gets a place of its own, next to the fire extinguisher. In case of emergency, says Thimmaiah. || Next: great falls, and people who spoke up

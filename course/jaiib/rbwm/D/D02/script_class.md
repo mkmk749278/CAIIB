@@ -112,7 +112,7 @@ N024 · Category three uses complex trading, and it may borrow for that. Hedge f
 
 > 1 C: "CATEGORY III: complex trading, LEVERAGE allowed (hedge funds)"
 
-N025 · Category two is everything in between, for example private equity funds. It may not borrow, except for short needs.
+N025 · Category two is everything in between, such as private equity funds. It may not borrow, except for short-term needs.
 
 > 1 C: "CATEGORY II: the rest, NO leverage except as permitted (private equity, debt funds)"
 
@@ -140,7 +140,7 @@ N031 · SEBI also recognises accredited investors, people with a lot of money an
 
 > 1 C: "ACCREDITED INVESTOR: income Rs 2 CRORE a year · or net worth Rs 7.5 CRORE, half of it financial"
 
-N032 · There is also a newer product, between the mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh.
+N032 · Aside from A-I-Fs, there is also a newer product between a regular mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh.
 
 > 1 C: "SPECIALISED INVESTMENT FUND (SIF): from Rs 10 LAKH · between mutual fund and PMS"
 

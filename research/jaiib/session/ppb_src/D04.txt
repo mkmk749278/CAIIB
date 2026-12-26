@@ -1,0 +1,93 @@
+# D04 · "Just Cough Once" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of D04 (insider trading, proprietary data, bribes, third parties)
+- Syllabus: D3.1 to D3.4 (insider trading, proprietary data, bribery, third parties).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Siddharth (Keerthana's school friend). Case: Gundar Commercial Bank, Kovilpatti: Valli, Doss, Vetrivel.
+- Greeting / goodbye: fresh for D04.
+===
+## Opening
+His hair is shorter than at school, and he has brought flowers. Siddharth leans on our counter and smiles at Keerthana, and you can see that she would rather be somewhere else. || JAIIB Principles & Practices of Banking · Module D · May / June 2027
+Yesterday on the telephone he had asked whether the sugar mill will be sold. You need not say yes, he said. Just cough once. || Homework: a friend wants a tip about a company → may I give it?
+She did not cough. And today she will learn how close she came to prison. || INSIDER TRADING
+## What a banker knows too early
+Our bank lends to the sugar mill. So Keerthana has seen the letter: a large firm will buy it in March. No newspaper knows it yet. || Bank sees the news BEFORE the public
+If Siddharth buys shares of the mill today, he will be rich in March. And those who sell them to him today, know nothing. || He profits, the others are cheated
+Such news has a long name. Unpublished price sensitive information, U-P-S-I. Unpublished, nobody knows it. Price sensitive, it moves the price. || UPSI = UNPUBLISHED PRICE SENSITIVE INFORMATION
+Buying or selling shares while you have such news is insider trading. || INSIDER TRADING: buying or selling LISTED shares while having UPSI
+And the one who only gives the tip is guilty as well. Even if it is only a cough. || Giving the TIP is an offence too
+Not only for buying. Suppose that you have shares of a firm, and you know that tomorrow it will be called an N-P-A. You sell them today, quickly. || Selling before bad news (NPA) = also insider trading
+In the paper, that is the case they ask. It is insider trading too. || Typical exam case
+Who can be an insider? Not only the directors. The banker, the auditor, the cousin too. The rule calls them connected persons. || CONNECTED PERSON: directors, BANKERS, auditors, relatives, all who could have UPSI
+A bank clerk reads in the newspaper that a firm has large profits, and then she buys its shares. Is that insider trading? || Reads it in the newspaper, then buys → insider trading? || 6
+No. The news was published. || Not UPSI
+And another one sees in a loan file that a firm will not pay, and sells its shares before anybody hears it. Is it insider trading? || Sees default in the file, sells first → ? || 6
+Yes. || UPSI used
+## What it costs
+The regulator here is SEBI, under its regulations of twenty fifteen. || SEBI (Prohibition of Insider Trading) Regulations, 2015
+The fine begins at ten lakh rupees. It goes up to twenty-five crore, or three times the profit, whichever is higher. || PENALTY: Rs 10 lakh up to Rs 25 CRORE or 3 × PROFIT, whichever is HIGHER
+And there is prison too, up to ten years. || Also PRISON up to 10 YEARS
+And if somebody reports such a thing? SEBI pays him a reward, a tenth of the money it recovers. Up to ten crore rupees. In older papers it is one crore. || INFORMANT REWARD: 10 %, up to Rs 10 CRORE (old: Rs 1 crore)
+A man made a profit of twelve crore with such news. How high can the fine be at the most? || Profit Rs 12 crore → maximum penalty? || 9
+Thirty-six crore. Three times twelve is more than twenty-five. || 3 × 12 = 36 > 25
+## What belongs to the bank
+Siddharth has another idea. He works for a rival bank now. Come to us, he says to her, and bring your list of customers. You know them all. || "Bring your customer list"
+She knows them. But the list is not hers. || Whose is the list?
+What a firm has thought out and collected, belongs to the firm. Its customers, its way to judge a loan, its programmes, its plans, its trade secrets and intellectual property. Those are proprietary data. || PROPRIETARY DATA: customer lists, credit models, source code, plans, TRADE SECRETS, intellectual property
+Proprietary means, there is an owner. And the owner is not the one who typed it. || Owner = the EMPLOYER
+If somebody copies it from the computer without permission, he must pay under the Information Technology Act. || IT Act, s. 43: copying data without permission → compensation
+And if somebody gets data under a contract, and leaks it to cause harm or make money, the jail term is up to three years. || IT Act, s. 72A: disclosure in breach of contract → up to 3 YEARS or Rs 5 LAKH
+Now a case from the paper, a very human one. A woman works in the personnel department. She is at dinner with a friend, and the friend's mother asks, will my son get his promotion? || HR officer, friend's mother: "Will my son be promoted?"
+What should she say? || Right answer? || 6
+She politely says that she cannot speak about it. Not to a friend, not to a mother. || Politely REFUSE: confidential, even to family and friends
+You change your bank, and you take only one thing along. Your experience, or the list of customers. Which one may it be? || Change of job: experience, or customer list? || 5
+Your experience. || Experience yes · data no
+## The envelope
+At noon a contractor comes, and leaves an envelope under his newspaper. Our clerk Thimmaiah carries it after him, down to the street. || Envelope under the newspaper
+Anyone who works in a public sector bank is a public servant before the law. And for public servants there is the Prevention of Corruption Act. || PREVENTION OF CORRUPTION ACT, 1988 (amended 2018)
+If he takes an undue advantage, for doing his work badly, or even for doing it at all, he goes to prison for three to seven years. || Section 7: TAKING an undue advantage → 3 to 7 YEARS + fine
+And the one who gives it? He used to go free. Today he goes too, up to seven years. || Section 8: GIVING → up to 7 YEARS
+What if he was forced to give? Then he must report it within seven days. || Forced to pay: report within 7 DAYS → free
+And if a firm lets its people pay bribes, the firm pays a fine. Unless it can show that it had done everything against it. || Section 9: COMPANY fined, unless it had proper safeguards
+And one more rule, called disproportionate assets: an officer who earns forty thousand a month and owns three houses must explain where the wealth came from. || Section 13: wealth beyond known income = criminal MISCONDUCT
+A clerk takes ten thousand, but the loan was quite in order. He says, I did nothing wrong for it. Is he free? || Took money, loan was correct → offence? || 6
+No. The taking alone is the offence. || Accepting is enough
+A shopkeeper was forced to pay a clerk on Monday. By when must he report it? || Forced on Monday → report within? || 5
+Within seven days, by the next Monday. || 7 days
+## Those who do not work for us
+In the afternoon a young man stands before our door and shouts at a borrower. He is wearing a shirt with our bank's logo on it. Is he one of us? || Recovery agent shouts in our name
+No, says Thimmaiah, he is from an agency. That is what every bank likes to say. || "He is only from an agency"
+But we sent him. We can outsource the work, but not the responsibility. || OUTSOURCING: the work goes out, the RESPONSIBILITY stays with the bank
+So our duty does not end with our customers. Those who sell to us, those who stand as guarantors, other banks, RBI, and the town. || Duty to THIRD PARTIES: customers, vendors, guarantors, other banks, regulators, society
+To them it means, make honest contracts. Pay your bills in time. Say what is true. || Honest contract · timely payment · fair disclosure
+A small printer has waited for his money for five months. The bank says, he is not our customer. Is that a good answer? || Supplier unpaid for 5 months, "not our customer" → ? || 5
+No. The bank has a duty to him too. || Duty to vendors
+## Kovilpatti, Gundar Commercial Bank
+Now some practice. Give the flowers to Halamma. In Kovilpatti, where they make sweets from groundnuts, Valli of Gundar Commercial Bank has a cousin who loves shares. || Case: Gundar Commercial Bank, Kovilpatti · Valli
+She knows from a file that a cotton firm will be sold. She says nothing to her cousin, but she buys five hundred shares for herself. Is that allowed? || Q1. Knows it from the file, buys for herself → ? || 5
+No. That is insider trading. || UPSI
+Doss is leaving the bank, and he sends the list of four hundred gold customers to his private e-mail. What does he take away? || Q2. 400 customers to private e-mail → ? || 6
+Proprietary data. It belongs to the bank. || Proprietary data
+Vetrivel gave two thousand rupees to an officer, so that his file moves. He says, only the officer is guilty. Is he right? || Q3. Giver of a bribe → guilty? || 5
+No. He is guilty too. || Giver punishable
+And a recovery agent frightened an old woman. The bank writes, please complain to the agency. What should it write? || Q4. Agent misbehaved → who answers? || 6
+That it is responsible itself. || Bank accountable
+## Five questions, the way they come in the paper
+Five from the paper. One. Trading in shares with news that is not public. What is it called? || 1. Trading with unpublished news → ? || 5
+Insider trading. || Insider trading
+Two. Which authority watches over it in our country? || 2. Regulator? || 4
+SEBI. || SEBI
+Three. The highest fine: twenty-five crore, or how many times the profit? || 3. Rs 25 crore or ? × profit || 5
+Three times. || 3 × profit
+Four. Trade secrets and intellectual property of a firm. What are they called? || 4. Trade secrets, intellectual property of a firm → ? || 5
+Proprietary data. || Proprietary data
+Five. Can you tell a close friend how much his salary hike will be? || 5. Tell a friend about the pay rise? || 4
+No. || Confidential
+## From memory
+The flowers fill the hall with scent, so let us quickly check three things from memory. One. When is news U-P-S-I? || Memory 1: UPSI, two signs? || 7
+If nobody knows it yet, and if it moves the price. Second. Who is punished for a bribe? || Memory 2: bribe, who? || 5
+The one who takes it, and the one who gives it. And the last. What can a bank not give away to an agency? || Memory 3: cannot be outsourced? || 5
+The responsibility. || Responsibility
+Siddharth goes without a tip, without a list, and without his flowers. Keerthana says to Thimmaiah, he was so nice at school. He is still nice, says Thimmaiah. That is just what makes it dangerous. || M: centre "D04: secrets, tips and gifts" · "Insider trading: UPSI + listed shares, buying, selling or tipping · bankers are connected persons" · "SEBI: 10 lakh to 25 crore or 3 × profit · prison to 10 years · informant up to 10 crore" · "Proprietary data belongs to the employer · IT Act 43, 72A" · "Corruption Act: taker 3-7 years, giver up to 7, forced: 7 days" · "Outsourced work, not responsibility"
+In the evening Gowri shuts the door of her cabin. On her desk is a loan application, one crore twenty lakh. The name on it is her own brother's. || Homework: my own relative applies for a loan → what do I do?
+Halamma has put the flowers into the bucket for the floor. They stand well there. || Next: when two interests meet

@@ -1,0 +1,99 @@
+# C05 · "Sixteen Numbers and a Golden Square" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of C05 (kinds of cards, chip, contactless, card controls, tokens)
+- Syllabus: C3.3, C3.4 (plastic money, smart cards, RuPay, card security).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Shekharappa (old teacher), his granddaughter Vidya. Case: Ken Commercial Bank, Ajaigarh: Deepali, Parvez, Bhanu.
+- Greeting / goodbye: fresh for C05.
+===
+## Opening
+Six cards lie on Keerthana's desk like a hand of rummy, and old Shekharappa, who was a teacher, wants to know which of them is trump. Pull your chair closer, he likes an audience. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+All six came out of one drawer in his house. He has a question about each of them. You had one too: what are the golden square, the stripe and the numbers good for? || Homework: a card → what do the chip, the stripe and the numbers do?
+We begin with a simpler thing. What does each card do with his money? After that we look at the golden square. || First: kinds of cards · then: how they are protected
+## Whose money is it?
+All of them together are called plastic money. You pay, and nobody sees a note. || PLASTIC MONEY: debit, credit, charge, prepaid, smart cards
+A cheque is not among them. It is paper. || CHEQUE = NOT plastic money
+The first card takes money that he has. He pays, and in the same second the money leaves his account. That is a debit card. || 1. DEBIT CARD: your OWN money, at once · most used in India
+The second one takes money that he does not have. The bank pays, and he pays the bank next month. A credit card. || 2. CREDIT CARD: BORROWED money, pay later
+If the bill is ten thousand, he may pay only a part, and the rest goes on to the next month, with interest. || May pay only the MINIMUM DUE · the rest carries INTEREST
+The third one looks the same, but it is stricter. Here too he pays later. But then he must pay the entire amount in full on the due date. That is a charge card. || 3. CHARGE CARD: pay later, but the FULL amount on the due date
+So there is no interest, because nothing is carried over. But it costs a fee every year. || No carrying forward, no interest · ANNUAL FEE
+And the fourth one is filled first, like a bottle. When it is empty, it is empty. A prepaid card. || 4. PREPAID CARD: loaded before use, cannot spend more
+Two people have a bill of nine thousand. One pays five hundred now, and the rest slowly. The other one must pay all nine. Which cards do they have? || Pays a part · must pay all → which cards? || 8
+The first one a credit card, the second one a charge card. || Credit · charge
+A list says, credit card, debit card, prepaid card, cheque. Which one is not plastic money? || Credit · debit · prepaid · cheque → not plastic money? || 4
+The cheque. || Cheque
+## Two unusual ones
+The fifth card surprises even our clerk Thimmaiah. It can put money into the bank, but it cannot take any out. || 5. CASH DEPOSIT CARD
+It is a cash deposit card. Shekharappa's son has a shop. The boy who helps him takes the day's money to the machine. With this card he can only deposit. || Only for DEPOSITS at a cash machine · useful for shops and agents
+And on the sixth one is written RuPay. This is not another kind. It says whose rails the money runs on. || 6. RUPAY = card NETWORK
+RuPay is our own network, made in India by the N-P-C-I. || RUPAY: made by NPCI (National Payments Corporation of India)
+And the shop pays no fee on a RuPay debit card, and everybody with a Jan Dhan account gets one free. || Zero MDR on RuPay debit · free with Jan Dhan
+And with the wave sign on it, you can also pay for the bus and the metro with it. One card for all cities. || NATIONAL COMMON MOBILITY CARD (NCMC): bus, metro
+A shopkeeper wants his helper to put money in, but never to take any. Which card does he give him? || Deposit yes, withdraw no → which card? || 5
+A cash deposit card. || Cash deposit card
+## Stripe and square
+Now he turns one of them over. There is a black stripe on the back, the magnetic stripe. That is the old way. || MAGNETIC STRIPE: old
+The stripe says the same thing each time, like a parrot. If a thief copies it once, he has a second card. That is skimming. || SKIMMING: copying the stripe → a cloned card
+The golden square is something else. It is a very small computer, a microprocessor chip. A card with such a chip is called a smart card. || SMART CARD: card with an embedded MICROPROCESSOR CHIP
+For each payment it makes a new secret number. If a thief copies it, it is already too late, the next one is different. || New code for each transaction → cannot be cloned
+That is why in India every card must have a chip and a PIN. A card with only a magnetic stripe cannot be issued any more. || MANDATORY in India: EMV CHIP and PIN · stripe-only cards not allowed
+There is even a world standard for how such a chip card must be made. I-S-O seven eight one six. || ISO 7816: standard for chip cards (integrated circuit cards)
+And another standard applies to shops and banks that handle card numbers: P-C-I D-S-S, the Payment Card Industry Data Security Standard, which sets how card data must be kept safe. || PCI-DSS (Payment Card Industry Data Security Standard): protection of CARD DATA
+A thief copied the stripe of one card, and watched the chip of another one. Which one can he use tomorrow? || Copied stripe · observed chip → which can be misused? || 6
+The stripe. The chip makes a new code each time. || Stripe
+Two rules, I-S-O seven eight one six, and P-C-I D-S-S. Which one is for the safety of the card data? || Card data protection → which? || 5
+P-C-I D-S-S. || PCI-DSS
+## Tap and go
+Vidya, the granddaughter, takes the card out of his hand. Grandfather, you need not even put it in. Hold it near, that is all. || CONTACTLESS: tap and go
+Four small waves are printed on it. The card and the machine speak by radio, over the width of a finger. It is near field communication, N-F-C. || NFC = NEAR FIELD COMMUNICATION
+Up to five thousand rupees you need no PIN for that. In old books it is two thousand. || Up to Rs 5,000 per transaction WITHOUT PIN · old: Rs 2,000
+Above that, he must put it in and type the PIN. The PIN is the second proof. RBI calls it the additional factor of authentication. || Above Rs 5,000: chip + PIN = ADDITIONAL FACTOR OF AUTHENTICATION (AFA)
+Shekharappa buys books for four thousand eight hundred, and a fan for five thousand five hundred. For which of them does he need his PIN? || Contactless: Rs 4,800 · Rs 5,500 → PIN for? || 6
+For the fan. || Above Rs 5,000
+## A new card is half asleep
+Keerthana gives him a brand-new card. He wants to buy something on the internet with it at once, and it says no. Is it broken? || New card, online payment refused
+No, it is half asleep. A new card works only at ATMs and in shops, and only in India. || NEW CARD: active only for ATM and PoS, in INDIA, with contact
+Online payments, international use, and tap-and-pay, he must switch on himself. He can do that any time, day or night, in the app. || Online · international · contactless: the CUSTOMER must switch on (24 × 7)
+Why so awkward? Because most people never need it. And what is asleep, nobody can steal. || Safety: less risk
+And an online store should not store his card number either. Instead, the store gets another number, which works only there. It is a token. || TOKENISATION: card number replaced by a TOKEN, valid only for this card and this merchant (or device)
+If the shop is robbed, the thieves have tokens. And these are useless anywhere else. || Stolen token = useless elsewhere
+He has just received his new card. Can he use it at a machine in Hosapete? And on a website in Singapore? || New card: ATM in Hosapete? website abroad? || 7
+At the machine, yes. On the website, no, not until he has switched it on. || ATM, PoS in India: yes · rest: switch on first
+## Three rights
+Shekharappa puts two cards aside. I never ordered these, he says. They were in the post. || Card not asked for
+A bank must not send you a card that you have not asked for. || UNSOLICITED cards: not allowed
+And before an old one is renewed, the bank must ask you if you still want it. || Before renewal: option to decline
+And if you want to close a credit card and owe nothing, it must be done within seven working days. || CLOSE a credit card: within 7 WORKING DAYS (no dues)
+If the bank is late, it pays you five hundred rupees for each day. || Delay: Rs 500 per calendar DAY to the customer
+He has written a letter, it took three days too long, and he owed nothing. How much must the bank pay him? || Closed 3 days late → bank pays? || 7
+One thousand five hundred rupees. || 3 × Rs 500
+## Ajaigarh, Ken Commercial Bank
+Now some practice. Take the cards with you to another desk. In Ajaigarh, below an old fort, Deepali of Ken Commercial Bank has a line of people with cards. || Case: Ken Commercial Bank, Ajaigarh · Deepali
+Parvez paid by tapping at a restaurant, and lost the card an hour later. He fears that somebody can buy a motorcycle with it by tapping. Can that happen in one payment? || Q1. Lost card, tap for Rs 80,000 → ? || 7
+No. Above five thousand rupees the PIN is needed. He should block it all the same, at once. || Limit Rs 5,000 per tap · block the card
+Bhanu has a card on which he must pay the whole bill each month. He calls it his credit card. What is it really? || Q2. Full bill each month → ? || 5
+A charge card. || Charge card
+A machine at the station still wants to read the stripe first. Is that allowed for a chip card? || Q3. Chip card read by its stripe → allowed? || 5
+No. The chip and the PIN must be used. || Chip and PIN mandatory
+Deepali's cousin sells shoes on the internet, and he wants to store the card numbers of his customers. What may he keep instead? || Q4. Merchant stores what? || 5
+Tokens. || Token, not the card number
+## Five questions, the way they come in the paper
+Five from the paper. One. Which card has a microprocessor chip in it? || 1. Card with a microprocessor chip? || 4
+The smart card. || Smart card
+Two. Who developed RuPay? || 2. RuPay developed by? || 4
+The N-P-C-I. || NPCI
+Three. Which technology is behind tap and go? || 3. Tap and go: technology? || 5
+Near field communication, N-F-C. || NFC
+Four. Which card must be paid in full on the due date? || 4. Full payment on due date? || 5
+The charge card. || Charge card
+Five. Which I-S-O standard is for chip cards? || 5. ISO standard for chip cards? || 5
+Seven eight one six. || ISO 7816
+## From memory
+Before the cards go back into the drawer, let us quickly check three things. One. Four cards. Own money, borrowed money, borrowed but paid in full, filled before. What are they called? || Memory 1: four cards? || 9
+Debit, credit, charge, prepaid. Second. Why is the chip better than the stripe? || Memory 2: chip better, why? || 6
+Because it makes a new code each time. And the last. Where does a new card work before you switch on anything? || Memory 3: new card works? || 5
+At ATMs and in shops, in India. || Domestic ATM and PoS
+Shekharappa explains it to Vidya as he once did in class. This one takes my money. This one lends me some. This one lends, but it wants everything back at once. And this one is a bottle. The gold in it thinks, the black on it only repeats. And what I do not need, I leave asleep. || M: centre "C05: cards" · "Debit own · credit borrowed, part payment · charge full payment, annual fee · prepaid loaded · cash deposit card" · "RuPay: NPCI, zero MDR on debit, NCMC" · "Chip and PIN mandatory (EMV), ISO 7816 · stripe can be copied · PCI-DSS protects card data" · "NFC tap: up to Rs 5,000 without PIN" · "New card: domestic ATM and PoS only · tokens online" · "Close in 7 working days or Rs 500 a day"
+One is left over in his hand. It is for his grandson's birthday, five thousand rupees are on it, and it is from a company that is not a bank. Is that allowed? || Homework: a gift card from a non-bank company → allowed? how much?
+He keeps one card in front, the oldest one. It is his library card of nineteen seventy-one. That one, he says, was never declined. || Next: prepaid money, and the bank in your phone

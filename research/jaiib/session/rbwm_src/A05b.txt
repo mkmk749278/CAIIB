@@ -1,0 +1,107 @@
+# A05b · "A bad year, and nobody's fault" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Three groups of factors behind a bank's profit; what presses on margins today; how a branch improves its profit and keeps it; steps 3, 5 and 6 of the plan of A05
+- Syllabus: A4.13, A4.15, A4.16 (factors affecting profitability; steps to improve; continuous improvement).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Lokesh (cashier), Mrs Deshpande (retired teacher). Case: Gangolli Commercial Bank, Byndoor: Dinesh, Mrs Kini.
+- Greeting / goodbye: fresh for A05b.
+===
+## Opening
+A letter from head office lies on the counter of Bhadra Bank in Davanagere, face down, as if that could help. The staff are standing around it. There is space for you between Rahmath and the water filter. || JAIIB Retail Banking & Wealth Management · Module A · May / June 2027
+Our profit is lower than last year. Everybody has worked as before, nobody has made a mistake. || Profit is down, nobody made a mistake
+You took this question with you from our last class. What can happen outside our doors that takes away our profit? || Homework: what happened outside?
+The rain, says Lokesh, the cashier. People laugh, but our manager Poornima does not. Write that down, she tells our new sales officer Chethan. Lokesh is on the right track. || The rain?
+## The weather of the whole country
+If the rain fails, the farmers around us earn less, the shops sell less, and nobody wants a loan. That is bigger than any bank. || Farmers earn less → shops sell less → fewer loans
+Picture three circles around our profit. The outermost circle is the whole economy of the country, what we call macroeconomic factors, where macro means large. || 1. MACROECONOMIC factors: the whole economy
+The first one is growth. When the country produces more, G-D-P grows, and people borrow and pay back. The profit of banks goes up. || GDP GROWTH → bank profit UP
+G-D-P, Gross Domestic Product, is the total value of all goods and services a country produces in a year. || GDP = value of all goods and services made in a year
+The second one is inflation, rising prices. Our salaries and our bills go up, and the customers have less left to save. The profit goes down. || INFLATION → bank profit DOWN
+And the third one is the policy of RBI on interest rates. When it changes the repo rate, the rate at which it lends to banks, all our rates move. || RBI POLICY: repo rate and rate cycles
+An exam sentence says, bank profits rise with G-D-P and fall with inflation. Is this about the whole economy, about the banking industry, or about one single bank? || GDP and inflation: economy, industry, or one bank? || 7
+About the whole economy. These are macroeconomic factors. || Macroeconomic
+## The street with all the banks
+Now come one step nearer. Look out of the window, says Poornima. When I started here, there were two banks in this street. || Two banks, long ago
+Today there are seven, a finance company, and a fintech app that gives loans at midnight. They all want the same customer. || Seven banks, an NBFC, an app
+So everybody pays the saver a little more, and takes a little less from the borrower. || Pay more, charge less
+These things press on all banks in the same way. We call them industry-specific factors. || 2. INDUSTRY-SPECIFIC factors: all banks alike
+The rules belong here too. Each bank must give a part of its loans to farmers, small firms and other groups that the government puts first. That is priority sector lending. || PRIORITY SECTOR LENDING targets
+And each must keep enough capital of its own, by the Basel rules. || BASEL III: minimum capital
+Now, what is happening in this street today? Two things, and the paper has asked them in a tricky way. The margins are getting narrower. || Today: interest margins NARROWING
+And deposits are growing more slowly, because people put their savings into mutual funds and shares. || Today: deposit growth SLOWING (savers move to mutual funds, shares)
+Someone writes, the banks suffer today because margins become wider and deposits grow faster. What is wrong with it? || "Margins wider, deposits faster" → ? || 8
+Both parts are the wrong way round. Narrower margins, slower deposits. || Narrower · slower
+## Inside our own house
+And the third circle is our own bank. Here we cannot blame the rain. || 3. BANK-SPECIFIC factors: our own house
+Rahmath puts her finger on a list. Loans that have gone bad. They hurt us twice. || Bad loans (NPAs) hurt TWICE
+First, a loan that is an N-P-A, a non-performing asset, brings no more interest into our books. || Hit 1: NO INTEREST income is booked
+And second, we must put money aside for the loss, the provision. It comes out of our profit. || Hit 2: PROVISION out of the profit
+A good loan of ten lakh at ten per cent becomes an N-P-A. We set aside one and a half lakh for it. How much worse is our year, interest and provision together? || Rs 10 lakh at 10 %, provision Rs 1.5 lakh → how much worse? || 18
+Two and a half lakh. One lakh of interest is gone, and one and a half lakh is set aside. || 1.0 + 1.5 = Rs 2.5 lakh
+Then, whose money do we lend? If much of it is from savings and current accounts, our CASA, we pay little for it, and the margin is wide. || CASA share high → cheap funds → wider margin
+Then our costs, for people, rooms and computers. || Staff, branch and IT costs
+And our fees. When interest income falls, fees from insurance, cards and foreign exchange hold us up, like a cushion. || FEE INCOME = a cushion when rates move
+Three causes of a bad year. A new fintech in town, a fall in G-D-P, and too many bad loans in our own books. In which of the three circles is each of them? || New fintech · fall in GDP · own bad loans → which circles? || 16
+Industry, macroeconomic, and bank-specific. || Industry · macro · bank-specific
+## What can we do on Monday?
+So the rain we cannot change, the street only a little. But the house we can. Poornima turns the letter around and writes on the back. || What can WE change?
+First. More business, or a better margin on each rupee? Chethan says, more business. Lokesh says, a better margin. || Volume or spread?
+Both. A branch improves with more volume and with a wider spread. If the paper offers you, one, the other, or both, take both. || BOTH: more business VOLUME and wider interest SPREAD
+More volume does not mean any loan to anybody. It means cheap deposits, and good loans. || Low-cost CASA + QUALITY loans
+There is a number for it, the credit deposit ratio. How much of each hundred rupees of deposits have we lent out? || CREDIT DEPOSIT RATIO = loans ÷ deposits × 100
+Second, more fees. The nice thing about a fee is that we lend nothing, so we also need no capital behind it. || FEE INCOME: no loan, so NO CAPITAL is used up
+Lockers, insurance, mutual funds, cards, and the pension product N-P-S, the National Pension System. || Lockers · insurance · mutual funds · cards · NPS
+Third, stop the leak before the roof falls in. Look carefully before you lend. And when an instalment is even one day late, call the borrower immediately. || Good appraisal BEFORE · follow-up from day 1 (SMA) · quick recovery
+Fourth, no money that sleeps. Every evening Lokesh had twenty lakh too much in the safe. Cash earns nothing. Now he sends it away before four. || Less IDLE CASH · smaller bills for rent and power · routine work to digital channels
+A branch sells insurance for two lakh of commission, and gives a loan that also brings two lakh. For which of the two does the bank need capital of its own? || Rs 2 lakh commission · Rs 2 lakh from a loan → capital needed for? || 7
+For the loan. || Loan needs capital, fee does not
+## The cheapest mistake
+Chethan has a fifth idea. Let us close the second counter, he says. It costs us four lakh a year. || Close the second counter?
+At this moment Mrs Deshpande comes in, the retired teacher. She sees the queue, looks at her watch, and goes out again. || A customer turns around at the door
+She has eleven lakh in our branch, says Rahmath. And her son is just looking for a home loan. || Rs 11 lakh, and a home loan
+That is the point that has been asked three times. Cutting costs so that the customer suffers does not improve the profit. || Cutting costs AT THE EXPENSE OF CUSTOMER SATISFACTION ✗ (asked 3 times)
+A new customer costs us far more than keeping an old one. The book says retention for keeping, and churn when they leave. || RETENTION is cheaper than winning new customers · CHURN = customers leaving
+And how much of a customer's banking is done with us, and how much with others? That is the share of wallet. Hers was very large. || WALLET SHARE: how much of the customer's business is with us
+Chethan runs after her. She comes back, and he brings her a chair. The second counter stays open. || The counter stays open
+Which one does not help the profit: fewer bad loans, closing counters while people wait, better relations with customers, more fees? || Fewer bad loans · closing counters while people wait · better relations · more fees: which does NOT help? || 8
+Closing the counters while people wait. || Hurting the customer
+## Good this year, and in ten years
+One good quarter is easy, says Poornima. The art is to be good for ten years. For that there are three more things. || Sustained profitability
+One is the right price for the risk. A customer with a long, clean history pays a little less, and a risky one pays more. || RISK-BASED PRICING of loans
+Head office then looks at the return after the risk has been counted in. It is called the risk-adjusted return on capital, R-A-R-O-C. || RAROC = RISK-ADJUSTED RETURN ON CAPITAL
+The second is people. A new computer alone does not do it. || TECHNOLOGY ALONE is not enough
+People must know what is expected of them. A clear list of goals for each one, that is a scorecard. || Clear goals: SCORECARD (KPIs)
+And good work must be seen, with a word of praise, or with a reward. || MOTIVATION and rewards
+But careful with goals. If I count only how many cards you sell, you will sell a card to a man who needs none. So the goals must fit a profit that lasts, not only numbers. || Goals tied to LASTING profit, not to volume alone
+And the third is strong compliance and clean hands, one big fine from RBI, or one scandal in the newspaper, eats up the work of years. || COMPLIANCE and governance: no penalties, no loss of reputation
+A bank buys the best software in the country, and does not train its staff and does not tell them their goals. Will the profit per employee rise by itself? || Best software, no training, no goals → productivity rises? || 6
+No. Technology alone is not enough. || Technology + people + goals
+## Byndoor, Gangolli Commercial Bank
+Now some practice. We turn the letter over again and go to the coast. In Byndoor, Dinesh is the manager of a branch of Gangolli Commercial Bank. || Case: Gangolli Commercial Bank, Byndoor · Dinesh
+Prices have risen strongly all over the country, and his costs with them. To which group of factors does that belong? || Q1. Inflation → which group? || 6
+To the macroeconomic ones. || Macroeconomic
+A boat loan of twenty lakh at nine per cent has gone bad. He needs a provision of three lakh. How much does this hurt his profit for the year in total? || Q2. 9 % of 20 lakh + 3 lakh = ? || 18
+Four lakh eighty thousand. One lakh eighty of lost interest, and three lakh of provision. || 1.8 + 3.0 = Rs 4.8 lakh
+Mrs Kini, from head office, says, sell fewer insurance policies, they need too much of our capital. Is she right? || Q3. Insurance commission uses capital? || 6
+No. Fees need no capital. || Fee income is capital-light
+Then she offers him a choice. Send away the lady at the help desk, or start calling late payers on the first day. Which one does he choose, and why? || Q4. Help desk away, or calls from day one? || 9
+The calls. They stop bad loans early. Without the help desk, he loses customers. || Early follow-up, not worse service
+## Five questions, the way they come in the paper
+Five from the paper. One. Is competition from fintechs a macroeconomic factor or an industry-specific one? || 1. Fintech competition → ? || 6
+Industry-specific. || Industry-specific
+Two. Does the profit of banks rise or fall when inflation rises? || 2. Inflation up → profit? || 5
+It falls. || Falls
+Three. In which two ways does an N-P-A hurt the profit? || 3. NPA hurts in two ways? || 9
+No interest is booked, and a provision is needed. || No interest + provision
+Four. Can a branch improve by volume, by spread, or by both? || 4. Volume, spread, or both? || 5
+By both. || Both
+Five. Which measure looks at the return on capital after the risk has been counted in? || 5. Return after counting the risk → ? || 7
+R-A-R-O-C, the risk-adjusted return on capital. || RAROC
+## From memory
+The letter is full of writing on both sides, so let us check three things from memory. One. What are the three circles around our profit? || Memory 1: three groups of factors? || 11
+The whole economy, the industry, and our own bank. Two. What do we call it when customers leave us? || Memory 2: customers leaving = ? || 5
+Churn. And the last one. We have deposits of fifty crore and loans of thirty-five. What is the credit deposit ratio? || Memory 3: 35 ÷ 50 % = ? || 12
+Seventy per cent. || 70 %
+Mrs Deshpande's son comes that same evening, with a file under his arm. Home loan, he says. My mother tells me that you get a chair here. || M: centre "A05b: what moves profit" · "Macro: GDP up = good, inflation up = bad, RBI rates" · "Industry: competition, priority sector, Basel · margins narrower, deposits slower" · "Bank: NPAs hurt twice, CASA, costs, fees" · "Improve: volume + spread · fees without capital · early follow-up · no idle cash" · "Never save at the customer's expense" · "For good: risk-based price, RAROC · people, scorecard, rewards · clean hands"
+We have now walked through the whole first module. We know why a bank wants small customers, and if it earns on them. But what does a person need who comes in through that door? Think of the last thing that you yourself bought. Did you need it, or did you want it? || Homework: the last thing you bought: a need or a want?
+Outside, it begins to rain. Lokesh opens the window a little and smiles. || Next: Module B, what a customer really needs

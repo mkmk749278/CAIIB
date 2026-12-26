@@ -1,0 +1,88 @@
+# C10 · "Dear Customer, Press Here" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of C10 (phishing, smishing, vishing, whaling and other frauds on people)
+- Syllabus: C7.2, C7.7 (social engineering, cyber frauds, customer awareness).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Puttamma (flour mill), Venkoba (retired postman). Case: Rangit Commercial Bank, Namchi: Dawa, Yangchen, Sangay.
+- Greeting / goodbye: fresh for C10.
+===
+## Opening
+Do not touch it. Puttamma's phone lies on the counter of Kadamba Bank like a dead scorpion, and there is a message on it. Dear customer, your account will be closed today. Press here. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+Our manager Gowri looks at it from both sides. Our logo is on it. Our colours are on it. And it is not from us. You were asked what kind of attack that is. || Homework: a false message with the bank's sign → what kind of attack is that?
+It has a name, and the name depends only on one thing: how does it come? || Name of the attack ← the WAY it comes
+## The lock is strong, the person is weak
+Our computers are behind thick walls. To break them is hard work. So the thief thinks, why should I break the lock, if somebody opens for me? || Easier to trick a person than a computer
+He makes people afraid. Or he puts them in a hurry. Or he speaks like the police. That is social engineering. || SOCIAL ENGINEERING: tricks PEOPLE, through fear, hurry, authority
+Look at the message again. Today, it says. If you have time to think, you do not press. || "Today!" = hurry
+A thief breaks into a server through a hole in a programme. Another one calls the clerk, and asks for the password. Which one uses social engineering? || Hole in a programme · asks the clerk → social engineering? || 6
+The second one. || Tricks a person
+## One family of thieves
+All of them fish. They throw out a hook, and wait. So the family is called phishing, only written with P-H. || PHISHING: fishing for secrets
+Phishing in the narrow sense comes by e-mail. The link in it leads to a page that looks exactly like ours. There you type your password, and he has it. || PHISHING: false E-MAIL + look-alike WEBSITE → password, PIN, OTP, CVV
+But Puttamma has no e-mail. Hers came as an S-M-S. Then it is smishing. S-M-S and phishing, joined into one word. The paper has asked it more than twenty times. || SMISHING = SMS + phishing (asked over 20 times)
+And if a friendly voice calls? Sir, your K-Y-C is not complete, please tell me the code. That is vishing, with V for voice. || VISHING = VOICE call: "your KYC is pending"
+So look at how it comes. E-mail, phishing. S-M-S, smishing. Voice, vishing. || E-mail → PHISHING · SMS → SMISHING · voice → VISHING
+Somebody calls, and says that he is from the bank. A text message asks for the PIN. What are the two called? || Call "from the bank" · text asking for the PIN → names? || 8
+The call is vishing, the text message is smishing. || Vishing · smishing
+Sometimes the message has a number in it: call us. If you call, an automated voice answers, the I-V-R. Press one, type your card number. It sounds just like a real bank. || Number in the false SMS → false automatic voice (IVR)
+So never call a number that comes with the message. Take the one on the back of your card. || Use only the number printed on the CARD
+## Small fish and whales
+Most thieves throw out one large net, for ten thousand people at once. || Ordinary phishing: to everybody
+But some know exactly whom they want. They have read that Gowri went to a wedding, and they write to Gowri about that wedding. That is spear phishing, with one spear for one fish. || SPEAR PHISHING: aimed at ONE person or firm, with personal details
+And if the fish is very large, the chairman or a director? Then it is a whale. That is whaling. || WHALING: aimed at TOP people, chairman, directors
+Some exam questions put in fake terms like dolphining or mishing, neither of them exists. || DOLPHING ✗ · MISHING ✗: no such words
+Vishing, mishing, whaling. Which one is not a real name? || Vishing · mishing · whaling → not real? || 5
+Mishing. || Mishing
+A fake email comes to the managing director, with the name of his school in it. What is that? || Letter aimed at the managing director → ? || 5
+Whaling. || Whaling
+## Tricks without a hook
+Old Venkoba, the retired postman, is waiting behind Puttamma. I am too clever for that, he says. But he already looks a little pale. || More tricks
+He wanted to sell his cycle on the internet. The buyer sent him a Q-R code. Scan it, he said, then you get the money. || "Scan the QR to receive"
+You know the rule. To receive money, you never scan, and you never type a PIN. A Q-R code is only for paying. || QR and PIN: only to PAY, never to RECEIVE
+Another one said, I will help you, just install this small screen-sharing app on your phone. And then he could see everything on Venkoba's screen. || SCREEN-SHARING / remote-access app: the thief sees all
+Then there is the one who does not touch your phone at all. He goes to the telephone company with false papers, and gets a second SIM card with your number. This is a SIM swap. || SIM SWAP: a second SIM with your number
+From that minute the codes of the bank go to him. If your phone is suddenly dead for hours, ask why. || OTP goes to the thief · sign: no network
+And at the railway station there is a free public U-S-B port for charging. What if it does not only give power, but also steals data? That is juice jacking. || JUICE JACKING: public USB charger puts bad software on the phone or steals data
+Venkoba's nephew got an offer. Let some money go through your account, and keep two per cent. He thought that this was a job. || "Money through your account for a commission"
+It is stolen money. And he would be a money mule, like a mule that carries the load for a thief. || MONEY MULE: account used to move stolen money
+A man's phone has no network since noon. In the evening his account is empty, but he told nobody any code. Which trick was that? || No network, then account empty → trick? || 6
+A SIM swap. || SIM swap
+## What do we do now?
+Puttamma has not pressed, thank God. But what if she had? || If it has happened
+Call at once, the bank and one nine three zero. That is the national helpline for cyber fraud. In older books it is one five five two six zero. || HELPLINE 1930 (old: 155260)
+There is also the official government portal, cybercrime dot gov dot in. || cybercrime.gov.in
+Every minute counts, because money can still be stopped on its way. || Fast = money may be stopped
+And so that people know all these tricks, RBI has made a small book, in March twenty twenty-two. BE(A)WARE is its name. || RBI booklet "BE(A)WARE", 7 March 2022
+We ourselves have duties too. We must search for fake pages and fake apps, and get them taken down. || Banks: ANTI-PHISHING service to find and close false sites and apps
+And our I-T security team must know how fraudsters think. If you know the tricks, you see them coming. || IT staff must know ATTACK PATTERNS → detect early, respond
+Puttamma's cousin has typed his code into a false page. What is the first thing that he does? || Code given to a false page → first step? || 5
+He calls the bank and one nine three zero, at once. || Bank + 1930
+## Namchi, Rangit Commercial Bank
+Now some practice. Up in the mountains the same hooks hang in the water. In Namchi, Dawa of Rangit Commercial Bank keeps a board with the best lies of the week. || Case: Rangit Commercial Bank, Namchi · Dawa
+Yangchen got a text message from a parcel service, with a link, five rupees to pay. Which name does Dawa write under it? || Q1. Parcel SMS with a link → ? || 5
+Smishing. || Smishing
+Sangay was called by the electricity board. Light off at nine, unless you put in this app. Which two tricks are in it? || Q2. Call + "install this app" → two tricks? || 8
+Vishing, and a screen-sharing app. || Vishing · remote access
+The chairman got a letter about his own golf club, with a file in it. And that one? || Q3. Personal letter to the chairman → ? || 5
+Whaling. || Whaling
+And a colleague writes to customers, reply with your PIN, so that we can protect you. He means it well. Is that good? || Q4. Bank asks for the PIN by SMS → ? || 5
+Never. A bank does not ask for a PIN. Anyone who does is a thief. || Bank never asks for PIN, OTP, password
+## Five questions, the way they come in the paper
+Five from the paper. One. A false S-M-S wants your password. What is that called? || 1. False SMS wants the password → ? || 4
+Smishing. || Smishing
+Two. What does the V in vishing stand for? || 2. V in vishing? || 4
+For voice. || Voice
+Three. Attacks on top managers are called what? || 3. Aimed at top managers → ? || 5
+Whaling. || Whaling
+Four. Does social engineering attack the machine, or the person? || 4. Social engineering: machine or person? || 4
+The person. || Human being
+Five. What is the national number after a cyber fraud? || 5. National helpline? || 5
+One nine three zero. || 1930
+## From memory
+The scorpion is gone, Puttamma has deleted the message, so let us quickly check three things from memory. One. Three ways, three names? || Memory 1: three ways, three names? || 8
+E-mail, phishing. S-M-S, smishing. Voice, vishing. Second. When do you need your PIN? || Memory 2: PIN when? || 5
+Only for paying, never for receiving. And the last. How do you notice a SIM swap? || Memory 3: sign of a SIM swap? || 6
+The phone has no network any more. || No network
+Venkoba makes a rule out of it, and he will put it up in the post office. If it is in a hurry, wait. If it asks for a code, say no. If it wants to help you, ask who sent it. And if you still make a mistake, call one nine three zero right away, without feeling ashamed. || M: centre "C10: tricks on people" · "Social engineering: fear, hurry, authority" · "E-mail phishing · SMS smishing · voice vishing · one person spear · top people whaling · mishing, dolphing ✗" · "QR and PIN only to pay · screen sharing · SIM swap · juice jacking · money mule" · "1930, cybercrime.gov.in, BE(A)WARE" · "Bank never asks for PIN or OTP"
+In the computer room the telephone rings. Something is wrong. The website of the bank is so slow that nobody can come in. And yet nobody has pressed anything. || Homework: the website is flooded, nobody can come in → what kind of attack?
+Our clerk Thimmaiah has got an S-M-S too. Congratulations, you have won a car. He has never owned a driving licence. || Next: what they do to our machines

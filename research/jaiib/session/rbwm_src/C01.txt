@@ -1,0 +1,107 @@
+# C01 · "Two tea stalls" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · What marketing is, selling against marketing, five orientations, three dimensions, customer and consumer, the four stages, SWOT, segmentation, market development; first part of the plan of C01
+- Syllabus: C1.1 (marketing in retail banking).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); two tea stalls, Govinda and Shakuntala. Case: Samudravalli Commercial Bank, Hunsur: Deeksha, Mr Pais.
+- Greeting / goodbye: fresh for C01.
+===
+## Opening
+Across the road from Bhadra Bank there are two tea stalls, eleven steps apart. The same milk, the same price. Two people are standing at Govinda's stall, and nineteen at Shakuntala's. Take a glass too, and stand with us in the longer queue. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+Why should a customer come to us at all? Our last class ended with this question. Chethan has been looking for the answer since eight o'clock, in this queue. || Homework: why should a customer come to us?
+Govinda shouts, tea, tea, hot tea. Shakuntala says to the bus driver, less sugar today, right, because of your doctor? || Govinda shouts · Shakuntala knows
+And there you have the whole lesson. || One sells, the other understands
+## To push or to understand
+Govinda has tea, and wants to get rid of it. That is selling. It begins with the product. || SELLING: starts with the PRODUCT, pushes it
+Shakuntala looks at who stands in front of her, and then she makes the tea. That is marketing. It begins with the customer's need. || MARKETING: starts with the customer's NEED
+And she makes a profit from it, that is part of marketing too: finding what people need, satisfying it, and earning a profit. || Identify, anticipate and satisfy needs, PROFITABLY
+Marketing is not just advertising, and it is not simply cutting costs either. || NOT only advertising · NOT cost cutting
+Our head office says, sell two hundred insurance policies by Friday, no matter to whom. Is that selling or marketing? || "200 policies by Friday, to anybody" → which? || 6
+Selling. || Selling
+And what is the key to real marketing? One word, relationship. She has been talking to them every day for eleven years. || Key: CONTINUOUS CONTACT, understanding needs
+## Five ages
+The banks did not always think like this. They went through five orientations, one after another. || Five orientations
+In the first, people were glad if there was any bank at all. That is the production orientation. || 1. PRODUCTION: just be available
+In the second, the bank made the passbook more beautiful. That is the product orientation. || 2. PRODUCT: better features
+In the third, it went from door to door. That is the selling orientation. || 3. SELLING: push it
+In the fourth, it asked, what do you need? That is the marketing orientation. || 4. MARKETING: what is needed?
+And in the fifth, it thinks of the customer's whole life, and of the town in which he lives. That is the relationship, or societal, orientation. || 5. RELATIONSHIP, SOCIETAL: long term, ethical
+A bank writes on its wall, ask us what you need. Which of the five orientations is that? || "Ask us what you need" → which age? || 6
+The fourth, marketing. || Marketing
+## Three legs
+A stool stands on three legs, and so does marketing. The first is customer orientation. Everything begins with the customer. || 1. CUSTOMER orientation
+The second is integrated effort. All departments work together. What use is Chethan's smile, if the loan desk makes the customer wait for nine weeks? || 2. INTEGRATED effort: all departments together
+And the third is the goal, profit. || 3. GOAL: profit
+For this, everybody in the bank must know the same about a customer, so all of it is kept in one central system. || One UNIFIED, CENTRAL customer system (CRM, core banking)
+The counter knows nothing of the complaint that a customer made in the app. Which leg is broken? || Counter knows nothing of the complaint in the app → which leg? || 7
+The second, integrated effort. The departments do not work together. || Integrated effort
+## Who is the customer?
+Now a small thing which is often asked. A father opens an account for his daughter, and she uses it. Who is the customer? || Father opens, daughter uses
+The one who buys, so the father. The one who uses it, the daughter, is the consumer. || CUSTOMER buys · CONSUMER uses
+And there are customers inside the bank, too. Chethan needs an answer from the loan office, so he is its internal customer. || EXTERNAL customer: outside · INTERNAL customer: STAFF and units
+Why is this important? If a clerk is treated badly inside, he will not smile at the counter. || Well-treated staff → good service
+Chethan asks the computer department for a new password. What kind of customer is he? || Chethan needs a password from IT → which customer? || 5
+An internal one. || Internal
+## Four steps
+How does a bank go about its marketing? In four stages, and always in this order. || Four stages, in order (asked 11 times)
+The first is analysis. What are we good at, what do others do, and what do people say when we ask them in a survey? || 1. ANALYSIS
+The second is planning. Which customers do we want, and with what product? || 2. PLANNING
+The third is implementation. Now the plan is carried out. || 3. IMPLEMENTATION
+And the fourth is control. Has it worked? || 4. CONTROL
+Analysis, planning, implementation, control. || Look · plan · do · check
+In the analysis you need a tool with four boxes. Two of them look inside the bank, strengths and weaknesses. || Inside: STRENGTHS · WEAKNESSES
+And two look outside, opportunities and threats. || Outside: OPPORTUNITIES · THREATS
+The four first letters make its name, SWOT. || SWOT analysis: part of ANALYSIS
+A new college is being built next door. In which box does Chethan write that? || New college next door → which box? || 5
+In opportunities. || Opportunity
+The third stage, implementation, is about people and their skills, how they work together by one plan, who decides, what is rewarded, and the culture of the bank. || IMPLEMENTATION: people, culture, structure, decisions, rewards, skills, action plans
+What comes after planning? || After planning? || 5
+Implementation. || Implementation
+## For whom?
+You cannot make one tea for everybody. So inside the plan there are three small steps. || S-T-P
+First you sort the people into groups, by age, by income, by place, by how they behave. That is segmentation. || SEGMENTATION: age · income · place · behaviour
+Then you choose one or two of the groups. That is targeting. || TARGETING: choose the group
+And then you make sure that they have a clear picture in mind when they hear your name. That is positioning. || POSITIONING: a clear picture in the customer's mind
+Shakuntala is the one who remembers your sugar. That is her place in every customer's mind. || Difference: what they think of when they hear you
+Now take a new credit card. What does the bank look at first? The customers' demographics, who they are, how old, and what they earn and spend. || New credit card: first the CUSTOMERS' DEMOGRAPHICS
+A bank says, we are the bank for nurses. Which of the three steps is that, segmentation, targeting, or positioning? || "We are the bank for nurses", in everyone's mind → which step? || 7
+Positioning. || Positioning
+## Where to grow?
+If you want to sell more, there are four ways. The first is more of the same product to the same customers. That is market penetration. || MARKET PENETRATION: same product, same customers
+The second is a new product for the same customers. That is product development. || PRODUCT DEVELOPMENT: new product, same customers
+The third is the same product for new customers. That is market development. || MARKET DEVELOPMENT: same product, NEW customers
+And the fourth is a new product for new customers, the boldest one. That is diversification. || DIVERSIFICATION: new product, new customers
+In a case from the paper, a bank wants to sell its credit cards to more people than now, to groups that have none yet. || Case: XYZ Bank, credit cards for new groups
+It has the card already, and only the people are new. Which of the four ways is it? || Same card, new groups → ? || 7
+Market development. || Market development
+The textbook also has a checklist for marketing, one long word, propagate. It is nine things to think of. The first three are product, risk and opportunity. || PROPAGATE: P Product · R Risk · O Opportunity
+Then come people, appetite and geography. And the last three are attributes, training and education. || PROPAGATE: Product · Risk · Opportunity · People · Appetite · Geography · Attributes · Training · Education
+## Hunsur, Samudravalli Commercial Bank
+Now some practice. In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch. || Case: Samudravalli Commercial Bank, Hunsur · Deeksha
+Mr Pais, the manager, wants to print two thousand leaflets today. What does she ask him to do first? || Q1. Leaflets today? First comes … || 6
+Analysis. || Marketing analysis
+She finds that the branch is the only one with a counter for tobacco growers. Which box is that? || Q2. Only branch with a growers' counter → which box? || 5
+A strength. || Strength
+She sorts the customers into growers, teachers and pensioners. What is this called? || Q3. Growers, teachers, pensioners → ? || 6
+Segmentation. || Segmentation
+And in the end she counts whether more customers have come. Which stage is that? || Q4. Counting the result → which stage? || 5
+Control. || Control
+## Five questions, the way they come in the paper
+Five questions from past papers now. One. What are the four stages, in order? || 1. Four stages? || 10
+Analysis, planning, implementation, control. || Analysis → Planning → Implementation → Control
+Two. In which stage does SWOT belong? || 2. SWOT belongs to? || 5
+Analysis. || Analysis
+Three. In which stage does the bank bring people, culture and rewards together? || 3. People, culture, rewards? || 5
+Implementation. || Implementation
+Four. What is marketing, in one line? || 4. Marketing is? || 8
+To find and satisfy what customers need, at a profit. || Satisfying needs profitably
+Five. Does marketing consist only of advertising? || 5. Marketing = advertising? || 5
+No. || No
+## From memory
+Our tea has come. Before we finish, let us check three things from memory. One. Name the three legs of marketing. || Memory 1: three dimensions? || 9
+Customer orientation, integrated effort, and profit. Two. Who is the customer, the one who buys, or the one who uses? || Memory 2: customer = buys or uses? || 5
+The one who buys. And the last one. What do we call it if the same product goes to new customers? || Memory 3: same product, new people? || 6
+Market development. || Market development
+Shakuntala puts a glass down in front of Chethan. You are the one who burns his tongue, she says, so I have cooled it. || M: centre "C01: marketing" · "Selling pushes, marketing understands" · "Five ages" · "Customer, integrated, profit" · "Customer buys, consumer uses; staff = internal" · "Analysis (SWOT), planning, implementation, control" · "STP" · "Market development"
+What exactly does she do better than he does? The tea is the same, and so is the price. Make a list for our next class. || Homework: same tea, same price: what else is different?
+Govinda has stopped shouting. He is looking across, and counts too. || Next: the seven Ps

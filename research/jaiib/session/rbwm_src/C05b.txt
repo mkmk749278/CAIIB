@@ -1,0 +1,107 @@
+# C05b · "Four million pages" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Building CRM: four pillars, seven steps, four stages, data warehouse and data mining, software features, why it fails, benefits; second part of the plan of C05
+- Syllabus: C4.3 to C4.5, C4.7 (implementation of customer relationship management).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Sowmya from the head office, in charge of the new system. Case: Varaha Commercial Bank, Yelamanchili: Akshay, Mrs Menezes.
+- Greeting / goodbye: fresh for C05b.
+===
+## Opening
+There are two Rahmaths in the computer. Both live in Davanagere, both were born in May. One has a savings account and the other a locker. Rahmath of Bhadra Bank looks at the screen and says, that is me, twice. Hello, whichever of you that may be. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+Our last class left you with a question, where does a bank with four million customers begin? || Homework: 4 million customers: where does one begin?
+It begins here, by finding out who is who. Before we send anybody a birthday card, we must know that there is only one of her. || First: WHO is who
+## Four stages
+Sowmya from the head office is building our new C-R-M system. She draws four circles on the board, in a row. These are the four stages. || Four stages, in this order
+The first stage is identify. Who is this customer, across all our accounts? || 1. IDENTIFY: know who the customer is, across all accounts
+The second is differentiate. What kind of customer is she, and what does she need? || 2. DIFFERENTIATE: group by value and need
+The third is interact. We talk to her, in the branch, on the phone, in the app. || 3. INTERACT: talk, on every channel
+And only at the end comes customise. We make an offer that fits her. || 4. CUSTOMISE: fitting product, price, service
+Identify, differentiate, interact, customise. The order is what the paper asks. || Know · sort · talk · tailor
+What happens if a bank skips the first stage? Then Rahmath gets the same letter twice, for a loan that she does not want. || Skip the first → double letters, wrong offers
+A bank sends tailor-made offers to all its customers, but many of them are in its lists two or three times. Which stage did it skip? || Tailored offers, untidy lists → which stage was skipped? || 6
+The first one, identify. || Identification
+## Four pillars
+The stages tell us what to do. To carry them out, the system stands on four pillars. || Four pillars
+The first is strategy, the goal that we want to reach. || 1. STRATEGY: clear aims
+The second is people. They must be trained, and they must want it. || 2. PEOPLE: training, attitude, rewards
+The third is process, the way work flows from a customer's first request to the final resolution. || 3. PROCESS: steps from end to end
+And the fourth is technology. || 4. TECHNOLOGY: database, analysis, tools
+Technology comes last in this list, and that is no accident. || Technology comes last
+A bank buys the best C-R-M software in the world. But nobody trained the clerks, so they still write on slips of paper. Which pillar is weak here? || Best program, untrained clerks → which pillar? || 6
+People. || People
+## Step by step
+Now, how does Sowmya bring this system into the bank? In seven steps. First she writes down the aims, and whether they are worth the cost. || 1. AIMS and business case
+Second, she builds a team from all departments. || 2. A team from ALL departments
+Third, she cleans the data and designs the processes. || 3. Clean the DATA, design the steps
+Only then, in the fourth step, does she choose the technology. || 4. Choose, adapt the TECHNOLOGY
+Fifth, she tries it out in a few branches. That is the pilot. || 5. PILOT
+Sixth, she rolls it out to all branches, with training. || 6. ROLL OUT with training
+And seventh, she measures the results, and improves the system. || 7. MONITOR, improve
+One part of the third step is asked by name, the information processes. She studies how customer information flows through the bank today, brings it into the new system, and restructures it. || INFORMATION PROCESSES: study today's flow of customer information → bring into CRM → RESTRUCTURE
+Which one comes first, the pilot in a few branches, or choosing the technology? || Pilot or choosing the technology: first? || 5
+Choosing the technology. || Choose technology → pilot
+## The great store
+What is the backbone of the whole system? Not the screen. It is the customer database behind it, clean, and with each customer in it only once. || Backbone: ONE CLEAN customer database
+A large store of this kind is called a data warehouse. It collects data from all the systems of the bank, and it also keeps the old data. || DATA WAREHOUSE: central store, from all systems, with HISTORY
+And data mining searches this store for patterns. || DATA MINING: finds PATTERNS in it
+For example, it finds that customers whose salary suddenly stops leave us after four months. || "Salary stops → leaves in 4 months"
+So the bank calls the next one in time, sees whether that helps, and learns from it. This is a continuous learning cycle. || A continuous LEARNING CYCLE → better sales and service
+The warehouse keeps the data, the mining finds the patterns. || Warehouse KEEPS · mining FINDS
+A computer discovers that customers who buy a car often take a gold loan a year later. Is that data warehousing, or data mining? || "Car buyers take gold loans a year later" → warehouse or mining? || 6
+Data mining. || Data mining
+## What such a program can do
+And what can such a system do for the staff every day? Four things. It sends out offers by itself. That is marketing automation. || MARKETING AUTOMATION
+It plans the day of the sales people. That is sales force automation. || SALES FORCE AUTOMATION
+It helps the people on the phone. When you call, your page is already open in front of them. That is contact centre automation. || CONTACT CENTRE AUTOMATION
+And it can show an offer or a branch near the place where you are, if you allow it. Those are geolocation services. || GEOLOCATION services
+Remember all four, because in an earlier exam question, every single one of them was marked as a valid C-R-M function. || All four (asked)
+The system also gives small signals, called triggers. A deposit matures on Friday. A salary has doubled. An instalment is late for the first time. || Triggers: deposit maturing · salary jump · first late instalment
+You ring up the bank, and the person already knows your name and your last complaint. Which of the four functions is that? || Caller's page opens at once → which feature? || 6
+Contact centre automation. || Contact centre automation
+## Why it often fails
+All that sounds wonderful. But Sowmya has seen three such systems fail. Why did they fail? || Why CRM fails
+The most common reason is that the top management did not support it. || 1. No support from the TOP
+The second is that everybody treated it as a project of the I-T department. || 2. Treated as an IT project only
+The third is that the staff did not accept it. || 3. STAFF resist
+The fourth is dirty data, with wrong and double entries. || 4. DIRTY data
+And the fifth is that nobody asked the customers for their consent. Their data belongs to them. || 5. PRIVACY, CONSENT forgotten
+The head of a bank says, let the I-T department do it, and goes to lunch. Which two of these mistakes does he make? || "Let the IT department do it" → which two mistakes? || 7
+No support from the top, and treating it as an I-T project. || No sponsor · IT project
+## What does it bring?
+And if the system works, who gains from it? || Benefits
+The bank sells more to the same customers, its costs fall, fewer customers leave, and it sees early who may not pay. || BANK: cross-selling · more FEE income · lower COST · less loss of customers · early warning
+It also sees how much profit each customer brings. || Profit CUSTOMER by customer
+And the customer gets quicker answers, and does not have to tell her story three times. || CUSTOMER: faster · not repeating · fitting offers
+Why do banks start with C-R-M in the first place? Because competition is strong, margins are thin, bad loans have grown, and they want to use their staff better. || Why: COMPETITION · rising NPAs · fee income · better use of staff and channels
+Watch out for one common exam trap: better regulatory compliance is not a direct benefit of C-R-M. || NOT a direct benefit: better REGULATORY COMPLIANCE (asked)
+Higher fee income, lower costs, regulatory compliance, profit per customer. Which one is not a direct benefit? || Fee income · lower cost · compliance · profit per customer → not a direct benefit? || 8
+Regulatory compliance. || Regulatory compliance
+## Yelamanchili, Varaha Commercial Bank
+Now some practice. In Yelamanchili, Akshay of Varaha Commercial Bank has to prepare the new C-R-M system. || Case: Varaha Commercial Bank, Yelamanchili · Akshay
+He finds Mr Venkata Rao in the lists four times, spelt in four ways. What must he do first? || Q1. One customer, four records → first? || 6
+Clean the data, and make one record out of the four. || Identify, clean the data
+Mrs Menezes, the manager, wants to start in all ninety branches tomorrow. What does he suggest instead? || Q2. All 90 branches tomorrow? || 6
+A pilot in a few branches. || Pilot
+The system tells him that a customer's deposit matures on Friday. What should he do with this trigger? || Q3. "Deposit matures on Friday" → what for? || 7
+Call the customer before she takes the money to another bank. || Trigger: call before it leaves
+And she asks, how can we measure whether the system works? Can you name one measure? || Q4. Does it work? One measure? || 7
+How many customers stay with us, for example, or the net promoter score. || Retention · cross-sell ratio · NPS · complaint time
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. What are the four stages, in the right order? || 1. Four stages, in order? || 9
+Identify, differentiate, interact, customise. || Identify → Differentiate → Interact → Customise
+Two. What is the backbone of C-R-M? || 2. Backbone of CRM? || 6
+A clean customer database. || Unified customer database / warehouse
+Three. What is the search for patterns in data called? || 3. Finding patterns in data? || 5
+Data mining. || Data mining
+Four. What are the four pillars of C-R-M? || 4. Four pillars? || 9
+Strategy, people, process, technology. || Strategy · People · Process · Technology
+Five. What is the first step when a bank introduces C-R-M? || 5. First step of implementation? || 6
+It sets the aims. || Objectives, business case
+## From memory
+One Rahmath has been deleted. Before we finish, let us check three things from memory. One. What does the data warehouse do, and what does data mining do? || Memory 1: warehouse · mining? || 7
+The warehouse keeps the data, and mining finds the patterns. Two. What is the most common reason why C-R-M fails? || Memory 2: main reason for failure? || 6
+No support from the top. And the last one. Which stage comes just before interact? || Memory 3: before "interact"? || 5
+Differentiate. || Differentiate
+Which one of me did you delete, asks Rahmath. The one with the locker, says Chethan. She goes to look whether her locker is still there. || M: centre "C05b: building it" · "Identify, differentiate, interact, customise" · "Strategy, people, process, technology" · "Aims, team, data, tool, pilot, roll out, monitor" · "Warehouse keeps, mining finds" · "Fails: no boss, only IT, dirty data" · "Not direct: compliance"
+But what if a customer complains, and the bank does not answer at all? Where can he go, and what does it cost him? || Homework: the bank does not answer a complaint: where to, and at what cost?
+It is still there. But the key now fits in only one of the two names. || Next: complaints

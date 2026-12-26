@@ -1,0 +1,95 @@
+# C04b · "The Sixth Time" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C04 (what an ATM can do, free use, charges, cash-out penalty, cardless cash)
+- Syllabus: C3.1, C3.2 (ATM services, NFS value-added services, limits and charges).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Annappa (watchman), Murugesh (bus driver). Case: Shipra Commercial Bank, Mahidpur: Vinita, Heena, Mukesh.
+- Greeting / goodbye: fresh for C04b.
+===
+## Opening
+A bus driver called Murugesh stands before our counter, and he has a small paper in his fist. You may read it. Twenty-three rupees and tax. For what, he asks, for my own money? || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+He was the man of last night, five hundred rupees, the sixth time in one month. You were asked what the machine wanted from him. || Homework: the sixth time at the ATM in one month → what happens?
+It asked if he agrees to a charge. Let us count with him, because it is his right to know how it is counted. || Free uses → then a charge
+## Five of his own
+At our own bank's A-T-Ms he gets five free transactions each month without a charge. || OWN bank's ATM: 5 FREE transactions a month (savings account)
+And here he made his first mistake. He thought that only taking money counts. But he looked at his balance twice. That counts too. || Money AND non-money use count (balance, mini statement)
+At the machine of another bank it depends on the city. In a metro, three turns. In all other places, five. || OTHER bank's ATM: 3 in METRO centres · 5 in NON-METRO centres
+Why fewer in the metro? Because there is one of our own around the next corner. || Metro: many machines
+And he may not add them. If he uses the machines of other banks in Bengaluru and in Hosapete in the same month, it is not three plus five. Five is the end, both together. || Metro + non-metro together: at most 5
+And from the machine of another bank he can take at most ten thousand rupees at one time. || Other bank's ATM: max Rs 10,000 at one time
+After the free turns the bank may take up to twenty-three rupees and the tax. || Beyond the free limit: up to Rs 23 + tax
+In old papers it is twenty-one. || Old: Rs 21
+In one month Murugesh used other banks' A-T-Ms four times in Chennai, and never anywhere else. For how many transactions may he be charged? || 4 times at other banks, metro → charged? || 7
+For one. Three were free. || 3 free, 1 charged
+## What does not count
+Then Murugesh says, but one time it gave me nothing. It said, no cash. Has that been counted? || ATM empty → counted?
+It must not. If the machine is empty, or the line is dead, that is our fault, and not a turn. || NOT counted: no cash · line or machine fault
+The same if he types the wrong PIN. It does not count as a transaction and costs nothing. || NOT counted: invalid PIN
+Our manager Gowri looks again. Of his six turns, one had failed. So he had only five, and he gets his twenty-three rupees back. || 6 − 1 failed = 5 → free
+You see, says Murugesh, it is always good to complain. || Refund
+A woman typed a wrong PIN, then the right one, and drew money. How many turns is that? || Wrong PIN + one withdrawal → how many? || 6
+One. || 1
+## The empty machine
+While they are speaking, Annappa comes in. The note from under his chair is in his hand. The machine has been empty since seven in the morning. || Cash-out
+Gowri turns pale. For RBI counts the hours. If one machine is without cash for more than ten hours in a month, all together, the bank pays. || CASH-OUT more than 10 HOURS in a MONTH → penalty
+Ten thousand rupees, for each machine. Flat, whether it was eleven hours or forty. || Rs 10,000 per ATM, flat
+And for a White Label A-T-M on the highway? Its company has no cash of its own, a bank brings it. So the bank that brings the cash pays, and may ask the company for it. || White Label ATM: penalty on the BANK that supplies the cash → may recover it from the operator
+Each month the bank sends RBI a list with the hours. || Monthly cash-out statement to RBI's Issue Department
+Two machines of one bank. One was empty for nine hours in June. The other one for fourteen. How much does the bank pay? || 9 hours · 14 hours in a month → penalty? || 9
+Ten thousand rupees, only for the second one. || Only above 10 hours: Rs 10,000
+## What else can it do?
+Murugesh waits for the van with the cash, and he plays on the screen. What are all these buttons for? He knows only one. || More than cash
+You can order a cheque book there. Pay the electricity bill. Send money. Pay an insurance premium. Even open a fixed deposit. Some machines sell tickets, or give out more than one currency. || Cheque book request · bills · transfer · insurance premium · term deposit · statement
+And for us it is a small shop window. It shows what the bank sells. || For the bank: publicity, cross-selling
+What it cannot do is to judge if you are good for a loan. It cannot give you a new overdraft limit. For that somebody must look at your papers. || NOT at an ATM: SANCTION of a new overdraft or loan limit
+Some things you can do even at the machine of another bank. The National Financial Switch carries them. || VALUE-ADDED SERVICES on NFS, at any member bank's machine
+You bring cash to another bank's machine, and it lands in your account. That is interoperable cash deposit. || INTEROPERABLE CASH DEPOSIT (ICD)
+You send money from card to card. You link your Aadhaar number. You ask for a statement. || CARD-TO-CARD transfer · AADHAAR SEEDING · STATEMENT REQUEST · mobile banking registration
+But you cannot get a PAN card from an A-T-M. In the paper they like to hide that among the others. || NOT a service on NFS: PAN registration
+Bill, cheque book, new overdraft. Which one does the machine not do? || Bill · cheque book · new overdraft limit → not at an ATM? || 5
+The new overdraft. || Sanction needs a person
+## No paper, no card
+Murugesh's wife has a new card, but no secret number. In earlier times it came by post, on paper, and the paper got lost. || PIN by post: old way
+Today she makes it herself, at the machine or on the telephone, with a code on her mobile. That is a Green PIN. Green, because no paper is needed. || GREEN PIN: PIN made electronically by ATM, IVR, SMS / OTP, internet or mobile banking · no paper
+And she can even leave the card at home. She presses U-P-I on the screen, and a square pattern appears, a Q-R code. || UPI cash withdrawal
+She scans it with her phone, types her U-P-I PIN, and the money comes. This is interoperable cardless cash withdrawal. || INTEROPERABLE CARDLESS CASH WITHDRAWAL (ICCW): scan the QR on the screen + UPI PIN
+It works at the machines of all banks that take part, and no thief can copy a card that is not there. || No card → no skimming, no cloning
+The limits are the same as with a card. || Same limits as card withdrawal
+A man has left his card at home, but he has his phone. How does he get his cash at a machine? || No card, only a phone → how? || 6
+He scans the code on the screen with his U-P-I app. || ICCW with UPI
+## What the banks pay each other
+One last question, from Thimmaiah. If a customer of ours goes to another bank's machine, why do they give him money at all? || Why does another bank serve our customer?
+Because we pay for it. His bank pays the owner of the machine a small sum. This is called interchange. || INTERCHANGE: card's bank → owner of the machine
+Today it is nineteen rupees for a financial transaction like drawing cash, and seven rupees for a non-financial one like checking the balance. In older papers it is seventeen and six. || Today Rs 19 financial / Rs 7 non-financial (since 1 May 2025) · old: Rs 17 / Rs 6
+RBI does not fix it any more. The network does. || Decided by the ATM network (NPCI)
+Murugesh's bank pays seven rupees to another bank. What had he done at the machine? || Interchange Rs 7 → what did he do? || 5
+He had only looked at his balance. || Non-financial transaction
+## Mahidpur, Shipra Commercial Bank
+In another town another customer stands there with such a slip in the hand. In Mahidpur, Vinita at Shipra Commercial Bank must explain it. || Case: Shipra Commercial Bank, Mahidpur · Vinita
+Heena lives in this small town. This month she used other banks' A-T-Ms five times. Must she pay for the fifth? || Q1. 5 times at other banks, non-metro → charged? || 7
+No. In a non-metro place five are free. || Non-metro: 5 free
+Mukesh wants to draw fifteen thousand in one go at another bank's machine. What happens? || Q2. Rs 15,000 at once, other bank → ? || 6
+It refuses. Ten thousand is the most at one time. || Max Rs 10,000
+The machine at the bus stand was empty on Sunday for twelve hours. Vinita says, it was a holiday. Does that help? || Q3. Empty for 12 hours on a Sunday → penalty? || 6
+No. The hours count, the penalty is ten thousand rupees. || Over 10 hours
+Heena asks the machine for a loan for her shop. Which button is for that? || Q4. New loan limit at the ATM → ? || 5
+None. || Not an ATM service
+## Five questions, the way they come in the paper
+Five from the paper. One. How many free transactions does a savings customer get at his own bank's A-T-Ms? || 1. Own bank: free per month? || 4
+Five. || 5
+Two. And at other banks' machines in a metro? || 2. Other banks, metro: free? || 4
+Three. || 3
+Three. The highest charge after that, without tax? || 3. Maximum charge beyond? || 5
+Twenty-three rupees. || Rs 23 + tax
+Four. After how many hours without cash in a month does the penalty come? || 4. Cash-out: more than? || 5
+After more than ten. || More than 10 hours → Rs 10,000
+Five. What is a PIN called that one makes without paper? || 5. PIN without paper? || 4
+A Green PIN. || Green PIN
+## From memory
+The van with the cash has come, and three things. One. What is never counted as a turn? || Memory 1: not counted? || 7
+What failed through our fault, or through a wrong PIN. Second. What does an empty machine cost, and for how long must it have been empty? || Memory 2: cash-out? || 7
+Ten thousand rupees, after more than ten hours in a month. And the last. Who gets the interchange? || Memory 3: interchange goes to? || 5
+The owner of the machine. || Machine's owner
+Murugesh has it straight now. Five times at home, five times at the others, but in the big city only three. Looking also counts. If it gives me nothing, it counts nothing. And if I forget my card, I take my phone. He says it aloud, like the stops of his bus. || M: centre "C04b: using an ATM" · "Free: own 5 · other metro 3, non-metro 5, together 5 · then up to Rs 23 + tax" · "Not counted: no cash, fault, wrong PIN" · "Other bank max Rs 10,000 at a time" · "Cash-out over 10 hours a month: Rs 10,000 per ATM" · "Services: cheque book, bills, ICD, card to card, Aadhaar · not a new loan" · "Green PIN · ICCW with UPI · interchange 19 / 7"
+But he has a bag with him, with the fares of the whole day. Coins, tens, twenties. Can he put them into a machine too? || Homework: a bag of mixed notes → which machine takes them?
+Annappa turns his note around and writes on the back: full. He puts it under the chair again. || Next: machines that take cash, and cash at a shop

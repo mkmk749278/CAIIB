@@ -1,0 +1,79 @@
+# B20 · "Who Is in the Circle?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B20 (priority sector: categories, limits, weaker sections)
+- Syllabus: B15.3, B15.5 (categories of priority sector, limits, weaker sections).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; the Doddamanis (want a house), Nagappa (onions), Sakamma (weaves baskets). Case: Bordi Commercial Bank, Akot: Mangesh, Mrs Gulhane, Saleem, Akot Agro Limited.
+- Greeting / goodbye: fresh for B20.
+===
+## Opening
+Eight sheets of paper hang on a string across the hall of Kadamba Bank in Hosapete, like clothes on a line. Duck your head. They are the eight groups of the priority sector. Two of them, export and others, we leave alone today. Under each of the other six we put its number. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Under one sheet a young couple is waiting already, the Doddamanis. You were asked about them. A housing loan of forty lakh, does it count as priority sector? And one of sixty? || Homework: housing loan Rs 40 lakh · Rs 60 lakh → priority sector?
+In Hosapete, neither. In Bengaluru the first one would. It depends on how many people live in the town. || It depends on the POPULATION of the centre
+## The sheet with the house
+There are three kinds of towns. First, those with fifty lakh people or more. There a loan up to fifty lakh counts. || HOUSING · population 50 LAKH and above: loan up to Rs 50 LAKH
+Those with ten lakh people up to fifty. There it is forty-five. || 10 lakh to under 50 lakh: up to Rs 45 LAKH
+And the smaller ones, like ours. Thirty-five. || Under 10 lakh: up to Rs 35 LAKH
+Fifty, forty-five, thirty-five. This has come thirteen times. || 50 · 45 · 35
+Those three are for the loan. There is a second limit, for the price of the house itself. Sixty-three lakh in the largest towns, fifty-seven in the middle ones, forty-four in the small ones. || Maximum COST of the house: Rs 63 · 57 · 44 lakh
+And what if somebody only borrows to repair his house? Then the priority sector limit is much smaller: fifteen, twelve, and ten lakh. || REPAIR loans: Rs 15 · 12 · 10 lakh
+And Keerthana, who wants to buy a flat with a loan from her own bank? Loans to the bank's own staff do not count at all. || Housing loans to the bank's OWN EMPLOYEES: never priority sector
+A town has twenty lakh people. The loan is forty-four lakh, and the flat costs fifty-five. Does it count? || Population 20 lakh · loan 44 lakh · cost 55 lakh → counts? || 9
+Yes. It is under forty-five, and under fifty-seven. || Yes
+If an older book shows only two kinds of towns, it is from before April twenty twenty-five. Leave its numbers alone. || Old: Rs 35 lakh (metro) · Rs 25 lakh (others)
+## The sheet with the field
+Next to the house hangs agriculture. Nagappa and his onions count, whatever he borrows for the field. || AGRICULTURE: farm credit to individual farmers counts
+And his cow, his fish pond, and his bees? They count too. We call them allied activities. || ALLIED ACTIVITIES: dairy, fisheries, poultry, bees, sericulture
+But if a company grows onions, there is a limit of four crore rupees. In old books it is two. || CORPORATE FARMERS: up to Rs 4 CRORE per borrower (old: Rs 2 crore)
+If he stores his onions in a warehouse and borrows on the receipt, you know the line from the bailment class. Ninety lakh on a negotiable receipt, sixty on another one, for twelve months. || Against warehouse receipts: Rs 90 lakh (NWR / e-NWR) · Rs 60 lakh (others) · up to 12 months
+And somebody who builds the warehouse itself, or a cold store? That is agriculture infrastructure. There the line is one hundred crore, from all banks together. || AGRICULTURE INFRASTRUCTURE: up to Rs 100 CRORE per borrower, from the whole banking system
+A company grows grapes and borrows three crore. Another company builds a cold store and borrows eighty crore. Do they count? || Grape company 3 crore · cold store 80 crore → count? || 8
+Both do. || Yes · yes
+## The other sheets
+Four sheets are left, and each of them has one or two numbers. We go slowly. The student is easy. Twenty-five lakh, here or abroad. In old books it is twenty. || EDUCATION: up to Rs 25 LAKH, in India or abroad, vocational courses too (old: Rs 20 lakh)
+The next sheet is for micro, small and medium enterprises. If they are registered as such, every loan counts. Only for a start-up there is a line, fifty crore. || MSME: all loans count · START-UP: up to Rs 50 CRORE
+Then social infrastructure, the basic facilities a town needs. For schools, drinking water, and toilets, the limit is eight crore per borrower. || SOCIAL INFRASTRUCTURE: schools, drinking water, sanitation: Rs 8 CRORE
+For a hospital it is twelve crore, but not in the largest cities. || HEALTH CARE in Tier II to Tier VI centres: Rs 12 CRORE
+And the last sheet, renewable energy, solar and wind. Thirty-five crore for a plant. And ten lakh for a family that puts panels on its roof. || RENEWABLE ENERGY: Rs 35 CRORE per borrower · Rs 10 LAKH per household
+And each loan hangs on one sheet only. You cannot count the farmer's solar pump twice toward the forty per cent total. || One loan = ONE category only
+Three borrowers. A school wants seven crore. A student wants thirty lakh. A family wants panels for eight lakh. Which one is over the line? || School 7 crore · student 30 lakh · household solar 8 lakh → over the limit? || 9
+The student. Twenty-five is his line. || Education: Rs 25 lakh
+## The people at the edge
+Now Sakamma comes in with a tower of baskets. She weaves them at home. For her Gowri has a red pencil. || WEAKER SECTIONS: a group across all the sheets
+Because inside these eight sheets there are people who are weaker than the others. The bank must reach twelve per cent with them alone. || Sub-target 12 %
+Small and marginal farmers belong to them. Craftsmen, village and cottage industries, if the credit is not above two lakh. || SMALL and MARGINAL FARMERS · ARTISANS, village and cottage industries up to Rs 2 LAKH
+Scheduled castes and scheduled tribes. Self help groups. People who get a loan under certain government programmes. || SC / ST · SELF HELP GROUPS, joint liability groups · beneficiaries of government schemes (NRLM, SRMS), DRI
+A single woman borrower, up to two lakh. In old books it is one. Only Urban Cooperative Banks are exempt from this limit. || INDIVIDUAL WOMEN: up to Rs 2 LAKH per borrower (old: Rs 1 lakh) · limit not for Urban Co-operative Banks
+And people who are deep in debt with a moneylender. For a farmer there is no line. For others one lakh, to pay the moneylender off. || DISTRESSED persons, debt to moneylenders: farmers · others up to Rs 1 LAKH
+Here is the trap. Do all small and medium enterprises belong to the weaker sections? || Do all MSMEs belong to the weaker sections? || 5
+No. They are priority sector, but they are not weak as a group. || MSME as a whole: NOT weaker section
+And the small farmer? Within the sub-targets, he hangs on two pegs. He counts for the ten per cent small-farmer sub-target and also for the twelve per cent weaker-sections sub-target. || Small and marginal farmer: counts for BOTH sub-targets
+## Akot, Bordi Commercial Bank
+Now take the pencil yourself. In Akot, Mangesh at Bordi Commercial Bank has a pile of loans and must write yes or no on each. || Case: Bordi Commercial Bank, Akot · Mangesh
+Mrs Gulhane buys a house for forty lakh. The town has two lakh people, and her loan is thirty-four. Yes or no? || Q1. Population 2 lakh · loan 34 lakh · cost 40 lakh → ? || 8
+Yes. || Under 35 and under 44 lakh
+Saleem carves combs from wood. He borrows one lakh eighty thousand. Is he in the weaker sections? || Q2. Artisan, Rs 1.8 lakh → weaker section? || 6
+He is. || Up to Rs 2 lakh
+Akot Agro Limited grows oranges and borrows six crore for it. Yes or no? || Q3. Corporate farmer, Rs 6 crore → ? || 6
+No. The limit is four crore. || Limit Rs 4 crore
+And a colleague of Mangesh got a home loan of twenty lakh from the same bank. Does it count? || Q4. Staff housing loan, Rs 20 lakh → ? || 5
+It does not count. || Own employees: no
+## Five questions, the way they come in the paper
+Five from the paper. One. Up to what amount does an education loan count? || 1. Education loan up to? || 5
+Twenty-five lakh. || Rs 25 lakh
+Two. A housing loan in a town of fifty lakh people or more counts up to what amount? || 2. Housing, 50 lakh+ centre? || 5
+Fifty lakh. || Rs 50 lakh
+Three. Which one is not in the weaker sections: self help groups, small farmers, or medium enterprises? || 3. NOT weaker section: SHG · small farmer · medium enterprise? || 5
+Medium enterprises. || Medium enterprises
+Four. What is the limit for agriculture infrastructure? || 4. Agriculture infrastructure? || 5
+One hundred crore. || Rs 100 crore
+Five. A loan to an individual woman counts up to which sum? || 5. Individual woman, weaker section: up to? || 5
+Two lakh. || Rs 2 lakh
+## From memory
+Before we take the sheets down, let us quickly revise three things. One. What are the three housing loan limits for the three town sizes? || Memory 1: housing loans, three centres? || 7
+Fifty, forty-five, thirty-five lakh. Second. A school, a hospital, a solar plant: how much for each? || Memory 2: school · hospital · solar plant? || 9
+Eight, twelve, thirty-five crore. And the last. Whose housing loan never counts? || Memory 3: never counts? || 5
+The bank's own staff. || Own employees
+Sakamma sells one basket to the Doddamanis, and tells them what she understood. If you borrow thirty-five here, you are on the sheet with the house. For forty you must move to the city. My baskets are on the sheet of the small workshops. And the red line under my name means that they must not forget me. || M: centre "B20: priority sector limits" · "Housing: 50 / 45 / 35 lakh (cost 63 / 57 / 44) · repair 15 / 12 / 10 · not own staff" · "Agriculture: corporate 4 crore · infrastructure 100 crore · receipts 90 / 60 lakh" · "Education 25 lakh · MSME all, start-up 50 crore" · "Social 8 crore, health 12 · renewable 35 crore, household 10 lakh" · "Weaker: small farmers, artisans 2 lakh, SC / ST, SHG, women 2 lakh, distressed 1 lakh"
+Now think of our neighbour, a bank with only glass towers for customers. It finds no farmer at all, and in March it is far below forty. Another bank has far too many farmers. Could the one help the other, without giving away one single farmer? || Homework: one bank has too many priority loans, another too few → can they help each other?
+When it rains in through the window, the sheet with the word agriculture gets wet first. Of course, says Nagappa. || Next: the side roads

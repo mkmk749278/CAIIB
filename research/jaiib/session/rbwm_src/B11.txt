@@ -1,0 +1,106 @@
+# B11 · "Whose money is it?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · What a credit card is, the parties of a payment, the number on the card, the chip, history, who may issue cards, risk weight, benefits, the XYZ Bank case; first part of the plan of B11
+- Syllabus: B6.1 (credit cards).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vasanthi (24, software company), at Imran's shoe shop. Case: Kousika Commercial Bank, Sivakasi: Ramya, Mr Pandian.
+- Greeting / goodbye: fresh for B11.
+===
+## Opening
+In Imran's shoe shop in Davanagere, Vasanthi is standing on one leg. The left shoe fits. In her hand she has two cards that look almost the same, and Chethan from Bhadra Bank stands beside her, because he needs shoes too. Try a pair, while we wait. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+One of these cards spends her own money, and the other one spends ours. How does she know which is which? || Homework: which card spends whose money?
+It is printed on them, in small letters. Debit. Credit. || DEBIT · CREDIT
+Debit means, we take it from your account, now. Credit means, we pay for you, and you pay us later. || DEBIT: own money, now · CREDIT: the bank's money, repaid later
+## What is a credit card?
+In Vasanthi's account there are nine hundred rupees, and the shoes cost two thousand four hundred. So she gives Imran the credit card. || Rs 900 in the account · shoes Rs 2,400
+The bank had already told her she may spend up to sixty thousand rupees. That is her pre-approved limit. || LIMIT approved in advance: Rs 60,000
+She uses a part, pays it back, and may use it again. A revolving limit. || PRE-APPROVED, REVOLVING credit limit
+With it she can buy things and services, or draw cash. And it need not be made of plastic. It may only live in her phone. || For goods, services, CASH · physical or VIRTUAL
+So it is a means of payment with a loan behind it. It is not a cheque, and it is not a card that was filled with money before. || NOT a cheque · NOT a prepaid card
+A card is filled with five hundred rupees, and when they are gone, it is empty. Is that a credit card? || Filled with Rs 500, then empty → credit card? || 6
+No, that is a prepaid card. || Prepaid
+## Who is in the shop?
+Imran puts the card into his machine. It takes three seconds. But in these three seconds, many people have worked. || Three seconds
+First Vasanthi herself, the card holder. Then Imran, the merchant. || 1. CARD HOLDER · 2. MERCHANT
+Then the bank that gave Imran the machine and brings him his money. It acquires the payments of the shops, so it is the acquiring bank. || 3. ACQUIRING BANK: the shop's bank
+Then our bank, which gave Vasanthi the card. The issuing bank. || 4. ISSUING BANK: the card holder's bank
+And between the two banks, somebody carries the messages. Visa, Mastercard, or RuPay. The network. || 5. NETWORK: Visa · Mastercard · RUPAY
+That makes five. Some books do not count the network, and then there are four. Look at the options. This was asked twelve times. || FIVE parties (FOUR if the network is not counted) · asked 12 times
+Imran wants to know why his money from yesterday has not come. Which of the five must he call? || Shop's money has not come → whom does he call? || 6
+His own bank, the acquiring bank. || Acquiring bank
+## Sixteen digits and a small gold square
+Chethan turns the card over, and back again. Sixteen digits. Do they mean anything? || 16 digits
+The first one tells you the network. Four is Visa, five is Mastercard, six is RuPay. || FIRST digit: 4 Visa · 5 Mastercard · 6 RuPay
+The first six or eight together tell you which bank it is from. || First 6 or 8 digits: the ISSUER (BIN / IIN)
+Then comes her own number. And the last digit is a check digit. If somebody makes a typing mistake, the check fails. || Middle: the ACCOUNT · LAST digit: CHECK digit
+And the small gold square? That is a chip, and it makes the plastic a smart card. It is a tiny computer, with a processor and its own memory. || CHIP (smart card): MICROPROCESSOR + MEMORY (ROM, RAM)
+Old cards had only a black stripe. A thief could copy it. A chip cannot be copied so easily. || Safer than the magnetic stripe
+A card begins with a six. On which network does it run? || Card starts with 6 → network? || 5
+RuPay. || RuPay
+And this RuPay card can do something special. If it is a credit card, you can link it to U-P-I, and pay with the code on the wall of any shop. || Only RUPAY CREDIT CARDS can be linked to UPI
+To shops only. Not to your cousin, and not to draw cash. || For merchants only · not person to person · no cash
+## Who was first?
+Imran has seen many cards in thirty years. Do you know who invented it, he asks? || Who invented it?
+In nineteen fifty in New York, a man sat in a restaurant and had forgotten his wallet. So he founded a club whose members eat first and pay later. Diners Club. || DINERS CLUB, 1950, New York: world's first TRAVEL AND ENTERTAINMENT card
+It was not a bank. And you had to pay the whole bill each month. We call that a charge card. || Not a bank · a CHARGE card
+The first large bank with a revolving card was the Bank of America, in nineteen fifty-eight. From that came Visa. || First bank card: BANK OF AMERICA, 1958 (later VISA)
+American Express came in the same year. || AMERICAN EXPRESS card: 1958
+And in India? You know that already from our first module. The Central Bank of India, in nineteen eighty. Asked fourteen times. || INDIA: CENTRAL BANK OF INDIA, 1980 (asked 14 times)
+If it is not among the options, take Citibank. || Not in the options → Citibank
+Diners Club, Bank of America, Central Bank of India. Which of them was the first in the world, and which the first in India? || First in the world? First in India? || 9
+Diners Club in the world, the Central Bank of India here. || 1950 · 1980
+## Who may give out such cards?
+Imran laughs and says, then I will launch my own card too, the Imran card. || "The Imran card"
+Not so quickly. A commercial bank may do it, if it has a net worth of a hundred crore at least, and its board agrees. || COMMERCIAL BANK: net worth at least Rs 100 CRORE + Board approval
+It does not have to ask RBI for that. Only if it wants to set up a separate company for it. || No RBI approval · separate SUBSIDIARY: RBI approval
+A finance company always has to get RBI's approval first. || NBFC: only with PRIOR APPROVAL of RBI
+A strong urban co-operative bank may do it too, with a hundred crore of net worth, and only for its members. || Scheduled URBAN CO-OPERATIVE bank: Rs 100 crore, sound, only for MEMBERS
+And a payments bank? You remember, it may not lend. So it can give a debit card, but no credit card. || PAYMENTS BANK: debit card ✓ credit card ✗
+A payments bank, a bank with a net worth of eighty crore, a finance company with the consent of RBI. Which one may issue credit cards? || Payments bank · bank with Rs 80 crore · NBFC with RBI's consent → who may? || 9
+Only the finance company. || NBFC with approval
+## Good for her, dangerous for us
+What does Vasanthi get from it? Weeks of time without interest. No cash in her bag. And a good name, if she pays on time. || BENEFITS: interest-free weeks · no cash · builds a CREDIT SCORE
+She collects points as well. The better the card, the more points for each hundred rupees. || REWARD POINTS: more on higher cards (Silver, Gold, Platinum)
+But they do not come into her account by themselves. She has to ask for them, before they expire. || Not credited automatically · must be REDEEMED
+With some premium cards, she can even redeem them as cash. || Some premium cards: points → cash
+And for the bank? It is the most dangerous loan that we have. No house, no gold behind it. || For the bank: UNSECURED
+The unpaid bills of all card holders are called card receivables, and RBI sets a risk weight of a hundred and fifty per cent on them, meaning the bank must hold more capital against them. || CARD RECEIVABLES: RISK WEIGHT 150 %
+A personal loan has a hundred and twenty-five. You know, a home loan often only thirty-five. || PERSONAL loan: 125 % · home loan from 35 %
+Education loan, personal loan, credit card. For which one must a bank keep the most capital? || Education · personal · credit card: highest risk weight? || 6
+For the credit card. || 150 %
+## A case from the textbook
+Before we move to practice, let us look at one famous textbook case they often ask about: a bank called X-Y-Z that entered the credit card business late. || Textbook case: XYZ BANK enters the card market
+Everybody already has a card. So it does not make one card for all, but three. Classic, gold, and platinum. || THREE cards: CLASSIC · GOLD · PLATINUM
+It divided its customers by income and way of life. It was this segmentation that brought the sales up. || STRATEGY: MARKET SEGMENTATION
+And the platinum card brought the rich ones. || PLATINUM card → more members
+Why did three cards sell better than one? || Why three better than one? || 6
+Because each group got a card that suits it. || Segmentation
+## Sivakasi, Kousika Commercial Bank
+Now some practice. Take off the shoes that you have not paid for. In Sivakasi, Ramya sells cards for Kousika Commercial Bank. || Case: Kousika Commercial Bank, Sivakasi · Ramya
+Her bank has a net worth of four hundred crore, and wants to start with credit cards. Whom must it ask, RBI or its own board? || Q1. Net worth Rs 400 crore → approval of? || 6
+Its own board. || Board
+A tailor asks why his card begins with a four. What does it tell him? || Q2. Card starts with 4 → ? || 5
+That it runs on the Visa network. || Visa
+He wants to pay his brother with the RuPay credit card through U-P-I. Is that possible? || Q3. RuPay credit card, UPI, to his brother → ? || 6
+No. Only to merchants. || Merchants only
+And Mr Pandian, the manager, says, a card loan is safe, so we need little capital. What is the truth? || Q4. "Card loans are safe" → ? || 7
+They are unsecured, with a risk weight of a hundred and fifty per cent. || Risk weight 150 %
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. Which was the first bank with a credit card in India? || 1. First in India? || 5
+The Central Bank of India. || Central Bank of India
+Two. How many parties take part, if we count the network? || 2. Parties, with the network? || 5
+Five. || 5
+Three. What does a smart card have that an old card did not? || 3. Smart card contains? || 5
+A chip with a processor. || Microprocessor chip
+Four. In which year was Diners Club founded? || 4. Diners Club: year? || 5
+In nineteen fifty. || 1950
+Five. What net worth does a bank need at least for credit cards? || 5. Minimum net worth? || 5
+A hundred crore. || Rs 100 crore
+## From memory
+The right shoe fits too, so let us check three things from memory. One. Whose bank is the issuing bank? || Memory 1: issuing bank = whose? || 6
+The card holder's. Two. What is the last of the sixteen digits used for? || Memory 2: last digit? || 5
+It is a check digit. And the last one. Do reward points come into the account by themselves? || Memory 3: points come automatically? || 5
+No. || No: redeem them
+Vasanthi goes out in her new shoes. Chethan has bought a pair as well, with his debit card. After that there are three hundred rupees in his account, and it is the twelfth of the month. || M: centre "B11: credit card" · "Debit = own money now · credit = bank's money, pre-approved revolving limit" · "Holder, merchant, acquirer, issuer, network" · "16 digits: network · issuer · account · check; chip" · "Diners 1950 · Bank of America 1958 · Central Bank of India 1980" · "Issue: bank ≥ Rs 100 cr + Board · NBFC with RBI · payments bank ✗" · "Risk weight 150 %" · "XYZ Bank: segmentation, platinum"
+The bill for Vasanthi's shoes will come soon. If she pays only a small part of it, what will the rest cost her? And from which day on? || Homework: pays only a part: what does the rest cost, and from which day?
+Imran wraps the old shoes in paper. The left one has a hole. She takes them along all the same. || Next: the credit card bill

@@ -1,0 +1,77 @@
+# B12b · "A Second Chance, or a Sale" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B12 (restructuring, sale of bad loans, ARCs)
+- Syllabus: B7.10, B7.11, B7.12 (resolution of stressed assets, sale of NPAs, asset reconstruction companies).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siddappa (welding shop), Mrs D'Souza (steel mill), Mr Venkatramana (buys bad loans). Case: Wainganga Commercial Bank, Bhandara: Rohit, Sushma Rice Mills, Gulshan, Mrs Meshram.
+- Greeting / goodbye: fresh for B12b.
+===
+## Opening
+There are two chairs in Gowri's cabin at Kadamba Bank in Hosapete, and today two very different men are waiting for them. You sit on the window sill. One is Siddappa, the welder. The other one wears a tie. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Siddappa is honest, and he has orders for next year, but not enough money for this month. You had to think: what can the bank do for him before anybody calls a lawyer? || Homework: honest borrower in trouble → without a court?
+Quite a lot. And the man in the tie is one of the answers too. || Second chance, or sale
+## New dates
+Gowri asks Siddappa, how much could you pay each month, honestly? He says, half. Then we take a new sheet, smaller instalments, a longer time. That is restructuring. || RESTRUCTURING: easier terms because the borrower is in difficulty: longer time, smaller instalments
+She writes everything into one paper, what he will do and what we will do. It is called a resolution plan. || RESOLUTION PLAN (RP)
+Such a plan can have four forms. He pays all that is late. Or we give him new dates. Or a new owner takes the company. Or we sell the loan to somebody else. || RP: 1. REGULARISATION (all arrears paid) · 2. RESTRUCTURING · 3. CHANGE OF OWNERSHIP · 4. SALE of the loan
+If a plan with new dates or a new owner is about one hundred crore or more, the banks may not trust their own eyes. A rating agency must look at it. || Rs 100 CRORE and above, restructuring or new owner: INDEPENDENT CREDIT EVALUATION
+Now the price of it. Siddappa's loan was still standard, on the second step of S-M-A. We give him new dates. Is it still a good loan tomorrow? || Standard loan restructured → stays standard? || 6
+No. It goes down to substandard at once. A loan with new dates is a loan in trouble, and nobody may hide that. || Normal restructuring: IMMEDIATE downgrade to NPA (substandard)
+There is one exception, and it comes from the sky. A flood takes the shop. The State declares a calamity. Then we may give new dates, and the loan stays standard. || NATURAL CALAMITY declared: restructured loan may STAY STANDARD
+But we put five per cent more aside for it. You know that from the tin. || + 5 % additional provision
+A tailor lost her machines in a declared flood. A trader lost his money on the share market. Both get new dates. Whose loan stays standard? || Declared flood · share market loss → who stays standard? || 7
+Only hers. || Calamity only
+## When the factory is not ready in time
+Mrs D'Souza is building a new hall. It should have started in March, and the machines are still on the sea. In the paper there is a long name for that day: the date of commencement of commercial operations. || DCCO: DATE OF COMMENCEMENT OF COMMERCIAL OPERATIONS
+If the day moves, is her loan bad? Not at once. For roads, power and ports it may move by up to three years. For everything else, like her hall, by up to two. || Allowed delay: INFRASTRUCTURE up to 3 YEARS · others, also commercial real estate, up to 2 YEARS
+A power plant and a hotel are both late with their opening. How many years may each of them have? || Power plant · hotel → allowed delay? || 6
+Three for the power plant, two for the hotel. || 3 · 2 years
+One quick note for old question papers: you may see C-D-R, corporate debt restructuring. Its Category One covered standard and substandard loans. RBI closed that scheme in February twenty eighteen. || CDR (corporate debt restructuring): Category 1 = standard + substandard · WITHDRAWN 12 Feb 2018
+## The man in the tie
+And now the second chair. Mister Venkatramana buys what others do not want, bad loans. He pays forty for a loan of a hundred, and then he tries to get sixty. || Buys bad loans at a discount
+His company is an asset reconstruction company, an A-R-C. || ASSET RECONSTRUCTION COMPANY (ARC)
+It is founded like every company, under the Companies Act. But it may only work if RBI has registered it, under the SARFAESI Act, Section three. || Company under the Companies Act · REGISTERED WITH RBI, SARFAESI Act s. 3
+Such a buyer needs a full purse of his own, a net owned fund. It must be at least three hundred crore rupees. || Minimum NET OWNED FUND: Rs 300 CRORE
+In older books it is one hundred crore. The last step was in March twenty twenty-six. || Old: Rs 100 crore
+And of his risks he must cover fifteen per cent with his own capital. || Capital adequacy: 15 %
+Does he pay us in cash? Partly. For the rest he gives us papers. They say, what I get back from this loan, I share with you. || Payment: cash + SECURITY RECEIPTS
+These are security receipts. They come from the A-R-C, never from the bank. And only big, professional buyers may take them, the qualified buyers. || SECURITY RECEIPTS: issued by the ARC (s. 7) to QUALIFIED BUYERS, not to the public
+A bank sells its bad loans to an A-R-C. Who issues the security receipts, the bank or the A-R-C? || Security receipts issued by? || 5
+The A-R-C. || ARC
+## From bank to bank
+Can another bank buy Siddappa's loan too? It can. And here an old rule sits in many heads. The loan had to be bad for two years first, twenty-four months. || Old rule, sale to another bank: NPA for at least 24 MONTHS
+RBI took that out in twenty twenty-one. If your option list is twelve, eighteen, twenty-four and thirty, they are asking for the old one. || Since 2021 (Transfer of Loan Exposures): no such waiting time
+Today the clock is with the buyer. Another bank that buys a bad loan must keep it for at least six months, before it sells it on. || Buyer (lender) must HOLD a stressed loan at least 6 MONTHS before selling it on
+And there is the quiet way. We sit together, he pays seventy of the hundred today, and we call it settled. That is a compromise, also called a one-time settlement. || COMPROMISE / one-time settlement (OTS)
+A compromise, new dates, a friendly call: those are non-legal measures. The courts and the tribunal are legal measures, and they come next time. || NON-LEGAL: follow-up, restructuring, compromise · LEGAL: civil suit, DRT, SARFAESI, insolvency, Lok Adalat
+Sort three for me. A one-time settlement. A civil suit. New dates for the loan. Which one is a legal measure? || Settlement · civil suit · restructuring → legal measure? || 6
+The civil suit. || Civil suit
+## Bhandara, Wainganga Commercial Bank
+And so to Bhandara, the city of brass. Rohit at Wainganga Commercial Bank has a clean desk and a dirty folder. || Case: Wainganga Commercial Bank, Bhandara · Rohit
+Sushma Rice Mills was standard yesterday. Today the bank has given it two years more to pay, because sales were poor. What is it now? || Q1. Standard, restructured for poor sales → ? || 6
+Substandard. || NPA (substandard)
+Gulshan wants to start an A-R-C with one hundred and fifty crore. What does Rohit tell him? || Q2. ARC with Rs 150 crore → enough? || 6
+That it is half of what he needs. || Rs 300 crore needed
+Mrs Meshram, a teacher, would like to buy security receipts for her pension. Can she? || Q3. Security receipts for the public? || 5
+No. They are only for qualified buyers. || Qualified buyers only
+And a new road will be ready one year late. Must Rohit call that loan bad? || Q4. Road project, 1 year late → NPA? || 6
+No. A road may be up to three years late. || Infrastructure: up to 3 years
+## Five questions, the way they come in the paper
+Five from the paper. One. What is the lowest net owned fund of an A-R-C? || 1. ARC: minimum net owned fund? || 5
+Three hundred crore. || Rs 300 crore
+Two. Under which Act does RBI register an A-R-C? || 2. ARC registered under? || 5
+Under the SARFAESI Act. || SARFAESI Act, s. 3
+Three. Which restructured loan may stay standard? || 3. Restructured but standard? || 6
+One after a declared natural calamity. || Natural calamity
+Four. From which amount onwards must a rating agency judge the plan? || 4. Independent credit evaluation from? || 5
+From one hundred crore. || Rs 100 crore
+Five. Is a compromise a legal or a non-legal measure? || 5. Compromise: legal or non-legal? || 4
+Non-legal. || Non-legal
+## From memory
+Both chairs are empty now, so three things. One. The four forms of a resolution plan? || Memory 1: four forms? || 10
+All arrears paid, new dates, a new owner, or a sale. Second. How late may a road be, and how late a hotel? || Memory 2: DCCO? || 6
+Three years, and two years. And the last. What does an A-R-C give besides cash? || Memory 3: cash + ? || 5
+Security receipts. || Security receipts
+Siddappa and Mister Venkatramana talk on the stairs. So you buy sick loans, says the one, and I weld broken gates. We both live on things that somebody else has given up. If the bank gives me new dates, I am marked as sick for a while. And if it sells me, I belong to you. Better pay your instalment, says the man in the tie. || M: centre "B12b: second chance or sale" · "Resolution plan: regularise · restructure · new owner · sale · Rs 100 crore+: independent evaluation" · "Restructured → substandard at once · calamity: stays standard, +5 %" · "DCCO: infra 3 years, others 2 · CDR ended 2018" · "ARC: Companies Act, registered by RBI (SARFAESI s. 3), Rs 300 crore, 15 % · security receipts to qualified buyers" · "Bank to bank: old 24 months · today buyer holds 6 months" · "Legal / non-legal"
+But one borrower does not talk, does not pay, and does not open the door. And his shop is mortgaged to us. Must we wait for a judge, or can we lock that shop ourselves? || Homework: shop mortgaged, owner does not pay → can the bank take it without a court?
+Siddappa pays half an instalment on his way out. It is crumpled, and Gowri smooths every note with her hand. || Next: the tribunal and SARFAESI

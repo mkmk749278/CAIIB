@@ -1,0 +1,101 @@
+# C01 · "The Day the Screens Went Black" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First class of Module C (from ledger to core banking, UPS, CBS)
+- Syllabus: C1.1, C1.3, C1.4, C2.1 (bank computerisation, UPS, core banking).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Pampapati (retired clerk, 79). Case: Kolar Commercial Bank, Samudrapur: Meenal, Dinkar, Ranjana.
+- Greeting / goodbye: fresh for C01.
+===
+## Opening
+There was a bang in the street, and now you cannot see your own hands. The transformer has burnt, all of Hosapete is dark, and in Kadamba Bank one hears only the fan running down. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+But look, the screens are still on. How is that? And if they too went off, would the money of our customers be gone? || Homework: if the computer is off, where is the customer's money?
+No. It is not in this room at all. How it moved out of this room, that is our story. || The records are not in the branch any more
+## A book as heavy as a child
+On the bench sits Pampapati. He was a clerk here until nineteen ninety-two, and he comes for the cool air. In my time, he says, the power could go off as it liked. || Pampapati, retired clerk
+Each customer had a page in a thick book, the ledger. I wrote every rupee by hand, and in the evening it never agreed. We looked for eleven rupees until nine o'clock. || LEDGER: one page for each customer, by hand
+And if Basappa wanted money in Ballari? Then he had to come here. He was a customer of this book, not of the bank. || Customer of ONE branch
+So why did banks bring in computers? For faster service. For books that agree. For better figures for the head office, so that they can decide well. And for more work done in a day. || OBJECTIVES: faster CUSTOMER SERVICE · better HOUSEKEEPING · reports for DECISIONS (MIS) · PRODUCTIVITY
+One reason was never on the list. To send people away. || NOT an objective: reducing staff
+Which one is not an aim of computerisation in a bank: better service, fewer staff, or quicker reports? || Service · fewer staff · reports → not an aim? || 5
+Fewer staff. || Not an objective
+## Four steps
+It did not come in one night. It began around nineteen eighty. Then RBI asked a man to plan it, C. Rangarajan. Two committees were formed under him. || C. RANGARAJAN: two committees on computers in banks
+The first was in nineteen eighty-three. It said, put machines on the counters. And let machines read the cheques in the big cities. || FIRST RANGARAJAN COMMITTEE, 1983 (report 1984): machines at the front counters + MICR cheque clearing in metros
+The second was in nineteen eighty-eight. It said, now the whole branch, and then connect the branches with each other. || SECOND RANGARAJAN COMMITTEE, 1988: full branch computerisation + networks between branches
+Pampapati remembers the first machine. It stood on one counter and knew only its own customers. It was called the Advanced Ledger Posting Machine. || STEP 1: ADVANCED LEDGER POSTING MACHINE (ALPM), standalone, own data on each counter
+Then came a bigger one in the back room, the mini-computer. In the evening it worked through the whole pile of the day. || STEP 2: MINI-COMPUTERS, back office, batch work
+Then one computer for the whole branch, and all counters were connected to it by a cable. That was Total Branch Automation. || STEP 3: TOTAL BRANCH AUTOMATION (TBA): one branch server, all counters on a local network (LAN)
+But still, the data stayed inside these four walls. If you went to Ballari, nobody knew you. || Data still in the branch
+And then the fourth step. All branches on one great computer, far away. That is core banking. From that day on Basappa was a customer of the bank. || STEP 4: CORE BANKING: all branches on ONE central computer → customer of the BANK
+In a branch all four counters share one server in the back room. A customer from the next town cannot draw money there. Which step is that? || One branch server, no other branch → step? || 6
+Total Branch Automation. || TBA
+Which committee wanted the machines on the counters, the first of eighty-three, or the second of eighty-eight? || Machines at the counter → 1983 or 1988? || 5
+Eighty-three, the first one. || First Rangarajan Committee
+## Why the screens are still on
+It is still dark outside. So who feeds the computers now? There is a grey box under the stairs, and it hums. It is the U-P-S, the uninterruptible power supply. || UPS: UNINTERRUPTIBLE POWER SUPPLY
+When the current goes away, it gives current from its batteries. A computer that is cut off in the middle of a payment can spoil the payment. || Purpose: no sudden shutdown, no spoiled transactions
+And it does more. Our voltage fluctuates, sometimes too high, sometimes too low. The box keeps it steady. || Protects against outages, SAGS, SURGES, SPIKES
+Two main parts work in it, and the paper asks for them. One charges the battery, the rectifier. It turns the current from the wall into battery current. || 1. RECTIFIER / CHARGER: AC → DC
+The other one turns it back, for the computer. That is the inverter. || 2. INVERTER: DC → AC
+There are three kinds. The simple one sleeps, and wakes up when the power fails. That takes the blink of an eye. It is the offline U-P-S. || OFFLINE (standby): switches to battery, a few milliseconds' gap
+The second kind also corrects small jumps by itself. It is called line-interactive. || LINE-INTERACTIVE: corrects small voltage changes without the battery
+And the best one never sleeps. All current always goes through it, so there is no gap at all. That is the online U-P-S. For servers you take this one. || ONLINE (double conversion): ZERO transfer time → for servers
+A bank wants a box for the computer that serves all its branches. Not one moment may be lost. Which kind? || No gap at all → which UPS? || 6
+The online one. || Online UPS
+Which part turns the battery's current back for the computer? || Battery → computer: rectifier or inverter? || 5
+The inverter. || Inverter
+## One heart for all branches
+The power is back, everybody says ah, and Keerthana types on. Where does it go, what she types? Into another city, to our data centre. || DATA CENTRE (DC): the live central computers
+Core is not only a nice word. The letters stand for Centralised Online Real-time Exchange. || CORE = CENTRALISED ONLINE REAL-TIME EXCHANGE
+Centralised, all in one place. Online, always connected. Real-time, at this very second. || One place · always connected · at once
+Think of a hotel. In front there is the waiter, that is her screen. She asks and she gets, but she cooks nothing. || TIER 1, PRESENTATION: teller screen, ATM, mobile app
+Behind him is the kitchen. There are the rules. May he draw so much? Is the cheque stopped? || TIER 2, APPLICATION: the bank's rules and logic
+And behind the kitchen is the store room, with all accounts in it. That is the database. || TIER 3, DATABASE: customers, accounts, loans, general ledger
+So three rooms, or three tiers. And no account is kept in the branch any more, so the branch needs no big server of its own. || 3-TIER ARCHITECTURE · branch PC stores no accounts, needs no own server
+And if the data centre burns down? There is a second one, in another part of the country, with a copy of everything. It must not stand where the same earthquake reaches it. || DISASTER RECOVERY (DR) SITE: copy of the data, in a DIFFERENT SEISMIC ZONE
+Keerthana's screen is broken. Are Basappa's figures lost? In which of the three rooms are they? || Teller screen broken → where are the accounts? || 6
+They are safe, in the store room, the database. || Database tier
+## What it can do, and what it cannot
+What did we gain from it? Basappa can draw his money in Delhi, and at midnight, round the clock. || ANYWHERE, ANYTIME (24 × 7)
+He has one number for all his accounts, the customer number. So we see him once, and not five times. || ONE CUSTOMER VIEW: Customer Information File (CIF)
+The interest is calculated by itself at night. A new kind of deposit can be started in one evening, in all branches. || Automatic INTEREST · new PRODUCTS launched centrally
+The branch need not make copies in the evening, or long lists for the head office. All that is done in the centre. || BACKUP and REPORTS (MIS) done centrally
+And because everything is in one store room, the bank can look through it for patterns. That is called data mining. || One store of data → DATA WAREHOUSE, DATA MINING
+Now a sentence that sounds good, but is too narrow. Core banking connects branches so that they can share customer data. || "CBS only lets branches share data" ✗
+It does far more. You can do your business in every branch. And here is a second exam trap statement: that core banking's primary aim is to increase profit. || "Primary aim of CBS is profit" ✗
+No. Its first aim is service, one place, all day. || Aim: central, real-time, customer-centred banking
+Who makes such software? Three names are enough. Finacle, BaNCS, written with a C and an S at the end, and Flexcube. || CBS SOFTWARE: FINACLE (Infosys) · BaNCS (TCS) · FLEXCUBE (Oracle)
+And what is not a part of core banking? In the paper they hide it among the real parts. Accounts, loans, remittances, the general ledger, all that is core banking. The office e-mail is not. || IN CBS: accounts, loans, office accounts, remittance, trade finance, GL · NOT in CBS: E-MAIL management, word processing
+Finacle, Flexcube, Adobe. Which one is not core banking software? || Finacle · Flexcube · Adobe → not CBS? || 5
+Adobe. It makes programs for pictures and P-D-F files. || Adobe
+Of these three, which one does core banking not do: pay out a loan, sort the e-mails, or calculate the interest? || Loan disbursal · e-mails · interest → not CBS? || 5
+Sort the e-mails. || E-mail management
+## Samudrapur, Kolar Commercial Bank
+In another town the power stays on, but the questions are the same. In Samudrapur, Meenal at Kolar Commercial Bank must explain her work to a school class. || Case: Kolar Commercial Bank, Samudrapur · Meenal
+A boy asks, if thieves carry away this computer, do they have my father's money? What does Meenal say? || Q1. Teller PC stolen → accounts lost? || 5
+No. The accounts are in the data centre. || Central database
+Dinkar, her peon, says that the bank keeps the second data centre in the next street, because it is handy. Can that be right? || Q2. DR site in the next street → ? || 6
+No. The same earthquake would take both. || Different seismic zone
+A teacher, Ranjana, thinks that every branch must have its own big server. Is she right? || Q3. Own server in each branch → needed? || 5
+No. That was in the time of Total Branch Automation. || TBA yes · CBS no
+And a girl asks what the humming box does. In one sentence? || Q4. UPS: purpose? || 7
+It gives steady power when the electricity fails, so that no payment is spoiled. || Backup + clean power
+## Five questions, the way they come in the paper
+Five from the paper. One. When was the first Rangarajan Committee formed? || 1. First Rangarajan Committee? || 4
+In nineteen eighty-three. || 1983
+Two. What does CORE stand for? || 2. CORE = ? || 7
+Centralised Online Real-time Exchange. || Centralised Online Real-time Exchange
+Three. What are the two main parts inside a U-P-S? || 3. UPS: two parts? || 6
+The rectifier and the inverter. || Rectifier (charger) + inverter
+Four. In core banking, whose customer is Basappa: the branch's, or the bank's? || 4. Customer of the branch or the bank? || 4
+The bank's. || Customer of the bank
+Five. Core banking gives service round the clock. And, its first aim is profit. Which of the two is wrong? || 5. Wrong: 24 × 7 service · first aim is profit? || 5
+That its first aim is profit. || Profit is not the primary aim
+## From memory
+The fan turns again, and three things. One. The four steps, starting from the first machine? || Memory 1: four steps? || 11
+The posting machine on the counter, the mini-computer, the whole branch, and core banking. Second. The three rooms of the hotel? || Memory 2: three tiers? || 7
+Waiter, kitchen, store room. That is screen, rules, and database. And the last. Which U-P-S has no gap? || Memory 3: no gap? || 4
+The online one. || Online
+Pampapati stands up slowly. So my book is now in another city, he says, and once more in a third one. The girl in front only asks. The rules sit in the middle. And you have a box under the stairs, so that she can go on asking when it is dark. We had candles. || M: centre "C01: from ledger to core banking" · "Aims: service, housekeeping, decisions, productivity · not fewer staff" · "Rangarajan 1983: counters, MICR · 1988: full branch, networks" · "ALPM → mini-computer → TBA → CBS" · "UPS: rectifier + inverter · offline, line-interactive, online (zero gap)" · "CORE = Centralised Online Real-time Exchange · 3 tiers · DC + DR in another seismic zone" · "Finacle, BaNCS, Flexcube · e-mail is not CBS"
+But one thing he does not believe. If she types a wrong number, one zero too many, who notices it? I had a head clerk for that. || Homework: a wrong zero in the computer → who stops it?
+He takes his umbrella, although it is not raining. For the transformer, he says. || Next: how one transaction travels through the system

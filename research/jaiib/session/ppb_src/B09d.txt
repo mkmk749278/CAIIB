@@ -1,0 +1,74 @@
+# B09d · "Two Banks, One House" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Fourth part of B09 (registering the charge: registrar, RoC, CERSAI)
+- Syllabus: B5.4, B5.5 (registration of charges, CERSAI, transfers that need a registered paper).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Raghavendra (house), Mrs D'Souza (steel mill). Case: Wan Commercial Bank, Telhara: Shraddhanand, Kokila, Imran, Sagar Oil Limited.
+- Greeting / goodbye: fresh for B09d.
+===
+## Opening
+Keerthana has the telephone at her ear and makes a sign to you: quiet. Another bank here in Hosapete is on the line. The manager says a gentleman with a brown folder is sitting across from him. Is it possible that you have the same one at Kadamba Bank? || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+You thought about that on the way home. If somebody offers one house to two banks, how can the second one know? A telephone call is luck. There must be something better. || Homework: one house, two banks → how can the second bank know?
+There is. A big public book, in which every bank writes what it holds as security. It is called CERSAI. || CERSAI: central register of security interests
+## The big book
+The long name is a mouthful: Central Registry of Securitisation Asset Reconstruction and Security Interest of India. You must recognise it, not sing it. || Central Registry of Securitisation Asset Reconstruction and Security Interest of India
+Why was it made? Exactly because of such folders. One man, one house, five banks. The registry was set up under the SARFAESI Act, Section twenty, and it has worked since twenty eleven. || SARFAESI Act s. 20 · working since 2011 · purpose: stop MULTIPLE FINANCING on one property
+It is a company of the government, but not for profit. That is a Section eight company. || Section 8 GOVERNMENT company
+What is written in it? At first people think, only houses. No. Houses and land, goods and machines, and also things that you cannot touch, like book debts or a patent. || Covers IMMOVABLE + MOVABLE + INTANGIBLE assets
+And who writes into it? Banks, finance companies, housing finance companies, those who buy bad loans, and other secured lenders. || Who registers: banks, financial institutions, NBFCs, HFCs, ARCs, other secured creditors
+Now the point that the exam likes: who is allowed to search CERSAI, only banks, or the general public too? || Who may SEARCH the register? || 5
+Everybody. You pay a small fee and look. || ANY PERSON, on payment of a fee (s. 26)
+Raghavendra gave us his folder. Who must enter it, he or we? || Equitable mortgage: who files with CERSAI? || 5
+We must, the bank. || The MORTGAGEE (bank)
+## When, and what for
+How fast must we do that? In an older book you find thirty days. That limit was taken out in January twenty twenty. Today the law gives no last day. || Old: within 30 days · since 24 Jan 2020: NO fixed last day (s. 23)
+So can we wait? We can, but it would be foolish. Listen to what the entry gives us. || Why file fast?
+From the day it is in the book, our loan is paid before all others. Before other lenders, and even before the taxes. || PRIORITY from the date of registration, over other debts AND TAXES (s. 26E)
+But only from that day. Whoever sleeps for a month stands a month further back. || No entry, no priority
+Now think of a bank that took a mortgage in March and entered it in June. In April came a tax claim against the owner. Would you be calm, if you were that bank? || Mortgage March · CERSAI entry June · tax claim April → calm? || 7
+No. Its place counts only from June. || Priority runs from June
+## The company's own book
+And then comes Mrs D'Souza. Her steel mill is a company, and it gives us its machines as security. Is CERSAI enough there? No. For companies there is a second book. || Borrower is a COMPANY → second register
+It is kept by the Registrar of Companies, the R-O-C. You heard of it with the loan papers. The company has thirty days to report the charge there. || REGISTRAR OF COMPANIES (RoC): Companies Act s. 77 · within 30 DAYS · by the COMPANY
+Every charge, on anything it owns, in India or abroad. || Any asset, in or outside India, tangible or not
+What is it good for? Whoever buys these machines later cannot say, I did not know. The law treats him as if he had read the book. That is called constructive notice. || After registration: everybody is DEEMED TO HAVE NOTICE
+And when she has paid everything? Then she tells the registrar that too, again within thirty days. It is called the satisfaction of the charge. || Loan repaid: SATISFACTION of charge reported within 30 DAYS
+Which book is for whom? A baker gives his house. A company gives its machines. Tell me for each, one book or two? || Baker's house · company's machines → CERSAI? RoC? || 8
+For the baker, CERSAI. For the company, both. || Baker: CERSAI · company: CERSAI + RoC
+## When the paper itself must be registered
+Do not mix this up with the third office, the Sub-Registrar's office, where property deeds are registered. You know it: rights in land of a hundred rupees or more, within four months. || REGISTRAR of documents: rights in immovable property, Rs 100 and more, 4 months
+Which papers must go there? The sale of a house. And a simple mortgage. Not the mortgage in which somebody only leaves his title deeds with the bank. || Registered instrument: SALE of immovable property (Rs 100+) · MORTGAGE other than by deposit of title deeds
+A gift of a house, and there two witnesses sign as well. || GIFT of immovable property: registered + 2 witnesses
+And a lease, if it runs from year to year, or for more than one year. || LEASE from year to year, or over 1 year
+For goods, like bricks or tyres, none of this counts. They have a law of their own, the Sale of Goods Act of nineteen thirty. || Movable goods: SALE OF GOODS ACT 1930
+Raghavendra wants to do four things. Rent out a room for eleven months. Give his sister a piece of land. Sell his old scooter. And leave his folder with a bank. Which one needs a registered paper? || Lease 11 months · gift of land · sale of a scooter · title deeds → registered? || 10
+The gift of the land. || Gift of land
+## Telhara, Wan Commercial Bank
+Four people in another town need these books. In Telhara they grow cotton and bananas, near the river Wan. Shraddhanand at Wan Commercial Bank has two screens open today. || Case: Wan Commercial Bank, Telhara · Shraddhanand
+Kokila wants to buy a small house, and she is not from a bank. She would like to know if there is a loan on it. May she search in CERSAI? || Q1. Private buyer → may she search? || 5
+She may, for a fee. || Any person
+Imran left his title deeds with the bank last week. A colleague says, it is Imran's job to enter this in CERSAI. Is it? || Q2. CERSAI entry: Imran's job? || 5
+No. The bank does it. || The bank
+Sagar Oil Limited gives its oil press as security on the third of August. Until when must the Registrar of Companies know it? || Q3. Company charge 3 August → RoC by? || 7
+Within thirty days, that is by the second of September. || 2 September
+And the same company does not pay its taxes. The bank's entry in CERSAI is older than the claim. Who gets the money first? || Q4. Bank's entry older than the tax claim → who first? || 6
+The bank. || Secured creditor, s. 26E
+## Five questions, the way they come in the paper
+Five from the paper. One. Why was CERSAI set up? A: to fix interest rates. B: to stop several loans on one property. || 1. Purpose of CERSAI: A interest rates · B stop multiple loans on one asset || 6
+B. || Prevent multiple financing
+Two. Under which Act? || 2. CERSAI: under which Act? || 5
+The SARFAESI Act. || SARFAESI Act 2002, s. 20
+Three. The old limit of thirty days for CERSAI: does it still stand in the law? || 3. CERSAI 30-day cap today? || 5
+No. It was taken out in twenty twenty. || Omitted from 24 Jan 2020
+Four. A loan of a company is repaid. How many days are there to tell the registrar? || 4. Satisfaction of charge: days? || 5
+Thirty. || 30 days
+Five. Which Act is for the transfer of goods? || 5. Transfer of goods: Act? || 5
+The Sale of Goods Act. || Sale of Goods Act 1930
+## From memory
+The telephone is quiet at last, so three things. One. What can be written in CERSAI: only land, or more? || Memory 1: which assets? || 6
+Land, goods, and also things that one cannot touch, like claims and patents. Second. What does the bank win by the entry? || Memory 2: benefit? || 6
+It is paid before others, even before the tax. And the last. Which charge goes into two books? || Priority · Memory 3: two registers? || 6
+That of a company. || Company: CERSAI + RoC
+Raghavendra is a little red in the face. I only wanted to compare the rates, he says. So this is what he tells his sister. If I give my house to one bank, all others can read it. The bank writes it down, and quickly, because the first one in the book is the first one to be paid. A company is written down twice. And when you give me land, dear sister, it needs a registered paper. || M: centre "B09d: registering the charge" · "CERSAI: SARFAESI s. 20, 2011, Section 8 company · immovable, movable, intangible · anybody may search · bank files · no 30-day cap since 2020 · priority s. 26E over taxes" · "RoC: companies, s. 77, 30 days, deemed notice · satisfaction 30 days" · "Registered paper: sale, gift (2 witnesses), lease over 1 year, simple mortgage · goods: Sale of Goods Act 1930"
+We have everything now: papers, stamp, charge, two books. And still, one morning, the money does not come. On which day does a good loan become a bad one? || Homework: when exactly does a loan become an NPA?
+Gowri comes out of her cabin and looks at her brother for a long time. Eat your guavas alone, she says. || Next: when a loan falls sick

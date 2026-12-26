@@ -1,0 +1,111 @@
+# D16 · "The house pays" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Reverse mortgage: idea, who, which house, how much, 20 years, how it is paid, repayment, heirs, tax, formula with sums; last class of the paper
+- Syllabus: D8.5 (reverse mortgage).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Venkoba (75, former head cashier) and his wife Savitramma (70), their son in Pune. Case: Boggeru Commercial Bank, Udayagiri: Sahithi, Mr Nazareth.
+- Greeting / goodbye: fresh for D16.
+===
+## Opening
+Venkoba has polished his shoes. For thirty years he was head cashier here, and he has never yet asked for anything on this side of the counter of Bhadra Bank. His wife Savitramma gives him a gentle push in the back. Good morning. Today we all get up. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+Can an old couple live on their house, without selling it? You took this question with you from our last class. || Homework: an old couple with a house and no income: can the house pay them?
+Yes, they can. And that is what these two have come for. It is called a reverse mortgage. || Yes: REVERSE MORTGAGE
+## Turned round
+With a home loan, the bank gives you a large amount once. You pay it back month after month, and your debt falls. || HOME LOAN: bank pays once → you pay every month → debt falls
+Now turn everything round. The bank pays you, month after month, and your debt grows. That is why it is called reverse. || REVERSE MORTGAGE: bank pays YOU every month → debt GROWS
+And what do you pay? Nothing, as long as you live in the house. || You pay back NOTHING while you live there
+You remain the owner, and you sleep in your own bed. || You remain the OWNER, and live there
+One option in the paper says, the house goes over to the bank at once. That is wrong. || "Ownership passes to the bank" = wrong (asked)
+In which loan does the debt grow every month, the home loan or the reverse mortgage? || Debt grows every month: home loan or reverse mortgage? || 5
+In the reverse mortgage. || Reverse mortgage
+## Who may?
+Who can get it? Senior citizens, from the age of sixty. || SENIOR CITIZENS: 60 YEARS or more (asked 7 times)
+If a couple applies, one of them must be at least sixty, and the other at least fifty-five. || COUPLE: one 60 +, the other at least 55
+So an option that says fifty-five is enough for both is wrong. || "55 for both" = wrong
+A husband is sixty-three, and his wife is fifty-seven. Can they get a reverse mortgage? || Aged 63 and 57 → possible? || 5
+Yes. || Yes
+The house must be their own, and they must live in it. || OWN house, SELF-OCCUPIED, clear title
+And the building must have at least twenty years of life left. || House: at least 20 YEARS of life left
+Three people apply. One lives in a rented flat. One owns a house, but has rented it out. One lives in his own house. Which of them can get a reverse mortgage? || Rented flat · own house let out · own house lived in → which? || 6
+The one who lives in his own house. || Own, self-occupied
+Banks and housing finance companies offer it. || By BANKS and HOUSING FINANCE COMPANIES
+The scheme was introduced by the National Housing Bank in two thousand seven. || Scheme by the NATIONAL HOUSING BANK (NHB), 2007
+If an option says that only housing finance companies offer it, it is wrong. || "Only housing finance companies" = wrong
+## How is it paid?
+How is the money paid? Every month, every quarter, or every year, as they like. || Paid MONTHLY · quarterly · yearly
+For medical treatment, a part can also be paid at once, as a lump sum. || or a LUMP SUM, only for MEDICAL treatment
+In the exam, the lump sum is at most half of the loan, and not more than fifteen lakh rupees. || Lump sum: at most 50 %, and Rs 15 LAKH (asked)
+And the monthly payment is at most fifty thousand rupees. || Monthly at most Rs 50,000 (as asked)
+The bank pays for at most twenty years. || Longest: 20 YEARS (old: 15)
+And after these twenty years? The payments stop, but they can go on living in the house. || After 20 years: payments stop, they STAY in the house
+They can use the money for daily life, for repairs of the house, or for the doctor. But not for business, and not to buy shares. || Use: living, repairs, health · NOT for business or betting on shares
+Savitramma needs an operation for nine lakh rupees, and their loan is sixteen lakh. How much can they get as a lump sum at most? || Loan 16 lakh, operation 9 lakh → at once at most? || 8
+Eight lakh, half of the loan. || 50 % of 16 = Rs 8 lakh
+## How much?
+How large can the loan be? The bank has the house valued, and it lends a part of that value. || Share of the VALUE (LTV), by age
+The older the borrowers are, the larger that part is. || Older → MORE
+And the bank checks the value of the house again, about every five years. || Value checked again, about every 5 years
+Now the calculation. Their house is worth thirty lakh rupees, and the bank will go up to sixty per cent. || House 30 lakh · 60 %
+How much is sixty per cent of thirty lakh? || 60 % of 30 lakh = ? || 7
+Eighteen lakh. || Rs 18 lakh
+But they do not receive eighteen lakh. This is what the debt may be at the end, with all the interest in it. || Rs 18 lakh = the DEBT at the END, with interest
+So how much can the bank pay them each year? We know the amount at the end, and we look for the yearly payment. Do you remember this kind of question? || End given → yearly sum?
+It is the sinking fund from our last class, and we use the same formula. || Same as the SINKING FUND: S × r ÷ (F − 1)
+The time is fifteen years, and the rate is nine per cent. F is three point six four two five. || S = 18,00,000 · r = 0.09 · n = 15 · F = 3.6425
+The upper part is eighteen lakh multiplied by zero point zero nine, one lakh sixty-two thousand. The lower part is F minus one, two point six four two five. || 1,62,000 ÷ 2.6425
+Divide the two. How much can the bank pay them each year? || 1,62,000 ÷ 2.6425 = ? || 12
+About sixty-one thousand three hundred rupees. || about Rs 61,300 a year
+That is a little more than five thousand rupees a month. Venkoba looks at Savitramma. She nods. || about Rs 5,100 a month
+Why do we not use the E-M-I formula here? Because in a home loan the debt falls to zero. Here it grows to a fixed amount. || NOT the EMI formula
+Now one from the paper. A house is worth forty lakh, and the bank goes up to sixty per cent. The rate is twelve per cent a year, and it pays every quarter, for fifteen years. || House 40 lakh · 60 % · 12 % · QUARTERLY · 15 years
+We need three numbers. What is the amount at the end, what is the rate for one quarter, and how many quarters are there? || S = ? · r = ? · n = ? || 11
+Twenty-four lakh rupees, three per cent, and sixty quarters. || S = 24,00,000 · r = 0.03 · n = 60
+The paper gives us F, five point eight nine one six. || F = 5.8916
+Multiply twenty-four lakh by zero point zero three, and divide by F minus one. How much is paid each quarter? || 24,00,000 × 0.03 ÷ 4.8916 = ? || 14
+About fourteen thousand seven hundred and twenty rupees. || about Rs 14,720
+## And at the end?
+And when must this loan be paid back? When the last borrower has died. || Due when: the LAST borrower DIES
+Or when they sell the house, or move out for good. || or SELLS · or MOVES OUT for good
+If only one of the two dies, the other one stays in the house, and nothing has to be paid. || One dies: the other STAYS
+When the loan is due, the bank first asks the heirs, usually the children. Do you want to pay the debt, and keep the house? || HEIRS first: pay the debt and KEEP the house
+If they do not, the house is sold. The bank takes its debt, and what is left goes to the heirs. || or SALE: surplus goes to the heirs
+And if the house brings in less than the debt? Then the bank bears the loss. The heirs do not have to pay more. || Sale brings less → LENDER bears it (no more than the house)
+Suppose Venkoba dies, and his wife still lives in the house. Must she pay the loan back now? || Husband dies, wife lives there → pay back now? || 5
+No. She can stay as long as she lives. || No
+In another family, the debt is eighteen lakh, and the house is sold for forty lakh. How much do the heirs get? || Debt 18 lakh, sold for 40 lakh → heirs get? || 7
+Twenty-two lakh. || Rs 22 lakh
+One more advantage is the tax. The monthly payments are a loan, and not an income. So there is no income tax on them. || Monthly money: LOAN, not income → NO income tax
+And there is no capital gains tax when the house is mortgaged, because nothing was sold. || Mortgaging: no capital gains tax
+Must Venkoba pay income tax on his monthly payments from the bank? || Monthly payment: taxable income? || 5
+No. They are a loan. || No
+## Udayagiri, Boggeru Commercial Bank
+Now some practice. In Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank. || Case: Boggeru Commercial Bank, Udayagiri · Sahithi · widow, 68
+Her building has only fourteen years of life left. Can she get a reverse mortgage on it? || Q1. House has 14 years left → possible? || 6
+No. It needs at least twenty years. || No: 20 years needed
+Her sister's house is worth fifty lakh, and the bank goes up to half of the value. How large can the debt be at the end? || Q2. 50 lakh × 50 % = ? || 7
+Twenty-five lakh. || Rs 25 lakh
+The sister asks, how much must I pay to the bank every month? || Q3. Her monthly payment to the bank? || 5
+Nothing. The bank pays her. || Nothing
+And Mr Nazareth, the manager, says, after twenty years she must leave the house. Is that right? || Q4. After 20 years: move out? || 5
+No. The payments stop, but she can stay in her house. || No: she may stay for life
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. For whom is the reverse mortgage meant? || 1. Meant for? || 5
+For senior citizens who live in their own house. || Senior citizens with an own house
+Two. Which institution introduced it, and in which year? || 2. Introduced by, in? || 6
+The National Housing Bank, in two thousand seven. || NHB, 2007
+Three. For how many years can the bank pay at most? || 3. Longest term? || 5
+For twenty years. || 20 years
+Four. If a couple applies, how old must the younger one be at least? || 4. Couple: the younger at least? || 5
+Fifty-five. || 55 years
+Five. When does the loan become due? || 5. Due when? || 7
+When the last borrower dies, sells the house, or moves out for good. || Last borrower dies, sells or moves out
+## From memory
+Savitramma is holding the pen. Before we finish, let us check three things from memory. One. How many years of life must the building still have? || Memory 1: house: life left? || 5
+At least twenty years. Two. Which formula do we use for the yearly payment, the one for the E-M-I, or the one for the sinking fund? || Memory 2: same formula as? || 6
+The one for the sinking fund. And the last one. When the loan is due, whom does the bank ask first? || Memory 3: due: who is asked first? || 5
+The heirs. || Heirs
+They sign, both of them, slowly. Then Lokesh counts out the first five thousand rupees, and gives the notes to Venkoba. Count them, he says. You taught me that. || M: centre "D16: reverse mortgage" · "Bank pays you, debt grows, you stay owner" · "60 + · couple 60 and 55 · house 20 years" · "NHB 2007 · up to 20 years" · "S × r ÷ (F − 1), not EMI" · "Due: last one dies, sells, leaves · heirs first" · "No tax"
+Venkoba counts. It is correct. || Rs 5,000: correct
+And with this, our course comes to an end too. From the first deposit to the last house. You know Chethan, Rahmath, Poornima and Lokesh now, and you know much more than on the first day. || From the first deposit to the last house
+What is left for you to do? Take one map a day, and say aloud what is on it. Then practise with the questions. || One map a day, aloud · then the questions
+At half past five Poornima pulls down the shutter. Halfway, she stops, and looks out. You can still come in, she says. || Retail Banking & Wealth Management: complete

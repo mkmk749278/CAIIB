@@ -1,0 +1,101 @@
+# D01 · "One crore in a biscuit tin" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · What wealth management is: four pillars, difference from selling and from portfolio management, process, risk profile, emergency money, goals by time, net worth, gap, review; first part of the plan of D01
+- Syllabus: D1.1, D1.3, D1.13 to D1.18 (wealth management: concept, process, assessment, benefits).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi (61, sold her cashew factory). Case: Sarada Commercial Bank, Chodavaram: Manaswini, Mr Fonseca.
+- Greeting / goodbye: fresh for D01.
+===
+## Opening
+In the biscuit tin there are no biscuits. Vanajakshi has sold her cashew factory, and in the tin lies the bank draft for one crore and ten lakh. She puts it on Poornima's desk in Bhadra Bank, and keeps her hand on the lid. Good morning. Speak softly, please. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+At the end of our last class you were asked, if somebody has more money than she needs, what comes first? || Homework: more money than one needs: what comes first?
+Chethan already has a leaflet for a fund in his hand. Poornima takes it away from him. Questions come first, not products. || First: QUESTIONS, not products
+## What are you living for?
+What do you want to do with your life now, asks Poornima. Vanajakshi thinks for a long time. See the Himalayas. Not be a burden to my daughter. And the school in my village shall have a well. || Her GOALS: a journey · independence · a well for the school
+Nobody has spoken of percentages yet. This is how wealth management works. It begins with the goals of a person, and not with a product. || WEALTH MANAGEMENT: starts with GOALS, cash flow, risk, time
+Then it brings everything into one plan. Investment, tax, insurance, retirement, and what her daughter will inherit one day. || Investment + TAX + INSURANCE + RETIREMENT + ESTATE in ONE plan
+It rests on four pillars. The first is to create wealth. || 1. CREATE
+The second is to protect it. || 2. PROTECT
+The third is to make it grow. || 3. ACCUMULATE, grow
+And the fourth is to transfer it to the next generation. || 4. TRANSFER to the next generation
+A clerk says, today we have a fund with twelve per cent, would you like it? Is this wealth management, or just selling a product? || "A fund with 12 %, would you like it?" → which? || 6
+Just selling a product. || Product selling
+## What it is not
+People often mix it up with something smaller. If somebody manages only the investments of a client, that is portfolio management. || PORTFOLIO MANAGEMENT: only the investments
+Wealth management is the whole house, and portfolio management is one room in it. || WEALTH MANAGEMENT: the whole, incl. tax, insurance, will
+And how much money does such a firm manage for all its clients together? That number is called assets under management, A-U-M. || ASSETS UNDER MANAGEMENT (AUM): market value of all that is managed for clients · often the base of the fee
+A retirement plan, tax advice, a trust, a will, and stock trading. Which one is not a service of wealth management? || Retirement · tax · trust · will · stock trading → not a wealth service? || 8
+Stock trading. || Stock trading (execution only)
+And what does such a firm offer? Mutual funds, portfolio management, alternative assets, insurance. In one option stood E-P-S. That is only a number, earnings per share, and not a product. || Products: mutual funds · PMS · alternative assets · insurance · (EPS = earnings per share ✗ not a product)
+Ordinary banking at the counter for everybody is not wealth management either. That is retail banking. || Not wealth management: mass RETAIL banking
+## Six steps
+How does it work in practice? Poornima takes a sheet of paper and writes down six steps, always in the same order. || Six steps, in order
+The first step is to build a relationship. They get to know each other. || 1. RELATIONSHIP
+The second is to collect data. What does she own, what does she owe, what does she earn? || 2. DATA: present situation
+The third is to set the goals. || 3. GOALS and analysis
+The fourth is to make the plan. || 4. PLAN, made to measure
+The fifth is to carry it out. || 5. IMPLEMENT
+And the sixth is to review it, again and again. || 6. MONITOR, review
+Which step comes just before the plan? || Before the plan? || 6
+Setting the goals. || Goals and analysis
+## What is there?
+Let us do the second step now, and collect the data. She has one crore and ten lakh in the bank draft, and a house worth sixty lakh. And she still owes twenty lakh for old machines. || Has: 110 + 60 · owes: 20 (lakh)
+What she owns, minus what she owes, is her net worth. || NET WORTH = ASSETS − LIABILITIES
+How much is her net worth? || Net worth? || 9
+One crore and fifty lakh. || 170 − 20 = Rs 150 lakh
+Poornima also asks what is left over at the end of each month, and whether she has enough insurance. || Monthly SURPLUS · INSURANCE cover
+And one thing comes before any investment, an emergency fund. It holds the expenses of three to six months, and she must be able to take it out at once. || EMERGENCY money: 3 to 6 MONTHS of expenses, in liquid, safe form
+She spends forty thousand rupees a month. How much should be in her emergency fund, at least and at most? || Rs 40,000 a month → emergency money, least · most? || 9
+At least one lakh twenty thousand, and at most two lakh forty thousand. || 3 × 40,000 · 6 × 40,000
+## How much can she bear?
+Before the plan, Poornima must know one more thing. How much risk can Vanajakshi take? These are really two questions. || Risk
+First, if she loses a quarter of the money, can she still meet her living expenses? That is her risk capacity. You can calculate it. || RISK CAPACITY: can she AFFORD the loss? (numbers)
+Second, if she loses a quarter, can she still sleep? That is her risk tolerance. It is a feeling. || RISK TOLERANCE: can she BEAR it? (feeling)
+A good plan looks at both. || Risk profile = both
+A young engineer has no debts and a good salary, but he is terrified when a share falls. Which one is high, and which one is low: his risk capacity, and his risk tolerance? || No debts, good wage, but fears every fall → capacity? tolerance? || 8
+His risk capacity is high, and his risk tolerance is low. || Capacity high · tolerance low
+## When will she need it?
+Now to the goals. The journey is next year. The well is in four years. And the money for old age must be there in ten. || Himalayas: 1 year · well: 4 years · old age: 10 years
+So the money does not go into one place. What she needs within three years goes into deposits and liquid funds, where it is safe. || Under 3 YEARS: debt, LIQUID
+What she needs in three to five years goes into a mix of shares and bonds, a hybrid fund. || 3 to 5 YEARS: HYBRID (mix)
+And what has more than five years can go into shares, and grow. || Over 5 YEARS: GROWTH, shares
+Because over ten years, a bad year in the market can recover. In one year, it cannot. || Long time heals a bad year
+A father needs money for his daughter's wedding in eighteen months. Should it be in shares, or in a deposit? || Wedding in 18 months → shares or deposit? || 5
+In a deposit. || Debt / liquid
+## Is it enough?
+And will the money be enough? Poornima calculates what the well will cost in four years, and how much money will be there by then. The difference is the gap. This is called gap analysis. || GAP ANALYSIS: future cost − future money
+She must also add inflation, because everything becomes more expensive. || INFLATION raises the cost of each goal
+And every year they will sit down together again, because life changes. A grandchild, an illness, a new tax law. || REVIEW: income, family, tax law, inflation change
+What does the client gain from all this? Discipline. Without a plan, people buy when everybody is buying, and sell when everybody is afraid. || Benefit: DISCIPLINE, less emotion · diversification · lower tax
+And a plan is more important today than before, because people live longer, and hospitals cost more. || Why now: longer LIFE · costly health, education · fewer pensions
+In four years the well will cost nine lakh. By then there will be seven lakh for it. How big is the gap? || Well: 9 lakh · money by then: 7 lakh → gap? || 7
+Two lakh. || Rs 2 lakh
+## Chodavaram, Sarada Commercial Bank
+Now some practice. In Chodavaram, a dentist with forty-five lakh in savings sits in front of Manaswini of Sarada Commercial Bank. || Case: Sarada Commercial Bank, Chodavaram · Manaswini
+Mr Fonseca, the manager, says, offer him our new fund at once. What should she do first? || Q1. Offer the fund at once? First … || 6
+Ask about his situation and his goals. || Know the client: situation, goals
+Along with his forty-five lakh in savings, the dentist has a house worth seventy lakh, and a loan of twenty-five lakh. What is his net worth? || Q2. 45 + 70 − 25 = ? || 9
+Ninety lakh. || Rs 90 lakh
+All his money is locked up in long deposits and in the house. What is missing? || Q3. Everything locked up → missing? || 6
+An emergency fund. || Emergency reserve
+And he says, once the plan is ready, we never need to meet again. Is he right? || Q4. "One plan for life" → ? || 6
+No. The plan must be reviewed every year. || Review regularly
+## Five questions, the way they come in the paper
+Five questions from past papers now. One. What are the aims of wealth management? || 1. Main aim? || 9
+To create wealth, to protect it, to make it grow, and to transfer it. || Create · preserve · grow · transfer, for the client's goals
+Two. What does A-U-M stand for? || 2. AUM? || 6
+Assets under management. || Assets under management
+Three. Which one is wider, wealth management or portfolio management? || 3. Wider: wealth or portfolio management? || 5
+Wealth management. || Wealth management
+Four. What is the last of the six steps? || 4. Last step? || 5
+The review. || Monitor, review
+Five. For how many months of expenses should the emergency fund last? || 5. Emergency money: months? || 5
+For three to six months. || 3 to 6 months
+## From memory
+Her hand has left the lid. Before we finish, let us check three things from memory. One. What are the four pillars? || Memory 1: four pillars? || 9
+Create, protect, grow, transfer. Two. What is the difference between risk capacity and risk tolerance? || Memory 2: capacity · tolerance? || 8
+Capacity is what she can afford to lose, tolerance is what she can bear to lose. And the last one. Where do you keep money that you need within a year? || Memory 3: needed in 1 year → where? || 5
+In a deposit or a liquid fund. || Debt, liquid
+At the end she has not bought anything yet. But she has a sheet of paper, and the Himalayas stand at the top of it. || M: centre "D01: wealth management" · "Goals first · create, protect, grow, transfer" · "Six steps, ends with review" · "Net worth = has − owes" · "Emergency 3 to 6 months" · "Capacity (can) and tolerance (bear)" · "Under 3 debt · 3 to 5 mix · over 5 growth"
+The bank draft is still in the tin. May the bank itself manage her shares and funds, or must somebody else do that? || Homework: may the bank itself manage her funds and shares?
+And now, says Vanajakshi, I would like a biscuit. There are none. || Next: who may do it, and how

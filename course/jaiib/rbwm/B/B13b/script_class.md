@@ -1,6 +1,6 @@
 # B13b · "Three seconds for a coconut" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · UPI: address, parties, PIN, limits, AutoPay, what it does not do; BHIM app and new shares; QR codes; IMPS: channels, limits, Aadhaar, failed payment; part of the plan of B13
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.1 (electronic payment systems: UPI, BHIM, IMPS).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahadevi (coconut seller), Chethan as customer. Case: Cheyyeru Commercial Bank, Nandalur: Charan, Mrs Rao.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Mahadevi cuts open a coconut with two strokes, in front of Bhadra Bank. Chethan holds his phone over a small square on her cart, and before she has put the straw in, her phone calls out, forty rupees received. Drink first, then we look what happened there.
+N001 · Mahadevi cuts open a coconut with two strokes, in front of Bhadra Bank. Chethan holds his phone over a small square on her cart, and before she has put the straw in, her phone calls out, forty rupees received. Drink first, then we will see what happened there.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -244,11 +244,11 @@ N055 · Before U-P-I there was already IMPS, the immediate payment service. It i
 
 > 1 C: "IMMEDIATE PAYMENT SERVICE (IMPS), 2010, NPCI"
 
-N056 · It too is instant, by day and by night. You can use it in the phone, on the computer, at the cash machine, or in the branch.
+N056 · It too is instant, by day and by night. You can use it on your phone, on the computer, at the cash machine, or in the branch.
 
 > 1 C: "INSTANT · 24 × 7 · mobile, internet, ATM, branch, SMS"
 
-N057 · You need the account number and the I-F-S-C. Or the mobile number with those seven digits, the M-M-I-D.
+N057 · You need the account number and the I-F-S-C, or the mobile number along with a seven-digit code called the M-M-I-D.
 
 > 1 C: "Account + IFSC · or MOBILE NUMBER + MMID"
 

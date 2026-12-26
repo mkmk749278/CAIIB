@@ -1,0 +1,110 @@
+# B10 · "The journey of a file" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · The six stages of a retail loan, stand-alone and centralised processing, due diligence, FOIR and DSCR with sums, key facts statement, APR, penal charges, papers back; first part of the plan of B10
+- Syllabus: B5.9 (processing of retail loans).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Suresh and Nagesh (two borrowers), Usha (at the central loan office). Case: Uppodai Commercial Bank, Ettayapuram: Sumathi, Mr Arulraj.
+- Greeting / goodbye: fresh for B10.
+===
+## Opening
+Today we travel with a file. It is yellow, it begins its journey on Rahmath's desk at Bhadra Bank, and in the evening it will be back, thicker and with four stamps. Hold on to the string. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+In the file is Suresh. He earns two lakh a month and pays ninety-five thousand in instalments. In a second file is Nagesh, with one lakh and forty-five thousand. || Suresh: 2,00,000 / 95,000 · Nagesh: 1,00,000 / 45,000
+Who of them is better off? You calculated it at home. We come to it at the second stop. || Homework: who is better off?
+## Six stops
+The road of a loan has six stops, always in the same order, and the exam has asked for this exact order. || SIX STAGES, asked for the ORDER
+First, somebody must come. He applies, in the branch, on the phone, or through an agent. || 1. SOURCING / APPLICATION, with KYC (branch, online, agent)
+Second, we test him. That is the appraisal. || 2. APPRAISAL and verification
+Third, we say yes or no. The sanction. || 3. SANCTION
+Fourth, the papers are signed and the security is put in place, that is documentation. || 4. DOCUMENTATION and creation of SECURITY
+Fifth, the money flows. The disbursement. || 5. DISBURSEMENT
+And sixth, we do not lose sight of him. We watch, and if necessary we recover. || 6. MONITORING and RECOVERY
+Ask, test, decide, sign, pay, watch. || Ask · test · decide · sign · pay · watch
+Four slips have fallen out of the file. Sanction, disbursement, appraisal, documentation. In which order do they belong? || Sanction · disbursement · appraisal · documentation → order? || 14
+Appraisal, sanction, documentation, disbursement. || Appraisal → sanction → documentation → disbursement
+## Who decides, and where?
+Earlier, the file never left the branch. The manager knew the man, and decided. It is called the stand-alone model. || STAND-ALONE model: branch level, manager's judgement, relationship
+Today it travels to a central office, under the centralised model. There sits Usha, who has never seen Suresh. She judges by the same rules as with everybody. || CENTRALISED model: RETAIL LOAN PROCESSING CENTRE (RLPC)
+This is quicker, cheaper, and the same for all. And we in the branch have time for people. || Advantages: UNIFORM rules · FASTER · CHEAPER per file · branch free for customers
+Home loans are mostly processed in this way. || Usual for HOME LOANS
+What do we lose? The knowledge of the man who has known this family for twenty years. || Not an advantage: personal judgement of the branch
+And what does Usha not do? She does not look for customers. That remains with us. || RLPC: verification · scoring · pricing · sanction ✓ · MARKETING ✗
+Uniform rules, lower cost, personal knowledge of the family, quick decisions. Which of them is not an advantage of the central office? || Uniform rules · lower cost · personal knowledge · quick: which is NOT? || 7
+The personal knowledge. || Personal relationship
+## Is it all true?
+At the second stop, Usha takes a magnifying glass. Is this man real? Is his pay slip real? Does the house belong to the seller? || Is it all TRUE?
+This is due diligence. A careful check, before we trust. || DUE DILIGENCE: checks identity, income, property → against FRAUD and credit risk
+For a flat in a new building, she looks if the project is registered with RERA, the authority for real estate. || New flats: RERA registration
+Banks also check large building projects in advance. Then each buyer there gets his loan faster. || PRE-APPROVED projects → faster loans
+For a car she wants the bill of an authorised dealer. || Car: invoice from an AUTHORISED dealer
+An agent may bring us the customer. But he may never do the K-Y-C check for us. || Agents (DSA) bring customers, but may NOT do the KYC check
+An agent says, I have checked his papers myself, you can trust me. What does Usha say? || Agent: "I have done the KYC" → ? || 6
+Thank you, but the bank must do that itself. || Not allowed
+## How much of his money is already gone?
+Now to Suresh and Nagesh. We put all fixed instalments of a month together, and divide them by the income which he really gets. || All fixed monthly payments ÷ net monthly income
+This is the fixed obligation to income ratio, F-O-I-R, FOIR. It has been asked fifteen times. || FIXED OBLIGATION TO INCOME RATIO (FOIR) = fixed payments ÷ NET MONTHLY INCOME × 100
+Suresh. Ninety-five thousand of two lakh. How many per cent? || 95,000 ÷ 2,00,000 % = ? || 14
+Forty-seven and a half. And Nagesh, forty-five thousand of one lakh? || 45,000 ÷ 1,00,000 % = ? || 9
+Forty-five per cent. So by this ratio, Nagesh is a little better, although he earns only half. || 47.5 % · 45 % → LOWER is better
+Suresh would still have more money in hand at the end of the month, of course. A lakh and five thousand. But the ratio asks for the share, and not for the rupees. || The ratio looks at the SHARE
+In the calculation, the new instalment is always included. A teacher has a net income of sixty thousand. She pays nine thousand for an old loan, and the new one would be fifteen. What is her FOIR? || Net 60,000 · old EMI 9,000 · new EMI 15,000 → FOIR? || 20
+Forty per cent. Twenty-four thousand of sixty. || (9,000 + 15,000) ÷ 60,000 = 40 %
+What is it good for? It leaves people enough to live on. In an exam question, one option said it encourages people to borrow more, and that was wrong. || FOIR prevents over-borrowing ("encourages borrowing" ✗)
+For businesses there is a cousin. How often does the income from the business cover the yearly debt? || For business: how often is the debt covered?
+Income by debt. This is the debt service coverage ratio, D-S-C-R. || DEBT SERVICE COVERAGE RATIO (DSCR) = net operating income ÷ total debt service
+Here a high number is good. One and a half to two is ideal. || Ideal: 1.5 to 2 · HIGHER is better
+A mill earns eighteen lakh a year, and must pay twelve lakh for its loans. What is the ratio, and is it good? || 18 ÷ 12 = ? good? || 14
+One and a half, and that is good. || 1.5 ✓
+## The paper without small print
+Usha has said yes. Before Suresh signs, he gets a paper in simple words. The key facts statement. || KEY FACTS STATEMENT (KFS): main facts of the loan, in SIMPLE language, BEFORE signing
+In it is everything, the rate, each fee, and the instalment. In it is also the true yearly price, with all charges. || Rate · all fees · EMI · APR
+That is the annual percentage rate, A-P-R. Not only the interest, but everything he pays. || ANNUAL PERCENTAGE RATE (APR) = interest + ALL other charges, per year
+And what is not in this paper, we may never charge him later. || Fee not in the KFS → may NOT be charged later
+He may sleep on it. For loans of seven days or longer, the offer stands for at least three working days. || VALID at least 3 WORKING DAYS (loans of 7 days or more)
+For very short loans, under seven days, one working day. || Shorter than 7 days: 1 WORKING DAY
+A lender advertises ten per cent. With all fees, it costs the borrower eleven point four per cent a year. Which of the two is the A-P-R? || Interest 10 % · with all fees 11.4 % → APR? || 6
+Eleven point four. || 11.4 %
+And if Usha says no? Then he must hear why, in writing. For every loan, however small. || REJECTED → main REASONS in writing, for ALL loans
+With the yes, he also gets a copy of the contract. || Copy of the LOAN AGREEMENT to the borrower
+And during festive seasons like Deepavali, banks often waive the processing fee altogether to win new customers. || FESTIVE offer: no processing fee → new customers, more loans, loyalty
+## When he is late
+One year later Suresh pays a week too late. We may charge something. But how? || Late by a week
+Earlier, banks simply put two per cent on top of the interest, and then took interest on that too. || Old: penal INTEREST added to the rate
+RBI has stopped it. Today it is a separate charge, reasonable, and never added to the rate. || Now: PENAL CHARGES only, separate · no interest on them (no capitalisation)
+And if we change the rate or a fee, he must know before. It holds only for the future. || Changes: with NOTICE, only for the FUTURE
+A bank writes, your loan rate was nine per cent, because you were late it is now eleven. Is this allowed? || 9 % → 11 % because of a late payment → ? || 6
+No. A penalty may not be put into the interest rate. || Penal charge, not penal interest
+## Back home
+Many years later, the loan is paid. What do we owe him now? His papers, within thirty days. || Loan repaid → documents within 30 DAYS
+If we take longer, it costs the bank five thousand rupees for each day of delay. || Delay → Rs 5,000 for each DAY
+And if he wants to take his loan to another bank before? He asks us, and we must answer within twenty-one days. || Request to move the loan: answer within 21 DAYS
+A deed comes back nine days too late, and it was the bank's fault. How much does the customer get? || 9 days late × Rs 5,000 = ? || 9
+Forty-five thousand rupees. || Rs 45,000
+## Ettayapuram, Uppodai Commercial Bank
+Now some practice. A new file, this time a green one. In Ettayapuram, Sumathi processes loans for Uppodai Commercial Bank. || Case: Uppodai Commercial Bank, Ettayapuram · Sumathi
+A clerk has a net income of fifty thousand. He pays eight thousand already, and the new instalment would be seventeen. What is his FOIR? || Q1. (8,000 + 17,000) ÷ 50,000 = ? || 18
+Fifty per cent. || 50 %
+Mr Arulraj, the manager, wants to pay out first and to have the papers signed next week. Which two stops has he swapped? || Q2. Pay first, sign later → which two stages are exchanged? || 9
+Documentation and disbursement. || Documentation must come before disbursement
+Later Sumathi finds a fee of nine hundred rupees which was not in the key facts statement. Can she still take it? || Q3. Fee not in the KFS → ? || 5
+No. || Not allowed
+And a workshop earns ten lakh a year, but pays ten lakh for its loans. What does this ratio say about it? || Q4. DSCR = 10 ÷ 10 → ? || 8
+It is one. Everything goes into the debt, and nothing is left. That is too little. || 1.0 < 1.5
+## Five questions, the way they come in the paper
+Five from the paper. One. What does FOIR stand for? || 1. FOIR = ? || 6
+Fixed obligation to income ratio. || Fixed Obligation to Income Ratio
+Two. Which model depends on the judgement of the branch manager? || 2. Branch manager's judgement → which model? || 5
+The stand-alone model. || Stand-alone
+Three. What is the main aim of due diligence? || 3. Aim of due diligence? || 7
+To check if the person, the income and the property are real. || Verify authenticity
+Four. Which rate contains all the charges, the interest rate or the A-P-R? || 4. Rate with ALL charges? || 5
+The A-P-R. || APR
+Five. For how many working days is a key facts statement valid, at least, for ordinary loans? || 5. KFS valid for? || 5
+Three. || 3 working days
+## From memory
+The yellow file is back, so let us check three things from memory. One. Ask, test, and then? How do the six stops go on? || Memory 1: ask · test · ? · ? · ? · ? || 13
+Decide, sign, pay, watch. Two. What is a good number for the debt service coverage ratio? || Memory 2: ideal DSCR? || 5
+One and a half to two. And the last one. Which work does the central loan office not do? || Memory 3: RLPC does NOT do? || 5
+Marketing, looking for customers. || Marketing
+Suresh has his loan, and Nagesh too. In both files there is a note in Usha's handwriting. I have never seen you, it says, but I have the feeling that I know you. || M: centre "B10: journey of a file" · "Ask · test · decide · sign · pay · watch" · "Stand-alone (manager) · centralised RLPC: same rules, faster, no marketing" · "Due diligence: is it true? RERA, dealer's bill, no KYC by agents" · "FOIR = fixed payments ÷ net income, lower is better · DSCR 1.5 to 2, higher is better" · "KFS: simple, 3 working days, no hidden fee · APR = all in" · "Penal charges, not interest · papers in 30 days, else Rs 5,000 a day"
+One thing Usha did not tell us. She wrote, the rate is repo plus two and a half. Who decides what the repo rate is, and why must a loan hang on it? || Homework: "repo plus 2.5": why does the loan hang on the repo rate?
+The string of the file is torn. Rahmath ties a knot into it. The sixth, she says. || Next: the rate of a loan

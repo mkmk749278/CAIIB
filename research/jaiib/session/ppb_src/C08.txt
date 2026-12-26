@@ -1,0 +1,98 @@
+# C08 · "A Note That Lives in the Phone" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of C08 (digital rupee, cryptocurrency, regulatory sandbox)
+- Syllabus: C6.1, C6.2, C6.3 (digital currency, crypto, IT in banking, sandbox).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Lingaraju (tailor who bought bitcoin). Case: Beas Commercial Bank, Sujanpur: Rajni, Baldev, Surinder.
+- Greeting / goodbye: fresh for C08.
+===
+## Opening
+Our clerk Thimmaiah has laid a ten-rupee note next to his telephone, and he looks from one to the other as if he waited for them to shake hands. Do not laugh. The question is a good one. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+Bheemappa, the tea seller, asked it. Could the money itself live in the phone, like a note in the pocket, without a bank in between? || Homework: a note that lives in the phone → is there such a thing?
+It can. And its picture on the screen even shows a ten-rupee note. But first we must see why U-P-I is not that. || Digital rupee ≠ UPI
+## Who owes you the money?
+If you have one hundred rupees in our bank, who owes them to you? Our bank. If it broke down, you would have to queue. || Bank balance = the BANK owes you
+And the note on the table? The Governor has signed it, he promises to pay. That is a debt of the Reserve Bank. || Note = the RESERVE BANK owes you
+Now make that note out of numbers instead of paper. The same promise, by the same Reserve Bank. That is the digital rupee. || DIGITAL RUPEE (e₹): RBI's promise in digital form
+Everywhere in the world such money is called Central Bank Digital Currency, C-B-D-C. || CBDC = CENTRAL BANK DIGITAL CURRENCY
+So it is real money. By law it counts as money for every payment. It is legal tender. || LEGAL TENDER · a LIABILITY of the central bank
+One digital rupee is always one paper rupee. You can change it back at any time. || Exchange 1 : 1 with cash
+Will it chase away our notes? No. It stands next to them. || COMPLEMENTS cash, does not replace it
+You pay a shop by U-P-I, and another shop with the digital rupee. In which of the two does money move from one bank account to another? || UPI · digital rupee → moves between bank accounts? || 6
+In U-P-I. The digital rupee goes from wallet to wallet. || UPI: accounts · e₹: wallet to wallet
+## How it behaves
+If it is like a note, it must behave like a note. Does a note in your pocket earn interest? || Like a note
+No. So the digital rupee earns none either. || NO INTEREST
+And a note does not tell anybody where you spent it. With small sums the digital one tells nobody either, it is anonymous. With large sums it can be traced. || MANAGED ANONYMITY: small payments anonymous, large ones traceable
+It comes in denominations, from fifty paise up to two thousand rupees. || Denominations: 50 PAISE to Rs 2,000 (retail)
+And there are two kinds of it. The one for you and me is the retail one. It works with tokens, like coins. || RETAIL (e₹-R): for people and shops, TOKEN-based
+The other one is for banks among themselves, when they settle government bonds. The wholesale one. It works with accounts. || WHOLESALE (e₹-W): for banks, ACCOUNT-based
+Both are still being tried out, that is called a pilot. The large one came first, on the first of November twenty twenty-two. The small one followed one month later, on the first of December. || PILOTS: wholesale 1 NOVEMBER 2022 · retail 1 DECEMBER 2022
+Four sentences. It is issued by RBI. It earns three per cent interest. It takes the place of cash. It makes payments safer. Which two are wrong? || Issued by RBI · 3 % interest · replaces cash · safer → wrong? || 9
+That it earns interest, and that it takes the place of cash. || No interest · complements cash
+## The coin that nobody owes you
+Then Lingaraju comes in, the tailor, and he is proud. I have digital money too, he says. Bitcoin. My nephew bought it for me. || Bitcoin
+Our manager Gowri asks him the question of today. Who owes it to you? || Who owes it to you?
+He thinks for a long time. Nobody, he says at last. || No issuer
+That is the whole difference. Bitcoin has no central bank, no company, no state behind it. || CRYPTOCURRENCY: private, DECENTRALISED, no central issuer
+It began in two thousand and nine. Somebody who calls himself Satoshi Nakamoto invented it. Nobody knows who that is. || 2009 · SATOSHI NAKAMOTO (unknown person)
+There can never be more than twenty-one million of them. || Maximum: 21 MILLION bitcoins
+In our country it is not legal tender. A shop may say no to it, and most of them do. || NOT legal tender in India
+But is it forbidden? RBI once told the banks to keep away from it. The Supreme Court struck that down in March twenty twenty. So a bank cannot use that old RBI circular as a reason to refuse service any more. || RBI's ban on banks (2018) set aside by the SUPREME COURT, 4 March 2020
+Even so, the bank must still carry out strict checks on such a customer. || KYC and anti-money-laundering checks stay
+Bitcoin and the digital rupee. In which one does someone promise to pay you? || Somebody promises to pay: bitcoin or e₹? || 4
+The digital rupee. || e₹: RBI
+## Sorting the names
+In the paper you get a row of names, and you must sort them. So let us sort. Which ones have a central bank behind them? || CBDC or private?
+Our digital rupee. The Sand Dollar of the Bahamas. The eNaira of Nigeria. And China has one too. || CBDC: DIGITAL RUPEE (India) · SAND DOLLAR (Bahamas) · eNAIRA (Nigeria) · e-CNY (China)
+And which ones have none? Bitcoin, Ethereum, Ripple, Litecoin. || PRIVATE: BITCOIN · ETHEREUM · RIPPLE · LITECOIN
+In between there are some that are tied to a real currency. One coin, one dollar. Those are stablecoins. || STABLECOINS: tied to a currency, e.g. USDT, USDC (private)
+And the gold coins in your nephew's game? They count only inside the game. || CLOSED virtual currency: game tokens
+All of them together are digital currency. But only some of them are cryptocurrency, and only a few are from a central bank. || DIGITAL CURRENCY = the large family
+Sand Dollar, Ripple, eNaira, Litecoin. Which two are not issued by a central bank? || Sand Dollar · Ripple · eNaira · Litecoin → not CBDC? || 8
+Ripple and Litecoin. || Private cryptocurrencies
+## A sandbox for new ideas
+Lingaraju's nephew has another plan. An app that lends money to tailors by looking at their stitches. May he simply begin with real people? || New idea → test it first
+There is a place for that. The regulatory sandbox. A sandbox is a small playground for children. You may try things, but there is a fence around it. || REGULATORY SANDBOX of RBI: live test with few customers, under supervision
+RBI looks on, and only a few customers take part. If it goes wrong, nobody loses much. || Small, controlled, RBI watches
+He needs a company with a net worth of at least ten lakh rupees. In older books it is twenty-five. || Minimum NET WORTH: Rs 10 LAKH (old: Rs 25 lakh)
+And one round of tests should be over within nine months. || One cohort: ordinarily within 9 MONTHS
+Anyone who is sent home may come back with the same idea only after six months. || Rejected or exited: 6 months' COOLING period
+His company has a net worth of fourteen lakh. In an old book he reads twenty-five. May he apply today? || Net worth Rs 14 lakh → sandbox today? || 6
+Yes. Today ten lakh is enough. || Rs 10 lakh
+## What technology has changed for us
+So money itself has gone digital, and with it the whole bank has changed. Gowri looks around in our own room. When I began, she says, there were nineteen of us, and people waited for an hour. || IT in banking
+Cheap internet and the phone have changed that. A payment at the counter costs the bank a lot, one in the phone almost nothing. || Affordable internet + mobile → lower cost per transaction, wider reach
+But it also brings a new worry, and the paper asks for it. If two banks become one, and their computers do not understand each other, it takes years. || MERGERS: incompatible IT systems = a real problem
+So nobody can say any more that computers are only an extra for a bank. || "IT is optional" ✗ · "IT is only for communication" ✗
+Two banks merge. One runs a core banking software called Finacle, and the other runs a different one. What is the biggest problem: the branches, or the computer systems? || Merger: biggest problem? || 4
+The systems. || Incompatible IT
+## Sujanpur, Beas Commercial Bank
+Now some practice. Take your ten rupees with you, and come to Sujanpur, on the river. There Rajni at Beas Commercial Bank has a wallet on her phone that some people do not believe in. || Case: Beas Commercial Bank, Sujanpur · Rajni
+Baldev, a shopkeeper, says, this digital rupee is only a voucher, I need not take it. What does she answer? || Q1. e₹: a voucher or legal tender? || 5
+It is legal tender, like a note. || Legal tender
+Surinder keeps forty thousand digital rupees in his phone, and he waits for the interest. How much will he get? || Q2. Interest on e₹? || 5
+Nothing. || Non-interest bearing
+He asks for a loan, and he offers his bitcoin as money that everybody must accept. Is it? || Q3. Bitcoin: must everybody accept it? || 5
+No. It is not legal tender. || Not legal tender
+And a young company that was sent home from the sandbox in June, wants to try again in September. What does the rule say? || Q4. Out in June, again in September → ? || 6
+Too early. It must wait for six months. || 6 months
+## Five questions, the way they come in the paper
+Five from the paper. One. Who issues the digital rupee? || 1. e₹ issued by? || 4
+The Reserve Bank of India. || RBI
+Two. Does the retail kind work with tokens, or with accounts? || 2. Retail e₹: tokens or accounts? || 5
+With tokens. || Token-based
+Three. Which country has the Sand Dollar? || 3. Sand Dollar? || 5
+The Bahamas. || Bahamas
+Four. Under what name was bitcoin invented? || 4. Bitcoin: creator? || 5
+Satoshi Nakamoto. || Satoshi Nakamoto
+Five. Which pilot came first: the wholesale one, or the retail one? || 5. First pilot: wholesale or retail? || 5
+The wholesale one, on the first of November twenty twenty-two. || 1 November 2022
+## From memory
+The note goes back into the purse, so let us quickly check three things from memory. One. Which question separates the digital rupee from bitcoin? || Memory 1: the one question? || 6
+Who owes it to you? Second. Small payments and large ones. What does the digital rupee do with your name? || Memory 2: anonymity? || 6
+Small ones stay anonymous, and large ones can be traced. And the last one. What is a regulatory sandbox used for? || Memory 3: sandbox? || 6
+To try a new idea with a few real customers, under the eyes of RBI. || Safe live test
+Lingaraju says it to his nephew on the phone, and quite loudly. Yours has nobody behind it. Theirs has the Reserve Bank behind it, and it is worth a rupee, today and tomorrow. It brings no interest, and it does not replace the notes. But if somebody asks who will pay me, I have an answer. || M: centre "C08: digital money" · "CBDC / e₹: RBI's liability, legal tender, 1 : 1, no interest, complements cash, managed anonymity" · "Retail: token, 1 Dec 2022 · wholesale: account, 1 Nov 2022" · "Bitcoin 2009, Satoshi Nakamoto, 21 million, not legal tender · Ripple, Litecoin private" · "Sand Dollar Bahamas · eNaira Nigeria" · "Sandbox: net worth Rs 10 lakh, 9 months, 6 months cooling"
+The nephew does not answer. A friendly voice does, that says, please press one. Is that a man? || Homework: a voice that answers at night → who, or what, is that?
+Thimmaiah has found out what the two have in common, his note and his phone. Neither of them, he says, ever stays with me. || Next: machines that listen, chains and clouds

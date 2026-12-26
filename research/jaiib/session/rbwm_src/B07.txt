@@ -1,0 +1,103 @@
+# B07 · "Money that stays" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Term deposits: kinds, shortest and longest time, who fixes the rate, compounding, floating and green deposits, deposits of people abroad, recurring deposit with a sum, 2-in-1 account; part of the plan of B07
+- Syllabus: B4.18, B4.19, B4.21, B4.22, B4.30, B4.31 (time deposits, interest, 2-in-1 account, recurring deposit).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Siddappa (coconut farmer), his niece Nayana. Case: Pallikal Commercial Bank, Adoor: Deepthi, Mr Mohan.
+- Greeting / goodbye: fresh for B07.
+===
+## Opening
+Siddappa has sold eighty coconut trees, and now he does not know where to put his hands. They are in his pockets, and in his pockets is the money. Come, we shall lead him to Rahmath's desk at Bhadra Bank. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Two lakh rupees. He will not need it for a year. Not in the savings account, he says, there it runs away from me. || Rs 2 lakh, for a year
+Last time we parted with a question about such money. What happens to the interest if you break a deposit early? || Homework: broken early: what about the interest?
+Keep it for one class more. First the deposit must be made. || First we MAKE the deposit
+## A date and a rate
+The savings account is money on demand. Now we come to money with a date. The term deposit, or time deposit. || TERM DEPOSIT = TIME DEPOSIT: for a FIXED PERIOD
+Siddappa promises to leave it here for a year. For this promise we pay more than on savings. || Interest usually HIGHER than on savings
+What does he get in his hand? A receipt. He may not sell it or pass it on like a cheque. It is not a negotiable instrument. || FIXED DEPOSIT RECEIPT: not a NEGOTIABLE instrument
+Negotiable means, whoever gets the paper in his hand gets the right to the money. With a deposit receipt that does not work. || Negotiable = passes on by delivery
+Suppose an exam statement says a fixed deposit is as easy to spend as a savings account, and its receipt can be sold like a cheque. How much of it is true? || "As liquid as savings · receipt negotiable": how much is true? || 7
+Nothing. || Neither
+## How short, how long?
+What is the shortest time? Seven days. RBI has fixed it. || SHORTEST: 7 DAYS (RBI)
+And the longest? For that, RBI has no rule. The banks usually stop at ten years. || LONGEST: usually 10 YEARS (the bank's own policy)
+Both have been asked again and again. Seven days, ten years. || 7 days · 10 years: asked often
+Siddappa's two lakh is a normal deposit. For very large ones, a bank may offer a rate of its own. They are called bulk deposits, and they begin at three crore rupees in one deposit. || BULK deposit: Rs 3 CRORE and above in one deposit
+And there is a close cousin for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit. || NOTICE deposit: at least ONE full banking day's notice
+A cousin working in Muscat wants to join in. With foreign earnings from there, in an N-R-E, Non-Resident External, deposit, he must keep the money for at least one year. || NRE term deposit: at least 1 YEAR · free of Indian income tax · may go back abroad
+For his Indian income, like rent from Davanagere, in an N-R-O, Non-Resident Ordinary, deposit, seven days are enough. || NRO: 7 DAYS · Indian income · interest is taxed
+And if he wants to keep it in dollars, there is F-C-N-R, the foreign currency deposit. || FCNR(B): deposit kept in FOREIGN CURRENCY
+Three deposits. Four days, eight months in N-R-E, nine years at home. Which of them are possible? || 4 days · NRE 8 months · domestic 9 years: which are possible? || 9
+Only the nine years. Four days are too short, and N-R-E needs one year. || Domestic, 9 years
+## Who says how much?
+What do I get, asks Siddappa? Seven per cent for one year. Has RBI fixed that? No. Each bank does it by itself, by a policy of its board. || RATE: each BANK decides, by a Board-approved policy
+Is he sixty already? Then a little more. Senior citizens may get a higher rate. || SENIOR CITIZEN: higher rate possible
+He says, fifty-eight. But my wife is sixty-one. Then put her name first, says Rahmath, and we both know what she thinks. || His wife is 61
+Now something new. A rate that moves. If the market rises, his rate rises too. The floating rate deposit. || FLOATING RATE term deposit
+But it must be linked to an external benchmark that everybody can see outside the bank. Not on what the manager feels in the morning. || Linked to an EXTERNAL benchmark: visible, from the market
+So with the floating deposit it is the rate that is special. With the next one it is the use of the money. It is called the green deposit. The bank may use this money only for things that are good for the climate, like solar power, wind energy, and clean transport. || GREEN DEPOSIT (RBI, April 2023): only for renewable energy, energy saving, clean transport ...
+An independent third party checks if that is true. || Checked by a THIRD PARTY
+Regional rural banks and payments banks are not allowed to offer green deposits. || Not for RRBs, local area banks, payments banks
+A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed? || Floating deposit linked to the bank's own rate → allowed? || 6
+No. The benchmark must come from outside. || External benchmark only
+## Interest on interest
+Do you want the interest every three months, or should it stay in, asks Rahmath? Stay in, says Siddappa. Then it earns interest too. || CUMULATIVE deposit: interest stays in and earns again
+In India, banks usually do this every three months. Quarterly. || Compounded QUARTERLY
+Let us see how it grows. One lakh, at eight per cent a year. How much is that for one quarter? || 8 % ÷ 4 = ? % || 9
+Two per cent. So after three months, a hundred and two thousand rupees. || 1,00,000 × 1.02 = 1,02,000
+And in the next quarter it is again two per cent, but now of a hundred and two thousand. How much is there after six months? || 1,02,000 × 1.02 = ? || 16
+One lakh four thousand and forty. The forty rupees are the interest on the interest. || 1,04,040
+In a formula, you take one plus the quarterly rate, multiply it by itself for as many quarters as there are, and then multiply by the deposit amount. || A = P × (1 + r ÷ 4) ^ (number of quarters)
+On your calculator you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit. || Keys: 1.02 × = = = ... × P
+The more often it is added, the better for him. || More frequent compounding → more interest
+Four banks pay the same eight per cent. One adds the interest each month, one each quarter, one twice a year, one once. Where does Siddappa get the most? || Monthly · quarterly · half-yearly · yearly: highest return? || 7
+Where it is added each month. || Monthly
+Because interest on interest makes the final number look large, there is a rule for advertisements. The bank must always show the plain yearly rate too, not only the large final number. || Advertisement: show the SIMPLE rate a year, not only the compounded yield
+## A little each month
+His niece Nayana earns eighteen thousand a month, and she has no two lakh. But a thousand she can do without. Each month. || Nayana: Rs 1,000 a month
+For her there is the recurring deposit. The same amount every month, for a time that is fixed before. || RECURRING DEPOSIT (RD): fixed amount every month, usually 6 months to 10 years
+It is a term deposit too, with the same rules. And tax is taken from it like from any other. || RD = a TERM deposit · TDS applies too
+How much will it be? Think about it. Her first thousand lies there for twelve months, the second for eleven, and the last for one. || First instalment: 12 months ... last: 1 month
+Twelve plus eleven plus ten, down to one. That is seventy-eight months in all, for one thousand rupees. There is a quick way to add such a row. Take the number of months, multiply it by the next number, and divide by two. Twelve times thirteen is a hundred and fifty-six, and half of that is seventy-eight. || n × (n + 1) ÷ 2 = 12 × 13 ÷ 2 = 78
+Six per cent a year is half a per cent a month. So a thousand, times seventy-eight, times half a per cent. What is it? || 1,000 × 78 × 0.5 % = ? || 16
+Three hundred and ninety rupees. Together with her twelve thousand, that makes twelve thousand three hundred and ninety. || 12,000 + 390 = Rs 12,390
+This is the simple way, as in past exams. The bank adds the interest each quarter, so she gets a few rupees more. || Exam method: simple interest · bank: quarterly compounding, slightly more
+Now you. Two thousand a month, for twenty-four months, at six per cent. First add up the months in the quick way. What is twenty-four times twenty-five, divided by two? || 24 × 25 ÷ 2 = ? || 12
+Three hundred. Now two thousand, times three hundred, times half a per cent. How much interest? || 2,000 × 300 × 0.5 % = ? || 16
+Three thousand rupees. She has paid in forty-eight thousand, and gets fifty-one thousand. || 48,000 + 3,000 = Rs 51,000
+## Two in one
+Siddappa has one worry left. If my tractor breaks down tomorrow, I need money at once. Then take the two in one account, says Chethan, our sales officer. || 2-IN-1 ACCOUNT = savings + fixed deposit linked
+You set a line, let us say twenty-five thousand. Whatever is above it moves automatically into a fixed deposit, in steps of a thousand, called auto sweep, or sweep-out. || AUTO SWEEP-OUT: above the line → fixed deposit, in multiples of Rs 1,000
+And if you need more than there is in the account, some of the deposit comes back by itself. || REVERSE SWEEP: comes back when needed
+Usually the deposits that were created last are broken first. || Often LIFO: last in, first out
+The line is twenty-five thousand. One evening there are thirty-one thousand five hundred in the account. How much moves into the deposit, in full thousands? || Line 25,000 · balance 31,500 · multiples of 1,000 → swept? || 12
+Six thousand. The five hundred stay. || Rs 6,000
+## Adoor, Pallikal Commercial Bank
+Now some practice. Other pockets, other money. In Adoor, Deepthi makes deposits for Pallikal Commercial Bank. || Case: Pallikal Commercial Bank, Adoor · Deepthi
+A widow wants her sixty thousand to be safe, to know in advance what she will get, and to reach it if she must. Shares, mutual fund, or fixed deposit? || Q1. Safe, predictable, reachable → which product? || 6
+The fixed deposit. || Fixed deposit
+Her son puts in five hundred a month for twelve months, at six per cent. How much interest is it, by the simple way? || Q2. 500 × 78 × 0.5 % = ? || 16
+A hundred and ninety-five rupees. || Rs 195
+A company brings three crore ten lakh in one deposit. What is such a deposit called? || Q3. Rs 3.1 crore in one deposit → ? || 5
+A bulk deposit. || Bulk deposit
+Mr Mohan, the manager, writes on a poster, your money grows by eighteen per cent. Below it, in small print, there is nothing else written. What is missing? || Q4. "Grows by 18 %" → what is missing? || 7
+The plain rate for one year. || Simple interest rate a year
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. What is the shortest time for a fixed deposit in rupees? || 1. Shortest? || 5
+Seven days. || 7 days
+Two. And the longest that banks usually offer? || 2. Longest, usually? || 5
+Ten years. || 10 years
+Three. How often do banks usually add the interest to a fixed deposit? || 3. Compounding: how often? || 5
+Every quarter. || Quarterly
+Four. Is a recurring deposit a demand deposit or a term deposit? || 4. RD: demand or term? || 5
+A term deposit. || Term deposit
+Five. Who fixes the interest rate on a fixed deposit? || 5. FD rate fixed by? || 5
+The bank itself. || Each bank (Board-approved policy)
+## From memory
+His pockets are empty. Before we finish, let us check three things from memory. One. How long must an N-R-E deposit stay at the least? || Memory 1: NRE term deposit: at least? || 5
+One year. Two. Compounding by the month, or by the year, which one brings less? || Memory 2: monthly or yearly: which brings LESS? || 5
+By the year. And the last one. What is the automatic move from savings into a deposit called? || Memory 3: automatic move into an FD = ? || 5
+Sweep-out, or auto sweep. || Auto sweep
+Siddappa goes home with a receipt, and his hands swing beside him as he walks. At the door he counts them. Both are there, he says. || M: centre "B07: term deposits" · "7 days to 10 years · bulk Rs 3 cr · notice: 1 day" · "Each bank sets the rate · senior citizens more · floating: external benchmark · green: climate" · "NRE 1 year · NRO 7 days · FCNR foreign currency" · "Quarterly compounding: P × (1 + r/4)^n" · "RD: P × n(n+1)/2 × monthly rate" · "2-in-1: sweep out above the line, back when needed"
+In April his well will run dry. You will see him again here, with the receipt in his hand and a long face. What will he lose? The interest, or a part of the money itself? || Homework: he breaks the deposit: does he lose interest, or his own money?
+Rahmath asks Nayana what she is saving for. For a coconut tree, says Nayana. Somebody has to begin again. || Next: breaking a deposit

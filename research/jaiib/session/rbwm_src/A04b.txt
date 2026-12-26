@@ -1,0 +1,109 @@
+# A04b · "The money that sleeps" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Profit against liquidity and safety; CRR earns nothing; net interest margin; cost to income, yield, cost of deposits; working funds; recurring revenue and price index; steps 2 to 5 of the plan of A04
+- Syllabus: A4.7, A4.8 (profitability in banking; traditional measures).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Joshi (inspector from head office). Case: Bedthi Commercial Bank, Yellapur: Manohar, Mrs Naik.
+- Greeting / goodbye: fresh for A04b.
+===
+## Opening
+There is a stranger at Bhadra Bank in Davanagere today, with a grey folder and very sharp pencils. He is Mr Joshi from head office, and he measures branches. Sit near us, it is more pleasant in company. || JAIIB Retail Banking & Wealth Management · Module A · May / June 2027
+Before he opens the folder, he asks our Chethan the very question that closed our last class. You could lend out every rupee of your deposits, young man. Why do you not do it? || Homework: why does no bank lend out every rupee?
+Chethan looks at the hall. There is a queue at the cash counter. If everything is lent out, he says, what do I give to them? || What do I give to the queue?
+Good, says Mr Joshi, and sharpens a pencil. Then we can begin. || Then we can begin
+## Three hands on one rope
+Every bank pulls at a rope with three ends. One end is profit. We want to lend, at a good rate. || 1. PROFITABILITY
+The second end is liquidity. Somebody wants his money back today, so we must have cash. || 2. LIQUIDITY: cash for withdrawals
+The third is safety. The borrower who offers us twenty per cent is often the one who will not pay. || 3. SAFETY: no reckless loans
+Too much cash, and we earn little. Too much risk, and we lose our capital. So a manager holds all three. || Too much liquidity → low yield · too much risk → capital lost
+And RBI does not leave this to us alone. Out of every hundred rupees that people have placed with us, three must lie with RBI. That is the cash reserve ratio, C-R-R. || CRR: cash with RBI, 3 % of deposits and similar liabilities (NDTL), 31 Dec 2026
+And what does RBI pay us for these three rupees? This is asked again and again. Nothing. Not one paisa. || RBI pays NO INTEREST on CRR
+Money that earns nothing is called a non-earning asset. || CRR = NON-EARNING asset
+In exam options you will read, the bank gets three per cent interest on its C-R-R. Now you see where the trap comes from. Three is the size of the reserve, not the interest. || "3 % interest on CRR" ✗ · 3 % = the reserve
+A bank has some money as a deposit with another bank, some lent overnight to other banks, in the call money market, and some as C-R-R with RBI. Which of the three earns no interest? || Deposit with another bank · call money · CRR: which earns nothing? || 8
+The C-R-R. The other two bring interest. Call money is a loan between banks for one day. || CRR · call money = overnight loan between banks
+## Yardstick one: the margin on our money
+Mr Joshi opens the folder. Your net interest income is forty-five lakh, he says to Poornima, our manager. Is that much? You know already what she answers. Compared with what? || NII Rs 45 lakh: is that much?
+Compared with the money that is working. The loans, the bonds, the deposits with other banks. Those are the interest earning assets. || INTEREST EARNING ASSETS: loans · bonds · deposits with other banks
+The cash in the safe is not in it, nor the building, nor the C-R-R. They earn nothing. || Not included: cash · building · CRR
+Net interest income, divided by the average interest earning assets. This is the net interest margin, N-I-M. || NET INTEREST MARGIN (NIM) = NII ÷ AVERAGE INTEREST EARNING ASSETS × 100
+Why average? Because we had fourteen crore of them at the start of the year, and sixteen at the end. What is the average? || Start Rs 14 crore · end Rs 16 crore → average? || 8
+Fifteen crore. That is fifteen hundred lakh. || (14 + 16) ÷ 2 = 15 crore = 1,500 lakh
+Now forty-five lakh by fifteen hundred lakh. What is our net interest margin? || 45 ÷ 1,500 % = ? || 14
+Three per cent. || NIM = 3 %
+Another bank has a net interest income of thirty crore, average earning assets of seven hundred and fifty crore, and total assets of nine hundred crore. What is its N-I-M? || NII 30 · earning assets 750 · total assets 900 → NIM? || 18
+Four per cent. Thirty by seven hundred and fifty. The nine hundred you leave alone. || 30 ÷ 750 = 4 % · not ÷ total assets
+How can we raise this margin? Poornima points at the savings counter. Cheap money. The more savings and current accounts we have, the less we pay, and the wider the margin. || More CASA → lower cost → HIGHER NIM
+A branch exchanges expensive bulk deposits for ordinary savings accounts. The loans stay the same. Does its net interest margin rise or fall? || Bulk deposits → savings accounts: NIM up or down? || 6
+It rises. || NIM rises
+## Yardstick two: what does it cost to earn a rupee?
+Mr Joshi looks at the three air conditioners. Your running costs are twenty-eight lakh, he says. || Operating expenses Rs 28 lakh
+And your income, after the savers are paid? Forty-five of interest, and five of fees. That makes fifty. || Income: NII 45 + other income 5 = 50
+Twenty-eight by fifty. How many per cent? || 28 ÷ 50 % = ? || 12
+Fifty-six per cent. We spend fifty-six paise to earn one rupee. || 56 %
+It is called the cost to income ratio. Here, lower is better. It is one of the few numbers that a manager likes to see fall. || COST TO INCOME RATIO = operating expenses ÷ (NII + other income) × 100 · LOWER is better
+One bank has a cost to income ratio of forty-two per cent, and another of sixty-one. Which one works more cheaply? || 42 % or 61 %: which is better? || 5
+The one with forty-two. || 42 %
+## Yardsticks three and four: what we get and what we pay
+What do our loans bring? Rahmath knows this one by heart. Last year she had ten crore of loans, on average, and they brought ninety lakh of interest. || Loans Rs 10 crore · interest Rs 90 lakh
+Ninety lakh by a thousand lakh. How much is that? || 90 ÷ 1,000 % = ? || 12
+Nine per cent. That is the yield on advances. Yield is the harvest, and advances is only another word for loans. || YIELD ON ADVANCES = interest on advances ÷ average advances = 9 %
+And the other side. Our savers had fourteen crore with us, and we paid them seventy lakh. That is five per cent, the cost of deposits. || COST OF DEPOSITS = interest paid on deposits ÷ average deposits = 70 ÷ 1,400 = 5 %
+Nine comes in, five goes out. Between these two lines a bank lives. || 9 % in, 5 % out
+The yield on advances falls from nine to eight, and the cost of deposits stays at five. What happens to the profit of the bank? || Yield 9 → 8, cost 5 → profit? || 6
+It falls. The gap has become smaller. || Profit falls
+## What stands below the line?
+Mr Joshi compares branches with a hundred crore and branches with ten. So he always puts the same thing below the line. He calls it working funds. || WORKING FUNDS: the common base for comparison
+Working funds are simply the average of all the assets of the year, without old losses that are still carried in the books. || WORKING FUNDS = AVERAGE TOTAL ASSETS, without accumulated losses
+Each month, the bank reports its total assets to RBI, in a paper with the name Form X. The average of twelve such months, that is it. || From FORM X, reported to RBI, average of 12 months
+In its yearly report, every bank has to print some ratios on this base. The interest income, the other income, and the operating profit, each as a percentage of the working funds. || Banks must DISCLOSE, as % of working funds: interest income · non-interest income · operating profit
+Next to them stand the cost of deposits and the net interest margin. || Also disclosed: cost of deposits · NIM
+Which of these is a part of the working funds: the profit that was lost years ago, or the loans of this year? || Accumulated losses · this year's loans: which is IN working funds? || 7
+The loans. Accumulated losses are left out. || Loans
+## Money that comes every month
+Chethan has an idea for more fees. Could we not charge a small fee every month, like movie streaming apps on the phone? || A monthly fee?
+Some banks do. Three hundred customers have a special account and pay a hundred rupees a month. How much comes in, every month? || 300 customers × Rs 100 a month = ? || 10
+Thirty thousand. We can count on it next month too. This has an English name from the software world. Monthly recurring revenue, M-R-R. || MONTHLY RECURRING REVENUE (MRR) = predictable income EVERY MONTH from subscriptions
+Recurring means, it comes back. So the joining fee, which is paid only once, does not belong in it. || One-time fees ✗
+In March, forty new customers joined. Their joining fees brought twenty thousand rupees. Are these twenty thousand part of the monthly recurring revenue? || Joining fees Rs 20,000 → part of MRR? || 6
+No. They come only once. || No: one-time
+## Has the price gone up?
+The last page in the folder is about prices. In twenty twenty, says Mr Joshi, a locker cost a thousand rupees a year with you. Today it is twelve hundred and fifty. How much is that in one number? || Locker: Rs 1,000 in 2020 · Rs 1,250 today
+We choose a year to compare with, the base year, and we call its price a hundred. || BASE YEAR = 100
+Then, today's price divided by the old price, times a hundred. Twelve fifty by one thousand. What do you get? || 1,250 ÷ 1,000 × 100 = ? || 12
+A hundred and twenty-five. This is a price index. And what does it say? Take away the hundred, and you have the rise. Twenty-five per cent. || PRICE INDEX = current price ÷ base price × 100 = 125 → 25 % rise
+A software package cost four thousand in the base year, and six thousand now. What is the index, and what is the percentage rise? || 4,000 → 6,000: index? rise? || 16
+The index is a hundred and fifty, and the rise is fifty per cent. || 150 → + 50 %
+And if there are several services? Then you add up all the prices of today, and all the old ones, and only then you divide. It is called the simple aggregative index. Aggregate means, put together. || SIMPLE AGGREGATIVE INDEX = sum of current prices ÷ sum of base prices × 100
+Three services cost fifty, eighty and seventy in the base year. Together, two hundred. Today they cost sixty, ninety-five and seventy-five. What is the sum of today's prices? || 60 + 95 + 75 = ? || 12
+Two hundred and thirty. Now two hundred and thirty by two hundred, times a hundred? || 230 ÷ 200 × 100 = ? || 12
+A hundred and fifteen. So all together, prices rose by fifteen per cent. || Index 115 → + 15 %
+## Yellapur, Bedthi Commercial Bank
+Now some practice. Mr Joshi drives on, and we go ahead of him to Yellapur. There Manohar is alone at the desk of Bedthi Commercial Bank. || Case: Bedthi Commercial Bank, Yellapur · Manohar
+His net interest income is sixty lakh. His average earning assets are twenty crore. What is his net interest margin? || Q1. 60 ÷ 2,000 lakh = ? || 18
+Three per cent, because twenty crore is two thousand lakh. || NIM = 3 %
+He also has fifteen lakh of fees. His running costs are thirty lakh. What is his cost to income ratio? || Q2. 30 ÷ (60 + 15) = ? || 20
+Thirty by seventy-five is forty per cent. || 40 %
+Mrs Naik, the manager, wants forty lakh more in the C-R-R account, because it is so safe and it earns a little. What is wrong? || Q3. "CRR earns a little" → ? || 6
+It earns nothing at all. || No interest on CRR
+Next year the branch gives up two hundred savings accounts and takes one large deposit at a high rate. What will happen to the net interest margin? || Q4. Savings out, costly bulk deposit in → NIM? || 6
+It will shrink. || NIM falls
+## Five questions, the way they come in the paper
+Five from the paper. One. What is below the line in the net interest margin? || 1. NIM: denominator? || 6
+Average interest earning assets. || Average interest earning assets
+Two. Which ratio should be as low as possible: net interest margin, cost to income, yield on advances? || 2. Which ratio should be LOW? || 6
+Cost to income. || Cost to income
+Three. A price index stands at a hundred and eight. By what percentage have prices risen since the base year? || 3. Index 108 → rise? || 6
+Eight per cent. || 8 %
+Four. What do we call income from subscriptions that comes in every month? || 4. Subscriptions, every month → ? || 6
+Monthly recurring revenue. || MRR
+Five. How much interest does RBI pay on the cash reserve ratio? || 5. Interest on CRR? || 4
+None. || Nil
+## From memory
+The grey folder is closed, so let us check three things from memory. One. What are the three ends of the rope? || Memory 1: three ends of the rope? || 10
+Profitability, liquidity, safety. Two. How do we find the yield on advances? || Memory 2: yield on advances = ? || 9
+Interest on loans, divided by the average loans. And the last one. What are working funds, in simple words? || Memory 3: working funds = ? || 8
+The average total assets of the year, without accumulated losses. || Average total assets
+Mr Joshi drinks a second coffee and is a little less grey. Fifty-six per cent, he says at the door. Try fifty next year. And open a window, it costs nothing. || M: centre "A04b: yardsticks" · "Rope: profitability · liquidity · safety" · "CRR 3 %, earns 0 → non-earning asset" · "NIM = NII ÷ average interest EARNING assets · more CASA, higher NIM" · "Cost to income = operating expenses ÷ (NII + other income), lower is better" · "Yield on advances · cost of deposits" · "Working funds = average total assets, no accumulated losses, Form X" · "MRR: monthly, not one-time" · "Index = new ÷ old × 100"
+He has left one question on a slip of paper, for you too. One bank earns twelve crore with a thousand crore of assets. Another earns twenty crore with two thousand five hundred. Which one uses its money better? || Homework: Rs 12 cr on Rs 1,000 cr, or Rs 20 cr on Rs 2,500 cr?
+Chethan opens the window. In the evening Rahmath closes it again, because of the mosquitoes. || Next: ROA and ROE

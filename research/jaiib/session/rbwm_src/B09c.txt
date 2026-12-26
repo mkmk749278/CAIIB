@@ -1,0 +1,96 @@
+# B09c · "Four bangles" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Gold loans in three steps with sums, gold bonds, loans against shares and for new shares, overdraft and cash credit, other small loans, the choice of the right loan; part of the plan of B09
+- Syllabus: B5.8 (other retail loans).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Loans against securities: RBI rules in force since 1 July 2026.
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeda (four bangles), Mr Kulkarni (retired, owns shares). Case: Karumeni Commercial Bank, Sathankulam: Peter, Mrs Fathima.
+- Greeting / goodbye: fresh for B09c.
+===
+## Opening
+Four bangles roll across Rahmath's desk at Bhadra Bank, and the last one goes on until it meets the ink pad. Catch it, please. It is worth more than the desk. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Zubeda needs cash for ten days, until her husband's lorry money comes. She will not sell the bangles. They are from her mother. || Zubeda: cash for ten days, bangles from her mother
+When we parted last time, you were asked, how much of their value may we lend her, and is it the same for a little gold and for a lot? || Homework: how much of the value?
+For a smaller gold loan, we lend a higher share of the value; for a larger loan, a smaller share. Let us weigh the bangles. || Little gold: more · much gold: less
+## On the scale
+A small man with a magnifying glass comes, the gold valuer. Then the bangles lie in our safe, until she has paid. So it is a pledge. || GOLD LOAN: security = PLEDGE of gold or silver ORNAMENTS
+How much we lend depends on the size of the loan. For needs of the household there are three steps. || LOAN TO VALUE in THREE steps (consumption loans)
+Up to two and a half lakh, eighty-five per cent of the value. || Loan up to Rs 2.5 LAKH: 85 %
+Above that, up to five lakh, eighty. || Above Rs 2.5 up to 5 LAKH: 80 %
+And above five lakh, seventy-five. || Above Rs 5 LAKH: 75 %
+Old books have only one number for all, seventy-five. || Old: 75 % for all
+Her bangles are worth two lakh. How much can she get at the most? || 85 % of Rs 2 lakh = ? || 12
+One lakh seventy thousand. || Rs 1,70,000
+A jeweller's widow brings gold worth ten lakh. How much can she borrow at the most? || 75 % of Rs 10 lakh = ? || 12
+Seven lakh fifty thousand. || Rs 7,50,000
+And it is not enough to look at it on the first day. If the price of gold falls, the loan must still fit. || To be kept during the WHOLE time of the loan
+Zubeda has borrowed one lakh seventy thousand on bangles of two lakh. Gold becomes cheaper, and they are worth only one lakh eighty. Is everything still in order? || Loan 1.7 lakh · value falls to 1.8 lakh → LTV in order? || 12
+No. One lakh seventy is now more than ninety per cent. She must pay back a part, or bring more gold. || 1.7 ÷ 1.8 = 94 % > 85 %
+## Gold made of paper
+Mr Kulkarni has been listening. He is retired, and he is a careful man. I have gold too, he says, but mine cannot roll. || Gold that cannot roll
+It is in sovereign gold bonds. The government owes him so many grams of gold, on paper. || SOVEREIGN GOLD BOND (SGB): the government owes grams of gold
+On these he can get a loan as well. But we must put our mark on them, so that he does not sell them meanwhile. A lien. || Loan against SGB: LIEN must be marked
+Where? In the books where the bond is kept. The law for it is the Government Securities Act. || Under the GOVERNMENT SECURITIES ACT, 2006
+If we did not sell him the bond ourselves, it is done by the office that received his application, or by the public debt office of RBI. || Marked by the RECEIVING OFFICE or RBI's PUBLIC DEBT OFFICE
+Can we simply write our lien onto his printed certificate? || Lien only on the certificate → enough? || 5
+No. It must be in the official register. || In the register
+## A loan on shares
+And my shares, asks Mr Kulkarni? Rahmath likes gold better. A bangle does not lose ten per cent on a Monday morning. || Shares: prices jump
+That is why we lend less on them. At most sixty per cent of the value for listed shares. || LISTED SHARES: at most 60 % of the value
+And one person can get up to one crore in all, on such papers. || Up to Rs 1 CRORE per person
+In old books it is quite different. Twenty lakh on shares in the Demat account, and ten lakh on printed ones. || Old: DEMAT shares Rs 20 LAKH, margin 25 % · PHYSICAL shares Rs 10 LAKH, margin 50 %
+And if he wants to buy new shares, when a company sells them for the first time? That is an I-P-O. For it, up to twenty-five lakh. || For an IPO (new shares): up to Rs 25 LAKH per person (old: Rs 10 lakh)
+He must pay at least a quarter himself. || At least 25 % own cash (old: 50 %)
+The same holds for people who buy shares of their own company, by a staff plan, the E-S-O-P. || ESOP (employees' shares): also up to Rs 25 LAKH (old: Rs 20 lakh)
+But the bank may not lend to its own staff to buy its own shares. || Bank's own shares for its own staff ✗
+Mr Kulkarni has listed shares worth ten lakh. What is the largest loan on them? || 60 % of Rs 10 lakh = ? || 10
+Six lakh. || Rs 6 lakh
+He wants to buy new shares for eight lakh in an I-P-O. How much must he bring himself, at least? || 25 % of Rs 8 lakh = ? || 10
+Two lakh. || Rs 2 lakh
+## Money that breathes
+At twelve a shopkeeper comes. I do not want a loan, he says. I want money that comes and goes. || Money that comes and goes
+For him there are two closely related options. The overdraft, where he may draw more than he has in the current account, up to a limit. || OVERDRAFT (OD): draw below zero in a current account, up to a limit
+And the cash credit, usually against his goods. The more goods there are in the shop, the more he may draw. || CASH CREDIT (CC): limit against stock and money due from customers
+In both, he pays interest only on what he really uses, and only for those days. || INTEREST only on the amount USED, for the days used
+For cash credit, no bank is barred no matter how large the borrower's total loans are. For an overdraft or a current account, however, the ten crore rule applies, restricting which banks can open it when exposure crosses that mark. || CC: no restriction · OD, current account: the Rs 10 crore rule
+And on a cash credit or overdraft loan account, he gets no debit card. || Debit card on CC or loan accounts ✗
+Except for the Jan Dhan account and the Kisan Credit Card for farmers. || Exceptions: PMJDY overdraft · KISAN CREDIT CARD
+His limit is three lakh. He uses one lakh for ten days, and then nothing. On how much does he pay interest? || Limit 3 lakh, uses 1 lakh for 10 days → interest on? || 7
+On one lakh, for ten days. || Rs 1 lakh, 10 days
+## The small shelf
+A few more are on this shelf. A loan for a fridge, the consumer durable loan. || CONSUMER DURABLE loan
+A loan on a life insurance policy, as long as it has built up a surrender value, the cash value you get if you close it early. || Loan against a LIFE INSURANCE policy
+And for old people who have a house, but no money. The bank pays them each month, and one day the house pays it back. The reverse mortgage. We have a class of its own for it. || REVERSE MORTGAGE for senior citizens (own class later)
+So which loan should Chethan, our sales officer, offer to each customer? He asks two simple questions: is there any security behind it, and for how long is the money needed? || Which loan? 1. Is there a SECURITY? 2. For HOW LONG?
+Long, with a house, home loan. Some years, with a car, car loan. Short, with gold, gold loan. || House: long · car: some years · gold: short
+Short and with nothing in the hand, then a personal loan. It costs the most, so it comes last. || Nothing behind it → PERSONAL loan, last choice, highest rate
+A farmer has gold for a lakh, and needs fifty thousand for two months. Personal loan, or gold loan? || Gold in the house, Rs 50,000 for two months → which loan? || 6
+The gold loan. It is cheaper. || Gold loan
+## Sathankulam, Karumeni Commercial Bank
+Now some practice. Another scale, another valuer. In Sathankulam, Peter works at the gold counter of Karumeni Commercial Bank. || Case: Karumeni Commercial Bank, Sathankulam · Peter
+A woman brings a chain worth five lakh. She wants four lakh. Is that possible? || Q1. Gold worth 5 lakh, wants 4 lakh → ? || 14
+Yes, exactly. The loan is between two and a half and five lakh, so eighty per cent. || 80 % of 5 lakh = 4 lakh
+A man has printed shares in a drawer, and a clerk says, on these we can lend up to ten lakh. From which rule is that? || Q2. "Physical shares: Rs 10 lakh, 50 %" → which rule? || 6
+From the old one. || Old rule
+Mrs Fathima, the manager, wants to look at the gold price only once, on the day of the loan. What does the rule ask? || Q3. Gold price only on day one → ? || 7
+The ratio must hold during the whole loan. || Throughout the tenor
+And a baker wants money for flour, more in December, less in June. Which facility do you give him? || Q4. More in December, less in June → ? || 6
+A cash credit. || Cash credit
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. What is the security of a gold loan called? || 1. Gold loan: which right? || 5
+A pledge. || Pledge
+Two. For a gold loan of two lakh, what is the maximum percentage of the gold's value the bank may lend? || 2. Gold loan Rs 2 lakh: LTV? || 6
+Eighty-five per cent. || 85 %
+Three. Under which Act is the lien on a sovereign gold bond marked? || 3. SGB lien: which Act? || 6
+Under the Government Securities Act. || Government Securities Act, 2006
+Four. Up to how much may a bank lend to a person for an I-P-O today? || 4. IPO loan today? || 5
+Twenty-five lakh. || Rs 25 lakh
+Five. In an overdraft, on what does the customer pay interest? || 5. Overdraft: interest on? || 5
+On what he uses. || Amount used
+## From memory
+The bangles are in the safe, so let us check three things from memory. One. What are the three steps for gold, in per cent? || Memory 1: gold LTV, three steps? || 10
+Eighty-five, eighty, seventy-five. Two. And the highest part for listed shares? || Memory 2: listed shares? || 5
+Sixty per cent. And the last one. Which two accounts are exceptions, where a loan account may have a debit card? || Memory 3: debit card on a loan account: two exceptions? || 8
+Jan Dhan, and the Kisan Credit Card. || PMJDY · KCC
+Ten days later the lorry money is there, and Zubeda puts the bangles on again, one after the other. Three of them ring. The fourth, she says, has never been able to. || M: centre "B09c: other loans" · "Gold = pledge · 85 % to 2.5 lakh · 80 % to 5 · 75 % above · during the whole loan" · "SGB: lien in the register (Govt Securities Act)" · "Shares: 60 %, Rs 1 crore · IPO, ESOP: Rs 25 lakh, own 25 %" · "OD, CC: interest on what is used · no debit card (except PMJDY, KCC)" · "Choose: security? how long?"
+You have seen many borrowers now. Two of them come on the same day. One earns two lakh a month and pays ninety-five thousand in instalments. The other earns one lakh and pays forty-five. Who is in the better position? || Homework: 95,000 of 2 lakh, or 45,000 of 1 lakh: who is better off?
+Rahmath wipes the ink from the last bangle. One spot remains. That is from us, she says. || Next: how a loan is processed

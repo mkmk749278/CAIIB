@@ -1,0 +1,100 @@
+# C06 · "Day thirty-one" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Complaints: bank first, 30 days, internal ombudsman, the Reserve Bank Integrated Ombudsman Scheme 2026 (90 days, Rs 30 lakh, Rs 3 lakh), grounds for rejection, award, appeal; first part of the plan of C06
+- Syllabus: C5.6 to C5.8 (complaints, ombudsman, internal ombudsman).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Eknath (sells spare parts, paid Rs 75,000 to a supplier). Case: Pampanadi Commercial Bank, Peddapuram: Sahasra, Mr Moraes.
+- Greeting / goodbye: fresh for C06.
+===
+## Opening
+Eknath has drawn a calendar on the back of an invoice, and he has crossed off thirty days on it, each with a red cross. He puts it on Poornima's desk in Bhadra Bank, and says, today is the thirty-first. Good morning. Let us stand beside him, because he is right. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+He paid seventy-five thousand to a supplier for spare parts. The money left us, and never arrived there. And we had not answered him. || Rs 75,000 left the bank, never arrived · no answer for 30 days
+When we parted last time, you were asked, where can such a customer go, and what does it cost him? || Homework: where to, and at what cost?
+He can go to the RBI Ombudsman. And it costs him nothing. || RBI OMBUDSMAN · FREE
+## First the bank
+But he had to come to us first. That is the rule. Whoever complains must first give his own bank a chance. || FIRST the bank itself
+The bank has thirty days. || 30 DAYS for the bank
+For some payments, RBI, N-P-C-I or the card network allows a longer time. Then that longer time counts. || Or the longer time set by RBI, NPCI or card network
+In this time the bank must correct the mistake, and pay for the damage if there is any. The paper once said that every complaint must be solved in twenty-four hours. That is wrong. || Prompt · correct errors · compensate · tell of other avenues · "all in 24 hours" = wrong (asked)
+A woman complained to her bank this morning, and this evening she wants to write to the ombudsman. May she? || Complaint this morning, ombudsman this evening? || 5
+No. She must first give the bank thirty days. || No: bank first, 30 days
+## The judge in the house
+Now, what if the bank wants to say no? Then it may not decide alone. It must first ask its own internal ombudsman. || Before the bank says NO
+The internal ombudsman is a senior person inside the bank, but independent of it. || INTERNAL OMBUDSMAN: independent, at the top of the bank
+If the bank wants to reject a complaint, or accept only a part of it, the complaint must go to him automatically, within twenty days. || Rejected or partly accepted → AUTO-ESCALATED within 20 DAYS
+Which banks need an internal ombudsman? Commercial banks with ten or more banking outlets. || Commercial banks with 10 or MORE outlets (not small finance, payments, local area banks)
+And the customer does not write to him. The bank itself sends him the case. || The BANK sends it, not the customer
+The bank wants to pay back only half of a fee, and refuse the rest. Must the internal ombudsman see this case? || Half accepted, half refused → internal ombudsman? || 5
+Yes. || Yes
+## One for the whole country
+If that does not help either, the customer goes outside, to the scheme of RBI. It is called the Reserve Bank Integrated Ombudsman Scheme. || RESERVE BANK – INTEGRATED OMBUDSMAN SCHEME (RB-IOS)
+Why integrated? Because earlier there were three separate schemes. One for banks from two thousand six, one for finance companies from twenty eighteen, and one for digital transactions from twenty nineteen. || Three old schemes: BANKS 2006 · NBFCs 2018 · DIGITAL transactions 2019
+In twenty twenty-one they became one. One nation, one ombudsman. || Merged in 2021: "ONE NATION ONE OMBUDSMAN"
+And since the first of July twenty twenty-six there is a new version, with better limits. For your exam, this is the one that counts. || NEW: RB-IOS 2026, from 1 JULY 2026
+It is free, and you can complain from any place in India. || FREE · from ANY place in India
+Eknath can complain online, by e-mail, or by post. E-mails and letters go to one centre in Chandigarh, the Centralised Receipt and Processing Centre. || Online: cms.rbi.org.in · e-mail · post to the CENTRALISED RECEIPT AND PROCESSING CENTRE (CRPC), CHANDIGARH
+There is also a phone number, but it is only for guidance. You cannot file a complaint there. || Phone 14448: guidance only, NO complaints
+Banks, insurance, digital transactions. Which one of these did not have one of the three old schemes? || Banks · insurance · digital payments → not one of the merged? || 6
+Insurance. || Insurance
+## Thirty and ninety
+Now the time limits. First, the thirty days for the bank. || Wait: 30 DAYS
+After that you have ninety days to go to the ombudsman. || Then file within 90 DAYS
+Old books say one year. That was the rule until June twenty twenty-six. || Old scheme (2021): 1 YEAR
+So remember, thirty days to wait, ninety days to file. || 30 to wait · 90 to write
+Eknath complained on the first of March, and the bank was silent until the thirty-first. Until about when can he go to the ombudsman? || Bank silent till 31 March → ombudsman until? || 10
+Until about the end of June, ninety days later. || 90 days → 29 June
+## How much?
+How big may the dispute be? There is no limit on the amount. || Amount in dispute: NO LIMIT
+But there is a limit on the compensation that the ombudsman can award. For a financial loss, up to thirty lakh rupees. || Compensation for LOSS: up to Rs 30 LAKH
+And for lost time, expenses, harassment and mental anguish, up to three lakh more. || For time, expenses, harassment, mental anguish: up to Rs 3 LAKH
+Under the old scheme it was twenty lakh and one lakh. || Old (2021): Rs 20 lakh and Rs 1 lakh
+Today it is thirty and three. || 30 + 3
+A man could not sleep for weeks because of the bank, and he claims four lakh for this mental anguish. How much can the ombudsman award him at most? || Rs 4 lakh for mental anguish → at most? || 7
+Three lakh. || Rs 3 lakh
+## What he will not take
+Which complaints does the ombudsman accept? The bank must have failed in its service. The scheme calls it deficiency in service. || Ground: DEFICIENCY IN SERVICE, with or without money loss
+And which ones does he refuse? First, a frivolous complaint, one that is only meant to annoy the bank. || NO: abusive, frivolous complaints
+Second, one that was never sent to the bank first. || NO: not first taken to the bank
+Third, one that is already before a court, or has been decided there. || NO: pending or decided in COURT, tribunal, arbitration
+Fourth, a complaint like, why did you not give me the loan? That is a commercial decision of the bank. || NO: COMMERCIAL decision (e.g. loan refused)
+And fifth, a dispute between an employee and his own bank. || NO: EMPLOYEE against employer · vendors · bank against bank
+But if the police are investigating the same matter, the ombudsman can still take it. || Police inquiry: NOT a bar
+A shop owner complains because the bank refused him a loan. A pensioner complains because her pension came twelve days late. Whose complaint does the ombudsman accept? || No loan given · pension 12 days late → which is accepted? || 7
+The pensioner's. || Late pension: deficiency
+## He decides
+What does he do with it? First he tries for a settlement between the two sides. Only if that fails, he decides, and his decision is called an award. || First SETTLEMENT · then an AWARD
+The bank is represented there by its principal nodal officer. || Bank represented by: PRINCIPAL NODAL OFFICER
+And if the customer is not satisfied with the decision, he can appeal within thirty days. With a good reason, he gets thirty days more. || APPEAL within 30 DAYS (+ 30 for good reason)
+The appeal goes to the appellate authority. That is the executive director of RBI who is in charge of the Consumer Education and Protection Department. || APPELLATE AUTHORITY: EXECUTIVE DIRECTOR in charge of the Consumer Education and Protection Department
+The bank may appeal too, but with one exception. If it lost because it did not send its papers in time, it may not appeal. || Bank gave no papers in time → NO APPEAL for the bank
+A bank ignored three letters from the ombudsman, and it lost the case. Now it wants to appeal. May it? || Ignored 3 letters, lost → bank may appeal? || 5
+No. It did not send its papers in time. || No
+## Peddapuram, Pampanadi Commercial Bank
+Now some practice. In Peddapuram, Sahasra of Pampanadi Commercial Bank has four complaints in her folder. || Case: Pampanadi Commercial Bank, Peddapuram · Sahasra
+A customer complained twelve days ago, and now he threatens to go to the ombudsman. Can he go there today? || Q1. After 12 days → ombudsman today? || 5
+Not yet. The bank has thirty days. || No: 30 days
+Mr Moraes, the manager, wants to reject a complaint himself, without asking anybody. Whom has he forgotten? || Q2. Manager refuses alone → what is missing? || 6
+The internal ombudsman. || Internal Ombudsman
+Five months after his bank rejected his complaint, a customer wants to take it to the ombudsman. Can he still file it? || Q3. Bank refused 5 months ago → still in time? || 7
+No. He had only ninety days. || No: 90 days
+And a man claims fifty lakh for a loss, and the ombudsman believes him. How much can he be awarded for it at most? || Q4. Loss Rs 50 lakh → award at most? || 7
+Thirty lakh. || Rs 30 lakh
+## Five questions, the way they come in the paper
+Now five quick questions, the way the exam asks them. One. How many days must a customer wait after complaining to the bank? || 1. Wait after complaining to the bank? || 5
+Thirty days. || 30 days
+Two. What fee does the ombudsman charge? || 2. Ombudsman: fee? || 5
+Nothing. || Free
+Three. Who is the appellate authority? || 3. Appellate Authority? || 7
+The executive director of RBI in charge of consumer education and protection. || Executive Director in charge of CEPD
+Four. After the bank's thirty days, within how many days can he go to the ombudsman? || 4. File with the ombudsman within? || 5
+Ninety. || 90 days
+Five. In which city is the centre that receives letters and e-mails? || 5. Letters, e-mails go to? || 5
+In Chandigarh. || CRPC, Chandigarh
+## From memory
+Poornima is already on the phone. Before we finish, let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish? || Memory 1: caps: loss · trouble? || 7
+Thirty lakh and three lakh. Two. Within how many days must a rejected complaint go to the internal ombudsman? || Memory 2: to the internal ombudsman within? || 5
+Twenty. And the last one. Which complaint does the ombudsman refuse? Can you name one kind? || Memory 3: not accepted: one example? || 7
+One that is already before a court, for example. || Court case · commercial decision · not first at the bank
+After eleven minutes the money has been found. It was in Hubballi, in an account for things that nobody understands. || M: centre "C06: complaints" · "Bank first: 30 days" · "Internal ombudsman: refused → 20 days" · "RB-IOS 2026: free, any place, file in 90 days" · "Loss 30 lakh · anguish 3 lakh" · "Not: court, loan refused, staff" · "Award → appeal 30 days, Executive Director"
+Long before this scheme, the banks once gave themselves a promise. A board with six letters watched over it. What has become of that board? || Homework: BCSBI: what has become of it?
+Eknath tears up his calendar. Then he picks up the pieces, and puts them in his pocket. || Next: codes and rights

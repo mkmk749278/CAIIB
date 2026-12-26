@@ -1,0 +1,100 @@
+# C06b · "A promise on the wall" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · BCSBI: birth, codes, rating, end; the Charter of Customer Rights; CEPD, CMS; consumer commissions; second part of the plan of C06
+- Syllabus: C5.1 to C5.5, C5.7 (codes, BCSBI, customer rights).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Venkoba (75, former head cashier). Case: Gosthani Commercial Bank, Araku: Likhitha, Mr Quadros.
+- Greeting / goodbye: fresh for C06b.
+===
+## Opening
+Behind the filing cabinet in Bhadra Bank there was a frame, with its face to the wall. Lokesh wipes off the dust with his sleeve. Our commitment to you, it says, and a date, two thousand and six. Good day. Would you hold the other end? It is heavy. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+You went home from our last class with a question, what has become of the board that watched over this promise? || Homework: BCSBI: what has become of it?
+It no longer exists. But the paper still asks about it, so let us get to know it quickly. || Dissolved, but still asked
+## Six letters
+Venkoba, the old head cashier, remembers. In those days RBI set up a committee to see how banks treat ordinary people. || About 2003: a committee on public service in banks
+Its head was S. S. Tarapore, a former deputy governor of RBI. || S. S. TARAPORE COMMITTEE (procedures and performance audit of public services)
+The committee said, somebody must write down what a customer can expect from a bank, and then check whether the banks do it. || "Write it down, and check it"
+So in February two thousand six a new body was founded, the Banking Codes and Standards Board of India, B-C-S-B-I. || BANKING CODES AND STANDARDS BOARD OF INDIA (BCSBI), February 2006
+It was not a government authority, and not a court. It was an independent society. || An independent, autonomous SOCIETY (Societies Registration Act, 1860) · NOT a statutory regulator
+And its code was voluntary. The banks joined because they wanted to. || VOLUNTARY code
+A customer writes to this board, please order my bank to pay my money back. Could the board do that? || Could BCSBI decide a single customer's complaint? || 5
+No. Single complaints were the work of the ombudsman. || No: that was the ombudsman
+## Two promises
+The board wrote two codes. The first is the one in our frame, the Code of Bank's Commitment to Customers. || 1. CODE OF BANK'S COMMITMENT TO CUSTOMERS
+The governor of RBI, Dr Y. V. Reddy, released it on the first of July two thousand six. || Released by Governor Dr Y. V. REDDY, 1 JULY 2006
+The second one came two years later, for micro and small enterprises. || 2. Code for MICRO AND SMALL ENTERPRISES (2008)
+For whom was the second code, large companies or small ones? || Second code: large or small firms? || 5
+Micro and small enterprises. || Micro and small enterprises
+## Marks for banks
+A code is only paper if nobody checks it. So the board visited branches, and it even sent people who pretended to be customers. || Visits, surveys, "mystery shopping"
+Then it gave each bank a rating. There were four grades: high, above average, average, and below average. || CODE COMPLIANCE RATING: HIGH · ABOVE AVERAGE · AVERAGE · BELOW AVERAGE
+An old question asks, which grade is seventy-five out of a hundred? The answer was above average. Below sixty was below average, from sixty to just under seventy-five was average, from seventy-five to eighty-five was above average, and more than that was high. || 75 out of 100 → ABOVE AVERAGE (as recalled) · bands: below 60 · 60 to 75 · 75 to 85 · 85 to 100
+Another old question asks for the points of the five parts. Customer centricity had the most, thirty. That is, whether the bank puts the customer first. Then came transparency with twenty-two and information with twenty, grievance redressal with fifteen, and customer feedback with thirteen. || Points as recalled: Customer centricity 30 · Transparency 22 · Information 20 · Grievance redressal 15 · Feedback 13
+Today there is no such rating any more. If an option says that the board rates the banks, it speaks of the past. || Today: no rating any more
+Which was the best of the four grades? || Best grade? || 5
+High. || High
+## The end
+In January twenty nineteen RBI agreed to close the board. It had done its work, and RBI could do the rest itself. || January 2019: RBI approves the dissolution
+Then came the pandemic, and the final resolution was passed only in September twenty twenty-one. || Final resolution: SEPTEMBER 2021
+Who looks after its work now? A department of RBI, the Consumer Education and Protection Department. || Now: CONSUMER EDUCATION AND PROTECTION DEPARTMENT (CEPD) of RBI (asked 7 times)
+Together with the Indian Banks' Association it also takes care of the two codes. || Codes: CEPD with the INDIAN BANKS' ASSOCIATION
+Which department of RBI is in charge of these matters today? || BCSBI matters today: who? || 5
+The Consumer Education and Protection Department. || CEPD
+## Five rights
+In the meantime the promise has become something stronger. It was voluntary, and now the customer has rights. || From a promise to RIGHTS
+RBI has written down five of them, in the Charter of Customer Rights. || CHARTER OF CUSTOMER RIGHTS (RBI): 5 rights
+The first is the right to fair treatment. Nobody may be discriminated against because of religion, sex, age or illness. || 1. FAIR TREATMENT
+The second is the right to transparency, and to fair and honest dealing. The bank must tell the truth, in words that you understand. || 2. TRANSPARENCY, fair and honest dealing
+The third is the right to suitability. The bank must sell you only what suits you. || 3. SUITABILITY
+The fourth is the right to privacy. Your data stays with the bank. || 4. PRIVACY
+And the fifth is the right to grievance redress and compensation. If something goes wrong, the bank listens, puts it right, and compensates you. || 5. GRIEVANCE REDRESS and COMPENSATION
+Each bank needs a policy for these rights, approved by its board. || BOARD-APPROVED policy
+The right to privacy is asked most. What you write in the account opening form may not be used to sell you other products. || PRIVACY: account-opening data NOT for cross-selling
+Somebody sells a risky twenty-year fund to a man of eighty. Which right has been broken? || Aged 80, risky 20-year fund → which right? || 6
+The right to suitability. || Right to Suitability
+And a clerk tells a neighbour how much money Eknath has in his account. Which right is that? || Clerk tells a neighbour her balance → which right? || 5
+The right to privacy. || Right to Privacy
+## The department
+Now let us take a closer look at RBI's Consumer Education and Protection Department. It began in two thousand six as the Customer Service Department. It has had its present name since twenty fourteen. || CEPD: 2006 as Customer Service Department · renamed 2014
+It supervises the offices of the ombudsman, twenty-four of them. || Over 24 ombudsman offices · 32 consumer cells
+And it runs the website where you file a complaint, the Complaint Management System. It started in June twenty nineteen. || COMPLAINT MANAGEMENT SYSTEM (CMS): 24 June 2019
+But it does not decide individual complaints itself. This is a favourite question. || CEPD does NOT itself decide individual complaints (asked)
+The ombudsman, the consumer commission, the Consumer Education and Protection Department. Which one does not decide individual complaints? || Ombudsman · consumer commission · CEPD → does not decide single cases? || 6
+The department. || CEPD
+## The other door
+And if a customer is not happy with the ombudsman? Banking is a service, so he can also go to the consumer commission, under the Consumer Protection Act of twenty nineteen. || CONSUMER PROTECTION ACT, 2019: IN ADDITION to other laws · banking is a SERVICE
+There are three levels. The district commission takes cases up to fifty lakh rupees. || DISTRICT commission: up to Rs 50 LAKH
+The state commission, from there up to two crore. || STATE commission: above Rs 50 lakh to Rs 2 CRORE
+And the national commission, everything above two crore. || NATIONAL commission: above Rs 2 CRORE
+In old books you will find one crore and ten crore as the limits. || Old: Rs 1 crore / Rs 10 crore
+A case is about eighty lakh rupees. Which commission takes it? || Rs 80 lakh → which commission? || 6
+The state commission. || State Commission
+## Araku, Gosthani Commercial Bank
+Now some practice. In Araku, Likhitha of Gosthani Commercial Bank also has an old frame on the wall, and visitors ask her about it. || Case: Gosthani Commercial Bank, Araku · Likhitha
+A student asks, does this board still rate the banks? || Q1. BCSBI still active? || 5
+No. It has been dissolved. || No: dissolved
+He asks, which committee recommended that it should be founded? || Q2. Recommended by whose committee? || 5
+The Tarapore committee. || S. S. Tarapore
+Mr Quadros, the manager, wants to use the phone numbers from the account opening forms to sell insurance. Is that allowed? || Q3. Account-form numbers for selling insurance → ? || 6
+No. It is against the right to privacy. || Privacy
+And a customer wants to claim thirty lakh from the bank as a consumer. To which commission does she send him? || Q4. Rs 30 lakh, as a consumer → where? || 6
+To the district commission. || District Commission
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. What kind of body was B-C-S-B-I? || 1. BCSBI was? || 7
+An independent society with a voluntary code. || Autonomous society, voluntary code
+Two. How many rights are there in the Charter of Customer Rights? || 2. Charter: how many rights? || 5
+Five. || 5
+Three. Who released the first code? || 3. Code of 2006 released by? || 6
+Governor Y V Reddy. || Dr Y. V. Reddy
+Four. Which department of RBI looks after the matters of B-C-S-B-I today? || 4. BCSBI matters: nodal department? || 6
+The Consumer Education and Protection Department. || CEPD
+Five. For whom were the two codes? || 5. Two codes? || 8
+One for customers, one for micro and small enterprises. || Customers · MSEs
+## From memory
+The frame is clean. Before we finish, let us check three things from memory. One. What are the five customer rights? || Memory 1: five rights? || 14
+Fair treatment, transparency, suitability, privacy, and grievance redress. Two. What were the four grades, from the top? || Memory 2: four grades? || 9
+High, above average, average, below average. And the last one. Up to what amount can you go to the district commission? || Memory 3: District Commission up to? || 5
+Up to fifty lakh rupees. || Rs 50 lakh
+Venkoba reads the first line aloud. We did mean it, he says. Then he looks for a nail. || M: centre "C06b: promise and rights" · "BCSBI: Tarapore, Feb 2006, society, voluntary, 2 codes" · "Grades: high to below average" · "Ended 2019 / 2021 → CEPD + IBA" · "Charter: fair, transparent, suitable, private, redress" · "CEPD: no single cases · CMS" · "Commissions: 50 lakh, 2 crore"
+So the bank keeps its promise. But how does it know what customers want, and what other banks are doing? Who tells it? || Homework: how does a bank learn what happens outside?
+Now it hangs beside the clock, a little crooked. || Next: marketing information

@@ -1,0 +1,122 @@
+# A01b · "The father's tiffin box" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · How retail banking grew in India, who came and who left, what makes a retail bank succeed, what comes next; steps 5 to 7 of the plan of A01
+- Syllabus: A1.4 to A1.6 (evolution, prerequisites for success, challenges, future).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Somashekhar (Chethan's father, retired from the cotton mill), Kavya (nurse). Case: Shambhavi Commercial Bank, Mulki: Asif, Mrs Pinto.
+- Greeting / goodbye: fresh for A01b.
+===
+## Opening
+It is lunchtime at Bhadra Bank in Davanagere, and an old man with a steel tiffin box is standing at the wrong counter. Good that you came back, you can help him find his son. || JAIIB Retail Banking & Wealth Management · Module A · May / June 2027
+He is Somashekhar, the father of Chethan, our new sales officer. He worked in the cotton mill for thirty-five years. || Somashekhar, Chethan's father
+He looks around the hall. In all my years, he says, no bank ever asked me if I wanted a loan. Now they call me on the phone during my nap. || "Now they telephone me during my nap"
+What changed in between? That was the question at the end of our last class. Let us find out, and Somashekhar will tell us the first half himself. || Homework: what changed in 1991?
+## Before 1991, and after
+In nineteen eighty, says Somashekhar, the bank manager came to our mill twice a month. To the owner. He never looked at us. || 1980: the bank visits the mill owner
+That was not pride, says Poornima, our manager. In those days banks were there to build industry. They lent to factories, and to groups that the government had put first, like farmers. That second part is called priority sector lending. || BEFORE 1991: corporate · industrial · PRIORITY SECTOR lending
+Then came nineteen ninety-one. The country opened its economy. We call it liberalisation. || 1991: LIBERALISATION
+For banks it meant three things. The government loosened its rules. That is deregulation. || 1. DEREGULATION
+New private banks and more foreign banks were let in. So there was suddenly competition. || 2. New private and foreign banks → competition
+And people's salaries rose. A middle class grew up that wanted a scooter, a fridge, a flat. || 3. Rising MIDDLE-CLASS incomes
+Put the three together. More banks, fewer rules, and customers with money. So the banks turned from the mill owner to the mill worker. || → Shift from corporate to RETAIL banking
+And how far has it gone? The textbook quotes a study by the Boston Consulting Group. Of all the money that banks in the world earn, nearly sixty per cent comes from retail banking. || BCG study (textbook): retail = nearly 60 % of banking revenue WORLDWIDE
+Sixty out of every hundred rupees, from people like you, Poornima tells the old man. He sits down a little straighter. || Nearly 60 %
+A cousin says, retail grew after nineteen ninety-one because the government ordered banks to stop lending to factories. Is that so? || "Banks were ordered to stop lending to factories"? || 6
+No. Nobody stopped them. Rules were loosened, competition came, and people earned more. || No: deregulation, competition, incomes
+## What pushes it, and what holds it back
+Somashekhar opens his tiffin box and gives everybody a piece of holige. My son lives alone in a rented room, he says. We were eleven in one house. || Eleven in one house → one in a rented room
+See what that does for a bank. Eleven people shared one fridge. Now there are eleven homes, and eleven fridges. Small families are called nuclear families, and they push retail banking up. || NUCLEAR FAMILIES → more homes, more loans
+People also move to the towns. That is urbanisation. || URBANISATION
+And most of the country is young and earning. The books call it the demographic dividend, the gain that a country has from its many young workers. || DEMOGRAPHIC DIVIDEND: many young earners
+They have more money left after tax. That is their disposable income. || Rising DISPOSABLE INCOME: what is left after tax
+Those are the reasons that lie in people. The others lie in machines. Core banking, the ATM, the mobile phone, and U-P-I. Without them, no bank could serve so many. || CBS · ATMs · mobile banking · UPI
+Now turn it around. What would slow it down? Two things have been asked. If the interest rate on loans goes up, a loan costs more, and people borrow less. || HOLDS BACK: RISING interest rates on retail loans
+And if people have less money left at the end of the month, they save less, and they are afraid to borrow. || HOLDS BACK: FALLING disposable income
+Which of these does not help retail banking to grow: young workers, higher rates on home loans, or small families? || Young workers · higher loan rates · small families: which does NOT help? || 7
+The higher rates. When a loan costs too much, people do without it. || Higher interest rates
+## The first card
+Kavya, the nurse from the morning, is back with her salary slip. She pays for her tea with a card, and Somashekhar looks at it closely. Who had the first of these here, he asks? || Who gave India its first credit card?
+A nice question, and it has two answers. Everybody thinks of a foreign bank. But the first credit card of a bank in India came from the Central Bank of India, in nineteen eighty. It was called the Central Card. || 1980: CENTRAL BANK OF INDIA, "Central Card" (then Andhra Bank)
+And the foreign banks? Citibank, Standard Chartered and Grindlays made cards and personal loans popular in those years. They were the pioneers of consumer finance. || PIONEERS of consumer finance: FOREIGN banks (Citibank, Standard Chartered, Grindlays)
+Consumer finance is money for the things of daily life, a scooter, a television. After the foreign banks came the new private banks, and last the public sector banks. || Then new private banks → then public sector banks
+In past exams they asked who launched the first credit card, and the options were H-D-F-C Bank, I-C-I-C-I Bank, Citibank and H-S-B-C. The Central Bank was not on the list. What would you mark? || First credit card: HDFC Bank · ICICI Bank · Citibank · HSBC → ? || 8
+Citibank. That is how the textbook tells it. But if the Central Bank of India is among the options, take that one. || No Central Bank in the options → CITIBANK · if it is there → CENTRAL BANK OF INDIA
+## Those who came and left
+Why did foreign banks want ordinary people at all? For the reasons that Poornima showed us this morning. Wider spread, spread risk, and rich customers for cards and investments. || Why foreign banks came: growing middle class, wider spread, spread risk, fee income
+And yet several of them packed up again. Chethan had an account with one. One day a letter came. Dear customer, from March you belong to another bank. || "From March you belong to another bank"
+That was Citibank. In March twenty twenty-three it sold its Indian retail business to Axis Bank. || CITIBANK → AXIS BANK, March 2023
+Two others had gone before it. A-B-N Amro, which later belonged to R-B-S, and B-N-P Paribas. || ABN AMRO / RBS · BNP PARIBAS: left earlier
+This has been asked eight times, and people name only Citibank. It is all three. || Exited retail in India: BNP Paribas · ABN Amro / RBS · Citibank (asked 8 times)
+Why did they fail? Think like a shopkeeper. They had perhaps forty branches in a country of this size. Each new customer cost them a lot. And our own banks fought hard. || WHY: few branches · high cost of winning a customer · strong local competition
+And who stayed? Standard Chartered and H-S-B-C still serve ordinary customers here. || STAYED: Standard Chartered · HSBC
+A list says, B-N-P Paribas, Citibank, Punjab National Bank, A-B-N Amro. Which one is not a foreign bank that left Indian retail banking? || BNP Paribas · Citibank · Punjab National Bank · ABN Amro → odd one out? || 6
+Punjab National Bank. It is one of our own public sector banks. || Punjab National Bank
+## Why should Kavya choose us?
+Kavya puts down her tea. The bank opposite offers the same car loan at the same rate, she says. So why should I come to you? || Same loan, same rate: why us?
+Chethan opens his mouth, and nothing comes out. She is right. A savings account is a savings account, like salt. Such a product, the same in every shop, is called a commodity. || Retail products are COMMODITISED: the same everywhere
+So we must be different in some other way. Rahmath, from the loan desk, counts on her fingers. Our app works. Our papers are done fast. And you can reach us easily. || DIFFERENTIATION
+In the words of the book: technology, process delivery efficiency, and ease of access. All three together. || TECHNOLOGY · PROCESS DELIVERY EFFICIENCY · EASE OF ACCESS
+Notice what is not on that list. A lower price. The bank opposite can copy a price by tomorrow morning. || Price alone is copied quickly
+A bank that starts its thinking from the customer and not from the product is called customer-centric. And that is one of two core strengths. We understand the customer. || Strength 1: UNDERSTANDING THE CUSTOMER (customer-centric)
+The other is a strong value chain. That is the whole line of hands, from the first phone call to the last instalment. If one hand is slow, the customer feels it. || Strength 2: a strong VALUE CHAIN, from first contact to last instalment
+Two banks sell the same home loan at the same rate. One says yes in four days, the other in five weeks. Is this technology, process delivery efficiency, or ease of access? || Four days or five weeks → which of the three? || 6
+Process delivery efficiency. || Process delivery efficiency
+## What a retail bank must have
+Poornima takes Chethan into the back office. If you want to serve ten thousand people, she says, four things must be there first. || PREREQUISITES: four pillars
+The first is the system. All branches work on one common computer system, so Kavya is known everywhere. That is core banking, C-B-S. || 1. TECHNOLOGY: Core Banking Solution (CBS)
+On top of it sits the software that remembers each customer, what she has and what she asked for. Customer relationship management, C-R-M. || CRM = customer relationship management · data analytics
+The second is the right product at the right age. A student wants a card, a young couple a home, a pensioner a safe deposit. We speak of life-stage products. || 2. PRODUCT: LIFE-STAGE needs
+Its price must be clear, and fair to the risk. A safe borrower pays less. That is risk-based pricing. || RISK-BASED, transparent pricing
+And the answer must come fast. The time between the application and the decision has a name, turnaround time, T-A-T. || TAT = turnaround time
+The third is control. We check who the customer is, that is K-Y-C, know your customer. We give points to every borrower by the same method. That is credit scoring. And we follow up, so that repayments come in on time. || 3. CONTROL: KYC, fraud checks · CREDIT SCORING · collections
+Many banks do this in one central office for all branches, so that Rahmath can look after people and not after paper. || Centralised processing
+And the fourth pillar is sitting here and eating holige. People. Staff who are trained, who can sell and serve, and who listen when somebody complains. || 4. PEOPLE: trained staff · sales and service culture · GRIEVANCE redressal
+The book adds two from outside the bank. Customers who are creditworthy, that means they can be trusted to repay. And laws that protect the consumer. || Also: CREDITWORTHINESS of customers · CONSUMER PROTECTION environment
+And inside the bank there are channels where the customer serves himself without a clerk. That is direct banking. || DIRECT BANKING channels · efficient delivery mechanism
+A bank has the best app in town. But its staff laugh at complaints, and customers leave. Which of the four pillars is broken? || Best app, bad handling of complaints → which pillar? || 6
+People. || People: service culture, grievance redressal
+## The next five years
+Somashekhar washes his tiffin box. And will this branch still be here when I am eighty, he asks? Everybody looks at Poornima. || Will the branch still be here?
+Some things make me worry, she says. Customers go wherever a quarter per cent more is paid. || CHALLENGES: price-sensitive customers
+Every new account must be checked against dirty money, and there are thousands of them. Those are the rules against money laundering. || KYC / AML (anti-money laundering) at high volume
+More young people miss their card payments. || Rising unsecured delinquency (missed payments)
+And we have new rivals who are not even banks. A fintech is a technology company that offers money services. It gives a loan on the phone in ten minutes. || FINTECHS · NBFCs · payment platforms
+And then the thieves. They have fake voices and fake faces now, made by a computer. Those are deepfakes. || Cyber-attacks · DEEPFAKES · data protection
+Chethan has an answer ready. Then we cut costs, he says. Half the staff, and everything is fine. Is that a good plan for the long run? || "Just cut costs" → good for the long run? || 6
+No. You can cut until nobody is left who can do the work. The bank must get the most out of every rupee and every person it uses, and at the same time build capability for the long term. || Highest RETURN PER RESOURCE used + build long-term CAPABILITY
+In the paper two wrong roads are offered next to it. Only cutting costs is one. Only collecting more deposits as fast as you can is the other. || ✗ only cost-cutting · ✗ only fast deposit growth
+And what gives me hope? The computer can now see what Kavya needs before she asks. An offer made only for her, that is personalisation. || FUTURE: PERSONALISATION through AI and analytics
+She can start on the phone and finish at the counter without telling her story twice. Physical and digital together, people say phygital. || OMNICHANNEL, "phygital" = physical + digital
+She can let us see her accounts in other banks, with her own consent, through an account aggregator. || ACCOUNT AGGREGATOR: shares data between institutions, only with consent (open banking)
+And we can share one loan with a finance company. It finds the customer, both put in money. That is co-lending. || CO-LENDING: bank + NBFC share a loan
+Kavya's other bank should send us her statement of two years. She says yes on her phone, and it comes. Who carried it? || Statement from another bank, with consent → through whom? || 6
+The account aggregator. || Account aggregator
+## Mulki, Shambhavi Commercial Bank
+Now some practice, this time by the sea. In Mulki, Asif has to write a report on why Shambhavi Commercial Bank is losing its young customers. || Case: Shambhavi Commercial Bank, Mulki · Asif
+Its loans cost the same as everywhere. But a new customer must come to the branch three times, and the app fails on Sundays. In which two of the three points of difference is the bank weak? || Q1. Same price · three visits · app fails → weak in? || 11
+In technology, because the app fails. And in ease of access, because of the three visits. || Technology · ease of access
+Last year the bank raised the interest rate on its scooter loans, and fewer people came. Mrs Pinto, the chairman, is surprised, because the town is growing. What did the higher rate do? || Q2. Higher loan rate in a growing town → effect? || 6
+It held back retail growth, although the town pushed it. || Rising rates hinder growth
+Mrs Pinto now says, close half the branches and train nobody. Then we are safe. Which part is missing in her plan? || Q3. Close, and train nobody → what is missing? || 7
+Building capability for the long term. || Long-term capability building
+And a foreign bank with thirty branches in the country asks Asif if he wants to join it. It pays well. Which weakness made such banks leave India before? || Q4. Foreign bank, 30 branches → known weakness? || 7
+Too few branches, and a high cost for every new customer. || Limited network, high acquisition cost
+## Five questions, the way they come in the paper
+Five from the paper. One. According to the Boston Consulting Group, what share of the world's banking revenue is from retail? || 1. BCG: retail share worldwide? || 5
+Nearly sixty per cent. || Nearly 60 %
+Two. To which bank did Citibank sell its retail business in India? || 2. Citibank's retail business → sold to? || 5
+Axis Bank. || Axis Bank, 2023
+Three. Understanding the customer and a strong value chain are two core strengths of a retail bank. True or false? || 3. Customer + value chain = core strengths: true? || 5
+True. || True
+Four. Falling disposable income helps retail banking to grow. True or false? || 4. Falling disposable income helps growth? || 5
+False. || False
+Five. Which of these banks has not left retail banking here: B-N-P Paribas, Standard Chartered, A-B-N Amro? || 5. Which one stayed? || 6
+Standard Chartered. || Standard Chartered
+## From memory
+The tiffin box is empty, so let us check three things from memory. One. What does T-A-T mean? || Memory 1: TAT? || 5
+Turnaround time. Two. What did Indian banks mostly lend to before nineteen ninety-one? || Memory 2: before 1991, lending to? || 6
+Industry and companies, and the priority sector. And the last one. What do we call the advantage of having many young workers in a country? || Memory 3: many young workers = ? || 6
+The demographic dividend. || Demographic dividend
+At the door the old man turns around. That loan you wanted to give me on the telephone, he says to his son. What does it cost? Chethan gets a chair for him. || M: centre "A01b: how retail grew" · "Before 1991: industry, priority sector → liberalisation: deregulation, new banks, middle class" · "BCG: nearly 60 % worldwide" · "Drivers: young, urban, nuclear, income, CBS, UPI · Brakes: higher rates, less income" · "First card: Central Bank of India 1980 (else Citibank)" · "Left: BNP Paribas, ABN Amro / RBS, Citibank → Axis 2023" · "Different by: technology, process, access" · "Four pillars: system, product, control, people" · "Next: AI, phygital, account aggregator, co-lending"
+And while they talk, think about this one. Should our branch run its retail business like a separate shop with its own profit, like one department of the bank, or mixed with the factory loans? || Homework: separate unit, department, or mixed?
+Poornima has a drawing for that. But it needs a big sheet of paper, and a clear table. || Next: three ways to run the retail business

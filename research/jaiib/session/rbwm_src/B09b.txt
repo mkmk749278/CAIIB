@@ -1,0 +1,113 @@
+# B09b · "The stone breaker's daughter" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Education loans: IBA model scheme, how much, which costs, margin with sums, security in three steps, pause, interest during study, government help (CSIS, guarantee, PM-Vidyalaxmi), skill loan, when a student stops; part of the plan of B09
+- Syllabus: B5.7 (educational loans).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Sowmya (medical student) and her father Hanumappa. Case: Gadananathi Commercial Bank, Alangulam: Stella, Mr Raja.
+- Greeting / goodbye: fresh for B09b.
+===
+## Opening
+Hanumappa breaks stones at the edge of Davanagere. Today he has a clean shirt on, and in his hand is a letter that he cannot read. His daughter Sowmya reads it to him for the fourth time, and we may listen. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+She has a place at a medical college. Four and a half years, eleven lakh of fees. || A place in medicine: fees Rs 11 lakh
+What can Bhadra Bank take from this man as a security? You thought about it. He has a hammer, and a daughter. || Homework: what security?
+The answer is more beautiful than you think. A good part of it is, nothing. || For a good part: nothing
+## A loan for a head
+We call it the education loan. The banks have a common pattern for it, from their association, the I-B-A. || EDUCATION LOAN: IBA MODEL SCHEME (Indian Banks' Association)
+The usual ceiling is ten lakh for studies in India, and twenty lakh for studies abroad. || INDIA: Rs 10 LAKH · ABROAD: Rs 20 LAKH (usual ceilings)
+A bank may give more to a good student who needs it. || Banks may give more on merit
+And up to twenty-five lakh, it counts under priority sector lending, the essential areas banks are required to fund. In old books that is twenty. This was asked fifteen times. || PRIORITY SECTOR: up to Rs 25 LAKH per person (old: Rs 20 lakh)
+Three numbers. Ten, twenty, twenty-five. Which one is the usual ceiling for studies in India? || 10 · 20 · 25 lakh: usual ceiling for India? || 6
+Ten lakh. || Rs 10 lakh
+## What does it pay for?
+Sowmya asks, only the fees? No. Also the hostel, the examination, the library. || Tuition · HOSTEL · exam · library · laboratory
+If she lives outside in a room, that too, as long as it is reasonable. And for studies abroad, the flight. || Outside BOARD and LODGING too · travel for studies abroad
+Then the books, instruments, a computer. But not more than twenty per cent of the whole tuition fee. || BOOKS, equipment, computer, uniforms: up to 20 % of the total tuition fee
+And the caution deposit that the college keeps until the end, up to ten per cent. || CAUTION DEPOSIT: up to 10 % of the tuition fee
+The tuition fee of another boy is six lakh in all. How much may be for books and the computer, at the most? || 20 % of Rs 6 lakh = ? || 10
+One lakh twenty thousand. || Rs 1.2 lakh
+An exam option says the loan covers tuition and books, but not a room outside the college. What is wrong with it? || "Room outside the college: not covered" → ? || 6
+The last one. A reasonable room outside is covered. || Covered
+## How much must the family bring?
+Just like in a home loan, does the family have to bring a part of the cost themselves? Hanumappa looks at the floor. || The family's own part?
+Up to four lakh, nothing. The margin is nil. || Loan up to Rs 4 LAKH: margin NIL
+Above four lakh, five per cent if she studies in India, and fifteen per cent abroad. || Above Rs 4 LAKH: 5 % INDIA · 15 % ABROAD
+And not on the first day. Each year, a part with the fees of that year. If she gets a scholarship, it counts as well. || Brought YEAR BY YEAR · scholarship counts as margin
+A boy needs six lakh for a course in Pune. How much is the part of the family? || 5 % of Rs 6 lakh = ? || 10
+Thirty thousand rupees. || Rs 30,000
+And if the same six lakh were for a course in Germany? || 15 % of Rs 6 lakh = ? || 10
+Ninety thousand. || Rs 90,000
+## And the security?
+Now to your question. Up to seven and a half lakh, the bank asks for no house, no gold, and no stranger who signs for her. || Loan up to Rs 7.5 LAKH: NO collateral, NO third-party guarantee
+But one of the parents must sign as well, as a joint borrower. || PARENT = joint borrower (always)
+Why can a bank be so generous? Because somebody else stands behind it. If she does not pay, the government bears seventy-five per cent of the loss. || Why: government GUARANTEE for 75 % of the default (CGFSEL)
+In old papers, there is a step in between. From four to seven and a half lakh, a third person had to sign as a guarantor. || Old: above Rs 4 up to 7.5 LAKH a THIRD-PARTY GUARANTEE (asked 13 times)
+And above seven and a half lakh? Then the bank wants tangible collateral, land, a deposit, or a house. || Above Rs 7.5 LAKH: TANGIBLE COLLATERAL + parents
+And one thing more, which I find moving: the student assigns a part of her future income to the bank. || + ASSIGNMENT of the student's FUTURE INCOME
+Sowmya needs more than seven and a half lakh. But her college is on a special list, so there is another road for her. Wait a moment. || Another road, soon
+One student takes four lakh, one seven lakh, and one twelve lakh. Which of them needs tangible collateral? || 4 lakh · 7 lakh · 12 lakh: who needs collateral? || 8
+Only the one with twelve lakh. || Above Rs 7.5 lakh
+## When does she pay?
+While she studies, she earns nothing, so the loan waits for the whole course plus one year after it, we call this waiting period the moratorium. || MORATORIUM: COURSE PERIOD + 1 YEAR
+After that she has up to fifteen years. || REPAYMENT: up to 15 YEARS
+But the interest does not sleep. It is counted all the time, as simple interest. || During this time: SIMPLE INTEREST runs
+If a student pays this interest during the study period itself, the bank gives a one per cent concession. || Interest paid during study → 1 % CONCESSION
+If a student does not pay it during the study period, it is added to the loan at the end. || Not paid → added to the principal before the EMIs
+And if somebody starts a company of his own after the course? Then the pause can be up to two years. || Own START-UP: pause for incubation up to 2 YEARS
+A course lasts three years, from June twenty twenty-seven to June twenty thirty. In which year must the first instalment come, by this rule? || Course ends June 2030 → first instalment? || 7
+In twenty thirty-one. One year after the end. || Course + 1 year = 2031
+## If the government pays the interest
+The father has understood only one word, interest. How much, he asks quietly? || "How much?"
+How much do you earn in the year? A lakh and a half, he says. Then listen, says Rahmath. || Family income Rs 1.5 lakh
+There is an old scheme, the central interest subsidy, C-S-I-S. If the family earns not more than four and a half lakh a year, the government pays the whole interest during the pause. || CSIS (PM-USP): family income up to Rs 4.5 LAKH → FULL interest during the MORATORIUM
+For loans up to ten lakh, and for technical and professional courses. || Loan up to Rs 10 LAKH · TECHNICAL and PROFESSIONAL courses in India
+But only for the pause. When the instalments begin, she pays it herself. || NOT during repayment
+In the options they write, for the whole time of the loan. Wrong. || "For the entire loan period" ✗
+A family earns five lakh a year. Their son studies engineering. Does the government pay the whole interest by this scheme? || Income Rs 5 lakh, engineering → CSIS? || 6
+No. Four and a half is the limit. || Above Rs 4.5 lakh
+## The road for good colleges
+And now the other road. It is called P-M Vidyalaxmi, and it is quite new. || PM-VIDYALAXMI
+There is a list of very good colleges, about fourteen hundred of them. Whoever gets a place there by merit, gets a loan without security and without a guarantor. || QUALITY HIGHER EDUCATION INSTITUTIONS (1,425 in July 2026): loan with NO collateral, NO guarantor
+Whoever bought a place through the management quota or the quota for N-R-Is, does not. || Management and NRI quota ✗
+If the family earns up to eight lakh, there is help of three per cent on the interest during the pause, on loans up to ten lakh. || Income up to Rs 8 LAKH: 3 % INTEREST SUBVENTION, loans up to Rs 10 lakh, during the moratorium
+And one website for everything. You apply there once, and choose your bank. || One PORTAL for all applications
+Sowmya types in the name of her college. Everybody holds his breath. It is on the list. || Her college is on the list
+Four and a half lakh of family income, or eight lakh. Which one belongs to Vidyalaxmi, and how much help is it? || PM-Vidyalaxmi: income limit? help? || 9
+Eight lakh, and three per cent. || Rs 8 lakh · 3 %
+Finance companies also give such loans, often faster, but at a higher rate. And with them, there is none of this help from the government. || NBFC education loans: no CSIS, no guarantee scheme, no Vidyalaxmi
+## Not everybody studies medicine
+Her cousin does not want to go to a college. He wants to become an electrician. There is a loan for him too, the skill loan. || MODEL SKILL LOAN: vocational courses
+Up to seven and a half lakh. It used to be one and a half. || Up to Rs 7.5 LAKH (old: Rs 1.5 lakh)
+And if a student falls ill before the last examination? || Student ill before the final exam
+Then the bank does not immediately cancel or recall the loan. It looks at the reason, and gives more time. || Genuine reason → EXTEND the period
+But if he has given up his studies for good, it stops paying, and the family begins to repay. || Dropped out → no more payments, repayment begins
+A student has missed the final examination because of an operation. What should the bank do? || Operation, exam missed → ? || 6
+Extend the time. || Extension
+## Alangulam, Gadananathi Commercial Bank
+Now some practice. Another letter, another father. In Alangulam, Stella looks after education loans for Gadananathi Commercial Bank. || Case: Gadananathi Commercial Bank, Alangulam · Stella
+A girl needs three lakh eighty thousand for nursing. How much margin must her family bring? || Q1. Rs 3.8 lakh → margin? || 6
+None. It is below four lakh. || Nil
+A boy wants twenty lakh for a master's degree in Ireland. What is the margin, in rupees? || Q2. 15 % of Rs 20 lakh = ? || 12
+Three lakh. || Rs 3 lakh
+Mr Raja, the manager, wants the house of an uncle as security for a loan of six lakh. What does Stella tell him? || Q3. Collateral for Rs 6 lakh → ? || 7
+Not needed. Up to seven and a half lakh there is the guarantee of the government. || No collateral up to Rs 7.5 lakh
+The girl pays the interest during her course itself. What does she get for it? || Q4. Pays interest during the course → ? || 6
+One per cent less interest. || 1 % concession
+## Five questions, the way they come in the paper
+Five questions from past papers now. One. What is the moratorium of an education loan? || 1. Education loan: moratorium? || 6
+The course, plus one year. || Course + 1 year
+Two. What is the margin for studies abroad, above four lakh? || 2. Margin abroad? || 5
+Fifteen per cent. || 15 %
+Three. What is the income limit for the full interest subsidy, C-S-I-S? || 3. CSIS: income limit? || 6
+Four and a half lakh a year. || Rs 4.5 lakh
+Four. Above seven and a half lakh, what does the student assign, besides the collateral? || 4. Above Rs 7.5 lakh: student assigns? || 7
+The future income. || Future income
+Five. What is the highest skill loan today? || 5. Skill loan: up to? || 5
+Seven and a half lakh. || Rs 7.5 lakh
+## From memory
+The letter is folded again, so let us check three things from memory. One. How much of a default does the government guarantee bear? || Memory 1: guarantee covers? || 5
+Seventy-five per cent. Two. Up to what percentage of the tuition fee can books and a computer cost? || Memory 2: books, computer: up to? || 5
+Twenty per cent. And the last one. Who always signs together with the student? || Memory 3: joint borrower? || 5
+A parent. || Parent or guardian
+Hanumappa puts his thumb under the paper. Then he asks Rahmath how long it takes to become a doctor. Four and a half years, she says. He nods. I have been breaking stones for thirty. || M: centre "B09b: education loan" · "India 10, abroad 20 lakh · priority up to 25" · "Margin: nil to 4 lakh · 5 % India · 15 % abroad" · "Security: none to 7.5 lakh (75 % guarantee) · above: collateral + future income · parent joint borrower" · "Pause: course + 1 year · then up to 15 years · simple interest · 1 % concession" · "CSIS: income 4.5 lakh, full interest in the pause · Vidyalaxmi: listed colleges, 8 lakh, 3 %" · "Skill loan 7.5 lakh"
+A woman comes tomorrow with four gold bangles and wants cash for ten days. How much of their value may we lend her? Is it the same for a little gold and for a lot? || Homework: gold loan: how much of the value, for little and for much gold?
+On the table lies the letter from the college. Hanumappa has left it there for us, so that we can read it too. || Next: gold and other loans

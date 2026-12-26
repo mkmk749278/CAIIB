@@ -52,7 +52,7 @@ N010 · It is final. Nobody can appeal against it, not even at the high court.
 
 > 1 C: "FINAL and binding · NO APPEAL"
 
-N011 · And if a case was already in court, the fee is paid back.
+N011 · And if a case was already in court, the court fee is refunded.
 
 > 1 C: "Court fee REFUNDED for a pending case"
 
@@ -98,7 +98,7 @@ N021 · The central government sets these tribunals up. In each one, one person 
 
 > 1 C: "Set up by the CENTRAL GOVERNMENT · ONE person: PRESIDING OFFICER"
 
-N022 · And it should be quick. A hundred and eighty days.
+N022 · The tribunal is expected to finish the case quickly, within a hundred and eighty days.
 
 > 1 C: "Aim: decide within 180 DAYS"
 
@@ -106,7 +106,7 @@ N023 · If the bank is right, it gets a certificate. With this the recovery offi
 
 > 1 C: "RECOVERY CERTIFICATE → RECOVERY OFFICER"
 
-N024 · He can seize and sell, close an account, appoint an administrator, and even have someone arrested.
+N024 · He can seize and sell the borrower's assets, close an account, appoint an administrator, and even have someone arrested.
 
 > 1 C: "Attach and SELL property · ARREST · appoint a RECEIVER"
 

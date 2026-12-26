@@ -1,0 +1,104 @@
+# C07 · "What the flower woman knows" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Marketing information system: meaning, five functions, four parts, results and happenings, research, models, qualities, uses, limits; last class of Module C
+- Syllabus: C6.1 to C6.11 (marketing information systems).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Gangamma (sells flowers at the market gate). Case: Vegavathi Commercial Bank, Salur: Rohith, Mrs Coutinho.
+- Greeting / goodbye: fresh for C07.
+===
+## Opening
+At five in the morning Gangamma is sitting at the market gate, among marigolds and jasmine. In front of her lies a school exercise book, and in it she writes, eleven kilos sold, wedding on Thursday, the man from Harihar is cheaper. Chethan of Bhadra Bank squats down beside her. Take that crate there, it is dry. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+In our last class I asked you at the end, how does a bank learn what is happening outside? || Homework: how does a bank learn what happens outside?
+It does what Gangamma does. Everything that we need for this class is in her book. || Her book has it all
+## The book
+Every day she writes down what will help her tomorrow. How much should I buy? At what price should I sell? || Every day, for tomorrow's decision
+A bank does the same on a large scale. It is called a marketing information system, M-K-I-S for short. || MARKETING INFORMATION SYSTEM (MKIS)
+It collects information day after day, in a fixed way, and it gives the managers what they need for their decisions. || CONTINUOUS · STRUCTURED · for DECISIONS, not guesswork
+And the information must be in one place, unified and centralised. Three books with three people help nobody. || A good one: UNIFIED and CENTRALISED (asked 7 times)
+A bank asks its customers once in five years what they want. Is that a marketing information system? || Survey once in 5 years → MKIS? || 5
+No. The system must work continuously. || No: must be continuous
+## Five things it does
+The system does five jobs. First it collects data, from inside and outside the bank. || 1. COLLECT: from inside and outside
+Second, it processes the data. It sorts it, puts it into tables, and adds it up. || 2. PROCESS: classify, tabulate, summarise
+Third, it analyses the data. What does this tell us? || 3. ANALYSE: statistics, models
+Fourth, it stores the data. || 4. STORE
+And fifth, it disseminates it. That means, it sends the information to the person who needs it, in time. || 5. DISSEMINATE: to the decision-maker, in time
+The last job is easily forgotten. A report that stays in a drawer helps nobody. || Unread reports are useless
+Somebody sorts eight thousand answers by age and town. Which of the five jobs is that? || 8,000 answers sorted by age, town → which step? || 6
+Processing. || Processing
+## Four drawers
+Where does the information come from? The system has four parts, and all four are in Gangamma's book. || Four parts (asked 9 times)
+Eleven kilos sold. That comes from her own business, and it has already happened. This part is the internal records. They show results. || 1. INTERNAL RECORDS: sales, balances, complaints · "RESULTS" data
+The man from Harihar is cheaper. That comes from outside, and she picked it up at the market. This part is marketing intelligence. It shows happenings. || 2. MARKETING INTELLIGENCE: rivals, economy, RBI news · "HAPPENINGS" data
+A bank gets it every day from newspapers, dealers and conversations. || From media, dealers, talk · mostly EXTERNAL
+Then she once had a special question. Why does nobody buy the white flowers? So she asked fifty women. This part is marketing research. || 3. MARKETING RESEARCH: a study for ONE problem · survey, sample
+And in the evening she calculates. If I lower the price by two rupees, will I sell enough more? This part is the decision support system. || 4. DECISION SUPPORT / analytical system: models, "what if"
+Internal records, marketing intelligence, marketing research, decision support. || Results · happenings · research · reckoning
+The options often contain one that does not belong. An information technology system, for example, or an external record system. || NOT a part: "Information Technology System", "External Record System"
+A rival bank has opened a branch across the road, and our clerk writes it down. To which of the four parts does this belong? || Rival opens across the road → which part? || 6
+Marketing intelligence. || Marketing intelligence
+And the number of accounts that we opened in June, to which part does it belong? || Accounts opened in June → which part? || 5
+Internal records. || Internal records
+## Two that get mixed up
+Two of these parts are mixed up most often, intelligence and research. || Intelligence · Research
+Marketing intelligence runs all the time, like our ears. || INTELLIGENCE: always, everyday, no fixed question
+Marketing research has a question, a beginning, and an end. || RESEARCH: one QUESTION, start and end, questionnaire
+For example, how have the buying habits of people changed? The paper has asked this, and the answer is marketing research. || Changes in CONSUMPTION patterns → marketing RESEARCH (asked)
+Some companies do only such research. O-R-G, MARG and I-M-R-B are the names in the paper. || Research agencies: ORG · MARG · IMRB
+The Central Statistical Office is not one of them. It is an office of the government. || NOT one: CSO (government)
+So marketing research is not the whole system. It is only one of its four parts. || Research = ONE PART of MKIS
+A bank asks four hundred students why they do not use its app. Is that marketing intelligence, or marketing research? || 400 students asked: why not our app? → which? || 6
+Marketing research. || Marketing research
+## Reckoning ahead
+The fourth part, decision support, is used the least. It works with models, and many managers do not trust them. || Least used part: models ("black box")
+Some models forecast what will happen. Others answer a what-if question, and that is called simulation. || FORECASTING · WHAT-IF (simulation)
+Others look for the best way to divide the money, or the best place for a new branch. That is optimisation. || OPTIMISATION: budget, where to open a branch
+And others give each customer a score, for example how likely he is to leave us. || SCORING: credit, likely to leave
+If we pay a quarter per cent less on savings, how much money will leave the bank? Which kind of model answers this? || ¼ % less on savings → how much leaves? Which model? || 7
+A what-if model, a simulation. || What-if / simulation model
+## What it is for
+What do managers do with all this? Marketing work has four steps: planning, organising, implementing, and control. The system helps in each one. || Helps in PLANNING · ORGANISING · IMPLEMENTING · CONTROL
+In planning, it helps to find strengths, weaknesses, opportunities and threats, the SWOT analysis. || At the analysis stage: SWOT
+In control, it shows what is not normal, for example a branch that is falling behind. || Control: exceptions, e.g. a weak branch
+And it helps with each of the seven Ps. Which product is missing? What price do others charge? Did the advertisement bring customers? || Product gaps · rivals' price · footfall · did the campaign pay?
+The paper sees it as one of three systems that support decisions in a bank. The other two are the management information system and the computer information system. || Decision support: MIS · MARKETING information system · COMPUTER information system
+A poster for car loans hung in twelve towns, and in four of them nobody came. Which of the seven Ps does this concern? || Poster in 12 towns, nobody came in 4 → which P? || 6
+Promotion. || Promotion
+## Good or useless
+When is such information good? It must be timely, accurate, relevant, complete, and easy to read. || TIMELY · ACCURATE · RELEVANT · COMPLETE · easy to READ
+The system also has disadvantages. It costs a lot to set up. || Cost of setting up
+And if wrong data goes in, wrong answers come out. Garbage in, garbage out. || GARBAGE IN, garbage out
+The textbook names one more, and it is asked. The system puts little emphasis on implementation and control. || Textbook drawback: LITTLE EMPHASIS on IMPLEMENTATION and CONTROL
+Studies over many years found the same thing again and again. The technology grows quickly, but its use by managers grows slowly. || Studies over years: technology grows FASTER than its use
+And most systems have too much data from inside the bank, and too little from outside. || Too much INTERNAL data, too little intelligence
+A bank buys new computers for nine crore, but its managers still decide by gut feeling. What is missing here? || New computers, decisions by feeling → what is missing? || 7
+The managers do not use the information. Computers alone are not a system. || Managers' use and needs, not hardware
+## Salur, Vegavathi Commercial Bank
+Now some practice. In Salur, Rohith of Vegavathi Commercial Bank has three papers on his desk and one comment from his manager, and he must sort out each one. || Case: Vegavathi Commercial Bank, Salur · Rohith
+The first is a list of all complaints of last month. Which part? || Q1. Last month's complaints → ? || 5
+Internal records. || Internal records
+The second is a newspaper cutting about a new rule of RBI. Which part is that? || Q2. News of an RBI rule → which part? || 5
+Marketing intelligence. || Marketing intelligence
+The third is a survey among cashew farmers, made only for this harvest. And which part is this? || Q3. Survey of cashew farmers → ? || 5
+Marketing research. || Marketing research
+And Mrs Coutinho, the manager, says, our own figures are enough for us. What will she fail to see? || Q4. Only own figures → what is missed? || 7
+What other banks do, and what changes in the market. || Rivals, market, rules
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. What are the four parts of a marketing information system? || 1. Four parts of an MKIS? || 11
+Internal records, marketing intelligence, marketing research, and decision support. || Internal records · intelligence · research · decision support
+Two. Which part tells us about happenings outside the bank? || 2. External happenings: which part? || 5
+Marketing intelligence. || Marketing intelligence
+Three. I-M-R-B, MARG, or the Central Statistical Office. Which one is not a market research agency? || 3. IMRB · MARG · CSO → not an agency? || 5
+The Central Statistical Office. || CSO
+Four. According to the textbook, what does the system give too little emphasis to? || 4. Textbook weakness? || 7
+Implementation and control. || Implementation and control
+Five. A good system is unified, and what else? || 5. Basic feature of a good MKIS? || 6
+Centralised. || Unified, centralised
+## From memory
+The jasmine is nearly gone. Before we finish, let us check three things from memory. One. What are the five jobs of the system? || Memory 1: five functions? || 11
+Collect, process, analyse, store, disseminate. Two. Which part shows results, and which part shows happenings? || Memory 2: results · happenings? || 7
+Internal records show results, marketing intelligence shows happenings. And the last one. Which part is used the least? || Memory 3: least used? || 5
+Decision support, the models. || Decision models
+Chethan has a question for her. How do you know about the wedding on Thursday? She points at the barber opposite. || M: centre "C07: the flower woman's book" · "Collect, process, analyse, store, pass on" · "Internal records: results · intelligence: happenings · research: one problem · decision support: what if" · "Unified, timely, right" · "Not an agency: CSO" · "Weak: implementation, control"
+With this our module on marketing is finished. The next one is about people who have more money than they need for the month. What should they do with it first? || Homework: more money than one needs: what comes first?
+Chethan has bought a garland. For whom, asks Rahmath. For the frame on the wall. || Next: wealth management

@@ -1,0 +1,103 @@
+# D02b · "Lending to the state" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Bonds: coupon, price and rate, yield, duration, Government securities and Retail Direct, taxable savings bonds, inflation-indexed, zero coupon, corporate, retail, perpetual, convertible, mandatory, reverse convertible; second part of the plan of D02
+- Syllabus: D1.6 (bonds).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Mr Hegde. Case: Nagavati Commercial Bank, Nandigam: Hemanth, Mrs Saldanha.
+- Greeting / goodbye: fresh for D02b.
+===
+## Opening
+Vanajakshi has drawn a line down the middle of a page. On the left it says, sleeps well, and on the right, sleeps badly. She has written shares on the right. Now she holds the pen over the word bond, and looks at Mr Hegde in Bhadra Bank. Sit where you can see the page. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+When we parted last time, you were asked, if she lends her money to the government for ten years, can she lose? || Homework: lend to the Government for 10 years: can she lose?
+If she keeps the bond for ten years, no. If she must sell it earlier, yes, she can. || Held to the end: no · sold early: possible
+Let us see how that is possible. || Why?
+## A promise with a coupon
+A bond is a loan. She lends a hundred rupees. The government promises her seven per cent interest every year, and her hundred rupees back after ten years. || BOND = a loan: interest + money back at the end
+The seven per cent is called the coupon. It is fixed, and it is always calculated on the face value, on the hundred rupees. || COUPON: fixed interest on the FACE VALUE · Government: paid HALF-YEARLY
+The name of a bond tells you almost everything. Take this one: seven point seven five per cent, November twenty twenty-six. || "7.75 % November 26"
+What is its coupon, and when does it mature? || Coupon? · maturity? || 6
+The coupon is seven point seven five per cent, and it matures in November twenty twenty-six. || 7.75 % · November 2026, at face value
+## The seesaw
+Now to the danger. She has a bond with seven per cent. A year later, the government issues new bonds with eight per cent. || Her bond: 7 % · new bonds: 8 %
+She wants to sell her old one. Will anybody pay a hundred rupees for seven per cent, when a new bond gives eight? No. So she must lower her price. || Nobody pays 100 for 7 % when 8 % is offered → price falls
+And if new bonds pay only six per cent? Then everybody wants her old one, and its price goes up. || New bonds at 6 % → her price RISES
+It is like a seesaw. When interest rates go up, bond prices go down. When interest rates go down, bond prices go up. || INVERSE: rates UP → prices DOWN · rates DOWN → prices UP
+And the longer a bond still has to run, the more its price moves. How strongly it moves is measured by duration. || DURATION: how strongly the price reacts · longer = more
+RBI raises the interest rate. What happens to the price of old bonds? || Rates rise → price of old bonds? || 5
+It falls. || Falls
+Two bonds. One has two years left, the other has twenty. Which price falls more? || 2 years left · 20 years left → which falls more? || 5
+The one with twenty years. || 20 years
+But if she keeps her bond until it matures, the seesaw does not hurt her. She gets her hundred rupees back. || Held to maturity: face value
+And if you want to know what a bond really earns until the end, with the price that you paid and all the coupons, you look at the yield to maturity. || YIELD TO MATURITY (YTM): total yearly return if held to the end
+## The state as debtor
+Is there also a danger that the government does not pay? In its own rupees, no. So a government security has no default risk. || GOVERNMENT SECURITY: NO DEFAULT risk (in rupees)
+It has only interest rate risk, the seesaw. || Only INTEREST RATE risk
+Where can she buy one? Directly from RBI, on the internet. The scheme is called RBI Retail Direct, and she opens an account there. || RBI RETAIL DIRECT: a RETAIL DIRECT GILT (RDG) account with RBI
+She can start with ten thousand rupees. || Minimum: Rs 10,000 (gold bonds: 1 gram)
+And is the interest tax-free, because it comes from the government? Many people think so. But no, it is taxable. || TAX-FREE? NO: interest is TAXABLE (asked 3 times)
+There was once a savings bond of the government with seven point seven five per cent. It was sold from January twenty eighteen to May twenty twenty, from one thousand rupees upwards, and the word taxable was even in its name. || 7.75 % SAVINGS (TAXABLE) BONDS, 2018: 10 January 2018 to 28 May 2020 · from Rs 1,000 · minors through guardians
+The savings bond that followed it has a floating rate, a rate that changes. || Now: FLOATING RATE SAVINGS BONDS, 2020 (Taxable)
+A neighbour says, government bonds are always tax-free. Is he right? || "Government bonds are always tax-free" → ? || 5
+No. The interest is taxable. || Wrong
+## When everything costs more
+One worry remains. In ten years, a hundred rupees will buy less than today. || In 10 years Rs 100 buys less
+For that there is the inflation-indexed bond. It grows with the prices. || INFLATION-INDEXED BOND: principal AND interest follow the price index
+If prices rise by five per cent, her hundred rupees become a hundred and five, and the interest is calculated on a hundred and five. || 100 → 105 → interest on 105
+And if prices should fall, she still gets back at least her hundred. || At the end: at least the FACE VALUE
+She has an inflation-indexed bond of one lakh rupees. Prices rise by six per cent. On what amount is the interest calculated now? || Rs 1 lakh, prices + 6 % → interest on? || 7
+On one lakh six thousand. || Rs 1,06,000
+## A bond without interest
+The next bond pays no interest at all, for years. Why would anybody buy it? || Pays nothing for years?
+Because it is sold at a discount. You pay seventy rupees, for example, and at the end you get a hundred. The thirty rupees are your gain. This is a zero coupon bond. || ZERO COUPON BOND: bought at a DISCOUNT, repaid at FACE VALUE
+Its price reacts very strongly to interest rates, because all the money comes only at the end. || Reacts strongly to rates
+You buy a zero coupon bond for sixty-four rupees, and you get a hundred at the end. How much do you gain? || Bought at 64, repaid at 100 → gain? || 6
+Thirty-six rupees. || Rs 36
+## Companies borrow too
+Companies borrow in the same way, to build a new factory or to repay old debts. Those are corporate bonds. || CORPORATE BOND: to expand, repay debt, fund a project
+If a bond is sold in small pieces to people like you and me, it is called a retail bond. || RETAIL BOND: small pieces for individual investors
+And there is a strange one, the perpetual bond. It has no maturity date. It pays interest for ever, and only the company may call it back one day. || PERPETUAL BOND: NO MATURITY · issuer may call it (e.g. banks' AT1)
+A bond pays eight per cent, and it has no date on which you get your money back. What is it called? || 8 % for ever, no end date → ? || 5
+A perpetual bond. || Perpetual bond
+## The caterpillar
+And now the one that is asked most of all, the convertible bond. It is a bond that can be turned into shares. || CONVERTIBLE BOND (asked again and again)
+If the company does badly, she keeps the bond and gets her interest. If the share price climbs, she turns the bond into shares, and gains from that. || Share weak: keep the BOND · share rises: change into SHARES
+For this right she pays a price. Her coupon is a little lower than on an ordinary bond. || Price of the right: LOWER coupon (good for the company)
+And when she converts, the company has less debt, and one more shareholder. || After conversion: less DEBT, more EQUITY, earnings per share diluted
+There are three kinds of convertible bonds, and the difference is who decides. || WHO DECIDES?
+In a regular convertible, the investor decides. She may convert, but she does not have to. || REGULAR: the INVESTOR may
+In a mandatory convertible, nobody decides. On a fixed day it must become shares. || MANDATORY: MUST become shares
+And in a reverse convertible, the company decides. It will give her shares when their price has fallen. || REVERSE: the COMPANY decides · pays in shares when they have fallen
+That is bad for her, so this bond pays a higher coupon. || So a HIGHER coupon
+A bond pays eleven per cent, and at the end the company may give shares instead of money. Which kind is it? || 11 %, company may repay in shares → which? || 6
+A reverse convertible. || Reverse convertible
+Another bond pays five per cent, and the investor may change it into shares if she likes. Which kind is that? || 5 %, she may change into shares → which? || 5
+A regular convertible. || Convertible bond
+## Nandigam, Nagavati Commercial Bank
+Now some practice. In Nandigam, four people ask Hemanth of Nagavati Commercial Bank about bonds. || Case: Nagavati Commercial Bank, Nandigam · Hemanth
+A father wants no interest now, but one large amount when his daughter turns eighteen. Which bond suits him? || Q1. No income now, a sum in 15 years → which bond? || 7
+A zero coupon bond. || Zero coupon
+A widow is afraid that prices will rise. Which bond suits her? || Q2. Fear of inflation → ? || 6
+An inflation-indexed bond. || Inflation-indexed
+A man must sell his bonds within a year, and interest rates are rising. What should Hemanth warn him about? || Q3. Must sell in a year, rates rising → danger? || 6
+The price of his bonds may fall. || Price falls
+And Mrs Saldanha, the manager, says, in a reverse convertible the investor decides. Is that right? || Q4. Reverse convertible: investor decides? || 5
+No. The company decides. || No: the issuer
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. What is special about a convertible bond? || 1. Convertible: special feature? || 7
+It can be converted into shares. || Can be converted into equity shares
+Two. Which bond pays no regular interest? || 2. No periodic interest? || 5
+The zero coupon bond. || Zero coupon bond
+Three. Interest rates fall. What happens to bond prices? || 3. Rates fall → bond prices? || 5
+They rise. || Rise
+Four. Is the interest on government bonds taxable? || 4. Interest on Government bonds: taxable? || 5
+Yes. || Yes
+Five. If you buy government bonds through Retail Direct, with whom do you open the account? || 5. Retail Direct account with? || 5
+With RBI. || RBI
+## From memory
+The page has filled up. Before we finish, let us check three things from memory. One. Regular, mandatory, reverse. Who decides in each of these convertibles? || Memory 1: who decides: regular · mandatory · reverse? || 10
+In the regular one the investor, in the mandatory one nobody, in the reverse one the company. Two. What does duration tell you? || Memory 2: duration? || 6
+How strongly the price of a bond moves when interest rates change. And the last one. What is special about a perpetual bond? || Memory 3: perpetual? || 5
+It has no maturity date. || No maturity
+Vanajakshi writes the word bond exactly on the line. If I can wait, it belongs on the left, she says. If I must sell in a hurry, on the right. || M: centre "D02b: bonds" · "Coupon on face value · seesaw: rates up, prices down · longer swings more" · "Government: no default, taxable, Retail Direct from Rs 10,000" · "Inflation-indexed · zero coupon · perpetual · corporate, retail" · "Convertible: investor · mandatory: must · reverse: company"
+And if she falls ill, or dies tomorrow? For that, her page has no column yet. || Homework: illness or death: what is missing on her page?
+She turns the page, and draws a new line. || Next: insurance, old age, a will

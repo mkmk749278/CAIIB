@@ -1,0 +1,112 @@
+# B03b · "A house and a wedding" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Retail loans compared: secured and unsecured, how much we lend on a house, floating rates and EMI, education loans, credit cards; fund-based and non-fund-based; steps 3 and 4 of the plan of B03
+- Syllabus: B2.5 (asset products).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Jayaram (house), Sadiq (his daughter's wedding), Mr Patil (textile mill). Case: Korapuzha Commercial Bank, Koyilandy: Remya, Mr Varghese.
+- Greeting / goodbye: fresh for B03b.
+===
+## Opening
+Two men sit on the bench at the loan desk of Bhadra Bank, and each of them is holding exactly the same form. Nobody has told them yet that they will get very different answers. Sit next to Rahmath, she is about to begin. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Jayaram wants to build a house. Sadiq's daughter is getting married. Both ask for ten lakh. || Jayaram: a house · Sadiq: a wedding · Rs 10 lakh each
+At the end of our last class you were asked who pays the lower rate, and why. || Homework: who gets the lower rate?
+Jayaram does. And the reason is not that we like houses better than weddings. || The house. Why?
+## Something in the hand
+If Jayaram stops paying, the house is still there. We can sell it, in the worst case. A loan with such a thing behind it is a secured loan. || SECURED loan: something stands behind it
+If Sadiq stops paying, the wedding is over, and the sweets are eaten. There is nothing behind it. It is an unsecured loan, a personal loan. || UNSECURED loan: nothing behind it, e.g. PERSONAL loan
+Because an unsecured loan carries more risk for the bank, it comes with a higher interest rate and a shorter repayment period. || More risk → HIGHER rate, SHORTER time
+A credit card is unsecured too, and it has the highest rate of all. || CREDIT CARD: unsecured, revolving
+A credit card is a revolving loan, which means you use it, pay back, and use it again. || Revolving = use, repay, use again
+And the longest of all is the home loan, twenty or thirty years, at the lowest rate. || HOME LOAN: longest time, lowest rate
+Let us stay with secured loans. How does the bank hold the security? There are three words. For a house or land, it is a mortgage. || HOUSE, LAND → MORTGAGE
+A car drives away every morning with the customer. He keeps the car, and we only have a right over it. That is hypothecation. || VEHICLE → HYPOTHECATION: customer keeps it, bank has a right on it
+With a gold loan, the necklace lies in our safe. We hold the thing itself. That is a pledge. || GOLD → PLEDGE: the bank keeps it
+A farmer's wife brings a gold chain for a loan. Her brother buys an auto-rickshaw on a loan. Which of the three words belongs to each of them? || Gold chain · auto-rickshaw → which words? || 9
+Pledge, and hypothecation. || Gold: pledge · vehicle: hypothecation
+## The whole middle shelf
+Jayaram's home loan and Sadiq's personal loan are only two kinds of retail loan. What else is on this shelf? The education loan. The loan for a fridge or a washing machine, called consumer durable loan. || EDUCATION loan · CONSUMER DURABLE loan
+And a loan against your own fixed deposit or your shares. || LOAN AGAINST DEPOSIT or SECURITIES
+They all have something in common. There are many of them, each one is small, and they all follow one standard pattern. || MANY · SMALL · one PATTERN
+So the computer can check them, and one bad loan does not hurt us much. || Credit scoring · risk spread · wider spread · cross-selling
+Banks also like to advertise such loans. In October there was a poster at our door, no processing fee till Deepavali. Chethan, our sales officer, asked, why do we give away money? || Festival offer: no PROCESSING FEE
+Because in these weeks everybody buys. We win customers, we lend more, and they remember us. || WHY: attract borrowers · more loans · loyalty · access for more people
+Suppose an exam statement says a festival waiver only serves to bring customers, never to bring loyalty. Is that right? || "Waiver: only new customers, never loyalty"? || 5
+No. It does both, and it also opens the door for people who could not pay the fee. || All three reasons
+## Does the money really leave the house?
+So far we always paid out money. Now Mr Patil from the textile mill telephones. He does not want money, he wants a guarantee. || Mr Patil: a bank guarantee
+With a loan, the money goes out today. That is a fund-based facility. || FUND-BASED: money goes out now (home, car, personal loan, credit card)
+With a guarantee, or a letter of credit, no money goes out, that is a non-fund-based facility. We only promise that if he does not pay, we will, and perhaps we shall never pay a rupee. || NON-FUND-BASED: only a PROMISE: BANK GUARANTEE · LETTER OF CREDIT
+Such a duty, that may come or may not come, is called a contingent liability. || CONTINGENT = it may happen or not
+And collecting a cheque for a customer is neither of the two. It is only a service. || Collecting a cheque = a service, no credit
+Car loan, bank guarantee, overdraft. Which one of them is non-fund-based? || Car loan · guarantee · overdraft: non-fund-based? || 6
+The bank guarantee. || Bank guarantee
+## How much for the house?
+Back to Jayaram. The house will cost twenty-five lakh. May I have all of it from you, he asks? || House: Rs 25 lakh. All from the bank?
+No. A part must be yours, says Rahmath. Someone who has put in his own money will not walk away so easily. || The customer's own share
+How much we lend, as a percentage of the property's value, is the loan to value ratio, L-T-V. || LOAN TO VALUE ratio (LTV) = loan ÷ value of the property
+RBI has set three limits. If the loan is up to thirty lakh, we may give up to ninety per cent. || Loan up to Rs 30 LAKH → up to 90 %
+If it is above thirty and up to seventy-five lakh, eighty per cent. || Above Rs 30 up to 75 LAKH → 80 %
+And above seventy-five lakh, seventy-five per cent. || Above Rs 75 LAKH → 75 %
+So the larger the loan, the more must come from him. || Larger loan → larger own share
+Jayaram's house, twenty-five lakh. How much may the bank give him at the most? || 90 % of Rs 25 lakh = ? || 14
+Twenty-two lakh fifty thousand. || Rs 22.5 lakh
+A villa is worth one crore twenty lakh. The buyer wants ninety lakh. What is the largest loan he can get? || 75 % of Rs 120 lakh = ? || 18
+Ninety lakh. The loan is above seventy-five lakh, so we may give seventy-five per cent, and that is exactly ninety lakh. || Rs 90 lakh
+And we do not pay it out on one day. When the foundation is ready, we pay a part. When the roof is on, the next part. || Paid out in step with the STAGES of construction
+Why? Because otherwise we have paid for a house, and there is only a hole in the ground. || Not all at once
+For a flat in a building that does not yet exist, the builder wants the whole loan on the first day. What does the bank do? || Whole loan on day one, nothing built → ? || 6
+It refuses. The bank pays only as the building grows. || Linked to stages
+## When the rate moves
+The house is built, and now Jayaram begins to pay back. He has a floating rate, which moves up and down with the market. || FLOATING RATE: moves with the market
+He pays in equated monthly instalments, E-M-Is. A part of each instalment is interest, and a part pays back the loan. || EMI = EQUATED MONTHLY INSTALMENT = interest + principal
+Now the rate goes up next year. Earlier, the bank simply made the loan longer and told nobody. || Rate up → before: longer loan, silently
+Today it must ask him. Do you want a higher instalment, or a longer time, or a little of both? || Today the bank must offer: HIGHER EMI · LONGER time · or BOTH
+Or he can pay back a part of the loan early, or all of it. || Or prepay, part or full
+But the time cannot grow without a limit. If the instalment does not even cover the interest, the debt becomes larger each month. That is called negative amortisation, and it is not allowed. || NEGATIVE AMORTISATION: EMI < interest, debt GROWS ✗ not allowed
+Every three months he gets a statement. It shows the interest, the part of the loan that he has paid back, the instalments that are left, and the yearly rate. || QUARTERLY STATEMENT: principal, interest, EMI, instalments left, ANNUAL rate
+A woman owes ten lakh. The interest for this month is nine thousand, and her instalment is eight thousand five hundred. What happens to her debt? || Interest 9,000 · EMI 8,500 → the debt? || 9
+It grows, by five hundred rupees. This is exactly what is not allowed. || Negative amortisation
+## Three loans, three numbers
+There is one more reason why banks like some of these loans. Because the government wants banks to support these loans, they count toward our priority sector lending targets. But only up to certain limits. || PRIORITY SECTOR: loans that count towards the target
+An education loan counts up to twenty-five lakh. In old books it is twenty. || EDUCATION loan: up to Rs 25 LAKH (old: 20)
+A home loan in a really large city, with fifty lakh people or more, counts up to fifty lakh. || HOME loan in cities of 50 lakh people and more: up to Rs 50 LAKH
+And the house may not cost more than sixty-three lakh. || House cost: at most Rs 63 LAKH
+In a city of ninety lakh people, somebody takes a home loan of forty-eight lakh, for a flat that costs seventy lakh. Does it count as priority sector? || Loan Rs 48 lakh · flat Rs 70 lakh · large city → priority sector? || 11
+No. The loan is small enough, but the flat costs too much. || Cost above Rs 63 lakh → no
+## The piece of plastic
+Sadiq has his loan for the wedding now, eight lakh instead of ten. Then he puts his credit card on the desk. Take this back, he says, my son-in-law is a bad example. || Sadiq wants to close his credit card
+A credit card is a loan with a fixed limit. You buy with it, or you draw cash. || CREDIT CARD: pre-approved revolving limit, for purchases or cash
+If he has paid everything, we must close it within seven working days. || Closure within 7 WORKING DAYS, if nothing is due
+And if we are late? Then we pay him five hundred rupees for each day. || Delay → Rs 500 A DAY to the customer
+There is also a rule for cards that nobody uses. If a card has not been used for more than a year, the bank tells the customer, and after thirty days it closes the card. || Not used for MORE THAN 1 YEAR → 30 days' notice, then closure
+Sadiq has paid everything, and asked us to close the card. The bank is four days late. How much must it pay him? || 4 days late × Rs 500 = ? || 8
+Two thousand rupees. || Rs 2,000
+## Koyilandy, Korapuzha Commercial Bank
+Now some practice with all of this. In Koyilandy, Remya sits at the loan desk of Korapuzha Commercial Bank, and four people wait on her bench. || Case: Korapuzha Commercial Bank, Koyilandy · Remya
+A fisherman wants a boat engine on loan, and he will keep it on his boat. Which word describes our right on it: pledge, mortgage or hypothecation? || Q1. Engine stays on his boat → which right? || 7
+Hypothecation. || Hypothecation
+A teacher buys a flat for fifty lakh. How large can her loan be at the most, if it is above thirty lakh? || Q2. 80 % of Rs 50 lakh = ? || 13
+Forty lakh. || Rs 40 lakh
+Rates go up. Mr Varghese, the manager, wants to make all loans three years longer, and to tell the people later. What must he do instead? || Q3. Longer loans without asking → what must he do? || 9
+Let each borrower choose. Higher instalment, longer time, or both. || Choice to the borrower
+And a contractor needs a promise in writing, so that the town gives him an order. Is this fund-based? || Q4. Written promise for the town → fund-based? || 5
+No. It is a guarantee, non-fund-based. || Non-fund-based
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. Which one usually runs longer, a home loan or a personal loan? || 1. Longest time? || 4
+The home loan. || Home loan
+Two. A loan of twenty lakh for a house. What is the highest loan to value ratio? || 2. Home loan Rs 20 lakh: highest LTV? || 6
+Ninety per cent. || 90 %
+Three. A guarantee is non-fund-based. Which other facility is non-fund-based as well? || 3. Non-fund-based, besides the guarantee? || 6
+The letter of credit. || Letter of credit
+Four. Up to which amount is an education loan priority sector? || 4. Education loan, priority sector up to? || 5
+Twenty-five lakh. || Rs 25 lakh
+Five. The debt grows, although you pay each month. What is this called? || 5. Debt grows although you pay → ? || 6
+Negative amortisation. || Negative amortisation
+## From memory
+The bench is empty, so let us check three things from memory. One. Above seventy-five lakh, how many per cent may the bank lend on a house? || Memory 1: loan above Rs 75 lakh → LTV? || 5
+Seventy-five. Two. In how many working days must a credit card be closed? || Memory 2: card closure? || 5
+In seven. And the last one. Which two loans are unsecured? || Memory 3: two unsecured loans? || 7
+A personal loan and a credit card. || Personal loan · credit card
+On the way out the two men talk. Sadiq says, my daughter will need a house soon. Jayaram says, and mine a wedding. They exchange their telephone numbers. || M: centre "B03b: loans" · "Secured: house = mortgage, vehicle = hypothecation, gold = pledge → low rate, long" · "Unsecured: personal, credit card → high rate, short" · "Fund-based: money goes · non-fund-based: guarantee, LC" · "LTV 90 % to 30 lakh · 80 % to 75 · 75 % above" · "Money follows the stages of construction" · "Rate up: customer chooses · no negative amortisation · quarterly statement" · "Priority: education 25 lakh, home 50 lakh / cost 63" · "Card: close in 7 working days, else Rs 500 a day"
+And now the bottom shelf. A locker is broken open by thieves, and the customer's gold is gone. How much must the bank pay? All of it, nothing, or something between? || Homework: locker robbed: does the bank pay all, nothing, or something between?
+Rahmath cuts Sadiq's credit card in two, with the large scissors. It makes a nice sound. || Next: lockers and services

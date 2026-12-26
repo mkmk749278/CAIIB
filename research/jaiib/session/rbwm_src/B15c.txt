@@ -1,0 +1,107 @@
+# B15c · "The catalogue" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Buying technology: feasibility, tests, cost, vendors, process models; customer data, analytics, RFM, life cycle; masking, blockchain; digital wealth; third part of the plan of B15
+- Syllabus: B8.1, B8.2, B8.5, B8.10 (technology, processes, analytics, wealth technology).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Kiran (salesman of a software company), Girija (customer, sweet shop). Case: Kundu Commercial Bank, Koilkuntla: Vamsi, Mrs Pinto.
+- Greeting / goodbye: fresh for B15c.
+===
+## Opening
+The catalogue is as thick as a brick, and it lies open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman in a white shirt, has already poured himself some tea. There is a cup for you too, and a chair next to Chethan. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+This system does everything, says Mr Kiran. You could sign today. || "You could sign today"
+Last time we left this question open. A bank buys technology. What is the first step? || Homework: the first step?
+It is not the signature, and not the installation. The first step is to ask whether the bank should buy it at all. || Not signing, not installing: is it worth it?
+## Before you buy
+Poornima takes a sheet of paper. She writes down what the bank needs it for, whether it can be done, what it costs, and what the bank gains. || Aim · possible? · cost · benefit
+This is the feasibility study. It comes first. || 1. FEASIBILITY study (asked 5 times)
+Second, she asks the people who will work with it what the system must be able to do. This is called gathering the requirements. || 2. REQUIREMENTS of the users
+Third, the system is designed and built. || 3. Plan and build
+And before it goes to customers, the bank staff who will actually use it test it, like Rahmath on an ordinary Tuesday. This is called user acceptance testing. || 4. USER ACCEPTANCE TESTING (UAT): the users try it first
+Only then is it installed for all. || 5. Installed for all
+The paper once said, installation is the first stage of evaluating new technology. Is that right? || "Installation is the first stage" → ? || 5
+No. The first stage is the feasibility study. || Wrong: feasibility
+And if the feasibility study is not among the options, choose the next step, gathering the requirements. || Not in the options? → requirement gathering
+## The price and the true price
+Now to the money. How much is it, asks Rahmath. Eight lakh, says Mr Kiran. || Price: Rs 8 lakh
+And what costs come after that, asks Rahmath, while Mr Kiran takes a sip of tea. || And after that?
+There is annual maintenance of one lakh, plus staff training, upgrades to the next version, and disposal after seven years. || + care every year · training · upgrades · retiring it
+All these costs together, over the whole life of the system, are called the total cost of ownership. || TOTAL COST OF OWNERSHIP (TCO): buy + run + maintain + train + retire
+Let us calculate. The first system costs eight lakh, and then one lakh every year. The second costs eleven lakh, and then thirty thousand a year. Both run for seven years. Which one is cheaper over the seven years? || A: 8 lakh + 1 lakh × 7 · B: 11 lakh + 0.30 lakh × 7 → cheaper? || 14
+The first comes to fifteen lakh, the second to thirteen lakh ten thousand. So the second is cheaper overall, although its upfront price is higher. || A = 15 lakh · B = 13.10 lakh → B
+For a whole bank, the high cost of machines, data centres, security and trained people is the biggest hurdle. || Digital banking's big hurdle: INFRASTRUCTURE COST (hardware, data centre, security, skilled staff)
+But once the system is up and running, each extra transaction costs almost nothing. || High FIXED cost · low cost per transaction
+## Someone else's hands
+Mr Kiran has another offer. We can run the whole system for you, he says. That is outsourcing. It sounds good, until his company has a fire. || Vendor: "we look after everything"
+Then our app stops as well. Or somebody steals our customers' data from his company. Or he raises the price, and we cannot easily leave. || Risks: OUTAGE · DATA THEFT · LOCK-IN · breach of rules · bad name
+And if half the banks in the country use the same company, one failure hits all of them. This is concentration risk. || CONCENTRATION risk: too many depend on one
+A bank can outsource the work, but not the responsibility. To RBI, the bank answers for everything. || Outsource the WORK, not the RESPONSIBILITY
+So the bank must check the company before it signs, write down what the company must deliver, inspect it regularly, and have a plan to leave. || Check first · service agreement · right to AUDIT · exit plan
+By a mistake of the software company, customers' data is leaked. Whom does RBI hold responsible, the company or the bank? || Vendor leaks data → RBI holds whom to account? || 5
+The bank. || The bank
+## Shelves
+Before Poornima decides, she wants to know how the new system stores our data. You remember the two models from the beginning of our course. || How bank systems are arranged
+In a horizontal organisation, each product has its own system, with its own customer data. The deposit system knows nothing about the loans. || HORIZONTAL: each product has its own system, nothing shared
+In a vertical organisation, all products share one system, and there is one record for each customer. || VERTICAL: everything central, all customer data shared
+And between them there are two mixtures. Mostly separate systems with some common data is called predominantly horizontal. Mostly common data with some separate systems is called predominantly vertical. || PREDOMINANTLY HORIZONTAL: product systems, some data shared · PREDOMINANTLY VERTICAL: mostly shared
+A bank has separate product systems, but it shares a few parts and some customer data. Which of the four models is it? || Product by product, with some shared blocks → which? || 7
+Predominantly horizontal. || Predominantly horizontal
+## What do we know about Girija?
+And what can a bank do with such data? Girija comes in for change. She has a sweet shop. While Lokesh counts the coins, Poornima wonders what we really know about her. || What do we know about a customer?
+We know a lot, but it lies in nine different systems. So the bank brings it together in one large store, the data warehouse. || ENTERPRISE DATA WAREHOUSE: one central store of customer data
+Customer analytics then studies who she is, what she pays, and how she behaves. || CUSTOMER ANALYTICS: who (demographic) · what (transactions) · how (behaviour)
+It also uses what she tells us herself. Her feedback makes the picture much clearer. || Customer FEEDBACK sharpens the data for planning
+Analytics has four levels, and each one answers a question. What has happened? Her deposits have fallen. That is descriptive analytics. || 1. DESCRIPTIVE: what happened?
+Why did it happen? The rent of her shop has gone up. That is diagnostic analytics. || 2. DIAGNOSTIC: why?
+What will happen? In May she will be short of money. That is predictive analytics. || 3. PREDICTIVE: what will happen?
+And what should we do? Offer her a small limit in April. That is prescriptive analytics. || 4. PRESCRIPTIVE: what to do?
+A programme says, this customer will probably leave us within three months. Which of the four levels is that? || "Will leave in three months" → which level? || 6
+Predictive. || Predictive
+## The good customer
+Analytics can also find the best customers among one lakh accounts. It uses three letters, R, F and M. || RFM
+R is recency, when she was here last. F is frequency, how often she comes. And M is monetary value, how much money she brings. || RECENCY · FREQUENCY · MONETARY value
+These letters show where a customer stands today. But she also moves on with us over the years, through a life cycle. We acquire her, she grows, and we retain her. || Customer life cycle: ACQUISITION · DEVELOPMENT · RETENTION
+An old exam question put a fourth word beside them, termination, and that one is not a stage of the customer life cycle. || TERMINATION: not a stage (asked)
+Girija is in the second stage, she grows with us. She has a savings account, and now the bank offers her insurance for her shop. You remember what that is called, cross-selling. || A different product to the same customer: CROSS-SELLING
+With very large amounts of data, all this works even better. Banks can spot trends, notice early who might leave, and catch fraudulent payments. || BIG DATA: trends · who may leave · personal offers · fraud · credit risk
+One customer paid eleven times yesterday, two lakh in all. Another one was last here in March. Which of the three letters shows first that the second customer is slipping away? || Last visit: March → which letter of RFM? || 6
+R, for recency. || Recency
+## Black bars and chains
+But customer data must also be protected. Mr Kiran's company wants to test the new system with real customers. With their real names, says Rahmath, shocked. || Test with real customer data?
+No. The names and numbers are changed. They look real, but there is no such person. This is called data masking. || DATA MASKING: real-looking, but not real values · for tests, analysis, vendors
+So masking keeps data secret. But sometimes the problem is the other way round. Several banks want to share one record, and none of them trusts the other to keep it. For that Mr Kiran shows us blockchain, a digital record book that no single bank controls. || Blockchain
+Every entry is linked to the one before it, like a chain, and many computers keep the same copy. If somebody wants to change one entry, he must change all the later ones too, in every copy. || BLOCKCHAIN: linked blocks, a DISTRIBUTED ledger, many copies
+So nobody can secretly change it, and everybody can see it. We say, it is immutable and transparent. || IMMUTABLE + TRANSPARENT (asked 5 times)
+Banks try it for trade documents like letters of credit, for payments to other countries, and for sharing K-Y-C data. || Uses: trade finance · cross-border payments · shared KYC
+But it is slow when there are many payments, and it needs a lot of electricity. || Limits: scale · energy · rules
+Two banks want a common record of trade documents that neither of them can secretly change. Do they need data masking, or blockchain? || Record nobody can secretly change → which? || 6
+Blockchain. || Blockchain
+So far the technology worked for the bank. The last page of the catalogue is for customers with savings. There are robo-advisors, programs that ask a few questions and invest the money automatically. They are cheap and work round the clock, though for a complicated inheritance, you still need a human advisor. || ROBO-ADVISOR: questionnaire + algorithm → low-cost portfolio · hybrid: plus a human adviser
+## Koilkuntla, Kundu Commercial Bank
+Now some practice. In Koilkuntla, Vamsi of Kundu Commercial Bank has got the task of finding a new loan program. || Case: Kundu Commercial Bank, Koilkuntla · Vamsi
+Mrs Pinto, the manager, says, install it in one branch first, then we will see whether we need it. What should come first? || Q1. Install first, think later → ? || 6
+The feasibility study. || Feasibility first
+The system costs six lakh, and the annual maintenance is fifty thousand, for five years. What is the total cost of ownership? || Q2. 6 lakh + 0.50 lakh × 5 = ? || 9
+Eight and a half lakh. || Rs 8.50 lakh (TCO)
+The supplier wants a list of real customers for a test. What kind of data should Vamsi give him? || Q3. Real customers for a test → ? || 6
+Masked data. || Masked data
+The system tells him not only who may stop paying, but also whom he should call on Monday, and with what offer. Which level of analytics is that? || Q4. Tells you what to do → ? || 7
+Prescriptive. || Prescriptive
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. What does R-F-M stand for? || 1. RFM? || 7
+Recency, frequency, monetary value. || Recency · Frequency · Monetary value
+Two. Which technology makes records immutable and transparent? || 2. Immutable, transparent? || 5
+Blockchain. || Blockchain
+Three. Where does a bank bring all its customer data together? || 3. Central store of customer data? || 6
+In a data warehouse. || Enterprise data warehouse
+Four. A customer with a savings account is offered a credit card. What is this called? || 4. Card offered to an account holder? || 5
+Cross-selling. || Cross-selling
+Five. In user acceptance testing, who tests the system? || 5. UAT: who tests? || 5
+The people who will use it. || The users
+## From memory
+The tea is cold. Before we finish, let us check three things from memory. One. Besides the price, what else belongs to the total cost of ownership? || Memory 1: TCO, besides the price? || 7
+Annual maintenance, training, upgrades, and disposal at the end. Two. The four levels of analytics, in order? || Memory 2: four levels? || 10
+Descriptive, diagnostic, predictive, prescriptive. And the last one. If a supplier makes a mistake, who answers to RBI? || Memory 3: supplier's mistake → who answers? || 5
+The bank. || The bank
+Poornima closes the catalogue. She will not sign today. Mr Kiran finishes his tea, and asks for the recipe. || M: centre "B15c: buying and knowing" · "Feasibility → requirements → build → UAT → install" · "TCO: whole life · infrastructure cost" · "Vendor: work out, responsibility in" · "Horizontal, vertical, and the two mixtures" · "Data warehouse · 4 levels · RFM · life cycle · cross-selling" · "Masking · blockchain: immutable · robo-advisor"
+Meanwhile Girija has got a message. A loan in five minutes, from an app that nobody knows. Who is really behind such an app? || Homework: a loan app: who is really lending?
+She has read it out aloud, and the whole queue has turned round. || Next: digital lending

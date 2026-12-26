@@ -1,0 +1,82 @@
+# B05 · "The Man at the Door" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B05 (recovery agents, fair practices, selling agents, operating manual)
+- Syllabus: B3.7–B3.9, B3.11, B3.12 (operating instructions, recovery agents, Fair Practices Code).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rohini (furniture maker), Doddappa (late with his tempo loan). Case: Waghur Commercial Bank, Jamner: Pournima, Ashok, Shameem, Mr Lele.
+- Greeting / goodbye: fresh for B05.
+===
+## Opening
+Our manager Gowri has locked the glass door of Kadamba Bank in Hosapete, and that never happens during office hours. She wants everybody at one table for ten minutes. There is a chair for you, next to the water jug. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Last night a man rang the bell of our customer Doddappa. It was a quarter to eleven. He said he came from us. Doddappa's children were crying. || Doddappa, tempo loan, two instalments late · visit at 10:45 PM
+Before this class, you were asked whether a recovery agent is allowed to do that. Never, says Gowri, and she is not loud when she says it. || Homework: NEVER at midnight
+## Eight in the morning, seven in the evening
+A bank can ask for its money, and it can also send someone to collect it. But that person must follow strict timings. || RECOVERY AGENT: may contact the borrower only within fixed hours
+Not before eight in the morning, and not after seven in the evening. This holds for calls as well as for visits. || NOT before 8:00 AM · NOT after 7:00 PM
+In some old books you will read seven to seven, which is wrong. How do you remember it? Think of a shop in our street that opens at eight and closes at seven. || Trap: 7 AM to 7 PM ✗ · correct: 8 AM to 7 PM
+An agent calls at half past seven in the morning, and another one at half past six in the evening. Who is in the wrong? || Calls at 7:30 AM and 6:30 PM → which one is wrong? || 6
+The early one. || 7:30 AM: too early
+And what may he say? He may tell him what he owes. He may ask when he can pay. That is all. || Allowed: state the dues, ask for payment
+He may not shout, and he may not touch anybody. He may not tell the neighbours. || NO verbal or physical threat · NO public humiliation
+He may not call the brother, or the boss, or friends. And he may not ring without saying who he is. || NO intrusion on family and friends · NO anonymous or threatening calls
+Now the point that Gowri writes on the board in red. It was not our clerk who rang there. It was a firm that we pay. So whose fault is it? || Agent of an outside firm misbehaves → who is responsible? || 6
+Ours. The bank answers for everything that its agent does. We cannot say, that was another company. || The BANK is responsible for the acts of its recovery agents
+Our clerk Thimmaiah has to go there this afternoon, with an apology, and in daylight. || Apology to the customer
+## Fair from the first day
+RBI's rules on fairness begin long before anyone misses a payment, right from the very first loan form. This is the Fair Practices Code for lenders. || FAIR PRACTICES CODE FOR LENDERS
+Think of a customer like Rohini applying for her loan, and see what the code guarantees her. The form showed every fee, and how much of that fee she would get back if we refused the loan. || APPLICATION FORM: all fees, refund if not sanctioned, prepayment charge, late payment penalty, ALL-IN COST
+She got an acknowledgement for her application, and on it a date by which she will hear from us. || ACKNOWLEDGEMENT with the time for the decision
+If we refuse, she gets the main reasons in writing. For how big a loan? For every loan, including a credit card. In old books it was only for the small ones. || REJECTION: main reasons in WRITING · all loans, all sizes, also credit cards
+And if we change something later, a fee or a rate? Then we must tell her in advance, and it applies only from that future date, never for the past. || CHANGE of terms: notice first · only PROSPECTIVE
+On the tenth of June we write to her that the yearly fee goes up on the first of July. Can we also take the higher fee for May? || Notice 10 June, higher fee from 1 July → also for May? || 6
+No. That would apply the change to the past, which is not allowed. || Not retrospective
+Suppose another bank offers her a better deal and wants to take over her loan. It asks us if we agree. We may not sit on that letter for months. || TAKEOVER by another bank
+In twenty-one days we must say yes, or say what we have against it. || Consent or objection within 21 DAYS
+And what if a fee was not on her key facts page, the summary sheet of all loan charges? We cannot charge it at all unless she clearly agrees. || Fee not in the KFS: cannot be charged without EXPLICIT CONSENT
+Three things: the form with all costs, the slip for the application, the written reasons. Which of them does the code ask for? || All-in cost on the form · acknowledgement · written reasons → required? || 5
+All of them. || All three
+One question from the paper goes with this. What is not fair lending? Lending for wild speculation or harmful activities. Charging a lower rate than another bank is fair, and lending to all kinds of customers is fair too. || NOT fair: loans for undesirable or SPECULATIVE purposes · fair: competitive price, many kinds of customers
+## The other man: the selling agent
+The recovery agent comes at the end of a loan. There is another agent, who comes at the very beginning. He does not collect money, he sells. He calls you at lunch and says, congratulations, a loan for you. He is the direct selling agent, the D-S-A. || DIRECT SELLING AGENT (DSA)
+You say, no, thank you. How long do you think he must wait before calling you with that same offer again? || Customer not interested → no call with the same offer for? || 5
+Three months. || 3 MONTHS
+He too may call only at decent hours, and he must respect it if your number is on the do-not-call list. || Permitted hours · Do Not Call list
+## The thick book in the cupboard
+So many rules, and all of them must be remembered. How does a new clerk know all this? Not from Thimmaiah's stories. In Gowri's cupboard is a thick book, the operating manual for loans. || OPERATING MANUAL FOR LOANS AND ADVANCES
+The Board or the top management has approved it. It turns the big rules of RBI and of the bank into small steps, one after the other. || Internal handbook · approved by the Board / management · policy → step-by-step instructions
+In it you find who may sign for how much, and what must be checked. And also when we visit a borrower, and what happens when somebody does not pay. || Sanctioning powers · checklists · documents, charges · inspection, insurance · recovery steps
+The most important step in it needs two people. One types the limit into the computer. Another one looks at the sanction letter and says, yes, that is right. Only then does it work. The two are called maker and checker. || MAKER–CHECKER: one enters, a second officer verifies → then the limit is active
+Keerthana types fifty lakh, and the letter says five. Who must see it? || Limit typed 50 lakh, sanctioned 5 lakh → who stops it? || 5
+The checker, the second one. || The checker
+For a business loan like cash credit, the manual says the borrower must submit a stock list by the tenth of the next month so the bank can enter the new drawing power, the limit they can actually withdraw, into the computer. || Cash credit: stock and debtors' statement by the 10TH of the next month → new drawing power
+And who decides when a loan has gone bad? No clerk decides that by guesswork. The computer marks it using a written rule. || NPA marking: by the SYSTEM · written Standard Operating Procedure
+## Jamner, Waghur Commercial Bank
+Now some practice, up north in Jamner, where bananas grow behind every wall. Pournima has just become the head of the branch at Waghur Commercial Bank. || Case: Waghur Commercial Bank, Jamner · Pournima
+An agent has called Ashok's mother, because Ashok himself did not pick up. May he do that? || Q1. Agent calls the borrower's mother → ? || 5
+No. The family must be left alone. || Not allowed
+Shameem asked for a loan of sixty thousand. The clerk tells her at the counter, sorry, no. Is that enough? || Q2. Refusal by word of mouth, Rs 60,000 → enough? || 6
+No. She must have the reasons in writing. || Written reasons, any amount
+Another bank asked on the first of March to take over Mr Lele's loan. It is the thirtieth, and nobody has answered. Is Pournima late? || Q3. Takeover request 1 March, today 30 March → late? || 7
+Yes. The twenty-one days are over. || 21 days = 22 March
+And one clerk typed a limit and released it himself, because his colleague was at lunch. What do you say? || Q4. Same person enters and releases? || 5
+That it must be two people, a maker and a checker. || Maker ≠ checker
+## Five questions, the way they come in the paper
+Five from the paper. One. Until what time in the evening may an agent call? || 1. Recovery calls: latest time? || 4
+Seven. || 7:00 PM
+Two. Who answers for what a recovery agent does? || 2. Responsible for the agent? || 4
+The bank. || The bank
+Three. In how many days must a bank answer when another one wants to take over a loan? || 3. Takeover request: days? || 5
+Twenty-one. || 21
+Four. Change of a fee. A: only from a future date. B: also for the past. Which one is allowed? || 4. New fee: A only for the future · B also for the past || 6
+A. || Prospective
+Five. A selling agent heard no. When may he offer the same thing again? || 5. DSA: same offer again after? || 5
+After three months. || 3 months
+## From memory
+Before Gowri unlocks the door for the first customer, let us revise four quick points. One. Say the two times of the clock. || Memory 1: recovery hours? || 6
+Eight in the morning and seven in the evening. Second. For which loans must the reasons for a no be in writing? || 8 AM – 7 PM · Memory 2: written reasons for? || 6
+For all of them. Third. What do we call it when one types and another one checks? || All loans · Memory 3: two-person control? || 5
+Maker and checker. And the last. Name two things that a recovery agent may never do. || Maker–checker · Memory 4: two forbidden acts? || 9
+Threaten somebody, for example, or tell the neighbours. Call the family is right too. || Threats · public shame · family · anonymous calls
+Thimmaiah practises on the stairs what he will say to Doddappa. We are sorry. From now on nobody comes before eight or after seven. Nobody shouts, and nobody talks to your neighbours. What that man did, we did. And if we ever change something on your loan, you hear it before, not after. || M: centre "B05: fair to the end" · "Recovery: 8 AM to 7 PM · no threats, no shame, no family, no anonymous calls · bank responsible" · "Fair Practices Code: all-in cost on the form, acknowledgement, written reasons for every refusal, changes only for the future, takeover answer in 21 days" · "Fee not in KFS: no" · "DSA: 3 months' peace" · "Manual: powers, checklists, maker–checker, stock list by the 10th, system marks NPA"
+At the door a girl with a letter almost runs into him. She has a place at a college in Pune, and her father drives a bus. Can she get a loan without a house, without gold, and without one rupee of her own? || Homework: a student, no security, no money → can she get an education loan?
+In the evening Doddappa's children have made a drawing. There is a bank on it, and in front of it a very small man with a very big umbrella. || Next: a girl with a letter

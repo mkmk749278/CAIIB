@@ -1,0 +1,105 @@
+# D06 · "The Open Screen" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Data privacy, DPDP Act, intellectual property, information security ethics; last class of Module D before its revision
+- Syllabus: D5.1 to D5.5 (ethics in technology, data security and privacy, IPR, patents, information security).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Vinayaka (trainee), Praveen (technician). Case: Amaravathi Commercial Bank, Kangeyam: Ponni, Velan, Sundaram.
+- Greeting / goodbye: fresh for D06.
+===
+## Opening
+Nobody is in the server room, and yet somebody is talking. It is only the machines. You stand next to Vinayaka, and he shows you the screen that he saw yesterday. It is still open. || JAIIB Principles & Practices of Banking · Module D · May / June 2027
+Four thousand names, with numbers and balances. You were asked whose duty it is to protect them. || Homework: customers' data on an open screen → whose duty is it to protect it?
+The technician's? The manager's? Everybody's. And this is our last large question in this course. || Everybody's duty
+## Those who hold the keys
+Praveen, our technician, comes in and turns red. He had only gone out for a tea. || The technician left the screen open
+People like him can see everything. More than Gowri, more than the chairman. So they need the strictest conscience of all. || IT STAFF see sensitive data of all customers → special ETHICAL duty
+In the paper somebody says, the I-T staff only have to look after cables and programmes. That is wrong. || "IT staff: only hardware and software" ✗
+They must also know how cyber attackers operate today, and warn the rest of the staff. || Must stay AWARE of current cyber crimes and attack patterns
+And another one says, only the technicians need lessons in ethics. That is wrong too. Everybody touches the data, so everybody is trained, and not once, but regularly. || "Ethics training only for IT staff" ✗ → for ALL, regularly
+What do we tell them in such a lesson? Who the attackers are, how they work, and what we can do against it. || INFORMATION SECURITY ETHICS: attacker profiles · types of cyber crime · spotting threats early
+And the three pillars you already know. Confidentiality, the data stay secret. Integrity, they stay correct. And availability, they are there when we need them. || Confidentiality · integrity · availability
+Three people touch customer data: the programmer, the cashier, and the guard at the scanner. Which of them needs data-security training? || Programmer · cashier · guard → who needs training? || 5
+All three. || All employees
+## Whose data are they?
+Gowri shuts the screen with her own hand. Whom do these names belong to, she asks Vinayaka? To the bank, he says. || "They belong to the bank"
+No. We have only borrowed them, so that we can work. They belong to the four thousand. || Data belong to the CUSTOMER
+So we must do two things. Look after them. And give them to nobody, unless the customer has said yes. || BANK'S DUTY: keep data SAFE and SECRET · NO sharing with third parties without CONSENT
+Suppose a refrigerator company offers us money for that customer list. In the paper it is written, a bank may sell it, if it brings profit. || "Bank may share data without consent" ✗
+Never. And if data leak out, the damage is large, for the customer, and for our name. || Data leak → loss for the customer, legal trouble, REPUTATION
+Simple habits help prevent leaks: a long password, a screen that locks itself, and giving each person access only to what they need. || Prevention: strong passwords · screen lock · least access · data leakage prevention
+The bank wants to give its list to its own insurance company. No customer was asked. Is that allowed? || List to the sister insurance company, nobody asked → ? || 5
+No. Not without a yes. || Consent
+## The law about our data
+In our country there is a law about it now, but the road was long. || Law on personal data
+In twenty seventeen the government asked a retired judge, B. N. Srikrishna. How should we protect data here? || JUSTICE B. N. SRIKRISHNA COMMITTEE, 31 July 2017
+He had been a judge of the Supreme Court. One year later he gave his report, and a draft of a law. || Report and draft bill: July 2018
+Out of that, after many years, came the Digital Personal Data Protection Act of twenty twenty-three. || DIGITAL PERSONAL DATA PROTECTION ACT, 2023 (DPDP)
+The rules for it came in November twenty twenty-five. Its main duties begin in May twenty twenty-seven. || Rules: 14 November 2025 · main duties from MAY 2027
+Until then, the older law holds, Section forty-three A of the Information Technology Act of two thousand. A company that is careless with such data must pay compensation. || Till then: IT Act s. 43A, compensation
+In the new Act the fines are large. For not guarding the data, up to two hundred and fifty crore rupees. || No proper safeguards → penalty up to Rs 250 CRORE
+And for not reporting a data breach, up to two hundred crore. || Breach not reported → up to Rs 200 CRORE
+And each person has rights. To have a mistake put right. And to have the data deleted. || RIGHTS: correction · completion · ERASURE
+A bank had weak security safeguards, and customer data was stolen. And it told nobody. For which of the two is the higher fine? || Weak safeguards · breach not reported → higher penalty for? || 6
+For the weak safeguards, two hundred and fifty crore. || Rs 250 crore
+Who led the committee of twenty seventeen? || Data protection committee 2017: chaired by? || 5
+Justice Srikrishna. || Justice B. N. Srikrishna
+## A thing that you cannot touch
+So customer data belong to the customer. But a computer also holds another kind of thing with an owner: ideas. That is the next part of ethics in technology. Praveen's nephew has made a programme that spots fake notes. He is proud, and he is afraid. Somebody may copy it, he says. || A new idea: how to protect it?
+What he has made cannot be touched. It is intangible, a creation of the mind. And yet it belongs to him. That is intellectual property. || INTELLECTUAL PROPERTY: creations of the MIND, INTANGIBLE
+It has two branches. One is industrial property, for the things of industry. The other is copyright, for books, songs and films. || Two branches: INDUSTRIAL PROPERTY · COPYRIGHT
+Take industrial property first. An invention gets a patent, if it is new, and not obvious, and useful for industry. || PATENT: invention that is NEW, NOT OBVIOUS, USEFUL in industry
+The name and the logo of a firm. That is the trademark. || TRADEMARK: name, logo
+The shape of a bottle, the pattern of a sari. That is the industrial design. || INDUSTRIAL DESIGN: shape, pattern
+And the name of a place that stands for a thing. Darjeeling for tea. The geographical indication. || GEOGRAPHICAL INDICATION: e.g. Darjeeling tea
+All those four are industrial property. In the paper, they especially test you on the last two. || Designs and geographical indications = INDUSTRIAL PROPERTY
+Now the second branch, copyright. It protects the way in which something is said, and not the idea. Computer software belongs under copyright too. || COPYRIGHT: books, music, films, SOFTWARE
+A song, the name of a biscuit, a new pump. Which rights do they need? || Song · biscuit's name · new pump → rights? || 10
+Copyright, trademark, patent. || Copyright · trademark · patent
+In which branch is the pattern of a Kanchipuram sari: industrial property, or copyright? || Industrial design → which branch? || 5
+Industrial property. || Industrial property
+## How long?
+Now, how long does each right last? One of these numbers, the one for the patent, has been asked sixteen times. || Duration
+A patent lasts for twenty years. And we count from the day on which the application was filed, not from the day on which the patent was granted. || PATENT: 20 YEARS from the date of FILING (asked 16 times)
+A trademark lasts for ten, and you may renew it again and again. || TRADEMARK: 10 years, renewable for ever
+An industrial design lasts ten years, and can be renewed once for five more years. || DESIGN: 10 + 5 years
+And a book, the whole life of the writer, and sixty years after that. || COPYRIGHT: life of the author + 60 YEARS
+And then there is the trade secret, which you simply tell nobody. How our bank judges a loan. That has no end, as long as it stays a secret. || TRADE SECRET: no time limit, as long as it is kept secret
+A pump was filed for a patent in twenty ten, and it was granted in twenty thirteen. Until which year is it protected? || Filed 2010, granted 2013 → protected until? || 7
+Until twenty thirty. || 2010 + 20
+And we ourselves? On our bank computers, there must be no pirated software. An honest bank pays for its software. || Banks: only LICENSED software
+## When the machine decides
+So far we spoke of data and of ideas. The last area of ethics in technology is decisions, when a machine makes them. Suppose a bank's computer system says, no loan for this street, and nobody knows why. || An automatic refusal
+Can we say, the computer has decided it? No. Somebody built it, and somebody lets it run. || "The computer decided" ✗ → people stay RESPONSIBLE
+So it must be fair, we must be able to explain it, and a person must be able to correct it. || FAIR · EXPLAINABLE · human control
+It must also be open to all. When a bank moves everything to an app, the customer without a smartphone must still be served at the counter. || Do not shut out people without smartphones
+And it must be honest. Suppose an app hides the button "no" so well that everybody presses "yes". Is that real consent? || App hides the "No" button → consent? || 5
+No. It is a trick, and it is called a dark pattern. || Dark pattern
+## Kangeyam, Amaravathi Commercial Bank
+Now some practice. Lock the screen before you go. In Kangeyam, Ponni has just joined the I-T department of Amaravathi Commercial Bank. || Case: Amaravathi Commercial Bank, Kangeyam · Ponni
+Velan from sales wants the numbers of all rich customers for a car dealer. It is for a good price, he says. What does she answer? || Q1. Customers' numbers for a car dealer → ? || 5
+No. The customers have not agreed. || No consent
+Sundaram has downloaded, for free, a pirated copy of a software that costs forty thousand. It works very well. What is wrong with it? || Q2. Pirated software → ? || 5
+It is theft. It breaks the copyright. || Copyright
+Her brother drew a new handle for a bucket. Only the shape is new. It works like every other handle. Which right does he need? || Q3. New shape of a handle → right? || 6
+An industrial design. || Industrial design
+And the head office plans one ethics lesson a year, only for the I-T department. What does she propose? || Q4. Training only for IT → ? || 5
+To train all employees, and regularly. || All employees, regularly
+## Five questions, the way they come in the paper
+Five from the paper. One. For how many years is a patent protected? || 1. Patent: years? || 4
+Twenty, from the filing. || 20 years
+Two. Under which branch are geographical indications? || 2. Geographical indications: branch? || 5
+Industrial property. || Industrial property
+Three. May a bank give data to others without the customer's consent? || 3. Sharing without consent? || 4
+No. || No
+Four. Is intellectual property something you can touch? || 4. Intellectual property: tangible? || 4
+No, it is intangible. || Intangible
+Five. Which law on personal data was passed in twenty twenty-three? || 5. Data law of 2023? || 5
+The Digital Personal Data Protection Act. || DPDP Act, 2023
+## From memory
+The screen is dark now, so let us quickly check three things from memory. One. How long do they last, patent, trademark, design? || Memory 1: patent, trademark, design? || 9
+Twenty years. Ten, again and again. Ten and five. Second. Who needs ethics training? || Memory 2: training for? || 4
+Everybody. And the last one. Who does the data belong to? || Memory 3: data belong to? || 4
+The customer. || Customer
+Vinayaka has put a small paper on the server, written by hand. Four thousand people sleep in here. Please shut the door quietly. Gowri reads it, and she leaves it there. || M: centre "D06: ethics and technology" · "IT staff: see all, know the attacks · training for ALL" · "Data belong to the customer, no sharing without consent" · "Srikrishna 2017 → DPDP Act 2023: 250 crore safeguards, 200 crore not reported, from May 2027" · "IP: industrial property (patent, trademark, design, GI) + copyright" · "Patent 20 from filing · trademark 10 renewable · design 10 + 5 · copyright life + 60" · "Computer decides ✗ people responsible"
+And with that the road is at its end. You came in as a visitor, and you have counted money, judged loans, looked into machines, and into people. If a new officer asks you tomorrow what makes a good banker, what do you say? || Homework: what makes a good banker, in one sentence?
+Halamma turns off the light. The machines go on talking. || Next: Module D in one sitting

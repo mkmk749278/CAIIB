@@ -1,0 +1,101 @@
+# D01b · "Who may touch the money" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Business models, fees, what a bank may do itself, private banking, family office, asset management: allocation strategic and tactical, diversification, rebalancing, measuring; second part of the plan of D01
+- Syllabus: D1.2, D1.4, D1.11, D1.15 to D1.17 (models, asset management, private banking).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Mr Hegde (adviser of a daughter company of the bank). Case: Champaka Commercial Bank, Cheepurupalli: Sudheer, Mrs Almeida.
+- Greeting / goodbye: fresh for D01b.
+===
+## Opening
+Today Vanajakshi has brought biscuits, and a man with rimless glasses is sitting beside her. This is Mr Hegde. He does not work for Bhadra Bank. He works for a subsidiary, a company that the bank owns. Take one, they are with cashew. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+Why a separate company? Last time you were asked, may the bank itself manage her funds and shares? || Homework: may the bank itself manage her funds and shares?
+No. RBI does not allow it. If shares fall, the people with savings at the counter must not suffer. || No: savers must be kept apart from market risk
+## What the bank may do
+There is a list of things that a bank may not do itself. It may not run a mutual fund, an insurance business, or a pension fund. || NOT inside the bank: MUTUAL FUNDS · INSURANCE · PENSION FUND management
+It may not give investment advice, manage portfolios, or work as a stock broker. || INVESTMENT ADVICE · PORTFOLIO MANAGEMENT · BROKING
+For all this it needs a separate company of its group, a group entity. || Only through a GROUP ENTITY
+But the bank may sell such products for other companies. Then it is only an agent. It earns a fee, and it takes no risk. || As an AGENT: may SELL them · FEE only · NO risk
+As an agent it can also help the customer later, with a first complaint for example. || Agency: marketing, sale, first help with complaints, service
+Chethan sells the mutual fund of another company at the counter. Is this allowed? || Sells another company's fund at the counter → allowed? || 5
+Yes. The bank is an agent, and it earns a fee. || Yes: agency
+And may Bhadra Bank run a mutual fund itself, inside the bank? || Runs a mutual fund in-house → allowed? || 5
+No. Only through a group entity. || No: group entity
+## Four houses
+So who offers wealth management? There are four business models. || Four business models
+The first is private banking, offered by a bank and its group. || 1. Bank-led PRIVATE BANKING
+The second is an independent investment adviser, who is registered with SEBI. || 2. INDEPENDENT ADVISER (registered investment adviser)
+The third is a broker with an online platform. || 3. BROKER-DEALER platform
+And the fourth is the family office. It works only for one very rich family, or for a few of them. || 4. FAMILY OFFICE: for one, or several, very rich families
+A family with nine hundred crore employs six people who only manage this money. What is such an office called? || 6 people for one family's 900 crore → ? || 6
+A family office. || (Single-)family office
+Before you trust any of them, ask one question. How are you paid? || How are they paid?
+A fee-only adviser is paid only by you, the client. So he has no reason to push a product. || FEE-ONLY: paid by the client
+A commission-based adviser is paid by the company whose product he sells. So listen carefully. || COMMISSION: paid by the product company
+And some take both. That is the hybrid model. || HYBRID: both
+An adviser says, my advice costs you nothing. Who pays him, then? || Adviser: "I cost you nothing" → who pays? || 6
+The company whose products he sells, by commission. || The product company (commission)
+## The special room
+Let us look into the first model, private banking. It is for high-net-worth individuals, people with a lot of money. For them the bank has a special room, and the chairs are softer. || PRIVATE BANKING: for HIGH-NET-WORTH INDIVIDUALS (HNIs)
+There, one person looks after you, the relationship manager. || One RELATIONSHIP MANAGER
+He brings in the others when you need them. The tax adviser, the lawyer, the specialist for trusts. || Brings in accountant, lawyer, trust specialist
+You can also borrow there against your shares, or have accounts in several currencies. || Loans against SECURITIES · several currencies · quick service
+If the client has money in several countries, it becomes global wealth management. It covers investment, accounts, tax and inheritance in all of them. || GLOBAL WEALTH MANAGEMENT: investment, accounting, tax, estate, across countries
+And what does the bank gain? Steady fees, and customers who stay. || Bank: FEE income, loyal clients
+A man has thirty crore. He wants investments, insurance, tax, a will and a gift to a hospital, all in one plan. Which service does he need? || Rs 30 crore: investment, insurance, tax, will, charity in one plan → ? || 6
+Private wealth management. || Private wealth management
+A business owner has a special problem. All his wealth is in one firm. That is concentration. || Owner: all wealth in ONE business = concentration
+So the adviser helps him to build some wealth outside the firm, year by year. || Build reserves OUTSIDE the firm · plan the succession
+## Dividing up
+Now back to Vanajakshi. Mr Hegde draws a round cake and cuts it. How much goes into shares, how much into bonds, how much into gold? This is asset allocation, and it is the most important decision. || ASSET ALLOCATION: shares, bonds, gold, …
+The cake must serve five aims: safety, income, growth, liquidity, and low tax. || Aims: SAFETY · INCOME · GROWTH · LIQUIDITY · low TAX
+The long-term plan is called strategic. For example, half in shares and half in bonds, for many years. || STRATEGIC: long-term target weights
+Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move, to carry out the strategy well, is called tactical. || TACTICAL: short-term shifts, choice of tools to carry out the strategy (asked)
+And he always diversifies. He takes different things, which do not all fall on the same day. || DIVERSIFIED: things that do not move together
+One word in the options is wrong. Wealth managers do not use concentrated management. || NOT followed: CONCENTRATED management (asked)
+For this summer he lowers the gold from ten per cent to seven. Is this strategic, or tactical? || Gold 10 % → 7 % for this summer → which? || 5
+Tactical. || Tactical
+## Back to the plan
+The plan was half and half, fifty lakh in shares and fifty lakh in bonds. Then the shares rise to seventy lakh. || Shares 50 → 70 · bonds 50
+Now she has much more in shares than she planned. So he sells some shares and buys bonds. || Too much in shares
+This is called rebalancing. It brings the portfolio back to the plan. || REBALANCING: back to the target weights
+Seventy lakh in shares and fifty lakh in bonds, together one crore twenty lakh. How much must he move from shares to bonds, so that it is half and half again? || 70 + 50 = 120 → move how much from shares to bonds? || 10
+Ten lakh. Then there are sixty lakh in each. || Rs 10 lakh → 60 · 60
+It feels wrong to sell what is doing well. That is why you need a rule for it. || Sells what has risen: needs discipline
+## Well done?
+A year later Mr Hegde says, we made eleven per cent. Is that good or bad? || "11 %": good or bad?
+You must compare it with a benchmark, for example the market. If the market made fifteen, then eleven is not much. || Compare with a BENCHMARK
+And you must ask how much risk he took for it. || And with how much RISK?
+How strongly the returns go up and down is measured by the standard deviation. || STANDARD DEVIATION: how much it swings
+The Sharpe ratio tells you how much return he earned for each unit of risk. || SHARPE RATIO: return for each unit of risk
+And alpha is the extra return that he earned over the benchmark. || ALPHA: extra return over the benchmark
+Two managers both made ten per cent. One portfolio went wildly up and down, the other stayed calm. Which manager has the better Sharpe ratio? || Both 10 %, one wild, one calm → better Sharpe? || 6
+The one with the calm portfolio. || The calm one
+## Cheepurupalli, Champaka Commercial Bank
+Now some practice. In Cheepurupalli, Sudheer of Champaka Commercial Bank must decide what his bank may do, and what not. || Case: Champaka Commercial Bank, Cheepurupalli · Sudheer
+Mrs Almeida, the manager, wants the branch itself to manage the portfolios of rich customers. Is that allowed? || Q1. Branch manages portfolios itself? || 6
+No. Only a group entity may do it. || Only a group entity
+A customer has eighty lakh in shares and twenty lakh in bonds. Her plan was sixty and forty. How much must move from shares to bonds? || Q2. 80 : 20, plan 60 : 40 → move? || 9
+Twenty lakh. || Rs 20 lakh
+An adviser is paid only by his client, and by nobody else. What is he called? || Q3. Paid only by the client → ? || 5
+A fee-only adviser. || Fee-only
+And a mill owner has all his money in his own mill. What is this risk called? || Q4. Everything in one mill → risk? || 6
+Concentration risk. || Concentration risk
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. Short-term moves to carry out the strategy. What is this kind of management called? || 1. Ways and tools to execute the strategy → ? || 7
+Tactical management. || Tactical management
+Two. Which kind of management do wealth managers not use, diversified or concentrated? || 2. Not followed: diversified or concentrated? || 5
+Concentrated. || Concentrated
+Three. What is banking for high-net-worth individuals called? || 3. Banking for HNIs? || 5
+Private banking. || Private banking
+Four. When a bank sells the funds of others, does it work for a fee, or at its own risk? || 4. Bank sells others' funds: basis? || 5
+For a fee, without risk. || Fee basis, no risk
+Five. What does rebalancing bring back? || 5. Rebalancing restores? || 6
+The planned asset allocation. || Target weights
+## From memory
+There are three biscuits left. Before we finish, let us check three things from memory. One. What are the four business models of wealth management? || Memory 1: four models? || 10
+Private banking, the independent adviser, the broker platform, and the family office. Two. What does alpha show? || Memory 2: alpha? || 6
+The extra return over the benchmark. And the last one. Which plan is made for many years, the strategic or the tactical one? || Memory 3: for many years: which? || 5
+The strategic one. || Strategic
+And now, asks Vanajakshi, where does the bank draft go? First into your account, says Rahmath, and then we shall see. || M: centre "D01b: who may touch it" · "Bank: agent for a fee; managing only in a group company" · "Bank, adviser, broker, family office · fee-only, commission, hybrid" · "Private banking: HNIs" · "Strategic long · tactical short · never concentrated" · "Rebalance" · "Benchmark, Sharpe, alpha"
+That evening her brother calls. Buy a painting, or old wine, he says, their prices rise too. Is that an investment? || Homework: a painting, old wine: is that an investment?
+Mr Hegde takes the last biscuit. Then he sees that everyone is looking at him, and puts it back. || Next: alternative assets and gold

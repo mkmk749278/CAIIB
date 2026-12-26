@@ -1,0 +1,108 @@
+# C03 · "Press here" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Money stolen electronically: smishing, first step, zero liability, 3 / 7 working days, the caps, shadow reversal in 10 days, 90 days; what changes on 1 January 2027; first part of the plan of C03
+- Syllabus: C2.6, C2.7 (security; customer protection, liability).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeida (tailor), her neighbour Prakash. Case: Kinnerasani Commercial Bank, Paloncha: Snigdha, Mr Gonsalves.
+- Greeting / goodbye: fresh for C03.
+===
+## Opening
+Your account will be blocked today, press here. Zubeida the tailor pressed. That was at ten past nine last night, and now it is ten in the morning, and she is standing in front of the shutter of Bhadra Bank before it goes up. Good morning. Let her go in first, please. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+Who bears the loss when money is stolen through a false link? You took this question with you from our last class. || Homework: stolen through a false link: who bears the loss?
+It depends on two things. Whose fault was it? And how quickly did she tell us? || 1. WHOSE FAULT? · 2. HOW FAST was it reported?
+## First, shut the door
+But before anyone asks about fault, Chethan does one thing. He blocks. The account, the card, the app. || FIRST STEP: BLOCK the account, card, channel
+So that no more money goes out while we are talking. || Stop further loss
+Then he looks into it. || Then investigate
+In a case from the paper, a card pays in Delhi at half past ten in the morning, and in Mumbai at four in the afternoon. The customer says, that was not me. What does the bank do first? || Delhi 10.30 AM, Mumbai 4 PM, customer denies → first? || 6
+Block the card. || Block
+## How they fish
+The message on Zubeida's phone was bait. If it comes by email, this is called phishing. || PHISHING: by e-mail
+By telephone call, vishing. With a V, for voice. || VISHING: by VOICE call
+And by S-M-S, as with her, smishing. || SMISHING: by SMS
+The trick is always the same. Fear, or a gift, and hurry. || Fear or prize + hurry → link, OTP, PIN
+Your parcel is waiting, pay two rupees here. This arrives in a text message. What is it called? || Text: "Pay Rs 2 for your parcel" → ? || 5
+Smishing. || Smishing
+There is also an attack which steals nothing, but blocks everything. Thousands of computers knock at the bank's door at once, until nobody else gets in. || DISTRIBUTED DENIAL OF SERVICE (DDoS): thousands of machines flood the server
+This is a denial-of-service attack, it blocks access rather than stealing secrets. || Hits AVAILABILITY, not secrecy
+## Three stories
+Now to the fault. There are three stories. || Whose fault?
+In the first the bank is to blame. A hole in its system, or a dishonest clerk. || 1. BANK's fault, negligence, fraud
+Then the customer bears nothing. Even if she reports it only after months, or never. || ZERO liability, whether reported or not
+In the second, the customer is to blame. She has given away her PIN or her password. || 2. CUSTOMER's negligence: shared OTP, PIN, password
+Then she bears everything, until she tells the bank. || Customer bears ALL loss UNTIL reporting
+And what is lost after that, the bank bears. That is why it is worth ringing up at once. || AFTER reporting: the BANK bears it
+And in the third case, neither of the two is to blame, an outsider broke in. || 3. THIRD-PARTY breach: fault of neither
+Then the calendar decides. || Then the DAYS count
+Prakash told a caller his PIN at noon. By one o'clock twenty thousand have gone. At one he reports it. At two, five thousand more go. What does he bear? || PIN shared · Rs 20,000 gone, then reported, then Rs 5,000 gone → customer bears? || 9
+Twenty thousand. The five thousand are the bank's. || Rs 20,000 · bank: Rs 5,000
+## Three days, seven days
+So, the third story. The bank sends a message for each payment. From this message on, it counts. || Counted from the bank's message
+If you report within three working days, you bear nothing. || Within 3 WORKING DAYS → ZERO
+Between the fourth and the seventh, you bear a part, but with a lid on it. || 4 to 7 working days → LIMITED
+After more than seven, the bank's own policy decides, which the board has approved. || Beyond 7 → bank's BOARD-APPROVED policy
+Three, seven, and then the policy. || 3 · 7 · policy
+Someone copies a card without a mistake by anyone. The customer reports it on the second working day. How much does he bear? || Card copied, nobody's fault, reported on day 2 → bears? || 6
+Nothing. || Zero
+## The lid
+And how high is the lid between four and seven days? It depends on the account. || 4 to 7 working days: the highest a customer bears
+For the small basic account, five thousand. || Rs 5,000: BASIC savings account (BSBD)
+For a normal savings account, ten thousand. The same for a wallet, for a small firm, and for a credit card up to five lakh. || Rs 10,000: other SAVINGS · wallets · MSME overdraft, cash credit · individual current / overdraft up to Rs 25 lakh · credit card up to Rs 5 LAKH
+And for everything larger, twenty-five thousand. || Rs 25,000: all other current, overdraft · credit card ABOVE Rs 5 lakh
+Five, ten, twenty-five. And if the theft was smaller than the lid? Then of course only as much as was stolen. || 5 · 10 · 25 thousand, or the amount stolen, whichever is LOWER
+A normal savings account. Three thousand were stolen, reported on the sixth working day, nobody's fault. What does she bear? || Savings, Rs 3,000 stolen, reported on day 6 → bears? || 9
+Three thousand. That is lower than ten. || Rs 3,000
+And a credit card with a limit of eight lakh, sixty thousand gone, also on the sixth day? || Card limit Rs 8 lakh, Rs 60,000 gone, day 6 → bears? || 9
+Twenty-five thousand. || Rs 25,000
+## Giving it back
+Does the customer have to wait for the end of the inquiry? No. || Must she wait for the inquiry?
+Within ten working days, the bank puts the money back for the time being. A shadow reversal. || SHADOW REVERSAL: within 10 WORKING DAYS, before the inquiry ends
+And in ninety days at the most, everything must be decided. || Complaint decided within 90 DAYS
+Ten for the money, ninety for the decision. || 10 · 90
+Reported on a Monday. After how many working days must the amount be back in the account, at the latest? || Amount back within? || 5
+After ten. || 10 working days
+## What is coming
+RBI has already written new rules. They hold for payments from the first of January twenty twenty-seven. || NEW rules (June 2026) for transactions from 1 JANUARY 2027
+Then it is five calendar days, instead of three working days. || Zero liability: 5 CALENDAR days
+And it must be decided in forty-five days, for a payment within India. || Decision: 45 days in India, 60 days for payments abroad
+Which ones are asked in your examination? The paper of May follows the rules up to the thirty-first of December. Learn the old ones, and know the new ones by name. || Cut-off 31 December 2026: 3 / 7 / 10 / 90 · know the new ones as "issued, coming"
+A payment is stolen on the twentieth of December twenty twenty-six. Three working days, or five calendar days? || Stolen on 20 December 2026 → 3 working or 5 calendar days? || 6
+Three working days. || 3 working days
+## Quarrels that are none
+Not every dispute is a fraud. A man pays a dealer for a fridge, and no fridge arrives. Must the bank pay? || Paid the dealer, no fridge came → bank liable?
+No. It has done what he told it to. He must go to the dealer. || NOT the bank: the DEALER is responsible
+And if somebody by mistake draws money from the wrong account? Then the bank tells him, and asks him to put it back. || Wrong account by mistake → INFORM and ask for the money back
+There may be a quarrel about a payment that went through, and also about one that did not. || Dispute possible in SUCCESSFUL and FAILED transactions
+If it is a big fraud, it goes further. The bank must tell RBI, within fourteen days. || FRAUD report to RBI within 14 DAYS
+And the police. The state police, if it is below one crore in a private bank, or below six crore in a public one. || POLICE: private bank below Rs 1 CRORE · public bank below Rs 6 CRORE · above: SFIO (private), CBI (public)
+A fraud of seventy lakh in a private bank. To which police? || Rs 70 lakh fraud, private bank → police? || 6
+The state police. || State / UT police
+## Paloncha, Kinnerasani Commercial Bank
+Now some practice. In Paloncha, Snigdha of Kinnerasani Commercial Bank has four sheets before her. || Case: Kinnerasani Commercial Bank, Paloncha · Snigdha
+A clerk of the bank himself took nine thousand. The customer noticed it after five months. What does she bear? || Q1. Bank clerk's fraud, noticed after 5 months → customer bears? || 6
+Nothing. || Zero
+A basic account, eight thousand gone, nobody's fault, reported on the fifth working day. How much? || Q2. Basic account, Rs 8,000, day 5 → bears? || 9
+Five thousand. || Rs 5,000
+A normal savings account, stolen by strangers, reported after twelve working days. What decides? || Q3. Reported after 12 working days → decided by? || 6
+The policy of the board. || Board-approved policy
+And Mr Gonsalves, the manager, says, we shall first inquire for two months, and then give the money back. What is wrong? || Q4. Money back after a 2-month inquiry → ? || 7
+The shadow credit must come within ten working days, while the inquiry can take up to ninety days. || Shadow reversal in 10 working days
+## Five questions, the way they come in the paper
+Now five quick questions, the way the exam asks them. One. Reported within three working days, a theft by a stranger. The liability? || 1. Third-party breach, 3 working days → liability? || 5
+Zero. || Zero
+Two. What is the first step of the bank? || 2. Bank's first step? || 5
+To block. || Block
+Three. The lid for a basic account? || 3. Cap: basic account? || 5
+Five thousand. || Rs 5,000
+Four. Within how many days must the complaint be decided? || 4. Complaint decided within? || 5
+Ninety. || 90 days
+Five. Who bears the loss after it has been reported? || 5. Loss after reporting: borne by? || 5
+The bank. || Bank
+## From memory
+The shutter is up. Before we finish, let us check three things from memory. One. The three lids? || Memory 1: three caps? || 7
+Five, ten and twenty-five thousand. Two. When does the customer bear nothing, even without reporting? || Memory 2: zero even without reporting? || 6
+If the bank is to blame. And the last one. What is the difference between vishing and smishing? || Memory 3: vishing · smishing? || 7
+The one comes by voice, the other by text message. || Voice · SMS
+And Zubeida? She had pressed, but when it asked for her PIN, she became angry, and threw the phone into the cotton. || M: centre "C03: stolen money" · "First: block" · "Bank's fault 0 · customer's fault all, until reported · third party: days" · "3 working days 0 · 4 to 7: 5, 10, 25 thousand · then policy" · "Back in 10 working days · decided in 90" · "From 1 Jan 2027: 5 calendar days, 45 days" · "Fraud: RBI 14 days, police"
+So nothing had gone. But her mother has a telephone with keys, and no internet. Can she look at her balance at all? || Homework: a phone with keys, no internet: can she see her balance?
+Chethan has blocked it nevertheless, and opened it again. One never knows, he says. || Next: mobile and internet banking

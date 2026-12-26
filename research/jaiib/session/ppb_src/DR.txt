@@ -1,0 +1,96 @@
+# DR · "The New Officer" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Revision of Module D and farewell of the paper; every figure taken from the finished classes
+- Syllabus: D1 to D5 (revision; the points that past papers asked most).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager), Halamma (cleaner), Ashwini (new officer).
+- Greeting / goodbye: fresh for DR.
+===
+## Opening
+She has a new bag, new shoes, and she is much too early. Ashwini waits before the shutter of Kadamba Bank, her first Monday, and she is looking at you, because she thinks that you work here. || JAIIB Principles & Practices of Banking · Module D · REVISION · May / June 2027
+And why not? You had a task that fits this morning. What makes a good banker, in one sentence? || Homework: what makes a good banker, in one sentence?
+Mine is this one. Somebody who handles the money and the secrets of others as if they were watching, even when nobody is. || A good banker: honest when nobody watches
+Today you show her around the branch, and at each stop we repeat one part of the module. I ask, and you answer aloud. || Module D · answer ALOUD in the pause
+## Words that sound alike
+The first stop is the notebook in Ashwini's hand, for the basic words. What matters to me inside, what do I call that? And the rules between all of us? || Dear to me inside · rules for all → ? || 7
+Values, and ethics. || VALUES inside · ETHICS shared
+Is it enough to obey the law? || Law enough? || 4
+No. Ethics goes further. || Ethics goes BEYOND the law
+A woman without shoes and a man in a white shirt stand in one queue. Which principle is that? || Equal respect for all → ? || 4
+Dignity. || DIGNITY
+Security and freedom, honesty and hard work. Which pair is the goal, and which one the way? || Security, freedom · honesty, hard work → goal? way? || 7
+The first ones are terminal values, the others instrumental. || TERMINAL = goal · INSTRUMENTAL = way
+What a group expects from its people. And what I hold to be true, without a proof? || Expected by the group · held true without proof → ? || 7
+A norm, and a belief. || NORM · BELIEF
+Kohlberg. How many levels, and what does a person think of on the lowest? || Kohlberg: levels? lowest: thinks of? || 7
+Three. On the lowest, a person thinks of punishment and of his own gain. || 3 LEVELS, 6 stages · PRE-CONVENTIONAL: punishment, own gain
+Gandhi. The rich man is only looking after the money for all. What is that called? || Wealth held for society → ? || 5
+Trusteeship. It rests on selfless work and on non-possession. || TRUSTEESHIP: selfless work + non-possession
+## Two books
+The second stop is the shelf behind Gowri. There are two books on it. One has principles, the other one rules with a punishment. Which one is which? || Principles · enforceable rules → names? || 7
+The code of ethics, and the code of conduct. || CODE OF ETHICS · CODE OF CONDUCT
+A brochure shows only the profit. What must the marketing people do? || Risks hidden in a brochure → ? || 5
+Write it again, with the dangers and the fees. || REVISE: clear and balanced
+And who headed SEBI's twenty seventeen committee on corporate governance? || SEBI committee 2017? || 5
+Uday Kotak. || UDAY KOTAK COMMITTEE
+## Great falls
+The third stop is the cupboard with the old newspapers. We looked at three big corporate and banking failures. First, where did Enron hide its debts? || Enron: debts hidden where? || 5
+In special companies, outside its books. The Sarbanes-Oxley Act came after it. || OFF BALANCE SHEET → SARBANES-OXLEY ACT 2002
+In the two thousand eight financial crisis, which loans triggered it? || Crisis of 2008: which loans? || 5
+Subprime loans, to people who could not pay. || SUBPRIME
+And Satyam. Did it begin at the top, or at the bottom? || Satyam 2009: top or bottom? || 4
+At the top. The auditors failed as well. || TOP management · auditors not independent
+A clerk in a private bank discovers that two directors are stealing money. To whom should he write, and must he give his name? || Private bank, whistleblower → to? name? || 7
+To the Reserve Bank, with his name. In a public sector bank to the Central Vigilance Commission. || PRIVATE: RBI · PUBLIC SECTOR: CVC · named, kept secret
+A bonus that was already paid must come back. Malus, or clawback? || Paid bonus returned → ? || 4
+Clawback. || CLAWBACK · malus: not yet paid
+## When both hurt
+The next stop is Gowri's desk, where the hard cases lie. Halamma's son is late with his loan. To help him is right, and to write the truth is right. What do we call such a case? || Right against right → ? || 4
+A dilemma. || ETHICAL DILEMMA
+And an envelope with money under the newspaper? || Bribe → dilemma? || 4
+That is a temptation. One side is simply wrong. || TEMPTATION: right against wrong
+Three ways to think. The greatest good for most people. The rule. And the third one? || Ends-based · rule-based · ? || 6
+The care-based one. Treat others as you want to be treated. || CARE-BASED: Golden Rule
+In the four-Ps ethical compass, who are the people? || 4P: People = ? || 5
+All who are affected. || ALL STAKEHOLDERS
+And before you decide, one last test. Imagine tomorrow morning. What would you see, and where? || Test before deciding? || 5
+My own name in the newspaper. The sunlight test. || SUNLIGHT TEST
+## Tips, brothers, and gifts
+Beside it stands the locked file cabinet, for everything that must not leave the bank. Somebody knows from a file that a firm will be sold, and buys its shares. What is that called, and which authority punishes it? || Buys with inside news → ? regulator? || 7
+Insider trading. SEBI. || INSIDER TRADING · SEBI
+How high can the fine be? || Maximum penalty? || 7
+Twenty-five crore, or three times the profit, whichever is higher. || Rs 25 CRORE or 3 × PROFIT, higher
+Who owns the customer list if you leave for another bank? || Customer list belongs to? || 4
+The bank's. It is the bank's proprietary data, so you cannot take it with you. || PROPRIETARY DATA = employer's
+Our manager Gowri gets a loan application from her own brother. Which two steps must she take? || Own brother applies → two steps? || 7
+Disclosure, and recusal. She says it, and she stays out. || DISCLOSE + RECUSE
+Which accounting standard is about related parties? || Related party disclosures → AS? || 4
+Eighteen. || AS 18
+From what minimum number of employees must an office have an Internal Committee for workplace sexual harassment? || Internal Committee from? || 4
+Ten. A woman leads it. || 10 employees · chaired by a WOMAN
+## Every day
+Now to the counter, where she will work every day. Ashwini asks what to do if the manager orders something wrong. What do you tell her? || Wrong order from the chief → ? || 5
+Only legal and ethical orders must be followed. || Only LEGAL and ETHICAL instructions
+Unrealistic targets, no fear of punishment, and a code of ethics that nobody knows. What are these three? || Unrealistic targets · no fear · unknown code → ? || 6
+The causes of bad behaviour. || CAUSES of unethical behaviour
+And if it has happened. Do we treat all lapses alike? || All lapses alike? || 4
+No. We sort them by how serious they are. || SORT by severity
+Where does an ordinary visitor first notice a bank's ethical culture? || Visible sign of an ethical bank? || 6
+At the front desk. Polite, to everybody. || FRONT DESK: respectful to ALL
+## The open screen
+The last stop is the server room. Whose data are on our screens? || Customer data belong to? || 4
+The customers'. The bank keeps the list, but the data belong to the customers. Without their consent nothing goes out. || CUSTOMER · no sharing without CONSENT
+Which retired judge started the work on our data law? || Data protection committee 2017? || 5
+Justice Srikrishna. The Act came in twenty twenty-three. || SRIKRISHNA → DPDP ACT 2023
+For how many years does a patent last, and from which day? || Patent: years? from? || 6
+Twenty, from the day of the filing. || 20 YEARS from FILING
+And the pattern of a sari, in which branch is that? || Industrial design: branch? || 5
+Industrial property. || INDUSTRIAL PROPERTY
+Who in the bank needs lessons in ethics and in the safety of data? || Training for? || 4
+Everybody. || ALL employees
+## The shutter
+It is half past five. Ashwini has filled eleven pages. She asks if it is hard. || End of the first day
+Gowri says, the money you learn in a year. The law you can look up. And the rest you already know when you walk in. You just must not forget it here. || M: centre "DR: the good banker" · "Values, ethics, norms, beliefs · dignity · trusteeship · Kohlberg 3" · "Code of ethics, code of conduct · Uday Kotak 2017" · "Enron, 2008, Satyam · whistleblower: RBI, CVC" · "Dilemma ≠ temptation · ends, rule, care · 4P · sunlight test" · "Insider trading SEBI · disclose + recuse · AS 18 · Internal Committee 10" · "Legal and ethical orders only · sort lapses" · "Consent · DPDP 2023 · patent 20 years"
+And you? You came in on a Monday, as a visitor, and you sat down next to Keerthana. Since then you have counted, judged, checked, and sometimes you were wrong. That was the best part. || The whole paper: Modules A, B, C, D
+Before the paper, do one thing. Do not read everything again. Take the four revision classes, answer aloud, and revise only the parts where you went silent. || Before the exam: AR, BR, CR, DR aloud → repair only the weak parts
+Halamma has washed your cup, and she puts it on the shelf with the others. It has a place there now. || Good luck

@@ -1,0 +1,104 @@
+# C08b · "Please Press One" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C08 (artificial intelligence, chatbots, robots, blockchain, cloud, wearables)
+- Syllabus: C6.4, C6.5 (AI, chatbots, blockchain, cloud computing, smartwatch, robotics).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Puttamma (flour mill). Case: Tawi Commercial Bank, Akhnoor: Shamima, Karnail, Neelima.
+- Greeting / goodbye: fresh for C08b.
+===
+## Opening
+Hello, says the telephone, I am Kaveri, how can I help you? Do not answer yet. Puttamma from the flour mill has held it to your ear, and she wants you to say whether this is a woman or not. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+She has talked with it for ten minutes, about her goat. It was very polite. You were asked who, or what, it is. || Homework: a voice that answers at night → who, or what, is that?
+It is not a woman. It is a chatbot. And behind it there is something larger, that all the papers now write about. || CHATBOT → ARTIFICIAL INTELLIGENCE
+## A voice that never sleeps
+A chatbot is a programme that talks or writes with people, day and night. || CHATBOT: automated conversation, text or voice, 24 × 7
+There are two kinds. The first is simple. Press one for your balance, press two for a lost card. It follows a list. || 1. RULE-BASED: fixed menu, script
+The second kind understands what you mean. You say, my card is gone, or, somebody has stolen it, and it knows that this is the same. || 2. AI-BASED: understands the meaning, learns
+What can it do for us? Tell a balance, block a card, take down a complaint. || Balance · FAQ · block card · complaints
+You know its famous sisters. Siri, Alexa, Cortana. Those are virtual assistants. In some papers the right answer is only called chatbot. || SIRI (Apple) · ALEXA (Amazon) · CORTANA (Microsoft) · Google Now = VIRTUAL ASSISTANTS / chatbots
+Alexa, Siri, PowerPoint, Cortana. Which one is not a chatbot? || Alexa · Siri · PowerPoint · Cortana → not a chatbot? || 5
+PowerPoint. It only makes slides. || PowerPoint
+## What is in its head?
+How can a machine understand Puttamma, with her dialect and her goat? By artificial intelligence, A-I. || AI = ARTIFICIAL INTELLIGENCE
+That means, a computer does things for which one normally needs a mind. It has four abilities, and the paper asks for them. || AI: four main parts
+It learns from examples. If you show it ten thousand false cheques, it finds the next one by itself. Machine learning. || 1. MACHINE LEARNING (deep learning): learns from data
+It understands our language. Natural language processing, N-L-P. || 2. NATURAL LANGUAGE PROCESSING (NLP): understands and answers human language
+It sees, a face, a signature, a dirty note. Computer vision. || 3. COMPUTER VISION
+And it hears. Voice recognition. || 4. SPEECH / VOICE RECOGNITION
+The examiner puts something false between them. Remote learning. That is only a child that goes to school on the screen. || NOT AI: REMOTE LEARNING
+Or cryptocurrency. That works with secret writing, cryptography, and not with intelligence. || NOT AI: CRYPTOCURRENCY · farming methods · plain data storage
+Which of the four does a chatbot need most, so that it understands a sentence? || Understand a sentence → which part? || 5
+Natural language processing. || NLP
+Computer vision, remote learning, machine learning. Which one is not a part of A-I? || Computer vision · remote learning · machine learning → not AI? || 5
+Remote learning. || Remote learning
+## What do banks do with it?
+At three in the morning somebody pays with Puttamma's card in a town where she has never been. A machine sees that this is not like her, and stops it. || FRAUD and money-laundering alerts
+It also helps to decide if a loan should be given. And it guesses in advance which customer is about to leave us. That is predictive analysis. || CREDIT SCORING · predictive analysis (who may leave)
+Should it take the place of all of us, asks our clerk Thimmaiah? In the paper that is always the wrong answer. || Aims of AI: do dull, repeated work · better service ✓ · REPLACE human intelligence ✗
+But you must watch it. If it refuses a loan, somebody must be able to say why. So RBI set up a committee, and in August twenty twenty-five it wrote a report. FREE-AI. || RBI's FREE-AI COMMITTEE (August 2025): Framework for Responsible and Ethical Enablement of AI
+It has seven basic rules, it calls them sutras. And twenty-six recommendations. || 7 SUTRAS · 26 RECOMMENDATIONS
+Then there are robots. Most of them have no arms at all. || ROBOTICS: two forms
+A programme sits in the back office, and it does the same thing a thousand times. It compares lists, it types in data. That is robotic process automation, R-P-A. || 1. ROBOTIC PROCESS AUTOMATION (RPA): software bots for repeated, rule-based work
+And in a few large branches there is a real one on wheels, that says good morning. || 2. PHYSICAL ROBOTS: greet and guide customers
+Every evening somebody compares two lists of nine thousand lines. Which robot would you take: the one on wheels, or the one without arms? || Compare 9,000 lines daily → which robot? || 5
+The one without arms, R-P-A. || RPA
+## A notebook that everybody has
+Puttamma lends flour to eleven neighbours. She writes it into her notebook, and there are quarrels, because only she has the notebook. || One ledger, one owner → distrust
+Now imagine that all twelve of them have the same notebook. If one writes something, it appears in all of them. And nobody can tear out a page, because the other eleven would see it. || All have the same ledger, nobody can change it secretly
+That is a blockchain. The pages are called blocks, and each one is chained to the page before it. || BLOCKCHAIN: blocks of records, each linked to the one before
+Once something is written, it stays. It is immutable. || IMMUTABLE: cannot be changed later, only added to
+Everybody can check it. And no central authority is needed in the middle. || TRANSPARENT · PEER-TO-PEER, no central authority
+Such a shared notebook has a larger name, distributed ledger technology. Every blockchain is one. But not every one is a blockchain. || DLT = DISTRIBUTED LEDGER TECHNOLOGY: every blockchain is DLT, not every DLT is a blockchain
+Bitcoin runs on an open, permissionless chain where anybody may write. A bank would never do that. It uses a permissioned chain, where a member must first be let in. || PERMISSIONLESS: open to all (bitcoin) · PERMISSIONED: entry only with approval → for BANKS
+What is it good for? A letter of credit, for example. Buyer, seller and both banks look at the same page. || Use: trade finance (LC), cross-border payments, shared KYC
+A seller changes an old entry in such a chain secretly, at night. Will it work? || Secret change of an old block? || 5
+No. The others would notice it. || Immutable
+Five banks share one, and nobody else can come in. Is it permissioned, or permissionless? || Five banks only → ? || 5
+Permissioned. || Permissioned
+## A computer that you rent
+Our computer room needs a new cooling system, costing forty lakh. Our manager Gowri asks, why do we not rent? || Rent instead of buy
+That is what the cloud is. The computers of somebody else, to which you go through the internet. You pay for what you use. || CLOUD COMPUTING: rented computers over the internet
+You can rent in three ways. Think of a house. The empty house, with walls and electricity: that is infrastructure as a service, or I-a-a-S. || IaaS = INFRASTRUCTURE AS A SERVICE: servers, storage, network
+The house with a kitchen, in which your people cook. Platform as a service. || PaaS = PLATFORM AS A SERVICE: tools to build programmes
+And the restaurant. You sit down and eat. Software as a service. Your e-mail is like that. || SaaS = SOFTWARE AS A SERVICE: ready to use
+And who may live there? Everybody, that is the public cloud. Only we, the private one. Several banks together, the community cloud. Or a mixture, the hybrid. || PUBLIC · PRIVATE · COMMUNITY · HYBRID
+But then our customers' data lies in somebody else's house. So of all these new things, the cloud needs the most care for data security. || CLOUD: greatest focus on DATA SECURITY
+And if something is stolen there, the bank cannot say, that was not us. Both must look after it. || SHARED RESPONSIBILITY: bank + cloud provider
+A bank rents a finished programme for salaries, and it only logs in. Which of the three is that? || Ready programme, just log in → ? || 5
+Software as a service. || SaaS
+## A bank on the wrist
+Puttamma's son pays for his petrol with his watch. He holds it to the machine, and it says beep. || SMARTWATCH
+That is wearable technology, things with a computer that you wear. || WEARABLE TECHNOLOGY
+Watches, a pair of glasses like Google Glass, a badge on the chest. They are all wearables. || SMARTWATCH · GOOGLE GLASS · COMMBADGE: all wearables
+Mostly people use such a watch for their health, steps and pulse. For paying it uses near field communication, and it stores a token instead of the card number. You know both. || Main use: HEALTH and FITNESS · payment: NFC + TOKEN
+Google Glass, a smartwatch, a wall clock. Which one is not a wearable? || Google Glass · smartwatch · wall clock → not wearable? || 4
+The wall clock. || Wall clock
+## Akhnoor, Tawi Commercial Bank
+Now some practice. Put the phone down, Kaveri will wait. In Akhnoor, near the old fort, Shamima of Tawi Commercial Bank has to choose machines for the coming year. || Case: Tawi Commercial Bank, Akhnoor · Shamima
+Four banks want one common list of customers' papers, that none of them can change secretly. What do they need? || Q1. Shared list, no secret change → ? || 6
+A blockchain, a permissioned one. || Permissioned blockchain
+Karnail types the same report each morning, for two hours. What can do it for him? || Q2. Same report daily → ? || 6
+Robotic process automation. || RPA
+Neelima writes to the bank at midnight, my card is gone. It answers at once, and blocks it. Who was that? || Q3. Answer at midnight → ? || 4
+A chatbot. || Chatbot
+And the head office moves the data of all customers to rented computers. What must it think of first? || Q4. Data to the cloud → first concern? || 5
+Data security. || Data security
+## Five questions, the way they come in the paper
+Five from the paper. One. What are Siri and Alexa examples of? || 1. Siri, Alexa = ? || 5
+Virtual assistants, or chatbots. || Virtual assistants / chatbots
+Two. What does N-L-P stand for? || 2. NLP = ? || 5
+Natural language processing. || Natural Language Processing
+Three. Which one does not use A-I: chatbots, cryptocurrency, or predictive analysis? || 3. Does not use AI? || 5
+Cryptocurrency. || Cryptocurrency
+Four. Which technology pays with a watch? || 4. Paying with a watch → ? || 5
+Wearable technology, with near field communication. || Wearable + NFC
+Five. Every blockchain is a distributed ledger. Is every distributed ledger a blockchain? || 5. Every DLT a blockchain? || 5
+No. || No
+## From memory
+Kaveri says goodbye, so let us quickly check three things from memory. One. The four abilities of A-I? || Memory 1: four parts of AI? || 10
+It learns, that is machine learning. It understands language, natural language processing. It sees, computer vision. And it hears, voice recognition. Second. The three service models of the cloud? || Memory 2: three service models? || 8
+Infrastructure, platform, software. And the last one. Which kind of blockchain do banks use? || Memory 3: banks take? || 5
+A permissioned one. || Permissioned
+Puttamma explains it to her goat on the way home. The voice was a machine, and it has learned from people. In the bank another one compares lists, and it has no arms. The notebook that all have cannot lie. And their computers are perhaps not even theirs. But the money is, she says, I have asked. || M: centre "C08b: new machines" · "Chatbot: rule-based or AI · Siri, Alexa, Cortana" · "AI: machine learning, NLP, computer vision, voice · not remote learning, not crypto" · "FREE-AI 2025: 7 sutras, 26 recommendations · RPA: software bots" · "Blockchain: immutable, transparent, peer-to-peer · permissioned for banks · part of DLT" · "Cloud: IaaS, PaaS, SaaS · public, private, community, hybrid · data security" · "Wearables: NFC + token"
+One thing makes her think. The machine knew when she buys, and where, and what. How much does this bank know about me, and may others see it? || Homework: how much data does a bank have, and who may see it?
+At eleven at night the phone rings at Thimmaiah's. It is Kaveri. She wants to know if he was satisfied. || Next: data, and who may open it

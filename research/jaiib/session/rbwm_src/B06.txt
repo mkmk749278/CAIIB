@@ -1,0 +1,105 @@
+# B06 · "The biscuit tin at home" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Savings accounts: why, who may have one, how the interest works, CASA ratio; basic savings account, small account, Jan Dhan account; part of the plan of B06
+- Syllabus: B4.11, B4.12, B4.14 to B4.16 (savings account: features, opening, interest, basic and small accounts).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Yellamma (cleans houses, keeps her money in a tin). Case: Manimala Commercial Bank, Mallappally: Shanthi, Mr Thomas.
+- Greeting / goodbye: fresh for B06.
+===
+## Opening
+A tin full of ten-rupee notes is standing at the cash counter of Bhadra Bank, and they smell of coconut oil. The tin was behind the rice for six years. You can help us count, we are at nine thousand. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+It belongs to Yellamma. She cleans houses in Davanagere, eleven of them, and she has never had a bank account. || Yellamma: six years of savings in a tin
+You still have the other question in your bag, about the account that sleeps for eleven years. Keep it a little longer. First somebody must open one. || Homework waits: first we open an account
+## Why not the tin?
+The tin has cost me nothing, says Yellamma. Why should I give it to you? || Why a bank and not a tin?
+Three reasons, says Rahmath. It is safe. If our bank fails, the deposit insurance still pays up to five lakh. || 1. SAFE: insured up to Rs 5 LAKH
+You can have it whenever you want. || 2. LIQUID: withdraw on demand
+And it grows a little. In the tin, only the smell has grown. || 3. INTEREST
+There is a fourth reason for people like her. Money from the government, for gas or for a daughter, comes only into an account. || Gateway: government benefits (DBT) · UPI · loans
+And why does the bank want her nine thousand rupees? Because small savings stay with us, and cost us little. || For the bank: LOW-COST, STABLE money
+How much of a bank's deposits is such cheap money? We take the current and the savings accounts, and divide them by all deposits. || CASA RATIO = (CURRENT + SAVINGS) ÷ TOTAL DEPOSITS × 100
+Our branch has twenty crore in current accounts, fifty crore in savings, and two hundred crore of deposits in all. What is the CASA ratio? || (20 + 50) ÷ 200 % = ? || 16
+Thirty-five per cent. The higher it is, the cheaper is our money. || 35 % · higher CASA → lower cost, wider margin
+## Who may have one?
+Who may open a savings account? Any person who can make a contract. Eighteen years old, and of sound mind. || Any individual who can make a CONTRACT: 18+, sound mind
+We want a proof of who she is, and a photograph, and the PAN, or a form if she has none. || PROOF of identity and address (OVD) · PHOTOGRAPH · PAN or declaration form
+But not for business. A company, a shop, a government office, a town council, a political party, they get none. || ✗ companies · shops · government departments · municipal bodies · POLITICAL PARTIES
+And a savings account may not go below zero. An overdraft is for the current account. || Regular savings account: generally NO OVERDRAFT
+Yellamma's neighbours have a self-help group, twelve women who save together. May they have one? Yes. For the opening we check only the office bearers. || SELF-HELP GROUP ✓ · KYC of the OFFICE BEARERS is enough to open
+The remaining members we check when the group gets a loan. || KYC of all members: when a loan is given
+A trading company wants a savings account, because of the interest. What do you answer? || Trading company: savings account? || 5
+No. For business there is the current account. || No
+## Who sets the rate?
+How much do I get, asks Yellamma? Earlier, RBI told each bank the rate. That ended in twenty eleven. || Rate fixed by RBI? Not since OCTOBER 2011
+Today each bank fixes it itself, and its board must approve the policy. || EACH BANK decides, by a policy approved by its BOARD
+There is one condition for it. Up to one lakh rupees, the bank must pay everybody the same. || Up to Rs 1 LAKH: UNIFORM rate for all
+So nobody with ten thousand can be treated worse than somebody with ninety thousand. || 10,000 and 90,000: same rate
+Above one lakh, the rates may be different. || Above Rs 1 lakh: DIFFERENT rates allowed
+The daily balance at the end of each evening counts. Even if the money was there for only four days, those four days earn interest. || Calculated on the DAILY balance (end of day)
+And it is paid out every three months, or more often. No longer every six. || Credited QUARTERLY or at shorter intervals
+Even if the police have frozen an account, the interest goes on. || FROZEN account: interest continues
+A bank pays two and a half per cent up to fifty thousand rupees, and three per cent from there up to one lakh. Is that allowed? || 2.5 % up to Rs 50,000 · 3 % up to Rs 1 lakh → allowed? || 7
+No. Up to one lakh there may be only one rate. || Uniform up to Rs 1 lakh
+And if the balance falls too low? Before the bank takes a penalty, it must warn her one month before. And the penalty may never push the account below zero. || MINIMUM BALANCE: 1 MONTH'S notice before a penalty · never below zero
+## An account that asks for nothing
+I cannot promise you a minimum balance, says Yellamma. Then this one is for you, says Rahmath. The basic savings bank deposit account. || BASIC SAVINGS BANK DEPOSIT ACCOUNT (BSBDA)
+It came in August twenty twelve, and took the place of the no-frills account. This account has been asked twenty-six times. || Since AUGUST 2012 · replaced the "NO-FRILLS" account · asked 26 times
+Its main feature is zero minimum balance. She may keep zero rupees in it. || ZERO minimum balance
+She can put in cash as often as she likes, free. She can take out four times a month, free. || Deposits: free, no limit · WITHDRAWALS: at least 4 a month FREE
+Payments by phone do not count among these four. || UPI, NEFT, RTGS, card at shops: NOT counted
+And she gets a debit card with no yearly fee, and at least twenty-five cheque leaves a year. || DEBIT CARD free, no annual fee · 25 CHEQUE LEAVES a year free (since April 2026)
+But only one such account, in all of India. Not one in each bank. || Only ONE BSBD account across ALL banks
+If she already has a savings account in the same bank, she must close it within thirty days. || Other savings account in the same bank: close within 30 DAYS
+Or she turns the old one into a basic one. For that the bank has seven days. || CONVERSION of an existing account: within 7 DAYS
+In one month she takes cash three times at the machine, and pays eleven times by U-P-I. Has she used up her four free withdrawals? || 3 × ATM + 11 × UPI → four free withdrawals used up? || 8
+No, only three. The payments by phone do not count. || UPI does not count
+## The smallest door
+Yellamma has no paper at all. No Aadhaar, no voter card. Her house burnt down once. || No document at all
+Even for that there is a door, a narrow one. She signs in front of an officer, or puts her thumb, and gives a photograph. || SMALL ACCOUNT: self-attested PHOTOGRAPH + signature or thumb, before a bank officer
+This is called a small account. And because we know so little about her, it has three limits. These are asked again and again. || Three limits
+The balance may never be more than fifty thousand rupees. || BALANCE at any time: Rs 50,000
+In one month, not more than ten thousand may go out. || OUT in a month: Rs 10,000
+And in one year, not more than one lakh may come in. || IN during a year: Rs 1,00,000
+Fifty thousand balance, ten thousand out a month, and one lakh in a year. Money from the government is not counted in the balance. || 50 · 10 · 100 (thousand) · government benefits not counted
+And from abroad nothing may come into it. || FOREIGN remittance ✗
+It lives for twelve months. If in this time she shows us that she has applied for a proper document, it lives for another twelve. || Valid 12 MONTHS + 12 MORE with proof that she applied for an OVD
+Always count from the day of opening. This is a favourite. An account was opened in March twenty twenty-four. In February she showed that she had applied, and after that nothing more came. Until when does it live? || Opened March 2024, proof of application February 2025 → lives until? || 12
+Until March twenty twenty-six. Twelve and twelve, from the opening, and not from the day of the application. || 24 months from the OPENING → March 2026
+A man has a small account with forty-six thousand in it. His brother in Oman wants to send him three thousand. How many reasons are there to say no? || Balance Rs 46,000 · Rs 3,000 from Oman → any reason to refuse? || 9
+One. Forty-nine thousand would be within the limit, but money from abroad is not allowed. || Foreign remittance not allowed
+## The account of the Prime Minister's scheme
+There is also a third option, which her daughter already has: Pradhan Mantri Jan Dhan Yojana, the scheme that brings everybody into a bank. || PRADHAN MANTRI JAN DHAN YOJANA (PMJDY)
+No minimum balance here either. And a RuPay card, with an accident insurance of two lakh in it. || ZERO balance · RUPAY card · ACCIDENT cover Rs 2 LAKH (accounts opened after 28 Aug 2018)
+And here is the exception. This savings account may go below zero, by up to ten thousand rupees. || OVERDRAFT up to Rs 10,000 (old: Rs 5,000)
+For people from eighteen to sixty-five. || Age 18 to 65
+Three features: no minimum balance, no document, or an overdraft of ten thousand. Which of the three is special to the small account? || No minimum balance · no document · overdraft Rs 10,000: which is special for the SMALL account? || 7
+No document. || Without an officially valid document
+## Mallappally, Manimala Commercial Bank
+Now some practice. Another tin, another village. In Mallappally, Shanthi opens accounts for Manimala Commercial Bank. || Case: Manimala Commercial Bank, Mallappally · Shanthi
+A day labourer has a small account. This month he has taken out eight thousand. Now he needs three thousand more. Can he get it? || Q1. Small account: Rs 8,000 out, wants Rs 3,000 more → ? || 8
+No. Only two thousand more this month. || Limit Rs 10,000 a month
+A widow has a basic account in another bank, and wants a second one with Shanthi. What does she tell her? || Q2. Second BSBD account in another bank → ? || 6
+Only one in all of India. || One across all banks
+Mr Thomas, the manager, wants to charge a hundred and fifty rupees a year for the card of a basic account. May he? || Q3. Card fee for a BSBD account → ? || 5
+No. The card is free. || Free
+And he asks who has to agree if his bank wants to raise the savings rate. RBI, says the clerk. Who is it really? || Q4. Who decides the savings rate? || 6
+The bank itself, by the policy of its board. || The bank's Board-approved policy
+## Five questions, the way they come in the paper
+Five from the paper. One. What is the maximum balance allowed in a small account? || 1. Small account: maximum balance? || 5
+Fifty thousand. || Rs 50,000
+Two. What did the basic savings account replace? || 2. BSBDA replaced? || 5
+The no-frills account. || No-frills account
+Three. On what basis is savings interest calculated? || 3. Interest calculated on? || 5
+On the daily balance. || Daily product
+Four. Up to what balance must the rate be uniform? || 4. Uniform rate up to? || 5
+One lakh. || Rs 1 lakh
+Five. How high can the overdraft in a Jan Dhan account be? || 5. PMJDY overdraft? || 5
+Ten thousand rupees. || Rs 10,000
+## From memory
+The tin is empty, so let us check three things from memory. One. How many free withdrawals a month does a basic account give at least? || Memory 1: BSBDA free withdrawals? || 5
+Four. Two. A small account is opened, and no proof of any application comes. After how many months does it end? || Memory 2: small account without proof ends after? || 6
+Twelve. And the last one. Name two bodies that may not have a savings account. || Memory 3: two that may NOT have one? || 8
+A company, a government department, a town council, a political party. Any two. || Companies · government · municipal bodies · parties
+Yellamma gets her card. She looks at it from both sides, and puts it into the empty tin. Behind the rice, she says, nobody looks there. || M: centre "B06: savings" · "Safe, liquid, interest · CASA ratio" · "Not for: business, government, parties" · "Bank's board sets the rate · uniform to Rs 1 lakh · daily balance · quarterly" · "BSBDA: zero balance, 4 withdrawals, card free, one in India" · "Small: 50,000 / 10,000 a month / 1 lakh a year · 12 + 12 months · no foreign money" · "PMJDY: RuPay, 2 lakh accident, OD 10,000"
+Her daughter is eleven. May this child have an account that she runs by herself, without her mother? Think about it on your way home. || Homework: a child of eleven: an account of her own?
+Lokesh, our cashier, has washed his hands three times. They still smell of coconut. || Next: children and other special customers

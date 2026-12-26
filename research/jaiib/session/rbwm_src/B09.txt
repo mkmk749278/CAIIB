@@ -1,0 +1,94 @@
+# B09 · "The red car" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Car loans: on-road price, margin, hypothecation, insurance, time, no pause, new and used, dealers, with sums; personal loans: unsecured, rate, paying out; part of the plan of B09
+- Syllabus: B5.5, B5.6 (auto loans; personal loans).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Kavya (nurse, wants a car), Mahadeva (needs money for a wedding). Case: Manimuthar Commercial Bank, Ambasamudram: Kumaran, Mrs Devaki.
+- Greeting / goodbye: fresh for B09.
+===
+## Opening
+In front of Bhadra Bank stands a red car with a ribbon on the roof, and the whole staff has suddenly something to do at the window. Get in at the back, but take your shoes off. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+It is a test car. Kavya, the nurse, wants to buy one like it. And next to her sits Mahadeva, who needs money for his daughter's wedding. || Kavya: a car · Mahadeva: a wedding
+You thought about it on your way. A car, a college, a wedding. For which of them can the bank see the thing before it pays? || Homework: for which can the bank see the thing?
+Only for the car. So we start with it. || Only the car
+## What does a car really cost?
+On the sign is written, seven lakh fifty thousand. That is the price in the shop, ex-showroom. || EX-SHOWROOM price: Rs 7,50,000
+But with that she cannot drive out yet. There is the road tax, thirty thousand. And the insurance, twenty thousand. || + ROAD TAX 30,000 + INSURANCE 20,000
+How much is it all together, until the car is on the road? || 7,50,000 + 30,000 + 20,000 = ? || 10
+Eight lakh. This is the on-road price, and we calculate with it. || ON-ROAD PRICE = Rs 8,00,000
+For a new car, the bank gives from seventy-five to ninety per cent of it. The rest is her margin. || NEW car: loan 75 to 90 % · MARGIN 10 to 25 %
+Our bank wants a margin of fifteen per cent. So how much can Kavya borrow? || 85 % of 8,00,000 = ? || 14
+Six lakh eighty thousand. || Rs 6,80,000
+And if she had asked only for five lakh? Then she gets five. Never more than she asks, never more than the rule. || Loan = the LOWER of request and eligibility
+In the table it says, for each lakh over five years, she pays about two thousand one hundred a month. How much is that for six lakh eighty thousand? || 6.8 × 2,100 = ? || 16
+Fourteen thousand two hundred and eighty rupees. || EMI = Rs 14,280
+Chethan, our sales officer, asks, does she earn enough? She earns thirty-five thousand a month. By our rule, half of it may go into instalments. || Salary 35,000 · up to 50 % for EMIs
+So how much could she pay each month at the most, if she has no other loan? || 35,000 × 50 % = ? || 9
+Seventeen thousand five hundred. Fourteen thousand fits. || 17,500 > 14,280 ✓
+## Whose car is it?
+Now the big question. Kavya drives, and we paid most of it. Whose car is it? || Whose car?
+It is hers. She owns it, and she has it. But we have a right to it, if she does not pay. That is hypothecation. || HYPOTHECATION: OWNERSHIP and POSSESSION with the borrower · bank has a CHARGE
+Not a pledge, or the car would have to stay parked in our custody. Not a mortgage either, that is for land and houses. || Not pledge · not mortgage
+So that nobody buys it from her without knowing, our right is written into the registration book of the car. || Bank's charge noted in the REGISTRATION CERTIFICATE (RC) at the RTO
+And the car must have comprehensive insurance, with our bank's name noted in the policy. If it burns, the money comes to us first. || COMPREHENSIVE INSURANCE with the bank's clause: compulsory
+A man bought a scooter with our loan, and sells it to his cousin, without a word. Where could the cousin have seen that the bank has a right to it? || Where does the buyer see the bank's right? || 7
+In the registration book. || RC book
+## When does she begin to pay?
+With the house, there was a pause of many months. With a car? None. She drives home, and next month she pays. || MORATORIUM for a car loan: NONE · EMI starts next month
+This was asked twenty-one times. No other question in this unit comes so often. || Asked 21 times
+Why no pause? The house must first be built. The car is already here, and it gets older every day. || Why: the car is there and loses value
+For how long? From three to seven years. || TIME: 3 to 7 YEARS
+Never longer. After seven years there is not much left of the car. || Maximum 7 years
+A loan for a house in construction, for a college, and for a car. For which one does the first full instalment come at once? || House in construction · college · car: which EMI starts at once? || 6
+For the car. || Car: nil moratorium
+## New or used?
+Behind the red car stands a grey one, eight years old. The dealer lifts his eyebrows. Half the price, he says. || A used car
+We finance used cars too, but more carefully. The margin is larger, about twenty-five to thirty per cent. || USED car: MARGIN about 25 to 30 %
+The rate is higher, and the time is shorter, three to five years. || Higher RATE · shorter TIME, 3 to 5 years
+Because nobody knows what the grey one has been through. || More risk
+In the exam paper, you see three statements. New cars need a margin of thirty per cent. Used ones need fifty. The security is hypothecation. Which one is right? || New: 30 % · used: 50 % · hypothecation: which is RIGHT? || 9
+Only the third. || Hypothecation
+Why is the dealer so friendly with us? Because we have an agreement. He sends us buyers, and we decide quickly. || TIE-UP with DEALERS: customers at the point of sale, quick decisions
+But we check for ourselves, whatever he says. And we want the bill of the car from an authorised dealer. || Own appraisal · invoice from an AUTHORISED dealer
+If the rate is floating, it is linked to an external benchmark, like a home loan, and closing it early is free. || FLOATING: external benchmark · no prepayment charge for individuals
+## Now to the wedding
+The car drives away, and Mahadeva remains. Three lakh for the wedding, he says. || Mahadeva: Rs 3 lakh for a wedding
+Here there is no asset to take as security; it is an unsecured personal loan. || PERSONAL LOAN: for any purpose, generally UNSECURED
+So we look at him alone. Does he earn regularly? How much does he already pay? And what does his credit score say? || Looks at: stable INCOME · repayment CAPACITY · CREDIT SCORE
+The rate is higher, and the time is short, from one to five years. || Higher RATE · 1 to 5 YEARS
+And how does he get the money? If it is for a thing, for example a fridge, we pay the shop directly. || Paid to the SUPPLIER where possible (e.g. a fridge)
+For a wedding there is no single shop. So it goes into his account. || Otherwise into the borrower's ACCOUNT
+Suppose an exam statement says a personal loan is always paid into the borrower's account. What is wrong with it? || "ALWAYS into the borrower's account" → ? || 6
+The word always. If it is possible, the bank pays the seller directly. || Supplier directly, where feasible
+Every three months he gets a statement, how much was interest, how much was loan, and what is still to come. || QUARTERLY STATEMENT: principal, interest, EMIs left, annual rate
+Two people with the same salary want three lakh. One for a car, and one for a holiday. Who gets the higher rate? || Same salary: car · holiday → who pays the higher rate? || 5
+The one with the holiday. || Unsecured → higher rate
+## Ambasamudram, Manimuthar Commercial Bank
+Now some practice. Another ribbon, another roof. In Ambasamudram, Kumaran calculates car loans for Manimuthar Commercial Bank. || Case: Manimuthar Commercial Bank, Ambasamudram · Kumaran
+A car costs five lakh forty thousand in the shop. Road tax and insurance are sixty thousand together. The margin is ten per cent. How large is the loan? || Q1. (5,40,000 + 60,000) × 90 % = ? || 20
+Five lakh forty thousand. Ninety per cent of six lakh. || Rs 5,40,000
+The buyer asks for a three-month moratorium before the first instalment, like his brother got for his house. What does Kumaran say? || Q2. Three months' pause for a car → ? || 6
+There is no moratorium for a car loan. || Nil
+Mrs Devaki, the manager, wants to keep the car keys in the safe until all is paid. What would that be, instead of a hypothecation? || Q3. Bank keeps the car → which right would that be? || 7
+A pledge. || Pledge (possession with the bank)
+And the buyer has only third-party insurance, covering damage to others. Is that enough? || Q4. Only third-party insurance → enough? || 6
+No. The car itself must be insured, fully, with the bank's name. || Comprehensive insurance
+## Five questions, the way they come in the paper
+Five from the paper. One. What is the moratorium of a car loan? || 1. Car loan: moratorium? || 5
+None. || Nil
+Two. What is the longest time for a loan on a four-wheeler, usually? || 2. Car loan: longest time? || 5
+Seven years. || 7 years
+Three. How is a car loan secured? || 3. Security of a car loan? || 5
+By hypothecation. || Hypothecation
+Four. New or used car, which one gets the lower rate? || 4. Lower rate: new or used? || 5
+The new one. || New
+Five. Is a personal loan generally secured or unsecured? || 5. Personal loan: secured or unsecured? || 5
+Unsecured. || Unsecured
+## From memory
+The ribbon lies on the floor, so let us check three things from memory. One. Which three amounts make the on-road price? || Memory 1: on-road price = ? || 9
+The shop price, the road tax, and the insurance. Two. Who has the car during the loan, the borrower or the bank? || Memory 2: possession? || 5
+The borrower. And the last one. Why does a bank work with car dealers? || Memory 3: why dealers? || 7
+It meets the buyers at the moment when they buy. || Point of sale
+In the evening Kavya drives past the bank and sounds the horn. It is louder than she thought, and she waves, a little red in the face, like the car. || M: centre "B09: car and personal loan" · "On-road = shop price + road tax + insurance" · "New: 75-90 %, up to 7 years · used: margin 25-30 %, 3-5 years, higher rate" · "Hypothecation: owner and possession = borrower · RC book · full insurance" · "Moratorium: NONE" · "Personal loan: unsecured, 1-5 years, higher rate · supplier directly where possible"
+A girl from the village has got a place in a medical college. The fees are eleven lakh, and her father breaks stones. What could the bank take as security from him? || Homework: a stone breaker's daughter, Rs 11 lakh of fees: what security?
+Lokesh, our cashier, has found the ribbon. He has tied it around the cash box. || Next: education loans

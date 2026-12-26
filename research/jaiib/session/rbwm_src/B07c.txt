@@ -1,0 +1,106 @@
+# B07c · "Ten rupees out of a hundred" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Tax deducted at source on deposit interest: limits, 10 and 20 per cent, the declaration (old 15G and 15H, now Form 121), certificate, when the bank pays the tax office; part of the plan of B07
+- Syllabus: B4.28, B4.29 (Form 15G / 15H; deposit of TDS by banks).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Income-tax Act, 2025, in force since 1 April 2026.
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Parvathi (61), Dr Joshi (45), Subbamma (81). Case: Neyyar Commercial Bank, Neyyattinkara: Geetha, Mr Stephen.
+- Greeting / goodbye: fresh for B07c.
+===
+## Opening
+Three customers are waving three statements at Bhadra Bank, and all of them are saying the same sentence. My interest is wrong. Take one of the papers and read the last line with me. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+T-D-S, it says there. And behind it an amount with a minus. || TDS, with a minus
+At the end of our last class you heard of Parvathi's case. She is sixty-one, with ninety thousand rupees of interest in this year. Does the bank take tax away from it? || Homework: 61 years, Rs 90,000 of interest: TDS?
+On her statement there is no minus, but on Doctor Joshi's statement there is one. He had only sixty thousand. That is not fair, he says. || Parvathi: nothing · Dr Joshi: minus
+## Take it before he spends it
+The government knows people. If they have money in their hand first, and must pay the tax later, some forget it. || People forget
+So it takes a part at the place where the money comes from. We are the source, and we take it before we pay. Tax deducted at source. || TAX DEDUCTED AT SOURCE (TDS): the payer deducts, then pays
+It is not an extra tax. It is an advance. We hand it to the government, in the name of the customer. || An ADVANCE on his tax, credited to him
+And this rule applies to everyone, individuals, families, firms, and companies. In one exam question, an option said it applies only to individuals, and that was wrong. || For individuals, HUF, firms, companies · "only individuals" ✗
+A bank deducts four thousand rupees from the interest of a shopkeeper. To whom do these four thousand belong in the end, to the bank? || TDS Rs 4,000: does it belong to the bank? || 5
+No. It goes to the government, and counts for the shopkeeper's own tax. || Government, credited to the customer
+## From which amount on?
+We do not do it for every small sum. There is a line for the interest of one year. || LIMIT for the interest of one YEAR
+For people below sixty, the line is fifty thousand rupees. || Below 60: Rs 50,000
+For senior citizens, one lakh. || SENIOR CITIZENS (60 and above): Rs 1,00,000
+Old books have forty thousand and fifty thousand. That is over. || Old: Rs 40,000 / 50,000 ✗
+All deposits in this bank are added up, the fixed and the recurring. || Fixed + recurring deposits together
+Savings interest does not count here. || Interest on SAVINGS: not included
+Now you understand the two. Parvathi, sixty-one, ninety thousand. Is that above her line? || Age 61: Rs 90,000 → above the line? || 6
+No. Her line is one lakh. So nothing is taken. || Below Rs 1 lakh → no TDS
+And Doctor Joshi, forty-five, sixty thousand? He is above fifty. So we must. || Age 45: Rs 60,000 → above Rs 50,000 → TDS
+## Ten or twenty
+How much do we take? Ten per cent. And not of the part above the line, but of all the interest. || RATE: 10 % of the WHOLE interest
+Doctor Joshi has sixty thousand rupees of interest. How much do we deduct? || 60,000 × 10 % = ? || 9
+Six thousand rupees. || Rs 6,000
+He looks at his paper. There it says twelve thousand. Why? || But the paper says 12,000
+Because he never gave us his PAN. Without this number, it is twenty per cent. This has been asked fourteen times. And a customer who says in writing that he will give neither the PAN nor the form in its place, loses his account in the end. || NO PAN → 20 % (asked 14 times) · refuses PAN and Form 60 in writing → account is closed
+He turns red, and takes the card out of his wallet. It had been behind a photograph for two years. || PAN card, found
+A teacher of fifty has eighty thousand of interest, with PAN. A trader of sixty-five has one lakh twenty thousand, without PAN. How much is deducted from each? || Age 50: 80,000 with PAN · age 65: 1,20,000 without PAN → TDS? || 20
+Eight thousand from the teacher. Twenty-four thousand from the trader. || 10 % = 8,000 · 20 % = 24,000
+Suppose an exam statement says senior citizens never have any tax deducted. True? || "Senior citizens: never TDS" → true? || 5
+No. Above one lakh they do. || False
+## But I do not have to pay any tax!
+Now comes the third one, Subbamma. She is eighty-one. Her deposits brought four lakh eighty thousand, and she lives on that alone. || Subbamma, 81: interest Rs 4.8 lakh, no other income
+You have taken forty-eight thousand from me, she says. My grandson says, I owe the government nothing. || "I owe nothing"
+He is right. In the old system of tax, a person above eighty pays nothing up to five lakh. || Age 80 and above (old tax regime): no tax up to Rs 5 LAKH
+But how should the bank know this? She must tell us, in writing, my tax for this year will be zero. A declaration. || SELF-DECLARATION: "my tax for this year is NIL"
+Till March twenty twenty-six there were two forms for it. Fifteen G for people below sixty, and fifteen H for senior citizens. || Till 31 March 2026: FORM 15G (below 60) · FORM 15H (60 and above)
+Since April twenty twenty-six there is one form for all. Form one hundred and twenty-one. || Since 1 APRIL 2026: one form for all, FORM 121
+In the exam both can come. So look whether the question speaks of the old law or the new one. || Old law: 15G / 15H · new Income-tax Act, 2025: Form 121
+And without a valid PAN, the form is worth nothing. || Not valid without PAN
+A clerk of fifty-five earns well, and does not like the deduction. Can he simply sign this declaration? || Good income, dislikes TDS → may he declare? || 6
+No. Only somebody whose tax for the year is really zero. || Only if the tax is NIL
+Two brothers have no taxable income. One is fifty-eight, and the other sixty-two. Which form would each have used by the old law? || Old law: age 58 · age 62 → which forms? || 9
+Fifteen G for the younger, fifteen H for the older. || 15G · 15H
+And today? || Today? || 4
+Both the same, Form one hundred and twenty-one. || Form 121
+We send a copy of these forms to the tax office, by the seventh of the next month. || Bank sends the declarations on by the 7TH of the next month
+## A paper that proves it
+Doctor Joshi asks, and how do I show that you have already taken it? We give him a certificate. || TDS CERTIFICATE
+For salaries, it is Form sixteen, from the employer. For interest it is Form sixteen A, from the bank, every quarter. || SALARY: FORM 16 (employer, yearly) · INTEREST: FORM 16A (bank, quarterly)
+By the new rules, sixteen A is now called Form one hundred and thirty-one. || New name of 16A since April 2026: FORM 131
+And he can look at it himself, in his tax account at the government. There, all that was deducted is listed. In old books it is Form twenty-six A-S. || FORM 26AS: list of all tax deducted
+A nurse gets a certificate from her hospital, and one from her bank. Which one is Form sixteen, and which is sixteen A? || Hospital (salary) · bank (interest) → which form? || 8
+From the hospital sixteen, from the bank sixteen A. || Salary 16 · interest 16A
+## The bank must be on time too
+And what do we do with the money that we have taken? We may not keep it. By the seventh of the next month, it must be with the government. || BANK pays the government by the 7TH of the next month
+Only what we take in March has more time. Until the thirtieth of April. || Deducted in MARCH: by 30 APRIL
+If we are late, we pay from our own pocket. One and a half per cent for every month. Even if it is only one day of a month, the whole month counts. || LATE payment: 1.5 % a MONTH, part of a month = full month
+And if we forgot to deduct at all? Then it is one per cent a month. || Not deducted at all: 1 % a month
+A bank deducted one lakh in June, and paid it late, stretching into the third month. How much interest must it pay? || Rs 1,00,000 × 1.5 % × 3 = ? || 14
+Four thousand five hundred rupees. || Rs 4,500
+## Something else is not interest
+At the end a man comes in, whose shop has burnt. The insurance has paid him nine lakh. He is afraid. Will you take tax from this too? || Fire insurance pays Rs 9 lakh
+No. That is not interest. It only replaces what the fire has taken. || Claim money ≠ interest
+For the commission of an insurance agent, there is a line of its own, twenty thousand a year. || INSURANCE COMMISSION: separate TDS rule, limit Rs 20,000 a year
+Fixed deposit interest, a fire claim, recurring deposit interest. From which of these does the bank not deduct tax as interest? || FD interest · fire claim · RD interest: not under this TDS? || 6
+The fire claim. || Fire claim
+## Neyyattinkara, Neyyar Commercial Bank
+Now some practice. Three more papers with a minus. In Neyyattinkara, Geetha explains statements for Neyyar Commercial Bank. || Case: Neyyar Commercial Bank, Neyyattinkara · Geetha
+A captain of fifty-nine has forty-eight thousand from a fixed deposit, and seven thousand from a recurring one. Is tax deducted? || Q1. Age 59: FD 48,000 + RD 7,000 → TDS? || 11
+Yes. Together it is fifty-five thousand, above fifty. || 55,000 > 50,000
+He has given his PAN. How much is it? || Q2. 55,000 × 10 % = ? || 9
+Five thousand five hundred. || Rs 5,500
+His mother is seventy, with ninety-nine thousand of interest. Mr Stephen, the manager, wants to deduct ten per cent. Is he right? || Q3. Age 70: Rs 99,000 → TDS? || 6
+No. Below one lakh, nothing. || Below Rs 1 lakh
+And in October a widow without any tax brings an old Form fifteen G. What does Geetha give her? || Q4. October 2026, brings Form 15G → ? || 6
+The new one, Form one hundred and twenty-one. || Form 121
+## Five questions, the way they come in the paper
+Five from the paper. One. Above what yearly interest amount is tax deducted for a person of forty? || 1. Age 40: TDS above? || 5
+Above fifty thousand. || Rs 50,000
+Two. And for a senior citizen? || 2. Senior citizen: above? || 5
+Above one lakh. || Rs 1 lakh
+Three. At what rate, if there is no PAN? || 3. No PAN: rate? || 5
+Twenty per cent. || 20 %
+Four. Which form has taken the place of fifteen G and fifteen H? || 4. 15G and 15H replaced by? || 6
+Form one hundred and twenty-one. || Form 121
+Five. Tax deducted in March. By when must the bank pay it? || 5. March TDS: paid by? || 5
+By the thirtieth of April. || 30 April
+## From memory
+The three papers are folded, so let us check three things from memory. One. Is the ten per cent taken from all the interest, or only from the part above the line? || Memory 1: 10 % of what? || 6
+From all of it. Two. Who signs a declaration that no tax should be deducted? || Memory 2: declaration by whom? || 7
+Somebody whose tax for the year is nil. And the last one. Which certificate does a bank give for tax on interest, by its old name? || Memory 3: certificate for interest, old name? || 6
+Form sixteen A. || Form 16A
+Subbamma signs the form with a steady hand. Then she asks if there is also a form against grandsons who know everything better. Rahmath looks for it for a long time. || M: centre "B07c: TDS on interest" · "Source deducts, credited to the customer" · "Limit a year: Rs 50,000 · senior Rs 1 lakh" · "10 % of all · no PAN 20 %" · "Tax nil → declaration: 15G / 15H, now Form 121, with PAN" · "Certificate 16A (131) · salary 16" · "Bank pays by the 7th, March by 30 April · late 1.5 % a month"
+With that we have finished all the lessons on deposits. Next we go where the money goes. If somebody wants to build a house, how much does he have to bring himself, and how much from us? You know the numbers already. Do you remember all three? || Homework: home loan: 90, 80, 75 per cent: up to which amounts?
+Doctor Joshi puts his PAN card in front of the photograph now. His wife will ask, he says. || Next: home loans

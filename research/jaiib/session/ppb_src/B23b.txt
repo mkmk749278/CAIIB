@@ -1,0 +1,91 @@
+# B23b · "Four Hundred Jars" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B23 (delayed payments, bank finance and support for MSMEs)
+- Syllabus: B18.5 to B18.8 (delayed payments, facilitation council, bank finance, policy support).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagaveni (pickles), Mister Shetty (purchase manager of the big shop). Case: Painganga Commercial Bank, Risod: Vaishali, Rehan, Vandana.
+- Greeting / goodbye: fresh for B23b.
+===
+## Opening
+There is a jar of mango pickle on the counter of Kadamba Bank, and a bill lies under it. You may smell the jar. The bill smells worse. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Four hundred jars went to a big shop in Ballari ten weeks ago. No money has come. You were asked if the shop may take as long as it likes. || Homework: buyer has not paid for ten weeks → is there a limit?
+It may not. And ten weeks is far too long. Today we find out by how many days, and what it will cost them. || Law: MSMED Act, 2006 · DELAYED PAYMENT
+## Fifteen or forty-five
+Gowri asks Nagaveni, did you agree on a date with them, in writing? No, we only talked. || Question 1: is there a WRITTEN date?
+Then the law sets the date. If nothing is agreed in writing, the shop must pay within fifteen days after it has accepted the goods. || NO written date: within 15 DAYS from acceptance
+The day after these fifteen days has a name in the law. It is the appointed day. From there on they are late. || APPOINTED DAY = the day after the 15 days
+And if they never said that they accept, asks Keerthana? If they do not complain in writing within fifteen days, the law treats the goods as accepted. That is deemed acceptance. || DEEMED ACCEPTANCE: no written objection within 15 days of delivery
+Now Thimmaiah calls the shop, on loudspeaker. Mister Shetty, the purchase manager, is very friendly. We pay everybody after ninety days, he says. We can put that in writing. || Buyer: "90 days, in writing"
+He can put it in writing, and it still will not hold. Even with a written agreement, the longest time is forty-five days. || WRITTEN date: at most 45 DAYS from acceptance (Section 15)
+This time to pay is called the credit period. Even by mutual agreement, with two signatures, it stays at forty-five. || Not longer, even by MUTUAL AGREEMENT
+A welder and a factory have agreed in writing on sixty days. A tailor and a hotel have agreed on nothing. In how many days must each of them get the money? || Written 60 days · nothing in writing → pay within? || 9
+The welder in forty-five days, the tailor in fifteen. || 45 · 15 days
+## What the delay costs
+And if I pay after that, asks Mister Shetty? Then you also pay interest. And it is not small. || Late → INTEREST
+Take the Bank Rate of the Reserve Bank, times three. || 3 × BANK RATE (Section 16)
+And every month the interest is added to the debt, and it earns interest again. Compound interest, with monthly rests. || COMPOUND interest, MONTHLY RESTS
+Let us feel it. Say the Bank Rate is six per cent, because that is easy to count. Three times six is eighteen per cent a year. That is one and a half per cent a month. || Bank Rate 6 % (example) × 3 = 18 % a year = 1.5 % a month
+The shop owes one lakh rupees. After one month, how much interest is there? || 1,00,000 × 1.5 % = ? || 8
+One thousand five hundred. In the second month we do not calculate from one lakh, but from one lakh one thousand five hundred. That makes one thousand five hundred and twenty-two rupees and fifty paise. || Month 1: 1,500 · Month 2: 1,01,500 × 1.5 % = 1,522.50
+Mister Shetty is quiet for a moment. Well, he says, at least I can deduct it from my income as a cost. || Buyer: "I deduct it for tax"
+No. This interest may not be deducted for income tax. || This interest is NOT tax-deductible (Section 23)
+The Bank Rate is five and a half per cent. What rate must a late buyer pay? || Bank Rate 5.5 % → rate for the late buyer? || 7
+Sixteen and a half per cent, three times the Bank Rate. || 5.5 × 3 = 16.5 %
+## Whom to call
+And if he still does not pay, asks Nagaveni? I cannot afford a lawyer. You need none. In every State there is a council for this. || Buyer still does not pay
+It is the Micro and Small Enterprises Facilitation Council. || MICRO AND SMALL ENTERPRISES FACILITATION COUNCIL (MSEFC)
+Listen to the name again. Micro and small. Medium is missing. A medium enterprise gets no help from this part of the law. || Protected SUPPLIER: MICRO or SMALL, not medium
+The council tries to bring both together, and if that fails, it decides. It has ninety days for that. || Decision within 90 DAYS of the reference
+And if the shop does not like the decision? It may go to court. But first it must put down three quarters of the money, seventy-five per cent. || Buyer goes to court: first DEPOSIT 75 % of the award
+So nobody goes to court only to win time. || Reason: no playing for time
+The council has given Nagaveni eighty thousand rupees. The shop wants to fight. How much must it deposit first? || Award Rs 80,000 → deposit? || 8
+Sixty thousand. || 75 % = Rs 60,000
+Mister Shetty has heard all this on the loudspeaker. The money will come today, he says. || Paid
+## What the bank does for her
+Now let us look at our own side of the counter. Nagaveni wants a loan for more drums. Every bank loan to a micro, small or medium enterprise counts as priority sector. || ALL bank loans to MSMEs = PRIORITY SECTOR
+And up to twenty lakh rupees we may not ask a micro or small unit for security. || Micro and small: up to Rs 20 LAKH WITHOUT COLLATERAL
+The banks also have a target to grow. Their loans to micro and small enterprises should grow by twenty per cent every year. || Target: credit to micro and small + 20 % A YEAR
+And of all these loans, sixty per cent should reach the micro ones. Otherwise most of the money would go to the larger ones. || Share of MICRO: 60 % of lending to micro and small
+Keerthana opens the list of people who owe Nagaveni money. Those are her debtors. We lend against them too. But the bill for the shop in Ballari was ten weeks old. How old may such a bill be? || DEBTORS (customers who still have to pay) as cover for working capital
+Each bank writes that into its own policy. Often it is ninety days, and at the most one hundred and eighty. Older bills are left out. || Bank's own policy: often 90 days, up to 180 DAYS · older ones excluded
+In old papers the answer is one hundred and eighty days. || Exam answer: 180 days
+Two unpaid bills are in the drawer, one four months old, the other one seven months. If our policy says one hundred and eighty days, which one do we lend against? || 4 months · 7 months · limit 180 days → which? || 6
+The four-month-old bill. || 4 months only
+## When she falls ill, and when she grows
+Even a good unit can have a bad year. Then we do not run to the court at once. For loans up to twenty-five crore there is a framework for revival and rehabilitation. || FRAMEWORK FOR REVIVAL AND REHABILITATION: loan limits up to Rs 25 CRORE
+A committee of the bank looks at the first signs of stress, and says what can be done. The owner may also ask for it. || Committee · early signs (SMA) · owner may apply too
+And if she wants to grow big, she may need a partner, not a loan. For that there is the Self Reliant India Fund. It puts equity, that is share capital, into such firms. || SELF RELIANT INDIA (SRI) FUND: EQUITY for MSMEs
+It is planned for fifty thousand crore rupees. Ten thousand of that comes from the government. || Rs 50,000 CRORE = 10,000 Government + 40,000 private funds
+And something new for the very small ones, since May twenty twenty-six: a credit card for micro enterprises. || CREDIT CARDS FOR MICRO ENTERPRISES: launched 25 May 2026
+And over all this there is a National Board, with the Minister at its head. It must meet at least once in three months. || NATIONAL BOARD FOR MSME: at least once in 3 MONTHS
+A firm needs somebody who buys a share of it. Another one is behind with its loan of three crore. Which one is a case for the revival framework? || Needs a shareholder · behind with a loan of 3 crore → framework? || 7
+The second one. The first one could look at the Self Reliant India Fund. || Stress → revival framework · equity → SRI Fund
+## Risod, Painganga Commercial Bank
+Now the same questions in a town that Nagaveni has never seen. In Risod, Vaishali of Painganga Commercial Bank has a customer who arrives before the shutter is up. || Case: Painganga Commercial Bank, Risod · Vaishali
+Rehan makes bolts, he is micro. A tractor company accepted his bolts on the first of June. Nothing was written down. By which date must it pay? || Q1. Accepted 1 June, nothing written → pay by? || 9
+By the sixteenth of June, fifteen days later. || 1 June + 15 days = 16 June
+The company says, we agreed by phone on sixty days. Does that help it? || Q2. 60 days by phone → valid? || 6
+No. It is not in writing. And even in writing, sixty would be too many. || Not written · more than 45
+The Bank Rate is six and a quarter per cent. At what yearly rate does the debt grow? || Q3. Bank Rate 6.25 % → rate? || 9
+Eighteen and three quarters per cent, compounded every month. || 6.25 × 3 = 18.75 %
+Vandana has a medium enterprise. Her buyer is late as well, and she would like to go to the council. What does Vaishali tell her? || Q4. Supplier is MEDIUM → council? || 6
+That the council is only for micro and small suppliers. || Micro and small only
+## Five questions, the way they come in the paper
+Five from the paper. One. What is the longest credit period that can be agreed with a micro supplier? || 1. Longest agreed period? || 5
+Forty-five days. || 45 days
+Two. The buyer pays late. Is the interest simple interest, or compound interest with monthly rests? || 2. Simple or compound, monthly? || 5
+Compound, with monthly rests. || Compound, monthly rests
+Three. I say two sentences. By mutual agreement the credit period can be longer than forty-five days. And, the interest cannot be deducted from tax. Which one is wrong? || 3. Which is wrong: longer by agreement · not tax-deductible? || 8
+The first one is wrong. No agreement makes it longer. || Never beyond 45 days
+Four. Within how many days must the Facilitation Council decide? || 4. Council decides within? || 5
+Ninety. || 90 days
+Five. Up to which amount does a micro unit get a loan without collateral today? || 5. Without collateral up to? || 5
+Up to twenty lakh rupees. || Rs 20 lakh
+## From memory
+The jar is still sitting on the counter, now tell me three things. One. How many days without a written date, and how many with one? || Memory 1: days? || 6
+Fifteen, and at most forty-five. Second. What must the buyer deposit before he goes to court? || Memory 2: deposit? || 5
+Seventy-five per cent. And the last. How much of the loans to micro and small should go to the micro ones? || Memory 3: micro share? || 5
+Sixty per cent. || 60 %
+Nagaveni explains it to Lalitamma at the door. If I write nothing, they have fifteen days. If I write something, forty-five, and never more. After that it costs them three times the Bank Rate, and the tax office gives them nothing back. If they fight, there is a council, and it is quick. And the bank should give me money for my drums without asking for my house. || M: centre "B23b: paid in time, and a loan" · "No written date 15 days · written max 45 days · appointed day = day after 15" · "Late: 3 × Bank Rate, compound, monthly rests, not tax-deductible" · "Council (micro and small suppliers): 90 days · buyer deposits 75 %" · "Bank: all MSME loans priority sector · Rs 20 lakh without collateral · + 20 % a year · 60 % to micro · debtors up to 180 days" · "Revival framework up to 25 crore · SRI Fund 50,000 crore · National Board every 3 months"
+Still, forty-five days is long when you must buy mangoes tomorrow. Could she sell the bill to somebody today, and get the money at once? || Homework: turn an unpaid bill into cash today → how?
+Thimmaiah wants to move the jar into his drawer. Gowri is quicker. || Next: selling bills, and a guarantee for small loans

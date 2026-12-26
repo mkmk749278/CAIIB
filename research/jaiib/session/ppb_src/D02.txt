@@ -1,0 +1,100 @@
+# D02 · "Three Great Falls" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Trust in banking, Enron, the crisis of 2008, Satyam, whistleblowing
+- Syllabus: D1.6 to D1.11, D4.10, D4.11 (ethics in banking, case studies, whistleblower policy).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Rudrappa (lost his savings in shares). Case: Kallada Commercial Bank, Punalur: Rosily, Shaji, Kuruvila.
+- Greeting / goodbye: fresh for D02.
+===
+## Opening
+Rudrappa has framed it. A share certificate, green and gold, with a lion on it, and it hangs in his living room between two gods. Sit down under it. It cost him the money for his house. || JAIIB Principles & Practices of Banking · Module D · May / June 2027
+The firm was one of the finest in the country. It fell in one week, because its chairman had lied. You were asked which great firms fell like that. || Homework: great firms that fell because of lies → which ones?
+We shall look at three of them. And before that at one question. Why is a lie in a bank even worse? || First: why trust matters most in a bank
+## Why a bank lives from trust
+Rudrappa brings us a hundred rupees. We do not lock them away. We lend most of them to others, for years. || Deposits are lent on, for long terms
+If all people came tomorrow morning, no bank in the world could pay them all at once. They do not come, because they trust us. || No bank can pay everybody on one day
+So a bank is a fiduciary business. It holds something that belongs to others, and people rely on its honesty. || FIDUCIARY BUSINESS: holds the money of others IN TRUST
+If one bank lies, people run to all the others too. That fire is called contagion. || Lost trust → run on banks → CONTAGION
+So ethics does three things for a bank. It helps to decide what is right. It protects the bank's good name. And it keeps dangers away. || ETHICS in banking: right / wrong decisions · REPUTATION · avoids RISKS
+A cloth shop lies, and it loses its customers. A bank lies. Who may suffer besides its own customers? || A bank loses trust → who else is hurt? || 6
+Other banks too, and with them the whole system. || Contagion
+## The first fall: Enron
+America, two thousand and one. A great energy company, Enron, praised by all the newspapers. || ENRON, USA, 2001
+It had terrible debts. But they were not in its books. It had founded small companies, and hidden the debts in them. || Hid DEBT in special companies, OFF the balance sheet
+And it booked profits that were only hopes. || Booked future hopes as profit
+Should not the auditor have seen it? He did. But the same firm, Arthur Andersen, also earned a lot of money from Enron as its adviser. So it was silent. || Auditor ARTHUR ANDERSEN: adviser and auditor at once → CONFLICT
+Both are gone now. After that America made a strict law, the Sarbanes-Oxley Act of two thousand two. || SARBANES-OXLEY ACT, 2002 (SOX)
+Since then, the head of the firm and the head of finance must sign with their own names that the figures are true. || Section 302: CEO and CFO CERTIFY the accounts personally
+Where did Enron hide its debts: in its own books, or in special companies? || Enron's debts hidden in? || 5
+In special companies. || Off-balance-sheet entities
+## The second fall: a whole world
+Two thousand seven, two thousand eight. In America everybody bought houses, because the price of a house always goes up. So people thought. || GLOBAL FINANCIAL CRISIS, 2007-08
+Banks gave loans even to people who could never pay them back. The word for such loans is subprime. || SUBPRIME loans: to people who could not repay
+Why? Because they did not keep the loans. They packed thousands of them into a parcel, and sold the parcel to others. || Loans packed and SOLD on (securitisation), nobody could see inside
+Those who should judge the parcels, the rating agencies, were paid by the sellers. They wrote, very good. || RATING AGENCIES paid by the sellers → conflict
+And the salesmen got a bonus for each loan, and not for each loan that was paid back. || BONUS for quick sales
+Then the prices of the houses fell. And everything fell with them. || House prices fell → defaults
+In the paper they name two great American housing finance companies, Fannie Mae and Freddie Mac. Were they careful? No, not at all. The State had to take them over. || FANNIE MAE, FREDDIE MAC: NOT prudent, taken over by the government
+Four causes: loans to people who cannot pay, unclear parcels, bought ratings, careful Fannie Mae. Which one is false? || Subprime · opaque parcels · conflicted ratings · prudent Fannie Mae → false? || 6
+The careful Fannie Mae. || Not a cause
+The world of banks learnt from it. Today a part of a banker's bonus in our country is paid only years later. || Lesson: part of the bonus is DEFERRED
+If things go wrong, the bank does not pay out the rest. That is called malus. || MALUS: unpaid bonus is STOPPED
+And what he has already received, the bank may take back. That is clawback. || CLAWBACK: paid bonus is TAKEN BACK
+A manager got his bonus two years ago, and now he must return it. Malus, or clawback? || Bonus already paid, must return it → ? || 5
+Clawback. || Clawback
+## The third fall: ours
+And now the lion on Rudrappa's wall. Satyam, Hyderabad, January two thousand nine. Satyam means truth. || SATYAM COMPUTER SERVICES, January 2009
+Its chairman, Ramalinga Raju, wrote a letter to the stock exchange. Most of the money that is written in our books, he said, does not exist. || Chairman B. RAMALINGA RAJU confessed
+The bank balances were invented. The bills were invented. For years. || FALSE cash balances · FALSE invoices · inflated income
+Who had done it? Not some clerk far below. It came from the very top. || Done by TOP management, not by lower staff
+And two guards had slept. The independent directors, and the auditors from outside. || INDEPENDENT DIRECTORS and EXTERNAL AUDITORS failed
+Those auditors were skilled people. So skill alone does not help, if somebody does not want to see. || Lesson: technical SKILL without INDEPENDENCE is useless
+Not only one firm was hurt. All over the world people asked, can we still believe Indian companies? || Damage to the WHOLE industry and the country
+What was done well, was what came after. The government put in new directors within days, and the firm was saved. || Quick, open crisis management restored trust
+And today auditors must rotate: an individual auditor after five years, and an audit firm after ten. || AUDITOR ROTATION (Companies Act 2013): individual 1 term of 5 years · firm 2 terms of 5 years
+And fraud in a company brings prison, from six months to ten years. || Section 447: fraud → 6 MONTHS to 10 YEARS + fine
+Who began the fraud at Satyam: the lowest level, or the highest? || Satyam: fraud began at which level? || 4
+The highest. || Top management
+A firm has had the same audit firm for fourteen years. Is that allowed today for a listed company? || Same audit firm for 14 years → ? || 5
+No. Ten years is the maximum. || 2 × 5 years
+## The one who speaks up
+In all three stories there was somebody who knew it earlier. Often he was afraid. || Somebody always knew
+Think of a young man in our head office. He sees two senior officers taking bribes. If he reports it, they may transfer him to the other end of the country. || Fear of revenge (RETALIATION)
+Somebody who reports it anyway is called a whistleblower. He blows the whistle, like the referee. || WHISTLEBLOWER: reports wrong-doing
+A bank needs a rule that protects him. It is the whistleblower policy. The law calls it a vigil mechanism. || WHISTLEBLOWER POLICY = VIGIL MECHANISM (Companies Act 2013, s. 177)
+Inside he goes to the Chief Vigilance Officer, or to the chairman of the Audit Committee. || INSIDE: Chief Vigilance Officer · chairman of the AUDIT COMMITTEE
+And if even those are in it? Then he goes outside, and it depends on whose bank it is. || OUTSIDE: depends on the bank
+From a public sector bank he goes to the Central Vigilance Commission, the C-V-C. || PUBLIC SECTOR banks → CENTRAL VIGILANCE COMMISSION (CVC), since 2004
+From a private or a foreign bank he goes to the Reserve Bank, in a sealed envelope. || PRIVATE and FOREIGN banks → RBI (Protected Disclosures Scheme, 2007), sealed envelope
+Must he write his name? Yes. A letter without a name is not looked at. But his name is kept secret. || Name NEEDED, no anonymous letters · identity kept SECRET
+Two people see a fraud. One works in a government bank, the other one in a foreign bank. To whom do they write? || Government bank · foreign bank → report to? || 8
+The first one to the Central Vigilance Commission, the second one to the Reserve Bank. || CVC · RBI
+## Punalur, Kallada Commercial Bank
+Leave the lion on its wall. In Punalur, by the old hanging bridge, Rosily of Kallada Commercial Bank has not slept well for three nights. || Case: Kallada Commercial Bank, Punalur · Rosily
+Her bank is a private one. She has papers that show that two directors take bribes. She is afraid. What should she do? || Q1. Private bank, proof, afraid → ? || 7
+Write to the Reserve Bank, with her name and the evidence. Her name is protected. || RBI, Protected Disclosures
+Shaji says, write it without a name, that is safer. Is that good advice? || Q2. Anonymous letter → ? || 5
+No. Nobody would look into it. || Not entertained
+Kuruvila checks the accounts of the bank, and his wife sells it its computers. What danger do you see? || Q3. Auditor's wife is a supplier → danger? || 6
+He is not independent. It was the same at Enron. || Conflict of interest
+And the salesmen of the bank get a bonus for each loan, whether it is paid back or not. Which crisis does that remind you of? || Q4. Prize for every loan → which fall? || 6
+Of the crisis of two thousand eight. || Short-term bonus
+## Five questions, the way they come in the paper
+Five from the paper. One. Which American law came after Enron? || 1. Law after Enron? || 5
+The Sarbanes-Oxley Act. || SOX, 2002
+Two. In which year did the Satyam fraud come out? || 2. Satyam: year? || 4
+In two thousand nine. || 2009
+Three. What kind of business is banking, because people trust it with their money? || 3. Banking = what kind of business? || 5
+A fiduciary one. || Fiduciary
+Four. What is the policy called that helps people to report wrong things? || 4. Policy to report wrong-doing? || 5
+The whistleblower policy. || Whistleblower policy / vigil mechanism
+Five. For whom is the Central Vigilance Commission: public sector banks, or private banks? || 5. CVC: public or private sector banks? || 4
+For public sector banks. || PSBs
+## From memory
+We look at the lion once more, and three things. One. Three falls, and what was the lie in each one? || Memory 1: three falls, three lies? || 12
+Enron hid its debts. The banks of two thousand eight sold bad loans as good ones. Satyam invented its cash. Second. Malus and clawback? || Memory 2: malus, clawback? || 7
+One is not paid out, the other one is taken back. And the last. Must a whistleblower give his name? || Memory 3: whistleblower's name? || 4
+Yes, and it is kept secret. || Named, but protected
+Rudrappa takes the frame down, and wipes the dust from the glass. I shall leave it there, he says. Not as an asset. It tells my grandson something. The house fell because all who knew it were polite. || M: centre "D02: trust, and three falls" · "Bank = fiduciary · lost trust → contagion" · "Enron 2001: debts off the books, Arthur Andersen → SOX 2002" · "2007-08: subprime, opaque parcels, bought ratings, bonus · Fannie, Freddie not prudent · malus, clawback" · "Satyam 2009: Raju, false cash, top level, auditors failed → rotation 5 / 10 years" · "Whistleblower: CVC for PSBs, RBI for private and foreign, name needed, kept secret"
+But what makes the one speak, and the other one stay silent? They work at the same desk, they read the same rules. || Homework: same rules, different people → what makes them decide differently?
+Thimmaiah asks if he may blow a whistle too. Somebody, he says, eats my biscuits. || Next: values, norms and beliefs

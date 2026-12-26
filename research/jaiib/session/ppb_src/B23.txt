@@ -1,0 +1,97 @@
+# B23 · "Eleven Blue Drums" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B23 (micro, small and medium: limits, how to measure, Udyam)
+- Syllabus: B18.1 to B18.4 (MSMED Act, definition, classification, Udyam registration).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagaveni (pickles), Hanumanthappa (steel cupboards). Case: Dudhana Commercial Bank, Umarkhed: Sanjay, Mrs Rathod, Faizal, Kamble Pumps.
+- Greeting / goodbye: fresh for B23.
+===
+## Opening
+It smells of mustard oil and green mangoes here, and you should not lean on the wall. We are in Nagaveni's shed, behind her house, between eleven blue drums. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+She started out selling pickles in a women's group. She has two helpers now and a machine that closes the jars. You were asked whether she is still a poor household, or already an enterprise. || Homework: when is a business micro, small, medium?
+She is an enterprise. And it is not the bank that decides how big she is. A law does. || MICRO, SMALL AND MEDIUM ENTERPRISES (MSME)
+## Why there is a law for her
+Count the sheds like this one between here and Ballari. They give work to a very large number of people, close to their homes, and big factories buy their parts from them. || MSMEs: jobs, local industry, exports, parts for large units
+But they are weak in two ways. Banks hesitate to lend to them, and big buyers pay them late. || Weak points: CREDIT and LATE PAYMENT
+So in two thousand six Parliament made a law for them, the Micro, Small and Medium Enterprises Development Act. We just call it the M-S-M-E-D Act. || MSMED ACT, 2006: promote, develop, make competitive
+To be protected by it, you must first know if you belong to it. So let us measure Nagaveni. || First question: which size?
+## Two measures, not one
+Keerthana has brought a tape measure as a joke. Our manager Gowri takes out a pencil. We need two figures. What are your machines worth, that is the investment. And how much do you sell in a year, that is the turnover. || TWO measures: 1. INVESTMENT in plant and machinery or equipment · 2. annual TURNOVER
+Both are looked at together. That is called the composite criterion. || COMPOSITE CRITERION: investment AND turnover
+Up to two and a half crore in machines, and up to ten crore in sales: that is a micro enterprise. || MICRO: investment up to Rs 2.5 CRORE · turnover up to Rs 10 CRORE
+Nagaveni laughs. My machine cost forty thousand. Then you are micro, says Gowri, and with a lot of room to grow. || Nagaveni: micro
+The next size is ten times as big. Up to twenty-five crore in machines, and up to one hundred crore in sales. That is small. || SMALL: up to Rs 25 CRORE · up to Rs 100 CRORE
+And the third size. Up to one hundred and twenty-five crore in machines, and up to five hundred crore in sales. That is medium. || MEDIUM: up to Rs 125 CRORE · up to Rs 500 CRORE
+Look for a pattern, so that you need to learn only three numbers. Two and a half, twenty-five, one hundred and twenty-five. The sales are always four times the machines. || Turnover limit = 4 × investment limit · 2.5 → 10 · 25 → 100 · 125 → 500
+Hanumanthappa makes steel cupboards. His machines are worth six crore, and he sells for sixty crore a year. What is he? || Investment 6 crore · turnover 60 crore → size? || 8
+He is small. Both figures are above micro, and both fit into small. || SMALL
+Now what about a man who repairs phones, asks Keerthana. He makes nothing. The same limits. A factory and a service are measured in the same way. || Same limits for MANUFACTURING and SERVICES
+## What the old question papers say
+These figures are new. They came on the first of April twenty twenty-five. || New limits since 1 APRIL 2025
+Many question banks still carry the limits of twenty twenty. For micro, one crore and five crore. || Old, 2020: MICRO 1 / 5 crore
+For small, ten and fifty. For medium, fifty and two hundred and fifty. || Old, 2020: SMALL 10 / 50 · MEDIUM 50 / 250 crore
+So read the question for a year. If it says twenty twenty, or before the revision, give the old pair. If it says nothing, give today's pair. || Year in the question decides
+A question says, revised limits, small enterprise, highest turnover. What do you answer? || Revised: small → highest turnover? || 5
+One hundred crore. The fifty is the old one. || Rs 100 crore
+## When the two figures do not agree
+Our clerk Thimmaiah has found a problem. My cousin has few machines, but his sales are huge. Which figure counts? || One figure small, the other large?
+The higher one. Crossing even one of the two limits moves you up. || Cross ONE limit → the HIGHER category
+Your cousin has machines for twenty-five crore. That is still small, exactly at the edge. But he sells for one hundred and fifty crore. So he is medium. || 25 crore = small · 150 crore = medium → MEDIUM
+A mill has machines for ten crore, and it sells for two hundred and fifty crore. What is it? || Investment 10 crore · turnover 250 crore → size? || 7
+Medium. The machines would be small, but the sales are far above one hundred crore. || MEDIUM (higher category wins)
+## What counts, and what does not
+Hanumanthappa owns the land under his workshop. It is worth more than all his machines. Does it count? No. Neither the land, nor the building, nor the chairs in the office. || NOT counted: LAND, BUILDING, FURNITURE
+And what he spends on pollution-control equipment or worker safety is left out too. Nobody should look bigger because he is careful. || NOT counted: pollution control, research, industrial safety devices
+But his press is eight years old, says Keerthana. Do we take the price of that time? No. We take what it is worth in the books today, after depreciation. That is the written down value. || WRITTEN DOWN VALUE (WDV) = cost − depreciation
+And where do we find it? In his income tax return, as on the thirty-first of March. || Source: INCOME TAX RETURN (ITR), as on 31 MARCH
+And if the workshop is new, and there is no return yet? Then he takes the price on the bills, without G-S-T. || New unit: invoice value WITHOUT GST, self-declared
+Now the sales. Here is a gift for everybody who sells abroad. What goes out of the country is not counted. || EXPORTS are EXCLUDED from turnover
+He should not lose his place because the world likes his cupboards. || Reason: exports are not punished
+Let us do it once. A unit has machines for two crore. It sells for fourteen crore, and two crore of that go abroad. || Investment 2 crore · turnover 14 crore · of this exports 2 crore
+Fourteen minus two is twelve. Machines, micro. Sales, twelve crore, above ten. So it is small. || 14 − 2 = 12 crore → above 10 → SMALL
+Now you. Machines for ten crore. Sales of one hundred and forty crore, and fifty of them abroad. What size is it? || Investment 10 · turnover 140 · exports 50 → size? || 12
+One hundred and forty minus fifty is ninety. That is below one hundred, so it is small. If the exports had been counted, it would have been medium. || 140 − 50 = 90 crore → SMALL
+## One man, two signboards
+Hanumanthappa has a second workshop in his own name. He makes gates there. Can he say, I am two small men? || Two firms, one owner
+No. Both have the same P-A-N, his. Everything under one P-A-N is one enterprise. The machines are added, and the sales are added. || Same PAN = ONE enterprise: investment and turnover ADDED (clubbed)
+Now a lady with two bakeries under one P-A-N. In the first there are machines for one and a half crore, in the second for one crore forty lakh. The sales are low. What is she? || Same PAN: 1.5 crore + 1.4 crore → size? || 9
+Two crore ninety lakh together. That is above two and a half, so she is small, not micro. || 2.9 crore → SMALL
+## A certificate that costs nothing
+How do I prove this to a bank, asks Nagaveni? Thimmaiah takes her phone. There is a website, the Udyam portal. You register there yourself. || UDYAM REGISTRATION: online
+It costs nothing, no papers are asked for, and it is based on self-declaration. || Free · paperless · SELF-DECLARATION
+At the end comes the Udyam Registration Certificate. With that a bank may count your loan as a loan to an M-S-M-E in the priority sector. || UDYAM REGISTRATION CERTIFICATE (URC) → used for PRIORITY SECTOR
+And what about the tea seller without G-S-T and without papers? For very small, informal ones there is a second door, the Udyam Assist Platform. A bank or another agency helps them through it. || UDYAM ASSIST PLATFORM (UAP): INFORMAL MICRO ENTERPRISES
+His certificate counts as much as hers. We treat him as a micro enterprise. || UAP certificate = treated like URC, as MICRO
+And a man who only buys and sells, a shop, a wholesaler? He may register too, but for one thing only, the priority sector. The other benefits of the law are not for him. || RETAIL and WHOLESALE TRADE: only for priority sector lending
+Nagaveni looks at her drums. And if I grow, do I lose everything on the next morning? No. Anyone who moves up keeps the old benefits for three more years, except those on tax. || Moves UP: NON-TAX benefits stay for 3 YEARS
+A tea seller without any papers, and a wholesaler of rice with a G-S-T number. Which of the two goes through the Udyam Assist Platform? || Tea seller, informal · rice wholesaler → Udyam Assist? || 6
+The tea seller. The wholesaler registers on the normal portal. || Informal micro → UAP
+## Umarkhed, Dudhana Commercial Bank
+Let us see if it holds in another branch. In Umarkhed, between cotton and soybean, Sanjay of Dudhana Commercial Bank has four files and a slow fan. || Case: Dudhana Commercial Bank, Umarkhed · Sanjay
+Mrs Rathod runs a dal mill. Her machines stand at two crore in the tax return. She sells for nine crore, all of it in India. What size is it? || Q1. WDV 2 crore · turnover 9 crore → size? || 6
+Micro. Two is below two and a half, and nine is below ten. || MICRO
+Her land is worth five crore. She asks if that makes her small. What does Sanjay say? || Q2. Land worth 5 crore → changes the size? || 5
+No. Land is not counted. || Land excluded
+Kamble Pumps has machines for thirty crore, and sells for eighty crore. Sanjay's colleague says, small, because of the sales. Is that right? || Q3. Investment 30 · turnover 80 → small? || 7
+No. Thirty is above twenty-five. One line crossed is enough, so it is medium. || MEDIUM
+Faizal exports carpets. Machines for one crore, sales of thirteen crore, and four of them abroad. What size is he? || Q4. Investment 1 · turnover 13 · exports 4 → size? || 9
+Nine crore is left. So he is micro. || 13 − 4 = 9 → MICRO
+## Five questions, the way they come in the paper
+Five from the paper. One. In which year was the M-S-M-E-D Act passed? || 1. MSMED Act: year? || 4
+Two thousand six. || 2006
+Two. What are the two limits of a medium enterprise today? || 2. Medium: investment and turnover? || 7
+One hundred and twenty-five crore, and five hundred crore. || 125 / 500 crore
+Three. What were the two limits of a micro enterprise under the rule of twenty twenty? || 3. Micro, 2020 rule? || 7
+One crore, and five crore. || 1 / 5 crore
+Four. At which value do we take the machines: the purchase price, or the written down value? || 4. Machines: purchase price or WDV? || 5
+The written down value. || WDV as on 31 March
+Five. A unit moves from small to medium. For how many years does it keep its non-tax benefits? || 5. Upgraded: benefits for? || 5
+Three. || 3 years
+## From memory
+The lid is on the last drum, so let us quickly revise three things. One. The three limits for machines? || Memory 1: investment limits? || 9
+Two and a half, twenty-five, one hundred and twenty-five crore. Second. How do you get the sales from them? || Memory 2: turnover? || 5
+Multiply by four. And the last one: what is deducted from the sales before we measure? || Memory 3: taken out of turnover? || 5
+The exports. || Exports
+Nagaveni writes it on the wall with chalk, above the drums. My machine and my sales, both are looked at. If one of them grows over the line, I move up. My land does not count, and what I send abroad does not count. My second shop does. And the paper from the website is free. || M: centre "B23: who is micro, small, medium" · "MSMED Act 2006" · "Since 1 April 2025: micro 2.5 / 10 · small 25 / 100 · medium 125 / 500 crore (turnover = 4 × investment)" · "Old 2020: 1 / 5 · 10 / 50 · 50 / 250" · "Higher category wins · same PAN clubbed" · "Investment: WDV from ITR, no land, building, furniture · exports out of turnover" · "Udyam certificate (free) · Udyam Assist for informal · traders only for PSL · 3 years benefits after moving up"
+Then she shows us a bill. Four hundred jars, sent to a big shop in Ballari ten weeks ago. They have eaten the pickle, and they have not paid. May they take as long as they like? || Homework: a big buyer has not paid for ten weeks → is there a limit?
+We go home with three jars. Gowri's is already open before we reach the bus. || Next: when the buyer does not pay

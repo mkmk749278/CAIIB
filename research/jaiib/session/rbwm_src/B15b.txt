@@ -1,0 +1,94 @@
+# B15b · "A postman's question" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · IDRBT, INFINET, SFMS, IFTAS, the national financial switch, cloud computing, hardware security module, tap without the switch; second part of the plan of B15
+- Syllabus: B8.6 to B8.9 (IDRBT; INFINET, SFMS, NFS, IBCC).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Shivappa (retired postman). Case: Chitravati Commercial Bank, Bukkapatnam: Tejaswi, Mrs Fernandes.
+- Greeting / goodbye: fresh for B15b.
+===
+## Opening
+Shivappa has brought his old postbag to Bhadra Bank. The leather is worn through at the shoulder. He lays it on Chethan's desk and says, for thirty-four years I knew every road my letters took. Now tell me the road of my money. Pull up a chair, he has brought groundnuts. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+You took this question with you from our last class. The accounts are far away in one place. Do they come to us over the open internet? || Homework: over the open internet?
+No. The banks have a road of their own. || No: a private road
+## The workshop in Hyderabad
+Who builds something like that? In the nineties, every bank was trying to build its own technology alone. So in nineteen ninety-four, a committee said India's banks need one common institute. || 1994: a joint workshop for all banks
+It was the committee of Mr Saraf. || W. S. SARAF COMMITTEE (1994)
+And in March nineteen ninety-six RBI founded it, in Hyderabad. The institute for development and research in banking technology, I-D-R-B-T. || INSTITUTE FOR DEVELOPMENT AND RESEARCH IN BANKING TECHNOLOGY (IDRBT): by RBI, MARCH 1996, HYDERABAD
+It is registered as a society, and since two thousand four it has been self-funded. || A registered SOCIETY · financially independent since 2004 · Governing Council
+There, they think about what banks will need tomorrow. Blockchain, for example. || Research and innovation in banking technology · also BLOCKCHAIN research
+Under the Information Technology Act, it also serves as the certifying authority for banks, giving out their electronic signatures. || CERTIFYING AUTHORITY for banks under the IT Act, 2000
+And a new one. You may have seen that the web addresses of banks now end with bank dot in. Only I-D-R-B-T issues these domains, so that a fraudster cannot build a fake bank page. || bank.in domain (announced April 2025): IDRBT is the ONLY registrar
+A new bank needs an address on the web that customers can trust. To whom does it go, and in which town? || Address ending in bank.in → whom, where? || 7
+To I-D-R-B-T, in Hyderabad. || IDRBT, Hyderabad
+## The road
+Now the road. It opened in June nineteen ninety-nine. The Indian financial network, INFINET. || INDIAN FINANCIAL NETWORK (INFINET): 19 June 1999
+At first the messages flew up to a satellite, and down again. Today they run in lines on the ground. || First by satellite (VSAT) · now leased lines and MPLS, encrypted
+Shivappa asks, and who may drive on it? Only banks and member financial institutions can use it. It is a closed user group. || CLOSED USER GROUP: not open to the public
+And what travels there? NEFT, RTGS, the RBI's own accounts, the trade in government bonds. || Carries NEFT · RTGS · e-Kuber · CCIL
+Can a customer of the bank dial into INFINET from home? || Customer at home on INFINET? || 5
+No. It is closed. || No
+## The language
+A road is not enough. Shivappa knows that. On every letter the address was in the same place, or it did not arrive. || On every envelope: the address in the same place
+The banks too need one form, which every machine can read. Since December two thousand one they have it. The structured financial messaging system, S-F-M-S. || STRUCTURED FINANCIAL MESSAGING SYSTEM (SFMS): 14 December 2001
+It was made after a model. SWIFT, with which the banks of the world write to each other. S-F-M-S is the same, within India. || Modelled on SWIFT · SWIFT = world, SFMS = INLAND
+So one is the road, and the other the letter. INFINET is the road. S-F-M-S is the letter. || INFINET = the ROAD · SFMS = the LETTER
+A NEFT of yours leaves the bank. In what form is it written, and on what does it travel? || One NEFT: written in ? · travels on ? || 7
+Written in S-F-M-S, on INFINET. || SFMS, on INFINET
+## The switch
+Then the workshop built a third thing. In August two thousand four. || Third work: 27 August 2004
+Until then you could draw money only at the machine of your own bank. A few banks had formed small circles among themselves, with names like Cash Tree. || Before: own bank's ATM, or small circles such as CASHTREE
+Now all machines were joined together. The national financial switch, N-F-S. || NATIONAL FINANCIAL SWITCH (NFS): joins the ATMs of ALL banks
+You use your Davanagere card at another bank's A-T-M in Guwahati. The switch asks your bank if there is enough balance, and the A-T-M counts out the cash. || ATM of any bank → switch → your bank → cash
+In December two thousand nine it moved to another owner, one that you know. N-P-C-I. || Since 14 December 2009: run by NPCI
+So who built it, and who runs it, are two questions. In the exam, both come. || BUILT by IDRBT (2004) · RUN by NPCI (2009)
+For this service, the other bank charges your bank an interchange fee. It charges for a cash withdrawal, and for asking the balance. It does not charge for a new PIN, or for a mobile top-up. || INTERCHANGE FEE: cash withdrawal, balance enquiry · not: PIN change, mobile recharge
+And a trick question from a paper. If you hold your card to a shop's machine and it beeps, do you need this switch? || Tap in a shop: needs the ATM switch? || 6
+No. The switch is for cash machines. In a shop, the card network carries it, and the little beep itself is near field communication, N-F-C. || No: NFS = ATMs · shop: card network · tap = NEAR FIELD COMMUNICATION (NFC), also in smart watches
+Now back to the cash machine. Who checks your PIN there? In the bank's data centre there is a steel box, which guards the keys to all PINs. If anyone opens it by force, it wipes itself. The paper calls it a host security module. || HOST (HARDWARE) SECURITY MODULE (HSM): guards secret keys, checks PINs, tamper-proof
+## A cloud over the banks
+And the fourth work. A small bank needs computers, but only a few on ordinary days, and many on the last day of the month. Must it buy them all? || Few on most days, many on month end: buy all?
+No. It can borrow the power of other computers, and pay for what it uses. This is cloud computing. || CLOUD COMPUTING: use on demand, pay as you use
+You can borrow it in three ways. Think of a kitchen. || Three service models
+You rent only the empty kitchen, with stove and water. Infrastructure as a service. || INFRASTRUCTURE as a Service (IaaS): bare machines, storage
+Or a kitchen with pots and spices, and you only cook. Platform as a service. || PLATFORM as a Service (PaaS): tools ready, you build
+Or you order the meal, ready on the plate. Software as a service. || SOFTWARE as a Service (SaaS): ready programme
+Whose kitchen is it? That is the deployment model, public for all, private for only you, community for a group, or hybrid as a mixture. || Four forms: PUBLIC · PRIVATE · COMMUNITY · HYBRID
+In twenty thirteen the workshop made one for a group, for the banks of India. The Indian banking community cloud. || INDIAN BANKING COMMUNITY CLOUD (IBCC): August 2013
+A bank uses a ready email service online and installs nothing. Which of the three is that? || Ready e-mail programme over the net → which model? || 6
+Software as a service. || SaaS
+## The four children
+Four works, one workshop. The road, the letter, the switch, the cloud. || INFINET 1999 · SFMS 2001 · NFS 2004 · IBCC 2013
+UPI is not among them. That was N-P-C-I. || UPI: NPCI, NOT IDRBT
+Later, these four systems were transferred. The switch went to N-P-C-I, and the other three went in April twenty sixteen to a company called IFTAS, the Indian Financial Technology and Allied Services. || INFINET, SFMS, IBCC → IFTAS (1 April 2016)
+And since twenty nineteen IFTAS belongs wholly to RBI. || IFTAS: owned by RBI since March 2019
+Which one of these was not built by I-D-R-B-T? The cloud, UPI, the switch, or the letter? || Not by IDRBT: IBCC · UPI · NFS · SFMS? || 7
+UPI. || UPI
+## Bukkapatnam, Chitravati Commercial Bank
+Now some practice. In Bukkapatnam, Tejaswi of Chitravati Commercial Bank is preparing a talk for new colleagues. || Case: Chitravati Commercial Bank, Bukkapatnam · Tejaswi
+She writes on the board, the committee that led to I-D-R-B-T. Which name comes there? || Q1. Committee behind IDRBT? || 6
+Saraf. || Saraf (Rangarajan = computerisation of banks)
+A colleague says, INFINET is a kind of internet for everybody. What does she tell him? || Q2. INFINET for everybody → ? || 6
+It is a closed user group. || Closed user group
+Mrs Fernandes, the manager, asks who runs the switch between the cash machines today. Who is it? || Q3. Runs NFS today? || 5
+N-P-C-I. || NPCI
+And a customer gets a new PIN at the machine of another bank. Is there an interchange fee? || Q4. PIN change at another bank's ATM → interchange? || 6
+No. || No
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. In which town is I-D-R-B-T? || 1. IDRBT is in? || 5
+In Hyderabad. || Hyderabad
+Two. On which network do NEFT messages travel? || 2. NEFT messages travel on? || 5
+On INFINET. || INFINET
+Three. What was the model for S-F-M-S? || 3. SFMS modelled on? || 5
+SWIFT. || SWIFT
+Four. Who is the certifying authority for banks? || 4. Certifying authority for banks? || 5
+I-D-R-B-T. || IDRBT
+Five. Name the three service models of the cloud. || 5. Three cloud service models? || 9
+Infrastructure, platform and software as a service. || IaaS · PaaS · SaaS
+## From memory
+The groundnuts are nearly finished. Before we finish, let us check three things from memory. One. Which came first, the letter or the road? || Memory 1: first: SFMS or INFINET? || 6
+The road, INFINET. Two. Who owns IFTAS? || Memory 2: IFTAS belongs to? || 5
+RBI. And the last one. Community cloud. Is that a service model, or a deployment model? || Memory 3: "community": service model or form? || 7
+A deployment model. || Deployment form
+Shivappa has drawn it on the back of an envelope. A road, a letter, a switch, a cloud. The cloud looks like a sheep. || M: centre "B15b: the banks' own roads" · "IDRBT: RBI, March 1996, Hyderabad, Saraf 1994, certifying authority, bank.in" · "INFINET 1999: closed road" · "SFMS 2001: the letter, like SWIFT" · "NFS 2004: ATMs, NPCI since 2009, interchange" · "IBCC 2013 · IaaS, PaaS, SaaS" · "IFTAS: RBI since 2019 · UPI is NPCI's"
+And one thing is left to do in our branch. The computer that burnt last week must be replaced. Poornima has a catalogue. With what does one begin, when a bank buys technology? || Homework: a bank buys technology: the first step?
+The postbag stays with us for now. The bag hangs on a nail beside the door, and Lokesh keeps his sweets in it. || Next: buying technology, and knowing the customer

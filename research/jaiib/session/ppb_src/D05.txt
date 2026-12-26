@@ -1,0 +1,102 @@
+# D05 · "Mobile Covers in the Lunch Hour" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Work ethics, causes of unethical behaviour, lapses, the banker
+- Syllabus: D4.1 to D4.9 (work ethics, ethical workplace, unethical behaviour, ethics of a banker).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Vinayaka (trainee), Halamma (cleaner), Nagavva (old customer). Case: Tamirabarani Commercial Bank, Tenkasi: Rathna, Kathir, Alagu.
+- Greeting / goodbye: fresh for D05.
+===
+## Opening
+A mobile cover with a tiger on it costs one hundred and fifty rupees, and for you only one hundred and twenty. Vinayaka, our trainee, whispers it over the counter, and behind you eleven people are waiting. || JAIIB Principles & Practices of Banking · Module D · May / June 2027
+He is friendly, he is quick, and he always reaches his targets. You were asked whether that is enough. || Homework: good targets, but private business in office hours → is that all right?
+It is not. And today we shall find out what else belongs to good work, besides the numbers. || Targets ≠ good work
+## What good work is
+At seven in the morning Halamma wipes the floor behind the machines of the server room. Nobody ever looks there. Why do you do it, asks Keerthana? Because it is dirty. || Halamma cleans where nobody looks
+That is all it is. Doing your work well, even when nobody is watching. We call it work ethics. || WORK ETHICS: doing the job with care, honesty, responsibility, even UNSEEN
+A few things belong to it. To be there, and in time. To be honest. To know your job. || PUNCTUAL · HONEST · COMPETENT
+And to work with others, to keep secrets, and to look after what belongs to the bank. || TEAMWORK · CONFIDENTIALITY · care for the bank's PROPERTY
+Can you see it in somebody? Yes. Look at how he handles responsibility and power. How he speaks to those below him. And what he does when the manager is on leave. || Seen in: how one handles RESPONSIBILITY, AUTHORITY, tasks, people, especially without supervision
+It is not the same in all people. But it can be learnt, and a bank can help with it. || Varies from person to person · can be IMPROVED
+A man works twelve hours a day, and he is rude and careless. Does he have good work ethics? || 12 hours a day, but careless and rude → good work ethics? || 5
+No. The hours alone do not count. || Quality and integrity, not only hours
+## An hour that is not mine
+Our manager Gowri asks Vinayaka to come into the cabin, and shuts the door. Your covers are nice, she says. But whose hour was that? || Private business in office hours
+The bank had paid for it. To do your own business in office hours is time theft. || TIME THEFT: private business during paid hours
+And he uses our customers and our counter for it as well. || Misuse of the bank's customers, premises, computers
+But I have reached all my targets, he says. That does not make it better. || Targets met: no excuse
+And if his mother is ill, and he calls her for five minutes? That is something else. Nobody is a machine. || A short emergency call: acceptable · a habit: not
+And the second thing. Yesterday he showed the head office a clever list, and said, my idea. But it was Keerthana's. || Taking credit for another's idea
+That is stealing too. It is called stealing the credit. || CREDIT STEALING = dishonest, destroys trust
+A good manager does the opposite. For a mistake he stands in front, and for the praise he steps aside. || Good leader: takes the BLAME, shares the CREDIT
+Two people. One telephones for five minutes, because his child has a fever. The other one trades in shares each morning for an hour. Whose behaviour is time theft? || 5 minutes, child ill · 1 hour of shares daily → time theft? || 6
+The second person's. || Habit, private gain
+## Why do good people do wrong?
+Vinayaka is not a bad boy. So why? Gowri does not ask, what is wrong with him. She asks, what is wrong with us. || Look for the CAUSE
+Has anybody ever shown him the thick book? He shakes his head. No rules that he knows. || CAUSE 1: no clear CODE of ethics, or nobody knows it
+Has anybody ever been punished for such a thing here? No. So no fear. || CAUSE 2: no FEAR of action
+And what did we talk about with him, from the first day? Only of numbers. || CAUSE 3: UNREALISTIC TARGETS
+People who are measured only by numbers will find a shortcut to the numbers. Sometimes past the customer. || Only quantitative targets → shortcuts: mis-selling, false data, weak KYC
+Then there are the friends who do it too, and the manager who looks away. And sometimes simply the debts at home. || Also: bad example, peer pressure, money trouble
+There is a triangle for it, the fraud triangle: pressure from behind, opportunity like an open door in front, and rationalisation, a good excuse in the head. || FRAUD TRIANGLE: PRESSURE · OPPORTUNITY · EXCUSE (rationalisation)
+A clerk owes money to a lender. The cash is never checked. And he says, I shall bring it back on Monday. Which one is the opportunity? || Debts · cash never checked · "I'll return it" → opportunity? || 6
+That the cash is never checked. || Weak control = opportunity
+A code that everybody knows, no fear of punishment, targets that are far too high. Which one is not a cause of bad behaviour? || Well-known code · no fear of action · unrealistic targets → not a cause? || 6
+The code that everybody knows. || A known code helps
+## What do we do then?
+Now the paper asks, a bank has written a new code, and nobody knows it. They go on as before. What should it do? || New code, staff do not know it → action?
+Not punish at once. First teach. All of them, and not only once. || TRAINING for all, regularly, then consistent enforcement
+And if something has already happened? Then you must not treat everything alike. || Something has happened
+A slip is not the same as a fraud. We sort by how serious it is. || 1. SORT by severity
+Each one gets what it deserves. A word, a warning, or dismissal. || 2. PROPORTIONATE action
+Then the root cause is fixed, and people regain trust in the system. || 3. Remove the ROOT CAUSE · 4. restore CONFIDENCE
+And it must hold for all, also for the star with the best numbers. || Same for high performers
+Because if we let small things pass, they become normal. In March the first one leaves out a signature. In June it is all of them. || Small lapses unpunished → become NORMAL ("normalisation of deviance")
+Two people did wrong. One forgot a date on a form. The other one forged a signature. The bank dismisses both. What is wrong with that? || Forgot a date · forged a signature → both dismissed: wrong? || 7
+It treated a slip and a fraud alike. || Proportionate
+## Orders
+At noon the phone rings, and Vinayaka turns white. It is an order from the zonal office. Put yesterday's date on that form. || "Put yesterday's date on it"
+Must he obey? What does the manager say? Gowri takes the receiver out of his hand. || Must he obey?
+You must follow every order that is legal and right. And only those. || Follow only LEGAL and ETHICAL instructions
+If it is not, then say no, politely, and write it down. || Refuse politely, record it
+The manager says, leave out the fee when you explain the loan, that is an order. What does a good clerk do? || "Do not mention the fee" → ? || 5
+He mentions it. || Not bound by an unethical order
+## The banker
+And what is a banker, in the end? At three Nagavva comes, she is eighty-three. She wants to put all her money into the scheme advertised on the poster. || Nagavva, 83, wants to put all into a risky fund
+Vinayaka could sell it to her, and his target would be reached for the whole month. || Easy sale
+He looks at her. Then he takes a chair, and he sits down beside her, and explains to her why she should rather not. || He advises against it
+A banker looks after the money of others. He keeps their secrets. He lends to those who can pay, and not to those who are his friends. || BANKER: stewardship of deposits · SECRECY · lends on MERIT
+And he says clearly what it costs. The old market rule of caveat emptor, let the buyer beware, does not hold at our counter. || CLEAR rates and charges · not "buyer beware"
+Two kinds of hands push him. From outside, powerful people who want a loan. From inside, targets that want a victim. || Resists OUTSIDE pressure (influence) and INSIDE pressure (unsuitable sales)
+How do you know from the street that this is an honest bank? Look only at the front desk. Are they polite, to everybody? || VISIBLE SIGN of an ethical workplace: front desk POLITE and respectful to ALL
+And it pays, too. Customers stay, frauds happen rarely, and good people do not leave. || Results: trust, fewer frauds and penalties, good name, higher morale, less turnover
+Two front desks. At one they chat about cricket, and the farmer waits. At the other one they greet him by his name. Which one shows an ethical bank? || Chat while the farmer waits · greet him → ethical? || 5
+The second one. || Courtesy to all
+## Tenkasi, Tamirabarani Commercial Bank
+Now some practice. Put the tiger back into the bag. In Tenkasi, below the cloudy hills, Rathna of Tamirabarani Commercial Bank must decide about people today. || Case: Tamirabarani Commercial Bank, Tenkasi · Rathna
+Kathir sells the most policies. Four old people did not know what they had signed. The zonal office says, leave him alone, he is our best. What happens if she obeys? || Q1. Best seller lied, no action → effect? || 7
+The others learn that it is allowed. || Misconduct becomes normal
+Alagu presented his junior's plan as his own. What do we call that? || Q2. Junior's plan as his own → ? || 5
+Stealing the credit. || Credit stealing
+The new code has been in the drawer since April. What must Rathna do first? || Q3. Nobody knows the new code → first? || 5
+Train everybody. || Ethics training
+And she must set the targets for next year. What should be in them, besides the numbers? || Q4. Targets: besides numbers? || 7
+Whether the rules are kept, and whether the customers are satisfied. || Compliance, customer satisfaction, audit quality
+## Five questions, the way they come in the paper
+Five from the paper. One. How do you recognise somebody's work ethics: by his certificates, or by the way he handles his duties? || 1. Work ethics seen in: certificates or handling of duties? || 5
+By the way he handles his duties. || Handling of responsibility
+Two. What often happens when only numerical targets count? || 2. Only quantitative targets → ? || 6
+Unethical shortcuts. || Shortcuts, mis-selling
+Three. Which orders must you follow? || 3. Orders to be followed? || 5
+Those that are legal and ethical. || Legal and ethical ones
+Four. Which one is a sign of an ethical bank: a framed code on the wall, or polite people at the front desk? || 4. Sign of an ethical workplace? || 5
+Polite people at the front desk. || Respectful front desk
+Five. Ethical lapses. Should we treat all of them alike, or by how serious they are? || 5. Lapses: alike or by severity? || 5
+By how serious they are. || Segregate by severity
+## From memory
+The queue is gone, so let us quickly check three things from memory. One. Three causes why people do wrong at work? || Memory 1: three causes? || 9
+No code that anybody knows, no fear, and targets that nobody can reach. Second. The three corners of the fraud triangle? || Memory 2: fraud triangle? || 7
+Pressure, opportunity, and rationalisation, an excuse. And the last. What do you do with an order that is wrong? || Memory 3: wrong order? || 5
+You do not follow it. || Refuse
+Vinayaka asks if he must go now. No, says Gowri. We have talked with you for three months, and only about numbers. That was our mistake. But you have to give that hour back. He stays until six, and helps Halamma with the server room. And he sees for the first time how much dirt there is, where nobody looks. || M: centre "D05: work ethics" · "Punctual, honest, competent, team, secrecy, care of property · unseen too" · "Time theft · credit stealing" · "Causes: no known code, no fear, unrealistic targets · triangle: pressure, opportunity, excuse" · "Sort by severity, proportionate, root cause, confidence · train everybody" · "Only legal and ethical orders" · "Banker: stewardship, secrecy, merit, clear charges · polite front desk"
+In the server room Vinayaka has seen something. On an open screen there were all the customers, with name, number and balance. He took no photo. But he could have. || Homework: customers' data on an open screen → whose duty is it to protect it?
+You have bought the tiger, by the way. After six, says Vinayaka, and gives you a receipt. || Next: ethics and technology

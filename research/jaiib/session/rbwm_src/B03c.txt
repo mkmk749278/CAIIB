@@ -1,0 +1,103 @@
+# B03c · "The key on the red ribbon" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Lockers with their numbers and the joint locker after a death; other fee services; selling the products of others: agency, referral, what a bank may not do itself, honest selling; steps 5 to 7 of the plan of B03
+- Syllabus: B2.6, B2.7 (other products and services; third-party products).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Gangamma and Saroja (two sisters with a joint locker). Case: Kadalundi Commercial Bank, Manjeri: Shihab, Mrs Kurien.
+- Greeting / goodbye: fresh for B03c.
+===
+## Opening
+Two old sisters are at the door of Bhadra Bank before it opens, and one of them has a small key on a red ribbon around her neck. Let us go down to the strong room with them. Mind your head. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Gangamma and Saroja want to rent a locker. But first they ask what you had to think about. If thieves break it open, what do we get? || Homework: locker robbed: all, nothing, or something between?
+Chethan, our sales officer, begins, all of it. Rahmath, who has the other key, begins, nothing. Both are wrong. || Neither all nor nothing
+## The steel box
+A locker is a space that we rent out. What is in it, we do not know, and we do not want to know. || LOCKER = the bank rents out a SPACE
+We sign an agreement, with a stamp, and the sisters take home a signed copy. || STAMPED AGREEMENT · signed copy to the customer
+May we ask them for a fixed deposit, as security? Yes, but not more than three years' rent, plus the cost of breaking the lock. || TERM DEPOSIT as security: at most 3 YEARS' RENT + BREAK-OPEN charges
+From somebody who already has a locker, or whose account runs well, we may not demand even that. || NOT from existing locker holders or customers with a good account
+Each time somebody opens the locker, a message goes to the phone before the end of the day. If Saroja reads it and was not here, she will call at once. || SMS and EMAIL before the end of the day
+The CCTV camera at the door keeps its recordings for at least a hundred and eighty days. || CCTV: keep at least 180 DAYS
+And if the branch moves to another street, we tell the customers two months before, and we also put a notice in two newspapers. || Shifting: 2 MONTHS' notice + 2 newspapers
+Gangamma has had a savings account with us for nineteen years, without a single problem. Chethan asks her for a fixed deposit of one lakh, or no locker. May he? || Old, good customer: fixed deposit or no locker? || 6
+No. || Not allowed
+## All, nothing, or between?
+Now the answer. If there is a fire, or a theft, or a robbery, or if the building falls down, the bank must pay. || FIRE · THEFT · BURGLARY · ROBBERY · BUILDING COLLAPSE → the bank pays
+The bank must also pay if one of its own employees commits fraud. || FRAUD by bank staff → the bank pays
+But not the value of the gold, because nobody knows it. It is a hundred times the yearly rent. || Up to 100 TIMES the ANNUAL RENT
+The sisters pay three thousand a year. How much would they get after a theft? || Rent Rs 3,000 a year × 100 = ? || 9
+Three lakh rupees. || Rs 3 lakh
+And if there is an earthquake, or a flood, or lightning? Then the bank does not pay, provided it had taken good care of the room. || EARTHQUAKE · FLOOD · LIGHTNING → bank not liable
+It also does not pay if the customer himself left the box open. || Customer's own fault → not liable
+A river comes over its banks and fills the strong room. A week later, a clerk steals a chain from another locker. For which of the two does the bank pay? || Flood · clerk steals → bank pays for? || 8
+For the clerk. The flood is an act of nature. || Staff fraud: yes · flood: no
+## When nobody comes any more
+In the corner is a locker with dust on it. No rent for a long time. When may we break it open? || Rent not paid: when may it be broken open?
+If the rent has not been paid for three years in a row. And only after letters, messages, and a notice in two newspapers. || Rent unpaid for 3 YEARS in a row + notices → may be BROKEN OPEN
+Saroja asks something harder. We are two. We will write, open only together, with both signatures. What if I die? || Joint locker, BOTH must sign. One dies
+Whom did you name as your nominee, asks Rahmath? A nominee is the person who may receive it after a death. || NOMINEE = may receive it after a death
+My son, she says. Then your sister and your son open it, both together. || WITH a nominee: SURVIVOR + NOMINEE together (BR Act, s. 45ZE)
+Not the son alone. That is what most people mark, and it is wrong. || Nominee alone ✗
+And if there is no nominee? Then the sister, together with your heirs. || WITHOUT a nominee: SURVIVOR + LEGAL HEIRS
+And how long may the bank take after a death? Fifteen days, from the day all papers are there. After that, each day costs us five thousand rupees. || Claim: 15 DAYS from all papers · then Rs 5,000 A DAY
+Three brothers have a locker, and all must sign. One dies. His wife is the nominee. Who may open it now? || Three brothers, all sign, one dies, wife = nominee → who? || 9
+The two brothers and the wife, together. || Survivors + nominee
+## Other services for a fee
+The sisters have their key, and we go up again to the counter. For the locker they pay us a fee. We do many other things for people that also bring us a fee, and not interest. || Other fee services
+We send money, by NEFT, RTGS or UPI. We pay your electricity bill. || NEFT · RTGS · IMPS · UPI · bill payment
+We open a Demat account, where shares are kept as entries in a computer. || DEMAT account
+And we work for the government. We collect taxes, and we run its savings schemes, the public provident fund and the one for girls, Sukanya Samriddhi. || GOVERNMENT business: taxes · PPF · SUKANYA SAMRIDDHI · gold bonds
+Another everyday fee-based service is cash withdrawal at a shop's card machine, you can even get cash from the grocer. He puts your debit card into his machine and gives you the notes. || CASH at a shop's card machine (POS)
+At most two thousand rupees at a time, and ten thousand a month. It is the same in a city and in a village. || Rs 2,000 a time · Rs 10,000 a MONTH · everywhere
+He may take a charge for it, one per cent at the most. || Charge: at most 1 %
+Now sort three things. A locker, a guarantee, where the bank only promises to pay for a customer, and an overdraft, where he takes out more than he has in his account. Which of them brings us interest? || Locker · guarantee · overdraft: which brings INTEREST? || 6
+The overdraft. The other two bring a fee. || Overdraft: interest · locker, guarantee: fee
+## Things that others have made
+A fee also comes from products that are not ours at all, insurance and mutual funds. Another company makes them, and we only sell them. Chethan likes these best, because there is a prize for selling. || THIRD-PARTY products
+Poornima, our manager, has seen that look on his face. Before you sell one of them, she says, listen to me. || "Listen to me"
+Such business beside the real banking is called para-banking. Selling insurance through a bank is bancassurance. Managing somebody's investments is portfolio management. And keeping shares in the computer, those are depository services. || PARA-BANKING: BANCASSURANCE · PORTFOLIO MANAGEMENT · DEPOSITORY services
+A current account and a mortgage loan are not para-banking. They are banking itself. || Deposits and loans ✗ not para-banking
+Poornima has two sets of rules for him. The first is about what the bank itself may do. Some things a bank may not do in its own house at all. It cannot be an insurance company, a mutual fund, or a stock broker. || NOT inside the bank (departmentally): INSURANCE · MUTUAL FUND · PENSION FUND management · BROKING · PORTFOLIO MANAGEMENT
+If it wants to do that, it must set up a separate company for it. Why? If the insurance loses money, the savers' deposits must not be touched. || Only through a SEPARATE company (subsidiary) → deposits protected
+But we may sell what others have made. We are only the agent. We take a fee, and we bear no risk. That is agency business. || AGENCY BUSINESS: sells for others · FEE only · NO RISK
+There is something even lighter. We only give the customer a name and a brochure, and he goes there himself. That is a referral. || REFERRAL: only passes on information
+And for insurance, referral is not allowed. We must be a proper agent there. || Referral for INSURANCE ✗
+A bank wants to put up a brochure of an insurance company and get money for each customer who goes there by himself. It has no agency. Is this allowed? || Insurance brochure, paid per customer, no agency → allowed? || 7
+No. For insurance there is no referral business. || Not allowed
+## Honest selling
+The second set is about how Chethan sells, and it has three rules. First, you may offer, you may never force. || Offer, never force
+Saying no insurance, no loan is strictly forbidden. The customer decides freely. || "No insurance, no loan" ✗ · purchase must be VOLUNTARY
+The second. With a mutual fund, never say, it will certainly grow. The risk is the customer's alone, and the bank guarantees nothing. || MUTUAL FUND: customer's risk · NO assured return
+The third. The insurance company sends you a watch because you have sold so much. Send it back. || Insurer to bank staff: NO incentive, neither CASH nor GIFTS
+And what suits whom? A pure term insurance, that only pays on death, suits almost everybody. For all other policies, you must check first whether they suit the customer. || PURE TERM insurance = suitable for all · others: check SUITABILITY
+At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance it must show two years, the current year and the previous year. || DISCLOSE in the yearly report: fees from insurance (this year and last) · other distribution fees
+An officer says to a borrower, your home loan is sanctioned, and the policy for it is already in the envelope, you only have to sign. What is wrong? || Policy already in the envelope → what is wrong? || 8
+He was not asked. Buying insurance must be voluntary. || Voluntary, not linked to the loan
+## Manjeri, Kadalundi Commercial Bank
+Now some practice. The next strong room is in Manjeri. There Shihab carries the bank's key, at Kadalundi Commercial Bank. || Case: Kadalundi Commercial Bank, Manjeri · Shihab
+A fire breaks out in the strong room. A customer paid two thousand five hundred a year, and he had gold worth nine lakh in it. How much must the bank pay at the most? || Q1. Rent Rs 2,500 a year, gold Rs 9 lakh, fire → ? || 13
+Two lakh fifty thousand. A hundred times the rent. || Rs 2.5 lakh
+A widow has all papers together on the first of June. The bank opens the locker for her on the twentieth. For how many days must it pay? || Q2. Papers 1 June, done 20 June → late by? || 10
+For four days. Until the sixteenth it was in time. || 1 June + 15 days = 16 June → 4 days × Rs 5,000
+Mrs Kurien, the manager, wants the bank itself to run a mutual fund, in the room next to the cash. What does the rule say? || Q3. Mutual fund inside the bank → ? || 7
+Not in the bank itself. Only through a separate company. || Not departmentally
+And an insurance company offers Shihab a trip to Goa for thirty policies. May he go? || Q4. Trip to Goa from the insurer → ? || 5
+No. No incentive from the insurer, not even as a gift. || Not allowed
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. A joint locker, both must sign, there is a nominee. One of the two dies. Who gets access? || 1. Joint locker, nominee, one dies → access? || 7
+The survivor and the nominee, together. || Survivor + nominee
+Two. Bancassurance, mortgage loan, depository services. Which one is not para-banking? || 2. Which is NOT para-banking? || 6
+The mortgage loan. || Mortgage loan
+Three. For how many days must the CCTV recordings of the locker room be kept? || 3. CCTV: how long? || 5
+At least a hundred and eighty. || 180 days
+Four. How much cash can you draw at a shop in one go? || 4. Cash at POS: one go? || 5
+Two thousand rupees. || Rs 2,000
+Five. In agency business, does the bank bear the risk of the product, or not? || 5. Agency business: does the bank bear risk? || 5
+Not the bank. It only gets a fee. || No risk
+## From memory
+The strong room is locked. Before we finish, let us check three things from memory. One. After how many years without rent may a locker be broken open? || Memory 1: rent unpaid for ? || 5
+Three years in a row. Two. An insurance company may not give money or gifts to one group. Which group is it? || Memory 2: no incentive from the insurer to ? || 6
+The staff of the bank. And the last one. An earthquake destroys the lockers. What does the bank pay? || Memory 3: earthquake → bank pays? || 5
+Nothing. || Not liable
+Upstairs Saroja takes the ribbon off and hangs the key around her sister's neck. You go down first tomorrow, she says. The stairs are steep. || M: centre "B03c: the bottom shelf" · "Locker: stamped agreement · FD ≤ 3 years' rent + break-open, not from good customers · alert same day · CCTV 180 days" · "Loss: 100 × yearly rent for fire, theft, staff fraud · nothing for flood, earthquake" · "Rent unpaid 3 years → break open · claim 15 days, then Rs 5,000 a day" · "Joint, both sign, one dies: survivor + nominee (else heirs)" · "POS cash 2,000 / 10,000 a month" · "Third-party: agency = fee, no risk · no referral for insurance · not inside the bank · voluntary, no gifts"
+For next time, a question about you. If a bank wants to know tomorrow whether you are a good borrower, whom can it ask? And what would they say about you? || Homework: whom does a bank ask about you?
+Chethan writes a polite letter to an insurance company. A watch is lying beside it, still in its box. || Next: the credit score

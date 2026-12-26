@@ -1,0 +1,82 @@
+# B16c · "The Paper That Is Worth a Ship" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B16 (documents under a letter of credit)
+- Syllabus: B11.4, B11.5 (documents under LC, bill of lading).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siraj (imports dates), Hassan's envelope from Basra. Case: Arunavati Commercial Bank, Digras: Bhavna, Mr Jaiswal, Rehana, Digras Pumps.
+- Greeting / goodbye: fresh for B16c.
+===
+## Opening
+The envelope is here. It is thick and yellow, it comes from Basra, and it lies unopened on Keerthana's desk at Kadamba Bank in Hosapete. She has washed her hands. Come closer, but do not breathe on it. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+In it are Hassan's papers for two thousand boxes of dates. One of them is worth as much as all the boxes. You were asked which one. || Homework: which document gives the right to the goods?
+It is the bill of lading. And we take it out last, like the best sweet. || BILL OF LADING
+## The small ones first
+On top lies a short paper, the bill of exchange. It says, pay so much. Who wrote that? The one who wants money, the seller. That is Hassan. The letter of credit calls him the beneficiary. In the exam, a wrong option will say that Siraj, the buyer, draws it. No. || BILL OF EXCHANGE (draft): drawn by the BENEFICIARY / exporter, not by the importer
+Then the commercial invoice. Two thousand boxes of dates, so much per box. It is from Hassan too. || COMMERCIAL INVOICE: made by the seller (Article 18)
+And in this one every word counts. The goods must be described exactly as in the letter. || Description of goods must match the LC STRICTLY
+Then the packing list. It says what is in which box. || PACKING LIST
+Next, the certificate of origin. It says, these dates grew in Iraq. The customs office wants it. || CERTIFICATE OF ORIGIN
+And if the ship sinks? There is a paper for that as well, the insurance policy. || INSURANCE document (Article 28)
+Who draws the bill of exchange under a letter of credit: the seller, or the buyer? || Bill of exchange drawn by? || 4
+The seller. || Beneficiary
+## The big one
+And now the bill of lading. When the boxes were loaded on the ship, the shipping company signed it. It does three things at once. || BILL OF LADING (B/L): signed by the carrier, 3 FUNCTIONS
+First, it is a receipt. We have got two thousand boxes. || 1. RECEIPT for the goods
+Second, it shows that there is a contract. We bring them to Mumbai. || 2. EVIDENCE of the CONTRACT of carriage
+Third, and that is the secret of it. Whoever holds this paper in the right way, gets the boxes. It is a document of title. || 3. DOCUMENT OF TITLE to the goods
+So Hassan can sell the dates while they are on the sea. He signs on the back and gives the paper away. || Transferred by ENDORSEMENT and delivery
+Is it then a negotiable instrument, like a cheque? Not quite. The Negotiable Instruments Act lists only three such instruments. So people say it is nearly one, quasi-negotiable. || QUASI-negotiable: not a negotiable instrument under s. 13, NI Act
+Which three jobs does a bill of lading do? || B/L: three functions? || 8
+A receipt, the proof of a contract, and a title to the goods. || Receipt · contract · title
+## What can be wrong with it
+Keerthana reads it slowly. Here it says, shipped on board, and a date. Good. || "SHIPPED ON BOARD" + date ✓
+Sometimes it says only, received for shipment. That means, the boxes are still lying at the port, not on the ship. For such a paper we do not pay. || "RECEIVED FOR SHIPMENT" only ✗: not accepted without an on-board note
+And is it clean? If the captain had written, forty boxes are wet, it would not be a clean bill of lading. || CLEAN: no remark about damaged goods or packing (Article 27)
+Then she counts. There are three originals, and all three must be here. If one is missing, somebody else could go to the port with it. || Issued in a SET, e.g. 2, 3 or 4 originals → the FULL SET must be presented
+And one more kind. Somebody has rented a whole ship, and writes his own bill for it. That is a charter party bill of lading. We take it only if the letter allows it. || CHARTER PARTY B/L: NOT accepted unless the LC permits it
+Look at three. One says, received for shipment. One is a clean one, on board, all three originals. One is a set of three, and one is missing. Which one can Keerthana accept? || Received for shipment · clean, on board, full set · one original missing → which? || 8
+Only the second. || Clean, on board, full set
+## By air, by road, by post
+Flowers do not go by ship. They fly. Then there is an air waybill. It is a receipt and a contract. But it is not a document of title. || AIR WAYBILL (Article 23): receipt + contract, NOT a document of title
+Why not? The flowers are there before the paper. The airline gives them to the person whose name is written on it. || Goods go to the named consignee
+And a small parcel goes by post. The post office gives a receipt, and it says only, we have taken your parcel. || POST PARCEL RECEIPT (PPR), courier receipt (Article 25): only an acknowledgement
+It is not a document of title, and it is not negotiable. And nobody sends two thousand boxes like that. It is for small things. || NOT a title · NOT negotiable · only SMALL consignments
+Still we take it, if the letter allows the post. || Accepted if the LC permits post / courier
+A bill of lading, an air waybill, a post parcel receipt. Which one gives a right to the goods? || B/L · air waybill · post parcel receipt → title? || 6
+Only the bill of lading. || Bill of lading
+## How long, and what then?
+How long may we take to check the papers? Five banking days, not more. We begin to count on the day after the papers have come. || Examination: max 5 BANKING DAYS (Article 14)
+We look only at the papers, at their face. Not at the harbour, not at the dates. || On their FACE alone
+If something does not match, that is a discrepancy. We must say so within this time, and name every discrepancy at once. Then Siraj may still say, it does not matter, I will accept them. || DISCREPANCY: one notice, all points (Article 16) · applicant may WAIVE it
+The papers came on a Monday, and no bank holiday is near. The bank is closed on Saturday and Sunday this week. By which day must we give our answer? || Received Monday · 5 banking days after → by? || 8
+By the next Monday. The days after the arrival count. || Tuesday to Friday = 4, Monday = 5
+One small rule of our own branch, before we leave the desk. Our blank letter of credit forms lie in the safe, like blank cheques. They are counted every day, and two of us sign. || Blank LC forms: SAFE CUSTODY, balanced DAILY, JOINT signatures
+## Digras, Arunavati Commercial Bank
+Now some practice, with another envelope. In Digras, at the lake, Bhavna works for Arunavati Commercial Bank, and she reads papers with a ruler. || Case: Arunavati Commercial Bank, Digras · Bhavna
+Mister Jaiswal's seller sent an invoice for red chillies. The letter says, dried red chillies. Can she just pay? || Q1. LC "dried red chillies" · invoice "red chillies" → pay? || 6
+No. The description does not match. || Strict compliance of the invoice
+Rehana has an air waybill in her hand. She wants to sell the goods in the air, by signing on the back. Does that work? || Q2. Air waybill endorsed to a buyer → transfers the goods? || 6
+No. It is not a document of title. || Not a title
+Digras Pumps gets a bill of lading from a rented ship. The letter says nothing about it. Does Bhavna take it? || Q3. Charter party B/L, LC silent → ? || 6
+No. || Not accepted
+And a small box of screws came by post, as the letter allows. The seller shows the post office receipt. Is that good enough? || Q4. Post receipt, LC permits post → accept? || 6
+Yes. || Acceptable
+## Five questions, the way they come in the paper
+Five from the paper. One. Which of these is a document of title: the bill of lading, the air waybill, or the invoice? || 1. Document of title: B/L · air waybill · invoice? || 5
+The bill of lading. || Bill of lading
+Two. Under a letter of credit, who draws the bill of exchange? || 2. Bill of exchange drawn by? || 4
+The beneficiary. || Beneficiary
+Three. How many of the originals of a bill of lading must be handed in? || 3. Originals to present? || 5
+All of them, the full set. || Full set
+Four. Which is wrong about a post parcel receipt: it is for small parcels, or it is negotiable? || 4. Wrong about a PPR: small parcels · negotiable? || 5
+The second one. It is not negotiable. || Not a title, not negotiable
+Five. How many banking days are there to check the papers? || 5. Days to examine documents? || 4
+Five. || 5 banking days
+## From memory
+Keerthana closes the envelope, and three things. One. The three jobs of a bill of lading? || Memory 1: three functions? || 7
+Receipt, contract, title. Second. What must the words on it say about the ship? || Memory 2: which words? || 5
+Shipped on board. And the last. Why is an air waybill not a document of title? || Memory 3: why not a title? || 7
+Because the goods go to the person who is named on it, not to the one who holds it. || Named consignee
+Siraj may take the bill now, because he has paid. He holds it with two hands and says to it: you are my two thousand boxes. You say that they are on the ship, that somebody brings them, and that they are mine. If I had let them fly, you would be only a receipt. And if you had one brother missing, nobody would believe you. || M: centre "B16c: documents under LC" · "Draft: drawn by the seller · invoice: description exact · packing list, origin, insurance" · "Bill of lading: receipt, contract, title · on board, clean, full set · charter party only if allowed" · "Air waybill, post receipt: no title" · "5 banking days, on the face, one notice" · "Blank LC forms: safe, daily count, two signatures"
+Many people here sell to each other inside India, and nobody opens a letter of credit. They write a bill, wait ninety days, and need the money today. How could a bank help them? || Homework: seller has a 90-day bill and needs money today → what can a bank do?
+In the evening Siraj sends a photo from the port. Two thousand boxes, and no sand. || Next: bills and bill finance

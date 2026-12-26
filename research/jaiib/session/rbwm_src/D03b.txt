@@ -1,0 +1,108 @@
+# D03b · "Two thousand a month" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Mutual funds: NAV, open and close-ended, interval, kinds (equity, debt, hybrid, money market, sector, index, ELSS), SIP and SWP, loads, expense ratio, cut-off, tax on dividends, REITs, bank as agent; second part of the plan of D03
+- Syllabus: D1.8, D1.9 (mutual funds; real estate).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Shalini, Vanajakshi, Mr Hegde. Case: Mahendratanaya Commercial Bank, Mandasa: Tarun, Mrs Pires.
+- Greeting / goodbye: fresh for D03b.
+===
+## Opening
+Four hundred-rupee notes, two five-hundreds, and the rest in tens. Shalini has counted her two thousand twice on the desk in Bhadra Bank. Is this not ridiculous, she asks, next to my mother's one crore? Good morning. We think, not in the least. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+In our last class I asked you at the end, are two thousand rupees a month enough to invest? || Homework: Rs 2,000 a month: is that enough to invest?
+Yes, if many people like Shalini put their money together. || Yes: many small sums together
+## One pot for many
+One good share costs three thousand rupees. With her two thousand she cannot even buy one. || One share: Rs 3,000 · her money: Rs 2,000
+But if a lakh of people put their money into one pool, a manager can buy fifty different shares for them. And each of them owns a small part of everything. That is a mutual fund. || MUTUAL FUND: many savers, ONE pool, many shares and bonds
+Why is this better than one single share? Because of diversification. If one company goes bankrupt, forty-nine are still there. || Why: DIVERSIFICATION · professional manager · less risk than single shares
+But nobody guarantees that she gets all her money back. || NO guarantee of the money
+A colleague says, a mutual fund guarantees at least your capital. Is that right? || "A mutual fund guarantees your capital" → ? || 5
+No. There is no guarantee. || Wrong
+## What does a piece cost?
+Her part of the pool is counted in units. How much is one unit worth? || UNIT
+We take all the assets of the fund, subtract what it owes, and divide the rest by the number of units. The result is the net asset value, N-A-V. || NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units
+A fund has assets of fifty crore, it owes two crore, and it has four crore units. What is its net asset value per unit? || (50 − 2) crore ÷ 4 crore units = ? || 10
+Twelve rupees. || Rs 12
+The fund calculates it again on every business day. || Every business day
+A week later one unit costs twelve rupees fifty. Shalini invests two thousand rupees. How many units does she get? || Rs 2,000 ÷ Rs 12.50 = ? || 9
+A hundred and sixty units. || 160 units
+And there is a cut-off time to get the price of the same day. For most funds it is three in the afternoon. For the very short-term ones, half past one. || Cut-off: 3 PM · liquid, overnight funds (buying): 1.30 PM
+## Open or closed?
+Can she take her money out whenever she likes? That depends on the kind of fund. || Two kinds of doors
+In an open-ended fund she can buy and sell units on any business day, directly with the fund, at the net asset value. || OPEN-ENDED: NO end date · buy and sell any day with the fund, at NAV
+In a close-ended fund she can buy units from the fund only at the start, in the new fund offer. Then the fund is closed for some years. || CLOSE-ENDED: buy only at the start (NEW FUND OFFER) · fixed term
+And if she needs money before that? She can sell her units to somebody else on the stock exchange. || Out earlier: sell on the STOCK EXCHANGE, at market price
+There is also a third kind, the interval fund. It opens only at fixed times. || INTERVAL FUND: opens at fixed times
+Shalini may suddenly need the money for a hospital. Should she take an open-ended or a close-ended fund? || May need it any day → open or close-ended? || 5
+An open-ended fund. || Open-ended
+## What is in the pot?
+The next question is, what does the fund buy? An equity fund buys shares. It moves the most, and it needs a long time. || EQUITY fund: shares, long time
+A debt fund buys bonds, and it is calmer. || DEBT fund: bonds
+A hybrid fund buys both. It suits somebody who wants a regular income and some growth. || HYBRID (balanced): regular INCOME + some GROWTH (asked)
+A money market fund buys very short-term papers, like Treasury Bills. It is for money that you need back in a few weeks or months. || MONEY MARKET fund: T-Bills and the like, for weeks and months · LIQUID (asked 5 times)
+A sector fund buys only one industry, for example only medicine companies. That is risky. || SECTOR fund: one industry, more risk
+A diversified fund buys many industries, so it is less risky. || DIVERSIFIED fund: many industries
+And an index fund simply copies an index like the Nifty. It needs no star manager, so its cost is low. || INDEX fund: copies an index (Nifty, Sensex) · PASSIVE · low cost
+A company has twenty lakh that it does not need for two months. Which fund suits it? || Company, spare cash for 2 months → which fund? || 6
+A money market fund. || Money market fund
+A retired teacher wants safety, and a regular income. What suits her? || Retired teacher: safety, regular income → ? || 6
+A conservative hybrid fund, with mostly bonds. || Conservative hybrid / debt fund
+## Three years for the tax
+One equity fund also saves tax, the Equity Linked Savings Scheme, E-L-S-S. || EQUITY LINKED SAVINGS SCHEME (ELSS)
+For that the money is locked for three years. This is the shortest lock-in among the tax-saving investments. || LOCKED for 3 YEARS from allotment (asked 10 times) · shortest among tax savers
+You can deduct up to one and a half lakh a year, but only if you have chosen the old tax regime. || Deduction up to Rs 1.5 LAKH · only in the OLD tax regime · monthly plan: each instalment has its own 3 years
+For how many years is money in an E-L-S-S fund locked? || ELSS: locked for? || 5
+For three years. || 3 years
+## Drop by drop
+Now back to the two thousand a month. Shalini does not have to guess the best day. She invests the same amount every month, on the same date. This is a systematic investment plan, S-I-P. || SYSTEMATIC INVESTMENT PLAN (SIP): fixed sum, regularly
+When units are cheap, she gets more of them. When they are costly, she gets fewer. So her average price stays reasonable. This is called rupee cost averaging. || More units when cheap, fewer when costly: RUPEE COST AVERAGING
+In January one unit costs ten rupees, in February it costs twenty. She invests two thousand each month. How many units does she have after both months? || Rs 2,000 at Rs 10 · Rs 2,000 at Rs 20 → units? || 12
+Three hundred. Two hundred from January, and a hundred from February. || 200 + 100 = 300
+She paid four thousand rupees for three hundred units. So her average price is thirteen rupees thirty-three, and not fifteen. || 4,000 ÷ 300 = Rs 13.33
+Her mother needs the opposite, a fixed amount out of the fund every month. This is a systematic withdrawal plan, S-W-P. || SYSTEMATIC WITHDRAWAL PLAN (SWP): fixed sum OUT, regularly · for retired people
+## What does it cost?
+What does a fund cost? There was once a fee for entering, the entry load. It has been abolished. || ENTRY LOAD: abolished
+If you leave early, there may still be an exit load. || EXIT LOAD: possible, if you leave early
+And every year the fund takes a percentage for its work. This is the total expense ratio. You do not see it on a bill, so you must ask for it. || TOTAL EXPENSE RATIO (TER): yearly cost, % of the fund
+If the fund pays a dividend, you pay tax on it at your own income tax rate. || DIVIDENDS: taxed at YOUR rate since April 2020 (old: tax-free for you)
+The rules for all this are in the new SEBI regulations for mutual funds, in force since the first of April twenty twenty-six. || SEBI (Mutual Funds) Regulations, 2026, from 1 April 2026
+And what is the role of the bank? It is only an agent. It earns a fee, and it keeps the units of its customers separate from its own. || BANK: AGENT for a fee · no risk · no guarantee · keeps customers' units separate
+A clerk promises a customer, the bank guarantees this fund. May he say that? || "The bank stands good for this fund" → allowed? || 5
+No. The bank is only an agent, and nobody guarantees the fund. || No
+## A piece of a tower
+Vanajakshi asks, and what about property? I would like to own a piece of an office tower. That is possible too. || A piece of an office tower?
+There is the real estate investment trust, R-E-I-T, called a reet. It owns buildings, rents them out, and shares the rent with its investors. || REAL ESTATE INVESTMENT TRUST (REIT): owns, lets, shares the RENT
+Do not mix it up with a real estate fund. The trust owns the buildings itself, and shares the rent. The fund usually only buys shares of property companies. || REIT: owns buildings, pays out rent · REAL ESTATE FUND: buys shares of property companies
+Even small investors can join, with little money. || For SMALL investors, too (asked)
+It is regulated by SEBI, not by RBI. || Regulator: SEBI
+By the rules, such a trust has at least two hundred investors and fifty crore rupees, and at least eighty per cent of its money is in property. || At least 200 investors · Rs 50 CRORE · 80 % in real estate
+Who regulates such a trust, RBI or SEBI? || REIT: RBI or SEBI? || 5
+SEBI. || SEBI
+## Mandasa, Mahendratanaya Commercial Bank
+Now some practice. In Mandasa, Tarun of Mahendratanaya Commercial Bank has a list of customers and their wishes. || Case: Mahendratanaya Commercial Bank, Mandasa · Tarun
+A coconut trader wants a regular income, and some growth. Which fund suits him? || Q1. Regular income + some growth → ? || 5
+A hybrid fund. || Hybrid
+A young teacher is in the old tax regime. She wants to save tax, and she can leave the money for three years. Which fund suits her? || Q2. Tax saving, 3 years → ? || 5
+An Equity Linked Savings Scheme. || ELSS (old regime)
+A man has units of a close-ended fund, and he needs money after one year. Where can he sell them? || Q3. Close-ended, needs money now → ? || 6
+On the stock exchange. || Stock exchange
+And Mrs Pires, the manager, asks for a net asset value. The fund has assets of ninety crore, no debts, and three crore units. What is the answer? || Q4. 90 crore ÷ 3 crore units → ? || 7
+Thirty rupees. || Rs 30
+## Five questions, the way they come in the paper
+Five questions from past papers now. One. What is the main advantage of a mutual fund over a single share? || 1. Fund against single shares: main gain? || 6
+Diversification. || Diversification
+Two. When can you buy units of a close-ended fund directly from the fund? || 2. Close-ended: buy from the fund when? || 6
+Only at the start, during the new fund offer. || Only during the new fund offer
+Three. What does S-I-P stand for? || 3. SIP? || 6
+Systematic investment plan. || Systematic Investment Plan
+Four. What is the price of one unit called? || 4. Price of a unit? || 5
+Net asset value. || NAV
+Five. Which fund simply copies an index? || 5. Copies an index? || 5
+An index fund. || Index fund
+## From memory
+The notes are in the envelope. Before we finish, let us check three things from memory. One. How do you calculate the net asset value? || Memory 1: NAV? || 8
+Assets minus what the fund owes, divided by the number of units. Two. For whom is a systematic withdrawal plan useful? || Memory 2: withdrawal plan: for? || 6
+For somebody who needs a regular income, like a retired person. And the last one. Which charge has been abolished, the entry load or the exit load? || Memory 3: abolished: entry or exit load? || 5
+The entry load. || Entry load
+Shalini has filled in the form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon. || M: centre "D03b: mutual funds" · "One pot, spread risk, no guarantee" · "NAV = (assets − debts) ÷ units" · "Open: any day · close-ended: exchange · interval" · "Equity, debt, hybrid, money market, sector, index, ELSS 3 years" · "SIP in, SWP out" · "REIT: SEBI, rent"
+If your money grows by eight per cent a year, asks Mr Hegde, in how many years will it double? You can do that in your head. || Homework: 8 % a year: doubled in how many years?
+The balloon has been bought from the man with the parrot. || Next: old age, wills, and three small rules

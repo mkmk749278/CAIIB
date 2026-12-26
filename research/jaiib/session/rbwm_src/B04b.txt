@@ -1,0 +1,115 @@
+# B04b · "A loan that nobody took" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Credit information companies and rating agencies; who sends what and how often; the free report; what may not be in it; how a mistake is corrected, 30 days and Rs 100 a day; second half of the plan of B04
+- Syllabus: B3.8 to B3.11 (credit bureaus, reports, issues, mistakes, dispute).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Nagaveni (tailor) with a wrong loan in her report. Case: Gayathri Commercial Bank, Alathur: Suhara, Mr Nambiar.
+- Greeting / goodbye: fresh for B04b.
+===
+## Opening
+Nagaveni has brought her sewing scissors to Bhadra Bank, and she is so angry that Lokesh, our cashier, would like to take them away from her. Come quickly, but sit down slowly. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+She is a tailor, and she wanted a loan for a second machine. Refused. In her report there is a motorcycle loan, unpaid for five months. || A motorcycle loan, 5 months unpaid
+I cannot even ride a bicycle, she says. || "I cannot even ride a bicycle"
+So here is your question, and it has become serious. Whom must she call, the company that made the report, or the bank that sent the number? || Homework: whom does she call?
+She may write to either of them. But only one can change it. We shall see which one. || Either · but only ONE can change it
+## The four who write everything down
+Who has made this report? A credit information company, C-I-C. People say credit bureau. || CREDIT INFORMATION COMPANY (CIC) = credit bureau
+It does not lend and does not decide. It only collects what banks tell it about their borrowers. || Collects data from lenders · gives REPORTS and SCORES
+In India there are exactly four of them. TransUnion CIBIL, Equifax, Experian, and CRIF High Mark. || FOUR CICs: TransUnion CIBIL · EQUIFAX · EXPERIAN · CRIF HIGH MARK
+They work under a law of two thousand five, the Credit Information Companies Regulation Act. And RBI gives them the registration, by Section five of it. || CICRA, 2005 · certificate from RBI, SECTION 5
+In the options there is always a stranger among the four, CRISIL. This has been asked fifteen times. || CRISIL ✗ not a credit bureau (asked 15 times)
+CRISIL is something else, a credit rating agency. It looks at companies and their bonds, and it gives letters, like triple A. It does not know Nagaveni. || CREDIT RATING AGENCY (CRA): rates COMPANIES and bonds, letters like AAA · under SEBI
+Others of that kind are ICRA, CARE, and India Ratings. || CRISIL · ICRA · CARE · India Ratings · Brickwork · Acuite · Infomerics
+Old books say, there are seven of them. SEBI has registered new ones since then, so be careful with that number. || Old answer: 7 · SEBI: 8 on 31 March 2026, a ninth since then
+So, people and their debts, that is the bureau, under RBI. Companies and their bonds, that is the rating agency, under SEBI. || BUREAU: persons and borrowers, RBI · RATING AGENCY: companies, SEBI
+Equifax, ICRA, Experian. Which one does not belong to the others? || Equifax · ICRA · Experian: which is different? || 6
+ICRA. It is a rating agency. || ICRA = rating agency
+## Four reports, four numbers
+Nagaveni has two reports. One shows six hundred and ten, and the other six hundred and thirty-five. One of them must be lying, she says. || 610 and 635: who is lying?
+Neither. Each company calculates in its own way. The scale is the same, from three hundred to nine hundred, but the recipe is not. || Same scale, own MODEL → different scores are normal
+And why does her name appear with all four? Because each bank must be a member of all four, and send its data to all of them. || Every lender must be a member of ALL FOUR
+Joining costs a bank at most ten thousand rupees, and each year at most five thousand. || Membership: at most Rs 10,000 once · at most Rs 5,000 a year
+So nobody can say, we were not told. || No excuse
+A small bank says, we only report to one bureau, that is enough. Is it? || Report to one bureau only → enough? || 5
+No, to all four. || All four
+## How often do they write?
+Once, the banks sent their lists once a month. Whoever had repaid on the second, was still a debtor in the report at the end of the month. || Before: once a month
+That was unfair. So now it is done weekly. On the ninth, the sixteenth, the twenty-third, and on the last day of the month. || Since 1 JULY 2026: WEEKLY: 9th · 16th · 23rd · LAST DAY of the month
+On the first three of these dates, only the changes are sent, within four days. || Weekly file: changes only, within 4 CALENDAR DAYS
+And the full monthly list must reach the bureau by the fifth of the next month. || Full file of the month: by the 5TH of the next month
+If the bureau finds something that does not fit, it sends it back within three days. || Bureau returns faulty data within 3 DAYS
+Somebody pays the last instalment of a loan on the tenth. On which day does the bank next collect its data for the bureau? || Paid on the 10th → next reporting date? || 7
+On the sixteenth. || 16th
+## What is inside, and what is not
+Our manager Poornima puts the report on the table. First comes who Nagaveni is, her name and her PAN. Then comes every loan, month by month, paid or not. || Credit INFORMATION REPORT (CIR): identity · all loans · payments month by month
+Not inside, her savings, her deposits, her shares. || NOT inside: savings · deposits · investments
+And one more thing may not be in it. That another bank has once refused her a loan. || Loans that were REFUSED may NOT be reported
+Why? One no would bring the next no, for no reason. || Protects from stigma
+And how did she get this paper? Free of charge. Every person may ask each of the four for one full report a year, with the score. || FREE FULL CREDIT REPORT: ONCE a year from EACH bureau
+The year is from January to December. And this right began on the first of January twenty seventeen. The paper likes to write twenty nineteen. || Calendar year · since 1 JANUARY 2017 (not 2019)
+Whenever a bank checks the report, the customer gets an alert, and also whenever a bank reports a missed payment. || ALERT by SMS or email: when someone looks · when a default is reported
+How many free full reports can Nagaveni get in one year, if she asks all four bureaus? || Free reports from all four in one year? || 7
+Four, one from each. || 4
+## Whose motorcycle is it?
+Rahmath compares the letters of the PAN. She finds it. Another Nagaveni, in Chitradurga, with nearly the same number. || Mix-up of two persons
+That is the most common mistake. Two people with a similar name are taken for one. || Frequent mistakes: 1. IDENTITY mixed up
+So banks must send all numbers they have, PAN, voter card, and the central K-Y-C number. || Full identifiers: PAN · voter ID · CENTRAL KYC number
+The second one. A loan was repaid long ago, and in the report it is still alive. || 2. CLOSED loan still shown as active
+The third, one loan is shown twice. The fourth, the limit or the amount is wrong. || 3. DUPLICATE loan · 4. wrong limit or balance
+And the worst one. Somebody took a loan with her papers, and it was theft. || 5. Loan taken by a thief: IDENTITY THEFT
+A man paid off his car loan in March and got his certificate. In August the report still says, unpaid instalments. Which of these mistakes is it? || Repaid in March, still "unpaid" in August → which mistake? || 7
+A closed loan is still shown as active. || Closed loan not updated
+## Who can change it?
+Now to your question. The bureau did not invent the motorcycle. A bank had sent it. So only this bank can say, it was wrong. || The LENDER sent it → correction at the SOURCE
+The bureau may not change anything by itself, without the bank. || CIC cannot change data on its own
+On the report there is a nine-digit number called the control number. Nagaveni includes it in her complaint so that they find that exact report. || CONTROL NUMBER on the report: quote it in the dispute
+And how long may it take? Thirty days in all. Twenty-one for the bank, and the remaining nine for the bureau. || 30 CALENDAR DAYS: 21 (bank) + 9 (bureau)
+And if it takes longer? Then she gets money, a hundred rupees for each day. || Delay → Rs 100 a DAY to the customer
+The money must be in her account within five working days after the matter is settled. || Paid within 5 WORKING DAYS after the solution
+Nagaveni complained on the first of a month. It was put right after forty-two days. How much does she get? || Solved after 42 days → compensation? || 12
+One thousand two hundred rupees. Twelve days too many, a hundred for each. || 12 × Rs 100
+But this money is only for wrong data. Someone who says, my score should be higher, your formula is bad, gets nothing. || NO compensation for a quarrel about the FORMULA of the score
+And if her complaint is refused? Then they must tell her why. || Refused → REASONS must be given
+## And the others who have read it?
+One bank has already refused her because of that motorcycle. What about it? || Those who read the wrong report?
+Everyone who got the wrong report in the last six months, gets the right one, free. || Corrected report, FREE, to all who got the wrong one in the LAST 6 MONTHS
+So that it does not happen again, every bank has an officer for these complaints, a nodal official. || NODAL OFFICIAL for bureau complaints in every lender
+And twice a year it must review why these reporting mistakes happen. || ROOT CAUSE analysis every HALF-YEAR · quality index of data reviewed half-yearly
+Three beliefs before we go on. Closing an old card makes my score better. Checking my report makes it worse. Using my debit card builds a history. How many of these three are true? || Closing old cards helps · own check hurts · debit card builds history: how many TRUE? || 12
+None. A shorter history hurts, your own look does nothing, and a debit card is no credit. || None of the three
+## Who owns the bureau?
+One last set of exam rules about the bureaus themselves. Because these companies know everything about us, no single person may own much of them. || Ownership of a CIC
+Ten per cent of the capital, not more. || One person: at most 10 %
+Foreign investors together may hold up to forty-nine per cent, or up to a hundred per cent if the shares are widely spread among many owners. || FOREIGN investment: up to 49 % · well diversified: up to 100 %
+And its computers must have a certificate for security, I-S-O twenty-seven thousand and one. || ISO 27001 certified
+A rich man wants to buy a quarter of a credit bureau. Is that possible? || One person, 25 % of a bureau → possible? || 5
+No. Ten per cent is the maximum limit. || Max 10 %
+## Alathur, Gayathri Commercial Bank
+Now some practice. Another angry visitor, and you are the one who helps. In Alathur, Suhara sits at the help desk of Gayathri Commercial Bank. || Case: Gayathri Commercial Bank, Alathur · Suhara
+A farmer says, CRISIL has given me a bad score. Can that be true? || Q1. "CRISIL gave me a bad score" → possible? || 7
+No. Scores of persons come from the four credit bureaus. || CRISIL rates companies
+He wants a second free report from the same bureau in the same year. Does he have a right to it? || Q2. Second free report, same bureau, same year → ? || 6
+No. Only one a year from each. || One per calendar year per CIC
+His repaid loan is still shown as open. Mr Nambiar, the manager, says, write to the bureau, it is not our business. What is wrong? || Q3. "Not our business" → ? || 8
+The bank sent the data. So it must correct them at the source. || Correction at the source
+It is solved after thirty-five days. What does the farmer get? || Q4. Solved after 35 days → ? || 9
+Five hundred rupees, for five days. || 5 × Rs 100
+## Five questions, the way they come in the paper
+Five from the paper. One. How many credit information companies are there in India? || 1. How many CICs? || 4
+Four. || 4
+Two. Which law governs them? || 2. Which Act? || 6
+The Credit Information Companies Regulation Act of two thousand five. || CICRA, 2005
+Three. CIBIL, ICRA, CARE, CRISIL. Which one is not a rating agency? || 3. Which is NOT a rating agency? || 6
+CIBIL. || CIBIL (a credit bureau)
+Four. Since when has there been a free full report each year? || 4. Free report since? || 6
+Since the first of January twenty seventeen. || 1 January 2017
+Five. Which number do you quote in a dispute about your report? || 5. Dispute: which number? || 5
+The control number. || Control number
+## From memory
+The scissors are back in the bag, so let us check three things from memory. One. On which four days of the month do banks collect the data? || Memory 1: four reporting days? || 11
+The ninth, the sixteenth, the twenty-third, and the last day. Two. How are the thirty days of a complaint divided? || Memory 2: 30 days = ? + ? || 8
+Twenty-one for the bank, nine for the bureau. And the last one. May a refused loan be shown in the report? || Memory 3: refused loan in the report? || 5
+No. || No
+Three weeks later Nagaveni is here again, without scissors, but with a shirt for Lokesh. It has a pocket for a calculator. The motorcycle is gone, and the second machine is already humming. || M: centre "B04b: the four bureaus" · "CIBIL, Equifax, Experian, CRIF High Mark · CICRA 2005, RBI" · "CRISIL, ICRA, CARE = rating agencies, SEBI" · "Lender: member of all four, weekly: 9, 16, 23, last day" · "Report: loans, not deposits, not refusals" · "Free once a year from each, since 1 Jan 2017" · "Mistake: control number → source corrects → 21 + 9 = 30 days → Rs 100 a day" · "Corrected report to all of the last 6 months"
+And your question until we meet again. A shop owner takes in cash forty times a day, and pays it out again. The bank gives him no interest. Why does he still want exactly this account? || Homework: no interest, and still he wants it: why?
+Lokesh puts the calculator into the pocket. It hangs a little to the left. || Next: current accounts

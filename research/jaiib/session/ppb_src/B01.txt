@@ -1,0 +1,92 @@
+# B01 · "May I Have Eight Lakh?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B01 (principles of lending, risks, who may borrow)
+- Syllabus: B1.1, B1.2, B1.3 (principles of lending, risks, borrowers).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Pavan (17). Case: Krishnaveni Commercial Bank, Wai: Amruta, Tukaram, Gauri Traders, Zakir.
+- Greeting / goodbye: fresh for B01.
+===
+## Opening
+For many classes people have carried money into Kadamba Bank in Hosapete. Today a man wants to carry some out. Pull your chair to the other side of the desk, because now we are the ones who must be careful. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+He is Rudresh, he has a bakery behind the bus stand, and he smells of cardamom. I need a bigger oven, he says. May I have eight lakh? || Rudresh, bakery · wants Rs 8 lakh for an oven
+Keerthana looks at his honest face and would like to say yes at once. Our manager Gowri puts a hand on her arm. Whose money are you about to give him? || Whose money is it?
+It is Savithramma's pension, and the coins of the tea stall. They sleep well, because we ask questions. Six questions, before every loan. The books call them the cardinal principles of lending. || Depositors' money → 6 CARDINAL PRINCIPLES OF LENDING
+## Six questions before a yes
+Number one is the one that you would ask your own cousin. Will I get it back? That is safety. || 1. SAFETY: will the loan be REPAID?
+And it has two halves. Is he able to pay, and does he want to pay? There are people with plenty of money who still do not want to repay. || Safety = CAPACITY (cash flow) + WILLINGNESS (character)
+Number two. When do I get it back? Tomorrow Savithramma may stand here and want hers. If all our money is baked into ovens for twenty years, we have a problem. That is liquidity. || 2. LIQUIDITY: money must come back in time for the depositors
+Number three. Do we earn something? We pay interest to depositors, salaries to staff, and the electricity bill. That is profitability. || 3. PROFITABILITY
+Number four. What is it for? An oven that bakes bread every day pays itself back. A wedding with an elephant does not. We ask for the purpose. || 4. PURPOSE: productive, lawful use
+Number five. Is all our money with bakers? If one day nobody eats bread, we fall together with them. So we spread it. || 5. DIVERSIFICATION OF RISK: many borrowers, trades, places
+And only then number six. If all goes wrong, what can we hold on to? The house, the machine, the gold. Security. || 6. SECURITY
+Why does this one stand at the end? Rudresh has a house, says Keerthana, it is worth forty lakh. So it does not matter if his bakery is any good? || House worth Rs 40 lakh, weak business → lend? || 7
+It matters very much. A bank wants its instalment, not his house. RBI says it clearly: security never replaces the question of whether he can repay. || Security / margin is NEVER a substitute for creditworthiness (RBI)
+Now try to say all six without looking. || Six principles? || 14
+Safety, liquidity, profit, purpose, spreading the risk, and security. || Safety · Liquidity · Profitability · Purpose · Diversification · Security
+The exam likes to smuggle a stranger into this row. Safety, purpose, sustainability, liquidity. Who does not belong? || Safety · purpose · SUSTAINABILITY · liquidity → stranger? || 6
+Sustainability. And if you see the long word collateralisation, that is a stranger too. || NOT among the six: sustainability · collateralisation
+## Five words that begin with C
+To find out if a man is safe, old bankers look at five things, and in English all of them begin with C. || THE 5 Cs OF CREDIT
+Character. Did he pay his flour merchant on time? Capacity. Is there something left at the end of the month? || CHARACTER: does he keep his word? · CAPACITY: can he pay from his income?
+Capital. How much of his own money is in the bakery? Somebody who risks nothing himself runs away faster. || CAPITAL: his own stake
+Collateral. What can he give us as a security? And conditions. How is the world around him, does a big factory open next door? || COLLATERAL: security · CONDITIONS: market, economy
+Which two of them belong to safety, the first of our six? || Which two Cs make up safety? || 6
+Character and capacity. He wants to, and he can. || Character + Capacity
+One year later Rudresh wants a higher limit. The clerk says, he has brought more gold, so give it to him. Is that a good enough reason to raise his limit? || More gold → higher limit? || 6
+No. We check again whether he can repay. The limit grows with his strength, not with his gold. || Higher limit only on a proper CREDIT ASSESSMENT
+## What can go wrong?
+Lending is a business with four kinds of worry. The first you know already. He does not pay. We call it credit risk. || CREDIT (default) RISK: the borrower does not pay
+The second is ours alone. We have lent out money for ten years that depositors can withdraw tomorrow. That is liquidity risk. || LIQUIDITY RISK: long loans, short deposits
+The third. Interest rates in the market move. Suddenly we must pay more for deposits, but our old loans still bring the old rate. So we earn less. That is interest rate risk, or market risk. || MARKET / INTEREST RATE RISK
+And the fourth. Too many eggs in one basket. Concentration. || CONCENTRATION RISK
+For this fourth one RBI has set a limit. It is measured by the core capital of the bank, that is its own money, the shares and the reserves. The books call it Tier one. To one single borrower a bank may give at most a fifth of that, twenty per cent. || LARGE EXPOSURES: one counterparty max 20 % of TIER 1 capital
+Does the same limit apply when we lend to another bank? Yes. A bank can fall too. So a loan to a bank is counted like any other big borrower. || Loans to other BANKS: also within the 20 % limit
+Our bank has a core capital of five thousand crore. A steel company wants a loan of eleven hundred crore from us alone. Can we sanction it? || Tier 1 = Rs 5,000 crore · one borrower wants Rs 1,100 crore → ? || 9
+No. A fifth is one thousand crore. || 20 % = Rs 1,000 crore
+## Who may sign for a loan?
+Now to the person himself. A borrower must be able to make a contract. He must be an adult of sound mind, and no law should bar him from borrowing. || Borrower: MAJOR (18+) · sound mind · not disqualified by law
+At the door stands a boy, Pavan, seventeen years old. I want to buy a motorcycle on a loan, he says, and I sign everything. || Pavan, 17 · wants a loan
+What is his signature worth? || Loan agreement with a minor → ? || 6
+Nothing at all. The contract never existed. Lawyers say void ab initio, void from the beginning. We could not get back one rupee from him. || VOID AB INITIO
+You met the others at the account desk. Let us see them again now, but with a new question: from whom do I get my money? || Who is LIABLE for the loan?
+In a Hindu family business, the Karta is personally liable with all his assets, while the other members are liable only up to their share in the family property. || HUF: KARTA unlimited · coparceners only up to their share
+Unless a grown-up member has signed with him. Then he is in it with all he has too. So we ask them to sign. || Adult coparceners who join or ratify: personally liable
+In a partnership firm, the rule is simple and strict: each one for all, and all for one. The bank can ask any single partner for the whole sum. || PARTNERSHIP: every partner JOINTLY AND SEVERALLY liable
+In a Limited Liability Partnership, an L-L-P, no partner pays from his own pocket. Only the L-L-P pays. If the bank wants the people behind it to answer too, they must promise it separately, each with a personal guarantee. || LLP: partners NOT personally liable → bank takes their PERSONAL GUARANTEE
+Now a puzzle that was really asked. A partnership firm wants a loan, and one of its partners is an L-L-P. For the firm's debt this L-L-P is liable like every partner. But the people behind the L-L-P have signed nothing. Can we go to their houses? || LLP is a partner in a firm → do we need more? || 9
+No. So before we lend, we ask for their personal guarantees. || LLP itself: liable as partner · its people: separate PERSONAL GUARANTEE
+And what about a young man who was admitted to the benefits of his father's partnership firm while he was a minor? When he turns eighteen, he has six months to say, I stay or I go. If he says nothing, he is in. || Minor admitted to benefits: 6 MONTHS after majority (or knowing) → public notice · silence = partner
+A company comes in three kinds. In most, the owners lose at most what they paid for their shares. It is limited by shares. In some, they have promised a fixed sum. It is limited by guarantee. And in a few there is no limit at all, the unlimited company. || COMPANY: limited by SHARES · limited by GUARANTEE · UNLIMITED
+With each kind we first read its founding document, the Memorandum of Association. If it borrows for something not written there, the loan is void against the company. || COMPANY: borrowing outside the MEMORANDUM = ULTRA VIRES, void
+And it does not help the bank to say we did not know. The law treats everyone as if they had already read it. || Doctrine of CONSTRUCTIVE NOTICE
+And how do all the banks know that it is the same borrower? From five crore rupees onwards, counted across all banks, every firm or company needs a number of its own with twenty characters. It is the Legal Entity Identifier, the L-E-I. || Exposure Rs 5 crore + → LEI, 20 digits
+## Wai, Krishnaveni Commercial Bank
+Far up the river, in Wai, Amruta sits at the loan desk of Krishnaveni Commercial Bank. She has a pot of tea and four files. || Case: Krishnaveni Commercial Bank, Wai · Amruta
+Tukaram wants a loan for a second tempo. He earns well, but he has three loans at other places which he never paid back. What is missing here? || Q1. Good income, three unpaid loans → which C is missing? || 7
+Character. He can, but he does not want to. || Character (willingness)
+Gauri Traders is a partnership with three partners. Two have run away. From the third Amruta asks the whole sum. May she? || Q2. Whole debt from one partner? || 6
+Yes. One for all. || Joint and several
+Zakir's company makes soap, and that is all its memorandum allows. Now it wants a loan to run city buses. What is the danger? || Q3. Loan outside the objects clause → what is the danger? || 7
+The loan would be void against the company. First the memorandum must be changed. || Ultra vires
+And half of all her loans are for turmeric. Which of the six principles would you show her? || Q4. Half of all loans to one trade → which principle? || 6
+Spreading the risk. || Diversification
+## Five questions, the way they come in the paper
+Five from the paper. One. Which principle means that the loan comes back? || 1. Which principle: funds will be repaid? || 5
+Safety. || Safety
+Two. How many cardinal principles are there? || 2. Cardinal principles: how many? || 4
+Six. || 6
+Three. A loan is given to a boy of seventeen. A: valid. B: void. C: valid if his friend signs. Which one? || 3. Loan to a 17-year-old: A valid · B void · C valid if a friend signs || 5
+B. || Void ab initio
+Four. A company limited by shares, one limited by guarantee, one limited by insurance. Which one does not exist? || 4. Limited by shares · by guarantee · by liability insurance → which does not exist? || 7
+The one limited by insurance. The third real kind is the unlimited company. || Insurance: no · third kind = UNLIMITED company
+Five. How much of its core capital may a bank give to one borrower? || 5. Single counterparty limit? || 5
+Twenty per cent. || 20 % of Tier 1
+## From memory
+Rudresh is still waiting, so be quick. Four things. One. What are the two halves of safety? || Memory 1: two halves of safety? || 6
+He can, and he wants to. Second. Name the five Cs of lending. || Capacity + willingness · Memory 2: 5 Cs? || 11
+Character, capacity, capital, collateral, conditions. Third. In a family business, who pays with everything? || 5 Cs · Memory 3: HUF? || 5
+The Karta. And the last. What comes first, the security, or whether he can repay? || Karta · Memory 4: security or capacity first? || 5
+Whether he can repay. Always. || Capacity first · security last
+So Gowri turns the file around and writes six words down the side. Will it come back, and when? What do we earn, and what is it for? Do we have too many bakers? And only at the bottom, the house. || M: centre "B01: before we lend" · "6 principles: safety, liquidity, profitability, purpose, diversification, security (never a substitute)" · "5 Cs: character, capacity, capital, collateral, conditions" · "Risks: credit, liquidity, interest rate, concentration (one borrower max 20 % of Tier 1)" · "Minor: void · HUF: Karta unlimited · firm: joint and several · LLP: take personal guarantees" · "Company: inside the memorandum · LEI from Rs 5 crore"
+And Rudresh? He needs an oven that stays for ten years, and he needs flour every week. Is it the same loan for both? Think about it, when you buy bread tomorrow. || Homework: an oven for 10 years, flour every week → one kind of loan or two?
+He leaves a paper bag on the desk. Inside are three warm buns, and no bribe, he says, only an argument. || Next: an oven and a sack of flour

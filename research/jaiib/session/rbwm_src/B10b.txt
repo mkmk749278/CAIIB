@@ -1,0 +1,102 @@
+# B10b · "Repo plus two and a half" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · How the rate of a loan is made: MCLR and its four parts, external benchmark, spread and reset; EMI and EPI; lending together with a finance company (co-lending), today's and old rules; second part of the plan of B10
+- Syllabus: B5.9 (processing of retail loans: pricing, co-lending).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Co-lending: rules in force since 1 January 2026.
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Suresh (borrower), Mr D'Costa (from a finance company). Case: Arjuna Commercial Bank, Srivilliputhur: Jeeva, Mrs Lourdes.
+- Greeting / goodbye: fresh for B10b.
+===
+## Opening
+Rahmath of Bhadra Bank has put a pumpkin on the loan desk, and next to it a small bag of spices. Suresh, who only came for his loan papers, looks from one to the other. Do not ask yet, she will explain it. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+In his papers it says, the rate is repo plus two and a half per cent. || "Repo + 2.5 %"
+Who decides the repo rate, and why must a loan hang on it? Our last class ended with this question. || Homework: why does the loan hang on the repo rate?
+Rahmath begins with the pumpkin. Its price is written at the market, and it is the same for everybody. That is the repo rate. The spices are what our bank adds. || Pumpkin: market price for all · spices: ours
+## The old kitchen
+To understand this, first look at the old way. There the bank cooked the whole rate in its own kitchen. || Before: the bank made its own benchmark
+The recipe was called the marginal cost of funds based lending rate, M-C-L-R. It has been used since April twenty sixteen. || MARGINAL COST OF FUNDS BASED LENDING RATE (MCLR), since 1 APRIL 2016
+Marginal means, what does the next rupee cost us, the one that we must borrow today? || Marginal = cost of the NEXT rupee
+The M-C-L-R has four parts. The first and largest one is this cost of new money, the marginal cost of funds. || 1. MARGINAL COST OF FUNDS
+The second is the negative carry on C-R-R, the Cash Reserve Ratio. A part of the money lies at RBI and earns nothing, and that costs us too. || 2. NEGATIVE CARRY on the CRR
+The third is operating costs, our staff and our branches. The fourth is the tenor premium, a little more if the loan runs longer. || 3. OPERATING COSTS · 4. TENOR PREMIUM (longer loan, higher)
+The bank calculated it again every month. But the customer's own rate often changed only once a year. || Reviewed monthly · customer's rate reset up to 1 year later
+And that was the problem. RBI lowered its rate, and the banks said, our own costs are still high. No customer could check that. || Problem: internal, slow, not visible
+Marginal cost of funds, negative carry on C-R-R, operating costs, the C-I-B-I-L score, tenor premium. Which of these is not a part of the M-C-L-R? || New money · CRR · running costs · CIBIL score · tenor: which is NOT in MCLR? || 8
+The C-I-B-I-L score. That belongs to the customer, not to the bank's own costs. || Four parts only
+## The pumpkin from outside
+So RBI said, use a rate that everybody can see, and that the bank cannot change. This is an external benchmark. || EXTERNAL BENCHMARK based lending rate (EBLR)
+The most common one is the repo rate. That is the rate at which RBI lends to banks. A committee of RBI decides it, and on the same day it is in every newspaper. || REPO RATE: RBI lends to banks at it · public
+A bank may also use the yield on Treasury Bills, that is, what the government pays when it borrows for three or six months. Or it may take another published benchmark. || Or: 3 or 6 months' TREASURY BILL yield · other published benchmark (FBIL)
+For which loans is it compulsory? For all new floating rate loans to individuals, like a home loan, a car loan or a personal loan. || COMPULSORY for new FLOATING loans to INDIVIDUALS (home, car, personal)
+And for floating rate loans to micro, small and medium enterprises. || and to MICRO, SMALL and MEDIUM enterprises
+To this benchmark the bank adds its spread. The spread covers its costs, and the risk of this customer. || RATE = BENCHMARK + SPREAD
+The repo rate is six per cent. With Suresh's spread of two and a half, what does he pay? || 6.0 + 2.5 = ? || 7
+Eight and a half per cent. || 8.5 %
+Now RBI raises the repo rate to six and a quarter. The bank must reset the customer's rate at least once in three months. || Repo 6.25 → reset at least once in 3 MONTHS
+With the same spread of two and a half, what is his new rate? || 6.25 + 2.5 = ? || 8
+Eight and three quarters per cent. And he can check it himself in the newspaper. || 8.75 %
+A large steel company takes a floating loan. Must the bank use the external benchmark for it? || Large steel company, floating loan → external benchmark compulsory? || 7
+No. It is compulsory only for individuals, and for micro, small and medium enterprises. || Not compulsory for large companies
+Last month a bank gave a home loan with a floating rate, and linked it to its own M-C-L-R. What is wrong? || New home loan on MCLR → ? || 6
+A new floating rate home loan must be linked to an external benchmark. || EBLR compulsory
+## The equal piece
+The rate is clear now. Suresh asks, and what is this E-M-I in my papers? It is the equated monthly instalment, the same amount every month. It contains a part of the loan and the interest. || EMI: principal + interest, EQUAL amount each month
+If the payment is not monthly, but for example every quarter, the general word is E-P-I, equated periodic instalment. || EQUATED PERIODIC INSTALMENT (EPI): any fixed interval · monthly = EMI
+In the beginning, most of it is interest. Towards the end, most of it goes towards repaying the principal, the loan amount itself. || First: mostly interest · later: mostly principal
+A farmer pays the same amount twice a year, after each harvest. Is that an E-M-I? || Same amount twice a year → EMI? || 5
+No, an E-P-I. An E-M-I is monthly. || EPI
+## Two pots on one fire
+So much for Suresh's rate. But must one bank give the whole loan alone? No, two lenders can also share it. At eleven, Mr D'Costa comes in. He works for a finance company, an N-B-F-C, a non-banking financial company. He knows every village within a hundred kilometres. But he has no cheap money. || Mr D'Costa: a finance company (NBFC)
+We have cheap money, but we do not know these villages. || Bank: cheap money, no reach
+So we lend together. He finds the customer, and both of us put money into the same loan. This is co-lending. || CO-LENDING: bank + NBFC fund the SAME loan, in an agreed proportion
+What does each side gain? We reach customers whom we would never meet, and he gets our cheap money. || BANK: new markets, last mile · NBFC: cheaper funds, more capacity
+And both lenders share the interest earned as well as the credit risk. || Share INCOME and RISK
+And the two agree on all this before the loan is given, not after. || Agreed BEFORE the loans are made
+A bank buys finished loans from a finance company, a year after they were made. Is that co-lending? || Bank buys year-old loans → co-lending? || 7
+No. Co-lending is agreed before, and both fund the loan from the beginning. || Ex-ante agreement
+## The new rules and the old
+Now be careful. The co-lending rules have changed since January twenty twenty-six, and past questions still use the old ones. || New rules since 1 JANUARY 2026
+How much of the loan must each partner keep in its own books? Today, at least ten per cent. || EACH keeps at least 10 % of every loan
+By the old rule, the finance company had to keep twenty, and the bank took up to eighty. || Old (2020): NBFC at least 20 %, bank up to 80 %
+Which loans can be given in this way? Today all kinds of loans, with or without security. || TODAY: all loans, secured or unsecured
+Under the old rule, only priority sector loans. || Old: only PRIORITY SECTOR
+If the loan is a priority sector loan, each partner can count its own share towards its priority sector target. || Each may claim priority sector for ITS share, if it qualifies
+And there is a time limit. After the loan has been paid out, the partner's share must be transferred within fifteen days. || Transfer of the share within 15 CALENDAR DAYS
+The partner who found the customer may also agree to bear a small part of any loan losses, up to five per cent. || Default loss guarantee: up to 5 %
+Which lenders may join a co-lending tie-up? Commercial banks, NBFCs, and housing finance companies. || Commercial banks · NBFCs, incl. housing finance companies · AIFIs
+But not the small finance banks, the payments banks, and the regional rural banks. || NOT: small finance, payments, local area banks, RRBs
+And who checks the customer? We may rely on the K-Y-C check that our partner has made. || Partner may RELY on the originating lender's customer identification
+A co-lending loan of ten lakh is given today. What is the smallest amount that Mr D'Costa must keep? || Loan Rs 10 lakh, today's rule → NBFC keeps at least? || 10
+One lakh. || 10 % = Rs 1 lakh
+And by the old rule, in a question from twenty twenty-three, what is the smallest amount that he must keep? || Old rule → ? || 7
+Two lakh. || 20 % = Rs 2 lakh
+Suppose an exam statement says co-lending is only for home loans. What do you think of it? || "Only for housing loans" → ? || 5
+It is wrong. It was never only for home loans. || Wrong
+## Srivilliputhur, Arjuna Commercial Bank
+Now some practice. In Srivilliputhur, Jeeva calculates loan rates for Arjuna Commercial Bank. || Case: Arjuna Commercial Bank, Srivilliputhur · Jeeva
+A car loan is linked to the repo rate, with a spread of three per cent. The repo rate falls from six to five and a half. What does the customer pay after the reset? || Q1. 6.0 − 0.5 + 3.0 = ? || 14
+Eight and a half per cent. || 8.5 %
+The bank waits eight months before it passes on the change. Which rule does it break? || Q2. Change after 8 months → which rule? || 7
+The rate must be reset at least once in three months. || Reset within 3 months
+Mrs Lourdes, the manager, wants to lend together with a small finance bank, under the co-lending rules. Is that allowed? || Q3. Co-lending with a small finance bank → ? || 6
+No. Small finance banks are not included. || Excluded
+In a new co-lending loan of forty lakh, her bank wants to take thirty-six lakh and leave four lakh with the partner. Is that allowed today? || Q4. Loan 40 lakh, partner keeps 4 lakh → allowed today? || 11
+Yes. Four lakh is exactly ten per cent of forty. || 10 % ✓
+## Five questions, the way they come in the paper
+Five questions from past papers now. One. What kind of benchmark is compulsory for new floating loans to individuals? || 1. New floating retail loans: benchmark? || 6
+An external one. || External benchmark
+Two. How often must such a rate be reset, at least? || 2. Reset at least? || 5
+Once in three months. || Once in 3 months
+Three. How many parts does the M-C-L-R have? || 3. MCLR: how many components? || 5
+Four. || 4
+Four. In co-lending, what does the finance company mainly gain? || 4. Co-lending: gain of the NBFC? || 7
+Cheaper funds from the bank. || Low-cost funds
+Five. What is the smallest share that each partner must keep today? || 5. Minimum share of each, today? || 5
+Ten per cent. || 10 %
+## From memory
+Suresh has folded his papers. Before we finish, let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate? || Memory 1: benchmark + ? || 5
+The spread. Two. In co-lending, within how many days must the partner's share be transferred? || Memory 2: transfer within? || 5
+Fifteen. And the last one. What does the negative carry in the M-C-L-R come from? || Memory 3: negative carry on ? || 6
+From the C-R-R, which earns nothing. || CRR
+At noon there is pumpkin curry for everybody. Mr D'Costa brings the rice. Ten per cent of the plates are his, he says, that is the rule. || M: centre "B10b: rate and co-lending" · "MCLR (2016): cost of new funds + CRR carry + running costs + tenor" · "External benchmark: repo, T-bill · compulsory for individuals and MSMEs, floating" · "Rate = benchmark + spread · reset ≤ 3 months" · "EPI: any interval · EMI: monthly" · "Co-lending: bank's money + NBFC's reach, agreed before" · "Now: each ≥ 10 %, all loans, 15 days, 5 % loss guarantee · old: NBFC 20 %, priority only"
+Look at the cards in your wallet until we meet again. With one card you spend your own money, and with the other one you spend ours. How do you know which is which? || Homework: which card spends your money, and which spends the bank's?
+Suresh asks for the recipe. Repo plus two and a half, says Rahmath, and salt. || Next: credit cards

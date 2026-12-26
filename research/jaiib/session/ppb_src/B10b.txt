@@ -1,0 +1,84 @@
+# B10b · "Three Boxes and Two Ratios" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B10 (classes of NPA, income, gross and net NPA)
+- Syllabus: B7.4, B7.5, B7.6 (income recognition, asset classification, gross and net NPA).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Channappa (borewell drilling), Mr Inamdar (inspector from Head Office). Case: Dudhna Commercial Bank, Jalna: Pratik, Kausar, Shantilal, Mrs Ghuge.
+- Greeting / goodbye: fresh for B10b.
+===
+## Opening
+Speak quietly today. There is an inspector in the branch. Mister Inamdar from Head Office sits in the back room of Kadamba Bank in Hosapete, and in front of him there are three empty boxes. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+He has a pile of bad loans, and he will sort them. You were asked, is one box enough for all? One man is four months late, and another one four years. || Homework: one box for all bad loans?
+No. The older a bad loan is, the less will come back. So there are three boxes, three kinds of bad assets: substandard, doubtful, and loss. || SUBSTANDARD · DOUBTFUL · LOSS
+And the healthy loans? They have a name too, standard. They are not in this room. || STANDARD = performing loan
+## The three boxes
+Channappa's loan became bad on the twenty-ninth of June twenty twenty-six. For the first twelve months it lies in the first box. || SUBSTANDARD: NPA for up to 12 MONTHS
+Books from before two thousand and five say eighteen months. And one option in the exam says six. Both are wrong. || Old: 18 months ✗ · "6 months" ✗
+Once it has stayed there for twelve months, it moves on to the second box. Now it is doubtful. || DOUBTFUL: after 12 months in substandard
+Inside this box there are three shelves. The first year is D one. The second and the third year are D two. And everything older is D three. || D1: up to 1 year doubtful · D2: 1 to 3 years · D3: more than 3 years
+We need the shelves for the next class, when we put money aside. || Shelves decide the provision
+And the third box is for those where somebody has said, this money is gone. The bank itself, or an auditor, or an inspector of RBI. But it is still in our books. || LOSS: identified as loss by the bank, AUDITORS or RBI, but not yet fully WRITTEN OFF
+Take three loans. One has been bad for seven months. One for two years. And for one the auditor has written: nothing will come. Which box for each? || NPA 7 months · 2 years · auditor: "nothing will come" → boxes? || 10
+Substandard. Doubtful. And loss. || Substandard · doubtful · loss
+## A short cut downwards
+Mister Inamdar takes out one file and frowns. A loan on a cold store. The cold store burned down in the winter, and nobody was insured. || Security destroyed
+Does it still wait twelve months in the first box? No. If less than half of the security is left, it goes straight into the doubtful box. || Security below 50 % of its last assessed value → straight to DOUBTFUL
+And if less than ten per cent of the loan is covered, it is a loss, at once. || Security below 10 % of the outstanding → straight to LOSS
+A bad loan of ten lakh. Its security was worth ten, and now it is worth three. Which box? || Loan 10 lakh · security 10 → 3 lakh → box? || 7
+Doubtful. Thirty per cent is below fifty, but above ten. || 30 % → doubtful
+## The way back
+Is there also a way up? Channappa comes in with an envelope. I pay two instalments today, he says, then I am less than ninety days late. So I am good again. || Partial payment → standard again?
+That would be too easy. A bad loan becomes standard again only when he has paid everything that is late, the interest and the instalments, in all his loans. || UPGRADE to standard: only when ALL arrears of interest and principal, in ALL facilities, are paid
+An account turned bad on the tenth of June. On the tenth of July all arrears are paid, to the last rupee. What is it on the eleventh? || NPA 10 June · all arrears paid 10 July → now? || 6
+Standard. || Standard
+Some people think, once bad, always bad. That is false. || "An NPA can never be upgraded" ✗
+## Interest that does not come
+Now your second question. We charge interest every month. May the bank count it as income, if it does not come? || Homework: income on a bad loan?
+With a good loan, yes. There we count interest when it is earned, even if he pays next week. That is called the accrual basis. || STANDARD loan: income on ACCRUAL basis (when earned)
+With a bad loan, only when the money has really come in. That is the cash basis. || NPA: income on CASH basis (only when RECEIVED)
+And what about the interest that we had already counted before it went bad, and that never came? We take it out of the profit again. || Unrealised interest already booked → REVERSED
+From then on we only note it on a separate page, so that nobody forgets it. That is the memorandum account. || Further interest: only in a MEMORANDUM account
+There is one important exception: a loan backed by our own deposit, a life policy, or a savings certificate with enough margin. There the interest may go into the income. || Exception, with enough margin: TERM DEPOSITS, NSC, KVP, LIFE POLICIES → income allowed
+## Two ratios for the newspaper
+At four o'clock the inspector wants a calculator. How much of the whole bank's lending is bad? For that there are two numbers, and both are in the newspaper every three months. || GROSS NPA RATIO · NET NPA RATIO
+Start with everything that we have lent. The good loans and the bad ones together. These are the gross advances. || GROSS ADVANCES = standard assets + gross NPAs
+The interest on that separate page does not go in. And the money that we put aside for good loans is not taken off. || Not included: memorandum interest · not deducted: standard asset provisions
+All three boxes together are the gross N-P-A. || GROSS NPA = substandard + doubtful + loss
+Suppose a bank has lent one thousand crore, and sixty of that are bad. How many per cent? || Gross advances 1,000 crore · gross NPA 60 crore → ratio? || 7
+Six per cent. || 60 ÷ 1,000 × 100 = 6 %
+But the bank has already put money aside for these bad loans, thirty-five crore. Such money is called a provision. So what still hurts is only the rest. That is the net N-P-A. || NET NPA = gross NPA − PROVISIONS held for NPAs
+A couple of other things are taken off too: claim money received from E-C-G-C, the export credit guarantee body, and part payments parked in a temporary suspense account. || Also minus: ECGC / DICGC claims held · part payments in suspense · interest suspense
+Sixty minus thirty-five gives net N-P-A. And from the gross advances we also take off the same thirty-five to get net advances. What are the two results? || Net NPA = 60 − 35 = ? · net advances = 1,000 − 35 = ? || 9
+Twenty-five crore, and nine hundred and sixty-five. || 25 · 965
+Twenty-five divided by nine hundred and sixty-five, times one hundred. That is two point five nine per cent. || Net NPA ratio = 25 ÷ 965 × 100 = 2.59 %
+Here is the exam trap. Banks also keep a provision for standard assets, the good loans. May we deduct that from bad loans? || Provision for STANDARD assets → deduct from gross NPA? || 5
+Never. That belongs to the good loans. || NOT deducted
+## Jalna, Dudhna Commercial Bank
+Now some practice. We end in Jalna, among steel mills and seed companies. At Dudhna Commercial Bank, Pratik has bought three boxes with his own money. || Case: Dudhna Commercial Bank, Jalna · Pratik
+Kausar's loan has been bad for thirteen months. Pratik still has it in the first box. Where does it belong? || Q1. NPA for 13 months → ? || 6
+In the doubtful box. || Doubtful
+Shantilal's machine was the security. Somebody stole most of it, and only five per cent of his loan is covered now. Which box? || Q2. Security covers 5 % of the outstanding → ? || 6
+Loss. || Loss
+Mrs Ghuge owes three late instalments and pays two of them. May Pratik call her loan standard? || Q3. Two of three late instalments paid → standard? || 5
+No. Everything late must be paid. || Not upgraded
+And the whole bank: advances five hundred crore, bad loans twenty, put aside for them ten. Give me the gross ratio, and the net N-P-A in crore. || Q4. 500 · 20 · provisions 10 → gross ratio? net NPA? || 11
+Four per cent, and ten crore. || 4 % · Rs 10 crore
+## Five questions, the way they come in the paper
+Five from the paper. One. A substandard asset has been an N-P-A for: A, up to six months. B, up to twelve months. C, up to eighteen months. Which one is right? || 1. Substandard: A 6 · B 12 · C 18 months || 5
+B. || Up to 12 months
+Two. When is interest on a bad loan income? || 2. Income on an NPA: when? || 5
+When it is really received. || Cash basis
+Three. What do we call good loans and bad loans together? || 3. Standard assets + gross NPA = ? || 5
+Gross advances. || Gross advances
+Four. Only thirty per cent of the security is left. Which box? || 4. Security down to 30 % → ? || 5
+Doubtful. || Doubtful
+Five. Which provision is not taken off for the net N-P-A? || 5. Not deducted for net NPA? || 6
+The provision for standard assets. || Standard asset provision
+## From memory
+The inspector is closing his bag, so let us quickly check three things. One. The names of the three boxes, from the best to the worst? || Memory 1: three classes? || 7
+Substandard, doubtful, loss. Second. What must be paid, before a loan is good again? || Memory 2: condition for upgrade? || 6
+All that is late, interest and principal, in all his loans. And the last. Gross N-P-A minus what gives the net? || Memory 3: gross NPA − ? = net NPA || 6
+Minus what we have put aside for the bad loans. || Provisions for NPAs
+Keerthana writes it into her book in her own way. One year in the first box, then the second, and the third one is for tears. If the security is gone, they fall faster. Nobody climbs up with half the money. Interest counts only when I can touch it. And the net is what still hurts. || M: centre "B10b: three boxes, two ratios" · "Substandard: up to 12 months · doubtful: D1 up to 1 yr, D2 1–3, D3 over 3 · loss: identified, not written off" · "Erosion: under 50 % → doubtful · under 10 % → loss" · "Upgrade: all arrears, all facilities" · "Income: standard accrual, NPA cash · memorandum · exception: deposits, NSC, KVP, policies" · "Gross ratio = gross NPA ÷ gross advances · net = − NPA provisions, never standard provisions"
+We kept saying that the bank puts money aside. But how much? For Channappa, in the first box, with good security. And how much for a loan that is in the last box? || Homework: how much must a bank put aside for a substandard loan? for a loss?
+Mister Inamdar takes his umbrella and leaves the boxes here. You will need them, he says. Nobody finds it funny. || Next: provisions

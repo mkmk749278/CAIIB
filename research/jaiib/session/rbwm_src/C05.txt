@@ -1,0 +1,98 @@
+# C05 · "Twenty years, one tailor" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Customer relationship management: what it is, three layers, single view, life cycle, cross-selling and up-selling, lifetime value, net promoter score; first part of the plan of C05
+- Syllabus: C4.1, C4.2, C4.6, C4.7 (customer relationship management).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basheer Ahmed (tailor for suits, for thirty years). Case: Tandava Commercial Bank, Tuni: Keerthana, Mr Dsilva.
+- Greeting / goodbye: fresh for C05.
+===
+## Opening
+The notebook of Basheer Ahmed the tailor has a page for every customer. Chest, waist, shoulder, left arm a little shorter. Married in March. Does not like brown. Chethan of Bhadra Bank is having his first suit made, and reads his own page upside down. There is another stool, do sit. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+Last time you were asked, how do you keep a customer for twenty years? Basheer puts his hand on the notebook. With this, he says. || Homework: how to keep a customer for twenty years?
+A bank has a notebook like this too. Only, it is too big for any table. || The bank's notebook
+## The notebook
+It is called customer relationship management, C-R-M. || CUSTOMER RELATIONSHIP MANAGEMENT (CRM)
+Many people think that C-R-M is a computer programme. It is not. The programme is only the paper of the notebook. || NOT just software
+C-R-M is a business strategy. It brings together people, processes, and technology. || A business STRATEGY: PEOPLE + PROCESSES + TECHNOLOGY
+And its aim? To build long and profitable relationships. The bank wins customers, keeps them, and sells them more of what they need. || Goal: PROFITABLE, LONG-TERM relationships: acquire · retain · cross-sell · grow (asked 8 times)
+Earlier the bank saw only accounts. A savings account here, a loan there, and nobody noticed that both belonged to the same person. || Before: separate ACCOUNTS
+Now it sees the person, from all sides. This is called the single view, or the three hundred and sixty degree view, of the customer. || Now: SINGLE, 360-DEGREE VIEW of the customer
+A clerk has to open five different systems just to see everything that one customer holds with the bank. What is missing in this bank? || 5 programs for one customer → what is missing? || 6
+The single view of the customer. || Single customer view
+## Why keep someone?
+Why does a bank take so much trouble? Basheer says, a new customer costs me a week of talking. An old one costs me a cup of tea. || New customer: a week · old one: a cup of tea
+In a bank it is the same. Retaining a customer is much cheaper than acquiring a new one. || RETAINING is far cheaper than ACQUIRING
+And a customer who stays long takes more products, and brings his cousin along. || Long-standing: more products, referrals
+There is a second reason. Any other bank can copy our interest rate overnight. But it cannot copy our notebook. || Rates can be copied, knowledge cannot
+Which one costs a bank more, winning a new customer or keeping an old one? || More expensive: winning or keeping? || 5
+Winning a new one. || Acquiring
+## Three layers
+This big notebook has three layers. The first one does the daily work. It sends messages, plans visits, and notes down calls. That is operational C-R-M. || 1. OPERATIONAL CRM: automates sales, marketing, service
+One part of it focuses on campaigns and promotions, for example sending an e-mail to eligible customers with a pre-approved loan. That part is called marketing C-R-M. || MARKETING CRM (inside it): targeted e-mails, pre-approved loan offers
+The second layer thinks. It searches the data, and asks who will soon need a loan, and who may leave us. That is analytical C-R-M. || 2. ANALYTICAL CRM: DATA MINING, predicts needs, who may leave
+And the third layer shares. The branch, the call centre and the app all see the same information. That is collaborative C-R-M. || 3. COLLABORATIVE CRM: shares across branch, call centre, app
+Operational works, analytical thinks, collaborative shares. || Works · thinks · shares
+A bank studies what customers do in the app, in the branch and at the ATM, to find out who may need a personal loan. Which of the three layers is that? || App + branch + ATM data → who needs a loan? Which layer? || 6
+Analytical C-R-M. || Analytical CRM
+## A path with four stations
+With such a notebook the bank can follow a customer through his whole life with us. This customer life cycle has four stages. || CUSTOMER LIFE CYCLE
+The first is acquisition. We win him. || 1. ACQUISITION: win
+The second is growth. He takes a second product, and a third. || 2. GROWTH: cross-sell, up-sell
+The third is retention. We keep him. || 3. RETENTION: keep
+And the fourth is decline. He starts to leave, and we try to win him back. || 4. DECLINE, WIN-BACK
+In the growth stage there are two words that the paper likes to mix up. || Two words
+Basheer sells you a suit, and then he offers a shirt that goes with it. A different product. That is cross-selling. || CROSS-SELLING: a DIFFERENT, matching product
+Or you ask for the simple cloth, and he offers you the finer one. The same product, only a higher version. That is up-selling. || UP-SELLING: a HIGHER version of the same
+A customer with a simple credit card is offered a gold card. A customer with a savings account is offered life insurance. Which one is cross-selling, and which one is up-selling? || Simple card → gold card · savings → insurance · which is which? || 8
+The insurance is cross-selling, the gold card is up-selling. || Up-selling · cross-selling
+## What is a customer worth?
+How much is such a customer worth? Basheer does not count one suit. He counts two suits a year, for twenty years. || Count the whole life
+In a bank this is called the customer lifetime value. || CUSTOMER LIFETIME VALUE (CLV)
+We take the profit that he brings each year, multiply it by the number of years, and subtract what it costs to win him and to serve him. || CLV = profit per year × years − cost of winning and serving
+A customer brings a profit of four thousand rupees a year, for twelve years. Winning and serving him costs eight thousand in all. What is his lifetime value? || Rs 4,000 × 12 years − Rs 8,000 = ? || 11
+Forty thousand rupees. || 48,000 − 8,000 = Rs 40,000
+And how close is a customer to us? There are two measures. The breadth of a relationship is the number of products that he has with us. || BREADTH: number of products
+The depth is how much of his money he keeps with us, and how often he deals with us. || DEPTH: share of his money, how often he deals with us
+Beyond numbers, some parts of a relationship cannot be counted, such as trust and whether we truly listen to the customer. || + TRUST · commitment · communication · empathy · loyalty
+A woman has six products of the bank, but there is little money in each of them. What is large here, the breadth or the depth? || 6 products, small sums → breadth or depth? || 6
+The breadth. || Breadth
+## Would you recommend us?
+There is also a way to measure whether customers like us, with just one question. || One question
+Would you recommend us to a friend? The customer gives a number from zero to ten. || Recommend us? 0 to 10
+Nine and ten are the promoters. They praise us to others. || 9, 10: PROMOTERS
+Seven and eight are the passives. They are satisfied, but they say nothing. || 7, 8: PASSIVES
+And from zero to six, they are the detractors. They speak badly of us. || 0 to 6: DETRACTORS
+The net promoter score is the percentage of promoters, minus the percentage of detractors. The passives are left out. || NET PROMOTER SCORE (NPS) = % promoters − % detractors
+We ask a hundred people. Fifty-two are promoters, thirty are passives, and eighteen are detractors. What is the net promoter score? || 52 · 30 · 18 → NPS? || 10
+Plus thirty-four. || 52 − 18 = + 34
+The score can lie anywhere between minus a hundred and plus a hundred. || Range: −100 to +100
+And one more difference. Satisfaction can come from one good visit. Loyalty needs many of them. || SATISFACTION: one visit · LOYALTY: many
+## Tuni, Tandava Commercial Bank
+Now some practice. In Tuni, Keerthana of Tandava Commercial Bank looks after customers of all kinds. || Case: Tandava Commercial Bank, Tuni · Keerthana
+A teacher has been with the bank for ten years. The bank sends her a birthday greeting and some reward points. What is the aim of that? || Q1. 10-year customer: birthday wish, reward points → aim? || 7
+Retention. The bank wants to keep her. || Retention, loyalty
+A man bought gold for two lakh in one day. The system says, this may be a wedding, offer him a travel loan. What is this kind of selling called? || Q2. Gold for Rs 2 lakh → travel loan offered → ? || 7
+Cross-selling, and at the right moment. || Event-based cross-selling
+Mr Dsilva, the manager, says, we have bought the programme, so now we have C-R-M. Is he right? || Q3. "We bought the program, so we have CRM" → ? || 7
+No. C-R-M also needs a strategy, trained people, and good processes. || Strategy + people + process + technology
+She asks a hundred customers. Forty are promoters, and forty-five are detractors. What is the net promoter score? || Q4. 40 promoters, 45 detractors → NPS? || 7
+Minus five. || −5
+## Five questions, the way they come in the paper
+Five questions from past papers now. One. What is the long-term aim of C-R-M? || 1. Long-term aim of CRM? || 7
+Profitable, long-term relationships. || Profitable long-term relationships
+Two. Which layer uses data mining? || 2. Data mining: which layer? || 5
+Analytical C-R-M. || Analytical
+Three. In which stage of the life cycle does cross-selling happen? || 3. Cross-selling: which stage? || 5
+In the growth stage. || Growth / development
+Four. Which two scores belong to the promoters? || 4. Promoters: scores? || 5
+Nine and ten. || 9 and 10
+Five. Does C-R-M try to maximise the response time to a customer? || 5. CRM maximises response time? || 5
+No. It tries to minimise it. || No: MINIMISES it
+## From memory
+Chethan has been measured. Before we finish, let us check three things from memory. One. C-R-M is a strategy that brings together which three things? || Memory 1: strategy of three things? || 8
+People, processes, technology. Two. What is up-selling? || Memory 2: up-selling? || 6
+Offering a higher version of the same product. And the last one. Which customers are left out of the net promoter score? || Memory 3: NPS leaves out? || 6
+The passives, with seven and eight. || Passives
+Basheer writes on the page, left leg, one centimetre. Nobody has ever told me that, says Chethan. || M: centre "C05: the notebook" · "CRM: strategy, people, process, technology · single view" · "Operational, analytical, collaborative" · "Win, grow, keep, win back" · "Cross = other · up = better" · "Lifetime value · breadth, depth" · "NPS = promoters − detractors"
+But how does a bank with four million customers build such a notebook? Where does it begin? || Homework: 4 million customers: where does one begin?
+The suit will be ready in nine days. Not brown. || Next: building the system

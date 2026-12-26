@@ -1,0 +1,99 @@
+# B08 · "A roof over eleven people" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Home loans: loan to value with sums, stamp duty, risk weight, provision, priority sector, how large a loan the income can carry; part of the plan of B08
+- Syllabus: B5.1 (home loans).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basavanna and Shobha (want to buy a house). Case: Karamana Commercial Bank, Nedumangad: Lekha, Mr Philip.
+- Greeting / goodbye: fresh for B08.
+===
+## Opening
+Basavanna has drawn his future house on the back of a wedding card, with eleven windows. He lays it on the loan desk of Bhadra Bank, and his wife Shobha puts her hand over the price. Let us be polite, and look at the windows first. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+At the end of our last class you heard three numbers. Ninety, eighty, seventy-five per cent. And up to which amounts? || Homework: 90, 80, 75 per cent: up to which amounts?
+Shobha has heard it. What do they mean, she asks? Good, says Rahmath from the loan desk, then we begin with you. || "What do they mean?"
+## How much from us, how much from you?
+A house worth forty lakh. We never give the whole price. A part must come from them. || Never the full price
+Our part, in per cent of the value, is the loan to value ratio, L-T-V. Their part is the margin. || LOAN TO VALUE (LTV) = loan ÷ value × 100 · MARGIN = the customer's own part
+If the loan is up to thirty lakh, we may give ninety per cent. So their margin is at least ten. || Loan up to Rs 30 LAKH: LTV up to 90 % → margin 10 %
+Above thirty and up to seventy-five lakh, eighty per cent. Margin twenty. || Above Rs 30 up to 75 LAKH: 80 % → margin 20 %
+Above seventy-five lakh, seventy-five per cent. That line was asked twelve times. || Above Rs 75 LAKH: 75 % → margin 25 % (asked 12 times)
+For Basavanna's forty-lakh house, the loan will cross thirty lakh. So how much can he get at the most? || 80 % of Rs 40 lakh = ? || 12
+Thirty-two lakh. And eight lakh from him. Shobha takes her hand from the price. || Loan 32 · margin 8 (lakh)
+Now the other way round. Someone wants twelve lakh for a house of sixteen lakh. What is the loan to value ratio? || 12 ÷ 16 % = ? || 14
+Seventy-five per cent. || LTV = 75 %
+A flat costs one crore. What is the largest loan, and how much must the buyer bring? || Flat Rs 1 crore → loan? margin? || 14
+Seventy-five lakh from the bank, and twenty-five lakh from him. || 75 lakh + 25 lakh
+## What counts as the price?
+With a house, there are costs on top. The stamp duty, the registration, the lawyer. Basavanna would like to have these in the loan too. || STAMP DUTY · REGISTRATION · documents
+No, says Rahmath. They do not belong to the value. If we have to sell the house one day, nobody pays us for the stamp. || NOT part of the value for the LTV
+Only for very small houses there is an exception. If the house costs up to ten lakh, those charges can be included. || EXCEPT: house cost up to Rs 10 LAKH → may be included
+Otherwise a poor family would fail because of the fees. || Why: small buyers
+A flat costs twenty lakh, and stamp duty and registration are one lakh more. On which amount does the bank calculate the ninety per cent? || Flat 20 lakh + duty 1 lakh → 90 % of what? || 8
+On twenty lakh. The loan can be eighteen lakh. || 90 % of 20 = Rs 18 lakh
+And if the flat costs nine lakh, and the duty is half a lakh? || Flat 9 lakh + duty 0.5 lakh → 90 % of what? || 8
+On nine and a half lakh. It is below ten. || Included: Rs 9.5 lakh
+## How long, and how much can he carry?
+A house may be good, and still the man cannot pay. So we look at the second side, his income. || Second question: can he REPAY?
+A home loan runs for up to thirty years. But it should end before he retires. || TENURE: up to 30 YEARS, limited by age
+The bank does not want all his money to go into loans. Usually it says, not more than half of his income. || All instalments together: usually up to about 50 % of income
+Basavanna and Shobha earn eighty thousand a month together. Half of it is forty thousand. They already pay four thousand for a scooter. How much is left for the house? || 40,000 − 4,000 = ? || 9
+Thirty-six thousand a month. || Rs 36,000 EMI possible
+Now take one standard number from an E-M-I chart. For one lakh, over twenty years at nine per cent, the instalment is about nine hundred rupees a month. || Rs 1 lakh, 20 years, 9 % → EMI about Rs 900
+How many lakh can he then carry with thirty-six thousand? || 36,000 ÷ 900 = ? || 14
+Forty lakh. By the income he could have forty, but by the house only thirty-two. Which of the two holds? || Income: 40 lakh · house: 32 lakh → which one? || 7
+The smaller one. Thirty-two lakh. || Always the LOWER of the two
+## What a home loan costs the bank
+Chethan, our sales officer, asks, why do banks love home loans so much? Because they are safe, and safe loans need little capital. || Why banks like home loans
+For each loan, RBI has a weight for its risk. The heavier it is, the more capital of our own we must keep. || RISK WEIGHT: more risk → more own capital
+Most ordinary loans carry a risk weight of a hundred per cent, while a home loan with a lower L-T-V carries only thirty-five per cent. || HOME LOAN: 35 %
+That holds if the loan is up to seventy-five lakh, and at most eighty per cent of the value. || LTV up to 80 % (loan up to Rs 75 lakh) → 35 %
+If a loan up to thirty lakh has an L-T-V above eighty and up to ninety per cent, the risk weight is fifty per cent, and loans above seventy-five lakh also carry fifty per cent. || LTV above 80 to 90 % (loan up to Rs 30 lakh) → 50 % · loan above Rs 75 lakh → 50 %
+A loan of ten lakh, and it is seventy per cent of the value. What is its risk weight? || Loan Rs 10 lakh, LTV 70 % → risk weight? || 7
+Thirty-five per cent. So it only counts like three and a half lakh. These are called risk weighted assets. || RISK WEIGHTED ASSETS = 10 × 35 % = Rs 3.5 lakh
+And a loan of twenty lakh, at eighty-eight per cent of the value. How large are the risk weighted assets? || Rs 20 lakh, LTV 88 % → RWA? || 14
+Fifty per cent of twenty, ten lakh. || 20 × 50 % = Rs 10 lakh
+And even for a regular, good loan, the bank sets a little money aside, just in case. This is called the provision for standard assets. || STANDARD ASSET PROVISION: a little for every good loan
+For a home loan it is a quarter of one per cent. || HOME LOAN of a person: 0.25 %
+For commercial real estate residential housing, like a builder putting up flats, three quarters of a per cent. And for commercial real estate, like shops and offices, one per cent. || Builder of homes (CRE-RH): 0.75 % · COMMERCIAL REAL ESTATE: 1 %
+From April twenty twenty-seven, banks calculate such provisions in a new way. For this exam, these numbers are right. || From 1 April 2027: new method (issued, coming)
+A good home loan of forty lakh. How much does the bank put aside for it? || 40,00,000 × 0.25 % = ? || 14
+Ten thousand rupees. || Rs 10,000
+And if the man stops paying after nineteen years, which risk has come true? || Borrower stops paying → which risk? || 5
+Credit risk. || Credit risk
+## A loan that counts twice
+Poornima, our manager, looks at the drawing with the eleven windows. This one also helps us with our target, she says. || PRIORITY SECTOR target
+Small home loans count as priority sector. How small, that depends on the town. || Home loans count, up to a limit by size of town
+Fifty lakh people or more, the loan up to fifty lakh, and the house up to sixty-three. || Town of 50 LAKH people and more: loan up to Rs 50 LAKH, house up to Rs 63 LAKH
+From ten to fifty lakh people, forty-five and fifty-seven. || 10 to 50 lakh people: Rs 45 LAKH / Rs 57 LAKH
+And in smaller towns, thirty-five and forty-four. || Below 10 lakh people: Rs 35 LAKH / Rs 44 LAKH
+Davanagere has less than ten lakh people. The loan is thirty-two lakh, the house costs forty. Does it count? || Loan 32 · house 40 · town below 10 lakh people → priority sector? || 9
+Yes. Both are within the limits. || Yes: ≤ 35 and ≤ 44
+Loans to our own staff do not count, by the way. || Loans to the bank's own employees ✗
+## Nedumangad, Karamana Commercial Bank
+Now some practice. Another drawing, with fewer windows. In Nedumangad, Lekha calculates for Karamana Commercial Bank. || Case: Karamana Commercial Bank, Nedumangad · Lekha
+A house costs sixty lakh. Under the middle slab, how large can the loan be? || Q1. 80 % of Rs 60 lakh = ? || 13
+Forty-eight lakh. || Rs 48 lakh
+The buyer wants the stamp duty of four lakh in the loan as well. What does she say? || Q2. Stamp duty of Rs 4 lakh → ? || 6
+No. The house costs more than ten lakh, so it is not part of the value. || Excluded
+By his income, he can carry an instalment for only thirty-five lakh. How much does he get? || Q3. House: 48 · income: 35 → loan? || 6
+Thirty-five lakh, the lower of the two. || Rs 35 lakh
+Mr Philip, the manager, asks for the provision on this good loan of thirty-five lakh, at a quarter per cent. How much is it? || Q4. 35,00,000 × 0.25 % = ? || 16
+Eight thousand seven hundred and fifty rupees. || Rs 8,750
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower? || 1. Loan Rs 25 lakh: minimum margin? || 6
+Ten per cent. || 10 %
+Two. A loan of eighty lakh. How high may the loan to value ratio be? || 2. Loan Rs 80 lakh: highest LTV? || 6
+Seventy-five per cent. || 75 %
+Three. Up to what cost of a house may the stamp duty be counted in? || 3. Stamp duty included up to a cost of? || 5
+Up to ten lakh. || Rs 10 lakh
+Four. L-T-V eighty-five per cent, a loan of fifteen lakh. What is the risk weight? || 4. Loan Rs 15 lakh, LTV 85 % → risk weight? || 6
+Fifty per cent. || 50 %
+Five. What is the standard provision for an individual home loan? || 5. Standard provision, home loan? || 5
+A quarter of one per cent. || 0.25 %
+## From memory
+The wedding card is in the file. Before we finish, let us check three things from memory. One. What is the longest time for a home loan, usually? || Memory 1: longest tenure? || 5
+Thirty years. Two. How do we find the risk weighted assets of a loan? || Memory 2: RWA = ? || 7
+The loan, times its risk weight. And the last one. If house and income give two different amounts, which one is right? || Memory 3: two amounts → which? || 5
+The lower one. || Lower
+Shobha counts the windows once more. Eleven, she says, that is one for each of us. But who will wash them? || M: centre "B08: home loan, how much" · "LTV: ≤ 30 lakh 90 % · ≤ 75 lakh 80 % · above 75 %" · "Stamp duty out, except house ≤ Rs 10 lakh" · "Loan = lower of house value and income (EMIs ≤ about 50 %)" · "Risk weight 35 %; 50 % if LTV > 80 % or loan > 75 lakh" · "Provision 0.25 · builder 0.75 · shops 1 %" · "Priority: 50/63 · 45/57 · 35/44 lakh"
+The thirty-two lakh is sanctioned. But there is no house yet, only a field with a goat on it. Do we give him all the money today? || Homework: sanctioned, but nothing is built: all the money today?
+Basavanna asks if the goat may stay until the foundation. The bank has no rule for that. || Next: paying out and paying back

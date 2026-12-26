@@ -86,7 +86,7 @@ N018 · Let us calculate. The first system costs eight lakh, and then one lakh e
 
 > 1 C: "A: 8 lakh + 1 lakh × 7 · B: 11 lakh + 0.30 lakh × 7 → cheaper?" · H: 14 s
 
-N019 · The first comes to fifteen lakh, the second to thirteen lakh ten thousand. So the second is cheaper, although its price is higher.
+N019 · The first comes to fifteen lakh, the second to thirteen lakh ten thousand. So the second is cheaper overall, although its upfront price is higher.
 
 > 1 C: "A = 15 lakh · B = 13.10 lakh → B"
 
@@ -198,7 +198,7 @@ N044 · Predictive.
 
 ## The good customer
 
-N045 · Analytics can also find the best customers among one lakh. It uses three letters, R, F and M.
+N045 · Analytics can also find the best customers among one lakh accounts. It uses three letters, R, F and M.
 
 > 1 C: "RFM"
 

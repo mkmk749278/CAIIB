@@ -1,0 +1,93 @@
+# B18c · "Money for a rainy day" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Provisions: standard assets (0.25, 0.40, 0.75, 1, 2 %), substandard 15 and 25 %, doubtful, loss; sums; unsecured; Schedule 5; income tax; third part of B18
+- Syllabus: B10.4 (provisioning).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahantesh (wedding band); Savitha (auditor). Case: Jayamangali Commercial Bank, Madhugiri: Namratha, Mr Rozario.
+- Greeting / goodbye: fresh for B18c.
+===
+## Opening
+Under Poornima's desk at Bhadra Bank stands an umbrella, though it has not rained in Davanagere for four months. The auditor Savitha pulls it out and says, that is my whole profession. Welcome, and take the dry chair. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+In our last class I asked you at the end how much a bank must put aside for a bad loan. || Homework: how much to set aside?
+It depends on two things. In which room does it lie, and is there a security? || Which class? · secured or not?
+## What is a provision?
+First, what is it? The bank takes a part of its profit and says, this I shall not touch. It is for loans that may not come back. || PROVISION: part of the PROFIT set aside for expected loan losses
+It has nothing to do with the income tax. For that there is a provision too, but it is another one. || NOT the provision for INCOME TAX
+And it is made even for healthy loans. Because one never knows. || Also for STANDARD loans
+Today's rates hold until the end of March twenty twenty-seven. From April onwards, banks will calculate provisions in a new way, based on expected loss. For your exam, learn these rates. || Rates of the 2025 Directions · from 1 April 2027: EXPECTED CREDIT LOSS method (issued, coming)
+## A little for the healthy
+For healthy loans it is a small slice of the whole amount. || STANDARD assets: % of the outstanding
+For farmers, for micro and small firms, and for a person's own house, a quarter per cent. The smallest. || 0.25 %: FARM credit · MICRO and SMALL enterprises · INDIVIDUAL HOUSING
+For most other healthy loans, cars, personal loans, and medium firms, it is zero point four per cent. || 0.40 %: ALL OTHERS (car, personal, MEDIUM enterprises)
+For builders who build homes to sell them, zero point seven five per cent. || 0.75 %: commercial real estate, RESIDENTIAL housing (CRE-RH)
+And for shops and offices, commercial real estate, it is one per cent. || 1 %: COMMERCIAL REAL ESTATE (CRE)
+The more it hangs on the property market, the more. || More property risk → more provision
+And there is a two per cent rate for teaser home loans, which tempt you with a very low interest rate at the start. || 2 %: TEASER-RATE housing loans · back to 0.40 % one year after the rate is reset
+Rahmath has a healthy personal loan of five lakh, and a healthy house loan of twenty lakh. What does the bank put aside for each? || Personal Rs 5 lakh · house Rs 20 lakh, both standard → ? || 14
+Two thousand for the personal loan, and five thousand for the house. || 0.40 % = Rs 2,000 · 0.25 % = Rs 5,000
+## The first room
+Now to the sick ones. In the first room, substandard, fifteen per cent of everything he owes. || SUBSTANDARD, SECURED: 15 % of the TOTAL outstanding
+And don't subtract the bus first. The rate is on the whole. || No deduction for security or ECGC cover
+And if there is no security at all? Then ten more. Twenty-five. || SUBSTANDARD, UNSECURED: 15 + 10 = 25 %
+What counts as without security? If from the first day it was worth no more than a tenth of the loan. || UNSECURED: security worth 10 % or less from the start
+Mahantesh owes six lakh for the bus. It is substandard, and the bus is there. How much? || Bus loan Rs 6 lakh, substandard, secured → ? || 9
+Ninety thousand. || 15 % = Rs 90,000
+And a personal loan of two lakh, a hundred and twenty days late? || Personal loan Rs 2 lakh, 120 days late → ? || 10
+Fifty thousand. N-P-A, substandard, without security. || 25 % = Rs 50,000
+## The second room
+In the doubtful room you must first cut the debt in two. || DOUBTFUL: split the debt
+One piece is covered by the security. The other one hangs in the air. || SECURED part · UNSECURED part
+For the part that hangs in the air, the unsecured part, the bank puts aside all of it. A hundred per cent, in every stage. || UNSECURED part: 100 %, always
+What is covered, step by step. In the first year, twenty-five. || SECURED part, D1: 25 %
+In the second and third, forty. || D2: 40 %
+After that, a hundred. || D3: 100 %
+Twenty-five, forty, a hundred. || 25 · 40 · 100
+And the last room, loss? Everything. || LOSS: 100 %, or write off
+How much for the covered part of a loan that has been doubtful for two years? || Secured part, doubtful for 2 years → ? || 6
+Forty per cent. || 40 %
+## Now a full sum
+Now all together. The bus loan has become doubtful, in the first year. Six lakh are owed, and the bus now brings only four. || Owed Rs 6 lakh · bus Rs 4 lakh · D1
+First, cut it. Four are covered, two hang in the air. || Covered 4 · uncovered 2
+Of the four, a quarter. One lakh. || 25 % × 4 = Rs 1 lakh
+Of the two, all. Two lakh. || 100 % × 2 = Rs 2 lakh
+Together three lakh. So half of the whole debt. || Total Rs 3 lakh
+Now you. The same loan a year later, in stage D-two. The bus is worth three lakh by now. How much? || Owed 6 · bus 3 · D2 → provision? || 16
+Forty per cent of three, one lakh twenty thousand. And the other three wholly. Together four lakh twenty thousand. || 1.20 + 3.00 = Rs 4.20 lakh
+A question from the paper has a house. Ten lakh are owed, and the house is worth fourteen. So all of it is covered. || House loan: owed Rs 10 lakh, house Rs 14 lakh → fully covered (asked 5 times)
+Healthy, substandard, then doubtful in D-one, D-two and D-three. How much each time? || Standard · substandard · D1 · D2 · D3 → ? || 18
+Two thousand five hundred. One lakh fifty thousand. Two lakh fifty thousand. Four lakh. And ten lakh. || Rs 2,500 · 1,50,000 · 2,50,000 · 4,00,000 · 10,00,000
+## In the balance sheet
+Where do you find this umbrella in the books? For the healthy loans, not beside the loans, but on the other side. || STANDARD asset provisions
+Among the other liabilities. Schedule five, on a line of its own. || SCHEDULE 5: Other Liabilities and Provisions – Others: "Contingent Provisions against Standard Assets"
+Does one subtract it from the healthy loans? No. || NOT netted from advances (Schedule 9)
+A colleague looks for the provision for healthy loans in schedule nine, with the advances. Where should he look? || Provision on standard loans: Schedule 9? || 6
+In schedule five. || Schedule 5
+## Madhugiri, Jayamangali Commercial Bank
+Now some practice. In Madhugiri, Namratha of Jayamangali Commercial Bank is doing the last pages before the year closes. || Case: Jayamangali Commercial Bank, Madhugiri · Namratha
+A house loan of thirty lakh has been late since November. It is the end of March, and the house is worth more. How much does she put aside? || Q1. House loan Rs 30 lakh, late since November, on 31 March → ? || 13
+It is substandard. Four lakh fifty thousand. || 15 % = Rs 4.50 lakh
+A healthy loan for a shopping centre, two crore. What does she put aside here? || Q2. Shopping centre, standard, Rs 2 crore → ? || 9
+One per cent. Two lakh. || CRE 1 % = Rs 2 lakh
+Mr Rozario, the manager, puts a medium firm among those with a quarter per cent. Is that right? || Q3. MEDIUM enterprise: 0.25 %? || 6
+No. Zero point four per cent. || No: 0.40 %
+And an old loan, doubtful for four years, with a field shed worth a lakh as security. Five lakh are owed. How much? || Q4. Doubtful 4 years, owed 5, security 1 → ? || 9
+All five. || D3: Rs 5 lakh
+## Five questions, the way they come in the paper
+Five from the paper. One. Which rate for commercial real estate, if it is healthy? || 1. CRE, standard? || 5
+One per cent. || 1 %
+Two. How much more for an unsecured substandard loan? || 2. Unsecured substandard: extra? || 5
+Ten per cent more, twenty-five in all. || + 10 % = 25 %
+Three. The secured part of a doubtful loan, in stage D-two? || 3. D2, secured part? || 5
+Forty per cent. || 40 %
+Four. Which healthy loans have the lowest rate? || 4. Lowest rate for? || 8
+Farm loans, micro and small firms, and a person's own house. || 0.25 %: farm · micro and small · housing
+Five. In which schedule is the provision for healthy loans? || 5. Standard provisions: Schedule? || 5
+Five. || Schedule 5
+## From memory
+Savitha closes the umbrella, so let us check three things from memory. One. What is done first with a doubtful loan? || Memory 1: doubtful: first step? || 6
+You split it into the secured part and the unsecured part. Two. The three rates for the covered part? || Memory 2: D1, D2, D3? || 7
+Twenty-five, forty, a hundred. And the last one. When is a loan called unsecured? || Memory 3: unsecured means? || 7
+If the security was worth a tenth or less, from the start. || 10 % or less, ab initio
+So you hope that it will not rain, says Rahmath. No, says Savitha. I hope that it rains on someone with an umbrella. || M: centre "B18c: provisions" · "Standard: 0.25 farm, small, home · 0.40 others · 0.75 CRE-RH · 1 CRE · 2 teaser" · "Substandard 15 · unsecured 25" · "Doubtful: uncovered 100 · covered 25, 40, 100" · "Loss 100" · "Schedule 5 · not income tax"
+Now the money is put aside, but we would rather have the real one back. May we send someone to Mahantesh in the evening? || Homework: may a collector go to the borrower in the evening?
+It begins to drip outside. Nobody believes it, until Chethan holds out his hand. || Next: recovery with decency

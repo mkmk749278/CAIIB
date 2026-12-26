@@ -1,0 +1,107 @@
+# B03 · "Chethan draws a shop" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · The three lines of retail products, width, length, depth, consistency; what a bank may do (section 6); the deposit products and their main rules; steps 1 and 2 of the plan of B03
+- Syllabus: B2.3, B2.4 (retail products; liability products).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Kalavathi (grocer), her father-in-law Shivanna. Case: Kuppam Commercial Bank, Payyanur: Haneef, Mrs Pillai.
+- Greeting / goodbye: fresh for B03.
+===
+## Opening
+There is a drawing on the wall of the staff room at Bhadra Bank in Davanagere. It shows a grocer's shop with three long shelves, and on the shelves are no lentils, but bank accounts. Come closer, the pencil lines are thin. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Chethan, our young sales officer, has drawn it. Last week he got an idea for a product wrong, and now he wants to know what we have already. || Our whole shop on one wall
+You counted your own products too. Which bring the bank a deposit, which are a loan, and which bring only a fee? || Homework: deposit, loan, or fee?
+Then you have the three shelves already. || Three shelves
+## Three shelves
+On the top shelf is everything that brings money in. The deposits. We owe this money, so these are the liability products. || 1. LIABILITY products = DEPOSITS: bring funds in
+On the middle shelf is everything that takes money out and brings it back to us. Loans and credit cards. Since customers owe this to us, these are the asset products. || 2. ASSET products = LOANS, CREDIT CARDS: put funds to work
+And at the bottom is all that brings a fee. Lockers, sending money, insurance, mutual funds. || 3. OTHER products: FEE-BASED services and THIRD-PARTY products
+Now four things are on the counter. A recurring deposit, a home loan, a current account, a credit card. Which two are not liability products? || Recurring deposit · home loan · current account · credit card: which two are NOT liability products? || 9
+The home loan and the credit card. They are assets of the bank. || Home loan, credit card = ASSET products
+A credit card looks like a service, but behind it is a loan. That is why it is on the middle shelf. || Credit card = a loan
+## How wide, how long, how deep?
+At eleven, Kalavathi comes in. She has a real grocer's shop, and she laughs at the drawing. But then she looks closer. You think as I do, she says. || Kalavathi, grocer
+How many kinds of things do I have? Rice, oil, soap. That is the width. || WIDTH = number of product LINES
+How many different items do I have in all, if I count every variety across all my shelves? That is the length. || LENGTH = total number of products in all lines
+And how many sorts of one thing? I have eleven sorts of rice. That is the depth. || DEPTH = VARIANTS of one product
+We have a savings account for salaries, one for women, one for senior citizens. || Savings account: salary · women · senior citizens → DEPTH
+And the last one. Do my things go together? I do not sell shoes beside the oil. The book calls it consistency. || CONSISTENCY = how well the lines fit together
+All four together are called the product mix. || PRODUCT MIX = width · length · depth · consistency
+A bank has only deposits and loans, but fourteen kinds of home loan. What is small here, and what is large? || Two lines, 14 kinds of home loan → what is small? what is large? || 10
+The width is small, the depth is large. || Width small · depth large
+## May a bank sell everything?
+Kalavathi asks, could you also sell my rice? No. A bank may only do what the law allows it. || May a bank sell rice?
+It is written in Section six of the Banking Regulation Act. Besides deposits and loans, a bank may borrow money itself, and deal in trade bills like bills of exchange. || SECTION 6, BR Act: borrowing · lending · dealing in BILLS
+Selling insurance is not in that list. A bank may do it only as an agent, for a fee. || NOT in Section 6: selling INSURANCE (only as an agent, for a fee) (asked)
+It may give letters of credit, and it may keep other people's things in safe deposit vaults. || LETTERS OF CREDIT · SAFE DEPOSIT VAULTS
+Also foreign exchange, gold and silver, and securities, which means shares and bonds. || Foreign exchange · bullion · securities
+Running an insurance company ourselves is not on the list, so we may only sell other companies' policies, for a fee. || INSURANCE business ✗ not in the bank itself · only DISTRIBUTION for a fee
+Accepting deposits, giving loans, issuing credit cards, bearing the risk of an insurance. Which of these may the bank not do itself? || Deposits · loans · credit cards · insurance risk: which NOT? || 7
+Bear the risk of an insurance. || Insurance business
+## The top shelf: money that may go at any time
+Kalavathi wants an account for her shop. She puts in and takes out twenty times a day. || Kalavathi: 20 times a day
+For her we have the current account. No limit on the number of withdrawals. And no interest. || CURRENT ACCOUNT: any number of withdrawals · NO interest
+There is one exception, and it is a sad one. If the owner dies, his balance gets the savings rate, from the day of his death until the family is paid. || EXCEPTION: owner dies → SAVINGS RATE from the date of death till payment
+Her father-in-law Shivanna has his pension with us, in a savings account. It bears interest, but the bank may limit how often he takes money out. || SAVINGS ACCOUNT: interest · limits on withdrawals possible
+The interest is calculated on the balance of each single day. And it is credited every three months, or more often. || Interest on DAILY balance · credited QUARTERLY or more often
+Up to one lakh, all customers in a bank get the same rate. Above one lakh, the bank may pay different rates. || Up to Rs 1 lakh: UNIFORM rate · above: may differ
+If an old book talks about the lowest balance between the tenth and the last day of the month, leave it aside, that rule ended in twenty ten. || Old: lowest balance 10th to last day ✗ (till 2010)
+Not everybody may have a savings account. A shop cannot, and a government department cannot, and a political party cannot either. || NOT allowed: business · government departments · municipal bodies · political parties
+A person can, a Hindu undivided family can, that is, a joint family which the tax law treats as one. And so can a self-help group. || ALLOWED: individuals · HUF · self-help groups · registered societies · Section 8 (non-profit) companies
+Current and savings, both have to be paid back at any time. So they are demand deposits, known as C-A-S-A, current and savings accounts. || DEMAND DEPOSITS = current + savings = CASA
+The women of a self-help group want a savings account, and a cloth merchant wants one for his shop. Whom do we send away? || Self-help group · cloth shop: savings account for whom NOT? || 7
+The cloth merchant, for his shop. He gets a current account. || Business → current account
+## Money that stays
+Shivanna has another two lakh that he will not need for a year. For that we have the term deposit. A fixed time, a fixed rate. || TERM DEPOSIT = TIME deposit: fixed period, fixed rate
+There are several sorts. All at once, that is the fixed deposit. A little each month, that is the recurring deposit. || FIXED deposit · RECURRING deposit
+The interest stays in and earns interest again, that is the reinvestment deposit, or the cumulative one. || REINVESTMENT / CUMULATIVE deposit
+Or you get your money back with interest in equal parts each month. That is the annuity deposit. || ANNUITY deposit
+How short may a term deposit be? At least seven days. || Minimum: 7 DAYS
+And how large must one single deposit be, so that we may talk about a special rate? Three crore. Then it is a bulk deposit. Before June twenty twenty-four it was two. || BULK deposit: Rs 3 CRORE and above (old: Rs 2 crore)
+If Shivanna suddenly needs the money, may he break the deposit? For one person's deposits up to one crore, the bank must allow it. || Up to Rs 1 CRORE: premature withdrawal MUST be allowed (old: Rs 15 lakh)
+That is why a fixed deposit is both safe and easy to take out when needed. If a customer wants just that, do not send him to shares or mutual funds. || SAFE + quickly available → FIXED DEPOSIT, not shares, not mutual funds
+And what if he forgets it? The deposit is due, and nobody comes. Then it earns the savings rate or the old rate, whichever is lower. || Matured and forgotten: SAVINGS RATE or OLD RATE, whichever is LOWER
+A deposit at seven per cent became due in March, and the owner came only in August. The savings rate is three. What does he get for these months? || Old rate 7 %, savings rate 3 %, overdue since March → ? || 8
+Three per cent, the lower one. || 3 % (the lower)
+## A little more for some people
+Shivanna is seventy. On his term deposit he gets a higher rate than me, says Chethan. Yes, a bank may offer a higher rate for senior citizens. || SENIOR CITIZENS: higher rate on TERM deposits
+But the money must be his own. If he is the head of a joint family and puts in the money of the family, there is no extra. || HUF deposit ✗ no senior citizen rate
+And people who work in the bank, or did work in it? They may get up to one per cent more. || STAFF and retired staff: up to 1 % more
+If a retired colleague is also a senior citizen, he may get both. || Retired staff + senior citizen: BOTH
+And then there are our people abroad. A deposit of a non-resident in an N-R-E, or Non-Resident External account, with money from abroad, must stay one year at least. In an N-R-O, or Non-Resident Ordinary account, for income from India, seven days are enough. || NRE term deposit: minimum 1 YEAR · NRO: 7 days
+A son in Dubai wants to put his salary from there into an N-R-E term deposit for six months. Is that possible? || NRE term deposit for six months? || 6
+No. One year at least. || Minimum 1 year
+## What is not on our shelf?
+Before we leave the top shelf, Kalavathi spots two words in the newspaper: treasury bill and commercial paper. Are they on your top shelf too? || Treasury bill · commercial paper: on our shelf?
+No. In a treasury bill the government borrows. In a commercial paper a large company borrows. The bank owes nothing there. || TREASURY BILL: government borrows · COMMERCIAL PAPER: company borrows
+Always check who owes the money. Only if the bank owes it is it a liability product of the bank. || Who owes? The BANK → liability product
+Corporate bond, treasury bill, fixed deposit. Which of them is a liability product of a bank? || Corporate bond · treasury bill · fixed deposit → bank's liability product? || 6
+The fixed deposit. || Fixed deposit
+## Payyanur, Kuppam Commercial Bank
+Now some practice. Draw your own shelves in Payyanur, where Haneef works for Kuppam Commercial Bank. || Case: Kuppam Commercial Bank, Payyanur · Haneef
+A widow brings the papers of her late husband. He had forty thousand in the current account of his shop. She asks, will it earn any interest until I get it? || Q1. Owner of a shop has died, current account → interest? || 7
+Yes, the savings rate, from the day of his death. || Savings rate from the date of death
+A man has a deposit of sixty lakh for two years, and he must break it now. The clerk says, for such large sums that is not possible. Is he right? || Q2. Rs 60 lakh, premature withdrawal refused → right? || 7
+No. Up to one crore the bank must allow it. || Must be allowed up to Rs 1 crore
+Mrs Pillai, seventy-four, is the head of a joint family. She wants to put in the family's money. Does she get the higher rate for senior citizens? || Q3. Family's (HUF) money, head is 74 → senior citizen rate? || 7
+No, because the money belongs to the family. || No
+And Haneef's bank has nineteen kinds of savings account. Which word describes that, width or depth? || Q4. 19 kinds of savings account → width or depth? || 5
+Depth. || Depth
+## Five questions, the way they come in the paper
+Now five quick questions, the way the exam asks them. One. Which of these is an asset product: fixed deposit, credit card, recurring deposit? || 1. Which is an ASSET product? || 5
+The credit card. || Credit card
+Two. What is the shortest time for a term deposit in India? || 2. Shortest domestic term deposit? || 5
+Seven days. || 7 days
+Three. From which amount is a deposit a bulk deposit? || 3. Bulk deposit from? || 5
+From three crore. || Rs 3 crore
+Four. Which two accounts are demand deposits? || 4. Demand deposits? || 6
+Current and savings. || Current · savings
+Five. At what intervals must savings interest be credited? || 5. Savings interest: credited? || 6
+Every quarter, or more often. || Quarterly or shorter
+## From memory
+The pencil is blunt, so let us check three things from memory. One. What are the four words of the product mix? || Memory 1: product mix? || 12
+Width, length, depth, consistency. Two. A deposit into which you pay a little each month. What is its name? || Memory 2: a little each month → ? || 5
+Recurring deposit. And the last one. How much extra may the staff of a bank get? || Memory 3: extra for staff? || 5
+Up to one per cent. || 1 %
+Kalavathi buys the drawing from Chethan, for a packet of biscuits. She wants to hang it in her shop, to show her sons how to keep order. || M: centre "B03: the shelf, part 1" · "Liability: deposits · asset: loans, cards · other: fees, third-party" · "Mix: width (lines) · length (all) · depth (variants) · consistency" · "Section 6: bills, LC, vaults, forex; no insurance business" · "Current: no interest, except after death · savings: daily balance, quarterly" · "Term: 7 days min · bulk Rs 3 cr · break up to Rs 1 cr · overdue: lower rate" · "Senior +, staff + 1 %, not for HUF · NRE 1 year"
+Think of the middle shelf till next time. Two men come to us. One needs money for a house, and the other for a wedding. Who gets the lower rate, and why? || Homework: house or wedding: who gets the lower rate, and why?
+Rahmath eats the first biscuit. A good price for a picture, she says. || Next: the middle shelf, loans
