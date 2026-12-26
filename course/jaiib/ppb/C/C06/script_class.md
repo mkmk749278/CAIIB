@@ -1,6 +1,6 @@
 # C06 · "The Cheque from Mysuru" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of C06 (payment law, cheque clearing, NEFT, RTGS, foreign systems)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C4.4, C4.6, C4.7, C5.1 (EFT, clearing, MICR, CTS, NEFT, RTGS, PSS Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Vidya (student), Hansa (turmeric trader). Case: Luni Commercial Bank, Balotra: Subhadra, Dharmendra.
@@ -82,7 +82,7 @@ N017 · The uncle's bank must say yes or no before a fixed hour. If it says noth
 
 > 1 C: "No answer in time → DEEMED APPROVED"
 
-N018 · And for a large cheque the uncle has told his bank before, this number, this amount. That was Positive Pay.
+N018 · And for a large cheque, the uncle informs his bank of the cheque number and amount in advance, that safeguard is called Positive Pay.
 
 > 1 C: "POSITIVE PAY: offered from Rs 50,000 · may be compulsory from Rs 5 lakh"
 
@@ -172,7 +172,7 @@ N039 · The first one by bus, N-E-F-T. The taxi would not take it. The second on
 
 > 1 C: "NEFT · RTGS"
 
-N040 · At two at night, half past two, or three o'clock, when does a bus go?
+N040 · At two in the morning, half past two, or three o'clock, when does a bus go?
 
 > 1 C: "NEFT at night?" · H: 4 s
 
@@ -224,136 +224,140 @@ N051 · In America there are two, CHIPS and Fedwire.
 
 > 1 C: "CHIPS and FEDWIRE: USA, dollars"
 
-N052 · And in Hong Kong there is CHATS.
+N052 · Their law has a definition that was asked once. A funds transfer is a chain of steps. It begins when the sender gives his bank a payment order, and it ends when the receiver's bank accepts it.
+
+> 1 C: "USA: UNIFORM COMMERCIAL CODE, Article 4A: funds transfer = series of transactions, begins with the originator's PAYMENT ORDER"
+
+N053 · And in Hong Kong there is CHATS.
 
 > 1 C: "CHATS: HONG KONG"
 
-N053 · Chips you eat in America, a chat you have in Hong Kong. And CHAPS are the gentlemen in London.
+N054 · Chips you eat in America, a chat you have in Hong Kong. And CHAPS are the gentlemen in London.
 
 > 1 C: "CHIPS → USA · CHATS → Hong Kong · CHAPS → UK"
 
-N054 · Four names. NEFT, IMPS, cheque truncation, Fedwire. Which one does not work in India?
+N055 · Four names. NEFT, IMPS, cheque truncation, Fedwire. Which one does not work in India?
 
 > 1 C: "NEFT · IMPS · CTS · Fedwire → not in India?" · H: 5 s
 
-N055 · Fedwire.
+N056 · Fedwire.
 
 > 1 C: "USA"
 
-N056 · And at home there is a back room that no customer ever sees. There the banks settle among themselves what the clearing has left over. The National Settlement Service.
+N057 · Back in India, there is also a back-office system no customer sees, where banks settle interbank clearing balances among themselves: the National Settlement Service.
 
 > 1 C: "NATIONAL SETTLEMENT SERVICE (NSS): between banks only, not for customers"
 
-N057 · And who settles, when banks buy bonds of the government from each other? The Clearing Corporation of India. Paper and money change hands in the same moment.
+N058 · And who settles, when banks buy bonds of the government from each other? The Clearing Corporation of India. Paper and money change hands in the same moment.
 
 > 1 C: "CCIL: DELIVERY VERSUS PAYMENT (DVP): security and money at the SAME TIME"
 
 ## Balotra, Luni Commercial Bank
 
-N058 · Now some practice, without us. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands.
+N059 · Now some practice, at another branch. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands.
 
 > 1 C: "Case: Luni Commercial Bank, Balotra · Subhadra"
 
-N059 · A man wants to send one lakh ninety thousand by R-T-G-S. What does she tell him?
+N060 · A man wants to send one lakh ninety thousand by R-T-G-S. What does she tell him?
 
 > 1 C: "Q1. RTGS for Rs 1,90,000 → ?" · H: 5 s
 
-N060 · That it begins at two lakh. She takes N-E-F-T.
+N061 · That it begins at two lakh. She takes N-E-F-T.
 
 > 1 C: "RTGS minimum Rs 2 lakh"
 
-N061 · Dharmendra comes on a Sunday evening and wants to send money. He says, on Sundays nothing goes. Is that so?
+N062 · Dharmendra comes on a Sunday evening and wants to send money. He says, on Sundays nothing goes. Is that so?
 
 > 1 C: "Q2. NEFT, RTGS on Sunday?" · H: 5 s
 
-N062 · No. Both run on all days.
+N063 · No. Both run on all days.
 
 > 1 C: "24 × 7"
 
-N063 · A cheque from Jaipur was paid in with her. An inspector wants to see the paper after six years. Who must have it?
+N064 · A cheque from Jaipur was paid in with her. An inspector wants to see the paper after six years. Who must have it?
 
 > 1 C: "Q3. CTS cheque, paper after 6 years → who?" · H: 6 s
 
-N064 · Subhadra's bank. It presented it.
+N065 · Subhadra's bank. It presented it.
 
 > 1 C: "Presenting bank, 10 years"
 
-N065 · The buyer in London has paid through CHAPS, and now he wants to call the money back. Can he?
+N066 · The buyer in London has paid through CHAPS, and now he wants to call the money back. Can he?
 
 > 1 C: "Q4. CHAPS payment, recall → ?" · H: 5 s
 
-N066 · No. It is final.
+N067 · No. It is final.
 
 > 1 C: "Irrevocable"
 
 ## Five questions, the way they come in the paper
 
-N067 · Five from the paper. One. What do the first three digits of the M-I-C-R code show?
+N068 · Five from the paper. One. What do the first three digits of the M-I-C-R code show?
 
 > 1 C: "1. MICR: first three digits?" · H: 5 s
 
-N068 · The city.
+N069 · The city.
 
 > 1 C: "City"
 
-N069 · Two. In which country is CHAPS?
+N070 · Two. In which country is CHAPS?
 
 > 1 C: "2. CHAPS: country?" · H: 4 s
 
-N070 · In the United Kingdom.
+N071 · In the United Kingdom.
 
 > 1 C: "United Kingdom"
 
-N071 · Three. What is the smallest amount for R-T-G-S?
+N072 · Three. What is the smallest amount for R-T-G-S?
 
 > 1 C: "3. RTGS minimum?" · H: 4 s
 
-N072 · Two lakh rupees.
+N073 · Two lakh rupees.
 
 > 1 C: "Rs 2 lakh"
 
-N073 · Four. How many batches does N-E-F-T have in a day?
+N074 · Four. How many batches does N-E-F-T have in a day?
 
 > 1 C: "4. NEFT batches a day?" · H: 4 s
 
-N074 · Forty-eight.
+N075 · Forty-eight.
 
 > 1 C: "48"
 
-N075 · Five. Which one is not for customers: N-E-F-T, R-T-G-S, or the National Settlement Service?
+N076 · Five. Which one is not for customers: N-E-F-T, R-T-G-S, or the National Settlement Service?
 
 > 1 C: "5. Not for customers?" · H: 5 s
 
-N076 · The National Settlement Service.
+N077 · The National Settlement Service.
 
 > 1 C: "NSS"
 
 ## From memory
 
-N077 · The machine has stopped humming, and three things. One. Bus and taxi. What is the difference?
+N078 · The machine has stopped humming, so let us quickly check three things from memory. One. Bus and taxi. What is the difference?
 
 > 1 C: "Memory 1: NEFT and RTGS, difference?" · H: 8 s
 
-N078 · The bus takes many in one batch, the taxi each one alone and at once. Second. What travels in cheque truncation, and what stays?
+N079 · The bus takes many in one batch, the taxi each one alone and at once. Second. What travels in cheque truncation, and what stays?
 
 > 1 C: "Memory 2: CTS, travels? stays?" · H: 6 s
 
-N079 · The picture travels, the paper stays. And the last. Who alone may allow a payment system in India?
+N080 · The picture travels, the paper stays. And the last. Who alone may allow a payment system in India?
 
 > 1 C: "Memory 3: payment system allowed by?" · H: 4 s
 
-N080 · The Reserve Bank.
+N081 · The Reserve Bank.
 
 > 1 C: "RBI"
 
-N081 · Vidya sends a message to her uncle. They have photographed your cheque, and your bank must answer today. The paper stays here for ten years, so your signature is safer with them than with you. And next time please take the bus or the taxi. For my fees the bus is enough.
+N082 · Vidya sends a message to her uncle. They have photographed your cheque, and your bank must answer today. The paper stays here for ten years, so your signature is safer with them than with you. And next time please take the bus or the taxi. For my fees the bus is enough.
 
 > 1 M: centre "C06: how money travels" · "MICR 9 digits: city, bank, branch · IFSC 11" · "CTS: image travels, presenting bank keeps paper 10 years, one national grid, continuous clearing" · "NEFT: half-hourly batches, 48, net, no limit" · "RTGS: one by one, gross, from Rs 2 lakh, 24 × 7" · "PSS Act 2007: RBI authorises · s. 25 bounced e-payment" · "CHAPS UK · CHIPS, Fedwire USA · CHATS Hong Kong"
 
-N082 · At the door she holds it open for a man with a harmonium. He cannot see. He has a very simple telephone, and a message on it that he cannot read. The government gives him something. But how will he use it?
+N083 · At the door she holds it open for a man with a harmonium. He cannot see. He has a very simple telephone, and a message on it that he cannot read. The government gives him something. But how will he use it?
 
 > 1 C: "Homework: a benefit by SMS on a simple phone → how is it used?"
 
-N083 · Hansa has left yellow fingerprints on the counter. Keerthana calls them the only non-electronic transfer of the day.
+N084 · Hansa has left yellow fingerprints on the counter. Keerthana calls them the only non-electronic transfer of the day.
 
 > 1 C: "Next: payments for everybody"
