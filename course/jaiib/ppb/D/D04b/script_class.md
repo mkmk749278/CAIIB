@@ -116,7 +116,7 @@ N025 · That second condition is called arm's length. You keep the other one as 
 
 > 1 C: "ARM'S LENGTH = as with a stranger"
 
-N026 · And everybody must be able to read it in the accounts. The accounting standard for that is Accounting Standard eighteen, or A-S eighteen.
+N026 · And everybody must be able to read about such deals in the accounts. The accounting standard for that is Accounting Standard eighteen, or A-S eighteen.
 
 > 1 C: "AS 18 = RELATED PARTY DISCLOSURES"
 
@@ -238,7 +238,7 @@ N054 · And a fair bank looks after its people, from the first day to the last o
 
 > 1 C: "HR ETHICS: fair recruitment, appraisal, pay, safety, privacy, hearing"
 
-N055 · Even the bonus must be fair. If the top people get all of it at once, they may take risks for a quick profit. So in private banks a large part of their bonus is paid later, over at least three years.
+N055 · And one word about the bonus of the seniors. If the top people get all of it at once, they may take risks for a quick profit. So in private banks a large part of their bonus is paid later, over at least three years.
 
 > 1 C: "Top pay in private banks: at least 60 % of variable pay DEFERRED for 3 years or more · cap 300 % of fixed pay"
 
@@ -332,7 +332,7 @@ N076 · Ten.
 
 ## From memory
 
-N077 · The desk is empty, and three quick questions. One. The two words for the manager and the brother?
+N077 · The desk is empty now, so let us close with three quick questions. One. The two words for the manager and the brother?
 
 > 1 C: "Memory 1: two steps?" · H: 7 s
 

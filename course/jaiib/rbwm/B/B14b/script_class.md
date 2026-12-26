@@ -82,7 +82,7 @@ N017 · Yes.
 
 > 1 C: "Yes, all days"
 
-N018 · If a payment does not arrive, it must come back within one day after the transaction day. After that, it costs a hundred rupees a day.
+N018 · If a NACH payment fails to reach the receiver, the money must be reversed within one day after the transaction day, after that, the bank pays a hundred rupees a day as compensation.
 
 > 1 C: "Not credited → back within T + 1 · then Rs 100 a DAY"
 
@@ -176,7 +176,7 @@ N039 · RBI watches agents like Lakshman closely. If he is inactive for three mo
 
 > 1 C: "Agents (touchpoint operators): checked · idle for 3 MONTHS → fresh KYC"
 
-N040 · If the machine debits her and gives no cash, it must be corrected within five days, or it costs a hundred a day.
+N040 · If the machine debits her account and gives no cash, the money must be reversed within five days, or the bank pays her a hundred rupees a day as compensation.
 
 > 1 C: "Failed: T + 5 days, then Rs 100 a DAY"
 
@@ -194,7 +194,7 @@ N043 · Yes. Her number and her finger are enough.
 
 ## All bills in one place
 
-N044 · In the evening Gurumurthy pays his bills. Water, electricity, gas, the school. Earlier, he stood in four queues.
+N044 · Back in town, Gurumurthy sits down in the evening and pays the bills of his house. Water, electricity, gas, the school. Earlier, he stood in four queues.
 
 > 1 C: "Four queues"
 

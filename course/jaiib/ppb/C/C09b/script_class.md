@@ -192,7 +192,7 @@ N043 · We are.
 
 > 1 C: "the bank is on social media too"
 
-N044 · Which networks count as social media? The textbook names Twitter, YouTube, LinkedIn, and a small one called Ning. One old paper asked which of them is hardly known, and the answer was Ning.
+N044 · Which networks count as social media? The textbook names Twitter, YouTube, LinkedIn, and a small one called Ning. One old paper asked which of the four is the least known, and the answer was Ning.
 
 > 1 C: "Social networks: NING = the less popular one"
 
@@ -254,7 +254,7 @@ N058 · It may not read them at all.
 
 > 1 C: "Data-blind"
 
-N059 · Mannan calls the software that checks new customers' papers suptech. What is it really?
+N059 · Mannan talks about the software with which the bank checks new customers' papers, and he calls it suptech. What is it really?
 
 > 1 C: "Q3. Bank's KYC tool → ?" · H: 5 s
 

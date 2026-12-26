@@ -1,6 +1,6 @@
 # B05 · "Forty times a day" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Demand deposits; bank as debtor; CASA; the current account beside the savings account; interest after a death, with a sum; deposit insurance; part of the plan of B05
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B4.1 to B4.4 (deposit products; demand deposits; current accounts).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Ismail (vegetable wholesaler), his wife Shabnam. Case: Cheruthoni Commercial Bank, Thodupuzha: Anila, Mr Paulose.
@@ -116,7 +116,7 @@ N025 · This daily money that a business needs to keep running is called working
 
 > 1 C: "Working capital = money for the daily business"
 
-N026 · Then there are services for people with little time. We collect his cheques in other towns, and pay two hundred suppliers in one go. That is cash management.
+N026 · Then there are services for busy businesses. We collect his cheques in other towns, and pay two hundred suppliers in one go. That is cash management.
 
 > 1 C: "CASH MANAGEMENT services · bulk payments · cheques from many cities"
 
@@ -280,7 +280,7 @@ N064 · In the current account.
 
 > 1 C: "Current account"
 
-N065 · Four. At which rate does the current account of a dead trader earn interest?
+N065 · Four. At which rate does the current account of a deceased trader earn interest?
 
 > 1 C: "4. After a trader's death: which rate?" · H: 5 s
 

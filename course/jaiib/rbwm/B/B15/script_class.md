@@ -184,7 +184,7 @@ N041 · Who may open one? Commercial banks with some experience in digital banki
 
 > 1 C: "Scheduled commercial banks with digital experience · NOT: RRBs, payments banks, local area banks"
 
-N042 · An old question asks how banks advertise digital products. By S-M-S, by e-mail, and on social media. A digital banking unit is a place, and not an advertisement.
+N042 · An old question asks how banks advertise digital products. By S-M-S, by e-mail, and on social media. Remember that a digital banking unit is a physical place to bank, not a way of advertising digital products.
 
 > 1 C: "Marketing: bulk SMS · email · social media (odd one out in the options: DBU)"
 
@@ -198,7 +198,7 @@ N044 · The office is the digital banking unit, and the bank that is only an app
 
 ## A face on the screen
 
-N045 · Now a last use of technology. Shivappa's daughter wants an account too, but she lives far away. Must she come to the branch?
+N045 · Now let us look at one last use of digital technology: opening an account from far away. Shivappa's daughter wants an account too, but she lives far away. Must she come to the branch?
 
 > 1 C: "Open an account from far away?"
 

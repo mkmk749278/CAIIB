@@ -48,7 +48,7 @@ N009 · The CCTV camera at the door keeps its recordings for at least a hundred 
 
 > 1 C: "CCTV: keep at least 180 DAYS"
 
-N010 · And if the branch moves to another street, the customers must know two months before. Also from two newspapers.
+N010 · And if the branch moves to another street, we tell the customers two months before, and we also put a notice in two newspapers.
 
 > 1 C: "Shifting: 2 MONTHS' notice + 2 newspapers"
 
@@ -140,9 +140,9 @@ N031 · The two brothers and the wife, together.
 
 > 1 C: "Survivors + nominee"
 
-## What else is on the bottom shelf?
+## Other services for a fee
 
-N032 · The sisters have their key, and we go up again. On the bottom shelf there is a lot more.
+N032 · The sisters have their key, and we go up again to the counter. For the locker they pay us a fee. We do many other things for people that also bring us a fee, and not interest.
 
 > 1 C: "Other fee services"
 
@@ -170,7 +170,7 @@ N038 · He may take a charge for it, one per cent at the most.
 
 > 1 C: "Charge: at most 1 %"
 
-N039 · Which of them brings a fee, and which brings interest: a locker, a guarantee, an overdraft?
+N039 · Now sort three things. A locker, a guarantee, where the bank only promises to pay for a customer, and an overdraft, where he takes out more than he has in his account. Which of them brings us interest?
 
 > 1 C: "Locker · guarantee · overdraft: which brings INTEREST?" · H: 6 s
 
@@ -180,7 +180,7 @@ N040 · The overdraft. The other two bring a fee.
 
 ## Things that others have made
 
-N041 · And at the very end of the shelf are things that are not ours. Insurance, mutual funds. Chethan likes these best, because there is a prize for selling.
+N041 · A fee also comes from products that are not ours at all, insurance and mutual funds. Another company makes them, and we only sell them. Chethan likes these best, because there is a prize for selling.
 
 > 1 C: "THIRD-PARTY products"
 
@@ -196,7 +196,7 @@ N044 · A current account and a mortgage loan are not para-banking. They are ban
 
 > 1 C: "Deposits and loans ✗ not para-banking"
 
-N045 · Now the first line she draws. Some things a bank may not do in its own house at all. It cannot be an insurance company, a mutual fund, or a stock broker.
+N045 · Poornima has two sets of rules for him. The first is about what the bank itself may do. Some things a bank may not do in its own house at all. It cannot be an insurance company, a mutual fund, or a stock broker.
 
 > 1 C: "NOT inside the bank (departmentally): INSURANCE · MUTUAL FUND · PENSION FUND management · BROKING · PORTFOLIO MANAGEMENT"
 
@@ -226,7 +226,7 @@ N051 · No. For insurance there is no referral business.
 
 ## Honest selling
 
-N052 · Now Poornima draws a second line, with three rules. First, you may offer, you may never force.
+N052 · The second set is about how Chethan sells, and it has three rules. First, you may offer, you may never force.
 
 > 1 C: "Offer, never force"
 
@@ -246,7 +246,7 @@ N056 · And what suits whom? A pure term insurance, that only pays on death, sui
 
 > 1 C: "PURE TERM insurance = suitable for all · others: check SUITABILITY"
 
-N057 · At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance, for this year and for the year before.
+N057 · At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance it must show two years, this one and the one before.
 
 > 1 C: "DISCLOSE in the yearly report: fees from insurance (this year and last) · other distribution fees"
 
@@ -314,7 +314,7 @@ N072 · The mortgage loan.
 
 > 1 C: "Mortgage loan"
 
-N073 · Three. For how many days must the pictures of the locker room be kept?
+N073 · Three. For how many days must the CCTV recordings of the locker room be kept?
 
 > 1 C: "3. CCTV: how long?" · H: 5 s
 

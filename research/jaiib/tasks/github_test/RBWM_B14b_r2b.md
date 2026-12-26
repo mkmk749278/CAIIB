@@ -70,7 +70,7 @@ If the first of August is a Sunday, do the workers get their wages by NACH? (pau
 
 Yes.
 
-If a payment does not arrive, it must come back within one day after the transaction day. After that, it costs a hundred rupees a day.
+If a NACH payment fails to reach the receiver, the money must be reversed within one day after the transaction day, after that, the bank pays a hundred rupees a day as compensation.
 
 Now the other direction. Can a finance company simply take the instalment out of my account?
 
@@ -114,7 +114,7 @@ Her account must be linked with her Aadhaar. And her account does not have to be
 
 RBI watches agents like Lakshman closely. If he is inactive for three months, his K-Y-C papers must be checked again.
 
-If the machine debits her and gives no cash, it must be corrected within five days, or it costs a hundred a day.
+If the machine debits her account and gives no cash, the money must be reversed within five days, or the bank pays her a hundred rupees a day as compensation.
 
 And who must correct it? Lakshman's bank, not hers.
 
@@ -122,7 +122,7 @@ Honnamma has forgotten her passbook, and never had a card. Can she still draw fi
 
 Yes. Her number and her finger are enough.
 
-In the evening Gurumurthy pays his bills. Water, electricity, gas, the school. Earlier, he stood in four queues.
+Back in town, Gurumurthy sits down in the evening and pays the bills of his house. Water, electricity, gas, the school. Earlier, he stood in four queues.
 
 Today there is one place for all. The Bharat bill payment system.
 
