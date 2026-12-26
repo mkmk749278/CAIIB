@@ -14,11 +14,11 @@ N001 · Speak quietly today. There is an inspector in the house. Mister Inamdar 
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · He has a pile of bad loans, and he will sort them. You were asked, does one box do for all? One man is four months late, and another one four years.
+N002 · He has a pile of bad loans, and he will sort them. You were asked, is one box enough for all? One man is four months late, and another one four years.
 
 > 1 C: "Homework: one box for all bad loans?"
 
-N003 · No. The older a bad loan is, the less will come back. So there are three boxes: substandard, doubtful, and loss.
+N003 · No. The older a bad loan is, the less will come back. So there are three boxes, three kinds of bad assets: substandard, doubtful, and loss.
 
 > 1 C: "SUBSTANDARD · DOUBTFUL · LOSS"
 
@@ -48,7 +48,7 @@ N009 · We need the shelves for the next class, when we put money aside.
 
 > 1 C: "Shelves decide the provision"
 
-N010 · And the third box is for those where somebody has said, that is gone. The bank itself, or an auditor, or an inspector of RBI. But it is still in our books.
+N010 · And the third box is for those where somebody has said, this money is gone. The bank itself, or an auditor, or an inspector of RBI. But it is still in our books.
 
 > 1 C: "LOSS: identified as loss by the bank, AUDITORS or RBI, but not yet fully WRITTEN OFF"
 
@@ -106,7 +106,7 @@ N022 · Some people think, once bad, always bad. That is false.
 
 ## Interest that does not come
 
-N023 · Now your second question. We charge interest every month. May the bank write it down as income, if it does not come?
+N023 · Now your second question. We charge interest every month. May the bank count it as income, if it does not come?
 
 > 1 C: "Homework: income on a bad loan?"
 
@@ -114,11 +114,11 @@ N024 · With a good loan, yes. There we count interest when it is earned, even i
 
 > 1 C: "STANDARD loan: income on ACCRUAL basis (when earned)"
 
-N025 · With a bad loan, only when the money lies on the table. Cash basis.
+N025 · With a bad loan, only when the money has really come in. That is the cash basis.
 
 > 1 C: "NPA: income on CASH basis (only when RECEIVED)"
 
-N026 · And what about the interest that we had already written down before it went bad, and that never came? We take it out of the profit again.
+N026 · And what about the interest that we had already counted before it went bad, and that never came? We take it out of the profit again.
 
 > 1 C: "Unrealised interest already booked → REVERSED"
 
@@ -132,7 +132,7 @@ N028 · There is an exception, and you know it. A loan on our own deposit, on a 
 
 ## Two ratios for the newspaper
 
-N029 · At four o'clock the inspector wants a calculator. How ill is the whole bank? For that there are two numbers, and both are in the newspaper every three months.
+N029 · At four o'clock the inspector wants a calculator. How much of the whole bank's lending is bad? For that there are two numbers, and both are in the newspaper every three months.
 
 > 1 C: "GROSS NPA RATIO · NET NPA RATIO"
 
@@ -140,7 +140,7 @@ N030 · Start with everything that we have lent. The good loans and the bad ones
 
 > 1 C: "GROSS ADVANCES = standard assets + gross NPAs"
 
-N031 · The noted interest from the separate page does not go in. And the money that we put aside for good loans is not taken off.
+N031 · The interest on that separate page does not go in. And the money that we put aside for good loans is not taken off.
 
 > 1 C: "Not included: memorandum interest · not deducted: standard asset provisions"
 
@@ -156,7 +156,7 @@ N034 · Six per cent.
 
 > 1 C: "60 ÷ 1,000 × 100 = 6 %"
 
-N035 · But the bank has already put money aside for these bad loans, thirty-five crore. So what still hurts is only the rest. That is the net N-P-A.
+N035 · But the bank has already put money aside for these bad loans, thirty-five crore. Such money is called a provision. So what still hurts is only the rest. That is the net N-P-A.
 
 > 1 C: "NET NPA = gross NPA − PROVISIONS held for NPAs"
 
@@ -186,7 +186,7 @@ N041 · Never. That belongs to the good loans.
 
 ## Jalna, Dudhna Commercial Bank
 
-N042 · We end in Jalna, among steel mills and seed companies. At Dudhna Commercial Bank, Pratik has bought three boxes with his own money.
+N042 · Now some practice. We end in Jalna, among steel mills and seed companies. At Dudhna Commercial Bank, Pratik has bought three boxes with his own money.
 
 > 1 C: "Case: Dudhna Commercial Bank, Jalna · Pratik"
 
@@ -240,7 +240,7 @@ N054 · When it is really received.
 
 > 1 C: "Cash basis"
 
-N055 · Three. Good loans and bad loans together are called: what?
+N055 · Three. What do we call good loans and bad loans together?
 
 > 1 C: "3. Standard assets + gross NPA = ?" · H: 5 s
 

@@ -36,7 +36,7 @@ N006 · For a bank there is an upper line. Up to twenty lakh rupees. In very old
 
 > 1 C: "Bank recovery cases: up to Rs 20 LAKH (old: Rs 5 lakh, until 2004)"
 
-N007 · And there is something that may never come here, a serious crime. The law has crimes that the two sides can settle between them, and crimes that they cannot. Only the first kind may come.
+N007 · And there is something that may never come here, a serious crime. The law has crimes that the two sides can settle between them, compoundable offences, and crimes that they cannot. Only the first kind may come.
 
 > 1 C: "NOT allowed: NON-COMPOUNDABLE offences (cannot be settled between the parties)"
 
@@ -74,7 +74,7 @@ N015 · Suma, his granddaughter, studies law in Dharwad. She asks something quit
 
 > 1 C: "Claims grow old → LIMITATION ACT 1963"
 
-N016 · You know this clock from the loan papers. For an ordinary loan it runs three years.
+N016 · You know this clock from the loan papers. It is the limitation period, and for an ordinary loan it runs three years.
 
 > 1 C: "Ordinary loan, promissory note: 3 YEARS"
 
@@ -90,7 +90,7 @@ N019 · But the clock can be turned back to zero, in two ways. In both he must a
 
 > 1 C: "Fresh period, only BEFORE expiry:"
 
-N020 · First, he writes and signs: I still owe this money.
+N020 · First, he writes and signs: I still owe this money. That is an acknowledgement of debt.
 
 > 1 C: "1. Signed written ACKNOWLEDGEMENT (s. 18)"
 
@@ -128,7 +128,7 @@ N028 · Twelve, three, thirty.
 
 > 1 C: "12 · 3 · 30"
 
-N029 · Then someone has lost his case and wants to go higher. To the High Court he has ninety days. To any other court thirty.
+N029 · Suppose someone has lost his case and wants to appeal. To the High Court he has ninety days. To any other court thirty.
 
 > 1 C: "APPEAL: to a HIGH COURT 90 DAYS · to any other court 30 DAYS"
 
@@ -150,7 +150,7 @@ N033 · The consumer commission, with two years.
 
 ## Parseoni, Pench Commercial Bank
 
-N034 · Now to Parseoni, at the edge of the tiger forest. Lokesh at Pench Commercial Bank has never seen a tiger, only files.
+N034 · Now some practice. We are in Parseoni, at the edge of the tiger forest. Lokesh at Pench Commercial Bank has never seen a tiger, only files.
 
 > 1 C: "Case: Pench Commercial Bank, Parseoni · Lokesh"
 
@@ -220,7 +220,7 @@ N050 · Ninety.
 
 > 1 C: "90 days"
 
-N051 · Five. A borrower signs an acknowledgement after four years. Does it wake up the note?
+N051 · Five. A borrower signs an acknowledgement after four years. Does the clock start again?
 
 > 1 C: "5. Acknowledgement after 4 years → valid?" · H: 5 s
 

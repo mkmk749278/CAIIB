@@ -54,11 +54,11 @@ N010 · Two hours is the time, fifteen minutes the point.
 
 ## The second house
 
-N011 · At nine twenty-one Praveen shouts, we are over. The screens are alive again. But now they talk with another city.
+N011 · At nine twenty-one Praveen shouts, we are over. The screens are alive again. But now they are connected to another city.
 
 > 1 C: "Switched to the DR site"
 
-N012 · You know this second house, the disaster recovery site. It stands where another earthquake would be needed to hit it.
+N012 · You know this second house, the disaster recovery site. It stands in another seismic zone, so that one earthquake cannot hit both.
 
 > 1 C: "DISASTER RECOVERY SITE: another SEISMIC ZONE"
 
@@ -74,7 +74,7 @@ N015 · If the machines are there, but the data must first be loaded, it is warm
 
 > 1 C: "WARM SITE: machines ready, data must be loaded"
 
-N016 · And if there are only walls and current, it is cold.
+N016 · And if there are only walls and electricity, it is cold.
 
 > 1 C: "COLD SITE: only room and power, cheapest, slowest"
 
@@ -108,7 +108,7 @@ N023 · Keerthana wants to write to the newspaper at once. Thimmaiah wants to lo
 
 > 1 C: "What first?"
 
-N024 · First we shut the door. The computer that is ill is cut off from the others, so that no more data flow out. That is containment.
+N024 · First we shut the door. The infected computer is cut off from the others, so that no more data flow out. That is containment.
 
 > 1 C: "CONTAINMENT first: isolate, quarantine"
 
@@ -120,7 +120,7 @@ N026 · So there are four steps. Prepare. Notice. Contain and repair. Learn.
 
 > 1 C: "INCIDENT RESPONSE: 1. preparation · 2. detection and analysis · 3. containment, eradication, recovery · 4. after the incident"
 
-N027 · And while we work, one watch goes on. Within six hours RBI must know of it.
+N027 · And while we work, one watch goes on. Within six hours RBI must be told of it.
 
 > 1 C: "Report to RBI within 6 HOURS of detection (on DAKSH)"
 
@@ -230,7 +230,7 @@ N052 · By the fifteenth of August.
 
 ## Hailakandi, Barak Commercial Bank
 
-N053 · The practice is over, now it is serious. In Hailakandi, between tea gardens, the lamps at Barak Commercial Bank flicker, and Meghali has the emergency book in her hand.
+N053 · The drill is over, now some practice for you. In Hailakandi, between tea gardens, the lamps at Barak Commercial Bank flicker, and Meghali has the emergency book in her hand.
 
 > 1 C: "Case: Barak Commercial Bank, Hailakandi · Meghali"
 

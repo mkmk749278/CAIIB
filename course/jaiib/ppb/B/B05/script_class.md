@@ -18,7 +18,7 @@ N002 · Last night a man rang the bell of our customer Doddappa. It was a quarte
 
 > 1 C: "Doddappa, tempo loan, two instalments late · visit at 10:45 PM"
 
-N003 · Your question at home was if a recovery agent may do that. Never, says Gowri, and she is not loud when she says it.
+N003 · Your question at home was whether a recovery agent may do that. Never, says Gowri, and she is not loud when she says it.
 
 > 1 C: "Homework: NEVER at midnight"
 
@@ -74,11 +74,11 @@ N015 · It begins long before somebody is late. RBI wants us to be fair from the
 
 > 1 C: "FAIR PRACTICES CODE FOR LENDERS"
 
-N016 · Rohini is still there with her loan. Look what she got. On the form was every fee, and what she would get back if we said no.
+N016 · Rohini is still there with her loan. Look at what she got. The form showed every fee, and what she would get back if we said no.
 
 > 1 C: "APPLICATION FORM: all fees, refund if not sanctioned, prepayment charge, late payment penalty, ALL-IN COST"
 
-N017 · She got a slip that we have her paper, and on it a date by which she will hear from us.
+N017 · She got an acknowledgement for her application, and on it a date by which she will hear from us.
 
 > 1 C: "ACKNOWLEDGEMENT with the time for the decision"
 
@@ -122,9 +122,9 @@ N027 · And what is not fair lending? Money for wild bets, or for something harm
 
 > 1 C: "NOT fair: loans for undesirable or SPECULATIVE purposes · fair: competitive price, many kinds of customers"
 
-## The other man: he who sells
+## The other man: the selling agent
 
-N028 · There is also a man who does not fetch money but brings it. He calls you at lunch and says, congratulations, a loan for you.
+N028 · There is also an agent who does not collect money. He sells. He calls you at lunch and says, congratulations, a loan for you. He is the direct selling agent, the D-S-A.
 
 > 1 C: "DIRECT SELLING AGENT (DSA)"
 
@@ -154,7 +154,7 @@ N034 · In it you find who may sign for how much, and what must be checked. And 
 
 > 1 C: "Sanctioning powers · checklists · documents, charges · inspection, insurance · recovery steps"
 
-N035 · The most important step in it needs two people. One types the limit into the computer. Another one looks at the sanction letter and says, yes, that is right. Only then it works.
+N035 · The most important step in it needs two people. One types the limit into the computer. Another one looks at the sanction letter and says, yes, that is right. Only then does it work. The two are called maker and checker.
 
 > 1 C: "MAKER–CHECKER: one enters, a second officer verifies → then the limit is active"
 
@@ -162,7 +162,7 @@ N036 · Keerthana types fifty lakh, and the letter says five. Who must see it?
 
 > 1 C: "Limit typed 50 lakh, sanctioned 5 lakh → who stops it?" · H: 5 s
 
-N037 · The second one, the checker.
+N037 · The checker, the second one.
 
 > 1 C: "The checker"
 
@@ -176,7 +176,7 @@ N039 · And who decides when a loan is bad? Not the feeling of a clerk. The comp
 
 ## Jamner, Waghur Commercial Bank
 
-N040 · Up north to Jamner, where bananas grow behind every wall. Pournima has just become the head of the branch at Waghur Commercial Bank.
+N040 · Now some practice, up north in Jamner, where bananas grow behind every wall. Pournima has just become the head of the branch at Waghur Commercial Bank.
 
 > 1 C: "Case: Waghur Commercial Bank, Jamner · Pournima"
 
@@ -184,7 +184,7 @@ N041 · An agent has called Ashok's mother, because Ashok himself did not pick u
 
 > 1 C: "Q1. Agent calls the borrower's mother → ?" · H: 5 s
 
-N042 · No. The family is left alone.
+N042 · No. The family must be left alone.
 
 > 1 C: "Not allowed"
 
@@ -208,7 +208,7 @@ N047 · And one clerk typed a limit and released it himself, because his colleag
 
 > 1 C: "Q4. Same person enters and releases?" · H: 5 s
 
-N048 · That it must be two.
+N048 · That it must be two people, a maker and a checker.
 
 > 1 C: "Maker ≠ checker"
 

@@ -24,7 +24,7 @@ N003 · In Hosapete, neither. In Bengaluru the first one would. It depends on ho
 
 ## The sheet with the house
 
-N004 · There are three kinds of towns. Those with fifty lakh people or more. There a loan up to fifty lakh counts.
+N004 · There are three kinds of towns. First, those with fifty lakh people or more. There a loan up to fifty lakh counts.
 
 > 1 C: "HOUSING · population 50 LAKH and above: loan up to Rs 50 LAKH"
 
@@ -40,7 +40,7 @@ N007 · Fifty, forty-five, thirty-five. This has come thirteen times.
 
 > 1 C: "50 · 45 · 35"
 
-N008 · And the house itself may not be too dear. Sixty-three lakh in the largest towns, fifty-seven in the middle ones, forty-four in the small ones.
+N008 · And the house itself may not be too costly. Sixty-three lakh in the largest towns, fifty-seven in the middle ones, forty-four in the small ones.
 
 > 1 C: "Maximum COST of the house: Rs 63 · 57 · 44 lakh"
 
@@ -82,7 +82,7 @@ N017 · If he stores his onions in a warehouse and borrows on the receipt, you k
 
 > 1 C: "Against warehouse receipts: Rs 90 lakh (NWR / e-NWR) · Rs 60 lakh (others) · up to 12 months"
 
-N018 · And whoever builds the warehouse itself, or a cold store? That is agriculture infrastructure. There the line is one hundred crore, from all banks together.
+N018 · And somebody who builds the warehouse itself, or a cold store? That is agriculture infrastructure. There the line is one hundred crore, from all banks together.
 
 > 1 C: "AGRICULTURE INFRASTRUCTURE: up to Rs 100 CRORE per borrower, from the whole banking system"
 
@@ -112,7 +112,7 @@ N024 · A hospital, but not in the largest cities. Twelve crore.
 
 > 1 C: "HEALTH CARE in Tier II to Tier VI centres: Rs 12 CRORE"
 
-N025 · Sun and wind. Thirty-five crore for a plant. And ten lakh for a family that puts panels on its roof.
+N025 · Renewable energy, solar and wind. Thirty-five crore for a plant. And ten lakh for a family that puts panels on its roof.
 
 > 1 C: "RENEWABLE ENERGY: Rs 35 CRORE per borrower · Rs 10 LAKH per household"
 
@@ -154,7 +154,7 @@ N034 · And people who are deep in debt with a moneylender. For a farmer there i
 
 > 1 C: "DISTRESSED persons, debt to moneylenders: farmers · others up to Rs 1 LAKH"
 
-N035 · Now the trap. Do all small and medium enterprises belong to the weaker sections?
+N035 · Here is the trap. Do all small and medium enterprises belong to the weaker sections?
 
 > 1 C: "Do all MSMEs belong to the weaker sections?" · H: 5 s
 
@@ -162,7 +162,7 @@ N036 · No. They are priority sector, but they are not weak as a group.
 
 > 1 C: "MSME as a whole: NOT weaker section"
 
-N037 · And the small farmer? He hangs on two hooks. He counts for the ten per cent of the small farmers, and for the twelve of the weaker sections.
+N037 · And the small farmer? He hangs on two pegs. He counts for the ten per cent of the small farmers, and for the twelve of the weaker sections.
 
 > 1 C: "Small and marginal farmer: counts for BOTH sub-targets"
 

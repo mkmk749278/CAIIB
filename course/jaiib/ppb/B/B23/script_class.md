@@ -14,7 +14,7 @@ N001 · It smells of mustard oil and green mangoes here, and you should not lean
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · She is the pickle seller from Lalitamma's group. She has two helpers now and a machine that closes the jars. You were asked if she is still a poor household, or already an enterprise.
+N002 · She is the pickle seller from Lalitamma's group. She has two helpers now and a machine that closes the jars. You were asked whether she is still a poor household, or already an enterprise.
 
 > 1 C: "Homework: when is a business micro, small, medium?"
 
@@ -42,7 +42,7 @@ N007 · To be protected by it, you must first know if you belong to it. So let u
 
 ## Two measures, not one
 
-N008 · Keerthana has brought a tape measure as a joke. Our manager Gowri takes out a pencil. We need two figures. What are your machines worth, and how much do you sell in a year?
+N008 · Keerthana has brought a tape measure as a joke. Our manager Gowri takes out a pencil. We need two figures. What are your machines worth, that is the investment. And how much do you sell in a year, that is the turnover.
 
 > 1 C: "TWO measures: 1. INVESTMENT in plant and machinery or equipment · 2. annual TURNOVER"
 
@@ -78,7 +78,7 @@ N016 · He is small. Both figures are above micro, and both fit into small.
 
 > 1 C: "SMALL"
 
-N017 · Now what about a man who repairs phones, asks Keerthana, he makes nothing? The same limits. A factory and a service are measured in the same way.
+N017 · Now what about a man who repairs phones, asks Keerthana. He makes nothing. The same limits. A factory and a service are measured in the same way.
 
 > 1 C: "Same limits for MANUFACTURING and SERVICES"
 
@@ -110,7 +110,7 @@ N023 · One hundred crore. The fifty is the old one.
 
 ## When the two figures do not agree
 
-N024 · Thimmaiah has found a problem. My cousin has few machines, but he sells like a river. Which figure counts?
+N024 · Thimmaiah has found a problem. My cousin has few machines, but his sales are huge. Which figure counts?
 
 > 1 C: "One figure small, the other large?"
 
@@ -216,7 +216,7 @@ N048 · His certificate counts as much as hers. We treat him as a micro enterpri
 
 > 1 C: "UAP certificate = treated like URC, as MICRO"
 
-N049 · And a man who only buys and sells, a shop, a wholesaler? He may register too, but for one thing only, the priority sector. The other gifts of the law are not for him.
+N049 · And a man who only buys and sells, a shop, a wholesaler? He may register too, but for one thing only, the priority sector. The other benefits of the law are not for him.
 
 > 1 C: "RETAIL and WHOLESALE TRADE: only for priority sector lending"
 

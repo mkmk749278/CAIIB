@@ -58,11 +58,11 @@ N011 · Now a different case. He owes us forty thousand on the loan. And in his 
 
 > 1 C: "Loan due 40,000 · savings balance 55,000"
 
-N012 · We may take the one from the other. Then he owes nothing, and fifteen thousand are left. This is the right of set-off.
+N012 · No. We may adjust the one against the other. Then he owes nothing, and fifteen thousand are left. This is the right of set-off.
 
 > 1 C: "RIGHT OF SET-OFF: credit balance adjusted against a DEBT DUE → 15,000 left"
 
-N013 · With a lien we keep a thing. With a set-off we count with money. That is the whole difference.
+N013 · With a lien we keep a thing. With a set-off we adjust money against money. That is the whole difference.
 
 > 1 C: "LIEN: goods, papers · SET-OFF: money balances"
 
@@ -108,7 +108,7 @@ N023 · We do.
 
 > 1 C: "The bank"
 
-## To give away a claim
+## To hand over a claim
 
 N024 · Now Irfan shows us his notebook. A bus company owes him three lakh for tyres. Give me a loan on that, he says.
 
@@ -118,7 +118,7 @@ N025 · Can you put it in a safe? Can he keep it in the yard? No. It is not a th
 
 > 1 C: "ACTIONABLE CLAIM: a right to receive money, not a thing"
 
-N026 · And you know from the life policy how one gives it away. By assignment. He is the assignor, we are the assignee.
+N026 · And you know from the life policy how such a right is given to somebody else. By assignment. He is the assignor, we are the assignee.
 
 > 1 C: "ASSIGNMENT · borrower = ASSIGNOR · bank = ASSIGNEE"
 
@@ -142,7 +142,7 @@ N031 · But it is wise to tell them. Otherwise they pay Irfan, with a good consc
 
 > 1 C: "But useful: until told, the debtor may validly pay the ASSIGNOR"
 
-N032 · And one more trap. He can give away what he is to get. He cannot give away what he owes.
+N032 · And one more trap. He can assign what he is to receive. He cannot assign what he owes.
 
 > 1 C: "Only RIGHTS can be assigned · not LIABILITIES (without the creditor's consent)"
 
@@ -164,9 +164,9 @@ N036 · We are. The pledge was registered at the post office. He gets what is le
 
 > 1 C: "PLEDGEE first · nominee: only the surplus"
 
-## Dhule, Bori Commercial Bank
+## Amalner, Bori Commercial Bank
 
-N037 · We go to Amalner, an old mill town on the river Bori. Gulab works at Bori Commercial Bank, and he likes clear cases.
+N037 · Now some practice. We go to Amalner, an old mill town on the river Bori. Gulab works at Bori Commercial Bank, and he likes clear cases.
 
 > 1 C: "Case: Bori Commercial Bank, Amalner · Gulab"
 
@@ -182,7 +182,7 @@ N040 · Bhikaji has a savings account with thirty thousand. His loan instalment 
 
 > 1 C: "Q2. Balance 30,000 · due 12,000 → right? left?" · H: 8 s
 
-N041 · Set-off. Eighteen thousand stay.
+N041 · Set-off. Eighteen thousand is left.
 
 > 1 C: "Set-off · Rs 18,000"
 
@@ -204,7 +204,7 @@ N045 · The oldest.
 
 ## Five questions, the way they come in the paper
 
-N046 · Five from the paper. One. Which Act rules the assignment of a debt? A: the SARFAESI Act. B: the Transfer of Property Act. C: the Sale of Goods Act.
+N046 · Five from the paper. One. Which Act governs the assignment of a debt? A: the SARFAESI Act. B: the Transfer of Property Act. C: the Sale of Goods Act.
 
 > 1 C: "1. Assignment of a debt: A SARFAESI · B Transfer of Property · C Sale of Goods" · H: 6 s
 

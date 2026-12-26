@@ -28,7 +28,7 @@ N004 · Gowri draws. Of every hundred rupees that people bring us, three must li
 
 > 1 C: "Of DEPOSITS: CASH RESERVE RATIO (CRR) 3 %, kept with RBI, no interest (RBI Act s. 42)"
 
-N005 · Eighteen must lie in cash, gold, or papers of the government. That is the statutory liquidity ratio.
+N005 · Eighteen must lie in cash, gold, or government securities. That is the statutory liquidity ratio.
 
 > 1 C: "STATUTORY LIQUIDITY RATIO (SLR) 18 %: cash, gold, government securities (Banking Regulation Act s. 24)"
 
@@ -44,7 +44,7 @@ N008 · There are eight groups. Farmers. Micro, small and medium enterprises. Ex
 
 > 1 C: "8 CATEGORIES: 1. AGRICULTURE · 2. MSME · 3. EXPORT CREDIT · 4. EDUCATION · 5. HOUSING"
 
-N009 · Schools and hospitals, which are called social infrastructure. The sun and the wind, that is renewable energy. And others.
+N009 · Schools and hospitals, which are called social infrastructure. Solar and wind power, that is renewable energy. And others.
 
 > 1 C: "6. SOCIAL INFRASTRUCTURE · 7. RENEWABLE ENERGY · 8. OTHERS"
 
@@ -78,7 +78,7 @@ N016 · And the Regional Rural Banks, who live among the villages, seventy-five.
 
 > 1 C: "REGIONAL RURAL BANKS: 75 %, the highest"
 
-N017 · With one small brake. Loans to medium enterprises, to schools and to solar plants count for them only up to fifteen per cent.
+N017 · With one small limit. Loans to medium enterprises, to schools and to solar plants count for them only up to fifteen per cent.
 
 > 1 C: "RRB: medium enterprises + social infrastructure + renewable energy count only up to 15 %"
 
@@ -86,7 +86,7 @@ N018 · And a foreign bank with less than twenty branches? Forty too. But it may
 
 > 1 C: "FOREIGN BANK, fewer than 20 branches: 40 % = EXPORT CREDIT up to 32 % + at least 8 % other"
 
-N019 · And finance companies? They have no such target at all.
+N019 · And finance companies, the N-B-F-Cs? They have no such target at all.
 
 > 1 C: "NBFC: no target"
 
@@ -150,15 +150,15 @@ N033 · Forty per cent of what? Many people say, of all loans. It is a little mo
 
 > 1 C: "Base: ADJUSTED NET BANK CREDIT (ANBC)"
 
-N034 · You will calculate it in the next class. For today it is the loans of the bank, a little cleaned.
+N034 · You will calculate it in the next class. For today, think of it as the loans of the bank, with a few corrections.
 
 > 1 C: "Loans, with some additions and deductions (next class)"
 
-N035 · A bank also has promises, guarantees and letters of credit. If these, turned into loans, are larger than the A-N-B-C, one takes them instead.
+N035 · A bank also has promises, guarantees and letters of credit. These are its off-balance sheet exposures. If their credit equivalent is larger than the A-N-B-C, we take that figure instead.
 
 > 1 C: "or the CREDIT EQUIVALENT of off-balance-sheet exposures (CEOBSE), whichever is HIGHER"
 
-N036 · Which one does one take, the higher or the lower?
+N036 · So which one do we take, the higher or the lower?
 
 > 1 C: "ANBC or CEOBSE: higher or lower?" · H: 4 s
 
@@ -180,7 +180,7 @@ N040 · Now help somebody who is new to this. Vikas at Mun Commercial Bank on Ba
 
 > 1 C: "Case: Mun Commercial Bank, Balapur Road · Vikas"
 
-N041 · The first is an Urban Cooperative Bank with an A-N-B-C of five thousand two hundred. How much is its whole target?
+N041 · The first is an Urban Cooperative Bank with an A-N-B-C of five thousand two hundred. How many crore is its whole target?
 
 > 1 C: "Q1. UCB, ANBC 5,200 → total target?" · H: 10 s
 
@@ -276,7 +276,7 @@ N063 · Anasuya has eaten with us, and she tells it to her daughter on the phone
 
 > 1 M: centre "B19: priority sector" · "8 categories · since 1 April 2025" · "Targets: commercial, foreign 20+ 40 % · SFB, UCB 60 % · RRB 75 %" · "Foreign under 20: 40 = export up to 32 + 8 other" · "Sub-targets: agriculture 18 ⊃ non-corporate 14 ⊃ small 10 · micro 7.5 · weaker 12 (RRB 15)" · "Base: ANBC or CEOBSE, higher" · "CRR 3 %, SLR 18 %"
 
-N064 · But what is this cleaned number really? What goes in, and what comes out? And think of a lazy bank, which reaches only thirty-four instead of forty. Must it pay a fine?
+N064 · But what is this corrected number really? What goes in, and what comes out? And think of a lazy bank, which reaches only thirty-four instead of forty. Must it pay a fine?
 
 > 1 C: "Homework: how is ANBC calculated? · a bank reaches only 34 % → what happens?"
 

@@ -100,11 +100,11 @@ N021 · And how long may all this take? One hundred and eighty days. If it is ha
 
 > 1 C: "CIRP (corporate insolvency resolution process): 180 DAYS + one extension of 90"
 
-N022 · And with all quarrels in court, three hundred and thirty days at the very most.
+N022 · And with all court cases included, three hundred and thirty days at the very most.
 
 > 1 C: "Outer limit 330 DAYS, court time included"
 
-N023 · How long is it at first, how much can be added, and where is the end?
+N023 · How many days at first, how many can be added, and what is the outer limit?
 
 > 1 C: "First? · extension? · outer limit?" · H: 7 s
 
@@ -126,7 +126,7 @@ N027 · Old papers ask for one more, the fast-track process, ninety days. That w
 
 > 1 C: "FAST-TRACK process: 90 days · OMITTED since 26 May 2026"
 
-N028 · And a new one came in with the same Act, a process that creditors start. If you see that name, it is no printing mistake.
+N028 · And a new one came in with the same Act, a process that creditors start. If you see that name, it is not a printing mistake.
 
 > 1 C: "NEW 2026: CREDITOR-INITIATED Insolvency Resolution Process (CIIRP)"
 
@@ -148,7 +148,7 @@ N032 · One hundred and twenty for the lunch box. Fourteen for the answer. One h
 
 ## Hinganghat, Vena Commercial Bank
 
-N033 · We take the road to Hinganghat, with cotton on both sides. At Vena Commercial Bank Shalini has two letters and no lunch.
+N033 · Now some practice. We take the road to Hinganghat, with cotton on both sides. At Vena Commercial Bank Shalini has two letters and no lunch.
 
 > 1 C: "Case: Vena Commercial Bank, Hinganghat · Shalini"
 
@@ -176,11 +176,11 @@ N039 · Not now.
 
 > 1 C: "No suits during the moratorium"
 
-N040 · And the process of Wardhini Mills began on day one. On day two hundred there is still no plan. What did the tribunal have to do before?
+N040 · And the process of Wardhini Mills began on day one. On day two hundred there is still no plan. What must the tribunal have done before that?
 
 > 1 C: "Q4. Day 200, no plan → what was needed?" · H: 6 s
 
-N041 · Give it more time, up to ninety days.
+N041 · Given it more time, up to ninety days.
 
 > 1 C: "One extension of up to 90 days"
 

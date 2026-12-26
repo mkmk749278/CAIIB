@@ -36,7 +36,7 @@ N006 · Why does RBI force us? If we did not do it, the profit in our books woul
 
 ## Even for good loans
 
-N007 · Now something strange. We put money aside even for loans that are quite healthy. Only a little, for the whole herd, because we do not know which one will fall ill.
+N007 · Now something strange. We put money aside even for loans that are quite healthy. Only a little, over all of them, because we do not know which one will turn bad.
 
 > 1 C: "STANDARD assets: general provision, on all good loans"
 
@@ -48,7 +48,7 @@ N009 · For medium enterprises, and for most others, point four.
 
 > 1 C: "0.40 %: MEDIUM enterprises + most other loans"
 
-N010 · Then buildings that are built to be sold or rented, shops, offices, malls. That is commercial real estate, and it falls ill more often. So one per cent.
+N010 · Then buildings that are built to be sold or rented, shops, offices, malls. That is commercial real estate, and it turns bad more often. So one per cent.
 
 > 1 C: "1.00 %: COMMERCIAL REAL ESTATE (CRE)"
 
@@ -68,7 +68,7 @@ N014 · One year after the jump, if he still pays well, it goes down to point fo
 
 > 1 C: "→ 0.40 % one year after the rate is reset, if still standard"
 
-N015 · Give me the per cent for three healthy loans. A sugarcane farmer. A medium factory. An office tower that is ready.
+N015 · Give me the percentage for three healthy loans. A sugarcane farmer. A medium factory. An office tower that is ready.
 
 > 1 C: "Farmer · medium enterprise · office building → standard provision?" · H: 11 s
 
@@ -86,15 +86,15 @@ N018 · One lakh eighty thousand.
 
 > 1 C: "Rs 1,80,000"
 
-N019 · And if there never was any security? Then it is ten per cent more, so twenty-five.
+N019 · And if there never was any security? Then we call it unsecured, and it is ten per cent more, so twenty-five.
 
 > 1 C: "SUBSTANDARD, UNSECURED from the start: 25 %"
 
-N020 · Only for roads, power lines and the like there is something in between. No security, but the income of the road goes first into a guarded account. There it is twenty.
+N020 · Only for roads, power lines and the like there is something in between. No security, but the income of the road goes first into a guarded account, an escrow account. There it is twenty.
 
 > 1 C: "UNSECURED INFRASTRUCTURE with escrow: 20 %"
 
-N021 · A personal loan of ten lakh, with no security, bad since four months. How much?
+N021 · A personal loan of ten lakh, with no security, has been bad for four months. How much?
 
 > 1 C: "Unsecured, substandard, Rs 10 lakh → ?" · H: 7 s
 
@@ -104,7 +104,7 @@ N022 · Two lakh fifty thousand.
 
 ## The box with three shelves
 
-N023 · After twelve months comes the box doubtful. And here one new idea is important. We cut the loan into two pieces. The piece that the security covers, and the piece that hangs in the air.
+N023 · After twelve months comes the box doubtful. And here one new idea is important. We cut the loan into two pieces. The piece that the security covers, the secured part. And the piece that hangs in the air, the unsecured part.
 
 > 1 C: "DOUBTFUL: split into SECURED part and UNSECURED part"
 
@@ -158,17 +158,17 @@ N035 · Second shelf. One lakh twenty thousand, and three lakh. Together four la
 
 ## What comes next year
 
-N036 · One more thing from RBI, and it is already printed. From April twenty twenty-seven banks will not wait until a loan is ill. They will calculate from the first day how much could be lost.
+N036 · One more thing from RBI, and it is already printed. From April twenty twenty-seven banks will not wait until a loan turns bad. They will calculate from the first day how much could be lost.
 
 > 1 C: "Issued, in force from 1 APRIL 2027: EXPECTED CREDIT LOSS (ECL)"
 
-N037 · It is called expected credit loss, and it has three stages instead of our boxes. For your exam learn the fixed per cents of today, and know the name of what is coming.
+N037 · It is called expected credit loss, and it has three stages instead of our boxes. For your exam learn the fixed percentages of today, and know the name of what is coming.
 
 > 1 C: "ECL: 3 STAGES · today's fixed rates = rules as at 31 Dec 2026"
 
 ## Sillod, Khelna Commercial Bank
 
-N038 · Come to Sillod, where the chillies dry on the roofs when it does not rain. Anuradha at Khelna Commercial Bank has sharpened two pencils.
+N038 · Now some practice. Come to Sillod, where the chillies dry on the roofs when it does not rain. Anuradha at Khelna Commercial Bank has sharpened two pencils.
 
 > 1 C: "Case: Khelna Commercial Bank, Sillod · Anuradha"
 
@@ -252,7 +252,7 @@ N057 · The rain has stopped, and three things. One. The three shelves for the c
 
 > 1 C: "Memory 1: D1 · D2 · D3?" · H: 8 s
 
-N058 · Twenty-five, forty, one hundred. Second. Who gets away with a quarter per cent? Name three.
+N058 · Twenty-five, forty, one hundred. Second. Where is it only a quarter per cent? Name three.
 
 > 1 C: "25 · 40 · 100 % · Memory 2: three at 0.25 %?" · H: 9 s
 

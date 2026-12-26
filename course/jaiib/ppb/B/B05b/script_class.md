@@ -18,17 +18,17 @@ N002 · Engineering in Pune, it says. Four years. She has no house, no gold, and
 
 > 1 C: "Homework: no security, no money → education loan?"
 
-N003 · Yes, she can. This loan is different from all others. We do not look at what she has. We look at what she will be.
+N003 · Yes, she can. This loan is different from all others. We do not look at what she has today. We look at what she can become.
 
 > 1 C: "EDUCATION LOAN: judged on FUTURE earnings"
 
 ## What we ask, and what we do not ask
 
-N004 · The banks' association has written a model for it, and most banks follow it.
+N004 · The Indian Banks' Association has written a model scheme for it, and most banks follow it.
 
 > 1 C: "IBA MODEL EDUCATION LOAN SCHEME"
 
-N005 · We ask how she did at school. And if the college is a real one.
+N005 · We ask how she did at school. And whether the college is a recognised one.
 
 > 1 C: "Asked: academic record · RECOGNISED institution and course"
 
@@ -74,7 +74,7 @@ N015 · What does the loan pay? The fees, the books, a computer. And the hostel 
 
 > 1 C: "Covers: tuition · exam, library, laboratory · books, equipment, computer · HOSTEL · travel for study abroad"
 
-N016 · Must she put in something herself? Up to four lakh nothing.
+N016 · Must she put in something herself, a margin? Up to four lakh, nothing.
 
 > 1 C: "MARGIN: up to Rs 4 LAKH = NIL"
 
@@ -102,15 +102,15 @@ N022 · Her father looks at the floor. Then our manager Gowri says, does she hav
 
 > 1 C: "SCHOLARSHIP counts as margin · brought in step by step, with each payment"
 
-N023 · Now the house that they do not have. Up to seven and a half lakh we want no security, and no neighbour who signs for her. There is a guarantee fund behind it.
+N023 · Now the house that they do not have. Up to seven and a half lakh we want no security, and no third person as a guarantor. There is a guarantee fund behind it.
 
 > 1 C: "Up to Rs 7.5 LAKH: NO collateral, NO third-party guarantee (credit guarantee fund, CGFSEL)"
 
-N024 · Above that we need something that one can touch, a piece of land or a deposit.
+N024 · Above that we need a real security, a piece of land or a deposit.
 
 > 1 C: "Above Rs 7.5 lakh: TANGIBLE COLLATERAL"
 
-N025 · In old books you find that a third person must sign from four lakh on. That is over.
+N025 · In old books you find that a guarantor must sign from four lakh on. That rule is gone.
 
 > 1 C: "Old: guarantor from 4 to 7.5 lakh ✗"
 
@@ -124,11 +124,11 @@ N027 · Only the first one. A little of her own money, but no security.
 
 ## When does she pay it back?
 
-N028 · Not while she learns. The whole time of the study is free, and one more year. That year she needs to find work.
+N028 · Not while she studies. For the whole course she pays nothing, and for one more year. She needs that year to find work. This free time is called the moratorium.
 
 > 1 C: "MORATORIUM: course period + 1 YEAR"
 
-N029 · In that time the interest is counted only in the simple way, no interest on interest.
+N029 · In that time we charge only simple interest, no interest on interest.
 
 > 1 C: "SIMPLE interest during the moratorium"
 
@@ -144,7 +144,7 @@ N032 · In August twenty thirty-two. Four years, and one more.
 
 > 1 C: "4 + 1 years = August 2032"
 
-N033 · Who signs? She does. And her father signs with her.
+N033 · Who signs? She does. And her father signs with her, as the co-borrower.
 
 > 1 C: "Borrower: the STUDENT · joint borrower: PARENT / guardian"
 
@@ -154,7 +154,7 @@ N034 · He writes his name very slowly, and then he asks if he may move the bus 
 
 ## The first house
 
-N035 · At the next desk Mr and Mrs Hegde have a plan of three rooms. How much of the price can they get from us? For that there is a word with three letters, L-T-V.
+N035 · At the next desk Mr and Mrs Hegde have a plan of three rooms. How much of the price can they get from us? For that there is a short form with three letters, L-T-V. Loan to value.
 
 > 1 C: "LOAN TO VALUE (LTV) = loan ÷ value of the house × 100"
 
@@ -186,7 +186,7 @@ N042 · One crore fifty lakh.
 
 > 1 C: "75 % = Rs 1.5 crore"
 
-N043 · The money does not go to the Hegdes. If the house is ready, the builder gets it. If it is still growing, we pay piece by piece, when an engineer writes that the next floor is there.
+N043 · The money does not go to the Hegdes. If the house is ready, the builder gets it. If it is still being built, we pay stage by stage, each time an engineer certifies that the next floor is ready.
 
 > 1 C: "Payment to the BUILDER · under construction: STAGE BY STAGE, on an engineer's certificate"
 
@@ -196,7 +196,7 @@ N044 · Their rate floats. One day RBI raises it, and then? Must they pay more e
 
 > 1 C: "Floating rate rises"
 
-N045 · They may choose. A bigger instalment. Or the same one for more years. Or a bit of both. Or they pay back a part at once.
+N045 · They may choose. A bigger instalment. Or the same instalment for more years. Or a bit of both. Or they pay back a part at once.
 
 > 1 C: "CHOICE: higher EMI · longer tenor · both · PART or FULL PREPAYMENT"
 
@@ -218,7 +218,7 @@ N049 · And every three months they get a page from us. What they have paid, and
 
 ## Sangamner, Pravara Commercial Bank
 
-N050 · In Sangamner the new college term has begun, and Omkar at Pravara Commercial Bank has not had his lunch for a week.
+N050 · Now some practice. In Sangamner the new college term has begun, and Omkar at Pravara Commercial Bank has not had his lunch for a week.
 
 > 1 C: "Case: Pravara Commercial Bank, Sangamner · Omkar"
 
@@ -264,7 +264,7 @@ N060 · Seven and a half lakh.
 
 > 1 C: "Rs 7.5 lakh"
 
-N061 · Two. How much must a student bring for a study abroad above four lakh?
+N061 · Two. A student goes abroad, and the cost is above four lakh. How much margin must the student bring?
 
 > 1 C: "2. Margin, abroad?" · H: 5 s
 
@@ -298,7 +298,7 @@ N068 · The service area.
 
 ## From memory
 
-N069 · The bus has hooted twice. Four things. One. How long need she not pay?
+N069 · The bus has hooted twice. Four things. One. How long is the moratorium?
 
 > 1 C: "Memory 1: moratorium?" · H: 5 s
 
