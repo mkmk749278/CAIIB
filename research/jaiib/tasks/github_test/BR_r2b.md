@@ -66,7 +66,7 @@ Now the project. A ratio shows whether he can pay instalment and interest out of
 
 The debt service coverage ratio. One and a half to two is good.
 
-His projected turnover is two hundred lakh. He is small, so we use the Nayak Committee turnover method. How much does the bank give at the least? (pause 10 seconds)
+His projected turnover is two hundred lakh. He is small, so we use the Nayak Committee turnover method. How much does the bank give at the least? (pause 14 seconds)
 
 Forty lakh, twenty per cent. And he himself must bring five per cent, ten lakh.
 
@@ -78,11 +78,11 @@ And up to which limit do we use it? (pause 4 seconds)
 
 Up to five crore rupees.
 
-For the large ones there is Tandon. Current assets one hundred, other liabilities twenty. How much does the second method give? (pause 12 seconds)
+For the large ones there is Tandon. Current assets one hundred, other liabilities twenty. How much does the second method give? (pause 16 seconds)
 
 Fifty-five. Seventy-five per cent of one hundred, less twenty.
 
-The stock in his shop is worth ten lakh, but he has not paid two of them yet. The margin is a quarter. What is the drawing power? (pause 12 seconds)
+The stock in his shop is worth ten lakh, but he has not paid two of them yet. The margin is a quarter. What is the drawing power? (pause 16 seconds)
 
 Six lakh. Eight lakh is really his, and a quarter of that is kept aside as margin.
 
@@ -184,7 +184,7 @@ Back to healthy customers, and to trade. Siraj buys dates in Basra, which bank d
 
 The letter of credit. The bank deals with papers, not with goods.
 
-He buys for three hundred and sixty lakh a year, and one letter runs for ninety days. What should his limit be? (pause 12 seconds)
+He buys for three hundred and sixty lakh a year, and one letter runs for ninety days. What should his limit be? (pause 18 seconds)
 
 Ninety lakh. Four rounds in a year.
 
@@ -208,11 +208,11 @@ Forty per cent of what? (pause 5 seconds)
 
 Of the adjusted net bank credit. Or of the off-balance exposures, if they are higher.
 
-Net bank credit is nine hundred crore. The bank holds non-S-L-R bonds till maturity for one hundred, and has issued infrastructure bonds for fifty. What is the A-N-B-C? (pause 12 seconds)
+Net bank credit is nine hundred crore. The bank holds non-S-L-R bonds till maturity for one hundred, and has issued infrastructure bonds for fifty. What is the A-N-B-C? (pause 16 seconds)
 
 Nine hundred and fifty crore. The first is added, the second is taken away.
 
-The farmer comes first there. Nagappa gets a Kisan Credit Card. His crop costs one lakh by the scale of finance. We add ten per cent for the house, and twenty for repairs. What is the limit in the first year, without the insurance? (pause 10 seconds)
+The farmer comes first there. Nagappa gets a Kisan Credit Card. His crop costs one lakh by the scale of finance. We add ten per cent for the house, and twenty for repairs. What is the limit in the first year, without the insurance? (pause 16 seconds)
 
 One lakh thirty thousand.
 

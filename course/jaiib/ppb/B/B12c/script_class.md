@@ -267,7 +267,7 @@ N060 · For a pledge.
 
 ## From memory
 
-N061 · We walk back, and while we walk, three things. One. Sixty, forty-five, thirty: what is each of them?
+N061 · We walk back, and while we walk, let us check three things from memory. One. Sixty, forty-five, thirty: what is each of them?
 
 > 1 C: "Memory 1: 60 · 45 · 30?" · H: 10 s
 

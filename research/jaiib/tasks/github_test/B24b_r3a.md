@@ -116,7 +116,7 @@ They get ten more in each place, twenty-five in a town, thirty-five in a village
 
 And they need to bring only five per cent.
 
-Devamma is a woman, and she lives in a village. Her project costs twenty lakh. How much is her gift? (pause 9 seconds)
+Devamma is a woman, and she lives in a village. Her project costs twenty lakh. How much is her gift? (pause 13 seconds)
 
 Thirty-five per cent, seven lakh rupees.
 
@@ -124,7 +124,7 @@ And she herself brings five per cent, one lakh. The bank gives the other ninetee
 
 So does she get the seven lakh in her hand? No. The money lies in the bank for three years. If the unit is still running then, it is set off against her loan.
 
-Now you. Her neighbour is a man of the general category, in the same village. His project costs ten lakh. What is his gift, and what must he bring? (pause 12 seconds)
+Now you. Her neighbour is a man of the general category, in the same village. His project costs ten lakh. What is his gift, and what must he bring? (pause 18 seconds)
 
 His margin money subsidy is two lakh fifty thousand, and he brings one lakh himself.
 
@@ -154,7 +154,7 @@ Rehmat repairs bicycles, and he wants seven lakh. No subsidy, just a loan. Which
 
 Tarun.
 
-Mrs Khandare wants to make candles in the town. The project costs eight lakh. How much margin money does she get? (pause 10 seconds)
+Mrs Khandare wants to make candles in the town. The project costs eight lakh. How much margin money does she get? (pause 14 seconds)
 
 Two lakh. Women in a town get twenty-five per cent.
 

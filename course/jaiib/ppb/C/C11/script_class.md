@@ -138,7 +138,7 @@ N030 · Where do such rules come from? From a man with a long name, G. Gopalakri
 
 > 1 C: "G. GOPALAKRISHNA COMMITTEE (2010): information security, cyber fraud"
 
-N031 · Among other things it said, each bank needs a separate department for information security. And all data should be classified by how secret they are.
+N031 · Among other things it said, each bank needs a separate department for information security. And all data should be classified by how secret it is.
 
 > 1 C: "Separate security function · CLASSIFY data by how sensitive they are"
 
@@ -210,13 +210,13 @@ N047 · How somebody types on the keys. Is that a biometric sign too?
 
 > 1 C: "Typing rhythm → biometric?" · H: 4 s
 
-N048 · Yes, one of habit.
+N048 · Yes, a behavioural one, based on habit.
 
 > 1 C: "Behavioural"
 
 ## Two keys
 
-N049 · And if two people never see each other? At the very end she shows us the most beautiful thing. Our manager Gowri sends a letter to the head office, on the computer. How do they know that it is from Gowri?
+N049 · And if two people never see each other? At the very end, she shows us how public-key cryptography solves this. Our manager Gowri sends a letter to the head office, on the computer. How do they know that it is from Gowri?
 
 > 1 C: "Who really sent it?"
 
@@ -342,7 +342,7 @@ N078 · The Gopalakrishna Committee.
 
 ## From memory
 
-N079 · The torch is off, and three things. One. What is written in an audit trail?
+N079 · The torch is off. Before we wrap up, three quick recap questions. One. What is written in an audit trail?
 
 > 1 C: "Memory 1: audit trail, four?" · H: 8 s
 

@@ -122,7 +122,7 @@ Second, a power of attorney that she cannot take back. With it the department pa
 
 Third, we keep a margin of twenty to thirty per cent.
 
-Her bill is five lakh, and the margin is a quarter. How much can we give her today? (pause 9 seconds)
+Her bill is five lakh, and the margin is a quarter. How much can we give her today? (pause 13 seconds)
 
 Three lakh seventy-five thousand.
 

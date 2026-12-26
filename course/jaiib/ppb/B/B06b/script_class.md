@@ -194,7 +194,7 @@ N043 · Third, we keep a margin of twenty to thirty per cent.
 
 N044 · Her bill is five lakh, and the margin is a quarter. How much can we give her today?
 
-> 1 C: "Bill Rs 5 lakh · margin 25 % → advance?" · H: 9 s
+> 1 C: "Bill Rs 5 lakh · margin 25 % → advance?" · H: 13 s
 
 N045 · Three lakh seventy-five thousand.
 
