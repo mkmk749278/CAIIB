@@ -44,7 +44,7 @@ It depends on two things. Whose fault was it? And how quickly did she tell us?
 
 But before anyone asks about fault, Chethan does one thing. He blocks. The account, the card, the app.
 
-So that not still more goes out while we are talking.
+So that no more money goes out while we are talking.
 
 Then he looks into it.
 
@@ -66,7 +66,7 @@ Smishing.
 
 There is also an attack which steals nothing, but blocks everything. Thousands of computers knock at the bank's door at once, until nobody else gets in.
 
-There it is about the open door, not about the secret.
+This is a denial-of-service attack, it blocks access rather than stealing secrets.
 
 Now to the fault. There are three stories.
 
@@ -80,7 +80,7 @@ Then she bears everything, until she tells the bank.
 
 And what is lost after that, the bank bears. That is why it is worth ringing up at once.
 
-And in the third, nobody of the two is to blame. Somebody outside broke in.
+And in the third case, neither of the two is to blame, an outsider broke in.
 
 Then the calendar decides.
 
@@ -144,7 +144,7 @@ A payment is stolen on the twentieth of December twenty twenty-six. Three workin
 
 Three working days.
 
-Not every quarrel is a theft. A man pays a dealer for a fridge, and no fridge comes. Must the bank pay?
+Not every dispute is a fraud. A man pays a dealer for a fridge, and no fridge arrives. Must the bank pay?
 
 No. It has done what he told it to. He must go to the dealer.
 
@@ -176,7 +176,7 @@ The policy of the board.
 
 And Mr Gonsalves, the manager, says, we shall first inquire for two months, and then give the money back. What is wrong? (pause 7 seconds)
 
-Ten working days, and only then the rest.
+The shadow credit must come within ten working days, while the inquiry can take up to ninety days.
 
 Five from the paper. One. Reported within three working days, a theft by a stranger. The liability? (pause 5 seconds)
 

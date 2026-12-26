@@ -112,7 +112,7 @@ N024 · Three for the city, three for the bank, three for the branch.
 
 > 1 C: "3 CITY · 3 BANK · 3 BRANCH"
 
-N025 · And for the wide world there is the SWIFT code. Eight characters, or eleven with the branch.
+N025 · And for international banking across the world, there is the SWIFT code. Eight characters, or eleven with the branch.
 
 > 1 C: "SWIFT code: 8 or 11 characters"
 
@@ -154,7 +154,7 @@ N034 · And large companies have an identity card for the whole world, with twen
 
 > 1 C: "LEGAL ENTITY IDENTIFIER (LEI): 20 characters"
 
-N035 · From fifty crore on, it must be there, for the sender and for the receiver. Not for private people.
+N035 · For payments of fifty crore rupees and above, both the sender and the receiver must have it. Private individuals do not need it.
 
 > 1 C: "For payments of Rs 50 CRORE and more by NEFT / RTGS, NOT for individuals"
 
@@ -172,7 +172,7 @@ N038 · Lokesh, our cashier, says, my father sent money with a paper, and it alw
 
 > 1 C: "DEMAND DRAFT (DD)"
 
-N039 · One office of the bank orders another office of the same bank, pay this.
+N039 · One branch of the bank instructs another branch of the same bank to pay this amount.
 
 > 1 C: "One office of a bank orders ANOTHER OFFICE of the SAME bank to pay"
 
@@ -294,7 +294,7 @@ N067 · Now some practice. Fold up the map, we are in another town. In Vempalli,
 
 > 1 C: "Case: Upparu Commercial Bank, Vempalli · Hasini"
 
-N068 · A customer reads her a code, and the fifth character is a five. What does she know at once?
+N068 · A customer reads her an I-F-S-C code, and the fifth character is a five. What does she know at once?
 
 > 1 C: "Q1. IFSC with 5 in the fifth place → ?" · H: 6 s
 

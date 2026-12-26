@@ -1,6 +1,6 @@
 # B12b · "Beep" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Debit cards: who gets one, RuPay, free cash withdrawals, failed transactions, chip, tokens; co-branded cards; tap and pay with NFC; contactless beside virtual; second part of the plan of B12
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.4, B6.5, B6.6 (debit cards; co-branded cards; contactless cards).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Nirmala (fruit stall), Ravikumar (flies a lot). Case: Nanganji Commercial Bank, Oddanchatram: Thenmozhi, Mr Ebenezer.
@@ -24,7 +24,7 @@ N003 · Asked twenty-five times. And before we say it, we begin with the card in
 
 ## The card of the account
 
-N004 · Most people in the queue at Nirmala's stall have a debit card. It hangs on their own account.
+N004 · Most people in the queue at Nirmala's stall have a debit card. It is linked to their own account.
 
 > 1 C: "DEBIT CARD: linked to one's OWN account"
 
@@ -40,7 +40,7 @@ N007 · Not for a loan account or a cash credit.
 
 > 1 C: "Loan account, CASH CREDIT ✗"
 
-N008 · Two exceptions you have heard. Jan Dhan accounts with an overdraft, and the farmers' credit card.
+N008 · Two exceptions you have heard. Jan Dhan accounts with an overdraft, and the Kisan Credit Card.
 
 > 1 C: "Exceptions: PMJDY overdraft · KISAN CREDIT CARD"
 
@@ -92,7 +92,7 @@ N019 · N-P-C-I.
 
 ## Cash from the machine
 
-N020 · Lokesh, our cashier, hears one question every day. How often may I draw cash for nothing?
+N020 · Lokesh, our cashier, hears one question every day: how many times can I withdraw cash for free?
 
 > 1 C: "How often free?"
 
@@ -180,7 +180,7 @@ N040 · What do both win? The airline gets loyal passengers. And the bank gets t
 
 > 1 C: "LOYALTY · brand recall · more use of the partner's services"
 
-N041 · But the partner has a small role. He may only advertise the card, and give the discounts.
+N041 · But the partner has a limited role, only marketing, distribution, and offering its own goods and discounts.
 
 > 1 C: "Partner: only MARKETING, DISTRIBUTION, access to its goods and services"
 

@@ -84,7 +84,7 @@ The second is at the bottom of his cheque, in magnetic ink. Nine digits. That is
 
 Three for the city, three for the bank, three for the branch.
 
-And for the wide world there is the SWIFT code. Eight characters, or eleven with the branch.
+And for international banking across the world, there is the SWIFT code. Eight characters, or eleven with the branch.
 
 The word was asked eighteen times. Society for Worldwide Interbank Financial Telecommunication.
 
@@ -104,7 +104,7 @@ Each payment by U-P-I or IMPS also gets a twelve-digit reference number. If some
 
 And large companies have an identity card for the whole world, with twenty characters. The legal entity identifier.
 
-From fifty crore on, it must be there, for the sender and for the receiver. Not for private people.
+For payments of fifty crore rupees and above, both the sender and the receiver must have it. Private individuals do not need it.
 
 Mallanna's cousin says, a payment to his son is lost. Which number do you ask him for? (pause 6 seconds)
 
@@ -112,7 +112,7 @@ The reference number, twelve digits.
 
 Lokesh, our cashier, says, my father sent money with a paper, and it always arrived. A demand draft.
 
-One office of the bank orders another office of the same bank, pay this.
+One branch of the bank instructs another branch of the same bank to pay this amount.
 
 It cannot bounce, because it has been paid before.
 
@@ -170,7 +170,7 @@ Five thousand. The three thousand after his call are borne by the bank.
 
 Now some practice. Fold up the map, we are in another town. In Vempalli, Hasini sits at the help desk of Upparu Commercial Bank.
 
-A customer reads her a code, and the fifth character is a five. What does she know at once? (pause 6 seconds)
+A customer reads her an I-F-S-C code, and the fifth character is a five. What does she know at once? (pause 6 seconds)
 
 There is a mistake in it. It must be a zero.
 

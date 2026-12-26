@@ -32,7 +32,7 @@ N005 · The bank must put the money back by itself.
 
 > 1 C: "Auto-reversal"
 
-N006 · And the hundred rupees, too, come by themselves. She need not write, need not ask, need not complain.
+N006 · And the hundred rupees a day is credited automatically, she does not need to write, ask, or complain.
 
 > 1 C: "Rs 100 a day SUO MOTO: no claim, no complaint needed"
 
@@ -108,7 +108,7 @@ N023 · Which six? Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad.
 
 > 1 C: "6 metro centres"
 
-N024 · Now the trick. If you go to both, do you have eight? No. Five altogether, at the most.
+N024 · Now the trick: if you use other banks' machines in both a big city and a smaller town, do you get eight free? No, five altogether at other banks, at the most.
 
 > 1 C: "NOT 3 + 5 = 8 · all other-bank ATMs: 5 in all"
 
@@ -152,7 +152,7 @@ N033 · Zubeida had her card with her. Her daughter never has.
 
 > 1 C: "No card with you?"
 
-N034 · She taps on, withdraw with UPI. A square appears on the screen, she photographs it, and types her UPI PIN.
+N034 · She taps on, withdraw with UPI. A Q-R code appears on the screen, she scans it, and enters her UPI PIN.
 
 > 1 C: "CARDLESS cash: scan the QR, authorise by UPI"
 
@@ -172,7 +172,7 @@ N038 · You can also put money in that way, without a card. Less than fifty thou
 
 > 1 C: "Cardless DEPOSIT (UPI): below Rs 50,000"
 
-N039 · With what does one identify oneself in a cardless withdrawal, with the PIN of the card, or with UPI?
+N039 · How do you authenticate a cardless withdrawal, with the card PIN, or with UPI?
 
 > 1 C: "Cardless withdrawal: ATM PIN or UPI?" · H: 5 s
 
@@ -194,7 +194,7 @@ N043 · This money goes to RBI, not to you. Yours is the hundred a day. Do not m
 
 > 1 C: "Rs 10,000: bank → RBI · Rs 100 a day: bank → customer"
 
-N044 · And if a machine gives out a false note, that costs ten thousand, too.
+N044 · And if a machine dispenses a fake note, that carries a ten thousand rupee fine too.
 
 > 1 C: "Counterfeit note from an ATM: Rs 10,000"
 
