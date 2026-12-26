@@ -272,7 +272,7 @@ N062 · No. Every fraud must be reported.
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. The name CERSAI begins with two words. What are they?
+N063 · Five questions from past papers now. One. The name CERSAI begins with two words. What are they?
 
 > 1 C: "1. CERSAI: the full name begins with?" · H: 6 s
 

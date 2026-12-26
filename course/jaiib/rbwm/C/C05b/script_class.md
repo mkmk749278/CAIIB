@@ -312,7 +312,7 @@ N071 · How many customers stay with us, for example, or the net promoter score.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. What are the four stages, in the right order?
+N072 · Let us take five questions of the kind that comes in the paper. One. What are the four stages, in the right order?
 
 > 1 C: "1. Four stages, in order?" · H: 9 s
 

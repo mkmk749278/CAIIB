@@ -178,7 +178,7 @@ And Mrs Pires, the manager, asks for a net asset value. The fund has assets of n
 
 Thirty rupees.
 
-Five from the paper. One. What is the main advantage of a mutual fund over a single share? (pause 6 seconds)
+Five questions from past papers now. One. What is the main advantage of a mutual fund over a single share? (pause 6 seconds)
 
 Diversification.
 

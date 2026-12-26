@@ -176,7 +176,7 @@ And Mr Noronha, the manager, says, the nominee becomes the owner of the money. I
 
 No. He only holds it for the legal heirs.
 
-Five from the paper. One. Which number do you divide by the rate to find when money doubles? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. Which number do you divide by the rate to find when money doubles? (pause 5 seconds)
 
 Seventy-two.
 

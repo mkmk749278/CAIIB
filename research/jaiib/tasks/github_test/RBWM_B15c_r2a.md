@@ -178,7 +178,7 @@ The system tells him not only who may stop paying, but also whom he should call 
 
 Prescriptive.
 
-Five from the paper. One. What does R-F-M stand for? (pause 7 seconds)
+Let us take five questions of the kind that comes in the paper. One. What does R-F-M stand for? (pause 7 seconds)
 
 Recency, frequency, monetary value.
 

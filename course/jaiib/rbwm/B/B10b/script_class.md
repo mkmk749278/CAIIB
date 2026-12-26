@@ -48,7 +48,7 @@ N009 · The second is the negative carry on C-R-R, the Cash Reserve Ratio. A par
 
 > 1 C: "2. NEGATIVE CARRY on the CRR"
 
-N010 · The third is operating costs, our people and our rooms. The fourth is the tenor premium, a little more if the loan runs longer.
+N010 · The third is operating costs, our staff and our branches. The fourth is the tenor premium, a little more if the loan runs longer.
 
 > 1 C: "3. OPERATING COSTS · 4. TENOR PREMIUM (longer loan, higher)"
 
@@ -60,11 +60,11 @@ N012 · And that was the problem. RBI lowered its rate, and the banks said, our 
 
 > 1 C: "Problem: internal, slow, not visible"
 
-N013 · Marginal cost of funds, negative carry on C-R-R, operating costs, the price of gold, tenor premium. Which of these is not a part of the M-C-L-R?
+N013 · Marginal cost of funds, negative carry on C-R-R, operating costs, the C-I-B-I-L score, tenor premium. Which of these is not a part of the M-C-L-R?
 
-> 1 C: "New money · CRR · running costs · gold price · tenor: which is NOT in MCLR?" · H: 8 s
+> 1 C: "New money · CRR · running costs · CIBIL score · tenor: which is NOT in MCLR?" · H: 8 s
 
-N014 · The price of gold.
+N014 · The C-I-B-I-L score. That belongs to the customer, not to the bank's own costs.
 
 > 1 C: "Four parts only"
 
@@ -78,7 +78,7 @@ N016 · The most common one is the repo rate. That is the rate at which RBI lend
 
 > 1 C: "REPO RATE: RBI lends to banks at it · public"
 
-N017 · A bank may also use the yield on Treasury Bills of three or six months, or another published benchmark.
+N017 · A bank may also use the yield on Treasury Bills, that is, what the government pays when it borrows for three or six months. Or it may take another published benchmark.
 
 > 1 C: "Or: 3 or 6 months' TREASURY BILL yield · other published benchmark (FBIL)"
 
@@ -154,7 +154,7 @@ N034 · No, an E-P-I. An E-M-I is monthly.
 
 ## Two pots on one fire
 
-N035 · At eleven, Mr D'Costa from a finance company comes in. He knows every village within a hundred kilometres. But he has no cheap money.
+N035 · So much for Suresh's rate. But must one bank give the whole loan alone? No, two lenders can also share it. At eleven, Mr D'Costa comes in. He works for a finance company, an N-B-F-C, a non-banking financial company. He knows every village within a hundred kilometres. But he has no cheap money.
 
 > 1 C: "Mr D'Costa: a finance company (NBFC)"
 
@@ -216,7 +216,7 @@ N049 · And there is a time limit. After the loan has been paid out, the partner
 
 > 1 C: "Transfer of the share within 15 CALENDAR DAYS"
 
-N050 · The partner who found the customer may also promise to bear a small part of the losses, up to five per cent.
+N050 · The partner who found the customer may also agree to bear a small part of any loan losses, up to five per cent.
 
 > 1 C: "Default loss guarantee: up to 5 %"
 
@@ -286,7 +286,7 @@ N066 · No. Small finance banks are not included.
 
 > 1 C: "Excluded"
 
-N067 · In a new co-lending loan of forty lakh, her bank wants to take everything except four lakh. Is that allowed today?
+N067 · In a new co-lending loan of forty lakh, her bank wants to take thirty-six lakh and leave four lakh with the partner. Is that allowed today?
 
 > 1 C: "Q4. Loan 40 lakh, partner keeps 4 lakh → allowed today?" · H: 11 s
 
@@ -296,7 +296,7 @@ N068 · Yes. Four lakh is exactly ten per cent of forty.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five from the paper. One. Which benchmark is compulsory for new floating loans to individuals?
+N069 · Five questions from past papers now. One. Which benchmark is compulsory for new floating loans to individuals?
 
 > 1 C: "1. New floating retail loans: benchmark?" · H: 6 s
 
@@ -338,7 +338,7 @@ N078 · Ten per cent.
 
 ## From memory
 
-N079 · The pumpkin has been cut, so let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate?
+N079 · Suresh has folded his papers, so let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate?
 
 > 1 C: "Memory 1: benchmark + ?" · H: 5 s
 

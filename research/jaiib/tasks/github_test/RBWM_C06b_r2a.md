@@ -164,7 +164,7 @@ And a customer wants to claim thirty lakh from the bank as a consumer. To which 
 
 To the district commission.
 
-Five from the paper. One. What kind of body was B-C-S-B-I? (pause 7 seconds)
+And now five short ones, as they come in the exam. One. What kind of body was B-C-S-B-I? (pause 7 seconds)
 
 An independent society with a voluntary code.
 

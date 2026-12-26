@@ -228,7 +228,7 @@ N051 · No. The money is locked for five years.
 
 ## Five questions, the way they come in the paper
 
-N052 · Five from the paper. One. Which life policy pays nothing if you live to the end of the term?
+N052 · Let us take five questions of the kind that comes in the paper. One. Which life policy pays nothing if you live to the end of the term?
 
 > 1 C: "1. No maturity benefit?" · H: 5 s
 

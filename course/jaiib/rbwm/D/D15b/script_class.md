@@ -324,7 +324,7 @@ N075 · No. The fund is only for the new press.
 
 ## Five questions, the way they come in the paper
 
-N076 · Five from the paper. One. In which method is the depreciation the same amount every year?
+N076 · Five questions from past papers now. One. In which method is the depreciation the same amount every year?
 
 > 1 C: "1. Same amount every year?" · H: 5 s
 

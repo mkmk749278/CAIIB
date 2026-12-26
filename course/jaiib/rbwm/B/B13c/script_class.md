@@ -292,7 +292,7 @@ N066 · Fifty thousand at the most.
 
 ## Five questions, the way they come in the paper
 
-N067 · Five from the paper. One. What is the limit for one payment by star ninety-nine hash?
+N067 · Now five quick questions, the way the exam asks them. One. What is the limit for one payment by star ninety-nine hash?
 
 > 1 C: "1. *99#: limit?" · H: 5 s
 

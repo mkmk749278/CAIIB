@@ -314,7 +314,7 @@ N071 · The shadow credit must come within ten working days, while the inquiry c
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. Reported within three working days, a theft by a stranger. The liability?
+N072 · Now five quick questions, the way the exam asks them. One. Reported within three working days, a theft by a stranger. The liability?
 
 > 1 C: "1. Third-party breach, 3 working days → liability?" · H: 5 s
 

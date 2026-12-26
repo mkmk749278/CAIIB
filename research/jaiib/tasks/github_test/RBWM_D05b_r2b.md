@@ -170,7 +170,7 @@ And Mrs Correia, the manager, says, a high risk brings a high return for certain
 
 No. The higher return is only possible, not certain.
 
-Five from the paper. One. What is the basic trade-off of an investor? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. What is the basic trade-off of an investor? (pause 5 seconds)
 
 Risk against return.
 

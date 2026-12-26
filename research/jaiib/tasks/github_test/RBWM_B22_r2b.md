@@ -200,7 +200,7 @@ And Mr Gomes, the manager, says, we have sold the loans, so we need not keep any
 
 The bank must keep its share until the loans are paid.
 
-Five from the paper. One. What does M-R-R stand for? (pause 6 seconds)
+Let us take five questions of the kind that comes in the paper. One. What does M-R-R stand for? (pause 6 seconds)
 
 Minimum retention requirement.
 

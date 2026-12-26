@@ -296,7 +296,7 @@ N067 · His papers must be checked again.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. Who runs NACH?
+N068 · Let us take five questions of the kind that comes in the paper. One. Who runs NACH?
 
 > 1 C: "1. NACH run by?" · H: 5 s
 

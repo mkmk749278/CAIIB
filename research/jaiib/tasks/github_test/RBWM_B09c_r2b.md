@@ -160,7 +160,7 @@ And a baker wants money for flour, more in December, less in June. Which facilit
 
 A cash credit.
 
-Five from the paper. One. What is the security of a gold loan called? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. What is the security of a gold loan called? (pause 5 seconds)
 
 A pledge.
 

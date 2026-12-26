@@ -272,7 +272,7 @@ N062 · A cash credit.
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. What is the security of a gold loan called?
+N063 · And now five short ones, as they come in the exam. One. What is the security of a gold loan called?
 
 > 1 C: "1. Gold loan: which right?" · H: 5 s
 

@@ -1,6 +1,6 @@
 # B03 · "Chethan draws a shop" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · The three lines of retail products, width, length, depth, consistency; what a bank may do (section 6); the deposit products and their main rules; steps 1 and 2 of the plan of B03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B2.3, B2.4 (retail products; liability products).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Kalavathi (grocer), her father-in-law Shivanna. Case: Kuppam Commercial Bank, Payyanur: Haneef, Mrs Pillai.
@@ -112,7 +112,7 @@ N024 · Also foreign exchange, gold and silver, and securities, which means shar
 
 > 1 C: "Foreign exchange · bullion · securities"
 
-N025 · But to run an insurance company in our own house, that is not on the list. We may only sell the policies of others, for a fee.
+N025 · Running an insurance company ourselves is not on the list, so we may only sell other companies' policies, for a fee.
 
 > 1 C: "INSURANCE business ✗ not in the bank itself · only DISTRIBUTION for a fee"
 
@@ -162,7 +162,7 @@ N036 · A person can, a Hindu undivided family can, that is, a joint family whic
 
 > 1 C: "ALLOWED: individuals · HUF · self-help groups · registered societies · Section 8 (non-profit) companies"
 
-N037 · Current and savings, both have to be paid back at any time. So they are demand deposits, our CASA.
+N037 · Current and savings, both have to be paid back at any time. So they are demand deposits, known as C-A-S-A, current and savings accounts.
 
 > 1 C: "DEMAND DEPOSITS = current + savings = CASA"
 
@@ -252,7 +252,7 @@ N057 · No. One year at least.
 
 ## What is not on our shelf?
 
-N058 · Kalavathi reads a word in the newspaper. Treasury bill, commercial paper. Are they on your top shelf too?
+N058 · Before we leave the top shelf, Kalavathi spots two words in the newspaper: treasury bill and commercial paper. Are they on your top shelf too?
 
 > 1 C: "Treasury bill · commercial paper: on our shelf?"
 
@@ -312,7 +312,7 @@ N071 · Depth.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. Which of these is an asset product: fixed deposit, credit card, recurring deposit?
+N072 · Now five quick questions, the way the exam asks them. One. Which of these is an asset product: fixed deposit, credit card, recurring deposit?
 
 > 1 C: "1. Which is an ASSET product?" · H: 5 s
 

@@ -288,7 +288,7 @@ N065 · No. The plan must be reviewed every year.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. What are the aims of wealth management?
+N066 · Five questions from past papers now. One. What are the aims of wealth management?
 
 > 1 C: "1. Main aim?" · H: 9 s
 

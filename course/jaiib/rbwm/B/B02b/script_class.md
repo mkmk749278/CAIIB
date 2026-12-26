@@ -324,7 +324,7 @@ N074 · Usually not.
 
 ## Five questions, the way they come in the paper
 
-N075 · Five from the paper. One. Which step comes right after idea generation?
+N075 · Let us take five questions of the kind that comes in the paper. One. Which step comes right after idea generation?
 
 > 1 C: "1. After idea generation → ?" · H: 5 s
 

@@ -188,7 +188,7 @@ And he wants to see only those branches that miss their target by more than ten 
 
 An exception report.
 
-Five from the paper. One. Name the five elements of an M-I-S. (pause 10 seconds)
+Five questions from past papers now. One. Name the five elements of an M-I-S. (pause 10 seconds)
 
 Hardware, software, data, procedures, people.
 

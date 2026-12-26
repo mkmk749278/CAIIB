@@ -178,7 +178,7 @@ And Mr Vas, the manager, says, it makes no difference whether you pay at the beg
 
 No. If you pay at the beginning, you get more.
 
-Five from the paper. One. Equal payments at equal intervals. What are they called? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. Equal payments at equal intervals. What are they called? (pause 5 seconds)
 
 An annuity.
 

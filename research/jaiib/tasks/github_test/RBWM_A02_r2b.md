@@ -220,7 +220,7 @@ Two months later the unit for companies and the unit for small firms both visit 
 
 Corporate headquarters sets clear borders for both.
 
-Five from the paper. One. Business mix, business projections, address of the registered office. Which of them does not decide the business model? (pause 6 seconds)
+And now five short ones, as they come in the exam. One. Business mix, business projections, address of the registered office. Which of them does not decide the business model? (pause 6 seconds)
 
 The address of the registered office.
 

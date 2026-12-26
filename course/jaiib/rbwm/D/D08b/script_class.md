@@ -314,7 +314,7 @@ N072 · No. If he sells it within three years, the benefit is taken back.
 
 ## Five questions, the way they come in the paper
 
-N073 · Five from the paper. One. Within how many months must you buy the fifty-four E-C bonds?
+N073 · And now five short ones, as they come in the exam. One. Within how many months must you buy the fifty-four E-C bonds?
 
 > 1 C: "1. 54EC bonds: within?" · H: 5 s
 

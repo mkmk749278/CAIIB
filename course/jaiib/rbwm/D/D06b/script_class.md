@@ -252,7 +252,7 @@ N057 · No. Only the days decide.
 
 ## Five questions, the way they come in the paper
 
-N058 · Five from the paper. One. How many days make a person a resident by the first test?
+N058 · Let us take five questions of the kind that comes in the paper. One. How many days make a person a resident by the first test?
 
 > 1 C: "1. First test: days?" · H: 5 s
 

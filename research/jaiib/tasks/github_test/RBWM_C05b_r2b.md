@@ -178,7 +178,7 @@ And she asks, how can we measure whether the system works? Can you name one meas
 
 How many customers stay with us, for example, or the net promoter score.
 
-Five from the paper. One. What are the four stages, in the right order? (pause 9 seconds)
+Let us take five questions of the kind that comes in the paper. One. What are the four stages, in the right order? (pause 9 seconds)
 
 Identify, differentiate, interact, customise.
 

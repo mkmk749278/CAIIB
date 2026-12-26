@@ -24,7 +24,7 @@ N003 · We did not tell them. She herself did. Three days ago she pressed yes on
 
 ## The man who carries sealed letters
 
-N004 · How can one yes do so much? Earlier she would have copied the statements of twelve months, and carried them to the other bank.
+N004 · How can one yes do so much? Earlier she would have printed her statements for twelve months, and carried them to the other bank.
 
 > 1 C: "Old way: paper statements"
 
@@ -44,7 +44,7 @@ N008 · The other bank, which wants to use it, is the financial information user
 
 > 1 C: "FIU = FINANCIAL INFORMATION USER: uses the data (the other bank)"
 
-N009 · And the postman between them.
+N009 · And the account aggregator is the postman between them.
 
 > 1 C: "AA: the carrier in between"
 
@@ -52,7 +52,7 @@ N010 · He is not a bank. He is a Non-Banking Financial Company, an N-B-F-C, and
 
 > 1 C: "AA = NBFC, regulated by RBI (Account Aggregator Directions 2025)"
 
-N011 · He needs two crore of his own funds. RBI sorts all N-B-F-Cs into four layers, by size and by risk, and he is always in the lowest one, the base layer.
+N011 · He needs at least two crore of his own funds. RBI sorts all N-B-F-Cs into four layers, by size and by risk. He lends no money himself, and he is always in the lowest one, the base layer.
 
 > 1 C: "Net owned fund: Rs 2 CRORE · always in the BASE LAYER"
 
@@ -178,13 +178,13 @@ N040 · The bank's tool is regtech, RBI's tool is suptech.
 
 > 1 C: "RegTech · SupTech"
 
-N041 · And who looks after the fintechs themselves? RBI has had a department only for fintech since January twenty twenty-two. And in August twenty twenty-four it recognised a self-regulatory body, in which the fintechs watch over each other. It is called FACE.
+N041 · And who looks after the fintechs themselves? RBI has had a department only for fintech since January twenty twenty-two. And in August twenty twenty-four it recognised a self-regulatory body, in which the fintechs watch over each other. It is called FACE, the Fintech Association for Consumer Empowerment.
 
 > 1 C: "RBI FINTECH DEPARTMENT: January 2022 · self-regulatory body FACE: 28 August 2024"
 
 ## A bank between birthday pictures
 
-N042 · Tanvi has an idea for us. Your young customers live on social media. Why are you not there?
+N042 · Tanvi packs up her laptop, but one question is left. Fintechs reach people on their phones. And you, she asks, your young customers are on social media all day. Why are you not there?
 
 > 1 C: "SOCIAL MEDIA BANKING"
 
@@ -220,7 +220,7 @@ N050 · A mini statement.
 
 > 1 C: "Mini statement"
 
-N051 · Before that you must register the account with the bank. And for a payment you need a second proof, on a safe page.
+N051 · Before that you must register the account with the bank. And for a payment you must confirm once more, on a secure page of the bank.
 
 > 1 C: "Register first · payments only with OTP / PIN on a secure page"
 
@@ -272,11 +272,11 @@ N062 · She does not answer there. She asks him to write to her in the safe chan
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. Without what may an account aggregator move nothing?
+N063 · Five from the paper. One. What must the customer give before an account aggregator may move any data?
 
 > 1 C: "1. AA: nothing without?" · H: 4 s
 
-N064 · Without the consent of the customer.
+N064 · Consent.
 
 > 1 C: "Explicit consent"
 
@@ -314,7 +314,7 @@ N072 · The hybrid one.
 
 ## From memory
 
-N073 · There is a trail of flour to the door. Before we finish, three quick recap questions. One. Who are the three parties around Puttamma's data?
+N073 · Before we finish, three quick recap questions. One. Who are the three parties around Puttamma's data?
 
 > 1 C: "Memory 1: three roles?" · H: 8 s
 

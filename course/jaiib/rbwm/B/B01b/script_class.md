@@ -1,6 +1,6 @@
 # B01b · "The lady with the umbrella" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · What a customer buys in a service; the five dimensions of SERVQUAL; the gaps; mystery shopping; equal service; money lost by fraud
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 7 of 7 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B1.2 (customer expectations and service quality).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Fraud liability: rules in force till 31 Dec 2026; new rules from 1 Jan 2027 named.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); a lady with a red umbrella; Venkatesh (blind, teaches music). Case: Shiriya Commercial Bank, Kumble: Vineetha, Mr Kamath.
@@ -128,7 +128,7 @@ N028 · Communication belongs to empathy, which has three parts: access, being e
 
 > 1 C: "EMPATHY = ACCESS · COMMUNICATION · UNDERSTANDING the customer"
 
-N029 · Before that, the three researchers had ten points. Then they packed them into these five. That is why some of them have others inside.
+N029 · Before that, the three researchers had ten points. Then they packed them into these five. That is why Assurance and Empathy contain those sub-parts inside them.
 
 > 1 C: "Ten points became five"
 
@@ -184,7 +184,7 @@ N041 · At five to one she goes to the desk of Poornima, our manager, and shuts 
 
 > 1 C: ""I am not a customer""
 
-N042 · Chethan, our new sales officer, turns white. She was sent to test us, dressed like anybody. This is called mystery shopping.
+N042 · Chethan, our new sales officer, turns pale. She was sent to test us, dressed like anybody. This is called mystery shopping.
 
 > 1 C: "MYSTERY SHOPPING: a tester who plays an ordinary customer"
 
@@ -316,7 +316,7 @@ N072 · The delivery gap. The rule is there, and nobody keeps it.
 
 ## Five questions, the way they come in the paper
 
-N073 · Five from the paper. One. What does a customer mainly expect when he buys a service that he cannot touch?
+N073 · Now five quick questions, the way the exam asks them. One. What does a customer mainly expect when he buys a service that he cannot touch?
 
 > 1 C: "1. Intangible service: main expectation?" · H: 7 s
 

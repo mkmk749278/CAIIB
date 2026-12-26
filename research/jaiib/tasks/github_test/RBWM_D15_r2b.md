@@ -172,7 +172,7 @@ And Mrs Rego Pinto, the manager, says, land loses two per cent of its value ever
 
 No. Only a building loses value with age.
 
-Five from the paper. One. What are the three methods of valuing a property? (pause 9 seconds)
+Let us take five questions of the kind that comes in the paper. One. What are the three methods of valuing a property? (pause 9 seconds)
 
 The cost method, the sales comparison method, and the income method.
 

@@ -170,7 +170,7 @@ And Mr Lewis, the manager, says, our bank is a depository. Is that right? (pause
 
 No. It is a depository participant.
 
-Five from the paper. One. What are the names of the two depositories? (pause 6 seconds)
+And now five short ones, as they come in the exam. One. What are the names of the two depositories? (pause 6 seconds)
 
 NSDL and CDSL.
 

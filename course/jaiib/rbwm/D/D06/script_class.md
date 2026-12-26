@@ -276,7 +276,7 @@ N063 · No. There are seven kinds, and a company is one of them.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. Is income tax a direct tax, or an indirect tax?
+N064 · Five questions from past papers now. One. Is income tax a direct tax, or an indirect tax?
 
 > 1 C: "1. Income tax: direct or indirect?" · H: 5 s
 

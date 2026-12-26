@@ -308,7 +308,7 @@ N070 · They are unsecured, with a risk weight of a hundred and fifty per cent.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. Which was the first bank with a credit card in India?
+N071 · And now five short ones, as they come in the exam. One. Which was the first bank with a credit card in India?
 
 > 1 C: "1. First in India?" · H: 5 s
 

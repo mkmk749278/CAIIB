@@ -290,7 +290,7 @@ N066 · Concentration risk.
 
 ## Five questions, the way they come in the paper
 
-N067 · Five from the paper. One. Short-term moves to carry out the strategy. What is this kind of management called?
+N067 · Let us take five questions of the kind that comes in the paper. One. Short-term moves to carry out the strategy. What is this kind of management called?
 
 > 1 C: "1. Ways and tools to execute the strategy → ?" · H: 7 s
 

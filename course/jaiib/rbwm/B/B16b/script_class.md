@@ -272,7 +272,7 @@ N062 · A real bank with a licence.
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. May an account aggregator store the customer's data?
+N063 · And now five short ones, as they come in the exam. One. May an account aggregator store the customer's data?
 
 > 1 C: "1. AA stores data?" · H: 5 s
 

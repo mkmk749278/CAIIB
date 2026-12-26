@@ -160,7 +160,7 @@ And Mr Furtado, the manager, says, for an equitable mortgage the owner must move
 
 No. He stays in his house. The bank only keeps the deeds.
 
-Five from the paper. One. Which Act defines a mortgage, and in which section? (pause 6 seconds)
+Let us take five questions of the kind that comes in the paper. One. Which Act defines a mortgage, and in which section? (pause 6 seconds)
 
 The Transfer of Property Act, section fifty-eight.
 

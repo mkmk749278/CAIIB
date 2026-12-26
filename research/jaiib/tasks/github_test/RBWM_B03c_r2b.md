@@ -172,7 +172,7 @@ And an insurance company offers Shihab a trip to Goa for thirty policies. May he
 
 No. No incentive from the insurer, not even as a gift.
 
-Five from the paper. One. A joint locker, both must sign, there is a nominee. One of the two dies. Who gets access? (pause 7 seconds)
+Let us take five questions of the kind that comes in the paper. One. A joint locker, both must sign, there is a nominee. One of the two dies. Who gets access? (pause 7 seconds)
 
 The survivor and the nominee, together.
 

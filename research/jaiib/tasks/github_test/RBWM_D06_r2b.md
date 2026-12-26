@@ -162,7 +162,7 @@ And Mr Barretto, the manager, says, only human beings are persons in tax law. Is
 
 No. There are seven kinds, and a company is one of them.
 
-Five from the paper. One. Is income tax a direct tax, or an indirect tax? (pause 5 seconds)
+Five questions from past papers now. One. Is income tax a direct tax, or an indirect tax? (pause 5 seconds)
 
 Direct.
 

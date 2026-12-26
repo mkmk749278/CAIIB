@@ -284,7 +284,7 @@ N064 · Thirty lakh.
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. How many days must a customer wait after complaining to the bank?
+N065 · Now five quick questions, the way the exam asks them. One. How many days must a customer wait after complaining to the bank?
 
 > 1 C: "1. Wait after complaining to the bank?" · H: 5 s
 

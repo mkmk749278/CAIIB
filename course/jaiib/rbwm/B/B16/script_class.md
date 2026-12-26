@@ -294,7 +294,7 @@ N067 · No. It must not ask for the contact list at all.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. Who is responsible when a service provider breaks the rules?
+N068 · Now five quick questions, the way the exam asks them. One. Who is responsible when a service provider breaks the rules?
 
 > 1 C: "1. LSP breaks the rules: responsible?" · H: 5 s
 

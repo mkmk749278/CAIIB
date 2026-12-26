@@ -158,7 +158,7 @@ And a woman wants to open an account by video call, but she is in Dubai today. M
 
 No. For that she must be in India.
 
-Five from the paper. One. What links all branches to one database? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. What links all branches to one database? (pause 5 seconds)
 
 The core banking solution.
 

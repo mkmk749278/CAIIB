@@ -270,7 +270,7 @@ N061 · Charge cards.
 
 ## Five questions, the way they come in the paper
 
-N062 · Five from the paper. One. Within how many working days must a card be closed?
+N062 · Five questions from past papers now. One. Within how many working days must a card be closed?
 
 > 1 C: "1. Card closure?" · H: 5 s
 

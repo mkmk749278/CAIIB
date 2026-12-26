@@ -172,7 +172,7 @@ And a call comes with the voice of the regional manager, who wants money at once
 
 A deepfake.
 
-Five from the paper. One. Who coined the term artificial intelligence, and when? (pause 6 seconds)
+Five questions from past papers now. One. Who coined the term artificial intelligence, and when? (pause 6 seconds)
 
 John McCarthy, in nineteen fifty-five.
 

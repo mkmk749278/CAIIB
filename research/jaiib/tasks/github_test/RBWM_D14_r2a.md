@@ -176,7 +176,7 @@ And Mr D'Costa Rao, the manager, puts ten per cent into the formula for r. What 
 
 That is the rate for a year. He must use the rate for one month.
 
-Five from the paper. One. What does n stand for in the E-M-I formula? (pause 5 seconds)
+Five questions from past papers now. One. What does n stand for in the E-M-I formula? (pause 5 seconds)
 
 The number of months.
 

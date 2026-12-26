@@ -334,7 +334,7 @@ N076 · One per cent less interest.
 
 ## Five questions, the way they come in the paper
 
-N077 · Five from the paper. One. What is the moratorium of an education loan?
+N077 · Five questions from past papers now. One. What is the moratorium of an education loan?
 
 > 1 C: "1. Education loan: moratorium?" · H: 6 s
 

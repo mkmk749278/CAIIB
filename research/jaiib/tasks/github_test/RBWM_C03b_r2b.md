@@ -148,7 +148,7 @@ And an app lets you pay from any phone with only the mobile PIN. What is missing
 
 The second factor.
 
-Five from the paper. One. What are the three ways of mobile banking? (pause 8 seconds)
+And now five short ones, as they come in the exam. One. What are the three ways of mobile banking? (pause 8 seconds)
 
 App, S-M-S, and U-S-S-D.
 

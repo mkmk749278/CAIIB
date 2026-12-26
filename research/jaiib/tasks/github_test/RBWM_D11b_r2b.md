@@ -156,7 +156,7 @@ And Mr Machado, the manager, says, the extra deduction for first-time buyers was
 
 No. It was in section eighty double E.
 
-Five from the paper. One. For the house in which you live, how much interest can you deduct in a year at most? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. For the house in which you live, how much interest can you deduct in a year at most? (pause 5 seconds)
 
 Two lakh.
 

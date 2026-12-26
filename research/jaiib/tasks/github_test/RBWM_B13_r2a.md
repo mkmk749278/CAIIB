@@ -186,7 +186,7 @@ And a start-up wants to open its own payment system next week. Whom must it ask 
 
 RBI.
 
-Five from the paper. One. How many characters does an I-F-S-C have? (pause 5 seconds)
+Five questions from past papers now. One. How many characters does an I-F-S-C have? (pause 5 seconds)
 
 Eleven.
 

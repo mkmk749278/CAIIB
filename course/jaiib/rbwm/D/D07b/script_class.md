@@ -274,7 +274,7 @@ N062 · No. Only in the old regime.
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. What is the limit of section eighty C?
+N063 · Let us take five questions of the kind that comes in the paper. One. What is the limit of section eighty C?
 
 > 1 C: "1. 80C limit?" · H: 5 s
 

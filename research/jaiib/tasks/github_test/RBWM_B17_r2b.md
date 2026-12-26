@@ -162,7 +162,7 @@ And an old weaver says, your app speaks only English, and I do not. Which hurdle
 
 Many languages.
 
-Five from the paper. One. Which bank has the passbook machine Swayam? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. Which bank has the passbook machine Swayam? (pause 5 seconds)
 
 State Bank of India.
 

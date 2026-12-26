@@ -288,7 +288,7 @@ N065 · No. It goes to the one who has a right to it.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. Under which section is the demand notice sent?
+N066 · Let us take five questions of the kind that comes in the paper. One. Under which section is the demand notice sent?
 
 > 1 C: "1. Demand notice: section?" · H: 5 s
 

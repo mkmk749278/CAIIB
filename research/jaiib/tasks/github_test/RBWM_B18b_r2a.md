@@ -152,7 +152,7 @@ And of a loan of ten lakh, only a broken machine is left, worth sixty thousand. 
 
 Loss. It is under a tenth.
 
-Five from the paper. One. For how long is an asset substandard, at most? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. For how long is an asset substandard, at most? (pause 5 seconds)
 
 Twelve months.
 

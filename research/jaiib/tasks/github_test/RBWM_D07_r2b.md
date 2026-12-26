@@ -164,7 +164,7 @@ And Mr Pereira, the manager, says, at eighty you get a larger free slab in the n
 
 No. The new regime is the same for all ages.
 
-Five from the paper. One. In the new regime, how large is the first slab, on which you pay nothing? (pause 5 seconds)
+Five questions from past papers now. One. In the new regime, how large is the first slab, on which you pay nothing? (pause 5 seconds)
 
 Four lakh rupees.
 

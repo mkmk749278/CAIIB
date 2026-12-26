@@ -172,7 +172,7 @@ And Mrs Coutinho, the manager, says, our own figures are enough for us. What wil
 
 What other banks do, and what changes in the market.
 
-Five from the paper. One. What are the four parts of a marketing information system? (pause 11 seconds)
+Let us take five questions of the kind that comes in the paper. One. What are the four parts of a marketing information system? (pause 11 seconds)
 
 Internal records, marketing intelligence, marketing research, and decision support.
 

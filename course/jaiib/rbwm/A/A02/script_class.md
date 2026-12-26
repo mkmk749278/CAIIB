@@ -400,7 +400,7 @@ N092 · Corporate headquarters sets clear borders for both.
 
 ## Five questions, the way they come in the paper
 
-N093 · Five from the paper. One. Business mix, business projections, address of the registered office. Which of them does not decide the business model?
+N093 · And now five short ones, as they come in the exam. One. Business mix, business projections, address of the registered office. Which of them does not decide the business model?
 
 > 1 C: "1. Which does NOT decide the model?" · H: 6 s
 

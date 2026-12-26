@@ -176,7 +176,7 @@ A man has eighteen thousand in an old account from twenty thirteen, and never to
 
 RBI, in its fund. But he can still claim it here.
 
-Five from the paper. One. After which time without a transaction is an account inoperative? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. After which time without a transaction is an account inoperative? (pause 5 seconds)
 
 After more than two years.
 

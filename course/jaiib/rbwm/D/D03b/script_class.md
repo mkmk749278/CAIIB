@@ -314,7 +314,7 @@ N071 · Thirty rupees.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. What is the main advantage of a mutual fund over a single share?
+N072 · Five questions from past papers now. One. What is the main advantage of a mutual fund over a single share?
 
 > 1 C: "1. Fund against single shares: main gain?" · H: 6 s
 

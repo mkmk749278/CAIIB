@@ -152,7 +152,7 @@ And Mr Correa, the manager, says, then we too must put down half if we lose and 
 
 No. Only the borrower.
 
-Five from the paper. One. An award of the Lok Adalat is like the decree of which court? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. An award of the Lok Adalat is like the decree of which court? (pause 5 seconds)
 
 Of a civil court.
 

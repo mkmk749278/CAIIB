@@ -178,7 +178,7 @@ And a clerk of thirty, who pays income tax, wants to join the Atal Pension Yojan
 
 No. Income tax payers cannot join.
 
-Five from the paper. One. What is the yearly premium of Jeevan Jyoti? (pause 5 seconds)
+Five questions from past papers now. One. What is the yearly premium of Jeevan Jyoti? (pause 5 seconds)
 
 Four hundred and thirty-six rupees.
 

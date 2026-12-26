@@ -166,7 +166,7 @@ Mr Philip, the manager, asks for the provision on this good loan of thirty-five 
 
 Eight thousand seven hundred and fifty rupees.
 
-Five from the paper. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower? (pause 6 seconds)
+Let us take five questions of the kind that comes in the paper. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower? (pause 6 seconds)
 
 Ten per cent.
 

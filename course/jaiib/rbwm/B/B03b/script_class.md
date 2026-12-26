@@ -116,7 +116,7 @@ N025 · With a loan, the money goes out today. That is a fund-based facility.
 
 > 1 C: "FUND-BASED: money goes out now (home, car, personal loan, credit card)"
 
-N026 · With a guarantee, or a letter of credit, nothing goes out. We only promise, if he does not pay, we will. Perhaps we shall never pay a rupee.
+N026 · With a guarantee, or a letter of credit, no money goes out, that is a non-fund-based facility. We only promise that if he does not pay, we will, and perhaps we shall never pay a rupee.
 
 > 1 C: "NON-FUND-BASED: only a PROMISE: BANK GUARANTEE · LETTER OF CREDIT"
 
@@ -146,7 +146,7 @@ N032 · No. A part must be yours, says Rahmath. Someone who has put in his own m
 
 > 1 C: "The customer's own share"
 
-N033 · How much we lend, in per cent of the value, is the loan to value ratio, L-T-V.
+N033 · How much we lend, as a percentage of the property's value, is the loan to value ratio, L-T-V.
 
 > 1 C: "LOAN TO VALUE ratio (LTV) = loan ÷ value of the property"
 
@@ -332,7 +332,7 @@ N076 · No. It is a guarantee, non-fund-based.
 
 ## Five questions, the way they come in the paper
 
-N077 · Five from the paper. One. Which one usually runs longer, a home loan or a personal loan?
+N077 · And now five short ones, as they come in the exam. One. Which one usually runs longer, a home loan or a personal loan?
 
 > 1 C: "1. Longest time?" · H: 4 s
 

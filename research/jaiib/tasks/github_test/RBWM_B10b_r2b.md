@@ -54,21 +54,21 @@ The M-C-L-R has four parts. The first and largest one is this cost of new money,
 
 The second is the negative carry on C-R-R, the Cash Reserve Ratio. A part of the money lies at RBI and earns nothing, and that costs us too.
 
-The third is operating costs, our people and our rooms. The fourth is the tenor premium, a little more if the loan runs longer.
+The third is operating costs, our staff and our branches. The fourth is the tenor premium, a little more if the loan runs longer.
 
 The bank calculated it again every month. But the customer's own rate often changed only once a year.
 
 And that was the problem. RBI lowered its rate, and the banks said, our own costs are still high. No customer could check that.
 
-Marginal cost of funds, negative carry on C-R-R, operating costs, the price of gold, tenor premium. Which of these is not a part of the M-C-L-R? (pause 8 seconds)
+Marginal cost of funds, negative carry on C-R-R, operating costs, the C-I-B-I-L score, tenor premium. Which of these is not a part of the M-C-L-R? (pause 8 seconds)
 
-The price of gold.
+The C-I-B-I-L score. That belongs to the customer, not to the bank's own costs.
 
 So RBI said, use a rate that everybody can see, and that the bank cannot change. This is an external benchmark.
 
 The most common one is the repo rate. That is the rate at which RBI lends to banks. A committee of RBI decides it, and on the same day it is in every newspaper.
 
-A bank may also use the yield on Treasury Bills of three or six months, or another published benchmark.
+A bank may also use the yield on Treasury Bills, that is, what the government pays when it borrows for three or six months. Or it may take another published benchmark.
 
 For which loans is it compulsory? For all new floating rate loans to individuals, like a home loan, a car loan or a personal loan.
 
@@ -104,7 +104,7 @@ A farmer pays the same amount twice a year, after each harvest. Is that an E-M-I
 
 No, an E-P-I. An E-M-I is monthly.
 
-At eleven, Mr D'Costa from a finance company comes in. He knows every village within a hundred kilometres. But he has no cheap money.
+So much for Suresh's rate. But must one bank give the whole loan alone? No, two lenders can also share it. At eleven, Mr D'Costa comes in. He works for a finance company, an N-B-F-C, a non-banking financial company. He knows every village within a hundred kilometres. But he has no cheap money.
 
 We have cheap money, but we do not know these villages.
 
@@ -134,7 +134,7 @@ If the loan is a priority sector loan, each partner can count its own share.
 
 And there is a time limit. After the loan has been paid out, the partner's share must be transferred within fifteen days.
 
-The partner who found the customer may also promise to bear a small part of the losses, up to five per cent.
+The partner who found the customer may also agree to bear a small part of any loan losses, up to five per cent.
 
 Who may take part? Banks and finance companies, also those for housing.
 
@@ -168,11 +168,11 @@ Mrs Lourdes, the manager, wants to lend together with a small finance bank, unde
 
 No. Small finance banks are not included.
 
-In a new co-lending loan of forty lakh, her bank wants to take everything except four lakh. Is that allowed today? (pause 11 seconds)
+In a new co-lending loan of forty lakh, her bank wants to take thirty-six lakh and leave four lakh with the partner. Is that allowed today? (pause 11 seconds)
 
 Yes. Four lakh is exactly ten per cent of forty.
 
-Five from the paper. One. Which benchmark is compulsory for new floating loans to individuals? (pause 6 seconds)
+Five questions from past papers now. One. Which benchmark is compulsory for new floating loans to individuals? (pause 6 seconds)
 
 An external one.
 
@@ -192,7 +192,7 @@ Five. What is the smallest share that each partner must keep today? (pause 5 sec
 
 Ten per cent.
 
-The pumpkin has been cut, so let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate? (pause 5 seconds)
+Suresh has folded his papers, so let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate? (pause 5 seconds)
 
 The spread. Two. In co-lending, within how many days must the partner's share be transferred? (pause 5 seconds)
 

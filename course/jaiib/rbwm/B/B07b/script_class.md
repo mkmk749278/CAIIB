@@ -346,7 +346,7 @@ N079 · No. After a death there is no penalty.
 
 ## Five questions, the way they come in the paper
 
-N080 · Five from the paper. One. What does a deposit earn after its date, if nobody claims it?
+N080 · Five questions from past papers now. One. What does a deposit earn after its date, if nobody claims it?
 
 > 1 C: "1. Overdue, unclaimed: which rate?" · H: 7 s
 

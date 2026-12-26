@@ -310,7 +310,7 @@ N071 · No. If you pay at the beginning, you get more.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. Equal payments at equal intervals. What are they called?
+N072 · Now five quick questions, the way the exam asks them. One. Equal payments at equal intervals. What are they called?
 
 > 1 C: "1. Equal payments at equal intervals?" · H: 5 s
 

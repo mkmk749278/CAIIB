@@ -170,7 +170,7 @@ And the app asks the customers for their contact list, but they may say no. Is t
 
 No. It must not ask for the contact list at all.
 
-Five from the paper. One. Who is responsible when a service provider breaks the rules? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. Who is responsible when a service provider breaks the rules? (pause 5 seconds)
 
 The regulated lender.
 

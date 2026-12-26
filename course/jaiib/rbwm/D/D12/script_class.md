@@ -272,7 +272,7 @@ N062 · No. He stays in his house. The bank only keeps the deeds.
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. Which Act defines a mortgage, and in which section?
+N063 · Let us take five questions of the kind that comes in the paper. One. Which Act defines a mortgage, and in which section?
 
 > 1 C: "1. Mortgage: Act, section?" · H: 6 s
 

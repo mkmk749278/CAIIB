@@ -168,7 +168,7 @@ And Mr Azavedo, the manager, says, an investment bank also takes savings deposit
 
 No.
 
-Five from the paper. One. How many unsold shares must an underwriter take? (pause 7 seconds)
+Five questions from past papers now. One. How many unsold shares must an underwriter take? (pause 7 seconds)
 
 As many as the underwriting agreement says.
 

@@ -256,7 +256,7 @@ N058 · No. The insurance pays five lakh at the most.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five from the paper. One. Savings bank deposit. Who is the debtor?
+N059 · Let us take five questions of the kind that comes in the paper. One. Savings bank deposit. Who is the debtor?
 
 > 1 C: "1. Deposit: who is the debtor?" · H: 5 s
 

@@ -168,7 +168,7 @@ And a mill owner has all his money in his own mill. What is this risk called? (p
 
 Concentration risk.
 
-Five from the paper. One. Short-term moves to carry out the strategy. What is this kind of management called? (pause 7 seconds)
+Let us take five questions of the kind that comes in the paper. One. Short-term moves to carry out the strategy. What is this kind of management called? (pause 7 seconds)
 
 Tactical management.
 

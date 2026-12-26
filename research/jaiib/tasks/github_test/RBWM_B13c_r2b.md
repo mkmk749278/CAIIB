@@ -168,7 +168,7 @@ And a woman gets seventy thousand rupees from her daughter in Kuwait, through th
 
 Fifty thousand at the most.
 
-Five from the paper. One. What is the limit for one payment by star ninety-nine hash? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. What is the limit for one payment by star ninety-nine hash? (pause 5 seconds)
 
 Five thousand rupees.
 

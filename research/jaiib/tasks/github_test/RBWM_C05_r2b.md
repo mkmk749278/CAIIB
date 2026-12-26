@@ -162,7 +162,7 @@ She asks a hundred customers. Forty are promoters, and forty-five are detractors
 
 Minus five.
 
-Five from the paper. One. What is the long-term aim of C-R-M? (pause 7 seconds)
+Five questions from past papers now. One. What is the long-term aim of C-R-M? (pause 7 seconds)
 
 Profitable, long-term relationships.
 

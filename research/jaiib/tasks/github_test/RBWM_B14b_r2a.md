@@ -170,7 +170,7 @@ And a village agent was ill for four months. What must happen before he works ag
 
 His papers must be checked again.
 
-Five from the paper. One. Who runs NACH? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. Who runs NACH? (pause 5 seconds)
 
 N-P-C-I.
 

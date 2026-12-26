@@ -312,7 +312,7 @@ N071 · Prescriptive.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. What does R-F-M stand for?
+N072 · Let us take five questions of the kind that comes in the paper. One. What does R-F-M stand for?
 
 > 1 C: "1. RFM?" · H: 7 s
 

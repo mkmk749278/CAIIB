@@ -284,7 +284,7 @@ N065 · No. They must be stamped before he signs, or at the same time.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. FOIR compares two things. What are they?
+N066 · Now five quick questions, the way the exam asks them. One. FOIR compares two things. What are they?
 
 > 1 C: "1. FOIR = ?" · H: 7 s
 

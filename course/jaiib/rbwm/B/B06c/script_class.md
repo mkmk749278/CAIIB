@@ -306,7 +306,7 @@ N070 · RBI, in its fund. But he can still claim it here.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. After which time without a transaction is an account inoperative?
+N071 · And now five short ones, as they come in the exam. One. After which time without a transaction is an account inoperative?
 
 > 1 C: "1. Inoperative after?" · H: 5 s
 

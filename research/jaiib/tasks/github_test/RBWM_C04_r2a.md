@@ -162,7 +162,7 @@ And Mr Andrade, the manager, says, if an agent cheats a customer, the customer m
 
 No. The bank is responsible for its agent.
 
-Five from the paper. One. How is a direct selling agent paid? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. How is a direct selling agent paid? (pause 5 seconds)
 
 By commission.
 

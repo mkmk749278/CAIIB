@@ -418,7 +418,7 @@ N097 · That is the equity multiplier, ten times. RBI's ratio is Tier one capita
 
 ## Five questions, the way they come in the paper
 
-N098 · Five from the paper. One. Fee income, net interest income, operating cost. Which of them is taken away in the formula of the return on assets?
+N098 · Let us take five questions of the kind that comes in the paper. One. Fee income, net interest income, operating cost. Which of them is taken away in the formula of the return on assets?
 
 > 1 C: "1. ROA formula: which is subtracted?" · H: 6 s
 

@@ -184,7 +184,7 @@ And after six weeks the bank next door has the same loan. Could Sreeja have take
 
 Usually not.
 
-Five from the paper. One. Which step comes right after idea generation? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. Which step comes right after idea generation? (pause 5 seconds)
 
 Idea screening.
 

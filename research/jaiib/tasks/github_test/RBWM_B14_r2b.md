@@ -190,7 +190,7 @@ And a waiter without an account sends the thirteenth payment to Nepal in this ye
 
 No. Twelve in a year.
 
-Five from the paper. One. How many batches of NEFT are there in a day? (pause 5 seconds)
+Five questions from past papers now. One. How many batches of NEFT are there in a day? (pause 5 seconds)
 
 Forty-eight.
 
