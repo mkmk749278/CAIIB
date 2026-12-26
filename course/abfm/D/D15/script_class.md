@@ -1,6 +1,6 @@
-# D15 · "Who Said No to the Tailor?" · CLASS EDITION (r1, with cue sheet)
+# D15 · "Who Said No to the Tailor?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r3: 9 / 8.5 / 9.5 / 9.5 · Gemini 2 r6: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D4.3, D4.4, D4.10 — AI in banking and finance; its future; ethics and governance.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Mandovi Bank, Coimbatore: Swathi (she); Mr. Ponnappa (he); Kabir (he); see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · A machine has said no, and nobody in the bank can say why. Today, what m
 
 ## What it does in the bank
 
-N004 · Follow a customer through the house. He wants a loan, but he's never had one. No old file, no score. Earlier that meant no. Now the machine looks at other traces.
+N004 · Follow a customer through the bank. He wants a loan, but he's never had one. No old file, no score. Earlier that meant no. Now the machine looks at other traces.
 > 2 C: "1 CREDIT: no credit history → ALTERNATE DATA: UPI, GST, electricity bills, Account Aggregator"
 
 N005 · A vegetable seller gets eighty payments by U-P-I every day, for two years. What does that tell you?
@@ -99,7 +99,7 @@ N025 · It has seven principles, and they're called sutras. It has six pillars, 
 N026 · Seven, six, twenty-six. Learn it like a telephone number.
 > 4 C: "7 · 6 · 26"
 
-N027 · And quite new, on the tenth of December twenty twenty-six, R-B-I made a guidance out of it. Its short name is RAAI. FREE-A-I recommended, RAAI adopts.
+N027 · And quite new, on the tenth of December twenty twenty-six, R-B-I turned it into a formal guidance. Its short name is RAAI. FREE-A-I recommended, RAAI adopts.
 > 4 C: "REPORT: FREE-AI, August 2025 → GUIDANCE: RAAI, 10 DECEMBER 2026"
 
 N029 · What's in the seven? You can work them out from the tailor. He must be able to trust the bank. That's the first. People come before machines. That's the second.
@@ -159,7 +159,7 @@ N044 · So give each its name. Postal code instead of caste. An old model in a n
 N045 · Proxy, drift, deepfake.
 > 5 C: "PROXY · DRIFT · DEEPFAKE"
 
-N046 · So people answer for what machines do. The exam once took this further. Can a machine itself be moral? A philosopher called Moor put them on four levels. The first only has effects, good or bad, like a clock that wakes you. In the second, somebody has built safety in, like the brake in a lift. The third works with moral rules by itself. And on the fourth stands somebody with a conscience. Who?
+N046 · So people answer for what machines do. The exam once took this further. Can a machine itself be moral? A philosopher called Moor put them on four levels. The first only has effects, good or bad, like a clock that wakes you. In the second, somebody has built safety in, like the brake in a lift. The third works with moral rules by itself. And only on the fourth is there a conscience. Who has that?
 > 5 C: "JAMES MOOR, 4 steps: impact · built-in safety · follows rules · FULL ETHICAL AGENT = ?" · H: 6 s
 
 N047 · A person. No machine to this day.
@@ -180,7 +180,7 @@ N050 · AI is also moving physically closer to the device. If the program runs i
 N051 · It is fast, and your data stays on the device.
 > 6 C: "FAST · PRIVATE"
 
-N052 · And it'll act by itself. You say, order the spare part. It looks for it, compares, orders, and pays. That's agentic A-I. So before the paying, there should be a person.
+N052 · The next step is A-I that acts by itself. You say, order the spare part. It looks for it, compares, orders, and pays. That's agentic A-I. So before the paying, there should be a person.
 > 6 C: "AGENTIC AI: plans, uses tools, acts in many steps → HUMAN approval before it matters"
 
 N053 · To keep all these AI risks in check, Europe passed the first major AI law in twenty twenty-four, with four levels of risk. Some things are forbidden. Some are high risk, and there you must prove a lot. Some you only have to label. The rest is free. On which step is a machine that decides on loans?

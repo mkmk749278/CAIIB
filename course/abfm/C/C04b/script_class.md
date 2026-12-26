@@ -1,6 +1,6 @@
 # C04b · "What Does Money Cost?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 6/7/8/7; r2 Gemini 4 8/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 8.5 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 8.5 / 9 / 9 · Gemini 2 r6: 8.5 / 8 / 9 / 8.5; their points mended
 - Syllabus: C2.1 (second part) — Discount rate, cost of debt, preference and equity, weighted average cost of capital, growth rate.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -75,7 +75,7 @@ N018 · In the numerator, take the after-tax interest—that's nine—and add th
 N019 · Ten.
 > 3 B: "9 + 1 = 10"
 
-N020 · Below, the average of a hundred and ninety-six, that's ninety-eight. Ten by ninety-eight?
+N020 · In the denominator stands the average of a hundred and ninety-six, that's ninety-eight. Ten by ninety-eight?
 > 3 C: "10 ÷ 98 = ?" · H: 14 s
 
 N021 · Ten point two per cent.
@@ -84,7 +84,7 @@ N021 · Ten point two per cent.
 
 ## Somewhere in between
 
-N022 · Preference shares. A share pays nine rupees each year, and ninety came in for it. What does it cost the firm?
+N022 · Next, the preference shares. A share pays nine rupees each year, and ninety came in for it. What does it cost the firm?
 > 4 C: "PREFERENCE: dividend 9 ÷ net proceeds 90 = ?" · H: 5 s
 
 N023 · Ten per cent. And now, please, wait a second. Is something taken off here for tax?
@@ -129,7 +129,7 @@ N034 · More debt, does the beta go up or down?
 N035 · Up. The owner sleeps even worse.
 > 5 C: "↑"
 
-N036 · One can also get at it from the dividend. Next year's dividend by the price, plus the growth. Next year six rupees, the share costs seventy-five, growth seven per cent. The cost of equity?
+N036 · You can also work out the cost of equity from the dividend. Next year's dividend by the price, plus the growth. Next year six rupees, the share costs seventy-five, growth seven per cent. The cost of equity?
 > 5 C: "DIVIDEND way: 6 ÷ 75 + 7% = ?" · H: 8 s
 
 N037 · Eight plus seven. Fifteen.
@@ -192,7 +192,7 @@ N054 · And one with tax. Equity sixty-five per cent at fourteen. Debt thirty-fi
 N055 · Eleven point five five.
 > 6 B: "9.1 + 2.45 = 11.55%"
 
-N056 · In one old answer the tax cut stood at the equity instead of the debt. Why is this wrong?
+N056 · In one old answer the tax was taken off the equity instead of the debt. Why is this wrong?
 > 6 C: "Wd × Kd + We × Ke × ( 1 − T ) → ✗ why?" · H: 6 s
 
 N057 · Only interest lowers the tax. Dividends don't.
@@ -219,7 +219,7 @@ N063 · Two and three.
 
 ## And how fast does it grow?
 
-N064 · One number we have simply believed until now, the growth. How do we know that a dividend grows? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
+N064 · One number we've simply taken as given until now, the growth. How do we know that a dividend grows? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
 > 7 C: "GROWTH from: 1 HISTORICAL · 2 ANALYST forecasts · 3 FUNDAMENTALS"
 
 N065 · The third one is the most honest. What a firm wants to grow, it must first put in. Kudla puts two of its six crore back in. A third. And earns fifteen per cent on the money that's invested in it. How fast does it grow?

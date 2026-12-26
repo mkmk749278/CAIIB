@@ -1,6 +1,6 @@
-# D29 · "Two Acres from Rangappa" · CLASS EDITION (r1, with cue sheet)
+# D29 · "Two Acres from Rangappa" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 2 r4: 8 / 8 / 9 / 9; their points mended
 - Syllabus: D24.1, D24.2 — Transfer of Property Act, 1882: sale of immovable property; mortgage, registration, redemption.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); the seller Rangappa (he); see `story_D.md` and `D_status.md`.
@@ -12,7 +12,7 @@
 
 ## Under the old tamarind
 
-N001 · Twelve lakh, says old Rangappa. He's sitting under the tamarind that stands on the border. And I've got eight, says Nagaveni.
+N001 · Twelve lakh, says old Rangappa. He's sitting under the tamarind tree that stands on the border. And I've got eight, says Nagaveni.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · They've been neighbours for forty years. They shake hands on it. Now it's yours, says he.
@@ -69,7 +69,7 @@ N016 · So under the tamarind nothing happened yet, before the law.
 
 ## What the two owe each other
 
-N017 · Rangappa knows that every July the brook runs over the lower acre. Does he have to say it?
+N017 · Rangappa knows that every July the stream floods the lower acre. Does he have to say it?
 > 4 C: "seller knows the FIELD FLOODS every July → must say it?" · H: 4 s
 
 N018 · Yes, if she can't easily see it for herself.
@@ -99,7 +99,7 @@ N025 · Also a charge on the land.
 N026 · Suppose he sells only half of his land and keeps the rest. Who keeps the original title deed covering the whole land?
 > 4 C: "seller keeps PART of the land → who keeps the DEEDS?" · H: 4 s
 
-N027 · He does. She may see them.
+N027 · He does. She may look at it whenever she needs to.
 > 4 C: "the SELLER"
 
 N028 · And if he sells it all in three pieces, to three people? Do the deeds go to the one who paid first, or to the one with the most valuable piece?
@@ -120,7 +120,7 @@ N031 · A right in it. An interest. That's the whole trick.
 N032 · So here is the mortgage in the words of section fifty-eight, clause a. Somebody transfers an interest in a specific piece of immovable property, to secure a loan.
 > 5 C: "MORTGAGE ( section 58 ( a ) ): TRANSFER of an INTEREST in SPECIFIC IMMOVABLE property to secure a LOAN or debt"
 
-N033 · Specific. She writes, I pledge you all my land wherever it is. Is that enough?
+N033 · Specific. She writes, I mortgage to you all my land, wherever it is. Is that enough?
 > 5 C: ""all my land, wherever it is" → mortgage?" · H: 4 s
 
 N034 · No. It has to be a specific one.
@@ -195,7 +195,7 @@ N054 · She has two mortgages with you, on the grove and on the shop. May she re
 N055 · Yes, unless something else was agreed.
 > 7 C: "✓ separately or together ( section 61 )"
 
-N056 · That she can take them one by one is what section sixty-one says. Earlier the lender could insist, pay both or none. This was called consolidation, and the section ended it. A wrong option in the exam says that it abolished mortgages.
+N056 · Section sixty-one gives her this right, to take them back one by one. Earlier the lender could insist, pay both or none. This was called consolidation, and the section ended it. A wrong option in the exam says that it abolished mortgages.
 > 7 C: "✗ "section 61 abolishes mortgages""
 
 N057 · Now the opposite. One mortgage, but three brothers own the land together. Is it enough for the bank if one of them pays a third and takes his third back, or must the whole debt be paid?

@@ -1,6 +1,6 @@
-# D02 · "The Aunt Who Doesn't Vote" · CLASS EDITION (r1, with cue sheet)
+# D02 · "The Aunt Who Doesn't Vote" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r6: 9 / 9 / 9 / 9 · Gemini 2 r7: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D1.3, D1.12 — Preference shares (kinds, voting, redemption, valuation, bank PNCPS); innovative hybrid instruments.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); Yazhini's aunt Rukmani, who wants to put in her savings (she); see `story_D.md` and `D_status.md`.
@@ -99,7 +99,7 @@ N024 · No.
 N025 · So a redeemable preference share is one that's issued on the condition that the company buys it back after a certain time. In four papers the right option was that sentence.
 > 5 C: "REDEEMABLE = issued on condition of being bought back after a SPECIFIED PERIOD"
 
-N026 · And from what does the firm pay it back? Not from anything. From its profits, or from money that comes in by new shares made for this. Why isn't the company allowed to simply borrow a loan to pay back preference shares?
+N026 · And from what does the firm pay it back? Not from anything. From its profits, or from a new issue of shares that's made for this. Why isn't the company allowed to simply borrow a loan to pay back preference shares?
 > 5 C: "REDEEM only from: PROFITS · proceeds of a FRESH ISSUE → why not from a loan?" · H: 7 s
 
 N027 · Because capital protects the lenders. If shares go out, something of the same kind must come in. So if it pays from profits, it locks away the same amount, in a reserve of its own, the capital redemption reserve.
@@ -168,7 +168,7 @@ N045 · Of the risk-weighted assets. One printed key had it wrong, and other opt
 N046 · One hundred fifty crore.
 > 7 B: "₹150 crore of RWA · ✗ 2% · ✗ of Tier 1"
 
-N046a · And if the bank has sold more of these shares than that? Once the minimum is full, they still count in its tier one. And if its tier two capital is below two per cent, the extra ones may fill the gap there.
+N046a · And if the bank has sold more of these shares than that? Once the minimum is full, they still count in its tier one. And if its tier two capital is below two per cent, the extra ones may count there.
 > 6 C: "ABOVE 1.5%: counts in TIER 1 once the minimum is met · may fill TIER 2 if it is below 2% of RWA"
 
 
@@ -201,7 +201,7 @@ N054 · The third. The bond must become shares, on a fixed day, nobody's asked. 
 N055 · Two cousins are left, one from the start-ups and one that's green. Somebody gives money now, and gets shares when the next big investor sets a price. No interest, no end date. In America it's called a SAFE. In India it's made as a compulsorily convertible preference share, one that must turn into shares. Why can't we simply copy the American paper in India?
 > 8 C: "SAFE: money now, shares at the NEXT ROUND · iSAFE in India = COMPULSORILY CONVERTIBLE PREFERENCE SHARE → why?" · H: 6 s
 
-N056 · Because our Companies Act doesn't know such a paper. It knows shares and loans.
+N056 · Because our Companies Act doesn't recognise such a paper. It recognises shares and loans.
 > 8 C: "Indian law knows SHARES and DEBT"
 
 N057 · One last cousin is a bond whose interest goes up if the firm misses a promise, like less smoke by twenty thirty. A sustainability-linked bond. We'll meet it again when it gets green.
@@ -210,10 +210,10 @@ N057 · One last cousin is a bond whose interest goes up if the firm misses a pr
 
 ## Sections that get mixed up
 
-N058 · Before our practice case, let us quickly group four Companies Act sections that often sit side by side in exam options. You know forty-three, what a preference share is. Section forty-seven is the one for the vote we just discussed. Fifty-five, paying back. And one's new. Section forty-five, every paper share must have a number of its own. Shares in a demat account don't need it.
+N058 · Before our practice case, let us quickly group four Companies Act sections that often sit side by side in exam options. You know forty-three, what a preference share is. Section forty-seven is the one for the vote we just discussed. Fifty-five, paying back. And one's new. Section forty-five says that every paper share must have a number of its own. Shares in a demat account don't need it.
 > 9 C: "s. 43 KINDS of capital · s. 45 NUMBER on each share ( not in demat ) · s. 47 VOTE · s. 55 ISSUE and REDEMPTION"
 
-N059 · And two for bringing out new shares. Section sixty-two, first to the present owners, in proportion. That's a rights issue. And section forty-two, only to a small chosen circle, not more than two hundred people a year. What's that one called?
+N059 · And two more sections are about issuing new shares. Section sixty-two, first to the present owners, in proportion. That's a rights issue. And section forty-two, only to a small chosen circle, not more than two hundred people a year. What's that one called?
 > 9 C: "s. 62: RIGHTS ISSUE to present holders · s. 42: chosen people, ≤ 200 a year = ?" · H: 6 s
 
 N060 · Private placement. One exam answer key described section forty-two as simply 'issue of fresh shares', which is too broad and was wrong.

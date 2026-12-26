@@ -1,6 +1,6 @@
 # A15 · "The List That Nobody Had: Returns and Records" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 9/9/9/9; r2 Gemini 1 9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 9 / 9 / 9 / 9 · Gemini 3 r3: 8 / 8 / 9 / 9 · Gemini 2 r6: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: A4.3, A4.4 — Submission of returns; preservation of records.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Tarun); see `story_A.md`. Case: Papikonda Commercial Bank, Devipatnam (Sarojini, Murali).
@@ -71,7 +71,7 @@ N016 · So the law says, at least seventy-five per cent of what you owe in India
 N017 · When is this measured? On the last day of each quarter. And then the bank has one month to report it.
 > 4 C: "On the LAST DAY of every QUARTER · return within 1 MONTH"
 
-N018 · What belongs to the assets in India? Some things may even lie abroad, if the RBI has approved them, like certain securities, or bills for our exports. And on the other side, capital and reserves don't count as a debt.
+N018 · What counts as an asset in India? Some things may even lie abroad, if the RBI has approved them, like certain securities, or bills for our exports. And on the other side, capital and reserves don't count as a debt.
 > 4 C: "Included: RBI-approved export / import bills and securities, even if held abroad · liabilities exclude capital, reserves, P&L balance"
 
 N019 · A bank owes twelve thousand crore in India, and it has eight thousand four hundred crore of assets here. Is this enough? And if not, how much is missing?
@@ -122,13 +122,13 @@ N031 · But with a fixed deposit, from when do the ten years run? Vikrant takes 
 N032 · From the end of the five years. So from two thousand sixteen.
 > 6 C: "FD: from the END of the fixed period (maturity)"
 
-N033 · And now to the question, who gets a copy? A regional rural bank belongs to the world of NABARD. So of nearly all of these papers, it sends one to NABARD as well.
+N033 · And now to the question, who gets a copy? A regional rural bank belongs to the world of NABARD. So it sends a copy of nearly all these papers to NABARD as well.
 > 6 C: "RRB: copies to NABARD too (SLR, s. 25, s. 26, s. 27)"
 
 
 ## What one bank may know about another
 
-N034 · Now the RBI's knowledge the other way round. A man wants a loan from us, and Vikrant would like to know if he owes money to other banks, too. May the RBI tell him?
+N034 · And now the other direction, from the RBI back to the banks. A man wants a loan from us, and Vikrant would like to know if he owes money to other banks, too. May the RBI tell him?
 > 7 S: a telephone on the counter
 
 N035 · Yes, it can collect this from all banks. It tells you how much he owes in total, but not to which bank. And it stays secret. If somebody talks about it, there can be six months in prison.

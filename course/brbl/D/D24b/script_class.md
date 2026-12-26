@@ -1,6 +1,6 @@
-# D24b · "Not One Single Meeting" · CLASS EDITION (r1, with cue sheet)
+# D24b · "Not One Single Meeting" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 8.5 / 9 / 9 · Gemini 2 r5: 9 / 8.5 / 9 / 9; their points mended
 - Syllabus: D22.9 to D22.12 — directors: pay, key managerial personnel, qualification shares, number of directorships, disqualification, vacation, resignation, removal, duties.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Mrs. Fernandes (she); Mr. Pinto (he); Tengina Foods Ltd; see `story_D.md` and `D_status.md`.
@@ -50,7 +50,7 @@ N009a · So the chair went by itself, without any vote. There are more ways to l
 N012 · Mr. Sadashiva counts out more. A director sits in a meeting and votes on a contract with his own brother, and says nothing about it.
 > 3 C: "hides his INTEREST in a contract, or votes on it → office VACANT"
 
-N013 · A director's sentenced to prison. From how many months on is his chair gone? Six.
+N013 · A director's sentenced to prison. If it's six months or more, his chair is gone.
 > 3 C: "6 MONTHS"
 
 N015 · He appeals against it. Is he out at once, or does he get some time?
@@ -167,7 +167,7 @@ N049 · Twenty lakh.
 N050 · And all the non-executive directors who only attend meetings, together? One per cent, if there is a managing director.
 > 7 C: "NON-EXECUTIVE directors together 1 % · 3 % if there's no managing director"
 
-N051 · Is the fee for a meeting inside that?
+N051 · Does the sitting fee for a meeting count inside that?
 > 7 C: "SITTING FEES inside these limits?" · H: 4 s
 
 N052 · No, it comes on top.
@@ -206,7 +206,7 @@ N061 · Can the board put him back on the same day to fill the casual vacancy?
 N062 · No.
 > 8 C: "✗"
 
-N063 · And there's one whom they can't remove, the director whom the Tribunal put there.
+N063 · And there's one director whom they can't remove, the one appointed by the Tribunal.
 > 8 C: "✗ can't remove: director appointed by the TRIBUNAL · by proportional vote"
 
 
@@ -218,7 +218,7 @@ N064 · And as long as he sits there, what does he owe the company? He keeps to 
 N065 · Whom does he have to think of? Only of the shareholders?
 > 9 C: "thinks only of SHAREHOLDERS?" · H: 4 s
 
-N066 · Of the workers, the town and the environment as well.
+N066 · Of the employees, the community and the environment as well.
 > 9 C: "✗ also EMPLOYEES · COMMUNITY · ENVIRONMENT"
 
 N067 · Suppose he uses his position and makes a lakh for himself. What happens?

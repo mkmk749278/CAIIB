@@ -1,0 +1,150 @@
+<title>D13 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D13 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D13/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Forty thousand + The hand of the firm + Eight things he can't do alone + A secret in the deed + The rotting fruit + The whole debt from one + If a partner does harm + The man who isn't one + Who's bought a share + Oranges in Chikkamagaluru + The quick round + The filling machine (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "The one with the moustache. The salesman describes him exactly. That's Somanna, the driver. He isn't a partner, he's never been one. But he was sitting there, says the salesman, in your office, and he said, we partners need a new filling machine. And your brother was standing next to him, and laughed. Chandrappa isn't laughing now. Who can bind the firm by a contract? Every partner? A partner without permission? Even somebody who isn't a partner? And who's got to pay in the end? Every partner is the agent of the firm. For the firm's business. Chandrappa orders five hundred bottles for the oil. He hasn't asked anybody. Is the firm bound? Yes. That's the usual way in an oil business. For this he needs no permission. And if he orders a racehorse? No. And he has to do it in the name of the firm. He signs a promissory note with only his own name. Can the bank ask the firm to pay it? No. It has to be the firm's name, or it has to be clear that he means the firm. So what do you look for next to the signature, on every paper of a firm, Priyanka? The words for and the firm's name, showing he signed on behalf of the firm. But there are eight things that no partner may do without the others, unless it's usual in the trade. They come up in the exam as, which of these doesn't fall under implied authority? Four have to do with quarrels. Hand a dispute over to an arbitrator. Give up part of a claim. Take back a suit that the firm's filed. And admit in court that the firm owes something. Two are about land. Buying it, and selling it. And one's about your own desk. He can't open an account for the firm in his own name. And one ties the firm down for years. To make it a partner in another firm. Now you. He sells oil. He sells the firm's godown. He takes a customer's money and gives a receipt. He gives up ten thousand that a customer owes. What may he do alone? Sell oil, and receive money. Mr. Sadashiva's rule for it is, whatever keeps the shop going, he may. Whatever gives something away, or ties it down, he may not. In the deed it says, nobody may borrow more than five lakh. Chandrappa takes eight from a bank that's never heard of it. Who's bound? The firm. You can't hold a secret against somebody. And if there's a copy of the deed in the bank's file? Then the bank knew it, and the firm isn't bound. And here's something for your desk. If you tell one partner something important, does it count as told to the firm? Yes, if he usually works there. Except when he's cheating the firm together with you. And if a partner admits a debt in the ordinary business, this counts as evidence against the firm. A story from the paper. Rahul's a partner in a fruit firm. Strike, no electricity, the fruit's rotting. He rents a cold store and a lorry, at a high price, without asking anybody. Was he allowed to? Yes. In an emergency, a partner may do whatever a sensible person would do to protect his own goods. And the firm pays it back to him. Now let's look at who pays when the firm defaults. Suppose the firm owes your bank nine lakh, there are three partners, and only Nagaveni has a house. How much may you ask her for? All nine. All of them together, and each one alone. And afterwards she may ask the others for their share. But that's their business, not yours. On the first of March the cousin comes in as a partner. The debt's from January. Is he liable for it? No. Only for what's done after he's come. And who has to agree that he comes in? All of them. What if a partner causes loss through carelessness or fraud? Take a firm that looks after people's houses, XYZ and Company, where one partner, Suresh, is careless with a customer's property. The other two never knew anything about it. Who pays the customer? The firm. Because he did it in the ordinary course of its business. But if Suresh hits a man with his car on Sunday, on the way to the cinema? Not the firm. A customer gives Chandrappa ten thousand for oil, and he loses it at cards. Or the money was already in the drawer, and the cousin takes it. Who's got to make it good? The firm. Both times. And then the firm goes and gets it from the one who did it. And now to the moustache. Somanna isn't a partner. But he said that he is, and Chandrappa stood next to him and laughed. The salesman believed it and gave credit. Is Somanna liable, like a partner? Yes. Whoever says that he's a partner has to pay like one. The Act calls it holding out, section twenty-eight. And if he only sits there in silence, while somebody else introduces him as a partner? Yes, then too. Does it have to be written? No. Words, or simply how you behave. What's the general name for this, when you let others believe a thing, and then can't deny it any more? Agency, estoppel, or ratification? Estoppel. And he doesn't even have to know who heard it and gave credit for it. And the firm? Its own partner stood there and played along, so the firm can't escape liability either. Now to somebody who can't say anything any more. A partner dies. The signboard still has his name on it for ten years. Does his widow have to pay for new debts? No. One printed answer said yes, if there was no notice in the paper. That's wrong. After his death there's no notice needed at all. One last topic: what if a partner transfers his share in the firm to an outsider? Suppose Chandrappa is short of money and transfers his share of the profit to a neighbour. May the neighbour now look into the books, or have his say? He gets the money. Nothing else. And if the firm's dissolved one day? Does the neighbour still get only the yearly profit, or a part of the assets as well? A part of the assets as well. And he may see the accounts from that day on. A case, five marks. In Chikkamagaluru, Teresa and two friends sell oranges as a firm. One. Teresa buys two hundred crates on credit, and hasn't asked. Is the firm bound? Yes. Two. She sells the firm's godown, in the same way. Is the firm bound? Not without the others. Three. A lorry breaks down, and she sells the load at half price, before it rots. May she? Allowed. Four. Her brother lets himself be introduced as a partner, and gets two lakh credit for the firm. Must he pay? He's liable, by holding out. Five. The firm owes six lakh. The bank goes only to Teresa. How much can it ask of her? Six lakh. Six short ones. One. Every partner's the what of the firm? Agent. Two. May he submit a dispute to arbitration alone? No. Three. A new partner and old debts? He isn't liable. Four. Money misused by a partner in the firm's hands. Who's liable? The firm. Five. Which section's holding out? Twenty-eight. Six. An unknown limit in the deed. Does it bind the bank? No. The machine's standing in the yard, and it's a good one, at least. Somanna washes the car for the third time today. Tell me the usual way, the eight things, one for all, and the man who isn't one. Every partner binds the firm, in its usual business and in its name. Not with quarrels, land, his own account or another partnership. Each one owes everything. And whoever says he's a partner pays like one. Has anybody ever taken you for the boss, or for the owner, and you kept quiet? What could it have cost you? The cousin's boy's seventeen, and he's already in the shop every day, better than his father. Take me in, he says. Chandrappa likes the idea. Priyanka doesn't. He's a minor."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

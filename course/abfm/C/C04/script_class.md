@@ -1,6 +1,6 @@
 # C04 · "What Does the Factory Itself Earn?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/8.5/8.5; r2 Gemini 1 7/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r6: 9 / 9 / 9 / 9 · Gemini 2 r7: 8 / 8 / 9 / 9; their points mended
 - Syllabus: C2.1 (first part) — Operating profit after tax (NOPAT, NOPLAT), invested capital, return on invested capital, free cash flow from the balance sheet.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -39,7 +39,7 @@ N007 · Kudla's operating profit is eight crore. That's before interest and tax.
 N008 · Six crore. This is the net operating profit after tax. In short, NOPAT.
 > 2 B: "NOPAT = EBIT × ( 1 − TAX RATE ) = 8 × 0.75 = ₹6 crore"
 
-N009 · The formula itself was asked seven times. Before interest or after it, which profit does one start with?
+N009 · The formula itself was asked seven times. Before interest or after interest, which profit do you start with?
 > 2 C: "NOPAT starts with → EBIT or net income?" · H: 5 s
 
 N010 · Before interest. Operating profit, times one minus the tax rate.
@@ -60,7 +60,7 @@ N014 · One hundred five lakh.
 
 ## When the tax bill doesn't fit
 
-N015 · In real accounts the tax rarely fits so nicely. A firm that also earns rent or interest from investments pays tax on that as well. Then one must clean up the tax. This is called adjusted taxes. And the profit gets an L more in its name, for less. Net operating profit less adjusted taxes, NOPLAT.
+N015 · In real accounts the tax rarely fits so nicely. A firm that also earns rent or interest from investments pays tax on that as well. Then one must clean up the tax. This is called adjusted taxes. And the profit gets an extra L in its name, for less. Net operating profit less adjusted taxes, NOPLAT.
 > 3 C: "NOPLAT = net operating profit less ADJUSTED TAXES"
 
 N016 · Let's clean one up. Profit before tax ninety crore. Before that, fifteen crore of interest was already taken off. And twenty-five came in from securities, that have nothing to do with the business. What's the operating profit?
@@ -105,7 +105,7 @@ N027 · Add. Fifty-eight.
 N028 · Now come back to Kudla Foods, where six crore of NOPAT is earned. Is that a lot? If somebody earns six crore with a tea stall, it's a wonder. With an airport it's a disaster. So one has to know how much money is stuck in it.
 > 4 C: "₹6 crore: good or poor? → on how much CAPITAL?"
 
-N029 · Look at those who gave the money. Lenders ten, owners thirty-two. But two of it lie in the bank and don't work. How much works?
+N029 · Look at those who gave the money. Lenders ten, owners thirty-two. But two crore of it lie in the bank and do nothing. How much works?
 > 4 C: "FINANCING side: debt 10 + equity 32 − cash 2 = ?" · H: 6 s
 
 N030 · Forty crore. The invested capital.
@@ -117,7 +117,7 @@ N031 · Now look from the other side of the balance sheet, from the assets. All 
 N032 · Also forty.
 > 4 B: "40 ✓"
 
-N033 · And a loan from the bank for three months, does one take this off like the suppliers?
+N033 · And a loan from the bank for three months? Do you take that off, like the money for the suppliers?
 > 4 C: "SHORT-TERM BANK LOAN → take it off?" · H: 6 s
 
 N034 · No. It costs interest. So it's capital like any other.
@@ -138,7 +138,7 @@ N037 · We've calculated with twelve per cent for what the money costs. So is th
 N038 · More. Each rupee stuck in it brings three paise more than it costs.
 > 5 C: "ROIC > COST OF CAPITAL → value is CREATED"
 
-N039 · Now with numbers as they come. Operating profit two lakh, tax thirty per cent. Debt three lakh, equity five, cash one. The return on invested capital?
+N039 · Now a sum as it stands in the paper. Operating profit two lakh, tax thirty per cent. Debt three lakh, equity five, cash one. The return on invested capital?
 > 5 C: "EBIT 2 · tax 30% · debt 3 · equity 5 · cash 1 (₹ lakh) → ROIC?" · H: 18 s
 
 N040 · One lakh forty from seven. Twenty per cent.
@@ -162,7 +162,7 @@ N044 · Usually the opening capital. Because with that the profit was earned.
 N045 · Now we have Kudla's six crore of NOPAT, but only four crore of cash. So where are the two crore that Akash is missing? He looks at Rohini. She points through the window. There stands the new roaster, still in its plastic.
 > 6 S: a new machine wrapped in plastic
 
-N046 · It cost three crore. In the same year the old machines lost two crore in value, that's the depreciation. And one crore more of cashews lie in the store. What's new, less what's worn out, plus the extra stock. How much is the net investment?
+N046 · It cost three crore. In the same year the old machines lost two crore in value, that's the depreciation. And there's one crore more of cashews in the store than a year ago. What's new, less what's worn out, plus the extra stock. How much is the net investment?
 > 6 C: "New machine 3 − depreciation 2 + extra stock 1 = ?" · H: 9 s
 
 N047 · Two crore more are stuck in the firm than a year ago. This is the net investment.
