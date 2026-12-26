@@ -1,6 +1,6 @@
 # B06 · "Two Bars Under One Stone: Combined Leverage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/8/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 9 / 9 / 9.5 / 9 · Gemini 5 r4: 8.5 / 8 / 9.5 / 9; their points mended
 - Syllabus: B2.5 — Combined (total) leverage; the three leverages together.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya), Tejas of Mandovi Bank, and the man from Hubballi (Nagaraja); see `story_B.md`. Case: Amrutheshwara Textiles, Tarikere (Kumari, Joel).
@@ -68,7 +68,7 @@ N016 · Contribution thirty, E-B-I-T fifteen, E-B-T ten. So two, one and a half,
 N017 · And now the sales rise by eight per cent. What does the E-P-S do?
 > 3 C: "DCL 3 · sales +8% → EPS?" · H: 7 s
 
-N018 · It rises by twenty-four.
+N018 · It rises by twenty-four per cent.
 > 3 B: "3 × 8% = 24%"
 
 
@@ -95,7 +95,7 @@ N024 · Twenty by ten, two. Fifty by twenty, two and a half. Fifty by ten, five.
 N025 · And a third one hides the E-B-I-T. Contribution twelve lakh, operating leverage three, interest one lakh. The combined leverage?
 > 4 C: "Contribution ₹12 L · DOL 3 · interest ₹1 L → DCL?" · H: 18 s
 
-N026 · Twelve by three, so E-B-I-T is four. Minus one is three. Twelve by three, four.
+N026 · Divide contribution twelve by operating leverage three, so E-B-I-T is four. Minus one lakh interest gives E-B-T of three. Then contribution twelve divided by E-B-T three gives four.
 > 4 B: "EBIT = 12 ÷ 3 = 4 · EBT = 4 − 1 = 3 · DCL = 12 ÷ 3 = 4"
 
 N027 · And the uncle with his preference shares? You divide his dividend by one minus the tax rate, and take it off the E-B-I-T together with the interest, just as last time.
@@ -104,7 +104,7 @@ N027 · And the uncle with his preference shares? You divide his dividend by one
 N028 · Contribution forty lakh, fixed costs twenty, interest five, preference dividend three point seven five, tax twenty-five per cent. What's the combined leverage?
 > 4 C: "C 40 · F 20 · I 5 · PD 3.75 · t 25% (₹ lakh) → DCL?" · H: 28 s
 
-N029 · Three point seven five becomes five. Twenty, minus five, minus five, is ten. Forty by ten. Four.
+N029 · Divide three point seven five by zero point seven five, which gives five. E-B-I-T is twenty; minus five for interest and five for preference dividend leaves ten. Forty divided by ten is four.
 > 4 B: "3.75 ÷ 0.75 = 5 · 20 − 5 − 5 = 10 · 40 ÷ 10 = 4"
 
 
@@ -116,7 +116,7 @@ N030 · Now there are four possibilities. Both long, both short, or one of each.
 N031 · Both long, that was Nagaraja. High fixed costs and a lot of debt. In a good year a big car, in a bad one the bus. Never recommend that.
 > 5 C: "HIGH DOL + HIGH DFL: very RISKY"
 
-N032 · A long first bar and a short second one. A steel works or an airline can't do without its large machines. So it should borrow little. That is careful.
+N032 · A long first bar and a short second one. A steel works or an airline can't do without its large machines. So it should keep its borrowing low. That is the cautious approach.
 > 5 C: "HIGH DOL + LOW DFL: balanced, CAUTIOUS (steel, airlines)"
 
 N033 · A short first bar and a long second one. Hardly any fixed costs, so the business is calm. Then it can bear a loan and use the tax benefit. The books call this the best combination.
@@ -161,7 +161,7 @@ N044 · Profitability.
 N045 · One more. A firm has two long bars. With what do you measure its total risk?
 > 6 C: "Total risk = ? · minimum return for a venture capitalist = ?" · H: 5 s
 
-N046 · The combined leverage. The same old paper asked for one more word. The lowest return that a venture capitalist demands is the hurdle rate. Like the hurdle on a running track, whoever comes below it doesn't get across.
+N046 · The combined leverage. Before we do the case study, note one quick bonus term from the same past paper: the lowest return that a venture capitalist demands is called the hurdle rate. Like the hurdle on a running track, whoever comes below it doesn't get across.
 > 6 C: "DCL · HURDLE RATE = minimum acceptable IRR"
 
 

@@ -32,7 +32,7 @@ N005 · Now a fortnight is simply half a month. From the first to the fifteenth.
 N006 · And with it, all the old Fridays disappeared from the Act. If an option says last Friday or alternate Friday, it is from an old book.
 > 2 C: "✗ 'last Friday', 'alternate Friday' → 'last day'"
 
-N007 · To change over, there were three days left which belonged to no fortnight. For these three days, banks had to keep the full cash reserve, calculated on the end of November.
+N007 · During the changeover in December twenty twenty-five, three extra days fell outside any fortnight. For these three days, banks had to keep the full cash reserve, calculated on the end of November.
 > 2 C: "Changeover, 13 to 15 December 2025: at least 100% of the required CRR, on the NDTL of 28 November 2025"
 
 N008 · So the reserve return has become simpler too. There is only one Form A now. It goes through the RBI's portal, and two people sign it digitally.
@@ -53,7 +53,7 @@ N011 · And the second is only for small banks which are not in the RBI's schedu
 N012 · If this small bank holds too little cash reserve, it pays penal interest. Three per cent above the Bank Rate for the first day. And for every day after that, five.
 > 3 C: "Shortfall: BANK RATE + 3% for the day · + 5% for each next day"
 
-N013 · And if a scheduled bank forgets its return? That is a hundred rupees for each day. It is a small sum, and an old one. And when the RBI asks for a penalty under this rule, the bank has fourteen days to pay it.
+N013 · And what if a scheduled bank is late with its cash reserve return? That is a hundred rupees for each day. It is a small sum, and an old one. And when the RBI asks for a penalty under this rule, the bank has fourteen days to pay it.
 > 3 C: "Scheduled bank, s. 42: return not sent: ₹100 a DAY · payable within 14 DAYS of the notice"
 
 N014 · From all these returns, the RBI combines the figures across the country and publishes the total once a fortnight.
@@ -62,7 +62,7 @@ N014 · From all these returns, the RBI combines the figures across the country 
 
 ## Seventy-five out of a hundred
 
-N015 · The next question is, where is the money of our people? Suppose a bank collects deposits in India and puts everything into flats in London. If something goes wrong, what can be seized here?
+N015 · Next on the calendar is the rule on keeping Indian depositors' money in India. Suppose a bank collects deposits in India and puts everything into flats in London. If something goes wrong, what can be seized here?
 > 4 S: a map, and one flat far away
 
 N016 · So the law says, at least seventy-five per cent of what you owe in India must also be in India. It is section twenty-five.
@@ -134,7 +134,7 @@ N034 · The phone rings. A man wants a loan from us, and Vikrant would like to k
 N035 · Yes, it can collect this from all banks. It tells you how much he owes in total, but not to which bank. And it stays secret. If somebody talks about it, there can be six months in prison.
 > 7 C: "RBI ACT, ss. 45A to 45E: CREDIT INFORMATION: totals only, the lending bank is NOT named · secret · up to 6 months' jail or ₹1,000"
 
-N036 · And not only the banks send in papers. The RBI itself must send in its accounts too. Every week it shows its accounts to the Government. And its yearly accounts within two months.
+N036 · It is not only commercial banks that must submit returns. The RBI itself must send in its accounts too. Every week it shows its accounts to the Government. And its yearly accounts within two months.
 > 7 C: "RBI → Central Government: WEEKLY account · annual accounts within 2 MONTHS (s. 53)"
 
 
@@ -155,7 +155,7 @@ N040 · And the smaller ones, for five. Who got which cheque book, who opened th
 N041 · It is counted back from the current calendar year. So eight full years before this one.
 > 8 C: "Counted: the 8 (or 5) years immediately before the current calendar year"
 
-N042 · And beside it there is a second law, the one against money laundering. It has a five too. The papers on a payment, five years from the payment. And the papers on who the customer is, five years after his account is closed.
+N042 · And beside it there is a second law, the one against money laundering. It also has a five-year rule. The papers on a payment, five years from the payment. And the papers on who the customer is, five years after his account is closed.
 > 8 C: "PMLA, s. 12: transactions: 5 YEARS from the transaction · identity papers: 5 YEARS after the relationship ends"
 
 N043 · Until two thousand thirteen that was ten years. So ten is an old answer.
@@ -180,7 +180,7 @@ N048 · On one Tuesday and one Wednesday the cash reserve was too low. The Bank 
 > 9 C: "Reserve short on Tuesday and Wednesday · Bank Rate 6.25% · Murali: old accounts → 31 March"
 
 N049 · Question one. What penalty rate is due for Tuesday, and what for Wednesday?
-> 9 C: "1. Penal rate: Tuesday? Wednesday?" · H: 9 s
+> 9 C: "1. Penal rate: Tuesday? Wednesday?" · H: 12 s
 
 N050 · Nine and a quarter per cent. And then eleven and a quarter.
 > 9 C: "6.25 + 3 = 9.25% · 6.25 + 5 = 11.25%"

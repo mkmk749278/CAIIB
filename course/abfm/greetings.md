@@ -97,3 +97,5 @@
 | D17 | Kabir's screen shows one single word. Memory. Then it goes dark. He's… | You need a hundred cellars that work together. | Alleppey Coir Mats (Dinesh, Annamma) |
 | D23 | We're a company without a product, says the mail. No factory, no… | Five left, then. | Surat Grid Cells (Bhavin, Nidhi) |
 | D03 | I don't want any shares today, says the voice on the telephone.… | A loan, it says there, that wakes up one day and is a share. | Udumalai Windmill Parts Limited (Kalpana, Yasin) |
+| D13 | How does the camera learn? Charulata is long gone, and the question's… | Now it gets difficult, she says. | Gadag Grain Vision (Pranesh, Shaila) |
+| D13b | Yazhini has unscrewed the back. Everybody bends over it. There's a small… | And next week it's going to walk. | Haveri Spice Eye, network 3–6–2 = 38 |

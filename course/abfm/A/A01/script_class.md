@@ -1,6 +1,6 @@
-# A01 · "Two Chairs and Forty Branches: What Management Is, the Functions, and Why It Matters" · CLASS EDITION (r1, with cue sheet)
+# A01 · "Two Chairs and Forty Branches: What Management Is, the Functions, and Why It Matters" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8.5/8; r2 Gemini 1 7/7/8/8; r3 Gemini 1 8/8/9/8 · a lock needs two different Geminis at 8+; c3 was locked (24 Dec 2026) · from Gemini r1, heavy lines mended by Claude · three fresh blind listens: 7 / 7, 7 / 7, then 8 / 8 / exam 9 (r3), its last points fixed · 10 of 10 past questions and 38 of 38 facts placed · year-end check: s. 197, BR Act s. 35B
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r3: 8 / 8 / 9 / 8 · Gemini 1 r4: 9 / 8 / 9 / 9 · Gemini 5 r5: 8.5 / 8 / 9.5 / 8.5; their points mended
 - Syllabus: A1.1, A1.2, A1.3, A1.4 — what management is, the process, the functions, why it matters.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Sharavathi Commercial Bank, Hassan (Devayani, Sridhar, Afsana).
@@ -94,7 +94,7 @@ N020 · Ketan shakes his head. I have worked under three regional heads using th
 
 > 1 C: "Same manual, three different offices"
 
-N021 · That tells us what kind of subject management is. First, it is an art, because every manager applies theoretical knowledge in a skilful, personalised way using practice and creativity.
+N021 · That tells us what kind of subject management is. First, it is an art, because every manager uses knowledge in their own personal style, sharpened by practice and creativity.
 
 > 1 C: "Art: personalised skill, practice and creativity"
 
@@ -268,7 +268,7 @@ N059 · Ranjani points out three sets of objectives that every organisation must
 
 > 1 C: "1. Organisational: Survival → Profit → Growth"
 
-N060 · Second, personal objectives, those of the employees: fair salaries, recognition, and career growth for employees. If a bank ignores what its staff need while chasing branch targets, team spirit and commitment quickly erode.
+N060 · Second, personal objectives, which belong to the staff: fair salaries, recognition, and career growth. If a bank ignores what its staff need while chasing branch targets, morale drops and people stop giving their best.
 
 > 1 C: "2. Personal: salaries, recognition, growth (aligned with org goals)"
 
@@ -282,7 +282,7 @@ N062 · So why does management matter? It pulls many people towards one goal. It
 
 ## When the Board sets the boss's pay: statutory caps
 
-N063 · So good managers matter, and good managers cost money. That brings the last topic of this unit, one that the exam asks as a sum: how much may a company pay the people at the very top? Mandovi Bank's Board is fixing the Managing Director's pay for the year. Harsha grins. Nice work, he says, if you can write your own cheque.
+N063 · So good managers matter, and good managers cost money. That brings us to a sharp shift into company law for the last topic of this unit, one the exam asks as a sum: how much may a company pay the people at the very top? Mandovi Bank's Board is fixing the Managing Director's pay for the year. Harsha grins. Nice work, he says, if you can write your own cheque.
 
 > 1 C: "Board reviewing MD's pay · Can a board pay whatever it wants?" · H: 3 s
 

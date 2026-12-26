@@ -1,6 +1,6 @@
 # B08 · "Who Told You Eight Crore? Forecasts and Budgets" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/8/8.5/8.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8.5 / 8 / 8.5 (r1); every point fixed
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8.5 / 9 / 9 / 9 · Gemini 5 r4: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: B3.3, B3.4 — Forecasting and regulating capital requirements, short, medium and long term; styles of budgeting. (B08b: operating budgets, cash forecast, project cost.)
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Lakkavalli Cartons, Lakkavalli (Nirmala, Zubair).
@@ -27,7 +27,7 @@ N003 · And if you put next year's figures into a balance sheet and a profit and
 N004 · For how far ahead does one look? Up to one year, that's short. One to five years, medium. More than five, long.
 > 2 C: "SHORT: up to 1 year · MEDIUM: 1 to 5 years · LONG: more than 5 years"
 
-N005 · What can a short-term forecast do that the others can't? It is the most accurate. You see early when the cash gets low, and you can go to the bank before it burns.
+N005 · What can a short-term forecast do that the others can't? It is the most accurate. You see early when cash is running low, and you can approach the bank before a crisis hits.
 > 2 C: "SHORT TERM: most ACCURATE · sees a cash gap EARLY · better control of stock · credit line in time"
 
 N006 · The medium-term forecast was asked too. Its advantage? Machines and loan instalments run over some years, so you can lay them side by side. And it is still fairly reliable.
@@ -111,10 +111,10 @@ N028 · More pumps, more steel in the store, more dealers who pay later. Of sixt
 N029 · A part of it her suppliers carry, for she pays them later. Ten paise per rupee.
 > 5 B: "Suppliers' credit: 6 ÷ 60 = 0.10 · 0.10 × 8 = ₹0.8 crore"
 
-N030 · And a part she earns herself. Ten per cent of the new sales, six point eight. She keeps half of it, three point four.
+N030 · And a part she earns herself. Ten per cent of the new sales of sixty-eight crore, which is six point eight crore. She keeps half of it, three point four.
 > 5 B: "Profit kept: 68 × 10% × 50% = ₹3.4 crore"
 
-N031 · Now with eight crore more of sales. Times seventy-five paise is six. Times ten paise is zero point eight. So six, minus zero point eight, minus three point four. One point eight crore is missing. Additional funds needed, A-F-N.
+N031 · Now take the eight crore rise in sales. Multiply by seventy-five paise for six crore of new assets, and by ten paise for zero point eight crore of supplier credit. So six, minus zero point eight, minus three point four. One point eight crore is missing. Additional funds needed, A-F-N.
 > 5 B: "ADDITIONAL FUNDS NEEDED (AFN) = 6.0 − 0.8 − 3.4 = ₹1.8 crore"
 
 N032 · Two traps. The profit is taken from the new sales, not from the old ones. And a bank loan doesn't belong to the suppliers' credit, for it doesn't grow by itself.
@@ -147,17 +147,17 @@ N039 · And how do you begin each year? Most take last year, and put five per ce
 N040 · Or you begin at zero. Each department must explain each rupee as if there had never been a last year. Zero-based budgeting.
 > 6 C: "ZERO-BASED BUDGETING (ZBB): every rupee justified from ZERO"
 
-N041 · And in the middle of the year, eleven hundred pumps are made instead of a thousand. Of course more steel is used. If you compare that with the old budget, it looks like waste.
+N041 · And in the middle of the year, eleven hundred pumps are made instead of a thousand. Of course more steel is used. If you compare that with the fixed budget, it looks like waste.
 > 6 C: "STATIC budget: one level of activity"
 
-N042 · So one adapts the budget to what was really made. The flexible budget. Only then can you see who really wasted something.
+N042 · So we work the budget out again for the eleven hundred pumps that were really made. That's the flexible budget. Only then can you see who really wasted something.
 > 6 C: "FLEXIBLE budget: variable costs adjusted to ACTUAL volume"
 
-N043 · Each department must justify every rupee again, as if there'd never been a last year. Which budget?
-> 6 C: "Justify everything from nought → ?" · H: 5 s
+N043 · Now three budgets. Last year plus five per cent. Worked out again for the pumps that were really made. And every rupee explained from nothing. Which is which?
+> 6 C: "last year + 5% = ? · reworked for ACTUAL output = ? · from nought = ?" · H: 9 s
 
-N044 · Zero-based.
-> 6 C: "ZBB"
+N044 · Incremental, flexible, zero-based.
+> 6 C: "INCREMENTAL · FLEXIBLE · ZERO-BASED"
 
 
 ## Case: Lakkavalli Cartons
@@ -174,7 +174,7 @@ N047 · Question one. The simple moving average?
 N048 · A hundred and twenty thousand.
 > 7 B: "360 ÷ 3 = 120"
 
-N049 · Question two. With weights, five tenths for the newest, three, and two?
+N049 · Question two. With weights of zero point five for the newest month, zero point three for the middle, and zero point two for the oldest?
 > 7 C: "2. WMA (0.5 · 0.3 · 0.2)?" · H: 18 s
 
 N050 · Seventy-five, thirty-six, eighteen. One hundred and twenty-nine thousand.

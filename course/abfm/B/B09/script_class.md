@@ -1,6 +1,6 @@
 # B09 · "When Do I Get My Money Back? Payback, ARR and ROI" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 3 r3: 8 / 9 / 9 / 9 · Gemini 5 r4: 8 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: B3.9 — Investment appraisal techniques: time value of money, payback, discounted payback, accounting rate of return, return on investment. (B09b: NPV, profitability index. B09c: IRR, MIRR.)
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Nandidurga Grapes, Chikkaballapur (Nagaveni, Tabrez).
@@ -21,7 +21,7 @@ N002 · You see, says Dattatreya. You didn't have to do any sums for that. Every
 N003 · And there are other questions which one asks before buying a machine. When do I get my money back? How much profit does it make? Today's methods answer these. More than seventy old questions came from this one hour.
 > 1 C: "TIME VALUE OF MONEY · PAYBACK · ARR · ROI"
 
-N004 · You remember the row of the pumps. Ten crore out, four times three back, and in the last year four.
+N004 · You remember the row of the pumps. Ten crore out, three crore back in each of the first four years, and four crore in the last year.
 > 1 B: "−10 | +3 | +3 | +3 | +3 | +4 (₹ crore)"
 
 
@@ -93,7 +93,7 @@ N023 · Whoever divides by the profit gets more than thirteen years. First alway
 N024 · The rule is simple. The shorter, the better. And many firms set a limit, for example seven years. Whatever takes longer is out.
 > 4 C: "Rule: SHORTER payback preferred · accept if payback ≤ the limit"
 
-N025 · It shows how quickly the money is free again. So it's good for the liquidity, and for the fear that something changes.
+N025 · It shows how quickly the money is free again. So it's good for judging liquidity, and when you're worried about sudden risk or change.
 > 4 C: "✓ simple · ✓ early recovery, liquidity"
 
 N026 · But it is blind in two eyes. It counts a rupee of the fourth year like one of the first. And what comes after the payback, it doesn't see at all.
@@ -126,7 +126,7 @@ N033 · Tejas says, my office doesn't look at the cash box, but at the profit an
 N034 · Here you do take the profit. Don't put the depreciation back in. It is the only method of the whole family that works with profit.
 > 5 C: "ARR uses PAT, not cash flow: do NOT add back depreciation"
 
-N035 · The pumps bring one point two crore profit a year. And the machine costs nine and a half. Twelve point six per cent. That's the first way, on the initial investment.
+N035 · The pumps bring one point two crore profit a year. And the machine itself costs nine and a half crore, excluding working capital. Twelve point six per cent. That's the first way, on the initial investment.
 > 5 B: "1. INITIAL investment basis: 1.20 ÷ 9.50 = 12.6%"
 
 N036 · But the money isn't stuck in it for five years in full. It becomes less each year. On average, half of the beginning and the end together. And add the working capital, for that stays in the whole time.
@@ -141,7 +141,7 @@ N038 · The same machine, and suddenly nearly twice as good. So read in the ques
 N039 · Now you. Cost twenty lakh, salvage four, working capital three. Average profit three lakh. Both ways. What's the average return, both ways?
 > 5 C: "Cost 20 · salvage 4 · working capital 3 · PAT 3 (₹ lakh) → ARR on initial cost? on average?" · H: 24 s
 
-N040 · Three by twenty, fifteen per cent. The average is fifteen, so twenty per cent.
+N040 · On initial investment, three divided by twenty is fifteen per cent. Average investment is twelve plus three, which is fifteen lakh, so three divided by fifteen gives twenty per cent.
 > 5 B: "3 ÷ 20 = 15% · (20 + 4) ÷ 2 + 3 = 15 · 3 ÷ 15 = 20%"
 
 N041 · The third way was the subject of a case that came thirty-one times. The annual basis. For each year, the profit of this year by the book value at its beginning.
@@ -189,7 +189,7 @@ N053 · A company called DuPont took the return apart into two pieces. How much 
 N054 · Varada, six crore profit on sixty, ten per cent. Sixty crore sales with fifty crore capital, one point two times. Together twelve per cent.
 > 6 B: "6 ÷ 60 = 10% · 60 ÷ 50 = 1.2 · 10% × 1.2 = 12%"
 
-N055 · And if you take the profit before interest and tax instead, that is the return on capital employed. Eight by fifty, sixteen.
+N055 · And if you take the profit before interest and tax instead, that is the return on capital employed. Eight divided by fifty gives sixteen per cent.
 > 6 B: "ROCE = EBIT ÷ CAPITAL EMPLOYED = 8 ÷ 50 = 16%"
 
 N056 · And one from the paper, with quite small steps. A thousand pieces at fifty rupees, thirty rupees variable costs each, eight thousand fixed. Sixty thousand invested. What is the return?
@@ -226,7 +226,7 @@ N065 · Ten per cent, and twenty.
 > 7 B: "4 ÷ 40 = 10% · 4 ÷ (40 ÷ 2) = 20%"
 
 N066 · Question four. What are the sixteen lakh of the third year worth today, with a factor of zero point seven five one?
-> 7 C: "4. ₹16 L × 0.751 = ?" · H: 9 s
+> 7 C: "4. ₹16 L × 0.751 = ?" · H: 13 s
 
 N067 · A little over twelve lakh.
 > 7 B: "₹12.02 L"

@@ -1,6 +1,6 @@
 # B03 · "By the Fifteenth: What to Keep and What to Send" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/8.5/8.5/9; r2 Gemini 1 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: B1.7, B1.8, B1.9, B1.10 — PMLA: records of transactions, information to be recorded, maintenance, reporting to FIU-IND.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Saligrama Commercial Bank, Kota (Susheela, Aslam).
@@ -26,7 +26,7 @@ N003 · From these slips, more than forty old questions were made, all with the 
 N004 · The rule for it is rule three of the money laundering rules. The first number is ten lakh. Cash of more than ten lakh rupees, in or out, or the same in foreign money.
 > 2 C: "RULE 3 · CASH transactions of MORE THAN ₹10 LAKH (or equivalent in foreign currency)"
 
-N005 · More than. The jeweller from the main street paid in ten lakh exactly. To the pile, or away?
+N005 · More than. The jeweller from the main street deposited ten lakh rupees in cash, exactly. To the pile, or away?
 > 2 C: "Exactly ₹10,00,000 cash → report?" · H: 6 s
 
 N006 · Away. Ten lakh and one rupee would count.
@@ -74,7 +74,7 @@ N016 · Cash ten, border five. This is the pair that the exam likes to mix up.
 
 ## Pile five: houses
 
-N017 · And the registrar's office reports too, when somebody buys or sells a house. From fifty lakh on. And here it says fifty lakh or more. So fifty exactly already counts.
+N017 · And the registrar's office reports too, when somebody buys or sells immovable property like a house or land, for fifty lakh rupees or more. And here it says fifty lakh or more. So fifty exactly already counts.
 > 6 C: "IMMOVABLE PROPERTY registered by the entity: ₹50 LAKH OR MORE"
 
 N018 · With houses, exactly counts as well. With cash it doesn't.
@@ -104,7 +104,7 @@ N023 · Cash. Non-profit. False notes. Border. Houses. Suspicion.
 N024 · One of the slips only says, cash, big amount. Leelavathi holds it up. Could you find out from this in four years what happened?
 > 8 S: a careless slip held against the light
 
-N025 · Rule four wants so many details that anybody could put the transaction together again later. What was it? How much, and in which currency? On which day? And who were the two sides?
+N025 · Rule four requires enough details for anyone to reconstruct the transaction later. What was it? How much, and in which currency? On which day? And who were the two sides?
 > 8 C: "RULE 4: NATURE · AMOUNT and CURRENCY · DATE · PARTIES"
 
 N026 · And it is kept on paper or in the computer, the way the regulator says.
@@ -122,7 +122,7 @@ N028 · But the exam has become sharper. Five years from when? There are two clo
 N029 · For a transaction, the clock starts on the day of the transaction. At home or abroad, cash or suspicious, it's all the same.
 > 9 C: "TRANSACTION records: 5 years from the DATE OF THE TRANSACTION (domestic and foreign)"
 
-N030 · For the papers that say who somebody is, for his account file and his letters, it only starts when he has gone. When the account is closed, or the relationship is over, whichever is later.
+N030 · For identity records, account files and business correspondence, the five-year clock starts only after the customer leaves the bank. When the account is closed, or the relationship is over, whichever is later.
 > 9 C: "IDENTITY records, account files, correspondence: 5 years AFTER the relationship ENDS or the account is CLOSED, whichever is LATER"
 
 N031 · A customer opened his account in twenty fifteen. A transaction in March twenty twenty-two. He closed the account in June twenty twenty-seven. Until when do you keep the slip? And until when the copy of his passport?
@@ -191,7 +191,7 @@ N049 · The last one. An account isn't restricted only because of a report.
 
 ## If somebody comes and fetches the papers
 
-N050 · Sometimes an officer of the Enforcement Directorate summons the bank and wants to see records. That's section fifty of the Money Laundering Act. It counts like a court proceeding. So nobody may lie there.
+N050 · Aside from routine FIU reports, sometimes an officer of the Enforcement Directorate summons the bank to produce records. That's section fifty of the Money Laundering Act. It counts like a court proceeding. So nobody may lie there.
 > 12 C: "s. 50: SUMMONS, evidence · deemed a JUDICIAL PROCEEDING"
 
 N051 · He may also keep the papers. But he must write down why. And after three months he needs the approval of the joint director.
@@ -240,7 +240,7 @@ N063 · The table is nearly empty. Six quick questions.
 > 14 S: six slips left on a table
 
 N064 · One. How long are transaction records kept?
-> 14 C: "Q1. Transaction records?" · H: 4 s
+> 14 C: "Q1. Transaction records?" · H: 5 s
 
 N065 · Five years from the transaction.
 > 14 C: "5 years from the date of transaction"
@@ -270,7 +270,7 @@ N073 · The fifteenth of the next month.
 > 14 C: "15th of the next month"
 
 N074 · Six. The lowest amount for a suspicious transaction?
-> 14 C: "Q6. STR minimum amount?" · H: 4 s
+> 14 C: "Q6. STR minimum amount?" · H: 5 s
 
 N075 · There isn't any.
 > 14 C: "NONE"

@@ -1,6 +1,6 @@
 # A12 · "Four Empty Chairs: What Staffing Really Is" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8/8/8; r2 Gemini 1 8.5/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener r2 clarity 8.5, flow 9, exam 9; every point fixed
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8.5 / 9 / 9 / 9 · Gemini 1 r3: 8 / 8.5 / 9 / 8.5 · Gemini 3 r4: 8 / 8 / 8.5 / 8.5; their points mended
 - Syllabus: A4.1 to A4.6 — Staffing: functions, objectives, nature, facets, significance, system approach.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan); see `story_A.md`. Case: Markandeya Commercial Bank, Khanapur (Vidya, Sameer).
@@ -29,16 +29,16 @@ N004 · In the shortest words, staffing means, you put people on the jobs, and y
 N005 · So it goes much further than hiring. You find them, you teach them, and you pay them. You tell them how they are doing. You help them up, and one day you say goodbye properly. The whole way, from the first letter to the last day.
 > 2 C: "Whole EMPLOYEE LIFE CYCLE: attract, hire, onboard, develop, promote, retire, exit"
 
-N006 · And whose work is that? The people from personnel, says everybody. That is the trap which they love most here. No, it is the work of every manager. Ranjani needs a cashier, and she knows best what kind. The personnel department helps her with rules and advice.
+N006 · And whose work is that? The people from personnel, says everybody. That is the exam trap they love most in this chapter. No, it is the work of every manager. Ranjani needs a cashier, and she knows best what kind. The personnel department helps her with rules and advice.
 > 2 C: "✗ 'only the HR department' · ✓ EVERY manager at every level (PERVASIVE): LINE function + HR specialists advise (STAFF function)"
 
 N007 · And the second trap. In a new company, you do it at the beginning, and then you are finished? Somebody marries, somebody retires, a new branch opens. It never ends.
 > 2 C: "✗ one-time task · ✓ CONTINUOUS: people leave, retire, are promoted, new jobs come"
 
-N008 · Where does it stand in the row of functions? You need planning first, and then organising, the boxes on the chart. Only after that do you know whom you are looking for. So staffing comes third. And then you must lead the people, that is directing, and see whether it works, that is controlling.
+N008 · Where does staffing stand in the order of management functions? You need planning first, and then organising, the boxes on the chart. Only after that do you know whom you are looking for. So staffing comes third. And then you must lead the people, that is directing, and see whether it works, that is controlling.
 > 2 C: "PLANNING → ORGANISING → STAFFING → DIRECTING → CONTROLLING"
 
-N009 · It is about people, and not about machines. A machine is not offended. And it always looks ahead, to the people whom you will need in three years.
+N009 · Staffing is about people, and not about machines. You can't offend a machine. And staffing always looks ahead, to the people whom you will need in three years.
 > 2 C: "Nature: PEOPLE-CENTRED · pervasive · continuous · future-oriented …"
 
 N010 · And you cannot simply copy it from another town. It depends on how many people look for work there, on the law, on the technology and on your own good name. And you draw on several fields for it, like how people think and what labour law says.
@@ -95,7 +95,7 @@ N024 · The scooter is specification. The cheques are description.
 
 ## The way through the door
 
-N025 · Now the order. They ask for it often, sometimes with three steps, sometimes with six. If you see it once in front of you, you need not learn it.
+N025 · Now the order. They ask for it often, sometimes with three steps, sometimes with six. Once you follow the logic of how a new employee joins, you will remember the order without mugging it up.
 > 5 B: six empty steps, one under the other
 
 N026 · At the beginning there is always the plan, how many and what kind. Then you call people, so that many come. This is recruitment. Out of the many, you choose a few. That is selection.
@@ -117,7 +117,7 @@ N031 · Is compensation only the salary? No, it is everything. The direct part, 
 > 5 C: "COMPENSATION = DIRECT (wages, salary, bonus, incentives) + INDIRECT (insurance, paid leave)"
 
 N032 · Six cards have fallen on the floor. Training, selection, planning, orientation, recruitment, placement. Put them in order.
-> 5 C: "Order? training · selection · planning · induction · recruitment · placement" · H: 15 s
+> 5 C: "Order? training · selection · planning · induction · recruitment · placement" · H: 20 s
 
 N033 · First planning. Then recruitment, you call them, and selection, you choose. Then placement and orientation, the chair and the walk. And training at the end.
 > 5 C: "Planning → recruitment → selection → placement → induction → training"
@@ -170,7 +170,7 @@ N046 · And with training you save things too. Less paper in the bin, less time,
 N047 · And one day Ranjani will retire. Who will sit on her chair then? If you think of it only on her last day, it is too late. To prepare somebody in time, that is succession planning. It is not only for the chief. It is for every key post.
 > 7 C: "SUCCESSION PLANNING: prepare successors for all key posts → continuity, survival, growth"
 
-N048 · Why do people talk so much about it today? Another bank can buy the same computers, and it can rent the shop next door. But not your people. That is why they call it human capital, and it is hard to copy.
+N048 · Now, stepping back, why do banks talk so much about staffing and people today? Another bank can buy the same computers, and it can rent the shop next door. But not your people. That is why they call it human capital, and it is hard to copy.
 > 7 C: "SIGNIFICANCE: HUMAN CAPITAL = competitive advantage, hard to imitate"
 
 N049 · And machines do not reduce its importance. The more technology there is, and the bigger the organisation, the more you need capable people.
@@ -194,7 +194,7 @@ N053 · It begins with what the bank wants, and with the chart. From this you se
 N054 · Many forget the step in the middle. They put an advertisement in the paper, and the right woman has been sitting in the next room for five years.
 > 8 C: "First look INSIDE, then outside"
 
-N055 · And the organisation has windows, it is an open system. What happens outside comes in. How many people look for work, what the law says, what machines there are. So it is an open system.
+N055 · Think of the organisation as a building with open windows, an open system. What happens outside comes in, such as how many people look for work, what the law says, and what machines are available.
 > 8 C: "OPEN SYSTEM: labour market, unemployment, law, politics, technology influence it"
 
 N056 · And inside, one part must talk with the other. The appraisal says, she is weak in Excel. Then the training department must hear of it. If the appraisal only lies in a drawer, you could have saved yourself the work. This is the feedback.
@@ -246,7 +246,7 @@ N070 · Twenty.
 > 9 C: "20 separations"
 
 N071 · Question five. And the turnover, roughly?
-> 9 C: "5. 20 ÷ average × 100 = ?" · H: 12 s
+> 9 C: "5. 20 ÷ average × 100 = ?" · H: 16 s
 
 N072 · The average is two hundred and seventy-five. So a little more than seven per cent.
 > 9 C: "(270 + 280) ÷ 2 = 275 · 20 ÷ 275 = 7.27%"

@@ -120,3 +120,8 @@
 | D01 | In the branch near the market there's a board on the counter.… | The boy has just turned seventeen. | Hassan, coffee dryer (Chandrakala, Umesh) |
 | D06 | The miller nodded, and rolled the fifty sacks into his shed. Nagaveni's… | And on the door there's a note, chalked on: pressing charge eleven thousand, no… | Mysuru silk looms (Bhargavi, Shankar) |
 | C30 | Rukmini puts the brown envelope on Imran's desk and takes her hand… | Why did your bank keep a part of my interest? | Mudbal Cotton Bank (Channamma, Yusuf Ali), pension ₹10 lakh old = ₹1,04,000 |
+| D17b | One person company, says the box. Raghu reads it twice. A company… | Sadashiva takes the pen out of his hand. | Raichur solar (Kiran) |
+| D05b | He's paid it. Two lakh and the interest, in notes, from the… | The miller's nodded, and he's put them beside his own. | Puttur, caps 1, 3, 6 lakh |
+| D19 | Six lakh for a flour machine. Raghu signed the order alone. In… | And my brother's firm. | textile mill in Davanagere ( Rekha, a bank ) |
+| D15 | On the table lie two halves of one sheet of paper. Chandrappa's… | You aren't even registered. | Kalaburagi dal mill (Shanta, Iqbal, Deva) |
+| D18 | Biscuits, it says on the paper. And everything else. Mr. Sadashiva holds… | For this we need the house rules. | Hampi tours ( Sharada ) |

@@ -1,6 +1,6 @@
 # C08 · "With the Loan on Its Back" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8/9/8.5; r2 Gemini 1 8.5/8.5/9/8.5 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8.5 / 8.5 / 9 / 8.5 · Gemini 5 r4: 8 / 9 / 9.5 / 9; their points mended
 - Syllabus: C3.3 — Enterprise value and its multiples: EV/EBITDA, EV/EBIT, EV/Sales, EV/FCFF, EV/Book value (invested capital).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -165,7 +165,7 @@ N044 · And now, as with price to earnings. Not what neighbours cost, but what i
 N045 · Fifty.
 > 7 B: "75 × 2/3 = 50"
 
-N046 · And this half you divide, as always, by the cost of capital, the WACC, less growth. Twelve less five. What's half a rupee by seven per cent?
+N046 · And this half you divide, as always, by the cost of capital, the WACC, less growth. Twelve less five. What is zero point five divided by zero point zero seven?
 > 7 C: "0.50 ÷ ( 0.12 − 0.05 ) = ?" · H: 8 s
 
 N047 · Seven point one four.
@@ -177,7 +177,7 @@ N048 · This was asked three times with other numbers. Tax twenty per cent, half
 N049 · Ten.
 > 7 B: "0.40 ÷ 0.04 = 10"
 
-N050 · If the reinvestment rate isn't given, you know the way. Growth by return on invested capital. For EBITDA, there's just one more bracket in front, one less the part of depreciation. Kudla, two out of ten.
+N050 · If the reinvestment rate isn't given, find it by dividing the growth rate by the return on invested capital. For EBITDA, we multiply by one extra bracket in front: one minus depreciation's share of EBITDA. Kudla, two out of ten.
 > 7 C: "JUSTIFIED EV/EBITDA = ( 1 − D&A ÷ EBITDA ) × ( 1 − TAX ) × ( 1 − g ÷ ROIC ) ÷ ( WACC − g )"
 
 N051 · So zero point eight, times the seven point one four. What's that?
@@ -195,7 +195,7 @@ N054 · Zero point nine, times zero point seven. Then times a half, because ten 
 N055 · In some notes they simply subtract the per cents of tax and depreciation, one after the other. That gives nonsense. Each one is a bracket of its own, and the brackets are multiplied.
 > 7 C: "✗ ( ROIC − g − D&A − tax ) · brackets are MULTIPLIED"
 
-N056 · And if one divides by the free cash flow itself? There tax and new machines are out already. Then only one by rate less growth is left. Rate twelve, growth four?
+N056 · And if one divides by the free cash flow itself? There tax and new machines are out already. Then only one divided by the discount rate minus growth is left. Rate twelve, growth four?
 > 7 C: "EV/FCFF = 1 ÷ ( WACC − g ) = 1 ÷ 0.08 = ?" · H: 7 s
 
 N057 · Twelve and a half. But with a firm that's building so much that free cash is below zero, this ratio is no use.
@@ -240,7 +240,7 @@ N068 · An exam question from two cycles ago, slightly changed. The enterprise v
 N069 · One and a half.
 > 8 B: "1.5"
 
-N070 · And deserved? Return on invested capital less growth, by rate less growth. Kudla's return on invested capital is fifteen, its growth five, and the rate twelve. What ratio does she deserve?
+N070 · And the justified ratio? Return on invested capital minus growth, divided by the cost of capital minus growth. Kudla's return on invested capital is fifteen, its growth five, and the rate twelve. What ratio does she deserve?
 > 8 C: "( 15 − 5 ) ÷ ( 12 − 5 ) = ?" · H: 8 s
 
 N071 · One point four three. When is this ratio above one?
@@ -295,7 +295,7 @@ N085 · Six stops with the autorickshaw, and then home.
 > 10 S: an autorickshaw counting stops
 
 N086 · One. Cash in the enterprise value, plus or minus?
-> 10 C: "Q1. Cash → ?" · H: 4 s
+> 10 C: "Q1. Cash → ?" · H: 5 s
 
 N087 · Minus.
 > 10 C: "−"
@@ -307,7 +307,7 @@ N089 · Ten.
 > 10 C: "10 times"
 
 N090 · Three. Two firms with quite different loans. Price to earnings, or EV to EBITDA?
-> 10 C: "Q3. Different debt → ?" · H: 4 s
+> 10 C: "Q3. Different debt → ?" · H: 5 s
 
 N091 · EV to EBITDA.
 > 10 C: "EV/EBITDA"
@@ -319,7 +319,7 @@ N093 · EBIT.
 > 10 C: "EV/EBIT"
 
 N094 · Five. From operating profit to EBITDA. What do you add?
-> 10 C: "Q5. EBIT + ?" · H: 4 s
+> 10 C: "Q5. EBIT + ?" · H: 5 s
 
 N095 · Depreciation and amortisation.
 > 10 C: "D&A"

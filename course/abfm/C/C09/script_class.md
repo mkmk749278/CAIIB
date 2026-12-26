@@ -1,6 +1,6 @@
 # C09 · "The Right Spoon" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/6.5/7/7.5; r2 Gemini ? 8/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 8.5 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini ? r2: 8 / 8.5 / 9 / 9 · Gemini 3 r3: 9 / 9 / 9 / 9 · Gemini 5 r5: 9 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: C3.4, C3.5, C3.6 — Choosing the right multiples (bludgeon, best multiple, cynical view; DuPont); book value approach; stock and debt approach.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -21,7 +21,7 @@ N002 · We've got six ratios by now. Each one works somewhere. Today you'll lear
 
 ## Which spoon for whom?
 
-N003 · Four firms come through the door, one after another. First a telephone company. It has masts on every hill, and it writes off huge sums for them each year. Price to earnings, or EV to EBITDA?
+N003 · Four firms come through the door, one after another. First, a telecom company. It has towers on every hill, and it writes off huge depreciation on them each year. Price to earnings, or EV to EBITDA?
 > 2 C: "TELECOM, airline, refinery: heavy assets, heavy depreciation → P/E or EV/EBITDA?" · H: 6 s
 
 N004 · EV to EBITDA. Heavy depreciation squeezes profit down, so the price-earnings ratio looks distorted.
@@ -66,7 +66,7 @@ N016 · The cement firm with price to earnings.
 N017 · And if the profit per share jumps up and down like a frog?
 > 2 C: "EPS highly VOLATILE → avoid which?" · H: 5 s
 
-N018 · Then not price to earnings. Rather sales, or EBITDA.
+N018 · Then avoid price to earnings—use sales or EBITDA instead.
 > 2 C: "→ P/S, EV/SALES, EV/EBITDA"
 
 
@@ -78,7 +78,7 @@ N019 · Three quick rules, so that nobody compares mangoes with stones. The neig
 N020 · Those with the enterprise value.
 > 3 C: "→ EV MULTIPLES"
 
-N021 · One firm depreciates in equal parts, the other quickly at first. Which ratio doesn't care?
+N021 · One firm uses straight-line depreciation, while the other depreciates faster in the early years. Which ratio isn't affected by that?
 > 3 C: "Different DEPRECIATION methods → ?" · H: 5 s
 
 N022 · EV to EBITDA.
@@ -171,7 +171,7 @@ N048 · An example. Multiply the three together: after tax, three quarters are l
 N049 · Six per cent. And then on with turnover and multiplier, as before.
 > 5 B: "= NET MARGIN 6%"
 
-N050 · One quick exam warning before we leave multiples, it once came up as a question about a photocopier. In its laboratory at PARC, Xerox invented half of today's computer. Others got rich with it. What was missing?
+N050 · One quick exam note before we move from multiples to book value: an earlier paper asked a question about a photocopier maker. In its laboratory at PARC, Xerox invented half of today's computer. Others got rich with it. What was missing?
 > 5 C: "XEROX PARC: great inventions, little money → what was missing?" · H: 7 s
 
 N051 · A business model to sell it. So beautiful inventions alone don't earn a neighbour's high ratio.
@@ -213,7 +213,7 @@ N061 · One and a half. Above one, it means the firm is worth more than its wall
 N062 · Last, if one must sell everything. If one has time and looks for buyers, that's orderly liquidation. And if it has to be gone by Friday?
 > 6 C: "Time to market the assets: ORDERLY · fire sale: ?" · H: 5 s
 
-N063 · Forced, or distress. Then it often brings only a small part.
+N063 · Forced, or distress. Then it often fetches only a small fraction of its value.
 > 6 C: "FORCED ( DISTRESS ) LIQUIDATION"
 
 
@@ -229,7 +229,7 @@ N066 · At the market. And a bank loan isn't traded. So one pretends it's a debe
 > 7 C: "Unlisted LOAN: discount its payments at TODAY'S borrowing rate"
 
 N067 · Take a hundred-crore loan at eight per cent due in one year, so one hundred and eight crore is payable next year. Today the firm would have to pay twelve and a half per cent, so divide one hundred and eight by one point one two five. What's this loan worth?
-> 7 C: "108 ÷ 1.125 = ?" · H: 11 s
+> 7 C: "108 ÷ 1.125 = ?" · H: 15 s
 
 N068 · Ninety-six.
 > 7 B: "₹96 crore, not 100"

@@ -28,7 +28,7 @@ N004 · The law's from two thousand six. In short everybody says M-S-M-E Act. It
 > 2 C: "MSMED ACT, 2006 · I words · II National Board · ? sizes and registration"
 
 N005 · And the fifth is Rukmini's. It's about bills which are paid too late. The sixth has the rest, penalties too. Sizes, late bills, National Board. Which chapter has which?
-> 2 C: "III CLASSIFICATION · IV promotion · V DELAYED PAYMENTS · VI miscellaneous → sizes ? · late bills ? · Board ?" · H: 8 s
+> 2 C: "III CLASSIFICATION · IV promotion · V DELAYED PAYMENTS · VI miscellaneous → sizes ? · late bills ? · Board ?" · H: 12 s
 
 N006 · Three, five and two. If you keep only one of them, keep the five.
 > 2 C: "V DELAYED PAYMENTS, ss. 15 to 25"
@@ -36,7 +36,7 @@ N006 · Three, five and two. If you keep only one of them, keep the five.
 N007 · The first chapter also has short names, and behind each stands a certain institution. National Bank, that's not the bank round the corner. It's NABARD. And who's the Small Industries Bank?
 > 2 C: "Act's words: NATIONAL BANK = NABARD · SMALL INDUSTRIES BANK = ?" · H: 5 s
 
-N008 · SIDBI. Since October twenty twenty-six there's one more word in it, the Development Commissioner.
+N008 · SIDBI. Since October twenty twenty-six, one more term was added to these definitions: the Development Commissioner.
 > 2 C: "SIDBI · new since 15 October 2026: DEVELOPMENT COMMISSIONER, s. 2(da)"
 
 
@@ -99,7 +99,7 @@ N025 · And if one wants to go back down?
 N026 · Both have to be below.
 > 4 C: "BOTH below → DOWN"
 
-N027 · Not everything is counted either. The land isn't a machine, and neither is the building. Nor is equipment bought for pollution control, safety at work, or research. All of it comes off. And from the sales, one thing comes off too. What one sells where?
+N027 · Not everything is counted either. The land isn't a machine, and neither is the building. Nor is equipment bought for pollution control, safety at work, or research. All of it comes off. And from turnover, one item is left out too: sales made where?
 > 4 C: "NOT COUNTED: land, building, furniture · pollution control, safety, research · from sales, what goes ?" · H: 6 s
 
 N028 · Abroad. Exports don't count.
@@ -132,7 +132,7 @@ N035 · Not everybody who's in the law gets the shield of chapter five. There on
 N036 · It gets nothing from this chapter.
 > 5 C: "✗ MEDIUM is not a supplier"
 
-N037 · Besides, a body that sells the goods of small firms counts as one too, a co-operative for example. And goods, that's everything one can move. Except money, and except an actionable claim, that's a mere claim against somebody for money.
+N037 · Besides, a body that markets the goods of micro or small firms—like a co-operative—also counts as a supplier. And goods, that's everything one can move. Except money, and except an actionable claim, that's a mere claim against somebody for money.
 > 5 C: "Also: bodies selling the goods of micro and small firms · GOODS: movable, not money, not actionable claims"
 
 N038 · And from when does the clock run? From the day on which the mill accepts the bags. It has fifteen days to complain, and it must do so in writing. The mill looks at them, says nothing, puts them away. On the twentieth day it writes, the thread is too thin. Does that help it?
@@ -171,7 +171,7 @@ N047 · One point two five. Above five crore, banks take a stricter method, and 
 
 ## Is the shed perhaps his?
 
-N048 · Before a bank gives a loan, it must also know who really controls the firm. So Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore, whichever is less. The paid-up capital is fifteen crore. From what amount on is it a substantial interest?
+N048 · Before a bank gives a loan, it must also know who really controls the firm. So Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore, whichever is less. The paid-up capital is fifteen crore. Above what amount does it become a substantial interest?
 > 7 C: "SUBSTANTIAL INTEREST ( Banking Regulation Act ): > 10% of paid-up capital or ₹2 crore, whichever is LESS · paid-up ₹15 crore → ?" · H: 9 s
 
 N050 · One and a half crore. It's less than two.
@@ -207,7 +207,7 @@ N058 · Two crore forty lakh.
 N059 · Question three. A buyer got pots on the first of June. On the tenth he grumbled on the phone. When did he accept them?
 > 8 C: "3. Delivered 1 June, complaint by phone → accepted on ?" · H: 7 s
 
-N060 · On the first of June. Only paper counts.
+N060 · On the first of June. Only a written objection counts.
 > 8 C: "1 JUNE"
 
 N061 · Question four. Suppose the firm grows, and becomes medium. Does chapter five still protect it?

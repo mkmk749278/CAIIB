@@ -1,6 +1,6 @@
 # C03 · "The Third Road: What Will It Earn?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/6/8/8.5; r2 Gemini 4 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini 5 r4: 8.5 / 9.5 / 9.5 / 9; their points mended
 - Syllabus: C1.5, C1.6 — Discounted cash flow approach; steps in valuation.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -87,8 +87,8 @@ N021 · Akash divided four twenty by twelve per cent and got thirty-five. What d
 N022 · The growth.
 > 4 C: "✗ forgot − GROWTH"
 
-N023 · A question from the papers. A firm saves eighty to a hundred crore each year through a clean-up. The capitalisation rate is twenty per cent, so five times. By how much does its value rise?
-> 4 C: "Savings ₹80 to 100 crore a year · rate 20% = 5 times → value rises by?" · H: 9 s
+N023 · A question from the papers. A firm saves eighty to a hundred crore each year through cost-cutting. The capitalisation rate is twenty per cent. By how much does its value rise?
+> 4 C: "Savings ₹80 to 100 crore a year · rate 20% = 5 times → value rises by?" · H: 13 s
 
 N024 · By four hundred to five hundred crore.
 > 4 B: "80 × 5 = 400 · 100 × 5 = 500"
@@ -120,7 +120,7 @@ N031 · Three. The rate. Twelve per cent. Where it comes from we'll see next tim
 N032 · Four. And after year two? She doesn't shut then. Everything that comes later, one packs into a single number. The terminal value.
 > 5 C: "4 TERMINAL VALUE = everything after the last year"
 
-N033 · For this you need the cash of year three. It's this year's four eighty-four, with five per cent more. Then divide by the same gap, seven per cent. The terminal value?
+N033 · For this you need the cash of year three. It's year two's four eighty-four, with five per cent more. Then divide by the same gap, seven per cent. The terminal value?
 > 5 C: "4.84 × 1.05 ÷ ( 12% − 5% ) = ?" · H: 20 s
 
 N034 · Seventy-two crore sixty.
@@ -144,13 +144,13 @@ N039 · Three crore ninety-three, and sixty-one crore seventy-three. Together si
 N040 · Six. The bridge to the owners. What do you add to the value of the firm, and what do you take off?
 > 5 C: "6 BRIDGE: + ? − ?" · H: 6 s
 
-N041 · On top the cash, two. Off goes the debt, ten.
+N041 · Add the cash of two crore, and take off the debt of ten crore. That brings sixty-five crore sixty-six down to about fifty-eight crore for Rohini.
 > 5 B: "65.66 + 2 − 10 = ₹57.66 crore · 1 crore shares → ₹57.66 a share"
 
-N042 · In other firms preference shares come off too, and what belongs to small co-owners of the subsidiaries. And the claims of employees who may still get shares.
+N042 · In other firms preference shares come off too, along with minority interest in subsidiaries and employee stock options.
 > 5 C: "Also − PREFERENCE − MINORITY INTEREST − employee options"
 
-N043 · Back, forward, rate, rest, today, bridge. Which one comes first, the terminal value or the present value?
+N043 · Look back, forecast forward, pick the rate, find terminal value, discount to today, and bridge to equity. Which one comes first, the terminal value or the present value?
 > 5 C: "TERMINAL VALUE or PRESENT VALUE first?" · H: 5 s
 
 N044 · Terminal value first. Then back to today.
@@ -160,7 +160,7 @@ N044 · Terminal value first. Then back to today.
 ## The tail wags the dog
 
 N045 · Look closer at the sixty-five crore sixty-six. How much of it comes from the terminal value? Seventy-two sixty, brought to today, is fifty-seven eighty-eight. How many per cent is that?
-> 6 C: "57.88 ÷ 65.66 = ?" · H: 8 s
+> 6 C: "57.88 ÷ 65.66 = ?" · H: 12 s
 
 N046 · Eighty-eight per cent. From everything that comes after the second year.
 > 6 B: "88% of the value is TERMINAL VALUE (often 60 to 80%)"
@@ -235,7 +235,7 @@ N066 · The weighted average cost of capital.
 > 9 C: "WEIGHTED AVERAGE COST OF CAPITAL"
 
 N067 · Two. Rate fourteen, growth four. The capitalisation rate?
-> 9 C: "Q2. 14% − 4% = ?" · H: 4 s
+> 9 C: "Q2. 14% − 4% = ?" · H: 5 s
 
 N068 · Ten per cent.
 > 9 B: "10%"
@@ -247,13 +247,13 @@ N070 · Three hundred.
 > 9 B: "300"
 
 N071 · Four. Real cash, nominal rate. Allowed?
-> 9 C: "Q4. Real cash with a nominal rate?" · H: 4 s
+> 9 C: "Q4. Real cash with a nominal rate?" · H: 5 s
 
 N072 · No.
 > 9 C: "✗"
 
 N073 · Five. From the firm to the shares. Cash?
-> 9 C: "Q5. Cash: add or deduct?" · H: 4 s
+> 9 C: "Q5. Cash: add or deduct?" · H: 5 s
 
 N074 · Add.
 > 9 C: "+ CASH"

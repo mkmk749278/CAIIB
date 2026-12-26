@@ -1,0 +1,150 @@
+<title>D13 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D13 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D13/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The wrong answer + The game with the door + Summer and winter + Four great victories + What can it do, then? + Like a person, or right? + Three names from one house + Grains on a belt + The quick round + Two notes (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "How does the camera learn? Charulata is long gone, and the question's still standing in the workshop. It's a computer, says Yazhini. That's what computers do. Then my calculator learns too? asks Swathi. Mr. Ponnappa pushes two notes under the door of the store room. On one he's written an answer himself, and on the other his phone has. Which one is the machine? he asks. They read both, and argue for ten minutes. This little game is seventy-five years old, and it comes in the exam. Today, where artificial intelligence comes from, what it can do, and three names from one single company that everybody mixes up. The game was thought up by an Englishman, Alan Turing, in nineteen fifty. If you write to somebody behind a door, and you can't tell whether it's a person or a machine, then the machine has passed. What does this test show? That the machine feels something? Or only that it talks like a person? Only the second. It tests what you see, not what's inside. Six years later, ten men meet for a summer at a college in America, in Dartmouth. The one who invited them needed a name for the new field, to ask for the money. He wrote, artificial intelligence. His name was John McCarthy. So, one with the test, one with the name. Whom does the exam call the father of artificial intelligence? McCarthy. Nineteen fifty-six, the name. Turing, nineteen fifty, the test. In nineteen fifty-nine a man writes a program that plays draughts, some say checkers, against itself, until it plays better than he does. His name was Arthur Samuel, and he called it machine learning. Test, name, learning. Three men. Put them in place. Turing, McCarthy, Samuel. At first there was great joy. In nineteen sixty-six a program talked like a psychologist. If you wrote, I'm sad, it asked, why are you sad? People told it their secrets. It was called ELIZA. Did it understand them? Not a word. It only turned your sentence round. Then the money ran out, because they'd promised too much. For some years nobody wanted to pay. That's called an AI winter, and there were two of them. In between came a different idea. You ask an old doctor for all his rules, and write them down one by one. If fever and stiff neck, then this. That's an expert system. Think of Thulir. If the chilli is dark red and light, then it's dry. Does such a machine learn? No. It knows what you wrote down, and nothing else. The difference carries the whole chapter. In the one, a person writes the rules. In the other, the machine finds them itself, from examples. And that's Yazhini's answer for Charulata. Nobody told the camera what dry looks like. It got four thousand pictures, and with each one it said, dry or not dry. So does Swathi's calculator learn? No. After ten years it adds up just as it did on the first day. From now on they played against people. Nineteen ninety-seven, chess. The world champion lost to a machine called Deep Blue. It hadn't learned anything. It calculated millions of moves, faster than any person. Twenty eleven, a quiz on American television. The machine was called Watson. From the same house, IBM. Twenty twelve, pictures. A program recognised cats, ships and mushrooms much better than all before. With it, deep learning began. And in twenty sixteen a machine called AlphaGo won at Go, a game that's much larger than chess. And then something that isn't a game. Twenty seventeen, a new design for machines that work with language. The transformer. Every chat program on your telephone stands on it today. One learned nothing and only calculated. One won a quiz. One won at a game larger than chess. Which three machines? Deep Blue, Watson, AlphaGo. What can such a thing do? Four things, and you can do all four as well. You see and hear. You plan. You learn. You talk. The seeing has a name that you must know, computer vision. In a factory a camera looks at every bottle and throws out the crooked one. In the exam there's a gap. AI uses, blank, to recognise objects. Computer vision, or machine translation? Computer vision. In Thulir's dryer it's the same. In a hospital the machine looks at X-ray pictures and marks a spot. In a laboratory it works out how a protein folds, and for that there was a Nobel Prize. On the stock market it trades in a thousandth of a second. In which of these three is AI used? In all three. That came again and again. And who decides in the hospital in the end? The doctor. The machine points at it, a person signs. In the factory it listens to a motor, and says, in nine days the bearing will break. In the shop it changes the price when it rains. On the road it steers, and there are levels for that, from zero to five. At five there's no driver any more. In the field, a drone spots which row of plants is diseased. You repair a machine every six months, whether it needs it or not. Or you repair it when the numbers show that it'll break soon. Which one is predictive maintenance? The second. And there's a danger in the office. A program sorts applications. It learned from the last twenty years, and in these twenty years the boss only took men. What does it do now? It rejects the women. It learned the prejudice from the old data. That's called bias. And can one of these machines do everything? The camera sees chillies and knows nothing about bearings. All that exists today can do one thing well. That's called narrow or weak AI. And what are people actually aiming for when they build AI? The textbook answers with a table of four boxes. Should it think or act? And like a human, or rationally: to get the best possible outcome? Turing's game with the door. Is that thinking or acting? And like a person, or rationally? Acting like a person. It has to talk like us, with mistakes and all. And what if I just want the best result, whether or not a human would do it that way? The dryer should switch off at the right moment. I don't care what it's thinking. Which of the four boxes? Acting rationally. That's the aim today. That leaves two boxes, and they're about thinking. Thinking like a person, there you study the mind. And thinking rationally, there you follow the laws of logic. And who builds such machines? Three names all come from Google, and they came up in the exam in more than fifteen questions. A shelf, a team, and a search. The shelf. Yazhini didn't build everything herself. She took ready-made parts from a shelf on the internet, parts of programs that others had already tested. That was AI Hub. Hub, a place where all roads meet. The team. In twenty eleven a few researchers got together and called themselves Google Brain. They built a tool that half the world uses, TensorFlow. In twenty twenty-three they were merged with a second team, DeepMind. And the search. You type in a question that nobody has ever asked before. RankBrain guesses what you mean, and sorts the results. It's been doing that since twenty fifteen. Now without the names. You need a ready-made part. You search for something unusual. You want to work in research. Match each one to its name. AI Hub, RankBrain, Google Brain. And AlphaGo, the program that beat a champion at the board game Go? Was it built by Google Brain, or by the other team, DeepMind? By DeepMind. A case, five marks. Pranesh and Shaila in Gadag have a belt on which grain runs. A camera looks at every grain and blows out the bad ones. To get started, they picked ready-made parts from Google's shelf. One. Which ability is it that the camera uses? Perception, or more exactly, computer vision. Two. What's the shelf called? AI Hub. Three. An old foreman says, write down my forty rules, then it'll work too. What would that be? An expert system. It'd sort, but it wouldn't learn. Four. A bearing on the belt gets hot. The program says, change it on Saturday. What's that called? Predictive maintenance. Five. A visitor says, this machine thinks like a human being. What do you say? No. It can do only one task: that's narrow AI. And it's designed to act rationally, not to think or feel like a human. Six short ones. One. In Dartmouth, Newell and Simon showed the first program that could prove theorems, the Logic Theorist. Dartmouth, which year was that? Nineteen fifty-six. Two. Who built the language LISP for this new field? The same man who coined the name artificial intelligence. John McCarthy. Three. In which year was the Turing Test published? Nineteen fifty. Four. Self-driving, which level is the highest? Five. Then you can take out the steering wheel. Five. Who coined machine learning? Arthur Samuel. Six. TensorFlow is a tool from which team? Google Brain. Which note was from the machine? They still don't know. While they're arguing, tell me the story from the test to the pictures, and the three Google names. The test, the name, the learning. Two winters, and then the pictures. And AI Hub is the shelf, Google Brain the team, and RankBrain the search. Look at your telephone today. Which three things in it have learned from examples, and which only follow a rule? The one with the spelling mistake is mine, says Mr. Ponnappa. The machine doesn't make any. Good, says Swathi. It learns from pictures. But what is there inside, that learns? Yazhini unscrews the back of the camera. Now it gets difficult, she says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

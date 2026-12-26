@@ -120,17 +120,17 @@ N030 · Now a sum, and it's the easiest of the whole module. A share pays twelve
 N031 · One hundred twenty. Ten per cent of a hundred twenty is twelve, so it's right.
 > 6 B: "P = D ÷ r = ₹120 · check: 120 × 10% = 12 ✓"
 
-N032 · So, a share of a hundred pays eight rupees a year. After three years, the firm gives back one hundred ten. People want ten per cent. Take it year by year. What are the first eight rupees worth today, one year away?
-> 6 C: "8% share of ₹100 · back at ₹110 after 3 years · wants 10% · year 1: 8 ÷ 1.1 = ?" · H: 8 s
+N032 · Now suppose the share isn't for ever, and gets paid back: a share of a hundred pays eight rupees a year. After three years, the firm gives back one hundred ten. People want ten per cent. Take it year by year. Divide the first eight rupees by one point one—what are they worth today, one year away?
+> 6 C: "8% share of ₹100 · back at ₹110 after 3 years · wants 10% · year 1: 8 ÷ 1.1 = ?" · H: 12 s
 
 N033 · Seven twenty-seven. The second eight, two years away. Divide by one point one twice. What's that?
-> 6 C: "7.27 · year 2: 8 ÷ 1.1 ÷ 1.1 = ?" · H: 8 s
+> 6 C: "7.27 · year 2: 8 ÷ 1.1 ÷ 1.1 = ?" · H: 14 s
 
 N034 · Six sixty-one. And in the third year, eight and the hundred ten come together, one hundred eighteen. Divide it by one point one, three times. What's that?
 > 6 C: "6.61 · year 3: 118 ÷ 1.1 ÷ 1.1 ÷ 1.1 = ?" · H: 16 s
 
-N035 · Eighty-eight sixty-six. And all three together?
-> 6 C: "88.66 · 7.27 + 6.61 + 88.66 = ?" · H: 9 s
+N035 · Eighty-eight sixty-six. And all three together? Seven twenty-seven, six sixty-one, and eighty-eight sixty-six. What's the sum?
+> 6 C: "88.66 · 7.27 + 6.61 + 88.66 = ?" · H: 15 s
 
 N036 · One hundred two and fifty-four paise. That was one of the options. If you forget the ten rupees extra at the end, you land far below a hundred.
 > 6 B: "₹102.54"
@@ -171,7 +171,7 @@ N046 · One hundred fifty crore.
 
 ## The strange cousins
 
-N047 · Now the cousins, the new papers that somebody has thought up. Mr. Ponnappa explains them like small bets.
+N047 · Now for the strange cousins—other hybrid papers and convertible notes that sit beside preference shares. Mr. Ponnappa explains them like small bets.
 > 8 C: "INNOVATIVE HYBRIDS"
 
 N048 · The first bet. The interest moves with the market. But it never falls below seven, and never rises above eleven. A floor below, and a cap above, like a dog on a short lead. What do they call this note?
@@ -201,13 +201,13 @@ N055 · Two more from the start-up street. Somebody gives money now, and gets sh
 N056 · Because our Companies Act doesn't know such a paper. It knows shares and loans.
 > 8 C: "Indian law knows SHARES and DEBT"
 
-N057 · And a bond whose interest goes up if the firm misses a promise, less smoke by twenty thirty, let's say. A sustainability-linked bond. We'll meet it again when it gets green.
+N057 · One last cousin is a bond whose interest goes up if the firm misses a promise, like less smoke by twenty thirty. A sustainability-linked bond. We'll meet it again when it gets green.
 > 8 C: "SUSTAINABILITY-LINKED BOND: coupon changes if a TARGET is missed"
 
 
 ## Sections that get mixed up
 
-N058 · Four sections of the Companies Act stand close together in the options. You know forty-three, what a preference share is. Forty-seven, the vote. Fifty-five, paying back. And one's new. Every paper share has a number of its own, section forty-five. Shares in a demat account don't need it.
+N058 · Four sections of the Companies Act stand close together in the options. You know forty-three, what a preference share is. Section forty-seven is the one for the vote we just discussed. Fifty-five, paying back. And one's new. Every paper share has a number of its own, section forty-five. Shares in a demat account don't need it.
 > 9 C: "s. 43 KINDS of capital · s. 45 NUMBER on each share ( not in demat ) · s. 47 VOTE · s. 55 ISSUE and REDEMPTION"
 
 N059 · And two for bringing out new shares. Section sixty-two, first to the present owners, in proportion. That's a rights issue. And section forty-two, only to a small chosen circle, not more than two hundred people a year. What's that one called?
