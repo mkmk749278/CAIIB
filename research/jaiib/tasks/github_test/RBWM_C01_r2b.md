@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 C01 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Across the road from Bhadra Bank there are two tea stalls, eleven steps apart. The same milk, the same price. At Govinda's stall stand two people, and at Shakuntala's there are nineteen. Take a glass too, and stand with us in the longer queue.
+Across the road from Bhadra Bank there are two tea stalls, eleven steps apart. The same milk, the same price. Two people are standing at Govinda's stall, and nineteen at Shakuntala's. Take a glass too, and stand with us in the longer queue.
 
 Why should a customer come to us at all? Our last class ended with this question. Chethan has been looking for the answer since eight o'clock, in this queue.
 
@@ -50,13 +50,13 @@ Shakuntala looks at who stands in front of her, and then she makes the tea. That
 
 And she makes a profit from it, that is part of marketing too: finding what people need, satisfying it, and earning a profit.
 
-Marketing is not only advertising, and it is not saving money either.
+Marketing is not just advertising, and it is not simply cutting costs either.
 
 Our head office says, sell two hundred insurance policies by Friday, no matter to whom. Is that selling or marketing? (pause 6 seconds)
 
 Selling.
 
-And what is the key to it? One word, relationship. She has been talking to them every day for eleven years.
+And what is the key to real marketing? One word, relationship. She has been talking to them every day for eleven years.
 
 The banks did not always think like this. They went through five orientations, one after another.
 
@@ -138,7 +138,7 @@ Shakuntala is the one who remembers your sugar. That is her place in every custo
 
 Now take a new credit card. What does the bank look at first? The customers' demographics, who they are, how old, and what they earn and spend.
 
-A bank says, we are the bank for nurses. Which of the three steps is this last one, segmentation, targeting or positioning? (pause 7 seconds)
+A bank says, we are the bank for nurses. Which of the three steps is that, segmentation, targeting, or positioning? (pause 7 seconds)
 
 Positioning.
 

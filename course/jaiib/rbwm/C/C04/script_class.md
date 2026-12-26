@@ -44,7 +44,7 @@ N008 · An agent costs money only when he brings business, and he reaches more p
 
 > 1 C: "Agents: wider REACH, VARIABLE cost · risk of MIS-SELLING"
 
-N009 · A bank wants to offer difficult investments to rich families. Should it use its own staff, or agents at the station?
+N009 · A bank wants to offer complex investment products to wealthy families. Should it use its own staff, or agents at the station?
 
 > 1 C: "Complex investments for rich families → own staff or agents?" · H: 6 s
 
@@ -142,7 +142,7 @@ N031 · Reputational risk.
 
 ## Who pays for it?
 
-N032 · A woman gave Vikram a cheque for the bank, and he took the money for himself. Who must make good her loss?
+N032 · A woman gave Vikram a cheque for the bank, and he took the money for himself. Who must compensate her for the loss?
 
 > 1 C: "Agent misuses a customer's cheque → who pays her?"
 
@@ -158,7 +158,7 @@ N035 · And some work it may not outsource at all. Internal audit, compliance, a
 
 > 1 C: "NEVER outsource: internal AUDIT · COMPLIANCE · decisions such as KYC approval"
 
-N036 · For selling agents there is also a code of conduct. The bank writes its own, or it uses at least the one of the Indian Banks' Association, and puts it on its website.
+N036 · For selling agents there is also a code of conduct. The bank writes its own code, or follows at least the model code of the Indian Banks' Association, and puts it on its website.
 
 > 1 C: "CODE OF CONDUCT for DSAs: own, or at least the IBA's · on the WEBSITE"
 
@@ -226,7 +226,7 @@ N051 · But careful. The dealer would like a high price, so the bank must value 
 
 > 1 C: "Risks: INFLATED value · hidden commission · too dependent on one partner"
 
-N052 · And it may never give a loan only because the college has a good name. It must appraise every student.
+N052 · And it may never give a loan only because the college has a good name. It must check and appraise every student's loan application on its own merits.
 
 > 1 C: "Approving every student without appraisal: WRONG"
 

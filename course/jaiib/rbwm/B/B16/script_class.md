@@ -44,7 +44,7 @@ N008 · And if the service provider does something wrong? Then the lender is res
 
 > 1 C: "LSP at fault → the RE stays FULLY RESPONSIBLE"
 
-N009 · A helper's staff threaten a borrower at night. The bank says, that is not our staff. Does this answer help it?
+N009 · A lending service provider's staff threaten a borrower at night. The bank says, that is not our staff. Does that excuse protect the bank?
 
 > 1 C: ""Not our staff" → accepted?" · H: 5 s
 
@@ -88,7 +88,7 @@ N018 · No.
 
 ## Before she says yes
 
-N019 · First she gets a sheet with everything on it. You know it from the class on how a loan is made, the key facts statement. It shows the yearly rate that includes every fee and charge.
+N019 · Before she takes the loan, RBI gives her clear protections. First, she gets a sheet with everything on it. You know it from the class on how a loan is made, the key facts statement. It shows the yearly rate that includes every fee and charge.
 
 > 1 C: "KEY FACT STATEMENT (KFS) with the ANNUAL PERCENTAGE RATE (APR)"
 
@@ -260,7 +260,7 @@ N059 · Now some practice. In Madhira, Sravani of Munneru Commercial Bank checks
 
 > 1 C: "Case: Munneru Commercial Bank, Madhira · Sravani"
 
-N060 · The partner wants the instalments on its own account first, and will pass them on each Friday. What does she say?
+N060 · The partner wants the instalments into its own account first, and will pass them on each Friday. What does she say?
 
 > 1 C: "Q1. Instalments via the partner's account → ?" · H: 6 s
 

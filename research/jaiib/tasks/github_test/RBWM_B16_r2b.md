@@ -52,7 +52,7 @@ Often the service provider's name is in front, in bright colours, and the lender
 
 And if the service provider does something wrong? Then the lender is responsible, as if it had done it itself.
 
-A helper's staff threaten a borrower at night. The bank says, that is not our staff. Does this answer help it? (pause 5 seconds)
+A lending service provider's staff threaten a borrower at night. The bank says, that is not our staff. Does that excuse protect the bank? (pause 5 seconds)
 
 No. The bank is responsible.
 
@@ -72,7 +72,7 @@ An app writes, please transfer the instalment to the account of our service comp
 
 No.
 
-First she gets a sheet with everything on it. You know it from the class on how a loan is made, the key facts statement. It shows the yearly rate that includes every fee and charge.
+Before she takes the loan, RBI gives her clear protections. First, she gets a sheet with everything on it. You know it from the class on how a loan is made, the key facts statement. It shows the yearly rate that includes every fee and charge.
 
 If one service provider works for several lenders, it must show all the suitable offers. It may not push her to one of them with a big green button.
 
@@ -154,7 +154,7 @@ One and a half crore.
 
 Now some practice. In Madhira, Sravani of Munneru Commercial Bank checks a new partner, a company with a loan app.
 
-The partner wants the instalments on its own account first, and will pass them on each Friday. What does she say? (pause 6 seconds)
+The partner wants the instalments into its own account first, and will pass them on each Friday. What does she say? (pause 6 seconds)
 
 No. Straight to the bank.
 

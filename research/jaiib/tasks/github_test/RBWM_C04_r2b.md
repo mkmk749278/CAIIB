@@ -52,7 +52,7 @@ Why not use only one of them? The bank can guide its own staff well. But it pays
 
 An agent costs money only when he brings business, and he reaches more people. But the bank does not hear what he promises them.
 
-A bank wants to offer difficult investments to rich families. Should it use its own staff, or agents at the station? (pause 6 seconds)
+A bank wants to offer complex investment products to wealthy families. Should it use its own staff, or agents at the station? (pause 6 seconds)
 
 Its own staff.
 
@@ -98,7 +98,7 @@ A bank checks every loan itself, but its agents promise everything under the sun
 
 Reputational risk.
 
-A woman gave Vikram a cheque for the bank, and he took the money for himself. Who must make good her loss?
+A woman gave Vikram a cheque for the bank, and he took the money for himself. Who must compensate her for the loss?
 
 The bank must.
 
@@ -106,7 +106,7 @@ The bank can outsource the work, but never the responsibility. You will meet thi
 
 And some work it may not outsource at all. Internal audit, compliance, and decisions like approving a customer's K-Y-C.
 
-For selling agents there is also a code of conduct. The bank writes its own, or it uses at least the one of the Indian Banks' Association, and puts it on its website.
+For selling agents there is also a code of conduct. The bank writes its own code, or follows at least the model code of the Indian Banks' Association, and puts it on its website.
 
 Here is a case. An agent brought in a machine loan, and it went bad. The papers did not match the machine. The borrower's sister had signed as guarantor. What can the bank do? (pause 7 seconds)
 
@@ -138,7 +138,7 @@ The bank may be called the preferred financier, and it may keep a counter in the
 
 But careful. The dealer would like a high price, so the bank must value the car or the flat itself.
 
-And it may never give a loan only because the college has a good name. It must appraise every student.
+And it may never give a loan only because the college has a good name. It must check and appraise every student's loan application on its own merits.
 
 A college says, we are in partnership, so please approve all our students without looking. What does the bank do? (pause 6 seconds)
 
