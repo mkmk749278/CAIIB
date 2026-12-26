@@ -32,7 +32,7 @@ N005 · Number one is the one that you would ask your own cousin. Will I get it 
 
 > 1 C: "1. SAFETY: will the loan be REPAID?"
 
-N006 · And it has two halves. Is he able to pay, and does he want to pay? There are people with much money who never want to.
+N006 · And it has two halves. Is he able to pay, and does he want to pay? There are people with plenty of money who still do not want to repay.
 
 > 1 C: "Safety = CAPACITY (cash flow) + WILLINGNESS (character)"
 
@@ -120,11 +120,11 @@ N026 · Lending is a business with four kinds of worry. The first you know alrea
 
 > 1 C: "CREDIT (default) RISK: the borrower does not pay"
 
-N027 · The second is ours alone. We have lent for ten years what people can fetch back tomorrow. That is liquidity risk.
+N027 · The second is ours alone. We have lent for ten years the money that people can withdraw tomorrow. That is liquidity risk.
 
 > 1 C: "LIQUIDITY RISK: long loans, short deposits"
 
-N028 · The third. Interest rates in the market move, and what we earn becomes smaller. That is interest rate risk, or market risk.
+N028 · The third. Interest rates in the market move. Suddenly we must pay more for deposits, but our old loans still bring the old rate. So we earn less. That is interest rate risk, or market risk.
 
 > 1 C: "MARKET / INTEREST RATE RISK"
 
@@ -132,7 +132,7 @@ N029 · And the fourth. Too many eggs in one basket. Concentration.
 
 > 1 C: "CONCENTRATION RISK"
 
-N030 · For this fourth one RBI has drawn a line. To one single borrower a bank may give at most a fifth of its core capital, twenty per cent of Tier one.
+N030 · For this fourth one RBI has set a limit. It is measured by the core capital of the bank, that is its own money, the shares and the reserves. The books call it Tier one. To one single borrower a bank may give at most a fifth of that, twenty per cent.
 
 > 1 C: "LARGE EXPOSURES: one counterparty max 20 % of TIER 1 capital"
 
@@ -170,7 +170,7 @@ N038 · You met the others at the account desk. Let us see them again now, but w
 
 > 1 C: "Who is LIABLE for the loan?"
 
-N039 · In a Hindu family business it is the Karta, with everything that he has. The other members only with their share in the family's property.
+N039 · In a Hindu family business, the Karta is personally liable with all his assets, while the other members are liable only up to their share in the family property.
 
 > 1 C: "HUF: KARTA unlimited · coparceners only up to their share"
 
@@ -194,132 +194,136 @@ N044 · Their personal guarantee. Without it their own houses are safe from us.
 
 > 1 C: "LLP itself: liable as partner · its people: separate PERSONAL GUARANTEE"
 
-N045 · And a young man who grew up with a share in his father's firm? When he turns eighteen, he has six months to say, I stay or I go. If he says nothing, he is in.
+N045 · And in a partnership firm, a young man who got a share in his father's firm while he was a minor? When he turns eighteen, he has six months to say, I stay or I go. If he says nothing, he is in.
 
 > 1 C: "Minor admitted to benefits: 6 MONTHS after majority (or knowing) → public notice · silence = partner"
 
-N046 · With a company we look at its birth paper, the memorandum. If it borrows for something that is not written there, the loan is worth nothing against the company.
+N046 · A company comes in three kinds. In most, the owners lose at most what they paid for their shares. It is limited by shares. In some, they have promised a fixed sum. It is limited by guarantee. And in a few there is no limit at all, the unlimited company.
+
+> 1 C: "COMPANY: limited by SHARES · limited by GUARANTEE · UNLIMITED"
+
+N047 · With each kind we first read its founding paper, the memorandum. If it borrows for something that is not written there, the loan is worth nothing against the company.
 
 > 1 C: "COMPANY: borrowing outside the MEMORANDUM = ULTRA VIRES, void"
 
-N047 · And it does not help the bank to say, we did not know. The law treats everybody as if he had read it.
+N048 · And it does not help the bank to say, we did not know. The law treats everybody as if he had read it.
 
 > 1 C: "Doctrine of CONSTRUCTIVE NOTICE"
 
-N048 · And from five crore rupees onwards, counted across all banks, every firm or company needs its twenty-digit Legal Entity Identifier, the L-E-I.
+N049 · And how do all the banks know that it is the same borrower? From five crore rupees onwards, counted across all banks, every firm or company needs a number of its own with twenty characters. It is the Legal Entity Identifier, the L-E-I.
 
 > 1 C: "Exposure Rs 5 crore + → LEI, 20 digits"
 
 ## Wai, Krishnaveni Commercial Bank
 
-N049 · Far up the river, in Wai, Amruta sits at the loan desk of Krishnaveni Commercial Bank. She has a pot of tea and four files.
+N050 · Far up the river, in Wai, Amruta sits at the loan desk of Krishnaveni Commercial Bank. She has a pot of tea and four files.
 
 > 1 C: "Case: Krishnaveni Commercial Bank, Wai · Amruta"
 
-N050 · Tukaram wants a loan for a second tempo. He earns well, but he has three loans at other places which he never paid back. What is missing here?
+N051 · Tukaram wants a loan for a second tempo. He earns well, but he has three loans at other places which he never paid back. What is missing here?
 
 > 1 C: "Q1. Good income, three unpaid loans → which C is missing?" · H: 7 s
 
-N051 · Character. He can, but he does not want to.
+N052 · Character. He can, but he does not want to.
 
 > 1 C: "Character (willingness)"
 
-N052 · Gauri Traders is a partnership with three partners. Two have run away. From the third Amruta asks the whole sum. May she?
+N053 · Gauri Traders is a partnership with three partners. Two have run away. From the third Amruta asks the whole sum. May she?
 
 > 1 C: "Q2. Whole debt from one partner?" · H: 6 s
 
-N053 · Yes. One for all.
+N054 · Yes. One for all.
 
 > 1 C: "Joint and several"
 
-N054 · Zakir's company makes soap, and that is all its memorandum allows. Now it wants a loan to run city buses. What is the danger?
+N055 · Zakir's company makes soap, and that is all its memorandum allows. Now it wants a loan to run city buses. What is the danger?
 
 > 1 C: "Q3. Loan outside the objects clause → what is the danger?" · H: 7 s
 
-N055 · The loan would be void against the company. First the memorandum must be changed.
+N056 · The loan would be void against the company. First the memorandum must be changed.
 
 > 1 C: "Ultra vires"
 
-N056 · And half of all her loans are for turmeric. Which of the six principles would you show her?
+N057 · And half of all her loans are for turmeric. Which of the six principles would you show her?
 
 > 1 C: "Q4. Half of all loans to one trade → which principle?" · H: 6 s
 
-N057 · Spreading the risk.
+N058 · Spreading the risk.
 
 > 1 C: "Diversification"
 
 ## Five questions, the way they come in the paper
 
-N058 · Five from the paper. One. Which principle means that the loan comes back?
+N059 · Five from the paper. One. Which principle means that the loan comes back?
 
 > 1 C: "1. Which principle: funds will be repaid?" · H: 5 s
 
-N059 · Safety.
+N060 · Safety.
 
 > 1 C: "Safety"
 
-N060 · Two. How many cardinal principles are there?
+N061 · Two. How many cardinal principles are there?
 
 > 1 C: "2. Cardinal principles: how many?" · H: 4 s
 
-N061 · Six.
+N062 · Six.
 
 > 1 C: "6"
 
-N062 · Three. A loan is given to a boy of seventeen. A: valid. B: void. C: valid if his friend signs. Which one?
+N063 · Three. A loan is given to a boy of seventeen. A: valid. B: void. C: valid if his friend signs. Which one?
 
 > 1 C: "3. Loan to a 17-year-old: A valid · B void · C valid if a friend signs" · H: 5 s
 
-N063 · B.
+N064 · B.
 
 > 1 C: "Void ab initio"
 
-N064 · Four. A company limited by shares, one limited by guarantee, one limited by insurance. Which one does not exist?
+N065 · Four. A company limited by shares, one limited by guarantee, one limited by insurance. Which one does not exist?
 
 > 1 C: "4. Limited by shares · by guarantee · by liability insurance → which does not exist?" · H: 7 s
 
-N065 · The one limited by insurance. The third real kind is the unlimited company.
+N066 · The one limited by insurance. The third real kind is the unlimited company.
 
 > 1 C: "Insurance: no · third kind = UNLIMITED company"
 
-N066 · Five. How much of its core capital may a bank give to one borrower?
+N067 · Five. How much of its core capital may a bank give to one borrower?
 
 > 1 C: "5. Single counterparty limit?" · H: 5 s
 
-N067 · Twenty per cent.
+N068 · Twenty per cent.
 
 > 1 C: "20 % of Tier 1"
 
 ## From memory
 
-N068 · Rudresh is still waiting, so be quick. Four things. One. What are the two halves of safety?
+N069 · Rudresh is still waiting, so be quick. Four things. One. What are the two halves of safety?
 
 > 1 C: "Memory 1: two halves of safety?" · H: 6 s
 
-N069 · He can, and he wants to. Second. Say the five words with C.
+N070 · He can, and he wants to. Second. Say the five words with C.
 
 > 1 C: "Capacity + willingness · Memory 2: 5 Cs?" · H: 11 s
 
-N070 · Character, capacity, capital, collateral, conditions. Third. In a family business, who pays with everything?
+N071 · Character, capacity, capital, collateral, conditions. Third. In a family business, who pays with everything?
 
 > 1 C: "5 Cs · Memory 3: HUF?" · H: 5 s
 
-N071 · The Karta. And the last. What comes first, the security or the question if he can pay?
+N072 · The Karta. And the last. What comes first, the security, or whether he can repay?
 
 > 1 C: "Karta · Memory 4: security or capacity first?" · H: 5 s
 
-N072 · If he can pay. Always.
+N073 · If he can pay. Always.
 
 > 1 C: "Capacity first · security last"
 
-N073 · So Gowri turns the file around and writes six words down the side. Will it come back, and when? What do we earn, and what is it for? Do we have too many bakers? And only at the bottom, the house.
+N074 · So Gowri turns the file around and writes six words down the side. Will it come back, and when? What do we earn, and what is it for? Do we have too many bakers? And only at the bottom, the house.
 
 > 1 M: centre "B01: before we lend" · "6 principles: safety, liquidity, profitability, purpose, diversification, security (never a substitute)" · "5 Cs: character, capacity, capital, collateral, conditions" · "Risks: credit, liquidity, interest rate, concentration (one borrower max 20 % of Tier 1)" · "Minor: void · HUF: Karta unlimited · firm: joint and several · LLP: take personal guarantees" · "Company: inside the memorandum · LEI from Rs 5 crore"
 
-N074 · And Rudresh? He needs an oven that stays for ten years, and he needs flour every week. Is it the same loan for both? Think about it, when you buy bread tomorrow.
+N075 · And Rudresh? He needs an oven that stays for ten years, and he needs flour every week. Is it the same loan for both? Think about it, when you buy bread tomorrow.
 
 > 1 C: "Homework: an oven for 10 years, flour every week → one kind of loan or two?"
 
-N075 · He leaves a paper bag on the desk. Inside are three warm buns, and no bribe, he says, only an argument.
+N076 · He leaves a paper bag on the desk. Inside are three warm buns, and no bribe, he says, only an argument.
 
 > 1 C: "Next: an oven and a sack of flour"
