@@ -14,7 +14,7 @@ N001 · She has a new bag, new shoes, and she is much too early. Ashwini waits b
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · REVISION · May / June 2027"
 
-N002 · And why not? You had a task that fits to this morning. What makes a good banker, in one sentence?
+N002 · And why not? You had a task that fits this morning. What makes a good banker, in one sentence?
 
 > 1 C: "Homework: what makes a good banker, in one sentence?"
 
@@ -28,7 +28,7 @@ N004 · Today you show her the house. She asks, and you answer.
 
 ## Words that sound alike
 
-N005 · Ashwini has a small notebook. What is dear to me inside, what do I call that? And the rules between all of us?
+N005 · Ashwini has a small notebook. What matters to me inside, what do I call that? And the rules between all of us?
 
 > 1 C: "Dear to me inside · rules for all → ?" · H: 7 s
 
@@ -68,11 +68,11 @@ N014 · A norm, and a belief.
 
 > 1 C: "NORM · BELIEF"
 
-N015 · Kohlberg. How many levels, and what does one think of on the lowest?
+N015 · Kohlberg. How many levels, and what does a person think of on the lowest?
 
 > 1 C: "Kohlberg: levels? lowest: thinks of?" · H: 7 s
 
-N016 · Three. On the lowest one thinks of punishment and of one's own gain.
+N016 · Three. On the lowest, a person thinks of punishment and of his own gain.
 
 > 1 C: "3 LEVELS, 6 stages · PRE-CONVENTIONAL: punishment, own gain"
 
@@ -246,7 +246,7 @@ N056 · Ten. A woman leads it.
 
 ## Every day
 
-N057 · Ashwini asks what to do if the chief orders something wrong. What do you tell her?
+N057 · Ashwini asks what to do if the manager orders something wrong. What do you tell her?
 
 > 1 C: "Wrong order from the chief → ?" · H: 5 s
 
@@ -262,15 +262,15 @@ N060 · The causes of bad behaviour.
 
 > 1 C: "CAUSES of unethical behaviour"
 
-N061 · And if it has happened. Does one treat all lapses alike?
+N061 · And if it has happened. Do we treat all lapses alike?
 
 > 1 C: "All lapses alike?" · H: 4 s
 
-N062 · No. One sorts them by their weight.
+N062 · No. We sort them by how serious they are.
 
 > 1 C: "SORT by severity"
 
-N063 · How does one see from the street that a bank is honest?
+N063 · How do you see from the street that a bank is honest?
 
 > 1 C: "Visible sign of an ethical bank?" · H: 6 s
 
@@ -296,7 +296,7 @@ N068 · Justice Srikrishna. The Act came in twenty twenty-three.
 
 > 1 C: "SRIKRISHNA → DPDP ACT 2023"
 
-N069 · For how many years does a patent live, and from which day?
+N069 · For how many years does a patent last, and from which day?
 
 > 1 C: "Patent: years? from?" · H: 6 s
 

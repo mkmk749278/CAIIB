@@ -64,7 +64,7 @@ N013 · No. Non-fund based. A guarantee, for example, or a letter of credit.
 
 > 1 C: "NON-FUND BASED: guarantee, LC"
 
-N014 · Now the project. A test shows if he can pay instalment and interest out of what he earns. What is it called?
+N014 · Now the project. A ratio shows whether he can pay instalment and interest out of what he earns. What is it called?
 
 > 1 C: "Can he pay instalment + interest? → ratio?" · H: 6 s
 
@@ -98,7 +98,7 @@ N021 · Up to five crore rupees.
 
 > 1 C: "Rs 5 CRORE"
 
-N022 · For the large ones there is Tandon. Current assets one hundred, other liabilities twenty. How much gives the second method?
+N022 · For the large ones there is Tandon. Current assets one hundred, other liabilities twenty. How much does the second method give?
 
 > 1 C: "Tandon II: current assets 100, other current liabilities 20 → bank?" · H: 12 s
 
@@ -124,7 +124,7 @@ N027 · On something outside.
 
 > 1 C: "EXTERNAL BENCHMARK (repo, T-bill), reset at least every 3 months"
 
-N028 · And before that, from two thousand sixteen on?
+N028 · And before that, from twenty sixteen on?
 
 > 1 C: "From April 2016 → rate system?" · H: 5 s
 
@@ -208,7 +208,7 @@ N047 · No. The uncle is liable just as far as he is. Co-extensive.
 
 > 1 C: "CO-EXTENSIVE, s. 128"
 
-N048 · How many years do we have, before our papers grow too old for the court?
+N048 · How many years do we have, before our papers become too old for the court?
 
 > 1 C: "Limitation for a loan?" · H: 4 s
 
@@ -280,7 +280,7 @@ N064 · Not for farm land. And not below one lakh rupees.
 
 > 1 C: "NOT: farm land, up to Rs 1 lakh"
 
-N065 · If he thinks that it is wrong, where does he go, and within how many days?
+N065 · If he thinks that our action is wrong, where does he go, and within how many days?
 
 > 1 C: "Borrower's appeal → where? days?" · H: 7 s
 
@@ -322,7 +322,7 @@ N074 · The letter of credit. The bank deals with papers, not with goods.
 
 > 1 C: "LC: documents, not goods · UCP 600"
 
-N075 · He buys for three hundred and sixty lakh a year, and one letter lives for ninety days. How large must his limit be?
+N075 · He buys for three hundred and sixty lakh a year, and one letter runs for ninety days. How large must his limit be?
 
 > 1 C: "Purchases 360 lakh · 90 days → LC limit?" · H: 12 s
 
@@ -480,7 +480,7 @@ N112 · Twenty to thirty thousand rupees.
 
 > 1 C: "Rs 20,000 to 30,000"
 
-N113 · And a finance company. Which three things can it not give you, that a bank has?
+N113 · And an N-B-F-C, a finance company. Which three things can it not give you, that a bank has?
 
 > 1 C: "NBFC: three things missing?" · H: 8 s
 

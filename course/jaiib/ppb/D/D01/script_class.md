@@ -32,11 +32,11 @@ N005 · Keerthana says, first the book must be right. Write it down as an excess
 
 > 1 C: "Keerthana: order and exactness"
 
-N006 · Both want something good. But each has something else inside that is dear to him. For the one it is pity, for the other one it is order.
+N006 · Both want something good. But each of them has something else inside that matters most. For Thimmaiah it is pity, for Keerthana it is order.
 
 > 1 C: "Different people, different things that are dear"
 
-N007 · What is dear to us inside, what we hold to be important, we call values.
+N007 · What matters to us inside, what we believe to be important, we call values.
 
 > 1 C: "VALUES: deep INNER convictions about what is important"
 
@@ -56,7 +56,7 @@ N011 · So values are inside, and ethics is between us.
 
 > 1 C: "VALUES inside, personal · ETHICS outside, shared"
 
-N012 · Honesty is dear to me. You must not keep the money of others. Which sentence is a value, and which one is ethics?
+N012 · Honesty matters to me. You must not keep the money of others. Which sentence is a value, and which one is ethics?
 
 > 1 C: ""Honesty is dear to me" · "one must not keep others' money" → value? ethics?" · H: 8 s
 
@@ -104,7 +104,7 @@ N022 · That was a principle of ethics. Everybody deserves the same respect, man
 
 > 1 C: "DIGNITY: equal RESPECT for all, regardless of gender, race, caste, religion, origin"
 
-N023 · Do not mix it with fairness. Fairness is about what one gets, by the same rules for all.
+N023 · Do not mix it up with fairness. Fairness is about what one gets, by the same rules for all.
 
 > 1 C: "FAIRNESS: impartial treatment by the same rules"
 
@@ -138,7 +138,7 @@ N030 · A bank has two sides, like a house. What happens inside, and what you se
 
 > 1 C: "Two DIMENSIONS of ethics"
 
-N031 · Inside there is our conscience. How the chief speaks to the peon. Whether you may tell a mistake without fear.
+N031 · Inside there is our conscience. How the manager speaks to the peon. Whether you may report a mistake without fear.
 
 > 1 C: "INTERNAL: conscience, integrity of staff, culture, example of the leaders"
 
@@ -146,7 +146,7 @@ N032 · Outside there are the customers, RBI, the town, and the river behind the
 
 > 1 C: "EXTERNAL: fair to CUSTOMERS, open to REGULATORS, SOCIETY, ENVIRONMENT"
 
-N033 · And the one does not live long without the other. A bank that lies to its own people will soon lie to its customers.
+N033 · And one does not last long without the other. A bank that lies to its own people will soon lie to its customers.
 
 > 1 C: "Inside and outside belong together"
 
@@ -164,7 +164,7 @@ N036 · Can a whole bank have values too? It can. What do we want to be? Close t
 
 > 1 C: "BUSINESS VALUES: guiding beliefs of an ENTERPRISE: customer focus, transparency, stewardship"
 
-N037 · They tell us what is worth working for. And they do not change with each new chief.
+N037 · They tell us what is worth working for. And they do not change with each new chairman.
 
 > 1 C: "Say what is IMPORTANT and worth achieving · LASTING, not changed with every season"
 
@@ -172,7 +172,7 @@ N038 · Now put that beside business ethics. Ethics asks, is it right? Values as
 
 > 1 C: "BUSINESS ETHICS: right or wrong? · BUSINESS VALUES: what matters to us?"
 
-N039 · And there are two kinds of values. The ones are the goal, like security for all depositors. The others are the way, like honesty and hard work.
+N039 · And there are two kinds of values. Some are the goal, like security for all depositors. Others are the way, like honesty and hard work.
 
 > 1 C: "TERMINAL values = the goal · INSTRUMENTAL values = the way to it"
 
@@ -206,7 +206,7 @@ N046 · Two ideas stand below it. To work without asking, what do I get? Selfles
 
 > 1 C: "1. SELFLESS WORK"
 
-N047 · And not to cling to things. Non-possession.
+N047 · And not to hold on to things for oneself. Non-possession.
 
 > 1 C: "2. NON-POSSESSION"
 
@@ -232,7 +232,7 @@ N052 · Thimmaiah's brother has a shop, and he laughs at such talk. Ethics, he s
 
 > 1 C: ""Good people giving sermons to bad people""
 
-N053 · It is an old joke, and it is not true. The paper calls it a myth.
+N053 · That is an old belief, and it is not true. The paper calls it a myth.
 
 > 1 C: "MYTH"
 
@@ -258,7 +258,7 @@ N058 · The second one.
 
 ## Ranni, Pamba Commercial Bank
 
-N059 · Close the drawer. In Ranni, where the river comes out of the forest, Annamma has just become manager at Pamba Commercial Bank, and she learns by listening.
+N059 · Close the drawer, now some practice. In Ranni, where the river comes out of the forest, Annamma has just become manager at Pamba Commercial Bank, and she learns by listening.
 
 > 1 C: "Case: Pamba Commercial Bank, Ranni · Annamma"
 
@@ -270,7 +270,7 @@ N061 · That it may be legal, but it is not right.
 
 > 1 C: "Legal, not ethical"
 
-N062 · A man from another State comes, and speaks badly. Saritha lets him wait for an hour, on purpose. Which principle is hurt?
+N062 · A man from another State comes, and speaks badly. Saritha lets him wait for an hour, on purpose. Which principle is broken?
 
 > 1 C: "Q2. Made to wait because of his origin → ?" · H: 5 s
 
@@ -312,7 +312,7 @@ N071 · Dignity.
 
 > 1 C: "Dignity"
 
-N072 · Three. Which one is more than the other: the law, or ethics?
+N072 · Three. Which one goes further: the law, or ethics?
 
 > 1 C: "3. Which goes further: law or ethics?" · H: 4 s
 

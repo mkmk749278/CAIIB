@@ -14,11 +14,11 @@ N001 · His hair is shorter than at school, and he has brought flowers. Siddhart
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
 
-N002 · Yesterday on the telephone he had asked if the sugar mill will be sold. You need not say yes, he said. Just cough once.
+N002 · Yesterday on the telephone he had asked whether the sugar mill will be sold. You need not say yes, he said. Just cough once.
 
 > 1 C: "Homework: a friend wants a tip about a company → may I give it?"
 
-N003 · She did not cough. And today she will learn how near she was to a prison.
+N003 · She did not cough. And today she will learn how close she came to prison.
 
 > 1 C: "INSIDER TRADING"
 
@@ -48,7 +48,7 @@ N009 · Not only for buying. Suppose that you have shares of a firm, and you kno
 
 > 1 C: "Selling before bad news (NPA) = also insider trading"
 
-N010 · In the paper that is the case that they ask.
+N010 · In the paper, that is the case they ask. It is insider trading too.
 
 > 1 C: "Typical exam case"
 
@@ -74,7 +74,7 @@ N015 · Yes.
 
 ## What it costs
 
-N016 · The guard over it is SEBI, with its rules of twenty fifteen.
+N016 · The watchman here is SEBI, with its regulations of twenty fifteen.
 
 > 1 C: "SEBI (Prohibition of Insider Trading) Regulations, 2015"
 
@@ -116,7 +116,7 @@ N025 · Proprietary means, there is an owner. And the owner is not the one who t
 
 > 1 C: "Owner = the EMPLOYER"
 
-N026 · If one copies it from the computer without permission, the Information Technology Act makes one pay.
+N026 · If somebody copies it from the computer without permission, he must pay under the Information Technology Act.
 
 > 1 C: "IT Act, s. 43: copying data without permission → compensation"
 
@@ -154,7 +154,7 @@ N034 · Anyone who works in a public sector bank is a public servant before the 
 
 > 1 C: "PREVENTION OF CORRUPTION ACT, 1988 (amended 2018)"
 
-N035 · If he takes an undue advantage, so that he does his work badly, or even so that he does it at all, he goes to prison for three to seven years.
+N035 · If he takes an undue advantage, for doing his work badly, or even for doing it at all, he goes to prison for three to seven years.
 
 > 1 C: "Section 7: TAKING an undue advantage → 3 to 7 YEARS + fine"
 
@@ -200,11 +200,11 @@ N045 · No, says Thimmaiah, he is from an agency. That is what every bank likes 
 
 > 1 C: ""He is only from an agency""
 
-N046 · But we sent him. One can give away the work, but not the responsibility.
+N046 · But we sent him. We can outsource the work, but not the responsibility.
 
 > 1 C: "OUTSOURCING: the work goes out, the RESPONSIBILITY stays with the bank"
 
-N047 · So our duty does not end with our customers. Those who sell to us, those who stand surety, other banks, RBI, and the town.
+N047 · So our duty does not end with our customers. Those who sell to us, those who stand as guarantors, other banks, RBI, and the town.
 
 > 1 C: "Duty to THIRD PARTIES: customers, vendors, guarantors, other banks, regulators, society"
 
@@ -222,7 +222,7 @@ N050 · No. The bank has a duty to him too.
 
 ## Kovilpatti, Gundar Commercial Bank
 
-N051 · Give the flowers to Halamma. In Kovilpatti, where they make sweets from groundnuts, Valli of Gundar Commercial Bank has a cousin who loves shares.
+N051 · Now some practice. Give the flowers to Halamma. In Kovilpatti, where they make sweets from groundnuts, Valli of Gundar Commercial Bank has a cousin who loves shares.
 
 > 1 C: "Case: Gundar Commercial Bank, Kovilpatti · Valli"
 
@@ -292,7 +292,7 @@ N067 · Proprietary data.
 
 > 1 C: "Proprietary data"
 
-N068 · Five. May one tell a close friend how high the rise of his salary will be?
+N068 · Five. May you tell a close friend how high the rise of his salary will be?
 
 > 1 C: "5. Tell a friend about the pay rise?" · H: 4 s
 
@@ -310,7 +310,7 @@ N071 · If nobody knows it yet, and if it moves the price. Second. Who is punish
 
 > 1 C: "Memory 2: bribe, who?" · H: 5 s
 
-N072 · The one who takes it, and the one who gives it. And the last. What can one not give away to an agency?
+N072 · The one who takes it, and the one who gives it. And the last. What can a bank not give away to an agency?
 
 > 1 C: "Memory 3: cannot be outsourced?" · H: 5 s
 

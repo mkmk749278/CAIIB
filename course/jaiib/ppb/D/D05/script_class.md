@@ -14,7 +14,7 @@ N001 · A mobile cover with a tiger on it costs one hundred and fifty rupees, an
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
 
-N002 · He is friendly, he is quick, and he always reaches his targets. You were asked if all is well then.
+N002 · He is friendly, he is quick, and he always reaches his targets. You were asked whether that is enough.
 
 > 1 C: "Homework: good targets, but private business in office hours → is that all right?"
 
@@ -28,11 +28,11 @@ N004 · At seven in the morning Halamma wipes the floor behind the machines of t
 
 > 1 C: "Halamma cleans where nobody looks"
 
-N005 · That is it already. To do one's work well, also when nobody sees it. We call it work ethics.
+N005 · That is it already. To do your work well, even when nobody sees it. We call it work ethics.
 
 > 1 C: "WORK ETHICS: doing the job with care, honesty, responsibility, even UNSEEN"
 
-N006 · A few things belong to it. To be there, and in time. To be honest. To know one's trade.
+N006 · A few things belong to it. To be there, and in time. To be honest. To know your job.
 
 > 1 C: "PUNCTUAL · HONEST · COMPETENT"
 
@@ -40,7 +40,7 @@ N007 · And to work with others, to keep secrets, and to look after what belongs
 
 > 1 C: "TEAMWORK · CONFIDENTIALITY · care for the bank's PROPERTY"
 
-N008 · Can one see it in somebody? Yes. Look how he treats responsibility and power. How he speaks with those below him. And what he does when the chief is on leave.
+N008 · Can you see it in somebody? Yes. Look at how he handles responsibility and power. How he speaks to those below him. And what he does when the manager is on leave.
 
 > 1 C: "Seen in: how one handles RESPONSIBILITY, AUTHORITY, tasks, people, especially without supervision"
 
@@ -62,7 +62,7 @@ N012 · Our manager Gowri asks Vinayaka to come into the cabin, and shuts the do
 
 > 1 C: "Private business in office hours"
 
-N013 · The bank had paid for it. To sell something of one's own in this hour, is time theft.
+N013 · The bank had paid for it. To do your own business in office hours is time theft.
 
 > 1 C: "TIME THEFT: private business during paid hours"
 
@@ -82,11 +82,11 @@ N017 · And the second thing. Yesterday he showed the head office a clever list,
 
 > 1 C: "Taking credit for another's idea"
 
-N018 · That is stealing too. It only does not lie in a drawer.
+N018 · That is stealing too. It is called stealing the credit.
 
 > 1 C: "CREDIT STEALING = dishonest, destroys trust"
 
-N019 · A good chief does the opposite. For a mistake he stands in front, and for the praise he steps aside.
+N019 · A good manager does the opposite. For a mistake he stands in front, and for the praise he steps aside.
 
 > 1 C: "Good leader: takes the BLAME, shares the CREDIT"
 
@@ -120,11 +120,11 @@ N026 · People who are measured only by numbers will find a shortcut to the numb
 
 > 1 C: "Only quantitative targets → shortcuts: mis-selling, false data, weak KYC"
 
-N027 · Then there are the friends who do it too, and the chief who looks away. And sometimes simply the debts at home.
+N027 · Then there are the friends who do it too, and the manager who looks away. And sometimes simply the debts at home.
 
 > 1 C: "Also: bad example, peer pressure, money trouble"
 
-N028 · There is a triangle for it. Pressure from behind. An open door in front. And in the head a good excuse.
+N028 · There is a triangle for it, the fraud triangle. Pressure from behind. An open door in front. And in the head a good excuse.
 
 > 1 C: "FRAUD TRIANGLE: PRESSURE · OPPORTUNITY · EXCUSE (rationalisation)"
 
@@ -144,7 +144,7 @@ N032 · The code that everybody knows.
 
 > 1 C: "A known code helps"
 
-## What does one do then?
+## What do we do then?
 
 N033 · Now the paper asks, a bank has written a new code, and nobody knows it. They go on as before. What should it do?
 
@@ -154,15 +154,15 @@ N034 · Not punish at once. First teach. All of them, and not only once.
 
 > 1 C: "TRAINING for all, regularly, then consistent enforcement"
 
-N035 · And if something has already happened? Then you must not throw everything into one pot.
+N035 · And if something has already happened? Then you must not treat everything alike.
 
 > 1 C: "Something has happened"
 
-N036 · A slip is not the same as a fraud. One sorts by weight.
+N036 · A slip is not the same as a fraud. We sort by how serious it is.
 
 > 1 C: "1. SORT by severity"
 
-N037 · For each one there is what fits to it. A word, a warning, or the door.
+N037 · Each one gets what it deserves. A word, a warning, or dismissal.
 
 > 1 C: "2. PROPORTIONATE action"
 
@@ -174,7 +174,7 @@ N039 · And it must hold for all, also for the star with the best numbers.
 
 > 1 C: "Same for high performers"
 
-N040 · Because if one lets small things pass, they become normal. In March the first one leaves out a signature. In June it is all of them.
+N040 · Because if we let small things pass, they become normal. In March the first one leaves out a signature. In June it is all of them.
 
 > 1 C: "Small lapses unpunished → become NORMAL ("normalisation of deviance")"
 
@@ -182,7 +182,7 @@ N041 · Two people did wrong. One forgot a date on a form. The other one forged 
 
 > 1 C: "Forgot a date · forged a signature → both dismissed: wrong?" · H: 7 s
 
-N042 · It did not sort by weight.
+N042 · It treated a slip and a fraud alike.
 
 > 1 C: "Proportionate"
 
@@ -192,7 +192,7 @@ N043 · At noon the phone rings, and Vinayaka turns white. It is an order from t
 
 > 1 C: ""Put yesterday's date on it""
 
-N044 · Must he obey? What does the chief say? Gowri takes the receiver out of his hand.
+N044 · Must he obey? What does the manager say? Gowri takes the receiver out of his hand.
 
 > 1 C: "Must he obey?"
 
@@ -204,7 +204,7 @@ N046 · If it is not, then say no, politely, and write it down.
 
 > 1 C: "Refuse politely, record it"
 
-N047 · The chief says, leave out the fee when you explain the loan, that is an order. What does a good clerk do?
+N047 · The manager says, leave out the fee when you explain the loan, that is an order. What does a good clerk do?
 
 > 1 C: ""Do not mention the fee" → ?" · H: 5 s
 
@@ -230,15 +230,15 @@ N052 · A banker looks after the money of others. He keeps their secrets. He len
 
 > 1 C: "BANKER: stewardship of deposits · SECRECY · lends on MERIT"
 
-N053 · And he says clearly what it costs. The law of the market, let the buyer look out for himself, does not hold at our counter.
+N053 · And he says clearly what it costs. The old rule of the market, let the buyer beware, does not hold at our counter.
 
 > 1 C: "CLEAR rates and charges · not "buyer beware""
 
-N054 · Two kinds of hands push him. From outside, great men who want a loan. From inside, targets that want a victim.
+N054 · Two kinds of hands push him. From outside, powerful people who want a loan. From inside, targets that want a victim.
 
 > 1 C: "Resists OUTSIDE pressure (influence) and INSIDE pressure (unsuitable sales)"
 
-N055 · How does one know from the street that this is an honest bank? Look only at the front desk. Are they polite, to everybody?
+N055 · How do you know from the street that this is an honest bank? Look only at the front desk. Are they polite, to everybody?
 
 > 1 C: "VISIBLE SIGN of an ethical workplace: front desk POLITE and respectful to ALL"
 
@@ -256,7 +256,7 @@ N058 · The second one.
 
 ## Tenkasi, Tamirabarani Commercial Bank
 
-N059 · Put the tiger back into the bag. In Tenkasi, below the cloudy hills, Rathna of Tamirabarani Commercial Bank must decide about people today.
+N059 · Now some practice. Put the tiger back into the bag. In Tenkasi, below the cloudy hills, Rathna of Tamirabarani Commercial Bank must decide about people today.
 
 > 1 C: "Case: Tamirabarani Commercial Bank, Tenkasi · Rathna"
 
@@ -288,13 +288,13 @@ N066 · And she must set the targets for next year. What should be in them, besi
 
 > 1 C: "Q4. Targets: besides numbers?" · H: 7 s
 
-N067 · If the rules are kept, and if the customers are content.
+N067 · Whether the rules are kept, and whether the customers are satisfied.
 
 > 1 C: "Compliance, customer satisfaction, audit quality"
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. How does one recognise somebody's work ethics: by his certificates, or by the way he handles his duties?
+N068 · Five from the paper. One. How do you recognise somebody's work ethics: by his certificates, or by the way he handles his duties?
 
 > 1 C: "1. Work ethics seen in: certificates or handling of duties?" · H: 5 s
 
@@ -310,7 +310,7 @@ N071 · Unethical shortcuts.
 
 > 1 C: "Shortcuts, mis-selling"
 
-N072 · Three. Which orders must one follow?
+N072 · Three. Which orders must you follow?
 
 > 1 C: "3. Orders to be followed?" · H: 5 s
 
@@ -326,11 +326,11 @@ N075 · Polite people at the front desk.
 
 > 1 C: "Respectful front desk"
 
-N076 · Five. Ethical lapses. Should one treat all of them alike, or by their weight?
+N076 · Five. Ethical lapses. Should we treat all of them alike, or by how serious they are?
 
 > 1 C: "5. Lapses: alike or by severity?" · H: 5 s
 
-N077 · By their weight.
+N077 · By how serious they are.
 
 > 1 C: "Segregate by severity"
 
@@ -340,15 +340,15 @@ N078 · The queue is gone, and three things. One. Three causes why people do wro
 
 > 1 C: "Memory 1: three causes?" · H: 9 s
 
-N079 · No code that one knows, no fear, and targets that nobody can reach. Second. The three corners of the fraud triangle?
+N079 · No code that anybody knows, no fear, and targets that nobody can reach. Second. The three corners of the fraud triangle?
 
 > 1 C: "Memory 2: fraud triangle?" · H: 7 s
 
-N080 · Pressure, opportunity, and an excuse. And the last. What does one do with an order that is wrong?
+N080 · Pressure, opportunity, and an excuse. And the last. What do you do with an order that is wrong?
 
 > 1 C: "Memory 3: wrong order?" · H: 5 s
 
-N081 · One does not follow it.
+N081 · You do not follow it.
 
 > 1 C: "Refuse"
 

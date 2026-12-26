@@ -22,7 +22,7 @@ N003 · You paid for tea. You took money. You got a message. There were at least
 
 > 1 C: "U-P-I, ATM, SMS … · answer ALOUD in the pause"
 
-N004 · Old Pampapati comes along. He checks if we cheat.
+N004 · Old Pampapati comes along. He checks whether we cheat.
 
 > 1 C: "Module C in one day"
 
@@ -152,7 +152,7 @@ N034 · Brown Label. A white one carries no bank's name, and a non-bank company 
 
 > 1 C: "BROWN LABEL · WHITE LABEL: non-bank, no logo, Rs 100 crore"
 
-N035 · How many free turns has one at one's own bank in a month? And at others in a metro?
+N035 · How many free withdrawals do you have at your own bank's machines in a month? And at others in a metro?
 
 > 1 C: "Free: own bank? other bank, metro?" · H: 6 s
 
@@ -194,7 +194,7 @@ N044 · The charge card.
 
 > 1 C: "CHARGE CARD"
 
-N045 · What is the golden square good for?
+N045 · What is the golden square, the chip, good for?
 
 > 1 C: "Chip: why?" · H: 5 s
 
@@ -202,7 +202,7 @@ N046 · It makes a new code each time, so nobody can copy it.
 
 > 1 C: "EMV CHIP: smart card, no cloning"
 
-N047 · Up to which sum can one tap without a PIN?
+N047 · Up to which sum can you tap without a PIN?
 
 > 1 C: "Contactless without PIN: up to?" · H: 4 s
 
@@ -218,7 +218,7 @@ N050 · Ten thousand, both times. With full papers two lakh.
 
 > 1 C: "SMALL PPI 10,000 / 10,000 · FULL-KYC 2 LAKH"
 
-N051 · Money is gone, and it was a stranger's fault. Within how many working days must one tell the bank, to lose nothing?
+N051 · Money is gone, and it was a stranger's fault. Within how many working days must you tell the bank, to lose nothing?
 
 > 1 C: "Third-party fraud → zero loss if reported within?" · H: 5 s
 
@@ -298,7 +298,7 @@ N069 · Siri, Alexa, and the voice of our bank. What are they?
 
 > 1 C: "Siri, Alexa → ?" · H: 4 s
 
-N070 · Chatbots, virtual assistants. They live from artificial intelligence.
+N070 · Chatbots, virtual assistants. They work with artificial intelligence.
 
 > 1 C: "CHATBOTS · AI: machine learning, NLP, vision, voice"
 
@@ -368,7 +368,7 @@ N086 · The information systems auditor, to the Audit Committee of the Board.
 
 > 1 C: "IS AUDIT → AUDIT COMMITTEE OF THE BOARD"
 
-N087 · One signs with a key. The private one, or the public one?
+N087 · You sign with a key. The private one, or the public one?
 
 > 1 C: "Digital signature: which key signs?" · H: 4 s
 

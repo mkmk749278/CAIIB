@@ -18,7 +18,7 @@ N002 · Four thousand names, with numbers and balances. You were asked whose dut
 
 > 1 C: "Homework: customers' data on an open screen → whose duty is it to protect it?"
 
-N003 · The technician's? The chief's? Everybody's. And this is our last large question in this course.
+N003 · The technician's? The manager's? Everybody's. And this is our last large question in this course.
 
 > 1 C: "Everybody's duty"
 
@@ -32,7 +32,7 @@ N005 · People like him can see everything. More than Gowri, more than the chair
 
 > 1 C: "IT STAFF see sensitive data of all customers → special ETHICAL duty"
 
-N006 · In the paper somebody says, the people for the computers only have to look after cables and programmes. That is wrong.
+N006 · In the paper somebody says, the I-T staff only have to look after cables and programmes. That is wrong.
 
 > 1 C: ""IT staff: only hardware and software" ✗"
 
@@ -44,7 +44,7 @@ N008 · And another one says, only the technicians need lessons in ethics. That 
 
 > 1 C: ""Ethics training only for IT staff" ✗ → for ALL, regularly"
 
-N009 · What does one tell them in such a lesson? Who the attackers are, how they work, and what one can do against it.
+N009 · What do we tell them in such a lesson? Who the attackers are, how they work, and what we can do against it.
 
 > 1 C: "INFORMATION SECURITY ETHICS: attacker profiles · types of cyber crime · spotting threats early"
 
@@ -100,7 +100,7 @@ N021 · In our country there is a law about it now, but the road was long.
 
 > 1 C: "Law on personal data"
 
-N022 · In twenty seventeen the government asked an old judge, B. N. Srikrishna. How should one protect data here?
+N022 · In twenty seventeen the government asked an old judge, B. N. Srikrishna. How should we protect data here?
 
 > 1 C: "JUSTICE B. N. SRIKRISHNA COMMITTEE, 31 July 2017"
 
@@ -112,7 +112,7 @@ N024 · Out of that, after many years, came the Digital Personal Data Protection
 
 > 1 C: "DIGITAL PERSONAL DATA PROTECTION ACT, 2023 (DPDP)"
 
-N025 · The rules for it came in November twenty twenty-five. Its great duties begin in May twenty twenty-seven.
+N025 · The rules for it came in November twenty twenty-five. Its main duties begin in May twenty twenty-seven.
 
 > 1 C: "Rules: 14 November 2025 · main duties from MAY 2027"
 
@@ -148,7 +148,7 @@ N033 · Justice Srikrishna.
 
 > 1 C: "Justice B. N. Srikrishna"
 
-## A thing that one cannot touch
+## A thing that you cannot touch
 
 N034 · Praveen's nephew has made a programme that finds false notes. He is proud, and he is afraid. Somebody may copy it, he says.
 
@@ -158,7 +158,7 @@ N035 · What he has made cannot be touched. It is intangible, a creation of the 
 
 > 1 C: "INTELLECTUAL PROPERTY: creations of the MIND, INTANGIBLE"
 
-N036 · There are two large rooms for it. In the one are the things of industry. In the other are books, songs and films.
+N036 · There are two large rooms for it. In one are the things of industry. In the other are books, songs and films.
 
 > 1 C: "Two branches: INDUSTRIAL PROPERTY · COPYRIGHT"
 
@@ -208,11 +208,11 @@ N047 · Nothing of that is for ever. And one number has been asked sixteen times
 
 > 1 C: "Duration"
 
-N048 · A patent lives for twenty years. And one counts from the day on which one filed the application, not from the day on which one got it.
+N048 · A patent lasts for twenty years. And we count from the day on which the application was filed, not from the day on which the patent was granted.
 
 > 1 C: "PATENT: 20 YEARS from the date of FILING (asked 16 times)"
 
-N049 · A trademark lives for ten, and you may renew it again and again.
+N049 · A trademark lasts for ten, and you may renew it again and again.
 
 > 1 C: "TRADEMARK: 10 years, renewable for ever"
 
@@ -224,7 +224,7 @@ N051 · And a book, the whole life of the writer, and sixty years after that.
 
 > 1 C: "COPYRIGHT: life of the author + 60 YEARS"
 
-N052 · And then there is the secret that one simply tells to nobody. How our bank judges a loan. That has no end, as long as it stays a secret.
+N052 · And then there is the trade secret, which you simply tell nobody. How our bank judges a loan. That has no end, as long as it stays a secret.
 
 > 1 C: "TRADE SECRET: no time limit, as long as it is kept secret"
 
@@ -268,7 +268,7 @@ N061 · No. It is a trick.
 
 ## Kangeyam, Amaravathi Commercial Bank
 
-N062 · Lock the screen before you go. In Kangeyam, where the strong bulls come from, Ponni of Amaravathi Commercial Bank is new in the computer room.
+N062 · Now some practice. Lock the screen before you go. In Kangeyam, where the strong bulls come from, Ponni of Amaravathi Commercial Bank is new in the computer room.
 
 > 1 C: "Case: Amaravathi Commercial Bank, Kangeyam · Ponni"
 
@@ -288,7 +288,7 @@ N066 · It is stolen. It breaks the copyright.
 
 > 1 C: "Copyright"
 
-N067 · Her brother drew a new handle for a bucket. The shape is new, and not the working of it. Which right does he need?
+N067 · Her brother drew a new handle for a bucket. Only the shape is new. It works like every other handle. Which right does he need?
 
 > 1 C: "Q3. New shape of a handle → right?" · H: 6 s
 
@@ -348,7 +348,7 @@ N080 · The Digital Personal Data Protection Act.
 
 ## From memory
 
-N081 · The screen is dark now, and three things. One. How long do they live, patent, trademark, design?
+N081 · The screen is dark now, and three things. One. How long do they last, patent, trademark, design?
 
 > 1 C: "Memory 1: patent, trademark, design?" · H: 9 s
 
