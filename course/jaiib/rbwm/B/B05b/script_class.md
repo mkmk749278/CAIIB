@@ -82,7 +82,7 @@ N017 · The Aadhaar. Yes. And the voter card, yes.
 
 > 1 C: "3. Proof of AADHAAR · 4. VOTER ID card"
 
-N018 · Two more are on the list, for people in villages. The job card of the rural work scheme, signed by an officer of the State.
+N018 · Two more are on the list, for people in villages. The NREGA job card of the rural work scheme, signed by an officer of the State.
 
 > 1 C: "5. NREGA JOB CARD, signed by a State Government officer"
 
@@ -106,7 +106,7 @@ N023 · Whoever has none fills in a form instead. For years that was Form sixty.
 
 > 1 C: "PAN, or the declaration form (FORM 60, new rules: FORM 97) → needed for tax"
 
-N024 · The ration card also goes out. Its use is another one.
+N024 · The ration card also goes out. It is meant for a different purpose.
 
 > 1 C: "RATION CARD ✗ not an OVD"
 
@@ -140,7 +140,7 @@ N031 · An uncle comes with her and says, I have been your customer for thirty y
 
 > 1 C: "Uncle vouches for her"
 
-N032 · No more. In former times you needed such an introduction. Today the bank may not even ask for it.
+N032 · Not anymore. Earlier you needed such an introduction. Today the bank may not even ask for it.
 
 > 1 C: "INTRODUCTION by an old customer ✗ banks must NOT ask for it"
 
@@ -284,7 +284,7 @@ N065 · Chethan asks for his papers. Why do you want to know so much, says the m
 
 > 1 C: "He does not cooperate"
 
-N066 · Then he must go. If somebody does not help us with the check, we open nothing.
+N066 · Then he must go. If somebody refuses to cooperate with KYC, we do not open the account.
 
 > 1 C: "No cooperation → do NOT OPEN (or close) the account"
 
@@ -292,7 +292,7 @@ N067 · And when he is outside, Poornima, our manager, thinks about a report. Su
 
 > 1 C: "Consider a SUSPICIOUS TRANSACTION REPORT (STR)"
 
-N068 · For a wallet on the phone it is similar. Without the full check, at most ten thousand rupees may be in it. With it, two lakh.
+N068 · Mobile wallets follow the same KYC logic: without full KYC, at most ten thousand rupees may be in it; with full KYC, two lakh.
 
 > 1 C: "WALLET (prepaid): small, minimum details: Rs 10,000 · FULL KYC: up to Rs 2 lakh"
 

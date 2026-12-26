@@ -156,13 +156,13 @@ Everyone who got the wrong report in the last six months, gets the right one, fr
 
 So that it does not happen again, every bank has an officer for these complaints, a nodal official.
 
-And twice a year it must ask, why do we make these mistakes?
+And twice a year it must review why these reporting mistakes happen.
 
 Three beliefs before we go on. Closing an old card makes my score better. Checking my report makes it worse. Using my debit card builds a history. How many of these three are true? (pause 12 seconds)
 
 None. A shorter history hurts, your own look does nothing, and a debit card is no credit.
 
-A small corner for those who like numbers. These companies know everything about us. So no single person may own much of them.
+One last set of exam rules about the bureaus themselves. Because these companies know everything about us, no single person may own much of them.
 
 Ten per cent of the capital, not more.
 
@@ -172,7 +172,7 @@ And its computers must have a certificate for security, I-S-O twenty-seven thous
 
 A rich man wants to buy a quarter of a credit bureau. Is that possible? (pause 5 seconds)
 
-No. Ten per cent is the end.
+No. Ten per cent is the maximum limit.
 
 Now some practice. Another angry visitor, and you are the one who helps. In Alathur, Suhara sits at the help desk of Gayathri Commercial Bank.
 

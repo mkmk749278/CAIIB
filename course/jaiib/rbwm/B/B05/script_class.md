@@ -112,7 +112,7 @@ N024 · So it bridges a few days, until the hotels have paid him.
 
 > 1 C: "For short gaps in working capital"
 
-N025 · Working capital is the money that a business needs for each day.
+N025 · This daily money that a business needs to keep running is called working capital.
 
 > 1 C: "Working capital = money for the daily business"
 
@@ -120,7 +120,7 @@ N026 · Then there are services for people with little time. We collect his cheq
 
 > 1 C: "CASH MANAGEMENT services · bulk payments · cheques from many cities"
 
-N027 · A sentence says, a current account brings interest, limits the withdrawals, and teaches people to save. How much of it is true?
+N027 · Suppose an exam statement says a current account brings interest, limits withdrawals, and teaches people to save. How much of it is true?
 
 > 1 C: ""Interest · limited withdrawals · teaches saving": how much is true?" · H: 7 s
 
@@ -188,7 +188,7 @@ N042 · Ismail laughs. And if you die? If the bank breaks down?
 
 > 1 C: "And if the BANK fails?"
 
-N043 · Then somebody else pays. The deposit insurance corporation, D-I-C-G-C, belongs to RBI.
+N043 · Then somebody else pays. The Deposit Insurance and Credit Guarantee Corporation, D-I-C-G-C, belongs to RBI.
 
 > 1 C: "DICGC = Deposit Insurance and Credit Guarantee Corporation"
 
@@ -272,7 +272,7 @@ N062 · Current and savings, CASA.
 
 > 1 C: "CASA"
 
-N063 · Three. In which account may you draw money without any limit on the number?
+N063 · Three. In which account may you withdraw money without any limit on the number of withdrawals?
 
 > 1 C: "3. No limit on withdrawals?" · H: 5 s
 

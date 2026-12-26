@@ -40,11 +40,11 @@ N007 · More risk for us, so a higher rate, and a shorter time.
 
 > 1 C: "More risk → HIGHER rate, SHORTER time"
 
-N008 · A credit card is of the same kind. Nothing behind it, and the highest rate of all.
+N008 · A credit card is unsecured too, and it has the highest rate of all.
 
 > 1 C: "CREDIT CARD: unsecured, revolving"
 
-N009 · Revolving means, you use it, pay back, and use it again.
+N009 · A credit card is a revolving loan, which means you use it, pay back, and use it again.
 
 > 1 C: "Revolving = use, repay, use again"
 
@@ -52,11 +52,11 @@ N010 · And the longest of all is the home loan, twenty or thirty years, at the 
 
 > 1 C: "HOME LOAN: longest time, lowest rate"
 
-N011 · How do we hold the thing in our hand? There are three words. For a house or land, it is a mortgage.
+N011 · Let us stay with secured loans. How does the bank hold the security? There are three words. For a house or land, it is a mortgage.
 
 > 1 C: "HOUSE, LAND → MORTGAGE"
 
-N012 · A car drives away every morning with the customer. We only have a right on it, he has the car. That is hypothecation.
+N012 · A car drives away every morning with the customer. He keeps the car, and we only have a right over it. That is hypothecation.
 
 > 1 C: "VEHICLE → HYPOTHECATION: customer keeps it, bank has a right on it"
 
@@ -64,7 +64,7 @@ N013 · With a gold loan, the necklace lies in our safe. We hold the thing itsel
 
 > 1 C: "GOLD → PLEDGE: the bank keeps it"
 
-N014 · A farmer's wife brings a gold chain for a loan, and her brother buys an auto-rickshaw on a loan. Which words belong to the two?
+N014 · A farmer's wife brings a gold chain for a loan. Her brother buys an auto-rickshaw on a loan. Which of the three words belongs to each of them?
 
 > 1 C: "Gold chain · auto-rickshaw → which words?" · H: 9 s
 
@@ -74,7 +74,7 @@ N015 · Pledge, and hypothecation.
 
 ## The whole middle shelf
 
-N016 · What else is on this shelf? The education loan. The loan for a fridge or a washing machine, called consumer durable loan.
+N016 · Jayaram's home loan and Sadiq's personal loan are only two kinds of retail loan. What else is on this shelf? The education loan. The loan for a fridge or a washing machine, called consumer durable loan.
 
 > 1 C: "EDUCATION loan · CONSUMER DURABLE loan"
 
@@ -82,7 +82,7 @@ N017 · And a loan against your own fixed deposit or your shares.
 
 > 1 C: "LOAN AGAINST DEPOSIT or SECURITIES"
 
-N018 · They all have something in common. There are many of them, each is small, and they are made by one pattern.
+N018 · They all have something in common. There are many of them, each one is small, and they all follow one standard pattern.
 
 > 1 C: "MANY · SMALL · one PATTERN"
 
@@ -90,7 +90,7 @@ N019 · So the computer can check them, and one bad loan does not hurt us much.
 
 > 1 C: "Credit scoring · risk spread · wider spread · cross-selling"
 
-N020 · In October there was a poster at our door, no processing fee till Deepavali. Chethan, our sales officer, asked, why do we give away money?
+N020 · Banks also like to advertise such loans. In October there was a poster at our door, no processing fee till Deepavali. Chethan, our sales officer, asked, why do we give away money?
 
 > 1 C: "Festival offer: no PROCESSING FEE"
 
@@ -98,17 +98,17 @@ N021 · Because in these weeks everybody buys. We win customers, we lend more, a
 
 > 1 C: "WHY: attract borrowers · more loans · loyalty · access for more people"
 
-N022 · A festival waiver, says a sentence, only serves to bring customers, never to bring loyalty. Is that right?
+N022 · Suppose an exam statement says a festival waiver only serves to bring customers, never to bring loyalty. Is that right?
 
 > 1 C: ""Waiver: only new customers, never loyalty"?" · H: 5 s
 
-N023 · No. Both, and it also opens the door for people who could not pay the fee.
+N023 · No. It does both, and it also opens the door for people who could not pay the fee.
 
 > 1 C: "All three reasons"
 
 ## Does the money really leave the house?
 
-N024 · Mr Patil from the textile mill telephones in between. He does not want money, he wants a guarantee.
+N024 · So far we always paid out money. Now Mr Patil from the textile mill telephones. He does not want money, he wants a guarantee.
 
 > 1 C: "Mr Patil: a bank guarantee"
 
@@ -116,15 +116,15 @@ N025 · With a loan, the money goes out today. That is a fund-based facility.
 
 > 1 C: "FUND-BASED: money goes out now (home, car, personal loan, credit card)"
 
-N026 · With a guarantee, nothing goes out. We only promise, if he does not pay, we will. Perhaps we shall never pay a rupee.
+N026 · With a guarantee, or a letter of credit, nothing goes out. We only promise, if he does not pay, we will. Perhaps we shall never pay a rupee.
 
 > 1 C: "NON-FUND-BASED: only a PROMISE: BANK GUARANTEE · LETTER OF CREDIT"
 
-N027 · Such a duty, that may come or not, is called contingent.
+N027 · Such a duty, that may come or may not come, is called a contingent liability.
 
 > 1 C: "CONTINGENT = it may happen or not"
 
-N028 · And collecting a cheque is neither of them. It is a service.
+N028 · And collecting a cheque for a customer is neither of the two. It is only a service.
 
 > 1 C: "Collecting a cheque = a service, no credit"
 
@@ -150,7 +150,7 @@ N033 · How much we lend, in per cent of the value, is the loan to value ratio, 
 
 > 1 C: "LOAN TO VALUE ratio (LTV) = loan ÷ value of the property"
 
-N034 · RBI has set three steps. If the loan is up to thirty lakh, we may give up to ninety per cent.
+N034 · RBI has set three limits. If the loan is up to thirty lakh, we may give up to ninety per cent.
 
 > 1 C: "Loan up to Rs 30 LAKH → up to 90 %"
 
@@ -162,7 +162,7 @@ N036 · And above seventy-five lakh, seventy-five per cent.
 
 > 1 C: "Above Rs 75 LAKH → 75 %"
 
-N037 · You see, the larger the loan, the more must come from him.
+N037 · So the larger the loan, the more must come from him.
 
 > 1 C: "Larger loan → larger own share"
 
@@ -178,11 +178,11 @@ N040 · A villa is worth one crore twenty lakh. The buyer wants ninety lakh. Wha
 
 > 1 C: "75 % of Rs 120 lakh = ?" · H: 18 s
 
-N041 · Ninety lakh. It is above seventy-five lakh, so seventy-five per cent. That fits exactly.
+N041 · Ninety lakh. The loan is above seventy-five lakh, so we may give seventy-five per cent, and that is exactly ninety lakh.
 
 > 1 C: "Rs 90 lakh"
 
-N042 · And we do not give him everything on one day. The foundation is ready, a part. The roof is on, the next part.
+N042 · And we do not pay it out on one day. When the foundation is ready, we pay a part. When the roof is on, the next part.
 
 > 1 C: "Paid out in step with the STAGES of construction"
 
@@ -194,21 +194,21 @@ N044 · For a flat in a building that does not yet exist, the builder wants the 
 
 > 1 C: "Whole loan on day one, nothing built → ?" · H: 6 s
 
-N045 · It refuses. The money follows the building.
+N045 · It refuses. The bank pays only as the building grows.
 
 > 1 C: "Linked to stages"
 
 ## When the rate moves
 
-N046 · Jayaram signs for a floating rate. It moves up and down with the market.
+N046 · The house is built, and now Jayaram begins to pay back. He has a floating rate, which moves up and down with the market.
 
 > 1 C: "FLOATING RATE: moves with the market"
 
-N047 · He pays back in equal monthly instalments, E-M-I. In each instalment there is a part interest and a part loan.
+N047 · He pays in equated monthly instalments, E-M-Is. A part of each instalment is interest, and a part pays back the loan.
 
 > 1 C: "EMI = EQUATED MONTHLY INSTALMENT = interest + principal"
 
-N048 · Now the rate goes up next year. In former times the bank simply made the loan longer, and told nobody.
+N048 · Now the rate goes up next year. Earlier, the bank simply made the loan longer and told nobody.
 
 > 1 C: "Rate up → before: longer loan, silently"
 
@@ -216,15 +216,15 @@ N049 · Today it must ask him. Do you want a higher instalment, or a longer time
 
 > 1 C: "Today the bank must offer: HIGHER EMI · LONGER time · or BOTH"
 
-N050 · Or he pays back a part, or all of it.
+N050 · Or he can pay back a part of the loan early, or all of it.
 
 > 1 C: "Or prepay, part or full"
 
-N051 · And there is a limit to longer. If the time grows so much that the instalment does not even cover the interest, the debt becomes larger each month. That is called negative amortisation, and it is forbidden.
+N051 · But the time cannot grow without a limit. If the instalment does not even cover the interest, the debt becomes larger each month. That is called negative amortisation, and it is not allowed.
 
 > 1 C: "NEGATIVE AMORTISATION: EMI < interest, debt GROWS ✗ not allowed"
 
-N052 · Every three months he gets a statement. How much was interest, how much was loan, how many instalments are left, and the yearly rate.
+N052 · Every three months he gets a statement. It shows the interest, the part of the loan that he has paid back, the instalments that are left, and the yearly rate.
 
 > 1 C: "QUARTERLY STATEMENT: principal, interest, EMI, instalments left, ANNUAL rate"
 
@@ -232,13 +232,13 @@ N053 · A woman owes ten lakh. The interest for this month is nine thousand, and
 
 > 1 C: "Interest 9,000 · EMI 8,500 → the debt?" · H: 9 s
 
-N054 · It grows, by five hundred rupees. Just this is not allowed.
+N054 · It grows, by five hundred rupees. This is exactly what is not allowed.
 
 > 1 C: "Negative amortisation"
 
 ## Three loans, three numbers
 
-N055 · Three small numbers for the middle shelf, all about loans which the government likes. They count as priority sector.
+N055 · There is one more reason why banks like some of these loans. The government wants them, so they count as priority sector. But only up to certain limits.
 
 > 1 C: "PRIORITY SECTOR: loans that count towards the target"
 
@@ -264,27 +264,27 @@ N060 · No. The loan is small enough, but the flat costs too much.
 
 ## The piece of plastic
 
-N061 · Sadiq has his loan for the wedding, eight lakh instead of ten. And he puts his credit card on the desk. Take this back, he says, my son-in-law is a bad example.
+N061 · Sadiq has his loan for the wedding now, eight lakh instead of ten. Then he puts his credit card on the desk. Take this back, he says, my son-in-law is a bad example.
 
 > 1 C: "Sadiq wants to close his credit card"
 
-N062 · A credit card is a loan with a limit that was fixed before. You buy with it, or you draw cash.
+N062 · A credit card is a loan with a fixed limit. You buy with it, or you draw cash.
 
 > 1 C: "CREDIT CARD: pre-approved revolving limit, for purchases or cash"
 
-N063 · If he has paid all, we must close it within seven working days.
+N063 · If he has paid everything, we must close it within seven working days.
 
 > 1 C: "Closure within 7 WORKING DAYS, if nothing is due"
 
-N064 · And if we forget? Then we pay him, five hundred rupees for each day.
+N064 · And if we are late? Then we pay him five hundred rupees for each day.
 
 > 1 C: "Delay → Rs 500 A DAY to the customer"
 
-N065 · There is also a rule for cards that sleep. If one has not been used for more than a year, the bank tells the customer, and after thirty days it closes the card.
+N065 · There is also a rule for cards that nobody uses. If a card has not been used for more than a year, the bank tells the customer, and after thirty days it closes the card.
 
 > 1 C: "Not used for MORE THAN 1 YEAR → 30 days' notice, then closure"
 
-N066 · Sadiq has paid all, and asked for closing. The bank needs four days longer than it may. How much must it pay him?
+N066 · Sadiq has paid everything, and asked us to close the card. The bank is four days late. How much must it pay him?
 
 > 1 C: "4 days late × Rs 500 = ?" · H: 8 s
 
@@ -294,7 +294,7 @@ N067 · Two thousand rupees.
 
 ## Koyilandy, Korapuzha Commercial Bank
 
-N068 · Now some practice. Another bench, another two forms. In Koyilandy, Remya sits at the loan desk of Korapuzha Commercial Bank.
+N068 · Now some practice with all of this. In Koyilandy, Remya sits at the loan desk of Korapuzha Commercial Bank, and four people wait on her bench.
 
 > 1 C: "Case: Korapuzha Commercial Bank, Koyilandy · Remya"
 
@@ -348,7 +348,7 @@ N080 · Ninety per cent.
 
 > 1 C: "90 %"
 
-N081 · Three. Name one non-fund-based facility besides the guarantee.
+N081 · Three. A guarantee is non-fund-based. Which other facility is non-fund-based as well?
 
 > 1 C: "3. Non-fund-based, besides the guarantee?" · H: 6 s
 
@@ -382,11 +382,11 @@ N088 · Seventy-five. Two. In how many working days must a credit card be closed
 
 > 1 C: "Memory 2: card closure?" · H: 5 s
 
-N089 · In seven. And the last one. Name two unsecured loans.
+N089 · In seven. And the last one. Which two loans are unsecured?
 
 > 1 C: "Memory 3: two unsecured loans?" · H: 7 s
 
-N090 · Personal loan and credit card.
+N090 · A personal loan and a credit card.
 
 > 1 C: "Personal loan · credit card"
 

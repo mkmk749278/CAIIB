@@ -70,7 +70,7 @@ N014 · With us, that is a simple savings account or a plain fixed deposit. Mone
 
 > 1 C: "Savings account · term deposit = GENERIC"
 
-N015 · Here all banks are alike. So it is the product with the smallest difference between one bank and the next.
+N015 · Here all banks are alike, so the generic product is the least differentiated, there is the smallest difference between one bank and the next.
 
 > 1 C: "LEAST DIFFERENTIATED product"
 
@@ -166,7 +166,7 @@ N037 · First, the introduction. Nobody knows it. You sell little, and you spend
 
 > 1 C: "1. INTRODUCTION: low sales · HIGH promotion cost · little or NO profit"
 
-N038 · Second, the growth. It goes from mouth to mouth, the sales shoot up.
+N038 · Second is growth: it spreads by word of mouth, and sales shoot up.
 
 > 1 C: "2. GROWTH: sales rise fast"
 

@@ -36,71 +36,71 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 B06c narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-A letter with a maple leaf on the stamp has come to Bhadra Bank in Davanagere. Dear Sir, it begins, I believe I once had some money with you. Read on with us, the handwriting is difficult.
+A letter with a maple leaf on the stamp has come to Bhadra Bank in Davanagere. Dear Sir, it begins, I believe I once had some money with you. Let us read what it says.
 
 It is from Prabhakar, who lives in Toronto. In twenty fifteen he drew two hundred rupees here, and then he flew away.
 
-You have carried this question since our last class. Eleven years of sleep. Where is the money?
+We ended our last class with this letter. Eleven years without a sign of life. Where is the money?
 
-Gone, says Chethan, our sales officer. No, says Rahmath. It is only not here any more.
+Gone, says Chethan, our sales officer. No, says Rahmath. It is safe, but it is not here any more.
 
-When does an account sleep? If the customer does nothing with it for more than two years.
+To see what happened to it, we go through those eleven years one by one. When does an account fall asleep? If the customer has done nothing with it for more than two years.
 
 The customer, please note. If the bank adds interest or takes a fee, that does not wake it.
 
-But a standing order that he once gave, each month five hundred for the insurance, that counts as his.
+But a standing order that he once gave, for example five hundred rupees each month for his insurance, does count.
 
-Such an account is called inoperative. Asked very often, and always the same number, two.
+Such an account is called inoperative. The paper asks for this number again and again, two years.
 
 The bank does not wait until then. After one year without a movement, it writes to him.
 
-And a few accounts may never be counted among the sleeping ones. Those for scholarships and for money from the government.
+A few accounts are never called inoperative. Those for scholarships and for money from the government.
 
 In an account, there has been nothing for twenty-six months, only the interest from the bank, every quarter. Is it inoperative? (pause 7 seconds)
 
-Yes. The interest was not his doing.
+Yes. The bank paid that interest. The customer himself did nothing.
 
-And how do you wake it? He writes to us, or tells us in the app, and shows who he is. Fresh K-Y-C.
+And how can Prabhakar wake it up again? He writes to us, or tells us in the app, and proves who he is. That is fresh K-Y-C.
 
-Within three working days it must be awake. And it costs nothing.
+Within three working days the account must be active again. And it costs him nothing.
 
-While it slept, there was no penalty for a low balance either. And the interest went on.
+While it slept, there was no penalty for a low balance either, and he still got his interest.
 
-Afterwards we look at it more closely for six months. Because sleeping accounts are what thieves like best.
+After that we watch the account more closely for six months, because thieves like sleeping accounts best.
 
 A bank asks two hundred rupees for waking up an account. Is this right? (pause 5 seconds)
 
 No. It is free.
 
-But Prabhakar did not come after two years, nor after five. After ten years, the money moves house.
+But Prabhakar did not write after two years, and not after five. When ten years are over, the money must leave our bank.
 
 It goes to a fund at RBI. The Depositor Education and Awareness Fund.
 
 RBI runs it, not the government, and not the State Bank.
 
-And each amount gets a number, so that it can be found.
+Each such account gets its own number, so that the money can be found again.
 
-Once a year, within thirty days after the end of the year, each bank reports to RBI what has not been claimed.
+Once a year, within thirty days after the end of the year, each bank reports to RBI which deposits nobody has claimed.
 
 So the money of Prabhakar is there since last year. Is it lost? No. He or his heirs can come at any time. We pay him, with interest where it is due, and get it back from the fund.
 
-Two years, and ten years. What happens after which? (pause 10 seconds)
+Two years, and ten years. What happens to the account after each of them? (pause 10 seconds)
 
-After more than two years, inoperative. After ten, unclaimed, and off to the fund.
+After more than two years it is inoperative. After ten years the money goes to the fund at RBI.
 
-Another thing can also stop an account. A retired teacher had not renewed his K-Y-C for ten years, and answered no message. Suddenly his transfer failed. The account did not sleep. What was the reason? (pause 9 seconds)
+One more case looks the same, but it is not. A retired teacher had not renewed his K-Y-C for ten years, and answered no message. Suddenly his transfer failed, although he used the account every month. What was the reason? (pause 9 seconds)
 
 His periodic K-Y-C was overdue, so the bank had put a limit on the account.
 
-Prabhakar has no wife and no children. If he had died there, whom would we have called?
+Back to the letter from Toronto. Prabhakar has no wife and no children. If he had died there, whom would we have called? We would have needed a name.
 
-At this moment Gulzar Begum comes in with four grown children, and each of them wants to speak first. That is the right moment for the next word.
+At this moment Gulzar Begum comes in with four grown children. She has come for exactly that, to give us a name.
 
-A nominee is the person to whom the bank pays after a death. Only one signature, and the family has it easier.
+A nominee is the person to whom the bank pays after a death. It makes things much easier for the family.
 
 It is in the Banking Regulation Act. For deposits Section forty-five Z-A, for lockers Section forty-five Z-E.
 
-Until autumn twenty twenty-five, she could name only one. She had four children, and three were hurt.
+Until October twenty twenty-five, she could name only one. She had four children, and three were hurt.
 
 Since the first of November twenty twenty-five, she can name up to four.
 
@@ -108,9 +108,9 @@ The Act was already printed in April of that year. But this part began in Novemb
 
 There are two ways. Either all at once, each with a share. Forty, thirty, twenty, ten. That is simultaneous nomination.
 
-Or one after the other. The second only comes in if the first is no longer alive. That is successive nomination.
+Or one after the other. The second one gets the money only if the first is no longer alive. That is successive nomination.
 
-For a deposit she can choose. For a locker, there is only one after the other.
+For a deposit she can choose between the two. For a locker, only the successive kind is allowed.
 
 Why? Because you can divide money. But how do you divide a necklace into forty and thirty per cent?
 
@@ -120,45 +120,45 @@ No. For a locker only one after the other.
 
 And if two people have rented a locker together, both must sign the nomination.
 
-And you can always change your mind. Make it, cancel it, change it. In old times there was a form for each of the three.
+And you can always change your mind. Make it, cancel it, change it. Earlier there were separate forms for each of the three actions.
 
-Now we suppose the worst. A depositor has died, the family brings the papers. How long may the bank take?
+What happens with this name when the worst comes? A depositor has died, and the family brings the papers. How long may the bank take to pay?
 
-Fifteen calendar days, from the day when all papers are there. Asked twelve times.
+Fifteen calendar days, from the day when all the papers are there. This has been asked twelve times.
 
 If it takes longer, and it is the bank's fault, then it pays interest. The Bank Rate, plus four per cent a year.
 
-For a locker it was different, you remember, five thousand rupees for each day.
+For a locker the compensation is different. You remember it, five thousand rupees for each day.
 
 And if there is no nominee? Up to fifteen lakh, the bank makes it easy. A simple claim, without a court.
 
-With two people in a deposit, the nominee has to wait. He only comes in when both have died.
+If two people hold a deposit together, the nominee has to wait. He gets the money only when both have died.
 
 Husband and wife have a deposit together, their son is the nominee. The husband dies. The son says, now it is mine. Is he right? (pause 7 seconds)
 
 No. The mother is still alive.
 
-While the five are still talking, Lokesh, our cashier, has three questions at once.
+While Gulzar Begum fills in her form, Lokesh at the cash counter has three customers. Each of them asks about a small rule that also belongs to savings accounts.
 
 A man brings a cheque from the first of February. Today is the twentieth of May. Too old. A cheque and a draft live for three months.
 
-A woman without an account wants cash for a cheque. She can have it, if the cheque is open, without the two lines, and only at the bank on which it is drawn.
+A woman without an account wants cash for a cheque. She can have it if the cheque is not crossed, and only at the branch of the bank on which it was drawn.
 
-Whoever has two lines across the cheque, gets the money only into an account.
+If a cheque has two lines across it, it is a crossed cheque, and the money goes only into an account.
 
 And a man would like to buy a draft of sixty thousand, with cash. No. From fifty thousand on, only through an account.
 
-Then the passbook. It is free, and in it must be the address and telephone number of the branch, its code, and how much of the deposit is insured.
+And there are three things that a savings customer gets free of charge. The first is the passbook. It must show the address and telephone number of the branch, its code, and how much of the deposit is insured.
 
-And twenty-five cheque leaves a year are free in a savings account.
+The second is twenty-five cheque leaves a year.
 
-And sending money online by NEFT costs a savings customer nothing.
+And the third is sending money online by NEFT.
 
 A draft for forty-nine thousand rupees in cash, and a draft for fifty thousand in cash. Which one can Lokesh make? (pause 7 seconds)
 
 Only the first one.
 
-Now some practice. More letters with foreign stamps. In Kottarakkara, Noufal opens the post for Ithikkara Commercial Bank.
+Now some practice. In Kottarakkara, Noufal opens the post for Ithikkara Commercial Bank, and today there are four cases in it.
 
 A sailor has not used his account for three years. He asks for it back on Monday. By when must it be awake? (pause 7 seconds)
 

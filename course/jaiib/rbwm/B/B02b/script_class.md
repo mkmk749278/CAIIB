@@ -78,11 +78,11 @@ N016 · Mr Iyengar has two hundred of them in a drawer. Step two, he throws most
 
 > 1 C: "2. IDEA SCREENING: the weak ideas go out early"
 
-N017 · First Salary stays in the sieve. Step three. It is only words up to now. So we describe it on one page and show it to thirty young people. Would you take it?
+N017 · First Salary stays in the sieve. Step three is concept development and testing: we describe the idea on one page and show it to thirty young people to ask if they would take it.
 
 > 1 C: "3. CONCEPT DEVELOPMENT AND TESTING: describe it, ask customers"
 
-N018 · Step four, now we count. We work out who will buy it, how we reach them, what it costs, and what it brings.
+N018 · Step four is marketing strategy and business analysis, we work out who will buy it, how we will reach them, what it will cost, and what it will earn.
 
 > 1 C: "4. MARKETING STRATEGY AND BUSINESS ANALYSIS: volume, price, cost, profit"
 
@@ -90,11 +90,11 @@ N019 · Up to here, nothing has been built. We have only talked and counted, and
 
 > 1 C: "Up to step 4: nothing built yet"
 
-N020 · In step five we build. The computer people make the screens, the lawyers the forms, and the risk department has to sign.
+N020 · Step five is product development: we actually build it, the I-T team makes the screens, the lawyers draft the forms, and the risk department signs off.
 
 > 1 C: "5. PRODUCT DEVELOPMENT: IT, legal papers, risk and compliance sign"
 
-N021 · Step six. We try it out, in three branches only, for two months. If something breaks, it breaks small.
+N021 · Step six is test marketing: we try it out in three branches only for two months, so if something breaks, it breaks small.
 
 > 1 C: "6. TEST MARKETING (pilot): a few branches"
 

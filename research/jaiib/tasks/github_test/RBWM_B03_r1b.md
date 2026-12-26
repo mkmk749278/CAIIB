@@ -76,7 +76,9 @@ The width is small, the depth is large.
 
 Kalavathi asks, could you also sell my rice? No. A bank may only do what the law allows it.
 
-It is written in Section six of the Banking Regulation Act. Besides deposits and loans, a bank may borrow money itself, and deal in bills.
+It is written in Section six of the Banking Regulation Act. Besides deposits and loans, a bank may borrow money itself, and deal in trade bills like bills of exchange.
+
+Selling insurance is not in that list. A bank may do it only as an agent, for a fee.
 
 It may give letters of credit, and it may keep other people's things in safe deposit vaults.
 
@@ -126,7 +128,7 @@ And how large must one single deposit be, so that we may talk about a special ra
 
 If Shivanna suddenly needs the money, may he break the deposit? For one person's deposits up to one crore, the bank must allow it.
 
-That is why a fixed deposit is both safe and quickly at hand. If a customer wants just that, do not send him to shares or mutual funds.
+That is why a fixed deposit is both safe and easy to take out when needed. If a customer wants just that, do not send him to shares or mutual funds.
 
 And what if he forgets it? The deposit is due, and nobody comes. Then it earns the savings rate or the old rate, whichever is lower.
 
@@ -142,7 +144,7 @@ And people who work in the bank, or did work in it? They may get up to one per c
 
 If a retired colleague is also a senior citizen, he may get both.
 
-And then there are our people abroad. A deposit of a non-resident in an N-R-E account, with money from abroad, must stay one year at least. In an N-R-O account, for income from India, seven days are enough.
+And then there are our people abroad. A deposit of a non-resident in an N-R-E, or Non-Resident External account, with money from abroad, must stay one year at least. In an N-R-O, or Non-Resident Ordinary account, for income from India, seven days are enough.
 
 A son in Dubai wants to put his salary from there into an N-R-E term deposit for six months. Is that possible? (pause 6 seconds)
 

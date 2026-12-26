@@ -54,7 +54,7 @@ And from ten years on, a child may do it alone. Roopa is eleven. So she can open
 
 How much may be in it, and how much she may draw, the bank decides. It looks at the risk.
 
-This has been so since July twenty twenty-five.
+RBI brought in this rule in July twenty twenty-five.
 
 May she have a debit card, or a cheque book, or the app? If the bank finds it suitable, yes.
 
@@ -92,9 +92,9 @@ Refusing would be discrimination. The Chief Commissioner for Persons with Disabi
 
 He needs no witness from outside. Only when he draws cash, a second person from the bank stands beside, so that everybody can be sure.
 
-And at the machine, a voice speaks to him, and he feels the keys.
+And at a talking ATM, a voice guides him, and he feels the Braille keys.
 
-Also for him there is a counter where he does not have to wait.
+There is also a dedicated counter for him so he does not have to wait in line.
 
 A clerk says, for blind customers we have only the savings account, and cheques only for drawing cash themselves. How much of that is right? (pause 7 seconds)
 

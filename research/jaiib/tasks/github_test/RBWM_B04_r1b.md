@@ -60,7 +60,7 @@ Three hundred is the lowest. Nine hundred and ninety does not exist on this scal
 
 You see also how risk and score go against each other. The higher the score, the smaller the chance that he stops paying.
 
-Default means, he does not pay what he owes.
+In banking, stopping payment is called default, it means he does not pay what he owes.
 
 Next to Akash sits Megha. She is twenty-two, and has never borrowed a rupee. Her paper shows no number, only two letters, N and H.
 
@@ -126,11 +126,11 @@ No. Looking at yourself is a soft enquiry. It costs nothing.
 
 But if a bank asks because you want a loan, it is a hard enquiry. One does no harm, many in a short time do.
 
-In one week, Akash looked at his own report three times, and four lenders asked about him. Which of these seven looks can hurt his score? (pause 7 seconds)
+In one week, Akash looked at his own report three times, and four lenders asked about him. Which of these seven checks can hurt his score? (pause 7 seconds)
 
 Only the four by the lenders.
 
-Rahmath has a second paper, of a customer who was refused last week. The name is covered. She shows us where the red lamps are.
+Rahmath has a second paper, of a customer who was refused last week. The name is covered. She shows us where the red flags are.
 
 Here, days past due. So many days late, and the number is growing.
 
@@ -148,7 +148,7 @@ So your signature for somebody else is in your own score.
 
 Even the little purchases, buy now, pay later. They are loans as well, and they are reported.
 
-But three days of grace there are. A card is only reported as overdue if you are more than three days late.
+Still, there is a three-day grace period. A card is only reported as overdue if you are more than three days late.
 
 Two friends had a loan of one lakh. One has paid all, and the other has paid sixty thousand, and the bank let him go. Which word is in the report of each? (pause 9 seconds)
 

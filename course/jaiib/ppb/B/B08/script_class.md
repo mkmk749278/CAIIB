@@ -1,6 +1,6 @@
 # B08 · "Did Kashamma Sign Anything?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B08 (contract, agency, bailment)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.1, B5.2, B5.3 (contracts, contract of agency, bailment).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Kashamma; Somappa (brick kiln, drunk). Case: Mosam Commercial Bank, Malegaon: Zubair, Pratibha, Dilawar, Mrs Shinde.
@@ -40,7 +40,7 @@ N007 · Second, both agree of their own free will. No threat, no pressure, no li
 
 > 1 C: "2. FREE CONSENT: no coercion, undue influence, fraud, misrepresentation, mistake"
 
-N008 · Third, both are able to make a contract. You know that from Meghna. Eighteen years, sound mind, and no law against them.
+N008 · Third, both are competent to contract. That means at least eighteen years old, of sound mind, and with no law against them.
 
 > 1 C: "3. COMPETENT PARTIES: 18+, sound mind, not disqualified by law"
 
@@ -106,7 +106,7 @@ N023 · And where do you find an agent in our branch? Look at Keerthana at the c
 
 > 1 C: "Bank as AGENT: collecting cheques and bills, standing instructions, buying / selling securities"
 
-N024 · And the other way round. The young man with the small machine in the village works for us, our Business Correspondent. There the bank is the principal. The recovery agent is the same.
+N024 · And the other way round. The young man with the small machine in the village works for us, our Business Correspondent. There the bank is the principal, and he is our agent. A recovery agent is our agent in the same way.
 
 > 1 C: "Bank as PRINCIPAL: Business Correspondent, recovery agent"
 
@@ -118,7 +118,7 @@ N026 · She must. He acted in good faith, on her word. So she pays him back what
 
 > 1 C: "s. 223: PRINCIPAL indemnifies the agent who acted in GOOD FAITH"
 
-N027 · And the Section just before it, two hundred and twenty-two, is for the normal case. Whatever a lawful act in his job costs the agent, the principal pays him back.
+N027 · And for the normal case there is Section two hundred and twenty-two. Whatever a lawful act in his job costs the agent, the principal pays him back.
 
 > 1 C: "s. 222: consequences of all LAWFUL acts within authority"
 
@@ -152,7 +152,7 @@ N034 · If he pledges this paper, it is as if the onions lay in our safe. Thank 
 
 > 1 C: "Pledge of the receipt = CONSTRUCTIVE possession"
 
-N035 · Banks must lend a part of their money to farmers, and such a loan counts for that too. If the receipt is negotiable, so that it can be passed on to a buyer, it counts up to ninety lakh rupees. If it is an ordinary receipt, up to sixty lakh.
+N035 · Banks must lend a part of their money to farmers and other groups, which is called priority sector lending. A loan against such a receipt counts for that too. If the receipt is negotiable, so that it can be passed on to a buyer, it counts up to ninety lakh rupees. If it is an ordinary receipt, up to sixty lakh.
 
 > 1 C: "Priority sector: up to Rs 90 lakh against NWR / e-NWR · Rs 60 lakh against others · max 12 months"
 
@@ -166,7 +166,7 @@ N037 · The sale. It is not my scooter any more, and nobody gives it back.
 
 ## Malegaon, Mosam Commercial Bank
 
-N038 · Now some practice in another branch. In Malegaon you hear the power looms day and night. Zubair at Mosam Commercial Bank has learned to talk a little louder.
+N038 · Now some practice with all three contracts. In Malegaon you hear the power looms day and night. Zubair at Mosam Commercial Bank has learned to talk a little louder.
 
 > 1 C: "Case: Mosam Commercial Bank, Malegaon · Zubair"
 

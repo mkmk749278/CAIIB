@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · He plays two notes before he sits down, to hear how large the room is. Then Nanjundappa puts his harmonium on your knees, because he needs both hands for the telephone.
+N001 · He plays two notes before he sits down, to hear how large the room is. Then Nanjundappa puts his harmonium on your knees, because he needs both hands for his phone.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -52,7 +52,7 @@ N010 · Before NACH there was an older system, the Electronic Clearing Service, 
 
 > 1 C: "Replaced: ELECTRONIC CLEARING SERVICE (ECS), regional"
 
-N011 · And if a payment gets stuck on the way, and does not reach the customer's account? Then his bank must send the money back by the next day. For every day after that it pays him one hundred rupees.
+N011 · And if a payment gets stuck on the way, and does not reach the customer's account? Then the bank must return the money by the next day. For every day after that it pays him one hundred rupees.
 
 > 1 C: "Failed: T + 1, then Rs 100 a day"
 
@@ -94,7 +94,7 @@ N020 · But he has another trouble with money. I do not see well, he says, and p
 
 > 1 C: "Which note is it?"
 
-N021 · RBI has made an app for people who cannot see well, or not at all. Its name is MANI, Mobile Aided Note Identifier. This one does need a smartphone, so his grandson keeps it on his. You hold the note in front of the camera, and a voice says, one hundred.
+N021 · RBI has made an app for people who cannot see well, or not at all. Its name is MANI, Mobile Aided Note Identifier. This one does need a smartphone, so his grandson keeps it on his own phone. You hold the note in front of the camera, and a voice says, one hundred.
 
 > 1 C: "MANI = MOBILE AIDED NOTE IDENTIFIER, by RBI, January 2020"
 
@@ -164,7 +164,7 @@ N037 · Yes.
 
 > 1 C: "Yes, by SMS"
 
-N038 · He would like to pay the repair of his harmonium with it. Can he?
+N038 · He would like to pay for the repair of his harmonium with it. Can he?
 
 > 1 C: "Hearing-test voucher for a harmonium repair → ?" · H: 5 s
 
@@ -220,7 +220,7 @@ N050 · Those were the four needs. Now some practice, and you answer the custome
 
 > 1 C: "Case: Mahi Commercial Bank, Kushalgarh · Kamini"
 
-N051 · The State sends seed vouchers as e-RUPI, forty thousand rupees each. Kamini's colleague says, the limit is ten thousand. Is he right?
+N051 · The State government sends seed vouchers as e-RUPI, forty thousand rupees each. Kamini's colleague says, the limit is ten thousand. Is he right?
 
 > 1 C: "Q1. Government e-RUPI of Rs 40,000 → allowed?" · H: 6 s
 
@@ -244,7 +244,7 @@ N056 · No. Only banks may.
 
 > 1 C: "Banks only"
 
-N057 · Iliyas has forgotten his instalment for eleven months, because it goes by itself on the fifth. How does it go?
+N057 · Iliyas has not had to think of his instalment for eleven months, because it is paid by itself on the fifth. How does it go?
 
 > 1 C: "Q4. Instalment every month by itself → system?" · H: 6 s
 

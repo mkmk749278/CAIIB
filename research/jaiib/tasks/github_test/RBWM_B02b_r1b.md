@@ -68,15 +68,15 @@ Step one, the idea itself. It can come from a customer, a clerk, or a rival. We 
 
 Mr Iyengar has two hundred of them in a drawer. Step two, he throws most of them away. Too expensive, not allowed, or nobody wants it. That is screening, like a sieve.
 
-First Salary stays in the sieve. Step three. It is only words up to now. So we describe it on one page and show it to thirty young people. Would you take it?
+First Salary stays in the sieve. Step three is concept development and testing: we describe the idea on one page and show it to thirty young people to ask if they would take it.
 
-Step four, now we count. We work out who will buy it, how we reach them, what it costs, and what it brings.
+Step four is marketing strategy and business analysis, we work out who will buy it, how we will reach them, what it will cost, and what it will earn.
 
 Up to here, nothing has been built. We have only talked and counted, and that is cheap.
 
-In step five we build. The computer people make the screens, the lawyers the forms, and the risk department has to sign.
+Step five is product development: we actually build it, the I-T team makes the screens, the lawyers draft the forms, and the risk department signs off.
 
-Step six. We try it out, in three branches only, for two months. If something breaks, it breaks small.
+Step six is test marketing: we try it out in three branches only for two months, so if something breaks, it breaks small.
 
 And step seven, the whole country. Posters, training for the staff, all branches. That is commercialisation.
 

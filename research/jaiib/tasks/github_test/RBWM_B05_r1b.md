@@ -84,11 +84,11 @@ And there is one thing that she usually does not have. If his money is not enoug
 
 So it bridges a few days, until the hotels have paid him.
 
-Working capital is the money that a business needs for each day.
+This daily money that a business needs to keep running is called working capital.
 
 Then there are services for people with little time. We collect his cheques in other towns, and pay two hundred suppliers in one go. That is cash management.
 
-A sentence says, a current account brings interest, limits the withdrawals, and teaches people to save. How much of it is true? (pause 7 seconds)
+Suppose an exam statement says a current account brings interest, limits withdrawals, and teaches people to save. How much of it is true? (pause 7 seconds)
 
 Nothing. All three belong to a savings account.
 
@@ -120,7 +120,7 @@ No. The company is still alive. The exception is for a person, and for a busines
 
 Ismail laughs. And if you die? If the bank breaks down?
 
-Then somebody else pays. The deposit insurance corporation, D-I-C-G-C, belongs to RBI.
+Then somebody else pays. The Deposit Insurance and Credit Guarantee Corporation, D-I-C-G-C, belongs to RBI.
 
 It pays each depositor up to five lakh rupees, principal and interest together.
 
@@ -160,7 +160,7 @@ Two. Which deposits have the lowest cost for a bank? (pause 5 seconds)
 
 Current and savings, CASA.
 
-Three. In which account may you draw money without any limit on the number? (pause 5 seconds)
+Three. In which account may you withdraw money without any limit on the number of withdrawals? (pause 5 seconds)
 
 In the current account.
 

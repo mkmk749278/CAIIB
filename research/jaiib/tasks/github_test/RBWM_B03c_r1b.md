@@ -52,7 +52,7 @@ From somebody who already has a locker, or whose account runs well, we may not d
 
 Each time somebody opens the locker, a message goes to the phone before the end of the day. If Saroja reads it and was not here, she will call at once.
 
-The camera at the door keeps its pictures for at least a hundred and eighty days.
+The CCTV camera at the door keeps its recordings for at least a hundred and eighty days.
 
 And if the branch moves to another street, the customers must know two months before. Also from two newspapers.
 
@@ -126,7 +126,7 @@ A current account and a mortgage loan are not para-banking. They are banking its
 
 Now the first line she draws. Some things a bank may not do in its own house at all. It cannot be an insurance company, a mutual fund, or a stock broker.
 
-If it wants that, it must found another company for it. Why? If the insurance loses money, the savers' deposits must not be touched.
+If it wants to do that, it must set up a separate company for it. Why? If the insurance loses money, the savers' deposits must not be touched.
 
 But we may sell what others have made. We are only the agent. We take a fee, and we bear no risk. That is agency business.
 
@@ -138,7 +138,7 @@ A bank wants to put up a brochure of an insurance company and get money for each
 
 No. For insurance there is no referral business.
 
-Now the second line of Poornima. You may offer, you may never force.
+Now Poornima draws a second line, with three rules. First, you may offer, you may never force.
 
 No insurance, no loan. This sentence is forbidden. The customer decides freely.
 
@@ -146,9 +146,9 @@ The second. With a mutual fund, never say, it will certainly grow. The risk is t
 
 The third. The insurance company sends you a watch because you have sold so much. Send it back.
 
-And what suits whom? A pure term insurance, that only pays on death, suits almost everybody. For all others you must look first.
+And what suits whom? A pure term insurance, that only pays on death, suits almost everybody. For all other policies, you must check first whether they suit the customer.
 
-At the end of the year, the bank has to print how much it earned with these sales. For insurance, for this year and for the year before.
+At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance, for this year and for the year before.
 
 An officer says to a borrower, your home loan is sanctioned, and the policy for it is already in the envelope, you only have to sign. What is wrong? (pause 8 seconds)
 

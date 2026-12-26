@@ -1,6 +1,6 @@
 # A17 · "A Paper That Everybody Believes: The Demand Draft" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 ONE MORE LISTENER DUE (Gemini 1 gave 7 for clarity on the first text; mended since)**
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A15.1–A15.4 (remittance, demand draft, banker's cheque, mail transfer, telegraphic transfer).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Sahil (student), Channabasappa (well-digger). Case: Doni Commercial Bank, Talikota: Hajira, Mr Sharma, Parvati, Bhimappa.
@@ -18,7 +18,7 @@ N002 · Sahil has got a place at a university. The fee is eight thousand rupees,
 
 > 1 C: "Sahil · fee Rs 8,000 · 'no personal cheques'"
 
-N003 · You were asked which paper the bank can give him, a paper that everybody believes. Thimmaiah pulls it out of the drawer. It is blue, and it has an old name. A demand draft.
+N003 · At the end of our last class you were asked which paper the bank can give him, a paper that everybody believes. Thimmaiah pulls it out of the drawer. It is blue, and it has an old name. A demand draft.
 
 > 1 C: "DEMAND DRAFT (DD)"
 
@@ -32,7 +32,7 @@ N005 · In a draft one office of the bank writes to another office of the same b
 
 > 1 C: "DD = drawn by one office of a bank on ANOTHER office of the SAME bank"
 
-N006 · Is it a cheque, then? No. A cheque is written by a customer, on his own account. A draft is written by the bank itself, one branch on another. But it is a negotiable instrument all the same, and the law protects a bank that pays it, just as with a cheque. You met the two Sections for that, Sections eighty-five A and one hundred thirty-one A.
+N006 · Is it a cheque, then? No. A cheque is written by a customer, on his own account. A draft is written by the bank itself, one branch on another. But it is a negotiable instrument all the same, and the law protects a bank that pays it, just as with a cheque. The Negotiable Instruments Act has two Sections for that, Sections eighty-five A and one hundred thirty-one A.
 
 > 1 C: "DD: not a cheque · but a NEGOTIABLE INSTRUMENT · ss. 85A (paying), 131A (collecting)"
 
@@ -58,11 +58,11 @@ N011 · A debtor. And an agent.
 
 ## The rules at the glass
 
-N012 · Now three figures, and you know two of them already. Farhana had a draft for her oven. From twenty thousand rupees it must be crossed account payee.
+N012 · Now three figures. The first is about the lines. From twenty thousand rupees a draft must be crossed account payee, so that the money can go only into the account of the person named on it.
 
 > 1 C: "DD ≥ Rs 20,000: always A/C PAYEE crossed"
 
-N013 · Veeresh wanted one for sixty thousand, in cash. From fifty thousand the cash stays in your pocket. The money must come from an account, or by a cheque.
+N013 · The second is about cash. If you want a draft for sixty thousand, the cash stays in your pocket. From fifty thousand no cash is taken. The money must come from an account, or by a cheque.
 
 > 1 C: "DD ≥ Rs 50,000: NO cash · only from an account or against a cheque"
 
@@ -70,7 +70,7 @@ N014 · The exam puts the two figures into one question, so that you mix them up
 
 > 1 C: "20,000 = crossing · 50,000 = no cash"
 
-N015 · And the third one is the age. Three months, like a cheque. After that it is stale. But the money is not lost, because it was paid. The bank that issued it revalidates it by putting a new date on it.
+N015 · And the third one is the validity. Three months, like a cheque. After that it is stale. But the money is not lost, because it was paid. The bank that issued it revalidates it by putting a new date on it.
 
 > 1 C: "Valid 3 months · stale DD: revalidated by the ISSUING bank"
 
@@ -184,7 +184,7 @@ N041 · And who watches over all these ways of sending money? RBI, through a boa
 
 ## Talikota, Doni Commercial Bank
 
-N042 · Now let us use all this, in Talikota, where a great battle was lost once. At Doni Commercial Bank, Hajira has three people with drafts today.
+N042 · Now some practice with all these rules, in Talikota. At Doni Commercial Bank, Hajira has three customers with drafts today.
 
 > 1 C: "Case: Doni Commercial Bank, Talikota · Hajira"
 

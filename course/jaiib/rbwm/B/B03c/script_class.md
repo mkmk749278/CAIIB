@@ -44,7 +44,7 @@ N008 · Each time somebody opens the locker, a message goes to the phone before 
 
 > 1 C: "SMS and EMAIL before the end of the day"
 
-N009 · The camera at the door keeps its pictures for at least a hundred and eighty days.
+N009 · The CCTV camera at the door keeps its recordings for at least a hundred and eighty days.
 
 > 1 C: "CCTV: keep at least 180 DAYS"
 
@@ -200,7 +200,7 @@ N045 · Now the first line she draws. Some things a bank may not do in its own h
 
 > 1 C: "NOT inside the bank (departmentally): INSURANCE · MUTUAL FUND · PENSION FUND management · BROKING · PORTFOLIO MANAGEMENT"
 
-N046 · If it wants that, it must found another company for it. Why? If the insurance loses money, the savers' deposits must not be touched.
+N046 · If it wants to do that, it must set up a separate company for it. Why? If the insurance loses money, the savers' deposits must not be touched.
 
 > 1 C: "Only through a SEPARATE company (subsidiary) → deposits protected"
 
@@ -226,7 +226,7 @@ N051 · No. For insurance there is no referral business.
 
 ## Honest selling
 
-N052 · Now the second line of Poornima. You may offer, you may never force.
+N052 · Now Poornima draws a second line, with three rules. First, you may offer, you may never force.
 
 > 1 C: "Offer, never force"
 
@@ -242,11 +242,11 @@ N055 · The third. The insurance company sends you a watch because you have sold
 
 > 1 C: "Insurer to bank staff: NO incentive, neither CASH nor GIFTS"
 
-N056 · And what suits whom? A pure term insurance, that only pays on death, suits almost everybody. For all others you must look first.
+N056 · And what suits whom? A pure term insurance, that only pays on death, suits almost everybody. For all other policies, you must check first whether they suit the customer.
 
 > 1 C: "PURE TERM insurance = suitable for all · others: check SUITABILITY"
 
-N057 · At the end of the year, the bank has to print how much it earned with these sales. For insurance, for this year and for the year before.
+N057 · At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance, for this year and for the year before.
 
 > 1 C: "DISCLOSE in the yearly report: fees from insurance (this year and last) · other distribution fees"
 

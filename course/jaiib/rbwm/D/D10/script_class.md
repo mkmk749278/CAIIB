@@ -14,41 +14,41 @@ N001 · Lokesh's framed share hangs in the hall of Bhadra Bank today, on loan. P
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Where are shares kept, if there is no paper? This was the last question of the class before.
+N002 · Where are shares kept, if they are not on paper? This was the last question of the class before.
 
 > 1 C: "Homework: shares without paper: where are they kept?"
 
-N003 · As lines in a great book, which nobody has at home.
+N003 · They are kept as electronic entries, in a depository.
 
 > 1 C: "As entries in a DEPOSITORY"
 
 ## The house for shares
 
-N004 · You bring money to a bank. You bring shares to a depository.
+N004 · A bank keeps your money. A depository keeps your shares, in electronic form.
 
 > 1 C: "DEPOSITORY: keeps securities in ELECTRONIC form, as a bank keeps money"
 
-N005 · There are two in India. NSDL, and CDSL.
+N005 · India has two depositories, NSDL and CDSL. SEBI regulates both.
 
 > 1 C: "Two: NSDL (NSE and others) · CDSL (BSE) · both under SEBI"
 
-N006 · The law for it is of nineteen ninety-six.
+N006 · They work under the Depositories Act of nineteen ninety-six.
 
 > 1 C: "DEPOSITORIES ACT, 1996"
 
-N007 · But you cannot go there yourself. You go to somebody who works for it. The depository participant.
+N007 · But you cannot go to a depository yourself. You go to its agent, the depository participant, D-P for short.
 
 > 1 C: "DEPOSITORY PARTICIPANT (DP): the depository's AGENT, serves you"
 
-N008 · This may be a bank, or a broker.
+N008 · A bank or a broker can be a depository participant.
 
 > 1 C: "Banks and brokers can be DPs"
 
-N009 · So Bhadra Bank is not the house. It is the door to it.
+N009 · So Bhadra Bank does not keep the shares. It is only the agent at the front door.
 
 > 1 C: "Bank = DP, not the depository"
 
-N010 · Is CDSL a depository, or a participant?
+N010 · CDSL. Is it a depository, or a depository participant?
 
 > 1 C: "CDSL: depository or participant?" · H: 5 s
 
@@ -56,25 +56,25 @@ N011 · A depository.
 
 > 1 C: "Depository"
 
-N012 · And who owns the shares then? In the great book of the company stands the depository. But all rights are yours. The dividend, the vote.
+N012 · And who is the owner of your shares? In the register of the company, the name of the depository is written. But you are the beneficial owner. You get the dividend, and you have the vote.
 
 > 1 C: "Registered owner: depository · BENEFICIAL OWNER: you: dividend, bonus, VOTE"
 
 ## Into the book, and out
 
-N013 · Lokesh's share is on paper. If he wants to sell it, it must first go into the book. Dematerialisation.
+N013 · Lokesh's share is on paper. Before he can sell it on the exchange, it must be made electronic. This is called dematerialisation.
 
 > 1 C: "Paper → electronic = DEMATERIALISATION"
 
-N014 · And the way back is possible, too. From the book onto paper. Rematerialisation.
+N014 · The way back is also possible. Electronic shares can be turned into paper again. That is rematerialisation.
 
 > 1 C: "Electronic → paper = REMATERIALISATION (asked)"
 
-N015 · Inside, no share has a number of its own any more. One is as good as another.
+N015 · Electronic shares have no certificate numbers. Each one is as good as the other, and that is called fungible.
 
 > 1 C: "FUNGIBLE: no certificate numbers"
 
-N016 · Purushottam would like to have one share on paper, for the wall. What is this called?
+N016 · Purushottam would like to have one of his electronic shares on paper, to put on his wall. What is this process called?
 
 > 1 C: "Electronic share → paper → ?" · H: 6 s
 
@@ -82,111 +82,111 @@ N017 · Rematerialisation.
 
 > 1 C: "Rematerialisation"
 
-N018 · How much must lie in such an account, at least? Nothing. It may stand empty.
+N018 · Such a demat account has no minimum balance. It may even be empty.
 
 > 1 C: "MINIMUM BALANCE: NONE"
 
-N019 · One may have more than one. But a PAN and the customer check are needed.
+N019 · You can have more than one. But you need a PAN, and the bank must do the K-Y-C check.
 
 > 1 C: "Several accounts: allowed · PAN and KYC: needed"
 
-N020 · Can a child have one? Yes, but alone, not together with somebody.
+N020 · Can a minor have one? Yes, but only as the sole holder, not together with somebody else.
 
 > 1 C: "MINOR: YES, only as SOLE holder (asked 5 times)"
 
-N021 · And the father or the mother does what has to be done, until the child is eighteen.
+N021 · The guardian operates the account until the child is eighteen.
 
 > 1 C: "Run by the GUARDIAN until 18"
 
-N022 · One can also borrow on them. Then they are pledged.
+N022 · And you can also pledge your shares to get a loan.
 
 > 1 C: "Shares can be PLEDGED for a loan"
 
-N023 · A father wants to open such an account together with his son of eleven. Can he?
+N023 · A father wants to open a joint demat account with his son of eleven. Can he?
 
 > 1 C: "Joint demat account: father + son of 11 → ?" · H: 6 s
 
-N024 · No. In the name of the son alone, and the father runs it.
+N024 · No. The account must be in the son's name alone, and the father operates it as guardian.
 
 > 1 C: "No: son alone, father operates"
 
 ## Managing portfolios
 
-N025 · And managing portfolios you know already. Not in the bank itself. Only in a company of the group.
+N025 · Another service beside banking is portfolio management. You know already that a bank may offer it only through a group company.
 
 > 1 C: "PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval"
 
-N026 · Three small things are asked with it. For less than one year, one may take no money for that.
+N026 · Three small rules are asked about it. The money must be taken for at least one year.
 
 > 1 C: "Money for at least 1 YEAR"
 
-N027 · It may not be lent out overnight.
+N027 · It may not be lent out in the overnight call money market.
 
 > 1 C: "NOT into call money, not lent to companies"
 
-N028 · And what is lying about unused, counts as money borrowed. So the cash reserve is due on it.
+N028 · And if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep cash reserve on it.
 
 > 1 C: "Unused client money = borrowing → CRR and SLR"
 
 ## Selling a bill
 
-N029 · Now Sudeep comes in, with the tin boxes. You remember. He sold for six lakh, and must wait for ninety days.
+N029 · Now Sudeep comes in with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money.
 
 > 1 C: "Sudeep: invoices, 90 days to wait"
 
-N030 · He knows TReDS. But there is something older, too. He sells his bills to a factor.
+N030 · He could use TReDS. But there is also an older way, factoring. He sells his unpaid bills to a factor.
 
 > 1 C: "FACTORING: SELLS his receivables to a factor"
 
-N031 · He gets most of the money at once, and the factor collects it from the buyer.
+N031 · The factor pays him most of the money at once, and later collects the full amount from the buyer.
 
 > 1 C: "Money now · the factor COLLECTS from the buyer"
 
-N032 · Three persons take part. He is the assignor.
+N032 · There are three parties. Sudeep, who sells the bills, is the assignor.
 
 > 1 C: "ASSIGNOR: the seller"
 
-N033 · The one who must pay, is the debtor. And the third is the factor.
+N033 · The buyer, who has to pay, is the debtor. And the third is the factor.
 
 > 1 C: "DEBTOR: the buyer · FACTOR: bank or factoring company"
 
-N034 · And what if the buyer does not pay? Then it depends. With recourse, the factor comes back to Sudeep.
+N034 · But what if the buyer does not pay? In factoring with recourse, the factor takes the money back from Sudeep.
 
 > 1 C: "WITH RECOURSE: buyer fails → SELLER pays back"
 
-N035 · Without recourse, he does not.
+N035 · In factoring without recourse, the factor bears the loss.
 
 > 1 C: "WITHOUT RECOURSE: the FACTOR bears it"
 
-N036 · And there is something in between.
+N036 · And in limited recourse, the two share it as they have agreed.
 
 > 1 C: "LIMITED RECOURSE: in between"
 
-N037 · With collateral security, this is not a kind of factoring. It stands in the options.
+N037 · One option in the paper is, factoring with collateral security. There is no such type.
 
 > 1 C: "NOT a type: "with collateral security" (asked)"
 
-N038 · For the bank, it is a loan like others. To whom does it lend, in truth?
+N038 · For a bank, factoring counts as a loan. But a loan to whom?
 
 > 1 C: "Counts as a LOAN of the bank"
 
-N039 · With recourse, to the seller. Without, to the buyer.
+N039 · With recourse, it is a loan to the seller. Without recourse, it is a loan to the buyer.
 
 > 1 C: "Exposure: with recourse → SELLER · without → BUYER"
 
-N040 · And each sale is entered at CERSAI, so that nobody sells his bills twice.
+N040 · Each sale of bills is registered with CERSAI, the central registry, so that nobody sells the same bills twice.
 
 > 1 C: "Registered with CERSAI"
 
-N041 · A factor has bought bills without recourse. The buyer goes bankrupt. Whose loss is it?
+N041 · A factor has bought bills without recourse, and the buyer goes bankrupt. Who bears the loss?
 
 > 1 C: "Without recourse, buyer bankrupt → loss for?" · H: 6 s
 
-N042 · That of the factor.
+N042 · The factor.
 
 > 1 C: "Factor"
 
-N043 · Three on TReDS, just for repetition. The small seller, the large buyer, and those who bid. What is the greatest gain for the small one?
+N043 · On TReDS, a small seller, a large buyer and the financiers meet. What is the biggest advantage for the small seller?
 
 > 1 C: "TReDS: seller, buyer, financiers → main gain for the MSME?" · H: 7 s
 
@@ -194,57 +194,57 @@ N044 · Quick money, and without recourse.
 
 > 1 C: "Quick finance, without recourse"
 
-N045 · How much of its own money may a bank put into such a factoring company? Ten per cent of its capital and reserves.
+N045 · A bank can also invest in a factoring company, but only up to ten per cent of its own capital and reserves.
 
 > 1 C: "Bank's investment in a factoring company: at most 10 % of capital and reserves"
 
 ## Other things beside
 
-N046 · What else does a bank do beside banking?
+N046 · Let us go quickly through a few more services beside banking.
 
 > 1 C: "Other para-banking"
 
-N047 · It leases machines to companies. This counts as a loan.
+N047 · A bank can lease machines to companies. That is treated as a loan.
 
 > 1 C: "EQUIPMENT LEASING, hire purchase: treated as LOANS"
 
-N048 · It sells bonds of the state in small pieces.
+N048 · It can sell government bonds to the public.
 
 > 1 C: "Retail sale of GOVERNMENT SECURITIES"
 
-N049 · It collects taxes for the state, and pays out pensions. For this RBI appoints it, and pays it a commission.
+N049 · It collects taxes and pays pensions for the government. RBI appoints it as an agency bank for that, and pays it a commission.
 
 > 1 C: "GOVERNMENT BUSINESS as AGENCY BANK of RBI: commission"
 
-N050 · Its bill for that must be with RBI within sixty days after the quarter.
+N050 · The bank must send its claim for this commission to RBI within sixty days after the end of the quarter.
 
 > 1 C: "Claim within 60 DAYS after the quarter (old: 90)"
 
-N051 · If it asks for too much, it pays a penalty. Bank rate plus two.
+N051 · If the claim is too high, it pays penal interest at two per cent above the Bank Rate.
 
 > 1 C: "Wrong claim: BANK RATE + 2 %"
 
-N052 · It can run a pension fund, through a daughter. For this it needs five hundred crore of net worth.
+N052 · It can run a pension fund through a subsidiary, if its net worth is at least five hundred crore.
 
 > 1 C: "PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %"
 
-N053 · And it takes in gold. There was a scheme for that since twenty fifteen, so that the gold might not sleep in the cupboards, and less would be brought in.
+N053 · And it can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
 
 > 1 C: "GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports"
 
-N054 · The longer deposits ended in March twenty twenty-five. The short ones, up to three years, a bank may still take.
+N054 · The medium-term and long-term gold deposits ended in March twenty twenty-five. The short-term ones, up to three years, a bank may still offer.
 
 > 1 C: "Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice"
 
-N055 · And who are these go-betweens at all, between savers and borrowers? Banks, funds, insurers.
+N055 · Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries.
 
 > 1 C: "FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds"
 
-N056 · RBI and SEBI are none. They watch.
+N056 · RBI and SEBI are not intermediaries. They are regulators.
 
 > 1 C: "NOT intermediaries: RBI, SEBI, IRDAI (regulators)"
 
-N057 · A bank, a mutual fund, SEBI. Which one is no go-between?
+N057 · A bank, a mutual fund, SEBI. Which one is not a financial intermediary?
 
 > 1 C: "Bank · mutual fund · SEBI → not an intermediary?" · H: 6 s
 
@@ -254,45 +254,45 @@ N058 · SEBI.
 
 ## Wyra, Errupalem Commercial Bank
 
-N059 · Now some practice. In Wyra, Navya of Errupalem Commercial Bank is asked all day about things that are not banking.
+N059 · Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions about services beside banking.
 
 > 1 C: "Case: Errupalem Commercial Bank, Wyra · Navya"
 
-N060 · A teacher has an empty share account. She fears a fine. Is there one?
+N060 · A teacher has an empty demat account, and she is afraid of a fine for low balance. Is there one?
 
 > 1 C: "Q1. Empty demat account → fine for minimum balance?" · H: 5 s
 
-N061 · No.
+N061 · No. A demat account has no minimum balance.
 
 > 1 C: "No minimum balance"
 
-N062 · A weaver sold bills to a factor, with recourse. The shop has not paid. What will happen?
+N062 · A weaver sold his bills to a factor, with recourse. The shop that bought his cloth has not paid. Who bears the loss?
 
 > 1 C: "Q2. With recourse, buyer has not paid → ?" · H: 7 s
 
-N063 · He must give the money back.
+N063 · The weaver. He must pay the money back to the factor.
 
 > 1 C: "The seller pays back"
 
-N064 · An uncle has old share papers, and wants to sell them on the exchange. What must he do first?
+N064 · An uncle has old share certificates on paper, and he wants to sell them on the exchange. What must he do first?
 
 > 1 C: "Q3. Paper shares, wants to sell → first?" · H: 6 s
 
-N065 · Put them into the book.
+N065 · Dematerialise them.
 
 > 1 C: "Dematerialise"
 
-N066 · And Mr Lewis, the manager, says, we are a depository. Is that right?
+N066 · And Mr Lewis, the manager, says, our bank is a depository. Is that right?
 
 > 1 C: "Q4. The bank is a depository?" · H: 5 s
 
-N067 · No. A participant.
+N067 · No. It is a depository participant.
 
 > 1 C: "No: a depository participant"
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. What are the two depositories?
+N068 · Five from the paper. One. What are the names of the two depositories?
 
 > 1 C: "1. Two depositories?" · H: 6 s
 
@@ -300,7 +300,7 @@ N069 · NSDL and CDSL.
 
 > 1 C: "NSDL · CDSL"
 
-N070 · Two. From electronic back to paper. What is it called?
+N070 · Two. Electronic shares are turned into paper. What is this called?
 
 > 1 C: "2. Electronic → paper?" · H: 5 s
 
@@ -312,11 +312,11 @@ N072 · Three. Can a minor have a demat account?
 
 > 1 C: "3. Demat account for a minor?" · H: 5 s
 
-N073 · Yes, alone, run by the guardian.
+N073 · Yes, as the sole holder, and the guardian operates it.
 
 > 1 C: "Yes: sole holder, guardian operates"
 
-N074 · Four. Who bears the loss without recourse?
+N074 · Four. In factoring without recourse, who bears the loss if the buyer does not pay?
 
 > 1 C: "4. Without recourse: loss?" · H: 5 s
 
@@ -324,25 +324,25 @@ N075 · The factor.
 
 > 1 C: "Factor"
 
-N076 · Five. Who is the agent of the depository?
+N076 · Five. Who works as the agent of a depository?
 
 > 1 C: "5. Agent of the depository?" · H: 5 s
 
-N077 · The participant.
+N077 · The depository participant.
 
 > 1 C: "Depository participant"
 
 ## From memory
 
-N078 · The frame hangs straight again, so let us check three things from memory. One. Who gets the dividend, the depository, or you?
+N078 · The frame hangs straight again, so let us check three things from memory. One. Who gets the dividend on electronic shares, the depository or you?
 
 > 1 C: "Memory 1: dividend goes to?" · H: 5 s
 
-N079 · You. Two. What are the three kinds of factoring?
+N079 · You do. Two. What are the three kinds of factoring?
 
 > 1 C: "Memory 2: three kinds of factoring?" · H: 8 s
 
-N080 · With, without, and with limited recourse. And the last one. Where is each sale of a bill registered?
+N080 · With recourse, without recourse, and with limited recourse. And the last one. Where is the sale of bills registered?
 
 > 1 C: "Memory 3: registered with?" · H: 5 s
 
@@ -350,11 +350,11 @@ N081 · With CERSAI.
 
 > 1 C: "CERSAI"
 
-N082 · Purushottam has found them on his phone. Eight hundred, it says there. He holds it up beside the frame, and is a little disappointed.
+N082 · Purushottam has found his shares on his phone. Eight hundred, it says there. He holds the phone up beside the frame, and is a little disappointed.
 
 > 1 M: centre "D10: beside the bank" · "Depository NSDL, CDSL · bank = participant" · "Demat, remat · no minimum · minor alone" · "Factoring: with, without, limited recourse · CERSAI" · "Agency for Government: 60 days" · "Gold scheme, pension fund 500 crore"
 
-N083 · And with the money from the flat, he will buy a smaller one after all. But for the rest he needs a loan. What does the bank want to see first?
+N083 · Now he wants to buy the smaller flat after all. For a part of the price he needs a loan. What does the bank look at first?
 
 > 1 C: "Homework: a home loan: what does the bank look at first?"
 

@@ -132,7 +132,7 @@ N029 · And health policies for the whole family. Here the books are not of one 
 
 > 1 C: "HEALTH POLICY for self and family: here SOCIAL, elsewhere SAFETY → look at the options"
 
-N030 · And mutual funds, also by a small sum each month, the systematic investment plan.
+N030 · And mutual funds, including investing a small fixed sum every month through a systematic investment plan, or S-I-P.
 
 > 1 C: "MUTUAL FUNDS · SIP"
 
@@ -234,7 +234,7 @@ N053 · Rahmath ties up the file. The five levels from the bottom up. Physiologi
 
 > 1 C: "PHYSIOLOGICAL → SAFETY → SOCIAL → ESTEEM → SELF-ACTUALISATION"
 
-N054 · In the options you will find guests who do not belong. Urgent needs. Intellectual needs. They are not among the five.
+N054 · In exam options you will often see distractor terms that do not belong, such as urgent needs or intellectual needs, neither is among Maslow's five.
 
 > 1 C: ""Urgent needs" ✗ · "intellectual needs" ✗"
 

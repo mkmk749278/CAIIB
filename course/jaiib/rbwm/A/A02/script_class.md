@@ -48,7 +48,7 @@ N009 · And how much of its business is retail, how much is companies, how much 
 
 > 1 C: "3. BUSINESS MIX"
 
-N010 · In the paper a fourth one stands beside them, the city where the bank has its registered office. Does that city decide the model?
+N010 · In the exam paper, a fourth option often appears alongside them: the city where the bank has its registered office. Does that city decide the model?
 
 > 1 C: "City of the registered office: does it decide?" · H: 5 s
 
@@ -82,7 +82,7 @@ N017 · The book says it nicely. Small enough to be flexible, and large enough t
 
 > 1 C: "Small enough to be FLEXIBLE, large enough to exercise CONTROL"
 
-N018 · And how does the chairman lead such a unit? He does not tell the head what to do each day. They agree on a goal, say, ten thousand new home loans this year. The way there is his own affair.
+N018 · And how does the chairman lead such a unit? He does not tell the head what to do each day. They agree on a goal, say, ten thousand new home loans this year. How he reaches that goal is up to him.
 
 > 1 C: "Agree on the goal, leave the way free"
 
@@ -332,7 +332,7 @@ N076 · A horizontal one.
 
 ## The chain of hands
 
-N077 · One more picture goes into the last corner of the sheet. A loan passes through many hands. One finds the customer, one checks him, one keeps the account, one collects.
+N077 · One more picture goes into the last corner of the sheet. A loan passes through many hands. One team finds the customer, one verifies the application, one maintains the account, and one handles collection.
 
 > 1 C: "Find → check → serve → collect"
 
@@ -374,7 +374,7 @@ N086 · To a strategic business unit.
 
 > 1 C: "SBU, led by MBO"
 
-N087 · And whom does it copy with that? The public sector banks, or the foreign and new private banks?
+N087 · And which group of banks is it following here? The public sector banks, or the foreign and new private banks?
 
 > 1 C: "Q3. Typical of which banks?" · H: 5 s
 

@@ -90,7 +90,7 @@ Credibility, you can believe them. And security, you have no risk and no doubt.
 
 Three begin with a C. And because of that, there is always a fourth C in the options which does not belong. Communication.
 
-Communication belongs to empathy. If I want to care for someone, I must be easy to reach, I must speak so that he understands, and I must understand him.
+Communication belongs to empathy, which has three parts: access, being easy to reach, communication, and understanding the customer.
 
 Before that, the three researchers had ten points. Then they packed them into these five. That is why some of them have others inside.
 
@@ -122,7 +122,7 @@ Chethan, our new sales officer, turns white. She was sent to test us, dressed li
 
 She looks at how long it takes, how the staff behave, and if we tell the truth about charges.
 
-For years, an institution did this for all of India, the Banking Codes and Standards Board, B-C-S-B-I. It existed from two thousand six until two thousand nineteen.
+For years, an institution did this across the country, the Banking Codes and Standards Board of India, B-C-S-B-I, which existed from two thousand six until two thousand nineteen.
 
 Chethan asks, but is it fair to come in secret? Poornima says, would you have been so friendly if you had known?
 
@@ -140,7 +140,7 @@ Cheque book, ATM card, internet banking, locker, loan, credit card.
 
 Also cheques for other people, third-party cheques.
 
-Would it be allowed to refuse him the internet banking, for his own safety? (pause 5 seconds)
+Is the bank allowed to refuse him internet banking for his own safety? (pause 5 seconds)
 
 No.
 

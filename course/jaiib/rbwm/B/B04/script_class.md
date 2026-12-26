@@ -60,7 +60,7 @@ N012 · You see also how risk and score go against each other. The higher the sc
 
 > 1 C: "HIGHER score → LOWER probability of default"
 
-N013 · Default means, he does not pay what he owes.
+N013 · In banking, stopping payment is called default, it means he does not pay what he owes.
 
 > 1 C: "Default = does not pay"
 
@@ -200,7 +200,7 @@ N045 · But if a bank asks because you want a loan, it is a hard enquiry. One do
 
 > 1 C: "HARD enquiry: a lender asks → many in a short time LOWER the score"
 
-N046 · In one week, Akash looked at his own report three times, and four lenders asked about him. Which of these seven looks can hurt his score?
+N046 · In one week, Akash looked at his own report three times, and four lenders asked about him. Which of these seven checks can hurt his score?
 
 > 1 C: "3 own looks + 4 by lenders → which ones can hurt?" · H: 7 s
 
@@ -210,7 +210,7 @@ N047 · Only the four by the lenders.
 
 ## Red lamps
 
-N048 · Rahmath has a second paper, of a customer who was refused last week. The name is covered. She shows us where the red lamps are.
+N048 · Rahmath has a second paper, of a customer who was refused last week. The name is covered. She shows us where the red flags are.
 
 > 1 C: "Warning signs in a report"
 
@@ -246,7 +246,7 @@ N056 · Even the little purchases, buy now, pay later. They are loans as well, a
 
 > 1 C: "BUY NOW, PAY LATER = a loan, REPORTED"
 
-N057 · But three days of grace there are. A card is only reported as overdue if you are more than three days late.
+N057 · Still, there is a three-day grace period. A card is only reported as overdue if you are more than three days late.
 
 > 1 C: "Credit card: "past due" only after MORE THAN 3 DAYS"
 

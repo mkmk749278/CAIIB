@@ -46,11 +46,11 @@ The rain, says Lokesh, the cashier. People laugh, but our manager Poornima does 
 
 If the rain fails, the farmers around us earn less, the shops sell less, and nobody wants a loan. That is bigger than any bank.
 
-Such things concern the whole economy of the country. So we call them macroeconomic factors. Macro means large.
+Picture three circles around our profit. The outermost circle is the whole economy of the country, what we call macroeconomic factors, where macro means large.
 
 The first one is growth. When the country produces more, G-D-P grows, and people borrow and pay back. The profit of banks goes up.
 
-G-D-P is the value of all that a country makes in a year.
+G-D-P, Gross Domestic Product, is the total value of all goods and services a country produces in a year.
 
 The second one is inflation, rising prices. Our salaries and our bills go up, and the customers have less left to save. The profit goes down.
 
@@ -156,7 +156,7 @@ And good work must be seen, with a word of praise, or with a reward.
 
 But careful with goals. If I count only how many cards you sell, you will sell a card to a man who needs none. So the goals must fit a profit that lasts, not only numbers.
 
-And the third is clean hands. One big fine from RBI, or one scandal in the newspaper, eats the work of years.
+And the third is strong compliance and clean hands, one big fine from RBI, or one scandal in the newspaper, eats up the work of years.
 
 A bank buys the best software in the country, and does not train its staff and does not tell them their goals. Will the profit per employee rise by itself? (pause 6 seconds)
 

@@ -48,7 +48,7 @@ N009 · How much may be in it, and how much she may draw, the bank decides. It l
 
 > 1 C: "LIMITS: set by the bank's own policy"
 
-N010 · This has been so since July twenty twenty-five.
+N010 · RBI brought in this rule in July twenty twenty-five.
 
 > 1 C: "Rules since 1 JULY 2025"
 
@@ -128,11 +128,11 @@ N028 · He needs no witness from outside. Only when he draws cash, a second pers
 
 > 1 C: "No OUTSIDE witness · CASH withdrawal: before a second BANK employee"
 
-N029 · And at the machine, a voice speaks to him, and he feels the keys.
+N029 · And at a talking ATM, a voice guides him, and he feels the Braille keys.
 
 > 1 C: "TALKING ATM with BRAILLE keys"
 
-N030 · Also for him there is a counter where he does not have to wait.
+N030 · There is also a dedicated counter for him so he does not have to wait in line.
 
 > 1 C: "PRIORITY counter for old and disabled customers"
 

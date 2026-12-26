@@ -18,7 +18,7 @@ N002 · He is Somashekhar, the father of Chethan, our new sales officer. He work
 
 > 1 C: "Somashekhar, Chethan's father"
 
-N003 · He looks around the hall. In all my years, he says, no bank ever asked me if I wanted a loan. Now they telephone me during my nap.
+N003 · He looks around the hall. In all my years, he says, no bank ever asked me if I wanted a loan. Now they call me on the phone during my nap.
 
 > 1 C: ""Now they telephone me during my nap""
 
@@ -300,7 +300,7 @@ N069 · Chethan has an answer ready. Then we cut costs, he says. Half the staff,
 
 > 1 C: ""Just cut costs" → good for the long run?" · H: 6 s
 
-N070 · No. You can cut until nobody is left who can do the work. The bank must get the most out of every rupee and every person it uses, and at the same time build up new skills.
+N070 · No. You can cut until nobody is left who can do the work. The bank must get the most out of every rupee and every person it uses, and at the same time build capability for the long term.
 
 > 1 C: "Highest RETURN PER RESOURCE used + build long-term CAPABILITY"
 

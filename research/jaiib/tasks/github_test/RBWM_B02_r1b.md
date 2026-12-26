@@ -64,7 +64,7 @@ In the smallest box is the bare thing itself. A piece of soap without a name, th
 
 With us, that is a simple savings account or a plain fixed deposit. Money goes in safely, money comes out.
 
-Here all banks are alike. So it is the product with the smallest difference between one bank and the next.
+Here all banks are alike, so the generic product is the least differentiated, there is the smallest difference between one bank and the next.
 
 The second box. What does everybody take for granted? A soap must have paper around it and must not break. That is the expected product.
 
@@ -110,7 +110,7 @@ A product lives like a person. It is born, it grows, it stands in the middle of 
 
 First, the introduction. Nobody knows it. You sell little, and you spend a lot on advertising. So there is no profit, more likely a loss.
 
-Second, the growth. It goes from mouth to mouth, the sales shoot up.
+Second is growth: it spreads by word of mouth, and sales shoot up.
 
 Here, for the first time, what comes in is as much as what goes out. No loss any more, and no profit yet. This is the break-even point.
 

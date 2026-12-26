@@ -70,13 +70,13 @@ And a savings account may not go below zero. An overdraft is for the current acc
 
 Yellamma's neighbours have a self-help group, twelve women who save together. May they have one? Yes. For the opening we check only the office bearers.
 
-The other nine we check when the group gets a loan.
+The remaining members we check when the group gets a loan.
 
 A trading company wants a savings account, because of the interest. What do you answer? (pause 5 seconds)
 
 No. For business there is the current account.
 
-How much do I get, asks Yellamma? In old times RBI told each bank the rate. That is over since twenty eleven.
+How much do I get, asks Yellamma? Earlier, RBI told each bank the rate. That ended in twenty eleven.
 
 Today each bank fixes it itself, and its board must approve the policy.
 
@@ -90,7 +90,7 @@ The balance of each evening counts. Even if the money was there for only four da
 
 And it is paid out every three months, or more often. No longer every six.
 
-Even if the police has frozen an account, the interest goes on.
+Even if the police have frozen an account, the interest goes on.
 
 A bank pays two and a half per cent up to fifty thousand rupees, and three per cent from there up to one lakh. Is that allowed? (pause 7 seconds)
 
@@ -132,7 +132,7 @@ In one month, not more than ten thousand may go out.
 
 And in one year, not more than one lakh may come in.
 
-Fifty, ten, and one hundred, in thousands. Money from the government is not counted in the balance.
+Fifty thousand balance, ten thousand out a month, and one lakh in a year. Money from the government is not counted in the balance.
 
 And from abroad nothing may come into it.
 
@@ -146,7 +146,7 @@ A man has a small account with forty-six thousand in it. His brother in Oman wan
 
 One. Forty-nine thousand would be within the limit, but money from abroad is not allowed.
 
-In the end she chooses a third one, which her daughter has too. Pradhan Mantri Jan Dhan Yojana, the scheme that wants to bring everybody into a bank.
+There is also a third option, which her daughter already has: Pradhan Mantri Jan Dhan Yojana, the scheme that brings everybody into a bank.
 
 No minimum balance here either. And a RuPay card, with an accident insurance of two lakh in it.
 
