@@ -198,7 +198,7 @@ N044a · A quick example, so that it stays. The population standard deviation is
 
 > 1 S: Given box "σ = 12 · n = 144 · N = 400" · 2 N: "multiplier = √((N − n) ÷ (N − 1))" · H: 18 s
 
-N044b · First, twelve divided by the square root of one hundred and forty-four gives twelve divided by twelve, which is one. For the multiplier, four hundred minus one hundred and forty-four is two hundred and fifty-six, divided by four hundred minus one, which is three hundred and ninety-nine, giving zero point six four one six; its square root is zero point eight zero, so the Standard Error shrinks from one to zero point eight.
+N044b · First, twelve divided by the square root of one hundred and forty-four. That is twelve divided by twelve, which is one. Now the multiplier. Four hundred minus one hundred and forty-four is two hundred and fifty-six. Below stands four hundred minus one, three hundred and ninety-nine. Divide them, and you get zero point six four one six. Its square root is zero point eight zero. So the Standard Error shrinks from one to zero point eight.
 
 
 > 1 B: calculator "256 ÷ 399 = 0.6416 · √ = 0.80 · 1 × 0.80 = 0.80"
