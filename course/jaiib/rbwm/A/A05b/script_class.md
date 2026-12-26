@@ -32,7 +32,7 @@ N005 · If the rain fails, the farmers around us earn less, the shops sell less,
 
 > 1 C: "Farmers earn less → shops sell less → fewer loans"
 
-N006 · Such things concern the whole economy of the country. So we call them macroeconomic factors. Macro means large.
+N006 · Picture three circles around our profit. The outermost circle is the whole economy of the country, what we call macroeconomic factors, where macro means large.
 
 > 1 C: "1. MACROECONOMIC factors: the whole economy"
 
@@ -40,7 +40,7 @@ N007 · The first one is growth. When the country produces more, G-D-P grows, an
 
 > 1 C: "GDP GROWTH → bank profit UP"
 
-N008 · G-D-P is the value of all that a country makes in a year.
+N008 · G-D-P, Gross Domestic Product, is the total value of all goods and services a country produces in a year.
 
 > 1 C: "GDP = value of all goods and services made in a year"
 
@@ -262,7 +262,7 @@ N060 · But careful with goals. If I count only how many cards you sell, you wil
 
 > 1 C: "Goals tied to LASTING profit, not to volume alone"
 
-N061 · And the third is clean hands. One big fine from RBI, or one scandal in the newspaper, eats the work of years.
+N061 · And the third is strong compliance and clean hands, one big fine from RBI, or one scandal in the newspaper, eats up the work of years.
 
 > 1 C: "COMPLIANCE and governance: no penalties, no loss of reputation"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · A letter with a maple leaf on the stamp has come to Bhadra Bank in Davanagere. Dear Sir, it begins, I believe I once had some money with you. Read on with us, the handwriting is difficult.
+N001 · A letter with a maple leaf on the stamp has come to Bhadra Bank in Davanagere. Dear Sir, it begins, I believe I once had some money with you. Let us read what it says.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -18,17 +18,17 @@ N002 · It is from Prabhakar, who lives in Toronto. In twenty fifteen he drew tw
 
 > 1 C: "Last withdrawal: 2015"
 
-N003 · You have carried this question since our last class. Eleven years of sleep. Where is the money?
+N003 · We ended our last class with this letter. Eleven years without a sign of life. Where is the money?
 
 > 1 C: "Homework: where is the money?"
 
-N004 · Gone, says Chethan, our sales officer. No, says Rahmath. It is only not here any more.
+N004 · Gone, says Chethan, our sales officer. No, says Rahmath. It is safe, but it is not here any more.
 
 > 1 C: "Not gone, but not here"
 
 ## How an account falls asleep
 
-N005 · When does an account sleep? If the customer does nothing with it for more than two years.
+N005 · To see what happened to it, we go through those eleven years one by one. When does an account fall asleep? If the customer has done nothing with it for more than two years.
 
 > 1 C: "INOPERATIVE account: no customer transaction for MORE THAN 2 YEARS"
 
@@ -36,11 +36,11 @@ N006 · The customer, please note. If the bank adds interest or takes a fee, tha
 
 > 1 C: "Interest or charges by the BANK do not count"
 
-N007 · But a standing order that he once gave, each month five hundred for the insurance, that counts as his.
+N007 · But a standing order that he once gave, for example five hundred rupees each month for his insurance, does count.
 
 > 1 C: "Standing instruction, auto-renewal = customer's transaction"
 
-N008 · Such an account is called inoperative. Asked very often, and always the same number, two.
+N008 · Such an account is called inoperative. The paper asks for this number again and again, two years.
 
 > 1 C: "More than 2 years: asked often"
 
@@ -48,7 +48,7 @@ N009 · The bank does not wait until then. After one year without a movement, it
 
 > 1 C: "After 1 YEAR: review and alert the customer"
 
-N010 · And a few accounts may never be counted among the sleeping ones. Those for scholarships and for money from the government.
+N010 · A few accounts are never called inoperative. Those for scholarships and for money from the government.
 
 > 1 C: "Scholarship and DBT accounts: NOT marked inoperative"
 
@@ -56,25 +56,25 @@ N011 · In an account, there has been nothing for twenty-six months, only the in
 
 > 1 C: "26 months, only bank interest → inoperative?" · H: 7 s
 
-N012 · Yes. The interest was not his doing.
+N012 · Yes. The bank paid that interest. The customer himself did nothing.
 
 > 1 C: "Yes"
 
 ## Waking it up
 
-N013 · And how do you wake it? He writes to us, or tells us in the app, and shows who he is. Fresh K-Y-C.
+N013 · And how can Prabhakar wake it up again? He writes to us, or tells us in the app, and proves who he is. That is fresh K-Y-C.
 
 > 1 C: "To ACTIVATE: request + fresh KYC"
 
-N014 · Within three working days it must be awake. And it costs nothing.
+N014 · Within three working days the account must be active again. And it costs him nothing.
 
 > 1 C: "Within 3 WORKING DAYS · NO CHARGE"
 
-N015 · While it slept, there was no penalty for a low balance either. And the interest went on.
+N015 · While it slept, there was no penalty for a low balance either, and he still got his interest.
 
 > 1 C: "No minimum balance penalty while inoperative · INTEREST continues"
 
-N016 · Afterwards we look at it more closely for six months. Because sleeping accounts are what thieves like best.
+N016 · After that we watch the account more closely for six months, because thieves like sleeping accounts best.
 
 > 1 C: "Watched for 6 MONTHS"
 
@@ -88,7 +88,7 @@ N018 · No. It is free.
 
 ## After ten years
 
-N019 · But Prabhakar did not come after two years, nor after five. After ten years, the money moves house.
+N019 · But Prabhakar did not write after two years, and not after five. When ten years are over, the money must leave our bank.
 
 > 1 C: "10 YEARS without operation or claim → UNCLAIMED DEPOSIT"
 
@@ -100,11 +100,11 @@ N021 · RBI runs it, not the government, and not the State Bank.
 
 > 1 C: "Run by RBI (BR Act, section 26A)"
 
-N022 · And each amount gets a number, so that it can be found.
+N022 · Each such account gets its own number, so that the money can be found again.
 
 > 1 C: "Each has a unique number (UDRN)"
 
-N023 · Once a year, within thirty days after the end of the year, each bank reports to RBI what has not been claimed.
+N023 · Once a year, within thirty days after the end of the year, each bank reports to RBI which deposits nobody has claimed.
 
 > 1 C: "Yearly RETURN to RBI within 30 DAYS after 31 December"
 
@@ -112,15 +112,15 @@ N024 · So the money of Prabhakar is there since last year. Is it lost? No. He o
 
 > 1 C: "Owner or heirs can still CLAIM it from the bank"
 
-N025 · Two years, and ten years. What happens after which?
+N025 · Two years, and ten years. What happens to the account after each of them?
 
 > 1 C: "2 years → ? · 10 years → ?" · H: 10 s
 
-N026 · After more than two years, inoperative. After ten, unclaimed, and off to the fund.
+N026 · After more than two years it is inoperative. After ten years the money goes to the fund at RBI.
 
 > 1 C: "2: inoperative · 10: unclaimed → DEAF"
 
-N027 · Another thing can also stop an account. A retired teacher had not renewed his K-Y-C for ten years, and answered no message. Suddenly his transfer failed. The account did not sleep. What was the reason?
+N027 · One more case looks the same, but it is not. A retired teacher had not renewed his K-Y-C for ten years, and answered no message. Suddenly his transfer failed, although he used the account every month. What was the reason?
 
 > 1 C: "KYC not renewed after 10 years, transfer fails → why?" · H: 9 s
 
@@ -130,15 +130,15 @@ N028 · His periodic K-Y-C was overdue, so the bank had put a limit on the accou
 
 ## Whom shall we call?
 
-N029 · Prabhakar has no wife and no children. If he had died there, whom would we have called?
+N029 · Back to the letter from Toronto. Prabhakar has no wife and no children. If he had died there, whom would we have called? We would have needed a name.
 
 > 1 C: "Whom do we call?"
 
-N030 · At this moment Gulzar Begum comes in with four grown children, and each of them wants to speak first. That is the right moment for the next word.
+N030 · At this moment Gulzar Begum comes in with four grown children. She has come for exactly that, to give us a name.
 
 > 1 C: "Gulzar Begum and her four children"
 
-N031 · A nominee is the person to whom the bank pays after a death. Only one signature, and the family has it easier.
+N031 · A nominee is the person to whom the bank pays after a death. It makes things much easier for the family.
 
 > 1 C: "NOMINEE: the bank pays him after the death"
 
@@ -146,7 +146,7 @@ N032 · It is in the Banking Regulation Act. For deposits Section forty-five Z-A
 
 > 1 C: "Deposits: SECTION 45ZA · lockers: SECTION 45ZE"
 
-N033 · Until autumn twenty twenty-five, she could name only one. She had four children, and three were hurt.
+N033 · Until October twenty twenty-five, she could name only one. She had four children, and three were hurt.
 
 > 1 C: "Before: only ONE nominee"
 
@@ -162,11 +162,11 @@ N036 · There are two ways. Either all at once, each with a share. Forty, thirty
 
 > 1 C: "1. SIMULTANEOUS: together, with SHARES in per cent"
 
-N037 · Or one after the other. The second only comes in if the first is no longer alive. That is successive nomination.
+N037 · Or one after the other. The second one gets the money only if the first is no longer alive. That is successive nomination.
 
 > 1 C: "2. SUCCESSIVE: one after the other; next one only if the earlier one has DIED"
 
-N038 · For a deposit she can choose. For a locker, there is only one after the other.
+N038 · For a deposit she can choose between the two. For a locker, only the successive kind is allowed.
 
 > 1 C: "DEPOSIT: either way · LOCKER and safe custody: only SUCCESSIVE"
 
@@ -186,17 +186,17 @@ N042 · And if two people have rented a locker together, both must sign the nomi
 
 > 1 C: "JOINT locker: nomination by ALL hirers together"
 
-N043 · And you can always change your mind. Make it, cancel it, change it. In old times there was a form for each of the three.
+N043 · And you can always change your mind. Make it, cancel it, change it. Earlier there were separate forms for each of the three actions.
 
 > 1 C: "MAKE · CANCEL · CHANGE (old forms DA1, DA2, DA3; since Nov 2025 one form)"
 
 ## When somebody has died
 
-N044 · Now we suppose the worst. A depositor has died, the family brings the papers. How long may the bank take?
+N044 · What happens with this name when the worst comes? A depositor has died, and the family brings the papers. How long may the bank take to pay?
 
 > 1 C: "Claim after a death"
 
-N045 · Fifteen calendar days, from the day when all papers are there. Asked twelve times.
+N045 · Fifteen calendar days, from the day when all the papers are there. This has been asked twelve times.
 
 > 1 C: "15 CALENDAR DAYS from receipt of all documents (asked 12 times)"
 
@@ -204,7 +204,7 @@ N046 · If it takes longer, and it is the bank's fault, then it pays interest. T
 
 > 1 C: "Late by the bank's fault → BANK RATE + 4 % a year"
 
-N047 · For a locker it was different, you remember, five thousand rupees for each day.
+N047 · For a locker the compensation is different. You remember it, five thousand rupees for each day.
 
 > 1 C: "LOCKER: Rs 5,000 A DAY"
 
@@ -212,7 +212,7 @@ N048 · And if there is no nominee? Up to fifteen lakh, the bank makes it easy. 
 
 > 1 C: "NO nominee: up to Rs 15 LAKH: simple procedure, no court paper"
 
-N049 · With two people in a deposit, the nominee has to wait. He only comes in when both have died.
+N049 · If two people hold a deposit together, the nominee has to wait. He gets the money only when both have died.
 
 > 1 C: "JOINT deposit: nominee's right only after ALL holders have died"
 
@@ -226,7 +226,7 @@ N051 · No. The mother is still alive.
 
 ## Three small rules from the counter
 
-N052 · While the five are still talking, Lokesh, our cashier, has three questions at once.
+N052 · While Gulzar Begum fills in her form, Lokesh at the cash counter has three customers. Each of them asks about a small rule that also belongs to savings accounts.
 
 > 1 C: "Three rules at the counter"
 
@@ -234,11 +234,11 @@ N053 · A man brings a cheque from the first of February. Today is the twentieth
 
 > 1 C: "CHEQUE, DEMAND DRAFT: valid 3 MONTHS from the date"
 
-N054 · A woman without an account wants cash for a cheque. She can have it, if the cheque is open, without the two lines, and only at the bank on which it is drawn.
+N054 · A woman without an account wants cash for a cheque. She can have it if the cheque is not crossed, and only at the branch of the bank on which it was drawn.
 
 > 1 C: "Cash without an account: only an OPEN (uncrossed) cheque, at the DRAWEE bank"
 
-N055 · Whoever has two lines across the cheque, gets the money only into an account.
+N055 · If a cheque has two lines across it, it is a crossed cheque, and the money goes only into an account.
 
 > 1 C: "CROSSED cheque → only into an account"
 
@@ -246,15 +246,15 @@ N056 · And a man would like to buy a draft of sixty thousand, with cash. No. Fr
 
 > 1 C: "DRAFT of Rs 50,000 and above: NOT for cash"
 
-N057 · Then the passbook. It is free, and in it must be the address and telephone number of the branch, its code, and how much of the deposit is insured.
+N057 · And there are three things that a savings customer gets free of charge. The first is the passbook. It must show the address and telephone number of the branch, its code, and how much of the deposit is insured.
 
 > 1 C: "PASSBOOK free: branch address, phone, IFSC, MICR, insurance cover"
 
-N058 · And twenty-five cheque leaves a year are free in a savings account.
+N058 · The second is twenty-five cheque leaves a year.
 
 > 1 C: "25 cheque leaves a year free"
 
-N059 · And sending money online by NEFT costs a savings customer nothing.
+N059 · And the third is sending money online by NEFT.
 
 > 1 C: "NEFT online: FREE for savings accounts"
 
@@ -268,7 +268,7 @@ N061 · Only the first one.
 
 ## Kottarakkara, Ithikkara Commercial Bank
 
-N062 · Now some practice. More letters with foreign stamps. In Kottarakkara, Noufal opens the post for Ithikkara Commercial Bank.
+N062 · Now some practice. In Kottarakkara, Noufal opens the post for Ithikkara Commercial Bank, and today there are four cases in it.
 
 > 1 C: "Case: Ithikkara Commercial Bank, Kottarakkara · Noufal"
 

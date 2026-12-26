@@ -82,7 +82,7 @@ N017 · Yellamma's neighbours have a self-help group, twelve women who save toge
 
 > 1 C: "SELF-HELP GROUP ✓ · KYC of the OFFICE BEARERS is enough to open"
 
-N018 · The other nine we check when the group gets a loan.
+N018 · The remaining members we check when the group gets a loan.
 
 > 1 C: "KYC of all members: when a loan is given"
 
@@ -96,7 +96,7 @@ N020 · No. For business there is the current account.
 
 ## Who sets the rate?
 
-N021 · How much do I get, asks Yellamma? In old times RBI told each bank the rate. That is over since twenty eleven.
+N021 · How much do I get, asks Yellamma? Earlier, RBI told each bank the rate. That ended in twenty eleven.
 
 > 1 C: "Rate fixed by RBI? Not since OCTOBER 2011"
 
@@ -124,7 +124,7 @@ N027 · And it is paid out every three months, or more often. No longer every si
 
 > 1 C: "Credited QUARTERLY or at shorter intervals"
 
-N028 · Even if the police has frozen an account, the interest goes on.
+N028 · Even if the police have frozen an account, the interest goes on.
 
 > 1 C: "FROZEN account: interest continues"
 
@@ -212,7 +212,7 @@ N048 · And in one year, not more than one lakh may come in.
 
 > 1 C: "IN during a year: Rs 1,00,000"
 
-N049 · Fifty, ten, and one hundred, in thousands. Money from the government is not counted in the balance.
+N049 · Fifty thousand balance, ten thousand out a month, and one lakh in a year. Money from the government is not counted in the balance.
 
 > 1 C: "50 · 10 · 100 (thousand) · government benefits not counted"
 
@@ -242,7 +242,7 @@ N055 · One. Forty-nine thousand would be within the limit, but money from abroa
 
 ## The account of the Prime Minister's scheme
 
-N056 · In the end she chooses a third one, which her daughter has too. Pradhan Mantri Jan Dhan Yojana, the scheme that wants to bring everybody into a bank.
+N056 · There is also a third option, which her daughter already has: Pradhan Mantri Jan Dhan Yojana, the scheme that brings everybody into a bank.
 
 > 1 C: "PRADHAN MANTRI JAN DHAN YOJANA (PMJDY)"
 

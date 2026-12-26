@@ -38,7 +38,7 @@ B05c narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Chethan is asking a chair for its passport. He is only practising, but at Bhadra Bank in Davanagere people have begun to look. Sit down on the other chair, before he asks that one too.
 
-Today companies and firms are coming to open current accounts. They have no face, no voice, and no date of birth in the family book.
+Today companies and firms are coming to open current accounts. They have no face, no voice, and no birth certificate.
 
 How do you find out who they are? This was the last question of the class before.
 
@@ -82,7 +82,7 @@ It cannot come to the counter. Its brain is the board of directors. So we want a
 
 The board resolution. In it is written, we open an account with this bank, and these two people may sign.
 
-The people who sign also get a power, and we do their K-Y-C.
+The people who sign are named in that resolution, and we do their K-Y-C.
 
 A young man in a fine suit says, I am the finance director, please open the account. He has only his own Aadhaar. What is missing above all? (pause 7 seconds)
 
@@ -112,7 +112,7 @@ But someone who cannot see? Of course he can. We may even help him with the cash
 
 If you like, somebody else can act for you. You give him a power of attorney. A general one for everything, or a special one for a single thing.
 
-It ends by itself, when the one who gave it dies or loses his mind.
+It ends by itself when the one who gave it dies, loses his mind, or becomes insolvent.
 
 An old man has given his nephew a power of attorney. On Sunday he dies. On Monday the nephew wants to draw money with it. May he? (pause 6 seconds)
 
@@ -136,7 +136,7 @@ Yes, just. Three by thirty is ten per cent.
 
 And a bank with one crore out of these thirty? It may only collect money for him. And in two working days it must send it on, to his main account.
 
-For a cash credit account, there is no such limit.
+For a cash credit account, which is a working-capital loan account, there is no such limit.
 
 Twice a year each bank must check this. If it finds a mistake, it tells the customer within one month, and closes or changes the account within three.
 
@@ -152,7 +152,7 @@ Term deposits can move as well.
 
 And if she wants to leave us? Then she gives back the unused cheques and the card, and pays what is still open.
 
-And whoever had to sign up to now, must also sign for the end.
+And whoever had to sign to operate the account must also sign to close it.
 
 In the press, both partners sign together. Only Farida comes to close the account. Is that enough? (pause 5 seconds)
 

@@ -264,7 +264,7 @@ N060 · So that it does not happen again, every bank has an officer for these co
 
 > 1 C: "NODAL OFFICIAL for bureau complaints in every lender"
 
-N061 · And twice a year it must ask, why do we make these mistakes?
+N061 · And twice a year it must review why these reporting mistakes happen.
 
 > 1 C: "ROOT CAUSE analysis every HALF-YEAR · quality index of data reviewed half-yearly"
 
@@ -278,7 +278,7 @@ N063 · None. A shorter history hurts, your own look does nothing, and a debit c
 
 ## Who owns the bureau?
 
-N064 · A small corner for those who like numbers. These companies know everything about us. So no single person may own much of them.
+N064 · One last set of exam rules about the bureaus themselves. Because these companies know everything about us, no single person may own much of them.
 
 > 1 C: "Ownership of a CIC"
 
@@ -298,7 +298,7 @@ N068 · A rich man wants to buy a quarter of a credit bureau. Is that possible?
 
 > 1 C: "One person, 25 % of a bureau → possible?" · H: 5 s
 
-N069 · No. Ten per cent is the end.
+N069 · No. Ten per cent is the maximum limit.
 
 > 1 C: "Max 10 %"
 

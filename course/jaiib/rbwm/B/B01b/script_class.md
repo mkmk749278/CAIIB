@@ -124,7 +124,7 @@ N027 · Three begin with a C. And because of that, there is always a fourth C in
 
 > 1 C: "COMMUNICATION ✗ not in assurance"
 
-N028 · Communication belongs to empathy. If I want to care for someone, I must be easy to reach, I must speak so that he understands, and I must understand him.
+N028 · Communication belongs to empathy, which has three parts: access, being easy to reach, communication, and understanding the customer.
 
 > 1 C: "EMPATHY = ACCESS · COMMUNICATION · UNDERSTANDING the customer"
 
@@ -192,7 +192,7 @@ N043 · She looks at how long it takes, how the staff behave, and if we tell the
 
 > 1 C: "Tests: time · behaviour · fair practice"
 
-N044 · For years, an institution did this for all of India, the Banking Codes and Standards Board, B-C-S-B-I. It existed from two thousand six until two thousand nineteen.
+N044 · For years, an institution did this across the country, the Banking Codes and Standards Board of India, B-C-S-B-I, which existed from two thousand six until two thousand nineteen.
 
 > 1 C: "BCSBI (2006 to 2019) used mystery shopping to rate banks"
 
@@ -230,7 +230,7 @@ N052 · Also cheques for other people, third-party cheques.
 
 > 1 C: "Also third-party cheques"
 
-N053 · Would it be allowed to refuse him the internet banking, for his own safety?
+N053 · Is the bank allowed to refuse him internet banking for his own safety?
 
 > 1 C: "Refuse internet banking "for his safety"?" · H: 5 s
 

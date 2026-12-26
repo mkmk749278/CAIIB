@@ -1,6 +1,6 @@
 # A03b · "The tea stall and the mill" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Profit and profitability; the three levels of profit; gross profit and its margin, with sums; the bank's own first level, net interest income; steps 4 and 5 of the plan of A03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.3, A4.4, A4.5 (profitability, profit, gross profit).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basanna (tea stall), Shanta (sweet shop). Case: Kubja Commercial Bank, Siddapura: Ashwini, Mr Nayak.
@@ -64,7 +64,7 @@ N013 · So profitability shows how well a business works, how efficient it is, a
 
 > 1 C: "Profitability measures EFFICIENCY and long-term success"
 
-N014 · In past exams they simply exchanged the two. Profit is relative, and profitability is an absolute amount, says a sentence. Is it right?
+N014 · In past exams, they simply swapped the two. Profit is relative, and profitability is an absolute amount, says a sentence. Is it right?
 
 > 1 C: ""Profit is relative, profitability is absolute" → right?" · H: 6 s
 
@@ -140,7 +140,7 @@ N031 · At the top are the sales. Take away what the sweets themselves cost, the
 
 > 1 C: "LEVEL 1: GROSS PROFIT (first level of profitability)"
 
-N032 · Then take away the running of the shop, the rent, the salaries, the light. What is left is the operating profit.
+N032 · Then take away the running costs of the shop: rent, salaries, and electricity. What is left is the operating profit.
 
 > 1 C: "LEVEL 2: OPERATING PROFIT = gross profit − operating expenses"
 
@@ -178,7 +178,7 @@ N040 · Net sales minus the cost of goods sold. That is the gross profit.
 
 > 1 C: "GROSS PROFIT = NET SALES − COGS"
 
-N041 · Net sales only means, without what was brought back.
+N041 · Net sales simply means total sales minus any goods returned by customers.
 
 > 1 C: "Net sales = sales minus returns"
 
@@ -240,7 +240,7 @@ N055 · Three hundred minus seventy-five is two hundred and twenty-five lakh. Th
 
 > 1 C: "300 − 75 = Rs 225 lakh = Rs 2.25 crore"
 
-N056 · In the third way he goes one step further down and asks for the operating profit. Take a furniture shop. In three months it sold for a hundred and twenty lakh.
+N056 · In the third way he goes one step further down and asks for the operating profit. Take a furniture shop. In three months, it had sales of a hundred and twenty lakh.
 
 > 1 C: "Way 3: down to operating profit"
 
@@ -324,7 +324,7 @@ N075 · Eighty lakh.
 
 > 1 C: "200 − 120 = Rs 80 lakh"
 
-N076 · And how large is its gross profit margin, eighty out of two hundred?
+N076 · And what is its gross profit margin, eighty out of two hundred?
 
 > 1 C: "Q2. Margin?" · H: 12 s
 

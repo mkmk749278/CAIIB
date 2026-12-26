@@ -122,7 +122,7 @@ N027 · The savings account is the liability. The unpaid card bill is the asset.
 
 > 1 C: "Savings: liability · card bill: asset"
 
-N028 · Now, who is a customer at all? A man comes in from the street. He has no account here, and he only wants to send four thousand rupees to his son.
+N028 · Now, who actually counts as a customer? A man comes in from the street. He has no account here, and he only wants to send four thousand rupees to his son.
 
 > 1 C: "No account, one money transfer"
 
@@ -218,7 +218,7 @@ N050 · Now the three upper steps of the same ladder. Their names speak of high 
 
 > 1 C: "HIGH NET WORTH: what you own minus what you owe"
 
-N051 · From four crore to forty crore a year, you are H-N-W, high net worth. The book writes it in lakhs, four hundred to four thousand.
+N051 · On this income ladder, from four crore to forty crore a year puts you in the H-N-W, or high net worth, group. The book writes it in lakhs, four hundred to four thousand.
 
 > 1 C: "4. HNW: Rs 400 to 4,000 lakh"
 
@@ -448,7 +448,7 @@ N105 · Financial intermediation.
 
 > 1 C: "Financial intermediation"
 
-N106 · Two. On which basis do banks mainly divide their retail customers?
+N106 · Two. On what basis do banks mainly divide their retail customers?
 
 > 1 C: "2. Main criterion of segmentation?" · H: 5 s
 

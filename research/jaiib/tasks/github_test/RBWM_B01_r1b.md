@@ -94,7 +94,7 @@ Then things that you give to the family, a small gold coin.
 
 And health policies for the whole family. Here the books are not of one mind. This table puts them under social needs, others under safety. Look at the options before you decide.
 
-And mutual funds, also by a small sum each month, the systematic investment plan.
+And mutual funds, including investing a small fixed sum every month through a systematic investment plan, or S-I-P.
 
 A young woman moves to a new city, joins a club and takes a car loan, so that she can go on trips with her friends. Which level? (pause 6 seconds)
 
@@ -142,7 +142,7 @@ Self-actualisation. She is not afraid of the future. She has a dream.
 
 Rahmath ties up the file. The five levels from the bottom up. Physiological, safety, social, esteem, self-actualisation.
 
-In the options you will find guests who do not belong. Urgent needs. Intellectual needs. They are not among the five.
+In exam options you will often see distractor terms that do not belong, such as urgent needs or intellectual needs, neither is among Maslow's five.
 
 Chethan has a question. So must I climb this pyramid with every customer, step by step?
 

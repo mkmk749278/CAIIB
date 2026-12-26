@@ -144,7 +144,7 @@ N032 · The third is crore and lakh in the same sum. Turn everything into lakh b
 
 > 1 C: "Crore and lakh mixed → all into LAKH first"
 
-N033 · A cement dealer sold for four crore. The goods cost two and a half crore. In lakh, what is the gross profit?
+N033 · A cement dealer had sales of four crore. The goods cost two and a half crore. In lakh, what is the gross profit?
 
 > 1 C: "400 − 250 = ?" · H: 12 s
 
@@ -178,7 +178,7 @@ N040 · Next, we add something that Shanta does not have. The fees from lockers,
 
 > 1 C: "+ OTHER INCOME (non-interest income) 5"
 
-N041 · Then we take away our running costs, salaries, rent, light, computers. Twenty-eight lakh.
+N041 · Then we take away our running costs: salaries, rent, electricity, and computers. Twenty-eight lakh.
 
 > 1 C: "− OPERATING EXPENSES 28"
 
@@ -320,7 +320,7 @@ N074 · Interest on a cash credit account, says Rahmath. And Chethan says, yes. 
 
 > 1 C: "Interest on a cash credit account → other income?" · H: 6 s
 
-N075 · No. All interest on loans is interest income, also on a cash credit or an overdraft.
+N075 · No. All interest on loans is interest income, including on a cash credit or an overdraft.
 
 > 1 C: "Interest on loans = INTEREST INCOME, not other income"
 
@@ -362,7 +362,7 @@ N084 · Thirty lakh.
 
 > 1 C: "70 − 40 = Rs 30 lakh"
 
-N085 · He wants to make the burden lighter without sending anybody away. What can he do?
+N085 · He wants to reduce the burden without cutting staff. What can he do?
 
 > 1 C: "Q4. Lower burden without cutting staff → ?" · H: 7 s
 

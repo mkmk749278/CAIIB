@@ -14,7 +14,7 @@ N001 · Two people are waiting at our manager Gowri's door in Kadamba Bank, Hosa
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Your question was whether our work ends with the signature. It does not. A loan is like a child. The birth is one day, and then come the years.
+N002 · At the end of our last class you were asked whether our work ends with the signature. It does not. A loan is like a child. The birth is one day, and then come the years.
 
 > 1 C: "Homework: after the signature the work BEGINS"
 
@@ -78,23 +78,23 @@ N016 · No. We pay you, and we want your bill.
 
 ## Every month
 
-N017 · She also has a cash credit, and each month we count her drawing power. We did that with the baker. Now it is a little harder, because her bills have a margin of their own.
+N017 · Rohini also has a cash credit account with a limit of sixty-five lakh. But she cannot always draw all of it. Each month we calculate her drawing power. That is the value of her paid stock and of the bills that shops owe her, after we keep back a margin for safety.
 
 > 1 C: "DRAWING POWER: separate margins for stock and debtors"
 
-N018 · Wood and tables for eighty lakh. Twenty of that she has not paid for. The margin on stock is a quarter. How much does the stock give her?
+N018 · First the stock. She has wood and tables for eighty lakh, but twenty lakh of that she has not paid for. So we count sixty. The margin on stock is a quarter. How much drawing power does the stock give her, in lakh?
 
 > 1 C: "Stock 80 · unpaid 20 · margin 25 % (Rs lakh) → (80 − 20) × 75 % = ?" · H: 13 s
 
-N019 · Forty-five. Eighty less twenty is sixty, and a quarter of that is the margin. Now the bills that shops owe her, forty lakh. There the margin is forty per cent. What do they give?
+N019 · Forty-five lakh. A quarter of sixty is fifteen, and that stays out. Now the bills. Shops owe her forty lakh, and here the margin is forty per cent. How much drawing power do the bills give?
 
 > 1 C: "Debtors 40 · margin 40 % → 40 × 60 % = ?" · H: 10 s
 
-N020 · Twenty-four. Together sixty-nine. But her limit is sixty-five. How much may she draw?
+N020 · Twenty-four lakh. Together with the stock that is sixty-nine. But her limit is sixty-five. How much may she draw?
 
 > 1 C: "45 + 24 = 69 · limit 65 → may draw?" · H: 7 s
 
-N021 · Sixty-five. The smaller one, always.
+N021 · Sixty-five lakh. We always take the smaller one, the drawing power or the limit.
 
 > 1 C: "Rs 65 lakh"
 
@@ -102,7 +102,7 @@ N022 · And not every bill counts. One that is older than ninety days does not, 
 
 > 1 C: "NOT counted: debts over 90 DAYS · disputed · from associate concerns"
 
-N023 · We also look at how alive the account is. Her limit is fifty lakh in this year, and five crore went through the account. How many times did the money turn over?
+N023 · We also check how active such an account is, by the turnover ratio. We divide the money that went through it in a year by the limit. Take another customer, with a limit of fifty lakh. Five crore went through the account in a year. What is the turnover ratio?
 
 > 1 C: "Turnover Rs 5 crore ÷ limit Rs 50 lakh → times?" · H: 9 s
 
@@ -112,7 +112,7 @@ N024 · Ten times. That is a healthy account.
 
 ## Every year, and from above
 
-N025 · Once a year the limit comes up for a new look. If we forget it, we have three months to put it right.
+N025 · So much for every month. Once a year we review the whole limit. If we miss that date, we have three months to complete the review.
 
 > 1 C: "Review / renewal: within 3 MONTHS of the due date"
 
@@ -120,7 +120,7 @@ N026 · And there is somebody in the bank who checks old loans, but never gave o
 
 > 1 C: "LOAN REVIEW MECHANISM (LRM): independent check after sanction · compliance, documents, early warning"
 
-N027 · RBI wants to see the big loans as well. For exposures of five crore and above, counting both loans and guarantees, we report the borrower's name every month to RBI's register for large credits, called CRILC.
+N027 · That is our own check. But RBI also wants to see the big loans. For exposures of five crore and above, counting both loans and guarantees, we report the borrower's name every month to RBI's register for large credits, called CRILC.
 
 > 1 C: "CRILC (Central Repository of Information on Large Credits): exposure Rs 5 CRORE +, MONTHLY"
 
@@ -142,11 +142,11 @@ N031 · For a bad loan of five crore or more somebody from outside counts the st
 
 ## How it looks in our own books
 
-N032 · Now to the other side of the loan. How does the bank write it in its own books, and who says how? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
+N032 · All these checks tell us whether a loan is healthy or not. And that decides how we write it in our own books. Who makes the rules for that? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
 
 > 1 C: "ACCOUNTING STANDARDS: made by ICAI · notified by the Central Government (Companies Act, 2013, s. 133)"
 
-N033 · From a healthy loan we may count the interest before it is in our hand. From a sick one only when it has come.
+N033 · For a healthy loan we may count the interest as income before it has been paid. For a bad loan, only when the money has come.
 
 > 1 C: "STANDARD loan: interest on ACCRUAL · bad loan: only on RECEIPT"
 
@@ -154,7 +154,7 @@ N034 · Even for healthy loans we put a little money aside, a provision. The ban
 
 > 1 C: "Provision on standard assets: SCHEDULE 5 · NOT netted from advances"
 
-N035 · And a penal charge is not interest. In the profit and loss account it goes to other income, Schedule fourteen.
+N035 · And if a borrower pays late, we take a penal charge. That is not interest. In the profit and loss account it goes to other income, Schedule fourteen.
 
 > 1 C: "Penal charges, fees: SCHEDULE 14, Other Income"
 
@@ -168,7 +168,7 @@ N037 · No. Other income.
 
 ## The last rupee
 
-N038 · And now Veeranna. He has a box of sweets with him and no idea what happens next. I have paid it all, he says. When do I get the papers of my house back?
+N038 · Rohini's loan has just begun. Veeranna's is over. He has a box of sweets with him, and no idea what happens next. I have paid it all, he says. When do I get the papers of my house back?
 
 > 1 C: "Loan fully repaid → original papers?"
 
@@ -190,7 +190,7 @@ N042 · Gowri takes them out of the safe with the dent. He reads his father's na
 
 ## Sakri, Panzara Commercial Bank
 
-N043 · Now some practice, in Sakri, where the peanuts come from. Mayuri has just taken over the loans at Panzara Commercial Bank.
+N043 · Now some practice. In Sakri, Mayuri has just taken over the loans at Panzara Commercial Bank, and on her first day four files need an answer.
 
 > 1 C: "Case: Panzara Commercial Bank, Sakri · Mayuri"
 
@@ -270,7 +270,7 @@ N061 · The bank.
 
 ## From memory
 
-N062 · The sweets go round. Four things, with a full mouth. One. If we miss the yearly review, within how many months must we complete it?
+N062 · The sweets go round, so let us check four things from memory. One. If we miss the yearly review, within how many months must we complete it?
 
 > 1 C: "Memory 1: overdue review within?" · H: 5 s
 

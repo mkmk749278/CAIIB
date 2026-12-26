@@ -70,7 +70,7 @@ Manjula has a passport. Yes. And a driving licence. Yes, but not a learner's lic
 
 The Aadhaar. Yes. And the voter card, yes.
 
-Two more are on the list, for people in villages. The job card of the rural work scheme, signed by an officer of the State.
+Two more are on the list, for people in villages. The NREGA job card of the rural work scheme, signed by an officer of the State.
 
 And a letter from the National Population Register, with name and address.
 
@@ -82,7 +82,7 @@ The PAN is not on the list. It is a number for the tax. We need it, but it does 
 
 Whoever has none fills in a form instead. For years that was Form sixty. The new income tax rules call it Form ninety-seven.
 
-The ration card also goes out. Its use is another one.
+The ration card also goes out. It is meant for a different purpose.
 
 In front of you are a voter card, a ration card, a PAN card, and a passport. Which two may Chethan accept as a proof of who somebody is? (pause 9 seconds)
 
@@ -98,7 +98,7 @@ Also the receipt for the property tax, or the letter about a pension from the go
 
 An uncle comes with her and says, I have been your customer for thirty years, I vouch for her. Is that a help?
 
-No more. In former times you needed such an introduction. Today the bank may not even ask for it.
+Not anymore. Earlier you needed such an introduction. Today the bank may not even ask for it.
 
 A student brings an electricity bill of the third of March. Today is the tenth of June. Is it still good? (pause 6 seconds)
 
@@ -166,11 +166,11 @@ An account in a false name, or for somebody who does not know of it, is called b
 
 Chethan asks for his papers. Why do you want to know so much, says the man. Either you open it, or I go.
 
-Then he must go. If somebody does not help us with the check, we open nothing.
+Then he must go. If somebody refuses to cooperate with KYC, we do not open the account.
 
 And when he is outside, Poornima, our manager, thinks about a report. Such a case may be suspicious.
 
-For a wallet on the phone it is similar. Without the full check, at most ten thousand rupees may be in it. With it, two lakh.
+Mobile wallets follow the same KYC logic: without full KYC, at most ten thousand rupees may be in it; with full KYC, two lakh.
 
 An old customer refuses again and again to show his new papers. May the bank just go on as before? (pause 6 seconds)
 

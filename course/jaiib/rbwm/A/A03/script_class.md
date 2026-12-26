@@ -1,6 +1,6 @@
 # A03 · "Gold Bank" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · What a bank is by law, its main risks, RBI and the kinds of banks, and the history from 1770 to the reforms; steps 1 to 3 of the plan of A03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.1, A4.2 (banking and banks in India).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Kothari (gold dealer), Savitramma (84, old customer with a tin box). Case: Gurupura Commercial Bank, Bajpe: Lavina, Mr Shenoy.
@@ -102,7 +102,7 @@ N022 · Fraud belongs here, from inside and from outside. This was asked four ti
 
 > 1 C: "Fraud and processing failures = OPERATIONAL risk (asked 4 times)"
 
-N023 · And if a court makes us pay a fine, that is legal risk, and it is counted here too.
+N023 · And if a court makes us pay a fine, that is legal risk, and it is counted under operational risk too.
 
 > 1 C: "Includes LEGAL risk"
 
@@ -202,7 +202,7 @@ N046 · And in July nineteen fifty-five the government took it over and gave it 
 
 > 1 C: "1 July 1955: Imperial Bank → STATE BANK OF INDIA"
 
-N047 · Which year brought the State Bank, then, and which one the Imperial Bank?
+N047 · In which year was the State Bank of India formed, and in which year the Imperial Bank?
 
 > 1 C: "State Bank of India · Imperial Bank → years?" · H: 8 s
 
@@ -298,7 +298,7 @@ N069 · Now some practice. We leave Savitramma to her tea, and go to a branch ne
 
 > 1 C: "Case: Gurupura Commercial Bank, Bajpe · Lavina"
 
-N070 · On Monday a travel agent opposite asks her for advice. He keeps deposits of his customers to buy tickets, and wants to call himself Travel Bank. Which section of which Act stops him?
+N070 · On Monday, a travel agent from across the street asks her for advice. He keeps deposits of his customers to buy tickets, and wants to call himself Travel Bank. Which section of which Act stops him?
 
 > 1 C: "Q1. "Travel Bank" → which section, which Act?" · H: 9 s
 
@@ -340,7 +340,7 @@ N079 · Nineteen sixty-nine. Thirteen others and his own make fourteen.
 
 ## Five questions, the way they come in the paper
 
-N080 · Five from the paper. One. Six banks were nationalised in one year. Which year?
+N080 · Five from the paper. One. In which year were six banks nationalised?
 
 > 1 C: "1. Six banks → year?" · H: 5 s
 

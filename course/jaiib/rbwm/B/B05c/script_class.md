@@ -14,7 +14,7 @@ N001 · Chethan is asking a chair for its passport. He is only practising, but a
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Today companies and firms are coming to open current accounts. They have no face, no voice, and no date of birth in the family book.
+N002 · Today companies and firms are coming to open current accounts. They have no face, no voice, and no birth certificate.
 
 > 1 C: "A company has no face"
 
@@ -108,7 +108,7 @@ N023 · The board resolution. In it is written, we open an account with this ban
 
 > 1 C: "BOARD RESOLUTION: opens the account and names who may sign"
 
-N024 · The people who sign also get a power, and we do their K-Y-C.
+N024 · The people who sign are named in that resolution, and we do their K-Y-C.
 
 > 1 C: "+ POWER to officers · KYC of those who sign"
 
@@ -170,7 +170,7 @@ N038 · If you like, somebody else can act for you. You give him a power of atto
 
 > 1 C: "POWER OF ATTORNEY: GENERAL (many acts) · SPECIAL (one act)"
 
-N039 · It ends by itself, when the one who gave it dies or loses his mind.
+N039 · It ends by itself when the one who gave it dies, loses his mind, or becomes insolvent.
 
 > 1 C: "Ends when the giver DIES, becomes insane or insolvent"
 
@@ -220,7 +220,7 @@ N050 · And a bank with one crore out of these thirty? It may only collect money
 
 > 1 C: "Bank below 10 %: only a COLLECTION account · forward within 2 WORKING DAYS"
 
-N051 · For a cash credit account, there is no such limit.
+N051 · For a cash credit account, which is a working-capital loan account, there is no such limit.
 
 > 1 C: "CASH CREDIT account: no restriction"
 
@@ -254,7 +254,7 @@ N058 · And if she wants to leave us? Then she gives back the unused cheques and
 
 > 1 C: "CLOSING: unused CHEQUES + CARD back · charges and overdraft paid"
 
-N059 · And whoever had to sign up to now, must also sign for the end.
+N059 · And whoever had to sign to operate the account must also sign to close it.
 
 > 1 C: "Signatures as per the mode of operation"
 

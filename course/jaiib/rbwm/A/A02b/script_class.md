@@ -140,7 +140,7 @@ N031 · Then comes corporate banking, with its few large loans. And at the end i
 
 > 1 C: "INVESTMENT > CORPORATE > RETAIL"
 
-N032 · But did we not say that retail has the wider spread? Yes, on a single loan. The order is about the whole business, its danger and its chances.
+N032 · But did we not say that retail has the wider spread? Yes, on a single loan. This ranking is about the whole business line, its overall risk and return.
 
 > 1 C: "Spread on one loan: retail wider · total risk and return: retail lowest"
 
@@ -234,7 +234,7 @@ N053 · On Rahmath's screen, one name is yellow. A weaver from the other shift h
 
 > 1 C: "A missed instalment"
 
-N054 · Late payment has a fine name, delinquency. RBI wants us to see it early, long before the loan is lost.
+N054 · In banking, late payment has a formal name: delinquency. RBI wants us to see it early, long before the loan is lost.
 
 > 1 C: "DELINQUENCY = payment is late"
 
@@ -330,7 +330,7 @@ N076 · No. It gives a promise and takes a fee.
 
 ## Five questions, the way they come in the paper
 
-N077 · Five from the paper. One. What is the first thing to explain when you compare retail and corporate banking?
+N077 · Five from the paper. One. What is the main difference to start with when you compare retail and corporate banking?
 
 > 1 C: "1. Main difference: retail and corporate?" · H: 6 s
 
