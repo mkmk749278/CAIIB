@@ -1,6 +1,6 @@
-# D11 · "We'd Share" · CLASS EDITION (r1, with cue sheet)
+# D11 · "We'd Share" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 9 / 9 / 9 · Gemini 1 r4: 8 / 8 / 8.5 / 8.5; their points mended
 - Syllabus: D10.1 to D10.4 — Indian Partnership Act, 1932: definition, essentials, kinds, number of partners, partnership and LLP.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Nagaveni's brother Chandrappa (he); see `story_D.md` and `D_status.md`.
@@ -93,14 +93,14 @@ N024 · No. They only own it together.
 N025 · And four more people get a share of the profit and still aren't partners. The first is somebody who's lent money, and takes a share of the profit instead of interest.
 > 3 C: "✗ 1. LENDER paid by a share of profit"
 
-N026 · The other three are a salesman who gets ten per cent of the profit as his wage, the widow of a dead partner who gets a yearly share of the profit, and the person who sold them the firm's goodwill.
+N026 · The second is a salesman who gets ten per cent of the profit as his wage. The third, the widow of a dead partner, who gets a yearly share. And the fourth, the person who sold them the firm's goodwill.
 > 3 C: "✗ 2. EMPLOYEE or agent · 3. WIDOW or CHILD of a dead partner · 4. seller of GOODWILL"
 
-N027 · Your bank lends to a firm, and gets a share of the profit as well. Is it a partner now?
-> 3 C: "a BANK lends for a share of profit → partner?" · H: 4 s
+N027 · So a share of the profit is a sign, but it proves nothing. What has to be there, so that they're really partners?
+> 3 C: "share of PROFIT = a sign, no proof → the real test = ?" · H: 5 s
 
-N028 · No.
-> 3 C: "✗ LENDER"
+N028 · Each one acts for the others. That's mutual agency.
+> 3 C: "MUTUAL AGENCY ( section 4, section 6 )"
 
 
 ## A firm is not a person
@@ -174,10 +174,10 @@ N048 · If the options are twenty, fifty, two hundred, take fifty. If fifty isn'
 N049 · In old books you find ten for banks and twenty for the others.
 > 6 C: "✗ old Act of 1956: 10 banking, 20 others"
 
-N050 · For two groups there's no limit. The Hindu undivided family. And lawyers and chartered accountants, who have an Act of their own.
+N050 · For two groups there's no limit. The Hindu undivided family. And professionals such as lawyers and chartered accountants, who have an Act of their own.
 > 6 C: "no limit: HUF · PROFESSIONALS under a special Act ( lawyers, CAs )"
 
-N051 · And if the sixty do it all the same, without registering a company? Each of them pays a fine of up to one lakh, and is liable himself.
+N051 · And if the sixty do it all the same, without registering a company? Each of them pays a fine of up to one lakh, and is liable with his own money.
 > 6 C: "more than allowed → each: fine up to ₹1 LAKH + PERSONAL liability"
 
 
@@ -192,7 +192,7 @@ N053 · Yes. That's what at will means.
 N054 · And if they've written, for three years?
 > 7 C: ""for 3 YEARS" → at will?" · H: 4 s
 
-N055 · Then not.
+N055 · Then he can't end it simply by a notice.
 > 7 C: "✗ FIXED TERM"
 
 N056 · And after three years they simply go on, without a word?
@@ -228,10 +228,10 @@ N064 · At least two partners here as well. And at the most?
 N065 · There isn't one.
 > 8 C: "NO maximum"
 
-N066 · Two of them have to be designated partners, real human beings, and one of them has to have been in India for at least a hundred twenty days in the year.
+N066 · Two of them have to be designated partners, human beings and not companies, and one of them has to have been in India for at least a hundred twenty days in the year.
 > 8 C: "2 DESIGNATED partners, individuals · 1 RESIDENT in India: 120 DAYS in the financial year"
 
-N067 · And if only one's left over, and he knows it, and goes on alone for more than six months? Is his own house still safe?
+N067 · And if only one partner's left, and he knows it, and goes on alone for more than six months? Is his own house still safe?
 > 8 C: "only ONE left, knows it, goes on beyond 6 MONTHS → ?" · H: 4 s
 
 N068 · No. Then he's personally liable.

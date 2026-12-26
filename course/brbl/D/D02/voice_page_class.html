@@ -1,0 +1,150 @@
+<title>D02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Six months, please + A year at least + If the lorry arrives + The hall that burnt + Come at a proper time + Three heads, one loan + Two loose papers + Pepper in Sirsi + The quick round + Twelve (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "The town office has sent a draft. The bank guarantees that Nagaveni will deliver oil to sixty kitchens. And it's underlined in the middle: claims only within six months after the end. That's cheaper, says Raghu. Sign it. Priyanka has the pen in her hand, and reads the line a third time. Mr. Sadashiva asks across the table, who promised what to whom, and for how long? One sentence in the Contract Act is made only for banks, and it's about this very number. Today, how short a bank's promise may be, what happens when a promise can't be kept any more, and who pays if three people have borrowed together. Last time we saw that nobody can promise never to go to court. So you can't write either, after a week your right is gone. That'd be void. But for banks there's an exception. Otherwise old guarantees would lie in the drawer for ever. A bank may write, after this period it's over for good. Only the period mustn't be too short. So is the draft with six months all right? No. One year is the minimum. Priyanka crosses out the six, and writes twelve. One bank writes nine months into its guarantee, another one fifteen. Which of these clauses is valid? The fifteen. Is that only for the large State banks? No. For co-operative banks and regional banks too, and for the large financial institutions. A guarantee only wakes up when something happens. If she doesn't deliver, the bank pays. Such a contract hangs on something that nobody knows yet. That's a contingent contract. Which of these two is a contingent contract as well? You insure your shop against fire. Or you buy a sack of rice, and pay next week. The insurance. In the exam it says, a contract to do something, or not to do it, if a certain event happens or doesn't happen. Raghu says to a dealer, if the lorry from Tiptur's here by Friday, I'll buy it. On Friday evening it isn't here. Does he still have to buy it on Saturday? No. The time's up, and the contract's void. And if he hears on Wednesday that the lorry fell into the river, does he have to wait until Friday? No. From then on it's certain. Somebody says, if the sun rises in the west, I'll give you my moped. What's this contract worth, even if both believe in it? Nothing. If the event's impossible, it was dead from the start. Now compare that with a contract that starts out perfectly valid, and turns impossible later. Nagaveni's rented a hall for the oil fair. Two days before, it burns down, and it's nobody's fault. Must the owner give her a hall? No. It's become impossible, so the contract falls away. The law calls it frustration. And if copra costs twice as much, and she loses money on every bottle? No. Expensive isn't impossible. She must deliver. A new law forbids the thing you're selling. The bank raises the interest. Which one's frustration? The new law. But if the owner had known for a week that the hall was falling down, and said nothing? Then he pays for the damage. How do you keep a promise, then? At the right place, in the time that was agreed. And if nothing's agreed? A reasonable time. Raghu brings the oil to the school at eleven at night, he wants a signature for it, and nobody opens the gate. Was that a proper offer? No. A proper offer of delivery must be made during usual business hours. Next morning at ten he's there again. The headmaster says, I don't want it any more. Raghu's done his part. Is he to blame that nothing was delivered? No. He keeps his rights. What if she dies before she's delivered? Oil can be delivered by her heirs, too. But if a singer dies who should've sung at the feast? Then it's over. That was tied to her voice. Sometimes the deadline itself is the heart of the promise: what the exam calls time being of the essence. The oil must be there by Monday, for the feast. It comes on Wednesday. She may say, then no thanks. But she takes it, on Wednesday, without a word. A month later she wants money for the delay. Does she get it? No. Whoever takes it late must say straight away, I'm taking it, but I want compensation. Now to the bank. Three friends have borrowed nine lakh together, on one paper. They want to divide it into three. From whom can the bank demand the money? From any of them, and the whole sum. So it takes the nine lakh from the first. How much may he ask back from each of the others? Three lakh each. But the third one's bankrupt, he hasn't got a rupee. His three lakh are missing. Who bears that? Both of them, one and a half each. So the second pays the first how much altogether? Four and a half lakh. And the first has also borne four and a half. Check, that makes nine. The bank likes the second one, and says to him, you're free. Are the others free, too? No. And he still has to pay his part to his friends. One of the three dies. Does his debt die with him? No. His heirs step into his place, with what he's left them. Before the case, two more papers from the pile on Priyanka's desk. Both came in the exam. The first. A mill insures the life of its best engineer. That's a keyman policy. If he dies, who gets the money? His widow, or the mill? The mill. It took out the policy, it pays the premium, and it gets the money. And it has to pay tax on it, too. The second paper. Somebody's signed a loan paper in Dubai and brings it to India. It isn't stamped yet. How long does he have to get it stamped in India: thirty days, or three months? Three months, from the day on which it arrives in India. Many tick thirty days. A case, five marks. In Sirsi, Bhagirathi, Prabhakar and Dinakar have borrowed six lakh together, for a pepper garden. Dinakar's run away and has nothing. The bank takes the six lakh from Bhagirathi. One. Was the bank allowed to do that? Yes. Two. How much does she get from Prabhakar? Three lakh. His own two, and half of Dinakar's. Three. She sold her pepper before the harvest. Then hail destroys the garden that was named in the contract. Must she deliver? No. It's become impossible, and nobody's to blame. Four. The bank gives a guarantee for a tender, claims within four months. Is that good? Too short. A year at least. Five. Prabhakar says, I'll pay if the rain comes before the tenth of June. On the tenth it's dry. Does he have to pay? Then the promise is over. Six short ones. One. Insurance is which kind of contract? Contingent. Two. Prices double. Frustration? No. Three. Bank guarantee, shortest claim period? One year. Four. Keyman policy, who pays the premium? The employer. Five. A proper offer's refused. Who's at fault? The one who refused. Six. One of three co-borrowers is released. Are the others free? No. The town office accepts the twelve months. And nobody grumbled, says Priyanka, that's new. Before you go: the year, the burnt hall, and the three friends. A year at least. Impossible ends it, expensive doesn't. The bank takes it all from one, and he gets their parts from the others, and if one's bankrupt, they share that too. With whom have you ever paid something together? If one hadn't paid, who'd have borne it? In the evening Raghu comes to the bank with four thousand rupees. He has two loans there, a small old one and a large new one. Put it wherever you like, he says, and he's gone. Priyanka looks at the notes."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

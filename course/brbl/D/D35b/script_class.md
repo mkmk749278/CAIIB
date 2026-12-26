@@ -1,6 +1,6 @@
-# D35b · "The Door with Bars" · CLASS EDITION (r1, with cue sheet)
+# D35b · "The Door with Bars" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8 / 8 / 9 / 8.5 · Gemini 1 r4: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D27.5, D27.7, D27.8, D27.9 — IT Act: offences and punishment, police powers, protected systems, cheque truncation and other Acts.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Raghu (he), Tengina Foods; Kavya (she); Nagaveni (she); Priyanka (she); Mr. Sadashiva (he); the inspector Mrs. Bano (she); see `story_D.md` and `D_status.md`.
@@ -36,7 +36,7 @@ N006 · Somebody changes the program itself, the source code. Sixty-five. Also t
 N007 · Now three little letters, that you see in the bank. Somebody uses your customer's password. That's stealing an identity, sixty-six C.
 > 2 C: "uses another's PASSWORD, signature, unique ID = IDENTITY THEFT = 66C"
 
-N008 · Somebody phones and says, I'm from your bank, and does it by computer. That's cheating by pretending to be somebody, sixty-six D.
+N008 · Somebody uses a phone or a computer and says, I'm from your bank. That's cheating by pretending to be somebody, sixty-six D.
 > 2 C: "pretends to be your BANK, by computer = CHEATING BY PERSONATION = 66D"
 
 N009 · How much for both? Three years again, and up to one lakh.
@@ -78,7 +78,7 @@ N019 · Some computers are so important that the country would stand still witho
 N020 · Who may go in there? Only somebody whom the Government has allowed in writing.
 > 4 C: "who may enter? named by the GOVERNMENT, in WRITING"
 
-N021 · And somebody who only tries to go in without permission? Even that costs up to ten years.
+N021 · And somebody who only tries to go in without permission? Even for that there's up to ten years of prison.
 > 4 C: "10 YEARS + fine"
 
 N023 · There's a team for the whole country that looks after attacks. It's called CERT-In. Your bank's been attacked. Is it enough to tell the police, or must this team know as well?
@@ -123,7 +123,7 @@ N035 · Inspector's enough. In old books it says deputy superintendent.
 N036 · In a public place like a cyber cafe, she may even search and arrest without a warrant.
 > 6 C: "PUBLIC place: search and arrest WITHOUT warrant ( section 80 )"
 
-N037 · Remember one line, three years of prison. From three years on, the police may arrest without a warrant. And up to three years, there's a right to bail. Now an offence with exactly three years. May she arrest without a warrant? And does he get bail?
+N037 · Remember one line, three years of prison. From three years on, the police may arrest without a warrant. That's called cognizable. And up to three years, there's a right to bail, that's bailable. Now an offence with exactly three years. May she arrest without a warrant? And does he get bail?
 > 6 C: "offence of exactly 3 YEARS → COGNIZABLE? · BAILABLE?" · H: 6 s
 
 N038 · Yes, and yes.
@@ -171,10 +171,10 @@ N050 · And who keeps the paper after it's paid, the bank in Bengaluru or yours?
 N051 · Yours. The collecting one.
 > 7 C: "the COLLECTING bank ( section 81 )"
 
-N052 · So who has to look first whether it's forged?
+N052 · So who has to check first whether it's forged?
 > 7 C: "first check for FORGERY = ?" · H: 4 s
 
-N053 · Also yours.
+N053 · Your bank again, the collecting one.
 > 7 C: "the COLLECTING bank ( section 131 )"
 
 N054 · And if the picture says fifty thousand and the paper says five? Is that a slip of the pen, or a material alteration?
@@ -189,7 +189,7 @@ N056 · How the IT Act applies to cheques is laid down by the Government. After 
 N057 · The Reserve Bank.
 > 7 C: "the RBI ( section 81A )"
 
-N058 · And when this Act came, it changed four others. The Evidence Act, the Penal Code, the Bankers' Books Evidence Act. And the RBI Act.
+N058 · And when this Act came, it changed four other Acts. The Evidence Act, the Penal Code, the Bankers' Books Evidence Act. And the RBI Act.
 > 7 C: "IT ACT also changed: PENAL CODE · EVIDENCE ACT · BANKERS' BOOKS EVIDENCE ACT · RBI ACT"
 
 
@@ -210,7 +210,7 @@ N062 · Two. How many years at the most?
 N063 · Three.
 > 8 C: "3 YEARS"
 
-N064 · Three. Who may investigate it, at least?
+N064 · Three. Which rank must the police officer have at least, who investigates it?
 > 8 C: "Q3. = ?" · H: 4 s
 
 N065 · An inspector.

@@ -1,6 +1,6 @@
 # D14 · "The Hand That Couldn't Hold an Onion" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r3: 9 / 9 / 9.5 / 9.5 · Gemini 3 r4: 8 / 8.5 / 9 / 8.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r3: 9 / 9 / 9.5 / 9.5 · Gemini 3 r4: 8 / 8.5 / 9 / 8.5 · Gemini 2 r5: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D4.6, D4.7, D4.8 — control theory and cybernetics; intelligent agents; robotics.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -42,7 +42,7 @@ N008 · No. It has no loop. That's called open. The dryer has one, so its loop i
 N009 · In nineteen forty-eight an American wrote a book about such loops, Norbert Wiener. He said, in an animal and in a machine it's the same: control and communication. And he took a word from the Greek, for the man at the helm of a ship. Cybernetics.
 > 2 C: "CYBERNETICS: NORBERT WIENER, 1948 · control and COMMUNICATION in animals and machines · Greek: the steersman"
 
-N010 · So has that got something to do with thieves on the internet?
+N010 · So has that got something to do with hackers on the internet?
 > 2 C: "CYBERNETICS = CYBER SECURITY?" · H: 4 s
 
 N011 · No. That's cyber security. Cybernetics is about steering.
@@ -75,7 +75,7 @@ N019 · In your bank there are such loops too. The credit limit goes down as soo
 
 ## Who's deciding here?
 
-N020 · Up to now it only keeps a temperature. Now somebody should decide. Whatever sees its surroundings and does something in them is called an agent. It has eyes or sensors for seeing, and hands or motors for acting.
+N020 · Up to now it only keeps a temperature. Now the machine has to decide. Whatever sees its surroundings and does something in them is called an agent. It has eyes or sensors for seeing, and hands or motors for acting.
 > 3 C: "AGENT: sees by SENSORS · acts by ACTUATORS"
 
 N021 · And when do we call it rational? When it picks the action that should bring the best result, by everything that it can know at that moment. Swathi's fraud program blocks a payment, and it turns out that everything was fine. Was it unreasonable?
@@ -123,7 +123,7 @@ N034 · It weighs up. Utility-based. For goal-based both would've been equally g
 N035 · The environment an agent works in can also be simple or very hard. In chess you see everything, and nothing moves while you're thinking. In share trading?
 > 3 C: "CHESS: all visible, stands still, one move at a time · SHARE MARKET → ?" · H: 6 s
 
-N036 · You see only a part, chance plays along, and everything moves on while you're thinking. That's the hardest kind.
+N036 · You see only a part, nothing is quite certain, and everything moves on while you're thinking. That's the hardest kind.
 > 3 C: "MARKETS, ROADS: PARTLY visible · chance · always moving · many players"
 
 N037 · And one last word on agents: when do we call an agent autonomous? When it acts by its own experience, and not only by what somebody put into it.

@@ -48,6 +48,9 @@ N010 · Now a question that came twice, and once with a wrong key. Which one isn
 N011 · Visualising. Pictures help on the way, but they aren't one of the six. The printed key said modelling, and that's the fourth step.
 > 2 C: "✗ VISUALISATION · MODELLING is phase 4"
 
+N011a · There's an older road, too, with seven steps, called knowledge discovery in databases. Clean the data. Bring them together. Select what you need. Change them into the right shape. Then you mine. Then you check the patterns. And at last you show them, so that people understand. In a question about the right order, cleaning comes first, and showing comes last.
+> 2 C: "KDD, 7 steps: CLEAN · INTEGRATE · SELECT · TRANSFORM · MINE · EVALUATE patterns · PRESENT"
+
 N012 · And if the bank is looking for dirty money, and nobody can say what that looks like? Then you stay with the second step for a long time. You look and look, before you build anything.
 > 2 C: "MONEY LAUNDERING: no fixed target → more time on DATA UNDERSTANDING, exploring"
 

@@ -66,7 +66,7 @@ N015 · Which rate counts, the one on the old paper from five years ago, or the 
 N016 · Today's. The yield to maturity.
 > 3 C: "CURRENT YIELD TO MATURITY · ✗ historical coupon"
 
-N017 · There's a rough formula for debentures that are paid back. Face value one hundred, interest twelve. After costs only ninety-six came in. Four years, tax twenty-five per cent.
+N017 · There's an approximate formula for redeemable debentures, the ones that are paid back. Face value one hundred, interest twelve. After costs only ninety-six came in. Four years, tax twenty-five per cent.
 > 3 C: "Redeemable debenture: pays 12, face 100, net proceeds 96, 4 years, tax 25%"
 
 N018 · In the numerator, take the after-tax interest—that's nine—and add the four-rupee discount spread over four years. Together?
@@ -76,7 +76,7 @@ N019 · Ten.
 > 3 B: "9 + 1 = 10"
 
 N020 · Below, the average of a hundred and ninety-six, that's ninety-eight. Ten by ninety-eight?
-> 3 C: "10 ÷ 98 = ?" · H: 10 s
+> 3 C: "10 ÷ 98 = ?" · H: 14 s
 
 N021 · Ten point two per cent.
 > 3 B: "10 ÷ 98 = 10.20%"
@@ -117,10 +117,10 @@ N030 · And if the question had said market premium eight? Would one have to tak
 N031 · No. In the premium it's off already.
 > 5 C: "✗ PREMIUM = already market − safe"
 
-N032 · Kudla isn't listed at all. Where does the beta come from? From the neighbours. One takes theirs without debt, the unlevered beta, and puts Kudla's debt back on. You multiply the unlevered beta by one plus the after-tax debt-to-equity ratio. Here, without debt the beta is zero point eight, and debt to equity is one to three. After tax, three quarters of one-third is one quarter—so add one to get one point two five, and multiply by zero point eight. What does the beta become?
+N032 · Kudla isn't listed at all. Where does the beta come from? From the neighbours. One takes theirs without debt, the unlevered beta, and puts Kudla's debt back on. You multiply the unlevered beta by one plus the after-tax debt-to-equity ratio. Here the neighbours' beta without debt is zero point eight. Kudla's debt to equity is one to three. The tax is twenty-five per cent, so three quarters of the third count. What does the beta become?
 > 5 C: "Neighbours' beta WITHOUT debt 0.8 · × ( 1 + 0.75 × 1 ÷ 3 ) = ?" · H: 18 s
 
-N033 · One. That's where it came from.
+N033 · Three quarters of a third is a quarter. One plus a quarter, times zero point eight. That's one. So that's where it came from.
 > 5 B: "0.8 × 1.25 = 1.0 = LEVERED BETA"
 
 N034 · More debt, does the beta go up or down?
@@ -135,7 +135,7 @@ N036 · One can also get at it from the dividend. Next year's dividend by the pr
 N037 · Eight plus seven. Fifteen.
 > 5 B: "8% + 7% = 15%"
 
-N038 · And if one issues new shares, the issue costs something. Four per cent. So only seventy-two come in. And now?
+N038 · And if the firm issues new shares, the issue costs four per cent. So of the seventy-five rupees only seventy-two reach the firm. And now?
 > 5 C: "FLOTATION cost 4%: 6 ÷ 72 + 7% = ?" · H: 9 s
 
 N039 · Fifteen point three three. New shares cost more than profits that one has kept.
@@ -219,19 +219,19 @@ N063 · Two and three.
 
 ## And how fast does it grow?
 
-N064 · One more piece behind that dividend formula: earlier we assumed a growth rate, like five per cent a year for Kudla. Where does that growth number actually come from? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
+N064 · One number we have simply believed until now, the growth. How do we know that a dividend grows? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
 > 7 C: "GROWTH from: 1 HISTORICAL · 2 ANALYST forecasts · 3 FUNDAMENTALS"
 
-N065 · The third one is the most honest. What a firm wants to grow, it must first put in. Kudla puts two of its six crore back in. A third. And earns fifteen per cent on what is stuck in it. How fast does it grow?
+N065 · The third one is the most honest. What a firm wants to grow, it must first put in. Kudla puts two of its six crore back in. A third. And earns fifteen per cent on the money that's invested in it. How fast does it grow?
 > 7 C: "REINVESTMENT RATE 2 ÷ 6 × ROIC 15% = ?" · H: 7 s
 
 N066 · Five per cent.
 > 7 B: "1/3 × 15% = 5%"
 
-N067 · For the shares alone it's the same. How much of the profit stays in, times the return on equity. If sixty per cent stay in, and it earns twenty?
+N067 · For the shares alone it's the same. How much of the profit stays in, times the return on equity. If sixty per cent stays in, and the equity earns twenty per cent?
 > 7 C: "RETENTION 60% × RETURN ON EQUITY 20% = ?" · H: 6 s
 
-N068 · Twelve per cent of growth.
+N068 · Twelve per cent growth.
 > 7 B: "0.60 × 20 = 12%"
 
 N069 · The part that stays in is written with the letter b. If b is thirty per cent, how much is paid out?
@@ -261,13 +261,13 @@ N075 · Twenty crore.
 N076 · Question two. The interest in a year?
 > 8 C: "2. 8 × 9% + 12 × 11.5% = ?" · H: 18 s
 
-N077 · Two crore ten.
+N077 · Two crore ten lakh.
 > 8 B: "0.72 + 1.38 = ₹2.10 crore"
 
 N078 · Question three. The cost of debt after tax?
-> 8 C: "3. 2.10 ÷ 20 × 0.70 = ?" · H: 18 s
+> 8 C: "3. 2.10 ÷ 20 × 0.70 = ?" · H: 24 s
 
-N079 · Seven point three five per cent.
+N079 · Two crore ten on twenty crore is ten and a half per cent. After tax, seven point three five.
 > 8 B: "10.5% × 0.70 = 7.35%"
 
 N080 · Question four. The cost of equity?
@@ -312,10 +312,10 @@ N091 · Four. Half debt at eight after tax, half equity at sixteen. The average?
 N092 · Twelve.
 > 9 B: "12%"
 
-N093 · Five. What does beta measure? All risk, or only the systematic one?
+N093 · Five. Some risk hits only one firm, a fire or a strike. Some hits all, when the whole market falls. Which one does beta measure?
 > 9 C: "Q5. BETA measures?" · H: 5 s
 
-N094 · Only the market's risk, which nobody can spread away. Systematic risk.
+N094 · The market's risk. It's called the systematic risk, and nobody can get rid of it by buying many shares.
 > 9 C: "SYSTEMATIC risk"
 
 N095 · Six. Reinvest half, earn eighteen per cent. Growth?

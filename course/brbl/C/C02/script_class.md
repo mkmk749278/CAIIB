@@ -1,6 +1,6 @@
 # C02 · "The Tenth Day" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/8.5; r2 Gemini 4 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini ? r2: 8 / 9 / 9 / 9 · Gemini 5 r4: 8.5 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: C1.4, C1.5, C1.6 — Procedure for redress; award and appeal; suspension of the Scheme.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". Reserve Bank – Integrated Ombudsman Scheme, 2026 (from 1 July 2026); 2021 figures as old ones only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); see `story_C.md` and `C_status.md`.
@@ -60,7 +60,7 @@ N013 · Stopped. That's the bank's own business decision. The Ombudsman doesn't 
 N014 · Third letter. I'm a clerk at this bank, and I haven't been promoted. And this one?
 > 3 C: "Letter 3: EMPLOYEE, no promotion → ?" · H: 5 s
 
-N015 · Stopped. A quarrel between employer and employee. The same goes for a supplier whose bill is open, for two banks that are fighting with each other, and for general anger at the management.
+N015 · Stopped. A quarrel between employer and employee. The same goes for a supplier whose bill hasn't been paid, for two banks that are fighting with each other, and for general anger at the management.
 > 3 C: "✗ EMPLOYEE · VENDOR · BANK against BANK · MANAGEMENT in general"
 
 N016 · Fourth letter. My case about this very payment is already before a court. But maybe you're quicker. Does it go through?
@@ -78,10 +78,10 @@ N019 · Through. The police look for the thief. The Ombudsman looks at the bank.
 N020 · And one more thing the sieve catches. A long angry letter to the bank's chairman, with a copy to the Ombudsman. Is that a complaint to him?
 > 3 C: "Letter to the bank, COPY to the Ombudsman → complaint?" · H: 5 s
 
-N021 · No. He wants to be written to himself.
+N021 · No. The complaint must be addressed to him.
 > 3 C: "✗ must be addressed to the OMBUDSMAN"
 
-N022 · Who throws out what doesn't fit? He doesn't have to do it himself. His deputy may do that.
+N022 · Who throws out what doesn't fit? He doesn't have to do it himself. His deputy may do that. Both are officers of the RBI, and they're appointed for three years at a time.
 > 3 C: "REJECTION: also by the DEPUTY OMBUDSMAN"
 
 
@@ -111,16 +111,16 @@ N028 · You already know the two limits: up to thirty lakh for loss, and up to t
 N029 · Thirty-six is cut down to thirty. Four is cut down to three. Together, thirty-three lakh.
 > 5 B: "30 + 3 = ₹33 LAKH"
 
-N030 · Each lid counts for itself. If the loss is only ten lakh, may he then give more for the trouble?
+N030 · Each limit counts for itself. If the loss is only ten lakh, may he then give more for the trouble?
 > 5 C: "Loss only ₹10 lakh → harassment above ₹3 lakh?" · H: 5 s
 
 N031 · No.
 > 5 C: "✗ each cap on its own"
 
 N032 · And how much would it have been under the old scheme of twenty twenty-one?
-> 5 C: "2021 scheme: 20 + 1 = ?" · H: 5 s
+> 5 C: "2021 scheme: 20 + 1 = ?" · H: 8 s
 
-N033 · Twenty-one.
+N033 · Twenty-one. That was twenty lakh for the loss, and one lakh for the trouble. Many old questions want only one of the two.
 > 5 C: "₹21 lakh ( old )"
 
 
@@ -129,7 +129,7 @@ N033 · Twenty-one.
 N034 · The award's there. Shivappa has to say whether he takes it, all of it, and with that the matter's closed. How many days does he have?
 > 6 C: "Customer ACCEPTS within ? days" · H: 5 s
 
-N035 · Thirty. If he keeps silent, the award falls.
+N035 · Thirty. If he keeps silent, the award lapses.
 > 6 C: "30 DAYS · full and final · no acceptance → award lapses"
 
 N036 · If he says yes, the bank has to do it. Also within how many days?
@@ -192,7 +192,7 @@ N051 · No. The RBI can suspend the scheme by its own order, and it can extend t
 N052 · Five marks from Maski. Money's been stolen from Farzana's account at Maski Rock Bank. She's reported it to the police, and written to the bank. After forty days without an answer, she writes to the Ombudsman. Her loss is thirty-two lakh, and for her trouble she asks for two. Hanumantha is the bank's nodal officer, a General Manager.
 > 9 C: "Case · Maski Rock Bank · Farzana: fraud, police complaint, no reply for 40 days · loss ₹32 lakh, harassment ₹2 lakh · Hanumantha, General Manager, nodal officer"
 
-N053 · Question one. The police are already on it. Is her complaint therefore stopped?
+N053 · Question one. The police are already on it. Does that stop her complaint?
 > 9 C: "1. Police case → not maintainable?" · H: 5 s
 
 N054 · No.
@@ -201,7 +201,7 @@ N054 · No.
 N055 · Question two. Did she come too late, on the fortieth day?
 > 9 C: "2. Day 40 → in time?" · H: 6 s
 
-N056 · She's in time. She has up to the one hundred twentieth day to complain.
+N056 · She's in time. Thirty days for the bank and ninety after that. So until the one hundred twentieth day.
 > 9 C: "✓ day 31 to day 120"
 
 N057 · Question three. How much can the award be, altogether, at most?

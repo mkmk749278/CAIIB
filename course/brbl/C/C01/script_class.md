@@ -69,7 +69,7 @@ N016 · Then the companies with wallets on the phone that aren't banks, and the 
 N017 · And now the ones outside, although the RBI watches over them. The most famous one was asked five times. Who lends only for flats and houses?
 > 3 C: "OUT, asked 5 times: lenders for homes = ?" · H: 6 s
 
-N018 · Housing finance companies. Also outside are those that only build roads and dams, the infrastructure finance companies. And the primary dealers, who trade in government paper.
+N018 · Housing finance companies. Also outside are those that only build roads and dams, the infrastructure finance companies. And the primary dealers, who trade in government paper. Also the core investment companies, that only hold shares of their own group, and the companies that guarantee mortgages.
 > 3 C: "OUT: HOUSING FINANCE COMPANIES · INFRASTRUCTURE FINANCE · PRIMARY DEALERS · core investment · mortgage guarantee"
 
 N019 · A case went like this. Mrs. Priyam has a loan from an infrastructure finance company. It wrongly reports her as a defaulter. The company is registered with the RBI. Can she go to the Ombudsman against it?

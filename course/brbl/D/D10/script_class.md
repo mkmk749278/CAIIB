@@ -1,6 +1,6 @@
-# D10 · "You Should've Looked" · CLASS EDITION (r1, with cue sheet)
+# D10 · "You Should've Looked" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8 / 9 / 9 / 9 · Gemini 5 r5: 8 / 9 / 9.5 / 9; their points mended
 - Syllabus: D8.1, D8.2, D9.1 — Sale of Goods Act: conditions and warranties, caveat emptor, unpaid seller.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Kavya, 16 (she); see `story_D.md` and `D_status.md`.
@@ -153,7 +153,7 @@ N041 · Then no. You've chosen for yourself.
 N042 · Second. You buy from a dealer, by description. Then it has to be of merchantable quality, good enough to be sold as such.
 > 6 C: "EXCEPTION 2: bought by description from a DEALER → MERCHANTABLE quality"
 
-N043 · You looked at the bowl, and overlooked a crack as long as a finger. Can you still complain?
+N043 · Suppose you looked at a bowl before you bought it, and overlooked a crack as long as a finger. Can you still complain?
 > 6 C: "buyer EXAMINED it, missed an OBVIOUS fault → protected?" · H: 4 s
 
 N044 · Not about that. You ought to have seen it.
@@ -165,11 +165,11 @@ N045 · And third, an implied promise can come from the usual custom of that tra
 N046 · There's a guarantee card with it, for one year. Does that wipe out what the Act promises?
 > 6 C: "express GUARANTEE card → cancels the implied ones?" · H: 4 s
 
-N047 · No, only where the two contradict each other.
+N047 · No, only where the card and the Act contradict each other.
 > 6 C: "✗ only if INCONSISTENT"
 
-N048 · May the two agree that none of this counts?
-> 6 C: "may both AGREE to exclude implied terms?" · H: 3 s
+N048 · May buyer and seller agree that none of these silent promises count?
+> 6 C: "may both AGREE to exclude implied terms?" · H: 5 s
 
 N049 · They may.
 > 6 C: "✓ express agreement, dealings or usage ( section 62 )"
@@ -201,13 +201,13 @@ N056 · Only for the price.
 N057 · When? If no credit was given. If the credit's run out. Or if the buyer's become insolvent.
 > 7 C: "LIEN when: no CREDIT · credit EXPIRED · buyer INSOLVENT"
 
-N058 · She gives half of it out. Does she keep the lien on the other half?
+N058 · She's delivered half of the sacks. Does she keep the lien on the other half?
 > 7 C: "half delivered → lien on the REST?" · H: 3 s
 
 N059 · As a rule, yes.
 > 7 C: "✓ unless waived ( section 48 )"
 
-N060 · And when's it lost? When she hands the goods to a carrier without keeping a right. When the buyer lawfully gets them. Or when she gives it up. She goes to court and gets a judgment for the price. Is it lost then?
+N060 · And when's it lost? When she hands the goods to a carrier without reserving any right for herself. When the buyer lawfully gets them. Or when she gives it up. She goes to court and gets a judgment for the price. Is it lost then?
 > 7 C: "LOST: handed to the CARRIER · buyer lawfully HAS them · WAIVED → court DECREE for the price?" · H: 5 s
 
 N061 · No. That's the trap.
@@ -255,10 +255,10 @@ N073 · Her right to stop the goods stays.
 
 ## Sold a second time
 
-N074 · The third weapon. She sells them to somebody else. With goods that go bad she can do it at once. With all the others?
+N074 · The third weapon. She sells them to somebody else. With goods that spoil she can do it at once. And with all the others, what must she do first?
 > 9 C: "RESALE ( section 54 ): PERISHABLE at once · others after ?" · H: 4 s
 
-N075 · Notice.
+N075 · Give notice.
 > 9 C: "NOTICE to the buyer"
 
 N076 · A lakh was agreed. She gives notice, and gets only eighty thousand. Who bears the twenty?

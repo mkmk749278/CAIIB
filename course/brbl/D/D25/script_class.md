@@ -1,6 +1,6 @@
-# D25 · "Just the Five of Us" · CLASS EDITION (r1, with cue sheet)
+# D25 · "Just the Five of Us" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 9 / 9 / 9 · Gemini 2 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D22.13 to D22.16, D22.18 — board meetings and powers, restrictions, loans to directors, disclosure of interest, loss of office.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Mrs. Fernandes (she); Tengina Foods Ltd; see `story_D.md` and `D_status.md`.
@@ -69,7 +69,7 @@ N019 · Can the board decide without a meeting, by sending the paper round? That
 N020 · A third.
 > 2 C: "✓ majority agrees · 1/3 may demand a MEETING ( 175 )"
 
-N021 · The weighty things go only to the table. New shares, borrowing, investing, lending, and the yearly accounts.
+N021 · The big things can only be decided in a meeting. New shares, borrowing, investing, lending, and the yearly accounts.
 > 2 C: "only in a MEETING ( 179 ): issue SHARES · BORROW · LEND · INVEST · approve ACCOUNTS"
 
 N022 · Three of these the board may hand on to a manager. Borrowing, investing, lending. And the accounts, may it hand those on?
@@ -99,10 +99,10 @@ N028 · Now to the shed. Tengina's whole baking happens in it. If the whole busi
 N029 · The members, by a special resolution.
 > 3 C: "SPECIAL RESOLUTION ( section 180 )"
 
-N030 · How big must a business unit be to count as an undertaking? From twenty per cent of the net worth, or of the income.
+N030 · How big must a business unit be to count as an undertaking? From twenty per cent of the company's net worth, or of its whole income.
 > 3 C: ""UNDERTAKING" = more than 20 % of NET WORTH or 20 % of INCOME"
 
-N031 · And now the five crore. Up to where may the board borrow alone? Up to the company's own money. Capital, free reserves, and the premium on the shares.
+N031 · And now the five crore. How much may the board borrow by itself? Up to the company's own money. Capital, free reserves, and the premium on the shares.
 > 3 C: "board alone may BORROW up to: PAID-UP CAPITAL + FREE RESERVES + SECURITIES PREMIUM"
 
 N032 · Tengina's got two crore of capital, one and a half of reserves, and half a crore of premium. How much may the board borrow by itself?
@@ -264,7 +264,7 @@ N079 · Two. It wants to borrow eighteen crore. Is the board enough?
 N080 · Ten and six and four are twenty. Eighteen is less. So yes, the board is enough.
 > 7 B: "20 ✓"
 
-N081 · Three. It sat together in the middle of January, and the next time at the end of June. Is that in time?
+N081 · Three. The board met in the middle of January, and the next time at the end of June. Is that in time?
 > 7 C: "Q3. = ?" · H: 7 s
 
 N082 · Too late. That's more than a hundred twenty days.

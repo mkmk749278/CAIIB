@@ -1,6 +1,6 @@
 # B09c · "The Rate at Which Nothing Is Left: IRR and MIRR" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini ? 8.5/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8.5 / 9 / 9 (r1); every point fixed
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini ? r1: 8.5 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9 · Gemini 2 r5: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: B3.9 — Investment appraisal techniques: internal rate of return, modified internal rate of return; choosing between methods.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Skandagiri Printers, Chikkaballapur road (Vasanthi, Peter).
@@ -27,7 +27,7 @@ N003 · Today you learn how to find it, when it lies, and what repairs it.
 N004 · At twelve per cent, the pumps had something left over. At twenty, something was missing. So in between lies one rate at which exactly nothing is left. That's the internal rate of return.
 > 2 C: "IRR = the discount rate at which NPV = 0"
 
-N005 · Or in the words of the paper, where the present value of all inflows is as large as the investment.
+N005 · Or in the words of the paper, where the present value of all inflows is exactly equal to the investment.
 > 2 C: "PV of inflows = INITIAL INVESTMENT"
 
 N006 · Why internal? Because it lies only in the cash flows themselves. How much, and when, and how long. What the bank wants has nothing to do with it.
@@ -138,7 +138,7 @@ N036 · A project of two years. One hundred out, sixty after the first, seventy 
 N037 · The sixty grows for one more year, to sixty-six. Plus seventy, one hundred and thirty-six.
 > 6 B: "60 × 1.10 = 66 · 66 + 70 = 136"
 
-N038 · One hundred and thirty-six by one hundred is one point three six. Two years, so press the root key once. One point one six six. Take away the one, and what's left is the rate. Sixteen point six per cent.
+N038 · One hundred and thirty-six by one hundred is one point three six. Two years, so press the square root key once. One point one six six. Take away the one, and what's left is the rate. Sixteen point six per cent.
 > 6 B: "√1.36 = 1.166 → MIRR = 16.6%"
 
 N039 · With four years you press the root twice. So the exam mostly takes two or four.
@@ -249,7 +249,7 @@ N070 · Five. Does the I-R-R depend on the bank's rate?
 N071 · No.
 > 9 C: "✗ internal"
 
-N072 · Six. One point four four, two years. The modified rate?
+N072 · Six. The final value divided by the investment is one point four four, for two years. The modified rate?
 > 9 C: "Q6. √1.44 − 1 = ?" · H: 12 s
 
 N073 · The root is one point two. So twenty per cent.
@@ -259,7 +259,7 @@ N073 · The root is one point two. So twenty per cent.
 ## Say it without the phone
 
 N074 · Suppose the light goes out, and the screen is black. Three weaknesses of the internal rate?
-> 10 C: "IRR: 3 weaknesses?" · H: 12 s
+> 10 C: "IRR: 3 weaknesses?" · H: 15 s
 
 N075 · It can have several answers. It puts the money out again at its own rate. And it prefers small projects, so it argues with N-P-V.
 > 10 M: "IRR: NPV = 0 | accept if > hurdle | interpolate: low + NPV₁ ÷ (NPV₁ + |NPV₂|) × gap | lies: several sign changes, borrowing flips, scale / timing / life conflict → NPV wins | reinvestment: NPV, MIRR at cost of capital; IRR at itself | MIRR = (TV ÷ PV)^(1/n) − 1, WACC < MIRR < IRR"

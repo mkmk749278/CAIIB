@@ -144,6 +144,9 @@ N039 · And the rules for it all? Those for the Board are made by the Centre. An
 N040 · By the State.
 > 5 C: "STATE"
 
+N040a · One old question asked for the numbers of these sections. Hiding the dues in the accounts, that's section twenty-two. The penalties are in twenty-seven, and since October also in twenty-seven A. And the Centre makes its rules under twenty-nine, for the Board, its Member-Secretary, the fund and the forms.
+> 6 C: "s. 22 disclose dues in ACCOUNTS · s. 27, 27A PENALTIES · s. 29 rules by the CENTRE: Board, Member-Secretary, FUND, forms · s. 30 rules by the STATE"
+
 
 ## Case: Kushtagi Market Bank
 

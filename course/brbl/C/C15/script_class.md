@@ -1,6 +1,6 @@
 # C15 · "Three Pencils" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 8.5 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: C13.2, C14.1 — where to file, what goes in, joining, withdrawing, transfer, summons, written statement, no sale of assets.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the Presiding Officer (she, grey hair, three pencils); claim ₹4.40 crore; see `story_C.md` and `C_status.md`.
@@ -116,6 +116,12 @@ N032 · Suppose the letter comes on the first of October. October has thirty-one
 
 N033 · On the thirty-first of October. And on the fifteenth of November at the latest.
 > 6 B: "31 OCTOBER · 15 NOVEMBER"
+
+N033a · And if somebody always asks for another day? That's called an adjournment. The Presiding Officer may give one only for a good reason, and must write the reason down. It can cost money. And how often can one side get it, three times or five?
+> 5 C: "ADJOURNMENT: sufficient cause · reasons in WRITING · costs · at most ? times" · H: 5 s
+
+N033b · Three times at most.
+> 5 C: "3 TIMES for each party"
 
 
 ## Hands off

@@ -1,6 +1,6 @@
 # C25 · "The Tent" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9.5 / 9.5 / 9.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9.5 / 9.5 / 9.5; their points mended
 - Syllabus: C18.1–C18.5 — Lok Adalat and Permanent Lok Adalat: who organises, which cases, limits, no settlement, the award.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Rukmini (jute bags) paid Mr. Basavanth, a thread dealer, ₹38,000 into his account at the Tungabhadra Traders' Bank; he says it never came and has sued her; see `story_C.md` and `C_status.md`.
@@ -30,7 +30,7 @@ N004 · The Legal Services Authorities Act. The tent belongs to that one.
 N005 · Five may put up the tent. Two authorities, the State Authority and the District Authority. And three committees. At the Supreme Court, at the High Court. And the smallest one, where?
 > 2 C: "STATE AUTHORITY · DISTRICT AUTHORITY · SUPREME COURT, HIGH COURT and ? LEGAL SERVICES COMMITTEES" · H: 6 s
 
-N006 · In the taluk. So two authorities, and three committees.
+N006 · In the taluk. So two authorities, and three committees. And over all of them there's one for the whole country, the National Legal Services Authority, NALSA.
 > 2 C: "TALUK · 2 authorities + 3 committees = 5"
 
 N007 · And now the paper mixes a wrong one in. The panchayat committee. The district consumer forum. May they?
@@ -51,7 +51,7 @@ N010 · The Central Government, with the Chief Justice of India.
 N011 · Rukmini's case is already in court. The man from table eight hasn't sued yet. May he sit there too?
 > 3 C: "PENDING case ✓ · matter NOT YET in court → ?" · H: 5 s
 
-N012 · Yes. Both may. What's not yet in court is called pre-litigation.
+N012 · Yes. Both may. What's not yet in court is called pre-litigation. And there's no waiting time and no last day for coming here. The thirty days that you know belong to the Ombudsman.
 > 3 C: "✓ PRE-LITIGATION"
 
 N013 · And crimes? A bounced cheque is one that two people may settle between themselves. That's called compoundable. And something that can't be settled between two people, a robbery?

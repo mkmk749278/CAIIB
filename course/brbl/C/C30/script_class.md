@@ -60,7 +60,7 @@ N013 · Income from other sources. The interest on your savings, for example. In
 N014 · Now to the two friends. There are two tax regimes—two roads—and you can choose. The new regime has lower rates, but almost no deductions; the old regime has higher rates, but lets you deduct your eligible savings. If you don't say anything, which one are you on?
 > 3 C: "NEW REGIME: low rates, few deductions · OLD REGIME: higher rates, savings deducted · say nothing → ?" · H: 5 s
 
-N015 · On the new one. It's the default now, section two hundred two.
+N015 · On the new one. It's the default now, section two hundred two. In the old Act it was section one hundred fifteen B-A-C. And the best-known deduction of the old road was eighty C, for savings up to one and a half lakh. On the new road you don't get it.
 > 3 C: "NEW = DEFAULT, s. 202 ( old s. 115BAC )"
 
 N016 · Take the new road first. It goes up in steps of four lakh. The first four lakh are free. The next four cost five per cent. The next four, ten.

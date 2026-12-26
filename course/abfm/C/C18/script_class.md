@@ -1,6 +1,6 @@
 # C18 · "The Mill in Sirsi" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini ? 8.5/8.5/9/9; r2 Gemini ? 9/9/9/9; r2 Gemini ? 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini ? r1: 8.5 / 8.5 / 9 / 9 · Gemini ? r2: 9 / 9 / 9 / 9 · Gemini ? r2: 9 / 9 / 9 / 9 · Gemini 5 r4: 9 / 9 / 9 / 9 · Gemini 1 r6: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: C5.12, C5.14 — Divestitures; demergers (with buy-back as a neighbour).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -45,10 +45,10 @@ N008 · It makes losses. The company needs cash, to pay off a loan for example. 
 N009 · And now a sum that shows how selling can make the shareholders richer. A group earns fifty crore of EBITDA, and the market pays six times for it. One of its divisions earns ten crore of that EBITDA. Somebody offers nine times for the division. What does he pay?
 > 3 C: "Group: EBITDA 50, valued at 6 times · division: EBITDA 10, sold at 9 times = ?" · H: 6 s
 
-N010 · Ninety crore. It's sold as a whole, for one lump sum. Is that called a slump sale, or a spin-off?
+N010 · Ninety crore. It's sold as a whole, for one price, and no values are put on the single machines. Is that called a slump sale, or a spin-off?
 > 3 C: "₹90 crore · one lump sum = ?" · H: 5 s
 
-N011 · Slump sale. The net worth of the division is fifty. So the gain?
+N011 · Slump sale. The net worth of the division is fifty crore. So the gain?
 > 3 C: "SLUMP SALE · 90 − 50 = ?" · H: 5 s
 
 N012 · Forty crore. The question gives a tax rate of twelve and a half per cent. How much tax is that?
@@ -132,7 +132,7 @@ N034 · By the cash. Carve-out, money comes in from the public. Spin-off, none.
 N035 · A demerger can be free of tax. Just like a merger, it has to go through the tribunal, and it must meet four conditions. First, it must be a real business that's running. Would a piece of land alone do?
 > 6 C: "TAX-NEUTRAL DEMERGER: 1 a running UNDERTAKING · land alone?" · H: 5 s
 
-N036 · No. Second, everything that belongs to it goes along, all the assets and the debts. At what value, market or book?
+N036 · No. Second, everything that belongs to it goes along, all the assets and all the liabilities. At what value, market or book?
 > 6 C: "✗ · 2 ALL its assets and liabilities at ? value" · H: 5 s
 
 N037 · At book value. Third, the shareholders get shares, each by his part. And cash instead of shares?
@@ -153,7 +153,7 @@ N041 · No. The law says so explicitly.
 
 ## Dividing the old price and the old loan
 
-N042 · Two things still have to be divided. The first is yours. You once paid one lakh sixty thousand for your shares. Now you've two kinds. What did the new ones cost?
+N042 · Two things still have to be divided. The first is yours. You once paid one lakh sixty thousand for your shares. Now you hold two kinds of shares. What did the new ones cost you?
 > 7 C: "Old cost ₹1,60,000 → cost of the NEW shares = ?"
 
 N043 · The law goes by the books. The whole firm had a net worth of eight hundred crore, and two hundred of it moved. What part is that?
@@ -165,7 +165,7 @@ N044 · A quarter. And a quarter of one lakh sixty thousand?
 N045 · Forty thousand. For the old shares, one lakh twenty thousand stays.
 > 7 B: "COST OF NEW SHARES = OLD COST × NET BOOK VALUE MOVED ÷ NET WORTH BEFORE = ₹40,000 · old ₹1,20,000"
 
-N046 · The second worry is the bank's, so Akash bends over the sheet. The firm had a loan of three hundred crore for everything together. Which part of it goes along? Here one looks at the assets. Fifteen hundred crore in all, and four hundred fifty go. What part of the loan goes along?
+N046 · The second worry is the bank's, so Akash bends over the sheet. The firm had a loan of three hundred crore for everything together. Which part of it goes along? Here one looks at the assets. The firm has fifteen hundred crore in all, and assets of four hundred fifty crore move over. What part of the loan goes along?
 > 7 C: "GENERAL LOAN 300 × 450 ÷ 1,500 = ?" · H: 14 s
 
 N047 · Thirty per cent, so ninety crore. If the assets were once written up by revaluation, that doesn't count.
@@ -186,7 +186,7 @@ N051 · The net worth. For the loan, all the assets.
 
 ## And if there's money left over?
 
-N052 · Now let us step back from demergers to our first idea: suppose Nazeer sells the mill, has extra cash left over, and does not need it in the business. One way to return that cash is for the firm to buy back its own shares. From what may it pay for that? From its free reserves, or from the securities premium. And may it bring out new shares of the same kind, and pay with that money?
+N052 · Now let us step back from demergers to our first idea: suppose Nazeer sells the mill, has extra cash left over, and does not need it in the business. One way to return that cash is for the firm to buy back its own shares. From what may it pay for that? From its free reserves, or from the securities premium. And may the firm issue new shares of the same kind, and pay with that money?
 > 8 C: "BUY-BACK ( Companies Act s. 68 ) from: FREE RESERVES, SECURITIES PREMIUM, issue of a DIFFERENT kind of share · same kind?" · H: 6 s
 
 N053 · No. The same kind, no. Only shares of another kind. Otherwise you'd be going round in a circle.
@@ -198,7 +198,7 @@ N054 · How much? The board alone may go up to ten per cent of capital and free 
 N055 · Twenty-five.
 > 8 C: "25%"
 
-N056 · And after the buy-back, how many rupees of debt may stand against each rupee of its own, two or four?
+N056 · And after the buy-back, how many rupees of debt may stand against each rupee of its own equity, two or four?
 > 8 C: "After buy-back DEBT : CAPITAL + FREE RESERVES ≤ ?" · H: 5 s
 
 N057 · Two to one. And then a gap of one year before the next buy-back.

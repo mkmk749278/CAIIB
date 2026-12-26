@@ -15,7 +15,7 @@
 N001 · It's hot today, isn't it, says the officer, Mr. Bhat, and looks out of the window. Beside the file lies an envelope, open and empty.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Raghu needs only a stamp. All his papers are all right. And he feels how his hand goes to his wallet.
+N002 · Raghu needs only a stamp. All his papers are all right. And he feels his hand moving to his wallet.
 > 1 S: an open empty envelope beside a file, a hand near a wallet
 
 N003 · Nobody's said a word about money. Is this already a crime? If Raghu gives something, who goes to prison then? He, too? And you, Priyanka, on your side of the counter, does this law—the Prevention of Corruption Act of nineteen eighty-eight—treat you the same as Mr. Bhat?
@@ -48,7 +48,7 @@ N010 · And the head of a private factory for switches, without a rupee from the
 N011 · He isn't. That was in the exam.
 > 2 C: "✗ NOT a public servant"
 
-N012 · Somebody was appointed wrongly, there's a mistake in his papers, but he sits in the chair. Does he count?
+N012 · Somebody was appointed with a mistake in his papers, but he does the job. Does he count as a public servant?
 > 2 C: "appointed with a MISTAKE, but in the chair → ?" · H: 4 s
 
 N013 · Yes, he counts as well.
@@ -69,7 +69,7 @@ N016 · Mr. Bhat doesn't take money. He'd like his son to get a job at Tengina. 
 N017 · It's the same. Any gratification beyond lawful pay—that's been called undue advantage since twenty eighteen.
 > 3 C: "✓ UNDUE ADVANTAGE: anything beyond LEGAL pay, not only MONEY"
 
-N018 · And now the most important thing. He's only asked for it. Raghu hasn't given anything. He hasn't stamped anything either. Is it already done, or only when he takes the money?
+N018 · And now the most important thing. He's only asked for it. Raghu hasn't given anything. He hasn't stamped anything either. Is it already an offence, or only when he takes the money?
 > 3 C: "only TRIED to get it, nothing given, no stamp → crime?" · H: 5 s
 
 N019 · It's already done. To try is enough. What counts is what he wanted, and what proves it.
@@ -144,7 +144,7 @@ N041 · And if he tells the police first, and then gives the envelope, so that t
 N042 · Then he isn't punished either.
 > 4 C: "✗ not punished"
 
-N043 · And if Tengina's manager gives, for the company? What does the company get, prison?
+N043 · And if Tengina's manager gives a bribe for the company? What does the company get, prison?
 > 4 C: "COMPANY's man gives a bribe ( section 9 ) → company gets ?" · H: 4 s
 
 N044 · A fine. A company can't sit in prison.
@@ -288,7 +288,7 @@ N089 · Ten years.
 N090 · Raghu takes his hand out of his pocket. Yes, it's hot, he says. And I'll wait. He sits down on the chair and takes out a biscuit. Tell me who's a public servant, what the envelope can be, the four ladders, and the seven days.
 > 8 C: "PUBLIC SERVANT = ? · UNDUE ADVANTAGE = ? · 2-5 / 3-7 / 4-10 / 5-10? · GIVER: 7 / 7?" · H: 24 s
 
-N091 · Whoever does a public job, even the head of a private bank. Everything beyond the lawful pay, and to try is enough. Three to seven for the envelope, four to ten for the house. And whoever's forced reports it in seven days.
+N091 · Whoever does a public job, even the head of a private bank. Everything beyond the lawful pay, and to try is enough. Two to five for trying to put something aside, three to seven for the envelope, four to ten for the house, and five to ten if he does it again. And whoever's forced reports it in seven days.
 > 8 M: "PUBLIC SERVANT: State, judge, university, public AND private bank · ✗ private factory | UNDUE ADVANTAGE: anything beyond legal pay, asking is enough | TAKES ( 7 ), middleman ( 7A ), helper ( 12 ): 3 to 7 · cheap gift ( 11 ): 6 months to 5 | GIVES ( 8 ): up to 7 · forced: report in 7 days · company = fine ( 9 ), director 3 to 7 ( 10 ) | MISCONDUCT ( 13 ): misappropriation, unexplained wealth 4 to 10 · attempt ( 15 ) 2 to 5 · again ( 14 ) 5 to 10"
 
 N092 · What have customers wanted to give you at your counter? A sweet, a watch? Where's the line in your bank's rules?

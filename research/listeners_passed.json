@@ -1,28 +1,15 @@
 {
-"ABFM_LISTEN_B05": [
-"3"
-],
-"ABFM_LISTEN_B09c": [
-"5"
-],
 "ABFM_LISTEN_C04": [
 "1"
 ],
 "ABFM_LISTEN_C04b": [
 "4"
 ],
-"ABFM_LISTEN_C18": [
-"5"
-],
-"ABFM_LISTEN_D02": [],
-"ABFM_LISTEN_D09": [
+"ABFM_LISTEN_D02": [
 "3"
 ],
 "ABFM_LISTEN_D15": [
 "5"
-],
-"BRBL_LISTEN_A02": [
-"3"
 ],
 "BRBL_LISTEN_A13": [
 "1"
@@ -33,61 +20,22 @@
 "BRBL_LISTEN_B04": [
 "1"
 ],
-"BRBL_LISTEN_B07": [
-"1"
-],
-"BRBL_LISTEN_C02": [
-"4"
-],
-"BRBL_LISTEN_C03": [
-"1"
-],
 "BRBL_LISTEN_C07": [
 "1"
 ],
-"BRBL_LISTEN_D02": [
+"BRBL_LISTEN_D13": [
 "1"
-],
-"BRBL_LISTEN_D10": [
-"3"
-],
-"BRBL_LISTEN_D11": [
-"5"
-],
-"BRBL_LISTEN_D13": [],
-"BRBL_LISTEN_D17": [
-"1"
-],
-"BRBL_LISTEN_D20": [
-"5"
-],
-"BRBL_LISTEN_D24": [
-"5"
 ],
 "BRBL_LISTEN_D24b": [
 "3"
 ],
-"BRBL_LISTEN_D25": [
-"5"
-],
 "BRBL_LISTEN_D29": [
 "1"
 ],
-"BRBL_LISTEN_D29b": [],
-"BRBL_LISTEN_D31": [
-"3"
+"BRBL_LISTEN_D29b": [
+"2"
 ],
-"BRBL_LISTEN_D31b": [
-"5"
-],
-"BRBL_LISTEN_D32b": [
-"3"
-],
-"BRBL_LISTEN_D34": [
-"3"
-],
-"BRBL_LISTEN_D35b": [
-"3"
-],
-"BRBL_LISTEN_D36": []
+"BRBL_LISTEN_D36": [
+"2"
+]
 }

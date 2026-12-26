@@ -110,3 +110,4 @@
 | D14b | Swathi has eleven words on her paper, and she understands two of… | He means the people in the bank. | Yavatmal Cotton Eye 45 / 5 / 15 |
 | D22 | The buyer from Kochi has sent a list with forty questions. How… | We've got two hundred million dollars, and we're looking for one like you. | Kochi Spice Exports (Annie, Sreejith) |
 | D12 | On Monday at half past eight three strangers are standing at the… | Yazhini opened her mouth and shut it again. | Vaigai Cold Chain, Thoothukudi (Janaki, Murali) |
+| D09 | Charulata's office is smaller than Yazhini thought. Four desks, a coffee machine,… | We take everything. | Vellar Pumps (Anitha, Senthilnathan) |
