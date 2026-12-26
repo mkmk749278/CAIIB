@@ -38,27 +38,27 @@ B16b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Girija puts three plastic bags on Rahmath's desk. In each one are the papers of one bank. The third bag has a hole, and behind her a trail of slips leads through Bhadra Bank to the door. Good morning, mind the slips, you are standing on one.
 
-Must she do that? This was the last question of the class before.
+Must she carry them from bank to bank? This was the last question of our last class.
 
-No. Not any more. There is somebody who can carry it for her, without looking inside.
+No, not any more. Somebody can carry the data for her, without looking inside.
 
-RBI permits certain companies to do only this. They fetch your data from one place and bring it to another, if you say yes. The account aggregator.
+RBI permits certain companies to do only this. If you say yes, they fetch your data from one place and bring it to another. Such a company is called an account aggregator.
 
-Four people take part. Girija, whose data it is.
+Four parties take part. The first is Girija, the customer, whose data it is.
 
-Her other banks, which have the data. The financial information provider.
+The second is her other bank, which has the data. It is called the financial information provider.
 
-Bhadra Bank, which needs it. The financial information user.
+The third is Bhadra Bank, which needs the data. It is the financial information user.
 
-And in the middle the aggregator, who carries it.
+And in the middle is the account aggregator, who carries it.
 
-Provider gives, user uses. You see, the names say it.
+The names tell you who is who. The provider gives, and the user uses.
 
 Girija takes a loan from Bhadra Bank, and her savings lie with another bank, which sends the statement. Which of the two is the information user? (pause 7 seconds)
 
 Bhadra Bank.
 
-Now four things that the examiner likes. The messenger must not keep a copy.
+Now four things that the examiner likes, all of them forbidden to the aggregator. It must not keep a copy.
 
 It must not ask for her password.
 
@@ -66,35 +66,35 @@ It must not give the work to somebody else.
 
 And it must not do any other business. No loans, no insurance, no sweets.
 
-And if its sheet and the bank's book do not agree? Then the bank's book is right. The book from which the data came.
+And if the aggregator's statement and the bank's own book do not agree? Then the bank's book is right, because the data came from there.
 
 An aggregator would like to sell loans as well, since it knows the customers so well. Is it allowed? (pause 5 seconds)
 
-No.
+No. It may do no other business.
 
 Girija taps on yes. Four seconds later the statements of three banks are on Rahmath's screen. Girija looks at her three bags.
 
 The people who build such things are often young companies. They come from finance, and use technology. Fintech.
 
-The past papers name Paytm, Pine Labs, Policybazaar.
+Past papers name Paytm, Pine Labs and Policybazaar.
 
-And then there are giants who had something quite different first. A search page, or a shop. They have millions of users already, and now they offer payments too. Techfin.
+And then there are giants who had something quite different first, a search page or an online shop. They have millions of users already, and now they offer payments too. That is techfin.
 
-As with Google Pay, or Amazon Pay.
+Google Pay and Amazon Pay are examples.
 
-So ask, what was there first? Money, or the machine?
+So ask yourself, what came first? Finance, or technology?
 
 A company with a taxi app for forty million people now offers its drivers small loans. Which one is it? (pause 7 seconds)
 
 Techfin. The technology was there first.
 
-Fintechs sell to whom? Some directly to you and me. Business to consumer.
+To whom do fintechs sell? Some sell directly to you and me. That is business to consumer.
 
-Others you never see. They sell their software to banks, for checking customers and deciding on loans. Business to business.
+Others you never see. They sell their software to banks, for checking customers and deciding on loans. That is business to business.
 
-And some look like a bank, with a name, colours and an app, but no counter. The neobanks. In India they have no licence of their own. Behind each one stands a real bank.
+And some look like a bank, with a name, colours and an app, but they have no branch. They are called neobanks. In India they have no licence of their own, so behind each one stands a real bank.
 
-Is such a company the bank's enemy? Both. It takes customers away, and it brings some.
+Is a fintech the bank's enemy, or its partner? It can be both. It takes some customers away, and it brings some.
 
 A company sells a program that reads salary slips to nineteen banks. Is that business to consumer, or business to business? (pause 6 seconds)
 
@@ -102,63 +102,63 @@ Business to business.
 
 Girija's brother Sudeep asks, can't I simply lend a little to others, through an app?
 
-You can. It is called peer to peer. A platform brings those who have together with those who need.
+You can. It is called peer-to-peer lending. A platform brings people who have money together with people who need it.
 
-It does not lend from its own purse, and it does not promise that you get your money back.
+The platform does not lend its own money, and it does not promise that you get yours back.
 
-RBI has set limits. Whoever lends, may give fifty lakh in all, on all such platforms together.
+RBI has set limits. One person may lend fifty lakh in all, on all such platforms together.
 
-Whoever borrows, may take ten lakh in all.
+One person may borrow ten lakh in all.
 
-From one lender to the same borrower, no more than fifty thousand.
+And one lender may give the same borrower no more than fifty thousand.
 
-And for thirty-six months at the longest.
+The loan can run for thirty-six months at the longest.
 
-A little ladder. Fifty lakh to give, ten lakh to take, fifty thousand from hand to hand.
+So remember three numbers. Fifty lakh to lend, ten lakh to borrow, fifty thousand from one person to one person.
 
 Sudeep would like to lend one lakh to a teacher in Mysuru, through such a platform. May he? (pause 7 seconds)
 
 No. Fifty thousand at most.
 
-But in truth Sudeep has quite another trouble. He makes tin boxes, and sold some to a big company for six lakh. It pays in ninety days. And his workers eat today.
+But Sudeep really has another problem. He makes tin boxes, and he sold some to a big company for six lakh. It will pay in ninety days. And his workers must eat today.
 
-There is a market for such bills. The trade receivables discounting system, TReDS.
+There is a market for such bills. It is called the trade receivables discounting system, TReDS.
 
 He puts the bill there, and the company confirms it.
 
-Several banks and factors look at it and offer him money, each with its price. He takes the best.
+Several banks and specialised bill-buying companies called factors look at it and offer him money, each with its price. He takes the best.
 
 Tomorrow he has the money, a little less than six lakh. And in ninety days the company pays the bank.
 
 And if the company does not pay? That is the bank's problem, not Sudeep's, nobody comes back to him. This is called without recourse.
 
-Who sells there? Small and medium firms. Who buys from them? Companies, and government offices.
+Who sells on TReDS? Micro, small and medium enterprises. Who buys goods from them and pays the bill later? Companies, and government offices.
 
-RBI has permitted it as a payment system, under the act of two thousand seven.
+RBI has permitted TReDS as a payment system, under the Payment and Settlement Systems Act of two thousand seven.
 
-And each sale of a bill is entered in a central register, so that nobody sells it twice.
+And each sale of a bill is entered in a central register, so that nobody can sell it twice.
 
 The big company goes bankrupt after two months. Must Sudeep pay the money back? (pause 6 seconds)
 
-No. Without recourse.
+No. He sold the bill without recourse.
 
 Now some practice. In Kusumanchi, Harika of Paleru Commercial Bank has four customers on her list.
 
-The first one's aggregator statement shows eighty thousand, his bank's book shows eighteen thousand. Which one counts for her? (pause 7 seconds)
+The first one's aggregator statement shows eighty thousand, but his bank's own book shows eighteen thousand. Which one counts? (pause 7 seconds)
 
 The bank's book.
 
-The second has borrowed eight lakh on one platform, and wants another four on a second. Can that be? (pause 8 seconds)
+The second has borrowed eight lakh on one peer-to-peer platform, and wants another four on a second one. Is that possible? (pause 8 seconds)
 
-No. Ten lakh is the limit, over all the platforms.
+No. Ten lakh is the limit on all platforms together.
 
 The third sells pumps to a railway office, and waits for his money. What does Mr Solomon, the manager, suggest? (pause 6 seconds)
 
 TReDS.
 
-And the fourth says, my app is a bank, it has no branches. Harika asks, and who holds your money? What does she mean? (pause 7 seconds)
+And the fourth says, my app is a bank, it has no branches. What must stand behind this app? (pause 7 seconds)
 
-A bank with a licence.
+A real bank with a licence.
 
 Five from the paper. One. May an account aggregator store the customer's data? (pause 5 seconds)
 
@@ -176,17 +176,17 @@ Four. How much may one person lend on all such platforms together? (pause 6 seco
 
 Fifty lakh.
 
-Five. What is the main gain of TReDS for a small firm? (pause 7 seconds)
+Five. What does a small firm gain from TReDS? (pause 7 seconds)
 
 Money at once for its bills, without recourse.
 
 Chethan is picking up slips, so let us check three things from memory. One. Who are the four participants in the account aggregator system? (pause 9 seconds)
 
-The customer, the provider, the user, and the aggregator. Two. How much may one lend to one and the same borrower? (pause 6 seconds)
+The customer, the provider, the user, and the aggregator. Two. How much may one person lend to the same borrower? (pause 6 seconds)
 
-Fifty thousand. And the last one. What was there first in a techfin? (pause 5 seconds)
+Fifty thousand. And the last one. In a techfin, what came first, finance or technology? (pause 5 seconds)
 
-The technology.
+Technology.
 
 Girija takes her bags home again. The bottom one will hold sweets, she says, if someone sews up the hole.
 

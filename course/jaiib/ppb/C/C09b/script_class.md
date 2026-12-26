@@ -36,7 +36,7 @@ N006 · Think of a postman with a sealed letter. He takes it from our bank, and 
 
 > 1 C: "DATA-BLIND: cannot read, cannot store"
 
-N007 · There are three parties in this. We hold the data and give it, so we are the financial information provider.
+N007 · There are three parties in this. We hold the data and give it, so we are the financial information provider, or F-I-P.
 
 > 1 C: "FIP = FINANCIAL INFORMATION PROVIDER: gives the data (our bank)"
 
@@ -78,7 +78,7 @@ N016 · And now the most important word. Consent. Without her clear yes nothing 
 
 > 1 C: "EXPLICIT CONSENT of the customer"
 
-N017 · And it is not a yes for everything and for ever. It is written down who gets the data, what for, and until when.
+N017 · And it is not a blanket yes for everything forever. The consent clearly states who gets the data, for what purpose, and until when.
 
 > 1 C: "CONSENT ARTEFACT: who, which data, purpose, from / until when, recipient"
 
@@ -200,7 +200,7 @@ N045 · So there is one verified page, a code for each payment, and never a numb
 
 > 1 C: "Controls: verified page · encryption · second proof (OTP)"
 
-N046 · Some banks let you write a word with a hash before it. Hash bal, and the balance comes. That is hashtag banking.
+N046 · Some banks let you send a short word with a hash before it, type hash bal, and your balance comes back as a reply. That is hashtag banking.
 
 > 1 C: "HASHTAG BANKING: commands with #, e.g. #bal, #mini"
 
@@ -208,7 +208,7 @@ N047 · Before that you must register the account with the bank. And for a payme
 
 > 1 C: "Register first · payments only with OTP / PIN on a secure page"
 
-N048 · Now a case from the paper. A bank lets people pay by voice through social media, and then safety worries come up. Should it shut down the service?
+N048 · Now a case from the paper. A bank lets customers pay by voice on social media, and security concerns come up. Should it shut down the service?
 
 > 1 C: "Voice payments on social media, security worries → close it?" · H: 7 s
 

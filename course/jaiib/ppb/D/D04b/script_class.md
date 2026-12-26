@@ -82,7 +82,7 @@ N017 · The bank compares all offers by the same points, price, quality, service
 
 > 1 C: "Choose by MERIT: cost, quality, clear criteria"
 
-N018 · And the director says whose nephew it is, and leaves the room when they decide.
+N018 · And the director declares that the firm belongs to his nephew, and leaves the room when they decide.
 
 > 1 C: "Director DISCLOSES and leaves the decision"
 
@@ -196,7 +196,7 @@ N044 · And the committee must finish its inquiry within ninety days.
 
 > 1 C: "Inquiry finished within 90 DAYS"
 
-N045 · And ten days later its report is on the desk of the employer.
+N045 · Within ten days after finishing the inquiry, its report must be on the employer's desk.
 
 > 1 C: "Report within 10 days after that"
 
@@ -208,7 +208,7 @@ N047 · Until the second of August.
 
 > 1 C: "3 months"
 
-N048 · A bank wants to make its oldest director the head of that committee, a man. Can he be?
+N048 · A bank wants to make its oldest director, a man, the head of that committee. Can he head it?
 
 > 1 C: "Chairman of the committee: a man?" · H: 4 s
 
@@ -226,7 +226,7 @@ N051 · At this moment she is the bank. Everybody who wears our bank's logo is o
 
 > 1 C: "Every employee = AMBASSADOR of the bank's ethics"
 
-N052 · So you do not make promises that you cannot keep. That loan will surely come, says the clerk, and he does not know it at all.
+N052 · So you do not make promises that you cannot keep, like a clerk saying a loan will surely be approved when he has no idea.
 
 > 1 C: "No promises without authority"
 

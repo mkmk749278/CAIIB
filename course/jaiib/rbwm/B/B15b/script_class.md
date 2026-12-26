@@ -36,7 +36,7 @@ N006 · And in March nineteen ninety-six RBI founded it, in Hyderabad. The insti
 
 > 1 C: "INSTITUTE FOR DEVELOPMENT AND RESEARCH IN BANKING TECHNOLOGY (IDRBT): by RBI, MARCH 1996, HYDERABAD"
 
-N007 · By its form it is a society. Since two thousand four it lives on its own money.
+N007 · It is registered as a society, and since two thousand four it has been self-funded.
 
 > 1 C: "A registered SOCIETY · financially independent since 2004 · Governing Council"
 
@@ -206,7 +206,7 @@ N046 · UPI is not among them. That was N-P-C-I.
 
 > 1 C: "UPI: NPCI, NOT IDRBT"
 
-N047 · And they have moved out. The switch went to N-P-C-I. The other three went to a company of the workshop, called IFTAS, in April twenty sixteen.
+N047 · Later, these four systems were transferred. The switch went to N-P-C-I, and the other three went in April twenty sixteen to a company called IFTAS.
 
 > 1 C: "INFINET, SFMS, IBCC → IFTAS (1 April 2016)"
 

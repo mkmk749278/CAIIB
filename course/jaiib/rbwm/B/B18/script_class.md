@@ -1,6 +1,6 @@
 # B18 · "The day after the fifth" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Repayment of retail loans: EMI, step-up, step-down, bullet, mandates; the four risks; overdue, special mention accounts, rescheduling, genuine and wilful; first part of B18
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 8 / 8.5 / 8.5 / 8.5 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B10.1 to B10.3 (repayment, default, rescheduling, early signs).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Farida (vegetable seller), her son Junaid. Case: Pampa Commercial Bank, Koratagere: Spoorthi, Mr Silva.
@@ -66,7 +66,7 @@ N013 · And how does the money reach us? By an auto-debit NACH mandate, a standi
 
 ## Four things that can go wrong
 
-N014 · Whoever lends, takes a risk. That Farida does not pay is only one of four.
+N014 · Any bank that lends takes a risk. That Farida does not pay is only one of four.
 
 > 1 C: "Four risks of a bank"
 
@@ -74,7 +74,7 @@ N015 · She does not pay. Credit risk.
 
 > 1 C: "1. CREDIT RISK: the borrower does not pay"
 
-N016 · How big it is, one measures with three questions. How likely? How much is out by then? And how much of this is lost?
+N016 · How big is this risk? The bank asks three things. How likely is it that she does not pay? How much does she owe by then? And how much of that will be lost?
 
 > 1 C: "Probability of default · Exposure at default · Loss given default"
 
@@ -132,7 +132,7 @@ N029 · More than sixty, up to ninety. S-M-A two.
 
 > 1 C: "SMA-2: more than 60, up to 90 days"
 
-N030 · And beyond ninety it is a sick loan. We shall go there in the next class.
+N030 · And beyond ninety days the loan is a non-performing asset, N-P-A. We shall go there in the next class.
 
 > 1 C: "More than 90 days → NPA"
 
@@ -186,11 +186,11 @@ N042 · Not for one who has money and does not want to. And not for one who has 
 
 > 1 C: "NOT for: wilful default · fraud · misuse of funds"
 
-N043 · And the bank must believe that it will come out right.
+N043 · And the bank must be fairly sure that he can pay again.
 
 > 1 C: "Reasonable certainty of repayment"
 
-N044 · But this is no magic spell. If a loan is already sick, a new plan does not make it healthy by itself.
+N044 · But this is no magic spell. If a loan is already an N-P-A, a new plan does not make it healthy by itself.
 
 > 1 C: "Rescheduling does NOT by itself turn a bad loan into a good one"
 
@@ -208,7 +208,7 @@ N047 · You must be able to tell the two apart, for the paper too.
 
 > 1 C: "Cannot pay · will not pay"
 
-N048 · The market collapses. A flood takes the shop. A new machine makes the trade useless. That is misfortune. Genuine.
+N048 · The market collapses. A flood takes the shop. A new machine makes the trade useless. That is misfortune, a genuine default.
 
 > 1 C: "GENUINE default: market failure · calamity · technology change"
 
@@ -216,7 +216,7 @@ N049 · And one says, I have the money, but there will be an election soon, and 
 
 > 1 C: ""I wait for a loan waiver""
 
-N050 · That is no misfortune. He could pay. So it is wilful.
+N050 · That is no misfortune. He could pay. So it is a wilful default.
 
 > 1 C: "Can pay, but waits for a WAIVER → WILFUL"
 
@@ -292,7 +292,7 @@ N067 · More than thirty, up to sixty.
 
 > 1 C: "31 to 60 days"
 
-N068 · Four. Which loan is often paid back in one sum?
+N068 · Four. Which common retail loan is often paid back in one lump sum as a bullet payment?
 
 > 1 C: "4. Bullet repayment: which loan?" · H: 5 s
 
@@ -314,7 +314,7 @@ N072 · The cauliflower is still on the desk, so let us check three things from 
 
 > 1 C: "Memory 1: rescheduling changes?" · H: 7 s
 
-N073 · The term, or it gives a rest. Two. Which kind of loan has no S-M-A zero?
+N073 · The repayment period, or it gives a payment break. Two. Which kind of loan has no S-M-A zero?
 
 > 1 C: "Memory 2: no SMA-0 for?" · H: 6 s
 
@@ -326,7 +326,7 @@ N075 · Farm loans. They count by crop seasons.
 
 > 1 C: "Farm loans: crop seasons"
 
-N076 · Farida gets three months of rest. She signs with her left hand, and it looks like a small tree.
+N076 · Farida gets a payment break of three months. She signs with her left hand, and it looks like a small tree.
 
 > 1 M: centre "B18: paying back" · "EMI: interest first · step-up, step-down, bullet" · "4 risks; fraud = operational" · "SMA-0: 30 · SMA-1: 60 · SMA-2: 90 · CC / OD without 0" · "Rescheduling: genuine, temporary" · "Waiting for a waiver = wilful"
 

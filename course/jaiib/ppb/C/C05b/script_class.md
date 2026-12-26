@@ -14,7 +14,7 @@ N001 · Vidya has cake on her chin, and you get a piece too, whether you want on
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · It has five thousand rupees on it, a gift from Grandfather, and it was made by a company that is not a bank. At the end of our last class you were asked whether that is allowed.
+N002 · It has five thousand rupees on it, a gift from Grandfather, and it was issued by a company that is not a bank. At the end of our last class you were asked whether that is allowed.
 
 > 1 C: "Homework: a gift card from a non-bank company → allowed? how much?"
 
@@ -120,7 +120,7 @@ N026 · Two lakh rupees may be in it, at any time. In old books it is one lakh.
 
 > 1 C: "Balance up to Rs 2,00,000 · old: Rs 1,00,000"
 
-N027 · And now she can also send money, and take cash.
+N027 · And now she can also transfer money and withdraw cash.
 
 > 1 C: "Transfer and cash possible"
 
@@ -154,7 +154,7 @@ N034 · In the second one, transaction mode, you can also make payments, send mo
 
 > 1 C: "TRANSACTIONAL facility: transfers, payments"
 
-N035 · Nobody may be pushed into it. He must say yes, clearly, before the bank opens it for him. And it must be written down.
+N035 · No customer can be forced into it. He must clearly agree in writing before the bank activates it for him.
 
 > 1 C: "EXPLICIT CONSENT of the customer, documented"
 
@@ -246,7 +246,7 @@ N056 · That is two thousand rupees over the ten-thousand-rupee limit.
 
 > 1 C: "Max Rs 10,000"
 
-N057 · A colleague has opened internet banking for forty customers, as a surprise for them. Was that good?
+N057 · A colleague has activated internet banking for forty customers as a surprise. Was that allowed?
 
 > 1 C: "Q4. Opened without asking → ?" · H: 5 s
 

@@ -76,7 +76,7 @@ N016 · The parameter file. A new address goes into the master file.
 
 > 1 C: "PARAMETER file: rules · MASTER file: customers"
 
-N017 · A password proves who I am. What is that called, and what is the other word, for what I may do?
+N017 · A password proves who I am. What is that called, and what is the word for what I am allowed to do?
 
 > 1 C: "Who I am? what I may do?" · H: 7 s
 
@@ -168,7 +168,7 @@ N038 · Ten thousand rupees.
 
 > 1 C: "Rs 10,000 per ATM"
 
-N039 · One machine only takes notes, two hundred at a time. The other one also gives them out again. Names?
+N039 · One machine only accepts cash, two hundred notes at a time, while the other also dispenses notes. What are the two machines called?
 
 > 1 C: "Only takes · takes and gives → names?" · H: 6 s
 
@@ -276,7 +276,7 @@ N064 · NACH credit.
 
 > 1 C: "NACH"
 
-N065 · And CHAPS. In which country?
+N065 · And one foreign payment system that shows up in the exam: CHAPS belongs to which country?
 
 > 1 C: "CHAPS: country?" · H: 4 s
 
@@ -376,7 +376,7 @@ N088 · The private one. The public one checks it.
 
 > 1 C: "PRIVATE signs · PUBLIC checks"
 
-N089 · The data centre burns. How long may we stand still, and how much may we lose. Two short names?
+N089 · Suppose the data centre burns. How long can our systems stay down, and how much data can we afford to lose? What are those two short terms?
 
 > 1 C: "How long down? how much lost?" · H: 7 s
 

@@ -38,7 +38,7 @@ C05b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Vidya has cake on her chin, and you get a piece too, whether you want one or not. It is her brother's birthday, and she has come to Kadamba Bank with the rest of it and with a card.
 
-It has five thousand rupees on it, a gift from Grandfather, and it was made by a company that is not a bank. At the end of our last class you were asked whether that is allowed.
+It has five thousand rupees on it, a gift from Grandfather, and it was issued by a company that is not a bank. At the end of our last class you were asked whether that is allowed.
 
 It is. But there are limits, because anybody who keeps other people's money is watched.
 
@@ -88,7 +88,7 @@ That is why our manager Gowri says, show your papers now, and the problem is sol
 
 Two lakh rupees may be in it, at any time. In old books it is one lakh.
 
-And now she can also send money, and take cash.
+And now she can also transfer money and withdraw cash.
 
 Put the three side by side. Gift ten thousand, once. Small, ten thousand, again and again. Full, two lakh.
 
@@ -104,7 +104,7 @@ Both have two modes, like two rooms. In the first one, view only, you may just l
 
 In the second one, transaction mode, you can also make payments, send money or pay a bill.
 
-Nobody may be pushed into it. He must say yes, clearly, before the bank opens it for him. And it must be written down.
+No customer can be forced into it. He must clearly agree in writing before the bank activates it for him.
 
 The bank's website does even more. It informs, it advises, it sells, it shows what the bank does for the town.
 
@@ -148,7 +148,7 @@ A company wants to give each worker a gift card with twelve thousand for the fes
 
 That is two thousand rupees over the ten-thousand-rupee limit.
 
-A colleague has opened internet banking for forty customers, as a surprise for them. Was that good? (pause 5 seconds)
+A colleague has activated internet banking for forty customers as a surprise. Was that allowed? (pause 5 seconds)
 
 No. Each of them must have agreed first.
 

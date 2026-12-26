@@ -48,7 +48,7 @@ Today somebody carries it for her. He is called an account aggregator.
 
 Think of a postman with a sealed letter. He takes it from our bank, and he brings it to the other one. He cannot read it, and he keeps nothing.
 
-There are three parties in this. We hold the data and give it, so we are the financial information provider.
+There are three parties in this. We hold the data and give it, so we are the financial information provider, or F-I-P.
 
 The other bank, which wants to use it, is the financial information user, or F-I-U.
 
@@ -68,7 +68,7 @@ We are the provider, the other one is the user.
 
 And now the most important word. Consent. Without her clear yes nothing at all may move.
 
-And it is not a yes for everything and for ever. It is written down who gets the data, what for, and until when.
+And it is not a blanket yes for everything forever. The consent clearly states who gets the data, for what purpose, and until when.
 
 Can she take it back? Yes, at any time. After that nothing more is sent.
 
@@ -126,11 +126,11 @@ A thief builds a page that looks like ours. And Puttamma writes her account numb
 
 So there is one verified page, a code for each payment, and never a number in public.
 
-Some banks let you write a word with a hash before it. Hash bal, and the balance comes. That is hashtag banking.
+Some banks let you send a short word with a hash before it, type hash bal, and your balance comes back as a reply. That is hashtag banking.
 
 Before that you must register the account with the bank. And for a payment you need a second proof, on a safe page.
 
-Now a case from the paper. A bank lets people pay by voice through social media, and then safety worries come up. Should it shut down the service? (pause 7 seconds)
+Now a case from the paper. A bank lets customers pay by voice on social media, and security concerns come up. Should it shut down the service? (pause 7 seconds)
 
 No. It should make it safer, for example by checking the voice, and with a second proof.
 

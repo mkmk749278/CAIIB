@@ -100,7 +100,7 @@ N021 · He has a right to that. And the bank must read it, and answer. Within fi
 
 > 1 C: "Bank answers with reasons within 15 DAYS: Section 13(3A)"
 
-N022 · In one option there is thirty. Fifteen is right.
+N022 · In exam questions, one tempting option says thirty days. Remember, fifteen is right.
 
 > 1 C: "Not 30: 15"
 
@@ -180,7 +180,7 @@ N040 · Ten lakh go back to him. The bank may not keep a rupee of it.
 
 > 1 C: "Rs 10 lakh SURPLUS → back to the borrower"
 
-N041 · May the bank take a little from his savings account too, for what is owed? It may set off, but it must tell him.
+N041 · May the bank take a little from his savings account too, for what is owed? It may adjust that balance against the loan, which is called set-off, but it must inform him.
 
 > 1 C: "SET-OFF, LIEN: allowed, with notice"
 

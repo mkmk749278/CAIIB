@@ -18,29 +18,29 @@ N002 · Last time you were asked, who is really lending, when an app offers a lo
 
 > 1 C: "Homework: who is really lending?"
 
-N003 · There are three. And you must be able to tell them apart.
+N003 · Three parties stand behind such an offer, and you must be able to tell them apart.
 
 > 1 C: "Three parties"
 
 ## Three behind one button
 
-N004 · The first has the money, and the permission to lend. A bank, or a finance company. RBI calls it the regulated entity.
+N004 · The first has the money, and the permission to lend. It is a bank, or a finance company. RBI calls it the regulated entity.
 
 > 1 C: "1. REGULATED ENTITY (RE): bank or finance company, lends the money"
 
-N005 · The second helps it. It finds the customers, looks at their papers, reminds them to pay. The lending service provider.
+N005 · The second helps the lender. It finds the customers, checks their papers, and reminds them to pay. It is called the lending service provider.
 
 > 1 C: "2. LENDING SERVICE PROVIDER (LSP): helper of the lender"
 
-N006 · And the third is only what Girija sees. The app itself. The digital lending app.
+N006 · And the third is the only one that Girija sees, the app itself. It is the digital lending app.
 
 > 1 C: "3. DIGITAL LENDING APP (DLA): the app or website, of the RE or the LSP"
 
-N007 · Often the helper is in front, in bright colours, and the lender stands in small letters below.
+N007 · Often the service provider's name is in front, in bright colours, and the lender's name stands below in small letters.
 
 > 1 C: "Helper in front, lender in small letters"
 
-N008 · And if the helper does something wrong? Then the lender has done it. Its duty does not go away with the work.
+N008 · And if the service provider does something wrong? Then the lender is responsible, as if it had done it itself.
 
 > 1 C: "LSP at fault → the RE stays FULLY RESPONSIBLE"
 
@@ -52,29 +52,29 @@ N010 · No. The bank is responsible.
 
 > 1 C: "No"
 
-N011 · And how do you find out whether an app belongs to anybody at all? RBI keeps a list, on its website.
+N011 · And how do you find out whether an app is genuine? RBI keeps a list of such apps on its website.
 
 > 1 C: "RBI publishes a LIST of lending apps"
 
-N012 · But careful. The lenders report the apps, and RBI does not check each one.
+N012 · But be careful. The lenders report the apps, and RBI does not check each one.
 
 > 1 C: "Reported by the lenders · RBI does not verify · not a certificate"
 
 ## The road of the money
 
-N013 · Where does the loan go? From the lender's account, straight to Girija's account.
+N013 · Where does the loan money go? It goes from the lender's account straight to Girija's account.
 
 > 1 C: "LENDER's account → BORROWER's account"
 
-N014 · And her instalments? Straight back to the lender.
+N014 · And her instalments go straight back to the lender.
 
 > 1 C: "BORROWER → LENDER, direct"
 
-N015 · The helper's account does not touch the money. Not for one minute. Because money that rests in between can disappear.
+N015 · The service provider's account does not touch the money, not even for one minute. Money that rests in between can disappear.
 
 > 1 C: "NO pool account, NO pass-through of the LSP"
 
-N016 · The fee of the helper, too, is paid by the lender, and not by Girija.
+N016 · The service provider's fee is also paid by the lender, and not by Girija.
 
 > 1 C: "Fees to the LSP: paid by the LENDER"
 
@@ -88,19 +88,19 @@ N018 · No.
 
 ## Before she says yes
 
-N019 · First she gets a sheet with everything on it. You have it from the class on loans. The key fact statement, showing the yearly rate that includes every fee and charge.
+N019 · First she gets a sheet with everything on it. You know it from the class on how a loan is made, the key facts statement. It shows the yearly rate that includes every fee and charge.
 
 > 1 C: "KEY FACT STATEMENT (KFS) with the ANNUAL PERCENTAGE RATE (APR)"
 
-N020 · If one helper works for several lenders, it must show all the suitable offers, without pushing her to one with a big green button.
+N020 · If one service provider works for several lenders, it must show all the suitable offers. It may not push her to one of them with a big green button.
 
 > 1 C: "Several lenders: show ALL matching offers, unbiased · NO dark patterns"
 
-N021 · And if she regrets it the next morning?
+N021 · And what if she regrets it the next morning?
 
 > 1 C: "She regrets it"
 
-N022 · Then she can give it back. This is the cooling-off period. The lender's board fixes it, and it is at least one day.
+N022 · Then she can give the loan back. The time for this is called the cooling-off period. The lender's board fixes it, and it is at least one day.
 
 > 1 C: "COOLING-OFF PERIOD: fixed by the Board, at least ONE DAY"
 
@@ -108,11 +108,11 @@ N023 · She pays the money back, with the interest for that short time, and no p
 
 > 1 C: "Pays principal + proportionate APR, NO penalty · a one-time processing fee may stay, if in the KFS"
 
-N024 · In old questions you sometimes read, three days, fixed by RBI. No longer true.
+N024 · In old questions you sometimes read, three days, fixed by RBI. That is no longer true.
 
 > 1 C: "Old options say 3 days: today at least 1 day, by the Board"
 
-N025 · And later, may the app raise her limit by itself, because she pays so well?
+N025 · And later, may the app raise her loan limit by itself, because she pays so well?
 
 > 1 C: "Raise the limit by itself?"
 
@@ -138,23 +138,23 @@ N030 · Why do they want this? So that they can ring up her sister, if she is la
 
 > 1 C: "Why? To shame the borrower"
 
-N031 · That is forbidden. Files, contacts, calls, all this is closed to a loan app.
+N031 · That is forbidden. A loan app may not touch her files, her contacts or her call list.
 
 > 1 C: "NO access: files · media · CONTACT LIST · call logs"
 
-N032 · Only once, at the start, it may use the camera, the microphone and the location, to check who she is. If she agrees.
+N032 · It may use the camera, the microphone and the location only once, at the start, to check who she is, and only if she agrees.
 
 > 1 C: "One time, with consent: camera · microphone · location, for KYC"
 
-N033 · Everything else too needs her clear yes, and she may take it back, and have her data deleted.
+N033 · For everything else, too, the app needs her clear yes. She can take that yes back, and have her data deleted.
 
 > 1 C: "Need-based · explicit CONSENT · may be REVOKED · data deleted · audit trail"
 
-N034 · Fingerprints are not kept, unless a law allows it.
+N034 · It may not store her fingerprints, unless a law allows it.
 
 > 1 C: "No biometric data stored, unless law allows"
 
-N035 · And the data lies in India. If it was processed abroad, it must be deleted there within one day.
+N035 · And the data must be stored in India. If it was processed abroad, it must be deleted there within one day.
 
 > 1 C: "Servers in INDIA · processed abroad → deleted there within 24 HOURS"
 
@@ -162,33 +162,33 @@ N036 · An app passes on the borrowers' numbers to an insurance company, without
 
 > 1 C: "Data to a third party without asking?" · H: 5 s
 
-N037 · No.
+N037 · No. They must agree first.
 
 > 1 C: "No, consent needed"
 
 ## If something goes wrong
 
-N038 · Girija asks, and to whom do I complain? First to the lender, or its helper.
+N038 · And where do I complain, asks Girija? First to the lender, or to its service provider.
 
 > 1 C: "1. Complaint to the lender / LSP (grievance officer)"
 
-N039 · They have thirty days. After that, or if she is not satisfied, she goes to RBI, on its complaint page.
+N039 · They have thirty days to answer. After that, or if she is not satisfied, she can complain to RBI on its website.
 
 > 1 C: "2. After 30 DAYS or rejected → RBI's COMPLAINT MANAGEMENT SYSTEM (CMS)"
 
-N040 · And her loan is reported to the credit bureau. Each one, even for four hundred rupees, even for nine days.
+N040 · And her loan is reported to the credit bureau. This is so for every loan, even four hundred rupees for nine days.
 
 > 1 C: "EVERY digital loan goes to the CREDIT BUREAUS, any size, any term"
 
-N041 · Who reports it? You can guess by now. The lender.
+N041 · Who reports it? The lender, not the app.
 
 > 1 C: "Reported by the RE, not the app"
 
-N042 · And if you buy a pair of shoes and pay in three parts, without noticing that it is a loan?
+N042 · And what if you buy a pair of shoes and pay in three parts, without noticing that it is a loan?
 
 > 1 C: "BUY NOW PAY LATER (BNPL)"
 
-N043 · It is one. Buy now pay later follows the same rules, with the sheet, the cooling-off and the bureau.
+N043 · It is a loan all the same. Buy now, pay later follows the same rules, with the key facts statement, the cooling-off period and the credit bureau.
 
 > 1 C: "BNPL = digital loan: KFS · cooling-off · reported to the bureaus"
 
@@ -200,9 +200,9 @@ N045 · The lender behind the app.
 
 > 1 C: "The regulated lender"
 
-## If the helper stands good for it
+## When the service provider gives a guarantee
 
-N046 · Why should a bank trust the customers whom a stranger finds? The helper says, if they do not pay, I pay a part.
+N046 · Why should a bank trust customers whom a stranger has found? The service provider says, if they do not pay, I will pay a part.
 
 > 1 C: "Helper promises to share the loss"
 
@@ -210,15 +210,15 @@ N047 · This is the default loss guarantee.
 
 > 1 C: "DEFAULT LOSS GUARANTEE (DLG)"
 
-N048 · But RBI does not want the helper to carry the whole risk. Then the bank would no longer look.
+N048 · But RBI does not want the service provider to carry the whole risk. Then the bank would no longer check the customers carefully.
 
 > 1 C: "If the helper bore all, the bank would not look"
 
-N049 · So at most five per cent. Of what? Of the money paid out in this group of loans, not of what was sanctioned.
+N049 · So the guarantee may be five per cent at the most. Of what? Of the money that was really paid out in this group of loans, and not of what was sanctioned.
 
 > 1 C: "Limit: 5 % of the amount DISBURSED in that portfolio"
 
-N050 · A bank pays out forty crore through a helper. How much may the guarantee be?
+N050 · A bank pays out forty crore through a service provider. How much may the guarantee be?
 
 > 1 C: "Rs 40 crore disbursed → highest DLG?" · H: 9 s
 
@@ -226,15 +226,15 @@ N051 · Two crore.
 
 > 1 C: "5 % × 40 = Rs 2 crore"
 
-N052 · It must be real money. Cash, a fixed deposit in the bank's favour, or a bank guarantee.
+N052 · It must be real money, either cash, or a fixed deposit in the bank's favour, or a bank guarantee.
 
 > 1 C: "Forms: CASH · FIXED DEPOSIT with lien · BANK GUARANTEE"
 
-N053 · The bank must call for it at the latest when the borrower is a hundred and twenty days late.
+N053 · When a borrower is late, the bank must use the guarantee within a hundred and twenty days.
 
 > 1 C: "Invoke within 120 DAYS overdue"
 
-N054 · And once used, it is used. It does not fill up again, even if the borrower pays later.
+N054 · And what has been used is gone. The guarantee does not fill up again, even if the borrower pays later.
 
 > 1 C: "Once invoked, NOT reinstated"
 
@@ -242,7 +242,7 @@ N055 · This guarantee is not allowed for credit cards, or for revolving credit 
 
 > 1 C: "NOT for credit cards, revolving credit"
 
-N056 · And every month, within seven working days, the helper must publish on its website the total guarantee amount and the loans it covers.
+N056 · And every month, within seven working days, the service provider must publish on its website the total guarantee amount and the loans it covers.
 
 > 1 C: "LSP discloses each month, within 7 working days"
 
@@ -268,7 +268,7 @@ N061 · No. Straight to the bank.
 
 > 1 C: "No pass-through"
 
-N062 · It offers a guarantee of ten per cent of the loans. How many per cent may she take?
+N062 · It offers a guarantee of ten per cent of the loans. What percentage may she take?
 
 > 1 C: "Q2. DLG offered 10 % → allowed?" · H: 6 s
 
@@ -276,11 +276,11 @@ N063 · Five.
 
 > 1 C: "5 %"
 
-N064 · Mr Mathew, the manager, asks if small loans under a thousand need not be reported. Does she agree?
+N064 · Mr Mathew, the manager, says, small loans under a thousand need not be reported to the credit bureau. Is he right?
 
 > 1 C: "Q3. Loans under Rs 1,000 to the bureau?" · H: 6 s
 
-N065 · No. All are reported.
+N065 · No. Every loan is reported.
 
 > 1 C: "All reported"
 
@@ -288,7 +288,7 @@ N066 · And the app asks the customers for their contact list, but they may say 
 
 > 1 C: "Q4. Contact list, "optional" → ?" · H: 6 s
 
-N067 · No. It must not touch it at all.
+N067 · No. It must not ask for the contact list at all.
 
 > 1 C: "Not allowed"
 
@@ -318,7 +318,7 @@ N073 · After thirty.
 
 > 1 C: "30 days"
 
-N074 · Four. Who reports loans of a lending app to the bureaus?
+N074 · Four. Who reports the loans of a lending app to the credit bureaus?
 
 > 1 C: "4. DLA loans reported by?" · H: 5 s
 
@@ -336,11 +336,11 @@ N077 · One day.
 
 ## From memory
 
-N078 · The queue has grown shorter, so let us check three things from memory. One. Whose account does the loan pass through on the way to Girija?
+N078 · The queue has grown shorter, so let us check three things from memory. One. Through whose account does the loan pass on its way to Girija?
 
 > 1 C: "Memory 1: money passes through whose account?" · H: 6 s
 
-N079 · Nobody's. It comes directly. Two. Which three things may the app use once, for the check at the start?
+N079 · Nobody's. It comes directly from the lender. Two. Which three things may the app use once, for the check at the start?
 
 > 1 C: "Memory 2: allowed once, with consent?" · H: 8 s
 
@@ -352,11 +352,11 @@ N081 · Cash, a fixed deposit, or a bank guarantee.
 
 > 1 C: "Cash · FD · bank guarantee"
 
-N082 · Girija has looked for the lender in the small letters. There is none. She presses, delete.
+N082 · Girija has looked for the lender's name in the small letters. There is none. She presses delete.
 
 > 1 M: centre "B16: a loan from an app" · "RE lends · LSP helps · DLA is seen" · "Money: direct, no pool" · "KFS, cooling-off min 1 day, no automatic limit" · "Data: consent, India, no contacts" · "30 days → RBI CMS · all loans to bureaus, BNPL too" · "DLG: 5 % disbursed, 120 days, not for cards"
 
-N083 · Rahmath could offer her something, if she knew her accounts in three other banks. Must Girija run about and collect papers?
+N083 · At the counter, the bank officer Rahmath could offer her a better loan if she could see Girija's accounts in three other banks. Must Girija run about and collect papers?
 
 > 1 C: "Homework: accounts in three banks: must she collect the papers?"
 

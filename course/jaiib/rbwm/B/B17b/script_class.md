@@ -208,7 +208,7 @@ N047 · Seven principles, six pillars, twenty-six recommendations. The report ca
 
 > 1 C: "7 SUTRAS · 6 PILLARS · 26 RECOMMENDATIONS"
 
-N048 · Two of them, for you. The bank keeps a list of all its learning machines, and looks through it every half year.
+N048 · Two key rules from the report for you. The bank must keep a list of all its learning machines and review it every half year.
 
 > 1 C: "AI INVENTORY: updated at least HALF-YEARLY"
 
@@ -260,7 +260,7 @@ N059 · Bias.
 
 ## Sircilla, Manair Commercial Bank
 
-N060 · Now some practice. In Sircilla, among the weavers, Sahiti of Manair Commercial Bank is to say which machine is good for what.
+N060 · Now some practice. In Sircilla, among the weavers, Sahiti of Manair Commercial Bank has to decide which tool fits each job.
 
 > 1 C: "Case: Manair Commercial Bank, Sircilla · Sahiti"
 

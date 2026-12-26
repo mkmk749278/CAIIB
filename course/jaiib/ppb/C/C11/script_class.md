@@ -40,7 +40,7 @@ N007 · She does not repair anything, and she builds nothing. The one who builds
 
 > 1 C: "NOT her work: designing or installing systems"
 
-N008 · And is the aim different from the old audit with paper? No. The aim stays, only the way changes.
+N008 · And is the aim different from the old paper audit? No. The aim stays the same, only the method changes.
 
 > 1 C: "Aim of audit is the SAME, manual or computer"
 
@@ -206,7 +206,7 @@ N046 · But there is one disadvantage. If somebody steals your password, you mak
 
 > 1 C: "Cannot be changed if stolen"
 
-N047 · How somebody types on the keys. Is that a biometric sign too?
+N047 · How somebody types on a keyboard, is that a biometric too?
 
 > 1 C: "Typing rhythm → biometric?" · H: 4 s
 
@@ -220,7 +220,7 @@ N049 · A finger works at the desk. But what if the two people are five hundred 
 
 > 1 C: "Who really sent it?"
 
-N050 · Gowri has two keys. They were born together, and what the one closes, only the other one opens.
+N050 · Gowri has two keys made as a pair, and what one key locks, only the other key can unlock.
 
 > 1 C: "KEY PAIR: PRIVATE + PUBLIC key (asymmetric cryptography)"
 
@@ -252,7 +252,7 @@ N057 · She signs with the private one, they check with the public one.
 
 > 1 C: "Private · public"
 
-N058 · A customer orders a payment with his digital signature, and denies it later. Which word stands against him?
+N058 · A customer orders a payment with his digital signature, and denies it later. Which principle stops him from denying it?
 
 > 1 C: "He denies it later → principle?" · H: 5 s
 
