@@ -158,15 +158,15 @@ N035 · A group could get two lakh for each member, but ten lakh at the most.
 
 > 1 C: "Old: GROUP Rs 2 lakh a member, at most Rs 10 LAKH"
 
-N036 · Two. Which class must he have passed at school? None. There was no such condition.
+N036 · Two. Was there any minimum school qualification required? None. There was no such condition.
 
 > 1 C: "Old: NO minimum EDUCATION"
 
-N037 · Do not mix that with the gift for Devamma. There, for bigger projects, you need the eighth class.
+N037 · Do not mix that up with Devamma's scheme from our earlier lesson, where bigger projects require an eighth-class pass.
 
 > 1 C: "PMEGP: class VIII for bigger projects · NULM: none"
 
-N038 · Three. How many places were for S-C and S-T people? No fixed number. As many as their share among the poor of that town.
+N038 · Three. What was the reserved share for S-C and S-T beneficiaries? There was no fixed percentage. As many as their share among the poor of that town.
 
 > 1 C: "Old: SC / ST in PROPORTION to their share of the urban poor"
 
@@ -186,7 +186,7 @@ N042 · Eight lakh. Two for each of them, and that is still below ten.
 
 > 1 C: "4 × 2 = Rs 8 LAKH"
 
-N043 · And Mahboob with his guavas? For people who sell on the street there is something else, and it is alive. P-M SVANidhi.
+N043 · And Mahboob with his guavas? For street vendors there is a separate scheme, and it is still active: P-M SVANidhi.
 
 > 1 C: "PM SVANIDHI: for STREET VENDORS"
 
@@ -352,7 +352,7 @@ N081 · One thousand rupees a month.
 
 ## From memory
 
-N082 · The box is locked again, and three things. One. What does the mission give: a capital subsidy, or a revolving fund? And how much?
+N082 · The box is locked again, so let us test three things from memory. One. What does the mission give: a capital subsidy, or a revolving fund? And how much?
 
 > 1 C: "Memory 1: subsidy or fund? how much?" · H: 8 s
 

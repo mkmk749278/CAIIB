@@ -1,6 +1,6 @@
 # B07 · "A Policy, a Deposit and Four Bangles" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B07 (loans against life policies, term deposits, gold)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B4.7, B4.11, B4.12 (life insurance policies, term deposits, gold ornaments).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Fakkirappa (electrician) and his wife Kashamma. Case: Gomai Commercial Bank, Shahada: Trupti, Bapu, Mumtaz, Mr Naik.
@@ -76,13 +76,13 @@ N016 · No. He must have an insurable interest, a loss of his own if that person
 
 > 1 C: "INSURABLE INTEREST is compulsory"
 
-N017 · And a special rule for the directors of a bank. A bank may not lend to its own directors. There are three exceptions: a loan on a life policy, on a deposit with the same bank, or on government securities.
+N017 · Before we leave the life policy, one special rule for the directors of a bank. A bank may not lend to its own directors. There are three exceptions: a loan on a life policy, on a deposit with the same bank, or on government securities.
 
 > 1 C: "Loans to the bank's own DIRECTORS: only against LIFE POLICY (surrender value) · own FD · GOVERNMENT SECURITIES"
 
 ## The deposit
 
-N018 · The next paper is a fixed deposit receipt with our own name on it. That is the easiest security in the world. The money is already in our house.
+N018 · The next paper is a fixed deposit receipt with our own name on it. That is the easiest security in the world. The money is already in our bank.
 
 > 1 C: "Loan against the bank's OWN term deposit"
 
@@ -94,7 +94,7 @@ N020 · Yes. It is only half of the deposit, and we earn four per cent more than
 
 > 1 C: "Yes · 50 % of the deposit · spread 4 %"
 
-N021 · Most loans must follow a benchmark, the repo rate or the M-C-L-R. This one need not. The bank simply sets a rate, mostly one or two per cent above the deposit.
+N021 · Most loans must follow a benchmark, the repo rate or the M-C-L-R. This one need not. The bank is free to set its own rate, usually one or two per cent above the deposit.
 
 > 1 C: "EXEMPT from MCLR / external benchmark"
 
@@ -144,11 +144,11 @@ N032 · How much may we lend? It depends on how big the loan is. The smaller the
 
 > 1 C: "LOAN TO VALUE for consumption loans, 3 steps"
 
-N033 · Up to two and a half lakh, it is eighty-five per cent of the gold. Up to five lakh, eighty. And above that, seventy-five.
+N033 · For a loan up to two and a half lakh, we can lend up to eighty-five per cent of the gold's value. Up to five lakh, eighty. And above that, seventy-five.
 
 > 1 C: "Loan up to Rs 2.5 lakh: 85 % · up to Rs 5 lakh: 80 % · above: 75 %"
 
-N034 · In older books you find seventy-five for everybody. That is over since April twenty twenty-six.
+N034 · In older books you will see seventy-five per cent for every gold loan, but that rule changed in April twenty twenty-six.
 
 > 1 C: "Old: 75 % for all"
 
@@ -176,7 +176,7 @@ N040 · For silver, ornaments up to ten kilograms, and coins up to five hundred 
 
 > 1 C: "Silver: ornaments 10 kg · coins 500 g"
 
-N041 · And is there a highest sum in rupees? Old books say one or two lakh for a Regional Rural Bank. Today there is no such limit. The same steps and the same weights count for all banks.
+N041 · Is there a maximum rupee ceiling on gold loans? Old books say one or two lakh for a Regional Rural Bank. Today there is no such limit. The same steps and the same weights count for all banks.
 
 > 1 C: "Regional Rural Banks (RRB): NO rupee ceiling now · old: Rs 1 lakh / 2 lakh"
 
@@ -188,7 +188,7 @@ N043 · Now one difference that many people miss. A loan on a deposit does not b
 
 > 1 C: "Gold loan: becomes an NPA like any other loan, even with enough gold"
 
-N044 · And if they never pay? Then we may sell the bangles. But first we must tell them, and give them a fair time.
+N044 · And if they never pay? Then we may sell the bangles. But first we must send them notice and give them reasonable time to pay.
 
 > 1 C: "Default → SALE after REASONABLE NOTICE (Contract Act, s. 176)"
 
