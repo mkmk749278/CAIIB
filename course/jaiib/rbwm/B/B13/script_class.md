@@ -226,7 +226,7 @@ N051 · The paper.
 
 ## Birthdays
 
-N052 · In the paper, they like to match roads and years. Four are enough.
+N052 · Exam questions like to match roads and years. Four are enough.
 
 > 1 C: "Match: system and year"
 

@@ -150,7 +150,7 @@ N033 · For example, how have the buying habits of people changed? The paper has
 
 > 1 C: "Changes in CONSUMPTION patterns → marketing RESEARCH (asked)"
 
-N034 · Some companies do only such research. O-R-G, MARG and I-M-R-B are the names in the paper.
+N034 · Some companies do only such research. O-R-G, MARG and I-M-R-B are the names that past exams asked for.
 
 > 1 C: "Research agencies: ORG · MARG · IMRB"
 

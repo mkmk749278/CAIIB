@@ -111,7 +111,7 @@ N024 · Wait—notice one subtlety: because of the square root, to cut the Margi
 
 N025 · Let us check that quickly: if a sample of sixty-four gives a Standard Error of two, what sample size would cut the Standard Error in half to one?
 
-> 1 C: "SE = 2 at n = 64 → what n gives SE = 1?" · H: 5 s
+> 1 C: "SE = 2 at n = 64 → what n gives SE = 1?" · H: 8 s
 
 N026 · Four times sixty-four, which is two hundred and fifty-six, because the square root of two hundred and fifty-six is sixteen, and sixteen divided by sixteen equals one.
 
@@ -196,7 +196,7 @@ N044 · Guardrail two: if you are sampling without replacement from a finite bra
 N044a · A quick example, so that it stays. The population standard deviation is twelve, the sample is one hundred and forty-four, and the whole branch has only four hundred accounts. What is the corrected Standard Error?
 
 
-> 1 S: Given box "σ = 12 · n = 144 · N = 400" · 2 N: "multiplier = √((N − n) ÷ (N − 1))" · H: 18 s
+> 1 S: Given box "σ = 12 · n = 144 · N = 400" · 2 N: "multiplier = √((N − n) ÷ (N − 1))" · H: 25 s
 
 N044b · First, twelve divided by the square root of one hundred and forty-four. That is twelve divided by twelve, which is one. Now the multiplier. Four hundred minus one hundred and forty-four is two hundred and fifty-six. Below stands four hundred minus one, three hundred and ninety-nine. Divide them, and you get zero point six four one six. Its square root is zero point eight zero. So the Standard Error shrinks from one to zero point eight.
 
@@ -219,7 +219,7 @@ N048 · Dheeraj samples one hundred gold loans and finds a sample mean of sixty 
 
 > 1 B: "Given: n = 100, x̄ = ₹60,000, σ = ₹15,000 | Find: SE, E (95%), 95% CI" · H: 20 s
 
-N049 · Let us check your calculator keys, working in thousands: press fifteen, divide by one hundred, press the square root key, press equals, and you get one point five—that is a Standard Error of one thousand five hundred rupees.
+N049 · Let us check your calculator keys, working in thousands: press fifteen, divide by one hundred, then press the square root key, which turns the one hundred into ten. Press equals, and you get one point five, a Standard Error of one thousand five hundred rupees.
 
 > 1 B: "Keys: 15 ÷ 100 √ = → SE = ₹1.50 thousand (₹1,500)"
 
@@ -281,7 +281,7 @@ N060 · Now it is your turn on the calculator with a clean set of numbers.
 
 N061 · Farooq inspects four hundred debit cards and finds two hundred and fifty-six are active on digital channels; find the sample proportion, the Standard Error of the proportion, and the ninety-five per cent Confidence Interval.
 
-> 1 B: "Given: n = 400, x = 256 active | Find: p̂, SE(p̂), 95% CI" · H: 20 s
+> 1 B: "Given: n = 400, x = 256 active | Find: p̂, SE(p̂), 95% CI" · H: 25 s
 
 N062 · Let us verify together: two hundred and fifty-six divided by four hundred gives a sample proportion of zero point six four, so one minus the proportion is zero point three six.
 
@@ -342,7 +342,7 @@ N073a · If an earlier survey already gives you a prior proportion, plug that pr
 
 > 1 C: "n = Z² × p × q ÷ E²" · 2 B: "3.8416 × 0.16 ÷ 0.0025 = 245.9 → 246"
 
-N073b · One small check before you use Z for a proportion. The expected number of yes answers, n times p, and of no answers, n times q, should both be at least five.
+N073b · One small check before you use Z for a proportion. The expected number of yes answers, n times p, and of no answers, n times q, should both be at least five. Here q is simply one minus p.
 
 
 > 1 C: "n × p ≥ 5 and n × q ≥ 5"
@@ -411,7 +411,7 @@ N088 · That is a Type One error—rejecting what is true is always Type One.
 
 > 1 B: "Reject true H₀ → Type I Error (α)"
 
-N088a · And while we are on hypothesis tests, keep one final test name ready before our case study. To compare the means of two groups, a t-test or Z-test is enough. To compare three or more groups at once, say the average deposits of three branches, we use Analysis of Variance, or ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
+N088a · Before our case study, one more test. Today's story does not need it, but past exams have asked for its name. To compare the means of two groups, a t-test or Z-test is enough. To compare three or more groups at once, say the average deposits of three branches, we use Analysis of Variance, or ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
 
 
 > 1 C: "ANOVA: 3 or more means at once · F = variation between groups ÷ variation within groups"
@@ -524,7 +524,7 @@ N111 · Half the sum of the two limits gives the point estimate, half the gap gi
 
 > 1 M: centre "Confidence Intervals" · "Meaning and Width: Point estimate plus-minus Z × SE; 95% describes method, not moving mean; Higher confidence widens net, SE unchanged; Bigger sample tightens net, 4x halves error" · "Critical Z Values: 90% two-sided Z = 1.645; 95% two-sided Z = 1.96 (trap); 99% two-sided Z = 2.58; 1SE 68.3%, 2SE 95.5%, 3SE 99.7%" · "CI for Mean: x-bar plus-minus Z × sigma/root(n); Apply FPC if without replacement and >5%; Small n<30, unknown sigma uses t(n-1)" · "CI for Proportion: p-hat = x / n; SE = root(p-hat(1-p-hat)/n); Interval = p-hat plus-minus Z × SE" · "Minimum Sample Size: Mean n = (Z×sigma/E)²; Proportion worst-case p = q = 0.50; Always round sample size up (trap)" · "Reverse CI and Errors: Point estimate = half sum of limits; Margin of Error = half limit gap; Type 1 alpha rejects true null; Type 2 beta misses false null"
 
-N112 · The near miss is grabbing one point six four five for a ninety-five per cent Confidence Interval or rounding a sample size down to the nearest integer—never let either slip past you.
+N112 · Two slips cost marks here. One is taking one point six four five for a ninety-five per cent Confidence Interval. The other is rounding a sample size down, when it must always go up.
 
 > 1 C: "Near-miss watch: 1.96 (not 1.645) for 95% CI | Round n UP"
 

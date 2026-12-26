@@ -254,7 +254,7 @@ N057 · From the ninth of April.
 
 ## Five or ten?
 
-N058 · How big must the bank's share be? Five or ten per cent. This is what comes in the paper, again and again.
+N058 · How big must the bank's share be? Five or ten per cent. This has come up in past exams, again and again.
 
 > 1 C: "MRR: 5 % or 10 % of the book value"
 

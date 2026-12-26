@@ -17,7 +17,7 @@ That gives one lakh eight thousand two hundred and forty-three rupees. || = Rs 1
 With interest once a year, it would have been one lakh eight thousand. || Once a year: Rs 1,08,000
 So here is the rule. Divide the yearly rate by the number of times in a year, and multiply the years by the same number. || RATE ÷ m · YEARS × m
 Half-yearly means two times a year, quarterly means four times, and monthly means twelve. || HALF-YEARLY m = 2 · QUARTERLY m = 4 · MONTHLY m = 12
-Quarterly means every three months. One option in the paper said every six months, and that was wrong. || Quarterly = every 3 MONTHS (not 6)
+Quarterly means every three months. A past exam question offered every six months, and that was wrong. || Quarterly = every 3 MONTHS (not 6)
 A deposit runs for three years at eight per cent, with quarterly compounding. What rate do you use each time, and how many times? || 8 %, 3 years, quarterly → rate each time? · how many times? || 9
 Two per cent, twelve times. || 2 %, 12 times
 The more often the interest is added, the more you get. But the gain becomes smaller and smaller. From monthly to daily it is very little. || More often = more, but the gain gets smaller

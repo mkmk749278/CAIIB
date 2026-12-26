@@ -47,7 +47,7 @@ The buyer, who has to pay, is the debtor. And the third is the factor. || DEBTOR
 But what if the buyer does not pay? In factoring with recourse, the factor takes the money back from Sudeep. || WITH RECOURSE: buyer fails → SELLER pays back
 In factoring without recourse, the factor bears the loss. || WITHOUT RECOURSE: the FACTOR bears it
 And in limited recourse, the two share it as they have agreed. || LIMITED RECOURSE: in between
-One option in the paper is, factoring with collateral security. There is no such type. || NOT a type: "with collateral security" (asked)
+A past exam question offered factoring with collateral security. There is no such type. || NOT a type: "with collateral security" (asked)
 For a bank, factoring counts as a loan. But a loan to whom? || Counts as a LOAN of the bank
 With recourse, it is a loan to the seller. Without recourse, it is a loan to the buyer. || Exposure: with recourse → SELLER · without → BUYER
 Each sale of bills is registered with CERSAI, the central registry, so that nobody sells the same bills twice. || Registered with CERSAI

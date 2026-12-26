@@ -162,7 +162,7 @@ N036 · And in limited recourse, the two share it as they have agreed.
 
 > 1 C: "LIMITED RECOURSE: in between"
 
-N037 · One option in the paper is, factoring with collateral security. There is no such type.
+N037 · A past exam question offered factoring with collateral security. There is no such type.
 
 > 1 C: "NOT a type: "with collateral security" (asked)"
 

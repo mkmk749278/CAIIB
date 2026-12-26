@@ -25,6 +25,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Install rclone once (six senders at the same time spoiled each other's download)
+        run: tools/drive/drive.sh rclone version | head -1
       - name: Send
         if: inputs.send != ''
         run: |
