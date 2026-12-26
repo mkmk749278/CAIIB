@@ -130,7 +130,7 @@ N022f · The CDF. With the PDF, you still have to find an area.
 
 > 1 G: "CDF ✓"
 
-N022g · While continuous curves are fresh in your mind, note one smooth curve that has come up as a sum in past papers: the exponential distribution. It is used for how long you wait or how long a machine lasts, and you need only the mean.
+N022g · Before we return to Lucknow's discrete profit table, let us take one quick minute for a continuous curve that shows up in past papers: the exponential distribution. It is used for how long you wait or how long a machine lasts, and you need only the mean.
 
 
 > 1 S: a curve that starts high and falls away · "exponential: waiting time, lifetime"
@@ -254,7 +254,7 @@ N047 · Look at what that number tells Alka right away: expected profit is three
 
 > 1 N: "Branch takeaway: SD (₹5.55L) > E(X) (₹3.80L) → high risk, needs credit cap"
 
-N048 · Now your turn on a four-row board table of daily ATM outages that mirrors a past exam sum. The four rows on the board give zero outages at zero point two five, one outage at zero point one five, two outages at zero point two zero, and three outages at zero point four zero. First check that they add to one, then find E of X, Variance, and Standard Deviation. Stop the video while you work through the four rows.
+N048 · Now your turn on a four-row board table of daily ATM outages that mirrors a past exam sum. Listen to the four rows of that table: zero outages has probability zero point two five, one outage has zero point one five, two outages has zero point two zero, and three outages has zero point four zero. First check that they add to one, then find E of X, Variance, and Standard Deviation. Stop the video while you work through the four rows.
 
 > 1 C: "Board Table (ATM Outages): X = 0 (0.25) · 1 (0.15) · 2 (0.20) · 3 (0.40) · Find E(X), Var(X), SD(X)" · H: 25 s
 
@@ -286,7 +286,7 @@ N053a · One more tiny two-row table comes up in past papers right here: a singl
 
 > 1 B: "Yes = 1 · p = 0.80 | No = 0 · q = 0.20"
 
-N053b · The mean is one times zero point eight zero, that is zero point eight zero. One times one is still one, so E of X squared is also zero point eight zero. Take away zero point eight zero times zero point eight zero, which is zero point six four, and the variance is zero point one six.
+N053b · The mean is one times zero point eight zero, that is zero point eight zero. One times one is still one, so E of X squared is also zero point eight zero. Subtract the squared mean — zero point eight zero times zero point eight zero, which is zero point six four — and you get a variance of zero point one six.
 
 > 1 B: "0.80 − 0.64 = 0.16"
 
@@ -325,7 +325,7 @@ N058a · Books change the letters. One writes a times X plus b, another writes a
 
 > 1 C: "aX + b or a + bX: the ADDED number drops out · the MULTIPLIER stays (squared in variance)"
 
-N058b · And how does such a table look as a picture? When any discrete probability table is drawn as a bar chart, the height of each bar shows the probability of that value, and all the bar heights together add up to one.
+N058b · One quick visual note before we finish Lucknow's cost spread: how does any discrete probability table look as a bar chart? When any discrete probability table is drawn as a bar chart, the height of each bar shows the probability of that value, and all the bar heights together add up to one.
 
 > 1 C: "Probability chart: bar height = P(X = x) · heights add to 1"
 
@@ -371,9 +371,9 @@ N068 · Zero point two zero plus zero point five zero equals zero point seven ze
 
 > 1 B: "Q1 Answer: k = 1 − (0.20 + 0.50) = 0.30"
 
-N069 · Question two. Using the complete table on the board — zero at zero point two zero, one at zero point five zero, and two at zero point three zero — calculate the expected number of daily POS tickets, E of X.
+N069 · Question two. Using that complete three-row table — zero at zero point two zero, one at zero point five zero, and two at zero point three zero — calculate the expected number of daily POS tickets, E of X.
 
-> 1 C: "Case Q2: X = 0 (0.20), 1 (0.50), 2 (0.30) · Find E(X)" · H: 10 s
+> 1 C: "Case Q2: X = 0 (0.20), 1 (0.50), 2 (0.30) · Find E(X)" · H: 15 s
 
 N070 · Multiply each row: zero times zero point two zero is zero; one times zero point five zero is zero point five zero; two times zero point three zero is zero point six zero. Add them: zero plus zero point five zero plus zero point six zero equals one point one tickets per day. Many pick one point zero by taking a simple unweighted average of zero, one, and two.
 

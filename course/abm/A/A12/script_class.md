@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · At Gomti Bank's Lucknow branch, Dheeraj shuts his previous notebook on that quick Poisson check from last class: when a Poisson random variable has a variance of sixteen, its mean is also sixteen because mean equals variance, and its standard deviation is the square root of sixteen, which is four.
+N001 · Welcome back to Gomti Bank's Lucknow branch — before we start today's topic, Dheeraj closes last class's Poisson homework: with a variance of sixteen, the mean is also sixteen because mean equals variance, and the standard deviation is the square root of sixteen, which is four.
 
 > 1 S: Lucknow credit desk; Dheeraj closes Poisson notebook · N: "Poisson: Variance = 16 → Mean = 16, SD = √16 = 4"
 
@@ -169,7 +169,7 @@ N037 · With z equals one point five in hand for the twenty-four-day promise, Dh
 
 > 1 S: Dheeraj pointing to a compact 6-row z-table on the desk
 
-N038 · Almost every exam table in this paper gives the area from the centre, z equals zero, up to your positive z value. Let us keep a tiny six-row reference table on the board for Lucknow's work today.
+N038 · Almost every exam table in this paper gives the area from the centre, z equals zero, up to your positive z value. I will read out each exact table value you need for Lucknow's work today, just as the exam prints it.
 
 > 1 B: 6-Row Centre-to-Z Table — "z=0.50 → 0.1915 | z=1.00 → 0.3413 | z=1.25 → 0.3944 | z=1.50 → 0.4332 | z=1.645 → 0.4500 | z=1.96 → 0.4750"
 
@@ -285,7 +285,7 @@ N063 · Press zero point four three three two, minus, zero point one nine one fi
 
 > 1 B: Keys — "0.4332 − 0.1915 = [0.2417] = 24.17%"
 
-N064 · Quick second check using cumulative areas, each slice with the left half added: zero point nine three three two minus zero point six nine one five equals zero point two four one seven — the same answer.
+N064 · Quick second check by adding the left half zero point five zero zero zero to each slice: zero point nine three three two minus zero point six nine one five still gives zero point two four one seven.
 
 > 1 N: "Check 2: 0.9332 − 0.6915 = 0.2417 ✓"
 
@@ -463,7 +463,7 @@ N106 · Plus and minus one point nine six for ninety-five per cent, and plus and
 
 > 1 N: "Q2: 95% → ±1.96 ✓ · 99% → ±2.58 ✓" [F3]
 
-N107 · Question three: a population mean is fifty, a sample mean is fifty-three, and the standard error, the spread of such averages, is two. Using the same standardisation idea, what is the z-value?
+N107 · Question three: a population mean is fifty, a sample mean is fifty-three, and the standard error — which works just like the standard deviation here — is two. Using the same standardisation idea, what is the z-value?
 
 > 1 N: "Q3: μ = 50, sample mean = 53, SE = 2 · Find z" · H: 7 s
 
@@ -471,9 +471,9 @@ N108 · Press fifty-three minus fifty equals three, divided by two equals one po
 
 > 1 B: Keys — "53 − 50 = [3] ÷ 2 = [1.5] ✓"
 
-N109 · Question four: a clearing cell checks four hundred cheques where half are local, so the count of cheques, n, is four hundred and the local-cheque chance, p, is zero point five. Before using a normal bell to approximate this binomial count, what mean and standard deviation do you feed into the curve?
+N109 · Question four: a clearing cell checks four hundred cheques where half are local, so the count of cheques, n, is four hundred and the local-cheque chance, p, is zero point five. When you use a normal bell to approximate that binomial count, what mean and standard deviation do you feed into the curve using last class's binomial formulas?
 
-> 1 N: "Q4: Binomial n = 400, p = 0.5 · Normal approx μ and σ?" · H: 15 s
+> 1 N: "Q4: Binomial n = 400, p = 0.5 · Normal approx μ and σ?" · H: 22 s
 
 N110 · Mean is n times p: four hundred times zero point five equals two hundred. From our binomial formula, variance is n times p times one minus p — so two hundred times zero point five equals one hundred — and pressing the square root key gives a standard deviation of ten.
 
@@ -501,7 +501,7 @@ N115 · Pause for a moment and pull back the four core ideas from today's desk b
 
 > 1 S: 4-branch recall diagram with "Normal Curve" at centre · H: 12 s
 
-N116 · All four ideas sit on your summary card: the bell curve and its three bands; turning any figure into a z-score; sketching before you read a centre-to-z table; and working backwards by multiplying z by spread before adding the mean.
+N116 · Here are those four core ideas together: the bell curve and its three bands; turning any figure into a z-score; sketching before you read a centre-to-z table; and working backwards by multiplying z by spread before adding the mean.
 
 > 1 M: reveal 4 nodes — "Bell & Bands" · "Z-Score" · "Tails & Slices" · "Reverse Cut-Off"
 

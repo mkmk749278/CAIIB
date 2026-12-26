@@ -74,13 +74,13 @@ N015 · Watch one quiet trap on errors. Because a sample looks at only part of t
 
 > 1 C: "Error card: Sampling Error (sample ≠ population; shrinks as n rises) vs Non-Sampling Error (bad data, bias, recording mistakes; exists even in a census)"
 
-N016 · Non-sampling error is different: it comes from sloppy data entry, wrong forms, biased questions, or missing replies. Unlike sampling error, non-sampling error can still spoil a full census, and merely making the sample bigger does not fix it.
+N016 · Non-sampling error is different: it comes from sloppy data entry, wrong forms, biased questions, or missing replies. And merely making the sample bigger does not fix it.
 
 > 1 G: "Highlight: Non-sampling error occurs in BOTH census and sample"
 
 N017 · Think quickly: if an audit team inspects all two thousand files at Gomti Bank, which error drops to zero, and which error can still creep in?
 
-> 1 C: "the question stays on the board" · H: 5 s
+> 1 C: "the question stays on the board" · H: 8 s
 
 N018 · Sampling error drops to zero because every file is checked, while non-sampling error—such as an officer misreading a sanction amount—can still happen.
 
@@ -268,7 +268,7 @@ N061 · Fourth is Snowball Sampling. You start with a few hard-to-find responden
 
 > 1 B: "4. Snowball = referrals from existing subjects (rare / hidden populations)"
 
-N062 · One real-world probability sampling fact also turns up in past papers: Television Rating Points, or TRP, use people-meters placed in a representative sample of households across regions and viewer segments.
+N062 · Before we test non-probability traps, note one probability-sampling fact that often turns up in past papers: Television Rating Points, or TRP, use people-meters placed in a representative sample of households across regions and viewer segments.
 
 > 1 N: "Quick exam note: TRP uses sample panel households (applied stratified/multi-stage sampling)"
 
@@ -320,7 +320,7 @@ N072 · Notice two remarkable properties of this sampling distribution. First, i
 
 ## Standard Error of the Sample Mean
 
-N073 · Second, look at the width of that inner curve. Because averages smooth out extreme highs and lows, sample means cluster much more tightly around mu than individual loan files do.
+N073 · Second, notice how narrow the spread of those sample means is. Because averages smooth out extreme highs and lows, sample means cluster much more tightly around mu than individual loan files do.
 
 > 1 G: "Highlight the narrower inner curve of x̄"
 
@@ -332,7 +332,7 @@ N075 · For an infinite population—or when sampling with replacement from a la
 
 > 1 B: "Write: SE(x̄) = σ ÷ √n (or s ÷ √n when σ is unknown)"
 
-N075a · And if the population is small, and the sample is more than five per cent of it, the error becomes smaller. We multiply by a correction factor. You will do that sum in the next class. For now, remember only this: an infinite population needs no correction, a finite one may.
+N075a · And when the population is small and our sample is more than five per cent of it, the error becomes smaller because we multiply by a correction factor, which we will calculate in the next class. For now, remember only this: an infinite population needs no correction, a finite one may.
 
 > 1 C: "Infinite population: SE = σ ÷ √n · Finite (n above 5 % of N, no replacement): × √((N − n) ÷ (N − 1)), next class"
 
@@ -362,13 +362,13 @@ N081 · Think about what four lakh rupees means for Alka: individual days swing 
 
 N082 · Now your turn on the calculator. Suppose the population standard deviation of loan ticket sizes across the zone is forty-five lakh rupees, and Audit draws a random sample of two hundred twenty-five loans from a very large portfolio. Compute the Standard Error of the sample mean.
 
-> 1 C: "Board: σ = ₹45 lakh | n = 225 loans | Find SE(x̄)" · H: 10 s
+> 1 C: "Board: σ = ₹45 lakh | n = 225 loans | Find SE(x̄)" · H: 15 s
 
 N083 · Let us check your key presses. Press two hundred twenty-five, then the square root key: you get fifteen. Now press forty-five, divide by fifteen, equals: you get three lakh rupees.
 
 > 1 B: "Method 1: √225 = 15 → SE = 45 ÷ 15 = ₹3.00 lakh | Keys: 225 √ (15); 45 ÷ 15 = (3)"
 
-N084 · Quick verification via variance: forty-five times forty-five is two thousand twenty-five; divide by two hundred twenty-five to get nine; square root of nine is three lakh rupees.
+N084 · Quick check: fifteen times three is forty-five, so three lakh rupees is right.
 
 > 1 B: "Method 2: (45 × 45) ÷ 225 = 9 → √9 = ₹3.00 lakh ✓"
 
@@ -406,7 +406,7 @@ N092 · Keep this rule sharp in your head: four times the files to cut the wobbl
 
 > 1 G: "Anchor: '4× the files to halve SE' | General rule: shrink SE by factor m → multiply n by m × m"
 
-N093 · The near miss is picking double the sample size—seventy-two instead of one hundred forty-four—when an exam question asks how many observations are needed to cut Standard Error in half.
+N093 · The common exam mistake is picking double the sample size—seventy-two instead of one hundred forty-four—when an exam question asks how many observations are needed to cut Standard Error in half.
 
 > 1 N: "Near miss alert: 2×n (wrong) vs 4×n (correct)"
 
@@ -467,7 +467,7 @@ N100 · Check your calculator: three thousand divided by one hundred equals thir
 
 N101 · Question two. Harikrishna argues that borrower segments differ sharply, so they switch to proportionate Stratified Random Sampling of one hundred files. How many files must come from the Self-Employed stratum?
 
-> 1 B: "Q2: Self-Employed N_i = 900 out of N = 3,000; n = 100 → find Self-Employed sample count" · H: 10 s
+> 1 B: "Q2: Self-Employed N_i = 900 out of N = 3,000; n = 100 → find Self-Employed sample count" · H: 14 s
 
 N102 · Compute the share: one hundred times nine hundred is ninety thousand; divide by three thousand to get thirty files from Self-Employed. For completeness, Salaried gets sixty files and Corporate gets ten files, summing neatly to one hundred.
 

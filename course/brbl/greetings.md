@@ -162,3 +162,4 @@
 | D13 | The one with the moustache. The salesman describes him exactly. That's Somanna,… | He's a minor. | Chikkamagaluru fruit (Rahul, Teresa), XYZ and Co |
 | D24b | Mrs. Fernandes is back from Toronto, and the first thing she does… | Fernandes asks, may we do that at all, just the five of us? | Hosanagara mats ( Suma, Dev ) |
 | D36 | It's hot today, isn't it, says the officer, Mr. Bhat, and looks… | Raghu takes out his phone. | Shahapur water ( Renuka ) |
+| D29b | The grove's already mortgaged? Priyanka looks for the file with cold fingers.… | Eats? | Yadgir godown ( Salma ) |

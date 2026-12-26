@@ -146,7 +146,7 @@ N033 · Third, build three totals: the sum of squared dx, the sum of squared dy,
 
 > 1 C: formula "r = Σ(dx · dy) ÷ √(Σdx² × Σdy²)"
 
-N034 · Square each dx on the board — from sixteen down to zero and back to sixteen — and they add up to forty. Square each dy — from sixty-four up to one hundred — and they add up to one hundred and ninety-eight. Multiply each pair of dx and dy — from thirty-two to forty — and they add up to eighty-eight.
+N034 · Square each dx on the board — from sixteen down to zero and back to sixteen — and they add up to forty. Square each dy — from sixty-four up to one hundred — and they add up to one hundred and ninety-eight. Multiply each pair of dx and dy row by row on the board — starting at thirty-two and ending at forty — and the five products add up to eighty-eight.
 
 > 1 N: "Σdx² = 40 · Σdy² = 198 · Σ(dx·dy) = 88"
 
@@ -240,7 +240,7 @@ N051 · Look at the six given numbers on the board: n equals five, sum of X is t
 
 > 1 C: totals sum on board "n = 5 · ΣX = 20 · ΣY = 30 · ΣX² = 90 · ΣY² = 200 · ΣXY = 134"
 
-N052 · Work the top first: five times one hundred thirty-four is six hundred seventy. Subtract twenty times thirty, which is six hundred. Six hundred seventy minus six hundred gives seventy.
+N052 · Work the top first — n times the sum of X times Y, minus the sum of X times the sum of Y: five times one hundred thirty-four is six hundred seventy. Subtract twenty times thirty, which is six hundred. Six hundred seventy minus six hundred gives seventy.
 
 > 1 N: "Numerator = 5(134) − (20)(30) = 670 − 600 = 70"
 
@@ -266,7 +266,7 @@ N057 · Let us name the two symbols clearly before we calculate: n is the number
 
 > 1 C: Lucknow 5 sub-branches on board "R_x (Service): 1, 2, 3, 4, 5 · R_y (Deposits): 1, 3, 2, 5, 4"
 
-N058 · Look at the five sub-branches on the board: service ranks run from one to five, and deposit-growth ranks stay close behind them. Subtracting rank of Y from rank of X gives five small rank differences — zero, minus one, and plus one — and notice they add up to zero.
+N058 · Look at the five sub-branches on the board: service ranks run from one to five, and deposit-growth ranks stay close behind them. Subtracting rank of Y from rank of X gives five small rank differences — one zero, two minus ones, and two plus ones — and notice they add up to zero.
 
 > 1 N: "d = [0, −1, +1, −1, +1] · Σd = 0 · d² = [0, 1, 1, 1, 1] → Σd² = 4"
 
@@ -328,11 +328,11 @@ N072 · And for Lucknow's own five-month result of zero point nine eight eight e
 
 > 1 N: "0.9888² = 0.9778 (97.78% explained · 2.22% unexplained)"
 
-N073 · Now a pair of measures that past papers have asked, and that many officers mix up: the standard error of r, written as SE of r, and the probable error, written as PE. Two formulas, easy to mix up.
+N073 · Now a pair of measures that past papers have asked, and that many officers mix up: the standard error of r, written as SE of r, and the probable error, written as PE. Let us keep their formulas clearly apart.
 
 > 1 C: split comparison card — Left: "Standard Error: SE(r) = √( (1 − r²) ÷ (n − 2) )" · Right: "Probable Error (older): PE = 0.6745 × (1 − r²) ÷ √n · Significant if |r| > 6 × PE"
 
-N074 · First, the standard error of r. Take one minus r squared, divide by n minus two, and take the square root of that whole fraction. This is the standard error used when testing whether a sample correlation is significantly different from zero, using n minus two — the number of paired observations left free after estimating both variables.
+N074 · First, the standard error of r. Take one minus r squared, divide by n minus two, and take the square root of that whole fraction. This is the standard error used when testing whether a sample correlation is significantly different from zero, using n minus two — called degrees of freedom, meaning the number of paired observations left free after estimating both variables.
 
 > 1 C: highlight left half "SE(r) = √( (1 − r²) ÷ (n − 2) ) · df = n − 2"
 
@@ -356,7 +356,7 @@ N079 · For the standard error of r: n minus two is fifty-two minus two, which e
 
 > 1 N: "0.36 ÷ 50 = 0.0072 → √ = 0.0849 · SE(r) = 0.0849"
 
-N079a · Is this correlation real, or only luck? To test whether the true correlation is zero, divide r by its standard error to get a test score called t. Zero point eight zero by zero point zero eight four nine is nine point four two. That is far above the usual ninety-five per cent cutoff of one point nine six for a large sample. So the correlation is real.
+N079a · Is this correlation real, or only luck? To test whether the true correlation is zero, divide r by its standard error to get a test score called t. Zero point eight zero divided by zero point zero eight four nine gives nine point four two. That is far above the usual ninety-five per cent cutoff of one point nine six for a large sample. So the correlation is real.
 
 > 1 B: "Test ρ = 0: r ÷ SE(r) = 0.80 ÷ 0.0849 = 9.42 · above 1.96 → significant"
 

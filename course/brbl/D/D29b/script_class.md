@@ -1,6 +1,6 @@
-# D29b · "Who Was First?" · CLASS EDITION (r1, with cue sheet)
+# D29b · "Who Was First?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 2 r5: 9 / 9 / 9.5 / 9 · Gemini 1 r7: 9 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D24.2 — mortgage: priority, future advances, marshalling, contribution, rights and duties of mortgagor and mortgagee.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); her colleague Ashok (he); co-operative bank in Tiptur; see `story_D.md` and `D_status.md`.
@@ -42,7 +42,7 @@ N008 · But one kind of mortgage needs no registration at all. If Nagaveni had l
 N009 · And two registered ones? Deed A was signed on the first of March and registered on the twentieth. Deed B was signed on the tenth, and registered on the twelfth. Which of the two comes first?
 > 2 C: "A: signed 1 MARCH, registered 20 · B: signed 10 MARCH, registered 12 → first = ?" · H: 6 s
 
-N010 · Deed A. The day of the signing counts, not the day of the registering.
+N010 · Deed A. The date of signing counts, not the date of registration.
 > 2 C: "A: counts from the day it was SIGNED ( section 47 )"
 
 
@@ -66,7 +66,7 @@ N015 · Then the land's sold, for thirteen. What's left for you?
 N016 · Three lakh, of your five.
 > 3 B: "₹3 LAKH"
 
-N017 · And without a maximum in the deed? Then what they lent after your loan, and knowing about it, would stand behind you.
+N017 · And without a maximum in the deed? Then whatever they lent after your loan, once they knew about your mortgage, would stand behind you.
 > 3 C: "no MAXIMUM written → later advances stand BEHIND you"
 
 N018 · So you write a cash credit deed yourself next week. Which one figure must you not forget in it?
@@ -90,7 +90,7 @@ N023 · Subrogation.
 
 ## Is it worth enough?
 
-N024 · So now you know who's first in the queue. That helps you only if there's enough in the pot. When does the law say that your security is enough? Say the debt is nine lakh. Land counts as enough only if it's worth a third more than the debt. How much is that here?
+N024 · So now you know who's first in the queue. That helps you only if there's enough in the pot. When does the law say that your security is enough? Say the debt is nine lakh. Land counts as sufficient security only if it's worth a third more than the debt. How much is that here?
 > 4 B: "land: 9 + 9 ÷ 3 = ?" · H: 7 s
 
 N025 · Twelve lakh.
@@ -159,7 +159,7 @@ N044 · Yes. That's called marshalling.
 N045 · And if the two pieces belong to two different people? Say, the grove to Nagaveni and the shop to her brother, and both stand for one debt. Then each of them pays his part, in proportion to the value of his property. That's called contribution.
 > 6 C: "2 OWNERS, 1 debt → each pays by the VALUE of his land = CONTRIBUTION ( section 82 )"
 
-N046 · Now the good end. She has the money, and wants to pay. But the lender says no, or nobody can find him. Where can she put the money?
+N046 · Now, how does a mortgage end well? She has the money, and wants to pay. But the lender says no, or nobody can find him. Where can she put the money?
 > 6 C: "wants to REPAY, lender refuses → deposits it in ?" · H: 4 s
 
 N047 · In court. And then the interest stops.
@@ -177,7 +177,7 @@ N050 · The older one, for that one stands before it. And the younger one is shu
 
 ## A charge is less
 
-N051 · There's still another right that a stranger can have on a piece of land, and people mix it up with a mortgage. It's called a charge. A seller has one, for example, for the part of the price that wasn't paid. With a charge, no part of the ownership passes to him. He only has a claim that's tied to the land. And if an honest buyer knows nothing about it?
+N051 · There's still another right that someone else can have on a piece of land, and people mix it up with a mortgage. It's called a charge. A seller has one, for example, for the part of the price that wasn't paid. With a charge, no part of the ownership passes to him. He only has a claim that's tied to the land. And if an honest buyer knows nothing about it?
 > 7 C: "CHARGE ( section 100 ): no interest passes · buyer who paid, without NOTICE → bound?" · H: 5 s
 
 N052 · Then it doesn't bind him.

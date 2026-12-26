@@ -90,7 +90,7 @@ N013 · Now here is one new term from Mayo's work that past exams ask again and 
 N014 · Look at Vinod again. If Ramesh assumes that Vinod and every other clerk in Coimbatore are just a disorganised crowd of isolated individuals, each one chasing only his own self-interest and working strictly for money, Ramesh is holding the rabble hypothesis.
 > 1 S: Coimbatore floor drawn as disconnected stick figures each staring only at a rupee coin
 
-N015 · Where did the name come from? In nineteen forty-five, in his book *The Social Problems of an Industrial Civilization*, Elton Mayo traced that cold assumption back to classical economics — specifically David Ricardo — and gave it the mocking label "the rabble hypothesis."
+N015 · Where did the name come from? In nineteen forty-five, in his book *The Social Problems of an Industrial Civilization*, Elton Mayo traced that cold assumption back to the classical economist David Ricardo. Mayo gave it a mocking label: "the rabble hypothesis."
 > 1 N: "Elton Mayo (1945) coined & criticised 'Rabble Hypothesis' (traced to classical economics / Ricardo)" [F2]
 
 N016 · Mayo wrote that this view treats society as a horde of unorganised individuals, each acting logically for self-interest alone. From his factory studies he argued that it fails the moment you look at real people, because workers form teams, care about standing well with colleagues, and follow group norms.
@@ -129,7 +129,7 @@ N026 · Treat a capable officer like a Theory X shirker, and she soon acts like 
 N027 · Notice also that Theory X leans on tight external control and lower-level rewards like pay and job safety, while Theory Y taps higher-level drives like pride, creativity, and growth.
 > 1 N: "Theory X → external control · Theory Y → self-control & higher needs"
 
-N027a · Before we go on, one pair that papers like to mix up: motivation and morale. Motivation is inside one person: why I want to do this work. Morale is the mood of the whole team.
+N027a · While we are on how a manager shapes the branch floor, clear up one pair that papers like to mix up: motivation and morale. Motivation is inside one person: why I want to do this work. Morale is the mood of the whole team.
 
 > 1 C: "Motivation: one person's drive · Morale: the mood of the team"
 
@@ -225,7 +225,7 @@ N054 · Maslow's exam model moves only one way: up, to the next level once a nee
 > 1 G: two-way arrows on ERG diagram
 
 N056 · Quick check. Tarun, a branch officer, is denied a chance to lead a new digital-lending pilot for the third time in a row. Soon after, he stops volunteering for stretch work and begins insisting on higher travel allowances and longer tea breaks with colleagues. Whose model explains Tarun, Maslow's exam ladder or Alderfer's, and why?
-> 1 N: "Check 2: Tarun denied pilot → focuses on allowances & tea breaks · Maslow or Alderfer, and why?" · H: 6 s
+> 1 N: "Check 2: Tarun denied pilot → focuses on allowances & tea breaks · Maslow or Alderfer, and why?" · H: 8 s
 
 N057 · Alderfer's. Maslow's ladder has no road down. Blocked at Growth, Tarun slid back to Existence, the allowances, and Relatedness, the tea breaks: frustration-regression.
 > 1 N: "Check 2 Answer: Alderfer's ERG · Frustration-Regression ✓" [F5]
@@ -277,7 +277,7 @@ N070 · And note one bridge forward: Herzberg's research directly inspired job e
 N071 · Before we move to our next thinker, one Herzberg rule trips up many candidates. In his model, the opposite of satisfaction is no satisfaction, not dissatisfaction. And the opposite of dissatisfaction is no dissatisfaction, not satisfaction — two separate scales.
 > 1 B: "Satisfaction ↔ No Satisfaction · Dissatisfaction ↔ No Dissatisfaction"
 
-N071i · Before we leave this idea of meaningful work, note one more thinker who stood beside Herzberg: Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
+N071i · Herzberg was not alone in saying meaningful responsibility matters; one more thinker stood beside him, Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
 > 1 C: "Chris Argyris: Immaturity–Maturity theory · passive → active · dependent → independent · short view → long view"
 
 N071k · And here is a question from past papers. Is motivation the same as performance appraisal? No. Motivation is the wish to work. Appraisal looks at what came out of it. Keep these two levels of motivation in mind. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
@@ -433,7 +433,7 @@ N119 · Content theories ask what motivates people; Process theories ask how mot
 
 ## Close
 
-N120 · Before we pack up, let us recall the four big blocks of today. Picture an empty map with Coimbatore branch at the centre and four blank arms. Say the four big blocks to yourself first.
+N120 · Before we pack up, let us recall today. We built four big blocks around Coimbatore branch. Try saying all four to yourself first.
 > 1 S: blank Mind Map with "Coimbatore Branch · What Do People Want?" at centre and 4 empty branches · H: 18 s
 
 N121 · First, the shift from Taylor and the rabble hypothesis to Mayo and McGregor's Theory X and Theory Y. Second, Maslow's five steps — with his own non-rigid caveat — and Alderfer's three-band ERG bridge. Third, Herzberg's two separate scales of hygiene and motivators. Fourth, McClelland's three learned drives and the line separating content from process.
