@@ -36,8 +36,11 @@ B09b,Education loans,B5.7
 B09c,"Loans against gold, shares and bonds; cash credit",B5.8
 B10,"From application to cheque: processing a retail loan",B5.9
 B10b,"The rate of a loan, and lending together: MCLR, external benchmark, co-lending",B5.9
-B11,Credit cards and charge cards,B6.1 B6.2
-B12,"Prepaid, debit, co-branded and contactless cards",B6.3 B6.4 B6.5 B6.6
+B11,"Credit cards: what they are, who was first, who may issue them",B6.1
+B11b,"The credit card bill: free days, minimum due, interest",B6.1
+B11c,"Rights of the card holder; charge card, virtual card, card on a deposit",B6.1 B6.2
+B12,"Prepaid instruments: wallets and gift cards",B6.3
+B12b,"Debit cards, co-branded cards, tap and pay",B6.4 B6.5 B6.6
 B13,Payment systems in one view,B7.1 B7.8
 B14,"NEFT, RTGS, ECS, NACH, AePS, BBPS",B7.2 B7.3 B7.4 B7.5 B7.6 B7.7
 B15,The technology behind the counter,B8.1 B8.2 B8.3 B8.4 B8.5 B8.6 B8.7 B8.8 B8.9 B8.10
