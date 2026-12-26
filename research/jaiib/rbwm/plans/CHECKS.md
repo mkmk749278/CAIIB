@@ -35,3 +35,5 @@ Points Gemini raised about old and new figures, followed in the scripts:
 - RBWM-1321: card balance after a part payment: RBI charges interest on what is really unpaid (N3-25); the old exam key used the full sum. Work the sum again from the Directions before the script.
 - RBWM-1351: cash loading of a prepaid instrument: check the paragraph again in the Directions before the script.
 - F2-221: the new rule on complaint times starts on 1 January 2027: year-end check.
+
+- RBWM-1177 (rating agencies): "seven" is the older count. SEBI's yearly report 2025-26, chapter 7: eight on 31 March 2026 (without ACER, registered 21 August 2025); news reports: Cria Ratings registered 26 May 2026, began 14 December 2026 as the ninth. B04b teaches the names and says that seven is the old answer. Look at SEBI's own list again at the 31 December freeze.

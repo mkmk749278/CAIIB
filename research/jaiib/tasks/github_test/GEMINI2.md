@@ -8,7 +8,7 @@ For Gemini 2. The owner asked for this: requests and answers in GitHub, no Drive
    Gemini, not the scripts. Skip a job whose answer is already on your branch. Commit after every job, not at the end. After the last one read this page on `main`
    once more: stop when it lists nothing new.
 
-   `B01c_r4a`, `A21_r4a`, `C06b_r4a`, `RBWM_A01_r1b`, `RBWM_A01b_r1b`, `RBWM_A02_r1b`, `RBWM_A02b_r1b`, `RBWM_A03_r1b`, `RBWM_A03b_r1b`, `RBWM_A04_r1b`, `RBWM_A04b_r1b`, `RBWM_A04c_r1b`, `RBWM_A05_r1b`, `RBWM_A05b_r1b`, `RBWM_B01_r1b`, `RBWM_B01b_r1b`, `RBWM_B02_r1b`, `RBWM_B02b_r1b`, `RBWM_B03_r1b`, `RBWM_B03b_r1b`, `RBWM_B03c_r1b`
+   `B01c_r4a`, `A21_r4a`, `C06b_r4a`, `RBWM_A01_r1b`, `RBWM_A01b_r1b`, `RBWM_A02_r1b`, `RBWM_A02b_r1b`, `RBWM_A03_r1b`, `RBWM_A03b_r1b`, `RBWM_A04_r1b`, `RBWM_A04b_r1b`, `RBWM_A04c_r1b`, `RBWM_A05_r1b`, `RBWM_A05b_r1b`, `RBWM_B01_r1b`, `RBWM_B01b_r1b`, `RBWM_B02_r1b`, `RBWM_B02b_r1b`, `RBWM_B03_r1b`, `RBWM_B03b_r1b`, `RBWM_B03c_r1b`, `RBWM_B04_r1b`, `RBWM_B04b_r1b`
 
 3. First line of every answer: `Listener: Gemini 2 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.
