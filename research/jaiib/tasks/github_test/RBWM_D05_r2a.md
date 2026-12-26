@@ -38,7 +38,7 @@ D05 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Mr Hegde has rung up Vanajakshi while she was in her bath. Now both of them are sitting in Bhadra Bank, and her hair is still wet. I have sold two of your shares, he says. And she says, have I allowed that? Good morning. This is just the question for us.
 
-When we parted last time, you were asked : may a portfolio manager decide alone?
+When we parted last time, you were asked, may a portfolio manager decide alone?
 
 The answer is, it depends on the contract that she has signed.
 
