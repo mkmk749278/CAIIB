@@ -86,7 +86,7 @@ N018 · Wood and tables for eighty lakh. Twenty of that she has not paid for. Th
 
 > 1 C: "Stock 80 · unpaid 20 · margin 25 % (Rs lakh) → (80 − 20) × 75 % = ?" · H: 13 s
 
-N019 · Forty-five. Now the bills that shops owe her, forty lakh. There the margin is forty per cent. What do they give?
+N019 · Forty-five. Eighty less twenty is sixty, and a quarter of that is the margin. Now the bills that shops owe her, forty lakh. There the margin is forty per cent. What do they give?
 
 > 1 C: "Debtors 40 · margin 40 % → 40 × 60 % = ?" · H: 10 s
 
@@ -116,7 +116,7 @@ N025 · Once a year the limit comes up for a new look. If we forget it, we have 
 
 > 1 C: "Review / renewal: within 3 MONTHS of the due date"
 
-N026 · And there is somebody in the bank who checks old loans, but never gave one himself. He asks, was it done as the letter of sanction says, and do we see a crack somewhere? This is the loan review.
+N026 · And there is somebody in the bank who checks old loans, but never gave one himself. He asks three things. Was it done as the letter of sanction says, are the papers right, and do we see a crack somewhere? This is the loan review.
 
 > 1 C: "LOAN REVIEW MECHANISM (LRM): independent check after sanction · compliance, documents, early warning"
 
@@ -142,7 +142,7 @@ N031 · For a bad loan of five crore or more somebody from outside counts the st
 
 ## How it looks in our own books
 
-N032 · Who says how a bank writes its books? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
+N032 · Now to the other side of the loan. How does the bank write it in its own books, and who says how? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
 
 > 1 C: "ACCOUNTING STANDARDS: made by ICAI · notified by the Central Government (Companies Act, 2013, s. 133)"
 
@@ -150,11 +150,11 @@ N033 · From a healthy loan we may count the interest before it is in our hand. 
 
 > 1 C: "STANDARD loan: interest on ACCRUAL · bad loan: only on RECEIPT"
 
-N034 · Even for healthy loans we put a little money aside, a provision. It has its own place in Schedule five, and we do not hide it by making the loans look smaller.
+N034 · Even for healthy loans we put a little money aside, a provision. The bank's balance sheet has numbered lists, called Schedules. The provision goes into Schedule five, and we do not hide it by making the loans look smaller.
 
 > 1 C: "Provision on standard assets: SCHEDULE 5 · NOT netted from advances"
 
-N035 · And a penal charge is not interest. It goes to other income, Schedule fourteen.
+N035 · And a penal charge is not interest. In the profit and loss account it goes to other income, Schedule fourteen.
 
 > 1 C: "Penal charges, fees: SCHEDULE 14, Other Income"
 

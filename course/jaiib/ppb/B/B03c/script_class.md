@@ -40,7 +40,7 @@ N007 · What comes out at the end has a long name. Maximum permissible bank fina
 
 > 1 C: "MAXIMUM PERMISSIBLE BANK FINANCE (MPBF)"
 
-N008 · We take easy figures first, not hers. A firm has current assets of one hundred lakh. Its suppliers and others wait for twenty.
+N008 · We take easy figures first, not hers. A firm has current assets of one hundred lakh. It owes twenty lakh to its suppliers and others.
 
 > 1 C: "TOTAL CURRENT ASSETS (TCA) 100 · OTHER CURRENT LIABILITIES (OCL) 20"
 
@@ -82,7 +82,7 @@ N017 · Now check how healthy she is after that. We take her current ratio, curr
 
 > 1 C: "Current ratio = 100 ÷ (20 + 60)"
 
-N018 · One hundred divided by eighty, that is one and a quarter. In this method it depends on the figures. The books say it is at least one point one seven.
+N018 · One hundred divided by eighty, that is one and a quarter. In this first method the ratio changes with the figures. The books say it is at least one point one seven.
 
 > 1 C: "= 1.25 · minimum in Method I: about 1.17"
 
@@ -128,7 +128,7 @@ N028 · Now a sum that comes again and again. Current assets twenty-eight lakh, 
 
 > 1 C: "TCA 28 · OCL 8 → Method I? Method II?" · H: 24 s
 
-N029 · Fifteen by the first, and thirteen by the second. The gap is twenty. Three quarters of it are fifteen. For the second, a quarter of twenty-eight is seven, and twenty less seven is thirteen.
+N029 · Fifteen by the first, and thirteen by the second. The gap is twenty. Three quarters of it is fifteen. For the second, a quarter of twenty-eight is seven, and twenty less seven is thirteen.
 
 > 1 C: "Method I: 20 × 75 % = 15 · Method II: 20 − 7 = 13 (Rs lakh)"
 
@@ -138,7 +138,7 @@ N030 · The third method is the strictest of all, and hardly any bank ever used 
 
 > 1 C: "METHOD III: CORE CURRENT ASSETS (always needed)"
 
-N031 · These are the core current assets, and they are really as fixed as a machine. So she pays all of it herself. And of the rest again a quarter.
+N031 · These are the core current assets, and they are really as fixed as a machine. So she pays for all of the core herself, and also for a quarter of the other current assets.
 
 > 1 C: "Borrower: 100 % of CORE + 25 % of the REST"
 
@@ -168,7 +168,7 @@ N037 · Now we have four tools on the table. Let us put them in order.
 
 > 1 C: "Choosing the method"
 
-N038 · A small firm with a limit up to five crore: the sales. A business with a season: the cash budget.
+N038 · For a small firm with a limit up to five crore, we take the sales. For a business with a season, the cash budget.
 
 > 1 C: "MSE up to Rs 5 crore: TURNOVER · seasonal: CASH BUDGET"
 
@@ -262,7 +262,7 @@ N059 · In the third.
 
 ## From memory
 
-N060 · The rain has stopped, and we are home again. Four more. One. What does M-P-B-F stand for?
+N060 · The rain has stopped, and we are back in our branch. Four quick questions. One. What does M-P-B-F stand for?
 
 > 1 C: "Memory 1: MPBF?" · H: 6 s
 
@@ -282,7 +282,7 @@ N064 · The cash budget, and the sales.
 
 > 1 C: "Cash budget · turnover"
 
-N065 · Mrs D'Souza writes it on the back of her ticket. What my suppliers do not finance is the gap. First way: I bring a quarter of the gap. Second way: a quarter of everything, and my ratio is one point three three. Third way: I pay the core myself. And I still have to send you my stock list.
+N065 · Mrs D'Souza writes it on the back of her folder. What my suppliers do not finance is the gap. First way: I bring a quarter of the gap. Second way: a quarter of everything, and my ratio is one point three three. Third way: I pay the core myself. And I still have to send you my stock list.
 
 > 1 M: centre "B03c: a limit for a giant" · "Tandon, July 1974, report Aug 1975 · MPBF = the ceiling" · "Gap = TCA − OCL (no bank money in OCL) · NWC takes off all" · "Method I: 75 % of gap · TCA 100, OCL 20 → 60" · "Method II: 75 % of TCA − OCL → 55 · current ratio 1.33" · "Method III: core + 25 % of rest → 25 (core 40)" · "Turnover: MSE to 5 crore · cash budget: season · Tandon: large"
 
