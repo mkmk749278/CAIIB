@@ -14,7 +14,7 @@ N001 · Four hundred-rupee notes, two five-hundreds, and the rest in tens. Shali
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked, are two thousand rupees a month enough to invest?
+N002 · In our last class I asked you at the end, are two thousand rupees a month enough to invest?
 
 > 1 C: "Homework: Rs 2,000 a month: is that enough to invest?"
 

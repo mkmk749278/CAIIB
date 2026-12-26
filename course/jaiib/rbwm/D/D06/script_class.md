@@ -14,7 +14,7 @@ N001 · Ganesh has a shoebox under his arm. In it is his whole year. Bills for m
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked, does Ganesh have to pay tax, and for which year?
+N002 · In our last class I asked you at the end, does Ganesh have to pay tax, and for which year?
 
 > 1 C: "Homework: does Ganesh pay tax, and for which year?"
 

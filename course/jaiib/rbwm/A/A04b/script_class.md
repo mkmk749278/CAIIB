@@ -14,7 +14,7 @@ N001 · There is a stranger at Bhadra Bank in Davanagere today, with a grey fold
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027"
 
-N002 · Before he opens the folder, he asks our Chethan the very question that you had. You could lend out every rupee of your deposits, young man. Why do you not do it?
+N002 · Before he opens the folder, he asks our Chethan the very question that closed our last class. You could lend out every rupee of your deposits, young man. Why do you not do it?
 
 > 1 C: "Homework: why does no bank lend out every rupee?"
 
@@ -56,11 +56,11 @@ N011 · Money that earns nothing is called a non-earning asset.
 
 > 1 C: "CRR = NON-EARNING asset"
 
-N012 · In the options you will read, the bank gets three per cent interest on its C-R-R. Now you see where the trap comes from. Three is the size of the reserve, not the interest.
+N012 · In exam options you will read, the bank gets three per cent interest on its C-R-R. Now you see where the trap comes from. Three is the size of the reserve, not the interest.
 
 > 1 C: ""3 % interest on CRR" ✗ · 3 % = the reserve"
 
-N013 · A bank has some money as a deposit with another bank, some lent for one night in the call market, and some as C-R-R with RBI. Which of the three does not earn?
+N013 · A bank has some money as a deposit with another bank, some lent overnight to other banks, in the call money market, and some as C-R-R with RBI. Which of the three earns no interest?
 
 > 1 C: "Deposit with another bank · call money · CRR: which earns nothing?" · H: 8 s
 
@@ -290,7 +290,7 @@ N066 · His net interest income is sixty lakh. His average earning assets are tw
 
 > 1 C: "Q1. 60 ÷ 2,000 lakh = ?" · H: 18 s
 
-N067 · Three per cent. Twenty crore are two thousand lakh.
+N067 · Three per cent, because twenty crore is two thousand lakh.
 
 > 1 C: "NIM = 3 %"
 

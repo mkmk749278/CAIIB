@@ -40,7 +40,7 @@ A letter with a maple leaf on the stamp has come to Bhadra Bank in Davanagere. D
 
 It is from Prabhakar, who lives in Toronto. In twenty fifteen he drew two hundred rupees here, and then he flew away.
 
-You have carried this question for quite a while. Eleven years of sleep. Where is the money?
+You have carried this question since our last class. Eleven years of sleep. Where is the money?
 
 Gone, says Chethan, our sales officer. No, says Rahmath. It is only not here any more.
 

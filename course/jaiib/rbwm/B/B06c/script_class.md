@@ -18,7 +18,7 @@ N002 · It is from Prabhakar, who lives in Toronto. In twenty fifteen he drew tw
 
 > 1 C: "Last withdrawal: 2015"
 
-N003 · You have carried this question for quite a while. Eleven years of sleep. Where is the money?
+N003 · You have carried this question since our last class. Eleven years of sleep. Where is the money?
 
 > 1 C: "Homework: where is the money?"
 

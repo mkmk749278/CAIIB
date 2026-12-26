@@ -38,7 +38,7 @@ B08 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Basavanna has drawn his future house on the back of a wedding card, with eleven windows. He lays it on the loan desk of Bhadra Bank, and his wife Shobha puts her hand over the price. Let us be polite, and look at the windows first.
 
-Three numbers you had to remember on your way. Ninety, eighty, seventy-five per cent. And up to which amounts?
+At the end of our last class you heard three numbers. Ninety, eighty, seventy-five per cent. And up to which amounts?
 
 Shobha has heard it. What do they mean, she asks? Good, says Rahmath from the loan desk, then we begin with you.
 

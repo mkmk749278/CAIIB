@@ -54,7 +54,7 @@ Average again, because assets change during the year. A bank began the year with
 
 Forty crore.
 
-It earned sixty lakh, net. Mind the units. Forty crore are four thousand lakh. So what is the return on assets? (pause 15 seconds)
+It earned sixty lakh, net. Mind the units. Forty crore is four thousand lakh. So what is the return on assets? (pause 15 seconds)
 
 One and a half per cent.
 
@@ -132,7 +132,7 @@ The net profit is twelve crore, the equity is eighty. What is the return on equi
 
 Fifteen per cent. Now it looks quite different.
 
-So the return on assets looks at the whole box, and the return on equity only at the owners' part.
+These two are the main traditional measures of profitability. The return on assets looks at the whole box, and the return on equity only at the owners' part.
 
 In past exams they hid the equity. A bank has assets of twelve lakh and liabilities of ten lakh. Its net income is thirty thousand. First, how much is the equity? (pause 8 seconds)
 
@@ -190,7 +190,7 @@ Below the line is everything that the bank has at stake. The assets, and also th
 
 Tier one capital, divided by the total exposure. This is the leverage ratio of the Basel rules, which banks all over the world follow.
 
-A safe loan and a risky loan count the same here. It does not look at the risk.
+A safe loan and a risky loan count the same here. It does not use any risk weights.
 
 And the smallest value that is allowed? In India, three and a half per cent.
 

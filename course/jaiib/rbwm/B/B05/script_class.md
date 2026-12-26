@@ -18,7 +18,7 @@ N002 · In the sack is money. And he gets no interest for it, not one rupee, and
 
 > 1 C: "No interest, and still he wants it"
 
-N003 · That was your question. Why?
+N003 · Last time we left this question open. Why?
 
 > 1 C: "Homework: why?"
 

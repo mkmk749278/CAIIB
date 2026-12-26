@@ -38,7 +38,7 @@ C06b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Behind the filing cabinet in Bhadra Bank there was a frame, with its face to the wall. Lokesh wipes off the dust with his sleeve. Our commitment to you, it says, and a date, two thousand and six. Good day. Would you hold the other end? It is heavy.
 
-At the end of our last class you were asked, what has become of the board that watched over this promise?
+You went home from our last class with a question, what has become of the board that watched over this promise?
 
 It no longer exists. But the paper still asks about it, so let us get to know it quickly.
 

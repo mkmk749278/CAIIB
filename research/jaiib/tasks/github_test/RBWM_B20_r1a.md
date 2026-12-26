@@ -38,7 +38,7 @@ B20 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 A pot of glue, a brush and a rolled-up poster. That is what Rahmath of Bhadra Bank has in her basket this morning, and a padlock, too. She is waiting for the rickshaw, and does not look happy. Get in, there is room for two more.
 
-You were asked whether a bank must go to court, if it has a house as security.
+Last time you were asked whether a bank must go to court, if it has a house as security.
 
 No. Since two thousand two it may go by itself.
 

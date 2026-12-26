@@ -14,7 +14,7 @@ N001 · It smells of cardamom at the loan desk of Bhadra Bank this morning. Shan
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027"
 
-N002 · On the way home you had a question. Our branch has forty-five lakh of net interest income. Salaries, rent, bad loans and tax must still be paid. In which order do we take them away?
+N002 · At the end of our last class you were left with a question. Our branch has forty-five lakh of net interest income. Salaries, rent, bad loans and tax must still be paid. In which order do we take them away?
 
 > 1 C: "Homework: NII Rs 45 lakh → salaries, rent, bad loans, tax: which order?"
 
@@ -190,7 +190,7 @@ N043 · Twenty-two lakh.
 
 > 1 C: "BANK: OPERATING PROFIT = NII + OTHER INCOME − OPERATING EXPENSES = Rs 22 lakh"
 
-N044 · And now, what about the loans that will never come back? For those we put money aside. It is called a provision. And we pay income tax. Both come after the operating profit, never before it.
+N044 · And now, what about the loans that will never come back? For those we put money aside. The accounts call this provisions and contingencies. And we pay income tax. Both come after the operating profit, never before it.
 
 > 1 C: "PROVISIONS (for bad loans) and TAX: AFTER operating profit"
 
@@ -262,7 +262,7 @@ N060 · Ten per cent. The tax came last, on what was left after the provisions.
 
 ## Spread and burden
 
-N061 · Head office has its own short way to say all this. Only two words. The first is the spread, the interest earned minus the interest paid.
+N061 · Head office has its own short way to say all this. Only two words. The first is the spread. Here it means an amount in rupees, the interest earned minus the interest paid.
 
 > 1 C: "SPREAD = interest income − interest expense (= NII)"
 
@@ -380,7 +380,7 @@ N088 · Operating profit.
 
 > 1 C: "Operating profit"
 
-N089 · Two. For the net profit margin of a bank, by what do we divide the net profit?
+N089 · Two. For the net profit margin of a bank, what do we divide the net profit by?
 
 > 1 C: "2. Bank NPM: divide by ?" · H: 6 s
 

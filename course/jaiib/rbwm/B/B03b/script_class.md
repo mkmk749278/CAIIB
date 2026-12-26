@@ -18,7 +18,7 @@ N002 · Jayaram wants to build a house. Sadiq's daughter is getting married. Bot
 
 > 1 C: "Jayaram: a house · Sadiq: a wedding · Rs 10 lakh each"
 
-N003 · You had to say who pays the lower rate, and why.
+N003 · At the end of our last class you were asked who pays the lower rate, and why.
 
 > 1 C: "Homework: who gets the lower rate?"
 

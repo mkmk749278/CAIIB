@@ -14,7 +14,7 @@ N001 · Five empty mango crates stand in a row on the floor of Bhadra Bank. Mr S
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked, the cart, the rent, and the interest from the bank, is all this the same kind of income?
+N002 · Last time you were asked, the cart, the rent, and the interest from the bank, is all this the same kind of income?
 
 > 1 C: "Homework: cart, rent, interest: the same kind of income?"
 

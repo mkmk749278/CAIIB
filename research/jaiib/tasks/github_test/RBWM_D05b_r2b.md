@@ -38,7 +38,7 @@ D05b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 It is raining on the ice cream cart of Ganesh, outside Bhadra Bank. Nobody wants ice cream today. He pulls a tarpaulin aside, and under it hang fourteen umbrellas. By noon he has sold nine. Come in under the roof, and watch him well. He is our teacher this morning.
 
-At the end of our last class you were asked, why does a manager sell shares that have gone up?
+You went home from our last class with a question, why does a manager sell shares that have gone up?
 
 Because they had become too large a part of the portfolio. The plan said twenty per cent, and they had grown to thirty. So he sold some of them, to go back to the plan.
 

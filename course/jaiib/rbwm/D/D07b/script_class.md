@@ -14,7 +14,7 @@ N001 · Vanajakshi has kept every receipt since nineteen eighty-eight, with a cl
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · What may one take off, in the old regime? Is there a list? You had this to do.
+N002 · What may one take off, in the old regime? Is there a list? That was the question at the end of our last class.
 
 > 1 C: "Homework: what may one take off in the old regime?"
 

@@ -18,7 +18,7 @@ N002 · How can he sell what is not there yet? The dealer buys what will come.
 
 > 1 C: "Sold today: what will come later"
 
-N003 · And that was your question. Can a bank do the same with its good loans?
+N003 · We closed our last class with this question. Can a bank do the same with its good loans?
 
 > 1 C: "Homework: can a bank sell its good loans?"
 

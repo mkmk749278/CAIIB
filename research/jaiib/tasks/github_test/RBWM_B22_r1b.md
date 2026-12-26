@@ -40,7 +40,7 @@ Eshwarappa has four mango trees behind Bhadra Bank, and they are in blossom. Not
 
 How can he sell what is not there yet? The dealer buys what will come.
 
-And that was your question. Can a bank do the same with its good loans?
+We closed our last class with this question. Can a bank do the same with its good loans?
 
 Yes. The instalments of the coming years, for money today.
 

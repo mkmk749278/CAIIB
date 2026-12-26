@@ -38,7 +38,7 @@ D02 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 The painting shows a cow, or perhaps a mountain. Purushottam, Vanajakshi's brother, has leaned it against the wall of Bhadra Bank, and steps back. In ten years it will be worth five times as much, he says. Do come in, and tell me what you see.
 
-At the end of our last class you were asked, is a painting an investment?
+Our last class left you with a question, is a painting an investment?
 
 Yes, it can be. But it belongs to a special group, the alternative assets.
 

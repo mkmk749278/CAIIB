@@ -38,7 +38,7 @@ B18b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 A trumpet, two drums and a set of cymbals are lying on the visitors' bench of Bhadra Bank. Mahantesh leads a wedding band, and he has come straight from work. His loan for the bus of the band has not been paid since spring. Sit down beside the big drum, but do not lean on it.
 
-Your question was, what happens on the ninety-first day?
+You went home from our last class with a question, what happens on the ninety-first day?
 
 Nothing that you could hear. But in the books the loan changes its name.
 

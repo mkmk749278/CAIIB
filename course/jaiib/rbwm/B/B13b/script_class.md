@@ -14,7 +14,7 @@ N001 · Mahadevi cuts open a coconut with two strokes, in front of Bhadra Bank. 
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Three seconds. And you had to think, who took part in it, although you see only one?
+N002 · Three seconds. At the end of our last class you were asked, who took part in it, although you see only one?
 
 > 1 C: "Homework: who takes part, unseen?"
 

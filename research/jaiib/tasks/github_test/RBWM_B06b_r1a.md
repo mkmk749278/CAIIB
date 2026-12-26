@@ -40,7 +40,7 @@ A girl with two plaits is sitting on the high chair at Bhadra Bank, and her feet
 
 This is Roopa, eleven years old. She has won three thousand rupees in a drawing competition. Her mother cleans houses, and has just got her first account here.
 
-Can a child of eleven have an account that she runs by herself? You had time to think.
+Can a child of eleven have an account that she runs by herself? That was the question at the end of our last class.
 
 Yes, she can. And this has been asked again and again, so we take it slowly.
 

@@ -14,7 +14,7 @@ N001 · Across the road from Bhadra Bank there are two tea stalls, eleven steps 
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · Why should a customer come to us at all? This was your question. Chethan has been looking for the answer since eight o'clock, in this queue.
+N002 · Why should a customer come to us at all? Our last class ended with this question. Chethan has been looking for the answer since eight o'clock, in this queue.
 
 > 1 C: "Homework: why should a customer come to us?"
 

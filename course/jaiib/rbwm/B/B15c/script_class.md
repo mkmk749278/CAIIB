@@ -18,7 +18,7 @@ N002 · This system does everything, says Mr Kiran. You could sign today.
 
 > 1 C: ""You could sign today""
 
-N003 · That was your question. A bank buys technology. What is the first step?
+N003 · Last time we left this question open. A bank buys technology. What is the first step?
 
 > 1 C: "Homework: the first step?"
 

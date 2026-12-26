@@ -40,7 +40,7 @@ At six in the morning Ismail has already sold four tonnes of onions. At ten he c
 
 In the sack is money. And he gets no interest for it, not one rupee, and still he wants no other account.
 
-That was your question. Why?
+Last time we left this question open. Why?
 
 Ask him yourself, and he says, because nobody here counts how often I come.
 

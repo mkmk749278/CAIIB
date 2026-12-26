@@ -14,7 +14,7 @@ N001 · Jayamma has a twenty-rupee note in her fist, and two grown-up sons besid
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Is there an insurance for twenty rupees a year? You were asked that.
+N002 · Is there an insurance for twenty rupees a year? Last time we left this question open.
 
 > 1 C: "Homework: insurance for Rs 20 a year: does it exist?"
 

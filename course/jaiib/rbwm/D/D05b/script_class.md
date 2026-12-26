@@ -14,7 +14,7 @@ N001 · It is raining on the ice cream cart of Ganesh, outside Bhadra Bank. Nobo
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked, why does a manager sell shares that have gone up?
+N002 · You went home from our last class with a question, why does a manager sell shares that have gone up?
 
 > 1 C: "Homework: why does a manager sell shares that have gone up?"
 

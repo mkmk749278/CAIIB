@@ -18,7 +18,7 @@ N002 · He paid seventy-five thousand to a supplier for spare parts. The money l
 
 > 1 C: "Rs 75,000 left the bank, never arrived · no answer for 30 days"
 
-N003 · At the end of our last class you were asked, where can such a customer go, and what does it cost him?
+N003 · When we parted last time, you were asked, where can such a customer go, and what does it cost him?
 
 > 1 C: "Homework: where to, and at what cost?"
 

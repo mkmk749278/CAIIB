@@ -14,7 +14,7 @@ N001 · The telephone of Noorjahan, Zubeida's mother, is nineteen years old, and
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · It has keys, and no internet. Can she see her balance on it? This was your question.
+N002 · It has keys, and no internet. Can she see her balance on it? Last time we left this question open.
 
 > 1 C: "Homework: keys, no internet: can she see her balance?"
 

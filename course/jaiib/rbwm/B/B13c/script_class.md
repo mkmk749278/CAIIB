@@ -18,7 +18,7 @@ N002 · This is Basamma, the mother of our coconut seller. She sells buttermilk 
 
 > 1 C: "Basamma: buttermilk, a phone with buttons, no internet"
 
-N003 · Can she pay and be paid as well, without the internet? That was your question.
+N003 · Can she pay and be paid as well, without the internet? This was the last question of the class before.
 
 > 1 C: "Homework: old phone, no internet: can she pay?"
 

@@ -38,7 +38,7 @@ B13 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Mallanna has put a road map of India on the counter of Bhadra Bank in Davanagere. He has drawn a red line on it, from here to Pune. That is how my money must go, he says, and I would like to know who looks after it on the way. Hold the lower corner, please.
 
-He wants to send eleven thousand rupees to his son. And it was your question too. Who watches over all these roads?
+He wants to send eleven thousand rupees to his son. In our last class I asked you at the end, who watches over all these roads?
 
 One answer first, and then we travel along the line.
 

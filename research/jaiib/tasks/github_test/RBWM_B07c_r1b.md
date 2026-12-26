@@ -40,7 +40,7 @@ Three customers are waving three statements at Bhadra Bank, and all of them are 
 
 T-D-S, it says there. And behind it an amount with a minus.
 
-You had Parvathi's case with you. She is sixty-one, with ninety thousand rupees of interest in this year. Does the bank take tax away from it?
+At the end of our last class you heard of Parvathi's case. She is sixty-one, with ninety thousand rupees of interest in this year. Does the bank take tax away from it?
 
 On her statement there is no minus. On that of Doctor Joshi, there is one. He had only sixty thousand. That is not fair, he says.
 

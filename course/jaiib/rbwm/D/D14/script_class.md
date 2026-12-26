@@ -14,7 +14,7 @@ N001 · Twenty-five thousand three hundred and thirty-five. Purushottam has writ
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Twenty lakh, nine per cent, ten years. How much of the first instalment is interest? You were to find out.
+N002 · Twenty lakh, nine per cent, ten years. How much of the first instalment is interest? That was the question at the end of our last class.
 
 > 1 C: "Homework: Rs 20 lakh, 9 %, 10 years: the interest in the first instalment?"
 

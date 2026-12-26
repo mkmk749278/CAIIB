@@ -38,7 +38,7 @@ B15b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Shivappa has brought his old postbag to Bhadra Bank. The leather is worn through at the shoulder. He lays it on Chethan's desk and says, for thirty-four years I knew every road my letters took. Now tell me the road of my money. Pull up a chair, he has brought groundnuts.
 
-You had the same question. The accounts are far away in one place. Do they come to us over the open internet?
+You took this question with you from our last class. The accounts are far away in one place. Do they come to us over the open internet?
 
 No. The banks have a road of their own.
 

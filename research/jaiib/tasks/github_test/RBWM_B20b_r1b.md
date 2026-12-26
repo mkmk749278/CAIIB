@@ -38,7 +38,7 @@ B20b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 The paddy stands up to the knee, and is so green that it hurts the eyes. Siddamma walks ahead on the narrow bank between two fields, Rahmath and Chethan of Bhadra Bank come behind, with their shoes in their hands. Mind the crab, and good morning.
 
-This field stands as security for a loan. You were asked whether SARFAESI helps here.
+This field stands as security for a loan. Our last class left you with a question, whether SARFAESI helps here.
 
 No. Farm land is taboo for this law.
 

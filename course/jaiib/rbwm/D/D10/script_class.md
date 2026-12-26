@@ -14,7 +14,7 @@ N001 · Lokesh's framed share hangs in the hall of Bhadra Bank today, on loan. P
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Where are shares kept, if there is no paper? You were to think about this.
+N002 · Where are shares kept, if there is no paper? This was the last question of the class before.
 
 > 1 C: "Homework: shares without paper: where are they kept?"
 

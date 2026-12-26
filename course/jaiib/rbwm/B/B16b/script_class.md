@@ -14,7 +14,7 @@ N001 · Girija puts three plastic bags on Rahmath's desk. In each one are the pa
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Must she do that? That was your question.
+N002 · Must she do that? This was the last question of the class before.
 
 > 1 C: "Homework: must she collect the papers?"
 

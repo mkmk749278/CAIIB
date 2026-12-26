@@ -18,7 +18,7 @@ N002 · Today companies and firms are coming to open current accounts. They have
 
 > 1 C: "A company has no face"
 
-N003 · How do you find out who they are? That was your question.
+N003 · How do you find out who they are? This was the last question of the class before.
 
 > 1 C: "Homework: how do you identify a company?"
 

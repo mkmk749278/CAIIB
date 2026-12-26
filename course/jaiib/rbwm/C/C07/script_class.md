@@ -14,7 +14,7 @@ N001 · At five in the morning Gangamma is sitting at the market gate, among mar
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · At the end of our last class you were asked, how does a bank learn what is happening outside?
+N002 · In our last class I asked you at the end, how does a bank learn what is happening outside?
 
 > 1 C: "Homework: how does a bank learn what happens outside?"
 

@@ -40,7 +40,7 @@ The road to the mill is full of cotton dust, and Rahmath is driving. Sit in the 
 
 We are on the way to Mr Patil, the owner of a textile mill in Davanagere. He wants fifteen crore for new looms. And at the gate, his weavers are waiting, because they want scooters.
 
-You had one crore in your hand when we parted. To the mill, or to twenty weavers, five lakh each?
+At the end of our last class you had one crore rupees to lend. All of it to Mr Patil's mill, or to twenty weavers, five lakh each?
 
 Most people say, the mill, it is less work. Some say, the weavers, it is safer. The nice thing is, both are right. And that is our class today.
 
@@ -118,11 +118,11 @@ Private and foreign banks go one step further. There the application often start
 
 So how a bank uses all these ideas depends on where it comes from. How many branches does it have, how old are its systems, whom does it want to serve, and is that in a city or in a village?
 
-In a village the branch is far, so an agent with a small machine comes to the house. He is a business correspondent. And a person who only brings us loan customers is a direct selling agent.
+In a village the branch is far, so an agent with a small machine comes to the house. He is a business correspondent, a B-C. And a person who only brings us loan customers is a direct selling agent, a D-S-A.
 
 Chethan has a dark thought. All this digital work, he says, is only there to get rid of us. Is saving staff the main aim? (pause 6 seconds)
 
-No. The main aim is that the customer has it easier and faster. In the paper, the answer with fewer workers is the wrong one.
+No. The main aim is to make banking easier and faster for the customer. If an exam option says that the aim is fewer workers, it is wrong.
 
 So why do banks do all of this? Three reasons are behind every retail plan. Segmentation, dividing the customers into groups. Cross-selling, offering them more. And risk-based pricing, a safer customer pays less.
 
@@ -160,7 +160,7 @@ S-M-A zero, S-M-A one, and N-P-A.
 
 Mr Patil has another kind of account, a cash credit. He takes money out and puts it back, again and again, up to a limit. Such an account is called revolving.
 
-There, a few days over the limit are normal. So for cash credit and overdraft there is no S-M-A zero. It starts with S-M-A one.
+There, a few days over the limit are normal. So for cash credit and overdraft there is no S-M-A zero. It starts with S-M-A one, when the account has been over the limit for more than thirty days.
 
 A shopkeeper's overdraft has been above its limit for twelve days without a break. Is it S-M-A zero? (pause 7 seconds)
 

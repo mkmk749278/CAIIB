@@ -18,7 +18,7 @@ N002 · We are on the way to Mr Patil, the owner of a textile mill in Davanagere
 
 > 1 C: "Rs 15 crore for looms · scooters for the weavers"
 
-N003 · You had one crore in your hand when we parted. To the mill, or to twenty weavers, five lakh each?
+N003 · At the end of our last class you had one crore rupees to lend. All of it to Mr Patil's mill, or to twenty weavers, five lakh each?
 
 > 1 C: "Homework: one mill, or twenty weavers?"
 
@@ -182,7 +182,7 @@ N041 · So how a bank uses all these ideas depends on where it comes from. How m
 
 > 1 C: "Depends on: LEGACY systems · branch NETWORK · target CUSTOMERS · GEOGRAPHY"
 
-N042 · In a village the branch is far, so an agent with a small machine comes to the house. He is a business correspondent. And a person who only brings us loan customers is a direct selling agent.
+N042 · In a village the branch is far, so an agent with a small machine comes to the house. He is a business correspondent, a B-C. And a person who only brings us loan customers is a direct selling agent, a D-S-A.
 
 > 1 C: "BC = business correspondent · DSA = direct selling agent"
 
@@ -190,7 +190,7 @@ N043 · Chethan has a dark thought. All this digital work, he says, is only ther
 
 > 1 C: "Digital transformation: main aim = fewer staff?" · H: 6 s
 
-N044 · No. The main aim is that the customer has it easier and faster. In the paper, the answer with fewer workers is the wrong one.
+N044 · No. The main aim is to make banking easier and faster for the customer. If an exam option says that the aim is fewer workers, it is wrong.
 
 > 1 C: "Aim: customer EXPERIENCE, speed, convenience, efficiency"
 
@@ -270,7 +270,7 @@ N062 · Mr Patil has another kind of account, a cash credit. He takes money out 
 
 > 1 C: "REVOLVING: cash credit, overdraft"
 
-N063 · There, a few days over the limit are normal. So for cash credit and overdraft there is no S-M-A zero. It starts with S-M-A one.
+N063 · There, a few days over the limit are normal. So for cash credit and overdraft there is no S-M-A zero. It starts with S-M-A one, when the account has been over the limit for more than thirty days.
 
 > 1 C: "CASH CREDIT / OVERDRAFT: no SMA-0, only SMA-1 and SMA-2"
 

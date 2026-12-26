@@ -38,7 +38,7 @@ D03 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Vanajakshi has not come alone today. Her daughter Shalini sits beside her in Bhadra Bank, and has a boy on her lap, who is trying to eat the pen. On the page with the line there is now a third column, and it is empty. Good morning, just push the toys aside.
 
-At the end of our last class you were asked, what is still missing on her page, if somebody falls ill or dies tomorrow?
+You went home from our last class with a question, what is still missing on her page, if somebody falls ill or dies tomorrow?
 
 Insurance. But who needs it more, the mother with the money, or the daughter with the children?
 

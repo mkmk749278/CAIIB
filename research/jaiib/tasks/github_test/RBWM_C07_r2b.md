@@ -38,7 +38,7 @@ C07 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 At five in the morning Gangamma is sitting at the market gate, among marigolds and jasmine. In front of her lies a school exercise book, and in it she writes, eleven kilos sold, wedding on Thursday, the man from Harihar is cheaper. Chethan of Bhadra Bank squats down beside her. Take that crate there, it is dry.
 
-At the end of our last class you were asked, how does a bank learn what is happening outside?
+In our last class I asked you at the end, how does a bank learn what is happening outside?
 
 It does what Gangamma does. Everything that we need for this class is in her book.
 

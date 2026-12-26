@@ -14,7 +14,7 @@ N001 · There is a bucket in the hall of Bhadra Bank, and every nine seconds the
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · A house wears out. By how much a year, and who pays for the new one? This was your question.
+N002 · A house wears out. By how much a year, and who pays for the new one? Our last class ended with this question.
 
 > 1 C: "Homework: a house wears out: by how much a year, and who pays for a new one?"
 

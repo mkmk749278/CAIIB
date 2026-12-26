@@ -38,7 +38,7 @@ A04b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 There is a stranger at Bhadra Bank in Davanagere today, with a grey folder and very sharp pencils. He is Mr Joshi from head office, and he measures branches. Sit near us, it is more pleasant in company.
 
-Before he opens the folder, he asks our Chethan the very question that you had. You could lend out every rupee of your deposits, young man. Why do you not do it?
+Before he opens the folder, he asks our Chethan the very question that closed our last class. You could lend out every rupee of your deposits, young man. Why do you not do it?
 
 Chethan looks at the hall. There is a queue at the cash counter. If everything is lent out, he says, what do I give to them?
 
@@ -58,9 +58,9 @@ And what does RBI pay us for these three rupees? This is asked again and again. 
 
 Money that earns nothing is called a non-earning asset.
 
-In the options you will read, the bank gets three per cent interest on its C-R-R. Now you see where the trap comes from. Three is the size of the reserve, not the interest.
+In exam options you will read, the bank gets three per cent interest on its C-R-R. Now you see where the trap comes from. Three is the size of the reserve, not the interest.
 
-A bank has some money as a deposit with another bank, some lent for one night in the call market, and some as C-R-R with RBI. Which of the three does not earn? (pause 8 seconds)
+A bank has some money as a deposit with another bank, some lent overnight to other banks, in the call money market, and some as C-R-R with RBI. Which of the three earns no interest? (pause 8 seconds)
 
 The C-R-R. The other two bring interest. Call money is a loan between banks for one day.
 
@@ -168,7 +168,7 @@ Now some practice. Mr Joshi drives on, and we go ahead of him to Yellapur. There
 
 His net interest income is sixty lakh. His average earning assets are twenty crore. What is his net interest margin? (pause 18 seconds)
 
-Three per cent. Twenty crore are two thousand lakh.
+Three per cent, because twenty crore is two thousand lakh.
 
 He also has fifteen lakh of fees. His running costs are thirty lakh. What is his cost to income ratio? (pause 20 seconds)
 

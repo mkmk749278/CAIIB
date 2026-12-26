@@ -38,7 +38,7 @@ D06c narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Five empty mango crates stand in a row on the floor of Bhadra Bank. Mr Srinivas has written a word on each one with chalk, and Ganesh throws his slips of paper into them, one by one. Sometimes he hits the wrong one. Do stand behind the line, please.
 
-At the end of our last class you were asked, the cart, the rent, and the interest from the bank, is all this the same kind of income?
+Last time you were asked, the cart, the rent, and the interest from the bank, is all this the same kind of income?
 
 No. The law puts every income into one of five boxes, the five heads of income. And each head has its own rules.
 

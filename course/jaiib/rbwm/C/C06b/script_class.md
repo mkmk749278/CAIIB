@@ -14,7 +14,7 @@ N001 · Behind the filing cabinet in Bhadra Bank there was a frame, with its fac
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · At the end of our last class you were asked, what has become of the board that watched over this promise?
+N002 · You went home from our last class with a question, what has become of the board that watched over this promise?
 
 > 1 C: "Homework: BCSBI: what has become of it?"
 

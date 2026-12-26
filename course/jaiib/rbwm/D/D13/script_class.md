@@ -14,7 +14,7 @@ N001 · Vihaan is nine, and he has two offers before him on the counter of Bhadr
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · One lakh in ten years. What is it worth today? You were to think about this.
+N002 · One lakh in ten years. What is it worth today? Last time we left this question open.
 
 > 1 C: "Homework: Rs 1 lakh in ten years: what is it worth today?"
 

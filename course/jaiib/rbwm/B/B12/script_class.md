@@ -18,7 +18,7 @@ N002 · The boy is Harsha, fifteen years old. The aunt is Mumtaz. Both of them h
 
 > 1 C: "Harsha: bus card · aunt Mumtaz: phone wallet"
 
-N003 · How much may be in such a purse in the phone? That was your question.
+N003 · How much may be in such a purse in the phone? Last time we left this question open.
 
 > 1 C: "Homework: how much may be in a phone wallet?"
 

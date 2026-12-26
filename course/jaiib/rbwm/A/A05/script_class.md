@@ -18,7 +18,7 @@ N002 · Her visitor is Yusuf. He leads our other branch, out in the industrial a
 
 > 1 C: "Yusuf, manager of the industrial branch"
 
-N003 · You had his numbers for the road home. A branch with a hundred crore of deposits, and only forty crore of loans. It pays more interest than it earns. Is it making a loss?
+N003 · At the end of our last class you were given his numbers. A branch with a hundred crore of deposits, and only forty crore of loans. It pays more interest than it earns. Is it making a loss?
 
 > 1 C: "Homework: deposits 100, loans 40: at a loss?"
 
@@ -206,7 +206,7 @@ N047 · A branch has a hundred crore of customers' deposits, forty crore of depo
 
 > 1 C: "100 customers' + 40 inter-bank + 100 loans, 20 staff → ?" · H: 20 s
 
-N048 · Ten crore. A hundred and a hundred, by twenty. The forty stay out.
+N048 · Ten crore. A hundred plus a hundred, divided by twenty. The forty crore of other banks stay out.
 
 > 1 C: "(100 + 100) ÷ 20 = Rs 10 crore"
 
@@ -258,7 +258,7 @@ N059 · Yusuf has stopped quarrelling. He takes out a notebook. How did you brin
 
 > 1 C: "Four ways to cut costs"
 
-N060 · One. The customer who only wants cash or a balance does not have to come to Lokesh. The ATM can do it, or the phone, and it costs us a fraction.
+N060 · One. The customer who only wants cash or a balance does not have to come to Lokesh. The ATM can do it, a cash recycler, or the phone, and it costs us a fraction.
 
 > 1 C: "1. MIGRATE routine work to ATM · cash recycler · UPI · mobile and internet banking"
 
@@ -270,7 +270,7 @@ N062 · Two. The paper goes to a central processing office, and we have time to 
 
 > 1 C: "2. CENTRALISE: KYC checks, account opening, loan checking in central offices"
 
-N063 · Three. We looked at each step and asked, who needs this? Then we threw out half of them. That is called business process re-engineering.
+N063 · Three. We looked at each step and asked, who needs this? Then we threw out half of them. That is called business process re-engineering, B-P-R.
 
 > 1 C: "3. BUSINESS PROCESS RE-ENGINEERING (BPR): redesign the steps"
 

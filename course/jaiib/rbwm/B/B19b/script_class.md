@@ -14,7 +14,7 @@ N001 · Under a neem tree behind the court of Davanagere there are twelve tables
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · You were to find a place where a settlement counts like a judgment, and costs nothing.
+N002 · At the end of our last class you were asked to find a place where a settlement counts like a judgment, and costs nothing.
 
 > 1 C: "Homework: counts like a judgment, and is free?"
 

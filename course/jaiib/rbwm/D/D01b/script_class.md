@@ -14,7 +14,7 @@ N001 · Today Vanajakshi has brought biscuits, and a man with rimless glasses is
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Why a separate company? At the end of our last class you were asked, may the bank itself manage her funds and shares?
+N002 · Why a separate company? Last time you were asked, may the bank itself manage her funds and shares?
 
 > 1 C: "Homework: may the bank itself manage her funds and shares?"
 

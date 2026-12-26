@@ -14,7 +14,7 @@ N001 · Lokesh, the cashier of Bhadra Bank, has a share. Just one. It hangs in a
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked, what is the difference between a lender and an owner?
+N002 · Last time you were asked, what is the difference between a lender and an owner?
 
 > 1 C: "Homework: what is the difference between a lender and an owner?"
 

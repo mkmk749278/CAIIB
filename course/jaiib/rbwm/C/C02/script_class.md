@@ -14,7 +14,7 @@ N001 · Yallappa the carpenter has a tape measure in his hand, and he is measuri
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · You were to look at our own house. Must there be a ramp? And how big is the notice board?
+N002 · You went home from our last class with a question, to look at our own branch. Must there be a ramp? And how big is the notice board?
 
 > 1 C: "Homework: a ramp? · the notice board?"
 

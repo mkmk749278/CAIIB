@@ -18,7 +18,7 @@ N002 · Our profit is lower than last year. Everybody has worked as before, nobo
 
 > 1 C: "Profit is down, nobody made a mistake"
 
-N003 · That was your question on the way home. What can happen outside our doors that takes away our profit?
+N003 · You took this question with you from our last class. What can happen outside our doors that takes away our profit?
 
 > 1 C: "Homework: what happened outside?"
 

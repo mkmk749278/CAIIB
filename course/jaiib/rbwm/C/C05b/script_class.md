@@ -14,7 +14,7 @@ N001 · There are two Rahmaths in the computer. Both live in Davanagere, both we
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · At the end of our last class you were asked, where does a bank with four million customers begin?
+N002 · Our last class left you with a question, where does a bank with four million customers begin?
 
 > 1 C: "Homework: 4 million customers: where does one begin?"
 

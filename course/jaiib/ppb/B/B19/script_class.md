@@ -1,6 +1,6 @@
 # B19 · "Forty Rupees of Every Hundred" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B19 (priority sector: who, how much, the sub-targets)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 36 of 36 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B15.1, B15.2 (priority sector lending, targets and sub-targets).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Anasuya (nurse), Nagappa (two acres of onions). Case: Mun Commercial Bank, Balapur Road: Vikas, a Regional Rural Bank, a foreign bank, an Urban Cooperative Bank.
@@ -14,7 +14,7 @@ N001 · Somebody has painted a large circle on the wall of the lunch room of Kad
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Anasuya's daughter gets an education loan, and that counts as priority sector. A loan for her brother's wedding does not. You were asked who decides that, and how much a bank must lend to such people.
+N002 · Anasuya's daughter gets an education loan, and that counts as priority sector. A loan for her brother's wedding does not. At the end of our last class you were asked who decides that, and how much a bank must lend to such people.
 
 > 1 C: "Homework: who belongs to the priority sector? how much must a bank lend?"
 
@@ -86,7 +86,7 @@ N018 · And a foreign bank with less than twenty branches? Forty too. But it may
 
 > 1 C: "FOREIGN BANK, fewer than 20 branches: 40 % = EXPORT CREDIT up to 32 % + at least 8 % other"
 
-N019 · And finance companies, the N-B-F-Cs? They have no such target at all.
+N019 · And Non-Banking Financial Companies, the N-B-F-Cs? They have no such target at all.
 
 > 1 C: "NBFC: no target"
 
@@ -128,7 +128,7 @@ N028 · And last the weaker sections, twelve. Those are, for example, small farm
 
 > 1 C: "WEAKER SECTIONS: 12 % (small and marginal farmers, artisans, SC / ST, self help groups …)"
 
-N029 · For a Regional Rural Bank alone, the weaker sections sub-target is fifteen per cent.
+N029 · The Small Finance Banks and the Urban Cooperative Banks have these same two, seven and a half and twelve. Only for a Regional Rural Bank the weaker sections sub-target is higher, fifteen per cent.
 
 > 1 C: "RRB: weaker sections 15 %"
 
@@ -158,7 +158,7 @@ N035 · A bank also has promises like guarantees and letters of credit. These ar
 
 > 1 C: "or the CREDIT EQUIVALENT of off-balance-sheet exposures (CEOBSE), whichever is HIGHER"
 
-N036 · So which one do we take, the higher or the lower?
+N036 · So we have two figures, the A-N-B-C and the credit equivalent. Which one is the base for the targets, the higher or the lower?
 
 > 1 C: "ANBC or CEOBSE: higher or lower?" · H: 4 s
 
@@ -176,7 +176,7 @@ N039 · Four hundred, one hundred and eighty, and seventy-five crore.
 
 ## Balapur Road, Mun Commercial Bank
 
-N040 · Now help somebody who is new to this. Vikas at Mun Commercial Bank on Balapur Road has been given the report for two banks, because he once said that he likes numbers.
+N040 · Now help somebody who is new to this. Vikas at Mun Commercial Bank on Balapur Road has two bank reports on his desk, because he once said that he likes numbers. He must check the targets.
 
 > 1 C: "Case: Mun Commercial Bank, Balapur Road · Vikas"
 

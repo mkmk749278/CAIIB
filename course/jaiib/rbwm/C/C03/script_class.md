@@ -14,7 +14,7 @@ N001 · Your account will be blocked today, press here. Zubeida the tailor press
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · Who bears the loss when money is stolen through a false link? You have had it to think about.
+N002 · Who bears the loss when money is stolen through a false link? You took this question with you from our last class.
 
 > 1 C: "Homework: stolen through a false link: who bears the loss?"
 

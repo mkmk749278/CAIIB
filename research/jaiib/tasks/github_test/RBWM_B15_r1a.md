@@ -40,7 +40,7 @@ There is a smell of burnt sugar in Bhadra Bank in Davanagere. The computer on th
 
 Shivappa, a retired postman, holds his passbook to his chest. My money was in there, he says.
 
-That was your question too. The branch computer burns. Are the accounts gone?
+Our last class ended with this question. The branch computer burns. Are the accounts gone?
 
 No. Not one rupee of it was in this box.
 

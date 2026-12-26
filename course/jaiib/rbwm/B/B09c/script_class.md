@@ -18,7 +18,7 @@ N002 · Zubeda needs cash for ten days, until her husband's lorry money comes. S
 
 > 1 C: "Zubeda: cash for ten days, bangles from her mother"
 
-N003 · And your question was, how much of their value may we lend her, and is it the same for a little gold and for a lot?
+N003 · When we parted last time, you were asked, how much of their value may we lend her, and is it the same for a little gold and for a lot?
 
 > 1 C: "Homework: how much of the value?"
 

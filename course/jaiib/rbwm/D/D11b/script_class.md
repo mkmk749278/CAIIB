@@ -14,7 +14,7 @@ N001 · Karthik is sitting on Rahmath's desk in Bhadra Bank, leaning against a s
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · If two people take a loan together, who saves how much tax? This was your question.
+N002 · If two people take a loan together, who saves how much tax? We closed our last class with this question.
 
 > 1 C: "Homework: a joint home loan: who saves how much tax?"
 

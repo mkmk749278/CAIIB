@@ -40,7 +40,7 @@ The bus stops where the asphalt ends. Rahmath and Chethan of Bhadra Bank get out
 
 This is Basamma, the mother of our coconut seller. She sells buttermilk to the workers in the fields.
 
-Can she pay and be paid as well, without the internet? That was your question.
+Can she pay and be paid as well, without the internet? This was the last question of the class before.
 
 Yes. There are even three ways.
 

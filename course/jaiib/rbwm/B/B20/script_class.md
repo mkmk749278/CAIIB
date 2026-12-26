@@ -14,7 +14,7 @@ N001 · A pot of glue, a brush and a rolled-up poster. That is what Rahmath of B
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · You were asked whether a bank must go to court, if it has a house as security.
+N002 · Last time you were asked whether a bank must go to court, if it has a house as security.
 
 > 1 C: "Homework: must the bank go to court?"
 

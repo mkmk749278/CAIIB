@@ -38,7 +38,7 @@ C01 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Across the road from Bhadra Bank there are two tea stalls, eleven steps apart. The same milk, the same price. At Govinda's stall stand two people, and at Shakuntala's there are nineteen. Take a glass too, and stand with us in the longer queue.
 
-Why should a customer come to us at all? This was your question. Chethan has been looking for the answer since eight o'clock, in this queue.
+Why should a customer come to us at all? Our last class ended with this question. Chethan has been looking for the answer since eight o'clock, in this queue.
 
 Govinda shouts, tea, tea, hot tea. Shakuntala says to the bus driver, less sugar today, wasn't it, because of your doctor.
 

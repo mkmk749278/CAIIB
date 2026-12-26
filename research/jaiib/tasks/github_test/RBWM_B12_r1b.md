@@ -40,7 +40,7 @@ On bus number four in Davanagere, a boy holds his card to a grey box, and it bee
 
 The boy is Harsha, fifteen years old. The aunt is Mumtaz. Both of them have paid with money that they had put in before.
 
-How much may be in such a purse in the phone? That was your question.
+How much may be in such a purse in the phone? Last time we left this question open.
 
 It depends on how well the owner is known.
 

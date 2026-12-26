@@ -14,7 +14,7 @@ N001 · By noon, please, says a voice on the telephone. Poornima, the manager of
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Your question was, how does she get this number by noon?
+N002 · When we parted last time, you were asked, how does she get this number by noon?
 
 > 1 C: "Homework: how many loans are over 30 days late?"
 

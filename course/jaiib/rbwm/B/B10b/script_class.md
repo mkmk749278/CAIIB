@@ -18,7 +18,7 @@ N002 · In his papers it says, the rate is repo plus two and a half per cent.
 
 > 1 C: ""Repo + 2.5 %""
 
-N003 · Who decides the repo rate, and why must a loan hang on it? That was your question.
+N003 · Who decides the repo rate, and why must a loan hang on it? Our last class ended with this question.
 
 > 1 C: "Homework: why does the loan hang on the repo rate?"
 

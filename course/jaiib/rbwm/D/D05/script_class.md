@@ -14,7 +14,7 @@ N001 · Mr Hegde has rung up Vanajakshi while she was in her bath. Now both of t
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · At the end of our last class you were asked: may a portfolio manager decide alone?
+N002 · When we parted last time, you were asked : may a portfolio manager decide alone?
 
 > 1 C: "Homework: may a portfolio manager decide alone?"
 

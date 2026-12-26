@@ -14,7 +14,7 @@ N001 · Purushottam has sold a flat, and he is in a splendid mood. He has brough
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · What does one pay on such a gain? This was your question.
+N002 · What does one pay on such a gain? We closed our last class with this question.
 
 > 1 C: "Homework: sold a flat at a profit: what does one pay?"
 

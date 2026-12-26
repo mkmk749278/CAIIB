@@ -14,7 +14,7 @@ N001 · Zubeida the tailor puts her ear against the cash machine outside Bhadra 
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · Your question was, how long must she wait, and what does she get for it?
+N002 · In our last class I asked you at the end, how long must she wait, and what does she get for it?
 
 > 1 C: "Homework: how many days, how much a day?"
 

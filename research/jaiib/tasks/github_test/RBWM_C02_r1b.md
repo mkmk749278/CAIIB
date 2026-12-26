@@ -38,7 +38,7 @@ C02 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Yallappa the carpenter has a tape measure in his hand, and he is measuring the three steps in front of Bhadra Bank. He does this from his wheelchair. One metre and four, he says, then you will need twelve of ramp. Good day, please walk round us, on the left.
 
-You were to look at our own house. Must there be a ramp? And how big is the notice board?
+You went home from our last class with a question, to look at our own branch. Must there be a ramp? And how big is the notice board?
 
 Yes, there must. And Poornima has asked the right man to build it.
 

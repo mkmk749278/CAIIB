@@ -40,7 +40,7 @@ Two managers are quarrelling at Bhadra Bank in Davanagere, but quietly, because 
 
 Her visitor is Yusuf. He leads our other branch, out in the industrial area. My branch earns, he says, and yours only collects.
 
-You had his numbers for the road home. A branch with a hundred crore of deposits, and only forty crore of loans. It pays more interest than it earns. Is it making a loss?
+At the end of our last class you were given his numbers. A branch with a hundred crore of deposits, and only forty crore of loans. It pays more interest than it earns. Is it making a loss?
 
 That branch is ours. Chethan, our new sales officer, is pale. Will they close us, he asks?
 
@@ -130,7 +130,7 @@ All of them ask one question. How much comes out for what we put in? That is ope
 
 A branch has a hundred crore of customers' deposits, forty crore of deposits from other banks, a hundred crore of loans, and twenty employees. What is its business per employee? (pause 20 seconds)
 
-Ten crore. A hundred and a hundred, by twenty. The forty stay out.
+Ten crore. A hundred plus a hundred, divided by twenty. The forty crore of other banks stay out.
 
 Now Poornima takes both of them out into the hall. Watch Lokesh, our cashier, she says. For every passbook he walks to the printer at the other end. Forty steps.
 
@@ -154,13 +154,13 @@ Counter B. It costs ninety thousand in all, and the other one a hundred and twen
 
 Yusuf has stopped quarrelling. He takes out a notebook. How did you bring your costs down, he asks? Four things, says Poornima.
 
-One. The customer who only wants cash or a balance does not have to come to Lokesh. The ATM can do it, or the phone, and it costs us a fraction.
+One. The customer who only wants cash or a balance does not have to come to Lokesh. The ATM can do it, a cash recycler, or the phone, and it costs us a fraction.
 
 A cash recycler, by the way, takes notes in and gives the same notes out again.
 
 Two. The paper goes to a central processing office, and we have time to talk with people.
 
-Three. We looked at each step and asked, who needs this? Then we threw out half of them. That is called business process re-engineering.
+Three. We looked at each step and asked, who needs this? Then we threw out half of them. That is called business process re-engineering, B-P-R.
 
 And where a transaction runs through all the computers without anybody touching it, we speak of straight-through processing.
 
