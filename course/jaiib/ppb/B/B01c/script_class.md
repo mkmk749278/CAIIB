@@ -134,9 +134,9 @@ N029 · And when the ship has left and the money is not yet here, there is post-
 
 > 1 C: "POST-SHIPMENT CREDIT: from shipment until the money arrives"
 
-N030 · And who helps, if the shop abroad never pays? For that, India has a government-owned company called E-C-G-C. It insures the exporter, and it gives cover to the bank as well.
+N030 · And who helps, if the shop abroad never pays? For that, India has a government-owned company, the Export Credit Guarantee Corporation, E-C-G-C. It insures the exporter, and it gives cover to the bank as well.
 
-> 1 C: "ECGC: insurance for EXPORTERS · cover for BANKS"
+> 1 C: "ECGC (Export Credit Guarantee Corporation of India): insurance for EXPORTERS · cover for BANKS"
 
 N031 · Three sentences. A, E-C-G-C insures exporters. B, it covers banks that lend to them. C, it fixes the interest for export loans. Which one is not its job?
 
@@ -178,7 +178,7 @@ N039 · Two. Too small, and too long.
 
 ## When the rating is too low, and two newer loans
 
-N040 · And what if the credit rating is not good enough? Then the bank can still help. A housing company wants to sell bonds, and its rating is a little too low.
+N040 · So a company needs a good rating to borrow from the market. And what if the rating is not good enough? Then the bank can still help. A housing company wants to sell bonds, and its rating is a little too low.
 
 > 1 C: "Bond rating too low"
 
@@ -190,15 +190,15 @@ N042 · Who can get this help? The bonds of housing companies, and of larger fin
 
 > 1 C: "PCE: BONDS of HFCs and non-deposit-taking NBFCs (Rs 1,000 crore +) · NOT for deposits, inter-corporate deposits, trust loans"
 
-N043 · A company may need money for one thing more. Not for a machine, but for another company. It wants to buy it, and control it. That is called acquisition finance. For a long time banks were not allowed to lend for that. Now they may, if the buyer is an Indian company that is not a finance company.
+N043 · We end with two kinds of loans that are new in our rules. The first is for a big company. It does not want to buy a machine, it wants to buy another company, and control it. That is called acquisition finance. For a long time banks were not allowed to lend for that. Now they may, if the buyer is an Indian company that is not a finance company.
 
 > 1 C: "ACQUISITION FINANCE: now allowed for Indian NON-FINANCIAL companies to gain or raise control"
 
-N044 · And the smallest way to money you have in your own pocket. A digital loan, by an app, in two minutes. And two hours later you are sorry.
+N044 · The second new kind is for you and me, and it is as small as the first is big. It is the digital loan, taken in two minutes through an app. And two hours later you are sorry.
 
 > 1 C: "DIGITAL LOAN"
 
-N045 · Then there is a time in which you can give it back. You pay the sum, and the cost for the days that you had it, but no penalty. It is called the cooling-off period.
+N045 · Then there is a time in which you can give it back. You pay back the principal, and the interest for the days you held it, with no penalty. It is called the cooling-off period.
 
 > 1 C: "COOLING-OFF PERIOD: return principal + proportionate APR, NO penalty"
 
@@ -232,7 +232,7 @@ N052 · Yes, as long as it has the required credit rating.
 
 > 1 C: "Yes · 7 days to 1 year · A3"
 
-N053 · And somebody took a loan by app yesterday and does not want it any more. What does Ketaki say to him?
+N053 · And someone took a digital loan through an app yesterday and does not want it any more. What does Ketaki say to him?
 
 > 1 C: "Q4. App loan regretted within the cooling-off period → ?" · H: 7 s
 
@@ -284,7 +284,7 @@ N064 · Fund based.
 
 ## From memory
 
-N065 · The drawer is empty now. And you, four things. One. For how long is a commercial paper, at the least and at the most?
+N065 · The drawer is empty now, so let us check four things from memory. One. What is the minimum and maximum tenure of a commercial paper?
 
 > 1 C: "Memory 1: CP tenor?" · H: 6 s
 

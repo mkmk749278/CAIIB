@@ -1,6 +1,6 @@
 # A12 · "Accounts of People Who Live Abroad: NRE, NRO, FCNR, SNRR" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Steps 1 to 4 of the plan of A12
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 31 of 31 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A9.1–A9.8 (NRE, NRO, FCNR(B), SNRR accounts, joint holding, interest, loans against deposits, return to India, foreign visitors, PIO and OCI).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Philomina (returned from Muscat), her son Arvind (Germany, by video), Mrs Naidoo (Durban), Kenji (tourist), Lars (Danish wind company). Case: Suvarna Commercial Bank, Udupi: Jyothi, Prabhu, Mary, Ahmed.
@@ -14,7 +14,7 @@ N001 · Look into the small screen on Keerthana's desk, and wave. In a cold kitc
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · He asked us two things under his postcard. May I simply go on using my old savings account? And where do I put my euros, if I want to take them out again one day?
+N002 · He asked us two things in his postcard. May I simply go on using my old savings account? And where do I put my euros, if I want to take them out again one day?
 
 > 1 C: "Arvind, job in Germany · old savings account? · euros that must go out again?"
 
@@ -68,7 +68,7 @@ N014 · If he breaks it after ten months, he gets no interest at all for the N-R
 
 > 1 C: "NRE FD closed before 1 year: no interest"
 
-N015 · And the rate? The bank may not pay him more than it pays you for the same time. And no extra interest rate for senior citizens or bank staff.
+N015 · And what about the interest rate on an N-R-E deposit? The bank cannot pay him more than it pays you for the same tenure. On his savings account the interest is credited every quarter, or more often. And no extra interest rate for senior citizens or bank staff.
 
 > 1 C: "NRE rate ≤ domestic rate for the same tenor · NO senior or staff extra on NRE, NRO"
 
@@ -110,7 +110,7 @@ N024 · And he may not do everything with it. He may not re-lend it, and he may 
 
 > 1 C: "Not for: relending · agriculture, plantation · real estate business · chit funds, Nidhi"
 
-N025 · He pays it back from abroad, or from any of his purses. Only the N-R-E savings account stands under a glass bell. You remember it from the banker's lien: no bank may put a mark on it.
+N025 · He pays it back from abroad, or from any of his purses. Only the N-R-E savings account stands under a glass bell. You remember it from banker's lien: no bank may exercise a lien on it.
 
 > 1 C: "Repay: inward remittance, NRE, NRO, FCNR(B) · NO lien on NRE savings"
 
@@ -152,7 +152,7 @@ N034 · And the rate has a ceiling. The bank looks at a world rate for that curr
 
 > 1 C: "Ceiling: overnight ARR / swap + 250 bps (1 to < 3 years) · + 350 bps (3 to 5 years) · old: LIBOR"
 
-N035 · If he wants rupees one day, may he move it to his N-R-E? Of course. It is changed at the rate of that day.
+N035 · If he wants rupees one day, may he move it to his N-R-E? Of course. It is converted at that day's exchange rate.
 
 > 1 C: "FCNR(B) → NRE: allowed, converted at the day's rate"
 
@@ -352,7 +352,7 @@ N081 · N-R-E and F-C-N-R. Second. For how long can an F-C-N-R deposit run, at t
 
 > 1 C: "NRE, FCNR(B) · Memory 2: FCNR(B) tenor?" · H: 5 s
 
-N082 · One year, and five years. Third. An N-R-I borrows against his N-R-E deposit. Into which account goes the loan?
+N082 · One year, and five years. Third. An N-R-I borrows against his N-R-E deposit. Which account does the loan go into?
 
 > 1 C: "1 to 5 years · Memory 3: loan proceeds?" · H: 5 s
 
@@ -364,7 +364,7 @@ N084 · Three hundred and sixty.
 
 > 1 C: "360"
 
-N085 · How would Philomina explain it to her neighbour? Ask only where the money was born. Born here, it is Ordinary, and it leaves slowly. Born outside, it is External, and it leaves when it likes. If it is never to become rupees at all, it is a dollar deposit. And who comes home for good, has one purse again.
+N085 · How would Philomina explain it to her neighbour? Ask only where the money was born. Born here, it is Ordinary, and it leaves slowly. Born outside, it is External, and it leaves when it likes. If it is never to become rupees at all, it is a dollar deposit. And whoever comes home for good has one purse again.
 
 > 1 M: centre "A12: accounts of non-residents" · "NRO: India income · taxed · out USD 1 mn a year · FD 7 days · tourists too" · "NRE: foreign income · rupees · tax-free, freely out · FD 1 year · joint with resident relative F or S · no lien on savings · loan proceeds → NRO" · "FCNR(B): FD only, 1-5 years, foreign currency, 360 days, ARR + 250 / 350 bps, no exchange risk" · "SNRR: firms with business here · rupees · no interest · life of the contract (old 7 years)" · "Return: NRE at once resident / RFC · FCNR till maturity · PIO, OCI (s. 7A) like NRI · no senior / staff extra"
 

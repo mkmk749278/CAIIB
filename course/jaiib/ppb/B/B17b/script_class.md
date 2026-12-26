@@ -1,6 +1,6 @@
 # B17b · "Ninety-Seven Thousand Six Hundred, Now" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B17 (bill finance: purchase, discount, negotiation, rediscount)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B13.3, B13.4 (bill finance).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Jayaraj (umbrella ribs), his cousin Selvam. Case: Nirguna Commercial Bank, Patur: Archana, Mr Tayade, Rukhsana, Patur Soft.
@@ -82,7 +82,7 @@ N017 · We may. That is rediscounting.
 
 > 1 C: "REDISCOUNTING"
 
-N018 · Now turn it round, and another institution comes to us with its bills. What may we take? Only time bills, and only from another bank. From a finance company we take none, with one exception: bills from the sale of small lorries and of two- and three-wheelers.
+N018 · Now look at it from the other side, when another institution comes to us with its bills. What may we take? Only time bills, and only from another bank. From a finance company we take none, with one exception: bills from the sale of small lorries and of two- and three-wheelers.
 
 > 1 C: "Only USANCE bills held by other BANKS · not NBFC bills, except for light commercial vehicles and two / three-wheelers"
 
@@ -96,7 +96,7 @@ N020 · The one for the scooter.
 
 ## The trick with the cousin
 
-N021 · Behind Jayaraj waits his cousin Selvam. He has a bill too, for two lakh, on a friend. Accepted, signed, stamped. Keerthana wants to start the sum.
+N021 · Behind Jayaraj waits his cousin Selvam. He has a bill too, for two lakh, on a friend. Accepted, signed, stamped. Keerthana gets ready to calculate the discount.
 
 > 1 C: "Bill Rs 2 lakh on a friend"
 
@@ -116,11 +116,11 @@ N025 · Selvam says, I also write programs, and for that a firm really owes me m
 
 > 1 C: "SERVICE-SECTOR bills: allowed, but UNSECURED · not eligible for rediscounting"
 
-N026 · One more thing is forbidden, and this for all bills that we have discounted. Banks lend each other money for a few days against security, that is a repo. But bills like this one may not be used as that security.
+N026 · There is one more restriction, and it applies to every bill we have discounted. Banks lend each other money for a few days against security, that is a repo. But bills like this one may not be used as that security.
 
 > 1 C: "Discounted bills: NO collateral for REPO"
 
-N027 · A bill for a hundred umbrellas. A bill between friends, with nothing sold. A bill for painting a school. Which one is forbidden?
+N027 · A bill for a hundred umbrellas. A bill between friends, with nothing sold. A bill for painting a school. Which one is a bank completely forbidden to discount?
 
 > 1 C: "Umbrellas · between friends · painting a school → forbidden?" · H: 6 s
 
@@ -138,7 +138,7 @@ N030 · A holder in due course. So even if the factory quarrels with Jayaraj abo
 
 > 1 C: "Bank = HOLDER IN DUE COURSE (s. 9)"
 
-N031 · That is so because we paid for the bill. If we only collect it for him, and give him the money when it comes, we get no such protection. Then we are his agent.
+N031 · We get that protection because we paid for the bill. If we only collect it for him, and give him the money when it comes, we get no such protection. Then we are his agent.
 
 > 1 C: "Only collecting: bank = AGENT"
 
@@ -262,7 +262,7 @@ N059 · Bills at sight.
 
 ## From memory
 
-N060 · The nine men have their money, so three things. One. How do you find the discount?
+N060 · The nine men have their money, so let us check three things from memory. One. How do you find the discount?
 
 > 1 C: "Memory 1: discount = ?" · H: 8 s
 

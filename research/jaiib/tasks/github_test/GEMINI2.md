@@ -8,7 +8,7 @@ For Gemini 2. The owner asked for this: requests and answers in GitHub, no Drive
    Gemini, not the scripts. Skip a job whose answer is already on your branch. Commit after every job, not at the end. After the last one read this page on `main`
    once more: stop when it lists nothing new.
 
-   `B19_r3a`, `B19b_r3a`, `B21b_r3a`, `B01_r2a`, `B12c_r2a`, `B17b_r3a`, `A12_r2a`, `A12b_r2a`, `B01c_r3a`, `B02b_r3a`, `B18b_r5a`, `B24b_r3a`, `C06b_r3a`, `A13b_r3b`, `A21_r3b`
+   `C06b_r3a`, `A13b_r3b`, `A21_r3b`, `B01_r3a`, `B12c_r3a`, `B01c_r4a`
 
 3. First line of every answer: `Listener: Gemini 2 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.
