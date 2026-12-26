@@ -22,7 +22,7 @@ Twenty thousand rupees. || Rs 20,000
 The third slab is also four lakh, at ten per cent. How much tax is that? || 10 % of 4 lakh = ? || 6
 Forty thousand rupees. || Rs 40,000
 ## Why Ganesh pays nothing
-Now Ganesh. Four lakh are free. On the remaining one lakh forty thousand he would pay five per cent, seven thousand rupees. || 5.40 − 4 = 1.40 lakh × 5 % = Rs 7,000
+Now look at Ganesh. His first four lakh is free of tax. On the remaining one lakh forty thousand he would pay five per cent, seven thousand rupees. || 5.40 − 4 = 1.40 lakh × 5 % = Rs 7,000
 But then comes the rebate. If the total income is not more than twelve lakh, the whole tax is cancelled, up to sixty thousand rupees. || REBATE: total income up to Rs 12 LAKH → tax back, up to Rs 60,000
 The second and the third slab together make exactly sixty thousand. So up to twelve lakh nobody pays. || 20,000 + 40,000 = 60,000 → tax NIL up to 12 lakh
 And somebody with a salary first subtracts seventy-five thousand rupees. This is the standard deduction. || SALARY: STANDARD DEDUCTION Rs 75,000
@@ -31,11 +31,11 @@ A shopkeeper in the new regime has an income of eleven lakh. How much tax does h
 Nothing. The slabs give fifty thousand, and the rebate cancels it. || 20,000 + 30,000 = 50,000 − rebate = NIL
 But the rebate does not cancel the tax on gains from shares, or on lottery prizes. || Rebate NOT for special-rate income (shares, lottery)
 And what if the income is ten thousand rupees above twelve lakh? Then marginal relief helps. The tax cannot be more than the income above twelve lakh, so at most ten thousand. || Just above 12 lakh: MARGINAL RELIEF: tax ≤ income above 12 lakh
-Somebody has an income of twelve lakh thirty thousand. How much tax does he pay at most, before the cess? || Rs 12.30 lakh → tax at most (before cess)? || 8
+Somebody has an income of twelve lakh thirty thousand. How much tax does he pay at most, before the small extra charge called cess, which we meet a little later? || Rs 12.30 lakh → tax at most (before cess)? || 8
 Thirty thousand. || Rs 30,000
 ## The old staircase
 The old regime has only four slabs, and the rates rise quickly. || OLD REGIME: 4 steps
-Two and a half lakh are free. Up to five lakh, five per cent. Up to ten lakh, twenty per cent. And above that, thirty. || 0 to 2.5: NIL · 2.5 to 5: 5 % · 5 to 10: 20 % · above 10: 30 %
+The first two and a half lakh is free. From two and a half to five lakh, five per cent. From five to ten lakh, twenty per cent. And above ten lakh, thirty per cent. || 0 to 2.5: NIL · 2.5 to 5: 5 % · 5 to 10: 20 % · above 10: 30 %
 Older people get a larger free slab here. From the age of sixty it is three lakh, and from eighty it is five lakh. || Age 60 to 79: Rs 3 LAKH free · 80 and above: Rs 5 LAKH free
 In the new regime, the slabs are the same for all ages. || New regime: SAME for all ages
 The standard deduction in the old regime is fifty thousand rupees. || Standard deduction: Rs 50,000
@@ -47,20 +47,20 @@ Five lakh. || Rs 5 lakh
 Let us compare the two for Shalini. She has a salary of fifteen lakh. She saves one and a half lakh in tax-saving investments, and she pays two lakh interest on her home loan. || Shalini: salary 15 · savings 1.5 · home loan interest 2 (lakh)
 First the new regime. Fifteen lakh minus seventy-five thousand is fourteen lakh twenty-five thousand. || NEW: 15 − 0.75 = 14.25 lakh
 The second slab gives twenty thousand, the third gives forty thousand. In the fourth slab there are two lakh twenty-five thousand left, at fifteen per cent. || 20,000 + 40,000 + 15 % × 2.25 lakh
-How much tax is that for the fourth slab, and how much for all of them together? || 15 % × 2,25,000 = ? · total? || 12
+How much tax is that for the fourth slab, and how much for all of them together? || 15 % × 2,25,000 = ? · total? || 16
 Thirty-three thousand seven hundred and fifty for the fourth slab. Together ninety-three thousand seven hundred and fifty. || 33,750 · total Rs 93,750
 On this tax she also pays the health and education cess, four per cent. || + 4 % CESS (health and education) on the tax
 That makes ninety-seven thousand five hundred. || Rs 97,500
 Now the old regime. She subtracts fifty thousand, one and a half lakh, and two lakh. Eleven lakh remain. || OLD: 15 − 0.5 − 1.5 − 2 = 11 lakh
-The slabs give twelve and a half thousand, one lakh, and thirty thousand. That is one lakh forty-two thousand five hundred. || 12,500 + 1,00,000 + 30,000 = 1,42,500
+The two and a half lakh at five per cent give twelve and a half thousand. The five lakh at twenty per cent give one lakh. And the last one lakh, at thirty per cent, gives thirty thousand. That is one lakh forty-two thousand five hundred. || 12,500 + 1,00,000 + 30,000 = 1,42,500
 With the cess, it is one lakh forty-eight thousand two hundred. || + 4 % = Rs 1,48,200
 Ninety-seven thousand five hundred in the new regime, or one lakh forty-eight thousand two hundred in the old one. Which regime should she choose? || New 97,500 · old 1,48,200 → which? || 6
 The new one. She saves more than fifty thousand rupees. || New: Rs 50,700 less
-So here is the rule. With few deductions, take the new regime. Only with very many deductions, compare it with the old one. || Few deductions → NEW · very many → compare the OLD
+So here is the rule. With few deductions, take the new regime. Only when you have large deductions should you compare it with the old regime. || Few deductions → NEW · very many → compare the OLD
 ## The very rich, and companies
 People with a very high income also pay a surcharge. That is an extra charge on the tax. || SURCHARGE: extra on the tax of high incomes
 Above five crore rupees it is twenty-five per cent in the new regime, and thirty-seven in the old one. || Above Rs 5 CRORE: NEW 25 % (was 37) · OLD 37 %
-And companies? They have no slabs. They pay one flat rate on their profit, the corporate tax. || COMPANIES: flat rate = CORPORATE TAX
+Now step away from individuals for a moment: what about companies? They have no slabs, and they pay one flat rate on their profit, called corporate tax. || COMPANIES: flat rate = CORPORATE TAX
 It is twenty-two per cent, if the company gives up all special deductions. || 22 %: concessional regime
 Otherwise it is twenty-five per cent up to a turnover of four hundred crore, and thirty per cent above that. || 25 %: turnover up to Rs 400 CRORE · else 30 %
 A foreign company pays thirty-five per cent. In old books you will find forty. || FOREIGN company: 35 % (old: 40 %)
@@ -68,7 +68,7 @@ Partnership firms pay thirty per cent. || FIRMS, LLPs: 30 %
 At what rate does a foreign company pay income tax today? || Foreign company: rate? || 5
 Thirty-five per cent. || 35 %
 ## Bhainsa, Suddavagu Commercial Bank
-Now some practice. In Bhainsa, Nikitha of Suddavagu Commercial Bank calculates the tax for four people in the queue. All of them are in the new regime. || Case: Suddavagu Commercial Bank, Bhainsa · Nikitha (new regime)
+Now some practice. In Bhainsa, Nikitha of Suddavagu Commercial Bank has four tax questions waiting at her counter, all under the new regime. || Case: Suddavagu Commercial Bank, Bhainsa · Nikitha (new regime)
 A teacher has a salary of twelve lakh sixty thousand. How much tax does he pay? || Q1. Salary Rs 12.60 lakh → tax? || 9
 Nothing. After the standard deduction his income is below twelve lakh. || 11.85 lakh → NIL
 A dealer has a business income of sixteen lakh. How much tax is that, before the cess? || Q2. Business income Rs 16 lakh → tax before cess? || 13

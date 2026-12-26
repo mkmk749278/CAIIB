@@ -108,7 +108,7 @@ Now we know the year. But who has to pay? The law says, every person. And in tax
 
 It can be an individual, a Hindu undivided family, a company, or a firm.
 
-It can be an association of persons, or a local authority like a town council. And the last kind is an artificial juridical person, for example a temple trust.
+It can be an association of persons, a group coming together to earn, or a local authority like a town council, and the last kind is an artificial juridical person, for example a temple trust.
 
 That makes seven kinds. In the old Act this was section two, thirty-one. In the new Act it is section two, seventy-seven.
 
@@ -136,9 +136,9 @@ The deductions can never be more than the gross total income.
 
 And he does not pay everything at the end of the year. If his tax for the year is ten thousand rupees or more, he must pay it in four parts, in advance. That is advance tax.
 
-By the fifteenth of June, fifteen per cent. By the fifteenth of September, forty-five. By the fifteenth of December, seventy-five. And by the fifteenth of March, all of it.
+By the fifteenth of June, fifteen per cent; by the fifteenth of September, forty-five per cent in total; by the fifteenth of December, seventy-five per cent in total; and by the fifteenth of March, all of it.
 
-And if somebody files the return late, there is a fee of up to five thousand rupees. If the total income is not more than five lakh, the fee is one thousand.
+And if somebody files their income tax return late, there is a fee of up to five thousand rupees, though if the total income is not more than five lakh, the fee is one thousand.
 
 The tax of a shop for the year is forty thousand rupees. How much must be paid by the fifteenth of December? (pause 9 seconds)
 

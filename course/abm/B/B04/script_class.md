@@ -1,6 +1,6 @@
 # B04 · "Attitudes and Self-Development" · CLASS EDITION (pilot script r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: LOCKED c2.1 (22 Dec 2026) · Gemini draft, read in full and corrected by Claude; blind listening c1 7 / 7, c2 9 / 8.5 / 9 / 9 (`listener_c2.md`), its three edits applied · first ABM script, the form model for the course.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: LOCKED c2.1 (22 Dec 2026) · Gemini draft, read in full and corrected by Claude; blind listening c1 7 / 7, c2 9 / 8.5 / 9 / 9 (`listener_c2.md`), its three edits applied · first ABM script, the form model for the course. · second listen before recording, 27 Dec 2026, r7: 8 / 8 / 8.5 / 8, mended
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B04 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 (Katz's four functions of attitude, Schutz's FIRO-B, self-awareness tools) & Part 3. Course order: B03 → B04 → B05.
 
@@ -35,7 +35,7 @@
 N001 · Five minutes before closing at Narmada Bank's Mysuru branch, a long-time borrower walks up to the credit desk with incomplete papers. Karthik, twelve years in the bank, snaps at his junior officer Ananya in front of the customer, then tells the branch manager Salim later, I am just strict, everyone knows I am fair.
 > 0 C: edition card "CAIIB ABM · Attitudes & Self-Development · May / June 2027" · 1 S: Narmada Bank Mysuru branch desk; Karthik snapping, Ananya stepping back, Salim watching
 
-N002 · Across the desk, Ananya stops asking doubts for the rest of the week because she is sure Karthik cannot stand her. Both of them are skilled officers, yet one tense minute broke the whole desk.
+N002 · Across the desk, Ananya stops asking doubts for the rest of the week because she is sure Karthik cannot stand her. Both of them are skilled officers, yet one tense minute broke the trust across the whole desk.
 > 1 S: split frame; Karthik "I'm just strict" left · Ananya "He dislikes me" right
 
 N003 · Welcome to our class on attitudes and self-development. Both officers are well trained, so what went wrong? Today we open up what was going on inside each of them, and how you can spot the same thing in yourself.
@@ -55,7 +55,7 @@ N008 · Now stay with Karthik at Narmada Bank. The bank rolled out a new digital
 N009 · Some officers watching him would say Karthik simply dislikes technology. Others would say he is just stubborn.
 > 1 C: thought bubble A "Dislikes tech?" · thought bubble B "Just stubborn?"
 
-N010 · Wait, before we judge Karthik, ask yourself: is an attitude just a feeling, or is there more packed inside it? Let us open the first board and take an attitude apart piece by piece.
+N010 · Wait, before we judge Karthik, ask yourself: is an attitude just a feeling, or is there more packed inside it? Let us take an attitude apart piece by piece.
 > 1 S: empty board titled "Attitude" with three blank slots
 
 ## Chapter 1 · Inside an Attitude, How It Changes, and Cognitive Dissonance
@@ -111,7 +111,7 @@ N026 · Dissonance simply means a harsh clash, like two piano notes that do not 
 N027 · Festinger showed three ways people calm cognitive dissonance. One, change the behaviour: Karthik actually learns the portal and stops snapping. Two, change or rationalise the belief: Karthik tells himself the portal is buggy anyway, so dodging it is wise. Three, add a new matching belief: Karthik tells himself, I handle the big clients, so letting Ananya do data entry is good delegation.
 > 1 S: three exit doors from Dissonance · "1. Change behaviour · 2. Rationalise belief · 3. Add new belief" [F3]
 
-N028 · Before we move on, two quick ones from Karthik's desk. First: Ananya thinks, this branch manager always backs fair work. Which of the three ABC parts is that thought?
+N028 · Before we move on, two quick ones from Karthik's desk. First: in Ananya's mind, this branch manager always backs fair work. Which of the three ABC parts is that?
 > 1 S: question card "Ananya thinks: 'Salim backs fair work' → A, B, or C?" · H: 4 s
 
 N029 · Cognitive, because it is a belief or piece of information, not yet a feeling or an action.
@@ -270,10 +270,10 @@ N081 · Middle circle, A for Adult. The Adult ego state is our calm, rational, o
 N082 · Bottom circle is C for Child. The Child ego state carries our raw feelings, curiosity, and early coping habits. It also has two sides: the Free or Natural Child — playful, curious, and enjoying the moment — and the Adapted Child, who either obeys meekly to avoid trouble or rebels and sulks when pushed.
 > 1 G: bottom circle C glows · N: "Child: Free/Natural (curious, spontaneous) · Adapted (compliant or rebellious)" [F6]
 
-N082a · Some books also mention a third part of this Child state called the Little Professor. Picture a small boy handed a locked box. Nobody has taught him — yet he looks, guesses, tries, and opens it. That is the clever and curious part of the Child that works things out by feeling.
+N082a · Along with those two main sides, some books also mention a third part of this Child state called the Little Professor. Picture a small boy handed a locked box. Nobody has taught him — yet he looks, guesses, tries, and opens it. That is the clever and curious part of the Child that works things out by feeling.
 > 1 C: "Child: Natural (plays) · Adapted (obeys or rebels) · Little Professor (curious, intuitive, works it out)"
 
-N083 · One caution here. If you have heard of Sigmund Freud's Id, Ego and Superego, that is a different set of three. We meet it properly in a later class.
+N083 · One quick exam caution: do not mix up Berne's Parent, Adult, and Child with Sigmund Freud's Id, Ego, and Superego, which is a different set of three. We meet it properly in a later class.
 > 1 C: two separate boxes "Berne: Parent · Adult · Child" | "Freud: later class"
 
 N084 · Freud was describing forces inside the mind, mostly unconscious. Berne's Parent, Adult and Child are things you can actually hear in a conversation.
@@ -423,7 +423,7 @@ N129 · Self-disclosure shrinks her Hidden pane when she asks for derivatives he
 > 1 N: "Q3: Self-disclosure → Hidden · Feedback → Blind ✓" [F5]
 
 N130 · Question four: when Nandini snapped, you juniors never let seniors finish, which Transactional Analysis ego state did she slip into, and what would an Adult response sound like?
-> 1 N: "Case Q4: which TA ego state? What is an Adult reply?" · H: 8 s
+> 1 N: "Case Q4: which TA ego state? What is an Adult reply?" · H: 12 s
 
 N131 · She slipped into the Critical Parent ego state, creating a crossed transaction. An Adult reply stays factual: thank you for telling me, I did not realise I was cutting people off, let us set a speaking order for next week.
 > 1 N: "Q4: Critical Parent (crossed) · Adult = factual, calm fix ✓" [F6, F7]
@@ -438,7 +438,7 @@ N134 · Now, six fast questions in the style of recent papers, on points the cas
 > 1 C: round title "Six Questions · Past-Exam Style"
 
 N135 · Question one: a paper lists four terms using exam aliases: Emotional, Informational, Behavioural, and Perceptual. Which one is not a component of an attitude?
-> 1 N: "Q1: NOT an attitude component? Emotional / Informational / Behavioural / Perceptual" · H: 4 s
+> 1 N: "Q1: NOT an attitude component? Emotional / Informational / Behavioural / Perceptual" · H: 7 s
 
 N136 · Perceptual. Emotional is Affective, Informational is Cognitive, and Behavioural stays Behavioural; Perceptual does not belong.
 > 1 N: "Q1: Perceptual ✗ (Emotional=A, Informational=C, Behavioural=B) ✓" [F1]
@@ -455,7 +455,7 @@ N139 · Question three: an officer agrees to back a new deposit campaign only be
 N140 · The peripheral route, and it usually produces shorter-lived change than the logic-driven central route.
 > 1 N: "Q3: Peripheral route · shorter-lived change ✓" [F2]
 
-N143 · Question four: in Transactional Analysis, a junior officer laughs freely at a branch celebration and suggests a creative new customer-day idea without fear of judgement. Which Child sub-state is active?
+N143 · Question four: in Transactional Analysis, a junior officer laughs openly at a branch celebration and suggests a creative new customer-day idea without fear of judgement. Which Child sub-state is active?
 > 1 N: "Q4: spontaneous, creative, enjoys the moment → which Child sub-state?" · H: 5 s
 
 N144 · The Free or Natural Child.
@@ -475,8 +475,8 @@ N150 · T for Threat. It comes from outside you, so it cannot be a weakness, and
 
 ## Close
 
-N151 · Let us pull the whole branch day together from Narmada Bank. Five big blocks built this board. Name all five to yourself before I uncover them.
-> 1 S: blank Mind Map with Narmada Bank at centre and 5 empty branches · H: 12 s
+N151 · Let us pull the whole branch day together from Narmada Bank. Five big blocks built today's class. Name all five to yourself before I run through them.
+> 1 S: blank Mind Map with Narmada Bank at centre and 5 empty branches · H: 15 s
 
 N152 · First is the ABC attitude parts and cognitive dissonance. Second is Katz's four attitude functions. Third is the four-pane Johari Window. Fourth is Berne's Transactional Analysis and four life positions. Fifth is Goleman's five Emotional Intelligence parts, Schutz's FIRO-B, and personal self-awareness tools.
 > 1 M: reveal all 5 nodes "ABC & Dissonance" · "Katz's 4 Functions" · "Johari Window" · "TA & Life Positions" · "EI, FIRO-B & Tools"

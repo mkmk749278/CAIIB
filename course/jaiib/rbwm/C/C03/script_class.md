@@ -1,6 +1,6 @@
 # C03 · "Press here" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Money stolen electronically: smishing, first step, zero liability, 3 / 7 working days, the caps, shadow reversal in 10 days, 90 days; what changes on 1 January 2027; first part of the plan of C03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.6, C2.7 (security; customer protection, liability).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeida (tailor), her neighbour Prakash. Case: Kinnerasani Commercial Bank, Paloncha: Snigdha, Mr Gonsalves.
@@ -112,7 +112,7 @@ N024 · Then the calendar decides.
 
 > 1 C: "Then the DAYS count"
 
-N025 · Prakash told a caller his PIN at noon. By one o'clock twenty thousand have gone. At one he reports it. At two, five thousand more go. What does he bear?
+N025 · Prakash told a caller his PIN at noon. By one o'clock, twenty thousand rupees has gone. At one he reports it. At two, five thousand more goes. What does he bear?
 
 > 1 C: "PIN shared · Rs 20,000 gone, then reported, then Rs 5,000 gone → customer bears?" · H: 9 s
 
@@ -122,7 +122,7 @@ N026 · Twenty thousand. The five thousand are the bank's.
 
 ## Three days, seven days
 
-N027 · So, the third story. The bank sends a message for each payment. From this message on, it counts.
+N027 · So, the third story. The bank sends a message for each payment. And the days are counted from this message.
 
 > 1 C: "Counted from the bank's message"
 

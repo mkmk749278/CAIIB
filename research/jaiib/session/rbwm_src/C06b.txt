@@ -29,8 +29,8 @@ Micro and small enterprises. || Micro and small enterprises
 A code is only paper if nobody checks it. So the board visited branches, and it even sent people who pretended to be customers. || Visits, surveys, "mystery shopping"
 Then it gave each bank a rating. There were four grades: high, above average, average, and below average. || CODE COMPLIANCE RATING: HIGH · ABOVE AVERAGE · AVERAGE · BELOW AVERAGE
 An old question asks, which grade is seventy-five out of a hundred? The answer was above average. Below sixty was below average, from sixty to just under seventy-five was average, from seventy-five to eighty-five was above average, and more than that was high. || 75 out of 100 → ABOVE AVERAGE (as recalled) · bands: below 60 · 60 to 75 · 75 to 85 · 85 to 100
-Another old question asks for the points of the five parts. Customer centricity had the most, thirty. That is, whether the bank puts the customer first. Then came transparency with twenty-two and information with twenty, grievance redressal with fifteen, and customer feedback with thirteen. || Points as recalled: Customer centricity 30 · Transparency 22 · Information 20 · Grievance redressal 15 · Feedback 13
-Today there is no such rating any more. If an option says that the board rates the banks, it speaks of the past. || Today: no rating any more
+Another old question asks for the points of the five parts. Customer centricity had the most, thirty. That is, whether the bank puts the customer first. Next came transparency with twenty-two points, information with twenty, grievance redressal with fifteen, and customer feedback with thirteen. || Points as recalled: Customer centricity 30 · Transparency 22 · Information 20 · Grievance redressal 15 · Feedback 13
+Today, that rating no longer exists. If an exam option says the board rates banks, remember it is talking about the past. || Today: no rating any more
 Which was the best of the four grades? || Best grade? || 5
 High. || High
 ## The end
@@ -41,7 +41,7 @@ Together with the Indian Banks' Association it also takes care of the two codes.
 Which department of RBI is in charge of these matters today? || BCSBI matters today: who? || 5
 The Consumer Education and Protection Department. || CEPD
 ## Five rights
-In the meantime the promise has become something stronger. It was voluntary, and now the customer has rights. || From a promise to RIGHTS
+Since then, that voluntary promise has grown into something stronger: formal customer rights. || From a promise to RIGHTS
 RBI has written down five of them, in the Charter of Customer Rights. || CHARTER OF CUSTOMER RIGHTS (RBI): 5 rights
 The first is the right to fair treatment. Nobody may be discriminated against because of religion, sex, age or illness. || 1. FAIR TREATMENT
 The second is the right to transparency, and to fair and honest dealing. The bank must tell the truth, in words that you understand. || 2. TRANSPARENCY, fair and honest dealing
@@ -80,7 +80,7 @@ No. It is against the right to privacy. || Privacy
 And a customer wants to claim thirty lakh from the bank as a consumer. To which commission does she send him? || Q4. Rs 30 lakh, as a consumer → where? || 6
 To the district commission. || District Commission
 ## Five questions, the way they come in the paper
-And now five short ones, as they come in the exam. One. What kind of body was B-C-S-B-I? || 1. BCSBI was? || 7
+And now five short exam-style questions to lock this in. One. What kind of body was B-C-S-B-I? || 1. BCSBI was? || 7
 An independent society with a voluntary code. || Autonomous society, voluntary code
 Two. How many rights are there in the Charter of Customer Rights? || 2. Charter: how many rights? || 5
 Five. || 5

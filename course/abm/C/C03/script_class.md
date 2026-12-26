@@ -1,6 +1,6 @@
 # C03 · "Priority Sector Lending: Targets, Categories, and Shortfall" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C03_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C03_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r7: 7 / 7 / 9 / 8, mended, heard again
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.5 (priority sector). Facts with opened sources: `gemini_ABM_SCRIPT_C03_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -65,33 +65,25 @@ N013 · And on which date do you take that figure? Not today's balance sheet. Yo
 
 > 1 N: "Reference date (Para 7.1): corresponding date of the PRECEDING year" [F2]
 
-N014 · In plain words, what is ANBC? Start with the bank's total loans in India, subtract bills rediscounted with RBI and approved institutions to get Net Bank Credit, then make a few adjustments that RBI lists; they are on the board. In an exam sum, ANBC is usually given to you.
+N014 · In plain words, what is ANBC? Start with the bank's total loans in India, and subtract the bills rediscounted with RBI and approved institutions. That gives Net Bank Credit. Then make six adjustments: three things are added, and three are taken away. In an exam sum, ANBC is usually given to you.
 
 > 1 C: "ANBC Formula (Para 6.1): Bank Credit in India (I) − Bills rediscounted with RBI/approved FIs (II) = Net Bank Credit (III) + Outstanding RIDF/eligible shortfall funds & PSLCs (IV) − Eligible infra/affordable housing long-term bonds (V) − Eligible FCNR(B)/NRE advances (VI) − PSB GoI Recapitalization Bonds (VII) + Other PSL-eligible investments (VIII) + Non-SLR HTM bonds (IX). Note: Do not deduct provisions or accrued interest from NBC." [F2]
 
-N014a · In the newer papers you must do these adjustments yourself. So let us give them a meaning. Three things are added, because they are priority money in another coat. What the bank had to park with NABARD when it missed a target. You also add investments that count as priority sector, and non SLR bonds that the bank holds to maturity.
+N014a · In the newer papers you must do these adjustments yourself, so let us give them a meaning. Three things are added, because they already work like priority sector money. One, the deposits that the bank had to place with NABARD and similar institutions when it missed a target. Two, investments that count as priority sector. And three, non SLR bonds that the bank holds to maturity.
 
 > 1 C: "ADD: deposits with NABARD / SIDBI / NHB / MUDRA for shortfall + net PSLCs · investments that count as priority sector · non-SLR bonds held to maturity (HTM)"
 
-
-
-N014b · And three are taken away, because there the Government or RBI wants to help the bank. Loans that stand on its own long bonds for infrastructure and cheap houses. Loans from fresh NRI deposits that are free from CRR. And in public sector banks, the recapitalisation bonds.
+N014b · And three things are taken away, to give the bank some relief. One, loans made out of the bank's own long-term bonds for infrastructure and affordable housing. Two, loans made out of fresh NRI deposits that are free from CRR. And three, only in public sector banks, the recapitalisation bonds.
 
 > 1 C: "SUBTRACT: exempt long-term infra / affordable housing bonds · advances from eligible FCNR(B) / NRE deposits · recapitalisation bonds (PSBs)"
-
-
 
 N014c · Try one. Bank credit is nine hundred crore, and bills rediscounted are fifty. Deposits with NABARD are thirty, exempt infrastructure bonds sixty, and non-SLR bonds held to maturity twenty. What is the ANBC?
 
 > 1 C: "900 · bills 50 · NABARD 30 · infra bonds 60 · non-SLR HTM 20 → ANBC = ?" · H: 20 s
 
-
-
 N014d · Nine hundred minus fifty is eight hundred fifty. Plus thirty, minus sixty, plus twenty. Eight hundred forty crore rupees.
 
 > 1 B: "900 − 50 = 850 (net bank credit) · + 30 − 60 + 20 = 840"
-
-
 
 N014e · And if they tell you the provisions too, put them aside. They are never taken off here.
 
@@ -185,15 +177,7 @@ N035 · Weaker Sections is an overlapping umbrella. It covers Small and Marginal
 
 > 1 C: "Weaker Sections (Para 17 — overlapping 12% for SCBs/SFBs/UCBs, 15% for RRBs): SMFs · Artisans/village/cottage ≤₹2 lakh · SC/ST · NRLM/SRMS/DRI · SHGs/JLGs · Microfinance loans · Individual women ≤₹2 lakh (no ₹2L cap for UCBs) · Distressed farmers · Other distressed persons ≤₹1 lakh · Persons with disabilities (no minimum loan threshold) · Transgenders · Notified minorities · PMJDY overdrafts." [F5]
 
-N035a · Hold Weaker Sections for just thirty seconds while we note two quick priority sector extras that exams test alongside it. First, what about village industries and Khadi units? All loans to a unit in the Khadi and Village Industries sector count as loans to micro enterprises — the size of the unit does not matter.
-
-> 1 C: "Khadi & Village Industries units: ALL loans = Micro Enterprises (PSL)"
-
-N035b · Can Bhima Bank also reach a farmer through a finance company, an NBFC? Yes. The bank lends to the NBFC, and the NBFC lends to the farmer. For farming, the farmer's term loan counts up to ten lakh. For a small business, up to twenty lakh. And all such loans together, at most five per cent of the bank's priority sector lending.
-
-> 1 C: "Through an NBFC (on-lending): agriculture term loan ₹10 lakh · MSE ₹20 lakh per borrower · overall cap 5 % of total PSL"
-
-N036 · Now back to Weaker Sections: notice that persons with disabilities qualify with no minimum loan threshold. And notice what just happened to Bhausaheb Patil's single three lakh rupee crop loan.
+N036 · Notice one more thing in that list: persons with disabilities qualify with no minimum loan threshold. And notice what just happened to Bhausaheb Patil's single three lakh rupee crop loan.
 
 > 1 N: "Persons with disabilities → Weaker Sections (no minimum threshold)" [F5]
 
@@ -212,6 +196,14 @@ N039 · All bank loans to Micro, Small, and Medium Enterprises, or MSMEs, qualif
 N040 · Shobha's workshop is a micro enterprise, so her forty thousand rupee loan counts toward Micro Enterprises—and because she is an individual woman borrower well under two lakh rupees, it also counts toward Weaker Sections.
 
 > 1 G: Shobha's ₹40,000 loan lights up Micro Enterprises (7.5%) + Weaker Sections (12%)
+
+N040a · Stay with small units for a moment, because the exam asks two things here. First, what about village industries and Khadi units? All loans to a unit in the Khadi and Village Industries sector count as loans to micro enterprises. The size of the unit does not matter.
+
+> 1 C: "Khadi & Village Industries units: ALL loans = Micro Enterprises (PSL)"
+
+N040b · Second, can Bhima Bank also reach a small borrower through a finance company, an NBFC? Yes. The bank lends to the NBFC, and the NBFC lends on to the borrower. For a farmer, his term loan counts up to ten lakh. For a small business, up to twenty lakh. And all such loans together, at most five per cent of the bank's priority sector lending.
+
+> 1 C: "Through an NBFC (on-lending): agriculture term loan ₹10 lakh · MSE ₹20 lakh per borrower · overall cap 5 % of total PSL"
 
 N041 · Put the domestic bank numbers together before we move on: forty total, eighteen farm, seven point five micro, twelve weaker. And inside the eighteen: fourteen for non-corporate farmers, ten for small and marginal farmers.
 
@@ -323,7 +315,7 @@ N067 · Watch out for old notes that still quote twenty-five thousand rupees for
 
 > 1 C: "Trap Check: Charge waiver is ₹50,000 (NOT old ₹25,000)" [F9]
 
-N068 · Five more limits come up in past papers. Omkar writes them on the inside of his drawer. First the sun. A company that makes solar or wind power may get up to thirty-five crore rupees, and a family for its own roof up to ten lakh.
+N068 · Before we leave the counter, five more limits that come up in past papers. Omkar writes them on the inside of his drawer. First, renewable energy. A company that makes solar or wind power may get up to thirty-five crore rupees, and a family that puts solar panels on its own roof, up to ten lakh.
 
 > 1 C: "Renewable energy: ₹35 crore per borrower · households ₹10 lakh · old ₹30 crore ✗"
 
@@ -331,19 +323,19 @@ N068s · In older papers the first figure is thirty crore. Today it is thirty-fi
 
 > 1 C: "₹30 crore ✗ → ₹35 crore ✓"
 
-N068a · Then the young companies. A loan to a start-up counts up to fifty crore.
+N068a · Second, start-ups. A bank loan to a start-up counts up to fifty crore rupees.
 
 > 1 C: "Start-ups: up to ₹50 crore"
 
-N068b · Then a farmer who does not want to sell his turmeric today. He puts it in a warehouse and borrows against the receipt, for at most twelve months. With an electronic negotiable receipt up to ninety lakh, with an ordinary one up to sixty lakh.
+N068b · Third, a farmer who does not want to sell his turmeric today. He can store it in a warehouse and borrow against the receipt for up to twelve months. If it is an electronic negotiable receipt, the limit is ninety lakh. If it is an ordinary receipt, sixty lakh.
 
 > 1 C: "Farmer against warehouse receipt, ≤ 12 months: NWR / e-NWR ₹90 lakh · other receipts ₹60 lakh · old ₹75 lakh ✗"
 
-N068c · The warehouse itself is agriculture infrastructure. It counts up to one hundred crore for one borrower, all banks together. The same limit stands for food processing.
+N068c · Fourth, the warehouse itself. It is agriculture infrastructure, and it counts up to one hundred crore for one borrower, all banks together. Food processing has the same limit.
 
 > 1 C: "Agriculture infrastructure ₹100 crore · Food and agro-processing ₹100 crore · from the whole banking system"
 
-N068d · And a hospital in a smaller town, up to twelve crore. The girls' school was eight, remember. So the hospital gets more than the school.
+N068d · And fifth, a hospital, in a smaller town, which means Tier two to Tier six. It counts up to twelve crore. The girls' school was eight, remember. So the hospital gets more than the school.
 
 > 1 C: "Health care, Tier II to VI: ₹12 crore · Schools, water, sanitation: ₹8 crore"
 
@@ -515,7 +507,7 @@ N106 · Prashanthi, the branch manager, places last year's figures on the table 
 
 N107 · Question one, on base and targets: what base must Manjira Commercial Bank use, and what are its rupee targets for overall priority sector, Agriculture, and Weaker Sections? Take a few seconds.
 
-> 1 H: 20 s
+> 1 H: 28 s
 
 N108 · Between five thousand crore and five thousand four hundred crore, the higher figure is five thousand four hundred crore rupees—so CEOBSE is the base.
 

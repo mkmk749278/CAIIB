@@ -1,6 +1,6 @@
 # B15c · "The catalogue" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Buying technology: feasibility, tests, cost, vendors, process models; customer data, analytics, RFM, life cycle; masking, blockchain; digital wealth; third part of the plan of B15
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 21 of 21 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 8.5 / 8.5 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.1, B8.2, B8.5, B8.10 (technology, processes, analytics, wealth technology).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Kiran (salesman of a software company), Girija (customer, sweet shop). Case: Kundu Commercial Bank, Koilkuntla: Vamsi, Mrs Pinto.
@@ -184,7 +184,7 @@ N041 · What will happen? In May she will be short of money. That is predictive 
 
 > 1 C: "3. PREDICTIVE: what will happen?"
 
-N042 · And what should we do? Offer her a small limit in April. That is prescriptive analytics.
+N042 · And what should we do? Offer her a small loan limit in April. That is prescriptive analytics.
 
 > 1 C: "4. PRESCRIPTIVE: what to do?"
 
@@ -236,7 +236,7 @@ N053 · But customer data must also be protected. Mr Kiran's company wants to te
 
 > 1 C: "Test with real customer data?"
 
-N054 · No. The names and numbers are changed. They look real, but there is no such person. This is called data masking.
+N054 · No. The names and numbers are changed so they look like real customer records, though no real person is behind them. This is called data masking.
 
 > 1 C: "DATA MASKING: real-looking, but not real values · for tests, analysis, vendors"
 

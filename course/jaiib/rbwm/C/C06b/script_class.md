@@ -1,6 +1,6 @@
 # C06b · "A promise on the wall" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · BCSBI: birth, codes, rating, end; the Charter of Customer Rights; CEPD, CMS; consumer commissions; second part of the plan of C06
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 8 / 9.5 / 8.5 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C5.1 to C5.5, C5.7 (codes, BCSBI, customer rights).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Venkoba (75, former head cashier). Case: Gosthani Commercial Bank, Araku: Likhitha, Mr Quadros.
@@ -92,11 +92,11 @@ N019 · An old question asks, which grade is seventy-five out of a hundred? The 
 
 > 1 C: "75 out of 100 → ABOVE AVERAGE (as recalled) · bands: below 60 · 60 to 75 · 75 to 85 · 85 to 100"
 
-N020 · Another old question asks for the points of the five parts. Customer centricity had the most, thirty. That is, whether the bank puts the customer first. Then came transparency with twenty-two and information with twenty, grievance redressal with fifteen, and customer feedback with thirteen.
+N020 · Another old question asks for the points of the five parts. Customer centricity had the most, thirty. That is, whether the bank puts the customer first. Next came transparency with twenty-two points, information with twenty, grievance redressal with fifteen, and customer feedback with thirteen.
 
 > 1 C: "Points as recalled: Customer centricity 30 · Transparency 22 · Information 20 · Grievance redressal 15 · Feedback 13"
 
-N021 · Today there is no such rating any more. If an option says that the board rates the banks, it speaks of the past.
+N021 · Today, that rating no longer exists. If an exam option says the board rates banks, remember it is talking about the past.
 
 > 1 C: "Today: no rating any more"
 
@@ -136,7 +136,7 @@ N029 · The Consumer Education and Protection Department.
 
 ## Five rights
 
-N030 · In the meantime the promise has become something stronger. It was voluntary, and now the customer has rights.
+N030 · Since then, that voluntary promise has grown into something stronger: formal customer rights.
 
 > 1 C: "From a promise to RIGHTS"
 
@@ -284,7 +284,7 @@ N064 · To the district commission.
 
 ## Five questions, the way they come in the paper
 
-N065 · And now five short ones, as they come in the exam. One. What kind of body was B-C-S-B-I?
+N065 · And now five short exam-style questions to lock this in. One. What kind of body was B-C-S-B-I?
 
 > 1 C: "1. BCSBI was?" · H: 7 s
 

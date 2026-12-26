@@ -70,7 +70,7 @@ If his income from India is not more than fifteen lakh rupees, again only the hu
 
 If it is more than fifteen lakh, the second test comes back in a softer form. A hundred and twenty days this year, and three hundred and sixty-five days in the four years before.
 
-For these fifteen lakh we do not count the income from foreign countries.
+When checking that fifteen-lakh limit, we do not count income from foreign countries.
 
 Mr Srinivas has finished counting. Naveen was here for a hundred and fifty days this year, and for four hundred days in the four years before. His only income in India is the rent of a shop, two lakh rupees.
 
@@ -86,7 +86,7 @@ Some people try to escape both tests. A month here, a month there, never long in
 
 For them there is a special rule. An Indian citizen who earns more than fifteen lakh from India, and who is not liable to tax in any other country, is a deemed resident. Even without a single day in India.
 
-This rule is used only if he is not already a resident by his days.
+This rule applies only if he is not already a resident under the day-count tests.
 
 An Indian citizen lives on a yacht. He earns forty lakh from India, he pays tax in no country, and he was here for eleven days. What is his status? (pause 7 seconds)
 
@@ -122,7 +122,7 @@ So Naveen pays no tax here on his salary from Dubai.
 
 But on the rent of his shop in Davanagere, he does.
 
-And the interest on his N-R-E account, the Non-Resident External account, is exempt.
+And the interest on his N-R-E account, the Non-Resident External account where he parks his foreign earnings, is exempt from tax in India.
 
 A nurse lives in Doha, and she is a non-resident. Her salary in Doha is thirty lakh. An ordinary deposit in Kochi gives her forty thousand rupees of interest. On which income does she pay tax in India? (pause 8 seconds)
 

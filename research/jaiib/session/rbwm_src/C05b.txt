@@ -51,7 +51,7 @@ A computer discovers that customers who buy a car often take a gold loan a year 
 Data mining. || Data mining
 ## What such a program can do
 And what can such a system do for the staff every day? Four things. It sends out offers by itself. That is marketing automation. || MARKETING AUTOMATION
-It plans the day of the sales people. That is sales force automation. || SALES FORCE AUTOMATION
+It helps the sales team plan their daily visits and follow-ups. That is sales force automation. || SALES FORCE AUTOMATION
 It helps the people on the phone. When you call, your page is already open in front of them. That is contact centre automation. || CONTACT CENTRE AUTOMATION
 And it can show an offer or a branch near the place where you are, if you allow it. Those are geolocation services. || GEOLOCATION services
 Remember all four, because in an earlier exam question, every single one of them was marked as a valid C-R-M function. || All four (asked)
@@ -61,7 +61,7 @@ Contact centre automation. || Contact centre automation
 ## Why it often fails
 All that sounds wonderful. But Sowmya has seen three such systems fail. Why did they fail? || Why CRM fails
 The most common reason is that the top management did not support it. || 1. No support from the TOP
-The second is that everybody treated it as a project of the I-T department. || 2. Treated as an IT project only
+The second is that everybody treated it as just an I-T department project. || 2. Treated as an IT project only
 The third is that the staff did not accept it. || 3. STAFF resist
 The fourth is dirty data, with wrong and double entries. || 4. DIRTY data
 And the fifth is that nobody asked the customers for their consent. Their data belongs to them. || 5. PRIVACY, CONSENT forgotten
@@ -72,8 +72,8 @@ And if the system works, who gains from it? || Benefits
 The bank sells more to the same customers, its costs fall, fewer customers leave, and it sees early who may not pay. || BANK: cross-selling · more FEE income · lower COST · less loss of customers · early warning
 It also sees how much profit each customer brings. || Profit CUSTOMER by customer
 And the customer gets quicker answers, and does not have to tell her story three times. || CUSTOMER: faster · not repeating · fitting offers
-Why do banks start with C-R-M in the first place? Because competition is strong, margins are thin, bad loans have grown, and they want to use their staff better. || Why: COMPETITION · rising NPAs · fee income · better use of staff and channels
-Watch out for one common exam trap: better regulatory compliance is not a direct benefit of C-R-M. || NOT a direct benefit: better REGULATORY COMPLIANCE (asked)
+Why do banks start with C-R-M in the first place? Because competition is strong, profit margins are thin, bad loans have grown, and banks want to use their staff better. || Why: COMPETITION · rising NPAs · fee income · better use of staff and channels
+Watch out for one common exam trap: better regulatory compliance, meaning following RBI rules, is not a direct benefit of C-R-M. || NOT a direct benefit: better REGULATORY COMPLIANCE (asked)
 Higher fee income, lower costs, regulatory compliance, profit per customer. Which one is not a direct benefit? || Fee income · lower cost · compliance · profit per customer → not a direct benefit? || 8
 Regulatory compliance. || Regulatory compliance
 ## Yelamanchili, Varaha Commercial Bank
@@ -98,7 +98,7 @@ Strategy, people, process, technology. || Strategy · People · Process · Techn
 Five. What is the first step when a bank introduces C-R-M? || 5. First step of implementation? || 6
 It sets the aims. || Objectives, business case
 ## From memory
-One Rahmath has been deleted. Before we finish, let us check three things from memory. One. What does the data warehouse do, and what does data mining do? || Memory 1: warehouse · mining? || 7
+One of the two Rahmath records has now been deleted. Before we finish, let us check three things from memory. One. What does the data warehouse do, and what does data mining do? || Memory 1: warehouse · mining? || 7
 The warehouse keeps the data, and mining finds the patterns. Two. What is the most common reason why C-R-M fails? || Memory 2: main reason for failure? || 6
 No support from the top. And the last one. Which stage comes just before interact? || Memory 3: before "interact"? || 5
 Differentiate. || Differentiate

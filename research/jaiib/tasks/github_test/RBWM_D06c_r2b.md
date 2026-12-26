@@ -100,7 +100,7 @@ But the cart itself lasts for years. So we subtract only a part of its cost each
 
 For computers the rate is forty per cent a year. It is always calculated on the value that is left, the written down value.
 
-A computer system costs fifty lakh rupees. After the first year, thirty lakh are left. How much is left after the second year? (pause 9 seconds)
+A computer system costs fifty lakh rupees. After the first year, thirty lakh is left. How much is left after the second year? (pause 9 seconds)
 
 Eighteen lakh. Forty per cent of thirty is twelve, and thirty minus twelve is eighteen.
 
@@ -130,11 +130,11 @@ And his father gave him three lakh rupees. How much of that is taxed? (pause 5 s
 
 Nothing. The father is a relative.
 
-If a friend gives you a flat, it is taxed too, at its stamp duty value.
+If a friend gives you a flat, it is taxed too, based on its stamp duty value, the official government value used for property registration.
 
 One income goes into no box at all, agricultural income from land in India. It is exempt.
 
-It is only used to decide at which rate the other income is taxed.
+It is only counted while deciding the tax slab rate for your other income.
 
 So far every box had something in it. But what if there is a loss?
 
@@ -142,7 +142,7 @@ A loss from house property can be set off against other heads, for example again
 
 What is left can be carried forward for eight years. An ordinary business loss, too, can be carried forward for eight years.
 
-But a loss from speculation can be carried forward only for four years.
+But a loss from speculation, such as intraday share trading without taking delivery, can be carried forward only for four years.
 
 A man has a loss of three and a half lakh from his house, and he has a salary. How much of the loss can he set off against his salary this year? (pause 8 seconds)
 
@@ -190,7 +190,7 @@ The crates are full. Before we finish, let us check three things from memory. On
 
 Salaries, house property, business or profession, capital gains, other sources. Two. For how many years can you carry forward a business loss? (pause 5 seconds)
 
-For eight years. And the last one. What is the highest rent called that the rent law allows? (pause 6 seconds)
+For eight years. And the last one. What is the highest rent allowed under the rent law called? (pause 6 seconds)
 
 The standard rent.
 

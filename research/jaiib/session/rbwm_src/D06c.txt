@@ -43,7 +43,7 @@ On the municipal value. So it is thirty-two thousand rupees. || Of the municipal
 The third box is business. Here we take the receipts, and subtract the expenses. Milk, sugar, the repair of the cart. || BUSINESS: receipts − expenses
 But the cart itself lasts for years. So we subtract only a part of its cost each year. This is depreciation. || DEPRECIATION: a part of the cost each year
 For computers the rate is forty per cent a year. It is always calculated on the value that is left, the written down value. || COMPUTERS: 40 % a year on the WRITTEN DOWN VALUE
-A computer system costs fifty lakh rupees. After the first year, thirty lakh are left. How much is left after the second year? || 50 → 30 → ? (40 % each year) || 9
+A computer system costs fifty lakh rupees. After the first year, thirty lakh is left. How much is left after the second year? || 50 → 30 → ? (40 % each year) || 9
 Eighteen lakh. Forty per cent of thirty is twelve, and thirty minus twelve is eighteen. || 30 − 12 = Rs 18 lakh
 If the turnover of a business is more than one crore, an accountant must audit the books. That is the tax audit. || TAX AUDIT: turnover above Rs 1 CRORE
 If almost everything is paid through the bank, and at most five per cent in cash, the limit is ten crore. || Rs 10 CRORE, if cash is at most 5 %
@@ -59,15 +59,15 @@ An old friend gave Ganesh seventy thousand rupees for a new cart. On how much of
 On the whole seventy thousand. || Rs 70,000
 And his father gave him three lakh rupees. How much of that is taxed? || Rs 3 lakh from his father → ? || 5
 Nothing. The father is a relative. || Nil
-If a friend gives you a flat, it is taxed too, at its stamp duty value. || Land or house from a non-relative: taxed at STAMP DUTY VALUE
+If a friend gives you a flat, it is taxed too, based on its stamp duty value, the official government value used for property registration. || Land or house from a non-relative: taxed at STAMP DUTY VALUE
 ## Outside all the boxes
 One income goes into no box at all, agricultural income from land in India. It is exempt. || AGRICULTURAL income from land in India: EXEMPT
-It is only used to decide at which rate the other income is taxed. || (may be used to fix the rate for other income)
+It is only counted while deciding the tax slab rate for your other income. || (may be used to fix the rate for other income)
 ## When it goes badly
 So far every box had something in it. But what if there is a loss? || LOSSES
 A loss from house property can be set off against other heads, for example against a salary. But only up to two lakh rupees a year. || HOUSE loss against other heads: up to Rs 2 LAKH a year
 What is left can be carried forward for eight years. An ordinary business loss, too, can be carried forward for eight years. || Carry forward: 8 YEARS (house, capital, business)
-But a loss from speculation can be carried forward only for four years. || SPECULATION loss: 4 YEARS
+But a loss from speculation, such as intraday share trading without taking delivery, can be carried forward only for four years. || SPECULATION loss: 4 YEARS
 A man has a loss of three and a half lakh from his house, and he has a salary. How much of the loss can he set off against his salary this year? || House loss Rs 3.50 lakh → against salary this year? || 8
 Two lakh rupees. || Rs 2 lakh · the rest later
 ## Khanapur, Kadam Commercial Bank
@@ -94,7 +94,7 @@ Section fifty-six. || 56, now 92
 ## From memory
 The crates are full. Before we finish, let us check three things from memory. One. What are the five heads of income? || Memory 1: five heads? || 11
 Salaries, house property, business or profession, capital gains, other sources. Two. For how many years can you carry forward a business loss? || Memory 2: business loss: years? || 5
-For eight years. And the last one. What is the highest rent called that the rent law allows? || Memory 3: lid on the rent? || 6
+For eight years. And the last one. What is the highest rent allowed under the rent law called? || Memory 3: lid on the rent? || 6
 The standard rent. || Standard rent
 The ice cream spoon has ended up under other sources. Ganesh takes it out again. || M: centre "D06c: five boxes" · "Salary · house · business · capital gains · other" · "Partner's salary = business" · "2 own houses nil, third let" · "Gross annual value: municipal or fair, lid, actual" · "Gifts: relative free, others above 50,000 all" · "Farm exempt · loss 2 lakh, 8 years"
 Now we add up all the crates. His total income is five lakh forty thousand rupees. How much tax does he pay on it? || Homework: total income Rs 5.40 lakh: how much tax?

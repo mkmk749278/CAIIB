@@ -62,10 +62,10 @@ From April twenty twenty-seven, correspondents will need an advanced certificate
 Now the third way, partnership. A man stands in a showroom, and he has just fallen in love with a car. At this moment the bank stands beside him, with a small table. This is called a tie-up. || TIE-UP: at the moment of purchase
 Banks have tie-ups with car dealers, builders, colleges, and employers. || Car makers, DEALERS · BUILDERS · COLLEGES · EMPLOYERS
 What is the advantage? It costs less to win each customer. And the loan is quicker, because the bank has already checked the building or the college. || Lower cost per customer · faster loans
-The bank may be called the preferred financier, and it may keep a counter in the showroom. It may also lend the dealer money for the cars that he has not sold yet. All of this is allowed. || Preferred financier, counter in the showroom: valid
+The bank may be called the preferred financier, and it may keep a counter in the showroom. It may also lend the dealer money to stock the cars that he has not sold yet. All of this is allowed. || Preferred financier, counter in the showroom: valid
 But careful. The dealer would like a high price, so the bank must value the car or the flat itself. || Risks: INFLATED value · hidden commission · too dependent on one partner
 And it may never give a loan only because the college has a good name. It must check and appraise every student's loan application on its own merits. || Approving every student without appraisal: WRONG
-A college says, we are in partnership, so please approve all our students without looking. What does the bank do? || "Approve all our students" → ? || 6
+A college says, we are in partnership, so please approve all our students without checking their files. Can the bank agree? || "Approve all our students" → ? || 6
 No. It appraises each student separately. || Independent appraisal
 ## Tiruvuru, Yerrakalva Commercial Bank
 Now some practice. In Tiruvuru, Lasya of Yerrakalva Commercial Bank has to decide who should sell what. || Case: Yerrakalva Commercial Bank, Tiruvuru · Lasya
@@ -75,7 +75,7 @@ She wants to offer tractor loans right in the dealer's showroom. What is such an
 A tie-up. || Tie-up / partnership
 One of her agents says that he can approve loans up to fifty thousand himself. Is that right? || Q3. Agent approves loans? || 5
 No. Only the bank approves loans. || No
-And Mr Andrade, the manager, says, if an agent cheats a customer, the customer must sue the agent. Is he right? || Q4. Agent cheats a customer → who pays? || 6
+And Mr Andrade, the manager, says that if an agent cheats a customer, the customer must chase the agent and not the bank. Is he right? || Q4. Agent cheats a customer → who pays? || 6
 No. The bank is responsible for its agent. || The bank
 ## Five questions, the way they come in the paper
 Let us take five questions of the kind that comes in the paper. One. How is a direct selling agent paid? || 1. DSA paid by? || 5

@@ -66,7 +66,7 @@ N013 · Forty thousand rupees.
 
 ## Why Ganesh pays nothing
 
-N014 · Now Ganesh. Four lakh are free. On the remaining one lakh forty thousand he would pay five per cent, seven thousand rupees.
+N014 · Now look at Ganesh. His first four lakh is free of tax. On the remaining one lakh forty thousand he would pay five per cent, seven thousand rupees.
 
 > 1 C: "5.40 − 4 = 1.40 lakh × 5 % = Rs 7,000"
 
@@ -102,7 +102,7 @@ N022 · And what if the income is ten thousand rupees above twelve lakh? Then ma
 
 > 1 C: "Just above 12 lakh: MARGINAL RELIEF: tax ≤ income above 12 lakh"
 
-N023 · Somebody has an income of twelve lakh thirty thousand. How much tax does he pay at most, before the cess?
+N023 · Somebody has an income of twelve lakh thirty thousand. How much tax does he pay at most, before the small extra charge called cess, which we meet a little later?
 
 > 1 C: "Rs 12.30 lakh → tax at most (before cess)?" · H: 8 s
 
@@ -116,7 +116,7 @@ N025 · The old regime has only four slabs, and the rates rise quickly.
 
 > 1 C: "OLD REGIME: 4 steps"
 
-N026 · Two and a half lakh are free. Up to five lakh, five per cent. Up to ten lakh, twenty per cent. And above that, thirty.
+N026 · The first two and a half lakh is free. From two and a half to five lakh, five per cent. From five to ten lakh, twenty per cent. And above ten lakh, thirty per cent.
 
 > 1 C: "0 to 2.5: NIL · 2.5 to 5: 5 % · 5 to 10: 20 % · above 10: 30 %"
 
@@ -164,7 +164,7 @@ N036 · The second slab gives twenty thousand, the third gives forty thousand. I
 
 N037 · How much tax is that for the fourth slab, and how much for all of them together?
 
-> 1 C: "15 % × 2,25,000 = ? · total?" · H: 12 s
+> 1 C: "15 % × 2,25,000 = ? · total?" · H: 16 s
 
 N038 · Thirty-three thousand seven hundred and fifty for the fourth slab. Together ninety-three thousand seven hundred and fifty.
 
@@ -182,7 +182,7 @@ N041 · Now the old regime. She subtracts fifty thousand, one and a half lakh, a
 
 > 1 C: "OLD: 15 − 0.5 − 1.5 − 2 = 11 lakh"
 
-N042 · The slabs give twelve and a half thousand, one lakh, and thirty thousand. That is one lakh forty-two thousand five hundred.
+N042 · The two and a half lakh at five per cent give twelve and a half thousand. The five lakh at twenty per cent give one lakh. And the last one lakh, at thirty per cent, gives thirty thousand. That is one lakh forty-two thousand five hundred.
 
 > 1 C: "12,500 + 1,00,000 + 30,000 = 1,42,500"
 
@@ -198,7 +198,7 @@ N045 · The new one. She saves more than fifty thousand rupees.
 
 > 1 C: "New: Rs 50,700 less"
 
-N046 · So here is the rule. With few deductions, take the new regime. Only with very many deductions, compare it with the old one.
+N046 · So here is the rule. With few deductions, take the new regime. Only when you have large deductions should you compare it with the old regime.
 
 > 1 C: "Few deductions → NEW · very many → compare the OLD"
 
@@ -212,7 +212,7 @@ N048 · Above five crore rupees it is twenty-five per cent in the new regime, an
 
 > 1 C: "Above Rs 5 CRORE: NEW 25 % (was 37) · OLD 37 %"
 
-N049 · And companies? They have no slabs. They pay one flat rate on their profit, the corporate tax.
+N049 · Now step away from individuals for a moment: what about companies? They have no slabs, and they pay one flat rate on their profit, called corporate tax.
 
 > 1 C: "COMPANIES: flat rate = CORPORATE TAX"
 
@@ -242,7 +242,7 @@ N055 · Thirty-five per cent.
 
 ## Bhainsa, Suddavagu Commercial Bank
 
-N056 · Now some practice. In Bhainsa, Nikitha of Suddavagu Commercial Bank calculates the tax for four people in the queue. All of them are in the new regime.
+N056 · Now some practice. In Bhainsa, Nikitha of Suddavagu Commercial Bank has four tax questions waiting at her counter, all under the new regime.
 
 > 1 C: "Case: Suddavagu Commercial Bank, Bhainsa · Nikitha (new regime)"
 

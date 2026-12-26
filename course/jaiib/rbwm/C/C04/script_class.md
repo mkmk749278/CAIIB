@@ -1,6 +1,6 @@
 # C04 · "The man with the umbrella stand" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Who sells: own staff, dedicated marketing managers, direct selling agents, business correspondents and facilitators, tie-ups; responsibility, risks; whole plan of C04
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C3.1 to C3.5 (delivery models).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Vikram (direct selling agent). Case: Yerrakalva Commercial Bank, Tiruvuru: Lasya, Mr Andrade.
@@ -218,7 +218,7 @@ N049 · What is the advantage? It costs less to win each customer. And the loan 
 
 > 1 C: "Lower cost per customer · faster loans"
 
-N050 · The bank may be called the preferred financier, and it may keep a counter in the showroom. It may also lend the dealer money for the cars that he has not sold yet. All of this is allowed.
+N050 · The bank may be called the preferred financier, and it may keep a counter in the showroom. It may also lend the dealer money to stock the cars that he has not sold yet. All of this is allowed.
 
 > 1 C: "Preferred financier, counter in the showroom: valid"
 
@@ -230,7 +230,7 @@ N052 · And it may never give a loan only because the college has a good name. I
 
 > 1 C: "Approving every student without appraisal: WRONG"
 
-N053 · A college says, we are in partnership, so please approve all our students without looking. What does the bank do?
+N053 · A college says, we are in partnership, so please approve all our students without checking their files. Can the bank agree?
 
 > 1 C: ""Approve all our students" → ?" · H: 6 s
 
@@ -268,7 +268,7 @@ N061 · No. Only the bank approves loans.
 
 > 1 C: "No"
 
-N062 · And Mr Andrade, the manager, says, if an agent cheats a customer, the customer must sue the agent. Is he right?
+N062 · And Mr Andrade, the manager, says that if an agent cheats a customer, the customer must chase the agent and not the bank. Is he right?
 
 > 1 C: "Q4. Agent cheats a customer → who pays?" · H: 6 s
 

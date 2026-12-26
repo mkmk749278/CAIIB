@@ -1,6 +1,6 @@
 # C05 · "Twenty years, one tailor" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Customer relationship management: what it is, three layers, single view, life cycle, cross-selling and up-selling, lifetime value, net promoter score; first part of the plan of C05
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 9 / 8.5 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C4.1, C4.2, C4.6, C4.7 (customer relationship management).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basheer Ahmed (tailor for suits, for thirty years). Case: Tandava Commercial Bank, Tuni: Keerthana, Mr Dsilva.
@@ -28,7 +28,7 @@ N004 · It is called customer relationship management, C-R-M.
 
 > 1 C: "CUSTOMER RELATIONSHIP MANAGEMENT (CRM)"
 
-N005 · Many people think that C-R-M is a computer programme. It is not. The programme is only the paper of the notebook.
+N005 · Many people think that C-R-M is just a software programme. It is not. The software is only the paper of the notebook.
 
 > 1 C: "NOT just software"
 
@@ -92,7 +92,7 @@ N019 · One part of it focuses on campaigns and promotions, for example sending 
 
 > 1 C: "MARKETING CRM (inside it): targeted e-mails, pre-approved loan offers"
 
-N020 · The second layer thinks. It searches the data, and asks who will soon need a loan, and who may leave us. That is analytical C-R-M.
+N020 · The second layer thinks. It searches the data, a process called data mining, and asks who will soon need a loan, and who may leave us. That is analytical C-R-M.
 
 > 1 C: "2. ANALYTICAL CRM: DATA MINING, predicts needs, who may leave"
 
@@ -214,7 +214,7 @@ N048 · Seven and eight are the passives. They are satisfied, but they say nothi
 
 > 1 C: "7, 8: PASSIVES"
 
-N049 · And from zero to six, they are the detractors. They speak badly of us.
+N049 · And those who give zero to six are the detractors, unhappy customers who may speak badly of us.
 
 > 1 C: "0 to 6: DETRACTORS"
 
@@ -234,7 +234,7 @@ N053 · The score can lie anywhere between minus a hundred and plus a hundred.
 
 > 1 C: "Range: −100 to +100"
 
-N054 · And one more difference. Satisfaction can come from one good visit. Loyalty needs many of them.
+N054 · Before we practise, remember one more exam difference: satisfaction can come from a single good visit, whereas loyalty is built over many good visits.
 
 > 1 C: "SATISFACTION: one visit · LOYALTY: many"
 
@@ -260,7 +260,7 @@ N059 · Cross-selling, and at the right moment.
 
 > 1 C: "Event-based cross-selling"
 
-N060 · Mr Dsilva, the manager, says, we have bought the programme, so now we have C-R-M. Is he right?
+N060 · Mr Dsilva, the manager, says, we have bought the software, so now we have C-R-M. Is he right?
 
 > 1 C: "Q3. "We bought the program, so we have CRM" → ?" · H: 7 s
 

@@ -176,7 +176,7 @@ N039 · One branch of the bank instructs another branch of the same bank to pay 
 
 > 1 C: "One office of a bank orders ANOTHER OFFICE of the SAME bank to pay"
 
-N040 · It cannot bounce, because it has been paid before.
+N040 · A demand draft cannot bounce, because the money is paid to the bank in advance.
 
 > 1 C: "Prepaid: cannot bounce for lack of funds"
 
@@ -226,11 +226,11 @@ N051 · The paper.
 
 ## Birthdays
 
-N052 · Exam questions like to match roads and years. Four are enough.
+N052 · Exam questions often ask you to match payment systems with their launch years, and remembering four is enough.
 
 > 1 C: "Match: system and year"
 
-N053 · The cheque picture, two thousand eight. Mobile banking, the same year in October.
+N053 · Cheque truncation started in two thousand eight, and mobile banking began in October of the same year.
 
 > 1 C: "CTS: 2008 · MOBILE BANKING rules: October 2008"
 
@@ -264,7 +264,7 @@ N060 · What disappears after your report is our loss.
 
 > 1 C: "After reporting: the bank"
 
-N061 · And if it was neither of us, but somewhere on the road, then you have three working days. If you tell us in that time, you bear nothing.
+N061 · And if the fault was neither yours nor the bank's, a breach somewhere on the road, you have three working days to report it and bear nothing.
 
 > 1 C: "3. THIRD PARTY's fault: reported within 3 WORKING DAYS → ZERO"
 

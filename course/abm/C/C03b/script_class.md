@@ -1,6 +1,6 @@
 # C03b · "When the Reserve Bank Says Stop: Exposure Limits and Loans a Bank May Not Give" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C03b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C03b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 7.5 / 8 / 9.5 / 8.5, mended, heard again
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.5 (exposure limits and bans). Facts with opened sources: `gemini_ABM_SCRIPT_C03b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -49,7 +49,7 @@ N009 · Why exclude Tier Two? Because Tier One is the bank's permanent, loss-abs
 
 > 1 B: "Tier 1 = permanent cushion · Tier 2 = ignored"
 
-N009a · As a quick anchor, RBI requires a bank to hold at least seven per cent Tier One capital against risk weighted assets, including five and a half per cent common equity, within a nine per cent total capital floor plus the capital buffer.
+N009a · A little background first, and you need no sum with it today. Against its loans, weighted by how risky they are, a bank must hold capital of at least nine per cent, plus a buffer. Seven of those nine must be Tier One, and five and a half of the seven must be common equity, which is mainly the bank's plain shares and reserves.
 
 > 1 C: "Minimum: CET1 5.5 % · Tier 1 7 % · total 9 % of RWA · capital conservation buffer extra"
 
@@ -145,7 +145,7 @@ N030a · What if the borrower is itself a finance company, an NBFC? For one NBFC
 
 > 1 C: "Single NBFC: 20 % of Tier 1 (old 15 %) · Group with NBFCs: 25 % of Tier 1"
 
-N030b · But an NBFC that lends mostly against gold jewellery is kept much lower. Seven and a half per cent, and now careful, of the total capital, Tier One plus Tier Two. If it passes the extra money on to infrastructure, five per cent more, so twelve and a half.
+N030b · But an NBFC that lends mostly against gold jewellery is kept much lower. Seven and a half per cent, and now careful, of the total capital, Tier One plus Tier Two. If that gold-loan NBFC lends the extra money onward to infrastructure, the ceiling rises by five per cent to twelve and a half per cent.
 
 > 1 C: "Gold-loan NBFC (gold loans ≥ 50 % of assets): 7.5 % of Tier 1 + Tier 2 · up to 12.5 % if on-lent to infrastructure"
 
@@ -161,11 +161,11 @@ N030e · Past papers also speak of a specified borrower. That was a very big bor
 
 > 1 C: "Specified borrower (old rule): bank limits above ₹10,000 crore · deleted from Jan 2026 → Board policy"
 
-N030f · Alongside these big borrower ceilings, one everyday cap appears on every retail loan paper: loan to value, or LTV, such as lending forty lakh against a fifty lakh house. The LTV is eighty per cent. For home loans up to thirty lakh, RBI allows ninety per cent. Up to seventy-five lakh, eighty. Above that, seventy-five.
+N030f · Alongside these big borrower ceilings, one everyday cap appears on every retail loan paper: loan to value, or LTV, such as lending forty lakh against a fifty lakh house. The LTV is eighty per cent. For home loans, RBI allows ninety per cent LTV up to thirty lakh, eighty per cent up to seventy-five lakh, and seventy-five per cent above seventy-five lakh.
 
 > 1 C: "LTV = loan ÷ value · Home loan ≤ ₹30 lakh: 90 % · ₹30–75 lakh: 80 % · above ₹75 lakh: 75 %"
 
-N030g · For a gold loan, the ceiling also changes with the loan amount. Up to two and a half lakh, eighty-five per cent. Up to five lakh, eighty. Above five lakh, seventy-five.
+N030g · For a gold loan too, the ceiling steps down with the loan amount: eighty-five per cent up to two and a half lakh, eighty per cent up to five lakh, and seventy-five per cent above five lakh.
 
 > 1 C: "Gold loan (consumption): ≤ ₹2.5 lakh 85 % · ≤ ₹5 lakh 80 % · above ₹5 lakh 75 %"
 
@@ -255,7 +255,7 @@ N042f · Partly paid shares, or shares that are still locked in, the bank does n
 
 
 
-N042g · Now try one retail securities sum yourself, and pause if you need a moment: Tejal's uncle's cousin brings listed shares worth eight lakh and mutual funds worth four lakh, so what is the most he can borrow?
+N042g · Now try one retail securities sum yourself: Tejal's uncle's cousin brings listed shares worth eight lakh and ordinary mutual funds worth four lakh, so what is the most he can borrow?
 
 > 1 C: "Shares ₹8 lakh · mutual funds (not debt) ₹4 lakh → ?" · H: 18 s
 
@@ -311,7 +311,7 @@ N053 · For instance, a director may take a personal loan against their own fixe
 
 > 1 B: "Safe exceptions: own FD/G-Sec loan · NFB with 100% cash collateral"
 
-N054 · One quick check before we move on: suppose a bank director already had a housing loan from the bank two years before joining the board. Can the bank let that old loan run to maturity, or can it enhance the limit today?
+N054 · The next rule has not come yet, so use your common sense: suppose a bank director already had a housing loan from the bank two years before joining the board. Can the bank let that old loan run to maturity, or can it enhance the limit today?
 
 > 1 C: "the question stays on the board" · H: 8 s
 
