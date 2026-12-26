@@ -1,6 +1,6 @@
-# D23b · "For Ever?" · CLASS EDITION (r1, with cue sheet)
+# D23b · "For Ever?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 8 / 9 · Gemini 3 r4: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: D22.1 to D22.4 — directors: age, appointment, annual general meeting, rotation, candidature.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Mrs. Fernandes (she); Tengina Foods Ltd; see `story_D.md` and `D_status.md`.
@@ -33,7 +33,7 @@ N005 · Those whose names are in the articles.
 N006 · And if there are no names in there? Then it's the people who signed a certain paper on the day of the birth. Which paper?
 > 2 C: "no names there → ?" · H: 4 s
 
-N007 · Then those who signed the memorandum.
+N007 · The memorandum. So whoever signed the memorandum is a director at first.
 > 2 C: "the SUBSCRIBERS to the memorandum"
 
 N008 · And after that, who normally chooses them, the board or the members?
@@ -75,7 +75,7 @@ N020 · And one that doesn't work there daily, in a listed company, may sit ther
 N022 · Once more. Seventy-five and seventy. Which one's for the whole-time director, and which for the non-executive one?
 > 3 C: "75 = ? · 70 = ?" · H: 4 s
 
-N023 · Seventy for the whole-time one, seventy-five for the non-executive one in a listed company.
+N023 · Seventy for the whole-time director, seventy-five for the non-executive director in a listed company.
 > 3 C: "70 WHOLE-TIME · 75 NON-EXECUTIVE in a listed company"
 
 
@@ -150,7 +150,7 @@ N046 · Four routine items are always on the table as ordinary business: the acc
 
 ## Who stands up?
 
-N047 · Now the sum. In a public company, at least two thirds of the directors must be liable to retire by rotation. Before that you take away the independent ones.
+N047 · Now the sum. In a public company, at least two thirds of the directors must be liable to retire by rotation. Before you count, you take away the independent ones.
 > 5 C: "PUBLIC: at least 2/3 of directors ( without INDEPENDENT ones ) go by ROTATION"
 
 N048 · Twelve directors, three of them independent. How many are left? Of them two thirds?
@@ -195,7 +195,7 @@ N060 · But not if they'd voted against him, or he doesn't want to, or isn't all
 
 ## Somebody from outside
 
-N061 · Mr. Pinto stands up. I'd like to be a director, too. He isn't one of those who are retiring. How many days before the meeting does he have to say it in writing? Fourteen.
+N061 · Now somebody new. Mr. Pinto stands up and says, I'd like to be a director, too. He isn't one of those who are retiring. How many days before the meeting does he have to say it in writing? Fourteen.
 > 6 C: "14 DAYS ( section 160 )"
 
 N063 · And he must put down a deposit with it, so that not everybody stands just for fun. Ten thousand rupees, or a lakh?
@@ -267,7 +267,7 @@ N083 · Six short ones. One. The first yearly meeting within?
 N084 · Nine months.
 > 8 C: "9 MONTHS"
 
-N085 · Two. The least age for a managing director?
+N085 · Two. How old must a managing director be at least?
 > 8 C: "Q2. = ?" · H: 4 s
 
 N086 · Twenty-one.
@@ -303,7 +303,7 @@ N094 · Fifteen months.
 N095 · So one day I'll have to stand up, too, says Raghu. And they'll choose you again, says Nagaveni. If you're good. Tell me who chooses, the ages, the three times for the meeting, and the sum with the thirds.
 > 9 C: "CHOSEN by? · AGE 21 / 70 / 75? · 6 / 9 / 15 MONTHS? · 2/3 then 1/3?" · H: 22 s
 
-N096 · The members choose. Twenty-one to seventy for whoever runs it, seventy-five for the others in a listed one. Six months, the first time nine, and never more than fifteen. Two thirds take turns, and of them a third goes.
+N096 · The members choose. Twenty-one to seventy for whoever runs it, seventy-five for the non-executive ones in a listed company. Six months, the first time nine, and never more than fifteen. Two thirds take turns, and of them a third goes.
 > 9 M: "CHOSEN: first = articles, else subscribers · later members ( 152 ) · DIN, consent in 30 days | AGE: ordinary none ( 18 to contract ) · MD 21 to 70 · listed non-executive 75 · more: special resolution | MEETING ( 96 ): 6 months · first 9 · gap 15 · 21 days' notice · quorum 5 / 15 / 30, private 2 | ROTATION: 2/3 of non-independent · 1/3 of them each year, longest first · not filled twice = re-appointed | CANDIDATE ( 160 ): 14 days, ₹1 lakh, back above 25 %"
 
 N097 · When does your own bank have its yearly meeting? Count, is it inside the six months?

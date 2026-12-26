@@ -1,6 +1,6 @@
-# D08 · "Sixteen, and She Buys for You" · CLASS EDITION (r1, with cue sheet)
+# D08 · "Sixteen, and She Buys for You" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 8 / 9 / 9 · Gemini 3 r4: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D6.1 to D6.5 — agency: agent and principal, creation, authority, sub-agents, kinds of agents.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Kavya, 16 (she); see `story_D.md` and `D_status.md`.
@@ -18,7 +18,7 @@ N001 · Sixty sacks, at nine thousand, and you'll throw in the rope. Kavya's six
 N002 · Then he looks at her. Wait. How old are you?
 > 1 S: a girl in a copra market shaking hands with an astonished trader
 
-N003 · Is he now stuck with a contract that isn't one? With a girl from whom he can't demand anything? He'd be, if she'd bought it for herself. But she's bought it for Nagaveni.
+N003 · Is he now stuck with a contract that isn't one? With a girl from whom he can't demand anything? He would be, if she'd bought the sacks for herself. But she's bought it for Nagaveni.
 > 1 C: "KAVYA, 16, buys 60 sacks × ₹9,000 for NAGAVENI → is NAGAVENI bound?"
 
 N004 · And there lies the whole trick of today. Somebody goes, somebody speaks, and it's another person who's bound. Your bank does this for its customers every day.
@@ -93,7 +93,7 @@ N024 · Only the first.
 
 ## Four doors
 
-N025 · And how does it begin? Through the first door, express. You simply say it, or you write it down in a power of attorney. In the bank there's the mandate, too.
+N025 · And how does it begin? Through the first door, express. You simply say it, or you write it down in a power of attorney. At the bank there's the mandate, too, a letter in which the customer lets somebody else run his account.
 > 4 C: "1. EXPRESS: spoken or written · POWER OF ATTORNEY · MANDATE"
 
 N027 · Through the second, implied, nobody says anything. For years Raghu's been fetching goods from the shop on Nagaveni's account, and she's always paid.
@@ -123,7 +123,7 @@ N034 · And she has to know everything that matters. If he hides the mould from 
 N035 · Then it's worth nothing.
 > 4 C: "✗ needs FULL KNOWLEDGE ( section 198 )"
 
-N036 · And it can't take anything away from another person who's already got a right.
+N036 · And her yes can't take away a right that another person has got in the meantime.
 > 4 C: "✗ can't injure a THIRD person's right ( section 200 )"
 
 N037 · Power of attorney. She kept silent. She said yes afterwards. Which doors?
@@ -195,7 +195,7 @@ N056 · No. He's Nagaveni's own agent now. That's a substituted agent.
 N057 · Under the agent, or directly under the principal? Which one's which?
 > 6 C: "SUB-AGENT = under ? · SUBSTITUTED = under ?" · H: 5 s
 
-N058 · The sub-agent's under the agent. The substituted one's under the principal.
+N058 · The sub-agent works under the agent. The substituted agent works directly under the principal.
 > 6 C: "under the AGENT · under the PRINCIPAL"
 
 
@@ -228,7 +228,7 @@ N066 · And the man with the hammer?
 N067 · The auctioneer. When the hammer falls, it's sold.
 > 7 C: "AUCTIONEER · sale complete at the fall of the HAMMER"
 
-N068 · And one who says, I'm the agent of so-and-so, and he's no such thing? Is he a sub-agent, or a pretended agent?
+N068 · And what about one who says, I'm the agent of so-and-so, and nobody has ever asked him to? Is he a sub-agent, or a pretended agent?
 > 7 C: "says he's an agent, but isn't = ?" · H: 4 s
 
 N069 · A pretended agent.
@@ -315,7 +315,7 @@ N092 · With the principal.
 N093 · How old are you? asks the trader. Kavya puts Nagaveni's letter on the scales. And he reads it, and laughs, and has the sacks loaded. Tell me why he's safe, and then the four doors, and the two kinds of helpers.
 > 10 C: "why SAFE? · 4 WAYS it starts? · SUB-AGENT / SUBSTITUTED?" · H: 22 s
 
-N094 · He's safe because the principal's grown up. Said, shown, kept silent, or accepted later. The sub-agent works for the agent, the substituted one for the principal.
+N094 · He's safe because the principal's grown up. The four doors, she said it, she showed it, she kept silent, or she accepted it later. The sub-agent works for the agent, the substituted one for the principal.
 > 10 M: "AGENCY ( 182 ): 3 parties, 2 contracts · PRINCIPAL major, sound ( 183 ) · AGENT anyone ( 184 ) · no consideration ( 185 ) | STARTS: express · implied · estoppel · ratification ( whole, full facts, from the act ) | REACH: necessary acts ( 188 ) · emergency ( 189 ) · his notice is yours ( 229 ) | DELEGATE: ✗ unless custom, nature · sub-agent under agent ( 191 ) · substituted under principal ( 194 ) | KINDS: special · general · factor · broker · auctioneer · pretended"
 
 N095 · Who's fetched something for you this week, on your bill? Which of the four doors was that?

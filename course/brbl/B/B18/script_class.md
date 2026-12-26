@@ -1,6 +1,6 @@
 # B18 · "Which Loan Does This Money Go To? Appropriation and Assignment" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8/7; r2 Gemini 4 9/8.5/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r2: 9 / 8.5 / 9 / 9 · Gemini 3 r6: 8 / 8 / 9 / 9; their points mended
 - Syllabus: B6.1, B6.2 — Appropriation of payments; assignment of actionable claims.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), Lobo (net mender, he); see `story_B.md`. Case: Shiroor Toll Bank, Shiroor (Kusuma, Rafiq).
@@ -17,7 +17,7 @@ N001 · On the counter lie forty thousand rupees, and they still smell a little 
 N002 · She has three loans. One of them is very old, so old that no court would help us with it any more.
 > 1 C: "Jacinta's 3 loans: SCOOTER ₹40,000 due · BOXES ₹90,000 due · OLD LOAN ₹25,000, TIME-BARRED"
 
-N003 · Nineteen old questions ask just this. A customer pays, and says nothing about it. Which loan does the money go to? It's a queue with three people. The first who opens his mouth decides.
+N003 · Nineteen questions from old papers ask just this. A customer pays, and says nothing about it. Which loan does the money go to? It's a queue with three people. The first who opens his mouth decides.
 > 1 C: "APPROPRIATION OF PAYMENTS · Indian Contract Act, ss. 59, 60, 61 · strict ORDER"
 
 
@@ -44,7 +44,7 @@ N009 · But don't be too quick with it. The amount must really point at one loan
 
 ## Then the bank
 
-N010 · If the customer says nothing, and nothing gives a hint, then it's the turn of the bank. It may choose any debt that is lawful and due.
+N010 · If the customer says nothing, and nothing gives a hint, then it's the turn of the bank. That's section sixty of the Contract Act. It may choose any debt that is lawful and due.
 > 3 C: "2nd, s. 60: debtor silent → the CREDITOR chooses · any LAWFUL debt actually DUE"
 
 N011 · And the old one too, the time-barred one?
@@ -83,7 +83,7 @@ N020 · Third case. The customer says nothing, the bank says nothing either. Nei
 N021 · In England there was a case about it, more than two hundred years ago, a man called Clayton. Since then every banker says, Clayton's rule.
 > 4 C: "CLAYTON'S CASE (1816): first in, first out"
 
-N022 · Where does one need that every day? In a cash credit account. In the morning a sum goes out, at noon one comes in, and so on for years.
+N022 · Where does a branch need this rule every day? In a cash credit account. In the morning a sum goes out, at noon one comes in, and so on for years.
 > 4 C: "RUNNING ACCOUNT: cash credit, overdraft · first credit pays the EARLIEST debit"
 
 N023 · Let's work one out. On Monday ten thousand goes out. On Tuesday twenty thousand. On Wednesday eight thousand. On Thursday twenty thousand comes in. What does it pay?
@@ -119,7 +119,7 @@ N031 · Jacinta makes it short. For the boxes, she says. And don't argue in fron
 N032 · Now let us move to the second topic of this class: giving a debt itself as security for a loan. Lobo comes in. A hotel owes him sixty thousand for nets, and he would like a loan. Can he give us this debt as security?
 > 5 C: "Lobo: the hotel owes him ₹60,000 → can this debt be SECURITY?"
 
-N033 · One can't lock it up. It's only a right to demand something. The Transfer of Property Act calls it an actionable claim.
+N033 · You can't lock a debt in the godown. It's only a right to demand something. The Transfer of Property Act calls it an actionable claim.
 > 5 C: "ACTIONABLE CLAIM, s. 3 TRANSFER OF PROPERTY ACT: claim to an UNSECURED debt · or a beneficial interest in movables not in one's possession"
 
 N034 · Take a guess on this exam favourite: if a debt is already secured by a mortgage or a pledge, does it still count as an actionable claim?
@@ -143,7 +143,7 @@ N038 · To transfer such a claim to somebody else is to assign it. Section one h
 N039 · No. In writing, and signed by the one who gives it.
 > 6 C: "WRITTEN instrument SIGNED by the transferor or his agent · ✗ oral"
 
-N040 · Whether the bank pays consideration for the transfer or not does not matter. But one more step is missing. The hotel knows nothing yet. And if it now pays Lobo in good faith?
+N040 · Whether the bank pays something for the transfer or not does not matter. But one more step is missing. The hotel knows nothing yet. And if it now pays Lobo in good faith?
 > 6 C: "Debtor not told, pays the OLD creditor → valid?" · H: 6 s
 
 N041 · Then it has paid, and is free. The bank can't ask the hotel for the money again. So the bank writes to the hotel at once.
@@ -167,7 +167,7 @@ N046 · But it gets nothing better than what Lobo had. The hotel says, ten thous
 N047 · Fifty thousand.
 > 6 B: "60,000 − 10,000 = ₹50,000"
 
-N048 · With a cheque it would have been different. A holder in due course gets it clean. Whoever takes an assigned claim takes it subject to all existing defects and claims.
+N048 · With a cheque it would have been different. Who takes a cheque in good faith, as a holder in due course, doesn't care about the old quarrels. Whoever takes an assigned claim takes it subject to all existing defects and claims.
 > 6 C: "s. 132: subject to all LIABILITIES and EQUITIES at the date of transfer · contrast HOLDER IN DUE COURSE"
 
 
@@ -179,11 +179,11 @@ N049 · Life insurance too is given as security. But not by section one hundred 
 N050 · Section thirty-eight. And marine and fire insurance policies are also outside section one hundred thirty.
 > 7 C: "INSURANCE ACT, 1938, s. 38 · s. 130 does not apply to MARINE and FIRE policies"
 
-N051 · Before we finish insurance policies, there is one special policy the exam asks about: a firm insures the life of its most important person, because without them the business suffers. The keyman policy. Who's the key man?
-> 7 C: "KEYMAN POLICY → who is the KEY MAN?" · H: 6 s
+N051 · Before we finish with insurance, there's one special policy that the exam asks about. A firm insures the life of one important person, because without them the business suffers. It's called the keyman policy. Who gets the money if he dies, the firm or his family?
+> 7 C: "KEYMAN POLICY → money goes to the FIRM / the FAMILY?" · H: 5 s
 
-N052 · An employee, or somebody who is otherwise tied to the business. The firm pays, and the firm gets the money.
-> 7 C: "Life of an EMPLOYEE or a person CONNECTED WITH THE BUSINESS"
+N052 · The firm. It pays, so it gets the money. And the key man may be an employee, or somebody who is otherwise tied to the business.
+> 7 C: "the FIRM · life of an EMPLOYEE or a person CONNECTED WITH THE BUSINESS"
 
 N053 · And tax? Usually money from a life insurance policy is free of tax. Here?
 > 7 C: "Keyman payout tax-free?" · H: 5 s
@@ -273,7 +273,7 @@ N078 · The Insurance Act, section thirty-eight.
 ## Three in a queue
 
 N079 · Look out of the window for a minute. The three in the queue, and then the two things that make an assignment safe.
-> 10 C: "Queue of 3 · assignment: 2 things" · H: 12 s
+> 10 C: "Queue of 3 · assignment: 2 things" · H: 16 s
 
 N080 · Debtor, creditor, calendar. A signed paper, and a letter to the one who must pay.
 > 10 M: "s. 59 debtor, express or implied (exact amount) | s. 60 creditor, even time-barred | s. 61 time order, Clayton; same date: proportionate | actionable claim s. 3: unsecured; FDR, book debts ≠ goods | s. 130 written, signed; notice binds the debtor; own name; s. 132 equities | life policy: Insurance Act s. 38; keyman, taxable"

@@ -1,6 +1,6 @@
-# D12 · "Every Drawer Open, and Six Doors Out" · CLASS EDITION (r1, with cue sheet)
+# D12 · "Every Drawer Open, and Six Doors Out" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r3: 9 / 9 / 9 / 9 · Gemini 3 r5: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D3.7, D3.8 — due diligence; exit strategies.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); Charulata, investor (she); see `story_D.md` and `D_status.md`.
@@ -54,7 +54,7 @@ N011 · The auditor looks back. Were the books kept by the rules? The investor l
 N012 · The first of the three opens the accounts. She doesn't ask how much you've earned. She asks, will you earn it again? Take a firm that shows twenty-five crore of yearly earnings. Three crore of it came from selling a piece of land. Does that come again next year?
 > 3 C: "FINANCIAL: QUALITY OF EARNINGS · profit ₹25 crore, of it ₹3 crore from selling LAND → comes again?" · H: 5 s
 
-N013 · No. It has only one such piece. So she strikes it out. They'd agreed on eight times the yearly earnings. What was the price before, and what is it now?
+N013 · No. A piece of land is sold only once. So she strikes it out. They'd agreed on eight times the yearly earnings. What was the price before, and what is it now?
 > 3 B: "25 × 8 = ? · (25 − 3) × 8 = ?" · H: 15 s
 
 N014 · Two hundred before, a hundred seventy-six now. Three crore less in the books, and twenty-four crore less in the price.
@@ -117,7 +117,7 @@ N031 · The promise, with money locked away. If nothing happens, he gets it back
 
 ## Why she thinks of the end already
 
-N032 · On the third day Charulata comes herself, and asks Yazhini something odd. How do I get rid of you again?
+N032 · On the third day Charulata comes herself, and asks Yazhini something odd. She hasn't even paid in, and she says, how do I get rid of you again?
 > 5 C: "EXIT: how does the investor get out?"
 
 N033 · She means it seriously. Her fund has an end, after eight or ten years. By then the pension funds want cash and not shares. So she plans the way out before she goes in. An exit strategy, in the exam's words: the last step, in which the investor turns his stake into money.
@@ -177,7 +177,7 @@ N048 · And here's a trap that's only for India. Suppose the investor sits in Si
 N049 · No. For foreign investors, FEMA says: no assured return. He may get the fair value on that day at most. Otherwise it'd be a loan dressed up as a share.
 > 7 C: "FEMA: ✗ ASSURED RETURN · exit price ≤ FAIR MARKET VALUE on that day"
 
-N050 · The third side door is only ajar. It's called dividend recapitalisation. The firm takes a loan and pays it out to its owners as a large dividend. The investor has cash, and still has all her shares. Is she out?
+N050 · The third side door opens only halfway. It's called dividend recapitalisation. The firm takes a loan and pays it out to its owners as a large dividend. The investor has cash, and still has all her shares. Is she out?
 > 7 C: "DOOR 5: DIVIDEND RECAPITALISATION: new debt → special dividend → is she OUT?" · H: 5 s
 
 N051 · No. Only a part of the money is out. And the firm now has the debt.
@@ -190,7 +190,7 @@ N053 · Sometimes a large company comes at this door and says, I don't want your
 > 7 C: "buys the firm for its PEOPLE = ACQUI-HIRE ( acquire + hire )"
 
 N054 · Six doors. Say them.
-> 7 C: "6 DOORS = ?" · H: 12 s
+> 7 C: "6 DOORS = ?" · H: 17 s
 
 N055 · The exchange, the large firm, the other fund. Back home, the dividend, and the end.
 > 7 C: "1 IPO · 2 STRATEGIC SALE · 3 SECONDARY BUYOUT · 4 BUYBACK, PUT · 5 DIVIDEND RECAP ( partial ) · 6 LIQUIDATION"
@@ -229,9 +229,9 @@ N064 · A hundred thirty crore, instead of a hundred fifty.
 > 9 B: "₹130 crore"
 
 N065 · Two. How much less do the owners get altogether?
-> 9 B: "Q2. 20 + 3 = ?" · H: 9 s
+> 9 B: "Q2. 20 + 3 = ?" · H: 12 s
 
-N066 · Twenty-three crore less.
+N066 · Two crore less a year, times ten, is twenty. And the old G-S-T on top. Twenty-three crore less.
 > 9 B: "₹23 crore"
 
 N067 · Three. The program for the temperature was written by an outsider, without a signature. What's the right answer?
@@ -249,7 +249,7 @@ N070 · Not allowed. Fair value at most.
 N071 · Five. Years later, twenty-five crore a year, ten times, forty crore of net debt. The fund had put in seventy. How many times its money?
 > 9 B: "Q5. 25 × 10 − 40 = ? · ÷ 70 = ?" · H: 17 s
 
-N072 · Two hundred ten crore, three times.
+N072 · Two hundred fifty, less forty of debt, two hundred ten crore. By seventy, that's three times.
 > 9 B: "210 ÷ 70 = 3.00 ×"
 
 
@@ -273,7 +273,7 @@ N077 · Three. How long are shares locked after a listing, for those who aren't 
 N078 · Six months.
 > 10 C: "6 MONTHS"
 
-N079 · Four. A house sells to its own new fund, which door is that?
+N079 · Four. An investment house sells the firm to its own new fund, which door is that?
 > 10 C: "Q4. = ?" · H: 5 s
 
 N080 · That is still the third door, a secondary sale from one fund to another.

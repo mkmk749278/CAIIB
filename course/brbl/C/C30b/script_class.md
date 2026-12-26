@@ -1,6 +1,6 @@
-# C30b · "Why Did You Keep a Part of My Interest?" · CLASS EDITION (r1, with cue sheet)
+# C30b · "Why Did You Keep a Part of My Interest?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 8 / 9 / 8.5 · Gemini 5 r3: 8 / 8 / 9 / 9 · Gemini 3 r5: 8 / 8 / 9 / 9; their points mended
 - Syllabus: C21.1 — Income-tax Act, 2025: tax deducted at source, TAN, declarations, advance and self-assessment tax, bank deductions, attachment notice, appeals.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri (she); Imran (he); Rukmini (she); Govindappa (he); Shivappa and the attachment notice for Krishna Rice Mills (he); see `story_C.md` and `C_status.md`.
@@ -42,7 +42,7 @@ N008 · Rukmini is forty-four, with sixty-two thousand. Govindappa is sixty-thre
 N009 · Only from Rukmini. And how much? Ten per cent of the entire interest, not just the part above the limit.
 > 2 C: "RUKMINI · 10% · ₹6,200"
 
-N010 · If somebody doesn't give us a tax number, the PAN, it's double, twenty per cent. Rukmini's envelope said that. What would it have been then on her sixty-two thousand?
+N010 · If somebody doesn't give us a tax number, the PAN, it's double, twenty per cent. That was the letter in Rukmini's envelope. What would it have been then on her sixty-two thousand?
 > 2 C: "no PAN → 20% × 62,000 = ?" · H: 7 s
 
 N011 · Twelve thousand four hundred.
@@ -72,13 +72,13 @@ N016 · The one that's running. It can only stop what hasn't been deducted yet.
 N017 · Whoever deducts tax needs a number of his own for it. Not the PAN, everybody has that. This one's called TAN. Tax Deduction and Collection Account Number. Ten characters, made up of letters and numbers.
 > 4 C: "TAN = TAX DEDUCTION AND COLLECTION ACCOUNT NUMBER · 10 characters · s. 397 ( old s. 203A )"
 
-N018 · Shivappa pays his accountant, and has to deduct. Which number must he have for that, PAN or TAN?
+N018 · Shivappa pays his accountant, and has to deduct. He writes his PAN into the form, because he knows it by heart. Is that enough?
 > 4 C: "Deducts TDS → needs PAN / TAN?" · H: 4 s
 
-N019 · TAN. Without it, ten thousand rupees penalty.
+N019 · No. It has to be his TAN. Without it, ten thousand rupees penalty.
 > 4 C: "TAN · penalty ₹10,000"
 
-N020 · In the exam, they asked which form you use to apply for a TAN. The old one was forty-nine B. Now it's one hundred thirty-four for Government offices, and one hundred thirty-five for all others. Which one does Shivappa take?
+N020 · In the exam, they asked which form you use to apply for a TAN. The old one was forty-nine B. Now it's one hundred thirty-four for Government offices, and one hundred thirty-five for all others. Shivappa has a rice mill. Which one does he take?
 > 4 C: "Application: old FORM 49B → FORM 134 ( GOVERNMENT ) · FORM 135 ( others ) · Shivappa → ?" · H: 5 s
 
 N021 · One hundred thirty-five.
@@ -120,16 +120,16 @@ N030 · Two crore twenty-five lakh. Not on top of the forty-five, but with them.
 N031 · In the end, the firm earns more than it thought, and the tax is three crore sixty lakh. Three crore are paid in advance. The rest it pays itself, before it files the return. Self-assessment tax. How much?
 > 6 C: "SELF-ASSESSMENT TAX, s. 266: 3.60 − 3.00 = ?" · H: 6 s
 
-N032 · Sixty lakh. And with this, nobody waits for a letter from the office.
+N032 · Sixty lakh. And for this, nobody waits for a letter from the tax office.
 > 6 B: "₹60 lakh · before filing the return"
 
 
 ## What the bank itself may do
 
-N033 · The bank's a taxpayer too. Two points where a bank is treated differently. It may take something off its profit for loans that will probably go bad. Eight and a half per cent of its income, and ten per cent of what its rural branches have lent. For a foreign bank or a finance company, only five per cent of the income.
+N033 · Now the bank itself, for it's a taxpayer too. At two points it's treated differently. First, it may take something off its profit for loans that will probably go bad. Eight and a half per cent of its income, and ten per cent of what its rural branches have lent. For a foreign bank or a finance company, only five per cent of the income.
 > 7 C: "PROVISION for bad debts, s. 31: Indian bank 8.5% of income + 10% of RURAL advances · foreign bank, NBFC: 5%"
 
-N034 · And interest on a bad loan. Krishna Rice Mills owes us interest that we'll perhaps never see. Do we pay tax on it already?
+N034 · Second, the interest on a bad loan. Krishna Rice Mills owes us interest that we'll perhaps never see. Do we pay tax on it already?
 > 7 C: "INTEREST on an N-P-A → taxed at once?" · H: 6 s
 
 N035 · No. Only when it really comes in, or when we've written it into our profit. Whichever is first.
@@ -138,10 +138,10 @@ N035 · No. Only when it really comes in, or when we've written it into our prof
 N036 · Now, two income tax rules that affect our customers. A shop with a turnover of over one crore needs a tax audit, where an accountant checks the books. If almost all transactions are non-cash, a tax audit is needed only above ten crore. For a doctor or a lawyer, a tax audit applies from fifty lakh.
 > 7 C: "TAX AUDIT, s. 63: turnover > ₹1 CRORE · > ₹10 crore if cash ≤ 5% · PROFESSION > ₹50 LAKH"
 
-N037 · And nobody may borrow twenty thousand rupees or more in cash. Shivappa's uncle gave sixty thousand, in notes. Was that allowed?
+N037 · And now cash. Shivappa's uncle lent him sixty thousand, in notes. Was that allowed?
 > 7 C: "LOAN or DEPOSIT in CASH ≥ ₹20,000: ✗ s. 185 ( old s. 269SS ) · uncle's ₹60,000 → ?" · H: 5 s
 
-N038 · No. It must go through an account. Banks themselves are free of this rule.
+N038 · No. Nobody may borrow twenty thousand rupees or more in cash. It must go through an account. Banks themselves are free of this rule.
 > 7 C: "✗ through a BANK ACCOUNT · bank as lender or depositor: exempt"
 
 
@@ -159,7 +159,7 @@ N041 · Yes. What's due now, and what becomes due later. In the exam, the wrong 
 N042 · And if the account belongs to two people? Then it's presumed that each has the same share, until somebody shows something else. And both get a copy.
 > 8 C: "JOINT account: EQUAL shares presumed · copy to all holders"
 
-N043 · And if both papers lie on the desk, the one from the court and the one from the tax office? In the exam, the tax office goes first. And if the bank puts the letter into a drawer and does nothing? Then it's called an assessee in default. Must it pay only a small fine, or the whole tax of the customer?
+N043 · And if both papers lie on the desk, the one from the court and the one from the tax office? In the exam, the tax office goes first. And if the bank puts the letter into a drawer and does nothing? Then it's called an assessee in default. Does it get away with a small fine, or must it pay the tax of the customer itself?
 > 8 C: "TAX notice before GARNISHEE order ( exam answer ) · bank ignores it → ?" · H: 6 s
 
 N044 · As much as it should have handed over. The law treats the bank as if it owed that tax itself.
@@ -258,7 +258,7 @@ N071 · No.
 
 ## Sixty-two thousand, once more
 
-N072 · Rukmini would like to explain it to her nine women. What does the bank take, from how much, and with which paper can you stop it? And what happens if you pay too little during the year?
+N072 · Rukmini would like to explain all this to the nine women in her group. What does the bank take, from how much, and with which paper can you stop it? And what happens if you pay too little during the year?
 > 12 C: "TDS: from ? · rate ? · stopped by ? · rest paid as ?" · H: 26 s
 
 N073 · Above fifty thousand of interest, or above one lakh for people of sixty and more. Ten per cent, twenty without a PAN. Form one hundred twenty-one stops it, if you pay no tax at all. And what's still missing in the end, you pay yourself as self-assessment tax.

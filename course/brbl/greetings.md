@@ -136,3 +136,13 @@
 | D32 | For a year there's been a gap in the road to the… | There's a little sign in there, with dust on it. | Bagepalli hospital ( Naseema ) |
 | D36b | Have you been asked for a bribe? it says on the wall.… | Then answer the past questions, one after the other, and you'll meet all these… | Chintamani silk office ( Mr |
 | D27 | Mr. Gowda has a firm with his two brothers. For thirty years.… | asks Kavya. | Hassan flowers ( a firm of four ) |
+| D01b | The boy lifts a sack of copra as if it was a… | Priyanka reads the six twice. | Gobichettipalayam looms (Anbarasi, Kathir) |
+| D08 | Sixty sacks, at nine thousand, and you'll throw in the rope. Kavya's… | The trader's given me five hundred rupees, for myself. | Hassan coffee (Leela, Imran, Dinesh) |
+| D02b | Forty notes of a hundred, with a rubber band round them. Raghu's… | If there's a loss, I'll stand for it. | Bantwal (Shantala, Lokesh) |
+| D21 | So, says Mr. Pinto, with his feet on Raghu's best chair. Now… | Sadashiva says slowly, then you'll have to ask the whole country. | Sirsi pepper ( Ganapathi ) |
+| D16 | You need somebody who doesn't exist, says Mr. Sadashiva, and rubs his… | How many kinds of this fellow are there, then? | Karwar boats Ltd ( Vimala ) |
+| D23b | For ever? asks Mrs. Fernandes again. She was a headmistress for thirty… | And the next annual general meeting is a whole year away. | Karkala tiles ( 5 questions on the meeting ) |
+| D07 | Two gold bangles lie on the glass of Priyanka's desk. They come… | She isn't even grown up. | Davanagere cotton (Sumithra) |
+| D08b | Five hundred rupees lie on Nagaveni's kitchen table, folded very small. Kavya's… | But he said best. | Shivamogga areca (Geetha, Prakash) |
+| D12 | Nagaveni counts the drawer twice. Five thousand's missing. That was me, says… | That's my cousin's driver, says Chandrappa. | Hubballi printing (Asma, Vinod) |
+| C30b | Rukmini has written it on the back of a bill. Interest on… | What is that extra amount for? | Kakkera Bank (Neelamma, Anwar) |

@@ -1,6 +1,6 @@
-# D02b · "Put It Wherever You Like" · CLASS EDITION (r1, with cue sheet)
+# D02b · "Put It Wherever You Like" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r1: 9 / 9 / 9 / 9 · Gemini 3 r5: 8 / 8 / 9 / 9; their points mended
 - Syllabus: D1.3 — appropriation of payments, novation, quasi-contracts, breach and damages.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -75,7 +75,7 @@ N018 · Now, what if instead of paying off an old loan, both sides want to repla
 N019 · No. That's called novation.
 > 3 C: "✗ NOVATION: the old one ends"
 
-N020 · And if only the bank writes, from today your interest's higher?
+N020 · And if only the bank writes a letter, from today your interest is higher? Does that count?
 > 3 C: "only ONE side changes it → novation?" · H: 4 s
 
 N021 · No. It takes everybody who's in it.
@@ -99,16 +99,16 @@ N026 · The minor.
 
 ## Money that isn't yours
 
-N027 · Now something quite different. On Monday there are fifty thousand rupees in the milkman's account that nobody sent him. The bank was mistaken. He's promised nobody anything. May he keep it?
+N027 · Now to people who owe something, and never promised anything. On Monday there are fifty thousand rupees in the milkman's account that nobody sent him. The bank was mistaken. He's promised nobody anything. May he keep it?
 > 4 C: "bank credits ₹50,000 by MISTAKE → may he keep it?" · H: 4 s
 
 N028 · No. He has to give it back, as if he'd promised to.
 > 4 C: "✗ must RETURN it"
 
-N029 · The law makes a contract here by itself, so that nobody gets rich for nothing. It's called a quasi-contract. Which of the usual parts is missing, the duty or the agreement?
+N029 · The law makes a contract here by itself, so that nobody gets rich for nothing. Contract comes from promise, and here nobody promised. So is it a real contract, or only something like one?
 > 4 C: "QUASI-CONTRACT ( sections 68 to 72 ): obligation from CIRCUMSTANCES · missing = ?" · H: 4 s
 
-N030 · The agreement. The duty is there all the same.
+N030 · Only something like one. It's called a quasi-contract. The agreement is missing, but the duty is there all the same.
 > 4 C: "no AGREEMENT, but a DUTY to pay or return"
 
 N031 · There are a few more of them. Somebody gives rice and medicine to a child whom nobody looks after. Does he get his money from the child in person, or only from what belongs to the child?
@@ -117,7 +117,7 @@ N031 · There are a few more of them. Somebody gives rice and medicine to a chil
 N032 · From what belongs to the child, a field or an account. Never from the child in person.
 > 4 C: "from his PROPERTY, never himself"
 
-N033 · Nagaveni carries her neighbour's sacks indoors out of the rain. He's glad, and uses them. She hadn't meant it as a present. Does he owe her something?
+N033 · Nagaveni carries her neighbour's sacks indoors out of the rain. He's glad that they're dry, and takes them. She hadn't meant it as a present. Does he owe her something?
 > 4 C: "did useful work, NOT as a gift, other ENJOYED it → pays?" · H: 5 s
 
 N034 · Yes. And if she'd said, never mind, neighbour? Then no.
@@ -135,13 +135,13 @@ N037 · The sweets.
 
 ## What does a broken word cost?
 
-N038 · Now to the broken promises. A miller sends a broken shaft to be repaired. The carrier's five days late. The mill stands still. The miller wants five days of profit. But he'd never told the carrier that he's got only this one shaft.
+N038 · Now to the broken promises. A miller sends a broken shaft to be repaired. The carrier's five days late. The mill stands still. The miller wants the profit of these five days from the carrier. But he'd never told him that he's got only this one shaft.
 > 5 C: "repair late 5 days · mill stands still · carrier was NOT told it's the only shaft → pays lost profit?"
 
-N039 · What do you think?
+N039 · Does the carrier have to pay the lost profit?
 > 5 C: "lost PROFIT of the mill → ?" · H: 4 s
 
-N040 · No. He only pays for what usually follows from it, and what both knew. For a loss that's far off, he pays nothing.
+N040 · No. He only pays for what usually follows from it, and what both knew. For a loss that nobody could see coming, he pays nothing.
 > 5 C: "✗ only NATURAL loss, or loss both KNEW of · never REMOTE loss ( section 73 )"
 
 N041 · And the one who has the loss can't just sit there with folded arms. If he can get a shaft in the next street, he has to.
@@ -165,7 +165,7 @@ N046 · The whole. There, the bond is for a public duty, so the whole amount can
 
 ## Prison for debts?
 
-N047 · And the last question. A man owes the bank money, the court's said so too. He doesn't pay. Can he go to prison for it?
+N047 · And the last question. A man owes the bank money, and even the court has said so. He still doesn't pay. Can he go to prison for it?
 > 6 C: "owes a debt, doesn't pay → PRISON?"
 
 N048 · A bank in Cochin wanted that, and in nineteen eighty the case went up to the Supreme Court. Jolly George Verghese. He'd once been rich. Now he had nothing. May he go to prison for his debt?

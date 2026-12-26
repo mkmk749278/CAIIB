@@ -1,6 +1,6 @@
 # D07b · "Three Years Without Tax" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 5 r2: 9 / 9 / 9.5 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 5 r2: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: D2.7 — tax exemptions and incentives for start-ups.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -194,6 +194,9 @@ N053 · The first is a discount. A recognised start-up pays only half of the off
 
 N054 · The second is quite ordinary. What a firm spends for its business, it takes off its profit. A start-up may do that, and so may the tea shop. It's not a present, it's how profit is calculated. Private expenses are not allowed, and neither are big purchases that last many years.
 > 8 C: "EXPENSE: section 34(1) ( old 37(1) ): spent wholly for BUSINESS → deductible for EVERY taxpayer · not private, not capital"
+
+N054a · The paper once asked it with the trade mark, in three sentences. What the filing of a trade mark costs, the firm takes off its profit. That sentence is safe. An extra present from the tax office, for everybody and for filings in every country, that isn't there.
+> 8 C: "TRADE MARK filing cost: a business DEDUCTION ✓ · an extra tax rebate for all, everywhere ✗"
 
 N055 · Fee cut in half. Costs taken off the profit. Which of the two does the tea shop get as well?
 > 8 C: ""half fee" / "costs off the profit" → open to EVERYONE = ?" · H: 5 s

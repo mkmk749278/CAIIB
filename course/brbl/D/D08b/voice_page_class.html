@@ -1,0 +1,150 @@
+<title>D08b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D08b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D08b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "On the kitchen table + What was said, and what was given + What the agent may ask + Two hundred lambs + When he has to pay himself + The end + The power that stays + Areca in Shivamogga + The quick round + Folded very small (N001–N101)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N101", "text": "Five hundred rupees lie on Nagaveni's kitchen table, folded very small. Kavya's put them there and moved her hand away quickly. He said, that's for you, because you're clever, says Kavya. Nagaveni doesn't scold. She asks, whose money is it? That's a real exam question, and a real one in the bank, too. Today, what an agent owes, what he may ask for, when he's got to pay himself, and how the whole thing ends. Including a power that can't be taken back at all. Eight thousand five hundred a sack at most, that was the order. She paid nine thousand a sack, for sixty sacks. How much too much altogether? Thirty thousand. Kavya isn't eighteen, so she needn't make it good. A grown-up agent would have to. For the first duty is, do what you've been told. And if nothing was said, do what's usual in the trade. A broker sells your goods on credit, though in his trade everybody pays cash. The buyer goes bust. Who bears the loss? The broker. The second duty, take care and be able to do your job. And for what comes directly from his mistake, he pays. He sends your money two months late. The interest that you lost? And that your shop went bankrupt because of it? The interest, yes. The bankruptcy's too far away. Third, show the accounts when you're asked. And fourth, if something's difficult, ask. And now to the five hundred. There's a section for it, two hundred sixteen. What an agent earns secretly with your job, whose is that? The principal's. Every rupee. Nagaveni says, find me a buyer for my old mill. The agent says, I've found one. It's he himself, and he doesn't say so. What can she do? She can cancel the deal, if he hid something important or it's bad for her. Or she can claim what he's earned by it. A question from one paper. An agent sells goods that are on the way, in the middle of the journey. Is he liable for the damage? It depends. Was it an emergency, and did he act sensibly? Then no. Did he just want to? Then yes. Now the other side, what he may ask for. He's collected ten thousand for you, he's spent six hundred on the way, and his wage is four hundred. May he take that off first? And how much does he hand over? Yes. He gives you nine thousand. And when's his wage due? When the work's done, unless something else was agreed. He's to invest a lakh, for two per cent. Ninety thousand he invests well. Ten thousand he throws away carelessly. For how much does he get his two per cent? On the ninety thousand. That's one thousand eight hundred. And for the ten thousand he's liable as well. Until he's paid, he may keep your things. You know a word for that. What's it called? Lien. Remember the miller from the bailment. He could only keep movable things. An agent can keep more. What else may he keep? Immovable things as well. And what does the principal owe him? If he had a loss because he did what you lawfully told him, you make it good. And if you told him, beat up my neighbour, I'll pay your fine? You don't have to. A promise like that's worth nothing. You send him up a ladder that you know's broken. He falls. Who pays for his leg? You pay. And what if the agent does more than he was told? Buy me five hundred sheep, says the farmer. The agent buys five hundred sheep and two hundred lambs on top, all for one price. Must the farmer take the sheep? No. You can't pull it apart, so he may refuse all of it. And if there'd been two bills, one for the sheep and one for the lambs? Then he has to take the sheep. And if the agent cheats the buyer while he's at his work? Then it's as if the principal had cheated. But a captain signs for a cargo that never came on board. That wasn't his job at all. Is the owner of the ship bound? Not bound. So much for the principal. Now the agent himself. As a rule he's out of it. He signs, and the principal's bound. But in three cases he's liable himself. He buys for a dealer in Dubai, whom nobody here can reach. He doesn't say for whom he's buying. Or he buys for somebody whom you can't sue at all. An agent says, I'm buying for a client, and I won't tell you his name. Whom can you make liable? The agent. And where the agent's liable himself, you can choose. Him, or the principal, or both. But if you'd told the agent, don't worry, I'll only go to your principal? Then you can't do it any more. It gets harder if he doesn't even say that he's an agent. You sell him cloth for ten thousand, and you owe him two thousand from before. Then his principal appears, the undisclosed principal, and says, that was for me. May you still count your two thousand against it? Yes. He's got to take the contract as it was with the agent. And if the client shows himself before it's finished, and you say, I'd never have dealt with that man? You may refuse. And then there are two who only pretend. The first says he's somebody's agent, and he's nobody's. If that person doesn't say yes to it afterwards, the pretender pays your damage himself. The second says, I'm buying for Raghu, and it's really for himself. Can he demand the goods? No. How does it end? Five ways, and you'd guess most of them. The principal takes it back. The agent gives up. The work's done. One of them dies, or loses his mind. Or the principal goes bankrupt. Nagaveni wants to take the power back, but Kavya has already bought. Can she still get out of this purchase? No. Only for what comes later. She'd promised her a whole year, and throws her out after two months for no reason. May she? She may, but it costs her compensation. And she has to give proper notice. Does she have to take the power back in writing? Suppose she'd asked him to sell the copra, and now she sells it herself. Is that enough? That's enough. It's implied. Now to your counter, Priyanka. A customer dies on Sunday. On Monday his standing instruction goes off as always. The bank only hears of it on Tuesday. Is Monday's payment good? Yes. It only counts from when you know it. And if the principal's died, and the agent has his fruit in the lorry? He can't just walk away. What must he do? He must protect it for the heirs. And if the agent's gone, what about his sub-agents? Gone as well. And now the one that can't be taken back. Raghu takes a loan, and gives the bank a power, you may collect the money from my customers, and pay the loan with it. Then he's angry and writes, I'm taking it back. Can he? He can't. The bank has its own interest in it. That's an agency coupled with interest. And if he dies? It goes on. Does Kavya have such an interest, because she'd like to earn her wages? No. Wages aren't enough. She'd have to have a right in the thing itself. A case, five marks. In Shivamogga, Prakash sells areca nut for Geetha. He's to sell for cash only. Commission, three per cent when it's done. One. He sells on credit, and the buyer runs away. Who bears the loss? Prakash bears it. Two. He sells for two lakh properly. His commission? Six thousand. Three. The buyer secretly gives him four thousand. Whose is it? Geetha's. Four. She doesn't pay his commission. He's still got her papers. What may he do? He may keep them. Five. Geetha dies. He sells the next day, and hasn't heard of it. Is the sale valid? Yes. Six short ones. One. An agency coupled with interest. Does death end it? No. Two. The agent didn't say the principal's name. Who's liable? The agent. Three. The principal's insolvent. What about the agency? It ends. Four. When must an agent show his accounts? When he's asked for them. On demand. Five. The agent's lien. Only on movable things? No, on both. Six. He took his own advantage without telling. Which section lets the principal claim it? Two hundred sixteen. Nagaveni picks up the note, unfolds it, and gives it back to the girl. This time I'm giving it to you, she says. That's a different matter. Tell me the four duties, who gets a secret profit, the three cases in which the agent pays himself, and the power that stays. Follow, take care, show accounts, ask. The profit's the principal's. Abroad, no name, can't be sued. And the power with an interest in it. Has anybody given you something for a job you did for another? Who should've had it? On the sacks from Tiptur it says, best ball copra. Raghu cuts one open. Inside it's small, broken, and a little green. Kavya turns pale. But he said best."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

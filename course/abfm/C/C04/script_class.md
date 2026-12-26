@@ -12,13 +12,13 @@
 
 ## A bitten pencil
 
-N001 · There isn't much left of the pencil. Akash has chewed it down to the metal, and before him lies the profit and loss account of Kudla Foods. Five crore twenty-five of profit, it says at the bottom. Yesterday you said, says he, the firm brings four crore of cash. Where's the rest?
+N001 · There isn't much left of the pencil. Akash has chewed it down to the metal, and before him lies the profit and loss account of Kudla Foods. Five crore twenty-five of profit, it says at the bottom. Yesterday you said that the firm brings four crore of cash. Where's the rest?
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Eaten, says Rohini. By roasters.
 > 1 S: a chewed pencil on a profit and loss account
 
-N003 · Today we find these four crore. For this we need three numbers, one from the other. What the factory earns. What's stuck in it. And what it has to put in new. Between them these have come up in more than thirty questions.
+N003 · Today we find these four crore. For this we need three numbers, one from the other. What the factory earns. What's stuck in it. And how much new money it has to put in. Between them these have come up in more than thirty questions.
 > 1 C: "OPERATING PROFIT AFTER TAX · INVESTED CAPITAL · RETURN ON INVESTED CAPITAL · FREE CASH"
 
 
@@ -63,7 +63,7 @@ N014 · One hundred five lakh.
 N015 · In real accounts the tax rarely fits so nicely. A firm that also earns rent or interest from investments pays tax on that as well. Then one must clean up the tax. This is called adjusted taxes. And the profit gets an L more in its name, for less. Net operating profit less adjusted taxes, NOPLAT.
 > 3 C: "NOPLAT = net operating profit less ADJUSTED TAXES"
 
-N016 · Let's clean one up. Profit before tax ninety crore. In it, fifteen of interest have been taken off. And twenty-five came in from securities, that have nothing to do with the business. What's the operating profit?
+N016 · Let's clean one up. Profit before tax ninety crore. Before that, fifteen crore of interest was already taken off. And twenty-five came in from securities, that have nothing to do with the business. What's the operating profit?
 > 3 C: "Profit before tax 90 · interest paid 15 · other income 25 → EBIT = 90 + 15 − 25 = ?" · H: 11 s
 
 N017 · Eighty. The interest back in, the other income out.
@@ -93,7 +93,7 @@ N024 · Many old notes add both tax adjustments with a plus sign. Why is that wr
 N025 · That tax belongs to the securities, not to the business. It comes off.
 > 3 C: "Tax on NON-OPERATING income is SUBTRACTED"
 
-N026 · One thing more. Sometimes a part of the tax needn't be paid yet, only later. If this deferred tax grows by three crore, that cash is still in the house. Our result was fifty-five. Do you add the three, or take them off?
+N026 · One thing more. Sometimes a part of the tax doesn't have to be paid yet, only later. If this deferred tax grows by three crore, that cash is still in the house. Our result was fifty-five. Do you add the three, or take them off?
 > 3 C: "DEFERRED TAX liability rises by 3 → NOPLAT?" · H: 6 s
 
 N027 · Add. Fifty-eight.
@@ -105,7 +105,7 @@ N027 · Add. Fifty-eight.
 N028 · Now come back to Kudla Foods, where six crore of NOPAT is earned. Is that a lot? If somebody earns six crore with a tea stall, it's a wonder. With an airport it's a disaster. So one has to know how much money is stuck in it.
 > 4 C: "₹6 crore: good or poor? → on how much CAPITAL?"
 
-N029 · From the side of those who gave it. Lenders ten, owners thirty-two. But two of it lie in the bank and don't work. How much works?
+N029 · Look at those who gave the money. Lenders ten, owners thirty-two. But two of it lie in the bank and don't work. How much works?
 > 4 C: "FINANCING side: debt 10 + equity 32 − cash 2 = ?" · H: 6 s
 
 N030 · Forty crore. The invested capital.
@@ -231,7 +231,7 @@ N066 · Nine.
 
 ## Six bites
 
-N067 · Six bites into the pencil.
+N067 · Six bites into the pencil, six quick ones.
 > 8 S: six tooth marks on a pencil
 
 N068 · One. NOPAT. Operating profit times what?
