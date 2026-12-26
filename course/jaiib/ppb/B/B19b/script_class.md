@@ -32,7 +32,7 @@ N005 · Some bills we have passed on, rediscounted, with RBI or another institut
 
 > 1 C: "− BILLS REDISCOUNTED with RBI / approved institutions = NET BANK CREDIT (NBC)"
 
-N006 · Now we adjust it. Three things come in. First, non-S-L-R bonds that we have bought and plan to hold to maturity, until the end.
+N006 · Now we adjust it. Three things come in. First, non-S-L-R bonds, bonds outside the S-L-R quota, that we have bought and plan to hold to maturity.
 
 > 1 C: "+ non-SLR BONDS held to maturity (HTM)"
 
@@ -48,7 +48,7 @@ N009 · Third, Priority Sector Lending Certificates, or P-S-L-Cs. A bank with a 
 
 > 1 C: "+ net outstanding PRIORITY SECTOR LENDING CERTIFICATES (PSLCs)"
 
-N010 · And three things go out. First, loans that we made with long bonds for roads and for cheap houses.
+N010 · And three things go out. First, loans funded through long-term bonds for infrastructure and affordable housing.
 
 > 1 C: "− loans financed by eligible long-term bonds for INFRASTRUCTURE and AFFORDABLE HOUSING"
 
@@ -132,7 +132,7 @@ N029 · Some of it can go to other institutions too, the National Housing Bank, 
 
 > 1 C: "and other funds with NHB, SIDBI, MUDRA Ltd"
 
-N030 · And what does the lazy bank get for it? Less than the Bank Rate. The larger the hole, the less it gets.
+N030 · And what interest does the lazy bank earn on it? Less than RBI's Bank Rate. The bigger the shortfall, the less it gets.
 
 > 1 C: "Interest: BANK RATE minus …"
 
@@ -156,7 +156,7 @@ N035 · Three and a quarter per cent.
 
 > 1 C: "6.25 − 3 = 3.25 %"
 
-N036 · There is one more price. When the bank wants a new permission from RBI, for branches for instance, RBI remembers it.
+N036 · There is one more consequence. When the bank asks RBI for approval, such as opening new branches, RBI remembers this.
 
 > 1 C: "Also considered when RBI gives APPROVALS"
 
@@ -198,7 +198,7 @@ N045 · No. Two points of the sub-target are missing, and that costs too.
 
 > 1 C: "Sub-target 18 % missed → deposit at Bank Rate − 2 %"
 
-N046 · And a bank reached only twenty-nine. How much under the Bank Rate will its money earn?
+N046 · And a bank reached only twenty-nine per cent. How many percentage points below the Bank Rate will its deposit earn?
 
 > 1 C: "Q4. 29 % instead of 40 % → Bank Rate minus?" · H: 7 s
 
@@ -266,7 +266,7 @@ N061 · Two, three and four per cent.
 
 > 1 C: "− 2 · − 3 · − 4 %"
 
-N062 · Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me forget. Of that forty. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
+N062 · Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me leave out. Forty per cent of that is my target. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
 
 > 1 M: centre "B19b: ANBC and shortfall" · "Bank credit − bills rediscounted = NBC" · "+ HTM non-SLR bonds, shortfall deposits, PSLCs" · "− infrastructure / housing bonds, exempt FCNR(B) / NRE, recapitalisation bonds" · "Average of 4 quarters" · "Shortfall → RIDF (NABARD), NHB, SIDBI, MUDRA" · "Bank Rate − 2 (under 5 points, or sub-target) · − 3 (5–10) · − 4 (10+)"
 

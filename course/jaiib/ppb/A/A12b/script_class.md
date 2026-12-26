@@ -1,6 +1,6 @@
 # A12b · "What an NRI May Send, Buy and Invest" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Steps 5 to 7 of the plan of A12
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A9.6–A9.8 (remittance of assets, immovable property, investment by NRIs, GDR, participatory notes, ECB charge).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Arvind (Germany, by video), Philomina, his friend Rohit and Rohit's wife Ingrid, Srinivas's cousin with a pump company (GDR). Case: Phalguni Commercial Bank, Moodbidri: Nagesh, Austin, Zeba, Li Wei.
@@ -18,7 +18,7 @@ N002 · May I buy a flat in Hosapete from here, he had asked. You had time for i
 
 > 1 C: "NRI / OCI may BUY residential or commercial property in India"
 
-N003 · But not everything that lies on the ground. There are three things that he may not buy. A field where rice grows. A plantation, like coffee or coconut. And a farm house.
+N003 · But he cannot buy every kind of land or property. There are three things that he may not buy. A field where rice grows. A plantation, like coffee or coconut. And a farm house.
 
 > 1 C: "May NOT buy: agricultural land · plantation · farm house"
 
@@ -40,7 +40,7 @@ N007 · The shop and the paddy field. Only the coffee estate is closed to him.
 
 ## The wife from Norway
 
-N008 · A second face comes into the picture. This is Rohit, his flatmate, and beside him his wife Ingrid. She is from Norway and has no Indian roots at all. Can we both be in the papers of our house in Mysuru, asks Rohit.
+N008 · A second face comes into the picture. This is Rohit, his flatmate, and beside him his wife Ingrid. She is from Norway and has no Indian roots at all. Can both our names be on the papers of our house in Mysuru, asks Rohit.
 
 > 1 C: "Rohit (NRI) + Ingrid (Norwegian) · joint purchase?"
 
@@ -94,7 +94,7 @@ N020 · Count it the other way. Ten crore fifty lakh divided by ninety-three is 
 
 > 1 C: "Check: 10,50,00,000 ÷ 93 = USD 1,129,032 > 1,000,000"
 
-N021 · If the number has a lakh of interest in it, that changes nothing. Put everything together, take off the tax, change it into dollars, and look at the gate.
+N021 · If that amount includes a lakh of interest, the rule stays the same. Put everything together, take off the tax, change it into dollars, and look at the gate.
 
 > 1 C: "Balance + interest − tax → convert → cap USD 1 million"
 
@@ -106,7 +106,7 @@ N023 · And may he put it first into his N-R-E purse, and then send it? He may. 
 
 > 1 C: "Transfer NRO → NRE / SNRR counts within the USD 1 million"
 
-N024 · So put the four ways in a row. From the N-R-E and from the F-C-N-R, everything, without a limit. From the N-R-O, one million. And Philomina, who lives here, has the two hundred and fifty thousand of the L-R-S.
+N024 · So put the four ways in a row. From the N-R-E and from the F-C-N-R, everything, without a limit. From the N-R-O, one million. And Philomina, who lives here, has the two hundred and fifty thousand US dollars under the Liberalised Remittance Scheme, L-R-S.
 
 > 1 C: "NRE, FCNR(B): no limit · NRO: USD 1 million a year · resident (LRS): USD 2,50,000 a year"
 
@@ -200,7 +200,7 @@ N045 · The third one is a loan. An Indian company borrows from a bank abroad, a
 
 > 1 C: "External Commercial Borrowing (ECB): charge on Indian property"
 
-N046 · Our bank may agree to that. But the charge lives only as long as the loan. And if it comes to a sale, only somebody who lives in India may buy the factory. The lender gets money, not land.
+N046 · As an authorised dealer bank in India, our bank may allow that. But the charge lives only as long as the loan. And if it comes to a sale, only somebody who lives in India may buy the factory. The lender gets money, not land.
 
 > 1 C: "AD gives no objection · charge = same life as the ECB · on enforcement: sale only to a RESIDENT"
 
@@ -326,6 +326,6 @@ N075 · Iqbal, who sells the stone lamps, has waited for us. His Swedish buyer h
 
 > 1 C: "Homework: resident exporter · may he keep his dollars? which account? for how long?"
 
-N076 · Philomina has not used the handkerchief. She folds it, and she asks only one thing. Has the flat a kitchen with a window?
+N076 · Philomina has not used the handkerchief. She folds it, and she asks only one thing. Does the flat have a kitchen with a window?
 
 > 1 C: "Next: foreign currency accounts of residents"

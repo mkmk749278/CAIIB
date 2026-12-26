@@ -24,7 +24,7 @@ N003 · Not by asking Nagappa. He would say, as much as possible. There is a lis
 
 ## One card for everything
 
-N004 · In old days a farmer came for seed, then for manure, then for the harvest, and each time he brought the same papers. The card ends that.
+N004 · In the old days, a farmer came for seed, then for manure, then for the harvest, and each time he brought the same papers. The card ends that.
 
 > 1 C: "One limit instead of many small loans"
 
@@ -36,7 +36,7 @@ N006 · What may he use it for? To grow the crop. For the time after the harvest
 
 > 1 C: "For: cultivation · post-harvest · HOUSEHOLD needs · maintenance of farm assets · allied activities"
 
-N007 · And there is a second pocket in it, for the pump and the well. That is a term loan, and it has an account of its own.
+N007 · And there is a second pocket in it, for buying a new pump or digging a well. That is a term loan, and it has an account of its own.
 
 > 1 C: "TERM LOAN part: separate account, for investments"
 
@@ -116,7 +116,7 @@ N025 · Now you try, with your own calculator. Take year three, seventy-seven th
 
 > 1 C: "77,863.50 + 10 % = ?" · H: 20 s
 
-N026 · Eighty-five thousand six hundred and fifty.
+N026 · Rounded off, eighty-five thousand six hundred and fifty.
 
 > 1 C: "Year 4: 85,649.85"
 
@@ -150,7 +150,7 @@ N033 · One lakh fifty thousand.
 
 ## Old card, new card
 
-N034 · Now three rules about the card itself. How long is it valid, how much security, and who gets a smaller one? It is valid for five years, by the rules of today. And the term loan in it too.
+N034 · Now three rules about the card itself. How long is it valid, how much security, and who gets a smaller one? Under today's rules, it is valid for five years, and the term loan inside it is too.
 
 > 1 C: "Rules in force on 31 Dec 2026: KCC valid 5 YEARS, term loan 5 years"
 
@@ -212,7 +212,7 @@ N048 · Seventy-one thousand five hundred.
 
 > 1 C: "+ 6,500 = Rs 71,500"
 
-N049 · And four tenants without any land paper come together as a group. Can Minal give them a card?
+N049 · And four tenant farmers without land ownership papers come together as a group. Can Minal give them a card?
 
 > 1 C: "Q4. Group of tenant farmers → KCC?" · H: 5 s
 
@@ -280,7 +280,7 @@ N064 · Five years, and six years.
 
 > 1 C: "5 · 6 years from 1 Jan 2027"
 
-N065 · Hanumesh has written it with chalk on the back of the sugarcane. My field, times their price. A tenth for our stomachs, a fifth for the pump. Every year a tenth more. And on top of the last one comes the new pump. That is all that this card can hold.
+N065 · Hanumesh has written it with chalk along the side of the sugarcane. My field, times their price. A tenth for our stomachs, a fifth for the pump. Every year a tenth more. And on top of the last one comes the new pump. That is all that this card can hold.
 
 > 1 M: centre "B21b: Kisan Credit Card" · "Cash credit + term loan · owners, tenants, oral lessees, sharecroppers, groups" · "Year 1 = area × scale of finance (DLTC) + 10 % + 20 % + insurance" · "+10 % a year, year 5 = 4 steps · MPL = year 5 + term loan" · "5 years, 6 from 1 Jan 2027" · "No collateral 2 lakh, 3 with tie-up · flexi 10,000–50,000"
 

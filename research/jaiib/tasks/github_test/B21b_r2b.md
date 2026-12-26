@@ -42,13 +42,13 @@ His father has three acres. Half of it carries paddy, the other half sugarcane. 
 
 Not by asking Nagappa. He would say, as much as possible. There is a list, and we will calculate with it, for a card that every farmer can have. The Kisan Credit Card, K-C-C.
 
-In old days a farmer came for seed, then for manure, then for the harvest, and each time he brought the same papers. The card ends that.
+In the old days, a farmer came for seed, then for manure, then for the harvest, and each time he brought the same papers. The card ends that.
 
 It is a cash credit. He draws when he needs money, and he pays in when he has some.
 
 What may he use it for? To grow the crop. For the time after the harvest. For the household. To repair his pump. And for his cows.
 
-And there is a second pocket in it, for the pump and the well. That is a term loan, and it has an account of its own.
+And there is a second pocket in it, for buying a new pump or digging a well. That is a term loan, and it has an account of its own.
 
 The subsidised interest rate, with the Government's help, is only for the first pocket.
 
@@ -86,7 +86,7 @@ At the counter, Keerthana presses the keys for the next two years. Year two come
 
 Now you try, with your own calculator. Take year three, seventy-seven thousand eight hundred and sixty-three, and add ten per cent. What is year four? (pause 20 seconds)
 
-Eighty-five thousand six hundred and fifty.
+Rounded off, eighty-five thousand six hundred and fifty.
 
 And in the fifth year it is ninety-four thousand two hundred and fifteen.
 
@@ -102,7 +102,7 @@ Suppose the fifth year of another farmer is one lakh, and he needs a term loan o
 
 One lakh fifty thousand.
 
-Now three rules about the card itself. How long is it valid, how much security, and who gets a smaller one? It is valid for five years, by the rules of today. And the term loan in it too.
+Now three rules about the card itself. How long is it valid, how much security, and who gets a smaller one? Under today's rules, it is valid for five years, and the term loan inside it is too.
 
 But RBI has already printed new rules. For every card given or renewed from the first of January twenty twenty-seven, it is six years.
 
@@ -132,7 +132,7 @@ Shabbir's limit was sixty-five thousand in the first year. What is it in the sec
 
 Seventy-one thousand five hundred.
 
-And four tenants without any land paper come together as a group. Can Minal give them a card? (pause 5 seconds)
+And four tenant farmers without land ownership papers come together as a group. Can Minal give them a card? (pause 5 seconds)
 
 She can.
 
@@ -164,7 +164,7 @@ Four times. And the last one. How long is a card valid today, and from January t
 
 Five years, and six years.
 
-Hanumesh has written it with chalk on the back of the sugarcane. My field, times their price. A tenth for our stomachs, a fifth for the pump. Every year a tenth more. And on top of the last one comes the new pump. That is all that this card can hold.
+Hanumesh has written it with chalk along the side of the sugarcane. My field, times their price. A tenth for our stomachs, a fifth for the pump. Every year a tenth more. And on top of the last one comes the new pump. That is all that this card can hold.
 
 He draws the first money for seed. And that night there is hail in the next village. If it had been our field, who would have paid Nagappa for his crop?
 

@@ -1,6 +1,6 @@
 # B02b · "A Stranger Asks for Forty Lakh" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B02 (credit appraisal: four tests, the Cs, credit bureaus, rating, ratios)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 9 / 8.5 / 9 / 9.5 and 8 / 9 / 8.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.1, B2.2 (credit appraisal, techniques).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Imtiaz (wants to make paper cups). Case: Kundalika Commercial Bank, Roha: Snehal, Vikrant, Reshma, Pinto.
@@ -90,7 +90,7 @@ N019 · Character, ability, margin. That is the man. Then purpose, amount and re
 
 > 1 C: "Character · Ability · Margin · Purpose · Amount · Repayment · Insurance (security)"
 
-N020 · What does the letter M ask him?
+N020 · What does the letter M stand for?
 
 > 1 C: "M in CAMPARI?" · H: 5 s
 
@@ -124,11 +124,11 @@ N027 · Sixty thousand rupees.
 
 > 1 C: "4 × (10,000 + 5,000) = Rs 60,000"
 
-N028 · For a big company there is somebody else too. A rating agency gives marks for how safely it will pay. CRISIL, ICRA and CARE are such names.
+N028 · For a big company there is somebody else too. A rating agency gives a credit rating showing how safely the company will repay. CRISIL, ICRA and CARE are such names.
 
 > 1 C: "CREDIT RATING AGENCIES: CRISIL · ICRA · CARE"
 
-N029 · Put IFCI beside them. Is it one as well?
+N029 · Now put IFCI beside them. Is IFCI a credit rating agency too?
 
 > 1 C: "IFCI → a rating agency?" · H: 5 s
 
@@ -154,7 +154,7 @@ N034 · His stock and bills are eight lakh, and he must pay six lakh. What do yo
 
 > 1 C: "8 lakh ÷ 6 lakh → ?" · H: 8 s
 
-N035 · One point three three. And that is just what the old rule of banks asks for.
+N035 · One point three three. And that is right at the standard banking benchmark.
 
 > 1 C: "1.33 : 1 = the usual bank benchmark"
 
@@ -222,7 +222,7 @@ N050 · It must be a member of all four.
 
 > 1 C: "All four"
 
-N051 · Pinto's current assets are nine lakh, and he must pay ten lakh this year. What do you say about it?
+N051 · Pinto's current assets are nine lakh, and he must pay ten lakh this year. What is his current ratio, and what does it tell you?
 
 > 1 C: "Q3. 9 lakh ÷ 10 lakh → ?" · H: 8 s
 
@@ -282,7 +282,7 @@ N064 · Can he manage it.
 
 ## From memory
 
-N065 · The man has loosened his tie at last. Four from memory. One. Which two words turn five Cs into seven?
+N065 · The man has loosened his tie at last, so let us check four things from memory. One. Which two words turn five Cs into seven?
 
 > 1 C: "Memory 1: 5 Cs → 7?" · H: 6 s
 

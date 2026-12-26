@@ -19,7 +19,7 @@ N002 · Jagadish owes us sixty lakh. He does not pay, he does not call, and he d
 
 > 1 C: "Homework: mortgaged shop, no payment → can the bank take it without a court?"
 
-N003 · We may take it ourselves. But not today. First this letter goes on the door, and then we count.
+N003 · We may take it ourselves. But not today. First this letter goes on the door, and then we count the days.
 
 > 1 C: "Yes, under a special Act · first a NOTICE"
 
@@ -33,11 +33,11 @@ N005 · Its heart is one sentence. A lender with security may take that security
 
 > 1 C: "Enforce the security WITHOUT COURT or TRIBUNAL (s. 13(1))"
 
-N006 · Who may do that? Banks, the all-India financial institutions, those who buy bad loans, and larger finance companies and housing finance companies that the Government has named.
+N006 · Who may do that? Banks, the all-India financial institutions, asset reconstruction companies, the A-R-Cs, which buy bad loans, and larger finance companies and housing finance companies that the Government has named.
 
 > 1 C: "Who: BANKS, all-India financial institutions, ARCs, notified NBFCs / HFCs"
 
-N007 · Jagadish's loan is an N-P-A. That must be so, otherwise the letter is worth nothing.
+N007 · Jagadish's loan is an N-P-A. The loan must be an N-P-A, otherwise the notice is not valid.
 
 > 1 C: "Condition: the account is an NPA"
 
@@ -93,7 +93,7 @@ N019 · Not to farm land. Nobody may take a farmer's field like that.
 
 > 1 C: "1. AGRICULTURAL LAND"
 
-N020 · Not to a pledge, and not to a lien. There we have the goods in our hands already, so we need no such law.
+N020 · Not to a pledge, and not to a lien. There the goods are in our hands already, so we do not need this Act.
 
 > 1 C: "2. PLEDGE · LIEN"
 
@@ -101,7 +101,7 @@ N021 · Not for small sums, up to one lakh rupees.
 
 > 1 C: "3. Dues up to Rs 1 LAKH"
 
-N022 · And not if he has nearly finished. If less than twenty per cent is left to pay, the Act stays in the drawer.
+N022 · And not if he has nearly finished. If less than twenty per cent of the loan and its interest is left to pay, the Act stays in the drawer.
 
 > 1 C: "4. Less than 20 % of principal + interest left"
 
@@ -119,7 +119,7 @@ N025 · You also met this Act with the big public book, CERSAI, Section twenty. 
 
 ## The tribunal
 
-N026 · But suppose the showroom brings only forty lakh, and twenty are still missing. Then we need somebody who can say, you must pay. That is the same D-R-T, and now we go there ourselves.
+N026 · But suppose the showroom sells for only forty lakh, and twenty lakh is still unpaid. Then we need somebody who can say, you must pay. That is the same D-R-T, and now we go there ourselves.
 
 > 1 C: "DEBTS RECOVERY TRIBUNAL (DRT)"
 
@@ -135,11 +135,11 @@ N029 · From which sum may we go there? From twenty lakh rupees. In old books it
 
 > 1 C: "Debt of Rs 20 LAKH and above (old: Rs 10 lakh, until 2018)"
 
-N030 · Below that we go to the ordinary civil court, or to a Lok Adalat. And also if we once put a cheque into the wrong account, and that man spent the money.
+N030 · Below that we go to the ordinary civil court, or to a Lok Adalat. And one odd case from a past paper: a bank credited a cheque to the wrong customer, and he spent the money. That is not an unpaid loan, so the answer there is a civil suit.
 
 > 1 C: "Below Rs 20 lakh: CIVIL COURT, Lok Adalat · money credited by mistake to a wrong customer: civil suit"
 
-N031 · The way is short. We file our application. He is called. He answers in writing. Both are heard. And the tribunal should be ready in one hundred and eighty days.
+N031 · The way is short. We file our application. He is called. He answers in writing. Both are heard. And the tribunal should decide the case within one hundred and eighty days.
 
 > 1 C: "1. application · 2. summons · 3. written statement · 4. hearing + order · target 180 DAYS"
 
@@ -151,7 +151,7 @@ N033 · He can take and sell what Jagadish owns. He can appoint a receiver, a pe
 
 > 1 C: "Recovery Officer, s. 25: ATTACH + SELL property · RECEIVER · ARREST and detention"
 
-N034 · If Jagadish wants to appeal, he must first pay in half of the sum. The higher tribunal can lower that, but not below a quarter.
+N034 · If Jagadish wants to appeal, he must first deposit half of the amount. The higher tribunal can lower that, but not below a quarter.
 
 > 1 C: "Appeal to DRAT: deposit 50 %, can be reduced to 25 %"
 
@@ -173,7 +173,7 @@ N038 · Five years, or until he is seventy, whichever comes first. That is in a 
 
 > 1 C: "5 YEARS or AGE 70, whichever is earlier: TRIBUNAL REFORMS ACT 2026, s. 17"
 
-N039 · Before that there was a law with four years and seventy. And long ago, five years and sixty-five. So the option sixty-five is an old one.
+N039 · Older books give other numbers, they are on the card. So if you see the age sixty-five among the options, it is an old rule.
 
 > 1 C: "Old: 4 years / 70 (2021 Act) · 5 years / 65 (before 2021)"
 
@@ -203,7 +203,7 @@ N045 · Parveen got the notice on the first of June, and on the twentieth she st
 
 > 1 C: "Q2. Notice 1 June → possession from?" · H: 7 s
 
-N046 · Only after sixty days, that is from the first days of August.
+N046 · Only after sixty days, which means from early August.
 
 > 1 C: "After 60 days (31 July)"
 

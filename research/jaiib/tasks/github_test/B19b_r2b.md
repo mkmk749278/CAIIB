@@ -46,7 +46,7 @@ We begin with all the loans in India. Every bank reports this to RBI, in its For
 
 Some bills we have passed on, rediscounted, with RBI or another institution. They are not ours any more, so we take them off. What remains is the net bank credit, N-B-C.
 
-Now we adjust it. Three things come in. First, non-S-L-R bonds that we have bought and plan to hold to maturity, until the end.
+Now we adjust it. Three things come in. First, non-S-L-R bonds, bonds outside the S-L-R quota, that we have bought and plan to hold to maturity.
 
 Why? Because a bond is a loan too, only in another form.
 
@@ -54,7 +54,7 @@ Second, the money that we once had to deposit, because we missed the target. It 
 
 Third, Priority Sector Lending Certificates, or P-S-L-Cs. A bank with a surplus of these loans can sell certificates to a bank that has too little. The net balance of such buying and selling comes in.
 
-And three things go out. First, loans that we made with long bonds for roads and for cheap houses.
+And three things go out. First, loans funded through long-term bonds for infrastructure and affordable housing.
 
 Second, loans that came from certain deposits of Indians abroad, for which we need no C-R-R and no S-L-R.
 
@@ -94,7 +94,7 @@ It lies with NABARD, the bank for the villages. With this money roads and small 
 
 Some of it can go to other institutions too, the National Housing Bank, SIDBI for small industry, or MUDRA.
 
-And what does the lazy bank get for it? Less than the Bank Rate. The larger the hole, the less it gets.
+And what interest does the lazy bank earn on it? Less than RBI's Bank Rate. The bigger the shortfall, the less it gets.
 
 If the shortfall is less than five percentage points, the bank gets two per cent below the Bank Rate.
 
@@ -106,7 +106,7 @@ The Bank Rate is six and a quarter per cent. Our lazy bank is six points short. 
 
 Three and a quarter per cent.
 
-There is one more price. When the bank wants a new permission from RBI, for branches for instance, RBI remembers it.
+There is one more consequence. When the bank asks RBI for approval, such as opening new branches, RBI remembers this.
 
 In past exams one option says, the bank pays a penalty of ten per cent. Is that right? (pause 4 seconds)
 
@@ -126,7 +126,7 @@ Tehsin's bank reached forty-one per cent. But only sixteen went to agriculture. 
 
 No. Two points of the sub-target are missing, and that costs too.
 
-And a bank reached only twenty-nine. How much under the Bank Rate will its money earn? (pause 7 seconds)
+And a bank reached only twenty-nine per cent. How many percentage points below the Bank Rate will its deposit earn? (pause 7 seconds)
 
 Four per cent. Eleven points are missing.
 
@@ -158,7 +158,7 @@ Long bonds for roads and houses, exempt deposits from abroad, or recapitalisatio
 
 Two, three and four per cent.
 
-Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me forget. Of that forty. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
+Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me leave out. Forty per cent of that is my target. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
 
 But which loans count at all? A house in Hosapete for forty lakh, does it count? And one for sixty? Is there a number for each group?
 

@@ -1,6 +1,6 @@
 # B24b · "The Pani Puri Cart" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B24 (MUDRA, KVIC, PMEGP)
+- Status: **c3.1 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8.5 / 9 / 9.5 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B19.4, B19.5 (PMMY / MUDRA, KVIC, PMEGP).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Kotresh (pani puri cart), Devamma (paper plates). Case: Asna Commercial Bank, Hingoli: Jyotsna, Rehmat, Mrs Khandare.
@@ -100,7 +100,7 @@ N021 · Devamma eats at the next cart. She comes from a village and wants to mak
 
 > 1 C: "Devamma: paper plates in a village"
 
-N022 · There is one, and it begins in an old house, the Khadi and Village Industries Commission. K-V-I-C.
+N022 · There is one, and it is run by a long-standing body, the Khadi and Village Industries Commission. K-V-I-C.
 
 > 1 C: "KHADI AND VILLAGE INDUSTRIES COMMISSION (KVIC)"
 
@@ -134,7 +134,7 @@ N029 · Who runs it for the whole country? The paper calls that the national nod
 
 > 1 C: "NATIONAL NODAL AGENCY: KVIC (asked 13 times)"
 
-N030 · In the States, the khadi boards and the district industries centres help. And the money comes through banks, also through private ones.
+N030 · In the States, the khadi boards and the district industries centres help. And the loans come through banks, including private sector banks.
 
 > 1 C: "States: KVIC offices, khadi boards (KVIB), DISTRICT INDUSTRIES CENTRES (DIC) · banks: public, RRB, cooperative and PRIVATE"
 
@@ -156,7 +156,7 @@ N034 · The paper plates. The parlour is a service, and that ends at twenty.
 
 ## Who pays how much
 
-N035 · Now the gift. It is called margin money, a subsidy on the cost of the project. How much, depends on two things: who you are, and where you are.
+N035 · Now the gift. It is called margin money, a subsidy on the cost of the project. How much subsidy you get depends on two things: your category, and where you live.
 
 > 1 C: "MARGIN MONEY = subsidy, % of the PROJECT COST"
 
@@ -234,7 +234,7 @@ N053 · And when all goes well for years? There is a second loan to grow, up to 
 
 > 1 C: "SECOND LOAN (upgrading): manufacturing up to Rs 1 CRORE · service up to Rs 25 LAKH"
 
-N054 · For that, three things must be true. The first loan was paid back in time, the unit makes profit, and the three years of the first gift are over.
+N054 · For that, three conditions must be met. The first loan was paid back in time, the unit makes profit, and the three years of the first gift are over.
 
 > 1 C: "Second loan: first loan repaid · profit · 3-year lock-in over"
 
@@ -268,7 +268,7 @@ N061 · Two lakh. Women in a town get twenty-five per cent.
 
 > 1 C: "8 × 25 % = Rs 2 lakh"
 
-N062 · She left school after the fifth class. Is she out?
+N062 · She left school after the fifth class. Is she ineligible?
 
 > 1 C: "Q3. Class V, manufacturing 8 lakh → eligible?" · H: 6 s
 
