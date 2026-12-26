@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Today Vanajakshi has brought biscuits, and a man with rimless glasses is sitting beside her. This is Mr Hegde. He does not work for Bhadra Bank. He works for a subsidiary, a company that the bank owns. Take one, they are with cashew.
+N001 · Today Vanajakshi has brought biscuits, and a man with rimless glasses is sitting beside her. This is Mr Hegde. He does not work for Bhadra Bank. He works for a subsidiary, a company that the bank owns. Take a biscuit, they have cashew in them.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -40,7 +40,7 @@ N007 · But the bank may sell such products for other companies. Then it is only
 
 > 1 C: "As an AGENT: may SELL them · FEE only · NO risk"
 
-N008 · As an agent it can also help the customer later, with a first complaint for example.
+N008 · As an agent, it can also help the customer later, for example by taking up a complaint first.
 
 > 1 C: "Agency: marketing, sale, first help with complaints, service"
 
@@ -70,7 +70,7 @@ N014 · The first is private banking, offered by a bank and its group.
 
 > 1 C: "1. Bank-led PRIVATE BANKING"
 
-N015 · The second is an independent investment adviser, who is registered with SEBI.
+N015 · The second is an independent investment adviser, who is registered with SEBI, the regulator of the share market.
 
 > 1 C: "2. INDEPENDENT ADVISER (registered investment adviser)"
 
@@ -82,11 +82,11 @@ N017 · And the fourth is the family office. It works only for one very rich fam
 
 > 1 C: "4. FAMILY OFFICE: for one, or several, very rich families"
 
-N018 · A family with nine hundred crore employs six people who only manage this money. What is such an office called?
+N018 · Six people work for the Rao family and for nobody else. They look after its nine hundred crore. Which of the four models is this?
 
 > 1 C: "6 people for one family's 900 crore → ?" · H: 6 s
 
-N019 · A family office.
+N019 · The family office.
 
 > 1 C: "(Single-)family office"
 
@@ -124,7 +124,7 @@ N027 · There, one person looks after you, the relationship manager.
 
 > 1 C: "One RELATIONSHIP MANAGER"
 
-N028 · He brings in the others when you need them. The tax adviser, the lawyer, the specialist for trusts.
+N028 · And he brings in other experts when you need them, a tax adviser, or a lawyer who sets up a family trust, so that the wealth passes safely to the children.
 
 > 1 C: "Brings in accountant, lawyer, trust specialist"
 
@@ -132,230 +132,234 @@ N029 · You can also borrow there against your shares, or have accounts in sever
 
 > 1 C: "Loans against SECURITIES · several currencies · quick service"
 
-N030 · If the client has money in several countries, it becomes global wealth management. It covers investment, accounts, tax and inheritance in all of them.
+N030 · Sometimes one plan covers all that the client has, the investments, the tax, even the will. Then we call it private wealth management.
+
+> 1 C: "PRIVATE WEALTH MANAGEMENT: one plan for the client's whole wealth"
+
+N031 · If the client has money in several countries, it becomes global wealth management. It covers investment, accounts, tax and inheritance in all of them.
 
 > 1 C: "GLOBAL WEALTH MANAGEMENT: investment, accounting, tax, estate, across countries"
 
-N031 · And what does the bank gain? Steady fees, and customers who stay.
+N032 · And what does the bank gain? Steady fees, and customers who stay.
 
 > 1 C: "Bank: FEE income, loyal clients"
 
-N032 · A man has thirty crore. He wants investments, insurance, tax, a will and a gift to a hospital, all in one plan. Which service does he need?
+N033 · A man in Davanagere has thirty crore, all of it in India. He wants insurance, his will and a gift to a hospital, together with his investments. Is this global wealth management, or private wealth management?
 
 > 1 C: "Rs 30 crore: investment, insurance, tax, will, charity in one plan → ?" · H: 6 s
 
-N033 · Private wealth management.
+N034 · Private wealth management. One plan, but only one country.
 
 > 1 C: "Private wealth management"
 
-N034 · A business owner has a special problem. All his wealth is in one firm. That is concentration.
+N035 · Many of these clients own a business, and that brings a special problem. All their wealth is in one firm. If the firm fails, everything is gone. This is called concentration risk.
 
 > 1 C: "Owner: all wealth in ONE business = concentration"
 
-N035 · So the adviser helps him to build some wealth outside the firm, year by year.
+N036 · So the adviser helps the owner to build some wealth outside the firm, year by year.
 
 > 1 C: "Build reserves OUTSIDE the firm · plan the succession"
 
 ## Dividing up
 
-N036 · Now back to Vanajakshi. Mr Hegde draws a round cake and cuts it. How much goes into shares, how much into bonds, how much into gold? This is asset allocation, and it is the most important decision.
+N037 · Now back to Vanajakshi. Mr Hegde draws a round cake and cuts it. How much goes into shares, how much into bonds, how much into gold? This is asset allocation, and it is the most important decision.
 
 > 1 C: "ASSET ALLOCATION: shares, bonds, gold, …"
 
-N037 · The cake must serve five aims: safety, income, growth, liquidity, and low tax.
+N038 · The cake must serve five aims: safety, income, growth, low tax, and liquidity, which means that you can turn it into cash quickly.
 
 > 1 C: "Aims: SAFETY · INCOME · GROWTH · LIQUIDITY · low TAX"
 
-N038 · The long-term plan is called strategic. For example, half in shares and half in bonds, for many years.
+N039 · The long-term plan is called strategic. For example, half in shares and half in bonds, for many years.
 
 > 1 C: "STRATEGIC: long-term target weights"
 
-N039 · Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move, to carry out the strategy well, is called tactical.
+N040 · Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move is called tactical. The strategy says where to go, the tactics are the ways and tools to get there.
 
 > 1 C: "TACTICAL: short-term shifts, choice of tools to carry out the strategy (asked)"
 
-N040 · And he always diversifies. He takes different things, which do not all fall on the same day.
+N041 · And he always diversifies. He takes different things, which do not all fall on the same day.
 
 > 1 C: "DIVERSIFIED: things that do not move together"
 
-N041 · One word in the options is wrong. Wealth managers do not use concentrated management.
+N042 · The opposite would be concentrated management, everything in a few things. Wealth managers do not follow that.
 
 > 1 C: "NOT followed: CONCENTRATED management (asked)"
 
-N042 · For this summer he lowers the gold from ten per cent to seven. Is this strategic, or tactical?
+N043 · For this summer he lowers the gold from ten per cent to seven. Is this strategic, or tactical?
 
 > 1 C: "Gold 10 % → 7 % for this summer → which?" · H: 5 s
 
-N043 · Tactical.
+N044 · Tactical.
 
 > 1 C: "Tactical"
 
 ## Back to the plan
 
-N044 · The plan was half and half, fifty lakh in shares and fifty lakh in bonds. Then the shares rise to seventy lakh.
+N045 · The plan was half and half, fifty lakh in shares and fifty lakh in bonds. Then the shares rise to seventy lakh.
 
 > 1 C: "Shares 50 → 70 · bonds 50"
 
-N045 · Now she has much more in shares than she planned. So he sells some shares and buys bonds.
+N046 · Now she has much more in shares than she planned. So he sells some shares and buys bonds.
 
 > 1 C: "Too much in shares"
 
-N046 · This is called rebalancing. It brings the portfolio back to the plan.
+N047 · This is called rebalancing. It brings the portfolio back to the plan.
 
 > 1 C: "REBALANCING: back to the target weights"
 
-N047 · Seventy lakh in shares and fifty lakh in bonds, together one crore twenty lakh. How much must he move from shares to bonds, so that it is half and half again?
+N048 · Seventy lakh in shares and fifty lakh in bonds, together one crore twenty lakh. How much must he move from shares to bonds, so that it is half and half again?
 
 > 1 C: "70 + 50 = 120 → move how much from shares to bonds?" · H: 10 s
 
-N048 · Ten lakh. Then there are sixty lakh in each.
+N049 · Ten lakh. Then there are sixty lakh in each.
 
 > 1 C: "Rs 10 lakh → 60 · 60"
 
-N049 · It feels wrong to sell what is doing well. That is why you need a rule for it.
+N050 · It feels wrong to sell what is doing well. That is why you need a rule for it.
 
 > 1 C: "Sells what has risen: needs discipline"
 
 ## Well done?
 
-N050 · A year later Mr Hegde says, we made eleven per cent. Is that good or bad?
+N051 · A year later Mr Hegde says, we made eleven per cent. Is that good or bad?
 
 > 1 C: ""11 %": good or bad?"
 
-N051 · You must compare it with a benchmark, for example the market. If the market made fifteen, then eleven is not much.
+N052 · You must compare it with a benchmark, for example the market. If the market made fifteen, then eleven is not much.
 
 > 1 C: "Compare with a BENCHMARK"
 
-N052 · And you must ask how much risk he took for it.
+N053 · And you must ask how much risk he took for it.
 
 > 1 C: "And with how much RISK?"
 
-N053 · How strongly the returns go up and down is measured by the standard deviation.
+N054 · How strongly the returns go up and down is measured by the standard deviation.
 
 > 1 C: "STANDARD DEVIATION: how much it swings"
 
-N054 · The Sharpe ratio tells you how much return he earned for each unit of risk.
+N055 · The Sharpe ratio tells you how much return he earned for each unit of risk.
 
 > 1 C: "SHARPE RATIO: return for each unit of risk"
 
-N055 · And alpha is the extra return that he earned over the benchmark.
+N056 · And alpha is the extra return that he earned over the benchmark.
 
 > 1 C: "ALPHA: extra return over the benchmark"
 
-N056 · Two managers both made ten per cent. One portfolio went wildly up and down, the other stayed calm. Which manager has the better Sharpe ratio?
+N057 · Two managers both made ten per cent. One portfolio went wildly up and down, the other stayed calm. Which manager has the better Sharpe ratio?
 
 > 1 C: "Both 10 %, one wild, one calm → better Sharpe?" · H: 6 s
 
-N057 · The one with the calm portfolio.
+N058 · The one with the calm portfolio.
 
 > 1 C: "The calm one"
 
 ## Cheepurupalli, Champaka Commercial Bank
 
-N058 · Now some practice. In Cheepurupalli, Sudheer of Champaka Commercial Bank must decide what his bank may do, and what not.
+N059 · Now let us see all of this at work in another town. In Cheepurupalli, four questions are waiting on the desk of Sudheer of Champaka Commercial Bank.
 
 > 1 C: "Case: Champaka Commercial Bank, Cheepurupalli · Sudheer"
 
-N059 · Mrs Almeida, the manager, wants the branch itself to manage the portfolios of rich customers. Is that allowed?
+N060 · The first comes from Mrs Almeida, his manager. She wants the branch itself to manage the portfolios of rich customers. Is that allowed?
 
 > 1 C: "Q1. Branch manages portfolios itself?" · H: 6 s
 
-N060 · No. Only a group entity may do it.
+N061 · No. Only a group entity may do it.
 
 > 1 C: "Only a group entity"
 
-N061 · A customer has eighty lakh in shares and twenty lakh in bonds. Her plan was sixty and forty. How much must move from shares to bonds?
+N062 · A customer has eighty lakh in shares and twenty lakh in bonds. Her plan was sixty and forty. How much must move from shares to bonds?
 
 > 1 C: "Q2. 80 : 20, plan 60 : 40 → move?" · H: 9 s
 
-N062 · Twenty lakh.
+N063 · Twenty lakh.
 
 > 1 C: "Rs 20 lakh"
 
-N063 · An adviser is paid only by his client, and by nobody else. What is he called?
+N064 · An adviser is paid only by his client, and by nobody else. What is he called?
 
 > 1 C: "Q3. Paid only by the client → ?" · H: 5 s
 
-N064 · A fee-only adviser.
+N065 · A fee-only adviser.
 
 > 1 C: "Fee-only"
 
-N065 · And a mill owner has all his money in his own mill. What is this risk called?
+N066 · And a mill owner has all his money in his own mill. What is this risk called?
 
 > 1 C: "Q4. Everything in one mill → risk?" · H: 6 s
 
-N066 · Concentration risk.
+N067 · Concentration risk.
 
 > 1 C: "Concentration risk"
 
 ## Five questions, the way they come in the paper
 
-N067 · Let us take five questions of the kind that comes in the paper. One. Short-term moves to carry out the strategy. What is this kind of management called?
+N068 · Let us take five questions of the kind that comes in the paper. One. Short-term moves to carry out the strategy. What is this kind of management called?
 
 > 1 C: "1. Ways and tools to execute the strategy → ?" · H: 7 s
 
-N068 · Tactical management.
+N069 · Tactical management.
 
 > 1 C: "Tactical management"
 
-N069 · Two. Which kind of management do wealth managers not use, diversified or concentrated?
+N070 · Two. Which kind of management do wealth managers not use, diversified or concentrated?
 
 > 1 C: "2. Not followed: diversified or concentrated?" · H: 5 s
 
-N070 · Concentrated.
+N071 · Concentrated.
 
 > 1 C: "Concentrated"
 
-N071 · Three. What is banking for high-net-worth individuals called?
+N072 · Three. What is banking for high-net-worth individuals called?
 
 > 1 C: "3. Banking for HNIs?" · H: 5 s
 
-N072 · Private banking.
+N073 · Private banking.
 
 > 1 C: "Private banking"
 
-N073 · Four. When a bank sells the funds of others, does it work for a fee, or at its own risk?
+N074 · Four. When a bank sells the funds of others, does it work for a fee, or at its own risk?
 
 > 1 C: "4. Bank sells others' funds: basis?" · H: 5 s
 
-N074 · For a fee, without risk.
+N075 · For a fee, without risk.
 
 > 1 C: "Fee basis, no risk"
 
-N075 · Five. What does rebalancing bring back?
+N076 · Five. What does rebalancing bring back?
 
 > 1 C: "5. Rebalancing restores?" · H: 6 s
 
-N076 · The planned asset allocation.
+N077 · The planned asset allocation.
 
 > 1 C: "Target weights"
 
 ## From memory
 
-N077 · There are three biscuits left. Before we finish, let us check three things from memory. One. What are the four business models of wealth management?
+N078 · There are two biscuits left. Before we finish, let us check three things from memory. One. What are the four business models of wealth management?
 
-> 1 C: "Memory 1: four models?" · H: 10 s
+> 1 C: "Memory 1: four models?" · H: 15 s
 
-N078 · Private banking, the independent adviser, the broker platform, and the family office. Two. What does alpha show?
+N079 · Private banking, the independent adviser, the broker platform, and the family office. Two. What does alpha show?
 
 > 1 C: "Memory 2: alpha?" · H: 6 s
 
-N079 · The extra return over the benchmark. And the last one. Which plan is made for many years, the strategic or the tactical one?
+N080 · The extra return over the benchmark. And the last one. Which plan is made for many years, the strategic or the tactical one?
 
 > 1 C: "Memory 3: for many years: which?" · H: 5 s
 
-N080 · The strategic one.
+N081 · The strategic one.
 
 > 1 C: "Strategic"
 
-N081 · And now, asks Vanajakshi, where does the bank draft go? First into your account, says Rahmath, and then we shall see.
+N082 · And now, asks Vanajakshi, where does my bank draft go? First into your account, says Rahmath from the counter, and then we shall see.
 
 > 1 M: centre "D01b: who may touch it" · "Bank: agent for a fee; managing only in a group company" · "Bank, adviser, broker, family office · fee-only, commission, hybrid" · "Private banking: HNIs" · "Strategic long · tactical short · never concentrated" · "Rebalance" · "Benchmark, Sharpe, alpha"
 
-N082 · That evening her brother calls. Buy a painting, or old wine, he says, their prices rise too. Is that an investment?
+N083 · That evening her brother calls. Buy a painting, or old wine, he says, their prices rise too. Is that an investment?
 
 > 1 C: "Homework: a painting, old wine: is that an investment?"
 
-N083 · Mr Hegde takes the last biscuit. Then he sees that everyone is looking at him, and puts it back.
+N084 · Vanajakshi takes one biscuit home for him. Mr Hegde reaches for the last one, sees that everyone is looking at him, and puts it back.
 
 > 1 C: "Next: alternative assets and gold"

@@ -58,290 +58,298 @@ N011 · Now let us apply this to a bank. The product is the account, the loan, a
 
 > 1 C: "PRODUCT: deposits, loans, cards, third-party insurance and funds"
 
-N012 · Inside each product there is a core. In the paper there was a cake of soap, with paper, plastic and print around it. What is the core?
+N012 · Inside each product there is a core, the thing that people really come for. In a savings account it is that the money is safe. The passbook and the card are built around it.
+
+> 1 C: "CORE of a savings account: money kept safe"
+
+N013 · Now a question from a past exam. A cake of soap, with paper, plastic and print around it. What is the core product?
 
 > 1 C: "Soap · paper · plastic · printed cover → core product?" · H: 6 s
 
-N013 · The soap. The rest is only a wrapping.
+N014 · The soap itself. The rest is only a wrapping.
 
 > 1 C: "CORE PRODUCT: the soap itself"
 
-N014 · The price of a deposit is the interest that we pay. The price of a loan is the interest that we take.
+N015 · The price of a deposit is the interest that we pay. The price of a loan is the interest that we take.
 
 > 1 C: "PRICE: interest on DEPOSITS · interest on LOANS"
 
-N015 · And there is more to it. Fees, penal charges, the minimum balance.
+N016 · And there is more to it. Fees, penal charges, the minimum balance.
 
 > 1 C: "+ FEES · commission · PENAL charges · MINIMUM BALANCE"
 
-N016 · A statement says, price in a bank is only the interest. Is that right?
+N017 · A statement says, price in a bank is only the interest. Is that right?
 
 > 1 C: ""Price = interest only" → right?" · H: 5 s
 
-N017 · No.
+N018 · No.
 
 > 1 C: "Wrong: fees and charges too"
 
-N018 · The place, once this was only the building. Today it is also the telephone in your hand.
+N019 · The place, once this was only the building. Today it is also the phone in your hand.
 
 > 1 C: "PLACE: branch, ATM, point of sale, agent · mobile, internet, UPI"
 
-N019 · So of all the Ps, place has changed the most. It no longer needs walls.
+N020 · So of all the Ps, place has changed the most. It no longer needs walls.
 
 > 1 C: "No physical boundaries today: PLACE"
 
-N020 · And promotion? The poster, the talk at the counter, the gift at the opening, the newspaper, the message.
+N021 · And promotion? A poster, a talk at the counter, a small gift with a new account, a newspaper advertisement, an SMS.
 
 > 1 C: "PROMOTION: advertising · personal selling · offers · public relations · direct and digital"
 
-N021 · A bank brings out an app, new cash machines, and internet banking. Which P is it working on?
+N022 · A bank brings out an app, new cash machines, and internet banking. Which P is it working on?
 
 > 1 C: "App, ATMs, internet banking → which P?" · H: 5 s
 
-N022 · Place.
+N023 · Place.
 
 > 1 C: "Place"
 
-N023 · And another one designs a savings account for young engineers, and gives them half a per cent more. Which two Ps?
+N024 · And another one designs a savings account for young engineers, and gives them half a per cent more. Which two Ps?
 
 > 1 C: "Account for young engineers + ½ % more → which two?" · H: 7 s
 
-N024 · Product and price.
+N025 · Product and price.
 
 > 1 C: "Product and Price"
 
 ## And three more
 
-N025 · But a bank is no soap. Nobody can touch a loan. So there are three more.
+N026 · But a bank is no soap. Nobody can touch a loan. So there are three more.
 
 > 1 C: "Services need 3 more Ps"
 
-N026 · Who serves me? Shakuntala, who knows about the sugar. People.
+N027 · Who serves me? Shakuntala, who knows about the sugar. People.
 
 > 1 C: "5. PEOPLE: staff, manners, skill"
 
-N027 · How does it go? At her stall, you pay after you have drunk. At his, you queue twice. Process.
+N028 · How does it go? At her stall, you pay after you have drunk. At his, you queue twice. Process.
 
 > 1 C: "6. PROCESS: steps, speed, errors"
 
-N028 · And what do I see? She wipes the counter, and the glasses shine. Physical evidence.
+N029 · And what do I see? She wipes the counter, and the glasses shine. Physical evidence.
 
 > 1 C: "7. PHYSICAL EVIDENCE: what can be seen and touched"
 
-N029 · In the bank this is the hall, the card, the app, the receipt.
+N030 · In a bank it is the branch hall, the card, the statement, the receipt.
 
-> 1 C: "Branch look · card · app screen · statement · receipt"
+> 1 C: "Branch look · card · statement · receipt"
 
-N030 · Why does it matter? Because the service itself is invisible. The customer wants to see something that he can trust.
+N031 · And what about the app? That you can bank on it from anywhere, that is place. How clean its screen looks, that is physical evidence.
+
+> 1 C: "App: WHERE you bank = PLACE · how the screen LOOKS = PHYSICAL EVIDENCE"
+
+N032 · Why does it matter? Because the service itself is invisible. The customer wants to see something that he can trust.
 
 > 1 C: "Makes an INVISIBLE service visible"
 
-N031 · So four and three, that is seven.
+N033 · So four and three, that is seven.
 
 > 1 C: "4 + 3 = 7 Ps: PEOPLE · PROCESS · PHYSICAL EVIDENCE added"
 
-N032 · A loan takes nineteen days because the file passes through six hands. Which P has a problem?
+N034 · A loan takes nineteen days because the file passes through six hands. Which P has a problem?
 
 > 1 C: "19 days, six hands → which P?" · H: 5 s
 
-N033 · Process.
+N035 · Process.
 
 > 1 C: "Process"
 
-N034 · And the ceiling of the branch is dripping, on the customers. Which P is that?
+N036 · And the ceiling of the branch is dripping, on the customers. Which P is that?
 
 > 1 C: "Dripping ceiling → which P?" · H: 5 s
 
-N035 · Physical evidence.
+N037 · Physical evidence.
 
 > 1 C: "Physical evidence"
 
-N036 · Which of the seven matters most, when somebody stands in front of you? The people.
+N038 · Which of the seven matters most, when somebody stands in front of you? The people.
 
 > 1 C: "Most emphasised in delivery: PEOPLE"
 
-N037 · In the options you will meet strange Ps, such as presence, priority, participants. They do not belong here.
+N039 · In the options you will meet strange Ps, such as presence, priority, participants. They do not belong here.
 
 > 1 C: "NOT among the 7: Presence · Priority · Participants"
 
 ## Why a service is different
 
-N038 · Let us look once more at why tea at a stall is not a cake of soap.
+N040 · Why does a service need these three more? Because a service has some traits that a cake of soap does not have.
 
 > 1 C: "Five traits of a service"
 
-N039 · You cannot touch it before you have it.
+N041 · The first trait. Soap you can pick up and smell in the shop. A service, good advice for example, you cannot touch. We say, it is intangible.
 
 > 1 C: "1. INTANGIBLE: no physical form"
 
-N040 · It is made and used at the same moment, Shakuntala cannot stay at home. That makes a service inseparable.
+N042 · The second. It is made and used at the same moment, so Shakuntala cannot stay at home. That makes a service inseparable.
 
 > 1 C: "2. INSEPARABLE: made and used together"
 
-N041 · It is different each time. In the morning she is fresh, and in the evening tired.
+N043 · The third. It is not the same each time. In the morning she is fresh, and in the evening tired. So a service is variable.
 
 > 1 C: "3. VARIABLE: depends on who serves, and when"
 
-N042 · You cannot store it, an hour without a customer is gone forever. That is called perishability.
+N044 · The fourth. You cannot store it. An hour without a customer is gone forever. That is called perishability.
 
 > 1 C: "4. PERISHABLE: cannot be stored"
 
-N043 · And with a bank there is one more trait, fiduciary trust, because people hand over their savings to you.
+N045 · And a bank has one more trait. People hand over their savings, and you must look after them as if they were your own. This is called fiduciary trust.
 
 > 1 C: "5. TRUST (fiduciary)"
 
-N044 · From two to three nobody came to the counter. Can Chethan save up this hour for Monday? Which trait is this?
+N046 · From two to three nobody came to the counter. Can Chethan save up this hour for Monday? Which trait is this?
 
 > 1 C: "Empty hour at the counter → saved for Monday? Which trait?" · H: 7 s
 
-N045 · No. It is perishable.
+N047 · No. It is perishable.
 
 > 1 C: "Perishability"
 
 ## Who makes the price?
 
-N046 · How does a bank arrive at the price of a loan? Shakuntala counts milk, sugar, gas.
+N048 · Now let us go back to one P that needs a closer look, the price. How does a bank arrive at the price of a loan? Shakuntala counts milk, sugar and gas.
 
 > 1 C: "How is a price made?"
 
-N047 · The bank counts what its own money costs. Then the work. Then the danger that somebody does not pay.
+N049 · The bank counts what its own funds cost, then its staff and other running costs, and then the risk that somebody does not pay back.
 
 > 1 C: "COST OF FUNDS + OPERATING COST + RISK"
 
-N048 · Then it looks at what the others take.
+N050 · Then it looks at what other banks are charging.
 
 > 1 C: "+ COMPETITORS"
 
-N049 · And whether people run away if the price goes up.
+N051 · And whether people run away if the price goes up.
 
 > 1 C: "+ how SENSITIVE the customer is"
 
-N050 · In the paper the answer was that it is above all the risk which decides, on the advice of the risk department.
+N052 · And which of these decides most? In a past exam the answer was the risk, on the advice of the bank's risk management team.
 
 > 1 C: "Main driver (asked): RISK PROFILING, advised by the RISK MANAGEMENT team"
 
-N051 · A customer who has five products with the same bank may get a better price. This is relationship pricing.
+N053 · A customer who has five products with the same bank may get a better price. This is relationship pricing.
 
 > 1 C: "RELATIONSHIP PRICING: better price for the whole relationship"
 
-N052 · And whatever it costs, it must be stated openly.
+N054 · And whatever it costs, it must be stated openly.
 
 > 1 C: "TRANSPARENT: rates and charges shown openly"
 
-N053 · Two teachers ask for the same personal loan. One always paid on time, the other was often late, and she pays two per cent more. What has made the difference?
+N055 · Two teachers ask for the same personal loan. One always paid on time, the other was often late, and she pays two per cent more. What has made the difference?
 
 > 1 C: "Same loan, 2 % more for the late payer → why?" · H: 7 s
 
-N054 · The risk.
+N056 · The risk.
 
 > 1 C: "Risk"
 
 ## Ponnampet, Lakshmantirtha Commercial Bank
 
-N055 · Now some practice. In Ponnampet, Harshitha of Lakshmantirtha Commercial Bank walks through her branch, and names what she sees.
+N057 · Now some practice. In Ponnampet, Harshitha of Lakshmantirtha Commercial Bank walks through her branch, and names what she sees.
 
 > 1 C: "Case: Lakshmantirtha Commercial Bank, Ponnampet · Harshitha"
 
-N056 · A clerk speaks Kodava with an old lady. Which P?
+N058 · A clerk speaks Kodava with an old lady. Which P?
 
 > 1 C: "Q1. Clerk speaks the lady's language → ?" · H: 5 s
 
-N057 · People.
+N059 · People.
 
 > 1 C: "People"
 
-N058 · A poster for gold loans hangs in the window. Which one is this?
+N060 · A poster for gold loans hangs in the window. Which one is this?
 
 > 1 C: "Q2. Poster in the window → ?" · H: 5 s
 
-N059 · Promotion.
+N061 · Promotion.
 
 > 1 C: "Promotion"
 
-N060 · The fee for a locker has gone up. Which one now?
+N062 · The fee for a locker has gone up. Which one now?
 
 > 1 C: "Q3. Locker fee up → ?" · H: 5 s
 
-N061 · Price.
+N063 · Price.
 
 > 1 C: "Price"
 
-N062 · And Mr Rego, the manager, says, we have four Ps, that must do. What does she answer?
+N064 · And Mr Rego, the manager, says, we have four Ps, that must do. What does she answer?
 
 > 1 C: "Q4. "Four Ps are enough" → ?" · H: 7 s
 
-N063 · For soap, yes. A service needs seven.
+N065 · For soap, yes. A service needs seven.
 
 > 1 C: "Services: 7 Ps"
 
 ## Five questions, the way they come in the paper
 
-N064 · Let us take five questions of the kind that comes in the paper. One. Which three Ps are added for services?
+N066 · Let us take five questions of the kind that comes in the paper. One. Which three Ps are added for services?
 
 > 1 C: "1. Three added Ps?" · H: 9 s
 
-N065 · People, process and physical evidence.
+N067 · People, process and physical evidence.
 
 > 1 C: "People · Process · Physical Evidence"
 
-N066 · Two. Internet banking and cash machines. Which P?
+N068 · Two. Internet banking and cash machines. Which P?
 
 > 1 C: "2. Internet banking, ATMs?" · H: 5 s
 
-N067 · Place.
+N069 · Place.
 
 > 1 C: "Place"
 
-N068 · Three. Interest on a deposit. Which P?
+N070 · Three. Interest on a deposit. Which P?
 
 > 1 C: "3. Interest on deposits?" · H: 5 s
 
-N069 · Price.
+N071 · Price.
 
 > 1 C: "Price"
 
-N070 · Four. What does physical evidence mean?
+N072 · Four. What does physical evidence mean?
 
 > 1 C: "4. Physical evidence?" · H: 7 s
 
-N071 · Everything that a customer can see and touch, although the service itself is invisible.
+N073 · Everything that a customer can see and touch, although the service itself is invisible.
 
 > 1 C: "Tangible surroundings and cues"
 
-N072 · Five. Is presence one of the seven?
+N074 · Five. Is presence one of the seven?
 
 > 1 C: "5. "Presence" one of the 7?" · H: 5 s
 
-N073 · No.
+N075 · No.
 
 > 1 C: "No"
 
 ## From memory
 
-N074 · The napkin has dried. Before we finish, let us check three things from memory. One. The first four Ps?
+N076 · The napkin has dried. Before we finish, let us check three things from memory. One. The first four Ps?
 
 > 1 C: "Memory 1: the 4 Ps?" · H: 9 s
 
-N075 · Product, price, place, promotion. Two. What does it mean that a service is inseparable?
+N077 · Product, price, place, promotion. Two. What does it mean that a service is inseparable?
 
 > 1 C: "Memory 2: inseparable?" · H: 7 s
 
-N076 · It is made and used at the same moment. And the last one. Which P has lost its walls?
+N078 · It is made and used at the same moment. And the last one. Which P has lost its walls?
 
 > 1 C: "Memory 3: P without walls?" · H: 5 s
 
-N077 · Place.
+N079 · Place.
 
 > 1 C: "Place"
 
-N078 · Yes, seven things. But Chethan has added an eighth, quite small, at the bottom. She laughs.
+N080 · Yes, seven things. But Chethan has added an eighth, quite small, at the bottom. She laughs.
 
 > 1 M: centre "C01b: the seven Ps" · "Product (core), price (interest, fees), place (no walls), promotion" · "People, process, physical evidence" · "Service: intangible, inseparable, variable, perishable, trust" · "Price: cost, work, risk, others" · "Not: presence, priority"
 
-N079 · And how does it look in our own house? Is there a ramp at our door, and how big must the notice board be?
+N081 · And how does our own branch look? Is there a ramp at the door, and how big must the notice board be?
 
 > 1 C: "Homework: our own branch: a ramp? how big is the notice board?"
 
-N080 · Govinda, by the way, has bought a sponge this morning.
+N082 · Govinda, by the way, has bought a sponge this morning.
 
 > 1 C: "Next: the branch"
