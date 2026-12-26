@@ -14,63 +14,63 @@ N001 · Vanajakshi has drawn a line down the middle of a page. On the left it sa
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · She wants to lend her money to the state for ten years. Can she lose by it? This was your question.
+N002 · At the end of our last class you were asked, if she lends her money to the government for ten years, can she lose?
 
 > 1 C: "Homework: lend to the Government for 10 years: can she lose?"
 
-N003 · If she waits for ten years, no. If she must sell before, yes.
+N003 · If she keeps the bond for ten years, no. If she must sell it earlier, yes, she can.
 
 > 1 C: "Held to the end: no · sold early: possible"
 
-N004 · Let us see why.
+N004 · Let us see how that is possible.
 
 > 1 C: "Why?"
 
 ## A promise with a coupon
 
-N005 · A bond is a loan. She lends, and the state writes, I pay you seven per cent every year, and in ten years I give you back your hundred rupees.
+N005 · A bond is a loan. She lends a hundred rupees. The government promises her seven per cent interest every year, and her hundred rupees back after ten years.
 
 > 1 C: "BOND = a loan: interest + money back at the end"
 
-N006 · The seven per cent is called the coupon. For it never changes, and it is always reckoned on the hundred.
+N006 · The seven per cent is called the coupon. It is fixed, and it is always calculated on the face value, on the hundred rupees.
 
 > 1 C: "COUPON: fixed interest on the FACE VALUE · Government: paid HALF-YEARLY"
 
-N007 · And the name of the paper already tells you everything. Seven point seven five per cent, November twenty-six.
+N007 · The name of a bond tells you almost everything. Take this one: seven point seven five per cent, November twenty twenty-six.
 
 > 1 C: ""7.75 % November 26""
 
-N008 · What is the coupon, and when does it end?
+N008 · What is its coupon, and when does it mature?
 
 > 1 C: "Coupon? · maturity?" · H: 6 s
 
-N009 · Seven point seven five per cent, and in November twenty twenty-six.
+N009 · The coupon is seven point seven five per cent, and it matures in November twenty twenty-six.
 
 > 1 C: "7.75 % · November 2026, at face value"
 
 ## The seesaw
 
-N010 · Now comes the point where one can lose. She has her paper with seven per cent. A year later, new ones pay eight.
+N010 · Now to the danger. She has a bond with seven per cent. A year later, the government issues new bonds with eight per cent.
 
 > 1 C: "Her bond: 7 % · new bonds: 8 %"
 
-N011 · She wants to sell hers. Who will pay a hundred for seven, if he gets eight for a hundred? Nobody. She must go down with the price.
+N011 · She wants to sell her old one. Will anybody pay a hundred rupees for seven per cent, when a new bond gives eight? No. So she must lower her price.
 
 > 1 C: "Nobody pays 100 for 7 % when 8 % is offered → price falls"
 
-N012 · And if the new ones pay only six? Then all want hers. The price goes up.
+N012 · And if new bonds pay only six per cent? Then everybody wants her old one, and its price goes up.
 
 > 1 C: "New bonds at 6 % → her price RISES"
 
-N013 · Like on a seesaw. Rates up, prices down. Rates down, prices up.
+N013 · It is like a seesaw. When interest rates go up, bond prices go down. When interest rates go down, bond prices go up.
 
 > 1 C: "INVERSE: rates UP → prices DOWN · rates DOWN → prices UP"
 
-N014 · And the longer the paper still runs, the wilder the seesaw swings. This is measured by duration.
+N014 · And the longer a bond still has to run, the more its price moves. How strongly it moves is measured by duration.
 
 > 1 C: "DURATION: how strongly the price reacts · longer = more"
 
-N015 · RBI raises the rate. What happens to the price of old bonds?
+N015 · RBI raises the interest rate. What happens to the price of old bonds?
 
 > 1 C: "Rates rise → price of old bonds?" · H: 5 s
 
@@ -78,71 +78,71 @@ N016 · It falls.
 
 > 1 C: "Falls"
 
-N017 · And which one falls more, that with two years left, or that with twenty?
+N017 · Two bonds. One has two years left, the other has twenty. Which price falls more?
 
 > 1 C: "2 years left · 20 years left → which falls more?" · H: 5 s
 
-N018 · That with twenty.
+N018 · The one with twenty years.
 
 > 1 C: "20 years"
 
-N019 · And if she keeps it till the end, the seesaw does not matter to her. She gets a hundred.
+N019 · But if she keeps her bond until it matures, the seesaw does not hurt her. She gets her hundred rupees back.
 
 > 1 C: "Held to maturity: face value"
 
-N020 · If you want to know what you really earn, with price and coupon and the end together, you look at the yield to maturity.
+N020 · And if you want to know what a bond really earns until the end, with the price that you paid and all the coupons, you look at the yield to maturity.
 
 > 1 C: "YIELD TO MATURITY (YTM): total yearly return if held to the end"
 
 ## The state as debtor
 
-N021 · Can the state go bankrupt? In its own rupees, no. So there is no danger that it does not pay.
+N021 · Is there also a danger that the government does not pay? In its own rupees, no. So a government security has no default risk.
 
 > 1 C: "GOVERNMENT SECURITY: NO DEFAULT risk (in rupees)"
 
-N022 · There is only the seesaw.
+N022 · It has only interest rate risk, the seesaw.
 
 > 1 C: "Only INTEREST RATE risk"
 
-N023 · Where does she buy it? Directly from RBI, on the internet. For this she opens an account there.
+N023 · Where can she buy one? Directly from RBI, on the internet. The scheme is called RBI Retail Direct, and she opens an account there.
 
 > 1 C: "RBI RETAIL DIRECT: a RETAIL DIRECT GILT (RDG) account with RBI"
 
-N024 · From ten thousand rupees.
+N024 · She can start with ten thousand rupees.
 
 > 1 C: "Minimum: Rs 10,000 (gold bonds: 1 gram)"
 
-N025 · And is it free of tax, because it belongs to the state? Many believe that. No.
+N025 · And is the interest tax-free, because it comes from the government? Many people think so. But no, it is taxable.
 
 > 1 C: "TAX-FREE? NO: interest is TAXABLE (asked 3 times)"
 
-N026 · There was once a savings bond with seven point seven five per cent. From January twenty eighteen to May twenty twenty. From a thousand rupees, and with the word taxable in its name.
+N026 · There was once a savings bond of the government with seven point seven five per cent. It was sold from January twenty eighteen to May twenty twenty, and the word taxable was even in its name.
 
 > 1 C: "7.75 % SAVINGS (TAXABLE) BONDS, 2018: 10 January 2018 to 28 May 2020 · from Rs 1,000 · minors through guardians"
 
-N027 · Its follower has a rate which moves along.
+N027 · The savings bond that followed it has a floating rate, a rate that changes.
 
 > 1 C: "Now: FLOATING RATE SAVINGS BONDS, 2020 (Taxable)"
 
-N028 · A neighbour says, bonds of the state are always free of tax. Is he right?
+N028 · A neighbour says, government bonds are always tax-free. Is he right?
 
 > 1 C: ""Government bonds are always tax-free" → ?" · H: 5 s
 
-N029 · No.
+N029 · No. The interest is taxable.
 
 > 1 C: "Wrong"
 
 ## When everything costs more
 
-N030 · One worry remains. In ten years a hundred rupees buy less.
+N030 · One worry remains. In ten years, a hundred rupees will buy less than today.
 
 > 1 C: "In 10 years Rs 100 buys less"
 
-N031 · Against that there is a paper which grows with the prices. The inflation-indexed bond.
+N031 · For that there is the inflation-indexed bond. It grows with the prices.
 
 > 1 C: "INFLATION-INDEXED BOND: principal AND interest follow the price index"
 
-N032 · If prices rise by five per cent, her hundred becomes a hundred and five, and she gets interest on that.
+N032 · If prices rise by five per cent, her hundred rupees become a hundred and five, and the interest is calculated on a hundred and five.
 
 > 1 C: "100 → 105 → interest on 105"
 
@@ -150,7 +150,7 @@ N033 · And if prices should fall, she still gets back at least her hundred.
 
 > 1 C: "At the end: at least the FACE VALUE"
 
-N034 · A bond of one lakh, linked to prices. They rise by six per cent. On what sum is the interest reckoned now?
+N034 · She has an inflation-indexed bond of one lakh rupees. Prices rise by six per cent. On what amount is the interest calculated now?
 
 > 1 C: "Rs 1 lakh, prices + 6 % → interest on?" · H: 7 s
 
@@ -160,19 +160,19 @@ N035 · On one lakh six thousand.
 
 ## A bond without interest
 
-N036 · There is also a paper which pays nothing for years.
+N036 · The next bond pays no interest at all, for years. Why would anybody buy it?
 
 > 1 C: "Pays nothing for years?"
 
-N037 · One buys it for less than it says. For seventy, for instance, and at the end one gets a hundred. The thirty in between are the gain.
+N037 · Because it is sold at a discount. You pay seventy rupees, for example, and at the end you get a hundred. The thirty rupees are your gain. This is a zero coupon bond.
 
 > 1 C: "ZERO COUPON BOND: bought at a DISCOUNT, repaid at FACE VALUE"
 
-N038 · It swings the most on the seesaw, as everything comes only at the end.
+N038 · Its price reacts very strongly to interest rates, because all the money comes only at the end.
 
 > 1 C: "Reacts strongly to rates"
 
-N039 · Bought for sixty-four, repaid at a hundred. What has one earned on each paper?
+N039 · You buy a zero coupon bond for sixty-four rupees, and you get a hundred at the end. How much do you gain?
 
 > 1 C: "Bought at 64, repaid at 100 → gain?" · H: 6 s
 
@@ -182,129 +182,129 @@ N040 · Thirty-six rupees.
 
 ## Companies borrow too
 
-N041 · Companies borrow in the same way. For a new factory, or to pay old debts. Corporate bonds.
+N041 · Companies borrow in the same way, to build a new factory or to repay old debts. Those are corporate bonds.
 
 > 1 C: "CORPORATE BOND: to expand, repay debt, fund a project"
 
-N042 · If one cuts them into small pieces for people like you and me, they are retail bonds.
+N042 · If a bond is sold in small pieces to people like you and me, it is called a retail bond.
 
 > 1 C: "RETAIL BOND: small pieces for individual investors"
 
-N043 · And a strange one. It has no end at all. It pays, and pays, and the company may call it back someday.
+N043 · And there is a strange one, the perpetual bond. It has no maturity date. It pays interest for ever, and only the company may call it back one day.
 
 > 1 C: "PERPETUAL BOND: NO MATURITY · issuer may call it (e.g. banks' AT1)"
 
-N044 · A paper pays eight per cent for ever, and nobody owes you the hundred on any day. What is its name?
+N044 · A bond pays eight per cent, and it has no date on which you get your money back. What is it called?
 
 > 1 C: "8 % for ever, no end date → ?" · H: 5 s
 
-N045 · Perpetual.
+N045 · A perpetual bond.
 
 > 1 C: "Perpetual bond"
 
 ## The caterpillar
 
-N046 · And now to the one that is asked most of all. A bond which can turn into a share.
+N046 · And now the one that is asked most of all, the convertible bond. It is a bond that can be turned into shares.
 
 > 1 C: "CONVERTIBLE BOND (asked again and again)"
 
-N047 · As long as things go badly with the company, she has a bond, and gets her interest. If the share climbs, she turns it into shares, and climbs too.
+N047 · If the company does badly, she keeps the bond and gets her interest. If the share price climbs, she turns the bond into shares, and gains from that.
 
 > 1 C: "Share weak: keep the BOND · share rises: change into SHARES"
 
-N048 · For this right she pays with something. She gets a little less interest.
+N048 · For this right she pays a price. Her coupon is a little lower than on an ordinary bond.
 
 > 1 C: "Price of the right: LOWER coupon (good for the company)"
 
-N049 · And when she has changed, the company has one debt less, and one more owner.
+N049 · And when she converts, the company has less debt, and one more shareholder.
 
 > 1 C: "After conversion: less DEBT, more EQUITY, earnings per share diluted"
 
-N050 · Now there are three kinds. One must only ask, who decides?
+N050 · There are three kinds of convertible bonds, and the difference is who decides.
 
 > 1 C: "WHO DECIDES?"
 
-N051 · In the ordinary one, she does. She may, and she need not.
+N051 · In a regular convertible, the investor decides. She may convert, but she does not have to.
 
 > 1 C: "REGULAR: the INVESTOR may"
 
-N052 · In the mandatory one, nobody does. On the day it becomes shares.
+N052 · In a mandatory convertible, nobody decides. On a fixed day it must become shares.
 
 > 1 C: "MANDATORY: MUST become shares"
 
-N053 · And in the reverse one, the company does. And when will it do so? When the shares are worth little.
+N053 · And in a reverse convertible, the company decides. It will give her shares when their price has fallen.
 
 > 1 C: "REVERSE: the COMPANY decides · pays in shares when they have fallen"
 
-N054 · So this one is dangerous, and that is why it pays more.
+N054 · That is bad for her, so this bond pays a higher coupon.
 
 > 1 C: "So a HIGHER coupon"
 
-N055 · A paper pays eleven per cent, and at the end the company may give back shares instead of money. Which one?
+N055 · A bond pays eleven per cent, and at the end the company may give shares instead of money. Which kind is it?
 
 > 1 C: "11 %, company may repay in shares → which?" · H: 6 s
 
-N056 · Reverse convertible.
+N056 · A reverse convertible.
 
 > 1 C: "Reverse convertible"
 
-N057 · And one pays five per cent, and she may change if she likes?
+N057 · Another bond pays five per cent, and the investor may change it into shares if she likes. Which kind is that?
 
 > 1 C: "5 %, she may change into shares → which?" · H: 5 s
 
-N058 · An ordinary convertible bond.
+N058 · A regular convertible.
 
 > 1 C: "Convertible bond"
 
 ## Nandigam, Nagavati Commercial Bank
 
-N059 · Now some practice. In Nandigam, Hemanth of Nagavati Commercial Bank has four people who ask about bonds.
+N059 · Now some practice. In Nandigam, four people ask Hemanth of Nagavati Commercial Bank about bonds.
 
 > 1 C: "Case: Nagavati Commercial Bank, Nandigam · Hemanth"
 
-N060 · One wants no interest at all now, but a large sum when his daughter is eighteen. Which bond fits?
+N060 · A father wants no interest now, but one large amount when his daughter turns eighteen. Which bond suits him?
 
 > 1 C: "Q1. No income now, a sum in 15 years → which bond?" · H: 7 s
 
-N061 · The zero coupon bond.
+N061 · A zero coupon bond.
 
 > 1 C: "Zero coupon"
 
-N062 · One is afraid of rising prices. Which one for her?
+N062 · A widow is afraid that prices will rise. Which bond suits her?
 
 > 1 C: "Q2. Fear of inflation → ?" · H: 6 s
 
-N063 · The inflation-indexed one.
+N063 · An inflation-indexed bond.
 
 > 1 C: "Inflation-indexed"
 
-N064 · One must sell in a year, and rates are just rising. What does he warn her of?
+N064 · A man must sell his bonds within a year, and interest rates are rising. What should Hemanth warn him about?
 
 > 1 C: "Q3. Must sell in a year, rates rising → danger?" · H: 6 s
 
-N065 · That the price falls.
+N065 · The price of his bonds may fall.
 
 > 1 C: "Price falls"
 
-N066 · And Mrs Saldanha, the manager, says, with reverse convertibles the investor decides. Is that right?
+N066 · And Mrs Saldanha, the manager, says, in a reverse convertible the investor decides. Is that right?
 
 > 1 C: "Q4. Reverse convertible: investor decides?" · H: 5 s
 
-N067 · No. The company.
+N067 · No. The company decides.
 
 > 1 C: "No: the issuer"
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. What makes a convertible bond different from an ordinary one?
+N068 · Five from the paper. One. What is special about a convertible bond?
 
 > 1 C: "1. Convertible: special feature?" · H: 7 s
 
-N069 · It can be changed into shares.
+N069 · It can be converted into shares.
 
 > 1 C: "Can be converted into equity shares"
 
-N070 · Two. Which bond pays no periodic interest?
+N070 · Two. Which bond pays no regular interest?
 
 > 1 C: "2. No periodic interest?" · H: 5 s
 
@@ -312,7 +312,7 @@ N071 · The zero coupon bond.
 
 > 1 C: "Zero coupon bond"
 
-N072 · Three. If rates fall, what do prices do?
+N072 · Three. Interest rates fall. What happens to bond prices?
 
 > 1 C: "3. Rates fall → bond prices?" · H: 5 s
 
@@ -320,7 +320,7 @@ N073 · They rise.
 
 > 1 C: "Rise"
 
-N074 · Four. Is the interest on bonds of the state taxable?
+N074 · Four. Is the interest on government bonds taxable?
 
 > 1 C: "4. Interest on Government bonds: taxable?" · H: 5 s
 
@@ -328,7 +328,7 @@ N075 · Yes.
 
 > 1 C: "Yes"
 
-N076 · Five. With whom does one open the account to buy them directly?
+N076 · Five. If you buy government bonds through Retail Direct, with whom do you open the account?
 
 > 1 C: "5. Retail Direct account with?" · H: 5 s
 
@@ -338,27 +338,27 @@ N077 · With RBI.
 
 ## From memory
 
-N078 · The page has filled up, so let us check three things from memory. One. Who decides in the three convertibles?
+N078 · The page has filled up, so let us check three things from memory. One. Regular, mandatory, reverse. Who decides in each of these convertibles?
 
 > 1 C: "Memory 1: who decides: regular · mandatory · reverse?" · H: 10 s
 
-N079 · The investor, nobody, the company. Two. What does duration tell?
+N079 · In the regular one the investor, in the mandatory one nobody, in the reverse one the company. Two. What does duration tell you?
 
 > 1 C: "Memory 2: duration?" · H: 6 s
 
-N080 · How strongly the price swings with the rate. And the last one. What is a perpetual bond?
+N080 · How strongly the price of a bond moves when interest rates change. And the last one. What is special about a perpetual bond?
 
 > 1 C: "Memory 3: perpetual?" · H: 5 s
 
-N081 · One without an end.
+N081 · It has no maturity date.
 
 > 1 C: "No maturity"
 
-N082 · Vanajakshi writes, bond, exactly on the line. If I wait, on the left, she says. If I must run, on the right.
+N082 · Vanajakshi writes the word bond exactly on the line. If I can wait, it belongs on the left, she says. If I must sell in a hurry, on the right.
 
 > 1 M: centre "D02b: bonds" · "Coupon on face value · seesaw: rates up, prices down · longer swings more" · "Government: no default, taxable, Retail Direct from Rs 10,000" · "Inflation-indexed · zero coupon · perpetual · corporate, retail" · "Convertible: investor · mandatory: must · reverse: company"
 
-N083 · And if she falls ill, or dies tomorrow? For this her page has no column yet.
+N083 · And if she falls ill, or dies tomorrow? For that, her page has no column yet.
 
 > 1 C: "Homework: illness or death: what is missing on her page?"
 
