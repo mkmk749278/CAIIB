@@ -168,7 +168,7 @@ And Mrs Tellis, the manager, calculates the market capitalisation with the face 
 
 The market price of the share.
 
-Five from the paper. One. What is the basic aim of investing? (pause 6 seconds)
+Let us take five questions of the kind that comes in the paper. One. What is the basic aim of investing? (pause 6 seconds)
 
 The highest return for the lowest risk.
 

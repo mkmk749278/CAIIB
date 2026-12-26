@@ -162,7 +162,7 @@ And Mr Fernandez, the branch manager, asks, can our branch offer this service on
 
 No. Only through a group company, and with the approval of RBI.
 
-Five from the paper. One. What is the minimum investment for portfolio management? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. What is the minimum investment for portfolio management? (pause 5 seconds)
 
 Fifty lakh rupees.
 

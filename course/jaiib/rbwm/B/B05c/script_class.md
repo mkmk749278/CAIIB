@@ -306,7 +306,7 @@ N070 · Never.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. Which paper of a company shows who may operate the account?
+N071 · And now five short ones, as they come in the exam. One. Which paper of a company shows who may operate the account?
 
 > 1 C: "1. Company: who may operate? Which paper?" · H: 6 s
 

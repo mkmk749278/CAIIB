@@ -170,7 +170,7 @@ And Mrs Saldanha, the manager, says, in a reverse convertible the investor decid
 
 No. The company decides.
 
-Five from the paper. One. What is special about a convertible bond? (pause 7 seconds)
+And now five short ones, as they come in the exam. One. What is special about a convertible bond? (pause 7 seconds)
 
 It can be converted into shares.
 

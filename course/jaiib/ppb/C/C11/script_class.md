@@ -1,6 +1,6 @@
 # C11 · "The Lady with the Torch" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of C11 (IS audit, audit trail, committees, honeypot, biometrics, keys, digital signature)
+- Status: **c1.5 LOCKED (26 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C7.4, C7.5, C7.6, C7.8, C8.1 (information system audit, security governance, cryptography, digital signature).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Bhargavi (information systems auditor). Case: Dihing Commercial Bank, Digboi: Moushumi, Bhupen, Nabin.
@@ -66,7 +66,7 @@ N013 · And sometimes the computer is her helper. Her own audit software reads a
 
 > 1 C: "WITH the computer: audit software (CAAT) checks ALL entries"
 
-N014 · Bhargavi gives the system a false entry on purpose, and looks whether it refuses. Around, or through the computer?
+N014 · Bhargavi gives the system a false entry on purpose, and checks whether it refuses. Around, or through the computer?
 
 > 1 C: "Test entry to see if it is refused → around or through?" · H: 5 s
 
@@ -76,7 +76,7 @@ N015 · Through.
 
 ## Footprints
 
-N016 · To look through the computer, she needs to see what happened inside it. So she asks one question. On the ninth of May somebody changed the address of Basappa. Who was that?
+N016 · To look through the computer, she needs to see what happened inside it. So she asks one question. On the ninth of May somebody changed Basappa's address. Who was that?
 
 > 1 C: "Who changed it?"
 
@@ -118,7 +118,7 @@ N025 · The audit committee only checks. Who makes the rules for the computers i
 
 > 1 C: "GOVERNANCE: three bodies"
 
-N026 · On top a committee of directors, the IT Strategy Committee. At least three of them, and the chairman must really understand computers.
+N026 · On top a committee of directors, the IT Strategy Committee. It has at least three directors, and the chairman must really understand computers.
 
 > 1 C: "IT STRATEGY COMMITTEE (Board level): at least 3 directors, independent chairman with 7 years of IT experience, every quarter"
 
@@ -134,7 +134,7 @@ N029 · He cannot work under the head of the computer department either, and he 
 
 > 1 C: "CISO does NOT report to the head of IT · no business targets"
 
-N030 · Where do such rules come from? From a man with a long name, G. Gopalakrishna. His committee wrote them in twenty ten.
+N030 · Where do such rules come from? From a committee of RBI, led by G. Gopalakrishna. It wrote them in twenty ten.
 
 > 1 C: "G. GOPALAKRISHNA COMMITTEE (2010): information security, cyber fraud"
 
@@ -216,7 +216,7 @@ N048 · Yes, a behavioural one, based on habit.
 
 ## Two keys
 
-N049 · A finger works at the desk. But what if the two people are five hundred kilometres apart? Our manager Gowri sends an electronic letter to the head office. How do they know that it is really from her? The answer is called public-key cryptography.
+N049 · A finger works at the desk. But what if the two people are five hundred kilometres apart? Our manager Gowri sends an electronic message to the head office. How do they know that it is really from her? The answer is called public-key cryptography.
 
 > 1 C: "Who really sent it?"
 
@@ -274,7 +274,7 @@ N062 · No. It goes to the Audit Committee of the Board.
 
 > 1 C: "ACB, independent"
 
-N063 · Nabin wants to know who changed a limit on Sunday at two in the night. Where does she look?
+N063 · Nabin wants to know who changed a limit on Sunday at two in the night. Where does Moushumi look?
 
 > 1 C: "Q2. Who changed it at 2 AM? → look at?" · H: 5 s
 

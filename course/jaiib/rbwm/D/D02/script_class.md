@@ -268,7 +268,7 @@ N061 · No. It belongs to category one.
 
 ## Five questions, the way they come in the paper
 
-N062 · Five from the paper. One. Which alternative asset is known for using borrowed money?
+N062 · Now five quick questions, the way the exam asks them. One. Which alternative asset is known for using borrowed money?
 
 > 1 C: "1. Alternative asset that uses leverage?" · H: 6 s
 

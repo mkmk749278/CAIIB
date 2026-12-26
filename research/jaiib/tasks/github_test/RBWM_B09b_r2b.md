@@ -188,7 +188,7 @@ The girl pays the interest already during her course. What does she get for it? 
 
 One per cent less interest.
 
-Five from the paper. One. What is the moratorium of an education loan? (pause 6 seconds)
+Five questions from past papers now. One. What is the moratorium of an education loan? (pause 6 seconds)
 
 The course, plus one year.
 

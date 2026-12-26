@@ -262,7 +262,7 @@ N059 · No.
 
 ## Five questions, the way they come in the paper
 
-N060 · Five from the paper. One. In which town is I-D-R-B-T?
+N060 · And now five short ones, as they come in the exam. One. In which town is I-D-R-B-T?
 
 > 1 C: "1. IDRBT is in?" · H: 5 s
 

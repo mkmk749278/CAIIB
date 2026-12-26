@@ -288,7 +288,7 @@ N065 · No. They are income from profession.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. How many heads of income are there?
+N066 · Now five quick questions, the way the exam asks them. One. How many heads of income are there?
 
 > 1 C: "1. Heads of income?" · H: 5 s
 

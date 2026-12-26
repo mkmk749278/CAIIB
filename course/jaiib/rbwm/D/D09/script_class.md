@@ -278,7 +278,7 @@ N063 · No. It needs one thousand crore.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. Financial services beside deposits and loans. What are they called?
+N064 · Let us take five questions of the kind that comes in the paper. One. Financial services beside deposits and loans. What are they called?
 
 > 1 C: "1. Selling others' products?" · H: 5 s
 

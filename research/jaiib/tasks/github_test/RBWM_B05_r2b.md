@@ -152,7 +152,7 @@ Mr Paulose, the manager, has six lakh in one deposit in his own bank. If it fail
 
 No. The insurance pays five lakh at the most.
 
-Five from the paper. One. Savings bank deposit. Who is the debtor? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. Savings bank deposit. Who is the debtor? (pause 5 seconds)
 
 The bank.
 

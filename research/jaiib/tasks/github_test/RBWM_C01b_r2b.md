@@ -162,7 +162,7 @@ And Mr Rego, the manager, says, we have four Ps, that must do. What does she ans
 
 For soap, yes. A service needs seven.
 
-Five from the paper. One. Which three Ps are added for services? (pause 9 seconds)
+Let us take five questions of the kind that comes in the paper. One. Which three Ps are added for services? (pause 9 seconds)
 
 People, process and physical evidence.
 

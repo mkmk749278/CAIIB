@@ -304,7 +304,7 @@ N069 · No. Compound interest gives more.
 
 ## Five questions, the way they come in the paper
 
-N070 · Five from the paper. One. We go back from a future value to today's value. What is this called?
+N070 · And now five short ones, as they come in the exam. One. We go back from a future value to today's value. What is this called?
 
 > 1 C: "1. Future → today: called?" · H: 5 s
 

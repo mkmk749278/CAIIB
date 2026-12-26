@@ -174,7 +174,7 @@ And Mr Fernandes Rao, the manager, says, over three years simple and compound in
 
 No. Compound interest gives more.
 
-Five from the paper. One. We go back from a future value to today's value. What is this called? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. We go back from a future value to today's value. What is this called? (pause 5 seconds)
 
 Discounting.
 

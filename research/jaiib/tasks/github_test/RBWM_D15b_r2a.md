@@ -186,7 +186,7 @@ And Mr Colaco, the manager, says, he can pay for the monthly oil of the machine 
 
 No. The fund is only for the new press.
 
-Five from the paper. One. In which method is the depreciation the same amount every year? (pause 5 seconds)
+Five questions from past papers now. One. In which method is the depreciation the same amount every year? (pause 5 seconds)
 
 In the straight line method.
 

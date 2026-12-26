@@ -298,7 +298,7 @@ N068 · A deepfake.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five from the paper. One. Who coined the term artificial intelligence, and when?
+N069 · Five questions from past papers now. One. Who coined the term artificial intelligence, and when?
 
 > 1 C: "1. Who coined AI, when?" · H: 6 s
 

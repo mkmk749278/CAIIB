@@ -284,7 +284,7 @@ N064 · To the district commission.
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. What kind of body was B-C-S-B-I?
+N065 · And now five short ones, as they come in the exam. One. What kind of body was B-C-S-B-I?
 
 > 1 C: "1. BCSBI was?" · H: 7 s
 

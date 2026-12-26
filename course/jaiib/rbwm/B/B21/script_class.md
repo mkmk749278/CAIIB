@@ -334,7 +334,7 @@ N076 · An exception report.
 
 ## Five questions, the way they come in the paper
 
-N077 · Five from the paper. One. Name the five elements of an M-I-S.
+N077 · Five questions from past papers now. One. Name the five elements of an M-I-S.
 
 > 1 C: "1. Five elements of an MIS?" · H: 10 s
 

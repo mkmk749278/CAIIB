@@ -276,7 +276,7 @@ N063 · For soap, yes. A service needs seven.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. Which three Ps are added for services?
+N064 · Let us take five questions of the kind that comes in the paper. One. Which three Ps are added for services?
 
 > 1 C: "1. Three added Ps?" · H: 9 s
 

@@ -298,7 +298,7 @@ N068 · The plain rate for one year.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five from the paper. One. What is the shortest time for a fixed deposit in rupees?
+N069 · Let us take five questions of the kind that comes in the paper. One. What is the shortest time for a fixed deposit in rupees?
 
 > 1 C: "1. Shortest?" · H: 5 s
 

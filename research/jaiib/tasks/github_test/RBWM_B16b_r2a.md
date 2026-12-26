@@ -160,7 +160,7 @@ And the fourth says, my app is a bank, it has no branches. What must stand behin
 
 A real bank with a licence.
 
-Five from the paper. One. May an account aggregator store the customer's data? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. May an account aggregator store the customer's data? (pause 5 seconds)
 
 No.
 

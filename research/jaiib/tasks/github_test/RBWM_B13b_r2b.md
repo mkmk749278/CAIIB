@@ -190,7 +190,7 @@ And a young man fears for the money in his app, if he loses the phone. Is there 
 
 No. It is in his bank account.
 
-Five from the paper. One. By what is a customer identified in U-P-I? (pause 6 seconds)
+Let us take five questions of the kind that comes in the paper. One. By what is a customer identified in U-P-I? (pause 6 seconds)
 
 By his virtual payment address.
 

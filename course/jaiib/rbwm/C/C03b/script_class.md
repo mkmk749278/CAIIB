@@ -250,7 +250,7 @@ N056 · The second factor.
 
 ## Five questions, the way they come in the paper
 
-N057 · Five from the paper. One. What are the three ways of mobile banking?
+N057 · And now five short ones, as they come in the exam. One. What are the three ways of mobile banking?
 
 > 1 C: "1. Three ways of mobile banking?" · H: 8 s
 

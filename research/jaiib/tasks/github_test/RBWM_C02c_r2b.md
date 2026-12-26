@@ -156,7 +156,7 @@ And Mr Baptist, the manager, wants ten machines without buying any. What does sh
 
 Brown label A-T-Ms.
 
-Five from the paper. One. Who owns a white label A-T-M? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. Who owns a white label A-T-M? (pause 5 seconds)
 
 A company that is not a bank.
 

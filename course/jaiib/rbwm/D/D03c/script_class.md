@@ -306,7 +306,7 @@ N070 · No. He only holds it for the legal heirs.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. Which number do you divide by the rate to find when money doubles?
+N071 · And now five short ones, as they come in the exam. One. Which number do you divide by the rate to find when money doubles?
 
 > 1 C: "1. Rule for doubling?" · H: 5 s
 

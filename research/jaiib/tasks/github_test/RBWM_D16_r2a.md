@@ -186,7 +186,7 @@ And Mr Nazareth, the manager, says, after twenty years she must leave the house.
 
 No. The payments stop, but she can stay in her house.
 
-Five from the paper. One. For whom is the reverse mortgage meant? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. For whom is the reverse mortgage meant? (pause 5 seconds)
 
 For senior citizens who live in their own house.
 

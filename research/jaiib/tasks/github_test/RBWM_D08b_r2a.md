@@ -180,7 +180,7 @@ And Mrs Mathias, the manager, says, you can sell the new house after one year wi
 
 No. If he sells it within three years, the benefit is taken back.
 
-Five from the paper. One. Within how many months must you buy the fifty-four E-C bonds? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. Within how many months must you buy the fifty-four E-C bonds? (pause 5 seconds)
 
 Within six months.
 

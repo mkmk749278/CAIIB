@@ -338,7 +338,7 @@ N077 · No. Twelve in a year.
 
 ## Five questions, the way they come in the paper
 
-N078 · Five from the paper. One. How many batches of NEFT are there in a day?
+N078 · Five questions from past papers now. One. How many batches of NEFT are there in a day?
 
 > 1 C: "1. NEFT: batches a day?" · H: 5 s
 

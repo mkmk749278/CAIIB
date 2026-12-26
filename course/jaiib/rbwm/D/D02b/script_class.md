@@ -296,7 +296,7 @@ N067 · No. The company decides.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. What is special about a convertible bond?
+N068 · And now five short ones, as they come in the exam. One. What is special about a convertible bond?
 
 > 1 C: "1. Convertible: special feature?" · H: 7 s
 

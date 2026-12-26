@@ -166,7 +166,7 @@ The house is sold for more than was owed. Mr Sequeira, the manager, says, we had
 
 No. It goes to the one who has a right to it.
 
-Five from the paper. One. Under which section is the demand notice sent? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. Under which section is the demand notice sent? (pause 5 seconds)
 
 Thirteen two.
 

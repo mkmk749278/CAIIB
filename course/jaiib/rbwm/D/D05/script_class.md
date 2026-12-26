@@ -278,7 +278,7 @@ N063 · No. Only through a group company, and with the approval of RBI.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. What is the minimum investment for portfolio management?
+N064 · And now five short ones, as they come in the exam. One. What is the minimum investment for portfolio management?
 
 > 1 C: "1. PMS minimum?" · H: 5 s
 

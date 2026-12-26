@@ -278,7 +278,7 @@ N063 · No. The bank is responsible for its agent.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. How is a direct selling agent paid?
+N064 · Let us take five questions of the kind that comes in the paper. One. How is a direct selling agent paid?
 
 > 1 C: "1. DSA paid by?" · H: 5 s
 

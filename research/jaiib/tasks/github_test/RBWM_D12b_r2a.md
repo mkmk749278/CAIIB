@@ -160,7 +160,7 @@ And Mr Sequeira Pinto, the manager, says, a fraud below one lakh does not have t
 
 No. Every fraud must be reported.
 
-Five from the paper. One. The name CERSAI begins with two words. What are they? (pause 6 seconds)
+Five questions from past papers now. One. The name CERSAI begins with two words. What are they? (pause 6 seconds)
 
 Central registry.
 

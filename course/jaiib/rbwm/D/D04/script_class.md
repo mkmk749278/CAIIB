@@ -288,7 +288,7 @@ N066 · The market price of the share.
 
 ## Five questions, the way they come in the paper
 
-N067 · Five from the paper. One. What is the basic aim of investing?
+N067 · Let us take five questions of the kind that comes in the paper. One. What is the basic aim of investing?
 
 > 1 C: "1. Basic aim of investment?" · H: 6 s
 

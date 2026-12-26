@@ -194,7 +194,7 @@ And a pensioner has died. His daughter, the nominee, wants to break the deposit 
 
 No. After a death there is no penalty.
 
-Five from the paper. One. What does a deposit earn after its date, if nobody claims it? (pause 7 seconds)
+Five questions from past papers now. One. What does a deposit earn after its date, if nobody claims it? (pause 7 seconds)
 
 The savings rate or the old rate, whichever is lower.
 

@@ -160,7 +160,7 @@ And Mr Dsouza, the manager, says, she can deduct that in the new regime as well.
 
 No. Only in the old regime.
 
-Five from the paper. One. What is the limit of section eighty C? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. What is the limit of section eighty C? (pause 5 seconds)
 
 One and a half lakh.
 

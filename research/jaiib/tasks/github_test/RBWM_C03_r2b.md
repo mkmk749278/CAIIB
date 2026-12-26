@@ -178,7 +178,7 @@ And Mr Gonsalves, the manager, says, we shall first inquire for two months, and 
 
 The shadow credit must come within ten working days, while the inquiry can take up to ninety days.
 
-Five from the paper. One. Reported within three working days, a theft by a stranger. The liability? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. Reported within three working days, a theft by a stranger. The liability? (pause 5 seconds)
 
 Zero.
 

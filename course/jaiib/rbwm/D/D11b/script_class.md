@@ -264,7 +264,7 @@ N060 · No. It was in section eighty double E.
 
 ## Five questions, the way they come in the paper
 
-N061 · Five from the paper. One. For the house in which you live, how much interest can you deduct in a year at most?
+N061 · And now five short ones, as they come in the exam. One. For the house in which you live, how much interest can you deduct in a year at most?
 
 > 1 C: "1. Own house: interest up to?" · H: 5 s
 

@@ -86,7 +86,7 @@ So far we always paid out money. Now Mr Patil from the textile mill telephones. 
 
 With a loan, the money goes out today. That is a fund-based facility.
 
-With a guarantee, or a letter of credit, nothing goes out. We only promise, if he does not pay, we will. Perhaps we shall never pay a rupee.
+With a guarantee, or a letter of credit, no money goes out, that is a non-fund-based facility. We only promise that if he does not pay, we will, and perhaps we shall never pay a rupee.
 
 Such a duty, that may come or may not come, is called a contingent liability.
 
@@ -100,7 +100,7 @@ Back to Jayaram. The house will cost twenty-five lakh. May I have all of it from
 
 No. A part must be yours, says Rahmath. Someone who has put in his own money will not walk away so easily.
 
-How much we lend, in per cent of the value, is the loan to value ratio, L-T-V.
+How much we lend, as a percentage of the property's value, is the loan to value ratio, L-T-V.
 
 RBI has set three limits. If the loan is up to thirty lakh, we may give up to ninety per cent.
 
@@ -188,7 +188,7 @@ And a contractor needs a promise in writing, so that the town gives him an order
 
 No. It is a guarantee, non-fund-based.
 
-Five from the paper. One. Which one usually runs longer, a home loan or a personal loan? (pause 4 seconds)
+And now five short ones, as they come in the exam. One. Which one usually runs longer, a home loan or a personal loan? (pause 4 seconds)
 
 The home loan.
 

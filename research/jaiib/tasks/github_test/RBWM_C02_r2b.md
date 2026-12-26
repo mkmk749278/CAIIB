@@ -150,7 +150,7 @@ And the bank wants to sell credit cards. It has six hundred branches, and few of
 
 Through the branches.
 
-Five from the paper. One. How big is the notice board, at least? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. How big is the notice board, at least? (pause 5 seconds)
 
 Two feet by two feet.
 

@@ -310,7 +310,7 @@ N071 · No. Income tax payers cannot join.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. What is the yearly premium of Jeevan Jyoti?
+N072 · Five questions from past papers now. One. What is the yearly premium of Jeevan Jyoti?
 
 > 1 C: "1. PMJJBY premium?" · H: 5 s
 

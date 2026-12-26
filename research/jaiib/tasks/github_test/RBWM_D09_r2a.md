@@ -162,7 +162,7 @@ And the bank would like to start its own insurance company. Its net worth is eig
 
 No. It needs one thousand crore.
 
-Five from the paper. One. Financial services beside deposits and loans. What are they called? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. Financial services beside deposits and loans. What are they called? (pause 5 seconds)
 
 Para-banking.
 

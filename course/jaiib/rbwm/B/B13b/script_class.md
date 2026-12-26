@@ -338,7 +338,7 @@ N077 · No. It is in his bank account.
 
 ## Five questions, the way they come in the paper
 
-N078 · Five from the paper. One. By what is a customer identified in U-P-I?
+N078 · Let us take five questions of the kind that comes in the paper. One. By what is a customer identified in U-P-I?
 
 > 1 C: "1. UPI: customer identified by?" · H: 6 s
 

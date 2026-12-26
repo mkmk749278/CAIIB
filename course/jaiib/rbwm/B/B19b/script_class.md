@@ -256,7 +256,7 @@ N058 · No. Only the borrower.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five from the paper. One. An award of the Lok Adalat is like the decree of which court?
+N059 · And now five short ones, as they come in the exam. One. An award of the Lok Adalat is like the decree of which court?
 
 > 1 C: "1. Award = decree of?" · H: 5 s
 

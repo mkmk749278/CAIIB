@@ -166,7 +166,7 @@ And he says, once the plan is ready, we never need to meet again. Is he right? (
 
 No. The plan must be reviewed every year.
 
-Five from the paper. One. What are the aims of wealth management? (pause 9 seconds)
+Five questions from past papers now. One. What are the aims of wealth management? (pause 9 seconds)
 
 To create wealth, to protect it, to make it grow, and to transfer it.
 

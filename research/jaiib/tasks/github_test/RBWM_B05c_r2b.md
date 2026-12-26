@@ -176,7 +176,7 @@ And a trustee of a hospital owes the bank a car loan. May it be paid from the ho
 
 Never.
 
-Five from the paper. One. Which paper of a company shows who may operate the account? (pause 6 seconds)
+And now five short ones, as they come in the exam. One. Which paper of a company shows who may operate the account? (pause 6 seconds)
 
 The board resolution.
 

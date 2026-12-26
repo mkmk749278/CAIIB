@@ -358,7 +358,7 @@ N082 · The bank must keep its share until the loans are paid.
 
 ## Five questions, the way they come in the paper
 
-N083 · Five from the paper. One. What does M-R-R stand for?
+N083 · Let us take five questions of the kind that comes in the paper. One. What does M-R-R stand for?
 
 > 1 C: "1. MRR?" · H: 6 s
 

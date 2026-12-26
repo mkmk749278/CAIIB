@@ -266,7 +266,7 @@ N060 · Brown label A-T-Ms.
 
 ## Five questions, the way they come in the paper
 
-N061 · Five from the paper. One. Who owns a white label A-T-M?
+N061 · Let us take five questions of the kind that comes in the paper. One. Who owns a white label A-T-M?
 
 > 1 C: "1. White label ATM: owner?" · H: 5 s
 

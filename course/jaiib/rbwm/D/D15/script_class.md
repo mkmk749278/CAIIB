@@ -300,7 +300,7 @@ N068 · No. Only a building loses value with age.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five from the paper. One. What are the three methods of valuing a property?
+N069 · Let us take five questions of the kind that comes in the paper. One. What are the three methods of valuing a property?
 
 > 1 C: "1. Three methods?" · H: 9 s
 

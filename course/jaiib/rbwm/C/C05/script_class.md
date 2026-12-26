@@ -278,7 +278,7 @@ N063 · Minus five.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. What is the long-term aim of C-R-M?
+N064 · Five questions from past papers now. One. What is the long-term aim of C-R-M?
 
 > 1 C: "1. Long-term aim of CRM?" · H: 7 s
 

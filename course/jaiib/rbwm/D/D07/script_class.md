@@ -280,7 +280,7 @@ N064 · No. The new regime is the same for all ages.
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. In the new regime, how large is the first slab, on which you pay nothing?
+N065 · Five questions from past papers now. One. In the new regime, how large is the first slab, on which you pay nothing?
 
 > 1 C: "1. New regime: first step free up to?" · H: 5 s
 

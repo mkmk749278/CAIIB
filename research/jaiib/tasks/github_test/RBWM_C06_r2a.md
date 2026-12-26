@@ -164,7 +164,7 @@ And a man claims fifty lakh for a loss, and the ombudsman believes him. How much
 
 Thirty lakh.
 
-Five from the paper. One. How many days must a customer wait after complaining to the bank? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. How many days must a customer wait after complaining to the bank? (pause 5 seconds)
 
 Thirty days.
 

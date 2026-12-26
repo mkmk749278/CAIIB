@@ -328,7 +328,7 @@ N075 · RBI.
 
 ## Five questions, the way they come in the paper
 
-N076 · Five from the paper. One. How many characters does an I-F-S-C have?
+N076 · Five questions from past papers now. One. How many characters does an I-F-S-C have?
 
 > 1 C: "1. IFSC: characters?" · H: 5 s
 

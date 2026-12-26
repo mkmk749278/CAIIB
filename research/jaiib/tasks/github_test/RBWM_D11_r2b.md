@@ -166,7 +166,7 @@ And Mr Mendonca, the manager, says, let him sign today, we will stamp the papers
 
 No. They must be stamped before he signs, or at the same time.
 
-Five from the paper. One. FOIR compares two things. What are they? (pause 7 seconds)
+Now five quick questions, the way the exam asks them. One. FOIR compares two things. What are they? (pause 7 seconds)
 
 All the monthly instalments, and the net monthly income.
 

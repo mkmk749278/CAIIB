@@ -166,7 +166,7 @@ And Mr Menezes, the manager, says, the fees of a doctor are his salary. Is that 
 
 No. They are income from profession.
 
-Five from the paper. One. How many heads of income are there? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. How many heads of income are there? (pause 5 seconds)
 
 Five.
 

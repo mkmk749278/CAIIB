@@ -176,7 +176,7 @@ And Mr Pandian, the manager, says, a card loan is safe, so we need little capita
 
 They are unsecured, with a risk weight of a hundred and fifty per cent.
 
-Five from the paper. One. Which was the first bank with a credit card in India? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. Which was the first bank with a credit card in India? (pause 5 seconds)
 
 The Central Bank of India.
 

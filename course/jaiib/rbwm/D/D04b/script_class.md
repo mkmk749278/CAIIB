@@ -292,7 +292,7 @@ N066 · No.
 
 ## Five questions, the way they come in the paper
 
-N067 · Five from the paper. One. How many unsold shares must an underwriter take?
+N067 · Five questions from past papers now. One. How many unsold shares must an underwriter take?
 
 > 1 C: "1. Unsold shares: underwriter takes?" · H: 7 s
 

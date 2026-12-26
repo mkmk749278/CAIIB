@@ -258,7 +258,7 @@ N058 · Loss. It is under a tenth.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five from the paper. One. For how long is an asset substandard, at most?
+N059 · Let us take five questions of the kind that comes in the paper. One. For how long is an asset substandard, at most?
 
 > 1 C: "1. Substandard: up to?" · H: 5 s
 

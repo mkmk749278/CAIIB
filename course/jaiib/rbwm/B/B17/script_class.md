@@ -278,7 +278,7 @@ N063 · Many languages.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. Which bank has the passbook machine Swayam?
+N064 · Let us take five questions of the kind that comes in the paper. One. Which bank has the passbook machine Swayam?
 
 > 1 C: "1. SWAYAM belongs to?" · H: 5 s
 

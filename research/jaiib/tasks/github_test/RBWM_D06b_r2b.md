@@ -150,7 +150,7 @@ Mrs Lobo, the manager, says, everybody with an O-C-I card is a non-resident. Is 
 
 No. Only the days decide.
 
-Five from the paper. One. How many days make a person a resident by the first test? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. How many days make a person a resident by the first test? (pause 5 seconds)
 
 A hundred and eighty-two.
 

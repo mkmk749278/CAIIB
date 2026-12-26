@@ -186,7 +186,7 @@ His sister can sell her plot today for fifty-seven lakh, or in a year for sevent
 
 Wait. Fifty-seven lakh would grow only to about sixty-one lakh fifty-six thousand.
 
-Five from the paper. One. After how many months is the gain on a house long-term? (pause 5 seconds)
+Now five quick questions, the way the exam asks them. One. After how many months is the gain on a house long-term? (pause 5 seconds)
 
 After more than twenty-four months.
 

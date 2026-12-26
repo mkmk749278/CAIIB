@@ -138,7 +138,7 @@ And Mr Dantas, the manager, says, sell them unit-linked plans, they can take the
 
 No. The money is locked for five years.
 
-Five from the paper. One. Which life policy pays nothing if you live to the end of the term? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. Which life policy pays nothing if you live to the end of the term? (pause 5 seconds)
 
 Term insurance.
 

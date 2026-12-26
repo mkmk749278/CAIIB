@@ -306,7 +306,7 @@ N070 · That is the rate for a year. He must use the rate for one month.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. What does n stand for in the E-M-I formula?
+N071 · Five questions from past papers now. One. What does n stand for in the E-M-I formula?
 
 > 1 C: "1. n = ?" · H: 5 s
 

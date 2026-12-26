@@ -230,7 +230,7 @@ Then he reads that RBI wants a leverage ratio of three and a half per cent. We h
 
 That is the equity multiplier, ten times. RBI's ratio is Tier one capital by the total exposure.
 
-Five from the paper. One. Fee income, net interest income, operating cost. Which of them is taken away in the formula of the return on assets? (pause 6 seconds)
+Let us take five questions of the kind that comes in the paper. One. Fee income, net interest income, operating cost. Which of them is taken away in the formula of the return on assets? (pause 6 seconds)
 
 The operating cost.
 

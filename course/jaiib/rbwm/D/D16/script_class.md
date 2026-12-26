@@ -324,7 +324,7 @@ N075 · No. The payments stop, but she can stay in her house.
 
 ## Five questions, the way they come in the paper
 
-N076 · Five from the paper. One. For whom is the reverse mortgage meant?
+N076 · And now five short ones, as they come in the exam. One. For whom is the reverse mortgage meant?
 
 > 1 C: "1. Meant for?" · H: 5 s
 

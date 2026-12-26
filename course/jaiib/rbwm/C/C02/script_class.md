@@ -254,7 +254,7 @@ N057 · Through the branches.
 
 ## Five questions, the way they come in the paper
 
-N058 · Five from the paper. One. How big is the notice board, at least?
+N058 · Now five quick questions, the way the exam asks them. One. How big is the notice board, at least?
 
 > 1 C: "1. Notice board, at least?" · H: 5 s
 

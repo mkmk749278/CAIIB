@@ -292,7 +292,7 @@ N067 · No. It is a depository participant.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. What are the names of the two depositories?
+N068 · And now five short ones, as they come in the exam. One. What are the names of the two depositories?
 
 > 1 C: "1. Two depositories?" · H: 6 s
 

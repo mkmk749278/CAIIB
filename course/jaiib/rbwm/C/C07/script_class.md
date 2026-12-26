@@ -300,7 +300,7 @@ N068 · What other banks do, and what changes in the market.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five from the paper. One. What are the four parts of a marketing information system?
+N069 · Let us take five questions of the kind that comes in the paper. One. What are the four parts of a marketing information system?
 
 > 1 C: "1. Four parts of an MKIS?" · H: 11 s
 

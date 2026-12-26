@@ -178,7 +178,7 @@ And in the end she counts whether more customers have come. Which stage is that?
 
 Control.
 
-Five from the paper. One. What are the four stages, in order? (pause 10 seconds)
+Five questions from past papers now. One. What are the four stages, in order? (pause 10 seconds)
 
 Analysis, planning, implementation, control.
 

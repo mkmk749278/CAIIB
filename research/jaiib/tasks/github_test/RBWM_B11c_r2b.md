@@ -158,7 +158,7 @@ And a company wants cards for its drivers, where all is paid at the end of each 
 
 Charge cards.
 
-Five from the paper. One. Within how many working days must a card be closed? (pause 5 seconds)
+Five questions from past papers now. One. Within how many working days must a card be closed? (pause 5 seconds)
 
 Within seven.
 

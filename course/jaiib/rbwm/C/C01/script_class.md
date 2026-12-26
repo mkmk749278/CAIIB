@@ -312,7 +312,7 @@ N071 · Control.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. What are the four stages, in order?
+N072 · Five questions from past papers now. One. What are the four stages, in order?
 
 > 1 C: "1. Four stages?" · H: 10 s
 

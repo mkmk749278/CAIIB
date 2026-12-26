@@ -172,7 +172,7 @@ Mr Mohan, the manager, writes on a poster, your money grows by eighteen per cent
 
 The plain rate for one year.
 
-Five from the paper. One. What is the shortest time for a fixed deposit in rupees? (pause 5 seconds)
+Let us take five questions of the kind that comes in the paper. One. What is the shortest time for a fixed deposit in rupees? (pause 5 seconds)
 
 Seven days.
 

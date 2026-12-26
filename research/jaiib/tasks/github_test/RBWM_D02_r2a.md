@@ -158,7 +158,7 @@ And Mr Lobo Prabhu, the manager, says, an angel fund belongs to category three. 
 
 No. It belongs to category one.
 
-Five from the paper. One. Which alternative asset is known for using borrowed money? (pause 6 seconds)
+Now five quick questions, the way the exam asks them. One. Which alternative asset is known for using borrowed money? (pause 6 seconds)
 
 The hedge fund.
 

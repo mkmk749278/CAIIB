@@ -292,7 +292,7 @@ N067 · No. The higher return is only possible, not certain.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. What is the basic trade-off of an investor?
+N068 · Now five quick questions, the way the exam asks them. One. What is the basic trade-off of an investor?
 
 > 1 C: "1. Basic trade-off?" · H: 5 s
 

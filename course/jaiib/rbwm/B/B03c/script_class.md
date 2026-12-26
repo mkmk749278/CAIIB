@@ -298,7 +298,7 @@ N068 · No. No incentive from the insurer, not even as a gift.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five from the paper. One. A joint locker, both must sign, there is a nominee. One of the two dies. Who gets access?
+N069 · Let us take five questions of the kind that comes in the paper. One. A joint locker, both must sign, there is a nominee. One of the two dies. Who gets access?
 
 > 1 C: "1. Joint locker, nominee, one dies → access?" · H: 7 s
 

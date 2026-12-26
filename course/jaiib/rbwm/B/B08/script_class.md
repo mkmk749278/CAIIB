@@ -284,7 +284,7 @@ N065 · Eight thousand seven hundred and fifty rupees.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower?
+N066 · Let us take five questions of the kind that comes in the paper. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower?
 
 > 1 C: "1. Loan Rs 25 lakh: minimum margin?" · H: 6 s
 

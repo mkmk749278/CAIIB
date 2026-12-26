@@ -154,7 +154,7 @@ And a customer gets a new PIN at the machine of another bank. Is there an interc
 
 No.
 
-Five from the paper. One. In which town is I-D-R-B-T? (pause 5 seconds)
+And now five short ones, as they come in the exam. One. In which town is I-D-R-B-T? (pause 5 seconds)
 
 In Hyderabad.
 

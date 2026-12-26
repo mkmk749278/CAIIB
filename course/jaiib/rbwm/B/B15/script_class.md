@@ -270,7 +270,7 @@ N061 · No. For that she must be in India.
 
 ## Five questions, the way they come in the paper
 
-N062 · Five from the paper. One. What links all branches to one database?
+N062 · Now five quick questions, the way the exam asks them. One. What links all branches to one database?
 
 > 1 C: "1. All branches, one database?" · H: 5 s
 

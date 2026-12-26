@@ -326,7 +326,7 @@ N075 · Wait. Fifty-seven lakh would grow only to about sixty-one lakh fifty-six
 
 ## Five questions, the way they come in the paper
 
-N076 · Five from the paper. One. After how many months is the gain on a house long-term?
+N076 · Now five quick questions, the way the exam asks them. One. After how many months is the gain on a house long-term?
 
 > 1 C: "1. House: long-term after?" · H: 5 s
 
