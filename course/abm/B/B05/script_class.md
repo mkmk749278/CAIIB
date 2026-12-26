@@ -1,5 +1,5 @@
 # B05 · "Career Path, Talent Management, and Succession Planning" · CLASS EDITION (r1, with cue sheet)
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9; last open facts read in open papers: Schein's eight anchors (PMC5600941, PMC9821735), Hankin 1997 (PMC6372409), replacement against succession planning (PMC4825495, PMC13183841)
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9; last open facts read in open papers: Schein's eight anchors (PMC5600941, PMC9821735), Hankin 1997 (PMC6372409), replacement against succession planning (PMC4825495, PMC13183841) · second listen before recording, 26 Dec 2026, r7: 9 / 9 / 9.5 / 9, mended
 - Plan: gemini_ABM_PLAN_B_r1.md §B05 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B04 → B05 → B06.
 - Syllabus: B2.4 (Career Path Planning — career planning vs management vs development, four career stages and book variations, Driver's four career concepts, Schein's career anchors, Rousseau's psychological contract, Dalton–Thompson–Price four career roles), B2.6 (Talent Management — McKinsey 'War for Talent', Kahn's employee engagement, Ulrich's multiplicative 3 Cs of Talent vs Attracting/Retaining 3 Cs), B2.7 (Succession Planning — succession vs career vs replacement planning, Kurt Lewin's 3-step change model, knowledge management link).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B05_r1_part2.md, rows cited as [F1]–[F11]. Sums: one conceptual multiplicative illustration for Ulrich's 3 Cs (explicitly framed as a way to picture the idea, not a measured score; verified two ways with basic calculator key presses).
@@ -80,7 +80,7 @@ N020 · Stage four is Disengagement, above sixty or so. The officer slowly hands
 N021 · Keep those four words in order with one short line: Explore, Establish, Maintain, Disengage, four chapters of a working life.
 > 1 C: hook card 1 "Explore, Establish, Maintain, Disengage — four chapters of a working life"
 
-N022 · The names and ages change from book to book. One university text says trial, advancement, mid-career and late career. Douglas Hall has five stages. They begin with entry and progress. Then come mid-career and later career, and last, the end of career. So if an option uses a different label, match the idea and not the birthday.
+N022 · The names and ages change from book to book. One university text says trial, advancement, mid-career and late career. Douglas Hall has five stages. The first two are entry and progress. The next two are mid-career and later career. And the last is the end of career. So if an option uses a different label, match the idea and not the birthday.
 > 1 N: "Note: books differ on labels & ages (Trial/Advancement/Mid/Late · Hall: Entry→Progress→Mid→Later→End)" [F2] [F3]
 
 N024 · Karthik and Ananya are only a few desks apart, and yet the same order would make one of them happy and the other one leave. Why? Because, as Michael Driver showed, people carry four very different pictures of what a good career looks like.
@@ -201,7 +201,7 @@ N065 · That question created a whole subject. In the late nineties, companies e
 N066 · In nineteen ninety-seven, Steven Hankin of McKinsey and Company called it the war for talent, and a book with that title followed in two thousand one. So when a question asks who brought in the term talent management, the expected answer is McKinsey and Company, nineteen ninety-seven.
 > 1 N: "Coined by McKinsey & Company (Steven Hankin, 1997) · book 2001" [F7]
 
-N067 · Talent management means attracting skilled people, developing them, engaging them, and keeping them, so that they grow along with what the bank needs. It is not a software, and it is not just filling empty chairs.
+N067 · Talent management means attracting skilled people, developing them, engaging them, and keeping them, so that they grow along with what the bank needs. It is not just a piece of software, and it is not just filling empty chairs.
 > 1 N: "Talent Management = attract, develop, engage & retain skilled people" [F7]
 
 N068 · So what should Raghavan do about the three who left? A pay rise for everybody costs a great deal and does not touch the reason. Stricter exit rules only make people angrier. When a question offers these, the better answer is training tied to clear career goals: it gives an officer a reason to stay.
@@ -302,7 +302,7 @@ N100 · You know this from cricket. The substitute who runs on when a fielder tw
 N101 · And there is something no chart can hold. The treasury head knows which dealer to call when the market freezes, and it is written nowhere. Saving that knowledge before he retires is Knowledge Management, and it needs people, process and structure working together.
 > 1 N: "Knowledge Management: people, process & structure preserving retiring know-how"
 
-N101a · Some books make the list longer, five parts. They add the technology that stores the knowledge, and a culture in which people like to share it.
+N101a · Some books make it a list of five parts. They add the technology that stores the knowledge, and a culture in which people like to share it.
 
 > 1 C: "Knowledge Management: people · process · structure · technology · culture of sharing"
 
@@ -327,7 +327,7 @@ N107 · Changing is the crossing itself. The two ladders start, the mentoring st
 N108 · Refreezing makes it stay. The new rule goes into the promotion policy and the appraisal form, and people who follow it are rewarded. Skip this step, and in six months everyone is back to seniority.
 > 1 G: stage 3 "Refreezing: anchor new norms in policy, rewards & culture" [F11]
 
-N109 · Three steps, then: that is Lewin. If a question speaks of eight steps, it means another man, John Kotter.
+N109 · So three steps means Lewin. And if a question speaks of eight steps, that is another thinker, John Kotter.
 > 1 B: comparison note "Lewin = 3 steps (Unfreeze → Change → Refreeze) · Kotter = 8 steps"
 
 N110 · Our last memory line: Unfreeze the old, Move to the new, Refreeze to make it stay.
@@ -404,7 +404,7 @@ N133 · McKinsey and Company, in nineteen ninety-seven.
 > 1 N: "Q1: McKinsey & Company, 1997 ✓" [F7]
 
 N134 · Two. Which C of Ulrich goes with the heart? And is Compensation one of his three?
-> 1 N: "Q2: heart = which C? · Is Compensation one of Ulrich's three?" · H: 5 s
+> 1 N: "Q2: heart = which C? · Is Compensation one of Ulrich's three?" · H: 8 s
 
 N135 · Contribution goes with the heart. And no, Compensation belongs to the other set, the one for attracting and keeping people.
 > 1 N: "Q2: Contribution ✓ · Compensation = attract & retain set" [F9]

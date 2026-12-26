@@ -1,6 +1,6 @@
 # B07b · "The Complaint: Dates, Inquiry and Safeguards" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 all 8 or 9, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 all 8 or 9, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2 · second listen before recording, 26 Dec 2026, r7: 7 / 6 / 8 / 7, second half put in order (section 26 whole, checks beside their rule), next listen r8
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B07 → B07b → B08.
 
@@ -59,13 +59,13 @@ N008 · Yes, by up to three more months, provided the committee records its reas
 N009 · What if physical or mental incapacity, or death, stops a woman from filing at all? Her legal heir, or a prescribed person such as a relative, friend, or co-worker, may file for her.
 > 1 N: "s. 9(2) + Rule 6: legal heir / relative / friend / co-worker / NCW-SWC / person with written consent" [F8]
 
-N010 · Kavya does not wait. On the tenth of April, two thousand twenty-six, she hands Vasudha six written copies of her complaint with supporting details.
+N010 · Kavya does not wait. On the tenth of April, two thousand twenty-six, she hands Vasudha six written copies of her complaint with supporting details. The rules ask for six, because one goes to Prakash and the committee needs the others.
 > 1 M: "10 Apr 2026: Kavya files written complaint (6 copies, Rule 7)" [F8] [F9]
 
-N011 · Before the inquiry starts, Branch Manager Ramakant pulls Vasudha aside and asks: can we settle this quietly across a table, maybe with a small payment to keep peace?
+N011 · Before the inquiry starts, Branch Manager Ramakant pulls Vasudha aside and asks: can we settle this quietly across a table, maybe with a small payment to keep peace? What should Vasudha tell him?
 > 1 S: Ramakant asks Vasudha about an informal table settlement · H: 4 s
 
-N012 · Two firm rules answer Ramakant under section ten. First, conciliation can be tried before an inquiry only if the aggrieved woman herself asks for it, never at management's push.
+N012 · She has two firm rules for him, under section ten. First, conciliation can be tried before an inquiry only if the aggrieved woman herself asks for it, never at management's push.
 > 1 N: "s. 10(1): Conciliation ONLY at aggrieved woman's request (before inquiry)" [F8]
 
 N013 · Second, money can never be the basis of conciliation. Cash never closes a POSH complaint, even if someone offers it from a welfare fund.
@@ -77,10 +77,10 @@ N014 · If a lawful non-monetary settlement is reached, no further inquiry runs.
 N015 · Kavya says no to conciliation and asks for a full inquiry. Now watch the clock start from the tenth of April.
 > 1 G: 10 Apr 2026 glows as inquiry start date
 
-N016 · The committee sends a copy of the complaint to Prakash within seven working days, and Prakash gets ten working days to file his written reply with documents and witness names.
+N016 · Two short steps come first, and both are counted in working days. Within seven working days the committee sends Prakash a copy of the complaint. Then he has ten working days to reply in writing, with his documents and the names of his witnesses.
 > 1 N: "Rule 7: copy to respondent in 7 working days · reply in 10 working days" [F9]
 
-N017 · During the inquiry, the committee can call witnesses on oath and ask for records, much like a civil court. At least three members must sit together, and the Presiding Officer is one of them.
+N017 · Then the hearings begin. The committee can call witnesses on oath and ask for records, much like a civil court. At least three members must sit together, and the Presiding Officer is one of them.
 > 1 N: "s. 11(3) Civil court powers · Rule 7: quorum ≥3 (incl. PO)" [F9]
 
 N018 · Both sides get a fair hearing. But neither Kavya nor Prakash may bring a lawyer into that room.
@@ -89,13 +89,19 @@ N018 · Both sides get a fair hearing. But neither Kavya nor Prakash may bring a
 N019 · And if either party misses three consecutive hearings without sufficient cause, the committee may end the proceedings or decide in their absence after fifteen days' written notice.
 > 1 N: "Rule 7(5): 3 consecutive absences + 15 days' advance written notice → terminate or ex parte" [F9]
 
+N019a · Stop here for one breath, and test the small numbers. How many working days does Prakash have for his reply, and how many members must sit together at the least?
+> 1 N: "Reply: ? working days · quorum: ? members" · H: 7 s
+
+N019b · Ten working days, and three members, with the Presiding Officer among them.
+> 1 N: "Reply 10 working days · quorum 3 incl. Presiding Officer"
+
 N020 · How long does Vasudha's committee have to finish the whole inquiry? Ninety days under section eleven.
 > 1 M: "10 Apr + 90 days → 9 Jul 2026 Inquiry Deadline (s. 11(4))" [F9]
 
 N021 · Count ninety days from the tenth of April: twenty days left in April, thirty-one in May, thirty in June, and nine in July. That lands on the ninth of July.
 > 1 N: "20 Apr + 31 May + 30 Jun + 9 Jul = 90 days → 9 Jul 2026" [F9]
 
-N022 · Vasudha's committee finishes early, on the first of July, in eighty-two days. Can it sit on the report for a month? No. It has ten days to send the report under section thirteen.
+N022 · Vasudha's committee finishes early, on the first of July, in eighty-two days. The report cannot wait either. It must go out within ten days, under section thirteen.
 > 1 M: "1 Jul (Done, 82d) + 10 days → 11 Jul 2026 Report to Employer (s. 13(1))" [F9]
 
 N023 · Ten days from the first of July is the eleventh of July, with copies to both Kavya and Prakash. If the charge is proved, the committee recommends misconduct action and salary deduction for compensation.
@@ -160,10 +166,22 @@ N041 · Midway through Kavya's inquiry, a local reporter hears rumours and files
 N042 · No. Section sixteen overrides the Right to Information Act and forbids disclosing the woman's identity, witness names, or inquiry findings to the public, press, or media.
 > 1 G: "s. 16 overrides RTI Act 2005 · Zero disclosure of identity, addresses, witnesses, conciliation, or findings" [F10]
 
-N043 · Only the justice secured may be shared, with zero identifying details. Anyone who leaks protected information faces service-rule action or a five-thousand-rupee penalty recovered by the employer.
+N043 · Only the final outcome, the justice secured, may be shared, without any detail that shows who she is. Anyone who leaks protected information faces service-rule action or a five-thousand-rupee penalty recovered by the employer.
 > 1 N: "s. 17 + Rule 12: breach of confidentiality → service-rule action / ₹5,000 penalty" [F10]
 
-N044 · We have seen how the law shields Kavya's name. Now look at the employer's side. The bank must keep the workplace safe, even from outsiders who walk in. It must put the committee's names and the penalties on the wall, and train its staff regularly.
+N056 · Two quick checks before we go on. During Kavya's inquiry, she takes two months of interim leave, and the Human Resources clerk deducts those sixty days from her earned leave. Lawful or unlawful?
+> 1 N: "Check 2A: deducting s. 12 interim leave from earned leave → lawful?" · H: 5 s
+
+N057 · Unlawful. Under section twelve, interim leave of up to three months is extra, in addition to the leave she is already entitled to.
+> 1 N: "Check 2A: Unlawful ✗ (s. 12(2) — extra, in addition to entitled leave)" [F8]
+
+N058 · Second check. A committee finds insufficient evidence to prove a complaint and recommends no action. The manager immediately issues a show-cause notice to the complainant for filing a false complaint. Right or wrong?
+> 1 N: "Check 2B: punishing complainant solely because allegation was not proved → right or wrong?" · H: 5 s
+
+N059 · Completely wrong. Under section fourteen, inability to prove a complaint is never the same as malice or known falsity.
+> 1 N: "Check 2B: Wrong ✗ (s. 14 — unproved ≠ malicious/false)" [F10]
+
+N044 · So Kavya's name and her leave are protected, and an unproved complaint is not punished. Now look at the employer's side. The bank must keep the workplace safe, even from outsiders who walk in. It must put the committee's names and the penalties on the wall, and train its staff regularly.
 > 1 S: Employer Duties & Penalty Panel (s. 19, ss. 21–22, s. 26) [F10]
 
 N045 · The employer must also give the committee facilities and witnesses, help the woman if she files a criminal complaint, and treat harassment as misconduct.
@@ -172,29 +190,25 @@ N045 · The employer must also give the committee facilities and witnesses, help
 N046 · Every year, the committee submits an annual report of cases to the employer and the District Officer, and the bank must disclose those case numbers in its own annual report.
 > 1 N: "ss. 21–22 + Rule 14: annual IC report + disclosure in employer's annual report" [F10]
 
-N047 · What if an employer ignores all this, or never forms an Internal Committee? Section twenty-six: a fine of up to fifty thousand rupees the first time.
+N047 · What if an employer ignores all this, or never forms an Internal Committee? Then section twenty-six applies. The first time, the employer pays a fine of up to fifty thousand rupees.
 > 1 B: "s. 26: 1st offence fine up to ₹50,000" [F10]
 
-N047a · While we are on section numbers, past papers also test four specific sections of this Act directly. Section eight is about grants: the Government pays the fees of the Local Committee. Section fifteen is how the compensation is decided.
+N048 · And if the employer breaks the law a second time, the same section doubles the punishment, and the business can even lose its licence.
+> 1 N: "s. 26(2): Repeat = 2× punishment + licence/registration cancellation · s. 27: non-cognizable" [F10]
 
-> 1 C: "POSH Act: s. 8 grants for the Local Committee · s. 15 compensation"
+N047a · Past papers sometimes ask only for a section number. You have met most of them on the way. Section fifteen is how the compensation is decided, from her trauma to his income. Section nineteen is the list of the employer's duties that we just went through. And section eight is a small one: the Government gives grants, and from them the members of the district's Local Committee get their fees.
 
-N047b · Section seventeen is the penalty for telling the names, and section nineteen is the list of the employer's duties.
+> 1 C: "POSH Act: s. 15 compensation · s. 19 employer's duties · s. 8 grants for the Local Committee"
 
-> 1 C: "s. 17 penalty for breaking confidentiality · s. 19 employer's duties"
+N047b · One more pair. Which section keeps her name secret, even against a Right to Information request? And which one punishes the person who leaks it?
 
-N047c · Put the confidentiality rule and its penalty together: which two section numbers sit side by side?
+> 1 C: "secret = s. ? · penalty for the leak = s. ?" · H: 7 s
 
-> 1 C: "secret = s. ? · penalty = s. ?" · H: 5 s
-
-N047d · Sixteen, then seventeen. The penalty comes right after the rule.
+N047d · Section sixteen keeps the secret, and section seventeen is the penalty for breaking it. The penalty comes right after the rule.
 
 > 1 C: "16 secret · 17 penalty"
 
-N048 · Now back to section twenty-six for an employer who breaks the law a second time: the punishment doubles, and the business can even lose its licence.
-> 1 N: "s. 26(2): Repeat = 2× punishment + licence/registration cancellation · s. 27: non-cognizable" [F10]
-
-N049 · This workplace law walks beside the criminal law. And here past exams ask one thing again and again: the section number.
+N049 · Everything so far came from one law, the POSH Act. But what Prakash did can also be a crime, and Kavya may go to the police as well. For that we need the criminal law, and here past exams ask one thing again and again: the section number.
 > 1 S: Criminal & Digital Safeguards Panel (BNS 2023 s. 75 + SHe-Box)
 
 N050 · In the old Indian Penal Code, it was section three fifty-four A. Since the first of July, two thousand twenty-four, we have the Bharatiya Nyaya Sanhita, the BNS. There, sexual harassment is section seventy-five.
@@ -215,20 +229,8 @@ N053 · What if a woman does not know her committee's contacts, or works in the 
 N054 · SHe-Box lets any woman in the public or private, organised or unorganised sector file and track a complaint online. Revamped in August two thousand twenty-four, it links with the Mission Shakti app and lists committees centrally.
 > 1 G: "SHe-Box 2.0 (Aug 2024): public & private, organised & unorganised · Mission Shakti · central IC/LC registry" [F12]
 
-N055 · One quick update before we test ourselves. Since the committees' names were shortened in two thousand sixteen, Parliament has not amended the POSH Act. You may read about bills in the news; they are only proposals.
+N055 · Has any of this changed lately? In two thousand sixteen, the Internal Complaints Committee became simply the Internal Committee, and the Local one was shortened in the same way. Since then, Parliament has not amended the POSH Act. You may read about bills in the news; they are only proposals.
 > 1 N: "Status Dec 2026: POSH Act 2013 (amended 2016) active · Private Member Bills not enacted" [F4] [F7]
-
-N056 · Two quick checks on these protections. During Kavya's inquiry, she takes two months of interim leave, and the Human Resources clerk deducts those sixty days from her earned leave. Lawful or unlawful?
-> 1 N: "Check 2A: deducting s. 12 interim leave from earned leave → lawful?" · H: 5 s
-
-N057 · Unlawful. Under section twelve, interim leave of up to three months is extra, in addition to the leave she is already entitled to.
-> 1 N: "Check 2A: Unlawful ✗ (s. 12(2) — extra, in addition to entitled leave)" [F8]
-
-N058 · Second check. A committee finds insufficient evidence to prove a complaint and recommends no action. The manager immediately issues a show-cause notice to the complainant for filing a false complaint. Right or wrong?
-> 1 N: "Check 2B: punishing complainant solely because allegation was not proved → right or wrong?" · H: 5 s
-
-N059 · Completely wrong. Under section fourteen, inability to prove a complaint is never the same as malice or known falsity.
-> 1 N: "Check 2B: Wrong ✗ (s. 14 — unproved ≠ malicious/false)" [F10]
 
 ## Five-Mark Case Study · Godavari Grameen Bank, Satara Rural Branch
 
@@ -247,8 +249,8 @@ N063 · Before the inquiry opens, Regional Manager Dinesh offers Pallavi thirty 
 N064 · The committee finishes its inquiry on the tenth of August and sends its report to the District Officer on the twentieth of August. Meanwhile, a newspaper files a Right to Information request for Pallavi's name and witness list.
 > 1 N: "Inquiry ends 10 Aug 2026 · Report received 20 Aug 2026 · Newspaper files RTI"
 
-N065 · Question one. Which committee has jurisdiction over Pallavi's complaint, and give both reasons why?
-> 1 N: "Case Q1: IC or District LC? Give both reasons." · H: 6 s
+N065 · Question one, and for this one think back to our last class. Which committee has jurisdiction over Pallavi's complaint? There are two reasons. Name both.
+> 1 N: "Case Q1: IC or District LC? Give both reasons." · H: 12 s
 
 N066 · The District Local Committee under section six, for two reasons: Satara has only eight staff, under ten workers, and Mahesh manages and controls that branch, so a complaint against him goes local.
 > 1 N: "Case Q1: District Local Committee ✓ (s. 6: <10 workers AND against employer s. 2(g))" [F7] [F13]
@@ -309,7 +311,7 @@ N083 · SHe-Box, the Sexual Harassment electronic Box, which covers public and p
 ## Close
 
 N084 · Before we leave Ujjain, trace Kavya's file from start to finish in your head.
-> 1 S: Ujjain file journey recap card · H: 8 s
+> 1 S: Ujjain file journey recap card · H: 18 s
 
 N085 · Kavya had three months from the fifth of March to file, with up to three more months possible on recorded reasons under section nine.
 > 1 M: "1. Filing: 3m (+3m written reasons, s. 9)"
