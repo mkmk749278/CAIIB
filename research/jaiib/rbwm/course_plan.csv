@@ -96,8 +96,10 @@ D08b,"Saving tax on capital gains",D3.15 D7.3
 D09,"Selling other companies' products: funds and insurance",D4.1 D4.2 D4.3 D4.5
 D09b,"Government schemes sold by banks: PMSBY, PMJJBY, APY",D4.4
 D10,"Depository, factoring and other agency work",D4.6 D4.7 D4.8 D4.9
-D11,"Home loan: application, appraisal, papers, tax benefit",D5.1 D5.2 D5.3 D5.4 D5.5 D5.6 D5.7 D6.1
-D12,"Mortgage, registration, CERSAI, fraud, closure",D5.8 D5.9 D5.10 D5.11 D5.12 D5.13 D5.14 D5.15
+D11,"Home loan: appraisal and papers",D5.1 D5.2 D5.3 D5.4 D5.5 D5.6 D5.7
+D11b,"Home loan and tax",D6.1
+D12,"Mortgage",D5.8 D5.9
+D12b,"Registration, CERSAI, fraud, paying out, closing",D5.10 D5.11 D5.12 D5.13 D5.14 D5.15
 D13,Time value of money,D7.1 D7.2
 D14,EMI and the amortisation table,D7.4
 D15,Valuing a house; sinking fund,D8.1 D8.2 D8.3 D8.4
