@@ -1,6 +1,6 @@
 # C03c · "What a Loan Costs: Base Rate, MCLR and the External Benchmark" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1 (23 Dec 2026) · written by Claude for the past-question gap (no ABM class taught it) · not locked: listening and the zero-miss check still to come
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1 (23 Dec 2026) · written by Claude for the past-question gap (no ABM class taught it) · not locked: listening and the zero-miss check still to come · second listen before recording, 27 Dec 2026, r8: 8.5 / 8.5 / 9 / 9, mended
 - Syllabus: C1.7 (interest rates on advances). Facts: RBI (Commercial Banks – Interest Rates on Advances) Directions, 2025 (28 Nov 2025, id 13149), paras 5, 6, 10–45; method of the marginal cost: RBI/2015-16/273 of 17 Dec 2015, annex (92 % / 8 %); external benchmark start dates: RBI/2019-20/53 (4 Sep 2019) and RBI/2019-20/167 (26 Feb 2020).
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Vaitarna Commercial Bank, Palghar: Mugdha, Sanket.
@@ -54,7 +54,7 @@ N010 · The oldest was the Benchmark Prime Lending Rate. It ended in the middle 
 
 > 1 C: "BPLR: till 30 June 2010 · Base Rate: 1 July 2010 to 31 March 2016, reviewed every quarter"
 
-N010a · Go back to the oldest one for a moment. A question from twenty twenty-five asked what the Benchmark Prime Lending Rate was made of. Three things. What the money really costs the bank, what running the bank costs, and a small margin for provisions, capital and profit.
+N010a · Before we move past the Base Rate, hold on to one detail about that oldest benchmark, BPLR. A question from twenty twenty-five asked what the Benchmark Prime Lending Rate was made of. Three things. What the money really costs the bank, what running the bank costs, and a small margin for provisions, capital and profit.
 
 > 1 C: "BPLR = actual cost of funds + operating expenses + minimum margin (provisions, capital charge, profit)"
 
@@ -126,7 +126,7 @@ N025 · Step one, the cost of funds. New deposits and other borrowings cost six 
 
 > 1 C: "Borrowings 6.5 % · Return on net worth 14 %"
 
-N026 · RBI says, count ninety-two parts of the first and eight parts of the second. So six and a half times zero point nine two, that is five point nine eight. And fourteen times zero point zero eight, one point one two. Together seven point one.
+N026 · RBI says, take ninety-two parts of new deposits and borrowings and eight parts of the owners' money. So six and a half times zero point nine two, that is five point nine eight. And fourteen times zero point zero eight, one point one two. Together seven point one.
 
 > 1 B: "6.5 × 0.92 = 5.98 · 14 × 0.08 = 1.12 · cost of funds = 7.10 %"
 
@@ -212,7 +212,7 @@ N045 · Omkar has an idea. The hook I can't touch, but I can make the rope longe
 
 > 1 S: Omkar with a rope
 
-N046 · No, says Vaishali. For a customer you already have, the part for risk may go up only if he himself has become weaker, and you must have checked it.
+N046 · No, says Vaishali. For an existing customer, the risk premium can go up only if his credit profile has genuinely weakened, backed by a proper review.
 
 > 1 C: "Existing borrower: risk premium up only if his credit risk gets worse"
 
@@ -230,7 +230,7 @@ N049 · Faizan has a house loan from his own bank. Is it linked to MCLR? No. Loa
 
 > 1 C: "Outside the rule: staff loans · loans against own deposits"
 
-N050 · Fixed loans for more than three years are free too. And loans that are given again to repair a weak account, and the Government's schemes that have their own rate.
+N050 · Fixed loans for more than three years are free too. And restructured loans given to repair a weak account, along with Government schemes that carry their own rate.
 
 > 1 C: "Also outside: fixed rate above 3 years · restructuring loans (WCTL, FITL) · Government schemes with their own rate"
 
@@ -240,7 +240,7 @@ N051 · And a loan in dollars? That is a favourite wrong statement in the exam. 
 
 ## Every month, not once a year
 
-N052 · One more thing decides what a loan costs. How often is the interest added? For nearly all loans, once a month. The books call it monthly rests.
+N052 · One more thing decides what a loan costs. How often is the interest added? For nearly all loans, once a month. In banking books, this monthly compounding is called monthly rests.
 
 > 1 C: "Interest at monthly rests"
 
@@ -280,7 +280,7 @@ N060 · Wrong. A car loan is a retail loan, so it must have the external benchma
 
 N061 · The third needs the calculator. One-year MCLR is eight point four per cent, and the spread has two parts: business strategy at zero point three, and risk premium at one point one five. What does the steel company pay? And how much interest is that for the first month on ten crore rupees?
 
-> 1 C: "3. MCLR 8.40 · strategy 0.30 · risk 1.15 → rate = ? · one month on ₹10 crore = ?" · H: 25 s
+> 1 C: "3. MCLR 8.40 · strategy 0.30 · risk 1.15 → rate = ? · one month on ₹10 crore = ?" · H: 30 s
 
 N062 · Nine point eight five per cent. On ten crore that is ninety-eight lakh fifty thousand in a year. Divided by twelve, about eight lakh twenty-one thousand rupees.
 

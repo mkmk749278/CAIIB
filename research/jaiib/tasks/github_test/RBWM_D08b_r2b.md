@@ -42,7 +42,7 @@ If he buys a new flat with the money, does he save the tax? Our last class ended
 
 Yes, he can. Somebody who sells one home and buys another has not become richer. He has only moved.
 
-The rule is section fifty-four of the old Act. In the new Act it is section eighty-two.
+The rule is section fifty-four of the old Income Tax Act. In the new Act it is section eighty-two.
 
 What he sells must be a residential house, held for more than twenty-four months.
 
@@ -108,7 +108,7 @@ A woman sells gold with a gain of ten lakh, and buys these bonds. Is her gain ex
 
 No. The gain must come from land or a building.
 
-And the special account at the bank cannot be used for these bonds. It is only for a new house or land.
+And that Capital Gains Account Scheme at the bank cannot be used for these bonds. It is only for a new house or land.
 
 But there is a way for the woman with the gold too. It is section fifty-four F of the old Act, and section eighty-six of the new one.
 
@@ -118,7 +118,7 @@ But here the whole sale money must go into the house, not only the gain.
 
 If only half of the sale money goes into the house, only half of the gain is exempt.
 
-As a formula. The exempt part is the gain, multiplied by the cost of the house, and divided by the net sale price.
+Put simply as a formula, the exempt part is the gain multiplied by the cost of the house, divided by the net sale price, meaning the sale money after selling costs.
 
 She sold gold for forty lakh, with a gain of ten lakh. She buys a small house for twenty lakh. How much of the gain is exempt? (pause 11 seconds)
 
@@ -176,7 +176,7 @@ Another man wants to buy his new house in Sri Lanka. Can he save the tax with it
 
 No. The house must be in India.
 
-And Mrs Mathias, the manager, says, you can sell the new house after one year without any problem. Is that right? (pause 7 seconds)
+Finally, the branch manager, Mrs Mathias, tells a customer that he can sell the new house after one year without any problem. Is that right? (pause 7 seconds)
 
 No. If he sells it within three years, the benefit is taken back.
 

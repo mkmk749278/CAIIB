@@ -1,6 +1,6 @@
 # B17b · "The parrot at the door" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Artificial intelligence: name, parts, history, automation against AI, generative AI, chatbots, uses in banks, India's plan, RBI's FREE-AI report, dangers; second part of the plan of B17
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B9.10 to B9.21 (artificial intelligence in banking).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Farida (vegetable seller, first loan). Case: Manair Commercial Bank, Sircilla: Sahiti, Mr Vincent.
@@ -74,7 +74,7 @@ N015 · In it lies machine learning. That is the part which learns from data.
 
 > 1 C: "MACHINE LEARNING: a PART of AI, learns from data"
 
-N016 · In it lies deep learning, with many layers, a little like nerves.
+N016 · Inside that sits deep learning, built with many layers, a little like nerves in the brain.
 
 > 1 C: "DEEP LEARNING: a part of machine learning, many layers"
 
@@ -116,7 +116,7 @@ N025 · Then came more data and faster machines. Since the twenty tens it learns
 
 > 1 C: "2010s: DEEP LEARNING · 2020s: GENERATIVE AI"
 
-N026 · What does one call the years in which nobody would pay for it?
+N026 · What do we call the years when funding dried up and nobody would pay for it?
 
 > 1 C: "Years without money and hope → ?" · H: 5 s
 
@@ -208,7 +208,7 @@ N047 · Seven principles, six pillars, twenty-six recommendations. The report ca
 
 > 1 C: "7 SUTRAS · 6 PILLARS · 26 RECOMMENDATIONS"
 
-N048 · Two key rules from the report for you. The bank must keep a list of all its learning machines and review it every half year.
+N048 · Two key rules from the report for you. The bank must keep a list of all its A-I systems and review it every half year.
 
 > 1 C: "AI INVENTORY: updated at least HALF-YEARLY"
 
@@ -340,7 +340,7 @@ N078 · Automation follows fixed rules, A-I learns from data.
 
 ## From memory
 
-N079 · The balloon man is packing up. Before we finish, let us check three things from memory. One. What was the motto of the plan of NITI Aayog?
+N079 · The balloon man is packing up. Before we finish, let us check three things from memory. One. What was the motto of NITI Aayog's plan?
 
 > 1 C: "Memory 1: NITI Aayog's motto?" · H: 6 s
 

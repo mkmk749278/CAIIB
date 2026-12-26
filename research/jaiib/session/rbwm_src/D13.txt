@@ -29,7 +29,7 @@ But banks usually work with compound interest. After the first year the interest
 After one year, one lakh becomes one lakh eight thousand. In the second year all of this earns eight per cent. || Year 1: 1,08,000
 After two years it is one lakh sixteen thousand six hundred and forty. || Year 2: 1,16,640
 And after three years it is one lakh twenty-five thousand nine hundred and seventy-one. That is almost two thousand more than with simple interest. || Year 3: 1,25,971
-On the calculator, you take the one lakh, and multiply it by one point zero eight, three times. The result is the future value. || FUTURE VALUE = P × (1 + r) to the power n · here P × 1.08 × 1.08 × 1.08
+On the calculator, you take the one lakh and multiply it by one point zero eight, that is one plus eight per cent, three times. The result is the future value. || FUTURE VALUE = P × (1 + r) to the power n · here P × 1.08 × 1.08 × 1.08
 You multiply once for each year. That is the whole formula. || Once for each year
 Now you. Ten thousand rupees at ten per cent compound interest, for three years. So multiply by one point one, three times. What is the future value? || 10,000 × 1.1 × 1.1 × 1.1 = ? || 14
 Thirteen thousand three hundred and ten. || Rs 13,310
@@ -46,16 +46,16 @@ And now the question from last time. One lakh rupees in ten years, at eight per 
 It is worth forty-six thousand three hundred and nineteen rupees today. Not even half. || = Rs 46,319
 If the interest rate were higher, would the present value be higher or lower? || Higher rate → present value higher or lower? || 6
 Lower. The more the money could have earned, the less the promise is worth today. || Lower
-Often the paper gives you the factor. For example, eighty thousand rupees in five years, at twelve per cent. The factor is one point seven six two three. || Rs 80,000 in 5 years, 12 % · (1.12)⁵ = 1.7623
-Divide by this factor. What is the present value? || 80,000 ÷ 1.7623 = ? || 10
+In the paper you do not always have to divide ten times. Often it gives you the factor. For example, eighty thousand rupees in five years, at twelve per cent. The factor is one point seven six two three. || Rs 80,000 in 5 years, 12 % · (1.12)⁵ = 1.7623
+Take your calculator, and divide by this factor. What is the present value? || 80,000 ÷ 1.7623 = ? || 16
 Forty-five thousand three hundred and ninety-five rupees. || Rs 45,395
 ## How long?
 Sometimes the paper asks for the time. One lakh has become one lakh six thousand, at six per cent. How many years did it take? || 1,00,000 → 1,06,000 at 6 % → years? || 7
 One year. || 1 year (asked 4 times)
 And how long until it is one lakh sixty thousand? You multiply by one point zero six, again and again. After eight years you are almost there. || 1,00,000 → 1,60,000 at 6 %: about 8 years
 ## Three quick numbers
-To find when money doubles, you already know the rule of seventy-two. It works best for rates between six and twelve per cent. || RULE OF 72: double (asked 24 times)
-The rule of a hundred and fifteen is for three times, and the rule of a hundred and forty-four for four times. || 115: triple · 144: four times
+To find in how many years money doubles, use the rule of seventy-two, just divide seventy-two by the interest rate. It works best for rates between six and twelve per cent. || RULE OF 72: double (asked 24 times)
+In the same way, divide a hundred and fifteen by the rate to see when money becomes three times, and divide a hundred and forty-four by the rate for four times. || 115: triple · 144: four times
 All three rules show the power of compound interest. || They show the power of COMPOUNDING · best at 6 to 12 %
 At twelve per cent, in how many years does money double? || 12 % → double in? || 5
 In six years. || 72 ÷ 12 = 6
@@ -69,9 +69,9 @@ A little more than seventy-five thousand rupees. || Slightly above Rs 75,000
 Now the fund. At five per cent, money doubles in about fourteen and a half years. How much is in the fund after fifteen years, roughly? || 72 ÷ 5 = 14.4 years → fund, about? || 8
 A little more than twenty thousand rupees. || Slightly above Rs 20,000
 ## House or fund?
-One last measure is the return on investment. It is the gain, as a percentage of the money that was put in. || RETURN ON INVESTMENT = gain ÷ cost × 100
+But which of two choices is better? For that there is one last measure, the return on investment. It is the gain, as a percentage of the money that was put in. || RETURN ON INVESTMENT = gain ÷ cost × 100
 Purushottam can sell a plot today for fifty-seven and a half lakh, or in a year for seventy lakh. || Today 57.50 lakh · in 1 year 70 lakh
-If he waits, how many per cent does he gain? || (70 − 57.5) ÷ 57.5 = ? || 11
+If he waits, how many per cent does he gain? Use your calculator. || (70 − 57.5) ÷ 57.5 = ? || 16
 Almost twenty-two per cent. || 21.74 %
 If a mutual fund brings only eight per cent, it is better for him to wait. || Fund 8 % → waiting is better
 ## Kandukur, Manneru Commercial Bank
@@ -102,4 +102,4 @@ We divide. And the last one. If money has become eight times as much, how many t
 Three times. || 3
 In a year, says Vihaan with his mouth full, I shall come back for the other one. He has written the date on the counter. || M: centre "D13: time value" · "Today > later" · "Simple: P × r × t" · "Compound: × (1 + r), once a year" · "Present value: ÷ (1 + r)" · "72, 115, 144" · "Return = gain ÷ cost"
 And what if the bank adds the interest every quarter, and not once a year? Is there more money at the end? || Homework: interest every quarter instead of every year: more or less?
-Lokesh cleans the counter. He leaves the date. || Next: quarters, and equal payments
+Our cashier Lokesh cleans the counter. He leaves the date. || Next: quarters, and equal payments

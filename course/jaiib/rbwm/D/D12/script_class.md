@@ -78,11 +78,11 @@ N016 · The third is the usufructuary mortgage. The lender takes the house, and 
 
 > 1 C: "3. USUFRUCTUARY: lender takes possession and the RENT"
 
-N017 · The fourth is the English mortgage. The house is transferred fully to the lender, and the borrower promises to pay on a fixed date. If he pays, he gets it back.
+N017 · The fourth is the English mortgage. The house is transferred fully to the lender, and the borrower personally promises to pay on a fixed date. If he pays, he gets it back.
 
 > 1 C: "4. ENGLISH: full transfer, fixed DATE, re-transfer on payment"
 
-N018 · The fifth is the mortgage by deposit of title deeds. He only hands over the deeds. It is also called the equitable mortgage, and it is ours today.
+N018 · The fifth is the mortgage by deposit of title deeds, where the borrower only hands over the deeds. It is also called the equitable mortgage, and it is the one Purushottam is creating today.
 
 > 1 C: "5. DEPOSIT OF TITLE DEEDS = EQUITABLE mortgage (asked 16 times)"
 
@@ -124,7 +124,7 @@ N027 · So three things must be present. A debt, the title deeds, and the intent
 
 > 1 C: "DEBT + DEEDS + INTENTION"
 
-N028 · It does not need a registered mortgage deed. Only some States want a notice of it.
+N028 · It does not need a registered mortgage deed, though some States require a simple notice of the deposit to be filed.
 
 > 1 C: "No registered mortgage deed needed (some states want a notice)"
 
@@ -148,7 +148,7 @@ N033 · No. Only in the three cities and in notified towns.
 
 > 1 C: "Wrong: only notified towns"
 
-N034 · And if the original deed is lost? It is still possible with a certified copy from the registration office, a police report, a notice in two newspapers, and an affidavit.
+N034 · What if the original deed is lost? An equitable mortgage is still possible, if the owner brings four things: a certified copy from the registration office, a police report, a notice in two newspapers, and an affidavit.
 
 > 1 C: "Original deed lost: certified copy + POLICE report + notice in 2 newspapers + affidavit → possible"
 
@@ -162,7 +162,7 @@ N036 · A debt, the title deeds, and the intention.
 
 ## Whose house?
 
-N037 · Must the house belong to the borrower? No. A mother can take a loan on her son's house, if the son himself creates the mortgage.
+N037 · Now let us look at a few tricky situations that come up with mortgages. First, must the house belong to the borrower? No, a mother can take a loan on her son's house, if the son himself creates the mortgage.
 
 > 1 C: "House of a THIRD person: possible, if the OWNER creates the mortgage"
 
@@ -184,7 +184,7 @@ N041 · Then they share the money in proportion to their loans.
 
 N042 · Two banks have a pari passu charge. One has lent sixty lakh, the other forty lakh. The house is sold for fifty lakh. How much does each bank get?
 
-> 1 C: "Pari passu: 60 and 40 lakh · sale 50 lakh → each?" · H: 11 s
+> 1 C: "Pari passu: 60 and 40 lakh · sale 50 lakh → each?" · H: 13 s
 
 N043 · The first gets thirty lakh, the second gets twenty.
 

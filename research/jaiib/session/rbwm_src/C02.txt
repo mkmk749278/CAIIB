@@ -25,7 +25,7 @@ And why does a bank build new doors? Because the customers wish it. This is the 
 A good door is open when you need it. It is easy, quick and safe. || AVAILABLE · EASY · FAST · SECURE
 And behind every door it is the same price. If the app says seven per cent, and the counter seven and a half, trust is gone. || CONSISTENT: same price, same information everywhere
 And if the machine fails or gets stuck, there must be a human you can call. || A HUMAN when self-service fails
-Many doors, which know nothing of each other. You remember the name? Multi-channel. And if they know of each other, omni-channel. || MULTI-channel: separate · OMNI-channel: one customer view
+When a bank has many channels that know nothing of each other, you remember the name, multi-channel. And if they know of each other, omni-channel. || MULTI-channel: separate · OMNI-channel: one customer view
 The app says that the card is blocked, and the counter knows nothing about it. What is missing here? || App: card blocked · counter: knows nothing → what is missing? || 6
 The link between them. It is only multi-channel. || Omnichannel link
 ## Into the house
@@ -41,13 +41,13 @@ Yallappa rolls to the counter. He is a customer like any other. || A customer li
 So a ramp at the door, and at the cash machines. || RAMPS at branches and ATMs
 Every new cash machine since July twenty fourteen must be a talking A-T-M, with Braille keys for the visually impaired. || All NEW ATMs since 1 JULY 2014: TALKING, with BRAILLE keys
 The branch also keeps a magnifying glass ready for customers with weak eyesight. || MAGNIFYING GLASS in every branch
-And there is a counter for old people and people with disabilities, or they are served first. || Dedicated or PRIORITY COUNTER: senior citizens, disabled persons
+And there is a dedicated counter for senior citizens and persons with disabilities, or they are served first. || Dedicated or PRIORITY COUNTER: senior citizens, disabled persons
 Now something that is asked. May a blind man have a cheque book, a card, a locker? || Blind customer: cheque book, card, locker?
 Yes. Everything that the others have, too. || YES: ALL facilities, no discrimination
 And what about someone who cannot decide on their own because of mental illness? Then a guardian acts for them, using a certificate from the district court or the local level committee, a small body that each district has for this. || Mental disability: GUARDIAN with a certificate: district court, or LOCAL LEVEL COMMITTEE (National Trust Act)
 A clerk tells a blind teacher, for your own safety we give you no credit card. Is he right? || Blind teacher, no credit card "for your safety" → right? || 5
 No. || No
-And for senior citizens above seventy, or those who are ill, the bank provides doorstep banking, cash, documents, and pension life certificates at home. || DOORSTEP BANKING: over 70 YEARS, disabled, infirm · cash, papers, LIFE CERTIFICATE
+And for senior citizens above seventy, or those who are ill, the bank provides doorstep banking, bringing cash, documents, and pension life certificates to their home. || DOORSTEP BANKING: over 70 YEARS, disabled, infirm · cash, papers, LIFE CERTIFICATE
 ## Small rights
 Now three everyday rules that protect every customer. The first is about the cheque box next to the door. It is handy, but nobody can force you to use it. || Cheque DROP BOX: never compulsory
 If you want a receipt, you get one at the counter. || ACKNOWLEDGEMENT at the counter: cannot be refused

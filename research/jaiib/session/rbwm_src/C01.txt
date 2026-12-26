@@ -32,7 +32,7 @@ The fourth, marketing. || Marketing
 A stool stands on three legs, and so does marketing. The first is customer orientation. Everything begins with the customer. || 1. CUSTOMER orientation
 The second is integrated effort. All departments work together. What use is Chethan's smile, if the loan desk makes the customer wait for nine weeks? || 2. INTEGRATED effort: all departments together
 And the third is the goal, profit. || 3. GOAL: profit
-For this, everybody in the bank must know the same about a customer, so all of it is kept in one central system. || One UNIFIED, CENTRAL customer system (CRM, core banking)
+For this, every department in the bank must see the same information about a customer, so all of it is kept in one central system. || One UNIFIED, CENTRAL customer system (CRM, core banking)
 The counter knows nothing of the complaint that a customer made in the app. Which leg is broken? || Counter knows nothing of the complaint in the app → which leg? || 7
 The second, integrated effort. The departments do not work together. || Integrated effort
 ## Who is the customer?
@@ -54,18 +54,19 @@ And two look outside, opportunities and threats. || Outside: OPPORTUNITIES · TH
 The four first letters make its name, SWOT. || SWOT analysis: part of ANALYSIS
 A new college is being built next door. In which box does Chethan write that? || New college next door → which box? || 5
 In opportunities. || Opportunity
-The third stage, implementation, is about people and their skills, how they work together by one plan, who decides, what is rewarded, and the culture of the bank. || IMPLEMENTATION: people, culture, structure, decisions, rewards, skills, action plans
-What comes after planning? || After planning? || 5
-Implementation. || Implementation
 ## For whom?
-You cannot make one tea for everybody. So inside the plan there are three small steps. || S-T-P
+Now the second stage, the plan. You cannot make one tea for everybody, so inside the plan there are three small steps. || S-T-P
 First you sort the people into groups, by age, by income, by place, by how they behave. That is segmentation. || SEGMENTATION: age · income · place · behaviour
+Take a new credit card. Which facts does the bank use first to make such groups? The customers' demographics, who they are, how old, and what they earn and spend. || New credit card: first the CUSTOMERS' DEMOGRAPHICS
 Then you choose one or two of the groups. That is targeting. || TARGETING: choose the group
 And then you make sure that they have a clear picture in mind when they hear your name. That is positioning. || POSITIONING: a clear picture in the customer's mind
 Shakuntala is the one who remembers your sugar. That is her place in every customer's mind. || Difference: what they think of when they hear you
-Now take a new credit card. What does the bank look at first? The customers' demographics, who they are, how old, and what they earn and spend. || New credit card: first the CUSTOMERS' DEMOGRAPHICS
-A bank says, we are the bank for nurses. Which of the three steps is that, segmentation, targeting, or positioning? || "We are the bank for nurses", in everyone's mind → which step? || 7
+The nurses of a town say, when we hear this bank's name, we think of speed and care. Which of the three steps is that, segmentation, targeting, or positioning? || "We are the bank for nurses", in everyone's mind → which step? || 7
 Positioning. || Positioning
+## The plan at work
+The third stage, implementation, is about people and their skills, how they work together by one plan, who decides, what is rewarded, and the culture of the bank. || IMPLEMENTATION: people, culture, structure, decisions, rewards, skills, action plans
+And the fourth stage, control, you know already. A branch compares its new accounts with its target. Which of the four stages is that? || New accounts against target → which stage? || 5
+Control. || Control
 ## Where to grow?
 If you want to sell more, there are four ways. The first is more of the same product to the same customers. That is market penetration. || MARKET PENETRATION: same product, same customers
 The second is a new product for the same customers. That is product development. || PRODUCT DEVELOPMENT: new product, same customers
@@ -74,7 +75,7 @@ And the fourth is a new product for new customers, the boldest one. That is dive
 In a case from the paper, a bank wants to sell its credit cards to more people than now, to groups that have none yet. || Case: XYZ Bank, credit cards for new groups
 It has the card already, and only the people are new. Which of the four ways is it? || Same card, new groups → ? || 7
 Market development. || Market development
-The textbook also has a checklist for marketing, one long word, propagate. It is nine things to think of. The first three are product, risk and opportunity. || PROPAGATE: P Product · R Risk · O Opportunity
+The textbook also gives a nine-letter marketing checklist spelled P-R-O-P-A-G-A-T-E, propagate. P, R and O stand for product, risk, and opportunity. || PROPAGATE: P Product · R Risk · O Opportunity
 Then come people, appetite and geography. And the last three are attributes, training and education. || PROPAGATE: Product · Risk · Opportunity · People · Appetite · Geography · Attributes · Training · Education
 ## Hunsur, Samudravalli Commercial Bank
 Now some practice. In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch. || Case: Samudravalli Commercial Bank, Hunsur · Deeksha

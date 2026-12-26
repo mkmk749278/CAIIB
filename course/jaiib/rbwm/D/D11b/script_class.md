@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Karthik is sitting on Rahmath's desk in Bhadra Bank, leaning against a stapler. That is, his face is, on a telephone. In Canada it is half past eleven at night, and he is wearing a woollen cap. Say hello to him. He can see you, but only your chin.
+N001 · Karthik is sitting on Rahmath's desk in Bhadra Bank, leaning against a stapler. That is, his face is, on a video call. In Canada it is half past eleven at night, and he is wearing a woollen cap. Say hello to him. He can see you, but only your chin.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -28,7 +28,7 @@ N004 · Look at one instalment. A part of it is interest, and the other part pay
 
 > 1 C: "Instalment = INTEREST + PRINCIPAL"
 
-N005 · First the interest. In the old Act it is section twenty-four B, and in the new Act section twenty-two.
+N005 · First, the interest part. Under the old Income Tax Act it is section twenty-four B, and under the new Act it is section twenty-two.
 
 > 1 C: "INTEREST: old SECTION 24(b) → new SECTION 22"
 
@@ -112,7 +112,7 @@ N024 · Sixty thousand rupees.
 
 > 1 C: "3,00,000 ÷ 5 = Rs 60,000"
 
-N025 · And if the builder is slow? The house must be complete within five years.
+N025 · And what if the builder is slow? To keep the full two lakh, the house must be complete within five years, counted from the end of the financial year in which he took the loan.
 
 > 1 C: "Must be ready within 5 YEARS from the end of the year of the loan"
 
@@ -120,7 +120,7 @@ N026 · If it is not, the limit of two lakh falls to only thirty thousand a year
 
 > 1 C: "Later → limit falls to Rs 30,000 a year"
 
-N027 · And for a loan for repairs, the limit is also thirty thousand a year.
+N027 · There is one more case with that same thirty-thousand limit: if you take a loan only for repairs, the interest limit is also thirty thousand a year.
 
 > 1 C: "REPAIR, renovation loan: Rs 30,000 a year (asked)"
 
@@ -194,17 +194,17 @@ N043 · Let us calculate one. The rent is four lakh, and the municipal tax is tw
 
 N044 · How much is thirty per cent of three lakh eighty thousand?
 
-> 1 C: "30 % of 3.80 lakh = ?" · H: 9 s
+> 1 C: "30 % of 3.80 lakh = ?" · H: 13 s
 
 N045 · One lakh fourteen thousand. So two lakh sixty-six thousand remain.
 
 > 1 C: "3.80 − 1.14 = Rs 2.66 lakh"
 
-N046 · Now we subtract the interest. If it is four lakh, there is a loss of one lakh thirty-four thousand.
+N046 · Now we subtract the interest, and say it is four lakh. That is more than what remains. So on paper there is a loss of one lakh thirty-four thousand.
 
 > 1 C: "− 4.00 interest = loss of Rs 1.34 lakh"
 
-N047 · Such a loss can be set off against other income, up to two lakh a year. The rest can be carried forward for eight years.
+N047 · Such a loss can be set off, which means it reduces his other income, like his salary, by up to two lakh a year. The rest can be carried forward for eight years.
 
 > 1 C: "Loss: up to Rs 2 LAKH against other income · rest: 8 years"
 
@@ -212,7 +212,7 @@ N048 · A non-resident who rents out a flat in India gets the same deductions.
 
 > 1 C: "NON-RESIDENT with rent in India: same deductions"
 
-N049 · But a loan for a shop does not get this home loan benefit at all.
+N049 · And remember, these tax benefits are only for residential houses, a loan for a shop does not get this home loan benefit at all.
 
 > 1 C: "Loan for a SHOP or office: NOT the home loan benefit"
 
@@ -254,7 +254,7 @@ N058 · No. That was only for loans of twenty sixteen to seventeen.
 
 > 1 C: "No"
 
-N059 · And Mr Machado, the manager, says, the extra deduction for first-time buyers was in section twenty-four. Is that right?
+N059 · And Mr Machado, the manager, says, the extra fifty thousand for first-time buyers was in section twenty-four. Is that right?
 
 > 1 C: "Q4. First-time buyer: Section 24?" · H: 6 s
 

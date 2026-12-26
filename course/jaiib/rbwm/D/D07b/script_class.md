@@ -18,7 +18,7 @@ N002 · What can you deduct in the old regime, and is there a list? That was the
 
 > 1 C: "Homework: what may one take off in the old regime?"
 
-N003 · There is a list. And each deduction has two section numbers, one from the old Act and one from the new Act.
+N003 · There is a clear list, and each deduction carries two section numbers, one from the old Income Tax Act and one from the new Act.
 
 > 1 C: "Yes: each with an OLD and a NEW section number"
 
@@ -36,7 +36,7 @@ N006 · You can deduct up to one and a half lakh a year, for everything in this 
 
 > 1 C: "Up to Rs 1.5 LAKH a year, ALL TOGETHER"
 
-N007 · What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme.
+N007 · What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme, that is, tax-saving mutual funds.
 
 > 1 C: "PROVIDENT FUND (EPF, PPF) · LIFE INSURANCE · ELSS"
 
@@ -210,7 +210,7 @@ N047 · When a house passes to somebody by a will or as a gift, there is no capi
 
 > 1 C: "Property passing by WILL or GIFT: NO capital gains tax then"
 
-N048 · Only if Shalini sells it later, the gain is taxed. And then the years of her mother are counted as well.
+N048 · Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well.
 
 > 1 C: "On later sale: the previous owner's YEARS are added"
 
@@ -218,7 +218,7 @@ N049 · And a father who worries about a disabled son can create a trust in his 
 
 > 1 C: "TRUST made by WILL, only for a DEPENDENT relative"
 
-N050 · The income of such a trust is taxed at the normal slab rates, and not at the maximum rate. This has been asked.
+N050 · The income of such a trust is taxed at the normal slab rates, and not at the maximum rate. Past exam papers have tested this exact point.
 
 > 1 C: "→ taxed at NORMAL SLAB rates, not the maximum rate (asked)"
 
@@ -264,7 +264,7 @@ N060 · Fifty thousand.
 
 > 1 C: "Rs 50,000"
 
-N061 · And Mr Dsouza, the manager, says, she can deduct that in the new regime as well. Is that right?
+N061 · Finally, the branch manager, Mr Dsouza, says she can claim that deduction in the new regime as well. Is that right?
 
 > 1 C: "Q4. Same deduction in the new regime?" · H: 5 s
 

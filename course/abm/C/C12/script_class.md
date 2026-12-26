@@ -1,6 +1,6 @@
 # C12 · "Software Firms, the Loan System, and Other Working Capital Questions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C12_r1.md`), corrected by Claude; sums and rules checked · software yardstick taught as the earlier RBI circular (Loans and Advances master circular 2.3.17), not in the 2025 Directions; blind listening r1: 8 / 8 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C12_r1.md`), corrected by Claude; sums and rules checked · software yardstick taught as the earlier RBI circular (Loans and Advances master circular 2.3.17), not in the 2025 Directions; blind listening r1: 8 / 8 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7.5 / 9 / 8.5, mended, heard again
 - Syllabus: C3.5 (software, loan system, CP). Facts with opened sources: `gemini_ABM_SCRIPT_C12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Indrayani Commercial Bank, Solapur: Aarti, Milind; Vidyut Cables Limited.
@@ -118,27 +118,7 @@ N026 · You must exclude export credit limits, both pre-shipment and post-shipme
 
 > 1 C: "Carve out FIRST: (1) Export credit (pre & post-shipment) · (2) Inland sales bills limit" [F2]
 
-N026a · Since we just excluded pre shipment export credit, pause for one minute on what it means, because banks call it packing credit: the exporter has an order or an LC from abroad, and the ship has not left yet. He needs money now, to buy, to make and to pack. When the buyer's money comes, it closes this loan first. In BFM it has its own class.
-
-> 1 C: "Pre-shipment (packing) credit: against an export order or LC, before shipment · repaid from the export money"
-
-N026b · How long? For as long as he needs to make and ship, the bank decides. But if no export papers come within three hundred sixty days, it was never export credit, and he loses the cheaper rate from the first day.
-
-> 1 C: "Packing credit: bank fixes the period · no export documents in 360 days → not export credit from day one"
-
-N026c · An established exporter with a good track record gets it even before the order has come. This is a running account, and the oldest loan is closed first. And he can take it in foreign currency such as dollars too, which is called PCFC, or Packing Credit in Foreign Currency.
-
-> 1 C: "Running account: no prior order or LC, good track record, first in first out · PCFC = Pre-shipment Credit in Foreign Currency"
-
-N026s · How big can the loan be? An exporter has an order for one hundred lakh, and that price includes ten lakh of sea freight and insurance. The bank keeps a margin of ten per cent. What is the packing credit?
-
-> 1 B: "Order (CIF) ₹100 lakh · freight + insurance ₹10 lakh · margin 10 % → packing credit = ?" · H: 15 s
-
-N026t · First take out the freight and the insurance, because they are not needed to make the goods. Ninety is left. Minus ten per cent of ninety, it is eighty-one lakh. And when the goods have gone, the export bill pays this loan back.
-
-> 1 B: "100 − 10 = 90 (FOB) · 90 − 9 = ₹81 lakh · repaid from the export bill"
-
-N027 · That was packing credit. Now back to the Loan System split. One short line holds this whole chapter: exclude export and inland bills first, then sixty loan, forty cash credit.
+N027 · One short line holds this whole chapter: exclude export and inland bills first, then sixty loan, forty cash credit.
 
 > 1 N: "Hook: Exclude export & inland bills first → 60% loan, 40% CC"
 
@@ -154,7 +134,7 @@ N030 · Second, what if a large borrower banks with a consortium of four or five
 
 > 1 C: "Consortium & MBA: 60/40 split maintained at INDIVIDUAL bank level in all cases" [F3]
 
-N031 · A few special exposures stay outside this minimum loan component rule altogether, and you can see the short list on the board: intra-day credit facilities, the Food Credit Consortium, Central Counterparties, which are the clearing houses that settle market trades, and credit facilities given by overseas branches of the bank.
+N031 · Four special exposures stay outside this minimum loan component rule altogether: intra-day credit facilities, the Food Credit Consortium, Central Counterparties — the clearing houses that settle market trades — and credit facilities given by overseas branches of the bank.
 
 > 1 C: "Exempt from 60% WCL rule: Intra-day credit · Food Credit Consortium · Central Counterparties · Overseas branches" [F2]
 
@@ -185,6 +165,28 @@ N037 · Let us check your answer. First subtract twenty crore rupees of inland b
 N038 · Verify it the second way: forty per cent of one hundred eighty crore rupees is seventy-two crore rupees for Cash Credit, and one hundred eighty minus seventy-two brings you right back to one hundred eight crore rupees.
 
 > 1 B: "Check: 180 × 40 % = 72 cr max CC · 180 − 72 = 108 cr ✓"
+
+## Packing Credit
+
+N038a · Our split is done. But we took export credit out first, and we never said what it is. Before the ship leaves, banks call it packing credit. The exporter has an order or a letter of credit from abroad, and he needs money now to make the goods. When the buyer's money comes in, it closes this loan first.
+
+> 1 C: "Pre-shipment (packing) credit: against an export order or LC, before shipment · repaid from the export money"
+
+N038b · How long can it run? The bank decides, by the time he needs to make the goods and ship them. But if no export papers come within three hundred sixty days, it was never export credit, and he loses the cheaper rate from the first day.
+
+> 1 C: "Packing credit: bank fixes the period · no export documents in 360 days → not export credit from day one"
+
+N038c · An established exporter with a good track record gets it even before the order has come. This is a running account, and the oldest loan is closed first. And he can take it in foreign currency such as dollars too, which is called PCFC, or Packing Credit in Foreign Currency.
+
+> 1 C: "Running account: no prior order or LC, good track record, first in first out · PCFC = Pre-shipment Credit in Foreign Currency"
+
+N038d · How big can the loan be? Only the goods count. Sea freight and insurance come off first, and then the bank keeps its margin. Try it. An exporter has an order for one hundred lakh, and that price includes ten lakh of sea freight and insurance. The bank keeps a margin of ten per cent. What is the packing credit?
+
+> 1 B: "Order (CIF) ₹100 lakh · freight + insurance ₹10 lakh · margin 10 % → packing credit = ?" · H: 15 s
+
+N038e · First take out the freight and the insurance, because they are not needed to make the goods. Ninety is left. Minus ten per cent of ninety, it is eighty-one lakh. And when the goods have gone, the export bill pays this loan back.
+
+> 1 B: "100 − 10 = 90 (FOB) · 90 − 9 = ₹81 lakh · repaid from the export bill"
 
 ## Undrawn Cash Credit and Commercial Paper
 
@@ -228,7 +230,7 @@ N048 · Second, how much must an investor put in? Commercial Paper is issued in 
 
 > 1 C: "CP Denomination: minimum ₹5 lakh and multiples of ₹5 lakh" [F7]
 
-N048a · And who may issue it? Companies and finance companies. The old rule asked a company for a net worth of four crore. That has gone. Today only other bodies, like a co-operative society or an LLP, need a net worth, and it is one hundred crore.
+N048a · And who may issue Commercial Paper? Companies and finance companies can issue it without the old four-crore net worth rule, which is gone; today only other eligible bodies, like a co-operative society or a Limited Liability Partnership, need a net worth of one hundred crore rupees.
 
 > 1 C: "CP issuers: companies, NBFCs, AIFIs, REITs / InvITs · other body corporate, co-operative society, LLP: net worth ≥ ₹100 crore · old ₹4 crore rule ✗"
 
@@ -236,7 +238,7 @@ N049 · Third, what are the shortest and longest maturities allowed? Under the C
 
 > 1 C: "CP Tenor: minimum 7 days · maximum 1 year" [F7]
 
-N049a · Two hundred and seventy days often stands among the options. It is not in these Directions. One year is the limit.
+N049a · Exam questions often include two hundred and seventy days among the options, but that is not in these Directions — one year is the true limit.
 
 
 > 1 C: trap "270 days ✗ · one year ✓"
@@ -254,7 +256,7 @@ N051a · Keep four last operational limits on Commercial Paper ready for the exa
 
 > 1 C: "Individuals and HUFs: up to 25 % of an issue · settlement within T + 4 · buyback only after 7 days"
 
-N051b · And if the company fails to repay? Then it cannot issue any new paper for six months, or until it has paid everything, whichever comes first.
+N051b · And if the company fails to repay? Then the door is shut. It cannot issue any new paper until it has paid everything back, or until six months have passed. Listen well, the rule says whichever is earlier, not whichever is later.
 
 
 > 1 C: "After a default: no new CP till full repayment or 6 months, whichever is earlier"
@@ -281,7 +283,7 @@ N056 · Their borrower, Vidyut Cables Limited, enjoys aggregate fund-based worki
 
 > 1 B: "Vidyut Cables Ltd: Banking system WC = ₹300 cr · Indrayani Bank share = ₹100 cr (Export ₹10 cr, Inland bills ₹10 cr)"
 
-N057 · Out of the remaining eighty crore rupees with Indrayani Commercial Bank, Vidyut Cables wants to keep fifty crore rupees in Cash Credit and thirty crore rupees in Working Capital Loan. Keep those numbers on the board as we walk through five questions.
+N057 · Out of the remaining eighty crore rupees with Indrayani Commercial Bank, Vidyut Cables wants to keep fifty crore rupees in Cash Credit and thirty crore rupees in Working Capital Loan. Keep those key figures in mind — three hundred crore total, one hundred crore with Indrayani, and ten crore each for export credit and inland bills — as we walk through five questions.
 
 > 1 B: "Remaining ₹80 cr: borrower wants ₹50 cr CC + ₹30 cr WCL"
 
@@ -349,7 +351,7 @@ N072 · One crore rupees, or one hundred lakh rupees. Press five, multiply by tw
 
 N073 · Question two: under the Reserve Bank's Loan System, what is the shortest permitted tenor for a Working Capital Loan?
 
-> 1 N: "Round Q2: Minimum tenor of Working Capital Loan under Loan System?" · H: 4 s
+> 1 N: "Round Q2: Minimum tenor of Working Capital Loan under Loan System?" · H: 6 s
 
 N074 · Seven days.
 
@@ -383,7 +385,7 @@ N080 · No to both. Commercial Paper is an unsecured promissory note, and call o
 
 N081 · Pull three things up from your own memory with no sheet in front of you: how a larger software firm without stock is assessed, the threshold and loan share under the Reserve Bank's Loan System, and the maturity window and minimum rating of Commercial Paper.
 
-> 1 M: 3 blank memory boxes "Software > ₹2 cr" · "RBI Loan System" · "Commercial Paper" · H: 15 s
+> 1 M: 3 blank memory boxes "Software > ₹2 cr" · "RBI Loan System" · "Commercial Paper" · H: 25 s
 
 N082 · Check your three answers: above two crore rupees, software firms use the monthly cash budget; at or above one hundred fifty crore rupees, at least sixty per cent goes to the loan component after removing export credit and inland bills; and Commercial Paper runs seven days to one year with an A three floor.
 

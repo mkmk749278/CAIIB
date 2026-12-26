@@ -1,6 +1,6 @@
 # C10 · "How Many Days the Money Is Away: Working Capital, the Operating Cycle, and the Liquidity Cushion" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C10_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C10_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 9 / 9 / 9 / 9, mended
 - Syllabus: C3.1 (operating cycle, working capital). Facts with opened sources: `gemini_ABM_SCRIPT_C10_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Wardha Commercial Bank, Wardha: Nandkishore, Vaijayanti, Abhijit; Vidarbha Cotton Yarns.
@@ -14,7 +14,7 @@ N001 · Settle beside Vaishali and Omkar in Kolhapur as Mr. Mohite lays his fact
 
 > 1 S: "Bhima Bank, Kolhapur · C Edition card: 'CAIIB ABM · Module C · Working Capital, Operating Cycle & Liquidity Cushion (ICAI BoS Working Capital · Tandon/Chore Framework)'"
 
-N002 · Last class ended with one plain question: once you trust a borrower's balance sheet, how does money actually flow day to day through raw material, production, stock, and debtors?
+N002 · Last class ended with one plain question: once you trust a borrower's balance sheet, how does cash actually travel through a business from day one to collection?
 
 > 1 N: "C09 homework" · H: 5 s
 
@@ -102,7 +102,7 @@ N022 · Because the same rupee rotates six times a year, Sarang Pumps does not n
 
 > 1 G: "Reason: 'Same rupee turns 6 times → need only 1/6 of yearly cost'"
 
-N023 · Type one thousand six hundred fifty, divide by six, press equals: two hundred seventy-five lakh rupees.
+N023 · Divide one thousand six hundred fifty lakh rupees by six, and you get two hundred seventy-five lakh rupees.
 
 > 1 C: "Working Capital needed = 1,650 ÷ 6 = ₹275 lakh (Check: 1,650 × 60 ÷ 360 = ₹275L)"
 
@@ -148,7 +148,7 @@ N033 · It gives buyers thirty-five days of credit, receives thirty-seven days o
 
 N034 · Find its Gross Operating Cycle, its Net Operating Cycle, the number of cycles in a three hundred sixty-five day year, and the working capital required in rupees.
 
-> 1 C: "the question stays on the board" · H: 30 s
+> 1 C: "the question stays on the board" · H: 38 s
 
 N035 · Let us check step by step. Add forty plus fifteen plus twenty plus thirty-five: Gross Operating Cycle is one hundred ten days.
 
@@ -188,7 +188,7 @@ N043 · So there is a second way to find it. Take the long-term funds, and subtr
 
 > 1 B: "NWC = Owner's long-term margin inside Current Assets"
 
-N043a · Some questions hide the current liabilities, and you must use this other side. The owners' funds are four hundred lakh, the term loan is one hundred, the cash credit two hundred. The machines and the building stand at three hundred eighty. What is the Net Working Capital?
+N043a · Some questions hide the current liabilities, and you must use this other side. The owners' funds are four hundred lakh, the term loan is one hundred lakh, and the cash credit is two hundred lakh. The machines and the building stand at three hundred eighty. What is the Net Working Capital?
 
 > 1 B: "Net worth 400 · term loan 100 · cash credit 200 · fixed assets 380 → NWC = ?" · H: 12 s
 
@@ -220,7 +220,7 @@ N049 · Now look at how that long-term cushion connects to the Current Ratio you
 
 > 1 C: "Bridge to C11: 25% NWC + 75% CL = 100% CA"
 
-N050 · Divide one hundred by seventy-five on your calculator and you get one point three three—a practical banking yardstick for comfortable liquidity, not a rigid law.
+N050 · Divide those one hundred parts of current assets by seventy-five parts of current liabilities, and you get a current ratio of one point three three—a practical banking yardstick for comfortable liquidity, not a rigid law.
 
 > 1 N: "Hook: 'Twenty-five per cent long-term cushion gives the one point three three yardstick'"
 
@@ -250,7 +250,7 @@ N056 · Question two: suppose raw-cotton suppliers suddenly cut credit from thir
 
 > 1 C: "Case Q2: Suppliers cut credit 30d → 15d · Find EXTRA working capital" · H: 20 s
 
-N057 · With fifteen fewer supplier days, the Net Operating Cycle jumps from ninety days to one hundred five days. This time we can do it in one go: seven hundred twenty multiplied by one hundred five, divided by three hundred sixty. The new working capital is two hundred ten lakh rupees. Subtract the old one hundred eighty lakh rupees: thirty lakh rupees of extra working capital.
+N057 · With fifteen fewer supplier days, the Net Operating Cycle jumps from ninety days to one hundred five days. This time we can do the same cycle math in one step: seven hundred twenty multiplied by one hundred five, divided by three hundred sixty. The new working capital is two hundred ten lakh rupees. Subtract the old one hundred eighty lakh rupees: thirty lakh rupees of extra working capital.
 
 > 1 G: "Q2 Answer: ₹30 lakh extra (120 − 15 = 105d → 720 × 105 ÷ 360 = ₹210L; 210 − 180 = ₹30L)"
 

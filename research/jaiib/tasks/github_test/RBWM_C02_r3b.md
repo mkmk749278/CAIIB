@@ -68,7 +68,7 @@ And behind every door it is the same price. If the app says seven per cent, and 
 
 And if the machine fails or gets stuck, there must be a human you can call.
 
-Many doors, which know nothing of each other. You remember the name? Multi-channel. And if they know of each other, omni-channel.
+When a bank has many channels that know nothing of each other, you remember the name, multi-channel. And if they know of each other, omni-channel.
 
 The app says that the card is blocked, and the counter knows nothing about it. What is missing here? (pause 6 seconds)
 
@@ -96,7 +96,7 @@ Every new cash machine since July twenty fourteen must be a talking A-T-M, with 
 
 The branch also keeps a magnifying glass ready for customers with weak eyesight.
 
-And there is a counter for old people and people with disabilities, or they are served first.
+And there is a dedicated counter for senior citizens and persons with disabilities, or they are served first.
 
 Now something that is asked. May a blind man have a cheque book, a card, a locker?
 
@@ -108,7 +108,7 @@ A clerk tells a blind teacher, for your own safety we give you no credit card. I
 
 No.
 
-And for senior citizens above seventy, or those who are ill, the bank provides doorstep banking, cash, documents, and pension life certificates at home.
+And for senior citizens above seventy, or those who are ill, the bank provides doorstep banking, bringing cash, documents, and pension life certificates to their home.
 
 Now three everyday rules that protect every customer. The first is about the cheque box next to the door. It is handy, but nobody can force you to use it.
 

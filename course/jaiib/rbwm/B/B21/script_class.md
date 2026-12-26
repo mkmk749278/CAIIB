@@ -1,6 +1,6 @@
 # B21 · "By noon, please" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Management information system: meaning, elements, who uses it, roles, decisions, bank uses, design, weaknesses, factors, the committee
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 13 of 13 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B11.1 to B11.7 (management information systems).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier). Case: Dudhganga Commercial Bank, Chikodi: Pallavi, Mr Lobo.
@@ -128,7 +128,7 @@ N028 · But if the paper asks who mainly takes decisions with M-I-S, the answer 
 
 > 1 C: ""Primarily uses MIS for decisions" → SENIOR management"
 
-N029 · A report compares the deposits planned for the quarter with those that came. For which level is it, mainly?
+N029 · A report compares the deposits planned for the quarter with the actual deposits received. Which level is it mainly for?
 
 > 1 C: "Planned against actual, quarter → which level?" · H: 7 s
 
@@ -168,7 +168,7 @@ N037 · And how does a manager actually use that information to decide? A famous
 
 > 1 C: "HERBERT SIMON · 1. INTELLIGENCE: see the problem"
 
-N038 · The second is design, where you work out the possible ways.
+N038 · The second step is design, where you work out the possible options.
 
 > 1 C: "2. DESIGN: find alternatives"
 
@@ -316,7 +316,7 @@ N072 · Data silos.
 
 > 1 C: "Data silos"
 
-N073 · Mr Lobo, the manager, wants to employ two clever young people, and then it will run. What does Pallavi recommend instead?
+N073 · Mr Lobo, the manager, wants to hire two new tech staff and hopes the system will then work. What does Pallavi recommend instead?
 
 > 1 C: "Q3. New staff, or … ?" · H: 6 s
 
@@ -400,6 +400,6 @@ N092 · Eight hundred and fifty-nine good loans. They will bring money for years
 
 > 1 C: "Homework: can a bank sell its good loans, to get money today?"
 
-N093 · Rahmath carries the folder back. It weighs four kilos, she says, the button nothing.
+N093 · Rahmath carries the folder back. It weighs four kilos, she says, and the button weighs nothing.
 
 > 1 C: "Next: securitisation"

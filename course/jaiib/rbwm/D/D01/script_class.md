@@ -1,6 +1,6 @@
 # D01 · "One crore in a biscuit tin" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · What wealth management is: four pillars, difference from selling and from portfolio management, process, risk profile, emergency money, goals by time, net worth, gap, review; first part of the plan of D01
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 8 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.1, D1.3, D1.13 to D1.18 (wealth management: concept, process, assessment, benefits).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi (61, sold her cashew factory). Case: Sarada Commercial Bank, Chodavaram: Manaswini, Mr Fonseca.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · In the biscuit tin there are no biscuits. Vanajakshi has sold her cashew factory, and in the tin lies the bank draft for one crore and ten lakh. She puts it on Poornima's desk in Bhadra Bank, and keeps her hand on the lid. Good morning. Speak softly, please.
+N001 · In the biscuit tin there are no biscuits. Vanajakshi has sold her cashew factory, and in the tin lies the bank draft for one crore and ten lakh. She puts it on Poornima's desk in Bhadra Bank, keeps her hand on the lid, and says, good morning, speak softly, please.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -36,7 +36,7 @@ N006 · Then it brings everything into one plan. Investment, tax, insurance, ret
 
 > 1 C: "Investment + TAX + INSURANCE + RETIREMENT + ESTATE in ONE plan"
 
-N007 · It rests on four pillars. The first is to create wealth.
+N007 · It rests on four pillars, which exams also call the aims of wealth management. The first is to create wealth.
 
 > 1 C: "1. CREATE"
 
@@ -82,7 +82,7 @@ N017 · Stock trading.
 
 > 1 C: "Stock trading (execution only)"
 
-N018 · And what does such a firm offer? Mutual funds, portfolio management, alternative assets, insurance. In one option stood E-P-S. That is only a number, earnings per share, and not a product.
+N018 · And what does such a firm offer? Mutual funds, portfolio management, alternative assets like gold or real estate, and insurance. In one past exam question, E-P-S was placed as a wrong option. That is only a ratio, earnings per share, and not a product.
 
 > 1 C: "Products: mutual funds · PMS · alternative assets · insurance · (EPS = earnings per share ✗ not a product)"
 

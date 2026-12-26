@@ -1,6 +1,6 @@
 # C13 · "Seventy-Three Days to Wait, Cash Needed on Monday: Bills, Discounting Rules, and TReDS" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8.5 / 8 / 9.5 / 9, mended
 - Syllabus: C3.7 (bills finance, TReDS, factoring). Facts with opened sources: `gemini_ABM_SCRIPT_C13_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pennaiyar Commercial Bank, Hosur: Gajendran, Kalaivani; Hosur Precision Gears, Sivakumar.
@@ -84,9 +84,9 @@ N018 · Bill Purchase — a demand or sight bill is always purchased, whereas a 
 
 > 1 C: "N: 'Answer: Bill Purchase (Demand = Purchase | Usance = Discount)'"
 
-N018a · One more thing about these bills. On which day does a usance bill end? Papers give a date and ask you to count. A bill of one hundred and twenty days, from the tenth of January twenty twenty-seven. Which day?
+N018a · One more thing about usance bills: papers often give you a date and ask you to count the maturity day, leaving out the first day. A bill of one hundred and twenty days, from the tenth of January twenty twenty-seven. Which day?
 
-> 1 B: "120 days from 10 January 2027 = ?" · H: 20 s
+> 1 B: "120 days from 10 January 2027 = ?" · H: 26 s
 
 N018b · The first day does not count, so January has twenty-one days left. Add twenty-eight days of February to reach forty-nine, thirty-one days of March to reach eighty, and thirty days of April to reach one hundred and ten. Ten more days take us to the tenth of May.
 
@@ -102,11 +102,11 @@ N020 · On a three-hundred-sixty-five-day year, the formula is simple: Discount 
 
 > 1 C: "N: 'Discount = Face Value × Rate × (Days ÷ 365) | Net Proceeds = Face Value − Discount'"
 
-N021 · Let us press it step by step on a basic exam calculator: type ten lakh, press multiply, twelve, per cent — the screen shows one lakh twenty thousand rupees for a full year.
+N021 · Let us work it step by step on your calculator: twelve per cent of ten lakh rupees gives one lakh twenty thousand rupees for a full year.
 
 > 1 C: "N: 'Step 1: 1000000 × 12 % = ₹1,20,000 (full-year interest)'"
 
-N022 · Now press multiply, seventy-three, divided by three hundred sixty-five, equals — the screen shows twenty-four thousand rupees as the upfront discount.
+N022 · Multiply that by seventy-three and divide by three hundred sixty-five, and you get twenty-four thousand rupees as the upfront discount.
 
 > 1 C: "N: 'Step 2: 120000 × 73 ÷ 365 = ₹24,000 (73-day discount)'"
 
@@ -296,7 +296,7 @@ N065b · He also keeps the list of her customers and collects from them. With re
 
 > 1 C: "Factor: finance · sales ledger · collection · credit protection (without recourse)" · H: 4 s
 
-N065c · Both. In its own department, or through a subsidiary. A paper had the sentence, only departmentally, and that was the wrong one.
+N065c · Both. In its own department, or through a subsidiary. One past paper claimed banks may do factoring only departmentally, and that statement was the wrong one.
 
 > 1 C: "Banks: factoring departmentally ✓ or through a subsidiary ✓ · 'only departmentally' ✗"
 
@@ -304,7 +304,7 @@ N065d · And forfaiting? Its cousin for exports. The bills are for a longer time
 
 > 1 C: "Factoring: short bills, mostly home trade, with or without recourse · Forfaiting: export bills, medium to long, always without recourse"
 
-N066 · Back on TReDS, three quick two thousand twenty-six rules round out the syllabus: first, every TReDS operator must maintain a minimum net-worth of twenty-five crore rupees on an ongoing basis, with existing operators given until thirty-first March, two thousand twenty-eight to comply.
+N066 · Before we leave TReDS for our practice case, note three quick two thousand twenty-six rules: first, every TReDS operator must maintain a minimum net worth of twenty-five crore rupees on an ongoing basis, with existing operators given until thirty-first March, two thousand twenty-eight to comply.
 
 > 1 C: "N: '2026 Rule 1 (Paras 9–11): TReDS operator minimum net-worth = ₹25 crore (existing by 31 Mar 2028)'"
 

@@ -28,7 +28,7 @@ What return did Lokesh get from his share? He paid a thousand rupees. Today the 
 Take the gain in price, add the dividend, and divide by the price that he paid. || RETURN = (price now − price paid + dividend) ÷ price paid
 What is his return, in per cent? || (1,120 − 1,000 + 40) ÷ 1,000 = ? || 11
 Sixteen per cent. || 160 ÷ 1,000 = 16 %
-And how much is his whole company worth? Multiply the market price of one share by the number of shares. That is the market capitalisation. || MARKET CAPITALISATION = market price × number of shares
+That was Lokesh's own return. Now, how much is the whole company worth? Multiply the market price of one share by the total number of shares, that is called market capitalisation. || MARKET CAPITALISATION = market price × number of shares
 Do not use the face value, the amount printed on the share. || NOT face value × shares (that is the paid-up capital)
 A company has ten lakh shares, and the market price is two hundred and fifty rupees. What is its market capitalisation? || 10 lakh shares × Rs 250 = ? || 14
 Twenty-five crore. || Rs 25 crore
@@ -39,11 +39,11 @@ Let us calculate one. In four years a share earned eight, twelve, sixteen and fo
 The distances from ten are two, two, six and six. We square each one. That gives four, four, thirty-six and thirty-six, together eighty. || 2, 2, 6, 6 → squares 4, 4, 36, 36 = 80
 Eighty divided by four years is twenty. And the square root of twenty is about four and a half. So the standard deviation is about four and a half per cent. || 80 ÷ 4 = 20 → √20 = 4.47 %
 On your exam calculator, just type twenty and press the square root key to get it. || Keys: 20 √
-This total risk has two parts. The first is systematic risk, which hits all companies. A war, or a rise in interest rates. You cannot avoid it by diversification, and it is measured by beta. || SYSTEMATIC (market) risk: hits all · measured by BETA · cannot be spread away
+This total risk has two parts. The first is systematic risk, which hits all companies. A war, or a rise in interest rates. You cannot avoid it by diversification, and it is measured by beta, which shows how strongly a share moves with the market. || SYSTEMATIC (market) risk: hits all · measured by BETA · cannot be spread away
 The second is unsystematic risk, which hits only one company. Its factory burns down, for example. This risk you can reduce, if you own shares of many companies. || UNSYSTEMATIC (company) risk: goes away by DIVERSIFICATION
 The head of a company is arrested, and its share falls by half. Is this systematic, or unsystematic risk? || Boss arrested, share − 50 % → which risk? || 6
 Unsystematic risk. It hits only this company. || Unsystematic
-And was the return worth the risk? The Sharpe ratio tells you. Take the return, minus the risk-free rate, and divide it by the standard deviation. || SHARPE = (return − safe rate) ÷ STANDARD DEVIATION
+And was the return worth the risk? The Sharpe ratio tells you. Take the return, minus the risk-free rate, what a safe government bond pays, and divide it by the standard deviation. || SHARPE = (return − safe rate) ÷ STANDARD DEVIATION
 If you divide by beta instead, measuring return against systematic risk alone, you get the Treynor ratio. || TREYNOR = (return − safe rate) ÷ BETA
 A fund earned fourteen per cent, and the risk-free rate is six. The standard deviation is ten. What is the Sharpe ratio? || (14 − 6) ÷ 10 = ? || 9
 Zero point eight. || 0.8
@@ -65,7 +65,7 @@ So if an exam option says only institutions or only individuals, mark it wrong. 
 ## Three sorts of people
 How does he know what suits which client? He puts each investor into one of three groups. || Three types
 A conservative investor does not want to lose money. He gets mostly bonds and deposits. || CONSERVATIVE: debt, Government bonds, liquid
-A moderate investor takes a mix of both. || MODERATE: mix
+A moderate investor takes a mix of safe bonds and growth shares. || MODERATE: mix
 And an aggressive investor can wait for many years, and can bear big losses on the way. He gets mostly shares. || AGGRESSIVE: mostly shares, long time
 Vanajakshi is sixty-one, and above all she wants to sleep well. To which of the three groups does she belong? || Vanajakshi, 61, wants quiet → which type? || 5
 She is a conservative investor. || Conservative
@@ -91,7 +91,7 @@ No. || No
 Five. Which style only copies an index, active or passive? || 5. Copies an index: active or passive? || 5
 The passive one. || Passive
 ## From memory
-The share is wrapped up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification? || Memory 1: goes away by diversification? || 6
+Lokesh wraps his framed share up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification? || Memory 1: goes away by diversification? || 6
 Unsystematic risk. Two. In the Treynor ratio, what do we divide by? || Memory 2: Treynor divides by? || 5
 By beta. And the last one. What does an investment manager write down first? || Memory 3: investment manager's first step? || 6
 The goals and the risk of his client, in the investment policy statement. || Client's goals, risk (policy statement)

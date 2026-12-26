@@ -90,7 +90,7 @@ N019 · Sixteen per cent.
 
 > 1 C: "160 ÷ 1,000 = 16 %"
 
-N020 · And how much is his whole company worth? Multiply the market price of one share by the number of shares. That is the market capitalisation.
+N020 · That was Lokesh's own return. Now, how much is the whole company worth? Multiply the market price of one share by the total number of shares, that is called market capitalisation.
 
 > 1 C: "MARKET CAPITALISATION = market price × number of shares"
 
@@ -132,7 +132,7 @@ N029 · On your exam calculator, just type twenty and press the square root key 
 
 > 1 C: "Keys: 20 √"
 
-N030 · This total risk has two parts. The first is systematic risk, which hits all companies. A war, or a rise in interest rates. You cannot avoid it by diversification, and it is measured by beta.
+N030 · This total risk has two parts. The first is systematic risk, which hits all companies. A war, or a rise in interest rates. You cannot avoid it by diversification, and it is measured by beta, which shows how strongly a share moves with the market.
 
 > 1 C: "SYSTEMATIC (market) risk: hits all · measured by BETA · cannot be spread away"
 
@@ -148,7 +148,7 @@ N033 · Unsystematic risk. It hits only this company.
 
 > 1 C: "Unsystematic"
 
-N034 · And was the return worth the risk? The Sharpe ratio tells you. Take the return, minus the risk-free rate, and divide it by the standard deviation.
+N034 · And was the return worth the risk? The Sharpe ratio tells you. Take the return, minus the risk-free rate, what a safe government bond pays, and divide it by the standard deviation.
 
 > 1 C: "SHARPE = (return − safe rate) ÷ STANDARD DEVIATION"
 
@@ -232,7 +232,7 @@ N053 · A conservative investor does not want to lose money. He gets mostly bond
 
 > 1 C: "CONSERVATIVE: debt, Government bonds, liquid"
 
-N054 · A moderate investor takes a mix of both.
+N054 · A moderate investor takes a mix of safe bonds and growth shares.
 
 > 1 C: "MODERATE: mix"
 
@@ -330,7 +330,7 @@ N076 · The passive one.
 
 ## From memory
 
-N077 · The share is wrapped up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification?
+N077 · Lokesh wraps his framed share up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification?
 
 > 1 C: "Memory 1: goes away by diversification?" · H: 6 s
 

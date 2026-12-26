@@ -1,6 +1,6 @@
 # C08 · "The Ratios a Banker Looks At" · CLASS EDITION (c1, rewritten for the ear, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 7.5, rewritten in plain words; r2: 8 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 7.5, rewritten in plain words; r2: 8 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 7 / 8.5 / 9.5 / 9, mended, heard again
 - Syllabus: C2.4, C2.5 (ratio analysis, DuPont). Facts with opened sources: `gemini_ABM_SCRIPT_C08_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Sina Commercial Bank, Barshi: Rukmini, Meghana; Siddheshwar Gears.
@@ -104,10 +104,10 @@ N025 · So the quick ratio is zero point nine. The first one looked very comfort
 
 > 1 G: "QR = 90 ÷ 100 = 0.90 (Check: 0.90 × 100 + 60 = 150)"
 
-N025a · Now a favourite sum, with borrowing in it. A firm has current assets of five thousand rupees and current liabilities of three thousand. It takes a short-term loan and buys a machine. The current ratio must not go below one point two five. How much can it borrow?
+N025a · Now a favourite sum, with borrowing in it. A firm has current assets of five thousand rupees and current liabilities of three thousand. It takes a short-term loan and buys a machine, and the current ratio must not go below one point two five. Pause the video if you need more time: how much can it borrow?
 
 
-> 1 C: "CA 5,000 · CL 3,000 · short-term loan, spent on a machine · ratio not below 1.25 · loan = ?" · H: 18 s
+> 1 C: "CA 5,000 · CL 3,000 · short-term loan, spent on a machine · ratio not below 1.25 · loan = ?" · H: 28 s
 
 N025b · The money has gone into a machine, so current assets stay at five thousand. Divide by one point two five: current liabilities can be four thousand. So one thousand more.
 
@@ -162,7 +162,7 @@ N034 · Divide by six hundred fifty: zero point nine eight. Outsiders have put i
 
 > 1 G: "TOL / TNW = 640 ÷ 650 = 0.98 (low leverage)"
 
-N034a · Watch for one exam twist on this same ratio, where the paper puts total tangible assets below the line instead of net worth. These are all the assets except goodwill and the like. Here that is six hundred forty of the outsiders plus six hundred fifty of the family, one thousand two hundred ninety. So the ratio is about zero point five.
+N034a · Watch for one exam twist on this same ratio, where the paper puts total tangible assets in the denominator instead of net worth. These are all the assets except goodwill and the like. Here that is six hundred forty of the outsiders plus six hundred fifty of the family, one thousand two hundred ninety. So the ratio is about zero point five.
 
 > 1 B: "Total outside liabilities ÷ total tangible assets = 640 ÷ 1,290 = 0.50"
 
@@ -292,11 +292,11 @@ N066 · Sixty days then, and forty now. A higher turnover means faster money. An
 
 ## What Does It Earn: Margin, ROCE, ROE, and DuPont
 
-N067 · The fifth and last question: how much do you earn on the money inside this business? We find out in three steps.
+N067 · The fifth and last question: how much do you earn on the money inside this business? The profitability ratios answer it: first the margins, then the return on capital employed, and then the return on equity.
 
 > 1 S: "Vaishali asking Tejal: 'How well does Sarang Pumps earn on its capital?'"
 
-N068 · These are profitability ratios. The net profit margin is profit after tax divided by sales. One hundred fifty divided by two thousand is seven point five per cent.
+N068 · Start with the margins. The net profit margin is profit after tax divided by sales. One hundred fifty divided by two thousand is seven point five per cent.
 
 > 1 G: "Net Profit Margin = (150 ÷ 2,000) × 100 = 7.50%"
 
@@ -308,7 +308,7 @@ N068b · Now both as a part of net sales. What do you get?
 
 > 1 B: "Gross profit ratio = ? · Operating profit ratio = ?" · H: 10 s
 
-N068c · Four by twelve is thirty-three per cent, and three by twelve is twenty-five. Interest does not come in here. Nor does the profit on an old machine that was sold. The paper puts them in only to test you.
+N068c · Four by twelve is about thirty-three per cent, and three by twelve is twenty-five per cent. Interest does not come in here. Nor does the profit on an old machine that was sold. The paper puts them in only to test you.
 
 > 1 B: "Gross profit ratio 4 ÷ 12 = 33.33 % · Operating profit ratio 3 ÷ 12 = 25 % · leave out interest and gain on sale of assets"
 
@@ -365,7 +365,7 @@ N076d · Three more exam ratios will wait for our project appraisal class, namel
 
 > 1 C: "Later: break-even · margin of safety · Vanquish ratio = long-term debt ÷ EBITDA"
 
-N076e · EBITDA is long, but it only counts what goes out later: earnings before interest, tax, depreciation and amortisation.
+N076e · And EBITDA itself? It is the profit before four things are taken out: interest, tax, depreciation and amortisation. That is all the long name says.
 
 > 1 C: "EBITDA = Earnings Before Interest, Tax, Depreciation and Amortisation"
 
@@ -439,7 +439,7 @@ N093 · The DSCR. It has only eighty-five paise for every rupee it must pay the 
 
 N094 · Without your notes now. Which goes out of quick assets, stock or debtors? Is one point three three a law? What do we put on top in the DSCR? And what are the three parts of DuPont?
 
-> 1 C: "1. Which goes out of quick assets? · 2. Is 1.33 a law? · 3. DSCR: what is on top? · 4. Three parts of DuPont?" · H: 20 s
+> 1 C: "1. Which goes out of quick assets? · 2. Is 1.33 a law? · 3. DSCR: what is on top? · 4. Three parts of DuPont?" · H: 30 s
 
 N095 · Stock goes out, and debtors stay. It is only a yardstick. Profit after tax, depreciation and interest go on top. And the three parts are the margin, the asset turnover and the equity multiplier.
 

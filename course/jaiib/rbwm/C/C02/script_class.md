@@ -78,7 +78,7 @@ N016 · And if the machine fails or gets stuck, there must be a human you can ca
 
 > 1 C: "A HUMAN when self-service fails"
 
-N017 · Many doors, which know nothing of each other. You remember the name? Multi-channel. And if they know of each other, omni-channel.
+N017 · When a bank has many channels that know nothing of each other, you remember the name, multi-channel. And if they know of each other, omni-channel.
 
 > 1 C: "MULTI-channel: separate · OMNI-channel: one customer view"
 
@@ -138,7 +138,7 @@ N030 · The branch also keeps a magnifying glass ready for customers with weak e
 
 > 1 C: "MAGNIFYING GLASS in every branch"
 
-N031 · And there is a counter for old people and people with disabilities, or they are served first.
+N031 · And there is a dedicated counter for senior citizens and persons with disabilities, or they are served first.
 
 > 1 C: "Dedicated or PRIORITY COUNTER: senior citizens, disabled persons"
 
@@ -162,7 +162,7 @@ N036 · No.
 
 > 1 C: "No"
 
-N037 · And for senior citizens above seventy, or those who are ill, the bank provides doorstep banking, cash, documents, and pension life certificates at home.
+N037 · And for senior citizens above seventy, or those who are ill, the bank provides doorstep banking, bringing cash, documents, and pension life certificates to their home.
 
 > 1 C: "DOORSTEP BANKING: over 70 YEARS, disabled, infirm · cash, papers, LIFE CERTIFICATE"
 

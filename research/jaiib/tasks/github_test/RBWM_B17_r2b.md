@@ -48,7 +48,7 @@ Then the machines came. First single computers, each one alone, and then mainfra
 
 Then the A-T-M. For the first time, you could get money when the bank was closed.
 
-Then electronic clearing, then internet banking, and then mobile banking. Now the customer had the machine himself, at home.
+Then came electronic clearing, internet banking, and mobile banking. Now the customer had the machine himself, at home and in his pocket.
 
 And today there are machines that learn, artificial intelligence.
 
@@ -108,7 +108,7 @@ And what remains for the branch? Less counting of notes, and more advice.
 
 But one thing has not changed. A bank deals in information, and it lives on trust.
 
-Better accuracy, lower cost, faster contact, more paper. Which one is no benefit? (pause 7 seconds)
+Better accuracy, lower cost, faster service, more paper. Which one is not a benefit? (pause 7 seconds)
 
 More paper.
 
@@ -162,7 +162,7 @@ And an old weaver says, your app speaks only English, and I do not. Which hurdle
 
 Many languages.
 
-Let us take five questions of the kind that comes in the paper. One. Which bank has the passbook machine Swayam? (pause 5 seconds)
+Now let us take five questions of the kind that come in the paper. One. Which bank has the passbook machine Swayam? (pause 5 seconds)
 
 State Bank of India.
 
@@ -182,7 +182,7 @@ Five. Whose committee recommended computers for the banks? (pause 5 seconds)
 
 Rangarajan's.
 
-Venkoba puts his glass away. Before we finish, let us check three things from memory. One. Name three parts of the India stack. (pause 9 seconds)
+Venkoba puts his magnifying glass away. Before we finish, let us check three things from memory. One. Name three parts of the India stack. (pause 9 seconds)
 
 For example Aadhaar, DigiLocker, UPI. Two. Who watches the risk, the front, the middle or the back office? (pause 6 seconds)
 

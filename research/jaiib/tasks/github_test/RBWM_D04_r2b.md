@@ -74,7 +74,7 @@ What is his return, in per cent? (pause 11 seconds)
 
 Sixteen per cent.
 
-And how much is his whole company worth? Multiply the market price of one share by the number of shares. That is the market capitalisation.
+That was Lokesh's own return. Now, how much is the whole company worth? Multiply the market price of one share by the total number of shares, that is called market capitalisation.
 
 Do not use the face value, the amount printed on the share.
 
@@ -94,7 +94,7 @@ Eighty divided by four years is twenty. And the square root of twenty is about f
 
 On your exam calculator, just type twenty and press the square root key to get it.
 
-This total risk has two parts. The first is systematic risk, which hits all companies. A war, or a rise in interest rates. You cannot avoid it by diversification, and it is measured by beta.
+This total risk has two parts. The first is systematic risk, which hits all companies. A war, or a rise in interest rates. You cannot avoid it by diversification, and it is measured by beta, which shows how strongly a share moves with the market.
 
 The second is unsystematic risk, which hits only one company. Its factory burns down, for example. This risk you can reduce, if you own shares of many companies.
 
@@ -102,7 +102,7 @@ The head of a company is arrested, and its share falls by half. Is this systemat
 
 Unsystematic risk. It hits only this company.
 
-And was the return worth the risk? The Sharpe ratio tells you. Take the return, minus the risk-free rate, and divide it by the standard deviation.
+And was the return worth the risk? The Sharpe ratio tells you. Take the return, minus the risk-free rate, what a safe government bond pays, and divide it by the standard deviation.
 
 If you divide by beta instead, measuring return against systematic risk alone, you get the Treynor ratio.
 
@@ -142,7 +142,7 @@ How does he know what suits which client? He puts each investor into one of thre
 
 A conservative investor does not want to lose money. He gets mostly bonds and deposits.
 
-A moderate investor takes a mix of both.
+A moderate investor takes a mix of safe bonds and growth shares.
 
 And an aggressive investor can wait for many years, and can bear big losses on the way. He gets mostly shares.
 
@@ -188,7 +188,7 @@ Five. Which style only copies an index, active or passive? (pause 5 seconds)
 
 The passive one.
 
-The share is wrapped up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification? (pause 6 seconds)
+Lokesh wraps his framed share up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification? (pause 6 seconds)
 
 Unsystematic risk. Two. In the Treynor ratio, what do we divide by? (pause 5 seconds)
 

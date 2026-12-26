@@ -38,7 +38,7 @@ At the tactical level, the middle one, managers compare the budget with the actu
 And at the strategic level, the top one, they look at trends and decide the bank's policy. || STRATEGIC (top) level: trends, policy
 So all three levels need it. RBI needs it too, because it gets the returns. || All three levels, and the regulator
 But if the paper asks who mainly takes decisions with M-I-S, the answer is senior management. || "Primarily uses MIS for decisions" → SENIOR management
-A report compares the deposits planned for the quarter with those that came. For which level is it, mainly? || Planned against actual, quarter → which level? || 7
+A report compares the deposits planned for the quarter with the actual deposits received. Which level is it mainly for? || Planned against actual, quarter → which level? || 7
 The tactical level, in the middle. || Tactical / middle
 ## What it does
 M-I-S does four things, one after another. It collects the data. It processes and stores it. It sends out reports. And it monitors the results. || 1. COLLECT · 2. PROCESS, store · 3. REPORT · 4. MONITOR, feedback
@@ -49,7 +49,7 @@ A machine sends the manager each morning a list of all twelve thousand accounts.
 It is too much, so she will not see what matters. That is information overload. || Information overload
 ## How one decides
 And how does a manager actually use that information to decide? A famous thinker, Herbert Simon, broke a decision into four steps, starting with intelligence, where you notice that something is wrong. || HERBERT SIMON · 1. INTELLIGENCE: see the problem
-The second is design, where you work out the possible ways. || 2. DESIGN: find alternatives
+The second step is design, where you work out the possible options. || 2. DESIGN: find alternatives
 The third is choice, where you pick one of them. || 3. CHOICE: take one
 And the fourth is review, where you check whether it worked. || 4. REVIEW: was it right?
 Poornima has seen the forty-one. She can write to all, or visit the ten largest. In which of these steps is she now? || Write to all 41, or visit 10? → which step? || 7
@@ -88,7 +88,7 @@ The cashiers say, nobody asked us before. Which factor is this, by its book name
 Humanistic, lack of participation by the users. || Humanistic: lack of participation
 One report says a hundred and four accounts are late, another says ninety-one. The figures come from two separate systems. What is this problem called? || Q2. 104 or 91, from two systems → ? || 7
 Data silos. || Data silos
-Mr Lobo, the manager, wants to employ two clever young people, and then it will run. What does Pallavi recommend instead? || Q3. New staff, or … ? || 6
+Mr Lobo, the manager, wants to hire two new tech staff and hopes the system will then work. What does Pallavi recommend instead? || Q3. New staff, or … ? || 6
 An M-I-S committee. || MIS committee
 And he wants to see only those branches that miss their target by more than ten per cent. What kind of report is that? || Q4. Only those over 10 % off → ? || 6
 An exception report. || Exception report
@@ -110,4 +110,4 @@ Everything that is within the limits. And the last one. What do you ask first wh
 Who needs what information. || Information needs
 Poornima calls back. Forty-one, she says. And the voice says, thank you, and what are you going to do about it? || M: centre "B21: MIS" · "Data → information: right, in time, relevant" · "Hardware, software, data, procedures, people" · "Levels: day, budget, trend · mainly senior management" · "Exception reporting · Simon: 4 steps" · "Bank: RBI returns, index monitoring, ALM, SMA" · "Silos, no participation, little control → MIS committee"
 Eight hundred and fifty-nine good loans. They will bring money for years. But Poornima needs money today, for new ones. Can she sell them? || Homework: can a bank sell its good loans, to get money today?
-Rahmath carries the folder back. It weighs four kilos, she says, the button nothing. || Next: securitisation
+Rahmath carries the folder back. It weighs four kilos, she says, and the button weighs nothing. || Next: securitisation

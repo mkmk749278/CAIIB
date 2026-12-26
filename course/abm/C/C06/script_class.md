@@ -1,6 +1,6 @@
 # ABM C06 (r2) — Cash Flow and Funds Flow Statements: Where Did the Cash Go?
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 8.5 / 7.5 / 9 / 8.5, mended, heard again
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.3 (cash flow and funds flow). Facts with opened sources: `gemini_ABM_SCRIPT_C06_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -115,11 +115,11 @@ N026 · So the profit was real. But the cash went into stock, into dealers' hand
 
 > 1 C: "TAKEAWAY: Profit is an accounting score; cash pays the bank."
 
-N027 · Two small rules before we go on. If something happens without cash, it does not come in this statement at all. It is only written in the notes to the accounts.
+N027 · Two small rules before we go on. If a transaction involves no cash movement at all, it does not enter this statement. It is only written in the notes to the accounts.
 
 > 1 C: "No cash moved → not in the Cash Flow Statement · only in the notes"
 
-N027a · The other rule is about two accounting standards. Indian companies prepare this statement under Accounting Standard three, and the bigger ones under Ind AS seven. One difference is asked in exams. Under Ind AS seven, a bank overdraft that goes up and down every day is counted as part of cash. Under Accounting Standard three, it is not.
+N027a · The other rule is about two accounting standards. Indian companies prepare this statement under Accounting Standard three, and the bigger ones under Indian Accounting Standards, or Ind AS seven. One difference is asked in exams. Under Ind AS seven, a bank overdraft that goes up and down every day is counted as part of cash. Under Accounting Standard three, it is not.
 > 1 C: "Bank overdraft used for daily cash: Ind AS 7 → part of cash · AS 3 → not part of cash"
 
 ## Part 3 — Interest and Dividends: Company versus Bank
@@ -188,23 +188,17 @@ N043 · The Funds Flow Statement answers this. It looks at net working capital, 
 
 > 1 C: "DISTINCTION: Cash Flow = Cash & Cash Equivalents · Funds Flow = Net Working Capital (LT Sources vs. LT Uses)"
 
-N043a · One list says where long-term money came from, the other where it went. To make them you need two balance sheets, last year's and this year's, and also the profit and loss account. From one paper alone it can't be made.
+N043a · One list says where long-term money came from, the other where it went. To make them you need two balance sheets, last year's and this year's, and also the profit and loss account. You cannot prepare a Funds Flow Statement from a single balance sheet alone.
 
 > 1 C: "Funds Flow needs: 2 balance sheets in a row + the P&L account · 'from the income statement only' ✗"
-
-
 
 N043b · And it comes in two pieces. One shows how the working capital changed. The other shows where the money came from and where it went.
 
 > 1 C: "1. Schedule of changes in working capital · 2. Sources and application of funds"
 
-
-
 N043c · A dealer pays his old bill, two lakh in cash. Does the working capital change?
 
 > 1 C: "Debtor pays ₹2 lakh cash → net working capital?" · H: 5 s
-
-
 
 N043d · No. Debtors go down by two, cash goes up by two. Both are current assets.
 
@@ -344,7 +338,7 @@ N080 · One question to take home. All this is about last year. But the loan is 
 
 > 1 C: "HOMEWORK: 'Historical statements tell you what happened last year — how do bankers rearrange statements and test a borrower's future financial projections?'"
 
-N080a · Hold your pen for one extra minute for two quick cash-management points that exams often add here. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
+N080a · Before we wrap up completely, stay with me for one extra minute on two quick cash-management points that exams often add to this chapter. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
 
 > 1 B: "Dividend 10,000 · +10 % a year → year 1 = ? · year 2 = ?" · H: 10 s
 
@@ -356,7 +350,7 @@ N080c · And how does a good company manage its cash? It plans the money for the
 
 > 1 C: "Fund management: cash budget · collect fast · pay on the due date · invest idle money short-term"
 
-N080s · Papers call these the techniques of fund management. Two more names belong here. Baumol's model finds the best amount of cash to keep when the need is steady. The Miller-Orr model is for a need that jumps up and down, so it sets an upper and a lower limit.
+N080s · Papers call these the techniques of fund management. Papers also ask for two models of the cash balance. Baumol's model finds the best amount of cash to keep when the need is steady. The Miller-Orr model is for a need that jumps up and down, so it sets an upper and a lower limit.
 
 > 1 C: "Cash budget · fast collection · pay on the due date · park idle money · Baumol: steady need · Miller–Orr: upper and lower limit"
 

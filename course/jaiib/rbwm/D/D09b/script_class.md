@@ -178,7 +178,7 @@ N040 · For Suraksha Bima it is a general insurance company, not LIC.
 
 > 1 C: "PMSBY: public and other GENERAL insurers, NOT LIC"
 
-N041 · Of the four hundred and thirty-six rupees, three hundred and ninety-five go to the insurer, thirty to the agent, and eleven to the bank.
+N041 · Of Jeevan Jyoti's four hundred and thirty-six rupees, three hundred and ninety-five go to the insurer, thirty to the agent, and eleven to the bank.
 
 > 1 C: "436 = 395 insurer + 30 agent + 11 bank"
 
@@ -196,7 +196,7 @@ N044 · And Manju is only twenty-eight. What will he live on when he can no long
 
 > 1 C: "Manju, 28: old age?"
 
-N045 · For him there is the Atal Pension Yojana, which you know already. You join between eighteen and forty.
+N045 · For him there is the Atal Pension Yojana, the government's pension scheme sold through banks. You join between eighteen and forty.
 
 > 1 C: "ATAL PENSION YOJANA (APY): join at 18 to 40"
 
@@ -204,7 +204,7 @@ N046 · You pay in for at least twenty years. And from sixty you get a guarantee
 
 > 1 C: "Pay for at least 20 YEARS · from 60: Rs 1,000 to 5,000 a MONTH, guaranteed"
 
-N047 · If he dies, his wife gets the same pension. And after her death, the nominee gets the money that is left.
+N047 · If he dies, his wife gets the same pension. And after her death, the nominee gets the accumulated pension corpus.
 
 > 1 C: "Then the SPOUSE: same pension · then the NOMINEE: the money"
 
@@ -292,7 +292,7 @@ N067 · Yes. A snake bite counts as an accident.
 
 > 1 C: "Yes: accident (with proof)"
 
-N068 · Mr Rodrigues, the manager, wants to insure all savings customers at once, and to tell them later. Is that allowed?
+N068 · Next, the branch manager, Mr Rodrigues, wants to insure all savings customers at once and tell them later. Is that allowed?
 
 > 1 C: "Q3. Insure all, tell them later → ?" · H: 5 s
 

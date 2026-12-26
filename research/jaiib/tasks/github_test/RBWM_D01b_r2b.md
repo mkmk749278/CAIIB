@@ -50,7 +50,7 @@ For all this it needs a separate company of its group, a group entity.
 
 But the bank may sell such products for other companies. Then it is only an agent. It earns a fee, and it takes no risk.
 
-As an agent, it can also help the customer later, for example by taking up a complaint first.
+As an agent, the bank can also help the customer later, for example by taking up a complaint on their behalf first.
 
 Chethan sells the mutual fund of another company at the counter. Is this allowed? (pause 5 seconds)
 
@@ -108,17 +108,17 @@ Many of these clients own a business, and that brings a special problem. All the
 
 So the adviser helps the owner to build some wealth outside the firm, year by year.
 
-Now back to Vanajakshi. Mr Hegde draws a round cake and cuts it. How much goes into shares, how much into bonds, how much into gold? This is asset allocation, and it is the most important decision.
+Now let us come back to Vanajakshi and see how her money is divided. Mr Hegde draws a round cake on paper and cuts it into slices. How much goes into shares, how much into bonds, how much into gold? This is asset allocation, and it is the most important decision.
 
 The cake must serve five aims: safety, income, growth, low tax, and liquidity, which means that you can turn it into cash quickly.
 
 The long-term plan is called strategic. For example, half in shares and half in bonds, for many years.
 
-Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move is called tactical. The strategy says where to go, the tactics are the ways and tools to get there.
+Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move is called tactical. The strategy says where to go, the tactics are the small moves on the way.
 
 And he always diversifies. He takes different things, which do not all fall on the same day.
 
-The opposite would be concentrated management, everything in a few things. Wealth managers do not follow that.
+The opposite would be concentrated management, putting all the money into just a few investments. Wealth managers do not follow that.
 
 For this summer he lowers the gold from ten per cent to seven. Is this strategic, or tactical? (pause 5 seconds)
 
@@ -130,13 +130,13 @@ Now she has much more in shares than she planned. So he sells some shares and bu
 
 This is called rebalancing. It brings the portfolio back to the plan.
 
-Seventy lakh in shares and fifty lakh in bonds, together one crore twenty lakh. How much must he move from shares to bonds, so that it is half and half again? (pause 10 seconds)
+Seventy lakh in shares and fifty lakh in bonds, together one crore twenty lakh. How much must he move from shares to bonds, so that it is half and half again? (pause 13 seconds)
 
 Ten lakh. Then there are sixty lakh in each.
 
 It feels wrong to sell what is doing well. That is why you need a rule for it.
 
-A year later Mr Hegde says, we made eleven per cent. Is that good or bad?
+Once the money is invested, we also need to judge the result. A year later, Mr Hegde says, we made eleven per cent. Is that good or bad?
 
 You must compare it with a benchmark, for example the market. If the market made fifteen, then eleven is not much.
 
@@ -144,9 +144,9 @@ And you must ask how much risk he took for it.
 
 How strongly the returns go up and down is measured by the standard deviation.
 
-The Sharpe ratio tells you how much return he earned for each unit of risk.
+The Sharpe ratio puts return and risk together: it tells you how much return he earned for each unit of risk he took.
 
-And alpha is the extra return that he earned over the benchmark.
+And alpha is the extra return that he earned over the benchmark. If the benchmark made nine and he made eleven, his alpha is two per cent.
 
 Two managers both made ten per cent. One portfolio went wildly up and down, the other stayed calm. Which manager has the better Sharpe ratio? (pause 6 seconds)
 
@@ -158,7 +158,7 @@ The first comes from Mrs Almeida, his manager. She wants the branch itself to ma
 
 No. Only a group entity may do it.
 
-A customer has eighty lakh in shares and twenty lakh in bonds. Her plan was sixty and forty. How much must move from shares to bonds? (pause 9 seconds)
+A customer has eighty lakh in shares and twenty lakh in bonds. Her plan was sixty lakh in shares and forty lakh in bonds. How much must move from shares to bonds? (pause 9 seconds)
 
 Twenty lakh.
 
@@ -198,7 +198,7 @@ The extra return over the benchmark. And the last one. Which plan is made for ma
 
 The strategic one.
 
-And now, asks Vanajakshi, where does my bank draft go? First into your account, says Rahmath from the counter, and then we shall see.
+And now, asks Vanajakshi, where does my bank draft go? First into your account, says our colleague Rahmath from the counter, and then we shall see.
 
 That evening her brother calls. Buy a painting, or old wine, he says, their prices rise too. Is that an investment?
 

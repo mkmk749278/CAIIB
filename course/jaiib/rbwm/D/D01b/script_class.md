@@ -32,7 +32,7 @@ N005 · It may not give investment advice, manage portfolios, or work as a stock
 
 > 1 C: "INVESTMENT ADVICE · PORTFOLIO MANAGEMENT · BROKING"
 
-N006 · For all this it needs a separate company of its group, a group entity.
+N006 · For all of these activities, the bank needs a separate company within its group, called a group entity.
 
 > 1 C: "Only through a GROUP ENTITY"
 
@@ -40,7 +40,7 @@ N007 · But the bank may sell such products for other companies. Then it is only
 
 > 1 C: "As an AGENT: may SELL them · FEE only · NO risk"
 
-N008 · As an agent, it can also help the customer later, for example by taking up a complaint first.
+N008 · As an agent, the bank can also help the customer later, for example by taking up a complaint on their behalf first.
 
 > 1 C: "Agency: marketing, sale, first help with complaints, service"
 
@@ -162,7 +162,7 @@ N036 · So the adviser helps the owner to build some wealth outside the firm, ye
 
 ## Dividing up
 
-N037 · Now back to Vanajakshi. Mr Hegde draws a round cake and cuts it. How much goes into shares, how much into bonds, how much into gold? This is asset allocation, and it is the most important decision.
+N037 · Now let us come back to Vanajakshi and see how her money is divided. Mr Hegde draws a round cake on paper and cuts it into slices. How much goes into shares, how much into bonds, how much into gold? This is asset allocation, and it is the most important decision.
 
 > 1 C: "ASSET ALLOCATION: shares, bonds, gold, …"
 
@@ -174,15 +174,15 @@ N039 · The long-term plan is called strategic. For example, half in shares and 
 
 > 1 C: "STRATEGIC: long-term target weights"
 
-N040 · Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move is called tactical. The strategy says where to go, the tactics are the ways and tools to get there.
+N040 · Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move is called tactical. The strategy says where to go, the tactics are the small moves on the way.
 
 > 1 C: "TACTICAL: short-term shifts, choice of tools to carry out the strategy (asked)"
 
-N041 · And he always diversifies. He takes different things, which do not all fall on the same day.
+N041 · And he always diversifies. He spreads the money across different investments, which do not all fall on the same day.
 
 > 1 C: "DIVERSIFIED: things that do not move together"
 
-N042 · The opposite would be concentrated management, everything in a few things. Wealth managers do not follow that.
+N042 · The opposite would be concentrated management, putting all the money into just a few investments. Wealth managers do not follow that.
 
 > 1 C: "NOT followed: CONCENTRATED management (asked)"
 
@@ -210,7 +210,7 @@ N047 · This is called rebalancing. It brings the portfolio back to the plan.
 
 N048 · Seventy lakh in shares and fifty lakh in bonds, together one crore twenty lakh. How much must he move from shares to bonds, so that it is half and half again?
 
-> 1 C: "70 + 50 = 120 → move how much from shares to bonds?" · H: 10 s
+> 1 C: "70 + 50 = 120 → move how much from shares to bonds?" · H: 13 s
 
 N049 · Ten lakh. Then there are sixty lakh in each.
 
@@ -222,11 +222,11 @@ N050 · It feels wrong to sell what is doing well. That is why you need a rule f
 
 ## Well done?
 
-N051 · A year later Mr Hegde says, we made eleven per cent. Is that good or bad?
+N051 · Once the money is invested, we also need to judge the result. A year later, Mr Hegde says, we made eleven per cent. Is that good or bad?
 
 > 1 C: ""11 %": good or bad?"
 
-N052 · You must compare it with a benchmark, for example the market. If the market made fifteen, then eleven is not much.
+N052 · You must compare it with a benchmark, meaning a standard yardstick such as the overall market return. If the market made fifteen, then eleven is not much.
 
 > 1 C: "Compare with a BENCHMARK"
 
@@ -238,11 +238,11 @@ N054 · How strongly the returns go up and down is measured by the standard devi
 
 > 1 C: "STANDARD DEVIATION: how much it swings"
 
-N055 · The Sharpe ratio tells you how much return he earned for each unit of risk.
+N055 · The Sharpe ratio puts return and risk together: it tells you how much return he earned for each unit of risk he took.
 
 > 1 C: "SHARPE RATIO: return for each unit of risk"
 
-N056 · And alpha is the extra return that he earned over the benchmark.
+N056 · And alpha is the extra return that he earned over the benchmark. If the benchmark made nine and he made eleven, his alpha is two per cent.
 
 > 1 C: "ALPHA: extra return over the benchmark"
 
@@ -268,7 +268,7 @@ N061 · No. Only a group entity may do it.
 
 > 1 C: "Only a group entity"
 
-N062 · A customer has eighty lakh in shares and twenty lakh in bonds. Her plan was sixty and forty. How much must move from shares to bonds?
+N062 · A customer has eighty lakh in shares and twenty lakh in bonds. Her plan was sixty lakh in shares and forty lakh in bonds. How much must move from shares to bonds?
 
 > 1 C: "Q2. 80 : 20, plan 60 : 40 → move?" · H: 9 s
 
@@ -352,7 +352,7 @@ N081 · The strategic one.
 
 > 1 C: "Strategic"
 
-N082 · And now, asks Vanajakshi, where does my bank draft go? First into your account, says Rahmath from the counter, and then we shall see.
+N082 · And now, asks Vanajakshi, where does my bank draft go? First into your account, says our colleague Rahmath from the counter, and then we shall see.
 
 > 1 M: centre "D01b: who may touch it" · "Bank: agent for a fee; managing only in a group company" · "Bank, adviser, broker, family office · fee-only, commission, hybrid" · "Private banking: HNIs" · "Strategic long · tactical short · never concentrated" · "Rebalance" · "Benchmark, Sharpe, alpha"
 

@@ -104,7 +104,7 @@ N022 · And the third is the goal, profit.
 
 > 1 C: "3. GOAL: profit"
 
-N023 · For this, everybody in the bank must know the same about a customer, so all of it is kept in one central system.
+N023 · For this, every department in the bank must see the same information about a customer, so all of it is kept in one central system.
 
 > 1 C: "One UNIFIED, CENTRAL customer system (CRM, core banking)"
 
@@ -188,51 +188,53 @@ N042 · In opportunities.
 
 > 1 C: "Opportunity"
 
-N043 · The third stage, implementation, is about people and their skills, how they work together by one plan, who decides, what is rewarded, and the culture of the bank.
-
-> 1 C: "IMPLEMENTATION: people, culture, structure, decisions, rewards, skills, action plans"
-
-N044 · What comes after planning?
-
-> 1 C: "After planning?" · H: 5 s
-
-N045 · Implementation.
-
-> 1 C: "Implementation"
-
 ## For whom?
 
-N046 · You cannot make one tea for everybody. So inside the plan there are three small steps.
+N043 · Now the second stage, the plan. You cannot make one tea for everybody, so inside the plan there are three small steps.
 
 > 1 C: "S-T-P"
 
-N047 · First you sort the people into groups, by age, by income, by place, by how they behave. That is segmentation.
+N044 · First you sort the people into groups, by age, by income, by place, by how they behave. That is segmentation.
 
 > 1 C: "SEGMENTATION: age · income · place · behaviour"
 
-N048 · Then you choose one or two of the groups. That is targeting.
-
-> 1 C: "TARGETING: choose the group"
-
-N049 · And then you make sure that they have a clear picture in mind when they hear your name. That is positioning.
-
-> 1 C: "POSITIONING: a clear picture in the customer's mind"
-
-N050 · Shakuntala is the one who remembers your sugar. That is her place in every customer's mind.
-
-> 1 C: "Difference: what they think of when they hear you"
-
-N051 · Now take a new credit card. What does the bank look at first? The customers' demographics, who they are, how old, and what they earn and spend.
+N045 · Take a new credit card. Which facts does the bank use first to make such groups? The customers' demographics, who they are, how old, and what they earn and spend.
 
 > 1 C: "New credit card: first the CUSTOMERS' DEMOGRAPHICS"
 
-N052 · A bank says, we are the bank for nurses. Which of the three steps is that, segmentation, targeting, or positioning?
+N046 · Then you choose one or two of the groups. That is targeting.
+
+> 1 C: "TARGETING: choose the group"
+
+N047 · And then you make sure that they have a clear picture in mind when they hear your name. That is positioning.
+
+> 1 C: "POSITIONING: a clear picture in the customer's mind"
+
+N048 · Shakuntala is the one who remembers your sugar. That is her place in every customer's mind.
+
+> 1 C: "Difference: what they think of when they hear you"
+
+N049 · The nurses of a town say, when we hear this bank's name, we think of speed and care. Which of the three steps is that, segmentation, targeting, or positioning?
 
 > 1 C: ""We are the bank for nurses", in everyone's mind → which step?" · H: 7 s
 
-N053 · Positioning.
+N050 · Positioning.
 
 > 1 C: "Positioning"
+
+## The plan at work
+
+N051 · The third stage, implementation, is about people and their skills, how they work together by one plan, who decides, what is rewarded, and the culture of the bank.
+
+> 1 C: "IMPLEMENTATION: people, culture, structure, decisions, rewards, skills, action plans"
+
+N052 · And the fourth stage, control, you know already. A branch compares its new accounts with its target. Which of the four stages is that?
+
+> 1 C: "New accounts against target → which stage?" · H: 5 s
+
+N053 · Control.
+
+> 1 C: "Control"
 
 ## Where to grow?
 
@@ -264,7 +266,7 @@ N060 · Market development.
 
 > 1 C: "Market development"
 
-N061 · The textbook also has a checklist for marketing, one long word, propagate. It is nine things to think of. The first three are product, risk and opportunity.
+N061 · The textbook also gives a nine-letter marketing checklist spelled P-R-O-P-A-G-A-T-E, propagate. P, R and O stand for product, risk, and opportunity.
 
 > 1 C: "PROPAGATE: P Product · R Risk · O Opportunity"
 

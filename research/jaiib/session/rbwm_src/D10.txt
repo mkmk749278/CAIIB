@@ -34,13 +34,13 @@ And you can also pledge your shares to get a loan. || Shares can be PLEDGED for 
 A father wants to open a joint demat account with his son of eleven. Can he? || Joint demat account: father + son of 11 → ? || 6
 No. The account must be in the son's name alone, and the father operates it as guardian. || No: son alone, father operates
 ## Managing portfolios
-Another service beside banking is portfolio management. You know already that a bank may offer it only through a group company. || PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval
+Another service beside banking is portfolio management, managing a client's investments, which a bank may offer only through a group company. || PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval
 Three small rules are asked about it. The money must be taken for at least one year. || Money for at least 1 YEAR
-It may not be lent out in the overnight call money market. || NOT into call money, not lent to companies
+It may not be lent out in the overnight call money market, where banks borrow from each other for a day. || NOT into call money, not lent to companies
 And if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep cash reserve on it. || Unused client money = borrowing → CRR and SLR
 ## Selling a bill
 Now Sudeep comes in with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money. || Sudeep: invoices, 90 days to wait
-He could use TReDS. But there is also an older way, factoring. He sells his unpaid bills to a factor. || FACTORING: SELLS his receivables to a factor
+He could use TReDS, the online platform where small sellers get quick money for their unpaid bills, and the loss never falls back on them. But there is also an older way, factoring. He sells his unpaid bills to a factor. || FACTORING: SELLS his receivables to a factor
 The factor pays him most of the money at once, and later collects the full amount from the buyer. || Money now · the factor COLLECTS from the buyer
 There are three parties. Sudeep, who sells the bills, is the assignor. || ASSIGNOR: the seller
 The buyer, who has to pay, is the debtor. And the third is the factor. || DEBTOR: the buyer · FACTOR: bank or factoring company
@@ -65,7 +65,7 @@ The bank must send its claim for this commission to RBI within sixty days after 
 If the claim is too high, it pays penal interest at two per cent above the Bank Rate. || Wrong claim: BANK RATE + 2 %
 It can run a pension fund through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand. It must have made a profit for three years, and its net bad loans may be at most three per cent. || PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %
 And it can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less. || GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports
-The medium-term and long-term gold deposits ended in March twenty twenty-five. The short-term ones, up to three years, a bank may still offer. || Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice
+The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years. || Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice
 Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries. || FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds
 RBI and SEBI are not intermediaries. They are regulators. || NOT intermediaries: RBI, SEBI, IRDAI (regulators)
 A bank, a mutual fund, SEBI. Which one is not a financial intermediary? || Bank · mutual fund · SEBI → not an intermediary? || 6
@@ -78,7 +78,7 @@ A weaver sold his bills to a factor, with recourse. The shop that bought his clo
 The weaver. He must pay the money back to the factor. || The seller pays back
 An uncle has old share certificates on paper, and he wants to sell them on the exchange. What must he do first? || Q3. Paper shares, wants to sell → first? || 6
 Dematerialise them. || Dematerialise
-And Mr Lewis, the manager, says, our bank is a depository. Is that right? || Q4. The bank is a depository? || 5
+Finally, the branch manager, Mr Lewis, tells a customer that our bank is a depository. Is that right? || Q4. The bank is a depository? || 5
 No. It is a depository participant. || No: a depository participant
 ## Five questions, the way they come in the paper
 And now five short ones, as they come in the exam. One. What are the names of the two depositories? || 1. Two depositories? || 6

@@ -24,7 +24,7 @@ N003 · Yes, he can. Somebody who sells one home and buys another has not become
 
 ## House to house
 
-N004 · The rule is section fifty-four of the old Act. In the new Act it is section eighty-two.
+N004 · The rule is section fifty-four of the old Income Tax Act. In the new Act it is section eighty-two.
 
 > 1 C: "OLD 54 → NEW SECTION 82"
 
@@ -160,7 +160,7 @@ N036 · No. The gain must come from land or a building.
 
 > 1 C: "No: only land, building"
 
-N037 · And the special account at the bank cannot be used for these bonds. It is only for a new house or land.
+N037 · And that Capital Gains Account Scheme at the bank cannot be used for these bonds. It is only for a new house or land.
 
 > 1 C: "Account scheme: NOT for these bonds"
 
@@ -182,7 +182,7 @@ N041 · If only half of the sale money goes into the house, only half of the gai
 
 > 1 C: "Part in → same PART of the gain is free"
 
-N042 · As a formula. The exempt part is the gain, multiplied by the cost of the house, and divided by the net sale price.
+N042 · Put simply as a formula, the exempt part is the gain multiplied by the cost of the house, divided by the net sale price, meaning the sale money after selling costs.
 
 > 1 C: "FREE = gain × cost of house ÷ net sale price"
 
@@ -304,7 +304,7 @@ N070 · No. The house must be in India.
 
 > 1 C: "No"
 
-N071 · And Mrs Mathias, the manager, says, you can sell the new house after one year without any problem. Is that right?
+N071 · Finally, the branch manager, Mrs Mathias, tells a customer that he can sell the new house after one year without any problem. Is that right?
 
 > 1 C: "Q4. New house sold after 1 year → ?" · H: 7 s
 

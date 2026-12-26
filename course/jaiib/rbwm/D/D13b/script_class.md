@@ -86,13 +86,13 @@ N018 · For Shalini's quarterly deposit it is eight point two four per cent, alt
 
 > 1 C: "8 % quarterly → EAR 8.24 %"
 
-N019 · How do we find it? One point zero two, multiplied four times, and then we subtract one.
+N019 · How do we find it? Take one point zero two, multiply it four times, subtract one, and convert that decimal into a percentage.
 
 > 1 C: "EAR = (1 + r ÷ m) to the power m − 1"
 
-N020 · Now you. Twelve per cent a year, compounded quarterly. So one point zero three, multiplied four times, minus one. What is the effective annual rate?
+N020 · Now you, with the calculator. Twelve per cent a year, compounded quarterly. So one point zero three, multiplied four times, minus one. What is the effective annual rate?
 
-> 1 C: "12 % quarterly: 1.03 × 1.03 × 1.03 × 1.03 − 1 = ?" · H: 13 s
+> 1 C: "12 % quarterly: 1.03 × 1.03 × 1.03 × 1.03 − 1 = ?" · H: 18 s
 
 N021 · Twelve point five five per cent.
 
@@ -106,11 +106,11 @@ N023 · Here is a case from the paper. Somebody has three lakh rupees for one ye
 
 > 1 C: "Rs 3 lakh: fund → Rs 3,25,000 · deposit 8 % quarterly → ?"
 
-N024 · For the deposit, multiply three lakh by one point zero eight two four. How much is that, and which one is better, the fund or the deposit?
+N024 · For the deposit, multiply three lakh by one point zero eight two four three. How much is that, and which one is better, the fund or the deposit?
 
 > 1 C: "3,00,000 × 1.0824 = ? → better?" · H: 13 s
 
-N025 · Three lakh twenty-four thousand seven hundred and thirty. So the fund is a little better.
+N025 · About three lakh twenty-four thousand seven hundred and thirty. So the fund is a little better.
 
 > 1 C: "Rs 3,24,730 → the fund"
 
@@ -174,7 +174,7 @@ N039 · Thirty-three thousand one hundred.
 
 > 1 C: "Rs 33,100"
 
-N040 · The formula gives the same result. It takes one plus the rate, multiplied once for each year, minus one, and divides that by the rate.
+N040 · The formula gives the same result. It has three steps. Take one plus the rate, and multiply it once for each year. Subtract one. And divide what is left by the rate.
 
 > 1 C: "FUTURE VALUE = A × [(1 + r)ⁿ − 1] ÷ r"
 
@@ -182,7 +182,7 @@ N041 · Here that is one point three three one, minus one, divided by zero point
 
 > 1 C: "(1.331 − 1) ÷ 0.1 = 3.31"
 
-N042 · And if she pays at the beginning of each year? Then every payment earns interest for one year more. So we multiply the whole result by one point one.
+N042 · And if she pays at the beginning of each year? Then every payment earns interest for one year more, so we multiply the whole result by one plus the rate, here, one point one.
 
 > 1 C: "ANNUITY DUE = ordinary × (1 + r)"
 
@@ -202,9 +202,9 @@ N046 · Now one from the paper. Ten thousand rupees at the end of each year, for
 
 > 1 C: "Rs 10,000 · 5 years · 8 % · (1.08)⁵ = 1.4693"
 
-N047 · Subtract one, multiply by ten thousand, and divide by zero point zero eight. What is the future value?
+N047 · On your calculator, subtract one, multiply by ten thousand, and divide by zero point zero eight. What is the future value?
 
-> 1 C: "10,000 × (1.4693 − 1) ÷ 0.08 = ?" · H: 15 s
+> 1 C: "10,000 × (1.4693 − 1) ÷ 0.08 = ?" · H: 20 s
 
 N048 · About fifty-eight thousand six hundred and sixty rupees.
 
@@ -242,7 +242,7 @@ N055 · Thirty thousand rupees now.
 
 ## Is it worth it?
 
-N056 · There is one last tool, for somebody who wants to buy a machine. It compares the present value of what the machine will bring with what it costs today.
+N056 · Now let us use present value in one last way, to decide whether a business should buy a machine, by comparing the present value of what the machine will bring with what it costs today.
 
 > 1 C: "NET PRESENT VALUE (NPV)"
 
@@ -258,9 +258,9 @@ N059 · A coconut press costs one lakh rupees. After two years it brings in one 
 
 > 1 C: "Cost 1,00,000 · brings 1,30,000 in 2 years · 10 %"
 
-N060 · Divide one lakh thirty thousand by one point two one. What is it worth today, and should he buy the press?
+N060 · For two years at ten per cent, the factor is one point one times one point one, which is one point two one, divide one lakh thirty thousand by one point two one. What is it worth today, and should he buy the press?
 
-> 1 C: "1,30,000 ÷ 1.21 = ? → buy?" · H: 12 s
+> 1 C: "1,30,000 ÷ 1.21 = ? → buy?" · H: 16 s
 
 N061 · It is worth about one lakh seven thousand. That is seven thousand more than the cost, so he should buy it.
 
@@ -272,7 +272,7 @@ N062 · And if the machine can still be sold at the very end, we add that amount
 
 ## Kondapi, Paluru Commercial Bank
 
-N063 · Now some practice. In Kondapi, four savers have questions for Nithya of Paluru Commercial Bank.
+N063 · Now some practice. In Kondapi, three savers and the manager have questions for Nithya of Paluru Commercial Bank.
 
 > 1 C: "Case: Paluru Commercial Bank, Kondapi · Nithya"
 

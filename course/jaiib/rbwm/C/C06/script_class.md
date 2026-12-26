@@ -1,6 +1,6 @@
 # C06 · "Day thirty-one" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Complaints: bank first, 30 days, internal ombudsman, the Reserve Bank Integrated Ombudsman Scheme 2026 (90 days, Rs 30 lakh, Rs 3 lakh), grounds for rejection, award, appeal; first part of the plan of C06
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C5.6 to C5.8 (complaints, ombudsman, internal ombudsman).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Eknath (sells spare parts, paid Rs 75,000 to a supplier). Case: Pampanadi Commercial Bank, Peddapuram: Sahasra, Mr Moraes.
@@ -220,7 +220,7 @@ N049 · What does he do with it? First he tries for a settlement between the two
 
 > 1 C: "First SETTLEMENT · then an AWARD"
 
-N050 · The bank is represented there by its principal nodal officer.
+N050 · The bank is represented before the ombudsman by its principal nodal officer, the senior official designated for ombudsman cases.
 
 > 1 C: "Bank represented by: PRINCIPAL NODAL OFFICER"
 
@@ -326,7 +326,7 @@ N074 · In Chandigarh.
 
 ## From memory
 
-N075 · Poornima is already on the phone. Before we finish, let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish?
+N075 · Poornima is already on the phone tracing Eknath's payment. Before we finish, let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish?
 
 > 1 C: "Memory 1: caps: loss · trouble?" · H: 7 s
 
@@ -342,7 +342,7 @@ N078 · One that is already before a court, for example.
 
 > 1 C: "Court case · commercial decision · not first at the bank"
 
-N079 · After eleven minutes the money has been found. It was in Hubballi, in an account for things that nobody understands.
+N079 · After eleven minutes the money has been found, sitting in Hubballi, in a suspense account for entries that nobody understands.
 
 > 1 M: centre "C06: complaints" · "Bank first: 30 days" · "Internal ombudsman: refused → 20 days" · "RB-IOS 2026: free, any place, file in 90 days" · "Loss 30 lakh · anguish 3 lakh" · "Not: court, loan refused, staff" · "Award → appeal 30 days, Executive Director"
 

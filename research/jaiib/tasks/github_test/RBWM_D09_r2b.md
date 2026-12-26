@@ -46,7 +46,7 @@ The main work of a bank is to take deposits and to give loans. Other financial s
 
 Selling insurance, selling mutual funds, and holding shares for customers are examples.
 
-Why does a bank do this? It earns a fee, and it takes no risk of its own.
+Why does a bank do this? It earns a fee, and it takes no risk of its own. And it can sell more to the customers whom it already has. That is called cross-selling, and it works best when something new is happening in the customer's life.
 
 A home loan, a savings account, and the insurance policy of another company. Which one of these is para-banking? (pause 6 seconds)
 
@@ -78,13 +78,13 @@ And the bank may not attract customers with lotteries or foreign trips. Only a s
 
 Now let us look at mutual funds. Before Chethan may sell them, he must pass an exam, the NISM Series five A.
 
-He sends the customer's form to the mutual fund, or to its registrar.
+He sends the customer's form to the mutual fund, or to its registrar, the company that keeps the fund's records.
 
 The bank may not buy units back from one customer and sell them to the next.
 
 And it must keep the customers' units separate from its own investments.
 
-The bank earns a commission for as long as the customer stays invested. There is no entry load, because that has been abolished.
+The bank earns a commission for as long as the customer stays invested. There is no entry load, that is, no upfront buying fee, because that has been abolished.
 
 If the bank wants to run a mutual fund of its own, it needs a separate group company for that.
 
@@ -102,7 +102,7 @@ Mid cap.
 
 A fund that buys shares, bonds and gold together is called a hybrid or multi-asset fund.
 
-Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. A broker needs a policy of his bank's board, a licence from the insurance authority, and a deposit, which he keeps with another bank.
+Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things. Its board must approve a written policy. The insurance authority must give a licence. And a deposit must be kept with another bank.
 
 But if it wants to be the insurer and bear the risk, it needs a subsidiary or a joint venture. And its own net worth must be at least one thousand crore rupees.
 
@@ -110,7 +110,7 @@ After putting money into that company, it must still have five hundred crore lef
 
 Its net bad loans may be at most three per cent, and it must have made a profit for three years.
 
-Before Chethan sells a policy with an investment part, he must check whether it suits the customer. A pure term policy needs no such check.
+Before Chethan sells a policy with an investment part, he must check whether it suits the customer. A pure term policy, which pays only if the person dies, needs no such check.
 
 And the insurance company may give the bank's staff no reward at all, not even a watch.
 
@@ -126,13 +126,13 @@ One policy with one amount that the whole family shares is called a family float
 
 It is good for young families. But the premium depends on the oldest member. And if one person uses up the whole amount, nothing is left for the others.
 
-So people above sixty should better have a separate policy.
+So people above sixty are better off with a separate policy.
 
 A husband and wife, both thirty, have one child. Which one suits them, a family floater or separate policies? (pause 5 seconds)
 
 A floater.
 
-There is also insurance for a house. It pays what it costs to build the house again. The land is not insured, because land cannot burn.
+Apart from health cover, banks also sell insurance for a house. It pays what it costs to build the house again. The land is not insured, because land cannot burn.
 
 And when somebody with a life policy dies, the insurer must pay within fifteen days after it has all the papers.
 
@@ -150,7 +150,7 @@ A customer asks, will your bank pay me if the fund loses money? (pause 5 seconds
 
 No. The risk is the customer's.
 
-She sees from the payments that a family is preparing a wedding. She offers them a joint account and a travel loan. What is this kind of selling called? (pause 6 seconds)
+She sees from the payments that a family is preparing a wedding, so she offers these existing customers two more products, a joint account and a travel loan. What is this kind of selling called? (pause 6 seconds)
 
 Cross-selling. Here it is linked to an event in life.
 

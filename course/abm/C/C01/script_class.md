@@ -1,6 +1,6 @@
 # CAIIB ABM · Module C · Lesson C01
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 9 / 8 / 9 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.1, C1.2, C1.3. Facts with opened sources: `gemini_ABM_SCRIPT_C01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -81,7 +81,7 @@ N017 · That is why bank credit drives capital formation, creates employment, an
 
 > 1 S: Real-economy impact: Capital formation · Jobs · Production
 
-N017a · Because bank credit moves with the wider economy, a lending officer also watches national growth: when GDP rises, businesses build and borrow, and loans expand too. If the trend turns down, he becomes careful.
+N017a · Because bank credit moves with the wider economy, a lending officer also watches national growth: when GDP rises, businesses build and borrow, and loans expand too. When growth slows down, a lending officer becomes cautious.
 
 > 1 C: "GDP trend up → demand for credit up · trend down → banks careful"
 
@@ -133,7 +133,7 @@ N027 · It arises from both internal factors inside the bank and external factor
 
 > 1 S: Both Internal (weak appraisal/structuring) + External (economy/weather/policy)
 
-N027a · And there is a loss that no rating can see coming. A flood takes the whole factory in one night, or a court orders a penalty that is larger than the company. Everything the borrower owns is gone. Past papers call this annihilation risk.
+N027a · And there is a loss that no rating can see coming. A flood wipes out the whole factory in one night, or a court orders a penalty larger than the company's entire worth. Everything the borrower owns is gone. Past papers call this annihilation risk.
 
 > 1 C: "Annihilation risk: one event wipes out the borrower's whole net worth · no rating model catches it"
 
@@ -207,7 +207,7 @@ N044 · One recommendation of his that past papers ask: the Narasimham Committee
 
 > 1 S: Exam point: Narasimham Committee recommended bank mergers & consolidation
 
-N044a · He also drew a picture of how the banks should look one day. At the top he pictured three large international banks, and below them eight to ten national banks serving the whole country. And under these, local and regional banks.
+N044a · The committee also proposed a clear structure for Indian banking: three large international banks at the top, and below them eight to ten national banks serving the whole country. And under these, local and regional banks.
 
 > 1 S: pyramid of three steps · C: "Narasimham 1991: 3 international banks · 8 to 10 national banks · local and regional banks"
 
@@ -321,7 +321,7 @@ N071 · Second: a trader offers two per cent more interest than anybody else in 
 
 > 1 S: Q2: +2% interest, no proof of repayment: which principle wins? · H: 5 s
 
-N072 · Safety. Two per cent extra for a year or two cannot make up for a principal that never returns.
+N072 · Safety. Two per cent extra for a year or two cannot make up for losing the entire principal.
 
 > 1 S: Safety before profitability
 
@@ -335,7 +335,7 @@ N074 · Vaishali sends Faizan, the field officer, to Shiroli and gives Omkar the
 
 > 1 S: Five Cs: Character · Capacity · Capital · Collateral · Conditions
 
-N074a · To test those five Cs properly, Faizan first performs due diligence, a phrase you will hear in every credit department. It only means, look yourself before you believe. Does this man exist, does the land belong to him, what do other banks say about him?
+N074a · To test those five Cs properly, Faizan first performs due diligence, a phrase you will hear in every credit department. It simply means checking the facts yourself before you take anything on trust. Does this man exist, does the land belong to him, what do other banks say about him?
 
 > 1 C: "Due diligence = check for yourself before lending: identity · title search · credit report · other banks · defaulter lists"
 
@@ -401,7 +401,7 @@ N089 · At Tapi Commercial Bank's Jalgaon branch, Branch Manager Yogesh and Cred
 
 > 1 S: Tapi Commercial Bank, Jalgaon · Yogesh (BM) & Chaitali (Credit Officer)
 
-N090 · First is Damodar, a local commodity trader asking for a forty lakh rupee advance against an urban plot worth eighty lakh rupees; he admits he has no regular trading buyers lined up and wants to hold raw cotton bales hoping prices spike before the festival season.
+N090 · First is Damodar, a local commodity trader asking for a forty lakh rupee advance against an urban plot worth eighty lakh rupees. He admits he has no regular buyers lined up, and simply wants to hold raw cotton bales hoping prices spike before the festival season.
 
 > 1 S: Proposal A: Damodar · ₹40 lakh · ₹80 lakh plot · Speculative cotton hoarding
 

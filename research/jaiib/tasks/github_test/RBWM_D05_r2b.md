@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 D05 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Mr Hegde has rung up Vanajakshi while she was in her bath. Now both of them are sitting in Bhadra Bank, and her hair is still wet. I have sold two of your shares, he says. And she says, have I allowed that? Good morning. This is just the question for us.
+Mr Hegde rang up Vanajakshi early in the morning, while she was washing her hair. Now both of them are sitting in Bhadra Bank, and her hair is still wet. I have sold two of your shares, he says. And she says, have I allowed that? Good morning. This is just the question for us.
 
 When we parted last time, you were asked, may a portfolio manager decide alone?
 
@@ -104,7 +104,7 @@ He can charge a fixed fee, usually about two per cent a year.
 
 Or he can take a share of the profit, if the profit goes above an agreed line. That line is called the hurdle.
 
-But if the portfolio value falls first, he must bring it back up to its earlier highest value before he can charge a profit share again, this rule is called the high watermark.
+But if the portfolio value falls first, he must bring it back up to its earlier highest peak before he can charge a profit share again. This rule is called the high watermark.
 
 Other operating costs can be at most half a per cent a year, not counting the brokerage paid when buying and selling shares.
 
@@ -142,9 +142,9 @@ An E-S-G portfolio, built on social values.
 
 May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI.
 
-And there, too, nobody may promise a fixed return.
+And even through a bank's group company, nobody may promise a fixed return.
 
-And one last SEBI rule. For very large investors, the ones with ten crore rupees or more, the rules are lighter. SEBI trusts them to look after themselves.
+And one last SEBI rule. For very large investors, the ones with ten crore rupees or more, many of these limits are relaxed. SEBI trusts them to look after themselves.
 
 Now some practice. In Mannanur, Ruchitha of Kinnera Commercial Bank has four questions about portfolio management on her desk.
 
@@ -172,7 +172,7 @@ Two. What is the minimum net worth of a portfolio manager? (pause 5 seconds)
 
 Five crore rupees.
 
-Three. The manager suggests, and the customer decides. Which contract is that? (pause 5 seconds)
+Three. The manager suggests, the customer says yes, and the manager carries out the trade. Which contract is that? (pause 5 seconds)
 
 Non-discretionary.
 
@@ -196,4 +196,4 @@ Vanajakshi signs once more that he may decide alone. But no phone calls between 
 
 But one question stays with her. Those two shares had gone up. Why did he sell exactly those?
 
-Mr Hegde notes it down in his diary, with the time.
+Mr Hegde writes in his diary, no calls before eight.

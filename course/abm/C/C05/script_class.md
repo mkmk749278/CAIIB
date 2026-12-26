@@ -1,6 +1,6 @@
 # ABM Script — Financial Statements: Balance Sheet and Profit & Loss (r2)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r9: 7 / 7.5 / 9 / 8.5, mended, heard again
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1 to C2.5 (reading the accounts). Facts with opened sources: `gemini_ABM_SCRIPT_C05_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -233,7 +233,7 @@ N054 · Because the bank will collect those instalments within twelve months, Om
 
 > 54 N: "Rule: Current Maturities of Long-Term Debt = Current Liability"
 
-N055 · Under Schedule Three, those instalments due within twelve months are called Current Maturities of Long-Term Debt, and they always belong in current liabilities.
+N055 · Under Schedule Three, those instalments due within twelve months are called Current Maturities of Long-Term Debt, and they always belong in current liabilities. The cash credit account sits there too, because the bank can ask for that money back on any day.
 
 > 55 N: "Schedule III: Instalments due ≤ 12 months → Current Liabilities"
 
@@ -261,7 +261,7 @@ N061 · An advance paid to a machinery vendor for a new lathe becomes a fixed as
 
 > 61 N: "Capital Advance (machinery/plant) → Non-Current Asset"
 
-N062 · Next, deferred tax assets and deferred tax liabilities arise from timing differences between book profit and tax law, and Schedule Three classifies them strictly as non-current — never current.
+N062 · Next, deferred tax assets and deferred tax liabilities arise when book profit and taxable profit differ in timing, for example because of different depreciation rules, and Schedule Three classifies them strictly as non-current — never current.
 
 > 62 N: "Deferred Tax Assets / Liabilities → Always Non-Current"
 
@@ -325,7 +325,7 @@ N077 · A balance sheet is a photograph of one single day, thirty-first March, w
 
 > 77 N: "Balance Sheet = Snapshot on 31 March | P&L = Full-year flow"
 
-N078 · Every figure of Sarang Pumps' profit statement stands on the board, and we will walk down the ladder two steps at a time.
+N078 · Let us walk down Sarang Pumps' profit statement together, two steps at a time.
 
 > 78 N: "Sarang Pumps P&L: Sales ₹2,000 | COGS ₹1,400 | OpEx ₹250 | Dep ₹80 | Int ₹70 | Tax ₹50"
 
@@ -353,13 +353,9 @@ N083a · Hold on at that eighty lakh. How did the accountant find it? There are 
 
 > 1 C: "Straight line: same rupees every year · Written down value (WDV): same % of what is left"
 
+N083b · A machine costs ten lakh, with no value at the end, and it lives for ten years. Straight line, one lakh every year. Now try fifteen per cent written down value — pause the video if you need a calculator. How much in the first year, and how much in the second?
 
-
-N083b · A machine costs ten lakh, with no value at the end, and it lives for ten years. Straight line, one lakh every year. Now with fifteen per cent written down value. How much in the first year, and how much in the second?
-
-> 1 C: "₹10 lakh · WDV 15 % → year 1 = ? · year 2 = ?" · H: 18 s
-
-
+> 1 C: "₹10 lakh · WDV 15 % → year 1 = ? · year 2 = ?" · H: 30 s
 
 N083c · In the first, one lakh fifty thousand. Eight and a half lakh is left. So in the second, one lakh twenty-seven thousand five hundred. Every year a bit less.
 
@@ -427,17 +423,13 @@ N098 · Start with the top three operating lines: net sales are one thousand lak
 
 > 98 N: "Core lines: Sales ₹1,000L · COGS ? · OpEx ₹140L"
 
-N098a · Here the paper does not hand it to you. It gives you the stock figures, and you build it. What was there in the morning, plus what you bought and the wages paid in the factory, minus what is still there at night.
+N098a · Here the paper does not hand it to you. It gives you the stock figures, and you build it. Start with the stock you had at the beginning of the year, add what you bought and the factory wages you paid, and subtract the stock still left at the end.
 
 > 1 C: "Cost of goods sold = opening stock + purchases + direct costs − closing stock"
-
-
 
 N098b · Opening stock ninety, purchases five hundred, factory wages one hundred forty, closing stock eighty. What did the goods cost?
 
 > 1 C: "90 + 500 + 140 − 80 = ?" · H: 14 s
-
-
 
 N098c · Six hundred fifty lakh. Now all three lines are ready.
 
@@ -459,7 +451,7 @@ N102 · Let us check the keys step by step: one thousand minus six hundred fifty
 
 > 102 N: "Core EBITDA: 1,000 − 650 − 140 = ₹210 lakh"
 
-N102a · And as a part of the sales? Two hundred ten by one thousand is twenty-one per cent. This is the EBITDA margin.
+N102a · And if you express that as a share of sales, two hundred ten divided by one thousand is twenty-one per cent — bankers call this the EBITDA margin.
 
 > 1 B: "EBITDA margin = EBITDA ÷ net sales = 210 ÷ 1,000 = 21 %"
 
@@ -493,7 +485,7 @@ N109 · Five questions follow — no choices read aloud; listen to the figures, 
 
 > 109 N: "5-Mark Case Study · Listen, pause, solve"
 
-N110 · First, Simhapuri's full equity breakdown stands on the board: after stripping goodwill and preliminary expenses, and excluding a ninety-lakh revaluation reserve, its base TNW is seven hundred fifty lakh rupees.
+N110 · First, let us take Simhapuri's equity: after stripping goodwill and preliminary expenses, and excluding a ninety-lakh revaluation reserve, its base TNW is seven hundred fifty lakh rupees.
 
 > 110 N: "Base TNW: Paid-up ₹600L + Free Res ₹280L − Goodwill ₹110L − Prelim ₹20L = ₹750L (Reval Res ₹90L excluded)"
 
@@ -643,7 +635,7 @@ N145 · EBITDA, because depreciation and amortisation have not yet been subtract
 
 N146 · Four things from your own memory: what do we strip out for TNW, what two lines shift for Adjusted NWC, what do we drop from EBITDA, and what do we add back to PAT for Cash Accruals?
 
-> 146 N: "Recall 4 checks from memory · H: 20 s"
+> 146 N: "Recall 4 checks from memory · H: 32 s"
 
 N147 · Check yourself: strip intangibles, fictitious assets, and revaluation reserves for TNW; remove debtors past six months and add twelve-month loan instalments for Adjusted NWC; drop one-off non-operating gains from EBITDA; and add depreciation back to PAT for Cash Accruals.
 

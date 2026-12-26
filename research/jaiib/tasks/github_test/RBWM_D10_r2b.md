@@ -84,17 +84,17 @@ A father wants to open a joint demat account with his son of eleven. Can he? (pa
 
 No. The account must be in the son's name alone, and the father operates it as guardian.
 
-Another service beside banking is portfolio management. You know already that a bank may offer it only through a group company.
+Another service beside banking is portfolio management, managing a client's investments, which a bank may offer only through a group company.
 
 Three small rules are asked about it. The money must be taken for at least one year.
 
-It may not be lent out in the overnight call money market.
+It may not be lent out in the overnight call money market, where banks borrow from each other for a day.
 
 And if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep cash reserve on it.
 
 Now Sudeep comes in with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money.
 
-He could use TReDS. But there is also an older way, factoring. He sells his unpaid bills to a factor.
+He could use TReDS, the online platform where small sellers get quick money for their unpaid bills, and the loss never falls back on them. But there is also an older way, factoring. He sells his unpaid bills to a factor.
 
 The factor pays him most of the money at once, and later collects the full amount from the buyer.
 
@@ -142,7 +142,7 @@ It can run a pension fund through a subsidiary. For that its net worth must be a
 
 And it can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
 
-The medium-term and long-term gold deposits ended in March twenty twenty-five. The short-term ones, up to three years, a bank may still offer.
+The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years.
 
 Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries.
 
@@ -166,7 +166,7 @@ An uncle has old share certificates on paper, and he wants to sell them on the e
 
 Dematerialise them.
 
-And Mr Lewis, the manager, says, our bank is a depository. Is that right? (pause 5 seconds)
+Finally, the branch manager, Mr Lewis, tells a customer that our bank is a depository. Is that right? (pause 5 seconds)
 
 No. It is a depository participant.
 

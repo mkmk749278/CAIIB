@@ -23,7 +23,7 @@ Next week Mahantesh regrets it, and wants to appeal. Can he? || Regrets the awar
 No. || No appeal
 Up to what sum may a bank bring its cases here? Up to twenty lakh. In old questions it was five. || Bank cases: up to Rs 20 LAKH (old: Rs 5 lakh)
 There is also a permanent Lok Adalat for public utility services like water, electricity, and transport. It goes up to one crore, and if the two sides do not agree, it decides on its own. || PERMANENT Lok Adalat: public utility services · up to Rs 1 CRORE · can decide
-Rahmath has a case of fourteen lakh, and one of twenty-six lakh. Which one can she bring here? || Rs 14 lakh · Rs 26 lakh → which to the Lok Adalat? || 6
+Rahmath has a bank recovery case of fourteen lakh, and another of twenty-six lakh. Which one can she bring to the bank Lok Adalat? || Rs 14 lakh · Rs 26 lakh → which to the Lok Adalat? || 6
 The one of fourteen lakh. || Rs 14 lakh
 ## Above twenty lakh
 And the one of twenty-six? For that there is a court which does only this, the money owed to banks. The debts recovery tribunal, D-R-T. || DEBTS RECOVERY TRIBUNAL (DRT)
@@ -31,12 +31,12 @@ It begins where the people's court ends. From twenty lakh on. Until twenty eight
 It comes under a nineteen ninety-three law, which now has a new name: the Recovery of Debts and Bankruptcy Act. || RECOVERY OF DEBTS AND BANKRUPTCY ACT, 1993 (old name: RDDBFI Act)
 The central government sets these tribunals up. In each one, one person decides. The presiding officer. || Set up by the CENTRAL GOVERNMENT · ONE person: PRESIDING OFFICER
 The tribunal is expected to finish the case quickly, within a hundred and eighty days. || Aim: decide within 180 DAYS
-If the bank is right, it gets a certificate. With this the recovery officer goes and fetches the money. || RECOVERY CERTIFICATE → RECOVERY OFFICER
+If the bank is right, it gets a certificate. With this certificate, the recovery officer takes steps to recover the money. || RECOVERY CERTIFICATE → RECOVERY OFFICER
 He can seize and sell the borrower's assets, close an account, appoint an administrator, and even have someone arrested. || Attach and SELL property · ARREST · appoint a RECEIVER
 A bank wants twenty-two lakh from a dealer. Lok Adalat for banks, or tribunal? || Rs 22 lakh → where? || 5
 The tribunal. || DRT
 ## One floor higher
-And if somebody is not content with the tribunal? One floor higher, there is the appellate tribunal, D-R-A-T. || DEBTS RECOVERY APPELLATE TRIBUNAL (DRAT)
+And what if somebody is not satisfied with the tribunal's order? One level higher sits the appellate tribunal, D-R-A-T. || DEBTS RECOVERY APPELLATE TRIBUNAL (DRAT)
 There are only five of them. Allahabad, Chennai, Delhi, Kolkata, Mumbai. || 5: ALLAHABAD · CHENNAI · DELHI · KOLKATA · MUMBAI
 He has thirty days, from the day he gets the order. || Appeal within 30 DAYS
 And if it is the borrower who appeals, he must first put down half of the debt. || BORROWER deposits 50 % of the debt
@@ -50,7 +50,7 @@ After thirty. || 30 days
 Now something tricky. Whom is this tribunal for? For the banks. Not for the customer. || DRT is for the claims of BANKS and notified financial institutions
 If a customer says, you served me badly, you broke our agreement, he cannot go there with it. || Customer's claim (bad service, breach of contract) → NOT to the DRT
 Then where? To the civil court, or to the consumer commission. || → CIVIL COURT or CONSUMER COMMISSION
-On the other hand, ordinary civil courts cannot hear the bank's recovery claims. Only the high courts and the supreme court may look in. || Bank's recovery claim: civil courts BARRED · except HIGH COURT, SUPREME COURT (Articles 226, 227)
+On the other hand, ordinary civil courts cannot hear the bank's recovery claims. Only the high courts and the supreme court may step in. || Bank's recovery claim: civil courts BARRED · except HIGH COURT, SUPREME COURT (Articles 226, 227)
 Now the case from the paper. A company owes the bank five crore. The bank goes to the tribunal. || Case from the paper: bank claims Rs 5 crore, at the DRT
 And the company goes to the civil court, and wants one crore from the bank, since the loan came too late. || Company sues the bank for Rs 1 crore damages, in the CIVIL COURT
 The bank says, that must be moved to the tribunal too. Is it right? || "Move the company's suit to the DRT" → right? || 7
@@ -62,12 +62,12 @@ The tribunal, from twenty lakh, by judgment, with an appeal in thirty days. || D
 In which of the two can someone be ordered to pay, although he says no? || Ordered to pay against his will → which? || 6
 In the tribunal. || DRT
 ## Hoskote, Pinakini Commercial Bank
-Now some practice. In Hoskote, Meghana of Pinakini Commercial Bank has the bad loans in three heaps. || Case: Pinakini Commercial Bank, Hoskote · Meghana
+Now some practice. In Hoskote, Meghana of Pinakini Commercial Bank has four cases on her desk. || Case: Pinakini Commercial Bank, Hoskote · Meghana
 A shop owner owes eighteen lakh, and is ready to agree on twelve. Where does she go with him? || Q1. Owes 18 lakh, ready to pay 12 → where? || 7
 To the Lok Adalat. || Lok Adalat
 A dealer owes thirty-one lakh and refuses to open the door. Where does she take his case? || Q2. Owes 31 lakh, does not open the door → where? || 6
 To the tribunal. || DRT
-He loses there on the third of May, and gets the order on the same day. Until when can he appeal? || Q3. Order received 3 May → appeal until? || 9
+He loses there on the third of May, and gets the order on the same day. Until when can he appeal? || Q3. Order received 3 May → appeal until? || 12
 Until the second of June. || 30 days: 2 June
 And Mr Correa, the manager, says, then we too must put down half if we lose and appeal. Is that so? || Q4. BANK appeals: deposit 50 %? || 7
 No. Only the borrower. || No: only the borrower
@@ -87,6 +87,6 @@ The judge has finished his orange. Before we finish, let us check three things f
 National, state, district, taluk. Two. Within how many days should a tribunal decide? || Memory 2: DRT decides within? || 5
 A hundred and eighty. And the last one. What is the minimum part of the debt a borrower must still deposit when he appeals? || Memory 3: deposit, never below? || 6
 A quarter. || 25 %
-Mahantesh folds the paper, and puts it in his trumpet case. The rest is given up, says Rahmath. And you may play again. || M: centre "B19b: two courts" · "Lok Adalat: 1987, 4 levels, up to 20 lakh, civil court decree, no appeal" · "DRT: 1993, from 20 lakh, one presiding officer, 180 days" · "DRAT: 5, 30 days, deposit 50 %, at least 25 %" · "Customer's suit: civil court"
+Mahantesh folds the paper, and puts it in his bag. The rest is given up, says Rahmath. You can make a fresh start. || M: centre "B19b: two courts" · "Lok Adalat: 1987, 4 levels, up to 20 lakh, civil court decree, no appeal" · "DRT: 1993, from 20 lakh, one presiding officer, 180 days" · "DRAT: 5, 30 days, deposit 50 %, at least 25 %" · "Customer's suit: civil court"
 But all this takes time. Suppose we have a house as security. Must we go to court at all? || Homework: a house as security: must the bank go to court?
 At table seven the next name is called. Nobody gets up, and then, slowly, two people do. || Next: SARFAESI

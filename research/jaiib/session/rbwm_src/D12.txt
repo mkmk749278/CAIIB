@@ -25,8 +25,8 @@ The first is the simple mortgage. The borrower stays in the house, and he person
 The second is the mortgage by conditional sale. The house is sold only on paper. If he does not pay, the sale becomes final. || 2. CONDITIONAL SALE: sale for show · default → sale becomes final
 Here the lender cannot ask the court for a sale. He can only ask for foreclosure. That means, the borrower loses the house for ever. || → suit for FORECLOSURE, NOT for sale (asked)
 The third is the usufructuary mortgage. The lender takes the house, and keeps its rent or its harvest, until the debt is paid. || 3. USUFRUCTUARY: lender takes possession and the RENT
-The fourth is the English mortgage. The house is transferred fully to the lender, and the borrower promises to pay on a fixed date. If he pays, he gets it back. || 4. ENGLISH: full transfer, fixed DATE, re-transfer on payment
-The fifth is the mortgage by deposit of title deeds. He only hands over the deeds. It is also called the equitable mortgage, and it is ours today. || 5. DEPOSIT OF TITLE DEEDS = EQUITABLE mortgage (asked 16 times)
+The fourth is the English mortgage. The house is transferred fully to the lender, and the borrower personally promises to pay on a fixed date. If he pays, he gets it back. || 4. ENGLISH: full transfer, fixed DATE, re-transfer on payment
+The fifth is the mortgage by deposit of title deeds, where the borrower only hands over the deeds. It is also called the equitable mortgage, and it is the one Purushottam is creating today. || 5. DEPOSIT OF TITLE DEEDS = EQUITABLE mortgage (asked 16 times)
 And the sixth is the anomalous mortgage. It is everything that does not fit into the other five. || 6. ANOMALOUS: any other
 A lender takes the coconuts of a grove until the debt is paid. Which kind of mortgage is that? || Lender takes the coconuts till the debt is paid → which kind? || 7
 A usufructuary mortgage. || Usufructuary
@@ -37,22 +37,22 @@ In a bank you will see mostly two of them, the simple mortgage and the equitable
 For a simple mortgage there must be a written deed. It is stamped, signed by witnesses, and registered. || SIMPLE: DEED · stamp · WITNESSES · REGISTRATION compulsory
 For an equitable mortgage no such deed is needed. The owner delivers his title deeds to the bank, with the intention to create a security. || EQUITABLE: delivers the DEEDS with INTENT to create security
 So three things must be present. A debt, the title deeds, and the intention. || DEBT + DEEDS + INTENTION
-It does not need a registered mortgage deed. Only some States want a notice of it. || No registered mortgage deed needed (some states want a notice)
+It does not need a registered mortgage deed, though some States require a simple notice of the deposit to be filed. || No registered mortgage deed needed (some states want a notice)
 But it is not possible everywhere. The deeds must be delivered in Kolkata, Chennai or Mumbai, or in a town that the State government has notified. || Only in KOLKATA, CHENNAI, MUMBAI and NOTIFIED TOWNS
 The house itself can be in any other place. Only the place of delivery counts. || Where the deeds are DELIVERED counts, not where the land is
 The bank takes two letters for its file. Before the deposit, the letter of intent. And after it, the letter of confirmation. || Two letters: INTENT letter · CONFIRMATION letter (asked)
 The paper says, an equitable mortgage can be created in any village of India. Is this true? || "Equitable mortgage: anywhere in India" → ? || 6
 No. Only in the three cities and in notified towns. || Wrong: only notified towns
-And if the original deed is lost? It is still possible with a certified copy from the registration office, a police report, a notice in two newspapers, and an affidavit. || Original deed lost: certified copy + POLICE report + notice in 2 newspapers + affidavit → possible
+What if the original deed is lost? An equitable mortgage is still possible, if the owner brings four things: a certified copy from the registration office, a police report, a notice in two newspapers, and an affidavit. || Original deed lost: certified copy + POLICE report + notice in 2 newspapers + affidavit → possible
 Which three things must be present for an equitable mortgage? || Three conditions? || 8
 A debt, the title deeds, and the intention. || Debt · title deeds · intention
 ## Whose house?
-Must the house belong to the borrower? No. A mother can take a loan on her son's house, if the son himself creates the mortgage. || House of a THIRD person: possible, if the OWNER creates the mortgage
+Now let us look at a few tricky situations that come up with mortgages. First, must the house belong to the borrower? No, a mother can take a loan on her son's house, if the son himself creates the mortgage. || House of a THIRD person: possible, if the OWNER creates the mortgage
 And if the owner secretly sells the house later? The mortgage stays on it, and the bank can still act against it. || Sold without the bank's consent: mortgage STAYS · bank may act
 And if he mortgages the same house to three banks? The first one in time has the first right. || Same house, 3 banks → the FIRST in time has priority (asked 4 times)
 Sometimes several banks lend together, and they agree on equal rights. This is called pari passu, on an equal footing. || PARI PASSU: several lenders, EQUAL rank (asked 7 times)
 Then they share the money in proportion to their loans. || Shared in proportion to the loans
-Two banks have a pari passu charge. One has lent sixty lakh, the other forty lakh. The house is sold for fifty lakh. How much does each bank get? || Pari passu: 60 and 40 lakh · sale 50 lakh → each? || 11
+Two banks have a pari passu charge. One has lent sixty lakh, the other forty lakh. The house is sold for fifty lakh. How much does each bank get? || Pari passu: 60 and 40 lakh · sale 50 lakh → each? || 13
 The first gets thirty lakh, the second gets twenty. || 30 : 20
 Now suppose there is no such agreement, and the bank with sixty lakh was first in time. How much of the fifty lakh does it get? || First charge: 60 lakh · sale 50 lakh → first bank gets? || 8
 All fifty lakh. || Rs 50 lakh

@@ -8,7 +8,7 @@ For Gemini 1. The owner asked for this: requests and answers in GitHub, no Drive
    Gemini, not the scripts. Skip a job whose answer is already on your branch. Commit after every job, not at the end. After every ten jobs, and after the last one, read this page on
    `main` again: new jobs are added all the time, often at the front. Go on by yourself, without asking, until every job on the page has an answer.
 
-   `B04c_r5a`, `C09b_r6a`, `RBWM_B17b_r2a`, `RBWM_B19b_r2a`, `RBWM_C02c_r3a`, `RBWM_B07_r4a`, `RBWM_B11c_r3a`, `RBWM_B14b_r3a`, `RBWM_B17_r3a`, `RBWM_C01b_r2a`, `RBWM_C02_r3a`, `RBWM_D01b_r3a`, `RBWM_D03b_r3a`, `RBWM_D04_r3a`, `RBWM_D05_r3a`, `RBWM_D07_r3a`, `RBWM_D07b_r2a`, `RBWM_D08b_r2a`, `RBWM_D09_r2a`, `RBWM_D09b_r2a`, `RBWM_D10_r2a`, `RBWM_D11_r2a`, `RBWM_D11b_r2a`, `RBWM_D12_r2a`, `RBWM_D12b_r2a`, `RBWM_D13_r2a`, `RBWM_D13b_r2a`, `RBWM_D14_r2a`, `RBWM_D15_r2a`, `RBWM_D15b_r2a`, `RBWM_D16_r2a`
+   `B04c_r5a`, `C09b_r6a`, `RBWM_B19b_r3a`, `RBWM_C02c_r3a`, `RBWM_B07_r4a`, `RBWM_B11c_r3a`, `RBWM_B14b_r3a`, `RBWM_C01_r3a`, `RBWM_C01b_r2a`, `RBWM_C07_r3a`, `RBWM_D03b_r4a`, `RBWM_D04_r4a`, `RBWM_D05_r4a`, `RBWM_D09_r3a`, `RBWM_D10_r3a`, `RBWM_D11_r3a`, `RBWM_D11b_r3a`, `RBWM_D12b_r3a`, `RBWM_D13_r3a`, `RBWM_D13b_r3a`, `RBWM_D14_r2a`, `RBWM_D15_r2a`, `RBWM_D15b_r2a`, `RBWM_D16_r2a`
 
 3. First line of every answer: `Listener: Gemini 1 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.

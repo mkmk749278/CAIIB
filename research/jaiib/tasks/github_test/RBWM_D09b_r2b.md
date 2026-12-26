@@ -116,7 +116,7 @@ Who is the insurer? For Jeevan Jyoti it is LIC, and other life insurance compani
 
 For Suraksha Bima it is a general insurance company, not LIC.
 
-Of the four hundred and thirty-six rupees, three hundred and ninety-five go to the insurer, thirty to the agent, and eleven to the bank.
+Of Jeevan Jyoti's four hundred and thirty-six rupees, three hundred and ninety-five go to the insurer, thirty to the agent, and eleven to the bank.
 
 A nurse in Bahrain has an account in Kochi. Can she join, and in which currency is a claim paid? (pause 7 seconds)
 
@@ -124,11 +124,11 @@ She can join, and the claim is paid in rupees.
 
 And Manju is only twenty-eight. What will he live on when he can no longer climb ladders?
 
-For him there is the Atal Pension Yojana, which you know already. You join between eighteen and forty.
+For him there is the Atal Pension Yojana, the government's pension scheme sold through banks. You join between eighteen and forty.
 
 You pay in for at least twenty years. And from sixty you get a guaranteed pension of one thousand to five thousand rupees a month.
 
-If he dies, his wife gets the same pension. And after her death, the nominee gets the money that is left.
+If he dies, his wife gets the same pension. And after her death, the nominee gets the accumulated pension corpus.
 
 People who pay income tax cannot join.
 
@@ -170,7 +170,7 @@ A farmer died of a snake bite. He had only the insurance for twenty rupees. Does
 
 Yes. A snake bite counts as an accident.
 
-Mr Rodrigues, the manager, wants to insure all savings customers at once, and to tell them later. Is that allowed? (pause 5 seconds)
+Next, the branch manager, Mr Rodrigues, wants to insure all savings customers at once and tell them later. Is that allowed? (pause 5 seconds)
 
 No. Each customer must give consent first.
 

@@ -1,6 +1,6 @@
 # C03 · "Priority Sector Lending: Targets, Categories, and Shortfall" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C03_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r7: 7 / 7 / 9 / 8, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C03_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r7: 7 / 7 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r8: 8.5 / 8 / 9.5 / 8.5, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.5 (priority sector). Facts with opened sources: `gemini_ABM_SCRIPT_C03_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -69,17 +69,17 @@ N014 · In plain words, what is ANBC? Start with the bank's total loans in India
 
 > 1 C: "ANBC Formula (Para 6.1): Bank Credit in India (I) − Bills rediscounted with RBI/approved FIs (II) = Net Bank Credit (III) + Outstanding RIDF/eligible shortfall funds & PSLCs (IV) − Eligible infra/affordable housing long-term bonds (V) − Eligible FCNR(B)/NRE advances (VI) − PSB GoI Recapitalization Bonds (VII) + Other PSL-eligible investments (VIII) + Non-SLR HTM bonds (IX). Note: Do not deduct provisions or accrued interest from NBC." [F2]
 
-N014a · In the newer papers you must do these adjustments yourself, so let us give them a meaning. Three things are added, because they already work like priority sector money. One, the deposits that the bank had to place with NABARD and similar institutions when it missed a target. Two, investments that count as priority sector. And three, non SLR bonds that the bank holds to maturity.
+N014a · In the newer papers you must do these adjustments yourself, so let us give them a meaning. Three things are added, because they already work like priority sector money. One, the deposits that the bank had to place with NABARD and similar institutions when it missed a target. Two, investments that count as priority sector. And three, corporate or other non-SLR bonds that the bank plans to hold all the way to maturity.
 
 > 1 C: "ADD: deposits with NABARD / SIDBI / NHB / MUDRA for shortfall + net PSLCs · investments that count as priority sector · non-SLR bonds held to maturity (HTM)"
 
-N014b · And three things are taken away, to give the bank some relief. One, loans made out of the bank's own long-term bonds for infrastructure and affordable housing. Two, loans made out of fresh NRI deposits that are free from CRR. And three, only in public sector banks, the recapitalisation bonds.
+N014b · And three things are taken away, to give the bank some relief. One, loans made out of the bank's own long-term bonds for infrastructure and affordable housing. Two, loans made out of fresh NRI deposits that are free from CRR. And three, only in public sector banks, the special recapitalisation bonds issued by the Government to shore up bank capital.
 
 > 1 C: "SUBTRACT: exempt long-term infra / affordable housing bonds · advances from eligible FCNR(B) / NRE deposits · recapitalisation bonds (PSBs)"
 
 N014c · Try one. Bank credit is nine hundred crore, and bills rediscounted are fifty. Deposits with NABARD are thirty, exempt infrastructure bonds sixty, and non-SLR bonds held to maturity twenty. What is the ANBC?
 
-> 1 C: "900 · bills 50 · NABARD 30 · infra bonds 60 · non-SLR HTM 20 → ANBC = ?" · H: 20 s
+> 1 C: "900 · bills 50 · NABARD 30 · infra bonds 60 · non-SLR HTM 20 → ANBC = ?" · H: 25 s
 
 N014d · Nine hundred minus fifty is eight hundred fifty. Plus thirty, minus sixty, plus twenty. Eight hundred forty crore rupees.
 
@@ -201,11 +201,11 @@ N040a · Stay with small units for a moment, because the exam asks two things he
 
 > 1 C: "Khadi & Village Industries units: ALL loans = Micro Enterprises (PSL)"
 
-N040b · Second, can Bhima Bank also reach a small borrower through a finance company, an NBFC? Yes. The bank lends to the NBFC, and the NBFC lends on to the borrower. For a farmer, his term loan counts up to ten lakh. For a small business, up to twenty lakh. And all such loans together, at most five per cent of the bank's priority sector lending.
+N040b · Second, can Bhima Bank also reach a small borrower through a finance company, an NBFC? Yes. The bank lends to the NBFC, and the NBFC lends on to the borrower. For a farmer, his term loan counts up to ten lakh. For a small business, up to twenty lakh. And all such NBFC on-lending loans together can make up at most five per cent of the bank's total priority sector lending.
 
 > 1 C: "Through an NBFC (on-lending): agriculture term loan ₹10 lakh · MSE ₹20 lakh per borrower · overall cap 5 % of total PSL"
 
-N041 · Put the domestic bank numbers together before we move on: forty total, eighteen farm, seven point five micro, twelve weaker. And inside the eighteen: fourteen for non-corporate farmers, ten for small and marginal farmers.
+N041 · Put the domestic bank targets together before we move on: forty per cent overall, eighteen per cent Agriculture, seven point five per cent Micro, and twelve per cent Weaker Sections. And inside the eighteen: fourteen for non-corporate farmers, ten for small and marginal farmers.
 
 > 1 C: "Domestic SCB & Foreign ≥20 Branches Targets: Total 40% · Agriculture 18% (NCF 14%, SMF 10%) · Micro 7.5% · Weaker Sections 12%" [F3]
 
@@ -507,7 +507,7 @@ N106 · Prashanthi, the branch manager, places last year's figures on the table 
 
 N107 · Question one, on base and targets: what base must Manjira Commercial Bank use, and what are its rupee targets for overall priority sector, Agriculture, and Weaker Sections? Take a few seconds.
 
-> 1 H: 28 s
+> 1 H: 36 s
 
 N108 · Between five thousand crore and five thousand four hundred crore, the higher figure is five thousand four hundred crore rupees—so CEOBSE is the base.
 
@@ -567,7 +567,7 @@ N121 · Credit risk and loan assets do not move—they stay with the selling ban
 
 ## Closing Recall and Next Step
 
-N122 · To close out this class, pull back four things from memory, the base rule, the domestic percentages, the housing and charge ceilings, and the two PSLC truths.
+N122 · To close out this class, pull back four things from memory: the base rule, the domestic percentages, the housing and charge ceilings, and the two PSLC truths.
 
 > 1 H: 20 s
 

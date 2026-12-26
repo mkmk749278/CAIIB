@@ -1,6 +1,6 @@
 # ABM C04 (r2) — Financial Statements, Accounting Concepts, Conventions, and Stock Valuation
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8.5 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8.5 / 9 / 8.5, fixed · second listen before recording, 27 Dec 2026, r7: 7.5 / 8 / 9 / 8.5, mended, heard again
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1 (financial statements, concepts, conventions, stock). Facts with opened sources: `gemini_ABM_SCRIPT_C04_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -181,7 +181,7 @@ N041 · Government and tax authorities inspect revenue and profit to verify inco
 
 > 1 C: "EXTERNAL USER 4: Government & Tax Authorities — Tax assessment and statutory compliance"
 
-N042 · Customers want to know whether the firm will still be there next year. Credit rating agencies want to know how strong it is.
+N042 · Customers also check whether the firm is stable enough to supply them next year, while credit rating agencies study the accounts to judge its overall financial strength.
 
 > 1 C: "EXTERNAL USER 5: Customers & Rating Agencies — Continuity of supply and creditworthiness"
 
@@ -259,31 +259,21 @@ N061a · But which side gets the debit? Omkar never could remember it. Vaishali 
 
 > 1 C: "Three kinds: Personal · Real · Nominal"
 
-
-
-N061b · First, people. A dealer, a bank, a company. Who receives something is debited, and who gives something is credited.
+N061b · First come personal accounts. These are people and firms, a dealer, a bank, a company. Who receives something is debited, and who gives something is credited.
 
 > 1 C: "Personal: debit the receiver · credit the giver"
 
-
-
-N061c · Then things. Cash, a machine, stock. What comes in is debited, and what goes out is credited.
+N061c · Second come real accounts. These are things you own, cash, a machine, stock. What comes in is debited, and what goes out is credited.
 
 > 1 C: "Real: debit what comes in · credit what goes out"
 
-
-
-N061d · And then words like rent, salary, interest. You can't touch them. The costs and the losses are debited. What you earn is credited.
+N061d · And third come nominal accounts, which you cannot touch, like rent, salary and interest. Expenses and losses are debited, and incomes and gains are credited.
 
 > 1 C: "Nominal: debit expenses and losses · credit incomes and gains"
-
-
 
 N061e · Tejal pays fifty thousand rupees of rent in cash. Which account do you debit, and which do you credit?
 
 > 1 C: "Rent ₹50,000 paid in cash → debit ? · credit ?" · H: 9 s
-
-
 
 N061f · Debit rent, because it is an expense. Credit cash, because it goes out.
 
@@ -371,7 +361,7 @@ N081 · If a company follows all three, it need not say so. If it leaves even on
 
 > 1 C: "RULE: Followed → no separate disclosure needed · Departed → mandatory disclosure."
 
-N082 · The standard also names three points for choosing a policy: Prudence, Materiality, and Substance over Form. Substance over Form means: look at what really happened, not only at what the paper says.
+N082 · The standard also names three points for choosing a policy: Prudence, Materiality, and Substance over Form. Substance over Form means, look at what really happened, not only at what the paper says. A firm runs a machine on a long finance lease, and carries all its risks and benefits. The paper says, it belongs to the lease company. The accounts still show it as the firm's machine.
 
 > 1 C: "AS 1 POLICY SELECTION PRINCIPLES: Prudence · Substance over Form · Materiality"
 
@@ -457,7 +447,7 @@ N102 · Tejal's accountant had booked all three batches at cost: eighteen plus t
 
 > 1 C: "BOOKED AT COST: 18 + 12 + 6 = ₹36.00 L"
 
-N103 · Subtract the two totals: thirty-six minus thirty-two point five equals three point five lakh rupees. Because closing stock is subtracted when calculating the cost of goods sold, a higher closing stock makes that cost look lower. So it overstated Sarang Pumps' profit by three lakh fifty thousand rupees.
+N103 · Subtract the two totals: thirty-six minus thirty-two point five equals three point five lakh rupees. Go slowly here. Because closing stock is subtracted when finding the cost of goods sold, showing a higher closing stock pushes that cost down — and a lower cost inflates profit. So Sarang Pumps' profit was overstated by three lakh fifty thousand rupees.
 
 > 1 C: "OVERSTATEMENT: ₹36.00 L − ₹32.50 L = ₹3.50 L overstated stock & profit"
 
@@ -531,7 +521,7 @@ N120 · That breaches the Accrual Concept, because expenses must be booked when 
 
 > 1 C: "ANSWER Q4: Accrual Concept and Matching Concept."
 
-N121 · Question five. Once Keerthi writes down those obsolete harvester blades by eighty lakh rupees, what happens to Manair Agro's Drawing Power on its cash credit account?
+N121 · Question five. Since a cash credit limit's Drawing Power is calculated against eligible stock, what happens to Manair Agro's Drawing Power once Keerthi writes down those obsolete harvester blades by eighty lakh rupees?
 
 > 1 C: "CASE Q5: Obsolete stock written down by ₹80 L — what happens to Drawing Power?" · H: 10 s
 
@@ -581,7 +571,7 @@ N133 · Only when the finished product made from it will sell below its cost.
 
 N134 · Close your notes for a moment. How many parts does a full set of accounts have? What are the two limits for a Small Company? Which three assumptions are fundamental? And at what value do we take closing stock?
 
-> 1 N: "Full set: how many parts? · Small Company: two limits? · AS 1: three assumptions? · Stock: at what value?" · H: 30 s
+> 1 N: "Full set: how many parts? · Small Company: two limits? · AS 1: three assumptions? · Stock: at what value?" · H: 36 s
 
 N135 · Five parts, and never accept a single profit page in their place.
 
