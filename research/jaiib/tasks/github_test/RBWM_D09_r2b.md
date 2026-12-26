@@ -102,7 +102,7 @@ Mid cap.
 
 A fund that buys shares, bonds and gold together is called a hybrid or multi-asset fund.
 
-Insurance works in a similar way. As a corporate agent or as a broker, for a fee, the bank may sell insurance itself.
+Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. A broker needs a policy of his bank's board, a licence from the insurance authority, and a deposit, which he keeps with another bank.
 
 But if it wants to be the insurer and bear the risk, it needs a subsidiary or a joint venture. And its own net worth must be at least one thousand crore rupees.
 

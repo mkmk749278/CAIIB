@@ -150,7 +150,7 @@ N033 · A fund that buys shares, bonds and gold together is called a hybrid or m
 
 ## Selling insurance
 
-N034 · Insurance works in a similar way. As a corporate agent or as a broker, for a fee, the bank may sell insurance itself.
+N034 · Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. A broker needs a policy of his bank's board, a licence from the insurance authority, and a deposit, which he keeps with another bank.
 
 > 1 C: "As CORPORATE AGENT or BROKER, for a fee: allowed in the bank"
 

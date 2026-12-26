@@ -60,6 +60,8 @@ But she may not judge him by his marital status, his religion or his gender. Thi
 
 And if she refuses the loan, she must give him the reasons in writing. That holds for every loan, however small.
 
+Not only banks give home loans. Housing finance companies do it too, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen. Before that it was the National Housing Bank.
+
 Now a sum that comes in almost every paper. It shows how much of a person's income already goes into fixed payments. It is the fixed obligation to income ratio, F-O-I-R, FOIR.
 
 Add up all the instalments of a month, the old ones and the new one, and divide by the net monthly income.

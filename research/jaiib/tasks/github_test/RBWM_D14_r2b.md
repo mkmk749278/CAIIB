@@ -140,9 +140,11 @@ If the interest rate rises, and she pays the same instalment, can she borrow mor
 
 Less.
 
+The same formula tells us how much somebody still owes. We simply take n as the months that are left.
+
 Purushottam has a floating rate. What happens if it rises?
 
-Then he has a choice. A higher instalment, a longer time, or a bit of both.
+Then he has a choice. A higher instalment, a longer time, or a bit of both. For the new instalment we use the same formula again. But P is now what he still owes, r is the new rate, and n is only the months that are left.
 
 But the time cannot be stretched so far that the instalment does not even cover the interest. Then the debt would grow, and that is not allowed.
 

@@ -182,7 +182,7 @@ N041 · Every taxpayer needs a number, the PAN. It has ten characters: five lett
 
 > 1 C: "PAN: 10 characters: 5 letters + 4 digits + 1 letter"
 
-N042 · And whoever deducts tax from others and pays it to the government, for example a bank, needs a second number, the TAN.
+N042 · And a bank, for example, deducts tax from the interest of its customers and pays it to the government. Everybody who does that needs a second number, the TAN.
 
 > 1 C: "TAN: for those who DEDUCT tax: 4 letters + 5 digits + 1 letter (asked 5 times)"
 
@@ -198,7 +198,7 @@ N045 · It is a TAN.
 
 > 1 C: "TAN"
 
-## How it is reckoned
+## From income to tax
 
 N046 · So how do we get from the shoebox to the tax? First we add up all his income. That is the gross total income.
 
@@ -326,7 +326,7 @@ N075 · The fifteenth of June, September, December and March. Two. Who needs a T
 
 > 1 C: "Memory 2: TAN: who?" · H: 6 s
 
-N076 · Whoever deducts tax from others. And the last one. Which was the last assessment year?
+N076 · Everybody who deducts tax from others. And the last one. Which was the last assessment year?
 
 > 1 C: "Memory 3: last assessment year?" · H: 6 s
 

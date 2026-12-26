@@ -184,7 +184,7 @@ Thirty per cent. And the last one. For section eighty double E, what was the hig
 
 A loan of thirty-five lakh, and a house of fifty lakh.
 
-Then I shall take the balcony, says Karthik out of the telephone. No, says Purushottam.
+Then I shall take the balcony, says Karthik from the phone. No, says Purushottam.
 
 Now the loan is approved. What must Purushottam hand over to the bank as security for it?
 

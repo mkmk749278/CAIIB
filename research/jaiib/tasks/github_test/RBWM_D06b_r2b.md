@@ -146,7 +146,7 @@ A sailor works on an Indian ship. He spent seventy days on land in India this ye
 
 Non-resident. For the crew of an Indian ship, only the hundred and eighty-two days count.
 
-Mrs Lobo, the manager, says, whoever has an O-C-I card is a non-resident. Is that right? (pause 5 seconds)
+Mrs Lobo, the manager, says, everybody with an O-C-I card is a non-resident. Is that right? (pause 5 seconds)
 
 No. Only the days decide.
 

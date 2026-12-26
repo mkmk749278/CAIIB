@@ -120,11 +120,11 @@ In old books you will find ten per cent for long-term, fifteen per cent for shor
 
 And now the word that is asked more often than any other in this chapter, indexation.
 
-Forty lakh rupees in twenty twenty could buy more than forty lakh today. So the old law allowed you to raise your old cost, because prices had risen.
+Forty lakh rupees in twenty twenty could buy more than forty lakh today. So the old law allowed you to raise your old cost on paper, because prices had risen.
 
 For that there is an index number for every year, the Cost Inflation Index. It starts with one hundred in the year two thousand one to two.
 
-You multiply the cost by the index of the year of sale, and divide by the index of the year of purchase. The result is the indexed cost.
+You multiply the old cost, or the cost of an improvement, by the index of the year of sale, and divide by the index of the year of purchase. The result is the indexed cost.
 
 A plot was bought for ten lakh, when the index was one hundred and sixty-seven. It was sold when the index was three hundred and forty-eight. What is the indexed cost? (pause 14 seconds)
 
@@ -162,6 +162,8 @@ A mother owned a plot for twenty years. Her son inherits it, and sells it after 
 
 Long-term.
 
+And if fire or a flood destroys a house, the money from the insurance also counts as a capital gain. It is taxed in the year in which it comes.
+
 Now some practice. In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax.
 
 He sold gold after three years, with a gain of eight lakh. How much tax is that, before the cess? (pause 9 seconds)
@@ -179,6 +181,10 @@ Nothing. Such land is not a capital asset.
 And Mr Vaz, the manager, says, for gold you can still use indexation. Is that right? (pause 5 seconds)
 
 No. Only for land and buildings that were bought before July twenty twenty-four.
+
+His sister can sell her plot today for fifty-seven lakh, or in a year for seventy lakh. A fund would give her eight per cent on the fifty-seven. Tax aside, should she sell now, or wait? (pause 7 seconds)
+
+Wait. Fifty-seven lakh would grow only to about sixty-one lakh fifty-six thousand.
 
 Five from the paper. One. After how many months is the gain on a house long-term? (pause 5 seconds)
 

@@ -138,7 +138,7 @@ The bank must send its claim for this commission to RBI within sixty days after 
 
 If the claim is too high, it pays penal interest at two per cent above the Bank Rate.
 
-It can run a pension fund through a subsidiary, if its net worth is at least five hundred crore.
+It can run a pension fund through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand. It must have made a profit for three years, and its net bad loans may be at most three per cent.
 
 And it can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
 

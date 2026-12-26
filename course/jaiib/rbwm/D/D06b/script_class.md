@@ -242,7 +242,7 @@ N055 · Non-resident. For the crew of an Indian ship, only the hundred and eight
 
 > 1 C: "Non-resident: 182-day test"
 
-N056 · Mrs Lobo, the manager, says, whoever has an O-C-I card is a non-resident. Is that right?
+N056 · Mrs Lobo, the manager, says, everybody with an O-C-I card is a non-resident. Is that right?
 
 > 1 C: "Q4. OCI card = non-resident?" · H: 5 s
 

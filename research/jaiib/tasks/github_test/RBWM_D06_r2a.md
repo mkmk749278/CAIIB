@@ -118,7 +118,7 @@ Yes.
 
 Every taxpayer needs a number, the PAN. It has ten characters: five letters, four digits, and one letter.
 
-And whoever deducts tax from others and pays it to the government, for example a bank, needs a second number, the TAN.
+And a bank, for example, deducts tax from the interest of its customers and pays it to the government. Everybody who does that needs a second number, the TAN.
 
 The TAN also has ten characters, but in a different order: four letters, five digits, and one letter.
 
@@ -186,7 +186,7 @@ The spoon is washed, so let us check three things from memory. One. What are the
 
 The fifteenth of June, September, December and March. Two. Who needs a TAN? (pause 6 seconds)
 
-Whoever deducts tax from others. And the last one. Which was the last assessment year? (pause 6 seconds)
+Everybody who deducts tax from others. And the last one. Which was the last assessment year? (pause 6 seconds)
 
 Assessment year twenty twenty-six to twenty-seven.
 

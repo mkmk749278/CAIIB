@@ -186,7 +186,7 @@ N041 · And how long until it is one lakh sixty thousand? You multiply by one po
 
 ## Three quick numbers
 
-N042 · To find when money doubles, you already know the rule of seventy-two.
+N042 · To find when money doubles, you already know the rule of seventy-two. It works best for rates between six and twelve per cent.
 
 > 1 C: "RULE OF 72: double (asked 24 times)"
 
