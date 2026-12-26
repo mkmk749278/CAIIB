@@ -28,7 +28,7 @@ N004 · This is a denial of service attack. Service is denied to those who need 
 
 > 1 C: "DENIAL OF SERVICE (DoS): flood with traffic until nobody else gets in"
 
-N005 · If all of it comes from one computer, it is a simple one, D-O-S. One can shut that one out.
+N005 · If all of it comes from one computer, it is a simple one, D-O-S. We can shut that one out.
 
 > 1 C: "DoS: ONE source"
 
@@ -70,7 +70,7 @@ N014 · That nobody changes anything secretly. Integrity, you know that from the
 
 > 1 C: "I = INTEGRITY: accurate and complete"
 
-N015 · And that the data are there when you need them. Availability.
+N015 · And that the data are there when we need them. Availability.
 
 > 1 C: "A = AVAILABILITY: there when needed"
 
@@ -92,11 +92,11 @@ N019 · Praveen has found something else. On one computer in the head office the
 
 > 1 C: "MALWARE = harmful software"
 
-N020 · There are different kinds, and they differ in how they come in. The virus hangs on to a file. If somebody opens the file, he sets it free.
+N020 · There are different kinds, and they differ in how they come in. The virus attaches itself to a file. If somebody opens the file, he sets it free.
 
 > 1 C: "VIRUS: needs a FILE and a person who opens it"
 
-N021 · The worm needs nobody. It creeps by itself, from one computer to the next.
+N021 · The worm needs nobody. It spreads by itself, from one computer to the next.
 
 > 1 C: "WORM: spreads BY ITSELF through the network"
 
@@ -128,13 +128,13 @@ N028 · One writes commands into the box where your name should stand, and the d
 
 > 1 C: "SQL INJECTION: commands typed into an input field"
 
-N029 · And one puts on a false sender, like a false beard. Spoofing.
+N029 · And one pretends to be another sender, like a man with a false beard. Spoofing.
 
 > 1 C: "SPOOFING: false sender, false address"
 
 ## The thief in our own house
 
-N030 · But not all of them come from outside, says Gowri. Most of the frauds that I have seen, sat at one of our own desks.
+N030 · But not all of them come from outside, says Gowri. Most of the frauds that I have seen were done from one of our own desks.
 
 > 1 C: "INSIDE frauds"
 
@@ -164,7 +164,7 @@ N036 · Yes, its good name.
 
 ## Before, during, after
 
-N037 · How does one defend a house? Praveen shows three kinds of things.
+N037 · How do you defend a house? Praveen shows three kinds of things.
 
 > 1 C: "Three kinds of CONTROLS"
 
@@ -176,7 +176,7 @@ N039 · Those that notice him, like a bell. They are detective. The intrusion de
 
 > 1 C: "2. DETECTIVE: INTRUSION DETECTION SYSTEM (IDS) · logs · exception reports"
 
-N040 · Its brother, the prevention system, rings and also shuts the door.
+N040 · The intrusion prevention system rings and also shuts the door.
 
 > 1 C: "INTRUSION PREVENTION SYSTEM (IPS): detects AND blocks"
 
@@ -184,7 +184,7 @@ N041 · And those that repair afterwards. They are corrective. A copy of everyth
 
 > 1 C: "3. CORRECTIVE: backup · disaster recovery · patches"
 
-N042 · In a list one thing is often hidden that is not a guard at all. The load balancer. It only spreads the work over several computers, so that none gets tired.
+N042 · In a list one thing is often hidden that is not a guard at all. The load balancer. It only spreads the work over several computers, so that none of them is overloaded.
 
 > 1 C: "LOAD BALANCER: spreads the work, NOT a security device"
 
@@ -214,23 +214,23 @@ N048 · And then you can treat the data themselves. There are four ways, and the
 
 > 1 C: "Encryption · checksum · masking · backup"
 
-N049 · One writes them in a secret script, and only who has the key can read them. Encryption.
+N049 · First, we write them in a secret code, and only somebody with the key can read them. Encryption.
 
 > 1 C: "ENCRYPTION: unreadable without the KEY"
 
-N050 · One adds a small number that is calculated from all the others. If something changes, the number does not fit. The checksum, you know it.
+N050 · Second, we add a small number that is calculated from all the others. If something changes, the number does not fit. The checksum, you know it.
 
 > 1 C: "CHECKSUM: finds errors and changes"
 
-N051 · One covers a part. On your bill there are only the last four digits of the card. Masking.
+N051 · Third, we cover a part. On your bill there are only the last four digits of the card. Masking.
 
 > 1 C: "DATA MASKING: hides a part, e.g. XXXX 4821"
 
-N052 · And we keep a second copy. That is the backup.
+N052 · And fourth, we keep a second copy. That is the backup.
 
 > 1 C: "BACKUP: a second copy"
 
-N053 · And how do we know if all this holds? One tries it. Every six months we look for holes, that is the vulnerability assessment. And every twelve months somebody really tries to break in, with our permission. That is the penetration test.
+N053 · And how do we know whether all this holds? We test it. Every six months we look for holes, that is the vulnerability assessment. And every twelve months somebody really tries to break in, with our permission. That is the penetration test.
 
 > 1 C: "VULNERABILITY ASSESSMENT: every 6 MONTHS · PENETRATION TEST: every 12 MONTHS"
 
@@ -244,7 +244,7 @@ N055 · Masking.
 
 ## Ziro, Subansiri Commercial Bank
 
-N056 · Praveen takes off his helmet at last. In Ziro, among rice fields and pine trees, Tage of Subansiri Commercial Bank has a bad morning too.
+N056 · Praveen takes off his helmet at last, and we do some practice. In Ziro, among rice fields and pine trees, Tage of Subansiri Commercial Bank has a bad morning too.
 
 > 1 C: "Case: Subansiri Commercial Bank, Ziro · Tage"
 
@@ -272,7 +272,7 @@ N062 · A virus. It needed him to open it.
 
 > 1 C: "Virus"
 
-N063 · The website is flooded from forty countries. The chief wants everybody to change their passwords. Does it help?
+N063 · The website is flooded from forty countries. The manager wants everybody to change their passwords. Does it help?
 
 > 1 C: "Q4. DDoS → change passwords?" · H: 5 s
 
@@ -314,7 +314,7 @@ N072 · The load balancer.
 
 > 1 C: "Load balancer"
 
-N073 · Five. How often must one look for holes, the vulnerability assessment?
+N073 · Five. How often must a bank look for holes, the vulnerability assessment?
 
 > 1 C: "5. Vulnerability assessment: how often?" · H: 5 s
 

@@ -32,11 +32,11 @@ N005 · That is a conflict of interest. What is good for me or mine, stands agai
 
 > 1 C: "CONFLICT OF INTEREST: PERSONAL interest ↔ DUTY to bank or customer"
 
-N006 · Is it already something bad? No. She can do nothing for it that he is her brother. Bad is only to hide it.
+N006 · Is it already something bad? No. It is not her fault that he is her brother. Only hiding it is wrong.
 
 > 1 C: "Not wrong in itself · must be DISCLOSED"
 
-N007 · The paper has a sentence about it, a conflict of interest always ends badly for the bank. That is wrong. If one shows it, nothing happens.
+N007 · The paper has a sentence about it, a conflict of interest always ends badly for the bank. That is wrong. If you disclose it, no harm is done.
 
 > 1 C: ""Always harms the bank" ✗"
 
@@ -60,11 +60,11 @@ N012 · Between whom can it happen? Between the bank and a customer. Between two
 
 > 1 C: "Bank ↔ client · client ↔ client · employee ↔ employee · employee ↔ client"
 
-N013 · And a bank can do much, so that it does not come so far. It writes a list of such interests, and it does not give one person two jobs that watch each other.
+N013 · And a bank can do much to prevent it. It writes a list of such interests, and it does not give one person two jobs that watch each other.
 
 > 1 C: "Bank's tools: identify, register, disclose, SEPARATE duties"
 
-N014 · The one who watches over the risks may not also be the chief of sales. That would be two hats.
+N014 · The one who watches over the risks may not also be the head of sales. That would be two hats.
 
 > 1 C: "Chief Risk Officer: no second post (no DUAL HATTING)"
 
@@ -78,7 +78,7 @@ N016 · Then it turns out, the firm belongs to his nephew. What is right?
 
 > 1 C: "Right way?"
 
-N017 · One compares all offers by the same points, price, quality, service.
+N017 · The bank compares all offers by the same points, price, quality, service.
 
 > 1 C: "Choose by MERIT: cost, quality, clear criteria"
 
@@ -100,7 +100,7 @@ N021 · For companies there is a law about it. They too have relatives, so to sp
 
 > 1 C: "RELATED PARTIES"
 
-N022 · The parent company, its subsidiaries, and the sister companies. The directors, the great managers, and their families. All of them are related parties.
+N022 · The parent company, its subsidiaries, and the sister companies. The directors, the top managers, and their families. All of them are related parties.
 
 > 1 C: "Holding, subsidiary, associate, joint venture · directors, KEY MANAGERIAL PERSONNEL, their relatives"
 
@@ -112,7 +112,7 @@ N024 · Not if it is quite an everyday business, and at the same price as for a 
 
 > 1 C: "Exception: ORDINARY business AND ARM'S LENGTH price"
 
-N025 · Arm's length, that means, one keeps the other one as far away as a stranger.
+N025 · That is called arm's length. You keep the other one as far away as a stranger.
 
 > 1 C: "ARM'S LENGTH = as with a stranger"
 
@@ -154,7 +154,7 @@ N034 · Unequal pay for the same work, only because she is a woman, is forbidden
 
 > 1 C: "CODE ON WAGES, 2019: same work → same pay, no difference by GENDER"
 
-N035 · And the same holds when one chooses people for a job.
+N035 · And the same holds when people are chosen for a job.
 
 > 1 C: "Also in RECRUITMENT"
 
@@ -218,7 +218,7 @@ N049 · No. It must be a woman.
 
 ## A face for the bank
 
-N050 · At the door stands Halamma, and an old man asks her for the way to the pension desk. She puts down her bucket, and she goes with him.
+N050 · At the door stands Halamma, and an old man asks her the way to the pension desk. She puts down her bucket, and she goes with him.
 
 > 1 C: "Halamma helps an old man"
 
@@ -230,19 +230,19 @@ N052 · So you do not promise what you may not promise. That loan will surely co
 
 > 1 C: "No promises without authority"
 
-N053 · For the chiefs it counts twice. People do what they do, and not what they say.
+N053 · For the seniors it counts twice. People do what they do, and not what they say.
 
 > 1 C: "Leaders: TONE AT THE TOP, and in the middle"
 
-N054 · And a fair house looks after its people, from the first day to the last one. How one is chosen, how one is judged, how one goes.
+N054 · And a fair bank looks after its people, from the first day to the last one. How they are chosen, how they are judged, how they leave.
 
 > 1 C: "HR ETHICS: fair recruitment, appraisal, pay, safety, privacy, hearing"
 
-N055 · The great salaries too must not make people greedy. In private banks a large part of the bonus of the top people is paid only after three years.
+N055 · The high salaries too must not make people greedy. In private banks a large part of the bonus of the top people is paid only after three years.
 
 > 1 C: "Top pay in private banks: at least 60 % of variable pay DEFERRED for 3 years or more · cap 300 % of fixed pay"
 
-N056 · A salesman brings the most new accounts, and he lies while doing it. The chief gives him the first prize. What do the others learn?
+N056 · A salesman brings the most new accounts, and he lies while doing it. The manager gives him the first prize. What do the others learn?
 
 > 1 C: "Prize for a liar → others learn?" · H: 5 s
 
@@ -252,7 +252,7 @@ N057 · That lying pays.
 
 ## Ambasamudram, Manimuthar Commercial Bank
 
-N058 · Leave the application on the desk, others will decide on it. In Ambasamudram, below the waterfalls, Thilakam of Manimuthar Commercial Bank has a hard day before her.
+N058 · Leave the application on the desk, others will decide on it. Now some practice. In Ambasamudram, below the waterfalls, Thilakam of Manimuthar Commercial Bank has a hard day before her.
 
 > 1 C: "Case: Manimuthar Commercial Bank, Ambasamudram · Thilakam"
 
@@ -264,7 +264,7 @@ N060 · She tells the bank who he is.
 
 > 1 C: "Disclose"
 
-N061 · Ganga has heard remarks from her chief for weeks. Her office has fourteen people. Where can she go?
+N061 · Ganga has heard remarks from her manager for weeks. Her office has fourteen people. Where can she go?
 
 > 1 C: "Q2. Remarks for weeks, 14 employees → go to?" · H: 6 s
 
@@ -290,11 +290,11 @@ N066 · The price for a stranger, and the vote of the Board.
 
 ## Five questions, the way they come in the paper
 
-N067 · Five from the paper. One. What does one do first in a conflict of interest?
+N067 · Five from the paper. One. What do you do first in a conflict of interest?
 
 > 1 C: "1. Conflict of interest: first step?" · H: 4 s
 
-N068 · One discloses it.
+N068 · You disclose it.
 
 > 1 C: "Disclosure"
 

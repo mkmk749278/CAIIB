@@ -18,7 +18,7 @@ N002 · Our manager Gowri looks at it from both sides. Our sign is on it. Our co
 
 > 1 C: "Homework: a false message with the bank's sign → what kind of attack is that?"
 
-N003 · It has a name, and the name depends only on one thing: by which way does it come?
+N003 · It has a name, and the name depends only on one thing: how does it come?
 
 > 1 C: "Name of the attack ← the WAY it comes"
 
@@ -50,11 +50,11 @@ N009 · All of them fish. They throw out a hook, and wait. So the family is call
 
 > 1 C: "PHISHING: fishing for secrets"
 
-N010 · Phishing in the narrow sense comes by e-mail. The link in it leads to a page that looks like ours, down to the last leaf. There you type your password, and he has it.
+N010 · Phishing in the narrow sense comes by e-mail. The link in it leads to a page that looks exactly like ours. There you type your password, and he has it.
 
 > 1 C: "PHISHING: false E-MAIL + look-alike WEBSITE → password, PIN, OTP, CVV"
 
-N011 · But Puttamma has no e-mail. Hers came as an S-M-S. Then it is smishing. S-M-S and phishing, melted together. The paper has asked it more than twenty times.
+N011 · But Puttamma has no e-mail. Hers came as an S-M-S. Then it is smishing. S-M-S and phishing, joined into one word. The paper has asked it more than twenty times.
 
 > 1 C: "SMISHING = SMS + phishing (asked over 20 times)"
 
@@ -62,7 +62,7 @@ N012 · And if a friendly voice calls? Sir, your K-Y-C is not complete, please t
 
 > 1 C: "VISHING = VOICE call: "your KYC is pending""
 
-N013 · So listen for the way. E-mail, phishing. S-M-S, smishing. Voice, vishing.
+N013 · So look at how it comes. E-mail, phishing. S-M-S, smishing. Voice, vishing.
 
 > 1 C: "E-mail → PHISHING · SMS → SMISHING · voice → VISHING"
 
@@ -122,11 +122,11 @@ N026 · Old Venkoba, the retired postman, is waiting behind Puttamma. I am too c
 
 > 1 C: "More tricks"
 
-N027 · He wanted to sell his cycle on the internet. The buyer sent him a square, scan it, then you get the money.
+N027 · He wanted to sell his cycle on the internet. The buyer sent him a Q-R code. Scan it, he said, then you get the money.
 
 > 1 C: ""Scan the QR to receive""
 
-N028 · You know the rule. To receive, one never scans, and never types a PIN. A square is only for paying.
+N028 · You know the rule. To receive money, you never scan, and you never type a PIN. A Q-R code is only for paying.
 
 > 1 C: "QR and PIN: only to PAY, never to RECEIVE"
 
@@ -134,7 +134,7 @@ N029 · Another one said, I will help you, just put this small app on your phone
 
 > 1 C: "SCREEN-SHARING / remote-access app: the thief sees all"
 
-N030 · Then there is the one who does not touch your phone at all. He goes to the telephone company with false papers, and gets a second card with your number.
+N030 · Then there is the one who does not touch your phone at all. He goes to the telephone company with false papers, and gets a second SIM card with your number. This is a SIM swap.
 
 > 1 C: "SIM SWAP: a second SIM with your number"
 
@@ -150,7 +150,7 @@ N033 · Venkoba's nephew got an offer. Let some money go through your account, a
 
 > 1 C: ""Money through your account for a commission""
 
-N034 · It is stolen money. And he would be a money mule, an ass that carries the loot.
+N034 · It is stolen money. And he would be a money mule, like a mule that carries the load for a thief.
 
 > 1 C: "MONEY MULE: account used to move stolen money"
 
@@ -168,7 +168,7 @@ N037 · Puttamma has not pressed, thank God. But what if she had?
 
 > 1 C: "If it has happened"
 
-N038 · Call at once, the bank and one nine three zero. That is the number of the country for such cases. In older books it is one five five two six zero.
+N038 · Call at once, the bank and one nine three zero. That is the national helpline for cyber fraud. In older books it is one five five two six zero.
 
 > 1 C: "HELPLINE 1930 (old: 155260)"
 
@@ -202,7 +202,7 @@ N045 · He calls the bank and one nine three zero, at once.
 
 ## Namchi, Rangit Commercial Bank
 
-N046 · Up in the mountains the same hooks hang in the water. In Namchi, Dawa of Rangit Commercial Bank keeps a board with the best lies of the week.
+N046 · Now some practice. Up in the mountains the same hooks hang in the water. In Namchi, Dawa of Rangit Commercial Bank keeps a board with the best lies of the week.
 
 > 1 C: "Case: Rangit Commercial Bank, Namchi · Dawa"
 
@@ -298,7 +298,7 @@ N068 · The phone has no network any more.
 
 > 1 C: "No network"
 
-N069 · Venkoba makes a rule out of it, and he will put it up in the post office. If it is in a hurry, wait. If it asks for a code, say no. If it wants to help you, ask who sent it. And if you were silly all the same, call one nine three zero, before you are ashamed.
+N069 · Venkoba makes a rule out of it, and he will put it up in the post office. If it is in a hurry, wait. If it asks for a code, say no. If it wants to help you, ask who sent it. And if you made a mistake all the same, call one nine three zero, before you are ashamed.
 
 > 1 M: centre "C10: tricks on people" · "Social engineering: fear, hurry, authority" · "E-mail phishing · SMS smishing · voice vishing · one person spear · top people whaling · mishing, dolphing ✗" · "QR and PIN only to pay · screen sharing · SIM swap · juice jacking · money mule" · "1930, cybercrime.gov.in, BE(A)WARE" · "Bank never asks for PIN or OTP"
 

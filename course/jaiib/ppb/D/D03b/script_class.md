@@ -14,7 +14,7 @@ N001 · Nobody has turned on the fan, and nobody has noticed it. On Gowri's desk
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
 
-N002 · He is a security guard, and he is late with his loan. If we report it, his firm may dismiss him. If we do not report it, we lie to the credit bureau. You had to think how one decides that.
+N002 · He is a security guard, and he is late with his loan. If we report it, his firm may dismiss him. If we do not report it, we lie to the credit bureau. You had to think how to decide that.
 
 > 1 C: "Homework: two right things against each other → how do we decide?"
 
@@ -24,7 +24,7 @@ N003 · There is no trick that makes the pain go away. But there is a way to thi
 
 ## Is it a dilemma at all?
 
-N004 · First our manager Gowri asks something that many forget. Is it two right things against each other, or a right one against a wrong one? That comes first.
+N004 · First our manager Gowri asks something that many forget. Are two right things against each other, or is a right one against a wrong one? That comes first.
 
 > 1 C: "Right against right? Or right against wrong?"
 
@@ -40,7 +40,7 @@ N007 · Is that a dilemma? No. That is only a temptation. There one side is simp
 
 > 1 C: "TEMPTATION: right against WRONG (bribe, fraud)"
 
-N008 · In us it feels the same, both make us sweat. So the first question is always whether there is a wrong side.
+N008 · Inside us both feel the same, both make us sweat. So the first question is always whether there is a wrong side.
 
 > 1 C: "First question: is one side simply wrong?"
 
@@ -90,7 +90,7 @@ N019 · Sometimes it is not even within us. The group wants the deal, and I want
 
 > 1 C: "INDIVIDUAL ethics ↔ pressure of the GROUP"
 
-N020 · A chief says, forget that small mistake, the deal must be closed today. The young woman thinks that it is wrong. What stands against what?
+N020 · A manager says, forget that small mistake, the deal must be closed today. The young woman thinks that it is wrong. What stands against what?
 
 > 1 C: ""Ignore it, close the deal" · she thinks it is wrong → ?" · H: 7 s
 
@@ -108,11 +108,11 @@ N023 · Justice against mercy.
 
 ## Three pairs of glasses
 
-N024 · How does one decide now? One can look at the same thing through three pairs of glasses.
+N024 · How do we decide now? We can look at the same thing through three pairs of glasses.
 
 > 1 C: "THREE WAYS to think"
 
-N025 · Through the first one you count. What helps most people, and hurts the fewest? It looks at the end.
+N025 · Through the first one you count. What helps most people, and hurts the fewest? It looks at the end, the result.
 
 > 1 C: "1. ENDS-BASED (utilitarian): greatest good for the greatest number"
 
@@ -144,7 +144,7 @@ N032 · An action is right if it follows a valid rule, and wrong if it breaks it
 
 > 1 C: "Right = follows the rule → theory?" · H: 6 s
 
-N033 · The rule-based one, deontology.
+N033 · The rule-based one. Its name is deontology.
 
 > 1 C: "Deontological"
 
@@ -174,7 +174,7 @@ N039 · In five steps. See the problem, and collect the facts.
 
 > 1 C: "1. SEE the issue, collect FACTS"
 
-N040 · Then see who is hit by it, and what the law says.
+N040 · Then see who is affected by it, and what the law says.
 
 > 1 C: "2. Who is AFFECTED? LAW, policy?"
 
@@ -186,7 +186,7 @@ N042 · Decide, and test it.
 
 > 1 C: "4. DECIDE and TEST"
 
-N043 · Do it, and look later if it was good.
+N043 · Do it, and check later whether it was good.
 
 > 1 C: "5. ACT and REVIEW"
 
@@ -208,11 +208,11 @@ N047 · In some books there is a small compass for managers, with four words. Pu
 
 > 1 C: "4P COMPASS: PURPOSE · PRINCIPLE · PEOPLE · POWER"
 
-N048 · What do I want, what do I believe, whom does it hit, and what can I really do.
+N048 · What do I want, what do I believe, whom does it affect, and what can I really do.
 
 > 1 C: "Aim · values · affected people · what is in my power"
 
-N049 · The paper asks for one of them, people. That does not mean only our customers. It means everybody who is hit by it.
+N049 · The paper asks for one of them, people. That does not mean only our customers. It means everybody who is affected, all the stakeholders.
 
 > 1 C: "PEOPLE = ALL stakeholders: staff, customers, board, promoters, society"
 
@@ -220,7 +220,7 @@ N050 · So not only those who own the shares. In a good decision all others are 
 
 > 1 C: "Not only SHAREHOLDERS' profit"
 
-N051 · And if it has gone wrong all the same, and everybody shouts? A crisis has three times. Before, during, and after.
+N051 · And if it has gone wrong all the same, and everybody shouts? A crisis has three phases. Before, during, and after.
 
 > 1 C: "ETHICAL CRISIS: 1. PRE-CRISIS (prepare) · 2. CRISIS (tell the truth, act) · 3. POST-CRISIS (repair trust)"
 
@@ -250,7 +250,7 @@ N057 · And what would be right? To offer the card to those who need it, and tel
 
 > 1 C: "Ethical: sell to those who need it, disclose ALL charges"
 
-N058 · And another one. The chief says, give my best friend the loan, he does not fulfil the rules, but he is in need.
+N058 · And another one. The manager says, give my best friend the loan, he does not fulfil the rules, but he is in need.
 
 > 1 C: "Loan for the chief's friend, not eligible"
 
@@ -258,7 +258,7 @@ N059 · Here there really is something on both sides. Pity for the friend, and t
 
 > 1 C: "Compassion for the friend ↔ DUTY, policy"
 
-N060 · But one weighs them, and public trust, law and no harm weigh more than friendship.
+N060 · But we weigh them, and public trust, law and no harm weigh more than friendship.
 
 > 1 C: "PRIORITY: public trust, law, no harm > friendship, comfort"
 
@@ -272,11 +272,11 @@ N062 · Secrecy.
 
 ## Sattur, Vaippar Commercial Bank
 
-N063 · Now decide for somebody else. In Sattur, where they make matches, Muthu of Vaippar Commercial Bank is the youngest manager, and three things lie on the desk.
+N063 · Now some practice. Decide for somebody else. In Sattur, where they make matches, Muthu of Vaippar Commercial Bank is the youngest manager, and three things lie on the desk.
 
 > 1 C: "Case: Vaippar Commercial Bank, Sattur · Muthu"
 
-N064 · Thilaga has seen that her best friend makes mistakes in the cash book, and somebody asks her about it. Which of the four pairs?
+N064 · Thilaga has seen that her best friend makes mistakes in the cash book, and somebody asks her about it. Which of the four pairs is it?
 
 > 1 C: "Q1. Friend's mistakes, she is asked → which pair?" · H: 6 s
 

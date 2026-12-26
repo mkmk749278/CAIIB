@@ -70,7 +70,7 @@ N014 · So the clock. If she tells us within three working days, she loses nothi
 
 > 1 C: "Within 3 WORKING DAYS: ZERO liability"
 
-N015 · Working days of her branch, and the day on which the message came is not counted.
+N015 · These are the working days of her branch, and the day on which the message came is not counted.
 
 > 1 C: "Working days of the home branch, without the day of the message"
 
@@ -162,11 +162,11 @@ N036 · No. Within ten working days.
 
 ## Nobody stole anything
 
-N037 · At the next desk stands Murugesh, the bus driver. The machine has booked two thousand from his account, but no note came out. No thief, no fault, only a dead line.
+N037 · At the next desk stands Murugesh, the bus driver. The machine has debited two thousand from his account, but no note came out. No thief, no fault, only a dead line.
 
 > 1 C: "FAILED transaction: debited, but no cash"
 
-N038 · That is another rule. Here nobody asks who was to blame. It is only asked how long it takes.
+N038 · That is another rule, for failed transactions. Here nobody asks who was to blame. The only question is how long it takes.
 
 > 1 C: "TURNAROUND TIME (TAT) for failed transactions"
 
@@ -178,7 +178,7 @@ N040 · For a cash machine it must be back within T plus five.
 
 > 1 C: "ATM, micro ATM: T + 5"
 
-N041 · The same for the machine in a shop, and for a purchase on the internet.
+N041 · It is the same for the card machine in a shop, and for a purchase on the internet.
 
 > 1 C: "PoS, online card payment: T + 5"
 
@@ -220,7 +220,7 @@ N050 · The one to the brother in one day, the one to the chemist in five.
 
 ## Nagda, Chambal Commercial Bank
 
-N051 · The telephone rings in another branch. In Nagda, Mohit of Chambal Commercial Bank has three people on the line and a calendar on the wall.
+N051 · Now some practice. The telephone rings in another branch. In Nagda, Mohit of Chambal Commercial Bank has three people on the line and a calendar on the wall.
 
 > 1 C: "Case: Chambal Commercial Bank, Nagda · Mohit"
 
@@ -248,7 +248,7 @@ N057 · By the sixth of March.
 
 > 1 C: "T + 5"
 
-N058 · It came on the sixth. Mohit's boss wants to pay one hundred rupees all the same. Must he?
+N058 · It came on the sixth. Mohit's manager wants to pay one hundred rupees all the same. Must he?
 
 > 1 C: "Q4. Back on T + 5 → compensation?" · H: 5 s
 
@@ -316,7 +316,7 @@ N073 · One, and five.
 
 > 1 C: "T + 1 · T + 5"
 
-N074 · Shekharappa writes on the blackboard of the library what everybody in town should know. If you were careless, it is your loss, until you call. If a stranger did it, call within three days, and you lose nothing. If only a machine was silly, wait five days, and after that you get one hundred rupees a day. So the telephone is your best lock.
+N074 · Shekharappa writes on the blackboard of the library what everybody in town should know. If you were careless, it is your loss, until you call. If a stranger did it, call within three days, and you lose nothing. If only a machine failed, wait five days, and after that you get one hundred rupees a day. So the telephone is your best lock.
 
 > 1 M: centre "C05c: when money goes wrong" · "Bank's fault: zero · customer's fault: loss until reported · third party: time decides" · "3 working days zero · 4-7: basic 5,000, savings 10,000, others 25,000 · later Board policy" · "Refund in 10 working days · solved in 90 days" · "From 1 January 2027: 5 calendar days, 45 days" · "Failed: ATM, PoS, UPI to shop T + 5 · to a person, IMPS, card to card T + 1 · Rs 100 a day, by itself"
 

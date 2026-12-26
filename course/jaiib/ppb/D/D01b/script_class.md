@@ -14,7 +14,7 @@ N001 · There is a broom on Gowri's desk, tied with a red ribbon, and you may gu
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
 
-N002 · Shivamma brought it, because she got her two hundred rupees back. And she asked if it is written down somewhere how a banker must behave.
+N002 · Shivamma brought it, because she got her two hundred rupees back. And she asked whether it is written down somewhere how a banker must behave.
 
 > 1 C: "Homework: is it written down somewhere how a banker must behave?"
 
@@ -74,7 +74,7 @@ N015 · Thimmaiah asks what a broom has to do with business. A lot. Ethics in a 
 
 > 1 C: "BUSINESS ETHICS: moral principles applied to business decisions"
 
-N016 · Not only the great questions. How to set a price. How to tell bad news. Whom to give a job.
+N016 · Not only the great questions. How to set a price. How to tell bad news. To whom to give a job.
 
 > 1 C: "Policies · governance · daily decisions"
 
@@ -86,7 +86,7 @@ N018 · Six words stand on the inside of the thin book, and they should hold eve
 
 > 1 C: "PRINCIPLES: honesty · integrity · fairness"
 
-N019 · And three more. That one stands by what one did. That one shows what one does. And that one respects the law.
+N019 · And three more. Accountability, you stand by what you did. Transparency, you show what you do. And respect for the law.
 
 > 1 C: "ACCOUNTABILITY · TRANSPARENCY · respect for LAW"
 
@@ -146,7 +146,7 @@ N032 · In large banks there is an Ethics Committee, with directors and senior p
 
 > 1 C: "BANK ETHICS COMMITTEE: senior executives / directors"
 
-N033 · It writes the code and keeps it fresh. It listens to difficult cases. And it looks if people live by it.
+N033 · It writes the code and keeps it fresh. It listens to difficult cases. And it checks whether people live by it.
 
 > 1 C: "Frames and updates the CODE · reviews DILEMMAS and complaints · watches that it is kept"
 
@@ -154,11 +154,11 @@ N034 · But it does not take the place of the auditors. Those still come with th
 
 > 1 C: "Does NOT replace audit or compliance"
 
-N035 · How does one see that a house is honest? Not by the poster in the hall. By the chief, if he keeps to the rules himself.
+N035 · How do you see that a bank is honest? Not by the poster in the hall. By its leaders, if they keep to the rules themselves.
 
 > 1 C: "ETHICAL ORGANISATION: 1. leaders set the EXAMPLE"
 
-N036 · By a clear code. By fair praise, not only for sales. And by one more thing, that people may speak without fear.
+N036 · By a clear code. By fair rewards, not only for sales. And by one more thing, that people may speak without fear.
 
 > 1 C: "2. clear code · 3. fair rewards · 4. people can SPEAK UP"
 
@@ -180,7 +180,7 @@ N040 · It was not always so. Gowri knows it from her father, who was a stockbro
 
 > 1 C: "1980s: widespread CORRUPT practices in business"
 
-N041 · Then came the great scandals. And with them came the watchmen. In nineteen ninety-two the SEBI Act was made, to protect those who buy shares.
+N041 · Then came the great scandals. And after them came the regulators. In nineteen ninety-two the SEBI Act was made, to protect those who buy shares.
 
 > 1 C: "SEBI ACT, 1992: protects investors"
 
@@ -206,7 +206,7 @@ N046 · False.
 
 ## Nilambur, Chaliyar Commercial Bank
 
-N047 · Take the broom along, somebody may need it. In Nilambur, among teak trees, Beena of Chaliyar Commercial Bank has three letters on her desk this morning.
+N047 · Now some practice. Take the broom along, somebody may need it. In Nilambur, among teak trees, Beena of Chaliyar Commercial Bank has three letters on her desk this morning.
 
 > 1 C: "Case: Chaliyar Commercial Bank, Nilambur · Beena"
 
@@ -234,7 +234,7 @@ N053 · Write it again, with the fee on the poster.
 
 > 1 C: "Clear and factual"
 
-N054 · And a rich customer wants to jump the queue, he has always done so. The chief himself lets him. What does the staff learn from it?
+N054 · And a rich customer wants to jump the queue, he has always done so. The manager himself lets him. What does the staff learn from it?
 
 > 1 C: "Q4. The chief breaks the rule → what happens?" · H: 6 s
 
@@ -290,15 +290,15 @@ N066 · The ribbon is off, and three things. One. The two codes, what does each 
 
 > 1 C: "Memory 1: two codes?" · H: 7 s
 
-N067 · The code of ethics gives the direction, the code of conduct gives the rules. Second. By which two signs do you recognise an honest house?
+N067 · The code of ethics gives the direction, the code of conduct gives the rules. Second. By which two signs do you recognise an honest bank?
 
 > 1 C: "Memory 2: ethical organisation, two signs?" · H: 7 s
 
-N068 · By leaders who keep to the rules, and by people who may speak without fear. And the last. What does one do with a brochure that hides the danger?
+N068 · By leaders who keep to the rules, and by people who may speak without fear. And the last. What do you do with a brochure that hides the danger?
 
 > 1 C: "Memory 3: misleading brochure?" · H: 5 s
 
-N069 · One writes it again, clear and balanced.
+N069 · You write it again, clear and balanced.
 
 > 1 C: "Revise"
 
