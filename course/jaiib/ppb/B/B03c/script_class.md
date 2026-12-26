@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Her car is longer than our parking place. Mrs D'Souza looks after the money of a steel mill, and today she has come to Kadamba Bank in Hosapete with two folders and a very quiet voice.
+N001 · Her car is longer than our parking space. Mrs D'Souza looks after the money of a steel mill, and today she has come to Kadamba Bank in Hosapete with two folders and a very quiet voice.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -36,7 +36,7 @@ N006 · It said how much stock each trade may hold. It asked for regular reports
 
 > 1 C: "Norms for stock and receivables · reporting · 3 METHODS OF LENDING"
 
-N007 · What comes out at the end has a long name. Maximum permissible bank finance. We say M-P-B-F. It is the ceiling, and not a gift.
+N007 · What comes out at the end has a long name. Maximum permissible bank finance. We say M-P-B-F. It is only a ceiling. She has no right to all of it.
 
 > 1 C: "MAXIMUM PERMISSIBLE BANK FINANCE (MPBF)"
 
@@ -44,11 +44,11 @@ N008 · We take easy figures first, not hers. A firm has current assets of one h
 
 > 1 C: "TOTAL CURRENT ASSETS (TCA) 100 · OTHER CURRENT LIABILITIES (OCL) 20"
 
-N009 · So eighty is still open. Somebody must pay for it. This is the working capital gap.
+N009 · So eighty is still open, and somebody must finance it. This is the working capital gap.
 
 > 1 C: "WORKING CAPITAL GAP (WCG) = TCA − OCL = 80"
 
-N010 · Be careful with the twenty. It is what she owes to others, but not to the bank. The bank's money is what we are looking for.
+N010 · Be careful with the twenty. These are the other current liabilities, what the firm owes to others, but not to the bank. The bank's money is what we are looking for.
 
 > 1 C: "OCL = current liabilities WITHOUT bank borrowings"
 
@@ -66,7 +66,7 @@ N013 · The gap is sixty, and the net working capital twenty.
 
 ## The first way
 
-N014 · Back to our eighty. The first method is friendly. She fills a quarter of the gap with long money, and we may fill the rest.
+N014 · Back to our eighty. The first method is friendly. She fills a quarter of the gap with her own long-term funds, and we may fill the rest.
 
 > 1 C: "METHOD I: borrower 25 % of the GAP · bank 75 % of the GAP"
 
@@ -86,7 +86,7 @@ N018 · One and a quarter. In this method it depends on the figures. The books s
 
 > 1 C: "= 1.25 · minimum in Method I: about 1.17"
 
-N019 · Try one alone. Current assets one lakh. Others are owed seventy-five thousand. How much may the bank give by the first way?
+N019 · Try one on your own. Current assets one lakh. Others are owed seventy-five thousand. How much may the bank give by the first way?
 
 > 1 C: "TCA 1,00,000 · OCL 75,000 → gap? × 75 % → MPBF?" · H: 18 s
 
@@ -134,11 +134,11 @@ N029 · Fifteen by the first, and thirteen by the second. The gap is twenty. Thr
 
 ## The third way
 
-N030 · The third is the hardest of all, and hardly any bank ever used it. It says, some stock never leaves the store. Without it the mill cannot run for one day.
+N030 · The third method is the strictest of all, and hardly any bank ever used it. It says, some stock never leaves the store. Without it the mill cannot run for one day.
 
 > 1 C: "METHOD III: CORE CURRENT ASSETS (always needed)"
 
-N031 · That core is really as fixed as a machine. So she pays all of it herself. And of the rest again a quarter.
+N031 · These are the core current assets, and they are really as fixed as a machine. So she pays all of it herself. And of the rest again a quarter.
 
 > 1 C: "Borrower: 100 % of CORE + 25 % of the REST"
 
@@ -172,7 +172,7 @@ N038 · A small firm with a limit up to five crore: the sales. A business with a
 
 > 1 C: "MSE up to Rs 5 crore: TURNOVER · seasonal: CASH BUDGET"
 
-N039 · Bigger, and busy all year: Tandon, mostly the second way. And if you want to see where the money sleeps, you count the days.
+N039 · Bigger, and busy all year: Tandon, mostly the second way. And if you want to see where the money gets stuck, you count the days. That was the operating cycle.
 
 > 1 C: "Larger, steady: TANDON (Method II) · operating cycle: days × daily cost"
 
@@ -182,7 +182,7 @@ N040 · Whatever comes out, it is only the ceiling. How much she can draw this m
 
 ## Chiplun, Vashishti Commercial Bank
 
-N041 · We cross the mountains to Chiplun, where it rains sideways. Aditi has a towel on her desk at Vashishti Commercial Bank.
+N041 · Now some practice. We cross the hills to Chiplun, where it rains sideways. Aditi has a towel on her desk at Vashishti Commercial Bank.
 
 > 1 C: "Case: Vashishti Commercial Bank, Chiplun · Aditi"
 
@@ -202,11 +202,11 @@ N045 · Forty. The gap is sixty, less a quarter of eighty.
 
 > 1 C: "60 − 20 = Rs 40 lakh"
 
-N046 · Rahim Castings has two hundred lakh, and fifty owed to others. The second method again. Take your time. How much can the bank give?
+N046 · Rahim Castings has two hundred lakh, and fifty owed to others. The second method again. How much can the bank give?
 
 > 1 C: "Q3. TCA 200 · OCL 50 → Method II?" · H: 16 s
 
-N047 · One hundred lakh. The gap is one hundred and fifty, and fifty come off.
+N047 · One hundred lakh. The gap is one hundred and fifty, and a quarter of two hundred, fifty, comes off.
 
 > 1 C: "150 − 50 = Rs 100 lakh"
 
@@ -282,7 +282,7 @@ N064 · The cash budget, and the sales.
 
 > 1 C: "Cash budget · turnover"
 
-N065 · Mrs D'Souza writes it on the back of her ticket. What others do not lend me is the gap. First way: I bring a quarter of the gap. Second way: a quarter of everything, and my ratio is one point three three. Third way: I pay the core myself. And I still have to send you my stock list.
+N065 · Mrs D'Souza writes it on the back of her ticket. What my suppliers do not finance is the gap. First way: I bring a quarter of the gap. Second way: a quarter of everything, and my ratio is one point three three. Third way: I pay the core myself. And I still have to send you my stock list.
 
 > 1 M: centre "B03c: a limit for a giant" · "Tandon, July 1974, report Aug 1975 · MPBF = the ceiling" · "Gap = TCA − OCL (no bank money in OCL) · NWC takes off all" · "Method I: 75 % of gap · TCA 100, OCL 20 → 60" · "Method II: 75 % of TCA − OCL → 55 · current ratio 1.33" · "Method III: core + 25 % of rest → 25 (core 40)" · "Turnover: MSE to 5 crore · cash budget: season · Tandon: large"
 

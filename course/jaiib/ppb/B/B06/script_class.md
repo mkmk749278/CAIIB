@@ -48,7 +48,7 @@ N009 · The saw is primary. The deposit is collateral.
 
 > 1 C: "Saw: primary · deposit: collateral"
 
-N010 · The second pair. Either you can touch it, or it is only a promise.
+N010 · The second pair. Is it something that you can touch, or only a promise?
 
 > 1 C: "Pair 2: thing or promise?"
 
@@ -98,7 +98,7 @@ N021 · A gold coin, or a painting by an unknown cousin, each worth one lakh, th
 
 > 1 C: "Gold coin or cousin's painting?" · H: 5 s
 
-N022 · The coin. Anybody can tell you its price, and you sell it in an hour.
+N022 · The coin. Anybody can tell you its price, and you can sell it in an hour.
 
 > 1 C: "Gold: easy to value and to sell"
 
@@ -150,7 +150,7 @@ N033 · If the goods are with us, under our lock, it is a pledge. That is how a 
 
 > 1 C: "Goods with the BANK → PLEDGE"
 
-N034 · If they stay with her, because she needs them to work, it is called hypothecation. A long word. It only means: she has it, and we have a right in it.
+N034 · If they stay with her, because she needs them to work, it is called hypothecation. A long word. It only means that she keeps it, and we have a right in it.
 
 > 1 C: "Goods stay with the BORROWER → HYPOTHECATION"
 
@@ -202,7 +202,7 @@ N045 · So the clerk looks at three things: the sum, the clause, and the date on
 
 ## Radhanagari, Bhogavati Commercial Bank
 
-N046 · We go to the rain forest at Radhanagari. Sampada from Bhogavati Commercial Bank has an umbrella for each of us.
+N046 · Now some practice. We go to the rain forest at Radhanagari. Sampada from Bhogavati Commercial Bank has an umbrella for each of us.
 
 > 1 C: "Case: Bhogavati Commercial Bank, Radhanagari · Sampada"
 
@@ -214,7 +214,7 @@ N048 · She asks for the encumbrance certificate.
 
 > 1 C: "Encumbrance certificate, Sub-Registrar"
 
-N049 · Noorjahan has a loan of thirty lakh. The security is her brother's promise, and nothing else. Is this loan secured for RBI?
+N049 · Noorjahan has a loan of thirty lakh. The security is her brother's promise, and nothing else. Would RBI call this loan secured?
 
 > 1 C: "Q2. Only a guarantee → secured?" · H: 6 s
 
@@ -282,11 +282,11 @@ N064 · Primary.
 
 ## From memory
 
-N065 · Mrs Hegde has gone home to unlock her door. Three things from you, without notes. One. What four things make a security good?
+N065 · Mrs Hegde has gone home to unlock her door. Three things from you, without notes. One. Which four things make a security good?
 
 > 1 C: "Memory 1: good security, four points?" · H: 12 s
 
-N066 · A clear title, an easy value, a stable value, and easy to sell. Second. From which value of a property do we need two reports?
+N066 · A clear title, a value that is easy to find, a value that stays, and it is easy to sell. Second. From which value of a property do we need two reports?
 
 > 1 C: "Title · valuation · stability · saleability · Memory 2: two reports from?" · H: 5 s
 

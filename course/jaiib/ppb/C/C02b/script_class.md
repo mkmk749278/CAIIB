@@ -18,7 +18,7 @@ N002 · You had to think of other shapes. In our branch every cable runs to one 
 
 > 1 C: "Homework: other shapes → which one is best for a bank?"
 
-N003 · One can, in five ways. And because each child is a computer today, we shall see at once what is good and what is bad.
+N003 · Yes, in five ways. And because each child is a computer today, we shall see at once what is good and what is bad.
 
 > 1 C: "5 shapes, children = computers"
 
@@ -28,7 +28,7 @@ N004 · The shape of a network is called its topology.
 
 ## The star
 
-N005 · Keerthana puts the smallest girl into the middle. Seven children stand around her, and each one holds his own string to her. If a child wants to tell something, it tells her, and she passes it on.
+N005 · Keerthana puts the smallest girl into the middle. Seven children stand around her, and each one holds his own string to her. If a child wants to say something, he tells her, and she passes it on.
 
 > 1 C: "STAR: each computer has its OWN link to ONE CENTRAL switch or hub"
 
@@ -92,7 +92,7 @@ N019 · Now they make a circle. Each one gives his right hand to one neighbour, 
 
 > 1 C: "RING: each computer is linked to exactly TWO neighbours, a closed loop"
 
-N020 · Who may speak? Keerthana gives them a red ball. Only the one who has the ball may speak. Then he passes it to the right. So nobody shouts into the other.
+N020 · Who may speak? Keerthana gives them a red ball. Only the one who has the ball may speak. Then he passes it to the right. So no two of them speak at once.
 
 > 1 C: "TOKEN PASSING: only the holder of the token may send → no collisions"
 
@@ -126,11 +126,11 @@ N027 · It is a mesh. The children pull at the strings, and Keerthana cuts one. 
 
 > 1 C: "Many paths → HIGHEST FAULT TOLERANCE"
 
-N028 · So why does not everybody take it? Look at the ball of string. It is empty.
+N028 · So why does not everybody use it? Look at the ball of string. It is empty.
 
 > 1 C: "HIGHEST COST, most cable, hard to install"
 
-N029 · One takes it where nothing may ever fail. Between the great data centres.
+N029 · We use it where nothing may ever fail. Between the great data centres.
 
 > 1 C: "Use: backbone between data centres"
 
@@ -138,7 +138,7 @@ N030 · And the last one is simple. The head teacher tells it to two teachers, a
 
 > 1 C: "TREE: a root, branches, and sub-branches · several STARS on one backbone"
 
-N031 · It is good for a house with many departments. You add a branch when you need one.
+N031 · It is good for a house with many departments. You add a branch to the tree when you need one.
 
 > 1 C: "Good for many departments, easy to extend · root fails → branches cut off"
 
@@ -150,7 +150,7 @@ N033 · Yes. They go around it.
 
 > 1 C: "Another path"
 
-N034 · A bank wants the least cable. Another one wants that nothing can ever stop it. Which two shapes do they take?
+N034 · A bank wants the least cable. Another one wants that nothing can ever stop it. Which shape does each one take?
 
 > 1 C: "Least cable · never stops → shapes?" · H: 8 s
 
@@ -186,7 +186,7 @@ N041 · Logical.
 
 ## The rules of talking
 
-N042 · The shape alone is not enough. The children must also agree how one speaks. Such an agreement between computers is a protocol.
+N042 · The shape alone is not enough. The children must also agree how to speak. Such an agreement between computers is a protocol.
 
 > 1 C: "PROTOCOL = agreed rules of communication"
 
@@ -232,7 +232,7 @@ N052 · T-C-P.
 
 ## Ashti, Lendi Commercial Bank
 
-N053 · Give the string back to the children. In Ashti, Namrata opens a new branch of Lendi Commercial Bank, and she has a plan of the rooms before her.
+N053 · Now some practice. Give the string back to the children. In Ashti, Namrata opens a new branch of Lendi Commercial Bank, and she has a plan of the rooms before her.
 
 > 1 C: "Case: Lendi Commercial Bank, Ashti · Namrata"
 
@@ -320,7 +320,7 @@ N073 · Star, bus, ring, mesh, tree. Second. What is the weak point of the star?
 
 > 1 C: "Memory 2: star, weak point?" · H: 5 s
 
-N074 · The box in the middle. And the last. What is the price of the mesh?
+N074 · The box in the middle. And the last. What is the disadvantage of the mesh?
 
 > 1 C: "Memory 3: mesh, drawback?" · H: 5 s
 

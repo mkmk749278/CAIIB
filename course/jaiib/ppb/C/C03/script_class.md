@@ -24,7 +24,7 @@ N003 · Look up. On the roof there is a white dish, and it looks at the sky.
 
 ## Two families
 
-N004 · There are only two families of ways for a signal. In the first it is led along something that you can touch. A wire, a glass thread. Those are guided media. Medium only means the way on which a signal travels.
+N004 · There are only two families of transmission media, two ways for a signal to travel. In the first it is led along something that you can touch. A wire, a glass thread. Those are guided media. Medium only means the way on which a signal travels.
 
 > 1 C: "GUIDED media: twisted pair, coaxial cable, optical fibre"
 
@@ -50,15 +50,15 @@ N009 · It is the most common one in a LAN, because it is cheap.
 
 > 1 C: "Most common in a LAN"
 
-N010 · There are two kinds of it. The naked one is called unshielded, U-T-P. The other one wears a coat of metal foil, and is called shielded, S-T-P.
+N010 · There are two kinds of it. The plain one is called unshielded, U-T-P. The other one wears a coat of metal foil, and is called shielded, S-T-P.
 
 > 1 C: "UTP = unshielded · STP = shielded twisted pair"
 
-N011 · Why does it need a coat? Copper listens to everything. If a motor or a power line is close to it, it takes up their noise, and the message is spoiled.
+N011 · Why does it need a coat? Copper picks up everything around it. If a motor or a power line is close to it, it takes up their noise, and the message is spoiled.
 
 > 1 C: "ELECTROMAGNETIC INTERFERENCE (EMI): noise from motors and power lines"
 
-N012 · This noise is called electromagnetic interference. The naked wire suffers most.
+N012 · This noise is called electromagnetic interference, E-M-I. The plain wire suffers most.
 
 > 1 C: "UTP: suffers MOST from EMI"
 
@@ -74,7 +74,7 @@ N015 · A tiny lamp at one end blinks, a million times faster than you can think
 
 > 1 C: "Light from an LED or a laser"
 
-N016 · And what does the motor do to it? Nothing. Light does not listen to motors. It is immune.
+N016 · And what does the motor do to it? Nothing. A motor cannot disturb light. It is immune.
 
 > 1 C: "IMMUNE to electromagnetic interference"
 
@@ -86,7 +86,7 @@ N018 · In the paper somebody says, optical fibre is disturbed by electromagneti
 
 > 1 C: ""Fibre is affected by EMI" ✗"
 
-N019 · The cable to the server runs beside the lift motor, and the data has faults. Which cable should they pull: naked twisted pair, coaxial, or optical fibre?
+N019 · The cable to the server runs beside the lift motor, and the data has faults. Which cable should they pull: unshielded twisted pair, coaxial, or optical fibre?
 
 > 1 C: "Beside a motor → UTP · coaxial · fibre?" · H: 6 s
 
@@ -136,7 +136,7 @@ N030 · In a wide area network, if radio is used at all, it is mostly microwave.
 
 > 1 C: "Radio signals in a WAN → MICROWAVE"
 
-N031 · The weather is its enemy. When a storm comes, Hemlatha drinks tea. And because everybody could listen, the data goes in secret writing.
+N031 · The weather is its enemy. When a storm comes, Hemlatha drinks tea. And because everybody could listen, the data is encrypted, sent in secret writing.
 
 > 1 C: "Weak in bad weather · must be ENCRYPTED"
 
@@ -222,7 +222,7 @@ N050 · The message switch.
 
 ## Sengaon, Kayadhu Commercial Bank
 
-N051 · On the other side of the country there are hills as well. In Sengaon, Bhimrao of Kayadhu Commercial Bank has a new branch, and the wrong cables.
+N051 · Now some practice. On the other side of the country there are hills as well. In Sengaon, Bhimrao of Kayadhu Commercial Bank has a new branch, and the wrong cables.
 
 > 1 C: "Case: Kayadhu Commercial Bank, Sengaon · Bhimrao"
 

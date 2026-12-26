@@ -24,7 +24,7 @@ N003 · Yes, we can, if it is the right kind of paper. Then this sheet is as goo
 
 ## A paper that is the goods
 
-N004 · Some papers only say, somebody sent something. Others are stronger. Whoever holds them can go there and take the goods. The law calls these documents of title to goods.
+N004 · Some papers only say, somebody sent something. Others are stronger. Whoever holds them can go there and take the goods. The Sale of Goods Act calls these documents of title to goods.
 
 > 1 C: "DOCUMENT OF TITLE TO GOODS (Sale of Goods Act, 1930, s. 2(4))"
 
@@ -52,7 +52,7 @@ N010 · A ship's bill of lading, a post parcel slip, a railway receipt. Which on
 
 > 1 C: "Bill of lading · post parcel slip · railway receipt → which is NOT one?" · H: 7 s
 
-N011 · The slip from the post.
+N011 · The parcel slip from the post office.
 
 > 1 C: "Post parcel receipt"
 
@@ -60,7 +60,7 @@ N012 · Now the clever part. If Sharanappa gives us such a paper, we hold the ba
 
 > 1 C: "Pledge of the paper = CONSTRUCTIVE POSSESSION of the goods"
 
-N013 · And because we hold them, which kind of charge is it? You had two words for goods in the last class.
+N013 · And because we hold them, which kind of charge is it? In the last class you had two words for a right in goods.
 
 > 1 C: "Bank holds the goods through the paper → which charge?" · H: 5 s
 
@@ -72,7 +72,7 @@ N015 · If a railway receipt is endorsed to us for a loan, then we are the pledg
 
 > 1 C: "Railway receipt endorsed to the bank against a loan → bank = PLEDGEE"
 
-N016 · But sometimes a customer only asks us to fetch his goods, without any loan. Then we are his helper, his agent.
+N016 · But sometimes a customer only asks us to fetch his goods, without any loan. Then we are only his agent.
 
 > 1 C: "Without a loan, only taking delivery → bank = AGENT"
 
@@ -166,7 +166,7 @@ N037 · Three ways lead from book debts to money. A cash credit on them. A facto
 
 > 1 C: "Finance book debts by: CASH CREDIT / OVERDRAFT · FACTORING · FORFAITING"
 
-N038 · But not every debt is good. The old ones, over ninety days, we leave out. Those in quarrel too, and those of her own family's firms.
+N038 · But not every debt is good. The old ones, over ninety days, we leave out. The disputed ones too, and those of her own family's firms.
 
 > 1 C: "Left out: over 90 DAYS · disputed · from group or family firms"
 
@@ -176,7 +176,7 @@ N039 · Her best customer is the education department. It always pays, but it ta
 
 > 1 C: "SUPPLY BILL: invoice on a GOVERNMENT department, public company or large firm, for goods supplied"
 
-N040 · Is this a bill of exchange, one that you can sell at once? No. The department has not signed that it will pay on a day. It is only her claim.
+N040 · Is this a bill of exchange, one that you can sell at once? No. The department has not signed that it will pay on a day. By law it is only an actionable claim, like a book debt.
 
 > 1 C: "NOT a negotiable instrument · an actionable claim"
 
@@ -202,7 +202,7 @@ N045 · Three lakh seventy-five thousand.
 
 ## Vita, Yerla Commercial Bank
 
-N046 · On to Vita, where the looms never stop. Rutuja has the desk for traders at Yerla Commercial Bank.
+N046 · Now some practice. On to Vita, where the looms never stop. Rutuja has the desk for traders at Yerla Commercial Bank.
 
 > 1 C: "Case: Yerla Commercial Bank, Vita · Rutuja"
 

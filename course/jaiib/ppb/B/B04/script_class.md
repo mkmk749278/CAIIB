@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Somebody has told him. Rudresh the baker knows now that the steel mill pays eight and a half per cent at Kadamba Bank, and he pays ten. He is standing in Hosapete's quietest office, and it is not quiet any more.
+N001 · Somebody has told him. Rudresh the baker now knows that the steel mill pays eight and a half per cent at Kadamba Bank, and he pays ten. He is standing in Hosapete's quietest office, and it is not quiet any more.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -28,11 +28,11 @@ N004 · The first part is the benchmark. It is the same for all who have that ki
 
 > 1 C: "BENCHMARK: same for all · SPREAD: added on top"
 
-N005 · In the spread there are our work and our profit. And there is the risk that he does not pay.
+N005 · The spread covers our work and our profit. And it covers the risk that he does not pay, the credit risk premium.
 
 > 1 C: "SPREAD = operating / business mark-up + CREDIT RISK PREMIUM"
 
-N006 · The mill has the best credit rating in the country. The bakery is good, but one broken oven can hurt it. So on the same day the mill pays less on top. That is not a favour, it is the risk.
+N006 · The mill has the best credit rating in the country. The bakery is good, but one broken oven can hurt it. So on the same day the mill pays less on top. That is not a favour. It is the price of the risk.
 
 > 1 C: "Better credit rating → smaller risk premium"
 
@@ -54,7 +54,7 @@ N010 · Eight thousand rupees.
 
 ## Four benchmarks, one after the other
 
-N011 · The exam likes the history here, so let us walk through it quickly. In two thousand three there was the B-P-L-R, the prime lending rate. Each bank made its own, and nobody could see how.
+N011 · The exam likes the history here, so let us walk through it quickly. In two thousand and three there was the B-P-L-R, the Benchmark Prime Lending Rate. Each bank made its own, and nobody could see how.
 
 > 1 C: "2003: BENCHMARK PRIME LENDING RATE (BPLR): not transparent"
 
@@ -74,7 +74,7 @@ N015 · Below the old one banks did lend, below the new one they could not.
 
 > 1 C: "Below BPLR: common · below base rate: not allowed"
 
-N016 · In April twenty sixteen the next one came. M-C-L-R. The long name says what it is: what one more rupee costs the bank today.
+N016 · In April twenty sixteen the next one came. M-C-L-R, the Marginal Cost of Funds based Lending Rate. The long name says what it is: what one more rupee costs the bank today.
 
 > 1 C: "1 April 2016: MCLR = MARGINAL COST OF FUNDS BASED LENDING RATE"
 
@@ -92,15 +92,15 @@ N019 · Four things go into it. The first is the big one, what new money costs u
 
 > 1 C: "1. MARGINAL COST OF FUNDS"
 
-N020 · The second is odd. Of every hundred rupees that we collect, some must lie at RBI, and RBI pays us nothing for them. That hurts, and it is counted.
+N020 · The second is odd. Of every hundred rupees that we collect, some must lie at RBI, and RBI pays us nothing for them. That loss is counted too. It is called the negative carry on the cash reserve.
 
 > 1 C: "2. NEGATIVE CARRY ON CRR = CRR × marginal cost ÷ (1 − CRR)"
 
-N021 · The third is our work, the salaries, the light.
+N021 · The third is our operating costs, the salaries and the electricity.
 
 > 1 C: "3. OPERATING COSTS"
 
-N022 · And the fourth. If you take the money for a longer time, it costs more.
+N022 · And the fourth is about time. If you take the money for longer, it costs more.
 
 > 1 C: "4. TENOR PREMIUM"
 
@@ -112,7 +112,7 @@ N024 · The tenor premium.
 
 > 1 C: "TENOR PREMIUM"
 
-N025 · Because of it, a bank has not one such rate, but five. For one night, for one month, for three, for six, and for one year. It must publish them each month.
+N025 · Because of it, a bank has not one M-C-L-R, but five. For one night, for one month, for three, for six, and for one year. It must publish them each month.
 
 > 1 C: "Published MONTHLY for 5 tenors: overnight · 1 month · 3 months · 6 months · 1 year"
 
@@ -130,7 +130,7 @@ N028 · And the customer's rate changes on fixed days, at least once a year.
 
 ## A price from outside
 
-N029 · Now Rudresh's own loan. He is small, and his rate floats. For him the bank may not take its own rate. It must take one that everybody can read in the newspaper.
+N029 · Now Rudresh's own loan. He is small, and his rate floats. For him the bank may not take its own rate. It must take one from outside, that everybody can read in the newspaper. This is the external benchmark.
 
 > 1 C: "FLOATING loans to RETAIL and MSME: EXTERNAL BENCHMARK compulsory"
 
@@ -138,7 +138,7 @@ N030 · Mostly that is the repo rate, the rate at which RBI lends to the banks.
 
 > 1 C: "RBI REPO RATE"
 
-N031 · Allowed is also what the government pays on its bills for three months or six months. Or another market rate that the house for benchmarks publishes.
+N031 · Allowed is also what the government pays on its bills for three months or six months. Or another market rate published by F-B-I-L, the company that publishes India's benchmark rates.
 
 > 1 C: "or 3-MONTH / 6-MONTH TREASURY BILL yield · or another FBIL benchmark"
 
@@ -202,7 +202,7 @@ N045 · None.
 
 ## Rahuri, Mula Commercial Bank
 
-N046 · We visit Rahuri, a sugar town, where it smells sweet from November on. Revati at Mula Commercial Bank has a poster of the repo rate over her desk.
+N046 · Now some practice. We visit Rahuri, a sugar town, where it smells sweet from November on. Revati at Mula Commercial Bank has a poster of the repo rate over her desk.
 
 > 1 C: "Case: Mula Commercial Bank, Rahuri · Revati"
 
@@ -240,7 +240,7 @@ N054 · No. It stays alone.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper. One. How many parts has the M-C-L-R?
+N055 · Five from the paper. One. How many components does the M-C-L-R have?
 
 > 1 C: "1. MCLR: components?" · H: 4 s
 
@@ -282,7 +282,7 @@ N064 · C.
 
 ## From memory
 
-N065 · It has become quiet again in that office. Four from memory. One. Put them in order: base rate, external benchmark, prime rate, M-C-L-R. Which came first, and which last?
+N065 · It is quiet again in that office. Four from memory. One. Put them in order: base rate, external benchmark, prime rate, M-C-L-R. Which came first, and which last?
 
 > 1 C: "Memory 1: order in time?" · H: 9 s
 
@@ -294,11 +294,11 @@ N067 · One night, one month, three, six, and one year. Third. Which loans need 
 
 > 1 C: "O/N · 1 · 3 · 6 · 12 months · Memory 3: exempt loan?" · H: 6 s
 
-N068 · On your own deposit, or for the staff. And the last. Which two things are in the spread?
+N068 · On your own deposit, or for the staff. And the last. Which two things does the spread cover?
 
 > 1 C: "Own deposit · staff · Memory 4: spread contains?" · H: 7 s
 
-N069 · What the bank wants for its work, and the risk of the customer.
+N069 · The bank's own work and profit, and the customer's risk.
 
 > 1 C: "Business mark-up + credit risk premium"
 

@@ -14,11 +14,11 @@ N001 · Two people are waiting at our manager Gowri's door in Kadamba Bank, Hosa
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Your question was if our work ends with the signature. It does not. A loan is like a child. The birth is one day, and then come the years.
+N002 · Your question was whether our work ends with the signature. It does not. A loan is like a child. The birth is one day, and then come the years.
 
 > 1 C: "Homework: after the signature the work BEGINS"
 
-N003 · We begin with her who gets it, and we end with him who has finished. In between is everything that a bank has to watch.
+N003 · We begin with the one who gets the loan, and we end with the one who has finished. In between lies everything that a bank has to watch.
 
 > 1 C: "Rohini: new loan · Veeranna: fully repaid"
 
@@ -78,7 +78,7 @@ N016 · No. We pay you, and we want your bill.
 
 ## Every month
 
-N017 · She also has a cash credit, and each month we count her drawing power. We did that with the baker. Now a little harder, because her bills have a margin of their own.
+N017 · She also has a cash credit, and each month we count her drawing power. We did that with the baker. Now it is a little harder, because her bills have a margin of their own.
 
 > 1 C: "DRAWING POWER: separate margins for stock and debtors"
 
@@ -102,7 +102,7 @@ N022 · And not every bill counts. One that is older than ninety days does not, 
 
 > 1 C: "NOT counted: debts over 90 DAYS · disputed · from associate concerns"
 
-N023 · We also look at how alive the account is. Her limit is fifty lakh in this year, and five crore went through the account. How many times did the money turn?
+N023 · We also look at how alive the account is. Her limit is fifty lakh in this year, and five crore went through the account. How many times did the money turn over?
 
 > 1 C: "Turnover Rs 5 crore ÷ limit Rs 50 lakh → times?" · H: 9 s
 
@@ -116,11 +116,11 @@ N025 · Once a year the limit comes up for a new look. If we forget it, we have 
 
 > 1 C: "Review / renewal: within 3 MONTHS of the due date"
 
-N026 · And there is somebody in the bank who checks old loans, but never gave one himself. He asks, was it done as the letter of sanction says, and do we see a crack somewhere?
+N026 · And there is somebody in the bank who checks old loans, but never gave one himself. He asks, was it done as the letter of sanction says, and do we see a crack somewhere? This is the loan review.
 
 > 1 C: "LOAN REVIEW MECHANISM (LRM): independent check after sanction · compliance, documents, early warning"
 
-N027 · The big loans RBI wants to see as well. From five crore on, counted over loans and guarantees, we send the borrower's name to its register every month.
+N027 · RBI wants to see the big loans as well. From five crore on, counted over loans and guarantees, we send the borrower's name every month to its register for large credits. The register is called CRILC.
 
 > 1 C: "CRILC (Central Repository of Information on Large Credits): exposure Rs 5 CRORE +, MONTHLY"
 
@@ -190,7 +190,7 @@ N042 · Gowri takes them out of the safe with the dent. He reads his father's na
 
 ## Sakri, Panzara Commercial Bank
 
-N043 · We are in Sakri today, where the peanuts come from. Mayuri has just taken over the loans at Panzara Commercial Bank.
+N043 · Now some practice, in Sakri, where the peanuts come from. Mayuri has just taken over the loans at Panzara Commercial Bank.
 
 > 1 C: "Case: Panzara Commercial Bank, Sakri · Mayuri"
 

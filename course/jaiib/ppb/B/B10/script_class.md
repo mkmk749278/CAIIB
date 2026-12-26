@@ -30,7 +30,7 @@ N005 · And the long name? Non-Performing Asset. A loan is an asset of the bank,
 
 > 1 C: "NON-PERFORMING ASSET: an asset that has CEASED TO GENERATE INCOME"
 
-N006 · Who gave us this rule? Until about nineteen ninety-two, every bank judged with its own feeling. Then a committee under Mister Narasimham said, count the days.
+N006 · Who gave us this rule? Until about nineteen ninety-two, every bank judged in its own way. Then a committee under Mister Narasimham said, count the days.
 
 > 1 C: "Rule from the NARASIMHAM Committee (Committee on the Financial System, 1991)"
 
@@ -90,7 +90,7 @@ N019 · He is inside, and it is out of order all the same. Six is less than ten.
 
 > 1 C: "Test 3 → out of order → NPA"
 
-N020 · There is also a sleepy way. Such a limit is given for one year, then we look at it again. Suppose nobody does that. After one hundred and eighty days it becomes an N-P-A, even if he pays like an angel.
+N020 · There is also a sleepy way. Such a limit is given for one year, then we look at it again. Suppose nobody does that. After one hundred and eighty days it becomes an N-P-A, even if he pays every rupee on time.
 
 > 1 C: "Limit not REVIEWED / RENEWED within 180 DAYS from the due date → NPA"
 
@@ -120,7 +120,7 @@ N026 · Sugarcane stays in the field for more than a year. That is a long-durati
 
 > 1 C: "LONG-duration crop: overdue for 1 CROP SEASON"
 
-N027 · Short crop, two. Long crop, one. It sounds the wrong way round, so the exam loves it.
+N027 · Short crop, two. Long crop, one. It sounds the wrong way round, so the exam likes to ask it.
 
 > 1 C: "Short → 2 · long → 1"
 
@@ -138,7 +138,7 @@ N030 · Back to the borewells. Channappa has three loans with us. The term loan 
 
 > 1 C: "One borrower, three loans · one is an NPA → the others?" · H: 7 s
 
-N031 · No. All of them turn bad together. We do not judge the loan, we judge the man.
+N031 · No. All of them turn bad together. We do not judge the loan, we judge the borrower. The books say, borrower-wise, not facility-wise.
 
 > 1 C: "BORROWER-WISE, not facility-wise: all facilities become NPA"
 
@@ -152,7 +152,7 @@ N033 · Even a guarantee, if we had to pay for him. What we have paid is then hi
 
 ## When the Government stands behind it
 
-N034 · One case is different. Suppose the Central Government has given its word for a loan, and the borrower is eight months late. Is it an N-P-A?
+N034 · One case is different. Suppose the Central Government has guaranteed a loan, and the borrower is eight months late. Is it an N-P-A?
 
 > 1 C: "Loan guaranteed by the CENTRAL Government, overdue 8 months"
 
@@ -160,15 +160,15 @@ N035 · Not yet. We must first ask the Government to pay. Only if it says no, th
 
 > 1 C: "NPA only when the Government REPUDIATES its guarantee"
 
-N036 · And if it is a State that has given its word? Then nothing is different. More than ninety days, and it is bad.
+N036 · And if it is a State Government's guarantee? Then nothing is different. More than ninety days, and it is bad.
 
 > 1 C: "STATE Government guarantee: normal rule, more than 90 days"
 
-N037 · But the bank may not cheat itself. As long as no money comes, it may not write down any income, even with the Central guarantee.
+N037 · But the bank may not cheat itself. As long as no money comes, it may not count any interest as income, even with the Central guarantee.
 
 > 1 C: "Income: only when RECEIVED, even here"
 
-N038 · Two loans, both seven months late. One has the word of the Central Government, and nobody has asked for the money yet. The other has the word of a State. Which one is an N-P-A?
+N038 · Two loans, both seven months late. One has the guarantee of the Central Government, and nobody has asked for the money yet. The other has the guarantee of a State. Which one is an N-P-A?
 
 > 1 C: "Central guarantee, not invoked · State guarantee · both 7 months late → NPA?" · H: 7 s
 
@@ -178,7 +178,7 @@ N039 · The one with the State.
 
 ## Kannad, Shivna Commercial Bank
 
-N040 · We drive to Kannad, below the hills of the old caves. At Shivna Commercial Bank, Sameera has a calendar too, and hers has more circles.
+N040 · Now some practice. We drive to Kannad, below the hills of the old caves. At Shivna Commercial Bank, Sameera has a calendar too, and hers has more circles.
 
 > 1 C: "Case: Shivna Commercial Bank, Kannad · Sameera"
 
@@ -206,7 +206,7 @@ N046 · It becomes bad with the other.
 
 > 1 C: "Borrower-wise"
 
-N047 · A road corporation has a loan with the guarantee of the State. It is one hundred and twenty days late. Sameera's chief says, the Government is behind it, so relax. May she?
+N047 · A road corporation has a loan with the guarantee of the State. It is one hundred and twenty days late. Sameera's senior says, the Government is behind it, so relax. May she?
 
 > 1 C: "Q4. State guarantee, 120 days overdue → relax?" · H: 6 s
 
@@ -274,7 +274,7 @@ N062 · All four.
 
 > 1 C: "All: borrower-wise"
 
-N063 · Channappa tells his wife the truth on the telephone. If I am late with the loan, they count ninety days. With the diesel account they look if enough comes in. Kotreshi has his seasons. And if one of my loans falls ill, all of them go to bed.
+N063 · Channappa tells his wife the truth on the telephone. If I am late with the loan, they count ninety days. With the diesel account they check whether enough comes in. Kotreshi has his seasons. And if one of my loans falls ill, all of them go to bed.
 
 > 1 M: centre "B10: when is a loan an NPA?" · "NPA: no more income · Narasimham 1991 · overdue period" · "Term loan, bills: more than 90 days · due 31 Mar → 29 Jun" · "OD / CC: out of order 90 days: over limit / no credits / credits < interest · not renewed 180 days" · "Crops: short 2 seasons, long 1" · "Borrower-wise" · "Central guarantee: only when repudiated · State: normal rule"
 

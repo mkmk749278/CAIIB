@@ -44,7 +44,7 @@ N008 · Saving, lending, a small insurance, all in very small sums. The big word
 
 > 1 C: "MICRO-FINANCE = thrift + credit + other financial services in very small amounts"
 
-N009 · Small loans alone are called micro-credit. And who may give them? Banks, small finance banks, finance companies. But not a payments bank. You know why. It may not lend at all.
+N009 · Small loans alone are called micro-credit. And who may give them? Banks, small finance banks, N-B-F-Cs. But not a payments bank. You know why. It may not lend at all.
 
 > 1 C: "Micro-credit: NOT by a PAYMENTS BANK (no lending)"
 
@@ -154,7 +154,7 @@ N034 · The box is small. One day somebody wants to buy a buffalo. Then the bank
 
 > 1 C: "When may the bank lend?"
 
-N035 · Not at once. The group must have been alive for six months at the least.
+N035 · Not at once. The group must have been active for six months at the least.
 
 > 1 C: "ACTIVE for at least 6 MONTHS"
 
@@ -162,7 +162,7 @@ N036 · Now be careful, here many go wrong. From which day do we count? Not from
 
 > 1 C: "Counted from the BOOKS OF ACCOUNTS, not from the opening of the savings account"
 
-N037 · And a group that had fallen asleep, and has woken up again? For it three months are enough.
+N037 · And a group that had stopped, and has been revived? For it three months are enough.
 
 > 1 C: "Defunct group, REVIVED: 3 MONTHS"
 
@@ -246,7 +246,7 @@ N056 · It is allowed.
 
 ## Pulgaon, Bor Commercial Bank
 
-N057 · Another village tree, another notebook. In Pulgaon, Tanuja of Bor Commercial Bank has two groups before her desk, and one of them has brought its goat.
+N057 · Now some practice. Another village tree, another notebook. In Pulgaon, Tanuja of Bor Commercial Bank has two groups before her desk, and one of them has brought its goat.
 
 > 1 C: "Case: Bor Commercial Bank, Pulgaon · Tanuja"
 
@@ -266,7 +266,7 @@ N061 · Only one of them.
 
 > 1 C: "One member per family"
 
-N062 · A third group had stopped to meet. For four months it has been active again. Tanuja's colleague says, six months. Is he right?
+N062 · A third group had stopped meeting. For four months it has been active again. Tanuja's colleague says, six months. Is he right?
 
 > 1 C: "Q3. Revived group, 4 months active → loan?" · H: 7 s
 
@@ -338,7 +338,7 @@ N078 · Six, and three. And the last. Why do almost all of them pay back?
 
 > 1 C: "Memory 3: why nearly 100 %?" · H: 6 s
 
-N079 · Because the neighbours look at each other.
+N079 · Because the neighbours watch each other.
 
 > 1 C: "Peer pressure"
 

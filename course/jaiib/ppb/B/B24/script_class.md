@@ -28,7 +28,7 @@ N004 · It has a long name: Trade Receivables Discounting System. People say TRe
 
 > 1 C: "TReDS: TRADE RECEIVABLES DISCOUNTING SYSTEM"
 
-N005 · A trade receivable is only money that a customer still owes you. And discounting means, you get it today, a little less.
+N005 · A trade receivable is just money that a customer still owes you. And discounting means that you get it today, a little less.
 
 > 1 C: "Receivable = unpaid bill · discounting = cash today, minus a charge"
 
@@ -36,7 +36,7 @@ N006 · Three kinds of participants meet there. First the sellers, and they must
 
 > 1 C: "1. SELLERS: ONLY MSMEs"
 
-N007 · Second the buyers of the goods. Companies, government departments, public sector units. They may be as big as they like.
+N007 · Second the buyers of the goods. Companies, government departments, public sector units. They may be of any size.
 
 > 1 C: "2. BUYERS: companies, government departments, PSUs"
 
@@ -72,7 +72,7 @@ N015 · And now it is like a small auction. One bank offers her one lakh ninety-
 
 > 1 C: "Several financiers BID → she chooses"
 
-## If the hotel goes broke
+## If the hotel cannot pay
 
 N016 · Nagaveni asks what every seller asks. And if the hotel never pays, will they come to me and take the money back?
 
@@ -112,7 +112,7 @@ N024 · The second visitor of the day is Sumangala. She does embroidery for wedd
 
 > 1 C: "Sumangala: machine loan Rs 8 lakh"
 
-N025 · Which security can you give us, asks Thimmaiah? He sees her face, and he bites his tongue. For so small a loan he must not even ask.
+N025 · Which security can you give us, asks Thimmaiah? He sees her face, and he bites his tongue. For a loan up to twenty lakh he must not even ask.
 
 > 1 C: "Micro and small: no collateral up to Rs 20 LAKH (since 1 April 2026)"
 
@@ -158,7 +158,7 @@ N035 · No. She still owes the money.
 
 ## How much does the trust pay?
 
-N036 · Never everything. The bank must feel a part of the pain itself, or it would lend to anybody.
+N036 · Never everything. The bank must carry a part of the loss itself, or it would lend to anybody.
 
 > 1 C: "Cover is always less than 100 %"
 
@@ -204,7 +204,7 @@ N046 · Above five lakh it is only seventy-five per cent. So thirty-seven lakh f
 
 ## What it costs, and what is left
 
-N047 · The trust is not a temple. It takes a fee every year, the annual guarantee fee.
+N047 · The trust does not work free of cost. It takes a fee every year, the annual guarantee fee.
 
 > 1 C: "ANNUAL GUARANTEE FEE (AGF)"
 
@@ -216,7 +216,7 @@ N049 · From ten to fifty lakh it is point five five. And it rises up to one poi
 
 > 1 C: "Above 10 to 50 lakh: 0.55 % · above 50 lakh to 1 crore: 0.60 % · … · above 8 to 10 crore: 1.20 %"
 
-N050 · In districts where banks lend too little, there is a present. Ten per cent off the fee, and five per cent more cover.
+N050 · In districts where banks lend too little, there is a concession. Ten per cent off the fee, and five per cent more cover.
 
 > 1 C: "CREDIT DEFICIENT DISTRICTS: fee − 10 % · cover + 5 %"
 
@@ -258,7 +258,7 @@ N059 · Yes. That is reverse factoring.
 
 > 1 C: "Reverse factoring"
 
-N060 · The bank bought a bill there, and the buyer has gone broke. Trilok's colleague wants the money back from Mr Bansode. Can he get it?
+N060 · The bank bought a bill there, and the buyer cannot pay any more. Trilok's colleague wants the money back from Mr Bansode. Can he get it?
 
 > 1 C: "Q2. Buyer broke → back to the seller?" · H: 5 s
 

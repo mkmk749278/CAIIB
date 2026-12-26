@@ -14,7 +14,7 @@ N001 · You will need your slippers for this one, because the road ends before t
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Here live the families of whom Devamma told us. No land, no idea for a business, and until lately no bank account. You had to think which missions there are for them.
+N002 · Here live the families of whom Devamma told us. No land, no idea for a business, and until recently no bank account. You had to think which missions there are for them.
 
 > 1 C: "Homework: the poorest, village and town → which missions? which account?"
 
@@ -36,7 +36,7 @@ N006 · Its name is Deendayal Antyodaya Yojana, National Rural Livelihoods Missi
 
 > 1 C: "DAY-NRLM: DEENDAYAL ANTYODAYA YOJANA, NATIONAL RURAL LIVELIHOODS MISSION"
 
-N007 · Livelihood means what one lives on. A goat, a sewing machine, a shop. And rural says it all, so it belongs to the Ministry of Rural Development.
+N007 · Livelihood means what a family lives on. A goat, a sewing machine, a shop. And rural says it all, so it belongs to the Ministry of Rural Development.
 
 > 1 C: "MINISTRY OF RURAL DEVELOPMENT"
 
@@ -52,7 +52,7 @@ N010 · Thimmaiah asks, and what was wrong with the old one? It gave a subsidy t
 
 > 1 C: "SGSY: capital subsidy"
 
-N011 · So the new one has none. No capital subsidy, for nobody.
+N011 · So the new one has none. No capital subsidy for anybody.
 
 > 1 C: "DAY-NRLM: NO CAPITAL SUBSIDY"
 
@@ -66,7 +66,7 @@ N013 · The second one.
 
 ## What the group gets instead
 
-N014 · Kariyamma opens the box. There are notebooks in it, and a bank slip over twenty-five thousand rupees. That came from the mission.
+N014 · Kariyamma opens the box. There are notebooks in it, and a bank slip for twenty-five thousand rupees. That came from the mission.
 
 > 1 C: "Group fund"
 
@@ -78,7 +78,7 @@ N016 · In old papers it is ten to fifteen thousand.
 
 > 1 C: "Old: Rs 10,000 to 15,000"
 
-N017 · But not on the first day. The group must have lived for three to six months, with meetings and savings.
+N017 · But not on the first day. The group must have been running for three to six months, with meetings and savings.
 
 > 1 C: "After 3 / 6 months of regular meetings and saving"
 
@@ -116,7 +116,7 @@ N025 · Who sits under this tree, asks our manager Gowri? She does not mean the 
 
 > 1 C: "Shares for the weakest"
 
-N026 · Of all the people that it reaches, half must be from the scheduled castes and tribes.
+N026 · Of all the people that it reaches, half must be from the scheduled castes and tribes together.
 
 > 1 C: "SC / ST: 50 %"
 
@@ -216,7 +216,7 @@ N049 · His card has something that he never noticed. It insures him for two lak
 
 > 1 C: "RUPAY CARD: accident cover Rs 2 LAKH (opened after 28 August 2018) · older accounts Rs 1 lakh"
 
-N050 · And if he has been a good customer, he may take out more than he has. Up to ten thousand rupees.
+N050 · And if he has been a good customer, he may take out more than he has, an overdraft. Up to ten thousand rupees.
 
 > 1 C: "OVERDRAFT up to Rs 10,000 (old: 5,000)"
 
@@ -258,7 +258,7 @@ N059 · And if his wife dies of a fever, and she had only the one for four hundr
 
 > 1 C: "PMJJBY: death by fever → ?" · H: 5 s
 
-N060 · Two lakh, whatever the reason was.
+N060 · Two lakh, whatever the cause of death.
 
 > 1 C: "Rs 2 LAKH, any cause"
 
@@ -272,7 +272,7 @@ N062 · And if he dies before sixty? Then his wife may go on paying in his place
 
 ## Deoli, Wunna Commercial Bank
 
-N063 · Enough of our own trees. In Deoli, where the cotton carts are loaded, Sheetal at Wunna Commercial Bank has both kinds of customers in one queue, village and town.
+N063 · Now some practice, away from our own trees. In Deoli, where the cotton carts are loaded, Sheetal at Wunna Commercial Bank has both kinds of customers in one queue, village and town.
 
 > 1 C: "Case: Wunna Commercial Bank, Deoli · Sheetal"
 

@@ -14,7 +14,7 @@ N001 · The moustache on the wall has not made him laugh. Mister Inamdar from He
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · You had two questions. What is this cleaned number, the A-N-B-C? And what happens to a lazy bank that reaches thirty-four instead of forty?
+N002 · You had two questions. What is this corrected number, the A-N-B-C? And what happens to a lazy bank that reaches thirty-four instead of forty?
 
 > 1 C: "Homework: how is ANBC calculated? · 34 % instead of 40 % → what happens?"
 
@@ -22,7 +22,7 @@ N003 · There is no fine. It is worse for a banker. The bank must give the missi
 
 > 1 C: "No fine: the missing amount must be DEPOSITED at a low rate"
 
-## Cleaning the number
+## Correcting the number
 
 N004 · We begin with all the loans in India. Every bank reports this to RBI, in its Form A.
 
@@ -36,15 +36,15 @@ N006 · Now we adjust it. Three things come in. First, some bonds that we have b
 
 > 1 C: "+ non-SLR BONDS held to maturity (HTM)"
 
-N007 · Why? Because a bond is a loan too, only on other paper.
+N007 · Why? Because a bond is a loan too, only in another form.
 
 > 1 C: "A bond = a kind of loan"
 
-N008 · Second, the money that we once had to give away, because we were too lazy. It still counts.
+N008 · Second, the money that we once had to deposit, because we missed the target. It still counts.
 
 > 1 C: "+ deposits for past PSL SHORTFALL (RIDF and similar funds)"
 
-N009 · Third, certificates. A bank that has too much of these loans can sell its surplus to a bank that has too little. The rest of such buying and selling comes in.
+N009 · Third, certificates. A bank that has too much of these loans can sell its surplus to a bank that has too little. The net balance of such buying and selling comes in.
 
 > 1 C: "+ net outstanding PRIORITY SECTOR LENDING CERTIFICATES (PSLCs)"
 
@@ -98,7 +98,7 @@ N021 · This sum has been asked seventeen times, always with other figures. So h
 
 > 1 C: "One more, as in the paper"
 
-N022 · Loans one lakh eighty thousand crore, and no bills passed on. Three thousand come in for old shortfalls, two thousand seven hundred for bonds. Fourteen thousand go out, for exempt deposits. What is the A-N-B-C?
+N022 · Loans one lakh eighty thousand crore, and no bills passed on. Three thousand crore come in for old shortfalls, and two thousand seven hundred for bonds. Fourteen thousand crore go out, for exempt deposits. What is the A-N-B-C?
 
 > 1 C: "1,80,000 + 3,000 + 2,700 − 14,000 = ?" · H: 16 s
 
@@ -148,7 +148,7 @@ N033 · And if the forty is reached, but the farmers got too little? Then also t
 
 > 1 C: "Total reached, only a SUB-TARGET missed: − 2 %"
 
-N034 · Suppose the Bank Rate is six and a quarter per cent. Our lazy bank is six points short. How much interest does it get?
+N034 · The Bank Rate is six and a quarter per cent. Our lazy bank is six points short. How much interest does it get?
 
 > 1 C: "Bank Rate 6.25 % · 6 points short → interest?" · H: 9 s
 
@@ -208,7 +208,7 @@ N047 · Four per cent. Eleven points are missing.
 
 ## Five questions, the way they come in the paper
 
-N048 · Five from the paper. One. Bank credit minus rediscounted bills is: what?
+N048 · Five from the paper. One. Bank credit minus rediscounted bills. What do we call it?
 
 > 1 C: "1. Bank credit − bills rediscounted = ?" · H: 5 s
 

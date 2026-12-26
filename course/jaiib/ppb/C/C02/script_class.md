@@ -14,7 +14,7 @@ N001 · There is a cupboard in Kadamba Bank that nobody opens. Today it is open,
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · Each time Keerthana presses a key, one of them blinks. You were asked by which way her entry travels to the data centre.
+N002 · Each time Keerthana presses a key, one of them blinks. You were asked which way her entry travels to the data centre.
 
 > 1 C: "Homework: from the branch to the data centre → by which way?"
 
@@ -32,7 +32,7 @@ N005 · Local Area Network, L-A-N, LAN. Praveen, the technician, likes it. It is
 
 > 1 C: "LAN: fast, low cost, private"
 
-N006 · And why does one do it at all? Because then one printer is enough for eight people. And one copy of the files.
+N006 · And why do we do it at all? Because then one printer is enough for eight people. And one copy of the files.
 
 > 1 C: "ADVANTAGE: sharing of printers, files, data · one backup"
 
@@ -74,7 +74,7 @@ N015 · Praveen pulls out a small plate from a computer. Without it the computer
 
 > 1 C: "NIC = NETWORK INTERFACE CARD: joins a computer to the network"
 
-N016 · On it depends which language the computer speaks in the network. And it carries a number that no other card in the world has.
+N016 · It decides which language the computer speaks in the network. And it carries a number that no other card in the world has.
 
 > 1 C: "The LAN's protocol depends on the NIC · own hardware number: MAC ADDRESS"
 
@@ -86,11 +86,11 @@ N018 · From the card goes a cable. It looks like a telephone wire, only thicker
 
 > 1 C: "TWISTED PAIR cable, e.g. Cat 5e: the usual LAN cable"
 
-N019 · On it the plug says Cat five e. It is good for one hundred metres, not more. After that the signal is tired.
+N019 · On it the plug says Cat five e. It is good for one hundred metres, not more. After that the signal becomes weak.
 
 > 1 C: "Cat 5e: max 100 METRES for one piece"
 
-N020 · And if the store room is one hundred and sixty metres away? Then you put something in the middle that wakes the signal up again.
+N020 · And if the store room is one hundred and sixty metres away? Then you put something in the middle that makes the signal strong again.
 
 > 1 C: "Longer → something in between"
 
@@ -124,11 +124,11 @@ N027 · All must look, and seven of them throw it away. And if two send at once,
 
 > 1 C: "Hub: collisions · only one direction at a time (HALF-DUPLEX)"
 
-N028 · It is stupid, it only knows electricity. So we say, it works on layer one, the physical layer.
+N028 · It is not clever, it only knows electricity. So we say, it works on layer one, the physical layer.
 
 > 1 C: "HUB = LAYER 1, PHYSICAL layer"
 
-N029 · Wait, what is a layer? People have cut the work of a network into seven floors. On the lowest floor there is only wire and current. The higher, the cleverer.
+N029 · Wait, what is a layer? People have cut the work of a network into seven floors. On the lowest floor there is only wire and current. The higher the floor, the cleverer the work.
 
 > 1 C: "OSI MODEL: 7 LAYERS, from the wire (1) up to the program (7)"
 
@@ -136,7 +136,7 @@ N030 · You need only the lowest three.
 
 > 1 C: "Layers 1, 2, 3"
 
-N031 · The second brother is the switch. He reads the number of the card, the MAC address, and gives the letter only to Gowri.
+N031 · The second one is the switch. He reads the number of the card, the MAC address, and gives the letter only to Gowri.
 
 > 1 C: "SWITCH: reads the MAC ADDRESS, sends ONLY to the right port"
 
@@ -182,7 +182,7 @@ N041 · Praveen has a bag with small things, and he lays them on the table. Each
 
 > 1 C: "Five more devices"
 
-N042 · This one makes a tired signal strong again. The repeater.
+N042 · This one makes a weak signal strong again. The repeater.
 
 > 1 C: "REPEATER: amplifies and sends on a weak signal (layer 1)"
 
@@ -194,7 +194,7 @@ N044 · The next one joins two pieces of the same network. The bridge.
 
 > 1 C: "BRIDGE: joins two parts of ONE network (layer 2)"
 
-N045 · Do not take it for the router. A bridge joins two rooms of one house. The router joins two houses.
+N045 · Do not confuse it with the router. A bridge joins two rooms of one house. The router joins two houses.
 
 > 1 C: "Bridge: same network · router: different networks"
 
@@ -236,7 +236,7 @@ N054 · The gateway.
 
 ## Selu, Jamb Commercial Bank
 
-N055 · You could open such a cupboard yourself by now. Do it in Selu, where Komal of Jamb Commercial Bank waits for a technician who does not come.
+N055 · Now some practice. You could open such a cupboard yourself by now. Do it in Selu, where Komal of Jamb Commercial Bank waits for a technician who does not come.
 
 > 1 C: "Case: Jamb Commercial Bank, Selu · Komal"
 
