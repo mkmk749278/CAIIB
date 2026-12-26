@@ -104,7 +104,7 @@ Until October twenty twenty-five, she could name only one. She had four children
 
 Since the first of November twenty twenty-five, she can name up to four.
 
-The Act was already printed in April of that year. But this part began in November. The paper likes to mix the two dates.
+The Act was passed in April of that year, but this nomination rule took effect in November. The exam likes to mix up those two dates.
 
 There are two ways. Either all at once, each with a share. Forty, thirty, twenty, ten. That is simultaneous nomination.
 

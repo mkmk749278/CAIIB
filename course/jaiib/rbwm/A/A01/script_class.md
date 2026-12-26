@@ -1,6 +1,6 @@
 # A01 · "Forty people in the hall" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · What retail banking is, its customers, why banks want it, and what it costs; steps 1 to 4 of the plan (growth, success and future: A01b)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 8.5 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.1 to A1.3 (concept, characteristics, advantages, constraints).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan (new sales officer), Rahmath (loan desk), Poornima (manager). Customers: Kavya (nurse), Dr Hiremath (hospital owner). Case: Vrishabhavathi Commercial Bank, Kanakapura: Nandini, Mr Fernandes.
@@ -102,7 +102,7 @@ N022 · That sounds upside down to Chethan. My deposit is my asset, he says. Yes
 
 > 1 C: "Your deposit: YOUR asset, the BANK's liability"
 
-N023 · So when the teacher puts money in, she has given the bank a debt. She is the creditor, the one who must be paid. And the bank is the debtor, the one who must pay.
+N023 · So when the teacher puts money in, the bank owes her that money as a debt. She is the creditor, the one who must be paid. And the bank is the debtor, the one who must pay.
 
 > 1 C: "DEPOSIT: customer = creditor · bank = DEBTOR"
 
@@ -330,7 +330,7 @@ N077 · And the fifth. When business is bad, factories stop building, and they s
 
 > 1 C: "5. LESS CYCLICAL: steadier in good and bad years"
 
-N078 · These five are also the answer when they ask for the objectives of retail banking. Cheap and stable deposits, spread risk, a good margin, fees, and steady growth.
+N078 · These five are also the answer when they ask for the objectives of retail banking. Cheap and stable deposits, spread risk, a good margin, fee income from cross-selling, and steady growth.
 
 > 1 C: "OBJECTIVES of retail banking = the same five"
 

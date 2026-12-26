@@ -154,7 +154,7 @@ N034 · Since the first of November twenty twenty-five, she can name up to four.
 
 > 1 C: "Since 1 NOVEMBER 2025: up to FOUR nominees"
 
-N035 · The Act was already printed in April of that year. But this part began in November. The paper likes to mix the two dates.
+N035 · The Act was passed in April of that year, but this nomination rule took effect in November. The exam likes to mix up those two dates.
 
 > 1 C: "Act notified 15 April 2025 · nomination in force from 1 NOVEMBER 2025"
 
