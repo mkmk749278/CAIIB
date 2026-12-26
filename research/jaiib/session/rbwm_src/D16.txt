@@ -43,8 +43,8 @@ Savitramma needs an operation for nine lakh rupees, and their loan is sixteen la
 Eight lakh, half of the loan. || 50 % of 16 = Rs 8 lakh
 ## How much?
 How large can the loan be? The bank has the house valued, and it lends a part of that value. || Share of the VALUE (LTV), by age
-The older the borrowers are, the larger that part is. || Older → MORE
-And the bank checks the value of the house again, about every five years. || Value checked again, about every 5 years
+The older the borrowers are, the larger that part is, because the bank expects to pay them for fewer years. || Older → MORE
+Because house prices change over time, the bank checks the value of the house again about every five years. || Value checked again, about every 5 years
 Now the calculation. Their house is worth thirty lakh rupees, and the bank will go up to sixty per cent. || House 30 lakh · 60 %
 How much is sixty per cent of thirty lakh? || 60 % of 30 lakh = ? || 7
 Eighteen lakh. || Rs 18 lakh

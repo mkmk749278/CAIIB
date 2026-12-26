@@ -1,6 +1,6 @@
 # D08b · "A smaller flat" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Saving tax on capital gains: house to house (54, now 82), bonds (54EC, now 85), farm land (54B, now 83), other asset to house (54F, now 86), three-year rule, the account scheme, 54EE; second part of the plan of D08
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 36 of 36 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 9 / 8.5 and 8.5 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D3.15, D7.3 (exemptions from capital gains tax).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam, Mr Srinivas. Case: Pillaperu Commercial Bank, Narsapur: Hrithik, Mrs Mathias.
@@ -72,7 +72,7 @@ N015 · Six lakh.
 
 > 1 C: "24 − 18 = Rs 6 lakh"
 
-N016 · He sold his old flat in August twenty twenty-six. Until when must he buy the new one?
+N016 · He sold his old flat in August twenty twenty-six. By when must he buy the new one?
 
 > 1 C: "Sold August 2026 → buy until?" · H: 7 s
 
@@ -102,7 +102,7 @@ N022 · So his gain is twenty-nine lakh, and not five. It is better to keep the 
 
 > 1 C: "35 − 6 = Rs 29 lakh gain"
 
-N023 · And if he must file his return, but he has not found a flat yet? Then he puts the money into a special account at a bank, under the Capital Gains Account Scheme.
+N023 · What if the deadline to file his tax return arrives before he has found a flat? Then he can park the money in a special bank account under the Capital Gains Account Scheme.
 
 > 1 C: "Not yet bought by the return date → CAPITAL GAINS ACCOUNT SCHEME at a bank"
 
@@ -194,7 +194,7 @@ N044 · Five lakh.
 
 > 1 C: "10 × 20 ÷ 40 = Rs 5 lakh"
 
-N045 · So keep the two apart. From house to house, only the gain must be used. From another asset to a house, the whole money.
+N045 · So keep these two rules separate. When moving from one house to another, you only need to reinvest the gain; when moving from another asset to a house, you must reinvest the whole sale amount.
 
 > 1 C: "House → house: the GAIN · other → house: ALL the money"
 
@@ -208,7 +208,7 @@ N047 · The whole sale money.
 
 ## Fields
 
-N048 · For farmers near a town there is a rule of their own. It is section fifty-four B of the old Act, and section eighty-three of the new one.
+N048 · For farmers selling agricultural land near a town, there is a separate rule: section fifty-four B of the old Act, and section eighty-three of the new one.
 
 > 1 C: "OLD 54B → NEW SECTION 83"
 
@@ -232,7 +232,7 @@ N053 · Yes. He has two years.
 
 > 1 C: "Yes: 2 years"
 
-N054 · And one old number still turns up in options, fifty-four E-E. It was for start-up funds, and it is not in the new Act any more.
+N054 · One old section number still turns up in exam options: fifty-four E-E. It was for start-up funds, and it is no longer in the new Act.
 
 > 1 C: "54EE: start-up fund units, up to Rs 50 lakh: NOT in the new Act"
 

@@ -46,7 +46,7 @@ There is a list of things that a bank may not do itself. It may not run a mutual
 
 It may not give investment advice, manage portfolios, or work as a stock broker.
 
-For all this it needs a separate company of its group, a group entity.
+For all of these activities, the bank needs a separate company within its group, called a group entity.
 
 But the bank may sell such products for other companies. Then it is only an agent. It earns a fee, and it takes no risk.
 
@@ -116,7 +116,7 @@ The long-term plan is called strategic. For example, half in shares and half in 
 
 Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move is called tactical. The strategy says where to go, the tactics are the small moves on the way.
 
-And he always diversifies. He takes different things, which do not all fall on the same day.
+And he always diversifies. He spreads the money across different investments, which do not all fall on the same day.
 
 The opposite would be concentrated management, putting all the money into just a few investments. Wealth managers do not follow that.
 
@@ -138,7 +138,7 @@ It feels wrong to sell what is doing well. That is why you need a rule for it.
 
 Once the money is invested, we also need to judge the result. A year later, Mr Hegde says, we made eleven per cent. Is that good or bad?
 
-You must compare it with a benchmark, for example the market. If the market made fifteen, then eleven is not much.
+You must compare it with a benchmark, meaning a standard yardstick such as the overall market return. If the market made fifteen, then eleven is not much.
 
 And you must ask how much risk he took for it.
 

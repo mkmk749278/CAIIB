@@ -1,6 +1,6 @@
 # D03 · "The column that was missing" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Insurance in wealth management: why, term, endowment, money back, unit linked, group, general insurance, riders on the rules (30 days, 60 months, 100 % foreign capital, GST); first part of the plan of D03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8.5 / 8 / 8.5 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.7 (insurance).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, her daughter Shalini (34, two children), Mr Hegde. Case: Sileru Commercial Bank, Seethampeta: Pranathi, Mr Dantas.
@@ -70,7 +70,7 @@ N014 · The third is money back. It pays back a part every few years. And if she
 
 > 1 C: "3. MONEY BACK: part paid every few years · full sum on death (asked 5 times)"
 
-N015 · And the fourth is the unit-linked insurance plan, U-L-I-P. A part of the premium goes into a market fund, so it can rise and fall. The money is locked for five years.
+N015 · And the fourth is the unit-linked insurance plan, U-L-I-P. One part of the premium pays for life cover, and another part goes into a market fund, so it can rise and fall. The money is locked for five years.
 
 > 1 C: "4. UNIT LINKED (ULIP): cover + market fund · locked for 5 YEARS"
 
@@ -98,7 +98,7 @@ N021 · So what suits Shalini? She is thirty-four, she has two children and a sm
 
 > 1 C: "Shalini: 34, two children, small budget"
 
-N022 · Term insurance, says Mr Hegde. And her savings she can put somewhere else.
+N022 · Term insurance, says Mr Hegde. And she can put her savings somewhere else.
 
 > 1 C: "Term for protection · saving elsewhere"
 
@@ -150,7 +150,7 @@ N033 · Three lakh.
 
 > 1 C: "Rs 3 lakh"
 
-N034 · An old question gave four dangers for a house: fire, flood, earthquake and riots. It asked which one an ordinary home policy does not cover automatically.
+N034 · An old exam question listed four risks for a house: fire, flood, earthquake, and riots. It asked which one an ordinary home policy does not cover automatically.
 
 > 1 C: "Fire · flood · earthquake · riots → not covered by default?"
 
@@ -286,7 +286,7 @@ N065 · The employer, or the bank.
 
 > 1 C: "Employer / bank (master policy)"
 
-N066 · In the third column there is now one word, insurance, and behind it Shalini's name. Vanajakshi breathes out.
+N066 · In the third column there is now one word, insurance, and beside it Shalini's name. Vanajakshi breathes out.
 
 > 1 M: centre "D03: insurance" · "Hands over risk, not a savings tin" · "Term, endowment, money back, unit linked" · "Group: one master policy" · "General: event, indemnity" · "30 days free look · 60 months health · 100 % foreign · no GST"
 

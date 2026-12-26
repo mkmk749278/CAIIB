@@ -40,11 +40,11 @@ Karthik is sitting on Rahmath's desk in Bhadra Bank, leaning against a stapler. 
 
 If two people take a loan together, who saves how much tax? We closed our last class with this question.
 
-Each of them saves tax separately. But all of this is once more only for the old tax regime.
+Each of them saves tax separately. But remember, all of this is only for the old tax regime.
 
 Look at one instalment. A part of it is interest, and the other part pays back the principal. For tax, each part has a section of its own.
 
-First, the interest part. Under the old Income Tax Act it is section twenty-four B, and under the new Act it is section twenty-two.
+First, the interest part. There is an old Income Tax Act and a new one, and the papers still ask the old numbers. So learn the old one first. For interest it is section twenty-four B. In the new Act it is section twenty-two.
 
 For the house in which you live yourself, you can deduct up to two lakh rupees of interest a year.
 
@@ -84,7 +84,7 @@ Before the house was complete, a family had paid three lakh of interest. How muc
 
 Sixty thousand rupees.
 
-And what if the builder is slow? To keep the full two lakh, the house must be complete within five years, counted from the end of the financial year in which he took the loan.
+And what if the builder is slow? To keep the full two lakh, the house must be complete within five years, counted from the end of the financial year of the loan. A loan of August twenty twenty-six counts from March twenty twenty-seven.
 
 If it is not, the limit of two lakh falls to only thirty thousand a year.
 
@@ -128,15 +128,15 @@ One lakh fourteen thousand. So two lakh sixty-six thousand remain.
 
 Now we subtract the interest, and say it is four lakh. That is more than what remains. So on paper there is a loss of one lakh thirty-four thousand.
 
-Such a loss can be set off, which means it reduces his other income, like his salary, by up to two lakh a year. The rest can be carried forward for eight years.
+You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry the rest forward for eight years.
 
-A non-resident who rents out a flat in India gets the same deductions.
+Even if the owner is a non-resident who rents out a flat in India, these same deductions apply.
 
-And remember, these tax benefits are only for residential houses, a loan for a shop does not get this home loan benefit at all.
+All of this is for houses in which people live.
 
-A loan for a flat to live in, a loan for repairs, a loan for a shop. For which one is there no home loan deduction? (pause 6 seconds)
+Three loans. One is for a flat to live in, one is for repairs, and one is for a shop. Which of them gets no home loan deduction? (pause 6 seconds)
 
-For the shop.
+The shop. Commercial property gets none of it.
 
 Now some practice. In Sankhavaram, Bhargavi of Talperu Commercial Bank helps families with their home loan tax. All of them are in the old regime.
 
@@ -184,7 +184,7 @@ Thirty per cent. And the last one. For section eighty double E, what was the hig
 
 A loan of thirty-five lakh, and a house of fifty lakh.
 
-Then I shall take the balcony, says Karthik from the phone. No, says Purushottam.
+So we both save tax, says Karthik from the phone. Then the balcony is mine. No, says Purushottam.
 
 Now the loan is approved. What must Purushottam hand over to the bank as security for it?
 

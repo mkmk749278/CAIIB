@@ -52,7 +52,7 @@ N010 · And she looks at his credit report, to see how he has paid his loans unt
 
 > 1 C: "CREDIT BUREAU: CIBIL · Experian · Equifax · CRIF High Mark"
 
-N011 · But she may not judge him by his marital status, his religion or his gender. This has been asked.
+N011 · But she may not judge him by his marital status, his religion, or his gender, remember that, because exams often test it.
 
 > 1 C: "NOT a rating factor: marital status, religion, gender (asked)"
 
@@ -60,7 +60,7 @@ N012 · And if she refuses the loan, she must give him the reasons in writing. T
 
 > 1 C: "Rejection: REASONS IN WRITING, for every loan"
 
-N013 · Before we look at the loan numbers, remember that not only banks give home loans, housing finance companies do it too, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen, whereas before that it was the National Housing Bank.
+N013 · Before we look at the loan numbers, note one quick exam point: housing finance companies also give home loans, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen, whereas before that it was the National Housing Bank.
 
 > 1 C: "HOUSING FINANCE COMPANY: a kind of NBFC, mainly home loans · regulator RBI since 2019 (before: NHB)"
 
@@ -156,7 +156,7 @@ N035 · And who says what the house is worth? A valuer from the bank's own list.
 
 > 1 C: "VALUER from the bank's panel · doubt → SECOND valuation, check title and tax dues"
 
-N036 · A man says that his land is worth one crore. The papers show unpaid property tax, and the first valuer was in a hurry. What should Rahmath ask for?
+N036 · A man says that his land is worth one crore. The papers show unpaid property tax, and the first valuer was in a hurry. What two things should Rahmath do?
 
 > 1 C: "Claimed value 1 crore, tax dues, doubts → bank?" · H: 7 s
 
@@ -220,7 +220,7 @@ N050 · A lawyer also checks the title. Does the seller really own the flat, and
 
 > 1 C: "LEGAL check: clear TITLE, 13 to 30 years · no other loan, no court case"
 
-N051 · His nephew Karthik lives in Canada, and he is buying the flat together with him. He cannot come. So he gives his uncle a power of attorney, and his uncle signs for him.
+N051 · Purushottam is buying the flat jointly with his nephew Karthik, who lives in Canada. Since Karthik cannot come, he gives his uncle a power of attorney so his uncle can sign for him.
 
 > 1 C: "Cannot come: POWER OF ATTORNEY"
 
@@ -228,7 +228,7 @@ N052 · A special power of attorney is for one act only. A general one covers ma
 
 > 1 C: "SPECIAL: one act (banks prefer it) · GENERAL: many matters"
 
-N053 · Karthik signs it at the Indian embassy. And now comes a rule that is asked. A document signed abroad must be stamped within three months after it arrives in India.
+N053 · Karthik signs it at the Indian embassy. The next rule comes in the exam again and again. A document signed abroad must be stamped within three months after it arrives in India.
 
 > 1 C: "Signed before the INDIAN EMBASSY or consulate → stamped here within 3 months"
 

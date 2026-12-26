@@ -1,6 +1,6 @@
 # B19b · "Under the neem tree" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Lok Adalat; Debts Recovery Tribunal and Appellate Tribunal; limits, times, deposit; the borrower's own suit; second part of B19
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B10.7, B10.8 (Lok Adalat; DRT).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahantesh (wedding band), a judge at the Lok Adalat. Case: Pinakini Commercial Bank, Hoskote: Meghana, Mr Correa.
@@ -44,7 +44,7 @@ N008 · He writes it down and signs. This is an award.
 
 > 1 C: "AWARD"
 
-N009 · And now it is as strong as the decree of a civil court.
+N009 · And now it is as strong as a decree, the final order of a civil court.
 
 > 1 C: "Deemed a DECREE of a CIVIL COURT"
 
@@ -68,7 +68,7 @@ N014 · Up to what sum may a bank bring its cases here? Up to twenty lakh. In ol
 
 > 1 C: "Bank cases: up to Rs 20 LAKH (old: Rs 5 lakh)"
 
-N015 · There is also a permanent Lok Adalat for public utility services like water, electricity, and transport. It goes up to one crore, and if the two sides do not agree, it decides on its own.
+N015 · There is also a permanent Lok Adalat for public utility services like water, electricity, and transport; it goes up to one crore, and unlike the regular Lok Adalat, if the two sides do not agree, it decides on its own.
 
 > 1 C: "PERMANENT Lok Adalat: public utility services · up to Rs 1 CRORE · can decide"
 
@@ -144,7 +144,7 @@ N032 · And why such a hurdle? So that nobody appeals only to gain time.
 
 > 1 C: "Why? No appeal just to gain time"
 
-N033 · The tribunal says, you owe forty lakh. He wants to go higher. How much does he put down, and how much at the very least, if he is lucky?
+N033 · The tribunal says, you owe forty lakh. He wants to appeal. How much must he put down normally, and how much at the very least, if the appeal tribunal is kind to him?
 
 > 1 C: "Debt Rs 40 lakh: deposit? · least?" · H: 11 s
 

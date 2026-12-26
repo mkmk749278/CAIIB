@@ -44,7 +44,7 @@ The rate is nine per cent a year. How much is that for one month? (pause 6 secon
 
 Zero point seven five per cent. And zero point seven five per cent of twenty lakh is fifteen thousand rupees.
 
-So of his twenty-five thousand three hundred and thirty-five rupees, fifteen thousand are only interest. He swallows.
+So of his twenty-five thousand three hundred and thirty-five rupees, fifteen thousand is only interest. He swallows.
 
 There would be another way. He could pay back the same part of the loan every month, plus the interest. But then the first months would be the most expensive.
 
@@ -62,7 +62,7 @@ In the second month, will the interest be higher or lower than fifteen thousand?
 
 Lower. It is fourteen thousand nine hundred and twenty-two, because he owes a little less.
 
-If you write this down month by month, you get the amortisation table.
+If you write this down month by month, you get a table of the whole repayment. It is called the amortisation table.
 
 And how does the bank find the instalment? With a formula that has been asked sixty-two times.
 
@@ -86,15 +86,15 @@ First the upper part. One lakh, multiplied by zero point zero one, multiplied by
 
 Then the lower part. F minus one, that is zero point one two six eight.
 
-Now divide the upper part by the lower part. What is the instalment? (pause 13 seconds)
+Now divide the upper part by the lower part. What is the instalment? (pause 18 seconds)
 
 Eight thousand eight hundred and eighty-five rupees.
 
-On your calculator, do the lower part first, and store it in the memory. Then do the upper part, and divide it by the memory.
+If you need time, pause the video at such sums. On your calculator, do the lower part first, and store it in the memory. Then do the upper part, and divide it by the memory.
 
-Another loan has the same rate and the same time, but it is ten lakh rupees. You do not have to start again. What is the instalment? (pause 8 seconds)
+Another loan has the same rate and the same time, but it is ten lakh rupees. You do not have to start again. What is the instalment, roughly? (pause 8 seconds)
 
-Ten times as much. Eighty-eight thousand eight hundred and forty-nine rupees.
+Ten times as much, about eighty-eight thousand eight hundred and fifty rupees.
 
 And for a loan of one lakh twenty thousand, with the same rate and time, what is the instalment? (pause 9 seconds)
 
@@ -102,7 +102,7 @@ Ten thousand six hundred and sixty-two.
 
 Now a car loan. Seven lakh fifty thousand rupees, at nine per cent, for five years. F is one point five six five seven.
 
-The monthly rate is zero point zero zero seven five. What is the instalment? (pause 18 seconds)
+The monthly rate is zero point zero zero seven five. What is the instalment? (pause 26 seconds)
 
 Fifteen thousand five hundred and sixty-nine.
 
@@ -120,7 +120,7 @@ Which loan amount do we use for the instalment, thirty lakh or twenty-five lakh?
 
 Twenty-five lakh, the sanctioned amount.
 
-The instalment is about twenty-seven thousand five hundred and thirty rupees. Multiply it by two hundred and forty, and subtract the loan. How much interest does he pay in twenty years? (pause 14 seconds)
+The instalment is about twenty-seven thousand five hundred and thirty rupees. Multiply it by two hundred and forty, and subtract the loan. How much interest does he pay in twenty years? (pause 20 seconds)
 
 About forty-one lakh rupees. That is far more than the loan.
 
@@ -132,7 +132,7 @@ Then we turn the formula round. The instalment, multiplied by F minus one, and d
 
 She can pay eight thousand one hundred and seven rupees a month, for fifty months. The rate is one per cent a month, and F is one point six four four six.
 
-How large can her loan be? (pause 18 seconds)
+How large can her loan be? (pause 26 seconds)
 
 About three lakh seventeen thousand seven hundred rupees.
 
@@ -140,15 +140,15 @@ If the interest rate rises, and she pays the same instalment, can she borrow mor
 
 Less.
 
-The same formula tells us how much somebody still owes. We simply take n as the months that are left.
+That same reverse formula also tells us how much somebody still owes, we simply take n as the months that are left.
 
-Purushottam has a floating rate. What happens if it rises?
+Purushottam has a floating rate. That means, the bank may change it during the loan, up or down. What happens if it rises?
 
 Then he has a choice. A higher instalment, a longer time, or a bit of both. For the new instalment we use the same formula again. But P is now what he still owes, r is the new rate, and n is only the months that are left.
 
 But the time cannot be stretched so far that the instalment does not even cover the interest. Then the debt would grow, and that is not allowed.
 
-And while the house is still under construction? The bank has paid out only a part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
+One more moment in the life of a loan. The house is still being built, and the bank has paid out only a part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
 
 Eight lakh of his loan have been paid out, at nine per cent a year. How much interest does he pay for one month? (pause 9 seconds)
 

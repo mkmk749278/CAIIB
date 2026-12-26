@@ -1,6 +1,6 @@
 # C14 · "A Written Promise Instead of Cash: Bank Guarantees and Letters of Credit" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r9: 8 / 7 / 9 / 8, mended, heard again
 - Syllabus: C3.8 (non-fund limits: LC and guarantee). Facts with opened sources: `gemini_ABM_SCRIPT_C14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhavani Commercial Bank, Salem: Natarajan, Thenmozhi; Shevaroy Yarn Mills Private Limited, Karthikeyan.
@@ -166,6 +166,11 @@ N028 · Also, banks must never issue a guarantee promising to redeem deposits, c
 
 > 1 C: "N: No BG assuring repayment of deposits or bonds"
 
+N028a · Then how can a bank help a company that wants to sell bonds? There is one permitted way, Partial Credit Enhancement, or PCE. Here the bank backs a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
+
+
+> 1 C: "PCE: a line of credit, not a guarantee · up to 50 % of the bond issue · all lenders together" [NFB Directions 2025 para 28]
+
 N028b · Now, how long can a bank guarantee run? Old papers say at most ten years, but today each commercial bank writes this into its own policy, along with the claim period — the extra time in which the department may still ask for the money. Under the Contract Act, if a bank wants its liability to end after that claim period, the claim period must be at least one year.
 
 > 1 C: "Tenor: old rule 10 years; now the bank's own policy (from 1 Apr 2026) · claim period to end the bank's liability: at least 1 year (Contract Act s. 28, Exception 3)"
@@ -173,11 +178,6 @@ N028b · Now, how long can a bank guarantee run? Old papers say at most ten year
 N028c · One practical point on guarantee limits is inflation: if steel and labour cost more, Milind's next contract is bigger, so five per cent of that bigger contract means a bigger guarantee, and the limit must grow even though he does no more work than before.
 
 > 1 C: "Inflation → bigger contract values → bigger guarantees → bigger limit"
-
-N028a · Earlier we saw that banks cannot guarantee corporate bonds, so the one permitted way a bank can support them is Partial Credit Enhancement, or PCE. Here the bank backs a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
-
-
-> 1 C: "PCE: a line of credit, not a guarantee · up to 50 % of the bond issue · all lenders together" [NFB Directions 2025 para 28]
 
 N029 · Now look at one special rule that past exams ask about: bank guarantees issued on behalf of stockbrokers or commodity brokers to stock exchanges or clearing houses.
 
@@ -257,55 +257,7 @@ N046a · And the seller has a clock too. He must bring the papers within twenty-
 
 > 1 C: "Presentation: within 21 calendar days after shipment · never after expiry"
 
-N046b · If the steel comes from Korea, it is a foreign LC. The rules are the same UCP six hundred. The LC goes to the bank there as a SWIFT message, MT seven hundred. And who pays the ship, and who carries the risk at sea? For this there are the Incoterms, eleven short codes like FOB and CIF. In BFM they have a whole class.
-
-> 1 C: "Foreign LC: UCP 600 · SWIFT MT 700 · FEMA rules · 11 Incoterms 2020 (EXW FCA CPT CIP DAP DPU DDP | FAS FOB CFR CIF)"
-
-N046g · The eleven codes fall into four families, and the first letter tells you which one. With E, the buyer collects the goods at the factory. With F, the seller hands them to the carrier and the buyer pays the freight. With C, the seller pays the freight, but the risk is already the buyer's. With D, the seller carries everything until the goods arrive.
-
-> 1 C: "E: EXW · F: FCA FAS FOB · C: CPT CIP CFR CIF (CIP, CIF: seller insures) · D: DAP DPU DDP · only sea: FAS FOB CFR CIF"
-
-N046h · Suppose a pump is sold on CIF — a C-family term — and it falls into the sea on the way. Whose loss is it?
-
-> 1 C: "CIF · lost at sea · whose risk?" · H: 8 s
-
-N046i · The buyer's. The risk passed when the pump was on board. But the seller had to buy the insurance, so the buyer claims there.
-
-> 1 C: "CIF: risk passes on board at the port of shipment · seller pays freight + insurance"
-
-N046s · There are eleven terms in all. Four are only for ships: FAS, FOB, CFR and CIF. The other seven go with any transport, a truck, a train or a plane. The seller does the least under EXW, and the most under DDP, where he pays even the customs duty in the buyer's country.
-
-> 1 C: "11 terms · ships only: FAS FOB CFR CIF · any transport: EXW FCA CPT CIP DAP DPU DDP · least for the seller: EXW · most: DDP"
-
-N046t · In between come five that people mix up. Take them as a ladder. On each step the seller does a little more. FCA: he gives the goods to the buyer's carrier, and his work is over. Next step, CPT. He also pays the freight. Next, CIP. He pays the freight and the insurance. Now the D steps. DAP: he brings the goods all the way, and the buyer unloads them. And DPU: he unloads them too. It is the only term where the seller must unload.
-
-> 1 C: "FCA Free Carrier · CPT Carriage Paid To · CIP Carriage and Insurance Paid To · DAP Delivered at Place (buyer unloads) · DPU Delivered at Place Unloaded (seller unloads; was DAT)"
-
-N046u · A machine goes by truck and train. The seller pays the freight and the insurance. Which code is it?
-
-> 1 C: "By truck and train · seller pays freight + insurance → which code?" · H: 8 s
-
-N046v · CIP. CIF would be the same idea, but only for a ship.
-
-> 1 C: "→ CIP · by ship: CIF"
-
-N046c · On that same foreign LC, check one common phrase you will see in exams, with or without recourse. The seller's bank buys his papers without recourse, and then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
-
-> 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 8 s
-
-N046d · No. Without recourse means nobody comes back to him. The loss stays with the bank that bought the papers. With recourse, he would have to return the money.
-
-> 1 C: "Without recourse: the buying bank bears it · with recourse: the seller returns the money"
-
-N046e · One other way to pay for that Korean steel instead of an LC is buyer's credit. A bank abroad lends to Sarang Pumps, and the mill in Korea gets its money at once. For steel and other raw material, up to one year or the operating cycle, whichever is shorter. For a machine, up to three years.
-
-> 1 C: "Buyer's credit = loan from abroad to the importer · non-capital goods: 1 year or operating cycle, whichever is less · capital goods: 3 years"
-
-N046f · The limit is fifty million dollars for one import, and one hundred and fifty million dollars for oil, airlines and shipping. And since the big fraud of twenty eighteen, an Indian bank may not give a letter of undertaking or a letter of comfort for it.
-
-> 1 C: "Per import: USD 50 million · oil / gas, airlines, shipping: USD 150 million · LoU and LoC ✗ since March 2018"
-
-N047 · Coming back to our Jamshedpur steel LC, pause for a classic mistake that trips up counter staff and exam candidates alike. Omkar asks Vaishali whether Bhima Bank can refuse to pay the Jamshedpur mill if Faizan opens the steel bundles at Shiroli and finds rust.
+N047 · Now pause for a classic mistake that trips up counter staff and exam candidates alike. Omkar asks Vaishali whether Bhima Bank can refuse to pay the Jamshedpur mill if Faizan opens the steel bundles at Shiroli and finds rust.
 
 > 1 C: "S: Omkar imagining rusty steel sheets; Vaishali shaking her head"
 
@@ -439,13 +391,32 @@ N079 · Notice why that seventy-five per cent step mattered: if you forgot to st
 
 > 1 C: "N: Always apply the LC share % first"
 
-N079a · One small step can come after this. The customer puts his own money with the bank against the LC, the margin. For a sixty lakh LC with a margin of twenty per cent, he puts in twelve. The bank's own risk is then forty-eight.
+N079a · One small step can come after this. The customer puts his own money with the bank against the LC, the margin. For a sixty lakh LC with a margin of twenty per cent, he puts in twelve lakh. The bank's own risk is then forty-eight lakh.
 
 > 1 B: "LC 60 · margin 20 % = 12 · bank's net exposure = ₹48 lakh"
 
-N079b · What about margin on an ordinary guarantee — does RBI fix a minimum? No, the bank's own policy decides; if you see one hundred ten per cent in an old paper, that is just one bank's habit, not an RBI rule.
+N079b · What about margin on an ordinary guarantee — does RBI fix a minimum? No, the bank's own policy decides; if you see one hundred ten per cent in an old paper, that was just one bank's practice, not an RBI rule.
 
 > 1 C: "Margin on guarantees: bank's Board policy · RBI fixes it only for stockbrokers (50 % / 100 %) · '110 %' = recalled answer, bank policy"
+
+N079c · One more sum belongs to this chapter. How much steel should a factory order each time? Order often, and every order costs money. Order a lot, and storing it costs money. The best size in between is the Economic Order Quantity. The formula is two, times the yearly demand, times the cost of one order, divided by the cost of keeping one unit for a year. Then take the square root.
+
+
+> 1 C: "EOQ = √(2 × yearly demand × cost per order ÷ yearly holding cost per unit)"
+
+N079d · Say a shop sells twelve hundred bags a year. One order costs three hundred rupees. Keeping one bag for a year costs twenty rupees. How many bags should it order each time? Pause the video if you need the calculator.
+
+
+> 1 S: Given box "Demand 1,200 · per order ₹300 · holding ₹20" · H: 25 s
+
+N079e · Two times twelve hundred times three hundred is seven lakh twenty thousand. Divide by twenty, thirty-six thousand. The square root is about one hundred and ninety bags.
+
+
+> 1 B: calculator "2 × 1,200 × 300 = 7,20,000 · ÷ 20 = 36,000 · √ = 189.7"
+
+N079f · Sometimes the cost of keeping is given in per cent. Then take it from the price. A bag costs four hundred rupees, and keeping costs five per cent. So one bag costs twenty rupees a year, and the sum goes on as before.
+
+> 1 B: "Carrying cost 5 % · price ₹400 → 400 × 5 % = ₹20 a unit a year"
 
 ## When the Bank Must Pay: Devolvement and Co-Acceptance
 
@@ -473,9 +444,59 @@ N085 · Right beside the LC sits one close cousin called co acceptance of bills,
 
 > 1 C: "C: Co-Acceptance Safeguards (RBI NFB Directions 2025) — Genuine trade bills only · Goods received in stock · Never co-accept bills drawn by another RE or already funded by any RE"
 
-N086 · Under the Reserve Bank's rules, a bank may co-accept only genuine trade bills where the goods actually enter the borrower's stock accounts. It must never co-accept accommodation bills, which have no real sale of goods behind them. The same goes for bills drawn by another regulated entity, or bills already funded by another bank.
+N086 · Under the Reserve Bank's rules, a bank may co-accept only genuine trade bills where the goods actually enter the borrower's stock accounts. It must never co-accept accommodation bills, which have no real sale of goods behind them. The same ban covers bills drawn by another regulated lender, like a bank or a finance company, and bills that another bank has already funded.
 
 > 1 C: "N: No accommodation bills · No double-financing"
+
+## The Same Steel, From Korea
+
+N086a · All this time the steel came from Jamshedpur. Now suppose Tejal finds a cheaper mill in Korea. Then it is a foreign LC. The rules are the same UCP six hundred. The LC goes to the bank there as a SWIFT message, MT seven hundred. And who pays the ship, and who carries the risk at sea? For this there are the Incoterms, eleven short codes like FOB and CIF. In BFM they have a whole class.
+
+> 1 C: "Foreign LC: UCP 600 · SWIFT MT 700 · FEMA rules · 11 Incoterms 2020 (EXW FCA CPT CIP DAP DPU DDP | FAS FOB CFR CIF)"
+
+N086b · The eleven codes fall into four families, and the first letter tells you which one. With E, the buyer collects the goods at the factory. With F, the seller hands them to the carrier and the buyer pays the freight. With C, the seller pays the freight, but the risk is already the buyer's. With D, the seller carries everything until the goods arrive.
+
+> 1 C: "E: EXW · F: FCA FAS FOB · C: CPT CIP CFR CIF (CIP, CIF: seller insures) · D: DAP DPU DDP · only sea: FAS FOB CFR CIF"
+
+N086c · Suppose a pump is sold on CIF — a C-family term — and it falls into the sea on the way. Whose loss is it?
+
+> 1 C: "CIF · lost at sea · whose risk?" · H: 8 s
+
+N086d · The buyer's. The risk passed when the pump was on board. But the seller had to buy the insurance, so the buyer claims there.
+
+> 1 C: "CIF: risk passes on board at the port of shipment · seller pays freight + insurance"
+
+N086e · There are eleven terms in all. Four are only for ships: FAS, FOB, CFR and CIF. The other seven go with any transport, a truck, a train or a plane. The seller does the least under EXW, and the most under DDP, where he pays even the customs duty in the buyer's country.
+
+> 1 C: "11 terms · ships only: FAS FOB CFR CIF · any transport: EXW FCA CPT CIP DAP DPU DDP · least for the seller: EXW · most: DDP"
+
+N086f · In between come five that people mix up. Take them as a ladder. On each step the seller does a little more. FCA: he gives the goods to the buyer's carrier, and his work is over. Next step, CPT. He also pays the freight. Next, CIP. He pays the freight and the insurance. Now the D steps. DAP: he brings the goods all the way, and the buyer unloads them. And DPU: he unloads them too. It is the only term where the seller must unload.
+
+> 1 C: "FCA Free Carrier · CPT Carriage Paid To · CIP Carriage and Insurance Paid To · DAP Delivered at Place (buyer unloads) · DPU Delivered at Place Unloaded (seller unloads; was DAT)"
+
+N086g · A machine goes by truck and train. The seller pays the freight and the insurance. Which code is it?
+
+> 1 C: "By truck and train · seller pays freight + insurance → which code?" · H: 8 s
+
+N086h · CIP. CIF would be the same idea, but only for a ship.
+
+> 1 C: "→ CIP · by ship: CIF"
+
+N086i · On that same foreign LC, check one common phrase you will see in exams, with or without recourse. The seller's bank buys his papers without recourse, and then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
+
+> 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 8 s
+
+N086j · No. Without recourse means nobody comes back to him. The loss stays with the bank that bought the papers. With recourse, he would have to return the money.
+
+> 1 C: "Without recourse: the buying bank bears it · with recourse: the seller returns the money"
+
+N086k · One other way to pay for that Korean steel instead of an LC is buyer's credit. A bank abroad lends to Sarang Pumps, and the mill in Korea gets its money at once. For steel and other raw material, up to one year or the operating cycle, whichever is shorter. For a machine, up to three years.
+
+> 1 C: "Buyer's credit = loan from abroad to the importer · non-capital goods: 1 year or operating cycle, whichever is less · capital goods: 3 years"
+
+N086l · The limit is fifty million dollars for one import, and one hundred and fifty million dollars for oil, airlines and shipping. And since the big fraud of twenty eighteen, an Indian bank may not give a letter of undertaking or a letter of comfort for it.
+
+> 1 C: "Per import: USD 50 million · oil / gas, airlines, shipping: USD 150 million · LoU and LoC ✗ since March 2018"
 
 ## Case Study: Bhavani Commercial Bank, Salem
 
@@ -502,25 +523,6 @@ N091 · Question one: with annual LC yarn purchases of three hundred sixty lakh 
 N092 · Twelve LCs a year — three hundred sixty divided by thirty equals twelve, meaning one LC opened every month. If you divided by three months, you used how long each LC lives. Here we want how many orders there are.
 
 > 1 C: "B: Q1 Answer — 360 ÷ 30 = 12 LCs/year (1 LC every month)"
-
-N092a · Hold question two for one minute to see how a mill works out that Economic Order Quantity in the first place. There is a formula for the Economic Order Quantity: two, times yearly demand, times the cost of one order, divided by the cost of keeping one unit for a year. Then the square root.
-
-
-> 1 C: "EOQ = √(2 × yearly demand × cost per order ÷ yearly holding cost per unit)"
-
-N092b · Say a shop sells twelve hundred bags a year. One order costs three hundred rupees. Keeping one bag for a year costs twenty rupees. How many bags should it order each time? Pause the video if you need the calculator.
-
-
-> 1 S: Given box "Demand 1,200 · per order ₹300 · holding ₹20" · H: 25 s
-
-N092c · Two times twelve hundred times three hundred is seven lakh twenty thousand. Divide by twenty, thirty-six thousand. The square root is about one hundred and ninety bags.
-
-
-> 1 B: calculator "2 × 1,200 × 300 = 7,20,000 · ÷ 20 = 36,000 · √ = 189.7"
-
-N092s · Sometimes the cost of keeping is given in per cent. Then take it from the price. A bag costs four hundred rupees, and keeping costs five per cent. So one bag costs twenty rupees a year, and the sum goes on as before.
-
-> 1 B: "Carrying cost 5 % · price ₹400 → 400 × 5 % = ₹20 a unit a year"
 
 N093 · Question two: since one thirty-lakh-rupee LC is opened every month and each LC stays alive for three months, what total LC limit in lakh rupees should Thenmozhi assess?
 
@@ -562,7 +564,7 @@ N101 · No. Under the Reserve Bank's Non-Fund Based Directions, a bank normally 
 
 N102 · Before we close, try naming four things from memory: the two narrow court exceptions that can stop an invoked bank guarantee, what a Red Clause LC actually means, the maximum banking days to examine LC documents under UCP six hundred, and what happens to a non-fund limit on devolvement.
 
-> 1 C: "C: Closing Recall — 4 points from memory" · H: 15 s
+> 1 C: "C: Closing Recall — 4 points from memory" · H: 22 s
 
 N103 · Let us check them together: fraud and irretrievable harm are the two court exceptions; a Red Clause LC means a pre-shipment cash advance; UCP six hundred gives a maximum of five banking days; and devolvement converts a non-fund facility immediately into a fund-based advance.
 

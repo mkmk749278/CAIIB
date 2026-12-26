@@ -23,7 +23,7 @@ Purushottam's gain was twenty-four lakh, and the new flat costs thirty lakh. How
 Nothing. The whole gain went into the new flat. || Nil
 And if the new flat costs only eighteen lakh, how much of the gain is taxed? || Gain 24 · new flat 18 → taxed? || 8
 Six lakh. || 24 − 18 = Rs 6 lakh
-He sold his old flat in August twenty twenty-six. Until when must he buy the new one? || Sold August 2026 → buy until? || 7
+He sold his old flat in August twenty twenty-six. By when must he buy the new one? || Sold August 2026 → buy until? || 7
 Until August twenty twenty-eight. || 2 years
 ## Not so fast
 But what if he sells the new flat again within three years? Then the law takes the benefit back. || New house sold within 3 YEARS?
@@ -31,7 +31,7 @@ The exempt gain is subtracted from the cost of the new flat. So his next gain be
 The new flat cost thirty lakh, and a gain of twenty-four lakh was exempt. He sells it after two years for thirty-five lakh. What does the law take as his cost? || New flat 30 · exempt 24 · sold within 3 years → cost? || 10
 Six lakh. Thirty minus twenty-four. || 30 − 24 = Rs 6 lakh
 So his gain is twenty-nine lakh, and not five. It is better to keep the new flat for three years. || 35 − 6 = Rs 29 lakh gain
-And if he must file his return, but he has not found a flat yet? Then he puts the money into a special account at a bank, under the Capital Gains Account Scheme. || Not yet bought by the return date → CAPITAL GAINS ACCOUNT SCHEME at a bank
+What if the deadline to file his tax return arrives before he has found a flat? Then he can park the money in a special bank account under the Capital Gains Account Scheme. || Not yet bought by the return date → CAPITAL GAINS ACCOUNT SCHEME at a bank
 If he dies before he can use this money, it is not taxed for him or for his heirs. || Unused at death: not taxed for him or the heirs
 ## Bonds instead
 Maybe somebody does not want a new house at all. Then there is a second way, special bonds. || No new house wanted?
@@ -55,17 +55,17 @@ If only half of the sale money goes into the house, only half of the gain is exe
 Put simply as a formula, the exempt part is the gain multiplied by the cost of the house, divided by the net sale price, meaning the sale money after selling costs. || FREE = gain × cost of house ÷ net sale price
 She sold gold for forty lakh, with a gain of ten lakh. She buys a small house for twenty lakh. How much of the gain is exempt? || Gain 10 · sale 40 · house 20 → free? || 11
 Five lakh. || 10 × 20 ÷ 40 = Rs 5 lakh
-So keep the two apart. From house to house, only the gain must be used. From another asset to a house, the whole money. || House → house: the GAIN · other → house: ALL the money
+So keep these two rules separate. When moving from one house to another, you only need to reinvest the gain; when moving from another asset to a house, you must reinvest the whole sale amount. || House → house: the GAIN · other → house: ALL the money
 Somebody sells shares, and he wants the whole gain to be exempt by buying a house. What must he put into the house, the gain or the whole sale money? || Shares → house: gain or whole sum? || 6
 The whole sale money. || Whole sale money
 ## Fields
-For farmers near a town there is a rule of their own. It is section fifty-four B of the old Act, and section eighty-three of the new one. || OLD 54B → NEW SECTION 83
+For farmers selling agricultural land near a town, there is a separate rule: section fifty-four B of the old Act, and section eighty-three of the new one. || OLD 54B → NEW SECTION 83
 Do you remember? Agricultural land in a village is not a capital asset, so its sale is not taxed anyway. This rule is for agricultural land in a town. || Only URBAN farm land (rural is outside the tax)
 If the farmer buys other agricultural land within two years, the gain is exempt. || New farm land within 2 YEARS
 The new land may be in a town or in a village. || New land: rural or urban
 A farmer sells a field at the edge of a city, and buys another field after eighteen months. Is he in time? || Urban field sold, new field after 18 months → in time? || 5
 Yes. He has two years. || Yes: 2 years
-And one old number still turns up in options, fifty-four E-E. It was for start-up funds, and it is not in the new Act any more. || 54EE: start-up fund units, up to Rs 50 lakh: NOT in the new Act
+One old section number still turns up in exam options: fifty-four E-E. It was for start-up funds, and it is no longer in the new Act. || 54EE: start-up fund units, up to Rs 50 lakh: NOT in the new Act
 ## All four side by side
 Now let us put them side by side. Ask yourself two things. What was sold, and what was bought? || Sold → bought
 A house was sold, and a house was bought. That is fifty-four, now eighty-two. || HOME → HOME: 54 / 82

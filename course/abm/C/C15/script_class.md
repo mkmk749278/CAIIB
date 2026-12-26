@@ -1,6 +1,6 @@
 # C15 · "Seven Years Ahead: Term Loans, Deferred Payment Guarantees, and Loan Appraisal vs. Project Appraisal" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8 / 8 / 9 / 9, mended
 - Syllabus: C4.1, C4.2, C4.3 (term loans, deferred payment guarantees, appraisal). Facts with opened sources: `gemini_ABM_SCRIPT_C15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Vashishti Commercial Bank, Chiplun: Shrikant, Roshni; Lote Auto Parts, Greenleaf Paper Mills.
@@ -126,7 +126,7 @@ N026b · So if an exam question asks which timing banks allow, and one option sa
 
 > 1 C: "Promoter's money: any of the three methods"
 
-N026c · Remember too that a term or project loan is not restricted to companies alone. A proprietor, a partnership, a trust, any business entity can, if the project itself is sound.
+N026c · Remember too that a term or project loan is not restricted to companies alone. A proprietor, a partnership, a trust, any business entity can get one, if the project itself is sound.
 
 
 > 1 C: "Project loan: any business entity, if the project is viable"
@@ -165,7 +165,7 @@ N034 · Vaishali stops his hand. Why must a bank appraise a Deferred Payment Gua
 
 > 1 G: "Reason first: 'Why appraise a DPG like a Term Loan?'" · H: 7 s
 
-N035 · Both pay for fixed assets over several years. And a guarantee has no conditions. When the supplier claims, RBI wants the bank to pay at once, without argument. If the buyer misses even one instalment, the bank pays.
+N035 · Both pay for fixed assets over several years. And a bank guarantee is unconditional. When the supplier claims, RBI wants the bank to pay at once, without argument. If the buyer misses even one instalment, the bank pays.
 
 > 1 C: "RBI Master Circular 12820 (Paras 2.1.4, 2.5.1, 2.5.7): Same credit appraisal diligence as fund-based Term Loan; immediate payment on invocation"
 
@@ -173,7 +173,7 @@ N036 · The moment the buyer defaults, a non-fund guarantee turns into a funded 
 
 > 1 N: "Hook: 'No cash leaves today, full cash leaves on default'"
 
-N037 · Therefore, before issuing a Deferred Payment Guarantee, Bhima Bank must check cash accruals, promoter margin, fixed-asset security, exposure ceilings, and ALM—just like a Term Loan.
+N037 · Therefore, before issuing a Deferred Payment Guarantee, Bhima Bank must check cash accruals, promoter margin, fixed-asset security, its own lending limit for one borrower, and ALM—just like a Term Loan.
 
 > 1 B: "Full Term Loan appraisal mandatory for every DPG"
 
@@ -275,7 +275,7 @@ N060a · Two numbers bankers like to see: a debt-to-equity ratio not above two t
 
 > 1 C: "Usual comfort: debt–equity ≤ 2 : 1 (infrastructure up to 3 : 1) · DSCR about 1.5 · bank practice, not an RBI limit"
 
-N060b · On the financial viability side, a factory's numbers can also get a boost from the Government's Production Linked Incentive scheme, PLI for short. A factory that makes phones or medicines sells more than before, and gets a part of the extra sales as a reward. In a bank the same three letters mean the staff's bonus.
+N060b · While you check financial viability, keep one Government scheme in mind, because papers ask it. A factory's numbers can get a boost from the Production Linked Incentive scheme, PLI for short. A factory that makes phones or medicines sells more than before, and gets a part of the extra sales as a reward. In a bank the same three letters mean the staff's bonus.
 
 > 1 C: "PLI = Production Linked Incentive: % of incremental sales, chosen sectors · (HR: Performance Linked Incentive)"
 
@@ -283,7 +283,7 @@ N060s · The numbers of PLI are asked too. It is for fourteen sectors of manufac
 
 > 1 C: "PLI: 14 sectors · about ₹1.97 lakh crore · reward on extra sales over a base year"
 
-N061 · Keeping those four pillars straight, notice one exam trap on where tools sit: break even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
+N061 · Coming back to our four pillars, notice one exam trap on where tools sit: break even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
 
 > 1 B: "Exam caution: Break-even & sensitivity = commercial/financial, not technical"
 
@@ -331,7 +331,7 @@ N071 · Add net profit after tax of fifty-five lakh rupees and depreciation of t
 
 N072 · Question two: on Lote Auto Parts' two hundred lakh rupee robotic welder with fifteen per cent down payment, what is the deferred principal covered by the DPG, and how much is each of the four half-yearly principal instalments?
 
-> 1 C: "Case Q2: Deferred principal & each half-yearly principal instalment" · H: 10 s
+> 1 C: "Case Q2: Deferred principal & each half-yearly principal instalment" · H: 16 s
 
 N073 · Type two hundred, multiply by fifteen, press per cent: the down payment is thirty lakh rupees. Subtract thirty from two hundred: deferred principal is one hundred seventy lakh rupees. Divide one hundred seventy by four: each half-yearly principal instalment is forty-two point five zero lakh rupees.
 
@@ -339,7 +339,7 @@ N073 · Type two hundred, multiply by fifteen, press per cent: the down payment 
 
 N074 · Question three: what is the total first half-yearly DPG instalment—principal plus four per cent half-yearly interest on the full one hundred seventy lakh rupees?
 
-> 1 C: "Case Q3: First half-yearly DPG instalment (principal + 4% interest)" · H: 10 s
+> 1 C: "Case Q3: First half-yearly DPG instalment (principal + 4% interest)" · H: 16 s
 
 N075 · Type one hundred seventy, multiply by four, press per cent: first half-year interest is six point eight zero lakh rupees. Add forty-two point five zero lakh rupees of principal: the first guaranteed instalment is forty-nine point three zero lakh rupees.
 

@@ -36,7 +36,7 @@ N006 · What is recorded there? All mortgages, also the equitable ones.
 
 > 1 C: "ALL MORTGAGES, equitable too"
 
-N007 · Hypothecated machines and stock are recorded too, and unpaid bills that were sold to a factor, a company that buys bills, and flats that are still under construction.
+N007 · It also records hypothecated machines and stock, unpaid bills sold to a factor, which is a company that buys bills, and flats that are still under construction.
 
 > 1 C: "HYPOTHECATION · FACTORED bills · INTANGIBLES · flats UNDER CONSTRUCTION"
 
@@ -228,7 +228,7 @@ N052 · Fifty thousand rupees. The thirty days ended on the thirty-first of Marc
 
 > 1 C: "10 days × Rs 5,000 = Rs 50,000"
 
-N053 · And the bank must also remove its entry from CERSAI.
+N053 · Along with returning the deeds, the bank must also remove its entry from CERSAI.
 
 > 1 C: "CERSAI entry: satisfied"
 
@@ -296,7 +296,7 @@ N068 · Five thousand rupees.
 
 > 1 C: "Rs 5,000"
 
-N069 · Four. For late registration, how high can the fine be?
+N069 · Four. For late registration of a deed with the sub-registrar, how high can the fine be?
 
 > 1 C: "4. Late registration: fine up to?" · H: 5 s
 

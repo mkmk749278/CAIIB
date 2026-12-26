@@ -9,10 +9,10 @@
 ## Opening
 Karthik is sitting on Rahmath's desk in Bhadra Bank, leaning against a stapler. That is, his face is, on a video call. In Canada it is half past eleven at night, and he is wearing a woollen cap. Say hello to him. He can see you, but only your chin. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
 If two people take a loan together, who saves how much tax? We closed our last class with this question. || Homework: a joint home loan: who saves how much tax?
-Each of them saves tax separately. But all of this is once more only for the old tax regime. || Each for himself · ALL of this: OLD REGIME (own house)
+Each of them saves tax separately. But remember, all of this is only for the old tax regime. || Each for himself · ALL of this: OLD REGIME (own house)
 ## Two halves
 Look at one instalment. A part of it is interest, and the other part pays back the principal. For tax, each part has a section of its own. || Instalment = INTEREST + PRINCIPAL
-First, the interest part. Under the old Income Tax Act it is section twenty-four B, and under the new Act it is section twenty-two. || INTEREST: old SECTION 24(b) → new SECTION 22
+First, the interest part. There is an old Income Tax Act and a new one, and the papers still ask the old numbers. So learn the old one first. For interest it is section twenty-four B. In the new Act it is section twenty-two. || INTEREST: old SECTION 24(b) → new SECTION 22
 For the house in which you live yourself, you can deduct up to two lakh rupees of interest a year. || Own house: up to Rs 2 LAKH a year
 Now the principal. It belongs to section eighty C, now one hundred and twenty-three, together with your other savings, up to one and a half lakh. || PRINCIPAL: old 80C → new 123: within Rs 1.5 LAKH
 Stamp duty and registration charges also go into eighty C. || STAMP DUTY, registration: also in 80C / 123
@@ -34,7 +34,7 @@ You add this interest up. When the house is complete, you deduct it in five equa
 But together with the interest of the year itself, it can never be more than two lakh a year. || Still within the Rs 2 lakh a year
 Before the house was complete, a family had paid three lakh of interest. How much of it can they deduct in each of the five years? || Interest before completion Rs 3 lakh → each year? || 8
 Sixty thousand rupees. || 3,00,000 ÷ 5 = Rs 60,000
-And what if the builder is slow? To keep the full two lakh, the house must be complete within five years, counted from the end of the financial year in which he took the loan. || Must be ready within 5 YEARS from the end of the year of the loan
+And what if the builder is slow? To keep the full two lakh, the house must be complete within five years, counted from the end of the financial year of the loan. A loan of August twenty twenty-six counts from March twenty twenty-seven. || Must be ready within 5 YEARS from the end of the year of the loan
 If it is not, the limit of two lakh falls to only thirty thousand a year. || Later → limit falls to Rs 30,000 a year
 There is one more case with that same thirty-thousand limit: if you take a loan only for repairs, the interest limit is also thirty thousand a year. || REPAIR, renovation loan: Rs 30,000 a year (asked)
 A man takes a loan to repair his roof, and he pays two lakh ten thousand of interest. How much can he deduct? || Repair loan, interest Rs 2.10 lakh → deduction? || 8
@@ -58,11 +58,11 @@ Let us calculate one. The rent is four lakh, and the municipal tax is twenty tho
 How much is thirty per cent of three lakh eighty thousand? || 30 % of 3.80 lakh = ? || 13
 One lakh fourteen thousand. So two lakh sixty-six thousand remain. || 3.80 − 1.14 = Rs 2.66 lakh
 Now we subtract the interest, and say it is four lakh. That is more than what remains. So on paper there is a loss of one lakh thirty-four thousand. || − 4.00 interest = loss of Rs 1.34 lakh
-Such a loss can be set off, which means it reduces his other income, like his salary, by up to two lakh a year. The rest can be carried forward for eight years. || Loss: up to Rs 2 LAKH against other income · rest: 8 years
-A non-resident who rents out a flat in India gets the same deductions. || NON-RESIDENT with rent in India: same deductions
-And remember, these tax benefits are only for residential houses, a loan for a shop does not get this home loan benefit at all. || Loan for a SHOP or office: NOT the home loan benefit
-A loan for a flat to live in, a loan for repairs, a loan for a shop. For which one is there no home loan deduction? || Own flat · repair · shop → no home loan deduction for? || 6
-For the shop. || Commercial property
+You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry the rest forward for eight years. || Loss: up to Rs 2 LAKH against other income · rest: 8 years
+Even if the owner is a non-resident who rents out a flat in India, these same deductions apply. || NON-RESIDENT with rent in India: same deductions
+All of this is for houses in which people live. || Only RESIDENTIAL houses
+Three loans. One is for a flat to live in, one is for repairs, and one is for a shop. Which of them gets no home loan deduction? || Own flat · repair · shop → no home loan deduction for? || 6
+The shop. Commercial property gets none of it. || Commercial property: NOT the home loan benefit
 ## Sankhavaram, Talperu Commercial Bank
 Now some practice. In Sankhavaram, Bhargavi of Talperu Commercial Bank helps families with their home loan tax. All of them are in the old regime. || Case: Talperu Commercial Bank, Sankhavaram · Bhargavi
 Two sisters took a loan together, and both own the house. The interest is three lakh sixty thousand, and each pays half. How much can they deduct together? || Q1. Two sisters, interest 3.60 lakh, half each → together? || 9
@@ -89,6 +89,6 @@ In Canada it is midnight now. Before we finish, let us check three things from m
 Thirty thousand. Two. When a house is rented out, how many per cent can be deducted for repairs without receipts? || Memory 2: let-out: standard deduction? || 5
 Thirty per cent. And the last one. For section eighty double E, what was the highest loan, and the highest price of the house? || Memory 3: 80EE: loan · house? || 8
 A loan of thirty-five lakh, and a house of fifty lakh. || Rs 35 lakh · Rs 50 lakh
-Then I shall take the balcony, says Karthik from the phone. No, says Purushottam. || M: centre "D11b: home loan and tax (old regime)" · "Interest 24(b) → 22: 2 lakh" · "Principal 80C → 123" · "Joint owners: each" · "Before completion: 5 parts · late or repair: 30,000" · "80EE → 130: 50,000 · 80EEA → 131: 1.5 lakh" · "Let out: 30 %, all interest"
+So we both save tax, says Karthik from the phone. Then the balcony is mine. No, says Purushottam. || M: centre "D11b: home loan and tax (old regime)" · "Interest 24(b) → 22: 2 lakh" · "Principal 80C → 123" · "Joint owners: each" · "Before completion: 5 parts · late or repair: 30,000" · "80EE → 130: 50,000 · 80EEA → 131: 1.5 lakh" · "Let out: 30 %, all interest"
 Now the loan is approved. What must Purushottam hand over to the bank as security for it? || Homework: what does he hand over, so that the house secures the loan?
 Rahmath puts Karthik gently face up. He has fallen asleep. || Next: mortgage

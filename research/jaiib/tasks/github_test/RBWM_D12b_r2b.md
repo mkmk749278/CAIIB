@@ -48,7 +48,7 @@ It was set up under the SARFAESI Act of two thousand two, and it is a government
 
 What is recorded there? All mortgages, also the equitable ones.
 
-Hypothecated machines and stock are recorded too, and unpaid bills that were sold to a factor, a company that buys bills, and flats that are still under construction.
+It also records hypothecated machines and stock, unpaid bills sold to a factor, which is a company that buys bills, and flats that are still under construction.
 
 And what is the purpose? Nobody should get several loans on the same property.
 
@@ -140,7 +140,7 @@ A man paid his last instalment on the first of March. He gets his deeds only on 
 
 Fifty thousand rupees. The thirty days ended on the thirty-first of March, so the bank was ten days late.
 
-And the bank must also remove its entry from CERSAI.
+Along with returning the deeds, the bank must also remove its entry from CERSAI.
 
 Now some practice. In Anandapuram, Vaishnavi of Rajulagedda Commercial Bank gets four questions at her counter.
 
@@ -172,7 +172,7 @@ Three. If the bank returns the deeds late, how much must it pay for each day? (p
 
 Five thousand rupees.
 
-Four. For late registration, how high can the fine be? (pause 5 seconds)
+Four. For late registration of a deed with the sub-registrar, how high can the fine be? (pause 5 seconds)
 
 Up to ten times the fee.
 

@@ -1,6 +1,6 @@
 # C17 · "Infrastructure Projects and RBI's Project Finance Rules" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C17_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 8 / 8.5 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C17_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 8 / 8.5 / 9 / 8.5, fixed · second listen before recording, 27 Dec 2026, r7: 8 / 9 / 10 / 9, mended
 - Syllabus: C4.5 infrastructure projects and RBI project finance rules. Facts with opened sources: `gemini_ABM_SCRIPT_C17_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Terna Commercial Bank, Dharashiv: Mahendra, Snehal, Rajaram.
@@ -161,7 +161,7 @@ N036 · No. In HAM, NHAI takes the toll and the traffic risk. The builder must o
 
 > 1 C: "G: 'Answer: No — traffic risk sits with NHAI, not the builder'"
 
-N036a · Three government names also come in papers. The National Infrastructure Pipeline is the big list of projects. PM Gati Shakti is one digital map, where roads, rail, ports and power are planned together. And Viability Gap Funding is a grant.
+N036a · Before we open the file of the delayed road, take three government names that come in papers. The National Infrastructure Pipeline is the big list of projects. PM Gati Shakti is one digital map, where roads, rail, ports and power are planned together. And Viability Gap Funding is a grant.
 
 
 > 1 C: "National Infrastructure Pipeline: list of projects · PM Gati Shakti: one planning map · Viability Gap Funding: grant"
@@ -181,7 +181,7 @@ N038 · Every project loan has one important date in it, the day on which the bu
 
 > 1 C: "C: 'DCCO = Date of Commencement of Commercial Operations (planned start of commercial revenue)'"
 
-N039 · When a project cannot meet this date, RBI treats the delay as a credit event. The lenders must act; they cannot just wait.
+N039 · When a project cannot meet this date, RBI treats the delay as a credit event, a formal sign of stress. The lenders must act; they cannot just wait.
 
 > 1 C: "C: 'Credit Event -> 30-day Review Period -> Resolution Plan implemented within 180 days from end of Review Period'"
 
@@ -205,7 +205,7 @@ N044 · A delay also costs money. The banks may give up to ten per cent of the o
 
 > 1 C: "C: 'Cost Overrun: Standby Credit Facility (SBCF) up to 10% of original project cost (in addition to IDC)'"
 
-N044a · And only if the project does not become weaker by it. The owners must put in their share too, so that debt to equity stays the same or gets better. The rating also must not fall. If there was no standby limit, the extra loan is costlier.
+N044a · And only if the project does not become weaker by it. The owners must put in their share too, so that debt to equity stays the same or gets better. The rating also must not fall. And if the lenders had kept no standby limit ready from the start, the extra loan must carry a higher interest rate.
 
 > 1 C: "Cost overrun: ≤ 10 % of original cost + IDC · D/E and rating unchanged or better · no SBCF (infrastructure): extra risk premium"
 
@@ -243,15 +243,15 @@ N053 · Back to our road, the Tamhini Expressway. Its delay is allowed, so the l
 
 > 1 C: "S: Vaishali opening the Provisioning Matrix on the committee table"
 
-N054 · Even for a good loan, a bank keeps a small general provision. For a project, it is higher while the building goes on.
+N054 · Even for a good loan, a bank sets aside a little money out of its profit, as a cushion. That is the general provision. For a project, it is higher while the building goes on.
 
 > 1 C: "C: 'General Standard-Asset Provision (on funded outstanding): Construction vs Operational'"
 
-N055 · During construction it is one per cent of the outstanding, also when it is a housing project. Only for other commercial real estate it is one point two five.
+N055 · Keep two phases apart. Phase one is construction. There it is one per cent of the outstanding, also when it is a housing project. Only for other commercial real estate it is one point two five.
 
 > 1 C: "C: 'Construction Phase Rates: Infra & All Others = 1.00% · CRE-RH = 1.00% · CRE = 1.25%'"
 
-N056 · When the project runs and is repaying both interest and principal, the rate comes down. For infrastructure and most others, it is zero point four zero per cent. For housing projects, zero point seven five. For commercial real estate, one per cent.
+N056 · Phase two starts when the project runs and is repaying both interest and principal. Then the rate comes down. For infrastructure and most others, it is zero point four zero per cent. For housing projects, zero point seven five. For commercial real estate, one per cent.
 
 > 1 C: "C: 'Operational Phase Rates: Infra & All Others = 0.40% · CRE-RH = 0.75% · CRE = 1.00%'"
 

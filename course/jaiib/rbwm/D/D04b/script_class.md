@@ -1,6 +1,6 @@
 # D04b · "A share is born" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Investment banking: what it does and not, public issue, underwriting (firm, best efforts, all or none), book building, 35 %, green shoe, listing, merchant banker, mergers; front, middle and back office; against investment and portfolio management; second part of the plan of D04
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 8 / 8 / 9 / 8.5 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D2.5 to D2.8, D2.11 (investment banking).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Lokesh, Mr Hegde, his friend Mrs Kamath (an investment banker). Case: Peddagedda Commercial Bank, Narasannapeta: Dilip, Mr Azavedo.
@@ -138,7 +138,7 @@ N030 · Small investors have a part reserved for them, at least thirty-five per 
 
 > 1 C: "SMALL investors: at least 35 % of the offer"
 
-N031 · And if far more people want shares than expected? Up to fifteen per cent extra shares can be allotted to meet that demand and keep the price steady in the first thirty days, this is called the green shoe option.
+N031 · And if far more people want shares than expected? Up to fifteen per cent extra shares can be allotted to meet that demand and keep the price steady in the first thirty days. This is called the green shoe option.
 
 > 1 C: "GREEN SHOE OPTION: up to 15 % extra, steadies the price for 30 days"
 
@@ -158,7 +158,7 @@ N035 · Seventy crore.
 
 > 1 C: "35 % = Rs 70 crore"
 
-N036 · To list on the Bombay Stock Exchange, a company must meet three minimum sizes: at least ten crore in capital after the issue, at least ten crore for the issue itself, and at least twenty-five crore in market value.
+N036 · One more IPO rule: to list on the Bombay Stock Exchange, a company must meet three minimum sizes, at least ten crore in capital after the issue, at least ten crore for the issue itself, and at least twenty-five crore in market value.
 
 > 1 C: "Listing on BSE: capital after issue Rs 10 CRORE · issue Rs 10 CRORE · market value Rs 25 CRORE"
 

@@ -14,7 +14,7 @@ N001 · Shalini has brought two fixed deposit receipts to Bhadra Bank. Both are 
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · If the bank adds interest every quarter, and not once a year, is there more at the end? This was the last question of the class before.
+N002 · If the bank adds interest every quarter instead of once a year, do you get more money at the end? That was the question we left open in the last class.
 
 > 1 C: "Homework: interest every quarter instead of every year: more or less?"
 
@@ -86,13 +86,13 @@ N018 · For Shalini's quarterly deposit it is eight point two four per cent, alt
 
 > 1 C: "8 % quarterly → EAR 8.24 %"
 
-N019 · How do we find it? Take one point zero two, multiply it four times, subtract one, and convert that decimal into a percentage.
+N019 · How do we find it? One point zero two, times one point zero two, and again, until it stands there four times. Then subtract one. What is left, we read as a per cent.
 
 > 1 C: "EAR = (1 + r ÷ m) to the power m − 1"
 
-N020 · Now you, with the calculator. Twelve per cent a year, compounded quarterly. So one point zero three, multiplied four times, minus one. What is the effective annual rate?
+N020 · Now you, with the calculator. Twelve per cent a year, compounded quarterly. So each quarter it is three per cent. Write one point zero three four times, multiply, and subtract one. Pause the video if you need more time. What is the effective annual rate?
 
-> 1 C: "12 % quarterly: 1.03 × 1.03 × 1.03 × 1.03 − 1 = ?" · H: 18 s
+> 1 C: "12 % quarterly: 1.03 × 1.03 × 1.03 × 1.03 − 1 = ?" · H: 26 s
 
 N021 · Twelve point five five per cent.
 
@@ -242,7 +242,7 @@ N055 · Thirty thousand rupees now.
 
 ## Is it worth it?
 
-N056 · Now let us use present value in one last way, to decide whether a business should buy a machine, by comparing the present value of what the machine will bring with what it costs today.
+N056 · One last use of present value. A man wants to buy a coconut press for his shop. Is it worth the money? We take the present value of all that the press will bring, and compare it with what it costs today.
 
 > 1 C: "NET PRESENT VALUE (NPV)"
 
@@ -250,15 +250,15 @@ N057 · The present value of the income, minus the cost, is called the net prese
 
 > 1 C: "NPV = present value of all that comes in − cost today"
 
-N058 · If it is above zero, he should buy the machine. If it is below zero, he should not.
+N058 · If the net present value is above zero, the business should buy the machine. If it is below zero, it should not.
 
 > 1 C: "NPV above 0: YES · below 0: NO"
 
-N059 · A coconut press costs one lakh rupees. After two years it brings in one lakh thirty thousand, one time. The rate is ten per cent.
+N059 · His press costs one lakh rupees. After two years it brings in one lakh thirty thousand, one time. The rate is ten per cent.
 
 > 1 C: "Cost 1,00,000 · brings 1,30,000 in 2 years · 10 %"
 
-N060 · For two years at ten per cent, the factor is one point one times one point one, which is one point two one, divide one lakh thirty thousand by one point two one. What is it worth today, and should he buy the press?
+N060 · For two years at ten per cent, the factor is one point one times one point one, which is one point two one. Divide one lakh thirty thousand by it. What is it worth today, and should he buy the press?
 
 > 1 C: "1,30,000 ÷ 1.21 = ? → buy?" · H: 16 s
 
@@ -266,7 +266,7 @@ N061 · It is worth about one lakh seven thousand. That is seven thousand more t
 
 > 1 C: "1,07,438 − 1,00,000 = + Rs 7,438 → yes"
 
-N062 · And if the machine can still be sold at the very end, we add that amount too. It is called the terminal value.
+N062 · And if the machine can still be sold at the very end? That amount is called the terminal value. We bring it back to today's value too, and add it.
 
 > 1 C: "TERMINAL VALUE: worth at the end of the period"
 
@@ -284,9 +284,9 @@ N065 · By one point zero three, two times.
 
 > 1 C: "× 1.03, twice"
 
-N066 · One point zero three, multiplied two times, minus one. What is the effective annual rate of this deposit?
+N066 · Multiply one point zero three by itself, and subtract one. What is the effective annual rate of this deposit?
 
-> 1 C: "Q2. 1.03 × 1.03 − 1 = ?" · H: 8 s
+> 1 C: "Q2. 1.03 × 1.03 − 1 = ?" · H: 14 s
 
 N067 · Six point zero nine per cent.
 
@@ -300,7 +300,7 @@ N069 · Two thousand one hundred rupees.
 
 > 1 C: "1,000 + 1,100"
 
-N070 · And Mr Vas, the manager, says, it makes no difference whether you pay at the beginning or at the end of the year. Is that right?
+N070 · And Mr Vas, the manager, says it makes no difference whether you make annuity payments at the beginning or at the end of the year. Is that right?
 
 > 1 C: "Q4. Beginning or end: the same?" · H: 5 s
 

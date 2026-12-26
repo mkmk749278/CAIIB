@@ -16,13 +16,13 @@ It comes under the Legal Services Authorities Act of nineteen eighty-seven. || L
 There are such courts at every level. For the whole country, the state, the district, and down to the taluk. || Levels: NATIONAL · STATE · DISTRICT · TALUK
 The judge reads out. Mahantesh pays three and a half lakh, the bank gives up the rest. Do both agree? Both nod. || Both agree: Rs 3.50 lakh, the rest is given up
 He writes it down and signs. This is an award. || AWARD
-And now it is as strong as the decree of a civil court. || Deemed a DECREE of a CIVIL COURT
+And now it is as strong as a decree, the final order of a civil court. || Deemed a DECREE of a CIVIL COURT
 It is final. Nobody can appeal against it, not even at the high court. || FINAL and binding · NO APPEAL
 And if a case was already in court, the court fee is refunded. || Court fee REFUNDED for a pending case
 Next week Mahantesh regrets it, and wants to appeal. Can he? || Regrets the award a week later → appeal? || 5
 No. || No appeal
 Up to what sum may a bank bring its cases here? Up to twenty lakh. In old questions it was five. || Bank cases: up to Rs 20 LAKH (old: Rs 5 lakh)
-There is also a permanent Lok Adalat for public utility services like water, electricity, and transport. It goes up to one crore, and if the two sides do not agree, it decides on its own. || PERMANENT Lok Adalat: public utility services · up to Rs 1 CRORE · can decide
+There is also a permanent Lok Adalat for public utility services like water, electricity, and transport; it goes up to one crore, and unlike the regular Lok Adalat, if the two sides do not agree, it decides on its own. || PERMANENT Lok Adalat: public utility services · up to Rs 1 CRORE · can decide
 Rahmath has a bank recovery case of fourteen lakh, and another of twenty-six lakh. Which one can she bring to the bank Lok Adalat? || Rs 14 lakh · Rs 26 lakh → which to the Lok Adalat? || 6
 The one of fourteen lakh. || Rs 14 lakh
 ## Above twenty lakh
@@ -42,7 +42,7 @@ He has thirty days, from the day he gets the order. || Appeal within 30 DAYS
 And if it is the borrower who appeals, he must first put down half of the debt. || BORROWER deposits 50 % of the debt
 The tribunal above can lower this, if it writes down why. But never below a quarter. || May be reduced, with reasons, to not less than 25 %
 And why such a hurdle? So that nobody appeals only to gain time. || Why? No appeal just to gain time
-The tribunal says, you owe forty lakh. He wants to go higher. How much does he put down, and how much at the very least, if he is lucky? || Debt Rs 40 lakh: deposit? · least? || 11
+The tribunal says, you owe forty lakh. He wants to appeal. How much must he put down normally, and how much at the very least, if the appeal tribunal is kind to him? || Debt Rs 40 lakh: deposit? · least? || 11
 Twenty lakh. And at least ten. || 50 % = Rs 20 lakh · 25 % = Rs 10 lakh
 And after how many days is it too late? || Appeal: too late after? || 5
 After thirty. || 30 days

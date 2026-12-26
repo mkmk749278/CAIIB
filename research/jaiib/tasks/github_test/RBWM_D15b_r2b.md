@@ -94,7 +94,7 @@ Six lakh forty thousand. And twenty-five lakh sixty thousand are left.
 
 In the third year it loses five lakh twelve thousand, and twenty lakh forty-eight thousand are left.
 
-There is a quicker way. If twenty per cent goes, eighty per cent stays. So multiply forty lakh by zero point eight, three times.
+There is a quicker way on the calculator: if twenty per cent goes each year, eighty per cent stays, so just multiply forty lakh by zero point eight, three times.
 
 Now you. One lakh rupees, a rate of ten per cent, and three years. What is the written down value? (pause 11 seconds)
 
@@ -104,7 +104,7 @@ Sixty lakh rupees, a rate of twenty-five per cent, and three years. What is the 
 
 Twenty-five lakh thirty-one thousand.
 
-And if the rate is not given? In one year, the value has fallen from five lakh to four lakh. What is the rate of depreciation? (pause 8 seconds)
+And what if the exam does not give you the rate, and asks you to find it? In one year, the value has fallen from five lakh to four lakh. What is the rate of depreciation? (pause 8 seconds)
 
 Twenty per cent.
 
@@ -164,7 +164,7 @@ If the interest rate is higher, must he put in more or less every year? (pause 5
 
 Less, because the interest does more of the work.
 
-Sinking funds are not only for buildings. A town that has issued bonds for ten years also builds one, to repay them.
+Sinking funds are not only for buildings. A town that has borrowed money with bonds for ten years also builds one, to repay them.
 
 In the balance sheet it is shown as sinking fund investment.
 

@@ -8,7 +8,7 @@
 ===
 ## Opening
 Five empty mango crates stand in a row on the floor of Bhadra Bank. Mr Srinivas has written a word on each one with chalk, and Ganesh throws his slips of paper into them, one by one. Sometimes he hits the wrong one. Do stand behind the line, please. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
-Last time you were asked, the cart, the rent, and the interest from the bank, is all this the same kind of income? || Homework: cart, rent, interest: the same kind of income?
+At the end of our last class we asked: the cart, the rent, and the interest from the bank, are all three the same kind of income? || Homework: cart, rent, interest: the same kind of income?
 No. The law puts every income into one of five boxes, the five heads of income. And each head has its own rules. || FIVE HEADS OF INCOME
 ## The five
 The first head is salaries. You need an employer for that. || 1. SALARIES
@@ -22,12 +22,12 @@ The ice cream is business, the rent is house property, and the interest is other
 Let us open the boxes one by one, and begin with salaries. The word salary alone is not enough. There must be an employer. || SALARY: needs an EMPLOYER
 An architect earns fifteen lakh in fees from his clients. He is also a partner in a firm, and the firm pays him a salary of one lakh. Under which head does this one lakh go? || Architect: fees 15 lakh · "salary" as PARTNER 1 lakh → head? || 9
 Under business or profession, like his fees. A partner is not an employee of his own firm. || All Rs 16 lakh: BUSINESS or PROFESSION (asked)
-Some allowances in a salary are tax-free, but only in the old tax regime. For the education of up to two children, it is a hundred rupees a month for each child. || CHILDREN'S EDUCATION allowance: Rs 100 a month per child, 2 children · old regime only
+Some salary allowances are tax-free, but only under the old tax regime. For children's education, up to two children, the tax-free allowance is a hundred rupees a month per child. || CHILDREN'S EDUCATION allowance: Rs 100 a month per child, 2 children · old regime only
 And for a hostel, three hundred rupees a month for each child. || HOSTEL: Rs 300 a month per child
 ## The second box
 Now the second box, house property. The house in which you live yourself counts as zero income. That is true even for two such houses. || OWN use: up to TWO houses → annual value NIL
 And a third house? The law treats it as if it were rented out, even if it is empty. It is called deemed let out. || THIRD house: DEEMED LET OUT, taxed
-And a house that is really rented out? The law does not simply believe the rent that you tell it. Somebody could rent a house to his cousin for one rupee. || LET house: what counts as rent?
+What about a house that is actually rented out? The law does not simply accept whatever rent you declare, because someone could rent a house to his cousin for one rupee. || LET house: what counts as rent?
 So first we compare two figures. The municipal value, fixed by the town, and the fair rent, which similar houses bring. We take the higher one. || Higher of MUNICIPAL value and FAIR rent
 But it cannot be more than the standard rent, the limit under the rent law. || at most the STANDARD RENT
 Then we look at the rent that the owner really receives. If this actual rent is higher, we take the actual rent. The result is the gross annual value. || and if the ACTUAL rent is higher → actual rent
@@ -61,7 +61,7 @@ And his father gave him three lakh rupees. How much of that is taxed? || Rs 3 la
 Nothing. The father is a relative. || Nil
 If a friend gives you a flat, it is taxed too, based on its stamp duty value, the official government value used for property registration. || Land or house from a non-relative: taxed at STAMP DUTY VALUE
 ## Outside all the boxes
-One income goes into no box at all, agricultural income from land in India. It is exempt. || AGRICULTURAL income from land in India: EXEMPT
+One type of income goes into none of the five boxes: agricultural income from land in India. It is exempt from tax. || AGRICULTURAL income from land in India: EXEMPT
 It is only counted while deciding the tax slab rate for your other income. || (may be used to fix the rate for other income)
 ## When it goes badly
 So far every box had something in it. But what if there is a loss? || LOSSES
@@ -74,7 +74,7 @@ Two lakh rupees. || Rs 2 lakh · the rest later
 Now some practice. In Khanapur, a customer empties an envelope full of slips in front of Varshini of Kadam Commercial Bank. || Case: Kadam Commercial Bank, Khanapur · Varshini
 He has interest on a deposit, a dividend, a gift of three lakh from his father, and ninety thousand rupees from cotton on his own field. Which two of these are taxed under other sources? || Q1. Deposit interest 85,000 · dividend 12,000 · father's gift 3 lakh · farm 90,000 → other sources? || 11
 The interest and the dividend. || 85,000 + 12,000
-He owns three houses, and he rents out none of them. For how many of them is the value zero? || Q2. 3 houses, none let → nil value for? || 6
+He owns three houses, and he has not rented out any of them. For how many of these houses is the taxable value zero? || Q2. 3 houses, none let → nil value for? || 6
 For two. The third is deemed let out. || Two · third deemed let out
 A friend gave him exactly fifty thousand rupees. Is it taxed? || Q3. Exactly Rs 50,000 from a friend → taxed? || 6
 No. Only an amount above fifty thousand is taxed. || No: only above Rs 50,000

@@ -112,19 +112,19 @@ N024 · No. The account must be in the son's name alone, and the father operates
 
 ## Managing portfolios
 
-N025 · Another service beside banking is portfolio management, managing a client's investments, which a bank may offer only through a group company.
+N025 · Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a company of its group.
 
 > 1 C: "PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval"
 
-N026 · Three small rules are asked about it. The money must be taken for at least one year.
+N026 · Three small rules are asked. First, the money must be taken for at least one year.
 
 > 1 C: "Money for at least 1 YEAR"
 
-N027 · It may not be lent out in the overnight call money market, where banks borrow from each other for a day.
+N027 · Second, it may not be lent out in the call money market, where banks borrow from each other for a day.
 
 > 1 C: "NOT into call money, not lent to companies"
 
-N028 · And if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep cash reserve on it.
+N028 · And third, if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep a cash reserve with RBI on it.
 
 > 1 C: "Unused client money = borrowing → CRR and SLR"
 
@@ -194,25 +194,25 @@ N044 · Quick money, and without recourse.
 
 > 1 C: "Quick finance, without recourse"
 
-N045 · A bank can also invest in a factoring company, but only up to ten per cent of its own capital and reserves.
+N045 · One last point on factoring: a bank can also invest in a factoring company, up to ten per cent of its own capital and reserves.
 
 > 1 C: "Bank's investment in a factoring company: at most 10 % of capital and reserves"
 
 ## Other things beside
 
-N046 · Let us go quickly through a few more services beside banking.
+N046 · When a bank does more than taking deposits and giving loans, this is called para-banking. Four such services are left, and we take them one at a time.
 
-> 1 C: "Other para-banking"
+> 1 M: "PARA-BANKING: 1 leasing · 2 work for the Government · 3 pension fund · 4 gold" · H: Other para-banking s
 
-N047 · A bank can lease machines to companies. That is treated as a loan.
+N047 · The first is leasing. The bank buys a machine, and a company uses it and pays for the use. For the bank, that counts as a loan.
 
 > 1 C: "EQUIPMENT LEASING, hire purchase: treated as LOANS"
 
-N048 · It can sell government bonds to the public.
+N048 · The second is work for the Government. The bank sells government bonds to the public.
 
 > 1 C: "Retail sale of GOVERNMENT SECURITIES"
 
-N049 · It collects taxes and pays pensions for the government. RBI appoints it as an agency bank for that, and pays it a commission.
+N049 · It also collects taxes and pays pensions. RBI appoints it as an agency bank for that, and pays it a commission.
 
 > 1 C: "GOVERNMENT BUSINESS as AGENCY BANK of RBI: commission"
 
@@ -220,15 +220,15 @@ N050 · The bank must send its claim for this commission to RBI within sixty day
 
 > 1 C: "Claim within 60 DAYS after the quarter (old: 90)"
 
-N051 · If the claim is too high, it pays penal interest at two per cent above the Bank Rate.
+N051 · If it has claimed too much, it pays penal interest, two per cent above the Bank Rate.
 
 > 1 C: "Wrong claim: BANK RATE + 2 %"
 
-N052 · It can run a pension fund through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand. It must have made a profit for three years, and its net bad loans may be at most three per cent.
+N052 · The third is a pension fund, but only through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent.
 
 > 1 C: "PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %"
 
-N053 · And it can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
+N053 · And the fourth is gold. A bank can take it as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
 
 > 1 C: "GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports"
 
@@ -236,7 +236,7 @@ N054 · The medium-term and long-term gold deposits ended in March twenty twenty
 
 > 1 C: "Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice"
 
-N055 · Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries.
+N055 · One word is left for all of them. Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries.
 
 > 1 C: "FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds"
 
@@ -244,13 +244,13 @@ N056 · RBI and SEBI are not intermediaries. They are regulators.
 
 > 1 C: "NOT intermediaries: RBI, SEBI, IRDAI (regulators)"
 
-N057 · A bank, a mutual fund, SEBI. Which one is not a financial intermediary?
+N057 · An insurance company, a bank, a mutual fund, IRDAI. Which one is not a financial intermediary?
 
-> 1 C: "Bank · mutual fund · SEBI → not an intermediary?" · H: 6 s
+> 1 C: "Insurer · bank · mutual fund · IRDAI → not an intermediary?" · H: 6 s
 
-N058 · SEBI.
+N058 · IRDAI. It watches over the insurers.
 
-> 1 C: "SEBI"
+> 1 C: "IRDAI (regulator)"
 
 ## Wyra, Errupalem Commercial Bank
 
@@ -358,6 +358,6 @@ N083 · Now he wants to buy the smaller flat after all. For a part of the price 
 
 > 1 C: "Homework: a home loan: what does the bank look at first?"
 
-N084 · Lokesh would not sell it, by the way. Not for eight hundred.
+N084 · Lokesh would not sell his framed paper share, by the way. Not even for eight hundred electronic ones.
 
 > 1 C: "Next: the home loan"

@@ -20,7 +20,7 @@ A direct tax. || Direct (corporate tax)
 And the tax on a bar of soap, direct or indirect? || Tax on a bar of soap → ? || 5
 Indirect. || Indirect
 In twenty seventeen many small taxes on goods and services became one, the Goods and Services Tax, G-S-T. But a few things were left out of it. || GOODS AND SERVICES TAX (GST): one tax on supply
-The first one is liquor for drinking. || OUTSIDE GST: LIQUOR for drinking
+The first one is alcoholic liquor for drinking. || OUTSIDE GST: LIQUOR for drinking
 Then five fuels: crude oil, petrol, diesel, natural gas, and jet fuel. || CRUDE OIL · PETROL · DIESEL · NATURAL GAS · jet fuel
 And some other taxes also stay separate. Stamp duty on a house deed, customs duty at the border, and electricity duty. || STAMP DUTY · basic CUSTOMS duty · ELECTRICITY duty · property tax
 Petrol, soap, umbrellas. Which one is outside G-S-T? || Petrol · soap · umbrella → outside GST? || 5
@@ -37,7 +37,7 @@ The year in which you earned the money was called the previous year. || OLD: PRE
 The next year, in which that income was assessed, was called the assessment year. || OLD: ASSESSMENT YEAR = the NEXT year, when it is assessed
 So for income earned in twenty twenty-four to twenty-five, the assessment year was twenty twenty-five to twenty-six. || Earned 2024-25 → Assessment Year 2025-26
 Now there is only one, the tax year. It runs from the first of April to the thirty-first of March. || NEW: one TAX YEAR = 1 April to 31 March
-The old names are used for the last time for income earned up to March twenty twenty-six. || Last old one: FY 2025-26 = Assessment Year 2026-27 (Act of 1961)
+The old names are used for the last time for income earned up to March twenty twenty-six, whose assessment year is twenty twenty-six to twenty-seven. || Last old one: FY 2025-26 = Assessment Year 2026-27 (Act of 1961)
 Income earned from April twenty twenty-six belongs to tax year twenty twenty-six to twenty-seven. || From 1 April 2026: TAX YEAR 2026-27 (Act of 2025)
 And if Ganesh starts a new business in the middle of the year, its first tax year begins on that day, and still ends on the thirty-first of March. || New business: starts on that day, ends on 31 March
 Under the old law, somebody earned money in twenty twenty-one to twenty-two. What was the assessment year? || Old law: earned in 2021-22 → assessment year? || 7
@@ -47,12 +47,12 @@ Twenty twenty-six to twenty-seven. || 2026-27
 ## Who is a person?
 Now we know the year. But who has to pay? The law says, every person. And in tax law a person is not only a human being. || "PERSON" in the tax law
 It can be an individual, a Hindu undivided family, a company, or a firm. || INDIVIDUAL · HINDU UNDIVIDED FAMILY (HUF) · COMPANY · FIRM (also LLP)
-It can be an association of persons, a group coming together to earn, or a local authority like a town council, and the last kind is an artificial juridical person, for example a temple trust. || ASSOCIATION OF PERSONS · LOCAL AUTHORITY · ARTIFICIAL JURIDICAL PERSON
+It can be an association of persons, a group coming together to earn, or a local authority like a town council. And the seventh kind is an artificial juridical person, for example a temple trust. || ASSOCIATION OF PERSONS · LOCAL AUTHORITY · ARTIFICIAL JURIDICAL PERSON
 That makes seven kinds. In the old Act this was section two, thirty-one. In the new Act it is section two, seventy-seven. || Old: SECTION 2(31) (asked 17 times) · new: SECTION 2(77)
 Two brothers run a firm. Is that firm a person under the tax law? || Firm of two brothers = person? || 5
 Yes. || Yes
 Every taxpayer needs a number, the PAN. It has ten characters: five letters, four digits, and one letter. || PAN: 10 characters: 5 letters + 4 digits + 1 letter
-And a bank, for example, deducts tax from the interest of its customers and pays it to the government. Everybody who does that needs a second number, the TAN. || TAN: for those who DEDUCT tax: 4 letters + 5 digits + 1 letter (asked 5 times)
+And a bank, for example, deducts tax from the interest of its customers and pays it to the government. Everybody who does that needs a second number, the TAN, which stands for Tax Deduction and Collection Account Number. || TAN: for those who DEDUCT tax: 4 letters + 5 digits + 1 letter (asked 5 times)
 The TAN also has ten characters, but in a different order: four letters, five digits, and one letter. || PAN 5-4-1 · TAN 4-5-1
 A number begins with four letters, and five digits follow. Is it a PAN, or a TAN? || 4 letters, 5 digits, 1 letter → PAN or TAN? || 5
 It is a TAN. || TAN
@@ -64,7 +64,7 @@ The deductions can never be more than the gross total income. || Deductions cann
 And he does not pay everything at the end of the year. If his tax for the year is ten thousand rupees or more, he must pay it in four parts, in advance. That is advance tax. || ADVANCE TAX: if the tax is Rs 10,000 or more
 By the fifteenth of June, fifteen per cent; by the fifteenth of September, forty-five per cent in total; by the fifteenth of December, seventy-five per cent in total; and by the fifteenth of March, all of it. || 15 JUNE 15 % · 15 SEPTEMBER 45 % · 15 DECEMBER 75 % · 15 MARCH 100 %
 And if somebody files their income tax return late, there is a fee of up to five thousand rupees, though if the total income is not more than five lakh, the fee is one thousand. || Late return: Rs 5,000 · income up to Rs 5 lakh: Rs 1,000
-The tax of a shop for the year is forty thousand rupees. How much must be paid by the fifteenth of December? || Tax Rs 40,000 → paid by 15 December? || 9
+Now let us check that advance-tax rule: the tax of a shop for the year is forty thousand rupees. How much must be paid by the fifteenth of December? || Tax Rs 40,000 → paid by 15 December? || 9
 Thirty thousand. || 75 % = Rs 30,000
 ## Asifabad, Vattivagu Commercial Bank
 Now some practice. In Asifabad, Srija of Vattivagu Commercial Bank helps customers at a table with a sign, tax questions. || Case: Vattivagu Commercial Bank, Asifabad · Srija

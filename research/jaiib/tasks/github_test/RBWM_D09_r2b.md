@@ -74,13 +74,13 @@ No, not in cash. He must pay from his account or by cheque.
 
 There is also a smaller role, the referral. The bank only sends the customer to another company, and the bank's name may not appear on that company's papers.
 
-And the bank may not attract customers with lotteries or foreign trips. Only a small gift for borrowers is allowed, worth up to two hundred and fifty rupees.
+And the bank may not attract customers with lotteries or foreign trips. Even for borrowers, only a small gift worth up to two hundred and fifty rupees is allowed.
 
 Now let us look at mutual funds. Before Chethan may sell them, he must pass an exam, the NISM Series five A.
 
 He sends the customer's form to the mutual fund, or to its registrar, the company that keeps the fund's records.
 
-The bank may not buy units back from one customer and sell them to the next.
+Because the bank is only a distributor, it may not buy units back from one customer and sell them to the next.
 
 And it must keep the customers' units separate from its own investments.
 
@@ -100,9 +100,9 @@ A company has rank one hundred and eighty by size. Is it large cap, mid cap or s
 
 Mid cap.
 
-A fund that buys shares, bonds and gold together is called a hybrid or multi-asset fund.
+One more fund name to know before we move on: a fund that buys shares, bonds and gold together is called a hybrid or multi-asset fund.
 
-Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things. Its board must approve a written policy. The insurance authority must give a licence. And a deposit must be kept with another bank.
+Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things. Its board must approve a written policy. The insurance authority must give a licence. And it must keep a fixed deposit with another bank.
 
 But if it wants to be the insurer and bear the risk, it needs a subsidiary or a joint venture. And its own net worth must be at least one thousand crore rupees.
 
@@ -120,7 +120,7 @@ No.
 
 How does an insurer know what premium to charge? It calculates how many people of an age die or fall ill in a year. This is called actuarial science.
 
-Now Jayamma. She is sixty-two, and she wants health insurance for herself and her sister. Should it be one policy for both, or one for each?
+Now take a health insurance case. Jayamma is sixty-two, and she wants health insurance for herself and her sister. Should it be one policy for both, or one for each?
 
 One policy with one amount that the whole family shares is called a family floater.
 
