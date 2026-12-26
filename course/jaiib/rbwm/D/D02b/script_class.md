@@ -116,7 +116,7 @@ N025 · And is the interest tax-free, because it comes from the government? Many
 
 > 1 C: "TAX-FREE? NO: interest is TAXABLE (asked 3 times)"
 
-N026 · There was once a savings bond of the government with seven point seven five per cent. It was sold from January twenty eighteen to May twenty twenty, and the word taxable was even in its name.
+N026 · There was once a savings bond of the government with seven point seven five per cent. It was sold from January twenty eighteen to May twenty twenty, from one thousand rupees upwards, and the word taxable was even in its name.
 
 > 1 C: "7.75 % SAVINGS (TAXABLE) BONDS, 2018: 10 January 2018 to 28 May 2020 · from Rs 1,000 · minors through guardians"
 

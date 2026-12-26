@@ -52,9 +52,9 @@ The basic aim is the highest return for the lowest risk.
 
 Before you buy anything, look at four things. The return, the risk, the safety, and the liquidity, that is, how quickly you can turn it into money.
 
-Also think about the time and the tax.
+Also think about the time and the tax, although the textbook does not count them among the basic elements.
 
-The options often contain one word that does not belong to these elements. Hedging, for example. It is a tool against risk, and not an element of an investment.
+The options often contain one word that does not belong to these elements. Hedging, for example. It is a tool against risk, and not an element of an investment. And if hedging is not there, but taxability is, then taxability is the odd one out.
 
 And never believe anybody who promises the highest return together with full safety. You cannot have both.
 

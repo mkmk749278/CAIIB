@@ -88,11 +88,11 @@ N018 · Then it gave each bank a rating. There were four grades: high, above ave
 
 > 1 C: "CODE COMPLIANCE RATING: HIGH · ABOVE AVERAGE · AVERAGE · BELOW AVERAGE"
 
-N019 · An old question asks, which grade is seventy-five out of a hundred? The answer was above average.
+N019 · An old question asks, which grade is seventy-five out of a hundred? The answer was above average. Below sixty was below average, from sixty to seventy-five average, from there to eighty-five above average, and more than that was high.
 
-> 1 C: "75 out of 100 → ABOVE AVERAGE (as recalled)"
+> 1 C: "75 out of 100 → ABOVE AVERAGE (as recalled) · bands: below 60 · 60 to 75 · 75 to 85 · 85 to 100"
 
-N020 · Another old question asks where most of the points came from. From customer centricity, that is, whether the bank puts the customer first.
+N020 · Another old question asks for the points of the five parts. Customer centricity had the most, thirty. That is, whether the bank puts the customer first. Then came transparency with twenty-two and information with twenty, grievance redressal with fifteen, and customer feedback with thirteen.
 
 > 1 C: "Points as recalled: Customer centricity 30 · Transparency 22 · Information 20 · Grievance redressal 15 · Feedback 13"
 

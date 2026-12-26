@@ -134,7 +134,7 @@ Banks have tie-ups with car dealers, builders, colleges, and employers.
 
 What is the advantage? It costs less to win each customer. And the loan is quicker, because the bank has already checked the building or the college.
 
-The bank may be called the preferred financier, and it may keep a counter in the showroom. Both are allowed.
+The bank may be called the preferred financier, and it may keep a counter in the showroom. It may also lend the dealer money for the cars that he has not sold yet. All of this is allowed.
 
 But careful. The dealer would like a high price, so the bank must value the car or the flat itself.
 

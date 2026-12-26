@@ -148,6 +148,8 @@ Vanajakshi asks, and what about property? I would like to own a piece of an offi
 
 There is the real estate investment trust, R-E-I-T, called a reet. It owns buildings, rents them out, and shares the rent with its investors.
 
+Do not mix it up with a real estate fund. The trust owns the buildings itself, and shares the rent. The fund usually only buys shares of property companies.
+
 Even small investors can join, with little money.
 
 It is regulated by SEBI, not by RBI.
