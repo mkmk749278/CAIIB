@@ -170,7 +170,7 @@ N035a · Old books also want a list on the website every three months. That has 
 
 > 1 C: "Quarterly upload within 15 days ✗ dropped, 1 Jul 2022 (rule 13(b))"
 
-N036 · With it goes a statement that comes from our bank: this is the foreign money that she received. It goes to the central government.
+N036 · With these annual accounts goes a statement from our bank, certifying the foreign money that she received. All of it goes to the central government.
 
 > 1 C: "Statement of foreign contribution certified by the BANK → Central Government"
 
@@ -182,7 +182,7 @@ N038 · And if she breaks a rule? The registration can be suspended for a while.
 
 > 1 C: "SUSPENSION: no new money · up to 25 % of the unspent amount, only with Central Government approval"
 
-N039 · If it is cancelled for good, she loses all of it. What was not used goes to an authority of the State.
+N039 · If it is cancelled for good, she loses all of it. The unspent money goes to an authority that the government has named.
 
 > 1 C: "CANCELLATION: unspent contribution and assets vest in the prescribed authority"
 
@@ -220,7 +220,7 @@ N047 · Ten lakh.
 
 > 1 C: "Rs 10,00,000"
 
-N048 · Then the clerk of a judge. A university in Toronto invites the judge, and it pays everything directly, the flight and the hotel. The clerk says, no money comes to him, so nobody need be asked. Is that so?
+N048 · Then the clerk of a judge. A university in Toronto invites the judge, and it pays everything directly, the flight and the hotel. The clerk says, no money comes to the judge, so we need not ask anybody. Is that right?
 
 > 1 C: "Q3. Hospitality in kind to a judge · permission?" · H: 6 s
 
@@ -284,11 +284,11 @@ N062 · Lay the letters down, and tell me four things. One. Which Act did the la
 
 > 1 C: "Memory 1: FCRA 2010 replaced?" · H: 5 s
 
-N063 · The one of nineteen seventy-six. Second. A registration is suspended. How much of the unspent money may still be used, and with whose yes?
+N063 · The one of nineteen seventy-six. Second. A registration is suspended. How much of the unspent money may still be used, and with whose approval?
 
 > 1 C: "1976 Act · Memory 2: during suspension?" · H: 7 s
 
-N064 · A quarter, with the central government's approval. Third. Before which day must a house abroad have been bought, so that no rule touches it?
+N064 · A quarter, with the central government's approval. Third. Before which date must a house abroad have been bought, so that this rule does not touch it?
 
 > 1 C: "25 %, Central Government · Memory 3: old property abroad, date?" · H: 6 s
 
