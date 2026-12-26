@@ -107,6 +107,16 @@ def pickup(st, jobs, box_files):
     return out
 
 
+def fetch(box, i, name, folder):
+    """One answer from a Gemini's own folder to its request, as text. (26 Dec 2026: a Google Doc copied as it is became a real Word file,
+    and every reader of the answers saw only bytes.)"""
+    if name.endswith('.docx'):
+        for where in ('gd:', 'gd,shared_with_me=true:'):
+            text = rc('cat', '--drive-export-formats', 'txt', f'{where}{box}/{name[:-5]}.txt', check=False)
+            if text.strip(): return put(f'{folder}/{name[:-5]}', text)
+    rc('backend', 'copyid', 'gd:', i, f'gd:{folder}/{name}')
+
+
 def boxes():
     out = {}
     for g, c in CFG['geminis'].items():
@@ -395,7 +405,7 @@ def round_(dry=False):
     now = time.time(); st, jobs = load(), scan(); before = json.dumps(st, sort_keys=True)
     try:
         new = pickup(st, jobs, boxes())
-        for g, i, name, folder in ([] if dry else new): rc('backend', 'copyid', 'gd:', i, f'gd:{folder}/{name}'); print(f'collected {name} of Gemini {g}')
+        for g, i, name, folder in ([] if dry else new): fetch(CFG['geminis'][g]['box'], i, name, folder); print(f'collected {name} of Gemini {g}')
         if new and not dry: jobs = scan()
     except RuntimeError as e: print(f'collecting failed, next round: {e}', file=sys.stderr); st = load()
     if not CFG['live']: jobs = {k: j for k, j in jobs.items() if j['slug'].startswith('POOL_HELLO_G')}

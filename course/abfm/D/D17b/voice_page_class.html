@@ -1,0 +1,150 @@
+<title>D17b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D17b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D17b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Seventy-two lakh + Five words with V + The kitchen with a hundred pots + The lake and the bottle + May the bank go into the cloud? + What's it good for? + Fish on the move + The quick round + Many pots (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "Five thousand dryers. Each one sends a number every minute. How many is that in one day? Take your calculator. Seventy-two lakh. In one day. And that's without the pictures. Kabir writes the number on the wall, and Yazhini wipes it off, because it frightens her. You can buy a bigger machine for that. And next year an even bigger one. Or you do it like in the kitchen at a temple festival. Not one giant pot, but a hundred small ones, and a hundred cooks. That's the whole idea of big data. Today, five words with V, the names of the cooks, and whether a bank may put its data into somebody else's kitchen. When's something big? Not simply when it's a lot. An American wrote it down in two thousand one, Doug Laney, first with three words. How much, how fast, and how mixed. How much there is, that's volume. That it comes every minute, without a break, that's velocity. And that there are numbers, pictures and voices among it? It starts with a V, too. Variety. Two more were added later. Dryer number four hundred always sends minus nine. Can I believe it? That's veracity. In Latin, verus, true. And the fifth is value. What do I get out of it? If it's nothing, then you've only got a full disk. Listen, and tell me the V for each. A thousand new pictures a second. Then, half the addresses are wrong. And then, mails, videos and tables, all together. Velocity, veracity, variety. Many mix up two of them. Variety means many kinds. Veracity means true. And now an exam question. Which of these is not a characteristic of big data: volume, velocity, variety, or veracity? None of them. All four are genuine characteristics of big data, so the question itself was wrong. If you see that, look for something that isn't on the list of five. And the many kinds have three names. A table with rows and columns is orderly, structured. A video isn't, unstructured. And something in between, with labels but without a table, like the messages of the dryers? Semi-structured. Now to the cooks. The most famous kitchen is called Hadoop. You take a hundred cheap, ordinary computers, and cut the data into blocks. Each one gets a few. What if one of the hundred breaks? So every block is lying on several machines, usually three. If one dies, nobody notices. In this kitchen there are two kinds of helpers. One, the NameNode, has a book in which it says which block's lying where. She doesn't cook at all. The others, the DataNodes, have the blocks, and hand them out when somebody asks. Now test this: it's a favourite exam question. A customer's photo has to be read. Who gives the block out, the NameNode or a DataNode? The DataNode. It stores the real blocks, reads them and writes them. That's its main job. And one man stands at the door and shares out the work. You take these four machines, you wait ten minutes. He stores nothing himself. His name is YARN. Who knows where the block is? Who has it? Who shares out the machines? NameNode, DataNode, YARN. The first way of cooking inside Hadoop, called MapReduce, was slow. After every step the cook put everything into the cupboard and took it out again. The new one is called Spark. It keeps everything on the table, that's the working memory. Have a guess. How many times faster can it be, ten times or a hundred times? Sometimes a hundred times. So you take Spark when it has to be quick, to catch fraud at once, or for machine learning. A bank calculates all interest once, overnight. A bank checks every card payment in the same second. Which kitchen for which? The old one is enough for the night. For the second you need Spark. Before we see where to store all this data, one quick word on databases. A normal database wants everything in tables. Letters and family trees don't fit into them. For that there are databases without tables. NoSQL. And where do you keep it all? Think of water. In the bottle, it's clean, filtered, with a label on it. That's the warehouse. Before something gets in, it's cleaned. That's schema on write. A lake takes in everything as it comes. Rain, leaves, fish. You clean it only when you want to drink. That's schema on read. That's a data lake. You know ETL, extract, transform, load. That's the way of the bottle. In the lake it's the other way round. First load, then transform. So what do the three letters become? ELT. All the camera pictures of the dryers, nobody knows yet for what. The yearly figures for RBI. Lake or bottle? Lake, bottle. And some want both in one, the wide lake and the order of the bottle. They've called it a lakehouse. And if nobody looks after a lake? Pictures lie next to lists, and after a year nobody finds anything. Then it's called a data swamp. What was missing, more data, or a catalogue? A catalogue. They really say swamp. A hundred machines of your own are expensive, and most days they'd stand around. You can rent them. By the hour, from a large supplier. That's the cloud. Swathi's boss is afraid. Our customers' accounts in somebody else's house? Never. And the new fraud program needs a hundred machines, but only on festival days. What would you do? Both. The accounts stay on the bank's own machines. And the great load of the festival days goes to the rented ones. That's called hybrid. What's the main advantage when a bank joins its old system with the cloud? It's cheaper in any case. It never fails. Or, it's flexible and still safe. Flexible and safe, both at once. It's not free, though. Two worlds have to fit together. And the worries with big data? Bad data. High costs. Separate data silos that do not fit together. Too few people who can do it. And data protection. In one past exam question, an option says limited privacy concerns. Is that a real worry? No. Limited worries aren't worries. Privacy is a large one. That was the wrong option. Now, where do banks and businesses actually use big data? Catch fraud within seconds. Know every customer across all counters and channels. Send lorries by the shortest way. Repair a machine before it breaks. Serving customers, catching fraud, or a better supply chain. For which of them do you use it? For all of them. And what's not a use, but a tool? Fraud detection, or Hadoop? Hadoop. Don't mix up the kitchen with the meal. A case, five marks. Konkan Fish Links brings fish from Ratnagiri to nine cities, in cold lorries. Every lorry sends its temperature every second. The drivers send voice messages. Sushma looks after the computers, Bernard after the customers. One. Every second. And voice as well as numbers. Which two Vs? Velocity and variety. Two. Everything goes unsorted into one store, and is only put in order when somebody needs it. What's that called, and is it ETL or ELT? A data lake, ELT. Three. If a lorry gets warm, the warning has to come at once. MapReduce or Spark? Spark. Four. Wages and bank data stay in the house, the rest runs on rented machines. Which kind of cloud? Hybrid cloud. Five. One of the machines breaks. Are the data on it lost? No. There are copies on others. Six short ones. One. Who wrote down the first three Vs? Doug Laney. Two. Which V asks for trust? Veracity. Three. The one with the book, NameNode or DataNode? NameNode. Four. What's YARN there for? It shares out the machines. Five. Schema on read, lake or warehouse? Lake. Six. Databases without tables? NoSQL. Yazhini writes the number on the wall again. Seventy-two lakh. It doesn't frighten her any more. Tell her the five words, the three helpers in the kitchen, and the lake and the bottle. How much, how fast and how mixed. How true, and what for. The book, the blocks and the man at the door. The lake is raw, the bottle's clean. And you have a kitchen of your own, with a rented one for the festival. Think of your own phone. How many pictures are on it, and how many do you ever look at? Which V is missing? A hundred small machines, says Yazhini. And who looks at all that? Kabir turns his screen round. A page with the name Thulir on it. Since this morning, eleven people have looked at it, he says. And nine of them left after four seconds."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

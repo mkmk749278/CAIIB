@@ -1,0 +1,150 @@
+<title>D36b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D36b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D36b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The phone in his hand + Who may investigate + The first yes + Into your books + The second yes + The judge + And the Lokpal + Silk in Chintamani + The quick round + Under the tamarind (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "Have you been asked for a bribe? it says on the wall. Below it there's a number. Raghu's got the phone in his hand, and his thumb's over the last digit. And what happens then, if I press? he asks. Then a whole machine starts. Police, a permission, a judge. And somewhere in it they come to you, Priyanka, and want to see an account. Today it's the last piece of this paper, on the Prevention of Corruption Act: who is allowed to investigate and try a case, and who has to say yes first. Each police force has a minimum rank that is allowed to investigate a corruption case. In the CBI, at least an inspector. In a big city? An assistant commissioner. And everywhere else a deputy superintendent. In the CBI, in Bengaluru, and in Tumakuru, what is the minimum rank at which a police officer may investigate? Inspector, assistant commissioner, deputy superintendent. May an inspector in Tumakuru never do it, or can the State Government allow him to? The State Government can authorise him. Then he may. And from the class before, under the I-T Act, who could investigate? An inspector. An officer gave a permit, and later people say, that was dishonest. May the police start at once to look into this decision, or do they have to ask somebody first? They have to ask first. They need an approval. From whom? From his Government, or from whoever can dismiss him. How long do they have for the answer? Three months, and one more if it's necessary. And if Mr. Bhat's caught with the envelope in his hand? Do they have to ask then, too? Then they need no approval. Now they come to your bank. They want to see the account of Mr. Bhat. What rank do they need for that? Higher than before. Superintendent of police. Or somebody whom he's specially authorised. They'd like to see his wife's account as well. She's suspected of keeping it for him. May they, or only his own? They may, hers as well. Can you refuse by saying it is confidential under bank secrecy? No. You've got to help. A deputy superintendent stands at your counter with written authorisation from his superintendent. Is that enough? Then it's all right. Now the police have finished their investigation, and the case is ready to go to court. May the judge begin now, or does it need a second yes? It needs a second yes. That's called sanction. From whom? You know it already. And in how long? Three months, and one more. Mr. Bhat's been retired since last year. Is it needed for him as well, or only for people in office? For him as well, since twenty eighteen. Say there was a small mistake in the sanction. Does the whole judgment fall because of that? Only if there really was an injustice. Now the two yeses. One before the investigation, one before the court. What's each one called? Approval, sanction. Not every judge can try this case: only a Special Judge appointed by the Government for it. And what did he have to be before, a magistrate or a sessions judge? A sessions judge, an additional one or an assistant one. Does he hear it once a month, or day by day? Day by day, if he can. And how long should he take to finish the trial, two years or five? Two years. And if the trial cannot finish in two years? Each time six months more, up to how much altogether, four years or ten? Four years. May the accused speak for himself, on oath, or must he keep quiet? He may, if he wants. If he doesn't want to, nobody may hold it against him. A case can also go from one special judge to another. Who orders that, the Government or the High Court? The High Court. And if somebody isn't satisfied with the judgment? Does he go to the High Court, or straight to the Supreme Court? To the High Court, too. Besides the police, there is also another forum in Delhi: the Lokpal, for complaints against very senior public officials. How long after the act can someone still complain there? Seven years. And how does the complaint get there? Must she travel to Delhi with it? No. Online, by post, or by hand. A case, five marks. In Chintamani, Mr. Ghouse in the silk office is caught with ten thousand in his hand. One. Does the police need an approval for the investigation? No. Two. Who may lead it there, at least? A deputy superintendent. Three. An inspector asks at the bank for his account, without any paper. Is that enough? That isn't enough. A superintendent, or his authority. Four. He retires. Is a sanction needed before the trial? Yes. Five. Who tries him? A Special Judge. Six short ones. One. The trial should be over in? Two years. Two. Rank for looking into the bank's books? Superintendent of police. Three. Rank in the CBI? Inspector. Four. Sanction within? Three months, plus one. Five. The appeal goes to? The High Court. Six. The Lokpal, how many years? Seven. On Sunday they're all sitting under the tamarind. Nagaveni and her brother, with Raghu, Kavya and Priyanka. The coconut biscuits are going round. Now for the last time, says Mr. Sadashiva. Who may investigate? What are the two yeses? And who judges? An inspector in the CBI, an assistant commissioner in a big city. And everywhere else a deputy superintendent. There's an approval before the investigation, and a sanction before the court. For the bank's books it's a superintendent. And the one who judges is the special judge. And your task for this time? Go back to the very first scene of this module, to the promise on the road, and see how much more you see in it now. Every one of these laws began with somebody who asked, who promised what to whom? Keep asking that, at your counter and in the exam hall. Now rest a little. Then answer the past questions, one after the other, and you'll meet all these people again."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

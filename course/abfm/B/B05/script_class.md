@@ -24,7 +24,7 @@ N003 · Yesterday we had the first bar, the fixed costs in the workshop. Today c
 
 ## Same profit, other pockets
 
-N004 · Both firms earn eight crore before interest and tax. Shailaja has no loan. So out of eight crore, a quarter goes as tax, and six crore are left. For fifty lakh shares, that's twelve rupees a share.
+N004 · Both firms earn eight crore before interest and tax. Shailaja has no loan. So out of eight crore, a quarter goes as tax, and six crore is left. For fifty lakh shares, that's twelve rupees a share.
 > 2 B: "Varada: 8 − 0 = 8 → after 25% tax 6 crore ÷ 50 lakh shares = ₹12 a share"
 
 N005 · The neighbour borrowed a great deal. Four crore interest each year. So eight minus four is four, after tax three. And he has only thirty lakh shares. Ten rupees each.
@@ -51,13 +51,13 @@ N011 · Shailaja loses ten per cent, and he loses twenty. There is the empty gar
 
 ## How long is the second bar?
 
-N012 · You can guess it. E-B-I-T, divided by what is left after interest. Eight by four, two. The degree of financial leverage.
+N012 · You can guess it. E-B-I-T, divided by E-B-T, that's what is left after interest. Eight by four, two. The degree of financial leverage.
 > 3 B: "DEGREE OF FINANCIAL LEVERAGE (DFL) = EBIT ÷ (EBIT − INTEREST) = EBIT ÷ EBT = 8 ÷ 4 = 2"
 
 N013 · E-B-T is only earnings before tax, so interest is off, tax not yet.
 > 3 C: "EBT = EARNINGS BEFORE TAX = EBIT − interest"
 
-N014 · Or in words. The change of the E-P-S in per cent, divided by the change of the E-B-I-T in per cent. This sentence alone came seven times.
+N014 · Or in words. The percentage change in E-P-S, divided by the percentage change in E-B-I-T. This sentence alone came seven times.
 > 3 C: "DFL = % change in EPS ÷ % change in EBIT"
 
 N015 · Put both bars side by side. The first goes from sales to E-B-I-T, the second from E-B-I-T to E-P-S. They meet in the middle.
@@ -183,10 +183,10 @@ N050 · Now you try. Sales forty lakh, all operating costs thirty-one lakh, and 
 N051 · Nine by three. Three times.
 > 7 B: "(40 − 31) ÷ 3 = 3 times"
 
-N052 · And he looks at three other small ratios. Debt by equity. How many rupees of borrowed money stand beside one rupee of our own?
+N052 · As a banker, Tejas also checks three other quick leverage ratios. Debt by equity. How many rupees of borrowed money stand beside one rupee of our own?
 > 7 C: "DEBT-EQUITY RATIO = DEBT ÷ SHAREHOLDERS' EQUITY"
 
-N053 · Then the whole assets by equity. The equity multiplier. If debt and equity are forty each, then eighty by forty, two. It is always one more than the ratio before.
+N053 · Next, total assets divided by equity—that is the equity multiplier. If debt and equity are forty each, then eighty by forty, two. It is always one more than the ratio before.
 > 7 B: "EQUITY MULTIPLIER = TOTAL ASSETS ÷ EQUITY = 80 ÷ 40 = 2 = 1 + D/E"
 
 N054 · And it comes back in the DuPont formula. There the return on equity is split into three parts, and this is the third.
@@ -240,7 +240,7 @@ N067 · Two.
 N068 · The garage in Hubballi is empty, so we have room for six quick questions.
 > 9 S: an empty garage
 
-N069 · One. Change of E-P-S by change of E-B-I-T. What is it called?
+N069 · One. Percentage change in E-P-S divided by percentage change in E-B-I-T. What is it called?
 > 9 C: "Q1. %ΔEPS ÷ %ΔEBIT = ?" · H: 5 s
 
 N070 · Degree of financial leverage.

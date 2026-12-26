@@ -1,6 +1,6 @@
-# D36b · "A Number on the Wall" · CLASS EDITION (r1, with cue sheet)
+# D36b · "A Number on the Wall" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D28.2, D28.5 to D28.7 — Prevention of Corruption Act: special judges, investigation, approval and sanction, bankers' books, appeal; Lokpal complaint.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Raghu (he); Nagaveni (she); Kavya (she); Priyanka (she); Mr. Sadashiva (he); Chandrappa (he); the officer Mr. Bhat (he); see `story_D.md` and `D_status.md`. Last class of the paper.
@@ -18,20 +18,20 @@ N001 · Have you been asked for a bribe? it says on the wall. Below it there's a
 N002 · And what happens then, if I press? he asks.
 > 1 S: a notice on a wall, a thumb over a phone
 
-N003 · Then a whole machine starts. Police, a permission, a judge. And somewhere in it they come to you, Priyanka, and want to see an account. Today it's the last piece of this paper. Who's allowed to do what, and who's got to say yes first.
+N003 · Then a whole machine starts. Police, a permission, a judge. And somewhere in it they come to you, Priyanka, and want to see an account. Today it's the last piece of this paper, on the Prevention of Corruption Act: who is allowed to investigate and try a case, and who has to say yes first.
 > 1 C: "WHO investigates? · who must say YES first? · WHO judges? · your BANK's books?"
 
 
 ## Who may investigate
 
-N004 · Each police force has a lowest rank that may do it. In the CBI, at least an inspector. In a big city? An assistant commissioner.
+N004 · Each police force has a minimum rank that is allowed to investigate a corruption case. In the CBI, at least an inspector. In a big city? An assistant commissioner.
 > 2 C: "ASSISTANT COMMISSIONER · DEPUTY SUPERINTENDENT"
 
 N005 · And everywhere else a deputy superintendent.
 > 2 C: "ASSISTANT COMMISSIONER · DEPUTY SUPERINTENDENT"
 
 N006 · In the C-B-I, in Bengaluru, and in Tumakuru, what is the minimum rank at which a police officer may investigate?
-> 2 C: "CBI = ? · BENGALURU = ? · TUMAKURU = ?" · H: 6 s
+> 2 C: "CBI = ? · BENGALURU = ? · TUMAKURU = ?" · H: 9 s
 
 N007 · Inspector, assistant commissioner, deputy superintendent.
 > 2 C: "INSPECTOR · ASSISTANT COMMISSIONER · DEPUTY SUPERINTENDENT"
@@ -87,7 +87,7 @@ N022 · Can you refuse by saying it is confidential under bank secrecy?
 N023 · No. You've got to help.
 > 4 C: "✗ must ASSIST"
 
-N024 · A deputy superintendent stands there with a paper from his superintendent. Is that enough?
+N024 · A deputy superintendent stands at your counter with written authorisation from his superintendent. Is that enough?
 > 4 C: "DEPUTY SUPERINTENDENT with a letter from his SUPERINTENDENT → ?" · H: 4 s
 
 N025 · Then it's all right.
@@ -96,7 +96,7 @@ N025 · Then it's all right.
 
 ## The second yes
 
-N026 · They've finished. Now it should go to court. May the judge begin now, or does it need a second yes?
+N026 · Now the police have finished their investigation, and the case is ready to go to court. May the judge begin now, or does it need a second yes?
 > 5 C: "may the COURT start at once?" · H: 4 s
 
 N027 · It needs a second yes. That's called sanction.
@@ -150,7 +150,7 @@ N041 · And how long should he take to finish the trial, two years or five?
 N042 · Two years.
 > 6 C: "2 YEARS"
 
-N043 · And if it doesn't work? Each time six months more, up to how much altogether, four years or ten?
+N043 · And if the trial cannot finish in two years? Each time six months more, up to how much altogether, four years or ten?
 > 6 C: "+ 6 MONTHS each time, at most ? in all" · H: 4 s
 
 N044 · Four years.
@@ -177,13 +177,13 @@ N050 · To the High Court, too.
 
 ## And the Lokpal
 
-N051 · There's another door besides, in Delhi. The Lokpal, for complaints against very senior public officials. How long after the act can someone still complain there? Seven years.
+N051 · Besides the police, there is also another forum in Delhi: the Lokpal, for complaints against very senior public officials. How long after the act can someone still complain there? Seven years.
 > 7 C: "7 YEARS"
 
-N053 · And how does the complaint get there? Only by post, or online as well?
+N053 · And how does the complaint get there? Must she travel to Delhi with it?
 > 7 C: "complaint how?" · H: 4 s
 
-N054 · Online, by post, or by hand.
+N054 · No. Online, by post, or by hand.
 > 7 C: "ELECTRONICALLY · by POST · in PERSON"
 
 

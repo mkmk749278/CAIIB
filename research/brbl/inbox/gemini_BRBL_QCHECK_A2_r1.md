@@ -1,0 +1,23 @@
+qid,verdict,line,quote or what is missing
+A1.4-1,YES,A03:N006,"It started in March nineteen forty-nine as the Banking Companies Act."
+A1.4-9,YES,A03:N008,"whatever in them goes against this Act has no effect."
+A1.4-11,YES,A03:N027,"two crore rupees, or ten per cent of the company's paid-up capital"
+A2.3-8,YES,A03:N027,"two crore rupees, or ten per cent of the company's paid-up capital"
+A2.5-14,YES,A03:N077,"more than two crore, or more than ten per cent, whichever is less."
+A1.5-1,YES,A03b:N009,"That is why it is called the lender of last resort:"
+A1.5-2,YES,A03b:N007,"The RBI does not do retail banking for the public."
+A1.6-1,YES,A04:N007,"The primary regulator of the banks is the RBI"
+A1.6-2,YES,A04:N037,"The State Government has no control over co-operative banks. False."
+A1.6-3,YES,A04:N015,"Twenty-four hours, says the Constitution, in Article twenty-two."
+A1.6-4,YES,A04:N009,"Section seven of the RBI Act allows directions to the RBI"
+A1.6-6,YES,A04:N009,"First the Government must consult the Governor."
+A1.7-1,YES,A04:N039,"it does not touch the societies for long farm loans either."
+A1.7-2,YES,A04:N036,"the Multi-State Co-operative Societies Act of two thousand two, with a Central Registrar."
+A1.7-3,YES,A04:N036,"the Multi-State Co-operative Societies Act of two thousand two"
+A1.7-4,YES,A04:N007,"The primary regulator of the banks is the RBI"
+A1.8-1,YES,A04:N058,"The Central Government appoints him, says Mubina, and the Managing Director too."
+A1.8-2,YES,A04:N056,"Today the quarterly results stand in Regulation thirty-three of SEBI's Listing Obligations"
+A4.3-8,YES,A04:N079,"Every quarter, by Regulation thirty-three of SEBI's listing regulations."
+A4.3-9,YES,A04:N055,"Every quarter. In the old days it stood in clause forty-one"
+
+rows: 20

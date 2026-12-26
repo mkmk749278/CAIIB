@@ -57,7 +57,7 @@ N012 · And for how long's the new one there? A fresh three years?
 N013 · Only the rest. Two years.
 > 3 C: "only the REST of the term"
 
-N014 · In old books it says, only in public companies. Today?
+N014 · Old textbooks say this casual-vacancy rule applies only to public companies. What about today?
 > 3 C: "only PUBLIC companies?" · H: 4 s
 
 N015 · Private ones, too, since two thousand eighteen.
@@ -96,7 +96,7 @@ N024 · May one man stand in for two directors?
 N025 · No.
 > 4 C: "✗"
 
-N026 · While she's away her term runs out, and nobody chooses anybody new. Who counts as chosen again, she or the stand-in?
+N026 · While she's away her term ends, and the company automatically reappoints the retiring director. Who gets reappointed, she or the stand-in?
 > 4 C: "term ends while she's away → deemed re-appointed = SHE or the ALTERNATE?" · H: 4 s
 
 N027 · She.
@@ -135,19 +135,19 @@ N035 · He's going to be a director in three companies. How many numbers does he
 N036 · One. For life. Holding a second DIN is punishable.
 > 6 C: "1, for LIFE · a second one = penalty"
 
-N037 · His yes goes to the company, on Form DIR-two. And then to the Registrar, within how many days? Thirty.
+N037 · His written consent goes to the company on Form DIR-two. And then to the Registrar, within how many days? Thirty.
 > 6 C: "30 DAYS"
 
 
 ## The one who's there all day
 
-N039 · Tengina needs somebody now who leads it every day. Raghu. A managing director's a director who's been given large powers over the whole business. Is he counted as a director himself?
+N039 · Tengina needs somebody now who leads it every day. Raghu. A managing director is given large powers over the whole business. Is he counted as a director himself?
 > 7 C: "MANAGING DIRECTOR ( 2 ( 54 ) ): SUBSTANTIAL powers of management → is he a DIRECTOR?" · H: 4 s
 
 N040 · Yes.
 > 7 C: "✓"
 
-N041 · And one who works there full time, but only for one part, say for the factory?
+N041 · And if a director works there full time, only for one part like the factory—is he a managing director or a whole-time director?
 > 7 C: "full time in the company's EMPLOYMENT = ? director" · H: 4 s
 
 N042 · A whole-time director.
@@ -177,19 +177,19 @@ N049 · Is it different in a private company?
 N050 · No, five there, too.
 > 7 C: "✗ also 5"
 
-N051 · A managing director and a manager, both at once?
+N051 · Can a company have both a managing director and a statutory manager—meaning a second person in charge of the whole business—at the same time?
 > 7 C: "MD and MANAGER at the same time → allowed?" · H: 4 s
 
 N052 · No. One or the other.
 > 7 C: "✗ only ONE of them"
 
-N053 · May he run a second company at the same time? Never, or in one special case?
+N053 · May he run a second company at the same time? Never, only in a subsidiary, or in any company that asks him?
 > 7 C: "whole-time in TWO companies → allowed?" · H: 4 s
 
-N054 · Only in its subsidiary company.
+N054 · Only in a subsidiary of this company.
 > 7 C: "✗ except in a SUBSIDIARY"
 
-N055 · He was insolvent, ten years ago. It's all long paid. May he become managing director?
+N055 · Now check a strict disqualification rule. Suppose he was insolvent ten years ago, and it's all long paid. May he become managing director?
 > 7 C: "once INSOLVENT, long ago → managing director?" · H: 4 s
 
 N056 · No. Whoever was ever insolvent can't.
@@ -198,7 +198,7 @@ N056 · No. Whoever was ever insolvent can't.
 
 ## In your own bank
 
-N057 · In a private bank, there are stricter tenure limits. The chief, together with all his terms, at the most how long? Fifteen years.
+N057 · Now for banking specifically: in a private bank, RBI sets stricter tenure limits. The chief, together with all his terms, at the most how long? Fifteen years.
 > 8 C: "15 YEARS"
 
 N059 · And if he's a promoter or a large shareholder of the bank himself? Then twelve years at the most.

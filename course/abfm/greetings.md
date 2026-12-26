@@ -103,3 +103,6 @@
 | D19 | The buyer from Kochi asked how much coal the dryers save, and… | she asks. | Rajkot Vayu Grids (Devika, Harshad) |
 | D20b | On Tuesday, Yazhini's aunt sat at the counter with two lakh in… | Three hundred thousand megawatts, she says. | Kolhapur Dairy Union (Vaishali, Ajit) |
 | D18 | Eleven people have looked at the page. Nine left after four seconds.… | Can you get cheaper money for that? | Satpura Drip (Harsh, Aparna) |
+| D17b | Five thousand dryers. Each one sends a number every minute. How many… | And nine of them left after four seconds. | Konkan Fish Links (Sushma, Bernard) |
+| D14 | The arm lowers itself over the crate. Two fingers close around an… | Yazhini takes a breath and starts to list, and after the eleventh word Swathi… | Hinganghat Bale Works (Vikram, Shalini) |
+| D19b | Kabir puts a pot of water on the hotplate, with a thermometer… | If it may put a leaf on it. | Bhuj Salt Winds (Farida, Jignesh) |
