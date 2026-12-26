@@ -1,6 +1,6 @@
 # B22c · "Twenty Women and One Blue Book" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B22 (microfinance institutions, co-lending)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8 / 8 / 8.5 / 8.5 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B17.6, B17.7, B17.8 (NBFC-MFI, microfinance, co-lending).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Lalitamma (leader of a women's group), Mr Joseph. Case: Shahanur Commercial Bank, Anjangaon: Prachi, Meena and Suresh, Zubeida, Satpuda Micro Finance.
@@ -66,7 +66,7 @@ N013 · To carry this name, at least sixty per cent of their total assets must b
 
 > 1 C: "QUALIFYING ASSETS: at least 60 % of total assets"
 
-N014 · Until June twenty twenty-five it was seventy-five, and long before that eighty-five. The exam has asked with both.
+N014 · Until June twenty twenty-five it was seventy-five, and long before that eighty-five. Past questions have used both numbers.
 
 > 1 C: "Old: 75 % (until June 2025) · 85 % (2011)"
 
@@ -104,7 +104,7 @@ N022 · No. It needs sixty.
 
 ## Two lenders, one loan
 
-N023 · Mister Joseph has come too, on his scooter. I have the people here, he says to our manager Gowri, and you have the cheap money. Let us lend together.
+N023 · Mister Joseph from a finance company has come too, on his scooter. I have the people here, he says to our manager Gowri, and you have the cheap money. Let us lend together.
 
 > 1 C: "CO-LENDING ARRANGEMENT (CLA)"
 
@@ -136,11 +136,11 @@ N030 · And in the books? He gives the loan first. Within fifteen days our part 
 
 > 1 C: "Shares in both books within 15 CALENDAR DAYS of disbursement"
 
-N031 · If she is late, both of us mark her in the same way. One cannot call her good, and the other one bad.
+N031 · If she pays late, both of us must classify her loan in the same way. One cannot call it good, and the other one bad.
 
 > 1 C: "Same classification (SMA / NPA) in both books, borrower by borrower"
 
-N032 · And he may promise us a small cushion for the first losses. Up to five per cent.
+N032 · And if borrowers do not pay, he may promise to carry the first losses for us, as a cushion. Up to five per cent.
 
 > 1 C: "DEFAULT LOSS GUARANTEE by the originating lender: up to 5 %"
 
@@ -154,7 +154,7 @@ N034 · Ten per cent.
 
 ## Anjangaon, Shahanur Commercial Bank
 
-N035 · Now to another tree and another circle. In Anjangaon, where they grow betel leaves, Prachi of Shahanur Commercial Bank sits on the ground with a notebook.
+N035 · Now some practice, under another tree. In Anjangaon, where they grow betel leaves, Prachi of Shahanur Commercial Bank sits on the ground with a notebook.
 
 > 1 C: "Case: Shahanur Commercial Bank, Anjangaon · Prachi"
 
@@ -258,6 +258,6 @@ N059 · One of the women sells pickles. She has two helpers now, and a machine t
 
 > 1 C: "Homework: when is a small business "micro", when "small", when "medium"?"
 
-N060 · At the end the women sing. Thimmaiah knows the song, and now he must sing too.
+N060 · At the end the women sing. Our clerk Thimmaiah knows the song, and now he must sing too.
 
 > 1 C: "Next: micro, small and medium enterprises"

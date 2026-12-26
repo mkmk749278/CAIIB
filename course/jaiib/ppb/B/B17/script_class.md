@@ -1,6 +1,6 @@
 # B17 · "Pay Me in Ninety Days" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B17 (kinds of bills, acceptance, dishonour)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 8.5 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B13.1, B13.2 (bills of exchange, types of bills).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Jayaraj (makes umbrella ribs), Basamma's supplier in Hubballi. Case: Adola Commercial Bank, Mangrulpir: Seema, Mr Rathod, Nadeem, Ujwala.
@@ -50,7 +50,7 @@ N009 · Jayaraj, the factory, the steel dealer.
 
 ## When must one pay?
 
-N010 · Thimmaiah lays the bills in two heaps. On the left are the sight bills. They must be paid as soon as somebody shows them.
+N010 · Our clerk Thimmaiah lays the bills in two heaps. On the left are the sight bills. They must be paid as soon as somebody shows them.
 
 > 1 C: "SIGHT / DEMAND bill: payable when presented, or no time is written"
 
@@ -96,7 +96,7 @@ N020 · May the factory think about it first? Yes, for forty-eight hours, and ho
 
 > 1 C: "Time to consider: 48 HOURS, without public holidays (s. 63)"
 
-N021 · And what if Jayaraj is kind and gives them a whole week, and asks nobody? Sometimes others have signed the bill earlier, when it passed through their hands, and they are liable too. If they did not agree to the extra time, they are free, and need not pay any more. So he should not be too kind.
+N021 · And what if Jayaraj is kind and gives them a whole week, without asking the others? Sometimes others have signed the bill earlier, when it passed through their hands, and they are liable too. If they did not agree to the extra time, they are free, and need not pay any more. So he should not be too kind.
 
 > 1 C: "More than 48 hours without consent → earlier parties who did not agree are DISCHARGED (s. 83)"
 
@@ -104,7 +104,7 @@ N022 · A bill is presented to a buyer on Friday at ten. Saturday and Sunday are
 
 > 1 C: "Presented Friday 10 AM · Saturday and Sunday are public holidays → over?" · H: 8 s
 
-N023 · On Tuesday at ten. Friday to Monday is one day, and Monday to Tuesday the second.
+N023 · On Tuesday at ten. The Saturday and the Sunday do not count, so Friday to Monday is one day, and Monday to Tuesday the second.
 
 > 1 C: "Tuesday 10 AM"
 
@@ -118,7 +118,7 @@ N025 · Another one comes with papers attached to it. The invoice, and the lorry
 
 > 1 C: "DOCUMENTARY BILL: with documents of title / transport documents"
 
-N026 · Be careful. In daily life clean sounds better. But for a bank the one with the tail is better, because without those papers the buyer does not get the goods.
+N026 · Be careful. In daily life clean sounds better. But for a bank the one with the papers is better, because without those papers the buyer does not get the goods.
 
 > 1 C: "Documentary: control over the goods"
 
@@ -156,7 +156,7 @@ N034 · And he can make a full certificate of it, a protest. For an inland bill 
 
 > 1 C: "PROTEST: inland bill optional · FOREIGN bill MUST be protested if the law of the place where it was drawn requires it (s. 104)"
 
-N035 · And how much interest does an unpaid bill cost? If no rate is written on it, the law fixes eighteen per cent a year.
+N035 · And while the bill stays unpaid, how much interest runs on it? If no rate is written on it, the law fixes eighteen per cent a year.
 
 > 1 C: "No rate written: 18 % a year from the due date (s. 80)"
 
@@ -182,7 +182,7 @@ N040 · Clean, and usance.
 
 > 1 C: "Clean + usance"
 
-N041 · And who is the debtor in it, the drawer or the drawee?
+N041 · And who is the debtor in it, the one who owes the money: the drawer or the drawee?
 
 > 1 C: "Q2. The debtor is?" · H: 4 s
 
@@ -266,7 +266,7 @@ N060 · When it is made in India, and is payable here, or written on somebody wh
 
 > 1 C: "Made in India + payable in India or on a resident"
 
-N061 · Jayaraj draws four umbrellas on the back of a form, and writes under them. The naked one is the clean bill, without papers. The one with a handle is the documentary bill. Its papers are with it. The open one is the sight bill. It must be paid now. The folded one is the usance bill. It can wait, and three days longer. And if it comes from abroad and nobody pays, I need a notary.
+N061 · Jayaraj draws four umbrellas on the back of a form, and writes under them. The bare one is the clean bill, without papers. The one with a handle is the documentary bill. Its papers are with it. The open one is the sight bill. It must be paid now. The folded one is the usance bill. It can wait, and three days longer. And if it comes from abroad and nobody pays, I need a notary.
 
 > 1 M: centre "B17: kinds of bills" · "Order, s. 5: drawer, drawee, payee · 4 Acts" · "Time: sight (no grace) · usance (3 days) · after date / after sight" · "Accepted: 48 hours, s. 63" · "Papers: clean · documentary · D/P sight · D/A usance, credit risk" · "Place: inland s. 11 · foreign s. 12, protest s. 104" · "Noting s. 99 · 18 % s. 80"
 
