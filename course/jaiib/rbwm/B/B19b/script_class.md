@@ -174,7 +174,7 @@ N039 · Then where? To the civil court, or to the consumer commission.
 
 > 1 C: "→ CIVIL COURT or CONSUMER COMMISSION"
 
-N040 · And the other way round, the ordinary courts keep out of the bank's claims. Only the high courts and the supreme court may look in.
+N040 · On the other hand, ordinary civil courts cannot hear the bank's recovery claims. Only the high courts and the supreme court may look in.
 
 > 1 C: "Bank's recovery claim: civil courts BARRED · except HIGH COURT, SUPREME COURT (Articles 226, 227)"
 
