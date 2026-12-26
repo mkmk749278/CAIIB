@@ -36,10 +36,10 @@ N006 · Who gives is the lessor. Who takes, the lessee. She's what?
 N007 · Lessor.
 > 2 C: "LESSOR"
 
-N008 · A thousand every month, what do we call that? And if he'd paid twenty thousand once, at the start?
+N008 · A thousand every month, that's the rent. And if he'd paid twenty thousand once, at the start? Is that a premium, or a deposit?
 > 2 C: "every MONTH = ? · once at the START = ?" · H: 4 s
 
-N009 · Rent. And premium.
+N009 · A premium.
 > 2 C: "RENT · PREMIUM"
 
 N010 · A man may put his tea cart in her yard, in the evenings. No right in the land, only a permission. Is that a lease, or a licence?
@@ -54,10 +54,10 @@ N011 · A licence.
 N012 · They didn't talk about any time. Now the law has two answers. For fields and factories it runs from year to year. For everything else from month to month.
 > 3 C: "nothing agreed: FIELD or FACTORY = YEAR to year · all else = MONTH to month ( section 106 )"
 
-N013 · And how much notice is that? For the field and the factory?
+N013 · And how much notice is that? One of them needs six months, the other only fifteen days. Which one's for the field and the factory?
 > 3 C: "notice: YEAR to year = ? · MONTH to month = ?" · H: 5 s
 
-N014 · Six months. And for the rest fifteen days.
+N014 · Six months for them. For all the rest fifteen days.
 > 3 C: "6 MONTHS · 15 DAYS"
 
 N015 · So when does Farooq have to go?
@@ -72,7 +72,7 @@ N017 · From when does it count, from writing it, or from the day he gets it?
 N018 · From the day he gets it. It has to be written and signed.
 > 3 C: "RECEIPT · WRITTEN and signed"
 
-N019 · She writes to him, in ten days. That's too short. But she only goes to court after a month. Is the notice still good?
+N019 · Suppose she writes asking him to vacate in ten days, which is too short, but she only goes to court after a month. Is the notice still valid?
 > 3 C: "notice too SHORT, but the suit comes after the full time → valid?" · H: 4 s
 
 N020 · Yes.
@@ -129,7 +129,7 @@ N034 · He'd like to build a brick wall inside. May he?
 N035 · Not without her consent.
 > 5 C: "✗ needs the lessor's CONSENT"
 
-N036 · And does this whole chapter apply to farm fields as well?
+N036 · Earlier we mentioned fields for six months' notice when this chapter applies—so by default, does this whole chapter apply to agricultural farm fields as well?
 > 5 C: "chapter on LEASES applies to FARM land?" · H: 4 s
 
 N037 · No, unless the State's said so.
@@ -174,13 +174,13 @@ N047 · Only by a paper that he signs. That's all, says section a hundred thirty
 N048 · Does it have to be registered? Must the hotel agree? Or a court?
 > 7 C: "also needs: REGISTRATION / hotel's CONSENT / COURT?" · H: 5 s
 
-N049 · Nothing of all that. When he's signed, it's done.
+N049 · None of those. Once he has signed the paper, the transfer is complete.
 > 7 C: "✗ ✗ ✗ complete on SIGNING"
 
 N050 · But the hotel should know it. If it doesn't know, and pays Raghu?
 > 7 C: "hotel wasn't TOLD, pays the OLD creditor → must it pay again?" · H: 4 s
 
-N051 · Then it's paid. That's why you always send a notice.
+N051 · Then the hotel's debt is validly paid, and the dealer cannot demand it again. That's why you always send a notice.
 > 7 C: "✗ payment is GOOD → send a written NOTICE"
 
 N052 · Can the dealer sue the hotel in his own name?
@@ -216,16 +216,16 @@ N060 · And some papers have their own rules, so this chapter doesn't count for 
 N061 · And marine and fire policies, and the transfer of life policies?
 > 8 C: "MARINE, FIRE policies · LIFE policy transfer → this section?" · H: 4 s
 
-N062 · Also not. They have the insurance law.
+N062 · Not those either. They are covered by insurance law.
 > 8 C: "✗ INSURANCE law"
 
 N063 · And now your bank, Priyanka. It sells a hundred unsecured loans to another bank. Is that under the Transfer of Property Act? Must it be in writing? And does a court have to agree?
-> 8 C: "bank sells UNSECURED loans: TRANSFER OF PROPERTY ACT? · in WRITING? · COURT approval?" · H: 5 s
+> 8 C: "bank sells UNSECURED loans: TRANSFER OF PROPERTY ACT? · in WRITING? · COURT approval?" · H: 10 s
 
 N064 · Yes, yes, and no.
 > 8 C: "✓ · ✓ · ✗"
 
-N065 · A trader gives you his book debts as security. They bring in more than he owes you. In which order?
+N065 · A trader gives you his book debts as security, and the collections bring in more than he owes you. In which order do you adjust that money?
 > 8 C: "BOOK DEBTS as security, money comes in → order?" · H: 5 s
 
 N066 · First your costs, then your loan, and the rest's his.
@@ -309,7 +309,7 @@ N089 · The one who transfers it.
 
 ## Fifteen days and a wheel
 
-N090 · Farooq gets his fifteen days, and in the end Nagaveni gives him the corner by the gate. And Raghu's got his money today, not in six months. Tell me the two notices, when it needs a paper, and how you sell a debt.
+N090 · Farooq gets his fifteen days, and in the end Nagaveni gives him the corner by the gate. And Raghu's got his money today, not in six months. Tell me the two notice periods, when a lease must be registered, and how you sell a debt.
 > 11 C: "LEASE: 2 notices? registered when? · CLAIM: sold how? notice? set-off?" · H: 22 s
 
 N091 · Six months for fields and factories, fifteen days for the rest. Registered above a year. And a debt you sell with a signed paper. Nobody has to agree, but the hotel should know it.

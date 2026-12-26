@@ -60,7 +60,7 @@ N012 · Mubina turns to the back of the Act. First the RBI sets money aside, for
 
 > 1 C: "s. 47: after provisions (bad debts, depreciation, staff funds), entire net surplus → Central Govt"
 
-N013 · And tax? None, says Mubina. No income tax on its income, its profits, or its gains. And no super-tax either, an old extra tax on high incomes that the Act still names. The balance goes to the Government anyway, so a tax would only move money from one pocket to the other.
+N013 · And tax? None, says Mubina. No income tax on its income, its profits, or its gains. And no super-tax either—an old extra tax on high incomes that the nineteen thirty-four Act still mentions. The balance goes to the Government anyway, so a tax would only move money from one pocket to the other.
 
 > 1 C: "s. 48: exempt from income-tax and super-tax"
 
@@ -130,11 +130,12 @@ N029 · And how long do they stay? The Governor and the Deputy Governors, up to 
 
 > 1 C: "Gov / DG: up to 5 yrs · 10 nominated Directors [s. 8(1)(c)]: 4 yrs, max 2 terms (8 yrs, continuous or with a break)"
 
-N030 · The two Government officials have no such clock. They stay as long as the Central Government wants them there. The law says: during the pleasure of the Central Government.
+N030 · The two Government officials have no fixed term. They stay as long as the Central Government wants them there. The law says: during the pleasure of the Central Government.
 
 > 1 C: "s. 8(1)(d) 2 Govt officials: during pleasure of Central Govt"
 
 N031 · Anasuya counts the chairs. One Governor, up to four deputies, then ten, and four, and two. So at the most twenty-one people around one table. When a difficult motion comes up, do all of them vote?
+ · H: 4 s
 
 > 1 C: "Central Board voting (s. 8(3)): can everyone vote?" · H: 2 s
 
@@ -142,7 +143,7 @@ N032 · No. The Deputy Governors and the two Government officials may come to ev
 
 > 1 C: "s. 8(3): Deputy Governors & 2 Govt officials may deliberate, CANNOT vote"
 
-N033 · Then who votes when the Governor is ill, asks Vikrant? One Deputy Governor can, says Mubina, if the Governor has authorised that person in writing. For the two Government officials there is no such door.
+N033 · Then who votes when the Governor is ill, asks Vikrant? One Deputy Governor can, says Mubina, if the Governor has authorised that person in writing. For the two Government officials, there is no such exception—they can never vote.
 
 > 1 C: "s. 8(3) proviso: if Governor absent, 1 DG authorised in writing may vote · Govt officials never vote"
 
@@ -171,6 +172,7 @@ N039 · And the one who simply does not come? If a nominated Director, or one fr
 > 1 C: "s. 11(2): absent without leave from 3 consecutive Central Board meetings → vacates office"
 
 N040 · Speaking of meetings, Vikrant asks, how often must this Central Board actually sit together?
+ · H: 4 s
 
 > 1 C: "s. 13: how often must the Central Board meet?" · H: 2 s
 
@@ -194,7 +196,7 @@ N044a · So much for the RBI's own board, says Vikrant. Can it also touch the bo
 
 > 1 C: "Quick check: bank chairmen? · NBFC boards?"
 
-N044b · Two questions, two answers. For the chairman of a bank you must open the other book, the Banking Regulation Act. But the board of a troubled finance company, yes. Since twenty nineteen, this Act lets the RBI replace it.
+N044b · Two questions, two answers. Appointing the chairman of a bank belongs to the other law, the Banking Regulation Act. Replacing the board of a troubled finance company, however, is in this Act—since twenty nineteen, the RBI Act lets the RBI do that.
 
 > 1 C: "Scheduled bank chairman → BR Act (NOT RBI Act) · NBFC board supersession → s. 45-IE RBI Act (2019)"
 
@@ -233,7 +235,7 @@ N052 · Vikrant catches the last four words. Except where section seventeen spec
 
 > 1 C: "Carve-out in s. 17: is there an interest-bearing deposit?"
 
-N053 · Yes, there is one. In twenty eighteen Parliament opened a small door in the green list. Under the Standing Deposit Facility, a bank can leave extra money with the RBI and earn interest. In other such deals the RBI hands over bonds as security. Here it gives none.
+N053 · Yes, there is one. In twenty eighteen Parliament opened a small door in the green list. Under the Standing Deposit Facility, a bank can leave extra money with the RBI and earn interest. Normally, when banks park extra cash with the RBI to earn interest, the RBI hands over government bonds as security. Under the Standing Deposit Facility, it gives none.
 
 > 1 C: "s. 17(1A) (Finance Act, 2018): Standing Deposit Facility (SDF) · interest-bearing · no collateral"
 
@@ -254,6 +256,7 @@ N057 · For a State it is by agreement only. When a State signs one, the RBI kee
 > 1 C: "s. 21A: State Governments = BY AGREEMENT only (every agreement laid before Parliament)"
 
 N058 · Vikrant nods. What if the Central Government or a State Government runs short of cash for a few weeks between tax collections? Can the RBI give it a short bridge loan?
+ · H: 4 s
 
 > 1 C: "A short bridge loan to a Government?" · H: 2 s
 
@@ -359,7 +362,7 @@ N084 · Only the first, since twenty nineteen. Bank chairmen belong to the Banki
 
 ## From memory
 
-N085 · Put the pen down and picture the whole class on one page. In the centre sits the RBI Act of nineteen thirty-four, part one. Three roads run out of it: birth and purpose, the Board, and business with banks and Governments. If you can say three clear facts on each road, you hold this class steady.
+N085 · Put the pen down and picture the whole class on one page. Picture the RBI Act of nineteen thirty-four in the centre, with three branches running out of it: birth and purpose, the Board, and business with banks and Governments. If you can say three clear facts on each road, you hold this class steady.
 
 > 1 M: centre "RBI Act, 1934 (Part 1)" · "Birth: s.3 body corp, ₹5Cr Govt, Preamble + 2016, s.47/48" · "Board: Official 1+4, Non-Off 10+4+2, no vote DGs/Govt, 4 LBs, 6/yr, 3 absences" · "Business: s.17 (+SDF, 3m WMA) vs s.19, Central ss.20-21 vs State s.21A, s.49 Bank Rate"
 

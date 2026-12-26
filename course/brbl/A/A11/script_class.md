@@ -35,7 +35,7 @@ N006 · Think about it for a moment. If the bank does badly, its shares fall. Ex
 N007 · The second thing is the directors. No loan to them. And not to a firm in which one of them is a partner, a manager or an employee, or for which he has given a guarantee. And not to a company in which he holds a substantial interest. That begins at two crore or ten per cent, whichever is less.
 > 2 C: "NO loan to: a DIRECTOR · a firm where a director is partner, manager, employee, guarantor · a company where he holds SUBSTANTIAL INTEREST (₹2 crore or 10%, the less)"
 
-N008 · And a person for whom the director signs? That one too. So Dinesh with Anasuya's signature is out. And if the clever one takes the holding company or the subsidiary company instead? The law has seen this as well.
+N008 · And a person for whom the director signs? That one too. So Dinesh with Anasuya's signature is out. And if a director tries to get around this by borrowing through a holding company or a subsidiary instead? The law blocks that too.
 > 2 C: "… an individual for whom a director is PARTNER or GUARANTOR · the subsidiary or holding company of such a company"
 
 N009 · Who counts as a director here? Not only the people on the main Board. Also somebody who sits in a local board or a committee that helps to run the bank.
@@ -59,7 +59,7 @@ N014 · Then a director of the bank says, my firm owes you two crore, let us giv
 N015 · No. A debt of a director or his firm may only be forgiven if the RBI has agreed before. Otherwise it is void, as if nobody had said it.
 > 2 C: "s. 20A: REMISSION of such a debt needs PRIOR APPROVAL OF RBI · otherwise VOID"
 
-N016 · And the wife of the finance chief? He is not a director at all. Here comes a new rule, from April twenty twenty-six. She is a related party. Such loans are not forbidden, but above a certain amount the Board or a committee of it must look at them.
+N016 · And the wife of the finance chief? He is not a director at all. Here comes a new rule, from April twenty twenty-six. She is a related party. Such loans are not forbidden, but above a certain amount they need approval from the Board or a Board committee.
 > 2 C: "RELATED PARTY LENDING (from 1 April 2026): loans to related persons above a limit → approval by the Board or its committee"
 
 N017 · The limit depends on how big the bank is. Below one lakh crore of assets it is five crore. Up to ten lakh crore it is ten. And above that, twenty-five.
@@ -104,13 +104,13 @@ N027 · Vikrant knows this from the counter. A loan with gold is a secured loan.
 N028 · Not in the eyes of the law. The market value of the security must never fall below the loan. Otherwise the law calls it unsecured.
 > 4 C: "SECURED loan, s. 5 BR Act: market value of the security NOT AT ANY TIME LESS than the loan"
 
-N029 · And sometimes it all hangs on a person. A small firm lives from one man, he has the ideas and the customers. If he dies, the firm dies. So the firm takes a life insurance on him. That is keyman insurance.
+N029 · Next, a quick insurance point linked to small business loans. Sometimes a small firm depends entirely on one person who has the ideas and the customers. If he dies, the firm dies. So the firm takes a life insurance on him. That is keyman insurance.
 > 4 C: "KEYMAN INSURANCE: a business insures the life of a key person"
 
 N030 · And the money that comes then, is it free of tax, as in a normal life insurance? No. This one is taxed. That is the point they ask.
 > 4 C: "Keyman policy proceeds: NOT exempt from income tax (excluded from s. 10(10D) of the 1961 Act)"
 
-N031 · And now a cash credit, where the security moves every day, because it is stock on a shelf. A trader has stock for two hundred and forty lakh. But forty he has not paid yet, and twenty is old stuff that nobody buys.
+N031 · And now a cash credit, where the security moves every day, because it is stock on a shelf. A trader has stock worth two hundred and forty lakh, but forty lakh is unpaid stock and twenty lakh is old, unsaleable stock.
 > 4 C: "Stock ₹240 lakh · unpaid creditors ₹40 lakh · obsolete ₹20 lakh"
 
 N032 · What is left, one hundred and eighty, counts. From this the bank takes off a quarter as its margin. How much is left?
@@ -140,7 +140,7 @@ N038 · Some people cannot pay. And some could, and they do not want to. The sec
 N039 · There is a second word beside it, large defaulter. That begins at one crore, and it only says how much. It does not say why.
 > 5 C: "LARGE DEFAULTER: ₹1 CRORE and above"
 
-N040 · You do not simply write somebody on such a list. He gets a letter, and he has twenty-one days to answer. One committee looks at it. If it says yes, he can write to a second committee, within fifteen days. And all this must be over six months after the loan has gone bad.
+N040 · You do not simply write somebody on such a list. He gets a letter, and he has twenty-one days to answer. One committee looks at it. If it says yes, he can write to a second committee, within fifteen days. And this entire process must be completed within six months of the loan becoming an NPA.
 > 5 C: "Show cause: 21 DAYS → IDENTIFICATION committee → representation 15 DAYS → REVIEW committee · within 6 MONTHS of becoming NPA"
 
 N041 · And if he is on it? No bank gives him anything more. Not even for one year after his name is removed from the list. And for a new business he waits five years.
@@ -203,7 +203,7 @@ N057 · Three months for the first. For the second one, up to a year.
 N058 · One last look at the other side, the depositors. A bank may choose the rate on savings accounts freely. Only up to one lakh it must be the same for everybody. Above that, it can make steps, and within a step all are equal.
 > 7 C: "SAVINGS interest: free, but UNIFORM up to ₹1 LAKH · above: slabs, same for all in a slab"
 
-N059 · And the bulk deposits, you remember, from three crore. That is so for the normal banks and also for the small finance banks. But for the regional rural banks and the local area banks, big begins at one crore.
+N059 · And on bulk deposits, the threshold is three crore for commercial banks and small finance banks, while for regional rural banks and local area banks it begins at one crore.
 > 7 C: "BULK: commercial banks, small finance banks ₹3 CRORE · RRBs, local area banks ₹1 CRORE (older: ₹2 crore, ₹15 lakh)"
 
 
@@ -288,7 +288,7 @@ N083 · Not to directors and their firms, and not to people for whom they sign. 
 > 10 C: "s. 20"
 
 N084 · And the two benchmarks for the interest. How often must each of them reset at the latest?
-> 10 C: "EBLR ? · MCLR ?" · H: 6 s
+> 10 C: "EBLR ? · MCLR ?" · H: 9 s
 
 N085 · Three months, and a year.
 > 10 M: "s. 20: directors, own shares | s. 20A: RBI for remission | related parties 5 / 10 / 25 | exposure 20%, group 25% | DP or limit, the lower | wilful ₹25 lakh | s. 21A, Gowda | MCLR 4 parts, 1 year | external: 3 months"

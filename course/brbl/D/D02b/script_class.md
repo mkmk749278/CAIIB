@@ -33,7 +33,7 @@ N005 · What he says. Even if she'd like it differently.
 N006 · He can also show it without words. If the new instalment's exactly four thousand and it's due today, then it's clear.
 > 2 C: "also by circumstances: exact amount of one instalment"
 
-N007 · But he's said nothing. Put it wherever you like. Now the second word belongs to the bank. May it take the old one, for which it can't sue any more?
+N007 · But here, Raghu has said nothing—as good as telling the bank, put it wherever you like. Now the second word belongs to the bank. May it take the old one, for which it can't sue any more?
 > 2 C: "payer silent → STEP 2: the BANK chooses → even a TIME-BARRED debt?" · H: 5 s
 
 N008 · Yes. It just must not be an unlawful debt, that is all.
@@ -54,8 +54,8 @@ N012 · Say on the first of the month twenty thousand goes out, and on the fifth
 N013 · Nothing of the first. Of the second, twenty-five thousand.
 > 2 B: "20,000 paid · 5,000 to the next → 0 and ₹25,000"
 
-N014 · Two debts of the same day, six thousand and three thousand. Three thousand come in, and nobody says anything. Is it divided half and half, or by their size? And how much goes to each?
-> 2 B: "same date: ₹6,000 and ₹3,000 · payment ₹3,000 → ? and ?" · H: 9 s
+N014 · Two debts of the same day, six thousand and three thousand. Three thousand comes in, and nobody says anything. Is it divided half and half, or by their size? And how much goes to each?
+> 2 B: "same date: ₹6,000 and ₹3,000 · payment ₹3,000 → ? and ?" · H: 13 s
 
 N015 · By their size. Two to one. Two thousand and one thousand.
 > 2 B: "2,000 + 1,000 ( in proportion )"
@@ -69,7 +69,7 @@ N017 · The payer, the bank, the calendar.
 
 ## A new promise for the old one
 
-N018 · Raghu and the bank sit down. The old loan's torn up, there's a new one with a longer time. Both sign. Does the old one still count?
+N018 · Now, what if instead of paying off an old loan, both sides want to replace it? Raghu and the bank sit down, tear up the old loan, and sign a new one with a longer time. Both sign. Does the old one still count?
 > 3 C: "both agree on a NEW contract in place of the old → old one?" · H: 4 s
 
 N019 · No. That's called novation.
@@ -87,11 +87,11 @@ N022 · A creditor may also be generous. He may waive part of the debt, give you
 N023 · In India he may simply do it.
 > 3 C: "✗ no new consideration needed ( section 63 )"
 
-N024 · And anybody who cancels a contract because he was cheated must give back what he's got from it.
+N024 · One more quick rule on ending contracts: anybody who cancels a contract because he was cheated must give back whatever he got from it.
 > 3 C: "cancelling a VOIDABLE contract, or one found VOID → give back the BENEFIT"
 
 N025 · But you remember for whom that didn't apply. Who was it?
-> 3 C: "exception = ?" · H: 3 s
+> 3 C: "exception = ?" · H: 5 s
 
 N026 · The minor.
 > 3 C: "MINOR ( MOHORI BIBEE )"
@@ -105,7 +105,7 @@ N027 · Now something quite different. On Monday there are fifty thousand rupees
 N028 · No. He has to give it back, as if he'd promised to.
 > 4 C: "✗ must RETURN it"
 
-N029 · There's no offer here, no acceptance, no signature. The law makes the contract by itself, so that nobody gets rich for nothing. It's called a quasi-contract, one that isn't really one. Which of the usual parts is missing, the duty or the agreement?
+N029 · The law makes a contract here by itself, so that nobody gets rich for nothing. It's called a quasi-contract. Which of the usual parts is missing, the duty or the agreement?
 > 4 C: "QUASI-CONTRACT ( sections 68 to 72 ): obligation from CIRCUMSTANCES · missing = ?" · H: 4 s
 
 N030 · The agreement. The duty is there all the same.
@@ -117,7 +117,7 @@ N031 · There are a few more of them. Somebody gives rice and medicine to a chil
 N032 · From what belongs to the child, a field or an account. Never from the child in person.
 > 4 C: "from his PROPERTY, never himself"
 
-N033 · Nagaveni unloads her neighbour's sacks out of the rain. He's glad, and uses them. She hadn't meant it as a present. Does he owe her something?
+N033 · Nagaveni carries her neighbour's sacks indoors out of the rain. He's glad, and uses them. She hadn't meant it as a present. Does he owe her something?
 > 4 C: "did useful work, NOT as a gift, other ENJOYED it → pays?" · H: 5 s
 
 N034 · Yes. And if she'd said, never mind, neighbour? Then no.
@@ -126,7 +126,7 @@ N034 · Yes. And if she'd said, never mind, neighbour? Then no.
 N035 · The tenant pays the owner's land tax, because otherwise the house would be sold. The owner has to give it back.
 > 4 C: "paid another's due to protect oneself → REFUND"
 
-N036 · Buying a cow. Sweets in the wrong house. Which one's a quasi-contract?
+N036 · Compare two situations: buying a cow, and sweets delivered to the wrong house. Which one is a quasi-contract?
 > 4 C: "buying a cow · parcel of sweets left at the WRONG house → quasi-contract = ?" · H: 5 s
 
 N037 · The sweets.
@@ -159,7 +159,7 @@ N044 · The same for the extra interest that you write in for late payers.
 N045 · There's an exception. Somebody stands bail for a prisoner, and the man runs away. A part, or the whole sum?
 > 5 C: "BAIL BOND broken → reasonable part or WHOLE sum?" · H: 4 s
 
-N046 · The whole. There it's about the public.
+N046 · The whole. There, the bond is for a public duty, so the whole amount can be taken.
 > 5 C: "WHOLE amount"
 
 
@@ -189,7 +189,7 @@ N052 · A case, five marks. In Bantwal, Shantala owes the bank three separate de
 N053 · One. What's still open of the January and March debts?
 > 7 B: "Q1. 15,000 − 12,000 = ? · 10,000 − ? = ?" · H: 11 s
 
-N054 · January's paid. Of March, seven thousand are open.
+N054 · January's paid. Of March, seven thousand is still open.
 > 7 B: "0 · ₹7,000"
 
 N055 · Two. Suppose she'd written, for May. Which instalment would've been paid?
