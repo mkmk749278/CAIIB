@@ -198,7 +198,7 @@ Five. Does marketing consist only of advertising? (pause 5 seconds)
 
 No.
 
-Our tea has come, so let us check three things from memory. One. Name the three legs of marketing. (pause 9 seconds)
+Our tea has come. Before we finish, let us check three things from memory. One. Name the three legs of marketing. (pause 9 seconds)
 
 Customer orientation, integrated effort, and profit. Two. Who is the customer, the one who buys, or the one who uses? (pause 5 seconds)
 

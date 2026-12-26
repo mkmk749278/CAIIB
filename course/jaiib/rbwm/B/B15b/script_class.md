@@ -24,7 +24,7 @@ N003 · No. The banks have a road of their own.
 
 ## The workshop in Hyderabad
 
-N004 · Who builds something like that? In the nineties every bank tinkered alone. So in nineteen ninety-four a committee said, India's banks need a workshop together.
+N004 · Who builds something like that? In the nineties, every bank was trying to build its own technology alone. So in nineteen ninety-four, a committee said India's banks need one common institute.
 
 > 1 C: "1994: a joint workshop for all banks"
 
@@ -48,7 +48,7 @@ N009 · Under the Information Technology Act, it also serves as the certifying a
 
 > 1 C: "CERTIFYING AUTHORITY for banks under the IT Act, 2000"
 
-N010 · And a new one. You may have seen that the web addresses of banks now end with bank dot in. Only I-D-R-B-T gives them out, so that a thief cannot build a false bank page.
+N010 · And a new one. You may have seen that the web addresses of banks now end with bank dot in. Only I-D-R-B-T issues these domains, so that a fraudster cannot build a fake bank page.
 
 > 1 C: "bank.in domain (announced April 2025): IDRBT is the ONLY registrar"
 
@@ -70,7 +70,7 @@ N014 · At first the messages flew up to a satellite, and down again. Today they
 
 > 1 C: "First by satellite (VSAT) · now leased lines and MPLS, encrypted"
 
-N015 · Shivappa asks, and who may drive on it? Only banks and those who belong to them. It is a closed group.
+N015 · Shivappa asks, and who may drive on it? Only banks and member financial institutions can use it. It is a closed user group.
 
 > 1 C: "CLOSED USER GROUP: not open to the public"
 
@@ -138,7 +138,7 @@ N030 · So who built it, and who runs it, are two questions. In the exam, both c
 
 > 1 C: "BUILT by IDRBT (2004) · RUN by NPCI (2009)"
 
-N031 · For this service, the other bank charges your bank an interchange fee, for cash withdrawal and balance enquiry, though not for a new PIN or a mobile top-up.
+N031 · For this service, the other bank charges your bank an interchange fee. It charges for a cash withdrawal, and for asking the balance. It does not charge for a new PIN, or for a mobile top-up.
 
 > 1 C: "INTERCHANGE FEE: cash withdrawal, balance enquiry · not: PIN change, mobile recharge"
 
@@ -150,7 +150,7 @@ N033 · No. The switch is for cash machines. In a shop, the card network carries
 
 > 1 C: "No: NFS = ATMs · shop: card network · tap = NEAR FIELD COMMUNICATION (NFC), also in smart watches"
 
-N034 · Behind each machine there is a steel box, which guards the keys to all PINs. If anyone opens it by force, it wipes itself. The paper calls it a host security module.
+N034 · Now back to the cash machine. Who checks your PIN there? In the bank's data centre there is a steel box, which guards the keys to all PINs. If anyone opens it by force, it wipes itself. The paper calls it a host security module.
 
 > 1 C: "HOST (HARDWARE) SECURITY MODULE (HSM): guards secret keys, checks PINs, tamper-proof"
 
@@ -188,7 +188,7 @@ N042 · In twenty thirteen the workshop made one for a group, for the banks of I
 
 > 1 C: "INDIAN BANKING COMMUNITY CLOUD (IBCC): August 2013"
 
-N043 · A bank uses a ready email programme over the net. It installs nothing. Which of the three?
+N043 · A bank uses a ready email service online and installs nothing. Which of the three is that?
 
 > 1 C: "Ready e-mail programme over the net → which model?" · H: 6 s
 
@@ -206,7 +206,7 @@ N046 · UPI is not among them. That was N-P-C-I.
 
 > 1 C: "UPI: NPCI, NOT IDRBT"
 
-N047 · Later, these four systems were transferred. The switch went to N-P-C-I, and the other three went in April twenty sixteen to a company called IFTAS.
+N047 · Later, these four systems were transferred. The switch went to N-P-C-I, and the other three went in April twenty sixteen to a company called IFTAS, the Indian Financial Technology and Allied Services.
 
 > 1 C: "INFINET, SFMS, IBCC → IFTAS (1 April 2016)"
 
@@ -236,7 +236,7 @@ N053 · Saraf.
 
 > 1 C: "Saraf (Rangarajan = computerisation of banks)"
 
-N054 · A colleague says, INFINET is a kind of internet for everybody. What does she correct?
+N054 · A colleague says, INFINET is a kind of internet for everybody. What does she tell him?
 
 > 1 C: "Q2. INFINET for everybody → ?" · H: 6 s
 
@@ -304,7 +304,7 @@ N069 · Infrastructure, platform and software as a service.
 
 ## From memory
 
-N070 · The groundnuts are nearly finished, so let us check three things from memory. One. Which came first, the letter or the road?
+N070 · The groundnuts are nearly finished. Before we finish, let us check three things from memory. One. Which came first, the letter or the road?
 
 > 1 C: "Memory 1: first: SFMS or INFINET?" · H: 6 s
 
@@ -324,7 +324,7 @@ N074 · Shivappa has drawn it on the back of an envelope. A road, a letter, a sw
 
 > 1 M: centre "B15b: the banks' own roads" · "IDRBT: RBI, March 1996, Hyderabad, Saraf 1994, certifying authority, bank.in" · "INFINET 1999: closed road" · "SFMS 2001: the letter, like SWIFT" · "NFS 2004: ATMs, NPCI since 2009, interchange" · "IBCC 2013 · IaaS, PaaS, SaaS" · "IFTAS: RBI since 2019 · UPI is NPCI's"
 
-N075 · Our burnt computer must be replaced. Poornima has a catalogue. With what does one begin, when a bank buys technology?
+N075 · And one thing is left to do in our branch. The computer that burnt last week must be replaced. Poornima has a catalogue. With what does one begin, when a bank buys technology?
 
 > 1 C: "Homework: a bank buys technology: the first step?"
 

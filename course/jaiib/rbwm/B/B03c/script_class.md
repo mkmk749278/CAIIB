@@ -246,7 +246,7 @@ N056 · And what suits whom? A pure term insurance, that only pays on death, sui
 
 > 1 C: "PURE TERM insurance = suitable for all · others: check SUITABILITY"
 
-N057 · At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance it must show two years, this one and the one before.
+N057 · At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance it must show two years, the current year and the previous year.
 
 > 1 C: "DISCLOSE in the yearly report: fees from insurance (this year and last) · other distribution fees"
 
@@ -340,7 +340,7 @@ N078 · Not the bank. It only gets a fee.
 
 ## From memory
 
-N079 · The strong room is locked, so let us check three things from memory. One. After how many years without rent may a locker be broken open?
+N079 · The strong room is locked. Before we finish, let us check three things from memory. One. After how many years without rent may a locker be broken open?
 
 > 1 C: "Memory 1: rent unpaid for ?" · H: 5 s
 

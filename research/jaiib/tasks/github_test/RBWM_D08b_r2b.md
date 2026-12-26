@@ -200,7 +200,7 @@ Five. After the sale of agricultural land in a town, within how many years must 
 
 Within two years.
 
-Lokesh has left the bathroom, so let us check three things from memory. One. For a new house, how many years do you have before the sale, after the sale, and for building? (pause 7 seconds)
+Lokesh has left the bathroom. Before we finish, let us check three things from memory. One. For a new house, how many years do you have before the sale, after the sale, and for building? (pause 7 seconds)
 
 One, two and three years. Two. When must the whole sale money go into the new house, and not only the gain? (pause 7 seconds)
 

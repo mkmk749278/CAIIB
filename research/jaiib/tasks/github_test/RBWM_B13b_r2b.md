@@ -210,7 +210,7 @@ Five. What happens to the money when you apply for an I-P-O by U-P-I? (pause 5 s
 
 It is blocked.
 
-The coconut is empty, so let us check three things from memory. One. Name the four who take part in a U-P-I payment. (pause 11 seconds)
+The coconut is empty. Before we finish, let us check three things from memory. One. Name the four who take part in a U-P-I payment. (pause 11 seconds)
 
 The two apps, and the two banks. Two. Do you type the secret number when you receive money? (pause 5 seconds)
 

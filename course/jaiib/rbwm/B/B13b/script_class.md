@@ -380,7 +380,7 @@ N087 · It is blocked.
 
 ## From memory
 
-N088 · The coconut is empty, so let us check three things from memory. One. Name the four who take part in a U-P-I payment.
+N088 · The coconut is empty. Before we finish, let us check three things from memory. One. Name the four who take part in a U-P-I payment.
 
 > 1 C: "Memory 1: four parties?" · H: 11 s
 

@@ -196,7 +196,7 @@ Five. A person dies without a will. What is this called? (pause 5 seconds)
 
 Dying intestate.
 
-The letter is back in its envelope, so let us check three things from memory. One. Which numbers do you use for two times, three times and four times your money? (pause 8 seconds)
+The letter is back in its envelope. Before we finish, let us check three things from memory. One. Which numbers do you use for two times, three times and four times your money? (pause 8 seconds)
 
 Seventy-two, a hundred and fifteen, a hundred and forty-four. Two. When does a power of attorney end? (pause 6 seconds)
 

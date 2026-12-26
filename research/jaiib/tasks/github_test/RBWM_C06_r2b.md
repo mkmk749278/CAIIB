@@ -184,7 +184,7 @@ Five. In which city is the centre that receives letters and e-mails? (pause 5 se
 
 In Chandigarh.
 
-Poornima is already on the phone, so let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish? (pause 7 seconds)
+Poornima is already on the phone. Before we finish, let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish? (pause 7 seconds)
 
 Thirty lakh and three lakh. Two. Within how many days must a rejected complaint go to the internal ombudsman? (pause 5 seconds)
 

@@ -172,7 +172,7 @@ Five. Under which act are Lok Adalats held? (pause 7 seconds)
 
 The Legal Services Authorities Act of nineteen eighty-seven.
 
-The judge has finished his orange, so let us check three things from memory. One. At what levels are there Lok Adalats? (pause 8 seconds)
+The judge has finished his orange. Before we finish, let us check three things from memory. One. At what levels are there Lok Adalats? (pause 8 seconds)
 
 National, state, district, taluk. Two. Within how many days should a tribunal decide? (pause 5 seconds)
 

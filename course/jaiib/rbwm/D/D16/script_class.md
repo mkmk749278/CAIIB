@@ -366,7 +366,7 @@ N085 · When the last borrower dies, sells the house, or moves out for good.
 
 ## From memory
 
-N086 · Savitramma is holding the pen, so let us check three things from memory. One. How many years of life must the building still have?
+N086 · Savitramma is holding the pen. Before we finish, let us check three things from memory. One. How many years of life must the building still have?
 
 > 1 C: "Memory 1: house: life left?" · H: 5 s
 

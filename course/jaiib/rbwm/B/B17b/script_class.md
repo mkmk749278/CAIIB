@@ -340,7 +340,7 @@ N078 · Automation follows fixed rules, A-I learns from data.
 
 ## From memory
 
-N079 · The balloon man is packing up, so let us check three things from memory. One. What was the motto of the plan of NITI Aayog?
+N079 · The balloon man is packing up. Before we finish, let us check three things from memory. One. What was the motto of the plan of NITI Aayog?
 
 > 1 C: "Memory 1: NITI Aayog's motto?" · H: 6 s
 

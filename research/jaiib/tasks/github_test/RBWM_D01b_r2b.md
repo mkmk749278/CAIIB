@@ -188,7 +188,7 @@ Five. What does rebalancing bring back? (pause 6 seconds)
 
 The planned asset allocation.
 
-There are three biscuits left, so let us check three things from memory. One. What are the four business models of wealth management? (pause 10 seconds)
+There are three biscuits left. Before we finish, let us check three things from memory. One. What are the four business models of wealth management? (pause 10 seconds)
 
 Private banking, the independent adviser, the broker platform, and the family office. Two. What does alpha show? (pause 6 seconds)
 

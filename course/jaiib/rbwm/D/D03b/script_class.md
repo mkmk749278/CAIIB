@@ -356,7 +356,7 @@ N081 · An index fund.
 
 ## From memory
 
-N082 · The notes are in the envelope, so let us check three things from memory. One. How do you calculate the net asset value?
+N082 · The notes are in the envelope. Before we finish, let us check three things from memory. One. How do you calculate the net asset value?
 
 > 1 C: "Memory 1: NAV?" · H: 8 s
 

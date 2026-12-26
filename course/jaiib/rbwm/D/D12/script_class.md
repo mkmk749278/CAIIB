@@ -314,7 +314,7 @@ N072 · The simple one.
 
 ## From memory
 
-N073 · The ribbon has been tied again, so let us check three things from memory. One. What are the six kinds of mortgage?
+N073 · The ribbon has been tied again. Before we finish, let us check three things from memory. One. What are the six kinds of mortgage?
 
 > 1 C: "Memory 1: six kinds?" · H: 14 s
 

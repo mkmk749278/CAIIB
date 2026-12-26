@@ -352,7 +352,7 @@ N081 · P-F-R-D-A, the pension authority.
 
 ## From memory
 
-N082 · The note is still on the counter, so let us check three things from memory. One. After joining Jeevan Jyoti, for how many days is a death by illness not covered?
+N082 · The note is still on the counter. Before we finish, let us check three things from memory. One. After joining Jeevan Jyoti, for how many days is a death by illness not covered?
 
 > 1 C: "Memory 1: no natural-death claim for?" · H: 5 s
 

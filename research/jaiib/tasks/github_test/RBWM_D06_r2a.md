@@ -182,7 +182,7 @@ Five. From what amount of tax must you pay advance tax? (pause 5 seconds)
 
 From ten thousand rupees.
 
-The spoon is washed, so let us check three things from memory. One. What are the four dates for advance tax? (pause 9 seconds)
+The spoon is washed. Before we finish, let us check three things from memory. One. What are the four dates for advance tax? (pause 9 seconds)
 
 The fifteenth of June, September, December and March. Two. Who needs a TAN? (pause 6 seconds)
 

@@ -140,7 +140,7 @@ N031 · If the payment is not monthly, but for example every quarter, the genera
 
 > 1 C: "EQUATED PERIODIC INSTALMENT (EPI): any fixed interval · monthly = EMI"
 
-N032 · In the beginning, most of it is interest. Towards the end, most of it is principal.
+N032 · In the beginning, most of it is interest. Towards the end, most of it goes towards repaying the principal, the loan amount itself.
 
 > 1 C: "First: mostly interest · later: mostly principal"
 
@@ -208,7 +208,7 @@ N047 · Under the old rule, only priority sector loans.
 
 > 1 C: "Old: only PRIORITY SECTOR"
 
-N048 · If the loan is a priority sector loan, each partner can count its own share.
+N048 · If the loan is a priority sector loan, each partner can count its own share towards its priority sector target.
 
 > 1 C: "Each may claim priority sector for ITS share, if it qualifies"
 
@@ -296,7 +296,7 @@ N068 · Yes. Four lakh is exactly ten per cent of forty.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five questions from past papers now. One. Which benchmark is compulsory for new floating loans to individuals?
+N069 · Five questions from past papers now. One. What kind of benchmark is compulsory for new floating loans to individuals?
 
 > 1 C: "1. New floating retail loans: benchmark?" · H: 6 s
 
@@ -338,7 +338,7 @@ N078 · Ten per cent.
 
 ## From memory
 
-N079 · Suresh has folded his papers, so let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate?
+N079 · Suresh has folded his papers. Before we finish, let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate?
 
 > 1 C: "Memory 1: benchmark + ?" · H: 5 s
 

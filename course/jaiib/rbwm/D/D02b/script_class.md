@@ -338,7 +338,7 @@ N077 · With RBI.
 
 ## From memory
 
-N078 · The page has filled up, so let us check three things from memory. One. Regular, mandatory, reverse. Who decides in each of these convertibles?
+N078 · The page has filled up. Before we finish, let us check three things from memory. One. Regular, mandatory, reverse. Who decides in each of these convertibles?
 
 > 1 C: "Memory 1: who decides: regular · mandatory · reverse?" · H: 10 s
 

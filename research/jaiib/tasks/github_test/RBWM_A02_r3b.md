@@ -238,7 +238,7 @@ Five. Which group of banks in India is generally horizontally organised? (pause 
 
 The public sector banks.
 
-The table is clear again, so let us check three things from memory. One. How large should an S-B-U be? Small enough for what, and large enough for what? (pause 9 seconds)
+The table is clear again. Before we finish, let us check three things from memory. One. How large should an S-B-U be? Small enough for what, and large enough for what? (pause 9 seconds)
 
 Flexible, and to exercise control. Two. How much customer data is shared in the predominantly horizontal model? (pause 6 seconds)
 

@@ -66,13 +66,13 @@ Then a whole branch ran on computers, but only for itself. That is total branch 
 
 And then all branches were joined together. That is core banking, C-B-S.
 
-At the same time, the systems that all banks share were growing. The code line on the cheque, the I-D-R-B-T network from Hyderabad, NEFT and RTGS, and then the systems of N-P-C-I.
+At the same time, the systems that all banks share were growing. First came the code line on the cheque, so that machines can sort it. An institute in Hyderabad, I-D-R-B-T, built a closed network for all banks. NEFT and RTGS came to send money. And later came the systems of N-P-C-I, the National Payments Corporation, like U-P-I.
 
 And above it sits the India Stack, built for the whole country: Aadhaar, electronic signatures, DigiLocker for documents on your phone, and UPI.
 
 With it you open an account without a sheet of paper.
 
-Two committees, do not mix them up. Rangarajan and Saraf. One wanted computers in the banks, and the other wanted the institute in Hyderabad. Which one stands for the computers? (pause 6 seconds)
+That institute in Hyderabad goes back to a committee too, the one of Mr Saraf. So do not mix up the two names, Rangarajan and Saraf. Which one stands for the computers in the banks? (pause 6 seconds)
 
 Rangarajan.
 
@@ -90,7 +90,7 @@ You can also divide it by the work. In front, facing the customer, with app and 
 
 Behind it is the middle office, the people who watch the risk.
 
-And at the very back is the back office, where the entries are processed and the books are made to agree.
+And at the very back is the back office, where transactions are processed and the accounts are tallied.
 
 A colleague compares all night what came in with what was entered. Is she in the front, middle or back office? (pause 6 seconds)
 
@@ -100,9 +100,9 @@ Why do all this? Venkoba says, we made mistakes too. Once I looked for four rupe
 
 Machines make fewer mistakes and work faster. Each payment costs less, and the bank reaches the customer at once.
 
-And the customer gains too. He can bank at any time, from any place, and he can see what is happening.
+And the customer gains too. The greatest gain is that he can bank at any time, day and night. He can do it from any place, and he can see what is happening.
 
-A small thing from everyday life. In State Bank of India you put your passbook into a machine, it reads the barcode on it, and prints. It is called Swayam.
+Here is a real example of self-service banking that you may have seen. In State Bank of India you put your passbook into a machine, it reads the barcode on it, and prints. It is called Swayam.
 
 And what remains for the branch? Less counting of notes, and more advice.
 
@@ -120,17 +120,17 @@ And India has its own hurdles. Many languages, villages with a weak network, and
 
 And then there is change management, bringing the staff along. If nobody explains the new system, the best machine sits unused in a corner.
 
-A bank buys a splendid program, but no one in the branches uses it, because nobody explained it. Which hurdle is it? (pause 6 seconds)
+A bank buys a very good program, but no one in the branches uses it, because nobody explained it. Which hurdle is it? (pause 6 seconds)
 
 Change management.
 
 Not all banks go at the same pace. The large banks, public and private, are ahead with cloud and artificial intelligence. The co-operative banks and rural banks follow more slowly.
 
-The public banks have the many branches and the Jan Dhan accounts. The new private ones and the small finance banks were born digital.
+Public sector banks have vast branch networks and handle most Jan Dhan accounts. The new private ones and the small finance banks were born digital.
 
 RBI sets the same minimum for all of them, on I-T governance, on cyber security, on outsourcing and on digital lending.
 
-Two new words, then you can put away the magnifying glass.
+A few new words are left, then you can put away the magnifying glass.
 
 You book a train ticket, and in the same moment you can insure the journey, or pay later. The bank sits inside another app. This is embedded finance.
 
@@ -182,7 +182,7 @@ Five. Whose committee recommended computers for the banks? (pause 5 seconds)
 
 Rangarajan's.
 
-Venkoba puts his glass away, so let us check three things from memory. One. Name three parts of the India stack. (pause 9 seconds)
+Venkoba puts his glass away. Before we finish, let us check three things from memory. One. Name three parts of the India stack. (pause 9 seconds)
 
 For example Aadhaar, DigiLocker, UPI. Two. Who watches the risk, the front, the middle or the back office? (pause 6 seconds)
 
@@ -192,6 +192,6 @@ A-P-I.
 
 We thought it would eat us up, says Venkoba once more. And then? It ate the ledger, he says.
 
-Machines that learn, we said. Who first gave this child its name, artificial intelligence?
+Machines that learn, we said. Who first used this name, artificial intelligence?
 
 Chethan sticks the slip from nineteen ninety-one to the back of his phone.

@@ -148,7 +148,7 @@ The third. The insurance company sends you a watch because you have sold so much
 
 And what suits whom? A pure term insurance, that only pays on death, suits almost everybody. For all other policies, you must check first whether they suit the customer.
 
-At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance it must show two years, this one and the one before.
+At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance it must show two years, the current year and the previous year.
 
 An officer says to a borrower, your home loan is sanctioned, and the policy for it is already in the envelope, you only have to sign. What is wrong? (pause 8 seconds)
 
@@ -192,7 +192,7 @@ Five. In agency business, does the bank bear the risk of the product, or not? (p
 
 Not the bank. It only gets a fee.
 
-The strong room is locked, so let us check three things from memory. One. After how many years without rent may a locker be broken open? (pause 5 seconds)
+The strong room is locked. Before we finish, let us check three things from memory. One. After how many years without rent may a locker be broken open? (pause 5 seconds)
 
 Three years in a row. Two. An insurance company may not give money or gifts to one group. Which group is it? (pause 6 seconds)
 

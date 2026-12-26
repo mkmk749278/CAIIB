@@ -1,6 +1,6 @@
 # B14 · "The bus and the taxi" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · NEFT: batches, parties, limits, charges, delay, Nepal; RTGS: gross, minimum, final, UTR, charges; the four systems side by side; part of the plan of B14
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.2, B7.3 (NEFT; RTGS).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Gurumurthy (builder), Tara (cook from Nepal). Case: Gundlakamma Commercial Bank, Markapur: Bhavya, Mr Prasad.
@@ -112,7 +112,7 @@ N024 · If the teacher sends it from his phone, from his savings account, it is 
 
 > 1 C: "Online, from a SAVINGS account: FREE (since January 2020)"
 
-N025 · At the counter it costs a little. From two and a half rupees for small sums, up to twenty-five rupees for more than two lakh.
+N025 · At the counter it costs a little. From two rupees fifty paise for small sums, up to twenty-five rupees for more than two lakh.
 
 > 1 C: "At the branch: at most Rs 2.50 (to 10,000) · 5 (to 1 lakh) · 15 (to 2 lakh) · 25 (above 2 lakh) + tax"
 
@@ -214,7 +214,7 @@ N048 · It too runs day and night. Since December twenty twenty.
 
 > 1 C: "24 × 7 since 14 DECEMBER 2020"
 
-N049 · The bank may take twenty-five rupees up to five lakh, and fifty above that.
+N049 · The bank may charge up to twenty-five rupees for transfers up to five lakh, and up to fifty rupees above that.
 
 > 1 C: "At most Rs 25 (2 to 5 lakh) · Rs 50 (above 5 lakh) + tax · inward free"
 
@@ -380,7 +380,7 @@ N087 · Repo rate plus two per cent.
 
 ## From memory
 
-N088 · It is quiet at the counter, so let us check three things from memory. One. What does gross mean in real time gross settlement?
+N088 · It is quiet at the counter. Before we finish, let us check three things from memory. One. What does gross mean in real time gross settlement?
 
 > 1 C: "Memory 1: gross = ?" · H: 7 s
 

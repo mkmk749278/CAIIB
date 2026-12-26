@@ -190,7 +190,7 @@ Five. In the long run, on what does the success of a portfolio depend most? (pau
 
 On asset allocation.
 
-The rain has stopped, so let us check three things from memory. One. What are the four tools of the manager? (pause 10 seconds)
+The rain has stopped. Before we finish, let us check three things from memory. One. What are the four tools of the manager? (pause 10 seconds)
 
 Asset allocation, diversification, rebalancing, tax-loss harvesting. Two. What does a beta of one mean? (pause 6 seconds)
 

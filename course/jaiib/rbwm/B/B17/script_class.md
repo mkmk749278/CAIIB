@@ -74,7 +74,7 @@ N015 · And then all branches were joined together. That is core banking, C-B-S.
 
 > 1 C: "3. CORE BANKING (CBS): all branches linked"
 
-N016 · At the same time, the systems that all banks share were growing. The code line on the cheque, the I-D-R-B-T network from Hyderabad, NEFT and RTGS, and then the systems of N-P-C-I.
+N016 · At the same time, the systems that all banks share were growing. First came the code line on the cheque, so that machines can sort it. An institute in Hyderabad, I-D-R-B-T, built a closed network for all banks. NEFT and RTGS came to send money. And later came the systems of N-P-C-I, the National Payments Corporation, like U-P-I.
 
 > 1 C: "Shared rails: MICR · IDRBT, INFINET, SFMS · RTGS, NEFT, CTS · NPCI: NFS, IMPS, UPI"
 
@@ -86,7 +86,7 @@ N018 · With it you open an account without a sheet of paper.
 
 > 1 C: "Paperless account in minutes"
 
-N019 · Two committees, do not mix them up. Rangarajan and Saraf. One wanted computers in the banks, and the other wanted the institute in Hyderabad. Which one stands for the computers?
+N019 · That institute in Hyderabad goes back to a committee too, the one of Mr Saraf. So do not mix up the two names, Rangarajan and Saraf. Which one stands for the computers in the banks?
 
 > 1 C: "Computers in banks: Rangarajan or Saraf?" · H: 6 s
 
@@ -124,7 +124,7 @@ N027 · Behind it is the middle office, the people who watch the risk.
 
 > 1 C: "MIDDLE OFFICE: risk, analysis"
 
-N028 · And at the very back is the back office, where the entries are processed and the books are made to agree.
+N028 · And at the very back is the back office, where transactions are processed and the accounts are tallied.
 
 > 1 C: "BACK OFFICE: processing, reconciliation"
 
@@ -146,11 +146,11 @@ N032 · Machines make fewer mistakes and work faster. Each payment costs less, a
 
 > 1 C: "For the bank: EFFICIENCY · ACCURACY · lower COST · faster CONTACT with customers"
 
-N033 · And the customer gains too. He can bank at any time, from any place, and he can see what is happening.
+N033 · And the customer gains too. The greatest gain is that he can bank at any time, day and night. He can do it from any place, and he can see what is happening.
 
 > 1 C: "For the customer: 24 × 7 · quick · TRANSPARENT · wider access"
 
-N034 · A small thing from everyday life. In State Bank of India you put your passbook into a machine, it reads the barcode on it, and prints. It is called Swayam.
+N034 · Here is a real example of self-service banking that you may have seen. In State Bank of India you put your passbook into a machine, it reads the barcode on it, and prints. It is called Swayam.
 
 > 1 C: "SWAYAM: SBI's machine that prints passbooks by BARCODE"
 
@@ -188,7 +188,7 @@ N042 · And then there is change management, bringing the staff along. If nobody
 
 > 1 C: "CHANGE MANAGEMENT: staff must come along"
 
-N043 · A bank buys a splendid program, but no one in the branches uses it, because nobody explained it. Which hurdle is it?
+N043 · A bank buys a very good program, but no one in the branches uses it, because nobody explained it. Which hurdle is it?
 
 > 1 C: "Splendid program, nobody uses it → which hurdle?" · H: 6 s
 
@@ -200,7 +200,7 @@ N045 · Not all banks go at the same pace. The large banks, public and private, 
 
 > 1 C: "Ahead: LARGE public and private banks · slower: co-operative banks, RRBs"
 
-N046 · The public banks have the many branches and the Jan Dhan accounts. The new private ones and the small finance banks were born digital.
+N046 · Public sector banks have vast branch networks and handle most Jan Dhan accounts. The new private ones and the small finance banks were born digital.
 
 > 1 C: "Public banks: REACH · new private banks, SFBs: digital-first"
 
@@ -210,7 +210,7 @@ N047 · RBI sets the same minimum for all of them, on I-T governance, on cyber s
 
 ## What is coming
 
-N048 · Two new words, then you can put away the magnifying glass.
+N048 · A few new words are left, then you can put away the magnifying glass.
 
 > 1 C: "Two new words"
 
@@ -320,7 +320,7 @@ N073 · Rangarajan's.
 
 ## From memory
 
-N074 · Venkoba puts his glass away, so let us check three things from memory. One. Name three parts of the India stack.
+N074 · Venkoba puts his glass away. Before we finish, let us check three things from memory. One. Name three parts of the India stack.
 
 > 1 C: "Memory 1: India Stack, three parts?" · H: 9 s
 
@@ -340,7 +340,7 @@ N078 · We thought it would eat us up, says Venkoba once more. And then? It ate 
 
 > 1 M: centre "B17: how bank technology grew" · "Credit card 1950s / 1980 → ATM → internet → mobile → AI" · "India: Rangarajan, ALPM, TBA, CBS, shared rails, India Stack" · "Hardware, software, networks · front, middle, back" · "Gains: efficient, accurate, cheaper, 24 × 7" · "Hurdles: legacy, cost, people, cyber, literacy" · "Embedded finance, API, open banking"
 
-N079 · Machines that learn, we said. Who first gave this child its name, artificial intelligence?
+N079 · Machines that learn, we said. Who first used this name, artificial intelligence?
 
 > 1 C: "Homework: who coined "artificial intelligence"?"
 

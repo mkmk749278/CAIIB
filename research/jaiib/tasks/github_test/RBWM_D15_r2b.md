@@ -192,7 +192,7 @@ Five. At which price does a bank take land as security? (pause 5 seconds)
 
 At the current market price.
 
-The marble has reached the kitchen, so let us check three things from memory. One. In the belting method, how much do the second and the third belt count? (pause 6 seconds)
+The marble has reached the kitchen. Before we finish, let us check three things from memory. One. In the belting method, how much do the second and the third belt count? (pause 6 seconds)
 
 Two thirds, and one half. Two. From what property value does the bank need two valuations? (pause 5 seconds)
 

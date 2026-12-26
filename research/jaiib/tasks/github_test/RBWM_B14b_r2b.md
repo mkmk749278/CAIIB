@@ -190,7 +190,7 @@ Five. Which company runs the bill payment system? (pause 6 seconds)
 
 N-P-C-I Bharat Bill Pay.
 
-The wall is empty, so let us check three things from memory. One. When did E-C-S end? (pause 6 seconds)
+The wall is empty. Before we finish, let us check three things from memory. One. When did E-C-S end? (pause 6 seconds)
 
 In January twenty twenty. Two. Which part of NACH works with Aadhaar numbers? (pause 5 seconds)
 

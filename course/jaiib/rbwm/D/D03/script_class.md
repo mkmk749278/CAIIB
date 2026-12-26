@@ -270,7 +270,7 @@ N061 · Five years.
 
 ## From memory
 
-N062 · The boy has got the pen, so let us check three things from memory. One. What are the four kinds of life insurance?
+N062 · The boy has got the pen. Before we finish, let us check three things from memory. One. What are the four kinds of life insurance?
 
 > 1 C: "Memory 1: four kinds?" · H: 9 s
 

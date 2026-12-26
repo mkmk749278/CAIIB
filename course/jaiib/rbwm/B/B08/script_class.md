@@ -326,7 +326,7 @@ N075 · A quarter of one per cent.
 
 ## From memory
 
-N076 · The wedding card is in the file, so let us check three things from memory. One. What is the longest time for a home loan, usually?
+N076 · The wedding card is in the file. Before we finish, let us check three things from memory. One. What is the longest time for a home loan, usually?
 
 > 1 C: "Memory 1: longest tenure?" · H: 5 s
 

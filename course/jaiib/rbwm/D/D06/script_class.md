@@ -318,7 +318,7 @@ N073 · From ten thousand rupees.
 
 ## From memory
 
-N074 · The spoon is washed, so let us check three things from memory. One. What are the four dates for advance tax?
+N074 · The spoon is washed. Before we finish, let us check three things from memory. One. What are the four dates for advance tax?
 
 > 1 C: "Memory 1: four dates?" · H: 9 s
 

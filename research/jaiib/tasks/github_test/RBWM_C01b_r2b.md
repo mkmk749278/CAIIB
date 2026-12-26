@@ -182,7 +182,7 @@ Five. Is presence one of the seven? (pause 5 seconds)
 
 No.
 
-The napkin has dried, so let us check three things from memory. One. The first four Ps? (pause 9 seconds)
+The napkin has dried. Before we finish, let us check three things from memory. One. The first four Ps? (pause 9 seconds)
 
 Product, price, place, promotion. Two. What does it mean that a service is inseparable? (pause 7 seconds)
 

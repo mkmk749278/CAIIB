@@ -190,7 +190,7 @@ Five. If you buy government bonds through Retail Direct, with whom do you open t
 
 With RBI.
 
-The page has filled up, so let us check three things from memory. One. Regular, mandatory, reverse. Who decides in each of these convertibles? (pause 10 seconds)
+The page has filled up. Before we finish, let us check three things from memory. One. Regular, mandatory, reverse. Who decides in each of these convertibles? (pause 10 seconds)
 
 In the regular one the investor, in the mandatory one nobody, in the reverse one the company. Two. What does duration tell you? (pause 6 seconds)
 

@@ -314,7 +314,7 @@ N072 · Within fourteen days.
 
 ## From memory
 
-N073 · The gentleman is waiting for the police now, so let us check three things from memory. One. What does the CERSAI register prevent?
+N073 · The gentleman is waiting for the police now. Before we finish, let us check three things from memory. One. What does the CERSAI register prevent?
 
 > 1 C: "Memory 1: CERSAI prevents?" · H: 6 s
 

@@ -176,7 +176,7 @@ Five. To save tax with a joint home loan, you must be a borrower, and what else?
 
 An owner of the house.
 
-In Canada it is midnight now, so let us check three things from memory. One. If a house is not complete within five years, what does the limit of two lakh become? (pause 6 seconds)
+In Canada it is midnight now. Before we finish, let us check three things from memory. One. If a house is not complete within five years, what does the limit of two lakh become? (pause 6 seconds)
 
 Thirty thousand. Two. When a house is rented out, how many per cent can be deducted for repairs without receipts? (pause 5 seconds)
 

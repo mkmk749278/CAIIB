@@ -198,7 +198,7 @@ Five. When should you accept a project by its net present value? (pause 5 second
 
 When it is above zero.
 
-Shalini puts both receipts away, so let us check three things from memory. One. With quarterly compounding, what do you do with the yearly rate, and with the number of years? (pause 7 seconds)
+Shalini puts both receipts away. Before we finish, let us check three things from memory. One. With quarterly compounding, what do you do with the yearly rate, and with the number of years? (pause 7 seconds)
 
 Divide the rate by four, and multiply the years by four. Two. How do you get from an ordinary annuity to an annuity due? (pause 6 seconds)
 

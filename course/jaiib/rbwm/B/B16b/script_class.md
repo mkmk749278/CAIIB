@@ -200,7 +200,7 @@ N045 · He puts the bill there, and the company confirms it.
 
 > 1 C: "1. Seller uploads · buyer accepts"
 
-N046 · Several banks and specialised bill-buying companies called factors look at it and offer him money, each with its price. He takes the best.
+N046 · Several banks and specialised bill-buying companies called factors look at the bill and bid to buy it, each quoting its own discount rate. He takes the best.
 
 > 1 C: "2. Several FINANCIERS bid"
 
@@ -212,7 +212,7 @@ N048 · And if the company does not pay? That is the bank's problem, not Sudeep'
 
 > 1 C: "WITHOUT RECOURSE to the seller"
 
-N049 · Who sells on TReDS? Micro, small and medium enterprises. Who buys goods from them and pays the bill later? Companies, and government offices.
+N049 · Who sells their unpaid bills on TReDS? Micro, small and medium enterprises. Who buys goods from them and pays the bill later? Companies, and government offices.
 
 > 1 C: "Sellers: MSMEs · buyers: companies, PSUs, government · financiers: banks, factors"
 
@@ -314,7 +314,7 @@ N072 · Money at once for its bills, without recourse.
 
 ## From memory
 
-N073 · Chethan is picking up slips, so let us check three things from memory. One. Who are the four participants in the account aggregator system?
+N073 · Chethan is picking up slips. Before we finish, let us check three things from memory. One. Who are the four participants in the account aggregator system?
 
 > 1 C: "Memory 1: four parties?" · H: 9 s
 

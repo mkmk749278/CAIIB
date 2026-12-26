@@ -100,7 +100,7 @@ Now the poster. Rahmath glues it to the door. Possession has been taken.
 
 And within seven days it must be published in two newspapers, one of them in the local language.
 
-Why two? So that nobody buys the house without knowing.
+Why two? So that nobody buys the property without knowing.
 
 Possession on a Monday, the ninth. By which day must it be printed? (pause 7 seconds)
 
@@ -124,7 +124,7 @@ If he thinks that the bank did wrong, he goes to the tribunal. He, or a tenant, 
 
 Within forty-five days from the day on which the bank acted.
 
-And if the tribunal says no? One floor higher, in thirty days. You know that.
+And if the tribunal says no? He can appeal one floor higher, to the appellate tribunal, within thirty days. You know that.
 
 There the borrower normally deposits half the debt, though the appellate tribunal can reduce it, never below a quarter.
 
@@ -138,7 +138,7 @@ There are many numbers. Tell them as a story, and they stay.
 
 He gets sixty days to pay. The bank gets fifteen days to reply. And seven days for the newspaper notice.
 
-Forty-five, he defends himself. Thirty, he goes higher. And half he puts down.
+Forty-five, he defends himself. Thirty, he goes higher. And half the debt he deposits.
 
 For what are the fifteen days? (pause 6 seconds)
 
@@ -186,7 +186,7 @@ Five. What makes this law special, in one phrase? (pause 7 seconds)
 
 Security is enforced without a court.
 
-The rickshaw is on its way back, so let us check three things from memory. One. In how many newspapers, and in what language must one be? (pause 7 seconds)
+The rickshaw is on its way back. Before we finish, let us check three things from memory. One. In how many newspapers, and in what language must one be? (pause 7 seconds)
 
 In two, and one in the language of the place. Two. What may the borrower not do after the notice? (pause 7 seconds)
 

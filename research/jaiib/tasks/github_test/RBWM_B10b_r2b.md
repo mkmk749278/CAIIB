@@ -98,7 +98,7 @@ The rate is clear now. Suresh asks, and what is this E-M-I in my papers? It is t
 
 If the payment is not monthly, but for example every quarter, the general word is E-P-I, equated periodic instalment.
 
-In the beginning, most of it is interest. Towards the end, most of it is principal.
+In the beginning, most of it is interest. Towards the end, most of it goes towards repaying the principal, the loan amount itself.
 
 A farmer pays the same amount twice a year, after each harvest. Is that an E-M-I? (pause 5 seconds)
 
@@ -130,7 +130,7 @@ Which loans can be given in this way? Today all kinds of loans, with or without 
 
 Under the old rule, only priority sector loans.
 
-If the loan is a priority sector loan, each partner can count its own share.
+If the loan is a priority sector loan, each partner can count its own share towards its priority sector target.
 
 And there is a time limit. After the loan has been paid out, the partner's share must be transferred within fifteen days.
 
@@ -172,7 +172,7 @@ In a new co-lending loan of forty lakh, her bank wants to take thirty-six lakh a
 
 Yes. Four lakh is exactly ten per cent of forty.
 
-Five questions from past papers now. One. Which benchmark is compulsory for new floating loans to individuals? (pause 6 seconds)
+Five questions from past papers now. One. What kind of benchmark is compulsory for new floating loans to individuals? (pause 6 seconds)
 
 An external one.
 
@@ -192,7 +192,7 @@ Five. What is the smallest share that each partner must keep today? (pause 5 sec
 
 Ten per cent.
 
-Suresh has folded his papers, so let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate? (pause 5 seconds)
+Suresh has folded his papers. Before we finish, let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate? (pause 5 seconds)
 
 The spread. Two. In co-lending, within how many days must the partner's share be transferred? (pause 5 seconds)
 

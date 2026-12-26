@@ -330,7 +330,7 @@ N075 · Section fifty-six.
 
 ## From memory
 
-N076 · The crates are full, so let us check three things from memory. One. What are the five heads of income?
+N076 · The crates are full. Before we finish, let us check three things from memory. One. What are the five heads of income?
 
 > 1 C: "Memory 1: five heads?" · H: 11 s
 

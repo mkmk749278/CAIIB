@@ -158,7 +158,7 @@ Five. For how many years is a unit-linked plan locked? (pause 5 seconds)
 
 Five years.
 
-The boy has got the pen, so let us check three things from memory. One. What are the four kinds of life insurance? (pause 9 seconds)
+The boy has got the pen. Before we finish, let us check three things from memory. One. What are the four kinds of life insurance? (pause 9 seconds)
 
 Term, endowment, money back, unit-linked. Two. After how many years can a health insurer refuse a claim only for fraud? (pause 5 seconds)
 

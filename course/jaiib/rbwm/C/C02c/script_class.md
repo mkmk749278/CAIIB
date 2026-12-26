@@ -308,7 +308,7 @@ N070 · K-Y-C, the customer check.
 
 ## From memory
 
-N071 · The goat has got up, so let us check three things from memory. One. Who brings the cash for a brown label A-T-M?
+N071 · The goat has got up. Before we finish, let us check three things from memory. One. Who brings the cash for a brown label A-T-M?
 
 > 1 C: "Memory 1: brown label: cash from?" · H: 6 s
 

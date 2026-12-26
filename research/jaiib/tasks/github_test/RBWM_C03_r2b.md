@@ -198,7 +198,7 @@ Five. Who bears the loss after it has been reported? (pause 5 seconds)
 
 The bank.
 
-The shutter is up, so let us check three things from memory. One. The three lids? (pause 7 seconds)
+The shutter is up. Before we finish, let us check three things from memory. One. The three lids? (pause 7 seconds)
 
 Five, ten and twenty-five thousand. Two. When does the customer bear nothing, even without reporting? (pause 6 seconds)
 

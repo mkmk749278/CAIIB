@@ -332,7 +332,7 @@ N076 · The planned asset allocation.
 
 ## From memory
 
-N077 · There are three biscuits left, so let us check three things from memory. One. What are the four business models of wealth management?
+N077 · There are three biscuits left. Before we finish, let us check three things from memory. One. What are the four business models of wealth management?
 
 > 1 C: "Memory 1: four models?" · H: 10 s
 

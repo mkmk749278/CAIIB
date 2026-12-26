@@ -206,7 +206,7 @@ Five. In which year did the cheque truncation system begin? (pause 5 seconds)
 
 In two thousand eight.
 
-The map is rolled up, so let us check three things from memory. One. Which law is about payment systems? (pause 6 seconds)
+The map is rolled up. Before we finish, let us check three things from memory. One. Which law is about payment systems? (pause 6 seconds)
 
 The Payment and Settlement Systems Act. Two. What are the three parts of the nine digits on a cheque? (pause 8 seconds)
 

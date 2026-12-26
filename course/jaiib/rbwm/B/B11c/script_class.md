@@ -312,7 +312,7 @@ N071 · Secured.
 
 ## From memory
 
-N072 · The letter goes back today, so let us check three things from memory. One. What is the penalty for a card that nobody ordered?
+N072 · The letter goes back today. Before we finish, let us check three things from memory. One. What is the penalty for a card that nobody ordered?
 
 > 1 C: "Memory 1: unsolicited card: penalty?" · H: 6 s
 

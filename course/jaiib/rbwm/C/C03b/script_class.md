@@ -292,7 +292,7 @@ N066 · Up to five thousand.
 
 ## From memory
 
-N067 · The rubber band is back on, so let us check three things from memory. One. For how long may a bank serve only one telephone company?
+N067 · The rubber band is back on. Before we finish, let us check three things from memory. One. For how long may a bank serve only one telephone company?
 
 > 1 C: "Memory 1: one operator only: how long?" · H: 5 s
 

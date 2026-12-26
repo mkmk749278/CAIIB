@@ -186,7 +186,7 @@ Five. In the old Act, which section was for other sources? (pause 5 seconds)
 
 Section fifty-six.
 
-The crates are full, so let us check three things from memory. One. What are the five heads of income? (pause 11 seconds)
+The crates are full. Before we finish, let us check three things from memory. One. What are the five heads of income? (pause 11 seconds)
 
 Salaries, house property, business or profession, capital gains, other sources. Two. For how many years can you carry forward a business loss? (pause 5 seconds)
 

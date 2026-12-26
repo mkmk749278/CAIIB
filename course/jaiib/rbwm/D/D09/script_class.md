@@ -320,7 +320,7 @@ N073 · A family floater.
 
 ## From memory
 
-N074 · The policy is back in its cover, so let us check three things from memory. One. Which exam must a clerk pass to sell mutual funds?
+N074 · The policy is back in its cover. Before we finish, let us check three things from memory. One. Which exam must a clerk pass to sell mutual funds?
 
 > 1 C: "Memory 1: to sell funds: certificate?" · H: 6 s
 

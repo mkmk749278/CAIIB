@@ -184,7 +184,7 @@ Five. For whom were the two codes? (pause 8 seconds)
 
 One for customers, one for micro and small enterprises.
 
-The frame is clean, so let us check three things from memory. One. What are the five customer rights? (pause 14 seconds)
+The frame is clean. Before we finish, let us check three things from memory. One. What are the five customer rights? (pause 14 seconds)
 
 Fair treatment, transparency, suitability, privacy, and grievance redress. Two. What were the four grades, from the top? (pause 9 seconds)
 

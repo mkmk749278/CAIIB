@@ -168,7 +168,7 @@ Five. By phone, up to how much may go without encryption? (pause 5 seconds)
 
 Up to five thousand.
 
-The rubber band is back on, so let us check three things from memory. One. For how long may a bank serve only one telephone company? (pause 5 seconds)
+The rubber band is back on. Before we finish, let us check three things from memory. One. For how long may a bank serve only one telephone company? (pause 5 seconds)
 
 Six months. Two. What is the monthly limit for sending cash to someone without a bank account? (pause 5 seconds)
 

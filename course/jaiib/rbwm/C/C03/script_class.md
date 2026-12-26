@@ -356,7 +356,7 @@ N081 · The bank.
 
 ## From memory
 
-N082 · The shutter is up, so let us check three things from memory. One. The three lids?
+N082 · The shutter is up. Before we finish, let us check three things from memory. One. The three lids?
 
 > 1 C: "Memory 1: three caps?" · H: 7 s
 

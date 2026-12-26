@@ -194,11 +194,11 @@ N043 · Thirty-six crore.
 
 > 1 C: "Rs 36 crore"
 
-N044 · And someday the bank clears up. It takes such a loan off its books, though it has not given it up. A technical write-off.
+N044 · And someday the bank cleans up its balance sheet. It takes such a loan off its books, though it has not given it up. A technical write-off.
 
 > 1 C: "TECHNICAL WRITE-OFF: off the balance sheet, fully provided"
 
-N045 · The borrower still owes everything, and the bank goes on running after him.
+N045 · The borrower still owes everything, and the bank continues its recovery efforts against him.
 
 > 1 C: "The RIGHT TO RECOVER stays"
 
@@ -300,7 +300,7 @@ N068 · The bank, its auditors, or RBI.
 
 ## From memory
 
-N069 · Two weddings are waiting, so let us check three things from memory. One. Short crop and long crop, how many seasons each?
+N069 · Two weddings are waiting. Before we finish, let us check three things from memory. One. Short crop and long crop, how many seasons each?
 
 > 1 C: "Memory 1: short crop · long crop?" · H: 7 s
 

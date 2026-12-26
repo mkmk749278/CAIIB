@@ -326,7 +326,7 @@ N074 · In Chandigarh.
 
 ## From memory
 
-N075 · Poornima is already on the phone, so let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish?
+N075 · Poornima is already on the phone. Before we finish, let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish?
 
 > 1 C: "Memory 1: caps: loss · trouble?" · H: 7 s
 

@@ -182,7 +182,7 @@ Five. One health policy covers the whole family. What is it called? (pause 5 sec
 
 A family floater.
 
-The policy is back in its cover, so let us check three things from memory. One. Which exam must a clerk pass to sell mutual funds? (pause 6 seconds)
+The policy is back in its cover. Before we finish, let us check three things from memory. One. Which exam must a clerk pass to sell mutual funds? (pause 6 seconds)
 
 NISM Series five A. Two. Within how many days must a death claim be paid, without an investigation, and with one? (pause 6 seconds)
 
