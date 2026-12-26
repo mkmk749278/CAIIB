@@ -58,7 +58,7 @@ N011 · His savings account shows what we owe him. This one shows what he owes u
 
 > 1 C: "Cash credit account: normally a DEBIT balance"
 
-N012 · Both sides have a contract for it, on paper or by the way they act.
+N012 · Both sides have a contract for it, in writing, or implied by their conduct.
 
 > 1 C: "Contract: express or implied"
 
@@ -110,7 +110,7 @@ N024 · And the interest? He pays only for the money he has really used, day by 
 
 > 1 C: "Interest on the daily amount USED · charged monthly"
 
-N025 · You remember the very big ones. From one hundred and fifty crore on, sixty per cent of the limit must be a loan with a fixed time.
+N025 · For very large borrowers, with limits of one hundred and fifty crore and above, there is one more rule. At least sixty per cent of the limit must be a loan with a fixed time.
 
 > 1 C: "Rs 150 crore + → at least 60 % as WORKING CAPITAL LOAN"
 
@@ -148,7 +148,7 @@ N033 · Yes. Sixty-two thousand are still free, and sixty is less. Two thousand 
 
 > 1 C: "80,000 − 18,000 = 62,000 → PAY · Rs 2,000 left"
 
-N034 · And what if nobody pays anything into such an account for ninety days? Then it is out of order, and the loan turns bad.
+N034 · And what if nobody pays anything into a cash credit or an overdraft for ninety days? Then it is out of order, and the loan turns bad.
 
 > 1 C: "No proper credits for 90 DAYS → OUT OF ORDER → NPA"
 
@@ -162,15 +162,15 @@ N036 · So how do you tell the two apart? The cash credit lives on stock and bil
 
 ## Bills, and money before the ship
 
-N037 · Rudresh also has a big bill on a hotel, for ninety days. We can buy it from him. He gets the money today, less the interest, and we collect it later.
+N037 · Now the fourth shape, the bills. Rudresh also has a big bill on a hotel, for ninety days. We can buy it from him. He gets the money today, less the interest, and we collect it later.
 
 > 1 C: "BILL PURCHASE / DISCOUNTING: money now, less discount"
 
-N038 · And a man who sells carpets to France needs money before the ship leaves. He has the order in his hand. That is packing credit.
+N038 · Exports have their own working capital too. A man who sells carpets to France needs money before the ship leaves. He has the order in his hand. That is packing credit.
 
 > 1 C: "EXPORT PACKING CREDIT (pre-shipment): against a confirmed order or letter of credit"
 
-N039 · Sometimes his foreign buyer helps him too. In the letter of credit there is a line in red ink, and with it he gets an advance before he ships. That is the red clause.
+N039 · Sometimes his foreign buyer helps him too. The buyer's bank promises to pay him, and this promise is called a letter of credit. In it there is a line in red ink, and with it he gets an advance before he ships. That is the red clause.
 
 > 1 C: "RED CLAUSE letter of credit: advance before shipment"
 
@@ -204,7 +204,7 @@ N046 · His last stock list is five months old. Can Pallavi still use it?
 
 > 1 C: "Q2. Statement 5 months old?" · H: 5 s
 
-N047 · No. Three months is the end.
+N047 · No. Three months is the maximum.
 
 > 1 C: "Max 3 months"
 

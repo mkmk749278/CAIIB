@@ -158,7 +158,7 @@ N035 · One point three three. And that is just what the old rule of banks asks 
 
 > 1 C: "1.33 : 1 = the usual bank benchmark"
 
-N036 · But stock can be old and bills can be bad. So there is a stricter test. Only the money itself, and papers that he can sell tomorrow.
+N036 · But stock can be old and bills can be bad. So there is a stricter test, called the cash ratio. Only the money itself, and papers that he can sell tomorrow.
 
 > 1 C: "CASH RATIO = (cash + marketable securities) ÷ current liabilities"
 
@@ -166,7 +166,7 @@ N037 · Out of the eight lakh only one lakh fifty is cash. Against six lakh, wha
 
 > 1 C: "1.5 lakh ÷ 6 lakh → cash ratio?" · H: 8 s
 
-N038 · A quarter, nought point two five. No stock in it, no bills.
+N038 · A quarter, zero point two five. No stock in it, no bills.
 
 > 1 C: "0.25 · excludes stock and debtors"
 
@@ -226,7 +226,7 @@ N051 · Pinto's current assets are nine lakh, and he must pay ten lakh this year
 
 > 1 C: "Q3. 9 lakh ÷ 10 lakh → ?" · H: 8 s
 
-N052 · Nought point nine. He cannot pay his bills from what he has.
+N052 · Zero point nine. He cannot pay his bills from what he has.
 
 > 1 C: "0.9: weak, below 1"
 
@@ -248,7 +248,7 @@ N056 · Four.
 
 > 1 C: "4"
 
-N057 · Two. Which of these is no rating agency? A: ICRA. B: IFCI. C: CARE.
+N057 · Two. Which of these is not a rating agency? A: ICRA. B: IFCI. C: CARE.
 
 > 1 C: "2. Not a rating agency: A ICRA · B IFCI · C CARE" · H: 5 s
 
@@ -306,7 +306,7 @@ N070 · Imtiaz repeats it, as if he were the banker. Can I make it, can I sell i
 
 > 1 M: centre "B02b: checking a stranger" · "Stages: application, appraisal, sanction, disbursement, monitoring" · "4 tests: technical, commercial, financial, management" · "7 Cs = 5 + cash flow, creditworthiness · NOT commitment, constitution · CAMPARI" · "4 CICs: CIBIL, Equifax, Experian, CRIF · join all · Rs 10,000 once, Rs 5,000 a year" · "Rating agencies: CRISIL, ICRA, CARE · not IFCI" · "Current ratio 1.33 · cash ratio: cash only" · "CPA: whole customer"
 
-N071 · He passes the first three doors. The fourth needs figures. His factory costs fifty-three lakh, and he has thirteen. How do you find out if the cups can carry a loan of forty lakh?
+N071 · He passes three of the four doors. The financial door still needs figures. His factory costs fifty-three lakh, and he has thirteen. How do you find out if the cups can carry a loan of forty lakh?
 
 > 1 C: "Homework: factory Rs 53 lakh, own money Rs 13 lakh → can the business carry a loan of Rs 40 lakh?"
 

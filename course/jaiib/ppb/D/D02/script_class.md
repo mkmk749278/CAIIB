@@ -1,6 +1,6 @@
 # D02 · "Three Great Falls" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Trust in banking, Enron, the crisis of 2008, Satyam, whistleblowing
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 9 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: D1.6 to D1.11, D4.10, D4.11 (ethics in banking, case studies, whistleblower policy).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Rudrappa (lost his savings in shares). Case: Kallada Commercial Bank, Punalur: Rosily, Shaji, Kuruvila.
@@ -40,7 +40,7 @@ N007 · If one bank lies, people run to all the others too. That fire is called 
 
 > 1 C: "Lost trust → run on banks → CONTAGION"
 
-N008 · So ethics does three things for a bank. It helps to decide what is right. It keeps the good name. And it keeps dangers away.
+N008 · So ethics does three things for a bank. It helps to decide what is right. It protects the bank's good name. And it keeps dangers away.
 
 > 1 C: "ETHICS in banking: right / wrong decisions · REPUTATION · avoids RISKS"
 
@@ -62,7 +62,7 @@ N012 · It had terrible debts. But they were not in its books. It had founded sm
 
 > 1 C: "Hid DEBT in special companies, OFF the balance sheet"
 
-N013 · And it wrote down profits that were only hopes.
+N013 · And it booked profits that were only hopes.
 
 > 1 C: "Booked future hopes as profit"
 
@@ -112,7 +112,7 @@ N024 · Then the prices of the houses fell. And everything fell with them.
 
 > 1 C: "House prices fell → defaults"
 
-N025 · In the paper they name two great American house financiers, Fannie Mae and Freddie Mac. Were they careful? No, not at all. The State had to take them over.
+N025 · In the paper they name two great American housing finance companies, Fannie Mae and Freddie Mac. Were they careful? No, not at all. The State had to take them over.
 
 > 1 C: "FANNIE MAE, FREDDIE MAC: NOT prudent, taken over by the government"
 
@@ -208,7 +208,7 @@ N047 · In all three stories there was somebody who knew it earlier. Often he wa
 
 > 1 C: "Somebody always knew"
 
-N048 · Think of a young man in our head office. He sees that two senior officers take money. If he tells it, they may send him to the other end of the country.
+N048 · Think of a young man in our head office. He sees two senior officers taking bribes. If he reports it, they may transfer him to the other end of the country.
 
 > 1 C: "Fear of revenge (RETALIATION)"
 
@@ -254,7 +254,7 @@ N058 · Leave the lion on its wall. In Punalur, by the old hanging bridge, Rosil
 
 > 1 C: "Case: Kallada Commercial Bank, Punalur · Rosily"
 
-N059 · Her bank is a private one. She has papers that show that two directors take money. She is afraid. What should she do?
+N059 · Her bank is a private one. She has papers that show that two directors take bribes. She is afraid. What should she do?
 
 > 1 C: "Q1. Private bank, proof, afraid → ?" · H: 7 s
 
@@ -278,7 +278,7 @@ N064 · He is not independent. It was the same at Enron.
 
 > 1 C: "Conflict of interest"
 
-N065 · And the salesmen of the bank get a prize for each loan, whether it is paid back or not. Of which fall does that remind you?
+N065 · And the salesmen of the bank get a bonus for each loan, whether it is paid back or not. Which crisis does that remind you of?
 
 > 1 C: "Q4. Prize for every loan → which fall?" · H: 6 s
 
