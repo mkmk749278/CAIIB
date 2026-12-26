@@ -48,10 +48,10 @@ N010 · No. Unless she's signed as a guarantor. A guarantee is a separate contra
 
 ## What it can do
 
-N011 · Since when does the person live? Since the first biscuit? No, since the day on a certain paper.
+N011 · Since when does the person live? Since the first biscuit was sold? Or since the day on the certificate of incorporation?
 > 3 C: "BORN on the date in ?" · H: 4 s
 
-N012 · On the certificate of incorporation.
+N012 · Since the day on the certificate.
 > 3 C: "CERTIFICATE OF INCORPORATION"
 
 N013 · If the exam asks, which paper proves that the company exists, then take this one.
@@ -111,13 +111,13 @@ N029 · It's the same with insurance and electricity. Their special Act prevails
 N030 · There's a wider word, body corporate. It takes in foreign companies as well. One's expressly left out. Your old friend, the co-operative society.
 > 4 C: "BODY CORPORATE: + FOREIGN companies · ✗ registered CO-OPERATIVE SOCIETY"
 
-N031 · Members. Who's one? Whoever signed at the start. Whoever agreed in writing and has his name entered in the register. And whoever has his shares in the depository, in electronic form.
+N031 · Now, who counts as a member of a company? Whoever signed at the start. Whoever agreed in writing and has his name entered in the register. And whoever has his shares in the depository, in electronic form.
 > 4 C: "MEMBER = signed the MEMORANDUM · or agreed in writing + in the REGISTER · or beneficial owner in a DEPOSITORY"
 
 
 ## How many?
 
-N032 · How many people does it take? For a private company, for a public one, and for the smallest of all? Two, seven, and one.
+N032 · How many people does it take? For a private company, for a public company, and for a one-person company? Two, seven, and one.
 > 5 C: "2 · 7 · 1"
 
 N034 · And at the most? Private, two hundred. Public, as many as you like.
@@ -141,7 +141,7 @@ N039 · One.
 N040 · And what about an unregistered association of people doing business together? It has a limit, too, and old books say twenty. How many people may it have at the most today, twenty or fifty?
 > 5 C: "unregistered PARTNERSHIP: at most ?" · H: 4 s
 
-N041 · Fifty. A hundred's the ceiling.
+N041 · Fifty. The Act itself would allow up to a hundred, but the rule under it says fifty.
 > 5 C: "50 · ceiling 100"
 
 N042 · A public company needs seven members. Say two leave, and only five are left. They know it, and they go on for more than six months. Does only the company pay the new debts, or do those five have to pay as well?
@@ -162,7 +162,7 @@ N045 · Then the judge pulls the mask off and looks at who's behind it. That's c
 N046 · He'd signed that he'd never take his old boss's customers. So he founds a company, and lets the company do it.
 > 6 C: "promised not to compete → does it through a COMPANY → veil lifted ✓ FRAUD"
 
-N047 · Somebody hides his taxes behind five companies. And in war, a company whose owners all belong to the enemy.
+N047 · Somebody hides his taxes behind five companies. And in wartime, the court lifts the veil if a company's owners all belong to an enemy country.
 > 6 C: "also: TAX evasion · ENEMY character in war"
 
 N048 · And if the company was simply unlucky and has lost everything?
@@ -210,7 +210,7 @@ N060 · Firm.
 
 ## Who pulls the strings?
 
-N061 · The ones who start a company and hold the strings are called promoters. Does the Companies Act set a minimum percentage that promoters must hold?
+N061 · One last topic before our case: the people who start a company and hold the strings are called promoters. Does the Companies Act set a minimum percentage that promoters must hold?
 > 8 C: "PROMOTER: named so, or CONTROLS it · minimum share under the COMPANIES ACT = ?" · H: 4 s
 
 N062 · No. It gives no number at all.

@@ -1,0 +1,150 @@
+<title>D18 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D18 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D18/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Four seconds + Footprints on a page + In the farmer's pocket + The same person, twice + What does the counting bring? + Hoses for Harda + The quick round + Two seconds (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "Eleven people have looked at the page. Nine left after four seconds. Kabir's looking at the screen as if they were standing in the room. Yazhini opens the page on her phone. It takes seven seconds until the picture's there. And after four they'd gone. So nobody was bored. They never saw anything. You do not have to ask any visitor why they left: the website's own data tells you. Today, how you count on a website, how in an app, and what all this counting is good for. In the last part there are two mean questions, and they came four times. Imagine a shop with a wet floor. You can see where people went, where they stopped, and where they turned round. Web analytics measures these footprints on a page. How does it do that? There's a small piece of program in every page, a tag. And in the visitor's browser it puts a little note, so that it recognises him tomorrow. That note has a sweet name. Cookie. Nine out of eleven saw one page and went. The share of those has a name too. Like a ball that hits the wall. Bounce rate. Is a high one always bad? Think of a page on which there's only an address. No. You read the address, and you're done. On a page with a loan application, it'd be bad. Now it's about money. Kabir pays for advertising, one lakh twenty thousand. Four thousand people come. Eighty of them ask for a price. How many percent is that? Two percent. That's the conversion rate. And what did each of the eighty cost him? One thousand five hundred. Cost per acquisition. And if you divide by the four thousand? Thirty rupees. But that's only the price of a visit, not of a customer. That's the wrong option in the exam. Up to now he's only looked into his own shop. How people talk about solar dryers in general, what they search for, and what his rival's page is doing, that's outside. On-site and off-site. Which of them is the search for the word dryer in all of India? Off-site. And so that he knows which picture works better, he shows half of the people the red button, and the other half the green one. That's an AB test. Thulir also has an app. In it the farmer sees how damp his chillies are. An app has no cookies. It has a piece of program built in from the maker. It's called SDK, a software development kit. Yazhini's proud. Ten thousand people have downloaded it. Mr. Ponnappa asks, but do they also use it? Downloads are for showing off. What counts is who uses it. Every day three hundred fifty farmers look in. In the whole month it's a thousand different ones. Divide daily active users by monthly active users, DAU by MAU, and that is called stickiness. How sticky is the app, then? Thirty-five percent. On an ordinary day a third are there. And do they stay? On the first of March, four hundred farmers installed it. On day thirty, a hundred twelve of these are still there. Altogether six hundred people are using the app on this day. That share of users who stayed is called the retention rate: so how high is day-thirty retention here? A hundred twelve out of four hundred, twenty-eight percent. The six hundred is the trap. You follow only the group that began together. And the share of those who leave? That's called churn. Out of these four hundred, a hundred twelve stayed. So how high is the churn on day thirty? Seventy-two percent. What stays and what leaves, that's always a hundred together. Next, analytics shows you where users drop off along a process. In the bank's app, a hundred people start opening an account. Ninety type in their name. Seventy upload their documents. And at the video KYC, only thirty are left. Where do you fix the drop-off? At the video. That picture's called a funnel, wide at the top and narrow at the bottom. Another question analytics answers is: which ad or channel actually brought the customer? He saw a poster, then a film, then he searched and clicked. If you give all the praise to the last click, that's unfair to the poster. What's fairer? Dividing the praise. It's called multi-touch attribution. Page and app, side by side. In the office, Swathi looks at Thulir's page on the computer. At home, on her tablet. How many visitors does the page count? Two. Each browser has its own cookie. In the app she's logged in, there she's one. Out in the field, there's no network. The farmer still checks his dryer readings on the app anyway. What does the page do without a network, and what does the app do? The page counts nothing. The app writes it down, and sends it later, when there's a network again. That's worth a lot in villages. And they count in different things. The page counts pages, clicks, bounces. The app counts screens, swipes, and crashes. Bounce rate and day-thirty retention, which belongs where? Page, and app. Now a trap. A farmer opens Thulir's page on his telephone, in the browser. He hasn't got the app. Is that web analytics, or mobile app analytics? Web. It's not the telephone that counts, it's the browser. And both have to ask first. Under the data protection act of twenty twenty-three, they need your consent, and may use it only for that one purpose. At the end you join the two, so that nobody's counted twice. One customer, one single profile, tracked from the first search right into the app. Kabir wants to spend three lakh on it. Mr. Ponnappa asks him, what for? And Kabir tells what's changed in this year. We don't quarrel by feeling any more. We look. The numbers showed that we only need two hundred sensors on the coast, and not a thousand everywhere. And that saved nearly nine lakh. In a bank it'd be the cash in the machines, or how many people sit at the counter. In the bank, Swathi says, the careful tailor now pays less interest than the careless one. Each by his own risk. We ring up a farmer before he leaves us. And the bank sees the odd payment at three in the morning. Everyone in the team looks at the same numbers, instead of each person bringing their own. Then you see trouble early, and you're ready for things that you didn't expect. That was asked, too. And now the two mean questions. The first. Which of these isn't a benefit? Better decisions. Lower costs. A guaranteed rise in profit. The guaranteed one. Analytics shows you what's likely. It guarantees nothing. As soon as it says guaranteed, or a hundred percent, or without risk, cross it out. The second is finer. Which isn't a direct benefit? More insight into the work. More efficiency. Lower costs. Or satisfied customers. All four are good. The satisfied customers. They come too, but by a detour. First the work gets better, and then the customer's happy. So look for the word direct. Now the other way round. Guaranteed profit. A satisfied customer. Faster work. Which one is a direct benefit? Faster work. The profit is never guaranteed, and the satisfied customer only comes after it. A case, five marks. Satpura Drip sells hoses for watering fields, by a page and by an app. Harsh looks after both, Aparna is from the bank. For advertising they've paid two lakh. Five thousand people came to the page, a hundred of them bought. One. What did one customer cost? Two thousand rupees. Two. The page with the list of dealers has a bounce rate of seventy-five percent. Is it broken? No. People read the address and go. Three. When there's no network, the farmers write into the app all the same. How does that work? It stores it, and sends it later. Four. In March five hundred farmers installed the app. A hundred fifty of them were still there on day thirty. What share stayed? Thirty percent stayed. Five. Harsh promises the board twenty-five percent more profit, for certain, thanks to the numbers. What does Aparna say? Nobody can guarantee that. Six short ones. One. The little note in the browser? Cookie. Two. The piece of program in the app, three letters? SDK. Three. Two versions of a button at the same time? AB test. Four. Daily users divided by monthly users? Stickiness. Five. What a rival's page is doing, on-site or off-site? Off-site. Six. Money for advertising divided by new customers? Cost per acquisition. Kabir made the picture smaller. Now it's there in two seconds. Before you go: page or app, what are the differences? And which two options do you cross out in the exam? Cookie or built-in program. Always online, or stored for later. Bounces, or people who stay. And cross out the guaranteed profit, and the satisfied customer when it says direct. Look at your bank's app today. At which step would you have given up? The next morning a buyer from Kochi writes. It's not about the price. How much coal do we save, he asks, if your dryer runs on the sun? And have you got that in writing? Yazhini looks at the roof with the glass, and at Swathi. Can you get cheaper money for that?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

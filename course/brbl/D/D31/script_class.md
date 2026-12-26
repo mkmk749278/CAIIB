@@ -48,7 +48,7 @@ N011 · The place of the deposit.
 N012 · And even then not at once. Either a written notice, and then how long a wait? Three months.
 > 2 C: "3 MONTHS"
 
-N014 · Or he's owed interest, for three months, of at least how much? The sum's from eighteen eighty-two. Five hundred rupees.
+N014 · Or interest has been unpaid for three months, of at least how much? The sum's from eighteen eighty-two. Five hundred rupees.
 > 2 C: "₹500"
 
 N016 · Your bank has another way without the court, a stronger one. You know it from Module C. Which Act?
@@ -60,7 +60,7 @@ N017 · The SARFAESI Act.
 
 ## Sold for ten lakh
 
-N018 · It's been sold, lawfully, for ten lakh. Who gets what, one after the other? First whoever had an older mortgage. Two lakh. Then the costs of the sale, fifty thousand.
+N018 · Now suppose the shop has been lawfully sold under section sixty-nine for ten lakh. Who gets what, one after the other? First whoever had an older mortgage. Two lakh. Then the costs of the sale, fifty thousand.
 > 3 C: "PROCEEDS in order: 1. OLDER mortgage · 2. COSTS · 3. own MORTGAGE money · 4. REST to the owner"
 
 N019 · Then your own six lakh. What's left for the shopkeeper?
@@ -123,7 +123,7 @@ N036 · Neither of the two.
 N037 · And when can he go to court? Before the day of payment, or after it?
 > 5 C: "suit BEFORE or AFTER the money's due?" · H: 4 s
 
-N038 · After it, and only till a judgment on redemption.
+N038 · After the due date, and only until a court passes a judgment allowing the borrower to redeem.
 > 5 C: "after it's DUE"
 
 N039 · He has two mortgages with you, and he's stopped paying both. One suit today, and one next year?
@@ -141,10 +141,10 @@ N042 · No. The public needs it.
 
 ## Only the man himself
 
-N043 · You could also leave the mortgaged shop aside and simply sue the borrower personally for the money. That isn't always possible. When is it?
+N043 · You could also leave the mortgaged shop aside and simply sue the borrower personally for the money. Is that always possible, or only in certain cases?
 > 6 C: "sue him PERSONALLY for the money ( section 68 ): when?" · H: 5 s
 
-N044 · When he promised it himself.
+N044 · Only in certain cases. The first is, he promised to pay it himself.
 > 6 C: "1. PERSONAL promise"
 
 N045 · When the shop burnt down, and it was nobody's fault.
@@ -198,7 +198,7 @@ N061 · Three, twelve, thirty, thirty.
 N062 · And in a usufructuary mortgage, when does the lender have to give the land back?
 > 8 C: "USUFRUCTUARY: land back when ?" · H: 4 s
 
-N063 · When the fruits have paid for everything. Or at the end of the time, when she's paid the rest.
+N063 · When the produce of the land has paid off the whole debt, or at the end of the fixed period once the borrower pays the balance.
 > 8 C: "debt paid out of the FRUITS · or TERM over + rest paid ( section 62 )"
 
 
@@ -280,7 +280,7 @@ N086 · Twelve.
 ## The keys go back on the hook
 
 N087 · Ashok hangs the keys back. He writes a letter instead, and next week the shopkeeper comes and pays half of it. Tell me the three cases without a court, the order of the money, who gets sale and who gets foreclosure, and the years.
-> 11 C: "3 × WITHOUT court? · ORDER of money? · SALE / FORECLOSURE? · YEARS?" · H: 24 s
+> 11 C: "3 × WITHOUT court? · ORDER of money? · SALE / FORECLOSURE? · YEARS?" · H: 30 s
 
 N088 · The English one, the Government, and a notified town with the power in the deed. The older mortgage's first, then costs and my money. The rest's his. Sale for the simple one, foreclosure for the conditional sale. And twelve years, and thirty.
 > 11 M: "WITHOUT COURT ( 69 ): English · Government · notified town + power · 3 months' notice or ₹500 interest | MONEY: older mortgage → costs → own → owner · buyer safe | RECEIVER ( 69A ): mortgagor's agent, 5 % | SUIT ( 67 ): simple, English, deeds = SALE · conditional sale = FORECLOSURE · usufructuary = none | PERSONAL ( 68 ): promise, destroyed, wrong, no possession | YEARS: sale 12 · foreclosure 30 · redeem 30"

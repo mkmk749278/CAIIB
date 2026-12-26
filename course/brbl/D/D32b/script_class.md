@@ -18,7 +18,7 @@ N001 · Public Information Officer, it says on the little sign, under the dust. 
 N002 · And Nagaveni climbs up the stairs, with a sheet of paper and a ten-rupee note.
 > 1 S: a dusty little desk sign placed on a counter
 
-N003 · Today it's about people. Who's got to answer. Who sits above. And who appointed whom. In one paper the printed answer to this was wrong twice.
+N003 · Today it's about people. Who's got to answer. Who sits above. And who appointed whom. In one past exam paper, the printed answer to this was wrong twice.
 > 1 C: "WHO answers? · WHO's above? · WHO appoints? · how to ASK?"
 
 
@@ -30,7 +30,7 @@ N004 · In every office there's somebody who has to look after the questions. Th
 N005 · The office itself. Every public authority names its own.
 > 2 C: "every PUBLIC AUTHORITY itself"
 
-N006 · And in the smaller places there's an assistant. Who names him? In the paper it said, the Central Government.
+N006 · And in smaller places, there is an Assistant Public Information Officer. Who names him? In the paper it said, the Central Government.
 > 2 C: "ASSISTANT information officer in smaller places → named by ?" · H: 4 s
 
 N007 · That's wrong as well. The office.
@@ -81,7 +81,7 @@ N022 · And in the State?
 N023 · The Governor. On the proposal of the Chief Minister, a minister, and the Leader of the Opposition there.
 > 3 C: "the GOVERNOR · Chief Minister, minister, Leader of Opposition"
 
-N024 · Now quickly. The commission's set up by? Its members are appointed by? The officer in the office's named by?
+N024 · Now quickly. The commission's set up by? Its members are appointed by? And the Public Information Officer in each office is named by?
 > 3 C: "COMMISSION set up by ? · MEMBERS by ? · information OFFICER by ?" · H: 7 s
 
 N025 · The Central Government. The President. The office itself.
@@ -135,7 +135,7 @@ N040 · Parliament.
 N041 · Now let us come back to Nagaveni's application. In which language may she write it? English, Hindi, or?
 > 5 C: "written in ENGLISH, HINDI or ?" · H: 4 s
 
-N042 · The language of the place. By e-mail as well.
+N042 · The language of the place. And she can send her application by e-mail as well.
 > 5 C: "the LOCAL official language · also electronic"
 
 N043 · What does it cost with a Central office?
@@ -168,7 +168,7 @@ N050 · No. The office has to send it on, and tell her.
 N051 · Within how many days? This one's been asked many times. Five.
 > 6 C: "5 DAYS from receipt"
 
-N053 · In one paper the answer was thirty-five. Where does that come from? That's the thirty days for the answer, plus the five that the assistant has to pass it on.
+N053 · Do not mix this five-day transfer rule with thirty-five days — in one past exam paper, thirty-five days was the thirty days to reply plus the five extra days when you file through an assistant.
 > 6 C: "✗ "35 days" = the ANSWER through an assistant officer, not the transfer"
 
 N054 · She handed it in on the second of June. By when must it be with the public works?
@@ -256,7 +256,7 @@ N078 · The Central Government.
 ## A stamp with a date
 
 N079 · Mrs. Kulkarni puts a stamp on the sheet, with a date on it. Now the clock's running, she says. Tell me who names whom, the term, how to ask, and what happens if it's the wrong office.
-> 9 C: "NAMED by: officer? commission? members? · TERM? · FEE? · WRONG office?" · H: 22 s
+> 9 C: "NAMED by: officer? commission? members? · TERM? · FEE? · WRONG office?" · H: 26 s
 
 N080 · The office names its own officer. The Central Government sets up the commission, and the President appoints its people. For three years. It costs ten rupees. And a wrong office sends it on in five days.
 > 9 M: "OFFICER ( 5 ): named by the office, in 100 days · assistant + 5 days · helps in writing | COMMISSION ( 12 ): set up by Central Government · members by PRESIDENT ( PM, minister, Leader of Opposition ) · State: GOVERNOR · chief + 10 · 3 years, 65 · removed after Supreme Court inquiry | ASK ( 6 ): written, electronic, local language, ₹10, poor free, no reason | WRONG office: TRANSFER in 5 days ( 6 ( 3 ) )"

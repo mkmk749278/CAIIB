@@ -1,6 +1,6 @@
-# D28 · "Did We Ever Write That Down?" · CLASS EDITION (r1, with cue sheet)
+# D28 · "Did We Ever Write That Down?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 8.5 / 9 / 9 · Gemini 5 r3: 8.5 / 8 / 9.5 / 9; their points mended
 - Syllabus: D23.6 — LLP: relations of partners, liability, fraud, accounts, annual return, cessation, transfer.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Kavya (she), Nilofer (she), Kite Graphics LLP; Mr. Sadashiva (he); Priyanka (she); see `story_D.md` and `D_status.md`.
@@ -69,7 +69,7 @@ N017 · And one thing the firm doesn't have. If they can't settle a quarrel, whe
 N018 · To arbitration.
 > 2 C: "ARBITRATION"
 
-N019 · Within how many days do they write down their decisions?
+N019 · And within how many days must they record their decisions in the minutes book, thirty or sixty?
 > 2 C: "DECISIONS put in minutes within ? days" · H: 4 s
 
 N020 · Thirty.
@@ -114,7 +114,7 @@ N031 · Now what if they use the LLP to cheat their creditors? How far are they 
 N032 · Then it's unlimited, for the LLP and for those who cheated.
 > 3 C: "UNLIMITED for the LLP and those partners ( section 30 )"
 
-N033 · And prison on top. Up to how many years? In old books it says two.
+N033 · And prison on top. In old books it says up to two years. Is it still two, or five now?
 > 3 C: "+ PRISON up to ? · ✗ old 2 YEARS" · H: 4 s
 
 N034 · Five years.
@@ -126,7 +126,7 @@ N035 · Can the LLP save itself, if it never knew about it?
 N036 · Then it isn't liable.
 > 3 C: "✗"
 
-N037 · Whoever tells the truth inside, a whistle-blower, may get a smaller penalty. And may he be thrown out for it?
+N037 · And if a partner or employee exposes the fraud from inside—a whistle-blower—the law may reduce his penalty. And may he be thrown out for it?
 > 3 C: "WHISTLE-BLOWER gives useful information → penalty reduced ✓ · dismissed for it?" · H: 4 s
 
 N038 · No.
@@ -141,13 +141,13 @@ N040 · Holding out. He pays, and the LLP pays back what it got from it.
 
 ## What did you bring?
 
-N041 · Kavya brought in ten thousand and the promise, I'll do all the drawings for a year. Does work count as a contribution?
+N041 · Now on to partner contributions: suppose Kavya brings in ten thousand rupees and a promise to do all the drawings for a year. Does work count as a contribution?
 > 4 C: "contribution: MONEY ✓ · THINGS ✓ · promise of WORK?" · H: 4 s
 
 N042 · Yes. But its worth has to be put down in figures.
 > 4 C: "✓ valued in the ACCOUNTS"
 
-N043 · Nilofer may lend it money as well. She's then like any stranger who lends.
+N043 · Nilofer may lend it money as well. She then has the same rights as any outside lender.
 > 4 C: "partner LENDS to the LLP = like an OUTSIDER"
 
 N044 · And she'd like to sell her share of the profit to her uncle. Is the LLP over because of it? May he sit down under the kite and have his say?
@@ -204,7 +204,7 @@ N061 · To lie. For being late you only pay.
 
 ## Going away
 
-N062 · Now suppose Nilofer wants to leave the LLP and move to Kochi, and nothing is written about notice in their agreement. How many days in advance must she inform Kavya?
+N062 · Now suppose Nilofer wants to leave the LLP and move to Kochi, and nothing is written about notice in their agreement. How many days in advance must she inform Kavya, thirty or ninety?
 > 6 C: "wants to LEAVE, nothing agreed → written notice ? days" · H: 4 s
 
 N063 · Thirty.
@@ -225,7 +225,7 @@ N067 · Yes.
 N068 · What does she get? What she'd put in, and her share of the profit that was saved up.
 > 6 C: "gets: her CONTRIBUTION + share of accumulated PROFITS"
 
-N069 · Two more periods that get mixed up. She moves house. She tells the LLP within fifteen days. And the LLP tells the Registrar of a change of partners within?
+N069 · Two more periods that get mixed up. She moves house. She tells the LLP within fifteen days. And if the partners change, does the LLP tell the Registrar within fifteen days as well, or within thirty?
 > 6 C: "partner → LLP: new ADDRESS in 15 DAYS · LLP → REGISTRAR: change of partners in ?" · H: 4 s
 
 N070 · Thirty.
@@ -255,7 +255,7 @@ N076 · Three. The annual return's filed on the ninth of June. Was that in time?
 N077 · No. It was due on the thirtieth of May.
 > 7 C: "✗ 60 DAYS → 30 MAY"
 
-N078 · Four. So what does the LLP pay, ten days?
+N078 · Four. That makes it ten days late—so what penalty does the LLP pay?
 > 7 B: "Q4. 10 × 100 = ?" · H: 4 s
 
 N079 · A thousand.

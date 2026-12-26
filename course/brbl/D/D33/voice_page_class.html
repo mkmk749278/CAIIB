@@ -1,0 +1,150 @@
+<title>D33 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D33 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D33/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "In the corridor + Five clocks + If nobody says anything + When they may say no + New since last November + Half a page black + Water in Manvi + The quick round + Twenty-nine hours (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "In the corridor sits a young man, Anil, with a sheet on his knees. My father's in the government hospital here, he says. They give him injections, and nobody tells me what's in them. How long do they have to answer? he asks. Thirty days, says somebody. By then he's dead, says Anil. There's a shorter clock. There are five clocks, and the exam mixes them. And there's a list of things that they may keep to themselves, and this list was changed in twenty twenty-five. The normal clock. How many days for the answer, whether it's yes or no? Thirty. And if somebody's life or freedom's at stake, like that of Anil's father? Forty-eight hours. You handed it to the assistant officer, which adds five days. So how many days altogether? Thirty-five. And if it's about somebody else, a third party, he has to be asked first. Then the office has ten days more than the thirty. How many is that? Forty. And for intelligence and security organisations on allegations of human rights violations: you know that rule. How many days? Forty-five. Now try all four. A normal request about a road. A father in the hospital. Through the assistant. About a third-party contractor. How long has the office got each time? Thirty days, forty-eight hours, thirty-five, forty. Nagaveni's sheet came on the first of June, by hand. Mrs. Kulkarni asked for two hundred forty rupees on the tenth, and it was paid on the twentieth. Ten days don't count. So by when? By the eleventh of July. Thirty days pass, and there's no letter. What does silence mean? No. It counts as a refusal. And then you can appeal. And if the answer comes at last, two weeks late, what do the copies cost? Nothing. If they refuse, they have to say three things. Why. Up to when you can appeal. And? To whom. She'd like it on a pen drive, and not on paper. May she ask for that? As a rule, yes. Unless it's an enormous amount of work or damages the paper. Now let us look at the exemption list: what an office may refuse to give out. Suppose you are in the office yourself, Priyanka. What would you hold back? What harms the country. What a court's forbidden. What the Cabinet's still discussing. What would spoil an investigation that's still going on. What a foreign State told us in confidence. What could cost somebody his life. And two that you need in the bank every day. How the contractor calculated his price. And what a customer entrusted to you. Somebody asks State Bank how much his neighbour has in his account: may the bank give that out? No. You hold that in trust for him, a fiduciary relationship. And the Cabinet's papers, for ever? No. When it's decided and finished, they come out. And now the change. A man wants to see the certificates and the salary slip of an officer. Before, one had to weigh up, does it have to do with his public work? Since the thirteenth of November twenty twenty-five the sentence is quite short. Personal information need not be given. The old test in this clause is gone. Is there any way at all to get at it? Yes, one. If the public interest is greater than the harm, the office may still open it. That's another section, and it stands above all of them. An old answer key says, it comes out if it has to do with his public activity. By which law was that changed? By the Digital Personal Data Protection Act. And watch out for an exam trap: corruption is not an exception inside this personal-information clause: that exception belongs to the section on secret services, not here. Something that happened twenty-two years ago, may it still be refused? After twenty years, nearly everything has to come out. Only three things may still stay shut: national security, parliamentary privilege, and Cabinet papers. In the contract for the bridge there are thirty pages, and on one of them's the contractor's secret recipe for cement. Does she get nothing at all now? No. She gets twenty-nine pages, and the thirtieth page with the secret part blacked out. That is called severability. And the contractor? His name's in it. He has to be asked first. In how many days does Mrs. Kulkarni write to him? Five. And how long does he have to answer? Ten days. And the whole thing's finished after how many? Forty. May he simply forbid it? No. The office weighs it up. But with real trade secrets even the public interest doesn't help. One more ground for refusal: what if someone asks for a copy of a book on which somebody else holds the copyright? That may be refused. A case, five marks. In Manvi, Rudresh asks the irrigation office for the plan of the new canal. One. Handed in on the first of March. By when's the answer due? By the thirty-first of March. Two. It comes on the tenth of April. What do the copies cost? Nothing. Three. He asks for the engineer's school certificates. Does he get them? Personal. Exempt, unless the public interest's greater. Four. The builder has to be asked. How many days at the most? Forty. Five. The canal wall's about to break, over a village. How fast must the answer come? Forty-eight hours. Six short ones. One. The normal time? Thirty days. Two. Silence is? A refusal. Three. After how many years is nearly everything open? Twenty. Four. How many days does the third party have to object? Ten. Five. A customer's account. Which exemption? Fiduciary. Six. Give out the harmless part. What's that called? Severability. Anil's got his answer after twenty-nine hours. It was a good medicine. Tell me the clocks, what silence means, what may be refused, and what goes above it all. Thirty days, forty-eight hours for a life. Thirty-five through the assistant, forty with a third party. Silence is a refusal. They may hold back matters harming national security, court-forbidden papers, trade secrets, fiduciary customer trust, and personal information. And the public interest goes above it. What would your bank have to refuse if a stranger asked? And why, in one word? On the twelfth of July there's still nothing in Nagaveni's letter box. The eleventh was the last day. So that's a no, she says to Mr. Sadashiva. That, he says, and takes out a new sheet, is where it starts."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

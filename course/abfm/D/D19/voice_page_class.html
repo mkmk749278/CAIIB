@@ -1,0 +1,150 @@
+<title>D19 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D19 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D19/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Have you got that in writing? + Who writes the numbers? + Seven counts, eight pays + The whole book of loans + A loan with a leaf + The leaf that lies + The old family + Two committees + Little grids in Rajkot + The quick round + The answer to Kochi (N001–N077)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N077", "text": "The buyer from Kochi asked how much coal the dryers save, and whether she's got it in writing. Yazhini writes back, we work with the sun, isn't that enough? His answer comes after a minute. No. On his desk are eleven offers, and every one of them says green. One has a leaf on it, one has a tree, one a drop. Anybody can print a leaf. So the world has agreed on rules, and each of them has a number. The exam asks for four of these numbers so often that you can call them a gift. One alone came nineteen times. There's an organisation in Geneva that writes down how things are done properly all over the world. The size of a screw, the paper in your printer. ISO. It also writes standards about money and the environment. Swathi begins with her own bank. How should a bank behave as a whole, so that its money does good? Who decides there, what's the plan, what are the dangers, does it say openly what it does? For that there's one number that stands above all the others. ISO thirty-two, two ten. Sustainable finance, from October twenty twenty-two. That's the one with the nineteen times. Say it once yourself. Sustainable finance is ISO? Thirty-two, two ten. And what does it not want? Good governance. Openness. Attention to the environment. Or, only quick profit, never mind the environment? Quick profit. That was a real question. Now to the buyer's question. What does Thulir really bring to the environment? Kabir takes a sheet and makes two columns. On the left, what does it cost nature? Glass, steel, lorries. On the right, what does it save? Diesel, smoke, rotten onions. Such a list, costs and benefits for the environment, has the number fourteen thousand seven. Good, says the buyer, less smoke. How much is that in rupees? Now it gets harder. How do you put a price on smoke? For that there's the next number, fourteen thousand eight. Seven makes the list. Eight writes the price on it. Think of the eight as two coins, one on top of the other. A dairy writes down everything that it does to the river, good and bad. Then it wants to know what one tonne of dirt costs in rupees. Which number for each? Fourteen thousand seven, fourteen thousand eight. Swathi has twelve thousand loans in her branch's books. Dryers, but also lorries, brick kilns and a power station. Does all this money together fit the climate goals of the world? That's a different question again. It's got the number fourteen thousand ninety-seven. Investment and finance in connection with climate change, checked and reported. It's made for those who give money. And it looks at three things. Does it fit the climate goals? Does it really change anything out there? And what can the climate do to my money? The answers go to the shareholders, to the supervisor and to the public. So now you've got the four. I give you the matter, you give me the number. Sustainable finance. The price of damage in rupees. Climate and finance. Costs and benefits. Thirty-two, two ten. Fourteen thousand eight. Fourteen thousand ninety-seven. Fourteen thousand seven. And a question that came ten times. Three statements. Fourteen thousand eight values in money. Fourteen thousand seven is for costs and benefits. Fourteen thousand ninety-seven is for climate and finance. How many are right? All three. Now Yazhini wants money. Not any loan, a green one. Who makes sure that she doesn't buy a car with it? For that there's a standard with four parts, fourteen thousand thirty. It covers green debt instruments. Part one is for bonds. Part two is for loans. In the first, many people lend to you through a paper. In the second, a bank does it. Which one's for Yazhini? Two. Part three's a list. What counts as green at all? What minimum threshold qualifies, and what is never allowed? Such a list is called a taxonomy. It's a difficult word for a sorting list. And part four is the inspector. He comes from outside and checks the other three. Now suppose someone claims on their loan or bond document that it follows ISO fourteen thousand thirty. Do they need the outside inspector? Yes. Whoever claims it must have it checked. Four parts, then. One for bonds, two for loans, and two more. Without looking, which number has the list, and which has the inspector? Three, and the inspector's four. And the process for a green bond or loan is always the same. You choose the project by the list. You keep the money apart. You report what's come of it. And then somebody checks. A firm puts solar panels on its roof, and in the evening it washes its dyes into the river. On the paper there's a leaf. That's a lie with a leaf, greenwashing. Against that there's fourteen thousand one hundred. It helps to set down criteria for a single project. And it asks one sharp question: does this project avoid causing serious harm anywhere else? So is the roof with the dirty river green, by this rule? No. You may not help the sky and poison the river. And there's fourteen thousand eighty. That one gives a framework for designing methods to measure climate action. Remember only this: eighty is for methods, ninety-seven is for the banker's money. One project's checked for harm. A bank's whole loan book is checked for the climate. Which number for each? Fourteen thousand one hundred, fourteen thousand ninety-seven. All of those fourteen-thousand numbers belong to an older ISO family. The head of the family is fourteen thousand one. It isn't about money. It's about how a factory runs its affairs so that it does less harm to the environment. In April twenty twenty-six a new edition came out. In most books it still says twenty fifteen. An option says, the present edition is of twenty fifteen. Right or wrong? Wrong. Today it's twenty twenty-six. Right alongside it is fourteen thousand four, which only gives guidance on setting up the system. Can you get certified under it? No. Only by the one with the rules, fourteen thousand one. And then there are two that follow a thing from birth to death. A dryer: the ore for the steel, the glass, ten years on the roof, and then the scrap. Life cycle assessment. Fourteen thousand forty, and forty-four. Why isn't it enough to look only at the ten years on the roof? Because making it and throwing it away also cost something. A last little thing, for those who like to be exact. In Geneva, ISO has technical committees that write these standards. Technical Committee three twenty-two writes the finance ones, and Technical Committee two zero seven writes the environment ones. Which one wrote thirty-two, two ten? Three twenty-two. The green-debt and climate standards in the fourteen-thousand series come from Technical Committee two zero seven. A case, five marks. Rajkot Vayu Grids puts up small solar grids for cold stores in villages. Devika's an engineer, Harshad looks after the money. They want a green loan. One. Which part of fourteen thousand thirty is that? And which part has the list of what's green? Two, and three. Two. They write the standard on their paper. What do they need then? An inspector from outside, part four. Three. Harshad wants to say in rupees how much the smoke that's saved is worth. Which number does he need? Fourteen thousand eight. Four. The old batteries are full of lead. Devika wants to be sure that they do no harm. Which number? Fourteen thousand one hundred. Five. The bank wants to report whether all its loans fit the climate goals. Which number? Fourteen thousand ninety-seven. Six short ones. One. Thirty-two, two ten is for? Sustainable finance. Two. Fourteen thousand seven? Environmental costs and benefits. Three. The certificate for a factory's environmental management? Fourteen thousand one. Four. From the ore to the scrap, what's that called? Life cycle assessment. Five. A sorting list of what's green? Taxonomy. Six. In which year did thirty-two, two ten come out? Twenty twenty-two. Yazhini writes to the buyer again, and this time she has real standards to quote. Before she presses the button, give me the four great numbers, and the four parts. Thirty-two, two ten for the whole bank. Fourteen thousand seven for costs and benefits, fourteen thousand eight for the price in money. Fourteen thousand ninety-seven for the climate. And the parts are bond, loan, sorting list and inspector. Look for a leaf on something in your kitchen. Is there a number beside it? The buyer orders forty dryers. And in the last sentence he asks, do you keep to Paris, too? Yazhini looks up. What have we got to do with Paris? she asks."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

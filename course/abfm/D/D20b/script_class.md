@@ -1,6 +1,6 @@
-# D20b · "Your Aunt's Green Deposit" · CLASS EDITION (r1, with cue sheet)
+# D20b · "Your Aunt's Green Deposit" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8.5 / 9 / 8.5 / 9 · Gemini 5 r4: 8.5 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: D6.2 — green deposits, climate risk of banks, greenwashing, carbon price and cost per tonne.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -51,7 +51,7 @@ N011 · Eighteen crore. May the bank buy shares with it meanwhile?
 N012 · No. Only very safe Level One High Quality Liquid Assets—H-Q-L-A—that the bank can turn into cash at once, and for a year at most.
 > 2 C: "park only in LEVEL 1 liquid assets · original term ≤ 1 YEAR"
 
-N013 · Collected eighty, lent sixty-two, waiting eighteen. That's what the bank has to publish. A minus B is C.
+N013 · Collected eighty, lent sixty-two, waiting eighteen. That's what the bank has to publish. Collected minus lent equals unallocated—that simple tally goes into the bank's public disclosure.
 > 2 C: "to disclose: A raised · B allocated · C = A − B"
 
 
@@ -72,7 +72,7 @@ N017 · The second way's quieter. It's called transition risk, because the world
 N018 · And there's a word for a plant that could still run for twenty years, but nobody needs it any more. A stranded asset. A coal plant closes because of a new tax. Which risk caused that—physical risk or transition risk?
 > 3 C: "STRANDED ASSET: still works, but worth nothing now → PHYSICAL or TRANSITION?" · H: 5 s
 
-N019 · The second one, the change. There it lies, like a ship on the sand.
+N019 · The second one, the change. And that closed coal plant becomes a stranded asset, sitting idle like a ship on the sand.
 > 3 C: "TRANSITION"
 
 N020 · Sort them, first way or second way. A cyclone. A tax on smoke. Less rain every year. And a new battery that makes the old ones worthless.
@@ -102,7 +102,7 @@ N026 · And if a bank tells the aunt, it's all for sun, and lends it for a car p
 N027 · Greenwashing. That can cost the bank a fine, a court case, and the aunt.
 > 4 C: "GREENWASHING → fine, court case, lost trust"
 
-N028 · So that the whole thing holds, you need four legs. One, a list of what's green. Two, reports that everybody writes in the same way. Three, bonds, loans and guarantees that fit. Four, somebody from outside who checks. Which leg was missing with the car park?
+N028 · For green finance to be trusted, the framework needs four legs. One, a list of what's green. Two, reports that everybody writes in the same way. Three, bonds, loans and guarantees that fit. Four, somebody from outside who checks. Which leg was missing with the car park?
 > 4 C: "4 LEGS: 1 TAXONOMY · 2 DISCLOSURE · 3 INSTRUMENTS, guarantees · 4 VERIFICATION → car park: which was missing?" · H: 7 s
 
 N029 · The fourth. Nobody checked.
@@ -132,7 +132,7 @@ N035 · Two thousand tonnes. Five hundred rupees each. Check it, two thousand ti
 N036 · It's always the same. What does it really cost, divided by the tonnes that are saved. That's the carbon abatement cost—the cost of cutting emissions, per tonne.
 > 5 C: "COST PER TONNE = NET COST ÷ TONNES SAVED ( abatement cost )"
 
-N037 · And if the motors saved nine lakh a year? Then it'd be forty-five in five years, for forty. What comes out?
+N037 · And if the motors saved nine lakh a year? Then you save forty-five lakh in five years against a motor cost of forty lakh. What comes out?
 > 5 B: "saves 9 × 5 = 45 · 40 − 45 = ?" · H: 7 s
 
 N038 · Minus five lakh. The smoke's saved, and you earn on top of it. A minus is good news here.
@@ -153,7 +153,7 @@ N042 · One thousand five hundred sixteen point three two. And what does one ton
 N043 · One thousand one hundred thirty-eight rupees, a little less. Money and tonnes, always both by the same factor.
 > 5 B: "≈ ₹1,138 A TONNE · discount MONEY and TONNES"
 
-N044 · Is that a lot? For that there's a price list of the market. In a carbon market a firm that saves more than it must sells the rest to another one. If a tonne costs two thousand there, was it worth it for Kabir?
+N044 · Is that a lot? To judge that, you compare it against the market price of carbon. In a carbon market a firm that saves more than it must sells the rest to another one. If a tonne costs two thousand there, was it worth it for Kabir?
 > 5 C: "CARBON MARKET: savers SELL credits to others · price ₹2,000 a tonne, own cost ₹1,138 → worth it?" · H: 6 s
 
 N045 · Yes. He saves it for less than others pay. In India, this is the Carbon Credit Trading Scheme—C-C-T-S. We'll come to that.

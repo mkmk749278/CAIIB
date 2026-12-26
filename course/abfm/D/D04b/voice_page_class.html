@@ -1,0 +1,150 @@
+<title>D04b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D04b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D04b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A day when nobody wants to change + Two pieces + A floor that never opens + If it must turn + Why do firms do this? + The letter from Rotterdam + Case: Kangeyam's engines + Six threads + Beside the calendar (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "The drawing of the convertible bond hangs on the wall now, beside the calendar. Swathi stands in front of it. Suppose the share goes down to three hundred, she says. Nobody'll want to change his bond for two shares. Is the bond worth nothing then? No, says Kabir at once. It still pays interest. So then it's simply a bond, says Swathi. And a bond I can value. You've just cut it in two, says Mr. Ponnappa. That's all there is to it. Today, what such a paper is worth, why firms like it so much, and the kind that comes in dollars. A convertible is two things in one skin. A plain bond. And a right to shares. So first, the bond alone. Kabir's paper has a face value of a thousand rupees, pays six per cent, and runs for three years. Without the right to shares, nobody would give Thulir money for six per cent. For a plain bond, people would want ten. So at which rate do you discount, six or ten? At ten. Six is only what it pays. This is the mistake that's made most often. Now you know this sum from the debentures. Sixty rupees a year, for three years, the factor for that's two point four eight seven. And the thousand at the end, times zero point seven five one. What's the plain bond worth? A hundred forty-nine and seven hundred fifty-one. Nine hundred rupees. So the bond alone is worth nine hundred. But people pay a thousand for it. What are the other hundred? The right to shares. The option. Now the paper has two ways to be worth something. As a bond, nine hundred. As two shares, whatever two shares cost. You take the better way, of course. The share stands at three hundred. What's the least the paper's worth? Nine hundred. And if the share's at six hundred? Twelve hundred. So the floor is always the higher one of the two. In the market it costs a little more than the floor, because there's still hope in it. And one warning. If Thulir itself is in trouble, the bond isn't worth nine hundred any more. The floor goes down along with the firm. Somebody asks, how much more did I pay than for the plain bond? A thousand against nine hundred. This is called the investment premium. Divide that hundred-rupee difference by the bond value of nine hundred. Eleven per cent, roughly. The conversion premium of last time was measured against the shares. This one, against the bond. And the paper that has no choice, the CCD? You remember, it turns by itself on a fixed day. Does it also have the bond as its floor? No. Nobody ever pays the thousand back. At the end you get shares, whatever they're worth. So you value it like this. The interest until then. And the shares on the last day. But with two different rates, because one's nearly certain, and the other isn't. Which one gets the higher rate? The shares. The interest takes the rate of a debt, the shares take the rate that owners want. Let's do it once. A hundred rupees of interest a year, for two years, at ten per cent. What are they worth today, both together? Ninety point nine one and eighty-two point six four. A hundred seventy-three rupees fifty-five. And after two years you get ten shares, which should then be worth one hundred forty-four each. Owners want twenty per cent. What are they worth today? One thousand: ten shares at one hundred forty-four make fourteen hundred forty, divided by one point four four. And both together? One thousand one hundred seventy-three rupees fifty-five. And the partly convertible one? You cut it in two once more. The convertible part is valued like the CCD we just did, and the part that stays is valued like a plain bond. And look closely, after the change interest only comes on the part that stays. A paper of a thousand, four hundred turn after a year. On how much is there interest in the second year? On six hundred. When all have changed, two things happen in Thulir's books. The interest disappears, so the profit goes up. And there are more shares, so the profit is spread over more. If you calculate the profit per share after the change, you mustn't forget either of them. And does any new money come in? No, not a rupee. A debt turned into shares. That was with the warrant, the fresh money. Yazhini has a simple question. If it's so complicated, why does anybody do it? Mr. Ponnappa has watched firms for thirty years. He tells her four of them. The first had no money for interest in the early years. So it gave a right to shares along with the bond, and paid six per cent, not ten. Was that a present from the investors? No. It paid with a piece of its future. There's no free lunch. The second thought that its shares were too cheap today. It wanted to sell some, but at a better price, later. So a convertible with a price twenty per cent above today's. And if the shares never rose? Then nobody converts, and the firm is left paying off the debt. The third did risky things. An ordinary lender hates that. He only gets his interest, and if it goes wrong, he loses everything. So he writes twenty conditions into the contract. But somebody who may become an owner, how does he feel about risk? He shares in the upside if the project succeeds, so he's calmer and puts fewer restrictions in the contract. The books call it less agency conflict between lenders and owners. And the fourth needed money in steps. A little now, more in two years, when the second factory's built. Which paper brings new money just when things are going well? The warrant. And over all of this stands the tax office. The interest on a convertible saves tax, as long as it's a bond. Preference share dividends never save tax. On Thursday there's a letter from Rotterdam. A fund there buys the same thing from Indian companies, but in dollars. A bond that an Indian company sells to foreigners, in a foreign currency, and that can turn into shares. What's it called? A foreign currency convertible bond. FCCB. As long as it's a bond, our law treats it as what, a foreign loan or a foreign share? A foreign loan. So the rules for external commercial borrowing count, and they're new since February twenty twenty-six. A company's total foreign borrowing can go up to a billion dollars, or up to three times its net worth including all its debts, whichever is higher. The great temptation is the interest. In dollars you'll often pay one per cent, or nothing. But what must a company think of that earns only rupees? The exchange rate. Thulir sells a bond for a thousand dollars, and the dollar costs eighty-five. So it gets eighty-five thousand rupees. After five years the shares have fallen, nobody wants them, and the dollar costs ninety-five. What does it have to pay back? Ninety-five thousand. The shares low, and the dollar high. Both at once, and usually they come at once. And if they do change into shares? Then nobody pays anything back, and the dollar doesn't matter any more. Now the sum for it. A thousand dollars, and the exchange rate is fixed in the contract, eighty-five. The conversion price is five hundred rupees. How many shares for one bond? One hundred seventy. And careful, for this you always take the rate that stands in the contract, not today's. Some of these bonds pay no interest at all. A thousand dollars today, and after five years twelve hundred and eighty come back. Does the buyer still earn a return on this? Yes, he does. About five per cent a year. The return is built into the higher amount paid back at the end. And the price at which it turns has a floor from SEBI, and in some industries foreigners may only own a part. Those limits count here as well. One quick regulatory update for foreign funds like this Rotterdam investor sits on the last page of the letter. Large foreign funds that are trusted, pension funds for example, have had one single door into India since June twenty twenty-six. They register for ten years at once, and not every three. SEBI calls it SWAGAT-FI. Five marks from Kangeyam. Kangeyam Oil Engines Limited has sold optionally convertible debentures at a thousand rupees. Each gives four shares. The plain bond in it is worth eight hundred eighty. A share costs two hundred ten now. Senthamarai is in charge of the money, Joseph is her auditor. Question one. What's one paper worth in shares? Eight hundred forty. Question two. So what's the floor? Eight hundred eighty. Question three. The paper trades at nine hundred ninety. What's the investment premium? Twelve and a half per cent. Question four. Joseph says, when they convert, we'll finally get some cash into the firm. Is he right? No. Question five. The same paper, but in euros, sold to a fund in Lyon. The name? Foreign currency convertible bond. Six threads from the cocoon. One. A convertible pays six per cent, plain bonds ten. With which rate do you value the bond in it? Ten. Two. The conversion value is above the bond value. Which one's the floor? The conversion value. Three. A CCD. Is there a principal at the end? No. Four. An FCCB that nobody changes. Who carries the exchange risk? The company. Five. Which paper brings fresh cash when it's used, the convertible or the warrant? The warrant. Six. The conversion price is usually set above today's share price, or below? Above. Think of the drawing once more. Which two pieces does a convertible bond consist of? What's its floor? What's different if it must turn? And when does the dollar hurt? A plain bond and a right to shares. The floor's the better one of the two. If it must turn, no money comes back, only interest and shares. And the dollar hurts if nobody converts. If you've got a fixed deposit, ask yourself once, what would it be worth if everybody else were paying more? You've just valued a bond. Yazhini writes to Rotterdam. Thank you, we're too small for dollars. Then she counts what she's learned in four mornings, and stops. All these investors ask the same question first, she says. Are you a start-up? I've never known what to answer."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

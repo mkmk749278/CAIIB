@@ -125,3 +125,9 @@
 | D19 | Six lakh for a flour machine. Raghu signed the order alone. In… | And my brother's firm. | textile mill in Davanagere ( Rekha, a bank ) |
 | D15 | On the table lie two halves of one sheet of paper. Chandrappa's… | You aren't even registered. | Kalaburagi dal mill (Shanta, Iqbal, Deva) |
 | D18 | Biscuits, it says on the paper. And everything else. Mr. Sadashiva holds… | For this we need the house rules. | Hampi tours ( Sharada ) |
+| D35 | Black screen, white letters. Pay two lakh. Three thousand addresses of customers… | And at its end there's a door with bars. | Sirsi clinic ( Dr |
+| D28 | Forty thousand for Nilofer, twenty for Kavya. I put in more, says… | And she's got eight. | Bijapur grapes ( Zainab, Tony, Shiv ) |
+| D22b | We already sell in all of India. It's only one sentence. And… | How many must there be? | Kolar milk ( Nanda Dairy ) |
+| D26b | I thought you'd done that. I thought you had. Between Kavya and… | Just like that? | Ilkal sarees ( Hema, Basha, Kiran ) |
+| D26 | On the wall of a little room over the chemist's there hangs… | I thought you had, says Kavya. | Gadag yarn ( Prema, Suhas ) |
+| D33 | In the corridor sits a young man, Anil, with a sheet on… | That, he says, and takes out a new sheet, is where it starts. | Manvi irrigation ( Rudresh ) |
