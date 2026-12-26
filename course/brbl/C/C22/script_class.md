@@ -1,6 +1,6 @@
 # C22 · "Suddenly It Was Quiet" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: C16.10–C16.13 — moratorium, interim resolution professional, committee of creditors, votes 51 / 66 / 90, resolution professional.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice and is in insolvency; Shivappa is an operational creditor; two banks have lent it ₹26 crore and ₹14 crore; see `story_C.md` and `C_status.md`.
@@ -84,7 +84,7 @@ N020a · No. Today she has to look into it.
 N021 · And if the old accountant hides the keys? She can't break his door down. To whom does she go?
 > 3 C: "Staff or owner do not cooperate → she applies to ?" · H: 5 s
 
-N022 · To the tribunal, and it orders him to. Since May, this counts for people who left the firm long ago as well.
+N022 · To the tribunal, and it orders him to cooperate. Since May, this counts for people who left the firm long ago as well.
 > 3 C: "the NCLT · also former staff"
 
 N023 · And who puts together the table where people vote? It was asked. The tribunal, the Board, or she?
@@ -105,7 +105,7 @@ N026 · The related parties. The director's brother with his loan. There's one e
 N027 · Yes.
 > 4 C: "✓ stays"
 
-N028 · And Shivappa? He may listen, if the suppliers together are owed at least ten per cent of the whole debt. Golden Grain owes forty-five crore in all, and the suppliers get five. Enough?
+N028 · And Shivappa? He may listen, if the suppliers together are owed at least ten per cent of the whole debt. Golden Grain owes forty-five crore in all, and the suppliers are owed five crore. Enough?
 > 4 C: "SUPPLIERS may attend if together ≥ 10% of the debt · 5 of 45 crore → ?" · H: 9 s
 
 N029 · Yes, it's eleven per cent. The old directors may come too. But do they vote?
@@ -129,7 +129,7 @@ N033 · The table meets for the first time seven days after it's been set up. An
 N034 · Fifty-one per cent. For the big things it's sixty-six. The first big thing is, do we keep the woman with the folder? Then she's no longer interim. What's she called then?
 > 5 C: "51% · 66%: keep or replace her → she becomes the ?" · H: 5 s
 
-N035 · Resolution professional. Sixty-six also to replace her, at any time. For ninety days more. For the plan. And for dangerous steps in daily business. For example, if she raises fresh funds, or does business with the owner's family. What if she does that without asking?
+N035 · Resolution professional. Sixty-six also to replace her, at any time. For extending the process by ninety days more. For the plan. And for dangerous steps in daily business. For example, if she raises fresh funds, or does business with the owner's family. What if she does that without asking?
 > 5 C: "RESOLUTION PROFESSIONAL · 66% also: extension, plan, INTERIM FINANCE, related-party deals · without approval = ?" · H: 6 s
 
 N036 · It's void.
@@ -141,7 +141,7 @@ N037 · And there's one number that's even higher than sixty-six. If everybody w
 N038 · Because then the whole process is gone, and with it the hopes of all the others.
 > 5 C: "90%: WITHDRAWAL, s. 12A"
 
-N039 · One more. In a past question it said, seventy-five per cent. For what's seventy-five still right today?
+N039 · One more. In a past question it said, seventy-five per cent. Where is seventy-five per cent still right today?
 > 5 C: "75% → right for ? today" · H: 5 s
 
 N040 · For nothing at this table. That was before twenty eighteen.

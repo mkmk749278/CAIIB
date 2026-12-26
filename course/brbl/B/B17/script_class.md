@@ -1,6 +1,6 @@
 # B17 · "Who Holds the Key? Pledge and Hypothecation" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 9/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: B6.3, B6.4 — Creation of charge: pledge; hypothecation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Uppunda Shore Bank, Uppunda (Zohra, Gilbert).
@@ -26,7 +26,7 @@ N003 · This one question decides everything today. Who has the key? If the bank
 N004 · You give somebody a thing as security for your debt. He keeps it, you pay, he gives it back. That is a pledge. Section one hundred seventy-two of the Contract Act.
 > 2 C: "PLEDGE, s. 172 INDIAN CONTRACT ACT: BAILMENT of goods as SECURITY for a debt or promise"
 
-N005 · A bailment only means, I give you a thing, and you'll give it back to me. Whoever gives is the pawnor. Whoever takes is the pawnee. The one with two E takes.
+N005 · A bailment only means, I hand you a thing, and you give it back to me later. Whoever gives is the pawnor. Whoever takes is the pawnee. The one with two E takes.
 > 2 C: "PAWNOR: gives (borrower) · PAWNEE: takes (bank)"
 
 N006 · Must the bank carry forty tons of fish to the counter for that?
@@ -83,7 +83,7 @@ N022 · Older, no. Later, yes. Unless the contract says something else. That is 
 N023 · And if some of the fish goes bad in the bank's hands? Must the bank pay for it?
 > 3 C: "Goods damaged in the bank's hands → liable?" · H: 6 s
 
-N024 · Only if it was careless. It must look after them as a sensible person looks after his own things.
+N024 · Only if it was careless. It must take the same care of the goods as a sensible person takes of his own.
 > 3 C: "ss. 151, 152: care of a person of ORDINARY PRUDENCE · then not liable for loss"
 
 
@@ -113,7 +113,7 @@ N031 · Until it's really sold. Until the hammer falls.
 
 ## Somebody else's goods
 
-N032 · Can one pledge what doesn't belong to one? Normally not. But there are exceptions, and in all of them the bank must have been honest and have known nothing.
+N032 · Can somebody pledge what doesn't belong to him? Normally not. But there are exceptions, and in all of them the bank must have been honest and have known nothing.
 > 5 C: "Pledge by a NON-OWNER: valid if the bank acts in GOOD FAITH, without notice"
 
 N033 · An agent whose trade it is to sell goods, and who got them from the owner. Or somebody who bought by a trick, and the seller hasn't cancelled the contract yet.
@@ -137,7 +137,7 @@ N037 · Compare it with the pledge. There the bank got one thing, and Jacinta ke
 N038 · Only a right, a charge on the fish. Ownership and possession both stay with the borrower.
 > 6 C: "both with the BORROWER"
 
-N039 · And where does it stand? In the Contract Act you'll look for it in vain. The only definition is in the SARFAESI Act, section two, one, n.
+N039 · And where is it defined? You won't find it in the Contract Act. The only definition is in the SARFAESI Act, section two, one, n.
 > 6 C: "Defined ONLY in SARFAESI ACT, 2002, s. 2(1)(n) · ✗ not in the Contract Act"
 
 N040 · The fish of today isn't the fish of next week. So the charge floats over the whole store, like fog. And on the day when Jacinta doesn't pay, it sinks and settles on what's there. This settling is called crystallisation.
@@ -170,7 +170,7 @@ N047 · If Jacinta doesn't pay, the bank doesn't have the fish in its hand. So f
 N048 · And if still nothing comes, it may take the goods, and sell them. Without a court.
 > 7 C: "s. 13(4): take POSSESSION, sell, lease or assign, WITHOUT court"
 
-N049 · With a pledge, reasonable notice. With hypothecation, sixty days. If the borrower is a company, the charge must also be registered with the company office. That is a class of its own.
+N049 · With a pledge, reasonable notice. With hypothecation, sixty days. If the borrower is a company, the charge must also be registered with the Registrar of Companies. That is a class of its own.
 > 7 C: "PLEDGE: reasonable notice · HYPOTHECATION: 60 days · COMPANY: register the charge (Companies Act, s. 77)"
 
 N050 · And one more thing that isn't a thing. A hotel in Goa still owes Jacinta six lakh. May this debt be security?

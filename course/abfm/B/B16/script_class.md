@@ -1,6 +1,6 @@
 # B16 · "How Likely Is a Loss? Hillier, Simulation, Decision Tree" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/9/8/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 8 (r1); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 9 / 8 / 9 · Gemini 3 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: B5.4 to B5.6 — Hillier's model; simulation; decision tree.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. From B15: expected NPV ₹1.5 crore, standard deviation ₹2.26 crore. Case: Meruthi Mills, Balehonnur (Shabnam, Edwin).
@@ -89,7 +89,7 @@ N023 · The one in which everything hangs together.
 N024 · And real life lies in between. A part goes together, a part doesn't. Hillier has a mixed case for that, and its swing also lies in between.
 > 3 C: "MIXED: INDEPENDENT < MIXED < PERFECTLY CORRELATED"
 
-N025 · Nine old questions asked for Hillier, and nearly always for the same. By what does his model measure the risk? The average? The payback? Or?
+N025 · Nine past exam questions asked about Hillier, and nearly always about the same point. By what does his model measure the risk? The average? The payback? Or?
 > 3 C: "Hillier measures RISK by?" · H: 6 s
 
 N026 · By the standard deviation.
@@ -131,7 +131,7 @@ N036 · And here too one discounts at the safe rate. For the same reason.
 N037 · And where does it go wrong? Tejas drew a very high price, and at the same time a very high number of pumps. Does that happen in real life?
 > 4 C: "High price + high quantity in the same trial → realistic?" · H: 6 s
 
-N038 · Hardly. If something becomes dear, fewer buy it. He forgot that the hats belong together. Whoever puts nonsense in gets nonsense out, ten thousand times.
+N038 · Hardly. If something becomes expensive, fewer people buy it. He forgot that the hats belong together. Whoever puts nonsense in gets nonsense out, ten thousand times.
 > 4 C: "WEAKNESS: distributions and CORRELATIONS hard to know · GARBAGE IN, GARBAGE OUT · costly"
 
 
@@ -209,25 +209,25 @@ N059 · And after a bad trial, minus three or zero?
 N060 · Stop.
 > 7 C: "STOP ✓"
 
-N061 · Now back to the first circle. Six tenths of six point four, four tenths of nothing, and off with the trial for one crore. How much is that?
+N061 · Now back to the first circle. Six tenths of six point four, plus four tenths of zero, minus the one crore cost of the trial. How much is that?
 > 7 C: "0.6 × 6.4 + 0.4 × 0 − 1 = ?" · H: 13 s
 
 N062 · Two crore eighty-four lakh.
 > 7 B: "3.84 − 1 = ₹2.84 crore"
 
-N063 · How probable is the best path at all? Good trial and good factory. One multiplies.
+N063 · How likely is the best path, a good trial and then a good factory? You multiply the two chances.
 > 7 C: "0.6 × 0.7 = ?" · H: 7 s
 
 N064 · Forty-two per cent. This is the joint probability. All paths together make one.
 > 7 B: "0.42 = JOINT PROBABILITY · all paths add to 1"
 
-N065 · And what was it worth that she was allowed to stop? Without this right, four tenths of minus three would be in the sum.
+N065 · And what was it worth that she was allowed to stop? Without the right to stop, that four-tenths chance of losing three crore would stay in the calculation.
 > 7 C: "Without the right to stop: 0.4 × ( −3 ) = ?" · H: 7 s
 
 N066 · One crore twenty less. That's what the freedom to change one's mind is worth. It's called a real option.
 > 7 C: "₹1.2 crore = value of the option to ABANDON · REAL OPTIONS: expand, abandon, defer"
 
-N067 · A usual net present value doesn't see that. It does as if she had to march to the end with closed eyes.
+N067 · A usual net present value doesn't see that. It acts as if she had to march to the end with closed eyes.
 > 7 C: "Static NPV ignores flexibility"
 
 N068 · And the weakness of the tree? Too many branches. After five years with three pictures each it's a bush.
@@ -263,7 +263,7 @@ N076 · Question four. And if they're perfectly correlated?
 N077 · Seven.
 > 8 B: "3 + 4 = 7"
 
-N078 · Question five. Edwin draws, half and half, plus forty and minus ten. The value of this circle?
+N078 · Question five. Edwin draws a chance circle with a fifty-fifty chance of plus forty or minus ten. What is the expected value of this circle?
 > 8 C: "5. 0.5 × 40 + 0.5 × ( −10 ) = ?" · H: 9 s
 
 N079 · Fifteen.

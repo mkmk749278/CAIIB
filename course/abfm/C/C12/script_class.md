@@ -1,6 +1,6 @@
 # C12 · "A Slip of Paper in a Wallet" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7.5/8/9/8.5; r2 Gemini 1 9/9/9.5/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9.5 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9.5 / 9 · Gemini 5 r4: 8.5 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: C4.8, C4.9 — Special cases of valuation: valuing cash and cross holdings; warrants and convertibles (Black-Scholes).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he) and his old warrant slip; Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -57,7 +57,7 @@ N012 · So with the first two, something's missing in the cash flow. One adds th
 N013 · There's too much in it. So one takes off what belongs to the others, the minority interest.
 > 3 C: "≤ 50%: ADD stake at MARKET value · > 50%: SUBTRACT MINORITY INTEREST"
 
-N014 · In the books this share of the others stands at ten crore. Similar spice firms cost two and a half times their book. How much does one take off?
+N014 · In the books, this minority stake stands at ten crore, while similar spice firms trade at two and a half times their book value. How much does one take off?
 > 3 C: "10 × 2.5 = ? · take off how much?" · H: 7 s
 
 N015 · Twenty-five crore. The market value, not the ten.
@@ -90,7 +90,7 @@ N022 · Twelve crore. A hundred twelve by one point two, ninety-three rupees thi
 N023 · But here too something's missing. The warrant still runs for years, and that's worth something. So the exact way. First, you value the warrants. Say they're worth eight crore. These belong to somebody else. How much is left for the shareholders, and by how many shares do you divide?
 > 4 C: "100 − 8 = 92 → ÷ 1.00 or ÷ 1.20 ?" · H: 8 s
 
-N024 · Ninety-two crore, and only by the old one crore. For the new ones one has already taken off their part. Ninety-two rupees.
+N024 · Ninety-two crore, and only by the old one crore. Because we have already subtracted the value of the warrants from equity. Ninety-two rupees.
 > 4 B: "OPTION VALUE METHOD = ( EQUITY − VALUE OF WARRANTS ) ÷ CURRENT SHARES = ₹92"
 
 N025 · Do the shares promised to employees, the stock options, count the same way, or not at all?
@@ -210,7 +210,7 @@ N059 · European. The American one may be used any time before.
 N060 · And what is Black-Scholes used for? That was asked in the exam too. To price options. And everything that behaves like one. Warrants and convertibles were two of them today. Which kind of firm, from the class before, also behaves like one?
 > 7 C: "Black-Scholes also values → ?" · H: 9 s
 
-N061 · The firm that's nearly under. Its share is like a call option. And a patent in the drawer behaves like one too.
+N061 · A distressed firm near default. Its equity share behaves like a call option. And a patent in the drawer behaves like one too.
 > 7 C: "→ WARRANTS, CONVERTIBLES · idle PATENTS · EQUITY of a distressed firm"
 
 N062 · With warrants, though, one has to correct for the new shares, and be careful, because they run so long. In ten years, no volatility stays the same.
@@ -240,7 +240,7 @@ N068 · Usually both up. So higher volatility and more time help both calls and 
 N069 · The call goes up. You pay the strike only later, and money paid later is worth less today. The put goes down. And the last screw, the firm pays a big dividend. And the call?
 > 8 C: "DIVIDEND ↑ → CALL ?" · H: 5 s
 
-N070 · The call down. The share falls after a dividend, and the holder of the option gets none of it.
+N070 · The call goes down. The share falls after a dividend, and the option holder gets none of it.
 > 8 C: "CALL: S ↑ + · K ↑ − · σ ↑ + · t ↑ + · r ↑ + · dividend ↑ − | PUT: − · + · + · + · − · +"
 
 
@@ -327,7 +327,7 @@ N094 · A debt.
 N095 · Imagine the last step of every valuation. You have the value of the business, and want the price of one share. What do you add, and what do you take off, before you divide?
 > 11 C: "Operating value → + ? − ? → ÷ shares" · H: 16 s
 
-N096 · On top, cash, and pieces of other firms. Off, the debts, the minority's part, and the value of all warrants and promised shares. Then by the old shares.
+N096 · You add the cash and the stakes in other firms. You take off the debts, the minority's part, and the value of all warrants and promised shares. Then you divide by the old shares.
 > 11 M: "CASH apart, beta 0, no interest inside · < 20 / 20–50 add stake; > 50 less minority at market | WARRANT new shares; treasury stock (equity + money) ÷ (old + new); option value: off, ÷ old | CONVERTIBLE = bond + call; in the money: shares in, debt out | premium = intrinsic + time; BS: S K t r σ; σ and t lift both | European, no dividend"
 
 N097 · Look into your own wallet. Do you have a voucher with a date on it? Then you own an option. What's its strike price, and when does it end?

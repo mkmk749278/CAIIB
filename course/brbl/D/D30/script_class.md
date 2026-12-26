@@ -18,7 +18,7 @@ N001 · Six sheets lie side by side on the table. On each of them the same grove
 N002 · In one she keeps the grove. In one she gives you the deed. And in one, Priyanka, you move in with your basket.
 > 1 S: six sheets in a row, each with the same small drawing of a coconut grove
 
-N003 · Ten questions about these in one single paper, that's happened. They always ask three things. Who sits in the grove? Does she promise herself to pay? And what may the bank do if she doesn't? With these three questions you'll sort all six.
+N003 · Ten questions about these in one single paper, that's happened. They always ask three things. Who sits in the grove? Does she bind herself personally to pay? And what may the bank do if she doesn't? With these three questions you'll sort all six.
 > 1 C: "6 MORTGAGES → 3 questions: who has POSSESSION? · PERSONAL promise? · bank's REMEDY?"
 
 
@@ -84,7 +84,7 @@ N020 · A long word. Usufructuary. Use, and fruit. Clause d.
 N021 · Must the bank get it on the very first day?
 > 4 C: "possession on the FIRST day compulsory?" · H: 4 s
 
-N022 · Not that. She can also bind herself to hand it over.
+N022 · Not necessarily. She can also bind herself to deliver possession.
 > 4 C: "✗ or BINDS herself to deliver it"
 
 N023 · How long may it stay there?
@@ -120,7 +120,7 @@ N031 · This one's often confused with the second sheet. There, too, it looks as
 N032 · In the English one she promises personally. In the conditional sale she doesn't.
 > 5 C: "ENGLISH: PERSONAL promise ✓ · CONDITIONAL SALE: ✗"
 
-N033 · And another thing. In the one she sells for show. In the other she really transfers.
+N033 · And another thing. In the conditional sale she sells only for show, the Act says, ostensibly. In the English mortgage she really transfers it.
 > 5 C: "ostensibly SELLS · ABSOLUTELY TRANSFERS"
 
 N034 · What's the bank's remedy with the English one?
@@ -132,7 +132,7 @@ N035 · Sale.
 
 ## The fifth sheet: only the deed
 
-N036 · The fifth sheet's nearly empty. She only lays the deed of the grove on the bank's desk, and means, that's your security.
+N036 · The fifth sheet's nearly empty. She only leaves the title deed of the grove with the bank, and she means it as security.
 > 6 C: "lays her TITLE DEEDS on the desk, to create SECURITY"
 
 N037 · Mortgage by deposit of title deeds. It's called the equitable mortgage as well. Clause f.
@@ -246,7 +246,7 @@ N069 · Two. Muthamma's left her deeds with a bank in Mysuru. Which kind?
 N070 · Deposit of title deeds.
 > 9 C: "DEPOSIT OF TITLE DEEDS"
 
-N071 · Three. Thomas has sold his to the lender. If he pays by March, the sale's void. Which kind?
+N071 · Three. Thomas ostensibly sells his estate to the lender, on condition that if he pays by March, the sale becomes void. Which kind?
 > 9 C: "Q3. = ?" · H: 4 s
 
 N072 · Conditional sale.

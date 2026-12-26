@@ -1,6 +1,6 @@
 # B13 · "Behind the Fish Market: Breaking the Foreign Exchange Law" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 8.5/9/9/9.5; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r1: 8.5 / 9 / 9 / 9.5 · Gemini 1 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: B3.4, B3.5 — FEMA, 1999: contravention, penalties, compounding, adjudication and appeal.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he), Jacinta D'Souza (fish exporter, she), her nephew Melwyn (he); see `story_B.md`. Case: Koteshwar Temple Bank, Koteshwar (Bharathi, Ronaldo).
@@ -26,7 +26,7 @@ N003 · And do I go to prison now, asks Melwyn? Here Yusuf puts down his pen. Th
 N004 · Under the old Act he would have been a criminal. Under FEMA, he gets a bill. How high may it be?
 > 2 C: "s. 13: PENALTY (civil)"
 
-N005 · If one can count the amount, up to three times. Eight hundred dollars at ninety rupees are seventy-two thousand. So at the most?
+N005 · If one can count the amount, up to three times. Eight hundred dollars at ninety rupees comes to seventy-two thousand. So at the most?
 > 2 C: "₹72,000 involved → maximum penalty?" · H: 7 s
 
 N006 · Two lakh sixteen thousand.
@@ -53,7 +53,7 @@ N012 · Twelve lakh twenty thousand.
 N013 · And this one is a little nasty. Somebody sent seven lakh abroad for goods. But the goods were worth only seventy-five thousand. How much is the breach?
 > 2 C: "Sent ₹7,00,000 · goods worth ₹75,000 → sum in breach?" · H: 8 s
 
-N014 · What was sent too much. Six lakh twenty-five thousand. Three times that is eighteen lakh seventy-five thousand.
+N014 · Only the excess amount sent. Six lakh twenty-five thousand. Three times that is eighteen lakh seventy-five thousand.
 > 2 B: "7,00,000 − 75,000 = 6,25,000 · × 3 = ₹18,75,000"
 
 
@@ -95,7 +95,7 @@ N024 · Since September twenty twenty-four there are new rules for this. The app
 N025 · They have one hundred eighty days to decide. And he then has fifteen days to pay.
 > 4 C: "Decision: within 180 DAYS of the application · payment: within 15 DAYS of the order"
 
-N026 · And whoever does the same again within three years, can he do it again?
+N026 · And if someone repeats the same breach within three years, can he get it compounded again?
 > 4 C: "Similar breach compounded less than 3 YEARS ago → again?" · H: 5 s
 
 N027 · No.
@@ -113,7 +113,7 @@ N030 · The general manager.
 
 ## If one simply doesn't pay
 
-N031 · Now to the prison. The breach itself doesn't bring you there. But whoever gets his bill, and doesn't pay it within ninety days, may be locked up. This is called civil imprisonment.
+N031 · Now to imprisonment. The breach itself doesn't send you to jail. But whoever gets his bill, and doesn't pay it within ninety days, may be locked up. This is called civil imprisonment.
 > 5 C: "s. 14, CIVIL IMPRISONMENT: penalty unpaid 90 DAYS after notice"
 
 N032 · For how long? If it was more than a crore, up to three years. Otherwise up to six months.
@@ -128,7 +128,7 @@ N034 · Six months.
 N035 · Whoever is arrested must be brought before the authority within twenty-four hours. There he may get up to fifteen days to find the money.
 > 5 C: "Before the Adjudicating Authority within 24 HOURS · up to 15 DAYS to pay"
 
-N036 · And if he has sat in there for the six months, does he still owe the money?
+N036 · And after spending those six months in prison, does he still owe the money?
 > 5 C: "After prison → penalty wiped out?" · H: 5 s
 
 N037 · Yes, he still owes it. Prison doesn't pay the bill.
@@ -224,7 +224,7 @@ N063 · Two. Each further day?
 N064 · Five thousand.
 > 8 C: "₹5,000"
 
-N065 · Three. After how many days without payment does prison threaten?
+N065 · Three. After how many days of non-payment can civil imprisonment apply?
 > 8 C: "Q3. s. 14: unpaid after?" · H: 5 s
 
 N066 · Ninety.

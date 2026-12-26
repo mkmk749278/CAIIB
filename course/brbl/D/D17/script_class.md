@@ -24,10 +24,10 @@ N003 · So today we go through the boxes. How it came into the world. How much i
 
 ## Born in three ways
 
-N004 · The oldest ones were born by the word of a king. The East India Company.
+N004 · The oldest ones were born by the word of a king. The East India Company. Such a company is called chartered.
 > 2 C: "1. CHARTERED: by ROYAL CHARTER · East India Company"
 
-N005 · The second kind have their own Act of Parliament. The State Bank of India, and LIC.
+N005 · The second kind have their own Act of Parliament. The State Bank of India, and LIC. They're called statutory, because a statute is an Act.
 > 2 C: "2. STATUTORY: by a SPECIAL ACT · SBI, LIC"
 
 N006 · And the third are simply entered with the Registrar. Where does Raghu's belong?
@@ -72,7 +72,7 @@ N017 · If one of them lies there?
 N018 · That's fraud.
 > 3 C: "liable for FRAUD ( section 447 )"
 
-N019 · How long does the company have to keep these first papers?
+N019 · How long must the company keep these first papers, eight years, or as long as it lives?
 > 3 C: "keep these papers until ?" · H: 4 s
 
 N020 · As long as it lives.
@@ -123,10 +123,10 @@ N033 · Mr. Arasu's a member of XYZ Limited. It's limited by guarantee, and he's
 N034 · Thirty. No more.
 > 4 C: "₹30 LAKH, the most he promised"
 
-N035 · He left last March, eight months ago. The debts are older. Does he still have to?
+N035 · He left last March, eight months ago. The debts are older. The law still holds on to him for some time after he leaves. For six months, or for a year?
 > 4 C: "left 8 MONTHS ago, older debts → still liable?" · H: 4 s
 
-N036 · Yes. For one year after he's gone.
+N036 · For one year. So yes, he still has to pay.
 > 4 C: "✓ up to 1 YEAR after leaving"
 
 N037 · May a guarantee company have shares as well?
@@ -174,7 +174,7 @@ N049 · You know the least numbers from last time. How many members at least, fo
 N050 · Two, seven.
 > 5 C: "2 · 7"
 
-N051 · A public company buys a private one, and it stays private in its own papers. What's it now?
+N051 · A public company buys a private one, and it stays private in its own papers. For the law, does it count as private now, or as public?
 > 5 C: "PRIVATE company becomes a SUBSIDIARY of a PUBLIC one → counts as ?" · H: 5 s
 
 N052 · Public.
@@ -183,7 +183,7 @@ N052 · Public.
 N053 · And how much capital does Raghu need at least? In the old books it says one lakh for private, five lakh for public. Is that still so?
 > 5 C: "MINIMUM paid-up capital today = ?" · H: 4 s
 
-N054 · Nothing at all. That fell away in twenty fifteen.
+N054 · Nothing at all. That requirement was removed in twenty fifteen.
 > 5 C: "✗ NONE since 29 MAY 2015 · old: ₹1 lakh, ₹5 lakh"
 
 N055 · And one whose shares are traded on the exchange?
@@ -195,7 +195,7 @@ N056 · A listed company.
 
 ## One that wants no profit
 
-N057 · Nagaveni's got an idea. A company that teaches girls to read, and nobody earns anything from it. That exists, too. It's called after its section, a section eight company.
+N057 · Nagaveni's got an idea. A company that teaches girls to read, and nobody earns anything from it. That exists, too. It's named after its section—a section eight company.
 > 6 C: "SECTION 8 company: CHARITY, education, sports, art, science, research, welfare"
 
 N058 · It may earn something. But may it pay it out to its members?
@@ -204,16 +204,16 @@ N058 · It may earn something. But may it pay it out to its members?
 N059 · Never. It all goes into its purpose.
 > 6 C: "✗ all for its PURPOSE"
 
-N060 · It needs a licence, from the Central Government. And it needn't write one word behind its name. Which word may it leave out?
+N060 · It needs a licence, from the Central Government. And it does not have to write one word at the end of its name. Which word may it leave out?
 > 6 C: "LICENCE from the CENTRAL Government · needn't write ?" · H: 4 s
 
 N061 · Limited.
 > 6 C: ""LIMITED" or "PRIVATE LIMITED""
 
-N062 · A firm wants to become a member there. Possible?
+N062 · A partnership firm isn't a person, so normally it can't be a member of a company. Does that hold for a section eight company, too?
 > 6 C: "a FIRM as a member → allowed?" · H: 4 s
 
-N063 · Normally a partnership firm can't be a member of a company. But in a section eight company, yes.
+N063 · No. That's the exception. In a section eight company, a firm may be a member.
 > 6 C: "✓ in a SECTION 8 company"
 
 N064 · And if it's shut one day and there's money left?
@@ -309,7 +309,7 @@ N091 · The Central Government.
 
 ## The first cross
 
-N092 · Raghu makes his first cross. By shares. And his second one, private. Tell me the three births, the three kinds of losing, the three closed doors, and what's special about section eight.
+N092 · Raghu ticks his first box. By shares. And his second one, private. Tell me the three ways a company is born, the three types of liability, the three restrictions on a private company, and what's special about section eight.
 > 9 C: "3 BIRTHS? · 3 LIABILITIES? · PRIVATE: 3 doors? · SECTION 8?" · H: 22 s
 
 N093 · Charter, special Act, register. Unpaid shares, a promise, no limit. Shares not free, two hundred, no public. And section eight pays nobody anything.

@@ -99,7 +99,7 @@ N024 · No.
 N025 · So a redeemable preference share is one that's issued on the condition that the company buys it back after a certain time. In four papers the right option was that sentence.
 > 5 C: "REDEEMABLE = issued on condition of being bought back after a SPECIFIED PERIOD"
 
-N026 · And from what does the firm pay it back? Not from anything. From its profits, or from money that comes in by new shares made for this. Why mustn't it simply borrow the money for it?
+N026 · And from what does the firm pay it back? Not from anything. From its profits, or from money that comes in by new shares made for this. Why can't the company simply borrow money to pay them back?
 > 5 C: "REDEEM only from: PROFITS · proceeds of a FRESH ISSUE → why not from a loan?" · H: 7 s
 
 N027 · Because capital protects the lenders. If shares go out, something of the same kind must come in. So if it pays from profits, it locks away the same amount, in a reserve of its own, the capital redemption reserve.
@@ -126,8 +126,8 @@ N032 · So, a share of a hundred pays eight rupees a year. After three years, th
 N033 · Seven twenty-seven. The second eight, two years away. Divide by one point one twice. What's that?
 > 6 C: "7.27 · year 2: 8 ÷ 1.1 ÷ 1.1 = ?" · H: 8 s
 
-N034 · Six sixty-one. And in the third year, eight and the hundred ten come together, one hundred eighteen. Three times. What's that?
-> 6 C: "6.61 · year 3: 118 ÷ 1.1 ÷ 1.1 ÷ 1.1 = ?" · H: 12 s
+N034 · Six sixty-one. And in the third year, eight and the hundred ten come together, one hundred eighteen. Divide it by one point one, three times. What's that?
+> 6 C: "6.61 · year 3: 118 ÷ 1.1 ÷ 1.1 ÷ 1.1 = ?" · H: 16 s
 
 N035 · Eighty-eight sixty-six. And all three together?
 > 6 C: "88.66 · 7.27 + 6.61 + 88.66 = ?" · H: 9 s
@@ -153,13 +153,13 @@ N040 · No. And can the investor demand his money? There's no put option. No dat
 N041 · It's sold only in rupees. And foreigners may only take a part of it. Foreign funds together up to forty-nine per cent of the issue, and one alone up to ten. Indians who live abroad, together twenty-four, and one alone five.
 > 7 C: "only in RUPEES · FOREIGN FUNDS: all 49%, each 10% · NON-RESIDENT INDIANS: all 24%, each 5%"
 
-N042 · Two pairs. Forty-nine and ten, twenty-four and five. A nurse in Doha would like to have seven per cent of the issue. May she?
+N042 · Two pairs. Forty-nine and ten, twenty-four and five. A nurse in Doha wants to buy seven per cent of the issue. Is she allowed to?
 > 7 C: "49 / 10 · 24 / 5 → one NON-RESIDENT INDIAN, 7%?" · H: 6 s
 
 N043 · No. Five at most.
 > 7 C: "✗ ≤ 5%"
 
-N044 · And one last limit, and it's asked with a wrong word every time. Within the least tier one that a bank must have, these shares and the perpetual bonds together may be one and a half per cent. But of what? Of the tier one capital, or of the risk-weighted assets?
+N044 · And one last limit, and it's asked with a wrong word every time. Within the minimum tier one capital that a bank must hold, these shares and perpetual bonds together can be at most one and a half per cent. But of what? Of the tier one capital, or of the risk-weighted assets?
 > 7 C: "PNCPS + PERPETUAL DEBT ≤ 1.5% of TIER 1 / of RISK-WEIGHTED ASSETS?" · H: 6 s
 
 N045 · Of the risk-weighted assets. One printed key had it wrong, and other options say two per cent. A bank has risk-weighted assets of ten thousand crore. How much is that?
@@ -171,7 +171,7 @@ N046 · One hundred fifty crore.
 
 ## The strange cousins
 
-N047 · Now the cousins, the new papers that somebody has thought up. Mr. Ponnappa tells them as small bets.
+N047 · Now the cousins, the new papers that somebody has thought up. Mr. Ponnappa explains them like small bets.
 > 8 C: "INNOVATIVE HYBRIDS"
 
 N048 · The first bet. The interest moves with the market. But it never falls below seven, and never rises above eleven. A floor below, and a cap above, like a dog on a short lead. What do they call this note?
@@ -195,7 +195,7 @@ N053 · When they're low. That's why it pays more interest than others. You're p
 N054 · The third. The bond must become shares, on a fixed day, nobody's asked. That's a mandatory convertible. And the fourth becomes shares only if the bank gets into trouble. It's called a contingent convertible, a coco.
 > 8 C: "MANDATORY CONVERTIBLE: converts for sure · CONTINGENT CONVERTIBLE, CoCo: converts when CAPITAL falls below a trigger"
 
-N055 · Two more from the start-up street. Somebody gives money now, and gets shares when the next big investor sets a price. No interest, no end date. In America it's called a SAFE. In India it's made as a preference share that must convert. Why couldn't one simply copy the American paper?
+N055 · Two more from the start-up street. Somebody gives money now, and gets shares when the next big investor sets a price. No interest, no end date. In America it's called a SAFE. In India it's made as a preference share that must convert. Why can't we simply copy the American paper in India?
 > 8 C: "SAFE: money now, shares at the NEXT ROUND · iSAFE in India = COMPULSORILY CONVERTIBLE PREFERENCE SHARE → why?" · H: 6 s
 
 N056 · Because our Companies Act doesn't know such a paper. It knows shares and loans.
@@ -240,7 +240,7 @@ N066 · Question three. Next week the meeting votes on a new auditor. May she vo
 N067 · Yes.
 > 10 C: "✓ s. 47(2)"
 
-N068 · Question four. The firm would like to make the ten years into twenty-five. May it?
+N068 · Question four. The firm wants to extend the ten years to twenty-five. Is that allowed?
 > 10 C: "4. 25 years?" · H: 5 s
 
 N069 · No. Twenty at most.

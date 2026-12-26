@@ -1,0 +1,150 @@
+<title>D09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A little green + An Act that broke away + Shares, grass, land + There, not there, perhaps + Papers that stand for a sack + A price, in money + And if nobody said a price? + Burnt before the handshake + Rice in Raichur + The quick round + Kavya's hand (N001–N090)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N090", "text": "Raghu crumbles the copra between his fingers. It's small, broken, and a little green. On the sack it says, best ball copra. Send it back. says Raghu. Can we? asks Kavya. Nagaveni counts on her fingers what they've said to each other. There's no paper, only a handshake, and a price. Was that a contract at all? Before you can send something back, you have to know what was sold. For this there's an Act of its own, the Sale of Goods Act of nineteen thirty. Today it's about three simple words, that the exam loves to twist. Goods. Papers. Price. Earlier all this stood in the Contract Act. Then it became too long, and selling moved into its own house, on the first of July, nineteen thirty. And what isn't written in the new house? Suppose you look for what an offer is, and it isn't there. Where do you look then? In the Contract Act. It still counts, wherever the new one says nothing else. So a boy of fifteen can't buy a motorbike by himself here, either. Now the word goods. In short, it's all that can be moved. Copra, a cow, a van. But two movable things are excluded from goods, and this has been asked very often. The first one's lying in your purse. What is it? Money. For money's what you pay with. An old coin for a collector's something else, that's goods again. The second's something you can't touch. Raghu owes you five hundred, and you've got nothing in your hand for it, only the right to go to court. That's called an actionable claim. And now what's in it, though nobody would think so. Shares. And the rice that's still standing in the field. Then let's go. Shares, land, grass, a debt, growing sugarcane, today's money. Which of them are goods? Shares, grass, sugarcane. And why isn't land? It can't be moved. A tree on the land? If it's sold to be cut down, then? Then it's goods. Nagaveni can sell her forty sacks. Those are existing goods. And copra that her nuts will only give in May, those are future goods. Raghu sells biscuits that he still has to bake. Existing, or future? Future. And, I'll sell you the machine, if the ship arrives with it? That hangs on something, so it's called contingent goods. The ship sinks. Does he have to deliver? No. It applied only if the ship actually arrived. And if she points at one particular sack and says, this one, those are specific goods. Any ten of the forty. Is that specific, too? No. Nobody knows yet which ten. In the shop you hear, the goods are ready, you've got to take them now. For that there's a word, too. They're in a deliverable state. And delivery itself is when possession's given of your own free will. A thief who takes the sacks along, has he had delivery? No. Now to your counter, Priyanka. A merchant puts a railway receipt in front of you. The goods are sitting in a wagon near Nagpur, and yet you've got them in your hand. Whoever has such a paper can fetch the goods with it, and can pass it on. The ship's paper is the bill of lading. The dock has its warrant, the warehouse and the wharf their certificates. And the railway has its receipt. And there are two more for today. The multimodal transport document, for goods that go by lorry and rail and ship on one paper. And the delivery order, hand him the goods. And by plane? The airway bill looks just the same. But it's only a receipt. Whoever's named in it gets the goods, with the paper or without. So is it a document of title? No. That's the question with the trap. And the invoice? It only says what's to be paid. And a bill of exchange? Neither. They talk of money, not of the goods. Dock warrant, airway bill, railway receipt, invoice. Which two would you lend on? Dock warrant and railway receipt. Now the contract. The seller gives you the ownership in the goods, or he promises to. And you give a price. Property, here, doesn't mean a house. It means the whole ownership. The bank with its bangles only has a small part of it, a special property. Raghu gives his goat for his neighbour's bicycle. Is that a sale? No. It's barter. The price has to be money. And the goat plus two thousand rupees, for the bicycle? That can be one. There's money in it. So what do you need? Two different people, a buyer and a seller. Goods. A price. And the ownership's to pass over. Must it be written down? No. It can be spoken, written, partly both, or implied by conduct. And must the goods and the money be there at once? No. Later, or in instalments. So Kavya's handshake was a contract. She gets back a little colour in her face. And one sham. Raghu sells the bank his van on paper, only so that the bank has a security, and gets it back when he's paid. Does this Act count? No. It isn't a sale, it only wears its clothes. Raghu phones the carpenter, send me ten crates, and forgets to ask what they cost. The crates come. Is the contract void? No. He pays a reasonable price. Or they say, let old Thimmappa value it, and then he doesn't want to. What about the contract? Then the contract's off. But if five crates have already been used? For those he pays a reasonable price. And if Raghu himself keeps the old man from coming? Then he owes damages. And if the goods are gone? At ten in the morning they agree on a certain heap of copra in the shed. Neither of them knows that it burnt in the night. What's the contract worth? Void. And if they've agreed that he sells it on Friday, and it burns on Wednesday, through nobody's fault? Then the agreement becomes void as well. And if it had already been really sold on Tuesday, and only burns on Wednesday? Whose loss is it then? Keep this question. It's the most important one of the next class. A case, five marks. In Raichur, Fathima sells rice to Govind. They agree by telephone on two hundred bags. One. Nothing's been signed. Is there a contract? Yes. Two. The rice is still standing in the field. Is it goods? Yes. A growing crop. Three. She sends it by train and gives his bank the railway receipt. What's that? A document of title. Four. A second lot goes by plane, with an airway bill. May the bank treat it in the same way? No. Five. They forgot the price for the second lot. How much does he pay? A reasonable one. Six short ones. One. Since when's the Act been in force? The first of July, nineteen thirty. Two. Is a bill of exchange a document of title? No. Three. Copra from next year's nuts? Future goods. Four. Rice for wheat, without money? Barter. Five. Can you sell your half of a shared cow to the other owner? Yes. Six. Someone doesn't pay his debts any more, but no court's said a word. Is he insolvent under this Act? Yes. It was a contract, says Nagaveni. You did that properly. Tell me what goods are and what they aren't, which papers stand for the goods and which three don't, and what a price is. Everything that can be moved, even shares and grass. Not money and not a debt. The papers of ship, dock, godown and railway do. The airway bill doesn't, nor the invoice, nor the bill of exchange. The price is money. Look for one paper in your house that stands for a thing, and one that only says that something was paid. And in the middle of it the telephone rings. The trader from Tiptur. The other twenty sacks that Kavya left standing with him, there's been a fire. Your sacks, he says. Bad luck."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

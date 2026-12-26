@@ -1,6 +1,6 @@
 # C23 · "Four Hundred Jute Bags" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 8.5 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: C16.14 — the liquidation order, the liquidator, what belongs to the estate, transactions that can be undone, the secured creditor's choice.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice; its rescue failed with 65 of the 66 per cent needed; two banks have lent it ₹40 crore, their security is worth ₹14 crore; see `story_C.md` and `C_status.md`.
@@ -39,7 +39,7 @@ N006 · With this order, the people who worked there get something without anybo
 N007 · They stay as long as it runs.
 > 2 C: "✗ no discharge where the business is CONTINUED"
 
-N008 · And the quiet, is it over now? One would think so. But since May twenty twenty-six, there's a new one. Nobody can sue the firm. And if the firm wants to sue somebody else, whom does it ask first?
+N008 · And the quiet time, the moratorium, is it over now? One would think so. But since May twenty twenty-six, there's a new one. Nobody can sue the firm. And if the firm wants to sue somebody else, whom does it ask first?
 > 2 C: "New MORATORIUM in liquidation · the LIQUIDATOR sues for the firm only with leave of the ?" · H: 5 s
 
 N009 · The tribunal.
@@ -48,7 +48,7 @@ N009 · The tribunal.
 
 ## A new face
 
-N010 · Now somebody's needed who sells. He's called the liquidator. The woman with the grey folder knows every screw in this firm. In the old book it says, she simply carries on. And since May twenty twenty-six, may she?
+N010 · Now an officer is needed to sell the assets. He is called the liquidator. The woman with the grey folder knows every screw in this firm. In the old book it says, she simply carries on. And since May twenty twenty-six, may she?
 > 3 C: "Same RESOLUTION PROFESSIONAL as LIQUIDATOR → old book: yes · today ?" · H: 6 s
 
 N011 · No. It has to be a new one. The Board, the I-B-B-I, names him within ten days. That's why she's giving her folder to a man with a green one.
@@ -81,7 +81,7 @@ N018 · And the provident fund of the workers, does that go into the pot?
 N019 · No.
 > 4 C: "✗"
 
-N020 · And the owner's flat, if he didn't guarantee? A shareholder's private things aren't in the pot either. And Golden Grain owns a second company, in Mysuru, a bakery. May he sell its ovens?
+N020 · And the owner's flat, if he did not give a personal guarantee? A shareholder's personal assets do not go into the pot either. And Golden Grain owns a second company, in Mysuru, a bakery. May he sell its ovens?
 > 4 C: "SHAREHOLDERS' private assets ✗ · ovens of a SUBSIDIARY → ?" · H: 6 s
 
 N021 · No. Only the shares in the bakery. The ovens belong to the bakery.
@@ -138,7 +138,7 @@ N035 · It's in the pot. And if the two hold it together, one alone can't do wha
 N036 · If a bank sells it by itself and gets more than it's owed, may it keep the rest?
 > 6 C: "Surplus from its own sale → ?" · H: 5 s
 
-N037 · No. It goes to the liquidator. And it has to pay its share of the costs and of the workmen's money. And if it gets too little? Then it stands quite far back in the queue with the rest.
+N037 · No. It goes to the liquidator. And it must still pay its share of the liquidation costs and workmen's dues. And if it gets too little? Then it stands quite far back in the queue with the rest.
 > 6 C: "✗ SURPLUS → liquidator · SHORTFALL ranks low"
 
 

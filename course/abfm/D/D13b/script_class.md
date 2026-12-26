@@ -66,7 +66,7 @@ N015 · One cell can't do much. So you put many next to each other, and in rows 
 N016 · And if there are many hidden rows, one behind the other? What does the exam call learning with such a network?
 > 3 C: "many HIDDEN layers = ?" · H: 4 s
 
-N017 · Deep learning. That's all that's behind the great word.
+N017 · Deep learning. That's all that's behind the big word.
 > 3 C: "DEEP LEARNING"
 
 N018 · Now count the screws. Yazhini's small network has four signs in front, five cells in the middle, and two in the back, dry and wet. Every cell in the middle is connected to all four signs. How many weights are there between the first and the second row?
@@ -114,7 +114,7 @@ N030 · How large should the step be? That size is called the learning rate. If 
 N031 · Then it takes for ever.
 > 4 C: "too small: very SLOW"
 
-N032 · And it does that for all four thousand pictures. Then it starts again from the beginning, a hundred times. Say the round to me: guess, how wrong, backwards, and then?
+N032 · And it does that for all four thousand pictures. Then it starts again from the beginning, a hundred times. Repeat the training cycle with me: guess, check how wrong, go backwards, and then?
 > 4 C: "GUESS → LOSS → BACKWARDS → ?" · H: 5 s
 
 N033 · Turn a little. And the next picture.
@@ -195,7 +195,7 @@ N054 · And now to you, Swathi. Your bank wants such a network to decide on loan
 N055 · You don't know. In there are a million numbers, and none of them is called, too little income. That's why it's called a black box.
 > 7 C: "BLACK BOX: the answer can't be explained from the weights"
 
-N056 · There are tools that light it up afterwards. They say, in your case the income weighed most, then the old arrears. Their names are SHAP and LIME.
+N056 · There are tools that explain its decision afterwards. They say, in your case the income weighed most, then the old arrears. Their names are SHAP and LIME.
 > 7 C: "EXPLAINABLE AI: SHAP, LIME → which factor counted most"
 
 N057 · Or you take something simpler, a decision tree that everybody can read. For loans that's often wiser.
@@ -204,7 +204,7 @@ N057 · Or you take something simpler, a decision tree that everybody can read. 
 
 ## Pepper and turmeric
 
-N058 · A case, five marks. Haveri Spice Eye builds a camera for spices. A second program watches the damp in the store, every hour, for thirty days. Its small network has three signs in front, six cells in the middle, two in the back. At home it's right ninety-eight times out of a hundred, in Hubballi only sixty-one.
+N058 · A case, five marks. Haveri Spice Eye builds a camera for spices. A second program monitors the moisture in the store every hour for thirty days. Its small network has three signs in front, six cells in the middle, two in the back. At home it's right ninety-eight times out of a hundred, in Hubballi only sixty-one.
 > 8 C: "HAVERI SPICE EYE: camera · hourly damp, 30 days · network 3 – 6 – 2 · home 98%, Hubballi 61%"
 
 N059 · One. Which kind for the camera, which for the damp?
@@ -234,7 +234,7 @@ N066 · The black box. SHAP or LIME.
 N067 · Five. Which heap of pictures must nobody touch until the end?
 > 8 C: "Q5. = ?" · H: 4 s
 
-N068 · The test heap.
+N068 · The test set.
 > 8 C: "TEST SET"
 
 

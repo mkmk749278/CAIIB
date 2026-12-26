@@ -1,6 +1,6 @@
-# D09 · "Is Grass a Good?" · CLASS EDITION (r1, with cue sheet)
+# D09 · "Is Grass a Good?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 5 r3: 8 / 8.5 / 9 / 9; their points mended
 - Syllabus: D7.1 to D7.3 — Sale of Goods Act, 1930: goods, documents of title, contract of sale, price, perished goods.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Kavya, 16 (she); see `story_D.md` and `D_status.md`.
@@ -39,7 +39,7 @@ N007 · So a boy of fifteen can't buy a motorbike by himself here, either.
 
 ## Shares, grass, land
 
-N008 · Now the word goods. In short, it's all that can be moved. Copra, a cow, a van. But two movable things are thrown out, and this was asked very often.
+N008 · Now the word goods. In short, it's all that can be moved. Copra, a cow, a van. But two movable things are excluded from goods, and this has been asked very often.
 > 3 C: "GOODS ( section 2 ( 7 ) ): every kind of MOVABLE property, EXCEPT 2 things → ?"
 
 N009 · The first one's lying in your purse. What is it?
@@ -84,10 +84,10 @@ N020 · Future.
 N021 · And, I'll sell you the machine, if the ship arrives with it? That hangs on something, so it's called contingent goods. The ship sinks. Does he have to deliver?
 > 4 C: "CONTINGENT GOODS: depend on an uncertain event · the ship SINKS → must he deliver?" · H: 4 s
 
-N022 · No. It was only for the case that it arrives.
+N022 · No. It applied only if the ship actually arrived.
 > 4 C: "✗ the event never happened"
 
-N023 · And if she points at one certain sack and says, this one, those are specific goods. Any ten of the forty. Is that specific, too?
+N023 · And if she points at one particular sack and says, this one, those are specific goods. Any ten of the forty. Is that specific, too?
 > 4 C: "SPECIFIC GOODS: pointed out at the contract · "any 10 of the 40" → specific?" · H: 4 s
 
 N024 · No. Nobody knows yet which ten.
@@ -159,7 +159,7 @@ N043 · So what do you need? Two different people, a buyer and a seller. Goods. 
 N044 · Must it be written down?
 > 6 C: "must be in WRITING?" · H: 3 s
 
-N045 · No. Said, written, half and half, or simply done.
+N045 · No. It can be spoken, written, partly both, or implied by conduct.
 > 6 C: "✗ oral, written, mixed or by CONDUCT ( section 5 )"
 
 N046 · And must the goods and the money be there at once?
@@ -216,7 +216,7 @@ N060 · Void.
 N061 · And if they've agreed that he sells it on Friday, and it burns on Wednesday, through nobody's fault?
 > 8 C: "AGREED to sell on Friday, perished WEDNESDAY, no fault → ?" · H: 5 s
 
-N062 · Then the agreement falls away as well.
+N062 · Then the agreement becomes void as well.
 > 8 C: "AVOIDED ( section 8 )"
 
 N063 · And if it had already been really sold on Tuesday, and only burns on Wednesday? Whose loss is it then? Keep this question. It's the most important one of the next class.

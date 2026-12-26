@@ -1,6 +1,6 @@
 # B16 · "My Mother's Land: The Mortgage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 8.5/9/9/9.5; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r1: 8.5 / 9 / 9 / 9.5 · Gemini 5 r3: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: B5.1 to B5.3 — Transfer of Property Act: mortgage; equitable mortgage; documents of title.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Amasebail Forest Bank, Amasebail (Ganga, Victor).
@@ -50,13 +50,13 @@ N010 · Let's take the same twelve cents, and six different people.
 N011 · The first promises, I'll pay, and if I don't, you may have it sold. He stays living there. The simple mortgage.
 > 3 C: "1 SIMPLE: no possession given · PERSONAL promise to pay · right to have it SOLD"
 
-N012 · The second sells you the land for show. If he pays, the sale is void. If he doesn't, it becomes real. Mortgage by conditional sale. But careful, the condition must stand in the same paper as the sale.
+N012 · The second sells you the land for show. If he pays, the sale is void. If he doesn't, it becomes real. Mortgage by conditional sale. But careful, the condition must be written in the same document as the sale.
 > 3 C: "2 CONDITIONAL SALE: seems a sale · default → sale becomes ABSOLUTE · condition in the SAME document"
 
 N013 · The third gives you the land with the palms. You may live there and sell the coconuts, until the debt is paid from them. This is the usufructuary mortgage. Usufruct means the use of the fruits.
 > 3 C: "3 USUFRUCTUARY: POSSESSION given · rents and profits pay the debt · no personal liability"
 
-N014 · The fourth promises a certain day, and makes the land over to you completely. With the condition that you give it back when he pays. The English mortgage.
+N014 · The fourth promises to repay on a fixed date and transfers the land to you completely. With the condition that you give it back when he pays. The English mortgage.
 > 3 C: "4 ENGLISH: ABSOLUTE transfer + personal promise + fixed DATE → re-transfer on payment"
 
 N015 · The fifth lays his land papers in your hand. Not a signature, not a journey to the registry. Mortgage by deposit of title deeds. All banks call it the equitable mortgage.
@@ -107,10 +107,10 @@ N028 · Conditional sale?
 N029 · Foreclosure.
 > 4 C: "FORECLOSURE"
 
-N030 · And selling without a court? Under this Act only seldom. For instance if the lender is the Government, or if the land lies in Kolkata, Chennai or Mumbai, and it stands in the deed.
+N030 · And selling without a court? Under this Act only rarely. For instance if the lender is the Government. Or if the land lies in Kolkata, Chennai or Mumbai, and the deed gives the power to sell.
 > 4 C: "s. 69, sale WITHOUT court: English mortgage (certain communities) · Government lender · property in Calcutta, Madras, Bombay or a notified town"
 
-N031 · First written notice, and three months without payment. Or five hundred rupees of interest that are three months old. The banks today have another Act for this, SARFAESI. That comes later.
+N031 · First written notice, and three months without payment. Or five hundred rupees of interest overdue for three months. The banks today have another Act for this, SARFAESI. That comes later.
 > 4 C: "After NOTICE + 3 MONTHS unpaid · or interest of ₹500+ unpaid for 3 months · banks: SARFAESI"
 
 
@@ -152,7 +152,7 @@ N041 · Not under the central Act, as long as it only tells what has happened. I
 N042 · In Jacinta's roll lie five papers. A gift deed from her mother. A tax receipt. A paper from the village officer. An encumbrance certificate, an extract that says there are no debts on it. And the copy of a sale deed.
 > 6 S: five papers side by side
 
-N043 · A title deed shows that the land has become somebody's. Which of the first four is one?
+N043 · A title deed shows that ownership of the land has passed to somebody. Which of the first four is one?
 > 6 C: "Gift deed · tax receipt · village officer's certificate · encumbrance certificate → title deed?" · H: 8 s
 
 N044 · Only the gift deed. The others help, but alone they're worth nothing.

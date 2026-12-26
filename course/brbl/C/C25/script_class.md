@@ -1,6 +1,6 @@
 # C25 · "The Tent" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9.5 / 9.5 / 9.5; their points mended
 - Syllabus: C18.1–C18.5 — Lok Adalat and Permanent Lok Adalat: who organises, which cases, limits, no settlement, the award.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Rukmini (jute bags) paid Mr. Basavanth, a thread dealer, ₹38,000 into his account at the Tungabhadra Traders' Bank; he says it never came and has sued her; see `story_C.md` and `C_status.md`.
@@ -27,7 +27,7 @@ N003 · Behind it there's a law about people getting help in court even without 
 N004 · The Legal Services Authorities Act. The tent belongs to that one.
 > 2 C: "LEGAL SERVICES AUTHORITIES ACT, 1987, s. 19"
 
-N005 · Five may put up the tent. Two authorities, the one of the State and the one of the district. And three committees. At the Supreme Court, at the High Court. And the smallest one, where?
+N005 · Five may put up the tent. Two authorities, the State Authority and the District Authority. And three committees. At the Supreme Court, at the High Court. And the smallest one, where?
 > 2 C: "STATE AUTHORITY · DISTRICT AUTHORITY · SUPREME COURT, HIGH COURT and ? LEGAL SERVICES COMMITTEES" · H: 6 s
 
 N006 · In the taluk. So two authorities, and three committees.
@@ -39,7 +39,7 @@ N007 · And now the paper mixes a wrong one in. The panchayat committee. The dis
 N008 · No. Neither of them.
 > 2 C: "✗ ✗"
 
-N009 · Who sits at the table? A judge, serving or retired. And others from the neighbourhood. For most tents, who says what kind of people these must be? The State Government, after it's asked the head judge of the High Court. And for the tent of the Supreme Court, who decides?
+N009 · Who sits at the table? A judge, serving or retired. And others from the neighbourhood. For most tents, who says what kind of people these must be? The State Government, in consultation with the Chief Justice of the High Court. And for the tent of the Supreme Court, who decides?
 > 2 C: "Rules for the other members: STATE Government + CHIEF JUSTICE of the High Court · SUPREME COURT tent: ?" · H: 6 s
 
 N010 · The Central Government, with the Chief Justice of India.
@@ -63,7 +63,7 @@ N014 · Never. That doesn't come into the tent.
 N015 · How does a case get there? The two agree. Or only one of them wants it. Then what does the court owe the other one first?
 > 3 C: "Both agree → goes · only ONE asks → the other must first be ?" · H: 5 s
 
-N016 · Heard. A fair chance to say something about it.
+N016 · A fair hearing—a proper chance to state their side.
 > 3 C: "HEARD"
 
 N017 · And now the question with the money, asked seven times. Up to what amount? The Act itself has no limit for an ordinary Lok Adalat. But for the loan cases of banks, the Reserve Bank named a number in its guidelines, twenty lakh. So now it depends on the question. A bank wants to bring a loan case. What do you tick?
@@ -90,7 +90,7 @@ N022 · No. In an ordinary Lok Adalat, there's only peace or nothing. And then, 
 N023 · It goes back there. Does everything start from the beginning?
 > 4 C: "back to the COURT · from the start, or from the same stage?" · H: 5 s
 
-N024 · No. From exactly where it was. And if it wasn't in court yet, then they're told, go to a court.
+N024 · No. From exactly where it was. And if the matter was not yet in court, the parties are advised to approach a regular court.
 > 4 C: "from the SAME STAGE · pre-litigation: advised to go to court"
 
 
@@ -114,7 +114,7 @@ N029 · And the money that he paid the court as a fee, when he sued?
 N030 · He gets it back.
 > 5 C: "REFUNDED"
 
-N031 · These people have the rights of a civil court. They can call witnesses, and have papers brought. And they count as public servants. Whoever lies to them, lies to a court.
+N031 · A Lok Adalat has the powers of a civil court. It can summon witnesses and call for documents. And they count as public servants. Whoever lies to them, lies to a court.
 > 5 C: "powers of a CIVIL COURT · members are PUBLIC SERVANTS"
 
 

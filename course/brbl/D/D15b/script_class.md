@@ -1,6 +1,6 @@
-# D15b · "You Aren't Even Registered" · CLASS EDITION (r1, with cue sheet)
+# D15b · "You Aren't Even Registered" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 8 / 9 / 8 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D15.1 — registration of firms and effect of non-registration.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); partners: her brother Chandrappa (he) and the cousin Basappa (he); see `story_D.md` and `D_status.md`.
@@ -51,7 +51,7 @@ N011 · All the partners, or their agents.
 N012 · May they call themselves Royal Oil, or Empire Oil?
 > 2 C: "firm name "ROYAL Oil" → allowed?" · H: 4 s
 
-N013 · Not without the State Government's written consent. Nobody's to think that a king stands behind it.
+N013 · Not without the State Government's written consent. Nobody should think that a king stands behind it.
 > 2 C: "✗ CROWN, EMPIRE, ROYAL, KING, QUEEN: only with the STATE's written consent"
 
 N014 · What's in the register counts as proof against whoever signed it. And whoever knowingly writes something false may get up to three months in prison. Or a fine instead?
@@ -63,7 +63,7 @@ N015 · Yes. Or a fine, or both.
 N016 · And everybody may look into it. So can you in the bank, before you lend.
 > 2 C: "register OPEN to all, copies for a fee"
 
-N017 · A new branch, a new address, one goes, one comes?
+N017 · A new branch, a new address, or a partner leaving or joining?
 > 2 C: "changes: name, place, branch, partner → tell ?" · H: 4 s
 
 N018 · Tell the Registrar.
@@ -153,7 +153,7 @@ N042 · But if you go to court first and only register afterwards?
 N043 · Then that suit fails. The order's what matters.
 > 5 C: "✗ must be registered when the suit is FILED"
 
-N044 · And here's a pattern for the whole course. Before you lend to a firm, what three things do you look at? The deed. The register. And how it signs.
+N044 · And here's a pattern for the whole course. Before you lend to a firm, what three things do you look at? The deed. The register. And who has authority to sign for it.
 > 5 C: "BANK checks: DEED · REGISTER of Firms · signed FOR the firm by ALL"
 
 
@@ -201,7 +201,7 @@ N056 · Six short ones. One. Who appoints the Registrar of Firms?
 N057 · The State Government.
 > 7 C: "STATE Government"
 
-N058 · Two. Which section's the effect of not registering?
+N058 · Two. Which section covers the effect of not registering?
 > 7 C: "Q2. = ?" · H: 4 s
 
 N059 · Sixty-nine.
@@ -225,7 +225,7 @@ N064 · Five. A false statement. How long in prison at the most?
 N065 · Three months.
 > 7 C: "3 MONTHS"
 
-N066 · Six. Next month comes the L-L-P, the firm with limited liability. Can it exist without being registered?
+N066 · Six. Next month comes the L-L-P, the firm with limited liability. The old firm can live without a register. Can this one, too?
 > 7 C: "Q6. LLP without registration?" · H: 4 s
 
 N067 · No. Unlike the old firm.
@@ -237,7 +237,7 @@ N067 · No. Unlike the old firm.
 N068 · Three weeks later Nagaveni writes back, only one line. Now we're registered. The money comes in four days. Tell me the three closed doors, and the windows.
 > 8 C: "3 CLOSED? · OPEN: 4? · who can always SUE?" · H: 20 s
 
-N069 · Partner against the firm, firm against the outsider, and set-off. Open are a hundred rupees, dissolution, the insolvent partner, and everything that isn't a contract. And outsiders always may.
+N069 · Partner against the firm, firm against the outsider, and set-off. What stays open are claims up to a hundred rupees, dissolution, an insolvent partner's share, and any right that does not come from a contract. And outsiders always may.
 > 8 M: "REGISTRATION: optional, any time, Registrar of Firms ( State ) · 6 particulars · no ROYAL, CROWN · false: 3 months | SECTION 69 closes: partner v. firm · firm v. outsider on contract · set-off | OPEN: up to ₹100 · dissolution, accounts · insolvent partner's property · not from contract | OUTSIDER, BANK can always sue | CURE: register, name in the Register, then sue"
 
 N070 · Do you know a firm in your town, with "and Sons" or "and Brothers" on the board? What would you ask it before you lent it money?

@@ -75,7 +75,7 @@ N018 · And you check it with?
 N019 · The public one.
 > 3 C: "PUBLIC key"
 
-N020 · Why not the other way round? If she signed with the public one, everybody could be her.
+N020 · Why not the other way round? If she signed with the public one, everybody could be her. That's why the public key is printed in the certificate that says who she is, for all to see.
 > 3 C: "public key to sign → ANYBODY could sign as her"
 
 N021 · The exam swaps these two again and again. Creates the signature. Checks it. Stands in the certificate. The private key, or the public one?
@@ -84,7 +84,7 @@ N021 · The exam swaps these two again and again. Creates the signature. Checks 
 N022 · Private, public, public.
 > 3 C: "PRIVATE · PUBLIC · PUBLIC"
 
-N023 · And how does she know that nobody changed a letter in it afterwards? For this there's the second trick. Out of the whole paper a machine makes one short number. If one comma changes, the number's another one. That's called?
+N023 · And how does she know that nobody changed a letter in it afterwards? For this there's the second trick. Out of the whole paper a machine makes one short number. If even one comma changes, the number changes completely. That's called?
 > 3 C: "whole paper → one SHORT number, changes if one COMMA changes = ? function" · H: 4 s
 
 N024 · A hash function.
@@ -99,7 +99,7 @@ N026 · Since two thousand eight there's a wider word, electronic signature. The
 N027 · The electronic one. The digital one's inside it.
 > 3 C: "ELECTRONIC signature ( 3A ), includes DIGITAL"
 
-N028 · It's only counted as reliable if it's tied to one person alone, if he had it in his own hand, and if every change shows.
+N028 · It's only counted as reliable if it's tied to one person alone, if it stayed under that person's sole control, and if any change shows up.
 > 3 C: "RELIABLE if: linked only to the SIGNER · under HIS control · every CHANGE can be seen"
 
 
@@ -123,11 +123,11 @@ N033 · Raghu offers biscuits by e-mail, and the shop answers, yes, please. Is t
 N034 · It is. It isn't worth less because it was electronic.
 > 4 C: "✓ section 10A"
 
-N035 · Three sections, four, five and ten A. One's for contracts, one's for records, one's for signatures. Which one's which?
-> 4 C: "4 = ? · 5 = ? · 10A = ?" · H: 5 s
+N035 · Remember three sections. Four says that electronic records count. Five says that electronic signatures count. Ten A says that electronic contracts count. Now without looking. Which one is for signatures, and which one for contracts?
+> 4 C: "4 RECORDS · SIGNATURES = ? · CONTRACTS = ?" · H: 5 s
 
-N036 · Four is for records, five for signatures, ten A for contracts.
-> 4 C: "RECORDS · SIGNATURES · CONTRACTS"
+N036 · Five for signatures, ten A for contracts.
+> 4 C: "4 RECORDS · 5 SIGNATURES · 10A CONTRACTS"
 
 N037 · May the Government take papers, give licences, and take money by computer?
 > 4 C: "GOVERNMENT: take forms, give LICENCES, take MONEY electronically → allowed?" · H: 4 s
@@ -135,7 +135,7 @@ N037 · May the Government take papers, give licences, and take money by compute
 N038 · It may. That's called electronic governance, section six.
 > 4 C: "✓ ELECTRONIC GOVERNANCE ( section 6 )"
 
-N039 · And now the trap. Raghu wants to force the village office, take it by e-mail. Can he?
+N039 · And now the trap. Raghu tries to force the village office to accept his papers by e-mail. Can he?
 > 4 C: "can RAGHU insist that an office accepts E-MAIL?" · H: 4 s
 
 N040 · No. It may, but it needn't.
@@ -174,7 +174,7 @@ N049 · And now the three where the old answers are wrong since the twenty-sixth
 N050 · Earlier it was shut out. Since the change it's covered.
 > 5 C: "✓ now covered · ✗ old: excluded"
 
-N051 · A power of attorney. Normally out. But if she gives it to a bank or an insurance?
+N051 · A power of attorney. Normally out. But what if she gives it to a bank or an insurance company?
 > 5 C: "POWER OF ATTORNEY: normally ✗ · to a BANK, insurer or other regulated body?" · H: 4 s
 
 N052 · Then it's in.
@@ -198,10 +198,10 @@ N057 · Go through them. Will. House sale. Cheque. Trust. A demand note to your 
 N058 · House, cheque, and the note to the bank.
 > 5 C: "✓ HOUSE sale, CHEQUE, NOTE to the bank · ✗ WILL, TRUST"
 
-N059 · And if this Act and another one disagree?
+N059 · And if this Act says one thing, and an older Act says another? Which one goes first?
 > 5 C: "IT ACT against another law → ?" · H: 4 s
 
-N060 · This one goes first. Only copyright and patents stay untouched.
+N060 · This one, it overrides the others. Only copyright and patents stay untouched.
 > 5 C: "IT ACT prevails · except COPYRIGHT, PATENT rights"
 
 

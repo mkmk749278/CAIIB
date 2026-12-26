@@ -1,6 +1,6 @@
 # C26 · "The Cooker That Never Bursts" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 9/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9.5 / 9.5 / 9.5; their points mended
 - Syllabus: C19.1–C19.5 — consumer, rights, deficiency, unfair contract and trade practice, product liability, councils, the CCPA.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Huliyappa, a tea seller, bought a pressure cooker for ₹4,000 for his stall; it burst and burnt his arm; an advertisement had said it never bursts; see `story_C.md` and `C_status.md`.
@@ -24,7 +24,7 @@ N002 · Is he a consumer at all? After all, he sells tea with it. Who has to ans
 N003 · A consumer's somebody who buys something for himself, or pays for a service. In a shop, or online?
 > 2 C: "CONSUMER: buys goods or services for payment · ONLINE too?" · H: 4 s
 
-N004 · Both. By instalments as well. Now somebody buys a hundred cookers and sells them on. Is he a consumer?
+N004 · Both. By instalments as well. Now somebody buys a hundred cookers to resell them. Is he a consumer?
 > 2 C: "✓ online, instalments · bought for RESALE → ?" · H: 4 s
 
 N005 · No. And a big company buys ten air conditioners for its head office, and five of them break down. That was a question. Is the company a consumer?
@@ -69,7 +69,7 @@ N015 · Now two words that nearly sound the same. An unfair contract, and an unf
 N016 · The bank wants a security deposit that's far too high. It demands an absurd penalty. Or it doesn't let you pay back the loan early, although you'd pay the charge for it. Contract, or practice?
 > 4 C: "Excessive DEPOSIT · huge PENALTY · refuses EARLY REPAYMENT → ?" · H: 6 s
 
-N017 · Unfair contract. The shop sells an old cooker as a new one. It doesn't give you a bill. It tells your telephone number to others. Contract, or practice?
+N017 · Unfair contract. The shop sells an old cooker as a new one. It doesn't give you a bill. It shares your phone number with others without your consent. Contract, or practice?
 > 4 C: "Old sold as NEW · no BILL · gives away personal DATA → ?" · H: 6 s
 
 N018 · Unfair trade practice. That includes a shop that doesn't take back something broken. If no time's written on the bill, it must take it back within thirty days. Huliyappa's lid cracked in the third week, and there's nothing on his bill about time. Is he late?
@@ -84,7 +84,7 @@ N019 · No, he's in time.
 N020 · The factory made the lid too thin. It has to answer for that, it's called product liability. Also if it built it properly but forgot to warn. And the dealer in the shop, who only sold it? In the paper it was a scooter whose battery exploded. Does the dealer always have to pay?
 > 5 C: "PRODUCT LIABILITY: MANUFACTURER ✓ · DEALER always liable?" · H: 6 s
 
-N021 · No. Only if something else is added. He changed something on it himself. Or he said, I give you my word that it won't burst. Or nobody knows who made it. Huliyappa's dealer had drilled a hole for a new valve. So?
+N021 · No. Only when an extra fault lies with the seller. He changed something on it himself. Or he said, I give you my word that it won't burst. Or nobody knows who made it. Huliyappa's dealer had drilled a hole for a new valve. So?
 > 5 C: "DEALER only if: altered it · own WARRANTY · maker unknown · drilled a hole → ?" · H: 6 s
 
 N022 · Then he has to answer for it too.
@@ -123,7 +123,7 @@ N031 · Sixty lakh.
 N032 · The star gets a ban as well. No advertising for one year, and the second time for up to three. Unless he'd checked before whether it's true. An actress cooked with the pot for a month, and has the bills and photos. Later it turns out that the pot is bad. Is she banned?
 > 7 C: "ENDORSER banned: 1 YEAR · again up to 3 YEARS · defence: DUE DILIGENCE · she tested it for a month → ?" · H: 6 s
 
-N033 · No. She'd done her checking. Who'd test a cooker first, before he smiles? But that's exactly what the law wants.
+N033 · No. She had verified the claim beforehand. Who'd test a cooker first, before he smiles? But that's exactly what the law wants.
 > 7 C: "✗ DUE DILIGENCE protects"
 
 N034 · And the firm that knowingly put the lie on the carton can go to court for it, even to prison. Up to two years the first time, and up to five the next.
@@ -195,7 +195,7 @@ N053 · Three. No bill given. Contract, or practice?
 N054 · Practice.
 > 9 C: "TRADE PRACTICE"
 
-N055 · Four. Free first aid by a neighbour. Is it a service in the sense of the Act?
+N055 · Four. Free first aid by a neighbour. Is it a service under the Act?
 > 9 C: "Q4. FREE → SERVICE?" · H: 4 s
 
 N056 · No.
