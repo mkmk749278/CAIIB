@@ -1,6 +1,6 @@
 # C03 · "The Dish on the Roof" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of C03 (cables, optical fibre, radio, microwave, satellite, duplex)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 8.5 / 8 / 8.5 / 8.5 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C4.1, C4.2 (data communication, transmission media).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank: Keerthana, Thimmaiah, Praveen (technician); the smallest branch behind the hills, its officer Hemlatha. Case: Kayadhu Commercial Bank, Sengaon: Bhimrao, Jayashri, Gulnaz.
@@ -54,7 +54,7 @@ N010 · There are two kinds of it. The plain one is called unshielded, U-T-P. Th
 
 > 1 C: "UTP = unshielded · STP = shielded twisted pair"
 
-N011 · Why does it need a coat? Copper picks up everything around it. If a motor or a power line is close to it, it takes up their noise, and the message is spoiled.
+N011 · Why does it need a coat? Copper picks up everything around it. If a motor or a power line is close to it, the copper picks up their electrical noise, and the message is spoiled.
 
 > 1 C: "ELECTROMAGNETIC INTERFERENCE (EMI): noise from motors and power lines"
 
@@ -132,7 +132,7 @@ N029 · That is what Hemlatha's dish does. It is a Very Small Aperture Terminal,
 
 > 1 C: "VSAT = VERY SMALL APERTURE TERMINAL: satellite dish for remote branches"
 
-N030 · In a wide area network, if radio is used at all, it is mostly microwave.
+N030 · In a wide area network, whenever there are links without a cable, they are mostly microwave links.
 
 > 1 C: "Radio signals in a WAN → MICROWAVE"
 
@@ -154,7 +154,7 @@ N034 · One older wireless word still comes in the exam. Long before there were 
 
 ## Who may speak, and when
 
-N035 · Hemlatha shows us how she talks with the next village. She has a walkie-talkie. She presses, she speaks, she says over. Only then can the other one speak.
+N035 · By cable or through the air, a message can flow in three ways. Hemlatha shows us one of them. She has a walkie-talkie. She presses, she speaks, she says over. Only then can the other one speak.
 
 > 1 C: "Two-way, but one after the other"
 
@@ -192,7 +192,7 @@ N043 · There is a box that puts many signals on one line together, and takes th
 
 > 1 C: "MULTIPLEXER: many signals on ONE line"
 
-N044 · It can give each one a small piece of time. Or each one gets its own frequency. On glass, its own colour of light.
+N044 · It can give each one a small piece of time. Or each one gets its own frequency. On optical fibre, its own colour of light.
 
 > 1 C: "By TIME (TDM) · by FREQUENCY (FDM) · by colour of light (WDM)"
 
@@ -208,7 +208,7 @@ N047 · And if a bank wants a line only for itself, it rents one, a leased line.
 
 > 1 C: "LEASED LINE: fixed line only for one customer"
 
-N048 · Most branches use Multi-Protocol Label Switching, or M-P-L-S. Each data packet gets a small label, so the important ones go first.
+N048 · Most branches use Multi-Protocol Label Switching, or M-P-L-S. Each data packet gets a small label, so the urgent payments of the bank go first.
 
 > 1 C: "MPLS (Multi-Protocol Label Switching): packets with labels, important traffic first · main network of banks"
 

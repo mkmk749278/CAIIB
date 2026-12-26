@@ -1,6 +1,6 @@
 # C10b · "Ten Thousand Visitors at Once" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C10 (malware, DoS / DDoS, firewall, controls, encryption)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C7.1, C7.3 (computer threats, controls, IT risk).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Praveen (technician). Case: Subansiri Commercial Bank, Ziro: Tage, Nani, Hibu.
@@ -14,7 +14,7 @@ N001 · Praveen, our technician, has not taken off his helmet. He came by motorc
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · Nobody can come in any more, no customer at all. And nobody has pressed anything. You were asked what kind of attack that is.
+N002 · No customer can log in any more, though nobody in the bank has pressed a wrong link. You were asked what kind of attack that is.
 
 > 1 C: "Homework: the website is flooded, nobody can come in → what kind of attack?"
 
@@ -44,7 +44,7 @@ N008 · Is something stolen? No. Only the service is gone.
 
 > 1 C: "Aim: AVAILABILITY, not theft of data"
 
-N009 · Would a second password help against it? No. They do not want to log in, they only want to stand in the way.
+N009 · Would a second password help against it? No. They do not want to log in, they only want to stand in the way. What helps is keeping every device updated, so that no thief can take it over.
 
 > 1 C: "Multi-factor login does NOT stop a DDoS"
 
@@ -88,7 +88,7 @@ N018 · Confidentiality, availability, integrity.
 
 ## Sick machines
 
-N019 · Praveen has found something else. On one computer in the head office, Praveen finds malware, a harmful programme that nobody put there.
+N019 · Praveen has found something else. On one computer in the head office sits malware, a harmful programme.
 
 > 1 C: "MALWARE = harmful software"
 
@@ -146,11 +146,11 @@ N032 · Somebody takes a special tool, and goes past all checks. Or changes a fi
 
 > 1 C: "How: UTILITY programme bypasses checks · FILE changed · entry AMENDED later"
 
-N033 · And the damage is never only the money. Customers want compensation, RBI wants a fine, and the newspaper wants a picture.
+N033 · And the damage is never only the money. The work stops for days, experts must be paid to investigate, customers want compensation, RBI wants a fine, and the newspaper wants a picture.
 
 > 1 C: "Loss: money · data · work time · compensation · penalty · REPUTATION"
 
-N034 · So the machine must check by itself. Is there enough money? Is the cheque stopped, or stale? Is a rate far too high?
+N034 · Mistakes like these must be stopped before they do damage. So the machine must check by itself. Is there enough money? Is the cheque stopped, stale, or dated for next month? Is a rate far too high?
 
 > 1 C: "ADMINISTRATIVE CONTROLS: clear duties · limit and balance check · stop payment, post-dated, stale cheques · checks on rates and limits"
 
@@ -168,7 +168,7 @@ N037 · How do you defend a bank? Praveen shows three kinds of things.
 
 > 1 C: "Three kinds of CONTROLS"
 
-N038 · Those that keep the thief out, like a lock. They are preventive. Our firewall is one, it looks at each packet and lets in only what the rule allows.
+N038 · Those that keep the thief out, like a lock. They are preventive. Our firewall is one. It looks at each small piece of data that wants to come in, and lets in only what the bank's rules allow.
 
 > 1 C: "1. PREVENTIVE: FIREWALL · two-factor login · encryption · maker-checker"
 
@@ -184,7 +184,7 @@ N041 · And those that repair afterwards. They are corrective. A copy of everyth
 
 > 1 C: "3. CORRECTIVE: backup · disaster recovery · patches"
 
-N042 · In a list one thing is often hidden that is not a guard at all. The load balancer. It only spreads the work over several computers, so that none of them is overloaded.
+N042 · In the options, one thing is often hidden that is not a guard at all. The load balancer. It only spreads the work over several computers, so that none of them is overloaded.
 
 > 1 C: "LOAD BALANCER: spreads the work, NOT a security device"
 
@@ -214,7 +214,7 @@ N048 · And then you can protect the data itself. There are four ways, and they 
 
 > 1 C: "Encryption · checksum · masking · backup"
 
-N049 · First, we write them in a secret code, and only somebody with the key can read them. Encryption.
+N049 · First, we write the data in a secret code, and only somebody with the key can read it. Encryption.
 
 > 1 C: "ENCRYPTION: unreadable without the KEY"
 

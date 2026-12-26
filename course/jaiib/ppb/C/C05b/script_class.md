@@ -14,7 +14,7 @@ N001 · Vidya has cake on her chin, and you get a piece too, whether you want on
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · Five thousand rupees are on it, a gift from the grandfather. It was made by a company that is not a bank. You were asked whether that is allowed.
+N002 · It has five thousand rupees on it, a gift from Grandfather, and it was made by a company that is not a bank. At the end of our last class you were asked whether that is allowed.
 
 > 1 C: "Homework: a gift card from a non-bank company → allowed? how much?"
 
@@ -86,7 +86,7 @@ N018 · In the exam paper, one option says twenty thousand a month, and two lakh
 
 > 1 C: ""Rs 20,000 / Rs 2.4 lakh" ✗"
 
-N019 · And it does not run for ever. Within twenty-four months she must show her full papers.
+N019 · And it does not run for ever. Within twenty-four months she must show her full K-Y-C papers.
 
 > 1 C: "Must become FULL-KYC within 24 MONTHS"
 
@@ -112,7 +112,7 @@ N024 · No. Other companies may too.
 
 ## The big wallet
 
-N025 · Our manager Gowri says, then show your papers now, and the problem is solved. With full papers it becomes a full-K-Y-C one.
+N025 · That is why our manager Gowri says, show your papers now, and the problem is solved. With them your small wallet becomes a full-K-Y-C one.
 
 > 1 C: "FULL-KYC PPI"
 
@@ -146,7 +146,7 @@ N032 · If Vidya does the same in the app on her phone, it is mobile banking. It
 
 > 1 C: "MOBILE BANKING: APP, USSD code, SMS"
 
-N033 · Both have two rooms. In the first one you may only look. The balance, a statement.
+N033 · Both have two modes, like two rooms. In the first one, view only, you may just look. The balance, a statement.
 
 > 1 C: "VIEW ONLY facility: balance, statement"
 
@@ -166,7 +166,7 @@ N037 · One thing it does not do. It does not bring back bad loans. For that you
 
 > 1 C: "NOT on the website: RECOVERY of bad loans"
 
-N038 · Shekharappa only wants to see if the pension has come. He is afraid of clicking something wrong. Which room is enough for him?
+N038 · Shekharappa only wants to see if the pension has come. He is afraid of clicking something wrong. Which of the two modes is enough for him?
 
 > 1 C: "Only wants to see → which facility?" · H: 5 s
 
@@ -184,7 +184,7 @@ N041 · The recovery.
 
 ## Two proofs
 
-N042 · Vidya wants to send three hundred rupees. She types her password. That is not enough.
+N042 · In that second mode real money leaves the account. So here one password is not enough. Vidya wants to send three hundred rupees, and the bank asks her for a second proof.
 
 > 1 C: "One proof is not enough"
 
@@ -196,7 +196,7 @@ N044 · And if no card is held to a machine, one of the two must be dynamic. It 
 
 > 1 C: "One factor DYNAMIC, new for each payment (since 1 April 2026)"
 
-N045 · An S-M-S code is one example. But it is not the only one any more. A fingerprint can do it too.
+N045 · An S-M-S code is one example. But it is not the only one any more. You can also approve this one payment with your fingerprint on the phone.
 
 > 1 C: "SMS OTP = one way, others allowed: app, fingerprint"
 
@@ -204,7 +204,7 @@ N046 · And at the library computer? Who knows if a hidden programme is recordin
 
 > 1 C: "VIRTUAL KEYBOARD: safer on a shared computer"
 
-N047 · And if he falls asleep in front of it, the bank closes the door by itself.
+N047 · And if he falls asleep in front of it, the bank logs him out by itself after a few minutes. That is the session timeout.
 
 > 1 C: "Automatic LOG-OUT after inactivity"
 
@@ -218,7 +218,7 @@ N049 · No. She knows both. It is only one kind, twice.
 
 ## Nathdwara, Banas Commercial Bank
 
-N050 · Now some practice. Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet at Banas Commercial Bank answers one question after the other.
+N050 · Now some practice. Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet of Banas Commercial Bank has four customers with the same kind of questions.
 
 > 1 C: "Case: Banas Commercial Bank, Nathdwara · Gurpreet"
 
@@ -226,7 +226,7 @@ N051 · Champalal sells flowers. He has a small wallet for twenty-five months, a
 
 > 1 C: "Q1. Small PPI, 25 months old, loading blocked → why?" · H: 7 s
 
-N052 · Because he has not given his full papers within twenty-four months.
+N052 · Because he has not given his full K-Y-C papers within twenty-four months.
 
 > 1 C: "Convert to full-KYC within 24 months"
 
