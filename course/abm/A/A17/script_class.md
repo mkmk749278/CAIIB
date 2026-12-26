@@ -411,7 +411,7 @@ N088 · That is a Type One error—rejecting what is true is always Type One.
 
 > 1 B: "Reject true H₀ → Type I Error (α)"
 
-N088a · Before our case study, one more test. Today's story does not need it, but past exams have asked for its name. To compare the means of two groups, a t-test or Z-test is enough. To compare three or more groups at once, say the average deposits of three branches, we use Analysis of Variance, or ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
+N088a · Before our case study, one more test. Today's story does not need it, but past exams have asked for its name. To compare the means of two groups, a t-test or Z-test is enough. Now take the average deposits of three branches or more. To compare them all at once we use Analysis of Variance, or ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
 
 
 > 1 C: "ANOVA: 3 or more means at once · F = variation between groups ÷ variation within groups"
