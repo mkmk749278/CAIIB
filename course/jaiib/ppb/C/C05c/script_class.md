@@ -1,6 +1,6 @@
 # C05c · "Four Thousand Rupees in Surat" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of C05 (customer liability, failed transactions, turnaround time)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 3 of 3 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C3.5 (unauthorised transactions, failed transactions, compensation).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Vidya (student), Shekharappa. Case: Chambal Commercial Bank, Nagda: Mohit, Champa, Raziya.
@@ -140,7 +140,7 @@ N031 · Then we look into it. We have ninety days for that, not more.
 
 > 1 C: "Complaint resolved within 90 DAYS"
 
-N032 · From January twenty twenty-seven these rules change. The three and seven working days become five days of the calendar.
+N032 · From January twenty twenty-seven these rules change. The three and seven working days become five calendar days.
 
 > 1 C: "From 1 JANUARY 2027: report within 5 CALENDAR days"
 
@@ -174,7 +174,7 @@ N039 · The day of the payment is called T. From there we count calendar days, S
 
 > 1 C: "T = day of the transaction · CALENDAR days"
 
-N040 · For a cash machine it must be back within T plus five.
+N040 · For an ATM it must be back within T plus five.
 
 > 1 C: "ATM, micro ATM: T + 5"
 
@@ -224,7 +224,7 @@ N051 · Now some practice. The telephone rings in another branch. In Nagda, Mohi
 
 > 1 C: "Case: Chambal Commercial Bank, Nagda · Mohit"
 
-N052 · Champa read out her code to a man who said that he was from the bank. Eight thousand are gone, she calls after ten minutes. Who bears them?
+N052 · Champa read out her code to a man who said that he was from the bank. Eight thousand rupees is gone, and she calls after ten minutes. Who bears the loss?
 
 > 1 C: "Q1. She gave the code, Rs 8,000 → who?" · H: 6 s
 
@@ -248,7 +248,7 @@ N057 · By the sixth of March.
 
 > 1 C: "T + 5"
 
-N058 · It came on the sixth. Mohit's manager wants to pay one hundred rupees all the same. Must he?
+N058 · It came on the sixth. Mohit's manager still wants to pay one hundred rupees anyway. Must he?
 
 > 1 C: "Q4. Back on T + 5 → compensation?" · H: 5 s
 
@@ -300,7 +300,7 @@ N069 · Working days.
 
 ## From memory
 
-N070 · Gowri sits down, and three things. One. The three culprits?
+N070 · Gowri sits down, so let us quickly check three things from memory. One. The three culprits?
 
 > 1 C: "Memory 1: three kinds of fault?" · H: 7 s
 

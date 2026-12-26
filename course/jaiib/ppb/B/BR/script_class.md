@@ -74,7 +74,7 @@ N015 · The debt service coverage ratio. One and a half to two is good.
 
 ## The money that turns
 
-N016 · His sales next year will be two hundred lakh. He is small, so we take the turnover method, the one of the Nayak Committee. How much does the bank give at the least?
+N016 · His projected turnover is two hundred lakh. He is small, so we use the Nayak Committee turnover method. How much does the bank give at the least?
 
 > 1 C: "Projected sales Rs 200 lakh → bank's minimum?" · H: 10 s
 
@@ -116,7 +116,7 @@ N025 · Six lakh. Eight lakh is really his, and a quarter of that is kept aside 
 
 ## What does it cost him?
 
-N026 · A home loan at a floating rate, today. On what is it built: on our own costs, or on something outside, like the repo rate?
+N026 · Next, the price of a loan. A home loan at a floating rate, today. On what is it built: on our own costs, or on something outside, like the repo rate?
 
 > 1 C: "Floating home loan: own cost or external benchmark?" · H: 5 s
 
@@ -150,7 +150,7 @@ N033 · The Key Facts Statement, at least three working days.
 
 ## What we hold in our hand
 
-N034 · Gold lies in our safe. A car stands before his house. Which one is a pledge, which one a hypothecation?
+N034 · Now the security. Gold lies in our safe. A car stands before his house. Which one is a pledge, which one a hypothecation?
 
 > 1 C: "Gold in our safe · car at his house → names?" · H: 7 s
 
@@ -192,7 +192,7 @@ N043 · At CERSAI. A charge of a company also goes to the Registrar, within thir
 
 ## Somebody stands beside him
 
-N044 · His uncle says, if he does not pay, I pay. How many people are in this contract, and how many in an indemnity?
+N044 · Not only things can stand behind a loan, people can too. His uncle says, if he does not pay, I pay. How many people are in this contract, and how many in an indemnity?
 
 > 1 C: "Guarantee: parties? indemnity: parties?" · H: 7 s
 
@@ -218,7 +218,7 @@ N049 · Three. If he signs once more in time, it begins again.
 
 ## The cough
 
-N050 · Now somebody pays late. Forty days. Which step is that?
+N050 · So far everybody was honest and quick. Now somebody pays late. Forty days. Which step is that?
 
 > 1 C: "Term loan, 40 days late → ?" · H: 5 s
 
@@ -268,7 +268,7 @@ N061 · Five per cent.
 
 ## The hospital
 
-N062 · He does not pay, and his shop is mortgaged to us. We go without a court. Which Act, and how many days in the notice?
+N062 · And if the cough does not go away, we need the courts and the tribunals. He does not pay, and his shop is mortgaged to us. We go without a court. Which Act, and how many days in the notice?
 
 > 1 C: "No court → Act? notice?" · H: 7 s
 
@@ -314,7 +314,7 @@ N072 · The Lok Adalat. What it says, is final.
 
 ## Boxes from far away
 
-N073 · Siraj buys dates in Basra. Which paper of the bank makes two strangers trust each other?
+N073 · Back to healthy customers, and to trade. Siraj buys dates in Basra, which bank document makes two strangers trust each other?
 
 > 1 C: "Two strangers trade → bank's paper?" · H: 5 s
 
@@ -348,7 +348,7 @@ N080 · The guarantee.
 
 ## For whom the country wants us to lend
 
-N081 · Of our loans, how much must go to the priority sector?
+N081 · Next, the loans that the country wants from us. Of our loans, how much must go to the priority sector?
 
 > 1 C: "Commercial bank: priority sector?" · H: 4 s
 
@@ -372,7 +372,7 @@ N086 · Of the adjusted net bank credit. Or of the off-balance exposures, if the
 
 > 1 C: "ANBC or CEOBSE, whichever is HIGHER"
 
-N087 · Net bank credit is nine hundred crore. The bank holds other bonds till maturity for one hundred, and has issued infrastructure bonds for fifty. What is the A-N-B-C?
+N087 · Net bank credit is nine hundred crore. The bank holds non-S-L-R bonds till maturity for one hundred, and has issued infrastructure bonds for fifty. What is the A-N-B-C?
 
 > 1 C: "NBC 900 + HTM bonds 100 − infrastructure bonds 50 → ANBC?" · H: 12 s
 
@@ -382,7 +382,7 @@ N088 · Nine hundred and fifty crore. The first is added, the second is taken aw
 
 ## In the field
 
-N089 · Nagappa gets a Kisan Credit Card. His crop costs one lakh by the scale of finance. We add ten per cent for the house, and twenty for repairs. What is the limit in the first year, without the insurance?
+N089 · The farmer comes first there. Nagappa gets a Kisan Credit Card. His crop costs one lakh by the scale of finance. We add ten per cent for the house, and twenty for repairs. What is the limit in the first year, without the insurance?
 
 > 1 C: "KCC year 1: 1,00,000 + 10 % + 20 % → ?" · H: 10 s
 
@@ -416,7 +416,7 @@ N096 · Four per cent.
 
 ## Small and poor
 
-N097 · Machines for twenty crore, sales of ninety crore. Micro, small or medium?
+N097 · And after the farmer, the small firms and the poor households. Machines for twenty crore, sales of ninety crore. Micro, small or medium?
 
 > 1 C: "Investment 20 · turnover 90 crore → ?" · H: 7 s
 
@@ -440,7 +440,7 @@ N102 · No, never.
 
 > 1 C: "WITHOUT RECOURSE"
 
-N103 · For small loans without security there is a trust. How much of the loss does it carry for a woman?
+N103 · For small collateral-free loans, the C-G-T-M-S-E trust gives a guarantee. How much of the loss does it cover for a woman?
 
 > 1 C: "CGTMSE: women?" · H: 5 s
 
@@ -490,7 +490,7 @@ N114 · A savings account, its own cheques, and deposit insurance.
 
 ## The candle
 
-N115 · Blow it out now. If one part of the life was dark, go back only to that part.
+N115 · Blow out the candle now. If any part of this loan journey felt unclear, go back and revise only that lesson.
 
 > 1 C: "Weak part? Go back to those classes only"
 
