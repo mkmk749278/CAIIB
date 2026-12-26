@@ -1,0 +1,48 @@
+# CAIIB listening jobs for a session without the Drive key (26 Dec 2026): sends the asked listens to the Gemini pool and saves every new answer
+# on the branch gemini/listen-caiib (tools/research/listen_pull.sh copies them into research/<s>/inbox). ABM, ABFM and BRBL. JAIIB has jaiib-auto.
+name: caiib-listen
+on:
+  workflow_dispatch:
+    inputs:
+      send:
+        description: 'Listens to send, e.g. "abm B04 r7 abm B05 r7" (empty = only collect answers)'
+        default: ''
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: caiib-listen
+  cancel-in-progress: false
+jobs:
+  listen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SEND: ${{ inputs.send }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Send
+        if: inputs.send != ''
+        run: |
+          [[ "$SEND" =~ ^(abm|abfm|brbl)\ [A-D]([0-9]{2}[a-d]?|R)\ r[0-9]+(\ (abm|abfm|brbl)\ [A-D]([0-9]{2}[a-d]?|R)\ r[0-9]+)*$ ]] || { echo "not a list like 'abm B04 r7'"; exit 1; }
+          python3 tools/research/send_listen.py 244 $SEND | tee /tmp/sent
+          ! grep -qE "NOT SENT|NO TASK" /tmp/sent
+      - name: Collect
+        if: always()
+        run: |
+          B=gemini/listen-caiib
+          git fetch -q origin "+refs/heads/$B:refs/remotes/origin/$B" && for s in abm abfm brbl; do git checkout -q origin/$B -- research/$s/inbox; done || true
+          python3 tools/research/lock_class.py pull
+          mkdir -p /tmp/new && for s in abm abfm brbl; do mkdir -p /tmp/new/$s && cp research/$s/inbox/gemini_*_LISTEN_*.md /tmp/new/$s/ 2>/dev/null || true; done
+          git reset -q --hard
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git rev-parse -q --verify origin/$B >/dev/null; then git checkout -q -B $B origin/$B; else git checkout -q -B $B; fi
+          for s in abm abfm brbl; do cp /tmp/new/$s/*.md research/$s/inbox/ 2>/dev/null || true; done
+          git add research/*/inbox
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -qm "CAIIB listening answers (through Drive)"
+          git push -q origin HEAD:refs/heads/$B

@@ -125,7 +125,7 @@ N031 · Cognitive dissonance, reduced by rationalising or changing his belief in
 
 ## Chapter 2 · Why We Hold On to Attitudes: Katz's Four Functions
 
-N032 · We just saw what sits inside an attitude and why clashing beliefs feel uneasy. Now a deeper question for Salim: why is Karthik holding on so tightly to his dislike of the new portal even after seeing the numbers?
+N032 · We just saw what sits inside an attitude and why clashing beliefs feel uneasy. But Salim is still puzzled. Karthik has seen the numbers, and he holds on to his dislike of the new portal all the same.
 > 1 S: Salim looking at Karthik's closed laptop; bridge "What's inside → Why it stays"
 
 N034 · Good numbers just bounced off him, like a ball off a wall. That does not happen without a reason.
@@ -161,7 +161,7 @@ N043 · Fourth, the Knowledge function. Our workday throws hundreds of signals a
 N044 · When Ananya holds a positive attitude toward structured checklists, she does not have to reinvent how to review every new loan file; her attitude organises her work automatically.
 > 1 B: under Door 4 "Checklist habit organises daily decisions"
 
-N045 · Here is the mix-up that costs marks in the exam hall: Ego-defensive versus Value-expressive. Both sound passionate. The test is one question: is the person hiding an inner insecurity, or proudly stating a principle they live by?
+N045 · Here is the mix-up that costs marks in the exam hall: Ego-defensive versus Value-expressive. Both sound passionate. The test is simple. A person who is hiding an inner insecurity is Ego-defensive. A person who is proudly stating a principle they live by is Value-expressive.
 > 1 C: contrast card "Hiding insecurity → Ego-defensive · Stating a principle → Value-expressive"
 
 N046 · Let us try three quick branch lines; pick the Katz function for each. First: a senior supervisor insists juniors stay late to double-check vouchers because thoroughness has always been the bank's tradition. Which function?
@@ -184,7 +184,7 @@ N051 · Adjustment, also called the utilitarian or adaptive function. And the fo
 
 ## Chapter 3 · Seeing Yourself Clearly: The Johari Window
 
-N052 · So far we know what Karthik's attitude is made of and why he is defending it. Now comes the turning point at Narmada Bank: how does Salim help Karthik and Ananya actually see what they are missing about themselves?
+N052 · So far we know what Karthik's attitude is made of and why he is defending it. Now comes the turning point at Narmada Bank. Salim has to help Karthik and Ananya see what they are missing about themselves.
 > 1 S: Salim drawing a square divided into four panes on a notepad
 
 N055 · Salim knows that a head-on push will only make Karthik dig in, so he does not lecture. He draws a window with four panes on the notepad. Give this one your full attention, because this window has come up in past exams again and again, including full five-mark case studies.
@@ -193,10 +193,10 @@ N055 · Salim knows that a head-on push will only make Karthik dig in, so he doe
 N056 · In nineteen fifty-five, two American psychologists, Joseph Luft and Harrington Ingham, often called Joe and Harry, combined their first names to name this tool the Johari Window.
 > 1 N: "Johari Window · Joseph Luft & Harrington ('Harry') Ingham (1955)" [F5]
 
-N057 · The whole window is built from just two questions about any fact in your life. First question: do I know it about myself?
+N057 · The whole window is built from just two questions about any fact in your life. The first one asks whether I know it about myself.
 > 1 B: top headers appear "I know it" (left) | "I don't know it" (right) [F5]
 
-N058 · Second question: do other people know it about me? Two questions, yes or no each time, so we get four panes. Learn both names of every pane, the main name and the one the exam likes to use instead.
+N058 · The second one asks whether other people know it about me. Two questions, yes or no each time, so we get four panes. Learn both names of every pane, the main name and the one the exam likes to use instead.
 > 1 B: left headers appear "Others know it" (top) | "Others don't know it" (bottom) [F5]
 
 N059 · Yes and yes: I know it, and others know it. This is the Open area, also called the Arena. At Narmada Bank, both Karthik and his team know he is great at reading company balance sheets. It is out in the open, where teamwork flows easily.
@@ -211,7 +211,7 @@ N061 · Now turn it around: I know it, but others do not. This is the Hidden are
 N062 · And no and no: neither I nor anybody else knows it. This is the Unknown area, also called the Dark area. Neither Ananya nor Salim yet knows that she has a rare calm talent for handling corporate restructurings, because she has never faced one.
 > 1 G: bottom-right pane lights up grey · N: "Unknown (Dark): Not Known to Self + Not Known to Others" [F5]
 
-N063 · Now, here is the single point where bank officers lose the easiest marks in the exam. The goal of self-development is to make the Open Arena bigger, and it can only grow if the other panes shrink. Two actions make the Open Arena bigger: Feedback from others, and Self-disclosure by you. Which one shrinks the Blind pane, and which one the Hidden pane? Decide in your head before I draw the arrows.
+N063 · Now, here is the single point where bank officers lose the easiest marks in the exam. The goal of self-development is to make the Open Arena bigger, and it can only grow if the other panes shrink. Two actions make the Open Arena bigger: Feedback from others, and Self-disclosure by you. One of them shrinks the Blind pane, the other the Hidden pane. Which one shrinks which?
 > 1 S: 2×2 window with two blank arrows pushing out from Open · question "Which action shrinks Blind? Which shrinks Hidden?" · H: 7 s
 
 N064 · Think about it cleanly. You cannot disclose something you do not know about yourself. So the Blind pane shrinks through Feedback from others, and the Hidden pane shrinks through Self-disclosure when you yourself speak up. Others tell you your Blind spot; you open your own Hidden door.
@@ -252,7 +252,7 @@ N074 · Joseph Luft and Harrington Ingham. And keep the other names ready: Open 
 
 ## Chapter 4 · How We Talk to Each Other: Transactional Analysis and Life Positions
 
-N075 · Karthik now sees his blind spot and opens his hidden worry. Yet the very next day, when a customer raises his voice at the counter, Karthik's tone slips right back into scolding. Why do calm people suddenly talk like angry parents or sulky teenagers?
+N075 · Karthik now sees his blind spot and opens his hidden worry. Yet the very next day, when a customer raises his voice at the counter, Karthik's tone slips right back into scolding. Even calm people can suddenly talk like an angry parent, or like a sulky teenager. There is a theory for exactly this.
 > 1 S: counter scene; loud customer and tense Karthik · bridge "Seeing yourself → Watching how you talk"
 
 N078 · Now let us look at what happens in the middle of a conversation. In nineteen sixty-one, psychiatrist Eric Berne published Transactional Analysis, or TA for short. A transaction simply means one exchange of messages between two people: a stimulus from one, and a response from the other.
@@ -329,7 +329,7 @@ N098 · I am OK, You are not OK.
 N099 · Knowing the Adult ego state is easy when the branch is quiet. Staying in it when an angry borrower is shouting at five in the evening takes emotional control. That leads us straight into Emotional Intelligence and the last set of self-awareness tools.
 > 1 S: calm Karthik listening to an upset borrower · bridge "Knowing TA → Staying calm under heat"
 
-N101 · So what helps Karthik stay steady when the shouting starts?
+N101 · So Karthik needs something that keeps him steady when the shouting starts.
 > 1 S: Karthik at the counter, raised voices around him
 
 N102 · Psychologist Daniel Goleman brought Emotional Intelligence, or EI, to business readers in his nineteen ninety-five book and his classic nineteen ninety-eight Harvard Business Review article, What Makes a Leader.
@@ -356,10 +356,10 @@ N108 · Now the two with others. Four, Empathy: understanding the emotional make
 N109 · Five is Social skill: proficiency in managing relationships, building networks, and finding common ground to move a team forward. All five stand on the card — three inside you and two with others: Self-awareness, Self-regulation, and Motivation inside; Empathy and Social skill with others.
 > 1 G: bar 5 glows · N: "5. Social skill (manage relationships & build rapport)" [F9]
 
-N110 · Karthik is calmer now. But calm alone does not make him easy to work with. Why does he always want to lead, while Ananya only wants to be asked?
+N110 · Karthik is calmer now. But calm alone does not make him easy to work with. He always wants to lead, while Ananya only wants to be asked.
 > 1 S: Karthik at the head of the table, Ananya at its edge
 
-N111 · William Schutz answered that in nineteen fifty-eight with a tool called FIRO-B. The full form is long: Fundamental Interpersonal Relations Orientation, Behaviour. In plain words, how you behave with people in a group.
+N111 · William Schutz explained that difference in nineteen fifty-eight with a tool called FIRO-B. The full form is long: Fundamental Interpersonal Relations Orientation, Behaviour. In plain words, how you behave with people in a group.
 > 1 N: "FIRO-B · William Schutz (1958)" · small line under it: the full form [F10]
 
 N112 · Schutz proposed that whenever people work in a group, they carry three basic interpersonal needs: Inclusion, the need to belong and be involved; Control, the need for influence and structure; and Affection, the need for warmth and personal closeness.

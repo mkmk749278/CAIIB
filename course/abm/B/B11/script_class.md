@@ -278,7 +278,7 @@ N060 · Two-part check on modern methods. First: who provides feedback in a Thre
 
 > 1 C: Check 3 "1) Who rates in 360° besides the boss? · 2) Who introduced MBO (1954) & what makes it different?" · H: 8 s
 
-N061 · First, Three-Sixty-Degree Appraisal collects feedback from all around the officer: the boss and the peers, the subordinates, the officer himself, and often customers too. Second, Management by Objectives, which Peter Drucker introduced in nineteen fifty-four. Its defining feature is that goals are set together, by boss and officer. Self-control and regular coaching reviews go with it.
+N061 · First, Three-Sixty-Degree Appraisal collects feedback from all around the officer. Besides the boss there are the peers and the subordinates, the officer himself, and often customers too. Second, it was Peter Drucker who introduced Management by Objectives in nineteen fifty-four. Its defining feature is that boss and officer set the goals together. Self-control and regular coaching reviews go with it.
 
 > 1 N: "Answers: 1) Peers, subordinates, self (+ customers) · 2) Peter Drucker (1954); joint goal setting & periodic review" [F1] [F2] [F6]
 
@@ -484,7 +484,7 @@ N109 · Here is one small habit to try at your own desk before the next review s
 
 > 1 C: Closing recall "6 Steps (Set-Share-Measure-Compare-Talk-Act) · 6 Errors (Halo, Horns, Recency, Central Tendency, Leniency/Strictness, Contrast)" · H: 8 s
 
-N110 · Those six steps are Set, Share, Measure, Compare, Talk, and Act, and alongside them keep your six rater errors like Halo, Horns, and Contrast ready for the exam hall. Now Suhas's ratings in Vadodara are finally fair, yet a fair rating only starts the real work. When an appraisal uncovers a clear performance gap or spots an officer with hidden leadership potential, how do banks counsel staff and objectively test what they can handle next? That is our next class.
+N110 · First Set and Share. Then Measure and Compare. And at the end, Talk and Act. Keep the six rater errors beside them, from Halo to Contrast. Now Suhas's ratings in Vadodara are finally fair, yet a fair rating only starts the real work. When an appraisal uncovers a clear performance gap or spots an officer with hidden leadership potential, how do banks counsel staff and objectively test what they can handle next? That is our next class.
 
 > 1 C: "Set → Share → Measure → Compare → Talk → Act · Errors: Halo · Horns · Recency · Central Tendency · Leniency / Strictness · Contrast" · S: bridge card to next class "Performance Counselling, Competency Mapping & Assessment Centres"
 

@@ -207,7 +207,7 @@ N039 · Step up to Rung Two: the Need-Based Minimum Wage, defined by the fifteen
 
 > 1 G: rung 2 "2. Need-Based Minimum Wage (15th ILC, July 1957)" · C: "Norms: 3 consumption units · 2,700 calories/adult · 72 yards cloth/yr · subsidised housing · 20% fuel/lighting/misc" [F2]
 
-N040 · For one earning member, it counted the family as three consumption units, that is, three adult shares: husband, wife and two children. It priced their food by calories, their cloth by the year, and a subsidised house rent. Then it added twenty per cent for fuel, lighting and other small needs. The exact household norms are listed beside us for revision.
+N040 · For one earning member, it counted the family as three consumption units. That means three adult shares for a husband, a wife and two children. It priced their food by calories and their cloth by the year. It took a subsidised house rent. Then it added twenty per cent for fuel, lighting and other small needs.
 
 > 1 N: "15th ILC (1957): quantifies minimum human needs for a 3-unit family" [F2]
 
