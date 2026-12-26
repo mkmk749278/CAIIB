@@ -88,9 +88,9 @@ But it must be linked to an external benchmark that everybody can see outside th
 
 And there is the green deposit. The bank may use this money only for things that are good for the climate, like solar power, wind energy, and clean transport.
 
-An outsider checks if that is true.
+An independent third party checks if that is true.
 
-Regional rural banks and payments banks are not in it.
+Regional rural banks and payments banks are not allowed to offer green deposits.
 
 A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed? (pause 6 seconds)
 
@@ -148,7 +148,7 @@ You set a line, let us say twenty-five thousand. Whatever is above it moves auto
 
 And if you need more than there is in the account, some of the deposit comes back by itself.
 
-Usually the pieces that were made last, come back first.
+Usually the deposits that were created last are broken first.
 
 The line is twenty-five thousand. One evening there are thirty-one thousand five hundred in the account. How much moves into the deposit, in full thousands? (pause 12 seconds)
 

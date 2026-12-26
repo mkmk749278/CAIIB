@@ -1,6 +1,6 @@
 # A04c · "The slip of paper" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Return on assets, return on investment, return on equity, the multiplier that links them, and the leverage ratio of RBI; steps 6 and 7 of the plan of A04
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 35 of 35 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.8, A4.9, A4.10 (ROA and ROE).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basanna (tea stall). Case: Yagachi Commercial Bank, Belur: Rashmi, Mr Thomas.
@@ -36,7 +36,7 @@ N006 · It tells us how well a bank uses everything it has, each loan, each bond
 
 > 1 C: "ROA = how EFFICIENTLY all assets are used"
 
-N007 · RBI wants the average working funds below the line, that is, the average total assets without old losses.
+N007 · In RBI's formula, the denominator is called average working funds, which simply means average total assets excluding accumulated past losses.
 
 > 1 C: "RBI: on AVERAGE WORKING FUNDS"
 
@@ -102,7 +102,7 @@ N022 · Thirty crore. Fees are fifteen, running costs are twenty-five. What is l
 
 > 1 C: "30 + 15 − 25 = ?" · H: 10 s
 
-N023 · Twenty crore. The assets were nine hundred and fifty at the start, and a thousand and fifty at the end. Average, and then the return?
+N023 · Twenty crore. The assets were nine hundred and fifty at the start, and a thousand and fifty at the end. First find the average assets, and then calculate the return on assets.
 
 > 1 C: "20 ÷ [(950 + 1,050) ÷ 2] = ?" · H: 20 s
 
@@ -110,7 +110,7 @@ N024 · The average is a thousand. Twenty by a thousand is two per cent.
 
 > 1 C: "ROA = 2 %"
 
-N025 · In the exam the numbers are sometimes strange. Once the assets were smaller than the income, and the answer was two hundred and fifty per cent. Do not be afraid. Trust the formula, not your feeling.
+N025 · In the exam the numbers are sometimes strange. In one past exam question, the given assets were actually smaller than the income, so the ROA came out to two hundred and fifty per cent. Do not be afraid. Trust the formula, not your feeling.
 
 > 1 C: "Strange numbers: trust the FORMULA"
 

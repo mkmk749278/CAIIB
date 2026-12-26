@@ -86,7 +86,7 @@ N018 · Interest and fees, by the way, do not count when we ask if she is over t
 
 > 1 C: "Interest and fees do not count for the limit"
 
-N019 · And everything that costs money must be told on the first day. Later, no new charge without her yes.
+N019 · And every charge must be disclosed on the first day, later, the bank cannot add a new fee without her consent.
 
 > 1 C: "NO CHARGE that was not told at the start and agreed"
 
@@ -128,7 +128,7 @@ N028 · And what if the bank owes him something? He has sent the shirt back, and
 
 > 1 C: "CREDIT BALANCE from a refund"
 
-N029 · If he wants it in his account, the bank has three working days.
+N029 · If he wants that credit balance transferred to his bank account, the bank must do it within three working days.
 
 > 1 C: "To the bank account on request: 3 WORKING DAYS"
 

@@ -1,6 +1,6 @@
 # B07b · "The dry well" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Breaking a deposit, joint deposits and a death, nominees who have died, loan against a deposit, maturity on a holiday, overdue and frozen deposits, repayment in cash; part of the plan of B07
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B4.20, B4.23 to B4.27 (operational instructions; premature payment; advances against deposits; renewal; overdue deposits).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Siddappa and his wife Parvathi (coconut farmers). Case: Vamanapuram Commercial Bank, Attingal: Sajid, Mrs Nair.
@@ -36,7 +36,7 @@ N006 · Then we do not pay the rate which we had promised him. We pay the rate f
 
 > 1 C: "Rate for the period ACTUALLY RUN, not the contracted rate"
 
-N007 · He was promised seven per cent for a year. It is over after seven months. For seven months, the board showed six and a half on the day he began.
+N007 · He was promised seven per cent for a year. But he breaks it after seven months. For seven months, the board showed six and a half on the day he began.
 
 > 1 C: "Promised 7 % for 12 months · 6.5 % for 7 months"
 
@@ -104,7 +104,7 @@ N022 · He sighs, and fetches her. She has been sitting outside on the scooter a
 
 ## If one of them is no longer there
 
-N023 · Parvathi asks quietly, and if one of us dies? Asked twelve times, so listen well.
+N023 · Parvathi asks quietly, and if one of us dies? This has been asked twelve times, so listen well.
 
 > 1 C: "If one of the two dies?"
 
@@ -208,7 +208,7 @@ N047 · A neighbour hears it and comes with a receipt from another bank. Take th
 
 > 1 C: "Receipt of ANOTHER bank ✗ no loan against it"
 
-N048 · Only on our own deposits.
+N048 · A bank may lend only against its own fixed deposits, never against another bank's receipt.
 
 > 1 C: "Only the bank's OWN deposits"
 
@@ -226,7 +226,7 @@ N051 · No. The money belongs to the child. Only in special cases, together with
 
 ## The end is on a Sunday
 
-N052 · Another customer's deposit matures on a Sunday. We are closed. He gets the money on Monday. And the one day between?
+N052 · Now let us move from borrowing against a deposit to what happens when a deposit matures, suppose a customer's deposit falls due on a Sunday. We are closed. He gets the money on Monday. And the one day between?
 
 > 1 C: "Matures on a holiday, paid next working day"
 

@@ -1,6 +1,6 @@
 # B03b · "A house and a wedding" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Retail loans compared: secured and unsecured, how much we lend on a house, floating rates and EMI, education loans, credit cards; fund-based and non-fund-based; steps 3 and 4 of the plan of B03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.5 (asset products).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Jayaram (house), Sadiq (his daughter's wedding), Mr Patil (textile mill). Case: Korapuzha Commercial Bank, Koyilandy: Remya, Mr Varghese.
@@ -36,7 +36,7 @@ N006 · If Sadiq stops paying, the wedding is over, and the sweets are eaten. Th
 
 > 1 C: "UNSECURED loan: nothing behind it, e.g. PERSONAL loan"
 
-N007 · More risk for us, so a higher rate, and a shorter time.
+N007 · Because an unsecured loan carries more risk for the bank, it comes with a higher interest rate and a shorter repayment period.
 
 > 1 C: "More risk → HIGHER rate, SHORTER time"
 
@@ -238,7 +238,7 @@ N054 · It grows, by five hundred rupees. This is exactly what is not allowed.
 
 ## Three loans, three numbers
 
-N055 · There is one more reason why banks like some of these loans. The government wants them, so they count as priority sector. But only up to certain limits.
+N055 · There is one more reason why banks like some of these loans. Because the government wants banks to support these loans, they count toward our priority sector lending targets. But only up to certain limits.
 
 > 1 C: "PRIORITY SECTOR: loans that count towards the target"
 
