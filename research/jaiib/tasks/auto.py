@@ -26,14 +26,15 @@ jobs = {g: re.findall(r'`((?:(?:RBWM|AFM|IEIFS)_)?[A-DR][0-9R]+[a-d]?_r\d+[a-d])
 name = {slug(x): x for g in jobs for x in jobs[g]}
 files = json.loads(rc('lsjson', '-R', '--files-only', '--no-mimetype', '--include', '/JAIIB_*_LISTEN_*/**', H).stdout or '[]'); drive = {}
 for f in files: s, _, n = f['Path'].partition('/'); drive.setdefault(s, []).append(n)
+base = lambda s: re.sub(r'_T\d+$', '', s)  # a second asking lies in <folder>_T2, _T3: a file of another Google account cannot be deleted from here
 for s, fs in sorted(drive.items()):  # 1. what came back, and what is no longer needed
-    x = name.get(s); ask = [n for n in fs if n.startswith('to_gemini')]; ans = [n for n in fs if n.startswith('from_gemini')]
+    x = name.get(base(s)); ask = [n for n in fs if n.startswith('to_gemini')]; ans = [n for n in fs if n.startswith('from_gemini')]
     if not x: continue
     if ans and x not in done:
         with tempfile.TemporaryDirectory() as t:
             rc('copy', f'{H}/{s}', t, '--include', 'from_gemini*', '--drive-export-formats', 'md'); txt = '\n'.join(p.read_text(errors='replace') for p in sorted(Path(t).iterdir()))
         if len(txt) < 1200:  # "already heard" or an empty page: ask again, the pool now knows who that was
-            print('AGAIN', x, txt[:120].replace('\n', ' ')); DRY or [rc('deletefile', f'{H}/{s}/{n}') for n in ans + ask]; drive[s] = []; continue
+            print('AGAIN', x, txt[:120].replace('\n', ' ')); continue
         print('IN   ', x, len(txt))
         if not DRY:
             if gh(f'repos/{REPO}/git/ref/heads/{BR}', ok=True).returncode:
@@ -41,14 +42,16 @@ for s, fs in sorted(drive.items()):  # 1. what came back, and what is no longer 
             with tempfile.NamedTemporaryFile('w', suffix='.json') as j:
                 json.dump({'message': f'JAIIB listening answer {x} (through Drive)', 'branch': BR, 'content': base64.b64encode(txt.encode()).decode()}, j); j.flush(); gh('-X', 'PUT', f'repos/{REPO}/contents/{D}/answers/{x}.md', '--input', j.name)
         done.add(x)
-    elif ask and not ans and x in done: print('DROP ', x, '(answered on GitHub)'); DRY or [rc('deletefile', f'{H}/{s}/{n}') for n in ask]
+    elif ask and not ans and x in done: print('DROP ', x, '(answered on GitHub)'); DRY or [rc('deletefile', f'{H}/{s}/{n}', ok=True) for n in ask]
 for g in (1, 2):  # 2. a quiet lane goes to Drive
-    todo = [x for x in jobs[g] if x not in done]; quiet = (time.time() - lane[g][1]) / 60; waiting = [x for x in todo if any(n.startswith('to_gemini') for n in drive.get(slug(x), []))]
+    todo = [x for x in jobs[g] if x not in done]; quiet = (time.time() - lane[g][1]) / 60; waits = {name[base(s)] for s, fs in drive.items() if base(s) in name and any(n.startswith('to_gemini') for n in fs) and not any(n.startswith('from_gemini') for n in fs)}; waiting = [x for x in todo if x in waits]
     print(f'Gemini {g}: {len(todo)} open, last answer {quiet:.0f} min ago, {len(waiting)} in Drive')
     if quiet < QUIET: todo = [x for x in todo if '_LISTEN' not in x and not re.match('(RBWM|AFM|IEIFS)_', x)]  # a running chat keeps its list, but the last PPB classes also go to the pool at once
     if os.environ.get('LAST'): todo.reverse()  # a test: jobs that a running chat reaches last
     for x in [x for x in todo if x not in waiting][:max(0, KEEP - len(waiting))]:
-        s = slug(x); t = (R / D / f'{x}.md').read_text()
+        s = slug(x); n = 1
+        while any(f.startswith('from_gemini') for f in drive.get(s, [])): n += 1; s = f'{slug(x)}_T{n}'
+        t = (R / D / f'{x}.md').read_text()
         t, k = re.subn(r'(?m)^Save your answer as .*$', f'Save `from_gemini_{s}` in this folder, then wake Claude.\n\nThis lesson needs two different listeners, and Gemini {3 - g} is the other one. If you are Gemini {3 - g}, do not listen: save only the words `already heard`.', t); assert k == 1, x
         print('SEND ', x)
         if DRY: continue
