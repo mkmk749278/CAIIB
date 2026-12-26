@@ -18,13 +18,13 @@ N002 · Forty thousand bricks lie in the yard. They are our security. But he sel
 
 > 1 C: "Homework: goods stay with the borrower → which charge?"
 
-N003 · Hypothecation. We come to it from the other side, because it is easiest to understand next to its big brother. That is the pledge, and you know it from the bangles.
+N003 · Hypothecation. We come to it from the other side, because it is easiest to understand next to its elder brother. That is the pledge, and you know it from the bangles.
 
 > 1 C: "HYPOTHECATION · compare: PLEDGE"
 
 ## The pledge
 
-N004 · What did Kashamma do? She gave us her gold, as security for a debt. The law says it like this. A pledge is the bailment of goods as security for a debt or a promise.
+N004 · What did Kashamma do? She gave us her gold, as security for a debt. The law says it like this. A pledge is the bailment of goods as security for a debt or a promise. That is Section one hundred and seventy-two of the Contract Act.
 
 > 1 C: "PLEDGE: Indian Contract Act s. 172: BAILMENT of goods as SECURITY for a debt or a promise"
 
@@ -150,7 +150,7 @@ N033 · Then we can ask for the whole loan at once. We take what is left. And we
 
 ## Jalgaon, Girna Commercial Bank
 
-N034 · Jalgaon has bananas, gold and a very old cotton market. Tabassum at Girna Commercial Bank has four files on her chair, because the desk is full.
+N034 · Now some practice. Jalgaon has bananas, gold and a very old cotton market. Tabassum at Girna Commercial Bank has four files on her chair, because the desk is full.
 
 > 1 C: "Case: Girna Commercial Bank, Jalgaon · Tabassum"
 

@@ -32,7 +32,7 @@ N005 · She writes: if you lose any money because of this lost receipt, I will p
 
 > 1 C: "CONTRACT OF INDEMNITY"
 
-N006 · The Contract Act has it in Section one hundred and twenty-four. One person promises to save another from a loss, which he himself or somebody else causes.
+N006 · The Contract Act has it in Section one hundred and twenty-four. One person promises to save another from a loss, a loss that he himself or some other person causes.
 
 > 1 C: "INDIAN CONTRACT ACT s. 124: promise to SAVE the other from LOSS caused by the promisor or ANY OTHER PERSON"
 
@@ -74,7 +74,7 @@ N015 · But a life insurance is different. What is a father worth? Nobody can ma
 
 > 1 C: "LIFE insurance: NOT a contract of indemnity"
 
-N016 · Two policies. One for a lorry full of rice on a ship. One on the life of the driver. Which of them is no indemnity?
+N016 · Two policies. One for a load of rice on a ship. One on the life of the captain. Which of them is no indemnity?
 
 > 1 C: "Marine policy · life policy → not an indemnity?" · H: 5 s
 
@@ -138,7 +138,7 @@ N030 · There is one more like that, and we need it in the next class. If I pay 
 
 > 1 C: "IMPLIED: borrower → surety, s. 145"
 
-N031 · So some promises are written on a bond, and some are there without a word.
+N031 · So some indemnities are written on a bond, and some are implied, there without a word.
 
 > 1 C: "EXPRESS · IMPLIED"
 
@@ -148,7 +148,7 @@ N032 · In our cupboard there is a whole folder of such bonds. Lost receipts. Lo
 
 > 1 C: "Uses: duplicate FIXED DEPOSIT RECEIPT · duplicate DEMAND DRAFT"
 
-N033 · For a draft up to five thousand rupees we do not even ask the other branch if it was paid. The bond is enough.
+N033 · For a draft up to five thousand rupees we do not even ask the other branch whether it was paid. The bond is enough.
 
 > 1 C: "Draft up to Rs 5,000: without asking the paying branch"
 
@@ -174,7 +174,7 @@ N038 · No. He cannot make a contract.
 
 ## Warora, Erai Commercial Bank
 
-N039 · To Warora, among coal mines and cotton. Vaibhav at Erai Commercial Bank has a wall full of lost things.
+N039 · Now some practice, in Warora, among coal mines and cotton. Vaibhav at Erai Commercial Bank has a wall full of lost things.
 
 > 1 C: "Case: Erai Commercial Bank, Warora · Vaibhav"
 
@@ -254,7 +254,7 @@ N057 · Primary.
 
 ## From memory
 
-N058 · Shantamma puts her things back, one after another, and you put three things back too. One. Which three sums can the protected one ask for?
+N058 · Shantamma puts her things back, one after another, and you put three things back too. One. Which three sums can the indemnity holder ask for?
 
 > 1 C: "Memory 1: three sums?" · H: 8 s
 

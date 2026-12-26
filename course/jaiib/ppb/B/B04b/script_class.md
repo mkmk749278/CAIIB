@@ -36,7 +36,7 @@ N006 · In a very special case the Board can agree to five per cent more.
 
 > 1 C: "Exceptional: up to 25 % with BOARD approval"
 
-N007 · And several companies that belong together, the mill, its mine, and its shipping firm? If one coughs, all of them are in bed. Together they may have twenty-five.
+N007 · And several companies that belong together, the mill, its mine, and its shipping firm? If one catches a cold, all of them are sick. Together they may have twenty-five.
 
 > 1 C: "GROUP of connected counterparties: max 25 % of Tier 1"
 
@@ -52,7 +52,7 @@ N010 · So she is one hundred crore over the line. That was the whole reason.
 
 > 1 C: "1,100 − 1,000 = Rs 100 crore too much"
 
-N011 · In old books you find fifteen per cent for one, and forty for a group. That was before, and with another capital. Leave it alone.
+N011 · In old books you find fifteen per cent for one, and forty for a group. That was the old rule, measured on a different capital. Do not use it.
 
 > 1 C: "Old: 15 % single, 40 % group, of Tier 1 + Tier 2 → superseded"
 
@@ -80,13 +80,13 @@ N017 · A large exposure. It is allowed, but we report it.
 
 > 1 C: "Allowed · large exposure"
 
-## Shares are a different animal
+## Shares have a line of their own
 
 N018 · A bank can also put money into shares, or lend to people who buy them. Shares can lose half their value in a week.
 
 > 1 C: "CAPITAL MARKET EXPOSURE (CME)"
 
-N019 · So there is a second line. Everything around the stock market together may be at most forty per cent of the capital.
+N019 · So there is a second line. Everything around the stock market together, the capital market exposure, may be at most forty per cent of the bank's capital.
 
 > 1 C: "All capital market exposure: max 40 % of eligible capital"
 
@@ -150,7 +150,7 @@ N033 · Of these nine, at least seven are tier one, and of the seven, five and a
 
 > 1 C: "Tier 1 at least 7 % · of it COMMON EQUITY (CET1) at least 5.5 % · Tier 2 up to 2 %"
 
-N034 · And above the nine there must be a cushion for bad days. Two and a half per cent, all of it equity.
+N034 · And above the nine there must be a cushion for bad days, the capital conservation buffer. Two and a half per cent, all of it equity.
 
 > 1 C: "CAPITAL CONSERVATION BUFFER 2.5 %, all in CET1"
 
@@ -162,13 +162,13 @@ N036 · Eleven and a half in all, and eight of equity.
 
 > 1 C: "Total 11.5 % · CET1 8 %"
 
-N037 · Without the cushion a bank does not close. But it may not pay out what it likes to its owners any more.
+N037 · If the cushion is missing, the bank does not close. But it may no longer pay its owners any dividend it likes.
 
 > 1 C: "Buffer broken → limits on dividends and bonuses"
 
 ## Patan, Koyna Commercial Bank
 
-N038 · Over the hills we go to Patan, under the great dam. Nikita at Koyna Commercial Bank has a small bank and a big folder.
+N038 · Now some practice. Over the hills we go to Patan, under the great dam. Nikita at Koyna Commercial Bank has a small bank and a big folder.
 
 > 1 C: "Case: Koyna Commercial Bank, Patan · Nikita · Tier 1 Rs 2,000 crore"
 
@@ -214,7 +214,7 @@ N048 · Twenty-five per cent.
 
 > 1 C: "25 % of Tier 1"
 
-N049 · Two. A: Tier one. B: Tier one and Tier two. C: deposits. What do we measure the limit with?
+N049 · Two. A: Tier one. B: Tier one and Tier two. C: deposits. On what is the limit measured?
 
 > 1 C: "2. Limit measured on: A Tier 1 · B Tier 1 + 2 · C deposits" · H: 6 s
 
@@ -252,11 +252,11 @@ N057 · Thimmaiah may come down from the safe. And you, four things. One. The th
 
 > 1 C: "Memory 1: single · exceptional · group?" · H: 8 s
 
-N058 · Twenty, twenty-five with the Board, and twenty-five. Second. What is above the line, and what is below it, in the capital ratio?
+N058 · Twenty, twenty-five with the Board, and twenty-five. Second. In the capital ratio, what is divided by what?
 
 > 1 C: "20 · 25 · 25 · Memory 2: CRAR formula?" · H: 9 s
 
-N059 · Own capital above, risk-weighted assets below. Third. How much equity is there with the cushion?
+N059 · The bank's own capital, divided by its risk-weighted assets. Third. How much equity is there with the cushion?
 
 > 1 C: "(T1 + T2) ÷ RWA · Memory 3: CET1 with buffer?" · H: 5 s
 
