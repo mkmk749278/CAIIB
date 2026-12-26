@@ -1,6 +1,6 @@
 # D05 · "Mobile Covers in the Lunch Hour" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Work ethics, causes of unethical behaviour, lapses, the banker
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8 / 9 / 8 / 9 and 9 / 9 / 8.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D4.1 to D4.9 (work ethics, ethical workplace, unethical behaviour, ethics of a banker).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Vinayaka (trainee), Halamma (cleaner), Nagavva (old customer). Case: Tamirabarani Commercial Bank, Tenkasi: Rathna, Kathir, Alagu.
@@ -124,7 +124,7 @@ N027 · Then there are the friends who do it too, and the manager who looks away
 
 > 1 C: "Also: bad example, peer pressure, money trouble"
 
-N028 · There is a triangle for it, the fraud triangle. Pressure from behind. Opportunity, an open door in front. And in the head, a good excuse.
+N028 · There is a triangle for it, the fraud triangle: pressure from behind, opportunity like an open door in front, and rationalisation, a good excuse in the head.
 
 > 1 C: "FRAUD TRIANGLE: PRESSURE · OPPORTUNITY · EXCUSE (rationalisation)"
 
@@ -166,7 +166,7 @@ N037 · Each one gets what it deserves. A word, a warning, or dismissal.
 
 > 1 C: "2. PROPORTIONATE action"
 
-N038 · Then the cause is put right. And the people get their courage back.
+N038 · Then the root cause is fixed, and people regain trust in the system.
 
 > 1 C: "3. Remove the ROOT CAUSE · 4. restore CONFIDENCE"
 
@@ -230,7 +230,7 @@ N052 · A banker looks after the money of others. He keeps their secrets. He len
 
 > 1 C: "BANKER: stewardship of deposits · SECRECY · lends on MERIT"
 
-N053 · And he says clearly what it costs. The old rule of the market, let the buyer beware, does not hold at our counter.
+N053 · And he says clearly what it costs. The old market rule of caveat emptor, let the buyer beware, does not hold at our counter.
 
 > 1 C: "CLEAR rates and charges · not "buyer beware""
 
@@ -336,7 +336,7 @@ N077 · By how serious they are.
 
 ## From memory
 
-N078 · The queue is gone, and three things. One. Three causes why people do wrong at work?
+N078 · The queue is gone, so let us quickly check three things from memory. One. Three causes why people do wrong at work?
 
 > 1 C: "Memory 1: three causes?" · H: 9 s
 
@@ -344,7 +344,7 @@ N079 · No code that anybody knows, no fear, and targets that nobody can reach. 
 
 > 1 C: "Memory 2: fraud triangle?" · H: 7 s
 
-N080 · Pressure, opportunity, and an excuse. And the last. What do you do with an order that is wrong?
+N080 · Pressure, opportunity, and rationalisation, an excuse. And the last. What do you do with an order that is wrong?
 
 > 1 C: "Memory 3: wrong order?" · H: 5 s
 

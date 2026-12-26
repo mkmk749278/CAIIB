@@ -1,6 +1,6 @@
 # C11b · "The First Six Hours" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C11 (disaster recovery, RTO / RPO, IT Act, cyber incidents, fraud reporting); last class of Module C before its revision
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C7.9 to C7.12, C8.2 (DR, IT Act, incident response, cyber crime, fraud).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Praveen (technician). Case: Barak Commercial Bank, Hailakandi: Meghali, Jayanta, Rituraj.
@@ -132,7 +132,7 @@ N029 · How did the thief come in? Through a small hole in a web page, it had be
 
 > 1 C: "Hole in the web page → what would have prevented it?"
 
-N030 · Checking the alerts from S-I-E-M shows him when he is already there. Looking for holes regularly closes the hole before he comes.
+N030 · Checking alerts from our security monitoring system, S-I-E-M, spots him once he is already there. Vulnerability assessment and penetration testing, V-A-P-T, looks for holes regularly and closes them before he comes.
 
 > 1 C: "SIEM: notices · VAPT (vulnerability assessment + penetration test): PREVENTS"
 
@@ -148,7 +148,7 @@ N033 · The attack was noticed at ten in the morning. By what time must the repo
 
 > 1 C: "Noticed 10 AM → report by?" · H: 5 s
 
-N034 · Until four in the afternoon.
+N034 · By four in the afternoon.
 
 > 1 C: "6 hours"
 
@@ -204,7 +204,7 @@ N046 · At noon the last envelope. Four customers have cheated the branch, with 
 
 > 1 C: "Fraud in a branch"
 
-N047 · She reports it to the head office, on a form that is asked for in the paper, F-M-R one.
+N047 · She reports it to head office on F-M-R one, the Fraud Monitoring Return, a form often asked in the exam.
 
 > 1 C: "FRAUD REPORT: FMR-1 (Fraud Monitoring Return)"
 
@@ -310,7 +310,7 @@ N071 · Reputation risk.
 
 ## From memory
 
-N072 · Praveen stops his watch, and three things. One. The two clocks, forward and backward?
+N072 · Praveen stops his watch, so let us quickly check three things from memory. One. The two clocks, forward and backward?
 
 > 1 C: "Memory 1: RTO, RPO?" · H: 8 s
 
@@ -322,7 +322,7 @@ N074 · Contain it. And the last. How often must a bank move over to the second 
 
 > 1 C: "Memory 3: drill?" · H: 7 s
 
-N075 · Every half year, for a full working day.
+N075 · Twice a year, for a full working day.
 
 > 1 C: "Half-yearly, full day"
 
