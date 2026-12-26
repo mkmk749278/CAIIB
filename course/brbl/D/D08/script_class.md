@@ -81,7 +81,7 @@ N020 · No. The boy's the principal there, and he can't be.
 N021 · What does Kavya get for it? Nagaveni's promised her nothing. Does agency need a consideration?
 > 3 C: "AGENCY without payment → valid?" · H: 4 s
 
-N022 · Yes, it's valid. Agency needs no consideration.
+N022 · No, it doesn't. Kavya's an agent all the same.
 > 3 C: "✓ NO CONSIDERATION needed ( section 185 )"
 
 N023 · Major principal, major agent, consideration. Which one's essential?
@@ -99,7 +99,7 @@ N025 · And how does it begin? Through the first door, express. You simply say i
 N027 · Through the second, implied, nobody says anything. For years Raghu's been fetching goods from the shop on Nagaveni's account, and she's always paid.
 > 4 C: "2. IMPLIED: from conduct, the ordinary course of things"
 
-N028 · Through the third she comes herself. Nagaveni stands beside Raghu in the shop, and hears him say, I buy for her. She keeps silent. Next day she says, he was never allowed to. Can she still say that?
+N028 · Through the third door, she creates agency by her own silence. Nagaveni stands beside Raghu in the shop, and hears him say, I buy for her. She keeps silent. Next day she says, he was never allowed to. Can she still say that?
 > 4 C: "stands by, hears "I buy for her", says nothing → bound?" · H: 5 s
 
 N029 · Too late. She let the shopkeeper believe it. That's estoppel.
@@ -135,7 +135,7 @@ N038 · Express, estoppel, ratification.
 
 ## How far does it reach?
 
-N039 · Kavya's to buy copra. Nobody's said a word about a cart. She hires one for the way home. Was she allowed to?
+N039 · Now, once an agency starts, what is the agent allowed to do? Kavya's to buy copra. Nobody's said a word about a cart. She hires one for the way home. Was she allowed to?
 > 5 C: "told to BUY copra, hires a CART → allowed?" · H: 4 s
 
 N040 · Yes. She may do whatever goes with it.
@@ -144,7 +144,7 @@ N040 · Yes. She may do whatever goes with it.
 N041 · On the road the axle breaks, and it's raining on the sacks. She can't reach anybody. She sells ten sacks on the spot, before they rot. May she?
 > 5 C: "axle broken, rain, no one reachable, sells 10 sacks → allowed?" · H: 5 s
 
-N042 · Yes. In need she may do what a sensible person would do with his own.
+N042 · Yes. In an emergency, an agent may do whatever a sensible person would do to protect his own goods.
 > 5 C: "✓ EMERGENCY ( section 189 ): what a person of ordinary prudence would do"
 
 N043 · And what the agent hears counts, too. While they're bargaining, the trader says to Kavya, five sacks are from last year. She forgets to pass it on. Does Nagaveni know it, before the law?
@@ -168,7 +168,7 @@ N047 · On Thursday Kavya has an examination. She'd like to send her cousin to t
 N048 · As a rule, no. You were chosen, so go yourself.
 > 6 C: "✗ rule: an agent can't DELEGATE ( section 190 )"
 
-N049 · Except where it's usual, or where the job can't be done otherwise. Your bank in Tumakuru gets a cheque on a small town in Assam. It sends it to a bank there. Is that allowed?
+N049 · Except where it's usual, or where the job can't be done otherwise. Your bank in Tumakuru gets a cheque on a small town in Assam. It sends it to a local correspondent bank there. Is that allowed?
 > 6 C: "bank uses a correspondent bank for an outstation cheque → allowed?" · H: 4 s
 
 N050 · Allowed. That's the custom.
@@ -201,7 +201,7 @@ N058 · The sub-agent's under the agent. The substituted one's under the princip
 
 ## The names in the exam
 
-N059 · Somebody sells your house for you, just this one time. Somebody runs your whole shop for you, year after year. One's special, one's general.
+N059 · Now let's look at the main types of agents. Somebody sells your house for you, just this one time. Somebody runs your whole shop for you, year after year. One's special, one's general.
 > 7 C: "one single act = ? AGENT · a whole business = ? AGENT" · H: 5 s
 
 N060 · The house is special, the shop's general.
@@ -219,7 +219,7 @@ N063 · And if the bank's told him inside, no loans over ten lakh, but nobody ou
 N064 · No. It only works against people who were told.
 > 7 C: "✗ only if they were TOLD"
 
-N065 · Then there are special agents in trade. The factor keeps the goods with him, and sells them in his own name. The broker only brings buyer and seller together, and holds nothing.
+N065 · Beyond special and general agents, there are also mercantile agents in trade. The factor keeps the goods with him, and sells them in his own name. The broker only brings buyer and seller together, and holds nothing.
 > 7 C: "FACTOR: has the goods, sells in his own name, general lien · BROKER: brings two together, no possession"
 
 N066 · And the man with the hammer?
@@ -228,7 +228,7 @@ N066 · And the man with the hammer?
 N067 · The auctioneer. When the hammer falls, it's sold.
 > 7 C: "AUCTIONEER · sale complete at the fall of the HAMMER"
 
-N068 · And one who says, I'm the agent of so-and-so, and he's no such thing?
+N068 · And one who says, I'm the agent of so-and-so, and he's no such thing? Is he a sub-agent, or a pretended agent?
 > 7 C: "says he's an agent, but isn't = ?" · H: 4 s
 
 N069 · A pretended agent.

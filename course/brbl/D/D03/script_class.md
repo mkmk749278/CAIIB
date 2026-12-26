@@ -1,6 +1,6 @@
-# D03 · "If There Is a Loss, I'll Stand for It" · CLASS EDITION (r1, with cue sheet)
+# D03 · "If There Is a Loss, I'll Stand for It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9 / 9 · Gemini 1 r2: 8.5 / 8 / 9 / 9 · Gemini 5 r3: 9 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D2.1, D2.2, D2.3 — contract of indemnity: definition, parties, rights, implied indemnity, enforceability.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -63,7 +63,7 @@ N015 · The man with the draft. A father who signs for his son's loan. Which is 
 N016 · Indemnity, guarantee.
 > 2 C: "INDEMNITY · GUARANTEE"
 
-N017 · And if somebody asks for the number in all the contracts of this chapter? Guarantee has three. All the others have two.
+N017 · And if the exam asks for the number of parties in all the special contracts of this chapter? Guarantee has three; all the others have two.
 > 2 C: "GUARANTEE: 3 · indemnity, bailment, pledge, agency: 2"
 
 
@@ -129,7 +129,7 @@ N034 · The indemnifier. And the shopkeeper's the holder. That came in ten diffe
 N035 · Fire, ships, cars, burglary. All of that makes good a loss. And if it only cost four lakh, he gets four, even if he's insured for ten.
 > 5 C: "FIRE, MARINE, GENERAL insurance = INDEMNITY: only the REAL loss"
 
-N036 · Now the other one. Your grandfather has a policy with L-I-C. He dies, and the family gets ten lakh. Did somebody work out what he was worth?
+N036 · Now compare that with life insurance. Suppose your grandfather has a policy with L-I-C. He dies, and the family gets ten lakh. Did somebody work out what he was worth?
 > 5 C: "LIFE insurance ( LIC ): family gets the fixed sum → indemnity?" · H: 5 s
 
 N037 · No. You can't make good a life. A fixed sum was promised. So life insurance is no indemnity.
@@ -150,13 +150,13 @@ N041 · The insurance policy. They mean the ordinary kind.
 N042 · And whoever insures his shop must say everything that matters. If he keeps quiet about the gas bottles in the back room?
 > 5 C: "hides the GAS BOTTLES in the shop → insurer may ?" · H: 4 s
 
-N043 · The company may get out. There it's utmost good faith.
+N043 · The insurance company can cancel the policy and refuse to pay, because insurance rests on utmost good faith.
 > 5 C: "may AVOID the contract · UTMOST GOOD FAITH"
 
 
 ## Promises nobody spoke
 
-N044 · And sometimes an indemnity is there although nobody said a word. A father pays the bank, because his son hasn't. What may he ask of his son?
+N044 · Now let's leave insurance and look at implied indemnity — where an indemnity exists by law even though nobody said a word. A father pays the bank, because his son hasn't. What may he ask of his son?
 > 6 C: "father pays as GUARANTOR → may ask of his son ?" · H: 4 s
 
 N045 · That he gives it back. The son's promised it, by law, silently.
@@ -255,7 +255,7 @@ N073 · Yes.
 
 ## Found
 
-N074 · The man signed, and he got his second draft. Tell me for the last time: how many are in it, which section, when may the holder claim, and which insurance doesn't belong there?
+N074 · The man signed, and he got his second draft. Tell me for the last time: how many parties are in an indemnity, which section defines it, when can the holder claim, and which insurance does not count as indemnity?
 > 9 C: "HOW MANY? · SECTION? · WHEN? · which INSURANCE isn't one?" · H: 20 s
 
 N075 · Two. A hundred twenty-four. As soon as it's certain. And life insurance.

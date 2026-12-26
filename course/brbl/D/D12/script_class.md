@@ -48,7 +48,7 @@ N010 · In the deed it says, for fraud nobody's liable. Does that count?
 N011 · No. That can't be signed away.
 > 2 C: "✗ can't be waived"
 
-N012 · All the rest may be arranged, in writing or simply by habit. And changed? Is the majority enough for this?
+N012 · All the remaining rules can be settled by agreement, in writing or by regular practice. And if they later want to change those terms, is a majority enough?
 > 2 C: "change the partners' AGREEMENT → MAJORITY enough?" · H: 4 s
 
 N013 · No. All of them must agree.
@@ -133,7 +133,7 @@ N036 · Yes. It's a loan, so the interest is due, profit or no profit.
 > 5 C: "✓ even in a LOSS"
 
 N039 · So now both of them. Capital, advance. When's there interest, and how much?
-> 5 C: "interest: CAPITAL = ? · ADVANCE = ?" · H: 7 s
+> 5 C: "interest: CAPITAL = ? · ADVANCE = ?" · H: 10 s
 
 N040 · On the capital only if it's agreed, and only out of profit. On the advance six per cent, always.
 > 5 C: "CAPITAL: if agreed, from PROFIT · ADVANCE: 6 %, always"
@@ -162,7 +162,7 @@ N046 · A partner orders in good faith, and it brings a loss. Does the order sti
 N047 · Yes. A loss doesn't change anything about it.
 > 6 C: "✓ loss doesn't matter"
 
-N048 · And if somebody leaves the tap of the tank open, for the third time, and doesn't care?
+N048 · And what if a partner shows wilful neglect — say, he leaves the oil tank tap open for the third time and simply doesn't care?
 > 6 C: "WILFUL NEGLECT of a partner → loss = ?" · H: 4 s
 
 N049 · He pays for that himself.
@@ -177,7 +177,7 @@ N051 · No.
 
 ## Whose shed is that?
 
-N052 · With the firm's money Chandrappa buys a small shed, and has it written in his own name. Whose is it?
+N052 · Now let's look at what counts as the firm's property. With the firm's money, Chandrappa buys a small shed and puts it in his own name. Whose is it?
 > 7 C: "bought with the FIRM's money, in HIS name → whose?" · H: 4 s
 
 N053 · The firm's.
@@ -192,7 +192,7 @@ N055 · He'd like to park his own tractor in the shed. May he?
 N056 · Only if the others agree. It's for the business alone.
 > 7 C: "✗ only for the BUSINESS ( section 15 )"
 
-N057 · And a bottle dealer slips Chandrappa two thousand, because he always orders from him. It's like an agent who takes a secret commission. Whose is the money?
+N057 · Now what about personal profits made on the side? Suppose a bottle dealer slips Chandrappa two thousand rupees because he always orders from him. It's like an agent who takes a secret commission. Whose is the money?
 > 7 C: "secret gain through the FIRM's business → whose?" · H: 4 s
 
 N058 · It belongs to the firm.
@@ -210,13 +210,13 @@ N061 · And if he sells umbrellas there?
 N062 · That's his. Unless they'd forbidden each other any other business.
 > 7 C: "✗ doesn't compete"
 
-N063 · May they forbid that at all? You know that nobody may be kept from working.
+N063 · May the partners forbid that at all, when the general rule says nobody can be stopped from carrying on a trade or business?
 > 7 C: "deed: "no other business while a partner" → valid?" · H: 4 s
 
 N064 · They may, as long as he's a partner. That's an exception.
 > 7 C: "✓ valid WHILE he's a partner ( section 11 ( 2 ) )"
 
-N065 · And suppose they'd fixed three years, the three years are over, and they simply go on without a new deed. Which rights hold then?
+N065 · One last rule on rights and duties. Suppose they fixed the partnership for three years, those three years are over, and they simply continue without a new deed. Which rights hold then?
 > 7 C: "new partner / term over, nothing new agreed → rights?" · H: 4 s
 
 N066 · The same as before.

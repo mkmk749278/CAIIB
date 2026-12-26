@@ -1,6 +1,6 @@
 # B02 · "People Who Give Money and Keep Quiet: Preference Shares and Term Loans" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/7/8.5/8; r2 Gemini 1 8.5/8/9/8.5 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8 / 9 / 8.5 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8.5 / 8 / 9 / 8.5 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: B1.3, B1.4 — Sources of finance: preference capital; term loans. (B1.5 debentures follows in B02b.)
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Vanivilasa Castings, Hiriyur (Geetha, Salim).
@@ -120,7 +120,7 @@ N030 · What do you want for it, asks Shailaja? The machine as security. And per
 N031 · In the first year the pumps don't bring in anything yet. So she does not have to pay back any principal during that time. A moratorium, one or two years. But the interest goes on.
 > 6 C: "MORATORIUM: principal waits, INTEREST runs"
 
-N032 · And until the plant works, this interest is counted into the cost of the project. Only from then on does it stand in the profit and loss account.
+N032 · And until the plant works, this interest is counted into the cost of the project. Only from then on is it charged to the profit and loss account.
 > 6 C: "Interest before start = capitalised in PROJECT COST · after start = expense"
 
 N033 · And then there are our rules, says Tejas, and his tone turns a little stricter. No dividend before you've paid us. No selling the machine without asking. Not too many other debts. Covenants.
@@ -165,7 +165,7 @@ N044 · And don't confuse it with interest cover. There one only looks at the in
 N045 · And how is the rate itself set? If a small or medium firm takes a floating rate, it must be linked to a benchmark outside the bank, such as the repo rate. A large company may still have the bank's own rate, M-C-L-R.
 > 7 C: "FLOATING loans to MICRO, SMALL, MEDIUM firms and retail: EXTERNAL BENCHMARK (repo...) · others: may be MCLR"
 
-N046 · Tejas also has home loans in his bag, and one word from there has been asked twice. A prime mortgage. A home loan for somebody with a good credit score and a clean history. The opposite is subprime.
+N046 · Before we calculate Shailaja's monthly instalment, note one quick term from home loans that came twice in the exam: a prime mortgage. A home loan for somebody with a good credit score and a clean history. The opposite is subprime.
 > 7 C: "PRIME MORTGAGE: high credit score, strong history, low risk · ✗ subprime"
 
 
@@ -210,13 +210,13 @@ N057 · Old notes write that it must be done within ninety days. This comes from
 N058 · And what applies today, if a big company doesn't pay? The banks look at it together for thirty days. They sign an Inter-Creditor Agreement. Under it, lenders with three quarters of the money and sixty per cent by number decide for all.
 > 9 C: "STRESSED ASSETS Directions, 2025: REVIEW PERIOD 30 days · agreement binds all: 75% by VALUE + 60% by NUMBER"
 
-N059 · From fifteen hundred crore of exposure on, the plan must be ready one hundred and eighty days later. If not, the banks must set aside twenty per cent more. That's extra provisioning. And if a whole year has gone by since the review began, another fifteen.
+N059 · From fifteen hundred crore of exposure on, the plan must be ready one hundred and eighty days later. If not, the banks must set aside twenty per cent more. That's extra provisioning. And if a whole year has gone by since the review began, banks must set aside another fifteen per cent as extra provisioning.
 > 9 C: "Borrower ≥ ₹1,500 crore: plan in 180 days after the review period · else extra provision 20%, + 15% at 365 days from the start"
 
 
 ## Case: Vanivilasa Castings, Hiriyur
 
-N060 · Five marks from the town below the dam. Geetha leads Vanivilasa Castings. Eight years ago she sold preference shares for ten crore, at nine per cent, cumulative. Then came two bad years, and she paid no dividend.
+N060 · Now let's test five marks with a case study from the town below the dam. Geetha leads Vanivilasa Castings. Eight years ago she sold preference shares for ten crore, at nine per cent, cumulative. Then came two bad years, and she paid no dividend.
 > 10 C: "Case · Vanivilasa Castings, Hiriyur · Geetha · 9% cumulative preference shares ₹10 crore · 2 years unpaid"
 
 N061 · Now she wants a furnace, and she asks Salim at the bank for a loan of eight crore for seven years. Rate eleven per cent, tax twenty-five.
@@ -282,7 +282,7 @@ N079 · Four. During the moratorium, what must be paid?
 N080 · The interest, not the principal.
 > 11 C: "Interest runs"
 
-N081 · Five. In the debt service coverage ratio, what stands below the line?
+N081 · Five. In the debt service coverage ratio, what goes in the denominator?
 > 11 C: "Q5. DSCR denominator?" · H: 6 s
 
 N082 · Interest and principal.

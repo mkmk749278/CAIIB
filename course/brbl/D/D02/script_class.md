@@ -51,10 +51,10 @@ N011 · Is that only for the large State banks? No. For co-operative banks and r
 N012 · A guarantee only wakes up when something happens. If she doesn't deliver, the bank pays. Such a contract hangs on something that nobody knows yet. That's a contingent contract.
 > 3 C: ""IF she doesn't deliver, the bank pays" = depends on an UNCERTAIN event"
 
-N013 · Insurance is like that, too. In the exam it says, a contract to do something, or not to do it, if a certain event happens or doesn't happen. What's the word for it?
+N013 · Which of these two is a contingent contract as well? You insure your shop against fire. Or you buy a sack of rice, and pay next week.
 > 3 C: "contract that depends on a collateral event happening or not = ?" · H: 4 s
 
-N014 · Contingent contract.
+N014 · The insurance. In the exam it says, a contract to do something, or not to do it, if a certain event happens or doesn't happen.
 > 3 C: "CONTINGENT CONTRACT"
 
 N015 · Raghu says to a dealer, if the lorry from Tiptur's here by Friday, I'll buy it. On Friday evening it isn't here. Does he still have to buy it on Saturday?
@@ -78,7 +78,7 @@ N020 · Nothing. If the event's impossible, it was dead from the start.
 
 ## The hall that burnt
 
-N021 · Now the other thing. It was a good contract. Nagaveni's rented a hall for the oil fair. Two days before, it burns down, and it's nobody's fault. Must the owner give her a hall?
+N021 · Now compare that with a contract that starts out perfectly valid, and turns impossible later. Nagaveni's rented a hall for the oil fair. Two days before, it burns down, and it's nobody's fault. Must the owner give her a hall?
 > 4 C: "hall rented · burns down, nobody's fault → must he perform?" · H: 5 s
 
 N022 · No. It's become impossible, so the contract falls away. The law calls it frustration.
@@ -108,7 +108,7 @@ N028 · How do you keep a promise, then? At the right place, in the time that wa
 N029 · A reasonable time. Raghu brings the oil to the school at eleven at night, he wants a signature for it, and nobody opens the gate. Was that a proper offer?
 > 5 C: "oil delivered at 11 PM → proper offer of performance?" · H: 4 s
 
-N030 · No. In the usual hours.
+N030 · No. A proper offer of delivery must be made during usual business hours.
 > 5 C: "✗ usual business hours, right place, no conditions"
 
 N031 · Next morning at ten he's there again. The headmaster says, I don't want it any more. Raghu's done his part. Is he to blame that nothing was delivered?
@@ -123,7 +123,7 @@ N033 · What if she dies before she's delivered? Oil can be delivered by her hei
 N034 · Then it's over. That was tied to her voice.
 > 5 C: "ends: PERSONAL skill"
 
-N035 · A clock may be part of the promise. The oil must be there by Monday, for the feast. It comes on Wednesday. She may say, then no thanks.
+N035 · Sometimes the deadline itself is the heart of the promise — what the exam calls time being of the essence. The oil must be there by Monday, for the feast. It comes on Wednesday. She may say, then no thanks.
 > 5 C: "TIME matters ( "for Monday's feast" ) · late → VOIDABLE by the buyer"
 
 N036 · But she takes it, on Wednesday, without a word. A month later she wants money for the delay. Does she get it?
@@ -171,13 +171,13 @@ N048 · No. His heirs step into his place, with what he's left them.
 
 ## Two loose papers
 
-N049 · Two more papers lay on Priyanka's desk that morning, and both came in the exam. The first. A mill insures the life of its best engineer. That's a keyman policy. If he dies, who gets the money? His widow, or the mill?
+N049 · Before we do our case study, let's quickly clear two short, separate exam questions that were also sitting on Priyanka's desk that morning. The first. A mill insures the life of its best engineer. That's a keyman policy. If he dies, who gets the money? His widow, or the mill?
 > 7 C: "KEYMAN INSURANCE: the firm insures its key person → money goes to ?" · H: 5 s
 
 N050 · The mill. It took out the policy, it pays the premium, and it gets the money. And it has to pay tax on it, too.
 > 7 C: "the EMPLOYER: owner, pays premium ( business expense ), receives · TAXABLE"
 
-N051 · The second. Somebody's signed a loan paper in Dubai and brings it to India. It isn't stamped yet. How long does he have? Thirty days, or three months?
+N051 · The second. Somebody's signed a loan paper in Dubai and brings it to India. It isn't stamped yet. How long does he have to get it stamped in India — thirty days, or three months?
 > 7 C: "paper signed ABROAD, brought to India → stamp within 30 DAYS or 3 MONTHS?" · H: 5 s
 
 N052 · Three months, from the day on which it arrives. Many tick thirty days.

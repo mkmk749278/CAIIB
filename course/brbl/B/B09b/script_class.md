@@ -1,6 +1,6 @@
 # B09b · "Eleven Rupees in the Account: When a Cheque Bounces" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8/7; r2 Gemini 1 9/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 8.5 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 8.5 / 9 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: B2.4 — Negotiable Instruments Act: dishonour of cheques, ss. 138 to 148.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Babanna (deck hand, he); see `story_B.md`. Case: Ujire Forest Bank, Ujire (Philomena, Dayanand).
@@ -23,7 +23,7 @@ N003 · No, says Leelavathi, the real process is only beginning now. Come, sit d
 
 ## A crime, not only a debt
 
-N004 · Section one hundred thirty-eight. Whoever writes a cheque, and there isn't enough money, or more than was agreed with the bank, commits an offence.
+N004 · Section one hundred thirty-eight. Whoever writes a cheque when there isn't enough money in the account, or for an amount exceeding what was arranged with the bank, commits an offence.
 > 2 C: "s. 138: DISHONOUR for INSUFFICIENT FUNDS or EXCEEDING THE ARRANGEMENT"
 
 N005 · What does he get for it? Prison up to two years. Or a fine up to twice the cheque. Or both.
@@ -77,7 +77,7 @@ N019 · Now with a calendar. The slip came on the fifth of March. Until when mus
 N020 · Until the fourth of April.
 > 3 B: "5 MARCH + 30 days = 4 APRIL"
 
-N021 · He writes at once. The owner gets the letter on the twentieth of March. Until when may he pay?
+N021 · He sends the notice, and the owner gets the letter on the twentieth of March. Until when may he pay?
 > 3 C: "Notice received 20 March → pay by?" · H: 8 s
 
 N022 · Until the fourth of April. So the cause of action arises on the fifth.
@@ -101,10 +101,10 @@ N026 · The notice was in time. The complaint is too late. But the court may acc
 N027 · The boat owner has his account in Kochi. Must Babanna travel there?
 > 4 C: "Payee deposits in Malpe · drawer's account in Kochi → which court?" · H: 6 s
 
-N028 · No. Since twenty fifteen, the court is where he has paid in the cheque, at his own bank's branch.
+N028 · No. Since twenty fifteen, the case goes to the court of the place where he paid in the cheque, at his own bank's branch.
 > 4 C: "Paid in through an ACCOUNT → court where the PAYEE'S bank branch is"
 
-N029 · Only if he goes over the counter of the other bank with it, then it's there.
+N029 · Only if he presents it over the counter at the other bank, then it goes to the court there.
 > 4 C: "Presented OVER THE COUNTER → where the DRAWEE branch is"
 
 N030 · And if there are several cheques from the same man, all cases go to the same court.
@@ -134,10 +134,10 @@ N036 · Only one director is safe from it, the one whom the Government has nomin
 N037 · And may a bank whose borrower's cheque bounced go two ways? To the criminal court, and to the tribunal for debts as well?
 > 5 C: "s. 138 AND Debts Recovery Tribunal at the same time?" · H: 5 s
 
-N038 · Yes, both. The Debts Recovery Tribunal takes claims from twenty lakh on.
+N038 · Yes, both. The Debts Recovery Tribunal takes claims of twenty lakh rupees and above.
 > 5 C: "✓ both · DRT: ₹20 LAKH and above"
 
-N039 · And one limitation rule for loans. A claim normally lasts three years. A loan was given in January twenty nineteen, and the borrower paid instalments until September twenty twenty-two. In November twenty twenty-two he says, the three years are over. Is he right?
+N039 · While we are on loan recovery, remember one quick limitation rule that often appears alongside it. A loan claim normally lasts three years. A loan was given in January twenty nineteen, and the borrower paid instalments until September twenty twenty-two. In November twenty twenty-two he says, the three years are over. Is he right?
 > 5 C: "Loan 1 Jan 2019 · last EMI Sept 2022 → time-barred in Nov 2022?" · H: 9 s
 
 N040 · No. Each part payment made in time starts three new years. So they run again from September twenty twenty-two.
@@ -225,13 +225,13 @@ N064 · There's still room on Babanna's other hand.
 > 8 S: numbers written on a palm
 
 N065 · One. The notice, within how many days?
-> 8 C: "Q1. Demand notice?" · H: 4 s
+> 8 C: "Q1. Demand notice?" · H: 5 s
 
 N066 · Thirty.
 > 8 C: "30 DAYS from the return memo"
 
 N067 · Two. The complaint?
-> 8 C: "Q2. Complaint?" · H: 4 s
+> 8 C: "Q2. Complaint?" · H: 5 s
 
 N068 · One month.
 > 8 C: "1 MONTH"
@@ -255,7 +255,7 @@ N074 · Two lakh.
 > 8 C: "₹2 lakh"
 
 N075 · Six. May the two still settle it?
-> 8 C: "Q6. Compoundable?" · H: 4 s
+> 8 C: "Q6. Compoundable?" · H: 5 s
 
 N076 · Yes.
 > 8 C: "✓ s. 147"

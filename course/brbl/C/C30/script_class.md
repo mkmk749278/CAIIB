@@ -1,6 +1,6 @@
-# C30 · "Two Friends, One Pension" · CLASS EDITION (r1, with cue sheet)
+# C30 · "Two Friends, One Pension" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 3 r3: 9 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: C21.1 — Income-tax Act, 2025: tax year, residence, five heads, new and old regime, pensioner sums, perquisites, keyman insurance.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri (she); Imran (he); Rukmini (she) with a brown envelope; Govindappa, 63, retired supervisor of the mill (he); Shivappa (he); see `story_C.md` and `C_status.md`.
@@ -12,7 +12,7 @@
 
 ## A brown envelope
 
-N001 · Rukmini puts the brown envelope on Imran's desk and takes her hand away quickly, as if it was hot. It's only a reminder, says Imran. You haven't told them your tax number. She breathes out. Behind her, a man with a white moustache is waiting, Govindappa. He was supervisor at the mill for thirty years.
+N001 · Rukmini puts the brown envelope on Imran's desk and takes her hand away quickly, as if it was hot. It's only a reminder, says Imran. You haven't given them your PAN, your Permanent Account Number. She breathes out. Behind her, a man with a white moustache is waiting, Govindappa. He was supervisor at the mill for thirty years.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · My friend and I have the same pension, he says. Twelve lakh a year, both of us. He pays nothing. And my man at the tax shop says, one lakh sixty-one thousand. One of the two is a thief.
@@ -57,7 +57,7 @@ N013 · Income from other sources. The interest on your savings, for example. In
 
 ## Two roads
 
-N014 · Now to the two friends. There are two roads, and everybody may choose. The new road has low rates, but you may deduct almost nothing. The old one has higher rates, but you may take off what you've saved. If you don't say anything, which one are you on?
+N014 · Now to the two friends. There are two tax regimes—two roads—and you can choose. The new regime has lower rates, but almost no deductions; the old regime has higher rates, but lets you deduct your eligible savings. If you don't say anything, which one are you on?
 > 3 C: "NEW REGIME: low rates, few deductions · OLD REGIME: higher rates, savings deducted · say nothing → ?" · H: 5 s
 
 N015 · On the new one. It's the default now, section two hundred two.
@@ -168,7 +168,7 @@ N046 · The smaller one, the steps. With the cess, eighty-one thousand nine hund
 
 ## Do I still have to write?
 
-N047 · Then I pay nothing next year, says Govindappa. So I needn't send in any return? Many pensioners believe that. Some people needn't file a return at all. They must be seventy-five or older, and have only a pension and interest, both from the same bank. He's sixty-three.
+N047 · Then I pay nothing next year, says Govindappa. So I don't have to file a return? Many pensioners think that. Only a small group don't have to file a return at all. They must be seventy-five or older, and have only a pension and interest, both from the same bank. He's sixty-three.
 > 7 C: "ITR EXEMPTION: resident ≥ 75 YEARS · only PENSION + INTEREST in the same bank · FORM 125 ( old s. 194P )"
 
 N048 · So must he file one, even with zero tax?
@@ -177,7 +177,7 @@ N048 · So must he file one, even with zero tax?
 N049 · Yes.
 > 7 C: "✓ must file"
 
-N050 · And how does he tell them which road he wants? Somebody with a pension simply ticks it in the return, new each year. Only somebody with a business needs a form for it, ten I-E-A, before the last day. Rukmini wants the old road. What does she need?
+N050 · And how does he tell them which road he wants? A pensioner simply picks their regime in the return, fresh every year. Only somebody with a business needs a form for it, ten I-E-A, before the last day. Rukmini wants the old road. What does she need?
 > 7 C: "Choose OLD: salary, pension: in the RETURN each year · BUSINESS: FORM 10-IEA before the due date · Rukmini → ?" · H: 5 s
 
 N051 · The form. She has a business.
@@ -186,7 +186,7 @@ N051 · The form. She has a business.
 
 ## Lunch at the mill
 
-N052 · Shivappa has been listening the whole time. If we're talking about tax already, he says. My people at the mill eat for free at noon. Do they have to pay tax on it?
+N052 · Shivappa has been listening the whole time. Since we're talking about tax anyway, he says, my workers at the mill get free lunch at noon. Do they have to pay tax on it?
 > 8 S: a steel lunch box on a sack of rice
 
 N053 · What an employer gives beside the salary is called a perquisite. Some of it's free of tax. Food during work, up to two hundred rupees a meal. It used to be fifty. Treatment in the firm's own hospital. The premium for health insurance.

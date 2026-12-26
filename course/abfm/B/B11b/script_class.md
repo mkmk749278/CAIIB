@@ -72,13 +72,13 @@ N016 · Now the red pencil. Everything stays in dollars, and we discount in doll
 N017 · But which rate? Not the twelve per cent. That's a blue number. We need its red twin.
 > 4 C: "Home 12% → dollar rate = ?"
 
-N018 · The bridge is again one plus over one plus. The dollar has a four per cent interest rate where the rupee has eight. So one point one two, times one point zero four, divided by one point zero eight. That gives one point zero seven eight five, or seven point eight five per cent.
+N018 · To convert the rupee rate into a dollar rate, we multiply by one plus the foreign interest rate and divide by one plus the home interest rate. The dollar has a four per cent interest rate where the rupee has eight. So one point one two, times one point zero four, divided by one point zero eight. That gives one point zero seven eight five, or seven point eight five per cent.
 > 4 B: "1.12 × 1.04 ÷ 1.08 = 1.0785 → 7.85%"
 
 N019 · This bridge has a name. The international Fisher effect. You can use interest rates for it, or inflation.
 > 4 C: "INTERNATIONAL FISHER EFFECT: (1 + r foreign) = (1 + r home) × (1 + i foreign) ÷ (1 + i home)"
 
-N020 · Now six hundred thousand by one point zero seven eight five. Six hundred fifty thousand by the same, twice.
+N020 · Now divide six hundred thousand by one point zero seven eight five, and divide six hundred fifty thousand by one point zero seven eight five twice.
 > 4 B: "6 ÷ 1.0785 = 5.563 · 6.5 ÷ 1.0785 ÷ 1.0785 = 5.588 (lakh dollars)"
 
 N021 · One million one hundred and fifteen thousand dollars. Less one million. About one hundred and fifteen thousand dollars are left.
@@ -124,7 +124,7 @@ N032 · Twenty-five.
 > 6 B: "−₹25 million"
 
 N033 · And what is one rupiah worth after the first year?
-> 6 C: "0.005 × 0.95 = ?" · H: 8 s
+> 6 C: "0.005 × 0.95 = ?" · H: 12 s
 
 N034 · Zero point zero zero four seven five. So the first payment is nine and a half million rupees.
 > 6 B: "Year 1: 0.00475 × 2,000 = ₹9.5 million"
@@ -168,7 +168,7 @@ N045 · And the other money was worth nine lakh fifty-one. Together?
 N046 · Fourteen lakh ninety-seven thousand.
 > 7 B: "PV = ₹14.97 lakh"
 
-N047 · Without the fence it would have been fifteen eighty-five. So the fence costs nearly ninety thousand.
+N047 · Without the fence it would have been fifteen lakh eighty-five thousand. So the fence costs nearly ninety thousand.
 > 7 B: "5 × 3.1699 = 15.85 → the fence costs ₹0.88 lakh"
 
 N048 · A project can be good for the subsidiary over there, and bad for the parent company at home. What counts is the money that arrives at the parent.
@@ -183,7 +183,7 @@ N049 · One last kind of sum, a rate for the risk of another country. It came mo
 N050 · In America the risk-free rate is five per cent. The fear is the same. How much must it bring there?
 > 8 C: "USA: risk-free 5% · same risk premium → required = ?"
 
-N051 · First, find the risk premium. One point one two, by one point zero seven. Then put it on top of the American rate, times one point zero five.
+N051 · Divide one point one two by one point zero seven, then multiply by one point zero five for the American rate, and take away one. That gives nine point nine one per cent.
 > 8 B: "1.12 ÷ 1.07 × 1.05 = 1.0991"
 
 N052 · Nine point nine one per cent. If somebody simply adds, the gap from seven to twelve is five, and five plus five gives ten. If the options only have ten, that's the one.
@@ -216,7 +216,7 @@ N059 · Thirteen.
 N060 · Tejas says, my boss just adds two per cent for Africa. Dattatreya makes a face. That is guessing. It is better to put the risk into the payments themselves, as an insurance premium, or as a probability.
 > 9 C: "✗ arbitrary extra points on the WACC · ✓ adjust the CASH FLOWS"
 
-N061 · And sometimes the financing itself brings something, a saved tax, or a cheap loan. Then you value each stream by itself at its own rate, and add them up. This is called adjusted present value, A-P-V. The money from the business takes the cost of equity of a firm without any debt. The savings of tax are safer, so they take the ordinary borrowing rate.
+N061 · And sometimes the financing itself brings something, a saved tax, or a cheap loan. Then you value each stream by itself at its own rate, and add them up. This is called adjusted present value, A-P-V. The money from the business takes the cost of equity of a firm without any debt. The tax savings from debt are safer, so we discount them at the ordinary borrowing rate.
 > 9 C: "OPERATING flows: ALL-EQUITY rate · TAX SHIELDS (depreciation, interest): before-tax BORROWING rate"
 
 N062 · A cheap loan which the government over there gives only for this factory adds to the value of the project. If you would get it anyway, it doesn't.
@@ -283,7 +283,7 @@ N080 · The international Fisher effect.
 > 11 C: "INTERNATIONAL FISHER EFFECT"
 
 N081 · Four. Risk-free four per cent, premium five?
-> 11 C: "Q4. 4% and 5%, multiplied → ?" · H: 9 s
+> 11 C: "Q4. 4% and 5%, multiplied → ?" · H: 12 s
 
 N082 · Nine point two.
 > 11 B: "1.04 × 1.05 = 1.092 → 9.2%"

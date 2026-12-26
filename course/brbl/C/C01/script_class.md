@@ -1,6 +1,6 @@
 # C01 · "Rice Dust on the Statement" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/7.5/8.5/8; r2 Gemini 1 9/9.5/9.5/9.5 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9.5 / 9.5 / 9.5 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9.5 / 9.5 / 9.5 · Gemini 1 r3: 8 / 9 / 9 / 9 · Gemini 5 r4: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C1.1, C1.2, C1.3 — Integrated Ombudsman Scheme: coverage, office, how to complain.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". Reserve Bank – Integrated Ombudsman Scheme, 2026 (from 1 July 2026); 2021 figures as old ones only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); see `story_C.md` and `C_status.md`.
@@ -87,7 +87,7 @@ N021 · Imran's got an objection. If we give Shivappa his money back tomorrow, t
 N022 · No. It's enough if the service was bad. It's called deficiency in service, and no money has to be lost for it. Three weeks of silence are enough.
 > 4 C: "DEFICIENCY IN SERVICE: any shortcoming, even WITHOUT financial loss"
 
-N023 · What's mostly asked is a payment one didn't make, trouble with a credit card, or a fraud on the phone. All three?
+N023 · Now three stories from the exam. A payment you didn't make, trouble with a credit card, and a fraud on the phone. Which of them may go to the Ombudsman?
 > 4 C: "Unauthorised payment · credit card dispute · digital fraud → which count?" · H: 5 s
 
 N024 · All three.
@@ -99,7 +99,7 @@ N025 · And who may complain? Say Rahul lives in Dubai and has an N-R-E account 
 N026 · Yes. What counts is where the bank works, not where the customer sleeps.
 > 4 C: "✓ any customer of a covered bank in India"
 
-N027 · He can also send somebody for him. His sister, yes. An advocate?
+N027 · He can also authorise somebody else to file the complaint on his behalf. His sister, yes. An advocate?
 > 4 C: "Representative: sister ✓ · advocate = ?" · H: 5 s
 
 N028 · No. Only if it's the advocate's own account.
@@ -183,7 +183,7 @@ N051 · No. Whoever doesn't answer has had his chance. Imran makes a big circle 
 
 ## Thirty and three
 
-N052 · Last, the money. How big may the dispute be? There's no limit. Even ten crore. But what the Ombudsman may give as compensation has a lid. For a loss which came from it, thirty lakh. What was it in the old scheme? Twenty lakh.
+N052 · Last, the money. How big may the dispute be? There's no limit. Even ten crore. But what the Ombudsman may give as compensation has a lid. For actual financial loss caused by the bank's mistake, the cap is thirty lakh. What was it in the old scheme? Twenty lakh.
 > 8 C: "DISPUTE: no limit · compensation for LOSS up to ₹30 LAKH · old scheme 20 lakh"
 
 N053 · And for lost time, for trouble and grief, there's a second lid. Once it was one lakh. And today, is it two, three or five?
@@ -195,7 +195,7 @@ N054 · Three lakh. Thirty and three.
 
 ## Case: Manvi Town Bank
 
-N055 · Five marks from Manvi. Manvi Town Bank is an urban co-operative bank, not a scheduled one. It has sixty-two crore of deposits. Yallamma's cheque book didn't come for two months. She wrote to the bank. For thirty-five days, nobody's answered. Ambrose sits at the counter.
+N055 · Now let's test five marks with a case study from Manvi. Manvi Town Bank is an urban co-operative bank, not a scheduled one. It has sixty-two crore of deposits. Yallamma's cheque book didn't come for two months. She wrote to the bank. For thirty-five days, nobody's answered. Ambrose sits at the counter.
 > 9 C: "Case · Manvi Town Bank: non-scheduled urban co-operative, deposits ₹62 crore · Yallamma, cheque book late, written complaint, 35 days no reply · Ambrose"
 
 N056 · Question one. Is this bank covered?
@@ -222,7 +222,7 @@ N062 · Question four. The bank doesn't answer the Ombudsman, and he decides aga
 N063 · No.
 > 9 C: "✗"
 
-N064 · Question five. Her brother has a quarrel with a housing finance company. The same way?
+N064 · Question five. Her brother has a dispute with a housing finance company. Can he complain to the Ombudsman the same way?
 > 9 C: "5. HOUSING FINANCE COMPANY → Ombudsman?" · H: 5 s
 
 N065 · No. It's outside the scheme.
@@ -279,8 +279,8 @@ N080 · The first of July twenty twenty-six.
 
 ## Under your eyelids
 
-N081 · Shut your eyes. Two columns, in and out. Four numbers of days. Two lids. What's in them?
-> 11 C: "IN · OUT · DAYS · LIDS → ?" · H: 20 s
+N081 · Shut your eyes. Recall the two lists — who is covered and who is outside — then the four day limits, and the two compensation caps. What are they?
+> 11 C: "IN · OUT · DAYS · LIDS → ?" · H: 25 s
 
 N082 · In are the banks, town banks from fifty crore, finance companies from a hundred. Out are housing finance, infrastructure finance and primary dealers. Thirty days of waiting, ninety to file, one hundred twenty together, fifteen for the bank. And thirty lakh and three.
 > 11 M: "SCHEME 2026 from 1 July: four Acts: RBI, Banking Regulation, Payment Systems, Credit Information | IN: banks, RRB, co-operative ( non-scheduled ≥ 50 cr ), NBFC ≥ 100 cr, wallets, credit bureaus | OUT: housing finance, infrastructure finance, primary dealers | OMBUDSMAN: RBI officer, 3 years · NRI yes, advocate no | cms, email, letter to Chandigarh · 14448 only information · free | 30 wait → 90 file ( old 1 year ) · 15 bank's reply, else ex parte, no appeal | ₹30 lakh + ₹3 lakh ( old 20 + 1 )"

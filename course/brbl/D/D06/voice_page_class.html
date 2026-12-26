@@ -1,0 +1,150 @@
+<title>D06 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D06 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D06/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Beside his own + Given, not given away + Your bank as a bailee + The horse with the bad leg + As if it were yours + To Khandala + All in one heap + Silk in Mysuru + The quick round + A red stripe (N001–N083)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N083", "text": "The miller nodded, and rolled the fifty sacks into his shed. Nagaveni's got no paper, only a nod. On the way home something occurs to her, and she stops in the middle of the road. Whose are they now? Hers, of course. Or his, because they're standing in his shed? Mr. Sadashiva asks his question. Who promised what to whom? You gave him the sacks so that he presses them, and he's promised to give you back the oil. The law calls that bailment, section a hundred forty-eight, and it was asked more than fifty times. Whoever understands the sacks understands the locker in your bank, too. Bailment means, you hand over a thing for a purpose, and when the purpose is done it comes back, or it goes where you say. Whoever gives is the bailor. Whoever receives is the bailee. Double e, like employee, that's the one who gets something. Who's the miller? The bailee. And now the most important sentence. What does he get, the ownership, or only the possession? Only the possession. He has them, but they aren't his. Must it be exactly the same thing that comes back? If you give gold to a goldsmith and he makes a bangle out of it, that's still your gold. But if you deposit money, do you get the same notes back? No. The bank owes you the sum, not these notes. That's a loan to the bank. And your house? Can you bail that? No. Only things that can be moved. A customer brings a sealed box with jewellery and papers. Please keep it in your strong room. What's the bank now, and what's he? The bank's the bailee, he's the bailor. In one past exam paper, the answer key said trustee, but that answer key was wrong. And if he hires a locker, puts something in himself, and takes the key home? The bank doesn't even know what's in it. What are the two of them now? Then it's like a flat that's rented out. Lessor and lessee. Sealed box, locker, savings account. Say all three. Bailee and bailor. Lessor and lessee. Debtor and creditor. Now, how do you hand over the goods in a bailment? You don't always have to carry them physically. If somebody gives the bank the key of a godown, or the railway receipt, has he handed over the goods? Yes. You've got them in your power. You sell your cow, and the buyer says, keep her till Sunday. She's standing in the same stall. What are you now? A bailee, without her having moved a foot. And if you find a bag in the bus and take it home? Nobody's made a contract with you. Must you look after it? Yes. You've got to look after it like a bailee. Now to the duties. First of the one who gives. I'm lending you my moped, for nothing. The brake pulls to the left, and I know that. What do I have to do? Tell you. And if I didn't know, and you fall? Then I'm not liable. It was a favour. But if I rent it to you, for two hundred rupees a day? Then I am, even if I didn't know. Whoever takes rent must have looked first. So compare both: he didn't know the fault when lending it free, and he didn't know when renting it for money. In which case does he pay? For money. And the one who's got it? He has to look after it. How well? Like an anxious father? Like a careless nephew? The Act chooses a sensible person, with things of his own. And if he gets nothing for it, may he take less care? No. The same measure for both. The bank's strong room is guarded, locked, dry. In spite of that an earthquake comes, and the jewels are crushed. Who bears that? The customer. If the bank's taken ordinary care, it isn't liable. And now a story that came up at least five times. A man hires a horse in Mumbai, to ride to Lonavala. He rides very carefully. But at the fork he thinks, Khandala's nicer. There the horse stumbles, without any fault of his, and breaks its leg. He says, I was careful. That's true. Does he have to pay? Yes. It wasn't agreed. Whoever does something else with it bears all of it, even without fault. And if it had stumbled on the right road to Lonavala, with the same care? Then no. And the owner has a second right. He can say on the spot, the contract's over, give me my horse. Now let's see the same unauthorised-use rule in a bank exam case. Royal Furniture gives old furniture worth fifty lakh to a carrier, for a cool warehouse. The carrier moves it to a hot one without asking. Ten lakh damage. The carrier says, we took reasonable care. Does that save them? That doesn't help it. It's the horse in Khandala. Ten lakh. And if it had written, we've moved it, and we're insured? That doesn't help either. To inform isn't to ask. Now to the sacks. The miller has thirty of his own, and Nagaveni's fifty. Suppose he asks her, may I pour them together? She says yes. Whose is the heap? Both of theirs, by their shares. If eighty sacks bring four hundred tins of oil, how many are hers? Two hundred fifty. Now he does it without asking. But his sacks have a red stripe, you can sort them out. Whose is what, and who pays the workers who sort? Everybody keeps his own, and he pays for the sorting and for any damage. And now it's flour. Her fine flour is mixed into his coarse flour, and nobody asked her. Nobody can get that apart any more. What does he owe her? Then he has to replace all of it for her. With a yes. Without, but it can be sorted. Without a yes, and it can never be separated. What follows each time? Shares. He pays the sorting. He pays everything. A case, five marks. In Mysuru, Bhargavi gives Shankar two hundred reels of silk, to have them dyed. He's to leave them in his dyeing shop. He takes forty of them to his brother's in Nanjangud, because there's more room. There the roof leaks, and the rain comes in. One. Who's the owner of the reels while he's dyeing? Bhargavi. Two. He says, the rain wasn't my fault. Does he pay for the forty? Yes. It wasn't agreed. Three. In his own shop, ten reels are eaten by mice, although he's set traps and locked up. Does he have to pay? No. Four. He's mixed twenty reels with his own, and nobody can tell them apart. She wasn't asked. What does he owe her? He pays for all twenty. Five. The dye that she gave him was poisonous. She knew it, and said nothing. He falls ill. Who's liable? She's liable. Six short ones. One. Which section's bailment? A hundred forty-eight. Two. Can land be bailed? No. Three. Who has to disclose the faults? The bailor. Four. How much care? That of an ordinary sensible person. Five. Bank and customer with a locker? Lessor and lessee. Six. Mixed with a yes, whose is it? Both, by their shares. Nagaveni turns back and paints a red stripe on each of her sacks. The miller grins. Tell me now: who owns, who holds, how much care, what about the horse, and the three kinds of mixing? The one who gave it owns it, the other holds it. The care of a sensible person. Whoever goes another way pays. And a yes means shares, without one he pays. What's lying at your place that isn't yours? A book, an umbrella? You're a bailee. How well are you looking after it? On Friday she goes to fetch the oil. The door's locked, the miller's at a feast. Through the window she sees her tins. And on the door there's a note, chalked on: pressing charge eleven thousand, no money, no oil."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

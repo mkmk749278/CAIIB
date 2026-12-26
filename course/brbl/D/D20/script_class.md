@@ -63,7 +63,7 @@ N014 · And the brother's firm, Pinto Brothers? Think. Is a firm a person?
 N015 · No. So it can't be one. The two brothers can, each in his own name.
 > 3 C: "✗ a FIRM is no legal person · partners in their OWN names ✓"
 
-N016 · There's one exception, you know it already. Which one?
+N016 · There's one exception, you know it already, the company that works for a good cause and not for profit. Which section is it from?
 > 3 C: "exception: a FIRM may join ?" · H: 4 s
 
 N017 · A section eight company.
@@ -96,19 +96,19 @@ N025 · Now a question that came again and again. X is eighteen. Y's sixteen. Z 
 N026 · Only X.
 > 3 C: "only X"
 
-N027 · And somebody who was a member already, and becomes insolvent only now? He stays in the register till he's taken out. But the gain belongs to the official who looks after his property.
+N027 · And somebody who was a member already, and becomes insolvent only now? He stays in the register till he's taken out. But any dividend or financial benefit belongs to the Official Receiver who manages his property.
 > 3 C: "already a member, becomes INSOLVENT → stays on the register until removed · benefit to the OFFICIAL ASSIGNEE"
 
 
 ## A piece of paper for it
 
-N028 · Mr. Pinto's got his shares. When does he get his certificate? There are three periods, and they like to mix them up.
+N028 · Now suppose Mr. Pinto has got his shares. When must the company give him his share certificate? There are three timelines here, and the exam likes to mix them up.
 > 4 C: "CERTIFICATES: 3 periods"
 
 N029 · For the founders, and for new shares, two months.
 > 4 C: "FOUNDERS: 2 MONTHS from incorporation · NEW shares: 2 MONTHS from allotment"
 
-N030 · Somebody's bought his shares from another one. One month. And for debentures it takes longest. Three months, or six?
+N030 · If someone buys shares from an existing member — a transfer — it is one month. And for debentures it takes longest. Three months, or six?
 > 4 C: "bought from another ( TRANSFER ): 1 MONTH · DEBENTURES: ? months" · H: 4 s
 
 N031 · Six months.
@@ -124,7 +124,7 @@ N033 · Two, one, six.
 ## Sold, or inherited
 
 N034 · How do you get out? The usual way is, you sell. For this there's a form. Both sides sign it, it's stamped, and then it has to be with the company within sixty days. Signed on the first of April, handed in on the tenth of June. In time?
-> 5 C: "SELL: transfer form, stamped, signed → to the company within 60 DAYS · 1 April → 10 June: in time?" · H: 5 s
+> 5 C: "SELL: transfer form, stamped, signed → to the company within 60 DAYS · 1 April → 10 June: in time?" · H: 8 s
 
 N035 · No. That's seventy days.
 > 5 C: "✗ 70 days"
@@ -171,7 +171,7 @@ N048 · And there are other ways out. He doesn't pay his calls, and the company 
 
 ## No, says the company
 
-N049 · Mr. Pinto's sold to a man whom Raghu can't stand. A private company may say no. But it has to say it within thirty days, and with reasons. Raghu writes on the tenth day, only one word, no. Is that enough?
+N049 · Now what if the company refuses to register a share transfer? Suppose Mr. Pinto sells to a man whom Raghu can't stand. A private company may say no. But it has to say it within thirty days, and with reasons. Raghu writes on the tenth day, only one word, no. Is that enough?
 > 6 C: "PRIVATE company REFUSES a transfer → notice within 30 DAYS, with REASONS · only "no" → enough?" · H: 4 s
 
 N050 · No. The reasons are missing.
@@ -195,7 +195,7 @@ N055 · No. Its shares go freely from hand to hand.
 
 ## The book that's closed
 
-N056 · All the members stand in one book. The register. For each kind of shares by itself.
+N056 · Now let's look at the book that records every member: the register of members, kept separately for each class of shares.
 > 7 C: "REGISTER OF MEMBERS ( section 88 ): each CLASS of shares separately · debentures too"
 
 N057 · Its entries are proof, until somebody shows the opposite. In Latin, prima facie, at first sight. So may somebody still show that an entry's wrong?
