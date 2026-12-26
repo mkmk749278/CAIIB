@@ -1,6 +1,6 @@
 # B21 · "Money That Follows the Rain" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B21 (farm loans: who, how long, security, interest)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B16.1, B16.2 (agricultural finance, crop loans, term loans, interest subvention).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagappa (onions), Huligemma (works on other people's fields). Case: Aran Commercial Bank, Darwha: Sachin, Mrs Raut, Gajanan, a grain trader.
@@ -122,7 +122,7 @@ N026 · And the bank gets one and a half per cent from the Government, because i
 
 > 1 C: "Bank receives 1.5 % interest subvention (some books: 2 %)"
 
-N027 · And now the best part. If he pays back in time, within the year, three per cent are forgiven. It is called the prompt repayment incentive.
+N027 · And now the best part. If he pays back on time, within the year, three per cent is waived. It is called the prompt repayment incentive.
 
 > 1 C: "PROMPT REPAYMENT INCENTIVE: 3 % for repayment in time"
 
@@ -134,7 +134,7 @@ N029 · Four per cent.
 
 > 1 C: "Effective rate 4 %"
 
-N030 · It works only through the farmer's card, and only with his Aadhaar.
+N030 · It works only through the Kisan Credit Card, the farmer's card, and only with his Aadhaar.
 
 > 1 C: "Through the KISAN CREDIT CARD · AADHAAR authentication compulsory"
 
@@ -190,7 +190,7 @@ N042 · No. An oral lessee can have one.
 
 > 1 C: "Eligible"
 
-N043 · Gajanan borrows three lakh on his farmer's card and pays it back after eleven months. How much interest does it cost him for a full year at the final rate?
+N043 · Gajanan borrows three lakh on his farmer's card and pays it back on time, within the year. How much interest does it cost him for a full year at the final rate?
 
 > 1 C: "Q2. Rs 3 lakh, repaid in time → rate? interest for a year?" · H: 9 s
 
@@ -258,7 +258,7 @@ N058 · Two lakh.
 
 ## From memory
 
-N059 · We wash our feet at the pump, and three things. One. Who can get a farm loan without owning land? Three kinds.
+N059 · As we wash our feet at the pump, let us quickly check three things from memory. One. Who can get a farm loan without owning land? Three kinds.
 
 > 1 C: "Memory 1: three without land?" · H: 9 s
 

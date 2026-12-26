@@ -1,6 +1,6 @@
 # B23 · "Eleven Blue Drums" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B23 (micro, small and medium: limits, how to measure, Udyam)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B18.1 to B18.4 (MSMED Act, definition, classification, Udyam registration).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagaveni (pickles), Hanumanthappa (steel cupboards). Case: Dudhana Commercial Bank, Umarkhed: Sanjay, Mrs Rathod, Faizal, Kamble Pumps.
@@ -14,7 +14,7 @@ N001 · It smells of mustard oil and green mangoes here, and you should not lean
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · She is the pickle seller from Lalitamma's group. She has two helpers now and a machine that closes the jars. You were asked whether she is still a poor household, or already an enterprise.
+N002 · She started out selling pickles in a women's group. She has two helpers now and a machine that closes the jars. You were asked whether she is still a poor household, or already an enterprise.
 
 > 1 C: "Homework: when is a business micro, small, medium?"
 
@@ -114,7 +114,7 @@ N024 · Our clerk Thimmaiah has found a problem. My cousin has few machines, but
 
 > 1 C: "One figure small, the other large?"
 
-N025 · The higher one. It is enough to cross one of the two lines, and you move up.
+N025 · The higher one. Crossing even one of the two limits moves you up.
 
 > 1 C: "Cross ONE limit → the HIGHER category"
 
@@ -136,7 +136,7 @@ N029 · Hanumanthappa owns the land under his workshop. It is worth more than al
 
 > 1 C: "NOT counted: LAND, BUILDING, FURNITURE"
 
-N030 · And what he spends to keep the smoke clean, or his workers safe, is left out too. Nobody should look bigger because he is careful.
+N030 · And what he spends on pollution-control equipment or worker safety is left out too. Nobody should look bigger because he is careful.
 
 > 1 C: "NOT counted: pollution control, research, industrial safety devices"
 
@@ -314,7 +314,7 @@ N071 · Three.
 
 ## From memory
 
-N072 · The lid is on the last drum, so three things. One. The three limits for machines?
+N072 · The lid is on the last drum, so let us quickly revise three things. One. The three limits for machines?
 
 > 1 C: "Memory 1: investment limits?" · H: 9 s
 
@@ -322,7 +322,7 @@ N073 · Two and a half, twenty-five, one hundred and twenty-five crore. Second. 
 
 > 1 C: "Memory 2: turnover?" · H: 5 s
 
-N074 · Times four. And the last one. What is deducted from the sales before we measure?
+N074 · Multiply by four. And the last one: what is deducted from the sales before we measure?
 
 > 1 C: "Memory 3: taken out of turnover?" · H: 5 s
 
