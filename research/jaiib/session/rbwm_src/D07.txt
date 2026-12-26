@@ -31,7 +31,7 @@ A shopkeeper in the new regime has an income of eleven lakh. How much tax does h
 Nothing. The slabs give fifty thousand, and the rebate cancels it. || 20,000 + 30,000 = 50,000 − rebate = NIL
 But the rebate does not cancel the tax on gains from shares, or on lottery prizes. || Rebate NOT for special-rate income (shares, lottery)
 And what if the income is ten thousand rupees above twelve lakh? Then marginal relief helps. The tax cannot be more than the income above twelve lakh, so at most ten thousand. || Just above 12 lakh: MARGINAL RELIEF: tax ≤ income above 12 lakh
-Somebody has an income of twelve lakh thirty thousand. How much tax does he pay at most, before the small extra charge called cess, which we meet a little later? || Rs 12.30 lakh → tax at most (before cess)? || 8
+Somebody has an income of twelve lakh thirty thousand. Leaving aside cess for a moment, how much tax does he pay at most? || Rs 12.30 lakh → tax at most (before cess)? || 8
 Thirty thousand. || Rs 30,000
 ## The old staircase
 The old regime has only four slabs, and the rates rise quickly. || OLD REGIME: 4 steps
@@ -51,7 +51,7 @@ How much tax is that for the fourth slab, and how much for all of them together?
 Thirty-three thousand seven hundred and fifty for the fourth slab. Together ninety-three thousand seven hundred and fifty. || 33,750 · total Rs 93,750
 On this tax she also pays the health and education cess, four per cent. || + 4 % CESS (health and education) on the tax
 That makes ninety-seven thousand five hundred. || Rs 97,500
-Now the old regime. She subtracts fifty thousand, one and a half lakh, and two lakh. Eleven lakh remain. || OLD: 15 − 0.5 − 1.5 − 2 = 11 lakh
+Now the old regime. She subtracts the fifty thousand standard deduction, one and a half lakh of savings, and two lakh of home loan interest. Eleven lakh remain. || OLD: 15 − 0.5 − 1.5 − 2 = 11 lakh
 The two and a half lakh at five per cent give twelve and a half thousand. The five lakh at twenty per cent give one lakh. And the last one lakh, at thirty per cent, gives thirty thousand. That is one lakh forty-two thousand five hundred. || 12,500 + 1,00,000 + 30,000 = 1,42,500
 With the cess, it is one lakh forty-eight thousand two hundred. || + 4 % = Rs 1,48,200
 Ninety-seven thousand five hundred in the new regime, or one lakh forty-eight thousand two hundred in the old one. Which regime should she choose? || New 97,500 · old 1,48,200 → which? || 6
@@ -59,7 +59,7 @@ The new one. She saves more than fifty thousand rupees. || New: Rs 50,700 less
 So here is the rule. With few deductions, take the new regime. Only when you have large deductions should you compare it with the old regime. || Few deductions → NEW · very many → compare the OLD
 ## The very rich, and companies
 People with a very high income also pay a surcharge. That is an extra charge on the tax. || SURCHARGE: extra on the tax of high incomes
-Above five crore rupees it is twenty-five per cent in the new regime, and thirty-seven in the old one. || Above Rs 5 CRORE: NEW 25 % (was 37) · OLD 37 %
+Above five crore rupees, the top surcharge rate is twenty-five per cent in the new regime, and thirty-seven per cent in the old one. || Above Rs 5 CRORE: NEW 25 % (was 37) · OLD 37 %
 Now step away from individuals for a moment: what about companies? They have no slabs, and they pay one flat rate on their profit, called corporate tax. || COMPANIES: flat rate = CORPORATE TAX
 It is twenty-two per cent, if the company gives up all special deductions. || 22 %: concessional regime
 Otherwise it is twenty-five per cent up to a turnover of four hundred crore, and thirty per cent above that. || 25 %: turnover up to Rs 400 CRORE · else 30 %
@@ -75,7 +75,7 @@ A dealer has a business income of sixteen lakh. How much tax is that, before the
 One lakh twenty thousand. Twenty, forty and sixty thousand from the three slabs. || 20,000 + 40,000 + 60,000
 And how much is it with the four per cent cess? || Q3. + 4 % → ? || 8
 One lakh twenty-four thousand eight hundred. || Rs 1,24,800
-And Mr Pereira, the manager, says, at eighty you get a larger free slab in the new regime too. Is that right? || Q4. New regime: more free at 80? || 5
+Finally, the branch manager, Mr Pereira, says that at eighty you get a larger free slab in the new regime too. Is that right? || Q4. New regime: more free at 80? || 5
 No. The new regime is the same for all ages. || No: Rs 4 lakh for all
 ## Five questions, the way they come in the paper
 Five questions from past papers now. One. In the new regime, how large is the first slab, on which you pay nothing? || 1. New regime: first step free up to? || 5

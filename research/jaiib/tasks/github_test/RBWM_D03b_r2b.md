@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 D03b narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Four hundred-rupee notes, two five-hundreds, and the rest in tens. Shalini has counted her two thousand twice on the desk in Bhadra Bank. Is this not ridiculous, she asks, next to my mother's one crore? Good morning. We think, not in the least.
+Two notes of five hundred, four of one hundred, and the rest in tens. Shalini has counted her two thousand twice on the desk in Bhadra Bank. Is this not ridiculous, she asks, next to my mother's one crore? Good morning. We think, not in the least.
 
 In our last class I asked you at the end, are two thousand rupees a month enough to invest?
 
@@ -90,7 +90,7 @@ A debt fund buys bonds, and it is calmer.
 
 A hybrid fund buys both. It suits somebody who wants a regular income and some growth. If most of its money is in bonds, it is called a conservative hybrid fund.
 
-A money market fund buys very short-term papers, like Treasury Bills. It is for money that you need back in a few weeks or months.
+A money market fund buys very short-term debt instruments, like Treasury Bills. It is for money that you need back in a few weeks or months.
 
 A sector fund buys only one industry, for example only medicine companies. That is risky.
 
@@ -102,7 +102,7 @@ A company has twenty lakh that it does not need for two months. Which fund suits
 
 A money market fund.
 
-A retired teacher wants safety, and a regular income. What suits her? (pause 6 seconds)
+A retired teacher wants mainly safety, a regular income, and just a little growth. What suits her? (pause 6 seconds)
 
 A conservative hybrid fund. Mostly bonds for the safety, and a few shares for the growth.
 
@@ -124,7 +124,7 @@ In January one unit costs ten rupees, in February it costs twenty. She invests t
 
 Three hundred. Two hundred from January, and a hundred from February.
 
-She paid four thousand rupees for three hundred units. So her average price comes down to thirteen rupees thirty-three, and not fifteen, which is the simple average of ten and twenty.
+She paid four thousand rupees for three hundred units. So her average price comes down to thirteen rupees thirty-three paise, and not fifteen, which is the simple average of ten and twenty.
 
 Her mother needs the opposite, a fixed amount out of the fund every month. This is a systematic withdrawal plan, S-W-P.
 
@@ -132,7 +132,7 @@ What does a fund cost? There was once a fee for entering, the entry load. It has
 
 If you leave early, there may still be an exit load.
 
-And every year the fund takes a small percentage for its work, called the total expense ratio. You never see it on a separate bill, so you should check it before you invest.
+And every year the fund deducts a small percentage for managing your money, called the total expense ratio. You never see it on a separate bill, so you should check it before you invest.
 
 If the fund pays a dividend, you pay tax on it at your own income tax rate.
 
@@ -144,7 +144,7 @@ A clerk promises a customer, the bank guarantees this fund. May he say that? (pa
 
 No. The bank is only an agent, and nobody guarantees the fund.
 
-Vanajakshi asks, and what about property? I would like to own a piece of an office tower. That is possible too.
+Shalini's mother, Vanajakshi, has listened so far. Now she asks, and what about property? I would like to own a piece of an office tower. That is possible too.
 
 There is the real estate investment trust, R-E-I-T, called a reet. It owns buildings, rents them out, and shares the rent with its investors.
 
@@ -210,4 +210,4 @@ Shalini has filled in the form, for the fifth of each month. Then she takes back
 
 If your money grows by eight per cent a year, asks Mr Hegde, in how many years will it double? You can do that in your head.
 
-The balloon has been bought from the man with the parrot.
+The balloon is red, and it is tied to the chair where Shalini sat.

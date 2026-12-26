@@ -9,12 +9,12 @@
 ## Opening
 Vanajakshi has kept every receipt since nineteen eighty-eight, with a clip for each year. She lays the last bundle on the table in Bhadra Bank, and Mr Srinivas takes off his glasses, out of respect. Good morning. If you find a clip on the floor, it belongs to her. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
 What can you deduct in the old regime, and is there a list? That was the question at the end of our last class. || Homework: what may one take off in the old regime?
-There is a list. And each deduction has two section numbers, one from the old Act and one from the new Act. || Yes: each with an OLD and a NEW section number
+There is a clear list, and each deduction carries two section numbers, one from the old Income Tax Act and one from the new Act. || Yes: each with an OLD and a NEW section number
 But all of it is only for the old tax regime. Please do not forget this for a moment. || ALL of this: OLD REGIME only
 ## The famous one
 The most famous one is section eighty C. In the new Act it is section one hundred and twenty-three. || OLD 80C → NEW SECTION 123
 You can deduct up to one and a half lakh a year, for everything in this section together. || Up to Rs 1.5 LAKH a year, ALL TOGETHER
-What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme. || PROVIDENT FUND (EPF, PPF) · LIFE INSURANCE · ELSS
+What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme, that is, tax-saving mutual funds. || PROVIDENT FUND (EPF, PPF) · LIFE INSURANCE · ELSS
 The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan. || 5-year tax-saving DEPOSIT · SUKANYA · ULIP
 Tuition fees for two children. And the principal of a home loan, the part of the instalment that repays the loan itself. || TUITION fees, 2 children · home loan PRINCIPAL
 What does not belong here? The interest on the home loan, and health insurance. They have sections of their own. || NOT here: home loan INTEREST · HEALTH insurance
@@ -60,9 +60,9 @@ Nothing. Below sixty, only the interest from a savings account counts. || Nil: o
 ## When somebody dies
 Then Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on the house? || Tax and the will
 When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. Nothing was sold. || Property passing by WILL or GIFT: NO capital gains tax then
-Only if Shalini sells it later, the gain is taxed. And then the years of her mother are counted as well. || On later sale: the previous owner's YEARS are added
+Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well. || On later sale: the previous owner's YEARS are added
 And a father who worries about a disabled son can create a trust in his will, only for him. || TRUST made by WILL, only for a DEPENDENT relative
-The income of such a trust is taxed at the normal slab rates, and not at the maximum rate. This has been asked. || → taxed at NORMAL SLAB rates, not the maximum rate (asked)
+The income of such a trust is taxed at the normal slab rates, and not at the maximum rate. Past exam papers have tested this exact point. || → taxed at NORMAL SLAB rates, not the maximum rate (asked)
 A will works only after death, and can be changed until then. A trust can also begin during a person's life. || WILL: after death, can be changed · TRUST: can start in life
 Shalini inherits the house in March. Does she pay capital gains tax in that month? || Inherits a house in March → capital gains tax now? || 5
 No. Only when she sells it. || No
@@ -74,7 +74,7 @@ Is the interest on his home loan also deducted under eighty C? || Q2. Home loan 
 No. Only the principal is. || No
 A widow of seventy has sixty-two thousand of interest from deposits. How much can she deduct? || Q3. Aged 70: deposit interest Rs 62,000 → ? || 7
 Fifty thousand. || Rs 50,000
-And Mr Dsouza, the manager, says, she can deduct that in the new regime as well. Is that right? || Q4. Same deduction in the new regime? || 5
+Finally, the branch manager, Mr Dsouza, says she can claim that deduction in the new regime as well. Is that right? || Q4. Same deduction in the new regime? || 5
 No. Only in the old regime. || No
 ## Five questions, the way they come in the paper
 Let us take five questions of the kind that comes in the paper. One. What is the limit of section eighty C? || 1. 80C limit? || 5

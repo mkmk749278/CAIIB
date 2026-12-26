@@ -1,6 +1,6 @@
 # C03d · "Micro, Small, Medium: the Limits, the Collateral Rule and the Late Buyer" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1 (23 Dec 2026) · written by Claude for the past-question gap (no ABM class taught it) · not locked: listening and the zero-miss check still to come
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1 (23 Dec 2026) · written by Claude for the past-question gap (no ABM class taught it) · not locked: listening and the zero-miss check still to come · second listen before recording, 27 Dec 2026, r7: 8.5 / 8 / 9.5 / 9, mended
 - Syllabus: C1.7 (MSME lending). Facts: RBI Master Direction – Lending to MSME Sector (id 11060, updated 9 Feb 2026), paras 2.1–2.4, 3.2, 4.1, 4.2, 4.4, 4.6, 5.6; S.O. 1364(E) of 21 Mar 2025 (limits), S.O. 2119(E) of 26 Jun 2020 (exports left out, land and building left out); MSMED Act 2006 ss. 2(b), 15, 16, 18; CGTMSE: cover ceiling ₹10 crore from 1 Apr 2025 (Circular 250/2024-25; trust site refuses our fetch, seen through search: re-check at the freeze).
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Savitri Commercial Bank, Mahad: Revati, Prajwal.
@@ -56,7 +56,7 @@ N011 · Old books have old rulers. One and five, ten and fifty, fifty and two hu
 
 > 1 C: "Old (till 31 March 2025): 1 / 5 · 10 / 50 · 50 / 250 crore ✗"
 
-N012 · Now measure Sarang Pumps. Its machines are far below twenty-five crore. In fact they would nearly fit into micro, she thinks. But it sells for twenty crore a year.
+N012 · Now measure Sarang Pumps. Its machines are far below twenty-five crore. In fact they would nearly fit into micro, she thinks. But it sells for twenty crore a year—so which class does Sarang Pumps fall into?
 
 > 1 C: "Sarang Pumps: turnover ₹20 crore → ?" · H: 5 s
 
@@ -172,7 +172,7 @@ N032 · And she should not have to run to two counters, one for the machine and 
 
 > 1 C: "Composite loan (term loan + working capital): up to ₹1 crore"
 
-N032a · Some notes say one crore for MSMEs and twenty-five crore for companies. The one crore is RBI's. In RBI's MSME rules there is no composite loan of twenty five crore, because twenty five crore is actually the limit for the stressed MSME revival framework we are about to meet.
+N032a · Some notes say one crore for MSMEs and twenty-five crore for companies. The one-crore composite loan ceiling is the actual RBI rule. In RBI's MSME rules there is no composite loan of twenty five crore, because twenty five crore is actually the limit for the stressed MSME revival framework we are about to meet.
 
 > 1 C: "Composite loan: ₹1 crore (MSME, RBI) · ₹25 crore = the revival framework, not a composite loan"
 
@@ -184,7 +184,7 @@ N032c · And some small firms don't need a loan at all. They need a partner who 
 
 > 1 C: "Self-Reliant India Fund = Fund of Funds for MSMEs · ₹10,000 crore Government + ₹40,000 crore private = ₹50,000 crore equity"
 
-N033 · Beyond individual borrowers, RBI also sets three yearly targets for every bank on micro and small units: total loans to micro and small units should grow by twenty per cent a year. The number of micro accounts by ten per cent. And sixty rupees out of every hundred should go to the micro units.
+N033 · Beyond individual borrowers, RBI also sets three yearly targets for every bank on micro and small units: total loans to micro and small units should grow by twenty per cent a year. The number of micro accounts by ten per cent. And sixty per cent of total micro and small lending—sixty rupees out of every hundred—should go to the micro units.
 
 > 1 C: "Goals: MSE credit +20 % a year · micro accounts +10 % · 60 % of MSE credit to micro"
 
@@ -240,7 +240,7 @@ N045 · Let us see if it holds in another town. Savitri Commercial Bank in Mahad
 
 > 1 S: Mahad branch · Revati, Prajwal · five files
 
-N046 · File one. An oil mill, machines for two crore, sales for twelve crore. Micro, says Prajwal, because two is less than two and a half.
+N046 · File one. An oil mill, machines for two crore, sales for twelve crore. Prajwal calls it micro because two is less than two and a half—is he right?
 
 > 1 C: "1. Machinery ₹2 crore · turnover ₹12 crore → micro?" · H: 6 s
 
@@ -282,7 +282,7 @@ N055 · Yes. Without a paper he had only fifteen days.
 
 ## Shobha's page
 
-N056 · Now make one page with Shobha in the middle. Above her the two rulers. On the left what the bank must do for her. On the right what the buyer must do for her. And below, the names that belong together.
+N056 · Now make one page with Shobha in the middle. Above her the two rulers. On the left what the bank must do for her. On the right what the buyer must do for her. And below her, the key names to remember together: Udyam, PMEGP with KVIC, CGTMSE, and the Facilitation Council.
 
 > 1 M: centre "MSME" · top "Micro 2.5 / 10 · Small 25 / 100 · Medium 125 / 500" · left "No collateral ₹20 lakh · 14 days up to ₹25 lakh · composite ₹1 crore" · right "Pay in 45 days, 15 without paper · 3 × Bank Rate, monthly · Council" · bottom "Udyam = proof · PMEGP = KVIC · CGTMSE = guarantee, ₹10 crore"
 

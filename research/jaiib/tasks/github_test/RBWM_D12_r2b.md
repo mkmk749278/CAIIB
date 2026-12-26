@@ -68,9 +68,9 @@ Here the lender cannot ask the court for a sale. He can only ask for foreclosure
 
 The third is the usufructuary mortgage. The lender takes the house, and keeps its rent or its harvest, until the debt is paid.
 
-The fourth is the English mortgage. The house is transferred fully to the lender, and the borrower promises to pay on a fixed date. If he pays, he gets it back.
+The fourth is the English mortgage. The house is transferred fully to the lender, and the borrower personally promises to pay on a fixed date. If he pays, he gets it back.
 
-The fifth is the mortgage by deposit of title deeds. He only hands over the deeds. It is also called the equitable mortgage, and it is ours today.
+The fifth is the mortgage by deposit of title deeds, where the borrower only hands over the deeds. It is also called the equitable mortgage, and it is the one Purushottam is creating today.
 
 And the sixth is the anomalous mortgage. It is everything that does not fit into the other five.
 
@@ -90,7 +90,7 @@ For an equitable mortgage no such deed is needed. The owner delivers his title d
 
 So three things must be present. A debt, the title deeds, and the intention.
 
-It does not need a registered mortgage deed. Only some States want a notice of it.
+It does not need a registered mortgage deed, though some States require a simple notice of the deposit to be filed.
 
 But it is not possible everywhere. The deeds must be delivered in Kolkata, Chennai or Mumbai, or in a town that the State government has notified.
 
@@ -102,13 +102,13 @@ The paper says, an equitable mortgage can be created in any village of India. Is
 
 No. Only in the three cities and in notified towns.
 
-And if the original deed is lost? It is still possible with a certified copy from the registration office, a police report, a notice in two newspapers, and an affidavit.
+What if the original deed is lost? An equitable mortgage is still possible, if the owner brings four things: a certified copy from the registration office, a police report, a notice in two newspapers, and an affidavit.
 
 Which three things must be present for an equitable mortgage? (pause 8 seconds)
 
 A debt, the title deeds, and the intention.
 
-Must the house belong to the borrower? No. A mother can take a loan on her son's house, if the son himself creates the mortgage.
+Now let us look at a few tricky situations that come up with mortgages. First, must the house belong to the borrower? No, a mother can take a loan on her son's house, if the son himself creates the mortgage.
 
 And if the owner secretly sells the house later? The mortgage stays on it, and the bank can still act against it.
 
@@ -118,7 +118,7 @@ Sometimes several banks lend together, and they agree on equal rights. This is c
 
 Then they share the money in proportion to their loans.
 
-Two banks have a pari passu charge. One has lent sixty lakh, the other forty lakh. The house is sold for fifty lakh. How much does each bank get? (pause 11 seconds)
+Two banks have a pari passu charge. One has lent sixty lakh, the other forty lakh. The house is sold for fifty lakh. How much does each bank get? (pause 13 seconds)
 
 The first gets thirty lakh, the second gets twenty.
 

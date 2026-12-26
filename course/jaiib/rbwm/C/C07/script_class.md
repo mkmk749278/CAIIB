@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · At five in the morning Gangamma is sitting at the market gate, among marigolds and jasmine. In front of her lies a school exercise book, and in it she writes, eleven kilos sold, wedding on Thursday, the man from Harihar is cheaper. Chethan of Bhadra Bank squats down beside her. Take that crate there, it is dry.
+N001 · At five in the morning Gangamma is sitting at the market gate, among marigolds and jasmine. In front of her lies a school exercise book, and in it she writes, eleven kilos sold. Wedding on Thursday. The man from Harihar is cheaper. Chethan of Bhadra Bank squats down beside her. She points to a crate and says, take that one, it is dry.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
@@ -112,7 +112,7 @@ N024 · Internal records, marketing intelligence, marketing research, decision s
 
 > 1 C: "Results · happenings · research · reckoning"
 
-N025 · The options often contain one that does not belong. An information technology system, for example, or an external record system.
+N025 · In exam questions on these four parts, the options often include one that does not belong, such as an information technology system or an external record system.
 
 > 1 C: "NOT a part: "Information Technology System", "External Record System""
 
@@ -150,7 +150,7 @@ N033 · For example, how have the buying habits of people changed? The paper has
 
 > 1 C: "Changes in CONSUMPTION patterns → marketing RESEARCH (asked)"
 
-N034 · Some companies do only such research. O-R-G, MARG and I-M-R-B are the names that past exams asked for.
+N034 · Some specialist market research agencies do only this kind of work. O-R-G, MARG and I-M-R-B are the names that past exams have asked for.
 
 > 1 C: "Research agencies: ORG · MARG · IMRB"
 
@@ -172,7 +172,7 @@ N038 · Marketing research.
 
 ## Reckoning ahead
 
-N039 · The fourth part, decision support, is used the least. It works with models, and many managers do not trust them.
+N039 · The fourth part, decision support, is used the least because it works with mathematical and computer models, and many managers do not trust them.
 
 > 1 C: "Least used part: models ("black box")"
 
@@ -214,17 +214,17 @@ N048 · And it helps with each of the seven Ps. Which product is missing? What p
 
 > 1 C: "Product gaps · rivals' price · footfall · did the campaign pay?"
 
-N049 · The paper sees it as one of three systems that support decisions in a bank. The other two are the management information system and the computer information system.
-
-> 1 C: "Decision support: MIS · MARKETING information system · COMPUTER information system"
-
-N050 · A poster for car loans hung in twelve towns, and in four of them nobody came. Which of the seven Ps does this concern?
+N049 · A poster for car loans hung in twelve towns, and in four of them nobody came. Which of the seven Ps does this concern?
 
 > 1 C: "Poster in 12 towns, nobody came in 4 → which P?" · H: 6 s
 
-N051 · Promotion.
+N050 · Promotion.
 
 > 1 C: "Promotion"
+
+N051 · The paper sees it as one of three systems that support decisions in a bank. The other two are the management information system and the computer information system.
+
+> 1 C: "Decision support: MIS · MARKETING information system · COMPUTER information system"
 
 ## Good or useless
 
@@ -240,7 +240,7 @@ N054 · And if wrong data goes in, wrong answers come out. Garbage in, garbage o
 
 > 1 C: "GARBAGE IN, garbage out"
 
-N055 · The textbook names one more, and it is asked. The system puts little emphasis on implementation and control.
+N055 · The textbook points out one more drawback that often comes up in the exam: in practice, most systems put too little emphasis on implementation and control.
 
 > 1 C: "Textbook drawback: LITTLE EMPHASIS on IMPLEMENTATION and CONTROL"
 
@@ -262,7 +262,7 @@ N059 · The managers do not use the information. Computers alone are not a syste
 
 ## Salur, Vegavathi Commercial Bank
 
-N060 · Now some practice. In Salur, Rohith of Vegavathi Commercial Bank has three papers on his desk and one comment from his manager, and he must sort out each one.
+N060 · Now some practice. In Salur, Rohith of Vegavathi Commercial Bank has three papers on his desk to classify and one comment from his manager to examine.
 
 > 1 C: "Case: Vegavathi Commercial Bank, Salur · Rohith"
 
@@ -344,7 +344,7 @@ N078 · Centralised.
 
 N079 · The jasmine is nearly gone. Before we finish, let us check three things from memory. One. What are the five jobs of the system?
 
-> 1 C: "Memory 1: five functions?" · H: 11 s
+> 1 C: "Memory 1: five functions?" · H: 14 s
 
 N080 · Collect, process, analyse, store, disseminate. Two. Which part shows results, and which part shows happenings?
 
@@ -366,6 +366,6 @@ N084 · With this our module on marketing is finished. The next one is about peo
 
 > 1 C: "Homework: more money than one needs: what comes first?"
 
-N085 · Chethan has bought a garland. For whom, asks Rahmath. For the frame on the wall.
+N085 · Chethan has bought a garland from Gangamma. Of course he wrote it down, she says, and I did too.
 
 > 1 C: "Next: wealth management"

@@ -36,7 +36,7 @@ N006 · Then the A-T-M. For the first time, you could get money when the bank wa
 
 > 1 C: "2. ATM: cash outside banking hours"
 
-N007 · Then electronic clearing, then internet banking, and then mobile banking. Now the customer had the machine himself, at home.
+N007 · Then came electronic clearing, internet banking, and mobile banking. Now the customer had the machine himself, at home and in his pocket.
 
 > 1 C: "3. ELECTRONIC CLEARING · 4. INTERNET BANKING · 5. MOBILE BANKING: the customer's own device"
 
@@ -162,7 +162,7 @@ N036 · But one thing has not changed. A bank deals in information, and it lives
 
 > 1 C: "Banking = information + TRUST"
 
-N037 · Better accuracy, lower cost, faster contact, more paper. Which one is no benefit?
+N037 · Better accuracy, lower cost, faster service, more paper. Which one is not a benefit?
 
 > 1 C: "Accuracy · lower cost · faster contact · more paper → not a benefit?" · H: 7 s
 
@@ -278,7 +278,7 @@ N063 · Many languages.
 
 ## Five questions, the way they come in the paper
 
-N064 · Let us take five questions of the kind that comes in the paper. One. Which bank has the passbook machine Swayam?
+N064 · Now let us take five questions of the kind that come in the paper. One. Which bank has the passbook machine Swayam?
 
 > 1 C: "1. SWAYAM belongs to?" · H: 5 s
 
@@ -320,7 +320,7 @@ N073 · Rangarajan's.
 
 ## From memory
 
-N074 · Venkoba puts his glass away. Before we finish, let us check three things from memory. One. Name three parts of the India stack.
+N074 · Venkoba puts his magnifying glass away. Before we finish, let us check three things from memory. One. Name three parts of the India stack.
 
 > 1 C: "Memory 1: India Stack, three parts?" · H: 9 s
 

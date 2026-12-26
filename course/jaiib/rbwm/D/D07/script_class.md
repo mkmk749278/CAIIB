@@ -102,7 +102,7 @@ N022 · And what if the income is ten thousand rupees above twelve lakh? Then ma
 
 > 1 C: "Just above 12 lakh: MARGINAL RELIEF: tax ≤ income above 12 lakh"
 
-N023 · Somebody has an income of twelve lakh thirty thousand. How much tax does he pay at most, before the small extra charge called cess, which we meet a little later?
+N023 · Somebody has an income of twelve lakh thirty thousand. Leaving aside cess for a moment, how much tax does he pay at most?
 
 > 1 C: "Rs 12.30 lakh → tax at most (before cess)?" · H: 8 s
 
@@ -178,7 +178,7 @@ N040 · That makes ninety-seven thousand five hundred.
 
 > 1 C: "Rs 97,500"
 
-N041 · Now the old regime. She subtracts fifty thousand, one and a half lakh, and two lakh. Eleven lakh remain.
+N041 · Now the old regime. She subtracts the fifty thousand standard deduction, one and a half lakh of savings, and two lakh of home loan interest. Eleven lakh remain.
 
 > 1 C: "OLD: 15 − 0.5 − 1.5 − 2 = 11 lakh"
 
@@ -208,7 +208,7 @@ N047 · People with a very high income also pay a surcharge. That is an extra ch
 
 > 1 C: "SURCHARGE: extra on the tax of high incomes"
 
-N048 · Above five crore rupees it is twenty-five per cent in the new regime, and thirty-seven in the old one.
+N048 · Above five crore rupees, the top surcharge rate is twenty-five per cent in the new regime, and thirty-seven per cent in the old one.
 
 > 1 C: "Above Rs 5 CRORE: NEW 25 % (was 37) · OLD 37 %"
 
@@ -270,7 +270,7 @@ N062 · One lakh twenty-four thousand eight hundred.
 
 > 1 C: "Rs 1,24,800"
 
-N063 · And Mr Pereira, the manager, says, at eighty you get a larger free slab in the new regime too. Is that right?
+N063 · Finally, the branch manager, Mr Pereira, says that at eighty you get a larger free slab in the new regime too. Is that right?
 
 > 1 C: "Q4. New regime: more free at 80?" · H: 5 s
 

@@ -1,6 +1,6 @@
 # B11 · "Is This Rating Fair?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1. · second listen before recording, 27 Dec 2026, r7: 7 / 8.5 / 9 / 8.5, mended, heard again
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B11 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B10b → B11 → B12.
 
@@ -104,7 +104,7 @@ N017 · Hold those six steps in one clean line: Set, Share, Measure, Compare, Ta
 
 N018 · Quick check before we open the methods drawer. Suppose a branch head sets the year's audit benchmarks in April, never shares them with a new credit officer, and then deducts twenty marks in March for missing them. Which of the six steps broke down? And which of the two broad appraisal purposes — judging or developing — is harmed when an officer is too scared of losing pay to admit a training need?
 
-> 1 C: Check 1 "1) Which step broke down? · 2) Which purpose is harmed?" · H: 7 s
+> 1 C: Check 1 "1) Which step broke down? · 2) Which purpose is harmed?" · H: 14 s
 
 N019 · Step two — communicating performance expectations — broke down because an employee cannot hit standards they were never told. And the developing purpose is harmed whenever fear of pay cuts stops an officer from speaking openly about skill gaps.
 
@@ -180,7 +180,7 @@ N036 · How many forms is that? It matters, because past candidates were asked e
 
 > 1 B: exam alert "Past no-option question: How many traditional appraisal methods?"
 
-N037 · Books count differently. One university syllabus lists seven traditional methods, and another splits Grading and Man-to-Man comparison out to count nine. Including Forced Choice, we just met nine names, and the Indian banking course text merges Essay and Confidential Report into one, which brings the total to eight past focused single boss methods.
+N037 · Books count differently, some seven, some nine. The Indian banking course text counts eight, because it takes the Essay and the Confidential Report as one method.
 
 > 1 N: "Textbooks vary (IGNOU: 7 · some texts: 9 · CAIIB course text: 8) — Ranking · Paired Comparison · Grading / Forced Distribution · Forced Choice · Checklist · Graphic Rating Scale · Critical Incident · Essay / Confidential Report" [F1] [F2]
 
@@ -262,7 +262,7 @@ N056 · Notice what seven-twenty is not: it does not simply double the number of
 
 > 1 C: trap card "720° ≠ double raters once · 720° = 2 rounds (targets first, follow-up guidance second)" [F8] [F9]
 
-N057 · Head Office HR then names three special tools. The bank does not use them for every branch rating, but Suhas should know their names. First, Psychological Appraisal focuses on future potential rather than past output, taking employee motivation, emotional stability, and analytical ability into account through in-depth interviews and psychological tests.
+N057 · Head Office HR then names three more modern tools. The bank does not use them for every branch rating, but Suhas should know their names. First, Psychological Appraisal focuses on future potential rather than past output, taking employee motivation, emotional stability, and analytical ability into account through in-depth interviews and psychological tests.
 
 > 1 N: "Psychological Appraisal: assesses future potential & employee motivation (interviews + tests)" [F8]
 
@@ -276,9 +276,9 @@ N059 · And third, Assessment Centres — multi-assessor job simulations for lea
 
 N060 · Two-part check on modern methods. First: who provides feedback in a Three-Sixty-Degree Appraisal besides the immediate boss? Second: who introduced Management by Objectives in nineteen fifty-four?
 
-> 1 C: Check 3 "1) Who rates in 360° besides the boss? · 2) Who introduced MBO (1954) & what makes it different?" · H: 8 s
+> 1 C: Check 3 "1) Who rates in 360° besides the boss? · 2) Who introduced MBO (1954) & what makes it different?" · H: 15 s
 
-N061 · First, Three-Sixty-Degree Appraisal collects feedback from all around the officer. Besides the boss there are the peers and the subordinates, the officer himself, and often customers too. Second, it was Peter Drucker who introduced Management by Objectives in nineteen fifty-four. Its defining feature is that boss and officer set the goals together. Self-control and regular coaching reviews go with it.
+N061 · First, Three-Sixty-Degree Appraisal collects feedback from all around the officer. Besides the boss, feedback comes from peers, subordinates, the officer themselves, and often customers too. Second, it was Peter Drucker who introduced Management by Objectives in nineteen fifty-four. Its defining feature is that boss and officer set the goals together. Self-control and regular coaching reviews go with it.
 
 > 1 N: "Answers: 1) Peers, subordinates, self (+ customers) · 2) Peter Drucker (1954); joint goal setting & periodic review" [F1] [F2] [F6]
 
@@ -320,7 +320,7 @@ N070 · Thursday morning: Suhas compares notes with two neighbouring branch head
 
 > 1 S: Thursday card — split: Boss A marks everyone 90+ · Boss B marks everyone <70
 
-N071 · Consistently overstating performance to avoid friction is Leniency Error — also called positive leniency. Consistently marking everyone too harshly is Strictness Error — also called negative leniency. Both destroy fairness across branches when ratings feed into bank-wide promotions.
+N071 · Together, these form our fifth error pair: consistently overstating performance to avoid friction is Leniency Error — also called positive leniency — while consistently marking everyone too harshly is Strictness Error — also called negative leniency. Both destroy fairness across branches when ratings feed into bank-wide promotions.
 
 > 1 M: Lens 5 "Leniency (too high) / Strictness (too low) Error" [F2] [F7]
 
@@ -366,7 +366,7 @@ N081 · First, he picks a quiet, familiar setting and opens with a non-directive
 
 > 1 N: "1. Familiar private setting · 2. Employee-led opening (non-directive: 'Tell me how you think you are doing')" [F2]
 
-N082 · Second, he stays descriptive rather than evaluative — citing specific observed behaviours and dated work data instead of personality labels. He shares both positives and gaps honestly, never compares Nirmala with Mihir or any other peer, and keeps this developmental talk separate from arguments about salary or punishment.
+N082 · Second, he describes the work instead of judging the person — staying descriptive rather than evaluative by citing specific observed behaviours and dated work data instead of personality labels. He shares both positives and gaps honestly, never compares Nirmala with Mihir or any other peer, and keeps this developmental talk separate from arguments about salary or punishment.
 
 > 1 N: "3. Data & behaviour (not personality) · 4. Positives + gaps · 5. No peer comparisons · 6. Separate from pay/punishment" [F2]
 
@@ -472,7 +472,7 @@ N106 · Immediate corrective action — putting out today's fire. Basic correcti
 
 N107 · Question five: who pioneered the Critical Incident technique in nineteen fifty-four, and what is the main drawback that makes busy branch managers reluctant to use it alone?
 
-> 1 C: "Round Q5: Who pioneered Critical Incident (1954) + its main practical drawback?" · H: 7 s
+> 1 C: "Round Q5: Who pioneered Critical Incident (1954) + its main practical drawback?" · H: 12 s
 
 N108 · John Flanagan pioneered the Critical Incident technique in nineteen fifty-four. Its main drawback is that keeping regular written logs of incidents is time-consuming for busy managers, and anecdotes cannot easily be quantified to rank employees.
 

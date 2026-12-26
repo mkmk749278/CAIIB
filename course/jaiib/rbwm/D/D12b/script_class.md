@@ -36,7 +36,7 @@ N006 · What is recorded there? All mortgages, also the equitable ones.
 
 > 1 C: "ALL MORTGAGES, equitable too"
 
-N007 · Also hypothecated machines and stock, bills that were sold to a factor, and flats that are still under construction.
+N007 · Hypothecated machines and stock are recorded too, and unpaid bills that were sold to a factor, a company that buys bills, and flats that are still under construction.
 
 > 1 C: "HYPOTHECATION · FACTORED bills · INTANGIBLES · flats UNDER CONSTRUCTION"
 
@@ -44,7 +44,7 @@ N008 · And what is the purpose? Nobody should get several loans on the same pro
 
 > 1 C: "Purpose: prevents several loans on ONE property"
 
-N009 · A bank that has not registered its security there cannot use SARFAESI.
+N009 · A bank that has not registered its security there cannot use SARFAESI to take over and sell the property without going to court.
 
 > 1 C: "Not registered → no SARFAESI action"
 
@@ -110,7 +110,7 @@ N024 · Until the tenth of May.
 
 > 1 C: "10 May"
 
-N025 · And if a company mortgages its own property? Then the charge must also be registered with the Registrar of Companies, within thirty days.
+N025 · And there is a third place to register if the borrower is a company: if a company mortgages its own property, the bank's claim, called a charge, must also be registered with the Registrar of Companies, within thirty days.
 
 > 1 C: "COMPANY's own property: also REGISTRAR OF COMPANIES, within 30 DAYS (Section 77)"
 
@@ -128,7 +128,7 @@ N028 · No. The plot does not belong to the company.
 
 ## How thieves do it
 
-N029 · Both registers help the bank against fraud. And the gentleman in the suit has become a little pale. How did he do it?
+N029 · All these registers help the bank against fraud. And the gentleman in the suit has become a little pale. How did he do it?
 
 > 1 C: "Home loan FRAUD"
 
@@ -172,7 +172,7 @@ N039 · And if it was a fraud, the bank must report it to RBI within fourteen da
 
 > 1 C: "Fraud → report to RBI within 14 DAYS, ANY amount"
 
-N040 · A buyer is protected too. Once the builder has signed an agreement to sell a flat, he may not mortgage this flat any more.
+N040 · And the law protects the home buyer from fraud too. Once the builder has signed an agreement to sell a flat, he may not mortgage this flat any more.
 
 > 1 C: "RERA: after an agreement for sale the builder may NOT mortgage that flat"
 
@@ -194,7 +194,7 @@ N044 · At each stage, an architect of the bank checks whether the building foll
 
 > 1 C: "Bank's ARCHITECT certifies each stage"
 
-N045 · And after that, the borrower gets a statement every three months. It shows the interest, the principal, and the instalments that are left.
+N045 · Once the loan is running, the borrower gets a statement every three months. It shows the interest, the principal, and the instalments that are left.
 
 > 1 C: "STATEMENT every QUARTER: principal, interest, instalments left, rate"
 
@@ -222,7 +222,7 @@ N050 · If it has lost the deeds, it must get certified copies, and pay for them
 
 N051 · A man paid his last instalment on the first of March. He gets his deeds only on the tenth of April. How much must the bank pay him?
 
-> 1 C: "Repaid 1 March, deeds on 10 April → bank owes?" · H: 12 s
+> 1 C: "Repaid 1 March, deeds on 10 April → bank owes?" · H: 15 s
 
 N052 · Fifty thousand rupees. The thirty days ended on the thirty-first of March, so the bank was ten days late.
 

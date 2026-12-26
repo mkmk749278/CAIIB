@@ -24,7 +24,7 @@ Automated. A fixed rule. || Automation
 ## Boxes in boxes
 Inside this large box there are smaller ones. || AI is the large box
 In it lies machine learning. That is the part which learns from data. || MACHINE LEARNING: a PART of AI, learns from data
-In it lies deep learning, with many layers, a little like nerves. || DEEP LEARNING: a part of machine learning, many layers
+Inside that sits deep learning, built with many layers, a little like nerves in the brain. || DEEP LEARNING: a part of machine learning, many layers
 And in it the newest. It makes something that was not there before. A text, a picture, a film. Generative. || GENERATIVE AI: a part of deep learning, creates NEW text, images, video
 So is every artificial intelligence machine learning? No. The large box holds other things too. || All machine learning is AI · NOT all AI is machine learning
 Two more names, for what it does. If it understands language, it is natural language processing. If it sees, computer vision. || NATURAL LANGUAGE PROCESSING: speech, text · COMPUTER VISION: pictures
@@ -35,7 +35,7 @@ Generative. || Generative AI
 Artificial intelligence had a tough early history. In the fifties there were big hopes, and in the eighties came rule-heavy programs called expert systems. || 1950s: theory · 1980s: EXPERT SYSTEMS, rules
 In between, twice, the money dried up, since it could do less than had been promised. These times are called winters. || "AI WINTERS": money and hope dried up
 Then came more data and faster machines. Since the twenty tens it learns well, and since the twenty twenties it speaks. || 2010s: DEEP LEARNING · 2020s: GENERATIVE AI
-What does one call the years in which nobody would pay for it? || Years without money and hope → ? || 5
+What do we call the years when funding dried up and nobody would pay for it? || Years without money and hope → ? || 5
 Winters. || AI winters
 ## In the bank
 Now to the bank. Whoever writes to State Bank of India at night is answered by SIA. || SBI: SIA (SBI Intelligent Assistant)
@@ -59,7 +59,7 @@ RBI surveyed six hundred and twelve institutions to see how far they had got, an
 But of generative A-I, two thirds of the larger ones were already trying something. || 76 institutions: 67 % explore generative AI
 And RBI had a committee write down how one should do it. Its name is FREE-AI. || RBI's FREE-AI committee (report of August 2025)
 Seven principles, six pillars, twenty-six recommendations. The report calls the principles Sutras. || 7 SUTRAS · 6 PILLARS · 26 RECOMMENDATIONS
-Two key rules from the report for you. The bank must keep a list of all its learning machines and review it every half year. || AI INVENTORY: updated at least HALF-YEARLY
+Two key rules from the report for you. The bank must keep a list of all its A-I systems and review it every half year. || AI INVENTORY: updated at least HALF-YEARLY
 And the customer must be told that he is speaking to a machine. And he may ask for a human. || Customer must KNOW it is AI · may switch to a HUMAN
 In a chat, a customer asks, are you a person? What must the machine say? || "Are you a person?" → ? || 5
 That it is a machine. || It is AI, and offer a human
@@ -94,7 +94,7 @@ Generative A-I. || Generative AI
 Five. What is the main difference between automation and A-I? || 5. Automation and AI: the difference? || 8
 Automation follows fixed rules, A-I learns from data. || Fixed rules · learns from data
 ## From memory
-The balloon man is packing up. Before we finish, let us check three things from memory. One. What was the motto of the plan of NITI Aayog? || Memory 1: NITI Aayog's motto? || 6
+The balloon man is packing up. Before we finish, let us check three things from memory. One. What was the motto of NITI Aayog's plan? || Memory 1: NITI Aayog's motto? || 6
 A-I for all. Two. How many Sutras has the committee of RBI? || Memory 2: FREE-AI: Sutras? || 5
 Seven. And the last one. What do we call a decision that nobody can explain? || Memory 3: cannot be explained? || 5
 A black box. || Black box

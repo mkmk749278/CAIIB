@@ -48,11 +48,11 @@ It was set up under the SARFAESI Act of two thousand two, and it is a government
 
 What is recorded there? All mortgages, also the equitable ones.
 
-Also hypothecated machines and stock, bills that were sold to a factor, and flats that are still under construction.
+Hypothecated machines and stock are recorded too, and unpaid bills that were sold to a factor, a company that buys bills, and flats that are still under construction.
 
 And what is the purpose? Nobody should get several loans on the same property.
 
-A bank that has not registered its security there cannot use SARFAESI.
+A bank that has not registered its security there cannot use SARFAESI to take over and sell the property without going to court.
 
 And a bank that has registered it comes before all other creditors, even before the tax office.
 
@@ -84,7 +84,7 @@ A deed was signed on the tenth of January. Until which date can it be registered
 
 Until the tenth of May.
 
-And if a company mortgages its own property? Then the charge must also be registered with the Registrar of Companies, within thirty days.
+And there is a third place to register if the borrower is a company: if a company mortgages its own property, the bank's claim, called a charge, must also be registered with the Registrar of Companies, within thirty days.
 
 But if a director mortgages his private house for the company's loan, it does not go to the Registrar of Companies. It is not the company's house.
 
@@ -92,7 +92,7 @@ The wife of a director gives her own plot as security for the company's loan. Mu
 
 No. The plot does not belong to the company.
 
-Both registers help the bank against fraud. And the gentleman in the suit has become a little pale. How did he do it?
+All these registers help the bank against fraud. And the gentleman in the suit has become a little pale. How did he do it?
 
 He had a copy of the deed made, on genuine old stamp paper. Forged title deeds are the first kind of home loan fraud.
 
@@ -114,7 +114,7 @@ The encumbrance certificate.
 
 And if it was a fraud, the bank must report it to RBI within fourteen days, whatever the amount is.
 
-A buyer is protected too. Once the builder has signed an agreement to sell a flat, he may not mortgage this flat any more.
+And the law protects the home buyer from fraud too. Once the builder has signed an agreement to sell a flat, he may not mortgage this flat any more.
 
 Now back to an honest customer. Purushottam's flat is still under construction. Does the builder get the whole loan now?
 
@@ -124,7 +124,7 @@ RBI does not allow the bank to pay the full amount in advance for a building tha
 
 At each stage, an architect of the bank checks whether the building follows the plan.
 
-And after that, the borrower gets a statement every three months. It shows the interest, the principal, and the instalments that are left.
+Once the loan is running, the borrower gets a statement every three months. It shows the interest, the principal, and the instalments that are left.
 
 A builder says, give me ninety per cent of the loan now, then I can build faster. May the bank do that? (pause 5 seconds)
 
@@ -136,7 +136,7 @@ If it is late, it must pay the borrower five thousand rupees for each day.
 
 If it has lost the deeds, it must get certified copies, and pay for them. For that it gets thirty days more.
 
-A man paid his last instalment on the first of March. He gets his deeds only on the tenth of April. How much must the bank pay him? (pause 12 seconds)
+A man paid his last instalment on the first of March. He gets his deeds only on the tenth of April. How much must the bank pay him? (pause 15 seconds)
 
 Fifty thousand rupees. The thirty days ended on the thirty-first of March, so the bank was ten days late.
 

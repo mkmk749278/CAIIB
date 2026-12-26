@@ -1,6 +1,6 @@
 # D03c · "Seventy-two" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Rules of 72, 115, 144; pensions: NPS, UPS, APY, Senior Citizens' Savings Scheme; will, codicil, witnesses, probate, nomination, power of attorney, intestate; third part of the plan of D03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8.5 / 8 / 9 / 8.5 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.10, D1.12, D1.14 (retirement; estate planning; personal financial planning).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Shalini, Mr Hegde. Case: Bahuda Commercial Bank, Ichchapuram: Yashaswini, Mr Noronha.
@@ -194,7 +194,7 @@ N044 · If she wants to change something later, she can add a codicil. That is a
 
 > 1 C: "CODICIL: a change or addition, with the same formalities"
 
-N045 · Earlier, in some cities, a will had to be formally proved and confirmed by a court first, this is called probate, and since twenty twenty-five it is no longer compulsory.
+N045 · Earlier, in some cities, a will had to be formally proved and confirmed by a court first, a process called probate. Since twenty twenty-five, probate is no longer compulsory.
 
 > 1 C: "Compulsory PROBATE rule (Section 213) removed in 2025"
 
@@ -368,7 +368,7 @@ N085 · And what is written in the letter, asks Shalini. I will not tell you, sa
 
 > 1 M: centre "D03c: old age and after" · "72 double · 115 triple · 144 four times" · "NPS: private 80 + 20, Government 60 + 40 · UPS: 50 % · Atal: 18 to 40" · "SCSS early: 1.5 % · 1 %" · "Will: 2 witnesses · codicil · intestate = law" · "Nominee carries, heir owns · attorney ends at death"
 
-N086 · And now, says Mr Hegde, let us talk about shares after all. What is the difference between a lender and an owner?
+N086 · And for our next class, Mr Hegde asks, let us talk about shares after all. What is the difference between a lender and an owner?
 
 > 1 C: "Homework: what is the difference between a lender and an owner?"
 

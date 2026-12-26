@@ -40,7 +40,7 @@ N007 · Real estate, commodities, and infrastructure are also in this group.
 
 > 1 C: "REAL ESTATE · COMMODITIES · INFRASTRUCTURE"
 
-N008 · And so are collectibles, the things that people collect. Paintings, old wine, stamps.
+N008 · And so are collectibles, rare items that people collect for value, such as paintings, old wine, and stamps.
 
 > 1 C: "COLLECTIBLES: ART · WINE · STAMPS"
 
@@ -52,7 +52,7 @@ N010 · The shares of the largest listed companies.
 
 > 1 C: "Blue-chip shares"
 
-N011 · Why do people buy them? Because they often do not fall at the same time as the stock market.
+N011 · Now, why do people buy alternative assets? Because they often do not fall at the same time as the stock market.
 
 > 1 C: "Often move differently from the stock market"
 
@@ -120,7 +120,7 @@ N026 · So category one helps the country, category three borrows, and category 
 
 > 1 C: "I helps · III borrows · II the rest"
 
-N027 · A fund buys futures with borrowed money, and sells them again in the same week. In which category is it?
+N027 · A fund buys market contracts called futures with borrowed money, and sells them again in the same week. In which category is it?
 
 > 1 C: "Futures with borrowed money → which category?" · H: 6 s
 
@@ -136,21 +136,21 @@ N030 · For employees and directors of the fund, twenty-five lakh is enough.
 
 > 1 C: "Staff, directors of the fund: Rs 25 LAKH"
 
-N031 · SEBI also recognises accredited investors, people with a lot of money and experience. They have an income of two crore a year, or a net worth of seven and a half crore, half of it in financial assets.
+N031 · For people with a lot of money and experience, SEBI makes the rules of these funds lighter. They are called accredited investors. They have an income of two crore a year, or a net worth of seven and a half crore, half of it in financial assets.
 
 > 1 C: "ACCREDITED INVESTOR: income Rs 2 CRORE a year · or net worth Rs 7.5 CRORE, half of it financial"
 
-N032 · Aside from A-I-Fs, there is also a newer product between a regular mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh.
+N032 · Vanajakshi would like to put seventy lakh into an alternative investment fund. Can she join?
 
-> 1 C: "SPECIALISED INVESTMENT FUND (SIF): from Rs 10 LAKH · between mutual fund and PMS"
+> 1 C: "Rs 70 lakh → AIF?" · H: 7 s
 
-N033 · Vanajakshi would like to put seventy lakh into an alternative investment fund. Can she join?
-
-> 1 C: "Rs 70 lakh → AIF?" · H: 5 s
-
-N034 · No. The minimum is one crore.
+N033 · No. The minimum is one crore.
 
 > 1 C: "No: Rs 1 crore"
+
+N034 · Aside from A-I-Fs, there is also a newer product between a regular mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh.
+
+> 1 C: "SPECIALISED INVESTMENT FUND (SIF): from Rs 10 LAKH · between mutual fund and PMS"
 
 ## Gold on paper
 
@@ -254,7 +254,7 @@ N058 · A teacher wants a hundred grams of gold for her daughter, for ten years 
 
 > 1 C: "Q3. 100 g of gold, no locker, long time → ?" · H: 6 s
 
-N059 · The Sovereign Gold Bond, when the government offers it.
+N059 · The Sovereign Gold Bond, when the government opens a new issue.
 
 > 1 C: "Sovereign Gold Bond"
 
@@ -326,7 +326,7 @@ N075 · When you bought it at issue, and held it to the end.
 
 > 1 C: "From issue to maturity"
 
-N076 · Vanajakshi takes the painting home. Not as an investment, she says. As a brother.
+N076 · Vanajakshi takes the painting home. Not as an investment, she says, but because he is my brother.
 
 > 1 M: centre "D02: the other assets" · "Hedge, private equity, property, art, wine: hard to sell" · "Art: provenance, genuine, rare" · "AIF: I helps, II rest, III borrows · Rs 1 crore" · "Accredited: 2 crore or 7.5 crore" · "SGB: 2.5 %, 8 years, exit after 5, 4 kg, tax-free at the end"
 

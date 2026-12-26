@@ -40,7 +40,7 @@ Vanajakshi has kept every receipt since nineteen eighty-eight, with a clip for e
 
 What can you deduct in the old regime, and is there a list? That was the question at the end of our last class.
 
-There is a list. And each deduction has two section numbers, one from the old Act and one from the new Act.
+There is a clear list, and each deduction carries two section numbers, one from the old Income Tax Act and one from the new Act.
 
 But all of it is only for the old tax regime. Please do not forget this for a moment.
 
@@ -48,7 +48,7 @@ The most famous one is section eighty C. In the new Act it is section one hundre
 
 You can deduct up to one and a half lakh a year, for everything in this section together.
 
-What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme.
+What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme, that is, tax-saving mutual funds.
 
 The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan.
 
@@ -130,11 +130,11 @@ Then Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on
 
 When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. Nothing was sold.
 
-Only if Shalini sells it later, the gain is taxed. And then the years of her mother are counted as well.
+Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well.
 
 And a father who worries about a disabled son can create a trust in his will, only for him.
 
-The income of such a trust is taxed at the normal slab rates, and not at the maximum rate. This has been asked.
+The income of such a trust is taxed at the normal slab rates, and not at the maximum rate. Past exam papers have tested this exact point.
 
 A will works only after death, and can be changed until then. A trust can also begin during a person's life.
 
@@ -156,7 +156,7 @@ A widow of seventy has sixty-two thousand of interest from deposits. How much ca
 
 Fifty thousand.
 
-And Mr Dsouza, the manager, says, she can deduct that in the new regime as well. Is that right? (pause 5 seconds)
+Finally, the branch manager, Mr Dsouza, says she can claim that deduction in the new regime as well. Is that right? (pause 5 seconds)
 
 No. Only in the old regime.
 

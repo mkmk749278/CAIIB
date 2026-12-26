@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Mr Hegde has rung up Vanajakshi while she was in her bath. Now both of them are sitting in Bhadra Bank, and her hair is still wet. I have sold two of your shares, he says. And she says, have I allowed that? Good morning. This is just the question for us.
+N001 · Mr Hegde rang up Vanajakshi early in the morning, while she was washing her hair. Now both of them are sitting in Bhadra Bank, and her hair is still wet. I have sold two of your shares, he says. And she says, have I allowed that? Good morning. This is just the question for us.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -154,7 +154,7 @@ N034 · Or he can take a share of the profit, if the profit goes above an agreed
 
 > 1 C: "or a share of the PROFIT above a line (hurdle)"
 
-N035 · But if the portfolio value falls first, he must bring it back up to its earlier highest value before he can charge a profit share again, this rule is called the high watermark.
+N035 · But if the portfolio value falls first, he must bring it back up to its earlier highest peak before he can charge a profit share again. This rule is called the high watermark.
 
 > 1 C: "HIGH WATERMARK: no fee on merely winning back a loss"
 
@@ -234,11 +234,11 @@ N053 · May Bhadra Bank offer this service itself? Only through a company of its
 
 > 1 C: "BANK: only through a GROUP company, with RBI's prior approval"
 
-N054 · And there, too, nobody may promise a fixed return.
+N054 · And even through a bank's group company, nobody may promise a fixed return.
 
 > 1 C: "No guaranteed return"
 
-N055 · And one last SEBI rule. For very large investors, the ones with ten crore rupees or more, the rules are lighter. SEBI trusts them to look after themselves.
+N055 · And one last SEBI rule. For very large investors, the ones with ten crore rupees or more, many of these limits are relaxed. SEBI trusts them to look after themselves.
 
 > 1 C: "LARGE VALUE accredited investor: from Rs 10 CRORE, fewer limits"
 
@@ -298,7 +298,7 @@ N068 · Five crore rupees.
 
 > 1 C: "Rs 5 crore"
 
-N069 · Three. The manager suggests, and the customer decides. Which contract is that?
+N069 · Three. The manager suggests, the customer says yes, and the manager carries out the trade. Which contract is that?
 
 > 1 C: "3. Suggests, client decides?" · H: 5 s
 
@@ -348,6 +348,6 @@ N080 · But one question stays with her. Those two shares had gone up. Why did h
 
 > 1 C: "Homework: why does a manager sell shares that have gone up?"
 
-N081 · Mr Hegde notes it down in his diary, with the time.
+N081 · Mr Hegde writes in his diary, no calls before eight.
 
 > 1 C: "Next: how a portfolio is built"

@@ -1,6 +1,6 @@
 # C09 · "Spotless on Thirty-First March, Cracked by Fifth April: Creative Accounting and Related-Party Transactions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 7.5, fixed; r2: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 7.5, fixed; r2: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8.5 / 9 / 9.5 / 9, mended
 - Syllabus: C2.14, C2.15. Facts with opened sources: `gemini_ABM_SCRIPT_C09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhadravati Bank, Belagavi: Avinash, Usha; Malaprabha Cables Limited, Mr. Vasant.
@@ -68,7 +68,7 @@ N014 · Take a moment and divide four hundred eighty by four hundred to find Koy
 
 > 1 C: "Compute: 480 ÷ 400 = ?" · H: 10 s
 
-N015 · Four hundred eighty divided by four hundred gives one point two zero, and a quick cross-check confirms one point two zero times four hundred equals four hundred eighty.
+N015 · Four hundred eighty divided by four hundred gives one point two zero — that is the true current ratio.
 
 > 1 B: "Keys: 480 ÷ 400 = 1.20 · Cross-check: 1.20 × 400 = 480 · Artificial jump: +0.40"
 
@@ -180,7 +180,7 @@ N041b · A public company needs more. The director or manager must sit on its Bo
 
 > 1 N: "Public company: on its Board AND holds > 2% with relatives"
 
-N042 · Last, the group itself: the holding company, the subsidiary, the associate, and a fellow subsidiary.
+N042 · Last, the corporate group itself: the holding company, any subsidiary, any associate company, and any fellow subsidiary under the same parent.
 
 > 1 B: "Private company: director/relative is member or director · Public company: director + >2% paid-up share capital with relatives · Associate: ≥20% voting power"
 
@@ -230,7 +230,7 @@ N054 · Careful here — this is one of the commonest exam misconceptions. A tra
 
 > 1 C: "Key Rule: Related-party deals are NOT illegal — they must be fair (arm's length) and disclosed"
 
-N055 · Section one hundred eighty-eight of the Companies Act lists seven kinds of related-party contracts, from buying and selling goods to renting property and taking services. All seven items are shown for you here, from goods and property to services and paid posts. Each of them needs the Board's approval, by a resolution at a Board meeting.
+N055 · Section one hundred eighty-eight of the Companies Act lists seven kinds of related-party contracts, from buying and selling goods to renting property and taking services. The main ones are goods and property, leasing and services. Paid posts, agents and underwriting are on the list too. Each of them needs the Board's approval, by a resolution at a Board meeting.
 
 > 1 N: "Companies Act s. 188(1): Board resolution needed for 7 RPT categories (goods, property, leasing, services, agent, office of profit, underwriting)"
 
@@ -274,7 +274,7 @@ N064 · Take a moment to calculate ten per cent of three thousand lakh rupees, a
 
 > 1 C: "Compute 10% of ₹3,000L and decide: Shareholders' approval needed?" · H: 10 s
 
-N065 · Three thousand times ten per cent equals three hundred lakh rupees, confirmed by three thousand divided by ten equals three hundred; since three hundred sixty lakh rupees is sixty lakh rupees above the three hundred lakh rupee limit, Koyna Foundry needed a prior ordinary resolution from its shareholders.
+N065 · Ten per cent of three thousand lakh rupees is three hundred lakh rupees; since three hundred sixty lakh rupees is sixty lakh rupees above that three hundred lakh limit, Koyna Foundry needed a prior ordinary resolution from its shareholders.
 
 > 1 B: "Keys: 3000 × 10 % = 300L (check: 3000 ÷ 10 = 300L) · ₹360L ≥ ₹300L (12% of turnover) → Prior Shareholders' Ordinary Resolution required"
 
@@ -312,7 +312,7 @@ N075 · Let us move to a fresh credit desk — Bhadravati Bank in Belagavi — w
 
 > 1 S: Bhadravati Bank, Belagavi · Avinash & Usha reviewing Malaprabha Cables Ltd
 
-N076 · Four facts before the five questions, and they stay on the board. First, Malaprabha's profit and loss account reports sales of four thousand lakh rupees. Its GST filings for the year show three thousand lakh.
+N076 · Keep four main facts and one side detail in mind for the five questions ahead. First, Malaprabha's profit and loss account reports sales of four thousand lakh rupees. Its GST filings for the year show three thousand lakh.
 
 > 1 C: "Malaprabha Cables (Belagavi) · Fact 1: P&L Sales = ₹4,000L · GST Filings = ₹3,000L"
 

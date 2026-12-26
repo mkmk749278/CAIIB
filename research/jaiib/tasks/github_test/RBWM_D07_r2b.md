@@ -80,7 +80,7 @@ But the rebate does not cancel the tax on gains from shares, or on lottery prize
 
 And what if the income is ten thousand rupees above twelve lakh? Then marginal relief helps. The tax cannot be more than the income above twelve lakh, so at most ten thousand.
 
-Somebody has an income of twelve lakh thirty thousand. How much tax does he pay at most, before the small extra charge called cess, which we meet a little later? (pause 8 seconds)
+Somebody has an income of twelve lakh thirty thousand. Leaving aside cess for a moment, how much tax does he pay at most? (pause 8 seconds)
 
 Thirty thousand.
 
@@ -116,7 +116,7 @@ On this tax she also pays the health and education cess, four per cent.
 
 That makes ninety-seven thousand five hundred.
 
-Now the old regime. She subtracts fifty thousand, one and a half lakh, and two lakh. Eleven lakh remain.
+Now the old regime. She subtracts the fifty thousand standard deduction, one and a half lakh of savings, and two lakh of home loan interest. Eleven lakh remain.
 
 The two and a half lakh at five per cent give twelve and a half thousand. The five lakh at twenty per cent give one lakh. And the last one lakh, at thirty per cent, gives thirty thousand. That is one lakh forty-two thousand five hundred.
 
@@ -130,7 +130,7 @@ So here is the rule. With few deductions, take the new regime. Only when you hav
 
 People with a very high income also pay a surcharge. That is an extra charge on the tax.
 
-Above five crore rupees it is twenty-five per cent in the new regime, and thirty-seven in the old one.
+Above five crore rupees, the top surcharge rate is twenty-five per cent in the new regime, and thirty-seven per cent in the old one.
 
 Now step away from individuals for a moment: what about companies? They have no slabs, and they pay one flat rate on their profit, called corporate tax.
 
@@ -160,7 +160,7 @@ And how much is it with the four per cent cess? (pause 8 seconds)
 
 One lakh twenty-four thousand eight hundred.
 
-And Mr Pereira, the manager, says, at eighty you get a larger free slab in the new regime too. Is that right? (pause 5 seconds)
+Finally, the branch manager, Mr Pereira, says that at eighty you get a larger free slab in the new regime too. Is that right? (pause 5 seconds)
 
 No. The new regime is the same for all ages.
 

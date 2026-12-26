@@ -92,7 +92,7 @@ N019 · And after three years it is one lakh twenty-five thousand nine hundred a
 
 > 1 C: "Year 3: 1,25,971"
 
-N020 · On the calculator, you take the one lakh, and multiply it by one point zero eight, three times. The result is the future value.
+N020 · On the calculator, you take the one lakh and multiply it by one point zero eight, that is one plus eight per cent, three times. The result is the future value.
 
 > 1 C: "FUTURE VALUE = P × (1 + r) to the power n · here P × 1.08 × 1.08 × 1.08"
 
@@ -158,13 +158,13 @@ N035 · Lower. The more the money could have earned, the less the promise is wor
 
 > 1 C: "Lower"
 
-N036 · Often the paper gives you the factor. For example, eighty thousand rupees in five years, at twelve per cent. The factor is one point seven six two three.
+N036 · In the paper you do not always have to divide ten times. Often it gives you the factor. For example, eighty thousand rupees in five years, at twelve per cent. The factor is one point seven six two three.
 
 > 1 C: "Rs 80,000 in 5 years, 12 % · (1.12)⁵ = 1.7623"
 
-N037 · Divide by this factor. What is the present value?
+N037 · Take your calculator, and divide by this factor. What is the present value?
 
-> 1 C: "80,000 ÷ 1.7623 = ?" · H: 10 s
+> 1 C: "80,000 ÷ 1.7623 = ?" · H: 16 s
 
 N038 · Forty-five thousand three hundred and ninety-five rupees.
 
@@ -186,11 +186,11 @@ N041 · And how long until it is one lakh sixty thousand? You multiply by one po
 
 ## Three quick numbers
 
-N042 · To find when money doubles, you already know the rule of seventy-two. It works best for rates between six and twelve per cent.
+N042 · To find in how many years money doubles, use the rule of seventy-two, just divide seventy-two by the interest rate. It works best for rates between six and twelve per cent.
 
 > 1 C: "RULE OF 72: double (asked 24 times)"
 
-N043 · The rule of a hundred and fifteen is for three times, and the rule of a hundred and forty-four for four times.
+N043 · In the same way, divide a hundred and fifteen by the rate to see when money becomes three times, and divide a hundred and forty-four by the rate for four times.
 
 > 1 C: "115: triple · 144: four times"
 
@@ -244,7 +244,7 @@ N055 · A little more than twenty thousand rupees.
 
 ## House or fund?
 
-N056 · One last measure is the return on investment. It is the gain, as a percentage of the money that was put in.
+N056 · But which of two choices is better? For that there is one last measure, the return on investment. It is the gain, as a percentage of the money that was put in.
 
 > 1 C: "RETURN ON INVESTMENT = gain ÷ cost × 100"
 
@@ -252,9 +252,9 @@ N057 · Purushottam can sell a plot today for fifty-seven and a half lakh, or in
 
 > 1 C: "Today 57.50 lakh · in 1 year 70 lakh"
 
-N058 · If he waits, how many per cent does he gain?
+N058 · If he waits, how many per cent does he gain? Use your calculator.
 
-> 1 C: "(70 − 57.5) ÷ 57.5 = ?" · H: 11 s
+> 1 C: "(70 − 57.5) ÷ 57.5 = ?" · H: 16 s
 
 N059 · Almost twenty-two per cent.
 
@@ -370,6 +370,6 @@ N085 · And what if the bank adds the interest every quarter, and not once a yea
 
 > 1 C: "Homework: interest every quarter instead of every year: more or less?"
 
-N086 · Lokesh cleans the counter. He leaves the date.
+N086 · Our cashier Lokesh cleans the counter. He leaves the date.
 
 > 1 C: "Next: quarters, and equal payments"

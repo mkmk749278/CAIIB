@@ -112,7 +112,7 @@ N024 · No. The account must be in the son's name alone, and the father operates
 
 ## Managing portfolios
 
-N025 · Another service beside banking is portfolio management. You know already that a bank may offer it only through a group company.
+N025 · Another service beside banking is portfolio management, managing a client's investments, which a bank may offer only through a group company.
 
 > 1 C: "PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval"
 
@@ -120,7 +120,7 @@ N026 · Three small rules are asked about it. The money must be taken for at lea
 
 > 1 C: "Money for at least 1 YEAR"
 
-N027 · It may not be lent out in the overnight call money market.
+N027 · It may not be lent out in the overnight call money market, where banks borrow from each other for a day.
 
 > 1 C: "NOT into call money, not lent to companies"
 
@@ -134,7 +134,7 @@ N029 · Now Sudeep comes in with his tin boxes. Do you remember him? He sold goo
 
 > 1 C: "Sudeep: invoices, 90 days to wait"
 
-N030 · He could use TReDS. But there is also an older way, factoring. He sells his unpaid bills to a factor.
+N030 · He could use TReDS, the online platform where small sellers get quick money for their unpaid bills, and the loss never falls back on them. But there is also an older way, factoring. He sells his unpaid bills to a factor.
 
 > 1 C: "FACTORING: SELLS his receivables to a factor"
 
@@ -232,7 +232,7 @@ N053 · And it can take gold as a deposit. The Gold Monetisation Scheme began in
 
 > 1 C: "GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports"
 
-N054 · The medium-term and long-term gold deposits ended in March twenty twenty-five. The short-term ones, up to three years, a bank may still offer.
+N054 · The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years.
 
 > 1 C: "Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice"
 
@@ -282,7 +282,7 @@ N065 · Dematerialise them.
 
 > 1 C: "Dematerialise"
 
-N066 · And Mr Lewis, the manager, says, our bank is a depository. Is that right?
+N066 · Finally, the branch manager, Mr Lewis, tells a customer that our bank is a depository. Is that right?
 
 > 1 C: "Q4. The bank is a depository?" · H: 5 s
 

@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for D03b.
 ===
 ## Opening
-Four hundred-rupee notes, two five-hundreds, and the rest in tens. Shalini has counted her two thousand twice on the desk in Bhadra Bank. Is this not ridiculous, she asks, next to my mother's one crore? Good morning. We think, not in the least. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+Two notes of five hundred, four of one hundred, and the rest in tens. Shalini has counted her two thousand twice on the desk in Bhadra Bank. Is this not ridiculous, she asks, next to my mother's one crore? Good morning. We think, not in the least. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
 In our last class I asked you at the end, are two thousand rupees a month enough to invest? || Homework: Rs 2,000 a month: is that enough to invest?
 Yes, if many people like Shalini put their money together. || Yes: many small sums together
 ## One pot for many
@@ -38,13 +38,13 @@ An open-ended fund. || Open-ended
 The next question is, what does the fund buy? An equity fund buys shares. It moves the most, and it needs a long time. || EQUITY fund: shares, long time
 A debt fund buys bonds, and it is calmer. || DEBT fund: bonds
 A hybrid fund buys both. It suits somebody who wants a regular income and some growth. If most of its money is in bonds, it is called a conservative hybrid fund. || HYBRID (balanced): regular INCOME + some GROWTH (asked)
-A money market fund buys very short-term papers, like Treasury Bills. It is for money that you need back in a few weeks or months. || MONEY MARKET fund: T-Bills and the like, for weeks and months · LIQUID (asked 5 times)
+A money market fund buys very short-term debt instruments, like Treasury Bills. It is for money that you need back in a few weeks or months. || MONEY MARKET fund: T-Bills and the like, for weeks and months · LIQUID (asked 5 times)
 A sector fund buys only one industry, for example only medicine companies. That is risky. || SECTOR fund: one industry, more risk
 A diversified fund buys many industries, so it is less risky. || DIVERSIFIED fund: many industries
 And an index fund simply copies an index like the Nifty. It needs no star manager, so its cost is low. || INDEX fund: copies an index (Nifty, Sensex) · PASSIVE · low cost
 A company has twenty lakh that it does not need for two months. Which fund suits it? || Company, spare cash for 2 months → which fund? || 6
 A money market fund. || Money market fund
-A retired teacher wants safety, and a regular income. What suits her? || Retired teacher: safety, regular income → ? || 6
+A retired teacher wants mainly safety, a regular income, and just a little growth. What suits her? || Retired teacher: safety, regular income → ? || 6
 A conservative hybrid fund. Mostly bonds for the safety, and a few shares for the growth. || Conservative hybrid / debt fund
 ## Three years for the tax
 One equity fund also saves tax, the Equity Linked Savings Scheme, E-L-S-S. || EQUITY LINKED SAVINGS SCHEME (ELSS)
@@ -57,19 +57,19 @@ Now back to the two thousand a month. Shalini does not have to guess the best da
 When units are cheap, she gets more of them. When they are costly, she gets fewer. So her average price stays reasonable. This is called rupee cost averaging. || More units when cheap, fewer when costly: RUPEE COST AVERAGING
 In January one unit costs ten rupees, in February it costs twenty. She invests two thousand each month. How many units does she have after both months? || Rs 2,000 at Rs 10 · Rs 2,000 at Rs 20 → units? || 12
 Three hundred. Two hundred from January, and a hundred from February. || 200 + 100 = 300
-She paid four thousand rupees for three hundred units. So her average price comes down to thirteen rupees thirty-three, and not fifteen, which is the simple average of ten and twenty. || 4,000 ÷ 300 = Rs 13.33
+She paid four thousand rupees for three hundred units. So her average price comes down to thirteen rupees thirty-three paise, and not fifteen, which is the simple average of ten and twenty. || 4,000 ÷ 300 = Rs 13.33
 Her mother needs the opposite, a fixed amount out of the fund every month. This is a systematic withdrawal plan, S-W-P. || SYSTEMATIC WITHDRAWAL PLAN (SWP): fixed sum OUT, regularly · for retired people
 ## What does it cost?
 What does a fund cost? There was once a fee for entering, the entry load. It has been abolished. || ENTRY LOAD: abolished
 If you leave early, there may still be an exit load. || EXIT LOAD: possible, if you leave early
-And every year the fund takes a small percentage for its work, called the total expense ratio. You never see it on a separate bill, so you should check it before you invest. || TOTAL EXPENSE RATIO (TER): yearly cost, % of the fund
+And every year the fund deducts a small percentage for managing your money, called the total expense ratio. You never see it on a separate bill, so you should check it before you invest. || TOTAL EXPENSE RATIO (TER): yearly cost, % of the fund
 If the fund pays a dividend, you pay tax on it at your own income tax rate. || DIVIDENDS: taxed at YOUR rate since April 2020 (old: tax-free for you)
 The rules for all this are in the new SEBI regulations for mutual funds, in force since the first of April twenty twenty-six. || SEBI (Mutual Funds) Regulations, 2026, from 1 April 2026
 And what is the role of the bank? It is only an agent. It earns a fee, and it keeps the units of its customers separate from its own. || BANK: AGENT for a fee · no risk · no guarantee · keeps customers' units separate
 A clerk promises a customer, the bank guarantees this fund. May he say that? || "The bank stands good for this fund" → allowed? || 5
 No. The bank is only an agent, and nobody guarantees the fund. || No
 ## A piece of a tower
-Vanajakshi asks, and what about property? I would like to own a piece of an office tower. That is possible too. || A piece of an office tower?
+Shalini's mother, Vanajakshi, has listened so far. Now she asks, and what about property? I would like to own a piece of an office tower. That is possible too. || A piece of an office tower?
 There is the real estate investment trust, R-E-I-T, called a reet. It owns buildings, rents them out, and shares the rent with its investors. || REAL ESTATE INVESTMENT TRUST (REIT): owns, lets, shares the RENT
 Do not mix it up with a real estate fund. The trust owns the buildings itself, and shares the rent. The fund usually only buys shares of property companies. || REIT: owns buildings, pays out rent · REAL ESTATE FUND: buys shares of property companies
 Even small investors can join, with little money. || For SMALL investors, too (asked)
@@ -105,4 +105,4 @@ For somebody who needs a regular income, like a retired person. And the last one
 The entry load. || Entry load
 Shalini has filled in the form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon. || M: centre "D03b: mutual funds" · "One pot, spread risk, no guarantee" · "NAV = (assets − debts) ÷ units" · "Open: any day · close-ended: exchange · interval" · "Equity, debt, hybrid, money market, sector, index, ELSS 3 years" · "SIP in, SWP out" · "REIT: SEBI, rent"
 If your money grows by eight per cent a year, asks Mr Hegde, in how many years will it double? You can do that in your head. || Homework: 8 % a year: doubled in how many years?
-The balloon has been bought from the man with the parrot. || Next: old age, wills, and three small rules
+The balloon is red, and it is tied to the chair where Shalini sat. || Next: old age, wills, and three small rules

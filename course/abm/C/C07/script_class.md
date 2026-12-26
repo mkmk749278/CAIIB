@@ -1,6 +1,6 @@
 # C07 · "From the Past Year to the Next One: Projected Statements, Purpose of Analysis, and Rearranging for CMA" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C07_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C07_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8.5 / 8.5 / 9 / 8.5, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.6 to C2.8 (projections, CMA). Facts with opened sources: `gemini_ABM_SCRIPT_C07_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -73,25 +73,19 @@ N014a · To compare Sarang Pumps cleanly against bigger rivals and its own past 
 
 > 1 S: two profit statements, very different sizes
 
-
-
-N014b · So write every line as a part of one hundred. In the profit statement the sales are one hundred. In the balance sheet the total is one hundred. Then a small company and a giant stand on the same step. This is a common-size statement.
+N014b · So write every line as a percentage out of one hundred. In the profit statement the sales are one hundred. In the balance sheet the total is one hundred. Then a small company and a giant stand on the same step. This is a common-size statement.
 
 > 1 C: "Common-size: P&L → net sales = 100 % · balance sheet → total assets = 100 %"
 
-
-
-N014c · The small one pays two crore of wages on twenty crore of sales. The big one, twenty-four on two hundred. Who uses more of his sales for wages?
+N014c · The small one pays two crore of wages on twenty crore of sales. The big one pays twenty-four crore of wages on two hundred crore of sales. Who uses more of his sales for wages?
 
 > 1 C: "Wages 2 on 20 · 24 on 200 → who pays the larger share?" · H: 8 s
-
-
 
 N014d · The big one. Twelve per cent, against ten.
 
 > 1 B: "2 ÷ 20 = 10 % · 24 ÷ 200 = 12 %"
 
-N014e · And if you want to see one company over many years? Take the first year as one hundred, and write the other years against it. Sales of ten crore, then twelve, then fifteen become one hundred, one hundred twenty, one hundred fifty. This is trend analysis. One old paper called it the pyramid method.
+N014e · And if you want to see one company over many years? Take the first year as one hundred, and write the other years against it. Sales of ten crore, then twelve, then fifteen become one hundred, one hundred twenty, one hundred fifty. This is trend analysis. Watch out for one old exam paper that referred to this same trend method as the pyramid method.
 
 > 1 C: "Trend analysis (asked as 'pyramid method'): first year = 100 → 120 → 150 · Common-size: one year, every line as % of sales or total"
 
@@ -215,7 +209,7 @@ N043 · You can verify that quickly too. A ten per cent slip on three hundred la
 
 > 1 C: "B: Quick check: 300 × 10% = 30 · 100 − 30 = 70L"
 
-N044 · Now it is your turn on the calculator. Keep the same base case shown on the board: sales one thousand lakh, variable costs seven hundred lakh, and base profit one hundred lakh.
+N044 · Now it is your turn on the calculator. Keep the same base case from a moment ago: sales one thousand lakh, variable costs seven hundred lakh, fixed costs two hundred lakh, and base profit one hundred lakh.
 
 > 1 C: "C: Learner Sum — Same base (Sales ₹1,000L, VC ₹700L, FC ₹200L, Profit ₹100L)"
 
@@ -293,7 +287,7 @@ N062 · Be very clear on the rule here: shifting overdue debtors and dead stock 
 
 > 1 C: "C: Important Distinction — Schedule III (Law): 12m loan instalments · Indian Banking CMA Practice (Caution): Overdue debtors > 6m & Dead stock > 1 yr"
 
-N063 · Now look at the board to see all four moves applied together on Sarang Pumps' actual Balance Sheet. All full figures sit right there in the Before and After table, so let us trace just the headline shifts aloud.
+N063 · Now look at the board to see all four moves applied together on Sarang Pumps' actual Balance Sheet. You can see the full Before and After table on screen, and I will walk you through every headline shift aloud.
 
 > 1 C: "C: Sarang Pumps Before & After CMA Table (₹ lakh) — Reported CA 500 (Stock 220 incl. 40 dead, Debtors 260 incl. 60 >6m, Cash 20) → Adjusted CA 400 (+100 to NCA) · Reported TL 400 (80 due <12m) → Adjusted TL 320 · Reported CL 240 → Adjusted CL 320 · Book NW 800 (Cap 500 + Free Res 300) − Goodwill 120 − Prelim 30 → TNW 650 · Reported NWC 260 → Adjusted NWC 80"
 
@@ -369,7 +363,7 @@ N080 · Let us walk through five sharp questions that Girija and Basavaraj must 
 
 N081 · Question one: which guesses in Lingaraj's projection fail first, and why?
 
-> 1 C: "C: Q1 — Which guesses fail first, and why?" · H: 8 s
+> 1 C: "C: Q1 — Which guesses fail first, and why?" · H: 12 s
 
 N082 · First, a forty per cent sales leap is five times his eight per cent track record, with no proof of orders or extra milling capacity.
 
@@ -417,7 +411,7 @@ N092 · That extra sixty lakh comes straight off the base profit of one hundred 
 
 N093 · Now for the fourth question: armed with these numbers, what concrete things should Girija and Basavaraj ask Lingaraj for before processing the enhancement?
 
-> 1 C: "C: Q4 — What to ask Lingaraj for?" · H: 8 s
+> 1 C: "C: Q4 — What to ask Lingaraj for?" · H: 12 s
 
 N094 · First, ask for confirmed buyer orders and proof of spare milling capacity to back up any sales jump above eight per cent. Second, ask Lingaraj to bring in fresh promoter margin or long-term funds so the mill does not slide into overtrading when debtors stay near seventy-five days.
 

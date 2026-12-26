@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 D11 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Purushottam has put on a tie for the first time in nine years. He sits very straight in front of Rahmath in Bhadra Bank, with his hands on his knees. I would like a loan, he says. The chalk flat is still on the floor behind him. You can stand in the kitchen.
+Purushottam has put on a tie for the first time in nine years. He sits very straight in front of Rahmath in Bhadra Bank, with his hands on his knees. I would like a loan, he says. Last time he drew his new flat on our floor with chalk, and it is still there. You are standing in the kitchen.
 
 What does the bank look at first, the flat or the man? That was the question at the end of our last class.
 
@@ -60,7 +60,7 @@ But she may not judge him by his marital status, his religion or his gender. Thi
 
 And if she refuses the loan, she must give him the reasons in writing. That holds for every loan, however small.
 
-Not only banks give home loans. Housing finance companies do it too, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen. Before that it was the National Housing Bank.
+Before we look at the loan numbers, remember that not only banks give home loans, housing finance companies do it too, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen, whereas before that it was the National Housing Bank.
 
 Now a sum that comes in almost every paper. It shows how much of a person's income already goes into fixed payments. It is the fixed obligation to income ratio, F-O-I-R, FOIR.
 
@@ -102,7 +102,7 @@ Eighteen lakh.
 
 Stamp duty and registration charges do not count as part of the price. He must pay them himself.
 
-There is one exception, a house that costs up to ten lakh rupees.
+There is one exception: for a house that costs up to ten lakh rupees, the bank can include stamp duty and registration charges in the price.
 
 And who says what the house is worth? A valuer from the bank's own list. If there is any doubt, the bank asks for a second valuation.
 
@@ -110,11 +110,11 @@ A man says that his land is worth one crore. The papers show unpaid property tax
 
 A second valuation. And she must look into the unpaid tax.
 
-Somebody who wants to build on his own plot needs a building plan, approved by the town, in his own name.
+Now, what if a customer is not buying a ready flat, and wants to build on his own plot? Then he needs a building plan approved by the local town authority, in his own name.
 
 He also signs an affidavit that he will follow the plan. And within three months after the building is finished, he must bring the completion certificate.
 
-If he breaks the plan, and builds one floor more, the bank can recall the whole loan.
+If he breaks the plan, and builds one floor more, the bank can recall the whole loan, which means that he must pay everything back at once.
 
 The bank pays out the loan only when all the permissions are there.
 
@@ -126,7 +126,7 @@ A builder wants twenty per cent of the price on a mere handshake. Is that allowe
 
 No. At most ten per cent.
 
-Before he signs, Purushottam gets a page with all the costs of the loan. This is the key fact statement. It also shows the annual percentage rate.
+Before he signs, Purushottam gets a page with all the costs of the loan. This is the key fact statement. It also shows the annual percentage rate, the true yearly cost with interest and all charges together.
 
 The offer is valid for at least three working days, so that he can think about it.
 
@@ -134,15 +134,13 @@ And he gets a copy of everything that he signs.
 
 The loan papers must be stamped before he signs, or at the same time. Not on the next day.
 
-But what about a document that was signed abroad? It must be stamped within three months after it arrives in India.
-
 A lawyer also checks the title. Does the seller really own the flat, and is there any other loan on it?
 
 His nephew Karthik lives in Canada, and he is buying the flat together with him. He cannot come. So he gives his uncle a power of attorney, and his uncle signs for him.
 
 A special power of attorney is for one act only. A general one covers many matters.
 
-Karthik signs it at the Indian embassy. Then it comes to India, and must be stamped here within three months.
+Karthik signs it at the Indian embassy. And now comes a rule that is asked. A document signed abroad must be stamped within three months after it arrives in India.
 
 His document arrived in Bengaluru on the fifth of May. Until which date must it be stamped? (pause 7 seconds)
 
@@ -198,4 +196,4 @@ Rahmath has asked him forty-one questions. But nobody has asked me whether I lik
 
 And does he save tax with such a loan? And if Karthik pays half of it, does he save tax too?
 
-The tie stays with us, on the back of the chair.
+Purushottam goes home happy. He has forgotten his tie on the back of our chair.

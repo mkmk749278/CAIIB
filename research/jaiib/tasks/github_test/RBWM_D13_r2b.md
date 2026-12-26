@@ -74,7 +74,7 @@ After two years it is one lakh sixteen thousand six hundred and forty.
 
 And after three years it is one lakh twenty-five thousand nine hundred and seventy-one. That is almost two thousand more than with simple interest.
 
-On the calculator, you take the one lakh, and multiply it by one point zero eight, three times. The result is the future value.
+On the calculator, you take the one lakh and multiply it by one point zero eight, that is one plus eight per cent, three times. The result is the future value.
 
 You multiply once for each year. That is the whole formula.
 
@@ -106,9 +106,9 @@ If the interest rate were higher, would the present value be higher or lower? (p
 
 Lower. The more the money could have earned, the less the promise is worth today.
 
-Often the paper gives you the factor. For example, eighty thousand rupees in five years, at twelve per cent. The factor is one point seven six two three.
+In the paper you do not always have to divide ten times. Often it gives you the factor. For example, eighty thousand rupees in five years, at twelve per cent. The factor is one point seven six two three.
 
-Divide by this factor. What is the present value? (pause 10 seconds)
+Take your calculator, and divide by this factor. What is the present value? (pause 16 seconds)
 
 Forty-five thousand three hundred and ninety-five rupees.
 
@@ -118,9 +118,9 @@ One year.
 
 And how long until it is one lakh sixty thousand? You multiply by one point zero six, again and again. After eight years you are almost there.
 
-To find when money doubles, you already know the rule of seventy-two. It works best for rates between six and twelve per cent.
+To find in how many years money doubles, use the rule of seventy-two, just divide seventy-two by the interest rate. It works best for rates between six and twelve per cent.
 
-The rule of a hundred and fifteen is for three times, and the rule of a hundred and forty-four for four times.
+In the same way, divide a hundred and fifteen by the rate to see when money becomes three times, and divide a hundred and forty-four by the rate for four times.
 
 All three rules show the power of compound interest.
 
@@ -146,11 +146,11 @@ Now the fund. At five per cent, money doubles in about fourteen and a half years
 
 A little more than twenty thousand rupees.
 
-One last measure is the return on investment. It is the gain, as a percentage of the money that was put in.
+But which of two choices is better? For that there is one last measure, the return on investment. It is the gain, as a percentage of the money that was put in.
 
 Purushottam can sell a plot today for fifty-seven and a half lakh, or in a year for seventy lakh.
 
-If he waits, how many per cent does he gain? (pause 11 seconds)
+If he waits, how many per cent does he gain? Use your calculator. (pause 16 seconds)
 
 Almost twenty-two per cent.
 
@@ -206,4 +206,4 @@ In a year, says Vihaan with his mouth full, I shall come back for the other one.
 
 And what if the bank adds the interest every quarter, and not once a year? Is there more money at the end?
 
-Lokesh cleans the counter. He leaves the date.
+Our cashier Lokesh cleans the counter. He leaves the date.

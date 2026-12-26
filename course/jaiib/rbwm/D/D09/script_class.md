@@ -32,7 +32,7 @@ N005 · Selling insurance, selling mutual funds, and holding shares for customer
 
 > 1 C: "Insurance · mutual funds · depository services · factoring · leasing"
 
-N006 · Why does a bank do this? It earns a fee, and it takes no risk of its own.
+N006 · Why does a bank do this? It earns a fee, and it takes no risk of its own. And it can sell more to the customers whom it already has. That is called cross-selling, and it works best when something new is happening in the customer's life.
 
 > 1 C: "Why: FEE INCOME, not interest"
 
@@ -100,7 +100,7 @@ N021 · Now let us look at mutual funds. Before Chethan may sell them, he must p
 
 > 1 C: "To sell mutual funds: NISM SERIES V-A certificate"
 
-N022 · He sends the customer's form to the mutual fund, or to its registrar.
+N022 · He sends the customer's form to the mutual fund, or to its registrar, the company that keeps the fund's records.
 
 > 1 C: "Form → to the FUND or its registrar (RTA)"
 
@@ -112,7 +112,7 @@ N024 · And it must keep the customers' units separate from its own investments.
 
 > 1 C: "Customers' units SEPARATE from the bank's"
 
-N025 · The bank earns a commission for as long as the customer stays invested. There is no entry load, because that has been abolished.
+N025 · The bank earns a commission for as long as the customer stays invested. There is no entry load, that is, no upfront buying fee, because that has been abolished.
 
 > 1 C: "Income: trail COMMISSION · NOT an entry load (abolished)"
 
@@ -150,7 +150,7 @@ N033 · A fund that buys shares, bonds and gold together is called a hybrid or m
 
 ## Selling insurance
 
-N034 · Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. A broker needs a policy of his bank's board, a licence from the insurance authority, and a deposit, which he keeps with another bank.
+N034 · Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things. Its board must approve a written policy. The insurance authority must give a licence. And a deposit must be kept with another bank.
 
 > 1 C: "As CORPORATE AGENT or BROKER, for a fee: allowed in the bank"
 
@@ -166,7 +166,7 @@ N037 · Its net bad loans may be at most three per cent, and it must have made a
 
 > 1 C: "Net NPA at most 3 % · profit in 3 years"
 
-N038 · Before Chethan sells a policy with an investment part, he must check whether it suits the customer. A pure term policy needs no such check.
+N038 · Before Chethan sells a policy with an investment part, he must check whether it suits the customer. A pure term policy, which pays only if the person dies, needs no such check.
 
 > 1 C: "SUITABILITY check: policies with investment · pure TERM: suits all"
 
@@ -200,7 +200,7 @@ N045 · It is good for young families. But the premium depends on the oldest mem
 
 > 1 C: "Price follows the OLDEST member"
 
-N046 · So people above sixty should better have a separate policy.
+N046 · So people above sixty are better off with a separate policy.
 
 > 1 C: "Over 60: better a SEPARATE policy"
 
@@ -212,7 +212,7 @@ N048 · A floater.
 
 > 1 C: "Family floater"
 
-N049 · There is also insurance for a house. It pays what it costs to build the house again. The land is not insured, because land cannot burn.
+N049 · Apart from health cover, banks also sell insurance for a house. It pays what it costs to build the house again. The land is not insured, because land cannot burn.
 
 > 1 C: "HOME insurance: cost of REBUILDING · LAND is not insured"
 
@@ -252,7 +252,7 @@ N057 · No. The risk is the customer's.
 
 > 1 C: "No: customer's risk"
 
-N058 · She sees from the payments that a family is preparing a wedding. She offers them a joint account and a travel loan. What is this kind of selling called?
+N058 · She sees from the payments that a family is preparing a wedding, so she offers these existing customers two more products, a joint account and a travel loan. What is this kind of selling called?
 
 > 1 C: "Q2. Wedding payments → joint account, travel loan offered → ?" · H: 6 s
 

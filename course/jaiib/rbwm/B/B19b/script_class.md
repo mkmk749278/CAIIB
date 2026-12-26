@@ -72,7 +72,7 @@ N015 · There is also a permanent Lok Adalat for public utility services like wa
 
 > 1 C: "PERMANENT Lok Adalat: public utility services · up to Rs 1 CRORE · can decide"
 
-N016 · Rahmath has a case of fourteen lakh, and one of twenty-six lakh. Which one can she bring here?
+N016 · Rahmath has a bank recovery case of fourteen lakh, and another of twenty-six lakh. Which one can she bring to the bank Lok Adalat?
 
 > 1 C: "Rs 14 lakh · Rs 26 lakh → which to the Lok Adalat?" · H: 6 s
 
@@ -102,7 +102,7 @@ N022 · The tribunal is expected to finish the case quickly, within a hundred an
 
 > 1 C: "Aim: decide within 180 DAYS"
 
-N023 · If the bank is right, it gets a certificate. With this the recovery officer goes and fetches the money.
+N023 · If the bank is right, it gets a certificate. With this certificate, the recovery officer takes steps to recover the money.
 
 > 1 C: "RECOVERY CERTIFICATE → RECOVERY OFFICER"
 
@@ -120,7 +120,7 @@ N026 · The tribunal.
 
 ## One floor higher
 
-N027 · And if somebody is not content with the tribunal? One floor higher, there is the appellate tribunal, D-R-A-T.
+N027 · And what if somebody is not satisfied with the tribunal's order? One level higher sits the appellate tribunal, D-R-A-T.
 
 > 1 C: "DEBTS RECOVERY APPELLATE TRIBUNAL (DRAT)"
 
@@ -174,7 +174,7 @@ N039 · Then where? To the civil court, or to the consumer commission.
 
 > 1 C: "→ CIVIL COURT or CONSUMER COMMISSION"
 
-N040 · On the other hand, ordinary civil courts cannot hear the bank's recovery claims. Only the high courts and the supreme court may look in.
+N040 · On the other hand, ordinary civil courts cannot hear the bank's recovery claims. Only the high courts and the supreme court may step in.
 
 > 1 C: "Bank's recovery claim: civil courts BARRED · except HIGH COURT, SUPREME COURT (Articles 226, 227)"
 
@@ -218,7 +218,7 @@ N049 · In the tribunal.
 
 ## Hoskote, Pinakini Commercial Bank
 
-N050 · Now some practice. In Hoskote, Meghana of Pinakini Commercial Bank has the bad loans in three heaps.
+N050 · Now some practice. In Hoskote, Meghana of Pinakini Commercial Bank has four cases on her desk.
 
 > 1 C: "Case: Pinakini Commercial Bank, Hoskote · Meghana"
 
@@ -240,7 +240,7 @@ N054 · To the tribunal.
 
 N055 · He loses there on the third of May, and gets the order on the same day. Until when can he appeal?
 
-> 1 C: "Q3. Order received 3 May → appeal until?" · H: 9 s
+> 1 C: "Q3. Order received 3 May → appeal until?" · H: 12 s
 
 N056 · Until the second of June.
 
@@ -314,7 +314,7 @@ N072 · A quarter.
 
 > 1 C: "25 %"
 
-N073 · Mahantesh folds the paper, and puts it in his trumpet case. The rest is given up, says Rahmath. And you may play again.
+N073 · Mahantesh folds the paper, and puts it in his bag. The rest is given up, says Rahmath. You can make a fresh start.
 
 > 1 M: centre "B19b: two courts" · "Lok Adalat: 1987, 4 levels, up to 20 lakh, civil court decree, no appeal" · "DRT: 1993, from 20 lakh, one presiding officer, 180 days" · "DRAT: 5, 30 days, deposit 50 %, at least 25 %" · "Customer's suit: civil court"
 

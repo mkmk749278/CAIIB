@@ -15,10 +15,10 @@ First, what is a traditional asset? Bank deposits, bonds, shares listed on the s
 Almost everything else is called an alternative asset. Private equity, for example, that means shares in companies that are not listed. || PRIVATE EQUITY · VENTURE CAPITAL
 Or hedge funds, which use complicated trading, often with borrowed money. || HEDGE FUNDS (asked 5 times)
 Real estate, commodities, and infrastructure are also in this group. || REAL ESTATE · COMMODITIES · INFRASTRUCTURE
-And so are collectibles, the things that people collect. Paintings, old wine, stamps. || COLLECTIBLES: ART · WINE · STAMPS
+And so are collectibles, rare items that people collect for value, such as paintings, old wine, and stamps. || COLLECTIBLES: ART · WINE · STAMPS
 Old stamps, a hedge fund, shares of the largest listed companies, antique clocks. Which one is not an alternative asset? || Stamps · hedge fund · blue-chip shares · antique clocks → not alternative? || 7
 The shares of the largest listed companies. || Blue-chip shares
-Why do people buy them? Because they often do not fall at the same time as the stock market. || Often move differently from the stock market
+Now, why do people buy alternative assets? Because they often do not fall at the same time as the stock market. || Often move differently from the stock market
 And the disadvantage? They are illiquid. If you need the money on Wednesday, you cannot simply sell a painting on Tuesday. || Hard to SELL (illiquid) · no daily price · costly to keep and insure · fakes
 ## What is the cow worth?
 Mr Hegde puts on his other glasses. What is this painting worth? He asks a few questions. || Value of a painting
@@ -36,14 +36,14 @@ The angel funds belong here too. They give money to very young companies. || ANG
 Category three uses complex trading, and it may borrow for that. Hedge funds are in this category. || CATEGORY III: complex trading, LEVERAGE allowed (hedge funds)
 Category two is everything in between, such as private equity funds. It may not borrow, except for short-term needs. || CATEGORY II: the rest, NO leverage except as permitted (private equity, debt funds)
 So category one helps the country, category three borrows, and category two is the rest. || I helps · III borrows · II the rest
-A fund buys futures with borrowed money, and sells them again in the same week. In which category is it? || Futures with borrowed money → which category? || 6
+A fund buys market contracts called futures with borrowed money, and sells them again in the same week. In which category is it? || Futures with borrowed money → which category? || 6
 In category three. || Category III
 These funds are not for everybody. An investor must bring at least one crore rupees. || Minimum: Rs 1 CRORE per investor
 For employees and directors of the fund, twenty-five lakh is enough. || Staff, directors of the fund: Rs 25 LAKH
-SEBI also recognises accredited investors, people with a lot of money and experience. They have an income of two crore a year, or a net worth of seven and a half crore, half of it in financial assets. || ACCREDITED INVESTOR: income Rs 2 CRORE a year · or net worth Rs 7.5 CRORE, half of it financial
-Aside from A-I-Fs, there is also a newer product between a regular mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh. || SPECIALISED INVESTMENT FUND (SIF): from Rs 10 LAKH · between mutual fund and PMS
-Vanajakshi would like to put seventy lakh into an alternative investment fund. Can she join? || Rs 70 lakh → AIF? || 5
+For people with a lot of money and experience, SEBI makes the rules of these funds lighter. They are called accredited investors. They have an income of two crore a year, or a net worth of seven and a half crore, half of it in financial assets. || ACCREDITED INVESTOR: income Rs 2 CRORE a year · or net worth Rs 7.5 CRORE, half of it financial
+Vanajakshi would like to put seventy lakh into an alternative investment fund. Can she join? || Rs 70 lakh → AIF? || 7
 No. The minimum is one crore. || No: Rs 1 crore
+Aside from A-I-Fs, there is also a newer product between a regular mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh. || SPECIALISED INVESTMENT FUND (SIF): from Rs 10 LAKH · between mutual fund and PMS
 ## Gold on paper
 Then buy gold, says her brother. But she has enough bangles. Is there gold that needs no locker? || Gold that needs no locker
 Yes, the Sovereign Gold Bond. RBI issues it on behalf of the Government of India. || SOVEREIGN GOLD BOND (SGB): issued by RBI for the GOVERNMENT OF INDIA
@@ -71,7 +71,7 @@ Yes. || Yes
 He wants to sell them by tomorrow, at a good price. What must she tell him about such assets? || Q2. Sell by tomorrow? || 6
 They are illiquid. A quick sale at a good price is difficult. || Illiquid
 A teacher wants a hundred grams of gold for her daughter, for ten years from now, and she has no locker. What can Sirisha suggest? || Q3. 100 g of gold, no locker, long time → ? || 6
-The Sovereign Gold Bond, when the government offers it. || Sovereign Gold Bond
+The Sovereign Gold Bond, when the government opens a new issue. || Sovereign Gold Bond
 And Mr Lobo Prabhu, the manager, says, an angel fund belongs to category three. Is that right? || Q4. Angel fund: Category III? || 5
 No. It belongs to category one. || No: Category I
 ## Five questions, the way they come in the paper
@@ -90,6 +90,6 @@ The cow is packed up again. Before we finish, let us check three things from mem
 Category three. Two. Why did the government create the gold bond? || Memory 2: why gold bonds? || 7
 To reduce the import of physical gold. And the last one. When is the gain on a gold bond tax-free? || Memory 3: gain tax-free when? || 8
 When you bought it at issue, and held it to the end. || From issue to maturity
-Vanajakshi takes the painting home. Not as an investment, she says. As a brother. || M: centre "D02: the other assets" · "Hedge, private equity, property, art, wine: hard to sell" · "Art: provenance, genuine, rare" · "AIF: I helps, II rest, III borrows · Rs 1 crore" · "Accredited: 2 crore or 7.5 crore" · "SGB: 2.5 %, 8 years, exit after 5, 4 kg, tax-free at the end"
+Vanajakshi takes the painting home. Not as an investment, she says, but because he is my brother. || M: centre "D02: the other assets" · "Hedge, private equity, property, art, wine: hard to sell" · "Art: provenance, genuine, rare" · "AIF: I helps, II rest, III borrows · Rs 1 crore" · "Accredited: 2 crore or 7.5 crore" · "SGB: 2.5 %, 8 years, exit after 5, 4 kg, tax-free at the end"
 But what if she simply lends her money to the government, for ten years? Can she lose anything there? || Homework: lend to the Government for 10 years: can she lose?
 At the door she turns the picture round. It is a mountain. || Next: bonds

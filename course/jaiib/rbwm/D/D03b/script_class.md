@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Four hundred-rupee notes, two five-hundreds, and the rest in tens. Shalini has counted her two thousand twice on the desk in Bhadra Bank. Is this not ridiculous, she asks, next to my mother's one crore? Good morning. We think, not in the least.
+N001 · Two notes of five hundred, four of one hundred, and the rest in tens. Shalini has counted her two thousand twice on the desk in Bhadra Bank. Is this not ridiculous, she asks, next to my mother's one crore? Good morning. We think, not in the least.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -126,7 +126,7 @@ N027 · A hybrid fund buys both. It suits somebody who wants a regular income an
 
 > 1 C: "HYBRID (balanced): regular INCOME + some GROWTH (asked)"
 
-N028 · A money market fund buys very short-term papers, like Treasury Bills. It is for money that you need back in a few weeks or months.
+N028 · A money market fund buys very short-term debt instruments, like Treasury Bills. It is for money that you need back in a few weeks or months.
 
 > 1 C: "MONEY MARKET fund: T-Bills and the like, for weeks and months · LIQUID (asked 5 times)"
 
@@ -150,7 +150,7 @@ N033 · A money market fund.
 
 > 1 C: "Money market fund"
 
-N034 · A retired teacher wants safety, and a regular income. What suits her?
+N034 · A retired teacher wants mainly safety, a regular income, and just a little growth. What suits her?
 
 > 1 C: "Retired teacher: safety, regular income → ?" · H: 6 s
 
@@ -198,7 +198,7 @@ N044 · Three hundred. Two hundred from January, and a hundred from February.
 
 > 1 C: "200 + 100 = 300"
 
-N045 · She paid four thousand rupees for three hundred units. So her average price comes down to thirteen rupees thirty-three, and not fifteen, which is the simple average of ten and twenty.
+N045 · She paid four thousand rupees for three hundred units. So her average price comes down to thirteen rupees thirty-three paise, and not fifteen, which is the simple average of ten and twenty.
 
 > 1 C: "4,000 ÷ 300 = Rs 13.33"
 
@@ -216,7 +216,7 @@ N048 · If you leave early, there may still be an exit load.
 
 > 1 C: "EXIT LOAD: possible, if you leave early"
 
-N049 · And every year the fund takes a small percentage for its work, called the total expense ratio. You never see it on a separate bill, so you should check it before you invest.
+N049 · And every year the fund deducts a small percentage for managing your money, called the total expense ratio. You never see it on a separate bill, so you should check it before you invest.
 
 > 1 C: "TOTAL EXPENSE RATIO (TER): yearly cost, % of the fund"
 
@@ -242,7 +242,7 @@ N054 · No. The bank is only an agent, and nobody guarantees the fund.
 
 ## A piece of a tower
 
-N055 · Vanajakshi asks, and what about property? I would like to own a piece of an office tower. That is possible too.
+N055 · Shalini's mother, Vanajakshi, has listened so far. Now she asks, and what about property? I would like to own a piece of an office tower. That is possible too.
 
 > 1 C: "A piece of an office tower?"
 
@@ -380,6 +380,6 @@ N087 · If your money grows by eight per cent a year, asks Mr Hegde, in how many
 
 > 1 C: "Homework: 8 % a year: doubled in how many years?"
 
-N088 · The balloon has been bought from the man with the parrot.
+N088 · The balloon is red, and it is tied to the chair where Shalini sat.
 
 > 1 C: "Next: old age, wills, and three small rules"

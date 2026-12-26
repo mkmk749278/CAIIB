@@ -72,9 +72,9 @@ So how can we compare two deposits fairly? We need the true yearly rate. It is c
 
 For Shalini's quarterly deposit it is eight point two four per cent, although the receipt says eight.
 
-How do we find it? One point zero two, multiplied four times, and then we subtract one.
+How do we find it? Take one point zero two, multiply it four times, subtract one, and convert that decimal into a percentage.
 
-Now you. Twelve per cent a year, compounded quarterly. So one point zero three, multiplied four times, minus one. What is the effective annual rate? (pause 13 seconds)
+Now you, with the calculator. Twelve per cent a year, compounded quarterly. So one point zero three, multiplied four times, minus one. What is the effective annual rate? (pause 18 seconds)
 
 Twelve point five five per cent.
 
@@ -82,9 +82,9 @@ And here is a surprise. A credit card charges four per cent a month. On paper th
 
 Here is a case from the paper. Somebody has three lakh rupees for one year. A fund will grow to three lakh twenty-five thousand. A deposit pays eight per cent, compounded quarterly.
 
-For the deposit, multiply three lakh by one point zero eight two four. How much is that, and which one is better, the fund or the deposit? (pause 13 seconds)
+For the deposit, multiply three lakh by one point zero eight two four three. How much is that, and which one is better, the fund or the deposit? (pause 13 seconds)
 
-Three lakh twenty-four thousand seven hundred and thirty. So the fund is a little better.
+About three lakh twenty-four thousand seven hundred and thirty. So the fund is a little better.
 
 So far we had one single deposit. But Shalini's mother wants to put in the same amount every year.
 
@@ -114,11 +114,11 @@ How much is that all together? (pause 8 seconds)
 
 Thirty-three thousand one hundred.
 
-The formula gives the same result. It takes one plus the rate, multiplied once for each year, minus one, and divides that by the rate.
+The formula gives the same result. It has three steps. Take one plus the rate, and multiply it once for each year. Subtract one. And divide what is left by the rate.
 
 Here that is one point three three one, minus one, divided by zero point one. The result is three point three one. Multiply it by ten thousand.
 
-And if she pays at the beginning of each year? Then every payment earns interest for one year more. So we multiply the whole result by one point one.
+And if she pays at the beginning of each year? Then every payment earns interest for one year more, so we multiply the whole result by one plus the rate, here, one point one.
 
 How much is thirty-three thousand one hundred, multiplied by one point one? (pause 8 seconds)
 
@@ -128,7 +128,7 @@ So an annuity due is always worth more than an ordinary annuity.
 
 Now one from the paper. Ten thousand rupees at the end of each year, for five years, at eight per cent. The paper gives you the factor for five years, one point four six nine three.
 
-Subtract one, multiply by ten thousand, and divide by zero point zero eight. What is the future value? (pause 15 seconds)
+On your calculator, subtract one, multiply by ten thousand, and divide by zero point zero eight. What is the future value? (pause 20 seconds)
 
 About fifty-eight thousand six hundred and sixty rupees.
 
@@ -146,7 +146,7 @@ Ten thousand rupees a year for three years, or thirty thousand rupees now. Which
 
 Thirty thousand rupees now.
 
-There is one last tool, for somebody who wants to buy a machine. It compares the present value of what the machine will bring with what it costs today.
+Now let us use present value in one last way, to decide whether a business should buy a machine, by comparing the present value of what the machine will bring with what it costs today.
 
 The present value of the income, minus the cost, is called the net present value, N-P-V.
 
@@ -154,13 +154,13 @@ If it is above zero, he should buy the machine. If it is below zero, he should n
 
 A coconut press costs one lakh rupees. After two years it brings in one lakh thirty thousand, one time. The rate is ten per cent.
 
-Divide one lakh thirty thousand by one point two one. What is it worth today, and should he buy the press? (pause 12 seconds)
+For two years at ten per cent, the factor is one point one times one point one, which is one point two one, divide one lakh thirty thousand by one point two one. What is it worth today, and should he buy the press? (pause 16 seconds)
 
 It is worth about one lakh seven thousand. That is seven thousand more than the cost, so he should buy it.
 
 And if the machine can still be sold at the very end, we add that amount too. It is called the terminal value.
 
-Now some practice. In Kondapi, four savers have questions for Nithya of Paluru Commercial Bank.
+Now some practice. In Kondapi, three savers and the manager have questions for Nithya of Paluru Commercial Bank.
 
 A deposit pays six per cent a year, compounded half-yearly. By what number do you multiply, and how many times in a year? (pause 8 seconds)
 

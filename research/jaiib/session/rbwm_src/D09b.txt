@@ -51,14 +51,14 @@ Each person can have each policy only once, even with four bank accounts. If two
 And somebody who lives abroad? If he has an account here, he can join. But the claim is paid in rupees. || NRI with an Indian account: YES · claim paid in RUPEES
 Who is the insurer? For Jeevan Jyoti it is LIC, and other life insurance companies. || PMJJBY: LIC and other LIFE insurers
 For Suraksha Bima it is a general insurance company, not LIC. || PMSBY: public and other GENERAL insurers, NOT LIC
-Of the four hundred and thirty-six rupees, three hundred and ninety-five go to the insurer, thirty to the agent, and eleven to the bank. || 436 = 395 insurer + 30 agent + 11 bank
+Of Jeevan Jyoti's four hundred and thirty-six rupees, three hundred and ninety-five go to the insurer, thirty to the agent, and eleven to the bank. || 436 = 395 insurer + 30 agent + 11 bank
 A nurse in Bahrain has an account in Kochi. Can she join, and in which currency is a claim paid? || Nurse in Bahrain, account in Kochi → join? · paid in? || 7
 She can join, and the claim is paid in rupees. || Yes · in rupees
 ## For old age
 And Manju is only twenty-eight. What will he live on when he can no longer climb ladders? || Manju, 28: old age?
-For him there is the Atal Pension Yojana, which you know already. You join between eighteen and forty. || ATAL PENSION YOJANA (APY): join at 18 to 40
+For him there is the Atal Pension Yojana, the government's pension scheme sold through banks. You join between eighteen and forty. || ATAL PENSION YOJANA (APY): join at 18 to 40
 You pay in for at least twenty years. And from sixty you get a guaranteed pension of one thousand to five thousand rupees a month. || Pay for at least 20 YEARS · from 60: Rs 1,000 to 5,000 a MONTH, guaranteed
-If he dies, his wife gets the same pension. And after her death, the nominee gets the money that is left. || Then the SPOUSE: same pension · then the NOMINEE: the money
+If he dies, his wife gets the same pension. And after her death, the nominee gets the accumulated pension corpus. || Then the SPOUSE: same pension · then the NOMINEE: the money
 People who pay income tax cannot join. || NO income tax payers (from 1 October 2022)
 Its regulator is P-F-R-D-A, the pension authority. Not RBI, and not the insurance authority. || Regulator: PFRDA
 Raju is forty-five. Can he still join the Atal Pension Yojana? || Raju, 45 → Atal pension? || 5
@@ -81,7 +81,7 @@ A man joined Jeevan Jyoti at forty-eight, and paid every year. At fifty-two he d
 Yes, two lakh rupees. The cover lasts until fifty-five. || Rs 2 lakh: cover till 55
 A farmer died of a snake bite. He had only the insurance for twenty rupees. Does it pay? || Q2. Snake bite, only PMSBY → paid? || 6
 Yes. A snake bite counts as an accident. || Yes: accident (with proof)
-Mr Rodrigues, the manager, wants to insure all savings customers at once, and to tell them later. Is that allowed? || Q3. Insure all, tell them later → ? || 5
+Next, the branch manager, Mr Rodrigues, wants to insure all savings customers at once and tell them later. Is that allowed? || Q3. Insure all, tell them later → ? || 5
 No. Each customer must give consent first. || Consent first
 And a clerk of thirty, who pays income tax, wants to join the Atal Pension Yojana. Can he? || Q4. Pays income tax, 30 → Atal pension? || 5
 No. Income tax payers cannot join. || No

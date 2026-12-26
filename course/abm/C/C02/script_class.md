@@ -1,6 +1,6 @@
 # C02 · "Who May Sign? Types of Borrowers, Types of Credit, and Credit Management" · CLASS EDITION (c1, paced for the ear, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C02_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 9 / 8.5 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C02_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 9 / 8.5 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8 / 8 / 9 / 8.5, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.3, C1.4 (types of borrowers, facilities, credit policy). Facts with opened sources: `gemini_ABM_SCRIPT_C02_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -159,8 +159,6 @@ N034a · How many people does an LLP need? At least two partners, and upwards th
 
 > 1 C: "LLP: min 2 partners, no maximum · min 2 designated partners, 1 resident in India"
 
-
-
 N034b · Earlier Shantanu had wondered, if my partner does something stupid in an LLP, do I have to pay with my house? In a firm, yes. In an LLP, no. There each partner acts for the LLP, not for the other partners.
 
 > 1 C: "Partner = agent of the LLP, not of the other partners"
@@ -297,7 +295,7 @@ N065 · The senior-most managing member, called the Karta, may borrow for legal 
 
 > 1 C: "N: Karta = unlimited personal liability · Coparceners = limited to joint family share"
 
-N065a · A trap with the names. The Hindu Succession Act tells who inherits. It does not create the family business. An option that says the HUF is governed only by this Act is wrong.
+N065a · Watch one exam trap with the Act's name: the Hindu Succession Act only decides who inherits property — it does not create the family business, so any option claiming an HUF is governed only by this Act is wrong.
 
 > 1 C: "'HUF governed solely by the Hindu Succession Act' ✗ · Hindu law as a whole"
 
@@ -315,7 +313,7 @@ N068 · The Karta carries unlimited personal liability, while the coparceners ar
 
 ## Fund-Based vs. Non-Fund-Based Credit Facilities
 
-N069 · Back to Sarang Pumps. Tejal wants three things: the term loan of one crore for the winding machine, a cash credit limit for castings, and a bank guarantee for a state tender. Why does the branch not treat them alike?
+N069 · Now that we know who may sign, let us come back to Sarang Pumps and see what kind of credit Tejal wants: a one-crore term loan for the winding machine, a cash credit limit for castings, and a bank guarantee for a state tender. Why does the branch not treat them alike?
 
 > 1 C: "S: Tejal holding three request slips: ₹1 cr Term Loan, Cash Credit, Bank Guarantee"
 
@@ -327,17 +325,13 @@ N071 · In a fund-based facility, actual cash leaves the bank on day one — whe
 
 > 1 C: "C: Fund-Based: Cash Credit · Overdraft · Demand Loan · Term Loan · Bill Purchase/Discounting · Export Packing Credit"
 
-N071a · Some of these look like twins. Cash credit and overdraft, for example. Both go up and down. But cash credit hangs on the stock and the customers' bills. An overdraft sits on a current account, often against a fixed deposit, or a house.
+N071a · Cash credit and overdraft look like twins because both balances move up and down daily, but cash credit is linked to stock and customers' bills. An overdraft sits on a current account, often against a fixed deposit, or a house.
 
 > 1 C: "Cash credit: against stock and receivables · Overdraft: on a current account, against FD, property or clean"
 
-
-
-N071b · Next, compare a demand loan with a term loan: a demand loan can be called back by the bank any day. The second comes back in instalments, over years, on fixed dates.
+N071b · Next, compare a demand loan with a term loan: a demand loan can be called back by the bank on any day, whereas a term loan is repaid in instalments over years on fixed dates.
 
 > 1 C: "Demand loan: repayable when the bank asks · Term loan: instalments on fixed dates"
-
-
 
 N071c · For trade bills, if the buyer must pay as soon as he sees the bill, the bank purchases it. If he has ninety days, the bank discounts it.
 
@@ -397,7 +391,7 @@ N085 · Sixth, recovery framework: when a stressed borrower misses two instalmen
 
 > 1 C: "N: 6. Recovery & Restructuring Framework (structured action on overdue accounts)"
 
-N085a · Who writes this binder, and how long does it live? The Board approves it, and the Board looks at it again from time to time, usually once a year. Not every month. And every officer and every auditor measures a loan against it.
+N085a · Who writes this binder, and how long does it live? The Board approves this policy and reviews it periodically — usually once a year, not every month. And every officer and every auditor measures a loan against it.
 
 > 1 C: "Credit policy: approved and reviewed by the Board, usually yearly · 'monthly' ✗"
 
