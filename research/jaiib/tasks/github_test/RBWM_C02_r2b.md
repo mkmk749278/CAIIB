@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 C02 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Yallappa the carpenter has a tape measure in his hand, and he is measuring the three steps in front of Bhadra Bank. He does this from his wheelchair. One metre and four, he says, then you will need twelve of ramp. Good day, please walk round us, on the left.
+Yallappa the carpenter has a tape measure in his hand, and he is measuring the three steps in front of Bhadra Bank. He does this from his wheelchair. One metre and four centimetres high, he says, so you will need twelve metres of ramp. Good day, please walk round us, on the left.
 
 You went home from our last class with a question, to look at our own branch. Must there be a ramp? And how big is the notice board?
 
@@ -116,13 +116,13 @@ If you want a receipt, you get one at the counter.
 
 The passbook, or a sheet each month, costs nothing.
 
-And once a month customers and staff sit together, at a table, and talk about what is going wrong. An older customer is there, too.
+And once a month, the branch customer committee meets, customers and staff sit together, with a senior citizen included, to talk about what is going wrong.
 
 A woman wants a receipt for her cheque. The clerk points to the box. What must he do instead? (pause 7 seconds)
 
 Take the cheque, and give her the receipt.
 
-In the corner there stands a cupboard with a screen. The kiosk. Balance, statement, sometimes cash.
+In the corner of the branch stands a self-service machine with a screen, called a kiosk, where you can check your balance, get a statement, or sometimes draw cash.
 
 Is this a small branch, then? No. Cash machines, deposit machines and kiosks do not count as an outlet of the bank.
 

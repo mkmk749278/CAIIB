@@ -316,7 +316,7 @@ N072 · RBI. And the last one. Community cloud. Is that a service model, or a de
 
 > 1 C: "Memory 3: "community": service model or form?" · H: 7 s
 
-N073 · A form.
+N073 · A deployment model.
 
 > 1 C: "Deployment form"
 

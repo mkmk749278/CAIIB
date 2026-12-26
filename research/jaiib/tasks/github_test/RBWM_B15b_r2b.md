@@ -180,7 +180,7 @@ The road, INFINET. Two. Who owns IFTAS? (pause 5 seconds)
 
 RBI. And the last one. Community cloud. Is that a service model, or a deployment model? (pause 7 seconds)
 
-A form.
+A deployment model.
 
 Shivappa has drawn it on the back of an envelope. A road, a letter, a switch, a cloud. The cloud looks like a sheep.
 

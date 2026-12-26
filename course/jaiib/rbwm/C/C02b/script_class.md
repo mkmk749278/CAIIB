@@ -1,6 +1,6 @@
 # C02b · "It gave nothing" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · ATMs: first one, parts, networks, on-site and off-site, free transactions, charges, limits, failed withdrawals, empty machines, cardless cash; second part of the plan of C02
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 8 / 9 / 9 / 8.5 and 8 / 9 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.3 (ATM).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeida (tailor). Case: Kakkabbe Commercial Bank, Napoklu: Bopanna, Mrs Tauro.
@@ -134,7 +134,7 @@ N029 · At another bank's machine, not more than ten thousand at a time.
 
 > 1 C: "OTHER bank's ATM: Rs 10,000 per withdrawal"
 
-N030 · And between the banks, a fee flows for this. RBI does not fix it any more. The network does.
+N030 · And between the two banks, an interchange fee is paid. RBI does not fix it any more; the ATM network does.
 
 > 1 C: "INTERCHANGE FEE: set by the ATM NETWORK (old: Rs 17 / Rs 6 by RBI)"
 
@@ -164,7 +164,7 @@ N036 · No card, and no card PIN. Up to ten thousand each time.
 
 > 1 C: "No card, no ATM PIN · up to Rs 10,000 each time"
 
-N037 · You say yes through UPI, and the banks settle it among themselves through the switch of the cash machines.
+N037 · You approve it through UPI, and the banks settle it among themselves through the ATM network.
 
 > 1 C: "Authorised by UPI · settled through the ATM network (NFS)"
 

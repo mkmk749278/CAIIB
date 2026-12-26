@@ -62,7 +62,7 @@ N012 · The trick is always the same. Fear, or a gift, and hurry.
 
 > 1 C: "Fear or prize + hurry → link, OTP, PIN"
 
-N013 · Your parcel is waiting, pay two rupees here. This stands in a text message. What is its name?
+N013 · Your parcel is waiting, pay two rupees here. This arrives in a text message. What is it called?
 
 > 1 C: "Text: "Pay Rs 2 for your parcel" → ?" · H: 5 s
 
