@@ -54,7 +54,7 @@ N010 · For the well.
 
 ## Who may have it?
 
-N011 · There is a woman at the edge of the field, Huligemma. She has no land. She works on that of others. May she get a farm loan?
+N011 · There is a woman at the edge of the field, Huligemma. She has no land. She works on other people's land. Can she get a farm loan?
 
 > 1 C: "Farm labourer without land → farm loan?"
 
@@ -88,7 +88,7 @@ N018 · Nagappa scratches his neck. My father had to pawn his bullocks for every
 
 > 1 C: "Security?"
 
-N019 · For small loans, nothing. Up to two lakh rupees a bank may ask for no security, and for no margin, no money of his own.
+N019 · For small loans, nothing. Up to two lakh rupees, a bank cannot ask for any security, and cannot ask for any margin, no money of his own.
 
 > 1 C: "Up to Rs 2 LAKH per borrower: NO COLLATERAL, NO MARGIN (since 1 January 2025)"
 
@@ -100,7 +100,7 @@ N021 · And after the harvest he need not sell on the worst day. He puts the oni
 
 > 1 C: "Loan against WAREHOUSE RECEIPT, up to 12 months: Rs 90 lakh (negotiable) · Rs 60 lakh (others)"
 
-N022 · He borrows one lakh eighty thousand for his crop. May Gowri ask for a paper of his land as security?
+N022 · He borrows one lakh eighty thousand for his crop. Can Gowri ask for his land papers as security?
 
 > 1 C: "Crop loan Rs 1.8 lakh → collateral?" · H: 5 s
 
@@ -138,7 +138,7 @@ N030 · It works only through the farmer's card, and only with his Aadhaar.
 
 > 1 C: "Through the KISAN CREDIT CARD · AADHAAR authentication compulsory"
 
-N031 · Who has no field, only cows or fish? He gets it too, but only up to two lakh.
+N031 · What about someone who has no field, only cows or fish? He gets it too, but only up to two lakh.
 
 > 1 C: "Only allied activities (dairy, fish): up to Rs 2 LAKH"
 
@@ -224,7 +224,7 @@ N050 · Twelve months.
 
 > 1 C: "12 months"
 
-N051 · Two. Up to which loan does the farmer pay seven per cent?
+N051 · Two. Up to what loan amount does the farmer pay seven per cent?
 
 > 1 C: "2. 7 % up to?" · H: 5 s
 

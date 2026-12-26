@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Today there is brick dust on your shoes. We are not at the counter, we are out at Somappa's kiln behind Hosapete, with Keerthana and Thimmaiah, and it is hot in every direction.
+N001 · Today there is brick dust on your shoes. We are not at the counter, we are out at Somappa's kiln behind Hosapete, with Keerthana and our clerk Thimmaiah, and it is hot in every direction.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -24,7 +24,7 @@ N003 · Hypothecation. We come to it from the other side, because it is easiest 
 
 ## The pledge
 
-N004 · What did Kashamma do? She gave us her gold, as security for a debt. The law says it like this. A pledge is the bailment of goods as security for a debt or a promise. That is Section one hundred and seventy-two of the Contract Act.
+N004 · What did Kashamma do? She gave us her gold, as security for a debt. The law says it like this. A pledge is the bailment, the handing over, of goods as security for a debt or a promise. That is Section one hundred and seventy-two of the Contract Act.
 
 > 1 C: "PLEDGE: Indian Contract Act s. 172: BAILMENT of goods as SECURITY for a debt or a promise"
 
@@ -80,7 +80,7 @@ N017 · A notice, and a reasonable time. You know it from the bangles. Section o
 
 > 1 C: "REASONABLE NOTICE of sale, s. 176"
 
-N018 · There was a painter in Hampi who pledged three pictures with us. And he left an old carved cupboard here too, only to be kept safe. He did not pay. The pictures we sold after the notice. And the cupboard?
+N018 · There was a painter in Hampi who pledged three pictures with us. And he left an old carved cupboard here too, only to be kept safe. He did not pay. We sold the pictures after giving notice. Can we sell the cupboard too?
 
 > 1 C: "Pictures pledged · cupboard only for safe custody → may the bank sell the cupboard?" · H: 8 s
 
@@ -108,7 +108,7 @@ N023 · And now Somappa's bricks. He owns them. And he has them. We have only a 
 
 > 1 C: "HYPOTHECATION: OWNERSHIP and POSSESSION both with the borrower"
 
-N024 · It is a charge on things that move, those of today and also those of tomorrow. The bricks that he burns next month are in it too.
+N024 · It is a charge on movable goods, both today's stock and tomorrow's. The bricks that he burns next month are in it too.
 
 > 1 C: "Charge on MOVABLE property, existing or FUTURE, without delivery of possession"
 
@@ -140,7 +140,7 @@ N031 · And the SARFAESI Act helps us with it. A statement in the exam says that
 
 > 1 C: "SARFAESI applies to hypothecated goods too"
 
-N032 · Mailari asks, and what if my father sells all bricks tonight and tells nobody? Somappa looks at the sky.
+N032 · Mailari asks, what if my father sells all the bricks tonight without telling anyone? Somappa looks at the sky.
 
 > 1 C: "Borrower secretly sells the hypothecated stock"
 
@@ -154,7 +154,7 @@ N034 · Now some practice. Jalgaon has bananas, gold and a very old cotton marke
 
 > 1 C: "Case: Girna Commercial Bank, Jalgaon · Tabassum"
 
-N035 · Vasant makes pipes. Raw plastic, half-made pipes, finished pipes, all in his factory, and he works with it. Which charge does she take?
+N035 · Vasant makes pipes. Raw plastic, half-made pipes, finished pipes, all in his factory, and he works with them. Which charge does she take?
 
 > 1 C: "Q1. Raw material, work in progress, finished goods in the factory → charge?" · H: 6 s
 

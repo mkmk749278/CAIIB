@@ -14,7 +14,7 @@ N001 · Mrs Hegde has brought us the key of her new house. She puts it on our ma
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · You will need this for the loan, she says. Gowri smiles and pushes the key back. We do not want to live there. Then what do we want? That was your question at home.
+N002 · You will need this for the loan, she says. Gowri smiles and pushes the key back. We do not want to live there. Then what do we want? That was your question before this class.
 
 > 1 C: "Homework: the family lives in the house → what does the bank hold?"
 
@@ -78,7 +78,7 @@ N016 · Unsecured. Four lakh is eight per cent, and the uncle does not count.
 
 ## What makes a good one?
 
-N017 · Not everything that is worth much is good for us. Gowri looks at four things.
+N017 · Not everything that is worth a lot makes good security for us. Gowri looks at four things.
 
 > 1 C: "GOOD SECURITY"
 
@@ -116,7 +116,7 @@ N025 · Against surprises there is a certificate. We ask the office where land i
 
 > 1 C: "(NON-)ENCUMBRANCE CERTIFICATE from the SUB-REGISTRAR: no earlier mortgage or charge"
 
-N026 · Usually it covers the last twelve or thirteen years, and for a full search up to thirty. We also look into the central register, CERSAI.
+N026 · Usually it covers the last twelve or thirteen years, and for a full search up to thirty. We also check CERSAI, the central register of loan charges.
 
 > 1 C: "Period: usually 12–13 years, up to 30 · also check CERSAI"
 
@@ -180,7 +180,7 @@ N040 · Wood burns. If her workshop burns, our security is ash.
 
 > 1 C: "Fire destroys the security → ?"
 
-N041 · So there must be an insurance. She pays for it, and it must cover the full value.
+N041 · So there must be an insurance policy. She pays for it, and it must cover the full value.
 
 > 1 C: "INSURANCE: paid by the borrower · FULL value"
 
@@ -264,7 +264,7 @@ N060 · B.
 
 > 1 C: "Value rises"
 
-N061 · Four. Up to what share of the loan may the security be worth, so that we still call it unsecured?
+N061 · Four. Up to what percentage of the loan can the security be worth and still count as unsecured?
 
 > 1 C: "4. Unsecured: security up to?" · H: 5 s
 

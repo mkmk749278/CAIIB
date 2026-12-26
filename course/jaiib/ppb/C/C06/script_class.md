@@ -132,7 +132,7 @@ N029 · How much may you send? One rupee, or one crore. There is no minimum and 
 
 > 1 C: "NO minimum, NO maximum (RBI)"
 
-N030 · Only somebody who comes with cash and has no account, may send not more than fifty thousand.
+N030 · Only a walk-in customer with cash and no account can send at most fifty thousand rupees.
 
 > 1 C: "Walk-in with cash: max Rs 50,000"
 
@@ -160,7 +160,7 @@ N036 · The one who receives pays nothing. The one who sends pays at most twenty
 
 > 1 C: "Inward free · outward max Rs 25 (2 to 5 lakh) · Rs 50 (above 5 lakh), plus tax"
 
-N037 · And if the bank at the other end is slow with it? Then it must pay interest, the repo rate and two per cent.
+N037 · And if the bank at the other end delays the credit? Then it must pay interest at the repo rate plus two per cent.
 
 > 1 C: "Delay by the receiving bank: REPO RATE + 2 %"
 
@@ -172,7 +172,7 @@ N039 · The first one by bus, N-E-F-T. The taxi would not take it. The second on
 
 > 1 C: "NEFT · RTGS"
 
-N040 · At ten past two at night, three o'clock, half past three. When does a bus go?
+N040 · At two at night, half past two, or three o'clock, when does a bus go?
 
 > 1 C: "NEFT at night?" · H: 4 s
 
@@ -182,7 +182,7 @@ N041 · At all these hours, every thirty minutes.
 
 ## The law behind it
 
-N042 · Thimmaiah is thinking aloud. Could I not found my own bus line for money? He could not.
+N042 · Our clerk Thimmaiah is thinking aloud. Could I not start my own payment network? He cannot.
 
 > 1 C: "Own payment system?"
 
@@ -216,7 +216,7 @@ N049 · CHAPS drives in the United Kingdom. The Bank of England runs it. It is a
 
 > 1 C: "CHAPS = CLEARING HOUSE AUTOMATED PAYMENT SYSTEM: UNITED KINGDOM, sterling, real-time gross"
 
-N050 · What has once been paid there, cannot be called back.
+N050 · Once a payment is made there, it cannot be called back.
 
 > 1 C: "Final and IRREVOCABLE"
 
@@ -312,7 +312,7 @@ N072 · Two lakh rupees.
 
 > 1 C: "Rs 2 lakh"
 
-N073 · Four. How many batches has N-E-F-T on one day?
+N073 · Four. How many batches does N-E-F-T have in a day?
 
 > 1 C: "4. NEFT batches a day?" · H: 4 s
 

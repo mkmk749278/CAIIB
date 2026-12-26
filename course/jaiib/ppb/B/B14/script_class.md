@@ -70,7 +70,7 @@ N014 · And insurance? If a warehouse burns, the insurance company pays the loss
 
 > 1 C: "FIRE, MARINE insurance: treated by the courts as indemnity"
 
-N015 · But a life insurance is different. What is a father worth? Nobody can make that loss good. The company pays a sum that was agreed. So it is not an indemnity.
+N015 · But life insurance is different. What is a father worth? Nobody can measure that loss in money. The company pays an agreed sum. So it is not an indemnity.
 
 > 1 C: "LIFE insurance: NOT a contract of indemnity"
 
@@ -88,7 +88,7 @@ N018 · Suppose it happens. A stranger comes with the old receipt and sues us. W
 
 > 1 C: "The indemnity-holder is sued"
 
-N019 · Section one hundred and twenty-five gives us three things. First, all that the court makes us pay.
+N019 · Section one hundred and twenty-five gives us three things. First, all the damages that the court makes us pay.
 
 > 1 C: "s. 125: 1. all DAMAGES in a suit"
 
@@ -96,7 +96,7 @@ N020 · Second, the costs of the lawyer and the court, if we were sensible about
 
 > 1 C: "2. reasonable COSTS of the suit"
 
-N021 · Third, if we made peace with the stranger, the sum that we paid for the peace.
+N021 · Third, if we settle with the stranger by compromise, the sum we paid for that compromise.
 
 > 1 C: "3. sums paid under a sensible COMPROMISE"
 
@@ -116,11 +116,11 @@ N025 · The judgment has a name that sounds like a song, Gajanan Moreshwar.
 
 > 1 C: "Case: GAJANAN MORESHWAR"
 
-N026 · The court has ordered the bank to pay the stranger one lakh. The bank has not paid yet. May it already ask Shantamma?
+N026 · The court has ordered the bank to pay the stranger one lakh. The bank has not paid yet. Can it ask Shantamma right away?
 
 > 1 C: "Order for Rs 1 lakh, not yet paid → may the bank ask her?" · H: 6 s
 
-N027 · It may. The liability is certain.
+N027 · Yes, it can. The liability is certain.
 
 > 1 C: "Yes"
 
@@ -160,7 +160,7 @@ N035 · And companies that send us orders by email sign one too.
 
 > 1 C: "Instructions by email / fax"
 
-N036 · Such a bond is a contract like every other one. Free will, able persons, a lawful aim, something for something. And it needs a stamp.
+N036 · Such a bond is a contract like any other. Free consent, competent persons, a lawful purpose, and something in return, consideration. And it needs a stamp.
 
 > 1 C: "Must satisfy s. 10 · must be STAMPED"
 
@@ -278,6 +278,6 @@ N063 · And the man who shouted in the yard of the court? He never lost a receip
 
 > 1 C: "Homework: borrower has run away → may the bank go straight to the guarantor?"
 
-N064 · At the gate she finds the old receipt, inside the book of prayers. Thimmaiah has to lie down for a moment.
+N064 · At the gate she finds the old receipt, inside the book of prayers. Our clerk Thimmaiah has to lie down for a moment.
 
 > 1 C: "Next: the guarantee"

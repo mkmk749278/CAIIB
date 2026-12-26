@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · It is Sunday, and still we are at work. In the yard of the court in Hosapete there are plastic chairs, a banner and a big pot of tea. Take two chairs, one for you and one for Thimmaiah's knee.
+N001 · It is Sunday, and still we are at work. In the yard of the court in Hosapete there are plastic chairs, a banner and a big pot of tea. Take two chairs, one for you and one for our clerk Thimmaiah's knee.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -32,7 +32,7 @@ N005 · Does Eranna's case have to be in court already? No. It may lie there for
 
 > 1 C: "Cases PENDING in court AND disputes BEFORE any court case (pre-litigation)"
 
-N006 · For a bank there is an upper line. Up to twenty lakh rupees. In very old notes you find five.
+N006 · For a bank there is an upper limit. Up to twenty lakh rupees. In very old notes you will find five.
 
 > 1 C: "Bank recovery cases: up to Rs 20 LAKH (old: Rs 5 lakh, until 2004)"
 
@@ -78,7 +78,7 @@ N016 · You know this clock from the loan papers. It is the limitation period, a
 
 > 1 C: "Ordinary loan, promissory note: 3 YEARS"
 
-N017 · And if the bank comes after four years, and Eranna says nothing about it in court? Must the judge see it himself?
+N017 · And if the bank comes after four years, and Eranna says nothing about it in court? Does the judge have to spot it himself?
 
 > 1 C: "Suit filed too late, borrower does not object → judge?" · H: 6 s
 
@@ -94,7 +94,7 @@ N020 · First, he writes and signs: I still owe this money. That is an acknowled
 
 > 1 C: "1. Signed written ACKNOWLEDGEMENT (s. 18)"
 
-N021 · Second, he pays a part, and there is a writing about it in his own hand, or signed by him.
+N021 · Second, he makes a part payment, and it is recorded in his own handwriting or signed by him.
 
 > 1 C: "2. PART PAYMENT, in writing (s. 19)"
 
@@ -116,7 +116,7 @@ N025 · If a house is mortgaged, the clock is slower. To have the house sold, tw
 
 > 1 C: "MORTGAGE, suit for SALE: 12 YEARS"
 
-N026 · And to say, you never get your house back, that is foreclosure, thirty years.
+N026 · And to take the house permanently instead of selling it, that is foreclosure, thirty years.
 
 > 1 C: "FORECLOSURE: 30 YEARS"
 
@@ -170,7 +170,7 @@ N038 · That it is too much. The line is twenty.
 
 > 1 C: "Limit Rs 20 lakh"
 
-N039 · Tekchand's note is of the second of January twenty twenty-three. He signed nothing since. Today is the tenth of February twenty twenty-six. Can the bank still sue?
+N039 · Tekchand's note is dated the second of January twenty twenty-three. He has signed nothing since. Today is the tenth of February twenty twenty-six. Can the bank still sue?
 
 > 1 C: "Q3. Note 2 Jan 2023 · nothing signed · 10 Feb 2026 → sue?" · H: 8 s
 
@@ -246,7 +246,7 @@ N056 · Three, twelve, and thirty years.
 
 > 1 C: "3 · 12 · 30 years"
 
-N057 · Suma explains it to her grandfather, and he nods at each point. Here we shake hands, and nobody can undo it. If you had waited three years without a signature, they could do nothing with the note. But you are honest, you signed. And our house they could still have asked for in twelve years.
+N057 · Suma explains it to her grandfather, and he nods at each point. Here we shake hands, and nobody can undo it. If you had waited three years without a signature, they could do nothing with the note. But you are honest, you signed. And they could still have gone after our house for twelve years.
 
 > 1 M: centre "B13b: Lok Adalat and limitation" · "Lok Adalat, Act of 1987: State, district, taluk · pending + pre-litigation · bank loans up to Rs 20 lakh · no non-compoundable offences · award = decree, final, no appeal · permanent: public utilities" · "Limitation 1963: loan 3 yrs · mortgage sale 12 · foreclosure 30 · late suit dismissed anyway (s. 3)" · "Fresh period: signed acknowledgement s. 18, part payment s. 19, before expiry" · "Appeal: High Court 90 days, other 30 · consumer 2 years · Ombudsman 90 days"
 

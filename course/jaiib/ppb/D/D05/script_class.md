@@ -28,7 +28,7 @@ N004 · At seven in the morning Halamma wipes the floor behind the machines of t
 
 > 1 C: "Halamma cleans where nobody looks"
 
-N005 · That is it already. To do your work well, even when nobody sees it. We call it work ethics.
+N005 · That is all it is. Doing your work well, even when nobody is watching. We call it work ethics.
 
 > 1 C: "WORK ETHICS: doing the job with care, honesty, responsibility, even UNSEEN"
 
@@ -94,7 +94,7 @@ N020 · Two people. One telephones for five minutes, because his child has a fev
 
 > 1 C: "5 minutes, child ill · 1 hour of shares daily → time theft?" · H: 6 s
 
-N021 · That of the second one.
+N021 · The second person's.
 
 > 1 C: "Habit, private gain"
 
@@ -124,7 +124,7 @@ N027 · Then there are the friends who do it too, and the manager who looks away
 
 > 1 C: "Also: bad example, peer pressure, money trouble"
 
-N028 · There is a triangle for it, the fraud triangle. Pressure from behind. An open door in front. And in the head a good excuse.
+N028 · There is a triangle for it, the fraud triangle. Pressure from behind. Opportunity, an open door in front. And in the head, a good excuse.
 
 > 1 C: "FRAUD TRIANGLE: PRESSURE · OPPORTUNITY · EXCUSE (rationalisation)"
 
@@ -214,7 +214,7 @@ N048 · He mentions it.
 
 ## The banker
 
-N049 · And what is a banker, in the end? At three Nagavva comes, she is eighty-three. She wants to put all her money where the poster is.
+N049 · And what is a banker, in the end? At three Nagavva comes, she is eighty-three. She wants to put all her money into the scheme advertised on the poster.
 
 > 1 C: "Nagavva, 83, wants to put all into a risky fund"
 
@@ -242,7 +242,7 @@ N055 · How do you know from the street that this is an honest bank? Look only a
 
 > 1 C: "VISIBLE SIGN of an ethical workplace: front desk POLITE and respectful to ALL"
 
-N056 · And it pays, too. Customers stay, fraud comes seldom, good people do not leave.
+N056 · And it pays, too. Customers stay, frauds happen rarely, and good people do not leave.
 
 > 1 C: "Results: trust, fewer frauds and penalties, good name, higher morale, less turnover"
 
@@ -302,7 +302,7 @@ N069 · By the way he handles his duties.
 
 > 1 C: "Handling of responsibility"
 
-N070 · Two. What often comes of it, if only numerical targets count?
+N070 · Two. What often happens when only numerical targets count?
 
 > 1 C: "2. Only quantitative targets → ?" · H: 6 s
 
@@ -352,7 +352,7 @@ N081 · You do not follow it.
 
 > 1 C: "Refuse"
 
-N082 · Vinayaka asks if he must go now. No, says Gowri. We have talked with you for three months, and only about numbers. That was our mistake. But the hour you give back. He stays until six, and helps Halamma with the server room. And he sees for the first time how much dirt there is, where nobody looks.
+N082 · Vinayaka asks if he must go now. No, says Gowri. We have talked with you for three months, and only about numbers. That was our mistake. But you have to give that hour back. He stays until six, and helps Halamma with the server room. And he sees for the first time how much dirt there is, where nobody looks.
 
 > 1 M: centre "D05: work ethics" · "Punctual, honest, competent, team, secrecy, care of property · unseen too" · "Time theft · credit stealing" · "Causes: no known code, no fear, unrealistic targets · triangle: pressure, opportunity, excuse" · "Sort by severity, proportionate, root cause, confidence · train everybody" · "Only legal and ethical orders" · "Banker: stewardship, secrecy, merit, clear charges · polite front desk"
 

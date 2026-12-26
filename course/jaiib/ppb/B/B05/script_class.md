@@ -18,7 +18,7 @@ N002 · Last night a man rang the bell of our customer Doddappa. It was a quarte
 
 > 1 C: "Doddappa, tempo loan, two instalments late · visit at 10:45 PM"
 
-N003 · Your question at home was whether a recovery agent may do that. Never, says Gowri, and she is not loud when she says it.
+N003 · Before this class, you were asked whether a recovery agent is allowed to do that. Never, says Gowri, and she is not loud when she says it.
 
 > 1 C: "Homework: NEVER at midnight"
 
@@ -64,7 +64,7 @@ N013 · Ours. The bank answers for everything that its agent does. We cannot say
 
 > 1 C: "The BANK is responsible for the acts of its recovery agents"
 
-N014 · Thimmaiah has to go there this afternoon, with an apology, and in daylight.
+N014 · Our clerk Thimmaiah has to go there this afternoon, with an apology, and in daylight.
 
 > 1 C: "Apology to the customer"
 
@@ -82,11 +82,11 @@ N017 · She got an acknowledgement for her application, and on it a date by whic
 
 > 1 C: "ACKNOWLEDGEMENT with the time for the decision"
 
-N018 · If we refuse, she gets the main reasons in writing. For how big a loan? For every loan, also for a credit card. In old books it was only for the small ones.
+N018 · If we refuse, she gets the main reasons in writing. For how big a loan? For every loan, including a credit card. In old books it was only for the small ones.
 
 > 1 C: "REJECTION: main reasons in WRITING · all loans, all sizes, also credit cards"
 
-N019 · And if we change something later, a fee or a rate? Then we must tell her before, and it holds only from then on. Never backwards.
+N019 · And if we change something later, a fee or a rate? Then we must tell her in advance, and it applies only from that future date, never for the past.
 
 > 1 C: "CHANGE of terms: notice first · only PROSPECTIVE"
 
@@ -118,7 +118,7 @@ N026 · All of them.
 
 > 1 C: "All three"
 
-N027 · And what is not fair lending? Money for wild bets, or for something harmful. To be cheaper than the next bank is fair, and to lend to all kinds of people as well.
+N027 · And what is not fair lending? Lending for wild speculation or harmful activities. Charging a lower rate than another bank is fair, and lending to all kinds of customers is fair too.
 
 > 1 C: "NOT fair: loans for undesirable or SPECULATIVE purposes · fair: competitive price, many kinds of customers"
 
@@ -128,7 +128,7 @@ N028 · There is also an agent who does not collect money. He sells. He calls yo
 
 > 1 C: "DIRECT SELLING AGENT (DSA)"
 
-N029 · You say, no, thank you. How long must he leave you in peace with that offer?
+N029 · You say, no, thank you. How long do you think he must wait before calling you with that same offer again?
 
 > 1 C: "Customer not interested → no call with the same offer for?" · H: 5 s
 

@@ -18,11 +18,11 @@ N002 · And why not? You had a task that fits this morning. What makes a good ba
 
 > 1 C: "Homework: what makes a good banker, in one sentence?"
 
-N003 · Mine is this one. Somebody who handles the money and the secrets of others as if they were watching, also when nobody is.
+N003 · Mine is this one. Somebody who handles the money and the secrets of others as if they were watching, even when nobody is.
 
 > 1 C: "A good banker: honest when nobody watches"
 
-N004 · Today you show her the house. She asks, and you answer.
+N004 · Today you show her around the branch. She asks, and you answer.
 
 > 1 C: "Module D · answer ALOUD in the pause"
 
@@ -186,7 +186,7 @@ N042 · All who are affected.
 
 > 1 C: "ALL STAKEHOLDERS"
 
-N043 · And before you decide, a test. What would you read there?
+N043 · And before you decide, one last test. Imagine tomorrow morning. What would you see, and where?
 
 > 1 C: "Test before deciding?" · H: 5 s
 
@@ -236,7 +236,7 @@ N054 · Eighteen.
 
 > 1 C: "AS 18"
 
-N055 · From how many people on must an office have an Internal Committee?
+N055 · From how many people upwards must an office have an Internal Committee?
 
 > 1 C: "Internal Committee from?" · H: 4 s
 
@@ -288,7 +288,7 @@ N066 · The customers'. Without their consent nothing goes out.
 
 > 1 C: "CUSTOMER · no sharing without CONSENT"
 
-N067 · Which old judge stood at the beginning of our data law?
+N067 · Which retired judge started the work on our data law?
 
 > 1 C: "Data protection committee 2017?" · H: 5 s
 
@@ -326,7 +326,7 @@ N075 · It is half past five. Ashwini has filled eleven pages. She asks if it is
 
 > 1 C: "End of the first day"
 
-N076 · Gowri says, the money you learn in a year. The law you can look up. And the rest you know already, when you come in. You only must not forget it here.
+N076 · Gowri says, the money you learn in a year. The law you can look up. And the rest you already know when you walk in. You just must not forget it here.
 
 > 1 M: centre "DR: the good banker" · "Values, ethics, norms, beliefs · dignity · trusteeship · Kohlberg 3" · "Code of ethics, code of conduct · Uday Kotak 2017" · "Enron, 2008, Satyam · whistleblower: RBI, CVC" · "Dilemma ≠ temptation · ends, rule, care · 4P · sunlight test" · "Insider trading SEBI · disclose + recuse · AS 18 · Internal Committee 10" · "Legal and ethical orders only · sort lapses" · "Consent · DPDP 2023 · patent 20 years"
 

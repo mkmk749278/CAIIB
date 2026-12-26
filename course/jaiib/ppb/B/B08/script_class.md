@@ -14,7 +14,7 @@ N001 · Somebody is singing at the counter of Kadamba Bank in Hosapete, and he c
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Sit down beside Thimmaiah, he is keeping the pen away from him. We will come to that in a moment. First your question from last time.
+N002 · Sit down beside our clerk Thimmaiah, he is keeping the pen away from him. We will come to that in a moment. First your question from last time.
 
 > 1 C: "Homework: gold handed over without a written paper → a contract?"
 

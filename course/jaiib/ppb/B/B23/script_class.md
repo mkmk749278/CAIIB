@@ -110,7 +110,7 @@ N023 · One hundred crore. The fifty is the old one.
 
 ## When the two figures do not agree
 
-N024 · Thimmaiah has found a problem. My cousin has few machines, but his sales are huge. Which figure counts?
+N024 · Our clerk Thimmaiah has found a problem. My cousin has few machines, but his sales are huge. Which figure counts?
 
 > 1 C: "One figure small, the other large?"
 
@@ -172,7 +172,7 @@ N038 · Now you. Machines for ten crore. Sales of one hundred and forty crore, a
 
 > 1 C: "Investment 10 · turnover 140 · exports 50 → size?" · H: 12 s
 
-N039 · One hundred and forty minus fifty is ninety. That is below one hundred, so it is small. Without the exports it would have been medium.
+N039 · One hundred and forty minus fifty is ninety. That is below one hundred, so it is small. If the exports had been counted, it would have been medium.
 
 > 1 C: "140 − 50 = 90 crore → SMALL"
 
@@ -200,7 +200,7 @@ N044 · How do I prove this to a bank, asks Nagaveni? Thimmaiah takes her phone.
 
 > 1 C: "UDYAM REGISTRATION: online"
 
-N045 · It costs nothing, no paper is asked for, and you say yourself what is true.
+N045 · It costs nothing, no papers are asked for, and it is based on self-declaration.
 
 > 1 C: "Free · paperless · SELF-DECLARATION"
 
@@ -208,7 +208,7 @@ N046 · At the end comes the Udyam Registration Certificate. With that a bank ma
 
 > 1 C: "UDYAM REGISTRATION CERTIFICATE (URC) → used for PRIORITY SECTOR"
 
-N047 · And the tea man without G-S-T and without papers? For very small, informal ones there is a second door, the Udyam Assist Platform. A bank or another agency helps them through it.
+N047 · And what about the tea seller without G-S-T and without papers? For very small, informal ones there is a second door, the Udyam Assist Platform. A bank or another agency helps them through it.
 
 > 1 C: "UDYAM ASSIST PLATFORM (UAP): INFORMAL MICRO ENTERPRISES"
 
@@ -266,7 +266,7 @@ N060 · Faizal exports carpets. Machines for one crore, sales of thirteen crore,
 
 > 1 C: "Q4. Investment 1 · turnover 13 · exports 4 → size?" · H: 9 s
 
-N061 · Nine crore are left. So he is micro.
+N061 · Nine crore is left. So he is micro.
 
 > 1 C: "13 − 4 = 9 → MICRO"
 
@@ -322,7 +322,7 @@ N073 · Two and a half, twenty-five, one hundred and twenty-five crore. Second. 
 
 > 1 C: "Memory 2: turnover?" · H: 5 s
 
-N074 · Times four. And the last. What is taken out of the sales before we measure?
+N074 · Times four. And the last one. What is deducted from the sales before we measure?
 
 > 1 C: "Memory 3: taken out of turnover?" · H: 5 s
 

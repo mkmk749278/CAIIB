@@ -290,6 +290,6 @@ N066 · So we know how much. But at what price? She wants to know why the bakery
 
 > 1 C: "Homework: why do two borrowers pay different interest at the same bank?"
 
-N067 · The long car needs six attempts to turn. In the end Thimmaiah stops the traffic for her, with the bank's umbrella.
+N067 · The long car needs six attempts to turn. In the end our clerk Thimmaiah stops the traffic for her, with the bank's umbrella.
 
 > 1 C: "Next: the price of a loan"

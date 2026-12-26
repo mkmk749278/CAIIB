@@ -14,7 +14,7 @@ N001 · You will need your slippers for this one, because the road ends before t
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Here live the families of whom Devamma told us. No land, no idea for a business, and until recently no bank account. You had to think which missions there are for them.
+N002 · Here live the families of whom Devamma told us. No land, no idea for a business, and until recently no bank account. You might wonder which government missions exist for them.
 
 > 1 C: "Homework: the poorest, village and town → which missions? which account?"
 
@@ -48,7 +48,7 @@ N009 · The new mission took its place on the first of April twenty thirteen. An
 
 > 1 C: "Since 1 APRIL 2013 · renamed DAY-NRLM on 29 March 2016"
 
-N010 · Thimmaiah asks, and what was wrong with the old one? It gave a subsidy to buy things. Some took the subsidy, and then the group fell apart.
+N010 · Our clerk Thimmaiah asks, and what was wrong with the old one? It gave a subsidy to buy things. Some took the subsidy, and then the group fell apart.
 
 > 1 C: "SGSY: capital subsidy"
 
@@ -86,7 +86,7 @@ N018 · Then comes the bank, that means us. Up to ten lakh rupees for a group we
 
 > 1 C: "Up to Rs 10 LAKH: NO collateral, NO margin"
 
-N019 · From ten to twenty lakh still no collateral, and a fund guarantees it for us, the one that you know from Kotresh's cart.
+N019 · From ten to twenty lakh still no collateral, and a guarantee fund stands behind it for us, the same one as for the small MUDRA loans.
 
 > 1 C: "Above 10 up to Rs 20 LAKH: no collateral · CGFMU guarantee"
 
@@ -102,7 +102,7 @@ N022 · In twenty twenty-five it was four and a half per cent. If an older quest
 
 > 1 C: "Old (2020): at most 5.5 %"
 
-N023 · A group wants eight lakh for a flour mill. Which margin must it bring, and which security?
+N023 · A group wants eight lakh for a flour mill. What margin must it bring, and what security?
 
 > 1 C: "Group, 8 lakh → margin? collateral?" · H: 7 s
 
@@ -208,7 +208,7 @@ N047 · You know it from the lesson on the simple account. It needs no balance. 
 
 > 1 C: "Zero balance (BSBD account) · 28 AUGUST 2014"
 
-N048 · At first one wanted an account in every household. Since twenty eighteen, for every adult.
+N048 · At first, the target was one account in every household. Since twenty eighteen, it is for every adult.
 
 > 1 C: "First: every HOUSEHOLD · since 2018: every ADULT"
 
@@ -238,11 +238,11 @@ N054 · No overdraft, he is too old for it. And the cover is one lakh.
 
 ## Three small promises, once more
 
-N055 · On the wall hang three posters, and you know all three from Mallige with the jasmine. Let us only see if they are still there.
+N055 · On the wall hang three posters, and you know all three from Mallige with the jasmine. Let us name them once more.
 
 > 1 C: "Known: PMSBY · PMJJBY · APY"
 
-N056 · Twenty rupees a year for the accident. Four hundred and thirty-six for every death. And the pension, for those who begin before they are forty and pay no income tax.
+N056 · The first is Suraksha Bima, twenty rupees a year. It pays two lakh for death or a full disability by accident, and half of it for a partial one. The second is Jeevan Jyoti Bima, four hundred and thirty-six rupees a year. It pays two lakh for every death. And the third is the Atal Pension Yojana, for those who begin before they are forty and pay no income tax.
 
 > 1 C: "PMSBY Rs 20 (age 18-70) · PMJJBY Rs 436 (18-50) · APY (18-40, no income-tax payers)"
 
@@ -262,7 +262,7 @@ N060 · Two lakh, whatever the cause of death.
 
 > 1 C: "Rs 2 LAKH, any cause"
 
-N061 · The pension has five steps, from one thousand to five thousand rupees a month. There is no step for seven, and none for five hundred.
+N061 · The Atal pension has five steps, from one thousand to five thousand rupees a month. There is no step for seven, and none for five hundred.
 
 > 1 C: "APY: Rs 1,000 · 2,000 · 3,000 · 4,000 · 5,000 a month from 60 · PFRDA"
 
@@ -284,7 +284,7 @@ N065 · Not yet. It needs three months at the least.
 
 > 1 C: "At least 3 months"
 
-N066 · Her sister's group has a loan of two lakh fifty thousand. Which interest does it pay?
+N066 · Her sister's group has a loan of two lakh fifty thousand. What rate of interest does it pay?
 
 > 1 C: "Q2. Women's group, loan Rs 2.5 lakh → rate?" · H: 5 s
 
@@ -326,7 +326,7 @@ N075 · Rural Development.
 
 > 1 C: "Ministry of Rural Development"
 
-N076 · Three. Which share of its people must be from minorities?
+N076 · Three. What percentage of its members must be from minorities?
 
 > 1 C: "3. DAY-NRLM: minorities?" · H: 5 s
 
@@ -356,7 +356,7 @@ N082 · The box is locked again, and three things. One. What does the mission gi
 
 > 1 C: "Memory 1: subsidy or fund? how much?" · H: 8 s
 
-N083 · A revolving fund, twenty to thirty thousand. Second. Up to which sum does a group need neither margin nor security?
+N083 · A revolving fund, twenty to thirty thousand. Second. Up to what amount does a group need neither margin nor security?
 
 > 1 C: "Memory 2: no margin, no collateral up to?" · H: 5 s
 
