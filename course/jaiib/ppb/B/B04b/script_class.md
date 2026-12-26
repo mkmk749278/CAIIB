@@ -90,7 +90,7 @@ N019 · So there is a second line. Everything around the stock market together, 
 
 > 1 C: "All capital market exposure: max 40 % of eligible capital"
 
-N020 · And of this, what the bank buys with its own hand, at most twenty.
+N020 · And within it, the shares that the bank buys for itself, its direct investment, at most twenty.
 
 > 1 C: "DIRECT investment: max 20 %"
 
@@ -98,7 +98,7 @@ N021 · Now here is a nice trap with twenty and forty. A bank has bought shares 
 
 > 1 C: "Direct 25 % · total 30 % → in order?" · H: 9 s
 
-N022 · No. In all it is below forty, but with its own hand it is over twenty.
+N022 · No. In all it is below forty, but its direct investment is over twenty.
 
 > 1 C: "Direct limit broken"
 
@@ -108,11 +108,11 @@ N023 · One of the two directors smiles at our manager Gowri. I am also on the b
 
 > 1 C: "Loan to a bank's own DIRECTOR?"
 
-N024 · Just there he cannot. The Banking Regulation Act does not want people to lend to themselves. It is in Section twenty.
+N024 · Not in his own bank. The Banking Regulation Act does not want people to lend to themselves. It is in Section twenty.
 
 > 1 C: "BANKING REGULATION ACT, s. 20: restrictions on loans to its own directors"
 
-N025 · It is for all of them, also for those whom the government has sent, and for the independent ones.
+N025 · It holds for every director, for those nominated by the government and for the independent ones too.
 
 > 1 C: "Including nominee and independent directors"
 
@@ -134,7 +134,7 @@ N029 · Then we take the bank's own capital, and we divide it by that. This is t
 
 > 1 C: "CRAR = (TIER 1 + TIER 2) ÷ RWA × 100"
 
-N030 · Tier one is nine hundred crore, tier two is two hundred and fifty. The weighted assets are ten thousand. What is the ratio?
+N030 · The bank's capital has two parts. Tier one is the strong core. Tier two is the supplementary part, weaker, but it also helps. Now count both together. Tier one is nine hundred crore, tier two is two hundred and fifty crore, and the risk-weighted assets are ten thousand crore. What is the ratio?
 
 > 1 C: "Tier 1 = 900 · Tier 2 = 250 · RWA = 10,000 → CRAR?" · H: 16 s
 
@@ -248,7 +248,7 @@ N056 · Forty per cent.
 
 ## From memory
 
-N057 · Thimmaiah may come down from the safe. And you, four things. One. The three percentages for one customer, for a special case, and for a group?
+N057 · Thimmaiah may come down from the safe. And for you, four quick questions. One. The three percentages for one customer, for a special case, and for a group?
 
 > 1 C: "Memory 1: single · exceptional · group?" · H: 8 s
 
@@ -268,7 +268,7 @@ N061 · From ten per cent of the core capital.
 
 > 1 C: "10 % of Tier 1"
 
-N062 · On her way out Mrs D'Souza says it to her two directors. We are one customer, so we get a fifth of their core money. All of us together get a quarter. In shares they may have forty, and twenty by their own hand. And they themselves must have eleven and a half behind every hundred of risk.
+N062 · On her way out Mrs D'Souza says it to her two directors. We are one customer, so we get a fifth of their core money. All of us together get a quarter. In the stock market they may have forty in all, and only twenty bought directly. And they themselves must have eleven and a half behind every hundred of risk.
 
 > 1 M: centre "B04b: too big for one bank" · "One customer 20 % of Tier 1 (25 % with the Board) · group 25 %" · "10 % or more = large exposure · loans + guarantees" · "Capital market: 40 % in all, 20 % direct" · "Directors: s. 20, all kinds" · "CRAR = capital ÷ RWA: 9 % (Tier 1 7, CET1 5.5) + buffer 2.5 = 11.5 · CET1 8" · "Central Government in rupees: weight 0"
 
