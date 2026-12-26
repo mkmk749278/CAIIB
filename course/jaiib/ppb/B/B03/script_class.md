@@ -1,6 +1,6 @@
 # B03 · "How Long Is the Money Away?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B03 (gross and net working capital, operating cycle, holding periods)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 39 of 39 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 8 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B2.4 (assessment of working capital).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Imtiaz (paper cups). Case: Sina Commercial Bank, Karmala: Madhura, Vilas, Tasneem, Appa.
@@ -44,7 +44,7 @@ N008 · One lakh forty-five thousand.
 
 > 1 C: "2,55,000 − 1,10,000 = Rs 1,45,000"
 
-N009 · Where does that extra come from? From long money, his own or a long loan. So you can also count it from the other end: long money, less long things.
+N009 · Where does that extra come from? From long-term funds, his own or a long loan. So you can also count it from the other end: long-term funds, less long-term assets.
 
 > 1 C: "NWC also = LONG-TERM FUNDS − LONG-TERM ASSETS"
 
@@ -56,7 +56,7 @@ N011 · And if it is below zero? Then he has paid for a machine with money that 
 
 > 1 C: "NEGATIVE NWC: short-term money in long-term assets → liquidity stress"
 
-N012 · You know the other measure already, current assets divided by current liabilities. One is a difference, the other is a ratio.
+N012 · You know the other measure already, the current ratio. Current assets divided by current liabilities. One is a difference, the other is a ratio.
 
 > 1 C: "CURRENT RATIO = CA ÷ CL · e.g. 1,20,000 ÷ 80,000 = 1.5"
 
@@ -96,7 +96,7 @@ N020 · Wages and power.
 
 ## The road of the money
 
-N021 · Now we follow one rupee. It leaves his purse and becomes paper. The paper becomes half a cup, then a cup. The cup becomes a bill, and the bill becomes a rupee again.
+N021 · Now we follow one rupee. It leaves his purse and becomes paper. The paper becomes a half-made cup, that is work in progress, and then a finished cup. The cup becomes a bill, and the bill becomes a rupee again.
 
 > 1 C: "Cash → RAW MATERIAL → WORK IN PROGRESS → FINISHED GOODS → DEBTORS → cash"
 
@@ -174,7 +174,7 @@ N039 · For raw material we divide by what is used up. For finished goods, by wh
 
 > 1 C: "Raw material ÷ consumption · finished goods ÷ cost of goods sold · debtors ÷ credit sales · each × 365"
 
-N040 · At the start of the year he had cups for ninety thousand, and at the end for one lakh ten thousand. What is the average?
+N040 · At the start of the year he had cups worth ninety thousand, and at the end cups worth one lakh ten thousand. What is the average?
 
 > 1 C: "Opening 90,000 · closing 1,10,000 → average?" · H: 7 s
 
@@ -186,7 +186,7 @@ N042 · About seven days. Six point six seven.
 
 > 1 C: "FINISHED GOODS HOLDING = 6.67 days"
 
-N043 · And the other way round. A mill uses paper for one crore eighty-two lakh fifty thousand a year, fifty thousand a day. It keeps thirty days in store. How much is that?
+N043 · And the other way round. A mill uses paper worth one crore eighty-two lakh fifty thousand a year, fifty thousand a day. It keeps thirty days in store. How much is that?
 
 > 1 C: "Rs 50,000 a day × 30 days → raw material stock?" · H: 9 s
 
@@ -228,7 +228,7 @@ N052 · Appa has current assets of fifty lakh, and he must pay sixty lakh this y
 
 > 1 C: "Q4. CA 50, CL 60 → ?" · H: 7 s
 
-N053 · Minus ten. Short money has gone into long things.
+N053 · Minus ten lakh. Short-term money has gone into long-term assets.
 
 > 1 C: "NWC −10: stress"
 

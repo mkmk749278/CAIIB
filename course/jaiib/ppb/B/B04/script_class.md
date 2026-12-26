@@ -14,7 +14,7 @@ N001 · Somebody has told him. Rudresh the baker now knows that the steel mill p
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · You had this question at home. Is it fair that two people pay two prices at the same bank?
+N002 · You had this question at home. Is it fair that two people pay two different rates at the same bank?
 
 > 1 C: "Bakery 10 % · steel mill 8.5 % → fair?"
 
@@ -62,7 +62,7 @@ N012 · And the big companies got loans below it. Prime was the price for the sm
 
 > 1 C: "Large companies borrowed BELOW the prime rate"
 
-N013 · So in July twenty ten came the base rate. That was a floor. Everybody could see how it was made, and below it almost nobody might lend.
+N013 · So in July twenty ten came the base rate. That was a floor. Everybody could see how it was made, and below it almost nobody could lend.
 
 > 1 C: "July 2010: BASE RATE = a floor · transparent · no lending below it (few exceptions)"
 
@@ -180,11 +180,11 @@ N040 · A gold loan? No, that one is not free of it. It has been asked.
 
 ## How the interest is counted
 
-N041 · We charge the interest once a month. Only the farmer has another clock. His money comes with the harvest, so we count once a year or once for each crop.
+N041 · And how often do we charge the interest? Once a month. Only the farmer has another clock. His money comes with the harvest, so we count once a year or once for each crop.
 
 > 1 C: "MONTHLY rests · agriculture: annual or crop season"
 
-N042 · And if Rudresh breaks his word, and sends no stock list for half a year? In the old days we made his interest two per cent higher, and then took interest on that too.
+N042 · And if Rudresh breaks a condition of the loan, and sends no stock list for half a year? In the old days we made his interest two per cent higher, and then took interest on that too.
 
 > 1 C: "Old: penal INTEREST, compounded"
 
@@ -282,7 +282,7 @@ N064 · C.
 
 ## From memory
 
-N065 · It is quiet again in that office. Four from memory. One. Put them in order: base rate, external benchmark, prime rate, M-C-L-R. Which came first, and which last?
+N065 · It is quiet again in that office. Four from memory. One. Put them in order, from the first to the last: base rate, external benchmark, prime rate, M-C-L-R.
 
 > 1 C: "Memory 1: order in time?" · H: 9 s
 

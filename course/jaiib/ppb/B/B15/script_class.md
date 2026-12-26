@@ -32,11 +32,11 @@ N005 · So he can sue Prahlad, just as the bank could. But only after he has pai
 
 > 1 C: "Only after full payment of what he guaranteed"
 
-N006 · The second right, the securities. So the chain. He never knew that we had it. Does that matter? No. Every security that we held when he signed is for him too, if he knew of it or not.
+N006 · The second right, the securities. So the chain. He never knew that we had it. Does that matter? No. Every security that we held when he signed is for him too, whether he knew of it or not.
 
 > 1 C: "SECURITIES, s. 141: every security held WHEN HE SIGNED, known to him or not"
 
-N007 · Now suppose Thimmaiah had given the chain back to Prahlad last year, by mistake, without asking Gurunath. It was worth one lakh.
+N007 · Now suppose our clerk Thimmaiah had given the chain back to Prahlad last year, by mistake, without asking Gurunath. It was worth one lakh.
 
 > 1 C: "Security LOST or returned without his consent"
 
@@ -124,7 +124,7 @@ N027 · And if she dies? Then it ends by itself for the future, without any lett
 
 > 1 C: "DEATH, s. 131: ends for the future, unless agreed otherwise · her ESTATE pays the old balance"
 
-N028 · Her brother owes three lakh today. She writes, I stop. Tomorrow he draws one lakh more. For how much does she answer?
+N028 · Her brother owes three lakh today. She writes, I stop. Tomorrow he draws one lakh more. For how much is she liable?
 
 > 1 C: "Balance 3 lakh · notice · then 1 lakh more → surety liable for?" · H: 6 s
 
@@ -154,7 +154,7 @@ N034 · Door three. We sign a paper with him: we give you one year more, or we w
 
 > 1 C: "3. AGREEMENT to give time, not to sue, or a compromise, without her consent, s. 135"
 
-N035 · Door four you know already, the chain that Thimmaiah gave back.
+N035 · Door four you know already, the chain that Thimmaiah gave back. Here the surety is free only up to the value of that chain.
 
 > 1 C: "4. Security lost, s. 141 (up to its value)"
 
@@ -188,7 +188,7 @@ N042 · Now use all this in four cases. Off to Umred, where the coal comes out o
 
 > 1 C: "Case: Nag Commercial Bank, Umred · Tushar"
 
-N043 · Bhagwat paid half of the loan of his cousin, for which he was the surety for all of it. Now he wants the pledged gold. Can he have it?
+N043 · Bhagwat stood surety for the whole loan of his cousin, and so far he has paid half of it. Now he wants the pledged gold. Can he have it?
 
 > 1 C: "Q1. Paid half → subrogation?" · H: 5 s
 
