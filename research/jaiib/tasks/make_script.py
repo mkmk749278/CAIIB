@@ -16,7 +16,7 @@ if sys.argv[2] == '--check':
         print(k, len(ids), 'missing', miss, 'no such line', ghost[:10], 'left out', out); bad += len(miss) + len(ghost)
     sys.exit(bool(bad))
 les, rnd = sys.argv[2:4]; steps = [n for x in sys.argv[4].split(',') for n in range(int(x.split('-')[0]), int(x.split('-')[-1]) + 1)] if len(sys.argv) > 4 else None; src = sys.argv[5] if len(sys.argv) > 5 else les
-plan = '\n'.join(f.read_text() for f in sorted((D / 'plans').glob(f'PLAN_*.md'))); F = {r['fid']: r for r in rd(D / 'facts/facts_all.csv')}; Q = {r['qid']: r for r in rd(D / 'recalls/answers.csv')}; f, q = [], []
+plan = '\n'.join(f.read_text() for f in sorted((D / 'plans').glob(f'PLAN_*.md'))); plan = re.sub(r'\\([^\w\s])', r'\1', plan) if '\\# ' in plan else plan; F = {r['fid']: r for r in rd(D / 'facts/facts_all.csv')}; Q = {r['qid']: r for r in rd(D / 'recalls/answers.csv')}; f, q = [], []
 for l in plan.splitlines():
     r = [c.strip() for c in l.strip().strip('`').replace('"', '').split(',')]
     if len(r) < 3 or r[0] != src: continue

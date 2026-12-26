@@ -1,7 +1,10 @@
 lesson,title,syllabus_ids
-A01,What retail banking is and how it grew,A1.1 A1.2 A1.3 A1.4 A1.5 A1.6
-A02,Business models; retail and corporate side by side,A2.1 A3.1 A3.2
-A03,"Banks in India; profit, gross profit",A4.1 A4.2 A4.3 A4.4 A4.5
+A01,"What retail banking is, and why banks want it",A1.1 A1.2 A1.3
+A01b,"How retail banking grew, and what makes it succeed",A1.4 A1.5 A1.6
+A02,How a bank organises its retail business: SBU and the other models,A2.1
+A02b,Retail beside corporate banking; when a borrower pays late,A3.1 A3.2
+A03,"What a bank is, its risks, and how banks in India grew",A4.1 A4.2
+A03b,"Profit, profitability and gross profit",A4.3 A4.4 A4.5
 A04,"Operating profit, net profit, ROA, ROE",A4.6 A4.7 A4.8 A4.9 A4.10
 A05,"A branch that earns: cost, income, efficiency",A4.11 A4.12 A4.13 A4.14 A4.15 A4.16
 B01,Maslow and service quality,B1.1 B1.2
