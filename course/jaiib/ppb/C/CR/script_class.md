@@ -1,6 +1,6 @@
 # CR · "A Day without Machines" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Revision of Module C, from its finished classes; every figure taken from them
+- Status: **c1.4 LOCKED (26 Dec 2026)** · revision class, its questions belong to its lessons · last two fresh listeners 8.5 / 8.5 / 9.5 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1 to C9 (revision; the points that past papers asked most).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager), Pampapati (retired clerk) and customers of Module C.
@@ -110,7 +110,7 @@ N024 · The star.
 
 > 1 C: "STAR"
 
-N025 · And in which shape is each one tied to every other one?
+N025 · And in which topology is every computer connected to every other one?
 
 > 1 C: "Every node to every node → ?" · H: 4 s
 
@@ -118,7 +118,7 @@ N026 · In the mesh. It is the safest, and it costs the most.
 
 > 1 C: "MESH: highest fault tolerance, highest cost"
 
-N027 · Which cable is not disturbed by the noise of motors?
+N027 · Which cable is not disturbed by electrical noise from motors?
 
 > 1 C: "Immune to interference?" · H: 4 s
 
@@ -134,7 +134,7 @@ N030 · INFINET. Its hub is in Hyderabad.
 
 > 1 C: "INFINET, Hyderabad, June 1999"
 
-N031 · And the post office for banks in the whole world. Does it move money too?
+N031 · And SWIFT, the post office for banks in the whole world. Does it move money too?
 
 > 1 C: "SWIFT: moves money?" · H: 4 s
 
@@ -286,7 +286,7 @@ N066 · In the United Kingdom.
 
 ## New things
 
-N067 · All these ways move the money in our accounts. Now a newer kind of money, and other new things. The digital rupee. Whose liability is it, and does it earn interest?
+N067 · All these ways move the money in our accounts. Now to the newer technologies, and first to digital money. The digital rupee. Whose liability is it, and does it earn interest?
 
 > 1 C: "e₹: whose liability? interest?" · H: 6 s
 
@@ -362,13 +362,13 @@ N084 · Confidentiality, integrity, availability.
 
 N085 · Who audits the I-T systems of the bank, and to whom does he report?
 
-> 1 C: "IS auditor reports to?" · H: 5 s
+> 1 C: "IS auditor reports to?" · H: 8 s
 
 N086 · The information systems auditor, to the Audit Committee of the Board.
 
 > 1 C: "IS AUDIT → AUDIT COMMITTEE OF THE BOARD"
 
-N087 · You sign with a key. The private one, or the public one?
+N087 · For a digital signature you need a key. Do you sign with the private one, or the public one?
 
 > 1 C: "Digital signature: which key signs?" · H: 4 s
 

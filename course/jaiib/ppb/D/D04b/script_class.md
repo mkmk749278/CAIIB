@@ -56,7 +56,7 @@ N011 · No. He must also stay out of the decision.
 
 > 1 C: "Disclose AND recuse"
 
-N012 · Between whom can it happen? Between the bank and a customer. Between two customers, if we advise both. Between two of us. And between one of us and a customer.
+N012 · Between whom can it happen? Between the bank and a customer. Between two customers, if we advise both. Between two employees. And between an employee and a customer.
 
 > 1 C: "Bank ↔ client · client ↔ client · employee ↔ employee · employee ↔ client"
 
@@ -78,7 +78,7 @@ N016 · Then it turns out, the firm belongs to his nephew. What is right?
 
 > 1 C: "Right way?"
 
-N017 · The bank compares all offers by the same points, price, quality, service.
+N017 · The bank compares all offers in the same way, by price, quality and service.
 
 > 1 C: "Choose by MERIT: cost, quality, clear criteria"
 
@@ -132,7 +132,7 @@ N029 · No.
 
 > 1 C: "Ordinary course + arm's length"
 
-N030 · Which accounting standard is about related parties?
+N030 · In the older series, the A-S, which number is about related parties?
 
 > 1 C: "Related party disclosures → AS?" · H: 4 s
 
@@ -162,7 +162,7 @@ N036 · That is open, or direct, discrimination. There is a quieter one, called 
 
 > 1 C: "DIRECT (open) · INDIRECT (a neutral rule that shuts some out)"
 
-N037 · All meetings are at eight in the evening. No word about mothers. But it is they who can never come.
+N037 · All meetings are at eight in the evening. Nobody says a word about mothers. But mothers are the ones who can never come.
 
 > 1 C: "Meetings at 8 PM → who is shut out?"
 
@@ -202,7 +202,7 @@ N045 · Within ten days after finishing the inquiry, its report must be on the e
 
 N046 · It happened on the second of May. Until when can she complain?
 
-> 1 C: "Incident 2 May → complaint until?" · H: 5 s
+> 1 C: "Incident 2 May → complaint until?" · H: 7 s
 
 N047 · Until the second of August.
 
@@ -218,7 +218,7 @@ N049 · No. It must be a woman.
 
 ## A face for the bank
 
-N050 · All that happens behind the counter. What does the customer see of it? Halamma, who cleans our branch, is mopping at the door, and an old man asks her the way to the pension desk. She puts down her bucket, and she goes with him.
+N050 · Whether a bank is fair inside, the customer soon feels it at the counter. Look at Halamma. She cleans our branch, and she is mopping at the door. An old man asks her the way to the pension desk. She puts down her bucket, and she goes with him.
 
 > 1 C: "Halamma helps an old man"
 
@@ -230,7 +230,7 @@ N052 · So you do not make promises that you cannot keep, like a clerk saying a 
 
 > 1 C: "No promises without authority"
 
-N053 · For the seniors it counts twice. People do what they do, and not what they say.
+N053 · For the seniors it counts twice. The staff copy what their seniors do, not what they say.
 
 > 1 C: "Leaders: TONE AT THE TOP, and in the middle"
 
@@ -238,7 +238,7 @@ N054 · And a fair bank looks after its people, from the first day to the last o
 
 > 1 C: "HR ETHICS: fair recruitment, appraisal, pay, safety, privacy, hearing"
 
-N055 · The high salaries too must not make people greedy. In private banks a large part of the bonus of the top people is paid only after three years.
+N055 · Even the bonus must be fair. If the top people get all of it at once, they may take risks for a quick profit. So in private banks a large part of their bonus is paid later, over at least three years.
 
 > 1 C: "Top pay in private banks: at least 60 % of variable pay DEFERRED for 3 years or more · cap 300 % of fixed pay"
 
@@ -314,11 +314,11 @@ N072 · About related party disclosures.
 
 > 1 C: "Related Party Disclosures"
 
-N073 · Four. Between whom can a conflict arise: only bank and customer, or also between two employees?
+N073 · Four. Can a conflict of interest also arise between two employees?
 
 > 1 C: "4. Only bank ↔ customer, or also employees?" · H: 5 s
 
-N074 · Also between employees.
+N074 · Yes.
 
 > 1 C: "All of these"
 
@@ -326,7 +326,7 @@ N075 · Five. What is the minimum number of employees for an office to need an I
 
 > 1 C: "5. Internal Committee from?" · H: 5 s
 
-N076 · From ten.
+N076 · Ten.
 
 > 1 C: "10 employees"
 
@@ -336,7 +336,7 @@ N077 · The desk is empty, and three quick questions. One. The two words for the
 
 > 1 C: "Memory 1: two steps?" · H: 7 s
 
-N078 · Disclosure and recusal. She says it, and she stays out. Second. When does the Board not have to vote on a related party?
+N078 · Disclosure and recusal. She says it, and she stays out. Second. When does the Board not have to vote on a deal with a related party?
 
 > 1 C: "Memory 2: no Board vote when?" · H: 8 s
 

@@ -18,7 +18,7 @@ N002 · It is Bhargavi, and she rattles at our doors. Not at the vault door, but
 
 > 1 C: "INFORMATION SYSTEMS AUDITOR"
 
-N003 · You were asked who checks the computers of a bank, and to whom he reports. Now you see her at work.
+N003 · You were asked who checks the computers of a bank, and to whom that person reports. Now you see her at work.
 
 > 1 C: "Homework: who checks the computers of a bank, and to whom does he report?"
 
@@ -28,11 +28,11 @@ N004 · Before she came, the bank gave her an audit mandate. That is a letter th
 
 > 1 C: "LETTER OF AUDIT (engagement letter): objective, scope, duties, time · BEFORE the audit"
 
-N005 · Her work is an information systems audit, an I-S audit. She collects proofs, and then she judges.
+N005 · Her work is an information systems audit, an I-S audit. She collects evidence, and then she judges.
 
 > 1 C: "IS AUDIT: collects and evaluates EVIDENCE on computer controls"
 
-N006 · She has two questions. Is everything safe? And is it worth its money?
+N006 · She has two questions. Is everything safe? And do the systems do their work well, for the money that they cost?
 
 > 1 C: "1. Assets and data SAFE? · 2. Resources used EFFICIENTLY and effectively?"
 
@@ -54,15 +54,15 @@ N010 · No. He reports it, others mend it.
 
 ## Three ways to look
 
-N011 · So how does she collect her proofs? There are three ways. The first is the easiest. You look at what goes in and what comes out, and you do not open the box. That is auditing around the computer.
+N011 · So how does she collect her evidence? There are three ways. The first is the easiest. You look at what goes in and what comes out, and you do not open the box. That is auditing around the computer.
 
 > 1 C: "AROUND the computer: only input and output, black box"
 
-N012 · For our core banking that is not enough. So she looks into the box, how it calculates. Through the computer.
+N012 · For our core banking that is not enough. So she looks into the box, and checks how it calculates. That is auditing through the computer.
 
 > 1 C: "THROUGH the computer: tests the programme and its checks"
 
-N013 · And sometimes she lets another programme read all entries of a year, in one night. With the computer.
+N013 · And sometimes the computer is her helper. Her own audit software reads all entries of a year in one night, and shows her the strange ones. That is auditing with the computer.
 
 > 1 C: "WITH the computer: audit software (CAAT) checks ALL entries"
 
@@ -80,7 +80,7 @@ N016 · To look through the computer, she needs to see what happened inside it. 
 
 > 1 C: "Who changed it?"
 
-N017 · Keerthana does not remember. But the system does. It has written down each step, who, when, and at which desk.
+N017 · Our officer Keerthana does not remember. But the system does. It has written down each step, who, when, and at which desk.
 
 > 1 C: "AUDIT TRAIL"
 
@@ -142,15 +142,15 @@ N031 · Among other things it said, each bank needs a separate department for in
 
 > 1 C: "Separate security function · CLASSIFY data by how sensitive they are"
 
-N032 · In one paper they asked what is not from it. Look for the option that makes the bank less safe. For example, letting everyone use pen drives. No committee would write that.
+N032 · One paper gave a list, and asked which advice did not come from this committee. Look for the option that makes the bank less safe. Pen drives for everybody, for example. No committee would write that.
 
 > 1 C: "NOT a guideline: access for an INDEFINITE period · unrestricted use of media"
 
-N033 · Access for ever, sorting of data, a separate department. Which one is not from that committee?
+N033 · Access rights that never end, data sorted by secrecy, a separate security department. Which one is not from that committee?
 
 > 1 C: "Access for ever · classify data · separate function → not a guideline?" · H: 6 s
 
-N034 · Access for ever.
+N034 · Access rights that never end.
 
 > 1 C: "Access must be limited in time"
 
@@ -168,7 +168,7 @@ N037 · While he looks around, we watch him. How does he come, what does he do? 
 
 > 1 C: "Detects early · turns attacks away · teaches us their tricks"
 
-N038 · And a room full of screens collects all such signs, from everywhere. The programme in it is called S-I-E-M.
+N038 · One trap is not enough, so another programme collects the security alerts from every server and every branch, in one room full of screens. It is called S-I-E-M.
 
 > 1 C: "SIEM = SECURITY INFORMATION AND EVENT MANAGEMENT: collects and connects all logs"
 
