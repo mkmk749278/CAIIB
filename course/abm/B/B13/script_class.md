@@ -1,6 +1,6 @@
 # B13 · "Is Every Quarrel Bad? Conflict: Concept, Types, Reasons, and Phases" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8/8/9/8.5, every point fixed · from Gemini r1.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8/8/9/8.5, every point fixed · from Gemini r1. · second listen before recording, 27 Dec 2026, r7: 8 / 8 / 9 / 9, mended
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B13 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (B6.1–B6.5) + bank.csv (all B6.1–B6.5 and conflict rows). Course order: B12 → B13 → B14.
 
@@ -128,7 +128,7 @@ N023 · Dysfunctional conflict is destructive. If Jignesh starts calling Madhavi
 
 > 1 G: far right of Inverted-U curve "High Dysfunctional Conflict → hostility, stress, breakdown" [F2]
 
-N024 · Look at the far side where conflict is zero. People nod along to every weak proposal just to stay polite — apathy sets in, and performance stays low there too.
+N024 · Now imagine the other extreme, where conflict is zero. People nod along to every weak proposal just to stay polite — apathy sets in, and performance stays low there too.
 
 > 1 G: far left of Inverted-U curve "Zero / Too Little Conflict → apathy, complacency, groupthink" [F2]
 
@@ -366,7 +366,7 @@ N081 · Track three is the five-phase communication list that also appears in pa
 
 > 1 G: track 3 "5-Phase Communication List: 1. Prelude → 2. Triggering Event → 3. Initiation → 4. Differentiation → 5. Resolution" [F11]
 
-N082 · Let us walk through those five phases on the card. Phase one is Prelude, the backdrop that makes a clash possible: the setting, poor coordination, and differences in culture or religion, education or background.
+N082 · Let us walk through those five phases one by one. Phase one is Prelude, the backdrop that makes a clash possible: the setting, poor coordination, and differences in culture or religion, education or background.
 
 > 1 N: "Prelude: background climate & dissimilarities (culture, background, coordination gaps)" [F11]
 
@@ -390,7 +390,7 @@ N087 · Quick check on the three lists. An exam question asks which stage immedi
 
 > 1 N: "Check 4: stage right after Frustration → which scholar's list, and which stage?" · H: 7 s
 
-N088 · It is using Kenneth Thomas's four-stage model, and the stage right after Frustration is Conceptualisation — where each side frames the problem and thinks through its options before acting. Thomas calls that next stage Behaviour.
+N088 · It is using Kenneth Thomas's four-stage model, and the stage right after Frustration is Conceptualisation — where each side frames the problem and thinks through its options before acting. Only after Conceptualisation does Thomas move to the third stage, Behaviour.
 
 > 1 N: "Check 4: Kenneth Thomas (4 stages) ✓ · Next stage: Conceptualisation ✓" [F10]
 
@@ -514,9 +514,9 @@ N116 · Triggering Event. And without prelude conditions already present in the 
 
 N117 · Before we wrap up, name the four big parts of our Rajkot day to yourself.
 
-> 1 S: blank Mind Map with "Conflict in a Bank" at centre and 4 empty branches · H: 8 s
+> 1 S: blank Mind Map with "Conflict in a Bank" at centre and 4 empty branches · H: 11 s
 
-N118 · All four parts of our Rajkot day sit together on the card. You have the concept with its twenty per cent time share and inverted-U curve, the main conflict types across levels and focus, the structural causes with perception versus facts, and all three phase lists from Pondy, Thomas, and the prelude track.
+N118 · Here are all four parts of our Rajkot day together. You have the concept with its twenty per cent time share and inverted-U curve, the main conflict types across levels and focus, the structural causes with perception versus facts, and all three phase lists from Pondy, Thomas, and the prelude track.
 
 > 1 M: reveal 4 nodes "Concept, 3 Views & Inverted-U" · "Types & Levels" · "Bank Structural Causes" · "3 Phase Lists (Pondy · Thomas · Prelude)"
 

@@ -60,7 +60,7 @@ Let us see it in a small sum. You put half your money in share A, which has a ri
 
 If they always moved together, the risk of the whole would be the average, fifteen per cent.
 
-But if the correlation is zero, the risk is only about eleven per cent.
+But if the correlation is zero, their ups and downs partly cancel out, so the risk drops to only about eleven per cent.
 
 The expected return is the same in both cases. Only the risk has become smaller.
 
@@ -130,7 +130,7 @@ The second measure uses beta. Beta tells us how strongly a share moves with the 
 
 A beta of one point two means, if the market rises by ten per cent, the share rises by about twelve. And it falls by twelve in the same way.
 
-How do we calculate beta? We divide the covariance of the share with the market by the variance of the market.
+How do we calculate beta? We take how closely the share moves with the market, called covariance, and divide it by how much the market itself moves, called variance.
 
 Now the Treynor ratio. We take the return, minus the risk-free rate, and this time we divide it by beta.
 
@@ -140,7 +140,7 @@ Seven and a half.
 
 And the third measure asks, did he earn more than we could expect at this risk? The extra part is called alpha, or Jensen's alpha.
 
-What could we expect? The risk-free rate, plus beta times the extra return of the market.
+What return could we expect? Take the risk-free rate, plus beta times the market's extra return above the risk-free rate.
 
 The market made twelve per cent, which is six more than the risk-free rate. One point two times six is seven point two. Add the six, and we expect thirteen point two.
 

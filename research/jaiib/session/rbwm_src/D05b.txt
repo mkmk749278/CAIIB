@@ -20,7 +20,7 @@ Zero means they have nothing to do with each other. Minus one means one goes up 
 As long as the correlation is below plus one, mixing them lowers the risk. || Below + 1: risk becomes LESS
 Let us see it in a small sum. You put half your money in share A, which has a risk of twenty per cent. The other half goes into share B, with a risk of ten per cent. || Half in A (risk 20 %) · half in B (risk 10 %) · risk = standard deviation
 If they always moved together, the risk of the whole would be the average, fifteen per cent. || Correlation + 1 → 15 %
-But if the correlation is zero, the risk is only about eleven per cent. || Correlation 0 → 11.18 %
+But if the correlation is zero, their ups and downs partly cancel out, so the risk drops to only about eleven per cent. || Correlation 0 → 11.18 %
 The expected return is the same in both cases. Only the risk has become smaller. || Same return, less risk
 Ice cream and cold drinks. Ice cream and umbrellas. Which pair gives Ganesh the steadier income? || Ice + cold drinks · ice + umbrellas → which pair is calmer? || 6
 Ice cream and umbrellas. || Ice + umbrellas
@@ -59,12 +59,12 @@ What is the Sharpe ratio? || (15 − 6) ÷ 12 = ? || 9
 Zero point seven five. || 0.75
 The second measure uses beta. Beta tells us how strongly a share moves with the market. A beta of one means it moves just like the market. || BETA: 1 = moves with the market
 A beta of one point two means, if the market rises by ten per cent, the share rises by about twelve. And it falls by twelve in the same way. || 1.2 = market ± 10 % → share ± 12 %
-How do we calculate beta? We divide the covariance of the share with the market by the variance of the market. || BETA = covariance with the market ÷ variance of the market
+How do we calculate beta? We take how closely the share moves with the market, called covariance, and divide it by how much the market itself moves, called variance. || BETA = covariance with the market ÷ variance of the market
 Now the Treynor ratio. We take the return, minus the risk-free rate, and this time we divide it by beta. || TREYNOR = (return − safe) ÷ beta
 The return is fifteen, the risk-free rate is six, and beta is one point two. What is the Treynor ratio? || (15 − 6) ÷ 1.2 = ? || 9
 Seven and a half. || 7.5
 And the third measure asks, did he earn more than we could expect at this risk? The extra part is called alpha, or Jensen's alpha. || JENSEN'S ALPHA: more than expected for this beta?
-What could we expect? The risk-free rate, plus beta times the extra return of the market. || EXPECTED = safe + beta × (market − safe)
+What return could we expect? Take the risk-free rate, plus beta times the market's extra return above the risk-free rate. || EXPECTED = safe + beta × (market − safe)
 The market made twelve per cent, which is six more than the risk-free rate. One point two times six is seven point two. Add the six, and we expect thirteen point two. || 6 + 1.2 × (12 − 6) = 13.2 %
 But he made fifteen. What is his alpha? || 15 − 13.2 = ? || 8
 One point eight per cent. That part is his own skill. || Alpha = + 1.8 %

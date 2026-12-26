@@ -24,7 +24,7 @@ N003 · Yes, there must. And Poornima has asked the right man to build it.
 
 ## Doors into the bank
 
-N004 · Before we look at the house, let us count its doors. How does a customer reach us at all?
+N004 · Before we step inside the branch, let us count all the doors. How does a customer reach the bank at all?
 
 > 1 C: "How does a customer reach the bank?"
 
@@ -32,7 +32,7 @@ N005 · There are doors with a person behind them. The branch, and the agent in 
 
 > 1 C: "DIRECT channels: BRANCH · business correspondents and facilitators"
 
-N006 · There are channels with a machine behind them, the A-T-M, and the card swipe machine in a shop.
+N006 · There are channels with a machine behind them, the A-T-M, the card swipe machine in a shop, and the kiosk, a self-service machine with a screen that stands in a branch or a public place.
 
 > 1 C: "Machines: ATM · deposit machine · point of sale · kiosk"
 
@@ -92,7 +92,7 @@ N019 · The link between them. It is only multi-channel.
 
 ## Into the house
 
-N020 · Now up the three steps, into the house. How is a good branch arranged?
+N020 · Now up the three steps, into the branch. How is a good branch arranged?
 
 > 1 C: "Branch layout"
 
@@ -134,7 +134,7 @@ N029 · Every new cash machine since July twenty fourteen must be a talking A-T-
 
 > 1 C: "All NEW ATMs since 1 JULY 2014: TALKING, with BRAILLE keys"
 
-N030 · In the branch there lies a magnifying glass, for those who see badly.
+N030 · The branch also keeps a magnifying glass ready for customers with weak eyesight.
 
 > 1 C: "MAGNIFYING GLASS in every branch"
 
@@ -150,7 +150,7 @@ N033 · Yes. Everything that the others have, too.
 
 > 1 C: "YES: ALL facilities, no discrimination"
 
-N034 · And somebody who, because of an illness of the mind, cannot decide by himself? Then his guardian acts, with a certificate. From the district court, or from the local committee.
+N034 · And what about someone who cannot decide on their own because of mental illness? Then a guardian acts for them, using a certificate from the district court or the local level committee, a small body that each district has for this.
 
 > 1 C: "Mental disability: GUARDIAN with a certificate: district court, or LOCAL LEVEL COMMITTEE (National Trust Act)"
 
@@ -168,7 +168,7 @@ N037 · And for senior citizens above seventy, or those who are ill, the bank pr
 
 ## Small rights
 
-N038 · Next to the door there is a box for cheques. Practical. But nobody may force you to use it.
+N038 · Now three everyday rules that protect every customer. The first is about the cheque box next to the door. It is handy, but nobody can force you to use it.
 
 > 1 C: "Cheque DROP BOX: never compulsory"
 
@@ -194,7 +194,7 @@ N043 · Take the cheque, and give her the receipt.
 
 ## The talking cupboard
 
-N044 · In the corner of the branch stands a self-service machine with a screen, called a kiosk, where you can check your balance, get a statement, or sometimes draw cash.
+N044 · One more door is left, and we have met it already. In the corner of the branch stands the kiosk, where you can check your balance, get a statement, or sometimes draw cash.
 
 > 1 C: "KIOSK: self-service or assisted terminal: balance, statement, cash, information"
 
@@ -202,7 +202,7 @@ N045 · Is this a small branch, then? No. Cash machines, deposit machines and ki
 
 > 1 C: "ATM, e-lobby, deposit machine, POS, kiosk, mobile branch: NOT a BANKING OUTLET"
 
-N046 · You remember, a digital banking unit does. There is a difference, a fixed place with help.
+N046 · You remember, a digital banking unit does. The difference is that it is a fixed place where somebody is there to help you.
 
 > 1 C: "But: digital banking unit = outlet"
 
@@ -228,7 +228,7 @@ N051 · Three to five metres.
 
 > 1 C: "3 to 5 metres"
 
-N052 · The cash machine at the bus stand is from last year, and mute. Is this in order?
+N052 · The cash machine at the bus stand was installed last year, and it has no voice guide. Is that allowed?
 
 > 1 C: "Q2. ATM of last year, silent → in order?" · H: 5 s
 

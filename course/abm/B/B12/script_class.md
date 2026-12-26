@@ -1,6 +1,6 @@
 # B12 · "Finding What a Rating Cannot See" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/8/9/8, every point fixed, r2 9/8.5/9/9 · from Gemini r1.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/8/9/8, every point fixed, r2 9/8.5/9/9 · from Gemini r1. · second listen before recording, 27 Dec 2026, r6: 8.5 / 8.5 / 9 / 8, mended
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B12 + B_status.md + gemini_ABM_DEPTH_BD_r1.md rows B5.3–B5.6. Course order: B11 → B12 → B13.
 
@@ -214,7 +214,7 @@ N044 · Now drop below the waterline. Three deeper layers sit out of sight, yet 
 
 > 1 G: submerged iceberg glows · 3 deep layers appear [F5]
 
-N045 · First below the surface are Self-Concept and Social Roles: a person's attitudes, values, and self-image, such as whether Nirav sees himself as a lone hero who fixes everything himself or as a leader who grows others.
+N045 · First below the surface are Self-Concept and Social Roles: a person's attitudes, values, self-image, and the role they see themselves playing, such as whether Nirav sees himself as a lone hero who fixes everything himself or as a leader who grows others.
 
 > 1 N: "Below waterline 1: Self-Concept & Social Roles (attitudes, values, self-image)" [F5]
 
@@ -260,7 +260,7 @@ N055 · An Assessment Centre is NOT a physical building, a training college, or 
 
 > 1 N: "Assessment Centre = structured method (multiple exercises + multiple assessors + simulations)" [F6]
 
-N056 · Let us catch a second past-exam trap right alongside it. In Human Resources, which broad function does an Assessment Centre belong to? Is it campus recruitment of fresh graduates, employee benefits, or performance management and appraisal?
+N056 · Let us catch a second past-exam trap right alongside it. Now test your instinct on a classic exam trap: in Human Resources, does an Assessment Centre belong to campus recruitment of fresh graduates, employee benefits, or performance management and appraisal?
 
 > 1 N: "Exam trap: Assessment Centre belongs to which HRM area?" · H: 5 s
 
@@ -322,7 +322,7 @@ N070 · Notice what happened across those two days. Jayanth and his fellow asses
 
 N071 · Now two questions in one, so take a moment. First, a candidate is placed alone at a desk with fifteen urgent memos and emails and one hour to decide what to act on, what to delegate, and what to defer — which exercise is this? Second, if a bank holds a one-hour written multiple-choice test in a big hall called "The Regional Assessment Centre," is that an Assessment Centre?
 
-> 1 N: "Check 3: (1) 15 urgent memos in 1 hr = which exercise? (2) 1-hr MCQ in a hall = Assessment Centre?" · H: 10 s
+> 1 N: "Check 3: (1) 15 urgent memos in 1 hr = which exercise? (2) 1-hr MCQ in a hall = Assessment Centre?" · H: 14 s
 
 N072 · First, that is the In-Basket exercise. Second, no — calling a building an "Assessment Centre" does not make a written test one. A real Assessment Centre is a multi-exercise, multi-assessor simulation method, never a single test or a room.
 
@@ -446,7 +446,7 @@ N100 · Role Play, inside Performance Management and Appraisal. The mistake to a
 
 N101 · Question Five. In the final interview, Tanmay says, "Ritika, imagine a branch under you misses its deposit target next quarter — what would you do?" Sabita gently stops him and says that question breaks the rule of a Behavioural Event Interview. Why is Sabita right, and what should Tanmay ask instead?
 
-> 1 N: "Case Q5: 'What would you do next quarter?' → why does this break BEI & what should Tanmay ask?" · H: 10 s
+> 1 N: "Case Q5: 'What would you do next quarter?' → why does this break BEI & what should Tanmay ask?" · H: 13 s
 
 N102 · Sabita is right because Tanmay asked a hypothetical future question, which invites rehearsed textbook answers. In a Behavioural Event Interview, Tanmay must ask about a real past incident — for example, "Tell me about a real quarter when your branch fell behind target, and walk me through what you did." A "what would you do" question is never a STAR question. STAR only works on real past events.
 

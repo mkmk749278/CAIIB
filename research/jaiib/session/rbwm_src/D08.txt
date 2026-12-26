@@ -22,14 +22,14 @@ A necklace, a used cupboard, the rice in a grocer's shop. Which one is a capital
 The necklace. || Jewellery
 ## Twelve or twenty-four
 Second, how long did he hold it? That decides whether the gain is long-term or short-term. || LONG-TERM or SHORT-TERM? (asked 14 times)
-Today there are only two limits. For listed shares, equity mutual funds and zero coupon bonds, it is twelve months. || 12 MONTHS: LISTED shares, equity FUNDS, ZERO COUPON bonds
+Today there are only two limits. For listed shares, equity mutual funds, and zero coupon bonds, bonds sold at a discount with no regular interest, it is twelve months. || 12 MONTHS: LISTED shares, equity FUNDS, ZERO COUPON bonds
 For everything else, a house, land, gold, unlisted shares, it is twenty-four months. || 24 MONTHS: house, land, GOLD, UNLISTED shares, all else
 If you held it for longer than the limit, the gain is long-term. If not, it is short-term. || MORE than that = long-term
 One man held gold for eighteen months. Another held listed shares for eighteen months. Which of the two has a long-term gain? || Gold 18 months · listed shares 18 months → long-term? || 7
 The one with the listed shares. || Listed shares
 And a case from the paper. A flat in Mumbai was bought in June twenty twenty-two, and sold in March twenty twenty-four. || Flat: bought 1 June 2022, sold 15 March 2024
 Is that gain long-term, or short-term? || Long or short? || 7
-Short-term. It is less than twenty-two months. || Short-term: 21½ months
+Short-term. It is less than twenty-two months, which is below the twenty-four-month limit for a house. || Short-term: 21½ months
 ## How large is the gain?
 Now, how do we calculate the gain? We start with the sale price. || SALE PRICE
 We subtract the costs of selling, like the broker's fee. Then the purchase price, and the cost of any improvements. || − selling costs − COST − IMPROVEMENTS
@@ -87,7 +87,7 @@ He sold a field in a village, far from any town, with a gain of nine lakh. How m
 Nothing. Such land is not a capital asset. || Nil: not a capital asset
 And Mr Vaz, the manager, says, for gold you can still use indexation. Is that right? || Q4. Gold: indexation today? || 5
 No. Only for land and buildings that were bought before July twenty twenty-four. || No
-His sister can sell her plot today for fifty-seven lakh, or in a year for seventy lakh. A fund would give her eight per cent on the fifty-seven. Tax aside, should she sell now, or wait? || Case: 57 lakh now + fund at 8 % · or 70 lakh in a year? (tax aside) || 7
+One quick wealth-planning check to finish the visit: his sister can sell her plot today for fifty-seven lakh, or in a year for seventy lakh. A fund would give her eight per cent on the fifty-seven. Tax aside, should she sell now, or wait? || Case: 57 lakh now + fund at 8 % · or 70 lakh in a year? (tax aside) || 7
 Wait. Fifty-seven lakh would grow only to about sixty-one lakh fifty-six thousand. || 57 × 1.08 = Rs 61.56 lakh < 70 lakh
 ## Five questions, the way they come in the paper
 Now five quick questions, the way the exam asks them. One. After how many months is the gain on a house long-term? || 1. House: long-term after? || 5

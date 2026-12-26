@@ -62,7 +62,7 @@ The third slab is also four lakh, at ten per cent. How much tax is that? (pause 
 
 Forty thousand rupees.
 
-Now Ganesh. Four lakh are free. On the remaining one lakh forty thousand he would pay five per cent, seven thousand rupees.
+Now look at Ganesh. His first four lakh is free of tax. On the remaining one lakh forty thousand he would pay five per cent, seven thousand rupees.
 
 But then comes the rebate. If the total income is not more than twelve lakh, the whole tax is cancelled, up to sixty thousand rupees.
 
@@ -80,13 +80,13 @@ But the rebate does not cancel the tax on gains from shares, or on lottery prize
 
 And what if the income is ten thousand rupees above twelve lakh? Then marginal relief helps. The tax cannot be more than the income above twelve lakh, so at most ten thousand.
 
-Somebody has an income of twelve lakh thirty thousand. How much tax does he pay at most, before the cess? (pause 8 seconds)
+Somebody has an income of twelve lakh thirty thousand. How much tax does he pay at most, before the small extra charge called cess, which we meet a little later? (pause 8 seconds)
 
 Thirty thousand.
 
 The old regime has only four slabs, and the rates rise quickly.
 
-Two and a half lakh are free. Up to five lakh, five per cent. Up to ten lakh, twenty per cent. And above that, thirty.
+The first two and a half lakh is free. From two and a half to five lakh, five per cent. From five to ten lakh, twenty per cent. And above ten lakh, thirty per cent.
 
 Older people get a larger free slab here. From the age of sixty it is three lakh, and from eighty it is five lakh.
 
@@ -108,7 +108,7 @@ First the new regime. Fifteen lakh minus seventy-five thousand is fourteen lakh 
 
 The second slab gives twenty thousand, the third gives forty thousand. In the fourth slab there are two lakh twenty-five thousand left, at fifteen per cent.
 
-How much tax is that for the fourth slab, and how much for all of them together? (pause 12 seconds)
+How much tax is that for the fourth slab, and how much for all of them together? (pause 16 seconds)
 
 Thirty-three thousand seven hundred and fifty for the fourth slab. Together ninety-three thousand seven hundred and fifty.
 
@@ -118,7 +118,7 @@ That makes ninety-seven thousand five hundred.
 
 Now the old regime. She subtracts fifty thousand, one and a half lakh, and two lakh. Eleven lakh remain.
 
-The slabs give twelve and a half thousand, one lakh, and thirty thousand. That is one lakh forty-two thousand five hundred.
+The two and a half lakh at five per cent give twelve and a half thousand. The five lakh at twenty per cent give one lakh. And the last one lakh, at thirty per cent, gives thirty thousand. That is one lakh forty-two thousand five hundred.
 
 With the cess, it is one lakh forty-eight thousand two hundred.
 
@@ -126,13 +126,13 @@ Ninety-seven thousand five hundred in the new regime, or one lakh forty-eight th
 
 The new one. She saves more than fifty thousand rupees.
 
-So here is the rule. With few deductions, take the new regime. Only with very many deductions, compare it with the old one.
+So here is the rule. With few deductions, take the new regime. Only when you have large deductions should you compare it with the old regime.
 
 People with a very high income also pay a surcharge. That is an extra charge on the tax.
 
 Above five crore rupees it is twenty-five per cent in the new regime, and thirty-seven in the old one.
 
-And companies? They have no slabs. They pay one flat rate on their profit, the corporate tax.
+Now step away from individuals for a moment: what about companies? They have no slabs, and they pay one flat rate on their profit, called corporate tax.
 
 It is twenty-two per cent, if the company gives up all special deductions.
 
@@ -146,7 +146,7 @@ At what rate does a foreign company pay income tax today? (pause 5 seconds)
 
 Thirty-five per cent.
 
-Now some practice. In Bhainsa, Nikitha of Suddavagu Commercial Bank calculates the tax for four people in the queue. All of them are in the new regime.
+Now some practice. In Bhainsa, Nikitha of Suddavagu Commercial Bank has four tax questions waiting at her counter, all under the new regime.
 
 A teacher has a salary of twelve lakh sixty thousand. How much tax does he pay? (pause 9 seconds)
 

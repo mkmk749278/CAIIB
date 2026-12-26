@@ -62,7 +62,7 @@ The necklace.
 
 Second, how long did he hold it? That decides whether the gain is long-term or short-term.
 
-Today there are only two limits. For listed shares, equity mutual funds and zero coupon bonds, it is twelve months.
+Today there are only two limits. For listed shares, equity mutual funds, and zero coupon bonds, bonds sold at a discount with no regular interest, it is twelve months.
 
 For everything else, a house, land, gold, unlisted shares, it is twenty-four months.
 
@@ -76,7 +76,7 @@ And a case from the paper. A flat in Mumbai was bought in June twenty twenty-two
 
 Is that gain long-term, or short-term? (pause 7 seconds)
 
-Short-term. It is less than twenty-two months.
+Short-term. It is less than twenty-two months, which is below the twenty-four-month limit for a house.
 
 Now, how do we calculate the gain? We start with the sale price.
 
@@ -182,7 +182,7 @@ And Mr Vaz, the manager, says, for gold you can still use indexation. Is that ri
 
 No. Only for land and buildings that were bought before July twenty twenty-four.
 
-His sister can sell her plot today for fifty-seven lakh, or in a year for seventy lakh. A fund would give her eight per cent on the fifty-seven. Tax aside, should she sell now, or wait? (pause 7 seconds)
+One quick wealth-planning check to finish the visit: his sister can sell her plot today for fifty-seven lakh, or in a year for seventy lakh. A fund would give her eight per cent on the fifty-seven. Tax aside, should she sell now, or wait? (pause 7 seconds)
 
 Wait. Fifty-seven lakh would grow only to about sixty-one lakh fifty-six thousand.
 

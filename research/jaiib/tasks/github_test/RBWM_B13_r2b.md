@@ -114,7 +114,7 @@ Lokesh, our cashier, says, my father sent money with a paper, and it always arri
 
 One branch of the bank instructs another branch of the same bank to pay this amount.
 
-It cannot bounce, because it has been paid before.
+A demand draft cannot bounce, because the money is paid to the bank in advance.
 
 The bank owes the money now. So the bank is the debtor, and the holder is the creditor.
 
@@ -138,9 +138,9 @@ What stays behind in this system, the picture or the paper? (pause 5 seconds)
 
 The paper.
 
-Exam questions like to match roads and years. Four are enough.
+Exam questions often ask you to match payment systems with their launch years, and remembering four is enough.
 
-The cheque picture, two thousand eight. Mobile banking, the same year in October.
+Cheque truncation started in two thousand eight, and mobile banking began in October of the same year.
 
 IMPS, twenty ten. U-P-I, twenty sixteen.
 
@@ -156,7 +156,7 @@ If the mistake was yours, say you told somebody your PIN, you bear the whole los
 
 What disappears after your report is our loss.
 
-And if it was neither of us, but somewhere on the road, then you have three working days. If you tell us in that time, you bear nothing.
+And if the fault was neither yours nor the bank's, a breach somewhere on the road, you have three working days to report it and bear nothing.
 
 From the fourth to the seventh day, you bear a part, up to a limit. And after seven days, the policy of the bank's board decides.
 

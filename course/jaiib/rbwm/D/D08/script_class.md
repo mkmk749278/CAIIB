@@ -66,7 +66,7 @@ N013 · Second, how long did he hold it? That decides whether the gain is long-t
 
 > 1 C: "LONG-TERM or SHORT-TERM? (asked 14 times)"
 
-N014 · Today there are only two limits. For listed shares, equity mutual funds and zero coupon bonds, it is twelve months.
+N014 · Today there are only two limits. For listed shares, equity mutual funds, and zero coupon bonds, bonds sold at a discount with no regular interest, it is twelve months.
 
 > 1 C: "12 MONTHS: LISTED shares, equity FUNDS, ZERO COUPON bonds"
 
@@ -94,7 +94,7 @@ N020 · Is that gain long-term, or short-term?
 
 > 1 C: "Long or short?" · H: 7 s
 
-N021 · Short-term. It is less than twenty-two months.
+N021 · Short-term. It is less than twenty-two months, which is below the twenty-four-month limit for a house.
 
 > 1 C: "Short-term: 21½ months"
 
@@ -316,7 +316,7 @@ N073 · No. Only for land and buildings that were bought before July twenty twen
 
 > 1 C: "No"
 
-N074 · His sister can sell her plot today for fifty-seven lakh, or in a year for seventy lakh. A fund would give her eight per cent on the fifty-seven. Tax aside, should she sell now, or wait?
+N074 · One quick wealth-planning check to finish the visit: his sister can sell her plot today for fifty-seven lakh, or in a year for seventy lakh. A fund would give her eight per cent on the fifty-seven. Tax aside, should she sell now, or wait?
 
 > 1 C: "Case: 57 lakh now + fund at 8 % · or 70 lakh in a year? (tax aside)" · H: 7 s
 

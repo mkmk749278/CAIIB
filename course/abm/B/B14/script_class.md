@@ -1,6 +1,6 @@
 # B14 · "Which Way Out of a Quarrel? Conflict Resolution and Negotiation" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 9/9/9/8.5, every point fixed · from Gemini r1. Part 2 (from_gemini_ABM_SCRIPT_B14_r1_part2.md) accompanies this script with opened primary sources, full bank.csv coverage (B6.6–B6.8 and mis-tagged rows), double-checked rupee sums, and blind-listening log.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 9/9/9/8.5, every point fixed · from Gemini r1. Part 2 (from_gemini_ABM_SCRIPT_B14_r1_part2.md) accompanies this script with opened primary sources, full bank.csv coverage (B6.6–B6.8 and mis-tagged rows), double-checked rupee sums, and blind-listening log. · second listen before recording, 27 Dec 2026, r7: 8.5 / 8 / 9 / 8.5, mended
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B14 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (rows B6.6–B6.8). Course order: B13 → B14 → B15.
 
@@ -102,7 +102,7 @@ N017 · Past exams have also tested a short three-step sequence for resolving wo
 
 > 1 C: "LTR = Listen, Talk, Resolve (three-step sequence as asked in past exams; Dec 2025 & Jun 2026)"
 
-N017a · One paper wrote the middle step as mediate: listen, mediate, resolve. It is the same order. In mediation, a neutral person helps the two sides to agree, but does not decide for them.
+N017a · In one past paper, the middle step was written as mediate instead of talk: listen, mediate, resolve. It is the same order. In mediation, a neutral person helps the two sides to agree, but does not decide for them.
 
 
 > 1 C: "listen → talk / mediate → resolve" · 2 N: "mediator helps, does not decide"
@@ -114,7 +114,7 @@ N017b · If the neutral person does decide, and both must accept it, that is arb
 
 N018 · Quick check. Suppose a branch head settles a leave clash by cutting both officers' requested holidays in half, and both leave the room unhappy. Under Follett's framework, which method was used, and why did Follett warn against relying on it?
 
-> 1 C: "Check 1: Both officers' leave cut in half — which Follett method, and why does it fail?" · 2 H: 7 s
+> 1 C: "Check 1: Both officers' leave cut in half — which Follett method, and why does it fail?" · 2 H: 9 s
 
 N019 · That is Compromise, because both sides gave up part of what they wanted. Follett warned that Compromise does not settle the root desire, so the same conflict returns later in another form.
 
@@ -232,7 +232,7 @@ N046 · Move straight up to one-nine, and you find Country Club Management: low 
 
 > 1 G: plot "(1,9) Country Club Management" top-left [F3]
 
-N047 · Cross over to the bottom corner at nine-one: Authority-Compliance Management. High concern for production, low concern for people — strict schedules and hard numbers, while morale and trust wear down.
+N047 · Cross over to the bottom-right corner at nine-one: Authority-Compliance Management. High concern for production, low concern for people — strict schedules and hard numbers, while morale and trust wear down.
 
 > 1 G: plot "(9,1) Authority-Compliance Management" bottom-right [F3]
 
@@ -240,7 +240,7 @@ N048 · Right in the centre sits five-five, Middle-of-the-Road Management: moder
 
 > 1 G: plot "(5,5) Middle-of-the-Road Management" centre [F3]
 
-N049 · At the top corner, nine-nine, stands Team Management: high concern for both production and people, building shared commitment, trust, and high performance together.
+N049 · At the top-right corner, nine-nine, stands Team Management: high concern for both production and people, building shared commitment, trust, and high performance together.
 
 > 1 G: plot "(9,9) Team Management" top-right [F3]
 
@@ -318,7 +318,7 @@ N067 · Now ask the key question: is there a Zone of Possible Agreement, or ZOPA
 
 > 1 C: "ZOPA = Zone of Possible Agreement (overlap between both reservation prices)" [F8]
 
-N068 · Let us check on the basic calculator. Borrower's ceiling is nine crore rupees; bank's floor is seven point five crore rupees. Key in nine, minus, seven point five, equals: one point five crore rupees.
+N068 · Let us check on the basic calculator. Borrower's ceiling is nine crore rupees; bank's floor is seven point five crore rupees. Subtract seven point five from nine, and you get one point five crore rupees.
 
 > 1 B: calc "9 − 7.5 = 1.5" → "ZOPA = ₹7.5 cr to ₹9.0 cr (width ₹1.5 cr)"
 
@@ -326,7 +326,7 @@ N069 · Let us verify a second way by adding the width back to the bank's floor.
 
 > 1 B: check 2 "7.5 + 1.5 = 9.0 ✓ · Positive ZOPA exists"
 
-N070 · What about Srinivas's opening offer of six crore rupees? Seven point five minus six equals one point five crore rupees below the bank's floor — verified as six plus one point five equals seven point five. Keshav rejects six crore, yet stays at the table because a real zone exists above seven point five crore.
+N070 · What about Srinivas's opening offer of six crore rupees? Six crore sits one point five crore below the bank's seven point five crore floor — because six plus one point five is seven point five. Keshav rejects six crore, yet stays at the table because a real zone exists above seven point five crore.
 
 > 1 N: "₹6.0 cr is ₹1.5 cr below Bank floor (7.5 − 6.0 = 1.5; check 6.0 + 1.5 = 7.5) → reject offer, keep negotiating"
 
@@ -440,7 +440,7 @@ N096 · Active listening — understanding each side's real concern before propo
 
 N097 · Five: compare Distributive and Integrative negotiation on two things — how they treat the pie, and how long the relationship is meant to last.
 
-> 1 C: "R5: Distributive vs Integrative — payoff structure & relationship horizon?" · 2 H: 7 s
+> 1 C: "R5: Distributive vs Integrative — payoff structure & relationship horizon?" · 2 H: 9 s
 
 N098 · Distributive negotiation divides a fixed pie in a win-lose, short-term exchange. Integrative negotiation works with a variable, expandable pie for mutual gain in a long-term relationship.
 
@@ -450,7 +450,7 @@ N098 · Distributive negotiation divides a fixed pie in a win-lose, short-term e
 
 N099 · Before we close, name the four big frameworks of today's class to yourself.
 
-> 1 M: blank 4-block lesson map on screen · 2 H: 8 s
+> 1 M: blank 4-block lesson map on screen · 2 H: 10 s
 
 N100 · Every framework from today fits together cleanly: Follett's three ways with LTR, Thomas Kilmann's five modes across Assertiveness and Cooperativeness, Blake and Mouton's production first coordinates from one one to nine nine, and your BATNA exit door framing the shared ZOPA room.
 

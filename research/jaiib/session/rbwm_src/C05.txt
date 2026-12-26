@@ -12,7 +12,7 @@ Last time you were asked, how do you keep a customer for twenty years? Basheer p
 A bank has a notebook like this too. Only, it is too big for any table. || The bank's notebook
 ## The notebook
 It is called customer relationship management, C-R-M. || CUSTOMER RELATIONSHIP MANAGEMENT (CRM)
-Many people think that C-R-M is a computer programme. It is not. The programme is only the paper of the notebook. || NOT just software
+Many people think that C-R-M is just a software programme. It is not. The software is only the paper of the notebook. || NOT just software
 C-R-M is a business strategy. It brings together people, processes, and technology. || A business STRATEGY: PEOPLE + PROCESSES + TECHNOLOGY
 And its aim? To build long and profitable relationships. The bank wins customers, keeps them, and sells them more of what they need. || Goal: PROFITABLE, LONG-TERM relationships: acquire · retain · cross-sell · grow (asked 8 times)
 Earlier the bank saw only accounts. A savings account here, a loan there, and nobody noticed that both belonged to the same person. || Before: separate ACCOUNTS
@@ -29,7 +29,7 @@ Winning a new one. || Acquiring
 ## Three layers
 This big notebook has three layers. The first one does the daily work. It sends messages, plans visits, and notes down calls. That is operational C-R-M. || 1. OPERATIONAL CRM: automates sales, marketing, service
 One part of it focuses on campaigns and promotions, for example sending an e-mail to eligible customers with a pre-approved loan. That part is called marketing C-R-M. || MARKETING CRM (inside it): targeted e-mails, pre-approved loan offers
-The second layer thinks. It searches the data, and asks who will soon need a loan, and who may leave us. That is analytical C-R-M. || 2. ANALYTICAL CRM: DATA MINING, predicts needs, who may leave
+The second layer thinks. It searches the data, a process called data mining, and asks who will soon need a loan, and who may leave us. That is analytical C-R-M. || 2. ANALYTICAL CRM: DATA MINING, predicts needs, who may leave
 And the third layer shares. The branch, the call centre and the app all see the same information. That is collaborative C-R-M. || 3. COLLABORATIVE CRM: shares across branch, call centre, app
 Operational works, analytical thinks, collaborative shares. || Works · thinks · shares
 A bank studies what customers do in the app, in the branch and at the ATM, to find out who may need a personal loan. Which of the three layers is that? || App + branch + ATM data → who needs a loan? Which layer? || 6
@@ -61,19 +61,19 @@ There is also a way to measure whether customers like us, with just one question
 Would you recommend us to a friend? The customer gives a number from zero to ten. || Recommend us? 0 to 10
 Nine and ten are the promoters. They praise us to others. || 9, 10: PROMOTERS
 Seven and eight are the passives. They are satisfied, but they say nothing. || 7, 8: PASSIVES
-And from zero to six, they are the detractors. They speak badly of us. || 0 to 6: DETRACTORS
+And those who give zero to six are the detractors, unhappy customers who may speak badly of us. || 0 to 6: DETRACTORS
 The net promoter score is the percentage of promoters, minus the percentage of detractors. The passives are left out. || NET PROMOTER SCORE (NPS) = % promoters − % detractors
 We ask a hundred people. Fifty-two are promoters, thirty are passives, and eighteen are detractors. What is the net promoter score? || 52 · 30 · 18 → NPS? || 10
 Plus thirty-four. || 52 − 18 = + 34
 The score can lie anywhere between minus a hundred and plus a hundred. || Range: −100 to +100
-And one more difference. Satisfaction can come from one good visit. Loyalty needs many of them. || SATISFACTION: one visit · LOYALTY: many
+Before we practise, remember one more exam difference: satisfaction can come from a single good visit, whereas loyalty is built over many good visits. || SATISFACTION: one visit · LOYALTY: many
 ## Tuni, Tandava Commercial Bank
 Now some practice. In Tuni, Keerthana of Tandava Commercial Bank looks after customers of all kinds. || Case: Tandava Commercial Bank, Tuni · Keerthana
 A teacher has been with the bank for ten years. The bank sends her a birthday greeting and some reward points. What is the aim of that? || Q1. 10-year customer: birthday wish, reward points → aim? || 7
 Retention. The bank wants to keep her. || Retention, loyalty
 A man bought gold for two lakh in one day. The system says, this may be a wedding, offer him a travel loan. What is this kind of selling called? || Q2. Gold for Rs 2 lakh → travel loan offered → ? || 7
 Cross-selling, and at the right moment. || Event-based cross-selling
-Mr Dsilva, the manager, says, we have bought the programme, so now we have C-R-M. Is he right? || Q3. "We bought the program, so we have CRM" → ? || 7
+Mr Dsilva, the manager, says, we have bought the software, so now we have C-R-M. Is he right? || Q3. "We bought the program, so we have CRM" → ? || 7
 No. C-R-M also needs a strategy, trained people, and good processes. || Strategy + people + process + technology
 She asks a hundred customers. Forty are promoters, and forty-five are detractors. What is the net promoter score? || Q4. 40 promoters, 45 detractors → NPS? || 7
 Minus five. || −5

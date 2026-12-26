@@ -1,6 +1,6 @@
 # C05b · "Four million pages" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Building CRM: four pillars, seven steps, four stages, data warehouse and data mining, software features, why it fails, benefits; second part of the plan of C05
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 8.5 / 8.5 / 9.5 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C4.3 to C4.5, C4.7 (implementation of customer relationship management).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Sowmya from the head office, in charge of the new system. Case: Varaha Commercial Bank, Yelamanchili: Akshay, Mrs Menezes.
@@ -176,7 +176,7 @@ N039 · And what can such a system do for the staff every day? Four things. It s
 
 > 1 C: "MARKETING AUTOMATION"
 
-N040 · It plans the day of the sales people. That is sales force automation.
+N040 · It helps the sales team plan their daily visits and follow-ups. That is sales force automation.
 
 > 1 C: "SALES FORCE AUTOMATION"
 
@@ -214,7 +214,7 @@ N048 · The most common reason is that the top management did not support it.
 
 > 1 C: "1. No support from the TOP"
 
-N049 · The second is that everybody treated it as a project of the I-T department.
+N049 · The second is that everybody treated it as just an I-T department project.
 
 > 1 C: "2. Treated as an IT project only"
 
@@ -256,11 +256,11 @@ N058 · And the customer gets quicker answers, and does not have to tell her sto
 
 > 1 C: "CUSTOMER: faster · not repeating · fitting offers"
 
-N059 · Why do banks start with C-R-M in the first place? Because competition is strong, margins are thin, bad loans have grown, and they want to use their staff better.
+N059 · Why do banks start with C-R-M in the first place? Because competition is strong, profit margins are thin, bad loans have grown, and banks want to use their staff better.
 
 > 1 C: "Why: COMPETITION · rising NPAs · fee income · better use of staff and channels"
 
-N060 · Watch out for one common exam trap: better regulatory compliance is not a direct benefit of C-R-M.
+N060 · Watch out for one common exam trap: better regulatory compliance, meaning following RBI rules, is not a direct benefit of C-R-M.
 
 > 1 C: "NOT a direct benefit: better REGULATORY COMPLIANCE (asked)"
 
@@ -354,7 +354,7 @@ N081 · It sets the aims.
 
 ## From memory
 
-N082 · One Rahmath has been deleted. Before we finish, let us check three things from memory. One. What does the data warehouse do, and what does data mining do?
+N082 · One of the two Rahmath records has now been deleted. Before we finish, let us check three things from memory. One. What does the data warehouse do, and what does data mining do?
 
 > 1 C: "Memory 1: warehouse · mining?" · H: 7 s
 

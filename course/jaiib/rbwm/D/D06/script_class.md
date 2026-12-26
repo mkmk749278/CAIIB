@@ -162,7 +162,7 @@ N036 · It can be an individual, a Hindu undivided family, a company, or a firm.
 
 > 1 C: "INDIVIDUAL · HINDU UNDIVIDED FAMILY (HUF) · COMPANY · FIRM (also LLP)"
 
-N037 · It can be an association of persons, or a local authority like a town council. And the last kind is an artificial juridical person, for example a temple trust.
+N037 · It can be an association of persons, a group coming together to earn, or a local authority like a town council, and the last kind is an artificial juridical person, for example a temple trust.
 
 > 1 C: "ASSOCIATION OF PERSONS · LOCAL AUTHORITY · ARTIFICIAL JURIDICAL PERSON"
 
@@ -220,11 +220,11 @@ N050 · And he does not pay everything at the end of the year. If his tax for th
 
 > 1 C: "ADVANCE TAX: if the tax is Rs 10,000 or more"
 
-N051 · By the fifteenth of June, fifteen per cent. By the fifteenth of September, forty-five. By the fifteenth of December, seventy-five. And by the fifteenth of March, all of it.
+N051 · By the fifteenth of June, fifteen per cent; by the fifteenth of September, forty-five per cent in total; by the fifteenth of December, seventy-five per cent in total; and by the fifteenth of March, all of it.
 
 > 1 C: "15 JUNE 15 % · 15 SEPTEMBER 45 % · 15 DECEMBER 75 % · 15 MARCH 100 %"
 
-N052 · And if somebody files the return late, there is a fee of up to five thousand rupees. If the total income is not more than five lakh, the fee is one thousand.
+N052 · And if somebody files their income tax return late, there is a fee of up to five thousand rupees, though if the total income is not more than five lakh, the fee is one thousand.
 
 > 1 C: "Late return: Rs 5,000 · income up to Rs 5 lakh: Rs 1,000"
 

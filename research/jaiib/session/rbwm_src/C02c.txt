@@ -22,10 +22,10 @@ And the company must be financially strong, it must maintain a net worth of at l
 The first one was called Indicash. It opened in June twenty thirteen, in a small place near Thane, and belonged to a Tata group company. || First WLA: INDICASH, 27 June 2013, Tata Communications Payment Solutions, Chandrapada (Thane)
 ## What it can do
 For Zubeida, it works just like another bank's A-T-M. Her visits count among her free monthly transactions. || Counts among the free visits to OTHER banks
-The company may not charge her anything itself. It earns its income from the interchange fee, which her bank pays it, and from advertisements. || NO direct charge to the customer · earns the INTERCHANGE FEE, advertising
+The company may not charge her anything itself. It earns its income from advertisements and from the interchange fee, a small per-transaction fee that her bank pays it. || NO direct charge to the customer · earns the INTERCHANGE FEE, advertising
 She can take money out, with a card or without one. She can also put money in, and pay her bills. || Cash out, also cardless · cash deposit · bill payment
 There is only one thing it cannot sell: mobile recharge vouchers. || NOT: mobile recharge vouchers
-And if her money is debited but does not come out, the usual rule holds. Five days, and then a hundred rupees a day, from her bank. || Failed: T + 5, Rs 100 a day, by the card bank
+And if her money is debited but no cash comes out, the usual failed-transaction rule holds: her bank must reverse it within five days, or pay her a hundred rupees a day in compensation. || Failed: T + 5, Rs 100 a day, by the card bank
 An old man at the flour mill asks, may this company charge me ten rupees directly? || May the operator charge the customer Rs 10? || 5
 No, it may not. || No
 If a bank ties up with the company, the bank's name may appear there too, but the company's name must be bigger. || Co-branding: bank's name allowed, the OPERATOR's name LARGER
@@ -43,7 +43,7 @@ You pay with it. But you can also get cash there, and many people do not know th
 You can get up to two thousand rupees each time, and up to ten thousand in a month. || CASH AT POS: Rs 2,000 each time · Rs 10,000 a month
 The limit is the same everywhere, in the city and in the village. || SAME in all places (Tier 1 to 6)
 Older questions have one thousand for the cities, and two thousand for the villages. That was the old rule. || Old: Rs 1,000 a day in big towns, Rs 2,000 in small ones
-Which modes will work? A debit card, a full-K-Y-C prepaid wallet, and UPI. || With DEBIT CARD · full-KYC wallet · UPI
+Which modes will work? A debit card, a full-K-Y-C prepaid wallet, one where your identity check is complete, and UPI. || With DEBIT CARD · full-KYC wallet · UPI
 A credit card is not on this list. || Not in the list: credit card
 And the shop may charge one per cent at the most. || Charge: at most 1 %
 Do you have to buy something for it? No. But if you do, the receipt must show the cash separately. || No purchase needed · if both: cash shown SEPARATELY on the receipt

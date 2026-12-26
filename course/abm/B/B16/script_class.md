@@ -1,6 +1,6 @@
 # B16 · "What a Bank Can Learn From Its Own Records" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8.5/9.5/9/9.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B16_r1.md`), form changed and corrected by Claude.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8.5/9.5/9/9.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B16_r1.md`), form changed and corrected by Claude. · second listen before recording, 27 Dec 2026, r7: 8.5 / 9 / 9 / 9, mended
 - Syllabus: B7.6 to B7.9 and the Module B round-up. Facts with opened sources: `gemini_ABM_SCRIPT_B16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · May / June 2027".
 - Story: Narmada Bank, Jaipur Zonal Office and Ajmer branch (illustrative): Raghuveer, Lakshya, Meenal, Devansh. Case: Mahanadi Bank Bilaspur: Pradeep, Nivedita, Rakesh, Shruti.
@@ -26,7 +26,7 @@ N004 · Raghuveer can walk onto a farm, listen to a borrower for ten minutes, an
 
 > 1 N: "Story hook — 32 years of rural credit intuition walking out the gate on retirement day"
 
-N005 · Up at Jaipur Zonal Office, Zonal HR Head Meenal and her Analytics and Learning Lead Devansh face four linked questions shown on the card: auditing HR practices, capturing Raghuveer's wisdom before he leaves, delivering digital training and turning staff numbers into clear decisions.
+N005 · Up at Jaipur Zonal Office, Zonal HR Head Meenal and her Analytics and Learning Lead Devansh face four linked questions: auditing HR practices, capturing Raghuveer's wisdom before he leaves, delivering digital training, and turning staff numbers into clear decisions.
 
 > 1 N: "Lesson roadmap — 1. HR Research & HR Audit | 2. Knowledge Management & SECI | 3. Tech in Training (LMS vs Content) | 4. Four Tiers of HR Analytics + 2 Sums | 5. Module B 16-Class Arc"
 
@@ -94,7 +94,7 @@ N020 · Who leads a bank's formal effort to capture and protect this institution
 
 > 1 N: "Role card — Chief Knowledge Officer (CKO): Leads knowledge capture & sharing to prevent brain drain | Note (seen in class notes): Knowledge workers include creators, handlers, and processors"
 
-N020b · So why does a bank spend money on all this? Past case studies often ask for the main goal, which is better work from employees, sharper decisions, and fresh ideas. If one option says raise employee productivity, and the others say cut cost, or enter new markets, take productivity.
+N020b · So why does a bank spend money on all this? Past case studies often ask for the main goal, which is better work from employees, sharper decisions, and fresh ideas. In an exam question on the main goal of Knowledge Management, choose raising employee productivity over cutting cost or entering new markets.
 
 
 > 1 C: "Goals of KM: employee productivity ↑ · better decisions · innovation" · 2 N: "not: cost-cutting, advertising, market reach"
@@ -158,7 +158,7 @@ N033a · Don't mix up VR and AR. In Virtual Reality, you wear the headset and th
 
 > 1 S: left, officer inside a computer-made vault "VR: all computer" · right, a real counter with floating labels "AR: real + added"
 
-N034 · Past papers have also asked which statements about e-learning are true. It lets learners study at their own pace, can make a lone learner feel isolated, and can be both cost effective at scale and costly to develop upfront, and all three are true.
+N034 · Past papers have also asked which statements about e-learning are true. E-learning lets staff study at their own pace, can make a lone learner feel isolated, and is costly to develop upfront yet cost-effective at scale — and all three statements are true.
 
 > 1 N: "E-learning reality card — Self-paced (True) | Can feel isolating (True) | Cost-effective at scale yet costly to build upfront (True)"
 
@@ -200,7 +200,7 @@ N043 · Tier Four — Prescriptive Analytics asks: "What should we do about it?"
 
 > 1 N: "Tier 4 — Prescriptive: 'What should we do?' (Recommending optimal action — like a doctor's prescription)"
 
-N044 · Now try a quick check before the calculator comes out, which tier forecasts which officers are likely to quit next quarter, and which tier recommends the exact retention step the bank should take?
+N044 · Now try a quick check before the calculator comes out. Which tier forecasts which officers are likely to quit next quarter, and which tier recommends the exact retention step the bank should take?
 
 > 1 N: "Quick check — Forecast flight risk = ? | Recommend retention intervention = ?" · H: 7 s
 
@@ -220,7 +220,7 @@ N048 · Let us work it out step by step. Opening four hundred eighty plus closin
 
 > 1 N: "Sum 1 Solution — Avg Strength = (480 + 520) / 2 = 500 | Attrition Rate = (45 / 500) × 100 = 9.0% | Check: 9% × 500 = 45"
 
-N049 · Sum Two — Training Return on Investment, or ROI. It is the net benefit divided by the cost, times one hundred. Devansh spent four lakh rupees rolling out the digital Agri-Credit training module across Jaipur zone. Over the year, lower documentation errors and faster loan turnarounds produced a measurable benefit of five lakh twenty thousand rupees. Calculate the net benefit and the Training ROI percentage.
+N049 · Sum Two — Training Return on Investment, or ROI. It is the net benefit — meaning total benefit minus the cost — divided by the cost, times one hundred. Devansh spent four lakh rupees rolling out the digital Agri-Credit training module across Jaipur zone. Over the year, lower documentation errors and faster loan turnarounds produced a measurable benefit of five lakh twenty thousand rupees. Calculate the net benefit and the Training ROI percentage.
 
 > 1 N: "Sum 2 — Training Cost = ₹4,00,000 | Measurable Benefit = ₹5,20,000 → Find Net Benefit & Training ROI %" · H: 14 s
 
@@ -252,7 +252,7 @@ N055 · People, Process, Technology, Structure, and Culture — advertising is n
 
 N056 · Question Three. Nivedita deploys a cloud platform that enrols three thousand staff, sends automatic deadline reminders, logs audit-ready completion certificates, and hosts interactive fraud-detection simulations. Separate the LMS from the training content in that sentence.
 
-> 1 N: "Case Q3 — Identify the LMS vs. the training content in Nivedita's rollout" · H: 5 s
+> 1 N: "Case Q3 — Identify the LMS vs. the training content in Nivedita's rollout" · H: 8 s
 
 N057 · The cloud platform handling enrolment, reminders, and completion tracking is the Enterprise LMS. The interactive fraud-detection simulations hosted inside it are the training content.
 

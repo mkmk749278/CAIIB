@@ -82,7 +82,7 @@ N017 · If it is more than fifteen lakh, the second test comes back in a softer 
 
 > 1 C: "Above Rs 15 LAKH → 120 DAYS + 365 in 4 years"
 
-N018 · For these fifteen lakh we do not count the income from foreign countries.
+N018 · When checking that fifteen-lakh limit, we do not count income from foreign countries.
 
 > 1 C: "(income from foreign sources is not counted)"
 
@@ -116,7 +116,7 @@ N025 · For them there is a special rule. An Indian citizen who earns more than 
 
 > 1 C: "DEEMED RESIDENT: Indian CITIZEN · income above Rs 15 LAKH (not foreign) · liable to tax in NO other country"
 
-N026 · This rule is used only if he is not already a resident by his days.
+N026 · This rule applies only if he is not already a resident under the day-count tests.
 
 > 1 C: "Only if not already resident by days · never both"
 
@@ -192,7 +192,7 @@ N043 · But on the rent of his shop in Davanagere, he does.
 
 > 1 C: "Rent of the shop: Indian income"
 
-N044 · And the interest on his N-R-E account, the Non-Resident External account, is exempt.
+N044 · And the interest on his N-R-E account, the Non-Resident External account where he parks his foreign earnings, is exempt from tax in India.
 
 > 1 C: "NRE account interest: EXEMPT"
 

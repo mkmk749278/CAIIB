@@ -53,7 +53,7 @@ It also uses what she tells us herself. Her feedback makes the picture much clea
 Analytics has four levels, and each one answers a question. What has happened? Her deposits have fallen. That is descriptive analytics. || 1. DESCRIPTIVE: what happened?
 Why did it happen? The rent of her shop has gone up. That is diagnostic analytics. || 2. DIAGNOSTIC: why?
 What will happen? In May she will be short of money. That is predictive analytics. || 3. PREDICTIVE: what will happen?
-And what should we do? Offer her a small limit in April. That is prescriptive analytics. || 4. PRESCRIPTIVE: what to do?
+And what should we do? Offer her a small loan limit in April. That is prescriptive analytics. || 4. PRESCRIPTIVE: what to do?
 A programme says, this customer will probably leave us within three months. Which of the four levels is that? || "Will leave in three months" → which level? || 6
 Predictive. || Predictive
 ## The good customer
@@ -67,7 +67,7 @@ One customer paid eleven times yesterday, two lakh in all. Another one was last 
 R, for recency. || Recency
 ## Black bars and chains
 But customer data must also be protected. Mr Kiran's company wants to test the new system with real customers. With their real names, says Rahmath, shocked. || Test with real customer data?
-No. The names and numbers are changed. They look real, but there is no such person. This is called data masking. || DATA MASKING: real-looking, but not real values · for tests, analysis, vendors
+No. The names and numbers are changed so they look like real customer records, though no real person is behind them. This is called data masking. || DATA MASKING: real-looking, but not real values · for tests, analysis, vendors
 So masking keeps data secret. But sometimes the problem is the other way round. Several banks want to share one record, and none of them trusts the other to keep it. For that Mr Kiran shows us blockchain, a digital record book that no single bank controls. || Blockchain
 Every entry is linked to the one before it, like a chain, and many computers keep the same copy. If somebody wants to change one entry, he must change all the later ones too, in every copy. || BLOCKCHAIN: linked blocks, a DISTRIBUTED ledger, many copies
 So nobody can secretly change it, and everybody can see it. We say, it is immutable and transparent. || IMMUTABLE + TRANSPARENT (asked 5 times)

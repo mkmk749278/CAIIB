@@ -146,7 +146,7 @@ N032 · For computers the rate is forty per cent a year. It is always calculated
 
 > 1 C: "COMPUTERS: 40 % a year on the WRITTEN DOWN VALUE"
 
-N033 · A computer system costs fifty lakh rupees. After the first year, thirty lakh are left. How much is left after the second year?
+N033 · A computer system costs fifty lakh rupees. After the first year, thirty lakh is left. How much is left after the second year?
 
 > 1 C: "50 → 30 → ? (40 % each year)" · H: 9 s
 
@@ -208,7 +208,7 @@ N047 · Nothing. The father is a relative.
 
 > 1 C: "Nil"
 
-N048 · If a friend gives you a flat, it is taxed too, at its stamp duty value.
+N048 · If a friend gives you a flat, it is taxed too, based on its stamp duty value, the official government value used for property registration.
 
 > 1 C: "Land or house from a non-relative: taxed at STAMP DUTY VALUE"
 
@@ -218,7 +218,7 @@ N049 · One income goes into no box at all, agricultural income from land in Ind
 
 > 1 C: "AGRICULTURAL income from land in India: EXEMPT"
 
-N050 · It is only used to decide at which rate the other income is taxed.
+N050 · It is only counted while deciding the tax slab rate for your other income.
 
 > 1 C: "(may be used to fix the rate for other income)"
 
@@ -236,7 +236,7 @@ N053 · What is left can be carried forward for eight years. An ordinary busines
 
 > 1 C: "Carry forward: 8 YEARS (house, capital, business)"
 
-N054 · But a loss from speculation can be carried forward only for four years.
+N054 · But a loss from speculation, such as intraday share trading without taking delivery, can be carried forward only for four years.
 
 > 1 C: "SPECULATION loss: 4 YEARS"
 
@@ -338,7 +338,7 @@ N077 · Salaries, house property, business or profession, capital gains, other s
 
 > 1 C: "Memory 2: business loss: years?" · H: 5 s
 
-N078 · For eight years. And the last one. What is the highest rent called that the rent law allows?
+N078 · For eight years. And the last one. What is the highest rent allowed under the rent law called?
 
 > 1 C: "Memory 3: lid on the rent?" · H: 6 s
 

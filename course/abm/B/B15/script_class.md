@@ -1,6 +1,6 @@
 # B15 · "The Staff Records Behind One Login" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8/9/9/8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B15_r1.md`), form changed and corrected by Claude.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8/9/9/8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B15_r1.md`), form changed and corrected by Claude. · second listen before recording, 27 Dec 2026, r7: 9 / 9 / 9 / 9, mended
 - Syllabus: B7.1 to B7.5. Facts with opened sources: `gemini_ABM_SCRIPT_B15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · DPDP Act 2023: main duties in force 18 months after the Rules of Nov 2025, G.S.R. 843(E) of 13 Nov 2025, so from May 2027 (read in secondary copies only; at the freeze read the gazette text and any 2026 change) · May / June 2027".
 - Story: Narmada Bank, Kochi Zonal Office and Aluva branch (illustrative): Bindu, Tomy, Shaji, Sreeja. Case: Satluj Bank Chandigarh: Gurpreet, Simran, Karan, Parul.
@@ -76,7 +76,7 @@ N016 · This brings us to the broader role of Information Technology in HRM. Whe
 
 > 1 N: "Question prompt — What is the first day-to-day gain of IT in HRM?" · H: 5 s
 
-N017 · It cuts clerical drudgery — preparing monthly salaries, tracking leave balances, and filing statutory returns across dispersed branches becomes faster, more uniform, and far less error-prone. Watch out for a classic true-or-false exam trick: IT definitely reduces the drudgery of accounting and salary preparation, so any statement claiming IT fails to reduce payroll drudgery is false.
+N017 · It cuts clerical drudgery — preparing monthly salaries, tracking leave balances, and filing statutory returns across dispersed branches becomes faster, more uniform, and far less error-prone. Watch out for a classic true-or-false exam trick: because IT clearly cuts the drudgery of accounting and salary preparation, mark any statement claiming otherwise as false.
 
 > 1 N: "Key point card — IT in HRM: cuts clerical drudgery (payroll, leave, statutory returns), decentralises access via self-service, keeps data uniform across branches"
 
@@ -88,7 +88,7 @@ N019 · Now stop and ask the opposite question. Bindu's dashboard just flagged A
 
 > 1 N: "Question prompt — Aluva attrition is 20%. Can the software fix it on its own?" · H: 5 s
 
-N020 · No. Technology surfaces the pattern, never the human conversation. Coaching, resolving workplace conflict, building trust, and exercising fair appraisal judgment stay squarely on the manager's shoulders. A study of forty years of research on this says the same: buying software does not make people management good. People and their habits do.
+N020 · No. Technology surfaces the pattern, never the human conversation. Coaching, resolving workplace conflict, building trust, and exercising fair appraisal judgment stay squarely on the manager's shoulders. Forty years of research on this says the same thing: buying software alone does not make people management good. People and their habits do.
 
 > 1 N: "Limit of IT card — IT handles speed, storage, and self-service | Humans handle coaching, conflict, empathy, and appraisal judgment (Bondarouk, Parry & Furtmueller, 2017)"
 
@@ -160,9 +160,9 @@ N035 · Screen Three lets Bindu and top management map digital-banking and risk 
 
 > 1 N: "Screen 3 — Bank-wide digital skills map & internal talent pipeline for 5-year strategy"
 
-N036 · Look at those three screens. Before I name the three levels, sort them yourself. Which screen is routine office work, which one is about long-term bank strategy, and what is Screen Two doing in the middle?
+N036 · Look at those three screens. Before I name the three levels, sort them yourself. Which screen handles routine office work, which one drives long-term bank strategy, and how does Screen Two connect people in the middle?
 
-> 1 N: "Sorting prompt — Screen 1: ? | Screen 2: ? | Screen 3: ?" · H: 7 s
+> 1 N: "Sorting prompt — Screen 1: ? | Screen 2: ? | Screen 3: ?" · H: 9 s
 
 N037 · You have just sorted the three levels of e-HRM. They go back to two researchers, Lepak and Snell, in nineteen ninety-eight. Now the names.
 
@@ -223,7 +223,7 @@ N049 · Once the Act is fully in force, will Narmada Bank need Sreeja's fresh wr
 
 > 1 N: "Question prompt — Does the bank need fresh consent every month to run payroll under the DPDP Act, 2023?" · H: 5 s
 
-N050 · No — Section seven, clause (i) of the Act recognises certain legitimate uses, explicitly covering processing personal data for the purposes of employment or safeguarding the employer from loss or liability.
+N050 · No — under Section seven, clause (i), the Act allows certain legitimate uses, including processing personal data for employment or to protect the employer from loss or liability.
 
 > 1 N: "Section 7(i) card — Certain Legitimate Uses: processing for purposes of employment or safeguarding the employer"
 
@@ -293,7 +293,7 @@ N065 · Five quick ones to finish.
 
 N066 · First: expand the full form of HRMS, and say whether HRIS sits inside HRMS or outside it in standard banking exam questions.
 
-> 1 N: "Rapid 1 — Full form of HRMS + HRIS subset rule" · H: 5 s
+> 1 N: "Rapid 1 — Full form of HRMS + HRIS subset rule" · H: 7 s
 
 N067 · HRMS stands for Human Resource Management System, and HRIS sits inside it as the core employee-record and payroll engine.
 

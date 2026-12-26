@@ -1,6 +1,6 @@
 # B10b · "The Bonus That Broke a Bank" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · blind listening r1 7/9/9/9, r2 9/9/–/9, every point fixed · Full classroom rewrite matching model_script_B05.md: one boardroom story at Triveni Commercial Bank, Mumbai (MD & CEO Siddharth, NRC Chair Nandini, CRO Rohit, Treasury Head Tanvi); desk-prompt → pause → answer → why; ≤ 1 new number per spoken line (outside calculator sums); zero spoken digits; exact teaching order (covered → how much → in what form → when → taken back → control staff → surprise leave); varied turn openings; corrected card-only 150%/50%-of-fixed-pay rule; soft RBI "may not be necessary" wording for cash < ₹25 lakh; Black-Scholes, NED ₹30 lakh & extra MRT tests on cards only; Panchsheel Private Bank Pune 5-mark case.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · blind listening r1 7/9/9/9, r2 9/9/–/9, every point fixed · Full classroom rewrite matching model_script_B05.md: one boardroom story at Triveni Commercial Bank, Mumbai (MD & CEO Siddharth, NRC Chair Nandini, CRO Rohit, Treasury Head Tanvi); desk-prompt → pause → answer → why; ≤ 1 new number per spoken line (outside calculator sums); zero spoken digits; exact teaching order (covered → how much → in what form → when → taken back → control staff → surprise leave); varied turn openings; corrected card-only 150%/50%-of-fixed-pay rule; soft RBI "may not be necessary" wording for cash < ₹25 lakh; Black-Scholes, NED ₹30 lakh & extra MRT tests on cards only; Panchsheel Private Bank Pune 5-mark case. · second listen before recording, 27 Dec 2026, r7: 8.5 / 9 / 9 / 9, mended
 
 - Plan: Unit B4.2 (Part 2) · Course order: B10 → B10b → B11.
 
@@ -58,7 +58,7 @@ N006 · Siddharth leans forward with his first argument: surely these strict Res
 
 > 1 N: "Do RBI compensation rules cover only the MD & CEO, or wider roles?" · H: 5 s
 
-N007 · No, the net is much wider. In private sector banks — and foreign banks with suitable modifications — the rules cover Whole-Time Directors, the MD and CEO, Material Risk Takers, and Control Function staff.
+N007 · No, the net is much wider. In private sector banks — and foreign banks with suitable modifications — the rules cover Whole-Time Directors, the MD and CEO, Material Risk Takers, and Control Function staff like Risk, Compliance, and Internal Audit.
 
 > 1 M: coverage map "Private Sector Banks: WTDs · MD & CEO · Material Risk Takers (MRTs) · Control Function Staff" [F8]
 
@@ -136,7 +136,7 @@ N024 · Keep that step-up in one clear picture: Two hundred is the bridge — ha
 
 N025 · Before moving on, Siddharth asks two quick favours: can we promise a guaranteed bonus to recruit a rival CEO, and can I buy an insurance hedge to protect my bank shares? What does Nandini answer on both?
 
-> 1 N: "Guaranteed joining bonus allowed? · Hedging executive shares allowed?" · H: 6 s
+> 1 N: "Guaranteed joining bonus allowed? · Hedging executive shares allowed?" · H: 9 s
 
 N026 · Guaranteed bonuses are banned — the sole exception is a first-year joining bonus paid strictly in share-linked instruments, never cash. And hedging or insuring your pay to defeat risk alignment is strictly prohibited.
 
@@ -164,7 +164,7 @@ N031 · Now watch a gentle exception for smaller payouts. Suppose a junior Mater
 
 > 1 N: "MRT cash variable bonus = ₹18 lakh (< ₹25 lakh) → mandatory deferral?" · H: 5 s
 
-N032 · Not necessarily. Where the cash component of variable pay is under twenty-five lakh rupees, the Reserve Bank uses soft wording: deferral requirements may not be necessary.
+N032 · Not necessarily. Where the cash component of variable pay is under twenty-five lakh rupees, the Reserve Bank leaves room for flexibility and says deferral requirements may not be necessary.
 
 > 1 C: "Cash component < ₹25 lakh: RBI wording = 'deferral requirements may not be necessary'" [F9]
 
@@ -194,7 +194,7 @@ N038 · Malus. Malus lets the bank prevent the vesting of all or part of deferre
 
 > 1 G: left card "Malus = prevents vesting of UNVESTED deferred pay" [F10]
 
-N039 · Watch one sharp regulatory trigger here. Suppose the Reserve Bank's inspection finds much higher bad loans or provisioning than the bank reported. When that NPA or asset-classification divergence crosses the public disclosure threshold, the bank must invoke Malus and bar unvested variable pay for that assessment year.
+N039 · Watch one sharp regulatory trigger here. Suppose the Reserve Bank's inspection finds much higher bad loans or provisioning than the bank reported. When that gap — called NPA or asset-classification divergence — crosses the public disclosure threshold, the bank must invoke Malus and bar unvested variable pay for that assessment year.
 
 > 1 B: trigger badge "NPA divergence > public disclosure threshold → Malus mandatory for that assessment year" [F10]
 
@@ -300,7 +300,7 @@ N063 · At least sixty per cent of total variable pay must be deferred for a min
 
 > 1 N: "Calc: [480] [×] [0.60] [=] → ₹288 lakh (₹2.88 crore) for ≥ 3 years ✓" [F9]
 
-N064 · Question four. A Board member asks whether Chief Compliance Officer Seema must also have at least fifty per cent variable pay. What does Guideline four say?
+N064 · Question four. A Board member asks whether Chief Compliance Officer Seema must also have at least fifty per cent variable pay. What does Guideline four on control staff say?
 
 > 1 N: "Case Q4: Must CCO Seema have ≥ 50% variable pay?" · H: 5 s
 

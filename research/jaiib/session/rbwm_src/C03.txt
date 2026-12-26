@@ -34,10 +34,10 @@ Then she bears everything, until she tells the bank. || Customer bears ALL loss 
 And what is lost after that, the bank bears. That is why it is worth ringing up at once. || AFTER reporting: the BANK bears it
 And in the third case, neither of the two is to blame, an outsider broke in. || 3. THIRD-PARTY breach: fault of neither
 Then the calendar decides. || Then the DAYS count
-Prakash told a caller his PIN at noon. By one o'clock twenty thousand have gone. At one he reports it. At two, five thousand more go. What does he bear? || PIN shared · Rs 20,000 gone, then reported, then Rs 5,000 gone → customer bears? || 9
+Prakash told a caller his PIN at noon. By one o'clock, twenty thousand rupees has gone. At one he reports it. At two, five thousand more goes. What does he bear? || PIN shared · Rs 20,000 gone, then reported, then Rs 5,000 gone → customer bears? || 9
 Twenty thousand. The five thousand are the bank's. || Rs 20,000 · bank: Rs 5,000
 ## Three days, seven days
-So, the third story. The bank sends a message for each payment. From this message on, it counts. || Counted from the bank's message
+So, the third story. The bank sends a message for each payment. And the days are counted from this message. || Counted from the bank's message
 If you report within three working days, you bear nothing. || Within 3 WORKING DAYS → ZERO
 Between the fourth and the seventh, you bear a part, but with a lid on it. || 4 to 7 working days → LIMITED
 After more than seven, the bank's own policy decides, which the board has approved. || Beyond 7 → bank's BOARD-APPROVED policy

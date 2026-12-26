@@ -66,7 +66,7 @@ N013 · For Zubeida, it works just like another bank's A-T-M. Her visits count a
 
 > 1 C: "Counts among the free visits to OTHER banks"
 
-N014 · The company may not charge her anything itself. It earns its income from the interchange fee, which her bank pays it, and from advertisements.
+N014 · The company may not charge her anything itself. It earns its income from advertisements and from the interchange fee, a small per-transaction fee that her bank pays it.
 
 > 1 C: "NO direct charge to the customer · earns the INTERCHANGE FEE, advertising"
 
@@ -78,7 +78,7 @@ N016 · There is only one thing it cannot sell: mobile recharge vouchers.
 
 > 1 C: "NOT: mobile recharge vouchers"
 
-N017 · And if her money is debited but does not come out, the usual rule holds. Five days, and then a hundred rupees a day, from her bank.
+N017 · And if her money is debited but no cash comes out, the usual failed-transaction rule holds: her bank must reverse it within five days, or pay her a hundred rupees a day in compensation.
 
 > 1 C: "Failed: T + 5, Rs 100 a day, by the card bank"
 
@@ -146,7 +146,7 @@ N032 · Older questions have one thousand for the cities, and two thousand for t
 
 > 1 C: "Old: Rs 1,000 a day in big towns, Rs 2,000 in small ones"
 
-N033 · Which modes will work? A debit card, a full-K-Y-C prepaid wallet, and UPI.
+N033 · Which modes will work? A debit card, a full-K-Y-C prepaid wallet, one where your identity check is complete, and UPI.
 
 > 1 C: "With DEBIT CARD · full-KYC wallet · UPI"
 

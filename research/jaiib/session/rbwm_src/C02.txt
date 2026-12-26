@@ -11,9 +11,9 @@ Yallappa the carpenter has a tape measure in his hand, and he is measuring the t
 You went home from our last class with a question, to look at our own branch. Must there be a ramp? And how big is the notice board? || Homework: a ramp? · the notice board?
 Yes, there must. And Poornima has asked the right man to build it. || Ramp: yes
 ## Doors into the bank
-Before we look at the house, let us count its doors. How does a customer reach us at all? || How does a customer reach the bank?
+Before we step inside the branch, let us count all the doors. How does a customer reach the bank at all? || How does a customer reach the bank?
 There are doors with a person behind them. The branch, and the agent in the village. || DIRECT channels: BRANCH · business correspondents and facilitators
-There are channels with a machine behind them, the A-T-M, and the card swipe machine in a shop. || Machines: ATM · deposit machine · point of sale · kiosk
+There are channels with a machine behind them, the A-T-M, the card swipe machine in a shop, and the kiosk, a self-service machine with a screen that stands in a branch or a public place. || Machines: ATM · deposit machine · point of sale · kiosk
 And doors which you carry in your pocket. The app, the internet. || Remote: INTERNET · MOBILE
 Physical means that you must go there. Remote means that you need not. || PHYSICAL: you go there · REMOTE / DIGITAL: you stay at home
 Branch, cash machine, internet banking, kiosk. Which one is not a physical channel? || Branch · ATM · internet banking · kiosk → not physical? || 7
@@ -29,7 +29,7 @@ Many doors, which know nothing of each other. You remember the name? Multi-chann
 The app says that the card is blocked, and the counter knows nothing about it. What is missing here? || App: card blocked · counter: knows nothing → what is missing? || 6
 The link between them. It is only multi-channel. || Omnichannel link
 ## Into the house
-Now up the three steps, into the house. How is a good branch arranged? || Branch layout
+Now up the three steps, into the branch. How is a good branch arranged? || Branch layout
 In front there are the machines, also at night. Then somebody who asks, what can I do for you? Then the counters. And at the back a quiet room for loans. || E-LOBBY → ENQUIRY desk → COUNTERS → quiet ADVICE room
 On the wall hangs the notice board. Two feet by two, at least. || NOTICE BOARD: at least 2 FEET × 2 FEET
 You must be able to read it from three to five metres. || Readable from 3 to 5 METRES
@@ -40,32 +40,32 @@ No. Two by two. || No: 2 × 2 feet
 Yallappa rolls to the counter. He is a customer like any other. || A customer like any other
 So a ramp at the door, and at the cash machines. || RAMPS at branches and ATMs
 Every new cash machine since July twenty fourteen must be a talking A-T-M, with Braille keys for the visually impaired. || All NEW ATMs since 1 JULY 2014: TALKING, with BRAILLE keys
-In the branch there lies a magnifying glass, for those who see badly. || MAGNIFYING GLASS in every branch
+The branch also keeps a magnifying glass ready for customers with weak eyesight. || MAGNIFYING GLASS in every branch
 And there is a counter for old people and people with disabilities, or they are served first. || Dedicated or PRIORITY COUNTER: senior citizens, disabled persons
 Now something that is asked. May a blind man have a cheque book, a card, a locker? || Blind customer: cheque book, card, locker?
 Yes. Everything that the others have, too. || YES: ALL facilities, no discrimination
-And somebody who, because of an illness of the mind, cannot decide by himself? Then his guardian acts, with a certificate. From the district court, or from the local committee. || Mental disability: GUARDIAN with a certificate: district court, or LOCAL LEVEL COMMITTEE (National Trust Act)
+And what about someone who cannot decide on their own because of mental illness? Then a guardian acts for them, using a certificate from the district court or the local level committee, a small body that each district has for this. || Mental disability: GUARDIAN with a certificate: district court, or LOCAL LEVEL COMMITTEE (National Trust Act)
 A clerk tells a blind teacher, for your own safety we give you no credit card. Is he right? || Blind teacher, no credit card "for your safety" → right? || 5
 No. || No
 And for senior citizens above seventy, or those who are ill, the bank provides doorstep banking, cash, documents, and pension life certificates at home. || DOORSTEP BANKING: over 70 YEARS, disabled, infirm · cash, papers, LIFE CERTIFICATE
 ## Small rights
-Next to the door there is a box for cheques. Practical. But nobody may force you to use it. || Cheque DROP BOX: never compulsory
+Now three everyday rules that protect every customer. The first is about the cheque box next to the door. It is handy, but nobody can force you to use it. || Cheque DROP BOX: never compulsory
 If you want a receipt, you get one at the counter. || ACKNOWLEDGEMENT at the counter: cannot be refused
 The passbook, or a monthly statement, costs nothing. || PASSBOOK or monthly statement: FREE
 And once a month, the branch customer committee meets, customers and staff sit together, with a senior citizen included, to talk about what is going wrong. || BRANCH LEVEL CUSTOMER SERVICE COMMITTEE: every MONTH, with a senior citizen
 A woman wants a receipt for her cheque. The clerk points to the box. What must he do instead? || Wants a receipt, is sent to the box → what must the clerk do? || 7
 Take the cheque, and give her the receipt. || Accept it and acknowledge
 ## The talking cupboard
-In the corner of the branch stands a self-service machine with a screen, called a kiosk, where you can check your balance, get a statement, or sometimes draw cash. || KIOSK: self-service or assisted terminal: balance, statement, cash, information
+One more door is left, and we have met it already. In the corner of the branch stands the kiosk, where you can check your balance, get a statement, or sometimes draw cash. || KIOSK: self-service or assisted terminal: balance, statement, cash, information
 Is this a small branch, then? No. Cash machines, deposit machines and kiosks do not count as an outlet of the bank. || ATM, e-lobby, deposit machine, POS, kiosk, mobile branch: NOT a BANKING OUTLET
-You remember, a digital banking unit does. There is a difference, a fixed place with help. || But: digital banking unit = outlet
+You remember, a digital banking unit does. The difference is that it is a fixed place where somebody is there to help you. || But: digital banking unit = outlet
 A bank puts up nine kiosks in a district. How many new banking outlets has it now? || 9 kiosks → how many new banking outlets? || 5
 None. || 0
 ## Kushalnagar, Harangi Commercial Bank
 Now some practice. In Kushalnagar, Prajwal of Harangi Commercial Bank walks round his branch with a list. || Case: Harangi Commercial Bank, Kushalnagar · Prajwal
 The notice board hangs behind a cupboard, and can only be read from one metre away. From how far must it be readable? || Q1. Notice board: readable from? || 6
 Three to five metres. || 3 to 5 metres
-The cash machine at the bus stand is from last year, and mute. Is this in order? || Q2. ATM of last year, silent → in order? || 5
+The cash machine at the bus stand was installed last year, and it has no voice guide. Is that allowed? || Q2. ATM of last year, silent → in order? || 5
 No. It must be able to speak. || No: talking ATM
 A lady of seventy-four rings up, she cannot come for her life certificate. What does he offer? || Q3. Aged 74, life certificate → ? || 6
 Somebody comes to her house. || Doorstep banking

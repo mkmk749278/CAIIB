@@ -60,7 +60,7 @@ N012 · If they always moved together, the risk of the whole would be the averag
 
 > 1 C: "Correlation + 1 → 15 %"
 
-N013 · But if the correlation is zero, the risk is only about eleven per cent.
+N013 · But if the correlation is zero, their ups and downs partly cancel out, so the risk drops to only about eleven per cent.
 
 > 1 C: "Correlation 0 → 11.18 %"
 
@@ -208,7 +208,7 @@ N047 · A beta of one point two means, if the market rises by ten per cent, the 
 
 > 1 C: "1.2 = market ± 10 % → share ± 12 %"
 
-N048 · How do we calculate beta? We divide the covariance of the share with the market by the variance of the market.
+N048 · How do we calculate beta? We take how closely the share moves with the market, called covariance, and divide it by how much the market itself moves, called variance.
 
 > 1 C: "BETA = covariance with the market ÷ variance of the market"
 
@@ -228,7 +228,7 @@ N052 · And the third measure asks, did he earn more than we could expect at thi
 
 > 1 C: "JENSEN'S ALPHA: more than expected for this beta?"
 
-N053 · What could we expect? The risk-free rate, plus beta times the extra return of the market.
+N053 · What return could we expect? Take the risk-free rate, plus beta times the market's extra return above the risk-free rate.
 
 > 1 C: "EXPECTED = safe + beta × (market − safe)"
 

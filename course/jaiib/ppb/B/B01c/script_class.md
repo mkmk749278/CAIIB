@@ -60,7 +60,7 @@ N012 · Four lakh, and he keeps it.
 
 > 1 C: "Rs 4 lakh · no"
 
-N013 · Is factoring fund based, or non-fund based? It is fund based, because real money goes out. A guarantee is non-fund based, because there the bank only gives its word. And the eighty per cent? RBI has fixed no limit for it. It is simply the practice of the trade.
+N013 · One more exam point before we leave the bills. Factoring is fund based, because real money goes out. A guarantee is non-fund based, because there the bank only gives its word. And the eighty per cent? RBI has fixed no limit for it. It is simply the practice of the trade.
 
 > 1 C: "Factoring = FUND BASED · 80–85 % is practice, not an RBI cap"
 
@@ -164,7 +164,7 @@ N036 · Not every company may do it. It needs a credit rating from a rating agen
 
 > 1 C: "Rating at least A3 · all bank facilities STANDARD"
 
-N037 · Old books also ask for a net worth of four crore. The rules of twenty twenty-four have dropped that.
+N037 · Old books also ask for a net worth, the company's own capital and reserves, of four crore. The rules of twenty twenty-four have dropped that.
 
 > 1 C: "Old: net worth Rs 4 crore · 2024 Directions (from 1 Apr 2024): removed"
 
@@ -190,7 +190,7 @@ N042 · Who can get this help? Housing finance companies, and larger finance com
 
 > 1 C: "PCE: BONDS of HFCs and non-deposit-taking NBFCs (Rs 1,000 crore +) · NOT for deposits, inter-corporate deposits, trust loans"
 
-N043 · That leaves the two new loans, and both have come to Rudresh's town. The hotel that owes him for the forty bills has a big plan. It does not want to buy a machine, it wants to buy another hotel company, and control it. A loan for that is called acquisition finance. Until lately, banks could not lend for it. Now they may, if the buyer is an Indian company that is not a finance company.
+N043 · That leaves the two new loans, and both have come to Rudresh's town. The hotel that owes him for the forty bills has a big plan. It does not want to buy a machine, it wants to buy another hotel company, and control it. A loan for that is called acquisition finance. Until recently, banks could not lend for it. Now they may, if the buyer is an Indian company that is not a finance company.
 
 > 1 C: "ACQUISITION FINANCE: now allowed for Indian NON-FINANCIAL companies to gain or raise control"
 
@@ -304,7 +304,7 @@ N069 · Fix the interest.
 
 > 1 C: "Interest rates"
 
-N070 · Rudresh sums it up for his wife on the phone. I sold the bills, eighty now and the rest later. If the hotel dies, it is not my funeral. For the big machines the brother with the French name does it, and he pays everything. The lady with the tables gets money for the stone before she has polished it.
+N070 · Rudresh sums it up for his wife on the phone. I sold the bills, eighty now and the rest later. If the hotel dies, it is not my funeral. For the big machines the brother with the French name, forfaiting, does it, and he pays the whole amount, less the interest. The lady with the tables gets money for the stone before she has polished it.
 
 > 1 M: centre "B01c: other ways to money" · "Factoring: short bills, about 80 % now, with or without recourse, fund based" · "Two-factor: export factor pays, import factor takes the risk and collects" · "Forfaiting: exports, long, 100 % less discount, always without recourse" · "Export credit: pre-shipment (packing), post-shipment · ECGC insures, does not fix interest" · "CP: Rs 5 lakh, 7 days – 1 year, A3, no Rs 4 crore rule" · "PCE: part of a bond of HFC / NBFC · acquisition finance: non-financial companies · app loan: cooling-off"
 
