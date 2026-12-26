@@ -206,4 +206,11 @@ const CARDS = [
   ['AR', 'After a trade fair abroad closes, how long may the exporter keep the sale money there?', 'One month. Then the balance comes home.'],
   ['AR', 'CIF $95,000 with $5,000 freight and insurance, rate ₹85, cost ₹74 lakh, margin 10%. Packing credit?', 'FOB is ₹76.5 lakh, the cost ₹74 lakh is lower. Less 10% = ₹66.6 lakh.'],
   ['AR', 'Longest period: packing credit, and a usance bill after shipment?', '360 days, and 365 days from shipment.'],
+
+  ['B01', 'Expected loss and unexpected loss: what covers each?', 'Expected loss: pricing and provisions. Unexpected loss: capital.'],
+  ['B01', 'You have paid your dollars, and the other bank closes before your euros come. Which risk?', 'Settlement risk, also called Herstatt risk.'],
+  ['B01', 'Funding, time and call risk: where does the money fail to show up?', 'Funding: deposits leave. Time: loans do not pay back. Call: a guarantee or LC falls on the bank.'],
+  ['B01', 'Same reset day, two different benchmarks. Same day, two different maturities. Which risks?', 'Basis risk. Yield curve risk.'],
+  ['B01', 'Legal, strategic and reputational risk: which one is inside Basel’s operational risk?', 'Only legal risk.'],
+  ['B01', 'Which investments make up the trading book for capital today?', 'Only HFT. AFS is in the banking book.'],
 ];
