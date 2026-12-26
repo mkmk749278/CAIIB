@@ -5,10 +5,12 @@ Read this first, then `research/jaiib/STATUS.md` (long history), `tasks/SCRIPT_R
 ## Where we are
 - **PPB: 143 of 147 locked.** Left: B01c (listens r6a, r6b), B04c (r5a, r5b), C09b (r6a, r6b; Gemini 3 passed r5a at 8 / 8 / 9 / 9 on nearly the same words), D04b (r5a passed at 8 / 8 / 9 / 9; needs r5b). All past questions read, nothing missing.
 - **RBWM: every class is written, every past question read, 48 of 107 locked.** About 20 more need one good listen, the rest two; `go.sh` prints the list. Reworked today and at round r3: B06c, B07, B15b, B15c, B17, B21.
-- **To mend next:** C01b (r2b by Gemini 2: clarity 7.5) and D01b (r2a by Gemini 3: 7 / 6 / 7 / 7). Their reports are in and not yet used: `ans.sh` shows them.
+- **Mended 26 Dec, 11:50 PM IST:** C01b and D01b, new listens r4a and r4b (r3a of D01b and r3b of C01b were already out with the old words: they do not count).
 - **B19b and C02** passed twice, but the first listener heard a text that is now only 0.94 and 0.92 like today's: one more listen each, no rework.
 - Eight locked classes (B03, B06, B08, B09b, B09c, B18, B18c, C02b) were locked by the rule, and got the last light edits of the listeners afterwards, so their first listen now stands at 0.93 to 0.94. A third listen is good to have when the Geminis are free, not needed before recording.
 - **IE & IFS and AFM: no scripts yet.** Waiting for reading jobs: IE & IFS caption batches 22 and 24, AFM batches 6 to 28 (Drive `_gemini/paused_jaiib/`, state `wait` in `tasks/queue/queue.tsv`). They hold recalled questions, so they go through Drive only. They stay parked until the listening is done. Then: `make_new.py`, close the bank, plans, scripts.
+
+- **A session without the Drive key** (Claude's "Default" environment; the key is in "Full") can still run this loop: `restore.sh` fails at its first line, so run its `cp` and `touch` lines by hand, then `gh_pull.sh`. **Never run `go.sh` / `lists.py` there before the older answers are back:** about 26 RBWM answers were only in Drive, and the tool then offers those classes again and writes new words into files that were already read. Naming such a job in `GEMINI1.md` makes `auto.py` copy the answer from Drive into git.
 
 ## Start in a new session
 1. The old session is `session_014NUgNkEk7ShstN25YNWbcg`. Two sessions must not work on this at once: delete its scheduled tasks "JAIIB: continue the work" and "JAIIB: hourly restart if the work has stopped" first (`list_triggers`), then make your own.
