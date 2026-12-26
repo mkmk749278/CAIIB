@@ -148,7 +148,7 @@ N032 · How does a bank go about its marketing? In four stages, and always in th
 
 > 1 C: "Four stages, in order (asked 11 times)"
 
-N033 · The first is analysis. What are we good at, and what do others do?
+N033 · The first is analysis. What are we good at, what do others do, and what do people say when we ask them in a survey?
 
 > 1 C: "1. ANALYSIS"
 
@@ -188,7 +188,7 @@ N042 · In opportunities.
 
 > 1 C: "Opportunity"
 
-N043 · The third stage, implementation, is about people, how they work together, who decides, what is rewarded, and the culture of the bank.
+N043 · The third stage, implementation, is about people and their skills, how they work together by one plan, who decides, what is rewarded, and the culture of the bank.
 
 > 1 C: "IMPLEMENTATION: people, culture, structure, decisions, rewards, skills, action plans"
 
@@ -264,116 +264,120 @@ N060 · Market development.
 
 > 1 C: "Market development"
 
+N061 · The textbook also has a checklist for marketing, one long word, propagate. It is nine things to think of. The first three are product, risk and opportunity.
+
+> 1 C: "PROPAGATE: P Product · R Risk · O Opportunity"
+
+N062 · Then come people, appetite and geography. And the last three are attributes, training and education.
+
+> 1 C: "PROPAGATE: Product · Risk · Opportunity · People · Appetite · Geography · Attributes · Training · Education"
+
 ## Hunsur, Samudravalli Commercial Bank
 
-N061 · Now some practice. In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch.
+N063 · Now some practice. In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch.
 
 > 1 C: "Case: Samudravalli Commercial Bank, Hunsur · Deeksha"
 
-N062 · Mr Pais, the manager, wants to print two thousand leaflets today. What does she ask him to do first?
+N064 · Mr Pais, the manager, wants to print two thousand leaflets today. What does she ask him to do first?
 
 > 1 C: "Q1. Leaflets today? First comes …" · H: 6 s
 
-N063 · Analysis.
+N065 · Analysis.
 
 > 1 C: "Marketing analysis"
 
-N064 · She finds that the branch is the only one with a counter for tobacco growers. Which box is that?
+N066 · She finds that the branch is the only one with a counter for tobacco growers. Which box is that?
 
 > 1 C: "Q2. Only branch with a growers' counter → which box?" · H: 5 s
 
-N065 · A strength.
+N067 · A strength.
 
 > 1 C: "Strength"
 
-N066 · She sorts the customers into growers, teachers and pensioners. What is this called?
+N068 · She sorts the customers into growers, teachers and pensioners. What is this called?
 
 > 1 C: "Q3. Growers, teachers, pensioners → ?" · H: 6 s
 
-N067 · Segmentation.
+N069 · Segmentation.
 
 > 1 C: "Segmentation"
 
-N068 · And in the end she counts whether more customers have come. Which stage is that?
+N070 · And in the end she counts whether more customers have come. Which stage is that?
 
 > 1 C: "Q4. Counting the result → which stage?" · H: 5 s
 
-N069 · Control.
+N071 · Control.
 
 > 1 C: "Control"
 
 ## Five questions, the way they come in the paper
 
-N070 · Five from the paper. One. What are the four stages, in order?
+N072 · Five from the paper. One. What are the four stages, in order?
 
 > 1 C: "1. Four stages?" · H: 10 s
 
-N071 · Analysis, planning, implementation, control.
+N073 · Analysis, planning, implementation, control.
 
 > 1 C: "Analysis → Planning → Implementation → Control"
 
-N072 · Two. In which stage does SWOT belong?
+N074 · Two. In which stage does SWOT belong?
 
 > 1 C: "2. SWOT belongs to?" · H: 5 s
 
-N073 · Analysis.
+N075 · Analysis.
 
 > 1 C: "Analysis"
 
-N074 · Three. In which stage does the bank bring people, culture and rewards together?
+N076 · Three. In which stage does the bank bring people, culture and rewards together?
 
 > 1 C: "3. People, culture, rewards?" · H: 5 s
 
-N075 · Implementation.
+N077 · Implementation.
 
 > 1 C: "Implementation"
 
-N076 · Four. What is marketing, in one line?
+N078 · Four. What is marketing, in one line?
 
 > 1 C: "4. Marketing is?" · H: 8 s
 
-N077 · To find and satisfy what customers need, at a profit.
+N079 · To find and satisfy what customers need, at a profit.
 
 > 1 C: "Satisfying needs profitably"
 
-N078 · Five. Does marketing consist only of advertising?
+N080 · Five. Does marketing consist only of advertising?
 
 > 1 C: "5. Marketing = advertising?" · H: 5 s
 
-N079 · No.
+N081 · No.
 
 > 1 C: "No"
 
 ## From memory
 
-N080 · Our tea has come, so let us check three things from memory. One. Name the three legs of marketing.
+N082 · Our tea has come, so let us check three things from memory. One. Name the three legs of marketing.
 
 > 1 C: "Memory 1: three dimensions?" · H: 9 s
 
-N081 · Customer orientation, integrated effort, and profit. Two. Who is the customer, the one who buys, or the one who uses?
+N083 · Customer orientation, integrated effort, and profit. Two. Who is the customer, the one who buys, or the one who uses?
 
 > 1 C: "Memory 2: customer = buys or uses?" · H: 5 s
 
-N082 · The one who buys. And the last one. What do we call it if the same product goes to new customers?
+N084 · The one who buys. And the last one. What do we call it if the same product goes to new customers?
 
 > 1 C: "Memory 3: same product, new people?" · H: 6 s
 
-N083 · Market development.
+N085 · Market development.
 
 > 1 C: "Market development"
 
-N084 · One long word may also turn up, propagate. It is a list, and its letters stand for product, risk, opportunity and so on.
-
-> 1 C: "PROPAGATE: Product · Risk · Opportunity · People · Appetite · Geography · Attributes · Training · Education"
-
-N085 · Shakuntala puts a glass down in front of Chethan. You are the one who burns his tongue, she says, so I have cooled it.
+N086 · Shakuntala puts a glass down in front of Chethan. You are the one who burns his tongue, she says, so I have cooled it.
 
 > 1 M: centre "C01: marketing" · "Selling pushes, marketing understands" · "Five ages" · "Customer, integrated, profit" · "Customer buys, consumer uses; staff = internal" · "Analysis (SWOT), planning, implementation, control" · "STP" · "Market development"
 
-N086 · What exactly does she do better than he does? The tea is the same, and so is the price. Make a list for our next class.
+N087 · What exactly does she do better than he does? The tea is the same, and so is the price. Make a list for our next class.
 
 > 1 C: "Homework: same tea, same price: what else is different?"
 
-N087 · Govinda has stopped shouting. He is looking across, and counts too.
+N088 · Govinda has stopped shouting. He is looking across, and counts too.
 
 > 1 C: "Next: the seven Ps"
