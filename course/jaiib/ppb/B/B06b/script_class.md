@@ -1,6 +1,6 @@
 # B06b · "Two Hundred Bags on One Sheet" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B06 (documents of title, warehouse receipts, book debts, supply bills)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 8.5 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B4.6, B4.10, B4.13 (documents of title, book debts, supply bills).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Sharanappa (maize farmer), Sulochana (supplies school benches). Case: Yerla Commercial Bank, Vita: Rutuja, Popat, Zeenat, Mr Gaikwad.
@@ -114,7 +114,7 @@ N025 · Only the second.
 
 > 1 C: "No. 2"
 
-N026 · How much may he get? For the bank's special lending to farmers, the limit is ninety lakh on such negotiable receipts, and sixty lakh on others.
+N026 · How much can he borrow? Under special farmer lending rules, the limit is ninety lakh on negotiable warehouse receipts, and sixty lakh on other receipts.
 
 > 1 C: "PRIORITY SECTOR limit per borrower: Rs 90 LAKH (NWR / e-NWR) · Rs 60 lakh (other receipts), up to 12 months"
 
@@ -146,7 +146,7 @@ N032 · No. He held it for the bank.
 
 ## Money that others owe
 
-N033 · While he folds his copy, a lady has been listening. Sulochana makes benches for schools. I have no bags, she says, only people who owe me money.
+N033 · While he folds his copy, the next customer waiting at the counter has been listening. Sulochana makes benches for schools. I have no bags, she says, only people who owe me money.
 
 > 1 C: "Sulochana · RECEIVABLES"
 
@@ -158,7 +158,7 @@ N035 · How? In writing, with her signature. The law calls such a claim an actio
 
 > 1 C: "ACTIONABLE CLAIM → ASSIGNMENT in WRITING, signed by her"
 
-N036 · Or she keeps them, and we have only a right in them, as with stock. Then it is hypothecation again. In both cases we enter our right in the central register, CERSAI.
+N036 · Or she keeps the right to collect them, and we only have a charge on them, just like stock. Then it is hypothecation again. In both cases we enter our right in the central register, CERSAI.
 
 > 1 C: "or HYPOTHECATION of book debts · charge filed with CERSAI"
 
@@ -176,15 +176,15 @@ N039 · Her best customer is the education department. It always pays, but it ta
 
 > 1 C: "SUPPLY BILL: invoice on a GOVERNMENT department, public company or large firm, for goods supplied"
 
-N040 · Is this a negotiable instrument like a bill of exchange that you can sell at once? No, because the department has not signed a promise to pay on a fixed date, by law it is only an actionable claim, like a book debt.
+N040 · Is this a negotiable instrument like a bill of exchange that you can sell at once? No. Because the department has not signed a promise to pay on a fixed date, by law it is only an actionable claim, like a book debt.
 
 > 1 C: "NOT a negotiable instrument · an actionable claim"
 
-N041 · So we are careful. First, we want the note of the officer who looked at the benches and accepted them.
+N041 · So we are careful. First, we want an inspection note from the officer who checked and accepted the benches.
 
 > 1 C: "1. INSPECTION NOTE / delivery challan"
 
-N042 · Second, a power of attorney that she cannot take back. With it the department pays us, not her, and it must be registered there.
+N042 · Second, a power of attorney that she cannot take back. With it the department pays us, not her, and it must be registered with the department.
 
 > 1 C: "2. IRREVOCABLE POWER OF ATTORNEY, registered with the paying office"
 

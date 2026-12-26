@@ -1,6 +1,6 @@
 # B06 · "A Key or a Paper?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B06 (security: kinds, good security, land, goods, vehicles, insurance)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8.5 / 8 / 9 / 9 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B4.1–B4.5, B4.14 (security, land and buildings, goods, vehicles).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Mr and Mrs Hegde (first house), Rohini (furniture maker). Case: Bhogavati Commercial Bank, Radhanagari: Sampada, Ganpat, Noorjahan, Mr Shinde.
@@ -28,7 +28,7 @@ N004 · She takes the key back rather quickly. And you and I now look at all the
 
 ## Two pairs of words
 
-N005 · The first pair. Look at where the thing comes from. Did our own loan pay for it?
+N005 · Banks group securities into two simple pairs. First pair: look at where the asset comes from, did our own loan pay for it?
 
 > 1 C: "Pair 1: where does it come from?"
 
@@ -40,7 +40,7 @@ N007 · If the borrower gives something more on top, his mother's land or a fixe
 
 > 1 C: "COLLATERAL SECURITY: additional, over and above the primary one"
 
-N008 · Rohini buys a saw with our loan. Her brother puts down his fixed deposit as well. What is the saw, and what is the deposit?
+N008 · Suppose Rohini, who runs a wood workshop, buys a saw with our loan, and her brother puts down his fixed deposit as well. What is the saw, and what is the deposit?
 
 > 1 C: "Saw bought with the loan · brother's deposit → primary? collateral?" · H: 7 s
 
@@ -90,7 +90,7 @@ N019 · Third, does it keep its value? And fourth, can we sell it, if we must?
 
 > 1 C: "3. STABLE value · 4. EASY TO SELL"
 
-N020 · And one thing for all four: nobody else may have a right in it before us.
+N020 · And one basic check on top of those four: nobody else should have an earlier claim on it before us.
 
 > 1 C: "Free from earlier charges (encumbrances)"
 
@@ -196,7 +196,7 @@ N044 · No. Because she insured only half the value, the insurer usually pays on
 
 > 1 C: "Under-insurance: only a proportional part (average clause)"
 
-N045 · So the clerk looks at three things: the sum, the clause, and the date on which it ends.
+N045 · So the clerk checks three things: the insured amount, the bank clause, and the expiry date.
 
 > 1 C: "Check: sum insured · bank clause · renewal date"
 
@@ -286,7 +286,7 @@ N065 · Mrs Hegde has gone home to unlock her door, so let us test three things 
 
 > 1 C: "Memory 1: good security, four points?" · H: 12 s
 
-N066 · A clear title, a value that is easy to find, a value that stays, and it is easy to sell. Second. From which value of a property do we need two reports?
+N066 · A clear title, a value that is easy to find, a value that stays, and it is easy to sell. Second. Starting from what property value do we need two valuation reports?
 
 > 1 C: "Title · valuation · stability · saleability · Memory 2: two reports from?" · H: 5 s
 

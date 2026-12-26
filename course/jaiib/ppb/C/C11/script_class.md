@@ -194,11 +194,11 @@ N043 · A password is something you know. A card is something you have. But your
 
 > 1 C: "Know: password · have: card · ARE: biometric"
 
-N044 · This is biometrics, and there are two sorts. The body itself, finger, eye, face, voice.
+N044 · This is biometrics, and there are two types. Physiological, the body itself: finger, eye, face, voice.
 
 > 1 C: "PHYSICAL: fingerprint, iris, retina, face, voice"
 
-N045 · And the habit, how somebody signs, or how fast he types.
+N045 · And behavioural, the habit: how somebody signs, or how fast he types.
 
 > 1 C: "BEHAVIOUR: signature movement, typing rhythm"
 

@@ -80,7 +80,7 @@ Three boxes. One throws everything to all. One gives it to the right one. One fi
 
 Hub, switch, router. They live on the first, second and third layer.
 
-Which shape do most branches have? (pause 4 seconds)
+Which network shape, or topology, do most branches use? (pause 4 seconds)
 
 The star.
 
@@ -120,7 +120,7 @@ And in a shop you can take cash too. How much at once, and with which card is it
 
 Two thousand rupees. And not with a credit card.
 
-Four cards. Which one must be paid in full on the day of the bill? (pause 4 seconds)
+Among debit, credit, prepaid, and charge cards, which one must be paid in full on the bill date? (pause 4 seconds)
 
 The charge card.
 
@@ -140,7 +140,7 @@ Money is gone, and it was a stranger's fault. Within how many working days must 
 
 Three. From January twenty twenty-seven it is five calendar days.
 
-A failed withdrawal. When must it be back? (pause 4 seconds)
+A failed ATM withdrawal. Within how many days must the money be back? (pause 4 seconds)
 
 Within T plus five. After that one hundred rupees a day.
 
@@ -168,9 +168,9 @@ And CHAPS. In which country? (pause 4 seconds)
 
 In the United Kingdom.
 
-Now the new things, one after the other. The digital rupee. Whose debt is it, and does it earn interest? (pause 6 seconds)
+Now the new things, one after the other. The digital rupee. Whose liability is it, and does it earn interest? (pause 6 seconds)
 
-RBI's debt, and no interest. It is legal tender. Bitcoin is not.
+RBI's liability, and no interest. It is legal tender. Bitcoin is not.
 
 Siri, Alexa, and the voice of our bank. What are they? (pause 4 seconds)
 
@@ -216,7 +216,7 @@ The data centre burns. How long may we stand still, and how much may we lose. Tw
 
 R-T-O, and R-P-O.
 
-And within how many hours must a bank report an attack to RBI? (pause 4 seconds)
+And within how many hours must a bank report a cyber incident to RBI? (pause 4 seconds)
 
 Six.
 

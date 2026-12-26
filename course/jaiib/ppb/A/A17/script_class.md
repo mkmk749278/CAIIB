@@ -1,6 +1,6 @@
 # A17 · "A Paper That Everybody Believes: The Demand Draft" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 ONE MORE LISTENER DUE (Gemini 1 gave 7 for clarity on the first text; mended since)**
+- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A17 (draft, banker's cheque, duplicate, mail and telegraphic transfer)
 - Syllabus: A15.1–A15.4 (remittance, demand draft, banker's cheque, mail transfer, telegraphic transfer).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Sahil (student), Channabasappa (well-digger). Case: Doni Commercial Bank, Talikota: Hajira, Mr Sharma, Parvati, Bhimappa.
@@ -24,7 +24,7 @@ N003 · You were asked which paper the bank can give him, a paper that everybody
 
 ## Why they believe it
 
-N004 · How is it different from his cheque? If he writes a cheque, he promises that there is money. Perhaps there is, perhaps not. For the draft he pays us first. Then the bank promises.
+N004 · What is the difference to his cheque? If he writes a cheque, he promises that there is money. Perhaps there is, perhaps not. For the draft he pays us first. Then the bank promises.
 
 > 1 C: "Cheque: the customer orders · DD: money paid FIRST, the bank itself is bound"
 
@@ -32,7 +32,7 @@ N005 · In a draft one office of the bank writes to another office of the same b
 
 > 1 C: "DD = drawn by one office of a bank on ANOTHER office of the SAME bank"
 
-N006 · Is it a cheque, then? No. A cheque is written by a customer, on his own account. A draft is written by the bank itself, one branch on another. But it is a negotiable instrument all the same, and the law protects a bank that pays it, just as with a cheque. You met the two Sections for that, the ones with an A behind them.
+N006 · Is it a cheque, then? No. A cheque is written on somebody else's bank account. But it is a negotiable instrument all the same, and the law protects a bank with it as if it were a cheque. You met the two Sections with an A behind them.
 
 > 1 C: "DD: not a cheque · but a NEGOTIABLE INSTRUMENT · ss. 85A (paying), 131A (collecting)"
 
@@ -44,7 +44,7 @@ N008 · And the branch in Delhi? It only does what we ask. So we are the princip
 
 > 1 C: "Issuing branch ↔ paying branch: PRINCIPAL ↔ AGENT"
 
-N009 · Can he make it payable to bearer, meaning pay to whoever brings it? Never. Under Section thirty-one of the RBI Act, only RBI and the central government may issue paper payable to bearer. If every bank could do that, every bank could print its own money.
+N009 · Can he write on it, pay to whoever brings it? Never. Only RBI and the central government may give out paper that is paid to anybody who holds it. If every bank could do that, every bank could print its own money.
 
 > 1 C: "No BEARER draft: RBI Act s. 31 · only RBI / Central Government"
 
@@ -70,11 +70,11 @@ N014 · The exam puts the two figures into one question, so that you mix them up
 
 > 1 C: "20,000 = crossing · 50,000 = no cash"
 
-N015 · And the third one is the age. Three months, like a cheque. After that it is stale. But the money is not lost, because it was paid. The bank that issued it revalidates it by putting a new date on it.
+N015 · And the third one is the age. Three months, like a cheque. After that it is stale. But the money is not lost, because it was paid. The bank that wrote it puts a new date on it.
 
 > 1 C: "Valid 3 months · stale DD: revalidated by the ISSUING bank"
 
-N016 · In earlier days the Hosapete branch also sent a letter ahead, a draft is coming. That letter was called the advice. Suppose Delhi has not received it. May it send the student away? No. A missing letter is our problem, and not his.
+N016 · In earlier days the Hosapete branch also sent a letter ahead: a draft is coming. Suppose Delhi has not got such a letter. May it send the student away? No. A missing letter is our problem, and not his.
 
 > 1 C: "Advice not received → drawee branch may NOT refuse payment for that reason alone"
 
@@ -116,7 +116,7 @@ N025 · For up to five thousand rupees that is enough. We do not first ask Delhi
 
 > 1 C: "Up to and including Rs 5,000: indemnity only, no non-payment advice"
 
-N026 · And if it was fifty thousand? Then we warn the Delhi branch, and we wait until it says, not paid. He also signs the indemnity, perhaps with a surety, that is, a second person who answers for him.
+N026 · And if it was fifty thousand? Then we warn the Delhi branch, and we wait until it says, not paid. And the indemnity comes with it, perhaps with a surety.
 
 > 1 C: "Above Rs 5,000: caution + NON-PAYMENT ADVICE from the drawee branch + indemnity bond"
 
@@ -128,11 +128,11 @@ N028 · If the paper has forgotten fourteen, take the nearest, fifteen. But the 
 
 > 1 C: "If 14 is missing among the options: 15 is the nearest"
 
-N029 · And if we are slower, we pay him interest. Which rate? Not the low savings account rate, but the fixed deposit rate for that period.
+N029 · And if we are slower, we pay him interest. Which rate? Not the small one of the savings account. The one of a fixed deposit for that time.
 
 > 1 C: "Delay: interest at the TERM DEPOSIT rate of corresponding maturity"
 
-N030 · This rule of the fortnight holds for the purchaser who bought it, and for the payee who should get the money. Somebody to whom the draft was only passed on is not covered.
+N030 · This holds for the one who bought it, and for the one who should get the money. Somebody to whom the draft was only passed on is not meant.
 
 > 1 C: "Only purchaser or beneficiary · not a later endorsee"
 
@@ -146,7 +146,7 @@ N032 · By the fifteenth of June. And for the ten days the fixed deposit rate.
 
 ## The grandfathers
 
-N033 · Before there were computers, banks had two older ways to send money to another town. Thimmaiah still keeps the two old forms in the record room. This one went by post. A letter from our branch to another branch of ours: please give Mr Rao two hundred rupees into his account.
+N033 · In the cellar Thimmaiah keeps two old forms, and he likes to show them. This one went by post. A letter from our branch to another branch of ours: please give Mr Rao two hundred rupees into his account.
 
 > 1 C: "MAIL TRANSFER (MT): letter from branch to branch of the SAME bank, to credit an account"
 
@@ -162,7 +162,7 @@ N036 · Both are dead inside India. The computer moves the money before you have
 
 > 1 C: "MT, TT: replaced by core banking, NEFT, RTGS, IMPS"
 
-N037 · But a name can live longer than the thing. On the bank's foreign exchange rate board you still read T-T buying and T-T selling. T-T is telegraphic transfer. And money that goes abroad by wire is the grandchild of this form.
+N037 · But a name can live longer than the thing. On the board for foreign money you still read T-T buying and T-T selling. And money that goes abroad by wire is the grandchild of this form.
 
 > 1 C: "TT lives on: TT buying / TT selling rates · abroad: SWIFT wire"
 
@@ -174,17 +174,17 @@ N039 · No. It was only between branches of one bank, inside the country.
 
 > 1 C: "Domestic only · abroad: SWIFT / TT"
 
-N040 · Now back to our counter of today. What if somebody wants to send only a small sum? Any customer may ask for a draft or a remittance up to ten thousand rupees, and the bank may not force him to buy an insurance policy first.
+N040 · What we have today for a small sum is very simple. Anybody may ask for it, up to ten thousand rupees, and the bank may not say, first buy an insurance.
 
 > 1 C: "Basic remittance for individuals: up to Rs 10,000 per instance · not bundled · reasonable charge"
 
-N041 · And who watches over all these ways of sending money? RBI, through a board of its own. Since May twenty twenty-five it is called the Payments Regulatory Board. Old books call it B-P-S-S.
+N041 · And above all these ways of sending money there is one guard. RBI, with a new board since May twenty twenty-five, the Payments Regulatory Board. Old books call it B-P-S-S.
 
 > 1 C: "Payment systems: RBI, PSS Act 2007 · Payments Regulatory Board since 9 May 2025 (old: BPSS)"
 
 ## Talikota, Doni Commercial Bank
 
-N042 · Now let us use all this, in Talikota, where a great battle was lost once. At Doni Commercial Bank, Hajira has three people with drafts today.
+N042 · On to Talikota, where a great battle was lost once. At Doni Commercial Bank, Hajira fights only with drafts.
 
 > 1 C: "Case: Doni Commercial Bank, Talikota · Hajira"
 
@@ -276,7 +276,7 @@ N063 · Give the boy his blue paper, and give me four things. One. A duplicate d
 
 > 1 C: "Memory 1: late duplicate: rate?" · H: 5 s
 
-N064 · The rate of a fixed deposit. Second. Up to what amount is the indemnity alone enough?
+N064 · The rate of a fixed deposit. Second. Until which amount is the indemnity enough?
 
 > 1 C: "Term deposit rate · Memory 2: indemnity only up to?" · H: 5 s
 

@@ -1,6 +1,6 @@
 # C08 · "A Note That Lives in the Phone" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of C08 (digital rupee, cryptocurrency, regulatory sandbox)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C6.1, C6.2, C6.3 (digital currency, crypto, IT in banking, sandbox).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Lingaraju (tailor who bought bitcoin). Case: Beas Commercial Bank, Sujanpur: Rajni, Baldev, Surinder.
@@ -40,7 +40,7 @@ N007 · Everywhere in the world such money is called Central Bank Digital Curren
 
 > 1 C: "CBDC = CENTRAL BANK DIGITAL CURRENCY"
 
-N008 · So it is real money. A shop may not say that it is not money. It is legal tender.
+N008 · So it is real money. By law it counts as money for every payment. It is legal tender.
 
 > 1 C: "LEGAL TENDER · a LIABILITY of the central bank"
 
@@ -82,7 +82,7 @@ N017 · And there are two kinds of it. The one for you and me is the retail one.
 
 > 1 C: "RETAIL (e₹-R): for people and shops, TOKEN-based"
 
-N018 · The other one is for banks among themselves, when they settle bonds of the government. The wholesale one. It works with accounts.
+N018 · The other one is for banks among themselves, when they settle government bonds. The wholesale one. It works with accounts.
 
 > 1 C: "WHOLESALE (e₹-W): for banks, ACCOUNT-based"
 
@@ -128,7 +128,7 @@ N028 · In our country it is not legal tender. A shop may say no to it, and most
 
 > 1 C: "NOT legal tender in India"
 
-N029 · But is it forbidden? RBI once told the banks to keep away from it. The Supreme Court struck that down in March twenty twenty. So a bank may not use that old letter as a reason any more.
+N029 · But is it forbidden? RBI once told the banks to keep away from it. The Supreme Court struck that down in March twenty twenty. So a bank cannot use that old RBI circular as a reason to refuse service any more.
 
 > 1 C: "RBI's ban on banks (2018) set aside by the SUPREME COURT, 4 March 2020"
 
@@ -214,7 +214,7 @@ N048 · Yes. Today ten lakh is enough.
 
 ## What technology has changed for us
 
-N049 · So money has changed, from the note to the chip. And with it the whole bank has changed. Gowri looks around in our own room. When I began, she says, there were nineteen of us, and people waited for an hour.
+N049 · So money itself has gone digital, and with it the whole bank has changed. Gowri looks around in our own room. When I began, she says, there were nineteen of us, and people waited for an hour.
 
 > 1 C: "IT in banking"
 

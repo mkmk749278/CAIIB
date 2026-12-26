@@ -1,6 +1,6 @@
 # D06 · "The Open Screen" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Data privacy, DPDP Act, intellectual property, information security ethics; last class of Module D before its revision
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D5.1 to D5.5 (ethics in technology, data security and privacy, IPR, patents, information security).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Vinayaka (trainee), Praveen (technician). Case: Amaravathi Commercial Bank, Kangeyam: Ponni, Velan, Sundaram.
@@ -36,7 +36,7 @@ N006 · In the paper somebody says, the I-T staff only have to look after cables
 
 > 1 C: ""IT staff: only hardware and software" ✗"
 
-N007 · They must also know how thieves think at the moment, and tell the others.
+N007 · They must also know how cyber attackers operate today, and warn the rest of the staff.
 
 > 1 C: "Must stay AWARE of current cyber crimes and attack patterns"
 
@@ -52,7 +52,7 @@ N010 · And the three pillars you already know. Confidentiality, the data stay s
 
 > 1 C: "Confidentiality · integrity · availability"
 
-N011 · Three people touch customer data. The programmer, the cashier, the guard at the scanner. Which one of them needs training in it?
+N011 · Three people touch customer data: the programmer, the cashier, and the guard at the scanner. Which of them needs data-security training?
 
 > 1 C: "Programmer · cashier · guard → who needs training?" · H: 5 s
 
@@ -82,7 +82,7 @@ N017 · Never. And if data leak out, the damage is large, for the customer, and 
 
 > 1 C: "Data leak → loss for the customer, legal trouble, REPUTATION"
 
-N018 · What helps against it are quite small things. A long password. A screen that locks itself. No one who sees more than he needs.
+N018 · Simple habits help prevent leaks: a long password, a screen that locks itself, and giving each person access only to what they need.
 
 > 1 C: "Prevention: strong passwords · screen lock · least access · data leakage prevention"
 
@@ -216,7 +216,7 @@ N049 · A trademark lasts for ten, and you may renew it again and again.
 
 > 1 C: "TRADEMARK: 10 years, renewable for ever"
 
-N050 · A design, ten years, and once five more.
+N050 · An industrial design lasts ten years, and can be renewed once for five more years.
 
 > 1 C: "DESIGN: 10 + 5 years"
 
@@ -356,7 +356,7 @@ N082 · Twenty years. Ten, again and again. Ten and five. Second. Who needs ethi
 
 > 1 C: "Memory 2: training for?" · H: 4 s
 
-N083 · Everybody. And the last. Whom do the data belong to?
+N083 · Everybody. And the last one. Who does the data belong to?
 
 > 1 C: "Memory 3: data belong to?" · H: 4 s
 
