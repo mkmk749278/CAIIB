@@ -110,7 +110,7 @@ N024 · The stock in his shop is worth ten lakh, but he has not paid two of them
 
 > 1 C: "Stock 10 lakh, unpaid 2, margin 25 % → drawing power?" · H: 12 s
 
-N025 · Six lakh. Eight lakh are really his, and a quarter of that stays outside.
+N025 · Six lakh. Eight lakh is really his, and a quarter of that is kept aside as margin.
 
 > 1 C: "(10 − 2) × 75 % = Rs 6 LAKH"
 
@@ -166,7 +166,7 @@ N037 · A mortgage. The one with the title deeds is the equitable mortgage.
 
 > 1 C: "MORTGAGE, TPA s. 58 · title deeds = EQUITABLE"
 
-N038 · Gold for two lakh rupees. How much may we lend on it?
+N038 · Gold worth two lakh rupees. What percentage may we lend on it?
 
 > 1 C: "Gold loan up to Rs 2.5 lakh: LTV?" · H: 5 s
 
@@ -174,7 +174,7 @@ N039 · Eighty-five per cent. Above two and a half lakh eighty, above five lakh 
 
 > 1 C: "LTV 85 · 80 · 75 %"
 
-N040 · A letter of an insurance company, or a bill that somebody owes him. How does it come to us?
+N040 · A life insurance policy, or a bill that somebody owes him. How is it transferred to us?
 
 > 1 C: "Life policy, book debt → charge?" · H: 5 s
 
@@ -288,7 +288,7 @@ N066 · To the Debts Recovery Tribunal, within forty-five.
 
 > 1 C: "DRT, 45 DAYS"
 
-N067 · And we? From which sum may a bank go there?
+N067 · And what about us? From what minimum amount can a bank go there?
 
 > 1 C: "Bank's case at the DRT: from?" · H: 4 s
 
@@ -322,7 +322,7 @@ N074 · The letter of credit. The bank deals with papers, not with goods.
 
 > 1 C: "LC: documents, not goods · UCP 600"
 
-N075 · He buys for three hundred and sixty lakh a year, and one letter runs for ninety days. How large must his limit be?
+N075 · He buys for three hundred and sixty lakh a year, and one letter runs for ninety days. What should his limit be?
 
 > 1 C: "Purchases 360 lakh · 90 days → LC limit?" · H: 12 s
 
@@ -398,11 +398,11 @@ N092 · By ten per cent.
 
 > 1 C: "10 % a year"
 
-N093 · He insures his paddy in summer. How much of the sum does he pay himself?
+N093 · He insures his Kharif paddy crop. What percentage of the sum insured does he pay himself?
 
 > 1 C: "PMFBY kharif: farmer's premium?" · H: 4 s
 
-N094 · Two per cent. In winter one and a half, and for commercial crops five.
+N094 · Two per cent. For the winter crops, the rabi, one and a half, and for commercial crops five.
 
 > 1 C: "KHARIF 2 % · RABI 1.5 % · commercial 5 %"
 

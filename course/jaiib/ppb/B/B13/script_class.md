@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Listen. You hear nothing, and that is the trouble. In Latha's workshop behind Hosapete railway station, forty sewing machines have stopped, and our team from Kadamba Bank, manager Gowri, Keerthana, and you, is standing among them.
+N001 · Listen. You hear nothing, and that is the trouble. In Latha's workshop behind the railway station of Hosapete, forty sewing machines have stopped. We from Kadamba Bank stand among them, our manager Gowri, Keerthana and you.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
