@@ -10,11 +10,11 @@
 
 ## Opening
 
-N001 · Sharanappa has folded the paper eight times and carried it in his turban. Now it lies flat on the counter of Kadamba Bank in Hosapete, and Thimmaiah irons it with his elbow. You may read it with him.
+N001 · Sharanappa has folded the paper eight times and carried it in his turban. Now it lies flat on the counter of Kadamba Bank in Hosapete, and our clerk Thimmaiah irons it with his elbow. You may read it with him.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Received, two hundred bags of maize, says the paper. The bags are in Gadag. Prices are low now, and he wants to wait. But his daughter's fees cannot wait. Can we lend on this sheet? You thought about it at home.
+N002 · Received, two hundred bags of maize, says the paper. The bags are in Gadag. Prices are low now, and he wants to wait. But his daughter's fees cannot wait. Can we lend on this sheet? You had to think about that before this class.
 
 > 1 C: "200 bags in a warehouse · price low · needs money now → loan on the receipt?"
 
@@ -32,7 +32,7 @@ N005 · How do you recognise one? There are three signs. First, whoever has it h
 
 > 1 C: "1. Possession of the paper = right to the goods"
 
-N006 · Second, it can be passed on, with a signature on the back and by handing it over. Third, the new holder can go and fetch the goods.
+N006 · Second, it can be passed on by signing on the back, called endorsement, and handing it over. Third, the new holder can go and fetch the goods.
 
 > 1 C: "2. Transferable by ENDORSEMENT and DELIVERY · 3. Holder can take delivery"
 
@@ -40,11 +40,11 @@ N007 · The paper for goods on a ship is one, the bill of lading. So is the rece
 
 > 1 C: "BILL OF LADING (ship) · RAILWAY RECEIPT"
 
-N008 · And so is the paper of a warehouse, and an order to hand over goods.
+N008 · And so is a warehouse receipt, and a delivery order, an order to hand over goods.
 
 > 1 C: "WAREHOUSE receipt · DOCK WARRANT · DELIVERY ORDER"
 
-N009 · A parcel slip from the post office is not one. It only proves that you sent something small. The slip of an air cargo company is the same, it proves and gives no right.
+N009 · A parcel slip from the post office is not one. It only proves that you sent something small. The slip of an air cargo company is the same: it only proves dispatch and gives no right to the goods.
 
 > 1 C: "NOT documents of title: POST PARCEL RECEIPT · AIRWAY BILL → only proof of dispatch"
 
@@ -86,7 +86,7 @@ N018 · First, is it negotiable? That means, can it be passed on? A receipt that
 
 > 1 C: "1. NEGOTIABLE warehouse receipt only (NWR, electronic: e-NWR)"
 
-N019 · Second, who runs the store? It must be a registered one. There is an authority that watches over warehouses, W-D-R-A.
+N019 · Second, who runs the store? It must be a registered one. There is an authority that regulates warehouses: W-D-R-A, the Warehousing Development and Regulatory Authority.
 
 > 1 C: "2. Warehouse REGISTERED with WDRA (Warehousing Development and Regulatory Authority)"
 
@@ -162,7 +162,7 @@ N036 · Or she keeps them, and we have only a right in them, as with stock. Then
 
 > 1 C: "or HYPOTHECATION of book debts · charge filed with CERSAI"
 
-N037 · Three ways lead from book debts to money. A cash credit on them. A factor who buys the short ones. And forfaiting for the long ones from exports.
+N037 · There are three ways to turn book debts into cash: a cash credit limit against them; factoring, where a finance firm buys short-term bills; and forfaiting, where it buys long-term export bills.
 
 > 1 C: "Finance book debts by: CASH CREDIT / OVERDRAFT · FACTORING · FORFAITING"
 
@@ -172,11 +172,11 @@ N038 · But not every debt is good. The old ones, over ninety days, we leave out
 
 ## Bills on the government
 
-N039 · Her best customer is the education department. It always pays, but it takes its time. She has delivered three hundred benches and written a bill.
+N039 · Her best customer is the education department. It always pays, but it takes its time. She has delivered three hundred benches and written a supply bill.
 
 > 1 C: "SUPPLY BILL: invoice on a GOVERNMENT department, public company or large firm, for goods supplied"
 
-N040 · Is this a bill of exchange, one that you can sell at once? No. The department has not signed that it will pay on a day. By law it is only an actionable claim, like a book debt.
+N040 · Is this a negotiable instrument like a bill of exchange that you can sell at once? No, because the department has not signed a promise to pay on a fixed date, by law it is only an actionable claim, like a book debt.
 
 > 1 C: "NOT a negotiable instrument · an actionable claim"
 
@@ -188,7 +188,7 @@ N042 · Second, a power of attorney that she cannot take back. With it the depar
 
 > 1 C: "2. IRREVOCABLE POWER OF ATTORNEY, registered with the paying office"
 
-N043 · Third, we keep something back, twenty to thirty per cent.
+N043 · Third, we keep a margin of twenty to thirty per cent.
 
 > 1 C: "3. MARGIN 20–30 %"
 
@@ -274,7 +274,7 @@ N062 · W-D-R-A.
 
 ## From memory
 
-N063 · The paper is back in the turban, now with our stamp. Three things from your head. One. What are the three signs of a document of title?
+N063 · The paper is back in the turban, now with our stamp. Three quick questions from memory. One. What are the three signs of a document of title?
 
 > 1 C: "Memory 1: three signs?" · H: 11 s
 

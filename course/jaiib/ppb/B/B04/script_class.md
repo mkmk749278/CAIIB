@@ -1,6 +1,6 @@
 # B04 · "The Price of a Loan" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B04 (benchmarks, MCLR, external benchmark, spread, rests, penal charges)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.1 (interest on advances).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Mrs D'Souza (steel mill). Case: Mula Commercial Bank, Rahuri: Revati, Sadashiv, Zarina, Mr Bhosale.
@@ -116,7 +116,7 @@ N025 · Because of it, a bank has not one M-C-L-R, but five. For one night, for 
 
 > 1 C: "Published MONTHLY for 5 tenors: overnight · 1 month · 3 months · 6 months · 1 year"
 
-N026 · Six months, one year, two years. Which of them must a bank not publish?
+N026 · Six months, one year, two years. Which of them is a bank not required to publish?
 
 > 1 C: "6 months · 1 year · 2 years → not one of the five?" · H: 5 s
 
@@ -146,7 +146,7 @@ N032 · The trap in the paper is a treasury bill of thirty-six months. Such a bi
 
 > 1 C: "36-month Treasury bill: NOT allowed (bills run up to 364 days)"
 
-N033 · How often must his rate follow? At least once in three months.
+N033 · How often must his interest rate be reset? At least once in three months.
 
 > 1 C: "Reset at least ONCE IN 3 MONTHS"
 
@@ -174,13 +174,13 @@ N039 · Are there loans without any benchmark? A few. If you borrow against your
 
 > 1 C: "EXEMPT: loans against own deposits · staff loans · some Government schemes · certain restructured loans"
 
-N040 · A gold loan? No, that one is not free of it. It has been asked.
+N040 · What about a gold loan? No, that one is not exempt from a benchmark. It has been asked.
 
 > 1 C: "Gold loan: NOT exempt"
 
 ## How the interest is counted
 
-N041 · And how often do we charge the interest? Once a month. Only the farmer has another clock. His money comes with the harvest, so we count once a year or once for each crop.
+N041 · So much for the rate itself. And how often do we charge the interest? Once a month. Only the farmer has another clock. His money comes with the harvest, so we count once a year or once for each crop.
 
 > 1 C: "MONTHLY rests · agriculture: annual or crop season"
 
@@ -188,7 +188,7 @@ N042 · And if Rudresh breaks a condition of the loan, and sends no stock list f
 
 > 1 C: "Old: penal INTEREST, compounded"
 
-N043 · That is forbidden now. We may take a penal charge, a sum that stands alone. It is not interest, and no interest grows on it.
+N043 · That is not allowed now. Instead, we may levy a penal charge, a separate fee that stands alone. It is not interest, and no interest grows on it.
 
 > 1 C: "Now: PENAL CHARGES only · not added to the rate · NO capitalisation"
 

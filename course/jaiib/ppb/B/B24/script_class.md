@@ -112,7 +112,7 @@ N024 · The second visitor of the day is Sumangala. She does embroidery for wedd
 
 > 1 C: "Sumangala: machine loan Rs 8 lakh"
 
-N025 · Which security can you give us, asks Thimmaiah? He sees her face, and he bites his tongue. For a loan up to twenty lakh he must not even ask.
+N025 · What security can you give us, asks our clerk Thimmaiah? He sees her face, and he bites his tongue. For a loan up to twenty lakh he must not even ask.
 
 > 1 C: "Micro and small: no collateral up to Rs 20 LAKH (since 1 April 2026)"
 
@@ -158,7 +158,7 @@ N035 · No. She still owes the money.
 
 ## How much does the trust pay?
 
-N036 · Never everything. The bank must carry a part of the loss itself, or it would lend to anybody.
+N036 · Does the trust pay the full loss? Never everything. The bank must carry a part of the loss itself, or it would lend to anybody.
 
 > 1 C: "Cover is always less than 100 %"
 
@@ -174,7 +174,7 @@ N039 · And for women it is the most, ninety per cent. The same for young people
 
 > 1 C: "WOMEN and AGNIVEERS: 90 %"
 
-N040 · So Sumangala's loan is covered with ninety. In an old paper you may see eighty for women.
+N040 · So Sumangala's loan gets ninety per cent cover. In an old paper you may see eighty for women.
 
 > 1 C: "Old: women 80 %"
 
@@ -266,7 +266,7 @@ N061 · No. The sale was without recourse.
 
 > 1 C: "Without recourse"
 
-N062 · Nasreen has a loan of ten lakh for a bakery, and six lakh of it are lost. She is a woman entrepreneur. What does the trust pay?
+N062 · Nasreen has a loan of ten lakh for a bakery, and six lakh of it is lost. She is a woman entrepreneur. What does the trust pay?
 
 > 1 C: "Q3. Woman, 6 lakh in default → cover?" · H: 11 s
 
@@ -300,7 +300,7 @@ N069 · The seller, or the buyer.
 
 > 1 C: "MSME seller or buyer"
 
-N070 · Three. Which net worth must a TReDS company have at least?
+N070 · Three. What is the minimum net worth a TReDS company must have?
 
 > 1 C: "3. TReDS: minimum net worth?" · H: 5 s
 
@@ -334,7 +334,7 @@ N077 · That the financier cannot come back to the seller. Second. Three shares 
 
 > 1 C: "Memory 2: three covers?" · H: 9 s
 
-N078 · Ninety, eighty-five, seventy-five. And the last. Do we count the share from the loan, or from the amount not paid?
+N078 · Ninety, eighty-five, seventy-five. And the last one. Do we calculate the share on the full loan, or on the amount not paid?
 
 > 1 C: "Memory 3: share of what?" · H: 5 s
 

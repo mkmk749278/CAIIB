@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Thimmaiah has made a vow. For one whole day he will not touch a machine. It is ten past seven in the morning, he has just switched on his phone to see how late it is, and he has already lost.
+N001 · Our clerk Thimmaiah has made a vow. For one whole day he will not touch a machine. It is ten past seven in the morning, he has just switched on his phone to see how late it is, and he has already lost.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · REVISION · May / June 2027"
 
@@ -52,7 +52,7 @@ N010 · The first Rangarajan Committee, nineteen eighty-three.
 
 > 1 C: "RANGARAJAN I, 1983 · II, 1988"
 
-N011 · The power fails. The box under the stairs has two main parts. Which ones?
+N011 · The power fails. Our U-P-S box under the stairs has two main parts. Which ones?
 
 > 1 C: "UPS: two parts?" · H: 6 s
 
@@ -118,7 +118,7 @@ N026 · In the mesh. It is the safest, and it costs the most.
 
 > 1 C: "MESH: highest fault tolerance, highest cost"
 
-N027 · Which cable does not care about motors?
+N027 · Which cable is not disturbed by the noise of motors?
 
 > 1 C: "Immune to interference?" · H: 4 s
 
@@ -126,7 +126,7 @@ N028 · Optical fibre.
 
 > 1 C: "OPTICAL FIBRE"
 
-N029 · How do we call the network where only RBI and the banks may come in?
+N029 · What do we call the network where only RBI and the banks may come in?
 
 > 1 C: "Closed user group of banks?" · H: 5 s
 
@@ -160,7 +160,7 @@ N036 · Five, and three.
 
 > 1 C: "5 · 3 (non-metro 5)"
 
-N037 · It is empty for eleven hours in a month. What does that cost?
+N037 · The ATM is out of cash for eleven hours in a month. What is the penalty?
 
 > 1 C: "Cash-out over 10 hours → ?" · H: 5 s
 
@@ -210,7 +210,7 @@ N048 · Five thousand rupees.
 
 > 1 C: "Rs 5,000 (NFC)"
 
-N049 · A small wallet, opened with few details. How much in a month, and how much in it?
+N049 · A small wallet, opened with basic details. What is the monthly limit, and what is the maximum balance?
 
 > 1 C: "Small PPI: per month? balance?" · H: 6 s
 
@@ -222,7 +222,7 @@ N051 · Money is gone, and it was a stranger's fault. Within how many working da
 
 > 1 C: "Third-party fraud → zero loss if reported within?" · H: 5 s
 
-N052 · Three. From January twenty twenty-seven it is five days of the calendar.
+N052 · Three. From January twenty twenty-seven it is five calendar days.
 
 > 1 C: "3 WORKING DAYS (from 1 Jan 2027: 5 calendar days)"
 
@@ -236,7 +236,7 @@ N054 · Within T plus five. After that one hundred rupees a day.
 
 ## Buses, taxis, and one breath
 
-N055 · A bus every half hour. A taxi from two lakh. And one that arrives in one breath. What are the three called?
+N055 · A bus every half hour. A taxi from two lakh. And one that arrives immediately, day and night. What are the three called?
 
 > 1 C: "Every half hour · from 2 lakh, alone · in one breath → names?" · H: 8 s
 
@@ -252,7 +252,7 @@ N058 · N-E-F-T and R-T-G-S.
 
 > 1 C: "RBI runs NEFT, RTGS"
 
-N059 · How many settlement rounds has U-P-I on one day?
+N059 · How many settlement rounds does U-P-I have in a day?
 
 > 1 C: "UPI cycles a day?" · H: 4 s
 
@@ -286,7 +286,7 @@ N066 · In the United Kingdom.
 
 ## New things
 
-N067 · The digital rupee. Whose debt is it, and does it earn interest?
+N067 · Now the new things, one after the other. The digital rupee. Whose debt is it, and does it earn interest?
 
 > 1 C: "e₹: whose liability? interest?" · H: 6 s
 
@@ -310,7 +310,7 @@ N072 · A blockchain.
 
 > 1 C: "BLOCKCHAIN: immutable"
 
-N073 · A store of old data, clean and sorted. And a lake with raw data. What does E-T-L stand for?
+N073 · And where do the old data go? Into a data warehouse, clean and sorted. The way in is called E-T-L. What does it stand for?
 
 > 1 C: "ETL = ?" · H: 5 s
 
@@ -384,7 +384,7 @@ N090 · R-T-O, and R-P-O.
 
 > 1 C: "RTO time · RPO data"
 
-N091 · And within how many hours must RBI know of an attack?
+N091 · And within how many hours must a bank report an attack to RBI?
 
 > 1 C: "Cyber incident → RBI within?" · H: 4 s
 

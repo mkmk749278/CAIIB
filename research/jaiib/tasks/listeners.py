@@ -24,7 +24,9 @@ def weak(d):
     for w in ('clarity', 'flow', 'exam', 'keep|watch'):
         m = [float(v) for v in re.findall(rf'(?i)(?:{w})[^0-9\n]{{0,45}}?(\d+(?:\.\d)?)\**\s*(?:/|out of)\s*\**10\b', y) if float(v) <= 10]; s += m[:1]
     return bool(x) and (len(s) < 4 or min(s) < 8 or not re.search(r'\bOLD\b', x) or bool(re.search(r'Model:.*(helium|hydrogen|flash|lite|nano)', x[:600], re.I)))
+hand = json.loads(H.read_text()).get(c, {})
 for r in who:
+    for k in [k for k in who[r] if k not in hand.get(r, {}) and not any((R / f'.cache/jaiib/listen_in/{c}_{r}{k}').glob('*'))]: print(f'{c} {r}{k}: no answer on file, does not count'); who[r].pop(k)
     for k in [k for k in who[r] if weak(R / f'.cache/jaiib/listen_in/{c}_{r}{k}')]: print(f'{c} {r}{k}: Gemini {who[r].pop(k)} below 8, or names no fault, or a light model: does not count')
 want = want or sorted(who, key=lambda r: int(r[1:]))[-1:]; G = {g for r in want for g in who.get(r, {}).values()}
 print(c, who, '| rounds', want, '| different Geminis:', len(G)); sys.exit(len(G) < 2)

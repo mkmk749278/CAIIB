@@ -1,6 +1,6 @@
 # B05b · "A Girl With a Letter" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B05 (education loan, home loan, loan to value, reset of the instalment)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.10 (common loan products).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Chaitra (student), her father Shivappa (bus driver), Mr and Mrs Hegde (first house). Case: Pravara Commercial Bank, Sangamner: Omkar, Sneha, Daniel Pinto, Asma.
@@ -32,7 +32,7 @@ N005 · We ask how she did at school. And whether the college is a recognised on
 
 > 1 C: "Asked: academic record · RECOGNISED institution and course"
 
-N006 · That second one is hard. If neither the government nor a proper body has recognised the college, then we say no.
+N006 · That second condition is strict. If neither the government nor a proper body has recognised the college, then we say no.
 
 > 1 C: "College not recognised (UGC, AICTE, Government) → loan can be REJECTED"
 
@@ -40,11 +40,11 @@ N007 · And what do we not ask? How much she earns today. She earns nothing, she
 
 > 1 C: "NOT asked: the student's own income today"
 
-N008 · There is a third thing that no clerk may say. You live in the area of another branch, go there. For this loan that does not count.
+N008 · There is a third thing that no clerk may say. You live outside our service area, in another branch's area, so go there. For this loan, service area does not count.
 
 > 1 C: "SERVICE AREA norms do NOT apply → cannot be refused because of where she lives"
 
-N009 · A clerk has three reasons to refuse. She lives too far away. The college is not recognised. She has no salary. Which one is good?
+N009 · A clerk has three reasons to refuse. She lives too far away. The college is not recognised. She has no salary. Which one is valid?
 
 > 1 C: "Too far away · college not recognised · no salary → which reason is valid?" · H: 8 s
 
@@ -52,11 +52,11 @@ N010 · Only the college.
 
 > 1 C: "Institution not recognised"
 
-N011 · Who can have it? A citizen of India, for a study here or abroad.
+N011 · Who can have it? A citizen of India, for studies here or abroad.
 
 > 1 C: "INDIAN national: study in India or ABROAD"
 
-N012 · A person of Indian origin with a foreign passport can have it too, but only for a study in India. This was asked four times.
+N012 · A person of Indian origin with a foreign passport can get it too, but only for studies in India. This was asked four times.
 
 > 1 C: "PIO / OCI: only for study IN INDIA"
 
@@ -78,7 +78,7 @@ N016 · Must she put in something herself, a margin? Up to four lakh, nothing.
 
 > 1 C: "MARGIN: up to Rs 4 LAKH = NIL"
 
-N017 · Above four lakh it is five per cent for a study in India, and fifteen for one abroad.
+N017 · Above four lakh, the margin is five per cent of the full loan for studies in India, and fifteen per cent for studies abroad.
 
 > 1 C: "Above Rs 4 lakh: 5 % in INDIA · 15 % ABROAD"
 
@@ -124,7 +124,7 @@ N027 · Only the first one. A little of her own money, but no security.
 
 ## When does she pay it back?
 
-N028 · Not while she studies. For the whole course she pays nothing, and for one more year. She needs that year to find work. This free time is called the moratorium.
+N028 · When does she start repaying? Not while she studies. For the whole course she pays nothing, and for one more year. She needs that year to find work. This free time is called the moratorium.
 
 > 1 C: "MORATORIUM: course period + 1 YEAR"
 
@@ -192,7 +192,7 @@ N043 · The money does not go to the Hegdes. If the house is ready, the builder 
 
 ## When the rate goes up
 
-N044 · Their rate floats. One day RBI raises it, and then? Must they pay more each month?
+N044 · Their loan has a floating interest rate, which moves when RBI changes rates. One day RBI raises it, must they pay more each month?
 
 > 1 C: "Floating rate rises"
 
@@ -212,7 +212,7 @@ N048 · It grows by a thousand each month.
 
 > 1 C: "+ Rs 1,000 a month: not allowed"
 
-N049 · And every three months they get a page from us. What they have paid, and how many instalments are still left.
+N049 · And every three months they get a quarterly statement from us showing what they have paid and how many instalments are still left.
 
 > 1 C: "QUARTERLY STATEMENT: principal and interest paid · EMI · EMIs left · yearly rate / APR"
 
@@ -298,7 +298,7 @@ N068 · The service area.
 
 ## From memory
 
-N069 · The bus has hooted twice. Four things. One. How long is the moratorium?
+N069 · The bus has hooted twice, so before we finish, let us quickly revise four things. One. How long is the moratorium?
 
 > 1 C: "Memory 1: moratorium?" · H: 5 s
 
@@ -306,7 +306,7 @@ N070 · The whole course, and one year. Second. The two lines: what begins at fo
 
 > 1 C: "Course + 1 year · Memory 2: Rs 4 lakh? Rs 7.5 lakh?" · H: 9 s
 
-N071 · Her own part at four, and the security at seven and a half. Third. The three steps for a home loan?
+N071 · Her own part at four, and the security at seven and a half. Third. The three loan-to-value percentages for a home loan?
 
 > 1 C: "Margin · collateral · Memory 3: LTV steps?" · H: 9 s
 

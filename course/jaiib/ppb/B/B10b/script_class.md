@@ -1,6 +1,6 @@
 # B10b · "Three Boxes and Two Ratios" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B10 (classes of NPA, income, gross and net NPA)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.4, B7.5, B7.6 (income recognition, asset classification, gross and net NPA).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Channappa (borewell drilling), Mr Inamdar (inspector from Head Office). Case: Dudhna Commercial Bank, Jalna: Pratik, Kausar, Shantilal, Mrs Ghuge.
@@ -36,7 +36,7 @@ N006 · Books from before two thousand and five say eighteen months. And one opt
 
 > 1 C: "Old: 18 months ✗ · "6 months" ✗"
 
-N007 · When it has lain there for twelve months, it moves on, into the second box. Now it is doubtful.
+N007 · Once it has stayed there for twelve months, it moves on to the second box. Now it is doubtful.
 
 > 1 C: "DOUBTFUL: after 12 months in substandard"
 
@@ -66,7 +66,7 @@ N013 · Mister Inamdar takes out one file and frowns. A loan on a cold store. Th
 
 > 1 C: "Security destroyed"
 
-N014 · Must it still wait twelve months in the first box? No. If less than half of the security is left, it goes at once into the box doubtful.
+N014 · Does it still wait twelve months in the first box? No. If less than half of the security is left, it goes straight into the doubtful box.
 
 > 1 C: "Security below 50 % of its last assessed value → straight to DOUBTFUL"
 
@@ -126,7 +126,7 @@ N027 · From then on we only note it on a separate page, so that nobody forgets 
 
 > 1 C: "Further interest: only in a MEMORANDUM account"
 
-N028 · There is an exception, and you know it. A loan on our own deposit, on a life policy, or on a savings certificate, with enough margin. There the interest may go into the income.
+N028 · There is one important exception: a loan backed by our own deposit, a life policy, or a savings certificate with enough margin. There the interest may go into the income.
 
 > 1 C: "Exception, with enough margin: TERM DEPOSITS, NSC, KVP, LIFE POLICIES → income allowed"
 
@@ -160,11 +160,11 @@ N035 · But the bank has already put money aside for these bad loans, thirty-fiv
 
 > 1 C: "NET NPA = gross NPA − PROVISIONS held for NPAs"
 
-N036 · Some small things are taken off too. Money that came from E-C-G-C for such a loan, and part payments that are waiting in a suspense account.
+N036 · A couple of other things are taken off too: claim money received from E-C-G-C, the export credit guarantee body, and part payments parked in a temporary suspense account.
 
 > 1 C: "Also minus: ECGC / DICGC claims held · part payments in suspense · interest suspense"
 
-N037 · Sixty minus thirty-five. And from the advances we take the same thirty-five. What are the two results?
+N037 · Sixty minus thirty-five gives net N-P-A. And from the gross advances we also take off the same thirty-five to get net advances. What are the two results?
 
 > 1 C: "Net NPA = 60 − 35 = ? · net advances = 1,000 − 35 = ?" · H: 9 s
 
@@ -176,7 +176,7 @@ N039 · Twenty-five divided by nine hundred and sixty-five, times one hundred. T
 
 > 1 C: "Net NPA ratio = 25 ÷ 965 × 100 = 2.59 %"
 
-N040 · Here is the trap. There is also money put aside for the good loans. May we take that off the bad ones?
+N040 · Here is the exam trap. Banks also keep a provision for standard assets, the good loans. May we deduct that from bad loans?
 
 > 1 C: "Provision for STANDARD assets → deduct from gross NPA?" · H: 5 s
 
@@ -194,7 +194,7 @@ N043 · Kausar's loan has been bad for thirteen months. Pratik still has it in t
 
 > 1 C: "Q1. NPA for 13 months → ?" · H: 6 s
 
-N044 · In the box doubtful.
+N044 · In the doubtful box.
 
 > 1 C: "Doubtful"
 
@@ -266,7 +266,7 @@ N060 · The provision for standard assets.
 
 ## From memory
 
-N061 · The inspector closes his bag, so three things, quickly. One. The names of the three boxes, from the best to the worst?
+N061 · The inspector is closing his bag, so let us quickly check three things. One. The names of the three boxes, from the best to the worst?
 
 > 1 C: "Memory 1: three classes?" · H: 7 s
 
@@ -286,7 +286,7 @@ N065 · Keerthana writes it into her book in her own way. One year in the first 
 
 > 1 M: centre "B10b: three boxes, two ratios" · "Substandard: up to 12 months · doubtful: D1 up to 1 yr, D2 1–3, D3 over 3 · loss: identified, not written off" · "Erosion: under 50 % → doubtful · under 10 % → loss" · "Upgrade: all arrears, all facilities" · "Income: standard accrual, NPA cash · memorandum · exception: deposits, NSC, KVP, policies" · "Gross ratio = gross NPA ÷ gross advances · net = − NPA provisions, never standard provisions"
 
-N066 · We said all the time that the bank puts money aside. But how much? For Channappa, in the first box, with good security. And how much for a loan that is in the last box?
+N066 · We kept saying that the bank puts money aside. But how much? For Channappa, in the first box, with good security. And how much for a loan that is in the last box?
 
 > 1 C: "Homework: how much must a bank put aside for a substandard loan? for a loss?"
 

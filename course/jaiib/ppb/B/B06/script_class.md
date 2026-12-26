@@ -14,7 +14,7 @@ N001 · Mrs Hegde has brought us the key of her new house. She puts it on our ma
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · You will need this for the loan, she says. Gowri smiles and pushes the key back. We do not want to live there. Then what do we want? That was your question at home.
+N002 · You will need this for the loan, she says. Gowri smiles and pushes the key back. We do not want to live there. Then what do we want? That was your question before this class.
 
 > 1 C: "Homework: the family lives in the house → what does the bank hold?"
 
@@ -78,7 +78,7 @@ N016 · Unsecured. Four lakh is eight per cent, and the uncle does not count.
 
 ## What makes a good one?
 
-N017 · Not everything that is worth much is good for us. Gowri looks at four things.
+N017 · Not everything that is worth a lot makes good security for us. Gowri looks at four things.
 
 > 1 C: "GOOD SECURITY"
 
@@ -90,7 +90,7 @@ N019 · Third, does it keep its value? And fourth, can we sell it, if we must?
 
 > 1 C: "3. STABLE value · 4. EASY TO SELL"
 
-N020 · And nobody else may have a right in it before us.
+N020 · And one thing for all four: nobody else may have a right in it before us.
 
 > 1 C: "Free from earlier charges (encumbrances)"
 
@@ -116,7 +116,7 @@ N025 · Against surprises there is a certificate. We ask the office where land i
 
 > 1 C: "(NON-)ENCUMBRANCE CERTIFICATE from the SUB-REGISTRAR: no earlier mortgage or charge"
 
-N026 · Usually it covers the last twelve or thirteen years, and for a full search up to thirty. We also look into the central register, CERSAI.
+N026 · Usually it covers the last twelve or thirteen years, and for a full search up to thirty. We also check CERSAI, the central register of loan charges.
 
 > 1 C: "Period: usually 12–13 years, up to 30 · also check CERSAI"
 
@@ -162,11 +162,11 @@ N036 · Hypothecation.
 
 > 1 C: "Hypothecation"
 
-N037 · And a car? The family drives it, so it is the same. But a car runs away faster than a saw. So our name goes into the registration book at the transport office.
+N037 · And a car? The family drives it, so it is the same. But a car runs away faster than a saw. So our bank's name goes into the vehicle's Registration Certificate, the RC, at the RTO.
 
 > 1 C: "CAR LOAN: HYPOTHECATION · noted in the REGISTRATION CERTIFICATE (RTO)"
 
-N038 · A new car loan with a floating rate also needs a benchmark from outside, and the buyer gets the key facts page. You know both from the last classes: the repo rate, and one page with the full cost.
+N038 · One reminder about the car loan. If its rate is floating, it follows the repo rate, and the buyer gets the key facts page with the full cost.
 
 > 1 C: "Car loan: external benchmark (repo) if floating · Key Facts Statement"
 
@@ -180,7 +180,7 @@ N040 · Wood burns. If her workshop burns, our security is ash.
 
 > 1 C: "Fire destroys the security → ?"
 
-N041 · So there must be an insurance. She pays for it, and it must cover the full value.
+N041 · So there must be an insurance policy. She pays for it, and it must cover the full value.
 
 > 1 C: "INSURANCE: paid by the borrower · FULL value"
 
@@ -192,7 +192,7 @@ N043 · Her wood is worth ten lakh. She has insured only five, to save money. A 
 
 > 1 C: "Stock 10 lakh, insured 5, loss 5 → full 5 lakh paid?" · H: 7 s
 
-N044 · No. She insured only half, so usually they pay only half of the loss.
+N044 · No. Because she insured only half the value, the insurer usually pays only half of the loss, two and a half lakh, not five.
 
 > 1 C: "Under-insurance: only a proportional part (average clause)"
 
@@ -264,7 +264,7 @@ N060 · B.
 
 > 1 C: "Value rises"
 
-N061 · Four. Up to what share of the loan may the security be worth, so that we still call it unsecured?
+N061 · Four. Up to what percentage of the loan can the security be worth and still count as unsecured?
 
 > 1 C: "4. Unsecured: security up to?" · H: 5 s
 
@@ -282,7 +282,7 @@ N064 · Primary.
 
 ## From memory
 
-N065 · Mrs Hegde has gone home to unlock her door. Three things from you, without notes. One. Which four things make a security good?
+N065 · Mrs Hegde has gone home to unlock her door, so let us test three things from memory, without notes. One. Which four things make a security good?
 
 > 1 C: "Memory 1: good security, four points?" · H: 12 s
 

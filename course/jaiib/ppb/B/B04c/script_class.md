@@ -56,7 +56,7 @@ N011 · Then she signs, and she gets a copy of everything, with every paper that
 
 > 1 C: "Copy of the LOAN AGREEMENT and all enclosures: always"
 
-N012 · We write our right to her machines into the registers, and the insurance has our name in it.
+N012 · We register our claim on her machines in the official registers, and our bank's name is added to the insurance.
 
 > 1 C: "Charge: CERSAI (and Registrar of Companies for a company) · insurance with bank clause"
 
@@ -86,7 +86,7 @@ N018 · Wood and tables for eighty lakh. Twenty of that she has not paid for. Th
 
 > 1 C: "Stock 80 · unpaid 20 · margin 25 % (Rs lakh) → (80 − 20) × 75 % = ?" · H: 13 s
 
-N019 · Forty-five. Now the bills that shops owe her, forty lakh. There the margin is forty per cent. What do they give?
+N019 · Forty-five. Eighty less twenty is sixty, and a quarter of that is the margin. Now the bills that shops owe her, forty lakh. There the margin is forty per cent. What do they give?
 
 > 1 C: "Debtors 40 · margin 40 % → 40 × 60 % = ?" · H: 10 s
 
@@ -116,15 +116,15 @@ N025 · Once a year the limit comes up for a new look. If we forget it, we have 
 
 > 1 C: "Review / renewal: within 3 MONTHS of the due date"
 
-N026 · And there is somebody in the bank who checks old loans, but never gave one himself. He asks, was it done as the letter of sanction says, and do we see a crack somewhere? This is the loan review.
+N026 · And there is somebody in the bank who checks old loans, but never gave one himself. He asks three things. Was it done as the letter of sanction says, are the papers right, and do we see a crack somewhere? This is the loan review.
 
 > 1 C: "LOAN REVIEW MECHANISM (LRM): independent check after sanction · compliance, documents, early warning"
 
-N027 · RBI wants to see the big loans as well. From five crore on, counted over loans and guarantees, we send the borrower's name every month to its register for large credits. The register is called CRILC.
+N027 · RBI wants to see the big loans as well. For exposures of five crore and above, counting both loans and guarantees, we report the borrower's name every month to RBI's register for large credits, called CRILC.
 
 > 1 C: "CRILC (Central Repository of Information on Large Credits): exposure Rs 5 CRORE +, MONTHLY"
 
-N028 · And if such a one is late with a payment, we may not wait for the end of the month. That report goes every Friday.
+N028 · And if such a borrower is late with a payment, we cannot wait until the end of the month. That report goes every Friday.
 
 > 1 C: "DEFAULTS of such borrowers: every FRIDAY"
 
@@ -142,7 +142,7 @@ N031 · For a bad loan of five crore or more somebody from outside counts the st
 
 ## How it looks in our own books
 
-N032 · Who says how a bank writes its books? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
+N032 · Now to the other side of the loan. How does the bank write it in its own books, and who says how? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
 
 > 1 C: "ACCOUNTING STANDARDS: made by ICAI · notified by the Central Government (Companies Act, 2013, s. 133)"
 
@@ -150,11 +150,11 @@ N033 · From a healthy loan we may count the interest before it is in our hand. 
 
 > 1 C: "STANDARD loan: interest on ACCRUAL · bad loan: only on RECEIPT"
 
-N034 · Even for healthy loans we put a little money aside, a provision. It has its own place in Schedule five, and we do not hide it by making the loans look smaller.
+N034 · Even for healthy loans we put a little money aside, a provision. The bank's balance sheet has numbered lists, called Schedules. The provision goes into Schedule five, and we do not hide it by making the loans look smaller.
 
 > 1 C: "Provision on standard assets: SCHEDULE 5 · NOT netted from advances"
 
-N035 · And a penal charge is not interest. It goes to other income, Schedule fourteen.
+N035 · And a penal charge is not interest. In the profit and loss account it goes to other income, Schedule fourteen.
 
 > 1 C: "Penal charges, fees: SCHEDULE 14, Other Income"
 
@@ -228,7 +228,7 @@ N051 · On Friday.
 
 ## Five questions, the way they come in the paper
 
-N052 · Five from the paper. One. From which amount must a borrower be reported to that register of RBI?
+N052 · Five from the paper. One. From what amount must a borrower be reported to RBI's large-credit register?
 
 > 1 C: "1. CRILC from?" · H: 5 s
 
@@ -244,7 +244,7 @@ N055 · The other charges.
 
 > 1 C: "All charges"
 
-N056 · Three. Older than how many days, and a bill no longer counts for the drawing power?
+N056 · Three. After how many days does a bill stop counting for drawing power?
 
 > 1 C: "3. Book debts not eligible after?" · H: 5 s
 
@@ -270,7 +270,7 @@ N061 · The bank.
 
 ## From memory
 
-N062 · The sweets go round. Four things, with a full mouth. One. In how many months must a late review be done?
+N062 · The sweets go round. Four things, with a full mouth. One. If we miss the yearly review, within how many months must we complete it?
 
 > 1 C: "Memory 1: overdue review within?" · H: 5 s
 
@@ -298,6 +298,6 @@ N068 · There is one thing in her loan that she did not like. In the papers ther
 
 > 1 C: "Homework: may a recovery agent come to your house at midnight?"
 
-N069 · Veeranna has left one sweet on the safe, in the dent. So there is a dent after all, says Thimmaiah.
+N069 · Veeranna has left one sweet on the safe, in the dent. So there is a dent after all, says our clerk Thimmaiah.
 
 > 1 C: "Next: loans for people, and the man at the door"

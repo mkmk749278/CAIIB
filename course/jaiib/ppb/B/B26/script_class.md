@@ -14,7 +14,7 @@ N001 · The new woman under the tamarind tree is called Yellamma, and she has no
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Eleven, twelve. And with me thirteen. May we be so many? That was one of the questions that you took home.
+N002 · Eleven, twelve, and with me, thirteen. Can we have this many members? That was one of the questions you took home.
 
 > 1 C: "Homework: a self help group → how many members? which rules?"
 
@@ -128,7 +128,7 @@ N028 · The middle one. We lend to each other regularly, the money should not sl
 
 > 1 C: "3. Regular INTER-LOANING"
 
-N029 · The fourth. We pay back in time.
+N029 · The fourth. We pay back on time.
 
 > 1 C: "4. Timely REPAYMENT"
 
@@ -182,7 +182,7 @@ N041 · If a group is old and good, the bank may give even more than four times.
 
 > 1 C: "Matured groups: more than 4 times, bank's choice"
 
-N042 · Kariyamma's group had saved thirty thousand rupees, when it came to us for the first time. What was the most that it could get in the normal way?
+N042 · Kariyamma's group had saved thirty thousand rupees when it came to us for the first time. What is the maximum it could get under the normal limit?
 
 > 1 C: "Savings Rs 30,000 → normal maximum?" · H: 8 s
 
@@ -204,7 +204,7 @@ N046 · Yes. From January to August there are more than six months. The day of t
 
 ## Why do banks like them?
 
-N047 · Thimmaiah was against it in the beginning. Loans without security, to people without land? Then he saw the figures of NABARD. Almost everybody pays back, close to one hundred per cent.
+N047 · Our clerk Thimmaiah was against it in the beginning. Loans without security, to people without land? Then he saw the figures of NABARD. Almost everybody pays back, close to one hundred per cent.
 
 > 1 C: "NABARD studies: recovery nearly 100 %"
 
@@ -220,7 +220,7 @@ N050 · And they need not say that it is for a buffalo. It may be for a wedding,
 
 > 1 C: "Loan may be for: INCOME · SOCIAL needs · DEBT SWAPPING (pay off the moneylender)"
 
-N051 · All three together are called total financial inclusion.
+N051 · Livelihood, household needs, and paying off old debt, meeting all three together is called total financial inclusion.
 
 > 1 C: "TOTAL FINANCIAL INCLUSION"
 
@@ -228,11 +228,11 @@ N052 · It began small. In nineteen ninety-one, ninety-two, NABARD tried it with
 
 > 1 C: "SHG-BANK LINKAGE PROGRAMME: NABARD pilot 1991-92, about 500 groups"
 
-N053 · Today of a hundred such groups about eighty-five are only of women.
+N053 · Today, out of every hundred such groups, about eighty-five are women-only groups.
 
 > 1 C: "About 85 % women's groups"
 
-N054 · And for us these loans count as priority sector, in the box to which their purpose belongs.
+N054 · And for us, these loans count under priority sector, in whichever category their purpose fits.
 
 > 1 C: "PRIORITY SECTOR: agriculture, MSME or social infrastructure"
 

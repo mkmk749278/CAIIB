@@ -14,7 +14,7 @@ N001 · Somebody is singing at the counter of Kadamba Bank in Hosapete, and he c
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Sit down beside Thimmaiah, he is keeping the pen away from him. We will come to that in a moment. First your question from last time.
+N002 · Sit down beside our clerk Thimmaiah, he is keeping the pen away from him. We will come to that in a moment. First your question from last time.
 
 > 1 C: "Homework: gold handed over without a written paper → a contract?"
 
@@ -44,7 +44,7 @@ N008 · Third, both are able to make a contract. You know that from Meghna. Eigh
 
 > 1 C: "3. COMPETENT PARTIES: 18+, sound mind, not disqualified by law"
 
-N009 · Fourth, each gives something for something. That is the consideration. We give money, and he pays interest.
+N009 · Fourth, each side gives something in return. That is called consideration. We give money, and he pays interest.
 
 > 1 C: "4. lawful CONSIDERATION"
 
@@ -68,7 +68,7 @@ N014 · Nothing. It is void. At that moment he cannot understand what he signs, 
 
 > 1 C: "VOID: s. 11 + s. 12, unsound mind while the drunkenness lasts"
 
-N015 · Some websites say voidable, that means, it is good until he objects. Take void.
+N015 · Some websites call it voidable, which means it is good until he objects. For the exam, mark it as void.
 
 > 1 C: "Trap: "voidable" ✗"
 
@@ -80,7 +80,7 @@ N017 · Is there a contract in which one side gives nothing? Yes, two that the e
 
 > 1 C: "Without consideration 1: NATURAL LOVE AND AFFECTION, near relatives, written + registered (s. 25(1))"
 
-N018 · The second comes in a minute. Until then, look at three contracts. A gift out of love, on registered paper. A sale of bricks. And, somebody works for you as your agent. Which one needs consideration in any case?
+N018 · And the second is agency, when somebody works for you as your agent. We come to it in a minute. So look at three contracts. A gift out of love, on registered paper. A sale of bricks. An agency. Which one definitely needs consideration?
 
 > 1 C: "Registered gift out of love · sale of bricks · agency → which needs consideration?" · H: 7 s
 
@@ -90,7 +90,7 @@ N019 · The sale of bricks. It is ordinary business.
 
 ## Somebody acts for you
 
-N020 · So agency is the second. Kashamma's brother goes to the market for her and sells her goats. What he agrees with the buyer counts for her.
+N020 · So what is this agency? Kashamma's brother goes to the market for her and sells her goats. What he agrees with the buyer counts for her.
 
 > 1 C: "Contract of AGENCY, s. 182"
 
@@ -118,13 +118,13 @@ N026 · She must. He acted in good faith, on her word. So she pays him back what
 
 > 1 C: "s. 223: PRINCIPAL indemnifies the agent who acted in GOOD FAITH"
 
-N027 · And for every lawful act that he does as part of his job, Section two hundred and twenty-two says the same. The principal must compensate the agent for what it cost him.
+N027 · And the Section just before it, two hundred and twenty-two, is for the normal case. Whatever a lawful act in his job costs the agent, the principal pays him back.
 
 > 1 C: "s. 222: consequences of all LAWFUL acts within authority"
 
 ## Somebody keeps your thing
 
-N028 · Now to the third kind of contract, bailment. Go back to the bangles in the safe. Whose are they now?
+N028 · Agency was about people who act for you. Now to things that somebody keeps for you. This contract is called bailment. Go back to the bangles in the safe. Whose are they now?
 
 > 1 C: "Who owns the pledged bangles?" · H: 4 s
 
@@ -152,7 +152,7 @@ N034 · If he pledges this paper, it is as if the onions lay in our safe. Thank 
 
 > 1 C: "Pledge of the receipt = CONSTRUCTIVE possession"
 
-N035 · Such a loan can count as farm credit, up to ninety lakh rupees on a negotiable receipt from an official warehouse, that is one which can be passed on to a buyer. On an ordinary receipt it is up to sixty lakh.
+N035 · Banks must lend a part of their money to farmers, and such a loan counts for that too. If the receipt is negotiable, so that it can be passed on to a buyer, it counts up to ninety lakh rupees. If it is an ordinary receipt, up to sixty lakh.
 
 > 1 C: "Priority sector: up to Rs 90 lakh against NWR / e-NWR · Rs 60 lakh against others · max 12 months"
 
@@ -166,7 +166,7 @@ N037 · The sale. It is not my scooter any more, and nobody gives it back.
 
 ## Malegaon, Mosam Commercial Bank
 
-N038 · See if it works in another branch. In Malegaon you hear the power looms day and night. Zubair at Mosam Commercial Bank has learned to talk a little louder.
+N038 · Now some practice in another branch. In Malegaon you hear the power looms day and night. Zubair at Mosam Commercial Bank has learned to talk a little louder.
 
 > 1 C: "Case: Mosam Commercial Bank, Malegaon · Zubair"
 
@@ -194,7 +194,7 @@ N044 · She is the bailor, and the bank is the bailee.
 
 > 1 C: "Bailor · bailee"
 
-N045 · Zubair's colleague put this box under the tea kettle, and it got wet. Has he done enough?
+N045 · Zubair's colleague put this box under the tea kettle, and it got wet. Has he taken reasonable care?
 
 > 1 C: "Q4. Box stored under a kettle → enough care?" · H: 5 s
 
@@ -204,7 +204,7 @@ N046 · No. No sensible person keeps his own box there.
 
 ## Five questions, the way they come in the paper
 
-N047 · Five from the paper. One. Finish the sentence. An agreement that the law enforces is called: what?
+N047 · Five from the paper. One. What do we call an agreement that the law enforces?
 
 > 1 C: "1. An agreement enforceable by law = ?" · H: 4 s
 
@@ -254,7 +254,7 @@ N058 · Offer and acceptance, free consent, able parties, consideration, a lawfu
 
 > 1 C: "s. 10 · Memory 2: two exceptions?" · H: 8 s
 
-N059 · A registered gift out of love, and an agency. And the last. Who has to pay, if an honest agent hurts somebody on your order?
+N059 · A registered gift out of love, and an agency. And the last. Who has to pay if an honest agent causes a loss to someone while following your order?
 
 > 1 C: "s. 25(1), s. 185 · Memory 3: honest agent, harm to others?" · H: 6 s
 

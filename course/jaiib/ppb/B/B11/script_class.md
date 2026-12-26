@@ -1,6 +1,6 @@
 # B11 · "Money for a Rainy Year" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B11 (provisions: the rates and the sums)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 27 of 27 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.7 (provisioning norms).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Channappa (borewells), Basamma (sells umbrellas). Case: Khelna Commercial Bank, Sillod: Anuradha, Kishor, Nafisa, Mr Bedekar.
@@ -48,19 +48,19 @@ N009 · For medium enterprises, and for most others, point four.
 
 > 1 C: "0.40 %: MEDIUM enterprises + most other loans"
 
-N010 · Then buildings that are built to be sold or rented, shops, offices, malls. That is commercial real estate, and it turns bad more often. So one per cent.
+N010 · Then loans to builders putting up shops, offices, and malls to sell or rent. That is commercial real estate, and it turns bad more often. So one per cent.
 
 > 1 C: "1.00 %: COMMERCIAL REAL ESTATE (CRE)"
 
-N011 · If they build flats for families, point seven five.
+N011 · If a builder is putting up residential flats for families, point seven five.
 
 > 1 C: "0.75 %: CRE – RESIDENTIAL HOUSING (CRE-RH)"
 
-N012 · As long as they are still building, it is a quarter more in both cases.
+N012 · While the project is still under construction, it is a quarter per cent more in both cases, one point two five and one per cent.
 
 > 1 C: "During CONSTRUCTION: CRE 1.25 % · CRE-RH 1.00 %"
 
-N013 · And the highest is for a trick. A home loan is very cheap in the first two years, and then it jumps. That is a teaser rate. Two per cent.
+N013 · And the highest rate is for a teaser home loan, which starts very cheap in the first two years and then jumps. That is two per cent.
 
 > 1 C: "2.00 %: HOUSING loans at TEASER rates"
 
@@ -78,7 +78,7 @@ N016 · A quarter, point four, and one.
 
 ## The first box
 
-N017 · Channappa's loan lies in the box substandard. He owes twelve lakh, and his drilling machine covers it. How much do we put aside?
+N017 · Channappa's loan lies in the substandard box. He owes twelve lakh, and his drilling machine covers it. How much do we put aside?
 
 > 1 C: "Substandard, secured, Rs 12 lakh → 15 % = ?" · H: 8 s
 
@@ -90,7 +90,7 @@ N019 · And if there never was any security? Then we call it unsecured, and it i
 
 > 1 C: "SUBSTANDARD, UNSECURED from the start: 25 %"
 
-N020 · Only for roads, power lines and the like there is something in between. No security, but the income of the road goes first into a guarded account, an escrow account. There it is twenty.
+N020 · Only for unsecured infrastructure loans, like roads and power lines, where the project's income goes first into a guarded escrow account, the rate sits in between at twenty per cent.
 
 > 1 C: "UNSECURED INFRASTRUCTURE with escrow: 20 %"
 
@@ -104,7 +104,7 @@ N022 · Two lakh fifty thousand.
 
 ## The box with three shelves
 
-N023 · After twelve months comes the box doubtful. And here one new idea is important. We cut the loan into two pieces. The piece that the security covers, the secured part. And the piece that hangs in the air, the unsecured part.
+N023 · After twelve months it moves into the doubtful box. And here one new idea is important. We cut the loan into two pieces. The piece that the security covers, the secured part. And the piece that hangs in the air, the unsecured part.
 
 > 1 C: "DOUBTFUL: split into SECURED part and UNSECURED part"
 
@@ -112,7 +112,7 @@ N024 · For the piece in the air we put aside everything, one hundred per cent, 
 
 > 1 C: "UNSECURED part: 100 %, always"
 
-N025 · For the covered piece it depends on the shelf. First year, twenty-five. Second and third year, forty. After three years, one hundred.
+N025 · For the secured piece it depends on the doubtful shelf: first year, D-one, twenty-five per cent; second and third year, D-two, forty per cent; after three years, D-three, one hundred per cent.
 
 > 1 C: "SECURED part: D1 (up to 1 year) 25 % · D2 (1–3 years) 40 % · D3 (over 3 years) 100 %"
 
@@ -158,7 +158,7 @@ N035 · Second shelf. One lakh twenty thousand, and three lakh. Together four la
 
 ## What comes next year
 
-N036 · One more thing from RBI, and it is already printed. From April twenty twenty-seven banks will not wait until a loan turns bad. They will calculate from the first day how much could be lost.
+N036 · One more thing from RBI, and the rules are already out. From April twenty twenty-seven banks will not wait until a loan turns bad. They will calculate from the first day how much could be lost.
 
 > 1 C: "Issued, in force from 1 APRIL 2027: EXPECTED CREDIT LOSS (ECL)"
 
@@ -248,7 +248,7 @@ N056 · Two per cent.
 
 ## From memory
 
-N057 · The rain has stopped, and three things. One. The three shelves for the covered part?
+N057 · The rain has stopped, so let us quickly check three things from memory. One. The three shelves for the covered part?
 
 > 1 C: "Memory 1: D1 · D2 · D3?" · H: 8 s
 
@@ -272,6 +272,6 @@ N062 · But what if somebody else has promised to pay a part? An export loan of 
 
 > 1 C: "Homework: loan 8 lakh · security 3 lakh · ECGC 75 % of the rest · D1 → provision?"
 
-N063 · Basamma sells one umbrella to Thimmaiah, just when the sun comes out. For next year, she says.
+N063 · Basamma sells one umbrella to our clerk Thimmaiah, just when the sun comes out. For next year, she says.
 
 > 1 C: "Next: guaranteed loans, wilful defaulters, write-off"

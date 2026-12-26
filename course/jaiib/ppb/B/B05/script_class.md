@@ -18,7 +18,7 @@ N002 · Last night a man rang the bell of our customer Doddappa. It was a quarte
 
 > 1 C: "Doddappa, tempo loan, two instalments late · visit at 10:45 PM"
 
-N003 · Your question at home was whether a recovery agent may do that. Never, says Gowri, and she is not loud when she says it.
+N003 · Before this class, you were asked whether a recovery agent is allowed to do that. Never, says Gowri, and she is not loud when she says it.
 
 > 1 C: "Homework: NEVER at midnight"
 
@@ -32,7 +32,7 @@ N005 · Not before eight in the morning, and not after seven in the evening. Thi
 
 > 1 C: "NOT before 8:00 AM · NOT after 7:00 PM"
 
-N006 · In some books you read seven to seven. That is wrong. How do you keep it? A shop in our street opens at eight and closes at seven.
+N006 · In some old books you will read seven to seven, which is wrong. How do you remember it? Think of a shop in our street that opens at eight and closes at seven.
 
 > 1 C: "Trap: 7 AM to 7 PM ✗ · correct: 8 AM to 7 PM"
 
@@ -64,7 +64,7 @@ N013 · Ours. The bank answers for everything that its agent does. We cannot say
 
 > 1 C: "The BANK is responsible for the acts of its recovery agents"
 
-N014 · Thimmaiah has to go there this afternoon, with an apology, and in daylight.
+N014 · Our clerk Thimmaiah has to go there this afternoon, with an apology, and in daylight.
 
 > 1 C: "Apology to the customer"
 
@@ -74,7 +74,7 @@ N015 · It begins long before somebody is late. RBI wants us to be fair from the
 
 > 1 C: "FAIR PRACTICES CODE FOR LENDERS"
 
-N016 · Rohini is still there with her loan. Look at what she got. The form showed every fee, and what she would get back if we said no.
+N016 · Think of a customer like Rohini applying for her loan, and see what the code guarantees her. The form showed every fee, and what she would get back if we said no.
 
 > 1 C: "APPLICATION FORM: all fees, refund if not sanctioned, prepayment charge, late payment penalty, ALL-IN COST"
 
@@ -82,11 +82,11 @@ N017 · She got an acknowledgement for her application, and on it a date by whic
 
 > 1 C: "ACKNOWLEDGEMENT with the time for the decision"
 
-N018 · If we refuse, she gets the main reasons in writing. For how big a loan? For every loan, also for a credit card. In old books it was only for the small ones.
+N018 · If we refuse, she gets the main reasons in writing. For how big a loan? For every loan, including a credit card. In old books it was only for the small ones.
 
 > 1 C: "REJECTION: main reasons in WRITING · all loans, all sizes, also credit cards"
 
-N019 · And if we change something later, a fee or a rate? Then we must tell her before, and it holds only from then on. Never backwards.
+N019 · And if we change something later, a fee or a rate? Then we must tell her in advance, and it applies only from that future date, never for the past.
 
 > 1 C: "CHANGE of terms: notice first · only PROSPECTIVE"
 
@@ -94,7 +94,7 @@ N020 · On the tenth of June we write to her that the yearly fee goes up on the 
 
 > 1 C: "Notice 10 June, higher fee from 1 July → also for May?" · H: 6 s
 
-N021 · No. That would be backwards.
+N021 · No. That would apply the change to the past, which is not allowed.
 
 > 1 C: "Not retrospective"
 
@@ -106,7 +106,7 @@ N023 · In twenty-one days we must say yes, or say what we have against it.
 
 > 1 C: "Consent or objection within 21 DAYS"
 
-N024 · And a fee that was not on her key facts page? We cannot take it at all, unless she clearly agrees.
+N024 · And what if a fee was not on her key facts page, the summary sheet of all loan charges? We cannot charge it at all unless she clearly agrees.
 
 > 1 C: "Fee not in the KFS: cannot be charged without EXPLICIT CONSENT"
 
@@ -118,17 +118,17 @@ N026 · All of them.
 
 > 1 C: "All three"
 
-N027 · And what is not fair lending? Money for wild bets, or for something harmful. To be cheaper than the next bank is fair, and to lend to all kinds of people as well.
+N027 · One question from the paper goes with this. What is not fair lending? Lending for wild speculation or harmful activities. Charging a lower rate than another bank is fair, and lending to all kinds of customers is fair too.
 
 > 1 C: "NOT fair: loans for undesirable or SPECULATIVE purposes · fair: competitive price, many kinds of customers"
 
 ## The other man: the selling agent
 
-N028 · There is also an agent who does not collect money. He sells. He calls you at lunch and says, congratulations, a loan for you. He is the direct selling agent, the D-S-A.
+N028 · The recovery agent comes at the end of a loan. There is another agent, who comes at the very beginning. He does not collect money, he sells. He calls you at lunch and says, congratulations, a loan for you. He is the direct selling agent, the D-S-A.
 
 > 1 C: "DIRECT SELLING AGENT (DSA)"
 
-N029 · You say, no, thank you. How long must he leave you in peace with that offer?
+N029 · You say, no, thank you. How long do you think he must wait before calling you with that same offer again?
 
 > 1 C: "Customer not interested → no call with the same offer for?" · H: 5 s
 
@@ -136,13 +136,13 @@ N030 · Three months.
 
 > 1 C: "3 MONTHS"
 
-N031 · He too must keep to decent hours, and he must respect it if your number is on the do-not-call list.
+N031 · He too may call only at decent hours, and he must respect it if your number is on the do-not-call list.
 
 > 1 C: "Permitted hours · Do Not Call list"
 
 ## The thick book in the cupboard
 
-N032 · How does a new clerk know all this? Not from Thimmaiah's stories. In Gowri's cupboard is a thick book, the operating manual for loans.
+N032 · So many rules, and all of them must be remembered. How does a new clerk know all this? Not from Thimmaiah's stories. In Gowri's cupboard is a thick book, the operating manual for loans.
 
 > 1 C: "OPERATING MANUAL FOR LOANS AND ADVANCES"
 
@@ -166,11 +166,11 @@ N037 · The checker, the second one.
 
 > 1 C: "The checker"
 
-N038 · For a cash credit the book says, the stock list comes by the tenth of the next month. Then a new drawing power goes into the computer.
+N038 · For a business loan like cash credit, the manual says the borrower must submit a stock list by the tenth of the next month so the bank can enter the new drawing power, the limit they can actually withdraw, into the computer.
 
 > 1 C: "Cash credit: stock and debtors' statement by the 10TH of the next month → new drawing power"
 
-N039 · And who decides when a loan is bad? Not the feeling of a clerk. The computer does it, by a rule that is written down.
+N039 · And who decides when a loan is bad? No clerk decides it by his feeling. The computer does it, by a rule that is written down.
 
 > 1 C: "NPA marking: by the SYSTEM · written Standard Operating Procedure"
 
@@ -256,7 +256,7 @@ N058 · After three months.
 
 ## From memory
 
-N059 · Gowri unlocks the door. Four things, before the first customer comes in. One. Say the two times of the clock.
+N059 · Before Gowri unlocks the door for the first customer, let us revise four quick points. One. Say the two times of the clock.
 
 > 1 C: "Memory 1: recovery hours?" · H: 6 s
 

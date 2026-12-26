@@ -14,7 +14,7 @@ N001 · Do not touch it. Puttamma's phone lies on the counter of Kadamba Bank li
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · Our manager Gowri looks at it from both sides. Our sign is on it. Our colours are on it. And it is not from us. You were asked what kind of attack that is.
+N002 · Our manager Gowri looks at it from both sides. Our logo is on it. Our colours are on it. And it is not from us. You were asked what kind of attack that is.
 
 > 1 C: "Homework: a false message with the bank's sign → what kind of attack is that?"
 
@@ -108,7 +108,7 @@ N023 · Mishing.
 
 > 1 C: "Mishing"
 
-N024 · A false letter comes to the managing director, with the name of his school in it. What is that?
+N024 · A fake email comes to the managing director, with the name of his school in it. What is that?
 
 > 1 C: "Letter aimed at the managing director → ?" · H: 5 s
 
@@ -130,7 +130,7 @@ N028 · You know the rule. To receive money, you never scan, and you never type 
 
 > 1 C: "QR and PIN: only to PAY, never to RECEIVE"
 
-N029 · Another one said, I will help you, just put this small app on your phone. And then he could see everything on Venkoba's screen.
+N029 · Another one said, I will help you, just install this small screen-sharing app on your phone. And then he could see everything on Venkoba's screen.
 
 > 1 C: "SCREEN-SHARING / remote-access app: the thief sees all"
 
@@ -184,7 +184,7 @@ N041 · And so that people know all these tricks, RBI has made a small book, in 
 
 > 1 C: "RBI booklet "BE(A)WARE", 7 March 2022"
 
-N042 · We ourselves have duties too. We must have false pages and false apps looked for, and taken down.
+N042 · We ourselves have duties too. We must search for fake pages and fake apps, and get them taken down.
 
 > 1 C: "Banks: ANTI-PHISHING service to find and close false sites and apps"
 
@@ -248,7 +248,7 @@ N056 · Smishing.
 
 > 1 C: "Smishing"
 
-N057 · Two. For what does the V in vishing stand?
+N057 · Two. What does the V in vishing stand for?
 
 > 1 C: "2. V in vishing?" · H: 4 s
 
@@ -298,7 +298,7 @@ N068 · The phone has no network any more.
 
 > 1 C: "No network"
 
-N069 · Venkoba makes a rule out of it, and he will put it up in the post office. If it is in a hurry, wait. If it asks for a code, say no. If it wants to help you, ask who sent it. And if you made a mistake all the same, call one nine three zero, before you are ashamed.
+N069 · Venkoba makes a rule out of it, and he will put it up in the post office. If it is in a hurry, wait. If it asks for a code, say no. If it wants to help you, ask who sent it. And if you still make a mistake, call one nine three zero right away, without feeling ashamed.
 
 > 1 M: centre "C10: tricks on people" · "Social engineering: fear, hurry, authority" · "E-mail phishing · SMS smishing · voice vishing · one person spear · top people whaling · mishing, dolphing ✗" · "QR and PIN only to pay · screen sharing · SIM swap · juice jacking · money mule" · "1930, cybercrime.gov.in, BE(A)WARE" · "Bank never asks for PIN or OTP"
 
@@ -306,6 +306,6 @@ N070 · In the computer room the telephone rings. Something is wrong. The websit
 
 > 1 C: "Homework: the website is flooded, nobody can come in → what kind of attack?"
 
-N071 · Thimmaiah has got an S-M-S too. Congratulations, you have won a car. He has never owned a driving licence.
+N071 · Our clerk Thimmaiah has got an S-M-S too. Congratulations, you have won a car. He has never owned a driving licence.
 
 > 1 C: "Next: what they do to our machines"

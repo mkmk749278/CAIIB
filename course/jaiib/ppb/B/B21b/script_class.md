@@ -48,7 +48,7 @@ N009 · Who can have such a card? The same people as in the field: owners, tenan
 
 > 1 C: "Who: OWNERS, TENANTS, ORAL LESSEES, SHARECROPPERS, farmers' SHGs / JLGs"
 
-N010 · And who not?
+N010 · And who is not eligible for this card?
 
 > 1 C: "A cloth trader → KCC?" · H: 4 s
 
@@ -108,11 +108,11 @@ N023 · Everything gets costlier. So from the second year we add ten per cent ea
 
 > 1 C: "From year 2: + 10 % each year on the LAST limit"
 
-N024 · Keerthana presses the keys. Seventy thousand seven hundred and eighty-five. Then seventy-seven thousand eight hundred and sixty-three.
+N024 · At the counter, Keerthana presses the keys for the next two years. Year two comes to seventy thousand seven hundred and eighty-five, and year three comes to seventy-seven thousand eight hundred and sixty-three.
 
 > 1 C: "Year 2: 70,785 · year 3: 77,863.50"
 
-N025 · What is the fourth one?
+N025 · Now you. Take year three and add ten per cent. What is year four?
 
 > 1 C: "77,863.50 + 10 % = ?" · H: 13 s
 
@@ -150,7 +150,7 @@ N033 · One lakh fifty thousand.
 
 ## Old card, new card
 
-N034 · How long is a card valid? Five years, by the rules of today. And the term loan in it too.
+N034 · Now three rules about the card itself. How long is it valid, how much security, and who gets a smaller one? It is valid for five years, by the rules of today. And the term loan in it too.
 
 > 1 C: "Rules in force on 31 Dec 2026: KCC valid 5 YEARS, term loan 5 years"
 
@@ -162,11 +162,11 @@ N036 · Look at the date in the question. A loan of twenty twenty-six, five. A l
 
 > 1 C: "Loan in 2026: 5 years · from 2027: 6 years"
 
-N037 · Up to two lakh there is no security, as for every farm loan. And up to three, if a sugar mill or a dairy promises to pay us directly from his money.
+N037 · The second rule, the security. Up to two lakh rupees there is no security, as for every farm loan. And up to three lakh, if a sugar mill or a dairy promises to pay us directly from his money.
 
 > 1 C: "No collateral up to Rs 2 LAKH · up to Rs 3 LAKH with TIE-UP for recovery"
 
-N038 · And for a very small farmer, with a small piece of land, there is a flexible card. From ten to fifty thousand rupees, without asking what his land is worth.
+N038 · And the third. For a very small farmer, with a small piece of land, there is a flexible card. From ten to fifty thousand rupees, without asking what his land is worth.
 
 > 1 C: "MARGINAL farmers: FLEXI KCC Rs 10,000 to Rs 50,000, not linked to land value"
 
@@ -196,7 +196,7 @@ N044 · Ninety-two thousand five hundred.
 
 > 1 C: "64,500 + 28,000 = Rs 92,500"
 
-N045 · The insurance is one thousand. How large is his limit in the first year?
+N045 · The insurance is one thousand. What is his first-year limit?
 
 > 1 C: "Q2. 92,500 + 10 % + 20 % + 1,000 = ?" · H: 17 s
 
@@ -230,7 +230,7 @@ N052 · The District Level Technical Committee.
 
 > 1 C: "DLTC"
 
-N053 · Two. How many per cent are added for repairs of farm assets?
+N053 · Two. What percentage is added for repairs of farm assets?
 
 > 1 C: "2. Maintenance of farm assets?" · H: 4 s
 
@@ -268,11 +268,11 @@ N061 · Put the calculator face down, and three things. One. The formula of the 
 
 > 1 C: "Memory 1: year 1?" · H: 10 s
 
-N062 · Area times the price per acre, plus ten per cent, plus twenty per cent, plus the insurance. Second. How often do we add ten per cent for the fifth year?
+N062 · Area times the price per acre, plus ten per cent, plus twenty per cent, plus the insurance. Second. How many times do we add ten per cent to reach the fifth year?
 
 > 1 C: "Memory 2: year 5: how many steps?" · H: 5 s
 
-N063 · Four times. And the last. How long is a card good, today, and from January twenty twenty-seven?
+N063 · Four times. And the last one. How long is a card valid today, and from January twenty twenty-seven?
 
 > 1 C: "Memory 3: validity?" · H: 6 s
 
@@ -288,6 +288,6 @@ N066 · He draws the first money for seed. And that night there is hail in the n
 
 > 1 C: "Homework: hail destroys the crop → who pays? what does it cost the farmer?"
 
-N067 · Thimmaiah chews on the sugarcane. Exhibit two, he says, is no longer available.
+N067 · Our clerk Thimmaiah chews on the sugarcane. Exhibit two, he says, is no longer available.
 
 > 1 C: "Next: crop insurance, water and prices"

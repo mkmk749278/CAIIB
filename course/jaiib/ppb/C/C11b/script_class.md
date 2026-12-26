@@ -54,7 +54,7 @@ N010 · Two hours is the time, fifteen minutes the point.
 
 ## The second centre
 
-N011 · At nine twenty-one Praveen shouts, we are over. The screens are alive again. But now they are connected to another city.
+N011 · At nine twenty-one Praveen shouts, we have switched over. The screens are alive again. But now they are connected to another city.
 
 > 1 C: "Switched to the DR site"
 
@@ -104,7 +104,7 @@ N022 · At eleven Praveen has a second envelope. In it there is no fire. It says
 
 > 1 C: "Second drill: a data breach"
 
-N023 · Keerthana wants to write to the newspaper at once. Thimmaiah wants to look for the thief. What comes first?
+N023 · Keerthana wants to write to the newspaper at once. Our clerk Thimmaiah wants to look for the thief. What comes first?
 
 > 1 C: "What first?"
 
@@ -132,7 +132,7 @@ N029 · How did the thief come in? Through a small hole in a web page, it had be
 
 > 1 C: "Hole in the web page → what would have prevented it?"
 
-N030 · Reading the lists of S-I-E-M shows him when he is already there. Looking for holes regularly closes the hole before he comes.
+N030 · Checking the alerts from S-I-E-M shows him when he is already there. Looking for holes regularly closes the hole before he comes.
 
 > 1 C: "SIEM: notices · VAPT (vulnerability assessment + penetration test): PREVENTS"
 
@@ -144,7 +144,7 @@ N032 · Contain it.
 
 > 1 C: "Containment"
 
-N033 · At ten in the morning the attack was noticed. Until when must the report be with RBI?
+N033 · The attack was noticed at ten in the morning. By what time must the report reach RBI?
 
 > 1 C: "Noticed 10 AM → report by?" · H: 5 s
 
@@ -258,7 +258,7 @@ N059 · To cut it off from the network.
 
 > 1 C: "Contain"
 
-N060 · And somebody took a loan with the Aadhaar and the face of another man. Which letter behind sixty-six?
+N060 · And someone took a loan using another man's Aadhaar and face. Which letter comes after sixty-six?
 
 > 1 C: "Q4. Uses another person's identity → 66 ?" · H: 6 s
 
@@ -268,7 +268,7 @@ N061 · C, identity theft.
 
 ## Five questions, the way they come in the paper
 
-N062 · Five from the paper. One. For what does R-T-O stand?
+N062 · Five from the paper. One. What does R-T-O stand for?
 
 > 1 C: "1. RTO = ?" · H: 5 s
 
@@ -326,7 +326,7 @@ N075 · Every half year, for a full working day.
 
 > 1 C: "Half-yearly, full day"
 
-N076 · Gowri writes the time of today on the wall, twenty-one minutes. We stood still for that long, she says, and nothing was lost. If it is a thief, we shut the door first, and call RBI before the sixth hour. The law calls him C or D. And our good name we get back last of all.
+N076 · Gowri writes the time of today on the wall, twenty-one minutes. We stood still for that long, she says, and nothing was lost. If it is a thief, we shut the door first, and call RBI before the sixth hour. The law calls him C or D. And our good name is the last thing we get back.
 
 > 1 M: centre "C11b: when it burns" · "RTO: how long down · RPO: how much data lost, near zero" · "DR site: other seismic zone · hot, warm, cold · drill half-yearly, full day" · "Incident: contain first · RBI and CERT-In in 6 hours · VAPT prevents, SIEM notices" · "IT Act 2000: s. 4 records, 43 damages, 66 crime, 66C identity, 66D personation, 43A company" · "Fraud: 21 days to reply, FMR in 14 days, reputation risk"
 

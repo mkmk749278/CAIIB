@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There is a green door, a tap that drips, and a price. Velu's mother Chellamma has come by night bus, only to knock on the walls of this house in Hosapete. Knock too, Thimmaiah from Kadamba Bank is already knocking.
+N001 · There is a green door, a tap that drips, and a price. Velu's mother Chellamma has come by night bus, only to knock on the walls of this house in Hosapete. Knock too. Thimmaiah, our clerk from Kadamba Bank, is already knocking.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -28,7 +28,7 @@ N004 · A bank never lends the whole price. We divide the loan by the value of t
 
 > 1 C: "LOAN TO VALUE (LTV) = LOAN ÷ VALUE of the house × 100"
 
-N005 · Small loans may be closer to the price. Up to thirty lakh, ninety per cent. So ten per cent must be his own money.
+N005 · Small loans may be closer to the price. For a loan up to thirty lakh, ninety per cent. So ten per cent must be his own money.
 
 > 1 C: "Loan up to Rs 30 LAKH: LTV max 90 % · own margin 10 %"
 
@@ -60,7 +60,7 @@ N012 · Eighty per cent, and yes.
 
 > 1 C: "80 % → allowed (30 to 75 lakh)"
 
-N013 · What is included in the price? The house and the land. The stamp duty and the registration do not. Velu pays these from his own pocket.
+N013 · What is included in the price? The house and the land. The stamp duty and the registration are not included. Velu pays these from his own pocket.
 
 > 1 C: "STAMP DUTY, registration, documents: NOT part of the value"
 
@@ -94,7 +94,7 @@ N020 · And if he wins a lottery and wants to close the loan tomorrow? If his ra
 
 > 1 C: "FLOATING rate, individual, not for business: NO prepayment / foreclosure charge"
 
-N021 · A bank gave a man a home loan at a floating rate. After four years he pays the rest, from his savings. The bank charges two per cent for that. Is that allowed?
+N021 · A bank gave a man a home loan at a floating rate. After four years he repays the entire remaining loan from his savings. The bank charges two per cent for that. Is that allowed?
 
 > 1 C: "Floating home loan paid back early · 2 % charge → allowed?" · H: 5 s
 
@@ -116,7 +116,7 @@ N025 · Fifty per cent, if the loan is above seventy-five lakh, or if a small on
 
 > 1 C: "50 %: above Rs 75 lakh · or up to Rs 30 lakh with LTV over 80 up to 90 %"
 
-N026 · And the heaviest of the usual ones? The loan where there is nothing in our hands, the personal loan. One hundred and twenty-five per cent.
+N026 · And the heaviest of the usual ones? The unsecured loan, where the bank holds no security, the personal loan. One hundred and twenty-five per cent.
 
 > 1 C: "PERSONAL LOAN, unsecured: 125 % (since Nov 2023, before: 100 %)"
 
@@ -150,7 +150,7 @@ N033 · And money for my brother's wedding. There is no security behind it. That
 
 > 1 C: "PERSONAL LOAN: no security, repaid from SALARY · margin nil"
 
-N034 · How long do such loans run? Not thirty years. Mostly five to seven.
+N034 · How long does a personal loan run? Not thirty years, mostly five to seven years.
 
 > 1 C: "Other retail loans: usually 5 to 7 YEARS"
 
@@ -168,11 +168,11 @@ N037 · Before any of them signs, the bank must give each one a single page with
 
 > 1 C: "KEY FACTS STATEMENT (KFS)"
 
-N038 · It has a number of its own, and the offer stays good for at least three working days. For a very short loan, under seven days, it is one working day.
+N038 · Each statement carries its own unique reference number, and the offer stays valid for at least three working days. For a very short loan, under seven days, it is one working day.
 
 > 1 C: "Unique proposal number · valid 3 WORKING DAYS (loan of 7 days or more) · 1 working day (under 7 days)"
 
-N039 · And the most important line on it is one single per cent. The interest, and all the costs, the fee, the insurance, the lawyer, put together. The annual percentage rate.
+N039 · And the most important line on it is one single percentage figure. The interest, and all the costs, the fee, the insurance, the lawyer, put together. The annual percentage rate.
 
 > 1 C: "ANNUAL PERCENTAGE RATE (APR): interest + ALL charges in one yearly rate"
 

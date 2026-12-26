@@ -312,6 +312,6 @@ N071 · Now he has an oven loan, a flour limit and an empty drawer. But how did 
 
 > 1 C: "Homework: how does a bank decide the size of a working capital limit?"
 
-N072 · He forgets the drawer. For weeks it stays on the shelf, and Thimmaiah keeps his biscuits in it.
+N072 · He forgets the drawer. For weeks it stays on the shelf, and our clerk Thimmaiah keeps his biscuits in it.
 
 > 1 C: "Next: how much is enough?"

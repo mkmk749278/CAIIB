@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Count it again. You have counted Keerthana's drawer three times now, and three times there are two hundred rupees too much. The bank has been closed for ten minutes, and nobody has asked for them.
+N001 · Count it again. You have counted Keerthana's drawer three times now, and all three times there are two hundred rupees extra. The bank has been closed for ten minutes, and nobody has asked for them.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
 
@@ -24,7 +24,7 @@ N003 · Four people stand around the drawer. Nobody saw anything. What do we do?
 
 ## What each of us thinks
 
-N004 · Thimmaiah speaks first. It was Shivamma, the broom seller. She needs it more than the bank. I would look for her at once.
+N004 · Our clerk Thimmaiah speaks first. It was Shivamma, the broom seller. She needs it more than the bank. I would look for her at once.
 
 > 1 C: "Thimmaiah: care for the poor"
 
@@ -86,7 +86,7 @@ N018 · Is that right? No. He did not understand it, and we knew that he did not
 
 > 1 C: "LEGAL, but UNETHICAL"
 
-N019 · In the paper somebody says, ethics only means to obey the law. What do you answer?
+N019 · In the paper someone says ethics means only obeying the law. What do you answer?
 
 > 1 C: ""Ethics = only obeying the law" → ?" · H: 5 s
 
@@ -124,7 +124,7 @@ N027 · Dignity.
 
 > 1 C: "Dignity"
 
-N028 · Somebody writes, fairness means to give everybody what he wishes. True or false?
+N028 · Someone writes that fairness means giving everyone what he wishes. True or false?
 
 > 1 C: ""Fairness = everyone gets what he wishes" → ?" · H: 4 s
 
@@ -244,7 +244,7 @@ N055 · And there are more such myths. That ethics cannot be managed. That it ma
 
 > 1 C: "MYTHS: "cannot be managed" · "suppresses individuality" · "is only social work (CSR)""
 
-N056 · What is true, is something quite plain. It helps us to decide, every day, also at half past five with an open drawer.
+N056 · The truth is quite simple. It helps us decide every day, even at half past five with an open drawer.
 
 > 1 C: "TRUE: it helps in DAILY DECISIONS and dilemmas"
 
@@ -270,7 +270,7 @@ N061 · That it may be legal, but it is not right.
 
 > 1 C: "Legal, not ethical"
 
-N062 · A man from another State comes, and speaks badly. Saritha lets him wait for an hour, on purpose. Which principle is broken?
+N062 · A man from another State comes, and speaks the language poorly. Saritha makes him wait for an hour on purpose. Which principle is broken?
 
 > 1 C: "Q2. Made to wait because of his origin → ?" · H: 5 s
 
@@ -282,7 +282,7 @@ N064 · Annamma refuses a loan to her own cousin, by the same rule as for all. H
 
 > 1 C: "Q3. Same rule for the cousin → unfair?" · H: 5 s
 
-N065 · No. Just that is fair.
+N065 · No. That is exactly what is fair.
 
 > 1 C: "Fairness = same rules"
 

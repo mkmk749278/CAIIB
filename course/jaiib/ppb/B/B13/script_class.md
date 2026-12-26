@@ -1,6 +1,6 @@
 # B13 · "Forty Sewing Machines Stop" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B13 (Insolvency and Bankruptcy Code)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8.5 / 8.5 / 8.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.3 (IBC 2016).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Latha (garment company, sister of Jagadish). Case: Vena Commercial Bank, Hinganghat: Shalini, Firoz, Mr Deotale, Wardhini Mills Limited.
@@ -10,11 +10,11 @@
 
 ## Opening
 
-N001 · Listen. You hear nothing, and that is the trouble. In Latha's hall behind the railway station of Hosapete forty sewing machines have stopped, and we from Kadamba Bank stand between them, our manager Gowri, Keerthana and you.
+N001 · Listen. You hear nothing, and that is the trouble. In Latha's workshop behind the railway station of Hosapete, forty sewing machines have stopped. We from Kadamba Bank stand among them, our manager Gowri, Keerthana and you.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Her company makes shirts. It can pay nobody any more, not us, not the workers, not the tax. If each of them pulls out one machine, forty machines are gone, and nobody makes a shirt again. You were asked who decides then.
+N002 · Her company makes shirts. It cannot pay anyone anymore, not us, not the workers, not the tax. If each of them pulls out one machine, forty machines are gone, and nobody makes a shirt again. You were asked who decides then.
 
 > 1 C: "Homework: a company cannot pay anybody → who decides?"
 
@@ -54,7 +54,7 @@ N010 · Can we start this for every small sum? For a company the missed payment 
 
 > 1 C: "CORPORATE default: at least Rs 1 CRORE"
 
-N011 · In the first years it was one lakh. That changed in March twenty twenty, when the shops were closed because of the virus.
+N011 · In the first years it was one lakh, and that changed in March twenty twenty during the COVID lockdown.
 
 > 1 C: "Old: Rs 1 lakh, until March 2020"
 
@@ -62,7 +62,7 @@ N012 · Latha's company is late with two crore. We go to the tribunal, and it sa
 
 > 1 C: "Tribunal admits the case → insolvency commencement date"
 
-N013 · Nobody may sue her now. Nobody may take a machine out. Not even we, with our SARFAESI letter. The word for it is moratorium.
+N013 · Nobody can sue her now. Nobody can take a machine out, not even us, with our SARFAESI notice. The word for it is moratorium.
 
 > 1 C: "MORATORIUM, s. 14: no suits, no transfer of assets, no SARFAESI action"
 
@@ -80,7 +80,7 @@ N016 · No. It must wait like everybody else.
 
 ## Who is the boss now?
 
-N017 · Latha may not run the company in this time. The tribunal gives the keys to a professional, the resolution professional.
+N017 · Latha cannot run the company during this time. The tribunal hands the keys to an outside specialist, the resolution professional.
 
 > 1 C: "RESOLUTION PROFESSIONAL: runs the company and conducts the process"
 
@@ -118,7 +118,7 @@ N025 · And if one of the lenders is not happy with the plan? He may appeal. But
 
 ## Shorter ways
 
-N026 · For small companies there is a shorter way. They bring a ready plan with them, packed like a lunch box. It is called pre-packaged insolvency, and it must be finished in one hundred and twenty days.
+N026 · For micro, small, and medium companies there is a shorter way, where they bring a ready plan like a packed lunch box. It is called pre-packaged insolvency, and it must finish in one hundred and twenty days.
 
 > 1 C: "PRE-PACKAGED process (PPIRP), for MSMEs: 120 DAYS · plan within 90 days"
 
@@ -126,7 +126,7 @@ N027 · Old papers ask for one more, the fast-track process, ninety days. That w
 
 > 1 C: "FAST-TRACK process: 90 days · OMITTED since 26 May 2026"
 
-N028 · And a new one came in with the same Act, a process that creditors start. If you see that name, it is not a printing mistake.
+N028 · And a new one came in with the same Act, a creditor-initiated process that lenders can start. If you see that phrase in the paper, it is not a printing mistake.
 
 > 1 C: "NEW 2026: CREDITOR-INITIATED Insolvency Resolution Process (CIIRP)"
 
@@ -138,7 +138,7 @@ N030 · If it says yes, he has one hundred and eighty days of peace.
 
 > 1 C: "then moratorium of 180 DAYS"
 
-N031 · Match them. One hundred and twenty days, fourteen days, one hundred and eighty days. Which one belongs to the lunch box, which to the tribunal's answer, which to the poor man's peace?
+N031 · Match them: one hundred and twenty days, fourteen days, and one hundred and eighty days. Which belongs to pre-packaged insolvency, which to the tribunal's decision, and which to the fresh-start period?
 
 > 1 C: "Pre-packaged · admission of a fresh start · its moratorium → 120 / 14 / 180?" · H: 9 s
 
@@ -218,7 +218,7 @@ N049 · In one hundred and twenty.
 
 > 1 C: "120 days"
 
-N050 · Five. May one appeal against a plan because it breaks a law?
+N050 · Five. Can someone appeal against a plan because it breaks a law?
 
 > 1 C: "5. Plan contravenes a law → appeal?" · H: 5 s
 
@@ -228,7 +228,7 @@ N051 · Yes.
 
 ## From memory
 
-N052 · The machines are still silent, so nobody disturbs you. One. The two doors, and who goes through each?
+N052 · The machines are still silent, so let us quickly check three things from memory. One. What are the two tribunals, and who goes to each?
 
 > 1 C: "Memory 1: NCLT? DRT?" · H: 8 s
 
@@ -236,7 +236,7 @@ N053 · Companies and limited liability partnerships to the N-C-L-T. Single pers
 
 > 1 C: "Memory 2: moratorium stops?" · H: 7 s
 
-N054 · Suits, the sale of assets, and also SARFAESI. And the last. How many per cent of the lenders must say yes to a plan?
+N054 · Suits, the sale of assets, and also SARFAESI. And the last. What percentage of the lenders must say yes to a plan?
 
 > 1 C: "Memory 3: vote for a plan?" · H: 5 s
 

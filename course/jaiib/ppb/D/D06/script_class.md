@@ -100,7 +100,7 @@ N021 · In our country there is a law about it now, but the road was long.
 
 > 1 C: "Law on personal data"
 
-N022 · In twenty seventeen the government asked an old judge, B. N. Srikrishna. How should we protect data here?
+N022 · In twenty seventeen the government asked a retired judge, B. N. Srikrishna. How should we protect data here?
 
 > 1 C: "JUSTICE B. N. SRIKRISHNA COMMITTEE, 31 July 2017"
 
@@ -124,7 +124,7 @@ N027 · In the new Act the fines are large. For not guarding the data, up to two
 
 > 1 C: "No proper safeguards → penalty up to Rs 250 CRORE"
 
-N028 · And for losing them and telling nobody, up to two hundred crore.
+N028 · And for not reporting a data breach, up to two hundred crore.
 
 > 1 C: "Breach not reported → up to Rs 200 CRORE"
 
@@ -166,7 +166,7 @@ N037 · In the first room are inventions. An invention gets a patent, if it is n
 
 > 1 C: "PATENT: invention that is NEW, NOT OBVIOUS, USEFUL in industry"
 
-N038 · The name and the sign of a firm. That is the trademark.
+N038 · The name and the logo of a firm. That is the trademark.
 
 > 1 C: "TRADEMARK: name, logo"
 
@@ -178,7 +178,7 @@ N040 · And the name of a place that stands for a thing. Darjeeling for tea. The
 
 > 1 C: "GEOGRAPHICAL INDICATION: e.g. Darjeeling tea"
 
-N041 · All those four are industrial property. The paper asks for it with the last two.
+N041 · All those four are industrial property. In the paper, they especially test you on the last two.
 
 > 1 C: "Designs and geographical indications = INDUSTRIAL PROPERTY"
 
@@ -204,7 +204,7 @@ N046 · Industrial property.
 
 ## How long?
 
-N047 · Nothing of that is for ever. And one number has been asked sixteen times.
+N047 · None of these last forever. And one number has been asked sixteen times.
 
 > 1 C: "Duration"
 
@@ -292,7 +292,7 @@ N067 · Her brother drew a new handle for a bucket. Only the shape is new. It wo
 
 > 1 C: "Q3. New shape of a handle → right?" · H: 6 s
 
-N068 · That for an industrial design.
+N068 · An industrial design.
 
 > 1 C: "Industrial design"
 

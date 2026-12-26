@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There is a broom on Gowri's desk, tied with a red ribbon, and you may guess who has tied it. Thimmaiah says it is a present. Keerthana says it is a problem.
+N001 · There is a broom on Gowri's desk, tied with a red ribbon, and you may guess who has tied it. Our clerk Thimmaiah says it is a present. Keerthana says it is a problem.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
 
@@ -36,7 +36,7 @@ N006 · Then she takes the thick one. There it is. Gifts, page nineteen. What yo
 
 > 1 C: "CODE OF CONDUCT: specific RULES: gifts, conflicts of interest, secrecy, records"
 
-N007 · It is the code of conduct. It says, do this, do not do that. And if you do it all the same, there is a punishment.
+N007 · It is the code of conduct. It says, do this, do not do that. And if you still do it, there is a punishment.
 
 > 1 C: "DO and DO NOT · ENFORCEABLE, with DISCIPLINE"
 
@@ -52,7 +52,7 @@ N010 · The first one is from the code of ethics, the second one from the code o
 
 > 1 C: "Ethics · conduct"
 
-N011 · And for whom does the thick one hold? Only for those who have a salary from us?
+N011 · Who does the thick book apply to? Only to our salaried staff?
 
 > 1 C: "For whom?"
 
@@ -60,7 +60,7 @@ N012 · No. Also for the agents who sell for us at the door. From January twenty
 
 > 1 C: "Also for AGENTS (DSA, DMA) · from 1 JANUARY 2027: code of conduct for SALE and MARKETING"
 
-N013 · A salesman is not on our payroll, he works for an agency. He tells lies at the door. Does our code concern him?
+N013 · A salesman is not on our payroll, he works for an agency. He tells lies at the door. Does our code apply to him?
 
 > 1 C: "Agency salesman → does our code apply?" · H: 5 s
 
@@ -184,7 +184,7 @@ N041 · Then came the great scandals. And after them came the regulators. In nin
 
 > 1 C: "SEBI ACT, 1992: protects investors"
 
-N042 · Then a rule with a strange name, Clause forty-nine. Listed companies must have independent directors, and must show their books. In its strict form it held from the end of two thousand and five.
+N042 · Then a rule with a strange name, Clause forty-nine. Listed companies must have independent directors, and must show their books. In its strict form it came into force from the end of two thousand and five.
 
 > 1 C: "CLAUSE 49 of the listing agreement (revised 2004, in force by end of 2005): board, independent directors, accountability"
 
@@ -222,7 +222,7 @@ N050 · Haris sells insurance for the bank, for an agency. He told a farmer that
 
 > 1 C: "Q2. Agent says the code is not for him → ?" · H: 5 s
 
-N051 · No. They hold for him too.
+N051 · No. They apply to him too.
 
 > 1 C: "Agents included"
 

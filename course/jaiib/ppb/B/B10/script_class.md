@@ -1,6 +1,6 @@
 # B10 · "The Ninetieth Morning" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B10 (when a loan becomes an NPA)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.1, B7.2, B7.3, B7.4 (NPA definition and norms).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Channappa (borewell drilling), Kotreshi (jowar and sugarcane). Case: Shivna Commercial Bank, Kannad: Sameera, Ambadas, Vaijayanti, a State corporation.
@@ -22,7 +22,7 @@ N003 · Not on the first day. Anybody can forget. RBI gives a term loan ninety d
 
 > 1 C: "TERM LOAN: interest or instalment overdue for MORE THAN 90 DAYS → NPA"
 
-N004 · More than ninety. The paper likes to write, on the ninetieth day, or ninety days or more. Look at that little word.
+N004 · More than ninety. Exam questions like to write 'on the ninetieth day' or 'ninety days or more', watch closely for the words 'more than'.
 
 > 1 C: "Trap: "90 days" ✗ · "more than 90 days" ✓"
 
@@ -48,7 +48,7 @@ N009 · On the way there are warning steps, and we meet them properly in another
 
 > 1 C: "Early warning: after 30 days · after 60 days (Special Mention Account, SMA)"
 
-N010 · And in the circle there is the twenty-ninth of June. If nothing has come by the evening of that day, the loan is an N-P-A.
+N010 · Counting forward to the ninety-first day brings us to the twenty-ninth of June. If nothing has come by the evening of that day, the loan is an N-P-A.
 
 > 1 C: "Due 31 March → NPA on 29 JUNE"
 
@@ -70,7 +70,7 @@ N014 · There we ask, is it out of order? And there are three ways, each for nin
 
 > 1 C: ""OUT OF ORDER" for 90 days, 3 tests"
 
-N015 · First. He has taken more than he may, and he stays above that line for ninety days.
+N015 · First. He has taken more than his allowed limit, and he stays above that limit for ninety days.
 
 > 1 C: "1. Balance CONTINUOUSLY above the limit or drawing power for 90 days"
 
@@ -86,15 +86,15 @@ N018 · Channappa's limit is five lakh, and he has used four. In ninety days we 
 
 > 1 C: "Limit 5 lakh · used 4 lakh · interest 10,000 · credits 6,000 → ?" · H: 9 s
 
-N019 · He is inside, and it is out of order all the same. Six is less than ten.
+N019 · He is inside his limit, yet the account is still out of order because six thousand is less than ten thousand.
 
 > 1 C: "Test 3 → out of order → NPA"
 
-N020 · There is also a sleepy way. Such a limit is given for one year, then we look at it again. Suppose nobody does that. After one hundred and eighty days it becomes an N-P-A, even if he pays every rupee on time.
+N020 · There is also a renewal rule for overdraft and cash credit accounts. Such a limit is given for one year, then we review and renew it. Suppose nobody renews it. After one hundred and eighty days from the due date, it becomes an N-P-A, even if he pays every rupee on time.
 
 > 1 C: "Limit not REVIEWED / RENEWED within 180 DAYS from the due date → NPA"
 
-N021 · And what if we bought a bill from him, and the buyer does not pay it? There it is again more than ninety days.
+N021 · And what if Channappa gives us a buyer's bill to get money upfront, and the buyer does not pay on time? There it is again more than ninety days.
 
 > 1 C: "BILLS purchased / discounted: overdue more than 90 days"
 
@@ -134,7 +134,7 @@ N029 · Two for the jowar, one for the sugarcane.
 
 ## One sick, all sick
 
-N030 · Back to the borewells. Channappa has three loans with us. The term loan is bad since June. For the van he pays on the day, every month. Is the van loan still good?
+N030 · Back to the borewells. Channappa has three loans with us. The term loan is bad since June. For the van he pays on time every month. What would you guess, is the van loan still good?
 
 > 1 C: "One borrower, three loans · one is an NPA → the others?" · H: 7 s
 
@@ -142,7 +142,7 @@ N031 · No. All of them turn bad together. We do not judge the loan, we judge th
 
 > 1 C: "BORROWER-WISE, not facility-wise: all facilities become NPA"
 
-N032 · And that is true for every kind where we have given money. Term loans, overdrafts, bills, leased machines.
+N032 · And that is true for every facility where we have given money. Term loans, overdrafts, bills, leased machines.
 
 > 1 C: "Any FUND-BASED facility can become an NPA"
 
@@ -164,7 +164,7 @@ N036 · And if it is a State Government's guarantee? Then nothing is different. 
 
 > 1 C: "STATE Government guarantee: normal rule, more than 90 days"
 
-N037 · But the bank may not cheat itself. As long as no money comes, it may not count any interest as income, even with the Central guarantee.
+N037 · But the bank cannot fool itself. As long as no money comes in, it cannot count any interest as income, even with the Central guarantee.
 
 > 1 C: "Income: only when RECEIVED, even here"
 
@@ -258,7 +258,7 @@ N058 · On the overdue period.
 
 ## From memory
 
-N059 · Turn the calendar over, and three things. One. When is an overdraft out of order? Name the three ways.
+N059 · Let us turn the calendar over and quickly revise three things. One. When is an overdraft out of order? Name the three ways.
 
 > 1 C: "Memory 1: three tests?" · H: 11 s
 
@@ -266,7 +266,7 @@ N060 · Over the limit, no credits, or credits below the interest, each for nine
 
 > 1 C: "Memory 2: whose guarantee?" · H: 5 s
 
-N061 · That of the Central Government, until it refuses. And the last. One of four loans turns bad. How many are bad now?
+N061 · The Central Government's guarantee, until it refuses to pay. And the last. One of four loans turns bad. How many are bad now?
 
 > 1 C: "Central, until repudiated · Memory 3: one of four → how many NPAs?" · H: 5 s
 

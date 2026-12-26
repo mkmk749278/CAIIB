@@ -32,7 +32,7 @@ N005 · Then the customer pays nothing at all. Even if she tells us late, or nev
 
 > 1 C: "Customer's liability: ZERO, whether reported or not"
 
-N006 · The second is the customer. A friendly voice called and asked for the secret code, and she told it.
+N006 · The second is the customer. A friendly voice called and asked for the O-T-P, and she shared it.
 
 > 1 C: "2. CUSTOMER's fault: gave away PIN, OTP, password"
 
@@ -78,7 +78,7 @@ N016 · If she comes on the fourth, fifth, sixth or seventh, she must bear a par
 
 > 1 C: "4 to 7 WORKING DAYS: limited liability"
 
-N017 · How high it is depends on her account. For the simplest account of all, the basic one, it is five thousand rupees. The paper has asked for that eight times.
+N017 · How high it is depends on her account. For the simplest account of all, the Basic Savings Bank Deposit Account, or B-S-B-D-A, it is five thousand rupees. The paper has asked for that eight times.
 
 > 1 C: "BASIC savings account (BSBD): max Rs 5,000 (asked 8 times)"
 
@@ -194,7 +194,7 @@ N044 · So with U-P-I look at whom he paid. A friend, one day. A shop, five days
 
 > 1 C: "UPI to a PERSON: T + 1 · UPI to a MERCHANT: T + 5"
 
-N045 · And if it is later than that? One hundred rupees for each further day.
+N045 · And if it is later than that? One hundred rupees for each extra day of delay.
 
 > 1 C: "Delay: Rs 100 per DAY"
 
@@ -202,7 +202,7 @@ N046 · Must he write a letter for it? No. The bank must pay by itself.
 
 > 1 C: "SUO MOTO: without a claim"
 
-N047 · Murugesh's two thousand came back on the ninth day after. How much must the bank give him on top?
+N047 · Murugesh's two thousand came back on the ninth day, T plus nine. How much compensation must the bank pay him?
 
 > 1 C: "ATM, back on T + 9 → compensation?" · H: 9 s
 
@@ -232,7 +232,7 @@ N053 · She does. It was her own mistake.
 
 > 1 C: "Customer's negligence, until reported"
 
-N054 · Raziya has a savings account. A web shop was robbed, and twenty thousand rupees are missing. She tells it on the fourth working day. What is the most that she bears?
+N054 · Raziya has a savings account. An online shopping site was breached, and twenty thousand rupees is missing. She reports it on the fourth working day. What is the maximum she bears?
 
 > 1 C: "Q2. Savings, Rs 20,000, 4th working day → max?" · H: 8 s
 
@@ -258,7 +258,7 @@ N059 · No. It was in time.
 
 ## Five questions, the way they come in the paper
 
-N060 · Five from the paper. One. Third-party fraud, told within three working days. The liability of the customer?
+N060 · Five from the paper. One. Third-party fraud, reported within three working days. What is the customer's liability?
 
 > 1 C: "1. Reported in 3 working days → liability?" · H: 5 s
 
@@ -324,6 +324,6 @@ N075 · Vidya has her four thousand back, on paper at least. Then she takes out 
 
 > 1 C: "Homework: a cheque from another city → how does it travel today?"
 
-N076 · The rest of the cake has survived everything. Nobody has claimed it, says Thimmaiah, and calls it a third-party breach.
+N076 · The rest of the cake has survived everything. Nobody has claimed it, says our clerk Thimmaiah, and calls it a third-party breach.
 
 > 1 C: "Next: how cheques and money travel"

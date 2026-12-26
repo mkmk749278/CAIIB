@@ -126,7 +126,7 @@ N027 · It is the Prime Minister's Employment Generation Programme, P-M-E-G-P.
 
 > 1 C: "PMEGP: PRIME MINISTER'S EMPLOYMENT GENERATION PROGRAMME"
 
-N028 · It started in two thousand eight, and two older schemes were joined in it. The one was for unemployed youth, the P-M-R-Y. The other was for villages, the R-E-G-P.
+N028 · It started in two thousand eight, and two older schemes were joined in it. One was for unemployed youth, the P-M-R-Y, and the other was for rural villages, the R-E-G-P.
 
 > 1 C: "2008-09: merger of PMRY (Prime Minister's Rozgar Yojana) + REGP (Rural Employment Generation Programme)"
 
@@ -142,7 +142,7 @@ N031 · How big may Devamma dream? If she makes something, up to fifty lakh. If 
 
 > 1 C: "New unit, project cost: MANUFACTURING up to Rs 50 LAKH · BUSINESS / SERVICE up to Rs 20 LAKH"
 
-N032 · In older books it is twenty-five and ten.
+N032 · In older books those limits were twenty-five lakh and ten lakh.
 
 > 1 C: "Old: 25 lakh · 10 lakh"
 
@@ -164,7 +164,7 @@ N036 · Take a man of the general category first. In a town he gets fifteen per 
 
 > 1 C: "GENERAL: urban 15 % · rural 25 %"
 
-N037 · And ten per cent he must bring himself.
+N037 · And he must bring ten per cent of the project cost from his own pocket.
 
 > 1 C: "GENERAL: own contribution 10 %"
 
@@ -214,7 +214,7 @@ N048 · But for making things above ten lakh, or for a service above five lakh, 
 
 > 1 C: "Class VIII pass needed: manufacturing above Rs 10 LAKH · service above Rs 5 LAKH"
 
-N049 · Her project costs twenty lakh. She looks at her feet. Then Keerthana has an idea: begin with nine.
+N049 · Her project costs twenty lakh. She looks at her feet. Then our bank officer Keerthana has an idea: begin with nine lakh.
 
 > 1 C: "20 lakh → class VIII needed · 9 lakh → not"
 
@@ -222,7 +222,7 @@ N050 · Then she must complete at least two weeks of training before the subsidy
 
 > 1 C: "EDP TRAINING (Entrepreneurship Development Programme): at least TWO WEEKS, mandatory"
 
-N051 · Does the bank choose the people alone? No. The agencies look at them first, and send the papers on to us.
+N051 · Does the bank choose the people alone? No. The implementing agencies, K-V-I-C, the khadi boards, or the district industries centres, screen them first and send the papers on to us.
 
 > 1 C: "Agencies (KVIC, KVIB, DIC) screen and forward · NOT the banks alone"
 
@@ -328,7 +328,7 @@ N075 · Twenty lakh, as Tarun Plus.
 
 ## From memory
 
-N076 · The gas lamp is off, and three things. One. The four names, from the baby up?
+N076 · The gas lamp is off, so let us quickly revise three things. One. The four names, from the baby up?
 
 > 1 C: "Memory 1: four names?" · H: 8 s
 
@@ -352,6 +352,6 @@ N081 · In Devamma's village there are families who have even less than she has.
 
 > 1 C: "Homework: the poorest families, village and town → which missions? which account?"
 
-N082 · Thimmaiah has eaten fourteen pani puris. He calls it a field inspection.
+N082 · Our clerk Thimmaiah has eaten fourteen pani puris. He calls it a field inspection.
 
 > 1 C: "Next: missions for the poorest, and an account for everybody"

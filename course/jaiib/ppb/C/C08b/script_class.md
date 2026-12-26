@@ -112,7 +112,7 @@ N024 · It also helps to decide if a loan should be given. And it guesses in adv
 
 > 1 C: "CREDIT SCORING · predictive analysis (who may leave)"
 
-N025 · Should it take the place of all of us, asks Thimmaiah? In the paper that is always the wrong answer.
+N025 · Should it take the place of all of us, asks our clerk Thimmaiah? In the paper that is always the wrong answer.
 
 > 1 C: "Aims of AI: do dull, repeated work · better service ✓ · REPLACE human intelligence ✗"
 
@@ -158,7 +158,7 @@ N035 · That is a blockchain. The pages are called blocks, and each one is chain
 
 > 1 C: "BLOCKCHAIN: blocks of records, each linked to the one before"
 
-N036 · What is once written, stays. It is immutable.
+N036 · Once something is written, it stays. It is immutable.
 
 > 1 C: "IMMUTABLE: cannot be changed later, only added to"
 
@@ -170,7 +170,7 @@ N038 · Such a shared notebook has a larger name, distributed ledger technology.
 
 > 1 C: "DLT = DISTRIBUTED LEDGER TECHNOLOGY: every blockchain is DLT, not every DLT is a blockchain"
 
-N039 · Bitcoin runs on an open one, where anybody may write. A bank would never do that. It takes one where a person must first be let in.
+N039 · Bitcoin runs on an open, permissionless chain where anybody may write. A bank would never do that. It uses a permissioned chain, where a member must first be let in.
 
 > 1 C: "PERMISSIONLESS: open to all (bitcoin) · PERMISSIONED: entry only with approval → for BANKS"
 
@@ -196,7 +196,7 @@ N044 · Permissioned.
 
 ## A computer that you rent
 
-N045 · Our computer room needs a new cooling, forty lakh. Our manager Gowri asks, why do we not rent?
+N045 · Our computer room needs a new cooling system, costing forty lakh. Our manager Gowri asks, why do we not rent?
 
 > 1 C: "Rent instead of buy"
 
@@ -296,13 +296,13 @@ N068 · And the head office moves the data of all customers to rented computers.
 
 > 1 C: "Q4. Data to the cloud → first concern?" · H: 5 s
 
-N069 · Of the safety of the data.
+N069 · Data security.
 
 > 1 C: "Data security"
 
 ## Five questions, the way they come in the paper
 
-N070 · Five from the paper. One. What do Siri and Alexa belong to?
+N070 · Five from the paper. One. What are Siri and Alexa examples of?
 
 > 1 C: "1. Siri, Alexa = ?" · H: 5 s
 
@@ -352,7 +352,7 @@ N081 · It learns, it understands language, it sees, it hears. Second. The three
 
 > 1 C: "Memory 2: three service models?" · H: 8 s
 
-N082 · Infrastructure, platform, software. And the last. Which kind of chain do banks take?
+N082 · Infrastructure, platform, software. And the last one. Which kind of blockchain do banks use?
 
 > 1 C: "Memory 3: banks take?" · H: 5 s
 

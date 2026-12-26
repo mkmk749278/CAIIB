@@ -28,11 +28,11 @@ N004 · We begin with all the loans in India. Every bank reports this to RBI, in
 
 > 1 C: "Start: BANK CREDIT IN INDIA (Form A, item VI)"
 
-N005 · Some bills we have passed on to RBI or to another institution. They are not ours any more. So we take them off. What stays is the net bank credit, N-B-C.
+N005 · Some bills we have passed on, rediscounted, with RBI or another institution. They are not ours any more, so we take them off. What remains is the net bank credit, N-B-C.
 
 > 1 C: "− BILLS REDISCOUNTED with RBI / approved institutions = NET BANK CREDIT (NBC)"
 
-N006 · Now we adjust it. Three things come in. First, some bonds that we have bought and want to keep until the end, and which are not part of the S-L-R.
+N006 · Now we adjust it. Three things come in. First, non-S-L-R bonds that we have bought and plan to hold to maturity, until the end.
 
 > 1 C: "+ non-SLR BONDS held to maturity (HTM)"
 
@@ -56,7 +56,7 @@ N011 · Second, loans that came from certain deposits of Indians abroad, for whi
 
 > 1 C: "− advances against FCNR(B) / NRE deposits EXEMPT from CRR and SLR"
 
-N012 · And third, special papers with which the Government gave fresh capital to its own banks.
+N012 · And third, recapitalisation bonds, the special papers the Government used to put fresh capital into its own banks.
 
 > 1 C: "− RECAPITALISATION BONDS of the Government in public sector banks"
 
@@ -94,7 +94,7 @@ N020 · One thousand crore again. And forty per cent of it is four hundred.
 
 > 1 C: "ANBC = Rs 1,000 crore · 40 % = Rs 400 crore"
 
-N021 · This sum has been asked seventeen times, always with other figures. So here is one for you alone.
+N021 · This sum has been asked seventeen times, always with different numbers. So here is one for you to try on your own.
 
 > 1 C: "One more, as in the paper"
 
@@ -140,7 +140,7 @@ N031 · If less than five points are missing, two per cent less than the Bank Ra
 
 > 1 C: "Shortfall under 5 percentage points: Bank Rate − 2 %"
 
-N032 · From five up to ten, three per cent less. And from ten on, four.
+N032 · From five up to ten, three per cent less. And for ten or more, four per cent less.
 
 > 1 C: "5 to under 10 points: − 3 % · 10 points and more: − 4 %"
 
@@ -182,7 +182,7 @@ N041 · Five hundred and eighty crore.
 
 > 1 C: "Rs 580 crore"
 
-N042 · To that come forty in bonds held to maturity, and twenty go out for recapitalisation bonds. What is the A-N-B-C, and what is forty per cent of it?
+N042 · To that we add forty in bonds held to maturity, and subtract twenty for recapitalisation bonds. What is the A-N-B-C, and what is forty per cent of it?
 
 > 1 C: "Q2. 580 + 40 − 20 → ANBC? · 40 %?" · H: 13 s
 
@@ -266,7 +266,7 @@ N061 · Two, three and four per cent.
 
 > 1 C: "− 2 · − 3 · − 4 %"
 
-N062 · Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me forget. Of that forty. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
+N062 · Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me forget. Of that forty. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
 
 > 1 M: centre "B19b: ANBC and shortfall" · "Bank credit − bills rediscounted = NBC" · "+ HTM non-SLR bonds, shortfall deposits, PSLCs" · "− infrastructure / housing bonds, exempt FCNR(B) / NRE, recapitalisation bonds" · "Average of 4 quarters" · "Shortfall → RIDF (NABARD), NHB, SIDBI, MUDRA" · "Bank Rate − 2 (under 5 points, or sub-target) · − 3 (5–10) · − 4 (10+)"
 
