@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 C06 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Eknath has drawn a calendar on the back of an invoice, and he has crossed off thirty days on it, each with a red cross. He puts it on Poornima's desk in Bhadra Bank, and says, today is the thirty-first. Good morning. Let us stand beside him, for he is right.
+Eknath has drawn a calendar on the back of an invoice, and he has crossed off thirty days on it, each with a red cross. He puts it on Poornima's desk in Bhadra Bank, and says, today is the thirty-first. Good morning. Let us stand beside him, because he is right.
 
 He paid seventy-five thousand to a supplier for spare parts. The money left us, and never arrived there. And we had not answered him.
 
@@ -116,7 +116,7 @@ Three lakh.
 
 Which complaints does the ombudsman accept? The bank must have failed in its service. The scheme calls it deficiency in service.
 
-And which ones does he refuse? First, a complaint that is only meant to annoy the bank.
+And which ones does he refuse? First, a frivolous complaint, one that is only meant to annoy the bank.
 
 Second, one that was never sent to the bank first.
 
@@ -156,7 +156,7 @@ Mr Moraes, the manager, wants to reject a complaint himself, without asking anyb
 
 The internal ombudsman.
 
-A customer comes after five months. The bank had rejected his complaint at that time. Can he still go to the ombudsman? (pause 7 seconds)
+Five months after his bank rejected his complaint, a customer wants to take it to the ombudsman. Can he still file it? (pause 7 seconds)
 
 No. He had only ninety days.
 

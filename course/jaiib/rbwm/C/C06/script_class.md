@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Eknath has drawn a calendar on the back of an invoice, and he has crossed off thirty days on it, each with a red cross. He puts it on Poornima's desk in Bhadra Bank, and says, today is the thirty-first. Good morning. Let us stand beside him, for he is right.
+N001 · Eknath has drawn a calendar on the back of an invoice, and he has crossed off thirty days on it, each with a red cross. He puts it on Poornima's desk in Bhadra Bank, and says, today is the thirty-first. Good morning. Let us stand beside him, because he is right.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
@@ -182,7 +182,7 @@ N040 · Which complaints does the ombudsman accept? The bank must have failed in
 
 > 1 C: "Ground: DEFICIENCY IN SERVICE, with or without money loss"
 
-N041 · And which ones does he refuse? First, a complaint that is only meant to annoy the bank.
+N041 · And which ones does he refuse? First, a frivolous complaint, one that is only meant to annoy the bank.
 
 > 1 C: "NO: abusive, frivolous complaints"
 
@@ -266,7 +266,7 @@ N060 · The internal ombudsman.
 
 > 1 C: "Internal Ombudsman"
 
-N061 · A customer comes after five months. The bank had rejected his complaint at that time. Can he still go to the ombudsman?
+N061 · Five months after his bank rejected his complaint, a customer wants to take it to the ombudsman. Can he still file it?
 
 > 1 C: "Q3. Bank refused 5 months ago → still in time?" · H: 7 s
 

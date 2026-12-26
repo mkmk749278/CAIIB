@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Across the road from Bhadra Bank there are two tea stalls, eleven steps apart. The same milk, the same price. At Govinda's stall stand two people, and at Shakuntala's there are nineteen. Take a glass too, and stand with us in the longer queue.
+N001 · Across the road from Bhadra Bank there are two tea stalls, eleven steps apart. The same milk, the same price. Two people are standing at Govinda's stall, and nineteen at Shakuntala's. Take a glass too, and stand with us in the longer queue.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
@@ -40,7 +40,7 @@ N007 · And she makes a profit from it, that is part of marketing too: finding w
 
 > 1 C: "Identify, anticipate and satisfy needs, PROFITABLY"
 
-N008 · Marketing is not only advertising, and it is not saving money either.
+N008 · Marketing is not just advertising, and it is not simply cutting costs either.
 
 > 1 C: "NOT only advertising · NOT cost cutting"
 
@@ -52,7 +52,7 @@ N010 · Selling.
 
 > 1 C: "Selling"
 
-N011 · And what is the key to it? One word, relationship. She has been talking to them every day for eleven years.
+N011 · And what is the key to real marketing? One word, relationship. She has been talking to them every day for eleven years.
 
 > 1 C: "Key: CONTINUOUS CONTACT, understanding needs"
 
@@ -226,7 +226,7 @@ N051 · Now take a new credit card. What does the bank look at first? The custom
 
 > 1 C: "New credit card: first the CUSTOMERS' DEMOGRAPHICS"
 
-N052 · A bank says, we are the bank for nurses. Which of the three steps is this last one, segmentation, targeting or positioning?
+N052 · A bank says, we are the bank for nurses. Which of the three steps is that, segmentation, targeting, or positioning?
 
 > 1 C: ""We are the bank for nurses", in everyone's mind → which step?" · H: 7 s
 
