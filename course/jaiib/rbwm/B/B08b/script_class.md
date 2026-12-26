@@ -144,7 +144,7 @@ N031 · Step-up for the teacher, step-down for the clerk.
 
 ## The rate that moves
 
-N032 · Basavanna's loan has a floating rate. It hangs on the repo rate of RBI, the rate at which RBI lends to banks.
+N032 · Basavanna's loan has a floating rate, linked to RBI's repo rate, the rate at which RBI lends to banks.
 
 > 1 C: "FLOATING rate, linked to an EXTERNAL benchmark, e.g. the REPO RATE"
 
@@ -206,7 +206,7 @@ N046 · Within thirty days. And the mortgage charge at the registrar's office mu
 
 > 1 C: "Return ALL original documents and remove the charge within 30 DAYS"
 
-N047 · The last instalment was paid on the second of May. On the tenth of June the deed still lies with the bank. Is that in order?
+N047 · The last instalment was paid on the second of May. On the tenth of June the sale deed is still with the bank. Is that allowed?
 
 > 1 C: "Closed 2 May, papers still there on 10 June → in order?" · H: 6 s
 
@@ -286,7 +286,7 @@ N065 · Step-up.
 
 > 1 C: "Step-up"
 
-N066 · And Mrs Beevi, the manager, wants two per cent from someone who closes his floating home loan early. Is that possible?
+N066 · And Mrs Beevi, the manager, wants to charge two per cent from someone who closes his floating home loan early. Is that allowed?
 
 > 1 C: "Q4. 2 % for closing early (floating) → ?" · H: 5 s
 
@@ -312,7 +312,7 @@ N071 · Eighteen months.
 
 > 1 C: "18 months"
 
-N072 · Three. RBI raises the repo rate. What happens to instalment or time of a floating loan?
+N072 · Three. RBI raises the repo rate. What happens to the EMI or the tenure of a floating loan?
 
 > 1 C: "3. Repo up: EMI or tenure?" · H: 6 s
 

@@ -38,7 +38,7 @@ B06c narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 A letter with a maple leaf on the stamp has come to Bhadra Bank in Davanagere. Dear Sir, it begins, I believe I once had some money with you. Let us read what it says.
 
-It is from Prabhakar, who lives in Toronto. In twenty fifteen he drew two hundred rupees here, and then he flew away.
+It is from Prabhakar, who lives in Toronto. In twenty fifteen he withdrew two hundred rupees here, and then he moved abroad.
 
 We ended our last class with this letter. Eleven years without a sign of life. Where is the money?
 
@@ -114,7 +114,7 @@ For a deposit she can choose between the two. For a locker, only the successive 
 
 Why? Because you can divide money. But how do you divide a necklace into forty and thirty per cent?
 
-Gulzar Begum wants for her locker, my two daughters, half each. Can we write that down? (pause 7 seconds)
+For her locker, Gulzar Begum wants to name her two daughters with a fifty per cent share each. Can we write that down? (pause 7 seconds)
 
 No. For a locker only one after the other.
 
@@ -140,7 +140,7 @@ No. The mother is still alive.
 
 While Gulzar Begum fills in her form, Lokesh at the cash counter has three customers. Each of them asks about a small rule that also belongs to savings accounts.
 
-A man brings a cheque from the first of February. Today is the twentieth of May. Too old. A cheque and a draft live for three months.
+A man brings a cheque from the first of February. Today is the twentieth of May. Too old. A cheque and a demand draft stay valid for three months.
 
 A woman without an account wants cash for a cheque. She can have it if the cheque is not crossed, and only at the branch of the bank on which it was drawn.
 

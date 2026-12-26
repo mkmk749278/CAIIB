@@ -36,7 +36,7 @@ N006 · And it is made even for healthy loans. Because one never knows.
 
 > 1 C: "Also for STANDARD loans"
 
-N007 · Today's rates hold until the end of March twenty twenty-seven. From April on, banks will reckon in a new way, by the loss they expect. For your paper, learn the rates.
+N007 · Today's rates hold until the end of March twenty twenty-seven. From April onwards, banks will calculate provisions in a new way, based on expected loss. For your exam, learn these rates.
 
 > 1 C: "Rates of the 2025 Directions · from 1 April 2027: EXPECTED CREDIT LOSS method (issued, coming)"
 
@@ -50,7 +50,7 @@ N009 · For farmers, for micro and small firms, and for a person's own house, a 
 
 > 1 C: "0.25 %: FARM credit · MICRO and SMALL enterprises · INDIVIDUAL HOUSING"
 
-N010 · For most of the others, nought point four. A car, a personal loan, also a medium firm.
+N010 · For most other healthy loans, cars, personal loans, and medium firms, it is zero point four per cent.
 
 > 1 C: "0.40 %: ALL OTHERS (car, personal, MEDIUM enterprises)"
 
@@ -58,7 +58,7 @@ N011 · For those who build houses to sell them, nought point seven five.
 
 > 1 C: "0.75 %: commercial real estate, RESIDENTIAL housing (CRE-RH)"
 
-N012 · And for shops and offices, one per cent.
+N012 · And for shops and offices, commercial real estate, it is one per cent.
 
 > 1 C: "1 %: COMMERCIAL REAL ESTATE (CRE)"
 
@@ -66,7 +66,7 @@ N013 · The more it hangs on the property market, the more.
 
 > 1 C: "More property risk → more provision"
 
-N014 · And there is a two. If a house loan tempts you with a very low rate at the start, that is a teaser.
+N014 · And there is a two per cent rate for teaser home loans, which tempt you with a very low interest rate at the start.
 
 > 1 C: "2 %: TEASER-RATE housing loans · back to 0.40 % one year after the rate is reset"
 
@@ -304,7 +304,7 @@ N069 · Savitha closes the umbrella, so let us check three things from memory. O
 
 > 1 C: "Memory 1: doubtful: first step?" · H: 6 s
 
-N070 · One cuts it into the covered and the uncovered part. Two. The three rates for the covered part?
+N070 · You split it into the secured part and the unsecured part. Two. The three rates for the covered part?
 
 > 1 C: "Memory 2: D1, D2, D3?" · H: 7 s
 

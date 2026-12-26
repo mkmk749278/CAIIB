@@ -44,7 +44,7 @@ Last time we left this question open. A bank buys technology. What is the first 
 
 It is not the signature, and not the installation. The first step is to ask whether the bank should buy it at all.
 
-Poornima takes a sheet of paper. What do we need it for? Can it be done? What does it cost, and what do we gain?
+Poornima takes a sheet of paper. She writes down what the bank needs it for, whether it can be done, what it costs, and what the bank gains.
 
 This is the feasibility study. It comes first.
 
@@ -64,7 +64,7 @@ And if the feasibility study is not among the options, choose the next step, gat
 
 Now to the money. How much is it, asks Rahmath. Eight lakh, says Mr Kiran.
 
-And after that, she asks? He drinks some tea.
+And after that, asks Rahmath. He drinks some tea.
 
 There is annual maintenance of one lakh, plus staff training, upgrades to the next version, and disposal after seven years.
 
@@ -78,7 +78,7 @@ For a whole bank, the high cost of machines, data centres, security and trained 
 
 But once the system is running, each further payment costs almost nothing.
 
-Mr Kiran has another offer. We can run the whole system for you, he says. That is outsourcing. It sounds good, but what if his company has a fire?
+Mr Kiran has another offer. We can run the whole system for you, he says. That is outsourcing. It sounds good, until his company has a fire.
 
 Then our app stops as well. Or somebody steals our customers' data from his company. Or he raises the price, and we cannot easily leave.
 
@@ -104,7 +104,7 @@ A bank has separate product systems, but it shares a few parts and some customer
 
 Predominantly horizontal.
 
-And what can a bank do with such data? Girija comes in for change. She has a sweet shop. While Lokesh counts the coins, Poornima asks, what do we really know about her?
+And what can a bank do with such data? Girija comes in for change. She has a sweet shop. While Lokesh counts the coins, Poornima wonders what we really know about her.
 
 We know a lot, but it lies in nine different systems. So the bank brings it together in one large store, the data warehouse.
 
@@ -126,7 +126,7 @@ Predictive.
 
 Analytics can also find the best customers among one lakh. It uses three letters, R, F and M.
 
-R is recency, when was she here last? F is frequency, how often does she come? And M is monetary value, how much money does she bring?
+R is recency, when she was here last. F is frequency, how often she comes. And M is monetary value, how much money she brings.
 
 Each customer also goes through a life cycle with us. We acquire her, she grows, and we retain her.
 
@@ -140,7 +140,7 @@ One customer paid eleven times yesterday, two lakh in all. Another one was last 
 
 R, for recency.
 
-But customer data must also be protected. Mr Kiran's company wants to test the new system with real customers. With their real names, asks Rahmath?
+But customer data must also be protected. Mr Kiran's company wants to test the new system with real customers. With their real names, says Rahmath, shocked.
 
 No. The names and numbers are changed, so that they look real, but belong to nobody. This is called data masking.
 

@@ -64,7 +64,7 @@ N013 · Three lakh, and no interest.
 
 > 1 C: "Principal only"
 
-N014 · Another man breaks his deposit after a year. The bank takes a penalty, of which he never heard. Is this right?
+N014 · Another man breaks his deposit after a year. The bank charges a penalty that he was never told about. Is this right?
 
 > 1 C: "Penalty never told → right?" · H: 6 s
 
@@ -112,7 +112,7 @@ N024 · If the time is over, the other one takes the money. That is what survivo
 
 > 1 C: "AFTER maturity: the SURVIVOR"
 
-N025 · But if she wants to break it before the time? Then the children have a word in it. The survivor needs the consent of the heirs of the dead one.
+N025 · But if she wants to break it before the time? Then the children have a say in it. The survivor needs the consent of the heirs of the dead one.
 
 > 1 C: "BEFORE maturity: survivor + LEGAL HEIRS of the dead one"
 
@@ -216,7 +216,7 @@ N049 · And the cousin in Muscat, with his N-R-E deposit? He can get a loan on i
 
 > 1 C: "Loan against NRE / FCNR(B) deposits: allowed, NO CEILING (old: Rs 1 crore)"
 
-N050 · A child has a deposit, through his guardian. The father wants a loan on it for his own shop. What do you feel, should the bank do that easily?
+N050 · A child has a deposit, through his guardian. The father wants a loan on it for his own shop. What do you think, should the bank allow this easily?
 
 > 1 C: "Loan on a minor's deposit for the father's shop → easily?" · H: 7 s
 
@@ -226,7 +226,7 @@ N051 · No. The money belongs to the child. Only in special cases, together with
 
 ## The end is on a Sunday
 
-N052 · Another customer has his date on a Sunday. We are closed. He gets the money on Monday. And the one day between?
+N052 · Another customer's deposit matures on a Sunday. We are closed. He gets the money on Monday. And the one day between?
 
 > 1 C: "Matures on a holiday, paid next working day"
 
@@ -354,7 +354,7 @@ N081 · The savings rate or the old rate, whichever is lower.
 
 > 1 C: "Whichever is LOWER"
 
-N082 · Two. From which amount on may a deposit not be repaid in cash?
+N082 · Two. From what amount onwards is a bank not allowed to repay a deposit in cash?
 
 > 1 C: "2. No cash from?" · H: 5 s
 
@@ -378,7 +378,7 @@ N087 · A lien.
 
 > 1 C: "Lien"
 
-N088 · Five. To which size of deposit must a person be able to break it?
+N088 · Five. Up to what deposit amount must a bank allow premature withdrawal?
 
 > 1 C: "5. Breaking must be possible up to?" · H: 5 s
 

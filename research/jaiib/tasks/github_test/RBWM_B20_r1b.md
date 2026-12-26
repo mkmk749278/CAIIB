@@ -58,7 +58,7 @@ Can it do so with a personal loan, for which nothing was given? (pause 5 seconds
 
 No. Without security, there is nothing to take.
 
-Veerabhadra has a printing press. For its house he took a loan, and it is N-P-A.
+Veerabhadra has a printing press. He took a loan against the printing press building, and the loan has turned N-P-A.
 
 The first step is a letter. The demand notice, under section thirteen two.
 
@@ -66,7 +66,7 @@ In it stands how much he owes, and what the bank will take. Pay everything, with
 
 In these sixty days nobody may touch his house.
 
-But he may not run away with it either. He may no longer sell it, or let it, unless the bank agrees.
+But he may not run away with it either. He can no longer sell the property or rent it out unless the bank agrees.
 
 He may go on selling his printed calendars. That is his daily business.
 
@@ -98,7 +98,7 @@ It writes to the district magistrate, and in big cities to the chief metropolita
 
 Now the poster. Rahmath glues it to the door. Possession has been taken.
 
-And within seven days it must be in two newspapers. One of them in the language of the place.
+And within seven days it must be published in two newspapers, one of them in the local language.
 
 Why two? So that nobody buys the house without knowing.
 
@@ -126,7 +126,7 @@ Within forty-five days from the day on which the bank acted.
 
 And if the tribunal says no? One floor higher, in thirty days. You know that.
 
-There the borrower puts down half, and at least a quarter.
+There the borrower normally deposits half the debt, though the appellate tribunal can reduce it, never below a quarter.
 
 So forty-five down below, and thirty above.
 
@@ -136,7 +136,7 @@ Yes. That is thirty-eight days.
 
 There are many numbers. Tell them as a story, and they stay.
 
-Sixty days he has. Fifteen, the bank answers. Seven, the newspaper.
+He gets sixty days to pay. The bank gets fifteen days to reply. And seven days for the newspaper notice.
 
 Forty-five, he defends himself. Thirty, he goes higher. And half he puts down.
 

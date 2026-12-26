@@ -32,7 +32,7 @@ N005 · There are doors with a person behind them. The branch, and the agent in 
 
 > 1 C: "DIRECT channels: BRANCH · business correspondents and facilitators"
 
-N006 · There are doors with a machine behind them. The cash machine, the box in the shop.
+N006 · There are channels with a machine behind them, the A-T-M, and the card swipe machine in a shop.
 
 > 1 C: "Machines: ATM · deposit machine · point of sale · kiosk"
 
@@ -52,7 +52,7 @@ N010 · Internet banking.
 
 > 1 C: "Internet banking"
 
-N011 · And who likes which door? The young, who are quick with the thumb, like the remote ones. The careful ones like to see a face.
+N011 · And who likes which door? The young, who are quick with the thumb, like the remote ones. The more conservative customers like to see a face at the branch.
 
 > 1 C: "Young, tech-savvy → DIGITAL · conservative → BRANCH"
 
@@ -74,7 +74,7 @@ N015 · And behind every door it is the same price. If the app says seven per ce
 
 > 1 C: "CONSISTENT: same price, same information everywhere"
 
-N016 · And if the machine does not go on, there must be a human whom one can call.
+N016 · And if the machine fails or gets stuck, there must be a human you can call.
 
 > 1 C: "A HUMAN when self-service fails"
 
@@ -130,7 +130,7 @@ N028 · So a ramp at the door, and at the cash machines.
 
 > 1 C: "RAMPS at branches and ATMs"
 
-N029 · Every new cash machine since July twenty fourteen must be able to speak, and have the dots of the blind on its keys.
+N029 · Every new cash machine since July twenty fourteen must be a talking A-T-M, with Braille keys for the visually impaired.
 
 > 1 C: "All NEW ATMs since 1 JULY 2014: TALKING, with BRAILLE keys"
 
@@ -162,7 +162,7 @@ N036 · No.
 
 > 1 C: "No"
 
-N037 · And to those who are above seventy, or ill, the bank goes home. Cash, papers, the life certificate for the pension.
+N037 · And for senior citizens above seventy, or those who are ill, the bank provides doorstep banking, cash, documents, and pension life certificates at home.
 
 > 1 C: "DOORSTEP BANKING: over 70 YEARS, disabled, infirm · cash, papers, LIFE CERTIFICATE"
 

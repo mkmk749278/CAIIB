@@ -44,7 +44,7 @@ N008 · Above seventy-five lakh, seventy-five per cent. That line was asked twel
 
 > 1 C: "Above Rs 75 LAKH: 75 % → margin 25 % (asked 12 times)"
 
-N009 · For the house of Basavanna, forty lakh, the loan would be above thirty. So how much can he get at the most?
+N009 · For Basavanna's forty-lakh house, the loan will cross thirty lakh. So how much can he get at the most?
 
 > 1 C: "80 % of Rs 40 lakh = ?" · H: 12 s
 
@@ -78,7 +78,7 @@ N016 · No, says Rahmath. They do not belong to the value. If we have to sell th
 
 > 1 C: "NOT part of the value for the LTV"
 
-N017 · Only for very small houses there is an exception. If the house costs not more than ten lakh, they may be counted in.
+N017 · Only for very small houses there is an exception. If the house costs up to ten lakh, those charges can be included.
 
 > 1 C: "EXCEPT: house cost up to Rs 10 LAKH → may be included"
 
@@ -250,7 +250,7 @@ N057 · Now some practice. Another drawing, with fewer windows. In Nedumangad, L
 
 > 1 C: "Case: Karamana Commercial Bank, Nedumangad · Lekha"
 
-N058 · A house costs sixty lakh. How large can the loan be, if we stay in the middle step?
+N058 · A house costs sixty lakh. Under the middle slab, how large can the loan be?
 
 > 1 C: "Q1. 80 % of Rs 60 lakh = ?" · H: 13 s
 
@@ -316,7 +316,7 @@ N073 · Fifty per cent.
 
 > 1 C: "50 %"
 
-N074 · Five. What is the provision for a good home loan of a person?
+N074 · Five. What is the standard provision for an individual home loan?
 
 > 1 C: "5. Standard provision, home loan?" · H: 5 s
 

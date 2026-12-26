@@ -22,7 +22,7 @@ N003 · At the end of our last class you heard of Parvathi's case. She is sixty-
 
 > 1 C: "Homework: 61 years, Rs 90,000 of interest: TDS?"
 
-N004 · On her statement there is no minus. On that of Doctor Joshi, there is one. He had only sixty thousand. That is not fair, he says.
+N004 · On her statement there is no minus, but on Doctor Joshi's statement there is one. He had only sixty thousand. That is not fair, he says.
 
 > 1 C: "Parvathi: nothing · Dr Joshi: minus"
 
@@ -40,7 +40,7 @@ N007 · It is not an extra tax. It is an advance. We hand it to the government, 
 
 > 1 C: "An ADVANCE on his tax, credited to him"
 
-N008 · And it holds for all, people, families, firms and companies. In one exam question, an option said it applies only to individuals, and that was wrong.
+N008 · And this rule applies to everyone, individuals, families, firms, and companies. In one exam question, an option said it applies only to individuals, and that was wrong.
 
 > 1 C: "For individuals, HUF, firms, companies · "only individuals" ✗"
 
@@ -308,7 +308,7 @@ N070 · The new one, Form one hundred and twenty-one.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. From which yearly interest on is tax deducted for a person of forty?
+N071 · Five from the paper. One. Above what yearly interest amount is tax deducted for a person of forty?
 
 > 1 C: "1. Age 40: TDS above?" · H: 5 s
 
@@ -370,7 +370,7 @@ N085 · Subbamma signs the form with a steady hand. Then she asks if there is al
 
 > 1 M: centre "B07c: TDS on interest" · "Source deducts, credited to the customer" · "Limit a year: Rs 50,000 · senior Rs 1 lakh" · "10 % of all · no PAN 20 %" · "Tax nil → declaration: 15G / 15H, now Form 121, with PAN" · "Certificate 16A (131) · salary 16" · "Bank pays by the 7th, March by 30 April · late 1.5 % a month"
 
-N086 · With that we have finished the shelf of deposits. Next we go where the money goes. If somebody wants to build a house, how much does he have to bring himself, and how much from us? You know the numbers already. Do you remember all three?
+N086 · With that we have finished all the lessons on deposits. Next we go where the money goes. If somebody wants to build a house, how much does he have to bring himself, and how much from us? You know the numbers already. Do you remember all three?
 
 > 1 C: "Homework: home loan: 90, 80, 75 per cent: up to which amounts?"
 

@@ -18,7 +18,7 @@ N002 · This field stands as security for a loan. Our last class left you with a
 
 > 1 C: "Homework: a paddy field as security?"
 
-N003 · No. Farm land is taboo for this law.
+N003 · No. Agricultural land is completely outside this law.
 
 > 1 C: "No: AGRICULTURAL LAND is outside"
 
@@ -168,7 +168,7 @@ N037 · Nine crore. Fifteen per cent of sixty is nine, and the other is only two
 
 ## The bad bank
 
-N038 · And for the quite big ones there is one special company. The newspapers call it the bad bank.
+N038 · And for very large bad loans, there is one special company. The newspapers call it the bad bank.
 
 > 1 C: ""BAD BANK""
 
@@ -184,7 +184,7 @@ N041 · It takes old bad loans from five hundred crore upwards.
 
 > 1 C: "Loans of Rs 500 CRORE and above"
 
-N042 · It pays fifteen in cash, and eighty-five in papers.
+N042 · It pays fifteen per cent in cash, and eighty-five per cent in security receipts.
 
 > 1 C: "15 % cash + 85 % security receipts"
 
@@ -204,7 +204,7 @@ N046 · So one company buys the loans, and the other works on them. In the first
 
 > 1 C: "NARCL buys, 51 % · IDRCL manages, 49 %"
 
-N047 · And what does an ordinary bank get out of it? The bad loan is out of the house, less money must be put aside, and there is capital again for new loans.
+N047 · And what does an ordinary bank get out of it? The bad loan is off the bank's books, less provision is needed, and capital is freed up for new loans.
 
 > 1 C: "Bank: fewer NPAs, less PROVISION, capital free, more CONFIDENCE"
 
@@ -310,7 +310,7 @@ N071 · Our feet are dry again, so let us check three things from memory. One. W
 
 > 1 C: "Memory 1: still due, at least?" · H: 6 s
 
-N072 · A fifth. Two. In what two things is a bad loan usually paid?
+N072 · A fifth. Two. In what two forms does an A-R-C usually pay for a bad loan?
 
 > 1 C: "Memory 2: ARC pays in?" · H: 7 s
 

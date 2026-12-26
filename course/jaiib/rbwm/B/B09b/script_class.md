@@ -40,7 +40,7 @@ N007 · A bank may give more to a good student who needs it.
 
 > 1 C: "Banks may give more on merit"
 
-N008 · And up to twenty-five lakh it counts as priority sector. In old books that is twenty. This was asked fifteen times.
+N008 · And up to twenty-five lakh, it counts under priority sector lending, the essential areas banks are required to fund. In old books that is twenty. This was asked fifteen times.
 
 > 1 C: "PRIORITY SECTOR: up to Rs 25 LAKH per person (old: Rs 20 lakh)"
 
@@ -88,7 +88,7 @@ N018 · The last one. A reasonable room outside is covered.
 
 ## How much must the family bring?
 
-N019 · With a house, everybody must bring a part. Hanumappa looks at the floor.
+N019 · Just like in a home loan, does the family have to bring a part of the cost themselves? Hanumappa looks at the floor.
 
 > 1 C: "The family's own part?"
 
@@ -142,7 +142,7 @@ N031 · And above seven and a half lakh? Then the bank wants tangible collateral
 
 > 1 C: "Above Rs 7.5 LAKH: TANGIBLE COLLATERAL + parents"
 
-N032 · And one thing more, which I find moving. She promises a part of her future salary.
+N032 · And one thing more, which I find moving: the student assigns a part of her future income to the bank.
 
 > 1 C: "+ ASSIGNMENT of the student's FUTURE INCOME"
 
@@ -160,7 +160,7 @@ N035 · Only the one with twelve lakh.
 
 ## When does she pay?
 
-N036 · While she learns, she earns nothing. So the loan waits. The whole course, and one year after it.
+N036 · While she studies, she earns nothing, so the loan waits for the whole course plus one year after it, we call this waiting period the moratorium.
 
 > 1 C: "MORATORIUM: COURSE PERIOD + 1 YEAR"
 
@@ -172,7 +172,7 @@ N038 · But the interest does not sleep. It is counted all the time, as simple i
 
 > 1 C: "During this time: SIMPLE INTEREST runs"
 
-N039 · Who pays it already during the studies, gets a gift. One per cent less.
+N039 · If a student pays this interest during the study period itself, the bank gives a one per cent concession.
 
 > 1 C: "Interest paid during study → 1 % CONCESSION"
 

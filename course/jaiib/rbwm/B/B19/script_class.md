@@ -44,7 +44,7 @@ N008 · If nobody answers, you write a formal letter. Pay by this day, or we go 
 
 > 1 C: "3. FORMAL written DEMAND NOTICE"
 
-N009 · And only then the law. The people's court, the tribunal, or the security.
+N009 · And only then legal action, Lok Adalat, the tribunal, or enforcing the security.
 
 > 1 C: "4. LAW: Lok Adalat · Debts Recovery Tribunal · SARFAESI"
 
@@ -58,7 +58,7 @@ N011 · The formal notice.
 
 ## Who may knock?
 
-N012 · Banks often give this work to others. Recovery agents. And you know this melody by now, the bank answers for them.
+N012 · Banks often give this work to others. Recovery agents. And you know this rule by now, the bank is responsible for them.
 
 > 1 C: "RECOVERY AGENTS: the BANK is responsible for them"
 
@@ -232,7 +232,7 @@ N052 · The machine is diversion. The wedding is siphoning.
 
 ## What follows
 
-N053 · What does a wilful defaulter get? No new loans, from nobody.
+N053 · What happens to a wilful defaulter? He gets no new loans from any bank or lender.
 
 > 1 C: "No new credit"
 
@@ -240,7 +240,7 @@ N054 · His name goes to the credit bureaus. And one may bring a criminal case.
 
 > 1 C: "Reported to the credit bureaus · criminal action possible"
 
-N055 · And whoever has stood surety for him, and has the money, and does not pay either? He is one himself.
+N055 · And if a guarantor has the money and still refuses to pay, he becomes a wilful defaulter too.
 
 > 1 C: "GUARANTOR who can pay and refuses → ALSO a wilful defaulter"
 
@@ -308,7 +308,7 @@ N070 · I-I-B-F.
 
 > 1 C: "IIBF"
 
-N071 · Three. From what sum on is one a wilful defaulter?
+N071 · Three. From what amount onwards is a borrower treated as a wilful defaulter?
 
 > 1 C: "3. Wilful defaulter: from?" · H: 5 s
 

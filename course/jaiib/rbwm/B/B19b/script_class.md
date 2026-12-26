@@ -28,7 +28,7 @@ N004 · Here nobody wins, and nobody loses. The two sides agree, and a judge hel
 
 > 1 C: "Aim: AMICABLE settlement, by conciliation and compromise"
 
-N005 · The law for it comes from nineteen eighty-seven.
+N005 · It comes under the Legal Services Authorities Act of nineteen eighty-seven.
 
 > 1 C: "LEGAL SERVICES AUTHORITIES ACT, 1987"
 
@@ -68,7 +68,7 @@ N014 · Up to what sum may a bank bring its cases here? Up to twenty lakh. In ol
 
 > 1 C: "Bank cases: up to Rs 20 LAKH (old: Rs 5 lakh)"
 
-N015 · There is also a permanent one, for such things as water, light and buses. It goes up to one crore, and if the two do not agree, it decides itself.
+N015 · There is also a permanent Lok Adalat for public utility services like water, electricity, and transport. It goes up to one crore, and if the two sides do not agree, it decides on its own.
 
 > 1 C: "PERMANENT Lok Adalat: public utility services · up to Rs 1 CRORE · can decide"
 
@@ -90,7 +90,7 @@ N019 · It begins where the people's court ends. From twenty lakh on. Until twen
 
 > 1 C: "From Rs 20 LAKH (since 6 September 2018; old: Rs 10 lakh)"
 
-N020 · Its law is of nineteen ninety-three. It has got a new name since. The Recovery of Debts and Bankruptcy Act.
+N020 · It comes under a nineteen ninety-three law, which now has a new name: the Recovery of Debts and Bankruptcy Act.
 
 > 1 C: "RECOVERY OF DEBTS AND BANKRUPTCY ACT, 1993 (old name: RDDBFI Act)"
 
@@ -230,7 +230,7 @@ N052 · To the Lok Adalat.
 
 > 1 C: "Lok Adalat"
 
-N053 · A dealer owes thirty-one lakh, and does not open the door. Where to with him?
+N053 · A dealer owes thirty-one lakh and refuses to open the door. Where does she take his case?
 
 > 1 C: "Q2. Owes 31 lakh, does not open the door → where?" · H: 6 s
 
@@ -306,7 +306,7 @@ N070 · National, state, district, taluk. Two. Within how many days should a tri
 
 > 1 C: "Memory 2: DRT decides within?" · H: 5 s
 
-N071 · A hundred and eighty. And the last one. What part of the debt may never be let off, when a borrower appeals?
+N071 · A hundred and eighty. And the last one. What is the minimum part of the debt a borrower must still deposit when he appeals?
 
 > 1 C: "Memory 3: deposit, never below?" · H: 6 s
 

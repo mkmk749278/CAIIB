@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · A trumpet, two drums and a set of cymbals are lying on the visitors' bench of Bhadra Bank. Mahantesh leads a wedding band, and he has come straight from work. His loan for the bus of the band has not been paid since spring. Sit down beside the big drum, but do not lean on it.
+N001 · A trumpet, two drums and a set of cymbals are lying on the visitors' bench of Bhadra Bank. Mahantesh leads a wedding band, and he has come straight from work. His loan for the band's bus has not been paid since March. Sit down beside the big drum, but do not lean on it.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -70,7 +70,7 @@ N014 · With a long crop, such as sugar cane, one season is enough.
 
 > 1 C: "LONG duration crop: overdue for ONE crop season"
 
-N015 · Short crop, two. Long crop, one. The wrong way round, they like to put it in the options.
+N015 · Short crop, two seasons; long crop, one season. Examiners love swapping these two in the options.
 
 > 1 C: "Short → 2 · long → 1"
 
@@ -122,7 +122,7 @@ N026 · Then it goes on. A loan that has been substandard for twelve months beco
 
 > 1 C: "2. DOUBTFUL: after 12 months as substandard"
 
-N027 · This room has three corners. The first year. The second and third year. And everything beyond three years.
+N027 · This room has three stages, D-one for the first year, D-two for the second and third years, and D-three beyond three years.
 
 > 1 C: "D1: up to 1 year · D2: 1 to 3 years · D3: over 3 years"
 
@@ -182,7 +182,7 @@ N040 · A bank shows two figures. First, how much is sick in all. Gross.
 
 > 1 C: "GROSS NPA: all bad loans"
 
-N041 · Second, how much of it hurts, after it has put money aside. Net.
+N041 · Second, Net N-P-A, what remains after subtracting provisions, the money set aside for losses, and any interest parked in a suspense account.
 
 > 1 C: "NET NPA = Gross NPA − PROVISIONS (and interest held in suspense, claims received)"
 
@@ -202,7 +202,7 @@ N045 · The borrower still owes everything, and the bank goes on running after h
 
 > 1 C: "The RIGHT TO RECOVER stays"
 
-N046 · It is different if the bank really gives it up, after a settlement for example. Then the debt is gone.
+N046 · That is different from an actual write-off, where the bank really gives up the debt, after a settlement, for example, and the borrower owes nothing more.
 
 > 1 C: "ACTUAL WRITE-OFF: the claim is GIVEN UP"
 

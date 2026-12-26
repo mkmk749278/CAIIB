@@ -40,7 +40,7 @@ The paddy stands up to the knee, and is so green that it hurts the eyes. Siddamm
 
 This field stands as security for a loan. Our last class left you with a question, whether SARFAESI helps here.
 
-No. Farm land is taboo for this law.
+No. Agricultural land is completely outside this law.
 
 Why? A farmer who loses his field loses his work and his food.
 
@@ -110,7 +110,7 @@ The selling banks hold sixty crore of the papers, out of a hundred in all. What 
 
 Nine crore. Fifteen per cent of sixty is nine, and the other is only two and a half.
 
-And for the quite big ones there is one special company. The newspapers call it the bad bank.
+And for very large bad loans, there is one special company. The newspapers call it the bad bank.
 
 The national asset reconstruction company, NARCL.
 
@@ -118,7 +118,7 @@ More than half of it belongs to the public banks. Fifty-one per cent at least.
 
 It takes old bad loans from five hundred crore upwards.
 
-It pays fifteen in cash, and eighty-five in papers.
+It pays fifteen per cent in cash, and eighty-five per cent in security receipts.
 
 And behind the papers stands the government, with up to thirty thousand six hundred crore, for five years.
 
@@ -128,7 +128,7 @@ In the sister the public banks have at most forty-nine per cent.
 
 So one company buys the loans, and the other works on them. In the first, the public sector banks hold fifty-one per cent. In the second, at most forty-nine.
 
-And what does an ordinary bank get out of it? The bad loan is out of the house, less money must be put aside, and there is capital again for new loans.
+And what does an ordinary bank get out of it? The bad loan is off the bank's books, less provision is needed, and capital is freed up for new loans.
 
 Bhadra Bank sells a loan of eight hundred crore to the bad bank, for three hundred. How much of that comes in cash? (pause 10 seconds)
 
@@ -178,7 +178,7 @@ Farm land.
 
 Our feet are dry again, so let us check three things from memory. One. What share must still be due? (pause 6 seconds)
 
-A fifth. Two. In what two things is a bad loan usually paid? (pause 7 seconds)
+A fifth. Two. In what two forms does an A-R-C usually pay for a bad loan? (pause 7 seconds)
 
 In cash and security receipts. And the last one. What makes the bank first in the queue, before the taxes? (pause 6 seconds)
 

@@ -56,7 +56,7 @@ Promotion, place, people, price. Which one does not belong to the first four Ps?
 
 People. That comes in a moment.
 
-Now translate it into our house. The product is the account, the loan, the card, with all they can do. And the policies that we sell for others.
+Now let us apply this to a bank. The product is the account, the loan, and the card, with all their features. And the policies that we sell for others.
 
 Inside each product there is a core. In the paper there was a cake of soap, with paper, plastic and print around it. What is the core? (pause 6 seconds)
 
@@ -98,7 +98,7 @@ Why does it matter? Because the service itself is invisible. The customer wants 
 
 So four and three, that is seven.
 
-A loan takes nineteen days, as a file must go through six hands. Which P is ill? (pause 5 seconds)
+A loan takes nineteen days because the file passes through six hands. Which P has a problem? (pause 5 seconds)
 
 Process.
 
@@ -114,13 +114,13 @@ Let us look once more at why tea at a stall is not a cake of soap.
 
 You cannot touch it before you have it.
 
-It is made at the moment when you get it. Shakuntala cannot stay at home.
+It is made and used at the same moment, Shakuntala cannot stay at home. That makes a service inseparable.
 
 It is different each time. In the morning she is fresh, and in the evening tired.
 
-You cannot store it. An hour without a customer is gone.
+You cannot store it, an hour without a customer is gone forever. That is called perishability.
 
-And with a bank there is one thing more. You give it your savings.
+And with a bank there is one more trait, fiduciary trust, because people hand over their savings to you.
 
 From two to three nobody came to the counter. Can Chethan save up this hour for Monday? Which trait is this? (pause 7 seconds)
 

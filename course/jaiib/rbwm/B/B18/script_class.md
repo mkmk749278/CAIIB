@@ -60,7 +60,7 @@ N012 · Step-down.
 
 > 1 C: "Step-down"
 
-N013 · And how does the money reach us? By a NACH mandate, by a standing instruction, or with cheques given in advance.
+N013 · And how does the money reach us? By an auto-debit NACH mandate, a standing instruction, or post-dated cheques given in advance.
 
 > 1 C: "NACH mandate · STANDING INSTRUCTION · POST-DATED CHEQUES"
 
@@ -86,11 +86,11 @@ N018 · Interest rates or prices jump. Market risk.
 
 > 1 C: "3. MARKET RISK: rates and prices move"
 
-N019 · And the house itself fails. A wrong entry, a power cut, a dishonest clerk. Operational risk.
+N019 · And sometimes the bank's own systems or staff fail, a wrong entry, a power cut, or a dishonest clerk. That is operational risk.
 
 > 1 C: "4. OPERATIONAL RISK: processes, people, systems, FRAUD"
 
-N020 · This last one is often asked. Someone inside the bank cheats, and there the wrong tick goes to credit risk.
+N020 · This last one is often asked in the exam: when someone inside the bank commits fraud, many students wrongly mark credit risk.
 
 > 1 C: "Fraud, processing errors → OPERATIONAL, not credit"
 
@@ -148,7 +148,7 @@ N033 · S-M-A one.
 
 > 1 C: "SMA-1"
 
-N034 · An overdraft has no zero. An overdraft goes up and down anyway, so the count begins with one.
+N034 · Overdraft and cash credit accounts have no S-M-A zero. Their balance goes up and down anyway, so the count begins with S-M-A one.
 
 > 1 C: "Cash credit, overdraft: only SMA-1 and SMA-2"
 
@@ -174,7 +174,7 @@ N039 · On the ninth day Farida comes herself, with a plaster on her arm. I can 
 
 > 1 C: ""I can pay, but not so much""
 
-N040 · For this there is rescheduling. The bank lets her pay for longer, or gives her a few months of rest.
+N040 · For this there is rescheduling. The bank extends her repayment period, or gives her a few months' payment break, called a moratorium.
 
 > 1 C: "RESCHEDULING: longer term, or a rest (MORATORIUM)"
 

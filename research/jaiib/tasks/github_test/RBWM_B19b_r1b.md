@@ -44,7 +44,7 @@ It is here. The people's court. The Lok Adalat.
 
 Here nobody wins, and nobody loses. The two sides agree, and a judge helps them.
 
-The law for it comes from nineteen eighty-seven.
+It comes under the Legal Services Authorities Act of nineteen eighty-seven.
 
 There are such courts at every level. For the whole country, the state, the district, and down to the taluk.
 
@@ -64,7 +64,7 @@ No.
 
 Up to what sum may a bank bring its cases here? Up to twenty lakh. In old questions it was five.
 
-There is also a permanent one, for such things as water, light and buses. It goes up to one crore, and if the two do not agree, it decides itself.
+There is also a permanent Lok Adalat for public utility services like water, electricity, and transport. It goes up to one crore, and if the two sides do not agree, it decides on its own.
 
 Rahmath has a case of fourteen lakh, and one of twenty-six lakh. Which one can she bring here? (pause 6 seconds)
 
@@ -74,7 +74,7 @@ And the one of twenty-six? For that there is a court which does only this, the m
 
 It begins where the people's court ends. From twenty lakh on. Until twenty eighteen it was ten.
 
-Its law is of nineteen ninety-three. It has got a new name since. The Recovery of Debts and Bankruptcy Act.
+It comes under a nineteen ninety-three law, which now has a new name: the Recovery of Debts and Bankruptcy Act.
 
 The central government sets these tribunals up. In each one, one person decides. The presiding officer.
 
@@ -140,7 +140,7 @@ A shop owner owes eighteen lakh, and is ready to agree on twelve. Where does she
 
 To the Lok Adalat.
 
-A dealer owes thirty-one lakh, and does not open the door. Where to with him? (pause 6 seconds)
+A dealer owes thirty-one lakh and refuses to open the door. Where does she take his case? (pause 6 seconds)
 
 To the tribunal.
 
@@ -176,7 +176,7 @@ The judge has finished his orange, so let us check three things from memory. One
 
 National, state, district, taluk. Two. Within how many days should a tribunal decide? (pause 5 seconds)
 
-A hundred and eighty. And the last one. What part of the debt may never be let off, when a borrower appeals? (pause 6 seconds)
+A hundred and eighty. And the last one. What is the minimum part of the debt a borrower must still deposit when he appeals? (pause 6 seconds)
 
 A quarter.
 

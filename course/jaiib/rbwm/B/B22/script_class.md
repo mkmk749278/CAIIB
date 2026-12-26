@@ -84,7 +84,7 @@ N017 · Imagine that the bank fails in three years. Then its creditors come and 
 
 > 1 C: "If the bank fails: are the investors' loans gone?"
 
-N018 · No. That is why they were put beforehand into a box which does not belong to the bank. A company or a trust, made for this one purpose.
+N018 · No. That is why they are moved into a separate company or trust, a special purpose vehicle, like a box that does not belong to the bank.
 
 > 1 C: "SPECIAL PURPOSE ENTITY (SPE), old name SPECIAL PURPOSE VEHICLE (SPV): company or trust"
 
@@ -156,7 +156,7 @@ N034 · Of the lower.
 
 ## Step by step
 
-N035 · So, in order. First the bank picks out its loans, alike ones to alike ones, and puts them together.
+N035 · So, in order. First, the bank picks out similar loans and pools them together.
 
 > 1 C: "1. IDENTIFY, POOL similar loans (first step, asked)"
 
@@ -194,7 +194,7 @@ N043 · If it is made of loans on houses, the slip has a name of its own. Mortga
 
 > 1 C: "MORTGAGE-BACKED SECURITIES (MBS): a pool of MORTGAGE LOANS · homes: RMBS"
 
-N044 · And what may not? Anything that turns over again and again, such as credit cards and cash credit.
+N044 · And what cannot be securitised? Revolving credit that turns over again and again, like credit cards and cash credit.
 
 > 1 C: "NO: credit cards, cash credit (REVOLVING)"
 
@@ -240,7 +240,7 @@ N054 · For a house it counts from the day when all the money is paid out, or wh
 
 > 1 C: "Mortgage: from FULL DISBURSEMENT or CERSAI registration, the LATER"
 
-N055 · The second is a share. The bank must keep a piece of the basket itself, till the end. If it goes bad, it hurts the bank too.
+N055 · The second is the minimum retention requirement, or M-R-R. The bank must keep a share of the pool itself till the end, so if it goes bad, it hurts the bank too.
 
 > 1 C: "MINIMUM RETENTION REQUIREMENT (MRR): keep a stake (asked 17 times)"
 
@@ -282,7 +282,7 @@ N064 · So the house is mild, and the one sum at the end is strict.
 
 > 1 C: "Home: always 5 · one payment at the end: always 10"
 
-N065 · Let us reckon. Car loans for sixty months, forty crore. How much does the bank keep?
+N065 · Let us calculate. Car loans for sixty months, forty crore. How much does the bank keep?
 
 > 1 C: "Car loans, 60 months, Rs 40 crore → keeps?" · H: 9 s
 
