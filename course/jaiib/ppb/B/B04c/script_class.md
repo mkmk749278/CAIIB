@@ -56,7 +56,7 @@ N011 · Then she signs, and she gets a copy of everything, with every paper that
 
 > 1 C: "Copy of the LOAN AGREEMENT and all enclosures: always"
 
-N012 · We write our right to her machines into the registers, and the insurance has our name in it.
+N012 · We register our claim on her machines in the official registers, and our bank's name is added to the insurance.
 
 > 1 C: "Charge: CERSAI (and Registrar of Companies for a company) · insurance with bank clause"
 
@@ -120,11 +120,11 @@ N026 · And there is somebody in the bank who checks old loans, but never gave o
 
 > 1 C: "LOAN REVIEW MECHANISM (LRM): independent check after sanction · compliance, documents, early warning"
 
-N027 · RBI wants to see the big loans as well. From five crore on, counted over loans and guarantees, we send the borrower's name every month to its register for large credits. The register is called CRILC.
+N027 · RBI wants to see the big loans as well. For exposures of five crore and above, counting both loans and guarantees, we report the borrower's name every month to RBI's register for large credits, called CRILC.
 
 > 1 C: "CRILC (Central Repository of Information on Large Credits): exposure Rs 5 CRORE +, MONTHLY"
 
-N028 · And if such a one is late with a payment, we may not wait for the end of the month. That report goes every Friday.
+N028 · And if such a borrower is late with a payment, we cannot wait until the end of the month. That report goes every Friday.
 
 > 1 C: "DEFAULTS of such borrowers: every FRIDAY"
 
@@ -228,7 +228,7 @@ N051 · On Friday.
 
 ## Five questions, the way they come in the paper
 
-N052 · Five from the paper. One. From which amount must a borrower be reported to that register of RBI?
+N052 · Five from the paper. One. From what amount must a borrower be reported to RBI's large-credit register?
 
 > 1 C: "1. CRILC from?" · H: 5 s
 
@@ -244,7 +244,7 @@ N055 · The other charges.
 
 > 1 C: "All charges"
 
-N056 · Three. Older than how many days, and a bill no longer counts for the drawing power?
+N056 · Three. After how many days does a bill stop counting for drawing power?
 
 > 1 C: "3. Book debts not eligible after?" · H: 5 s
 
@@ -270,7 +270,7 @@ N061 · The bank.
 
 ## From memory
 
-N062 · The sweets go round. Four things, with a full mouth. One. In how many months must a late review be done?
+N062 · The sweets go round. Four things, with a full mouth. One. If we miss the yearly review, within how many months must we complete it?
 
 > 1 C: "Memory 1: overdue review within?" · H: 5 s
 

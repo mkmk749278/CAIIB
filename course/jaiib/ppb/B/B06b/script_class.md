@@ -32,7 +32,7 @@ N005 · How do you recognise one? There are three signs. First, whoever has it h
 
 > 1 C: "1. Possession of the paper = right to the goods"
 
-N006 · Second, it can be passed on, with a signature on the back and by handing it over. Third, the new holder can go and fetch the goods.
+N006 · Second, it can be passed on by signing on the back, called endorsement, and handing it over. Third, the new holder can go and fetch the goods.
 
 > 1 C: "2. Transferable by ENDORSEMENT and DELIVERY · 3. Holder can take delivery"
 
@@ -44,7 +44,7 @@ N008 · And so is a warehouse receipt, and a delivery order, an order to hand ov
 
 > 1 C: "WAREHOUSE receipt · DOCK WARRANT · DELIVERY ORDER"
 
-N009 · A parcel slip from the post office is not one. It only proves that you sent something small. The slip of an air cargo company is the same, it proves and gives no right.
+N009 · A parcel slip from the post office is not one. It only proves that you sent something small. The slip of an air cargo company is the same: it only proves dispatch and gives no right to the goods.
 
 > 1 C: "NOT documents of title: POST PARCEL RECEIPT · AIRWAY BILL → only proof of dispatch"
 
@@ -86,7 +86,7 @@ N018 · First, is it negotiable? That means, can it be passed on? A receipt that
 
 > 1 C: "1. NEGOTIABLE warehouse receipt only (NWR, electronic: e-NWR)"
 
-N019 · Second, who runs the store? It must be a registered one. There is an authority that watches over warehouses, W-D-R-A.
+N019 · Second, who runs the store? It must be a registered one. There is an authority that regulates warehouses: W-D-R-A, the Warehousing Development and Regulatory Authority.
 
 > 1 C: "2. Warehouse REGISTERED with WDRA (Warehousing Development and Regulatory Authority)"
 
@@ -162,7 +162,7 @@ N036 · Or she keeps them, and we have only a right in them, as with stock. Then
 
 > 1 C: "or HYPOTHECATION of book debts · charge filed with CERSAI"
 
-N037 · There are three ways to turn book debts into cash: a cash credit against them, factoring, where a finance firm buys short-term bills, and forfaiting, which buys long-term export bills.
+N037 · There are three ways to turn book debts into cash: a cash credit limit against them; factoring, where a finance firm buys short-term bills; and forfaiting, where it buys long-term export bills.
 
 > 1 C: "Finance book debts by: CASH CREDIT / OVERDRAFT · FACTORING · FORFAITING"
 
@@ -176,7 +176,7 @@ N039 · Her best customer is the education department. It always pays, but it ta
 
 > 1 C: "SUPPLY BILL: invoice on a GOVERNMENT department, public company or large firm, for goods supplied"
 
-N040 · Is this a bill of exchange, one that you can sell at once? No. The department has not signed that it will pay on a day. By law it is only an actionable claim, like a book debt.
+N040 · Is this a negotiable instrument like a bill of exchange that you can sell at once? No, because the department has not signed a promise to pay on a fixed date, by law it is only an actionable claim, like a book debt.
 
 > 1 C: "NOT a negotiable instrument · an actionable claim"
 
@@ -188,7 +188,7 @@ N042 · Second, a power of attorney that she cannot take back. With it the depar
 
 > 1 C: "2. IRREVOCABLE POWER OF ATTORNEY, registered with the paying office"
 
-N043 · Third, we keep something back, twenty to thirty per cent.
+N043 · Third, we keep a margin of twenty to thirty per cent.
 
 > 1 C: "3. MARGIN 20–30 %"
 

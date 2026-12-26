@@ -1,6 +1,6 @@
 # B13 · "Forty Sewing Machines Stop" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B13 (Insolvency and Bankruptcy Code)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8.5 / 8.5 / 8.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.3 (IBC 2016).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Latha (garment company, sister of Jagadish). Case: Vena Commercial Bank, Hinganghat: Shalini, Firoz, Mr Deotale, Wardhini Mills Limited.
@@ -54,7 +54,7 @@ N010 · Can we start this for every small sum? For a company the missed payment 
 
 > 1 C: "CORPORATE default: at least Rs 1 CRORE"
 
-N011 · In the first years it was one lakh. That changed in March twenty twenty, when the shops were closed because of the virus.
+N011 · In the first years it was one lakh, and that changed in March twenty twenty during the COVID lockdown.
 
 > 1 C: "Old: Rs 1 lakh, until March 2020"
 
@@ -118,7 +118,7 @@ N025 · And if one of the lenders is not happy with the plan? He may appeal. But
 
 ## Shorter ways
 
-N026 · For small companies there is a shorter way. They bring a ready plan with them, packed like a lunch box. It is called pre-packaged insolvency, and it must be finished in one hundred and twenty days.
+N026 · For micro, small, and medium companies there is a shorter way, where they bring a ready plan like a packed lunch box. It is called pre-packaged insolvency, and it must finish in one hundred and twenty days.
 
 > 1 C: "PRE-PACKAGED process (PPIRP), for MSMEs: 120 DAYS · plan within 90 days"
 
@@ -138,7 +138,7 @@ N030 · If it says yes, he has one hundred and eighty days of peace.
 
 > 1 C: "then moratorium of 180 DAYS"
 
-N031 · Match them. One hundred and twenty days, fourteen days, one hundred and eighty days. Which one belongs to the lunch box, which to the tribunal's answer, which to the poor man's peace?
+N031 · Match them: one hundred and twenty days, fourteen days, and one hundred and eighty days. Which belongs to pre-packaged insolvency, which to the tribunal's decision, and which to the fresh-start period?
 
 > 1 C: "Pre-packaged · admission of a fresh start · its moratorium → 120 / 14 / 180?" · H: 9 s
 
@@ -228,7 +228,7 @@ N051 · Yes.
 
 ## From memory
 
-N052 · The machines are still silent, so nobody disturbs you. One. The two doors, and who goes through each?
+N052 · The machines are still silent, so let us quickly check three things from memory. One. What are the two tribunals, and who goes to each?
 
 > 1 C: "Memory 1: NCLT? DRT?" · H: 8 s
 
@@ -236,7 +236,7 @@ N053 · Companies and limited liability partnerships to the N-C-L-T. Single pers
 
 > 1 C: "Memory 2: moratorium stops?" · H: 7 s
 
-N054 · Suits, the sale of assets, and also SARFAESI. And the last. How many per cent of the lenders must say yes to a plan?
+N054 · Suits, the sale of assets, and also SARFAESI. And the last. What percentage of the lenders must say yes to a plan?
 
 > 1 C: "Memory 3: vote for a plan?" · H: 5 s
 

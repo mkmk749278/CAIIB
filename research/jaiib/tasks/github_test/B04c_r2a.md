@@ -58,7 +58,7 @@ She may take the page home. For a loan of a week or longer the offer is good for
 
 Then she signs, and she gets a copy of everything, with every paper that is named in it. Without asking.
 
-We write our right to her machines into the registers, and the insurance has our name in it.
+We register our claim on her machines in the official registers, and our bank's name is added to the insurance.
 
 And the money? Not into her hand. It goes straight to the man who sells the machine.
 
@@ -88,9 +88,9 @@ Once a year the limit comes up for a new look. If we forget it, we have three mo
 
 And there is somebody in the bank who checks old loans, but never gave one himself. He asks three things. Was it done as the letter of sanction says, are the papers right, and do we see a crack somewhere? This is the loan review.
 
-RBI wants to see the big loans as well. From five crore on, counted over loans and guarantees, we send the borrower's name every month to its register for large credits. The register is called CRILC.
+RBI wants to see the big loans as well. For exposures of five crore and above, counting both loans and guarantees, we report the borrower's name every month to RBI's register for large credits, called CRILC.
 
-And if such a one is late with a payment, we may not wait for the end of the month. That report goes every Friday.
+And if such a borrower is late with a payment, we cannot wait until the end of the month. That report goes every Friday.
 
 A borrower has loans for three crore and guarantees for two and a half. Does his name go there? (pause 9 seconds)
 
@@ -138,7 +138,7 @@ And a borrower with six crore missed his payment on Tuesday. When does RBI hear 
 
 On Friday.
 
-Five from the paper. One. From which amount must a borrower be reported to that register of RBI? (pause 5 seconds)
+Five from the paper. One. From what amount must a borrower be reported to RBI's large-credit register? (pause 5 seconds)
 
 Five crore rupees.
 
@@ -146,7 +146,7 @@ Two. What does the A-P-R show that the rate does not show? (pause 6 seconds)
 
 The other charges.
 
-Three. Older than how many days, and a bill no longer counts for the drawing power? (pause 5 seconds)
+Three. After how many days does a bill stop counting for drawing power? (pause 5 seconds)
 
 Ninety.
 
@@ -158,7 +158,7 @@ Five. Who gives the house papers back after the last instalment: the court, or t
 
 The bank.
 
-The sweets go round. Four things, with a full mouth. One. In how many months must a late review be done? (pause 5 seconds)
+The sweets go round. Four things, with a full mouth. One. If we miss the yearly review, within how many months must we complete it? (pause 5 seconds)
 
 Three. Second. In which schedule is the provision for healthy loans? (pause 6 seconds)
 

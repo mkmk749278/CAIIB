@@ -1,6 +1,6 @@
 # B10 · "The Ninetieth Morning" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B10 (when a loan becomes an NPA)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.1, B7.2, B7.3, B7.4 (NPA definition and norms).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Channappa (borewell drilling), Kotreshi (jowar and sugarcane). Case: Shivna Commercial Bank, Kannad: Sameera, Ambadas, Vaijayanti, a State corporation.
@@ -22,7 +22,7 @@ N003 · Not on the first day. Anybody can forget. RBI gives a term loan ninety d
 
 > 1 C: "TERM LOAN: interest or instalment overdue for MORE THAN 90 DAYS → NPA"
 
-N004 · More than ninety. The paper likes to write, on the ninetieth day, or ninety days or more. Look at that little word.
+N004 · More than ninety. Exam questions like to write 'on the ninetieth day' or 'ninety days or more', watch closely for the words 'more than'.
 
 > 1 C: "Trap: "90 days" ✗ · "more than 90 days" ✓"
 
@@ -48,7 +48,7 @@ N009 · On the way there are warning steps, and we meet them properly in another
 
 > 1 C: "Early warning: after 30 days · after 60 days (Special Mention Account, SMA)"
 
-N010 · And in the circle there is the twenty-ninth of June. If nothing has come by the evening of that day, the loan is an N-P-A.
+N010 · Counting forward to the ninety-first day brings us to the twenty-ninth of June. If nothing has come by the evening of that day, the loan is an N-P-A.
 
 > 1 C: "Due 31 March → NPA on 29 JUNE"
 
@@ -86,7 +86,7 @@ N018 · Channappa's limit is five lakh, and he has used four. In ninety days we 
 
 > 1 C: "Limit 5 lakh · used 4 lakh · interest 10,000 · credits 6,000 → ?" · H: 9 s
 
-N019 · He is inside, and it is out of order all the same. Six is less than ten.
+N019 · He is inside his limit, yet the account is still out of order because six thousand is less than ten thousand.
 
 > 1 C: "Test 3 → out of order → NPA"
 
@@ -134,7 +134,7 @@ N029 · Two for the jowar, one for the sugarcane.
 
 ## One sick, all sick
 
-N030 · Back to the borewells. Channappa has three loans with us. The term loan is bad since June. For the van he pays on the day, every month. Is the van loan still good?
+N030 · Back to the borewells. Channappa has three loans with us. The term loan is bad since June. For the van he pays on time every month. What would you guess, is the van loan still good?
 
 > 1 C: "One borrower, three loans · one is an NPA → the others?" · H: 7 s
 
@@ -258,7 +258,7 @@ N058 · On the overdue period.
 
 ## From memory
 
-N059 · Turn the calendar over, and three things. One. When is an overdraft out of order? Name the three ways.
+N059 · Let us turn the calendar over and quickly revise three things. One. When is an overdraft out of order? Name the three ways.
 
 > 1 C: "Memory 1: three tests?" · H: 11 s
 

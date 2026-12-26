@@ -90,7 +90,7 @@ N019 · Third, does it keep its value? And fourth, can we sell it, if we must?
 
 > 1 C: "3. STABLE value · 4. EASY TO SELL"
 
-N020 · And nobody else may have a right in it before us.
+N020 · And one thing for all four: nobody else may have a right in it before us.
 
 > 1 C: "Free from earlier charges (encumbrances)"
 
@@ -162,11 +162,11 @@ N036 · Hypothecation.
 
 > 1 C: "Hypothecation"
 
-N037 · And a car? The family drives it, so it is the same. But a car runs away faster than a saw. So our name goes into the registration book at the transport office.
+N037 · And a car? The family drives it, so it is the same. But a car runs away faster than a saw. So our bank's name goes into the vehicle's Registration Certificate, the RC, at the RTO.
 
 > 1 C: "CAR LOAN: HYPOTHECATION · noted in the REGISTRATION CERTIFICATE (RTO)"
 
-N038 · A new car loan with a floating rate also needs a benchmark from outside, and the buyer gets the key facts page. You know both from the last classes: the repo rate, and one page with the full cost.
+N038 · One reminder about the car loan. If its rate is floating, it follows the repo rate, and the buyer gets the key facts page with the full cost.
 
 > 1 C: "Car loan: external benchmark (repo) if floating · Key Facts Statement"
 
@@ -192,7 +192,7 @@ N043 · Her wood is worth ten lakh. She has insured only five, to save money. A 
 
 > 1 C: "Stock 10 lakh, insured 5, loss 5 → full 5 lakh paid?" · H: 7 s
 
-N044 · No. She insured only half, so usually they pay only half of the loss.
+N044 · No. Because she insured only half the value, the insurer usually pays only half of the loss, two and a half lakh, not five.
 
 > 1 C: "Under-insurance: only a proportional part (average clause)"
 
@@ -282,7 +282,7 @@ N064 · Primary.
 
 ## From memory
 
-N065 · Mrs Hegde has gone home to unlock her door. Three things from you, without notes. One. Which four things make a security good?
+N065 · Mrs Hegde has gone home to unlock her door, so let us test three things from memory, without notes. One. Which four things make a security good?
 
 > 1 C: "Memory 1: good security, four points?" · H: 12 s
 

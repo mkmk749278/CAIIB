@@ -1,6 +1,6 @@
 # B10b · "Three Boxes and Two Ratios" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B10 (classes of NPA, income, gross and net NPA)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.4, B7.5, B7.6 (income recognition, asset classification, gross and net NPA).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Channappa (borewell drilling), Mr Inamdar (inspector from Head Office). Case: Dudhna Commercial Bank, Jalna: Pratik, Kausar, Shantilal, Mrs Ghuge.
@@ -126,7 +126,7 @@ N027 · From then on we only note it on a separate page, so that nobody forgets 
 
 > 1 C: "Further interest: only in a MEMORANDUM account"
 
-N028 · There is an exception, and you know it. A loan on our own deposit, on a life policy, or on a savings certificate, with enough margin. There the interest may go into the income.
+N028 · There is one important exception: a loan backed by our own deposit, a life policy, or a savings certificate with enough margin. There the interest may go into the income.
 
 > 1 C: "Exception, with enough margin: TERM DEPOSITS, NSC, KVP, LIFE POLICIES → income allowed"
 
@@ -176,7 +176,7 @@ N039 · Twenty-five divided by nine hundred and sixty-five, times one hundred. T
 
 > 1 C: "Net NPA ratio = 25 ÷ 965 × 100 = 2.59 %"
 
-N040 · Here is the trap. There is also money put aside for the good loans. May we take that off the bad ones?
+N040 · Here is the exam trap. Banks also keep a provision for standard assets, the good loans. May we deduct that from bad loans?
 
 > 1 C: "Provision for STANDARD assets → deduct from gross NPA?" · H: 5 s
 
@@ -194,7 +194,7 @@ N043 · Kausar's loan has been bad for thirteen months. Pratik still has it in t
 
 > 1 C: "Q1. NPA for 13 months → ?" · H: 6 s
 
-N044 · In the box doubtful.
+N044 · In the doubtful box.
 
 > 1 C: "Doubtful"
 
@@ -266,7 +266,7 @@ N060 · The provision for standard assets.
 
 ## From memory
 
-N061 · The inspector closes his bag, so three things, quickly. One. The names of the three boxes, from the best to the worst?
+N061 · The inspector is closing his bag, so let us quickly check three things. One. The names of the three boxes, from the best to the worst?
 
 > 1 C: "Memory 1: three classes?" · H: 7 s
 

@@ -1,6 +1,6 @@
 # B11 · "Money for a Rainy Year" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B11 (provisions: the rates and the sums)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 27 of 27 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.7 (provisioning norms).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Channappa (borewells), Basamma (sells umbrellas). Case: Khelna Commercial Bank, Sillod: Anuradha, Kishor, Nafisa, Mr Bedekar.
@@ -56,11 +56,11 @@ N011 · If a builder is putting up residential flats for families, point seven f
 
 > 1 C: "0.75 %: CRE – RESIDENTIAL HOUSING (CRE-RH)"
 
-N012 · As long as the project is still under construction, it is a quarter per cent more in both cases.
+N012 · While the project is still under construction, it is a quarter per cent more in both cases, one point two five and one per cent.
 
 > 1 C: "During CONSTRUCTION: CRE 1.25 % · CRE-RH 1.00 %"
 
-N013 · And the highest is for a trick. A home loan is very cheap in the first two years, and then it jumps. That is a teaser rate. Two per cent.
+N013 · And the highest rate is for a teaser home loan, which starts very cheap in the first two years and then jumps. That is two per cent.
 
 > 1 C: "2.00 %: HOUSING loans at TEASER rates"
 
@@ -90,7 +90,7 @@ N019 · And if there never was any security? Then we call it unsecured, and it i
 
 > 1 C: "SUBSTANDARD, UNSECURED from the start: 25 %"
 
-N020 · Only for roads, power lines and the like there is something in between. No security, but the income of the road goes first into a guarded account, an escrow account. There it is twenty.
+N020 · Only for unsecured infrastructure loans, like roads and power lines, where the project's income goes first into a guarded escrow account, the rate sits in between at twenty per cent.
 
 > 1 C: "UNSECURED INFRASTRUCTURE with escrow: 20 %"
 
@@ -112,7 +112,7 @@ N024 · For the piece in the air we put aside everything, one hundred per cent, 
 
 > 1 C: "UNSECURED part: 100 %, always"
 
-N025 · For the covered piece it depends on the shelf. First year, twenty-five. Second and third year, forty. After three years, one hundred.
+N025 · For the secured piece it depends on the doubtful shelf: first year, D-one, twenty-five per cent; second and third year, D-two, forty per cent; after three years, D-three, one hundred per cent.
 
 > 1 C: "SECURED part: D1 (up to 1 year) 25 % · D2 (1–3 years) 40 % · D3 (over 3 years) 100 %"
 
@@ -248,7 +248,7 @@ N056 · Two per cent.
 
 ## From memory
 
-N057 · The rain has stopped, and three things. One. The three shelves for the covered part?
+N057 · The rain has stopped, so let us quickly check three things from memory. One. The three shelves for the covered part?
 
 > 1 C: "Memory 1: D1 · D2 · D3?" · H: 8 s
 

@@ -72,7 +72,7 @@ Now check how healthy she is after that. We take her current ratio, current asse
 
 One hundred divided by eighty, that is one and a quarter. In this first method the ratio changes with the figures. The books say it is at least one point one seven.
 
-Try one on your own. Current assets one lakh. Others are owed seventy-five thousand. How much may the bank give by the first way? (pause 18 seconds)
+Try one on your own. Current assets are one lakh, and the firm owes seventy-five thousand to others. How much can the bank give under the first method? (pause 18 seconds)
 
 Eighteen thousand seven hundred and fifty. The gap is twenty-five thousand.
 
@@ -90,7 +90,7 @@ And the current ratio now? One hundred, divided by twenty and fifty-five togethe
 
 One point three three. Always, whatever the figures are. That is where the famous number comes from.
 
-Now a sum that comes again and again. Current assets twenty-eight lakh, others eight lakh. First way and second way, please. What do you get each time? (pause 24 seconds)
+Now a sum that comes up again and again. Current assets are twenty-eight lakh, and the firm owes eight lakh to others. Work out the first method and the second method. What do you get for each? (pause 24 seconds)
 
 Fifteen by the first, and thirteen by the second. The gap is twenty. Three quarters of it is fifteen. For the second, a quarter of twenty-eight is seven, and twenty less seven is thirteen.
 
@@ -98,7 +98,7 @@ The third method is the strictest of all, and hardly any bank ever used it. It s
 
 These are the core current assets, and they are really as fixed as a machine. So she pays for all of the core herself, and also for a quarter of the other current assets.
 
-Let forty of the hundred be the core. How much must she bring? (pause 11 seconds)
+Suppose forty lakh out of the hundred is the core. How much must she bring? (pause 11 seconds)
 
 Fifty-five. Forty for the core, and fifteen, a quarter of the other sixty. The gap was eighty, so for us only twenty-five is left.
 
@@ -112,9 +112,9 @@ Now we have four tools on the table. Let us put them in order.
 
 For a small firm with a limit up to five crore, we take the sales. For a business with a season, the cash budget.
 
-Bigger, and busy all year: Tandon, mostly the second way. And if you want to see where the money gets stuck, you count the days. That was the operating cycle.
+For a bigger firm that is busy all year, we use Tandon, mostly the second method. And if you want to see where the money gets stuck, you count the days. That was the operating cycle.
 
-Whatever comes out, it is only the ceiling. How much she can draw this month, the stock statement still decides.
+Whatever comes out, it is only the ceiling. The stock statement still decides how much she can draw this month.
 
 Now some practice. We cross the hills to Chiplun, where it rains sideways. Aditi has a towel on her desk at Vashishti Commercial Bank.
 
@@ -134,7 +134,7 @@ Mr Joglekar has put the bank's own loan into the other liabilities. Is his gap n
 
 Too small. The bank's money must stay out of it.
 
-Five from the paper. One. Who was the chairman of the group from nineteen seventy-four? (pause 4 seconds)
+Five from the paper. One. Who was the chairman of the nineteen seventy-four committee? (pause 4 seconds)
 
 Tandon.
 
