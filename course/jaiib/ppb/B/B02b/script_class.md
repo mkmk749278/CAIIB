@@ -158,11 +158,11 @@ N035 · One point three three. And that is just what the old rule of banks asks 
 
 > 1 C: "1.33 : 1 = the usual bank benchmark"
 
-N036 · But stock can be old and bills can be bad. So there is a stricter test, called the cash ratio. Only the money itself, and papers that he can sell tomorrow.
+N036 · But stock can be old and bills can be bad. So there is a stricter test, called the cash ratio. Only the money itself, and investments that he can turn into cash at once.
 
 > 1 C: "CASH RATIO = (cash + marketable securities) ÷ current liabilities"
 
-N037 · Out of the eight lakh only one lakh fifty is cash. Against six lakh, what is this ratio?
+N037 · Out of the eight lakh only one lakh fifty thousand is cash. Against six lakh, what is this ratio?
 
 > 1 C: "1.5 lakh ÷ 6 lakh → cash ratio?" · H: 8 s
 
@@ -180,7 +180,7 @@ N040 · And one ratio is only for long loans. The Debt Service Coverage Ratio, D
 
 ## Is he a good customer as a whole?
 
-N041 · Now look away from the ratios, at all the business he does with us. Suppose the cups go well, and we earn little on the loan. But his workers have their salary accounts with us, and his guarantees, and his foreign bills. Is he a good customer?
+N041 · Now look away from the ratios, at all the business he does with us. Suppose the cups go well, and we earn little on the loan. But his workers have their salary accounts with us, and we handle his guarantees and his foreign bills too. Is he a good customer?
 
 > 1 C: "Small margin on the loan, much other business"
 
@@ -202,7 +202,7 @@ N045 · Never. Land does not pay instalments.
 
 ## Roha, Kundalika Commercial Bank
 
-N046 · We go down to the coast, to Roha. Snehal at Kundalika Commercial Bank has three proposals and one cold coffee.
+N046 · Now some practice, down on the coast, in Roha. Snehal at Kundalika Commercial Bank has three proposals and one cold coffee.
 
 > 1 C: "Case: Kundalika Commercial Bank, Roha · Snehal"
 
@@ -230,7 +230,7 @@ N052 · Zero point nine. He cannot pay his bills from what he has.
 
 > 1 C: "0.9: weak, below 1"
 
-N053 · And her chief writes, constitution is one of the seven Cs. Is that true?
+N053 · And her senior writes, constitution is one of the seven Cs. Is that true?
 
 > 1 C: "Q4. Constitution = a C? True or false?" · H: 4 s
 

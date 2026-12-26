@@ -28,7 +28,7 @@ N004 · Take everything that will turn into cash within a year. Stock, bills and
 
 > 1 C: "GROSS WORKING CAPITAL = all CURRENT ASSETS (stock, receivables, cash)"
 
-N005 · A patent does not belong there, and shares in his brother's firm do not either. Those are for long.
+N005 · A patent does not belong there, and shares in his brother's firm do not either. Those are long-term assets.
 
 > 1 C: "NOT in it: intangible assets · investment in associate concerns · long-term loans"
 
@@ -64,7 +64,7 @@ N013 · The examiner likes to tie the two together. The ratio is one point two. 
 
 > 1 C: "Current ratio 1.2 · NWC Rs 12 lakh → current liabilities?" · H: 18 s
 
-N014 · Sixty lakh. For each rupee he owes he has one rupee twenty. So twenty paise of each rupee are left over, and those are the twelve lakh. Twelve divided by nought point two.
+N014 · Sixty lakh. For each rupee he owes he has one rupee twenty. So twenty paise of each rupee are left over, and those are the twelve lakh. Twelve divided by zero point two.
 
 > 1 C: "1.2 − 1 = 0.2 → 12 ÷ 0.2 = Rs 60 lakh"
 
@@ -152,7 +152,7 @@ N034 · Do one from the paper. The costs are fifty lakh a year, and the cycle is
 
 > 1 C: "Rs 50 lakh · 75 days → 50,00,000 × 75 ÷ 365 = ?" · H: 18 s
 
-N035 · Ten lakh twenty-seven thousand. If the question says three hundred and sixty days in a year, it is a little more, ten lakh forty-two. Read what it says.
+N035 · Ten lakh twenty-seven thousand. If the question says three hundred and sixty days in a year, it is a little more, ten lakh forty-two thousand. Read what it says.
 
 > 1 C: "365 days: Rs 10.27 lakh · 360 days: Rs 10.42 lakh"
 
@@ -196,7 +196,7 @@ N044 · Fifteen lakh.
 
 ## Karmala, Sina Commercial Bank
 
-N045 · We are in Karmala, among the pomegranates. Madhura has the small industries at Sina Commercial Bank.
+N045 · Now some practice. We are in Karmala, among the pomegranates, and Madhura looks after the loans to small industries at Sina Commercial Bank.
 
 > 1 C: "Case: Sina Commercial Bank, Karmala · Madhura"
 
@@ -224,7 +224,7 @@ N051 · Six lakh.
 
 > 1 C: "Rs 6 lakh"
 
-N052 · Appa has fifty lakh against sixty. What does it tell Madhura?
+N052 · Appa has current assets of fifty lakh, and he must pay sixty lakh this year. What does it tell Madhura?
 
 > 1 C: "Q4. CA 50, CL 60 → ?" · H: 7 s
 
