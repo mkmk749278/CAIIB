@@ -1,6 +1,6 @@
 # B14 · "If It Costs You Anything, I Pay" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B14 (the contract of indemnity)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B9.1, B9.2, B9.3, B9.4, B9.5, B9.6 (indemnity).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Shantamma (lost a deposit receipt), Pampanna (rides for a courier). Case: Erai Commercial Bank, Warora: Vaibhav, Zubeda, Mr Khobragade, Lalita.
@@ -130,7 +130,7 @@ N028 · Pampanna rides for a courier. His boss told him, bring that parcel to th
 
 > 1 C: "Agent followed the order in good faith, a third person was harmed"
 
-N029 · Nobody ever wrote an indemnity for him. But you know the brother with the black goat. The principal must pay for an agent who acted honestly on his word. The law puts this promise in by itself.
+N029 · Nobody ever wrote an indemnity for him. Yet by law, a principal must pay for an agent who acted honestly on his instructions, the law implies this promise automatically.
 
 > 1 C: "IMPLIED INDEMNITY: principal → agent, ss. 222, 223"
 
@@ -156,7 +156,7 @@ N034 · Then a man dies, and there is no nominee. Up to fifteen lakh the family 
 
 > 1 C: "Death claim without nominee, up to Rs 15 LAKH: BOND OF INDEMNITY"
 
-N035 · And companies that send us orders by email sign one too.
+N035 · And companies that send us banking instructions by email sign one too.
 
 > 1 C: "Instructions by email / fax"
 
@@ -198,7 +198,7 @@ N044 · Lalita gave the bank an indemnity. The bank was sued, and paid its lawye
 
 > 1 C: "Q3. Lawyer's costs → recoverable?" · H: 6 s
 
-N045 · That she pays him too, if the cost was reasonable.
+N045 · That she must pay the lawyer's fees too, if the cost was reasonable.
 
 > 1 C: "s. 125: costs included"
 
@@ -254,7 +254,7 @@ N057 · Primary.
 
 ## From memory
 
-N058 · Shantamma puts her things back, one after another, and you put three things back too. One. Which three sums can the indemnity holder ask for?
+N058 · As Shantamma puts her things back in her bag, let us quickly revise three things. One. Which three sums can the indemnity holder ask for?
 
 > 1 C: "Memory 1: three sums?" · H: 8 s
 
@@ -262,7 +262,7 @@ N059 · Damages, reasonable costs, and money paid for a compromise. Second. Whic
 
 > 1 C: "Memory 2: not an indemnity?" · H: 4 s
 
-N060 · Life insurance. And the last. For whom does the law put in an indemnity without any paper? Name one.
+N060 · Life insurance. And the last. For whom does the law imply an indemnity without a written bond? Name one.
 
 > 1 C: "Memory 3: implied indemnity for?" · H: 6 s
 

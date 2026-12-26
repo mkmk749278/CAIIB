@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Eight sheets of paper hang on a string across the hall of Kadamba Bank in Hosapete, like washing. Duck your head. Our manager Gowri has written one word on each, and we will put a number under every word.
+N001 · Eight sheets of paper hang on a string across the hall of Kadamba Bank in Hosapete, like clothes on a line. Duck your head. They are the eight groups of the priority sector. Two of them, export and others, we leave alone today. Under each of the other six we put its number.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -40,11 +40,11 @@ N007 · Fifty, forty-five, thirty-five. This has come thirteen times.
 
 > 1 C: "50 · 45 · 35"
 
-N008 · And the house itself cannot be too costly. Sixty-three lakh in the largest towns, fifty-seven in the middle ones, forty-four in the small ones.
+N008 · Those three are for the loan. There is a second limit, for the price of the house itself. Sixty-three lakh in the largest towns, fifty-seven in the middle ones, forty-four in the small ones.
 
 > 1 C: "Maximum COST of the house: Rs 63 · 57 · 44 lakh"
 
-N009 · What if somebody only repairs his roof? Then it is fifteen, twelve and ten lakh.
+N009 · And what if somebody only repairs his roof? Then the loan may be much smaller, fifteen, twelve and ten lakh.
 
 > 1 C: "REPAIR loans: Rs 15 · 12 · 10 lakh"
 
@@ -60,7 +60,7 @@ N012 · Yes. It is under forty-five, and under fifty-seven.
 
 > 1 C: "Yes"
 
-N013 · In an older book you find thirty-five and twenty-five lakh, for two kinds of towns. That was before April twenty twenty-five.
+N013 · If an older book shows only two kinds of towns, it is from before April twenty twenty-five. Leave its numbers alone.
 
 > 1 C: "Old: Rs 35 lakh (metro) · Rs 25 lakh (others)"
 
@@ -96,23 +96,23 @@ N020 · Both do.
 
 ## The other sheets
 
-N021 · The student is easy. Twenty-five lakh, here or abroad. In old books it is twenty.
+N021 · Four sheets are left, and each of them has one or two numbers. We go slowly. The student is easy. Twenty-five lakh, here or abroad. In old books it is twenty.
 
 > 1 C: "EDUCATION: up to Rs 25 LAKH, in India or abroad, vocational courses too (old: Rs 20 lakh)"
 
-N022 · Micro, small and medium enterprises. If they are registered as such, every loan counts. Only for a start-up there is a line, fifty crore.
+N022 · The next sheet is for micro, small and medium enterprises. If they are registered as such, every loan counts. Only for a start-up there is a line, fifty crore.
 
 > 1 C: "MSME: all loans count · START-UP: up to Rs 50 CRORE"
 
-N023 · Schools, drinking water, toilets. Eight crore for each borrower.
+N023 · Then social infrastructure, what a town needs to live. For schools, drinking water and toilets it is eight crore for each borrower.
 
 > 1 C: "SOCIAL INFRASTRUCTURE: schools, drinking water, sanitation: Rs 8 CRORE"
 
-N024 · A hospital, but not in the largest cities. Twelve crore.
+N024 · For a hospital it is twelve crore, but not in the largest cities.
 
 > 1 C: "HEALTH CARE in Tier II to Tier VI centres: Rs 12 CRORE"
 
-N025 · Renewable energy, solar and wind. Thirty-five crore for a plant. And ten lakh for a family that puts panels on its roof.
+N025 · And the last sheet, renewable energy, solar and wind. Thirty-five crore for a plant. And ten lakh for a family that puts panels on its roof.
 
 > 1 C: "RENEWABLE ENERGY: Rs 35 CRORE per borrower · Rs 10 LAKH per household"
 
@@ -146,7 +146,7 @@ N032 · Scheduled castes and scheduled tribes. Self help groups. People who get 
 
 > 1 C: "SC / ST · SELF HELP GROUPS, joint liability groups · beneficiaries of government schemes (NRLM, SRMS), DRI"
 
-N033 · A single woman borrower, up to two lakh. In old books it is one. Only the Urban Cooperative Banks need not look at this line.
+N033 · A single woman borrower, up to two lakh. In old books it is one. Only Urban Cooperative Banks are exempt from this limit.
 
 > 1 C: "INDIVIDUAL WOMEN: up to Rs 2 LAKH per borrower (old: Rs 1 lakh) · limit not for Urban Co-operative Banks"
 
@@ -192,7 +192,7 @@ N043 · Akot Agro Limited grows oranges and borrows six crore for it. Yes or no?
 
 > 1 C: "Q3. Corporate farmer, Rs 6 crore → ?" · H: 6 s
 
-N044 · No. The line is four.
+N044 · No. The limit is four crore.
 
 > 1 C: "Limit Rs 4 crore"
 
@@ -248,7 +248,7 @@ N056 · Two lakh.
 
 ## From memory
 
-N057 · Help Gowri with the clothes pegs, and three things. One. Three towns, three loans?
+N057 · Before we take the sheets down, let us quickly revise three things. One. Three towns, three loans?
 
 > 1 C: "Memory 1: housing loans, three centres?" · H: 7 s
 

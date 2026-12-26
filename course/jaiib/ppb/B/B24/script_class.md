@@ -1,6 +1,6 @@
 # B24 · "Money for a Bill" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B24 (TReDS, credit guarantee CGTMSE)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B18.9 to B18.13 (TReDS, credit guarantee, collateral-free loans).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagaveni (pickles), Sumangala (embroidery). Case: Chulband Commercial Bank, Manora: Trilok, Nasreen, Mr Bansode.
@@ -86,7 +86,7 @@ N018 · On this market there is only this one way. With recourse does not exist 
 
 > 1 C: "TReDS: ONLY without recourse"
 
-N019 · A colleague says two sentences. Buyers on this market must be small firms. And bills may be sold with recourse or without. How many of the two are right?
+N019 · Check two statements. First, buyers on this market must be small firms. Second, bills may be sold with or without recourse. How many of the two are right?
 
 > 1 C: ""Buyers must be MSMEs" · "with or without recourse" → how many right?" · H: 8 s
 
@@ -102,7 +102,7 @@ N022 · The company behind it needs a net worth of twenty-five crore rupees.
 
 > 1 C: "Minimum NET WORTH: Rs 25 CRORE"
 
-N023 · And because big government companies often pay late, all those of the Centre must join it, by an order of June twenty twenty-six.
+N023 · And because big government companies often pay late, all Central Public Sector Enterprises must join it, by an order of June twenty twenty-six.
 
 > 1 C: "Central public sector enterprises: must join (30 June 2026)"
 
@@ -232,7 +232,7 @@ N053 · And one last thought, for our own books. You know that for a bad loan we
 
 > 1 C: "DOUBTFUL, 1 to 3 years: 40 % of the secured part · 100 % of the unsecured part"
 
-N054 · But what the trust will pay us, we need not put aside. We take that away first.
+N054 · But we do not need to provide for the part the trust will pay us, we deduct that first.
 
 > 1 C: "First take off the GUARANTEED part, then provide"
 
@@ -326,7 +326,7 @@ N075 · Without.
 
 ## From memory
 
-N076 · The lorry has left the gate, so three things. One. What does without recourse mean?
+N076 · The lorry has left the gate, so let us quickly check three things from memory. One. What does without recourse mean?
 
 > 1 C: "Memory 1: without recourse?" · H: 7 s
 
@@ -338,7 +338,7 @@ N078 · Ninety, eighty-five, seventy-five. And the last one. Do we calculate the
 
 > 1 C: "Memory 3: share of what?" · H: 5 s
 
-N079 · From the amount not paid.
+N079 · On the amount not paid, the amount in default.
 
 > 1 C: "Amount in default"
 
