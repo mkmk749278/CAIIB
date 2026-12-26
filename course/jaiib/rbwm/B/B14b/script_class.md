@@ -40,11 +40,11 @@ N007 · And many pay one. The electricity, the instalments of a loan. That was E
 
 > 1 C: "ECS DEBIT: MANY → ONE: bills · loan instalments"
 
-N008 · But each region had its own office. And since January twenty twenty it is closed.
+N008 · But each region had its own office. And since January twenty twenty it has been closed.
 
 > 1 C: "Regional centres · DISCONTINUED in January 2020"
 
-N009 · In old questions you still meet it. If a bank was late, it paid the repo rate plus two per cent.
+N009 · You still meet it in old questions. If a bank was late, it paid the repo rate plus two per cent.
 
 > 1 C: "Late credit: REPO RATE + 2 % (asked 4 times)"
 
@@ -58,7 +58,7 @@ N011 · Debit. Many pay one.
 
 ## The new way
 
-N012 · What took its place? The national automated clearing house, NACH. One office for the whole country, run by N-P-C-I.
+N012 · What took its place? The National Automated Clearing House, NACH. It is one office for the whole country, run by N-P-C-I.
 
 > 1 C: "NATIONAL AUTOMATED CLEARING HOUSE (NACH): run by NPCI, one national platform"
 
@@ -82,13 +82,13 @@ N017 · Yes.
 
 > 1 C: "Yes, all days"
 
-N018 · If something does not arrive, it must come back within one day after. Then it costs a hundred rupees a day.
+N018 · If a payment does not arrive, it must come back within one day after the transaction day. After that, it costs a hundred rupees a day.
 
 > 1 C: "Not credited → back within T + 1 · then Rs 100 a DAY"
 
 ## The permission
 
-N019 · Now the other direction. May a finance company simply take the instalment out of my account?
+N019 · Now the other direction. Can a finance company simply take the instalment out of my account?
 
 > 1 C: "May a company simply take money?"
 
@@ -96,31 +96,31 @@ N020 · No. You must have allowed it, once, in writing or in the app. This permi
 
 > 1 C: "MANDATE: the customer's permission for debits"
 
-N021 · It travels a small round. The bank of the collector sends it off, the sponsor bank.
+N021 · The mandate goes a small round. The bank of the company that collects sends it off. That one is called the sponsor bank.
 
 > 1 C: "1. SPONSOR bank (of the company) sends it"
 
-N022 · N-P-C-I gives it a number. The unique mandate reference number.
+N022 · N-P-C-I gives it a number, the unique mandate reference number.
 
 > 1 C: "2. NPCI: UNIQUE MANDATE REFERENCE NUMBER (UMRN)"
 
-N023 · And your bank looks at it, and says yes or no.
+N023 · And the customer's bank looks at it, and says yes or no.
 
 > 1 C: "3. DESTINATION bank (of the customer) accepts or rejects"
 
-N024 · Only then may money flow.
+N024 · Only then can money be taken from the account.
 
 > 1 C: "Then the debits begin"
 
-N025 · And if on the day there is not enough in the account, you know it already, it is an offence, as with a cheque.
+N025 · And what if there is not enough in the account on that day? It is an offence, as with a bounced cheque.
 
 > 1 C: "No funds → PSS Act, section 25"
 
-N026 · For which of the two banks is the word sponsor bank, for that of the finance company, or for that of the customer?
+N026 · Which of the two is called the sponsor bank, the finance company's bank, or the customer's bank?
 
 > 1 C: "Sponsor bank = whose bank?" · H: 6 s
 
-N027 · For that of the finance company, which collects.
+N027 · The finance company's bank, because it collects.
 
 > 1 C: "The collecting company's bank"
 
@@ -130,11 +130,11 @@ N028 · Honnamma in the village gets money from the government for her gas. The 
 
 > 1 C: "Government knows only the AADHAAR number"
 
-N029 · Even so it arrives. In NACH there is a bridge for it. The Aadhaar payment bridge.
+N029 · The money still arrives. NACH has a bridge for it, the Aadhaar payment bridge.
 
 > 1 C: "AADHAAR PAYMENT BRIDGE SYSTEM (APBS), a part of NACH"
 
-N030 · It finds the bank which belongs to the number. So this is how the direct benefit transfer works.
+N030 · It finds the bank account that is linked to the number. This is how the direct benefit transfer works.
 
 > 1 C: "Aadhaar number → bank account · for DIRECT BENEFIT TRANSFER (DBT)"
 
@@ -148,7 +148,7 @@ N032 · Her Aadhaar number.
 
 ## A finger on the glass
 
-N033 · And how does she get to her money? The nearest branch is nineteen kilometres away.
+N033 · And how does she get her money? The nearest branch is nineteen kilometres away.
 
 > 1 C: "Nearest branch: 19 km"
 
@@ -164,7 +164,7 @@ N036 · This is the Aadhaar enabled payment system, AePS. Made by N-P-C-I, and l
 
 > 1 C: "AADHAAR ENABLED PAYMENT SYSTEM (AePS): BANK-LED model, developed by NPCI"
 
-N037 · What can she do there? Draw cash, put cash in, see her balance, get a small statement, and send money.
+N037 · What can she do there? She can draw cash, put cash in, see her balance, get a mini statement, and send money.
 
 > 1 C: "Cash OUT · cash IN · BALANCE · mini STATEMENT · TRANSFER · Aadhaar Pay in shops"
 
@@ -172,7 +172,7 @@ N038 · Her account must be linked with her Aadhaar. And her account does not ha
 
 > 1 C: "Account LINKED with Aadhaar · INTEROPERABLE: any bank"
 
-N039 · RBI looks closely at people like Lakshman. If he does nothing for three months, his papers are checked anew.
+N039 · RBI watches agents like Lakshman closely. If he is inactive for three months, his K-Y-C papers must be checked again.
 
 > 1 C: "Agents (touchpoint operators): checked · idle for 3 MONTHS → fresh KYC"
 
@@ -218,21 +218,21 @@ N049 · Below it are the operating units, banks and others, who bring in the cus
 
 > 1 C: "OPERATING UNITS (BBPOUs): banks and non-banks"
 
-N050 · They no longer need a separate permission from RBI. But if one is not a bank, it must keep the money in an account of its own, only for this.
+N050 · They no longer need a separate permission from RBI. But one that is not a bank must keep the customers' money in a separate account, only for this.
 
 > 1 C: "Banks, payment aggregators: no separate RBI authorisation · non-banks: ESCROW account"
 
-N051 · He has paid the electricity through a bank, and the electricity company is with quite another one. Who makes sure that the money gets there?
+N051 · He has paid the electricity bill through one bank, and the electricity company has its account with another. Who makes sure that the money gets there?
 
 > 1 C: "Two different units: who guarantees settlement?" · H: 7 s
 
-N052 · The central unit, the daughter of N-P-C-I.
+N052 · The central unit, N-P-C-I Bharat Bill Pay.
 
 > 1 C: "NBBL"
 
 ## Which one for what?
 
-N053 · Four long names. They become easy if you ask who pays whom.
+N053 · Three long names to keep apart. They become easy if you ask who pays whom.
 
 > 1 C: "Who pays whom?"
 
@@ -240,7 +240,7 @@ N054 · One pays many, or many pay one, again and again. NACH.
 
 > 1 C: "Repeated, in bulk → NACH"
 
-N055 · Somebody with a finger instead of a card. AePS.
+N055 · Somebody draws cash with a finger instead of a card. AePS.
 
 > 1 C: "Finger, village → AePS"
 

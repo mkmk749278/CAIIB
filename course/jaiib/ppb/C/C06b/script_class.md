@@ -1,6 +1,6 @@
 # C06b · "The Harmonium Player's Voucher" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C06 (NACH, EDI, USSD, e-RUPI, DigiLocker, MANI)
+- Status: **c1.6 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C4.8, C5.3, C9.1 (NACH, mobile payments, e-RUPI, citizen apps).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nanjundappa (harmonium player, blind). Case: Mahi Commercial Bank, Kushalgarh: Kamini, Jivan, Iliyas.
@@ -78,7 +78,7 @@ N016 · That was the first need. The second one is Nanjundappa's own, a bank on 
 
 > 1 C: "Simple phone, no internet"
 
-N017 · He types star, nine, nine, hash. A menu comes, on every phone, without internet. The service behind it is called Unstructured Supplementary Service Data, U-S-S-D.
+N017 · He dials star, nine, nine, hash, and a menu opens. It works on every phone, without internet. The service behind it is called Unstructured Supplementary Service Data, U-S-S-D.
 
 > 1 C: "*99# : banking on simple phones (USSD), by NPCI"
 
@@ -164,7 +164,7 @@ N037 · Yes.
 
 > 1 C: "Yes, by SMS"
 
-N038 · He would like to pay for the repair of his harmonium with it. Can he?
+N038 · Nanjundappa wants to pay for the repair of his harmonium with this voucher. Can he?
 
 > 1 C: "Hearing-test voucher for a harmonium repair → ?" · H: 5 s
 
@@ -186,7 +186,7 @@ N042 · Three kinds of people are involved in DigiLocker. The citizen whose docu
 
 > 1 C: "1. RESIDENT: owns the documents"
 
-N043 · The office that puts the paper into it is the issuer.
+N043 · The office that puts the document into DigiLocker is called the issuer.
 
 > 1 C: "2. ISSUER: puts the genuine document in"
 
@@ -206,7 +206,7 @@ N047 · The requestor.
 
 > 1 C: "Requestor"
 
-N048 · And if he must sign something? For that there is e-Sign, a signature on the internet. You can use it for taxes, for a passport, or for a new phone connection.
+N048 · And what if he needs to sign something? For that there is e-Sign, an electronic signature done online. You can use it for taxes, for a passport, or for a new phone connection.
 
 > 1 C: "e-SIGN: online electronic signature · tax, passport, telecom, banks, DigiLocker"
 
