@@ -1,6 +1,6 @@
 # A19 · "The Blue Sign Across the Road: State Bank of India" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 8.5/9/9/9; r2 Gemini 1 9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r1: 8.5 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9 · Gemini 3 r4: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: A5.1 — State Bank of India.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Tarun, Seethamma); see `story_A.md`. Case: Netrani Commercial Bank, Shirali (Kaumudi, Achyuta).
@@ -62,10 +62,10 @@ N014 · Now suppose that somebody rich buys fifteen per cent. May he vote with f
 N015 · Who is the exception? The Central Government itself. And whoever has preference shares only votes when it is about preference shares. There too, ten per cent is the end.
 > 3 C: "PREFERENCE shareholders: vote only on their own rights · also max 10%"
 
-N016 · Tarun asks, what happens to my twenty shares if a truck hits me? You can write in one person, as with an account. A nominee. And his word counts more than a will.
+N016 · Tarun asks, what happens to my twenty shares if a truck hits me? You can write in one person, as with an account. A nominee. And that nomination overrides even a will.
 > 3 C: "Shareholder may NOMINATE one person · overrides other laws and a will"
 
-N017 · And if a shareholder doesn't collect his dividend? After seven years it goes to the Investor Education and Protection Fund, the IEPF. Since the change of twenty twenty-five, this is also so for the shares themselves, and for the interest and the money from bonds.
+N017 · And if a shareholder doesn't collect his dividend? After seven years it goes to the Investor Education and Protection Fund, the IEPF. Since the twenty twenty-five amendment, the same seven-year rule applies to the underlying shares, unpaid interest, and bond redemption money too.
 > 3 C: "Unclaimed 7 YEARS → IEPF (Investor Education and Protection Fund): DIVIDEND · since 2025 also SHARES, bond INTEREST and REDEMPTION money"
 
 N018 · A foreign fund holds twelve per cent of the State Bank. The Government holds more than half. With how much may each of them vote?
@@ -80,13 +80,13 @@ N019 · The fund with ten. The Government with everything that it has.
 N020 · On our table there are nine chairs. Theirs is called the Central Board. There's one chair for the chairman, and next to it up to four managing directors. The Central Government chooses them, after asking the RBI.
 > 4 C: "CENTRAL BOARD: CHAIRMAN + up to 4 MANAGING DIRECTORS, appointed by Central Government in consultation with RBI"
 
-N021 · An old book also has a vice-chairman. He has been gone since twenty ten.
+N021 · Old books also have a vice-chairman. That post has been gone since twenty ten.
 > 4 C: "✗ Vice-Chairman (removed 2010) ✗ 'only two MDs'"
 
 N022 · For how long? Up to five years at a time, and it can be renewed. If they want to part earlier, three months' notice, from either side. Or three months' salary.
 > 4 C: "Term: up to 5 YEARS, re-appointment possible · 3 MONTHS' notice or salary"
 
-N023 · The shareholders may send some people too. How many depends on how much of the bank isn't in Government hands. Up to ten per cent, two. Up to twenty-five, three. Above that, four.
+N023 · The shareholders may send some people too. How many directors they can elect depends on how much of the bank is held by public shareholders. Up to ten per cent, two. Up to twenty-five, three. Above that, four.
 > 4 C: "ELECTED directors: outside holding up to 10% → 2 · 10 to 25% → 3 · above 25% → 4"
 
 N024 · Such a person must own shares of at least five thousand rupees, counted by the ten rupees printed on them, the nominal value, not by the price on the market.
@@ -110,7 +110,7 @@ N029 · Four. By the Central Government, after consulting the RBI.
 
 ## What it may do
 
-N030 · Business is business. It takes deposits and gives loans as we do. And with property it is as strict as with us. It may only own buildings to work in, or for its staff to live in. If a floor is empty, it can be rented out.
+N030 · Now, what business can the State Bank do? Like any bank, it takes deposits and gives loans as we do. And with property it is as strict as with us. It may only own buildings to work in, or for its staff to live in. If a floor is empty, it can be rented out.
 > 5 C: "Business: as in ss. 5(b), 6(1) BR Act · PROPERTY: only for offices and staff homes, spare space may be LET"
 
 N031 · It can take over other banks too. It may talk about that with another bank, if the Central Government allows it. And if the Government orders it, then it must.
@@ -140,7 +140,7 @@ N037 · To whom do the auditors write their report? Not to the shareholders. To 
 N038 · And who decides on the dividend? With us, it's the shareholders in the meeting. There it is the Central Board.
 > 6 C: "DIVIDEND decided by the CENTRAL BOARD (✗ shareholders' meeting)"
 
-N039 · But since twenty ten the shareholders may do more than talk about the accounts. They adopt them. And the meeting must be held within six weeks, after the papers went out.
+N039 · But since twenty ten the shareholders may do more than talk about the accounts. They adopt them. And that annual general meeting must be held within six weeks after the accounts are sent to the Government.
 > 6 C: "AGM: within 6 WEEKS of sending the accounts · shareholders discuss AND ADOPT"
 
 N040 · And whoever works there signs a declaration of fidelity and secrecy on the first day, to keep silent about the customers. The form for it is in the Second Schedule.

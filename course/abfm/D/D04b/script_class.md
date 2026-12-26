@@ -1,6 +1,6 @@
-# D04b · "What a Cocoon Is Worth" · CLASS EDITION (r1, with cue sheet)
+# D04b · "What a Cocoon Is Worth" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8 / 8.5 / 9 / 8.5 · Gemini 5 r4: 8 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D1.8, D1.9, D1.10 — Valuation of convertible debentures; motives for issuing warrants and convertibles; foreign currency convertible bonds.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); a letter from Rotterdam; see `story_D.md` and `D_status.md`.
@@ -60,7 +60,7 @@ N013 · Twelve hundred. So the floor is always the higher one of the two.
 N014 · In the market it costs a little more than the floor, because there's still hope in it. And one warning. If Thulir itself is in trouble, the bond isn't worth nine hundred any more. The floor goes down along with the firm.
 > 3 C: "market price = FLOOR + time value · floor falls if the FIRM weakens"
 
-N015 · Somebody asks, how much more did I pay than for the plain bond? A thousand against nine hundred. This is called the investment premium. Divide by the bond.
+N015 · Somebody asks, how much more did I pay than for the plain bond? A thousand against nine hundred. This is called the investment premium. Divide that hundred-rupee difference by the bond value of nine hundred.
 > 3 C: "INVESTMENT PREMIUM = ( 1,000 − 900 ) ÷ 900 = ?%" · H: 9 s
 
 N016 · Eleven per cent, roughly. The conversion premium of last time was measured against the shares. This one, against the bond.
@@ -87,7 +87,7 @@ N021 · Let's do it once. A hundred rupees of interest a year, for two years, at
 N022 · Ninety point nine one and eighty-two point six four. A hundred seventy-three rupees fifty-five. And after two years you get ten shares, which should then be worth one hundred forty-four each. Owners want twenty per cent. What are they worth today?
 > 4 C: "173.55 · 10 × 144 = 1,440 · ÷ 1.20 ÷ 1.20 = ?" · H: 18 s
 
-N023 · One thousand. And both together?
+N023 · One thousand—ten shares at one hundred forty-four make fourteen hundred forty, divided by one point four four. And both together?
 > 4 C: "173.55 + 1,000 = ?" · H: 6 s
 
 N024 · One thousand one hundred seventy-three rupees fifty-five.
@@ -147,7 +147,7 @@ N039 · On Thursday there's a letter from Rotterdam. A fund there buys the same 
 N040 · A foreign currency convertible bond. F-C-C-B. As long as it's a bond, our law treats it as what, a foreign loan or a foreign share?
 > 6 C: "FCCB, before conversion: foreign LOAN / foreign SHARE?" · H: 5 s
 
-N041 · A foreign loan. So the rules for external commercial borrowing count, and they're new since February twenty twenty-six. A company may borrow abroad up to a billion dollars, or up to three times its net worth with all its debts, whichever is higher.
+N041 · A foreign loan. So the rules for external commercial borrowing count, and they're new since February twenty twenty-six. A company's total foreign borrowing can go up to a billion dollars, or up to three times its net worth including all its debts, whichever is higher.
 > 6 C: "ECB rules, FEBRUARY 2026: up to USD 1 BILLION or total borrowing 300% of NET WORTH, whichever is HIGHER ( old: USD 750 million )"
 
 N042 · The great temptation is the interest. In dollars you'll often pay one per cent, or nothing. But what must a company think of that earns only rupees?
@@ -171,13 +171,13 @@ N047 · One hundred seventy. And careful, for this you always take the rate that
 N048 · Some of these bonds pay no interest at all. A thousand dollars today, and after five years twelve hundred and eighty come back. Does the buyer still earn a return on this?
 > 6 C: "ZERO COUPON · USD 1,000 → 1,280 after 5 years → yield zero?" · H: 5 s
 
-N049 · Yes, he does. About five per cent a year. It's hidden in the end.
+N049 · Yes, he does. About five per cent a year. The return is built into the higher amount paid back at the end.
 > 6 C: "✗ yield is in the REDEMPTION PREMIUM, about 5% a year"
 
 N050 · And the price at which it turns has a floor from SEBI, and in some industries foreigners may only own a part. Those limits count here as well.
 > 6 C: "conversion price ≥ SEBI FLOOR · SECTORAL CAPS for foreign holding apply"
 
-N051 · One small new thing is on the last page of the letter. Large foreign funds that are trusted, pension funds for example, have had one single door into India since June twenty twenty-six. They register for ten years at once, and not every three. SEBI calls it SWAGAT-FI.
+N051 · One quick regulatory update for foreign funds like this Rotterdam investor sits on the last page of the letter. Large foreign funds that are trusted, pension funds for example, have had one single door into India since June twenty twenty-six. They register for ten years at once, and not every three. SEBI calls it SWAGAT-FI.
 > 6 C: "SWAGAT-FI, SEBI, from 1 JUNE 2026: single window for TRUSTED FOREIGN INVESTORS · registration 10 YEARS ( old: 3 )"
 
 
@@ -199,7 +199,7 @@ N056 · Eight hundred eighty.
 > 7 C: "₹880"
 
 N057 · Question three. The paper trades at nine hundred ninety. What's the investment premium?
-> 7 C: "3. ( 990 − 880 ) ÷ 880 = ?%" · H: 9 s
+> 7 C: "3. ( 990 − 880 ) ÷ 880 = ?%" · H: 14 s
 
 N058 · Twelve and a half per cent.
 > 7 B: "12.5%"

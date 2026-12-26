@@ -99,3 +99,7 @@
 | D03 | I don't want any shares today, says the voice on the telephone.… | A loan, it says there, that wakes up one day and is a share. | Udumalai Windmill Parts Limited (Kalpana, Yasin) |
 | D13 | How does the camera learn? Charulata is long gone, and the question's… | Now it gets difficult, she says. | Gadag Grain Vision (Pranesh, Shaila) |
 | D13b | Yazhini has unscrewed the back. Everybody bends over it. There's a small… | And next week it's going to walk. | Haveri Spice Eye, network 3–6–2 = 38 |
+| D04b | The drawing of the convertible bond hangs on the wall now, beside… | I've never known what to answer. | Kangeyam Oil Engines Limited (Senthamarai, Joseph) |
+| D19 | The buyer from Kochi asked how much coal the dryers save, and… | she asks. | Rajkot Vayu Grids (Devika, Harshad) |
+| D20b | On Tuesday, Yazhini's aunt sat at the counter with two lakh in… | Three hundred thousand megawatts, she says. | Kolhapur Dairy Union (Vaishali, Ajit) |
+| D18 | Eleven people have looked at the page. Nine left after four seconds.… | Can you get cheaper money for that? | Satpura Drip (Harsh, Aparna) |

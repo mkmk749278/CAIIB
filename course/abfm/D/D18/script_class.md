@@ -1,6 +1,6 @@
-# D18 · "Eleven Visitors, Nine Gone" · CLASS EDITION (r1, with cue sheet)
+# D18 · "Eleven Visitors, Nine Gone" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8.5 / 8.5 / 9 / 9 · Gemini 5 r4: 8.5 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D5.5, D5.6, D5.7 — web and mobile analytics; how they differ; what business analytics brings.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Kabir (he); Yazhini (she); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -18,7 +18,7 @@ N001 · Eleven people have looked at the page. Nine left after four seconds. Kab
 N002 · Yazhini opens the page on her phone. It takes seven seconds until the picture's there. And after four they'd gone.
 > 1 S: a phone with a half-loaded picture of a dryer
 
-N003 · So nobody was bored. They never saw anything. For that you don't have to ask anybody, the page tells you itself. Today, how you count on a website, how in an app, and what all this counting is good for. In the last part there are two mean questions, and they came four times.
+N003 · So nobody was bored. They never saw anything. You do not have to ask any visitor why they left—the website's own data tells you. Today, how you count on a website, how in an app, and what all this counting is good for. In the last part there are two mean questions, and they came four times.
 > 1 C: "WEB analytics · MOBILE APP analytics · what ANALYTICS brings, and what it can't"
 
 
@@ -49,7 +49,7 @@ N011 · Two percent. That's the conversion rate.
 > 2 B: "CONVERSION RATE = 2%"
 
 N012 · And what did each of the eighty cost him?
-> 2 B: "1,20,000 ÷ 80 = ?" · H: 8 s
+> 2 B: "1,20,000 ÷ 80 = ?" · H: 11 s
 
 N013 · One thousand five hundred. Cost per acquisition. And if you divide by the four thousand?
 > 2 B: "COST PER ACQUISITION ( CPA ) = ₹1,500 · ÷ 4,000 = ?" · H: 6 s
@@ -85,7 +85,7 @@ N022 · Thirty-five percent. On an ordinary day a third are there.
 > 3 B: "35%"
 
 N023 · And do they stay? On the first of March, four hundred farmers installed it. On day thirty, a hundred twelve of these are still there. Altogether six hundred people are using the app on this day. That share of users who stayed is called the retention rate—so how high is day-thirty retention here?
-> 3 B: "1 March: 400 installed · day 30: 112 of THEM active ( all users that day: 600 ) → ?" · H: 10 s
+> 3 B: "1 March: 400 installed · day 30: 112 of THEM active ( all users that day: 600 ) → ?" · H: 13 s
 
 N024 · A hundred twelve out of four hundred, twenty-eight percent. The six hundred is the trap. You follow only the group that began together.
 > 3 B: "DAY-30 RETENTION = 112 ÷ 400 = 28% · not 600"
@@ -96,13 +96,13 @@ N025 · And the share of those who leave? That's called churn. Out of these four
 N026 · Seventy-two percent. What stays and what leaves, that's always a hundred together.
 > 3 B: "72% · 28% + 72% = 100%"
 
-N027 · Next he sees where they get lost. In the bank's app, a hundred people start opening an account. Ninety type in their name. Seventy upload their documents. And at the video K-Y-C, only thirty are left. Where do you fix the drop-off?
+N027 · Next, analytics shows you where users drop off along a process. In the bank's app, a hundred people start opening an account. Ninety type in their name. Seventy upload their documents. And at the video K-Y-C, only thirty are left. Where do you fix the drop-off?
 > 3 C: "FUNNEL: 100 → 90 → 70 → 30 at VIDEO KYC → repair where?" · H: 6 s
 
 N028 · At the video. That picture's called a funnel, wide at the top and narrow at the bottom.
 > 3 C: "biggest loss: 70 → 30"
 
-N029 · Who brought the customer? He saw a poster, then a film, then he searched and clicked. If you give all the praise to the last click, that's unfair to the poster. What's fairer?
+N029 · Another question analytics answers is: which ad or channel actually brought the customer? He saw a poster, then a film, then he searched and clicked. If you give all the praise to the last click, that's unfair to the poster. What's fairer?
 > 3 C: "LAST-CLICK praises only the end · fairer = ?" · H: 5 s
 
 N030 · Dividing the praise. It's called multi-touch attribution.
@@ -138,7 +138,7 @@ N038 · Web. It's not the telephone that counts, it's the browser.
 N039 · And both have to ask first. Under the data protection act of twenty twenty-three, they need your consent, and may use it only for that one purpose.
 > 4 C: "both need CONSENT, one PURPOSE · DPDP ACT 2023 · Apple also asks before tracking"
 
-N040 · At the end you join the two, so that nobody's counted twice. One customer, one number, one road, from the search to the app.
+N040 · At the end you join the two, so that nobody's counted twice. One customer, one single profile, tracked from the first search right into the app.
 > 4 C: "joined view: one CUSTOMER ID · no double counting ( omnichannel )"
 
 
@@ -156,7 +156,7 @@ N043 · And that saved nearly nine lakh. In a bank it'd be the cash in the machi
 N044 · In the bank, Swathi says, the careful tailor now pays less interest than the careless one. Each by his own risk.
 > 5 C: "3 PRICE by risk"
 
-N045 · We ring up a farmer before he leaves us. And the bank sees the odd payment at three in the morning. And everybody looks at the same number, not everybody at his own.
+N045 · We ring up a farmer before he leaves us. And the bank sees the odd payment at three in the morning. Everyone in the team looks at the same numbers, instead of each person bringing their own.
 > 5 C: "4 keep CUSTOMERS · 5 early sign of RISK and FRAUD · 6 ONE truth for the whole firm"
 
 N046 · Then you see trouble early, and you're ready for things that you didn't expect. That was asked, too.

@@ -1,6 +1,6 @@
 # C19 · "Four Trees" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/8/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 8 / 9 / 9 · Gemini 3 r3: 8.5 / 9 / 9 / 9 · Gemini 5 r4: 8 / 8.5 / 9 / 9; their points mended
 - Syllabus: C16.3 — the four pillars: IBBI, insolvency professionals and agencies, information utilities, adjudicating authorities; appeals.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice and cannot pay; Shivappa is an operational creditor; see `story_C.md` and `C_status.md`.
@@ -45,7 +45,7 @@ N008 · No. By September the Board must be back. And its accounts are checked by
 N009 · Under the second tree sit people with files. If a firm's in insolvency, somebody has to run it in the meantime, somebody who doesn't belong to it. What are these people called?
 > 3 C: "2 The people who run the process = INSOLVENCY ?" · H: 5 s
 
-N010 · Insolvency professionals. And like the doctors with their association, they've got houses of their own that take them in and keep an eye on them. These are the agencies. Now, somebody's a member of such an agency. Can he start tomorrow?
+N010 · Insolvency professionals. And just like doctors have their own association, they have bodies that enrol them and keep an eye on them — called Insolvency Professional Agencies. Now, somebody's a member of such an agency. Can he start tomorrow?
 > 3 C: "Member of an INSOLVENCY PROFESSIONAL AGENCY → may work?" · H: 6 s
 
 N011 · Not yet. He needs two things. He's enrolled with the agency, and he's registered with whom?
@@ -69,7 +69,7 @@ N015 · The information utility. India has one of them, called NeSL. Does it dec
 N016 · No. It keeps, checks and hands over. Deciding is what the fourth one does. You can guess who it needs its permission from. From whom?
 > 4 C: "✗ stores, authenticates, provides · registered by ?" · H: 4 s
 
-N017 · The Board. If a new one applies, the Board has to confirm within seven days that it's got the application. Now don't throw it together with the other numbers here. The seven are for confirming, and the six months?
+N017 · The Board. If a new information utility applies for registration, the Board has to confirm within seven days that it has received the application. Now don't throw it together with the other numbers here. The seven are for confirming, and the six months?
 > 4 C: "IBBI · application acknowledged within 7 DAYS · and 6 MONTHS = ?" · H: 6 s
 
 N018 · For taking over the Board.
@@ -81,7 +81,7 @@ N018 · For taking over the Board.
 N019 · The fourth tree's the one with the judges. You drew it last time, the two houses together. What's their common name?
 > 5 C: "4 NCLT and DRT = ? AUTHORITY" · H: 5 s
 
-N020 · The Adjudicating Authority. In the company law tribunal there's more than one chair, not like in room four. It's got a President. And two kinds of members. The judicial members come from the courts. And the other kind, what do they know?
+N020 · The Adjudicating Authority. In the National Company Law Tribunal, there is more than one chair, unlike the single presiding officer in the Debts Recovery Tribunal. It's got a President. And two kinds of members. The judicial members come from the courts. And the other kind, what do they know?
 > 5 C: "ADJUDICATING AUTHORITY · NCLT: PRESIDENT + JUDICIAL + ? MEMBERS" · H: 5 s
 
 N021 · The subject. Technical members, for example accountants with fifteen years of experience. And the President must've been a judge of the High Court, for five years.
@@ -126,7 +126,7 @@ N032 · To the company law appellate tribunal.
 
 ## Up the stairs
 
-N033 · Now the stairs. You drew them last time. From the company law tribunal to the appellate tribunal, thirty days, and fifteen more, if there's a good reason. Can they still take somebody on the fifty-second day?
+N033 · Now let us climb the appeal steps you drew last time. From the company law tribunal to the appellate tribunal, thirty days, and fifteen more, if there's a good reason. Can they still take somebody on the fifty-second day?
 > 7 C: "NCLT → NCLAT: 30 + 15 = 45 · day 52 → ?" · H: 6 s
 
 N035 · No. After forty-five it's over, whatever the reason was.
@@ -192,7 +192,7 @@ N052 · From the information utility.
 N053 · Six leaves lie on the path. Pick them up.
 > 9 S: six leaves on a path
 
-N054 · One. Which of these is no pillar, the information utility, the committee of creditors, or the Board?
+N054 · One. Which of these is not a pillar — the information utility, the committee of creditors, or the Board?
 > 9 C: "Q1. Not a pillar: UTILITY / COMMITTEE OF CREDITORS / IBBI?" · H: 5 s
 
 N055 · The committee of creditors.

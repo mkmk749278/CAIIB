@@ -1,6 +1,6 @@
-# D35 · "White on Black" · CLASS EDITION (r1, with cue sheet)
+# D35 · "White on Black" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 9 / 9.5 / 9 · Gemini 5 r3: 8 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D27.5, D27.6 — IT Act: compensation, adjudicating officer, appellate tribunal, intermediaries, data protection.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Raghu (he), Tengina Foods; Nagaveni (she); Kavya (she); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -39,7 +39,7 @@ N007 · Up to one crore, it said in old books. And today?
 N008 · There's no limit in it any more.
 > 2 C: "✗ no upper LIMIT"
 
-N009 · And now the other side. The customers ask Raghu, how could anybody get at our data so easily? He'd written the password on a sheet beside the computer.
+N009 · And now the other side. The customers ask Raghu, how could anybody get at our data so easily? He had written the password on a sheet beside the computer—so is he liable to his customers too?
 > 2 C: "company CARELESS with SENSITIVE personal data → ?" · H: 4 s
 
 N010 · Then he has to pay damages to them, too.
@@ -69,13 +69,13 @@ N016 · Then he is.
 
 ## If there's no number
 
-N017 · For many breaches the Act has a number of its own. Somebody has to hand in a paper to the Controller, and doesn't do it. That costs up to fifteen lakh.
+N017 · For specific breaches, the Act sets fixed penalty amounts. Suppose someone fails to file a required report or return with the Controller. That costs up to fifteen lakh.
 > 4 C: "must give a PAPER or report, doesn't → up to ₹15 LAKH"
 
 N018 · If it's only late, up to fifty thousand for each day. And if he doesn't keep the books he has to keep, up to a lakh for each day.
 > 4 C: "LATE → up to ₹50,000 a DAY · no BOOKS → up to ₹1 LAKH a DAY"
 
-N019 · And if no specific penalty is written for a breach, there is a residuary clause for everything else. A penalty of up to?
+N019 · And if no specific penalty is written for a breach, there is a residuary clause for everything else. Is that a penalty of up to a lakh, or up to a crore?
 > 4 C: "no special penalty written ( section 45 ) → up to ₹ ? + compensation" · H: 4 s
 
 N020 · One lakh. And damages on top, up to ten lakh.
@@ -84,7 +84,7 @@ N020 · One lakh. And damages on top, up to ten lakh.
 N021 · Old books say twenty-five thousand here. That was changed in November twenty twenty-three.
 > 4 C: "✗ old ₹25,000 · changed 30 NOVEMBER 2023"
 
-N022 · And if somebody doesn't pay the penalty?
+N022 · And if somebody doesn't pay the penalty? Does the officer write it off, or is it collected like unpaid land tax?
 > 4 C: "PENALTY not paid → recovered like ?" · H: 4 s
 
 N023 · It is recovered as arrears of land revenue.
@@ -129,7 +129,7 @@ N036 · Then there's no appeal.
 N037 · It should be finished in six months. And if he doesn't like that either, he goes on. To whom, and in how many days? To the High Court, in sixty.
 > 6 C: "HIGH COURT · 60 DAYS ( section 62 )"
 
-N039 · And with a good reason it may give him some more. How many at the most?
+N039 · And if he has a good reason, the High Court may allow extra days. At the most sixty more, or ninety?
 > 6 C: "+ at most ? days more" · H: 4 s
 
 N040 · Sixty more.
@@ -156,7 +156,7 @@ N046 · And may an ordinary civil court interfere?
 N047 · No.
 > 6 C: "✗ barred ( section 61 )"
 
-N048 · One last exam fact on this Act: it is based on a model law from which United Nations body?
+N048 · One last exam fact on this Act: it is based on a model law from which United Nations body, UNESCO or UNCITRAL?
 > 6 C: "based on the UN model law on ELECTRONIC COMMERCE = ?" · H: 4 s
 
 N049 · UNCITRAL.
@@ -231,7 +231,7 @@ N069 · Five. Which body was merged into TDSAT?
 N070 · The Cyber Appellate Tribunal.
 > 8 C: "CYBER APPELLATE TRIBUNAL"
 
-N071 · Six. A site that only carries. Which section protects it?
+N071 · Six. An intermediary platform that only carries content. Which section protects it?
 > 8 C: "Q6. = ?" · H: 4 s
 
 N072 · Seventy-nine.

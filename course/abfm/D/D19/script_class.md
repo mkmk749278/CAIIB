@@ -1,6 +1,6 @@
-# D19 · "Four Numbers for a Clean Conscience" · CLASS EDITION (r1, with cue sheet)
+# D19 · "Four Numbers for a Clean Conscience" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8 / 8.5 / 9 / 8.5 · Gemini 5 r4: 8.5 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D6.1 — ISO standards for sustainable and green finance.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -79,7 +79,7 @@ N019 · It's made for those who give money. And it looks at three things. Does i
 > 4 C: "14097: for LENDERS and INVESTORS · 1 fits the goals? · 2 real effect? · 3 climate RISK to the money · reports to shareholders, supervisors, public"
 
 N020 · So now you've got the four. I give you the matter, you give me the number. Sustainable finance. The price of damage in rupees. Climate and finance. Costs and benefits.
-> 4 C: "sustainable finance = ? · price in money = ? · climate and finance = ? · costs and benefits = ?" · H: 12 s
+> 4 C: "sustainable finance = ? · price in money = ? · climate and finance = ? · costs and benefits = ?" · H: 17 s
 
 N021 · Thirty-two, two ten. Fourteen thousand eight. Fourteen thousand ninety-seven. Fourteen thousand seven.
 > 4 C: "32210 · 14008 · 14097 · 14007"
@@ -93,7 +93,7 @@ N023 · All three.
 
 ## A loan with a leaf
 
-N024 · Now Yazhini wants money. Not any loan, a green one. Who makes sure that she doesn't buy a car with it? For that there's a standard with four parts, fourteen thousand thirty. It covers debts with a leaf on them.
+N024 · Now Yazhini wants money. Not any loan, a green one. Who makes sure that she doesn't buy a car with it? For that there's a standard with four parts, fourteen thousand thirty. It covers green debt instruments.
 > 5 C: "ISO 14030 = GREEN DEBT, in 4 parts"
 
 N025 · Part one is for bonds. Part two is for loans. In the first, many people lend to you through a paper. In the second, a bank does it. Which one's for Yazhini?
@@ -117,7 +117,7 @@ N030 · Four parts, then. One for bonds, two for loans, and two more. Without lo
 N031 · Three, and the inspector's four.
 > 5 C: "3 TAXONOMY · 4 VERIFICATION"
 
-N032 · And the way is always the same. You choose the project by the list. You keep the money apart. You report what's come of it. And then somebody checks.
+N032 · And the process for a green bond or loan is always the same. You choose the project by the list. You keep the money apart. You report what's come of it. And then somebody checks.
 > 5 C: "CHOOSE by the list → keep the money APART → REPORT → CHECK"
 
 
@@ -135,7 +135,7 @@ N035 · So is the roof with the dirty river green, by this rule?
 N036 · No. You may not help the sky and poison the river.
 > 6 C: "✗ harms elsewhere"
 
-N037 · And there's fourteen thousand eighty. It's about how you build methods for climate action. Remember only this: eighty is for methods, ninety-seven is for the banker's money.
+N037 · And there's fourteen thousand eighty. That one gives a framework for designing methods to measure climate action. Remember only this: eighty is for methods, ninety-seven is for the banker's money.
 > 6 C: "ISO 14080 ( 2018 ): methods for CLIMATE ACTION · 14097: the banker's money"
 
 N038 · One project's checked for harm. A bank's whole loan book is checked for the climate. Which number for each?
@@ -180,7 +180,7 @@ N048 · A last little thing, for those who like to be exact. In Geneva, ISO has 
 N049 · Which one wrote thirty-two, two ten?
 > 8 C: "32210 written by TC 322 or TC 207?" · H: 4 s
 
-N050 · Three twenty-two. The loans with a leaf and the climate one come from the environment people.
+N050 · Three twenty-two. The green-debt and climate standards in the fourteen-thousand series come from Technical Committee two zero seven.
 > 8 C: "322 → 32210 · 207 → 14030, 14097 · together → 14100"
 
 
@@ -261,7 +261,7 @@ N073 · Twenty twenty-two.
 
 ## The answer to Kochi
 
-N074 · Yazhini writes to the buyer again, and this time she's got something. Before she presses the button, give me the four great numbers, and the four parts.
+N074 · Yazhini writes to the buyer again, and this time she has real standards to quote. Before she presses the button, give me the four great numbers, and the four parts.
 > 11 C: "4 NUMBERS → 4 matters · 14030: 4 PARTS" · H: 22 s
 
 N075 · Thirty-two, two ten for the whole bank. Fourteen thousand seven for costs and benefits, fourteen thousand eight for the price in money. Fourteen thousand ninety-seven for the climate. And the parts are bond, loan, sorting list and inspector.

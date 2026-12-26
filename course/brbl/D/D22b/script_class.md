@@ -1,6 +1,6 @@
-# D22b · "But Soon It Will Be" · CLASS EDITION (r1, with cue sheet)
+# D22b · "But Soon It Will Be" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 8.5 / 9 / 9 · Gemini 5 r3: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D21.2 — misstatement in prospectus: criminal and civil liability, defences, fraud.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Tengina Foods; see `story_D.md` and `D_status.md`.
@@ -36,19 +36,19 @@ N005 · That's also misleading. What's left out can lie as well.
 N006 · The first road. Whoever authorised such a prospectus is punished for fraud. Keep two section numbers in mind. Section thirty-four sends you to fraud, and section four hundred forty-seven punishes it.
 > 3 C: "CRIMINAL ( section 34 ) → punished as FRAUD under section 447"
 
-N007 · How much? With a big fraud, from six months to how many years?
+N007 · How much? With a big fraud, it starts at six months. Does it go up to five years, or up to ten?
 > 3 C: "BIG fraud: 6 MONTHS to ? YEARS" · H: 4 s
 
 N008 · Ten. And the fine's at least as large as the fraud, and up to three times.
 > 3 C: "10 YEARS + fine 1 to 3 TIMES the amount"
 
-N009 · And if the public's harmed by it, what's the least?
+N009 · And if the public's harmed by it, what's the least, one year or three?
 > 3 C: "PUBLIC interest involved → at least ?" · H: 4 s
 
 N010 · Three years.
 > 3 C: "3 YEARS"
 
-N011 · What's a big one? From ten lakh, or from one per cent of the turnover, whichever is lower.
+N011 · And what counts as a big fraud? From ten lakh, or from one per cent of the turnover, whichever is lower.
 > 3 C: "BIG = from ₹10 LAKH or 1 % of TURNOVER, whichever is LOWER"
 
 N012 · A company has a turnover of six crore. From what amount does it count as a big fraud?
@@ -60,7 +60,7 @@ N013 · Six lakh. It's lower than ten.
 N014 · And a smaller fraud, without harm to the public? Up to five years in prison, or a fine up to fifty lakh, or both.
 > 3 C: "SMALLER, no public interest: up to 5 YEARS, or fine up to ₹50 LAKH, or both"
 
-N015 · Can he get out of the punishment? Yes, if the sentence didn't matter at all. Or if he had good reasons to believe it, and really believed it till the end.
+N015 · Can a person who authorised the prospectus escape this punishment? Yes, if the sentence didn't matter at all. Or if he had good reasons to believe it, and really believed it till the end.
 > 3 C: "DEFENCE: not MATERIAL · or had reasonable grounds and BELIEVED it true"
 
 N016 · Raghu knows it's false. Does this help him?
@@ -111,7 +111,7 @@ N028 · As a rule, no. The prospectus speaks to those who took shares from the c
 N029 · Unless it was meant to draw people on the exchange as well.
 > 5 C: "exception: meant to attract MARKET buyers too"
 
-N030 · And eight hundred small people, each with a small loss. Does each one have to sue for himself?
+N030 · Now suppose eight hundred small investors each suffer a small loss. Does each one have to sue for himself?
 > 5 C: "800 small investors → each sues ALONE?" · H: 4 s
 
 N031 · No. Together, as a group, by a class action.
@@ -135,7 +135,7 @@ N035 · And on the share-application side too, suppose somebody applies for shar
 N036 · That's fraud as well. And this warning has to be printed on every application form.
 > 6 C: "✓ FRAUD ( section 38 ) · warning printed on every FORM"
 
-N037 · The gain he made's taken away from him. Where does it go?
+N037 · Any wrongful gain he made is taken away from him. Does it go to the company, or into a fund for investors?
 > 6 C: "his GAIN → to the investors' ?" · H: 4 s
 
 N038 · Into the fund for the education and protection of investors.
@@ -165,7 +165,7 @@ N044 · Two. The public's harmed. How many years at least?
 N045 · Three.
 > 7 C: "3 YEARS"
 
-N046 · Three. Kamala took shares from the company and lost a lakh. From whom?
+N046 · Three. Kamala took shares from the company and lost a lakh. From whom can she claim compensation?
 > 7 C: "Q3. = ?" · H: 5 s
 
 N047 · Company, directors, promoters.
