@@ -51,11 +51,11 @@ N011 · The auditor looks back. Were the books kept by the rules? The investor l
 
 ## What they look for
 
-N012 · The first of the three opens the accounts. She doesn't ask how much you've earned. She asks, will you earn it again? Take a firm that shows twenty-five crore. Three crore of it came from selling a piece of land. Does that come again next year?
+N012 · The first of the three opens the accounts. She doesn't ask how much you've earned. She asks, will you earn it again? Take a firm that shows twenty-five crore of yearly earnings. Three crore of it came from selling a piece of land. Does that come again next year?
 > 3 C: "FINANCIAL: QUALITY OF EARNINGS · profit ₹25 crore, of it ₹3 crore from selling LAND → comes again?" · H: 5 s
 
 N013 · No. It has only one such piece. So she strikes it out. They'd agreed on eight times the yearly earnings. What was the price before, and what is it now?
-> 3 B: "25 × 8 = ? · (25 − 3) × 8 = ?" · H: 11 s
+> 3 B: "25 × 8 = ? · (25 − 3) × 8 = ?" · H: 15 s
 
 N014 · Two hundred before, a hundred seventy-six now. Three crore less in the books, and twenty-four crore less in the price.
 > 3 B: "200 → 176 = −₹24 crore"
@@ -63,7 +63,7 @@ N014 · Two hundred before, a hundred seventy-six now. Three crore less in the b
 N015 · And then she finds a letter. Four crore of G-S-T that nobody has paid, from earlier years. That's not a loan. But somebody has to pay it. What does she do with the price?
 > 3 B: "unpaid old GST ₹4 crore → price for the owners falls by altogether ?" · H: 7 s
 
-N016 · She takes it off as well, like a debt. So together twenty-eight crore.
+N016 · She takes it off as well, like a debt. So altogether, the price comes down by twenty-eight crore.
 > 3 B: "24 + 4 = ₹28 crore · "debt-like item""
 
 N017 · The second one opens the contracts. Who owns how many shares? Is anyone suing you? Are there customers who may leave if the owner changes? And above all, to whom do your ideas belong?
@@ -99,7 +99,7 @@ N025 · You pay less. That was the land. Or you say, first put it in order, and 
 N026 · The condition. He signs, then the money flows.
 > 4 C: "2 CONDITION PRECEDENT"
 
-N027 · Or you take the firm, but the old owner promises to pay if something comes. And so that he really does, a part of the price stays locked with a third party for a year. That's called escrow.
+N027 · Or you buy the firm, and the old owner promises to pay if a hidden claim or penalty comes up later. And so that he really does, a part of the price stays locked with a third party for a year. That's called escrow.
 > 4 C: "3 INDEMNITY: the seller pays if it happens · part of the price in ESCROW"
 
 N028 · And the fourth answer?
@@ -210,7 +210,7 @@ N058 · Two hundred forty. Does the fund get that?
 N059 · First the debt. Sixty crore. But the firm still has ten crore of cash of its own. So how much debt is it really, and what's left for the owners?
 > 8 B: "debt 60 − cash 10 = ? · 240 − ? = ?" · H: 10 s
 
-N060 · Fifty net debt. A hundred ninety for the owners. And how many times the fifty is that?
+N060 · Fifty net debt. A hundred ninety for the owners. And compared to the fifty crore the fund put in, how many times its money is that?
 > 8 B: "240 − 50 = ₹190 crore · 190 ÷ 50 = ?" · H: 10 s
 
 N061 · Three point eight times. Check it backwards. Three point eight times fifty is a hundred ninety, and fifty of debt, that's two hundred forty again.
@@ -247,7 +247,7 @@ N070 · Not allowed. Fair value at most.
 > 9 C: "✗ FEMA: ≤ FAIR VALUE"
 
 N071 · Five. Years later, twenty-five crore a year, ten times, forty crore of net debt. The fund had put in seventy. How many times its money?
-> 9 B: "Q5. 25 × 10 − 40 = ? · ÷ 70 = ?" · H: 12 s
+> 9 B: "Q5. 25 × 10 − 40 = ? · ÷ 70 = ?" · H: 17 s
 
 N072 · Two hundred ten crore, three times.
 > 9 B: "210 ÷ 70 = 3.00 ×"
@@ -261,7 +261,7 @@ N073 · Six short ones. One. In which stage do you check, before or after the te
 N074 · After.
 > 10 C: "AFTER the term sheet, BEFORE closing"
 
-N075 · Two. Instead of locking money away for the seller's promises, one can buy a representation and warranty insurance. Who would like that more, the seller or the taxman?
+N075 · Two. Instead of locking money away in escrow for the seller's promises, the parties can buy a special policy called representation and warranty insurance. Who would like that more, the seller or the taxman?
 > 10 C: "Q2. REPRESENTATION and WARRANTY INSURANCE instead of money held back → who likes it?" · H: 5 s
 
 N076 · The seller. He gets his whole price at once.
@@ -276,7 +276,7 @@ N078 · Six months.
 N079 · Four. A house sells to its own new fund, which door is that?
 > 10 C: "Q4. = ?" · H: 5 s
 
-N080 · And the third one too, a secondary sale from fund to fund.
+N080 · That is still the third door, a secondary sale from one fund to another.
 > 10 C: "DOOR 3: continuation fund"
 
 N081 · Five. A buyback, up to how much?

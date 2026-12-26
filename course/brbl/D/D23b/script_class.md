@@ -144,7 +144,7 @@ N044 · After half an hour there are only nine. Does the meeting go on with nine
 N045 · The meeting's put off to the same day of the next week.
 > 4 C: "same day NEXT WEEK"
 
-N046 · And there are four things that are always on the table there. The accounts. The dividend. Directors in place of those who go. And the auditor. Everything else's special business.
+N046 · Four routine items are always on the table as ordinary business: the accounts, the dividend, appointing directors in place of those retiring, and the auditor. Everything else is special business.
 > 4 C: "ORDINARY business: ACCOUNTS · DIVIDEND · new DIRECTORS for those retiring · AUDITOR · rest = SPECIAL business"
 
 
@@ -219,7 +219,7 @@ N069 · And then the company must tell all the others, at least seven days befor
 N070 · By the eighth.
 > 6 C: "by the 8th ( 7 DAYS before )"
 
-N071 · An independent one doesn't need to pay.
+N071 · And note one exception on that deposit: a candidate for independent director does not have to pay the one lakh.
 > 6 C: "no deposit: INDEPENDENT director · recommended by the committee or board"
 
 

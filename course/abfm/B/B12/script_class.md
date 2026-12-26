@@ -57,7 +57,7 @@ N013 · Often not. Without profit there's no tax to save.
 N014 · And there's a side door in the fence. A fee for the know-how, a royalty. The subsidiary pays it to the parent company, can deduct it from its tax, and it usually leaves the country more easily than a dividend.
 > 2 C: "ROYALTY, KNOW-HOW, MANAGEMENT FEES: cost for the subsidiary (tax-deductible), income for the parent"
 
-N015 · Do you remember the money behind the fence? If one builds something new with it over there, it's suddenly useful. Ten lakh were locked in. If they had to wait for years, they'd be worth only six today. So the project may count a benefit of four.
+N015 · What about blocked funds stuck behind that repatriation fence? If the new project uses ten lakh that were locked in — money worth only six lakh today if left waiting for years — the project gets a four lakh benefit.
 > 2 C: "BLOCKED FUNDS used in a new local project: benefit = 10 − 6 = ₹4 lakh, lower OUTLAY"
 
 
@@ -81,10 +81,10 @@ N020 · The third, the whole group.
 N021 · And whose glasses decide? The parent company's. For she pays the dividend to her own shareholders.
 > 3 C: "Decision: the PARENT'S perspective"
 
-N022 · And how should one not do it? There are two bad old habits. Some just add something to the discount rate. Others just say, the money must be back in two years instead of four.
+N022 · And how should you not adjust for foreign risk? Avoid two bad old habits: adding an arbitrary risk premium to the discount rate, or arbitrarily shortening the payback period from four years to two.
 > 3 C: "✗ raise the DISCOUNT RATE by feel · ✗ shorten the PAYBACK by feel"
 
-N023 · Now the money for it. Where should she borrow? A finance head once proposed, half there and half here. What's the use of this?
+N023 · Once the project looks promising, where should Shailaja borrow the money to fund it? A finance head once proposed, half there and half here. What's the use of this?
 > 3 C: "HYBRID FINANCING: host-country loan + home-country funds → why?" · H: 7 s
 
 N024 · The risks are spread. Exchange rate, interest and politics. And whoever earns shillings, and owes shillings, sleeps better.
@@ -106,7 +106,7 @@ N028 · A bad business? Wait. The second brick, the tax that is saved because th
 > 4 B: "2 DEPRECIATION tax shield +12 · 3 INTEREST tax shield +8"
 
 N029 · The fourth is the cheap loan. A crore for one year, at two per cent. Normally she would pay ten. So how much is this favour worth? After a year she pays back one hundred and two lakh. Discount that at the normal ten per cent. What's that worth today?
-> 4 C: "CONCESSIONARY loan ₹100 lakh, 2%, 1 year · normal rate 10%" · H: 14 s
+> 4 C: "CONCESSIONARY loan ₹100 lakh, 2%, 1 year · normal rate 10%" · H: 18 s
 
 N030 · Ninety-two point seven three. She got a hundred, and gives back only ninety-two point seven three in today's money. A present of seven point two seven.
 > 4 B: "102 ÷ 1.10 = 92.73 · 100 − 92.73 = +7.27"
@@ -114,8 +114,8 @@ N030 · Ninety-two point seven three. She got a hundred, and gives back only nin
 N031 · And the last brick is taken away. The costs of raising the loan, one lakh.
 > 4 B: "ISSUE COSTS −1"
 
-N032 · Now add them. What comes out?
-> 4 C: "−20 + 12 + 8 + 7.27 − 1 = ?" · H: 12 s
+N032 · Now add all five bricks — minus twenty, plus twelve, plus eight, plus seven point two seven, minus one. What comes out?
+> 4 C: "−20 + 12 + 8 + 7.27 − 1 = ?" · H: 18 s
 
 N033 · Six point two seven. The naked business lost money, and yet the whole is worth it.
 > 4 B: "APV = +₹6.27 lakh → ACCEPT"
@@ -189,7 +189,7 @@ N053 · The resale price method.
 
 ## Two bosses under one roof
 
-N054 · Now without any border. Haveri has a motor shop and a pump shop, each with a boss. A good price must do five things.
+N054 · Now let's look at transfer pricing inside India, with no border involved. Suppose Haveri has a motor division and a pump division, each with its own manager. A good price must do five things.
 > 7 C: "5 AIMS of a good transfer price"
 
 N055 · It shows who works well. It makes both want to work. It leaves both their freedom. It curbs tricks with tax.
@@ -225,10 +225,10 @@ N064 · So that nobody pays for the waste of the other.
 
 ## Case: Kumaraparvatha Filters
 
-N065 · Five marks from the foot of the mountain. Usha makes filters. Her subsidiary in Oman earns two hundred lakh a year.
+N065 · Now a five-mark case, from the foot of the mountain. Usha makes filters. Her subsidiary in Oman earns two hundred lakh a year.
 > 8 C: "Case · Kumaraparvatha Filters, Subrahmanya · Usha, Naushad · subsidiary profit ₹200 lakh"
 
-N066 · There the tax is ten per cent. Three quarters may leave. The withholding tax is four per cent. Figures of the example.
+N066 · In this example the tax there is ten per cent. Three quarters of what's left may be sent home. And on that, the withholding tax is four per cent.
 > 8 C: "Host tax 10% · 75% may be remitted · withholding tax 4%"
 
 N067 · Question one. The first stage. What is left over there?

@@ -24,7 +24,7 @@ N002 · So today we'll change sides. We'll look at it all with Shivappa's eyes. 
 N003 · Before the glue there were four doors for the bank, and one of them was to take over the management. Why would a bank want the directors' chairs, and not simply the gate?
 > 2 C: "s. 13(4): possession · or MANAGEMENT of the business → why?" · H: 6 s
 
-N004 · Because a running business can be worth more than its machines. Suppose the bank had chosen that door, with a big company. Then two newspapers carry it. One in English, the other in an Indian language. And from that day on, who's still sitting on the directors' chairs?
+N004 · Because a running business can be worth more than its machines. Suppose the bank chooses that door for a big company. It must publish a notice in two newspapers—one in English, and the other in an Indian language. And from that day on, who's still sitting on the directors' chairs?
 > 2 C: "MANAGEMENT TAKEOVER: 1 English + 1 Indian-language newspaper → old DIRECTORS ?" · H: 6 s
 
 N005 · Nobody. The old ones have left their office, from that moment on. New ones come. And who picks them, the company tribunal or the bank?
@@ -42,7 +42,7 @@ N008 · No. What they decide only counts if the bank agrees.
 N009 · And the managing director, whose contract had three more years to run, asks for money for losing his chair. Does he get it?
 > 2 C: "Compensation for LOSS OF OFFICE, s. 16?" · H: 5 s
 
-N010 · No. Not one rupee. But two months' salary from before are still unpaid. Does he lose them too?
+N010 · No. Not one rupee. But two months of his earlier salary are still unpaid. Does he lose that too?
 > 2 C: "✗ · unpaid SALARY from before?" · H: 5 s
 
 N011 · No, he may claim them. What he's earned is his. What he would have earned isn't.
@@ -57,7 +57,7 @@ N013 · Then the bank gives back the management. There's one exception. If the b
 
 ## A paper from the tax office
 
-N014 · Before we open Shivappa's letter, one small rule from the central register, CERSAI, because Fathima looks in there before every step. It protects a bank from surprise claims on a property. The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
+N014 · Before we move to Shivappa's complaint against the bank, remember one quick CERSAI check that Fathima always does before taking action on a property. It protects a bank from surprise claims on a property. The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
 > 3 C: "ATTACHMENT → CENTRAL REGISTRY, Form I · TAX OFFICE: nil · COURT decree-holder: ₹50, from ₹5 lakh ₹100 · claim ₹3 lakh → ?" · H: 6 s
 
 N015 · Fifty rupees.
@@ -102,11 +102,11 @@ N026 · It was struck down. So today he pays only the fee, and deposits nothing.
 N027 · Is it only open to big borrowers? Must the debt have a certain size, before he may come here?
 > 5 C: "Smallest amount for s. 17 = ?" · H: 6 s
 
-N028 · There's none. No lowest one, and no highest. The twenty lakh that you may have in your head, that's a different door. It's for the bank, when it sues somebody there.
+N028 · There's no limit at all—no minimum amount, and no maximum amount. The twenty lakh that you may have in your head, that's a different door. It's for the bank, when it sues somebody there.
 > 5 C: "✗ NO MONEY LIMIT · ₹20 lakh = the BANK'S own case, 1993 Act"
 
-N029 · And not only the borrower may come. Think of somebody who rents a room there. Who else may come?
-> 5 C: "ANY PERSON aggrieved: borrower, …" · H: 5 s
+N029 · And not only the borrower may come. Who else is hurt, when the bank takes over a house? Name two.
+> 5 C: "ANY PERSON aggrieved: borrower, …" · H: 8 s
 
 N030 · Anyone who's hurt by the step. A tenant, or a guarantor like the aunt who gave her house as security. Only the fee may be a different one for them.
 > 5 C: "ANY PERSON aggrieved · different fee possible"
@@ -120,7 +120,7 @@ N031 · There's such a tribunal in Bengaluru, and in Hyderabad there's one too. 
 N032 · Where his branch is.
 > 6 C: "3 the BRANCH"
 
-N033 · And if somebody lives in Srinagar? In the old books it says there, go to the district judge. What's it today?
+N033 · And if somebody lives in Srinagar? Older books say he has to go to the district judge. Where does he go today?
 > 6 C: "JAMMU AND KASHMIR: old: DISTRICT JUDGE → today ?" · H: 5 s
 
 N034 · Just as everywhere, the Debts Recovery Tribunal. The special rule has been gone since twenty twenty.

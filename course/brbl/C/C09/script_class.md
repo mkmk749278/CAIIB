@@ -1,6 +1,6 @@
 # C09 · "Seven Ways, and One of Them Hurts" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/9/9/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 5 r4: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: C5.3–C5.10 — transfer to an ARC, notice, security receipts, measures, disputes, RBI's control.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Mr. Damle of Sagarika Asset Reconstruction, Mumbai (he); see `story_C.md` (numbers at its end) and `C_status.md`. The loan is not sold in the end.
@@ -60,7 +60,7 @@ N014 · It may. It doesn't have to. The sale is valid without it too. You'll see
 N015 · Suppose it told him. A month later he pays an instalment. To whom?
 > 3 C: "Told → pays ?" · H: 4 s
 
-N016 · To the buyer. Then he's free for that part. If he pays the old bank by habit, it doesn't count.
+N016 · To the buyer. Then he's discharged for that amount. If he still pays the old bank by habit, it doesn't count.
 > 3 C: "the ARC · full discharge · ✗ paying the old bank"
 
 N017 · And suppose nobody's told him. He comes to our counter with ten lakh, and we put a stamp on it. Whose money is that?
@@ -75,7 +75,7 @@ N019 · Savitri writes in her own hand on a slip of paper, if we ever sell, tell
 
 ## If nothing comes in
 
-N020 · How does Mister Damle get his money? He sells security receipts to the qualified buyers, you know them. In the registration office, a house needs a stamp and a signature for each new owner. A receipt doesn't. No registration, neither for the first one nor when it's passed on.
+N020 · How does Mister Damle get his money? He sells security receipts to the qualified buyers, you know them. In the registration office, a house needs a stamp and a signature for each new owner. A receipt doesn't. No registration is needed, either when the receipt is first issued or when it's transferred to another buyer.
 > 4 C: "SECURITY RECEIPT issued or sold on: ✗ no compulsory REGISTRATION"
 
 N021 · And each scheme's got its own books.
@@ -85,7 +85,7 @@ N022 · But what if nothing comes in from the loans? Then the investors can call
 > 4 C: "Meeting of qualified buyers: ≥ 75% of the receipts of THAT scheme ( banks: 60 )"
 
 N024 · Let's do it. This scheme has issued eighty crore of receipts. Another scheme of the same company has a hundred twenty. In the first one, two investors want a meeting, with thirty-eight and twenty-four crore. How much is needed?
-> 4 C: "75% × 80 = ? crore" · H: 9 s
+> 4 C: "75% × 80 = ? crore" · H: 13 s
 
 N025 · Sixty crore. And together they've got?
 > 4 C: "38 + 24 = ? ≥ 60?" · H: 6 s
@@ -111,10 +111,10 @@ N029 · The other three are the hard ones. He enforces the security. He takes po
 N030 · The management. And which one hurts, asks Imran. The one where we lock the gate, says Mister Damle, and puts one sugar packet back into his pocket.
 > 5 C: "7 the MANAGEMENT · all under RBI's directions"
 
-N031 · Then he may also do other jobs. Collect debts for a bank as an agent. Or be a receiver, if a court wants it. Or a manager. But as a manager only if he doesn't have to answer for its debts with his own money, the law calls that a pecuniary liability. A hotel offers him the job, and he'd have to pay its old electricity bills himself. May he?
+N031 · Besides those seven reconstruction measures, an A-R-C can also take up three other roles: recovery agent for a bank, receiver appointed by a court, or manager of a secured asset. But as a manager only if he doesn't have to answer for its debts with his own money, the law calls that a pecuniary liability. A hotel offers him the job, and he'd have to pay its old electricity bills himself. May he?
 > 5 C: "Also: recovery AGENT · RECEIVER · MANAGER without PECUNIARY LIABILITY · hotel + its old bills → ?" · H: 6 s
 
-N032 · No. And any other business, let's say a hotel, only if the RBI has agreed beforehand.
+N032 · No. And if the A-R-C wants to run any completely different business of its own, it needs prior approval from the RBI.
 > 5 C: "✗ · any other business: PRIOR APPROVAL of the RBI"
 
 
@@ -228,7 +228,7 @@ N065 · The Reserve Bank, after it's heard him.
 
 ## The way of the mill
 
-N066 · Suppose the mill were sold. Tell its way, from the contract to the quarrel. What passes over, who's told, what are the seven ways, and who settles it?
+N066 · Suppose the mill were sold. Trace the whole journey, from the sale contract to a dispute: what transfers to the buyer, who gets told, what the seven ways are, and who settles a dispute.
 > 10 C: "PASSES OVER · TOLD · 7 WAYS · QUARREL → ?" · H: 38 s
 
 N067 · Everything passes over, without stamp duty, even the cases. The borrower may be told, and then he pays the new one. Four gentle ways and three hard ones, from more time up to taking over the management. Bank and buyer go to arbitration.

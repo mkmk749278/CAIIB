@@ -1,0 +1,150 @@
+<title>D15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Two halves of one sheet + The firm, or only the partnership + Three quiet ways + And two hard ones + Who gets paid first + Two purses + Dead, but not cold yet + Dal in Kalaburagi + The quick round + Sticky tape (N001–N094)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N094", "text": "On the table lie two halves of one sheet of paper. Chandrappa's gone out. The door's still shaking. Is the firm dead now? asks Nagaveni. A firm doesn't die from tearing up a paper. But it can die, in five ways. And then comes the question that interests your bank most. Who gets the money first? First two things that sound alike. Basappa goes, and the others carry on. Everybody goes, and the shop's shut. In which of them is the firm dissolved? Only in the second. In the first the partnership only changes its shape. That's called reconstitution. When two partners dissolve the firm itself, is the partnership over with it as well? Always. The first way. All of them say, let's stop. That's always possible. Even if they'd written ten years. The second. It's a partnership at will. Then one alone's enough. But is shouting enough? No. It needs a written notice to all the others. He writes on the third of May, I'm dissolving, and forgets to say from when. The letter arrives on the eighth. Since when's it dissolved? Since the eighth, when it reached them. And if he writes, on the thirty-first of May? Then on that day. And the third way. Something happens, and nobody decided it. The time's up. The single venture, like building one bridge, is finished. A partner dies. Or a partner becomes insolvent. Do they have to stop then? Not if they've agreed something else. Now the fourth way. Here nobody's asked. All of them are insolvent. Or all but one. Why isn't it enough if one's left? You can't be a partnership alone. Or what they do is forbidden all of a sudden. They made crackers, and from January on it's against the law. They make crackers and candles. Only the crackers are forbidden. Does the whole firm end? No. The candles go on. One of five's insolvent. Is that way three, or way four? One of five's an event, and the deed can prevent it. Four of five is compulsory. And the fifth way goes through the court. A partner goes there and says, it can't go on like this. For which reasons? Let's collect them. One's lost his mind. One's so ill that he can never work again. One's in prison for cheating, and no customer comes any more. One breaks the agreement again and again. One's sold his whole share to a stranger. The shop only makes losses. Or the court finds that it's just and equitable, simply fair, to end it. Can the one who's unfit himself ask for the dissolution because of it? No. Only another one can. And with the one of unsound mind, somebody close may ask it for him. Now a quick one. Death. A court. All but one insolvent. Everybody agrees. Which can the deed prevent? Only the death. Suppose it's over. They sell everything, and it brings ten lakh. Four lakh belong to the bank and to suppliers. Nagaveni had lent the firm one lakh, as an advance. She's put in three lakh of capital, and Chandrappa one. Who's first? Those outside. The four lakh. Second? What partners had lent. Her one lakh. Third? The capital. Three and one. How much is left? One lakh. And that's the fourth. How's it shared, if they've agreed nothing? Equally. Fifty thousand each. Capital, outside debts, the rest, advances. Put them in the right order. Outside debts, advances, capital, rest. And if it isn't enough, and there's a loss? That's borne first out of the profit, then out of the capital. And then? Out of their own pockets, as they shared the profit. One more thing counts when settling the firm's accounts: goodwill, the good name of the firm, can also be sold for money. Nagaveni has her own debts as well, with a cloth merchant. The bank has a claim on the firm. There are two purses, the firm's and hers. Who gets something out of the firm's first? The firm's debts. And out of her own house? Her own debts. Only what's left over goes to the firm's. And every partner may insist that the firm's things first pay the firm's debts. That's called the partner's lien. The firm's dissolved, and nobody outside knows it. Chandrappa orders bottles in the firm's name. Who's liable? All of them, until there's been a public notice. Who doesn't need it? You know the three of them already. The dead one, the insolvent one, and the one nobody knew. Two hundred tins are ordered and paid for, and the firm's dissolved. May they still deliver them? Yes. What was begun may be ended. And may they take a new order? No. And if Chandrappa sells oil under the old name in the meantime, for himself? They may stop him. One last rule on dissolution: suppose a young partner paid an entry premium of fifty thousand rupees to join a firm for a fixed ten-year term. After two it's all over. May he have some of it back? Yes, a fair part. But not if it ended through a death, or through his own bad behaviour. A case, five marks. In Kalaburagi, Shanta, Iqbal and Deva have a dal mill, a partnership at will. One. Deva writes on the first of June, no date in it. It arrives on the fourth. On which day does the firm end? The fourth. Two. They sell everything for six lakh. Outside debts are seven. Who pays the missing one? The three of them, out of their own pockets. Three. Iqbal had lent the firm fifty thousand. Does he get it before the bank? No, after it. Four. Another time. Shanta dies, and the deed says, the firm goes on. Does it end by her death? No. Five. Deva orders a machine after the end. Nobody's given notice. Who's liable for the machine? All of them. Six short ones. One. All but one are insolvent. Which kind? Compulsory. Two. Just and equitable. Who decides on it? The court. Three. What is paid out last from the firm's money? The rest, among the partners. Four. One goes, the others carry on. What's it called? Reconstitution. Five. Is goodwill among the assets? Yes. Six. Does the firm's order from yesterday still get finished? Yes. Late in the evening Chandrappa comes back with sticky tape. He didn't write a notice, he only shouted. So the firm's alive. Tell me the five ways, and the order in which the money goes. All agree. A notice at will. An event. The law. The court. And first those outside, then what partners lent, then capital, then the rest. Take what you own and what you owe. If you had to pay everybody today, who'd stand first in the line? Next morning there's a letter in the box. A trader in Tiptur owes the firm ninety thousand and won't pay. Sue me, he writes. You aren't even registered."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

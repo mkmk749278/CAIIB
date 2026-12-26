@@ -1,6 +1,6 @@
-# D19 · "Six Lakh for a Flour Machine" · CLASS EDITION (r1, with cue sheet)
+# D19 · "Six Lakh for a Flour Machine" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D19.1 to D19.5 — doctrines of ultra vires, constructive notice and indoor management.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); the machine seller Mr. Pinto (he); Tengina Foods; see `story_D.md` and `D_status.md`.
@@ -75,7 +75,7 @@ N018 · But the law doesn't want anybody to get rich for nothing. If the money's
 N019 · Then you step into the shoes of the flour merchant, up to that sum. Do you get his security as well?
 > 3 C: "bank takes the place of the PAID creditors = SUBROGATION · with their SECURITY too?" · H: 4 s
 
-N020 · No, only his place in the line.
+N020 · No, you only take his place as an ordinary creditor, not his security.
 > 3 C: "✗ without their security"
 
 N021 · So what's the first thing you read before you lend to a company?
@@ -90,7 +90,7 @@ N022 · The objects in the memorandum.
 N023 · Ultra vires means, beyond the powers. But beyond whose? There are four steps. One, beyond the Act. Two, beyond the memorandum. Three, beyond the articles. Four, only beyond what the board itself is allowed.
 > 4 C: "BEYOND: 1. the ACT · 2. the MEMORANDUM · 3. the ARTICLES · 4. the DIRECTORS' powers"
 
-N024 · Which of them can the members heal?
+N024 · Which of them can the members ratify later?
 > 4 C: "which can MEMBERS put right?" · H: 6 s
 
 N025 · Three and four. Never the first two.
@@ -102,7 +102,7 @@ N026 · For the articles you need a special resolution. For the directors' power
 
 ## You could've read it
 
-N027 · How should I know what's in their papers? asks a supplier. Mr. Sadashiva would answer, you could've read them. The memorandum and the articles lie with the Registrar, and anybody can look at them, even on a screen.
+N027 · Now comes the second doctrine. How should I know what's in their papers? asks a supplier. Mr. Sadashiva would answer, you could've read them. The memorandum and the articles lie with the Registrar, and anybody can look at them, even on a screen.
 > 5 C: "papers with the REGISTRAR: open to ANYBODY, also online, for a fee ( section 399 )"
 
 N028 · So the law acts as if you'd read them. Whether you did or not.
@@ -177,7 +177,7 @@ N049 · They count. But what he signs after they've noticed it doesn't.
 
 ## When Mr. Pinto loses all the same
 
-N050 · Four times this protection's no use to him. First. He knew it. Raghu had told him, there was no meeting.
+N050 · There are four exceptions where indoor management does not protect the outsider. First. He knew it. Raghu had told him, there was no meeting.
 > 7 C: "✗ 1. he KNEW about the fault"
 
 N051 · Second. The signature's not Raghu's at all, somebody forged it.
@@ -186,7 +186,7 @@ N051 · Second. The signature's not Raghu's at all, somebody forged it.
 N052 · Third. It looks suspicious. A night watchman wants to borrow a crore in the company's name.
 > 7 C: "✗ 3. SUSPICIOUS: should have ASKED"
 
-N053 · And fourth. He's never looked into the articles, and yet he relies on them.
+N053 · And fourth. He never even read the articles, so he cannot claim he relied on a power written inside them.
 > 7 C: "✗ 4. relies on ARTICLES he never knew"
 
 N054 · A forged resolution, very well done. Your bank noticed nothing. Does indoor management help?
@@ -279,7 +279,7 @@ N080 · Outsiders.
 
 ## The second signature
 
-N081 · The company has to take the machine from Mr. Pinto, and Raghu pays for it out of his own pocket. Nagaveni, the second director, scolds him for half an hour. Tell me the three doctrines, each one with whom it protects, and the four times when the door doesn't help.
+N081 · The company has to take the machine from Mr. Pinto, and Raghu pays for it out of his own pocket. Nagaveni, the second director, scolds him for half an hour. Tell me the three doctrines, whom each one protects, and the four exceptions where indoor management does not help.
 > 10 C: "ULTRA VIRES? · CONSTRUCTIVE NOTICE? · INDOOR MANAGEMENT + 4 ✗?" · H: 30 s
 
 N082 · Beyond the objects it's void. What's public, you're taken to know, and that protects the company. What's inside, you may assume, and that protects you. But not if you knew better. Not with a forgery, or when it looked suspicious. And not if you'd never read the articles.

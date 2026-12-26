@@ -69,7 +69,7 @@ N016 · There's one exception, you know it already, the company that works for a
 N017 · A section eight company.
 > 3 C: "a SECTION 8 company"
 
-N018 · A Hindu family? It isn't a person either. In whose name do the shares stand?
+N018 · What about a Hindu Undivided Family, an HUF? It is not a legal person either. In whose name do the shares stand?
 > 3 C: "HINDU UNDIVIDED FAMILY → shares in the name of ?" · H: 4 s
 
 N019 · In the name of the karta.
@@ -78,7 +78,7 @@ N019 · In the name of the karta.
 N020 · And a company, can that be a member of another company?
 > 3 C: "COMPANY A a member of COMPANY B?" · H: 4 s
 
-N021 · Yes. It's a person. But its own papers have to allow it.
+N021 · Yes. It's a person. But its own Memorandum and Articles have to allow it.
 > 3 C: "✓ if its memorandum, articles AUTHORISE it"
 
 N022 · And a subsidiary, a daughter company, in the holding company above it?
@@ -90,7 +90,7 @@ N023 · No.
 N024 · A foreigner, or an Indian abroad? Yes, under FEMA.
 > 3 C: "FOREIGNER, NRI ✓ under FEMA"
 
-N025 · Now a question that came again and again. X is eighteen. Y's sixteen. Z is twenty-one, and an undischarged insolvent. K is twenty-five, and of unsound mind. Who can be one?
+N025 · Now a question that came again and again. X is eighteen. Y's sixteen. Z is twenty-one, and an undischarged insolvent. K is twenty-five, and of unsound mind. Who among them can become a member?
 > 3 C: "X, 18 · Y, 16 · Z, 21, undischarged INSOLVENT · K, 25, UNSOUND mind → who can be a member?" · H: 7 s
 
 N026 · Only X.
@@ -162,7 +162,7 @@ N045 · Yes.
 N046 · On his shares forty rupees each are still unpaid. He's dead. Does the debt die, too?
 > 5 C: "member dead, shares partly UNPAID → who owes?" · H: 4 s
 
-N047 · No. It stays with what he's left behind.
+N047 · No. It stays with his estate — the property he has left behind.
 > 5 C: "his ESTATE"
 
 N048 · And there are other ways out. He doesn't pay his calls, and the company takes the shares away, that's forfeiture. He gives them back, that's surrender. The company buys them back, a buy-back. Or it's wound up.
@@ -252,7 +252,7 @@ N074 · No.
 N075 · Two. Hamid sends his transfer form eighty days after signing it. Still in time?
 > 8 C: "Q2. in time?" · H: 4 s
 
-N076 · No, sixty.
+N076 · No, the time limit is sixty days.
 > 8 C: "✗ 60 DAYS"
 
 N077 · Three. The company refuses him, and gives its reasons after twenty days. Is that in order?

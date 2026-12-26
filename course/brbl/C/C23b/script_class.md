@@ -1,6 +1,6 @@
 # C23b · "Eight Steps for the Water" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/7/9/9; r2 Gemini 1 9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8.5 / 8 / 9 / 9 · Gemini 5 r4: 8.5 / 8 / 9.5 / 9; their points mended
 - Syllabus: C16.15–C16.17 — the order of payment, dissolution, fast track and the new process, voluntary liquidation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice; its rescue failed with 65 of the 66 per cent needed; two banks have lent it ₹40 crore, their security is worth ₹14 crore; see `story_C.md` and `C_status.md`.
@@ -36,7 +36,7 @@ N006 · And beside them stand the banks that gave up their security. They share 
 N007 · No. Both get the same share of what they're owed.
 > 2 C: "EQUAL PROPORTION within a step"
 
-N008 · But since May twenty twenty-six, there's a limit for the banks. The security was worth fourteen crore, the loan was forty. With how much does the bank stand on this good step?
+N008 · But since May twenty twenty-six, there's a limit for the banks. The security was worth fourteen crore, the loan was forty. How much of its loan can the bank claim on this second step?
 > 2 C: "Loan ₹40 crore, security worth ₹14 crore → on STEP 2 with ₹ ? crore" · H: 7 s
 
 N009 · With fourteen. Only as much as the security was worth. The other twenty-six go further down.
@@ -57,7 +57,7 @@ N012 · And only now, on the fifth step, somebody comes who usually likes to be 
 N013 · The State, with its taxes. For the last two years. So does the tax stand before or after somebody who lent money without any security?
 > 3 C: "GOVERNMENT DUES, 2 years · before or after UNSECURED FINANCIAL CREDITORS?" · H: 6 s
 
-N014 · After them. That's the favourite trap. And one that you know stands on the fifth step too. The bank that sold its warehouse by itself, and got too little.
+N014 · After them. That's the favourite trap. One more claimant stands on the fifth step too: a bank that sold its security on its own and didn't recover the full amount.
 > 3 C: "AFTER · step 5 also: SHORTFALL of a bank that sold by itself"
 
 N015 · In an older judgment, the State had said, by our law we have a charge, so we belong on the second step, beside the banks. People argued about it for years. Since May twenty twenty-six, that's settled. The State stays on the fifth.
@@ -113,10 +113,10 @@ N029 · If everything's been sold and shared out, the firm's still there on pape
 N030 · Dissolution. The order goes to the Registrar of Companies within seven days, and then the name's taken out of the register.
 > 6 C: "DISSOLUTION · copy to the REGISTRAR within 7 DAYS"
 
-N032 · Before we take the calculator again, two short points from the syllabus. In old books there's a fast track. Ninety days for small companies, forty-five more at most. It's been gone since the twenty-sixth of May twenty twenty-six.
+N032 · Before we take the calculator again, two short points from the syllabus. In old books there's a fast track. Ninety days for small companies, forty-five more at most. It was taken out of the Act on the twenty-sixth of May twenty twenty-six.
 > 6 C: "FAST TRACK process, 90 + 45 days: ✗ omitted 26 MAY 2026"
 
-N033 · Something new's been written into the Act instead, that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. But it's only on paper. The Government hasn't brought it into force yet. So if a lender comes today, may he use the fast track, the new one, or neither?
+N033 · In its place there's something new, a process that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. The Act has it, but the Government still has to name the day on which it begins. So if a lender comes today, may he use the fast track, the new one, or neither?
 > 6 C: "New CREDITOR-INITIATED process: 150 + 45 days · enacted, not notified → usable today: old / new / neither?" · H: 7 s
 
 N034 · Neither.
@@ -131,7 +131,7 @@ N035 · And the second point. Somebody can also close his firm without being bro
 N036 · A default. Most of the directors declare that the firm can pay everybody. Within four weeks, the shareholders decide it with a special resolution. And if there are still debts, the creditors must agree too, two thirds of them by value, within seven days.
 > 7 C: "no DEFAULT · DECLARATION OF SOLVENCY by the MAJORITY of directors · special resolution within 4 WEEKS · CREDITORS 2/3 by value, within 7 DAYS"
 
-N037 · He still owes three people. One gets sixty thousand, two get twenty thousand each. Only the first one says yes. Is that two thirds?
+N037 · He still owes money to three people: sixty thousand to the first, and twenty thousand each to the other two. Only the first one says yes. Is that two thirds?
 > 7 C: "60 of 100 thousand by value → 2/3?" · H: 8 s
 
 N038 · No. Sixty per cent isn't enough. It takes nearly sixty-seven.
@@ -140,7 +140,7 @@ N038 · No. Sixty per cent isn't enough. It takes nearly sixty-seven.
 N039 · Then the Registrar and the Board are told, again within seven days. Since May twenty twenty-six, the whole thing must be done within one year. And they can change their mind now, and stop it, with the same majorities.
 > 7 C: "REGISTRAR and IBBI told in 7 DAYS · finished within 1 YEAR · may be stopped by the same majorities"
 
-N040 · At the end there's the dissolution here too. This order must go to the Registrar within fourteen days. And in the other liquidation, the one of Golden Grain?
+N040 · At the end there's the dissolution here too. This order must go to the Registrar within fourteen days. And in a regular liquidation like Golden Grain's, how many days?
 > 7 C: "Dissolution order to the REGISTRAR: voluntary 14 DAYS · ordinary ?" · H: 5 s
 
 N041 · Seven.

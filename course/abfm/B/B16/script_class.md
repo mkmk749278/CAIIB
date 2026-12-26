@@ -1,6 +1,6 @@
 # B16 · "How Likely Is a Loss? Hillier, Simulation, Decision Tree" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 9 / 8 / 9 · Gemini 3 r3: 8 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 9 / 8 / 9 · Gemini 3 r3: 8 / 9 / 9 / 9 · Gemini 5 r4: 8.5 / 9 / 9.5 / 9; their points mended
 - Syllabus: B5.4 to B5.6 — Hillier's model; simulation; decision tree.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. From B15: expected NPV ₹1.5 crore, standard deviation ₹2.26 crore. Case: Meruthi Mills, Balehonnur (Shabnam, Edwin).
@@ -26,8 +26,8 @@ N003 · She's silent for a while. And then she says something clever. So in thre
 N004 · We know from the last class what she can expect, one crore fifty. And how much it swings, two crore twenty-six.
 > 2 C: "Expected NPV 1.5 · SD 2.26 (₹ crore)"
 
-N005 · A loss begins at zero. How many swings is zero away from the expectation?
-> 2 C: "Z = ( 0 − 1.5 ) ÷ 2.26 = ?" · H: 10 s
+N005 · A loss begins at zero. Divide zero minus the expected value by the standard deviation—how many swings is zero away from the expectation?
+> 2 C: "Z = ( 0 − 1.5 ) ÷ 2.26 = ?" · H: 14 s
 
 N006 · Zero point six six, to the left. So minus.
 > 2 B: "Z = −1.5 ÷ 2.26 = −0.66"
@@ -216,7 +216,7 @@ N062 · Two crore eighty-four lakh.
 > 7 B: "3.84 − 1 = ₹2.84 crore"
 
 N063 · How likely is the best path, a good trial and then a good factory? You multiply the two chances.
-> 7 C: "0.6 × 0.7 = ?" · H: 7 s
+> 7 C: "0.6 × 0.7 = ?" · H: 9 s
 
 N064 · Forty-two per cent. This is the joint probability. All paths together make one.
 > 7 B: "0.42 = JOINT PROBABILITY · all paths add to 1"
@@ -230,7 +230,7 @@ N066 · One crore twenty less. That's what the freedom to change one's mind is w
 N067 · A usual net present value doesn't see that. It acts as if she had to march to the end with closed eyes.
 > 7 C: "Static NPV ignores flexibility"
 
-N068 · And the weakness of the tree? Too many branches. After five years with three pictures each it's a bush.
+N068 · And the weakness of the tree? Too many branches. After five years with three possible outcomes each year, it turns into an unmanageable bush.
 > 7 C: "WEAKNESS: a BUSHY MESS · subjective probabilities"
 
 

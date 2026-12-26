@@ -1,6 +1,6 @@
-# D15 · "Torn in Two" · CLASS EDITION (r1, with cue sheet)
+# D15 · "Torn in Two" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: D14.1 to D14.6 — dissolution of a firm: modes, court, settlement of accounts, after dissolution.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); partners: her brother Chandrappa (he) and the cousin Basappa (he); see `story_D.md` and `D_status.md`.
@@ -33,7 +33,7 @@ N005 · Only in the second.
 N006 · In the first the partnership only changes its shape. That's called reconstitution.
 > 2 C: "one leaves, others continue = RECONSTITUTION"
 
-N007 · Two dissolve their shop. Is the partnership over with it as well?
+N007 · When two partners dissolve the firm itself, is the partnership over with it as well?
 > 2 C: "firm dissolved → partnership over too?" · H: 4 s
 
 N008 · Always.
@@ -63,7 +63,7 @@ N014 · And if he writes, on the thirty-first of May?
 N015 · Then on that day.
 > 3 C: "the DATE in the notice"
 
-N016 · And the third way. Something happens, and nobody decided it. The time's up. The one bridge is built. A partner dies. Or a partner becomes insolvent.
+N016 · And the third way. Something happens, and nobody decided it. The time's up. The single venture, like building one bridge, is finished. A partner dies. Or a partner becomes insolvent.
 > 3 C: "3. EVENTS ( section 42 ): TERM over · the one JOB done · DEATH · INSOLVENCY of a partner"
 
 N017 · Do they have to stop then?
@@ -75,7 +75,7 @@ N018 · Not if they've agreed something else.
 
 ## And two hard ones
 
-N019 · Now a way in which nobody's asked. All of them are insolvent. Or all but one.
+N019 · Now the fourth way. Here nobody's asked. All of them are insolvent. Or all but one.
 > 4 C: "4. COMPULSORY ( section 41 ): ALL insolvent, or ALL BUT ONE"
 
 N020 · Why isn't it enough if one's left?
@@ -148,7 +148,7 @@ N041 · Third?
 > 5 C: "THIRD = ?" · H: 4 s
 
 N042 · The capital. Three and one. How much is left?
-> 5 B: "5 − 3 − 1 = ? · 3rd: CAPITAL" · H: 7 s
+> 5 B: "5 − 3 − 1 = ? · 3rd: CAPITAL" · H: 11 s
 
 N043 · One lakh.
 > 5 B: "₹1 LAKH left"
@@ -160,7 +160,7 @@ N045 · Equally. Fifty thousand each.
 > 5 B: "₹50,000 each"
 
 N046 · Capital, outside debts, the rest, advances. Put them in the right order.
-> 5 C: "order: CAPITAL / outside DEBTS / REST / ADVANCES" · H: 8 s
+> 5 C: "order: CAPITAL / outside DEBTS / REST / ADVANCES" · H: 11 s
 
 N047 · Outside debts, advances, capital, rest.
 > 5 C: "1. DEBTS · 2. ADVANCES · 3. CAPITAL · 4. REST"
@@ -171,7 +171,7 @@ N048 · And if it isn't enough, and there's a loss? That's borne first out of th
 N049 · Out of their own pockets, as they shared the profit.
 > 5 C: "3. partners PERSONALLY, in the profit ratio"
 
-N050 · And then there's the goodwill, the good name of the firm. That brings money too.
+N050 · One more thing counts when settling the firm's accounts: goodwill, the good name of the firm, can also be sold for money.
 > 5 C: "GOODWILL is an asset, may be sold ( section 55 )"
 
 
@@ -225,7 +225,7 @@ N064 · And if Chandrappa sells oil under the old name in the meantime, for hims
 N065 · They may stop him.
 > 7 C: "RESTRAIN him ( section 53 )"
 
-N066 · A young partner paid a premium of fifty thousand, so that he might come in for ten years. After two it's all over. May he have some of it back?
+N066 · One last rule on dissolution: suppose a young partner paid an entry premium of fifty thousand rupees to join a firm for a fixed ten-year term. After two it's all over. May he have some of it back?
 > 7 C: "paid a PREMIUM for 10 years, ends after 2 → part back?" · H: 5 s
 
 N067 · Yes, a fair part. But not if it ended through a death, or through his own bad behaviour.
@@ -282,7 +282,7 @@ N081 · Two. Just and equitable. Who decides on it?
 N082 · The court.
 > 9 C: "COURT"
 
-N083 · Three. Who's paid last?
+N083 · Three. What is paid out last from the firm's money?
 > 9 C: "Q3. = ?" · H: 4 s
 
 N084 · The rest, among the partners.

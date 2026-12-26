@@ -1,6 +1,6 @@
-# D26 · "Something in Between" · CLASS EDITION (r1, with cue sheet)
+# D26 · "Something in Between" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 9 / 9 / 9 · Gemini 5 r3: 8.5 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D23.1 to D23.3 — Limited Liability Partnership Act, 2008: nature, partners, designated partners, small LLP.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Kavya, 20 (she) and her friend Nilofer (she) start Kite Graphics LLP; Nilofer's brother Imad in Dubai (he); Mr. Sadashiva (he); Priyanka (she); see `story_D.md` and `D_status.md`.
@@ -57,7 +57,7 @@ N013 · And if a word isn't explained in the LLP Act, where do you look?
 N014 · In the Companies Act.
 > 2 C: "COMPANIES ACT, 2013"
 
-N015 · There's one of those words, for example. Can one LLP be the subsidiary of another one? The LLP Act says nothing about it. So by the Companies Act, if the one has more than half, or controls it.
+N015 · There's one of those words, for example. Can one LLP be the subsidiary of another one? The LLP Act says nothing about it. So by the Companies Act, yes—if one holds more than half or controls the other.
 > 2 C: "LLP as a SUBSIDIARY of another LLP? → by the COMPANIES ACT: more than HALF, or CONTROL ✓"
 
 N016 · May it run a free kitchen?
@@ -69,13 +69,13 @@ N017 · No. It must be formed for a lawful business with a view to profit.
 
 ## Four numbers
 
-N018 · Number one. How many partners at least, and how many at the most?
+N018 · Now for the four key numbers—number one. How many partners at least? And is there a limit at the top, as in a firm?
 > 3 C: "PARTNERS: at least ? · at most ?" · H: 4 s
 
 N019 · Two. And no upper limit.
 > 3 C: "2 · NO maximum ( section 6 )"
 
-N020 · How much capital at least?
+N020 · Does it need a lakh of capital at least, or none at all?
 > 3 C: "MINIMUM contribution = ?" · H: 4 s
 
 N021 · None at all.
@@ -165,19 +165,19 @@ N047 · And who can't be a partner? You know these from the class about members.
 N048 · Somebody of unsound mind. An insolvent who isn't discharged. And someone who has applied to be declared insolvent.
 > 5 C: "✗ UNSOUND mind · ✗ undischarged INSOLVENT · ✗ insolvency application PENDING"
 
-N049 · And a co-operative society, is that a body corporate here?
+N049 · One quick trap on who can be a partner: is a co-operative society treated as a body corporate here?
 > 5 C: "CO-OPERATIVE SOCIETY as partner → body corporate here?" · H: 4 s
 
 N050 · No.
 > 5 C: "✗"
 
-N051 · Each designated partner needs a number of his own, like a director. It's the D-P-I-N.
+N051 · Each designated partner needs a number of his own, like a director. It is called the D-P-I-N, the Designated Partner Identification Number.
 > 5 C: "each designated partner: own IDENTIFICATION NUMBER ( DPIN )"
 
 
 ## The small one
 
-N052 · Kite Graphics is tiny. For the tiny ones there's a word with two numbers. A contribution of up to twenty-five lakh. And a turnover of up to forty lakh.
+N052 · Kite Graphics is tiny. For very small LLPs, the Act has a special category—a small LLP—with two limits. A contribution of up to twenty-five lakh. And a turnover of up to forty lakh.
 > 6 C: "SMALL LLP: contribution up to ₹25 LAKH AND turnover up to ₹40 LAKH"
 
 N053 · Again both have to be right. The two girls have put in three lakh, and turned over thirty-eight. Small?

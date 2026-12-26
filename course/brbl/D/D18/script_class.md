@@ -1,6 +1,6 @@
-# D18 · "Biscuits, and Everything Else" · CLASS EDITION (r1, with cue sheet)
+# D18 · "Biscuits, and Everything Else" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r3: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: D18.1, D18.4 — memorandum of association: clauses, ultra vires, name, registered office, alteration.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Tengina Foods; see `story_D.md` and `D_status.md`.
@@ -75,7 +75,7 @@ N018 · In the old Act there were three heaps in here. Main objects, ancillary o
 N019 · Gone. There's only the object, and what's needed for it. That's why he crossed out everything else.
 > 3 C: "✗ old Act of 1956 · today one OBJECT + what's NECESSARY"
 
-N020 · The fourth. How much do the members lose?
+N020 · The fourth is the liability clause: how much can the members lose?
 > 3 C: "4. LIABILITY clause: limited by SHARES, GUARANTEE or not"
 
 N021 · The fifth. How much capital may it issue at the most? That's called authorised capital, or nominal capital. The company has issued only half of it. Which of the two numbers stands in the memorandum?
@@ -93,7 +93,7 @@ N024 · One lakh.
 N025 · And the sixth, the association. Those who found it write, we want this company, and each one takes at least one share.
 > 3 C: "6. ASSOCIATION or SUBSCRIPTION clause: each subscriber takes at least 1 SHARE"
 
-N026 · With a company for one person there's one more, the reserve.
+N026 · In a One Person Company, there is one more clause naming the nominee.
 > 3 C: "ONE PERSON company: + NOMINEE clause"
 
 N027 · Now shut your eyes. Six drawers. Name, and?
@@ -129,7 +129,7 @@ N035 · The Act first. Then the memorandum. Then the articles.
 
 ## A name of one's own
 
-N036 · Raghu wants a name. There's a Tengina Food in Kochi already. May he?
+N036 · Now let's look closely at the name and office rules. Raghu wants a name, but there's a Tengina Food in Kochi already. May he?
 > 5 C: "too LIKE an existing company → allowed?" · H: 4 s
 
 N037 · No.
@@ -165,7 +165,7 @@ N046 · You can see who it was before.
 
 ## Where the post comes
 
-N047 · And the office. How many days after its birth must it have one, where letters arrive? Thirty.
+N047 · Next, the registered office. Within how many days of incorporation must a company have a registered office to receive notices? Thirty days.
 > 6 C: "30 DAYS"
 
 N049 · It moves to another street. Within how many days does it tell the Registrar? In the old text it says fifteen.
@@ -201,7 +201,7 @@ N057 · An ordinary one.
 N058 · He wants a new name. A special resolution, and the Central Government's approval. He only drops the word private, because he's becoming public?
 > 7 C: "only adding or dropping the word "PRIVATE" → approval for the name?" · H: 4 s
 
-N059 · Not needed.
+N059 · Central Government approval is not needed for just adding or dropping the word private.
 > 7 C: "✗ not needed"
 
 N060 · He's moving from Karnataka to Goa. Now a special resolution isn't enough. Somebody above him has to say yes. The Registrar in Goa, or the Central Government?

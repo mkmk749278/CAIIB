@@ -1,6 +1,6 @@
-# D13 · "Can a Machine Think?" · CLASS EDITION (r1, with cue sheet)
+# D13 · "Can a Machine Think?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8.5 / 8.5 / 9 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D4.1, D4.2 — artificial intelligence: history, what it can do, uses.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -15,7 +15,7 @@
 N001 · How does the camera learn? Charulata is long gone, and the question's still standing in the workshop. It's a computer, says Yazhini. That's what computers do. Then my calculator learns too? asks Swathi.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Mr. Ponnappa pushes two notes under the door of the store room. On one he's written an answer himself, on the other his telephone has. Which one is the machine? he asks.
+N002 · Mr. Ponnappa pushes two notes under the door of the store room. On one he's written an answer himself, and on the other his phone has. Which one is the machine? he asks.
 > 1 S: two folded notes on the floor in front of a door
 
 N003 · They read both, and argue for ten minutes. This little game is seventy-five years old, and it comes in the exam. Today, where artificial intelligence comes from, what it can do, and three names from one single company that everybody mixes up.
@@ -144,7 +144,7 @@ N039 · And can one of these machines do everything? The camera sees chillies an
 
 ## Like a person, or right?
 
-N040 · And what are people actually aiming for when they build AI? The textbook answers with a table of four boxes. Should it think or act? And like a person, or rationally, so that the best comes out?
+N040 · And what are people actually aiming for when they build AI? The textbook answers with a table of four boxes. Should it think or act? And like a human, or rationally—to get the best possible outcome?
 > 6 C: "4 GOALS: THINK or ACT × like a HUMAN or RATIONALLY"
 
 N041 · Turing's game with the door. Is that thinking or acting? And like a person, or rationally?
@@ -183,10 +183,10 @@ N050 · Now without the names. You need a ready-made part. You search for someth
 N051 · AI Hub, RankBrain, Google Brain.
 > 7 C: "AI HUB · RANKBRAIN · GOOGLE BRAIN"
 
-N052 · And who built AlphaGo? Not Google Brain.
+N052 · And AlphaGo, the program that beat a champion at the board game Go? Was it built by Google Brain, or by the other team, DeepMind?
 > 7 C: "ALPHAGO by ?" · H: 4 s
 
-N053 · DeepMind, the other team.
+N053 · By DeepMind.
 > 7 C: "DEEPMIND"
 
 
@@ -222,7 +222,7 @@ N062 · Predictive maintenance.
 N063 · Five. A visitor says, this machine thinks like a human being. What do you say?
 > 8 C: "Q5. "it thinks like a person" → ?" · H: 6 s
 
-N064 · No. It can do one thing, narrow A-I. And it's supposed to act rightly, not to be human.
+N064 · No. It can do only one task—that's narrow A-I. And it's designed to act rationally, not to think or feel like a human.
 > 8 C: "NARROW AI · ACTS RATIONALLY"
 
 
@@ -234,7 +234,7 @@ N065 · Six short ones. One. In Dartmouth, Newell and Simon showed the first pro
 N066 · Nineteen fifty-six.
 > 9 C: "1956"
 
-N067 · Two. Who built the language LISP for this new field? The same man who found the name.
+N067 · Two. Who built the language LISP for this new field? The same man who coined the name artificial intelligence.
 > 9 C: "Q2. LISP ( 1958 ) by ?" · H: 4 s
 
 N068 · John McCarthy.

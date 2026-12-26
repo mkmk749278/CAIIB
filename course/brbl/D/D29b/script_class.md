@@ -90,20 +90,20 @@ N023 · Subrogation.
 
 ## Is it worth enough?
 
-N024 · Now let us check when security counts as sufficient. Say the debt is nine lakh — land counts as enough only if it is worth a third more than the debt. How much is that here?
+N024 · Now suppose the property loses value or gets damaged — when does the law still count your security as sufficient? Say the debt is nine lakh — land counts as enough only if it is worth a third more than the debt. How much is that here?
 > 4 B: "land: 9 + 9 ÷ 3 = ?" · H: 7 s
 
 N025 · Twelve lakh.
 > 4 B: "₹12 LAKH"
 
-N026 · And if it's a house? Then it's half as much again.
+N026 · And if it's a house? It has to be worth half as much again as the debt. How much is that?
 > 4 B: "building: 9 + 9 ÷ 2 = ?" · H: 7 s
 
 N027 · Thirteen and a half.
 > 4 B: "₹13.5 LAKH ( section 66 )"
 
 N028 · Once more, without looking. How much more than the debt must land be worth? And a building?
-> 4 C: "LAND = ? more · BUILDING = ? more" · H: 4 s
+> 4 C: "LAND = ? more · BUILDING = ? more" · H: 7 s
 
 N029 · Land a third more, a building half as much again.
 > 4 C: "1/3 · 1/2"
@@ -120,7 +120,7 @@ N031 · She does.
 N032 · May she let the shed to somebody?
 > 5 C: "may LEASE it out?" · H: 4 s
 
-N033 · Yes, at a proper rent, and without taking money for years in advance. A building for at most three years.
+N033 · Yes, at a proper rent, and without taking money for years in advance. For a building, she can lease it out for at most three years.
 > 5 C: "✓ best RENT, no advance · building at most 3 YEARS ( section 65A )"
 
 N034 · A storm tears off the roof. She doesn't do anything. You pay for the repair, so that your security isn't washed away. Do you get it back?
@@ -135,7 +135,7 @@ N037 · And now the other way round. The bank itself is in the house. It collect
 N038 · No. Like a careful owner. It repairs, it pays the taxes, and it keeps clear accounts.
 > 5 C: "like a PRUDENT owner: REPAIRS · TAXES · ACCOUNTS ( section 76 )"
 
-N039 · And if it's planted new trees there while it had it, to whom do they belong afterwards?
+N039 · And if the bank planted new trees on the land while holding possession, who do those trees belong to afterwards?
 > 5 C: "GROWTH and improvements during the mortgage → on redemption = ?" · H: 4 s
 
 N040 · To the mortgagor.
@@ -165,7 +165,7 @@ N046 · She wants to pay, and you're not to be found, or you say no. Where can s
 N047 · In court. And then the interest stops.
 > 6 C: "COURT ( section 83 ) → INTEREST stops"
 
-N048 · Who else may redeem, besides her? Whoever has a right in it, the guarantor, and whoever has a judgment.
+N048 · Who else may redeem, besides her? Anyone who holds a right in the property, the guarantor, and any creditor who holds a court judgment against her.
 > 6 C: "also may REDEEM: anyone with an INTEREST · SURETY · decree holder ( section 91 )"
 
 N049 · Now suppose three lenders stand in a row, and the middle lender wants to enforce his rights. What does he do with the lender before him, and with the lender behind him?
@@ -268,9 +268,9 @@ N077 · Yes.
 ## Two lakh, off the table
 
 N078 · Nagaveni pays off the two lakh in Tiptur, out of the first oil money. Now you're first, Priyanka. And from today on you look into the register before you lend. Tell me the rule for who's first, the three exceptions, the two margins, and what marshalling means.
-> 10 C: "FIRST = ? · FRAUD? MAXIMUM? TACKING? · 1/3, 1/2? · MARSHALLING?" · H: 22 s
+> 10 C: "FIRST = ? · FRAUD? MAXIMUM? TACKING? · 1/3, 1/2? · MARSHALLING?" · H: 28 s
 
-N079 · Whoever was first, and registered before unregistered. Fraud goes to the back. A written maximum stays in front. And nobody jumps over the middle. A third for land, a half for houses.
+N079 · Whoever was first, and registered before unregistered. Fraud goes to the back. A written maximum stays in front. And nobody jumps over the middle. A third more for land, a half more for houses — and marshalling means the buyer of one mortgaged piece can ask the lender to recover from the other piece first.
 > 10 M: "PRIORITY ( 48 ): earlier first · registered beats unregistered, except title deeds · from signing | ✗ fraud, gross neglect → back ( 78 ) · running account up to stated MAXIMUM stays first ( 79 ) · no tacking ( 93 ) · subrogation ( 92 ) | ENOUGH ( 66 ): land + 1/3 · building + 1/2 | EXPENSES 9 % ( 72 ) · bank in possession = prudent owner ( 76 ) | MARSHALLING ( 56 ) · CONTRIBUTION ( 82 ) · redeem up, foreclose down | CHARGE ( 100 ) weaker"
 
 N080 · How would you find out whether a piece of land in your town's already mortgaged? Name two places.

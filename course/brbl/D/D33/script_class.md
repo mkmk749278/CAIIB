@@ -1,6 +1,6 @@
-# D33 · "He Hasn't Got Thirty Days" · CLASS EDITION (r1, with cue sheet)
+# D33 · "He Hasn't Got Thirty Days" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 8.5 / 9.5 / 9 · Gemini 5 r3: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: D26.3, D26.4 — RTI: time limits, deemed refusal, exemptions, public interest, severability, third party.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Nagaveni (she), the bridge; Anil (he), whose father is in the government hospital; the information officer Mrs. Kulkarni (she); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -45,7 +45,7 @@ N010 · And if it's about somebody else, a third party, he has to be asked first
 N011 · Forty.
 > 2 C: "40 DAYS ( section 11 )"
 
-N012 · And the secret service on human rights, you know that. How many days?
+N012 · And for intelligence and security organisations on allegations of human rights violations — you know that rule. How many days?
 > 2 C: "SECRET service, human rights = ?" · H: 4 s
 
 N013 · Forty-five.
@@ -102,7 +102,7 @@ N027 · What would spoil an investigation that's still going on. What a foreign 
 N028 · And two that you need in the bank every day. How the contractor calculated his price. And what a customer entrusted to you.
 > 4 C: "TRADE SECRETS, commercial confidence · held in TRUST ( fiduciary )"
 
-N029 · Somebody asks the State Bank, how much has my neighbour in his account?
+N029 · Somebody asks State Bank how much his neighbour has in his account — may the bank give that out?
 > 4 C: ""how much has my NEIGHBOUR in his account?" → ?" · H: 4 s
 
 N030 · No. You hold that in trust for him, a fiduciary relationship.
@@ -129,7 +129,7 @@ N035 · Yes, one. If the public interest is greater than the harm, the office ma
 N036 · An old answer key says, it comes out if it has to do with his public activity. By which law was that changed?
 > 5 C: "changed by the ? Act" · H: 4 s
 
-N037 · By the one on the protection of digital personal data.
+N037 · By the Digital Personal Data Protection Act.
 > 5 C: "DIGITAL PERSONAL DATA PROTECTION ACT, 2023"
 
 N038 · And watch out for an exam trap: corruption is not an exception inside this personal-information clause — that exception belongs to the section on secret services, not here.
@@ -174,7 +174,7 @@ N049 · May he simply forbid it?
 N050 · No. The office weighs it up. But with real trade secrets even the public interest doesn't help.
 > 6 C: "✗ PUBLIC INTEREST decides · except TRADE SECRETS protected by law"
 
-N051 · And a book on which somebody else has the copyright?
+N051 · One more ground for refusal — what if someone asks for a copy of a book on which somebody else holds the copyright?
 > 6 C: "COPYRIGHT of a private person → ?" · H: 4 s
 
 N052 · That may be refused.
@@ -261,7 +261,7 @@ N075 · Severability.
 N076 · Anil's got his answer after twenty-nine hours. It was a good medicine. Tell me the clocks, what silence means, what may be refused, and what goes above it all.
 > 9 C: "CLOCKS: 30 / 48 / 35 / 40? · SILENCE? · REFUSE: 6? · ABOVE it: 8 ( 2 )?" · H: 24 s
 
-N077 · Thirty days, forty-eight hours for a life. Thirty-five through the assistant, forty with a third party. Silence is a refusal. They may keep back the country, courts, secrets, trust and what's personal. And the public interest goes above it.
+N077 · Thirty days, forty-eight hours for a life. Thirty-five through the assistant, forty with a third party. Silence is a refusal. They may hold back matters harming national security, court-forbidden papers, trade secrets, fiduciary customer trust, and personal information. And the public interest goes above it.
 > 9 M: "CLOCKS: 30 days · 48 hours life, liberty · 35 through assistant · 40 third party · fee wait excluded | SILENCE = refusal, late = free | REFUSE ( 8 ): security, court, privilege, trade secret, trust, foreign, life, investigation, cabinet, PERSONAL ( j, since 13-11-2025 ) | ABOVE: public interest 8 ( 2 ) · 20 years 8 ( 3 ) | REST must be given ( 10 ) · THIRD PARTY ( 11 ): 5, 10, 40 days"
 
 N078 · What would your bank have to refuse if a stranger asked? And why, in one word?

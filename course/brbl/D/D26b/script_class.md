@@ -1,6 +1,6 @@
-# D26b · "I Thought You'd Done That" · CLASS EDITION (r1, with cue sheet)
+# D26b · "I Thought You'd Done That" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 8.5 / 9 / 9 · Gemini 5 r3: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: D23.3, D23.4 — LLP: responsibilities and penalties of designated partners, vacancy, adjudication, investigation, winding up.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Kavya (she), Nilofer (she), Kite Graphics LLP; Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -57,7 +57,7 @@ N013 · All five.
 N014 · Without two designated partners, or without at least one resident in India, the penalty is ten thousand rupees. And then a hundred for each day. Up to how much for the LLP? A lakh. For each partner fifty thousand.
 > 3 C: "no 2 designated, or no resident: ₹10,000 + ₹100 a DAY · up to ₹1 LAKH ( LLP ), ₹50,000 ( partner )"
 
-N015 · And if they only filed the paper late, it's half of that. Five thousand, and up to fifty thousand.
+N015 · And if they had the designated partners but only filed the notice late, the penalty is half of that. Five thousand, and up to fifty thousand.
 > 3 C: "consent filed late: ₹5,000 + ₹100 a DAY · up to ₹50,000 ( LLP ), ₹25,000 ( partner )"
 
 N016 · Kite had no designated partners for fifty continuing days after the default began. How much would the penalty be?
@@ -72,37 +72,37 @@ N018 · But Kite's small. What did the small ones get?
 N019 · Half. Seven thousand five hundred.
 > 3 B: "₹7,500"
 
-N020 · And who else gets this half?
+N020 · And who else gets this half, start-ups, or LLPs from abroad?
 > 3 C: "half also for ?" · H: 4 s
 
 N021 · Start-ups.
 > 3 C: "START-UP LLPs"
 
-N022 · The two yearly papers have a second chance. If you hand them in within thirty days of the officer's letter, do you still pay a penalty?
+N022 · For the two annual filings to the Registrar, there is a second chance. If you hand them in within thirty days of the officer's letter, do you still pay a penalty?
 > 3 C: "yearly ACCOUNT and RETURN handed in within 30 DAYS of notice → penalty?" · H: 4 s
 
 N023 · No, nothing.
 > 3 C: "✗ NO penalty"
 
-N024 · Kavya thinks the officer's wrong. Whom can she turn to, and how long does she have?
+N024 · Kavya thinks the officer's wrong. Can she turn to the Regional Director, or only to a court? And has she got thirty days, or sixty?
 > 3 C: "appeal against the penalty → to ? within ? days" · H: 5 s
 
 N025 · To the Regional Director, within sixty days.
 > 3 C: "REGIONAL DIRECTOR · 60 DAYS"
 
-N026 · And after an order she's got ninety days to pay. If not, it becomes a crime.
+N026 · And after an order she's got ninety days to pay. If she fails to pay within ninety days, it becomes a criminal offence.
 > 3 C: "not paid within 90 DAYS → crime: fine, for partners also prison up to 6 MONTHS"
 
 N027 · And if the LLP commits an offence and a partner consented to it, who is liable?
 > 3 C: "offence with a partner's CONSENT or neglect → who's guilty?" · H: 4 s
 
-N028 · Both. The LLP and he.
+N028 · Both. The LLP and that partner.
 > 3 C: "the LLP AND that partner"
 
 
 ## An inspector at the door
 
-N029 · If something's really wrong, the Government may send an inspector. Who can bring that about? A court, the Tribunal. And how many of the partners?
+N029 · If something's really wrong, the Government may send an inspector. Who can bring that about? A court, the Tribunal, or the partners themselves. And how many of the partners, a fifth or a half?
 > 4 C: "CENTRAL Government INSPECTOR to investigate: ordered by COURT · TRIBUNAL · or asked by ? of the partners" · H: 4 s
 
 N030 · A fifth of them.
@@ -120,13 +120,13 @@ N032 · Four.
 N033 · Now, how does an LLP come to an end? There are two ways: the partners wind it up themselves, or the Tribunal orders it.
 > 5 C: "LLP ends: 1. VOLUNTARY · 2. by the TRIBUNAL"
 
-N034 · If they want it themselves, how many of the partners have to be for it?
+N034 · If they want it themselves, do more than half of the partners have to be for it, or three quarters?
 > 5 C: "VOLUNTARY: resolution by at least ? of the partners" · H: 4 s
 
 N035 · Three quarters.
 > 5 C: "3/4"
 
-N036 · And within how many days does this go to the Registrar?
+N036 · And does this go to the Registrar within thirty days, or within sixty?
 > 5 C: "→ REGISTRAR within ? days" · H: 4 s
 
 N037 · Thirty.
@@ -144,7 +144,7 @@ N040 · When does the Tribunal close it? If it can't pay its debts. If the LLP h
 N041 · Six months.
 > 5 C: "6 MONTHS"
 
-N042 · If it's acted against the country. If it hasn't filed its yearly papers for how many years running?
+N042 · If it's acted against the country. If it hasn't filed its yearly papers for how many years running, three or five?
 > 5 C: "acted against the COUNTRY · no yearly papers for ? years running" · H: 4 s
 
 N043 · Five.

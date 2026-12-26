@@ -87,7 +87,7 @@ N022 · Who throws out what doesn't fit? He doesn't have to do it himself. His d
 
 ## Three ways it can end
 
-N023 · So Shivappa's letter fell through the sieve, or rather, it stayed in it. The bank answers within fifteen days. And now? The Ombudsman first tries to bring the two together. If they agree, what's that called?
+N023 · So Shivappa's letter passes the check, and it goes to the bank. The bank answers within fifteen days. And now? The Ombudsman first tries to bring the two together. If they agree, what's that called?
 > 4 C: "End 1: both agree = ?" · H: 5 s
 
 N024 · A settlement. That's what he likes best, and Savitri too.
@@ -96,7 +96,7 @@ N024 · A settlement. That's what he likes best, and Savitri too.
 N025 · If they don't, he decides himself. He writes it down with reasons. What's that called? The word begins with an A.
 > 4 C: "End 2: he decides, with reasons = A…?" · H: 5 s
 
-N026 · An award. And the third end is the rejection. A paper offered three months as the time for the award. Must he be ready in three months?
+N026 · An award. And the third end is the rejection. One exam question gave three months as the time limit for passing an award. Must the Ombudsman decide within three months?
 > 4 C: "2 AWARD · 3 REJECTION · must an award come within 3 months?" · H: 5 s
 
 N027 · No. There's no such limit in the scheme. Don't let anyone talk you into it.
@@ -105,7 +105,7 @@ N027 · No. There's no such limit in the scheme. Don't let anyone talk you into 
 
 ## The two lids
 
-N028 · You know the two lids. Loss up to thirty, trouble up to three. Now a sum. Somebody's lost thirty-six lakh because of the bank, and for his trouble he asks for four. How much can the award give him at most, altogether?
+N028 · You already know the two limits: up to thirty lakh for loss, and up to three lakh for trouble. Now a sum. Somebody's lost thirty-six lakh because of the bank, and for his trouble he asks for four. How much can the award give him at most, altogether?
 > 5 C: "Claims: loss ₹36 lakh, harassment ₹4 lakh → maximum award = ?" · H: 12 s
 
 N029 · Thirty-six is cut down to thirty. Four is cut down to three. Together, thirty-three lakh.
@@ -141,7 +141,7 @@ N037 · Thirty again. So the award isn't binding on the bank until the customer'
 
 ## One step up
 
-N038 · And if either side isn't happy with the award? Then there's one step up. Inside the RBI there sits an Executive Director who's responsible for the protection of customers. He's the appellate authority. In the old days it was a Deputy Governor. What was the answer again for today?
+N038 · And if either side isn't happy with the award? Then there's one step up. Inside the RBI there sits an Executive Director who's responsible for the protection of customers. He's the appellate authority. In old books it's a Deputy Governor. So if both stand in the options, which one do you tick?
 > 7 C: "APPELLATE AUTHORITY: Governor / Deputy Governor / EXECUTIVE DIRECTOR?" · H: 5 s
 
 N039 · The Executive Director, in charge of consumer education and protection.
@@ -183,7 +183,7 @@ N049 · No. One step, and that's it.
 N050 · Last, a small thing. The RBI can switch the scheme off, all of it, or only some clauses, and even for a single bank. Does it have to ask the government in Delhi?
 > 8 C: "SUSPENSION of the scheme: RBI needs the Central Government's consent?" · H: 6 s
 
-N051 · No. It does it with its own order, and it can make it longer too.
+N051 · No. The RBI can suspend the scheme by its own order, and it can extend that suspension too.
 > 8 C: "✗ RBI's OWN ORDER, may extend it"
 
 
@@ -201,7 +201,7 @@ N054 · No.
 N055 · Question two. Did she come too late, on the fortieth day?
 > 9 C: "2. Day 40 → in time?" · H: 6 s
 
-N056 · She's in time. She may until the one hundred twentieth.
+N056 · She's in time. She has up to the one hundred twentieth day to complain.
 > 9 C: "✓ day 31 to day 120"
 
 N057 · Question three. How much can the award be, altogether, at most?
@@ -268,7 +268,7 @@ N075 · One.
 ## Upstairs from memory
 
 N076 · Now you go up the stairs alone. Four letters that are stopped, and one that isn't. Three ends. And one step up, with its days. What are they?
-> 11 C: "STOPPED · THREE ENDS · APPEAL → ?" · H: 22 s
+> 11 C: "STOPPED · THREE ENDS · APPEAL → ?" · H: 28 s
 
 N077 · A suggestion, a business decision, a quarrel at work, and what's already before a court. The police don't stop anything. Settlement, award, rejection. And up to the Executive Director in thirty days, plus thirty.
 > 11 M: "SCRUTINY first ( Deputy may reject ) | STOPPED: suggestion, commercial judgment, employee, vendor, bank against bank, court or tribunal, copy only · police does NOT stop | END: settlement · award, no deadline · rejection | CAPS: ₹30 lakh + ₹3 lakh, each alone | accept 30 days → bank complies 30 days | APPEAL: only against an award, 30 + 30 days, Executive Director, one stage · bank needs Chairman / MD · none if it sent no papers | SUSPENSION: RBI's own order"

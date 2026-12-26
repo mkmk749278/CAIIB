@@ -77,7 +77,7 @@ N019 · Then both are paid, and thirteen thousand is left over for him.
 
 ## And if nobody says anything
 
-N020 · Third case. The customer says nothing, the bank says nothing either. The money simply lies there. Then the calendar decides. The oldest debt first.
+N020 · Third case. The customer says nothing, the bank says nothing either. Neither side specifies which loan the money should clear. Then the calendar decides. The oldest debt first.
 > 4 C: "3rd, s. 61: NEITHER appropriates → in ORDER OF TIME, oldest first (time-barred or not)"
 
 N021 · In England there was a case about it, more than two hundred years ago, a man called Clayton. Since then every banker says, Clayton's rule.
@@ -116,13 +116,13 @@ N031 · Jacinta makes it short. For the boxes, she says. And don't argue in fron
 
 ## A debt is also worth something
 
-N032 · Now to the second thing, a debt given as security. Lobo comes in. A hotel owes him sixty thousand for nets, and he would like a loan. Can he give us this debt as security?
+N032 · Now let us move to the second topic of this class: giving a debt itself as security for a loan. Lobo comes in. A hotel owes him sixty thousand for nets, and he would like a loan. Can he give us this debt as security?
 > 5 C: "Lobo: the hotel owes him ₹60,000 → can this debt be SECURITY?"
 
 N033 · One can't lock it up. It's only a right to demand something. The Transfer of Property Act calls it an actionable claim.
 > 5 C: "ACTIONABLE CLAIM, s. 3 TRANSFER OF PROPERTY ACT: claim to an UNSECURED debt · or a beneficial interest in movables not in one's possession"
 
-N034 · If the debt is secured by a mortgage or a pledge, does it still count as an actionable claim?
+N034 · Take a guess on this exam favourite: if a debt is already secured by a mortgage or a pledge, does it still count as an actionable claim?
 > 5 C: "Debt secured by MORTGAGE, PLEDGE or HYPOTHECATION → actionable claim?" · H: 6 s
 
 N035 · No.
@@ -143,7 +143,7 @@ N038 · To transfer such a claim to somebody else is to assign it. Section one h
 N039 · No. In writing, and signed by the one who gives it.
 > 6 C: "WRITTEN instrument SIGNED by the transferor or his agent · ✗ oral"
 
-N040 · Whether he's paid for it or not doesn't matter. But one more step is missing. The hotel knows nothing yet. And if it now pays Lobo in good faith?
+N040 · Whether the bank pays consideration for the transfer or not does not matter. But one more step is missing. The hotel knows nothing yet. And if it now pays Lobo in good faith?
 > 6 C: "Debtor not told, pays the OLD creditor → valid?" · H: 6 s
 
 N041 · Then it has paid, and is free. The bank can't ask the hotel for the money again. So the bank writes to the hotel at once.
@@ -179,7 +179,7 @@ N049 · Life insurance too is given as security. But not by section one hundred 
 N050 · Section thirty-eight. And marine and fire insurance policies are also outside section one hundred thirty.
 > 7 C: "INSURANCE ACT, 1938, s. 38 · s. 130 does not apply to MARINE and FIRE policies"
 
-N051 · And then there's a policy with a curious name. A firm insures the life of its best man, because without him nothing works. The keyman policy. Who's the key man?
+N051 · Before we finish insurance policies, there is one special policy the exam asks about: a firm insures the life of its most important person, because without them the business suffers. The keyman policy. Who's the key man?
 > 7 C: "KEYMAN POLICY → who is the KEY MAN?" · H: 6 s
 
 N052 · An employee, or somebody who is otherwise tied to the business. The firm pays, and the firm gets the money.
@@ -188,7 +188,7 @@ N052 · An employee, or somebody who is otherwise tied to the business. The firm
 N053 · And tax? Usually money from a life insurance policy is free of tax. Here?
 > 7 C: "Keyman payout tax-free?" · H: 5 s
 
-N054 · No. Here it isn't.
+N054 · No, here the payout is taxable because it is a business policy.
 > 7 C: "✗ excluded from the life insurance exemption (Income-tax Act, 2025)"
 
 

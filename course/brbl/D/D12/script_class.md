@@ -84,7 +84,7 @@ N021 · Every partner, and he may copy, too.
 N022 · Somebody hires a boy for the shop, and there's nothing about it in the deed. Under what right can he do that?
 > 3 C: "no deed, a partner HIRES a helper → his right?" · H: 5 s
 
-N023 · Because he may take part in the business, and that's part of it.
+N023 · Because every partner has the right to take part in conducting the business, and hiring staff is part of that.
 > 3 C: "right to TAKE PART + usual way of business"
 
 
@@ -117,7 +117,7 @@ N031 · No. Interest on capital only comes out of the profit.
 
 ## Six per cent
 
-N032 · In June the boiler breaks. Chandrappa puts in fifty thousand on top, beyond what they'd agreed. That's no capital now. That's as if he'd lent it to the firm.
+N032 · In June the boiler breaks. Chandrappa puts in fifty thousand on top, beyond what they'd agreed. That is not capital. That's as if he'd lent it to the firm.
 > 5 C: "puts in MORE than the agreed capital = an ADVANCE"
 
 N033 · For this he gets interest, even if nobody's talked about it, six per cent a year. How much is that on his fifty thousand?
@@ -147,10 +147,10 @@ N041 · One night the electricity fails, and the oil goes solid in the pipes. Ch
 N042 · Yes.
 > 6 C: "✓ firm must INDEMNIFY him"
 
-N043 · There are two such cases. What he spends in the ordinary, proper course of the business. And what he does in need, as a sensible person would do it.
+N043 · There are two such cases. What he spends in the ordinary, proper course of the business. And what he spends in an emergency to protect the firm, as a sensible person would.
 > 6 C: "firm pays back: 1. ORDINARY and PROPER conduct of business · 2. EMERGENCY, as a prudent person"
 
-N044 · The paper gives you four cases. Ordinary conduct. An emergency. He's earned something for himself. Or, always. Which two are right?
+N044 · In a past exam paper, four options were given: ordinary conduct, an emergency, earning a personal profit, or always. Which two are right?
 > 6 C: "which 2: ordinary conduct / private gain / emergency / always → ?" · H: 6 s
 
 N045 · Ordinary conduct, and emergency.
@@ -255,7 +255,7 @@ N075 · The firm's.
 N076 · Five. Asma wants to turn it into a bookshop. Vinod doesn't. May she?
 > 8 C: "Q5. = ?" · H: 4 s
 
-N077 · Then it isn't done. All have to want it.
+N077 · No, she cannot. All partners must agree to change the nature of the business.
 > 8 C: "✗ consent of ALL"
 
 

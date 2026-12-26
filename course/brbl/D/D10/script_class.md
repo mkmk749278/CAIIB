@@ -81,7 +81,7 @@ N020 · So what should Kavya do before she takes something in?
 N021 · Open the sack.
 > 3 C: "EXAMINE first"
 
-N022 · She may take the damage straight off the price. And if it's larger than the price? Then she can sue for the rest on top.
+N022 · When a buyer keeps the goods, she may deduct the damages straight from the price. And if it's larger than the price? Then she can sue for the rest on top.
 > 3 C: "deduct the loss from the PRICE · larger loss → also SUE ( section 59 )"
 
 
@@ -141,7 +141,7 @@ N037 · And yet the trader hasn't invented his rule. You walk through a market a
 N038 · No. The seller needn't tell you unpleasant truths. You've got eyes.
 > 6 C: "✗ no implied promise of QUALITY or FITNESS"
 
-N039 · But then come the exceptions. You say, I need a rope for a well of forty metres. You trust his knowledge, and he deals in ropes. It breaks at twenty.
+N039 · But then come the exceptions. You say, I need a rope for a well of forty metres. You trust his knowledge, and he deals in ropes. It breaks at twenty, so the seller is responsible because you relied on his judgment.
 > 6 C: "EXCEPTION 1: buyer tells the PURPOSE, relies on the seller's SKILL, he deals in such goods → FITNESS"
 
 N040 · And if you say, give me that brand there, Hercules, no other?
@@ -159,7 +159,7 @@ N043 · You looked at the bowl, and overlooked a crack as long as a finger. Can 
 N044 · Not about that. You ought to have seen it.
 > 6 C: "✗ not for what examination should show"
 
-N045 · And third, what's usual in the trade.
+N045 · And third, an implied promise can come from the usual custom of that trade.
 > 6 C: "EXCEPTION 3: USAGE of trade"
 
 N046 · There's a guarantee card with it, for one year. Does that wipe out what the Act promises?
@@ -279,13 +279,13 @@ N080 · Now the same thing, and she forgot the notice. The loss of twenty? The g
 N081 · She bears the loss. And the gain she has to give to the first buyer.
 > 9 C: "loss = SELLER · gain = FIRST BUYER"
 
-N082 · And the one who bought the second time, does he keep it?
+N082 · And does the second buyer get to keep the goods?
 > 9 C: "second buyer → good title?" · H: 3 s
 
 N083 · Yes, in any case.
 > 9 C: "✓ always"
 
-N084 · Beside the goods, she can go after the man himself. For the price, for damages, for interest.
+N084 · Besides rights against the goods, she can also sue the buyer personally. For the price, for damages, for interest.
 > 9 C: "against the BUYER: PRICE ( 55 ) · DAMAGES ( 56 ) · INTEREST ( 61 )"
 
 
@@ -318,7 +318,7 @@ N092 · Four. One pump has a scratch, though it was promised, no scratches. Is t
 N093 · Rather a warranty. Money, no sending back.
 > 10 C: "WARRANTY → damages"
 
-N094 · Five. He asked for a pump for salt water, and she recommended this one. It rusts away. What was wrong with it, in the words of the Act?
+N094 · Five. He asked for a pump for salt water, and she recommended this one. It rusts away. What was wrong with it, in the words of the Act? Not of good quality, or not fit for the purpose?
 > 10 C: "Q5. = ?" · H: 4 s
 
 N095 · Not fit for the purpose.
@@ -333,8 +333,8 @@ N096 · Six short ones. One. Which section's caveat emptor?
 N097 · Sixteen.
 > 11 C: "16"
 
-N098 · Two. The stipulation beside the main purpose?
-> 11 C: "Q2. = ?" · H: 3 s
+N098 · Two. The promise beside the main purpose, or in the words of the exam, the collateral stipulation?
+> 11 C: "Q2. = ?" · H: 5 s
 
 N099 · Warranty.
 > 11 C: "WARRANTY"

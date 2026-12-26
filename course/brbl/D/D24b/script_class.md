@@ -78,13 +78,13 @@ N019 · Some people can't be appointed at all. You know a few. Of unsound mind. 
 N020 · One was in prison for six months or more. For how many years after that is he shut out? Five.
 > 4 C: "5 YEARS"
 
-N022 · And if it was seven years of prison, or longer? Then it's much harder than five years. For how long is he barred?
+N022 · And if it was seven years of prison, or longer? Then it's much harder than five years. Is he barred for ten years, or for life?
 > 4 C: "prison 7 YEARS or more → barred for ?" · H: 4 s
 
 N023 · For life.
 > 4 C: "for LIFE"
 
-N024 · Then there's a door that hits honest people as well. Their company hasn't handed in its accounts. For how many years in a row?
+N024 · Then there is a disqualification rule that can catch honest directors too. Their company hasn't handed in its accounts. Is it enough if one year's missing, or does it take three in a row?
 > 4 C: "his company files no ACCOUNTS or RETURNS for ? years in a row" · H: 4 s
 
 N025 · Three.
@@ -93,7 +93,7 @@ N025 · Three.
 N026 · Or it's owed its depositors money for one year, or its debentures, or a dividend that was declared.
 > 4 C: "or defaults 1 YEAR on DEPOSITS · DEBENTURES · declared DIVIDEND"
 
-N027 · Then all its directors are barred for how long?
+N027 · Then all its directors are barred for how long, three years or five?
 > 4 C: "→ its directors barred for ?" · H: 4 s
 
 N028 · Five years.
@@ -105,7 +105,7 @@ N029 · And they lose their chairs in the other companies, but not in this one. 
 
 ## Must he own shares?
 
-N030 · Must a director own shares of the company?
+N030 · Must a director own qualification shares in the company?
 > 5 C: "must a DIRECTOR hold SHARES?" · H: 4 s
 
 N031 · Not by the Act of today.
@@ -123,7 +123,7 @@ N033 · Only if the articles ask for it.
 N034 · Mrs. Fernandes is popular. Eighteen companies have asked her already. How many may she take, at the most? Twenty.
 > 6 C: "20 ( section 165 )"
 
-N036 · And of these how many public ones?
+N036 · And of these how many public ones, ten or fifteen?
 > 6 C: "of these PUBLIC at most ?" · H: 4 s
 
 N037 · Ten.
@@ -147,7 +147,7 @@ N042 · Do alternate directorships — stand-in chairs — count too?
 N043 · Yes.
 > 6 C: "✓"
 
-N044 · Members may set a smaller number for their own directors. By which resolution?
+N044 · Members may set a smaller number for their own directors. By an ordinary resolution, or by a special one?
 > 6 C: "members fix a SMALLER number → by ?" · H: 4 s
 
 N045 · A special one.
@@ -177,13 +177,13 @@ N051 · Is the fee for a meeting inside that?
 N052 · No, it comes on top.
 > 7 C: "✗ outside"
 
-N053 · Who counts as key managerial personnel, K-M-P? The managing director or chief executive, the company secretary, and the chief financial officer.
+N053 · While we are on top management, who counts as key managerial personnel, or K-M-P? The managing director or chief executive, the company secretary, and the chief financial officer.
 > 7 C: "KEY MANAGERIAL PERSONNEL: MD or CEO · COMPANY SECRETARY · CFO"
 
 
 ## I'm going. You're going.
 
-N054 · A director writes on the second of June, I'm resigning on the first. The letter arrives on the sixth. Since when's he out?
+N054 · Now back to exits—suppose a director writes on the second of June, I'm resigning on the first. The letter arrives on the sixth. Since when's he out?
 > 8 C: "RESIGNATION: date in the letter 1 JUNE, received 6 JUNE → out from ?" · H: 5 s
 
 N055 · Since the sixth. The later of the two dates counts.
@@ -216,7 +216,7 @@ N063 · And whom can't they throw out like this? The one whom the Tribunal put t
 
 ## What he owes
 
-N064 · What does a director owe the company, as long as he's there? He keeps to the articles. He's honest, careful, and he decides for himself.
+N064 · Before we wrap up, what duties does a director owe the company while in office? He keeps to the articles. He's honest, careful, and he decides for himself.
 > 9 C: "DUTIES ( section 166 ): by the ARTICLES · GOOD FAITH · CARE and SKILL · INDEPENDENT judgment"
 
 N065 · Whom does he have to think of? Only of the shareholders?

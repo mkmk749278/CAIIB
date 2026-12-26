@@ -1,0 +1,150 @@
+<title>D13b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D13b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D13b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Behind the camera + One single cell + Three rows + Turning the screws + Which one for what? + Ninety-nine percent + Why did you say no? + Pepper and turmeric + The quick round + Screwed shut (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "Yazhini has unscrewed the back. Everybody bends over it. There's a small green board, and on it a chip, as large as a fingernail. Where are the cells? asks Swathi. They said it has a brain. There are only numbers in there, says Yazhini. Numbers that you can turn, like little screws. In the beginning they're all set wrong. Learning means, turning the screws until it's right. That's the whole secret. Today you'll calculate one of these cells yourself, and count the screws. For that you need the calculator, and nothing else. How do you decide whether a chilli is dry? You look at two things. How light it feels, and how dark it is. The weight tells you a lot, the colour less. So you give both a different importance. Such a cell does exactly that. Each sign comes in as a number. Each one is multiplied by its importance. This importance is called a weight. Not kilos, importance. Then a small number is added, or taken off, no matter what came in. That's the bias. Think of a strict examiner who takes three marks off everybody. Calculate it. The dryness is zero point eight, its weight is two. The brightness is zero point five, its weight is minus one, because bright speaks against dry. And the bias is minus zero point three. What comes out? One point six, minus a half, minus zero point three. Zero point eight. And whoever forgets the bias gets one point one. That's the wrong option in the exam. Now comes a small gate. It lets through everything above zero. What's below zero, it makes zero. This gate is called an activation function, and this one here is called ReLU. What comes out for our zero point eight? And what if it had been minus zero point four? Zero point eight stays. Minus zero point four becomes zero. What's the gate good for? Without it, a hundred layers in a row would only be one long sum, no cleverer than a single one. The gate lets it learn curves, and not only straight lines. There's an even simpler gate, a switch. The first cell that was really built had one, Rosenblatt's perceptron of nineteen fifty-eight. From a certain value on it says one, otherwise zero. Our value is zero point eight. The limit is at one half. What does it say? One. Dry. One cell can't do much. So you put many next to each other, and in rows one behind the other. At the front the input signals come in, at the back the answer comes out, and the rows in between are called hidden because nobody sees them from outside. And if there are many hidden rows, one behind the other? What does the exam call learning with such a network? Deep learning. That's all that's behind the big word. Now count the screws. Yazhini's small network has four signs in front, five cells in the middle, and two in the back, dry and wet. Every cell in the middle is connected to all four signs. How many weights are there between the first and the second row? Twenty. And every cell also has its own bias. So plus five. And from the middle to the back? Ten, and two biases. Twelve. Altogether thirty-seven. Check it the other way round. Thirty weights, seven biases. Whoever says thirty has forgotten the biases. A chat program doesn't have thirty-seven, it has many billions. But each of them is such a little screw. So what's the role of the weights in such a network? They say how strong a signal passes on from one cell to the next. And are they fixed? They're changed while it learns. How does it learn, then? In the beginning all the screws are set by chance. A picture comes in, a wet chilli. The network says, dry. Wrong. How wrong? For that there's a number, the loss. Large means very wrong. And now the trick. The mistake runs backwards through the network, from the back to the front. At every screw it asks, how much are you to blame? Because the error travels backwards through the layers, the method is called back, and propagation. Then each screw is turned a little, in the direction in which the mistake gets smaller. Imagine that you're standing on a hill in fog and want to get down. You feel with your foot where it slopes, and take a step. That's called gradient descent. How large should the step be? That size is called the learning rate. If it's huge, you jump over the valley and up the other side. If it's tiny? Then it takes for ever. And it does that for all four thousand pictures. Then it starts again from the beginning, a hundred times. Repeat the training cycle with me: guess, check how wrong, go backwards, and then? Turn a little. And the next picture. There isn't only one kind. For a table with rows, for example loan applications, the simple one is enough, as you've just calculated it. For pictures there's a special one. It goes over the picture with a small window, piece by piece, and looks for edges, spots and wrinkles. Convolutional neural network. CNN. For things that come one after the other there's another one. The temperature every hour, the words of a sentence, the price every day. It remembers what was just before, and it's called a recurrent neural network, RNN. So your phone guesses the next word while you type. Is that a network for pictures, or this one? This one. Recurrent means, it keeps coming back. And for language today people use the transformer. It doesn't read word by word, it looks at the whole sentence at once. Thulir's camera. The hourly temperature in the dryer. The chat with the farmers. Which one for each? CNN, RNN, transformer. Two more, with nice stories. In the first one, two networks play against each other. One paints false banknotes, the other has to spot them. Both get better and better, until the pictures look real. That's a GAN, a generative adversarial network. The other packs a suitcase. It squeezes a picture down to a few numbers and unpacks it again. If what comes out doesn't look like before, something was odd. An autoencoder. A bank wants to find payments that don't look like all the others. The forger or the suitcase? The suitcase, the autoencoder. Whatever cannot be rebuilt well is odd. Yazhini laughs. Shall I tell you about my greatest disgrace? The first camera got ninety-nine percent right. I bought cake for everybody. Then we sent it to Guntur. In Guntur it got sixty right out of a hundred. The chillies there are longer and darker. What had it learned here, then? It had learned our chillies by heart. Not what dry means. That's overfitting. Like a pupil who learns the answers of last year's paper. And if it's bad at home and bad in Guntur as well? Underfitting. It hasn't understood anything yet, it's too simple. What helps against learning by heart? More pictures, from Guntur, from Byadgi. Stopping in time. A penalty for screws that are turned too far. And the one that the exam likes. It's called dropout. During practice, you switch off some of the cells by chance, each time different ones. Why does that help? No cell can rely on its neighbour, so all of them must learn something. And how do you notice it in time? You divide the pictures into three heaps. With the first, the training set, it learns. With the second, the validation set, you set the size of the steps. The third, the test set, it doesn't see until the very end. Why? Because it has to be new. Otherwise you test only its memory. Now there is one big worry for banks using these networks, so over to you, Swathi. Suppose your bank wants such a network to decide on loans. A tailor gets a no. He stands at your counter and asks, why? You don't know. In there are a million numbers, and none of them is called, too little income. That's why it's called a black box. There are tools that explain its decision afterwards. They say, in your case the income weighed most, then the old arrears. Their names are SHAP and LIME. Or you take something simpler, a decision tree that everybody can read. For loans that's often wiser. A case, five marks. Haveri Spice Eye builds a camera for spices. A second program monitors the moisture in the store every hour for thirty days. Its small network has three signs in front, six cells in the middle, two in the back. At home it's right ninety-eight times out of a hundred, in Hubballi only sixty-one. One. Which kind of network for the spice camera, and which for the hourly moisture? CNN, and RNN. Two. How many numbers does the small network have to learn? Twenty-four and fourteen, thirty-eight. Three. What's wrong, and name one remedy. Overfitting. More pictures from Hubballi, or dropout, or stop earlier. Four. A buyer asks why the machine rejected his lot. What makes it hard to explain, and what helps? The black box. SHAP or LIME. Five. Which heap of pictures must nobody touch until the end? The test set. Six short ones. One. McCulloch and Pitts drew the first model of a nerve cell in nineteen forty-three, on paper. Which one did Rosenblatt really build, in nineteen fifty-eight? The perceptron. Two. The mistake runs backwards. Name? Backpropagation. Three. The middle rows? Hidden layers. Four. ReLU of minus seven? Zero. Five. How large the step is, what's that called? Learning rate. Six. Forger against detective? GAN. Yazhini screws the back on again. One screw is left over. Before you go, how does a cell calculate, how does the whole thing learn, and what do you do if it learns by heart? Times weight, plus bias, through the gate. Guess, measure, go back, turn. And more examples, or switch cells off. Calculate at home. Five signs in front, four cells in the middle, one in the back. How many screws? The leftover screw lies on the bench. Kabir looks at it. The dryer switches itself off when it's dry, that's fine, he says. But who tells it to? Is there somebody in there? In a way, says Yazhini. And next week it's going to walk."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

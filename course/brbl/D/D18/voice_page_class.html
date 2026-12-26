@@ -1,0 +1,150 @@
+<title>D18 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D18 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D18/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The pen in the old hand + The outer wall + Six drawers + Beyond the wall + A name of one's own + Where the post comes + To move a wall + Hampi by jeep + The quick round + One line (N001–N092)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N092", "text": "Biscuits, it says on the paper. And everything else. Mr. Sadashiva holds the pen now, and he's crossed out the second half. Why? asks Raghu. If it's in there, I can do whatever I like. Imagine you're Priyanka, says the old man. You lend money for biscuits. And then he opens a cinema with it. Would you want to know beforehand what this fellow's allowed to do? For that there's a paper, and it's the most important one that a company has. Think of a house. There's an outer wall, and inside there are rules, who washes up, who has the key. The wall's the memorandum. The house rules are the articles. The memorandum's also called the charter. It tells the world outside, that's me, and this far I go. A customer brings both to open an account. You'd like to know what business it's allowed to do. Which one do you open? The memorandum. And who's allowed to sign for it, and how the directors are chosen? The articles. In the memorandum there are six drawers. We'll fill them for Tengina. The first one. What's it called? At the end of the name something must stand. For a public one it's the word Limited. And for Raghu's private one? Private Limited. And for a public one, Limited. Which companies don't have to write Limited at the end? The section eight ones. The second drawer. Where's it at home? Does the whole address stand there? No, only the State. Karnataka. The third. What's it there for? In the old Act there were three heaps in here. Main objects, ancillary ones, other ones. The option's still in the papers. Today? Gone. There's only the object, and what's needed for it. That's why he crossed out everything else. The fourth is the liability clause: how much can the members lose? The fifth. How much capital may it issue at the most? That's called authorised capital, or nominal capital. The company has issued only half of it. Which of the two numbers stands in the memorandum? The most that it's allowed. The authorised one. Raghu's written ten lakh, in shares of ten rupees. How many shares can he issue at the most? One lakh. And the sixth, the association. Those who found it write, we want this company, and each one takes at least one share. In a One Person Company, there is one more clause naming the nominee. Now shut your eyes. Six drawers. Name, and? The office with its State, and the objects. Then liability and capital. And at the end the association. Tengina may make biscuits. The directors sign a contract to build a railway. Everybody's for it, even all the shareholders. Is it bound? No. What's outside the objects is void, from the beginning. Nobody can put it right, not even all of them together. Ultra vires, that's Latin for beyond the powers. The old case for it's about railway carriages, Ashbury against Riche, eighteen seventy-five. And if they've only broken a house rule? The articles say, two must sign, and only one signed. That they can put right, by a special resolution. And who's above whom? The Act, the memorandum, the articles. Which one wins? The Act first. Then the memorandum. Then the articles. Now let's look closely at the name and office rules. Raghu wants a name, but there's a Tengina Food in Kochi already. May he? No. And Karnataka Government Biscuits? Only with the Government's approval. He asks the Registrar to keep this name for him. A new company gets twenty days. A company that only wants to change its name gets sixty. Somebody with a registered trade mark says, that's my name. He has three years to complain. And if he's right, how long does the company have to change it, three months or a year? Three months. And if it doesn't do it? Then the Government gives it a name. And for two years after a change the old name still has to stand beside the new one. For you at the bank that's a gift. Why? You can see who it was before. Next, the registered office. Within how many days of incorporation must a company have a registered office to receive notices? Thirty days. It moves to another street. Within how many days does it tell the Registrar? In the old text it says fifteen. Thirty as well. The name has to stand outside every office, and on every letter, every hundi and every promissory note. If it's missing, that costs a thousand rupees a day, at the most a lakh. Three years later Raghu really wants to make soap. That isn't in the objects. Is an ordinary resolution enough to put it in, or must it be a special one? A special resolution, and the Registrar has to register it. Until it's registered, does it count? No. And one thing in the memorandum's easier. More capital, from ten lakh to twenty. What's enough for this? An ordinary one. He wants a new name. A special resolution, and the Central Government's approval. He only drops the word private, because he's becoming public? Central Government approval is not needed for just adding or dropping the word private. He's moving from Karnataka to Goa. Now a special resolution isn't enough. Somebody above him has to say yes. The Registrar in Goa, or the Central Government? The Central Government. And before that, the creditors have to be paid, or secured, or have said yes. That's you. And now a company that's collected money from the public for one purpose, and hasn't used it up. It wants to do something else with it. Is a special resolution enough for this? No. It must also announce it in the newspapers, and whoever's against it must be able to get out. New name, more capital, another State. Which resolution each time? Special, ordinary, special. A case, five marks. In Hampi, Sharada has a company, by its objects for guided tours. One. It buys a jeep for the tours. Allowed? Yes, it's needed for that. Two. It buys a granite quarry, and all the members clap. Is that contract good? Void. Three. It wants to run hotels from next year. What first? A special resolution. Four. In its memorandum there's no street, only Karnataka. Is there something missing? No. Five. It moves to Hyderabad, and owes the bank five lakh. What must happen with the bank's five lakh first? Paid, secured, or have agreed. Six short ones. One. How many clauses? Six. Two. What's the capital called that it may issue at the most? Authorised capital. Three. The memorandum against the articles. Which one wins? The memorandum. Four. The name held for a new company. How many days? Twenty. Five. Can members approve an ultra vires contract later? No. Six. Must every company write Limited behind its name? No, section eight ones needn't. The making and selling of foods from coconut. That's what's standing there in the end. With that you can make biscuits, says Mr. Sadashiva, and oil. But no cinema. Tell me the six drawers, and what happens beyond the wall, and how you move it. Name, State, objects. Then liability, capital, association. Beyond the wall it's void, and nobody can save it. And you move it by a special resolution, only the capital by an ordinary one. If you were a company, what would your objects clause be? One line only. And who may sign? asks Kavya. Who's the boss? And if Raghu wants to sell his shares to a stranger? Nothing about it's in the memorandum. No, says Mr. Sadashiva. For this we need the house rules."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

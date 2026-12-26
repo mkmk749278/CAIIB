@@ -1,6 +1,6 @@
 # A03 · "Where Should This Region Be in Ten Years: Strategic Direction, Process, Levels, and Grand Moves" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/7/8.5/8; r2 Gemini 3 8/8/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8 / 8 / 9 / 9 · Gemini 3 r4: 9 / 8 / 9 / 9 · Gemini 5 r5: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: A1.7 — Strategic Management (direction, process, three levels, corporate grand strategies, and Ansoff's growth matrix).
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Chitravati Commercial Bank, Anantapur (Sulochana, Maheshwar, Nalini).
@@ -84,7 +84,7 @@ N019c · Where shall we play? In small shops in Karnataka and Goa: that is Arena
 
 > 1 C: "Strategy Diamond (1–2): Arenas (where active) · Vehicles (how to get there)"
 
-N019d · Why will a shopkeeper choose us? His money reaches him in one hour: that is Differentiators. What comes first, and how fast? Hubballi this year, Goa the next: that is Staging. And how will we earn from it? A small fee on each payment: that is Economic Logic. Take away one of the five, and the plan falls down.
+N019d · Why will a shopkeeper choose us? His money reaches him in one hour: that is Differentiators. What comes first, and how fast? Hubballi this year, Goa the next: that is Staging. And how will we earn from it? A small fee on each payment: that is Economic Logic. Take away even one of the five, and the whole strategy falls apart.
 
 > 1 C: "Strategy Diamond (3–5): Differentiators · Staging (speed & sequence) · Economic Logic (returns)"
 
@@ -172,7 +172,7 @@ N039 · Harsha writes the ladder from top to bottom: Corporate, Business, Functi
 
 > 1 C: "Hierarchy: Corporate > Business > Functional · What about Social / Tactical?"
 
-N040 · Nowhere on this ladder, says Ranjani. Tactical and operational are levels of planning, not of strategy. And social strategy is no level at all.
+N040 · Nowhere on this ladder, says Ranjani. Tactical and operational are levels of planning, not of strategy. And social strategy isn't a strategy level at all.
 
 > 1 C: "NOT a strategy level: Social strategy · Tactical & Operational = planning levels, not strategy levels"
 
@@ -194,11 +194,11 @@ N044 · All four are about the whole family of businesses. How one business figh
 
 > 1 C: "Corporate Grand Strategies = whole portfolio (distinct from single-SBU Porter strategies)"
 
-N045 · The retail arm is steady, so let us begin there. Stability means that we keep our size and run better. You can simply change nothing. You can pause after years of fast growth, and proceed with caution. Or, when a healthy business has one bad year, you trim a few expenses to hold up the profit, and wait for the good year to come back. That is called the profit strategy.
+N045 · The retail arm is steady, so let us begin there. Stability means that we keep our size and run better. You can simply keep things running as they are. You can pause after years of fast growth, and proceed with caution. Or, when a healthy business has one bad year, you trim a few expenses to hold up the profit, and wait for the good year to come back. That is called the profit strategy.
 
 > 1 C: "1. Stability: No change · Pause / proceed with caution · Profit"
 
-N046 · The payments business is running fast, so the second is Growth, or Expansion. There are four roads to it. Mandovi Bank can buy the company that makes its payment software, or a rival: that is Integration. It can enter a new line, say insurance: that is Diversification. It can join hands with a telephone company: that is Cooperation. Or it can open in Dubai: that is Internationalisation.
+N046 · The payments business is running fast, so the second is Growth, or Expansion. There are four roads to it. Mandovi Bank can buy the company that makes its payment software, or a rival: that is Integration. It can enter a new line, say insurance: that is Diversification. It can tie up with a telecom company: that is Cooperation. Or it can open branches in Dubai: that is Internationalisation.
 
 > 1 C: "2. Growth / Expansion: Integration · Diversification · Cooperation · Internationalisation"
 
@@ -226,7 +226,7 @@ N050 · Now the third grand strategy, for when a business is bleeding money: Def
 
 > 1 C: "3. Defensive / Retrenchment: Turnaround → Divestment → Liquidation"
 
-N051 · First comes Turnaround. The unit is losing money, so you cut the waste and repair the work until the decline turns, and the unit is saved. Second, if turnaround fails, comes Divestment: selling off that one weak division while the parent company keeps running. Creating a separate new entity and giving its shares to parent shareholders is a spin-off divestment.
+N051 · First comes Turnaround. The unit is losing money, so you cut waste and fix its operations until performance turns around and the unit is saved. Second, if turnaround fails, comes Divestment: selling off that one weak division while the parent company keeps running. Creating a separate new entity and giving its shares to parent shareholders is a spin-off divestment.
 
 > 1 C: "Turnaround (reverse decline) · Divestment (sell one unit, parent lives; spin-off = separate new entity)"
 
@@ -345,6 +345,7 @@ N080 · Combination, and sequential, because one follows the other. Mandovi Bank
 ## From memory
 
 N081 · Now without looking anywhere. Say Wheelen and Hunger's four stages of strategic management in exact order. Then say the three levels of strategy from top to bottom.
+ · H: 22 s
 
 > 1 C: "4 stages in order · 3 strategy levels top to bottom" · H: 15 s
 

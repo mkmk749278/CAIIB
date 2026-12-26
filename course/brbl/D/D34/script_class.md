@@ -36,7 +36,7 @@ N006 · And what's data? People think of columns of numbers. But a photo, a voic
 N007 · All of that. Information, facts, instructions, in a form that a computer can work on. In any form. It stands in section two, sub-section one, clause o.
 > 2 C: "DATA ( section 2 ( 1 )( o ) ): information, facts, concepts, INSTRUCTIONS, prepared for a COMPUTER, in ANY form"
 
-N008 · Four statements in the exam. Any form. Pictures, sound, signals too. Only money matters. Also when it's printed out. Which one's wrong?
+N008 · Here are four statements from an exam question on data: it can be in any form, it includes pictures, sound, and signals, it covers only financial matters, and it counts even when printed out. Which one is wrong?
 > 2 C: "1. any form · 2. pictures, sound · 3. only FINANCIAL records · 4. also a PRINTOUT → wrong = ?" · H: 6 s
 
 N009 · The third.
@@ -48,7 +48,7 @@ N010 · Is Nagaveni's little calculator a computer under this Act?
 N011 · No. It can't be programmed.
 > 2 C: "✗"
 
-N012 · Whoever sends is the originator. Whoever's meant to get it, the addressee. And the ones in between, the phone company, the mail server, the payment site?
+N012 · Whoever sends is the originator. Whoever's meant to get it, the addressee. And what legal word does the Act use for the ones in between, like the phone company, the mail server, or the payment site? An agent, or an intermediary?
 > 2 C: "sends = ORIGINATOR · meant to get it = ADDRESSEE · in BETWEEN = ?" · H: 4 s
 
 N013 · Intermediary.
@@ -84,7 +84,7 @@ N021 · The exam swaps these two again and again. Creates the signature. Checks 
 N022 · Private, public, public.
 > 3 C: "PRIVATE · PUBLIC · PUBLIC"
 
-N023 · And how does she know that nobody changed a letter in it afterwards? For this there's the second trick. Out of the whole paper a machine makes one short number. If even one comma changes, the number changes completely. That's called?
+N023 · And how does she know that nobody changed a letter in it afterwards? For this there's the second trick. Out of the whole paper a machine makes one short number. If even one comma changes, the number changes completely. Is this shrinking formula called a hash function, or a private key?
 > 3 C: "whole paper → one SHORT number, changes if one COMMA changes = ? function" · H: 4 s
 
 N024 · A hash function.
@@ -123,7 +123,7 @@ N033 · Raghu offers biscuits by e-mail, and the shop answers, yes, please. Is t
 N034 · It is. It isn't worth less because it was electronic.
 > 4 C: "✓ section 10A"
 
-N035 · Remember three sections. Four says that electronic records count. Five says that electronic signatures count. Ten A says that electronic contracts count. Now without looking. Which one is for signatures, and which one for contracts?
+N035 · Remember three sections. Four says that electronic records count. Five says that electronic signatures count. Ten A says that electronic contracts count. Now test your memory: which section is for electronic signatures, and which one is for electronic contracts?
 > 4 C: "4 RECORDS · SIGNATURES = ? · CONTRACTS = ?" · H: 5 s
 
 N036 · Five for signatures, ten A for contracts.
@@ -138,7 +138,7 @@ N038 · It may. That's called electronic governance, section six.
 N039 · And now the trap. Raghu tries to force the village office to accept his papers by e-mail. Can he?
 > 4 C: "can RAGHU insist that an office accepts E-MAIL?" · H: 4 s
 
-N040 · No. It may, but it needn't.
+N040 · No. The Government may accept e-mails, but it does not have to, and nobody can force it to.
 > 4 C: "✗ no RIGHT to insist ( section 9 )"
 
 N041 · Your bank has to keep papers for eight years. Are electronic ones enough?
@@ -165,10 +165,10 @@ N046 · No. A will has to be on paper.
 N047 · And a trust?
 > 5 C: "a TRUST?" · H: 4 s
 
-N048 · Neither.
+N048 · No, a trust does not count either.
 > 5 C: "✗ TRUST"
 
-N049 · And now the three where the old answers are wrong since the twenty-sixth of September, twenty twenty-two. A paper for selling a house. Does this Act count for it today?
+N049 · And now the three where the old answers are wrong since the twenty-sixth of September, twenty twenty-two. A paper for selling a house. Is it still shut out today, or does this Act count for it?
 > 5 C: "changed on 26 SEPTEMBER 2022: contract to sell a HOUSE → electronic today?" · H: 4 s
 
 N050 · Earlier it was shut out. Since the change it's covered.
