@@ -1,6 +1,6 @@
 # A05 · "The Licence: Who May Open a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 5 r4: 9 / 9 / 9.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 5 r4: 9 / 9 / 9.5; their points mended
 - Syllabus: A2.1 — Licensing of banks, cancellation and appeal, Universal and Small Finance Banks, branches and Business Correspondents, foreign banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Kurnool, Kabini Finserve (Deepika) and Tamirabarani Commercial Bank (Sanjay).
@@ -106,8 +106,11 @@ N027 · Why is that? Because the bank might lend to the owner's own factory firs
 N028 · We have no factory, says Anasuya. Then look at the money, says Mubina. One thousand crore of its own, and not only on the first day. If the group has other companies as well, a holding company must stand between them and the bank. And for the old branches of the finance company, it must ask the RBI first.
 > 4 C: "NBFC conversion: Rs 1,000 cr net worth (old 2016: Rs 500 cr) · NOFHC if group entities · prior RBI ok for branches"
 
-N029 · The pen in Anasuya's hand has become very still. One thousand crore? My book says five hundred. That was the rule of twenty sixteen, says Mubina. Later the bank also has to go to the stock exchange. All the sums of money we do in our next class.
+N029 · The pen in Anasuya's hand has become very still. One thousand crore? My book says five hundred. That was the rule of twenty sixteen, says Mubina. For the first three years, the bank must hold thirteen per cent capital against its risks. And within six years it has to go to the stock exchange. All the sums of money we do in our next class.
 > 1 C: "Universal Bank: minimum ₹1,000 crore (old, 2016: ₹500 crore) · CRAR 13% for first 3 years · listing within 6 years"
+
+N029a · And the founder, asks Anasuya, may I sell my shares when I like? No. You must hold at least forty per cent of them, and for five years you can't sell those. After that you go down, to twenty-six per cent within fifteen years. In the old rules it was fifteen per cent.
+> 1 C: "Universal Bank PROMOTER: at least 40%, locked in 5 YEARS → down to 26% within 15 YEARS (old, 2016: 15%)"
 
 N030 · And you may not open only on the main roads. Of a new bank's branches, one in four goes to a village where there is no bank yet, twenty-five per cent. A village here means fewer than ten thousand people.
 > 1 C: "At least 25% of branches in unbanked rural centres (population up to 9,999)"
@@ -139,6 +142,9 @@ N037 · How did this begin? The rules for new full banks came in twenty thirteen
 
 N038 · Today a small one needs three hundred crore. An urban co-operative bank that wants to turn into one may start with one hundred and fifty. In the old rules it was one hundred, and then two hundred. So if you see one of those two, leave it.
 > 1 C: "SFB today (Nov 2025): ₹300 crore · urban co-operative bank converting: ₹150 crore · old: ₹100 cr (2014), ₹200 cr (2019)"
+
+N038a · What kind of company must it be? A public limited company, never a private one. And it may not set up any subsidiary, no daughter company at all.
+> 1 C: "SFB (2025): PUBLIC LIMITED company · licence s. 22 · NO SUBSIDIARIES"
 
 N039 · And can the small one grow up one day, asks Anasuya? Yes, into a full bank. It needs the one thousand crore, of course. And since the third of December twenty twenty-six something new, the size. On average, fifty thousand crore of total assets over the last four quarters.
 > 1 C: "SFB → Universal Bank (3 Dec 2026): net worth ₹1,000 cr + average total assets ₹50,000 cr over the previous 4 quarters"

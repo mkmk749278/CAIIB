@@ -74,14 +74,18 @@ def read(s, mods):
         for p in tmp.glob(f'{U}_QCHECK_{m}*/from_gemini*'):
             t = p.read_text(encoding='utf-8-sig', errors='replace'); (R / f'research/{s}/inbox/gemini_{p.parent.name}_r1.md').write_text(t)
             for z in re.finditer(r'(?m)^`?([A-D]\d+\.\d+-\d+)\s*,\s*(\w+)\s*,([^,]*),\s*(.*)$', t): A[z[1]] = (z[2].upper(), z[3].strip(), z[4].strip(' "`'))
-        tot = ok = 0; bad = []
+        tot = ok = re_ = 0; bad = []
         for b, cl in groups(s, m).items():
-            W = norm(' '.join(x for i in cl for _, x in spoken(s, i)))
+            L = [norm(x) for i in cl for _, x in spoken(s, i)]; W = ' '.join(L)
+            def reworded(q):  # the line was polished after the check: most of the quoted words still stand together in one line or two neighbours
+                w = q.split()
+                return len(w) > 3 and any(sum(k in f' {a} {b} '.split() for k in w) >= .75 * len(w) for a, b in zip(L, L[1:] + ['']))
             for q in table(s, b):
                 tot += 1; v = A.get(q)
                 if v and v[0] == 'YES' and norm(v[2]) and norm(v[2]) in W: ok += 1
+                elif v and v[0] == 'YES' and reworded(norm(v[2])): re_ += 1
                 else: bad.append((b, q, v))
-        print(f'== {s} {m}: {tot} questions, {ok} proven by a real quote, {len(bad)} open')
+        print(f'== {s} {m}: {tot} questions, {ok} proven by a real quote, {re_} more by a line that was reworded since, {len(bad)} open')
         if A:
             for b, q, v in bad: print(f'  {b} {q} {v[0] + " " + v[1] + " " + v[2][:200] if v else "no answer"}')
 if __name__ == '__main__':

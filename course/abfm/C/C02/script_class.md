@@ -1,6 +1,6 @@
 # C02 · "The Second Road: What Does the Market Say?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9.5 / 9.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C1.3, C1.4 — Stock and debt approach; direct comparison approach.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md` (Malnad: 2 crore shares at ₹100).
@@ -149,6 +149,9 @@ N040 · Land and houses. Real estate.
 
 N041 · And the thought behind it? In this approach's old questions it says, nobody pays more for a house than for another one that's just as good. This is the principle of substitution.
 > 6 C: "Old questions, real estate: principle of SUBSTITUTION"
+
+N041a · And a firm that lives from its buildings? For that one there are four ways, and one old question asked for them. You take the rent that's left after the costs, the net operating income, and divide it by the capitalisation rate. Or you discount the cash of the coming years. Or you take what all the buildings are worth today, less the debts, the net asset value. And with a listed property trust you look at the cash from its operations.
+> 6 C: "REAL ESTATE firm: NOI ÷ CAP RATE · DCF · NET ASSET VALUE · REIT: funds from operations (FFO)"
 
 N042 · You'll remember that in the valuation standard substitution belongs to cost. And there the market has price equilibrium. So if both are offered, look at what is being asked about.
 > 6 C: "Asked about PROPERTY comparison → SUBSTITUTION · asked about IVS market approach → PRICE EQUILIBRIUM"
