@@ -1,6 +1,6 @@
 # D14 · "Seventeen, and Better than His Father" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D13.1 to D13.4 — partnership: minor admitted to benefits, retirement, expulsion, insolvency and death of a partner.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); partners: her brother Chandrappa (he) and the cousin Basappa (he); Basappa's son Vikas, 17 (he); see `story_D.md` and `D_status.md`.

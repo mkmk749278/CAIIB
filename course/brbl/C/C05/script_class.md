@@ -1,6 +1,6 @@
 # C05 · "The Red Line" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8 / 9 / 9 / 9 · Gemini 3 r4: 9 / 9 / 9.5 / 9.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8 / 9 / 9 / 9 · Gemini 3 r4: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C3.1, C4.1, C4.4, C4.12 — why SARFAESI; who may use it.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.

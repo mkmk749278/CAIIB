@@ -1,6 +1,6 @@
 # D34b · "A Key with a Name on It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 9 / 8 · Gemini 3 r2: 9 / 8.5 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 9 / 8 · Gemini 3 r2: 9 / 8.5 / 9 / 9; their points mended
 - Syllabus: D27.2 to D27.4 — IT Act: attribution, acknowledgement, dispatch and receipt; Controller, certifying authorities, certificates, duties of subscribers.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Nagaveni (she); Raghu (he); Kavya (she); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.

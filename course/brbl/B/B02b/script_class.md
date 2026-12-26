@@ -1,6 +1,6 @@
 # B02b · "Five Crore and No Answer: Closer Checks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 8.5 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8.5 / 9 / 9.5 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 8.5 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8.5 / 9 / 9.5 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: B1.5, B1.6 — PMLA: enhanced due diligence; the Maintenance of Records Rules, 2005; information sharing.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Kaup Lighthouse Bank, Kaup (Savita, Naveen).

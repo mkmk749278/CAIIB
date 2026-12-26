@@ -1,6 +1,6 @@
 # D20 · "Which Paper Has a Leaf?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 8 / 9 / 8 · Gemini 3 r3: 8.5 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 8 / 9 / 8 · Gemini 3 r3: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D6.2 — green finance: instruments, green bonds, Masala bonds, benefits and costs.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.

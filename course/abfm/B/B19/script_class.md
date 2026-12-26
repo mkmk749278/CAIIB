@@ -1,6 +1,6 @@
 # B19 · "Two Hundred Pumps at Seven Thousand: Which Cost Counts?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9.5 / 9.5 · Gemini 5 r3: 9 / 9.5 / 9.5 / 9.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9.5 / 9.5 · Gemini 5 r3: 9 / 9.5 / 9.5 / 9.5; their points mended
 - Syllabus: B6.2 — Relevant cost; sunk, avoidable and opportunity cost; special order, make or buy, product mix, keep or drop.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md` and `B_status.md` 6 and 7 (pump 10,000 / 6,000; fixed share 2,500; dealer 7,000 for 200; special cost ₹1,00,000; casing 420 outside, 460 on our sheet). Case: Sirimane Fans, Sringeri taluk (Renuka, Ashfaq).

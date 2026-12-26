@@ -1,6 +1,6 @@
 # D33b · "That's Where It Starts" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r2: 9 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D26.4 to D26.6 — RTI: first and second appeal, complaints, powers of the commission, penalty.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Nagaveni (she), the bridge; Mr. Sadashiva (he); the information officer Mrs. Kulkarni (she) and the engineer Mr. Jadhav (he); see `story_D.md` and `D_status.md`.

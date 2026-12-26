@@ -1,6 +1,6 @@
 # D01 · "Between the Bench and the Table" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 8.5 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D1.1, D1.2, D1.11 — Hybrid finance: meaning, types, advantages and disadvantages; mezzanine finance.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers Private Limited, Coimbatore: Yazhini (founder, she); Kabir (partner, he); Mr. Ponnappa (mentor, he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.

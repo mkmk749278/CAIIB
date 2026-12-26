@@ -1,6 +1,6 @@
 # B06 · "Pay Lobo or Bearer: What Makes a Paper Worth Money" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r3: 8.5 / 9 / 9.5 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r3: 8.5 / 9 / 9.5 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: B2.1 — Negotiable Instruments Act, 1881: meaning, negotiation, indorsement, presumptions.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Lobo (net mender, he); see `story_B.md`. Case: Hebri Hills Bank, Hebri (Vimala, Harish).

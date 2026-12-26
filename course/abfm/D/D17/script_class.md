@@ -1,6 +1,6 @@
 # D17 · "Digging in Bills and Letters" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 8 / 9 / 9 · Gemini 3 r3: 8 / 8.5 / 9 / 8.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 8 / 9 / 9 · Gemini 3 r3: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: D5.3, D5.4 — data mining, aggregation, classification, clustering, association, text mining, visualisation.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Mandovi Bank and Thulir Dryers, Coimbatore: Swathi (she); Kabir (he); Mr. Ponnappa (he); see `story_D.md` and `D_status.md`.

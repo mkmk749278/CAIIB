@@ -1,6 +1,6 @@
 # D21 · "Three Hundred Thousand Megawatts" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 9 / 9 · Gemini 3 r3: 8.5 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 9 / 9 · Gemini 3 r3: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D6.4, D6.5, D6.6 — green finance in India: policy, progress, obstacles.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Mandovi Bank and Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi (she); see `story_D.md` and `D_status.md`.

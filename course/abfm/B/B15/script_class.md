@@ -1,6 +1,6 @@
 # B15 · "If One Number Is Wrong: Sensitivity and Scenarios" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini 3 r4: 8 / 8.5 / 9 / 8.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini 3 r4: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: B5.1 to B5.3 — Risk in capital budgeting; sensitivity analysis; scenario analysis.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Pump line as in B07 to B09: outlay ₹10 crore, sales ₹8 crore, cash costs ₹4.6 crore (variable 4.0, fixed 0.6), cash flow 3, 3, 3, 3, 4; 12 %; NPV ₹1.38 crore. Case: Ettinabhuja Lamps, Mudigere (Nagma, Cyrus).

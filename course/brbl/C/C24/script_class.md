@@ -1,6 +1,6 @@
 # C24 · "Thirty-Eight Thousand" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: C17.1–C17.6 — the Bankers' Books Evidence Act, 2026 (in force 1 October 2026), with the 1891 names as the old answers.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Rukmini (jute bags) paid Mr. Basavanth, a thread dealer, ₹38,000 into his account at the Tungabhadra Traders' Bank; he says it never came and has sued her; see `story_C.md` and `C_status.md`.
