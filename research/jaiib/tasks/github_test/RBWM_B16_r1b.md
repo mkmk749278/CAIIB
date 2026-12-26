@@ -72,7 +72,7 @@ An app writes, please transfer the instalment to the account of our service comp
 
 No.
 
-First she gets a sheet with everything on it. You have it from the class on loans. The key fact statement, with the yearly rate, in which all costs are contained.
+First she gets a sheet with everything on it. You have it from the class on loans. The key fact statement, showing the yearly rate that includes every fee and charge.
 
 If one helper works for several lenders, it must show all the suitable offers, without pushing her to one with a big green button.
 
@@ -90,7 +90,7 @@ Never. She must ask for it herself.
 
 Girija takes twenty thousand on Monday, and wants to return it on Tuesday, within the cooling-off period. What does she pay besides the twenty thousand? A penalty, or the interest for one day? (pause 9 seconds)
 
-Only the cost for the one day.
+Only the interest for that one day.
 
 Now look at this. Before Girija can read on, the app wants her contacts, her photos and her call list.
 
@@ -144,9 +144,9 @@ The bank must call for it at the latest when the borrower is a hundred and twent
 
 And once used, it is used. It does not fill up again, even if the borrower pays later.
 
-Not possible for credit cards, and for limits that turn over.
+This guarantee is not allowed for credit cards, or for revolving credit limits that renew as you repay.
 
-And every month the helper shows on its website what it stands for, within seven working days.
+And every month, within seven working days, the helper must publish on its website the total guarantee amount and the loans it covers.
 
 Of the two crore, half a crore was used. Later the borrowers pay after all. How much guarantee is left, one and a half crore, or two? (pause 10 seconds)
 
@@ -202,4 +202,4 @@ Girija has looked for the lender in the small letters. There is none. She presse
 
 Rahmath could offer her something, if she knew her accounts in three other banks. Must Girija run about and collect papers?
 
-The old man from the queue wants to know how one deletes. They sit on the bench now, the two of them.
+The old man from the queue wants to know how to delete it. They sit on the bench now, the two of them.

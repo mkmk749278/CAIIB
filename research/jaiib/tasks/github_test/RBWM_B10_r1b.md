@@ -64,7 +64,7 @@ Appraisal, sanction, documentation, disbursement.
 
 In former times the file never left the branch. The manager knew the man, and decided. It is called the stand-alone model.
 
-Today it travels to a central office. There sits Usha, who has never seen Suresh. She judges by the same rules as with everybody.
+Today it travels to a central office, under the centralised model. There sits Usha, who has never seen Suresh. She judges by the same rules as with everybody.
 
 This is quicker, cheaper, and the same for all. And we in the branch have time for people.
 
@@ -104,13 +104,13 @@ Forty-seven and a half. And Nagesh, forty-five thousand of one lakh? (pause 9 se
 
 Forty-five per cent. So by this ratio, Nagesh is a little better, although he earns only half.
 
-Suresh would still have more in his purse at the end of the month, of course. A lakh and five thousand. But the ratio asks for the share, and not for the rupees.
+Suresh would still have more money in hand at the end of the month, of course. A lakh and five thousand. But the ratio asks for the share, and not for the rupees.
 
 In the calculation, the new instalment is always included. A teacher has a net income of sixty thousand. She pays nine thousand for an old loan, and the new one would be fifteen. What is her FOIR? (pause 20 seconds)
 
 Forty per cent. Twenty-four thousand of sixty.
 
-What is it good for? It leaves people enough to live on. A sentence said, it encourages people to borrow more. That was the wrong one.
+What is it good for? It leaves people enough to live on. In an exam question, one option said it encourages people to borrow more, and that was wrong.
 
 For businesses there is a cousin. How often does the income from the business cover the yearly debt?
 
@@ -172,7 +172,7 @@ A clerk has a net income of fifty thousand. He pays eight thousand already, and 
 
 Fifty per cent.
 
-Mr Arulraj, the manager, wants to pay out first and to have the papers signed next week. Which two stops has he exchanged? (pause 9 seconds)
+Mr Arulraj, the manager, wants to pay out first and to have the papers signed next week. Which two stops has he swapped? (pause 9 seconds)
 
 Documentation and disbursement.
 

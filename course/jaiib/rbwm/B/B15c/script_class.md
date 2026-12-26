@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The catalogue is as thick as a brick, and it is lying open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman with a very white shirt, has already poured himself some tea. You too shall have a cup, and a chair next to Chethan.
+N001 · The catalogue is as thick as a brick, and it lies open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman in a very white shirt, has already poured himself some tea. There is a cup for you too, and a chair next to Chethan.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -22,13 +22,13 @@ N003 · Last time we left this question open. A bank buys technology. What is th
 
 > 1 C: "Homework: the first step?"
 
-N004 · Not the signature. And not the installation. The first step is to ask whether it is worth it at all.
+N004 · It is not the signature, and not the installation. The first step is to ask whether the bank should buy it at all.
 
 > 1 C: "Not signing, not installing: is it worth it?"
 
 ## Before you buy
 
-N005 · Poornima takes a sheet of paper. What do we want with it? Can it be done? What does it cost, and what does it bring?
+N005 · Poornima takes a sheet of paper. What do we need it for? Can it be done? What does it cost, and what do we gain?
 
 > 1 C: "Aim · possible? · cost · benefit"
 
@@ -36,15 +36,15 @@ N006 · This is the feasibility study. It comes first.
 
 > 1 C: "1. FEASIBILITY study (asked 5 times)"
 
-N007 · Then she asks the people who will work with it, what must it be able to do? The requirements.
+N007 · Second, she asks the people who will work with it what the system must be able to do. This is called gathering the requirements.
 
 > 1 C: "2. REQUIREMENTS of the users"
 
-N008 · Then it is planned and built.
+N008 · Third, the system is designed and built.
 
 > 1 C: "3. Plan and build"
 
-N009 · And before it goes to the customers, those who will use it try it out. Rahmath, on an ordinary Tuesday.
+N009 · And before it goes to customers, the bank staff who will actually use it test it, like Rahmath on an ordinary Tuesday. This is called user acceptance testing.
 
 > 1 C: "4. USER ACCEPTANCE TESTING (UAT): the users try it first"
 
@@ -52,75 +52,75 @@ N010 · Only then is it installed for all.
 
 > 1 C: "5. Installed for all"
 
-N011 · In the paper there was a sentence. Installation is the first stage of evaluation. Is it right?
+N011 · The paper once said, installation is the first stage of evaluating new technology. Is that right?
 
 > 1 C: ""Installation is the first stage" → ?" · H: 5 s
 
-N012 · No. The feasibility study is.
+N012 · No. The first stage is the feasibility study.
 
 > 1 C: "Wrong: feasibility"
 
-N013 · And if you find no feasibility study among the four answers, take the next one, gathering the requirements.
+N013 · And if the feasibility study is not among the options, choose the next step, gathering the requirements.
 
 > 1 C: "Not in the options? → requirement gathering"
 
 ## The price and the true price
 
-N014 · How much is it, asks Rahmath. Eight lakh, says Mr Kiran.
+N014 · Now to the money. How much is it, asks Rahmath. Eight lakh, says Mr Kiran.
 
 > 1 C: "Price: Rs 8 lakh"
 
-N015 · And after that? He drinks some tea.
+N015 · And after that, she asks? He drinks some tea.
 
 > 1 C: "And after that?"
 
-N016 · The yearly care, one lakh. The training. The next version. And in seven years someone must dispose of it.
+N016 · There is annual maintenance of one lakh, plus staff training, upgrades to the next version, and disposal after seven years.
 
 > 1 C: "+ care every year · training · upgrades · retiring it"
 
-N017 · All together, over the whole life, that is the total cost of ownership.
+N017 · All these costs together, over the whole life of the system, are called the total cost of ownership.
 
 > 1 C: "TOTAL COST OF OWNERSHIP (TCO): buy + run + maintain + train + retire"
 
-N018 · So let us reckon. One system costs eight lakh, and one lakh in each of seven years. The other costs eleven lakh, and thirty thousand a year. Which one is cheaper over seven years?
+N018 · Let us calculate. The first system costs eight lakh, and then one lakh every year. The second costs eleven lakh, and then thirty thousand a year. Both run for seven years. Which one is cheaper over the seven years?
 
 > 1 C: "A: 8 lakh + 1 lakh × 7 · B: 11 lakh + 0.30 lakh × 7 → cheaper?" · H: 14 s
 
-N019 · The first comes to fifteen lakh. The second to thirteen lakh ten thousand. The second is cheaper, though its price is higher.
+N019 · The first comes to fifteen lakh, the second to thirteen lakh ten thousand. So the second is cheaper, although its price is higher.
 
 > 1 C: "A = 15 lakh · B = 13.10 lakh → B"
 
-N020 · For a whole bank such things are the greatest hurdle. The machines, the data centres, the protection, the people who understand it.
+N020 · For a whole bank, the high cost of machines, data centres, security and trained people is the biggest hurdle.
 
 > 1 C: "Digital banking's big hurdle: INFRASTRUCTURE COST (hardware, data centre, security, skilled staff)"
 
-N021 · But once it stands, each further payment costs almost nothing.
+N021 · But once the system is running, each further payment costs almost nothing.
 
 > 1 C: "High FIXED cost · low cost per transaction"
 
 ## Someone else's hands
 
-N022 · We look after everything for you, says Mr Kiran. That sounds good. And what if your company has a fire?
+N022 · Mr Kiran has another offer. We can run the whole system for you, he says. That is outsourcing. It sounds good, but what if his company has a fire?
 
 > 1 C: "Vendor: "we look after everything""
 
-N023 · Then our app stands still too. Or someone steals our customers' names from you. Or you raise the price, and we cannot get away.
+N023 · Then our app stops as well. Or somebody steals our customers' data from his company. Or he raises the price, and we cannot easily leave.
 
 > 1 C: "Risks: OUTAGE · DATA THEFT · LOCK-IN · breach of rules · bad name"
 
-N024 · And if half the banks of the country sit with the same company, one fire hits them all. This is concentration risk.
+N024 · And if half the banks in the country use the same company, one failure hits all of them. This is concentration risk.
 
 > 1 C: "CONCENTRATION risk: too many depend on one"
 
-N025 · The work may be given away. The responsibility may not. Towards RBI, the bank answers for everything.
+N025 · A bank can outsource the work, but not the responsibility. To RBI, the bank answers for everything.
 
 > 1 C: "Outsource the WORK, not the RESPONSIBILITY"
 
-N026 · So check the company first, write down what it must deliver, look in from time to time, and know how to get out.
+N026 · So the bank must check the company before it signs, write down what the company must deliver, inspect it regularly, and have a plan to leave.
 
 > 1 C: "Check first · service agreement · right to AUDIT · exit plan"
 
-N027 · Through a mistake of the software company, customers' data gets out. To whom does RBI turn, the company, or the bank?
+N027 · By a mistake of the software company, customers' data is leaked. Whom does RBI hold responsible, the company or the bank?
 
 > 1 C: "Vendor leaks data → RBI holds whom to account?" · H: 5 s
 
@@ -130,23 +130,23 @@ N028 · The bank.
 
 ## Shelves
 
-N029 · Mr Kiran draws how systems can be built. Think of shelves.
+N029 · Before Poornima decides, she wants to know how the new system stores our data. You remember the two models from the beginning of our course.
 
 > 1 C: "How bank systems are arranged"
 
-N030 · In one house each product has its own shelf, with its own customer cards. The deposits know nothing of the loans. That is horizontal.
+N030 · In a horizontal organisation, each product has its own system, with its own customer data. The deposit system knows nothing about the loans.
 
 > 1 C: "HORIZONTAL: each product has its own system, nothing shared"
 
-N031 · In another there is a single shelf for all, and in the middle one card for each customer. That is vertical.
+N031 · In a vertical organisation, all products share one system, and there is one record for each customer.
 
 > 1 C: "VERTICAL: everything central, all customer data shared"
 
-N032 · And in between there are two mixtures. Mostly own shelves, with a few common cards. Predominantly horizontal. And the reverse, predominantly vertical.
+N032 · And between them there are two mixtures. Mostly separate systems with some common data is called predominantly horizontal. Mostly common data with some separate systems is called predominantly vertical.
 
 > 1 C: "PREDOMINANTLY HORIZONTAL: product systems, some data shared · PREDOMINANTLY VERTICAL: mostly shared"
 
-N033 · A bank works with separate product systems, but some building blocks and some customer data are used together. Which of the four is it?
+N033 · A bank has separate product systems, but it shares a few parts and some customer data. Which of the four models is it?
 
 > 1 C: "Product by product, with some shared blocks → which?" · H: 7 s
 
@@ -156,39 +156,39 @@ N034 · Predominantly horizontal.
 
 ## What do we know about Girija?
 
-N035 · Girija comes in for change. She has a sweet shop. And while Lokesh counts coins, Poornima asks, what do we really know about her?
+N035 · And what can a bank do with such data? Girija comes in for change. She has a sweet shop. While Lokesh counts the coins, Poornima asks, what do we really know about her?
 
 > 1 C: "What do we know about a customer?"
 
-N036 · A great deal, but in nine places. So the bank brings it together in one great store. The data warehouse.
+N036 · We know a lot, but it lies in nine different systems. So the bank brings it together in one large store, the data warehouse.
 
 > 1 C: "ENTERPRISE DATA WAREHOUSE: one central store of customer data"
 
-N037 · Who she is, what she pays, how she behaves. This is what customer analytics looks at.
+N037 · Customer analytics then studies who she is, what she pays, and how she behaves.
 
 > 1 C: "CUSTOMER ANALYTICS: who (demographic) · what (transactions) · how (behaviour)"
 
-N038 · And what she tells us herself, if we ask her. Nothing sharpens the picture as much as feedback.
+N038 · It also uses what she tells us herself. Her feedback makes the picture much clearer.
 
 > 1 C: "Customer FEEDBACK sharpens the data for planning"
 
-N039 · It asks four questions, one after another. What has happened? Her deposits have fallen. Descriptive.
+N039 · Analytics has four levels, and each one answers a question. What has happened? Her deposits have fallen. That is descriptive analytics.
 
 > 1 C: "1. DESCRIPTIVE: what happened?"
 
-N040 · Why? The rent of the shop has gone up. Diagnostic.
+N040 · Why did it happen? The rent of her shop has gone up. That is diagnostic analytics.
 
 > 1 C: "2. DIAGNOSTIC: why?"
 
-N041 · What will happen? In May she will be short of money. Predictive.
+N041 · What will happen? In May she will be short of money. That is predictive analytics.
 
 > 1 C: "3. PREDICTIVE: what will happen?"
 
-N042 · And what should we do? Offer her a small limit in April. Prescriptive.
+N042 · And what should we do? Offer her a small limit in April. That is prescriptive analytics.
 
 > 1 C: "4. PRESCRIPTIVE: what to do?"
 
-N043 · A program says, this customer will probably leave us in three months. Which of the four?
+N043 · A programme says, this customer will probably leave us within three months. Which of the four levels is that?
 
 > 1 C: ""Will leave in three months" → which level?" · H: 6 s
 
@@ -198,69 +198,69 @@ N044 · Predictive.
 
 ## The good customer
 
-N045 · How do you find the good customers among one lakh? With three letters. R, F and M.
+N045 · Analytics can also find the best customers among one lakh. It uses three letters, R, F and M.
 
 > 1 C: "RFM"
 
-N046 · When was she last here? How often does she come? And how much money moves? Recency, frequency, monetary value.
+N046 · R is recency, when was she here last? F is frequency, how often does she come? And M is monetary value, how much money does she bring?
 
 > 1 C: "RECENCY · FREQUENCY · MONETARY value"
 
-N047 · A customer also has a path with us. We win her, she grows, and we keep her.
+N047 · Each customer also goes through a life cycle with us. We acquire her, she grows, and we retain her.
 
 > 1 C: "Customer life cycle: ACQUISITION · DEVELOPMENT · RETENTION"
 
-N048 · In the paper there was a fourth word beside them, termination. That one is not a stage.
+N048 · An old question put a fourth word beside them, termination. That one is not a stage.
 
 > 1 C: "TERMINATION: not a stage (asked)"
 
-N049 · Girija has a savings account, and the bank offers her an insurance for the shop. A second thing beside the first. You remember, that is cross-selling.
+N049 · Girija has a savings account, and now the bank offers her insurance for her shop. You remember what that is called, cross-selling.
 
 > 1 C: "A different product to the same customer: CROSS-SELLING"
 
-N050 · With masses of data it works better. Banks see trends, they notice early who wants to go, and they find the fraud among the payments.
+N050 · With very large amounts of data, all this works even better. Banks can see trends, notice early who wants to leave, and find fraud among the payments.
 
 > 1 C: "BIG DATA: trends · who may leave · personal offers · fraud · credit risk"
 
-N051 · Yesterday a customer paid eleven times, for two lakh in all. Another came last in March. By which letter do you see first that the second one is slipping away?
+N051 · One customer paid eleven times yesterday, two lakh in all. Another one was last here in March. Which of the three letters shows first that the second customer is slipping away?
 
 > 1 C: "Last visit: March → which letter of RFM?" · H: 6 s
 
-N052 · R. Recency.
+N052 · R, for recency.
 
 > 1 C: "Recency"
 
 ## Black bars and chains
 
-N053 · Mr Kiran's company wants to test the new program with real customers. With real names, asks Rahmath?
+N053 · But customer data must also be protected. Mr Kiran's company wants to test the new system with real customers. With their real names, asks Rahmath?
 
 > 1 C: "Test with real customer data?"
 
-N054 · No. You change the names and numbers, so that they look real, but belong to nobody. This is data masking.
+N054 · No. The names and numbers are changed, so that they look real, but belong to nobody. This is called data masking.
 
 > 1 C: "DATA MASKING: real-looking, but not real values · for tests, analysis, vendors"
 
-N055 · And Mr Kiran has one more thing on page two hundred and twelve. A book that belongs to nobody.
+N055 · And Mr Kiran has one more thing on page two hundred and twelve, called blockchain, a digital record book that belongs to nobody.
 
 > 1 C: "Blockchain"
 
-N056 · Every entry hangs on the one before, like a chain, and many computers keep the same copy. Whoever changes one page must change all the pages after it, in all the copies.
+N056 · Every entry is linked to the one before it, like a chain, and many computers keep the same copy. If somebody wants to change one entry, he must change all the later ones too, in every copy.
 
 > 1 C: "BLOCKCHAIN: linked blocks, a DISTRIBUTED ledger, many copies"
 
-N057 · So nobody can quietly rewrite it, and all can see it. Immutable and transparent.
+N057 · So nobody can secretly change it, and everybody can see it. We say, it is immutable and transparent.
 
 > 1 C: "IMMUTABLE + TRANSPARENT (asked 5 times)"
 
-N058 · Banks try it for letters of credit, for money sent across borders, for shared customer checks.
+N058 · Banks try it for letters of credit, for payments to other countries, and for sharing K-Y-C data.
 
 > 1 C: "Uses: trade finance · cross-border payments · shared KYC"
 
-N059 · But it is slow with many payments, and eats power.
+N059 · But it is slow when there are many payments, and it needs a lot of electricity.
 
 > 1 C: "Limits: scale · energy · rules"
 
-N060 · Two banks want a common record of trade papers that neither can secretly change. Masking or blockchain?
+N060 · Two banks want a common record of trade documents that neither of them can secretly change. Do they need data masking, or blockchain?
 
 > 1 C: "Record nobody can secretly change → which?" · H: 6 s
 
@@ -268,7 +268,7 @@ N061 · Blockchain.
 
 > 1 C: "Blockchain"
 
-N062 · And for customers with savings, there are programs that ask a few questions, and then spread the money by themselves. Robo-advisors. Cheap, and always awake. For a difficult inheritance, one still wants a human.
+N062 · Finally, for customers with savings, banks also use robo-advisors, programs that ask a few questions and invest the money automatically. They are cheap and work round the clock, though for a complicated inheritance, you still need a human advisor.
 
 > 1 C: "ROBO-ADVISOR: questionnaire + algorithm → low-cost portfolio · hybrid: plus a human adviser"
 
@@ -278,15 +278,15 @@ N063 · Now some practice. In Koilkuntla, Vamsi of Kundu Commercial Bank has got
 
 > 1 C: "Case: Kundu Commercial Bank, Koilkuntla · Vamsi"
 
-N064 · Mrs Pinto, the manager, says, install it in one branch first, and then we will see if it makes sense. What is wrong?
+N064 · Mrs Pinto, the manager, says, install it in one branch first, then we will see whether we need it. What should come first?
 
 > 1 C: "Q1. Install first, think later → ?" · H: 6 s
 
-N065 · First comes the feasibility study.
+N065 · The feasibility study.
 
 > 1 C: "Feasibility first"
 
-N066 · The program costs six lakh, the yearly care fifty thousand, for five years. What does it cost over its life?
+N066 · The system costs six lakh, and the annual maintenance is fifty thousand, for five years. What is the total cost of ownership?
 
 > 1 C: "Q2. 6 lakh + 0.50 lakh × 5 = ?" · H: 9 s
 
@@ -294,7 +294,7 @@ N067 · Eight and a half lakh.
 
 > 1 C: "Rs 8.50 lakh (TCO)"
 
-N068 · The supplier wants a list of real customers, for a test. What does Vamsi give?
+N068 · The supplier wants a list of real customers for a test. What kind of data should Vamsi give him?
 
 > 1 C: "Q3. Real customers for a test → ?" · H: 6 s
 
@@ -302,7 +302,7 @@ N069 · Masked data.
 
 > 1 C: "Masked data"
 
-N070 · And the program tells him not only who may default, but also whom he should call on Monday, and with what offer. Which level of analytics is it?
+N070 · The system tells him not only who may stop paying, but also whom he should call on Monday, and with what offer. Which level of analytics is that?
 
 > 1 C: "Q4. Tells you what to do → ?" · H: 7 s
 
@@ -328,15 +328,15 @@ N075 · Blockchain.
 
 > 1 C: "Blockchain"
 
-N076 · Three. Where do banks keep all customer data in one place?
+N076 · Three. Where does a bank bring all its customer data together?
 
 > 1 C: "3. Central store of customer data?" · H: 6 s
 
-N077 · In the data warehouse.
+N077 · In a data warehouse.
 
 > 1 C: "Enterprise data warehouse"
 
-N078 · Four. An account holder is offered a credit card. What is this called?
+N078 · Four. A customer with a savings account is offered a credit card. What is this called?
 
 > 1 C: "4. Card offered to an account holder?" · H: 5 s
 
@@ -344,21 +344,21 @@ N079 · Cross-selling.
 
 > 1 C: "Cross-selling"
 
-N080 · Five. Who tests in user acceptance testing?
+N080 · Five. In user acceptance testing, who tests the system?
 
 > 1 C: "5. UAT: who tests?" · H: 5 s
 
-N081 · The users themselves.
+N081 · The people who will use it.
 
 > 1 C: "The users"
 
 ## From memory
 
-N082 · The tea is cold, so let us check three things from memory. One. What belongs to the total cost besides the price?
+N082 · The tea is cold, so let us check three things from memory. One. Besides the price, what else belongs to the total cost of ownership?
 
 > 1 C: "Memory 1: TCO, besides the price?" · H: 7 s
 
-N083 · Care, training, new versions, and the end. Two. The four levels of analytics, in order?
+N083 · Annual maintenance, training, upgrades, and disposal at the end. Two. The four levels of analytics, in order?
 
 > 1 C: "Memory 2: four levels?" · H: 10 s
 
@@ -374,7 +374,7 @@ N086 · Poornima closes the catalogue. She will not sign today. Mr Kiran finishe
 
 > 1 M: centre "B15c: buying and knowing" · "Feasibility → requirements → build → UAT → install" · "TCO: whole life · infrastructure cost" · "Vendor: work out, responsibility in" · "Horizontal, vertical, and the two mixtures" · "Data warehouse · 4 levels · RFM · life cycle · cross-selling" · "Masking · blockchain: immutable · robo-advisor"
 
-N087 · Girija has got a message meanwhile. A loan in five minutes, from an app nobody knows. Who stands behind such an app?
+N087 · Meanwhile Girija has got a message. A loan in five minutes, from an app that nobody knows. Who is really behind such an app?
 
 > 1 C: "Homework: a loan app: who is really lending?"
 

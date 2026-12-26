@@ -52,7 +52,7 @@ An instalment was due on the first of April, and is unpaid. Is the loan N-P-A on
 
 No. That is only seventy-five days.
 
-For an overdraft one looks at something else.
+For an overdraft the bank looks at something else.
 
 Has it stood above its limit for ninety days without a break? Or did so little come in that it did not even cover the interest? Then it is out of order.
 
@@ -86,15 +86,15 @@ Now the sick loan goes through three rooms. The longer it is there, the further 
 
 The first is called substandard. There it stays for up to twelve months.
 
-Then it goes on. Whoever has been substandard for twelve months, is doubtful.
+Then it goes on. A loan that has been substandard for twelve months becomes doubtful.
 
 This room has three corners. The first year. The second and third year. And everything beyond three years.
 
 And the last room is loss. Here somebody has said, nothing will come of it. The bank itself, the auditor, or RBI.
 
-Some loans jump there at once. If what one can really get for the security is less than a tenth of the debt.
+Some loans jump there at once. That happens if the security is now worth less than a tenth of what the borrower owes.
 
-Let us count for the band. N-P-A since the first of July twenty twenty-four. Where does it stand on the first of October twenty twenty-five? (pause 11 seconds)
+Let us count for the band. Its loan has been an N-P-A since the first of July twenty twenty-four. In which class is it on the first of October twenty twenty-five? (pause 11 seconds)
 
 Doubtful, in the first year. Until the end of June it was substandard.
 

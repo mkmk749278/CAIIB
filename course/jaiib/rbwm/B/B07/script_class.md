@@ -44,7 +44,7 @@ N008 · Negotiable means, that by handing it over, the money changes its owner.
 
 > 1 C: "Negotiable = passes on by delivery"
 
-N009 · A sentence says, a fixed deposit is as easy to spend as a savings account, and its receipt can be sold like a cheque. How much of it is true?
+N009 · Suppose an exam statement says a fixed deposit is as easy to spend as a savings account, and its receipt can be sold like a cheque. How much of it is true?
 
 > 1 C: ""As liquid as savings · receipt negotiable": how much is true?" · H: 7 s
 
@@ -70,7 +70,7 @@ N014 · How large must a single deposit be, so that it counts as bulk? Three cro
 
 > 1 C: "BULK deposit: Rs 3 CRORE and above in one deposit"
 
-N015 · And there is a small sister for people who do not know the exact day. They say, I will tell you one banking day before. That is a notice deposit.
+N015 · And there is a close cousin for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit.
 
 > 1 C: "NOTICE deposit: at least ONE full banking day's notice"
 
@@ -116,7 +116,7 @@ N025 · But it must hang on something that everybody can see, from outside the b
 
 > 1 C: "Linked to an EXTERNAL benchmark: visible, from the market"
 
-N026 · And there is the green deposit. The bank may use this money only for things that are good for the climate, sun, wind, clean traffic.
+N026 · And there is the green deposit. The bank may use this money only for things that are good for the climate, like solar power, wind energy, and clean transport.
 
 > 1 C: "GREEN DEPOSIT (RBI, April 2023): only for renewable energy, energy saving, clean transport ..."
 
@@ -238,7 +238,7 @@ N054 · Siddappa has one worry left. If my tractor breaks down tomorrow, I need 
 
 > 1 C: "2-IN-1 ACCOUNT = savings + fixed deposit linked"
 
-N055 · You set a line, let us say twenty-five thousand. Whatever is above it, moves by itself into a fixed deposit, in steps of a thousand.
+N055 · You set a line, let us say twenty-five thousand. Whatever is above it moves automatically into a fixed deposit, in steps of a thousand, called auto sweep, or sweep-out.
 
 > 1 C: "AUTO SWEEP-OUT: above the line → fixed deposit, in multiples of Rs 1,000"
 

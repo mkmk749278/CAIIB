@@ -44,7 +44,7 @@ N008 · In old questions the goal was the year twenty twenty-two, and later twen
 
 > 1 C: "Old target years: 2022, 2024 → extended to 2028-29"
 
-N009 · And the city one? It began in twenty fifteen. Since September twenty twenty-four there is a second round, for five years.
+N009 · And the city one? It began in twenty fifteen. Since September twenty twenty-four there is a second round, called P-M-A-Y Urban two point zero, for five years.
 
 > 1 C: "PMAY-URBAN 2.0: since 1 SEPTEMBER 2024, five years"
 
@@ -108,7 +108,7 @@ N023 · From six to nine lakh, the middle income group, M-I-G.
 
 > 1 C: "MIG: above Rs 6 up to 9 LAKH"
 
-N024 · Three, six, nine. That is easy to keep.
+N024 · Three, six, nine. That is easy to remember.
 
 > 1 C: "3 · 6 · 9"
 
@@ -170,7 +170,7 @@ N038 · It does not come at once. In five parts, one each year, into his loan ac
 
 > 1 C: "5 YEARLY INSTALMENTS into the loan account"
 
-N039 · And only as long as he still pays, and more than half of the loan is open.
+N039 · And only as long as he keeps paying, and more than half of the loan is still unpaid.
 
 > 1 C: "Only if the loan is ACTIVE and more than 50 % is still outstanding"
 
@@ -254,11 +254,11 @@ N058 · Where can he get such a loan? Not only at a big bank or a housing compan
 
 > 1 C: "PRIMARY LENDING INSTITUTIONS"
 
-N059 · Also from regional rural banks, small finance banks, and co-operative banks. The paper says once, only big banks and housing companies. That is the wrong sentence.
+N059 · Also from regional rural banks, small finance banks, and co-operative banks. In one exam question, an option says only big banks and housing finance companies can give it, and that is wrong.
 
 > 1 C: "Commercial banks · HFCs · RRBs · SMALL FINANCE banks · CO-OPERATIVE banks ("only SCBs and HFCs" ✗)"
 
-N060 · And who brings the money of the government to the lenders? The nodal agencies, above all the National Housing Bank, and HUDCO.
+N060 · And who brings the money of the government to the lenders? The nodal agencies, mainly the National Housing Bank and HUDCO, the Housing and Urban Development Corporation.
 
 > 1 C: "CENTRAL NODAL AGENCIES: NATIONAL HOUSING BANK (NHB) · HUDCO"
 

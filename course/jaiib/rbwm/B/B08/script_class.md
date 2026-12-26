@@ -186,7 +186,7 @@ N042 · For a home loan it is a quarter of one per cent.
 
 > 1 C: "HOME LOAN of a person: 0.25 %"
 
-N043 · For a builder who puts up flats, three quarters. And for shops and offices, one per cent.
+N043 · For commercial real estate residential housing, like a builder putting up flats, three quarters of a per cent. And for commercial real estate, like shops and offices, one per cent.
 
 > 1 C: "Builder of homes (CRE-RH): 0.75 % · COMMERCIAL REAL ESTATE: 1 %"
 
@@ -284,7 +284,7 @@ N065 · Eight thousand seven hundred and fifty rupees.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. A home loan of twenty-five lakh. What is the smallest margin of the borrower?
+N066 · Five from the paper. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower?
 
 > 1 C: "1. Loan Rs 25 lakh: minimum margin?" · H: 6 s
 
@@ -346,7 +346,7 @@ N080 · Shobha counts the windows once more. Eleven, she says, that is one for e
 
 > 1 M: centre "B08: home loan, how much" · "LTV: ≤ 30 lakh 90 % · ≤ 75 lakh 80 % · above 75 %" · "Stamp duty out, except house ≤ Rs 10 lakh" · "Loan = lower of house value and income (EMIs ≤ about 50 %)" · "Risk weight 35 %; 50 % if LTV > 80 % or loan > 75 lakh" · "Provision 0.25 · builder 0.75 · shops 1 %" · "Priority: 50/63 · 45/57 · 35/44 lakh"
 
-N081 · The thirty-two lakh are sanctioned. But there is no house yet, only a field with a goat on it. Do we give him all the money today?
+N081 · The thirty-two lakh is sanctioned. But there is no house yet, only a field with a goat on it. Do we give him all the money today?
 
 > 1 C: "Homework: sanctioned, but nothing is built: all the money today?"
 

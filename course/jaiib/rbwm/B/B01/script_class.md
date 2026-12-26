@@ -22,7 +22,7 @@ N003 · Chethan, our young sales officer, says, a phone. And then he is not so s
 
 > 1 C: "Need, or want?"
 
-N004 · In this file, says Rahmath, there are forty years of needs and wants. And not two of them are of the same kind.
+N004 · In this file, says Rahmath, there are forty years of needs and wants. And no two of them are alike.
 
 > 1 C: "Ranganath's file: forty years"
 
@@ -220,7 +220,7 @@ N050 · Mind the two deposits. The special term deposit is on level four, the se
 
 > 1 C: "SPECIAL term deposit: esteem · SENIOR CITIZENS': self-actualisation"
 
-N051 · A retired teacher puts money into a pension plan, because she wants to teach poor children for nothing. Is this safety, or self-actualisation?
+N051 · A retired teacher puts money into a pension plan, because she wants to teach poor children for free. Is this safety, or self-actualisation?
 
 > 1 C: "Pension plan to teach poor children free → which level?" · H: 8 s
 
@@ -242,7 +242,7 @@ N055 · Chethan has a question. So must I climb this pyramid with every customer
 
 > 1 C: "Every customer step by step?"
 
-N056 · No, says Poornima, our manager. You must hear on which step he is today. If you offer a black card to a man who is afraid for his job, he will not listen to you.
+N056 · No, says Poornima, our manager. You must listen first to see which level he is on today. If you offer a black card to a man who is afraid for his job, he will not listen to you.
 
 > 1 C: "Hear FIRST on which level the customer is"
 
@@ -276,7 +276,7 @@ N063 · Safety.
 
 > 1 C: "Safety"
 
-N064 · Mr Rai, her manager, writes about the tax-saving deposit of this man, self-actualisation. What should he have written?
+N064 · Mr Rai, her manager, puts this man's tax-saving deposit under self-actualisation. What should he have written?
 
 > 1 C: "Q3. Tax-saving deposit → level?" · H: 6 s
 

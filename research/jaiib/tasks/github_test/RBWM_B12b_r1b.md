@@ -80,7 +80,7 @@ At the machines of our own bank, five times a month.
 
 At those of other banks, three times in the large metro cities, and five times elsewhere.
 
-But together not more than five. Three plus five does not make eight.
+At other banks, metro and non-metro together cannot cross five. Three plus five does not make eight.
 
 Looking at the balance counts too.
 
@@ -138,15 +138,15 @@ Back to the mangoes. In the card there is a tiny antenna. If it comes near the m
 
 The technique is called near field communication, N-F-C. It works over a few centimetres.
 
-And now the number. Up to five thousand rupees, without the secret number.
+And now the number. Up to five thousand rupees, without entering your PIN.
 
 Before twenty twenty-one, it was two thousand.
 
 Only in shops. Never at the cash machine, and never on the internet.
 
-Nobody may force you to it. If you would rather put in the card and type the number, the shop must accept it.
+Nobody can force you to use tap and pay. If you would rather put in the card and type the number, the shop must accept it.
 
-And when the card is new, the beep is asleep. A new card can only do two things, cash and shops, in India, with contact.
+And when a card is new, tap and pay is switched off. It only works at ATMs and shops in India when you insert the card.
 
 Everything else, tapping, internet, abroad, you switch on yourself.
 

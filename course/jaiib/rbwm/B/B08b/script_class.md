@@ -14,7 +14,7 @@ N001 · A goat is looking at us, and we are standing in a field outside Davanage
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Here the house of Basavanna will stand, with eleven windows. Thirty-two lakh are sanctioned. Do we give him everything today?
+N002 · Here the house of Basavanna will stand, with eleven windows. Thirty-two lakh is sanctioned. Do we give him everything today?
 
 > 1 C: "Homework: all the money today?"
 
@@ -130,7 +130,7 @@ N028 · Low at first, and higher every few years. The step-up plan.
 
 > 1 C: "STEP-UP: low EMI first, higher later → young salaried people"
 
-N029 · And if somebody will retire in eight years? The other way round. High now, low later.
+N029 · And if somebody will retire in eight years? The other way round, high now, low later, called the step-down plan.
 
 > 1 C: "STEP-DOWN: high first, lower later → people near RETIREMENT"
 
@@ -180,7 +180,7 @@ N040 · Lower his rate, by its own policy, and keep him.
 
 > 1 C: "Reprice to RETAIN him"
 
-N041 · Because we cannot even hold him with a fine. If a person has a floating loan, not for business, closing it early costs him nothing.
+N041 · Because we cannot even hold him with a prepayment penalty. If a person has a floating loan, not for business, closing it early costs him nothing.
 
 > 1 C: "FLOATING loan of an individual, non-business: NO prepayment or foreclosure charge"
 
@@ -202,7 +202,7 @@ N045 · One day it is paid, all of it. Then he wants his papers back. The sale d
 
 > 1 C: "Loan closed → documents"
 
-N046 · Within thirty days. And the note at the registrar's office, that the house belongs to a loan, we must remove as well.
+N046 · Within thirty days. And the mortgage charge at the registrar's office must be removed as well.
 
 > 1 C: "Return ALL original documents and remove the charge within 30 DAYS"
 

@@ -22,7 +22,7 @@ N003 · No. Farm land is taboo for this law.
 
 > 1 C: "No: AGRICULTURAL LAND is outside"
 
-N004 · Why? Whoever loses his field, loses his work and his rice.
+N004 · Why? A farmer who loses his field loses his work and his food.
 
 > 1 C: "A field is work and food"
 
@@ -40,7 +40,7 @@ N007 · The second. Very small loans. Up to one lakh, it does not work.
 
 > 1 C: "2. Loans up to Rs 1 LAKH"
 
-N008 · The third is nice. If somebody has paid back almost all, one does not take his house for the rest.
+N008 · The third one is fair. If somebody has paid back almost everything, the bank cannot take his house for the small rest.
 
 > 1 C: "3. Almost all repaid"
 
@@ -78,7 +78,7 @@ N016 · So before you begin, ask four things. Is it N-P-A? Is it more than one l
 
 ## If several banks lend
 
-N017 · A large mill has loans from five banks. One wants to sell the mill, the others do not.
+N017 · A large mill has loans from five banks. One of them wants to sell the mill, the others do not.
 
 > 1 C: "Five lenders, one security"
 
@@ -200,7 +200,7 @@ N045 · In the sister the public banks have at most forty-nine per cent.
 
 > 1 C: "Public banks and institutions: at most 49 %"
 
-N046 · So one buys, the other works. One has fifty-one, the other forty-nine.
+N046 · So one company buys the loans, and the other works on them. In the first, the public sector banks hold fifty-one per cent. In the second, at most forty-nine.
 
 > 1 C: "NARCL buys, 51 % · IDRCL manages, 49 %"
 
@@ -264,7 +264,7 @@ N060 · No. Ten per cent. He has paid almost everything.
 
 ## Five questions, the way they come in the paper
 
-N061 · Five from the paper. One. From what sum on does SARFAESI apply?
+N061 · Five from the paper. One. From what loan amount does SARFAESI apply?
 
 > 1 C: "1. SARFAESI: dues above?" · H: 5 s
 
@@ -326,7 +326,7 @@ N075 · Siddamma has paid, by the way. Late, and in small notes, after the harve
 
 > 1 M: centre "B20b: where the law stops" · "Not: farm land · up to 1 lakh · under 20 % due · unsecured" · "60 % in value · CERSAI = first" · "ARC: cash + SRs, 15 % or 2.5 %" · "NARCL 51 %, 500 crore, 15 : 85, 30,600 crore" · "IDRCL 49 %, manages"
 
-N076 · The telephone rings. The regional office wants to know how many of our loans are over thirty days late, by noon. How does one find that out?
+N076 · The telephone rings. The regional office wants to know by noon how many of our loans are more than thirty days late. How can we find that out?
 
 > 1 C: "Homework: how many loans are over 30 days late, by noon?"
 

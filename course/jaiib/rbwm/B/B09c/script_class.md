@@ -166,7 +166,7 @@ N037 · At twelve a shopkeeper comes. I do not want a loan, he says. I want mone
 
 > 1 C: "Money that comes and goes"
 
-N038 · For him there are two sisters. The overdraft, where he may draw more than he has in the current account, up to a limit.
+N038 · For him there are two closely related options. The overdraft, where he may draw more than he has in the current account, up to a limit.
 
 > 1 C: "OVERDRAFT (OD): draw below zero in a current account, up to a limit"
 
@@ -182,11 +182,11 @@ N041 · For cash credit no bank is excluded, however large his loans are. For an
 
 > 1 C: "CC: no restriction · OD, current account: the Rs 10 crore rule"
 
-N042 · And with such an account he gets no debit card.
+N042 · And on a cash credit or overdraft loan account, he gets no debit card.
 
 > 1 C: "Debit card on CC or loan accounts ✗"
 
-N043 · Except for the Jan Dhan account and for the farmers' credit card.
+N043 · Except for the Jan Dhan account and the Kisan Credit Card for farmers.
 
 > 1 C: "Exceptions: PMJDY overdraft · KISAN CREDIT CARD"
 
@@ -204,7 +204,7 @@ N046 · A few more are on this shelf. A loan for a fridge, the consumer durable 
 
 > 1 C: "CONSUMER DURABLE loan"
 
-N047 · A loan on a life insurance policy, as long as it already has a value.
+N047 · A loan on a life insurance policy, as long as it has acquired a surrender value.
 
 > 1 C: "Loan against a LIFE INSURANCE policy"
 

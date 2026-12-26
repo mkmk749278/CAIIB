@@ -52,7 +52,7 @@ For the years until twenty twenty-nine, two crore more houses are planned.
 
 In old questions the goal was the year twenty twenty-two, and later twenty twenty-four. It was made longer.
 
-And the city one? It began in twenty fifteen. Since September twenty twenty-four there is a second round, for five years.
+And the city one? It began in twenty fifteen. Since September twenty twenty-four there is a second round, called P-M-A-Y Urban two point zero, for five years.
 
 One crore more families shall get a house.
 
@@ -82,7 +82,7 @@ From three to six lakh, the low income group, L-I-G. This one was asked eight ti
 
 From six to nine lakh, the middle income group, M-I-G.
 
-Three, six, nine. That is easy to keep.
+Three, six, nine. That is easy to remember.
 
 In the old scheme, the middle was larger. It had two parts, up to twelve and up to eighteen lakh. That is over.
 
@@ -112,7 +112,7 @@ All together, that can be a hundred and eighty thousand rupees.
 
 It does not come at once. In five parts, one each year, into his loan account.
 
-And only as long as he still pays, and more than half of the loan is open.
+And only as long as he keeps paying, and more than half of the loan is still unpaid.
 
 Iqbal takes a loan of ten lakh. On how much of it does the government pay a part of the interest? (pause 6 seconds)
 
@@ -152,9 +152,9 @@ A hundred and twenty, for all.
 
 Where can he get such a loan? Not only at a big bank or a housing company.
 
-Also from regional rural banks, small finance banks, and co-operative banks. The paper says once, only big banks and housing companies. That is the wrong sentence.
+Also from regional rural banks, small finance banks, and co-operative banks. In one exam question, an option says only big banks and housing finance companies can give it, and that is wrong.
 
-And who brings the money of the government to the lenders? The nodal agencies, above all the National Housing Bank, and HUDCO.
+And who brings the money of the government to the lenders? The nodal agencies, mainly the National Housing Bank and HUDCO, the Housing and Urban Development Corporation.
 
 The National Housing Bank belongs to the government. It does not lend to Iqbal. It lends to those who lend to him. That is refinance.
 

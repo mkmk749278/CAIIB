@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There are nine papers on Chethan's desk at Bhadra Bank, and he must decide which of them prove that a person is that person. Turn your own purse out next to them, then we can sort together.
+N001 · There are nine papers on Chethan's desk at Bhadra Bank, and he must decide which of them actually prove who a person is. Turn your own purse out next to them, then we can sort together.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -254,7 +254,7 @@ N058 · Everything is recorded, with date and place, so that it can be checked l
 
 > 1 C: "AUDIT TRAIL is REQUIRED · checked by a second person"
 
-N059 · In the paper they say once, an audit trail is not necessary for this. Wrong.
+N059 · An exam question once claimed that an audit trail is not necessary for video K-Y-C. That is wrong.
 
 > 1 C: ""No audit trail needed" ✗"
 
@@ -262,7 +262,7 @@ N060 · May we give this work to another company? Its people may carry papers. B
 
 > 1 C: "DECISION on KYC may NOT be outsourced"
 
-N061 · A software company offers us, we check the faces and decide who is accepted. What must the bank answer?
+N061 · A software company offers to check the faces and decide who gets accepted. What must the bank answer?
 
 > 1 C: "Outside company decides who is accepted → ?" · H: 6 s
 

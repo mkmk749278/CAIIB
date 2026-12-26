@@ -146,7 +146,7 @@ N032 · For people who send money by phone, there is a small one. Seven digits, 
 
 > 1 C: "MOBILE MONEY IDENTIFIER (MMID): 7 DIGITS, with the mobile number, for IMPS"
 
-N033 · Each payment by U-P-I or IMPS also gets a number of its own, twelve digits. If something goes wrong, we need just that.
+N033 · Each payment by U-P-I or IMPS also gets a twelve-digit reference number. If something goes wrong, we need just that.
 
 > 1 C: "Each UPI / IMPS payment: 12-digit REFERENCE NUMBER (RRN)"
 
@@ -200,7 +200,7 @@ N045 · Not in cash. Only below fifty thousand.
 
 > 1 C: "At most Rs 49,999 in cash"
 
-N046 · And the cheque? In former times it travelled in a bag through half of India. Now only its picture travels.
+N046 · And the cheque? Earlier, it travelled in a bag through half of India. Now only its picture travels, under the cheque truncation system.
 
 > 1 C: "CHEQUE TRUNCATION SYSTEM (CTS): only the IMAGE travels"
 
@@ -280,7 +280,7 @@ N064 · From January twenty twenty-seven, new and shorter times are in force.
 
 > 1 C: "New rules from 1 JANUARY 2027 (issued, coming)"
 
-N065 · A shopkeeper told a stranger his secret number at ten o'clock. At eleven, five thousand were gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear?
+N065 · A shopkeeper told a stranger his secret number at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear?
 
 > 1 C: "5,000 gone, then reported, then 3,000 gone → he bears?" · H: 12 s
 

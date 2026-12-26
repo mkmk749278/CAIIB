@@ -36,7 +36,7 @@ N006 · Small children cannot do anything alone in a bank. For them, a guardian 
 
 > 1 C: "Any age: through the GUARDIAN"
 
-N007 · The guardian is usually the father. But the mother can do it as well, also if the father is alive.
+N007 · The guardian is usually the father. But the mother can do it as well, even if the father is alive.
 
 > 1 C: "Natural or legal guardian, or the MOTHER"
 
@@ -60,7 +60,7 @@ N012 · But one thing never. Her account may never go below zero, whether she ru
 
 > 1 C: "OVERDRAFT ✗ never, alone or with a guardian"
 
-N013 · A boy of eight, a girl of twelve. Who of them can come alone, and for whom must the mother come?
+N013 · A boy of eight, and a girl of twelve. Which of them can come alone, and for whom must the mother come?
 
 > 1 C: "Boy of 8 · girl of 12 → who alone, who with a guardian?" · H: 9 s
 
@@ -82,7 +82,7 @@ N017 · One day Roopa will be eighteen. Then the account changes.
 
 > 1 C: "At 18: MAJORITY"
 
-N018 · We ask her for a new signature, a new photograph, and new orders for how she wants to run it.
+N018 · We ask her for a new signature, a new photograph, and fresh instructions on how she wants to run it.
 
 > 1 C: "NEW signature · NEW photograph · fresh KYC · new operating instructions"
 
@@ -116,7 +116,7 @@ N025 · Good question. A blind man is not a man who cannot read. He has read mor
 
 > 1 C: "VISUALLY IMPAIRED ≠ ILLITERATE"
 
-N026 · So he gets everything. The cheque book, also for cheques to other people. The ATM, the app, the locker, loans, cards.
+N026 · So he gets everything: a cheque book, including third-party cheques, plus the ATM, the app, the locker, loans, and cards.
 
 > 1 C: "ALL facilities: cheque book, incl. THIRD-PARTY cheques · ATM · internet · locker · loans · credit card"
 

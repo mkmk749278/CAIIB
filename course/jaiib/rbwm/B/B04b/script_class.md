@@ -1,6 +1,6 @@
 # B04b · "A loan that nobody took" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Credit information companies and rating agencies; who sends what and how often; the free report; what may not be in it; how a mistake is corrected, 30 days and Rs 100 a day; second half of the plan of B04
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.8 to B3.11 (credit bureaus, reports, issues, mistakes, dispute).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Nagaveni (tailor) with a wrong loan in her report. Case: Gayathri Commercial Bank, Alathur: Suhara, Mr Nambiar.
@@ -82,7 +82,7 @@ N017 · Nagaveni has two reports. One shows six hundred and ten, and the other s
 
 > 1 C: "610 and 635: who is lying?"
 
-N018 · No one. Each company calculates in its own way. The scale is the same, from three hundred to nine hundred, but the recipe is not.
+N018 · Neither. Each company calculates in its own way. The scale is the same, from three hundred to nine hundred, but the recipe is not.
 
 > 1 C: "Same scale, own MODEL → different scores are normal"
 
@@ -120,7 +120,7 @@ N026 · On the first three of these dates, only the changes are sent, within fou
 
 > 1 C: "Weekly file: changes only, within 4 CALENDAR DAYS"
 
-N027 · And the full list of the month must be there by the fifth of the next.
+N027 · And the full monthly list must reach the bureau by the fifth of the next month.
 
 > 1 C: "Full file of the month: by the 5TH of the next month"
 
@@ -162,7 +162,7 @@ N036 · The year is from January to December. And this right began on the first 
 
 > 1 C: "Calendar year · since 1 JANUARY 2017 (not 2019)"
 
-N037 · Whenever a bank looks into the report, the customer gets a message. And if a bank reports a missed payment, also.
+N037 · Whenever a bank checks the report, the customer gets an alert, and also whenever a bank reports a missed payment.
 
 > 1 C: "ALERT by SMS or email: when someone looks · when a default is reported"
 
@@ -218,7 +218,7 @@ N049 · The bureau may not change anything by itself, without the bank.
 
 > 1 C: "CIC cannot change data on its own"
 
-N050 · On the report there is a number with nine digits, the control number. Nagaveni writes it into her complaint, so that they find just this report.
+N050 · On the report there is a nine-digit number called the control number. Nagaveni includes it in her complaint so that they find that exact report.
 
 > 1 C: "CONTROL NUMBER on the report: quote it in the dispute"
 
@@ -286,7 +286,7 @@ N065 · Ten per cent of the capital, not more.
 
 > 1 C: "One person: at most 10 %"
 
-N066 · All foreigners together may hold forty-nine per cent. If the shares are spread among many owners, even a hundred.
+N066 · Foreign investors together may hold up to forty-nine per cent, or up to a hundred per cent if the shares are widely spread among many owners.
 
 > 1 C: "FOREIGN investment: up to 49 % · well diversified: up to 100 %"
 

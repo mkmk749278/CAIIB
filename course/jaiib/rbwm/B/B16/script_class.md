@@ -88,7 +88,7 @@ N018 · No.
 
 ## Before she says yes
 
-N019 · First she gets a sheet with everything on it. You have it from the class on loans. The key fact statement, with the yearly rate, in which all costs are contained.
+N019 · First she gets a sheet with everything on it. You have it from the class on loans. The key fact statement, showing the yearly rate that includes every fee and charge.
 
 > 1 C: "KEY FACT STATEMENT (KFS) with the ANNUAL PERCENTAGE RATE (APR)"
 
@@ -124,7 +124,7 @@ N027 · Girija takes twenty thousand on Monday, and wants to return it on Tuesda
 
 > 1 C: "Rs 20,000 back within cooling-off: penalty, or one day's cost?" · H: 9 s
 
-N028 · Only the cost for the one day.
+N028 · Only the interest for that one day.
 
 > 1 C: "Proportionate APR only"
 
@@ -238,11 +238,11 @@ N054 · And once used, it is used. It does not fill up again, even if the borrow
 
 > 1 C: "Once invoked, NOT reinstated"
 
-N055 · Not possible for credit cards, and for limits that turn over.
+N055 · This guarantee is not allowed for credit cards, or for revolving credit limits that renew as you repay.
 
 > 1 C: "NOT for credit cards, revolving credit"
 
-N056 · And every month the helper shows on its website what it stands for, within seven working days.
+N056 · And every month, within seven working days, the helper must publish on its website the total guarantee amount and the loans it covers.
 
 > 1 C: "LSP discloses each month, within 7 working days"
 
@@ -360,6 +360,6 @@ N083 · Rahmath could offer her something, if she knew her accounts in three oth
 
 > 1 C: "Homework: accounts in three banks: must she collect the papers?"
 
-N084 · The old man from the queue wants to know how one deletes. They sit on the bench now, the two of them.
+N084 · The old man from the queue wants to know how to delete it. They sit on the bench now, the two of them.
 
 > 1 C: "Next: fintech, and data with consent"

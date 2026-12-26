@@ -1,6 +1,6 @@
 # A05 · "Half the branch at a loss?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · The profit of one branch with funds transfer pricing; business and profit per employee; layout, total cost of ownership; four ways to make a branch cheaper; steps 1, 2 and 4 of the plan of A05
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A4.11, A4.12, A4.14 (branch efficiency; efficiency strategies; branch profitability).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Yusuf (manager of the branch in the industrial area). Case: Seetha Commercial Bank, Karkala: Nafisa, Mr Hebbar.
@@ -44,7 +44,7 @@ N008 · But Rahmath, from our loan desk, asks one thing. We took a hundred and l
 
 > 1 C: "100 − 40 = 60: where is it?"
 
-N009 · They are not in the cellar. Head office has taken them. And head office gave them to Yusuf, because he has many loans and few savers.
+N009 · They are not sitting in our vault. Head office has taken them. And head office gave them to Yusuf, because he has many loans and few savers.
 
 > 1 C: "Surplus of our branch → head office → Yusuf's branch"
 
@@ -70,11 +70,11 @@ N014 · Deposit surplus.
 
 ## The price between two branches
 
-N015 · Now the fair way. Head office pays us for the sixty crore. And it lets Yusuf pay for what he gets.
+N015 · Now the fair way. Head office pays us for the sixty crore, and it charges Yusuf for what he takes.
 
 > 1 C: "Head office pays one and charges the other"
 
-N016 · This price inside the bank is called the transfer price. And the whole system is funds transfer pricing, F-T-P.
+N016 · This internal price, set by the head office, is called the transfer price. And the whole system is funds transfer pricing, F-T-P.
 
 > 1 C: "FUNDS TRANSFER PRICING (FTP): an internal interest rate set by head office"
 
@@ -224,7 +224,7 @@ N051 · A good layout lets the customers flow, saves the staff steps, and uses t
 
 > 1 C: "GOOD LAYOUT: customer flow · staff productivity · use of space · LOWER costs"
 
-N052 · In the paper it says once, a well planned layout increases the costs, because so much is planned. Is this an advantage?
+N052 · One exam question lists this option: a well-planned layout increases costs because so much planning is needed. Is that an advantage?
 
 > 1 C: ""Good layout increases costs"?" · H: 5 s
 
@@ -286,7 +286,7 @@ N066 · Four. Not every branch must be large. One big one in the middle, small o
 
 > 1 C: "4. FOOTPRINT: HUB AND SPOKE · right size"
 
-N067 · And in the villages, a business correspondent with his small machine.
+N067 · And in the villages, instead of a full branch, a business correspondent, a local bank agent with a small handheld machine.
 
 > 1 C: "BUSINESS CORRESPONDENTS in villages"
 

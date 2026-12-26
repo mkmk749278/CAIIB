@@ -42,7 +42,7 @@ This field stands as security for a loan. Our last class left you with a questio
 
 No. Farm land is taboo for this law.
 
-Why? Whoever loses his field, loses his work and his rice.
+Why? A farmer who loses his field loses his work and his food.
 
 This law has four fences. Behind each one, the bank must go another way.
 
@@ -50,7 +50,7 @@ The field, that was the first.
 
 The second. Very small loans. Up to one lakh, it does not work.
 
-The third is nice. If somebody has paid back almost all, one does not take his house for the rest.
+The third one is fair. If somebody has paid back almost everything, the bank cannot take his house for the small rest.
 
 Almost all means, less than twenty per cent is left.
 
@@ -68,7 +68,7 @@ Yes. Twenty-five per cent.
 
 So before you begin, ask four things. Is it N-P-A? Is it more than one lakh? Is a fifth or more still due? And the security, is it anything but farm land?
 
-A large mill has loans from five banks. One wants to sell the mill, the others do not.
+A large mill has loans from five banks. One of them wants to sell the mill, the others do not.
 
 Then they vote. Not by heads, but by money.
 
@@ -126,7 +126,7 @@ It buys. But who does the work? A sister. The India debt resolution company, IDR
 
 In the sister the public banks have at most forty-nine per cent.
 
-So one buys, the other works. One has fifty-one, the other forty-nine.
+So one company buys the loans, and the other works on them. In the first, the public sector banks hold fifty-one per cent. In the second, at most forty-nine.
 
 And what does an ordinary bank get out of it? The bad loan is out of the house, less money must be put aside, and there is capital again for new loans.
 
@@ -156,7 +156,7 @@ A house, one lakh fifty thousand due out of fifteen lakh. And Mr Mascarenhas, th
 
 No. Ten per cent. He has paid almost everything.
 
-Five from the paper. One. From what sum on does SARFAESI apply? (pause 5 seconds)
+Five from the paper. One. From what loan amount does SARFAESI apply? (pause 5 seconds)
 
 Above one lakh.
 
@@ -186,6 +186,6 @@ The entry with CERSAI.
 
 Siddamma has paid, by the way. Late, and in small notes, after the harvest. That is why the paddy is still hers.
 
-The telephone rings. The regional office wants to know how many of our loans are over thirty days late, by noon. How does one find that out?
+The telephone rings. The regional office wants to know by noon how many of our loans are more than thirty days late. How can we find that out?
 
 Chethan has got his shoes back on, on the wrong feet.

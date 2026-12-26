@@ -74,7 +74,7 @@ N015 · On the way, the payment has five stops. This was asked sixteen times.
 
 > 1 C: "FIVE parties in the NEFT flow (asked 16 times)"
 
-N016 · Our branch. The collecting office of our bank. The centre at RBI. The collecting office of the other bank. And its branch.
+N016 · Our branch. Our bank's NEFT service centre. The centre at RBI. The other bank's NEFT service centre. And its branch.
 
 > 1 C: "1. SENDING branch · 2. its SERVICE CENTRE · 3. RBI's NEFT CENTRE · 4. receiving bank's SERVICE CENTRE · 5. RECEIVING branch"
 
@@ -112,7 +112,7 @@ N024 · If the teacher sends it from his phone, from his savings account, it is 
 
 > 1 C: "Online, from a SAVINGS account: FREE (since January 2020)"
 
-N025 · At the counter it costs a little. Two and a half rupees for small sums, and twenty-five for more than two lakh.
+N025 · At the counter it costs a little. From two and a half rupees for small sums, up to twenty-five rupees for more than two lakh.
 
 > 1 C: "At the branch: at most Rs 2.50 (to 10,000) · 5 (to 1 lakh) · 15 (to 2 lakh) · 25 (above 2 lakh) + tax"
 
@@ -154,7 +154,7 @@ N034 · Eight per cent.
 
 > 1 C: "6 + 2 = 8 %"
 
-N035 · Not everything, and not without a limit. One sentence claimed that the bank has unlimited liability. That was the false one.
+N035 · That penalty has a clear limit, the bank does not have unlimited liability. In an exam question, an option claiming unlimited liability was the false one.
 
 > 1 C: ""Unlimited liability" ✗"
 
@@ -226,7 +226,7 @@ N051 · No. Two lakh is the least.
 
 > 1 C: "Min Rs 2 lakh"
 
-N052 · Gurumurthy's forty lakh are gone. After five minutes he regrets it. Can we call it back?
+N052 · Gurumurthy's forty lakh is gone. After five minutes he regrets it. Can we call it back?
 
 > 1 C: "Rs 40 lakh sent by RTGS, he regrets it → ?" · H: 6 s
 
@@ -248,7 +248,7 @@ N056 · In the long one you can even read which bank it was, and on what day.
 
 > 1 C: "RTGS UTR: bank · date · serial number"
 
-N057 · And the language of the messages in RTGS is a worldwide one, I-S-O twenty thousand and twenty-two.
+N057 · And the language of the messages in RTGS is a worldwide standard, I-S-O two zero zero two two.
 
 > 1 C: "RTGS messages: ISO 20022"
 

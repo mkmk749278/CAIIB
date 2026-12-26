@@ -40,7 +40,7 @@ N007 · It is not an extra tax. It is an advance. We hand it to the government, 
 
 > 1 C: "An ADVANCE on his tax, credited to him"
 
-N008 · And it holds for all, people, families, firms and companies. In one question it says, only for people. That was the wrong sentence.
+N008 · And it holds for all, people, families, firms and companies. In one exam question, an option said it applies only to individuals, and that was wrong.
 
 > 1 C: "For individuals, HUF, firms, companies · "only individuals" ✗"
 
@@ -112,7 +112,7 @@ N024 · Because he never gave us his PAN. Without this number, it is twenty per 
 
 > 1 C: "NO PAN → 20 % (asked 14 times)"
 
-N025 · He turns red, and takes the card out of his purse. It had been behind a photograph for two years.
+N025 · He turns red, and takes the card out of his wallet. It had been behind a photograph for two years.
 
 > 1 C: "PAN card, found"
 
@@ -124,7 +124,7 @@ N027 · Eight thousand from the teacher. Twenty-four thousand from the trader.
 
 > 1 C: "10 % = 8,000 · 20 % = 24,000"
 
-N028 · A sentence says, senior citizens never have any tax deducted. True?
+N028 · Suppose an exam statement says senior citizens never have any tax deducted. True?
 
 > 1 C: ""Senior citizens: never TDS" → true?" · H: 5 s
 
@@ -238,7 +238,7 @@ N054 · And if we forgot to deduct at all? Then it is one per cent a month.
 
 > 1 C: "Not deducted at all: 1 % a month"
 
-N055 · A bank deducted one lakh in June, and paid it so late that three months had begun. How much interest must it pay?
+N055 · A bank deducted one lakh in June, and paid it late, stretching into the third month. How much interest must it pay?
 
 > 1 C: "Rs 1,00,000 × 1.5 % × 3 = ?" · H: 14 s
 

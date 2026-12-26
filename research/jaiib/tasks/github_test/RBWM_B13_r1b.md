@@ -100,7 +100,7 @@ A zero.
 
 For people who send money by phone, there is a small one. Seven digits, the mobile money identifier.
 
-Each payment by U-P-I or IMPS also gets a number of its own, twelve digits. If something goes wrong, we need just that.
+Each payment by U-P-I or IMPS also gets a twelve-digit reference number. If something goes wrong, we need just that.
 
 And large companies have an identity card for the whole world, with twenty characters. The legal entity identifier.
 
@@ -126,7 +126,7 @@ Someone puts exactly fifty thousand rupees in notes on the counter, for a draft.
 
 Not in cash. Only below fifty thousand.
 
-And the cheque? In former times it travelled in a bag through half of India. Now only its picture travels.
+And the cheque? Earlier, it travelled in a bag through half of India. Now only its picture travels, under the cheque truncation system.
 
 The paper stays where it was handed in. By law, this picture is as good as the cheque.
 
@@ -164,7 +164,7 @@ And while we look into it, the money comes back to your account, within ten work
 
 From January twenty twenty-seven, new and shorter times are in force.
 
-A shopkeeper told a stranger his secret number at ten o'clock. At eleven, five thousand were gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear? (pause 12 seconds)
+A shopkeeper told a stranger his secret number at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear? (pause 12 seconds)
 
 Five thousand. The three thousand after his call are borne by the bank.
 

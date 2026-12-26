@@ -56,7 +56,7 @@ N011 · Vasanthi bought on the ninth of June. One day before the bill. How many 
 
 > 1 C: "Bought 9 June, due 30 June → free days?" · H: 8 s
 
-N012 · Twenty-one. It depends on the day on which you buy.
+N012 · Twenty-one. So the interest-free period usually runs from twenty to fifty days, depending on the day you buy.
 
 > 1 C: "21 days"
 
@@ -140,7 +140,7 @@ N031 · If you do not pay everything by the due date, the free days are gone. Al
 
 > 1 C: "Not all paid → INTEREST-FREE PERIOD is LOST"
 
-N032 · Interest is counted from the day of the purchase.
+N032 · Interest, or the finance charge, is counted from the day of the purchase.
 
 > 1 C: "INTEREST from the DATE OF PURCHASE"
 
@@ -176,7 +176,7 @@ N040 · By today's rule of RBI, the A-P-R must show even more, the rate with all
 
 > 1 C: "APR (RBI): interest + ALL fees and charges"
 
-N041 · A bank takes three and a half per cent a month. What is it in a year, simply multiplied?
+N041 · A bank takes three and a half per cent a month. What is that as a simple yearly rate?
 
 > 1 C: "3.5 × 12 = ?" · H: 8 s
 
@@ -388,7 +388,7 @@ N090 · Both bills lie open now, so let us check three things from memory. One. 
 
 > 1 C: "Memory 1: 2 % a month = ? a year" · H: 6 s
 
-N091 · Twenty-four. Two. How often may you change the billing date, at least?
+N091 · Twenty-four. Two. At least how many times must the bank let you change your billing date?
 
 > 1 C: "Memory 2: change of billing date: at least?" · H: 5 s
 

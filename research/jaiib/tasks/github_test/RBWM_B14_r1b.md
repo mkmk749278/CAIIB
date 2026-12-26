@@ -66,7 +66,7 @@ At half past four.
 
 On the way, the payment has five stops. This was asked sixteen times.
 
-Our branch. The collecting office of our bank. The centre at RBI. The collecting office of the other bank. And its branch.
+Our branch. Our bank's NEFT service centre. The centre at RBI. The other bank's NEFT service centre. And its branch.
 
 Who is in the middle of the five? (pause 5 seconds)
 
@@ -84,7 +84,7 @@ Only if somebody has no account and comes with cash, it is limited. Fifty thousa
 
 If the teacher sends it from his phone, from his savings account, it is free.
 
-At the counter it costs a little. Two and a half rupees for small sums, and twenty-five for more than two lakh.
+At the counter it costs a little. From two and a half rupees for small sums, up to twenty-five rupees for more than two lakh.
 
 Who receives money, never pays.
 
@@ -104,7 +104,7 @@ The repo rate is six per cent. What does the bank have to pay, per year, for its
 
 Eight per cent.
 
-Not everything, and not without a limit. One sentence claimed that the bank has unlimited liability. That was the false one.
+That penalty has a clear limit, the bank does not have unlimited liability. In an exam question, an option claiming unlimited liability was the false one.
 
 At the counter stands Tara, a cook from Nepal. Can I send home my wages by this bus?
 
@@ -138,7 +138,7 @@ Is the taxi right for the old teacher with four hundred rupees? (pause 5 seconds
 
 No. Two lakh is the least.
 
-Gurumurthy's forty lakh are gone. After five minutes he regrets it. Can we call it back? (pause 6 seconds)
+Gurumurthy's forty lakh is gone. After five minutes he regrets it. Can we call it back? (pause 6 seconds)
 
 No. It is final.
 
@@ -148,7 +148,7 @@ For the taxi, twenty-two characters. For the bus, sixteen.
 
 In the long one you can even read which bank it was, and on what day.
 
-And the language of the messages in RTGS is a worldwide one, I-S-O twenty thousand and twenty-two.
+And the language of the messages in RTGS is a worldwide standard, I-S-O two zero zero two two.
 
 On a slip there is a number with twenty-two characters. Did he take the bus or the taxi? (pause 5 seconds)
 

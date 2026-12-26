@@ -52,7 +52,7 @@ There are four forms of it. You call a number, that is one. You give a missed ca
 
 A small program that is built into the phone. And one that works with a sound, when two phones are close.
 
-Scanning a square does not belong to it. For that you need a camera and an app.
+Scanning a QR code does not belong to it. For that you need a camera and an app.
 
 How much at one time? Ten thousand rupees. Before January twenty twenty-five it was five.
 
@@ -98,7 +98,7 @@ Five thousand, ten thousand, one thousand.
 
 Rahmath takes a note out of her purse, and then she shows a picture in her phone that looks just like it. This is also a rupee, she says.
 
-Not money in a bank. It is cash, only without paper. RBI issues it, and it is worth the same.
+Not money in a bank. It is Central Bank Digital Currency, C-B-D-C, cash without paper, issued by RBI and worth the same.
 
 For ordinary people since December twenty twenty-two.
 
@@ -122,7 +122,7 @@ No. It only comes in.
 
 On the way back in the bus, Chethan asks, and how do the others do it?
 
-In America, the central bank opened a road in the summer of twenty twenty-three, that is always open, day and night. FedNow.
+In America, the Federal Reserve opened a road in mid twenty twenty-three that is always open, day and night. FedNow.
 
 In England there is CHAPS, for large sums, on the same day, each one for itself. The Bank of England runs it.
 
@@ -134,7 +134,7 @@ FedNow.
 
 And are we good, or do we only think so? RBI has measured it, twice.
 
-It compared us with twenty other countries, by forty signs. In twenty-five of them we were a leader, or strong.
+It compared us with twenty other countries, on forty indicators. In twenty-five of them we were a leader, or strong.
 
 Leader in fast payments, in cheap ones, in watching over them.
 

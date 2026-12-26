@@ -44,7 +44,7 @@ N008 · No. That is only seventy-five days.
 
 > 1 C: "No: 75 days"
 
-N009 · For an overdraft one looks at something else.
+N009 · For an overdraft the bank looks at something else.
 
 > 1 C: "Cash credit, overdraft"
 
@@ -118,7 +118,7 @@ N025 · The first is called substandard. There it stays for up to twelve months.
 
 > 1 C: "1. SUBSTANDARD: NPA for up to 12 MONTHS"
 
-N026 · Then it goes on. Whoever has been substandard for twelve months, is doubtful.
+N026 · Then it goes on. A loan that has been substandard for twelve months becomes doubtful.
 
 > 1 C: "2. DOUBTFUL: after 12 months as substandard"
 
@@ -130,11 +130,11 @@ N028 · And the last room is loss. Here somebody has said, nothing will come of 
 
 > 1 C: "3. LOSS: loss identified by the BANK, the AUDITORS or RBI, not yet written off"
 
-N029 · Some loans jump there at once. If what one can really get for the security is less than a tenth of the debt.
+N029 · Some loans jump there at once. That happens if the security is now worth less than a tenth of what the borrower owes.
 
 > 1 C: "Security worth less than 10 % of the dues → LOSS straight away"
 
-N030 · Let us count for the band. N-P-A since the first of July twenty twenty-four. Where does it stand on the first of October twenty twenty-five?
+N030 · Let us count for the band. Its loan has been an N-P-A since the first of July twenty twenty-four. In which class is it on the first of October twenty twenty-five?
 
 > 1 C: "NPA since 1 July 2024. On 1 October 2025 → class?" · H: 11 s
 

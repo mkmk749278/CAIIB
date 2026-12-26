@@ -22,7 +22,7 @@ N003 · By now you do not ask, who earns more. You divide.
 
 > 1 C: "Not "who earns more", but "on how much""
 
-N004 · Twelve by a thousand is one point two per cent. Twenty by two thousand five hundred is nought point eight. So the smaller one is better.
+N004 · Twelve by a thousand is one point two per cent. Twenty by two thousand five hundred is zero point eight per cent. So the smaller one is better.
 
 > 1 C: "12 ÷ 1,000 = 1.2 % · 20 ÷ 2,500 = 0.8 %"
 
@@ -128,7 +128,7 @@ N028 · Basanna earns two rupees on a glass, but he sells four hundred glasses a
 
 > 1 C: "HIGH ASSET UTILISATION: sells much with few assets"
 
-N029 · A bank can do it both ways. So the return on assets is the net profit margin, times the asset utilisation.
+N029 · A bank can do it both ways. So the return on assets is the net profit margin, which is net profit divided by total income, times the asset utilisation.
 
 > 1 C: "ROA = NET PROFIT MARGIN × ASSET UTILISATION"
 
@@ -240,7 +240,7 @@ N054 · It doubles too. The return on equity moves in step with the profit.
 
 ## The lever
 
-N055 · From one point two to fifteen. What has made it so large? How many times do the eighty crore fit into the thousand?
+N055 · From one point two to fifteen. What has made it so large? How many times does eighty crore go into a thousand crore?
 
 > 1 C: "1,000 ÷ 80 = ?" · H: 12 s
 
@@ -256,7 +256,7 @@ N058 · Assets divided by equity. The textbook calls it the leverage ratio, and 
 
 > 1 C: "EQUITY MULTIPLIER (leverage ratio of the textbook) = TOTAL ASSETS ÷ EQUITY"
 
-N059 · And now both returns hang together. The return on assets, times the multiplier, is the return on equity.
+N059 · And now both returns connect directly. The return on assets, times the multiplier, is the return on equity.
 
 > 1 C: "ROE = ROA × EQUITY MULTIPLIER"
 
@@ -326,7 +326,7 @@ N075 · Here the own money stands above the line. It is the best part of the cap
 
 > 1 C: "Above the line: TIER 1 CAPITAL"
 
-N076 · Below the line is everything that the bank has at stake. The assets, and also the promises that are in no balance sheet, like guarantees. That is the total exposure.
+N076 · Below the line is everything that the bank has at stake: the assets, and also the off-balance-sheet promises that do not appear on the balance sheet, like guarantees. That is the total exposure.
 
 > 1 C: "Below the line: TOTAL EXPOSURE, on and off the balance sheet"
 
@@ -450,7 +450,7 @@ N105 · No.
 
 > 1 C: "No"
 
-N106 · Five. How large must it be at least for a domestic systemically important bank?
+N106 · Five. What is the minimum ratio required for a domestic systemically important bank?
 
 > 1 C: "5. D-SIB: minimum?" · H: 5 s
 

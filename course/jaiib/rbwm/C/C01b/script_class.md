@@ -24,7 +24,7 @@ N003 · You may have three or four. Together we shall find all seven.
 
 ## The first four
 
-N004 · What does one get? The tea. And if you like, ginger in it. This is the product.
+N004 · The first P is the product. What do you get here? The tea. And if you like, with ginger in it.
 
 > 1 C: "1. PRODUCT: what is offered"
 
@@ -44,7 +44,7 @@ N008 · Four words, all with P. For soap and biscuits they are enough.
 
 > 1 C: "The 4 Ps: PRODUCT · PRICE · PLACE · PROMOTION (goods)"
 
-N009 · Which one does not belong to these four? Promotion, place, people, or price?
+N009 · Promotion, place, people, price. Which one does not belong to the first four Ps?
 
 > 1 C: "Promotion · place · people · price → not one of the 4?" · H: 7 s
 
@@ -86,7 +86,7 @@ N018 · The place, once this was only the building. Today it is also the telepho
 
 > 1 C: "PLACE: branch, ATM, point of sale, agent · mobile, internet, UPI"
 
-N019 · So of all the Ps, this one has no walls any more.
+N019 · So of all the Ps, place has changed the most. It no longer needs walls.
 
 > 1 C: "No physical boundaries today: PLACE"
 
@@ -132,7 +132,7 @@ N029 · In the bank this is the hall, the card, the app, the receipt.
 
 > 1 C: "Branch look · card · app screen · statement · receipt"
 
-N030 · Why does it matter? Because the service itself is invisible. One must see something that one can trust.
+N030 · Why does it matter? Because the service itself is invisible. The customer wants to see something that he can trust.
 
 > 1 C: "Makes an INVISIBLE service visible"
 
@@ -186,7 +186,7 @@ N042 · You cannot store it. An hour without a customer is gone.
 
 > 1 C: "4. PERISHABLE: cannot be stored"
 
-N043 · And with a bank, one thing more. One gives it one's savings.
+N043 · And with a bank there is one thing more. You give it your savings.
 
 > 1 C: "5. TRUST (fiduciary)"
 
@@ -220,7 +220,7 @@ N050 · In the paper the answer was that it is above all the risk which decides,
 
 > 1 C: "Main driver (asked): RISK PROFILING, advised by the RISK MANAGEMENT team"
 
-N051 · Whoever has five things with the same bank, sometimes gets it cheaper. Relationship pricing.
+N051 · A customer who has five products with the same bank may get a better price. This is relationship pricing.
 
 > 1 C: "RELATIONSHIP PRICING: better price for the whole relationship"
 
@@ -228,7 +228,7 @@ N052 · And whatever it costs, it must be stated openly.
 
 > 1 C: "TRANSPARENT: rates and charges shown openly"
 
-N053 · Two teachers ask for the same personal loan. One has always paid on the day, the other was often late. The second pays two per cent more. What has made the difference?
+N053 · Two teachers ask for the same personal loan. One always paid on time, the other was often late, and she pays two per cent more. What has made the difference?
 
 > 1 C: "Same loan, 2 % more for the late payer → why?" · H: 7 s
 
@@ -304,7 +304,7 @@ N070 · Four. What does physical evidence mean?
 
 > 1 C: "4. Physical evidence?" · H: 7 s
 
-N071 · What one can see and touch of an invisible service.
+N071 · Everything that a customer can see and touch, although the service itself is invisible.
 
 > 1 C: "Tangible surroundings and cues"
 

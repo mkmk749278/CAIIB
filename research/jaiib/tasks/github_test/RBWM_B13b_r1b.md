@@ -42,7 +42,7 @@ Three seconds. At the end of our last class you were asked, who took part in it,
 
 We shall slow these three seconds down, until each of them can be seen.
 
-What was in the small square? Not her account number. An address, mahadevi, and then the sign at, and the name of a bank.
+What was in that small QR code? Not her account number. An address, mahadevi, and then the sign at, and the name of a bank.
 
 It is called the virtual payment address. So nobody has to know her account.
 
@@ -68,7 +68,7 @@ And her app tells her.
 
 Four. And in the middle, connecting them all, N-P-C-I.
 
-How does the bank know that it was really Chethan? By two things. The phone, which is known to it, and the secret number that he typed.
+How does the bank know that it was really Chethan? By two things. The registered phone, and the U-P-I PIN that he typed.
 
 That number has four or six digits. He made it himself, on the first day.
 
@@ -162,7 +162,7 @@ A son sends his mother three lakh by IMPS from the computer. She has no smartpho
 
 Yes. Account number and I-F-S-C are enough.
 
-Once it did not call out. Forty rupees were gone from Chethan's account, and Mahadevi had nothing.
+Once it did not call out. Forty rupees was gone from Chethan's account, and Mahadevi received nothing.
 
 With IMPS and U-P-I between people, it must come back within one day after the day itself.
 
@@ -202,7 +202,7 @@ Three. What is the limit of IMPS for one payment? (pause 5 seconds)
 
 Five lakh.
 
-Four. In how many languages does the BHIM app speak? (pause 5 seconds)
+Four. How many languages does the BHIM app support? (pause 5 seconds)
 
 Twenty.
 

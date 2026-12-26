@@ -120,7 +120,7 @@ And then, for each good loan too, the bank puts a little aside, in case. This is
 
 For a home loan it is a quarter of one per cent.
 
-For a builder who puts up flats, three quarters. And for shops and offices, one per cent.
+For commercial real estate residential housing, like a builder putting up flats, three quarters of a per cent. And for commercial real estate, like shops and offices, one per cent.
 
 From April twenty twenty-seven, banks calculate such provisions in a new way. For this exam, these numbers are right.
 
@@ -166,7 +166,7 @@ Mr Philip, the manager, asks for the provision on this good loan of thirty-five 
 
 Eight thousand seven hundred and fifty rupees.
 
-Five from the paper. One. A home loan of twenty-five lakh. What is the smallest margin of the borrower? (pause 6 seconds)
+Five from the paper. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower? (pause 6 seconds)
 
 Ten per cent.
 
@@ -196,6 +196,6 @@ The lower one.
 
 Shobha counts the windows once more. Eleven, she says, that is one for each of us. But who will wash them?
 
-The thirty-two lakh are sanctioned. But there is no house yet, only a field with a goat on it. Do we give him all the money today?
+The thirty-two lakh is sanctioned. But there is no house yet, only a field with a goat on it. Do we give him all the money today?
 
 Basavanna asks if the goat may stay until the foundation. The bank has no rule for that.

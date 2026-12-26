@@ -74,11 +74,11 @@ The other can be your phone itself.
 
 And on its way, the message is locked, so that nobody can read it. For small sums up to five thousand, it may also go without this lock, if there is other protection.
 
-How much may one spend by phone in a day? RBI has set no daily limit for purchases. The bank decides. More exactly, its board.
+How much may you spend by phone in a day? RBI has set no daily limit for purchases. The board of each bank decides.
 
 But if someone gets cash at the other end, without an account, there is a limit. Ten thousand each time, twenty-five thousand in a month.
 
-Who decides how much one may pay by phone in a day, RBI, the telephone company, or the board of the bank? (pause 6 seconds)
+Who decides how much a customer may pay by phone in a day: RBI, the telephone company, or the board of the bank? (pause 6 seconds)
 
 The board of the bank.
 
@@ -126,7 +126,7 @@ Three people must watch, and may not be the same. One makes the rules, one build
 
 A last thing. Stopping a payment. With a cheque you have a day. Here it is gone in seconds.
 
-How much may one transfer over the internet without the lock, and how much by phone? (pause 8 seconds)
+Without this lock, how much can a customer transfer over the internet, and how much by phone? (pause 8 seconds)
 
 Nothing over the internet, five thousand by phone.
 
@@ -140,7 +140,7 @@ Two partners must sign together. They want to transfer over the internet. What d
 
 Not in the ordinary way.
 
-Mr Peters, the manager, says, the telephone company decides how much one may pay. Is that right? (pause 5 seconds)
+Mr Peters, the manager, says, the telephone company decides how much a customer may pay. Is that right? (pause 5 seconds)
 
 No. The board of the bank.
 
@@ -156,11 +156,11 @@ Two. Does star ninety-nine hash need the internet? (pause 5 seconds)
 
 No.
 
-Three. What may one do by mobile bank? Balance, statement, transfer, or all of it? (pause 5 seconds)
+Three. What can you do by mobile banking: balance, statement, transfer, or all three? (pause 5 seconds)
 
 All of it.
 
-Four. On which level of a website can one transfer money? (pause 5 seconds)
+Four. On which level of a bank's website can you transfer money? (pause 5 seconds)
 
 On the third, fully transactional.
 
