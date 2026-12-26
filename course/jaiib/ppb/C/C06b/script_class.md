@@ -18,7 +18,7 @@ N002 · It is a phone with real buttons. There is a message on it, a row of lett
 
 > 1 C: "Homework: a benefit by SMS on a simple phone → how is it used?"
 
-N003 · We shall read it to him. But first our manager Gowri must finish something. It is the first of the month, and the machine is paying half the town.
+N003 · We shall read it to him in a few minutes. In this class we look at four things that people like him need from a bank today. Thousands must be paid on one morning. A simple phone must be enough. Help from the government must reach the right person. And papers must be there without paper. We begin with the first, because today is the first of the month, and the machine is paying half the town.
 
 > 1 C: "First: payments in thousands"
 
@@ -52,7 +52,7 @@ N010 · Before NACH there was an older system, the Electronic Clearing Service, 
 
 > 1 C: "Replaced: ELECTRONIC CLEARING SERVICE (ECS), regional"
 
-N011 · And if a payment does not arrive? Then the money must be back on the next day. Otherwise the bank pays the customer one hundred rupees for each day.
+N011 · And if a payment gets stuck on the way, and does not reach the customer's account? Then his bank must send the money back by the next day. For every day after that it pays him one hundred rupees.
 
 > 1 C: "Failed: T + 1, then Rs 100 a day"
 
@@ -64,7 +64,7 @@ N013 · The wages are credit, the instalments are debit.
 
 > 1 C: "Credit · debit"
 
-N014 · Payments are not the only thing that goes from machine to machine. The mill does not write its orders by hand either. Its computer sends the order for new sacks straight to the computer of the sack factory.
+N014 · NACH sends money from computer to computer. Business papers can travel in the same way. When the sugar mill needs new sacks, nobody writes an order. Its computer sends the order straight to the computer of the sack factory.
 
 > 1 C: "Computer to computer"
 
@@ -74,11 +74,11 @@ N015 · That is E-D-I, Electronic Data Interchange. Orders and bills in a fixed 
 
 ## A bank behind five signs
 
-N016 · Now Nanjundappa. Can I see my balance with this old thing, he asks? Yes, he can.
+N016 · That was the first need. The second one is Nanjundappa's own, a bank on a simple phone. Can I see my balance with this old thing, he asks? Yes, he can.
 
 > 1 C: "Simple phone, no internet"
 
-N017 · He types star, nine, nine, hash. A menu comes, on every phone, without internet. The service behind it is called U-S-S-D.
+N017 · He types star, nine, nine, hash. A menu comes, on every phone, without internet. The service behind it is called Unstructured Supplementary Service Data, U-S-S-D.
 
 > 1 C: "*99# : banking on simple phones (USSD), by NPCI"
 
@@ -90,11 +90,11 @@ N019 · So you do not need a smartphone to use a bank by phone.
 
 > 1 C: "UPI without internet"
 
-N020 · And with his notes? I do not see well, and people give me notes for my songs, he says. Some tell me it is a hundred, and it is ten.
+N020 · But he has another trouble with money. I do not see well, he says, and people give me currency notes for my songs. Some tell me it is a hundred, and it is ten.
 
 > 1 C: "Which note is it?"
 
-N021 · RBI has made an app for people who cannot see well, or not at all. Its name is MANI. You hold the note in front of a phone, and a voice says, one hundred.
+N021 · RBI has made an app for people who cannot see well, or not at all. Its name is MANI, Mobile Aided Note Identifier. This one does need a smartphone, so his grandson keeps it on his. You hold the note in front of the camera, and a voice says, one hundred.
 
 > 1 C: "MANI = MOBILE AIDED NOTE IDENTIFIER, by RBI, January 2020"
 
@@ -112,11 +112,11 @@ N024 · No. It only says the value.
 
 ## The row of letters
 
-N025 · And now the message. Gowri reads it. It is from the health department. For one hearing test, at the clinic on Station Road, eight hundred rupees.
+N025 · Now the third need, help from the government, and so the message on his phone. Our manager Gowri reads it. It is from the health department. For one hearing test, at the clinic on Station Road, eight hundred rupees.
 
 > 1 C: "A voucher for one purpose"
 
-N026 · It is an e-RUPI. A voucher that is only for him, and only for this one thing.
+N026 · It is an e-RUPI. A voucher for one person and for one purpose. It is only for him, and only for this one test.
 
 > 1 C: "e-RUPI: PERSON-specific and PURPOSE-specific digital VOUCHER"
 
@@ -132,7 +132,7 @@ N029 · And what does he need for it? No card. No app. No internet. He does not 
 
 > 1 C: "NEEDS: no card · no app · no internet banking · NO BANK ACCOUNT"
 
-N030 · The clinic types the letters, he says yes, and it is paid.
+N030 · The clinic enters the letters, he confirms the payment, and it is paid.
 
 > 1 C: "Shown at the clinic, confirmed, paid"
 
@@ -174,7 +174,7 @@ N039 · No. It is only for the hearing test.
 
 ## Papers without paper
 
-N040 · The clinic wants to see his certificate of disability. It is at home, in a tin. But it is also somewhere else, says Keerthana.
+N040 · And the fourth need, papers without paper. The clinic wants to see his certificate of disability. It is at home, in a tin. But it is also somewhere else, says Keerthana, our officer at the counter.
 
 > 1 C: "Certificate at home?"
 
@@ -182,7 +182,7 @@ N041 · In the DigiLocker. That is an online cupboard from the government, for e
 
 > 1 C: "DIGILOCKER: documents of a citizen, stored online"
 
-N042 · Three kinds of people have to do with it. He, whose papers lie there, is the resident.
+N042 · Three kinds of people are involved in DigiLocker. The citizen whose documents are stored there is called the resident.
 
 > 1 C: "1. RESIDENT: owns the documents"
 
@@ -194,7 +194,7 @@ N044 · And the clinic, that wants to see it, is the requestor.
 
 > 1 C: "3. REQUESTOR: asks to see it, e.g. a bank"
 
-N045 · And the law says, what comes out of there counts as much as the paper itself.
+N045 · And under the law, a document from DigiLocker is just as valid as the original paper copy.
 
 > 1 C: "Legally equal to the original (IT Act)"
 
@@ -206,124 +206,120 @@ N047 · The requestor.
 
 > 1 C: "Requestor"
 
-N048 · And if he must sign something? For that there is e-Sign, a signature on the internet. For taxes, for a passport, for a new telephone.
+N048 · And if he must sign something? For that there is e-Sign, a signature on the internet. You can use it for taxes, for a passport, or for a new phone connection.
 
 > 1 C: "e-SIGN: online electronic signature · tax, passport, telecom, banks, DigiLocker"
 
-N049 · So a certificate needs no paper any more, and a signature does not need it either. And money itself? That exists too, the digital rupee of the Reserve Bank. It is real money, but it does not replace the notes. It stands next to them.
+N049 · So a certificate needs no paper any more, and a signature does not need it either. Even money exists without paper now, the digital rupee of the Reserve Bank. It is real money, but it does not replace the notes. It stands next to them, and it has a class of its own.
 
 > 1 C: "CBDC / DIGITAL RUPEE (e₹): legal tender issued by RBI · COMPLEMENTS cash, does not replace it"
 
-N050 · You will hear a whole lesson about it.
-
-> 1 C: "More in the lesson on the digital rupee"
-
 ## Kushalgarh, Mahi Commercial Bank
 
-N051 · Give him back the harmonium. Now you answer the customers yourself. In Kushalgarh, in the hills, Kamini works at Mahi Commercial Bank, and her customers have more goats than telephones.
+N050 · Those were the four needs. Now some practice, and you answer the customers yourself. In Kushalgarh, in the hills, Kamini works at Mahi Commercial Bank.
 
 > 1 C: "Case: Mahi Commercial Bank, Kushalgarh · Kamini"
 
-N052 · The State sends seed vouchers as e-RUPI, forty thousand rupees each. Kamini's colleague says, the limit is ten thousand. Is he right?
+N051 · The State sends seed vouchers as e-RUPI, forty thousand rupees each. Kamini's colleague says, the limit is ten thousand. Is he right?
 
 > 1 C: "Q1. Government e-RUPI of Rs 40,000 → allowed?" · H: 6 s
 
-N053 · No. For a government it is one lakh.
+N052 · No. For a government it is one lakh.
 
 > 1 C: "Government: up to Rs 1,00,000"
 
-N054 · Jivan got one, and he wants to change it into cash at her counter. What does she say?
+N053 · Jivan got one, and he wants to change it into cash at her counter. What does she say?
 
 > 1 C: "Q2. e-RUPI into cash → ?" · H: 5 s
 
-N055 · That it is only for seeds.
+N054 · That it is only for seeds.
 
 > 1 C: "Purpose-specific"
 
-N056 · A finance company wants to issue e-RUPI on its own. Is that allowed?
+N055 · A finance company wants to issue e-RUPI on its own. Is that allowed?
 
 > 1 C: "Q3. Non-bank issues e-RUPI → ?" · H: 5 s
 
-N057 · No. Only banks may.
+N056 · No. Only banks may.
 
 > 1 C: "Banks only"
 
-N058 · Iliyas has forgotten his instalment for eleven months, because it goes by itself on the fifth. How does it go?
+N057 · Iliyas has forgotten his instalment for eleven months, because it goes by itself on the fifth. How does it go?
 
 > 1 C: "Q4. Instalment every month by itself → system?" · H: 6 s
 
-N059 · By NACH debit.
+N058 · By NACH debit.
 
 > 1 C: "NACH debit"
 
 ## Five questions, the way they come in the paper
 
-N060 · Five from the paper. One. Which organisation launched e-RUPI?
+N059 · Five from the paper. One. Which organisation launched e-RUPI?
 
 > 1 C: "1. e-RUPI launched by?" · H: 4 s
 
-N061 · The N-P-C-I.
+N060 · The N-P-C-I.
 
 > 1 C: "NPCI"
 
-N062 · Two. Does one need a bank account to use it?
+N061 · Two. Does one need a bank account to use it?
 
 > 1 C: "2. e-RUPI: bank account needed?" · H: 4 s
 
-N063 · No.
+N062 · No.
 
 > 1 C: "No account, card or app"
 
-N064 · Three. What is NACH for: single urgent payments, or many repeated ones?
+N063 · Three. What is NACH for: single urgent payments, or many repeated ones?
 
 > 1 C: "3. NACH for?" · H: 5 s
 
-N065 · Many repeated ones.
+N064 · Many repeated ones.
 
 > 1 C: "Bulk, repetitive"
 
-N066 · Four. Which short code opens banking on a simple phone?
+N065 · Four. Which short code opens banking on a simple phone?
 
 > 1 C: "4. Short code on simple phones?" · H: 5 s
 
-N067 · Star, nine, nine, hash.
+N066 · Star, nine, nine, hash.
 
 > 1 C: "*99#"
 
-N068 · Five. Whom does the app MANI help?
+N067 · Five. Whom does the app MANI help?
 
 > 1 C: "5. MANI helps?" · H: 5 s
 
-N069 · People who cannot see well, or not at all.
+N068 · People who cannot see well, or not at all.
 
 > 1 C: "Visually impaired persons"
 
 ## From memory
 
-N070 · The harmonium is back in its bag, and three quick questions. One. e-RUPI is for one what, and for one what?
+N069 · The harmonium is back in its bag, so let us check three things from memory. One. For how many people, and for how many purposes, is one e-RUPI voucher?
 
 > 1 C: "Memory 1: e-RUPI specific to?" · H: 6 s
 
-N071 · For one person, and for one purpose. Second. The three people around the DigiLocker?
+N070 · For one person, and for one purpose. Second. The three people around the DigiLocker?
 
 > 1 C: "Memory 2: DigiLocker, three?" · H: 8 s
 
-N072 · Resident, issuer, requestor. And the last. NACH took the place of which older service?
+N071 · Resident, issuer, requestor. And the last. NACH took the place of which older service?
 
 > 1 C: "Memory 3: NACH replaced?" · H: 5 s
 
-N073 · The E-C-S.
+N072 · The E-C-S.
 
 > 1 C: "ECS"
 
-N074 · Nanjundappa makes a verse out of it, and he sings it at the door. One file pays eleven thousand on the first of the month. Four keys, and my old phone tells me what I have. A voice reads me my notes. And a row of letters pays for my ears, but not for my songs.
+N073 · Nanjundappa makes a verse out of it, and he sings it at the door. One file pays eleven thousand on the first of the month. Four keys, and my old phone tells me what I have. A voice reads me my notes. And a row of letters pays for my ears, but not for my songs.
 
 > 1 M: centre "C06b: payments for everybody" · "NACH (NPCI): credit = one to many · debit = many to one · replaced ECS" · "EDI: computer to computer documents" · "*99#: simple phones, Rs 5,000" · "MANI (RBI): says the denomination, not genuineness" · "e-RUPI (NPCI, Aug 2021): person + purpose, SMS / QR, no account, 10,000 · government 1 lakh, 1 year, banks issue" · "DigiLocker: resident, issuer, requestor · e-Sign"
 
-N075 · Again and again there was one name today. NEFT and RTGS belong to the Reserve Bank. But NACH, e-RUPI, RuPay, the switch of the cash machines? Who is this N-P-C-I, and to whom does it belong?
+N074 · Again and again there was one name today. NEFT and RTGS belong to the Reserve Bank. But NACH, e-RUPI, RuPay, and the ATM network? Who is this N-P-C-I, and to whom does it belong?
 
 > 1 C: "Homework: who is NPCI, and what else has it made?"
 
-N076 · You hear him long after he has gone. He takes Station Road.
+N075 · You hear him long after he has gone. He takes Station Road.
 
 > 1 C: "Next: NPCI and its products"

@@ -1,6 +1,6 @@
 # B01 · "May I Have Eight Lakh?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B01 (principles of lending, risks, who may borrow)
+- Status: **c3.1 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 9 / 8 / 9 and 8 / 8 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B1.1, B1.2, B1.3 (principles of lending, risks, borrowers).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Pavan (17). Case: Krishnaveni Commercial Bank, Wai: Amruta, Tukaram, Gauri Traders, Zakir.
@@ -60,7 +60,7 @@ N012 · Why does this one stand at the end? Rudresh has a house, says Keerthana,
 
 > 1 C: "House worth Rs 40 lakh, weak business → lend?" · H: 7 s
 
-N013 · It matters very much. A bank wants its instalment, not his house. RBI says it clearly: a security never replaces the question if he can pay.
+N013 · It matters very much. A bank wants its instalment, not his house. RBI says it clearly: security never replaces the question of whether he can repay.
 
 > 1 C: "Security / margin is NEVER a substitute for creditworthiness (RBI)"
 
@@ -110,7 +110,7 @@ N024 · One year later Rudresh wants a higher limit. The clerk says, he has brou
 
 > 1 C: "More gold → higher limit?" · H: 6 s
 
-N025 · No. We look again if he can pay. The limit grows with his strength, not with his gold.
+N025 · No. We check again whether he can repay. The limit grows with his strength, not with his gold.
 
 > 1 C: "Higher limit only on a proper CREDIT ASSESSMENT"
 
@@ -120,7 +120,7 @@ N026 · Lending is a business with four kinds of worry. The first you know alrea
 
 > 1 C: "CREDIT (default) RISK: the borrower does not pay"
 
-N027 · The second is ours alone. We have lent for ten years the money that people can withdraw tomorrow. That is liquidity risk.
+N027 · The second is ours alone. We have lent out money for ten years that depositors can withdraw tomorrow. That is liquidity risk.
 
 > 1 C: "LIQUIDITY RISK: long loans, short deposits"
 
@@ -150,7 +150,7 @@ N033 · No. A fifth is one thousand crore.
 
 ## Who may sign for a loan?
 
-N034 · Now to the person himself. A borrower must be able to make a contract. He must be grown up and clear in his head, and no law may stand against him.
+N034 · Now to the person himself. A borrower must be able to make a contract. He must be an adult of sound mind, and no law should bar him from borrowing.
 
 > 1 C: "Borrower: MAJOR (18+) · sound mind · not disqualified by law"
 
@@ -300,7 +300,7 @@ N069 · Rudresh is still waiting, so be quick. Four things. One. What are the tw
 
 > 1 C: "Memory 1: two halves of safety?" · H: 6 s
 
-N070 · He can, and he wants to. Second. Say the five words with C.
+N070 · He can, and he wants to. Second. Name the five Cs of lending.
 
 > 1 C: "Capacity + willingness · Memory 2: 5 Cs?" · H: 11 s
 
@@ -312,7 +312,7 @@ N072 · The Karta. And the last. What comes first, the security, or whether he c
 
 > 1 C: "Karta · Memory 4: security or capacity first?" · H: 5 s
 
-N073 · If he can pay. Always.
+N073 · Whether he can repay. Always.
 
 > 1 C: "Capacity first · security last"
 

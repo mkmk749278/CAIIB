@@ -1,6 +1,6 @@
 # B12c · "Sixty Days on a Shop Door" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B12 (Debts Recovery Tribunal, SARFAESI Act)
+- Status: **c3.1 LOCKED (26 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8 / 9 / 8 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.1, B8.2 (DRT, SARFAESI Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Proof: DRT Presiding Officer, five years or age 70: Tribunal Reforms Act 2026 s. 17(1)(a), quoted in the Department of Financial Services corrigendum of 10 Oct 2026 (F. No. 07/09/2026-DRT), read on 25 Dec 2026.
@@ -131,7 +131,7 @@ N028 · It does not write loan papers, it does not lend, and it does not chase t
 
 > 1 C: "Not its job: loan agreements, giving finance, investigating fraud"
 
-N029 · From which sum may we go there? From twenty lakh rupees. In old books it is ten.
+N029 · What is the minimum amount required to go to the D-R-T? From twenty lakh rupees. In old books it is ten.
 
 > 1 C: "Debt of Rs 20 LAKH and above (old: Rs 10 lakh, until 2018)"
 
@@ -151,7 +151,7 @@ N033 · He can take and sell what Jagadish owns. He can appoint a receiver, a pe
 
 > 1 C: "Recovery Officer, s. 25: ATTACH + SELL property · RECEIVER · ARREST and detention"
 
-N034 · If Jagadish wants to appeal, he must first deposit half of the amount. The higher tribunal can lower that, but not below a quarter.
+N034 · If Jagadish wants to appeal, he must first deposit half of the amount. The higher tribunal can reduce that deposit, but not below twenty-five per cent.
 
 > 1 C: "Appeal to DRAT: deposit 50 %, can be reduced to 25 %"
 
@@ -173,7 +173,7 @@ N038 · Five years, or until he is seventy, whichever comes first. That is in a 
 
 > 1 C: "5 YEARS or AGE 70, whichever is earlier: TRIBUNAL REFORMS ACT 2026, s. 17"
 
-N039 · Older books give other numbers, they are on the card. So if you see the age sixty-five among the options, it is an old rule.
+N039 · Older books give different numbers, so be careful if you read an older edition. So if you see the age sixty-five among the options, it is an old rule.
 
 > 1 C: "Old: 4 years / 70 (2021 Act) · 5 years / 65 (before 2021)"
 
@@ -187,7 +187,7 @@ N041 · Two. At seventy he must go home.
 
 ## Katol, Sur Commercial Bank
 
-N042 · To Katol, where the oranges grow. At Sur Commercial Bank Ketan has learned to knock before he counts.
+N042 · To Katol, where the oranges grow. At Sur Commercial Bank, Ketan has learned to check the rules before he starts counting the days.
 
 > 1 C: "Case: Sur Commercial Bank, Katol · Ketan"
 
@@ -233,7 +233,7 @@ N052 · Sixty.
 
 > 1 C: "60 days"
 
-N053 · Two. From which amount may a bank go to the D-R-T?
+N053 · Two. What is the minimum amount for a bank to approach the D-R-T?
 
 > 1 C: "2. DRT: from?" · H: 5 s
 
@@ -241,7 +241,7 @@ N054 · From twenty lakh.
 
 > 1 C: "Rs 20 lakh"
 
-N055 · Three. Until which age may its Presiding Officer stay?
+N055 · Three. Up to what age may its Presiding Officer serve?
 
 > 1 C: "3. Presiding Officer: age limit?" · H: 5 s
 

@@ -28,7 +28,7 @@ N004 · There is somebody above the bank, and it costs her nothing at all. But t
 
 ## Not even a nod
 
-N005 · Keerthana does not nod. She knows the rule. What a customer has with us stays with us.
+N005 · Keerthana, our officer at the counter, does not nod. She knows the rule. What a customer has with us stays with us.
 
 > 1 C: "Duty of SECRECY"
 
@@ -40,7 +40,7 @@ N007 · And for a government bank it is in the law as well. So if an exam questi
 
 > 1 C: "Source 2: STATUTE (nationalised banks: fidelity and secrecy) → BOTH"
 
-N008 · Now and then we must speak, all the same. An old English case, called Tournier, names four such cases, four doors. We opened them in an earlier class. How many of them can you still name?
+N008 · Now and then we must speak, all the same. An old English case, called Tournier, names four such exceptions, four doors. We opened them in an earlier class. How many of them can you still name?
 
 > 1 C: "Four exceptions (Tournier) → which?" · H: 10 s
 
@@ -60,7 +60,7 @@ N012 · Vithal thinks for a moment. I have heard of the Right to Information. I 
 
 > 1 C: "RTI request for another person's account?"
 
-N013 · No, says Gowri. That law opens the papers of the government, not the pockets of its people. We hold his brother's account in trust. We refuse.
+N013 · No, says our manager Gowri. That law opens the papers of the government, not the pockets of its people. We hold his brother's account in trust. We refuse.
 
 > 1 C: "RTI: DECLINE · held in confidence (fiduciary), exempt under s. 8"
 
@@ -90,11 +90,11 @@ N019 · But the customer has duties as well. He may not put anything illegal or 
 
 > 1 C: "Customer: nothing illegal or hazardous in the locker"
 
-N020 · He gives us his mobile number, so that a message comes for every payment. And if something looks wrong, he calls us at once.
+N020 · He gives us his mobile number, so that a message comes for every payment. And if something looks wrong, he calls us at once. Because until he reports it, a loss through his own carelessness is his. After his report, every new loss is ours.
 
 > 1 C: "Register mobile for SMS alerts · report at once"
 
-N021 · Suppose a customer reads his secret number out to a stranger on the phone, and thirty thousand are gone. He tells us at six. At seven another five thousand go. Who carries what?
+N021 · Suppose a customer reads his secret number out to a stranger on the phone, and thirty thousand are gone. He informs us at six in the evening. By seven, another five thousand rupees are gone. Who carries what?
 
 > 1 C: "Shared OTP: Rs 30,000 before the report · Rs 5,000 after → who bears?" · H: 10 s
 
@@ -102,17 +102,17 @@ N022 · He bears the thirty thousand himself, because he was careless. The five 
 
 > 1 C: "Before report: CUSTOMER · after report: BANK"
 
-N023 · And one more duty of care, toward himself. There is a warning on our wall about it. Anyone who promises you a very high return gives you a very high risk.
+N023 · And he must take care of his savings himself too. There is a warning on our wall about it. Anyone who promises you a very high return gives you a very high risk. So he takes care, and we take care. But what may he expect from us, beyond that?
 
 > 1 C: "Caution: high return = high risk · no unregulated entities"
 
 ## Five rights on one hand
 
-N024 · What may Parvathi expect from us? RBI has written it down in a charter, and there are five rights. Take your hand and count with me.
+N024 · RBI has written it down in a charter for customers like Parvathi, and there are five rights. Take your hand and count with me.
 
 > 1 C: "CHARTER OF CUSTOMER RIGHTS: 5 rights"
 
-N025 · The thumb. Treat me fairly, also if I am poor, or old, or cannot read.
+N025 · The thumb. Treat me fairly, even if I am poor, or old, or cannot read.
 
 > 1 C: "1. Right to FAIR TREATMENT"
 
@@ -120,7 +120,7 @@ N026 · The next finger is transparency. Tell me honestly and openly what it cos
 
 > 1 C: "2. Right to TRANSPARENCY, fair and honest dealing"
 
-N027 · The middle one is suitability. Sell me only what suits me. Nobody needs a share fund at eighty-four, only because the clerk has a target.
+N027 · The middle one is suitability. Sell me only what suits me. Nobody needs an equity fund at eighty-four, just because the clerk has a sales target.
 
 > 1 C: "3. Right to SUITABILITY"
 
@@ -140,7 +140,7 @@ N031 · Suitability, and transparency.
 
 > 1 C: "Suitability + Transparency"
 
-N032 · In old books you will read of a board that watched over such codes, the B-C-S-B-I. It does not exist any more. The decision to dissolve it was taken in twenty nineteen.
+N032 · In old books you will read of a board that watched over such codes, the Banking Codes and Standards Board of India, B-C-S-B-I. It does not exist any more. The decision to dissolve it was taken in twenty nineteen.
 
 > 1 C: "BCSBI: dissolved (decided 2019) · old books show it as active"
 
@@ -174,11 +174,11 @@ N039 · And what if the branch says no? Then it goes up. The one who took the de
 
 > 1 C: "Dispute heard at least at the NEXT HIGHER LEVEL"
 
-N040 · For this there is a person with a name and a telephone number that everybody may know: the Grievance Redressal Officer. In the bigger offices one says Nodal Officer.
+N040 · For this there is a designated person whose name and phone number are publicly displayed: the Grievance Redressal Officer. In the bigger offices one says Nodal Officer.
 
 > 1 C: "GRIEVANCE REDRESSAL OFFICER / NODAL OFFICER: name and number public"
 
-N041 · May a company go to the nodal officer, or only single people? Everybody may. A company is a customer too.
+N041 · May a company go to the nodal officer, or only individuals? Everybody may. A company is a customer too.
 
 > 1 C: "Nodal Officer: individuals AND companies"
 
@@ -242,7 +242,7 @@ N055 · By the twenty-fifth of April, and by the fifth of May.
 
 ## Ankola, Gangavali Commercial Bank
 
-N056 · Down to the sea now, to Ankola. At Gangavali Commercial Bank it is Roopa's first week alone at the desk.
+N056 · Now some practice, down by the sea, in Ankola. At Gangavali Commercial Bank it is Roopa's first week alone at the desk.
 
 > 1 C: "Case: Gangavali Commercial Bank, Ankola · Roopa"
 
@@ -304,7 +304,7 @@ N070 · It refuses.
 
 > 1 C: "Decline"
 
-N071 · Four. Which rank must a Principal Nodal Officer have at least?
+N071 · Four. What is the minimum rank a Principal Nodal Officer must hold?
 
 > 1 C: "4. Principal Nodal Officer: minimum rank?" · H: 5 s
 
@@ -322,7 +322,7 @@ N074 · Once a month at least.
 
 ## From memory
 
-N075 · Vithal is at home now, and the bench is empty. Four things without looking. One. Tell me the five rights.
+N075 · Vithal is at home now, and the bench is empty. So let us check four things from memory. One. Tell me the five rights.
 
 > 1 C: "Memory 1: five customer rights?" · H: 14 s
 
@@ -342,7 +342,7 @@ N079 · The customer before, the bank after.
 
 > 1 C: "Customer before · bank after"
 
-N080 · Parvathi has kept a list on the back of her form, and she reads it to Mallige on the stairs. They tell nobody what I have, only a judge. They must be careful with my money. I have five rights, one for each finger. And if something is wrong, I go to the branch, then one floor higher, and a stranger with grey hair looks at it.
+N080 · Parvathi has kept a list on the back of her form, and she reads it to her friend Mallige on the stairs. They tell nobody what I have, except when one of the four doors is open. They must be careful with my money. I have five rights, one for each finger. And if something is wrong, I go to the branch, then one floor higher, and a stranger with grey hair looks at it.
 
 > 1 M: centre "A21: silence, care, and complaints" · "Secrecy: contract + statute · 4 exceptions: law, public, bank's interest, consent · RTI: decline" · "Care: signature, mandate · collecting in good faith, no negligence · wrongful dishonour: compensate" · "Customer: no hazardous goods in locker, SMS alerts, shared OTP = own loss until report" · "5 rights: fair, transparent, suitable, private, redress · BCSBI dissolved" · "Path: branch → next higher level → GRO / Nodal Officer → Principal Nodal Officer (GM)" · "Internal Ombudsman: 10+ outlets, GM rank from outside, 3–5 years, rejected / partial within 20 days, reply in 30"
 
