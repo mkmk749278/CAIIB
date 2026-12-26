@@ -2,9 +2,9 @@
 # gh_give.sh LANE CLASS_ROUND ... : hands waiting listening jobs to Gemini LANE (1-5) through GitHub: job file in github_test/, answer on the branch gemini/listen-LANE,
 # job list github_test/GEMINI<LANE>.md, queue state "github". Then commit and merge to main, and the owner pastes one line into that Gemini's chat.
 D=research/jaiib/tasks/github_test; L=$1; shift; J=
-for x in "$@"; do f=.cache/jaiib/listen/JAIIB_PPB_LISTEN_$x.md; [ -f $f ] || { echo "no request $x"; continue; }
+for x in "$@"; do q=JAIIB_PPB_LISTEN_$x; case $x in RBWM_*|AFM_*|IEIFS_*) q=JAIIB_${x%%_*}_LISTEN_${x#*_};; esac; f=.cache/jaiib/listen/$q.md; [ -f $f ] || { echo "no request $x"; continue; }
 sed -E "s#^Save \`from_gemini_.*#Save your answer as \`$D/answers/$x.md\` on the branch \`gemini/listen-$L\`.#" $f > $D/$x.md
-( flock 9; sed -i -E "/LISTEN_$x\t/s/(wait)\$/github/" .cache/jaiib/queue.tsv ) 9>.cache/jaiib/lock; J="$J, \`$x\`"; done
+( flock 9; sed -i -E "/^$q\t/s/(wait)\$/github/" .cache/jaiib/queue.tsv ) 9>.cache/jaiib/lock; J="$J, \`$x\`"; done
 cat > $D/GEMINI$L.md <<M
 # Listening jobs through GitHub: Gemini $L
 
