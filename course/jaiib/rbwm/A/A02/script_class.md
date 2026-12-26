@@ -200,268 +200,276 @@ N045 · And if they ask, which of the three may a bank use for its retail busine
 
 > 1 C: "Any one of the three"
 
-N046 · A retired banker says, an integrated bank is small, so it is a worse bank. Is that the point of the model?
+N046 · One set of papers uses three other words. Segmented, the bank sorts its customers and branches into groups. That is typical of public sector banks.
+
+> 1 C: "SEGMENTED approach: public sector banks"
+
+N047 · Unified, one plan for all, as in many old private banks. And hybrid, a mixture. The new private banks sort by groups, and by the risk and the value of each customer.
+
+> 1 C: "UNIFIED: old private banks · HYBRID: new private banks (groups + risk + value)"
+
+N048 · A retired banker says, an integrated bank is small, so it is a worse bank. Is that the point of the model?
 
 > 1 C: ""Integrated = worse"?" · H: 5 s
 
-N047 · No. It is simply the cheaper way for a small bank to serve the whole customer.
+N049 · No. It is simply the cheaper way for a small bank to serve the whole customer.
 
 > 1 C: "No: it fits a small bank"
 
 ## Why could the screen not see it?
 
-N048 · At eleven, Kavya, the nurse, sits down with Rahmath at the loan desk. She wants the car loan. Do you have any savings with us, asks Rahmath?
+N050 · At eleven, Kavya, the nurse, sits down with Rahmath at the loan desk. She wants the car loan. Do you have any savings with us, asks Rahmath?
 
 > 1 C: "Kavya's car loan"
 
-N049 · Kavya is surprised. I have had a fixed deposit of three lakh here for four years. Rahmath looks at her loan screen. There is nothing.
+N051 · Kavya is surprised. I have had a fixed deposit of three lakh here for four years. Rahmath looks at her loan screen. There is nothing.
 
 > 1 C: "The loan screen does not show the fixed deposit"
 
-N050 · That is not Rahmath's fault. It is the second half of our sheet. How does a bank arrange its data?
+N052 · That is not Rahmath's fault. It is the second half of our sheet. How does a bank arrange its data?
 
 > 1 C: "BUSINESS PROCESS MODELS: how data and processes are arranged"
 
-N051 · Think of four steps of a staircase. At the bottom, nothing is shared. At the top, everything.
+N053 · Think of four steps of a staircase. At the bottom, nothing is shared. At the top, everything.
 
 > 1 C: "Four models: from 0 % to 100 % shared customer data"
 
-N052 · At the bottom, each product has its own computer system. Deposits here, home loans there, cards somewhere else. And none of them knows the customer of the other.
+N054 · At the bottom, each product has its own computer system. Deposits here, home loans there, cards somewhere else. And none of them knows the customer of the other.
 
 > 1 C: "Separate system for each PRODUCT"
 
-N053 · The systems lie side by side, like houses along a road. So we call it horizontally organised.
+N055 · The systems lie side by side, like houses along a road. So we call it horizontally organised.
 
 > 1 C: "HORIZONTALLY ORGANISED: modular, product by product, NO common customer database (0 %)"
 
-N054 · Modular means, built from separate blocks.
+N056 · Modular means, built from separate blocks.
 
 > 1 C: "Modular = separate blocks"
 
-N055 · At the top of the staircase there is one single store of customer data, and every product takes from it. Rahmath would type Kavya's name, and see everything, the deposit, the card, the locker.
+N057 · At the top of the staircase there is one single store of customer data, and every product takes from it. Rahmath would type Kavya's name, and see everything, the deposit, the card, the locker.
 
 > 1 C: "One CENTRAL customer database (100 %)"
 
-N056 · This is vertically organised.
+N058 · This is vertically organised.
 
 > 1 C: "VERTICALLY ORGANISED: integrated from end to end, all products"
 
-N057 · They call it a three hundred and sixty degree view, once around the whole customer.
+N059 · They call it a three hundred and sixty degree view, once around the whole customer.
 
 > 1 C: "360-DEGREE VIEW of the customer"
 
-N058 · And what does the bank get from it? It can offer her the right thing, so cross-selling is easy. And it sees all that she owes, so the risk is under control.
+N060 · And what does the bank get from it? It can offer her the right thing, so cross-selling is easy. And it sees all that she owes, so the risk is under control.
 
 > 1 C: "Better CROSS-SELLING · better RISK CONTROL"
 
-N059 · A man has a home loan with a bank, and he has not paid it for two months. On the same day, the card department of this bank sends him a new credit card with a high limit. Which of the two models does this bank have?
+N061 · A man has a home loan with a bank, and he has not paid it for two months. On the same day, the card department of this bank sends him a new credit card with a high limit. Which of the two models does this bank have?
 
 > 1 C: "Home loan unpaid, new card on the same day → which model?" · H: 8 s
 
-N060 · The horizontal one. The card system did not know about the loan.
+N062 · The horizontal one. The card system did not know about the loan.
 
 > 1 C: "Horizontally organised"
 
 ## The two steps in between
 
-N061 · Most banks stand somewhere in the middle.
+N063 · Most banks stand somewhere in the middle.
 
 > 1 C: "Two mixed models"
 
-N062 · If the systems are mostly separate, but some products share some customer data, about thirty per cent, it is called predominantly horizontal.
+N064 · If the systems are mostly separate, but some products share some customer data, about thirty per cent, it is called predominantly horizontal.
 
 > 1 C: "PREDOMINANTLY HORIZONTAL: about 30 % shared"
 
-N063 · Predominantly only means mostly.
+N065 · Predominantly only means mostly.
 
 > 1 C: "Predominantly = mostly"
 
-N064 · And if most products share the data, about seventy per cent, and only a few have a block of their own, it is predominantly vertical.
+N066 · And if most products share the data, about seventy per cent, and only a few have a block of their own, it is predominantly vertical.
 
 > 1 C: "PREDOMINANTLY VERTICAL: about 70 % shared"
 
-N065 · So the staircase is nothing, thirty, seventy, hundred.
+N067 · So the staircase is nothing, thirty, seventy, hundred.
 
 > 1 C: "0 % → 30 % → 70 % → 100 %"
 
-N066 · In India, the public sector banks are generally placed at the bottom, horizontally organised. This has been asked seven times.
+N068 · In India, the public sector banks are generally placed at the bottom, horizontally organised. This has been asked seven times.
 
 > 1 C: "PUBLIC SECTOR BANKS: generally HORIZONTALLY organised (asked 7 times)"
 
-N067 · Why? They grew over many years, and with every new product came a new system.
+N069 · Why? They grew over many years, and with every new product came a new system.
 
 > 1 C: "Old systems, one per product"
 
-N068 · A bank keeps its card business on a separate system. Accounts, deposits and all loans use one common store of customer data. Which of the four steps is it on?
+N070 · A bank keeps its card business on a separate system. Accounts, deposits and all loans use one common store of customer data. Which of the four steps is it on?
 
 > 1 C: "Only cards separate, the rest common → which model?" · H: 9 s
 
-N069 · Predominantly vertical. Most is shared, but not all.
+N071 · Predominantly vertical. Most is shared, but not all.
 
 > 1 C: "Predominantly vertical"
 
 ## The same two words, a second time
 
-N070 · Here comes a small confusion. Horizontal and vertical are also used for people.
+N072 · Here comes a small confusion. Horizontal and vertical are also used for people.
 
 > 1 C: "Horizontal and vertical, now for PEOPLE"
 
-N071 · A horizontal structure is a flat one. All have about the same authority and the same responsibility.
+N073 · A horizontal structure is a flat one. All have about the same authority and the same responsibility.
 
 > 1 C: "HORIZONTAL STRUCTURE: flat, EQUAL authority and responsibility"
 
-N072 · A vertical structure is a ladder. The one above gives the order, and the one below carries it out.
+N074 · A vertical structure is a ladder. The one above gives the order, and the one below carries it out.
 
 > 1 C: "VERTICAL STRUCTURE: hierarchy, TOP-DOWN control"
 
-N073 · So look at what the question speaks of. If it speaks of data and products, it is the staircase. If it speaks of authority, it is the structure.
+N075 · So look at what the question speaks of. If it speaks of data and products, it is the staircase. If it speaks of authority, it is the structure.
 
 > 1 C: "Data, products → process model · authority → structure"
 
-N074 · In a small office, five officers have equal rights, and nobody is above the others. What kind of structure is this?
+N076 · In a small office, five officers have equal rights, and nobody is above the others. What kind of structure is this?
 
 > 1 C: "Five officers, equal rights → structure?" · H: 5 s
 
-N075 · A horizontal one.
+N077 · A horizontal one.
 
 > 1 C: "Horizontal structure"
 
 ## The chain of hands
 
-N076 · One more picture goes into the last corner of the sheet. A loan passes through many hands. One finds the customer, one checks him, one keeps the account, one collects.
+N078 · One more picture goes into the last corner of the sheet. A loan passes through many hands. One finds the customer, one checks him, one keeps the account, one collects.
 
 > 1 C: "Find → check → serve → collect"
 
-N077 · Each hand should add some value, and none should waste time. A bank that arranges all its work in this way is called value chain oriented.
+N079 · Each hand should add some value, and none should waste time. A bank that arranges all its work in this way is called value chain oriented.
 
 > 1 C: "VALUE CHAIN ORIENTED bank: every step adds value"
 
-N078 · Such a bank sends the checking to one central office, and the branch has time for the customer. For that, it needs common data. So it is on the upper steps of our staircase.
+N080 · Such a bank sends the checking to one central office, and the branch has time for the customer. For that, it needs common data. So it is on the upper steps of our staircase.
 
 > 1 C: "Central processing + scoring · branch sells → vertical or predominantly vertical"
 
-N079 · Our branch sells the loan, and a central office checks it. Which of the two talks to Kavya about what she needs?
+N081 · Our branch sells the loan, and a central office checks it. Which of the two talks to Kavya about what she needs?
 
 > 1 C: "Who talks to the customer?" · H: 4 s
 
-N080 · The branch.
+N082 · The branch.
 
 > 1 C: "Branch"
 
 ## Krishnarajpet, Hemagiri Commercial Bank
 
-N081 · Now some practice. Fold up the sheet, and come to another town. Sudheer works for Hemagiri Commercial Bank in Krishnarajpet. It is an old private bank.
+N083 · Now some practice. Fold up the sheet, and come to another town. Sudheer works for Hemagiri Commercial Bank in Krishnarajpet. It is an old private bank.
 
 > 1 C: "Case: Hemagiri Commercial Bank, Krishnarajpet · Sudheer"
 
-N082 · Until now it had a manager for accounts, one for marketing, and one for planning, and each reported upwards. Which approach was that?
+N084 · Until now it had a manager for accounts, one for marketing, and one for planning, and each reported upwards. Which approach was that?
 
 > 1 C: "Q1. Accounts, marketing, planning, each with a manager → ?" · H: 6 s
 
-N083 · The departmental approach.
+N085 · The departmental approach.
 
 > 1 C: "Departmental"
 
-N084 · Now Mrs Alva, the new chairman, makes retail a unit of its own. It gets a goal and must show its own profit. To which model is the bank changing?
+N086 · Now Mrs Alva, the new chairman, makes retail a unit of its own. It gets a goal and must show its own profit. To which model is the bank changing?
 
 > 1 C: "Q2. Own goal, own profit → ?" · H: 6 s
 
-N085 · To a strategic business unit.
+N087 · To a strategic business unit.
 
 > 1 C: "SBU, led by MBO"
 
-N086 · And whom does it copy with that? The public sector banks, or the foreign and new private banks?
+N088 · And whom does it copy with that? The public sector banks, or the foreign and new private banks?
 
 > 1 C: "Q3. Typical of which banks?" · H: 5 s
 
-N087 · The foreign and the new private banks.
+N089 · The foreign and the new private banks.
 
 > 1 C: "Foreign and new private banks"
 
-N088 · Its savings accounts, home loans and cards run on three systems that do not know each other. She wants one common store of data for all. From which model to which model?
+N090 · Its savings accounts, home loans and cards run on three systems that do not know each other. She wants one common store of data for all. From which model to which model?
 
 > 1 C: "Q4. Three systems → one database: from ? to ?" · H: 10 s
 
-N089 · From horizontally organised to vertically organised.
+N091 · From horizontally organised to vertically organised.
 
 > 1 C: "Horizontal → vertical"
 
-N090 · Two months later the unit for companies and the unit for small firms both visit the same maker of motor parts. Sudheer says, let the two unit heads settle it over tea. What is the better answer?
+N092 · Two months later the unit for companies and the unit for small firms both visit the same maker of motor parts. Sudheer says, let the two unit heads settle it over tea. What is the better answer?
 
 > 1 C: "Q5. Two units, one customer → who decides?" · H: 7 s
 
-N091 · Corporate headquarters sets clear borders for both.
+N093 · Corporate headquarters sets clear borders for both.
 
 > 1 C: "Corporate headquarters"
 
 ## Five questions, the way they come in the paper
 
-N092 · Five from the paper. One. Business mix, business projections, address of the registered office. Which of them does not decide the business model?
+N094 · Five from the paper. One. Business mix, business projections, address of the registered office. Which of them does not decide the business model?
 
 > 1 C: "1. Which does NOT decide the model?" · H: 6 s
 
-N093 · The address of the registered office.
+N095 · The address of the registered office.
 
 > 1 C: "Registered office"
 
-N094 · Two. Which approach combines socio-economic aspects with economies of scale?
+N096 · Two. Which approach combines socio-economic aspects with economies of scale?
 
 > 1 C: "2. Socio-economic aspects + scale → ?" · H: 6 s
 
-N095 · The integrated approach.
+N097 · The integrated approach.
 
 > 1 C: "Integrated"
 
-N096 · Three. In which model does the bank have one customer database across all products?
+N098 · Three. In which model does the bank have one customer database across all products?
 
 > 1 C: "3. One database, all products → ?" · H: 6 s
 
-N097 · In the vertically organised one.
+N099 · In the vertically organised one.
 
 > 1 C: "Vertically organised"
 
-N098 · Four. Is an S-B-U a cost centre or a profit centre?
+N100 · Four. Is an S-B-U a cost centre or a profit centre?
 
 > 1 C: "4. SBU: cost or profit centre?" · H: 5 s
 
-N099 · A profit centre.
+N101 · A profit centre.
 
 > 1 C: "Profit centre"
 
-N100 · Five. Which group of banks in India is generally horizontally organised?
+N102 · Five. Which group of banks in India is generally horizontally organised?
 
 > 1 C: "5. Horizontally organised: which banks?" · H: 6 s
 
-N101 · The public sector banks.
+N103 · The public sector banks.
 
 > 1 C: "Public sector banks"
 
 ## From memory
 
-N102 · The table is clear again, so let us check three things from memory. One. How large should an S-B-U be? Small enough for what, and large enough for what?
+N104 · The table is clear again, so let us check three things from memory. One. How large should an S-B-U be? Small enough for what, and large enough for what?
 
 > 1 C: "Memory 1: small enough to be ... , large enough to ... ?" · H: 9 s
 
-N103 · Flexible, and to exercise control. Two. How much customer data is shared in the predominantly horizontal model?
+N105 · Flexible, and to exercise control. Two. How much customer data is shared in the predominantly horizontal model?
 
 > 1 C: "Memory 2: predominantly horizontal: how much shared?" · H: 6 s
 
-N104 · About thirty per cent. And the last one. Under one roof, or through a chain of command: which of them is the departmental approach?
+N106 · About thirty per cent. And the last one. Under one roof, or through a chain of command: which of them is the departmental approach?
 
 > 1 C: "Memory 3: departmental = ?" · H: 6 s
 
-N105 · Through a chain of command.
+N107 · Through a chain of command.
 
 > 1 C: "Chain of command"
 
-N106 · Mr Patil gets one visit, from two people in one car. On the way, they are still arguing who may drive.
+N108 · Mr Patil gets one visit, from two people in one car. On the way, they are still arguing who may drive.
 
 > 1 M: centre "A02: how a bank organises retail" · "Decided by: objectives, projections, business mix (not the address)" · "SBU: own profit, MBO, foreign + new private banks" · "Departmental: functions, chain of command, public sector banks" · "Integrated: one roof, scale, small + old private banks" · "Two SBUs, one customer → corporate headquarters" · "Horizontal 0 % → 30 % → 70 % → vertical 100 % shared data" · "PSBs: horizontal" · "Structure: horizontal = equal, vertical = top-down"
 
-N107 · Think about the mill and its workers till we meet again. If you had one crore of your own to lend, would you give it to Mr Patil, or to twenty of his weavers? And why?
+N109 · Think about the mill and its workers till we meet again. If you had one crore of your own to lend, would you give it to Mr Patil, or to twenty of his weavers? And why?
 
 > 1 C: "Homework: one mill or twenty weavers, and why?"
 
-N108 · Rahmath has written Kavya's fixed deposit into the loan file by hand. It is a good system too, she says, as long as I am here.
+N110 · Rahmath has written Kavya's fixed deposit into the loan file by hand. It is a good system too, she says, as long as I am here.
 
 > 1 C: "Next: retail beside corporate banking"
