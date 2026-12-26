@@ -24,7 +24,7 @@ N003 · We begin with the one who gets the loan, and we end with the one who has
 
 ## Before the money goes out
 
-N004 · Rohini makes tables, and she wants twelve lakh. She was here in May, and she got a paper for her application. Everybody gets one.
+N004 · Rohini makes tables, and she wants twelve lakh. She was here in May, and she got a receipt for her application. Everybody gets one.
 
 > 1 C: "Application → ACKNOWLEDGEMENT"
 
@@ -98,7 +98,7 @@ N021 · Sixty-five lakh. We always take the smaller one, the drawing power or th
 
 > 1 C: "Rs 65 lakh"
 
-N022 · And not every bill counts. One that is older than ninety days does not, nor one that she quarrels about, nor one from her brother's firm.
+N022 · And not every bill counts. A bill older than ninety days does not count, nor a disputed bill, nor one from her brother's firm.
 
 > 1 C: "NOT counted: debts over 90 DAYS · disputed · from associate concerns"
 
@@ -136,7 +136,7 @@ N030 · Yes. Together it is five and a half.
 
 > 1 C: "Fund + non-fund = Rs 5.5 crore"
 
-N031 · For a bad loan of five crore or more somebody from outside counts the stock once a year.
+N031 · For a bad loan of five crore or more, an outside auditor counts the stock once a year.
 
 > 1 C: "Bad loans Rs 5 crore +: yearly STOCK AUDIT by an external agency"
 
@@ -150,7 +150,7 @@ N033 · For a healthy loan we may count the interest as income before it has bee
 
 > 1 C: "STANDARD loan: interest on ACCRUAL · bad loan: only on RECEIPT"
 
-N034 · Even for healthy loans we put a little money aside, a provision. The bank's balance sheet has numbered lists, called Schedules. The provision goes into Schedule five, and we do not hide it by making the loans look smaller.
+N034 · Even for healthy loans we put a little money aside, a provision. The bank's balance sheet has numbered lists, called Schedules. The provision goes into Schedule five, on its own, and we do not take it off the loans to make them look smaller.
 
 > 1 C: "Provision on standard assets: SCHEDULE 5 · NOT netted from advances"
 
@@ -176,7 +176,7 @@ N039 · Must he go to court for them, as his neighbour told him?
 
 > 1 C: "Is a court order needed?" · H: 4 s
 
-N040 · No. We give them back ourselves, with a letter that we want nothing more from him.
+N040 · No. We return them ourselves, with a no-dues letter. It says that he owes us nothing more.
 
 > 1 C: "Bank returns the originals + NO-OBJECTION letter · no court order"
 
