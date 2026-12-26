@@ -78,13 +78,13 @@ N016 · In April twenty sixteen the next one came. M-C-L-R, the Marginal Cost of
 
 > 1 C: "1 April 2016: MCLR = MARGINAL COST OF FUNDS BASED LENDING RATE"
 
-N017 · And since October twenty nineteen small people have a fourth one, from outside the bank. We come to it in a minute.
+N017 · And since October twenty nineteen borrowers with home loans and shop loans, and small businesses, have a fourth one, from outside the bank. We come to it in a minute.
 
 > 1 C: "1 October 2019: EXTERNAL BENCHMARK for retail and small business"
 
 ## What is inside the M-C-L-R?
 
-N018 · It is made inside the bank. So we call it an internal benchmark.
+N018 · Now back to the M-C-L-R. It is calculated inside the bank. So we call it an internal benchmark.
 
 > 1 C: "MCLR = INTERNAL benchmark"
 
@@ -100,7 +100,7 @@ N021 · The third is our operating costs, the salaries and the electricity.
 
 > 1 C: "3. OPERATING COSTS"
 
-N022 · And the fourth is about time. If you take the money for longer, it costs more.
+N022 · And the fourth is about time. If you take the money for longer, it costs more. That extra is the tenor premium.
 
 > 1 C: "4. TENOR PREMIUM"
 
@@ -138,7 +138,7 @@ N030 · Mostly that is the repo rate, the rate at which RBI lends to the banks.
 
 > 1 C: "RBI REPO RATE"
 
-N031 · Allowed is also what the government pays on its bills for three months or six months. Or another market rate published by F-B-I-L, the company that publishes India's benchmark rates.
+N031 · A bank may also use the rate on the government's treasury bills, for three months or six months. Or another market rate published by F-B-I-L, the company that publishes India's benchmark rates.
 
 > 1 C: "or 3-MONTH / 6-MONTH TREASURY BILL yield · or another FBIL benchmark"
 
@@ -170,7 +170,7 @@ N038 · Only for the giant.
 
 > 1 C: "Large corporate"
 
-N039 · Are there loans without any benchmark? A few. If you borrow against your own fixed deposit. If you work in the bank. And some schemes of the government, and some repaired old loans.
+N039 · Are there loans without any benchmark? A few. If you borrow against your own fixed deposit. If you work in the bank. And some schemes of the government, and some restructured old loans.
 
 > 1 C: "EXEMPT: loans against own deposits · staff loans · some Government schemes · certain restructured loans"
 
@@ -286,7 +286,7 @@ N065 · It is quiet again in that office. Four from memory. One. Put them in ord
 
 > 1 C: "Memory 1: order in time?" · H: 9 s
 
-N066 · Prime rate, base rate, M-C-L-R, external benchmark. Second. Name the five times for which a bank publishes its rate.
+N066 · Prime rate, base rate, M-C-L-R, external benchmark. Second. Name the five periods for which a bank must publish its M-C-L-R.
 
 > 1 C: "BPLR 2003 → base rate 2010 → MCLR 2016 → external 2019 · Memory 2: five tenors?" · H: 10 s
 
