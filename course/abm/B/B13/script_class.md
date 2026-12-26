@@ -150,7 +150,7 @@ N028 · The Human Relations view. Traditional would try to stamp it out complete
 
 ## Chapter 2 · Types of Conflict: Inside One Head, Between People, and Across Teams
 
-N029 · After lunch, Rustom sits down with the branch staff to untangle what is actually happening, because calling everything "a fight" hides the real problem. You can classify conflict in three practical ways: by how many people are involved, by what the clash is about, and by whether it sits in goals, ideas, feelings, or behaviour.
+N029 · After lunch, Rustom sits down with the branch staff to untangle what is actually happening, because calling everything "a fight" hides the real problem. You can classify conflict in three practical ways. Ask how many people are involved. Ask what the clash is about. And ask where it sits, in goals, ideas, feelings or behaviour.
 
 > 1 S: three branching doors on board: "Who Is Involved" · "What It Is About" · "Goals, Ideas, Feelings"
 
@@ -522,7 +522,7 @@ N118 · All four parts of our Rajkot day sit together on the card. You have the 
 
 > 1 M: centre "Workplace Conflict Basics" · "Concept and Views: Managers spend ~20% time handling conflict; Traditional suppress, Human Relations accept, Interactionist channel; Inverted-U curve: moderate functional conflict peaks performance; Hocker-Wilmot: conflict is universal and inevitable" · "Conflict Levels: Intrapersonal Lewin: Approach-Approach, Avoidance-Avoidance, Approach-Avoidance; Interpersonal two people, Intergroup teams, Interorganisational institutions; All three Lewin shapes sit inside (trap)" · "Focus and Content: Harvard types: Task, Relationship, Value conflict; Value includes personal, ethical, cultural beliefs (trap); Goal outcomes, Cognitive ideas, Affective feelings, Behavioural" · "Structural Causes: Scarce shared resources and high task interdependence; Jurisdictional ambiguity over unclear task ownership; Clashing scorecards, communication gaps, status differences; Perception drives reaction, Facts guide manager response" · "Three Phase Tracks: Pondy 1967: Latent, Perceived, Felt, Manifest, Aftermath; Thomas 1976: Frustration, Conceptualisation, Behaviour, Outcome; Prelude, Triggering Event, Initiation, Differentiation, Resolution"
 
-N119 · Carry our four short lines with you. One, suppress it, accept it, channel it: the three views in order. Two, two goods, two bads, one mixed bag: approach, avoidance, and both. Three, the head perceives before the gut feels: that keeps Pondy's five in order. Four, the first word tells you whose list it is. Latent means Pondy. Frustration means Thomas. Prelude means the five-phase communication track.
+N119 · Carry four short lines with you. The three views in order are suppress it, accept it, channel it. The three shapes inside one head are two goods, two bads and one mixed bag. For Pondy's five, the head perceives before the gut feels. And with the phase lists, the first word tells you whose list it is. Latent means Pondy. Frustration means Thomas. Prelude means the five-phase communication track.
 
 > 1 C: 4-hook summary card
 

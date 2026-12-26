@@ -32,7 +32,8 @@ Never a new loose doc.
     `unset KAGGLE_API_TOKEN; python3 tools/voice/kaggle_maya.py get caiib-b02-words-enh .cache/v26/b02enh`, then as `course/bfm/_batches/voice_check_2026-12-25.md` → `stage_audio.py B02` → `start_next.py`. After it the owner records B03 onward.
   - **Geminis:** `tools/gemini/pool_state.py` shows who works. Gemini 4 has saved nothing since 26 Dec 9:29 AM IST: it needs a tap on Allow in its chat.
   - **Open PRs, on purpose:** 244 (tracking), 640 and 647 (JAIIB listening answers, "do not merge", that session reads them), 579, 586, 596, 603 (old rounds of AR and B01, replaced by the merged ones: can be closed).
-    JAIIB has its own session (`research/jaiib/**`, `course/jaiib/**`, branch `claude/jaiib-ppb-2`): don't touch its files.
+    JAIIB: `research/jaiib/session/HANDOFF.md`.
+  - **Without the Drive key** (a session on the "Default" environment; the key is only in "Full"): JAIIB runs through `jaiib-auto.yml`; ABM / ABFM / BRBL listens through `caiib-listen.yml` (input `send`: `abm B04 r7 abm B05 r7`; empty = only collect), then `tools/research/listen_pull.sh` and the usual round. Both courses run in one session since 26 Dec, 11:15 PM IST (owner: "Continue both jaiib and caiib"). ABM B04, B05, B08b, B10, B11, B12, B13, C14 mended for the script check on 26 Dec; their past-question check must be read again (`qcheck.py read abm B C`, needs the key).
   - **Before 31 Dec:** the year-end rule check (fact freeze) for all papers, see "Still to do before the fact freeze" below.
 - **Paper 1 = CAIIB Bank Financial Management (BFM)** (owner, 2026-11-14). Target exam **May/June 2027**, so rules
   as at the **31 Dec 2026** cut-off unless the owner says otherwise.

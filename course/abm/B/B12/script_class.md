@@ -404,7 +404,7 @@ N090 · Let us put all four tools to work on a completely fresh bank and five ex
 
 > 1 S: Konark Bank, Bhubaneswar & Cuttack · cast card: "Subhash (BM) · Komal (Ops) · Ritika (Scale 3) · Tanmay (AGM) · Sabita (Assessor)"
 
-N091 · At the Cuttack branch, the manager is Subhash. He notices that Komal, a reliable operations officer, has started arriving late and snapping at customers. In a closed-door talk, Subhash listens carefully and shares his operational concerns. Together they agree on a rotating counter schedule and a weekly check-in. Meanwhile, at the regional office in Bhubaneswar, two assessors, Tanmay and Sabita, run a two-day promotion exercise for Ritika, a Scale Three officer. She gets a group problem with no chairperson. Then a tense customer simulation. Then a structured interview on past incidents.
+N091 · The manager of the Cuttack branch is Subhash. He notices that Komal has started arriving late and snapping at customers. She is his operations officer and has always been reliable. In a closed-door talk, Subhash listens carefully and shares his operational concerns. Together they agree on a rotating counter schedule and a weekly check-in. Meanwhile Tanmay and Sabita sit as assessors at the regional office in Bhubaneswar. They run a two-day promotion exercise for Ritika, a Scale Three officer. She gets a group problem with no chairperson. Then a tense customer simulation. Then a structured interview on past incidents.
 
 > 1 C: "Konark Bank Case: Subhash + Komal (branch talk) · Tanmay + Sabita + Ritika (2-day panel + interview)"
 

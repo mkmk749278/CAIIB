@@ -261,7 +261,7 @@ N046b · If the steel comes from Korea, it is a foreign LC. The rules are the sa
 
 > 1 C: "Foreign LC: UCP 600 · SWIFT MT 700 · FEMA rules · 11 Incoterms 2020 (EXW FCA CPT CIP DAP DPU DDP | FAS FOB CFR CIF)"
 
-N046g · Start with the four families first, and then we will quickly tag the eleven codes under them so you can spot them in the exam. With E, the buyer collects the goods at the factory. With F, the seller hands them to the carrier, and the buyer pays the freight. With C, the seller pays the freight, but the risk is already the buyer's. With D, the seller carries everything until the goods arrive.
+N046g · The eleven codes fall into four families, and the first letter tells you which one. With E, the buyer collects the goods at the factory. With F, the seller hands them to the carrier and the buyer pays the freight. With C, the seller pays the freight, but the risk is already the buyer's. With D, the seller carries everything until the goods arrive.
 
 > 1 C: "E: EXW · F: FCA FAS FOB · C: CPT CIP CFR CIF (CIP, CIF: seller insures) · D: DAP DPU DDP · only sea: FAS FOB CFR CIF"
 
