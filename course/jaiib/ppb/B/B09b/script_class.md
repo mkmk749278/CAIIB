@@ -1,6 +1,6 @@
 # B09b · "We Happen to Have His Cheque" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B09 (lien, set-off, appropriation, assignment)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B5.4, B5.5 (lien, set-off, appropriation of payments, assignment).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Irfan (tyre dealer), Mrs Pushpalatha (savings certificate). Case: Bori Commercial Bank, Amalner: Gulab, Rubina, Bhikaji, Nalini.
@@ -92,11 +92,11 @@ N019 · First, he decides. If he says, for the van, then it is for the van.
 
 > 1 C: "1. The DEBTOR says which (s. 59)"
 
-N020 · Second, if he says nothing, we decide. We may even choose a debt that is too old for the court.
+N020 · Second, if he says nothing, we decide. We may even choose a time-barred debt, one that is too old to take to court.
 
 > 1 C: "2. Silent → the CREDITOR chooses, even a time-barred debt (s. 60)"
 
-N021 · And third, if nobody says anything, the oldest debt goes first. You may know that as Clayton's rule.
+N021 · And third, if nobody says anything, the oldest debt goes first. In banking, this is called Clayton's rule.
 
 > 1 C: "3. Nobody → in ORDER OF TIME, oldest first (s. 61, Clayton's rule)"
 
@@ -134,7 +134,7 @@ N029 · What is needed? One paper, signed by him. From that moment the claim is 
 
 > 1 C: "In WRITING, SIGNED by the assignor → complete at once"
 
-N030 · Must the bus company be told before? The exam says so in one of its sentences, and it is wrong. The assignment is good without any notice.
+N030 · Must the bus company be told before? A common exam trap says yes, and that is wrong. The assignment is good without any notice.
 
 > 1 C: "Notice to the debtor: NOT needed for validity"
 
@@ -246,11 +246,11 @@ N055 · Pledge, hypothecation, mortgage, assignment.
 
 ## From memory
 
-N056 · Irfan has let go of the cheque, so we have both hands free. One. What does a lien hold, and what does a set-off adjust?
+N056 · Irfan has let go of the cheque, so let us do a quick three-question recap. One. What does a lien hold, and what does a set-off adjust?
 
 > 1 C: "Memory 1: lien / set-off on what?" · H: 6 s
 
-N057 · A lien holds things and papers, a set-off counts money. Second. Who chooses the debt first, who second, and what comes third?
+N057 · A lien holds things and papers, and a set-off adjusts money against money. Second. Who chooses the debt first, who second, and what comes third?
 
 > 1 C: "Memory 2: appropriation order?" · H: 8 s
 

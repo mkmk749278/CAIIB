@@ -86,7 +86,7 @@ N018 · One hundred divided by eighty, that is one and a quarter. In this first 
 
 > 1 C: "= 1.25 · minimum in Method I: about 1.17"
 
-N019 · Try one on your own. Current assets one lakh. Others are owed seventy-five thousand. How much may the bank give by the first way?
+N019 · Try one on your own. Current assets are one lakh, and the firm owes seventy-five thousand to others. How much can the bank give under the first method?
 
 > 1 C: "TCA 1,00,000 · OCL 75,000 → gap? × 75 % → MPBF?" · H: 18 s
 
@@ -124,7 +124,7 @@ N027 · One point three three. Always, whatever the figures are. That is where t
 
 > 1 C: "CURRENT RATIO 1.33 : 1 → from Method II"
 
-N028 · Now a sum that comes again and again. Current assets twenty-eight lakh, others eight lakh. First way and second way, please. What do you get each time?
+N028 · Now a sum that comes up again and again. Current assets are twenty-eight lakh, and the firm owes eight lakh to others. Work out the first method and the second method. What do you get for each?
 
 > 1 C: "TCA 28 · OCL 8 → Method I? Method II?" · H: 24 s
 
@@ -142,7 +142,7 @@ N031 · These are the core current assets, and they are really as fixed as a mac
 
 > 1 C: "Borrower: 100 % of CORE + 25 % of the REST"
 
-N032 · Let forty of the hundred be the core. How much must she bring?
+N032 · Suppose forty lakh out of the hundred is the core. How much must she bring?
 
 > 1 C: "Core 40 · rest 60 → own: 40 + 25 % of 60 = ?" · H: 11 s
 
@@ -172,11 +172,11 @@ N038 · For a small firm with a limit up to five crore, we take the sales. For a
 
 > 1 C: "MSE up to Rs 5 crore: TURNOVER · seasonal: CASH BUDGET"
 
-N039 · Bigger, and busy all year: Tandon, mostly the second way. And if you want to see where the money gets stuck, you count the days. That was the operating cycle.
+N039 · For a bigger firm that is busy all year, we use Tandon, mostly the second method. And if you want to see where the money gets stuck, you count the days. That was the operating cycle.
 
 > 1 C: "Larger, steady: TANDON (Method II) · operating cycle: days × daily cost"
 
-N040 · Whatever comes out, it is only the ceiling. How much she can draw this month, the stock statement still decides.
+N040 · Whatever comes out, it is only the ceiling. The stock statement still decides how much she can draw this month.
 
 > 1 C: "Limit ≠ drawing power (stock statement every month)"
 
@@ -220,7 +220,7 @@ N049 · Too small. The bank's money must stay out of it.
 
 ## Five questions, the way they come in the paper
 
-N050 · Five from the paper. One. Who was the chairman of the group from nineteen seventy-four?
+N050 · Five from the paper. One. Who was the chairman of the nineteen seventy-four committee?
 
 > 1 C: "1. 1974 study group: chairman?" · H: 4 s
 

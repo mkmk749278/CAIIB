@@ -32,7 +32,7 @@ N005 · Keerthana puts the smallest girl into the middle. Seven children stand a
 
 > 1 C: "STAR: each computer has its OWN link to ONE CENTRAL switch or hub"
 
-N006 · That is our cupboard. It is the star, and most banks use it in their branches.
+N006 · That is just like the central box in our branch. This shape is called the star, and most banks use it in their branches.
 
 > 1 C: "STAR = most used in BANK branches"
 
@@ -100,7 +100,7 @@ N021 · The ball is called the token. In the ring it goes round, always in the s
 
 > 1 C: "TOKEN · data flows in ONE DIRECTION only"
 
-N022 · In the paper somebody says, in a ring the data runs in both directions at once. That is wrong.
+N022 · An exam question may claim that in a ring, data runs in both directions at once. That is wrong.
 
 > 1 C: ""Both directions at the same time" ✗"
 
@@ -126,7 +126,7 @@ N027 · It is a mesh. The children pull at the strings, and Keerthana cuts one. 
 
 > 1 C: "Many paths → HIGHEST FAULT TOLERANCE"
 
-N028 · So why doesn't everybody use it? Look at the ball of string. It is empty.
+N028 · So why doesn't everybody use a mesh? Because it uses up all the string, it needs the most cable and has the highest cost.
 
 > 1 C: "HIGHEST COST, most cable, hard to install"
 
@@ -134,7 +134,7 @@ N029 · We use it where nothing may ever fail. Between the great data centres.
 
 > 1 C: "Use: backbone between data centres"
 
-N030 · And the last one is simple. The head teacher tells it to two teachers, and each one of them tells it to four children. That is a tree.
+N030 · And the last one is simple. The head teacher passes a message to two teachers, and each teacher passes it to four children. That is a tree.
 
 > 1 C: "TREE: a root, branches, and sub-branches · several STARS on one backbone"
 
@@ -172,7 +172,7 @@ N038 · And how the data really runs is the logical topology.
 
 > 1 C: "LOGICAL topology: how the DATA FLOWS"
 
-N039 · And one more word that people often mistake for a shape. Ethernet. You know it from our technician Praveen. It is a technology.
+N039 · And one more word that people often mistake for a shape is Ethernet. It is not a topology; it is a wired networking technology.
 
 > 1 C: "ETHERNET: not a topology"
 
@@ -186,7 +186,7 @@ N041 · Logical.
 
 ## The rules of talking
 
-N042 · The shape alone is not enough. The children must also agree how to speak. Such an agreement between computers is a protocol.
+N042 · Now the string lies there, and nobody has said a word yet. The shape alone is not enough. The children must also agree how to speak. Such an agreement between computers is a protocol.
 
 > 1 C: "PROTOCOL = agreed rules of communication"
 
@@ -198,15 +198,15 @@ N044 · It works like a post office. It cuts a long message into small parcels, 
 
 > 1 C: "IP: addressing + routing · PACKET SWITCHING: data in small packets, each finds its way"
 
-N045 · It lives on the third floor, the network layer. There where the router lives.
+N045 · It works on the third layer of the network model, called the network layer, where the router operates.
 
 > 1 C: "IP = network layer (layer 3), used by the ROUTER"
 
-N046 · But if a parcel is lost? For that there is a second one, T-C-P. It counts them, asks for the lost one again, and puts them into order.
+N046 · But if a parcel is lost? For that there is a second one, T-C-P, the Transmission Control Protocol. It counts them, asks for the lost one again, and puts them into order.
 
 > 1 C: "TCP = TRANSMISSION CONTROL PROTOCOL: complete, in the right order"
 
-N047 · And two that you use every day. H-T-T-P brings you a web page. S-M-T-P carries your e-mail.
+N047 · And two that you use every day. H-T-T-P, the Hypertext Transfer Protocol, brings you a web page. S-M-T-P, the Simple Mail Transfer Protocol, carries your e-mail.
 
 > 1 C: "HTTP: web pages · SMTP: e-mail"
 
@@ -312,7 +312,7 @@ N071 · Ethernet.
 
 ## From memory
 
-N072 · The string is in a knot now, and three things. One. The five shapes?
+N072 · Before we wrap up, let us revise three quick things. One. The five shapes?
 
 > 1 C: "Memory 1: five topologies?" · H: 10 s
 

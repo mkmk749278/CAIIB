@@ -1,6 +1,6 @@
 # C05 · "Sixteen Numbers and a Golden Square" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of C05 (kinds of cards, chip, contactless, card controls, tokens)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 8.5 / 9 / 8.5 and 8 / 8 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C3.3, C3.4 (plastic money, smart cards, RuPay, card security).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Shekharappa (old teacher), his granddaughter Vidya. Case: Ken Commercial Bank, Ajaigarh: Deepali, Parvez, Bhanu.
@@ -44,7 +44,7 @@ N008 · If the bill is ten thousand, he may pay only a part, and the rest goes o
 
 > 1 C: "May pay only the MINIMUM DUE · the rest carries INTEREST"
 
-N009 · The third one looks the same, but it is stricter. Here too he pays later. But then he must pay everything, on the day of the bill. That is a charge card.
+N009 · The third one looks the same, but it is stricter. Here too he pays later. But then he must pay the entire amount in full on the due date. That is a charge card.
 
 > 1 C: "3. CHARGE CARD: pay later, but the FULL amount on the due date"
 
@@ -90,7 +90,7 @@ N019 · RuPay is our own network, made in India by the N-P-C-I.
 
 > 1 C: "RUPAY: made by NPCI (National Payments Corporation of India)"
 
-N020 · And the shop pays nothing for a RuPay debit card, you know that from Savitri. And everybody with a Jan Dhan account gets one free.
+N020 · And the shop pays no fee on a RuPay debit card, and everybody with a Jan Dhan account gets one free.
 
 > 1 C: "Zero MDR on RuPay debit · free with Jan Dhan"
 
@@ -132,7 +132,7 @@ N029 · There is even a world standard for how such a chip card must be made. I-
 
 > 1 C: "ISO 7816: standard for chip cards (integrated circuit cards)"
 
-N030 · And another standard applies to shops and banks that store card numbers. P-C-I D-S-S. It says how card data must be kept safe.
+N030 · And another standard applies to shops and banks that handle card numbers: P-C-I D-S-S, the Payment Card Industry Data Security Standard, which sets how card data must be kept safe.
 
 > 1 C: "PCI-DSS (Payment Card Industry Data Security Standard): protection of CARD DATA"
 
@@ -324,7 +324,7 @@ N074 · Seven eight one six.
 
 ## From memory
 
-N075 · The cards go back into the drawer, and three things. One. Four cards. Own money, borrowed money, borrowed but paid in full, filled before. What are they called?
+N075 · Before the cards go back into the drawer, let us quickly check three things. One. Four cards. Own money, borrowed money, borrowed but paid in full, filled before. What are they called?
 
 > 1 C: "Memory 1: four cards?" · H: 9 s
 
@@ -336,7 +336,7 @@ N077 · Because it makes a new code each time. And the last. Where does a new ca
 
 > 1 C: "Memory 3: new card works?" · H: 5 s
 
-N078 · At cash machines and in shops, in India.
+N078 · At ATMs and in shops, in India.
 
 > 1 C: "Domestic ATM and PoS"
 

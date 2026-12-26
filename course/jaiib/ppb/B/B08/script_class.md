@@ -44,7 +44,7 @@ N008 · Third, both are able to make a contract. You know that from Meghna. Eigh
 
 > 1 C: "3. COMPETENT PARTIES: 18+, sound mind, not disqualified by law"
 
-N009 · Fourth, each gives something for something. That is the consideration. We give money, and he pays interest.
+N009 · Fourth, each side gives something in return. That is called consideration. We give money, and he pays interest.
 
 > 1 C: "4. lawful CONSIDERATION"
 
@@ -80,7 +80,7 @@ N017 · Is there a contract in which one side gives nothing? Yes, two that the e
 
 > 1 C: "Without consideration 1: NATURAL LOVE AND AFFECTION, near relatives, written + registered (s. 25(1))"
 
-N018 · And the second is agency, when somebody works for you as your agent. We come to it in a minute. So look at three contracts. A gift out of love, on registered paper. A sale of bricks. An agency. Which one needs consideration in any case?
+N018 · And the second is agency, when somebody works for you as your agent. We come to it in a minute. So look at three contracts. A gift out of love, on registered paper. A sale of bricks. An agency. Which one definitely needs consideration?
 
 > 1 C: "Registered gift out of love · sale of bricks · agency → which needs consideration?" · H: 7 s
 
@@ -194,7 +194,7 @@ N044 · She is the bailor, and the bank is the bailee.
 
 > 1 C: "Bailor · bailee"
 
-N045 · Zubair's colleague put this box under the tea kettle, and it got wet. Has he done enough?
+N045 · Zubair's colleague put this box under the tea kettle, and it got wet. Has he taken reasonable care?
 
 > 1 C: "Q4. Box stored under a kettle → enough care?" · H: 5 s
 
@@ -204,7 +204,7 @@ N046 · No. No sensible person keeps his own box there.
 
 ## Five questions, the way they come in the paper
 
-N047 · Five from the paper. One. Finish the sentence. An agreement that the law enforces is called: what?
+N047 · Five from the paper. One. What do we call an agreement that the law enforces?
 
 > 1 C: "1. An agreement enforceable by law = ?" · H: 4 s
 
@@ -254,7 +254,7 @@ N058 · Offer and acceptance, free consent, able parties, consideration, a lawfu
 
 > 1 C: "s. 10 · Memory 2: two exceptions?" · H: 8 s
 
-N059 · A registered gift out of love, and an agency. And the last. Who has to pay, if an honest agent hurts somebody on your order?
+N059 · A registered gift out of love, and an agency. And the last. Who has to pay if an honest agent causes a loss to someone while following your order?
 
 > 1 C: "s. 25(1), s. 185 · Memory 3: honest agent, harm to others?" · H: 6 s
 

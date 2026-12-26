@@ -1,6 +1,6 @@
 # B15 · "The Man Who Paid for His Friend" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B15 (the surety: rights, and when he is free)
+- Status: **c2.2 LOCKED (26 Dec 2026)** · no past question of its own; 0683 and 1718 are answered here · last two fresh listeners 8.5 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.5 to B10.16 (continuing guarantee, discharge, subrogation, co-sureties).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Gurunath (paid for Prahlad), Manohari (surety for her brother's cash credit). Case: Nag Commercial Bank, Umred: Tushar, Bhagwat, Shirin, three brothers.
@@ -40,7 +40,7 @@ N007 · Now suppose our clerk Thimmaiah had given the chain back to Prahlad last
 
 > 1 C: "Security LOST or returned without his consent"
 
-N008 · Then Gurunath would have had to pay one lakh less. Not nothing, only one lakh less.
+N008 · Then Gurunath would have had to pay one lakh less. He is not freed from the whole debt, only from that one lakh.
 
 > 1 C: "Surety is free to the extent of the VALUE of that security"
 
@@ -138,7 +138,7 @@ N030 · Now the part where a bank loses its surety. The law calls it the dischar
 
 > 1 C: "DISCHARGE of the surety by the bank's own act"
 
-N031 · Door one. We change the contract, and do not ask her. A higher limit, a higher rate, other instalments. From then on she is free for what comes later.
+N031 · Door one. We change the contract without asking her, a higher limit, a higher rate, or changed instalments. From then on she is free for what comes later.
 
 > 1 C: "1. VARIANCE without consent, s. 133: free as to SUBSEQUENT transactions"
 
@@ -150,7 +150,7 @@ N033 · Door two. We tell the borrower, you are free, you owe nothing. Then she 
 
 > 1 C: "2. RELEASE of the borrower, s. 134"
 
-N034 · Door three. We sign a paper with him: we give you one year more, or we will not sue you. And we do not ask her. She is free.
+N034 · Door three. We sign an agreement with him giving him one more year, or promising not to sue him. And we do not ask her. She is free.
 
 > 1 C: "3. AGREEMENT to give time, not to sue, or a compromise, without her consent, s. 135"
 
@@ -170,7 +170,7 @@ N038 · And if the borrower's company cannot pay any more, goes through insolven
 
 > 1 C: "Borrower discharged by LAW (insolvency) → surety NOT free"
 
-N039 · Many banks write a sentence into the guarantee paper: I agree now to every later change. It helps. A careful bank asks her again all the same.
+N039 · Many banks write a sentence into the guarantee paper: I agree now to every later change. It helps. A careful bank still asks for her consent again anyway.
 
 > 1 C: "Waiver clause in the deed · better: fresh consent"
 
@@ -264,7 +264,7 @@ N060 · For the future ones.
 
 ## From memory
 
-N061 · Gurunath has got his breath back, so three things. One. His three rights, after he has paid?
+N061 · Gurunath has caught his breath, so three quick questions. One. What are his three rights after he has paid?
 
 > 1 C: "Memory 1: three rights?" · H: 9 s
 

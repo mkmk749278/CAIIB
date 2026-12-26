@@ -1,6 +1,6 @@
 # B09 · "The Bricks Stay in the Yard" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B09 (pledge and hypothecation)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.4, B5.5 (pledge, hypothecation, trust receipt).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Somappa and Mailari (brick kiln). Case: Girna Commercial Bank, Jalgaon: Tabassum, Vasant, Hemlata, Yusuf.
@@ -72,7 +72,7 @@ N015 · Now he does not pay. What may the bank do? It has two roads. It can go t
 
 > 1 C: "Default, road 1: SUE for the debt, keep the goods"
 
-N016 · Or it can sell the goods, without any court. But one thing must come first. What is it?
+N016 · Or it can sell the goods, without going to court. But one thing must come first. Do you remember it from the bangles?
 
 > 1 C: "Default, road 2: SELL the goods → what first?" · H: 6 s
 
@@ -112,11 +112,11 @@ N024 · It is a charge on movable goods, both today's stock and tomorrow's. The 
 
 > 1 C: "Charge on MOVABLE property, existing or FUTURE, without delivery of possession"
 
-N025 · Where is it written? Most people say, in the Contract Act, because the pledge is there. No. It is in the SARFAESI Act of two thousand and two, Section two, sub-section one, letter n.
+N025 · Where is it written? Most people say, in the Contract Act, because the pledge is there. No. It is in the SARFAESI Act of two thousand and two, Section two, sub-section one, clause n.
 
 > 1 C: "Defined in the SARFAESI ACT 2002, s. 2(1)(n) (exam: "section 2(n)")"
 
-N026 · We meet this Act properly later. For now, keep it as the law with which a bank takes its security without a court.
+N026 · We meet this Act properly later. For now, remember it as the law that lets a bank take its security without going to court.
 
 > 1 C: "SARFAESI: enforcing security without a court"
 
@@ -136,11 +136,11 @@ N030 · What if he does not pay? Then we first take the goods into our own hands
 
 > 1 C: "Default: bank TAKES POSSESSION first → then it works like a PLEDGE"
 
-N031 · And the SARFAESI Act helps us with it. A statement in the exam says that it cannot be used for such goods. That is false.
+N031 · And the SARFAESI Act helps us with it. A common exam statement claims that SARFAESI cannot be used for hypothecated goods. That is false.
 
 > 1 C: "SARFAESI applies to hypothecated goods too"
 
-N032 · Mailari asks, what if my father sells all the bricks tonight without telling anyone? Somappa looks at the sky.
+N032 · Somappa's son Mailari asks, what if my father sells all the bricks tonight without telling anyone? Somappa looks at the sky.
 
 > 1 C: "Borrower secretly sells the hypothecated stock"
 
