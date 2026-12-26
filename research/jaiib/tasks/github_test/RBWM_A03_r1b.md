@@ -40,7 +40,7 @@ Across the street from Bhadra Bank, a painter is standing on a ladder. He has fi
 
 The next word is Bank. Mr Kothari sells gold there, and for years his customers have left their savings with him. So from today, his shop is called Gold Bank.
 
-You had this question with you. May he do that? Chethan, our young sales officer, thinks, why not, it is his own wall.
+We closed our last class with this question. May he do that? Chethan, our young sales officer, thinks, why not, it is his own wall.
 
 Poornima, our manager, is already crossing the street. Come along, before the paint is dry.
 
@@ -76,7 +76,7 @@ The first is waiting at Rahmath's desk. A borrower cannot pay, or his business g
 
 The second comes from the market. We hold bonds and shares, and their price falls. Nobody cheated, nobody failed to pay. Only the price moved. This is market risk.
 
-The third is in our own house. A clerk types one zero too many. The system stops. A cashier steals, or a stranger with a false cheque. This is operational risk.
+The third is in our own house. A clerk types one zero too many. The system stops. A cashier steals, or a stranger comes with a false cheque. This is operational risk.
 
 Fraud belongs here, from inside and from outside. This was asked four times.
 
@@ -90,7 +90,7 @@ Three things happened in one week. The share market fell, and our investments lo
 
 Market risk. Credit risk. Operational risk.
 
-In the options you may also find volume risk. It is not one of the main risks. And business risk only means that we earn less than we hoped, because a rival is better or the times are bad.
+In exam options you may also find volume risk. It is not one of the main risks. And business risk only means that we earn less than we hoped, because a rival is better or the times are bad.
 
 On our wall hangs a framed paper, our licence. Who gives it? The Reserve Bank of India. It was made by a law of nineteen thirty-four, the RBI Act, and it opened its doors on the first of April nineteen thirty-five.
 
@@ -114,7 +114,7 @@ A co-operative bank in a small town works only in Karnataka. Someone says, it is
 
 No. Under the co-operative societies law of its State.
 
-There is one more name to place. The Industrial Finance Corporation of India, I-F-C-I, lent to industry from nineteen forty-eight. People think that RBI founded it. No, it was the central government.
+Before we go into history, one exam trap about who founded what. The Industrial Finance Corporation of India, I-F-C-I, lent to industry from nineteen forty-eight. People think that RBI founded it. No, it was the central government.
 
 At three in the afternoon, Savitramma comes in. She is eighty-four, and she has a biscuit tin under her arm. All my banks are in here, she says, tell me which of them are still alive.
 

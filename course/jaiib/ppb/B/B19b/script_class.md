@@ -1,6 +1,6 @@
 # B19b · "Six Rupees Short" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B19 (ANBC, shortfall, RIDF)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B15.2, B15.4 (computation of ANBC, non-achievement of targets).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Mr Inamdar (inspector from Head Office). Case: Utavali Commercial Bank, Paras: Renuka, Mr Gawande, Tehsin, a lazy bank.
@@ -14,7 +14,7 @@ N001 · The moustache on the wall has not made him laugh. Mister Inamdar from He
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · You had two questions. What is this corrected number, the A-N-B-C? And what happens to a lazy bank that reaches thirty-four instead of forty?
+N002 · At the end of our last class you had two questions. What is this corrected number, the A-N-B-C, on which the targets are calculated? And what happens to a lazy bank that reaches thirty-four instead of forty?
 
 > 1 C: "Homework: how is ANBC calculated? · 34 % instead of 40 % → what happens?"
 
@@ -32,7 +32,7 @@ N005 · Some bills we have passed on, rediscounted, with RBI or another institut
 
 > 1 C: "− BILLS REDISCOUNTED with RBI / approved institutions = NET BANK CREDIT (NBC)"
 
-N006 · Now we adjust it. Three things come in. First, non-S-L-R bonds, bonds outside the S-L-R quota, that we have bought and plan to hold to maturity.
+N006 · Now we adjust it. Three things come in. First, non-S-L-R bonds that we plan to hold to maturity. Those are bonds outside our S-L-R quota, which we keep until they are repaid.
 
 > 1 C: "+ non-SLR BONDS held to maturity (HTM)"
 
@@ -98,7 +98,7 @@ N021 · This sum has been asked seventeen times, always with different numbers. 
 
 > 1 C: "One more, as in the paper"
 
-N022 · The loans are one lakh eighty thousand crore, and no bills are passed on. Three thousand crore come in for old shortfalls, and two thousand crore for bonds held to maturity. And fifteen thousand crore go out, for exempt deposits. One lakh eighty thousand, plus three thousand, plus two thousand, minus fifteen thousand. What is the A-N-B-C?
+N022 · The loans are one lakh eighty thousand crore, and no bills are passed on. Three thousand crore come in for old shortfalls, and two thousand crore for bonds held to maturity. And fifteen thousand crore go out, for exempt deposits. Decide what you add and what you subtract. What is the A-N-B-C?
 
 > 1 C: "1,80,000 + 3,000 + 2,000 − 15,000 = ?" · H: 20 s
 
@@ -170,7 +170,7 @@ N038 · No. It deposits the money.
 
 ## Paras, Utavali Commercial Bank
 
-N039 · Now three banks that want your help. In Paras, beside the power station, Renuka at Utavali Commercial Bank has cleaned her blackboard.
+N039 · Now some practice with both, the number and the shortfall. In Paras, beside the power station, Renuka of Utavali Commercial Bank has the figures of three banks on her blackboard.
 
 > 1 C: "Case: Utavali Commercial Bank, Paras · Renuka"
 
@@ -190,7 +190,7 @@ N043 · Six hundred crore, and two hundred and forty.
 
 > 1 C: "600 · 240 crore"
 
-N044 · Tehsin's bank reached forty-one per cent. But only sixteen went to agriculture. Is everything fine?
+N044 · Tehsin's bank reached forty-one per cent. But only sixteen went to agriculture, and the sub-target there is eighteen. Is everything fine?
 
 > 1 C: "Q3. Total 41 % · agriculture 16 % → fine?" · H: 6 s
 

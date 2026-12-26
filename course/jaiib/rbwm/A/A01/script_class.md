@@ -106,7 +106,7 @@ N023 · So when the teacher puts money in, she has given the bank a debt. She is
 
 > 1 C: "DEPOSIT: customer = creditor · bank = DEBTOR"
 
-N024 · With a loan, it turns around.
+N024 · With a loan, it turns around. Now the bank is the creditor, and the customer is the debtor.
 
 > 1 C: "LOAN: customer = debtor · bank = CREDITOR"
 
@@ -122,7 +122,7 @@ N027 · The savings account is the liability. The unpaid card bill is the asset.
 
 > 1 C: "Savings: liability · card bill: asset"
 
-N028 · Now, who is a customer at all? A man comes in from the street. He has no account here, and he only wants to send four thousand rupees to his son.
+N028 · Now, who actually counts as a customer? A man comes in from the street. He has no account here, and he only wants to send four thousand rupees to his son.
 
 > 1 C: "No account, one money transfer"
 
@@ -148,7 +148,7 @@ N033 · A person in the middle is an intermediary. So this job is called financi
 
 > 1 C: "FINANCIAL INTERMEDIATION: channel funds from savers to borrowers"
 
-N034 · In the options, three neighbours stand next to it. The first is asset transformation.
+N034 · In exam options, three similar terms often stand next to it. The first is asset transformation.
 
 > 1 C: "Neighbour 1: asset transformation"
 
@@ -214,11 +214,11 @@ N049 · She is mass affluent. He has crossed fifty lakh, so he is super affluent
 
 > 1 C: "30: mass affluent · 90: super affluent"
 
-N050 · Now the three upper steps. They are for people with high net worth. Net worth is what you own minus what you owe.
+N050 · Now the three upper steps of the same ladder. Their names speak of high net worth. Normally net worth is what you own minus what you owe. But the textbook measures these steps, too, by the income of a year.
 
 > 1 C: "HIGH NET WORTH: what you own minus what you owe"
 
-N051 · From four crore to forty crore a year, you are H-N-W, high net worth. The book writes it in lakhs, four hundred to four thousand.
+N051 · On this income ladder, from four crore to forty crore a year puts you in the H-N-W, or high net worth, group. The book writes it in lakhs, four hundred to four thousand.
 
 > 1 C: "4. HNW: Rs 400 to 4,000 lakh"
 
@@ -260,7 +260,7 @@ N060 · Two of them were asked. The general centre is this hall, for everybody's
 
 > 1 C: "GENERAL centre: everybody · PRIORITY centre: privileged, HNI clients"
 
-N061 · A bank sells one and the same savings account, off the shelf, to three lakh villagers. Is that class retail or mass retail banking?
+N061 · A bank sells the same ready-made savings account to three lakh villagers. Is that class retail or mass retail banking?
 
 > 1 C: "Same account for three lakh people → class or mass?" · H: 5 s
 
@@ -414,7 +414,7 @@ N097 · A priority centre. A general centre is for everybody.
 
 > 1 C: "Priority centre"
 
-N098 · Mr Fernandes from head office gives each trader an own officer and a plan made only for him. From which kind of retail banking to which kind is he moving?
+N098 · Mr Fernandes from head office gives each trader his own relationship officer and a plan made only for him. From which kind of retail banking to which kind is he moving?
 
 > 1 C: "Q3. From ready-made to made for one client: from ? to ?" · H: 9 s
 
@@ -448,7 +448,7 @@ N105 · Financial intermediation.
 
 > 1 C: "Financial intermediation"
 
-N106 · Two. On which basis do banks mainly divide their retail customers?
+N106 · Two. On what basis do banks mainly divide their retail customers?
 
 > 1 C: "2. Main criterion of segmentation?" · H: 5 s
 

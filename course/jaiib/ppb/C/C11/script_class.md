@@ -24,7 +24,7 @@ N003 · You were asked who checks the computers of a bank, and to whom he report
 
 ## What does she want?
 
-N004 · Before she came, there was a letter. What she will look at, for how long, and who must help her. Without that letter she would not be allowed to touch a mouse.
+N004 · Before she came, the bank gave her an audit mandate. That is a letter that says what she will check, for how long, and who must help her. Without it she would not be allowed to touch a mouse.
 
 > 1 C: "LETTER OF AUDIT (engagement letter): objective, scope, duties, time · BEFORE the audit"
 
@@ -40,7 +40,7 @@ N007 · She does not repair anything, and she builds nothing. The one who builds
 
 > 1 C: "NOT her work: designing or installing systems"
 
-N008 · And is the aim different from the old audit with paper? No. The aim stays, only the way changes.
+N008 · And is the aim different from the old paper audit? No. The aim stays the same, only the method changes.
 
 > 1 C: "Aim of audit is the SAME, manual or computer"
 
@@ -54,7 +54,7 @@ N010 · No. He reports it, others mend it.
 
 ## Three ways to look
 
-N011 · There are three ways to do it. The first is the easiest. You look at what goes in and what comes out, and you do not open the box. That is auditing around the computer.
+N011 · So how does she collect her proofs? There are three ways. The first is the easiest. You look at what goes in and what comes out, and you do not open the box. That is auditing around the computer.
 
 > 1 C: "AROUND the computer: only input and output, black box"
 
@@ -76,7 +76,7 @@ N015 · Through.
 
 ## Footprints
 
-N016 · Then she asks for something special. On the ninth of May somebody changed the address of Basappa. Who was that?
+N016 · To look through the computer, she needs to see what happened inside it. So she asks one question. On the ninth of May somebody changed the address of Basappa. Who was that?
 
 > 1 C: "Who changed it?"
 
@@ -88,11 +88,11 @@ N018 · That is an audit trail. Footprints in the snow, one after the other, fro
 
 > 1 C: "AUDIT TRAIL: record in order of TIME, from start to result"
 
-N019 · In it there are the user, the terminal, the time, and what he did.
+N019 · It records four things: the user, the terminal, the time, and what he did.
 
 > 1 C: "USER ID · TERMINAL · TIME STAMP · ACTION"
 
-N020 · What is not in it, is how busy the machine was. That interests the technician, not the auditor.
+N020 · It does not record how busy the machine was. That interests the technician, not the auditor.
 
 > 1 C: "NOT in it: CPU USAGE"
 
@@ -114,7 +114,7 @@ N024 · Once a year this committee looks at the rules for her work.
 
 ## Who sits at the top?
 
-N025 · On the wall of the head office there is a tree of names. For computers it has three branches.
+N025 · The audit committee only checks. Who makes the rules for the computers in the first place? On the wall of the head office there is a chart with three names.
 
 > 1 C: "GOVERNANCE: three bodies"
 
@@ -142,7 +142,7 @@ N031 · Among other things it said, each bank needs a separate department for in
 
 > 1 C: "Separate security function · CLASSIFY data by how sensitive they are"
 
-N032 · In one paper they asked what is not from it. Giving someone permanent access, or letting everyone use pen drives. Those are never good rules.
+N032 · In one paper they asked what is not from it. Look for the option that makes the bank less safe. For example, letting everyone use pen drives. No committee would write that.
 
 > 1 C: "NOT a guideline: access for an INDEFINITE period · unrestricted use of media"
 
@@ -156,7 +156,7 @@ N034 · Access for ever.
 
 ## A pot of honey
 
-N035 · The rules are one thing, the traps are another. At ten o'clock Bhargavi laughs for the first time. On our network there is a server with the name, salaries of directors. And it is empty.
+N035 · Rules keep honest people honest. For a thief you need something else, a trap. At ten o'clock Bhargavi laughs for the first time. On our network there is a server with the name, salaries of directors. And it is empty.
 
 > 1 C: "An empty server with a tempting name"
 
@@ -186,7 +186,7 @@ N041 · A honeypot.
 
 ## Something that you are
 
-N042 · And how does the computer know who is sitting there? Keerthana's keyboard has a small glass for the finger. Why, asks Bhargavi, is that better than a password?
+N042 · The trap catches strangers. But at our own desks, how does the computer know who is really sitting there? Next to Keerthana's keyboard there is a fingerprint scanner. Why, asks Bhargavi, is that better than a password?
 
 > 1 C: "BIOMETRIC"
 
@@ -206,7 +206,7 @@ N046 · But there is one disadvantage. If somebody steals your password, you mak
 
 > 1 C: "Cannot be changed if stolen"
 
-N047 · How somebody types on the keys. Is that a biometric sign too?
+N047 · How somebody types on a keyboard, is that a biometric too?
 
 > 1 C: "Typing rhythm → biometric?" · H: 4 s
 
@@ -216,11 +216,11 @@ N048 · Yes, a behavioural one, based on habit.
 
 ## Two keys
 
-N049 · And if two people never see each other? At the very end, she shows us how public-key cryptography solves this. Our manager Gowri sends a letter to the head office, on the computer. How do they know that it is from Gowri?
+N049 · A finger works at the desk. But what if the two people are five hundred kilometres apart? Our manager Gowri sends an electronic letter to the head office. How do they know that it is really from her? The answer is called public-key cryptography.
 
 > 1 C: "Who really sent it?"
 
-N050 · Gowri has two keys. They were born together, and what the one closes, only the other one opens.
+N050 · Gowri has two keys made as a pair, and what one key locks, only the other key can unlock.
 
 > 1 C: "KEY PAIR: PRIVATE + PUBLIC key (asymmetric cryptography)"
 
@@ -252,7 +252,7 @@ N057 · She signs with the private one, they check with the public one.
 
 > 1 C: "Private · public"
 
-N058 · A customer orders a payment with his digital signature, and denies it later. Which word stands against him?
+N058 · A customer orders a payment with his digital signature, and denies it later. Which principle stops him from denying it?
 
 > 1 C: "He denies it later → principle?" · H: 5 s
 

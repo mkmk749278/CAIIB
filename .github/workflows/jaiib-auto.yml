@@ -1,0 +1,44 @@
+# JAIIB listening jobs without the owner (research/jaiib/tasks/auto.py; owner, 2026-12-26: "Make it seamlessly automatic").
+# GitHub's timer runs only every few hours in this repo (26 Dec 2026), so one run works for 5.5 hours, looks every 10 minutes, and starts the next run itself.
+# It ends after an hour with no open job; whoever adds jobs starts it again (workflow_dispatch).
+# GitHub is the fast lane; when a Gemini's chat has stopped, its open jobs go to the Gemini pool through Drive.
+name: jaiib-auto
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'yes = only show what it would do'
+        default: ''
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: jaiib-auto
+  cancel-in-progress: false
+jobs:
+  auto:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      DRY: ${{ inputs.dry }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - if: inputs.dry != ''
+        run: python3 research/jaiib/tasks/auto.py --dry
+      - if: inputs.dry == ''
+        run: |
+          idle=0; end=$((SECONDS + 19800))
+          while [ $SECONDS -lt $end ]; do
+            git pull -q --ff-only origin main || true
+            timeout 600 python3 research/jaiib/tasks/auto.py | tee /tmp/out || echo "this round failed, next one in 10 minutes"
+            if [ "$(grep -c ': 0 open' /tmp/out)" = 2 ]; then idle=$((idle + 1)); else idle=0; fi
+            [ $idle -ge 6 ] && { echo "no open job for an hour: done"; exit 0; }
+            sleep 600
+          done
+          gh workflow run jaiib-auto.yml -R "$GITHUB_REPOSITORY" --ref main

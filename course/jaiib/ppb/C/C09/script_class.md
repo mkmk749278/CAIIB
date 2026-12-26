@@ -40,7 +40,7 @@ N007 · The second is a question over many years. It is slow and deep. That is O
 
 > 1 C: "OLAP = ONLINE ANALYTICAL PROCESSING: questions over old, collected data → trends, decisions"
 
-N008 · So the bank takes the old data out of the shop, and brings it into a building of its own. The data warehouse.
+N008 · These two should not share one machine. So the bank takes a copy of the old data, and brings it into a building of its own. The data warehouse.
 
 > 1 C: "DATA WAREHOUSE: central store of historical data"
 
@@ -66,7 +66,7 @@ N013 · No. For O-L-A-P.
 
 ## Four things about this store
 
-N014 · The paper has asked about this store more than thirty times, and mostly for its four properties.
+N014 · So what makes this store different from any other computer? Four properties, and the paper has asked for them more than thirty times.
 
 > 1 C: "DATA WAREHOUSE: 4 PROPERTIES"
 
@@ -108,19 +108,19 @@ N023 · Time-variant.
 
 ## How it gets there
 
-N024 · Each night the data travels like a caravan, from core banking to the warehouse. It has three steps.
+N024 · But Puttamma's new address was typed at our counter. How did it get into the warehouse? Each night the data travels there from core banking, like a caravan, in three steps.
 
 > 1 C: "ETL: three steps"
 
-N025 · It takes the data out. Extract.
+N025 · First, the data is taken out. That is extract.
 
 > 1 C: "E = EXTRACT: take data out of core banking, cards, channels"
 
-N026 · It cleans them. Duplicates are thrown out, M becomes male. Transform.
+N026 · Second, it is cleaned. Duplicates are thrown out, and M becomes male. That is transform.
 
 > 1 C: "T = TRANSFORM: clean, remove doubles, one format"
 
-N027 · And it puts them on the shelf. Load.
+N027 · Third, it is put on the shelf. That is load.
 
 > 1 C: "L = LOAD: write into the warehouse"
 
@@ -150,19 +150,19 @@ N033 · E-T-L.
 
 ## A shop, a store and a lake
 
-N034 · The loan department says, we need only our own shelf. So it gets a small store of its own, only with loans. That is a data mart.
+N034 · One big warehouse serves the whole bank. But the loan department says, we need only our own shelf. So it gets a small store of its own, only with loans. That is a data mart.
 
 > 1 C: "DATA MART: small part for ONE department"
 
-N035 · And then there is much that does not fit on any shelf. The voice of Puttamma on the telephone, the picture of a cheque, her long message about a wrong entry.
+N035 · And then there is a lot of data that does not fit neatly on any shelf. The voice of Puttamma on the telephone, the picture of a cheque, her long message about a wrong entry.
 
 > 1 C: "Voice, pictures, messages = UNSTRUCTURED data"
 
-N036 · All that is poured in as it is, unwashed, like water into a lake. The data lake.
+N036 · All of that is poured in raw and unfiltered, just like water flowing into a lake. That is a data lake.
 
 > 1 C: "DATA LAKE: RAW data, structured AND unstructured, in its original form"
 
-N037 · The machine learning programmes take their data from there.
+N037 · Computer programmes that learn from voices and pictures take their raw data from this lake.
 
 > 1 C: "Use: big data, real-time analysis, machine learning"
 
@@ -180,7 +180,7 @@ N040 · The first one in a data mart, the second one in the data lake.
 
 ## Digging for gold
 
-N041 · Now the store is full. But a full store is not yet clever.
+N041 · Now we have the data, clean in the warehouse and raw in the lake. But a full store is not yet clever. Somebody must find something in it.
 
 > 1 C: "Data ≠ knowledge"
 
@@ -204,11 +204,11 @@ N046 · So the warehouse is the mine, and mining is the digging.
 
 > 1 C: "Warehouse = storage · mining = analysis"
 
-N047 · One name belongs to all this. Who recommended data warehouses and data mining to our banks? The Vasudevan Committee, in nineteen ninety-nine.
+N047 · For the exam, remember one committee name here. Who recommended data warehouses and data mining to our banks? The Vasudevan Committee, in nineteen ninety-nine.
 
 > 1 C: "VASUDEVAN COMMITTEE, 1999: data warehousing and data mining in banks"
 
-N048 · Not Rangarajan. He brought the machines to the counter.
+N048 · Do not mix him up with Rangarajan. His committee brought the first computers into the branches.
 
 > 1 C: "Rangarajan 1983 / 1988: computers in branches"
 
@@ -222,11 +222,11 @@ N050 · Data mining.
 
 ## Can we trust it?
 
-N051 · And if somebody in the data centre changes one zero? Then all our cleverness is worth nothing.
+N051 · All this digging helps only if the numbers are true. What if somebody in the data centre changes one zero? Then a good customer looks like a bad one, and the bank decides wrongly.
 
 > 1 C: "Wrong data → wrong decisions"
 
-N052 · The data must be right, whole, and the same everywhere, from the first day to the last. That is data integrity.
+N052 · So the data must stay accurate, complete, and consistent, from the first day to the last. That is data integrity.
 
 > 1 C: "DATA INTEGRITY: accurate, complete, consistent, not changed without permission"
 

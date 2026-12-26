@@ -1,6 +1,6 @@
 # B21b · "A Card With Onions on It" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B21 (Kisan Credit Card, limits)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B16.3, B16.4 (Kisan Credit Card).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagappa (paddy and sugarcane this year), his son Hanumesh. Case: Khuni Commercial Bank, Wani: Minal, Pandurang, Shabbir, a group of tenants.
@@ -14,7 +14,7 @@ N001 · There is a pocket calculator on the counter of Kadamba Bank in Hosapete,
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · His father has three acres. Half of it carries paddy, the other half sugarcane. You had to think how one finds out what such a field needs in a year.
+N002 · His father has three acres. Half of it carries paddy, the other half sugarcane. At the end of our last class you were asked how a bank finds out what such a field needs in a year.
 
 > 1 C: "Homework: 1.5 acres paddy + 1.5 acres sugarcane → limit?"
 
@@ -32,7 +32,7 @@ N005 · It is a cash credit. He draws when he needs money, and he pays in when h
 
 > 1 C: "SHORT-TERM part: a revolving CASH CREDIT"
 
-N006 · What may he use it for? To grow the crop. For the time after the harvest. For the household. To repair his pump. And for his cows.
+N006 · What may he use it for? To grow the crop, and to store and sell it after the harvest. For his household. To repair his pump. And for the daily costs of his cows.
 
 > 1 C: "For: cultivation · post-harvest · HOUSEHOLD needs · maintenance of farm assets · allied activities"
 
@@ -44,7 +44,7 @@ N008 · The subsidised interest rate, with the Government's help, is only for th
 
 > 1 C: "Interest subvention: only for the short-term part"
 
-N009 · Who can have such a card? The same people as in the field: owners, tenants, oral lessees, sharecroppers, and their groups.
+N009 · Who can have such a card? Everybody who really farms. Owners, tenants, oral lessees, who rent land without a written paper, sharecroppers, and their self help groups or joint liability groups.
 
 > 1 C: "Who: OWNERS, TENANTS, ORAL LESSEES, SHARECROPPERS, farmers' SHGs / JLGs"
 
@@ -108,7 +108,7 @@ N023 · Everything gets costlier. So from the second year we add ten per cent ea
 
 > 1 C: "From year 2: + 10 % each year on the LAST limit"
 
-N024 · At the counter, Keerthana presses the keys for the next two years. Year two comes to seventy thousand seven hundred and eighty-five, and year three comes to seventy-seven thousand eight hundred and sixty-three.
+N024 · Our clerk Keerthana works out the next two years on the calculator. Year two comes to seventy thousand seven hundred and eighty-five, and year three comes to seventy-seven thousand eight hundred and sixty-three.
 
 > 1 C: "Year 2: 70,785 · year 3: 77,863.50"
 
@@ -184,7 +184,7 @@ N041 · Twenty-six thousand.
 
 ## Wani, Khuni Commercial Bank
 
-N042 · Now take the calculator to another town. In Wani, among cotton and coal, Minal of Khuni Commercial Bank has three farmers on her bench.
+N042 · Now some practice with the same formula. In Wani, among cotton and coal, Minal of Khuni Commercial Bank must work out the limits of three farmers.
 
 > 1 C: "Case: Khuni Commercial Bank, Wani · Minal"
 

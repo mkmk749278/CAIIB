@@ -1,6 +1,6 @@
 # A21 · "What We May Not Say, and What You May Complain About" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first part of A21 (secrecy, care, customer rights, complaints inside the bank)
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 9 / 8.5 / 9.5 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A18.1 (secrecy), A18.2 (care), A18.5–A18.7 (customer rights, caution, duties of customers), A19.1 (grievance redressal), C7.13 (Internal Ombudsman).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Vithal (wants to know about his brother), Parvathi (22, zero-balance account). Case: Gangavali Commercial Bank, Ankola: Roopa, Ismail, Janaki, Kushal.
@@ -94,7 +94,7 @@ N020 · He gives us his mobile number, so that a message comes for every payment
 
 > 1 C: "Register mobile for SMS alerts · report at once"
 
-N021 · Suppose a customer reads his secret number out to a stranger on the phone, and thirty thousand are gone. He informs us at six in the evening. By seven, another five thousand rupees are gone. Who carries what?
+N021 · Suppose a customer reads out his secret code to a stranger on the phone, and thirty thousand rupees are gone. He informs us at six in the evening. By seven, another five thousand rupees are gone. Who carries what?
 
 > 1 C: "Shared OTP: Rs 30,000 before the report · Rs 5,000 after → who bears?" · H: 10 s
 
@@ -150,7 +150,7 @@ N033 · Today each bank puts its own charter and its own policies on its website
 
 ## Parvathi's hundred and fifty rupees
 
-N034 · Now it is her turn. She puts the passbook on the desk and says very softly, there were nine hundred rupees in it, and now there are seven hundred and fifty.
+N034 · Now it is Parvathi's turn. She puts her passbook on the desk and says very softly, there were nine hundred rupees in it, and now there are seven hundred and fifty.
 
 > 1 C: "Rs 900 → Rs 750 · "charge: low balance""
 
@@ -170,11 +170,11 @@ N038 · How should she know all this? It hangs on the notice board, it is on the
 
 > 1 C: "Shown at the branch · on the website · on joining (welcome kit)"
 
-N039 · And what if the branch says no? Then it goes up. The one who took the decision cannot judge his own decision. At least one step higher somebody must look at it.
+N039 · And what if the branch says no? Then it goes up. The one who took the decision cannot judge his own decision. Somebody at least one level higher must look at it.
 
 > 1 C: "Dispute heard at least at the NEXT HIGHER LEVEL"
 
-N040 · For this there is a designated person whose name and phone number are publicly displayed: the Grievance Redressal Officer. In the bigger offices one says Nodal Officer.
+N040 · For this there is a designated person whose name and phone number are publicly displayed: the Grievance Redressal Officer. In bigger offices this person is called the Nodal Officer.
 
 > 1 C: "GRIEVANCE REDRESSAL OFFICER / NODAL OFFICER: name and number public"
 
@@ -182,11 +182,11 @@ N041 · May a company go to the nodal officer, or only individuals? Everybody ma
 
 > 1 C: "Nodal Officer: individuals AND companies"
 
-N042 · At the head office sits the chief of them, the Principal Nodal Officer. He speaks for the bank when RBI's Ombudsman asks. He must at least have the rank of a General Manager.
+N042 · At the head office sits the chief of them, the Principal Nodal Officer. He speaks for the bank when RBI's Ombudsman asks. He must have at least the rank of a General Manager.
 
 > 1 C: "PRINCIPAL NODAL OFFICER: rank at least GENERAL MANAGER · represents the bank before the RBI Ombudsman"
 
-N043 · What did the exam ask about the policy? Which of these belong in it. Treat the customer fairly. Tell him where he can go next. Handle a case only when the bank finds time. Two are right. Which?
+N043 · The exam has asked about the bank's policy for complaints. Three sentences, and two of them belong in it. Treat the customer fairly. Tell him where he can go next. Handle a case only when the bank finds time. Two are right. Which?
 
 > 1 C: "Policy: treat fairly · explain the next step · only by the bank's own priority → which two?" · H: 8 s
 
@@ -194,7 +194,7 @@ N044 · The first two.
 
 > 1 C: "Fair treatment + clear escalation path"
 
-N045 · And customers can also speak about their complaints together, in a meeting. You remember our tea round, where customers sit with us once a month. Its official name is the Branch Level Committee. It writes a report too, every three months, to the Standing Committee.
+N045 · And customers can also speak about their complaints together, in a meeting. You remember our tea round, where customers, some of them senior citizens, sit with us once a month. Its official name is the Branch Level Committee. It writes a report too, every three months, to the Standing Committee.
 
 > 1 C: "Branch Level Committee: monthly · with customers, also senior citizens · QUARTERLY report to the Standing Committee"
 

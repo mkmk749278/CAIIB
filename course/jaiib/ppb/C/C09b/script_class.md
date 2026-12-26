@@ -14,7 +14,7 @@ N001 · Puttamma has not taken off her shoes. That is how angry she is. She stan
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · Another bank had called her. It knew what goes through her account each month, and it offered her a loan.
+N002 · At the end of our last class another bank had called her. It knew what goes through her account each month, and it offered her a loan.
 
 > 1 C: "Homework: may a bank show my data to another one?"
 
@@ -24,7 +24,7 @@ N003 · We did not tell them. She herself did. Three days ago she pressed yes on
 
 ## The man who carries sealed letters
 
-N004 · Earlier she would have copied her statement twelve times, and carried it to the other bank.
+N004 · How can one yes do so much? Earlier she would have copied her statement twelve times, and carried it to the other bank.
 
 > 1 C: "Old way: paper statements"
 
@@ -36,7 +36,7 @@ N006 · Think of a postman with a sealed letter. He takes it from our bank, and 
 
 > 1 C: "DATA-BLIND: cannot read, cannot store"
 
-N007 · There are three parties in this. We hold the data and give it, so we are the financial information provider.
+N007 · There are three parties in this. We hold the data and give it, so we are the financial information provider, or F-I-P.
 
 > 1 C: "FIP = FINANCIAL INFORMATION PROVIDER: gives the data (our bank)"
 
@@ -48,11 +48,11 @@ N009 · And the postman between them.
 
 > 1 C: "AA: the carrier in between"
 
-N010 · He is a company, not a bank, and RBI has given him a certificate.
+N010 · He is not a bank. He is a Non-Banking Financial Company, an N-B-F-C, and RBI has given him a certificate.
 
 > 1 C: "AA = NBFC, regulated by RBI (Account Aggregator Directions 2025)"
 
-N011 · He needs two crore of his own funds. RBI sorts the N-B-F-Cs into four layers, and he is always in the lowest one, the base layer.
+N011 · He needs two crore of his own funds. RBI sorts all N-B-F-Cs into four layers, by size and by risk, and he is always in the lowest one, the base layer.
 
 > 1 C: "Net owned fund: Rs 2 CRORE · always in the BASE LAYER"
 
@@ -64,7 +64,7 @@ N013 · Not for one minute.
 
 > 1 C: "No storage"
 
-N014 · Our bank gives Puttamma's data. The other bank looks at them. Which one is the provider, and which one is the user?
+N014 · Our bank gives Puttamma's data. The other bank uses it. Which one is the provider, and which one is the user?
 
 > 1 C: "Gives · looks at → FIP? FIU?" · H: 7 s
 
@@ -78,7 +78,7 @@ N016 · And now the most important word. Consent. Without her clear yes nothing 
 
 > 1 C: "EXPLICIT CONSENT of the customer"
 
-N017 · And it is not a yes for everything and for ever. It is written down who gets the data, what for, and until when.
+N017 · And it is not a blanket yes for everything forever. The consent clearly states who gets the data, for what purpose, and until when.
 
 > 1 C: "CONSENT ARTEFACT: who, which data, purpose, from / until when, recipient"
 
@@ -86,7 +86,7 @@ N018 · Can she take it back? Yes, at any time. After that nothing more is sent.
 
 > 1 C: "Consent can be REVOKED at any time"
 
-N019 · Puttamma takes out her phone. Keerthana shows her the place. One press, and the other bank gets nothing new from her.
+N019 · Puttamma takes out her phone. Our clerk Keerthana shows her where to stop the consent. One press, and the other bank gets nothing new from her.
 
 > 1 C: "Revoked"
 
@@ -100,7 +100,7 @@ N021 · No. The yes was only for the loan.
 
 ## Open windows
 
-N022 · In all that there is an idea that comes from other countries. Your data belong to you, and not to your bank.
+N022 · Look at what happened here. Puttamma decided who sees her data, not we. Behind that there is an idea that comes from other countries. Your data belongs to you, and not to your bank.
 
 > 1 C: "OPEN BANKING"
 
@@ -134,7 +134,7 @@ N029 · Hybrid.
 
 ## The young woman with the laptop
 
-N030 · Behind Puttamma waits Tanvi. She is twenty-six, she has a company with five people, and no counter. But she does what we do, only on a screen.
+N030 · And who comes in through such windows? Mostly young companies. Behind Puttamma waits Tanvi. She is twenty-six, she has a company with five people, and no counter. But she does what we do, only on a screen.
 
 > 1 C: "A company without a counter"
 
@@ -166,7 +166,7 @@ N037 · The system of RBI itself is called DAKSH.
 
 > 1 C: "DAKSH = RBI's supervision system"
 
-N038 · So ask only, who holds the tool? The customer's helper, the bank that must obey, or the supervisor.
+N038 · So ask only, who holds the tool? If it serves the customer, fintech. If a bank uses it to obey the rules, regtech. If the supervisor uses it, suptech.
 
 > 1 C: "Who uses it? service → Fin · obeying → Reg · watching → Sup"
 
@@ -200,7 +200,7 @@ N045 · So there is one verified page, a code for each payment, and never a numb
 
 > 1 C: "Controls: verified page · encryption · second proof (OTP)"
 
-N046 · Some banks let you write a word with a hash before it. Hash bal, and the balance comes. That is hashtag banking.
+N046 · Some banks let you send a short word with a hash before it, type hash bal, and your balance comes back as a reply. That is hashtag banking.
 
 > 1 C: "HASHTAG BANKING: commands with #, e.g. #bal, #mini"
 
@@ -208,7 +208,7 @@ N047 · Before that you must register the account with the bank. And for a payme
 
 > 1 C: "Register first · payments only with OTP / PIN on a secure page"
 
-N048 · Now a case from the paper. A bank lets people pay by voice through social media, and then safety worries come up. Should it shut down the service?
+N048 · Now a case from the paper. A bank lets customers pay by voice on social media, and security concerns come up. Should it shut down the service?
 
 > 1 C: "Voice payments on social media, security worries → close it?" · H: 7 s
 
@@ -216,7 +216,7 @@ N049 · No. It should make it safer, for example by checking the voice, and with
 
 > 1 C: "Keep it, add VOICE BIOMETRICS + two factors"
 
-N050 · One strange question from an old paper, before we go on. Twitter, YouTube, LinkedIn, Ning. Which one is hardly known? It is Ning. The textbook says so.
+N050 · And one strange question from an old exam paper. Twitter, YouTube, LinkedIn, and a small network called Ning. Which one is hardly known? The answer in the textbook is Ning.
 
 > 1 C: "Social networks: NING = the less popular one"
 
@@ -230,7 +230,7 @@ N052 · A mini statement.
 
 ## Supaul, Kosi Commercial Bank
 
-N053 · Puttamma has taken off her shoes at last, so now some practice. In Supaul, on the great flat land, Sarita works for Kosi Commercial Bank, and today everybody wants to be modern.
+N053 · Puttamma has taken off her shoes at last, so now some practice. In Supaul, Sarita of Kosi Commercial Bank has four customers today, and each of them asks about one of these new things.
 
 > 1 C: "Case: Kosi Commercial Bank, Supaul · Sarita"
 
@@ -334,6 +334,6 @@ N077 · Then her phone shows a new message. Dear customer, your account will be 
 
 > 1 C: "Homework: a false message with the bank's sign → what kind of attack is that?"
 
-N078 · Our clerk Thimmaiah sweeps the floor. This data trail, he says, I shall delete without consent.
+N078 · Our clerk Thimmaiah sweeps up the flour. This trail of data, he says, I shall delete without consent.
 
 > 1 C: "Next: those who attack a bank"

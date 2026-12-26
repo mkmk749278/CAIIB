@@ -14,7 +14,7 @@ N001 · Our clerk Thimmaiah has made a vow. For one whole day he will not touch 
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · REVISION · May / June 2027"
 
-N002 · You had to think which machines of a bank you used yesterday, without noticing it.
+N002 · Last time you were asked which machines of a bank you used yesterday, without even noticing it.
 
 > 1 C: "Homework: which bank systems did you use today?"
 
@@ -28,7 +28,7 @@ N004 · Old Pampapati comes along. He checks whether we cheat.
 
 ## The heart
 
-N005 · First we go where all of it comes together. What does CORE mean in core banking?
+N005 · Every one of these machines asks one big computer in the data centre. So we begin there, at core banking. What does CORE mean in core banking?
 
 > 1 C: "CORE = ?" · H: 7 s
 
@@ -76,7 +76,7 @@ N016 · The parameter file. A new address goes into the master file.
 
 > 1 C: "PARAMETER file: rules · MASTER file: customers"
 
-N017 · A password proves who I am. What is that called, and what is the other word, for what I may do?
+N017 · A password proves who I am. What is that called, and what is the word for what I am allowed to do?
 
 > 1 C: "Who I am? what I may do?" · H: 7 s
 
@@ -86,7 +86,7 @@ N018 · Authentication, and authorisation.
 
 ## The cables
 
-N019 · How does her entry get to the centre? Inside the branch, and then outside. Two short names?
+N019 · Her entry is checked. Now it must travel to the data centre, first inside the branch, and then across the country. What are the two networks called?
 
 > 1 C: "Inside the house · across the country → networks?" · H: 6 s
 
@@ -94,7 +94,7 @@ N020 · LAN, and WAN.
 
 > 1 C: "LAN · WAN"
 
-N021 · Three boxes. One throws everything to all. One gives it to the right one. One finds the way to other networks. What are they called?
+N021 · On that way it passes three network devices. One sends everything to every computer. One sends it only to the right computer. One finds the way to other networks. What are they called?
 
 > 1 C: "To all · to one · to other networks → names?" · H: 8 s
 
@@ -144,7 +144,7 @@ N032 · No. SWIFT carries only messages.
 
 ## The small room at the door
 
-N033 · At the door a machine has our name on it, but it belongs to a company. Brown, or white?
+N033 · Those cables also end at our front door, in the ATM. It has our name on it, but the machine belongs to a company. Is it a brown label ATM, or a white label ATM?
 
 > 1 C: "Our logo, company's machine → ?" · H: 4 s
 
@@ -168,7 +168,7 @@ N038 · Ten thousand rupees.
 
 > 1 C: "Rs 10,000 per ATM"
 
-N039 · One machine only takes notes, two hundred at a time. The other one also gives them out again. Names?
+N039 · One machine only accepts cash, two hundred notes at a time, while the other also dispenses notes. What are the two machines called?
 
 > 1 C: "Only takes · takes and gives → names?" · H: 6 s
 
@@ -186,7 +186,7 @@ N042 · Two thousand rupees. And not with a credit card.
 
 ## The cards
 
-N043 · Among debit, credit, prepaid, and charge cards, which one must be paid in full on the bill date?
+N043 · Now look at what the customers put into these machines. Among debit, credit, prepaid, and charge cards, which one must be paid in full on the bill date?
 
 > 1 C: "Pay in full on the due date → ?" · H: 4 s
 
@@ -214,7 +214,7 @@ N049 · A small wallet, opened with basic details. What is the monthly limit, an
 
 > 1 C: "Small PPI: per month? balance?" · H: 6 s
 
-N050 · Ten thousand, both times. With full papers two lakh.
+N050 · Ten thousand, both times. With full K-Y-C, two lakh.
 
 > 1 C: "SMALL PPI 10,000 / 10,000 · FULL-KYC 2 LAKH"
 
@@ -236,7 +236,7 @@ N054 · Within T plus five. After that one hundred rupees a day.
 
 ## Buses, taxis, and one breath
 
-N055 · A bus every half hour. A taxi from two lakh. And one that arrives immediately, day and night. What are the three called?
+N055 · A card pays the shop. But how does money go from one bank account to another? By a bus every half hour, by a taxi from two lakh, or in one breath, day and night, up to five lakh. What are the three called?
 
 > 1 C: "Every half hour · from 2 lakh, alone · in one breath → names?" · H: 8 s
 
@@ -276,7 +276,7 @@ N064 · NACH credit.
 
 > 1 C: "NACH"
 
-N065 · And CHAPS. In which country?
+N065 · And one foreign payment system that shows up in the exam: CHAPS belongs to which country?
 
 > 1 C: "CHAPS: country?" · H: 4 s
 
@@ -286,7 +286,7 @@ N066 · In the United Kingdom.
 
 ## New things
 
-N067 · Now the new things, one after the other. The digital rupee. Whose liability is it, and does it earn interest?
+N067 · All these ways move the money in our accounts. Now a newer kind of money, and other new things. The digital rupee. Whose liability is it, and does it earn interest?
 
 > 1 C: "e₹: whose liability? interest?" · H: 6 s
 
@@ -310,7 +310,7 @@ N072 · A blockchain.
 
 > 1 C: "BLOCKCHAIN: immutable"
 
-N073 · And where do the old data go? Into a data warehouse, clean and sorted. The way in is called E-T-L. What does it stand for?
+N073 · And where does the old data go? Into a data warehouse, clean and sorted. The process that brings it in is called E-T-L. What does it stand for?
 
 > 1 C: "ETL = ?" · H: 5 s
 
@@ -328,7 +328,7 @@ N076 · The account aggregator, and her consent.
 
 ## Thieves
 
-N077 · An S-M-S wants your PIN. A voice wants your PIN. Two names?
+N077 · So much data, and so much money on the move. Of course the thieves come too. An S-M-S wants your PIN. A voice on the phone wants your PIN. What are the two called?
 
 > 1 C: "SMS · voice → names?" · H: 6 s
 
@@ -352,7 +352,7 @@ N082 · A distributed denial of service attack.
 
 > 1 C: "DDoS: hits AVAILABILITY"
 
-N083 · Three things to guard, C, I, A?
+N083 · The bank guards three things in its data, C, I, A. What do the letters stand for?
 
 > 1 C: "CIA = ?" · H: 7 s
 
@@ -360,7 +360,7 @@ N084 · Confidentiality, integrity, availability.
 
 > 1 C: "CONFIDENTIALITY · INTEGRITY · AVAILABILITY"
 
-N085 · Who checks the computers, and to whom does he report?
+N085 · Who audits the I-T systems of the bank, and to whom does he report?
 
 > 1 C: "IS auditor reports to?" · H: 5 s
 
@@ -376,7 +376,7 @@ N088 · The private one. The public one checks it.
 
 > 1 C: "PRIVATE signs · PUBLIC checks"
 
-N089 · The data centre burns. How long may we stand still, and how much may we lose. Two short names?
+N089 · Suppose the data centre burns. How long can our systems stay down, and how much data can we afford to lose? What are those two short terms?
 
 > 1 C: "How long down? how much lost?" · H: 7 s
 

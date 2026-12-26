@@ -14,11 +14,11 @@ N001 · He has really brought the drawer. Not the bills, the whole wooden drawer
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Forty bills. The hotel pays each of them after ninety days. You had time to think: how does he turn them into flour today?
+N002 · Forty bills. The hotel pays each of them after ninety days. At the end of our last class you were asked, how can this baker turn them into money for flour today?
 
 > 1 C: "Homework: 40 bills, due in 90 days → money today?"
 
-N003 · He sells them. There are people who buy bills, and it is a trade of its own. So today we look at ways to raise money that are not a normal bank loan.
+N003 · He sells them. There are people who buy bills, and it is a trade of its own. So today we look at four ways to raise money that are not a normal bank loan. He sells bills. An exporter gets help before and after the ship leaves. A big company borrows from the market. And at the end come two loans that are quite new, one very large and one very small.
 
 > 1 C: "Sell the receivables"
 
@@ -28,7 +28,7 @@ N004 · Such a buyer is called a factor. He takes the forty bills, and he gives 
 
 > 1 C: "FACTORING: a FACTOR buys trade receivables · about 80 % paid at once"
 
-N005 · Then he waits instead of Rudresh. After ninety days he collects from the hotel. And the other twenty he pays out then, less his fee.
+N005 · Then he waits instead of Rudresh. After ninety days he collects from the hotel. And then he pays Rudresh the other twenty, minus his fee.
 
 > 1 C: "Factor collects from the buyer · pays the balance less his charge"
 
@@ -36,7 +36,7 @@ N006 · He writes the reminders too, and he keeps the list of who owes what. The
 
 > 1 C: "Also: collection · sales ledger"
 
-N007 · It is for short bills, up to three months or half a year.
+N007 · It is meant for short-term bills, up to three or six months.
 
 > 1 C: "Short-term: up to 90–180 days"
 
@@ -60,7 +60,7 @@ N012 · Four lakh, and he keeps it.
 
 > 1 C: "Rs 4 lakh · no"
 
-N013 · Is it a loan that counts in our books? Yes, it is fund based, because money goes out. There is no fixed limit from RBI for the eighty per cent. It is simply the practice of the trade.
+N013 · Is factoring fund based, or non-fund based? It is fund based, because real money goes out. A guarantee is non-fund based, because there the bank only gives its word. And the eighty per cent? RBI has fixed no limit for it. It is simply the practice of the trade.
 
 > 1 C: "Factoring = FUND BASED · 80–85 % is practice, not an RBI cap"
 
@@ -100,7 +100,7 @@ N021 · For this there is forfaiting. It comes from a French word for giving som
 
 > 1 C: "FORFAITING: exporter gives up the claim · ALWAYS WITHOUT RECOURSE"
 
-N022 · It is only for exports, for big goods, and for a long time, from half a year to five years or more.
+N022 · It is only for exports of big machines and other capital goods, and for a long time, from six months to five years or more.
 
 > 1 C: "Export of capital goods · medium / long term: 180 days to 5 years +"
 
@@ -108,7 +108,7 @@ N023 · And he gets the whole sum at once, only the interest is taken off. Not e
 
 > 1 C: "100 % of the value less discount"
 
-N024 · So how do you tell the two apart? Factoring is for a short time, about eighty per cent, with or without recourse. Forfaiting is for a long time, the full sum less the interest, and always without recourse.
+N024 · So how do you tell the two apart? Factoring is for a short time, about eighty per cent, with or without recourse. Forfaiting is for a long time, the full amount minus the interest, and always without recourse.
 
 > 1 C: "FACTORING: short · about 80 % · with or without recourse // FORFAITING: long · 100 % less discount · always without"
 
@@ -130,7 +130,7 @@ N028 · For this time there is pre-shipment credit. The old name is packing cred
 
 > 1 C: "PRE-SHIPMENT CREDIT (PACKING CREDIT): buy, process, manufacture, pack"
 
-N029 · And when the ship has left and the money is not yet here, there is post-shipment credit.
+N029 · And when the ship has left, the shop in Hamburg still takes two months to pay. The bank lends her the money for these two months too. That is post-shipment credit.
 
 > 1 C: "POST-SHIPMENT CREDIT: from shipment until the money arrives"
 
@@ -148,11 +148,11 @@ N032 · C. Setting the interest rate is the bank's job.
 
 ## When a company borrows from the market
 
-N033 · Rudresh sells his bills, and Meher comes to us. But some companies are so well known that they need neither a factor nor a bank. They borrow straight from the market. They sell a commercial paper. It says, in ninety days we pay you back. No house stands behind it as security, only the name.
+N033 · So Rudresh sells his bills, and Meher comes to the bank. Now the third way. Some companies are so well known that they need neither a factor nor a bank. They borrow straight from the market. They sell a commercial paper. It says, in ninety days we pay you back. No house stands behind it as security, only the name.
 
 > 1 C: "COMMERCIAL PAPER (CP): short-term, UNSECURED promissory paper of a strong company"
 
-N034 · One commercial paper is worth at least five lakh rupees, and then ten, fifteen and so on.
+N034 · One commercial paper has a minimum value of five lakh rupees, and it is sold in multiples of five lakh, so ten, fifteen and so on.
 
 > 1 C: "Minimum Rs 5 LAKH and multiples"
 
@@ -160,11 +160,11 @@ N035 · It runs for at least seven days and at most one year.
 
 > 1 C: "Tenor: 7 DAYS to 1 YEAR"
 
-N036 · Not everybody may do it. The company needs a credit rating from a rating agency, at least A three. And all its loans at the banks must be healthy.
+N036 · Not every company may do it. It needs a credit rating from a rating agency. The best is A one, and it must have at least A three. And all its bank loans must be regular, with no default.
 
 > 1 C: "Rating at least A3 · all bank facilities STANDARD"
 
-N037 · In old books it also needed a net worth of four crore. The rule of twenty twenty-four has dropped that.
+N037 · Old books also ask for a net worth of four crore. The rules of twenty twenty-four have dropped that.
 
 > 1 C: "Old: net worth Rs 4 crore · 2024 Directions (from 1 Apr 2024): removed"
 
@@ -178,33 +178,33 @@ N039 · Two. Too small, and too long.
 
 ## When the rating is too low, and two newer loans
 
-N040 · So a company needs a good rating to borrow from the market. And what if the rating is not good enough? Then the bank can still help. A housing company wants to sell bonds, and its rating is a little too low.
+N040 · So the market looks at one thing, the credit rating. And what if the rating is not good enough? Then the company comes back to a bank after all, and the bank can help. A housing company wants to sell bonds, and its rating is a little too low.
 
 > 1 C: "Bond rating too low"
 
-N041 · We can stand behind a part of the bond, and then its credit rating goes up. This is partial credit enhancement.
+N041 · The bank promises to pay a part of the bond, if the company cannot. With this promise the credit rating goes up. This is partial credit enhancement.
 
 > 1 C: "PARTIAL CREDIT ENHANCEMENT (PCE): bank backs a PART of a bond issue → better rating"
 
-N042 · Who can get this help? The bonds of housing companies, and of larger finance companies that take no deposits. Only their bonds, not their deposits or loans.
+N042 · Who can get this help? Housing finance companies, and larger finance companies that take no deposits from the public. And only for their bonds, not for their other loans.
 
 > 1 C: "PCE: BONDS of HFCs and non-deposit-taking NBFCs (Rs 1,000 crore +) · NOT for deposits, inter-corporate deposits, trust loans"
 
-N043 · We end with two kinds of loans that are new in our rules. The first is for a big company. It does not want to buy a machine, it wants to buy another company, and control it. That is called acquisition finance. For a long time banks were not allowed to lend for that. Now they may, if the buyer is an Indian company that is not a finance company.
+N043 · That leaves the two new loans, and both have come to Rudresh's town. The hotel that owes him for the forty bills has a big plan. It does not want to buy a machine, it wants to buy another hotel company, and control it. A loan for that is called acquisition finance. Until lately, banks could not lend for it. Now they may, if the buyer is an Indian company that is not a finance company.
 
 > 1 C: "ACQUISITION FINANCE: now allowed for Indian NON-FINANCIAL companies to gain or raise control"
 
-N044 · The second new kind is for you and me, and it is as small as the first is big. It is the digital loan, taken in two minutes through an app. And two hours later you are sorry.
+N044 · That was the large one. The small one is on Rudresh's own phone. Last night, before he thought of his drawer, he took a digital loan through an app, in two minutes. This morning he regrets it.
 
 > 1 C: "DIGITAL LOAN"
 
-N045 · Then there is a time in which you can give it back. You pay back the principal, and the interest for the days you held it, with no penalty. It is called the cooling-off period.
+N045 · He is lucky. The lender must give him at least one day to change his mind. He pays back the principal, and the interest for the days he held it, with no penalty. It is called the cooling-off period.
 
 > 1 C: "COOLING-OFF PERIOD: return principal + proportionate APR, NO penalty"
 
 ## Kolhapur, Panchaganga Commercial Bank
 
-N046 · Now four customers for you. We are in Kolhapur, and it smells of leather and chilli. Ketaki works for Panchaganga Commercial Bank.
+N046 · Now some practice. In Kolhapur, where it smells of leather and chilli, four customers of Panchaganga Commercial Bank need money, and Ketaki must find the right way for each.
 
 > 1 C: "Case: Panchaganga Commercial Bank, Kolhapur · Ketaki"
 
@@ -242,7 +242,7 @@ N054 · Pay the sum back, with the interest for one day. No penalty.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper, on top of the drawer. One. Which one is always without recourse? A: factoring. B: forfaiting.
+N055 · Five from the paper. One. Which one is always without recourse? A: factoring. B: forfaiting.
 
 > 1 C: "1. Always without recourse: A factoring · B forfaiting" · H: 5 s
 

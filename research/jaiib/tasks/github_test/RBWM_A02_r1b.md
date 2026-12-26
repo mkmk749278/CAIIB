@@ -38,7 +38,7 @@ A02 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Tuesday morning in Davanagere, and there is a sheet of paper on Poornima's table that is as big as a bedsheet. Welcome in. Please hold down one corner, the fan is on.
 
-She asked you a question for the road home. Should the branch run its retail business like a separate shop, like one department, or mixed with the factory loans?
+At the end of our last class Poornima asked you a question. Should the branch run its retail business like a separate shop, like one department, or mixed with the factory loans?
 
 Chethan, our new sales officer, has decided. One department, he says, neat and simple. Then the telephone rings.
 
@@ -126,6 +126,10 @@ S-B-U. Departmental. Integrated.
 
 And if they ask, which of the three may a bank use for its retail business? Any one of them. It depends on its size, its history and its aims.
 
+Some exam papers use three other words. The first is segmented, the bank sorts its customers and branches into groups. That is typical of public sector banks.
+
+Unified, one plan for all, as in many old private banks. And hybrid, a mixture. The new private banks sort by groups, and by the risk and the value of each customer.
+
 A retired banker says, an integrated bank is small, so it is a worse bank. Is that the point of the model? (pause 5 seconds)
 
 No. It is simply the cheaper way for a small bank to serve the whole customer.
@@ -140,9 +144,7 @@ Think of four steps of a staircase. At the bottom, nothing is shared. At the top
 
 At the bottom, each product has its own computer system. Deposits here, home loans there, cards somewhere else. And none of them knows the customer of the other.
 
-The systems lie side by side, like houses along a road. So we call it horizontally organised.
-
-Modular means, built from separate blocks.
+The systems lie side by side, like houses along a road. So we call it horizontally organised, or modular, built from separate blocks.
 
 At the top of the staircase there is one single store of customer data, and every product takes from it. Rahmath would type Kavya's name, and see everything, the deposit, the card, the locker.
 
@@ -192,7 +194,7 @@ Each hand should add some value, and none should waste time. A bank that arrange
 
 Such a bank sends the checking to one central office, and the branch has time for the customer. For that, it needs common data. So it is on the upper steps of our staircase.
 
-Our branch sells the loan, and a central office checks it. Which of the two talks to Kavya about what she needs? (pause 4 seconds)
+A central office checks the loan papers, and the branch has its own part of the work. Which of the two talks to Kavya about what she needs? (pause 4 seconds)
 
 The branch.
 

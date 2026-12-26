@@ -1,6 +1,6 @@
 # A02b · "One mill, twenty weavers" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Retail beside corporate and investment banking; how a retail loan is made in a hub; services without lending; when a borrower pays late; steps 3 to 5 of the plan of A02
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A3.1, A3.2 (applying retail banking concepts; retail and corporate banking compared).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Patil (textile mill owner), Shankrappa (weaver). Case: Dandavathi Commercial Bank, Soraba: Rukmini, Mr Quadri.
@@ -18,7 +18,7 @@ N002 · We are on the way to Mr Patil, the owner of a textile mill in Davanagere
 
 > 1 C: "Rs 15 crore for looms · scooters for the weavers"
 
-N003 · You had one crore in your hand when we parted. To the mill, or to twenty weavers, five lakh each?
+N003 · At the end of our last class you had one crore rupees to lend. All of it to Mr Patil's mill, or to twenty weavers, five lakh each?
 
 > 1 C: "Homework: one mill, or twenty weavers?"
 
@@ -140,7 +140,7 @@ N031 · Then comes corporate banking, with its few large loans. And at the end i
 
 > 1 C: "INVESTMENT > CORPORATE > RETAIL"
 
-N032 · But did we not say that retail has the wider spread? Yes, on a single loan. The order is about the whole business, its danger and its chances.
+N032 · But did we not say that retail has the wider spread? Yes, on a single loan. This ranking is about the whole business line, its overall risk and return.
 
 > 1 C: "Spread on one loan: retail wider · total risk and return: retail lowest"
 
@@ -182,7 +182,7 @@ N041 · So how a bank uses all these ideas depends on where it comes from. How m
 
 > 1 C: "Depends on: LEGACY systems · branch NETWORK · target CUSTOMERS · GEOGRAPHY"
 
-N042 · In a village the branch is far, so an agent with a small machine comes to the house. He is a business correspondent. And a person who only brings us loan customers is a direct selling agent.
+N042 · In a village the branch is far, so an agent with a small machine comes to the house. He is a business correspondent, a B-C. And a person who only brings us loan customers is a direct selling agent, a D-S-A.
 
 > 1 C: "BC = business correspondent · DSA = direct selling agent"
 
@@ -190,7 +190,7 @@ N043 · Chethan has a dark thought. All this digital work, he says, is only ther
 
 > 1 C: "Digital transformation: main aim = fewer staff?" · H: 6 s
 
-N044 · No. The main aim is that the customer has it easier and faster. In the paper, the answer with fewer workers is the wrong one.
+N044 · No. The main aim is to make banking easier and faster for the customer. If an exam option says that the aim is fewer workers, it is wrong.
 
 > 1 C: "Aim: customer EXPERIENCE, speed, convenience, efficiency"
 
@@ -234,7 +234,7 @@ N053 · On Rahmath's screen, one name is yellow. A weaver from the other shift h
 
 > 1 C: "A missed instalment"
 
-N054 · Late payment has a fine name, delinquency. RBI wants us to see it early, long before the loan is lost.
+N054 · In banking, late payment has a formal name: delinquency. RBI wants us to see it early, long before the loan is lost.
 
 > 1 C: "DELINQUENCY = payment is late"
 
@@ -270,7 +270,7 @@ N062 · Mr Patil has another kind of account, a cash credit. He takes money out 
 
 > 1 C: "REVOLVING: cash credit, overdraft"
 
-N063 · There, a few days over the limit are normal. So for cash credit and overdraft there is no S-M-A zero. It starts with S-M-A one.
+N063 · There, a few days over the limit are normal. So for cash credit and overdraft there is no S-M-A zero. It starts with S-M-A one, when the account has been over the limit for more than thirty days.
 
 > 1 C: "CASH CREDIT / OVERDRAFT: no SMA-0, only SMA-1 and SMA-2"
 
@@ -330,7 +330,7 @@ N076 · No. It gives a promise and takes a fee.
 
 ## Five questions, the way they come in the paper
 
-N077 · Five from the paper. One. What is the first thing to explain when you compare retail and corporate banking?
+N077 · Five from the paper. One. What is the main difference to start with when you compare retail and corporate banking?
 
 > 1 C: "1. Main difference: retail and corporate?" · H: 6 s
 

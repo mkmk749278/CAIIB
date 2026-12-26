@@ -126,6 +126,10 @@ S-B-U. Departmental. Integrated.
 
 And if they ask, which of the three may a bank use for its retail business? Any one of them. It depends on its size, its history and its aims.
 
+One set of papers uses three other words. Segmented, the bank sorts its customers and branches into groups. That is typical of public sector banks.
+
+Unified, one plan for all, as in many old private banks. And hybrid, a mixture. The new private banks sort by groups, and by the risk and the value of each customer.
+
 A retired banker says, an integrated bank is small, so it is a worse bank. Is that the point of the model? (pause 5 seconds)
 
 No. It is simply the cheaper way for a small bank to serve the whole customer.

@@ -82,7 +82,7 @@ That sounds upside down to Chethan. My deposit is my asset, he says. Yes, yours.
 
 So when the teacher puts money in, she has given the bank a debt. She is the creditor, the one who must be paid. And the bank is the debtor, the one who must pay.
 
-With a loan, it turns around.
+With a loan, it turns around. Now the bank is the creditor, and the customer is the debtor.
 
 The third shelf holds things that other companies make. An insurance policy, a mutual fund. We only sell them, and we get a fee for it. They are called third-party products.
 
@@ -102,7 +102,7 @@ Exactly, says Poornima. And that is the oldest job of a bank. We stand in the mi
 
 A person in the middle is an intermediary. So this job is called financial intermediation.
 
-In the options, three neighbours stand next to it. The first is asset transformation.
+In exam options, three similar terms often stand next to it. The first is asset transformation.
 
 The teacher gave her money for one year. The nurse keeps it for five years. Small and short went in, big and long came out. The bank has changed the size, the time and the risk. That change is asset transformation.
 
@@ -134,7 +134,7 @@ Try it. A lawyer earns thirty lakh a year, and her brother earns ninety lakh. On
 
 She is mass affluent. He has crossed fifty lakh, so he is super affluent.
 
-Now the three upper steps. They are for people with high net worth. Net worth is what you own minus what you owe.
+Now the three upper steps of the same ladder. Their names speak of high net worth. Normally net worth is what you own minus what you owe. But the textbook measures these steps, too, by the income of a year.
 
 From four crore to forty crore a year, you are H-N-W, high net worth. The book writes it in lakhs, four hundred to four thousand.
 
@@ -156,7 +156,7 @@ And the room with the sofa? Banks also sort their branches. They speak of resour
 
 Two of them were asked. The general centre is this hall, for everybody's daily work. The priority centre is the lounge, or a special branch, for privileged and high net worth customers.
 
-A bank sells one and the same savings account, off the shelf, to three lakh villagers. Is that class retail or mass retail banking? (pause 5 seconds)
+A bank sells the same ready-made savings account to three lakh villagers. Is that class retail or mass retail banking? (pause 5 seconds)
 
 Mass retail. A standardised product for everybody is never a feature of class banking.
 
@@ -230,7 +230,7 @@ She wants to open a quiet lounge for them. What is such a place called? (pause 6
 
 A priority centre. A general centre is for everybody.
 
-Mr Fernandes from head office gives each trader an own officer and a plan made only for him. From which kind of retail banking to which kind is he moving? (pause 9 seconds)
+Mr Fernandes from head office gives each trader his own relationship officer and a plan made only for him. From which kind of retail banking to which kind is he moving? (pause 9 seconds)
 
 From mass retail to class retail banking, which is private banking.
 

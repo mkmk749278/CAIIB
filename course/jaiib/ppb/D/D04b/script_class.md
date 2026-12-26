@@ -14,7 +14,7 @@ N001 · Our manager Gowri has not signed anything for an hour. On the desk lies 
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
 
-N002 · It is her brother. You had to think what to do if your own family wants a loan.
+N002 · It is her brother. At the end of our last class you were asked what to do if your own family wants a loan.
 
 > 1 C: "Homework: my own relative applies for a loan → what do I do?"
 
@@ -70,7 +70,7 @@ N014 · The one who watches over the risks may not also be the head of sales. Th
 
 ## The nephew with the computers
 
-N015 · In the next case from the paper it is about a purchase. A director wants the bank to buy computers from a certain firm. There are better ones, and cheaper ones.
+N015 · A loan is not the only place where this happens. The next case from the paper is about a purchase. A director wants the bank to buy computers from a certain firm. There are better ones, and cheaper ones.
 
 > 1 C: "Director pushes one supplier"
 
@@ -82,7 +82,7 @@ N017 · The bank compares all offers by the same points, price, quality, service
 
 > 1 C: "Choose by MERIT: cost, quality, clear criteria"
 
-N018 · And the director says whose nephew it is, and leaves the room when they decide.
+N018 · And the director declares that the firm belongs to his nephew, and leaves the room when they decide.
 
 > 1 C: "Director DISCLOSES and leaves the decision"
 
@@ -96,7 +96,7 @@ N020 · Yes. If it was compared fairly, and the uncle did not vote.
 
 ## Family of a company
 
-N021 · For companies there is a law about it. They too have relatives, so to speak.
+N021 · A manager has a brother, a director has a nephew. And a company? It too has relatives, so to speak, and for them there is a law.
 
 > 1 C: "RELATED PARTIES"
 
@@ -104,15 +104,15 @@ N022 · The parent company, its subsidiaries, and the sister companies. The dire
 
 > 1 C: "Holding, subsidiary, associate, joint venture · directors, KEY MANAGERIAL PERSONNEL, their relatives"
 
-N023 · If a firm sells something to one of them, the Board must agree to it.
+N023 · If a company sells something to one of them, its Board must agree to it.
 
 > 1 C: "Companies Act 2013, s. 188: BOARD approval"
 
-N024 · Not if it is quite an everyday business, and at the same price as for a stranger. Both must be true.
+N024 · There is one exception. The Board need not vote if the deal is in the ordinary course of business, and at the same price as for a stranger. Both must be true.
 
 > 1 C: "Exception: ORDINARY business AND ARM'S LENGTH price"
 
-N025 · That is called arm's length. You keep the other one as far away as a stranger.
+N025 · That second condition is called arm's length. You keep the other one as far away as a stranger.
 
 > 1 C: "ARM'S LENGTH = as with a stranger"
 
@@ -120,7 +120,7 @@ N026 · And everybody must be able to read it in the accounts. The accounting st
 
 > 1 C: "AS 18 = RELATED PARTY DISCLOSURES"
 
-N027 · For large companies following Ind A-S, it is Ind A-S twenty-four.
+N027 · Large companies follow the newer Indian Accounting Standards, called Ind A-S. For them it is Ind A-S twenty-four.
 
 > 1 C: "Ind AS 24"
 
@@ -142,7 +142,7 @@ N031 · Number eighteen.
 
 ## Fair among ourselves
 
-N032 · A bank must be fair to its own people too. After lunch there is a quarrel in the staff room. Two new guards do the same work. The man gets eighteen thousand, the woman sixteen.
+N032 · So far we were fair to customers and to outsiders. A bank must be fair to its own people too. After lunch there is a quarrel in the staff room. Two new guards do the same work. The man gets eighteen thousand, the woman sixteen.
 
 > 1 C: "Same work, different pay"
 
@@ -176,11 +176,11 @@ N039 · Direct.
 
 ## When somebody goes too far
 
-N040 · And one thing we do not talk about with a smile. A senior man makes remarks about the clothes of a trainee, again and again.
+N040 · And now the most serious kind of unfairness at work, sexual harassment. A senior man makes remarks about the clothes of a trainee, again and again.
 
 > 1 C: "Unwelcome remarks"
 
-N041 · He says, but I did not touch her. It does not need a touch. Words are enough, if they are not welcome.
+N041 · He says, but I did not touch her. That does not matter. Words are enough, if they are not welcome.
 
 > 1 C: "SEXUAL HARASSMENT: also remarks, pictures, requests · POSH Act, 2013"
 
@@ -188,7 +188,7 @@ N042 · Each office with ten people or more must have an Internal Committee. A s
 
 > 1 C: "INTERNAL COMMITTEE: from 10 employees · chaired by a senior WOMAN · at least HALF women"
 
-N043 · She can go there within three months.
+N043 · She can complain there within three months.
 
 > 1 C: "Complaint within 3 MONTHS"
 
@@ -196,7 +196,7 @@ N044 · And the committee must finish its inquiry within ninety days.
 
 > 1 C: "Inquiry finished within 90 DAYS"
 
-N045 · And ten days later its report is on the desk of the employer.
+N045 · Within ten days after finishing the inquiry, its report must be on the employer's desk.
 
 > 1 C: "Report within 10 days after that"
 
@@ -208,7 +208,7 @@ N047 · Until the second of August.
 
 > 1 C: "3 months"
 
-N048 · A bank wants to make its oldest director the head of that committee, a man. Can he be?
+N048 · A bank wants to make its oldest director, a man, the head of that committee. Can he head it?
 
 > 1 C: "Chairman of the committee: a man?" · H: 4 s
 
@@ -218,7 +218,7 @@ N049 · No. It must be a woman.
 
 ## A face for the bank
 
-N050 · And what does the customer see of all this? At the door stands Halamma, and an old man asks her the way to the pension desk. She puts down her bucket, and she goes with him.
+N050 · All that happens behind the counter. What does the customer see of it? Halamma, who cleans our branch, is mopping at the door, and an old man asks her the way to the pension desk. She puts down her bucket, and she goes with him.
 
 > 1 C: "Halamma helps an old man"
 
@@ -226,7 +226,7 @@ N051 · At this moment she is the bank. Everybody who wears our bank's logo is o
 
 > 1 C: "Every employee = AMBASSADOR of the bank's ethics"
 
-N052 · So you do not make promises that you cannot keep. That loan will surely come, says the clerk, and he does not know it at all.
+N052 · So you do not make promises that you cannot keep, like a clerk saying a loan will surely be approved when he has no idea.
 
 > 1 C: "No promises without authority"
 

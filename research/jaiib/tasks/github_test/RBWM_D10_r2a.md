@@ -1,0 +1,205 @@
+# Blind listening: JAIIB lesson "Depository, factoring and other agency work"
+
+Work only with the text in this file. Do not open the script, its proof, the plan or any other file of this lesson, and forget them if you have seen them: a real student only hears the voice.
+
+The students watch a video, so a picture is on the screen while the voice speaks; still, a line that makes no sense without the picture is a fault.
+
+**Part 1: the student.** Do what the student asks below, bluntly. Scoring anchors: 9 = I would share this class with a friend; 8 = clear, small bumps; 7 = I followed with effort; any place where I would stop or rewind caps the score at 7. Quote the exact line for every fault.
+**Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
+**Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
+
+Save your answer as `research/jaiib/tasks/github_test/answers/RBWM_D10_r2a.md` on the branch `gemini/listen-1`.
+
+---
+
+I am preparing for the JAIIB exam (paper: Retail Banking and Wealth Management), and I sit it in May 2027. This is my first attempt. I joined a bank a few months ago. I studied science, not commerce, and I have never read a book on banking. I want to pass in one attempt.
+
+I am thinking of buying a video course. Below is the full narration of one of its lessons (D10). Please read it AS ME: a fresh candidate hearing this for the first time, in the evening after office, on a phone. You only hear the voice; you cannot rewind easily. Do not act as a teacher or an expert reviewer. React as the student.
+
+Tell me honestly:
+
+1. After listening once, what do I actually remember? Write it in your own words, as a student would, without looking back. Then say what is fuzzy.
+
+2. Does it feel like one connected class, or like separate points stuck together? Point to every place where the lesson jumps to a new topic and I would think "wait, why are we talking about this now?" Quote the line where the jump happens.
+
+3. Where would I get lost or confused? Quote the line and say what confused me (a word not explained, too fast, too many numbers, no reason given, a number that does not match, a count that does not match, etc.).
+
+4. Where does it feel clumsy, robotic, choppy or repetitive when heard aloud? Quote the lines.
+
+5. The lesson asks me questions and pauses for me to answer. Do these help me, or do they break the flow? Which ones are worth keeping, and which should go?
+
+6. For each place you found in 2 to 4, suggest how the teacher could say it better: one or two sentences, in simple Indian English, which connect it to what came before.
+
+7. Scores out of 10: clarity, flow between topics, how well it prepares me for exam questions, how likely I am to keep watching. Would I pay for a course of lessons like this? Why or why not?
+
+Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
+
+D10 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
+
+Lokesh's framed share hangs in the hall of Bhadra Bank today, on loan. Purushottam walks up to it with his nose almost on the glass. So that is what they look like, he says. I have eight hundred, and have never seen a single one. Good morning. Then let us look for them.
+
+Where are shares kept, if they are not on paper? This was the last question of the class before.
+
+They are kept as electronic entries, in a depository.
+
+A bank keeps your money. A depository keeps your shares, in electronic form.
+
+India has two depositories, NSDL and CDSL. SEBI regulates both.
+
+They work under the Depositories Act of nineteen ninety-six.
+
+But you cannot go to a depository yourself. You go to its agent, the depository participant, D-P for short.
+
+A bank or a broker can be a depository participant.
+
+So Bhadra Bank does not keep the shares. It is only the agent at the front door.
+
+CDSL. Is it a depository, or a depository participant? (pause 5 seconds)
+
+A depository.
+
+And who is the owner of your shares? In the register of the company, the name of the depository is written. But you are the beneficial owner. You get the dividend, and you have the vote.
+
+Lokesh's share is on paper. Before he can sell it on the exchange, it must be made electronic. This is called dematerialisation.
+
+The way back is also possible. Electronic shares can be turned into paper again. That is rematerialisation.
+
+Electronic shares have no certificate numbers. Each one is as good as the other, and that is called fungible.
+
+Purushottam would like to have one of his electronic shares on paper, to put on his wall. What is this process called? (pause 6 seconds)
+
+Rematerialisation.
+
+Such a demat account has no minimum balance. It may even be empty.
+
+You can have more than one. But you need a PAN, and the bank must do the K-Y-C check.
+
+Can a minor have one? Yes, but only as the sole holder, not together with somebody else.
+
+The guardian operates the account until the child is eighteen.
+
+And you can also pledge your shares to get a loan.
+
+A father wants to open a joint demat account with his son of eleven. Can he? (pause 6 seconds)
+
+No. The account must be in the son's name alone, and the father operates it as guardian.
+
+Another service beside banking is portfolio management. You know already that a bank may offer it only through a group company.
+
+Three small rules are asked about it. The money must be taken for at least one year.
+
+It may not be lent out in the overnight call money market.
+
+And if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep cash reserve on it.
+
+Now Sudeep comes in with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money.
+
+He could use TReDS. But there is also an older way, factoring. He sells his unpaid bills to a factor.
+
+The factor pays him most of the money at once, and later collects the full amount from the buyer.
+
+There are three parties. Sudeep, who sells the bills, is the assignor.
+
+The buyer, who has to pay, is the debtor. And the third is the factor.
+
+But what if the buyer does not pay? In factoring with recourse, the factor takes the money back from Sudeep.
+
+In factoring without recourse, the factor bears the loss.
+
+And in limited recourse, the two share it as they have agreed.
+
+One option in the paper is, factoring with collateral security. There is no such type.
+
+For a bank, factoring counts as a loan. But a loan to whom?
+
+With recourse, it is a loan to the seller. Without recourse, it is a loan to the buyer.
+
+Each sale of bills is registered with CERSAI, the central registry, so that nobody sells the same bills twice.
+
+A factor has bought bills without recourse, and the buyer goes bankrupt. Who bears the loss? (pause 6 seconds)
+
+The factor.
+
+On TReDS, a small seller, a large buyer and the financiers meet. What is the biggest advantage for the small seller? (pause 7 seconds)
+
+Quick money, and without recourse.
+
+A bank can also invest in a factoring company, but only up to ten per cent of its own capital and reserves.
+
+Let us go quickly through a few more services beside banking.
+
+A bank can lease machines to companies. That is treated as a loan.
+
+It can sell government bonds to the public.
+
+It collects taxes and pays pensions for the government. RBI appoints it as an agency bank for that, and pays it a commission.
+
+The bank must send its claim for this commission to RBI within sixty days after the end of the quarter.
+
+If the claim is too high, it pays penal interest at two per cent above the Bank Rate.
+
+It can run a pension fund through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand. It must have made a profit for three years, and its net bad loans may be at most three per cent.
+
+And it can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
+
+The medium-term and long-term gold deposits ended in March twenty twenty-five. The short-term ones, up to three years, a bank may still offer.
+
+Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries.
+
+RBI and SEBI are not intermediaries. They are regulators.
+
+A bank, a mutual fund, SEBI. Which one is not a financial intermediary? (pause 6 seconds)
+
+SEBI.
+
+Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions about services beside banking.
+
+A teacher has an empty demat account, and she is afraid of a fine for low balance. Is there one? (pause 5 seconds)
+
+No. A demat account has no minimum balance.
+
+A weaver sold his bills to a factor, with recourse. The shop that bought his cloth has not paid. Who bears the loss? (pause 7 seconds)
+
+The weaver. He must pay the money back to the factor.
+
+An uncle has old share certificates on paper, and he wants to sell them on the exchange. What must he do first? (pause 6 seconds)
+
+Dematerialise them.
+
+And Mr Lewis, the manager, says, our bank is a depository. Is that right? (pause 5 seconds)
+
+No. It is a depository participant.
+
+Five from the paper. One. What are the names of the two depositories? (pause 6 seconds)
+
+NSDL and CDSL.
+
+Two. Electronic shares are turned into paper. What is this called? (pause 5 seconds)
+
+Rematerialisation.
+
+Three. Can a minor have a demat account? (pause 5 seconds)
+
+Yes, as the sole holder, and the guardian operates it.
+
+Four. In factoring without recourse, who bears the loss if the buyer does not pay? (pause 5 seconds)
+
+The factor.
+
+Five. Who works as the agent of a depository? (pause 5 seconds)
+
+The depository participant.
+
+The frame hangs straight again, so let us check three things from memory. One. Who gets the dividend on electronic shares, the depository or you? (pause 5 seconds)
+
+You do. Two. What are the three kinds of factoring? (pause 8 seconds)
+
+With recourse, without recourse, and with limited recourse. And the last one. Where is the sale of bills registered? (pause 5 seconds)
+
+With CERSAI.
+
+Purushottam has found his shares on his phone. Eight hundred, it says there. He holds the phone up beside the frame, and is a little disappointed.
+
+Now he wants to buy the smaller flat after all. For a part of the price he needs a loan. What does the bank look at first?
+
+Lokesh would not sell it, by the way. Not for eight hundred.

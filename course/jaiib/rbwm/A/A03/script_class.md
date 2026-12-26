@@ -1,6 +1,6 @@
 # A03 · "Gold Bank" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · What a bank is by law, its main risks, RBI and the kinds of banks, and the history from 1770 to the reforms; steps 1 to 3 of the plan of A03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.1, A4.2 (banking and banks in India).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Kothari (gold dealer), Savitramma (84, old customer with a tin box). Case: Gurupura Commercial Bank, Bajpe: Lavina, Mr Shenoy.
@@ -18,7 +18,7 @@ N002 · The next word is Bank. Mr Kothari sells gold there, and for years his cu
 
 > 1 C: "Mr Kothari's new board: GOLD BANK"
 
-N003 · You had this question with you. May he do that? Chethan, our young sales officer, thinks, why not, it is his own wall.
+N003 · We closed our last class with this question. May he do that? Chethan, our young sales officer, thinks, why not, it is his own wall.
 
 > 1 C: "Homework: may he call his shop a bank?"
 
@@ -94,7 +94,7 @@ N020 · The second comes from the market. We hold bonds and shares, and their pr
 
 > 1 C: "MARKET RISK: prices move: interest rates · shares · foreign exchange · commodities"
 
-N021 · The third is in our own house. A clerk types one zero too many. The system stops. A cashier steals, or a stranger with a false cheque. This is operational risk.
+N021 · The third is in our own house. A clerk types one zero too many. The system stops. A cashier steals, or a stranger comes with a false cheque. This is operational risk.
 
 > 1 C: "OPERATIONAL RISK: failed PROCESSES, PEOPLE, SYSTEMS, or EXTERNAL events"
 
@@ -102,7 +102,7 @@ N022 · Fraud belongs here, from inside and from outside. This was asked four ti
 
 > 1 C: "Fraud and processing failures = OPERATIONAL risk (asked 4 times)"
 
-N023 · And if a court makes us pay a fine, that is legal risk, and it is counted here too.
+N023 · And if a court makes us pay a fine, that is legal risk, and it is counted under operational risk too.
 
 > 1 C: "Includes LEGAL risk"
 
@@ -122,7 +122,7 @@ N027 · Market risk. Credit risk. Operational risk.
 
 > 1 C: "Market · credit · operational"
 
-N028 · In the options you may also find volume risk. It is not one of the main risks. And business risk only means that we earn less than we hoped, because a rival is better or the times are bad.
+N028 · In exam options you may also find volume risk. It is not one of the main risks. And business risk only means that we earn less than we hoped, because a rival is better or the times are bad.
 
 > 1 C: ""Volume risk" ✗ · BUSINESS (strategic) risk: lower income than expected"
 
@@ -172,7 +172,7 @@ N039 · No. Under the co-operative societies law of its State.
 
 > 1 C: "State Co-operative Societies Act"
 
-N040 · There is one more name to place. The Industrial Finance Corporation of India, I-F-C-I, lent to industry from nineteen forty-eight. People think that RBI founded it. No, it was the central government.
+N040 · Before we go into history, one exam trap about who founded what. The Industrial Finance Corporation of India, I-F-C-I, lent to industry from nineteen forty-eight. People think that RBI founded it. No, it was the central government.
 
 > 1 C: "IFCI, 1948: set up by the GOVERNMENT OF INDIA, not by RBI (asked 3 times)"
 
@@ -202,7 +202,7 @@ N046 · And in July nineteen fifty-five the government took it over and gave it 
 
 > 1 C: "1 July 1955: Imperial Bank → STATE BANK OF INDIA"
 
-N047 · Which year brought the State Bank, then, and which one the Imperial Bank?
+N047 · In which year was the State Bank of India formed, and in which year the Imperial Bank?
 
 > 1 C: "State Bank of India · Imperial Bank → years?" · H: 8 s
 
@@ -298,7 +298,7 @@ N069 · Now some practice. We leave Savitramma to her tea, and go to a branch ne
 
 > 1 C: "Case: Gurupura Commercial Bank, Bajpe · Lavina"
 
-N070 · On Monday a travel agent opposite asks her for advice. He keeps deposits of his customers to buy tickets, and wants to call himself Travel Bank. Which section of which Act stops him?
+N070 · On Monday, a travel agent from across the street asks her for advice. He keeps deposits of his customers to buy tickets, and wants to call himself Travel Bank. Which section of which Act stops him?
 
 > 1 C: "Q1. "Travel Bank" → which section, which Act?" · H: 9 s
 
@@ -340,7 +340,7 @@ N079 · Nineteen sixty-nine. Thirteen others and his own make fourteen.
 
 ## Five questions, the way they come in the paper
 
-N080 · Five from the paper. One. Six banks were nationalised in one year. Which year?
+N080 · Five from the paper. One. In which year were six banks nationalised?
 
 > 1 C: "1. Six banks → year?" · H: 5 s
 
