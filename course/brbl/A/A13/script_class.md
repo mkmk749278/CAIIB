@@ -35,7 +35,7 @@ N006 · One old answer key says that call money is from one to fourteen days, an
 N007 · How much may a bank borrow there? The commercial banks set the limit in their own Board, since twenty twenty-three. The small finance banks may do this too now, but only since the thirtieth of November twenty twenty-six. All of it stays inside the RBI's ceiling for debts between banks.
 > 2 C: "Limit set by the bank's own BOARD (inside RBI's inter-bank liability limits): commercial banks since 2023 · SMALL FINANCE BANKS since 30 NOVEMBER 2026"
 
-N008 · Before that, a small finance bank had two fixed figures. On average it could borrow up to one hundred per cent of its own capital funds, and on any single day at most one hundred and twenty-five per cent. Today only the payments banks and the regional rural banks still have them.
+N008 · Before that, a small finance bank had two fixed figures. On average it could borrow up to one hundred per cent of its own capital funds, and on any single day at most one hundred and twenty-five per cent. Today only the payments banks and the regional rural banks still have such fixed limits.
 > 2 C: "100% of capital funds (fortnight average), 125% on any day: today only PAYMENTS BANKS and RRBs (old rule for SFBs)"
 
 N009 · Three loans between banks. One runs for five days, one for a night, and one for sixty days. What do you call each one?
@@ -65,7 +65,7 @@ N015 · So who may give out a C-D? The normal banks, the regional rural banks an
 N016 · Now the extra rules, only for commercial paper. It needs a net worth of one hundred crore. And a rating, at least A three. Not triple A. A three is enough.
 > 3 C: "CP: net worth ≥ ₹100 CRORE · minimum rating A3"
 
-N017 · It is issued through an agent, always a bank, the issuing and paying agent. The buyer's money must be there within four working days. And individuals together may not buy more than a quarter of it.
+N017 · It is issued through an agent, always a bank, the issuing and paying agent. The buyer has to pay within four working days. And individuals together may not buy more than a quarter of it.
 > 3 C: "Through an ISSUING AND PAYING AGENT (IPA) · settlement within T+4 · individuals and HUFs together ≤ 25%"
 
 N018 · Now take a guess, because I haven't told you this yet. Vikrant has bought a C-D from us, and wants a loan from us against it. Can he have it?
@@ -95,7 +95,7 @@ N025 · The first and the third.
 
 ## A bet on something else
 
-N026 · And then there is a paper which has no value of its own. It looks at something else, at the interest rate, or at the dollar or a share. And it is settled only on a later day. That is a derivative, says section forty-five U.
+N026 · With all these papers somebody borrows money, and the interest rate can change on him overnight. So people make a contract to protect themselves. It has no value of its own. It looks at something else, at the interest rate, or at the dollar or a share. And it is settled only on a later day. That is a derivative, says section forty-five U.
 > 4 C: "DERIVATIVE (s. 45U, RBI Act): settled at a FUTURE date · value derived from interest rate, FX rate, credit rating or index, price of securities"
 
 N027 · Between two private people, such a contract can be a wager, and a court does not help you with a wager. So the RBI Act says in section forty-five V, it is valid if at least one of the two is a bank or somebody else under the eye of the RBI.
@@ -191,7 +191,7 @@ N052 · Seethamma has gone, and she is content. But Mubina is not. An insurance 
 N053 · You compare the best capital, tier one, with everything that the bank has lent or promised, its total exposure, without any weighting for risk. This is the leverage ratio. The world rules of Basel ask for three per cent. In India, three and a half per cent is enough for a normal bank. For the biggest ones it is four.
 > 8 C: "LEVERAGE RATIO = TIER 1 capital ÷ total EXPOSURE · India: 3.5% · D-SIBs: 4% · (world minimum 3%)"
 
-N054 · In corporate finance, the word leverage means something else. You divide all assets by the owners' equity, which is the equity multiplier. Or the debt by the owners' equity. Look at what they give you in the question.
+N054 · Careful with this word if the question is about an ordinary company. There leverage means something else. You divide all assets by the owners' equity, which is the equity multiplier. Or the debt by the owners' equity. Look at what they give you in the question.
 > 8 C: "Company accounts: EQUITY MULTIPLIER = assets ÷ equity · DEBT-EQUITY = debt ÷ equity · DEBT-ASSETS = debt ÷ assets"
 
 N055 · A normal bank has tier one capital of seven hundred crore, and a total exposure of seventeen thousand five hundred. Is it enough?
@@ -203,41 +203,41 @@ N056 · Four per cent. That is enough.
 N057 · And if a bank does slip, the RBI takes it by the hand early. This is prompt corrective action. Already on the first step it must do two things. It has to cut the dividend. And its owners have to bring in new capital.
 > 8 C: "PROMPT CORRECTIVE ACTION, Risk Threshold 1: limit on DIVIDEND / remittance · promoters bring in CAPITAL"
 
-N058 · Before we come to the profit, one small trap from the list of what a bank owes. An overdue fixed deposit and an unpaid draft can be claimed at any time, so they're demand liabilities. The security deposits of the staff are time liabilities.
+N058 · A second sign of thin ice is a bank that falls short on its reserves, the C-R-R and the S-L-R. Both are counted on what the bank owes, its demand and time liabilities. An overdue fixed deposit and an unpaid draft can be claimed at any time, so they're demand liabilities. The security deposits of the staff are time liabilities.
 > 8 C: "NDTL: overdue FD, outstanding DD = DEMAND · staff security deposit = TIME · refinance from NABARD, SIDBI, NHB, EXIM: not in NDTL · securities pledged under repo: not SLR"
 
-N058a · And two things are left out when the bank counts its reserves. Money that a bank gets from NABARD as refinance is not in it. And a bond that it has given away in a repo does not count for its S-L-R.
+N058a · Two things don't count. Refinance from NABARD isn't added to these liabilities. And a bond that the bank has given away in a repo can't be shown for its S-L-R.
 > 8 C: "NOT in NDTL: refinance from NABARD, SIDBI, NHB, EXIM · NOT for SLR: securities given in a REPO"
 
 
 ## May the owners have something?
 
-N059 · At the end of the year Anasuya's fourteen friends, the shareholders, will ask, and what do we get? The bank has made a profit. How much of it may it give away? Here there is a completely new rule, since twenty twenty-six.
+N059 · And if everything is in order? Then at the end of the year the shareholders ask, and what do we get? The bank has made a profit. How much of it may it give away? Here there is a completely new rule, since twenty twenty-six.
 > 9 C: "DIVIDEND: RBI Directions 2026, from financial year 2026-27"
 
 N060 · First, the bank must have its capital in order, before the payment and after it. And then you do not take the whole profit. You take away half of the net bad loans. This is the adjusted profit.
 > 9 C: "1. Capital requirement met before AND after · 2. ADJUSTED PAT = PAT − 50% of net NPA, must be positive"
 
-N061 · And how much of it? It depends on the best capital, common equity Tier one, or C-E-T one. Up to eight per cent, nothing may be paid. Above eight up to ten per cent, up to twenty per cent of adjusted profit. From there, each higher slab of C-E-T one adds ten per cent more, all the way up to a hundred per cent.
+N061 · And how much of it? It depends on the best capital, common equity Tier one, or C-E-T one. Up to eight per cent, nothing may be paid. Above eight up to ten per cent, up to twenty per cent of adjusted profit. From there, every two points more of C-E-T one allow ten per cent more. So above ten it's thirty and above twelve it's forty.
 > 9 C: "CET1: ≤ 8%: 0 · to 10%: 20% · to 12%: 30% · to 14%: 40% · to 16%: 50% · to 17%: 60% · to 18%: 70% · to 19%: 80% · to 20%: 90% · above: 100% (D-SIB: + its buffer)"
 
-N062 · And over everything lies one lid. Never more than seventy-five per cent of the real profit.
+N062 · And over everything lies one lid. Never more than seventy-five per cent of the net profit that stands in the books.
 > 9 C: "OVERALL CAP: 75% of PAT"
 
-N063 · A bank earns one thousand crore. Its net bad loans are four hundred. So half of them, two hundred, goes away. Eight hundred. Suppose its C-E-T one is thirteen per cent, which falls in the forty per cent payout slab.
+N063 · A bank earns one thousand crore. Its net bad loans are four hundred. So half of them, two hundred, goes away. Eight hundred. Its C-E-T one is thirteen per cent.
 > 9 C: "PAT ₹1,000 cr − 50% × ₹400 cr = ₹800 cr · CET1 13% → 40%"
 
-N064 · How much may it pay at most?
-> 9 C: "40% of ₹800 crore = ?" · H: 9 s
+N064 · That's above twelve. How much may it pay at most?
+> 9 C: "40% of ₹800 crore = ?" · H: 13 s
 
-N065 · Three hundred and twenty crore. And that is under the lid.
+N065 · Forty per cent of the eight hundred, three hundred and twenty crore. And that is under the lid.
 > 9 C: "₹320 crore < 75% × 1,000 = ₹750 crore"
 
 N066 · In many old papers you see something different. Nine per cent capital in the last two years and in this year too, and net bad loans under seven per cent. Or nine only this year, if the net bad loans are under five. And at most forty per cent of the profit. This was the rule from two thousand and five. It ended in March twenty twenty-six.
 > 9 C: "OLD (2005, ended 10 March 2026): CRAR ≥ 9% for 2 preceding years + this year · net NPA < 7% (< 5% if 9% only this year) · payout ≤ 40%"
 
 N067 · Under that rule, one bank had a capital ratio of eight point seven per cent in one year, and then nine point two and nine point three. Net bad loans of four point six. It wanted to pay forty-five per cent. By the old rule, may it?
-> 9 C: "CRAR 8.7%, 9.2%, 9.3% · net NPA 4.6% · wants 45% → old rule?" · H: 12 s
+> 9 C: "CRAR 8.7%, 9.2%, 9.3% · net NPA 4.6% · wants 45% → old rule?" · H: 16 s
 
 N068 · Not forty-five. It may pay something, because this year's nine is enough if the bad loans are under five. But the old lid was forty, and for such a bank much less.
 > 9 C: "9% only in part → NNPA < 5% route: dividend possible, but low (5%) · 45% never (cap 40%)"

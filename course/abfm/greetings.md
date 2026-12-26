@@ -111,3 +111,5 @@
 | D22 | The buyer from Kochi has sent a list with forty questions. How… | We've got two hundred million dollars, and we're looking for one like you. | Kochi Spice Exports (Annie, Sreejith) |
 | D12 | On Monday at half past eight three strangers are standing at the… | Yazhini opened her mouth and shut it again. | Vaigai Cold Chain, Thoothukudi (Janaki, Murali) |
 | D09 | Charulata's office is smaller than Yazhini thought. Four desks, a coffee machine,… | We take everything. | Vellar Pumps (Anitha, Senthilnathan) |
+| D02 | Yazhini's aunt has come by bus from Pollachi, with a steel tin… | Only the right to them. | Vellakovil Looms (Chellamma, Harris) |
+| D15 | The tailor from the ground floor puts a letter on Swathi's counter.… | And I don't know what to ask it. | Aravalli Small Finance Bank (Devendra, Sunita) |

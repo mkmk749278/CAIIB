@@ -1,0 +1,150 @@
+<title>D24b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D24b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D24b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The book of attendance + Twelve months + The other doors that open by themselves + Who can't become one at all? + Must he own shares? + How many chairs at once? + What may he earn? + I'm going. You're going. + What he owes + Mats in Hosanagara + The quick round + Mr. Pinto's chair (N001–N097)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N097", "text": "Mrs. Fernandes is back from Toronto, and the first thing she does is open the attendance book. January, no Pinto. April, no Pinto. July, October. But he always excused himself, says Raghu. Very politely. Excused or not, she says. Is he still a director at all? Today it's about the way out. Some doors open by themselves, and nobody pushes. For others the members push. Somebody misses three of four meetings in a year. Is he out? No. And if he misses all of them, for twelve months? Then his chair's empty, by itself. And Mr. Pinto had excused himself each time, and the board had said, that's fine. Does that save his chair? It doesn't save him. With leave or without. So the chair went by itself, without any vote. There are more ways to lose it like that. Mr. Sadashiva counts out more. A director sits in a meeting and votes on a contract with his own brother, and says nothing about it. A director's sentenced to prison. If it's six months or more, his chair is gone. He appeals against it. Is he out at once, or does he get some time? Thirty days, and longer if he's appealed. And suppose he holds his chair here only because he works in the holding company, and he is dismissed from there? Then this chair's gone, too. Some people can't be appointed at all. You know a few. Of unsound mind. An insolvent who isn't discharged yet. One was in prison for six months or more. For how many years after that is he shut out? Five. And if it was seven years of prison, or longer? Then it's much harder than five years. Is he barred for ten years, or for life? For life. Then there is a disqualification rule that can catch honest directors too. Their company hasn't handed in its accounts. Is it enough if one year's missing, or does it take three in a row? Three. Or for one year it hasn't paid back its deposits or its debentures, or hasn't paid a dividend that it declared. Then all its directors are barred for how long, three years or five? Five years. And they lose their chairs in the other companies, but not in this one. Why? Because somebody's got to clean it up. So those were the ones who may not sit there. And now somebody honest, who owns nothing of the company. Must a director hold shares in it, the so-called qualification shares? No, not in today's Act. In the old Act he had two months to buy some. When does he need them today? Only if the articles ask for it. Mrs. Fernandes is popular. Eighteen companies have asked her already. How many may she take, at the most? Twenty. And of these how many public ones, ten or fifteen? Ten. And a private company that's the subsidiary of a public one? Does it count as private here, or as public? As public. She holds nine public ones and eight private ones, and one of those private ones is the subsidiary of a public company. May she take one more public one? Ten already. No. Do alternate directorships, stand-in chairs, count too? Yes. Members may set a smaller number for their own directors. By an ordinary resolution, or by a special one? A special one. A chair also has a price. A public company makes a net profit of four crore, and for all its directors and managers together it may pay at most eleven per cent. How much is that? Forty-four lakh. And Raghu alone, as the only managing director? For him the limit is five per cent. How much is that on four crore? Twenty lakh. And all the non-executive directors who only attend meetings, together? One per cent, if there is a managing director. Does the sitting fee for a meeting count inside that? No, it comes on top. And the people at the very top of this pay list have a name of their own in the Act, key managerial personnel, KMP. The managing director or chief executive, the company secretary, and the chief financial officer. We've seen the chairs that are lost by law. Now two ways in which somebody leaves on purpose. First, he goes himself. A director writes a letter of resignation. In it he says, I'm out from the first of June. The letter arrives on the sixth. Since when's he out? Since the sixth. The later of the two dates counts. And what was done wrong while he was there, does it follow him? Yes. Second, the members don't want him any more, and his time isn't over yet. Is an ordinary resolution enough, or does it take a special one? An ordinary one. More than half. But it needs a special notice beforehand, and he has the right to be heard. Can the board put him back on the same day to fill the casual vacancy? No. And there's one director whom they can't remove, the one appointed by the Tribunal. And as long as he sits there, what does he owe the company? He keeps to the articles. He's honest, careful, and he decides for himself. Whom does he have to think of? Only of the shareholders? Of the employees, the community and the environment as well. Suppose he uses his position and makes a lakh for himself. What happens? He must pay that amount back to the company. And may he hand his chair on to his son? Never. That's void. A case, five marks. In Hosanagara, a public company weaves mats. Suma and Dev are two of its directors. One. Suma's missed all the meetings for thirteen months, with leave. What's happened to her chair? Her chair's empty. Two. Dev was in prison for eight months, and came out two years ago. Can he be appointed? No. Three more years to go. Three. The members want to remove one. Fifty-five per cent are for it. Is that enough? Yes. Four. A net profit of one crore. The most for the only managing director? Five lakh. Five. A new director owns no shares. The articles don't say anything. May she still be a director? That's all right. Six short ones. One. The most companies for one director? Twenty. Two. The pay of all the managers together, at the most? Eleven per cent. Three. No accounts for three years. Barred for? Five years. Four. A resignation counts from which date? The later one. Five. After how many months of prison is the chair gone? Six months. Six. Is it compulsory to hold qualification shares? No. Mr. Pinto isn't angry. I like biscuits, he says, and not meetings. Tell me how a chair gets empty by itself, who can't have one, the two numbers for companies, and how the members throw one out. No meeting for a year, a hidden interest, six months in prison. Barred are the insolvent, and those whose company didn't file for three years. Twenty and ten. And an ordinary resolution, once he's been heard. How many meetings did you miss last year, in your branch or your club? Would your chair be empty? Raghu wants to sell the old shed with the ovens, and take five crore from Priyanka's bank. The board says yes, all of them, in ten minutes. And Mrs. Fernandes asks, may we do that at all, just the five of us?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

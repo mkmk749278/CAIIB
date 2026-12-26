@@ -1,6 +1,6 @@
-# D13 · "The Man with the Moustache" · CLASS EDITION (r1, with cue sheet)
+# D13 · "The Man with the Moustache" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r4: 8 / 8.5 / 9 / 9 · Gemini 2 r5: 9 / 8.5 / 9 / 9; their points mended
 - Syllabus: D12.1 to D12.10 — partnership: relations of partners to third parties, implied authority, liability, holding out.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); her brother and partner Chandrappa (he); the driver Somanna (he); see `story_D.md` and `D_status.md`.
@@ -39,7 +39,7 @@ N007 · And if he orders a racehorse?
 N008 · No.
 > 2 C: "✗ not the usual business"
 
-N009 · And he has to do it in the name of the firm. He signs a promissory note with only his own name. Can the bank take it to the firm?
+N009 · And he has to do it in the name of the firm. He signs a promissory note with only his own name. Can the bank ask the firm to pay it?
 > 2 C: "signs in his OWN name only → binds the firm?" · H: 4 s
 
 N010 · No. It has to be the firm's name, or it has to be clear that he means the firm.
@@ -54,7 +54,7 @@ N012 · The words 'for' and the firm's name, showing he signed on behalf of the 
 
 ## Eight things he can't do alone
 
-N013 · But eight things no partner may do without the others, unless it's usual in the trade. They come up in the exam as, which of these doesn't fall under implied authority?
+N013 · But there are eight things that no partner may do without the others, unless it's usual in the trade. They come up in the exam as, which of these doesn't fall under implied authority?
 > 3 C: "✗ NOT in implied authority: 8 things ( section 19 ( 2 ) )"
 
 N014 · Four have to do with quarrels. Hand a dispute over to an arbitrator. Give up part of a claim. Take back a suit that the firm's filed. And admit in court that the firm owes something.
@@ -93,7 +93,7 @@ N023 · And if there's a copy of the deed in the bank's file?
 N024 · Then the bank knew it, and the firm isn't bound.
 > 4 C: "✗ bank KNOWS the limit"
 
-N025 · And here's something for your desk. If you tell one partner something important, is it told to the firm?
+N025 · And here's something for your desk. If you tell one partner something important, does it count as told to the firm?
 > 4 C: "notice to a partner who's usually ACTIVE = notice to the FIRM?" · H: 4 s
 
 N026 · Yes, if he usually works there. Except when he's cheating the firm together with you.
@@ -171,7 +171,7 @@ N045 · Is Somanna liable, like a partner?
 N046 · Yes. Whoever says that he's a partner has to pay like one. The Act calls it holding out, section twenty-eight.
 > 8 C: "✓ HOLDING OUT ( section 28 )"
 
-N047 · Also if he only sits there in silence, while somebody else introduces him as a partner?
+N047 · And if he only sits there in silence, while somebody else introduces him as a partner?
 > 8 C: "stays SILENT when called a partner → liable?" · H: 4 s
 
 N048 · Yes, then too.
@@ -195,7 +195,7 @@ N053 · And he doesn't even have to know who heard it and gave credit for it.
 N054 · And the firm? Its own partner stood there and played along, so the firm can't escape liability either.
 > 8 C: "the FIRM too: its partner let it happen"
 
-N055 · Now an important exception. A partner dies. The signboard still has his name on it for ten years. Does his widow have to pay for new debts?
+N055 · Now to somebody who can't say anything any more. A partner dies. The signboard still has his name on it for ten years. Does his widow have to pay for new debts?
 > 8 C: "partner DEAD, his name still in the FIRM NAME → estate liable for new debts?" · H: 5 s
 
 N056 · No. One printed answer said yes, if there was no notice in the paper. That's wrong. After his death there's no notice needed at all.

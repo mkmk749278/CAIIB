@@ -47,7 +47,7 @@ N010 · If the next bank takes the K-Y-C record from there, it doesn't have to c
 
 ## Behind Jacinta
 
-N011 · Jacinta D'Souza wants to open an account for her company, with frozen fish. She has brought the papers. Jacinta owns seventy-four per cent. Her brother eighteen. An old partner eight.
+N011 · Jacinta D'Souza wants to open an account for her company, which sells frozen fish. She has brought the papers. Jacinta owns seventy-four per cent. Her brother eighteen. An old partner eight.
 > 3 C: "D'Souza Sea Foods: Jacinta 74% · brother 18% · old partner 8%"
 
 N012 · Which of them is a beneficial owner? That is always a human being, the one who really owns it or decides in the end.
@@ -83,7 +83,7 @@ N021 · Now listen to these four rules. Which one is wrong? Company more than te
 N022 · The partnership. It is at ten since twenty twenty-three.
 > 3 C: "✗ PARTNERSHIP: > 10% since 2023"
 
-N023 · If the customer is a non-profit association, the bank must check that it is registered on NITI Aayog's list, called DARPAN.
+N023 · And one kind of customer needs one more look. If it is a non-profit association, the bank must check that it is registered on NITI Aayog's list, called DARPAN.
 > 3 C: "NON-PROFIT client: register on the DARPAN portal (NITI Aayog) · records 5 years"
 
 
@@ -107,7 +107,7 @@ N028 · Say the walls again. In a year, out a month, balance.
 N029 · One lakh, ten thousand, fifty thousand.
 > 4 C: "₹1 lakh · ₹10,000 · ₹50,000"
 
-N030 · Another one has a passport, but he has moved. The old address is in it. Then an electricity bill helps, or one for water, gas, or telephone. Not older than two months.
+N030 · The next customer does have a passport, but he has moved. The old address is in it. Then an electricity bill helps, or one for water, gas, or telephone. Not older than two months.
 > 4 C: "New address: UTILITY BILL, not more than 2 MONTHS old (deemed document)"
 
 N031 · And within three months he must bring the proper paper with the new address.
@@ -134,7 +134,7 @@ N036 · Must he blink on camera, to show that he's live? Must he smile? No, blin
 
 ## A student from far away
 
-N037 · In Manipal, ten minutes from here, students come from all over the world. Somebody opens an N-R-O account with a passport and a visa, but hasn't got a room yet.
+N037 · And whose address isn't there at all yet? In Manipal, ten minutes from here, students come from all over the world. Somebody opens an N-R-O account with a passport and a visa, but hasn't got a room yet.
 > 6 C: "FOREIGN STUDENT: NRO account with passport + visa + admission letter"
 
 N038 · The address follows within thirty days. Until then, at most one thousand dollars may come from abroad, and at most fifty thousand rupees go out in a month.
@@ -155,7 +155,7 @@ N041 · Two, eight, ten. A customer with medium risk was checked in May twenty t
 N042 · In May twenty twenty-eight.
 > 7 B: "2020 + 8 = MAY 2028"
 
-N043 · And the bank must not simply freeze someone's account overnight. It must tell him three times before the day, and three times after it. And each time at least one of the three must be a letter on paper.
+N043 · And the bank must not simply freeze someone's account overnight. It must remind him three times before the date on which his papers are due, and three times after it. And each time at least one of the three must be a letter on paper.
 > 7 C: "3 INTIMATIONS before the due date + 3 REMINDERS after · at least 1 LETTER in each set"
 
 N044 · And what if the bank finds an old account with no papers at all? It asks for them. If they don't come, it closes the account. But not without notice.
@@ -164,10 +164,10 @@ N044 · And what if the bank finds an old account with no papers at all? It asks
 
 ## And how long does it lie in the cupboard?
 
-N045 · That was asked most of all. Remember the two five-year record-keeping clocks: for a transaction slip, five years from the day of the transaction. And for the customer's K-Y-C papers?
+N045 · And when an account is closed, may the bank throw the papers away? No, and this was asked most of all. Everything is kept for five years. A payment slip, five years from the day of the payment. The papers on who the customer is, also five years. But from which day, from the opening of the account or from its end?
 > 8 C: "Identity records: 5 years from?" · H: 6 s
 
-N046 · From the end. From the end of the relationship or the closing of the account, whichever is later.
+N046 · From the end of the relationship or the closing of the account, whichever is later.
 > 8 C: "5 YEARS after the relationship ENDS or the account is CLOSED, whichever is LATER"
 
 N047 · The papers about him aren't only the copy of the passport. His account file is part of it, along with his letters and what the bank noted about him.
@@ -221,7 +221,7 @@ N061 · Until December twenty thirty-four.
 
 ## Six faces
 
-N062 · Six people are waiting. One question for each.
+N062 · Six people are waiting at Ronald's counter. One question for each.
 > 10 S: a queue of six people
 
 N063 · One. Company, beneficial owner. More than how much?

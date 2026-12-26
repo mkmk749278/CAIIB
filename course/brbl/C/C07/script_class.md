@@ -1,6 +1,6 @@
 # C07 · "How Does One Complain Against Glue?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/7/8/8; r2 Gemini 1 9/8/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 8 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 8 / 9 / 9 · Gemini 2 r6: 8.5 / 8 / 9 / 9; their points mended
 - Syllabus: C4.2, C4.8, C6.3, C6.4 (second half), C6.5 (first half) — management takeover, the tribunal's door.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -57,7 +57,7 @@ N013 · Then the bank gives back the management. There's one exception. If the b
 
 ## A paper from the tax office
 
-N014 · And before the bank puts its glue on any property, Fathima looks into the CERSAI register. Is there perhaps somebody else who has a claim on it? The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
+N014 · And before the bank puts its glue on any property, Fathima looks into the CERSAI register. Perhaps somebody else already has a claim on it. The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
 > 3 C: "ATTACHMENT → CENTRAL REGISTRY, Form I · TAX OFFICE: nil · COURT decree-holder: ₹50, from ₹5 lakh ₹100 · claim ₹3 lakh → ?" · H: 6 s
 
 N015 · Fifty rupees.
@@ -72,7 +72,7 @@ N016 · So much for the bank's side. Now to Shivappa's letter, and where he can 
 N017 · No, that one's from two thousand two. The law that built them is called the Recovery of Debts Act. In it, the first room is in section three, the upper one in section eight.
 > 4 C: "✗ RECOVERY OF DEBTS ACT, 1993 · DRT s. 3 · DRAT s. 8"
 
-N018 · What one hands in at the first room is an application. And in the upper one?
+N018 · What you file at the lower one, the D-R-T, is an application. And in the upper one?
 > 4 C: "DRT: APPLICATION, s. 17 · DRAT: ?, s. 18" · H: 5 s
 
 N019 · An appeal. If you mix up the two words, you mix up all the numbers after them.
@@ -123,7 +123,7 @@ N032 · Where his branch is.
 N033 · And if somebody lives in Srinagar? Older books say he has to go to the district judge. Where does he go today?
 > 6 C: "JAMMU AND KASHMIR: old: DISTRICT JUDGE → today ?" · H: 5 s
 
-N034 · Just as everywhere, the Debts Recovery Tribunal. The special rule ended in twenty twenty.
+N034 · As everywhere in India, to the Debts Recovery Tribunal.
 > 6 C: "DRT, then DRAT ( since 18 March 2020 )"
 
 
@@ -192,7 +192,7 @@ N053 · Four. Compensation for the lost director's chair?
 N054 · None.
 > 8 C: "NIL"
 
-N055 · Five. Can one go to the tribunal against the bank's reply to the objection?
+N055 · Five. Can a borrower go to the tribunal against the bank's reply to the objection?
 > 8 C: "Q5. Reply under s. 13(3A) → DRT?" · H: 4 s
 
 N056 · No.

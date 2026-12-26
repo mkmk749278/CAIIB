@@ -158,3 +158,6 @@
 | D10 | You should've looked, says the trader. Kavya bites her lip. She'd seen… | Do I need a company for this? | Bidar pumps (Zubeda, Anand) |
 | D25 | Five hands go up. The shed with the ovens is to be… | And not this. | Bhadravati steel ( Meenakshi ) |
 | D11 | We'd share, says Nagaveni. Her brother Chandrappa nods. He's got four lakh… | And Nagaveni says, but nobody talked about a wage. | Hospet granite (Shabnam, Mohan, Rita) |
+| D29 | Twelve lakh, says old Rangappa. He's sitting under the tamarind tree that… | Priyanka feels herself getting hot. | Chikkaballapur vineyard ( Pushpa, Aslam ) |
+| D13 | The one with the moustache. The salesman describes him exactly. That's Somanna,… | He's a minor. | Chikkamagaluru fruit (Rahul, Teresa), XYZ and Co |
+| D24b | Mrs. Fernandes is back from Toronto, and the first thing she does… | Fernandes asks, may we do that at all, just the five of us? | Hosanagara mats ( Suma, Dev ) |
