@@ -33,7 +33,7 @@ N005 · Thirty.
 N006 · And if somebody's life or freedom's at stake, like that of Anil's father? Forty-eight hours.
 > 2 C: "48 HOURS"
 
-N008 · You handed it to the assistant officer. How many days come on top? So altogether?
+N008 · You handed it to the assistant officer, which adds five days. So how many days altogether?
 > 2 B: "30 + 5 = ?" · H: 5 s
 
 N009 · Thirty-five.
@@ -51,7 +51,7 @@ N012 · And the secret service on human rights, you know that. How many days?
 N013 · Forty-five.
 > 2 C: "45 DAYS"
 
-N014 · Now go. A road. A father in the hospital. Through the assistant. About the contractor. How long has the office got each time?
+N014 · Now try all four. A normal request about a road. A father in the hospital. Through the assistant. About a third-party contractor. How long has the office got each time?
 > 2 C: "a ROAD = ? · FATHER in hospital = ? · through the ASSISTANT = ? · about the CONTRACTOR = ?" · H: 9 s
 
 N015 · Thirty days, forty-eight hours, thirty-five, forty.
@@ -93,7 +93,7 @@ N025 · As a rule, yes. Unless it's an enormous amount of work or damages the pa
 
 ## When they may say no
 
-N026 · Now the other list. You're in the office yourself, Priyanka. What wouldn't you give out? What harms the country. What a court's forbidden. What the Cabinet's still discussing.
+N026 · Now let us look at the exemption list — what an office may refuse to give out. Suppose you are in the office yourself, Priyanka. What would you hold back? What harms the country. What a court's forbidden. What the Cabinet's still discussing.
 > 4 C: "may REFUSE ( section 8 ): SECURITY of the country · forbidden by a COURT · PRIVILEGE of Parliament · CABINET papers"
 
 N027 · What would spoil an investigation that's still going on. What a foreign State told us in confidence. What could cost somebody his life.
@@ -132,13 +132,13 @@ N036 · An old answer key says, it comes out if it has to do with his public act
 N037 · By the one on the protection of digital personal data.
 > 5 C: "DIGITAL PERSONAL DATA PROTECTION ACT, 2023"
 
-N038 · And is corruption by itself a reason inside this clause? That's in the section about secret services, not here.
+N038 · And watch out for an exam trap: corruption is not an exception inside this personal-information clause — that exception belongs to the section on secret services, not here.
 > 5 C: ""corruption, human rights" = exception for SECRET SERVICES ( 24 ), not part of 8 ( 1 )( j )"
 
 N039 · Something that happened twenty-two years ago, may it still be refused?
 > 5 C: "event more than ? years old → mostly open" · H: 4 s
 
-N040 · After twenty years, nearly everything has to come out. Only three things may still stay shut. The country, Parliament, and the Cabinet.
+N040 · After twenty years, nearly everything has to come out. Only three things may still stay shut: national security, parliamentary privilege, and Cabinet papers.
 > 5 C: "20 YEARS · still closed: SECURITY · PRIVILEGE · CABINET"
 
 
@@ -147,7 +147,7 @@ N040 · After twenty years, nearly everything has to come out. Only three things
 N041 · In the contract for the bridge there are thirty pages, and on one of them's the contractor's secret recipe for cement. Does she get nothing at all now?
 > 6 C: "30 pages, ONE has a trade secret → refuse all?" · H: 4 s
 
-N042 · No. She gets twenty-nine pages, and the one with a black strip. That's called severability.
+N042 · No. She gets twenty-nine pages, and the thirtieth page with the secret part blacked out. That is called severability.
 > 6 C: "✗ give the REST = SEVERABILITY ( section 10 )"
 
 N043 · And the contractor? His name's in it. He has to be asked first. In how many days does Mrs. Kulkarni write to him?

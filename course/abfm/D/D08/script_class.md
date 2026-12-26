@@ -1,6 +1,6 @@
-# D08 · "Four Windows with Money Behind Them" · CLASS EDITION (r1, with cue sheet)
+# D08 · "Four Windows with Money Behind Them" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D2.10 — Government schemes and incentives for start-ups.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -123,7 +123,7 @@ N033 · So how old is Thulir? Three years. That's why they sent her away. What a
 N034 · Second, there must be technology in the heart of the thing, and a market for it. Third, at least fifty-one percent must belong to Indian founders.
 > 4 C: "technology in the core · market fit, can grow · ≥ 51% INDIAN promoters"
 
-N035 · And fourth, it mustn't have already got too much from the State. At most ten lakh from other schemes. Prizes from a competition don't count, and a cheap table in a workshop doesn't either.
+N035 · And fourth, it mustn't have already got too much from the State. At most ten lakh from other schemes. Prizes from a competition don't count, and subsidised workspace doesn't either.
 > 4 C: "other Government money so far: at most ₹10 LAKH · not counted: PRIZES, subsidised workspace, founder's allowance"
 
 N036 · One paper had one crore as an answer here. Is that right?
@@ -159,7 +159,7 @@ N044 · If no Government has ever helped it, the scheme looks closer. Then it's 
 N045 · Now the exam gives you five sentences, and one is wrong. A legal entity. Two years open with twenty-five seats. Five firms in the house. Three years, if it's without help from the State. And the last one, it must have money from a private investor. Which one?
 > 5 C: "1 legal entity · 2 two years, 25 seats · 3 five start-ups · 4 three years if no State help · 5 must have PRIVATE money → wrong = ?" · H: 8 s
 
-N046 · The last one. Nobody demands private money. It's even the other way round: the incubator may not hand on private money as seed money.
+N046 · The last one. Nobody demands private money. In fact, it's the other way round: the incubator may not pass on private money as seed money.
 > 5 C: "5 is wrong · private third-party money must not be passed on as seed fund"
 
 N047 · And the loan to the firm comes on easy terms. No collateral. Interest at most the repo rate. Five years, and in the first year you needn't pay back anything.
@@ -171,7 +171,7 @@ N047 · And the loan to the firm comes on easy terms. No collateral. Interest at
 N048 · The fourth window is in Swathi's own branch. Stand-Up India. Mind the first word, stand, not start. This one is really only for some. Every bank branch should give a loan to at least one woman, and to at least one person from a Scheduled Caste or Tribe.
 > 6 C: "STAND-UP INDIA ( 5 April 2016 ): each BRANCH → at least 1 WOMAN + 1 SC / ST borrower"
 
-N049 · From ten lakh to one crore. And only for something that's completely new, a first business. In English you say greenfield, a green meadow on which nothing stands yet.
+N049 · From ten lakh to one crore. And only for something that's completely new, a first business. It's called greenfield, like a green meadow on which nothing stands yet.
 > 6 C: "₹10 LAKH to ₹1 CRORE · GREENFIELD = first venture · up to 7 years, pause up to 18 months"
 
 N050 · The Cabinet has extended it in November twenty twenty-six, until the end of March twenty thirty-one, with a guarantee of eighty-five percent.
@@ -183,7 +183,7 @@ N051 · Yazhini is a woman. Can she take that for Thulir's new factory?
 N052 · No. Thulir isn't a green meadow any more. And ten crore would be ten times too much.
 > 6 C: "✗ not greenfield · ✗ above ₹1 crore"
 
-N053 · Below ten lakh there's MUDRA, for the tea shop. Without collateral. Three steps you know: up to fifty thousand, up to five lakh, up to ten lakh. And the fourth is newer. Whoever has paid back the third properly gets up to how much?
+N053 · Below ten lakh there's MUDRA, for the tea shop. Without collateral. Three steps you know: up to fifty thousand, up to five lakh, up to ten lakh. And the fourth is newer. Whoever has paid back the third properly gets more than ten. Is it up to twenty lakh, or up to fifty?
 > 6 C: "MUDRA: SHISHU ≤ ₹50,000 · KISHORE ≤ ₹5 lakh · TARUN ≤ ₹10 lakh · TARUN PLUS ≤ ?" · H: 5 s
 
 N054 · Twenty lakh.
@@ -204,13 +204,13 @@ N057 · Medicine, seeds, bacteria? A body for biotechnology. The grant is called
 N058 · And farming in villages? There ASPIRE helps to set up incubators, from the ministry for small enterprises.
 > 7 C: "VILLAGE and FARM ventures → Ministry of MSME: ASPIRE"
 
-N059 · A program for tailors. A vaccine. A new sensor from a college lab. Which door for each?
+N059 · A software app for tailors. A vaccine. A new sensor from a college lab. Which door for each?
 > 7 C: "program for tailors · vaccine · sensor from a college → ? ? ?" · H: 9 s
 
 N060 · SAMRIDH, BIG, NIDHI.
 > 7 C: "SAMRIDH · BIG · NIDHI"
 
-N061 · And because we're at farming, one more name, which the exam asks only for its full form. S-F-A-C. It belongs to the ministry of agriculture, and runs the electronic market for farmers, e-NAM. Small Farmers' Agri-Business Consortium. It once gave venture money too, but that's closed.
+N061 · And while we're on farming, one more name that the exam asks only for its full form. S-F-A-C. It belongs to the ministry of agriculture, and runs the electronic market for farmers, e-NAM. Small Farmers' Agri-Business Consortium. It once gave venture money too, but that's closed.
 > 7 C: "SFAC = SMALL FARMERS' AGRI-BUSINESS CONSORTIUM · runs e-NAM · its venture capital assistance: closed"
 
 

@@ -102,10 +102,10 @@ N025 · Part one is for bonds. Part two is for loans. In the first, many people 
 N026 · Two.
 > 5 C: "PART 2"
 
-N027 · Part three's a list. What counts as green at all? From which value on, and what's never allowed? Such a list is called a taxonomy. It's a difficult word for a sorting list.
+N027 · Part three's a list. What counts as green at all? What minimum threshold qualifies, and what is never allowed? Such a list is called a taxonomy. It's a difficult word for a sorting list.
 > 5 C: "PART 3: TAXONOMY = the list of what counts as green, limits, exclusions"
 
-N028 · And part four is the inspector. He comes from outside and checks the other three. Now somebody writes proudly on his paper, by I-S-O fourteen thousand thirty. Does he need the inspector?
+N028 · And part four is the inspector. He comes from outside and checks the other three. Now suppose someone claims on their loan or bond document that it follows I-S-O fourteen thousand thirty. Do they need the outside inspector?
 > 5 C: "PART 4: VERIFICATION by a third party · claims "ISO 14030" → inspector needed?" · H: 5 s
 
 N029 · Yes. Whoever claims it must have it checked.
@@ -126,7 +126,7 @@ N032 · And the way is always the same. You choose the project by the list. You 
 N033 · A firm puts solar panels on its roof, and in the evening it washes its dyes into the river. On the paper there's a leaf. That's a lie with a leaf, greenwashing.
 > 6 C: "GREENWASHING: looks green, isn't"
 
-N034 · Against that there's fourteen thousand one hundred. It helps to set down criteria for a single project. And it asks, does it do no serious harm in another place?
+N034 · Against that there's fourteen thousand one hundred. It helps to set down criteria for a single project. And it asks one sharp question: does this project avoid causing serious harm anywhere else?
 > 6 C: "ISO 14100 ( 2022 ): environmental CRITERIA for projects and assets · DO NO SIGNIFICANT HARM · against greenwashing"
 
 N035 · So is the roof with the dirty river green, by this rule?
@@ -147,7 +147,7 @@ N039 · Fourteen thousand one hundred, fourteen thousand ninety-seven.
 
 ## The old family
 
-N040 · All of them belong to an older family, the fourteen thousands. The head of the family is fourteen thousand one. It isn't about money. It's about how a factory runs its affairs so that it does less harm to the environment.
+N040 · All of those fourteen-thousand numbers belong to an older ISO family. The head of the family is fourteen thousand one. It isn't about money. It's about how a factory runs its affairs so that it does less harm to the environment.
 > 7 C: "ISO 14001 = ENVIRONMENTAL MANAGEMENT SYSTEM ( EMS ) · requirements · you can be CERTIFIED"
 
 N041 · In April twenty twenty-six a new edition came out. In most books it still says twenty fifteen. An option says, the present edition is of twenty fifteen. Right or wrong?
@@ -156,7 +156,7 @@ N041 · In April twenty twenty-six a new edition came out. In most books it stil
 N042 · Wrong. Today it's twenty twenty-six.
 > 7 C: "ISO 14001:2026 ( April 2026 ) · 2015 withdrawn"
 
-N043 · Beside it stands fourteen thousand four. It only gives advice on how you set it up. Can you get a certificate by it?
+N043 · Right alongside it is fourteen thousand four, which only gives guidance on setting up the system. Can you get certified under it?
 > 7 C: "ISO 14004: GUIDELINES on how to set it up → certificate?" · H: 4 s
 
 N044 · No. Only by the one with the rules, fourteen thousand one.
@@ -174,7 +174,7 @@ N047 · Because making it and throwing it away also cost something.
 
 ## Two committees
 
-N048 · A last little thing, for those who like to be exact. In Geneva there are groups that write such things. One writes about finance, group three twenty-two. One writes about the environment, group two zero seven.
+N048 · A last little thing, for those who like to be exact. In Geneva, ISO has technical committees that write these standards. Technical Committee three twenty-two writes the finance ones, and Technical Committee two zero seven writes the environment ones.
 > 8 C: "committee ISO/TC 322 = finance · ISO/TC 207 = environment"
 
 N049 · Which one wrote thirty-two, two ten?

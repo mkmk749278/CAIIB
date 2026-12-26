@@ -54,13 +54,13 @@ N013 · All five.
 
 ## What it costs
 
-N014 · Without two designated partners, or without one who lives here, it costs ten thousand rupees. And then a hundred for each day. Up to how much for the LLP? A lakh. For each partner fifty thousand.
+N014 · Without two designated partners, or without at least one resident in India, the penalty is ten thousand rupees. And then a hundred for each day. Up to how much for the LLP? A lakh. For each partner fifty thousand.
 > 3 C: "no 2 designated, or no resident: ₹10,000 + ₹100 a DAY · up to ₹1 LAKH ( LLP ), ₹50,000 ( partner )"
 
 N015 · And if they only filed the paper late, it's half of that. Five thousand, and up to fifty thousand.
 > 3 C: "consent filed late: ₹5,000 + ₹100 a DAY · up to ₹50,000 ( LLP ), ₹25,000 ( partner )"
 
-N016 · Kite was without them for fifty days after the first. How much would it be?
+N016 · Kite had no designated partners for fifty continuing days after the default began. How much would the penalty be?
 > 3 B: "10,000 + 50 × 100 = ?" · H: 7 s
 
 N017 · Fifteen thousand.
@@ -93,7 +93,7 @@ N025 · To the Regional Director, within sixty days.
 N026 · And after an order she's got ninety days to pay. If not, it becomes a crime.
 > 3 C: "not paid within 90 DAYS → crime: fine, for partners also prison up to 6 MONTHS"
 
-N027 · And if somebody commits an offence in the LLP, and a partner agreed to it?
+N027 · And if the LLP commits an offence and a partner consented to it, who is liable?
 > 3 C: "offence with a partner's CONSENT or neglect → who's guilty?" · H: 4 s
 
 N028 · Both. The LLP and he.
@@ -117,7 +117,7 @@ N032 · Four.
 
 ## How it ends
 
-N033 · And an end? There are two ways. The partners want it themselves, or the Tribunal orders it.
+N033 · Now, how does an LLP come to an end? There are two ways: the partners wind it up themselves, or the Tribunal orders it.
 > 5 C: "LLP ends: 1. VOLUNTARY · 2. by the TRIBUNAL"
 
 N034 · If they want it themselves, how many of the partners have to be for it?
@@ -138,7 +138,7 @@ N038 · There's a question in which only one partner's left. In how many days sh
 N039 · Thirty there, too.
 > 5 C: "30 DAYS"
 
-N040 · When does the Tribunal close it? If it can't pay its debts. If one's been alone for more than how long?
+N040 · When does the Tribunal close it? If it can't pay its debts. If the LLP has been left with only one partner for more than how long?
 > 5 C: "TRIBUNAL: can't pay DEBTS · fewer than 2 partners for more than ?" · H: 4 s
 
 N041 · Six months.
@@ -237,7 +237,7 @@ N069 · The designated partners.
 
 ## Two names on the kite
 
-N070 · Now there are two names on the kite, under the four numbers. Papers, Kavya. Taxes, Nilofer. Tell me what a designated partner answers for, the two times thirty days, who pays if there's none, and the two ends.
+N070 · Now there are two names written on the kite. Papers, Kavya. Taxes, Nilofer. Tell me what a designated partner answers for, the two times thirty days, who pays if there's none, and the two ends.
 > 8 C: "ANSWERS for? · 30 + 30 DAYS? · NONE = who? · ENDS: 3/4? TRIBUNAL?" · H: 22 s
 
 N071 · For all the papers and the penalties. Thirty days to report him, thirty to replace him. If there's none, every partner is liable. Three quarters may end it, or the Tribunal does.

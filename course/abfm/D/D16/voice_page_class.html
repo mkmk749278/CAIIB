@@ -1,0 +1,150 @@
+<title>D16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Three months on a stick + What is it, anyway? + In the right order + Who does it? + What and why + What next, and what to do + Late turmeric money + The quick round + Two hundred sensors (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "Kabir puts a small blue pen drive on the table, from some trade fair. On it are the numbers of a thousand dryers for three months. He's looked at it for two evenings. I see numbers, he says. Only numbers. Mr. Ponnappa doesn't look at the pen drive at all. He looks at Kabir. What do you want to know? he asks. That's the first question of all, and most people forget it. After it come four more, and these four are among the most asked things in the whole paper, about fifty times. What, why, what next, and what to do. Business analytics means, you use numbers, statistics and computers to decide better in a firm. By evidence, not by feeling. It has an older sister, business intelligence, BI. She collects and shows. Last month there were ninety service calls, here's the bar. Which of the two asks what'll happen next month? Analytics. The older one shows the past, the younger one looks forward too. And who has to understand such numbers? Only the man with three screens? No. You too, at your counter. You have to be able to read them, and also to doubt them. That's called data literacy. Now the road, from the question to the answer. The exam gives you the steps mixed up. At the very beginning stands the question. Kabir says, I want to know why so many farmers ring up. Then you collect. The dryers' numbers are your own. The weather comes from outside. Which one is first-party data? The dryers'. The weather, from outside, is third-party data. And they lie in three heaps. The sales are with Kabir, the repairs with Yazhini, the letters with the cook. No heap knows of the others. Such heaps are called silos, like closed towers for grain. Then comes the part that nobody likes. One farmer's in there three times. For one the village is missing. For one it says, temperature nine hundred. You have to clean that, and it takes sixty to eighty percent of the whole time, the largest part of all. If they have two hundred fifty hours, and seventy percent go into cleaning, how many hours are left for thinking? A hundred seventy-five for cleaning, seventy-five are left. What if you leave it out? Rubbish goes in, rubbish comes out. Only then do you calculate. Then you show it, in such a way that somebody understands it. And at the end, somebody does something, and you keep watching. Clean, show, collect, analyse, act. Put them in order. Collect, clean, analyse, show, act. And now an exam question on which a wrong key was printed. A bank wants to keep its customers. What does it do first? Send out offers, or collect data about what the customers do? Collect. Offers come at the end, when you know whom to send them to. There's also a longer road, from the world of data mining, with seven steps. One is to clean. Two is to join. Three is to choose. Four is to bring into shape. In five, you dig. In six, you check whether the find's worth anything. In seven, you show it. Which of the seven is called data mining? The fifth, the digging. It's only one step on this road, not the whole of it. Yazhini asks, whom do I have to hire? There are three roles. The data engineer lays the pipes through which the data run. The data scientist builds the models. The data analyst makes tables and pictures out of it, and explains them to you. Kabir wants a picture for Monday that shows where the calls come from. Whom does he ask? And who guesses next month's calls with a model? The analyst. And the scientist. The engineer brings them both the water. And then there's a fourth whom the exam loves. He walks through the firm, looks at how people work, and says how it could go better. He's called the business analyst. He does three things. Take Thulir's workshop. Today a repair takes nine days. How it is now. In English, as is. In future it should take three. That's to be. And what's missing in between? A store for spare parts, and a second mechanic. That's the gap analysis. So Kabir writes, today every order is typed in twice. Which of the three is that? As is. One paper asked, which of these isn't a kind of business analysis, as is, to be, or gap? All three are. So the right option was, all of them belong to it. And what must he be able to do? Listen, think, solve problems, be exact, deal with people. In the exam the list also says, advanced programming. Does he need that? Programming isn't needed. He must understand people, not write code. Now the four questions. Kabir sorts the calls. January forty, February fifty-five, March ninety. That's a number and a bar, nothing else. What happened? This is called descriptive. It's the simplest and the most used. The monthly report of your branch is like that. Does it say why? No. Only that it is so. So Kabir digs. Which dryers are they? Which district? Seventy of the ninety come from the coast. And all of them say, the sensor's rusted. Salty air. Why did it happen? That's the second question, and it's called diagnostic. Take care of a trap here. In March they also sold more ice cream. So does ice cream make sensors rust? No. Two things rise together because it's getting hotter. That they go together doesn't mean that one comes from the other. A branch sees that its fee income has fallen. It looks at which customers have left, what they do, and what the rivals charge. Descriptive or diagnostic? Diagnostic. It's looking for the reason. And, interprets old data and key figures to see patterns and trends? Descriptive. The third question looks forward. The monsoon's coming. Which dryers will ring up next? The program calculates, this one with seventy percent, that one with five. Is that certain? No, it's a probability. In the bank it's the score. How likely is it that this borrower won't pay? And if a model is excellent with the old data and poor with new data? Then it has only learnt the old data by heart. That's called overfitting. So with which data do you test it? With data that it hasn't seen. Now Kabir knows which ones will rust. And? He could wait. He could change all the thousand sensors, that's nine lakh. Or only the two hundred on the coast, before the rain. The fourth question isn't what'll happen, but what should I do. Look at the words. Predict is to foretell. And prescribe is what the doctor does. He writes you a prescription. A bank calculates how likely every borrower is to fail. That's which one? And then it says for each one, ring this one, visit that one, reschedule for the third. Which one is that? Predictive, then prescriptive. Uses the past to recommend how you should handle similar situations in future. Listen to that carefully. Prescriptive. The word recommend decides. From one to four it gets more difficult, and more valuable. Hindsight, insight, foresight, and then you act. Do people only ever use one of them? No. A supermarket that wants to manage its stock needs them all. What was sold, how much will be sold, how much do I order. And which one doesn't exist? Descriptive, predictive, prescriptive, regulatory? Regulatory. That was made up. Some name a fifth that's coming now. It also reads letters, voices and pictures, and learns while it's working. Cognitive analytics. But a person still looks at it. Once more, quickly. I give you the sentence, you give me the name. Why have deposits fallen? How many people will come on Monday? Deposits were eighty crore. Open a second counter on Monday. Diagnostic, predictive, descriptive, prescriptive. A case, five marks. The Bhavani Spice Union sells turmeric to four hundred shops, and Noyyal Bank lends it money. Lately the shops have been paying late. Revathi from the bank and Senthil from the Union sit down together. One. A bill takes fourteen days today, it should take five. They write down what's missing for that. What are the three steps called? As is, to be, gap. Two. They merge the lists from both organisations, and remove duplicate names and old addresses. Which stage? Cleaning. Three. In three districts, eighteen percent less has come in. And they find out that a paper for the transport was missing. Two kinds, which? Descriptive and diagnostic. Four. For orders above ten lakh, the chance of late payment is thirty-five percent. Which kind of analysis? Predictive. Five. The program says, for those, ask for a part of the money in advance. And which kind is that? Prescriptive. Six short ones. One. The very first step of all, before you collect? The question. In the exam it's called, define the problem. Two. Data that you buy from outside? Third-party. Three. A closed heap in one department? A silo. Four. Who builds the pipes for the data? The data engineer. Five. Data mining, which step out of seven? The fifth. Six. Hindsight belongs to which of the four? Descriptive. They changed the two hundred on the coast. Three thousand rupees for grease, instead of nine lakh. Tell me the four questions, and the three steps of the man who walks through the firm. What, why, what next, what to do. And how is it, how should it be, what's missing. Take one number from your branch at work, and ask it all four questions. Kabir pulls the stick out. That was three months, he says. In the autumn there'll be five thousand dryers, and every one of them sends something every minute, and pictures too. My pen drive is full. And my spreadsheet has just crashed."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
-# D33b · "That's Where It Starts" · CLASS EDITION (r1, with cue sheet)
+# D33b · "That's Where It Starts" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D26.4 to D26.6 — RTI: first and second appeal, complaints, powers of the commission, penalty.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Nagaveni (she), the bridge; Mr. Sadashiva (he); the information officer Mrs. Kulkarni (she) and the engineer Mr. Jadhav (he); see `story_D.md` and `D_status.md`.
@@ -45,7 +45,7 @@ N010 · The tenth of August.
 N011 · She was ill, and only comes on the fifteenth. Is it too late?
 > 2 C: "came LATE with a good reason → ?" · H: 4 s
 
-N012 · He may accept it all the same.
+N012 · He may still accept it if she shows sufficient cause for the delay.
 > 2 C: "✓ delay may be EXCUSED"
 
 N013 · And how long does he have to decide? Thirty days.
@@ -69,7 +69,7 @@ N018 · The officer above says, no. Then it goes to the second step, outside the
 N019 · To the Information Commission.
 > 3 C: "INFORMATION COMMISSION"
 
-N020 · In which time? Here she's got longer. Ninety days.
+N020 · Within how many days? Here she gets longer — ninety days.
 > 3 C: "90 DAYS"
 
 N022 · For the public works of Karnataka, which commission is it? And for the State Bank?
@@ -111,13 +111,13 @@ N032 · There's a side door as well. Some offices don't have any information off
 N033 · No. With that she can go to the commission at once, with a complaint.
 > 4 C: "✗ COMPLAINT straight to the COMMISSION ( section 18 )"
 
-N034 · And the commission can do what a court can do. Call witnesses, and have papers put on the table. May an office say, this one's secret, even for you?
+N034 · And the commission has the powers of a civil court — it can summon witnesses and order the production of documents. May an office say, this one's secret, even for you?
 > 4 C: "COMMISSION: powers of a CIVIL COURT · office hides a paper from it?" · H: 4 s
 
 N035 · No. Before the commission nothing may be held back.
 > 4 C: "✗ NOTHING may be withheld"
 
-N036 · What can it order? Give out the papers. Appoint an officer. Pay her for the damage. And one more thing. What?
+N036 · What can it order? Give out the papers. Appoint an officer. Pay her compensation for the loss suffered. And one more thing. What?
 > 4 C: "may order: DISCLOSE · appoint an OFFICER · COMPENSATE · and ?" · H: 4 s
 
 N037 · A penalty.
@@ -156,7 +156,7 @@ N047 · A hundred.
 N048 · Can it be put on him without hearing him?
 > 5 C: "without HEARING him → allowed?" · H: 4 s
 
-N049 · No. And there he has to prove that he acted sensibly and carefully.
+N049 · No. And there he has to prove that he acted reasonably and diligently.
 > 5 C: "✗ must be HEARD · HE proves he acted reasonably"
 
 N050 · If he does it again and again, what else can the commission propose?
@@ -249,7 +249,7 @@ N076 · The information officer.
 
 ## In September
 
-N077 · In September there's a thick envelope in the box. Twenty-nine pages, and one with a black strip over the private lines. And in October a yellow machine stands at the bridge. Tell me the two steps with their times, the side door, and the penalty.
+N077 · In September there's a thick envelope in the box. Twenty-nine pages, plus one page with the private lines blacked out. And in October a yellow machine stands at the bridge. Tell me the two steps with their times, the side door, and the penalty.
 > 8 C: "FIRST: whom? days? · SECOND: whom? days? · COMPLAINT when? · PENALTY?" · H: 22 s
 
 N078 · First to somebody higher up in the same office, in thirty days. Then to the commission, in ninety. Straight there, if they don't even take the sheet. And two hundred fifty a day, up to twenty-five thousand, out of his own pocket.

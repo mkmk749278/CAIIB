@@ -1,6 +1,6 @@
-# D01 · "Between the Bench and the Table" · CLASS EDITION (r1, with cue sheet)
+# D01 · "Between the Bench and the Table" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D1.1, D1.2, D1.11 — Hybrid finance: meaning, types, advantages and disadvantages; mezzanine finance.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers Private Limited, Coimbatore: Yazhini (founder, she); Kabir (partner, he); Mr. Ponnappa (mentor, he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -48,7 +48,7 @@ N010 · And now a third sheet. A fixed dividend each year, nine rupees. In a sal
 N011 · Neither, and a little of both. This is a preference share. And everything that's a little of both is called hybrid.
 > 2 C: "HYBRID = features of DEBT + features of EQUITY"
 
-N012 · Hybrid finance was asked in all possible forms. If you're asked for one sentence, take this one. It pays regularly like a loan, and it can win along like a share.
+N012 · Hybrid finance was asked in all possible forms. If you're asked for one sentence, take this one. It pays regularly like a loan, and it can share in the upside like equity.
 > 2 C: "pays like DEBT · gains like EQUITY"
 
 
@@ -63,10 +63,10 @@ N014 · Beside the bank's bench stands a loan which may turn into shares later. 
 N015 · And if somebody sells such a bond abroad, in dollars, it's called a foreign currency convertible bond. Each of these gets a class of its own.
 > 3 C: "also: FOREIGN CURRENCY CONVERTIBLE BOND, FCCB"
 
-N016 · Which of these is no hybrid? Venture debt, mezzanine debt, convertible debt, or an ordinary share?
+N016 · Which of these is not a hybrid? Venture debt, mezzanine debt, convertible debt, or an ordinary share?
 > 3 C: "NOT hybrid? VENTURE DEBT · MEZZANINE DEBT · CONVERTIBLE DEBT · TRADITIONAL EQUITY" · H: 6 s
 
-N017 · The ordinary share. It's pure. And in another paper stood a convertible bond, a preference share, a structured note, that's a bond tied to shares or an index, and an exchange-traded fund, a basket that many people buy together. Which one doesn't belong?
+N017 · The ordinary share. It's pure. Another past exam question listed a convertible bond, a preference share, a structured note—which is a bond linked to shares or an index—and an exchange-traded fund, a basket that many people buy together. Which one doesn't belong?
 > 3 C: "CONVERTIBLE BOND · PREFERENCE SHARE · STRUCTURED NOTE · ETF → not hybrid?" · H: 6 s
 
 N018 · The exchange-traded fund, the E-T-F. It's like a mutual fund. No firm gets money for itself with it, and it's no paper between loan and share.
@@ -114,7 +114,7 @@ N031 · The second one. Everybody on the market knows that some day a lot of new
 N032 · And the investor's disadvantages? He gets less interest than with a plain bond. If the firm's sold off, he stands behind the bank.
 > 4 C: "INVESTOR: − lower yield · − SUBORDINATED to senior lenders"
 
-N033 · Now a question that was asked five times. Which of these is no advantage of a hybrid? Lower interest at first. Shares given away later, not now. A floor for the investor. Easy to value.
+N033 · Now a question that was asked five times. Which of these is not an advantage of a hybrid? Lower interest at first, shares given away later instead of now, a floor for the investor, or easy to value?
 > 4 C: "NOT an advantage: lower coupon · later dilution · floor · EASY TO VALUE?" · H: 6 s
 
 N034 · Easy to value. It's just the opposite.
@@ -171,13 +171,13 @@ N049 · And is it cheap? Swathi thinks so, because it's a loan. Compare it with 
 N050 · More than any other loan, and less than shares.
 > 5 C: "SENIOR DEBT < MEZZANINE < EQUITY"
 
-N051 · In India it mostly comes from private debt funds, which are registered with SEBI as category two, and from finance companies. A bank rarely does it itself.
+N051 · In India it mostly comes from private debt funds—registered with SEBI as Category Two Alternative Investment Funds, or A-I-Fs—and from finance companies. A bank rarely does it itself.
 > 5 C: "INDIA: CATEGORY II AIF ( private credit ) · NBFCs"
 
 
 ## A shoe that isn't one
 
-N052 · One small thing is left, a word from the share market that stood in a question about this chapter. If a firm sells its shares to the public for the first time, the manager may sell up to fifteen per cent more, and support the price with it for thirty days. This is called the green shoe option. It'll come in the last class, slowly. Just the number now. How much per cent more?
+N052 · One small exam term is left—a share-market phrase that showed up in a question on this chapter. If a firm sells its shares to the public for the first time, the manager may sell some shares more than planned, and support the price with it for thirty days. This is called the green shoe option. It'll come in the last class, slowly. Just the number now. How much more may he sell, fifteen per cent or fifty?
 > 6 C: "GREEN SHOE OPTION: up to ?% of the issue, 30 days" · H: 5 s
 
 N053 · Fifteen.

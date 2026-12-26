@@ -110,3 +110,7 @@
 | D09 | Raghu crumbles the copra between his fingers. It's small, broken, and a… | Bad luck. | Raichur rice (Fathima, Govind) |
 | D15b | Sue me. You aren't even registered. Nagaveni reads the letter aloud. Ninety… | Then you need somebody who doesn't exist. | Bagalkot weavers (Lakkamma, Yusuf) |
 | D22 | Two crore. Raghu stands on a chair in the yard and shouts,… | Oh, says Raghu, but soon it will be. | Ballari solar panels ( Devi Solar Ltd ) |
+| D14 | Vikas is seventeen. In three weeks he's found eleven new shops that… | Can he do that, all alone? | Udupi boats (Rohit, Agnes, Felix) |
+| D33b | The eleventh of July's over. No letter. Mr. Sadashiva lays a new… | Where's the signature here? | Sindhanur school ( Sandeep ) |
+| D34b | Anybody can hang a key on his door and write Lydia on… | Or only a very bad joke? | Sagara spices ( Deepak, Ayesha ) |
+| D04 | His name's Manjunath, he's twenty-six, and he'd like two lakh for a… | Am I free now? | Karkala tiles (Jayalakshmi, Sudhakar) ₹8 lakh, cap ₹5 lakh |

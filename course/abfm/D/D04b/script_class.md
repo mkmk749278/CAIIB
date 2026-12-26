@@ -82,7 +82,7 @@ N020 · The shares. The interest takes the rate of a debt, the shares take the r
 > 4 C: "interest: cost of DEBT · shares: cost of EQUITY"
 
 N021 · Let's do it once. A hundred rupees of interest a year, for two years, at ten per cent. What are they worth today, both together?
-> 4 C: "100 ÷ 1.10 + 100 ÷ 1.10 ÷ 1.10 = ?" · H: 18 s
+> 4 C: "100 ÷ 1.10 + 100 ÷ 1.10 ÷ 1.10 = ?" · H: 24 s
 
 N022 · Ninety point nine one and eighty-two point six four. A hundred seventy-three rupees fifty-five. And after two years you get ten shares, which should then be worth one hundred forty-four each. Owners want twenty per cent. What are they worth today?
 > 4 C: "173.55 · 10 × 144 = 1,440 · ÷ 1.20 ÷ 1.20 = ?" · H: 18 s
@@ -93,7 +93,7 @@ N023 · One thousand. And both together?
 N024 · One thousand one hundred seventy-three rupees fifty-five.
 > 4 B: "₹1,173.55"
 
-N025 · And the partly convertible one? You cut it in two once more. The part that turns, like this one here. The part that stays, like a plain bond. And look closely, after the change interest only comes on the part that stays. A paper of a thousand, four hundred turn after a year. On how much is there interest in the second year?
+N025 · And the partly convertible one? You cut it in two once more. The convertible part is valued like the C-C-D we just did, and the part that stays is valued like a plain bond. And look closely, after the change interest only comes on the part that stays. A paper of a thousand, four hundred turn after a year. On how much is there interest in the second year?
 > 4 C: "PCD = part as CCD + part as BOND · ₹1,000, ₹400 converts after year 1 → interest in year 2 on ₹ ?" · H: 6 s
 
 N026 · On six hundred.
@@ -120,13 +120,13 @@ N031 · No. It paid with a piece of its future. There's no free lunch.
 N032 · The second thought that its shares were too cheap today. It wanted to sell some, but at a better price, later. So a convertible with a price twenty per cent above today's. And if the shares never rose?
 > 5 C: "2 DELAYED EQUITY at a higher price · share never rises → ?" · H: 6 s
 
-N033 · Then nobody changes, and the firm sits there with the debt.
+N033 · Then nobody converts, and the firm is left paying off the debt.
 > 5 C: "the DEBT must be repaid"
 
 N034 · The third did risky things. An ordinary lender hates that. He only gets his interest, and if it goes wrong, he loses everything. So he writes twenty conditions into the contract. But somebody who may become an owner, how does he feel about risk?
 > 5 C: "3 RISKY growth: plain lender → many covenants · convertible holder → ?" · H: 6 s
 
-N035 · He may win along, so he's calmer. He asks for fewer conditions. The books call it less agency conflict between lenders and owners.
+N035 · He shares in the upside if the project succeeds, so he's calmer and puts fewer restrictions in the contract. The books call it less agency conflict between lenders and owners.
 > 5 C: "fewer COVENANTS · less AGENCY CONFLICT"
 
 N036 · And the fourth needed money in steps. A little now, more in two years, when the second factory's built. Which paper brings new money just when things are going well?
@@ -135,7 +135,7 @@ N036 · And the fourth needed money in steps. A little now, more in two years, w
 N037 · The warrant.
 > 5 C: "WARRANT"
 
-N038 · And over all of this stands the tax office. The interest on a convertible saves tax, as long as it's a bond. The dividend on the aunt's preference shares never does.
+N038 · And over all of this stands the tax office. The interest on a convertible saves tax, as long as it's a bond. Preference share dividends never save tax.
 > 5 C: "INTEREST on a convertible: tax-deductible until conversion · PREFERENCE DIVIDEND: never"
 
 
@@ -168,7 +168,7 @@ N046 · Now the sum for it. A thousand dollars, and the exchange rate is fixed i
 N047 · One hundred seventy. And careful, for this you always take the rate that stands in the contract, not today's.
 > 6 B: "RATIO 170 · FIXED rate of the contract, ✗ today's rate"
 
-N048 · Some of these bonds pay no interest at all. A thousand dollars today, and after five years twelve hundred and eighty come back. Does the buyer earn nothing?
+N048 · Some of these bonds pay no interest at all. A thousand dollars today, and after five years twelve hundred and eighty come back. Does the buyer still earn a return on this?
 > 6 C: "ZERO COUPON · USD 1,000 → 1,280 after 5 years → yield zero?" · H: 5 s
 
 N049 · Yes, he does. About five per cent a year. It's hidden in the end.

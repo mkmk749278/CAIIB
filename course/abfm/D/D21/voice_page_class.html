@@ -1,0 +1,150 @@
+<title>D21 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D21 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D21/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A map with pins + The five promises + India's own list + The State borrows, too + Thirty-five crore + What's been reached? + Six stones on the road + Pumps in Jaipur + The quick round + The smallest pin (N001–N086)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N086", "text": "In the head office of Mandovi Bank a map of India hangs on the wall. A trainee sticks a pin into it for every solar park. She's run out of pins twice this year. Yazhini's allowed to stick one in too. For six dryers near Dindigul. It's the smallest pin on the whole map. Three hundred thousand megawatts, Swathi had said. What has India promised, how far has it reached, and why is green funding still moving so slowly? The exam asks a lot of old numbers here, so we put the old beside the new. Under the Paris Agreement, every country submitted its own climate promise: called an NDC, Nationally Determined Contribution. India filed its first in twenty fifteen, and a bolder update in twenty twenty-two. The first promise. For every rupee that the country earns, it wants to make less smoke. In the old paper it said a third less by twenty thirty, thirty-three to thirty-five percent. Now it says forty-five. Less smoke per rupee. Does that mean less smoke altogether? Not necessarily. If the country earns twice as much, the smoke can still rise. That's why they call it intensity. The second. Of all power plants that stand in the country, half should work without coal, oil or gas. In the old paper it was forty percent. Then in Glasgow the Prime Minister named five promises at once, the Panchamrit. Besides less smoke per rupee and half the power plants, there were three more. Five hundred thousand megawatts without coal by twenty thirty. That was asked twice, without any options. A billion tonnes less smoke by then than expected. And one day, as much smoke goes up as is caught again. That's net zero. When? Not twenty fifty, like in Europe. Twenty seventy. And from the old paper there's one more promise, trees. Forests that take in two and a half to three billion tonnes more. Now the exam. Less smoke per rupee. More clean power. More forest. Which of these did India promise in twenty fifteen? All three. Old and new. Clean capacity, from forty percent to? And smoke per rupee, from thirty-three to thirty-five percent less, to? Fifty, and forty-five. Even before that there was the national action plan on climate change. It had eight missions, from the sun to the Himalayas. In which year? Two thousand two, two thousand eight, or twenty fourteen? Two thousand eight. Long before the promises. What's green, and what isn't? For that you need a sorting list, a taxonomy. India didn't have one for a long time. It came out on the seventeenth of December twenty twenty-six, from the Finance Ministry. It thinks differently from Europe's list. It says, first of all we have to be able to live with the heat and the floods. Adaptation first. And it has three shelves. On the first lies what makes no smoke at all, or protects people. Solar power, a flood wall. On the second, what makes less smoke, by a clear plan. On the third are the heavy ones, steel and cement. They can't do without smoke yet, but they're on the way. What did that word begin with, the way there? Transition. Yazhini's solar dryer, on which shelf's that? On the first. In the beginning of twenty twenty-three, the Government itself sold green bonds for the first time. In that first year it was sixteen thousand crore. It wants to show others what such a loan costs. The money goes into the State's large pot, the Consolidated Fund. A committee under the Chief Economic Adviser chooses the projects. Coal's out, of course. And one more's out, and that surprises many. Which kind of power? Nuclear power. An independent firm from Norway checked the plan and gave it a colour. Not dark green, only medium green. For a bank, these papers are practical. They count towards SLR, and you can use them for repo. Can banks sell them in the secondary market? Yes, like any other paper of the Government. And now Swathi's own drawer. RBI tells every bank, part of your loans must go to certain people. Priority sector. And clean power's in there, too. A firm that builds a solar plant, or a village that puts up solar street lights. Up to thirty-five crore for one borrower. In the old books it says thirty. And a family that puts panels on its roof, ten lakh. That's stayed the same. A borrower gets twenty-eight crore for a wind plant. Another gets forty. Do they count as priority sector? The first, yes. The second's above the limit, so it's an ordinary large loan. And if the question is, lending to utilities that use non-conventional energy, in which group is it? Export? Housing? Priority sector? Priority sector, under renewable energy. Besides that, the State helps in other ways. Farmers get help for solar pumps, that's PM-KUSUM. It pays for a part of plants that wouldn't pay for themselves, viability gap funding. And there's a mission for green hydrogen. And whoever makes less smoke than he's allowed to may sell the rest. That's the carbon market. Who looks after it? In the options you'll find RBI, SEBI, and the Bureau of Energy Efficiency. The Bureau of Energy Efficiency, BEE. The people who save energy. Now to the pins. At the end of July twenty twenty-six there were three hundred thousand megawatts without coal, in short three hundred gigawatts. Altogether there were about five hundred fifty-two. How many percent is that? Fifty-four percent. So the half has been reached, years earlier than promised. Does more than half of our actual electricity generation come from sun, wind and water, then? No. The sun doesn't shine at night. The coal plant runs day and night. That's the difference between what a plant could do and what it really makes. And the largest part of the three hundred, is it water, wind or sun? The sun, more than half of it. Who gives the money? For clean energy there's a State lender of its own, IREDA. For large, long projects there's NaBFID. And for small firms like Thulir there's SIDBI. A roller mill with twelve people wants to change to solar. A wind park with a thousand crore, and a road for forty years. Who's responsible for whom? SIDBI, IREDA, NaBFID. And why did it take Yazhini five months? Swathi sticks six black pins into the map. Here are the obstacles, she says. First, time. A solar park needs money for twenty years. The aunt gives hers for two. If you build a long loan out of short deposits, what's that called? Asset liability mismatch. For that you need long-term bonds, and lenders like NaBFID. Second, leaves that lie. If somebody claims falsely that his product's good for the environment, what is it? Greenwashing. Against that there's the list now, and somebody who checks. Third, nobody has the figures. How much smoke does Thulir make? Kabir had to guess. RBI's building up a collection for that, with floods, heat and smoke for every district. Fourth, everybody wants to build solar plants, because you can sell current. Nobody wants to build the flood wall. Why not? A wall earns nothing. It only saves you from damage. That's why the list says, adaptation first. Fifth, the money from abroad comes in dollars. Thulir earns rupees. If you hedge against a fall in the rupee, that hedging cost adds three to five percent. Green deposits don't help here, a bank may take them only in rupees. And sixth, what becomes of the town in which everybody lives off the coal mine? If the mine closes, they have nothing and the bank's loans go bad too: so the shift has to be a just transition. A case, five marks. Harit Pumps from Jaipur wants to light up two hundred villages with solar lamps. Bhavesh asks for thirty-eight crore. Kalyani has the file. One. Does the loan of thirty-eight crore fit into the limit for priority sector? No. The limit's thirty-five. Two. Several families want panels, for fifteen lakh each. Fits? No. Ten lakh. Three. Her branch would like to take a green deposit in dollars for it. May it? Not allowed. Rupees. Four. Bhavesh gets an offer from abroad, in dollars, at six percent. What comes on top? The insurance against the exchange rate, three to five percent. Five. On which shelf of India's list are solar lamps? On the first. Six short ones. One. Net zero, in which year? Twenty seventy. Two. How many gigawatts without coal by twenty thirty? Five hundred. Three. When did India's sorting list come out? December twenty twenty-six. Four. Which power is left out of the State's green bonds, besides coal? Nuclear. Five. Help for solar pumps, name? PM-KUSUM. Six. Who runs the carbon market? The Bureau of Energy Efficiency. The trainee asks whether she should take the small pin out again, it's so crooked. No, says Swathi. Before you go: the promises, the two limits, and the six obstacles. Smoke per rupee, half the capacity and five hundred gigawatts. And zero in twenty seventy. Thirty-five crore, and ten lakh for a family. The obstacles are time, lies and missing figures. And the wall, the dollar and the coal town. Which of the six obstacles lies in front of your own branch? Yazhini straightens her pin. On the way out she stops in front of a poster. The thousand largest companies must report on it, it says. A thousand? she asks. What about the thousand and first?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

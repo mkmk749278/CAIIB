@@ -36,7 +36,7 @@ N006 · And in the smaller places there's an assistant. Who names him? In the pa
 N007 · That's wrong as well. The office.
 > 2 C: "✗ not the Government · the OFFICE itself"
 
-N008 · Within how many days after the Act did every office have to name them? For the seventeen things it was a hundred twenty. A hundred.
+N008 · Within how many days of the Act did every office have to name them? For the seventeen mandatory disclosures it was a hundred and twenty days; for naming these officers, a hundred days.
 > 2 C: "100 DAYS"
 
 N010 · What does the assistant do? He only takes it in and passes it on. And that takes time. So how many days are added? Five.
@@ -57,7 +57,7 @@ N015 · The engineer. He then counts as the information officer himself.
 
 ## The two commissions
 
-N016 · Above all of them there are commissions. One for the Centre, one in each State. Who sets up the central one? And here lies the trap.
+N016 · Above all of them sit the Information Commissions — the Central Information Commission for the Centre, and a State Information Commission in each State. Who sets up the central one? And here lies the trap.
 > 3 C: "CENTRAL INFORMATION COMMISSION: set up by ?" · H: 4 s
 
 N017 · The Central Government.
@@ -87,7 +87,7 @@ N024 · Now quickly. The commission's set up by? Its members are appointed by? T
 N025 · The Central Government. The President. The office itself.
 > 3 C: "CENTRAL GOVERNMENT · PRESIDENT · the OFFICE"
 
-N026 · How many are there, besides the chief? Ten.
+N026 · How many Information Commissioners can sit on the Commission, besides the chief? Up to ten.
 > 3 C: "10"
 
 N028 · And where does the central one sit?
@@ -99,7 +99,7 @@ N029 · In Delhi.
 
 ## For how long?
 
-N030 · In old books it says, five years. Since twenty nineteen the Government sets it, and it's set it at how long? Three years.
+N030 · In old books it says five years. Since twenty nineteen the Central Government prescribes the term, and it has fixed it at how long? Three years.
 > 4 C: "65"
 
 N031 · And at the latest until which age? Sixty-five.
@@ -120,7 +120,7 @@ N036 · The Supreme Court.
 N037 · And if he's insolvent, or was convicted?
 > 4 C: "INSOLVENT or convicted → inquiry needed?" · H: 4 s
 
-N038 · Then he can do it without the Supreme Court.
+N038 · Then the President can remove him without a Supreme Court inquiry.
 > 4 C: "✗ directly"
 
 N039 · Once a year the commission writes a report. Before whom is it laid?
@@ -132,7 +132,7 @@ N040 · Parliament.
 
 ## A sheet and ten rupees
 
-N041 · And now her question. In which language may she write it? English, Hindi, and?
+N041 · Now let us come back to Nagaveni's application. In which language may she write it? English, Hindi, or?
 > 5 C: "written in ENGLISH, HINDI or ?" · H: 4 s
 
 N042 · The language of the place. By e-mail as well.
@@ -153,7 +153,7 @@ N046 · Nothing.
 N047 · Mrs. Kulkarni writes, the copies cost two hundred and forty. Nagaveni only pays after twelve days. Do these twelve days count in the thirty that the office has?
 > 5 C: "asked for more FEE, paid 12 days later → do they count in the officer's time?" · H: 4 s
 
-N048 · No. They're taken out.
+N048 · No. Those days are excluded from the thirty days.
 > 5 C: "✗ EXCLUDED"
 
 

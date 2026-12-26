@@ -24,7 +24,7 @@ N003 · Whose money is it, then? And what do the people at the four desks do? Th
 
 ## Not a loan
 
-N004 · First, what is venture capital at all? Swathi's bank gives a loan. It wants interest every month, and a house as security. And if the firm fails, it still wants its money. Charulata gives ten crore and gets shares. If the firm fails, what does she get?
+N004 · First, what exactly is venture capital? Swathi's bank gives a loan. It wants interest every month, and a house as security. And if the firm fails, it still wants its money. Charulata gives ten crore and gets shares. If the firm fails, what does she get?
 > 2 C: "BANK LOAN: interest, instalments, collateral · VENTURE CAPITAL: shares → if the firm FAILS she gets ?" · H: 5 s
 
 N005 · Nothing. She bears the loss with you. But if it goes well, then she wants much more than the bank ever gets. More than from a loan, and more than from shares on the stock exchange.
@@ -42,7 +42,7 @@ N008 · So venture capital means: experts put money into young, unlisted firms w
 N009 · One. High risk and high return. Out of ten firms many die, and one or two must bring back everything.
 > 2 C: "1 HIGH RISK, HIGH RETURN: a few big winners pay for the losses"
 
-N010 · Two. She helps along. She sits on the board, finds a head of sales, rings up customers. An investor who doesn't just pay, but wants to have a say in the product too, what does the exam call that?
+N010 · Two. She helps along. She sits on the board, finds a head of sales, rings up customers. An investor who doesn't just pay, but wants to have a say in the product too, what does the exam call that? Active involvement, or silent partnership?
 > 2 C: "2 board seat, say in strategy, finds people and customers = ?" · H: 5 s
 
 N011 · Active involvement. In the office they say, smart money.
@@ -93,7 +93,7 @@ N024 · And what does Charulata live on? On two numbers, two and twenty. Every y
 
 ## The bar
 
-N025 · But from when on does she get the twenty percent? Think of a high jump. The bar lies at a certain height. Whoever doesn't clear it gets nothing. This bar is the hurdle rate.
+N025 · But from what point does she start earning that twenty percent? Think of a high jump. The bar lies at a certain height. Whoever doesn't clear it gets nothing. This bar is the hurdle rate.
 > 4 S: a high jump bar with a number on it
 
 N026 · First the investors get back all their money. Then they get a minimum return on it, every year, often about eight percent. Only then does the manager get his share of the profit.
@@ -165,7 +165,7 @@ N046 · Associate, principal, partner.
 N047 · And there's a guest at the window with a laptop, the entrepreneur in residence, E-I-R. He once founded two firms himself. The house gives him a desk, he advises the others, and thinks about his third firm. When he founds it, Charulata may look at it first.
 > 5 C: "ENTREPRENEUR IN RESIDENCE ( EIR ): experienced founder, hosted by the fund · advises · house gets the FIRST LOOK at the next firm"
 
-N048 · What does the fund get for the desk?
+N048 · What does the letter R in E-I-R stand for?
 > 5 C: "EIR gets a desk → the fund gets = ?" · H: 5 s
 
 N049 · Residence. He lives in the house for a while, so to speak. The State has a scheme with the same name, under NIDHI, but there young founders get a monthly grant.
@@ -225,10 +225,10 @@ N064 · And for an angel fund it's half a percent of each deal, or fifty thousan
 N065 · Half a percent would be one lakh, and that's more than fifty thousand. So one lakh. A large fund takes the lower, an angel fund the higher.
 > 7 B: "2,00,00,000 × 0.5% = ₹1,00,000 > 50,000 · large fund: LOWER · angel fund: HIGHER"
 
-N066 · Three more things about angel funds. They may only put money into start-ups that don't belong to a large group. If the group sells more than three hundred crore, it's out.
+N066 · Three more things about angel funds. They may only put money into start-ups that don't belong to a large group. If the group has a turnover of more than three hundred crore, it is out.
 > 7 C: "ANGEL FUND → start-ups NOT related to a group with turnover above ₹300 CRORE"
 
-N067 · Old angel funds that had investors without that accreditation have time to change until the end of March twenty twenty-seven. And since July twenty twenty-six they can file their offer paper without a merchant banker.
+N067 · Old angel funds that had investors without that accreditation have time to change until the end of March twenty twenty-seven. And since July twenty twenty-six they can file their offer document without a merchant banker.
 > 7 C: "funds registered up to 10 Sept 2025: time to 31 MARCH 2027 · placement memorandum: no MERCHANT BANKER needed since 14 July 2026"
 
 
@@ -256,7 +256,7 @@ N074 · Two and a half crore.
 > 8 B: "₹2.5 CRORE"
 
 N075 · Four. The fund invests ten crore somewhere, and after a year it gets twelve. The bar is hard, at eight percent, and the share is twenty. What does the manager get?
-> 8 B: "Q4. 12 − 10 = 2 · hurdle 0.80 · (2 − 0.80) × 20% = ?" · H: 13 s
+> 8 B: "Q4. 12 − 10 = 2 · hurdle 0.80 · (2 − 0.80) × 20% = ?" · H: 20 s
 
 N076 · Twenty-four lakh. Two crore profit, less eighty lakh, and twenty percent of the rest.
 > 8 B: "1.20 × 20% = ₹0.24 crore"

@@ -1,6 +1,6 @@
 # C24 · "Thirty-Eight Thousand" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 9/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: C17.1–C17.6 — the Bankers' Books Evidence Act, 2026 (in force 1 October 2026), with the 1891 names as the old answers.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Rukmini (jute bags) paid Mr. Basavanth, a thread dealer, ₹38,000 into his account at the Tungabhadra Traders' Bank; he says it never came and has sued her; see `story_C.md` and `C_status.md`.
@@ -27,7 +27,7 @@ N003 · For a hundred thirty-five years, there was an Act for this from eighteen
 N004 · The year. Bankers' Books Evidence Act, twenty twenty-six. If the question gives you eighteen ninety-one as the law that's in force today, you know better.
 > 2 C: "2026 · the 1891 Act is REPEALED"
 
-N005 · What's a banker's book? The thick one with the leather back, certainly. And a file in a computer? And one that's lying somewhere in a cloud, in Hyderabad?
+N005 · What's a banker's book? The thick leather-bound register, certainly. And a file in a computer? And one that's lying somewhere in a cloud, in Hyderabad?
 > 2 C: "LEDGER · day-book · cash-book · COMPUTER file · record in the CLOUD → bankers' books?" · H: 6 s
 
 N006 · All of them. Written or digital, in the branch or far away. The cloud's only been in there since the new Act.
@@ -105,7 +105,7 @@ N026 · Wrong. It's only proof at first sight.
 N027 · And there was a man called Chandradhar Goswami. A bank came with its book and said, here it says that he owes us money. Nothing else. The Supreme Court asked, and where's the proof that he really got the money? Was the book alone enough to make him pay?
 > 5 C: "CHANDRADHAR GOSWAMI v. GAUHATI BANK, 1967: book entries ALONE make a person liable?" · H: 7 s
 
-N028 · No. Something more is needed. A signed paper, a cheque, a witness. Remember that if you want something from somebody.
+N028 · No. Something more is needed. A signed paper, a cheque, a witness. Remember that when your bank tries to recover a debt from a borrower.
 > 5 C: "✗ needs independent CORROBORATION"
 
 
@@ -144,10 +144,10 @@ N037 · Friday's one, Monday two, Tuesday three. So on Wednesday.
 N038 · In these three days, the bank can also say something. We'll bring the books to the hearing. Or, we don't agree, and here's why. And if the judge wants to be quite sure, the bank adds a sentence, there are no other entries about it in our books.
 > 7 C: "Within the 3 days: offer the books at the trial, or SHOW CAUSE · certificate: 'no other entries'"
 
-N039 · And who pays for all this? The court decides. When does the bank have to pay itself?
+N039 · And who pays for all this? The court decides. When does the bank have to bear those costs itself?
 > 7 C: "COSTS: at the court's discretion · the BANK pays if ?" · H: 5 s
 
-N040 · If it's its own fault, or if it has let things lie. Such an order about costs can be collected like a judgment for money.
+N040 · If it's the bank's own fault, or if it caused unnecessary delay. Such an order about costs can be collected like a judgment for money.
 > 7 C: "its own FAULT or DELAY · enforced like a MONEY DECREE"
 
 N041 · And whoever hands over a copy in good faith can't be sued. That's new too.
@@ -246,5 +246,5 @@ N068 · Next time you put a slip into your pocket, take a photo of it first.
 N069 · There it is, in line fourteen. Thirty-eight thousand, on the nineteenth of August, for the thread dealer. Rukmini puts her finger on it. He'd looked in the wrong account.
 > 10 S: a finger on a line in a printed bank record
 
-N070 · He's ashamed, but he wants to have his lawyer's money back now. They could go on quarrelling for two years. Or they could go to the tent, says Imran.
+N070 · He's ashamed, but he still wants his lawyer's fees back. They could go on quarrelling for two years. Or they could go to the tent, says Imran.
 > 10 C: "Next time: the tent"

@@ -27,7 +27,7 @@ N003 · So today we go through the box. What's each tool for? And at the end you
 N004 · A machine can learn in three ways. Think of three pupils. The first gets exercises with the solutions. That's supervised learning. Four thousand pictures, and under each one it says dry or wet.
 > 2 C: "1 SUPERVISED learning: examples WITH the answer ( labels )"
 
-N005 · The second gets a heap without any solutions. That's unsupervised learning. Nobody tells him anything. He only sorts together what looks alike.
+N005 · The second gets a heap without any solutions. That's unsupervised learning. Nobody tells him anything. He simply groups together items that look alike.
 > 2 C: "2 UNSUPERVISED learning: no labels → finds groups, odd ones"
 
 N006 · The third gets neither. He tries something. If it's good, there's a sweet, if it's bad, there isn't. How does a dog learn to sit?
@@ -51,7 +51,7 @@ N011 · How high will the price of onions be next month? Will this customer pay,
 N012 · Regression, classification.
 > 2 C: "REGRESSION · CLASSIFICATION"
 
-N013 · And two names belong to unsupervised learning, the one without solutions, and the exam likes to swap them. K-means makes groups. P-C-A, principal component analysis, makes many columns into a few.
+N013 · Two names belong to unsupervised learning—the one without labelled answers—and the exam likes to swap them. K-means makes groups. P-C-A, principal component analysis, makes many columns into a few.
 > 2 C: "UNSUPERVISED: K-MEANS = groups ( clusters ) · PCA = fewer columns"
 
 
@@ -78,19 +78,19 @@ N019 · A third way is borrowed from nature. You take a hundred timetables, keep
 
 ## Reading and rules
 
-N020 · Then there's a tool for language, natural language processing, N-L-P. A letter from a farmer comes in. The machine cuts it up into words. It marks, this is a noun, that's a verb. It finds names and places. And at the end it notices something about the farmer's mood. What?
+N020 · Then there's a tool for language, natural language processing, N-L-P. A letter from a farmer comes in. The machine cuts it up into words. It marks the nouns and the verbs. It finds names and places. And at the end it notices the farmer's mood. My dryer has broken for the third time, he writes. Is he pleased, or angry?
 > 4 C: "NATURAL LANGUAGE PROCESSING ( NLP ): cuts into words · marks nouns, verbs · finds names · and at the end ?" · H: 5 s
 
 N021 · That he's angry.
 > 4 C: "the MOOD"
 
-N022 · Marking the parts of speech was asked by itself, POS tagging. And finding the mood is called sentiment analysis. A bank lets it run over its complaints. What does it want to find?
+N022 · And if the letter's only a photo, another tool reads the letters off the picture first. That's optical character recognition, O-C-R. Marking the parts of speech was asked by itself, POS tagging. And finding the mood is called sentiment analysis. A bank lets it run over its complaints. What does it want to find?
 > 4 C: "POS TAGGING = noun, verb, adjective · SENTIMENT ANALYSIS on complaints → finds ?" · H: 5 s
 
 N023 · Who's furious, and has to be rung up first.
 > 4 C: "the ANGRY ones first"
 
-N024 · You know the old doctor with his rules already. An expert system. It has two parts inside, the rules, and a motor that applies them. The motor can run in two directions.
+N024 · You know the old doctor with his rules already. An expert system. It has two parts inside, the rules, and a motor that applies them. The inference engine can run in two directions.
 > 4 C: "EXPERT SYSTEM: KNOWLEDGE BASE ( rules ) + INFERENCE ENGINE"
 
 N025 · Forwards, there's fever and a rash, so what is it? Backwards, I suspect measles, so do the signs fit? Which one starts from the suspicion?
@@ -201,7 +201,7 @@ N055 · But it also missed five that were dry. It said, wet. So altogether forty
 N056 · Eighty-eight point nine percent. That's recall. Have you found everybody?
 > 8 B: "RECALL = 40 ÷ ( 40 + 5 ) = 88.9%"
 
-N057 · Which one is more important? If wet chillies get into the sack as dry, everything goes mouldy. So the yes has to be right. That's which one?
+N057 · Which one is more important? If wet chillies get into the sack as dry, everything goes mouldy. So every positive prediction has to be right. That's which one?
 > 8 C: "a false "dry" spoils the sack → watch PRECISION or RECALL?" · H: 6 s
 
 N058 · Precision. And with a serious illness it's the other way round. There you don't want to miss anybody.
@@ -294,7 +294,7 @@ N083 · Mr. Ponnappa packs everything in again. For each tool, tell me what it's
 N084 · With solutions, without, by reward. A star. N-L-P. Bayes. A pipeline. And precision, together with recall.
 > 11 M: "LEARN: supervised ( classification, regression ) · unsupervised ( K-means, PCA ) · reinforcement | SEARCH: blind, A*, minimax, genetic | READ: NLP, POS tagging, sentiment · expert system, forward, backward · RAG | GUESS: Bayes, fuzzy | RUN: TFX whole chain · Kubeflow containers: portable, reproducible, scalable · AI HUB: Google's parts + private sharing | MINE: FP-Growth tree v. Apriori candidates | TEST: precision = right ÷ said yes · recall = right ÷ really yes · k-fold"
 
-N085 · Think of the last ten people who rang you up. How many did you believe, and how many of them were right? You've just calculated a precision.
+N085 · Think of the last ten people who called you with a tip. How many did you believe, and how many of them turned out right? You've just calculated precision.
 > 11 C: "Your task: work out the PRECISION of one of your own guesses"
 
 N086 · Swathi has written one single sentence into the credit file. The camera is right in eight out of ten cases when it says dry. Good, says Mr. Ponnappa. That's worth more than eleven words. And what do your own colleagues do with all this? He means the people in the bank.

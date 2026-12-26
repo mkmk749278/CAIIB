@@ -36,10 +36,10 @@ N006 · The tamarind, that gives fruit every year, and stays?
 N007 · Yes, it's a part of the land.
 > 2 C: "✓ not standing timber"
 
-N008 · In which other Act did you meet grass and crops, and there as what?
+N008 · You've met grass and crops before, in the Sale of Goods Act. What were they there, land or goods?
 > 2 C: "GRASS, CROPS in the SALE OF GOODS ACT = ?" · H: 4 s
 
-N009 · As goods. It fits together.
+N009 · Goods. It fits together.
 > 2 C: "GOODS"
 
 
@@ -51,7 +51,7 @@ N010 · A sale means, the ownership goes over for a price. Paid, promised, or ha
 N011 · Yes.
 > 3 C: "✓ part paid, part promised"
 
-N012 · And the handshake? Land from what value on needs a registered paper? A hundred rupees.
+N012 · And the handshake? From what value upwards does a sale of land need a registered deed? A hundred rupees.
 > 3 C: "₹100"
 
 N013 · So practically always.
@@ -78,16 +78,16 @@ N018 · Yes, if she can't easily see it for herself.
 N019 · And he shows her all the papers, answers her questions, and pays the taxes up to the day of the sale.
 > 4 C: "also: shows TITLE DEEDS · answers questions · pays TAXES up to the sale"
 
-N020 · And the other way round. She knows that a road's going to be built there, and he doesn't. Because of it the land will be worth double. But that's not about his title. If she knew that he owned more than he thinks?
+N020 · And the other way round. She knows that a road's going to be built there, and he doesn't. Because of it the land will be worth double. But that's not about his title. But say she knew that he owns more than he thinks. Must she say that, or may she keep quiet?
 > 4 C: "buyer knows the seller's RIGHT is larger than he thinks → must say it?" · H: 5 s
 
-N021 · That she must say.
+N021 · That she must say. It's about his title.
 > 4 C: "✓ must DISCLOSE"
 
-N022 · Now to the money. The paper's registered, and she still owes four lakh. The land's hers. What has Rangappa got in his hand?
+N022 · Now to the money. The paper's registered, and she still owes four lakh. The land's hers. Has Rangappa got only her promise, or a right on the land as well?
 > 4 C: "land passed, ₹4 LAKH unpaid → seller has ?" · H: 4 s
 
-N023 · A charge on the land. The law gives it to him by itself.
+N023 · A right on the land. It's called a charge. The law gives it to him by itself.
 > 4 C: "a CHARGE on the land for the unpaid price"
 
 N024 · And the other way round. She's paid eight in advance, and he won't hand over. What has she got for her eight lakh?
@@ -96,13 +96,13 @@ N024 · And the other way round. She's paid eight in advance, and he won't hand 
 N025 · She's got one, too.
 > 4 C: "a CHARGE on the land for what she PAID"
 
-N026 · He keeps half of his land. Who keeps the old deed, for all of it?
+N026 · Suppose he sells only half of his land and keeps the rest. Who keeps the original title deed covering the whole land?
 > 4 C: "seller keeps PART of the land → who keeps the DEEDS?" · H: 4 s
 
 N027 · He does. She may see them.
 > 4 C: "the SELLER"
 
-N028 · And if he sells it all in three pieces, to three people?
+N028 · And if he sells it all in three pieces, to three people? Do the deeds go to the one who paid first, or to the one with the most valuable piece?
 > 4 C: "sold in 3 lots → deeds go to ?" · H: 4 s
 
 N029 · To the one who buys the most valuable piece.
@@ -126,10 +126,10 @@ N033 · Specific. She writes, I pledge you all my land wherever it is. Is that e
 N034 · No. It has to be a certain one.
 > 5 C: "✗ must be SPECIFIC"
 
-N035 · Also for a loan that's only coming? For an old debt?
+N035 · May it only be for a loan that's paid out today? Or also for one that's still coming, and for an old debt?
 > 5 C: "for a FUTURE loan? an OLD debt?" · H: 4 s
 
-N036 · For both.
+N036 · Also for those two.
 > 5 C: "✓ both"
 
 N037 · Whoever gives is the mortgagor. Whoever receives, the mortgagee. Nagaveni gives her land for the loan. What's she, and what's the bank?
@@ -147,7 +147,7 @@ N040 · Pledge, hypothecation, mortgage.
 
 ## The paper for it
 
-N041 · From a hundred rupees on, what does it need? You know the first thing. And how many witnesses?
+N041 · For a mortgage of a hundred rupees or more, what does it need? You already know the first requirement—and how many witnesses, one or two?
 > 6 C: "MORTGAGE from ₹100: registered, signed by MORTGAGOR, + ? WITNESSES" · H: 4 s
 
 N042 · At least two.
@@ -156,10 +156,10 @@ N042 · At least two.
 N043 · And one single kind needs no registration at all. The one where only the title deeds are laid down. You'll see that in the class after the next one.
 > 6 C: "exception: DEPOSIT OF TITLE DEEDS → no registration"
 
-N044 · Do the two witnesses have to be there at the same time?
+N044 · Do the two witnesses have to be there at the same time, or may they come one after the other?
 > 6 C: "both WITNESSES present at the SAME time?" · H: 4 s
 
-N045 · No. Each of them must've seen her sign, or heard from her that it's her signature.
+N045 · One after the other is enough. Each of them must've seen her sign, or heard from her that it's her signature.
 > 6 C: "✗ each saw the signing, or she acknowledged it"
 
 N046 · And if you could've known something, and didn't want to look? Then the law says you knew it. That's constructive notice.
@@ -168,16 +168,16 @@ N046 · And if you could've known something, and didn't want to look? Then the l
 
 ## Once a mortgage
 
-N047 · Five years later she's paid back everything. She says, now give me my papers. What's this right called?
+N047 · Five years later she's paid back everything. She says, now give me my papers. Is this right called foreclosure, or redemption?
 > 7 C: "all PAID → gets back deeds and land = right of ?" · H: 4 s
 
 N048 · Redemption, section sixty.
 > 7 C: "REDEMPTION ( section 60 )"
 
-N049 · Your loan paper has a small sentence at the bottom. If she's one day late, the grove belongs to the bank for ever. Is this sentence worth anything?
+N049 · Your loan paper has a small sentence at the bottom. If she's one day late, the grove belongs to the bank for ever. Does this sentence count, or is it void?
 > 7 C: ""one day LATE, the grove is ours for ever" → valid?" · H: 5 s
 
-N050 · Nothing. You can't put a chain on this right. That's called a clog.
+N050 · It's void. You can't put a chain on this right. That's called a clog.
 > 7 C: "✗ a CLOG on REDEMPTION is VOID"
 
 N051 · There's an old saying for it. Once a mortgage, always a mortgage.
@@ -195,7 +195,7 @@ N054 · She has two mortgages with you, on the grove and on the shop. May she re
 N055 · Yes, unless something else was agreed.
 > 7 C: "✓ separately or together ( section 61 )"
 
-N056 · A wrong option says, section sixty-one abolishes mortgages. You know better now.
+N056 · In the exam, a wrong option says section sixty-one abolishes mortgages—in fact, section sixty-one only abolishes consolidation, letting her redeem one mortgage alone.
 > 7 C: "✗ "section 61 abolishes mortgages""
 
 N057 · And if three brothers own the land together? May one of them redeem only his third?
@@ -210,7 +210,7 @@ N059 · May she look at her deeds in the meantime, and copy them?
 N060 · She may, at her own cost.
 > 7 C: "✓ at her COST"
 
-N061 · And may a neighbour ask by the Right to Information, show me Nagaveni's mortgage papers?
+N061 · And can a neighbour file a Right to Information request asking to see Nagaveni's mortgage papers?
 > 7 C: "neighbour asks under RTI for her MORTGAGE file → bank gives it?" · H: 4 s
 
 N062 · No. You hold them in trust for her.

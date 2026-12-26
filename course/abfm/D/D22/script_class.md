@@ -45,7 +45,7 @@ N009 · And SEBI counts other colours as green, too. Blue is for water, yellow f
 
 ## The report of the thousand
 
-N010 · Now to rank eight hundred seventy. Every large listed company has to write a report every year on people, nature and honest management. Four letters, B-R-S-R.
+N010 · Now to rank eight hundred seventy. Every large listed company has to file an annual report on people, nature and governance—B-R-S-R, Business Responsibility and Sustainability Reporting.
 > 3 C: "BRSR = BUSINESS RESPONSIBILITY and SUSTAINABILITY REPORT"
 
 N011 · Who has to? The largest listed companies, by the market value of their shares. The first hundred fifty, the first five hundred, or the first thousand?
@@ -69,7 +69,7 @@ N016 · The report has three parts. Who are you? How do you manage it? And then,
 N017 · And Yazhini's question. The thousand and first?
 > 3 C: "company no. 1,001 → must report?" · H: 4 s
 
-N018 · Needn't. It may, if it likes. But there's a trap in the other direction. Thulir isn't listed at all, and still gets forty questions.
+N018 · It doesn't have to—it's voluntary if it wants to. But there's a trap in the other direction. Thulir isn't listed at all, and still gets forty questions.
 > 3 C: "✗ not mandatory, may be voluntary"
 
 N019 · Because the report also asks for the suppliers. Whoever supplies two percent or more of a company's purchases is in the chain.
@@ -87,7 +87,7 @@ N022 · The report, yes. The core, not at the start.
 
 ## Funds with a conscience
 
-N023 · A teacher wants to put money into shares, but not into tobacco. For people like her there are E-S-G funds. SEBI allows six kinds. Exclusion leaves out what's bad. Best in class picks the best of every trade. Impact wants to change something.
+N023 · A teacher wants to put money into shares, but not into tobacco. For people like her there are E-S-G funds. SEBI allows six kinds—for example, exclusion leaves out what's bad, best-in-class picks the top performers in each sector, and impact funds aim to create measurable change.
 > 4 C: "ESG FUNDS, 6 kinds: EXCLUSION · best in class · integration · IMPACT · sustainable goals · TRANSITION"
 
 N024 · A fund says, no tobacco, no weapons, everything else is fine. Which kind?
@@ -150,7 +150,7 @@ N041 · Nuclear power. Everybody forgets that one. It's the same in the Governme
 N042 · In twenty twenty-four R-B-I also wrote a draft. Banks are to report on the climate, by the four pillars that you know. It's a draft. In the exam, look whether it says draft.
 > 5 C: "DRAFT, February 2024: climate DISCLOSURE by banks · governance, strategy, risk management, metrics · not for RRBs, payments banks, local area banks"
 
-N043 · And so that the watchmen don't contradict each other, all five are to sit at one table. R-B-I, SEBI, the one for insurance, the one for pensions. And the one in GIFT City?
+N043 · And so that the watchmen don't contradict each other, all five are to sit at one table. R-B-I, SEBI, I-R-D-A-I for insurance, P-F-R-D-A for pensions. And the one in GIFT City?
 > 5 C: "JOINT COMMITTEE under India's taxonomy: RBI · SEBI · IRDAI · PFRDA · ?" · H: 5 s
 
 N044 · I-F-S-C-A.
@@ -168,7 +168,7 @@ N046 · And for bridges and hospitals that don't fall down in the next storm the
 N047 · Disaster.
 > 6 C: "DISASTER · 2019"
 
-N048 · And the exam asks about the big climate conference that's held every year. What's its main message? Money for the climate has to come from many, from states and from private firms, and it has to flow faster.
+N048 · And the exam asks about C-O-P, the big global climate conference held every year. What's its main message? Money for the climate has to come from many, from states and from private firms, and it has to flow faster.
 > 6 C: "climate conferences, key message: MOBILISE more climate FINANCE, public + private, together"
 
 N049 · SECI you know. The Solar Energy Corporation buys power from the solar parks and sells it on to the States. So both have a safe contract.
@@ -226,7 +226,7 @@ N064 · It's part of the value chain, from two percent on.
 ## The quick round
 
 N065 · Six short ones. One. B-R-S-R, which watchman?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N066 · SEBI.
 > 8 C: "SEBI"
@@ -243,14 +243,14 @@ N069 · Three. How many banks did R-B-I ask in twenty twenty-two?
 N070 · Thirty-four.
 > 8 C: "34"
 
-N071 · Four. Where's the Solar Alliance at home?
+N071 · Four. Where is the International Solar Alliance headquartered?
 > 8 C: "Q4. = ?" · H: 4 s
 
 N072 · Gurugram.
 > 8 C: "GURUGRAM"
 
 N073 · Five. Less capital for green loans, yes or no?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N074 · No.
 > 8 C: "✗"

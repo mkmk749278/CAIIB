@@ -54,7 +54,7 @@ N012 · At the end of the name there has to be something. What?
 N013 · Limited Liability Partnership, or LLP.
 > 3 C: ""LIMITED LIABILITY PARTNERSHIP" or "LLP""
 
-N014 · Can she have a name kept for her? Yes. With a company it was for twenty days. Here it's three months.
+N014 · Can she reserve a name in advance? Yes. With a company it was for twenty days. Here it's three months.
 > 3 C: "3 MONTHS"
 
 N016 · There's a Kite Graphic LLP in Pune already, and a trade mark Kite as well. May they have it?
@@ -66,7 +66,7 @@ N017 · Not allowed.
 N018 · And if it's got through all the same? The owner of the trade mark has three years. And the LLP then has three months to change it.
 > 3 C: "trade mark owner: 3 YEARS to complain · LLP: 3 MONTHS to change"
 
-N019 · Two boys at the bus station write LLP on their board, and there isn't one. What can that cost them?
+N019 · Two boys at the bus station write LLP on their board, and there isn't one. Is that only a joke, or does it cost them money?
 > 3 C: "writes "LLP" without being one → ?" · H: 4 s
 
 N020 · That costs them from fifty thousand up to five lakh.
@@ -87,7 +87,7 @@ N023 · And on each bill of Kite there stand four things. The name, the address,
 N024 · Why's this important for a bank?
 > 4 C: "why does a BANKER care?" · H: 4 s
 
-N025 · You see at once whom you can't hold on to. The partners.
+N025 · You see at once whom you cannot hold personally liable. The partners.
 > 4 C: "you see that PARTNERS aren't personally liable"
 
 
@@ -99,11 +99,11 @@ N026 · Now the second one. Who can turn into an LLP? A firm. A private company.
 N027 · Only if it isn't listed.
 > 5 C: "only UNLISTED · ✗ LISTED"
 
-N028 · For the firm it's section fifty-five. And for each of the three there's its own page at the back of the Act, a schedule. The firm's in the second schedule, the private company in the third, the unlisted public one in the fourth.
-> 5 C: "SCHEDULES: FIRM = 2nd · PRIVATE = 3rd · UNLISTED PUBLIC = 4th"
+N028 · For the firm it's section fifty-five. And for each of the three there's its own page at the back of the Act, a schedule. They're the second, the third and the fourth schedule, and they go from small to large.
+> 5 C: "3 SCHEDULES, from small to large: 2nd · 3rd · 4th"
 
-N029 · Three may turn into an LLP, says the Act, in the second, the third and the fourth schedule. Which kind stands in which?
-> 5 C: "2nd = ? · 3rd = ? · 4th = ?" · H: 5 s
+N029 · Three may turn into an LLP, an unlisted public company, a firm, and a private company. Which one stands in the second, which in the third, and which in the fourth?
+> 5 C: "2nd = ? · 3rd = ? · 4th = ?" · H: 7 s
 
 N030 · Firm, private, unlisted public.
 > 5 C: "FIRM · PRIVATE · UNLISTED PUBLIC"
@@ -120,7 +120,7 @@ N033 · May Raghu come in later?
 N034 · Then he may.
 > 5 C: "✓"
 
-N035 · And a private company? The same thing with the shareholders. And there's one more condition, for you. The bank has a mortgage on the factory. Can it change over all the same?
+N035 · And a private company? The same thing with the shareholders. And there's one more condition, for you. The bank has a mortgage on the factory. Can it change over all the same, or must the charge go first?
 > 5 C: "PRIVATE company: ALL shareholders become partners + bank has a CHARGE on its assets → conversion?" · H: 5 s
 
 N036 · Not as long as there's a charge on it.
@@ -135,7 +135,7 @@ N038 · No. That condition isn't on the page for firms.
 
 ## What happens to the lorry
 
-N039 · The Registrar gives him his certificate. And at this moment the lorry goes over, the house too, and the good name. Does he need a new deed of sale for the house?
+N039 · The Registrar gives him his certificate. And at that moment the lorry transfers automatically, along with the house and the goodwill. Does he need a new deed of sale for the house?
 > 6 C: "lorry, house, goodwill, DEBTS → pass to the LLP → separate deed needed?" · H: 5 s
 
 N040 · No. Everything goes over by itself. Things that can be touched, and things that can't.
@@ -183,7 +183,7 @@ N053 · So what do you do, before you give the next one?
 N054 · Personal guarantees.
 > 7 C: "personal GUARANTEES of the partners"
 
-N055 · And so that everybody notices it, each letter has to say for how long, we used to be a firm? Twelve months.
+N055 · And so that everyone notices, every official letter must state that it used to be a firm—for how long? Twelve months.
 > 7 C: "12 MONTHS"
 
 
@@ -264,7 +264,7 @@ N079 · Dissolved.
 
 ## New letters on the lorry
 
-N080 · The painter paints three letters on the lorry behind the name. The third brother came along, after a long talk and much coffee. Tell me the numbers of the birth, who can change, the one sentence, and what happens to the old debts.
+N080 · The painter paints three letters on the lorry behind the name. The third brother came along, after a long talk and much coffee. Tell me the key incorporation numbers, who can convert, the main partner rule, and what happens to the old debts.
 > 10 C: "BIRTH: 2 / 14 DAYS / 3 MONTHS? · who can CONVERT? · the SENTENCE? · OLD debts?" · H: 22 s
 
 N081 · Two people, fourteen days, a name for three months. A firm, a private company, an unlisted public one. All of them and nobody else. And for the old debts they stay liable.

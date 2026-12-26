@@ -66,7 +66,7 @@ N015 · Are these principles a law?
 N016 · Voluntary. But if you don't keep to them, hardly anybody buys your paper. What they want is openness and honesty in the market.
 > 3 C: "VOLUNTARY · aim: TRANSPARENCY and INTEGRITY"
 
-N017 · They have four building stones. You know them already from the green loan. What's the money used for? How do you choose the project? Where's the money until then? And when it's spent, what do you owe the buyers every year?
+N017 · They have four building blocks. You know them already from the green loan. What's the money used for? How do you choose the project? Where's the money until then? And when it's spent, what do you owe the buyers every year?
 > 3 C: "4 COMPONENTS: 1 USE of proceeds · 2 project EVALUATION and SELECTION · 3 MANAGEMENT of proceeds · 4 = ?" · H: 5 s
 
 N018 · A report. That's the fourth stone, reporting.
@@ -78,7 +78,7 @@ N019 · And what may it be for? The climate, either by less smoke or by better p
 N020 · The population.
 > 3 C: "✗ CHANGE IN DEMOGRAPHY"
 
-N021 · Two words here sound learned and are quite simple. Less smoke, that's mitigation. A higher wall against the flood, that's adaptation. Planting rice that can bear salt water, which one's that?
+N021 · Two words here sound technical, but they are actually quite simple. Less smoke, that's mitigation. A higher wall against the flood, that's adaptation. Planting rice that can bear salt water, which one's that?
 > 3 C: "MITIGATION: less warming · ADAPTATION: live with it · salt-proof rice = ?" · H: 5 s
 
 N022 · Adaptation.
@@ -111,7 +111,7 @@ N028 · Metrics and targets.
 N029 · And R-B-I? It sits in a club too. In it are central banks and supervisors who ask, can the climate make our banks fall? The club's called N-G-F-S, the Network for Greening the Financial System.
 > 5 C: "NGFS: NETWORK FOR GREENING THE FINANCIAL SYSTEM · central banks and supervisors · founded December 2017"
 
-N030 · R-B-I joined in April twenty twenty-one. This club writes three stories about the future. The first is orderly, everybody begins now, slowly and step by step. The second is disorderly, everybody sleeps, and then it has to go very fast. The third is called hot house world. What do you think, what happens in that one?
+N030 · R-B-I joined in April twenty twenty-one. This club writes three stories about the future. The first is orderly, everybody begins now, slowly and step by step. The second is disorderly, everybody sleeps, and then it has to go very fast. The third is called hot house world. What do you think happens in that one?
 > 5 C: "RBI joined 23 APRIL 2021 · 3 SCENARIOS: 1 ORDERLY · 2 DISORDERLY, late and sudden · 3 HOT HOUSE WORLD = ?" · H: 5 s
 
 N031 · Nobody does anything, and it gets hotter and hotter.
@@ -135,7 +135,7 @@ N035 · The smoke out of your own fire, your generator, is called scope one. The
 N036 · And then there's the smoke of everybody whom you deal with. For a bank, these are its borrowers. The brick kiln, the lorries, the cement works. All these are scope three. Which one's the largest in a bank?
 > 6 C: "SCOPE 3: the whole chain, for a bank its BORROWERS → largest = ?" · H: 5 s
 
-N037 · The third, by a long way. For this smoke, which you've paid for as it were, there's a way of counting, called P-C-A-F.
+N037 · The third, by a long way. For this smoke that your bank has funded, there's a way of counting called P-C-A-F.
 > 6 C: "SCOPE 3 = FINANCED EMISSIONS · counted by PCAF"
 
 N038 · Now Thulir as a firm. A farmer who buys its dryer burns coal in it. The firm's own lorry burns diesel. And it buys electricity. Which scope is each of them for Thulir?
@@ -150,7 +150,7 @@ N040 · For large projects, a dam or a mine, many banks have promised each other
 
 ## Europe's list, and fifteen
 
-N041 · And Europe has made a law, with a sorting list of what's green. There are six aims on it. Something's green if it helps one of them, and does no serious harm to the five others.
+N041 · And Europe has made a law with a classification list of what counts as green. There are six aims on it. Something's green if it helps one of them, and does no serious harm to the five others.
 > 7 C: "EU TAXONOMY: 6 aims · helps one, NO SIGNIFICANT HARM to the others · minimum social safeguards · binding LAW"
 
 N042 · A dam gives clean power. For that a rare fish dies out. Green by this list?

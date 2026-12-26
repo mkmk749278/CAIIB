@@ -1,6 +1,6 @@
-# D34b · "A Key with a Name on It" · CLASS EDITION (r1, with cue sheet)
+# D34b · "A Key with a Name on It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 9 / 8 · Gemini 3 r2: 9 / 8.5 / 9 / 9; their points mended
 - Syllabus: D27.2 to D27.4 — IT Act: attribution, acknowledgement, dispatch and receipt; Controller, certifying authorities, certificates, duties of subscribers.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Nagaveni (she); Raghu (he); Kavya (she); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · The same thing's needed on the screen. Somebody who vouches for the key.
 
 ## Two storeys
 
-N004 · On the lower storey there's somebody whom you can go to. You show who you are, and he gives you a certificate. This public key belongs to Lydia. That's the certifying authority.
+N004 · At the first level, there is an authority you can go to. You prove who you are, and it issues you a certificate. This public key belongs to Lydia. That's the certifying authority.
 > 2 C: "CERTIFYING AUTHORITY: gives the CERTIFICATE "this public key belongs to LYDIA""
 
 N005 · And above it there's one for the whole country, who gives them their licence and watches their work. What's he called?
@@ -63,10 +63,10 @@ N014 · Subscriber.
 N015 · Whoever wants to become a certifying authority has to apply to the Controller, with a fee of at most twenty-five thousand. He may say no, but first he's got to hear him.
 > 3 C: "licence: apply to the CONTROLLER, fee up to ₹25,000 · refusal only after HEARING"
 
-N016 · When it runs out he has to come back in time. How many days before? Forty-five.
+N016 · Before the licence expires, he must apply for renewal in time. How many days before? Forty-five.
 > 3 C: "45 DAYS"
 
-N018 · And if something looks wrong? For how many days may the Controller stop the licence without hearing him first? Ten.
+N018 · And if something looks wrong? For how many days may the Controller suspend the licence without hearing him first? Ten.
 > 3 C: "10 DAYS"
 
 N020 · And if a certifying authority stops Lydia's certificate? There it's a little longer. Fifteen.
@@ -78,7 +78,7 @@ N022 · Ten and fifteen. What's what?
 N023 · The licence, the certificate.
 > 3 C: "LICENCE · CERTIFICATE"
 
-N024 · Where can everybody see that a licence is gone?
+N024 · Where can everybody see that a licence has been suspended or revoked?
 > 3 C: "licence STOPPED → everybody sees it where?" · H: 4 s
 
 N025 · On a website that's open day and night.
@@ -123,13 +123,13 @@ N036 · Report it.
 
 ## Whose e-mail's that?
 
-N037 · Now to the e-mails themselves. Raghu's assistant sends an order from the company's address, and was allowed to. Whose order is it?
+N037 · Now let us move to electronic records and e-mails themselves. Raghu's assistant sends an order from the company's address with proper authorisation. Whose order is it?
 > 5 C: "sent by an AUTHORISED assistant → whose order?" · H: 4 s
 
 N038 · The company's.
 > 5 C: "the COMPANY'S ( section 11 )"
 
-N039 · And a machine orders by itself each night, as it was told to. Whose message is that?
+N039 · And a computer system places an order automatically each night, as it was programmed to. Whose message is that?
 > 5 C: "MACHINE orders automatically → whose?" · H: 4 s
 
 N040 · Also the company's.

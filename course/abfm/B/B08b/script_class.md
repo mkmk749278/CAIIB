@@ -33,10 +33,10 @@ N005 · Nine hundred, plus one hundred and twenty, minus eighty. Nine hundred an
 N006 · Many students mix the two up. Think of your kitchen. What you want to have left over, you must buy in addition. What is already there, you don't need to buy.
 > 2 C: "+ closing · − opening (✗ the other way)"
 
-N007 · And now the steel. Six kilos for each pump. Five thousand six hundred and forty. At the end six hundred kilos should be left, and four hundred and forty are there already. So she must buy five thousand eight hundred kilos.
+N007 · And now the steel. Each pump needs six kilos, so nine hundred and forty pumps need five thousand six hundred and forty kilos. Add six hundred kilos to keep at the end, and subtract the four hundred and forty already in stock, so she must buy five thousand eight hundred kilos.
 > 2 B: "940 × 6 = 5,640 · 5,640 + 600 − 440 = 5,800 kg to BUY"
 
-N008 · The same thought, only one step lower. That's the materials budget. Beside it stand the budget for wages, and the one for the factory costs.
+N008 · The same thought, only one step lower. That's the materials budget. Alongside it sit the wages budget and the factory costs budget.
 > 2 C: "Production → MATERIALS · DIRECT LABOUR · FACTORY OVERHEAD budgets"
 
 N009 · And selling costs something too, commission and offices. All together it gives a budgeted profit and loss account.
@@ -81,7 +81,7 @@ N019 · Shailaja's dealers don't pay at once. Twenty per cent pay straight away,
 N020 · In April she sells for a hundred lakh, in May for a hundred and twenty, in June for a hundred and fifty. How much money comes in June?
 > 4 C: "April 100 · May 120 · June 150 (₹ lakh) → cash in June?" · H: 24 s
 
-N021 · Of June thirty, of May sixty, of April thirty. A hundred and twenty.
+N021 · Thirty lakh comes from June, sixty from May, and thirty from April. That makes a hundred and twenty lakh.
 > 4 B: "20% × 150 + 50% × 120 + 30% × 100 = 30 + 60 + 30 = ₹120 L"
 
 N022 · The books say one hundred and fifty, the cash box one hundred and twenty. And she must buy the steel now. In June one hundred and twenty-eight go out.
@@ -96,7 +96,7 @@ N024 · But Dattatreya never wants to go below ten. That's his minimum. So three
 N025 · And because he knows it already in March, he calls his banker Tejas in March. Not on the thirtieth of June.
 > 4 C: "Deficit seen early → credit line in time · surplus → invest or repay"
 
-N026 · What may never stand in a cash budget? Depreciation. Nobody ever gets it paid out. The same with bad debts, money that a dealer will never pay.
+N026 · What can never go into a cash budget? Depreciation, because no cash is actually paid out to anyone. The same with bad debts, money that a dealer will never pay.
 > 4 C: "✗ DEPRECIATION, amortisation · ✗ bad debts · ✗ accrued but unpaid expenses"
 
 N027 · But the new machine is in it, in the month in which it is paid. So are taxes and dividends.
@@ -141,7 +141,7 @@ N038 · The gap is sixty lakh. Fifteen is her margin money, and forty-five comes
 
 ## How sure is the price?
 
-N039 · In the beginning you only have an idea. There the estimate may be off by thirty-five per cent, up or down. Order of magnitude, it's called.
+N039 · Now, how accurate is that project cost estimate? In the beginning you only have an idea, so the estimate may be off by thirty-five per cent, up or down. Order of magnitude, it's called.
 > 6 C: "ORDER OF MAGNITUDE: ± 35% · idea only"
 
 N040 · With first drawings it's fifteen. And with every screw on paper it's five. That's the definitive estimate.
@@ -153,8 +153,8 @@ N041 · Thirty-five, fifteen, five. The more you know, the narrower.
 N042 · And when it's built, you ask, did we stay within it? This is cost efficiency. What the budget allowed, divided by what was really spent. Sixty-three lakh allowed, sixty spent. One hundred and five per cent. More than a hundred is good here.
 > 6 B: "COST EFFICIENCY = ALLOWED ÷ ACTUAL × 100 = 63 ÷ 60 × 100 = 105% → under budget"
 
-N043 · And one last ratio, and it was asked with a small trap in it. Gross profit is net sales less the cost of the goods, and one divides it by the net sales. Sales eight lakh forty thousand. Forty thousand came back. The goods cost five lakh twenty thousand. The gross profit ratio?
-> 6 C: "Sales ₹8,40,000 · returns ₹40,000 · cost of goods ₹5,20,000 → gross profit ratio?" · H: 22 s
+N043 · Before we wrap up the numbers, here is one last ratio from the profit side, and the exam often puts a small trap in it. Gross profit is net sales minus the cost of goods, and you divide that by net sales. Sales eight lakh forty thousand. Forty thousand came back. The goods cost five lakh twenty thousand. The gross profit ratio?
+> 6 C: "Sales ₹8,40,000 · returns ₹40,000 · cost of goods ₹5,20,000 → gross profit ratio?" · H: 28 s
 
 N044 · First take off the returns, eight lakh. Two lakh eighty thousand is left. Thirty-five per cent.
 > 6 B: "NET SALES 8,00,000 − 5,20,000 = 2,80,000 · 2,80,000 ÷ 8,00,000 = 35%"
@@ -162,7 +162,7 @@ N044 · First take off the returns, eight lakh. Two lakh eighty thousand is left
 
 ## Case: Gudibande Stoves
 
-N045 · Five marks from the little fort town. Yashoda builds stoves for hostels. In July she wants to sell three hundred. Twenty-five should be left over, forty-five are there.
+N045 · Now let's try a five-mark case study. Yashoda builds stoves for hostels. In July she wants to sell three hundred. Twenty-five should be left over, forty-five are there.
 > 7 C: "Case · Gudibande Stoves · Yashoda, Hanif · July: sales 300 · closing 25 · opening 45"
 
 N046 · Her sales were fifty lakh in June and sixty in July. Forty per cent pay at once, the others one month later. She must pay out sixty lakh in July, and ten were in the box.
@@ -175,7 +175,7 @@ N048 · Two hundred and eighty.
 > 7 B: "300 + 25 − 45 = 280"
 
 N049 · Question two. With fifty lakh in June, sixty in July, and forty per cent paying at once, how much money comes in July?
-> 7 C: "2. Receipts in July?" · H: 16 s
+> 7 C: "2. Receipts in July?" · H: 22 s
 
 N050 · Twenty-four and thirty. Fifty-four lakh.
 > 7 B: "40% × 60 + 60% × 50 = 24 + 30 = ₹54 L"

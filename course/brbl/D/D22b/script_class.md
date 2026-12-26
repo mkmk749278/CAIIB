@@ -51,7 +51,7 @@ N010 · Three years.
 N011 · What's a big one? From ten lakh, or from one per cent of the turnover, whichever is lower.
 > 3 C: "BIG = from ₹10 LAKH or 1 % of TURNOVER, whichever is LOWER"
 
-N012 · A company has a turnover of six crore. From which sum on is it big?
+N012 · A company has a turnover of six crore. From what amount does it count as a big fraud?
 > 3 B: "1 % of 6,00,00,000 = ? · against ₹10 LAKH → limit = ?" · H: 9 s
 
 N013 · Six lakh. It's lower than ten.
@@ -72,7 +72,7 @@ N017 · No.
 
 ## The road to the purse
 
-N018 · Now section thirty-five, the damages. The teacher from Nagpur. She paid in fifty thousand, and now the shares are worth eight. From whom can she get the damage? Only from the company?
+N018 · Now section thirty-five, the damages. The teacher from Nagpur. She paid fifty thousand, and now the shares are worth eight. From whom can she claim compensation? Only from the company?
 > 4 C: "CIVIL ( section 35 ): she lost money → may claim from ?" · H: 5 s
 
 N019 · From all of them. The company, the directors, the promoters. And the expert who said yes to it.
@@ -90,7 +90,7 @@ N022 · Another one says, it came out without my knowledge. Is that enough?
 N023 · Not by itself. He must also have told the public at once.
 > 4 C: "+ gave PUBLIC NOTICE at once"
 
-N024 · And a third one trusted the report of an expert, and with good reason.
+N024 · And a third director is also out of it if he trusted an expert's report with good reason.
 > 4 C: "trusted a competent EXPERT with good reason → ✓ defence"
 
 N025 · And if it was all done on purpose, in order to cheat people? How much do they pay then?
@@ -120,16 +120,16 @@ N031 · No. Together, as a group, by a class action.
 
 ## And also at your counter
 
-N032 · Now section thirty-six, and it's easily read over, although it's about the bank. Whoever tricks people with false promises into putting in money is punished for fraud. And also whoever tricks a bank into a loan.
+N032 · Now section thirty-six, which students easily skip, even though it is directly about banks. Whoever tricks people with false promises into putting in money is punished for fraud. And also whoever tricks a bank into a loan.
 > 6 C: "false statements to INDUCE: investment or a bank LOAN → FRAUD ( section 36 )"
 
-N033 · A company gives you a false balance sheet for a credit limit. Which punishment threatens there?
+N033 · A company gives you a false balance sheet for a credit limit. Which punishment applies there?
 > 6 C: "FALSE balance sheet for a bank LIMIT → punished under ?" · H: 4 s
 
 N034 · Four hundred forty-seven, too.
 > 6 C: "SECTION 447"
 
-N035 · And on the other side of the counter somebody applies for shares under five invented names, so that he gets more. Is that fraud, too?
+N035 · And on the share-application side too, suppose somebody applies for shares under five invented names so that he gets more. Is that fraud, too?
 > 6 C: "applies under INVENTED names, or many times in different names → ?" · H: 4 s
 
 N036 · That's fraud as well. And this warning has to be printed on every application form.

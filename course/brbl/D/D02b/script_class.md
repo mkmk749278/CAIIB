@@ -36,10 +36,10 @@ N006 · He can also show it without words. If the new instalment's exactly four 
 N007 · But he's said nothing. Put it wherever you like. Now the second word belongs to the bank. May it take the old one, for which it can't sue any more?
 > 2 C: "payer silent → STEP 2: the BANK chooses → even a TIME-BARRED debt?" · H: 5 s
 
-N008 · Yes. It mustn't be a forbidden debt, that's all.
+N008 · Yes. It just must not be an unlawful debt, that is all.
 > 2 C: "✓ any LAWFUL debt, even time-barred"
 
-N009 · And if nobody says anything, neither he nor the bank?
+N009 · And if nobody says anything, neither he nor the bank? Does the oldest debt go first, or the biggest?
 > 2 C: "both SILENT → STEP 3 = ?" · H: 4 s
 
 N010 · Then the calendar decides. The oldest debt first.
@@ -48,13 +48,13 @@ N010 · Then the calendar decides. The oldest debt first.
 N011 · This third step has a famous name in banks. In a running account there's money going out and coming in every day. Every payment in wipes out the oldest payment out. Clayton's rule.
 > 2 C: "CLAYTON'S RULE: in a RUNNING ACCOUNT each credit clears the OLDEST debit"
 
-N012 · Say on the first of the month twenty thousand go out, on the fifth thirty thousand. On the tenth, twenty-five thousand come in. How much of the first one's still open, and how much of the second?
+N012 · Say on the first of the month twenty thousand goes out, and on the fifth thirty thousand goes out. On the tenth, twenty-five thousand comes in. How much of the first one's still open, and how much of the second?
 > 2 B: "debits: 1st ₹20,000 · 5th ₹30,000 · credit 10th ₹25,000 → left: 1st = ? · 5th = ?" · H: 11 s
 
 N013 · Nothing of the first. Of the second, twenty-five thousand.
 > 2 B: "20,000 paid · 5,000 to the next → 0 and ₹25,000"
 
-N014 · Two debts of the same day, six thousand and three thousand. Three thousand come in, and nobody says anything. How's it divided?
+N014 · Two debts of the same day, six thousand and three thousand. Three thousand come in, and nobody says anything. Is it divided half and half, or by their size? And how much goes to each?
 > 2 B: "same date: ₹6,000 and ₹3,000 · payment ₹3,000 → ? and ?" · H: 9 s
 
 N015 · By their size. Two to one. Two thousand and one thousand.
@@ -81,10 +81,10 @@ N020 · And if only the bank writes, from today your interest's higher?
 N021 · No. It takes everybody who's in it.
 > 3 C: "✗ needs ALL parties"
 
-N022 · A creditor may also be generous. He may let you off a part, or give you more time, or take a cow in place of money. Does he have to get something for that?
+N022 · A creditor may also be generous. He may waive part of the debt, give you more time, or accept a cow in place of money. Does he have to get something in return, or may he simply do it?
 > 3 C: "creditor lets off a part, gives more time → needs something in return?" · H: 4 s
 
-N023 · No. In India he may simply do it.
+N023 · In India he may simply do it.
 > 3 C: "✗ no new consideration needed ( section 63 )"
 
 N024 · And anybody who cancels a contract because he was cheated must give back what he's got from it.
@@ -111,7 +111,7 @@ N029 · There's no offer here, no acceptance, no signature. The law makes the co
 N030 · The agreement. The duty is there all the same.
 > 4 C: "no AGREEMENT, but a DUTY to pay or return"
 
-N031 · There are a few more of them. Somebody gives rice and medicine to a child whom nobody looks after. From whom does he get his money? From the child?
+N031 · There are a few more of them. Somebody gives rice and medicine to a child whom nobody looks after. Does he get his money from the child in person, or only from what belongs to the child?
 > 4 C: "NECESSARIES supplied to a minor or a mentally ill person → paid from ?" · H: 5 s
 
 N032 · From what belongs to the child, a field or an account. Never from the child in person.
@@ -141,13 +141,13 @@ N038 · Now to the broken promises. A miller sends a broken shaft to be repaired
 N039 · What do you think?
 > 5 C: "lost PROFIT of the mill → ?" · H: 4 s
 
-N040 · No. He only pays for what usually follows from it, and what both knew. What's far off, nobody pays.
+N040 · No. He only pays for what usually follows from it, and what both knew. For a loss that's far off, he pays nothing.
 > 5 C: "✗ only NATURAL loss, or loss both KNEW of · never REMOTE loss ( section 73 )"
 
-N041 · And the injured one mustn't sit there with his arms folded. If he can get a shaft in the next street, he has to.
+N041 · And the one who has the loss can't just sit there with folded arms. If he can get a shaft in the next street, he has to.
 > 5 C: "duty to KEEP THE LOSS SMALL ( mitigate )"
 
-N042 · Nagaveni's written into a contract, whoever doesn't deliver pays fifty thousand. The other one doesn't deliver. She's really lost eighteen thousand. What does the court give her?
+N042 · Nagaveni's written into a contract, whoever doesn't deliver pays fifty thousand. The other one doesn't deliver. She's really lost eighteen thousand. Does the court give her the whole fifty, because it's written there, or a reasonable sum?
 > 5 C: "clause: ₹50,000 for breach · real loss ₹18,000 → court gives ?" · H: 6 s
 
 N043 · A reasonable sum, and never more than the fifty. The number's a ceiling, not a price.
@@ -183,7 +183,7 @@ N051 · For the trader.
 
 ## Coconuts in Bantwal
 
-N052 · A case, five marks. In Bantwal, Shantala owes the bank for three things. For twelve thousand from January, for ten thousand from March, and for eight thousand from May. In June she sends fifteen thousand, without a word. Lokesh at the bank forgets to write down anything.
+N052 · A case, five marks. In Bantwal, Shantala owes the bank three separate debts: twelve thousand from January, ten thousand from March, and eight thousand from May. In June she sends fifteen thousand, without a word. Lokesh at the bank forgets to write down anything.
 > 7 C: "BANTWAL: January ₹12,000 · March ₹10,000 · May ₹8,000 · June: pays ₹15,000, nobody says for what"
 
 N053 · One. What's still open of the January and March debts?

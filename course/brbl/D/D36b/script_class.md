@@ -30,16 +30,16 @@ N004 · Each police force has a lowest rank that may do it. In the CBI, at least
 N005 · And everywhere else a deputy superintendent.
 > 2 C: "ASSISTANT COMMISSIONER · DEPUTY SUPERINTENDENT"
 
-N006 · At the C-B-I. In Bengaluru. In Tumakuru. From which rank on may a police officer investigate?
+N006 · In the C-B-I, in Bengaluru, and in Tumakuru, what is the minimum rank at which a police officer may investigate?
 > 2 C: "CBI = ? · BENGALURU = ? · TUMAKURU = ?" · H: 6 s
 
 N007 · Inspector, assistant commissioner, deputy superintendent.
 > 2 C: "INSPECTOR · ASSISTANT COMMISSIONER · DEPUTY SUPERINTENDENT"
 
-N008 · May an inspector in Tumakuru do it as well?
+N008 · May an inspector in Tumakuru never do it, or can the State Government allow him to?
 > 2 C: "INSPECTOR in TUMAKURU → allowed?" · H: 4 s
 
-N009 · Yes, if the State Government's authorised him.
+N009 · The State Government can authorise him. Then he may.
 > 2 C: "✓ if AUTHORISED by the STATE Government"
 
 N010 · And from the class before, under the IT Act, who could investigate?
@@ -51,16 +51,16 @@ N011 · An inspector.
 
 ## The first yes
 
-N012 · An officer gave a permit, and later people say, that was dishonest. May the police start at once to look into this decision?
+N012 · An officer gave a permit, and later people say, that was dishonest. May the police start at once to look into this decision, or do they have to ask somebody first?
 > 3 C: "police want to look into an officer's DECISION → at once?" · H: 4 s
 
-N013 · No. They first need an approval.
+N013 · They have to ask first. They need an approval.
 > 3 C: "✗ PRIOR APPROVAL ( section 17A )"
 
 N014 · From whom? From his Government, or from whoever can dismiss him. How long do they have for the answer? Three months, and one more if it's necessary.
 > 3 C: "3 MONTHS + 1"
 
-N016 · And if Mr. Bhat's caught with the envelope in his hand?
+N016 · And if Mr. Bhat's caught with the envelope in his hand? Do they have to ask then, too?
 > 3 C: "caught RED-HANDED taking a bribe → approval needed?" · H: 4 s
 
 N017 · Then they need no approval.
@@ -75,13 +75,13 @@ N018 · Now they come to your bank. They want to see the account of Mr. Bhat. Wh
 N019 · Or somebody whom he's specially authorised.
 > 4 C: "SUPERINTENDENT OF POLICE, or officer AUTHORISED by him"
 
-N020 · They'd like to see his wife's account as well. She's suspected of keeping it for him. May they?
+N020 · They'd like to see his wife's account as well. She's suspected of keeping it for him. May they, or only his own?
 > 4 C: "also the account of a person HOLDING money for him → allowed?" · H: 4 s
 
-N021 · They may.
+N021 · They may, hers as well.
 > 4 C: "✓"
 
-N022 · May you say, that's a bank secret?
+N022 · Can you refuse by saying it is confidential under bank secrecy?
 > 4 C: "bank REFUSES → allowed?" · H: 4 s
 
 N023 · No. You've got to help.
@@ -96,10 +96,10 @@ N025 · Then it's all right.
 
 ## The second yes
 
-N026 · They've finished. Now it should go to court. May the judge begin?
+N026 · They've finished. Now it should go to court. May the judge begin now, or does it need a second yes?
 > 5 C: "may the COURT start at once?" · H: 4 s
 
-N027 · Not without a second yes. That's called sanction.
+N027 · It needs a second yes. That's called sanction.
 > 5 C: "✗ needs SANCTION for prosecution ( section 19 )"
 
 N028 · From whom? You know it already. And in how long?
@@ -108,10 +108,10 @@ N028 · From whom? You know it already. And in how long?
 N029 · Three months, and one more.
 > 5 C: "3 MONTHS + 1"
 
-N030 · Mr. Bhat's been retired since last year. Is it needed for him as well?
+N030 · Mr. Bhat's been retired since last year. Is it needed for him as well, or only for people in office?
 > 5 C: "already RETIRED → sanction needed?" · H: 4 s
 
-N031 · Yes, since twenty eighteen.
+N031 · For him as well, since twenty eighteen.
 > 5 C: "✓ also for RETIRED, since 2018"
 
 N032 · Say there was a small mistake in the sanction. Does the whole judgment fall because of that?
@@ -129,58 +129,58 @@ N035 · Approval, sanction.
 
 ## The judge
 
-N036 · Not every judge may do this. Only one whom the Government's named for it.
+N036 · Not every judge can try this case—only a Special Judge appointed by the Government for it.
 > 6 C: "only a SPECIAL JUDGE, named by CENTRAL or STATE Government ( section 3 )"
 
-N037 · And what did he have to be before?
+N037 · And what did he have to be before, a magistrate or a sessions judge?
 > 6 C: "he must be or have been = ?" · H: 4 s
 
 N038 · A sessions judge, an additional one or an assistant one.
 > 6 C: "SESSIONS, ADDITIONAL or ASSISTANT SESSIONS JUDGE"
 
-N039 · Does he hear it once a month?
+N039 · Does he hear it once a month, or day by day?
 > 6 C: "hears the case how OFTEN?" · H: 4 s
 
 N040 · Day by day, if he can.
 > 6 C: "DAY to DAY"
 
-N041 · And in how long should he be through?
+N041 · And how long should he take to finish the trial, two years or five?
 > 6 C: "to finish within ?" · H: 4 s
 
 N042 · Two years.
 > 6 C: "2 YEARS"
 
-N043 · And if it doesn't work? Each time six months more, up to how much altogether?
+N043 · And if it doesn't work? Each time six months more, up to how much altogether, four years or ten?
 > 6 C: "+ 6 MONTHS each time, at most ? in all" · H: 4 s
 
 N044 · Four years.
 > 6 C: "4 YEARS"
 
-N045 · May the accused speak for himself, on oath?
+N045 · May the accused speak for himself, on oath, or must he keep quiet?
 > 6 C: "ACCUSED as his own WITNESS → allowed?" · H: 4 s
 
-N046 · Yes, if he wants. If he doesn't want to, nobody may hold it against him.
+N046 · He may, if he wants. If he doesn't want to, nobody may hold it against him.
 > 6 C: "✓ if HE asks · silence not held against him"
 
-N047 · May a case go from one special judge to another?
+N047 · A case can also go from one special judge to another. Who orders that, the Government or the High Court?
 > 6 C: "move the case to ANOTHER Special Judge → possible?" · H: 4 s
 
-N048 · Yes. By the High Court.
+N048 · The High Court.
 > 6 C: "✓ by the HIGH COURT"
 
-N049 · And if somebody isn't satisfied with the judgment?
+N049 · And if somebody isn't satisfied with the judgment? Does he go to the High Court, or straight to the Supreme Court?
 > 6 C: "APPEAL → ?" · H: 4 s
 
-N050 · To the High Court as well.
+N050 · To the High Court, too.
 > 6 C: "HIGH COURT ( section 27 )"
 
 
 ## And the Lokpal
 
-N051 · There's another door besides, in Delhi. The Lokpal, for complaints against the very high ones. How long after the act may one still go there? Seven.
+N051 · There's another door besides, in Delhi. The Lokpal, for complaints against very senior public officials. How long after the act can someone still complain there? Seven years.
 > 7 C: "7 YEARS"
 
-N053 · And how does the complaint get there?
+N053 · And how does the complaint get there? Only by post, or online as well?
 > 7 C: "complaint how?" · H: 4 s
 
 N054 · Online, by post, or by hand.
@@ -267,7 +267,7 @@ N077 · Seven.
 N078 · On Sunday they're all sitting under the tamarind. Nagaveni and her brother, with Raghu, Kavya and Priyanka. The coconut biscuits are going round. Now for the last time, says Mr. Sadashiva. Who may investigate? What are the two yeses? And who judges?
 > 10 C: "INVESTIGATE: 3 ranks? · 2 × YES? · BOOKS? · JUDGE, 2 / 4 years?" · H: 24 s
 
-N079 · An inspector in the CBI, an assistant commissioner in a big city. And everywhere else a deputy superintendent. There's an approval before the investigation, and a sanction before the court. For the bank's books it's a superintendent.
+N079 · An inspector in the CBI, an assistant commissioner in a big city. And everywhere else a deputy superintendent. There's an approval before the investigation, and a sanction before the court. For the bank's books it's a superintendent. And the one who judges is the special judge.
 > 10 M: "INVESTIGATE ( 17 ): CBI inspector · metro assistant commissioner · else deputy superintendent | APPROVAL ( 17A ) for decisions, not if caught red-handed · SANCTION ( 19 ), also retired · each 3 + 1 months | BANKERS' BOOKS ( 18 ): superintendent or authorised, also who holds money for him | SPECIAL JUDGE ( 3, 4 ): day to day, 2 years, max 4 · transfer, appeal: High Court | LOKPAL: 7 years, screen, post, hand"
 
 N080 · And your task for this time? Go back to the very first scene of this module, to the promise on the road, and see how much more you see in it now.

@@ -1,0 +1,150 @@
+<title>D01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Onions that dry in one day + Five questions + Who's in the family + What it brings, and what it costs + The floor in between + A shoe that isn't one + Case: Tamilarasi's ovens (N001–N065)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N065", "text": "The onions on the tray were wet in the morning, and now, at five, they rustle. One day, says Yazhini. In the open field it takes five, and then it rains. She pushes a slice across the table to Swathi. Eat. Swathi from Mandovi Bank eats, and looks at the balance sheet while she does. Sales, six crore. Loss, half a crore. No building, no land. It's a wonderful machine, she says. And I can't give you a loan for it. Then sell shares, says Kabir, who keeps the accounts. Yazhini shakes her head. At today's price I'd be giving away half my company. At the window sits an old man with a walking stick, Mr. Ponnappa. He was with a venture fund for thirty years. He asks only one thing. Who told you that there's nothing between the two? That's what this module begins with, the money between a loan and a share. Today, how you recognise it, what's in the family and what isn't, and then the one that the exam has asked for more than thirty times, mezzanine. Mr. Ponnappa lays two sheets on the table. One's a loan, one's a share. How do you tell them apart, if somebody has torn off the title? Swathi says, on a loan there's a date when it ends. Good. What does a loan also have that a share hasn't? The money must be paid, whether business is good or bad. If the firm's sold off, the lender comes first. And the interest saves tax. And the share? It has one thing that the lender doesn't have, and Yazhini is afraid of exactly this one. What is it? Control. A vote. These are five questions, and a professor named Damodaran put them into one list. If all five say loan, it's a loan. And now a third sheet. A fixed dividend each year, nine rupees. In a sale, it comes before the ordinary shares. But the dividend doesn't save any tax, and there's no vote. Loan or share? Neither, and a little of both. This is a preference share. And everything that's a little of both is called hybrid. Hybrid finance was asked in all possible forms. If you're asked for one sentence, take this one. It pays regularly like a loan, and it can share in the upside like equity. So who belongs to the family? Kabir puts tea glasses on the table, from the left, where the bank's bench is, to the right, where the owners sit. Beside the bank's bench stands a loan which may turn into shares later. A convertible debenture. In the middle, the preference share. And far to the right, a slip of paper with which you may buy shares later at a fixed price. That's the warrant. And if somebody sells such a bond abroad, in dollars, it's called a foreign currency convertible bond. Each of these gets a class of its own. Which of these is not a hybrid? Venture debt, mezzanine debt, convertible debt, or an ordinary share? The ordinary share. It's pure. Another past exam question listed a convertible bond, a preference share, a structured note, which is a bond linked to shares or an index, and an exchange-traded fund, a basket that many people buy together. Which one doesn't belong? The exchange-traded fund, the ETF. It's like a mutual fund. No firm gets money for itself with it, and it's no paper between loan and share. A mutual fund, by the way, is set up as a trust, and its rules are new. SEBI has written them again, since April twenty twenty-six. One more that people put into the wrong corner. A bond whose interest changes every six months, because it hangs on the repo rate, with a fixed bit on top. It's called a floating rate note, FRN. Is it a hybrid? No. It never becomes a share. It's a loan with a moving rate. And because the rate moves along, its price hardly falls when interest goes up. And two that only start-ups or banks have. A start-up may take a convertible note, from twenty-five lakh on, and it has ten years to pay it back or turn it into shares. In old books it's five. And banks sell bonds that never end, additional Tier one bonds, A-T-one. If the bank gets into great trouble, this money's simply written off. A pensioner asks Swathi, is that like a fixed deposit? No. Never let anybody believe that. Now why would Yazhini's firm, Thulir, do that? Mr. Ponnappa lets Yazhini guess. You pay less interest each year, he says, than on an ordinary bond. Why would an investor be satisfied with less? Because he may win along, if the dryers become a success. And Yazhini doesn't have to sell any shares today, at the low price. Perhaps later, at a better one. So her part becomes smaller later, and not now. For the investor it's just as pleasant. If things go badly, he still has a paper that pays interest. If they go well, he gets shares. That sounds as if everybody wins, says Swathi. That's why I ask what's wrong with it. Kabir pulls the calculator towards him and can't get anywhere. What's such a paper worth today? A bit of loan, a bit of share, a bit of a bet. That's the first disadvantage. The second one. Everybody on the market knows that some day a lot of new shares will come. So the price doesn't like to rise. It's called overhang. And the third, the investors put conditions into the contract, and sometimes they want to sit at the table. And the investor's disadvantages? He gets less interest than with a plain bond. If the firm's sold off, he stands behind the bank. Now a question that was asked five times. Which of these is not an advantage of a hybrid? Lower interest at first, shares given away later instead of now, a floor for the investor, or easy to value? Easy to value. It's just the opposite. And two others where the answer was all of the above, once for the benefits and once for the risks. A benefit is money without giving away shares at once, a better credit rating, and money for many purposes. A risk is that it can cost more, that it's complicated, and that investors get more of a say. Between the ground floor and the first floor of an old theatre, there's often a low floor in between, with cheap seats. In Italian it's called mezzanine. Where does mezzanine money stand, then? Between the bank's loan and the shares. If the firm's sold off, the bank's paid first, then the mezzanine lender, then the preference shares, and the owners last. So it's a loan, but a junior one. The word is subordinated. And because he stands behind the bank, without the first right to any machine, he wants more for it. And he gets it in three pieces. Take two crore. The first piece is nine per cent interest, in cash, each year. How much is that in lakhs? Eighteen lakh. The second piece is also interest, but nobody pays it. It's simply added to the debt. Five per cent of two crore. How much does Thulir owe after one year? Two crore ten lakh. This is called payment in kind, PIK. It's pleasant at first, and at the end the heap is large. And the third piece makes a hybrid out of the loan. A little bit of ownership. A few warrants, or the right to turn the debt into shares, for example if Thulir can't pay. What do they call this small extra? The equity kicker. So mezzanine is a junior loan with a kicker. Read the question from the paper with me. It's a mixture of debt and equity, and it gives the lender the right to turn the debt into a share of the company if it isn't paid. Subordinated debt, preferred equity, or mezzanine? Mezzanine. Subordinated debt alone has no kicker. And how long does it run? Usually five to seven years, and then it's paid back in one lump. In four questions, the wrong sentence was hidden just there. It runs less than five years. It has no end. Are both of them wrong? Both. Who takes such money? A firm that already earns, and wants to grow. Or somebody who's buying a whole firm. With a first idea on a sheet of paper you don't get it, because each year there's interest to pay. And is it cheap? Swathi thinks so, because it's a loan. Compare it with the bank's money, and with the owners'. Does it cost more or less than each? More than any other loan, and less than shares. In India it mostly comes from private debt funds, registered with SEBI as Category Two Alternative Investment Funds, or AIFs, and from finance companies. A bank rarely does it itself. One small exam term is left: a share-market phrase that showed up in a question on this chapter. If a firm sells its shares to the public for the first time, the manager may sell some shares more than planned, and support the price with it for thirty days. This is called the green shoe option. It'll come in the last class, slowly. Just the number now. How much more may he sell, fifteen per cent or fifty? Fifteen. Five marks from Karur. Tamilarasi builds ovens for bakeries, Nallur Bakery Ovens, for eleven years. She earns three crore a year before interest. The bank has given her all it can. George from a private debt fund offers her five crore, for six years. Ten per cent interest in cash. Four per cent is added to the debt. And warrants for three per cent of the company. Question one. What's this money called? Mezzanine finance. Question two. The bank goes on having the first right to the factory. If everything's sold, who's paid first? The bank. Question three. How much does she pay George in cash each year? Fifty lakh. Question four. And what does she owe him after the first year? Five crore twenty lakh. Question five. Her brother says, take it, it's the cheapest money there is. Is he right? No. It's the dearest kind of loan."}]}, {"file": "part_2.mp3", "section": "Six tea glasses + A slice of onion (N066–N082)", "turns": [{"speaker": "Teacher", "first": "N066", "last": "N082", "text": "Six glasses are still on the table. One. The interest on a loan saves tax. The dividend on a preference share too? No. Two. Whose shares does a floating rate note become? Nobody's. It stays a loan. Three. Who stands behind the mezzanine lender, the bank or the owners? The owners. Four. Interest that's only added on. The short name? PIK. Five. New shares are hanging in the air, and the price doesn't rise. The word? Overhang. Six. Which start-up note was it, that may take ten years? The convertible note. Think of the row of glasses again. What stands on the left, what on the right, what in between? And what are the three pieces of mezzanine? On the left the loan, on the right the share. In between the convertible debenture, the preference share and the warrant. And mezzanine brings interest in cash, interest that's added on, and a kicker. Look at a loan offer or an advertisement for a bond this week. Ask it the five questions. Must they pay, does it end, who's first? Swathi puts another slice of onion into her mouth. So I can write in my report that there's something in between. Yes, says Mr. Ponnappa. But don't write yet which one. First somebody will offer Yazhini something that's called a share, and isn't one."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
-# D04 · "If He Doesn't Pay, I Will" · CLASS EDITION (r1, with cue sheet)
+# D04 · "If He Doesn't Pay, I Will" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 5 r3: 8 / 8 / 9 / 9; their points mended
 - Syllabus: D3.1 to D3.5 — contract of guarantee: definition, essentials, consideration, surety's liability, continuing guarantee.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); cousin Manjunath (he); see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · It's three. No law in this module has been asked more often. Today, who'
 
 ## Three people in a triangle
 
-N004 · Draw a triangle. At the top's the bank. It's given the money, it's the creditor. On the left's Manjunath. He owes it, the principal debtor. And on the right's Raghu. If the left one doesn't pay, he does. What's he called?
+N004 · Draw a triangle. At the top's the bank. It's given the money, it's the creditor. On the left's Manjunath. He owes it, the principal debtor. And on the right's Raghu. If the left one doesn't pay, he does. Is he called the surety, or the beneficiary?
 > 2 C: "CREDITOR ( bank ) · PRINCIPAL DEBTOR ( Manjunath ) · Raghu = ?" · H: 4 s
 
 N005 · Surety. In the bank you also say guarantor.
@@ -48,13 +48,13 @@ N010 · And now the three contracts. Bank and Manjunath, that's the loan. Bank a
 N011 · Between Raghu and Manjunath. If I have to pay for you, you'll give it back to me. Nobody has to say it.
 > 2 C: "debtor – surety: IMPLIED promise to repay"
 
-N012 · Must it be in writing? In England, yes. With us?
-> 2 C: "GUARANTEE in India: must be WRITTEN?" · H: 3 s
+N012 · Must it be in writing? In England, yes. What about in India, does the spoken word count?
+> 2 C: "GUARANTEE in India: must be WRITTEN?" · H: 4 s
 
-N013 · No. Spoken counts, too. The bank wants it written all the same, because of the proof.
+N013 · In India it does. The bank wants it written all the same, because of the proof.
 > 2 C: "✗ ORAL or WRITTEN"
 
-N014 · And the chapter runs from a hundred twenty-six to a hundred forty-seven. For indemnity it was the two before.
+N014 · And the chapter runs from a hundred twenty-six to a hundred forty-seven. Indemnity was in the two sections just before that.
 > 2 C: "sections 126 to 147 · indemnity: 124, 125"
 
 N015 · How many sureties do you need at least?
@@ -66,13 +66,13 @@ N016 · One.
 
 ## Is it a good guarantee?
 
-N017 · Everything that a contract needs, a guarantee needs, too. Raghu's an adult, he's of sound mind, he wants it. But what does he get for it? Nothing. Isn't it void, then?
+N017 · Everything that a contract needs, a guarantee needs, too. Raghu's an adult, he's of sound mind, he wants it. But what does he get for it? Nothing. Manjunath's getting the money. Is that enough, or is the guarantee void?
 > 3 C: "Raghu gets NOTHING himself → void for want of consideration?" · H: 5 s
 
-N018 · No. Manjunath's getting the money. That's enough. What the debtor gets counts for the surety.
+N018 · That's enough. What the debtor gets counts for the surety.
 > 3 C: "✓ benefit to the DEBTOR is enough ( section 127 )"
 
-N019 · And now the trap for every branch. Manjunath's had the money since March. In August the manager notices that a signature's missing. Raghu signs now, and Manjunath gets nothing more, no rupee, and no time. What's the signature worth?
+N019 · And now the trap for every branch. Manjunath's had the money since March. In August the manager notices that a signature's missing. Raghu signs now, and Manjunath gets nothing more, no rupee, and no time. Does this signature bind Raghu, or is it worth nothing?
 > 3 C: "loan given in MARCH · guarantee signed in AUGUST, nothing new given → ?" · H: 6 s
 
 N020 · Nothing. It was for something that was long past.
@@ -84,10 +84,10 @@ N021 · What could the bank do so that it counts?
 N022 · Something new. More money, or more time. If it promises not to sue for a year, that's enough.
 > 3 C: "✓ fresh loan, or FORBEARANCE: "we won't sue for a year""
 
-N023 · Second trap. In the paper it says, two people stand for it. Raghu signs. The other one never comes. The bank pays the money out. Is Raghu bound?
+N023 · Second trap. In the paper it says, two people stand for it. Raghu signs. The other one never comes. The bank pays the money out. Is Raghu bound alone, or not at all?
 > 3 C: "Raghu signs ON CONDITION that a 2nd surety joins · he never joins → Raghu bound?" · H: 5 s
 
-N024 · No. He wanted it only with two.
+N024 · Not at all. He wanted it only with two.
 > 3 C: "✗ not bound ( section 144 )"
 
 N025 · Third trap. The bank knows that Manjunath's stolen money before, from his last employer. It says nothing to Raghu. Is the guarantee good?
@@ -102,7 +102,7 @@ N027 · And if Manjunath was only seventeen? The loan to him's void, that you kn
 N028 · One High Court held that he isn't free. The grown-up made his own promise, and he has to keep it.
 > 3 C: "one High Court ( KASHIBA v. SHRIPAT ): the adult surety is still LIABLE on his own promise"
 
-N029 · But if the debt itself's forbidden, for example for tiger skins?
+N029 · But what if the debt itself is unlawful, for example for selling tiger skins?
 > 3 C: "debt itself ILLEGAL → guarantee?" · H: 3 s
 
 N030 · Then there's nothing to stand for.
@@ -111,10 +111,10 @@ N030 · Then there's nothing to stand for.
 
 ## Whom first?
 
-N031 · A year later Manjunath stops paying. Raghu says to Priyanka, first you go to court against him. When you've got nothing there, come to me. Is he right?
+N031 · A year later Manjunath stops paying. Raghu says to Priyanka, first you go to court against him. When you've got nothing there, come to me. Is he right, or may the bank go straight to him?
 > 4 C: ""First sue the DEBTOR, then come to me." → right?" · H: 6 s
 
-N032 · No. As soon as Manjunath's failed, the bank may go straight to Raghu. On the same day, without ever having sued Manjunath.
+N032 · He's wrong. As soon as Manjunath's failed, the bank may go straight to Raghu. On the same day, without ever having sued Manjunath.
 > 4 C: "✗ bank may sue the SURETY DIRECTLY, at once on default"
 
 N033 · Because the Act says, his liability's exactly as large as the debtor's. In the Act it's one long word, co-extensive. If the bank forgives Manjunath the interest, does Raghu still owe it?
@@ -144,7 +144,7 @@ N040 · Thirty.
 N041 · And if this company's a special kind, one that's limited by guarantee? Its members have promised a sum. Can the creditors come to the members while it's still running, or only when it's wound up?
 > 4 C: "member of a COMPANY LIMITED BY GUARANTEE → called when ?" · H: 5 s
 
-N042 · Only when it's wound up, when it goes into liquidation. As long as it lives, he pays nothing.
+N042 · Only when it's wound up, when it goes into liquidation. As long as the company is running, the members pay nothing.
 > 4 C: "on WINDING UP ( liquidation )"
 
 
@@ -162,7 +162,7 @@ N045 · No. Not a letter further.
 N046 · And a trick that some try. Two people sign a promissory note together. Between themselves they agree, you owe it, I only stand behind you. The bank even knows that. Is the second one only a surety for the bank?
 > 5 C: "2 sign a JOINT note · privately "I'm only surety" · bank KNOWS → for the bank he's ?" · H: 6 s
 
-N047 · No. For the bank both are debtors, first in line. What they agree in the kitchen's their business.
+N047 · No. For the bank both are debtors, first in line. What they agree privately between themselves is their own business.
 > 5 C: "both PRIMARILY liable ( section 132 )"
 
 

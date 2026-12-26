@@ -1,6 +1,6 @@
 # B06 · "Pay Lobo or Bearer: What Makes a Paper Worth Money" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r3: 8.5 / 9 / 9.5 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: B2.1 — Negotiable Instruments Act, 1881: meaning, negotiation, indorsement, presumptions.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Lobo (net mender, he); see `story_B.md`. Case: Hebri Hills Bank, Hebri (Vimala, Harish).
@@ -53,7 +53,7 @@ N012 · Two small things on the edge. A post office savings bank is a banker too
 
 ## Order or bearer
 
-N013 · Whom must the bank pay? That stands in a few small words. If it says, or bearer, then whoever brings it.
+N013 · Whom must the bank pay? That depends on a few small words. If it says, or bearer, then whoever brings it.
 > 3 C: "BEARER: whoever holds it"
 
 N014 · If only the name stands there, pay Lobo, then it is to order. He can get it himself or pass it on, unless the paper forbids it.
@@ -74,13 +74,13 @@ N018 · And could the fish company simply print notes itself, pay the bearer a h
 
 ## If the paper says two things
 
-N019 · A cheque says eleven thousand in words. And in figures, one thousand one hundred. What do you pay?
+N019 · A cheque says eleven thousand in words. And in figures, one thousand one hundred. What do you pay, what the words say, or what the figures say?
 > 4 C: "Words: eleven thousand · figures: 1,100 → ?" · H: 5 s
 
 N020 · What the words say. A figure is easily written wrong, a word isn't. Section eighteen.
 > 4 C: "s. 18: WORDS prevail"
 
-N021 · And sometimes one can't tell if a paper is a note or a bill. Then the holder may choose. And he must then stay with it. Section seventeen, ambiguous instruments.
+N021 · And sometimes it is hard to tell if a paper is a note or a bill. Then the holder may choose, and must stick to that choice. Section seventeen, ambiguous instruments.
 > 4 C: "s. 17, AMBIGUOUS INSTRUMENT: the HOLDER chooses note or bill, once and for all"
 
 N022 · There's a small ghost here. Twice, people were asked about section seventeen, sub-section two. It doesn't exist. Section seventeen has no parts at all.
@@ -89,7 +89,7 @@ N022 · There's a small ghost here. Twice, people were asked about section seven
 
 ## Inland or foreign
 
-N023 · One bill is written in Udupi, on somebody in Udupi, payable in Udupi. Clearly inland. But when does a bill stay inland?
+N023 · One bill is drawn in Udupi, on someone in Udupi, payable in Udupi. Clearly inland. But when does a bill stay inland?
 > 5 C: "INLAND INSTRUMENT (s. 11): drawn in INDIA and ..."
 
 N024 · It must be written in India. That first. And then it's enough if one of two is true. Payable in India, or on somebody who lives in India. Everything else is foreign.
@@ -134,7 +134,7 @@ N034 · No. The strip is a part of the bill.
 N035 · How one signs on the back changes everything. Lobo writes only his name. That is in blank. Then the paper becomes a bearer one. Whoever finds it can use it.
 > 7 C: "1 IN BLANK: only the name → payable to BEARER"
 
-N036 · He writes, pay Kamala, and his name. That's in full. Now only she can go on with it.
+N036 · He writes, pay Kamala, and his name. That's in full. Now only she can pass it on further.
 > 7 C: "2 IN FULL: 'Pay Kamala' + signature"
 
 N037 · He writes, pay Kamala only. That is restrictive. This word stops the journey. A restrictive indorsement.
@@ -173,7 +173,7 @@ N046 · No. It binds all the others who signed. Only not the boy.
 N047 · And for these papers, the law presumes many things until somebody proves the opposite. That something was given for it. That the date is right. That the stamp was there. And that whoever has it came by it honestly.
 > 8 C: "s. 118, PRESUMPTIONS: CONSIDERATION · DATE · time of transfer · order of indorsements · STAMP · holder in due course"
 
-N048 · That there's enough money in the account, does the law believe that too?
+N048 · Does the law also presume that there is enough money in the account?
 > 8 C: "Presumption: enough balance in the account?" · H: 5 s
 
 N049 · No. That isn't in the list.
