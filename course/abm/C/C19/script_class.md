@@ -1,6 +1,6 @@
 # C19 · "Charges Over Securities, CERSAI, and Taking Possession" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C19_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C19_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 8.5, fixed · second listen before recording, 27 Dec 2026, r8: 8 / 9 / 10 / 9, mended
 - Syllabus: C5.2 charges, registration and SARFAESI enforcement. Facts with opened sources: `gemini_ABM_SCRIPT_C19_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Udgir Commercial Bank, Udgir: Suryakant, Sulabha, Pandurang.
@@ -80,7 +80,7 @@ N014b · Now come back to pledge for one special case, because a paper can be pl
 
 > 1 C: "Negotiable Warehouse Receipt (NWR / e-NWR) · Warehousing (Development and Regulation) Act, 2007 · transferred by endorsement"
 
-N014c · So the bank lends against the receipt, and the grain stays in the warehouse. Today most of these receipts are electronic. The warehouse must be registered with the warehousing regulator, WDRA.
+N014c · So the bank lends against the receipt, and the grain stays in the warehouse. Today most of these receipts are electronic. The warehouse must be registered with the Warehousing Development and Regulatory Authority, WDRA.
 
 > 1 C: "e-NWR pledged to the bank -> warehouse gives the grain only when the bank releases it"
 
@@ -172,7 +172,7 @@ N029b · But not everything in the bank can be held. A locker, a sealed box left
 
 > 1 C: "No general lien on: safe custody articles, locker contents, goods or money given for a specific purpose"
 
-N030 · The second is Set-off. The bank may use the money in one account to clear the dues in another. Both accounts must belong to the same customer in the same right, and the bank gives notice first.
+N030 · The second is Set-off. The bank may use the money in one account to clear the dues in another. Both accounts must belong to the same customer in the same right, so not one personal account and one trust account. And the bank gives notice first.
 
 > 1 C: "C: 'Right of Set-Off: Combine credit & due debit of SAME customer in SAME legal right'"
 
@@ -188,7 +188,7 @@ N033 · An assignment, and LIC must register it in its books.
 
 > 1 C: "G: 'Answer: Assignment'"
 
-N033a · Once a bank takes any of these securities, it checks one quick number that comes up in case questions. How well does the security cover the loan? Divide the security by the loan outstanding, and multiply by one hundred. That is the Security Coverage Ratio.
+N033a · Those were the five. Whichever of them a bank takes, it checks one quick number, and case questions ask it. How well does the security cover the loan? Divide the security by the loan outstanding, and multiply by one hundred. That is the Security Coverage Ratio.
 
 > 1 B: "Security Coverage Ratio = security available today / loan outstanding today x 100"
 
@@ -222,7 +222,7 @@ N037 · If it misses that, the Registrar may still allow it up to sixty days fro
 
 > 1 C: "C: 'Late Filing (s. 77(1) Provisos): Up to 60 days (additional fee) + further 60 days = 120 days max (ad valorem fee)'"
 
-N038 · Why so strict? If the company is wound up, the liquidator can ignore a charge that was never registered. The bank then stands in line with the unsecured lenders.
+N038 · Why so strict? If the company is wound up, the liquidator, the officer who sells its assets and pays its debts, can ignore a charge that was never registered. The bank then stands in line with the unsecured lenders.
 
 > 1 C: "B: 's. 77(3): Unregistered company charge = VOID against liquidator & other creditors'"
 
@@ -276,7 +276,7 @@ N049 · But Omkar must first check section thirty-one. It is the list of cases w
 
 > 1 C: "C: 'SARFAESI s. 31 Gatekeeper: When the Act does NOT apply'"
 
-N050 · Two limits are about money. The debt must be more than one lakh rupees. And the unpaid amount must be at least twenty per cent of the principal and interest. For a non-banking finance company the debt must be at least twenty lakh.
+N050 · Two limits are about money. For a bank, the debt must be more than one lakh rupees, and for a non-banking finance company, at least twenty lakh. And the unpaid amount must be at least twenty per cent of the principal and interest.
 
 > 1 C: "C: 'Smallest-Loan Rules (s. 31h & 31j): Debt must EXCEED ₹1 lakh AND amount due >= 20% of principal + interest (NBFCs: ₹20 lakh)'"
 

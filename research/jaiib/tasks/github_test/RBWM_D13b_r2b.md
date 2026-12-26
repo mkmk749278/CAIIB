@@ -38,7 +38,7 @@ D13b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Shalini has brought two fixed deposit receipts to Bhadra Bank. Both are for one lakh, and both say eight per cent. But one of them pays more at the end than the other. Somebody has miscalculated, she says. Come in, and look over her shoulder. Nobody has miscalculated.
 
-If the bank adds interest every quarter, and not once a year, is there more at the end? This was the last question of the class before.
+If the bank adds interest every quarter instead of once a year, do you get more money at the end? That was the question we left open in the last class.
 
 Yes, there is more. The interest is added earlier, so it starts to earn earlier.
 
@@ -72,9 +72,9 @@ So how can we compare two deposits fairly? We need the true yearly rate. It is c
 
 For Shalini's quarterly deposit it is eight point two four per cent, although the receipt says eight.
 
-How do we find it? Take one point zero two, multiply it four times, subtract one, and convert that decimal into a percentage.
+How do we find it? One point zero two, times one point zero two, and again, until it stands there four times. Then subtract one. What is left, we read as a per cent.
 
-Now you, with the calculator. Twelve per cent a year, compounded quarterly. So one point zero three, multiplied four times, minus one. What is the effective annual rate? (pause 18 seconds)
+Now you, with the calculator. Twelve per cent a year, compounded quarterly. So each quarter it is three per cent. Write one point zero three four times, multiply, and subtract one. Pause the video if you need more time. What is the effective annual rate? (pause 26 seconds)
 
 Twelve point five five per cent.
 
@@ -146,19 +146,19 @@ Ten thousand rupees a year for three years, or thirty thousand rupees now. Which
 
 Thirty thousand rupees now.
 
-Now let us use present value in one last way, to decide whether a business should buy a machine, by comparing the present value of what the machine will bring with what it costs today.
+One last use of present value. A man wants to buy a coconut press for his shop. Is it worth the money? We take the present value of all that the press will bring, and compare it with what it costs today.
 
 The present value of the income, minus the cost, is called the net present value, N-P-V.
 
-If it is above zero, he should buy the machine. If it is below zero, he should not.
+If the net present value is above zero, the business should buy the machine. If it is below zero, it should not.
 
-A coconut press costs one lakh rupees. After two years it brings in one lakh thirty thousand, one time. The rate is ten per cent.
+His press costs one lakh rupees. After two years it brings in one lakh thirty thousand, one time. The rate is ten per cent.
 
-For two years at ten per cent, the factor is one point one times one point one, which is one point two one, divide one lakh thirty thousand by one point two one. What is it worth today, and should he buy the press? (pause 16 seconds)
+For two years at ten per cent, the factor is one point one times one point one, which is one point two one. Divide one lakh thirty thousand by it. What is it worth today, and should he buy the press? (pause 16 seconds)
 
 It is worth about one lakh seven thousand. That is seven thousand more than the cost, so he should buy it.
 
-And if the machine can still be sold at the very end, we add that amount too. It is called the terminal value.
+And if the machine can still be sold at the very end? That amount is called the terminal value. We bring it back to today's value too, and add it.
 
 Now some practice. In Kondapi, three savers and the manager have questions for Nithya of Paluru Commercial Bank.
 
@@ -166,7 +166,7 @@ A deposit pays six per cent a year, compounded half-yearly. By what number do yo
 
 By one point zero three, two times.
 
-One point zero three, multiplied two times, minus one. What is the effective annual rate of this deposit? (pause 8 seconds)
+Multiply one point zero three by itself, and subtract one. What is the effective annual rate of this deposit? (pause 14 seconds)
 
 Six point zero nine per cent.
 
@@ -174,7 +174,7 @@ A woman puts in one thousand rupees at the end of each year, for two years, at t
 
 Two thousand one hundred rupees.
 
-And Mr Vas, the manager, says, it makes no difference whether you pay at the beginning or at the end of the year. Is that right? (pause 5 seconds)
+And Mr Vas, the manager, says it makes no difference whether you make annuity payments at the beginning or at the end of the year. Is that right? (pause 5 seconds)
 
 No. If you pay at the beginning, you get more.
 

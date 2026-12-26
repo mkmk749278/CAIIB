@@ -1,6 +1,6 @@
 # D02b · "Lending to the state" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Bonds: coupon, price and rate, yield, duration, Government securities and Retail Direct, taxable savings bonds, inflation-indexed, zero coupon, corporate, retail, perpetual, convertible, mandatory, reverse convertible; second part of the plan of D02
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.6 (bonds).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Mr Hegde. Case: Nagavati Commercial Bank, Nandigam: Hemanth, Mrs Saldanha.
@@ -28,7 +28,7 @@ N004 · Let us see how that is possible.
 
 ## A promise with a coupon
 
-N005 · A bond is a loan. She lends a hundred rupees. The government promises her seven per cent interest every year, and her hundred rupees back after ten years.
+N005 · A bond is a loan. She lends a hundred rupees. The government promises her seven per cent interest every year, and her hundred rupees back when the bond matures after ten years.
 
 > 1 C: "BOND = a loan: interest + money back at the end"
 
@@ -90,7 +90,7 @@ N019 · But if she keeps her bond until it matures, the seesaw does not hurt her
 
 > 1 C: "Held to maturity: face value"
 
-N020 · And if you buy a bond at a higher or lower market price and want to know what it really earns until the end, combining that price and all the coupons, you look at the yield to maturity.
+N020 · What if you buy a bond in the market at a higher or lower price? To find what it really earns until the end, combining that price and all the coupons, you look at the yield to maturity.
 
 > 1 C: "YIELD TO MATURITY (YTM): total yearly return if held to the end"
 
@@ -116,7 +116,7 @@ N025 · And is the interest tax-free, because it comes from the government? Many
 
 > 1 C: "TAX-FREE? NO: interest is TAXABLE (asked 3 times)"
 
-N026 · Exams still ask about an older government savings bond at seven point seven five per cent, sold from January twenty eighteen to May twenty twenty from one thousand rupees upwards, which even had the word taxable in its name.
+N026 · Exams still ask about an older seven point seven five per cent government savings bond, sold from January twenty eighteen to May twenty twenty from one thousand rupees upwards. It even had the word taxable in its name.
 
 > 1 C: "7.75 % SAVINGS (TAXABLE) BONDS, 2018: 10 January 2018 to 28 May 2020 · from Rs 1,000 · minors through guardians"
 
@@ -186,7 +186,7 @@ N041 · Companies borrow in the same way, to build a new factory or to repay old
 
 > 1 C: "CORPORATE BOND: to expand, repay debt, fund a project"
 
-N042 · If a bond is sold in small pieces to people like you and me, it is called a retail bond.
+N042 · When such a bond is sold in small pieces to ordinary people like you and me, it is called a retail bond.
 
 > 1 C: "RETAIL BOND: small pieces for individual investors"
 

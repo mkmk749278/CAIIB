@@ -1,6 +1,6 @@
 # C02 · "The ramp" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Channels: physical and electronic, multi and omni, what makes a good channel, the branch: hours, notice board, counters, people with disabilities, committee, cheques, doorstep; kiosk; first part of the plan of C02
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.1, C2.2 (delivery channels; branch).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Yallappa (carpenter, in a wheelchair). Case: Harangi Commercial Bank, Kushalnagar: Prajwal, Mrs Lewis.
@@ -142,7 +142,7 @@ N031 · And there is a dedicated counter for senior citizens and persons with di
 
 > 1 C: "Dedicated or PRIORITY COUNTER: senior citizens, disabled persons"
 
-N032 · Now something that is asked. May a blind man have a cheque book, a card, a locker?
+N032 · Now here is a rule that often comes in the exam. May a blind person have a cheque book, a card, a locker?
 
 > 1 C: "Blind customer: cheque book, card, locker?"
 
@@ -240,7 +240,7 @@ N054 · A lady of seventy-four rings up, she cannot come for her life certificat
 
 > 1 C: "Q3. Aged 74, life certificate → ?" · H: 6 s
 
-N055 · Somebody comes to her house.
+N055 · That is doorstep banking. Somebody comes to her house.
 
 > 1 C: "Doorstep banking"
 
@@ -300,7 +300,7 @@ N068 · The first plank is already sawn. Before we finish, let us check three th
 
 > 1 C: "Memory 1: public hours, weekday?" · H: 5 s
 
-N069 · Four. Two. From what age does the bank come home?
+N069 · Four. Two. From what age can a senior citizen get doorstep banking?
 
 > 1 C: "Memory 2: doorstep banking: age?" · H: 5 s
 

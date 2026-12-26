@@ -136,7 +136,7 @@ An amount doubles every six years. In how many years is it eight times as much? 
 
 In eighteen years. Two, four, eight, that is three doublings.
 
-And a case that has been asked eight times. A man has a loan of twenty-five thousand rupees at eight per cent, and ten thousand rupees in a fund at five per cent. He leaves both for fifteen years.
+Now look at a case that has been asked eight times in the exam. A man has a loan of twenty-five thousand rupees at eight per cent, and ten thousand rupees in a fund at five per cent. He leaves both for fifteen years.
 
 First the loan. At eight per cent, money becomes three times as much in about fourteen and a half years. So how large is the loan after fifteen years, roughly? (pause 10 seconds)
 
@@ -150,7 +150,7 @@ But which of two choices is better? For that there is one last measure, the retu
 
 Purushottam can sell a plot today for fifty-seven and a half lakh, or in a year for seventy lakh.
 
-If he waits, how many per cent does he gain? Use your calculator. (pause 16 seconds)
+If he waits, what percentage does he gain? Use your calculator. (pause 16 seconds)
 
 Almost twenty-two per cent.
 
@@ -170,7 +170,7 @@ At nine per cent, in how many years does his money double? (pause 6 seconds)
 
 In eight years.
 
-And Mr Fernandes Rao, the manager, says, over three years simple and compound interest give the same. Is that right? (pause 5 seconds)
+And Mr Fernandes Rao, the manager, says that over three years, simple interest and compound interest give the same amount. Is that right? (pause 5 seconds)
 
 No. Compound interest gives more.
 
@@ -182,7 +182,7 @@ Two. Which rule tells you when money becomes three times as much? (pause 5 secon
 
 The rule of a hundred and fifteen.
 
-Three. Interest is paid also on interest. What is this called? (pause 5 seconds)
+Three. Interest is paid on the earlier interest as well. What is this called? (pause 5 seconds)
 
 Compound interest.
 

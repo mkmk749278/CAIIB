@@ -74,9 +74,9 @@ Seven point two per cent.
 
 If the owner wanted nine per cent, this house does not give him enough.
 
-And if we first subtract tax and repairs from the rent, we get the net yield.
+That was the gross yield. If we first subtract tax and repairs from the rent, we get the net yield.
 
-A running business is valued in a similar way. We take all the money that it will bring in later, and calculate its present value. This is the discounted cash flow method.
+A running business is valued in a similar way. We take all the money that it will bring in later, and calculate its present value. This is the discounted cash flow method. It also belongs to the income approach.
 
 In all these methods, remember one difference. A building loses value with age. Land does not.
 
@@ -120,7 +120,7 @@ For which plot does he need the belting method, a wide and shallow one, or a nar
 
 The narrow and deep one.
 
-And how does he value a field? Usually by sales comparison. He looks at the prices of similar fields.
+And if it is not a flat, but a farm field? He usually values it by sales comparison. He looks at the prices of similar fields.
 
 Or he uses the income method. He takes the crop income of a year after all costs, and divides it by the rate.
 
@@ -146,7 +146,7 @@ The builder must show him the approved plans, and the dates when each stage will
 
 And every three months the builder must update the web page of the authority. How many flats are sold, and how far is the building?
 
-The textbook also mentions two foreign rules. In England and Wales, a seller once had to prepare a folder with all the papers of the house. It was called the home information pack.
+Before we practise, the textbook also mentions two foreign rules for home buyers. In England and Wales, a seller once had to prepare a folder with all the papers of the house, called the home information pack.
 
 And in the United States, the Consumer Financial Protection Bureau supervises the people who arrange home loans.
 

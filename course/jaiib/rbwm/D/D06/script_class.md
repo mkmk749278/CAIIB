@@ -1,6 +1,6 @@
 # D06 · "One year is enough" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Income tax basics: direct and indirect, GST and what is outside it, the new Act of 2025, tax year instead of previous and assessment year, person, PAN and TAN, total income, advance tax, late fee; first part of the plan of D06
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 14 of 14 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D3.1 to D3.5, D3.7 (income tax: basics).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Ganesh (ice cream and umbrellas), Mr Srinivas (tax adviser). Case: Vattivagu Commercial Bank, Asifabad: Srija, Mr Barretto.
@@ -60,7 +60,7 @@ N012 · In twenty seventeen many small taxes on goods and services became one, t
 
 > 1 C: "GOODS AND SERVICES TAX (GST): one tax on supply"
 
-N013 · The first one is liquor for drinking.
+N013 · The first one is alcoholic liquor for drinking.
 
 > 1 C: "OUTSIDE GST: LIQUOR for drinking"
 
@@ -124,7 +124,7 @@ N027 · Now there is only one, the tax year. It runs from the first of April to 
 
 > 1 C: "NEW: one TAX YEAR = 1 April to 31 March"
 
-N028 · The old names are used for the last time for income earned up to March twenty twenty-six.
+N028 · The old names are used for the last time for income earned up to March twenty twenty-six, whose assessment year is twenty twenty-six to twenty-seven.
 
 > 1 C: "Last old one: FY 2025-26 = Assessment Year 2026-27 (Act of 1961)"
 
@@ -162,7 +162,7 @@ N036 · It can be an individual, a Hindu undivided family, a company, or a firm.
 
 > 1 C: "INDIVIDUAL · HINDU UNDIVIDED FAMILY (HUF) · COMPANY · FIRM (also LLP)"
 
-N037 · It can be an association of persons, a group coming together to earn, or a local authority like a town council, and the last kind is an artificial juridical person, for example a temple trust.
+N037 · It can be an association of persons, a group coming together to earn, or a local authority like a town council. And the seventh kind is an artificial juridical person, for example a temple trust.
 
 > 1 C: "ASSOCIATION OF PERSONS · LOCAL AUTHORITY · ARTIFICIAL JURIDICAL PERSON"
 
@@ -182,7 +182,7 @@ N041 · Every taxpayer needs a number, the PAN. It has ten characters: five lett
 
 > 1 C: "PAN: 10 characters: 5 letters + 4 digits + 1 letter"
 
-N042 · And a bank, for example, deducts tax from the interest of its customers and pays it to the government. Everybody who does that needs a second number, the TAN.
+N042 · And a bank, for example, deducts tax from the interest of its customers and pays it to the government. Everybody who does that needs a second number, the TAN, which stands for Tax Deduction and Collection Account Number.
 
 > 1 C: "TAN: for those who DEDUCT tax: 4 letters + 5 digits + 1 letter (asked 5 times)"
 
@@ -228,7 +228,7 @@ N052 · And if somebody files their income tax return late, there is a fee of up
 
 > 1 C: "Late return: Rs 5,000 · income up to Rs 5 lakh: Rs 1,000"
 
-N053 · The tax of a shop for the year is forty thousand rupees. How much must be paid by the fifteenth of December?
+N053 · Now let us check that advance-tax rule: the tax of a shop for the year is forty thousand rupees. How much must be paid by the fifteenth of December?
 
 > 1 C: "Tax Rs 40,000 → paid by 15 December?" · H: 9 s
 

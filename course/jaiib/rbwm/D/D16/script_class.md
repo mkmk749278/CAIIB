@@ -146,11 +146,11 @@ N032 · How large can the loan be? The bank has the house valued, and it lends a
 
 > 1 C: "Share of the VALUE (LTV), by age"
 
-N033 · The older the borrowers are, the larger that part is.
+N033 · The older the borrowers are, the larger that part is, because the bank expects to pay them for fewer years.
 
 > 1 C: "Older → MORE"
 
-N034 · And the bank checks the value of the house again, about every five years.
+N034 · Because house prices change over time, the bank checks the value of the house again about every five years.
 
 > 1 C: "Value checked again, about every 5 years"
 

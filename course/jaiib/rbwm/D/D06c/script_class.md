@@ -1,6 +1,6 @@
 # D06c · "Five boxes" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Five heads of income: salary, house property (with sums), business, capital gains, other sources; gifts, farm income, losses, depreciation, tax audit; third part of the plan of D06
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 20 of 20 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D3.7, D3.8 (heads of income).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Ganesh, Mr Srinivas. Case: Kadam Commercial Bank, Khanapur: Varshini, Mr Menezes.
@@ -14,7 +14,7 @@ N001 · Five empty mango crates stand in a row on the floor of Bhadra Bank. Mr S
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Last time you were asked, the cart, the rent, and the interest from the bank, is all this the same kind of income?
+N002 · At the end of our last class we asked: the cart, the rent, and the interest from the bank, are all three the same kind of income?
 
 > 1 C: "Homework: cart, rent, interest: the same kind of income?"
 
@@ -66,7 +66,7 @@ N013 · Under business or profession, like his fees. A partner is not an employe
 
 > 1 C: "All Rs 16 lakh: BUSINESS or PROFESSION (asked)"
 
-N014 · Some allowances in a salary are tax-free, but only in the old tax regime. For the education of up to two children, it is a hundred rupees a month for each child.
+N014 · Some salary allowances are tax-free, but only under the old tax regime. For children's education, up to two children, the tax-free allowance is a hundred rupees a month per child.
 
 > 1 C: "CHILDREN'S EDUCATION allowance: Rs 100 a month per child, 2 children · old regime only"
 
@@ -84,7 +84,7 @@ N017 · And a third house? The law treats it as if it were rented out, even if i
 
 > 1 C: "THIRD house: DEEMED LET OUT, taxed"
 
-N018 · And a house that is really rented out? The law does not simply believe the rent that you tell it. Somebody could rent a house to his cousin for one rupee.
+N018 · What about a house that is actually rented out? The law does not simply accept whatever rent you declare, because someone could rent a house to his cousin for one rupee.
 
 > 1 C: "LET house: what counts as rent?"
 
@@ -214,7 +214,7 @@ N048 · If a friend gives you a flat, it is taxed too, based on its stamp duty v
 
 ## Outside all the boxes
 
-N049 · One income goes into no box at all, agricultural income from land in India. It is exempt.
+N049 · One type of income goes into none of the five boxes: agricultural income from land in India. It is exempt from tax.
 
 > 1 C: "AGRICULTURAL income from land in India: EXEMPT"
 
@@ -262,7 +262,7 @@ N059 · The interest and the dividend.
 
 > 1 C: "85,000 + 12,000"
 
-N060 · He owns three houses, and he rents out none of them. For how many of them is the value zero?
+N060 · He owns three houses, and he has not rented out any of them. For how many of these houses is the taxable value zero?
 
 > 1 C: "Q2. 3 houses, none let → nil value for?" · H: 6 s
 

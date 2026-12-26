@@ -100,9 +100,9 @@ Eight lakh, half of the loan.
 
 How large can the loan be? The bank has the house valued, and it lends a part of that value.
 
-The older the borrowers are, the larger that part is.
+The older the borrowers are, the larger that part is, because the bank expects to pay them for fewer years.
 
-And the bank checks the value of the house again, about every five years.
+Because house prices change over time, the bank checks the value of the house again about every five years.
 
 Now the calculation. Their house is worth thirty lakh rupees, and the bank will go up to sixty per cent.
 

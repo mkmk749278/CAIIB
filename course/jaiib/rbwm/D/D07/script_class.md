@@ -1,6 +1,6 @@
 # D07 · "The staircase" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Tax slabs for tax year 2026-27: new regime with rebate, marginal relief, standard deduction; old regime and ages; comparison with full sums; cess, surcharge; companies; first part of the plan of D07
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 12 of 12 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8.5 / 9 / 9 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D3.9 to D3.12 (slabs, old and new regime, corporate tax).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Ganesh, Mr Srinivas, Shalini (salary Rs 15 lakh). Case: Suddavagu Commercial Bank, Bhainsa: Nikitha, Mr Pereira.
@@ -102,7 +102,7 @@ N022 · And what if the income is ten thousand rupees above twelve lakh? Then ma
 
 > 1 C: "Just above 12 lakh: MARGINAL RELIEF: tax ≤ income above 12 lakh"
 
-N023 · Somebody has an income of twelve lakh thirty thousand. Leaving aside cess for a moment, how much tax does he pay at most?
+N023 · Somebody has an income of twelve lakh thirty thousand. Leaving aside the extra cess we will cover in a moment, how much tax does he pay at most?
 
 > 1 C: "Rs 12.30 lakh → tax at most (before cess)?" · H: 8 s
 
@@ -140,7 +140,7 @@ N031 · The new regime allows almost none. The standard deduction, the employer'
 
 > 1 C: "NEW regime allows only: standard deduction · EMPLOYER'S NPS share · Agniveer fund · normal depreciation"
 
-N032 · In the old regime, up to what income is a man of eighty-two free of tax?
+N032 · In the old regime, up to what income is an eighty-two-year-old man free of tax?
 
 > 1 C: "Age 82, old regime: free up to?" · H: 5 s
 
@@ -182,7 +182,7 @@ N041 · Now the old regime. She subtracts the fifty thousand standard deduction,
 
 > 1 C: "OLD: 15 − 0.5 − 1.5 − 2 = 11 lakh"
 
-N042 · The two and a half lakh at five per cent give twelve and a half thousand. The five lakh at twenty per cent give one lakh. And the last one lakh, at thirty per cent, gives thirty thousand. That is one lakh forty-two thousand five hundred.
+N042 · The two and a half lakh at five per cent gives twelve and a half thousand. The five lakh at twenty per cent gives one lakh. And the last one lakh, at thirty per cent, gives thirty thousand. That is one lakh forty-two thousand five hundred.
 
 > 1 C: "12,500 + 1,00,000 + 30,000 = 1,42,500"
 
@@ -326,7 +326,7 @@ N075 · Ganesh has come down again. Before we finish, let us check three things 
 
 > 1 C: "Memory 1: new regime: rates?" · H: 10 s
 
-N076 · Zero, five, ten, fifteen, twenty, twenty-five, thirty. Two. How large is the standard deduction in the new and in the old regime?
+N076 · Zero, five, ten, fifteen, twenty, twenty-five, thirty. Two. How much is the standard deduction in the new regime and in the old regime?
 
 > 1 C: "Memory 2: standard deduction: new · old?" · H: 6 s
 

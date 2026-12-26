@@ -1,6 +1,6 @@
 # D05b · "Umbrellas and ice cream" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Building a portfolio: aims, risk against return, four elements, three steps, diversification with sums, correlation, beta, alpha, Sharpe, Treynor; second part of the plan of D05
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 9 / 8.5 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D2.8 to D2.10, D2.14 (portfolio management).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Mr Hegde, Ganesh (sells ice cream). Case: Peddavagu Commercial Bank, Utnoor: Siddharth, Mrs Correia.
@@ -64,7 +64,7 @@ N013 · But if the correlation is zero, their ups and downs partly cancel out, s
 
 > 1 C: "Correlation 0 → 11.18 %"
 
-N014 · The expected return is the same in both cases. Only the risk has become smaller.
+N014 · Notice that the expected return stays the same in both cases, while the risk has become smaller.
 
 > 1 C: "Same return, less risk"
 
@@ -102,7 +102,7 @@ N022 · And what does a client want from her portfolio? Growth, safety of her mo
 
 > 1 C: "Aims: GROWTH · SAFETY · regular INCOME"
 
-N023 · She also wants to get at the money quickly, that is liquidity. She wants to pay little tax, and she wants to stay ahead of rising prices.
+N023 · She also wants to access her money quickly when needed, and that is liquidity. She wants to pay little tax, and she wants to stay ahead of rising prices.
 
 > 1 C: "Also: LIQUIDITY · low tax · beat inflation"
 
@@ -132,7 +132,7 @@ N029 · The third is rebalancing. He sells what has grown too large, buys what h
 
 > 1 C: "3. REBALANCING: sell the high, buy the low"
 
-N030 · And the fourth is tax-loss harvesting. He sells something at a loss, because this loss can lower the tax on a gain.
+N030 · And the fourth is tax-loss harvesting. He sells an investment at a loss, because this loss can lower the tax on a gain.
 
 > 1 C: "4. TAX-LOSS HARVESTING"
 

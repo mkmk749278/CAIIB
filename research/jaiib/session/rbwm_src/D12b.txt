@@ -14,7 +14,7 @@ In the past, often it could not. Today it looks into a central register, and tha
 The register is called CERSAI. The full name is long. It is the Central Registry of Securitisation, Asset Reconstruction and Security Interest of India. || CENTRAL REGISTRY OF SECURITISATION ASSET RECONSTRUCTION AND SECURITY INTEREST OF INDIA (CERSAI) (asked 13 times)
 It was set up under the SARFAESI Act of two thousand two, and it is a government company. || Under the SARFAESI ACT, 2002 (Section 20) · a GOVERNMENT company
 What is recorded there? All mortgages, also the equitable ones. || ALL MORTGAGES, equitable too
-Hypothecated machines and stock are recorded too, and unpaid bills that were sold to a factor, a company that buys bills, and flats that are still under construction. || HYPOTHECATION · FACTORED bills · INTANGIBLES · flats UNDER CONSTRUCTION
+It also records hypothecated machines and stock, unpaid bills sold to a factor, which is a company that buys bills, and flats that are still under construction. || HYPOTHECATION · FACTORED bills · INTANGIBLES · flats UNDER CONSTRUCTION
 And what is the purpose? Nobody should get several loans on the same property. || Purpose: prevents several loans on ONE property
 A bank that has not registered its security there cannot use SARFAESI to take over and sell the property without going to court. || Not registered → no SARFAESI action
 And a bank that has registered it comes before all other creditors, even before the tax office. || Registered → PRIORITY, also over taxes
@@ -64,7 +64,7 @@ If it is late, it must pay the borrower five thousand rupees for each day. || Ba
 If it has lost the deeds, it must get certified copies, and pay for them. For that it gets thirty days more. || Deeds LOST: bank gets and pays for copies · 30 days more (60 in all)
 A man paid his last instalment on the first of March. He gets his deeds only on the tenth of April. How much must the bank pay him? || Repaid 1 March, deeds on 10 April → bank owes? || 15
 Fifty thousand rupees. The thirty days ended on the thirty-first of March, so the bank was ten days late. || 10 days × Rs 5,000 = Rs 50,000
-And the bank must also remove its entry from CERSAI. || CERSAI entry: satisfied
+Along with returning the deeds, the bank must also remove its entry from CERSAI. || CERSAI entry: satisfied
 ## Anandapuram, Rajulagedda Commercial Bank
 Now some practice. In Anandapuram, Vaishnavi of Rajulagedda Commercial Bank gets four questions at her counter. || Case: Rajulagedda Commercial Bank, Anandapuram · Vaishnavi
 A deed was signed seven months ago, and it was never registered. There was a good reason for the delay. Can it still be registered? || Q1. Signed 7 months ago → still possible? || 7
@@ -82,7 +82,7 @@ Two. Within how many months must a mortgage deed be registered with the sub-regi
 Within four months. || 4 months
 Three. If the bank returns the deeds late, how much must it pay for each day? || 3. Deeds late: a day? || 5
 Five thousand rupees. || Rs 5,000
-Four. For late registration, how high can the fine be? || 4. Late registration: fine up to? || 5
+Four. For late registration of a deed with the sub-registrar, how high can the fine be? || 4. Late registration: fine up to? || 5
 Up to ten times the fee. || 10 times
 Five. Within how many days must a bank report a fraud to RBI? || 5. Fraud report within? || 5
 Within fourteen days. || 14 days

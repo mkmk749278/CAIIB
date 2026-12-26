@@ -1,6 +1,6 @@
 # D06b · "The brother from Dubai" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Residence: 182 days, 60 + 365, exceptions, 120 days, deemed resident, not ordinarily resident, what each pays tax on; second part of the plan of D06
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 8 of 8 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D3.6 (residential status).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Ganesh, his brother Naveen (crane driver in Dubai), Mr Srinivas. Case: Taliperu Commercial Bank, Cherla: Anvesh, Mrs Lobo.
@@ -130,7 +130,7 @@ N028 · A deemed resident.
 
 ## Two sorts of residents
 
-N029 · Now, not all residents are equal. There are two kinds. The ordinarily resident, and the not ordinarily resident, who has only just come back.
+N029 · Now, not all residents are taxed the same way. There are two kinds: ordinarily resident, and not ordinarily resident, such as someone who has just returned to India.
 
 > 1 C: "RESIDENT and ORDINARILY RESIDENT (ROR) · RESIDENT but NOT ORDINARILY RESIDENT (RNOR)"
 
@@ -162,7 +162,7 @@ N036 · A case from the paper. A hundred and eighty-five days this year, four hu
 
 > 1 C: "185 days · 400 before → resident?" · H: 6 s
 
-N037 · Yes. But whether ordinarily or not, we can say only if we also know the last ten years and the last seven.
+N037 · Yes, he is a resident. To know whether he is ordinarily resident or not ordinarily resident, we also need his days from the last ten years and the last seven years.
 
 > 1 C: "Yes · ROR or RNOR: look at 10 and 7 years"
 
@@ -298,7 +298,7 @@ N068 · The pencil is blunt. Before we finish, let us check three things from me
 
 > 1 C: "Memory 1: only the 182-day test: who?" · H: 7 s
 
-N069 · For somebody who leaves for a job abroad. Two. In how many of the last ten years was he a non-resident, if he is now not ordinarily resident?
+N069 · For somebody who leaves for a job abroad. Two. To be not ordinarily resident, in how many of the last ten years must a person have been a non-resident?
 
 > 1 C: "Memory 2: non-resident in how many of 10 years?" · H: 5 s
 
@@ -310,7 +310,7 @@ N071 · No, it is exempt.
 
 > 1 C: "Exempt"
 
-N072 · So I may stay for thirty-one days more, says Naveen. Mr Srinivas gives him the pencil. Then you count, he says.
+N072 · So I can stay for thirty-one more days, says Naveen. Mr Srinivas hands him the pencil. Then you count, he says.
 
 > 1 M: centre "D06b: resident or not" · "182 days · or 60 + 365" · "Job abroad, ship's crew: only 182 · visitor above 15 lakh: 120 + 365" · "Deemed: citizen, 15 lakh, taxed nowhere" · "RNOR: 9 of 10 years, 729 days in 7" · "ROR: world · NR: India only"
 

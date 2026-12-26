@@ -56,11 +56,11 @@ So Rahmath asks many questions. What do you earn, and for how many more years? W
 
 And she looks at his credit report, to see how he has paid his loans until now.
 
-But she may not judge him by his marital status, his religion or his gender. This has been asked.
+But she may not judge him by his marital status, his religion, or his gender, remember that, because exams often test it.
 
 And if she refuses the loan, she must give him the reasons in writing. That holds for every loan, however small.
 
-Before we look at the loan numbers, remember that not only banks give home loans, housing finance companies do it too, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen, whereas before that it was the National Housing Bank.
+Before we look at the loan numbers, note one quick exam point: housing finance companies also give home loans, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen, whereas before that it was the National Housing Bank.
 
 Now a sum that comes in almost every paper. It shows how much of a person's income already goes into fixed payments. It is the fixed obligation to income ratio, F-O-I-R, FOIR.
 
@@ -106,7 +106,7 @@ There is one exception: for a house that costs up to ten lakh rupees, the bank c
 
 And who says what the house is worth? A valuer from the bank's own list. If there is any doubt, the bank asks for a second valuation.
 
-A man says that his land is worth one crore. The papers show unpaid property tax, and the first valuer was in a hurry. What should Rahmath ask for? (pause 7 seconds)
+A man says that his land is worth one crore. The papers show unpaid property tax, and the first valuer was in a hurry. What two things should Rahmath do? (pause 7 seconds)
 
 A second valuation. And she must look into the unpaid tax.
 
@@ -136,11 +136,11 @@ The loan papers must be stamped before he signs, or at the same time. Not on the
 
 A lawyer also checks the title. Does the seller really own the flat, and is there any other loan on it?
 
-His nephew Karthik lives in Canada, and he is buying the flat together with him. He cannot come. So he gives his uncle a power of attorney, and his uncle signs for him.
+Purushottam is buying the flat jointly with his nephew Karthik, who lives in Canada. Since Karthik cannot come, he gives his uncle a power of attorney so his uncle can sign for him.
 
 A special power of attorney is for one act only. A general one covers many matters.
 
-Karthik signs it at the Indian embassy. And now comes a rule that is asked. A document signed abroad must be stamped within three months after it arrives in India.
+Karthik signs it at the Indian embassy. The next rule comes in the exam again and again. A document signed abroad must be stamped within three months after it arrives in India.
 
 His document arrived in Bengaluru on the fifth of May. Until which date must it be stamped? (pause 7 seconds)
 

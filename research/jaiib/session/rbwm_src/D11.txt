@@ -18,9 +18,9 @@ A dealer brings the papers of a house worth three crore, but no proof of any inc
 No. The bank must still appraise the borrower. || No
 So Rahmath asks many questions. What do you earn, and for how many more years? Which other loans do you have? Where does your own share of the price come from? || INCOME · years left to earn · OTHER LOANS · own MARGIN
 And she looks at his credit report, to see how he has paid his loans until now. || CREDIT BUREAU: CIBIL · Experian · Equifax · CRIF High Mark
-But she may not judge him by his marital status, his religion or his gender. This has been asked. || NOT a rating factor: marital status, religion, gender (asked)
+But she may not judge him by his marital status, his religion, or his gender, remember that, because exams often test it. || NOT a rating factor: marital status, religion, gender (asked)
 And if she refuses the loan, she must give him the reasons in writing. That holds for every loan, however small. || Rejection: REASONS IN WRITING, for every loan
-Before we look at the loan numbers, remember that not only banks give home loans, housing finance companies do it too, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen, whereas before that it was the National Housing Bank. || HOUSING FINANCE COMPANY: a kind of NBFC, mainly home loans · regulator RBI since 2019 (before: NHB)
+Before we look at the loan numbers, note one quick exam point: housing finance companies also give home loans, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen, whereas before that it was the National Housing Bank. || HOUSING FINANCE COMPANY: a kind of NBFC, mainly home loans · regulator RBI since 2019 (before: NHB)
 ## How much of his income?
 Now a sum that comes in almost every paper. It shows how much of a person's income already goes into fixed payments. It is the fixed obligation to income ratio, F-O-I-R, FOIR. || FIXED OBLIGATION TO INCOME RATIO (FOIR) (asked 12 times)
 Add up all the instalments of a month, the old ones and the new one, and divide by the net monthly income. || (old instalments + new instalment) ÷ net monthly income
@@ -45,7 +45,7 @@ Eighteen lakh. || 90 % = Rs 18 lakh
 Stamp duty and registration charges do not count as part of the price. He must pay them himself. || STAMP DUTY, registration: NOT part of the price
 There is one exception: for a house that costs up to ten lakh rupees, the bank can include stamp duty and registration charges in the price. || Except: house up to Rs 10 LAKH
 And who says what the house is worth? A valuer from the bank's own list. If there is any doubt, the bank asks for a second valuation. || VALUER from the bank's panel · doubt → SECOND valuation, check title and tax dues
-A man says that his land is worth one crore. The papers show unpaid property tax, and the first valuer was in a hurry. What should Rahmath ask for? || Claimed value 1 crore, tax dues, doubts → bank? || 7
+A man says that his land is worth one crore. The papers show unpaid property tax, and the first valuer was in a hurry. What two things should Rahmath do? || Claimed value 1 crore, tax dues, doubts → bank? || 7
 A second valuation. And she must look into the unpaid tax. || Fresh independent valuation + inquiry
 ## If he builds it himself
 Now, what if a customer is not buying a ready flat, and wants to build on his own plot? Then he needs a building plan approved by the local town authority, in his own name. || Building on a plot: SANCTIONED PLAN in his name, before the loan
@@ -62,9 +62,9 @@ The offer is valid for at least three working days, so that he can think about i
 And he gets a copy of everything that he signs. || COPY of the agreement and all enclosures
 The loan papers must be stamped before he signs, or at the same time. Not on the next day. || STAMP: BEFORE or AT signing
 A lawyer also checks the title. Does the seller really own the flat, and is there any other loan on it? || LEGAL check: clear TITLE, 13 to 30 years · no other loan, no court case
-His nephew Karthik lives in Canada, and he is buying the flat together with him. He cannot come. So he gives his uncle a power of attorney, and his uncle signs for him. || Cannot come: POWER OF ATTORNEY
+Purushottam is buying the flat jointly with his nephew Karthik, who lives in Canada. Since Karthik cannot come, he gives his uncle a power of attorney so his uncle can sign for him. || Cannot come: POWER OF ATTORNEY
 A special power of attorney is for one act only. A general one covers many matters. || SPECIAL: one act (banks prefer it) · GENERAL: many matters
-Karthik signs it at the Indian embassy. And now comes a rule that is asked. A document signed abroad must be stamped within three months after it arrives in India. || Signed before the INDIAN EMBASSY or consulate → stamped here within 3 months
+Karthik signs it at the Indian embassy. The next rule comes in the exam again and again. A document signed abroad must be stamped within three months after it arrives in India. || Signed before the INDIAN EMBASSY or consulate → stamped here within 3 months
 His document arrived in Bengaluru on the fifth of May. Until which date must it be stamped? || Arrived on 5 May → stamped until? || 7
 Until the fifth of August. || 5 August
 ## Yeleswaram, Yeleru Commercial Bank

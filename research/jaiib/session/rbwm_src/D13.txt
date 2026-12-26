@@ -63,7 +63,7 @@ At eleven and a half per cent, in how many years does it become three times as m
 In ten years. || 115 ÷ 11.5 = 10
 An amount doubles every six years. In how many years is it eight times as much? || Doubles every 6 years → 8 times in? || 10
 In eighteen years. Two, four, eight, that is three doublings. || 3 × 6 = 18 years
-And a case that has been asked eight times. A man has a loan of twenty-five thousand rupees at eight per cent, and ten thousand rupees in a fund at five per cent. He leaves both for fifteen years. || Loan Rs 25,000 at 8 % · fund Rs 10,000 at 5 % · 15 years
+Now look at a case that has been asked eight times in the exam. A man has a loan of twenty-five thousand rupees at eight per cent, and ten thousand rupees in a fund at five per cent. He leaves both for fifteen years. || Loan Rs 25,000 at 8 % · fund Rs 10,000 at 5 % · 15 years
 First the loan. At eight per cent, money becomes three times as much in about fourteen and a half years. So how large is the loan after fifteen years, roughly? || 115 ÷ 8 = 14.4 years → loan after 15 years, about? || 10
 A little more than seventy-five thousand rupees. || Slightly above Rs 75,000
 Now the fund. At five per cent, money doubles in about fourteen and a half years. How much is in the fund after fifteen years, roughly? || 72 ÷ 5 = 14.4 years → fund, about? || 8
@@ -71,7 +71,7 @@ A little more than twenty thousand rupees. || Slightly above Rs 20,000
 ## House or fund?
 But which of two choices is better? For that there is one last measure, the return on investment. It is the gain, as a percentage of the money that was put in. || RETURN ON INVESTMENT = gain ÷ cost × 100
 Purushottam can sell a plot today for fifty-seven and a half lakh, or in a year for seventy lakh. || Today 57.50 lakh · in 1 year 70 lakh
-If he waits, how many per cent does he gain? Use your calculator. || (70 − 57.5) ÷ 57.5 = ? || 16
+If he waits, what percentage does he gain? Use your calculator. || (70 − 57.5) ÷ 57.5 = ? || 16
 Almost twenty-two per cent. || 21.74 %
 If a mutual fund brings only eight per cent, it is better for him to wait. || Fund 8 % → waiting is better
 ## Kandukur, Manneru Commercial Bank
@@ -82,14 +82,14 @@ He will get one lakh thirty-three thousand one hundred rupees in three years. Th
 One lakh rupees. || Rs 1,00,000
 At nine per cent, in how many years does his money double? || Q3. 9 % → doubled in? || 6
 In eight years. || 8 years
-And Mr Fernandes Rao, the manager, says, over three years simple and compound interest give the same. Is that right? || Q4. Simple = compound over 3 years? || 5
+And Mr Fernandes Rao, the manager, says that over three years, simple interest and compound interest give the same amount. Is that right? || Q4. Simple = compound over 3 years? || 5
 No. Compound interest gives more. || No: compound is more
 ## Five questions, the way they come in the paper
 And now five short ones, as they come in the exam. One. We go back from a future value to today's value. What is this called? || 1. Future → today: called? || 5
 Discounting. || Discounting
 Two. Which rule tells you when money becomes three times as much? || 2. Triple: which rule? || 5
 The rule of a hundred and fifteen. || Rule of 115
-Three. Interest is paid also on interest. What is this called? || 3. Interest on interest? || 5
+Three. Interest is paid on the earlier interest as well. What is this called? || 3. Interest on interest? || 5
 Compound interest. || Compound interest
 Four. If the number of years increases, does the present value rise or fall? || 4. More years → present value? || 5
 It falls. || Falls

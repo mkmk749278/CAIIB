@@ -132,7 +132,7 @@ N029 · In the third year it loses five lakh twelve thousand, and twenty lakh fo
 
 > 1 C: "Year 3: − 5.12 → Rs 20.48 lakh"
 
-N030 · There is a quicker way. If twenty per cent goes, eighty per cent stays. So multiply forty lakh by zero point eight, three times.
+N030 · There is a quicker way on the calculator: if twenty per cent goes each year, eighty per cent stays, so just multiply forty lakh by zero point eight, three times.
 
 > 1 C: "QUICK: × 0.8 for each year: 40 × 0.8 × 0.8 × 0.8 = 20.48"
 
@@ -152,7 +152,7 @@ N034 · Twenty-five lakh thirty-one thousand.
 
 > 1 C: "Rs 25,31,250"
 
-N035 · And if the rate is not given? In one year, the value has fallen from five lakh to four lakh. What is the rate of depreciation?
+N035 · And what if the exam does not give you the rate, and asks you to find it? In one year, the value has fallen from five lakh to four lakh. What is the rate of depreciation?
 
 > 1 C: "5 lakh → 4 lakh in 1 year → rate?" · H: 8 s
 
@@ -276,7 +276,7 @@ N064 · Less, because the interest does more of the work.
 
 > 1 C: "Less"
 
-N065 · Sinking funds are not only for buildings. A town that has issued bonds for ten years also builds one, to repay them.
+N065 · Sinking funds are not only for buildings. A town that has borrowed money with bonds for ten years also builds one, to repay them.
 
 > 1 C: "Towns and companies: to REPAY BONDS"
 

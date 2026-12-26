@@ -1,6 +1,6 @@
 # C18 · "Loan Papers, Limitation, and Guarantors" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C18_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C18_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 9 / 8 / 10 / 9, mended
 - Syllabus: C5.1 documentation, limitation and guarantees. Facts with opened sources: `gemini_ABM_SCRIPT_C18_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Girna Commercial Bank, Jalgaon: Hemraj, Vilasini; borrower Sukhdev, guarantor Nivrutti.
@@ -44,7 +44,7 @@ N009 · The sanction letter only says that the bank is ready to lend. The signed
 
 > 1 C: "Sanction letter = offer · Loan documents = enforceable proof of debt"
 
-N010 · The first paper is the Demand Promissory Note, DPN for short. It is a written promise, with no conditions, to pay a fixed sum when the bank asks.
+N010 · The first paper is the Demand Promissory Note, DPN for short. It is an unconditional promise in writing, to pay a fixed sum when the bank asks.
 
 > 1 C: "Loan Paper Match · Demand Promissory Note (DPN) → Demand loans, Cash Credit, Overdraft"
 
@@ -76,7 +76,7 @@ N017 · The Letter of Continuity.
 
 > 1 G: "Letter of Continuity"
 
-N017a · Speaking of overdrafts, one short name from past papers is CTOD, a clean temporary overdraft. The customer needs money for a few days, and the bank gives it with no security. Clean means nothing stands behind it, only the bank's trust in him.
+N017a · An overdraft has a small cousin too, and past papers use its short name, CTOD. It is a clean temporary overdraft. The customer needs money for a few days, and the bank gives it with no security. Clean means nothing stands behind it, only the bank's trust in him.
 
 
 > 1 C: "CTOD: clean temporary overdraft · short time · no security"
@@ -101,7 +101,7 @@ N023 · Three more checks. No blank spaces before the signature. All papers sign
 
 > 1 C: "Execution basics · Fill all blanks · Sign before disbursement · Verify title deeds & valuation"
 
-N023a · Checking the title is a real piece of work. A lawyer looks at the past owners, usually for thirteen years, and often thirty, and writes a search report. He says who owns it, and if anybody else already has a claim on it.
+N023a · Checking the title is a real piece of work. A lawyer traces the past owners, usually thirteen years back and often thirty, and writes a title search report. He says who owns it, and if anybody else already has a claim on it.
 
 
 > 1 S: a chain of old owners leading to today's owner "title search report: owner · earlier claims"
@@ -145,7 +145,7 @@ N029 · And if the bank loses the papers? It must help the borrower get duplicat
 
 > 1 C: "Lost / damaged originals → Bank bears duplicate cost · 60 days total before ₹5,000/day"
 
-N030 · Before we move on from loan papers, let us do one quick check on stamp duty. A borrower signed a promissory note with no revenue stamp. Two years later the bank offers to pay ten times the duty as a penalty. Will the court accept the note?
+N030 · Before we ask how long all these papers stay alive, let us do one quick check on stamp duty. A borrower signed a promissory note with no revenue stamp. Two years later the bank offers to pay ten times the duty as a penalty. Will the court accept the note?
 
 > 1 N: "Unstamped DPN + offer to pay 10× penalty → Admitted?" · H: 5 s
 
@@ -305,7 +305,7 @@ N064d · It is the same when a director gives his own house for the company's lo
 
 > 1 C: "Company's loan, director's house: director = mortgagor + guarantor"
 
-N064e · And if another company wants to stand as the guarantor? First the bank looks into its memorandum and its board resolution. Is it allowed to give guarantees at all? The Companies Act also puts limits on this.
+N064e · And if another company wants to stand as the guarantor? First the bank looks into its Memorandum of Association and its board resolution. Is it allowed to give guarantees at all? The Companies Act also puts limits on this.
 
 
 > 1 C: "Company as guarantor: check memorandum · board resolution · Companies Act ss. 185, 186"

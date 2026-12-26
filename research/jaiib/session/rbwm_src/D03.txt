@@ -23,14 +23,14 @@ For a family there is life insurance. It comes in four kinds, and at least one o
 The first is term insurance. If she dies within the term, the family gets the full amount. If she lives, she gets nothing back. So it has the lowest premium. || 1. TERM: pays only on DEATH · LOWEST premium · NO maturity benefit
 The second is endowment. It pays the full amount at the end of the term, or earlier if she dies. That costs much more. || 2. ENDOWMENT: sum at the END or on death · protection + saving
 The third is money back. It pays back a part every few years. And if she dies, the family still gets the full amount. || 3. MONEY BACK: part paid every few years · full sum on death (asked 5 times)
-And the fourth is the unit-linked insurance plan, U-L-I-P. A part of the premium goes into a market fund, so it can rise and fall. The money is locked for five years. || 4. UNIT LINKED (ULIP): cover + market fund · locked for 5 YEARS
+And the fourth is the unit-linked insurance plan, U-L-I-P. One part of the premium pays for life cover, and another part goes into a market fund, so it can rise and fall. The money is locked for five years. || 4. UNIT LINKED (ULIP): cover + market fund · locked for 5 YEARS
 So term pays only on death. Endowment pays at the end. Money back pays on the way. And unit-linked moves with the market. || Never · at the end · on the way · with the market
 A policy pays twenty thousand rupees every five years, and on death the family gets the full two lakh. Which kind is it? || Rs 20,000 every 5 years + full sum on death → ? || 6
 Money back. || Money back
 Which kind has the lowest premium for the largest cover? || Smallest premium, largest cover → ? || 5
 Term insurance. || Term insurance
 So what suits Shalini? She is thirty-four, she has two children and a small budget. She needs a large cover at a low price. || Shalini: 34, two children, small budget
-Term insurance, says Mr Hegde. And her savings she can put somewhere else. || Term for protection · saving elsewhere
+Term insurance, says Mr Hegde. And she can put her savings somewhere else. || Term for protection · saving elsewhere
 ## One policy for many
 Her company also does something for her. It has one single policy for all its four hundred employees. This is group insurance. || GROUP INSURANCE: one MASTER POLICY for a defined group
 It is cheap, because the risk is spread over many people. || Cheaper: risk spread over many
@@ -44,7 +44,7 @@ It pays only if the event happens. So the textbook calls it event-based. || EVEN
 And for a loss of property it pays only the actual loss, never more. This principle is called indemnity. Nobody should become rich by a fire. || INDEMNITY: actual loss, no profit
 A shop worth three lakh is insured for five lakh, and it burns down completely. How much does the insurer pay? || Shop worth 3 lakh, insured for 5, burnt down → paid? || 7
 Three lakh. || Rs 3 lakh
-An old question gave four dangers for a house: fire, flood, earthquake and riots. It asked which one an ordinary home policy does not cover automatically. || Fire · flood · earthquake · riots → not covered by default?
+An old exam question listed four risks for a house: fire, flood, earthquake, and riots. It asked which one an ordinary home policy does not cover automatically. || Fire · flood · earthquake · riots → not covered by default?
 The answer there was riots. But for your own house, please read the policy, because many cover them today. || Answer in the paper: RIOTS · in practice read the policy
 ## New rules
 Some insurance rules have changed recently, and old books are wrong here. || New rules
@@ -80,6 +80,6 @@ The boy has got the pen. Before we finish, let us check three things from memory
 Term, endowment, money back, unit-linked. Two. After how many years can a health insurer refuse a claim only for fraud? || Memory 2: health: only fraud after? || 5
 After five years. And the last one. In group insurance, who holds the master policy? || Memory 3: group: policy held by? || 5
 The employer, or the bank. || Employer / bank (master policy)
-In the third column there is now one word, insurance, and behind it Shalini's name. Vanajakshi breathes out. || M: centre "D03: insurance" · "Hands over risk, not a savings tin" · "Term, endowment, money back, unit linked" · "Group: one master policy" · "General: event, indemnity" · "30 days free look · 60 months health · 100 % foreign · no GST"
+In the third column there is now one word, insurance, and beside it Shalini's name. Vanajakshi breathes out. || M: centre "D03: insurance" · "Hands over risk, not a savings tin" · "Term, endowment, money back, unit linked" · "Group: one master policy" · "General: event, indemnity" · "30 days free look · 60 months health · 100 % foreign · no GST"
 And save somewhere else, Mr Hegde had said. Shalini has two thousand rupees a month for that. Is it enough to invest? || Homework: Rs 2,000 a month: is that enough to invest?
 The pen has a tooth mark now. Only one, because he has only one tooth. || Next: mutual funds

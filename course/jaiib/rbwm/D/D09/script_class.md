@@ -90,7 +90,7 @@ N019 · There is also a smaller role, the referral. The bank only sends the cust
 
 > 1 C: "REFERRAL: only points to another company · bank's name NOT on its papers · NOT for insurance"
 
-N020 · And the bank may not attract customers with lotteries or foreign trips. Only a small gift for borrowers is allowed, worth up to two hundred and fifty rupees.
+N020 · And the bank may not attract customers with lotteries or foreign trips. Even for borrowers, only a small gift worth up to two hundred and fifty rupees is allowed.
 
 > 1 C: "No prizes, lotteries, trips · small gift up to Rs 250"
 
@@ -104,7 +104,7 @@ N022 · He sends the customer's form to the mutual fund, or to its registrar, th
 
 > 1 C: "Form → to the FUND or its registrar (RTA)"
 
-N023 · The bank may not buy units back from one customer and sell them to the next.
+N023 · Because the bank is only a distributor, it may not buy units back from one customer and sell them to the next.
 
 > 1 C: "Bank may NOT buy back units and resell them"
 
@@ -144,13 +144,13 @@ N032 · Mid cap.
 
 > 1 C: "Mid cap"
 
-N033 · A fund that buys shares, bonds and gold together is called a hybrid or multi-asset fund.
+N033 · One more fund name to know before we move on: a fund that buys shares, bonds and gold together is called a hybrid or multi-asset fund.
 
 > 1 C: "Shares + bonds + gold → HYBRID / MULTI-ASSET fund"
 
 ## Selling insurance
 
-N034 · Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things. Its board must approve a written policy. The insurance authority must give a licence. And a deposit must be kept with another bank.
+N034 · Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things. Its board must approve a written policy. The insurance authority must give a licence. And it must keep a fixed deposit with another bank.
 
 > 1 C: "As CORPORATE AGENT or BROKER, for a fee: allowed in the bank"
 
@@ -188,7 +188,7 @@ N042 · How does an insurer know what premium to charge? It calculates how many 
 
 ## What suits whom?
 
-N043 · Now Jayamma. She is sixty-two, and she wants health insurance for herself and her sister. Should it be one policy for both, or one for each?
+N043 · Now take a health insurance case. Jayamma is sixty-two, and she wants health insurance for herself and her sister. Should it be one policy for both, or one for each?
 
 > 1 C: "Jayamma, 62: health cover"
 

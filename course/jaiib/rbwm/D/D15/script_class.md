@@ -90,11 +90,11 @@ N019 · If the owner wanted nine per cent, this house does not give him enough.
 
 > 1 C: "Wanted 9 % → too little"
 
-N020 · And if we first subtract tax and repairs from the rent, we get the net yield.
+N020 · That was the gross yield. If we first subtract tax and repairs from the rent, we get the net yield.
 
 > 1 C: "NET yield: after tax, repairs"
 
-N021 · A running business is valued in a similar way. We take all the money that it will bring in later, and calculate its present value. This is the discounted cash flow method.
+N021 · A running business is valued in a similar way. We take all the money that it will bring in later, and calculate its present value. This is the discounted cash flow method. It also belongs to the income approach.
 
 > 1 C: "Running BUSINESS: DISCOUNTED CASH FLOW: future cash, worth today"
 
@@ -188,7 +188,7 @@ N042 · The narrow and deep one.
 
 ## Fields
 
-N043 · And how does he value a field? Usually by sales comparison. He looks at the prices of similar fields.
+N043 · And if it is not a flat, but a farm field? He usually values it by sales comparison. He looks at the prices of similar fields.
 
 > 1 C: "FARM LAND: SALES COMPARISON (most common)"
 
@@ -244,7 +244,7 @@ N055 · And every three months the builder must update the web page of the autho
 
 > 1 C: "Web page of the authority, updated every QUARTER"
 
-N056 · The textbook also mentions two foreign rules. In England and Wales, a seller once had to prepare a folder with all the papers of the house. It was called the home information pack.
+N056 · Before we practise, the textbook also mentions two foreign rules for home buyers. In England and Wales, a seller once had to prepare a folder with all the papers of the house, called the home information pack.
 
 > 1 C: "HOME INFORMATION PACK (HIP): England and Wales, seller's papers, stopped in 2010"
 

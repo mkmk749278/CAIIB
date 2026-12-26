@@ -18,7 +18,7 @@ N002 · If two people take a loan together, who saves how much tax? We closed ou
 
 > 1 C: "Homework: a joint home loan: who saves how much tax?"
 
-N003 · Each of them saves tax separately. But all of this is once more only for the old tax regime.
+N003 · Each of them saves tax separately. But remember, all of this is only for the old tax regime.
 
 > 1 C: "Each for himself · ALL of this: OLD REGIME (own house)"
 
@@ -28,7 +28,7 @@ N004 · Look at one instalment. A part of it is interest, and the other part pay
 
 > 1 C: "Instalment = INTEREST + PRINCIPAL"
 
-N005 · First, the interest part. Under the old Income Tax Act it is section twenty-four B, and under the new Act it is section twenty-two.
+N005 · First, the interest part. There is an old Income Tax Act and a new one, and the papers still ask the old numbers. So learn the old one first. For interest it is section twenty-four B. In the new Act it is section twenty-two.
 
 > 1 C: "INTEREST: old SECTION 24(b) → new SECTION 22"
 
@@ -112,7 +112,7 @@ N024 · Sixty thousand rupees.
 
 > 1 C: "3,00,000 ÷ 5 = Rs 60,000"
 
-N025 · And what if the builder is slow? To keep the full two lakh, the house must be complete within five years, counted from the end of the financial year in which he took the loan.
+N025 · And what if the builder is slow? To keep the full two lakh, the house must be complete within five years, counted from the end of the financial year of the loan. A loan of August twenty twenty-six counts from March twenty twenty-seven.
 
 > 1 C: "Must be ready within 5 YEARS from the end of the year of the loan"
 
@@ -204,25 +204,25 @@ N046 · Now we subtract the interest, and say it is four lakh. That is more than
 
 > 1 C: "− 4.00 interest = loss of Rs 1.34 lakh"
 
-N047 · Such a loss can be set off, which means it reduces his other income, like his salary, by up to two lakh a year. The rest can be carried forward for eight years.
+N047 · You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry the rest forward for eight years.
 
 > 1 C: "Loss: up to Rs 2 LAKH against other income · rest: 8 years"
 
-N048 · A non-resident who rents out a flat in India gets the same deductions.
+N048 · Even if the owner is a non-resident who rents out a flat in India, these same deductions apply.
 
 > 1 C: "NON-RESIDENT with rent in India: same deductions"
 
-N049 · And remember, these tax benefits are only for residential houses, a loan for a shop does not get this home loan benefit at all.
+N049 · All of this is for houses in which people live.
 
-> 1 C: "Loan for a SHOP or office: NOT the home loan benefit"
+> 1 C: "Only RESIDENTIAL houses"
 
-N050 · A loan for a flat to live in, a loan for repairs, a loan for a shop. For which one is there no home loan deduction?
+N050 · Three loans. One is for a flat to live in, one is for repairs, and one is for a shop. Which of them gets no home loan deduction?
 
 > 1 C: "Own flat · repair · shop → no home loan deduction for?" · H: 6 s
 
-N051 · For the shop.
+N051 · The shop. Commercial property gets none of it.
 
-> 1 C: "Commercial property"
+> 1 C: "Commercial property: NOT the home loan benefit"
 
 ## Sankhavaram, Talperu Commercial Bank
 
@@ -322,7 +322,7 @@ N074 · A loan of thirty-five lakh, and a house of fifty lakh.
 
 > 1 C: "Rs 35 lakh · Rs 50 lakh"
 
-N075 · Then I shall take the balcony, says Karthik from the phone. No, says Purushottam.
+N075 · So we both save tax, says Karthik from the phone. Then the balcony is mine. No, says Purushottam.
 
 > 1 M: centre "D11b: home loan and tax (old regime)" · "Interest 24(b) → 22: 2 lakh" · "Principal 80C → 123" · "Joint owners: each" · "Before completion: 5 parts · late or repair: 30,000" · "80EE → 130: 50,000 · 80EEA → 131: 1.5 lakh" · "Let out: 30 %, all interest"
 

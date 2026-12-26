@@ -26,7 +26,7 @@ N004 · Zero point seven five per cent. And zero point seven five per cent of tw
 
 > 1 C: "0.75 % of 20,00,000 = Rs 15,000"
 
-N005 · So of his twenty-five thousand three hundred and thirty-five rupees, fifteen thousand are only interest. He swallows.
+N005 · So of his twenty-five thousand three hundred and thirty-five rupees, fifteen thousand is only interest. He swallows.
 
 > 1 C: "EMI Rs 25,335: interest 15,000"
 
@@ -64,7 +64,7 @@ N013 · Lower. It is fourteen thousand nine hundred and twenty-two, because he o
 
 > 1 C: "0.75 % × 19,89,665 = Rs 14,922"
 
-N014 · If you write this down month by month, you get the amortisation table.
+N014 · If you write this down month by month, you get a table of the whole repayment. It is called the amortisation table.
 
 > 1 C: "AMORTISATION table: month · interest · principal · balance"
 
@@ -118,23 +118,23 @@ N025 · Then the lower part. F minus one, that is zero point one two six eight.
 
 N026 · Now divide the upper part by the lower part. What is the instalment?
 
-> 1 C: "1,126.825 ÷ 0.126825 = ?" · H: 13 s
+> 1 C: "1,126.825 ÷ 0.126825 = ?" · H: 18 s
 
 N027 · Eight thousand eight hundred and eighty-five rupees.
 
 > 1 C: "Rs 8,885"
 
-N028 · On your calculator, do the lower part first, and store it in the memory. Then do the upper part, and divide it by the memory.
+N028 · If you need time, pause the video at such sums. On your calculator, do the lower part first, and store it in the memory. Then do the upper part, and divide it by the memory.
 
 > 1 C: "Keys: 1.126825 − 1 = M+ · then 1,126.825 ÷ MR ="
 
-N029 · Another loan has the same rate and the same time, but it is ten lakh rupees. You do not have to start again. What is the instalment?
+N029 · Another loan has the same rate and the same time, but it is ten lakh rupees. You do not have to start again. What is the instalment, roughly?
 
 > 1 C: "Same terms, loan Rs 10 lakh → ?" · H: 8 s
 
-N030 · Ten times as much. Eighty-eight thousand eight hundred and forty-nine rupees.
+N030 · Ten times as much, about eighty-eight thousand eight hundred and fifty rupees.
 
-> 1 C: "Rs 88,849"
+> 1 C: "about Rs 88,850 (exact: 88,849)"
 
 N031 · And for a loan of one lakh twenty thousand, with the same rate and time, what is the instalment?
 
@@ -150,7 +150,7 @@ N033 · Now a car loan. Seven lakh fifty thousand rupees, at nine per cent, for 
 
 N034 · The monthly rate is zero point zero zero seven five. What is the instalment?
 
-> 1 C: "7,50,000 × 0.0075 × 1.565681 ÷ 0.565681 = ?" · H: 18 s
+> 1 C: "7,50,000 × 0.0075 × 1.565681 ÷ 0.565681 = ?" · H: 26 s
 
 N035 · Fifteen thousand five hundred and sixty-nine.
 
@@ -188,7 +188,7 @@ N042 · Twenty-five lakh, the sanctioned amount.
 
 N043 · The instalment is about twenty-seven thousand five hundred and thirty rupees. Multiply it by two hundred and forty, and subtract the loan. How much interest does he pay in twenty years?
 
-> 1 C: "EMI 27,530 × 240 − 25,00,000 = ?" · H: 14 s
+> 1 C: "EMI 27,530 × 240 − 25,00,000 = ?" · H: 20 s
 
 N044 · About forty-one lakh rupees. That is far more than the loan.
 
@@ -214,7 +214,7 @@ N048 · She can pay eight thousand one hundred and seven rupees a month, for fif
 
 N049 · How large can her loan be?
 
-> 1 C: "8,106.80 × 0.6446 ÷ 0.016446 = ?" · H: 18 s
+> 1 C: "8,106.80 × 0.6446 ÷ 0.016446 = ?" · H: 26 s
 
 N050 · About three lakh seventeen thousand seven hundred rupees.
 
@@ -228,13 +228,13 @@ N052 · Less.
 
 > 1 C: "Less"
 
-N053 · The same formula tells us how much somebody still owes. We simply take n as the months that are left.
+N053 · That same reverse formula also tells us how much somebody still owes, we simply take n as the months that are left.
 
 > 1 C: "OUTSTANDING balance = instalment × (F − 1) ÷ (r × F), with n = months LEFT (asked: 60 of 240 paid)"
 
 ## If the rate changes
 
-N054 · Purushottam has a floating rate. What happens if it rises?
+N054 · Purushottam has a floating rate. That means, the bank may change it during the loan, up or down. What happens if it rises?
 
 > 1 C: "Floating rate rises"
 
@@ -246,7 +246,7 @@ N056 · But the time cannot be stretched so far that the instalment does not eve
 
 > 1 C: "NO negative amortisation: EMI must cover the interest"
 
-N057 · And while the house is still under construction? The bank has paid out only a part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
+N057 · One more moment in the life of a loan. The house is still being built, and the bank has paid out only a part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
 
 > 1 C: "PRE-EMI INTEREST: only interest, on the part paid out"
 

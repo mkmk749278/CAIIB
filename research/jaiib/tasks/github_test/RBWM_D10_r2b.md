@@ -84,13 +84,13 @@ A father wants to open a joint demat account with his son of eleven. Can he? (pa
 
 No. The account must be in the son's name alone, and the father operates it as guardian.
 
-Another service beside banking is portfolio management, managing a client's investments, which a bank may offer only through a group company.
+Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a company of its group.
 
-Three small rules are asked about it. The money must be taken for at least one year.
+Three small rules are asked. First, the money must be taken for at least one year.
 
-It may not be lent out in the overnight call money market, where banks borrow from each other for a day.
+Second, it may not be lent out in the call money market, where banks borrow from each other for a day.
 
-And if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep cash reserve on it.
+And third, if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep a cash reserve with RBI on it.
 
 Now Sudeep comes in with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money.
 
@@ -124,33 +124,33 @@ On TReDS, a small seller, a large buyer and the financiers meet. What is the big
 
 Quick money, and without recourse.
 
-A bank can also invest in a factoring company, but only up to ten per cent of its own capital and reserves.
+One last point on factoring: a bank can also invest in a factoring company, up to ten per cent of its own capital and reserves.
 
-Let us go quickly through a few more services beside banking.
+When a bank does more than taking deposits and giving loans, this is called para-banking. Four such services are left, and we take them one at a time.
 
-A bank can lease machines to companies. That is treated as a loan.
+The first is leasing. The bank buys a machine, and a company uses it and pays for the use. For the bank, that counts as a loan.
 
-It can sell government bonds to the public.
+The second is work for the Government. The bank sells government bonds to the public.
 
-It collects taxes and pays pensions for the government. RBI appoints it as an agency bank for that, and pays it a commission.
+It also collects taxes and pays pensions. RBI appoints it as an agency bank for that, and pays it a commission.
 
 The bank must send its claim for this commission to RBI within sixty days after the end of the quarter.
 
-If the claim is too high, it pays penal interest at two per cent above the Bank Rate.
+If it has claimed too much, it pays penal interest, two per cent above the Bank Rate.
 
-It can run a pension fund through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand. It must have made a profit for three years, and its net bad loans may be at most three per cent.
+The third is a pension fund, but only through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent.
 
-And it can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
+And the fourth is gold. A bank can take it as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
 
 The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years.
 
-Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries.
+One word is left for all of them. Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries.
 
 RBI and SEBI are not intermediaries. They are regulators.
 
-A bank, a mutual fund, SEBI. Which one is not a financial intermediary? (pause 6 seconds)
+An insurance company, a bank, a mutual fund, IRDAI. Which one is not a financial intermediary? (pause 6 seconds)
 
-SEBI.
+IRDAI. It watches over the insurers.
 
 Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions about services beside banking.
 
@@ -202,4 +202,4 @@ Purushottam has found his shares on his phone. Eight hundred, it says there. He 
 
 Now he wants to buy the smaller flat after all. For a part of the price he needs a loan. What does the bank look at first?
 
-Lokesh would not sell it, by the way. Not for eight hundred.
+Lokesh would not sell his framed paper share, by the way. Not even for eight hundred electronic ones.

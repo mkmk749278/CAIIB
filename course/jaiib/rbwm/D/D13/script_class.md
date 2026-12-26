@@ -222,7 +222,7 @@ N050 · In eighteen years. Two, four, eight, that is three doublings.
 
 > 1 C: "3 × 6 = 18 years"
 
-N051 · And a case that has been asked eight times. A man has a loan of twenty-five thousand rupees at eight per cent, and ten thousand rupees in a fund at five per cent. He leaves both for fifteen years.
+N051 · Now look at a case that has been asked eight times in the exam. A man has a loan of twenty-five thousand rupees at eight per cent, and ten thousand rupees in a fund at five per cent. He leaves both for fifteen years.
 
 > 1 C: "Loan Rs 25,000 at 8 % · fund Rs 10,000 at 5 % · 15 years"
 
@@ -252,7 +252,7 @@ N057 · Purushottam can sell a plot today for fifty-seven and a half lakh, or in
 
 > 1 C: "Today 57.50 lakh · in 1 year 70 lakh"
 
-N058 · If he waits, how many per cent does he gain? Use your calculator.
+N058 · If he waits, what percentage does he gain? Use your calculator.
 
 > 1 C: "(70 − 57.5) ÷ 57.5 = ?" · H: 16 s
 
@@ -294,7 +294,7 @@ N067 · In eight years.
 
 > 1 C: "8 years"
 
-N068 · And Mr Fernandes Rao, the manager, says, over three years simple and compound interest give the same. Is that right?
+N068 · And Mr Fernandes Rao, the manager, says that over three years, simple interest and compound interest give the same amount. Is that right?
 
 > 1 C: "Q4. Simple = compound over 3 years?" · H: 5 s
 
@@ -320,7 +320,7 @@ N073 · The rule of a hundred and fifteen.
 
 > 1 C: "Rule of 115"
 
-N074 · Three. Interest is paid also on interest. What is this called?
+N074 · Three. Interest is paid on the earlier interest as well. What is this called?
 
 > 1 C: "3. Interest on interest?" · H: 5 s
 

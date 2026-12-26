@@ -1,6 +1,6 @@
 # C16 · "Fine Return on Paper, Empty Hand in Year Two: Project Appraisal — DSCR, Payback, NPV, IRR, and Break-Even" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 7 / 8 / 10 / 9, mended, heard again
 - Syllabus: C4.2 to C4.4 (project appraisal sums). Facts with opened sources: `gemini_ABM_SCRIPT_C16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Tamiraparani Commercial Bank, Tirunelveli: Murugan, Kayal; Nellai Spice Mills Private Limited, Arumugam.
@@ -125,7 +125,7 @@ N024 · On top we have thirty-one lakh rupees, and below the line we owe nine la
 
 > 24 N: "Year 2 DSCR = 31 ÷ 34 = 0.91 (< 1.00 — Cash shortfall of ₹3 lakh)"
 
-N025 · Years Three and Four are much stronger. The inflows are fifty-six and sixty-one lakh, and the DSCR is one point eight one, then two point one eight. Now Omkar works out the average over all four years.
+N025 · Years Three and Four are much stronger. Fifty-six lakh comes in against thirty-one lakh to pay, then sixty-one lakh against twenty-eight. So the DSCR is one point eight one, then two point one eight. Now Omkar works out the average over all four years.
 
 > 25 N: "Year 3 DSCR: 56 ÷ 31 = 1.81 | Year 4 DSCR: 61 ÷ 28 = 2.18"
 
@@ -171,7 +171,7 @@ N035 · Forty-five divided by thirty gives one point five zero, and checking bac
 
 > 35 N: "Answer: DSCR = 45 ÷ 30 = 1.50 (Check: 1.50 × 30 = 45)"
 
-N035a · Right beside DSCR sits a close cousin that came up in December twenty twenty six, a ratio with a strange name called the Vanquish Ratio. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
+N035a · Before we leave DSCR, meet a cousin of it with a strange name, the Vanquish Ratio. It came up in December twenty twenty six. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
 
 
 > 1 C: "Vanquish ratio = term loan ÷ EBITDA"
@@ -277,9 +277,9 @@ N055 · Subtract the initial outlay of one hundred twenty-five lakh rupees, and 
 
 > 55 N: "NPV @ 10% = 152.08 − 125.00 = +₹27.08 lakh (Accept: NPV > 0)"
 
-N055a · There is one shortcut on NPV when a project pays the same amount every year, which is called an annuity, because then you do not need to multiply each year separately. Add the factors of the three years first. One lakh a year for three years at ten per cent: what is it worth today?
+N055a · There is one shortcut on NPV when a project pays the same amount every year, which is called an annuity, because then you do not need to multiply each year separately. Add the factors of the three years first. At ten per cent we had zero point nine zero nine one, then zero point eight two six four, then zero point seven five one three. Now, one lakh a year for three years. What is it worth today?
 
-> 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 18 s
+> 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 22 s
 
 N055b · The factors add up to two point four eight seven. So about two lakh forty-nine thousand rupees. If the first lakh comes today and not after a year, multiply once more by one point one.
 
@@ -339,7 +339,7 @@ N068 · Finally, divide ten by the total swing of twelve point nine nine, multip
 
 > 68 N: "IRR = 10 + (10 ÷ 12.99) × 10 = 17.70% (Check: 10% < 17.70% < 20%)"
 
-N068a · Notice that this same discounting method also gives you the NPV of a bond, and one paper in twenty twenty six asked that exact sum. The cash that comes in is the interest, and at the end the face value.
+N068a · One more use before we move on. The same discounting also gives you the NPV of a bond, and one paper in twenty twenty six asked exactly that. The cash that comes in is the interest, and at the end the face value.
 
 
 > 1 S: timeline of four small coins and one big note "bond: interest, then face value"
@@ -352,7 +352,7 @@ N068b · A bond of one thousand rupees pays eight per cent a year, half-yearly, 
 N068c · The four discount factors add up to three point five four six. The last one alone is zero point eight two two seven. What is the bond worth today, and what is the NPV?
 
 
-> 1 C: "40 × 3.546 + 1,000 × 0.8227 = ? · NPV = ?" · H: 20 s
+> 1 C: "40 × 3.546 + 1,000 × 0.8227 = ? · NPV = ?" · H: 30 s
 
 N068d · Forty times three point five four six is one hundred forty-one point eight four, and one thousand times zero point eight two two seven is eight hundred twenty-two point seven. Together, about nine hundred sixty-four rupees fifty-four. You pay nine hundred fifty, so the NPV is plus fourteen rupees fifty-four.
 
@@ -575,6 +575,10 @@ N120 · Depreciation, because no cash leaves the bank account for depreciation.
 
 > 120 N: "Answer: Remove Depreciation (Cash Fixed Cost = Total Fixed Cost − Depreciation)"
 
+N120a · One last use of break-even, and a paper had exactly this as a gap to fill. Managers use it for strategic planning decisions on price, product choice, and how much to produce.
+
+> 1 C: "Break-even point → strategic planning decisions (asked as fill in the blank)"
+
 ## Closing Recall and Next Step
 
 N121 · Four things from memory. Where does the interest go in DSCR? Why does the worst year matter more than the average? When do NPV and IRR say yes? And which is better, a lower or a higher break-even point?
@@ -586,10 +590,6 @@ N122 · Check yourself: interest sits in both numerator and denominator of DSCR;
 > 122 N: "1. Interest top & bottom · 2. Worst year > 1.0 · 3. NPV > 0 / IRR > Cost · 4. Lower BEP = safer"
 
 > 1 M: centre "Project Appraisal Tools" · "Four Appraisal Pillars: Technical, Commercial/Market, Managerial, Financial; BEP and sensitivity sit in Financial (trap)" · "DSCR: Gross DSCR = (PAT+Dep+Int)/(Int+Principal); Net DSCR drops interest both sides; Average DSCR = total cash/total service; Every single year must exceed 1 (trap)" · "Payback Period: Years to recover initial project outlay; Ignores time value and post-payback cash; Discounted payback always exceeds simple payback" · "NPV, IRR, and PI: Accept when NPV>0 and PI>1; IRR = rate making NPV equal zero; Mutually exclusive projects follow NPV rule; Negative NPV means IRR < discount rate" · "Break-Even and Safety: Contribution = Selling Price - Variable Cost; BEP units = Fixed Cost / Contribution; BEP rupees = Fixed Cost / PV-ratio; Cash BEP drops depreciation from Fixed Cost" · "Capacity and Stress: Lower BEP percentage means safer project; Thumb rule: <50% healthy, >=85% risky; Margin of Safety = (Sales - BEP)/Sales; Sensitivity tests price drop or cost rise"
-
-N122a · Keep one last exam line on break even in mind too: managers use it for strategic planning decisions on price, product choice, and how much to produce. One paper had exactly this as a gap to fill.
-
-> 1 C: "Break-even point → strategic planning decisions (asked as fill in the blank)"
 
 N123 · Next time a term-loan proposal reaches your branch, check the weakest single year's DSCR and the break-even share of capacity before you admire the headline return.
 
