@@ -1,6 +1,6 @@
 # B08b · "The goat must move" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Home loans: payment in stages, interest before the first instalment with a sum, moratorium, step-up and step-down, floating rate and reset, closing early, papers back in 30 days, repair and decor loans; part of the plan of B08
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B5.1, B5.3, B5.4 (home loans; home improvement; home decor).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basavanna and Shobha (building a house). Case: Killi Commercial Bank, Kattakada: Arun, Mrs Beevi.

@@ -1,6 +1,6 @@
 # A04 · "Shanta's paper bag" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · From gross profit to operating and net profit, for a shop and for a bank; margins; spread and burden; other income; steps 1 and 2 of the plan of A04
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.6, A4.7 (operating profit and net profit; profit in banking).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Shanta (sweet shop). Case: Shalmala Commercial Bank, Sirsi: Farida, Mr Bhat.

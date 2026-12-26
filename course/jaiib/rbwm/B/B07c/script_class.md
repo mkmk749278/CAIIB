@@ -1,6 +1,6 @@
 # B07c · "Ten rupees out of a hundred" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Tax deducted at source on deposit interest: limits, 10 and 20 per cent, the declaration (old 15G and 15H, now Form 121), certificate, when the bank pays the tax office; part of the plan of B07
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B4.28, B4.29 (Form 15G / 15H; deposit of TDS by banks).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Income-tax Act, 2025, in force since 1 April 2026.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Parvathi (61), Dr Joshi (45), Subbamma (81). Case: Neyyar Commercial Bank, Neyyattinkara: Geetha, Mr Stephen.
@@ -108,9 +108,9 @@ N023 · He looks at his paper. There it says twelve thousand. Why?
 
 > 1 C: "But the paper says 12,000"
 
-N024 · Because he never gave us his PAN. Without this number, it is twenty per cent. This has been asked fourteen times.
+N024 · Because he never gave us his PAN. Without this number, it is twenty per cent. This has been asked fourteen times. And a customer who says in writing that he will give neither the PAN nor the form in its place, loses his account in the end.
 
-> 1 C: "NO PAN → 20 % (asked 14 times)"
+> 1 C: "NO PAN → 20 % (asked 14 times) · refuses PAN and Form 60 in writing → account is closed"
 
 N025 · He turns red, and takes the card out of his wallet. It had been behind a photograph for two years.
 

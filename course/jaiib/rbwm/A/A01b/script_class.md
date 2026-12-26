@@ -1,6 +1,6 @@
 # A01b · "The father's tiffin box" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · How retail banking grew in India, who came and who left, what makes a retail bank succeed, what comes next; steps 5 to 7 of the plan of A01
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.4 to A1.6 (evolution, prerequisites for success, challenges, future).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Somashekhar (Chethan's father, retired from the cotton mill), Kavya (nurse). Case: Shambhavi Commercial Bank, Mulki: Asif, Mrs Pinto.

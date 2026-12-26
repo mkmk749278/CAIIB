@@ -1,6 +1,6 @@
 # B01 · "One man, forty years" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Maslow's five levels of needs and the bank products that belong to each; step on service quality: B01b
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 35 of 35 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 9 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B1.1 (Maslow's theory and customer requirements).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Ranganath (61, once a bus conductor, now owns six buses). Case: Payaswini Commercial Bank, Sullia: Mary, Mr Rai.
@@ -158,7 +158,7 @@ N035 · What do we find in the file? A second house. A loan to make the first on
 
 > 1 C: "SECOND HOUSING LOAN · HOME IMPROVEMENT · HOME DECOR loan"
 
-N036 · A premium credit card, black and heavy, for the lounge at the airport.
+N036 · A premium credit card, black and heavy, for the lounge at the airport. And a luxury car, the one that everybody turns around for.
 
 > 1 C: "PREMIUM credit card · privilege banking · luxury car"
 

@@ -1,6 +1,6 @@
 # A04b · "The money that sleeps" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Profit against liquidity and safety; CRR earns nothing; net interest margin; cost to income, yield, cost of deposits; working funds; recurring revenue and price index; steps 2 to 5 of the plan of A04
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8.5 / 8 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.7, A4.8 (profitability in banking; traditional measures).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Joshi (inspector from head office). Case: Bedthi Commercial Bank, Yellapur: Manohar, Mrs Naik.
