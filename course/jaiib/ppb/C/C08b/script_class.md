@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Hello, says the telephone, I am Kaveri, how can I help you? Do not answer yet. Puttamma from the flour mill has held it to your ear, and she wants you to say if this is a woman or not.
+N001 · Hello, says the telephone, I am Kaveri, how can I help you? Do not answer yet. Puttamma from the flour mill has held it to your ear, and she wants you to say whether this is a woman or not.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -18,7 +18,7 @@ N002 · She has talked with it for ten minutes, about her goat. It was very poli
 
 > 1 C: "Homework: a voice that answers at night → who, or what, is that?"
 
-N003 · It is no woman. It is a chatbot. And behind it there is something larger, that all the papers now write about.
+N003 · It is not a woman. It is a chatbot. And behind it there is something larger, that all the papers now write about.
 
 > 1 C: "CHATBOT → ARTIFICIAL INTELLIGENCE"
 
@@ -58,7 +58,7 @@ N011 · How can a machine understand Puttamma, with her dialect and her goat? By
 
 > 1 C: "AI = ARTIFICIAL INTELLIGENCE"
 
-N012 · That means, a computer does things for which one normally needs a mind. It has four abilities.
+N012 · That means, a computer does things for which one normally needs a mind. It has four abilities, and the paper asks for them.
 
 > 1 C: "AI: four main parts"
 
@@ -82,7 +82,7 @@ N017 · The examiner puts something false between them. Remote learning. That is
 
 > 1 C: "NOT AI: REMOTE LEARNING"
 
-N018 · Or cryptocurrency. That lives from secret writing, not from intelligence.
+N018 · Or cryptocurrency. That works with secret writing, cryptography, and not with intelligence.
 
 > 1 C: "NOT AI: CRYPTOCURRENCY · farming methods · plain data storage"
 
@@ -104,7 +104,7 @@ N022 · Remote learning.
 
 ## What do banks do with it?
 
-N023 · At three in the morning somebody pays with Puttamma's card in a town where she has never been. A machine sees that it does not fit to her, and stops it.
+N023 · At three in the morning somebody pays with Puttamma's card in a town where she has never been. A machine sees that this is not like her, and stops it.
 
 > 1 C: "FRAUD and money-laundering alerts"
 
@@ -162,7 +162,7 @@ N036 · What is once written, stays. It is immutable.
 
 > 1 C: "IMMUTABLE: cannot be changed later, only added to"
 
-N037 · Everybody can check it. And no chief is needed in the middle.
+N037 · Everybody can check it. And no central authority is needed in the middle.
 
 > 1 C: "TRANSPARENT · PEER-TO-PEER, no central authority"
 
@@ -194,7 +194,7 @@ N044 · Permissioned.
 
 > 1 C: "Permissioned"
 
-## A computer that one rents
+## A computer that you rent
 
 N045 · Our computer room needs a new cooling, forty lakh. Our manager Gowri asks, why do we not rent?
 
@@ -204,7 +204,7 @@ N046 · That is what the cloud is. The computers of somebody else, to which you 
 
 > 1 C: "CLOUD COMPUTING: rented computers over the internet"
 
-N047 · One can rent in three depths. Think of a house. The empty house, with walls and current. That is infrastructure as a service.
+N047 · You can rent in three ways. Think of a house. The empty house, with walls and electricity. That is infrastructure as a service.
 
 > 1 C: "IaaS = INFRASTRUCTURE AS A SERVICE: servers, storage, network"
 
@@ -242,7 +242,7 @@ N055 · Puttamma's son pays for his petrol with his watch. He holds it to the ma
 
 > 1 C: "SMARTWATCH"
 
-N056 · That is wearable technology, things with a computer that one wears.
+N056 · That is wearable technology, things with a computer that you wear.
 
 > 1 C: "WEARABLE TECHNOLOGY"
 
@@ -264,7 +264,7 @@ N060 · The wall clock.
 
 ## Akhnoor, Tawi Commercial Bank
 
-N061 · Put the phone down, Kaveri will wait. In Akhnoor, near the old fort, Shamima of Tawi Commercial Bank has to choose machines for the coming year.
+N061 · Now some practice. Put the phone down, Kaveri will wait. In Akhnoor, near the old fort, Shamima of Tawi Commercial Bank has to choose machines for the coming year.
 
 > 1 C: "Case: Tawi Commercial Bank, Akhnoor · Shamima"
 
@@ -348,7 +348,7 @@ N080 · Kaveri says goodbye, and three things. One. The four abilities of A-I?
 
 > 1 C: "Memory 1: four parts of AI?" · H: 10 s
 
-N081 · It learns, it understands language, it sees, it hears. Second. The three depths of the cloud?
+N081 · It learns, it understands language, it sees, it hears. Second. The three service models of the cloud?
 
 > 1 C: "Memory 2: three service models?" · H: 8 s
 

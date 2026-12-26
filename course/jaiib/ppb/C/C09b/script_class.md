@@ -18,7 +18,7 @@ N002 · Another bank had called her. It knew what goes through her account each 
 
 > 1 C: "Homework: may a bank show my data to another one?"
 
-N003 · We did not tell them. She herself did. Three days ago she pressed yes on her phone, and forgot it.
+N003 · We did not tell them. She herself did. Three days ago she pressed yes on her phone, and forgot about it.
 
 > 1 C: "Her own YES"
 
@@ -52,11 +52,11 @@ N010 · He is a company, not a bank, and RBI has given him a certificate.
 
 > 1 C: "AA = NBFC, regulated by RBI (Account Aggregator Directions 2025)"
 
-N011 · He needs two crore of his own funds. You know where he lives in the house with the four floors. Always on the ground floor.
+N011 · He needs two crore of his own funds. You know his place in the house with the four floors, the layers for N-B-F-Cs. He is always on the ground floor, the base layer.
 
 > 1 C: "Net owned fund: Rs 2 CRORE · always in the BASE LAYER"
 
-N012 · In a paper it said, he may keep the data for ninety days. How long may he really keep them?
+N012 · One paper said, he may keep the data for ninety days. How long may he really keep them?
 
 > 1 C: ""AA may store data for 90 days" → really?" · H: 5 s
 
@@ -116,7 +116,7 @@ N025 · In some countries the state orders it. In others it is left to the marke
 
 > 1 C: "INDIA: HYBRID approach (rules + help)"
 
-N026 · And you use it each day. Your U-P-I app is mostly not from your bank at all. It comes in through that window.
+N026 · And you use it every day. Your U-P-I app is mostly not from your bank at all. It comes in through that window.
 
 > 1 C: "UPI apps = example of open APIs"
 
@@ -146,7 +146,7 @@ N032 · Her brother collects money for a school library on the internet. Nine hu
 
 > 1 C: "CROWDFUNDING: small sums from MANY people online"
 
-N033 · Should we be afraid of her? Our manager Gowri says no. She has ideas and speed. We have the licence, the money, and the trust. Together it is something.
+N033 · Should we be afraid of her? Our manager Gowri says no. She has ideas and speed. We have the licence, the money, and the trust. Together we can do something good.
 
 > 1 C: "BANK + FINTECH: licence, trust, capital + speed, ideas → partners"
 
@@ -158,7 +158,7 @@ N035 · If a bank uses technology to obey the rules, to check papers, to report,
 
 > 1 C: "REGTECH: used by BANKS to follow rules (KYC, reports)"
 
-N036 · And if the policeman himself uses it, RBI, to watch over us, that is suptech.
+N036 · And if the supervisor himself uses it, RBI, to watch over us, that is suptech.
 
 > 1 C: "SUPTECH: used by the REGULATOR to supervise"
 
@@ -188,7 +188,7 @@ N042 · Tanvi has an idea for us. Your young customers live on social media. Why
 
 > 1 C: "SOCIAL MEDIA BANKING"
 
-N043 · We are. One can ask for a balance by message, or complain. But we must know the dangers.
+N043 · We are. Customers can ask for a balance by message, or complain. But we must know the dangers.
 
 > 1 C: "Balance, mini statement, complaints on messaging apps"
 
@@ -230,7 +230,7 @@ N052 · A mini statement.
 
 ## Supaul, Kosi Commercial Bank
 
-N053 · Puttamma has taken off her shoes at last, so we can go. In Supaul, on the great flat land, Sarita works for Kosi Commercial Bank, and today everybody wants to be modern.
+N053 · Puttamma has taken off her shoes at last, so now some practice. In Supaul, on the great flat land, Sarita works for Kosi Commercial Bank, and today everybody wants to be modern.
 
 > 1 C: "Case: Kosi Commercial Bank, Supaul · Sarita"
 

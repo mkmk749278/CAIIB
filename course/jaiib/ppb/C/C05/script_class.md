@@ -32,7 +32,7 @@ N005 · A cheque is not among them. It is paper.
 
 > 1 C: "CHEQUE = NOT plastic money"
 
-N006 · The first card takes money that he has. He pays, and in the same second his account is lighter. That is a debit card.
+N006 · The first card takes money that he has. He pays, and in the same second the money leaves his account. That is a debit card.
 
 > 1 C: "1. DEBIT CARD: your OWN money, at once · most used in India"
 
@@ -40,15 +40,15 @@ N007 · The second one takes money that he does not have. The bank pays, and he 
 
 > 1 C: "2. CREDIT CARD: BORROWED money, pay later"
 
-N008 · If the bill is ten thousand, he may pay only a part, and the rest wanders on, with interest.
+N008 · If the bill is ten thousand, he may pay only a part, and the rest goes on to the next month, with interest.
 
 > 1 C: "May pay only the MINIMUM DUE · the rest carries INTEREST"
 
-N009 · The third one looks the same, but it is stricter. Also here he pays later. But then he must pay everything, on the day of the bill. That is a charge card.
+N009 · The third one looks the same, but it is stricter. Here too he pays later. But then he must pay everything, on the day of the bill. That is a charge card.
 
 > 1 C: "3. CHARGE CARD: pay later, but the FULL amount on the due date"
 
-N010 · So there is no interest, because nothing wanders on. But it costs a fee every year.
+N010 · So there is no interest, because nothing is carried over. But it costs a fee every year.
 
 > 1 C: "No carrying forward, no interest · ANNUAL FEE"
 
@@ -108,7 +108,7 @@ N023 · A cash deposit card.
 
 ## Stripe and square
 
-N024 · Now he turns one of them over. There is a black stripe on the back. That is the old way.
+N024 · Now he turns one of them over. There is a black stripe on the back, the magnetic stripe. That is the old way.
 
 > 1 C: "MAGNETIC STRIPE: old"
 
@@ -128,7 +128,7 @@ N028 · That is why in India every card must have a chip and a PIN. A card with 
 
 > 1 C: "MANDATORY in India: EMV CHIP and PIN · stripe-only cards not allowed"
 
-N029 · There is even a rule of the world for how such a chip card must look. I-S-O seven eight one six.
+N029 · There is even a world standard for how such a chip card must be made. I-S-O seven eight one six.
 
 > 1 C: "ISO 7816: standard for chip cards (integrated circuit cards)"
 
@@ -200,7 +200,7 @@ N045 · And in a web shop his number should not be stored either. Instead the sh
 
 > 1 C: "TOKENISATION: card number replaced by a TOKEN, valid only for this card and this merchant (or device)"
 
-N046 · If the shop is robbed, the thieves have tokens. They are as useful as the key of a hotel that has been pulled down.
+N046 · If the shop is robbed, the thieves have tokens. And these are useless anywhere else.
 
 > 1 C: "Stolen token = useless elsewhere"
 
@@ -244,7 +244,7 @@ N055 · One thousand five hundred rupees.
 
 ## Ajaigarh, Ken Commercial Bank
 
-N056 · Take the cards with you to another desk. In Ajaigarh, below an old fort, Deepali of Ken Commercial Bank has a line of people with cards.
+N056 · Now some practice. Take the cards with you to another desk. In Ajaigarh, below an old fort, Deepali of Ken Commercial Bank has a line of people with cards.
 
 > 1 C: "Case: Ken Commercial Bank, Ajaigarh · Deepali"
 

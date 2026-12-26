@@ -18,7 +18,7 @@ N002 · Bheemappa, the tea man, asked it. Could the money itself live in the pho
 
 > 1 C: "Homework: a note that lives in the phone → is there such a thing?"
 
-N003 · There is. And its picture on the screen even shows a ten-rupee note. But first we must see why U-P-I is not that.
+N003 · It can. And its picture on the screen even shows a ten-rupee note. But first we must see why U-P-I is not that.
 
 > 1 C: "Digital rupee ≠ UPI"
 
@@ -56,7 +56,7 @@ N011 · You pay a shop by U-P-I, and another shop with the digital rupee. In whi
 
 > 1 C: "UPI · digital rupee → moves between bank accounts?" · H: 6 s
 
-N012 · In U-P-I. The digital rupee goes from purse to purse.
+N012 · In U-P-I. The digital rupee goes from wallet to wallet.
 
 > 1 C: "UPI: accounts · e₹: wallet to wallet"
 
@@ -70,7 +70,7 @@ N014 · No. So the digital rupee earns none either.
 
 > 1 C: "NO INTEREST"
 
-N015 · And a note does not tell anybody where you spent it. With small sums the digital one is silent too. With large sums it can be traced.
+N015 · And a note does not tell anybody where you spent it. With small sums the digital one tells nobody either, it is anonymous. With large sums it can be traced.
 
 > 1 C: "MANAGED ANONYMITY: small payments anonymous, large ones traceable"
 
@@ -98,7 +98,7 @@ N021 · That it earns interest, and that it takes the place of cash.
 
 > 1 C: "No interest · complements cash"
 
-## The coin of nobody
+## The coin that nobody owes you
 
 N022 · Then Lingaraju comes in, the tailor, and he is proud. I have digital money too, he says. Bitcoin. My nephew bought it for me.
 
@@ -116,7 +116,7 @@ N025 · That is the whole difference. Bitcoin has no central bank, no company, n
 
 > 1 C: "CRYPTOCURRENCY: private, DECENTRALISED, no central issuer"
 
-N026 · It began in two thousand and nine. Somebody who calls himself Satoshi Nakamoto thought it out. Nobody knows who that is.
+N026 · It began in two thousand and nine. Somebody who calls himself Satoshi Nakamoto invented it. Nobody knows who that is.
 
 > 1 C: "2009 · SATOSHI NAKAMOTO (unknown person)"
 
@@ -146,7 +146,7 @@ N032 · For the digital rupee.
 
 ## Sorting the names
 
-N033 · In the paper you get a row of names, and you must sort them. So let us sort. Who has a central bank behind him?
+N033 · In the paper you get a row of names, and you must sort them. So let us sort. Which ones have a central bank behind them?
 
 > 1 C: "CBDC or private?"
 
@@ -154,11 +154,11 @@ N034 · Our digital rupee. The Sand Dollar of the Bahamas. The eNaira of Nigeria
 
 > 1 C: "CBDC: DIGITAL RUPEE (India) · SAND DOLLAR (Bahamas) · eNAIRA (Nigeria) · e-CNY (China)"
 
-N035 · And who has none? Bitcoin, Ethereum, Ripple, Litecoin.
+N035 · And which ones have none? Bitcoin, Ethereum, Ripple, Litecoin.
 
 > 1 C: "PRIVATE: BITCOIN · ETHEREUM · RIPPLE · LITECOIN"
 
-N036 · In between there are some that hold on to a real currency, like a child to a railing. One coin, one dollar. Those are stablecoins.
+N036 · In between there are some that are tied to a real currency. One coin, one dollar. Those are stablecoins.
 
 > 1 C: "STABLECOINS: tied to a currency, e.g. USDT, USDC (private)"
 
@@ -170,7 +170,7 @@ N038 · All of them together are digital currency. But only some of them are cry
 
 > 1 C: "DIGITAL CURRENCY = the large family"
 
-N039 · Sand Dollar, Ripple, eNaira, Litecoin. Which two are no money of a central bank?
+N039 · Sand Dollar, Ripple, eNaira, Litecoin. Which two are not issued by a central bank?
 
 > 1 C: "Sand Dollar · Ripple · eNaira · Litecoin → not CBDC?" · H: 8 s
 
@@ -184,7 +184,7 @@ N041 · Lingaraju's nephew has another plan. An app that lends money to tailors 
 
 > 1 C: "New idea → test it first"
 
-N042 · There is a place for that. A sandbox, like on a playground. One may try, but there is a fence around it.
+N042 · There is a place for that. The regulatory sandbox. A sandbox is a small playground for children. You may try things, but there is a fence around it.
 
 > 1 C: "REGULATORY SANDBOX of RBI: live test with few customers, under supervision"
 
@@ -212,7 +212,7 @@ N048 · Yes. Today ten are enough.
 
 > 1 C: "Rs 10 lakh"
 
-## What the computer has done to us
+## What technology has changed for us
 
 N049 · Gowri looks around in our own room. When I began, she says, there were nineteen of us, and people waited for an hour.
 
@@ -230,7 +230,7 @@ N052 · So nobody can say any more that computers are only an extra for a bank.
 
 > 1 C: ""IT is optional" ✗ · "IT is only for communication" ✗"
 
-N053 · Two banks merge. One uses Finacle, the other one something quite different. What is the largest headache: the furniture, or the systems?
+N053 · Two banks merge. One uses Finacle, the other one something quite different. What is the biggest problem: the furniture, or the systems?
 
 > 1 C: "Merger: biggest problem?" · H: 4 s
 
@@ -240,7 +240,7 @@ N054 · The systems.
 
 ## Sujanpur, Beas Commercial Bank
 
-N055 · Take your ten rupees with you, and come to Sujanpur, on the river. There Rajni at Beas Commercial Bank has a wallet on her phone that some people do not believe in.
+N055 · Now some practice. Take your ten rupees with you, and come to Sujanpur, on the river. There Rajni at Beas Commercial Bank has a wallet on her phone that some people do not believe in.
 
 > 1 C: "Case: Beas Commercial Bank, Sujanpur · Rajni"
 

@@ -54,7 +54,7 @@ N010 · No. He reports it, others mend it.
 
 ## Three ways to look
 
-N011 · There are three ways to do it. The laziest one: you look at what goes in and what comes out, and you do not open the box. That is auditing around the computer.
+N011 · There are three ways to do it. The first is the easiest. You look at what goes in and what comes out, and you do not open the box. That is auditing around the computer.
 
 > 1 C: "AROUND the computer: only input and output, black box"
 
@@ -66,7 +66,7 @@ N013 · And sometimes she lets another programme read all entries of a year, in 
 
 > 1 C: "WITH the computer: audit software (CAAT) checks ALL entries"
 
-N014 · Bhargavi gives the system a false entry on purpose, and looks if it refuses. Around, or through the computer?
+N014 · Bhargavi gives the system a false entry on purpose, and looks whether it refuses. Around, or through the computer?
 
 > 1 C: "Test entry to see if it is refused → around or through?" · H: 5 s
 
@@ -104,7 +104,7 @@ N022 · The load of the processor.
 
 > 1 C: "CPU usage"
 
-N023 · And to whom does she report? Not to the chief of the computers. He would be judging himself. She reports to the Audit Committee of the Board.
+N023 · And to whom does she report? Not to the head of the computer department. He would be judging himself. She reports to the Audit Committee of the Board.
 
 > 1 C: "Reports to: AUDIT COMMITTEE OF THE BOARD (ACB), NOT to the head of IT"
 
@@ -130,7 +130,7 @@ N028 · And then one person, the C-I-S-O, whom you know already. The Chief Infor
 
 > 1 C: "CISO: CHIEF INFORMATION SECURITY OFFICER"
 
-N029 · Not under the chief of the computers either. A watchman must not get his wages from the man whom he watches, says Thimmaiah.
+N029 · He may not work under the head of the computer department either. A watchman must not get his wages from the man whom he watches, says Thimmaiah.
 
 > 1 C: "CISO does NOT report to the head of IT · no business targets"
 
@@ -138,11 +138,11 @@ N030 · Where do such rules come from? From a man with a long name, G. Gopalakri
 
 > 1 C: "G. GOPALAKRISHNA COMMITTEE (2010): information security, cyber fraud"
 
-N031 · Among other things it said, each bank needs a separate department for information security. And all data should be sorted, how secret are they.
+N031 · Among other things it said, each bank needs a separate department for information security. And all data should be classified by how secret they are.
 
 > 1 C: "Separate security function · CLASSIFY data by how sensitive they are"
 
-N032 · In a paper they ask what is not from it. Give somebody access for ever. Or let everybody use the data sticks. Those are never good rules.
+N032 · In one paper they asked what is not from it. Give somebody access for ever. Or let everybody use the data sticks. Those are never good rules.
 
 > 1 C: "NOT a guideline: access for an INDEFINITE period · unrestricted use of media"
 
@@ -164,7 +164,7 @@ N036 · It is a trap. A pot of honey. Anyone who goes there is a thief, because 
 
 > 1 C: "HONEYPOT: decoy system to attract attackers"
 
-N037 · While he licks, we watch him. How does he come, what does he do? And our real machines have peace.
+N037 · While he looks around, we watch him. How does he come, what does he do? And our real machines are left alone.
 
 > 1 C: "Detects early · turns attacks away · teaches us their tricks"
 
@@ -172,7 +172,7 @@ N038 · And a room full of screens collects all such signs, from everywhere. The
 
 > 1 C: "SIEM = SECURITY INFORMATION AND EVENT MANAGEMENT: collects and connects all logs"
 
-N039 · Information, not incident. They ask that letter.
+N039 · Security Information and Event Management. The I is information, not incident. They ask that letter.
 
 > 1 C: "I = INFORMATION · E = EVENT"
 
@@ -194,7 +194,7 @@ N043 · A password is something you know. A card is something you have. But your
 
 > 1 C: "Know: password · have: card · ARE: biometric"
 
-N044 · There are two sorts. The body itself, finger, eye, face, voice.
+N044 · This is biometrics, and there are two sorts. The body itself, finger, eye, face, voice.
 
 > 1 C: "PHYSICAL: fingerprint, iris, retina, face, voice"
 
@@ -262,11 +262,11 @@ N059 · Non-repudiation.
 
 ## Digboi, Dihing Commercial Bank
 
-N060 · Turn off the torch, and come to Digboi, where they have pumped oil for more than a hundred years. Moushumi audits Dihing Commercial Bank today, and nobody offers her tea.
+N060 · Now some practice. Turn off the torch, and come to Digboi, where they have pumped oil for more than a hundred years. Moushumi audits Dihing Commercial Bank today, and nobody offers her tea.
 
 > 1 C: "Case: Dihing Commercial Bank, Digboi · Moushumi"
 
-N061 · Bhupen, chief of the computers, says, give me your report, then I shall decide what goes to the Board. What does she answer?
+N061 · Bhupen, the head of the computer department, says, give me your report, then I shall decide what goes to the Board. What does she answer?
 
 > 1 C: "Q1. Report through the head of IT?" · H: 6 s
 
@@ -324,7 +324,7 @@ N074 · For event.
 
 > 1 C: "Security Information and EVENT Management"
 
-N075 · Four. Which key does one keep secret?
+N075 · Four. Which key do you keep secret?
 
 > 1 C: "4. Which key is secret?" · H: 4 s
 

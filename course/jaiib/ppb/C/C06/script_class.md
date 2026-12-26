@@ -36,15 +36,15 @@ N006 · Three and three and three. The first three are the city, the next three 
 
 > 1 C: "CITY (3) + BANK (3) + BRANCH (3)"
 
-N007 · Do not mix it with the I-F-S-C, which you type when you send money. That one has eleven signs, letters too.
+N007 · Do not mix it up with the I-F-S-C, which you type when you send money. That one has eleven characters, letters too.
 
 > 1 C: "IFSC: 11 characters, letters and digits"
 
-N008 · And a cheque has the same size everywhere, eight inches wide. Otherwise the machine would choke.
+N008 · And a cheque has the same size everywhere, eight inches wide. Otherwise the machine could not take it.
 
 > 1 C: "Standard size 8 × 3 2/3 inches"
 
-N009 · Nine digits, or eleven signs. Which one is on the lower edge of a cheque?
+N009 · Nine digits, or eleven characters. Which one is on the lower edge of a cheque?
 
 > 1 C: "On the cheque's lower edge: 9 or 11?" · H: 4 s
 
@@ -250,7 +250,7 @@ N057 · And who settles, when banks buy bonds of the government from each other?
 
 ## Balotra, Luni Commercial Bank
 
-N058 · And now without us. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands.
+N058 · Now some practice, without us. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands.
 
 > 1 C: "Case: Luni Commercial Bank, Balotra · Subhadra"
 

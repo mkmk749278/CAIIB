@@ -74,7 +74,7 @@ N015 · The shelves are not sorted by counters, but by subjects. Customers here,
 
 > 1 C: "1. SUBJECT-ORIENTED: by customer, product, loan"
 
-N016 · In one branch they write M and F, in the other one male and female. Here all is brought into one form. It is integrated.
+N016 · In one branch they write M and F, in the other one male and female. Here everything is brought into one form. It is integrated.
 
 > 1 C: "2. INTEGRATED: one common format from many sources"
 
@@ -86,7 +86,7 @@ N018 · And what is in there, stays in there. Nobody writes over it. It is non-v
 
 > 1 C: "4. NON-VOLATILE: not changed, not overwritten"
 
-N019 · Volatile is what flies away, like spirit. So if they offer you volatile, that is the wrong one.
+N019 · Volatile means that it disappears easily, like petrol from an open can. So if they offer you volatile, that is the wrong one.
 
 > 1 C: "VOLATILE ✗"
 
@@ -108,7 +108,7 @@ N023 · Time-variant.
 
 ## How it gets there
 
-N024 · Each night a caravan goes from the core banking to the store. It has three steps.
+N024 · Each night the data travel like a caravan, from the core banking to the store. It has three steps.
 
 > 1 C: "ETL: three steps"
 
@@ -116,7 +116,7 @@ N025 · It takes the data out. Extract.
 
 > 1 C: "E = EXTRACT: take data out of core banking, cards, channels"
 
-N026 · It washes them. Doubles are thrown out, M becomes male. Transform.
+N026 · It cleans them. Duplicates are thrown out, M becomes male. Transform.
 
 > 1 C: "T = TRANSFORM: clean, remove doubles, one format"
 
@@ -128,7 +128,7 @@ N028 · So E, T, L. Extract, transform, load.
 
 > 1 C: "ETL = EXTRACT, TRANSFORM, LOAD"
 
-N029 · Some do it the other way round. They throw all of it in first, and wash it later, inside. Then the letters are E, L, T.
+N029 · Some banks do it the other way round. They load everything first, and clean it later, inside. Then the letters are E, L, T.
 
 > 1 C: "ELT = EXTRACT, LOAD, TRANSFORM: loaded raw, changed inside the store"
 
@@ -154,7 +154,7 @@ N034 · The loan department says, we need only our own shelf. So it gets a small
 
 > 1 C: "DATA MART: small part for ONE department"
 
-N035 · And then there is much that fits on no shelf. The voice of Puttamma on the telephone, the picture of a cheque, her message about the goat.
+N035 · And then there is much that does not fit on any shelf. The voice of Puttamma on the telephone, the picture of a cheque, her message about the goat.
 
 > 1 C: "Voice, pictures, messages = UNSTRUCTURED data"
 
@@ -162,7 +162,7 @@ N036 · All that is poured in as it is, unwashed, like water into a lake. The da
 
 > 1 C: "DATA LAKE: RAW data, structured AND unstructured, in its original form"
 
-N037 · From there the learning machines drink.
+N037 · The machine learning programmes take their data from there.
 
 > 1 C: "Use: big data, real-time analysis, machine learning"
 
@@ -188,7 +188,7 @@ N042 · Gowri lets a machine search in it. It finds something that nobody had as
 
 > 1 C: "Hidden pattern found"
 
-N043 · That is data mining. One digs in a great heap of data, and finds hidden patterns.
+N043 · That is data mining. You dig in a great heap of data, and find hidden patterns.
 
 > 1 C: "DATA MINING: statistics + machine learning find HIDDEN PATTERNS"
 
@@ -220,7 +220,7 @@ N050 · Data mining.
 
 > 1 C: "Data mining"
 
-## Can one trust it?
+## Can we trust it?
 
 N051 · And if somebody in the data centre changes one zero? Then all our cleverness is worth nothing.
 
@@ -230,7 +230,7 @@ N052 · The data must be right, whole, and the same everywhere, from the first d
 
 > 1 C: "DATA INTEGRITY: accurate, complete, consistent, not changed without permission"
 
-N053 · It does not mean secret. Secret is another word. Integrity means unspoiled.
+N053 · It does not mean secret. That is confidentiality. Integrity means unspoiled.
 
 > 1 C: "Integrity = unspoiled · confidentiality = secret"
 
@@ -244,11 +244,11 @@ N055 · Integrity.
 
 ## Rangpo, Teesta Commercial Bank
 
-N056 · Up into the mountains with all that. In Rangpo, where the lorries wait for the bridge, Pema of Teesta Commercial Bank must explain the word warehouse to a man with a warehouse.
+N056 · Now some practice, up in the mountains. In Rangpo, where the lorries wait for the bridge, Pema of Teesta Commercial Bank must explain the word warehouse to a man with a warehouse.
 
 > 1 C: "Case: Teesta Commercial Bank, Rangpo · Pema"
 
-N057 · Bimala, her chief, wants to ask the core banking itself, how loans went in the last fifteen years. What does Pema propose?
+N057 · Bimala, her senior, wants to ask the core banking itself how loans have grown in the last fifteen years. What does Pema propose?
 
 > 1 C: "Q1. 15-year question → where to ask?" · H: 6 s
 
@@ -306,7 +306,7 @@ N070 · In the data lake.
 
 > 1 C: "Data lake"
 
-N071 · Four. Which committee stands for data warehousing?
+N071 · Four. Which committee recommended data warehousing?
 
 > 1 C: "4. Data warehousing: committee?" · H: 5 s
 

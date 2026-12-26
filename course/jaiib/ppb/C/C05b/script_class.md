@@ -14,11 +14,11 @@ N001 · Vidya has cake on her chin, and you get a piece too, whether you want on
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · Five thousand rupees are on it, a gift from the grandfather. It was made by a company that is not a bank. You were asked if that is allowed.
+N002 · Five thousand rupees are on it, a gift from the grandfather. It was made by a company that is not a bank. You were asked whether that is allowed.
 
 > 1 C: "Homework: a gift card from a non-bank company → allowed? how much?"
 
-N003 · One may. But there are limits. For whoever keeps the money of other people, is watched.
+N003 · It is. But there are limits, because anybody who keeps other people's money is watched.
 
 > 1 C: "Allowed, within RBI's limits"
 
@@ -86,7 +86,7 @@ N018 · In the paper somebody writes, twenty thousand a month, and two lakh fort
 
 > 1 C: ""Rs 20,000 / Rs 2.4 lakh" ✗"
 
-N019 · And it does not live for ever. Within twenty-four months she must show her full papers.
+N019 · And it does not run for ever. Within twenty-four months she must show her full papers.
 
 > 1 C: "Must become FULL-KYC within 24 MONTHS"
 
@@ -112,7 +112,7 @@ N024 · No. Other companies may too.
 
 ## The big wallet
 
-N025 · Our manager Gowri says, then show your papers now, and you have peace. With full papers it becomes a full-K-Y-C one.
+N025 · Our manager Gowri says, then show your papers now, and the problem is solved. With full papers it becomes a full-K-Y-C one.
 
 > 1 C: "FULL-KYC PPI"
 
@@ -158,7 +158,7 @@ N035 · Nobody may be pushed into it. He must say yes, clearly, before the bank 
 
 > 1 C: "EXPLICIT CONSENT of the customer, documented"
 
-N036 · The website itself does even more. It informs, it advises, it sells, it shows what the bank does for the town.
+N036 · The bank's website does even more. It informs, it advises, it sells, it shows what the bank does for the town.
 
 > 1 C: "WEBSITE: information · advice · products · social work (CSR) · account services"
 
@@ -170,7 +170,7 @@ N038 · Shekharappa only wants to see if the pension has come. He is afraid of c
 
 > 1 C: "Only wants to see → which facility?" · H: 5 s
 
-N039 · The view only one.
+N039 · The first one, view only.
 
 > 1 C: "View Only"
 
@@ -192,7 +192,7 @@ N043 · For a payment there must be two proofs of two kinds. Something that you 
 
 > 1 C: "TWO FACTORS: something you KNOW (password, PIN) · HAVE (phone, card) · ARE (fingerprint, face)"
 
-N044 · And if no card is held to a machine, one of the two must be made fresh, for this payment only.
+N044 · And if no card is held to a machine, one of the two must be dynamic. It is made fresh, for this payment only.
 
 > 1 C: "One factor DYNAMIC, new for each payment (since 1 April 2026)"
 
@@ -200,7 +200,7 @@ N045 · A code by S-M-S is such a one. But it is not the only one any more. The 
 
 > 1 C: "SMS OTP = one way, others allowed: app, fingerprint"
 
-N046 · And at the library computer? Who knows what sits in that keyboard. So the bank shows letters on the screen, and one clicks them with the mouse.
+N046 · And at the library computer? Who knows what sits in that keyboard. So the bank shows letters on the screen, and he clicks them with the mouse. That is the virtual keyboard.
 
 > 1 C: "VIRTUAL KEYBOARD: safer on a shared computer"
 
@@ -218,7 +218,7 @@ N049 · No. She knows both. It is only one kind, twice.
 
 ## Nathdwara, Banas Commercial Bank
 
-N050 · Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet at Banas Commercial Bank answers one question after the other.
+N050 · Now some practice. Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet at Banas Commercial Bank answers one question after the other.
 
 > 1 C: "Case: Banas Commercial Bank, Nathdwara · Gurpreet"
 
@@ -280,7 +280,7 @@ N064 · Two lakh rupees.
 
 > 1 C: "Rs 2,00,000"
 
-N065 · Four. Can one fill a gift card again?
+N065 · Four. Can a gift card be loaded again?
 
 > 1 C: "4. Gift PPI reloadable?" · H: 4 s
 
