@@ -14,63 +14,63 @@ N001 · In front of the railway station of Davanagere a young man called Vikram 
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
-N002 · Who brings in the customers, our own people, or somebody on commission? That was your question.
+N002 · At the end of our last class you were asked, who brings in the customers, our own people, or somebody on commission?
 
 > 1 C: "Homework: own staff, or an agent on commission?"
 
-N003 · Both. And a third kind, too. Let us take them one by one.
+N003 · The answer is both. And there is a third way too. Let us take them one by one.
 
 > 1 C: "Both, and a third way"
 
 ## Three ways to the customer
 
-N004 · The first, one does it oneself. With one's own people.
+N004 · The first way is to sell in-house, with the bank's own staff.
 
 > 1 C: "1. IN-HOUSE (direct): branch staff, marketing managers, relationship managers"
 
-N005 · The second, one hires others. Vikram, for instance.
+N005 · The second way is to outsource, to pay somebody from outside. Vikram is one of them.
 
 > 1 C: "2. OUTSOURCED: selling agents, correspondents, recovery agents"
 
-N006 · And the third, one joins with someone at whose place the customers already are. The car dealer, the builder, the college.
+N006 · And the third way is a partnership, with somebody who already meets the customers. The car dealer, the builder, the college.
 
 > 1 C: "3. PARTNERSHIP: dealers, builders, colleges, employers"
 
-N007 · And why not simply one of them? Your own people you can lead, but they cost their wage even on a bad day.
+N007 · Why not use only one of them? The bank can guide its own staff well. But it pays their salaries even on a day without a single sale.
 
 > 1 C: "Own staff: more CONTROL, closer customer · FIXED cost"
 
-N008 · Strangers cost only if they bring something. But you do not know what they promise.
+N008 · An agent costs money only when he brings business, and he reaches more people. But the bank does not hear what he promises them.
 
 > 1 C: "Agents: wider REACH, VARIABLE cost · risk of MIS-SELLING"
 
-N009 · A bank wants to offer difficult investments to rich families. By its own people, or by agents at the station?
+N009 · A bank wants to offer difficult investments to rich families. Should it use its own staff, or agents at the station?
 
 > 1 C: "Complex investments for rich families → own staff or agents?" · H: 6 s
 
-N010 · By its own people.
+N010 · Its own staff.
 
 > 1 C: "In-house specialists"
 
 ## Our own
 
-N011 · The first seller is Chethan himself. He pays out money, he checks papers, he listens to a complaint, and in between he says, have you thought of an insurance?
+N011 · Let us start in our own house. The first seller is Chethan himself. He pays out cash, he checks papers, he listens to a complaint, and in between he asks, have you thought of insurance?
 
 > 1 C: "BRANCH STAFF: service + leads + cross-selling + KYC + complaints"
 
-N012 · What does he need for it? He must know the customer, and offer the right thing, not the thing for which there is a prize.
+N012 · What does he need for it? He must know the customer, and he must offer what suits the customer, not what brings him a prize.
 
 > 1 C: "KNOW the customer · offer the RIGHT product"
 
-N013 · And he must be able to put himself in the other's shoes.
+N013 · And he must be able to feel what the other person feels. That is empathy.
 
 > 1 C: "EMPATHY: in the customer's shoes"
 
-N014 · Because he is so important, one calls him an internal customer. If he is content, the one before him is content.
+N014 · The staff themselves are called internal customers. If the bank treats them well, they treat the customer well.
 
 > 1 C: "Staff = INTERNAL CUSTOMERS"
 
-N015 · But he has only two hands. The queue is long, and he cannot go out to the villages.
+N015 · But Chethan has only two hands. The queue is long, and he cannot go out to the villages.
 
 > 1 C: "Limits: busy counter · little field work · target pressure · uneven training"
 
@@ -82,23 +82,23 @@ N017 · Empathy.
 
 > 1 C: "Empathy"
 
-N018 · So some banks have people who do nothing but win customers. Dedicated marketing managers.
+N018 · So some banks have employees who do nothing but win customers. They are called dedicated marketing managers.
 
 > 1 C: "DEDICATED MARKETING MANAGER: bank's own employee, full time for business"
 
-N019 · They know the product better, they come to your home, and they have clear aims.
+N019 · They know the products better, they visit you at home, and they have clear targets.
 
 > 1 C: "Deeper knowledge · doorstep · clear targets"
 
-N020 · They belong to the bank, so its rules hold for them. But they cost a fixed wage.
+N020 · They are employees, so the bank's rules apply to them. But their salary is a fixed cost.
 
 > 1 C: "Bank's rules apply · higher FIXED cost"
 
-N021 · And one must see to it that the one who sells does not also decide on the loan.
+N021 · And the person who sells a loan should never be the one who approves it.
 
 > 1 C: "Selling SEPARATE from sanctioning"
 
-N022 · Chethan or the marketing manager, who will probably be faster at the customer's home?
+N022 · A customer wants somebody to come home and explain a loan. Who is meant for that, the branch clerk or the dedicated marketing manager?
 
 > 1 C: "Doorstep: branch clerk or marketing manager?" · H: 5 s
 
@@ -108,7 +108,7 @@ N023 · The marketing manager.
 
 ## Vikram
 
-N024 · And now to the man with the umbrella. He is a direct selling agent, D-S-A.
+N024 · Now back to the man with the umbrella. He does not work for the bank, he works for a commission. He is a direct selling agent, a D-S-A.
 
 > 1 C: "DIRECT SELLING AGENT (DSA)"
 
@@ -116,79 +116,79 @@ N025 · He finds people, explains the card, fills in the form, and collects the 
 
 > 1 C: "Finds LEADS · markets · collects first documents"
 
-N026 · But one thing he may not do. Say yes to a loan. That the bank does.
+N026 · But one thing he may never do, and that is approve a loan. Only the bank does that.
 
 > 1 C: "Cannot APPROVE credit"
 
-N027 · What does he live on? On commission. The more he brings, the more he gets.
+N027 · He is paid by commission. The more business he brings, the more he earns.
 
 > 1 C: "Paid by COMMISSION on the business he brings (asked)"
 
-N028 · And exactly there lies the danger. He says, no fee for life, money in one hour. And neither is true.
+N028 · And that is where the danger lies. He says, no fee for life, money in one hour. And neither is true. This is called mis-selling.
 
 > 1 C: "Danger: FALSE promises, MIS-SELLING, debt traps"
 
-N029 · Who gets the blame? Not Vikram. The name on the umbrella does. So the greatest risk is that to the good name.
+N029 · Who gets the blame? Not Vikram. The name on the umbrella does. So the biggest risk with agents is reputational risk, the damage to the bank's good name.
 
 > 1 C: "Biggest risk: REPUTATIONAL RISK (asked)"
 
-N030 · A bank checks the loans itself, but its agents promise everything under the sun. Which risk is the greatest here, that to credit, to the market, or to its name?
+N030 · A bank checks every loan itself, but its agents promise everything under the sun. Which risk is the biggest here: credit risk, market risk, or reputational risk?
 
 > 1 C: "Agents promise too much → credit, market or reputation risk?" · H: 6 s
 
-N031 · To its name.
+N031 · Reputational risk.
 
 > 1 C: "Reputation"
 
 ## Who pays for it?
 
-N032 · A woman gave Vikram a cheque for the bank, and he drew the money for himself. To whom does she turn?
+N032 · A woman gave Vikram a cheque for the bank, and he took the money for himself. Who must make good her loss?
 
 > 1 C: "Agent misuses a customer's cheque → who pays her?"
 
-N033 · To the bank. It must make it good to her.
+N033 · The bank must.
 
 > 1 C: "The BANK"
 
-N034 · One can give away work, but not responsibility. You have heard this sentence often now, and it comes in every module.
+N034 · The bank can outsource the work, but never the responsibility. You will meet this sentence in every module.
 
 > 1 C: "Outsourced work, bank stays RESPONSIBLE"
 
-N035 · And some things one may not give away at all. Checking the books, watching over the rules, deciding whether a customer is genuine.
+N035 · And some work it may not outsource at all. Internal audit, compliance, and decisions like approving a customer's K-Y-C.
 
 > 1 C: "NEVER outsource: internal AUDIT · COMPLIANCE · decisions such as KYC approval"
 
-N036 · There is a code for people like him. If the bank has none of its own, that of the banks' association. And it stands on its website.
+N036 · For selling agents there is also a code of conduct. The bank writes its own, or it uses at least the one of the Indian Banks' Association, and puts it on its website.
 
 > 1 C: "CODE OF CONDUCT for DSAs: own, or at least the IBA's · on the WEBSITE"
 
-N037 · A case. An agent brought in a machine loan. It went bad, and the papers did not fit the machine. The sister of the borrower had stood surety. What can the bank do?
+N037 · Here is a case. An agent brought in a machine loan, and it went bad. The papers did not match the machine. The borrower's sister had signed as guarantor. What can the bank do?
 
 > 1 C: "Bad loan brought by a DSA, sister gave a guarantee → bank can?" · H: 7 s
 
-N038 · It can call on the sister's guarantee. And the bank approved it, not the agent.
+N038 · It can call on the sister's guarantee. And it cannot blame the agent, because the bank itself approved the loan.
 
 > 1 C: "Invoke the GUARANTEE"
 
 ## Two kinds of helpers in the village
 
-N039 · You know Lakshman with his machine under the tamarind tree. He handles money. He is a business correspondent.
+N039 · Agents work in the villages too. You know Lakshman with his machine under the tamarind tree. He takes deposits and pays out cash for the bank. He is a business correspondent.
 
 > 1 C: "BUSINESS CORRESPONDENT (BC): small DEPOSITS, small loans paid out and collected, remittances"
 
-N040 · There is another one who only helps, and never touches money. He finds borrowers, explains, helps with the form, and reminds. The business facilitator.
+N040 · There is a second kind, who only helps and never touches money. He finds borrowers, explains the loan, helps with the form, and reminds them to pay. He is the business facilitator.
 
 > 1 C: "BUSINESS FACILITATOR (BF): finds, explains, helps, follows up · NO CASH, no transactions"
 
-N041 · Who can be one? A farmers' club, a self-help group, the post office, an insurance agent.
+N041 · A farmers' club, a self-help group, a post office or an insurance agent can be a facilitator.
 
 > 1 C: "BF: NGOs, self-help groups, farmers' clubs, post offices, insurance agents, panchayats"
 
-N042 · C for cash. That is how you keep them apart.
+N042 · Keep them apart like this. C for correspondent, and C for cash.
 
 > 1 C: "BC = Cash · BF = no cash"
 
-N043 · And the correspondent may ask no fee of the customer.
+N043 · And the correspondent may not charge the customer any fee.
 
 > 1 C: "BC: NO fee from the customer"
 
@@ -200,33 +200,33 @@ N045 · A facilitator.
 
 > 1 C: "Business facilitator"
 
-N046 · From April twenty twenty-seven correspondents need an advanced certificate of I-I-B-F. This has been decided, but does not hold yet.
+N046 · From April twenty twenty-seven, correspondents will need an advanced certificate from I-I-B-F. The rule has been issued, but it is not in force yet.
 
 > 1 C: "From 1 APRIL 2027: Advanced BC certificate of IIBF within 9 months (issued, coming)"
 
 ## Where the customer already is
 
-N047 · And the third way. A man stands before a car, and has already sat in it. In this moment the bank stands beside him, with a small table.
+N047 · Now the third way, partnership. A man stands in a showroom, and he has just fallen in love with a car. At this moment the bank stands beside him, with a small table. This is called a tie-up.
 
 > 1 C: "TIE-UP: at the moment of purchase"
 
-N048 · With dealers of cars, with builders, with colleges, with employers.
+N048 · Banks have tie-ups with car dealers, builders, colleges, and employers.
 
 > 1 C: "Car makers, DEALERS · BUILDERS · COLLEGES · EMPLOYERS"
 
-N049 · What does it bring? Winning a customer costs less, and the loan is quick, since one has already checked the house, or the college.
+N049 · What is the advantage? It costs less to win each customer. And the loan is quicker, because the bank has already checked the building or the college.
 
 > 1 C: "Lower cost per customer · faster loans"
 
-N050 · One is called the preferred financier. That is allowed, and so is the table in the showroom.
+N050 · The bank may be called the preferred financier, and it may keep a counter in the showroom. Both are allowed.
 
 > 1 C: "Preferred financier, counter in the showroom: valid"
 
-N051 · But careful. The dealer would like a high price. So the bank values it itself.
+N051 · But careful. The dealer would like a high price, so the bank must value the car or the flat itself.
 
 > 1 C: "Risks: INFLATED value · hidden commission · too dependent on one partner"
 
-N052 · And it never gives a loan only because of the name of the college. It looks at every student.
+N052 · And it may never give a loan only because the college has a good name. It must appraise every student.
 
 > 1 C: "Approving every student without appraisal: WRONG"
 
@@ -234,17 +234,17 @@ N053 · A college says, we are in partnership, so please approve all our student
 
 > 1 C: ""Approve all our students" → ?" · H: 6 s
 
-N054 · It looks at each one.
+N054 · No. It appraises each student separately.
 
 > 1 C: "Independent appraisal"
 
 ## Tiruvuru, Yerrakalva Commercial Bank
 
-N055 · Now some practice. In Tiruvuru, Lasya of Yerrakalva Commercial Bank must say who sells what.
+N055 · Now some practice. In Tiruvuru, Lasya of Yerrakalva Commercial Bank has to decide who should sell what.
 
 > 1 C: "Case: Yerrakalva Commercial Bank, Tiruvuru · Lasya"
 
-N056 · Two hundred credit cards a week, in five towns, without fixed wages. Whom does she take?
+N056 · She wants to sell two hundred credit cards a week, in five towns, and she wants to pay no fixed salaries. Whom does she use?
 
 > 1 C: "Q1. 200 cards a week, 5 towns, no fixed cost → ?" · H: 6 s
 
@@ -252,7 +252,7 @@ N057 · Direct selling agents.
 
 > 1 C: "DSAs"
 
-N058 · Loans for tractors, right at the dealer's. What is that called?
+N058 · She wants to offer tractor loans right in the dealer's showroom. What is such an arrangement called?
 
 > 1 C: "Q2. Tractor loans at the dealer's → ?" · H: 6 s
 
@@ -260,19 +260,19 @@ N059 · A tie-up.
 
 > 1 C: "Tie-up / partnership"
 
-N060 · One of her agents says that he can also approve loans up to fifty thousand. Can he?
+N060 · One of her agents says that he can approve loans up to fifty thousand himself. Is that right?
 
 > 1 C: "Q3. Agent approves loans?" · H: 5 s
 
-N061 · No.
+N061 · No. Only the bank approves loans.
 
 > 1 C: "No"
 
-N062 · And Mr Andrade, the manager, says, if the agent cheats, the customer must sue the agent. What does she answer?
+N062 · And Mr Andrade, the manager, says, if an agent cheats a customer, the customer must sue the agent. Is he right?
 
 > 1 C: "Q4. Agent cheats a customer → who pays?" · H: 6 s
 
-N063 · The bank pays.
+N063 · No. The bank is responsible for its agent.
 
 > 1 C: "The bank"
 
@@ -286,23 +286,23 @@ N065 · By commission.
 
 > 1 C: "Commission on business"
 
-N066 · Two. What is the greatest risk with such agents?
+N066 · Two. What is the biggest risk with such agents?
 
 > 1 C: "2. Biggest risk with DSAs?" · H: 5 s
 
-N067 · That to the good name.
+N067 · Reputational risk.
 
 > 1 C: "Reputational risk"
 
-N068 · Three. Which one of the two may handle cash, the correspondent or the facilitator?
+N068 · Three. Who may handle cash, the business correspondent or the business facilitator?
 
 > 1 C: "3. Cash: BC or BF?" · H: 5 s
 
-N069 · The correspondent.
+N069 · The business correspondent.
 
 > 1 C: "BC"
 
-N070 · Four. What is it called to put oneself in the shoes of the customer?
+N070 · Four. To feel what the customer feels. What is this quality called?
 
 > 1 C: "4. In the customer's shoes?" · H: 5 s
 
@@ -310,25 +310,25 @@ N071 · Empathy.
 
 > 1 C: "Empathy"
 
-N072 · Five. A cash machine and a selling agent. Which of them is human intervention?
+N072 · Five. An ATM, or a direct selling agent. Which one is a channel with human intervention?
 
 > 1 C: "5. Human intervention: ATM or DSA?" · H: 5 s
 
-N073 · The agent.
+N073 · The direct selling agent.
 
 > 1 C: "DSA"
 
 ## From memory
 
-N074 · Vikram folds up his table, so let us check three things from memory. One. Which three ways are there?
+N074 · Vikram folds up his table, so let us check three things from memory. One. What are the three ways to reach the customer?
 
 > 1 C: "Memory 1: three delivery models?" · H: 8 s
 
-N075 · One's own people, hired ones, and partners. Two. What may a bank never give away? Name one.
+N075 · Own staff, outsourced agents, and partnerships. Two. Which work may a bank never outsource? Can you name one?
 
 > 1 C: "Memory 2: never outsourced?" · H: 7 s
 
-N076 · The internal audit, for example, or compliance. And the last one. Where must one find the code for selling agents?
+N076 · Internal audit, for example, or compliance. And the last one. Where must the code of conduct for selling agents be published?
 
 > 1 C: "Memory 3: code for DSAs is found?" · H: 5 s
 
@@ -336,11 +336,11 @@ N077 · On the bank's website.
 
 > 1 C: "Website"
 
-N078 · He is quite in order, by the way. Head office had engaged him, and had only forgotten to tell us.
+N078 · Vikram was genuine, by the way. Head office had appointed him, and had only forgotten to tell us.
 
 > 1 M: centre "C04: who sells" · "Own staff: control, fixed cost, empathy" · "Marketing manager: own, full time" · "DSA: leads, commission, no approval, reputation risk" · "BC: cash · BF: no cash" · "Tie-ups: dealer, builder, college" · "Bank answers for all"
 
-N079 · And once the customer is there, how do we keep him for twenty years?
+N079 · So now we know who brings the customer in. But how do we keep that customer for twenty years?
 
 > 1 C: "Homework: how does one keep a customer for twenty years?"
 

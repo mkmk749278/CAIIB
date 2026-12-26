@@ -14,11 +14,11 @@ N001 · In the biscuit tin there are no biscuits. Vanajakshi has sold her cashew
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · You were asked, if somebody has more money than she needs, what comes first?
+N002 · At the end of our last class you were asked, if somebody has more money than she needs, what comes first?
 
 > 1 C: "Homework: more money than one needs: what comes first?"
 
-N003 · Chethan already has a leaflet for a fund in his hand. Poornima takes it away from him. First come questions.
+N003 · Chethan already has a leaflet for a fund in his hand. Poornima takes it away from him. Questions come first, not products.
 
 > 1 C: "First: QUESTIONS, not products"
 
@@ -28,113 +28,113 @@ N004 · What do you want to do with your life now, asks Poornima. Vanajakshi thi
 
 > 1 C: "Her GOALS: a journey · independence · a well for the school"
 
-N005 · Nobody has spoken of percentages yet. This is wealth management. It begins with life, and not with a product.
+N005 · Nobody has spoken of percentages yet. This is how wealth management works. It begins with the goals of a person, and not with a product.
 
 > 1 C: "WEALTH MANAGEMENT: starts with GOALS, cash flow, risk, time"
 
-N006 · It puts everything into one plan. Investing, tax, insurance, old age, and what comes after her.
+N006 · Then it brings everything into one plan. Investment, tax, insurance, retirement, and what her daughter will inherit one day.
 
 > 1 C: "Investment + TAX + INSURANCE + RETIREMENT + ESTATE in ONE plan"
 
-N007 · It rests on four pillars. Money must be made.
+N007 · It rests on four pillars. The first is to create wealth.
 
 > 1 C: "1. CREATE"
 
-N008 · It must be protected.
+N008 · The second is to protect it.
 
 > 1 C: "2. PROTECT"
 
-N009 · It must grow.
+N009 · The third is to make it grow.
 
 > 1 C: "3. ACCUMULATE, grow"
 
-N010 · And one day it must pass on to others.
+N010 · And the fourth is to transfer it to the next generation.
 
 > 1 C: "4. TRANSFER to the next generation"
 
-N011 · A clerk says, today we have a fund with twelve per cent, would you like it? Is this wealth management, or selling?
+N011 · A clerk says, today we have a fund with twelve per cent, would you like it? Is this wealth management, or just selling a product?
 
 > 1 C: ""A fund with 12 %, would you like it?" → which?" · H: 6 s
 
-N012 · Selling.
+N012 · Just selling a product.
 
 > 1 C: "Product selling"
 
 ## What it is not
 
-N013 · It is easily mixed up with something smaller. If somebody looks only after the shares and bonds, this is portfolio management.
+N013 · People often mix it up with something smaller. If somebody manages only the investments of a client, that is portfolio management.
 
 > 1 C: "PORTFOLIO MANAGEMENT: only the investments"
 
-N014 · Wealth management is the whole house. That is only one room of it.
+N014 · Wealth management is the whole house, and portfolio management is one room in it.
 
 > 1 C: "WEALTH MANAGEMENT: the whole, incl. tax, insurance, will"
 
-N015 · And there is a word for how much money such a firm looks after. Assets under management.
+N015 · And how much money does such a firm manage for all its clients together? That number is called assets under management, A-U-M.
 
 > 1 C: "ASSETS UNDER MANAGEMENT (AUM): market value of all that is managed for clients · often the base of the fee"
 
-N016 · Four things belong to it, and one does not. A plan for old age, tax, a trust, a will, and quick buying and selling of shares. Which one?
+N016 · A retirement plan, tax advice, a trust, a will, and stock trading. Which one is not a service of wealth management?
 
 > 1 C: "Retirement · tax · trust · will · stock trading → not a wealth service?" · H: 8 s
 
-N017 · The quick buying and selling.
+N017 · Stock trading.
 
 > 1 C: "Stock trading (execution only)"
 
-N018 · Neither do the counter and the savings book for everybody. That is retail banking.
+N018 · Ordinary banking at the counter for everybody is not wealth management either. That is retail banking.
 
 > 1 C: "Not wealth management: mass RETAIL banking"
 
 ## Six steps
 
-N019 · Now Poornima takes a sheet of paper. There are six steps, and one does not jump over any.
+N019 · How does it work in practice? Poornima takes a sheet of paper and writes down six steps, always in the same order.
 
 > 1 C: "Six steps, in order"
 
-N020 · First one gets to know each other.
+N020 · The first step is to build a relationship. They get to know each other.
 
 > 1 C: "1. RELATIONSHIP"
 
-N021 · Then one collects. What is there, what is owed, what comes in?
+N021 · The second is to collect data. What does she own, what does she owe, what does she earn?
 
 > 1 C: "2. DATA: present situation"
 
-N022 · Then one looks where one wants to go.
+N022 · The third is to set the goals.
 
 > 1 C: "3. GOALS and analysis"
 
-N023 · Then one makes a plan.
+N023 · The fourth is to make the plan.
 
 > 1 C: "4. PLAN, made to measure"
 
-N024 · Then one carries it out.
+N024 · The fifth is to carry it out.
 
 > 1 C: "5. IMPLEMENT"
 
-N025 · And then one looks at it again and again.
+N025 · And the sixth is to review it, again and again.
 
 > 1 C: "6. MONITOR, review"
 
-N026 · What comes just before the plan?
+N026 · Which step comes just before the plan?
 
 > 1 C: "Before the plan?" · H: 6 s
 
-N027 · The goals.
+N027 · Setting the goals.
 
 > 1 C: "Goals and analysis"
 
 ## What is there?
 
-N028 · Let us collect, then. She has the one crore and ten lakh. A house worth sixty lakh. And she still owes twenty lakh for the machines.
+N028 · Let us do the second step now, and collect the data. She has one crore and ten lakh in the bank draft, and a house worth sixty lakh. And she still owes twenty lakh for old machines.
 
 > 1 C: "Has: 110 + 60 · owes: 20 (lakh)"
 
-N029 · What one has, minus what one owes. That is the net worth.
+N029 · What she owns, minus what she owes, is her net worth.
 
 > 1 C: "NET WORTH = ASSETS − LIABILITIES"
 
-N030 · What is hers?
+N030 · How much is her net worth?
 
 > 1 C: "Net worth?" · H: 9 s
 
@@ -142,101 +142,101 @@ N031 · One crore and fifty lakh.
 
 > 1 C: "170 − 20 = Rs 150 lakh"
 
-N032 · Then one looks at what is left over at the end of the month. And whether she is insured.
+N032 · Poornima also asks what is left over at the end of each month, and whether she has enough insurance.
 
 > 1 C: "Monthly SURPLUS · INSURANCE cover"
 
-N033 · And one thing comes before all investing. Money for bad days. For three to six months, somewhere where she can get at it at once.
+N033 · And one thing comes before any investment, an emergency fund. It holds the expenses of three to six months, and she must be able to get at it at once.
 
 > 1 C: "EMERGENCY money: 3 to 6 MONTHS of expenses, in liquid, safe form"
 
-N034 · She needs forty thousand a month. How much must lie ready at least, and how much at most?
+N034 · She spends forty thousand rupees a month. How much should be in her emergency fund, at least and at most?
 
 > 1 C: "Rs 40,000 a month → emergency money, least · most?" · H: 9 s
 
-N035 · One lakh twenty thousand, to two lakh forty thousand.
+N035 · At least one lakh twenty thousand, and at most two lakh forty thousand.
 
 > 1 C: "3 × 40,000 · 6 × 40,000"
 
 ## How much can she bear?
 
-N036 · Now comes a question which many ask wrongly. Do you like risk?
+N036 · Before the plan, Poornima must know one more thing. How much risk can Vanajakshi take? These are really two questions.
 
 > 1 C: "Risk"
 
-N037 · There are two questions in it. Can she bear it, if a quarter is gone? This is a matter of reckoning.
+N037 · First, if she loses a quarter of the money, can she still pay for her life? That is her risk capacity. You can calculate it.
 
 > 1 C: "RISK CAPACITY: can she AFFORD the loss? (numbers)"
 
-N038 · And can she sleep, if a quarter is gone? This is a matter of the heart.
+N038 · Second, if she loses a quarter, can she still sleep? That is her risk tolerance. It is a feeling.
 
 > 1 C: "RISK TOLERANCE: can she BEAR it? (feeling)"
 
-N039 · One needs both.
+N039 · A good plan looks at both.
 
 > 1 C: "Risk profile = both"
 
-N040 · A young engineer has no debts and a good wage, but becomes ill with fear when a share falls. What is high, and what is low with him?
+N040 · A young engineer has no debts and a good salary, but he is terrified when a share falls. Which one is high, and which one is low: his risk capacity, and his risk tolerance?
 
 > 1 C: "No debts, good wage, but fears every fall → capacity? tolerance?" · H: 8 s
 
-N041 · The capacity is high, the tolerance is low.
+N041 · His risk capacity is high, and his risk tolerance is low.
 
 > 1 C: "Capacity high · tolerance low"
 
 ## When will she need it?
 
-N042 · The journey is next year. The well in four. And the money for old age, in ten.
+N042 · Now to the goals. The journey is next year. The well is in four years. And the money for old age must be there in ten.
 
 > 1 C: "Himalayas: 1 year · well: 4 years · old age: 10 years"
 
-N043 · So one does not put it all in one place. What one needs soon, lies quietly. In deposits, in liquid funds.
+N043 · So the money does not go into one place. What she needs within three years goes into deposits and liquid funds, where it is safe.
 
 > 1 C: "Under 3 YEARS: debt, LIQUID"
 
-N044 · What one needs in the middle, is mixed.
+N044 · What she needs in three to five years goes into a mix of shares and bonds, a hybrid fund.
 
 > 1 C: "3 to 5 YEARS: HYBRID (mix)"
 
-N045 · And what has time, may go up and down, and grow.
+N045 · And what has more than five years can go into shares, and grow.
 
 > 1 C: "Over 5 YEARS: GROWTH, shares"
 
-N046 · Because in ten years a bad year heals. In one year it does not.
+N046 · Because in ten years a bad year can be made good. In one year it cannot.
 
 > 1 C: "Long time heals a bad year"
 
-N047 · Someone needs the money for his daughter's wedding in eighteen months. Shares, or deposit?
+N047 · A father needs money for his daughter's wedding in eighteen months. Should it be in shares, or in a deposit?
 
 > 1 C: "Wedding in 18 months → shares or deposit?" · H: 5 s
 
-N048 · Deposit.
+N048 · In a deposit.
 
 > 1 C: "Debt / liquid"
 
 ## Is it enough?
 
-N049 · And will it be enough? One reckons what the well will cost in four years, and what will be there by then. The hole in between is called a gap.
+N049 · And will the money be enough? Poornima calculates what the well will cost in four years, and how much money will be there by then. The difference is the gap. This is called gap analysis.
 
 > 1 C: "GAP ANALYSIS: future cost − future money"
 
-N050 · One must not forget that everything becomes more expensive.
+N050 · She must also add inflation, because everything becomes more expensive.
 
 > 1 C: "INFLATION raises the cost of each goal"
 
-N051 · And every year one sits down together again. For life changes. A grandchild, an illness, a new tax law.
+N051 · And every year they will sit down together again, because life changes. A grandchild, an illness, a new tax law.
 
 > 1 C: "REVIEW: income, family, tax law, inflation change"
 
-N052 · Why does one do all this? Otherwise one buys when all are buying, and sells when all are afraid.
+N052 · What does the client gain from all this? Discipline. Without a plan, people buy when everybody is buying, and sell when everybody is afraid.
 
 > 1 C: "Benefit: DISCIPLINE, less emotion · diversification · lower tax"
 
-N053 · And people live longer today, and hospitals cost more.
+N053 · And a plan is more important today than before, because people live longer, and hospitals cost more.
 
 > 1 C: "Why now: longer LIFE · costly health, education · fewer pensions"
 
-N054 · The well will cost nine lakh in four years. By then there will be seven. What is the gap?
+N054 · In four years the well will cost nine lakh. By then there will be seven lakh for it. How big is the gap?
 
 > 1 C: "Well: 9 lakh · money by then: 7 lakh → gap?" · H: 7 s
 
@@ -246,19 +246,19 @@ N055 · Two lakh.
 
 ## Chodavaram, Sarada Commercial Bank
 
-N056 · Now some practice. In Chodavaram, Manaswini of Sarada Commercial Bank receives a dentist, with forty-five lakh in savings.
+N056 · Now some practice. In Chodavaram, a dentist with forty-five lakh in savings sits in front of Manaswini of Sarada Commercial Bank.
 
 > 1 C: "Case: Sarada Commercial Bank, Chodavaram · Manaswini"
 
-N057 · Mr Fonseca, the manager, says, offer him our new fund at once. What does she do first?
+N057 · Mr Fonseca, the manager, says, offer him our new fund at once. What should she do first?
 
 > 1 C: "Q1. Offer the fund at once? First …" · H: 6 s
 
-N058 · She asks about him.
+N058 · Ask about his situation and his goals.
 
 > 1 C: "Know the client: situation, goals"
 
-N059 · The dentist has a house worth seventy lakh, too, and a loan of twenty-five. What is his net worth?
+N059 · The dentist also has a house worth seventy lakh, and a loan of twenty-five lakh. What is his net worth?
 
 > 1 C: "Q2. 45 + 70 − 25 = ?" · H: 9 s
 
@@ -266,41 +266,41 @@ N060 · Ninety lakh.
 
 > 1 C: "Rs 90 lakh"
 
-N061 · He has not a rupee ready at hand, everything is tied up. What is missing?
+N061 · All his money is locked up in long deposits and in the house. What is missing?
 
 > 1 C: "Q3. Everything locked up → missing?" · H: 6 s
 
-N062 · Money for bad days.
+N062 · An emergency fund.
 
 > 1 C: "Emergency reserve"
 
-N063 · And he says, once we have made a plan, we never need to talk again. What does she answer?
+N063 · And he says, once the plan is ready, we never need to meet again. Is he right?
 
 > 1 C: "Q4. "One plan for life" → ?" · H: 6 s
 
-N064 · Every year.
+N064 · No. The plan must be reviewed every year.
 
 > 1 C: "Review regularly"
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. What is the main aim of wealth management?
+N065 · Five from the paper. One. What are the aims of wealth management?
 
 > 1 C: "1. Main aim?" · H: 9 s
 
-N066 · To make wealth, keep it, let it grow, and pass it on, for the goals of the client.
+N066 · To create wealth, to protect it, to make it grow, and to transfer it.
 
 > 1 C: "Create · preserve · grow · transfer, for the client's goals"
 
-N067 · Two. What does A-U-M mean?
+N067 · Two. What does A-U-M stand for?
 
 > 1 C: "2. AUM?" · H: 6 s
 
-N068 · The value of all that is managed for clients.
+N068 · Assets under management.
 
 > 1 C: "Assets under management"
 
-N069 · Three. Which is wider, wealth or portfolio management?
+N069 · Three. Which one is wider, wealth management or portfolio management?
 
 > 1 C: "3. Wider: wealth or portfolio management?" · H: 5 s
 
@@ -308,48 +308,48 @@ N070 · Wealth management.
 
 > 1 C: "Wealth management"
 
-N071 · Four. What is the last of the steps?
+N071 · Four. What is the last of the six steps?
 
 > 1 C: "4. Last step?" · H: 5 s
 
-N072 · To watch and review.
+N072 · The review.
 
 > 1 C: "Monitor, review"
 
-N073 · Five. For how many months does one keep emergency money?
+N073 · Five. For how many months of expenses should the emergency fund last?
 
 > 1 C: "5. Emergency money: months?" · H: 5 s
 
-N074 · Three to six.
+N074 · For three to six months.
 
 > 1 C: "3 to 6 months"
 
 ## From memory
 
-N075 · Her hand has left the lid, so let us check three things from memory. One. The four pillars?
+N075 · Her hand has left the lid, so let us check three things from memory. One. What are the four pillars?
 
 > 1 C: "Memory 1: four pillars?" · H: 9 s
 
-N076 · Create, protect, grow, pass on. Two. What is the difference between capacity and tolerance?
+N076 · Create, protect, grow, transfer. Two. What is the difference between risk capacity and risk tolerance?
 
 > 1 C: "Memory 2: capacity · tolerance?" · H: 8 s
 
-N077 · What one can afford, and what one can bear. And the last one. Where does one put money needed in a year?
+N077 · Capacity is what she can afford to lose, tolerance is what she can bear to lose. And the last one. Where do you keep money that you need within a year?
 
 > 1 C: "Memory 3: needed in 1 year → where?" · H: 5 s
 
-N078 · Somewhere quiet and near at hand.
+N078 · In a deposit or a liquid fund.
 
 > 1 C: "Debt, liquid"
 
-N079 · At the end she still has not bought anything. But she has a sheet of paper, on which the Himalayas come first.
+N079 · At the end she has not bought anything yet. But she has a sheet of paper, and the Himalayas stand at the top of it.
 
 > 1 M: centre "D01: wealth management" · "Goals first · create, protect, grow, transfer" · "Six steps, ends with review" · "Net worth = has − owes" · "Emergency 3 to 6 months" · "Capacity (can) and tolerance (bear)" · "Under 3 debt · 3 to 5 mix · over 5 growth"
 
-N080 · The draft is still there. May the bank itself look after her shares and funds, or must somebody else do this?
+N080 · The bank draft is still in the tin. May the bank itself manage her shares and funds, or must somebody else do that?
 
 > 1 C: "Homework: may the bank itself manage her funds and shares?"
 
-N081 · And now, says Vanajakshi, I should like a biscuit. There are none.
+N081 · And now, says Vanajakshi, I would like a biscuit. There are none.
 
 > 1 C: "Next: who may do it, and how"
