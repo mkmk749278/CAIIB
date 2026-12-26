@@ -13,8 +13,8 @@ For Gemini $L. The owner asked for this: requests and answers in GitHub, no Driv
 1. Make the branch \`gemini/listen-$L\` from \`main\` (use it if it is there already). Commit only to this branch and only inside
    \`$D/answers/\`. Never commit to \`main\`, never merge, never change another file.
 2. Do the jobs one at a time, in this order. Every job is the file \`<name>.md\` in \`$D/\`. Read only that file, line by line: not the answers of another
-   Gemini, not the scripts. Skip a job whose answer is already on your branch. Commit after every job, not at the end. After the last one read this page on \`main\`
-   once more: stop when it lists nothing new.
+   Gemini, not the scripts. Skip a job whose answer is already on your branch. Commit after every job, not at the end. After every ten jobs, and after the last one, read this page on
+   \`main\` again: new jobs are added all the time, often at the front. Go on by yourself, without asking, until every job on the page has an answer.
 
    ${J#, }
 
