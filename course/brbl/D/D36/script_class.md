@@ -66,7 +66,7 @@ N015 · It reaches him there, too.
 N016 · Mr. Bhat doesn't take money. He'd like his son to get a job at Tengina. Is that nothing?
 > 3 C: "no MONEY, but a JOB for his son → bribe?" · H: 4 s
 
-N017 · It's the same. Everything that he isn't allowed to have. That's been called undue advantage since twenty eighteen.
+N017 · It's the same. Any gratification beyond lawful pay—that's been called undue advantage since twenty eighteen.
 > 3 C: "✓ UNDUE ADVANTAGE: anything beyond LEGAL pay, not only MONEY"
 
 N018 · And now the most important thing. He's only asked for it. Raghu hasn't given anything. He hasn't stamped anything either. Is it already done, or only when he takes the money?
@@ -75,7 +75,7 @@ N018 · And now the most important thing. He's only asked for it. Raghu hasn't g
 N019 · It's already done. To try is enough. What counts is what he wanted, and what proves it.
 > 3 C: "✓ ATTEMPT is enough ( section 7 )"
 
-N020 · Four statements. An attempt isn't punished. An attempt's punished. It depends on what he wanted, and what proves it. And he goes free because he was caught in time. Which are right?
+N020 · Four statements. One: an attempt isn't punished. Two: an attempt is punished. Three: it depends on what he wanted and what proves it. Four: he goes free because he was caught in time. Which are right?
 > 3 C: "1. attempt not punished · 2. attempt punished · 3. depends on intent, proof · 4. caught in time = free → right = ?" · H: 14 s
 
 N021 · Two and three.
@@ -99,7 +99,7 @@ N027 · And the man at the tea stall who says, I know Mr. Bhat, give me ten thou
 N028 · Punished like him. Three to seven, too. Such a man's called a middleman.
 > 3 C: "3 to 7"
 
-N029 · And whoever helps with it?
+N029 · And someone who helps or abets the bribe?
 > 3 C: "HELPS or pushes somebody to it ( 12 ) → ?" · H: 4 s
 
 N030 · Also three to seven.
@@ -123,7 +123,7 @@ N034 · Now Raghu's hand. If he gives, is he punished, or is he only a victim?
 N035 · He's punished. Up to seven years, or a fine, or both.
 > 4 C: "✓ SECTION 8: up to 7 YEARS, or fine, or both"
 
-N036 · And at least?
+N036 · For the one who takes there's a minimum, three years. Is there one for the giver as well?
 > 4 C: "at least ?" · H: 4 s
 
 N037 · No minimum there.
@@ -157,7 +157,7 @@ N046 · And the director who knew it and nodded? Three to seven years.
 > 4 C: "3 to 7 YEARS + fine"
 
 N048 · Now both sides. The one who takes. The one who gives. The company. The director who nodded. What does each one risk?
-> 4 C: "TAKES = ? · GIVES = ? · COMPANY = ? · DIRECTOR who agreed = ?" · H: 8 s
+> 4 C: "TAKES = ? · GIVES = ? · COMPANY = ? · DIRECTOR who agreed = ?" · H: 14 s
 
 N049 · Three to seven. Up to seven. A fine. Three to seven.
 > 4 C: "3 to 7 · up to 7 · FINE · 3 to 7"
@@ -189,13 +189,13 @@ N057 · Before twenty eighteen there were more kinds. One was, to get an advanta
 N058 · It's gone.
 > 5 C: "✗ deleted"
 
-N059 · And who only tried to put something aside? Two to five years.
+N059 · And someone who only attempted to misappropriate property or money? Two to five years.
 > 5 C: "2 to 5 YEARS + fine"
 
 N061 · And whoever does it again, after he's been punished once? Five to ten.
 > 5 C: "5 to 10 YEARS + fine"
 
-N063 · Now all the ladders. Attempt to misappropriate. The envelope. Misconduct. The one who does it again. From how many years to how many?
+N063 · Now all four punishment ladders, from lowest to highest. Attempt to misappropriate. The envelope. Misconduct. The one who does it again. From how many years to how many?
 > 5 C: "ATTEMPT to misappropriate = ? · ENVELOPE = ? · MISCONDUCT = ? · AGAIN = ?" · H: 14 s
 
 N064 · Two to five. Three to seven. Four to ten. Five to ten.
@@ -204,7 +204,7 @@ N064 · Two to five. Three to seven. Four to ten. Five to ten.
 N065 · How high is the fine? What does the judge look at?
 > 5 C: "FINE depends on ?" · H: 4 s
 
-N066 · On how much he got, or what he can't explain.
+N066 · At how much he got, or the value of assets he can't explain.
 > 5 C: "the VALUE obtained, or unexplained property ( section 16 )"
 
 

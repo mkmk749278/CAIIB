@@ -18,7 +18,7 @@ N001 · On Tuesday Inspector Bano comes, with a notebook made of paper. That can
 N002 · She's got a name already. The man sits in a room in the next town, twenty-two years old, and he's locked eleven shops.
 > 1 S: a police inspector with a paper notebook in front of a computer
 
-N003 · How many years does he get? Today it's about penalties and prison terms. Only a few of them are really different, and one is for life. And at the end you'll see why your cheques, Priyanka, don't travel any more, though they still arrive.
+N003 · How many years does he get? Today it's about penalties and prison terms under the Information Technology Act. Only a few of them are really different, and one is for life. And at the end you'll see why your cheques, Priyanka, don't travel any more, though they still arrive.
 > 1 C: "how many YEARS? · who may INVESTIGATE? · PROTECTED systems · the CHEQUE as a picture"
 
 
@@ -57,10 +57,10 @@ N014 · Spreading indecent things is punished too, three years the first time, a
 
 ## One that's gone, and one for life
 
-N015 · Before them there was once a section sixty-six A, for offensive messages. Is it still there, or is it gone?
+N015 · And section sixty-six A, for offensive messages. May the police still use it today?
 > 3 C: "66A, offensive messages → still in force?" · H: 4 s
 
-N016 · It's gone. The Supreme Court struck it down in twenty fifteen, and in twenty twenty-three it was taken out.
+N016 · No, it's gone. The Supreme Court struck it down in twenty fifteen, and in twenty twenty-three it was taken out.
 > 3 C: "✗ struck down 2015, SHREYA SINGHAL · omitted 30 NOVEMBER 2023"
 
 N017 · And the letter F. Somebody attacks the power stations of the country by computer, to spread terror. How long for that?
@@ -87,13 +87,13 @@ N023 · There's a team for the whole country that looks after attacks. It's call
 N024 · This team as well. Every attack is reported to CERT-In.
 > 4 C: "CERT-In ( section 70B )"
 
-N025 · And whoever doesn't answer it? Up to a year of prison, or a fine of up to one crore.
+N025 · And whoever refuses to give CERT-In the information it asks for? Up to a year of prison, or a fine of up to one crore.
 > 4 C: "ignores CERT-In → up to 1 YEAR or ₹1 CRORE"
 
 N026 · The Government may have messages read, or a website blocked, for the safety of the country. Whoever doesn't help there? Seven years.
 > 4 C: "7 YEARS + fine"
 
-N028 · Now put them in order. Password theft. Protected system. Terror. Refusing to help read a message or block a site. How many years each?
+N028 · Now match each one to its prison term. Password theft. Protected system. Terror. Refusing to help read a message or block a site. How many years each?
 > 4 C: "PASSWORD theft = ? · PROTECTED system = ? · TERROR = ? · refuses to DECRYPT = ?" · H: 14 s
 
 N029 · Three, ten, life, seven.
@@ -120,7 +120,7 @@ N034 · May Mrs. Bano investigate this at all? Must one be a deputy superintende
 N035 · Inspector's enough. In old books it says deputy superintendent.
 > 6 C: "INSPECTOR · ✗ old: DEPUTY SUPERINTENDENT"
 
-N036 · In a cafe she may even search and arrest without a warrant.
+N036 · In a public place like a cyber cafe, she may even search and arrest without a warrant.
 > 6 C: "PUBLIC place: search and arrest WITHOUT warrant ( section 80 )"
 
 N037 · Remember one line, three years of prison. From three years on, the police may arrest without a warrant. And up to three years, there's a right to bail. Now an offence with exactly three years. May she arrest without a warrant? And does he get bail?
@@ -147,7 +147,7 @@ N043 · And if a company did it? Then whoever's in charge is liable, unless he d
 
 ## The cheque that became a picture
 
-N044 · Now to your counter. Nagaveni gives in a cheque from Bengaluru. Does the paper travel there?
+N044 · Now let us see how the IT Act works at your branch counter. Nagaveni hands in a cheque from Bengaluru. Does the paper travel there?
 > 7 C: "cheque on BENGALURU given in at TUMAKURU → paper travels?" · H: 4 s
 
 N045 · No. The cheque's stopped here, that's called truncation, and only a picture of it goes on its way.
@@ -156,7 +156,7 @@ N045 · No. The cheque's stopped here, that's called truncation, and only a pict
 N046 · Is the picture a cheque before the law, or only a copy of one?
 > 7 C: "IMAGE of a truncated cheque = CHEQUE?" · H: 4 s
 
-N047 · It's a cheque. And so is a cheque that was born on the screen.
+N047 · It's a cheque. And so is an electronic cheque created on a computer screen.
 > 7 C: "✓ NEGOTIABLE INSTRUMENTS ACT, section 6 · also a cheque in ELECTRONIC form"
 
 N048 · The bank in Bengaluru finds the picture strange. What may it ask for?

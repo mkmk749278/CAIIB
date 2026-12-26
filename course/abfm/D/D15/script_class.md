@@ -60,7 +60,7 @@ N014 · RegTech. The bank is using it.
 
 ## The adviser without a chair
 
-N015 · Upstairs in the bank there's a department for people with savings. There used to be a man in a tie there. Now you fill in a form on your phone, and a program does the rest. That's a robo-advisor. It came more than ten times.
+N015 · Upstairs in the bank there's a department for people with savings. There used to be a man in a tie there. Now you fill in a form on your phone, and a program does the rest. That's a robo-advisor—a topic that has come more than ten times in the exam.
 > 3 C: "ROBO-ADVISOR: automatic investment advice, WITHOUT human intervention"
 
 N016 · Swathi tries it out with her own two lakh. First it asks, how old are you, and do you sleep badly when prices fall? That's profiling. Then it divides the money, say sixty percent into shares and forty into bonds. That's asset allocation.
@@ -81,7 +81,7 @@ N020 · And now the wrong options, because they always come. Building a portfoli
 N021 · The meeting. Mining crypto coins and lending from person to person don't belong there either.
 > 3 C: "✗ personal meetings · ✗ crypto mining · ✗ P2P lending"
 
-N022 · In the treasury, machines trade by themselves, thousands of times a day, and they read the news too. What happens if all of them have learned the same thing?
+N022 · Now move from wealth advice to the treasury, where machines trade by themselves thousands of times a day, and read the news too. What happens if all of them have learned the same thing?
 > 3 C: "ALGORITHMIC TRADING · all programs think alike → danger?" · H: 6 s
 
 N023 · They all sell at once. Then prices fall within minutes. A flash crash.
@@ -144,7 +144,7 @@ N040 · The third is about data. A lending app wants your whole address book, ju
 N041 · Your income. India's law for that is the Digital Personal Data Protection Act of twenty twenty-three.
 > 5 C: "✓ INCOME · ✗ address book · DPDP ACT 2023"
 
-N042 · Chat programs sometimes invent things. That's hallucination. And there's something worse. A voice on the telephone sounds just like your boss, and says, transfer eight lakh, quickly. What's such a false voice called?
+N042 · Now two more AI risks every banker faces. First, chat programs sometimes invent things—that's hallucination. And there's something worse. A voice on the telephone sounds just like your boss, and says, transfer eight lakh, quickly. What's such a false voice called?
 > 5 C: "invents things = HALLUCINATION · a false voice or video of a real person = ?" · H: 5 s
 
 N043 · A deepfake. So you ring back, on the number that you know.
@@ -168,10 +168,10 @@ N047 · A person. No machine to this day.
 N048 · What's still to come? Three steps. Narrow A-I can do one kind of work. General A-I could do everything that you can. Super A-I would be cleverer than all of us. The chat program that writes poems and calculates, on which step is it?
 > 6 C: "1 NARROW · 2 GENERAL ( AGI ) · 3 SUPER ( ASI ) · chat program = ?" · H: 5 s
 
-N049 · On the first. In the exam, too. It looks as if it could do everything.
+N049 · On the first—even though it looks as if it could do everything, in the exam it still counts as Narrow A-I.
 > 6 C: "still NARROW AI"
 
-N050 · It'll come closer to you. If the program runs in the dryer itself, and not far away in a large computer, that's called edge A-I. What's good about it?
+N050 · AI is also moving physically closer to the device. If the program runs in the dryer itself, and not far away in a large computer, that's called edge A-I. What's good about it?
 > 6 C: "EDGE AI: runs ON the device → 2 gains?" · H: 6 s
 
 N051 · It is fast, and your data stays on the device.
@@ -180,7 +180,7 @@ N051 · It is fast, and your data stays on the device.
 N052 · And it'll act by itself. You say, order the spare part. It looks for it, compares, orders, and pays. That's agentic A-I. So before the paying, there should be a person.
 > 6 C: "AGENTIC AI: plans, uses tools, acts in many steps → HUMAN approval before it matters"
 
-N053 · Europe has made the first large law about it, in twenty twenty-four, with four steps of risk. Some things are forbidden. Some are high risk, and there you must prove a lot. Some you only have to label. The rest is free. On which step is a machine that decides on loans?
+N053 · To keep all these AI risks in check, Europe passed the first major AI law in twenty twenty-four, with four levels of risk. Some things are forbidden. Some are high risk, and there you must prove a lot. Some you only have to label. The rest is free. On which step is a machine that decides on loans?
 > 6 C: "EU AI ACT 2024: 1 BANNED · 2 HIGH RISK · 3 LIMITED: label it · 4 MINIMAL · credit scoring = ?" · H: 6 s
 
 N054 · High risk.
@@ -237,7 +237,7 @@ N068 · Doctor Pushpak Bhattacharyya.
 N069 · Two. The third sutra in the report of twenty twenty-five?
 > 8 C: "Q2. INNOVATION over ?" · H: 4 s
 
-N070 · Restraint. Innovation over restraint.
+N070 · Innovation over restraint.
 > 8 C: "INNOVATION OVER RESTRAINT"
 
 N071 · Three. R-B-I looks through the data of the banks by machine. RegTech or SupTech?

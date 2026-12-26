@@ -20,7 +20,7 @@ N002 · Neither the money nor the goat, says Lobo. So is it a promissory note, o
 N003 · No. A goat isn't money. Section four wants only money, and a certain sum.
 > 1 C: "✗ s. 4: a CERTAIN SUM of MONEY only"
 
-N004 · So today it's about three papers and what each one needs. Then dates and days. And then the three people at the counter whom the exam loves most in this Act. Holder, holder in due course, holder for value.
+N004 · So today it's about three papers and what each one needs. Then dates and days. And then the three kinds of holder that the exam loves most in the Negotiable Instruments Act. Holder, holder in due course, holder for value.
 > 1 C: "3 PAPERS · DATES and GRACE · 3 HOLDERS"
 
 
@@ -47,10 +47,10 @@ N010 · And the cheque is a special bill. The drawee is always a bank, and it is
 N011 · Even without paper. A cheque written on a computer with an electronic signature is one. And so is a truncated cheque, the picture of a paper cheque that stayed behind.
 > 2 C: "+ ELECTRONIC CHEQUE · + electronic image of a TRUNCATED CHEQUE"
 
-N012 · Who may take the paper out of the journey and send only the picture? The clearing house, or the bank that pays or the one that collects.
+N012 · Who is allowed to stop the physical cheque in clearing and send only its electronic image? The clearing house, or the bank that pays or the one that collects.
 > 2 C: "TRUNCATION: by the clearing house, or the paying or collecting bank"
 
-N013 · Try it with this one. I pay when my daughter marries. I pay when my old father dies. Which of the two is without an if?
+N013 · Before we move on, let us test that 'without an if' rule from notes and bills. I pay when my daughter marries, or I pay when my old father dies — which of the two is without an if?
 > 2 C: "'when my daughter marries' or 'when my father dies' → which is unconditional?" · H: 7 s
 
 N014 · The sad one. Death is certain, only the day isn't. A wedding may never come.
@@ -107,7 +107,7 @@ N027 · Then it is a bearer cheque.
 N028 · A note or a bill often says, in three months. When exactly does one have to pay then? The law gives three more days on top. Days of grace.
 > 5 C: "DAYS OF GRACE (s. 22): +3 DAYS"
 
-N029 · But only for papers with a time. A cheque has none. And anything on demand, at sight, or on presentment, neither.
+N029 · But only for instruments payable after a fixed time. A cheque has none. And anything on demand, at sight, or on presentment, neither.
 > 5 C: "✗ CHEQUE · ✗ on demand · ✗ AT SIGHT · ✗ on presentment"
 
 N030 · Watch out for a pair of words. At sight means at once. After sight means, some time after it was shown. That one gets the three days.
@@ -182,7 +182,7 @@ N051 · And if the ice factory, which has the clean title, gives the cheque to i
 N052 · Whoever takes a paper only after its due date gets no more than the one before him had. With one exception, an accommodation bill written only as a favour.
 > 6 C: "After MATURITY: only the transferor's rights · exception: ACCOMMODATION BILL, good faith and value"
 
-N053 · Now say the four things again.
+N053 · Now back to the holder in due course. Which four things does he need?
 > 6 C: "Holder in due course: 4 conditions?" · H: 12 s
 
 N054 · Consideration. Possession, or payee, or indorsee. Before maturity. Good faith.
@@ -194,7 +194,7 @@ N054 · Consideration. Possession, or payee, or indorsee. Before maturity. Good 
 N055 · And when has a bank made a payment in due course? Section ten. When the bank pays according to what is written on the face of the instrument, in good faith, without negligence, and to the person who holds it.
 > 7 C: "PAYMENT IN DUE COURSE (s. 10): APPARENT TENOR + GOOD FAITH + WITHOUT NEGLIGENCE + to the person in POSSESSION"
 
-N056 · If nobody pays, the holder must inform everyone from whom he wants payment. This is the notice of dishonour. Only for bills?
+N056 · Now, what happens if the instrument is not paid on time? The holder must inform everyone from whom he wants payment. This is the notice of dishonour. Only for bills?
 > 7 C: "NOTICE OF DISHONOUR (s. 93): only for bills?" · H: 5 s
 
 N057 · For all three. Note, bill, and cheque.
@@ -213,7 +213,7 @@ N060 · It comes out that the trader had got it by a trick.
 > 8 C: "The trader had obtained it by FRAUD"
 
 N061 · Question one. On which day is it due?
-> 8 C: "1. Due date?" · H: 8 s
+> 8 C: "1. Due date?" · H: 12 s
 
 N062 · On the thirteenth of September.
 > 8 B: "10 MAY + 4 months = 10 SEPT · + 3 = 13 SEPT"

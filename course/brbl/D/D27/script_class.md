@@ -1,6 +1,6 @@
-# D27 · "Just Like That?" · CLASS EDITION (r1, with cue sheet)
+# D27 · "Just Like That?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: D23.5, D23.7 — LLP: incorporation, name, registered office, conversion of a firm or company.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Kavya (she), Nilofer (she), Kite Graphics LLP; Raghu's father-in-law Mr. Gowda (he) and his two brothers, firm Gowda Transport; Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · So today there are two births. Kavya's, out of nothing. And Mr. Gowda's,
 
 ## Kavya's birth
 
-N004 · What did the two girls need? At least two people who want to earn money with something lawful. Both sign the incorporation document.
+N004 · What did Kavya and her partner need to start a fresh LLP? At least two people who want to earn money with something lawful. Both sign the incorporation document.
 > 2 C: "2 or more, LAWFUL business, for PROFIT → sign the INCORPORATION DOCUMENT ( section 11 )"
 
 N005 · Besides, two people have to swear that it's all been done properly. You know that from the company. An expert, and?
@@ -63,7 +63,7 @@ N016 · There's a Kite Graphic LLP in Pune already, and a trade mark Kite as wel
 N017 · Not allowed.
 > 3 C: "✗"
 
-N018 · And if it's got through all the same? The owner of the trade mark has three years. And the LLP then has three months to change it.
+N018 · And what if that name slips through and gets registered anyway? The owner of the trade mark has three years to complain, and once ordered, the LLP has three months to change its name.
 > 3 C: "trade mark owner: 3 YEARS to complain · LLP: 3 MONTHS to change"
 
 N019 · Two boys at the bus station write LLP on their board, and there isn't one. Is that only a joke, or does it cost them money?
@@ -81,7 +81,7 @@ N021 · It needs an office, where the letters go. They move. From when does the 
 N022 · Only when it's been filed with the Registrar.
 > 4 C: "only when FILED with the REGISTRAR"
 
-N023 · And on each bill of Kite there stand four things. The name, the address, the number. And the sentence that its liability's limited.
+N023 · And every bill of Kite must show four things. The name, the address, the number. And the sentence that its liability's limited.
 > 4 C: "every INVOICE: NAME · ADDRESS · registration NUMBER · "registered with LIMITED LIABILITY""
 
 N024 · Why's this important for a bank?
@@ -120,7 +120,7 @@ N033 · May Raghu come in later?
 N034 · Then he may.
 > 5 C: "✓"
 
-N035 · And a private company? The same thing with the shareholders. And there's one more condition, for you. The bank has a mortgage on the factory. Can it change over all the same, or must the charge go first?
+N035 · And a private company? The same thing with the shareholders. And there's one more condition, for you. The bank has a mortgage on the factory. Can the company convert all the same, or must the charge be cleared first?
 > 5 C: "PRIVATE company: ALL shareholders become partners + bank has a CHARGE on its assets → conversion?" · H: 5 s
 
 N036 · Not as long as there's a charge on it.
@@ -147,7 +147,7 @@ N041 · And the old firm?
 N042 · It counts as dissolved.
 > 6 C: "deemed DISSOLVED"
 
-N043 · What does the Registrar do if everything's in order? He enters it, and gives him a certificate that it's changed.
+N043 · If everything is in order, the Registrar registers the conversion and issues the certificate.
 > 6 C: "REGISTRAR: registers + CERTIFICATE of conversion"
 
 N044 · And if he refuses? Whom can they go to, a civil court or the Tribunal?
@@ -204,10 +204,10 @@ N060 · Two. It's done on the first of August. By when must the Registrar of Fir
 N061 · By the sixteenth.
 > 8 C: "15 DAYS → 16 AUGUST"
 
-N062 · Three. A flower grower has two lakh to get from last May. From whom?
+N062 · Three. A flower grower has two lakh to get from last May. Can he get it from the LLP, from the friends themselves, or from both?
 > 8 C: "Q3. = ?" · H: 5 s
 
-N063 · From the LLP, and from the friends themselves.
+N063 · From both.
 > 8 C: "LLP + the PARTNERS personally"
 
 N064 · Four. Do they need a deed for the cold store?
@@ -255,7 +255,7 @@ N076 · Five. The section on turning a firm into an LLP?
 N077 · Fifty-five.
 > 9 C: "55"
 
-N078 · Six. After it, what's the old firm?
+N078 · Six. After conversion, what happens to the old firm?
 > 9 C: "Q6. = ?" · H: 4 s
 
 N079 · Dissolved.

@@ -1,6 +1,6 @@
-# D14 · "The Hand That Couldn't Hold an Onion" · CLASS EDITION (r1, with cue sheet)
+# D14 · "The Hand That Couldn't Hold an Onion" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r3: 9 / 9 / 9.5 / 9.5 · Gemini 3 r4: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: D4.6, D4.7, D4.8 — control theory and cybernetics; intelligent agents; robotics.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -18,8 +18,8 @@ N001 · The arm lowers itself over the crate. Two fingers close around an onion,
 N002 · A child of three could do that, says Swathi. Exactly, says Mr. Ponnappa. And a child of three can't play chess. For a machine it's the other way round.
 > 1 S: a robot arm with a squashed onion between two fingers
 
-N003 · And your homework. A small network has five inputs, four cells in the middle and one at the end. Every line has a weight, and every cell has one bias. How many are there altogether?
-> 1 B: "5 × 4 + 4 = ? · 4 × 1 + 1 = ? · sum = ?" · H: 12 s
+N003 · And your homework. A small network has five inputs, four cells in the middle and one at the end. Every line has a weight, and every cell has one bias. How many weights and biases are there altogether?
+> 1 B: "5 × 4 + 4 = ? · 4 × 1 + 1 = ? · sum = ?" · H: 17 s
 
 N004 · Twenty-nine. Twenty-four and five.
 > 1 B: "24 + 5 = 29"
@@ -69,7 +69,7 @@ N017 · Positive, negative.
 N018 · How does such a controller work in detail? It asks three things. How far off are we now? That's proportional. How long have we been off? That's integral. And how fast is it changing? That's derivative. P-I-D, you find it in every factory.
 > 2 C: "PID CONTROLLER: PROPORTIONAL ( now ) · INTEGRAL ( so far ) · DERIVATIVE ( how fast )"
 
-N019 · In your bank there are such loops too. The credit limit goes down as soon as an account goes bad. And if the news arrives late? Then the controller turns the wrong way, and it starts to swing to and fro.
+N019 · In your bank there are such loops too. The credit limit goes down as soon as an account goes bad. And if the data arrives late? Then the control loop overcorrects, and the system starts swinging back and forth.
 > 2 C: "in BANKS: live credit limits, treasury, automatic orders · late or noisy signals → SWINGS"
 
 
@@ -84,7 +84,7 @@ N021 · And when do we call it rational? When it picks the action that should br
 N022 · Not necessarily. By what it knew, it was right. Rational doesn't mean that it knows everything.
 > 3 C: "RATIONAL = best EXPECTED result from what it knows · ✗ not all-knowing"
 
-N023 · Before you build one, you write down four things. What's it judged by? That's performance. Where does it work? The environment. What can it do? The actuators. And what does it see? The sensors. In English that's P-E-A-S. Peas.
+N023 · Before you build one, you write down four things. What's it judged by? That's performance. Where does it work? The environment. What can it do? The actuators. And what does it see? The sensors. Put those four first letters together and you get P-E-A-S. Peas.
 > 3 C: "PEAS: PERFORMANCE measure · ENVIRONMENT · ACTUATORS · SENSORS"
 
 N024 · Take the fraud program. It should catch many thieves and annoy few good customers. That's the P. It sees amount, place and time. It can block, or let through. Which one is block, or let through?
@@ -120,13 +120,13 @@ N033 · A car knows two ways to the station. Both arrive. It takes the one with 
 N034 · It weighs up. Utility-based. For goal-based both would've been equally good.
 > 3 C: "UTILITY-BASED"
 
-N035 · And how difficult the world is, that differs too. In chess you see everything, and nothing moves while you're thinking. In share trading?
+N035 · The environment an agent works in can also be simple or very hard. In chess you see everything, and nothing moves while you're thinking. In share trading?
 > 3 C: "CHESS: all visible, stands still, one move at a time · SHARE MARKET → ?" · H: 6 s
 
 N036 · You see only a part, chance plays along, and everything moves on while you're thinking. That's the hardest kind.
 > 3 C: "MARKETS, ROADS: PARTLY visible · chance · always moving · many players"
 
-N037 · When does one call an agent autonomous? When it acts by its own experience, and not only by what somebody put into it.
+N037 · And one last word on agents: when do we call an agent autonomous? When it acts by its own experience, and not only by what somebody put into it.
 > 3 C: "AUTONOMOUS: behaviour from its OWN experience"
 
 
@@ -138,10 +138,10 @@ N038 · Now the onion. The machine has to do two things. First see where the oni
 N039 · You know the first one from last time. Computer? And the second one is the whole field of the machines with arms.
 > 4 C: "1 = ? · 2 = ?" · H: 6 s
 
-N040 · Vision, and robotics. That came three times, always with these two gaps.
+N040 · Vision, and robotics. That exact fill-in-the-blanks question has come three times in the exam, always with these two gaps.
 > 4 C: "COMPUTER VISION · ROBOTICS"
 
-N041 · In the factory it says, automated production relies on vision to perceive the goods, and on robotics to move them. Same thing. And moving has two sides. Driving the whole machine over there. And gripping something. Now, driving or gripping, which of the two went wrong with the onion?
+N041 · In the exam question it says, automated production relies on vision to perceive the goods, and on robotics to move them. Same thing. And moving has two sides. Driving the whole machine over there. And gripping something. Now, driving or gripping, which of the two went wrong with the onion?
 > 4 C: "MOTION: move itself · MANIPULATION: grip, lift, change something → onion = ?" · H: 5 s
 
 N042 · The gripping. The tool at the end of the arm does that, a gripper, a suction cup or a welding torch. Such a tool is called an end effector.

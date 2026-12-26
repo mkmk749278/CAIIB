@@ -1,0 +1,150 @@
+<title>D27 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D27 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D27/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Thirty years and a lorry + Kavya's birth + A name with three letters + An address + Mr. Gowda's birth + What happens to the lorry + And the bank? + Flowers in Hassan + The quick round + New letters on the lorry (N001–N083)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N083", "text": "Mr. Gowda has a firm with his two brothers. For thirty years. One lorry, one house, nine workers, and a loan. He'd like to become an LLP. And what happens to the lorry? he asks. And to the bank? So today there are two births. Kavya's, out of nothing. And Mr. Gowda's, out of something that's there already. The second one's in the exam nearly every time, with one rule in it. All the partners come along, and nobody else. What did Kavya and her partner need to start a fresh LLP? At least two people who want to earn money with something lawful. Both sign the incorporation document. Besides, two people have to swear that it's all been done properly. You know that from the company. An expert, and? One of those who signed. And if one of them lies there? Up to two years of prison. It all goes to the Registrar of the State where the office is. How many days does he have? Fourteen. And this certificate, how strong is it as a proof? Conclusive. At the end of the name there has to be something. What? Limited Liability Partnership, or LLP. Can she reserve a name in advance? Yes. With a company it was for twenty days. Here it's three months. There's a Kite Graphic LLP in Pune already, and a trade mark Kite as well. May they have it? Not allowed. And what if that name slips through and gets registered anyway? The owner of the trade mark has three years to complain, and once ordered, the LLP has three months to change its name. Two boys at the bus station write LLP on their board, and there isn't one. Is that only a joke, or does it cost them money? That costs them from fifty thousand up to five lakh. It needs an office, where the letters go. They move. From when does the new address count, from the day of moving? Only when it's been filed with the Registrar. And every bill of Kite must show four things. The name, the address, the number. And the sentence that its liability's limited. Why's this important for a bank? You see at once whom you cannot hold personally liable. The partners. Now the second one. Who can turn into an LLP? A firm. A private company. And a public one? Only if it isn't listed. For the firm it's section fifty-five. And for each of the three there's its own page at the back of the Act, a schedule. They're the second, the third and the fourth schedule, and they go from small to large. Three may turn into an LLP, an unlisted public company, a firm, and a private company. Which one stands in the second, which in the third, and which in the fourth? Firm, private, unlisted public. Now the sentence that's asked. Mr. Gowda's got two brothers. One doesn't want to come along. And he'd like to have Raghu in it instead. Is that possible? No. All partners of the firm, and nobody else. May Raghu come in later? Then he may. And a private company? The same thing with the shareholders. And there's one more condition, for you. The bank has a mortgage on the factory. Can the company convert all the same, or must the charge be cleared first? Not as long as there's a charge on it. And a firm that wants to become an LLP? Is there the same condition, that no charge may be left on it? No. That condition isn't on the page for firms. The Registrar gives him his certificate. And at that moment the lorry transfers automatically, along with the house and the goodwill. Does he need a new deed of sale for the house? No. Everything goes over by itself. Things that can be touched, and things that can't. And the old firm? It counts as dissolved. If everything is in order, the Registrar registers the conversion and issues the certificate. And if he refuses? Whom can they go to, a civil court or the Tribunal? The Tribunal, the NCLT. Now they have to tell the Registrar of Firms, too, or the one for companies. Within how many days? Fifteen. Your bank had lent the firm nine lakh. Before, all three brothers were liable with their houses. Now it's an LLP, with limited liability. Is your security gone? No. For the old debts they stay liable themselves, together with the LLP. And if one of them pays, he gets it back from the LLP. And for a new loan from tomorrow? No longer. So what do you do, before you give the next one? Personal guarantees. And so that everyone notices, every official letter must state that it used to be a firm: for how long? Twelve months. A case, five marks. In Hassan, four friends sell flowers as a firm, and want to be an LLP. One. Three of them go along, the fourth doesn't. Is that possible? Not possible. Two. It's done on the first of August. By when must the Registrar of Firms know it? By the sixteenth. Three. A flower grower has two lakh to get from last May. Can he get it from the LLP, from the friends themselves, or from both? From both. Four. Do they need a deed for the cold store? No. Five. Their neighbour's a listed company. Can it do this as well? No. Six short ones. One. How many days until the certificate? Fourteen. Two. Which schedule's for a firm? The second. Three. How long's a name kept? Three months. Four. The certificate's what kind of evidence? Conclusive. Five. The section on turning a firm into an LLP? Fifty-five. Six. After conversion, what happens to the old firm? Dissolved. The painter paints three letters on the lorry behind the name. The third brother came along, after a long talk and much coffee. Tell me the key incorporation numbers, who can convert, the main partner rule, and what happens to the old debts. Two people, fourteen days, a name for three months. A firm, a private company, an unlisted public one. All of them and nobody else. And for the old debts they stay liable. Do you know a family firm? Would all the partners come along, without one missing? Kite's got a customer for the whole year now. And at the end of the month Nilofer takes forty thousand, and Kavya twenty. I put in more, says Nilofer. Did we ever write that down? asks Kavya."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
