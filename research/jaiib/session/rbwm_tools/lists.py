@@ -3,7 +3,7 @@ import re,os,sys,csv,difflib,subprocess
 from concurrent.futures import ProcessPoolExecutor as P
 D='research/jaiib/tasks/github_test/'; I='.cache/jaiib/listen_in/'
 def job(c,r):
-    for f in (f'.cache/jaiib/listen/JAIIB_RBWM_LISTEN_{c}_{r}.md',D+f'RBWM_{c}_{r}.md'):
+    for f in (D+f'RBWM_{c}_{r}.md',f'.cache/jaiib/listen/JAIIB_RBWM_LISTEN_{c}_{r}.md'):  # the job file is what was heard; the local copy may have been renewed later
         if os.path.exists(f):
             t=open(f).read()
             if 'narration, exactly as spoken' in t: t=t[t.index('narration, exactly as spoken'):]; return ' '.join(re.sub(r' \(pause.*?\)','',l) for l in t.split('\n\n')[1:]).split()
