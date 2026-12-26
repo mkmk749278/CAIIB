@@ -1,6 +1,6 @@
-# D34 · "Where's the Signature?" · CLASS EDITION (r1, with cue sheet)
+# D34 · "Where's the Signature?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8 / 8.5 / 9 / 8.5 · Gemini 2 r4: 9 / 8.5 / 9 / 9; their points mended
 - Syllabus: D27.1, D27.2, D27.4 — Information Technology Act, 2000: application, definitions, digital and electronic signatures, electronic records and governance.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Nagaveni (she); Raghu (he); Kavya (she) who explains it; Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -24,16 +24,16 @@ N003 · For a hundred years a signature was ink. Since two thousand it can be a 
 
 ## Even from outside
 
-N004 · Where does the Information Technology Act of two thousand count? In all of India. And if somebody in another country breaks into a computer in Tumakuru?
+N004 · Where does the Information Technology Act of two thousand apply? In all of India. And if somebody in another country breaks into a computer in Tumakuru?
 > 2 C: "somebody ABROAD breaks into a computer in TUMAKURU → Act applies?" · H: 4 s
 
-N005 · It counts there, too.
+N005 · It applies there, too.
 > 2 C: "✓ also OUTSIDE India, if a computer in INDIA is involved"
 
 N006 · And what's data? People think of columns of numbers. But a photo, a voice, a video?
 > 2 C: "DATA: only NUMBERS? · a PHOTO, a VOICE?" · H: 4 s
 
-N007 · All of that. Information, facts, instructions, in a form that a computer can work on. In any form. It stands in section two, sub-section one, clause o.
+N007 · All of that. Information, facts, instructions, in a form that a computer can work on. In any form. You find it in section two, sub-section one, clause o.
 > 2 C: "DATA ( section 2 ( 1 )( o ) ): information, facts, concepts, INSTRUCTIONS, prepared for a COMPUTER, in ANY form"
 
 N008 · Here are four statements from an exam question on data: it can be in any form, it includes pictures, sound, and signals, it covers only financial matters, and it counts even when printed out. Which one is wrong?
@@ -75,7 +75,7 @@ N018 · And you check it with?
 N019 · The public one.
 > 3 C: "PUBLIC key"
 
-N020 · Why not the other way round? If she signed with the public one, everybody could be her. That's why the public key is printed in the certificate that says who she is, for all to see.
+N020 · Why not the other way round? If she signed with the public one, everybody could be her. Two keys that belong together and are not the same, the Act calls that an asymmetric crypto system. And the public key is printed in the certificate that says who she is, for all to see.
 > 3 C: "public key to sign → ANYBODY could sign as her"
 
 N021 · The exam swaps these two again and again. Creates the signature. Checks it. Stands in the certificate. The private key, or the public one?
@@ -99,7 +99,7 @@ N026 · Since two thousand eight there's a wider word, electronic signature. The
 N027 · The electronic one. The digital one's inside it.
 > 3 C: "ELECTRONIC signature ( 3A ), includes DIGITAL"
 
-N028 · It's only counted as reliable if it's tied to one person alone, if it stayed under that person's sole control, and if any change shows up.
+N028 · It's treated as reliable on three conditions. It belongs to one person alone. Only that person controlled it. And if anybody changes something afterwards, it shows.
 > 3 C: "RELIABLE if: linked only to the SIGNER · under HIS control · every CHANGE can be seen"
 
 
@@ -147,7 +147,7 @@ N041 · Your bank has to keep papers for eight years. Are electronic ones enough
 N042 · Yes, if one can still read them, if they're unchanged, and you can see from when and from whom.
 > 4 C: "✓ if READABLE later · UNCHANGED · with DATE, ORIGIN ( section 7 )"
 
-N043 · Now the gazette. If a rule's printed on paper and also in the electronic one, the earlier date counts. On paper it's Friday, in the electronic one it was Wednesday. Since when does it count as published?
+N043 · Now the Government's gazette. If a rule is printed on paper and also in the electronic gazette, the earlier date counts. On paper it's Friday, in the electronic one it was Wednesday. Since when does it count as published?
 > 4 C: "ELECTRONIC GAZETTE Wednesday · paper GAZETTE Friday → date = ?" · H: 4 s
 
 N044 · Since Wednesday.
@@ -168,7 +168,7 @@ N047 · And a trust?
 N048 · No, a trust does not count either.
 > 5 C: "✗ TRUST"
 
-N049 · And now the three where the old answers are wrong since the twenty-sixth of September, twenty twenty-two. A paper for selling a house. Is it still shut out today, or does this Act count for it?
+N049 · And now three papers for which the old answers are wrong. The list was changed on the twenty-sixth of September, twenty twenty-two. A paper for selling a house. Is it still shut out today, or does this Act count for it?
 > 5 C: "changed on 26 SEPTEMBER 2022: contract to sell a HOUSE → electronic today?" · H: 4 s
 
 N050 · Earlier it was shut out. Since the change it's covered.

@@ -1,6 +1,6 @@
-# D24 · "Two Empty Chairs" · CLASS EDITION (r1, with cue sheet)
+# D24 · "Two Empty Chairs" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 9 / 9 / 9 · Gemini 3 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D22.5 to D22.9, D22.17 — additional, casual vacancy, alternate and nominee directors; DIN, consent; managing and whole-time directors.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Mrs. Fernandes (she); Mr. Pinto (he); the resigned director Mr. Hebbar (he); Tengina Foods Ltd; see `story_D.md` and `D_status.md`.
@@ -96,7 +96,7 @@ N024 · May one man stand in for two directors?
 N025 · No.
 > 4 C: "✗"
 
-N026 · While she's away her term ends, and the company automatically reappoints the retiring director. Who gets reappointed, she or the stand-in?
+N026 · While she's away her term ends, and the company automatically reappoints the retiring director. Who gets the chair again, she or the stand-in?
 > 4 C: "term ends while she's away → deemed re-appointed = SHE or the ALTERNATE?" · H: 4 s
 
 N027 · She.
@@ -120,7 +120,7 @@ N031 · Nominee, additional, alternate, casual vacancy.
 
 ## A number for life
 
-N032 · Before anybody sits down, he needs three papers. His DIN, that's his director number. A declaration that he isn't disqualified. And his consent in writing.
+N032 · Before anybody sits down, he needs three papers. His DIN, the Director Identification Number. A declaration that he isn't disqualified. And his consent in writing.
 > 6 C: "before sitting down: DIN · DECLARATION not disqualified · written CONSENT"
 
 N033 · He gets the number from the Central Government. Within one month, or within three?
@@ -198,7 +198,7 @@ N056 · No. Whoever was ever insolvent can't.
 
 ## In your own bank
 
-N057 · Now for banking specifically: in a private bank, RBI sets stricter tenure limits. The chief, together with all his terms, at the most how long? Fifteen years.
+N057 · Now for banking specifically: in a private bank, RBI sets stricter tenure limits. For how long can the managing director stay at the most, all his terms together? Fifteen years.
 > 8 C: "15 YEARS"
 
 N059 · And if he's a promoter or a large shareholder of the bank himself? Then twelve years at the most.
@@ -207,7 +207,7 @@ N059 · And if he's a promoter or a large shareholder of the bank himself? Then 
 N060 · The RBI can allow it up to fifteen.
 > 8 C: "12 YEARS · RBI may allow up to 15"
 
-N061 · Then he has to stay away for three years. And at the latest he goes at what age? Seventy.
+N061 · Then he has to stay away for three years before he may come back. And at the latest he goes at what age? Seventy.
 > 8 C: "70"
 
 
@@ -288,7 +288,7 @@ N085 · The next general meeting.
 
 ## Two new faces
 
-N086 · In September there are two new faces at the table. One goes when the aeroplane from Toronto lands. The other one stays till Mr. Hebbar's term is over. Tell me the four who come in between, each one with his time, and the clock of the managing director.
+N086 · In September there are two new faces at the table. One goes when the aeroplane from Toronto lands. The other one stays till Mr. Hebbar's term is over. Tell me the four who come in between, each one with his time, and how long a managing director may stay in one term.
 > 11 C: "ADDITIONAL until? · CASUAL until? · ALTERNATE when, until? · NOMINEE by? · MD how long?" · H: 24 s
 
 N087 · One more, till the yearly meeting. The gap, till the term's over. The stand-in, when a director is abroad for at least three months, until she returns. The bank's man. And five years at a time.

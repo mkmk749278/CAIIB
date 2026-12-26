@@ -1,6 +1,6 @@
-# D32b · "The Sign in the Drawer" · CLASS EDITION (r1, with cue sheet)
+# D32b · "The Sign in the Drawer" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 8.5 / 9 / 9 · Gemini 1 r4: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D26.1, D26.2 — RTI: public information officers, information commissions, appointment and removal, request, fee, transfer.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru: Nagaveni (she), the bridge; the clerk Mr. Rao (he); the information officer Mrs. Kulkarni (she); Mr. Sadashiva (he); Priyanka (she); see `story_D.md` and `D_status.md`.
@@ -69,7 +69,7 @@ N018 · But who appoints the people in it?
 N019 · The President.
 > 3 C: "the PRESIDENT"
 
-N020 · On the proposal of three people. The Prime Minister. A minister. And a third one, so that it isn't only the Government. Who's the third?
+N020 · A committee of three people proposes them. The Prime Minister. A minister. And a third one, so that it isn't only the Government. Who's the third?
 > 3 C: "on advice of 3: PRIME MINISTER · a CABINET MINISTER · ?" · H: 4 s
 
 N021 · The Leader of the Opposition.
@@ -82,7 +82,7 @@ N023 · The Governor. On the proposal of the Chief Minister, a minister, and the
 > 3 C: "the GOVERNOR · Chief Minister, minister, Leader of Opposition"
 
 N024 · Now quickly. The commission's set up by? Its members are appointed by? And the Public Information Officer in each office is named by?
-> 3 C: "COMMISSION set up by ? · MEMBERS by ? · information OFFICER by ?" · H: 7 s
+> 3 C: "COMMISSION set up by ? · MEMBERS by ? · information OFFICER by ?" · H: 10 s
 
 N025 · The Central Government. The President. The office itself.
 > 3 C: "CENTRAL GOVERNMENT · PRESIDENT · the OFFICE"
@@ -102,7 +102,7 @@ N029 · In Delhi.
 N030 · In old books it says five years. Since twenty nineteen the Central Government prescribes the term, and it has fixed it at how long? Three years.
 > 4 C: "65"
 
-N031 · And at the latest until which age? Sixty-five.
+N031 · And nobody stays there beyond sixty-five.
 > 4 C: "65"
 
 N033 · May the chief be appointed again afterwards?
@@ -135,7 +135,7 @@ N040 · Parliament.
 N041 · Now let us come back to Nagaveni's application. In which language may she write it? English, Hindi, or?
 > 5 C: "written in ENGLISH, HINDI or ?" · H: 4 s
 
-N042 · The language of the place. And she can send her application by e-mail as well.
+N042 · The official language of the area. And she can send her application by e-mail as well.
 > 5 C: "the LOCAL official language · also electronic"
 
 N043 · What does it cost with a Central office?
@@ -144,13 +144,13 @@ N043 · What does it cost with a Central office?
 N044 · Ten rupees.
 > 5 C: "₹10"
 
-N045 · And if she's got a card for people below the poverty line?
+N045 · And if she's got a B-P-L card, for people below the poverty line?
 > 5 C: "BELOW POVERTY LINE → fee?" · H: 4 s
 
 N046 · Nothing.
 > 5 C: "✗ FREE"
 
-N047 · Mrs. Kulkarni writes, the copies cost two hundred and forty. Nagaveni only pays after twelve days. Do these twelve days count in the thirty that the office has?
+N047 · Mrs. Kulkarni writes that the copies cost two hundred and forty rupees. Nagaveni only pays after twelve days. Do these twelve days count in the thirty that the office has?
 > 5 C: "asked for more FEE, paid 12 days later → do they count in the officer's time?" · H: 4 s
 
 N048 · No. Those days are excluded from the thirty days.
@@ -180,7 +180,7 @@ N055 · By the seventh.
 
 ## A teacher in Lingasugur
 
-N056 · A case, five marks. In Lingasugur, Basamma, a teacher, asks the post office when a new building's coming. She gives it to the assistant officer.
+N056 · A case, five marks. In Lingasugur, Basamma, a teacher, asks the post office when a new building's coming. She hands her application to the assistant officer.
 > 7 C: "LINGASUGUR: BASAMMA asks the POST OFFICE, through the ASSISTANT officer"
 
 N057 · One. Who named this assistant?

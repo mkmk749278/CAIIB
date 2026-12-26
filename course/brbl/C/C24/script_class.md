@@ -138,7 +138,7 @@ N035 · And bank holidays?
 N036 · Aren't counted. Let's try it. The order comes on Thursday. On Saturday the bank's closed, and on Sunday too. What's the first day on which it has to show the book?
 > 7 C: "Served THURSDAY · Saturday, Sunday closed → first day = ?" · H: 14 s
 
-N037 · Friday's one, Monday two, Tuesday three. So on Wednesday.
+N037 · Friday's one, Monday two, Tuesday three. So on Wednesday. But that's only for looking at the entry. If the court orders the bank to bring a book or a copy, the date is the one that the court writes into the order.
 > 7 B: "FRI 1 · MON 2 · TUE 3 → WEDNESDAY"
 
 N038 · In these three days, the bank can also say something. We'll bring the books to the hearing. Or, we don't agree, and here's why. And if the judge wants to be quite sure, the bank adds a sentence, there are no other entries about it in our books.

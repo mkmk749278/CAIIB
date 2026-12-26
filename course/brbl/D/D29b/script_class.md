@@ -42,7 +42,7 @@ N008 · There's one exception. If Nagaveni had left her title deeds with Tiptur,
 N009 · And two registered ones? Deed A was signed on the first of March and registered on the twentieth. Deed B was signed on the tenth, and registered on the twelfth. Which of the two comes first?
 > 2 C: "A: signed 1 MARCH, registered 20 · B: signed 10 MARCH, registered 12 → first = ?" · H: 6 s
 
-N010 · Deed A. It counts from the signing, not from the registering.
+N010 · Deed A. The day of the signing counts, not the day of the registering.
 > 2 C: "A: counts from the day it was SIGNED ( section 47 )"
 
 
@@ -66,7 +66,7 @@ N015 · Then the land's sold, for thirteen. What's left for you?
 N016 · Three lakh, of your five.
 > 3 B: "₹3 LAKH"
 
-N017 · And if there hadn't been a maximum in it? Then what they lent after you, and knowing about you, would stand behind you.
+N017 · And without a maximum in the deed? Then what they lent after your loan, and knowing about it, would stand behind you.
 > 3 C: "no MAXIMUM written → later advances stand BEHIND you"
 
 N018 · So you write a cash credit deed yourself next week. Which one figure must you not forget in it?
@@ -156,7 +156,7 @@ N043 · Now let's give her a second piece of land. She's mortgaged the grove and
 N044 · Yes. That's called marshalling.
 > 6 C: "✓ MARSHALLING ( section 56 )"
 
-N045 · And if the two pieces belong to two different people? Say, the grove to Nagaveni and the shop to her brother, and both stand for one debt. Then each of them pays his part, by the value of his property. That's called contribution.
+N045 · And if the two pieces belong to two different people? Say, the grove to Nagaveni and the shop to her brother, and both stand for one debt. Then each of them pays his part, in proportion to the value of his property. That's called contribution.
 > 6 C: "2 OWNERS, 1 debt → each pays by the VALUE of his land = CONTRIBUTION ( section 82 )"
 
 N046 · Now the good end. She has the money, and wants to pay. But the lender says no, or nobody can find him. Where can she put the money?
@@ -183,7 +183,7 @@ N051 · One last word before the case. It works a little like a mortgage, and it
 N052 · Then it doesn't bind him.
 > 7 C: "✗ not bound"
 
-N053 · So if you may choose for your loan, do you take a charge or a mortgage?
+N053 · So if you can choose for your loan, do you take a charge or a mortgage?
 > 7 C: "stronger = MORTGAGE / CHARGE?" · H: 4 s
 
 N054 · The mortgage. It holds against everybody.

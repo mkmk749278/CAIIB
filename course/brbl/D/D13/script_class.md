@@ -45,7 +45,7 @@ N009 · And he has to do it in the name of the firm. He signs a promissory note 
 N010 · No. It has to be the firm's name, or it has to be clear that he means the firm.
 > 2 C: "✗ FIRM NAME or clear intention ( section 22 )"
 
-N011 · So what do you look for on every paper of a firm, Priyanka?
+N011 · So what do you look for next to the signature, on every paper of a firm, Priyanka?
 > 2 C: "banker checks: signed FOR ?" · H: 4 s
 
 N012 · The words 'for' and the firm's name, showing he signed on behalf of the firm.
@@ -69,7 +69,7 @@ N016 · And one's about your own desk. He can't open an account for the firm in 
 N017 · And one ties the firm down for years. To make it a partner in another firm.
 > 3 C: "✗ enter into a PARTNERSHIP for the firm"
 
-N018 · Now you. He sells oil. He sells the firm's godown. He takes a customer's money and gives a receipt. He lets a customer off ten thousand. What may he do alone?
+N018 · Now you. He sells oil. He sells the firm's godown. He takes a customer's money and gives a receipt. He gives up ten thousand that a customer owes. What may he do alone?
 > 3 C: "sells OIL / sells the GODOWN / receives MONEY / lets off ₹10,000 → alone ✓ = ?" · H: 9 s
 
 N019 · Sell oil, and receive money.
@@ -90,7 +90,7 @@ N022 · The firm. You can't hold a secret against somebody.
 N023 · And if there's a copy of the deed in the bank's file?
 > 4 C: "bank HAS the deed → bound beyond ₹5 lakh?" · H: 4 s
 
-N024 · Then not. It knew.
+N024 · Then the bank knew it, and the firm isn't bound.
 > 4 C: "✗ bank KNOWS the limit"
 
 N025 · And here's something for your desk. If you tell one partner something important, is it told to the firm?
@@ -99,7 +99,7 @@ N025 · And here's something for your desk. If you tell one partner something im
 N026 · Yes, if he usually works there. Except when he's cheating the firm together with you.
 > 4 C: "✓ habitually ACTING partner ( section 24 ) · ✗ his own fraud on the firm"
 
-N027 · And if a partner admits something in the ordinary business, it's evidence against the firm.
+N027 · And if a partner admits a debt in the ordinary business, this counts as evidence against the firm.
 > 4 C: "his ADMISSION in the ordinary course = evidence against the FIRM ( section 23 )"
 
 
@@ -174,7 +174,7 @@ N046 · Yes. Whoever says that he's a partner has to pay like one. The Act calls
 N047 · Also if he only sits there in silence, while somebody else introduces him as a partner?
 > 8 C: "stays SILENT when called a partner → liable?" · H: 4 s
 
-N048 · Also.
+N048 · Yes, then too.
 > 8 C: "✓ KNOWINGLY permits it"
 
 N049 · Does it have to be written?
@@ -189,7 +189,7 @@ N051 · What's the general name for this, when you let others believe a thing, a
 N052 · Estoppel.
 > 8 C: "ESTOPPEL"
 
-N053 · And he needn't even know that this salesman heard of it.
+N053 · And he doesn't even have to know who heard it and gave credit for it.
 > 8 C: "liable even if he doesn't know that this person HEARD it"
 
 N054 · And the firm? Its own partner stood there and played along, so the firm can't escape liability either.

@@ -1,6 +1,6 @@
 # B05 · "The Second Bar: Financial Leverage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/9/9/8.5; r2 Gemini 1 7/8/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8.5 / 8.5 / 9.5 / 9 · Gemini 3 r4: 8.5 / 8.5 / 9.5 / 9 · Gemini 1 r5: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: B2.1, B2.2 — Financial leverage; degree of financial leverage; interest coverage.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. The neighbour: Nagaraja Tools, Hubballi (EBIT ₹8 crore, interest ₹4 crore). Case: Kollur Paper, Byndoor (Anitha, Stephen).
@@ -36,7 +36,7 @@ N006 · These rupees per share are called E-P-S, earnings per share.
 N007 · And now a good year comes. Both earn ten per cent more, eight point eight. Shailaja's share rises to thirteen twenty. Ten per cent.
 > 2 B: "Varada: 8.8 → 6.6 ÷ 50 lakh = ₹13.20 (+10%)"
 
-N008 · The neighbour still pays his four crore interest, not a rupee more. Four point eight crore are left, and after tax, three point six. Twelve rupees a share. That's twenty per cent more.
+N008 · The neighbour still pays his four crore interest, not a rupee more. Four point eight crore are left, and after tax, three point six crore. Twelve rupees a share. That's twenty per cent more.
 > 2 B: "Nagaraja: 8.8 − 4 = 4.8 → 3.6 ÷ 30 lakh = ₹12 (+20%)"
 
 N009 · There is the big car. The bank wants only its interest, and everything above it belongs to the owner.
@@ -105,7 +105,7 @@ N027 · Four and a half by zero point seven five is six. Twenty, minus four, min
 N028 · Whoever takes off only four and a half gets a leverage that is too small, and that number is among the options.
 > 4 C: "✗ 20 ÷ (20 − 4 − 4.5) = 1.74"
 
-N029 · And the E-P-S with an uncle? First the interest off, then the tax, then the uncle, and what remains by the number of shares.
+N029 · And how does one get the E-P-S, if there's an uncle, the preference share? First the interest off, then the tax, then his dividend. What remains, you divide by the number of shares.
 > 4 C: "EPS = [(EBIT − I) × (1 − t) − PD] ÷ N"
 
 N030 · E-B-I-T twelve lakh, interest two, tax thirty per cent, preference dividend one lakh, sixty thousand shares. How much per share?
@@ -144,7 +144,7 @@ N039 · More than one, he stands above his break-even point, and profit and E-P-
 
 ## When is it worth it?
 
-N040 · Should Shailaja borrow at all? There's one single comparison. What does her whole money earn, and what does the bank want?
+N040 · Should Shailaja borrow at all? There's one single comparison. How much does all the money in the firm earn, and what rate does the bank want?
 > 6 C: "RETURN ON INVESTMENT (ROI) ↔ COST OF DEBT, before tax"
 
 N041 · In her company fifty crore of capital is at work, and it earns eight crore. That's sixteen per cent. Tejas from the bank wants twelve. So with each borrowed rupee she keeps four paise for herself.
@@ -156,7 +156,7 @@ N042 · This is called trading on equity. If the return were only ten, she'd pay
 N043 · So why does somebody use this bar at all? Among the options stood less risk, steadier cash, and less working capital. All wrong. He wants to increase the profit of the owners.
 > 6 C: "Purpose: INCREASE PROFITABILITY for shareholders · ✗ less risk · ✗ steady cash flow"
 
-N044 · And with Tejas's five crore, at twelve percent? The interest is sixty lakh, that's zero point six crore. Eight less zero point six is seven point four. So eight divided by seven point four. A very short bar.
+N044 · And with Tejas's five crore, at twelve percent? The interest is sixty lakh, that's zero point six crore. Eight less zero point six is seven point four. So eight divided by seven point four. Only a little above one, a very short bar.
 > 6 B: "₹5 crore × 12% = 0.60 → 8 ÷ 7.4 = 1.08"
 
 N045 · One more sentence that was asked. A firm takes debentures, and pays thirty-two thousand rupees more interest each year. Which leverage rises, the financial or the operating one?
@@ -219,7 +219,7 @@ N061 · Thirty-six by twenty-four. One and a half.
 N062 · Question three. If E-B-I-T falls by twenty per cent, what does the E-P-S do?
 > 8 C: "3. EBIT −20% → EPS?" · H: 8 s
 
-N063 · It falls by thirty.
+N063 · It falls by thirty per cent.
 > 8 B: "1.5 × 20% = 30% ↓"
 
 N064 · Question four. Is the loan favourable for her?
@@ -246,7 +246,7 @@ N069 · One. Percentage change in E-P-S divided by percentage change in E-B-I-T.
 N070 · Degree of financial leverage.
 > 9 C: "DFL"
 
-N071 · Two. No loan, no preference shares. How large is it?
+N071 · Two. No loan, no preference shares. How large is the financial leverage?
 > 9 C: "Q2. All-equity firm: DFL?" · H: 5 s
 
 N072 · One.

@@ -98,10 +98,10 @@ N024 · What it gets, it may publish. But only added up, so that nobody sees whi
 N025 · Section thirty-one covers the bank's balance sheet and accounts, which we saw earlier. Three copies to the RBI, in three months. And for foreign banks there is one more thing. They must display their Indian balance sheet in every branch here, by the first Monday in August at the latest.
 > 5 C: "s. 31: 3 copies in 3 months · s. 33, FOREIGN BANK: display Indian accounts in EVERY branch, by the FIRST MONDAY in AUGUST"
 
-N026 · Now sort it. The assets-in-India paper, and the paper with all assets and debts. Which one is for the quarter, and which one for the month? And how long does the bank have for each?
+N026 · Now sort it. The paper on the assets in India, and the paper on all assets and liabilities. Which one is for the quarter, and which one for the month? And how long does the bank have for each?
 > 5 C: "s. 25 → how often? within? · s. 27 → how often? within?" · H: 9 s
 
-N027 · Section twenty-five is for the quarter, and section twenty-seven for the month. And for both, there is about a month's time.
+N027 · Section twenty-five is for the quarter, and section twenty-seven for the month. And for both the bank has about a month. One month after the quarter for the first. For the second, until the end of the next month.
 > 5 C: "s. 25: quarterly, within 1 month · s. 27: monthly, before the next month ends"
 
 
@@ -128,7 +128,7 @@ N033 · And now to the question, who gets a copy? A regional rural bank belongs 
 
 ## What one bank may know about another
 
-N034 · The phone rings. A man wants a loan from us, and Vikrant would like to know if he also owes money to others. May the RBI tell him?
+N034 · Now the RBI's knowledge the other way round. A man wants a loan from us, and Vikrant would like to know if he owes money to other banks, too. May the RBI tell him?
 > 7 S: a telephone on the counter
 
 N035 · Yes, it can collect this from all banks. It tells you how much he owes in total, but not to which bank. And it stays secret. If somebody talks about it, there can be six months in prison.
@@ -149,13 +149,13 @@ N038 · How long books must be kept is decided by the Central Government, after 
 N039 · There are two numbers. The ledgers, in which each customer has his page for his accounts, his loans and his deposits. Those must be kept for eight years.
 > 8 C: "8 YEARS: core ledgers: personal, loan, deposit ledgers"
 
-N040 · And the smaller ones, for five. Who got which cheque book, who opened the strong room.
+N040 · And the smaller registers for five years. Who got which cheque book, who opened the strong room.
 > 8 C: "5 YEARS: secondary registers: cheque book, vault, remittance"
 
 N041 · It is counted back from the current calendar year. So eight full years before this one.
 > 8 C: "Counted: the 8 (or 5) years immediately before the current calendar year"
 
-N042 · And beside it there is a second law, the one against money laundering. It also has a five-year rule. The papers on a payment, five years from the payment. And the papers on who the customer is, five years after his account is closed.
+N042 · And beside it there is a second law, the Prevention of Money Laundering Act, P-M-L-A. It also has a five-year rule. The record of a payment is kept for five years from the payment. And the papers on who the customer is, for five years after his account is closed.
 > 8 C: "PMLA, s. 12: transactions: 5 YEARS from the transaction · identity papers: 5 YEARS after the relationship ends"
 
 N043 · Until two thousand thirteen that was ten years. So ten is an old answer.

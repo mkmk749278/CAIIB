@@ -1,6 +1,6 @@
 # B07 · "Five Hundred Rupees and a Goat: Note, Bill, Cheque" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/8.5/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8 / 8 / 9 / 9 · Gemini 3 r6: 9 / 9 / 9 / 9; their points mended
 - Syllabus: B2.2 — Negotiable Instruments Act: promissory note, bill of exchange, cheque; maturity; holder and holder in due course; payment in due course.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Lobo (net mender, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Moodbidri Pillars Bank, Moodbidri (Prema, Wilson).
@@ -47,7 +47,7 @@ N010 · And the cheque is a special bill. The drawee is always a bank, and it is
 N011 · Even without paper. A cheque written on a computer with an electronic signature is one. And so is a truncated cheque, the picture of a paper cheque that stayed behind.
 > 2 C: "+ ELECTRONIC CHEQUE · + electronic image of a TRUNCATED CHEQUE"
 
-N012 · Who is allowed to stop the physical cheque in clearing and send only its electronic image? The clearing house, or the bank that pays or the one that collects.
+N012 · Who is allowed to stop the paper cheque in clearing and send only its electronic image? The clearing house, the paying bank, or the collecting bank.
 > 2 C: "TRUNCATION: by the clearing house, or the paying or collecting bank"
 
 N013 · Before we move on, let us test that 'without an if' rule from notes and bills. I pay when my daughter marries, or I pay when my old father dies — which of the two is without an if?
@@ -143,7 +143,7 @@ N039 · And if a note is paid in instalments, each instalment has its own three 
 
 ## Three people with the same cheque
 
-N040 · And now the heart. Jacinta has a good cheque for forty thousand. Let's send it on three journeys.
+N040 · And now the heart of it, three kinds of people who can have a cheque in the hand. Jacinta has a good cheque for forty thousand. Let's send it on three journeys.
 > 6 S: one cheque, three arrows
 
 N041 · First journey. She gives it to her daughter for her birthday. The daughter may have it and may collect the money, in her own name. She is the holder, under section eight.
@@ -158,7 +158,7 @@ N043 · No. Having it in the hand isn't enough. He has no right to it.
 N044 · Second journey. She buys ice for it from the ice factory. The factory gave something for it, got it before it was due, and knew nothing bad about it. It is a holder in due course, under section nine.
 > 6 C: "HOLDER IN DUE COURSE (s. 9)"
 
-N045 · Four things must come together. Something was given for it, consideration. He really has possession of it, as the bearer, or by a signature as payee or indorsee. Before the day on which it was due, before maturity. And without a reason for suspicion, in good faith.
+N045 · Four things must come together. Something was given for it, consideration. He really has it in his hands, as the bearer, as the payee, or because somebody signed it over to him. Before the day on which it was due, before maturity. And without a reason for suspicion, in good faith.
 > 6 C: "1 CONSIDERATION · 2 POSSESSOR, payee or indorsee · 3 BEFORE MATURITY · 4 GOOD FAITH: no cause to believe in a defect"
 
 N046 · What does he get for it? A clean title. Even if somebody before him got the cheque by fraud, he keeps his right.
@@ -179,7 +179,7 @@ N050 · Now it isn't only a messenger any more. It has a right of its own on the
 N051 · And if the ice factory, which has the clean title, gives the cheque to its accountant as a gift? He gets the good title along with it. As under an umbrella. This is the shelter rule.
 > 6 C: "SHELTER RULE (s. 53): title derived from a holder in due course = the same rights (unless party to the fraud)"
 
-N052 · Whoever takes a paper only after its due date gets no more than the one before him had. With one exception, an accommodation bill written only as a favour.
+N052 · Whoever takes a paper only after its due date gets no more than the one before him had. There's one exception, the accommodation bill. Somebody signs it only as a favour, so that a friend can raise money.
 > 6 C: "After MATURITY: only the transferor's rights · exception: ACCOMMODATION BILL, good faith and value"
 
 N053 · Now back to the holder in due course. Which four things does he need?
@@ -272,7 +272,7 @@ N078 · Four. Who may make a bearer cheque out of an order cheque?
 N079 · Only the drawer.
 > 9 C: "DRAWER only"
 
-N080 · Five. Due on a holiday. When does one pay?
+N080 · Five. The due date is a public holiday. When does one pay?
 > 9 C: "Q5. Holiday → due?" · H: 5 s
 
 N081 · On the business day before.

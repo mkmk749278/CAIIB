@@ -42,12 +42,8 @@ N008 · And Mr. Pinto had excused himself each time, and the board had said, tha
 N009 · It doesn't save him. With leave or without.
 > 2 C: "✗ with or WITHOUT leave"
 
-N010 · So is Mr. Pinto still a director?
-> 2 C: "MR. PINTO, absent from ALL for a year, excused → director?" · H: 4 s
-
-N011 · No.
-> 2 C: "✗"
-
+N009a · So the chair went by itself, without any vote. There are more ways to lose it like that.
+> 2 C: "OFFICE VACATED BY LAW: no vote needed"
 
 ## The other doors that open by themselves
 
@@ -57,7 +53,7 @@ N012 · Mr. Sadashiva counts out more. A director sits in a meeting and votes on
 N013 · A director's sentenced to prison. From how many months on is his chair gone? Six.
 > 3 C: "6 MONTHS"
 
-N015 · He appeals against it. At once gone, or does he have some time?
+N015 · He appeals against it. Is he out at once, or does he get some time?
 > 3 C: "appeals → out at once or after ?" · H: 4 s
 
 N016 · Thirty days, and longer if he's appealed.
@@ -90,7 +86,7 @@ N024 · Then there is a disqualification rule that can catch honest directors to
 N025 · Three.
 > 4 C: "3 YEARS running"
 
-N026 · Or it's owed its depositors money for one year, or its debentures, or a dividend that was declared.
+N026 · Or for one year it hasn't paid back its deposits or its debentures, or hasn't paid a dividend that it declared.
 > 4 C: "or defaults 1 YEAR on DEPOSITS · DEBENTURES · declared DIVIDEND"
 
 N027 · Then all its directors are barred for how long, three years or five?
@@ -105,10 +101,10 @@ N029 · And they lose their chairs in the other companies, but not in this one. 
 
 ## Must he own shares?
 
-N030 · Must a director own qualification shares in the company?
+N030 · So those were the ones who may not sit there. And now somebody honest, who owns nothing of the company. Must a director hold shares in it, the so-called qualification shares?
 > 5 C: "must a DIRECTOR hold SHARES?" · H: 4 s
 
-N031 · Not by the Act of today.
+N031 · No, not in today's Act.
 > 5 C: "✗ no QUALIFICATION SHARES in the 2013 Act"
 
 N032 · In the old Act he had two months to buy some. When does he need them today?
@@ -156,7 +152,7 @@ N045 · A special one.
 
 ## What may he earn?
 
-N046 · Now let us look at managerial pay. A public company makes a net profit of four crore, and for all its directors and managers together it may pay at most eleven per cent. How much is that?
+N046 · A chair also has a price. A public company makes a net profit of four crore, and for all its directors and managers together it may pay at most eleven per cent. How much is that?
 > 7 B: "4,00,00,000 × 11 % = ?" · H: 8 s
 
 N047 · Forty-four lakh.
@@ -177,13 +173,13 @@ N051 · Is the fee for a meeting inside that?
 N052 · No, it comes on top.
 > 7 C: "✗ outside"
 
-N053 · While we are on top management, who counts as key managerial personnel, or K-M-P? The managing director or chief executive, the company secretary, and the chief financial officer.
+N053 · And the people at the very top of this pay list have a name of their own in the Act, key managerial personnel, K-M-P. The managing director or chief executive, the company secretary, and the chief financial officer.
 > 7 C: "KEY MANAGERIAL PERSONNEL: MD or CEO · COMPANY SECRETARY · CFO"
 
 
 ## I'm going. You're going.
 
-N054 · Now back to exits—suppose a director writes on the second of June, I'm resigning on the first. The letter arrives on the sixth. Since when's he out?
+N054 · We've seen the chairs that are lost by law. Now two ways in which somebody leaves on purpose. First, he goes himself. A director writes a letter of resignation. In it he says, I'm out from the first of June. The letter arrives on the sixth. Since when's he out?
 > 8 C: "RESIGNATION: date in the letter 1 JUNE, received 6 JUNE → out from ?" · H: 5 s
 
 N055 · Since the sixth. The later of the two dates counts.
@@ -195,7 +191,7 @@ N056 · And what was done wrong while he was there, does it follow him?
 N057 · Yes.
 > 8 C: "✓"
 
-N058 · And now the members want to throw one out before his time's over. Which resolution's enough? This surprises people.
+N058 · Second, the members don't want him any more, and his time isn't over yet. Is an ordinary resolution enough, or does it take a special one?
 > 8 C: "REMOVE a director early ( section 169 ) → which resolution?" · H: 4 s
 
 N059 · An ordinary one. More than half.
@@ -210,13 +206,13 @@ N061 · Can the board put him back on the same day to fill the casual vacancy?
 N062 · No.
 > 8 C: "✗"
 
-N063 · And whom can't they throw out like this? The one whom the Tribunal put there.
+N063 · And there's one whom they can't remove, the director whom the Tribunal put there.
 > 8 C: "✗ can't remove: director appointed by the TRIBUNAL · by proportional vote"
 
 
 ## What he owes
 
-N064 · Before we wrap up, what duties does a director owe the company while in office? He keeps to the articles. He's honest, careful, and he decides for himself.
+N064 · And as long as he sits there, what does he owe the company? He keeps to the articles. He's honest, careful, and he decides for himself.
 > 9 C: "DUTIES ( section 166 ): by the ARTICLES · GOOD FAITH · CARE and SKILL · INDEPENDENT judgment"
 
 N065 · Whom does he have to think of? Only of the shareholders?
@@ -225,7 +221,7 @@ N065 · Whom does he have to think of? Only of the shareholders?
 N066 · Of the workers, the town and the environment as well.
 > 9 C: "✗ also EMPLOYEES · COMMUNITY · ENVIRONMENT"
 
-N067 · He's made a lakh for himself out of his chair. What happens?
+N067 · Suppose he uses his position and makes a lakh for himself. What happens?
 > 9 C: "UNDUE GAIN of ₹1 LAKH → ?" · H: 4 s
 
 N068 · He must pay that amount back to the company.
@@ -267,7 +263,7 @@ N078 · Four. A net profit of one crore. The most for the only managing director
 N079 · Five lakh.
 > 10 B: "₹5 LAKH"
 
-N080 · Five. A new one owns no shares. The articles don't say anything. May she still be a director?
+N080 · Five. A new director owns no shares. The articles don't say anything. May she still be a director?
 > 10 C: "Q5. = ?" · H: 4 s
 
 N081 · That's all right.
@@ -300,7 +296,7 @@ N088 · Four. A resignation counts from which date?
 N089 · The later one.
 > 11 C: "LATER"
 
-N090 · Five. Prison from which length on empties the chair?
+N090 · Five. After how many months of prison is the chair gone?
 > 11 C: "Q5. = ?" · H: 4 s
 
 N091 · Six months.

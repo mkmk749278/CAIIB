@@ -18,7 +18,7 @@ N001 · Yazhini's aunt has come by bus from Pollachi, with a steel tin on her la
 N002 · Then you don't want a share, says Kabir. And I don't want a loan either, says the aunt. If one year is bad, I won't run to the court. Mr. Ponnappa puts his stick aside and smiles. She's just invented the preference share.
 > 1 S: a steel tin on the lap of an old lady
 
-N003 · This one was asked more than fifty times. What it may do, when it gets a vote, when it must be paid back, and what it's worth. Then the special kind that banks sell. And at the end a few strange cousins.
+N003 · This one was asked more than fifty times. What it may do, when it gets a vote, when it must be paid back, and what it's worth. Then the special kind that banks sell. And at the end a few cousins, papers that are half share and half loan.
 > 1 C: "PREFERENCE SHARES · VOTE · REDEMPTION · VALUE · BANK PNCPS · new hybrids"
 
 
@@ -114,7 +114,7 @@ N029 · She pays the other thirty.
 
 ## What's it worth?
 
-N030 · Now a sum, and it's the easiest of the whole module. A share pays twelve rupees every year, for ever. People want ten per cent. What would you give for it?
+N030 · Now a sum, and it's the easiest of the whole module. A preference share pays twelve rupees every year, for ever. Investors want ten per cent. What would you give for it?
 > 6 C: "₹12 a year FOR EVER · required return 10% → 12 ÷ 0.10 = ?" · H: 8 s
 
 N031 · One hundred twenty. Ten per cent of a hundred twenty is twelve, so it's right.
@@ -177,7 +177,7 @@ N046a · And if the bank has sold more of these shares than that? Once the minim
 N047 · Now for the strange cousins—other hybrid papers and convertible notes that sit beside preference shares. Mr. Ponnappa explains them like small bets.
 > 8 C: "INNOVATIVE HYBRIDS"
 
-N048 · The first bet. The interest moves with the market. But it never falls below seven, and never rises above eleven. A floor below, and a cap above, like a dog on a short lead. Is this note called collared, or convertible?
+N048 · The first bet. The interest moves with the market. But it never falls below seven, and never rises above eleven. A floor below, and a cap above. Is this note called collared, or convertible?
 > 8 C: "floating rate + FLOOR 7% + CAP 11% = ? floating rate note" · H: 6 s
 
 N049 · A collared floating rate note. It came five times. If it only has the floor, it's a floored note. With both, it has a collar.
@@ -198,7 +198,7 @@ N053 · When they're low. That's why it pays more interest than others. You're p
 N054 · The third. The bond must become shares, on a fixed day, nobody's asked. That's a mandatory convertible. And the fourth becomes shares only if the bank gets into trouble. It's called a contingent convertible, a coco.
 > 8 C: "MANDATORY CONVERTIBLE: converts for sure · CONTINGENT CONVERTIBLE, CoCo: converts when CAPITAL falls below a trigger"
 
-N055 · Two more from the start-up street. Somebody gives money now, and gets shares when the next big investor sets a price. No interest, no end date. In America it's called a SAFE. In India it's made as a preference share that must convert. Why can't we simply copy the American paper in India?
+N055 · Two cousins are left, one from the start-ups and one that's green. Somebody gives money now, and gets shares when the next big investor sets a price. No interest, no end date. In America it's called a SAFE. In India it's made as a compulsorily convertible preference share, one that must turn into shares. Why can't we simply copy the American paper in India?
 > 8 C: "SAFE: money now, shares at the NEXT ROUND · iSAFE in India = COMPULSORILY CONVERTIBLE PREFERENCE SHARE → why?" · H: 6 s
 
 N056 · Because our Companies Act doesn't know such a paper. It knows shares and loans.
@@ -210,7 +210,7 @@ N057 · One last cousin is a bond whose interest goes up if the firm misses a pr
 
 ## Sections that get mixed up
 
-N058 · Before our practice case, let us quickly group four Companies Act sections that often sit side by side in exam options. You know forty-three, what a preference share is. Section forty-seven is the one for the vote we just discussed. Fifty-five, paying back. And one's new. Every paper share has a number of its own, section forty-five. Shares in a demat account don't need it.
+N058 · Before our practice case, let us quickly group four Companies Act sections that often sit side by side in exam options. You know forty-three, what a preference share is. Section forty-seven is the one for the vote we just discussed. Fifty-five, paying back. And one's new. Section forty-five, every paper share must have a number of its own. Shares in a demat account don't need it.
 > 9 C: "s. 43 KINDS of capital · s. 45 NUMBER on each share ( not in demat ) · s. 47 VOTE · s. 55 ISSUE and REDEMPTION"
 
 N059 · And two for bringing out new shares. Section sixty-two, first to the present owners, in proportion. That's a rights issue. And section forty-two, only to a small chosen circle, not more than two hundred people a year. What's that one called?

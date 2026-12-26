@@ -1,0 +1,21 @@
+qid,verdict,line,quote or what is missing
+D7.1-30,YES,D26:N022,"Twenty. That's why everybody says twenty percent."
+D7.8-1,YES,D26:N023,"So after the listing. Sponsor and public, how much each?"
+D7.1-33,YES,D26:N009,"By the price at the listing, usually with fifteen percent on top."
+D7.1-34,YES,D26:N006,"The share cost ten dollars at the listing."
+D7.10-1,YES,D26:N009,"By the price at the listing, usually with fifteen percent on top."
+D7.10-2,YES,D26:N010,"it only says that it may not be below the listing price."
+D7.10-3,YES,D26:N011,"First the merger has to be done, and thirty days must have passed"
+D7.10-4,YES,D26:N009,"By the price at the listing, usually with fifteen percent on top."
+D7.10-5,YES,D26:N009,"And when's it fixed? Also at the listing, not later."
+D7.10-6,YES,D26:N006,"The price on the ticket's fifteen percent above that."
+D7.10-7,YES,D26:N009,"By the price at the listing, usually with fifteen percent on top."
+D7.1-8,YES,D26:N048,"With the sponsor, its officers and directors."
+D7.1-32,YES,D26:N051,"What the company's for, how long it's got, who may get his money back."
+D7.3-9,YES,D26:N052,"Certificate of incorporation. In the exam it's also called the charter."
+D7.12-1,YES,D26:N045,"The second file, the trust agreement, says what may happen with the box."
+D7.12-2,YES,D26:N040,"In the first is the underwriting agreement with the bank"
+D7.12-4,YES,D26:N049,"In the fifth file, the sponsor buys his own private warrants"
+D7.12-5,YES,D26:N047,"If a printer wasn't paid, and wants to get at the box"
+
+rows: 18

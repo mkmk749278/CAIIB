@@ -1,0 +1,150 @@
+<title>D34 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D34 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D34/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Against the light + Even from outside + Two keys + Does it count? + Where it doesn't count + Granite from Moodbidri + The quick round + She puts the phone down (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "Nagaveni holds the phone against the light, as if there were a watermark in it. Signed digitally, it says there. But where? Kavya laughs. Amma, there's nothing to see. There's something to work out. For a hundred years a signature was ink. Since two thousand it can be a number that fits only one person and only one paper. Today you'll see how that works, with two keys. And for which papers it still doesn't count. That second list was changed in twenty twenty-two, and old answers are wrong now. Where does the Information Technology Act of two thousand apply? In all of India. And if somebody in another country breaks into a computer in Tumakuru? It applies there, too. And what's data? People think of columns of numbers. But a photo, a voice, a video? All of that. Information, facts, instructions, in a form that a computer can work on. In any form. You find it in section two, sub-section one, clause o. Here are four statements from an exam question on data: it can be in any form, it includes pictures, sound, and signals, it covers only financial matters, and it counts even when printed out. Which one is wrong? The third. Is Nagaveni's little calculator a computer under this Act? No. It can't be programmed. Whoever sends is the originator. Whoever's meant to get it, the addressee. And what legal word does the Act use for the ones in between, like the phone company, the mail server, or the payment site? An agent, or an intermediary? Intermediary. Now to the trick. Kavya takes a small box. Imagine it's got two keys, and what the one closes, only the other can open. One key she never gives away. That's the private one. The other hangs outside at the door for everybody. That's the public one. She signs with one of them, and you check it with the other. With which one does she sign? With the private one. And you check it with? The public one. Why not the other way round? If she signed with the public one, everybody could be her. Two keys that belong together and are not the same, the Act calls that an asymmetric crypto system. And the public key is printed in the certificate that says who she is, for all to see. The exam swaps these two again and again. Creates the signature. Checks it. Stands in the certificate. The private key, or the public one? Private, public, public. And how does she know that nobody changed a letter in it afterwards? For this there's the second trick. Out of the whole paper a machine makes one short number. If even one comma changes, the number changes completely. Is this shrinking formula called a hash function, or a private key? A hash function. So a digital signature needs two things. Two keys, and a hash. Since two thousand eight there's a wider word, electronic signature. The one with the Aadhaar on the phone belongs there as well. Which one's the bigger drawer? The electronic one. The digital one's inside it. It's treated as reliable on three conditions. It belongs to one person alone. Only that person controlled it. And if anybody changes something afterwards, it shows. A law says, this has to be in writing. An e-mail, is that writing? Yes. A law says, it has to be signed. Is an electronic signature enough? Also yes. Raghu offers biscuits by e-mail, and the shop answers, yes, please. Is that a contract? It is. It isn't worth less because it was electronic. Remember three sections. Four says that electronic records count. Five says that electronic signatures count. Ten A says that electronic contracts count. Now test your memory: which section is for electronic signatures, and which one is for electronic contracts? Five for signatures, ten A for contracts. May the Government take papers, give licences, and take money by computer? It may. That's called electronic governance, section six. And now the trap. Raghu tries to force the village office to accept his papers by e-mail. Can he? No. The Government may accept e-mails, but it does not have to, and nobody can force it to. Your bank has to keep papers for eight years. Are electronic ones enough? Yes, if one can still read them, if they're unchanged, and you can see from when and from whom. Now the Government's gazette. If a rule is printed on paper and also in the electronic gazette, the earlier date counts. On paper it's Friday, in the electronic one it was Wednesday. Since when does it count as published? Since Wednesday. Now the list of papers for which this Act doesn't count. It stands in the first schedule. Two are easy. Somebody types his last will on the phone. Does that count? No. A will has to be on paper. And a trust? No, a trust does not count either. And now three papers for which the old answers are wrong. The list was changed on the twenty-sixth of September, twenty twenty-two. A paper for selling a house. Is it still shut out today, or does this Act count for it? Earlier it was shut out. Since the change it's covered. A power of attorney. Normally out. But what if she gives it to a bank or an insurance company? Then it's in. And the negotiable instruments. A cheque was always in. And a promissory note, given to a bank, payable on demand? Today that's in as well. And a promissory note from Raghu to his cousin? No, that one's still shut out. Go through them. Will. House sale. Cheque. Trust. A demand note to your bank. For which of them does the Act count? House, cheque, and the note to the bank. And if this Act says one thing, and an older Act says another? Which one goes first? This one, it overrides the others. Only copyright and patents stay untouched. A case, five marks. In Moodbidri, Lydia exports stone, and does everything by computer. One. She signs an invoice digitally. With which key? Her private one. Two. The buyer in Lisbon checks it. With which key? The public one. Three. She gives her bank a demand promissory note, electronically. Is that allowed today? Allowed, since twenty twenty-two. Four. She writes her will in an e-mail. Does that count? That doesn't count. Five. The port office doesn't want e-mails. Can she force it? No. Six short ones. One. The two keys. Which one's secret? The private one. Two. A signature with keys and hash is called? A digital signature. Three. Is a payment site an addressee? No, an intermediary. Four. The section for electronic governance? Six. Five. Does the Act count for somebody abroad? Yes. Six. The section that defines data? Two, one, o. So it's worth more than ink, says Nagaveni. With ink nobody would notice a changed comma. Tell me the two keys, the hash, the three yeses, and the papers for which it doesn't count. She signs with the private one, and I check with the public one. The hash shows every change. Records, signatures and contracts count. Wills and trusts don't, and most powers of attorney don't either. How often did you sign this week without ink? A code on the phone, a click, a finger? And how do you know, asks Nagaveni, that the public key at the door is really hers? Anybody could hang up a key and write Lydia on it. Kavya opens her mouth, and shuts it again."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

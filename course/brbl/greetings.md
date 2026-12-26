@@ -146,3 +146,15 @@
 | D08b | Five hundred rupees lie on Nagaveni's kitchen table, folded very small. Kavya's… | But he said best. | Shivamogga areca (Geetha, Prakash) |
 | D12 | Nagaveni counts the drawer twice. Five thousand's missing. That was me, says… | That's my cousin's driver, says Chandrappa. | Hubballi printing (Asma, Vinod) |
 | C30b | Rukmini has written it on the back of a bill. Interest on… | What is that extra amount for? | Kakkera Bank (Neelamma, Anwar) |
+| D31 | Ashok's already got the keys of the jeep in his hand. Six… | From when must he go? | Bidar shop ( Rafiq, Lata ) |
+| D34 | Nagaveni holds the phone against the light, as if there were a… | Kavya opens her mouth, and shuts it again. | Moodbidri export ( Lydia ) |
+| D20 | There are biscuit crumbs on the form. Mr. Pinto's written three names… | And I'd like to throw out the director. | Bhatkal fish ( X, Y, Z, K ) |
+| D02 | The town office has sent a draft. The bank guarantees that Nagaveni… | Priyanka looks at the notes. | Sirsi pepper (Bhagirathi, Prabhakar, Dinakar), ₹6 lakh |
+| D24 | Mrs. Fernandes is sitting in the aeroplane to Toronto. And Mr. Hebbar,… | Has he actually been to one single meeting? | Chamarajanagar silk ( Usha, Robert ) |
+| D31b | In the doorway of the little shed stands a cycle without a… | The clerk doesn't even look up. | Koppal rice mill ( Vani, Xavier ) |
+| D35b | On Tuesday Inspector Bano comes, with a notebook made of paper. That… | And beside the file there's an empty envelope. | Hosadurga hostel ( Vinay, Rosy ) |
+| D32b | Public Information Officer, it says on the little sign, under the dust.… | He hasn't got thirty days. | Lingasugur teacher ( Basamma ) |
+| D17 | Raghu has put his pen down. On the form there are little… | For lonely people there's a box, too. | Mr |
+| D10 | You should've looked, says the trader. Kavya bites her lip. She'd seen… | Do I need a company for this? | Bidar pumps (Zubeda, Anand) |
+| D25 | Five hands go up. The shed with the ovens is to be… | And not this. | Bhadravati steel ( Meenakshi ) |
+| D11 | We'd share, says Nagaveni. Her brother Chandrappa nods. He's got four lakh… | And Nagaveni says, but nobody talked about a wage. | Hospet granite (Shabnam, Mohan, Rita) |

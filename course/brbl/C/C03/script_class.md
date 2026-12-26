@@ -1,6 +1,6 @@
 # C03 · "Nine Women and a Sewing Machine" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/7.5/8/8; r2 Gemini 1 9/8/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 8 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 8 / 9 / 9 · Gemini 1 r3: 8 / 8 / 9 / 9 · Gemini 2 r5: 8.5 / 8 / 9 / 9; their points mended
 - Syllabus: C2.1, C2.2 (first half) — MSMED Act: who is micro, small, medium; supplier; working capital.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". MSME limits from 1 April 2025; MSMED (Amendment) Act, 2026 from 15 October 2026; old figures as traps only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Rukmini, jute bags, nine women (she); see `story_C.md` and `C_status.md`.
@@ -45,7 +45,7 @@ N008 · SIDBI. Since October twenty twenty-six, one more term was added to these
 N009 · Now the sizes. Two numbers count, always both. What the machines cost, and what one sells in a year. Micro is up to two and a half crore of machines, and ten crore of sales.
 > 3 B: "MICRO: machines ≤ ₹2.5 crore · turnover ≤ ₹10 crore"
 
-N010 · From there, always ten times as much gets you to small. So how much for the machines?
+N010 · Multiply both by ten, and you've got the limits for small. So how much for the machines?
 > 3 C: "SMALL: machines ≤ 2.5 × 10 = ?" · H: 5 s
 
 N011 · Twenty-five crore. And the sales?
@@ -111,7 +111,7 @@ N029 · And what if somebody has two workshops under the same PAN? Do you count 
 N030 · Together.
 > 4 C: "ADDED TOGETHER"
 
-N031 · Now with everything in it. A firm has machines for twenty-six crore. Of these, two are for clean water, and one's for research. What counts?
+N031 · Now with everything in it. A firm has machines for twenty-six crore. Of these, two crore are for clean water, and one crore for research. What counts?
 > 4 C: "Machines 26 · pollution control 2 · research 1 → 26 − 2 − 1 = ?" · H: 8 s
 
 N032 · Twenty-three. It sells for a hundred fifteen, and twenty of that goes abroad. What counts?
@@ -132,7 +132,7 @@ N035 · Not everybody who's in the law gets the shield of chapter five. There on
 N036 · It gets nothing from this chapter.
 > 5 C: "✗ MEDIUM is not a supplier"
 
-N037 · Besides, a body that markets the goods of micro or small firms—like a co-operative—also counts as a supplier. And goods, that's everything one can move. Except money, and except an actionable claim, that's a mere claim against somebody for money.
+N037 · Besides, a body that markets the goods of micro or small firms—like a co-operative—also counts as a supplier. And goods means everything that can be moved. Except money, and except an actionable claim, a mere right to get money from somebody.
 > 5 C: "Also: bodies selling the goods of micro and small firms · GOODS: movable, not money, not actionable claims"
 
 N038 · And from when does the clock run? From the day on which the mill accepts the bags. It has fifteen days to complain, and it must do so in writing. The mill looks at them, says nothing, puts them away. On the twentieth day it writes, the thread is too thin. Does that help it?
@@ -144,7 +144,7 @@ N039 · No, too late. And in truth Shivappa did say something on the third day, 
 N040 · No. So the bags count as accepted, and on the day when they came.
 > 5 C: "✗ DEEMED ACCEPTANCE = day of DELIVERY"
 
-N041 · And if he does write in time, and she mends the thread? Then the day counts on which it was mended. After the acceptance, fifteen days go by. The next day is called the appointed day. The bags came on the first of June. Which day is the appointed day?
+N041 · And if he does write in time, and she mends the thread? Then the day on which she's repaired it counts as the day of acceptance. After the acceptance, fifteen days go by. The next day is called the appointed day. The bags came on the first of June. Which day is the appointed day?
 > 5 C: "Accepted 1 June + 15 days = 16 June → APPOINTED DAY = ?" · H: 9 s
 
 N042 · The seventeenth of June. Fifteen full days bring you to the sixteenth, and then comes the next one. Next time you'll see what happens from then on.
@@ -234,7 +234,7 @@ N066 · One. Which chapter's about late payment?
 N067 · Five.
 > 9 C: "V"
 
-N068 · Two. A small enterprise, how much in machines at most?
+N068 · Two. A small enterprise. How much may its machines cost at most?
 > 9 C: "Q2. SMALL: machines ≤ ₹ ? crore" · H: 4 s
 
 N069 · Twenty-five crore.

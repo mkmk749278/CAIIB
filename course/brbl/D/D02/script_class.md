@@ -1,6 +1,6 @@
-# D02 · "Six Months Is Too Short" · CLASS EDITION (r1, with cue sheet)
+# D02 · "Six Months Is Too Short" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 9 / 9 · Gemini 2 r4: 8.5 / 8 / 9 / 8.5; their points mended
 - Syllabus: D1.3 — bank guarantee claim period, contingent contracts, performance, joint promisors.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · Mr. Sadashiva asks across the table, who promised what to whom, and for 
 
 ## A year at least
 
-N004 · You can't promise that you won't go to court, we had that last time. So you can't write either, after a week your right's gone. That'd be void.
+N004 · Last time we saw that nobody can promise never to go to court. So you can't write either, after a week your right is gone. That'd be void.
 > 2 C: "no agreement may cut short a person's RIGHT to claim ( section 28 ) → void"
 
 N005 · But for banks there's an exception. Otherwise old guarantees would lie in the drawer for ever. A bank may write, after this period it's over for good. Only the period mustn't be too short.
@@ -36,7 +36,7 @@ N007 · So is the draft with six months all right?
 N008 · No. One year is the minimum. Priyanka crosses out the six, and writes twelve.
 > 2 C: "✗ → not less than 1 YEAR = 12 MONTHS"
 
-N009 · A bank writes nine months, another fifteen. Which of these clauses holds?
+N009 · One bank writes nine months into its guarantee, another one fifteen. Which of these clauses is valid?
 > 2 C: "9 months / 15 months → holds = ?" · H: 4 s
 
 N010 · The fifteen.
@@ -69,7 +69,7 @@ N017 · And if he hears on Wednesday that the lorry fell into the river, does he
 N018 · No. From then on it's certain.
 > 3 C: "✗ over at once: it can't happen any more"
 
-N019 · If the sun rises in the west, I'll give you my moped. What's that worth, even if both believe in it?
+N019 · Somebody says, if the sun rises in the west, I'll give you my moped. What's this contract worth, even if both believe in it?
 > 3 C: ""if the sun rises in the WEST" → ?" · H: 4 s
 
 N020 · Nothing. If the event's impossible, it was dead from the start.
@@ -171,16 +171,16 @@ N048 · No. His heirs step into his place, with what he's left them.
 
 ## Two loose papers
 
-N049 · Before we do our case study, let's quickly clear two short, separate exam questions that were also sitting on Priyanka's desk that morning. The first. A mill insures the life of its best engineer. That's a keyman policy. If he dies, who gets the money? His widow, or the mill?
+N049 · Before the case, two more papers from the pile on Priyanka's desk. Both came in the exam. The first. A mill insures the life of its best engineer. That's a keyman policy. If he dies, who gets the money? His widow, or the mill?
 > 7 C: "KEYMAN INSURANCE: the firm insures its key person → money goes to ?" · H: 5 s
 
 N050 · The mill. It took out the policy, it pays the premium, and it gets the money. And it has to pay tax on it, too.
 > 7 C: "the EMPLOYER: owner, pays premium ( business expense ), receives · TAXABLE"
 
-N051 · The second. Somebody's signed a loan paper in Dubai and brings it to India. It isn't stamped yet. How long does he have to get it stamped in India — thirty days, or three months?
+N051 · The second paper. Somebody's signed a loan paper in Dubai and brings it to India. It isn't stamped yet. How long does he have to get it stamped in India — thirty days, or three months?
 > 7 C: "paper signed ABROAD, brought to India → stamp within 30 DAYS or 3 MONTHS?" · H: 5 s
 
-N052 · Three months, from the day on which it arrives. Many tick thirty days.
+N052 · Three months, from the day on which it arrives in India. Many tick thirty days.
 > 7 C: "3 MONTHS from first receipt in India ( Stamp Act, section 18 )"
 
 

@@ -1,6 +1,6 @@
-# D20 · "Mr. Pinto Wants a Share" · CLASS EDITION (r1, with cue sheet)
+# D20 · "Mr. Pinto Wants a Share" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r4: 8.5 / 8.5 / 9 / 9 · Gemini 2 r5: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D20.1 to D20.4 — members of a company: becoming, who can't, ceasing, register of members.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Mr. Pinto (he), his son of 16, his brother's firm Pinto Brothers; Tengina Foods; see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · How many of the three can be? Today you'll sort people at a door. Who co
 
 ## Three ways in
 
-N004 · How did Raghu become a member? He signed the memorandum. From the day on which the company's born he's in, without asking.
+N004 · How did Raghu become a member? He signed the memorandum. From the day on which the company's registered he's a member, and nobody has to ask him.
 > 2 C: "1. SIGNED the MEMORANDUM → member from REGISTRATION"
 
 N005 · Mr. Pinto comes later. He needs two things. He's got to say yes in writing. And?
@@ -39,7 +39,7 @@ N007 · He's signed, but his name isn't in there yet. Is he a member?
 N008 · No. It needs both.
 > 2 C: "✗ needs BOTH"
 
-N009 · And in a big company where the shares only live in a computer? There the depository has the list. Whoever stands there as beneficial owner is a member.
+N009 · And in a big company where the shares are electronic? There the depository has the list. Whoever stands there as beneficial owner is a member.
 > 2 C: "3. BENEFICIAL OWNER in the DEPOSITORY's records = member"
 
 
@@ -135,7 +135,7 @@ N036 · The form's got lost. Is all lost?
 N037 · No. The company may still register it, against an indemnity.
 > 5 C: "✓ may register against an INDEMNITY"
 
-N038 · But suppose Mr. Pinto dies. Nobody signs a sale there. His shares go over by the law. Is that a transfer, or a transmission?
+N038 · But suppose Mr. Pinto dies. Nobody signs a sale there. His shares pass on by law. Is that a transfer, or a transmission?
 > 5 C: "DEATH or insolvency: shares pass by LAW = ?" · H: 4 s
 
 N039 · Transmission.
@@ -189,7 +189,7 @@ N053 · From a private company he's got thirty days after the refusal. If they n
 N054 · May a public company refuse at all, just because it doesn't like him?
 > 6 C: "PUBLIC company refuses without good reason → ?" · H: 4 s
 
-N055 · No. Its shares go freely from hand to hand.
+N055 · No. Its shares are freely transferable.
 > 6 C: "✗ shares FREELY transferable"
 
 
@@ -294,7 +294,7 @@ N087 · Three. Certificate after a transfer?
 N088 · One month.
 > 9 C: "1 MONTH"
 
-N089 · Four. Can a firm be a member of a charity company?
+N089 · Four. Can a firm be a member of a section eight company, the one for charity?
 > 9 C: "Q4. = ?" · H: 4 s
 
 N090 · Yes.

@@ -39,13 +39,13 @@ N007 · Second, somebody pays with her card at three in the morning, in a town w
 N008 · Third, she writes at night, my card is gone. Somebody answers at once, in Tamil, and blocks it. A person?
 > 2 C: "3 answers day and night, many languages, blocks the card = ?" · H: 4 s
 
-N009 · A chatbot. Its great-grandmother you know already, ELIZA.
+N009 · A chatbot. The very first one was called ELIZA, in the sixties. You met her when we talked about how it all began.
 > 2 C: "CHATBOT, VOICEBOT"
 
 N010 · And fourth, it warns early. A firm pays its G-S-T late. A supplier takes it to court. The money comes in more slowly. It isn't a bad loan yet. But a red lamp lights up. That's an early warning signal.
 > 2 C: "4 EARLY WARNING SIGNALS: before the account becomes SMA or NPA"
 
-N011 · Two words in this corner sound alike. If the bank uses machines to keep to the rules, that's RegTech. If R-B-I uses machines to watch over the banks, it's supervision. What's that called, then?
+N011 · Now two terms that sound nearly the same. If the bank uses machines to keep to the rules, that's RegTech. If R-B-I uses machines to watch over the banks, it's supervision. What's that called, then?
 > 2 C: "bank keeps rules by machine = REGTECH · regulator watches banks by machine = ?" · H: 5 s
 
 N012 · SupTech. From supervisor.
@@ -90,7 +90,7 @@ N023 · They all sell at once. Then prices fall within minutes. A flash crash.
 
 ## Seven sentences from R-B-I
 
-N024 · And who says what's allowed? In August twenty twenty-five a committee of R-B-I handed in its report. The chair was Doctor Pushpak Bhattacharyya. It's got a nice short name, FREE-A-I.
+N024 · With machines that lend and trade at this speed, somebody has to make rules for the banks. In August twenty twenty-five a committee of R-B-I handed in its report. The chair was Doctor Pushpak Bhattacharyya. It's got a nice short name, FREE-A-I.
 > 4 C: "FREE-AI REPORT, 13 AUGUST 2025 · DR. PUSHPAK BHATTACHARYYA · "Framework for Responsible and Ethical Enablement of AI""
 
 N025 · It has seven principles, and they're called sutras. It has six pillars, and twenty-six recommendations.
@@ -108,10 +108,13 @@ N029 · What's in the seven? You can work them out from the tailor. He must be a
 N030 · The third is about courage. The bank should try out new things. The report says, innovation over restraint. The guidance puts it more carefully, innovation with safeguards.
 > 4 C: "3 INNOVATION over restraint ( 2025 ) → INNOVATION WITH SAFEGUARDS ( 2026 )"
 
-N031 · The fourth, everybody's treated alike. The fifth, somebody answers for it. The sixth, you can understand why. And the seventh? Safe, resilient, and sustainable. Which of these seven did the letter to the tailor break first of all?
-> 4 C: "4 FAIRNESS · 5 ACCOUNTABILITY · 6 UNDERSTANDABLE by design · 7 SAFETY, resilience · letter without a reason → breaks ?" · H: 7 s
+N031 · The fourth is fairness, everybody's treated alike. The fifth is accountability, somebody answers for it. The sixth is called understandable by design. You can see why it decided so. The seventh is safety. It works today and still works in ten years.
+> 4 C: "4 FAIRNESS and EQUITY · 5 ACCOUNTABILITY · 6 UNDERSTANDABLE BY DESIGN · 7 SAFETY, RESILIENCE, SUSTAINABILITY"
 
-N032 · The sixth. Nobody understands it.
+N031a · The tailor's letter says no, and nobody knows why. Which principle does that break?
+> 4 C: "the letter: NO, and no reason → which SUTRA?" · H: 7 s
+
+N032 · The sixth. It has to be understandable.
 > 4 C: "6 UNDERSTANDABLE BY DESIGN"
 
 N033 · Whom does the guidance cover? Not only banks. Also the firm that built the program, and the one that supplies the model. All of them in the chain. And it covers every kind of machine, the more dangerous, the more strictly.
@@ -156,8 +159,8 @@ N044 · So give each its name. Postal code instead of caste. An old model in a n
 N045 · Proxy, drift, deepfake.
 > 5 C: "PROXY · DRIFT · DEEPFAKE"
 
-N046 · And can a machine ever be morally responsible? A philosopher called Moor made four steps. A thing that does harm or good. A thing into which safety's been built. A thing that follows moral rules. And only on the fourth step stands somebody with a conscience. Who?
-> 5 C: "JAMES MOOR, 4 steps: impact · built-in safety · follows rules · FULL ETHICAL AGENT = ?" · H: 5 s
+N046 · So people answer for what machines do. The exam once took this further. Can a machine itself be moral? A philosopher called Moor put them on four levels. The first only has effects, good or bad, like a clock that wakes you. In the second, somebody has built safety in, like the brake in a lift. The third works with moral rules by itself. And on the fourth stands somebody with a conscience. Who?
+> 5 C: "JAMES MOOR, 4 steps: impact · built-in safety · follows rules · FULL ETHICAL AGENT = ?" · H: 6 s
 
 N047 · A person. No machine to this day.
 > 5 C: "only HUMANS"
@@ -165,13 +168,13 @@ N047 · A person. No machine to this day.
 
 ## And tomorrow?
 
-N048 · What's still to come? Three steps. Narrow A-I can do one kind of work. General A-I could do everything that you can. Super A-I would be cleverer than all of us. The chat program that writes poems and calculates, on which step is it?
+N048 · And how clever can they get? For that there's another list, with three stages. Narrow A-I can do one kind of work. General A-I could do everything that you can. Super A-I would be cleverer than all of us. The chat program that writes poems and calculates, at which stage is it?
 > 6 C: "1 NARROW · 2 GENERAL ( AGI ) · 3 SUPER ( ASI ) · chat program = ?" · H: 5 s
 
 N049 · On the first—even though it looks as if it could do everything, in the exam it still counts as Narrow A-I.
 > 6 C: "still NARROW AI"
 
-N050 · AI is also moving physically closer to the device. If the program runs in the dryer itself, and not far away in a large computer, that's called edge A-I. What's good about it?
+N050 · AI is also moving physically closer to the device. If the program runs inside your phone or the card machine itself, and not far away in a large computer, that's called edge A-I. What's good about it?
 > 6 C: "EDGE AI: runs ON the device → 2 gains?" · H: 6 s
 
 N051 · It is fast, and your data stays on the device.
@@ -246,10 +249,10 @@ N071 · Three. R-B-I looks through the data of the banks by machine. RegTech or 
 N072 · SupTech.
 > 8 C: "SUPTECH"
 
-N073 · Four. Is a robo-advisor used in banking, yes or no, and does it work with a person in between?
+N073 · Four. A robo-advisor in its pure form. Is there a person in between?
 > 8 C: "Q4. = ?" · H: 5 s
 
-N074 · Yes, and in its pure form without one.
+N074 · No. It's used in banking, and it works without one.
 > 8 C: "YES · without human intervention"
 
 N075 · Five. A firm pays its tax late, and a supplier takes it to court. What are such signs called?
@@ -276,5 +279,5 @@ N080 · It lends, it catches thieves, it answers and it warns. The seven begin w
 N081 · Ask in your own branch today, which decision does a machine make here? And who'd sign for it?
 > 9 C: "Your task: 1 machine decision in your branch → who answers for it?"
 
-N082 · They calculated it again by hand, and the tailor got his loan. Two weeks later Kabir comes with a pen drive in his hand. A thousand dryers have been sending numbers for three months, he says. It's all on here. And I don't know what to ask it.
+N082 · A person looked at the tailor's file, and he got his loan. Two weeks later Kabir comes with a pen drive in his hand. A thousand dryers have been sending numbers for three months, he says. It's all on here. And I don't know what to ask it.
 > 9 C: "Next time: BUSINESS ANALYTICS: 4 questions to a heap of numbers"

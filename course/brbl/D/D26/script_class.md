@@ -102,7 +102,7 @@ N028 · No. Human beings only.
 N029 · But a company may be an ordinary partner?
 > 3 C: "COMPANY as an ordinary PARTNER → allowed?" · H: 4 s
 
-N030 · Yes.
+N030 · Yes. A person or a body corporate. An ordinary partnership firm is neither, so a firm can't be one.
 > 3 C: "✓ any INDIVIDUAL or BODY CORPORATE"
 
 N031 · And number four. One of these two must've been in India for how many days in the year? A hundred twenty.
@@ -155,6 +155,12 @@ N045 · If all the partners are companies, who act as the designated partners?
 
 N046 · Two people whom they send.
 > 4 C: "2 individuals as their NOMINEES"
+
+N046a · And if somebody new wants to come in later? They look into their agreement. If it says nothing, everybody has to agree. Then the new one signs that he's willing, and the Registrar hears of it within thirty days.
+> 4 C: "NEW PARTNER: by the AGREEMENT · if silent, ALL agree · written consent · Registrar in 30 DAYS"
+
+N046b · And one more question about a silent agreement. A partner acts honestly in the usual business, and pays something out of his own pocket. The LLP has to give it back to him. The Act says so in its First Schedule.
+> 4 C: "agreement SILENT: the LLP INDEMNIFIES a partner for payments in GOOD FAITH, ordinary business ( First Schedule )"
 
 
 ## Who can't
