@@ -44,7 +44,7 @@ N008 · But each region had its own office. And since January twenty twenty it h
 
 > 1 C: "Regional centres · DISCONTINUED in January 2020"
 
-N009 · You still meet it in old questions. If a bank was late, it paid the repo rate plus two per cent.
+N009 · You still meet E-C-S in old exam questions: if a bank was late in settling, it had to pay a penalty of the RBI repo rate plus two per cent.
 
 > 1 C: "Late credit: REPO RATE + 2 % (asked 4 times)"
 
@@ -82,7 +82,7 @@ N017 · Yes.
 
 > 1 C: "Yes, all days"
 
-N018 · If a NACH payment fails to reach the receiver, the money must be reversed within one day after the transaction day, after that, the bank pays a hundred rupees a day as compensation.
+N018 · If a NACH payment fails to reach the receiver, the money must be reversed within one day after the transaction day; after that, the bank pays a hundred rupees a day as compensation.
 
 > 1 C: "Not credited → back within T + 1 · then Rs 100 a DAY"
 
@@ -96,7 +96,7 @@ N020 · No. You must have allowed it, once, in writing or in the app. This permi
 
 > 1 C: "MANDATE: the customer's permission for debits"
 
-N021 · The mandate goes a small round. The bank of the company that collects sends it off. That one is called the sponsor bank.
+N021 · The mandate takes a short route: the collecting company's bank sends it off, and that bank is called the sponsor bank.
 
 > 1 C: "1. SPONSOR bank (of the company) sends it"
 
@@ -126,7 +126,7 @@ N027 · The finance company's bank, because it collects.
 
 ## Money from the government
 
-N028 · Honnamma in the village gets money from the government for her gas. The office does not know her account. It only knows her Aadhaar number.
+N028 · NACH also helps with government transfers: take Honnamma in the village, who gets her gas subsidy even though the office does not know her account and only has her Aadhaar number.
 
 > 1 C: "Government knows only the AADHAAR number"
 
@@ -210,7 +210,7 @@ N047 · Above it stands a subsidiary of N-P-C-I, called N-P-C-I Bharat Bill Pay,
 
 > 1 C: "Run by NPCI BHARAT BILLPAY LTD (NBBL), subsidiary of NPCI"
 
-N048 · It settles between all, and it guarantees that the money arrives.
+N048 · It settles the payments between all the banks and billers, and it guarantees that the money arrives.
 
 > 1 C: "Central unit: CLEARING and GUARANTEED SETTLEMENT"
 
@@ -218,7 +218,7 @@ N049 · Below it are the operating units, banks and others, who bring in the cus
 
 > 1 C: "OPERATING UNITS (BBPOUs): banks and non-banks"
 
-N050 · They no longer need a separate permission from RBI. But one that is not a bank must keep the customers' money in a separate account, only for this.
+N050 · They no longer need separate permission from RBI, though any operating unit that is not a bank must keep customers' money in a separate account meant only for this.
 
 > 1 C: "Banks, payment aggregators: no separate RBI authorisation · non-banks: ESCROW account"
 

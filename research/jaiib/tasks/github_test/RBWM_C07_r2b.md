@@ -102,7 +102,7 @@ Marketing research has a question, a beginning, and an end.
 
 For example, how have the buying habits of people changed? The paper has asked this, and the answer is marketing research.
 
-Some companies do only such research. O-R-G, MARG and I-M-R-B are the names in the paper.
+Some companies do only such research. O-R-G, MARG and I-M-R-B are the names that past exams asked for.
 
 The Central Statistical Office is not one of them. It is an office of the government.
 

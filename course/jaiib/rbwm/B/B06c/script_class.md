@@ -154,7 +154,7 @@ N034 · Since the first of November twenty twenty-five, she can name up to four.
 
 > 1 C: "Since 1 NOVEMBER 2025: up to FOUR nominees"
 
-N035 · The Act was passed in April of that year, but this nomination rule took effect in November. The exam likes to mix up those two dates.
+N035 · The amendment was passed in April of that year, while this nomination rule took effect in November. The exam likes to mix up those two dates.
 
 > 1 C: "Act notified 15 April 2025 · nomination in force from 1 NOVEMBER 2025"
 
@@ -192,7 +192,7 @@ N043 · And you can always change your mind. You can make a nomination, cancel i
 
 ## When somebody has died
 
-N044 · What happens with this name when the worst comes? A depositor has died, and the family brings the papers. How long may the bank take to pay?
+N044 · Now, what happens with this nomination if the depositor passes away? A depositor has died, and the family brings the papers. How long may the bank take to pay?
 
 > 1 C: "Claim after a death"
 
@@ -242,7 +242,7 @@ N055 · If a cheque has two lines across it, it is a crossed cheque, and the mon
 
 > 1 C: "CROSSED cheque → only into an account"
 
-N056 · And a man would like to buy a draft of sixty thousand, with cash. No. From fifty thousand on, only through an account.
+N056 · And a man wants to buy a demand draft of sixty thousand rupees in cash. No, from fifty thousand rupees onwards, it must be bought through an account.
 
 > 1 C: "DRAFT of Rs 50,000 and above: NOT for cash"
 
@@ -272,7 +272,7 @@ N062 · Now some practice. In Kottarakkara, Noufal opens the post for Ithikkara 
 
 > 1 C: "Case: Ithikkara Commercial Bank, Kottarakkara · Noufal"
 
-N063 · A sailor has not used his account for three years. He asks for it back on Monday. By when must it be awake?
+N063 · A sailor has not used his account for three years. He asks to reactivate it on Monday. By when must it be active again?
 
 > 1 C: "Q1. Inoperative, asked on Monday → active by?" · H: 7 s
 
@@ -352,7 +352,7 @@ N081 · The letter lies open. Before we finish, let us check three things from m
 
 > 1 C: "Memory 1: with shares in per cent = ?" · H: 6 s
 
-N082 · The simultaneous one. Two. How many years until a deposit is unclaimed?
+N082 · The simultaneous one. Two. After how many years is a deposit treated as unclaimed?
 
 > 1 C: "Memory 2: unclaimed after?" · H: 5 s
 

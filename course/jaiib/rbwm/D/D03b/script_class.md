@@ -72,7 +72,7 @@ N014 · The fund calculates it again on every business day.
 
 N015 · A week later one unit costs twelve rupees fifty. Shalini invests two thousand rupees. How many units does she get?
 
-> 1 C: "Rs 2,000 ÷ Rs 12.50 = ?" · H: 9 s
+> 1 C: "Rs 2,000 ÷ Rs 12.50 = ?" · H: 16 s
 
 N016 · A hundred and sixty units.
 
@@ -122,7 +122,7 @@ N026 · A debt fund buys bonds, and it is calmer.
 
 > 1 C: "DEBT fund: bonds"
 
-N027 · A hybrid fund buys both. It suits somebody who wants a regular income and some growth.
+N027 · A hybrid fund buys both. It suits somebody who wants a regular income and some growth. If most of its money is in bonds, it is called a conservative hybrid fund.
 
 > 1 C: "HYBRID (balanced): regular INCOME + some GROWTH (asked)"
 
@@ -154,7 +154,7 @@ N034 · A retired teacher wants safety, and a regular income. What suits her?
 
 > 1 C: "Retired teacher: safety, regular income → ?" · H: 6 s
 
-N035 · A conservative hybrid fund, with mostly bonds.
+N035 · A conservative hybrid fund. Mostly bonds for the safety, and a few shares for the growth.
 
 > 1 C: "Conservative hybrid / debt fund"
 
@@ -168,7 +168,7 @@ N037 · For that the money is locked for three years. This is the shortest lock-
 
 > 1 C: "LOCKED for 3 YEARS from allotment (asked 10 times) · shortest among tax savers"
 
-N038 · You can deduct up to one and a half lakh a year, but only if you have chosen the old tax regime.
+N038 · You can deduct up to one and a half lakh a year from your taxable income, but only if you have chosen the old tax regime.
 
 > 1 C: "Deduction up to Rs 1.5 LAKH · only in the OLD tax regime · monthly plan: each instalment has its own 3 years"
 
@@ -198,7 +198,7 @@ N044 · Three hundred. Two hundred from January, and a hundred from February.
 
 > 1 C: "200 + 100 = 300"
 
-N045 · She paid four thousand rupees for three hundred units. So her average price is thirteen rupees thirty-three, and not fifteen.
+N045 · She paid four thousand rupees for three hundred units. So her average price comes down to thirteen rupees thirty-three, and not fifteen, which is the simple average of ten and twenty.
 
 > 1 C: "4,000 ÷ 300 = Rs 13.33"
 
@@ -216,7 +216,7 @@ N048 · If you leave early, there may still be an exit load.
 
 > 1 C: "EXIT LOAD: possible, if you leave early"
 
-N049 · And every year the fund takes a percentage for its work. This is the total expense ratio. You do not see it on a bill, so you must ask for it.
+N049 · And every year the fund takes a small percentage for its work, called the total expense ratio. You never see it on a separate bill, so you should check it before you invest.
 
 > 1 C: "TOTAL EXPENSE RATIO (TER): yearly cost, % of the fund"
 
@@ -262,9 +262,9 @@ N059 · It is regulated by SEBI, not by RBI.
 
 > 1 C: "Regulator: SEBI"
 
-N060 · By the rules, such a trust has at least two hundred investors and fifty crore rupees, and at least eighty per cent of its money is in property.
+N060 · Such a trust needs at least two hundred investors, and it must collect at least fifty crore rupees. And at least eighty per cent of its money must be in finished buildings that earn rent.
 
-> 1 C: "At least 200 investors · Rs 50 CRORE · 80 % in real estate"
+> 1 C: "At least 200 investors · Rs 50 CRORE · 80 % in completed, rent-earning property"
 
 N061 · Who regulates such a trust, RBI or SEBI?
 

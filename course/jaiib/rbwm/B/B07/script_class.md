@@ -82,9 +82,9 @@ N017 · For his Indian income, like rent from Davanagere, in an N-R-O, Non-Resid
 
 > 1 C: "NRO: 7 DAYS · Indian income · interest is taxed"
 
-N018 · And if he wants to keep it in dollars, there is F-C-N-R, the foreign currency deposit.
+N018 · And if he wants to keep it in dollars, there is the Foreign Currency Non-Resident deposit, F-C-N-R. At least one year, and at most five.
 
-> 1 C: "FCNR(B): deposit kept in FOREIGN CURRENCY"
+> 1 C: "FCNR(B): deposit kept in FOREIGN CURRENCY · 1 to 5 YEARS"
 
 N019 · Three deposits. Four days, eight months in N-R-E, nine years at home. Which of them are possible?
 
@@ -104,7 +104,7 @@ N022 · Is he sixty already? Then a little more. Senior citizens may get a highe
 
 > 1 C: "SENIOR CITIZEN: higher rate possible"
 
-N023 · He says, fifty-eight. But my wife is sixty-one. Then put her name first, says Rahmath, and we both know what she thinks.
+N023 · He says, fifty-eight. But my wife is sixty-one. Then put her name first, says Rahmath. Most banks go by the age of the first holder, and she gets the higher rate.
 
 > 1 C: "His wife is 61"
 
@@ -128,7 +128,7 @@ N028 · Regional rural banks and payments banks are not allowed to offer green d
 
 > 1 C: "Not for RRBs, local area banks, payments banks"
 
-N029 · A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed?
+N029 · Now back to the floating rate for one check. A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed?
 
 > 1 C: "Floating deposit linked to the bank's own rate → allowed?" · H: 6 s
 
@@ -162,7 +162,7 @@ N036 · One lakh four thousand and forty. The forty rupees are the interest on t
 
 > 1 C: "1,04,040"
 
-N037 · In a formula, you take one plus the quarterly rate, multiply it by itself for as many quarters as there are, and then multiply by the deposit amount.
+N037 · In a formula, you take one plus the quarterly rate, raise it to the power of the number of quarters, and then multiply by the deposit amount.
 
 > 1 C: "A = P × (1 + r ÷ 4) ^ (number of quarters)"
 
@@ -196,7 +196,7 @@ N044 · For her there is the recurring deposit. The same amount every month, for
 
 > 1 C: "RECURRING DEPOSIT (RD): fixed amount every month, usually 6 months to 10 years"
 
-N045 · It is a term deposit too, with the same rules. And tax is taken from it like from any other.
+N045 · It is a term deposit too, with the same basic rules. And its interest is taxable, just like the interest on Siddappa's deposit.
 
 > 1 C: "RD = a TERM deposit · TDS applies too"
 
@@ -234,7 +234,7 @@ N053 · Three thousand rupees. She has paid in forty-eight thousand, and gets fi
 
 ## Two in one
 
-N054 · Siddappa has one worry left. If my tractor breaks down tomorrow, I need money at once. Then take the two in one account, says Chethan, our sales officer.
+N054 · Nayana is settled. But her uncle has one worry left. If my tractor breaks down tomorrow, I need money at once. Then take the two in one account, says Chethan, our sales officer.
 
 > 1 C: "2-IN-1 ACCOUNT = savings + fixed deposit linked"
 
@@ -246,7 +246,7 @@ N056 · And if you need more than there is in the account, some of the deposit c
 
 > 1 C: "REVERSE SWEEP: comes back when needed"
 
-N057 · Usually the deposits that were created last are broken first.
+N057 · Usually, the most recent fixed deposit is broken first, so the older ones can keep earning interest undisturbed.
 
 > 1 C: "Often LIFO: last in, first out"
 
@@ -288,7 +288,7 @@ N066 · A bulk deposit.
 
 > 1 C: "Bulk deposit"
 
-N067 · Mr Mohan, the manager, writes on a poster, your money grows by eighteen per cent. Below it, in small print, there is nothing else written. What is missing?
+N067 · Mr Mohan, the manager, puts up a poster, your money grows by eighteen per cent. Nothing else is written on it. What is missing?
 
 > 1 C: "Q4. "Grows by 18 %" → what is missing?" · H: 7 s
 

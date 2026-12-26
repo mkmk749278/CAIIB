@@ -1,6 +1,6 @@
 # B10 · "What Is This Job Worth?" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika). · r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika). · r2: 9 / 9 / 9 / 9 · second listen before recording, 26 Dec 2026, r8: 9 / 9 / 9 / 9, mended
 
 - Plan: Unit B4.1 & B4.2 · Course order: B09 → B10 → B10b.
 
@@ -181,7 +181,7 @@ N034a · But how does Lokesh know what other banks pay for the same seat? He ask
 
 > 1 C: "Benchmarking pay: salary survey = most popular, most reliable (asked)"
 
-N034b · While we are on market pay, watch one quick exam pairing on pay words: older papers pair wages with the unskilled worker, salary with the clerk and the supervisor, and remuneration with top management. A paper gave four pairs, and the wrong one was: supervisor, remuneration.
+N034b · While we are on market pay, watch one quick exam pairing on pay words: older papers pair wages with the unskilled worker, salary with the clerk and the supervisor, and remuneration with top management. A paper gave four such pairs and asked for the wrong one. It was supervisor with remuneration.
 
 > 1 C: "Unskilled → wages · Clerical, supervisory → salary · Top management → remuneration"
 
@@ -236,11 +236,11 @@ N045a · The four old Acts are asked by name: Payment of Wages, Minimum Wages, P
 
 > 1 S: four old files going into one new file "Code on Wages 2019: Payment of Wages 1936 · Minimum Wages 1948 · Payment of Bonus 1965 · Equal Remuneration 1976"
 
-N045b · Three rules from these old Acts live on in the Code. Monthly wages must be paid by the seventh of the next month. All the cuts together can't be more than half of the wages. And overtime is paid at double the normal rate.
+N045b · Three rules from these old Acts live on in the Code. Monthly wages must be paid by the seventh of the next month. All the deductions together cannot be more than half of the wages. And overtime is paid at double the normal rate.
 
 > 1 C: "Pay by the 7th of next month · deductions at most 50 % · overtime at least 2 × normal rate"
 
-N045c · And minimum wages must be looked at again, at the latest every five years. Watch one more exam trap: if a question asks whether compensation is governed by the Payment of Wages Act, the Payment of Bonus Act, or the Industrial Disputes Act, the answer is all of them, because the Industrial Disputes Act covers layoff and retrenchment pay.
+N045c · And minimum wages must be reviewed or revised at least once in five years. Watch one more exam trap: if a question asks whether compensation is governed by the Payment of Wages Act, the Payment of Bonus Act, or the Industrial Disputes Act, the answer is all of them, because the Industrial Disputes Act covers layoff and retrenchment pay.
 
 > 1 C: "Minimum wage revised within 5 years · Compensation: Wages Act + Bonus Act + Industrial Disputes Act (lay-off, retrenchment) = all"
 
@@ -376,7 +376,7 @@ N076 · Our Raipur payroll table lists four staff — Harish, Bharti, Charan, an
 
 N077 · Question one of five. What is Mahanadi Bank's year-on-year Operating Profit growth percentage? Work it on your calculator, and stop me if you need longer.
 
-> 1 N: "Case Q1: Operating Profit ₹1,200 cr → ₹1,350 cr → YoY growth (%)?" · H: 10 s
+> 1 N: "Case Q1: Operating Profit ₹1,200 cr → ₹1,350 cr → YoY growth (%)?" · H: 18 s
 
 N078 · One thousand three hundred fifty minus one thousand two hundred is one hundred fifty crore. Divide one hundred fifty by one thousand two hundred and multiply by one hundred: twelve point five per cent.
 
@@ -450,7 +450,7 @@ N094 · Nil. Below five per cent Operating Profit growth pays zero days, even wi
 
 ## Close
 
-N095 · Pause with the blank board for a moment and trace Pranav's afternoon in Bhopal: listening tools, four ways to price a seat, four rungs of the wage ladder, three pay words plus Compa-Ratio, and the PLI slabs.
+N095 · Pause for a moment, with your notes closed, and trace Pranav's afternoon in Bhopal: listening tools, four ways to price a seat, four rungs of the wage ladder, three pay words plus Compa-Ratio, and the PLI slabs.
 
 > 1 S: blank 5-branch Mind Map "Bhopal Branch · Compensation & Feedback" · H: 15 s
 

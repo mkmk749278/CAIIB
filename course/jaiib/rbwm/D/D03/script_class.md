@@ -168,7 +168,7 @@ N037 · If you buy a policy and regret it, you have thirty days to give it back.
 
 > 1 C: "FREE LOOK: 30 DAYS (policies of 1 year or more; old: 15)"
 
-N038 · In health insurance, after five years the company can refuse a claim only for fraud. Earlier it was eight years.
+N038 · In health insurance, once a policy has run for five years, the company can refuse a claim only for fraud, whereas earlier that period was eight years.
 
 > 1 C: "HEALTH: after 60 MONTHS no refusal, except fraud (old: 8 years)"
 
@@ -176,7 +176,7 @@ N039 · On individual life and health premiums there is no G-S-T any more, since
 
 > 1 C: "Individual LIFE and HEALTH premiums: NO GST since 22 September 2025 (old: 18 %)"
 
-N040 · And foreign investors may now own up to a hundred per cent of an insurance company.
+N040 · And one more recent rule change for the exam: foreign investors may now own up to a hundred per cent of an insurance company.
 
 > 1 C: "FOREIGN capital: up to 100 % (old: 74 %)"
 
@@ -214,7 +214,7 @@ N048 · An old man has savings of forty lakh, and nobody depends on his income. 
 
 > 1 C: "Q3. No dependants → needs life cover?" · H: 6 s
 
-N049 · Hardly. Life insurance protects those who live on your income.
+N049 · No. Life insurance is meant to protect people who depend on your income.
 
 > 1 C: "Little need"
 

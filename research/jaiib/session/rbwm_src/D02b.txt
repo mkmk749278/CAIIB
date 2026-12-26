@@ -28,14 +28,14 @@ It falls. || Falls
 Two bonds. One has two years left, the other has twenty. Which price falls more? || 2 years left · 20 years left → which falls more? || 5
 The one with twenty years. || 20 years
 But if she keeps her bond until it matures, the seesaw does not hurt her. She gets her hundred rupees back. || Held to maturity: face value
-And if you want to know what a bond really earns until the end, with the price that you paid and all the coupons, you look at the yield to maturity. || YIELD TO MATURITY (YTM): total yearly return if held to the end
+And if you buy a bond at a higher or lower market price and want to know what it really earns until the end, combining that price and all the coupons, you look at the yield to maturity. || YIELD TO MATURITY (YTM): total yearly return if held to the end
 ## The state as debtor
 Is there also a danger that the government does not pay? In its own rupees, no. So a government security has no default risk. || GOVERNMENT SECURITY: NO DEFAULT risk (in rupees)
 It has only interest rate risk, the seesaw. || Only INTEREST RATE risk
 Where can she buy one? Directly from RBI, on the internet. The scheme is called RBI Retail Direct, and she opens an account there. || RBI RETAIL DIRECT: a RETAIL DIRECT GILT (RDG) account with RBI
 She can start with ten thousand rupees. || Minimum: Rs 10,000 (gold bonds: 1 gram)
 And is the interest tax-free, because it comes from the government? Many people think so. But no, it is taxable. || TAX-FREE? NO: interest is TAXABLE (asked 3 times)
-There was once a savings bond of the government with seven point seven five per cent. It was sold from January twenty eighteen to May twenty twenty, from one thousand rupees upwards, and the word taxable was even in its name. || 7.75 % SAVINGS (TAXABLE) BONDS, 2018: 10 January 2018 to 28 May 2020 · from Rs 1,000 · minors through guardians
+Exams still ask about an older government savings bond at seven point seven five per cent, sold from January twenty eighteen to May twenty twenty from one thousand rupees upwards, which even had the word taxable in its name. || 7.75 % SAVINGS (TAXABLE) BONDS, 2018: 10 January 2018 to 28 May 2020 · from Rs 1,000 · minors through guardians
 The savings bond that followed it has a floating rate, a rate that changes. || Now: FLOATING RATE SAVINGS BONDS, 2020 (Taxable)
 A neighbour says, government bonds are always tax-free. Is he right? || "Government bonds are always tax-free" → ? || 5
 No. The interest is taxable. || Wrong
@@ -55,7 +55,7 @@ Thirty-six rupees. || Rs 36
 ## Companies borrow too
 Companies borrow in the same way, to build a new factory or to repay old debts. Those are corporate bonds. || CORPORATE BOND: to expand, repay debt, fund a project
 If a bond is sold in small pieces to people like you and me, it is called a retail bond. || RETAIL BOND: small pieces for individual investors
-And there is a strange one, the perpetual bond. It has no maturity date. It pays interest for ever, and only the company may call it back one day. || PERPETUAL BOND: NO MATURITY · issuer may call it (e.g. banks' AT1)
+And there is a strange one, the perpetual bond. It has no maturity date, so it pays interest for ever, and only the company has the right to buy it back one day. || PERPETUAL BOND: NO MATURITY · issuer may call it (e.g. banks' AT1)
 A bond pays eight per cent, and it has no date on which you get your money back. What is it called? || 8 % for ever, no end date → ? || 5
 A perpetual bond. || Perpetual bond
 ## The caterpillar
@@ -66,7 +66,7 @@ And when she converts, the company has less debt, and one more shareholder. || A
 There are three kinds of convertible bonds, and the difference is who decides. || WHO DECIDES?
 In a regular convertible, the investor decides. She may convert, but she does not have to. || REGULAR: the INVESTOR may
 In a mandatory convertible, nobody decides. On a fixed day it must become shares. || MANDATORY: MUST become shares
-And in a reverse convertible, the company decides. It will give her shares when their price has fallen. || REVERSE: the COMPANY decides · pays in shares when they have fallen
+And in a reverse convertible, the company decides, so it will hand her shares when their price has fallen instead of paying back cash. || REVERSE: the COMPANY decides · pays in shares when they have fallen
 That is bad for her, so this bond pays a higher coupon. || So a HIGHER coupon
 A bond pays eleven per cent, and at the end the company may give shares instead of money. Which kind is it? || 11 %, company may repay in shares → which? || 6
 A reverse convertible. || Reverse convertible

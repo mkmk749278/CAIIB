@@ -23,7 +23,7 @@ RBI watches. But who builds? Most of them were built by one company. The Nationa
 Who founded it? Two together, RBI and the Indian Banks' Association. This was asked sixteen times. || Set up by RBI + INDIAN BANKS' ASSOCIATION (IBA) · asked 16 times
 In December two thousand eight, with ten large banks as owners. || December 2008 · 10 promoter banks
 And it is not there to make a profit. In the company law, this is a Section eight company. In old books, Section twenty-five. || NOT-FOR-PROFIT: SECTION 8 company (old: section 25)
-What belongs to it? U-P-I, IMPS, RuPay, the bulk payments NACH, the bills, and the network of the cash machines. || UPI · IMPS · RUPAY · NACH · AEPS · bill payment · ATM network (NFS) · cheque images (CTS)
+What belongs to it? U-P-I, IMPS, RuPay, the bulk payments called NACH, the National Automated Clearing House, the Bharat Bill Payment System, and the network of the cash machines. || UPI · IMPS · RUPAY · NACH · AEPS · bill payment · ATM network (NFS) · cheque images (CTS)
 But two roads belong to RBI itself, NEFT and RTGS. We travel on them in the class after next. || RBI itself runs NEFT and RTGS
 Which of them is not run by N-P-C-I: U-P-I, RuPay, or RTGS? || UPI · RuPay · RTGS: which is NOT run by NPCI? || 6
 RTGS. || RTGS = RBI
@@ -32,19 +32,19 @@ On the map, every town has a name. On the roads of money, every bank branch has 
 The first is on Mallanna's passbook. The Indian Financial System Code, I-F-S-C. Eleven characters. || INDIAN FINANCIAL SYSTEM CODE (IFSC): 11 characters
 Four letters for the bank, then always a zero, and six for the branch. || 4 letters BANK · fifth is always 0 · 6 for the BRANCH
 We need it for NEFT, RTGS, and IMPS. || For NEFT · RTGS · IMPS
-The second is at the bottom of his cheque, in magnetic ink. Nine digits. That is the M-I-C-R code. || MICR code: 9 DIGITS, in magnetic ink on the cheque
+The second is at the bottom of his cheque, in magnetic ink. Nine digits. That is the M-I-C-R code, magnetic ink character recognition. || MICR code: 9 DIGITS, in magnetic ink on the cheque
 Three for the city, three for the bank, three for the branch. || 3 CITY · 3 BANK · 3 BRANCH
 And for international banking across the world, there is the SWIFT code. Eight characters, or eleven with the branch. || SWIFT code: 8 or 11 characters
-The word was asked eighteen times. Society for Worldwide Interbank Financial Telecommunication. || SWIFT = SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION (asked 18 times)
+Its full form was asked eighteen times in the exam: Society for Worldwide Interbank Financial Telecommunication. || SWIFT = SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION (asked 18 times)
 It carries messages between banks, and not the money. || Messages, not money
 Nine digits at the bottom of a cheque, eleven characters in a passbook. Which one is the M-I-C-R, and which the I-F-S-C? || 9 digits on the cheque · 11 characters in the passbook → names? || 8
 Nine is the M-I-C-R, eleven is the I-F-S-C. || 9 = MICR · 11 = IFSC
 In an I-F-S-C, what is always in the fifth place? || IFSC: fifth character? || 5
 A zero. || 0
 ## Three more numbers
-For people who send money by phone, there is a small one. Seven digits, the mobile money identifier. || MOBILE MONEY IDENTIFIER (MMID): 7 DIGITS, with the mobile number, for IMPS
+People who send money by phone use a shorter code, of seven digits. It is the mobile money identifier, M-M-I-D. || MOBILE MONEY IDENTIFIER (MMID): 7 DIGITS, with the mobile number, for IMPS
 Each payment by U-P-I or IMPS also gets a twelve-digit reference number. If something goes wrong, we need just that. || Each UPI / IMPS payment: 12-digit REFERENCE NUMBER (RRN)
-And large companies have an identity card for the whole world, with twenty characters. The legal entity identifier. || LEGAL ENTITY IDENTIFIER (LEI): 20 characters
+And large companies have an identity card for the whole world, with twenty characters. The legal entity identifier, L-E-I. || LEGAL ENTITY IDENTIFIER (LEI): 20 characters
 For payments of fifty crore rupees and above, both the sender and the receiver must have it. Private individuals do not need it. || For payments of Rs 50 CRORE and more by NEFT / RTGS, NOT for individuals
 Mallanna's cousin says, a payment to his son is lost. Which number do you ask him for? || UPI payment lost → which number? || 6
 The reference number, twelve digits. || RRN
@@ -53,8 +53,8 @@ Lokesh, our cashier, says, my father sent money with a paper, and it always arri
 One branch of the bank instructs another branch of the same bank to pay this amount. || One office of a bank orders ANOTHER OFFICE of the SAME bank to pay
 It cannot bounce, because it has been paid before. || Prepaid: cannot bounce for lack of funds
 The bank owes the money now. So the bank is the debtor, and the holder is the creditor. || BANK = DEBTOR · holder = CREDITOR
-It is good for three months. And with cash you can only buy it below fifty thousand. || Valid 3 MONTHS · for CASH only BELOW Rs 50,000
-From fifty thousand on, through an account. || Rs 50,000 and above: account or cheque
+A draft is valid for three months. And you can buy it with cash only if it is below fifty thousand rupees. || Valid 3 MONTHS · for CASH only BELOW Rs 50,000
+From fifty thousand onwards, the money must come through a bank account. || Rs 50,000 and above: account or cheque
 Someone puts exactly fifty thousand rupees in notes on the counter, for a draft. What does Lokesh say? || Rs 50,000 in notes for a draft → ? || 5
 Not in cash. Only below fifty thousand. || At most Rs 49,999 in cash
 And the cheque? Earlier, it travelled in a bag through half of India. Now only its picture travels, under the cheque truncation system. || CHEQUE TRUNCATION SYSTEM (CTS): only the IMAGE travels
@@ -72,13 +72,13 @@ IMPS, by six years. || IMPS 2010, UPI 2016
 ## Who pays if it goes wrong?
 Mallanna asks the most important question last. If the money disappears on the way, who pays? || Money gone: who bears the loss?
 Three cases. If it was our mistake, we bear all, even if you never told us. || 1. BANK'S fault → customer: ZERO
-If it was yours, you told somebody your secret number, you bear all, until the moment when you tell us. || 2. CUSTOMER'S negligence → he bears all UNTIL he reports
-What disappears after that, is ours. || After reporting: the bank
+If the mistake was yours, say you told somebody your PIN, you bear the whole loss until you report it to us. || 2. CUSTOMER'S negligence → he bears all UNTIL he reports
+What disappears after your report is our loss. || After reporting: the bank
 And if it was neither of us, but somewhere on the road, then you have three working days. If you tell us in that time, you bear nothing. || 3. THIRD PARTY's fault: reported within 3 WORKING DAYS → ZERO
-From the fourth to the seventh day, a part, up to a limit. || 4 to 7 working days: limited (e.g. Rs 10,000 for savings)
+From the fourth to the seventh day, you bear a part, up to a limit. And after seven days, the policy of the bank's board decides. || 4 to 7 working days: limited (e.g. Rs 10,000 for savings) · after 7: Board-approved policy
 And while we look into it, the money comes back to your account, within ten working days. || Bank credits the amount within 10 WORKING DAYS · decides within 90 DAYS
-From January twenty twenty-seven, new and shorter times are in force. || New rules from 1 JANUARY 2027 (issued, coming)
-A shopkeeper told a stranger his secret number at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear? || 5,000 gone, then reported, then 3,000 gone → he bears? || 12
+These are the rules until the end of twenty twenty-six. From January twenty twenty-seven, the three and the seven working days both become five calendar days. So look at the date in the question. || New rules from 1 JANUARY 2027 (issued, coming)
+A shopkeeper told a stranger his PIN at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear? || 5,000 gone, then reported, then 3,000 gone → he bears? || 12
 Five thousand. The three thousand after his call are borne by the bank. || Rs 5,000
 ## Vempalli, Upparu Commercial Bank
 Now some practice. Fold up the map, we are in another town. In Vempalli, Hasini sits at the help desk of Upparu Commercial Bank. || Case: Upparu Commercial Bank, Vempalli · Hasini
@@ -102,7 +102,7 @@ The bank. || Bank
 Five. In which year did the cheque truncation system begin? || 5. CTS: year? || 5
 In two thousand eight. || 2008
 ## From memory
-The map is rolled up. Before we finish, let us check three things from memory. One. Which law is about payment systems? || Memory 1: law on payment systems? || 6
+Before we finish, let us check three things from memory. One. Which law is about payment systems? || Memory 1: law on payment systems? || 6
 The Payment and Settlement Systems Act. Two. What are the three parts of the nine digits on a cheque? || Memory 2: MICR: three parts? || 8
 City, bank, branch. And the last one. Which two systems does RBI run itself? || Memory 3: run by RBI itself? || 6
 NEFT and RTGS. || NEFT · RTGS

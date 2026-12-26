@@ -17,7 +17,7 @@ So what is not an aim of investing? To spend more today. The paper has asked thi
 The basic aim is the highest return for the lowest risk. || Aim: highest RETURN for the least RISK · and beat inflation
 Before you buy anything, look at four things. The return, the risk, the safety, and the liquidity, that is, how quickly you can turn it into money. || Elements: RETURN · RISK · SAFETY · LIQUIDITY
 Also think about the time and the tax, although the textbook does not count them among the basic elements. || + time, tax
-The options often contain one word that does not belong to these elements. Hedging, for example. It is a tool against risk, and not an element of an investment. And if hedging is not there, but taxability is, then taxability is the odd one out. || Odd one out: HEDGING (a tool) · if only risk, return, safety and tax are given: tax
+In past papers, two words were put among these four to confuse you. One is hedging, which means protecting yourself against a loss, a tool and not an element. The other is taxability. Neither of them is one of the four. || Odd one out: HEDGING (a tool) · if only risk, return, safety and tax are given: tax
 And never believe anybody who promises the highest return together with full safety. You cannot have both. || Highest return AND full safety: never together
 Return, risk, liquidity, hedging. Which one is not an element of an investment? || Return · risk · liquidity · hedging → odd one? || 6
 Hedging. || Hedging
@@ -30,7 +30,7 @@ What is his return, in per cent? || (1,120 − 1,000 + 40) ÷ 1,000 = ? || 11
 Sixteen per cent. || 160 ÷ 1,000 = 16 %
 And how much is his whole company worth? Multiply the market price of one share by the number of shares. That is the market capitalisation. || MARKET CAPITALISATION = market price × number of shares
 Do not use the face value, the amount printed on the share. || NOT face value × shares (that is the paid-up capital)
-A company has ten lakh shares, and the market price is two hundred and fifty rupees. What is its market capitalisation? || 10 lakh shares × Rs 250 = ? || 9
+A company has ten lakh shares, and the market price is two hundred and fifty rupees. What is its market capitalisation? || 10 lakh shares × Rs 250 = ? || 14
 Twenty-five crore. || Rs 25 crore
 ## How much does it swing?
 Now to the risk. Two people both earned ten per cent a year on average. One had nine, ten and eleven. The other had minus thirty, ten and plus fifty. || Same average, different swings
@@ -38,17 +38,17 @@ The more the returns move up and down, the higher the risk. We measure this tota
 Let us calculate one. In four years a share earned eight, twelve, sixteen and four per cent. The average is ten. || 8 · 12 · 16 · 4 → average 10
 The distances from ten are two, two, six and six. We square each one. That gives four, four, thirty-six and thirty-six, together eighty. || 2, 2, 6, 6 → squares 4, 4, 36, 36 = 80
 Eighty divided by four years is twenty. And the square root of twenty is about four and a half. So the standard deviation is about four and a half per cent. || 80 ÷ 4 = 20 → √20 = 4.47 %
-Your calculator has a key for the square root. Type twenty, and press root. || Keys: 20 √
+On your exam calculator, just type twenty and press the square root key to get it. || Keys: 20 √
 This total risk has two parts. The first is systematic risk, which hits all companies. A war, or a rise in interest rates. You cannot avoid it by diversification, and it is measured by beta. || SYSTEMATIC (market) risk: hits all · measured by BETA · cannot be spread away
 The second is unsystematic risk, which hits only one company. Its factory burns down, for example. This risk you can reduce, if you own shares of many companies. || UNSYSTEMATIC (company) risk: goes away by DIVERSIFICATION
 The head of a company is arrested, and its share falls by half. Is this systematic, or unsystematic risk? || Boss arrested, share − 50 % → which risk? || 6
 Unsystematic risk. It hits only this company. || Unsystematic
 And was the return worth the risk? The Sharpe ratio tells you. Take the return, minus the risk-free rate, and divide it by the standard deviation. || SHARPE = (return − safe rate) ÷ STANDARD DEVIATION
-If you divide by beta instead, you get the Treynor ratio. || TREYNOR = (return − safe rate) ÷ BETA
+If you divide by beta instead, measuring return against systematic risk alone, you get the Treynor ratio. || TREYNOR = (return − safe rate) ÷ BETA
 A fund earned fourteen per cent, and the risk-free rate is six. The standard deviation is ten. What is the Sharpe ratio? || (14 − 6) ÷ 10 = ? || 9
 Zero point eight. || 0.8
 ## Somebody who does it for you
-Vanajakshi says, I do not want to do such sums every evening. Then a professional can do it for her. This is investment management. || INVESTMENT MANAGEMENT: a professional looks after the investments
+At the next desk, Vanajakshi has listened to all this. She says, I do not want to do such sums every evening. Then a professional can handle it for her, and that is investment management. || INVESTMENT MANAGEMENT: a professional looks after the investments
 It has five steps. First, he writes down her goals and how much risk she can take. This paper is the investment policy statement. || 1. Goals, risk, time, tax → INVESTMENT POLICY STATEMENT
 Second, he decides the asset allocation. || 2. ASSET ALLOCATION
 Third, he analyses and selects the shares and bonds. || 3. Analyse, SELECT securities
@@ -61,7 +61,7 @@ A passive manager only copies an index, and that costs less. || PASSIVE: copies 
 A manager says, first I look for good companies, and nothing else interests me. Is that top-down, or bottom-up? || "Good firms first" → top-down or bottom-up? || 6
 Bottom-up. || Bottom-up
 And who are his clients? Individuals like Vanajakshi, but also institutions like pension funds and insurance companies. || Clients: INDIVIDUALS and INSTITUTIONS (pension funds, insurers)
-So if an option says only institutions, or only individuals, it is wrong. His fee is usually one to two per cent a year of the money that he manages. || "Only institutions" / "only individuals" = wrong · fee: about 1 to 2 % a year of the assets
+So if an exam option says only institutions or only individuals, mark it wrong. And what does he charge? Usually one to two per cent a year of the money he manages. || "Only institutions" / "only individuals" = wrong · fee: about 1 to 2 % a year of the assets
 ## Three sorts of people
 How does he know what suits which client? He puts each investor into one of three groups. || Three types
 A conservative investor does not want to lose money. He gets mostly bonds and deposits. || CONSERVATIVE: debt, Government bonds, liquid

@@ -12,11 +12,11 @@ It has keys, and no internet. Can she see her balance on it? Last time we left t
 Yes. Rahmath dials star, ninety-nine, hash, and her balance appears right on the screen. || *99# → balance
 ## Three roads into the phone
 A bank can come into your phone in three ways. By an app, which needs a smartphone and the internet. || 1. APP: smartphone + internet
-By S-M-S. You write a word, and you get an answer. || 2. SMS banking
+By S-M-S: you text a short keyword to the bank, and you get a reply. || 2. SMS banking
 And by star ninety-nine hash, called U-S-S-D, which works on any phone, however old. || 3. USSD, *99#: any GSM phone, NO INTERNET
 It was made by N-P-C-I, the company that also runs U-P-I, and it speaks many Indian languages. || National Unified USSD Platform (NUUP), by NPCI · many languages
 What can she do with it? She can see her balance and her last entries, send money, and set her UPI PIN. || BALANCE · mini STATEMENT · FUND TRANSFER by UPI · UPI PIN
-A fisherman is far out at sea, without internet, with an old phone, but with a signal. Which of the three ways can he use? || Old phone, no internet, signal → which way? || 6
+A fisherman is far out at sea, without internet, with an old phone and a signal, and wants to use an interactive menu to check his balance and send money. Which of the three ways can he use? || Old phone, no internet, signal → which way? || 6
 Star ninety-nine hash. || USSD *99#
 ## Which banks may offer it?
 May any company offer mobile banking? No. Only banks that have a licence, are supervised, and are physically present in India. || Only LICENSED, SUPERVISED banks with a PHYSICAL PRESENCE in India
@@ -49,7 +49,7 @@ Who gets internet banking? First, somebody who has the account alone. || Single 
 Then two people who may each act alone, with anyone or survivor. || "ANYONE or SURVIVOR": YES
 A company, a trust or a society gets it too, with a corporate module of its own. || Firm, company, TRUST, SOCIETY: CORPORATE module
 And if two people must always sign together? Then usually they can only look, and not send money. How should two people press one button at the same time? || JOINTLY operated account: NOT for transactions (usually view only)
-And a foreign bank that is not present in India may not offer it to us either. || Only for ACCOUNT HOLDERS, in rupee products, by banks present in India
+And a foreign bank that has no physical presence in India may not offer internet banking to customers here either. || Only for ACCOUNT HOLDERS, in rupee products, by banks present in India
 A trust, a private company, a couple who must both sign. Who usually cannot transfer money over the internet? || Trust · private company · couple signing jointly → who does not? || 7
 The couple. || Jointly operated account
 ## Walls and guards
@@ -62,7 +62,7 @@ Without encryption, how much can a customer transfer over the internet, and how 
 Nothing over the internet, five thousand by phone. || Rs 0 · Rs 5,000
 ## Chintalapudi, Tammileru Commercial Bank
 Now some practice. In Chintalapudi, Yamini of Tammileru Commercial Bank helps at the desk for digital matters. || Case: Tammileru Commercial Bank, Chintalapudi · Yamini
-A shepherd wants to know his balance out on the hill, without internet. What does she write on his hand? || Q1. Balance without internet → dial? || 6
+A shepherd wants to know his balance out on the hill, without internet. What code does she write on a slip for him? || Q1. Balance without internet → dial? || 6
 Star ninety-nine hash. || *99#
 Two partners must sign together. They want to transfer over the internet. What does she say? || Q2. Joint signatures, transfers online? || 6
 Usually it is not possible, because they sign jointly. || Usually not allowed

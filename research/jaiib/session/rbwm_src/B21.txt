@@ -48,7 +48,7 @@ It shows only what lies outside the limits. This is called exception reporting. 
 A machine sends the manager each morning a list of all twelve thousand accounts. What is wrong with it? || 12,000 accounts, every morning → what is wrong? || 7
 It is too much, so she will not see what matters. That is information overload. || Information overload
 ## How one decides
-A famous thinker, Herbert Simon, broke a decision into four steps. The first is intelligence, where you notice that something is wrong. || HERBERT SIMON · 1. INTELLIGENCE: see the problem
+And how does a manager actually use that information to decide? A famous thinker, Herbert Simon, broke a decision into four steps, starting with intelligence, where you notice that something is wrong. || HERBERT SIMON · 1. INTELLIGENCE: see the problem
 The second is design, where you work out the possible ways. || 2. DESIGN: find alternatives
 The third is choice, where you pick one of them. || 3. CHOICE: take one
 And the fourth is review, where you check whether it worked. || 4. REVIEW: was it right?
@@ -58,7 +58,7 @@ Some decisions follow a fixed rule, so the machine takes them itself. If the lim
 Others need human judgment, like whether to open a branch in Harihar. That is an unstructured decision. Here the system gives numbers, and lets you test what-if cases. What happens to our profit if the rent goes up? || UNSTRUCTURED decision: judgment + figures · "WHAT IF" analysis
 Alongside M-I-S, banks also use a marketing information system for customer and product decisions, and a computer information system for wider data handling. || Also: MARKETING information system · computer information system
 ## What a bank uses it for
-Now let us see where a bank really uses all this. It serves RBI, the bank itself and the branch. We begin with RBI. It wants regular returns, for example on the cash reserve, on bad loans and on capital, and all of them come from the M-I-S. || RETURNS to RBI: CRR, SLR · NPA · priority sector · capital
+Now let us see where a bank really uses all this. It serves RBI, the bank itself and the branch. We begin with RBI. It wants regular regulatory reports, called returns, for example on the cash reserve, on bad loans, and on capital, and all of them come from the M-I-S. || RETURNS to RBI: CRR, SLR · NPA · priority sector · capital
 The part that watches these legal requirements has a name of its own in old papers, the index monitoring system. || INDEX MONITORING SYSTEM: watches statutory and RBI requirements
 Then for the bank itself. It shows whether money comes in when it has to go out, which is asset-liability management, and which branch earns or loses money. || Asset-liability management · branch profit: ROA, ROE, cost to income
 And for the branch, it shows which loans are late, where something looks like fraud, and which customer may need another product. || Late loans (SMA, NPA) · fraud · customer groups, cross-selling
@@ -72,7 +72,7 @@ And not everyone may see everything. Lokesh sees his cash, but not the salaries.
 For two months a bank runs its old and its new system at the same time. What is this called? || Old and new for two months → ? || 5
 A parallel run. || Parallel run
 ## When it limps
-And why does it so often fail? Because loans sit in one system and deposits in another, and they do not speak, a problem called data silos. || DATA SILOS
+And why does an M-I-S so often fail? One big reason is that loans sit in one system and deposits in another, and the two do not talk to each other, a problem called data silos. || DATA SILOS
 Then there is poor data quality. Someone typed in a wrong birthday years ago, and it is still there. || POOR DATA quality
 And someone copies the numbers into a spreadsheet by hand, and slips by one line. || Manual SPREADSHEETS → errors, delay
 There is one more weakness that often comes up in exams. M-I-S reports a lot, but puts little emphasis on implementation and control, on whether something is really done afterwards. || Textbook drawback: LITTLE EMPHASIS on IMPLEMENTATION and CONTROL
@@ -81,7 +81,7 @@ The most important humanistic factor has been asked four times, lack of particip
 RBI changes a rule, and all the reports must be rebuilt. Which of the three groups is this? || RBI changes a rule → which factor? || 6
 Environmental, because it comes from the world outside. || Environmental
 And if the M-I-S does not work properly at all? The answer is not hiring new staff or setting up a separate institute. The bank forms an M-I-S committee, with people from all departments, to find the cause. || Not working properly → form an MIS COMMITTEE (not an institute, not new staff)
-The committee will bring all data into one data warehouse, have it checked when it is typed in, and train the people. || Then: one data warehouse · checks at entry · training
+The committee will bring all the bank's data into one central store called a data warehouse, have it checked when it is typed in, and train the staff. || Then: one data warehouse · checks at entry · training
 ## Chikodi, Dudhganga Commercial Bank
 Now some practice. In Chikodi, Pallavi of Dudhganga Commercial Bank has had a new M-I-S since Monday, and nobody likes it. || Case: Dudhganga Commercial Bank, Chikodi · Pallavi
 The cashiers say, nobody asked us before. Which factor is this, by its book name? || Q1. "Nobody asked us" → factor? || 7

@@ -108,7 +108,7 @@ In factoring without recourse, the factor bears the loss.
 
 And in limited recourse, the two share it as they have agreed.
 
-One option in the paper is, factoring with collateral security. There is no such type.
+A past exam question offered factoring with collateral security. There is no such type.
 
 For a bank, factoring counts as a loan. But a loan to whom?
 

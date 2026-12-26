@@ -22,9 +22,9 @@ Bhadra Bank. || Bhadra Bank (other bank = FIP)
 ## What the messenger may not do
 Now four things that the examiner likes, all of them forbidden to the aggregator. It must not keep a copy. || 1. Must NOT STORE the customer's data
 It must not ask for her password. || 2. Must NOT have her login or password
-It must not give the work to somebody else. || 3. Must NOT OUTSOURCE the aggregation
+It must not outsource or pass the work on to somebody else. || 3. Must NOT OUTSOURCE the aggregation
 And it must not do any other business. No loans, no insurance, no sweets. || 4. NO OTHER BUSINESS, financial or not
-And if the aggregator's statement and the bank's own book do not agree? Then the bank's book is right, because the data came from there. || Difference: the FIP's records PREVAIL
+And if the aggregator's statement and the bank's own records do not match? Then the bank's records are right, because the data came from there. || Difference: the FIP's records PREVAIL
 An aggregator would like to sell loans as well, since it knows the customers so well. Is it allowed? || Aggregator sells loans too? || 5
 No. It may do no other business. || No
 Girija taps on yes. Four seconds later the statements of three banks are on Rahmath's screen. Girija looks at her three bags. || Consent given → three statements, in seconds
@@ -50,7 +50,7 @@ RBI has set limits. One person may lend fifty lakh in all, on all such platforms
 One person may borrow ten lakh in all. || BORROWER: Rs 10 LAKH in all
 And one lender may give the same borrower no more than fifty thousand. || One lender → one borrower: Rs 50,000
 The loan can run for thirty-six months at the longest. || Longest term: 36 MONTHS
-So remember three numbers. Fifty lakh to lend, ten lakh to borrow, fifty thousand from one person to one person. || 50 lakh · 10 lakh · 50,000
+So remember three money limits: fifty lakh to lend, ten lakh to borrow, and fifty thousand from one lender to one borrower. || 50 lakh · 10 lakh · 50,000
 Sudeep would like to lend one lakh to a teacher in Mysuru, through such a platform. May he? || Rs 1 lakh to one borrower → ? || 7
 No. Fifty thousand at most. || No: Rs 50,000
 ## The bill that waits
@@ -60,7 +60,7 @@ He puts the bill there, and the company confirms it. || 1. Seller uploads · buy
 Several banks and specialised bill-buying companies called factors look at the bill and bid to buy it, each quoting its own discount rate. He takes the best. || 2. Several FINANCIERS bid
 Tomorrow he has the money, a little less than six lakh. And in ninety days the company pays the bank. || 3. Seller paid now, less discount · buyer pays the financier later
 And if the company does not pay? That is the bank's problem, not Sudeep's, nobody comes back to him. This is called without recourse. || WITHOUT RECOURSE to the seller
-Who sells their unpaid bills on TReDS? Micro, small and medium enterprises. Who buys goods from them and pays the bill later? Companies, and government offices. || Sellers: MSMEs · buyers: companies, PSUs, government · financiers: banks, factors
+Who sells their unpaid bills on TReDS? Micro, small and medium enterprises. And who are the buyers who owe them for those goods? Companies, and government offices. || Sellers: MSMEs · buyers: companies, PSUs, government · financiers: banks, factors
 RBI has permitted TReDS as a payment system, under the Payment and Settlement Systems Act of two thousand seven. || Authorised by RBI under the PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007
 And each sale of a bill is entered in a central register, so that nobody can sell it twice. || Registered with CERSAI: no double financing
 The big company goes bankrupt after two months. Must Sudeep pay the money back? || Buyer fails: must the seller pay back? || 6

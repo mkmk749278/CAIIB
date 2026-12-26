@@ -22,8 +22,8 @@ No. Without security, there is nothing to take. || No: only SECURED loans
 ## The letter
 Veerabhadra has a printing press. He took a loan against the printing press building, and the loan has turned N-P-A. || Loan is an NPA first
 The first step is a letter. The demand notice, under section thirteen two. || DEMAND NOTICE: SECTION 13(2)
-In it stands how much he owes, and what the bank will take. Pay everything, within sixty days. || Pay IN FULL within 60 DAYS (asked again and again)
-In these sixty days nobody may touch his house. || No possession before the 60 days are over
+It states how much he owes and which security the bank will take, and tells him to pay everything within sixty days. || Pay IN FULL within 60 DAYS (asked again and again)
+In these sixty days nobody may touch his building. || No possession before the 60 days are over
 But he may not run away with it either. He can no longer sell the property or rent it out unless the bank agrees. || Borrower may NOT sell or lease it without the bank's written CONSENT: Section 13(13)
 He may go on selling his printed calendars. That is his daily business. || Except: ordinary course of business
 The letter arrives on the first of March. On the tenth of April the manager would like to lock the door. May he? || Notice 1 March. Lock on 10 April? || 7
@@ -48,11 +48,11 @@ Possession on a Monday, the ninth. By which day must it be printed? || Possessio
 By the sixteenth. || 7 days → 16th
 ## The sale
 And then it is sold. But not for whatever comes. || Sale
-First somebody values it, who has been approved for that. Then the bank says, not below this. The reserve price. || VALUATION by an approved valuer · RESERVE PRICE
+First, an approved valuer checks what the property is worth. Then the bank sets the lowest price it will accept, called the reserve price. || VALUATION by an approved valuer · RESERVE PRICE
 The borrower owes thirty lakh. The house brings forty-one. Costs, one lakh. || Dues 30 · sale 41 · costs 1
 What happens with the rest? || The rest? || 7
 Ten lakh go back to him. The bank may not keep a rupee of it. || Rs 10 lakh SURPLUS → back to the borrower
-May the bank take a little from his savings account too, for what is owed? It may adjust that balance against the loan, which is called set-off, but it must inform him. || SET-OFF, LIEN: allowed, with notice
+What if the sale does not cover the full loan, may the bank take money from his savings account too? It may adjust that balance against the loan, which is called set-off, but it must inform him. || SET-OFF, LIEN: allowed, with notice
 ## He defends himself
 Has he no protection, then? He has. || Borrower's protection
 If he thinks that the bank did wrong, he goes to the tribunal. He, or a tenant, or anyone who is hurt by it. || Any AGGRIEVED person → DRT: Section 17
@@ -93,7 +93,7 @@ Five. What makes this law special, in one phrase? || 5. What is special? || 7
 Security is enforced without a court. || Without court intervention
 ## From memory
 The rickshaw is on its way back. Before we finish, let us check three things from memory. One. In how many newspapers, and in what language must one be? || Memory 1: newspapers? language? || 7
-In two, and one in the language of the place. Two. What may the borrower not do after the notice? || Memory 2: after the notice, not allowed? || 7
+In two newspapers, and one of them in the local language. Two. What may the borrower not do after the notice? || Memory 2: after the notice, not allowed? || 7
 Sell or let the security without the bank's consent. And the last one. Who gets what is left over? || Memory 3: surplus goes to? || 5
 The borrower. || Borrower
 Veerabhadra had put the key on the doorstep himself, with a calendar beside it. For next year, he had written on it. || M: centre "B20: SARFAESI" · "2002, no court, secured loans, NPA" · "13(2): 60 days · no sale without consent" · "13(3A): answer in 15" · "13(4): possession · magistrate helps · 2 newspapers in 7 days" · "Valuation, reserve price, surplus back" · "DRT 45 · DRAT 30 · 50 %"

@@ -94,7 +94,7 @@ N020 · For a government employee it is still sixty per cent in cash, and forty 
 
 > 1 C: "GOVERNMENT staff: 60 % cash · 40 % annuity · old rule for all: 60 / 40"
 
-N021 · And if the savings are not more than eight lakh rupees, everything can be taken in cash.
+N021 · And if the total pension savings are not more than eight lakh rupees, everything can be taken in cash.
 
 > 1 C: "Up to Rs 8 LAKH: all of it (old: Rs 5 lakh)"
 
@@ -120,7 +120,7 @@ N026 · With at least ten years of service, it is at least ten thousand rupees a
 
 > 1 C: "10 YEARS → at least Rs 10,000 a month"
 
-N027 · And after his death, the family gets sixty per cent of his pension.
+N027 · And after the employee's death, the family gets sixty per cent of that pension.
 
 > 1 C: "FAMILY: 60 % of his pension"
 
@@ -194,7 +194,7 @@ N044 · If she wants to change something later, she can add a codicil. That is a
 
 > 1 C: "CODICIL: a change or addition, with the same formalities"
 
-N045 · In some cities a will once had to be confirmed by a court first. This is called probate, and since twenty twenty-five it is no longer compulsory.
+N045 · Earlier, in some cities, a will had to be formally proved and confirmed by a court first, this is called probate, and since twenty twenty-five it is no longer compulsory.
 
 > 1 C: "Compulsory PROBATE rule (Section 213) removed in 2025"
 

@@ -52,7 +52,7 @@ N010 · It is the same when the bank turns a silver card into a gold one, withou
 
 > 1 C: "Same for an UPGRADE without consent"
 
-N011 · When a card runs out, and a new one is due, he must be able to say no before.
+N011 · When a card is about to expire and a renewal is due, the customer must be given a chance to say no beforehand.
 
 > 1 C: "RENEWAL: option to decline beforehand"
 
@@ -98,7 +98,7 @@ N021 · Which fee can the bank waive, if it likes? The yearly fee.
 
 > 1 C: "Can be WAIVED: joining and YEARLY fee"
 
-N022 · Many do it, if you spend enough in a year, or are a very good customer. The tax on it, nobody can give up.
+N022 · Many banks waive it if you spend enough in a year or are a valued customer, though no bank can waive the government tax.
 
 > 1 C: "e.g. for high spending, premium customers · TAX (GST) ✗ cannot be waived"
 
@@ -112,7 +112,7 @@ N024 · No. Interest does not count.
 
 ## I want to go
 
-N025 · If somebody wants to close his card and has no pending dues, the bank must close it within seven working days. This was asked eight times.
+N025 · Now, what if a customer wants to close his card? If he has no pending dues, the bank must close it within seven working days, and this rule has been asked eight times in the exam.
 
 > 1 C: "CLOSURE: within 7 WORKING DAYS, if nothing is due (asked 8 times)"
 
@@ -146,7 +146,7 @@ N032 · Now let us look at three special types of cards. At noon an old gentlema
 
 > 1 C: "A strict card"
 
-N033 · It is a charge card. Each month he must pay all of it. There is no minimum, and nothing can be carried over.
+N033 · It is a charge card, so each month he must pay the full bill, there is no minimum-due option, and nothing can be carried over.
 
 > 1 C: "CHARGE CARD: FULL payment on the due date · NO minimum · NO carry-over"
 
@@ -198,7 +198,7 @@ N044 · No, that is not what it is for. It is for the internet.
 
 ## A card with a safety net
 
-N045 · At two comes Sanjana. She is nineteen, with no income and no credit history. No bank gives her a card.
+N045 · At two o'clock, Sanjana walks in, she is nineteen, with no income and no credit history, so no bank will give her a regular card.
 
 > 1 C: "Sanjana, 19: no income, no history"
 
@@ -332,7 +332,7 @@ N076 · Thippeswamy cuts the golden card into small triangles. His granddaughter
 
 > 1 M: centre "B11c: rights, and other cards" · "Unsolicited or upgraded without consent: bill back + 2 × penalty" · "Over the limit, higher limit, new fee: only with consent" · "Close: 7 working days, else Rs 500 a day · unused > 1 year: 30 days' notice" · "Refund to the account: 3 working days" · "Charge card: all, every month, no minimum" · "Virtual: number only, online" · "On an FD: lien, 75-90 %, secured"
 
-N077 · And for next time. In your phone there is perhaps a wallet, with some money in it. How much may be in there at all?
+N077 · And one question for next time: if you keep money in a digital wallet on your phone, how much are you allowed to hold in it?
 
 > 1 C: "Homework: how much may be in a phone wallet?"
 

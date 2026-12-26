@@ -1,6 +1,6 @@
 # B20 · "The lock and the poster" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · SARFAESI: idea, conditions, demand notice, objection, possession, publication, sale, surplus, appeal; first part of B20
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 9 / 9 / 9.5 / 9.5 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.6 (SARFAESI Act).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Veerabhadra (owns a printing press). Case: Suvarnavathi Commercial Bank, Yelandur: Bhoomika, Mr Sequeira.
@@ -66,11 +66,11 @@ N013 · The first step is a letter. The demand notice, under section thirteen tw
 
 > 1 C: "DEMAND NOTICE: SECTION 13(2)"
 
-N014 · In it stands how much he owes, and what the bank will take. Pay everything, within sixty days.
+N014 · It states how much he owes and which security the bank will take, and tells him to pay everything within sixty days.
 
 > 1 C: "Pay IN FULL within 60 DAYS (asked again and again)"
 
-N015 · In these sixty days nobody may touch his house.
+N015 · In these sixty days nobody may touch his building.
 
 > 1 C: "No possession before the 60 days are over"
 
@@ -164,7 +164,7 @@ N036 · And then it is sold. But not for whatever comes.
 
 > 1 C: "Sale"
 
-N037 · First somebody values it, who has been approved for that. Then the bank says, not below this. The reserve price.
+N037 · First, an approved valuer checks what the property is worth. Then the bank sets the lowest price it will accept, called the reserve price.
 
 > 1 C: "VALUATION by an approved valuer · RESERVE PRICE"
 
@@ -180,7 +180,7 @@ N040 · Ten lakh go back to him. The bank may not keep a rupee of it.
 
 > 1 C: "Rs 10 lakh SURPLUS → back to the borrower"
 
-N041 · May the bank take a little from his savings account too, for what is owed? It may adjust that balance against the loan, which is called set-off, but it must inform him.
+N041 · What if the sale does not cover the full loan, may the bank take money from his savings account too? It may adjust that balance against the loan, which is called set-off, but it must inform him.
 
 > 1 C: "SET-OFF, LIEN: allowed, with notice"
 
@@ -334,7 +334,7 @@ N076 · The rickshaw is on its way back. Before we finish, let us check three th
 
 > 1 C: "Memory 1: newspapers? language?" · H: 7 s
 
-N077 · In two, and one in the language of the place. Two. What may the borrower not do after the notice?
+N077 · In two newspapers, and one of them in the local language. Two. What may the borrower not do after the notice?
 
 > 1 C: "Memory 2: after the notice, not allowed?" · H: 7 s
 

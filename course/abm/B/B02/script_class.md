@@ -1,5 +1,5 @@
 # B02 · "HR Professionals, Strategic HRM and HR in India" · CLASS EDITION (script r1, with cue sheet)
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9; Social Security Code points confirmed 22 Dec 2026: s. 2(26) in the enacted text, one-year gratuity, 1–2 % / 5 % and 20 employees in PIB factsheets; voice page 4 parts
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9; Social Security Code points confirmed 22 Dec 2026: s. 2(26) in the enacted text, one-year gratuity, 1–2 % / 5 % and 20 employees in PIB factsheets; voice page 4 parts · second listen before recording, 26 Dec 2026, r7: 8 / 8 / 9 / 9, mended
 - Plan: gemini_ABM_PLAN_B_r1.md §B02 + B_status.md (overrides PLAN_B_r1 on Welfare Officer threshold & bank back-office trap) + gemini_ABM_DEPTH_BD_r1.md + gemini_ABM_FACTS_AB_r2.md. Course order: B01 → B02 → B03.
 - Syllabus: B1.3 (Role of HR Professionals — Ulrich's four roles, IIBF's four-role framing, HR as an enabler, line vs staff/corporate functions, HRM vs HRD, Pareek & Rao's HRD manager attributes), B1.4 (Strategic HRM — linking HR with business strategy, Ulrich & Lake's three elements, Becker-Huselid-Ulrich Technical vs Strategic HRM & HPWS, Vertical vs Horizontal fit and bundling, HR climate surveys), B1.5 (Development of HR Functions in India — 1923–1961 statutory roots, 1975 L&T & SBI HRD movement, NHRDN 1985 & AHRD 1990, Four Labour Codes effective 21 November 2025: OSHWC Code 2020 & OSHWC Central Rules 2026 Rule 57, Code on Social Security 2020 ss. 2(26), 53, 113–114, 139).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B02_r1_part2.md, rows cited as [F1]–[F9]. Sums: none (conceptual, statutory, and case-based lesson).
@@ -118,7 +118,7 @@ N032 · The two sides meet at one place, though. Udai Pareek, the scholar who he
 N033 · It works the other way too. Shanthi is an HR person, but for Joseph she is simply his manager. She gives him work, checks how long it takes, and keeps him growing: a higher qualification, a study circle, time with technical experts.
 > 1 N: "HR managers also build their own team: qualifications, study circles, technical exposure"
 
-N033a · And one thing more: a real problem to solve as a small project. So there are four ways to make HR people better: qualification, study circle, experts, and project study. A past question listed all four, and all four were right.
+N033a · And one thing more: a real problem to solve as a small project. So there are four ways to develop HR people: a higher qualification, a study circle, technical experts, and project study. A past question listed all four, and all four were right.
 > 1 C: "Higher qualification · study circle · technical experts · problem-based project study: all four"
 
 N034 · Let us lock the Line-versus-Staff idea with our second hook.
@@ -189,7 +189,7 @@ N053 · Quick check with two pieces of work. Joseph corrects a mistake in the ov
 N054 · Correcting the payment is Technical HRM: a basic, delivered well. Redesigning everything together is Strategic HRM, and what she is building is a High-Performance Work System.
 > 1 G: "Basics = Technical HRM ✓ · HPWS = Strategic HRM ✓" [F1]
 
-N054a · What must a person be able to do for such work? The American society for HR people, also shortened to SHRM, has a list of nine competencies, and papers have asked three or four of them. Let us sort them into three groups.
+N054a · What must a person be able to do for such work? The Society for Human Resource Management, an American body for HR people, is also shortened to SHRM. It lists nine competencies, and papers have asked three or four of them. Let us sort them into three groups.
 > 1 C: "SHRM list: 9 competencies"
 
 N054b · About people: relationship management, communication, and global and cultural effectiveness. About character: leadership, and ethical practice. About the job: business acumen, consultation, critical evaluation, and of course HR expertise.
@@ -343,7 +343,7 @@ N097 · Remember the old nineteen fifty-nine Employment Exchanges Act we pinned 
 N098 · And remember the Apprentices Act of nineteen sixty-one? Section two, clause twenty-six of the Code on Social Security explicitly carves out apprentices engaged under the Apprentices Act of nineteen sixty-one from the definition of employee — confirming that the nineteen sixty-one Act still stands on its own.
 > 1 N: "s. 2(26): carves out Apprentices Act, 1961 (still in force)" [F8]
 
-N099 · Next come three headline changes under the Code on Social Security. First is Fixed-Term Employees, or FTEs. Regular staff normally need five years of service for gratuity, but under Section fifty-three that five-year rule is not needed when a fixed term ends. The Labour Ministry puts the line at one year of service, and the amount is paid pro rata for the time worked.
+N099 · Next come three headline changes under the Code on Social Security. First is Fixed-Term Employees, or FTEs. Regular staff normally need five years of service for gratuity, but under Section fifty-three that five-year rule is not needed when a fixed term ends. The Labour Ministry puts the line at one year of service, and the amount is paid pro rata, that is, in proportion to the time worked.
 > 1 C: card "s. 53 · fixed term ends: five-year rule not needed, gratuity pro rata · Labour Ministry: eligible after 1 year" [F8, F9]
 
 N099a · How is gratuity counted? For every completed year of service, fifteen days' wages. And a month is taken as twenty-six working days. So the last monthly wage, times fifteen, divided by twenty-six, times the years.
@@ -462,7 +462,7 @@ N130 · No. A Welfare Officer may not appear for the management against workers,
 ## Close
 
 N131 · Let us pull the day at Shanthi's office together. It had five big parts. Say as many of them as you can before I do.
-> 1 S: blank Mind Map with "Narmada Bank · Regional HR, Bengaluru" at centre and 5 empty branches · H: 12 s
+> 1 S: blank Mind Map with "Narmada Bank · Regional HR, Bengaluru" at centre and 5 empty branches · H: 18 s
 
 N132 · All five parts stand on the summary card: HR roles including Ulrich's four chairs and line versus staff, Pareek and Rao's three HRD attributes, Strategic HRM with vertical and horizontal fit, India's HR journey from nineteen twenty-three to nineteen seventy-five and the Four Labour Codes effective twenty-first November two thousand and twenty-five.
 > 1 M: reveal all 5 nodes "HR Roles & Enabler" · "Pareek & Rao Attributes" · "SHRM & Fit" · "India HR Timeline" · "Four Labour Codes (2025/2026)"

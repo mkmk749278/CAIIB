@@ -110,11 +110,11 @@ Some insurance rules have changed recently, and old books are wrong here.
 
 If you buy a policy and regret it, you have thirty days to give it back. This is the free look period. Earlier it was fifteen days.
 
-In health insurance, after five years the company can refuse a claim only for fraud. Earlier it was eight years.
+In health insurance, once a policy has run for five years, the company can refuse a claim only for fraud, whereas earlier that period was eight years.
 
 On individual life and health premiums there is no G-S-T any more, since September twenty twenty-five.
 
-And foreign investors may now own up to a hundred per cent of an insurance company.
+And one more recent rule change for the exam: foreign investors may now own up to a hundred per cent of an insurance company.
 
 A man received his policy on the first of May. On the twentieth he regrets it. Can he still give it back? (pause 5 seconds)
 
@@ -132,7 +132,7 @@ A money back policy.
 
 An old man has savings of forty lakh, and nobody depends on his income. Does he need life insurance? (pause 6 seconds)
 
-Hardly. Life insurance protects those who live on your income.
+No. Life insurance is meant to protect people who depend on your income.
 
 And Mr Dantas, the manager, says, sell them unit-linked plans, they can take the money out after a year. Is that right? (pause 5 seconds)
 

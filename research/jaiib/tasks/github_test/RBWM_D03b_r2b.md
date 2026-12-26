@@ -64,7 +64,7 @@ Twelve rupees.
 
 The fund calculates it again on every business day.
 
-A week later one unit costs twelve rupees fifty. Shalini invests two thousand rupees. How many units does she get? (pause 9 seconds)
+A week later one unit costs twelve rupees fifty. Shalini invests two thousand rupees. How many units does she get? (pause 16 seconds)
 
 A hundred and sixty units.
 
@@ -88,7 +88,7 @@ The next question is, what does the fund buy? An equity fund buys shares. It mov
 
 A debt fund buys bonds, and it is calmer.
 
-A hybrid fund buys both. It suits somebody who wants a regular income and some growth.
+A hybrid fund buys both. It suits somebody who wants a regular income and some growth. If most of its money is in bonds, it is called a conservative hybrid fund.
 
 A money market fund buys very short-term papers, like Treasury Bills. It is for money that you need back in a few weeks or months.
 
@@ -104,13 +104,13 @@ A money market fund.
 
 A retired teacher wants safety, and a regular income. What suits her? (pause 6 seconds)
 
-A conservative hybrid fund, with mostly bonds.
+A conservative hybrid fund. Mostly bonds for the safety, and a few shares for the growth.
 
 One equity fund also saves tax, the Equity Linked Savings Scheme, E-L-S-S.
 
 For that the money is locked for three years. This is the shortest lock-in among the tax-saving investments.
 
-You can deduct up to one and a half lakh a year, but only if you have chosen the old tax regime.
+You can deduct up to one and a half lakh a year from your taxable income, but only if you have chosen the old tax regime.
 
 For how many years is money in an E-L-S-S fund locked? (pause 5 seconds)
 
@@ -124,7 +124,7 @@ In January one unit costs ten rupees, in February it costs twenty. She invests t
 
 Three hundred. Two hundred from January, and a hundred from February.
 
-She paid four thousand rupees for three hundred units. So her average price is thirteen rupees thirty-three, and not fifteen.
+She paid four thousand rupees for three hundred units. So her average price comes down to thirteen rupees thirty-three, and not fifteen, which is the simple average of ten and twenty.
 
 Her mother needs the opposite, a fixed amount out of the fund every month. This is a systematic withdrawal plan, S-W-P.
 
@@ -132,7 +132,7 @@ What does a fund cost? There was once a fee for entering, the entry load. It has
 
 If you leave early, there may still be an exit load.
 
-And every year the fund takes a percentage for its work. This is the total expense ratio. You do not see it on a bill, so you must ask for it.
+And every year the fund takes a small percentage for its work, called the total expense ratio. You never see it on a separate bill, so you should check it before you invest.
 
 If the fund pays a dividend, you pay tax on it at your own income tax rate.
 
@@ -154,7 +154,7 @@ Even small investors can join, with little money.
 
 It is regulated by SEBI, not by RBI.
 
-By the rules, such a trust has at least two hundred investors and fifty crore rupees, and at least eighty per cent of its money is in property.
+Such a trust needs at least two hundred investors, and it must collect at least fifty crore rupees. And at least eighty per cent of its money must be in finished buildings that earn rent.
 
 Who regulates such a trust, RBI or SEBI? (pause 5 seconds)
 

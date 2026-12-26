@@ -96,15 +96,15 @@ In December two thousand nine it moved to another owner, one that you know. N-P-
 
 So who built it, and who runs it, are two questions. In the exam, both come.
 
-For this service, the other bank charges your bank an interchange fee. It charges for a cash withdrawal, and for asking the balance. It does not charge for a new PIN, or for a mobile top-up.
+For this service, the bank whose A-T-M you used charges your own bank an interchange fee. It charges for a cash withdrawal and for checking the balance, but not for a new PIN or a mobile top-up.
 
 And a trick question from a paper. If you hold your card to a shop's machine and it beeps, do you need this switch? (pause 6 seconds)
 
 No. The switch is for cash machines. In a shop, the card network carries it, and the little beep itself is near field communication, N-F-C.
 
-Now back to the cash machine. Who checks your PIN there? In the bank's data centre there is a steel box, which guards the keys to all PINs. If anyone opens it by force, it wipes itself. The paper calls it a host security module.
+One last detail about the cash machine before we move on: who checks your PIN there? In the bank's data centre sits a steel box that guards the keys to all PINs, and if anyone forces it open, it wipes itself, the exam calls it a host security module.
 
-And the fourth work. A small bank needs computers, but only a few on ordinary days, and many on the last day of the month. Must it buy them all?
+And the fourth thing the I-D-R-B-T built. A small bank needs computers, but only a few on ordinary days, and many on the last day of the month. Must it buy them all?
 
 No. It can borrow the power of other computers, and pay for what it uses. This is cloud computing.
 
@@ -116,7 +116,7 @@ Or a kitchen with pots and spices, and you only cook. Platform as a service.
 
 Or you order the meal, ready on the plate. Software as a service.
 
-Whose kitchen is it? That is the deployment model, public for all, private for only you, community for a group, or hybrid as a mixture.
+Now ask a different question: whose kitchen is it? That is the deployment model. It can be public for all, private for only you, community for a group, or hybrid as a mixture.
 
 In twenty thirteen the workshop made one for a group, for the banks of India. The Indian banking community cloud.
 

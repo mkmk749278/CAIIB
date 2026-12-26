@@ -26,19 +26,19 @@ Siddappa's two lakh is a normal deposit. For very large ones, a bank may offer a
 And there is a close cousin for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit. || NOTICE deposit: at least ONE full banking day's notice
 A cousin working in Muscat wants to join in. With foreign earnings from there, in an N-R-E, Non-Resident External, deposit, he must keep the money for at least one year. || NRE term deposit: at least 1 YEAR · free of Indian income tax · may go back abroad
 For his Indian income, like rent from Davanagere, in an N-R-O, Non-Resident Ordinary, deposit, seven days are enough. || NRO: 7 DAYS · Indian income · interest is taxed
-And if he wants to keep it in dollars, there is F-C-N-R, the foreign currency deposit. || FCNR(B): deposit kept in FOREIGN CURRENCY
+And if he wants to keep it in dollars, there is the Foreign Currency Non-Resident deposit, F-C-N-R. At least one year, and at most five. || FCNR(B): deposit kept in FOREIGN CURRENCY · 1 to 5 YEARS
 Three deposits. Four days, eight months in N-R-E, nine years at home. Which of them are possible? || 4 days · NRE 8 months · domestic 9 years: which are possible? || 9
 Only the nine years. Four days are too short, and N-R-E needs one year. || Domestic, 9 years
 ## Who says how much?
 What do I get, asks Siddappa? Seven per cent for one year. Has RBI fixed that? No. Each bank does it by itself, by a policy of its board. || RATE: each BANK decides, by a Board-approved policy
 Is he sixty already? Then a little more. Senior citizens may get a higher rate. || SENIOR CITIZEN: higher rate possible
-He says, fifty-eight. But my wife is sixty-one. Then put her name first, says Rahmath, and we both know what she thinks. || His wife is 61
+He says, fifty-eight. But my wife is sixty-one. Then put her name first, says Rahmath. Most banks go by the age of the first holder, and she gets the higher rate. || His wife is 61
 Now something new. A rate that moves. If the market rises, his rate rises too. The floating rate deposit. || FLOATING RATE term deposit
 But it must be linked to an external benchmark that everybody can see outside the bank. Not on what the manager feels in the morning. || Linked to an EXTERNAL benchmark: visible, from the market
 So with the floating deposit it is the rate that is special. With the next one it is the use of the money. It is called the green deposit. The bank may use this money only for things that are good for the climate, like solar power, wind energy, and clean transport. || GREEN DEPOSIT (RBI, April 2023): only for renewable energy, energy saving, clean transport ...
 An independent third party checks if that is true. || Checked by a THIRD PARTY
 Regional rural banks and payments banks are not allowed to offer green deposits. || Not for RRBs, local area banks, payments banks
-A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed? || Floating deposit linked to the bank's own rate → allowed? || 6
+Now back to the floating rate for one check. A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed? || Floating deposit linked to the bank's own rate → allowed? || 6
 No. The benchmark must come from outside. || External benchmark only
 ## Interest on interest
 Do you want the interest every three months, or should it stay in, asks Rahmath? Stay in, says Siddappa. Then it earns interest too. || CUMULATIVE deposit: interest stays in and earns again
@@ -47,7 +47,7 @@ Let us see how it grows. One lakh, at eight per cent a year. How much is that fo
 Two per cent. So after three months, a hundred and two thousand rupees. || 1,00,000 × 1.02 = 1,02,000
 And in the next quarter it is again two per cent, but now of a hundred and two thousand. How much is there after six months? || 1,02,000 × 1.02 = ? || 16
 One lakh four thousand and forty. The forty rupees are the interest on the interest. || 1,04,040
-In a formula, you take one plus the quarterly rate, multiply it by itself for as many quarters as there are, and then multiply by the deposit amount. || A = P × (1 + r ÷ 4) ^ (number of quarters)
+In a formula, you take one plus the quarterly rate, raise it to the power of the number of quarters, and then multiply by the deposit amount. || A = P × (1 + r ÷ 4) ^ (number of quarters)
 On your calculator you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit. || Keys: 1.02 × = = = ... × P
 The more often it is added, the better for him. || More frequent compounding → more interest
 Four banks pay the same eight per cent. One adds the interest each month, one each quarter, one twice a year, one once. Where does Siddappa get the most? || Monthly · quarterly · half-yearly · yearly: highest return? || 7
@@ -56,7 +56,7 @@ Because interest on interest makes the final number look large, there is a rule 
 ## A little each month
 His niece Nayana earns eighteen thousand a month, and she has no two lakh. But a thousand she can do without. Each month. || Nayana: Rs 1,000 a month
 For her there is the recurring deposit. The same amount every month, for a time that is fixed before. || RECURRING DEPOSIT (RD): fixed amount every month, usually 6 months to 10 years
-It is a term deposit too, with the same rules. And tax is taken from it like from any other. || RD = a TERM deposit · TDS applies too
+It is a term deposit too, with the same basic rules. And its interest is taxable, just like the interest on Siddappa's deposit. || RD = a TERM deposit · TDS applies too
 How much will it be? Think about it. Her first thousand lies there for twelve months, the second for eleven, and the last for one. || First instalment: 12 months ... last: 1 month
 Twelve plus eleven plus ten, down to one. That is seventy-eight months in all, for one thousand rupees. There is a quick way to add such a row. Take the number of months, multiply it by the next number, and divide by two. Twelve times thirteen is a hundred and fifty-six, and half of that is seventy-eight. || n × (n + 1) ÷ 2 = 12 × 13 ÷ 2 = 78
 Six per cent a year is half a per cent a month. So a thousand, times seventy-eight, times half a per cent. What is it? || 1,000 × 78 × 0.5 % = ? || 16
@@ -66,10 +66,10 @@ Now you. Two thousand a month, for twenty-four months, at six per cent. First ad
 Three hundred. Now two thousand, times three hundred, times half a per cent. How much interest? || 2,000 × 300 × 0.5 % = ? || 16
 Three thousand rupees. She has paid in forty-eight thousand, and gets fifty-one thousand. || 48,000 + 3,000 = Rs 51,000
 ## Two in one
-Siddappa has one worry left. If my tractor breaks down tomorrow, I need money at once. Then take the two in one account, says Chethan, our sales officer. || 2-IN-1 ACCOUNT = savings + fixed deposit linked
+Nayana is settled. But her uncle has one worry left. If my tractor breaks down tomorrow, I need money at once. Then take the two in one account, says Chethan, our sales officer. || 2-IN-1 ACCOUNT = savings + fixed deposit linked
 You set a line, let us say twenty-five thousand. Whatever is above it moves automatically into a fixed deposit, in steps of a thousand, called auto sweep, or sweep-out. || AUTO SWEEP-OUT: above the line → fixed deposit, in multiples of Rs 1,000
 And if you need more than there is in the account, some of the deposit comes back by itself. || REVERSE SWEEP: comes back when needed
-Usually the deposits that were created last are broken first. || Often LIFO: last in, first out
+Usually, the most recent fixed deposit is broken first, so the older ones can keep earning interest undisturbed. || Often LIFO: last in, first out
 The line is twenty-five thousand. One evening there are thirty-one thousand five hundred in the account. How much moves into the deposit, in full thousands? || Line 25,000 · balance 31,500 · multiples of 1,000 → swept? || 12
 Six thousand. The five hundred stay. || Rs 6,000
 ## Adoor, Pallikal Commercial Bank
@@ -80,7 +80,7 @@ Her son puts in five hundred a month for twelve months, at six per cent. How muc
 A hundred and ninety-five rupees. || Rs 195
 A company brings three crore ten lakh in one deposit. What is such a deposit called? || Q3. Rs 3.1 crore in one deposit → ? || 5
 A bulk deposit. || Bulk deposit
-Mr Mohan, the manager, writes on a poster, your money grows by eighteen per cent. Below it, in small print, there is nothing else written. What is missing? || Q4. "Grows by 18 %" → what is missing? || 7
+Mr Mohan, the manager, puts up a poster, your money grows by eighteen per cent. Nothing else is written on it. What is missing? || Q4. "Grows by 18 %" → what is missing? || 7
 The plain rate for one year. || Simple interest rate a year
 ## Five questions, the way they come in the paper
 Let us take five questions of the kind that comes in the paper. One. What is the shortest time for a fixed deposit in rupees? || 1. Shortest? || 5

@@ -58,9 +58,11 @@ People. That comes in a moment.
 
 Now let us apply this to a bank. The product is the account, the loan, and the card, with all their features. And the policies that we sell for others.
 
-Inside each product there is a core. In the paper there was a cake of soap, with paper, plastic and print around it. What is the core? (pause 6 seconds)
+Inside each product there is a core, the thing that people really come for. In a savings account it is that the money is safe. The passbook and the card are built around it.
 
-The soap. The rest is only a wrapping.
+Now a question from a past exam. A cake of soap, with paper, plastic and print around it. What is the core product? (pause 6 seconds)
+
+The soap itself. The rest is only a wrapping.
 
 The price of a deposit is the interest that we pay. The price of a loan is the interest that we take.
 
@@ -70,11 +72,11 @@ A statement says, price in a bank is only the interest. Is that right? (pause 5 
 
 No.
 
-The place, once this was only the building. Today it is also the telephone in your hand.
+The place, once this was only the building. Today it is also the phone in your hand.
 
 So of all the Ps, place has changed the most. It no longer needs walls.
 
-And promotion? The poster, the talk at the counter, the gift at the opening, the newspaper, the message.
+And promotion? A poster, a talk at the counter, a small gift with a new account, a newspaper advertisement, an SMS.
 
 A bank brings out an app, new cash machines, and internet banking. Which P is it working on? (pause 5 seconds)
 
@@ -92,7 +94,9 @@ How does it go? At her stall, you pay after you have drunk. At his, you queue tw
 
 And what do I see? She wipes the counter, and the glasses shine. Physical evidence.
 
-In the bank this is the hall, the card, the app, the receipt.
+In a bank it is the branch hall, the card, the statement, the receipt.
+
+And what about the app? That you can bank on it from anywhere, that is place. How clean its screen looks, that is physical evidence.
 
 Why does it matter? Because the service itself is invisible. The customer wants to see something that he can trust.
 
@@ -110,31 +114,31 @@ Which of the seven matters most, when somebody stands in front of you? The peopl
 
 In the options you will meet strange Ps, such as presence, priority, participants. They do not belong here.
 
-Let us look once more at why tea at a stall is not a cake of soap.
+Why does a service need these three more? Because a service has some traits that a cake of soap does not have.
 
-You cannot touch it before you have it.
+The first trait. Soap you can pick up and smell in the shop. A service, good advice for example, you cannot touch. We say, it is intangible.
 
-It is made and used at the same moment, Shakuntala cannot stay at home. That makes a service inseparable.
+The second. It is made and used at the same moment, so Shakuntala cannot stay at home. That makes a service inseparable.
 
-It is different each time. In the morning she is fresh, and in the evening tired.
+The third. It is not the same each time. In the morning she is fresh, and in the evening tired. So a service is variable.
 
-You cannot store it, an hour without a customer is gone forever. That is called perishability.
+The fourth. You cannot store it. An hour without a customer is gone forever. That is called perishability.
 
-And with a bank there is one more trait, fiduciary trust, because people hand over their savings to you.
+And a bank has one more trait. People hand over their savings, and you must look after them as if they were your own. This is called fiduciary trust.
 
 From two to three nobody came to the counter. Can Chethan save up this hour for Monday? Which trait is this? (pause 7 seconds)
 
 No. It is perishable.
 
-How does a bank arrive at the price of a loan? Shakuntala counts milk, sugar, gas.
+Now let us go back to one P that needs a closer look, the price. How does a bank arrive at the price of a loan? Shakuntala counts milk, sugar and gas.
 
-The bank counts what its own money costs. Then the work. Then the danger that somebody does not pay.
+The bank counts what its own funds cost, then its staff and other running costs, and then the risk that somebody does not pay back.
 
-Then it looks at what the others take.
+Then it looks at what other banks are charging.
 
 And whether people run away if the price goes up.
 
-In the paper the answer was that it is above all the risk which decides, on the advice of the risk department.
+And which of these decides most? In a past exam the answer was the risk, on the advice of the bank's risk management team.
 
 A customer who has five products with the same bank may get a better price. This is relationship pricing.
 
@@ -192,6 +196,6 @@ Place.
 
 Yes, seven things. But Chethan has added an eighth, quite small, at the bottom. She laughs.
 
-And how does it look in our own house? Is there a ramp at our door, and how big must the notice board be?
+And how does our own branch look? Is there a ramp at the door, and how big must the notice board be?
 
 Govinda, by the way, has bought a sponge this morning.

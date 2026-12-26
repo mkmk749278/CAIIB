@@ -74,7 +74,7 @@ The one with twenty years.
 
 But if she keeps her bond until it matures, the seesaw does not hurt her. She gets her hundred rupees back.
 
-And if you want to know what a bond really earns until the end, with the price that you paid and all the coupons, you look at the yield to maturity.
+And if you buy a bond at a higher or lower market price and want to know what it really earns until the end, combining that price and all the coupons, you look at the yield to maturity.
 
 Is there also a danger that the government does not pay? In its own rupees, no. So a government security has no default risk.
 
@@ -86,7 +86,7 @@ She can start with ten thousand rupees.
 
 And is the interest tax-free, because it comes from the government? Many people think so. But no, it is taxable.
 
-There was once a savings bond of the government with seven point seven five per cent. It was sold from January twenty eighteen to May twenty twenty, from one thousand rupees upwards, and the word taxable was even in its name.
+Exams still ask about an older government savings bond at seven point seven five per cent, sold from January twenty eighteen to May twenty twenty from one thousand rupees upwards, which even had the word taxable in its name.
 
 The savings bond that followed it has a floating rate, a rate that changes.
 
@@ -120,7 +120,7 @@ Companies borrow in the same way, to build a new factory or to repay old debts. 
 
 If a bond is sold in small pieces to people like you and me, it is called a retail bond.
 
-And there is a strange one, the perpetual bond. It has no maturity date. It pays interest for ever, and only the company may call it back one day.
+And there is a strange one, the perpetual bond. It has no maturity date, so it pays interest for ever, and only the company has the right to buy it back one day.
 
 A bond pays eight per cent, and it has no date on which you get your money back. What is it called? (pause 5 seconds)
 
@@ -140,7 +140,7 @@ In a regular convertible, the investor decides. She may convert, but she does no
 
 In a mandatory convertible, nobody decides. On a fixed day it must become shares.
 
-And in a reverse convertible, the company decides. It will give her shares when their price has fallen.
+And in a reverse convertible, the company decides, so it will hand her shares when their price has fallen instead of paying back cash.
 
 That is bad for her, so this bond pays a higher coupon.
 

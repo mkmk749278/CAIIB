@@ -13,7 +13,7 @@ But first yours. Who gave artificial intelligence its name? || Homework: who coi
 John McCarthy. An American, in nineteen fifty-five, in a letter in which he asked for money for a summer of research. || JOHN McCARTHY, 1955, for the DARTMOUTH summer project of 1956 (asked 34 times)
 Many write Alan Turing here. He came before, and asked whether a machine can think. But the name is McCarthy's. || Alan TURING: the test, "can machines think?" · NOT the name
 ## What is it?
-A machine that does tasks which normally need a human mind. To learn, to conclude, to recognise, to understand speech. || ARTIFICIAL INTELLIGENCE (AI): LEARNING · REASONING · PERCEPTION · LANGUAGE
+Artificial intelligence means a machine that does tasks which normally need a human mind, such as learning, concluding, recognising, and understanding speech. || ARTIFICIAL INTELLIGENCE (AI): LEARNING · REASONING · PERCEPTION · LANGUAGE
 Now, not everything that runs by itself is intelligent. || Runs by itself = intelligent?
 In the bank a program copies names from one list into another, every night, always the same. This is automation. Robotic process automation, R-P-A. || ROBOTIC PROCESS AUTOMATION (RPA): FIXED rules, repeated work, does not learn
 If even one column moves, it gets completely stuck. || Something new → it is stuck
@@ -28,7 +28,7 @@ In it lies deep learning, with many layers, a little like nerves. || DEEP LEARNI
 And in it the newest. It makes something that was not there before. A text, a picture, a film. Generative. || GENERATIVE AI: a part of deep learning, creates NEW text, images, video
 So is every artificial intelligence machine learning? No. The large box holds other things too. || All machine learning is AI · NOT all AI is machine learning
 Two more names, for what it does. If it understands language, it is natural language processing. If it sees, computer vision. || NATURAL LANGUAGE PROCESSING: speech, text · COMPUTER VISION: pictures
-And one distinction. What we have can do one task, and only that. Narrow. A machine that can do everything as a human can, does not exist. || NARROW AI: one trained task · GENERAL AI: like a human, only an idea
+And one more distinction. The A-I we have today can do only one task, so it is called narrow A-I. A machine that can do everything a human can does not exist yet. || NARROW AI: one trained task · GENERAL AI: like a human, only an idea
 You write, draw me a cow with an umbrella, and there it is. Which kind is it? || "Draw a cow with an umbrella" → which kind? || 6
 Generative. || Generative AI
 ## Two winters
@@ -41,7 +41,7 @@ Winters. || AI winters
 Now to the bank. Whoever writes to State Bank of India at night is answered by SIA. || SBI: SIA (SBI Intelligent Assistant)
 At H-D-F-C Bank it is EVA. At I-C-I-C-I Bank, iPal. || HDFC Bank: EVA · ICICI Bank: iPal
 These are chatbots. They answer simple questions, day and night. || CHATBOT: routine questions, 24 × 7
-Then the thieves. At three in the morning, someone in another town pays with your card eleven times in two minutes. The machine sees that it is not you. || FRAUD detection · strange payments · money laundering
+Next, spotting fraud. At three in the morning, someone in another town pays with your card eleven times in two minutes, and the machine sees that it is not you. || FRAUD detection · strange payments · money laundering
 Then selling. It guesses what a customer will need next, and shows it to him at the right moment. || Selling: next best offer → more CROSS-SELLING, UP-SELLING
 Then the loans which become weak. It sees the signs before the first instalment is missed. || EARLY WARNING for weak loans
 And here Farida comes in. She sells vegetables, and has never had a loan. In the bureau there is nothing about her. || Farida: never had a loan, no credit history
@@ -69,7 +69,7 @@ This is the black box. || BLACK BOX: the decision cannot be explained
 Or it has learnt from old files, in which women got few loans. So it goes on like that. This is bias. || BIAS: old unfairness learnt from old data
 Then the thieves, they learn too. They forge a face in a video call, and a voice on the telephone. Deepfake. || DEEPFAKE: false face, false voice · also in video KYC
 Or they feed the machine with bad examples. Data poisoning. || DATA POISONING · PROMPT INJECTION · automated phishing
-And what holds the banks back? Too few people who can do it, the cost, bad data, and the open question who is liable. || Barriers: TALENT gap · cost · poor DATA · computing power · legal doubt
+And what holds the banks back? Too few skilled people, the cost, bad data, and the open question of who is liable. || Barriers: TALENT gap · cost · poor DATA · computing power · legal doubt
 A machine gives lower limits to everyone from one part of the town, only because it was so before. Which danger is it? || Lower limits for one part of town, as before → ? || 6
 Bias. || Bias
 ## Sircilla, Manair Commercial Bank

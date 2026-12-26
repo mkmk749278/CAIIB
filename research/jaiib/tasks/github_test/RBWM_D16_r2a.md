@@ -50,7 +50,7 @@ And what do you pay? Nothing, as long as you live in the house.
 
 You remain the owner, and you sleep in your own bed.
 
-One option in the paper says, the house goes over to the bank at once. That is wrong.
+A past exam question offered this: the house goes over to the bank at once. That is wrong.
 
 In which loan does the debt grow every month, the home loan or the reverse mortgage? (pause 5 seconds)
 

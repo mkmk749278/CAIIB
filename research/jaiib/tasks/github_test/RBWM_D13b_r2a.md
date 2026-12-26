@@ -54,7 +54,7 @@ So here is the rule. Divide the yearly rate by the number of times in a year, an
 
 Half-yearly means two times a year, quarterly means four times, and monthly means twelve.
 
-Quarterly means every three months. One option in the paper said every six months, and that was wrong.
+Quarterly means every three months. A past exam question offered every six months, and that was wrong.
 
 A deposit runs for three years at eight per cent, with quarterly compounding. What rate do you use each time, and how many times? (pause 9 seconds)
 
