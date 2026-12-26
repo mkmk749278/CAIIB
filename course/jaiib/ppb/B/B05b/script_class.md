@@ -40,11 +40,11 @@ N007 · And what do we not ask? How much she earns today. She earns nothing, she
 
 > 1 C: "NOT asked: the student's own income today"
 
-N008 · There is a third thing that no clerk may say. You live in the area of another branch, go there. For this loan that does not count.
+N008 · There is a third thing that no clerk may say. You live outside our service area, in another branch's area, so go there. For this loan, service area does not count.
 
 > 1 C: "SERVICE AREA norms do NOT apply → cannot be refused because of where she lives"
 
-N009 · A clerk has three reasons to refuse. She lives too far away. The college is not recognised. She has no salary. Which one is good?
+N009 · A clerk has three reasons to refuse. She lives too far away. The college is not recognised. She has no salary. Which one is valid?
 
 > 1 C: "Too far away · college not recognised · no salary → which reason is valid?" · H: 8 s
 
@@ -52,7 +52,7 @@ N010 · Only the college.
 
 > 1 C: "Institution not recognised"
 
-N011 · Who can have it? A citizen of India, for a study here or abroad.
+N011 · Who can have it? A citizen of India, for studies here or abroad.
 
 > 1 C: "INDIAN national: study in India or ABROAD"
 
@@ -124,7 +124,7 @@ N027 · Only the first one. A little of her own money, but no security.
 
 ## When does she pay it back?
 
-N028 · Not while she studies. For the whole course she pays nothing, and for one more year. She needs that year to find work. This free time is called the moratorium.
+N028 · When does she start repaying? Not while she studies. For the whole course she pays nothing, and for one more year. She needs that year to find work. This free time is called the moratorium.
 
 > 1 C: "MORATORIUM: course period + 1 YEAR"
 
@@ -306,7 +306,7 @@ N070 · The whole course, and one year. Second. The two lines: what begins at fo
 
 > 1 C: "Course + 1 year · Memory 2: Rs 4 lakh? Rs 7.5 lakh?" · H: 9 s
 
-N071 · Her own part at four, and the security at seven and a half. Third. The three steps for a home loan?
+N071 · Her own part at four, and the security at seven and a half. Third. The three loan-to-value percentages for a home loan?
 
 > 1 C: "Margin · collateral · Memory 3: LTV steps?" · H: 9 s
 
