@@ -46,12 +46,20 @@ B13b,"UPI, BHIM and IMPS",B7.1
 B13c,"Paying without the internet, the digital rupee, and systems abroad",B7.1 B7.8
 B14,NEFT and RTGS,B7.2 B7.3
 B14b,"Many payments at once: ECS, NACH, AePS and bill payment",B7.4 B7.5 B7.6 B7.7
-B15,The technology behind the counter,B8.1 B8.2 B8.3 B8.4 B8.5 B8.6 B8.7 B8.8 B8.9 B8.10
-B16,Digital lending,B8.11
-B17,"How bank technology grew, and AI",B9.1 B9.2 B9.3 B9.4 B9.5 B9.6 B9.7 B9.8 B9.9 B9.10 B9.11 B9.12 B9.13 B9.14 B9.15 B9.16 B9.17 B9.18 B9.19 B9.20 B9.21
-B18,"Repayment, default, when a loan falls sick",B10.1 B10.2 B10.3 B10.4
-B19,"Recovery: policy, agents, DRT, Lok Adalat",B10.5 B10.7 B10.8 B10.9
-B20,SARFAESI and asset reconstruction,B10.6
+B15,"Core banking, many channels, digital banking units",B8.1 B8.2 B8.3 B8.4
+B15b,"The banks' own networks: IDRBT, INFINET, SFMS, NFS, the cloud",B8.6 B8.7 B8.8 B8.9
+B15c,"Buying technology and knowing the customer",B8.1 B8.2 B8.5 B8.10
+B16,"Digital lending",B8.11
+B16b,"Fintech, account aggregators, peer-to-peer lending, TReDS",B8.11
+B17,"How bank technology grew",B9.1 B9.2 B9.3 B9.4 B9.5 B9.6 B9.7 B9.8 B9.9 B9.17
+B17b,"Artificial intelligence in the bank",B9.10 B9.11 B9.12 B9.13 B9.14 B9.15 B9.16 B9.18 B9.19 B9.20 B9.21
+B18,"Paying back: instalments, risks, early signs, a new plan",B10.1 B10.2 B10.3
+B18b,"When a loan falls sick: NPA and its classes",B10.4
+B18c,"Provisions",B10.4
+B19,"Recovery: policy, agents, settlement, wilful default",B10.4 B10.5 B10.9
+B19b,"Lok Adalat and the Debts Recovery Tribunal",B10.7 B10.8
+B20,"SARFAESI: from the notice to the sale",B10.6
+B20b,"Where SARFAESI stops; asset reconstruction, NARCL",B10.5 B10.6
 B21,Management information systems,B11.1 B11.2 B11.3 B11.4 B11.5 B11.6 B11.7
 B22,Securitisation,B12.1
 C01,Marketing and its mix,C1.1 C1.2

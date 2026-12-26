@@ -3,7 +3,7 @@
 - Status: **c1 written by Claude (26 Dec 2026)** · Securitisation: idea, parties, steps, special purpose entity, tranches, what may go in, holding period, retention (5 % and 10 %), 20 % ceiling, enhancement, mortgage-backed securities; last class of Module B
 - Syllabus: B12.1 (securitisation).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
-- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Eshwarappa (owns four mango trees). Case: Vedavathi Commercial Bank, Hiriyur: Shruthi, Mr Gomes.
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Eshwarappa (owns four mango trees). Case: Garani Commercial Bank, Hiriyur: Shruthi, Mr Gomes.
 - Greeting / goodbye: fresh for B22.
 
 ---
@@ -176,7 +176,7 @@ N039 · And then the instalments flow, through the box, to the investors.
 
 > 1 C: "5. COLLECT, pay out by layers"
 
-N040 · Which of these comes at the very beginning? Selling the slips, choosing the loans, or founding layers?
+N040 · Which of these comes at the very beginning? Selling the slips, choosing the loans, or making the layers?
 
 > 1 C: "First: sell notes · choose and pool loans · make layers?" · H: 6 s
 
@@ -318,11 +318,11 @@ N073 · And you too can buy such a slip, if you happen to have a crore. This is 
 
 > 1 C: "Smallest ticket: Rs 1 CRORE per investor"
 
-## Hiriyur, Vedavathi Commercial Bank
+## Hiriyur, Garani Commercial Bank
 
-N074 · Now some practice. In Hiriyur, Shruthi of Vedavathi Commercial Bank has three heaps of farm loans on her table.
+N074 · Now some practice. In Hiriyur, Shruthi of Garani Commercial Bank has three heaps of farm loans on her table.
 
-> 1 C: "Case: Vedavathi Commercial Bank, Hiriyur · Shruthi"
+> 1 C: "Case: Garani Commercial Bank, Hiriyur · Shruthi"
 
 N075 · The first heap, ten crore, was lent for eighteen months, payable in instalments. What does the bank have to keep?
 
