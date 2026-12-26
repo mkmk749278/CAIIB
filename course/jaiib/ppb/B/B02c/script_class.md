@@ -90,7 +90,7 @@ N019 · Ten crore.
 
 > 1 C: "20 − 5 − 5 = Rs 10 crore"
 
-N020 · Then we compare what he borrows with what he owns. Up to two rupees borrowed for one of his own is healthy. For very heavy industries it may be three.
+N020 · Then we check the debt-equity ratio. What does he borrow, compared with what he owns? Up to two rupees borrowed for one of his own is healthy. For very heavy industries it may be three.
 
 > 1 C: "DEBT–EQUITY: up to 2 : 1 (capital-heavy: 3 : 1)"
 
@@ -108,7 +108,7 @@ N023 · Now the next cup. The rent, the watchman and the insurance cost six lakh
 
 > 1 C: "FIXED COSTS: Rs 6,00,000 a year"
 
-N024 · He sells a box of cups for one hundred and fifty rupees. The paper and the glue in it cost ninety. So sixty rupees stay with him from each box.
+N024 · He sells a box of cups for one hundred and fifty rupees. The paper and the glue in it cost ninety. So sixty rupees stay with him from each box. That is called the contribution.
 
 > 1 C: "Price 150 − variable cost 90 = CONTRIBUTION 60 a box"
 
@@ -126,7 +126,7 @@ N027 · He can make thirty thousand boxes in a year. So he starts to earn when h
 
 ## The ratio that they love
 
-N028 · Here comes the one that is asked every time. Each year he owes us an instalment and the interest. Is there enough in his hand for both?
+N028 · Here comes the one that is asked every time, the Debt Service Coverage Ratio. D-S-C-R. Each year he owes us an instalment and the interest. Is there enough in his hand for both?
 
 > 1 C: "DEBT SERVICE COVERAGE RATIO (DSCR)"
 
@@ -134,7 +134,7 @@ N029 · What does he have in his hand? Not only the profit. The depreciation too
 
 > 1 C: "Profit after tax + DEPRECIATION"
 
-N030 · And the interest. He has already paid it before he counted his profit, so we put it back. This is the step that people forget.
+N030 · And the interest. It was already taken off before he counted his profit after tax, so we add it back. This is the step that people forget.
 
 > 1 C: "+ INTEREST on the term loan (added back)"
 
@@ -192,11 +192,11 @@ N043 · No. It is about the long loan, instalment and interest.
 
 ## Three words for the end
 
-N044 · How well is our loan covered by his machines? We divide what the fixed things are worth by the long loan. A good value is about one and a quarter or more.
+N044 · How well is our loan covered by his land and machines? That is the Fixed Assets Coverage Ratio. We divide what the fixed things are worth by the long loan. A good value is about one and a quarter or more.
 
 > 1 C: "FIXED ASSETS COVERAGE RATIO = net fixed assets ÷ long-term loan · 1.25 or more"
 
-N045 · Big projects are also judged by what future money is worth today. If more comes back than goes in, that value is above zero, and we are pleased.
+N045 · Big projects are also judged by what future money is worth today. The Net Present Value, or N-P-V. If more comes back than goes in, it is above zero, and we are pleased.
 
 > 1 C: "NET PRESENT VALUE above 0 · INTERNAL RATE OF RETURN above the cost of capital"
 
