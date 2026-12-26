@@ -154,11 +154,11 @@ N034 · Or he can take a share of the profit, if the profit goes above an agreed
 
 > 1 C: "or a share of the PROFIT above a line (hurdle)"
 
-N035 · But if the portfolio falls first, he must bring it back to its earlier highest value before he takes a share again. This is the high watermark.
+N035 · But if the portfolio value falls first, he must bring it back up to its earlier highest value before he can charge a profit share again, this rule is called the high watermark.
 
 > 1 C: "HIGH WATERMARK: no fee on merely winning back a loss"
 
-N036 · Other operating costs can be at most half a per cent a year, without counting the brokerage.
+N036 · Other operating costs can be at most half a per cent a year, not counting the brokerage paid when buying and selling shares.
 
 > 1 C: "Operating costs: at most 0.50 % a year (without brokerage)"
 
@@ -204,146 +204,150 @@ N046 · For example, a client can say, I do not want shares of any cigarette com
 
 > 1 C: ""No tobacco": possible in PMS"
 
-N047 · A rich client wants only companies that are good for nature and for people. What kind of portfolio will the manager build for her?
+N047 · Some clients go further, and want only companies that are good for nature and for people. That is a portfolio by social values, or E-S-G, for environmental, social and governance.
 
-> 1 C: "Only firms good for nature and people → ?" · H: 6 s
+> 1 C: "ESG = Environmental · Social · Governance: portfolio by social values"
 
-N048 · A portfolio by social values, also called an E-S-G portfolio. It stands for environmental, social and governance.
-
-> 1 C: "Portfolio by ESG / social values"
-
-N049 · Is portfolio management always better? No. The fees are higher, the money sits in only a few shares, and she pays tax on the profit of each sale.
+N048 · Is portfolio management always better? No, the fees are higher, the money sits in fewer shares, and because the shares are in her own name, she pays tax on the profit of every sale.
 
 > 1 C: "BAD sides: high entry · higher FEES · concentrated · tax at each sale · paperwork"
 
-N050 · In a mutual fund, who owns the shares: Shalini, or the fund?
+N049 · In a mutual fund, who owns the shares: Shalini, or the fund?
 
 > 1 C: "Fund's shares: whose name?" · H: 5 s
 
-N051 · The fund. Shalini owns only the units.
+N050 · The fund. Shalini owns only the units.
 
 > 1 C: "The fund"
 
+N051 · Another client says, no coal mines, and no company that treats its workers badly. What is such a portfolio called?
+
+> 1 C: "No coal, fair to workers → which portfolio?" · H: 6 s
+
+N052 · An E-S-G portfolio, built on social values.
+
+> 1 C: "Portfolio by ESG / social values"
+
 ## And the bank?
 
-N052 · May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI.
+N053 · May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI.
 
 > 1 C: "BANK: only through a GROUP company, with RBI's prior approval"
 
-N053 · And there, too, nobody may promise a fixed return.
+N054 · And there, too, nobody may promise a fixed return.
 
 > 1 C: "No guaranteed return"
 
-N054 · For very large investors, the ones with ten crore rupees or more, the rules are lighter. SEBI trusts them to look after themselves.
+N055 · And one last SEBI rule. For very large investors, the ones with ten crore rupees or more, the rules are lighter. SEBI trusts them to look after themselves.
 
 > 1 C: "LARGE VALUE accredited investor: from Rs 10 CRORE, fewer limits"
 
 ## Mannanur, Kinnera Commercial Bank
 
-N055 · Now some practice. In Mannanur, Ruchitha of Kinnera Commercial Bank has four questions about portfolio management on her desk.
+N056 · Now some practice. In Mannanur, Ruchitha of Kinnera Commercial Bank has four questions about portfolio management on her desk.
 
 > 1 C: "Case: Kinnera Commercial Bank, Mannanur · Ruchitha"
 
-N056 · A contractor has seventy-five lakh, and he does not want a phone call before every trade. Which contract suits him?
+N057 · A contractor has seventy-five lakh, and he does not want a phone call before every trade. Which contract suits him?
 
 > 1 C: "Q1. Rs 75 lakh, no calls wanted → which kind?" · H: 5 s
 
-N057 · Discretionary.
+N058 · Discretionary.
 
 > 1 C: "Discretionary"
 
-N058 · The manager promises him twelve per cent for sure. What does Ruchitha think?
+N059 · The manager promises him twelve per cent for sure. What does Ruchitha think?
 
 > 1 C: "Q2. "12 % guaranteed" → ?" · H: 5 s
 
-N059 · That is not allowed. No manager may guarantee a return.
+N060 · That is not allowed. No manager may guarantee a return.
 
 > 1 C: "Not allowed"
 
-N060 · He also wants one per cent at the start, just for joining. Is that allowed?
+N061 · He also wants one per cent at the start, just for joining. Is that allowed?
 
 > 1 C: "Q3. 1 % for joining → allowed?" · H: 5 s
 
-N061 · No. There can be no upfront fee.
+N062 · No. There can be no upfront fee.
 
 > 1 C: "No upfront fee"
 
-N062 · And Mr Fernandez, the branch manager, asks, can our branch offer this service on its own?
+N063 · And Mr Fernandez, the branch manager, asks, can our branch offer this service on its own?
 
 > 1 C: "Q4. Branch offers PMS itself?" · H: 6 s
 
-N063 · No. Only through a group company, and with the approval of RBI.
+N064 · No. Only through a group company, and with the approval of RBI.
 
 > 1 C: "Group company, RBI approval"
 
 ## Five questions, the way they come in the paper
 
-N064 · And now five short ones, as they come in the exam. One. What is the minimum investment for portfolio management?
+N065 · And now five short ones, as they come in the exam. One. What is the minimum investment for portfolio management?
 
 > 1 C: "1. PMS minimum?" · H: 5 s
 
-N065 · Fifty lakh rupees.
+N066 · Fifty lakh rupees.
 
 > 1 C: "Rs 50 lakh"
 
-N066 · Two. What is the minimum net worth of a portfolio manager?
+N067 · Two. What is the minimum net worth of a portfolio manager?
 
 > 1 C: "2. Manager's net worth?" · H: 5 s
 
-N067 · Five crore rupees.
+N068 · Five crore rupees.
 
 > 1 C: "Rs 5 crore"
 
-N068 · Three. The manager suggests, and the customer decides. Which contract is that?
+N069 · Three. The manager suggests, and the customer decides. Which contract is that?
 
 > 1 C: "3. Suggests, client decides?" · H: 5 s
 
-N069 · Non-discretionary.
+N070 · Non-discretionary.
 
 > 1 C: "Non-discretionary"
 
-N070 · Four. What is the highest exit load in the first year?
+N071 · Four. What is the highest exit load in the first year?
 
 > 1 C: "4. Exit load, year 1?" · H: 5 s
 
-N071 · Three per cent.
+N072 · Three per cent.
 
 > 1 C: "3 %"
 
-N072 · Five. Who regulates portfolio managers?
+N073 · Five. Who regulates portfolio managers?
 
 > 1 C: "5. Regulator?" · H: 5 s
 
-N073 · SEBI.
+N074 · SEBI.
 
 > 1 C: "SEBI"
 
 ## From memory
 
-N074 · Her hair is dry now. Before we finish, let us check three things from memory. One. In portfolio management, in whose name are the shares?
+N075 · Her hair is dry now. Before we finish, let us check three things from memory. One. In portfolio management, in whose name are the shares?
 
 > 1 C: "Memory 1: PMS: shares in whose name?" · H: 5 s
 
-N075 · In the name of the client. Two. Can you name one thing that the manager may never do for her?
+N076 · In the name of the client. Two. Can you name one thing that the manager may never do for her?
 
 > 1 C: "Memory 2: he may never?" · H: 7 s
 
-N076 · Borrow, or promise a return. And the last one. What is the difference between non-discretionary and advisory?
+N077 · Borrow, or promise a return. And the last one. What is the difference between non-discretionary and advisory?
 
 > 1 C: "Memory 3: non-discretionary · advisory?" · H: 8 s
 
-N077 · In non-discretionary, the manager does the buying after her yes. In advisory, she does it herself.
+N078 · In non-discretionary, the manager does the buying after her yes. In advisory, she does it herself.
 
 > 1 C: "He acts · she acts"
 
-N078 · Vanajakshi signs once more that he may decide alone. But no phone calls between seven and eight, she writes underneath.
+N079 · Vanajakshi signs once more that he may decide alone. But no phone calls between seven and eight, she writes underneath.
 
 > 1 M: centre "D05: portfolio management" · "Discretionary: he decides · non: she decides · advisory: she acts" · "Rs 50 lakh · net worth Rs 5 crore" · "No borrowing, no guarantee, no upfront fee" · "Exit 3, 2, 1, 0 · report every 3 months" · "Own shares, not units" · "Bank: group company"
 
-N079 · But one question stays with her. Those two shares had gone up. Why did he sell exactly those?
+N080 · But one question stays with her. Those two shares had gone up. Why did he sell exactly those?
 
 > 1 C: "Homework: why does a manager sell shares that have gone up?"
 
-N080 · Mr Hegde notes it down in his diary, with the time.
+N081 · Mr Hegde notes it down in his diary, with the time.
 
 > 1 C: "Next: how a portfolio is built"

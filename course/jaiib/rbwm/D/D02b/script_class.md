@@ -90,7 +90,7 @@ N019 · But if she keeps her bond until it matures, the seesaw does not hurt her
 
 > 1 C: "Held to maturity: face value"
 
-N020 · And if you want to know what a bond really earns until the end, with the price that you paid and all the coupons, you look at the yield to maturity.
+N020 · And if you buy a bond at a higher or lower market price and want to know what it really earns until the end, combining that price and all the coupons, you look at the yield to maturity.
 
 > 1 C: "YIELD TO MATURITY (YTM): total yearly return if held to the end"
 
@@ -116,7 +116,7 @@ N025 · And is the interest tax-free, because it comes from the government? Many
 
 > 1 C: "TAX-FREE? NO: interest is TAXABLE (asked 3 times)"
 
-N026 · There was once a savings bond of the government with seven point seven five per cent. It was sold from January twenty eighteen to May twenty twenty, from one thousand rupees upwards, and the word taxable was even in its name.
+N026 · Exams still ask about an older government savings bond at seven point seven five per cent, sold from January twenty eighteen to May twenty twenty from one thousand rupees upwards, which even had the word taxable in its name.
 
 > 1 C: "7.75 % SAVINGS (TAXABLE) BONDS, 2018: 10 January 2018 to 28 May 2020 · from Rs 1,000 · minors through guardians"
 
@@ -190,7 +190,7 @@ N042 · If a bond is sold in small pieces to people like you and me, it is calle
 
 > 1 C: "RETAIL BOND: small pieces for individual investors"
 
-N043 · And there is a strange one, the perpetual bond. It has no maturity date. It pays interest for ever, and only the company may call it back one day.
+N043 · And there is a strange one, the perpetual bond. It has no maturity date, so it pays interest for ever, and only the company has the right to buy it back one day.
 
 > 1 C: "PERPETUAL BOND: NO MATURITY · issuer may call it (e.g. banks' AT1)"
 
@@ -232,7 +232,7 @@ N052 · In a mandatory convertible, nobody decides. On a fixed day it must becom
 
 > 1 C: "MANDATORY: MUST become shares"
 
-N053 · And in a reverse convertible, the company decides. It will give her shares when their price has fallen.
+N053 · And in a reverse convertible, the company decides, so it will hand her shares when their price has fallen instead of paying back cash.
 
 > 1 C: "REVERSE: the COMPANY decides · pays in shares when they have fallen"
 

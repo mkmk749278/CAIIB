@@ -48,7 +48,7 @@ N009 · Also think about the time and the tax, although the textbook does not co
 
 > 1 C: "+ time, tax"
 
-N010 · The options often contain one word that does not belong to these elements. Hedging, for example. It is a tool against risk, and not an element of an investment. And if hedging is not there, but taxability is, then taxability is the odd one out.
+N010 · In past papers, two words were put among these four to confuse you. One is hedging, which means protecting yourself against a loss, a tool and not an element. The other is taxability. Neither of them is one of the four.
 
 > 1 C: "Odd one out: HEDGING (a tool) · if only risk, return, safety and tax are given: tax"
 
@@ -100,7 +100,7 @@ N021 · Do not use the face value, the amount printed on the share.
 
 N022 · A company has ten lakh shares, and the market price is two hundred and fifty rupees. What is its market capitalisation?
 
-> 1 C: "10 lakh shares × Rs 250 = ?" · H: 9 s
+> 1 C: "10 lakh shares × Rs 250 = ?" · H: 14 s
 
 N023 · Twenty-five crore.
 
@@ -128,7 +128,7 @@ N028 · Eighty divided by four years is twenty. And the square root of twenty is
 
 > 1 C: "80 ÷ 4 = 20 → √20 = 4.47 %"
 
-N029 · Your calculator has a key for the square root. Type twenty, and press root.
+N029 · On your exam calculator, just type twenty and press the square root key to get it.
 
 > 1 C: "Keys: 20 √"
 
@@ -152,7 +152,7 @@ N034 · And was the return worth the risk? The Sharpe ratio tells you. Take the 
 
 > 1 C: "SHARPE = (return − safe rate) ÷ STANDARD DEVIATION"
 
-N035 · If you divide by beta instead, you get the Treynor ratio.
+N035 · If you divide by beta instead, measuring return against systematic risk alone, you get the Treynor ratio.
 
 > 1 C: "TREYNOR = (return − safe rate) ÷ BETA"
 
@@ -166,7 +166,7 @@ N037 · Zero point eight.
 
 ## Somebody who does it for you
 
-N038 · Vanajakshi says, I do not want to do such sums every evening. Then a professional can do it for her. This is investment management.
+N038 · At the next desk, Vanajakshi has listened to all this. She says, I do not want to do such sums every evening. Then a professional can handle it for her, and that is investment management.
 
 > 1 C: "INVESTMENT MANAGEMENT: a professional looks after the investments"
 
@@ -218,7 +218,7 @@ N050 · And who are his clients? Individuals like Vanajakshi, but also instituti
 
 > 1 C: "Clients: INDIVIDUALS and INSTITUTIONS (pension funds, insurers)"
 
-N051 · So if an option says only institutions, or only individuals, it is wrong. His fee is usually one to two per cent a year of the money that he manages.
+N051 · So if an exam option says only institutions or only individuals, mark it wrong. And what does he charge? Usually one to two per cent a year of the money he manages.
 
 > 1 C: ""Only institutions" / "only individuals" = wrong · fee: about 1 to 2 % a year of the assets"
 

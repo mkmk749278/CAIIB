@@ -64,7 +64,7 @@ In December two thousand eight, with ten large banks as owners.
 
 And it is not there to make a profit. In the company law, this is a Section eight company. In old books, Section twenty-five.
 
-What belongs to it? U-P-I, IMPS, RuPay, the bulk payments NACH, the bills, and the network of the cash machines.
+What belongs to it? U-P-I, IMPS, RuPay, the bulk payments called NACH, the National Automated Clearing House, the Bharat Bill Payment System, and the network of the cash machines.
 
 But two roads belong to RBI itself, NEFT and RTGS. We travel on them in the class after next.
 
@@ -80,13 +80,13 @@ Four letters for the bank, then always a zero, and six for the branch.
 
 We need it for NEFT, RTGS, and IMPS.
 
-The second is at the bottom of his cheque, in magnetic ink. Nine digits. That is the M-I-C-R code.
+The second is at the bottom of his cheque, in magnetic ink. Nine digits. That is the M-I-C-R code, magnetic ink character recognition.
 
 Three for the city, three for the bank, three for the branch.
 
 And for international banking across the world, there is the SWIFT code. Eight characters, or eleven with the branch.
 
-The word was asked eighteen times. Society for Worldwide Interbank Financial Telecommunication.
+Its full form was asked eighteen times in the exam: Society for Worldwide Interbank Financial Telecommunication.
 
 It carries messages between banks, and not the money.
 
@@ -98,11 +98,11 @@ In an I-F-S-C, what is always in the fifth place? (pause 5 seconds)
 
 A zero.
 
-For people who send money by phone, there is a small one. Seven digits, the mobile money identifier.
+People who send money by phone use a shorter code, of seven digits. It is the mobile money identifier, M-M-I-D.
 
 Each payment by U-P-I or IMPS also gets a twelve-digit reference number. If something goes wrong, we need just that.
 
-And large companies have an identity card for the whole world, with twenty characters. The legal entity identifier.
+And large companies have an identity card for the whole world, with twenty characters. The legal entity identifier, L-E-I.
 
 For payments of fifty crore rupees and above, both the sender and the receiver must have it. Private individuals do not need it.
 
@@ -118,9 +118,9 @@ It cannot bounce, because it has been paid before.
 
 The bank owes the money now. So the bank is the debtor, and the holder is the creditor.
 
-It is good for three months. And with cash you can only buy it below fifty thousand.
+A draft is valid for three months. And you can buy it with cash only if it is below fifty thousand rupees.
 
-From fifty thousand on, through an account.
+From fifty thousand onwards, the money must come through a bank account.
 
 Someone puts exactly fifty thousand rupees in notes on the counter, for a draft. What does Lokesh say? (pause 5 seconds)
 
@@ -138,7 +138,7 @@ What stays behind in this system, the picture or the paper? (pause 5 seconds)
 
 The paper.
 
-In the paper, they like to match roads and years. Four are enough.
+Exam questions like to match roads and years. Four are enough.
 
 The cheque picture, two thousand eight. Mobile banking, the same year in October.
 
@@ -152,19 +152,19 @@ Mallanna asks the most important question last. If the money disappears on the w
 
 Three cases. If it was our mistake, we bear all, even if you never told us.
 
-If it was yours, you told somebody your secret number, you bear all, until the moment when you tell us.
+If the mistake was yours, say you told somebody your PIN, you bear the whole loss until you report it to us.
 
-What disappears after that, is ours.
+What disappears after your report is our loss.
 
 And if it was neither of us, but somewhere on the road, then you have three working days. If you tell us in that time, you bear nothing.
 
-From the fourth to the seventh day, a part, up to a limit.
+From the fourth to the seventh day, you bear a part, up to a limit. And after seven days, the policy of the bank's board decides.
 
 And while we look into it, the money comes back to your account, within ten working days.
 
-From January twenty twenty-seven, new and shorter times are in force.
+These are the rules until the end of twenty twenty-six. From January twenty twenty-seven, the three and the seven working days both become five calendar days. So look at the date in the question.
 
-A shopkeeper told a stranger his secret number at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear? (pause 12 seconds)
+A shopkeeper told a stranger his PIN at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear? (pause 12 seconds)
 
 Five thousand. The three thousand after his call are borne by the bank.
 
@@ -206,7 +206,7 @@ Five. In which year did the cheque truncation system begin? (pause 5 seconds)
 
 In two thousand eight.
 
-The map is rolled up. Before we finish, let us check three things from memory. One. Which law is about payment systems? (pause 6 seconds)
+Before we finish, let us check three things from memory. One. Which law is about payment systems? (pause 6 seconds)
 
 The Payment and Settlement Systems Act. Two. What are the three parts of the nine digits on a cheque? (pause 8 seconds)
 

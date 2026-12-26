@@ -1,5 +1,5 @@
 # B06b · "Learning, Power, and Teams" · CLASS EDITION (r2, with cue sheet)
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · Gemini blind listening r1 9 / 8 / 9 / 9, its four wording edits and one longer pause applied (`listener_c1.md`)
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · Gemini blind listening r1 9 / 8 / 9 / 9, its four wording edits and one longer pause applied (`listener_c1.md`) · second listen before recording, 26 Dec 2026, r7: 9 / 9 / 9 / 9, mended
 - Plan: gemini_ABM_PLAN_B_r1.md §B06 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B05 → B06 → B06b → B07.
 - Syllabus: B3.1 & B3.2 (Locus of Control — Rotter vs Self-Efficacy — Bandura; Learning at Work — Thorndike's Law of Effect, Skinner's Operant Conditioning, Bandura's Social Learning Theory; Perception & Fundamental Attribution Error — Ross; Bases of Power — French & Raven's five bases + reflected power as exam-paper term; Group vs Team; Tuckman's five stages of group development).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B06_r2_part2.md, rows cited as [F14]–[F20] (academic/university pages opened in full; reflected power taught in one line as an exam-paper term without an invented source).
@@ -26,7 +26,7 @@ N002 · Now it is Monday, week two. Girish walks in with his coffee and looks at
 N003 · Prashant blames the central software team for every delay. Neha has stopped speaking, after one sharp remark. Nobody is sure who can decide what. They sit at one table like four separate desks.
 > 1 N: "Week 2 friction: blaming others · silence after criticism · unclear authority · working in silos"
 
-N004 · Four troubles: blame, silence, power, and no team. We will take them one after the other, and by the end you will see those four desks become one team.
+N004 · Four troubles, then: blame, silence, confusion over power, and no real team. We will take them one after the other, and by the end you will see those four desks become one team.
 > 1 N: "Week two: blame · silence · power · no team"
 
 ## Chapter 1 · Locus of Control and Self-Efficacy
@@ -98,7 +98,7 @@ N025 · Public praise that builds the habit is Positive Reinforcement. Withholdi
 
 ## Chapter 3 · Perception and Attribution
 
-N026 · The habits are better. But before we come to power, blame sneaks back in once more, on Thursday, through one small misunderstanding. Revathi comes in ten minutes late, sits down, and says nothing.
+N026 · The team's daily habits are better now. But before we come to power, blame sneaks back in once more, on Thursday, through one small misunderstanding. Revathi comes in ten minutes late, sits down, and says nothing.
 > 1 M: Node 3 appears: "Perception & Attribution" [F19]
 
 N027 · Prashant immediately thinks: Revathi is careless and does not respect the team's time. What he does not know is that a branch manager caught Revathi in the corridor with an urgent fraud alert right before the meeting.
@@ -153,7 +153,7 @@ N040b · Let us take each of those four through a person. Knowledge power: Revat
 
 > 1 C: "Knowledge power ≈ Expert (you know it) · Charismatic power ≈ Referent (your personality pulls people)"
 
-N040c · Emotional power is not one of the five — it is a loose name for reading how people feel, staying calm yourself, and moving them by their feelings. And collaborative power is not held over anybody. It grows between people when they put their strengths together.
+N040c · Emotional power is not one of the five — it is a loose name for reading how people feel, staying calm yourself, and reaching them through their feelings. And collaborative power is not held over anybody. It grows between people when they put their strengths together.
 
 > 1 C: "Emotional power = moving people through feelings · Collaborative power = power WITH others, not over them"
 
@@ -199,7 +199,7 @@ N043 · Following Harish out of admiration is Referent power. Threatening an adv
 N044 · Three troubles are behind them now: the blame, the silence, and the question of power. One is left. Until now these four were a working group: people sharing a table, each guarding his or her own target.
 > 1 M: Node 5 appears: "Group vs Team · Tuckman's 5 Stages" [F17]
 
-N045 · In a working group people share information, but each one answers only for his own work, and the result is just the sum. A team has one goal, skills that fill each other's gaps, and everybody answers for the result together. So four people do more than four people's work. That extra has a name: synergy.
+N045 · In a working group people share information, but each one answers only for his or her own work, and the result is just the sum of separate efforts. A team has one goal, skills that fill each other's gaps, and everybody answers for the result together. So four people do more than four people's work. That extra has a name: synergy.
 > 1 C: "Group: individual accountability, sum of parts · Team: shared accountability, complementary skills, synergy"
 
 N046 · How does a group cross over? In nineteen sixty-five Bruce Tuckman gave four stages, and in nineteen seventy-seven a fifth was added. Walk through them with our four.

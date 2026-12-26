@@ -76,7 +76,7 @@ What happens at sixty? A subscriber from the private sector may take up to eight
 
 For a government employee it is still sixty per cent in cash, and forty per cent for the annuity. Old books give sixty and forty for everybody.
 
-And if the savings are not more than eight lakh rupees, everything can be taken in cash.
+And if the total pension savings are not more than eight lakh rupees, everything can be taken in cash.
 
 Shalini works in a private company. At sixty she has thirty lakh rupees in the system. How much must go into an annuity at least? (pause 9 seconds)
 
@@ -88,7 +88,7 @@ After twenty-five years of service, the pension is half of the average basic pay
 
 With at least ten years of service, it is at least ten thousand rupees a month.
 
-And after his death, the family gets sixty per cent of his pension.
+And after the employee's death, the family gets sixty per cent of that pension.
 
 And for people without a regular employer, like a woman who sells vegetables, there is the Atal Pension Yojana.
 
@@ -124,7 +124,7 @@ It does not have to be registered, but she may do it.
 
 If she wants to change something later, she can add a codicil. That is an addition to the will, and it also needs two witnesses.
 
-In some cities a will once had to be confirmed by a court first. This is called probate, and since twenty twenty-five it is no longer compulsory.
+Earlier, in some cities, a will had to be formally proved and confirmed by a court first, this is called probate, and since twenty twenty-five it is no longer compulsory.
 
 A man signs his will alone in his room, and locks it in a cupboard. What is missing? (pause 6 seconds)
 

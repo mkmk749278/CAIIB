@@ -80,7 +80,7 @@ In front there are the machines, also at night. Then somebody who asks, what can
 
 On the wall hangs the notice board. Two feet by two, at least.
 
-One must be able to read it from three to five metres.
+You must be able to read it from three to five metres.
 
 And how long is the bank open for you? At least four hours on a weekday, and two on a working Saturday.
 

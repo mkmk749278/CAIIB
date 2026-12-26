@@ -1,5 +1,5 @@
 # B01 · "HRM and HRD: What Each Does" · CLASS EDITION (script r2, with cue sheet)
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9, two small wordings applied; voice page 3 parts
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9, two small wordings applied; voice page 3 parts · second listen before recording, 26 Dec 2026, r8: 9 / 8 / 9 / 9, mended
 - Plan: gemini_ABM_PLAN_B_r1.md §B01 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (early thinkers timeline: Owen, Babbage, Taylor, Gantt & Gilbreths, Weber, Mayo/Hawthorne, Drucker, Schein; HR Planning demand/supply/gap/remedies). Course order: B01 → B02 → B03.
 - Syllabus: B1.1 (The Perspective — Human Capital in the Knowledge Era, 4 HR evolution waves, VUCA framework & origin, early management thinkers), B1.2 (Relationship between HRM & HRD, core HRM functions & acquisition subsystem, Human Resource Planning: demand forecast, supply forecast, gap, shortage & surplus remedies).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B01_r2_part2.md, rows cited as [F1]–[F12]. Sums: one live HR Planning headcount sum in Chapter 5 (120 - 8 - 4 = 108 supply; 120 + 15 = 135 demand; 135 - 108 = 27 shortage) plus one practice check (90 - 78 = 12 shortage).
@@ -122,7 +122,7 @@ N034 · Let us unpack each letter cleanly using our third memory hook. Volatilit
 N035 · V stands for Volatility. It means rapid, sudden, large swings in the environment, like interest rates or bond yields jumping sharply in a matter of days. The key clue is speed and size of change.
 > 1 G: quadrant V "Volatility = Speed & Size of Swings"
 
-N035a · If a question uses the word turmoil, it wants this letter. Turmoil is Volatility.
+N035a · If a question uses the word turmoil, think of the letter V. Turmoil is Volatility.
 > 1 C: "turmoil → Volatility"
 
 N036 · U stands for Uncertainty. It means lack of predictability about what will happen next, like waiting in thick fog for a pending regulatory decision or a competitor's next move. Even if you know the past, the future outcome is not yet visible.
@@ -197,7 +197,7 @@ N053 · And Joseph notices one more thing: junior officers always study a senior
 > 1 C: thinker card "Edgar Schein (1985) · 3 Layers of Organisational Culture"
 
 N054 · Quick check on Joseph's floor walk. When that tight-knit clearing team slowed down purely because their social group was split apart, which classic management study and thinker explained why social relationships and supervisor attention drive productivity?
-> 1 C: prompt "Split team slows down → which study & thinker?" · H: 5 s
+> 1 C: prompt "Split team slows down → which study & thinker?" · H: 8 s
 
 N055 · The Hawthorne Studies led by Elton Mayo, the foundation of the Human Relations movement.
 > 1 G: "Elton Mayo & Hawthorne Studies" glowing
@@ -213,10 +213,10 @@ N057 · Shanthi gently puts her hand over the form. Wait, Joseph, she says. Befo
 N057a · And where do you look for that person? Inside the bank, or outside? Promoting your own people is quick, and it keeps them happy. But if a bank only ever looks inside, no new ideas come in, and slowly the performance itself goes down. Papers have asked exactly this.
 > 1 C: "Only internal hiring, always → no fresh ideas → job performance declines (asked)"
 
-N057b · And a second one. Suppose people keep leaving a bank, one after another. Which HR function should work on it first? Not recruitment. Employee relations: listening to people, settling their grievances, making them want to stay.
+N057b · And one more question from the papers. Suppose people keep leaving a bank, one after another. Which HR function should work on it first? Not recruitment. Employee relations: listening to people, settling their grievances, making them want to stay.
 > 1 C: "High turnover → Employee Relations (listen, settle grievances, retain)"
 
-N058 · Now come back to Shanthi's three questions before hiring. That disciplined process is Human Resource Planning, or HR Planning. Its goal is simple and vital: having the right number of people, with the right skills, in the right branches, at the right time.
+N058 · Now come back to Shanthi's three questions before hiring: how many we need, whom we have, and the gap. That disciplined process is Human Resource Planning, or HR Planning. Its goal is simple and vital: having the right number of people, with the right skills, in the right branches, at the right time.
 > 1 C: definition card "HR Planning: Right Number · Right Skills · Right Place · Right Time"
 
 N059 · Let us work through Bengaluru zone's real numbers for the coming twelve months right on Shanthi's whiteboard. Step one is the Supply Forecast. You take an inventory of current employees and adjust for expected exits such as retirements, resignations, transfers out, and promotions.
@@ -246,7 +246,7 @@ N066 · What if the numbers flip and Supply exceeds Demand, say after a bank mer
 N067 · First come gentler, humane steps: a hiring freeze so you do not replace people who retire or resign naturally, redeploying and retraining surplus staff into growing digital or sales desks, and offering Voluntary Retirement Schemes, or VRS, to encourage early retirement. Layoffs or retrenchment sit strictly as a painful last resort.
 > 1 G: Surplus ladder "1. Hiring Freeze / Attrition · 2. Redeploy & Retrain · 3. VRS / Early Retirement · 4. Layoff (Last Resort)"
 
-N067a · And since we just mentioned bank mergers, remember one Indian banking exam name: the Narasimham Committee, which recommended merging banks into fewer, stronger institutions for greater efficiency and stability, not opening more banks or restricting mergers to private banks alone.
+N067a · And since we just mentioned bank mergers, remember one Indian banking exam name: the Narasimham Committee. It recommended merging banks into fewer, stronger institutions for greater efficiency and stability, not opening more banks or restricting mergers to private banks alone.
 > 1 C: "Narasimham Committee on mergers: fewer but stronger banks, for efficiency and stability"
 
 N068 · Quick check. A bank merges two branches in the same street and now has ten clerks too many. Three ideas are on the table: overtime for the others, hiring a few trainees, or not replacing the two clerks who retire in May. Which one fits a surplus?

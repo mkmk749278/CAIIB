@@ -150,7 +150,7 @@ A house loan was fully paid out on the third of March, and registered on the nin
 
 From the ninth of April.
 
-How big must the bank's share be? Five or ten per cent. This is what comes in the paper, again and again.
+How big must the bank's share be? Five or ten per cent. This has come up in past exams, again and again.
 
 If the loans were made for two years or less, it is five per cent.
 

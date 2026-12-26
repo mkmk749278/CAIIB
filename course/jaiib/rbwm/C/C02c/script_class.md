@@ -24,7 +24,7 @@ N003 · It does not belong to a bank. It belongs to a company that is not a bank
 
 ## White
 
-N004 · Such a machine is called a white label A-T-M. White, because no bank's name is on it.
+N004 · Such a machine is called a white label A-T-M. White, because it is not painted in the colours of any bank.
 
 > 1 C: "WHITE LABEL ATM (WLA): no bank's logo"
 
@@ -56,7 +56,7 @@ N011 · And the company must be financially strong, it must maintain a net worth
 
 > 1 C: "Net worth: at least Rs 100 CRORE, always"
 
-N012 · The first one was called Indicash. It came in June twenty thirteen, in a small place near Thane, and it belonged to a company of the Tatas.
+N012 · The first one was called Indicash. It opened in June twenty thirteen, in a small place near Thane, and belonged to a Tata group company.
 
 > 1 C: "First WLA: INDICASH, 27 June 2013, Tata Communications Payment Solutions, Chandrapada (Thane)"
 
@@ -112,7 +112,7 @@ N024 · So the bank gets a machine without having to buy one.
 
 > 1 C: "Bank saves the investment"
 
-N025 · So, white label means no bank's name at all. Brown label means a bank's name, on a machine that somebody else owns.
+N025 · So, white label means the machine carries the name of the company that is not a bank. Brown label means it carries the bank's name, though somebody else owns it.
 
 > 1 C: "White = no bank · brown = bank's name, rented machine"
 
@@ -184,7 +184,7 @@ N041 · On his card machine there is a new sticker, right down in the corner. My
 
 > 1 C: "A new sticker that nobody knows"
 
-N042 · Do not laugh about it. Somebody may have changed the machine so that it copies the cards. That is called skimming.
+N042 · Do not ignore it. Somebody may have tampered with the machine so that it copies the cards. That is called skimming.
 
 > 1 C: "Risk: TAMPERING, card SKIMMING"
 
@@ -206,7 +206,7 @@ N046 · Stop using it, and tell the bank.
 
 ## Who may have one?
 
-N047 · Before a merchant gets such a machine, or a payment page on the internet, the bank checks who he is.
+N047 · Before a merchant gets such a machine, or starts accepting online payments, the bank checks who he is.
 
 > 1 C: "Before a merchant is enrolled"
 

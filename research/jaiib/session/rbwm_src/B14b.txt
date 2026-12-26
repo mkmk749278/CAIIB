@@ -16,7 +16,7 @@ This idea is thirty years old. It was called the electronic clearing service, E-
 There were two directions. One pays many. The wages, the pensions, the dividends of a company. That was E-C-S credit. || ECS CREDIT: ONE → MANY: salary · pension · dividend
 And many pay one. The electricity, the instalments of a loan. That was E-C-S debit. || ECS DEBIT: MANY → ONE: bills · loan instalments
 But each region had its own office. And since January twenty twenty it has been closed. || Regional centres · DISCONTINUED in January 2020
-You still meet it in old questions. If a bank was late, it paid the repo rate plus two per cent. || Late credit: REPO RATE + 2 % (asked 4 times)
+You still meet E-C-S in old exam questions: if a bank was late in settling, it had to pay a penalty of the RBI repo rate plus two per cent. || Late credit: REPO RATE + 2 % (asked 4 times)
 A telephone company collects the bills of two lakh customers on the fifth of each month. Which direction is that, credit or debit? || Phone company collects from 2 lakh customers → credit or debit? || 7
 Debit. Many pay one. || Debit
 ## The new way
@@ -26,11 +26,11 @@ Companies may use it, banks, and the government as well. || Users: companies · 
 Since August twenty twenty-one it works on every day, also on Sundays. Before, no salary came on a holiday. || EVERY day since 1 AUGUST 2021
 If the first of August is a Sunday, do the workers get their wages by NACH? || Payday on a Sunday → NACH credit? || 5
 Yes. || Yes, all days
-If a NACH payment fails to reach the receiver, the money must be reversed within one day after the transaction day, after that, the bank pays a hundred rupees a day as compensation. || Not credited → back within T + 1 · then Rs 100 a DAY
+If a NACH payment fails to reach the receiver, the money must be reversed within one day after the transaction day; after that, the bank pays a hundred rupees a day as compensation. || Not credited → back within T + 1 · then Rs 100 a DAY
 ## The permission
 Now the other direction. Can a finance company simply take the instalment out of my account? || May a company simply take money?
 No. You must have allowed it, once, in writing or in the app. This permission is called a mandate. || MANDATE: the customer's permission for debits
-The mandate goes a small round. The bank of the company that collects sends it off. That one is called the sponsor bank. || 1. SPONSOR bank (of the company) sends it
+The mandate takes a short route: the collecting company's bank sends it off, and that bank is called the sponsor bank. || 1. SPONSOR bank (of the company) sends it
 N-P-C-I gives it a number, the unique mandate reference number. || 2. NPCI: UNIQUE MANDATE REFERENCE NUMBER (UMRN)
 And the customer's bank looks at it, and says yes or no. || 3. DESTINATION bank (of the customer) accepts or rejects
 Only then can money be taken from the account. || Then the debits begin
@@ -38,7 +38,7 @@ And what if there is not enough in the account on that day? It is an offence, as
 Which of the two is called the sponsor bank, the finance company's bank, or the customer's bank? || Sponsor bank = whose bank? || 6
 The finance company's bank, because it collects. || The collecting company's bank
 ## Money from the government
-Honnamma in the village gets money from the government for her gas. The office does not know her account. It only knows her Aadhaar number. || Government knows only the AADHAAR number
+NACH also helps with government transfers: take Honnamma in the village, who gets her gas subsidy even though the office does not know her account and only has her Aadhaar number. || Government knows only the AADHAAR number
 The money still arrives. NACH has a bridge for it, the Aadhaar payment bridge. || AADHAAR PAYMENT BRIDGE SYSTEM (APBS), a part of NACH
 It finds the bank account that is linked to the number. This is how the direct benefit transfer works. || Aadhaar number → bank account · for DIRECT BENEFIT TRANSFER (DBT)
 What does the government office need to pay Honnamma by this bridge, her account number, or her Aadhaar number? || APBS: account number or Aadhaar? || 5
@@ -60,9 +60,9 @@ Back in town, Gurumurthy sits down in the evening and pays the bills of his hous
 Today there is one place for all. The Bharat bill payment system. || BHARAT BILL PAYMENT SYSTEM (BBPS)
 In an app, on the web, or at an agent, with cash if he likes. And he gets a receipt at once. || App · web · agent · one receipt
 Above it stands a subsidiary of N-P-C-I, called N-P-C-I Bharat Bill Pay, for bills alone. || Run by NPCI BHARAT BILLPAY LTD (NBBL), subsidiary of NPCI
-It settles between all, and it guarantees that the money arrives. || Central unit: CLEARING and GUARANTEED SETTLEMENT
+It settles the payments between all the banks and billers, and it guarantees that the money arrives. || Central unit: CLEARING and GUARANTEED SETTLEMENT
 Below it are the operating units, banks and others, who bring in the customers and the companies. || OPERATING UNITS (BBPOUs): banks and non-banks
-They no longer need a separate permission from RBI. But one that is not a bank must keep the customers' money in a separate account, only for this. || Banks, payment aggregators: no separate RBI authorisation · non-banks: ESCROW account
+They no longer need separate permission from RBI, though any operating unit that is not a bank must keep customers' money in a separate account meant only for this. || Banks, payment aggregators: no separate RBI authorisation · non-banks: ESCROW account
 He has paid the electricity bill through one bank, and the electricity company has its account with another. Who makes sure that the money gets there? || Two different units: who guarantees settlement? || 7
 The central unit, N-P-C-I Bharat Bill Pay. || NBBL
 ## Which one for what?

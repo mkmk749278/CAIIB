@@ -19,7 +19,7 @@ What does the bank gain? It gets fresh money for new loans, and a part of the ri
 In what form does the investor get the loans? As a deposit, as cash, or as securities? || Investor gets: deposit · cash · securities? || 5
 As securities. || Securities
 ## Who is in it?
-The first is the bank which gave the loans. It is called the originator. || ORIGINATOR: the lender who sells its loans
+Who are the main parties in this process? The first is the bank which gave the loans, called the originator. || ORIGINATOR: the lender who sells its loans
 The second is the person who borrowed, and who pays the instalments. He is called the obligor. || OBLIGOR: the borrower of the loan
 Do not mix these up. The originator gave the loan. The obligor owes it. || Originator GAVE · obligor OWES
 The third are the people who buy the securities, the investors. || INVESTORS: buy the notes
@@ -59,7 +59,7 @@ If the pool is made of loans on houses, the security has a name of its own, a mo
 And what cannot be securitised? Revolving credit that turns over again and again, like credit cards and cash credit. || NO: credit cards, cash credit (REVOLVING)
 Loans which have less than a year to run cannot go in either. || NO: less than 365 DAYS left
 Nor can loans to other lenders, or loans that have just been restructured after a borrower had trouble paying. || NO: loans to other lenders · recently RESTRUCTURED loans
-And loans where everything is paid at the end, in one sum, are also not allowed. But there is one exception, farm loans to individuals, up to twenty-four months. || NO: BULLET loans · except AGRICULTURAL loans to individuals up to 24 months, trade receivables up to 12 months
+And bullet loans, where everything is paid at the end in one sum, are also not allowed, with one exception: farm loans to individuals up to twenty-four months. || NO: BULLET loans · except AGRICULTURAL loans to individuals up to 24 months, trade receivables up to 12 months
 And nobody may take such securities, pool them and cut them once more. || NO: RE-SECURITISATION · synthetic securitisation
 Home loans, credit card dues, car loans. Which of them cannot be securitised? || Home loans · card dues · car loans → out? || 6
 The credit card dues. || Card dues
@@ -77,7 +77,7 @@ If the loans were made for two years or less, it is five per cent. || Original t
 For longer than two years, it is ten per cent. || Over 24 MONTHS → 10 %
 Because over a long time, more can go wrong. || Longer = more can go wrong
 But there are two exceptions. The first is home loans. They run for twenty years, and still the share is only five per cent. || HOME LOANS (RMBS) → 5 %, whatever the term
-The second is farm loans that are paid in one sum at the end. They are short, and still the share is ten. || BULLET loans → 10 %, whatever the term
+The second is farm loans that are paid in one sum at the end. They are short, and still the bank's share is ten per cent. || BULLET loans → 10 %, whatever the term
 So the rule is easy on home loans, and strict on loans paid in one sum. || Home: always 5 · one payment at the end: always 10
 Let us calculate. Car loans for sixty months, forty crore. How much must the bank keep? || Car loans, 60 months, Rs 40 crore → keeps? || 9
 Four crore. || 10 % = Rs 4 crore
@@ -87,7 +87,7 @@ And personal loans for eighteen months, twenty crore? || Personal loans, 18 mont
 One crore. || 5 % = Rs 1 crore
 The bank keeps this share at the bottom, where the losses come first. || Kept first in the FIRST LOSS part
 May it keep as much as it likes? No, not more than twenty per cent of all the securities. Otherwise it would not really have sold the loans. || All it keeps: at most 20 % of the total
-You too can buy such a security, if you happen to have a crore. That is the smallest amount. || Smallest ticket: Rs 1 CRORE per investor
+You too can buy such a security, if you happen to have one crore rupees, because one crore is the minimum investment. || Smallest ticket: Rs 1 CRORE per investor
 ## Hiriyur, Garani Commercial Bank
 Now some practice. In Hiriyur, Shruthi of Garani Commercial Bank has three heaps of farm loans on her table. || Case: Garani Commercial Bank, Hiriyur · Shruthi
 The first heap, ten crore, was lent for eighteen months, payable in instalments. How much does the bank have to keep? || Q1. Rs 10 crore, 18 months, instalments → keeps? || 10

@@ -1,5 +1,5 @@
 # B03 · "HRD Subsystems, Learning and Development" · CLASS EDITION (script r1, with cue sheet)
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c3.1 LOCKED (22 Dec 2026) · Gemini blind listening r3 9 / 9 / 9 / 9; "group" in place of "row"; voice page built. Note for the freeze: "Organismic = Humanistic" is the exam label (class 9QOfPz-Zg7M, bank); some psychologists put cognitive theory under organismic too, said on the card
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c3.1 LOCKED (22 Dec 2026) · Gemini blind listening r3 9 / 9 / 9 / 9; "group" in place of "row"; voice page built. Note for the freeze: "Organismic = Humanistic" is the exam label (class 9QOfPz-Zg7M, bank); some psychologists put cognitive theory under organismic too, said on the card · second listen before recording, 26 Dec 2026, r8: 9 / 9 / 9 / 9, mended
 - Plan: gemini_ABM_PLAN_B_r1.md §B03 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (B03 depth additions: 1970s–1990s HRD evolution, functional vs competency-based job analysis, three learning theories, Systematic Approach to Training, on-the-job vs off-the-job delivery and e-learning). Course order: B02 → B03 → B04.
 - Syllabus: B2.1 (HRD and its Subsystems — role & focus of HRD, Pareek & Rao's ten HRD subsystems, OCTAPACE culture values, Litwin & Stringer's nine organisational climate dimensions including Risk, HR sequence, functional vs competency-based job analysis), B2.2 (Learning and Development — Training vs Learning, Nadler's Training vs Education vs Development, Knowles's Andragogy vs Pedagogy, mentorship & transformational learning, three learning theories, Systematic Approach to Training, on-the-job / off-the-job / e-learning delivery, Kirkpatrick's four-level evaluation model).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B03_r1_part2.md, rows cited as [F1]–[F12]. Sums: none (conceptual, sequence, and case-based lesson).
@@ -58,7 +58,7 @@ N015 · Card one is Performance Appraisal — reviewing how Imran handled his co
 N016 · Card three is Feedback and Counselling — sitting down with Imran calmly so his mistakes turn into coaching rather than fear. Card four is Training and Learning — the structured workshops and practice sessions right here in Chennai.
 > 1 C: cards 3–4 "Feedback & Counselling" & "Training & Learning"
 
-N017 · Two cards about where he goes next. Card five is Career Planning, his path over the coming years. Card six is Job Rotation: from the cash counter to deposits, and then to advances, so that he sees the whole branch.
+N017 · The next two cards are about where he goes from here. Card five is Career Planning, his path over the coming years. Card six is Job Rotation: from the cash counter to deposits, and then to advances, so that he sees the whole branch.
 > 1 C: cards 5–6 "Career Planning" & "Job Rotation"
 
 N018 · The last four are about the bank around him. Card seven is Organisational Development, or OD, a planned change across the bank so that teams work better together. Card eight is Rewards, fair recognition for good work, and not only for years of service.
@@ -235,7 +235,7 @@ N076a · A quick one before we go on. Imran says: teach me the difficult-custome
 N076b · Andragogy. He is not asking for the next page of a syllabus. He starts from a problem on his own desk.
 > 1 G: "Andragogy: starts from his own problem"
 
-N077 · But adults also carry beliefs, and some of them are wrong. Imran came with one: a good officer never asks a question in front of a customer. Then he sits for some days beside a veteran manager, and he sees that a good officer asks, and asks early. When an adult looks hard at an old belief and changes it, that is Transformational Learning. And the veteran who guides him, sharing judgement and not just rules, is giving Mentorship.
+N077 · But adults also carry beliefs, and some of them are wrong. Imran came with one: a good officer never asks a question in front of a customer. Then he sits for some days beside a veteran manager, and he sees that a good officer asks, and asks early. When an adult looks hard at an old belief and changes it, that is Transformational Learning. And the veteran who guides him, sharing judgement and not just rules, is his mentor. That is Mentorship.
 > 1 C: twin cards "Transformational Learning: an old belief changes" & "Mentorship: a veteran shares judgement"
 
 N078 · So far we asked how adults learn. The older question is how anybody learns, and there are three classic answers. Watch three trainers teach how to spot a doubtful document. The first makes the class repeat the steps, praises right answers and marks wrong ones. That is the Behaviouristic or Mechanistic theory: something goes in from outside and a response comes out, leaving the learner passive.
@@ -256,7 +256,7 @@ N081 · So good trainers and good theories are there. But Lakshmi's old workshop
 N082 · Step one, Training Needs Analysis. She does not ask what Imran would like to attend. She compares what his counter needs with what he can do today, and finds the gap: he knows the rules, but he freezes in front of a person. Step two, Design. She writes down what he must be able to do at the end, and chooses the content and the trainer for that.
 > 1 G: steps 1–2 "Training Needs Analysis (TNA)" & "Training Design & Trainer Prep"
 
-N082p · Now, when Lakshmi writes down what Imran must do in that design step, she has to be careful not to mix up three similar words. A company function is a whole area of the bank, like credit or human resources. A job function is the kind of work done inside it, like appraising loans. A position function is what one particular chair must do: this officer, at this branch.
+N082p · Now, when Lakshmi writes down what Imran must do in that design step, she has to be careful not to mix up three similar terms, and exams test them too. A company function is a whole area of the bank, like credit or human resources. A job function is the kind of work done inside it, like appraising loans. A position function is what one particular seat must do: this officer, at this branch.
 > 1 C: "Company function = an area of the bank · Job function = a kind of work · Position function = the duties of one chair"
 
 N083 · With the design clear, we move to step three of the loop, which is Delivery, the training itself. Step four is Evaluation: did the gap close? And that answer goes back into the next needs analysis, so the loop never really ends.
@@ -280,7 +280,7 @@ N085c · Coaching, demonstration and apprenticeship. In the other two, nobody is
 N086 · Now for the third place where delivery happens, which is on a screen at your own pace: E-learning. A bank can reach thousands of officers at a low cost, all with the same content, and see who has finished. So Imran learns the rules on the screen first, and the days in Chennai are kept for practice with people.
 > 1 C: card "E-Learning: Self-Paced · Scalable · Consistent · Cost-Effective"
 
-N086a · It has a weak side too. You sit alone, and nobody laughs with you when you get it wrong. Books call it a sense of isolation. And the first cost is high, because somebody must make the course.
+N086a · It has a weak side too. You sit alone, and nobody laughs with you when you get it wrong. Books call it a sense of isolation. And the cost at the start is high, because somebody has to build the course first.
 
 > 1 S: scale: "own pace · low cost for many" against "alone · costly to make"
 

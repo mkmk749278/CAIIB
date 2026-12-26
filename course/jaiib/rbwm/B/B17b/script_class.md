@@ -32,7 +32,7 @@ N005 · Many write Alan Turing here. He came before, and asked whether a machine
 
 ## What is it?
 
-N006 · A machine that does tasks which normally need a human mind. To learn, to conclude, to recognise, to understand speech.
+N006 · Artificial intelligence means a machine that does tasks which normally need a human mind, such as learning, concluding, recognising, and understanding speech.
 
 > 1 C: "ARTIFICIAL INTELLIGENCE (AI): LEARNING · REASONING · PERCEPTION · LANGUAGE"
 
@@ -90,7 +90,7 @@ N019 · Two more names, for what it does. If it understands language, it is natu
 
 > 1 C: "NATURAL LANGUAGE PROCESSING: speech, text · COMPUTER VISION: pictures"
 
-N020 · And one distinction. What we have can do one task, and only that. Narrow. A machine that can do everything as a human can, does not exist.
+N020 · And one more distinction. The A-I we have today can do only one task, so it is called narrow A-I. A machine that can do everything a human can does not exist yet.
 
 > 1 C: "NARROW AI: one trained task · GENERAL AI: like a human, only an idea"
 
@@ -138,7 +138,7 @@ N030 · These are chatbots. They answer simple questions, day and night.
 
 > 1 C: "CHATBOT: routine questions, 24 × 7"
 
-N031 · Then the thieves. At three in the morning, someone in another town pays with your card eleven times in two minutes. The machine sees that it is not you.
+N031 · Next, spotting fraud. At three in the morning, someone in another town pays with your card eleven times in two minutes, and the machine sees that it is not you.
 
 > 1 C: "FRAUD detection · strange payments · money laundering"
 
@@ -246,7 +246,7 @@ N056 · Or they feed the machine with bad examples. Data poisoning.
 
 > 1 C: "DATA POISONING · PROMPT INJECTION · automated phishing"
 
-N057 · And what holds the banks back? Too few people who can do it, the cost, bad data, and the open question who is liable.
+N057 · And what holds the banks back? Too few skilled people, the cost, bad data, and the open question of who is liable.
 
 > 1 C: "Barriers: TALENT gap · cost · poor DATA · computing power · legal doubt"
 

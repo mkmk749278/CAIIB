@@ -164,7 +164,7 @@ N036 · It is too much, so she will not see what matters. That is information ov
 
 ## How one decides
 
-N037 · A famous thinker, Herbert Simon, broke a decision into four steps. The first is intelligence, where you notice that something is wrong.
+N037 · And how does a manager actually use that information to decide? A famous thinker, Herbert Simon, broke a decision into four steps, starting with intelligence, where you notice that something is wrong.
 
 > 1 C: "HERBERT SIMON · 1. INTELLIGENCE: see the problem"
 
@@ -202,7 +202,7 @@ N045 · Alongside M-I-S, banks also use a marketing information system for custo
 
 ## What a bank uses it for
 
-N046 · Now let us see where a bank really uses all this. It serves RBI, the bank itself and the branch. We begin with RBI. It wants regular returns, for example on the cash reserve, on bad loans and on capital, and all of them come from the M-I-S.
+N046 · Now let us see where a bank really uses all this. It serves RBI, the bank itself and the branch. We begin with RBI. It wants regular regulatory reports, called returns, for example on the cash reserve, on bad loans, and on capital, and all of them come from the M-I-S.
 
 > 1 C: "RETURNS to RBI: CRR, SLR · NPA · priority sector · capital"
 
@@ -254,7 +254,7 @@ N057 · A parallel run.
 
 ## When it limps
 
-N058 · And why does it so often fail? Because loans sit in one system and deposits in another, and they do not speak, a problem called data silos.
+N058 · And why does an M-I-S so often fail? One big reason is that loans sit in one system and deposits in another, and the two do not talk to each other, a problem called data silos.
 
 > 1 C: "DATA SILOS"
 
@@ -290,7 +290,7 @@ N066 · And if the M-I-S does not work properly at all? The answer is not hiring
 
 > 1 C: "Not working properly → form an MIS COMMITTEE (not an institute, not new staff)"
 
-N067 · The committee will bring all data into one data warehouse, have it checked when it is typed in, and train the people.
+N067 · The committee will bring all the bank's data into one central store called a data warehouse, have it checked when it is typed in, and train the staff.
 
 > 1 C: "Then: one data warehouse · checks at entry · training"
 

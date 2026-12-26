@@ -1,6 +1,6 @@
 # B18b · "Day ninety-one" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Non-performing assets: when, which kinds, crop seasons, out of order, upgrading, income, net NPA, write-off; second part of B18
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 37 of 37 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 9 / 9.5 / 9 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.4 (non-performing assets: meaning and classes).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahantesh (owner of a band for weddings). Case: Jinigi Commercial Bank, Molakalmuru: Kavana, Mr Paul.
@@ -104,7 +104,7 @@ N022 · Two thousand.
 
 > 1 C: "Rs 2,000"
 
-N023 · One loan is spared. If someone borrows against his own fixed deposit or his life insurance, and enough of it is left, it does not become N-P-A.
+N023 · One type of loan is spared. If someone borrows against his own fixed deposit or life insurance policy, and enough value is left to cover the loan, it does not become N-P-A.
 
 > 1 C: "Exception: loans against own TERM DEPOSIT, NSC, KVP, LIFE POLICY with enough margin"
 
@@ -164,7 +164,7 @@ N036 · No. All that is overdue must be paid, the interest and the principal.
 
 > 1 C: "ALL arrears of interest AND principal paid → standard"
 
-N037 · And a new plan, with smaller instalments? We said it already. By itself, a new plan does not make the loan standard.
+N037 · And what about restructuring the loan into a new plan with smaller instalments? As we saw earlier, by itself a new plan does not make the loan standard.
 
 > 1 C: "New plan alone → not standard"
 
@@ -182,11 +182,11 @@ N040 · A bank shows two figures. First, Gross N-P-A, all the bad loans together
 
 > 1 C: "GROSS NPA: all bad loans"
 
-N041 · Second, Net N-P-A, what remains after subtracting provisions, the money set aside for losses, and any interest parked in a suspense account.
+N041 · Second, Net N-P-A, which is what remains after subtracting provisions, the money set aside for losses, and any unpaid interest parked separately in a suspense account.
 
 > 1 C: "NET NPA = Gross NPA − PROVISIONS (and interest held in suspense, claims received)"
 
-N042 · Sixty crore of bad loans, twenty-two crore put aside, two crore of interest parked in suspense. Net?
+N042 · Suppose a bank has sixty crore of bad loans, twenty-two crore set aside as provisions, and two crore of interest parked in suspense. What is its Net N-P-A?
 
 > 1 C: "Gross 60 · provisions 22 · suspense 2 → net?" · H: 10 s
 
@@ -210,7 +210,7 @@ N047 · And if the bank writes off only a part, the rest does not become a stand
 
 > 1 C: "Partly written off: the rest is NOT standard"
 
-N048 · A paper reports, bank writes off three hundred crore. Your uncle says, now they do not have to pay any more. It was a technical one. Is he right?
+N048 · A newspaper reports that a bank has written off three hundred crore. Your uncle says, now they do not have to pay any more. It was a technical write-off. Is he right?
 
 > 1 C: "Technical write-off: borrowers free?" · H: 6 s
 

@@ -23,7 +23,7 @@ We take all the assets of the fund, subtract what it owes, and divide the rest b
 A fund has assets of fifty crore, it owes two crore, and it has four crore units. What is its net asset value per unit? || (50 − 2) crore ÷ 4 crore units = ? || 10
 Twelve rupees. || Rs 12
 The fund calculates it again on every business day. || Every business day
-A week later one unit costs twelve rupees fifty. Shalini invests two thousand rupees. How many units does she get? || Rs 2,000 ÷ Rs 12.50 = ? || 9
+A week later one unit costs twelve rupees fifty. Shalini invests two thousand rupees. How many units does she get? || Rs 2,000 ÷ Rs 12.50 = ? || 16
 A hundred and sixty units. || 160 units
 And there is a cut-off time to get the price of the same day. For most funds it is three in the afternoon. For the very short-term ones, half past one. || Cut-off: 3 PM · liquid, overnight funds (buying): 1.30 PM
 ## Open or closed?
@@ -37,7 +37,7 @@ An open-ended fund. || Open-ended
 ## What is in the pot?
 The next question is, what does the fund buy? An equity fund buys shares. It moves the most, and it needs a long time. || EQUITY fund: shares, long time
 A debt fund buys bonds, and it is calmer. || DEBT fund: bonds
-A hybrid fund buys both. It suits somebody who wants a regular income and some growth. || HYBRID (balanced): regular INCOME + some GROWTH (asked)
+A hybrid fund buys both. It suits somebody who wants a regular income and some growth. If most of its money is in bonds, it is called a conservative hybrid fund. || HYBRID (balanced): regular INCOME + some GROWTH (asked)
 A money market fund buys very short-term papers, like Treasury Bills. It is for money that you need back in a few weeks or months. || MONEY MARKET fund: T-Bills and the like, for weeks and months · LIQUID (asked 5 times)
 A sector fund buys only one industry, for example only medicine companies. That is risky. || SECTOR fund: one industry, more risk
 A diversified fund buys many industries, so it is less risky. || DIVERSIFIED fund: many industries
@@ -45,11 +45,11 @@ And an index fund simply copies an index like the Nifty. It needs no star manage
 A company has twenty lakh that it does not need for two months. Which fund suits it? || Company, spare cash for 2 months → which fund? || 6
 A money market fund. || Money market fund
 A retired teacher wants safety, and a regular income. What suits her? || Retired teacher: safety, regular income → ? || 6
-A conservative hybrid fund, with mostly bonds. || Conservative hybrid / debt fund
+A conservative hybrid fund. Mostly bonds for the safety, and a few shares for the growth. || Conservative hybrid / debt fund
 ## Three years for the tax
 One equity fund also saves tax, the Equity Linked Savings Scheme, E-L-S-S. || EQUITY LINKED SAVINGS SCHEME (ELSS)
 For that the money is locked for three years. This is the shortest lock-in among the tax-saving investments. || LOCKED for 3 YEARS from allotment (asked 10 times) · shortest among tax savers
-You can deduct up to one and a half lakh a year, but only if you have chosen the old tax regime. || Deduction up to Rs 1.5 LAKH · only in the OLD tax regime · monthly plan: each instalment has its own 3 years
+You can deduct up to one and a half lakh a year from your taxable income, but only if you have chosen the old tax regime. || Deduction up to Rs 1.5 LAKH · only in the OLD tax regime · monthly plan: each instalment has its own 3 years
 For how many years is money in an E-L-S-S fund locked? || ELSS: locked for? || 5
 For three years. || 3 years
 ## Drop by drop
@@ -57,12 +57,12 @@ Now back to the two thousand a month. Shalini does not have to guess the best da
 When units are cheap, she gets more of them. When they are costly, she gets fewer. So her average price stays reasonable. This is called rupee cost averaging. || More units when cheap, fewer when costly: RUPEE COST AVERAGING
 In January one unit costs ten rupees, in February it costs twenty. She invests two thousand each month. How many units does she have after both months? || Rs 2,000 at Rs 10 · Rs 2,000 at Rs 20 → units? || 12
 Three hundred. Two hundred from January, and a hundred from February. || 200 + 100 = 300
-She paid four thousand rupees for three hundred units. So her average price is thirteen rupees thirty-three, and not fifteen. || 4,000 ÷ 300 = Rs 13.33
+She paid four thousand rupees for three hundred units. So her average price comes down to thirteen rupees thirty-three, and not fifteen, which is the simple average of ten and twenty. || 4,000 ÷ 300 = Rs 13.33
 Her mother needs the opposite, a fixed amount out of the fund every month. This is a systematic withdrawal plan, S-W-P. || SYSTEMATIC WITHDRAWAL PLAN (SWP): fixed sum OUT, regularly · for retired people
 ## What does it cost?
 What does a fund cost? There was once a fee for entering, the entry load. It has been abolished. || ENTRY LOAD: abolished
 If you leave early, there may still be an exit load. || EXIT LOAD: possible, if you leave early
-And every year the fund takes a percentage for its work. This is the total expense ratio. You do not see it on a bill, so you must ask for it. || TOTAL EXPENSE RATIO (TER): yearly cost, % of the fund
+And every year the fund takes a small percentage for its work, called the total expense ratio. You never see it on a separate bill, so you should check it before you invest. || TOTAL EXPENSE RATIO (TER): yearly cost, % of the fund
 If the fund pays a dividend, you pay tax on it at your own income tax rate. || DIVIDENDS: taxed at YOUR rate since April 2020 (old: tax-free for you)
 The rules for all this are in the new SEBI regulations for mutual funds, in force since the first of April twenty twenty-six. || SEBI (Mutual Funds) Regulations, 2026, from 1 April 2026
 And what is the role of the bank? It is only an agent. It earns a fee, and it keeps the units of its customers separate from its own. || BANK: AGENT for a fee · no risk · no guarantee · keeps customers' units separate
@@ -74,7 +74,7 @@ There is the real estate investment trust, R-E-I-T, called a reet. It owns build
 Do not mix it up with a real estate fund. The trust owns the buildings itself, and shares the rent. The fund usually only buys shares of property companies. || REIT: owns buildings, pays out rent · REAL ESTATE FUND: buys shares of property companies
 Even small investors can join, with little money. || For SMALL investors, too (asked)
 It is regulated by SEBI, not by RBI. || Regulator: SEBI
-By the rules, such a trust has at least two hundred investors and fifty crore rupees, and at least eighty per cent of its money is in property. || At least 200 investors · Rs 50 CRORE · 80 % in real estate
+Such a trust needs at least two hundred investors, and it must collect at least fifty crore rupees. And at least eighty per cent of its money must be in finished buildings that earn rent. || At least 200 investors · Rs 50 CRORE · 80 % in completed, rent-earning property
 Who regulates such a trust, RBI or SEBI? || REIT: RBI or SEBI? || 5
 SEBI. || SEBI
 ## Mandasa, Mahendratanaya Commercial Bank

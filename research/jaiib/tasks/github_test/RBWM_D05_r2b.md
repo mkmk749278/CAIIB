@@ -104,9 +104,9 @@ He can charge a fixed fee, usually about two per cent a year.
 
 Or he can take a share of the profit, if the profit goes above an agreed line. That line is called the hurdle.
 
-But if the portfolio falls first, he must bring it back to its earlier highest value before he takes a share again. This is the high watermark.
+But if the portfolio value falls first, he must bring it back up to its earlier highest value before he can charge a profit share again, this rule is called the high watermark.
 
-Other operating costs can be at most half a per cent a year, without counting the brokerage.
+Other operating costs can be at most half a per cent a year, not counting the brokerage paid when buying and selling shares.
 
 And if she wants to take her money out early? Then there is an exit load, a charge for leaving. At most three per cent in the first year, two in the second, one in the third, and nothing after that.
 
@@ -128,21 +128,23 @@ The mutual fund is the same for all its investors. The portfolio is made for one
 
 For example, a client can say, I do not want shares of any cigarette company. In a mutual fund you cannot ask for that.
 
-A rich client wants only companies that are good for nature and for people. What kind of portfolio will the manager build for her? (pause 6 seconds)
+Some clients go further, and want only companies that are good for nature and for people. That is a portfolio by social values, or E-S-G, for environmental, social and governance.
 
-A portfolio by social values, also called an E-S-G portfolio. It stands for environmental, social and governance.
-
-Is portfolio management always better? No. The fees are higher, the money sits in only a few shares, and she pays tax on the profit of each sale.
+Is portfolio management always better? No, the fees are higher, the money sits in fewer shares, and because the shares are in her own name, she pays tax on the profit of every sale.
 
 In a mutual fund, who owns the shares: Shalini, or the fund? (pause 5 seconds)
 
 The fund. Shalini owns only the units.
 
+Another client says, no coal mines, and no company that treats its workers badly. What is such a portfolio called? (pause 6 seconds)
+
+An E-S-G portfolio, built on social values.
+
 May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI.
 
 And there, too, nobody may promise a fixed return.
 
-For very large investors, the ones with ten crore rupees or more, the rules are lighter. SEBI trusts them to look after themselves.
+And one last SEBI rule. For very large investors, the ones with ten crore rupees or more, the rules are lighter. SEBI trusts them to look after themselves.
 
 Now some practice. In Mannanur, Ruchitha of Kinnera Commercial Bank has four questions about portfolio management on her desk.
 

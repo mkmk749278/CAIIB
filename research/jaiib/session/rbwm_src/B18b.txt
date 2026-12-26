@@ -32,7 +32,7 @@ Until day ninety, the bank counted the interest of Mahantesh as income, although
 From now on, only what is really paid. This is called the cash basis. || NPA: income only when ACTUALLY RECEIVED (cash basis)
 Mahantesh owes nine thousand rupees of interest for this quarter, and has paid two thousand. The loan is N-P-A. How much is income? || Interest due Rs 9,000 · paid Rs 2,000 · NPA → income? || 7
 Two thousand. || Rs 2,000
-One loan is spared. If someone borrows against his own fixed deposit or his life insurance, and enough of it is left, it does not become N-P-A. || Exception: loans against own TERM DEPOSIT, NSC, KVP, LIFE POLICY with enough margin
+One type of loan is spared. If someone borrows against his own fixed deposit or life insurance policy, and enough value is left to cover the loan, it does not become N-P-A. || Exception: loans against own TERM DEPOSIT, NSC, KVP, LIFE POLICY with enough margin
 ## Three rooms
 Now the bad loan goes through three rooms, three classes of N-P-A. The longer it stays unpaid, the further back it goes. || Three classes
 The first is called substandard. There it stays for up to twelve months. || 1. SUBSTANDARD: NPA for up to 12 MONTHS
@@ -48,19 +48,19 @@ Still doubtful, but now in D-two. || D2 (doubtful for more than 1 year)
 Is there a way back to a standard loan? Yes, there is one. || Back to STANDARD?
 Mahantesh says, I shall pay one instalment today. Is it then healthy again? || Pays one instalment → standard?
 No. All that is overdue must be paid, the interest and the principal. || ALL arrears of interest AND principal paid → standard
-And a new plan, with smaller instalments? We said it already. By itself, a new plan does not make the loan standard. || New plan alone → not standard
+And what about restructuring the loan into a new plan with smaller instalments? As we saw earlier, by itself a new plan does not make the loan standard. || New plan alone → not standard
 He is five instalments behind, and pays four. Is the loan standard again? || 5 behind, pays 4 → standard? || 5
 No. One is still missing. || No
 ## What the bank shows
 A bank shows two figures. First, Gross N-P-A, all the bad loans together. || GROSS NPA: all bad loans
-Second, Net N-P-A, what remains after subtracting provisions, the money set aside for losses, and any interest parked in a suspense account. || NET NPA = Gross NPA − PROVISIONS (and interest held in suspense, claims received)
-Sixty crore of bad loans, twenty-two crore put aside, two crore of interest parked in suspense. Net? || Gross 60 · provisions 22 · suspense 2 → net? || 10
+Second, Net N-P-A, which is what remains after subtracting provisions, the money set aside for losses, and any unpaid interest parked separately in a suspense account. || NET NPA = Gross NPA − PROVISIONS (and interest held in suspense, claims received)
+Suppose a bank has sixty crore of bad loans, twenty-two crore set aside as provisions, and two crore of interest parked in suspense. What is its Net N-P-A? || Gross 60 · provisions 22 · suspense 2 → net? || 10
 Thirty-six crore. || Rs 36 crore
 And someday the bank cleans up its balance sheet. It takes such a loan off its books, though it has not given it up. A technical write-off. || TECHNICAL WRITE-OFF: off the balance sheet, fully provided
 The borrower still owes everything, and the bank continues its recovery efforts against him. || The RIGHT TO RECOVER stays
 That is different from an actual write-off, where the bank really gives up the debt, after a settlement, for example, and the borrower owes nothing more. || ACTUAL WRITE-OFF: the claim is GIVEN UP
 And if the bank writes off only a part, the rest does not become a standard loan. || Partly written off: the rest is NOT standard
-A paper reports, bank writes off three hundred crore. Your uncle says, now they do not have to pay any more. It was a technical one. Is he right? || Technical write-off: borrowers free? || 6
+A newspaper reports that a bank has written off three hundred crore. Your uncle says, now they do not have to pay any more. It was a technical write-off. Is he right? || Technical write-off: borrowers free? || 6
 No. They still owe it. || No
 ## Molakalmuru, Jinigi Commercial Bank
 Now some practice. In Molakalmuru, Kavana of Jinigi Commercial Bank is sorting her files into rooms. || Case: Jinigi Commercial Bank, Molakalmuru · Kavana

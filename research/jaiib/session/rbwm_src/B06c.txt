@@ -45,7 +45,7 @@ A nominee is the person to whom the bank pays after a death. It makes things muc
 It is in the Banking Regulation Act. For deposits Section forty-five Z-A, for lockers Section forty-five Z-E. || Deposits: SECTION 45ZA · lockers: SECTION 45ZE
 Until October twenty twenty-five, she could name only one. She had four children, and three were hurt. || Before: only ONE nominee
 Since the first of November twenty twenty-five, she can name up to four. || Since 1 NOVEMBER 2025: up to FOUR nominees
-The Act was passed in April of that year, but this nomination rule took effect in November. The exam likes to mix up those two dates. || Act notified 15 April 2025 · nomination in force from 1 NOVEMBER 2025
+The amendment was passed in April of that year, while this nomination rule took effect in November. The exam likes to mix up those two dates. || Act notified 15 April 2025 · nomination in force from 1 NOVEMBER 2025
 There are two ways. Either all at once, each with a share. Forty, thirty, twenty, ten. That is simultaneous nomination. || 1. SIMULTANEOUS: together, with SHARES in per cent
 Or one after the other. The second one gets the money only if the first is no longer alive. That is successive nomination. || 2. SUCCESSIVE: one after the other; next one only if the earlier one has DIED
 For a deposit she can choose between the two. For a locker, only the successive kind is allowed. || DEPOSIT: either way · LOCKER and safe custody: only SUCCESSIVE
@@ -55,7 +55,7 @@ No. For a locker only one after the other. || Lockers: successive only
 And if two people have rented a locker together, both must sign the nomination. || JOINT locker: nomination by ALL hirers together
 And you can always change your mind. You can make a nomination, cancel it, or change it. Earlier the bank had three forms for that, one for each, and today one form is enough. || MAKE · CANCEL · CHANGE (old forms DA1, DA2, DA3; since Nov 2025 one form)
 ## When somebody has died
-What happens with this name when the worst comes? A depositor has died, and the family brings the papers. How long may the bank take to pay? || Claim after a death
+Now, what happens with this nomination if the depositor passes away? A depositor has died, and the family brings the papers. How long may the bank take to pay? || Claim after a death
 Fifteen calendar days, from the day when all the papers are there. This has been asked twelve times. || 15 CALENDAR DAYS from receipt of all documents (asked 12 times)
 If it takes longer, and it is the bank's fault, then it pays interest. The Bank Rate, plus four per cent a year. || Late by the bank's fault → BANK RATE + 4 % a year
 If the bank is late with opening a locker for the family, it pays a fixed amount, five thousand rupees for each day. || LOCKER: Rs 5,000 A DAY
@@ -68,7 +68,7 @@ Now the money is safe, asleep or awake, and the family is cared for. What is lef
 A man brings a cheque from the first of February. Today is the twentieth of May. Too old. A cheque and a demand draft stay valid for three months. || CHEQUE, DEMAND DRAFT: valid 3 MONTHS from the date
 A woman without an account wants cash for a cheque. She can have it if the cheque is not crossed, and only at the bank whose name is on the cheque, at the branch that keeps the account. || Cash without an account: only an OPEN (uncrossed) cheque, at the DRAWEE bank
 If a cheque has two lines across it, it is a crossed cheque, and the money goes only into an account. || CROSSED cheque → only into an account
-And a man would like to buy a draft of sixty thousand, with cash. No. From fifty thousand on, only through an account. || DRAFT of Rs 50,000 and above: NOT for cash
+And a man wants to buy a demand draft of sixty thousand rupees in cash. No, from fifty thousand rupees onwards, it must be bought through an account. || DRAFT of Rs 50,000 and above: NOT for cash
 And there are three things that a savings customer gets free of charge. The first is the passbook. It must show the address and telephone number of the branch, its code, and how much of the deposit is insured. || PASSBOOK free: branch address, phone, IFSC, MICR, insurance cover
 The second is twenty-five cheque leaves a year. || 25 cheque leaves a year free
 And the third is sending money online by NEFT. || NEFT online: FREE for savings accounts
@@ -76,7 +76,7 @@ A draft for forty-nine thousand rupees in cash, and a draft for fifty thousand i
 Only the first one. || Below Rs 50,000
 ## Kottarakkara, Ithikkara Commercial Bank
 Now some practice. In Kottarakkara, Noufal opens the post for Ithikkara Commercial Bank, and today there are four cases in it. || Case: Ithikkara Commercial Bank, Kottarakkara · Noufal
-A sailor has not used his account for three years. He asks for it back on Monday. By when must it be awake? || Q1. Inoperative, asked on Monday → active by? || 7
+A sailor has not used his account for three years. He asks to reactivate it on Monday. By when must it be active again? || Q1. Inoperative, asked on Monday → active by? || 7
 Within three working days, so by Thursday. || 3 working days
 A daughter claims the deposit of her late father. All papers have been there since the first of April. On which day must it be settled at the latest? || Q2. All papers 1 April → settled by? || 8
 On the sixteenth of April. || 15 calendar days
@@ -97,7 +97,7 @@ Five. For how long is a demand draft valid? || 5. Demand draft: valid for? || 5
 For three months. || 3 months
 ## From memory
 The letter lies open. Before we finish, let us check three things from memory. One. Which kind of nomination works with shares in per cent? || Memory 1: with shares in per cent = ? || 6
-The simultaneous one. Two. How many years until a deposit is unclaimed? || Memory 2: unclaimed after? || 5
+The simultaneous one. Two. After how many years is a deposit treated as unclaimed? || Memory 2: unclaimed after? || 5
 Ten. And the last one. What does waking up a sleeping account cost? || Memory 3: activation costs? || 5
 Nothing. || Free
 Gulzar Begum has decided. Four children, twenty-five per cent each. For the locker she writes the youngest first. The other three look at each other for a long time. || M: centre "B06c: sleep, nominee, claim" · "1 year: alert · > 2 years: inoperative · 10 years: unclaimed → DEAF (RBI)" · "Wake: KYC, 3 working days, free, interest goes on" · "Nominee: up to 4 since 1 Nov 2025 · simultaneous (shares) or successive · locker: successive only" · "Claim: 15 days, late = Bank Rate + 4 % · locker Rs 5,000 a day · no nominee: simple up to Rs 15 lakh" · "Cheque, draft: 3 months · draft in cash < Rs 50,000"

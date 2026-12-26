@@ -54,7 +54,7 @@ Before you buy anything, look at four things. The return, the risk, the safety, 
 
 Also think about the time and the tax, although the textbook does not count them among the basic elements.
 
-The options often contain one word that does not belong to these elements. Hedging, for example. It is a tool against risk, and not an element of an investment. And if hedging is not there, but taxability is, then taxability is the odd one out.
+In past papers, two words were put among these four to confuse you. One is hedging, which means protecting yourself against a loss, a tool and not an element. The other is taxability. Neither of them is one of the four.
 
 And never believe anybody who promises the highest return together with full safety. You cannot have both.
 
@@ -78,7 +78,7 @@ And how much is his whole company worth? Multiply the market price of one share 
 
 Do not use the face value, the amount printed on the share.
 
-A company has ten lakh shares, and the market price is two hundred and fifty rupees. What is its market capitalisation? (pause 9 seconds)
+A company has ten lakh shares, and the market price is two hundred and fifty rupees. What is its market capitalisation? (pause 14 seconds)
 
 Twenty-five crore.
 
@@ -92,7 +92,7 @@ The distances from ten are two, two, six and six. We square each one. That gives
 
 Eighty divided by four years is twenty. And the square root of twenty is about four and a half. So the standard deviation is about four and a half per cent.
 
-Your calculator has a key for the square root. Type twenty, and press root.
+On your exam calculator, just type twenty and press the square root key to get it.
 
 This total risk has two parts. The first is systematic risk, which hits all companies. A war, or a rise in interest rates. You cannot avoid it by diversification, and it is measured by beta.
 
@@ -104,13 +104,13 @@ Unsystematic risk. It hits only this company.
 
 And was the return worth the risk? The Sharpe ratio tells you. Take the return, minus the risk-free rate, and divide it by the standard deviation.
 
-If you divide by beta instead, you get the Treynor ratio.
+If you divide by beta instead, measuring return against systematic risk alone, you get the Treynor ratio.
 
 A fund earned fourteen per cent, and the risk-free rate is six. The standard deviation is ten. What is the Sharpe ratio? (pause 9 seconds)
 
 Zero point eight.
 
-Vanajakshi says, I do not want to do such sums every evening. Then a professional can do it for her. This is investment management.
+At the next desk, Vanajakshi has listened to all this. She says, I do not want to do such sums every evening. Then a professional can handle it for her, and that is investment management.
 
 It has five steps. First, he writes down her goals and how much risk she can take. This paper is the investment policy statement.
 
@@ -136,7 +136,7 @@ Bottom-up.
 
 And who are his clients? Individuals like Vanajakshi, but also institutions like pension funds and insurance companies.
 
-So if an option says only institutions, or only individuals, it is wrong. His fee is usually one to two per cent a year of the money that he manages.
+So if an exam option says only institutions or only individuals, mark it wrong. And what does he charge? Usually one to two per cent a year of the money he manages.
 
 How does he know what suits which client? He puts each investor into one of three groups.
 

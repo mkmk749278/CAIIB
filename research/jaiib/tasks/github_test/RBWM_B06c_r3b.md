@@ -104,7 +104,7 @@ Until October twenty twenty-five, she could name only one. She had four children
 
 Since the first of November twenty twenty-five, she can name up to four.
 
-The Act was passed in April of that year, but this nomination rule took effect in November. The exam likes to mix up those two dates.
+The amendment was passed in April of that year, while this nomination rule took effect in November. The exam likes to mix up those two dates.
 
 There are two ways. Either all at once, each with a share. Forty, thirty, twenty, ten. That is simultaneous nomination.
 
@@ -122,7 +122,7 @@ And if two people have rented a locker together, both must sign the nomination.
 
 And you can always change your mind. You can make a nomination, cancel it, or change it. Earlier the bank had three forms for that, one for each, and today one form is enough.
 
-What happens with this name when the worst comes? A depositor has died, and the family brings the papers. How long may the bank take to pay?
+Now, what happens with this nomination if the depositor passes away? A depositor has died, and the family brings the papers. How long may the bank take to pay?
 
 Fifteen calendar days, from the day when all the papers are there. This has been asked twelve times.
 
@@ -146,7 +146,7 @@ A woman without an account wants cash for a cheque. She can have it if the chequ
 
 If a cheque has two lines across it, it is a crossed cheque, and the money goes only into an account.
 
-And a man would like to buy a draft of sixty thousand, with cash. No. From fifty thousand on, only through an account.
+And a man wants to buy a demand draft of sixty thousand rupees in cash. No, from fifty thousand rupees onwards, it must be bought through an account.
 
 And there are three things that a savings customer gets free of charge. The first is the passbook. It must show the address and telephone number of the branch, its code, and how much of the deposit is insured.
 
@@ -160,7 +160,7 @@ Only the first one.
 
 Now some practice. In Kottarakkara, Noufal opens the post for Ithikkara Commercial Bank, and today there are four cases in it.
 
-A sailor has not used his account for three years. He asks for it back on Monday. By when must it be awake? (pause 7 seconds)
+A sailor has not used his account for three years. He asks to reactivate it on Monday. By when must it be active again? (pause 7 seconds)
 
 Within three working days, so by Thursday.
 
@@ -198,7 +198,7 @@ For three months.
 
 The letter lies open. Before we finish, let us check three things from memory. One. Which kind of nomination works with shares in per cent? (pause 6 seconds)
 
-The simultaneous one. Two. How many years until a deposit is unclaimed? (pause 5 seconds)
+The simultaneous one. Two. After how many years is a deposit treated as unclaimed? (pause 5 seconds)
 
 Ten. And the last one. What does waking up a sleeping account cost? (pause 5 seconds)
 

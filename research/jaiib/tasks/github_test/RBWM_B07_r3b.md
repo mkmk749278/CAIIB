@@ -70,7 +70,7 @@ A cousin working in Muscat wants to join in. With foreign earnings from there, i
 
 For his Indian income, like rent from Davanagere, in an N-R-O, Non-Resident Ordinary, deposit, seven days are enough.
 
-And if he wants to keep it in dollars, there is F-C-N-R, the foreign currency deposit.
+And if he wants to keep it in dollars, there is the Foreign Currency Non-Resident deposit, F-C-N-R. At least one year, and at most five.
 
 Three deposits. Four days, eight months in N-R-E, nine years at home. Which of them are possible? (pause 9 seconds)
 
@@ -80,7 +80,7 @@ What do I get, asks Siddappa? Seven per cent for one year. Has RBI fixed that? N
 
 Is he sixty already? Then a little more. Senior citizens may get a higher rate.
 
-He says, fifty-eight. But my wife is sixty-one. Then put her name first, says Rahmath, and we both know what she thinks.
+He says, fifty-eight. But my wife is sixty-one. Then put her name first, says Rahmath. Most banks go by the age of the first holder, and she gets the higher rate.
 
 Now something new. A rate that moves. If the market rises, his rate rises too. The floating rate deposit.
 
@@ -92,7 +92,7 @@ An independent third party checks if that is true.
 
 Regional rural banks and payments banks are not allowed to offer green deposits.
 
-A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed? (pause 6 seconds)
+Now back to the floating rate for one check. A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed? (pause 6 seconds)
 
 No. The benchmark must come from outside.
 
@@ -108,7 +108,7 @@ And in the next quarter it is again two per cent, but now of a hundred and two t
 
 One lakh four thousand and forty. The forty rupees are the interest on the interest.
 
-In a formula, you take one plus the quarterly rate, multiply it by itself for as many quarters as there are, and then multiply by the deposit amount.
+In a formula, you take one plus the quarterly rate, raise it to the power of the number of quarters, and then multiply by the deposit amount.
 
 On your calculator you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit.
 
@@ -124,7 +124,7 @@ His niece Nayana earns eighteen thousand a month, and she has no two lakh. But a
 
 For her there is the recurring deposit. The same amount every month, for a time that is fixed before.
 
-It is a term deposit too, with the same rules. And tax is taken from it like from any other.
+It is a term deposit too, with the same basic rules. And its interest is taxable, just like the interest on Siddappa's deposit.
 
 How much will it be? Think about it. Her first thousand lies there for twelve months, the second for eleven, and the last for one.
 
@@ -142,13 +142,13 @@ Three hundred. Now two thousand, times three hundred, times half a per cent. How
 
 Three thousand rupees. She has paid in forty-eight thousand, and gets fifty-one thousand.
 
-Siddappa has one worry left. If my tractor breaks down tomorrow, I need money at once. Then take the two in one account, says Chethan, our sales officer.
+Nayana is settled. But her uncle has one worry left. If my tractor breaks down tomorrow, I need money at once. Then take the two in one account, says Chethan, our sales officer.
 
 You set a line, let us say twenty-five thousand. Whatever is above it moves automatically into a fixed deposit, in steps of a thousand, called auto sweep, or sweep-out.
 
 And if you need more than there is in the account, some of the deposit comes back by itself.
 
-Usually the deposits that were created last are broken first.
+Usually, the most recent fixed deposit is broken first, so the older ones can keep earning interest undisturbed.
 
 The line is twenty-five thousand. One evening there are thirty-one thousand five hundred in the account. How much moves into the deposit, in full thousands? (pause 12 seconds)
 
@@ -168,7 +168,7 @@ A company brings three crore ten lakh in one deposit. What is such a deposit cal
 
 A bulk deposit.
 
-Mr Mohan, the manager, writes on a poster, your money grows by eighteen per cent. Below it, in small print, there is nothing else written. What is missing? (pause 7 seconds)
+Mr Mohan, the manager, puts up a poster, your money grows by eighteen per cent. Nothing else is written on it. What is missing? (pause 7 seconds)
 
 The plain rate for one year.
 

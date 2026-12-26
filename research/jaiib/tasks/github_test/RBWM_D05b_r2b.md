@@ -96,7 +96,7 @@ The third is rebalancing. He sells what has grown too large, buys what has falle
 
 And the fourth is tax-loss harvesting. He sells something at a loss, because this loss can lower the tax on a gain.
 
-Accounting is not one of these tools. The paper likes to hide it among the options.
+Accounting is not one of these tools. Exam questions like to hide it among the tools.
 
 Asset allocation, diversification, accounting, rebalancing. Which one is not a tool of the portfolio manager? (pause 6 seconds)
 

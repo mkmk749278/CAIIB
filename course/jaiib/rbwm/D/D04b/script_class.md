@@ -138,11 +138,11 @@ N030 · Small investors have a part reserved for them, at least thirty-five per 
 
 > 1 C: "SMALL investors: at least 35 % of the offer"
 
-N031 · And if many more people want shares? Then up to fifteen per cent more can be given out. This keeps the price steady in the first thirty days. It is called the green shoe option.
+N031 · And if far more people want shares than expected? Up to fifteen per cent extra shares can be allotted to meet that demand and keep the price steady in the first thirty days, this is called the green shoe option.
 
 > 1 C: "GREEN SHOE OPTION: up to 15 % extra, steadies the price for 30 days"
 
-N032 · The lead merchant banker, who manages the issue, must himself underwrite at least fifteen per cent.
+N032 · The lead merchant banker, the Indian name for the investment banker managing the issue, must underwrite at least fifteen per cent himself.
 
 > 1 C: "LEAD MERCHANT BANKER: must underwrite at least 15 %"
 
@@ -158,7 +158,7 @@ N035 · Seventy crore.
 
 > 1 C: "35 % = Rs 70 crore"
 
-N036 · And to be listed on the Bombay Stock Exchange, a company must not be too small. Its capital after the issue must be at least ten crore, the issue itself ten crore, and its market value twenty-five crore.
+N036 · To list on the Bombay Stock Exchange, a company must meet three minimum sizes: at least ten crore in capital after the issue, at least ten crore for the issue itself, and at least twenty-five crore in market value.
 
 > 1 C: "Listing on BSE: capital after issue Rs 10 CRORE · issue Rs 10 CRORE · market value Rs 25 CRORE"
 
@@ -198,7 +198,7 @@ N044 · How is such an investment bank organised? It has three offices. The fron
 
 > 1 C: "FRONT OFFICE: earns: issues, mergers, trading, research"
 
-N045 · The middle office watches. Risk management, financial control, treasury, strategy and compliance.
+N045 · The middle office keeps watch over risks and rules, covering risk management, financial control, treasury, strategy, and compliance.
 
 > 1 C: "MIDDLE OFFICE: RISK · FINANCIAL CONTROL · TREASURY · STRATEGY · COMPLIANCE (asked 11 times)"
 
@@ -206,7 +206,7 @@ N046 · And the back office completes the work. Settlement, records, and I-T.
 
 > 1 C: "BACK OFFICE: settlement, custody, reconciliation, IT"
 
-N047 · Between some rooms there is a wall that you cannot see, the Chinese wall. People who write about shares may not know what people learn who prepare a merger.
+N047 · Between some departments there is an invisible barrier called a Chinese wall, so staff who write research on shares are not allowed to know confidential merger plans.
 
 > 1 C: "CHINESE WALL: keeps secrets apart, no conflict of interest"
 

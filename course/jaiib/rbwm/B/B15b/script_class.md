@@ -138,7 +138,7 @@ N030 · So who built it, and who runs it, are two questions. In the exam, both c
 
 > 1 C: "BUILT by IDRBT (2004) · RUN by NPCI (2009)"
 
-N031 · For this service, the other bank charges your bank an interchange fee. It charges for a cash withdrawal, and for asking the balance. It does not charge for a new PIN, or for a mobile top-up.
+N031 · For this service, the bank whose A-T-M you used charges your own bank an interchange fee. It charges for a cash withdrawal and for checking the balance, but not for a new PIN or a mobile top-up.
 
 > 1 C: "INTERCHANGE FEE: cash withdrawal, balance enquiry · not: PIN change, mobile recharge"
 
@@ -150,13 +150,13 @@ N033 · No. The switch is for cash machines. In a shop, the card network carries
 
 > 1 C: "No: NFS = ATMs · shop: card network · tap = NEAR FIELD COMMUNICATION (NFC), also in smart watches"
 
-N034 · Now back to the cash machine. Who checks your PIN there? In the bank's data centre there is a steel box, which guards the keys to all PINs. If anyone opens it by force, it wipes itself. The paper calls it a host security module.
+N034 · One last detail about the cash machine before we move on: who checks your PIN there? In the bank's data centre sits a steel box that guards the keys to all PINs, and if anyone forces it open, it wipes itself, the exam calls it a host security module.
 
 > 1 C: "HOST (HARDWARE) SECURITY MODULE (HSM): guards secret keys, checks PINs, tamper-proof"
 
 ## A cloud over the banks
 
-N035 · And the fourth work. A small bank needs computers, but only a few on ordinary days, and many on the last day of the month. Must it buy them all?
+N035 · And the fourth thing the I-D-R-B-T built. A small bank needs computers, but only a few on ordinary days, and many on the last day of the month. Must it buy them all?
 
 > 1 C: "Few on most days, many on month end: buy all?"
 
@@ -180,7 +180,7 @@ N040 · Or you order the meal, ready on the plate. Software as a service.
 
 > 1 C: "SOFTWARE as a Service (SaaS): ready programme"
 
-N041 · Whose kitchen is it? That is the deployment model, public for all, private for only you, community for a group, or hybrid as a mixture.
+N041 · Now ask a different question: whose kitchen is it? That is the deployment model. It can be public for all, private for only you, community for a group, or hybrid as a mixture.
 
 > 1 C: "Four forms: PUBLIC · PRIVATE · COMMUNITY · HYBRID"
 

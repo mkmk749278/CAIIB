@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 D01b narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Today Vanajakshi has brought biscuits, and a man with rimless glasses is sitting beside her. This is Mr Hegde. He does not work for Bhadra Bank. He works for a subsidiary, a company that the bank owns. Take one, they are with cashew.
+Today Vanajakshi has brought biscuits, and a man with rimless glasses is sitting beside her. This is Mr Hegde. He does not work for Bhadra Bank. He works for a subsidiary, a company that the bank owns. Take a biscuit, they have cashew in them.
 
 Why a separate company? Last time you were asked, may the bank itself manage her funds and shares?
 
@@ -50,7 +50,7 @@ For all this it needs a separate company of its group, a group entity.
 
 But the bank may sell such products for other companies. Then it is only an agent. It earns a fee, and it takes no risk.
 
-As an agent it can also help the customer later, with a first complaint for example.
+As an agent, it can also help the customer later, for example by taking up a complaint first.
 
 Chethan sells the mutual fund of another company at the counter. Is this allowed? (pause 5 seconds)
 
@@ -64,15 +64,15 @@ So who offers wealth management? There are four business models.
 
 The first is private banking, offered by a bank and its group.
 
-The second is an independent investment adviser, who is registered with SEBI.
+The second is an independent investment adviser, who is registered with SEBI, the regulator of the share market.
 
 The third is a broker with an online platform.
 
 And the fourth is the family office. It works only for one very rich family, or for a few of them.
 
-A family with nine hundred crore employs six people who only manage this money. What is such an office called? (pause 6 seconds)
+Six people work for the Rao family and for nobody else. They look after its nine hundred crore. Which of the four models is this? (pause 6 seconds)
 
-A family office.
+The family office.
 
 Before you trust any of them, ask one question. How are you paid?
 
@@ -90,33 +90,35 @@ Let us look into the first model, private banking. It is for high-net-worth indi
 
 There, one person looks after you, the relationship manager.
 
-He brings in the others when you need them. The tax adviser, the lawyer, the specialist for trusts.
+And he brings in other experts when you need them, a tax adviser, or a lawyer who sets up a family trust, so that the wealth passes safely to the children.
 
 You can also borrow there against your shares, or have accounts in several currencies.
+
+Sometimes one plan covers all that the client has, the investments, the tax, even the will. Then we call it private wealth management.
 
 If the client has money in several countries, it becomes global wealth management. It covers investment, accounts, tax and inheritance in all of them.
 
 And what does the bank gain? Steady fees, and customers who stay.
 
-A man has thirty crore. He wants investments, insurance, tax, a will and a gift to a hospital, all in one plan. Which service does he need? (pause 6 seconds)
+A man in Davanagere has thirty crore, all of it in India. He wants insurance, his will and a gift to a hospital, together with his investments. Is this global wealth management, or private wealth management? (pause 6 seconds)
 
-Private wealth management.
+Private wealth management. One plan, but only one country.
 
-A business owner has a special problem. All his wealth is in one firm. That is concentration.
+Many of these clients own a business, and that brings a special problem. All their wealth is in one firm. If the firm fails, everything is gone. This is called concentration risk.
 
-So the adviser helps him to build some wealth outside the firm, year by year.
+So the adviser helps the owner to build some wealth outside the firm, year by year.
 
 Now back to Vanajakshi. Mr Hegde draws a round cake and cuts it. How much goes into shares, how much into bonds, how much into gold? This is asset allocation, and it is the most important decision.
 
-The cake must serve five aims: safety, income, growth, liquidity, and low tax.
+The cake must serve five aims: safety, income, growth, low tax, and liquidity, which means that you can turn it into cash quickly.
 
 The long-term plan is called strategic. For example, half in shares and half in bonds, for many years.
 
-Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move, to carry out the strategy well, is called tactical.
+Now shares have become cheap, and for some months he goes up to fifty-five per cent. Such a short-term move is called tactical. The strategy says where to go, the tactics are the ways and tools to get there.
 
 And he always diversifies. He takes different things, which do not all fall on the same day.
 
-One word in the options is wrong. Wealth managers do not use concentrated management.
+The opposite would be concentrated management, everything in a few things. Wealth managers do not follow that.
 
 For this summer he lowers the gold from ten per cent to seven. Is this strategic, or tactical? (pause 5 seconds)
 
@@ -150,9 +152,9 @@ Two managers both made ten per cent. One portfolio went wildly up and down, the 
 
 The one with the calm portfolio.
 
-Now some practice. In Cheepurupalli, Sudheer of Champaka Commercial Bank must decide what his bank may do, and what not.
+Now let us see all of this at work in another town. In Cheepurupalli, four questions are waiting on the desk of Sudheer of Champaka Commercial Bank.
 
-Mrs Almeida, the manager, wants the branch itself to manage the portfolios of rich customers. Is that allowed? (pause 6 seconds)
+The first comes from Mrs Almeida, his manager. She wants the branch itself to manage the portfolios of rich customers. Is that allowed? (pause 6 seconds)
 
 No. Only a group entity may do it.
 
@@ -188,7 +190,7 @@ Five. What does rebalancing bring back? (pause 6 seconds)
 
 The planned asset allocation.
 
-There are three biscuits left. Before we finish, let us check three things from memory. One. What are the four business models of wealth management? (pause 10 seconds)
+There are two biscuits left. Before we finish, let us check three things from memory. One. What are the four business models of wealth management? (pause 15 seconds)
 
 Private banking, the independent adviser, the broker platform, and the family office. Two. What does alpha show? (pause 6 seconds)
 
@@ -196,8 +198,8 @@ The extra return over the benchmark. And the last one. Which plan is made for ma
 
 The strategic one.
 
-And now, asks Vanajakshi, where does the bank draft go? First into your account, says Rahmath, and then we shall see.
+And now, asks Vanajakshi, where does my bank draft go? First into your account, says Rahmath from the counter, and then we shall see.
 
 That evening her brother calls. Buy a painting, or old wine, he says, their prices rise too. Is that an investment?
 
-Mr Hegde takes the last biscuit. Then he sees that everyone is looking at him, and puts it back.
+Vanajakshi takes one biscuit home for him. Mr Hegde reaches for the last one, sees that everyone is looking at him, and puts it back.

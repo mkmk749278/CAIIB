@@ -11,7 +11,7 @@ In Zubeida's village there is a cash machine between the flour mill and the temp
 Whose machine is this? That was the question you took home from our last class. || Homework: an ATM without a bank's name: whose is it?
 It does not belong to a bank. It belongs to a company that is not a bank, but has permission from RBI. || A NON-BANK company, authorised by RBI
 ## White
-Such a machine is called a white label A-T-M. White, because no bank's name is on it. || WHITE LABEL ATM (WLA): no bank's logo
+Such a machine is called a white label A-T-M. White, because it is not painted in the colours of any bank. || WHITE LABEL ATM (WLA): no bank's logo
 A non-bank company sets it up, owns it, and operates it. All three. This has been asked nineteen times. || SET UP, OWNED and OPERATED by a NON-BANK (asked 19 times)
 One exam option says, it is owned by a non-bank company and run by a bank. That is wrong. || "Owned by a non-bank, run by a bank" = wrong
 Why does RBI allow this? Because banks like to put their machines where there are many already, in the cities. Nobody thought of the flour mill. || Aim: ATMs in SEMI-URBAN and RURAL places
@@ -19,7 +19,7 @@ So there is a rule for where the company must put its machines. For every one in
 A company sets up a hundred machines in cities. How many must it set up in villages, at least? || 100 in cities → in villages, at least? || 8
 Three hundred. || 3 × 100 = 300
 And the company must be financially strong, it must maintain a net worth of at least a hundred crore rupees at all times. || Net worth: at least Rs 100 CRORE, always
-The first one was called Indicash. It came in June twenty thirteen, in a small place near Thane, and it belonged to a company of the Tatas. || First WLA: INDICASH, 27 June 2013, Tata Communications Payment Solutions, Chandrapada (Thane)
+The first one was called Indicash. It opened in June twenty thirteen, in a small place near Thane, and belonged to a Tata group company. || First WLA: INDICASH, 27 June 2013, Tata Communications Payment Solutions, Chandrapada (Thane)
 ## What it can do
 For Zubeida, it works just like another bank's A-T-M. Her visits count among her free monthly transactions. || Counts among the free visits to OTHER banks
 The company may not charge her anything itself. It earns its income from the interchange fee, which her bank pays it, and from advertisements. || NO direct charge to the customer · earns the INTERCHANGE FEE, advertising
@@ -34,7 +34,7 @@ And there is a brown label A-T-M, too. This one looks almost like a bank's own m
 The name of the bank is on it, but the machine belongs to somebody else. || BANK's name on it · machine OWNED by a service provider
 The service provider buys the machine and looks after it. The sponsor bank brings the cash and the network. || Provider: machine, upkeep · SPONSOR BANK: CASH and NETWORK
 So the bank gets a machine without having to buy one. || Bank saves the investment
-So, white label means no bank's name at all. Brown label means a bank's name, on a machine that somebody else owns. || White = no bank · brown = bank's name, rented machine
+So, white label means the machine carries the name of the company that is not a bank. Brown label means it carries the bank's name, though somebody else owns it. || White = no bank · brown = bank's name, rented machine
 A machine bears the name of a bank. The bank fills it with cash, but another company has bought it. Is it white label or brown label? || Bank's name, bank's cash, someone else's machine → colour? || 6
 Brown label. || Brown label
 ## The box in the shop
@@ -53,13 +53,13 @@ And what may Mylarappa ask for it, at the most? || Highest charge on Rs 2,000? |
 Twenty rupees, one per cent. || 1 % = Rs 20
 ## A strange sticker
 On his card machine there is a new sticker, right down in the corner. Mylarappa has not put it there. || A new sticker that nobody knows
-Do not laugh about it. Somebody may have changed the machine so that it copies the cards. That is called skimming. || Risk: TAMPERING, card SKIMMING
+Do not ignore it. Somebody may have tampered with the machine so that it copies the cards. That is called skimming. || Risk: TAMPERING, card SKIMMING
 He should stop using it, and call the bank at once. || Stop using it · tell the bank at once
 And if a payment fails after money is debited? Five days, then a hundred rupees a day. Always the same rule. || Failed POS or online payment: T + 5, then Rs 100 a day
 A waiter finds a thin strip of plastic over the card slot of his machine. What should he do? || Strip of plastic over the card slot → what to do? || 6
 Stop using it, and tell the bank. || Stop, report: possible skimming
 ## Who may have one?
-Before a merchant gets such a machine, or a payment page on the internet, the bank checks who he is. || Before a merchant is enrolled
+Before a merchant gets such a machine, or starts accepting online payments, the bank checks who he is. || Before a merchant is enrolled
 This is compulsory. It is the same customer check, K-Y-C, as for an account. || CUSTOMER DUE DILIGENCE / KYC of the merchant: mandatory (asked)
 Why? Because a thief could open a shop which sells nothing, and collect stolen money there. || Why? To stop fake shops
 A new lamp shop wants to accept online payments. What must the bank or payment provider do first? || New online shop → first? || 6

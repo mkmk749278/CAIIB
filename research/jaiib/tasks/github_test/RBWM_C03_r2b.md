@@ -54,7 +54,7 @@ Block the card.
 
 The message on Zubeida's phone was bait. If it comes by email, this is called phishing.
 
-By telephone call, vishing. With a V, for voice.
+By a phone call, vishing. With a V, for voice.
 
 And by S-M-S, as with her, smishing.
 
@@ -208,6 +208,6 @@ The one comes by voice, the other by text message.
 
 And Zubeida? She had pressed, but when it asked for her PIN, she became angry, and threw the phone into the cotton.
 
-So nothing had gone. But her mother has a telephone with keys, and no internet. Can she look at her balance at all?
+So nothing had gone. But her mother has an old phone with keys, and no internet. Can she look at her balance at all?
 
 Chethan has blocked it nevertheless, and opened it again. One never knows, he says.

@@ -1,6 +1,6 @@
 # B09 · "Who Is Supposed to Do This?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 9/8/9/9, every fix made · · Gemini r1, read in full and corrected by Claude (cues moved under their lines, pauses added, names changed)
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 9/8/9/9, every fix made · · Gemini r1, read in full and corrected by Claude (cues moved under their lines, pauses added, names changed) · second listen before recording, 26 Dec 2026, r7: 9 / 9 / 9 / 9, mended
 
 - Syllabus: B3.5: task, position, job and role; job analysis; Role Analysis Technique; Pareek's ten role stresses.
 
@@ -57,7 +57,7 @@ N012 · Let us test that right now with a quick check. Suppose Narmada Bank open
 N013 · That single seat for one person is a position. Only when you group all similar agricultural loan officer seats across branches do you call it a job.
 > 1 N: Answer reveal: Position (one seat, one person)
 
-N014 · One quick link back to last class at the cash counter in Coimbatore. If the bank adds two more routine counter tasks at the same level to that officer's seat, is that job enlargement or job enrichment?
+N014 · Before we write down any job, go back for a moment to our last class, to the cash counter in Coimbatore. If the bank adds two more routine counter tasks at the same level to that officer's seat, is that job enlargement or job enrichment?
 > 1 N: Recall bridge to B08b: Enlargement vs Enrichment · H: 5 s
 
 N015 · Job enlargement — horizontal loading at the same level. Adding decision authority and deeper ownership would be vertical loading, or job enrichment.
@@ -132,7 +132,7 @@ N035 · When a team's roles blur like this, how do you clear the fog together? I
 N036 · In step one, the focal role occupant — Nandita — meets her role set and states the core purpose of her role: why the Branch Manager seat exists and how it serves the branch.
 > 1 N: Step 1: Focal role states purpose and rationale of the role
 
-N037 · In step two, Nandita writes on a board what she believes her prescribed duties and her discretionary activities are, and the rest of the role set questions, adds, or trims items until everyone agrees.
+N037 · In step two, Nandita writes on a board which duties she sees as prescribed, that is fixed, and which as discretionary, that is optional. Then the rest of the role set asks questions and changes the list until everyone agrees.
 > 1 N: Step 2: Focal role lists prescribed and discretionary activities on a board; team questions them
 
 N038 · In step three, expectations go both ways. Nandita states what she needs from Smita, Ajay, and Prabhakar to succeed, and they state what they expect from her, hashing out overlaps until there is consensus.
@@ -206,7 +206,7 @@ N057 · First, audit season arrives on top of monthly deposit targets, KYC remed
 N058 · Pause for an important exam watch-out here. In Pareek's actual framework, too many expectations is role overload, while conflicting expectations from different people is role expectation conflict.
 > 1 N: Exam watch-out callout: 'Too many expectations' -> RO in Pareek; watch options for REC
 
-N059 · So if a question says too many expectations and offers role overload, pick role overload. Only if the question speaks of competing people to please, or leaves role overload off the options, should you look at role expectation conflict.
+N059 · So if a question says too many expectations and offers role overload, pick role overload. Choose role expectation conflict only when the question speaks of people pulling you in opposite directions, or when role overload is not among the options.
 > 1 N: Decision rule card: RO if offered; check for competing senders if REC is keyed
 
 N060 · Second, Nandita is told to double gold-loan turnaround speed, yet her branch has no approved appraiser and two slow terminals that freeze every afternoon. Missing external support — people, tools, budget, or information — is resource inadequacy.
@@ -309,13 +309,13 @@ N090 · False. Questionnaires are great for large groups, and follow-up intervie
 > 1 N: Rapid A2: False — interviews can follow questionnaires for depth
 
 N091 · Three: what is the classic drawback when a bank relies purely on external consultants to run its job analysis?
-> 1 N: Rapid Q3: Drawback of hiring outside consultants for job analysis · H: 5 s
+> 1 N: Rapid Q3: Drawback of hiring outside consultants for job analysis · H: 8 s
 
 N092 · Higher cost, plus recommendations shaped by their experience in other organisations that may not fit the bank's own culture.
 > 1 N: Rapid A3: Higher cost and bias from other organisations' experience
 
 N093 · Four: in one phrase, what is the primary organisational advantage of using the Role Analysis Technique?
-> 1 N: Rapid Q4: Main benefit of RAT in an organisation · H: 5 s
+> 1 N: Rapid Q4: Main benefit of RAT in an organisation · H: 8 s
 
 N094 · It clarifies role expectations and obligations across the team, which strengthens communication, collaboration, and overall team effectiveness.
 > 1 N: Rapid A4: Clarifies role expectations and obligations, improving communication and team effectiveness

@@ -1,6 +1,6 @@
 # B22 · "Selling the evening" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Securitisation: idea, parties, steps, special purpose entity, tranches, what may go in, holding period, retention (5 % and 10 %), 20 % ceiling, enhancement, mortgage-backed securities; last class of Module B
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 22 of 22 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 8.5 / 9.5 / 9 and 9 / 8.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B12.1 (securitisation).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Eshwarappa (owns four mango trees). Case: Garani Commercial Bank, Hiriyur: Shruthi, Mr Gomes.
@@ -54,7 +54,7 @@ N010 · As securities.
 
 ## Who is in it?
 
-N011 · The first is the bank which gave the loans. It is called the originator.
+N011 · Who are the main parties in this process? The first is the bank which gave the loans, called the originator.
 
 > 1 C: "ORIGINATOR: the lender who sells its loans"
 
@@ -206,7 +206,7 @@ N046 · Nor can loans to other lenders, or loans that have just been restructure
 
 > 1 C: "NO: loans to other lenders · recently RESTRUCTURED loans"
 
-N047 · And loans where everything is paid at the end, in one sum, are also not allowed. But there is one exception, farm loans to individuals, up to twenty-four months.
+N047 · And bullet loans, where everything is paid at the end in one sum, are also not allowed, with one exception: farm loans to individuals up to twenty-four months.
 
 > 1 C: "NO: BULLET loans · except AGRICULTURAL loans to individuals up to 24 months, trade receivables up to 12 months"
 
@@ -274,7 +274,7 @@ N062 · But there are two exceptions. The first is home loans. They run for twen
 
 > 1 C: "HOME LOANS (RMBS) → 5 %, whatever the term"
 
-N063 · The second is farm loans that are paid in one sum at the end. They are short, and still the share is ten.
+N063 · The second is farm loans that are paid in one sum at the end. They are short, and still the bank's share is ten per cent.
 
 > 1 C: "BULLET loans → 10 %, whatever the term"
 
@@ -314,7 +314,7 @@ N072 · May it keep as much as it likes? No, not more than twenty per cent of al
 
 > 1 C: "All it keeps: at most 20 % of the total"
 
-N073 · You too can buy such a security, if you happen to have a crore. That is the smallest amount.
+N073 · You too can buy such a security, if you happen to have one crore rupees, because one crore is the minimum investment.
 
 > 1 C: "Smallest ticket: Rs 1 CRORE per investor"
 

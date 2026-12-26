@@ -1,6 +1,6 @@
 # B16b · "Three banks, no paper" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · FinTech and TechFin, business models, neobanks, account aggregator, peer-to-peer lending, TReDS; second part of the plan of B16
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 17 of 17 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 8.5 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.11 (digital lending and financial technology).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Girija (sweet shop), her brother Sudeep (makes tin boxes). Case: Paleru Commercial Bank, Kusumanchi: Harika, Mr Solomon.
@@ -66,7 +66,7 @@ N013 · It must not ask for her password.
 
 > 1 C: "2. Must NOT have her login or password"
 
-N014 · It must not give the work to somebody else.
+N014 · It must not outsource or pass the work on to somebody else.
 
 > 1 C: "3. Must NOT OUTSOURCE the aggregation"
 
@@ -74,7 +74,7 @@ N015 · And it must not do any other business. No loans, no insurance, no sweets
 
 > 1 C: "4. NO OTHER BUSINESS, financial or not"
 
-N016 · And if the aggregator's statement and the bank's own book do not agree? Then the bank's book is right, because the data came from there.
+N016 · And if the aggregator's statement and the bank's own records do not match? Then the bank's records are right, because the data came from there.
 
 > 1 C: "Difference: the FIP's records PREVAIL"
 
@@ -174,7 +174,7 @@ N039 · The loan can run for thirty-six months at the longest.
 
 > 1 C: "Longest term: 36 MONTHS"
 
-N040 · So remember three numbers. Fifty lakh to lend, ten lakh to borrow, fifty thousand from one person to one person.
+N040 · So remember three money limits: fifty lakh to lend, ten lakh to borrow, and fifty thousand from one lender to one borrower.
 
 > 1 C: "50 lakh · 10 lakh · 50,000"
 
@@ -212,7 +212,7 @@ N048 · And if the company does not pay? That is the bank's problem, not Sudeep'
 
 > 1 C: "WITHOUT RECOURSE to the seller"
 
-N049 · Who sells their unpaid bills on TReDS? Micro, small and medium enterprises. Who buys goods from them and pays the bill later? Companies, and government offices.
+N049 · Who sells their unpaid bills on TReDS? Micro, small and medium enterprises. And who are the buyers who owe them for those goods? Companies, and government offices.
 
 > 1 C: "Sellers: MSMEs · buyers: companies, PSUs, government · financiers: banks, factors"
 

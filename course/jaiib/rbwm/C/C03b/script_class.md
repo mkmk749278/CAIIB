@@ -1,6 +1,6 @@
 # C03b · "Star, ninety-nine, hash" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Mobile banking: three ways, who may offer, limits, two factors, network independence; internet banking: three levels, who may use it, security; second part of the plan of C03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.5, C2.6 (mobile banking; internet banking).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Noorjahan (Zubeida's mother). Case: Tammileru Commercial Bank, Chintalapudi: Yamini, Mr Peters.
@@ -28,7 +28,7 @@ N004 · A bank can come into your phone in three ways. By an app, which needs a 
 
 > 1 C: "1. APP: smartphone + internet"
 
-N005 · By S-M-S. You write a word, and you get an answer.
+N005 · By S-M-S: you text a short keyword to the bank, and you get a reply.
 
 > 1 C: "2. SMS banking"
 
@@ -44,7 +44,7 @@ N008 · What can she do with it? She can see her balance and her last entries, s
 
 > 1 C: "BALANCE · mini STATEMENT · FUND TRANSFER by UPI · UPI PIN"
 
-N009 · A fisherman is far out at sea, without internet, with an old phone, but with a signal. Which of the three ways can he use?
+N009 · A fisherman is far out at sea, without internet, with an old phone and a signal, and wants to use an interactive menu to check his balance and send money. Which of the three ways can he use?
 
 > 1 C: "Old phone, no internet, signal → which way?" · H: 6 s
 
@@ -168,7 +168,7 @@ N037 · And if two people must always sign together? Then usually they can only 
 
 > 1 C: "JOINTLY operated account: NOT for transactions (usually view only)"
 
-N038 · And a foreign bank that is not present in India may not offer it to us either.
+N038 · And a foreign bank that has no physical presence in India may not offer internet banking to customers here either.
 
 > 1 C: "Only for ACCOUNT HOLDERS, in rupee products, by banks present in India"
 
@@ -216,7 +216,7 @@ N048 · Now some practice. In Chintalapudi, Yamini of Tammileru Commercial Bank 
 
 > 1 C: "Case: Tammileru Commercial Bank, Chintalapudi · Yamini"
 
-N049 · A shepherd wants to know his balance out on the hill, without internet. What does she write on his hand?
+N049 · A shepherd wants to know his balance out on the hill, without internet. What code does she write on a slip for him?
 
 > 1 C: "Q1. Balance without internet → dial?" · H: 6 s
 

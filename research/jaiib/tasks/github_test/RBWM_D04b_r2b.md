@@ -96,9 +96,9 @@ The company gives a price band, for example four hundred and eighty to five hund
 
 Small investors have a part reserved for them, at least thirty-five per cent of the offer.
 
-And if many more people want shares? Then up to fifteen per cent more can be given out. This keeps the price steady in the first thirty days. It is called the green shoe option.
+And if far more people want shares than expected? Up to fifteen per cent extra shares can be allotted to meet that demand and keep the price steady in the first thirty days, this is called the green shoe option.
 
-The lead merchant banker, who manages the issue, must himself underwrite at least fifteen per cent.
+The lead merchant banker, the Indian name for the investment banker managing the issue, must underwrite at least fifteen per cent himself.
 
 So thirty-five for the small investors, fifteen for the green shoe, and fifteen for the lead banker.
 
@@ -106,7 +106,7 @@ An issue is two hundred crore rupees. How much of it is reserved for small inves
 
 Seventy crore.
 
-And to be listed on the Bombay Stock Exchange, a company must not be too small. Its capital after the issue must be at least ten crore, the issue itself ten crore, and its market value twenty-five crore.
+To list on the Bombay Stock Exchange, a company must meet three minimum sizes: at least ten crore in capital after the issue, at least ten crore for the issue itself, and at least twenty-five crore in market value.
 
 In India such bankers are called merchant bankers, and they must be registered with SEBI.
 
@@ -124,11 +124,11 @@ Bonds. A lender does not become an owner.
 
 How is such an investment bank organised? It has three offices. The front office earns the money, with issues, mergers, trading and research.
 
-The middle office watches. Risk management, financial control, treasury, strategy and compliance.
+The middle office keeps watch over risks and rules, covering risk management, financial control, treasury, strategy, and compliance.
 
 And the back office completes the work. Settlement, records, and I-T.
 
-Between some rooms there is a wall that you cannot see, the Chinese wall. People who write about shares may not know what people learn who prepare a merger.
+Between some departments there is an invisible barrier called a Chinese wall, so staff who write research on shares are not allowed to know confidential merger plans.
 
 Compliance checks whether the rules are followed. Does it belong to the front, the middle or the back office? (pause 5 seconds)
 

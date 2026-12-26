@@ -1,6 +1,6 @@
 # B16 · "Five minutes, no papers" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Digital lending: lender, service provider, app; the road of the money, key fact statement, cooling-off, data, complaints, credit bureau, default loss guarantee, buy now pay later; first part of the plan of B16
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 17 of 17 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 8.5 / 9.5 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.11 (digital lending).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Girija (sweet shop). Case: Munneru Commercial Bank, Madhira: Sravani, Mr Mathew.
@@ -36,11 +36,11 @@ N006 · And the third is the only one that Girija sees, the app itself. It is th
 
 > 1 C: "3. DIGITAL LENDING APP (DLA): the app or website, of the RE or the LSP"
 
-N007 · Often the service provider's name is in front, in bright colours, and the lender's name stands below in small letters.
+N007 · Often the service provider's name is up front in bright colours, while the lender's name appears below in small print.
 
 > 1 C: "Helper in front, lender in small letters"
 
-N008 · And if the service provider does something wrong? Then the lender is responsible, as if it had done it itself.
+N008 · And if the service provider does something wrong, the lender is fully responsible, just as if the lender had done it directly.
 
 > 1 C: "LSP at fault → the RE stays FULLY RESPONSIBLE"
 
@@ -154,7 +154,7 @@ N034 · It may not store her fingerprints, unless a law allows it.
 
 > 1 C: "No biometric data stored, unless law allows"
 
-N035 · And the data must be stored in India. If it was processed abroad, it must be deleted there within one day.
+N035 · And the data must be stored in India; if it was processed abroad, it must be deleted from those servers within one day.
 
 > 1 C: "Servers in INDIA · processed abroad → deleted there within 24 HOURS"
 
@@ -242,7 +242,7 @@ N055 · This guarantee is not allowed for credit cards, or for revolving credit 
 
 > 1 C: "NOT for credit cards, revolving credit"
 
-N056 · And every month, within seven working days, the service provider must publish on its website the total guarantee amount and the loans it covers.
+N056 · And within seven working days of the end of each month, the service provider must publish on its website the total guarantee amount and the loans it covers.
 
 > 1 C: "LSP discloses each month, within 7 working days"
 
@@ -284,7 +284,7 @@ N065 · No. Every loan is reported.
 
 > 1 C: "All reported"
 
-N066 · And the app asks the customers for their contact list, but they may say no. Is that all right?
+N066 · And the app asks customers for access to their contact list, though it lets them say no. Is that allowed?
 
 > 1 C: "Q4. Contact list, "optional" → ?" · H: 6 s
 

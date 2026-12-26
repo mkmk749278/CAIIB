@@ -70,7 +70,7 @@ N014 · And it is not there to make a profit. In the company law, this is a Sect
 
 > 1 C: "NOT-FOR-PROFIT: SECTION 8 company (old: section 25)"
 
-N015 · What belongs to it? U-P-I, IMPS, RuPay, the bulk payments NACH, the bills, and the network of the cash machines.
+N015 · What belongs to it? U-P-I, IMPS, RuPay, the bulk payments called NACH, the National Automated Clearing House, the Bharat Bill Payment System, and the network of the cash machines.
 
 > 1 C: "UPI · IMPS · RUPAY · NACH · AEPS · bill payment · ATM network (NFS) · cheque images (CTS)"
 
@@ -104,7 +104,7 @@ N022 · We need it for NEFT, RTGS, and IMPS.
 
 > 1 C: "For NEFT · RTGS · IMPS"
 
-N023 · The second is at the bottom of his cheque, in magnetic ink. Nine digits. That is the M-I-C-R code.
+N023 · The second is at the bottom of his cheque, in magnetic ink. Nine digits. That is the M-I-C-R code, magnetic ink character recognition.
 
 > 1 C: "MICR code: 9 DIGITS, in magnetic ink on the cheque"
 
@@ -116,7 +116,7 @@ N025 · And for international banking across the world, there is the SWIFT code.
 
 > 1 C: "SWIFT code: 8 or 11 characters"
 
-N026 · The word was asked eighteen times. Society for Worldwide Interbank Financial Telecommunication.
+N026 · Its full form was asked eighteen times in the exam: Society for Worldwide Interbank Financial Telecommunication.
 
 > 1 C: "SWIFT = SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION (asked 18 times)"
 
@@ -142,7 +142,7 @@ N031 · A zero.
 
 ## Three more numbers
 
-N032 · For people who send money by phone, there is a small one. Seven digits, the mobile money identifier.
+N032 · People who send money by phone use a shorter code, of seven digits. It is the mobile money identifier, M-M-I-D.
 
 > 1 C: "MOBILE MONEY IDENTIFIER (MMID): 7 DIGITS, with the mobile number, for IMPS"
 
@@ -150,7 +150,7 @@ N033 · Each payment by U-P-I or IMPS also gets a twelve-digit reference number.
 
 > 1 C: "Each UPI / IMPS payment: 12-digit REFERENCE NUMBER (RRN)"
 
-N034 · And large companies have an identity card for the whole world, with twenty characters. The legal entity identifier.
+N034 · And large companies have an identity card for the whole world, with twenty characters. The legal entity identifier, L-E-I.
 
 > 1 C: "LEGAL ENTITY IDENTIFIER (LEI): 20 characters"
 
@@ -184,11 +184,11 @@ N041 · The bank owes the money now. So the bank is the debtor, and the holder i
 
 > 1 C: "BANK = DEBTOR · holder = CREDITOR"
 
-N042 · It is good for three months. And with cash you can only buy it below fifty thousand.
+N042 · A draft is valid for three months. And you can buy it with cash only if it is below fifty thousand rupees.
 
 > 1 C: "Valid 3 MONTHS · for CASH only BELOW Rs 50,000"
 
-N043 · From fifty thousand on, through an account.
+N043 · From fifty thousand onwards, the money must come through a bank account.
 
 > 1 C: "Rs 50,000 and above: account or cheque"
 
@@ -256,11 +256,11 @@ N058 · Three cases. If it was our mistake, we bear all, even if you never told 
 
 > 1 C: "1. BANK'S fault → customer: ZERO"
 
-N059 · If it was yours, you told somebody your secret number, you bear all, until the moment when you tell us.
+N059 · If the mistake was yours, say you told somebody your PIN, you bear the whole loss until you report it to us.
 
 > 1 C: "2. CUSTOMER'S negligence → he bears all UNTIL he reports"
 
-N060 · What disappears after that, is ours.
+N060 · What disappears after your report is our loss.
 
 > 1 C: "After reporting: the bank"
 
@@ -268,19 +268,19 @@ N061 · And if it was neither of us, but somewhere on the road, then you have th
 
 > 1 C: "3. THIRD PARTY's fault: reported within 3 WORKING DAYS → ZERO"
 
-N062 · From the fourth to the seventh day, a part, up to a limit.
+N062 · From the fourth to the seventh day, you bear a part, up to a limit. And after seven days, the policy of the bank's board decides.
 
-> 1 C: "4 to 7 working days: limited (e.g. Rs 10,000 for savings)"
+> 1 C: "4 to 7 working days: limited (e.g. Rs 10,000 for savings) · after 7: Board-approved policy"
 
 N063 · And while we look into it, the money comes back to your account, within ten working days.
 
 > 1 C: "Bank credits the amount within 10 WORKING DAYS · decides within 90 DAYS"
 
-N064 · From January twenty twenty-seven, new and shorter times are in force.
+N064 · These are the rules until the end of twenty twenty-six. From January twenty twenty-seven, the three and the seven working days both become five calendar days. So look at the date in the question.
 
 > 1 C: "New rules from 1 JANUARY 2027 (issued, coming)"
 
-N065 · A shopkeeper told a stranger his secret number at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear?
+N065 · A shopkeeper told a stranger his PIN at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear?
 
 > 1 C: "5,000 gone, then reported, then 3,000 gone → he bears?" · H: 12 s
 
@@ -370,7 +370,7 @@ N085 · In two thousand eight.
 
 ## From memory
 
-N086 · The map is rolled up. Before we finish, let us check three things from memory. One. Which law is about payment systems?
+N086 · Before we finish, let us check three things from memory. One. Which law is about payment systems?
 
 > 1 C: "Memory 1: law on payment systems?" · H: 6 s
 
