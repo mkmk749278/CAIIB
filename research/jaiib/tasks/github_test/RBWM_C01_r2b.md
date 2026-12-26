@@ -100,7 +100,7 @@ An internal one.
 
 How does a bank go about its marketing? In four stages, and always in this order.
 
-The first is analysis. What are we good at, and what do others do?
+The first is analysis. What are we good at, what do others do, and what do people say when we ask them in a survey?
 
 The second is planning. Which customers do we want, and with what product?
 
@@ -120,7 +120,7 @@ A new college is being built next door. In which box does Chethan write that? (p
 
 In opportunities.
 
-The third stage, implementation, is about people, how they work together, who decides, what is rewarded, and the culture of the bank.
+The third stage, implementation, is about people and their skills, how they work together by one plan, who decides, what is rewarded, and the culture of the bank.
 
 What comes after planning? (pause 5 seconds)
 
@@ -155,6 +155,10 @@ In a case from the paper, a bank wants to sell its credit cards to more people t
 It has the card already, and only the people are new. Which of the four ways is it? (pause 7 seconds)
 
 Market development.
+
+The textbook also has a checklist for marketing, one long word, propagate. It is nine things to think of. The first three are product, risk and opportunity.
+
+Then come people, appetite and geography. And the last three are attributes, training and education.
 
 Now some practice. In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch.
 
@@ -201,8 +205,6 @@ Customer orientation, integrated effort, and profit. Two. Who is the customer, t
 The one who buys. And the last one. What do we call it if the same product goes to new customers? (pause 6 seconds)
 
 Market development.
-
-One long word may also turn up, propagate. It is a list, and its letters stand for product, risk, opportunity and so on.
 
 Shakuntala puts a glass down in front of Chethan. You are the one who burns his tongue, she says, so I have cooled it.
 
