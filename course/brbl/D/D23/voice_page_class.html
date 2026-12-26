@@ -1,0 +1,150 @@
+<title>D23 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D23 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D23/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Three thousand strangers + Who's a director? + Three, two, one + Somebody has to be here + A woman on the board + One who doesn't belong to anybody + One for the small ones + Honey in Madikeri + The quick round + The third chair (N001–N092)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N092", "text": "Three thousand strangers have paid in two crore. And at Nagaveni's kitchen table Raghu says, so tomorrow I'll buy the machine. Stop, says Mr. Sadashiva. That was you before. Now a board decides. And how many are on it? asks Nagaveni. Two of us, that's enough, isn't it? This question, the minimum number of directors, has come more than fifty times in the exam papers. So today we'll fill the chairs of this board, one after the other. In the Act there's only a short sentence. A director's somebody who's been appointed to the board. Can your bank be a director, as a bank? Or a firm? No. Only a human being. He plays two roles at once. He signs for the company, that's one role you know. And he looks after other people's money, that's the second. Which two? Agent, and trustee. Trustee for the company, or for each single shareholder? For the company. Now the most asked numbers, all from section a hundred forty-nine. A public company needs at least three directors, a private company needs two, and a one-person company needs one. Don't mix it up with the members. A public company has how many members at least, and how many directors? Seven members, three directors. And a private one? Two and two. So is Nagaveni right, that two are enough? Not any more. A third one's missing. And at the most? The same number for all of them. Fifteen. And if a company really wants more? A special resolution. It's got fourteen, and it'd like three more. How many would that be, and is that all right? Seventeen. Only after a special resolution. A company for one person. May it have two directors? Yes, even up to fifteen. Only one member, but more than one director. Two kinds have no upper limit of fifteen at all, Government companies and section eight companies. Two Indians in Dubai want to start a private company here, and be its two directors themselves. Both live over there the whole year. Is that allowed? No. At least one director has to have been here for how many days? A hundred eighty-two. Careful. For a partner in an LLP it's fewer days than for a company's director. Is it a hundred, or a hundred twenty? A hundred twenty. And for the company's director a hundred eighty-two. The third chair's still empty at Tengina. Nagaveni's sitting on the first one. That's good, because some companies must have a woman on the board. How many at least? One. Which companies must? Every one whose shares are listed. And a public one that isn't listed? If it's large. There are two numbers, and either of them is enough. A hundred crore of capital, or three hundred crore of turnover. And small private ones? No. The answer key of one old paper said yes. That was wrong. Public, unlisted, capital ninety crore, turnover three hundred ten. Does it need a woman on the board? Yes. One of the two is enough. For the thousand largest listed companies, there is one extra condition: their woman director must be independent as well. And now one with dates. The only woman resigns on the fifteenth of July. The next board meeting's on the tenth of November. The chair must be filled by the next meeting, or in three months, whichever's later. So by when? Three months would be the fifteenth of October. The later one's the tenth of November. And a new company that needs a woman director gets six months from incorporation to appoint her. Now the third chair. It shouldn't be a brother or a friend. A listed company must have independent directors on its board: people who depend on nobody. How many, a third or a half? A third. Ten directors. A third of that would be three and a bit. How many then? Four. A fraction counts as one. And large public ones that aren't listed need two of them. Any one of three limits triggers it: ten crore of capital, a hundred crore of turnover, or fifty crore of debts. A private company? None. And what does independent mean? Mr. Pinto would like to take that seat. He's an honest man, and knows the trade. He holds a hundred shares. May he and his relatives have up to ten per cent, or must they stay under two? Under two per cent. In the last three years he wasn't employed there, and wasn't its auditor. And he doesn't earn from it, except his fee as a director. But he sold them the flour machine. How large may such business be? Up to ten per cent of his income. May they give him shares of the company as a present, for good work? No. Then he wouldn't be independent any more. He has to declare, I'm independent. He does it at the first board meeting he sits in, and at the first one of every financial year. Is that enough, if something changes in between? No. Then he has to declare it again. And for how long? Five years, and then once more by a special resolution. After that he has to stay away for three years. So how long can he sit there in one stretch? Ten years. If the company does something wrong, is he always liable? Or only if he knew it, or didn't look carefully? Only then. If he knew it and agreed, or if he didn't look carefully. And what about the three thousand small shareholders? In a listed company they can choose one director of their own. Who's a small shareholder? Whoever has shares with a face value up to how much? Twenty thousand. It takes a thousand of them, or a tenth of them, whichever's fewer. A case, five marks. In Madikeri, a public company, not listed, sells honey. Capital a hundred twenty crore. One. How many directors at least? Three. Two. Does it need a woman? Yes. Three. How many independent ones? Two. Four. All of its directors live in Singapore. Is that allowed? One must be here, a hundred eighty-two days. Five. It wants sixteen directors. What does it need for that? A special resolution. Six short ones. One. Minimum in a private company? Two. Two. Maximum without a resolution? Fifteen. Three. Can an LLP be a director? No. Four. Independent directors in a listed company? A third. Five. The turnover from which an unlisted public one needs a woman? Three hundred crore. Six. The section on the board's size? A hundred forty-nine. On the third chair there's a retired headmistress now, Mrs. Fernandes. She owes nobody anything, and she's not afraid of Raghu. Tell me the minimum and maximum directors, the resident director rule, when a woman director is needed, and what makes a director independent. Three for public, two for private, one for a one-person company, and at most fifteen. One's here for a hundred eighty-two days. A woman if it's listed or large. And whoever's independent has under two per cent, and no favours. Whose name do you know from the board of your own bank? Is that one independent? In the first meeting Mrs. Fernandes asks, and how long are we actually on it? For ever? And who chose us? Raghu looks at Nagaveni, and Nagaveni looks at the ceiling."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

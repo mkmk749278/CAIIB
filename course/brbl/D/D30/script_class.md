@@ -1,6 +1,6 @@
-# D30 · "Six Sheets for One Grove" · CLASS EDITION (r1, with cue sheet)
+# D30 · "Six Sheets for One Grove" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 9 / 9 / 9 · Gemini 3 r3: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D24.3 — six kinds of mortgages, section 58 ( b ) to ( g ).
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -36,7 +36,7 @@ N006 · Who has possession? Does she promise? What may the bank do?
 N007 · She has. Yes. Sale by the court, and nothing else.
 > 2 C: "MORTGAGOR · ✓ · SALE by COURT, ✗ no foreclosure"
 
-N008 · A question from the exam. A mortgages his house for forty lakh, lives on in it, promises himself to pay, and lets the bank have it sold if he doesn't. Which one?
+N008 · A question from the exam. A mortgages his house for forty lakh, continues living in it, personally promises to pay, and lets the bank have it sold if he defaults. Which one?
 > 2 C: "HOUSE, ₹40 LAKH, stays in it, PERSONAL promise, bank may have it SOLD → ?" · H: 4 s
 
 N009 · Simple.
@@ -63,7 +63,7 @@ N014 · Does she promise personally to pay?
 N015 · No. If she doesn't pay, she loses the grove. Not more.
 > 3 C: "✗ no PERSONAL liability"
 
-N016 · And what does the bank do then? It goes to court and asks, take away her right to redeem. That's called foreclosure.
+N016 · And what does the bank do then? It goes to court and asks to take away her right to redeem—that is, her right to pay back and reclaim the grove. That is called foreclosure.
 > 3 C: "remedy = FORECLOSURE: right to REDEEM ends, by court"
 
 N017 · Simple, sold. Conditional sale, what?
@@ -93,7 +93,7 @@ N023 · How long may it stay there?
 N024 · Till it's all paid.
 > 4 C: "the money is PAID"
 
-N025 · Does she owe it personally? And may the bank have it sold, or foreclose?
+N025 · The bank takes the fruit until it's paid. Does she also owe it personally? And may the bank have it sold, or foreclose?
 > 4 C: "USUFRUCTUARY: personal promise? · sale? · foreclosure?" · H: 6 s
 
 N026 · No, no, and no. It just goes on picking.
@@ -144,13 +144,13 @@ N038 · Does it have to be registered?
 N039 · No. That's why it's fast, cheap, and nobody hears of it.
 > 6 C: "✗ exempt → FAST, CHEAP, CONFIDENTIAL"
 
-N040 · But now two traps. It's not possible everywhere. Only in Kolkata, Chennai, Mumbai, and in towns that somebody's named for it. Who names them?
+N040 · But now two traps. It's not possible everywhere. Only in Kolkata, Chennai, Mumbai, and other towns specifically notified for this. Who names them, the RBI or the State Government?
 > 6 C: "only in CALCUTTA, MADRAS, BOMBAY and towns NOTIFIED by ?" · H: 4 s
 
-N041 · The State Government. Not the RBI, and not the Centre.
+N041 · The State Government. And not the Centre either.
 > 6 C: "the STATE Government"
 
-N042 · Nagaveni's grove lies in a tiny village. The village isn't on any list. Tumakuru's on it. Is it possible?
+N042 · Nagaveni's grove lies in a tiny village that isn't on any list, but she deposits the deed at a branch in Tumakuru, which is on the list. Is an equitable mortgage possible?
 > 6 C: "grove in a VILLAGE, not notified · deeds given in TUMAKURU, notified → valid?" · H: 5 s
 
 N043 · Yes. The place where the deed's laid down counts. The land can lie anywhere in India.
@@ -168,7 +168,7 @@ N046 · And if the paper itself says, I hereby mortgage?
 N047 · Then it has to be registered.
 > 6 C: "✓ must be REGISTERED"
 
-N048 · Afterwards another bank gets a registered mortgage on the same grove. Who's first?
+N048 · Afterwards another bank gets a registered mortgage on the same grove. Who's first, the one with the deeds, or the one with the registered paper?
 > 6 C: "deposit of deeds FIRST · then a REGISTERED mortgage → first = ?" · H: 4 s
 
 N049 · You, with the deeds.
@@ -252,7 +252,7 @@ N071 · Three. Thomas ostensibly sells his estate to the lender, on condition th
 N072 · Conditional sale.
 > 9 C: "CONDITIONAL SALE"
 
-N073 · Four. Kaveri's promised to pay on a certain day, and transferred everything, to get it back then. Which kind?
+N073 · Four. Kaveri has promised to pay on a certain day and transferred the estate completely, to get it transferred back once she pays. Which kind?
 > 9 C: "Q4. = ?" · H: 4 s
 
 N074 · English.
@@ -309,7 +309,7 @@ N088 · Anywhere in India.
 N089 · We'll take the fifth, says Priyanka. Nagaveni takes the deed out of her sari bag and lays it on the desk. It's still warm. Now go through the six once more, each one with its picture.
 > 11 C: "( b ) to ( g ): 6 NAMES + 1 picture each" · H: 26 s
 
-N090 · Clause b. She stays and promises. Clause c. It's sold only for show. Clause d. The bank sits in the grove and takes the fruit. Clause e. She promises, and gets it back when she's paid. Clause f. Only the deed. And clause g. None of these.
+N090 · Clause b. She stays and promises. Clause c. It's sold only for show. Clause d. The bank sits in the grove and takes the fruit. Clause e. She promises personally, transfers it completely, and gets it back when she's paid. Clause f. Only the deed. And clause g. A mixture that fits none of the first five.
 > 11 M: "58 ( b ) SIMPLE: stays, personal, court sale | ( c ) CONDITIONAL SALE: sold for show, same document, not personal, FORECLOSURE | ( d ) USUFRUCTUARY: lender in possession, fruits, not personal, no sale, no foreclosure | ( e ) ENGLISH: personal + absolute transfer + back, SALE | ( f ) TITLE DEEDS: no registration, notified town ( State ), land anywhere, SALE | ( g ) ANOMALOUS: mixture, by the deed"
 
 N091 · Draw the six groves on a sheet, one small picture for each, without a word. And in a week see whether you still know them all.

@@ -39,10 +39,10 @@ N007 · But not every small interest is touched. A bank deducts only if it pays 
 N008 · Rukmini is forty-four, with sixty-two thousand. Govindappa is sixty-three, with ninety thousand. From whom do we deduct?
 > 2 C: "Rukmini, 44: ₹62,000 · Govindappa, 63: ₹90,000 → TDS from ?" · H: 6 s
 
-N009 · Only from Rukmini. And how much? Ten per cent.
+N009 · Only from Rukmini. And how much? Ten per cent of the entire interest, not just the part above the limit.
 > 2 C: "RUKMINI · 10% · ₹6,200"
 
-N010 · If somebody doesn't give us a tax number, the PAN, it's twenty. You remember the brown envelope. What would it have been then on her sixty-two thousand?
+N010 · If somebody doesn't give us a tax number, the PAN, it's double, twenty per cent. Rukmini's envelope said that. What would it have been then on her sixty-two thousand?
 > 2 C: "no PAN → 20% × 62,000 = ?" · H: 7 s
 
 N011 · Twelve thousand four hundred.
@@ -78,7 +78,7 @@ N018 · Shivappa pays his accountant, and has to deduct. Which number must he ha
 N019 · TAN. Without it, ten thousand rupees penalty.
 > 4 C: "TAN · penalty ₹10,000"
 
-N020 · In the paper they asked for the form with which you apply for it. The old one was forty-nine B. Now it's one hundred thirty-four for Government offices, and one hundred thirty-five for all others. Which one does Shivappa take?
+N020 · In the exam, they asked which form you use to apply for a TAN. The old one was forty-nine B. Now it's one hundred thirty-four for Government offices, and one hundred thirty-five for all others. Which one does Shivappa take?
 > 4 C: "Application: old FORM 49B → FORM 134 ( GOVERNMENT ) · FORM 135 ( others ) · Shivappa → ?" · H: 5 s
 
 N021 · One hundred thirty-five.
@@ -96,7 +96,7 @@ N023 · A rice trader takes out one crore thirty lakh. How much do we deduct?
 N024 · Two per cent of thirty lakh. Sixty thousand rupees.
 > 5 B: "30,00,000 × 2% = ₹60,000"
 
-N025 · In old papers there's also a line with twenty lakh, for people who never filed a return. This line isn't in the new Act.
+N025 · In old exam papers, you may also see a lower limit of twenty lakh for people who never filed a return. That rule is not in the new Act.
 > 5 C: "✗ old: 2% above ₹20 lakh, 5% above ₹1 crore for non-filers"
 
 
@@ -105,7 +105,7 @@ N025 · In old papers there's also a line with twenty lakh, for people who never
 N026 · And if somebody has no employer and no bank that deducts enough? Then he pays in advance himself, if his tax for the year will be ten thousand or more.
 > 6 C: "ADVANCE TAX, s. 404: if estimated tax ≥ ₹10,000 · exempt: resident 60+ without business"
 
-N027 · It goes in four steps, and they're added up. By the fifteenth of June fifteen per cent. By September forty-five. By December seventy-five. By March everything.
+N027 · It goes in four steps, and they're added up. By the fifteenth of June, fifteen per cent. By the fifteenth of September, forty-five per cent. By the fifteenth of December, seventy-five per cent. By the fifteenth of March, everything.
 > 6 C: "15 JUNE 15% · 15 SEPT 45% · 15 DEC 75% · 15 MARCH 100% · CUMULATIVE"
 
 N028 · A-B-C Limited was in the paper with four questions. It expects a tax of three crore. How much has to be there by the fifteenth of June?
@@ -135,7 +135,7 @@ N034 · And interest on a bad loan. Krishna Rice Mills owes us interest that we'
 N035 · No. Only when it really comes in, or when we've written it into our profit. Whichever is first.
 > 7 C: "✗ s. 56: when RECEIVED or CREDITED to profit and loss, the earlier"
 
-N036 · And two things for our customers. A shop with a turnover of over one crore needs a tax audit, an accountant who checks the books. If almost all transactions are non-cash, a tax audit is needed only above ten crore. A doctor or a lawyer, from fifty lakh.
+N036 · Now, two income tax rules that affect our customers. A shop with a turnover of over one crore needs a tax audit, where an accountant checks the books. If almost all transactions are non-cash, a tax audit is needed only above ten crore. For a doctor or a lawyer, a tax audit applies from fifty lakh.
 > 7 C: "TAX AUDIT, s. 63: turnover > ₹1 CRORE · > ₹10 crore if cash ≤ 5% · PROFESSION > ₹50 LAKH"
 
 N037 · And nobody may borrow twenty thousand rupees or more in cash. Shivappa's uncle gave sixty thousand, in notes. Was that allowed?
@@ -159,10 +159,10 @@ N041 · Yes. What's due now, and what becomes due later. In the exam, the wrong 
 N042 · And if the account belongs to two people? Then it's presumed that each has the same share, until somebody shows something else. And both get a copy.
 > 8 C: "JOINT account: EQUAL shares presumed · copy to all holders"
 
-N043 · And if both papers lie on the desk, the one from the court and the one from the tax office? In the exam, the tax office goes first. And if the bank puts the letter into a drawer and does nothing?
+N043 · And if both papers lie on the desk, the one from the court and the one from the tax office? In the exam, the tax office goes first. And if the bank puts the letter into a drawer and does nothing? Then it's called an assessee in default. Must it pay only a small fine, or the whole tax of the customer?
 > 8 C: "TAX notice before GARNISHEE order ( exam answer ) · bank ignores it → ?" · H: 6 s
 
-N044 · Then the bank counts as the one who owes the tax. An assessee in default.
+N044 · As much as it should have handed over. The law treats the bank as if it owed that tax itself.
 > 8 C: "ASSESSEE IN DEFAULT"
 
 
@@ -174,7 +174,7 @@ N045 · Shivappa says, the nine lakh are wrong. He can go up a staircase. The fi
 N046 · The third step is the High Court. But only if it's about a big question of law. So who's the last one to decide what really happened, the facts?
 > 9 C: "3 HIGH COURT: only a SUBSTANTIAL QUESTION OF LAW → last word on FACTS = ?" · H: 6 s
 
-N047 · The tribunal. And above everything, the Supreme Court. In the options they put the D-R-A-T, and the Board of Direct Taxes. The Board writes circulars, but it hears no appeals.
+N047 · The tribunal. And above everything, the Supreme Court. In the options, they put the Debt Recovery Appellate Tribunal, or D-R-A-T, and the Board of Direct Taxes. Neither hears income tax appeals; the Board only writes circulars.
 > 9 C: "ITAT · 4 SUPREME COURT · ✗ DRAT · ✗ CBDT ( circulars, no appeals )"
 
 
@@ -259,7 +259,7 @@ N071 · No.
 ## Sixty-two thousand, once more
 
 N072 · Rukmini would like to explain it to her nine women. What does the bank take, from how much, and with which paper can you stop it? And what happens if you pay too little during the year?
-> 12 C: "TDS: from ? · rate ? · stopped by ? · rest paid as ?" · H: 20 s
+> 12 C: "TDS: from ? · rate ? · stopped by ? · rest paid as ?" · H: 26 s
 
 N073 · Above fifty thousand of interest, or above one lakh for people of sixty and more. Ten per cent, twenty without a PAN. Form one hundred twenty-one stops it, if you pay no tax at all. And what's still missing in the end, you pay yourself as self-assessment tax.
 > 12 M: "TDS: interest > 50,000 / 60+ > 1,00,000 · 10%, no PAN 20% · cash > 1 crore 2%, co-op 3 crore · FORM 121 · TAN: form 134 / 135 | ADVANCE TAX ≥ 10,000: 15 · 45 · 75 · 100% · SELF-ASSESSMENT = rest | BANK: provision 8.5% + 10% rural · N-P-A interest when received or credited · audit 1 / 10 crore, 50 lakh · cash loan < 20,000 | NOTICE: present and future money, joint = equal, ignored → in default | APPEAL: Commissioner → ITAT ( facts ) → High Court ( law ) → Supreme Court"

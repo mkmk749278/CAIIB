@@ -24,16 +24,16 @@ N003 · A member's not the boss. The board leads the company. But a member isn't
 
 ## What he may see
 
-N004 · May he read the register of members, and take notes?
+N004 · May he read the register of members, and take notes? And does he have to pay for it?
 > 2 C: "see the REGISTER of members → member pays?" · H: 4 s
 
-N005 · Yes, and for nothing, during working hours.
+N005 · He may, and it's free of charge, during working hours.
 > 2 C: "✓ FREE, in business hours"
 
 N006 · A stranger may see it, too. But he pays, at the most fifty rupees.
 > 2 C: "OTHERS: fee up to ₹50 · copies within 7 DAYS"
 
-N007 · And the minutes of the general meetings?
+N007 · And the minutes of the general meetings, may he read them too?
 > 2 C: "MINUTES of general meetings → member?" · H: 4 s
 
 N008 · Also for nothing, at least two hours on each working day.
@@ -93,7 +93,7 @@ N026 · And one driver can't come for everybody. For how many members at the mos
 N027 · Fifty.
 > 3 C: "50"
 
-N028 · And the paper needs to be there how many hours before, at the most? Forty-eight.
+N028 · And how early can the company ask for that proxy paper? At most forty-eight hours before the meeting.
 > 3 C: "48 HOURS"
 
 N030 · A company's a member as well. It doesn't send a proxy. It sends a representative, by a board resolution. May that one speak?
@@ -114,7 +114,7 @@ N034 · And somebody who still owes money on his shares? The articles may take h
 
 ## Three to one
 
-N035 · An ordinary resolution needs more than half. And a special one, says section a hundred fourteen, how many times as many as against it?
+N035 · An ordinary resolution needs more than half. And for a special resolution, under section one hundred fourteen, how many times the votes against must be in favour?
 > 4 C: "ORDINARY: more for than against · SPECIAL ( section 114 ): for = at least ? times against" · H: 4 s
 
 N036 · Three times.
@@ -129,7 +129,7 @@ N038 · Ninety. Exactly enough.
 N039 · Eighty-eight for, thirty-two against?
 > 4 B: "88 for, 32 against: 32 × 3 = ? → passed?" · H: 7 s
 
-N040 · Ninety-six would've been needed. No.
+N040 · Three times thirty-two is ninety-six, so eighty-eight is not enough. No.
 > 4 B: "88 < 96 ✗ NOT passed"
 
 N041 · And a second condition that people forget. In the invitation there has to be something. What must the invitation say?
@@ -147,7 +147,7 @@ N044 · No, only votes that were given.
 N045 · The chairman says, passed, and it's put in the minutes. Is that final?
 > 4 C: "by hands: CHAIRMAN declares, written in the MINUTES = ? evidence" · H: 4 s
 
-N046 · Conclusive evidence. The register was only prima facie.
+N046 · It is conclusive evidence—final proof. By contrast, the register of members is only prima facie evidence, meaning accepted until proved otherwise.
 > 4 C: "CONCLUSIVE evidence · register: PRIMA FACIE"
 
 
@@ -169,12 +169,12 @@ N051 · They call it themselves, within three months. And the company pays.
 > 5 C: "they CALL it themselves within 3 MONTHS · company pays"
 
 N052 · Once more, mixed up. Forty-five days, three months, twenty-one days. Which one's for what?
-> 5 C: "45 DAYS = ? · 3 MONTHS = ? · 21 DAYS = ?" · H: 7 s
+> 5 C: "45 DAYS = ? · 3 MONTHS = ? · 21 DAYS = ?" · H: 11 s
 
 N053 · Within forty-five days the meeting's held. Within three months they do it themselves. And within twenty-one days the board must call it.
 > 5 C: "45: meeting HELD · 3 MONTHS: members THEMSELVES · 21: board CALLS"
 
-N054 · And if the big ones are really treating the small ones badly? Then the way's to?
+N054 · And if the big ones are really treating the small ones badly? Do they go to the Registrar, or to the Tribunal?
 > 5 C: "OPPRESSION and mismanagement → complain to ?" · H: 4 s
 
 N055 · The Tribunal.
@@ -303,7 +303,7 @@ N091 · One year.
 
 ## Feet on the floor
 
-N092 · Mr. Pinto takes his feet down. I may ask, he says, but I mayn't command. Raghu passes him the biscuits. Tell me what he may see, and how votes are counted. Then the special resolution, and how a few get a meeting.
+N092 · Mr. Pinto takes his feet down. I may ask, he says, but I cannot command. Raghu passes him the biscuits. Tell me what he may see, and how votes are counted. Then the special resolution, and how a few get a meeting.
 > 10 C: "SEE? · HANDS / POLL / PROXY? · SPECIAL = ? · extra MEETING: 4 numbers?" · H: 22 s
 
 N093 · He may see the register and the accounts. One hand's one vote. On a poll it goes by shares. Special means three to one. And a tenth can call a meeting.
