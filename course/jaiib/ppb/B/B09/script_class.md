@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Today there is brick dust on your shoes. We are not at the counter, we are out at Somappa's kiln behind Hosapete, with Keerthana and Thimmaiah, and it is hot in every direction.
+N001 · Today there is brick dust on your shoes. We are not at the counter, we are out at Somappa's kiln behind Hosapete, with Keerthana and our clerk Thimmaiah, and it is hot in every direction.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

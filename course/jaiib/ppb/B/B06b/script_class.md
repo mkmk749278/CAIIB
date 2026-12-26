@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Sharanappa has folded the paper eight times and carried it in his turban. Now it lies flat on the counter of Kadamba Bank in Hosapete, and Thimmaiah irons it with his elbow. You may read it with him.
+N001 · Sharanappa has folded the paper eight times and carried it in his turban. Now it lies flat on the counter of Kadamba Bank in Hosapete, and our clerk Thimmaiah irons it with his elbow. You may read it with him.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

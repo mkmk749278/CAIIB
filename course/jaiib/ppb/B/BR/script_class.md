@@ -506,6 +506,6 @@ N118 · And then somebody asks something quite simple. All this, every rupee and
 
 > 1 C: "Homework: if the computer is off, where is the customer's money?"
 
-N119 · The cake is gone. Thimmaiah calls it a loss asset, fully written off.
+N119 · The cake is gone. Our clerk Thimmaiah calls it a loss asset, fully written off.
 
 > 1 C: "Next: Module C, the machines"

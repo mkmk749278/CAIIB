@@ -306,6 +306,6 @@ N070 · In the computer room the telephone rings. Something is wrong. The websit
 
 > 1 C: "Homework: the website is flooded, nobody can come in → what kind of attack?"
 
-N071 · Thimmaiah has got an S-M-S too. Congratulations, you have won a car. He has never owned a driving licence.
+N071 · Our clerk Thimmaiah has got an S-M-S too. Congratulations, you have won a car. He has never owned a driving licence.
 
 > 1 C: "Next: what they do to our machines"

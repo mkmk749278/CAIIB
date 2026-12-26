@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Thimmaiah has laid a ten-rupee note next to his telephone, and he looks from one to the other as if he waited for them to shake hands. Do not laugh. The question is a good one.
+N001 · Our clerk Thimmaiah has laid a ten-rupee note next to his telephone, and he looks from one to the other as if he waited for them to shake hands. Do not laugh. The question is a good one.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 

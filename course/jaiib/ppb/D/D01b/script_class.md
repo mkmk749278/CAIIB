@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There is a broom on Gowri's desk, tied with a red ribbon, and you may guess who has tied it. Thimmaiah says it is a present. Keerthana says it is a problem.
+N001 · There is a broom on Gowri's desk, tied with a red ribbon, and you may guess who has tied it. Our clerk Thimmaiah says it is a present. Keerthana says it is a problem.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
 

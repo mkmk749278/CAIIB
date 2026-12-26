@@ -74,7 +74,7 @@ N015 · The cheque.
 
 ## Two unusual ones
 
-N016 · The fifth card surprises even Thimmaiah. It can put money into the bank, but it cannot take any out.
+N016 · The fifth card surprises even our clerk Thimmaiah. It can put money into the bank, but it cannot take any out.
 
 > 1 C: "5. CASH DEPOSIT CARD"
 

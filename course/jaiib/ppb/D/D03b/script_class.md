@@ -194,7 +194,7 @@ N044 · And the test is the best part. Would you do it, if tomorrow your name an
 
 > 1 C: "SUNLIGHT TEST: would I be ready to read it in the newspaper?"
 
-N045 · Thimmaiah wants to decide at once, he already has his pen in his hand. Which step has he left out?
+N045 · Our clerk Thimmaiah wants to decide at once, he already has his pen in his hand. Which step has he left out?
 
 > 1 C: "Decide at once → missing first step?" · H: 5 s
 

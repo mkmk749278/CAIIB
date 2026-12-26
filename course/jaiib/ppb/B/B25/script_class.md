@@ -48,7 +48,7 @@ N009 · The new mission took its place on the first of April twenty thirteen. An
 
 > 1 C: "Since 1 APRIL 2013 · renamed DAY-NRLM on 29 March 2016"
 
-N010 · Thimmaiah asks, and what was wrong with the old one? It gave a subsidy to buy things. Some took the subsidy, and then the group fell apart.
+N010 · Our clerk Thimmaiah asks, and what was wrong with the old one? It gave a subsidy to buy things. Some took the subsidy, and then the group fell apart.
 
 > 1 C: "SGSY: capital subsidy"
 

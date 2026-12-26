@@ -334,6 +334,6 @@ N077 · Then her phone shows a new message. Dear customer, your account will be 
 
 > 1 C: "Homework: a false message with the bank's sign → what kind of attack is that?"
 
-N078 · Thimmaiah sweeps the floor. This data trail, he says, I shall delete without consent.
+N078 · Our clerk Thimmaiah sweeps the floor. This data trail, he says, I shall delete without consent.
 
 > 1 C: "Next: those who attack a bank"

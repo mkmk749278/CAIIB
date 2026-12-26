@@ -64,7 +64,7 @@ N013 · Ours. The bank answers for everything that its agent does. We cannot say
 
 > 1 C: "The BANK is responsible for the acts of its recovery agents"
 
-N014 · Thimmaiah has to go there this afternoon, with an apology, and in daylight.
+N014 · Our clerk Thimmaiah has to go there this afternoon, with an apology, and in daylight.
 
 > 1 C: "Apology to the customer"
 

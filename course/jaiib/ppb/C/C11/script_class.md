@@ -130,7 +130,7 @@ N028 · And then one person, the C-I-S-O, whom you know already. The Chief Infor
 
 > 1 C: "CISO: CHIEF INFORMATION SECURITY OFFICER"
 
-N029 · He may not work under the head of the computer department either. A watchman must not get his wages from the man whom he watches, says Thimmaiah.
+N029 · He may not work under the head of the computer department either. A watchman must not get his wages from the man whom he watches, says our clerk Thimmaiah.
 
 > 1 C: "CISO does NOT report to the head of IT · no business targets"
 

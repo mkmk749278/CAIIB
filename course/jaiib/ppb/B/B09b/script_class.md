@@ -14,7 +14,7 @@ N001 · You came at the right moment. At Kadamba Bank in Hosapete two men are ho
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · One is Thimmaiah. The other is Irfan, who sells tyres. He brought us the cheque last week, to collect it. Now he wants it back. But his loan was due yesterday, and he has not paid. May we keep the cheque? That was your question.
+N002 · One is our clerk Thimmaiah. The other is Irfan, who sells tyres. He brought us the cheque last week, to collect it. Now he wants it back. But his loan was due yesterday, and he has not paid. May we keep the cheque? That was your question.
 
 > 1 C: "Homework: his cheque is in our hands, his loan is overdue → keep it?"
 

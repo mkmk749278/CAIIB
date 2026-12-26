@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There is one chair too few this morning. Mrs D'Souza has come back to Kadamba Bank in Hosapete with two directors, and Thimmaiah is sitting on the safe. Come in, but stay near the door.
+N001 · We are one chair short this morning. Mrs D'Souza has come back to Kadamba Bank in Hosapete with two directors, and our clerk Thimmaiah is sitting on the safe. Come in, but stay near the door.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -118,11 +118,11 @@ N025 · It holds for every director, for those nominated by the government and f
 
 ## How strong is the bank itself?
 
-N026 · And you, asks Mrs D'Souza, how safe are you? A good question. She is about to put her money here.
+N026 · And you, asks Mrs D'Souza, how safe are you? A good question, for she will deal with this bank for years.
 
 > 1 C: "How much own capital must a bank have?"
 
-N027 · A bank counts every loan with a weight. A loan to the Central Government in rupees weighs nothing, zero per cent. A loan to a shaky company weighs much.
+N027 · A bank counts every loan with a weight. A loan to the Central Government in rupees weighs nothing, zero per cent. A loan to a shaky company carries a heavy weight.
 
 > 1 C: "RISK WEIGHT · rupee claims on the CENTRAL GOVERNMENT: 0 %"
 
@@ -184,11 +184,11 @@ N041 · Mr Oak is an independent director of this bank. He wants money for a far
 
 > 1 C: "Q2. Independent director wants a loan?" · H: 6 s
 
-N042 · No. The law restricts it, also for him.
+N042 · No. The law restricts it, even for him.
 
 > 1 C: "s. 20"
 
-N043 · Farzana lends to the Central Government in rupees. What weight does she write?
+N043 · Her colleague Farzana lends to the Central Government in rupees. What weight does she write?
 
 > 1 C: "Q3. Rupee loan to the Central Government → risk weight?" · H: 5 s
 

@@ -352,6 +352,6 @@ N081 · In Devamma's village there are families who have even less than she has.
 
 > 1 C: "Homework: the poorest families, village and town → which missions? which account?"
 
-N082 · Thimmaiah has eaten fourteen pani puris. He calls it a field inspection.
+N082 · Our clerk Thimmaiah has eaten fourteen pani puris. He calls it a field inspection.
 
 > 1 C: "Next: missions for the poorest, and an account for everybody"

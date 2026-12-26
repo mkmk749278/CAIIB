@@ -182,7 +182,7 @@ N041 · At all these hours, every thirty minutes.
 
 ## The law behind it
 
-N042 · Thimmaiah is thinking aloud. Could I not found my own bus line for money? He could not.
+N042 · Our clerk Thimmaiah is thinking aloud. Could I not found my own bus line for money? He could not.
 
 > 1 C: "Own payment system?"
 

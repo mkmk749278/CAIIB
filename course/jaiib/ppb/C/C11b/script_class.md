@@ -104,7 +104,7 @@ N022 · At eleven Praveen has a second envelope. In it there is no fire. It says
 
 > 1 C: "Second drill: a data breach"
 
-N023 · Keerthana wants to write to the newspaper at once. Thimmaiah wants to look for the thief. What comes first?
+N023 · Keerthana wants to write to the newspaper at once. Our clerk Thimmaiah wants to look for the thief. What comes first?
 
 > 1 C: "What first?"
 

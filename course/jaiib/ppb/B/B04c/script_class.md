@@ -298,6 +298,6 @@ N068 · There is one thing in her loan that she did not like. In the papers ther
 
 > 1 C: "Homework: may a recovery agent come to your house at midnight?"
 
-N069 · Veeranna has left one sweet on the safe, in the dent. So there is a dent after all, says Thimmaiah.
+N069 · Veeranna has left one sweet on the safe, in the dent. So there is a dent after all, says our clerk Thimmaiah.
 
 > 1 C: "Next: loans for people, and the man at the door"

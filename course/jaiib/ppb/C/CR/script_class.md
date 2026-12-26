@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Thimmaiah has made a vow. For one whole day he will not touch a machine. It is ten past seven in the morning, he has just switched on his phone to see how late it is, and he has already lost.
+N001 · Our clerk Thimmaiah has made a vow. For one whole day he will not touch a machine. It is ten past seven in the morning, he has just switched on his phone to see how late it is, and he has already lost.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · REVISION · May / June 2027"
 

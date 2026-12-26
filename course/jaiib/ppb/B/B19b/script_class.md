@@ -266,7 +266,7 @@ N061 · Two, three and four per cent.
 
 > 1 C: "− 2 · − 3 · − 4 %"
 
-N062 · Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me forget. Of that forty. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
+N062 · Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me forget. Of that forty. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
 
 > 1 M: centre "B19b: ANBC and shortfall" · "Bank credit − bills rediscounted = NBC" · "+ HTM non-SLR bonds, shortfall deposits, PSLCs" · "− infrastructure / housing bonds, exempt FCNR(B) / NRE, recapitalisation bonds" · "Average of 4 quarters" · "Shortfall → RIDF (NABARD), NHB, SIDBI, MUDRA" · "Bank Rate − 2 (under 5 points, or sub-target) · − 3 (5–10) · − 4 (10+)"
 

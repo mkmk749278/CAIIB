@@ -146,7 +146,7 @@ N032 · Your experience.
 
 ## The envelope
 
-N033 · At noon a contractor comes, and leaves an envelope under his newspaper. Thimmaiah carries it after him, down to the street.
+N033 · At noon a contractor comes, and leaves an envelope under his newspaper. Our clerk Thimmaiah carries it after him, down to the street.
 
 > 1 C: "Envelope under the newspaper"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There is a green door, a tap that drips, and a price. Velu's mother Chellamma has come by night bus, only to knock on the walls of this house in Hosapete. Knock too, Thimmaiah from Kadamba Bank is already knocking.
+N001 · There is a green door, a tap that drips, and a price. Velu's mother Chellamma has come by night bus, only to knock on the walls of this house in Hosapete. Knock too. Thimmaiah, our clerk from Kadamba Bank, is already knocking.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

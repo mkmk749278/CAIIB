@@ -110,7 +110,7 @@ N023 · One hundred crore. The fifty is the old one.
 
 ## When the two figures do not agree
 
-N024 · Thimmaiah has found a problem. My cousin has few machines, but his sales are huge. Which figure counts?
+N024 · Our clerk Thimmaiah has found a problem. My cousin has few machines, but his sales are huge. Which figure counts?
 
 > 1 C: "One figure small, the other large?"
 

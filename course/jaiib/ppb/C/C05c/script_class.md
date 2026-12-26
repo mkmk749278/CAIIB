@@ -324,6 +324,6 @@ N075 · Vidya has her four thousand back, on paper at least. Then she takes out 
 
 > 1 C: "Homework: a cheque from another city → how does it travel today?"
 
-N076 · The rest of the cake has survived everything. Nobody has claimed it, says Thimmaiah, and calls it a third-party breach.
+N076 · The rest of the cake has survived everything. Nobody has claimed it, says our clerk Thimmaiah, and calls it a third-party breach.
 
 > 1 C: "Next: how cheques and money travel"

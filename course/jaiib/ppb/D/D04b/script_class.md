@@ -356,6 +356,6 @@ N082 · On Friday the trainee is late for the fourth time. He sells mobile cover
 
 > 1 C: "Homework: good targets, but private business in office hours → is that all right?"
 
-N083 · The rice mill is still for sale, by the way. Thimmaiah asks if he counts as a stranger.
+N083 · The rice mill is still for sale, by the way. Our clerk Thimmaiah asks if he counts as a stranger.
 
 > 1 C: "Next: work ethics"

@@ -336,6 +336,6 @@ N077 · On the way back Keerthana looks at the hills. There, behind them, is our
 
 > 1 C: "Homework: a branch without any cable → how is it connected?"
 
-N078 · Thimmaiah has kept the red ball. As long as he holds it, he says, nobody else may speak.
+N078 · Our clerk Thimmaiah has kept the red ball. As long as he holds it, he says, nobody else may speak.
 
 > 1 C: "Next: cables, waves and satellites"

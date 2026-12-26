@@ -288,6 +288,6 @@ N066 · He draws the first money for seed. And that night there is hail in the n
 
 > 1 C: "Homework: hail destroys the crop → who pays? what does it cost the farmer?"
 
-N067 · Thimmaiah chews on the sugarcane. Exhibit two, he says, is no longer available.
+N067 · Our clerk Thimmaiah chews on the sugarcane. Exhibit two, he says, is no longer available.
 
 > 1 C: "Next: crop insurance, water and prices"

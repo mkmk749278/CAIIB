@@ -112,7 +112,7 @@ N024 · It also helps to decide if a loan should be given. And it guesses in adv
 
 > 1 C: "CREDIT SCORING · predictive analysis (who may leave)"
 
-N025 · Should it take the place of all of us, asks Thimmaiah? In the paper that is always the wrong answer.
+N025 · Should it take the place of all of us, asks our clerk Thimmaiah? In the paper that is always the wrong answer.
 
 > 1 C: "Aims of AI: do dull, repeated work · better service ✓ · REPLACE human intelligence ✗"
 

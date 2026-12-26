@@ -278,6 +278,6 @@ N063 · And the man who shouted in the yard of the court? He never lost a receip
 
 > 1 C: "Homework: borrower has run away → may the bank go straight to the guarantor?"
 
-N064 · At the gate she finds the old receipt, inside the book of prayers. Thimmaiah has to lie down for a moment.
+N064 · At the gate she finds the old receipt, inside the book of prayers. Our clerk Thimmaiah has to lie down for a moment.
 
 > 1 C: "Next: the guarantee"

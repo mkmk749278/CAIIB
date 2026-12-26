@@ -24,7 +24,7 @@ N003 · Four people stand around the drawer. Nobody saw anything. What do we do?
 
 ## What each of us thinks
 
-N004 · Thimmaiah speaks first. It was Shivamma, the broom seller. She needs it more than the bank. I would look for her at once.
+N004 · Our clerk Thimmaiah speaks first. It was Shivamma, the broom seller. She needs it more than the bank. I would look for her at once.
 
 > 1 C: "Thimmaiah: care for the poor"
 

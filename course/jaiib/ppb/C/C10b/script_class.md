@@ -340,7 +340,7 @@ N078 · Preventive, detective, corrective.
 
 > 1 C: "Preventive · detective · corrective"
 
-N079 · Praveen explains it to Thimmaiah with a teacup. If somebody drinks it secretly, that is confidentiality. If somebody puts salt into it, that is integrity. And if ten thousand people stand before the kitchen, there is no tea, and that is availability.
+N079 · Praveen explains it to our clerk Thimmaiah with a teacup. If somebody drinks it secretly, that is confidentiality. If somebody puts salt into it, that is integrity. And if ten thousand people stand before the kitchen, there is no tea, and that is availability.
 
 > 1 M: centre "C10b: attacks on machines" · "CIA: confidentiality, integrity, availability" · "DoS one source · DDoS botnet, disrupts service" · "Virus file · worm alone · Trojan gift · ransomware locks · spyware watches" · "Preventive: firewall · detective: IDS · corrective: backup · load balancer is no guard" · "Encryption key · checksum errors · masking hides · VA 6 months, PT 12 months"
 

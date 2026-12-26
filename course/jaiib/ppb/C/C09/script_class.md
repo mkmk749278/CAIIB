@@ -348,6 +348,6 @@ N080 · But then she gets up. And now another bank calls me, and it already know
 
 > 1 C: "Homework: may a bank show my data to another one?"
 
-N081 · She leaves a small bag of flour on the table. Extract, says Thimmaiah, and carries it home.
+N081 · She leaves a small bag of flour on the table. Extract, says our clerk Thimmaiah, and carries it home.
 
 > 1 C: "Next: consent, fintech and open banking"

@@ -112,7 +112,7 @@ N024 · The second visitor of the day is Sumangala. She does embroidery for wedd
 
 > 1 C: "Sumangala: machine loan Rs 8 lakh"
 
-N025 · Which security can you give us, asks Thimmaiah? He sees her face, and he bites his tongue. For a loan up to twenty lakh he must not even ask.
+N025 · Which security can you give us, asks our clerk Thimmaiah? He sees her face, and he bites his tongue. For a loan up to twenty lakh he must not even ask.
 
 > 1 C: "Micro and small: no collateral up to Rs 20 LAKH (since 1 April 2026)"
 

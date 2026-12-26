@@ -204,7 +204,7 @@ N046 · Yes. From January to August there are more than six months. The day of t
 
 ## Why do banks like them?
 
-N047 · Thimmaiah was against it in the beginning. Loans without security, to people without land? Then he saw the figures of NABARD. Almost everybody pays back, close to one hundred per cent.
+N047 · Our clerk Thimmaiah was against it in the beginning. Loans without security, to people without land? Then he saw the figures of NABARD. Almost everybody pays back, close to one hundred per cent.
 
 > 1 C: "NABARD studies: recovery nearly 100 %"
 

@@ -272,6 +272,6 @@ N062 · But what if somebody else has promised to pay a part? An export loan of 
 
 > 1 C: "Homework: loan 8 lakh · security 3 lakh · ECGC 75 % of the rest · D1 → provision?"
 
-N063 · Basamma sells one umbrella to Thimmaiah, just when the sun comes out. For next year, she says.
+N063 · Basamma sells one umbrella to our clerk Thimmaiah, just when the sun comes out. For next year, she says.
 
 > 1 C: "Next: guaranteed loans, wilful defaulters, write-off"

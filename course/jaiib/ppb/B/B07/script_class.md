@@ -306,6 +306,6 @@ N071 · The twelve shares are still on the counter. My cousin says they will be 
 
 > 1 C: "Homework: shares as security → what can go wrong within one week?"
 
-N072 · Kashamma puts her sleeves down over her bare arms. It is quite cold without them, she says to Thimmaiah, and it is thirty-six degrees outside.
+N072 · Kashamma puts her sleeves down over her bare arms. It is quite cold without them, she says to our clerk Thimmaiah, and it is thirty-six degrees outside.
 
 > 1 C: "Next: the twelve shares"
