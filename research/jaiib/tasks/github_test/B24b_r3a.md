@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/B24b_r3a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/B24b_r3a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -116,7 +116,7 @@ They get ten more in each place, twenty-five in a town, thirty-five in a village
 
 And they need to bring only five per cent.
 
-Devamma is a woman, and she lives in a village. Her project costs twenty lakh. How much is her gift? (pause 9 seconds)
+Devamma is a woman, and she lives in a village. Her project costs twenty lakh. How much is her gift? (pause 13 seconds)
 
 Thirty-five per cent, seven lakh rupees.
 
@@ -124,7 +124,7 @@ And she herself brings five per cent, one lakh. The bank gives the other ninetee
 
 So does she get the seven lakh in her hand? No. The money lies in the bank for three years. If the unit is still running then, it is set off against her loan.
 
-Now you. Her neighbour is a man of the general category, in the same village. His project costs ten lakh. What is his gift, and what must he bring? (pause 12 seconds)
+Now you. Her neighbour is a man of the general category, in the same village. His project costs ten lakh. What is his gift, and what must he bring? (pause 18 seconds)
 
 His margin money subsidy is two lakh fifty thousand, and he brings one lakh himself.
 
@@ -154,7 +154,7 @@ Rehmat repairs bicycles, and he wants seven lakh. No subsidy, just a loan. Which
 
 Tarun.
 
-Mrs Khandare wants to make candles in the town. The project costs eight lakh. How much margin money does she get? (pause 10 seconds)
+Mrs Khandare wants to make candles in the town. The project costs eight lakh. How much margin money does she get? (pause 14 seconds)
 
 Two lakh. Women in a town get twenty-five per cent.
 

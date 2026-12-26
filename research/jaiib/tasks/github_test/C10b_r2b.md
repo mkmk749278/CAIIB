@@ -72,7 +72,7 @@ A clerk copies the addresses of our customers. A website is flooded. Somebody ch
 
 Confidentiality, availability, integrity.
 
-Praveen has found something else. On one computer in the head office there is a programme that nobody put there.
+Praveen has found something else. On one computer in the head office, Praveen finds malware, a harmful programme that nobody put there.
 
 There are different kinds, and they differ in how they come in. The virus attaches itself to a file. If somebody opens the file, he sets it free.
 
@@ -88,7 +88,7 @@ A free movie app opens a back door for thieves. Another programme spreads across
 
 A Trojan horse, and a worm.
 
-And there are thieves on the road between. One sits in the middle of the line, and reads what passes. That is the man in the middle.
+And there are thieves hiding on the network line between the customer and the bank. One sits in the middle of the line, and reads what passes. That is the man in the middle.
 
 One writes commands into the box where your name should stand, and the database obeys him. S-Q-L injection.
 
@@ -104,9 +104,9 @@ And the damage is never only the money. Customers want compensation, RBI wants a
 
 So the machine must check by itself. Is there enough money? Is the cheque stopped, or stale? Is a rate far too high?
 
-A bank lost no rupee in an attack, but all newspapers wrote about it. Did it have a loss? (pause 5 seconds)
+A bank did not lose a single rupee in an attack, yet all the newspapers wrote about it. Did it suffer a loss? (pause 5 seconds)
 
-Yes, its good name.
+Yes, its reputation, a major reputational loss.
 
 How do you defend a bank? Praveen shows three kinds of things.
 
@@ -130,7 +130,7 @@ Camera, scanner, firewall. Which one is not physical security? (pause 5 seconds)
 
 The firewall.
 
-And then you can treat the data themselves. There are four ways, and they are easily mixed up.
+And then you can protect the data itself. There are four ways, and they are easily mixed up.
 
 First, we write them in a secret code, and only somebody with the key can read them. Encryption.
 
@@ -184,7 +184,7 @@ Five. How often must a bank do a vulnerability assessment to look for holes? (pa
 
 At least every six months.
 
-The website is alive again, and three things. One. The three corners of the triangle? (pause 8 seconds)
+The website is back up. Before we wrap up, three quick recap questions. One. The three corners of the triangle? (pause 8 seconds)
 
 Confidentiality, integrity, availability. Second. Virus and worm, what is the difference? (pause 7 seconds)
 

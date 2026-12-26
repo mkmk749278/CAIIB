@@ -1,6 +1,6 @@
 # BR · "The Life of One Loan" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Revision of Module B, from its finished classes; every figure taken from them
+- Status: **c2.1 LOCKED (26 Dec 2026)** · revision class, its questions belong to its lessons · last two fresh listeners 8 / 8 / 8 / 9 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B1 to B20 (revision; the points that past papers asked most).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027 · rules as on 31 December 2026".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Rudresh (baker) and other customers of Module B.
@@ -76,7 +76,7 @@ N015 · The debt service coverage ratio. One and a half to two is good.
 
 N016 · His projected turnover is two hundred lakh. He is small, so we use the Nayak Committee turnover method. How much does the bank give at the least?
 
-> 1 C: "Projected sales Rs 200 lakh → bank's minimum?" · H: 10 s
+> 1 C: "Projected sales Rs 200 lakh → bank's minimum?" · H: 14 s
 
 N017 · Forty lakh, twenty per cent. And he himself must bring five per cent, ten lakh.
 
@@ -98,9 +98,9 @@ N021 · Up to five crore rupees.
 
 > 1 C: "Rs 5 CRORE"
 
-N022 · For the large ones there is Tandon. Current assets one hundred, other liabilities twenty. How much does the second method give?
+N022 · For larger firms, we use Tandon. Current assets are one hundred, and other liabilities are twenty. How much does the second method give?
 
-> 1 C: "Tandon II: current assets 100, other current liabilities 20 → bank?" · H: 12 s
+> 1 C: "Tandon II: current assets 100, other current liabilities 20 → bank?" · H: 16 s
 
 N023 · Fifty-five. Seventy-five per cent of one hundred, less twenty.
 
@@ -108,7 +108,7 @@ N023 · Fifty-five. Seventy-five per cent of one hundred, less twenty.
 
 N024 · The stock in his shop is worth ten lakh, but he has not paid two of them yet. The margin is a quarter. What is the drawing power?
 
-> 1 C: "Stock 10 lakh, unpaid 2, margin 25 % → drawing power?" · H: 12 s
+> 1 C: "Stock 10 lakh, unpaid 2, margin 25 % → drawing power?" · H: 16 s
 
 N025 · Six lakh. Eight lakh is really his, and a quarter of that is kept aside as margin.
 
@@ -208,7 +208,7 @@ N047 · No. The uncle is liable just as far as he is. Co-extensive.
 
 > 1 C: "CO-EXTENSIVE, s. 128"
 
-N048 · How many years do we have, before our papers become too old for the court?
+N048 · How many years do we have before our loan documents become time-barred in court?
 
 > 1 C: "Limitation for a loan?" · H: 4 s
 
@@ -268,7 +268,7 @@ N061 · Five per cent.
 
 ## The hospital
 
-N062 · And if the cough does not go away, we need the courts and the tribunals. He does not pay, and his shop is mortgaged to us. We go without a court. Which Act, and how many days in the notice?
+N062 · And if the cough does not go away, we turn to recovery laws and tribunals. He does not pay, and his shop is mortgaged to us. We recover without a court. Which Act, and how many days in the notice?
 
 > 1 C: "No court → Act? notice?" · H: 7 s
 
@@ -296,7 +296,7 @@ N068 · From twenty lakh rupees.
 
 > 1 C: "Rs 20 LAKH"
 
-N069 · A company cannot pay. Which law, and from which sum?
+N069 · A company cannot pay its dues. Which law applies, and from what minimum amount?
 
 > 1 C: "Insolvent company → law? minimum default?" · H: 7 s
 
@@ -324,7 +324,7 @@ N074 · The letter of credit. The bank deals with papers, not with goods.
 
 N075 · He buys for three hundred and sixty lakh a year, and one letter runs for ninety days. What should his limit be?
 
-> 1 C: "Purchases 360 lakh · 90 days → LC limit?" · H: 12 s
+> 1 C: "Purchases 360 lakh · 90 days → LC limit?" · H: 18 s
 
 N076 · Ninety lakh. Four rounds in a year.
 
@@ -374,7 +374,7 @@ N086 · Of the adjusted net bank credit. Or of the off-balance exposures, if the
 
 N087 · Net bank credit is nine hundred crore. The bank holds non-S-L-R bonds till maturity for one hundred, and has issued infrastructure bonds for fifty. What is the A-N-B-C?
 
-> 1 C: "NBC 900 + HTM bonds 100 − infrastructure bonds 50 → ANBC?" · H: 12 s
+> 1 C: "NBC 900 + HTM bonds 100 − infrastructure bonds 50 → ANBC?" · H: 16 s
 
 N088 · Nine hundred and fifty crore. The first is added, the second is taken away.
 
@@ -384,7 +384,7 @@ N088 · Nine hundred and fifty crore. The first is added, the second is taken aw
 
 N089 · The farmer comes first there. Nagappa gets a Kisan Credit Card. His crop costs one lakh by the scale of finance. We add ten per cent for the house, and twenty for repairs. What is the limit in the first year, without the insurance?
 
-> 1 C: "KCC year 1: 1,00,000 + 10 % + 20 % → ?" · H: 10 s
+> 1 C: "KCC year 1: 1,00,000 + 10 % + 20 % → ?" · H: 16 s
 
 N090 · One lakh thirty thousand.
 
@@ -448,7 +448,7 @@ N104 · Ninety per cent. In general seventy-five.
 
 > 1 C: "CGTMSE: women 90 · general 75 % · up to Rs 10 CRORE"
 
-N105 · MUDRA. What is the smallest box called, and how far does it go?
+N105 · MUDRA. What is the smallest category called, and what is its loan limit?
 
 > 1 C: "PMMY: smallest box? limit?" · H: 6 s
 
@@ -480,7 +480,7 @@ N112 · Twenty to thirty thousand rupees.
 
 > 1 C: "Rs 20,000 to 30,000"
 
-N113 · And an N-B-F-C, a finance company. Which three things can it not give you, that a bank has?
+N113 · And finally, an N-B-F-C, a finance company. Which three things can it not give you that a bank can?
 
 > 1 C: "NBFC: three things missing?" · H: 8 s
 

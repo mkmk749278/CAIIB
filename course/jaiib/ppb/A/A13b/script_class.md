@@ -1,6 +1,6 @@
 # A13b · "Land Abroad and Gifts from Abroad: FCRA" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 6 of 6 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9.5 / 8.5 (clarity, flow, exam, keep watching)
+- Status: **c3.1 LOCKED (26 Dec 2026)** · 7 of 7 past questions · last two fresh listeners 8.5 / 8 / 9.5 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: A10.5 (property abroad, remittance of assets by foreign nationals), A10.6 (Foreign Contribution (Regulation) Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027". FCRA: Act of 2010 as amended to 2020; Amendment Rules of 22 June 2026; the Amendment BILL of March 2026 is not law (re-check at the freeze).
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Devaraj (quarry owner), Mr Walker (retired Australian engineer), Meenakshi (temple school), Balaji (newspaper editor). Case: Tungashree Commercial Bank, Sringeri: Nanda, a clinic trust, a judge's clerk, Marta.
@@ -74,7 +74,7 @@ N015 · It is not only for men who retired. A foreign woman whose Indian husband
 
 > 1 C: "Foreign widow / widower: assets inherited from the Indian spouse, same limit"
 
-N016 · Two groups cannot use this door: citizens of Nepal and Bhutan. And a Person of Indian Origin does not need it, because he has his own, the one that you learned with Arvind.
+N016 · Two groups cannot use this facility: citizens of Nepal and Bhutan. And a Person of Indian Origin does not need it, because he has his own, the one that you learned with Arvind.
 
 > 1 C: "NOT for: citizens of Nepal, Bhutan · PIOs (own facility)"
 
@@ -96,11 +96,11 @@ N020 · There, says Meenakshi, that is the first thing that everybody would get 
 
 > 1 C: "FEMA: Finance · FCRA: Home Affairs"
 
-N021 · Who may never take such money? Think of all those whose voice must belong to India alone. Somebody who stands for election. A member of a parliament. A political party.
+N021 · Who may never take such money? Think of all those whose voice must belong to India alone. Somebody who stands for election. A member of Parliament. A political party.
 
 > 1 C: "PROHIBITED: candidates for election · legislators · political parties"
 
-N022 · A judge. A public servant. And everybody who makes a newspaper: the editor, the reporter, the owner, even the man who draws the cartoons.
+N022 · A judge. A public servant. And everybody who works for a newspaper: the editor, the reporter, the owner, even the cartoonist.
 
 > 1 C: "Also: judges · government / public servants · editors, correspondents, columnists, cartoonists, owners, printers, publishers of registered newspapers"
 
@@ -134,7 +134,7 @@ N027 · Only the society of the sculptor.
 
 ## The seven locks of the school
 
-N028 · So Meenakshi's school is not on the black list. But it cannot simply open its hand. The first lock: a school, a temple, a hospital needs a registration from the Home Ministry, before it takes the first dollar.
+N028 · So Meenakshi's school is not on the black list. Still, it cannot accept the money straight away. The first lock: a school, a temple, a hospital needs a registration from the Home Ministry, before it takes the first dollar.
 
 > 1 C: "Cultural, economic, educational, religious, social programme → certificate of REGISTRATION first (s. 11)"
 
@@ -162,7 +162,7 @@ N034 · Then her sister asks. She runs a home for old people, and it is register
 
 > 1 C: "Transfer to ANY other person or organisation: prohibited (s. 7, since 29 Sep 2020)"
 
-N035 · And at the end of the year the books are opened. Within nine months after the year has closed, the audited accounts must be uploaded on the website of the ministry. The paper likes to say six.
+N035 · And at the end of the year the books are opened. Within nine months after the year has closed, the audited accounts must be uploaded on the website of the ministry. The exam paper often tries to trap you with six months.
 
 > 1 C: "Audited annual return (FC-4): within 9 MONTHS of the year's end (not 6)"
 
@@ -246,7 +246,7 @@ N053 · C, Home.
 
 > 1 C: "Ministry of Home Affairs"
 
-N054 · Two. To whom goes the bank's certified statement about foreign contributions? A: RBI. B: the central government. C: the income tax office.
+N054 · Two. Who receives the bank's certified statement about foreign contributions? A: RBI. B: the central government. C: the income tax office.
 
 > 1 C: "2. Bank-certified statement goes to?" · H: 5 s
 

@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/B12c_r2a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/B12c_r2a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -156,7 +156,7 @@ Five. For which security does the SARFAESI Act not work: a shop, a pledge, or a 
 
 For a pledge.
 
-We walk back, and while we walk, three things. One. Sixty, forty-five, thirty: what is each of them? (pause 10 seconds)
+We walk back, and while we walk, let us check three things from memory. One. Sixty, forty-five, thirty: what is each of them? (pause 10 seconds)
 
 The bank's notice, his application to the tribunal, and the appeal. Second. Where does the Act not reach? Give me two. (pause 7 seconds)
 

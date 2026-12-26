@@ -1,6 +1,6 @@
 # B20 · "Who Is in the Circle?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B20 (priority sector: categories, limits, weaker sections)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8.5 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B15.3, B15.5 (categories of priority sector, limits, weaker sections).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; the Doddamanis (want a house), Nagappa (onions), Sakamma (weaves baskets). Case: Bordi Commercial Bank, Akot: Mangesh, Mrs Gulhane, Saleem, Akot Agro Limited.
@@ -44,7 +44,7 @@ N008 · Those three are for the loan. There is a second limit, for the price of 
 
 > 1 C: "Maximum COST of the house: Rs 63 · 57 · 44 lakh"
 
-N009 · And what if somebody only repairs his roof? Then the loan may be much smaller, fifteen, twelve and ten lakh.
+N009 · And what if somebody only borrows to repair his house? Then the priority sector limit is much smaller: fifteen, twelve, and ten lakh.
 
 > 1 C: "REPAIR loans: Rs 15 · 12 · 10 lakh"
 
@@ -74,7 +74,7 @@ N015 · And his cow, his fish pond, and his bees? They count too. We call them a
 
 > 1 C: "ALLIED ACTIVITIES: dairy, fisheries, poultry, bees, sericulture"
 
-N016 · But if a company grows onions, there is a line. Four crore rupees. In old books two.
+N016 · But if a company grows onions, there is a limit of four crore rupees. In old books it is two.
 
 > 1 C: "CORPORATE FARMERS: up to Rs 4 CRORE per borrower (old: Rs 2 crore)"
 
@@ -104,7 +104,7 @@ N022 · The next sheet is for micro, small and medium enterprises. If they are r
 
 > 1 C: "MSME: all loans count · START-UP: up to Rs 50 CRORE"
 
-N023 · Then social infrastructure, what a town needs to live. For schools, drinking water and toilets it is eight crore for each borrower.
+N023 · Then social infrastructure, the basic facilities a town needs. For schools, drinking water, and toilets, the limit is eight crore per borrower.
 
 > 1 C: "SOCIAL INFRASTRUCTURE: schools, drinking water, sanitation: Rs 8 CRORE"
 
@@ -214,7 +214,7 @@ N048 · Twenty-five lakh.
 
 > 1 C: "Rs 25 lakh"
 
-N049 · Two. A housing loan in a town of fifty lakh people or more: up to which sum?
+N049 · Two. A housing loan in a town of fifty lakh people or more counts up to what amount?
 
 > 1 C: "2. Housing, 50 lakh+ centre?" · H: 5 s
 
@@ -248,7 +248,7 @@ N056 · Two lakh.
 
 ## From memory
 
-N057 · Before we take the sheets down, let us quickly revise three things. One. Three towns, three loans?
+N057 · Before we take the sheets down, let us quickly revise three things. One. What are the three housing loan limits for the three town sizes?
 
 > 1 C: "Memory 1: housing loans, three centres?" · H: 7 s
 

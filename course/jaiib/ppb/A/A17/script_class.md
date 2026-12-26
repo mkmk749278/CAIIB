@@ -32,7 +32,7 @@ N005 · In a draft one office of the bank writes to another office of the same b
 
 > 1 C: "DD = drawn by one office of a bank on ANOTHER office of the SAME bank"
 
-N006 · Is it a cheque, then? No. A cheque is written by a customer, on his own account. A draft is written by the bank itself, one branch on another. But it is a negotiable instrument all the same, and the law protects a bank that pays it, just as with a cheque. You met the two Sections for that, the ones with an A behind them.
+N006 · Is it a cheque, then? No. A cheque is written by a customer, on his own account. A draft is written by the bank itself, one branch on another. But it is a negotiable instrument all the same, and the law protects a bank that pays it, just as with a cheque. You met the two Sections for that, Sections eighty-five A and one hundred thirty-one A.
 
 > 1 C: "DD: not a cheque · but a NEGOTIABLE INSTRUMENT · ss. 85A (paying), 131A (collecting)"
 
@@ -86,7 +86,7 @@ N018 · So look at the place. For another city a draft, for the same city a pay 
 
 > 1 C: "DD: other centre · pay order: local"
 
-N019 · A man without an account puts seventy-five thousand rupees in notes on the glass, and he wants a draft from it. Another one wants a draft of thirty thousand rupees from his account, without any lines on it. What do you say to each?
+N019 · A man without an account puts seventy-five thousand rupees in cash on the counter and asks for a draft for that amount. Another one wants a draft of thirty thousand rupees from his account, without any lines on it. What do you say to each?
 
 > 1 C: "1. Walk-in, Rs 75,000 cash · 2. Rs 30,000, uncrossed → your answer?" · H: 9 s
 
@@ -100,7 +100,7 @@ N021 · Three days later Channabasappa comes running. He digs wells. He bought a
 
 > 1 C: "Channabasappa · 'stop my draft'"
 
-N022 · With a cheque the customer orders, and so he can also call it back. But here the bank itself has given its word to the seller. It cannot say, I did not mean it.
+N022 · With a cheque, the customer gives the order, so he can also stop it. But here the bank itself has given its word to the seller. It cannot say, I did not mean it.
 
 > 1 C: "Purchaser cannot ordinarily STOP PAYMENT of a DD: the bank is bound to the payee"
 
@@ -124,7 +124,7 @@ N027 · How long may all that take? A fortnight. Fourteen days from the day on w
 
 > 1 C: "Duplicate DD within a FORTNIGHT = 14 days of the request"
 
-N028 · If the paper has forgotten fourteen, take the nearest, fifteen. But the right one is a fortnight.
+N028 · If fourteen days is not in the exam options, pick the nearest one, fifteen. But the right one is a fortnight.
 
 > 1 C: "If 14 is missing among the options: 15 is the nearest"
 
@@ -146,7 +146,7 @@ N032 · By the fifteenth of June. And for the ten days the fixed deposit rate.
 
 ## The grandfathers
 
-N033 · Before there were computers, banks had two older ways to send money to another town. Thimmaiah still keeps the two old forms in the record room. This one went by post. A letter from our branch to another branch of ours: please give Mr Rao two hundred rupees into his account.
+N033 · Before there were computers, banks had two older ways to send money to another town. Thimmaiah still keeps the two old forms in the record room. The first one went by post, the mail transfer. A letter from our branch to another branch of ours: please give Mr Rao two hundred rupees into his account.
 
 > 1 C: "MAIL TRANSFER (MT): letter from branch to branch of the SAME bank, to credit an account"
 
@@ -272,7 +272,7 @@ N062 · Yes.
 
 ## From memory
 
-N063 · Give the boy his blue paper, and give me four things. One. A duplicate draft comes too late. Which rate of interest?
+N063 · Give the boy his blue draft. Before we wrap up, four quick recap questions. One. A duplicate draft comes too late. Which rate of interest?
 
 > 1 C: "Memory 1: late duplicate: rate?" · H: 5 s
 

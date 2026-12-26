@@ -1,6 +1,6 @@
 # DR · "The New Officer" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Revision of Module D and farewell of the paper; every figure taken from the finished classes
+- Status: **c2.1 LOCKED (26 Dec 2026)** · revision class, its questions belong to its lessons · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: D1 to D5 (revision; the points that past papers asked most).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager), Halamma (cleaner), Ashwini (new officer).
@@ -22,13 +22,13 @@ N003 · Mine is this one. Somebody who handles the money and the secrets of othe
 
 > 1 C: "A good banker: honest when nobody watches"
 
-N004 · Today you show her around the branch. She asks, and you answer.
+N004 · Today you show her around the branch, and at each stop we repeat one part of the module. I ask, and you answer aloud.
 
 > 1 C: "Module D · answer ALOUD in the pause"
 
 ## Words that sound alike
 
-N005 · Ashwini has a small notebook. What matters to me inside, what do I call that? And the rules between all of us?
+N005 · The first stop is the notebook in Ashwini's hand, for the basic words. What matters to me inside, what do I call that? And the rules between all of us?
 
 > 1 C: "Dear to me inside · rules for all → ?" · H: 7 s
 
@@ -86,7 +86,7 @@ N018 · Trusteeship. It rests on selfless work and on non-possession.
 
 ## Two books
 
-N019 · On the shelf there are two books. One has principles, the other one rules with a punishment. Which one is which?
+N019 · The second stop is the shelf behind Gowri. There are two books on it. One has principles, the other one rules with a punishment. Which one is which?
 
 > 1 C: "Principles · enforceable rules → names?" · H: 7 s
 
@@ -102,7 +102,7 @@ N022 · Write it again, with the dangers and the fees.
 
 > 1 C: "REVISE: clear and balanced"
 
-N023 · And who asked for better governance in twenty seventeen, for SEBI?
+N023 · And who headed SEBI's twenty seventeen committee on corporate governance?
 
 > 1 C: "SEBI committee 2017?" · H: 5 s
 
@@ -112,7 +112,7 @@ N024 · Uday Kotak.
 
 ## Great falls
 
-N025 · Three firms and banks fell. Where did Enron hide its debts?
+N025 · The third stop is the cupboard with the old newspapers. We looked at three big corporate and banking failures. First, where did Enron hide its debts?
 
 > 1 C: "Enron: debts hidden where?" · H: 5 s
 
@@ -120,7 +120,7 @@ N026 · In special companies, outside its books. The Sarbanes-Oxley Act came aft
 
 > 1 C: "OFF BALANCE SHEET → SARBANES-OXLEY ACT 2002"
 
-N027 · Two thousand eight. Which loans began it?
+N027 · In the two thousand eight financial crisis, which loans triggered it?
 
 > 1 C: "Crisis of 2008: which loans?" · H: 5 s
 
@@ -136,7 +136,7 @@ N030 · At the top. The auditors failed as well.
 
 > 1 C: "TOP management · auditors not independent"
 
-N031 · A clerk in a private bank sees that two directors steal. To whom does he write, and must he give his name?
+N031 · A clerk in a private bank discovers that two directors are stealing money. To whom should he write, and must he give his name?
 
 > 1 C: "Private bank, whistleblower → to? name?" · H: 7 s
 
@@ -154,7 +154,7 @@ N034 · Clawback.
 
 ## When both hurt
 
-N035 · Halamma's son is late with his loan. To help him is right, and to write the truth is right. What do we call such a case?
+N035 · The next stop is Gowri's desk, where the hard cases lie. Halamma's son is late with his loan. To help him is right, and to write the truth is right. What do we call such a case?
 
 > 1 C: "Right against right → ?" · H: 4 s
 
@@ -178,7 +178,7 @@ N040 · The care-based one. Treat others as you want to be treated.
 
 > 1 C: "CARE-BASED: Golden Rule"
 
-N041 · In the compass with the four P, who are the people?
+N041 · In the four-Ps ethical compass, who are the people?
 
 > 1 C: "4P: People = ?" · H: 5 s
 
@@ -196,7 +196,7 @@ N044 · My own name in the newspaper. The sunlight test.
 
 ## Tips, brothers, and gifts
 
-N045 · Somebody knows from a file that a firm will be sold, and buys its shares. What is that called, and which authority punishes it?
+N045 · Beside it stands the locked file cabinet, for everything that must not leave the bank. Somebody knows from a file that a firm will be sold, and buys its shares. What is that called, and which authority punishes it?
 
 > 1 C: "Buys with inside news → ? regulator?" · H: 7 s
 
@@ -212,15 +212,15 @@ N048 · Twenty-five crore, or three times the profit, whichever is higher.
 
 > 1 C: "Rs 25 CRORE or 3 × PROFIT, higher"
 
-N049 · Whose is the list of customers, if you change the bank?
+N049 · Who owns the customer list if you leave for another bank?
 
 > 1 C: "Customer list belongs to?" · H: 4 s
 
-N050 · The bank's. It is proprietary data.
+N050 · The bank's. It is the bank's proprietary data, so you cannot take it with you.
 
 > 1 C: "PROPRIETARY DATA = employer's"
 
-N051 · Our manager Gowri gets an application from her own brother. Two words?
+N051 · Our manager Gowri gets a loan application from her own brother. Which two steps must she take?
 
 > 1 C: "Own brother applies → two steps?" · H: 7 s
 
@@ -236,7 +236,7 @@ N054 · Eighteen.
 
 > 1 C: "AS 18"
 
-N055 · From how many people upwards must an office have an Internal Committee?
+N055 · From what minimum number of employees must an office have an Internal Committee for workplace sexual harassment?
 
 > 1 C: "Internal Committee from?" · H: 4 s
 
@@ -246,7 +246,7 @@ N056 · Ten. A woman leads it.
 
 ## Every day
 
-N057 · Ashwini asks what to do if the manager orders something wrong. What do you tell her?
+N057 · Now to the counter, where she will work every day. Ashwini asks what to do if the manager orders something wrong. What do you tell her?
 
 > 1 C: "Wrong order from the chief → ?" · H: 5 s
 
@@ -254,7 +254,7 @@ N058 · Only legal and ethical orders must be followed.
 
 > 1 C: "Only LEGAL and ETHICAL instructions"
 
-N059 · Targets that nobody can reach, no fear, and a code that nobody knows. What are those three?
+N059 · Unrealistic targets, no fear of punishment, and a code of ethics that nobody knows. What are these three?
 
 > 1 C: "Unrealistic targets · no fear · unknown code → ?" · H: 6 s
 
@@ -270,7 +270,7 @@ N062 · No. We sort them by how serious they are.
 
 > 1 C: "SORT by severity"
 
-N063 · How do you see from the street that a bank is honest?
+N063 · Where does an ordinary visitor first notice a bank's ethical culture?
 
 > 1 C: "Visible sign of an ethical bank?" · H: 6 s
 
@@ -280,11 +280,11 @@ N064 · At the front desk. Polite, to everybody.
 
 ## The open screen
 
-N065 · Whose data are on our screens?
+N065 · The last stop is the server room. Whose data are on our screens?
 
 > 1 C: "Customer data belong to?" · H: 4 s
 
-N066 · The customers'. Without their consent nothing goes out.
+N066 · The customers'. The bank keeps the list, but the data belong to the customers. Without their consent nothing goes out.
 
 > 1 C: "CUSTOMER · no sharing without CONSENT"
 
@@ -334,7 +334,7 @@ N077 · And you? You came in on a Monday, as a visitor, and you sat down next to
 
 > 1 C: "The whole paper: Modules A, B, C, D"
 
-N078 · Before the paper, do one thing. Do not read everything again. Take the four classes of revision, answer aloud, and go back only where you were silent.
+N078 · Before the paper, do one thing. Do not read everything again. Take the four revision classes, answer aloud, and revise only the parts where you went silent.
 
 > 1 C: "Before the exam: AR, BR, CR, DR aloud → repair only the weak parts"
 

@@ -42,27 +42,27 @@ His father has three acres. Half of it carries paddy, the other half sugarcane. 
 
 Not by asking Nagappa. He would say, as much as possible. There is a list, and we will calculate with it, for a card that every farmer can have. The Kisan Credit Card, K-C-C.
 
-In old days a farmer came for seed, then for manure, then for the harvest, and each time he brought the same papers. The card ends that.
+In the old days, a farmer came for seed, then for manure, then for the harvest, and each time he brought the same papers. The card ends that.
 
 It is a cash credit. He draws when he needs money, and he pays in when he has some.
 
 What may he use it for? To grow the crop. For the time after the harvest. For the household. To repair his pump. And for his cows.
 
-And there is a second pocket in it, for the pump and the well. That is a term loan, and it has an account of its own.
+And there is a second pocket in it, for buying a new pump or digging a well. That is a term loan, and it has an account of its own.
 
-The cheap interest that you know, with the Government's help, is only for the first pocket.
+The subsidised interest rate, with the Government's help, is only for the first pocket.
 
 Who can have such a card? The same people as in the field: owners, tenants, oral lessees, sharecroppers, and their groups.
 
-And who is not eligible for this card? (pause 4 seconds)
+Between a sharecropper and a trader, who is not eligible for this card? (pause 5 seconds)
 
-Not the trader.
+The trader. The card is only for those who farm.
 
 First we need the price of one acre, the scale of finance. Not Nagappa's price. In every district there is a committee that sets it, for each crop. It is called the District Level Technical Committee.
 
 This year it says: paddy eleven thousand for an acre, sugarcane twenty-two thousand.
 
-One and a half acres of each. What do the two cost together? (pause 13 seconds)
+One and a half acres of each. Take out your own calculator too. What do the two cost together? (pause 18 seconds)
 
 Forty-nine thousand five hundred.
 
@@ -70,7 +70,7 @@ But he must also eat, and bring the harvest home. For that we add ten per cent.
 
 And his pump breaks, and his fence falls. For the repair of such farm assets we add twenty per cent.
 
-Ten and twenty per cent of forty-nine thousand five hundred. How much is each, and what is the sum of all three? (pause 15 seconds)
+Ten and twenty per cent of forty-nine thousand five hundred. How much is each, and what is the sum of all three? (pause 22 seconds)
 
 Four thousand nine hundred and fifty, and nine thousand nine hundred. All together sixty-four thousand three hundred and fifty.
 
@@ -84,9 +84,9 @@ Everything gets costlier. So from the second year we add ten per cent each year,
 
 At the counter, Keerthana presses the keys for the next two years. Year two comes to seventy thousand seven hundred and eighty-five, and year three comes to seventy-seven thousand eight hundred and sixty-three.
 
-Now you. Take year three and add ten per cent. What is year four? (pause 13 seconds)
+Now you try, with your own calculator. Take year three, seventy-seven thousand eight hundred and sixty-three, and add ten per cent. What is year four? (pause 20 seconds)
 
-Eighty-five thousand six hundred and fifty.
+Rounded off, eighty-five thousand six hundred and fifty.
 
 And in the fifth year it is ninety-four thousand two hundred and fifteen.
 
@@ -102,13 +102,13 @@ Suppose the fifth year of another farmer is one lakh, and he needs a term loan o
 
 One lakh fifty thousand.
 
-Now three rules about the card itself. How long is it valid, how much security, and who gets a smaller one? It is valid for five years, by the rules of today. And the term loan in it too.
+Now three rules about the card itself. How long is it valid, how much security, and who gets a smaller one? Under today's rules, it is valid for five years, and the term loan inside it is too.
 
 But RBI has already printed new rules. For every card given or renewed from the first of January twenty twenty-seven, it is six years.
 
 Look at the date in the question. A loan of twenty twenty-six, five. A loan of twenty twenty-seven, six.
 
-The second rule, the security. Up to two lakh rupees there is no security, as for every farm loan. And up to three lakh, if a sugar mill or a dairy promises to pay us directly from his money.
+The second rule, the security. Up to two lakh rupees there is no security, as for every farm loan. And up to three lakh under a tie-up arrangement, where a sugar mill or a dairy promises to pay us directly from his sale money.
 
 And the third. For a very small farmer, with a small piece of land, there is a flexible card. From ten to fifty thousand rupees, without asking what his land is worth.
 
@@ -120,11 +120,11 @@ Twenty-six thousand.
 
 Now take the calculator to another town. In Wani, among cotton and coal, Minal of Khuni Commercial Bank has three farmers on her bench.
 
-Pandurang has one and a half hectares of paddy, at forty-three thousand each. And one hectare of bajra, at twenty-eight thousand. What does the crop cost? (pause 13 seconds)
+Pandurang has one and a half hectares of paddy, at forty-three thousand each. And one hectare of bajra, at twenty-eight thousand. What does the crop cost? (pause 18 seconds)
 
 Ninety-two thousand five hundred.
 
-The insurance is one thousand. What is his first-year limit? (pause 17 seconds)
+Now his first-year limit. Ninety-two thousand five hundred, plus ten per cent, plus twenty per cent, and one thousand for the insurance. What comes out? (pause 25 seconds)
 
 One lakh twenty-one thousand two hundred and fifty.
 
@@ -132,7 +132,7 @@ Shabbir's limit was sixty-five thousand in the first year. What is it in the sec
 
 Seventy-one thousand five hundred.
 
-And four tenants without any land paper come together as a group. Can Minal give them a card? (pause 5 seconds)
+And four tenant farmers without land ownership papers come together as a group. Can Minal give them a card? (pause 5 seconds)
 
 She can.
 
@@ -150,13 +150,13 @@ Ten.
 
 Four. The maximum permissible limit is the limit of which year, plus the term loan? (pause 5 seconds)
 
-Of the fifth.
+The fifth year.
 
 Five. What kind of credit is the short-term part: a cash credit, or a term loan? (pause 5 seconds)
 
 A cash credit.
 
-Put the calculator face down, and three things. One. The formula of the first year, in words? (pause 10 seconds)
+Put the calculator face down. Before we wrap up, three quick recap questions. One. The formula of the first year, in words? (pause 10 seconds)
 
 Area times the price per acre, plus ten per cent, plus twenty per cent, plus the insurance. Second. How many times do we add ten per cent to reach the fifth year? (pause 5 seconds)
 
@@ -164,7 +164,7 @@ Four times. And the last one. How long is a card valid today, and from January t
 
 Five years, and six years.
 
-Hanumesh has written it with chalk on the back of the sugarcane. My field, times their price. A tenth for our stomachs, a fifth for the pump. Every year a tenth more. And on top of the last one comes the new pump. That is all that this card can hold.
+Hanumesh has written it with chalk along the side of the sugarcane. My field, times their price. A tenth for our stomachs, a fifth for the pump. Every year a tenth more. And on top of the last one comes the new pump. That is all that this card can hold.
 
 He draws the first money for seed. And that night there is hail in the next village. If it had been our field, who would have paid Nagappa for his crop?
 

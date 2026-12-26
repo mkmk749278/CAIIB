@@ -1,6 +1,6 @@
 # B01 · "May I Have Eight Lakh?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B01 (principles of lending, risks, who may borrow)
+- Status: **c3.1 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 9 / 8 / 9 and 8 / 8 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B1.1, B1.2, B1.3 (principles of lending, risks, borrowers).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Pavan (17). Case: Krishnaveni Commercial Bank, Wai: Amruta, Tukaram, Gauri Traders, Zakir.
@@ -18,7 +18,7 @@ N002 · He is Rudresh, he has a bakery behind the bus stand, and he smells of ca
 
 > 1 C: "Rudresh, bakery · wants Rs 8 lakh for an oven"
 
-N003 · Keerthana looks at his honest face and would like to say yes at once. Our manager Gowri puts a hand on her arm. Whose money is it, that you want to give him?
+N003 · Keerthana looks at his honest face and would like to say yes at once. Our manager Gowri puts a hand on her arm. Whose money are you about to give him?
 
 > 1 C: "Whose money is it?"
 
@@ -60,7 +60,7 @@ N012 · Why does this one stand at the end? Rudresh has a house, says Keerthana,
 
 > 1 C: "House worth Rs 40 lakh, weak business → lend?" · H: 7 s
 
-N013 · It matters very much. A bank wants its instalment, not his house. RBI says it clearly: a security never replaces the question if he can pay.
+N013 · It matters very much. A bank wants its instalment, not his house. RBI says it clearly: security never replaces the question of whether he can repay.
 
 > 1 C: "Security / margin is NEVER a substitute for creditworthiness (RBI)"
 
@@ -106,11 +106,11 @@ N023 · Character and capacity. He wants to, and he can.
 
 > 1 C: "Character + Capacity"
 
-N024 · One year later Rudresh wants a higher limit. The clerk says, he has brought more gold, so give it to him. Is this a reason?
+N024 · One year later Rudresh wants a higher limit. The clerk says, he has brought more gold, so give it to him. Is that a good enough reason to raise his limit?
 
 > 1 C: "More gold → higher limit?" · H: 6 s
 
-N025 · No. We look again if he can pay. The limit grows with his strength, not with his gold.
+N025 · No. We check again whether he can repay. The limit grows with his strength, not with his gold.
 
 > 1 C: "Higher limit only on a proper CREDIT ASSESSMENT"
 
@@ -120,7 +120,7 @@ N026 · Lending is a business with four kinds of worry. The first you know alrea
 
 > 1 C: "CREDIT (default) RISK: the borrower does not pay"
 
-N027 · The second is ours alone. We have lent for ten years the money that people can withdraw tomorrow. That is liquidity risk.
+N027 · The second is ours alone. We have lent out money for ten years that depositors can withdraw tomorrow. That is liquidity risk.
 
 > 1 C: "LIQUIDITY RISK: long loans, short deposits"
 
@@ -136,7 +136,7 @@ N030 · For this fourth one RBI has set a limit. It is measured by the core capi
 
 > 1 C: "LARGE EXPOSURES: one counterparty max 20 % of TIER 1 capital"
 
-N031 · Is that also so when we lend to another bank? Yes. A bank can fall too. So a loan to a bank is counted like any other big borrower.
+N031 · Does the same limit apply when we lend to another bank? Yes. A bank can fall too. So a loan to a bank is counted like any other big borrower.
 
 > 1 C: "Loans to other BANKS: also within the 20 % limit"
 
@@ -150,7 +150,7 @@ N033 · No. A fifth is one thousand crore.
 
 ## Who may sign for a loan?
 
-N034 · Now to the person himself. A borrower must be able to make a contract. He must be grown up and clear in his head, and no law may stand against him.
+N034 · Now to the person himself. A borrower must be able to make a contract. He must be an adult of sound mind, and no law should bar him from borrowing.
 
 > 1 C: "Borrower: MAJOR (18+) · sound mind · not disqualified by law"
 
@@ -178,23 +178,23 @@ N040 · Unless a grown-up member has signed with him. Then he is in it with all 
 
 > 1 C: "Adult coparceners who join or ratify: personally liable"
 
-N041 · In a partnership firm it is simple and hard. Each one for all, and all for each one. I can ask any single partner for the whole sum.
+N041 · In a partnership firm, the rule is simple and strict: each one for all, and all for one. The bank can ask any single partner for the whole sum.
 
 > 1 C: "PARTNERSHIP: every partner JOINTLY AND SEVERALLY liable"
 
-N042 · In a Limited Liability Partnership, an L-L-P, no partner pays from his own pocket. Only the L-L-P pays.
+N042 · In a Limited Liability Partnership, an L-L-P, no partner pays from his own pocket. Only the L-L-P pays. If the bank wants the people behind it to answer too, they must promise it separately, each with a personal guarantee.
 
-> 1 C: "LLP: partners NOT personally liable"
+> 1 C: "LLP: partners NOT personally liable → bank takes their PERSONAL GUARANTEE"
 
-N043 · Now a puzzle that was really asked. A partnership firm wants a loan, and one of its partners is an L-L-P. For the firm's debt this L-L-P is liable like every partner. But the people behind the L-L-P? What should we ask from them?
+N043 · Now a puzzle that was really asked. A partnership firm wants a loan, and one of its partners is an L-L-P. For the firm's debt this L-L-P is liable like every partner. But the people behind the L-L-P have signed nothing. Can we go to their houses?
 
 > 1 C: "LLP is a partner in a firm → do we need more?" · H: 9 s
 
-N044 · Their personal guarantee. Without it their own houses are safe from us.
+N044 · No. So before we lend, we ask for their personal guarantees.
 
 > 1 C: "LLP itself: liable as partner · its people: separate PERSONAL GUARANTEE"
 
-N045 · And in a partnership firm, a young man who got a share in his father's firm while he was a minor? When he turns eighteen, he has six months to say, I stay or I go. If he says nothing, he is in.
+N045 · And what about a young man who was admitted to the benefits of his father's partnership firm while he was a minor? When he turns eighteen, he has six months to say, I stay or I go. If he says nothing, he is in.
 
 > 1 C: "Minor admitted to benefits: 6 MONTHS after majority (or knowing) → public notice · silence = partner"
 
@@ -202,11 +202,11 @@ N046 · A company comes in three kinds. In most, the owners lose at most what th
 
 > 1 C: "COMPANY: limited by SHARES · limited by GUARANTEE · UNLIMITED"
 
-N047 · With each kind we first read its founding paper, the memorandum. If it borrows for something that is not written there, the loan is worth nothing against the company.
+N047 · With each kind we first read its founding document, the Memorandum of Association. If it borrows for something not written there, the loan is void against the company.
 
 > 1 C: "COMPANY: borrowing outside the MEMORANDUM = ULTRA VIRES, void"
 
-N048 · And it does not help the bank to say, we did not know. The law treats everybody as if he had read it.
+N048 · And it does not help the bank to say we did not know. The law treats everyone as if they had already read it.
 
 > 1 C: "Doctrine of CONSTRUCTIVE NOTICE"
 
@@ -300,7 +300,7 @@ N069 · Rudresh is still waiting, so be quick. Four things. One. What are the tw
 
 > 1 C: "Memory 1: two halves of safety?" · H: 6 s
 
-N070 · He can, and he wants to. Second. Say the five words with C.
+N070 · He can, and he wants to. Second. Name the five Cs of lending.
 
 > 1 C: "Capacity + willingness · Memory 2: 5 Cs?" · H: 11 s
 
@@ -312,7 +312,7 @@ N072 · The Karta. And the last. What comes first, the security, or whether he c
 
 > 1 C: "Karta · Memory 4: security or capacity first?" · H: 5 s
 
-N073 · If he can pay. Always.
+N073 · Whether he can repay. Always.
 
 > 1 C: "Capacity first · security last"
 

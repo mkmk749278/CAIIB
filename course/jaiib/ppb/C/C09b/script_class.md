@@ -40,7 +40,7 @@ N007 · There are three parties in this. We hold the data and give it, so we are
 
 > 1 C: "FIP = FINANCIAL INFORMATION PROVIDER: gives the data (our bank)"
 
-N008 · The other bank, which wants to use them, is the financial information user.
+N008 · The other bank, which wants to use it, is the financial information user, or F-I-U.
 
 > 1 C: "FIU = FINANCIAL INFORMATION USER: uses the data (the other bank)"
 
@@ -56,7 +56,7 @@ N011 · He needs two crore of his own funds. RBI sorts the N-B-F-Cs into four la
 
 > 1 C: "Net owned fund: Rs 2 CRORE · always in the BASE LAYER"
 
-N012 · One paper said, he may keep the data for ninety days. How long may he really keep them?
+N012 · One paper said he may keep the data for ninety days. How long may he really keep it?
 
 > 1 C: ""AA may store data for 90 days" → really?" · H: 5 s
 
@@ -124,7 +124,7 @@ N027 · For loans there is a similar plan, OCEN, the Open Credit Enablement Netw
 
 > 1 C: "OCEN = OPEN CREDIT ENABLEMENT NETWORK: common language for lenders and apps"
 
-N028 · Two countries. In one the law orders every bank to open the window. In ours there are rules and there is help, both. What is our way called?
+N028 · Two countries. In one the law orders every bank to open the window. In ours, rules and the market work together. What is our approach called?
 
 > 1 C: "Rules + help → India's way?" · H: 5 s
 
@@ -254,7 +254,7 @@ N058 · Mannan calls the software that checks new customers' papers suptech. Wha
 
 > 1 C: "Q3. Bank's KYC tool → ?" · H: 5 s
 
-N059 · A regtech.
+N059 · Regtech.
 
 > 1 C: "RegTech"
 
@@ -310,11 +310,11 @@ N071 · The hybrid one.
 
 ## From memory
 
-N072 · There is a trail of flour to the door, and three things. One. Who are the three parties around Puttamma's data?
+N072 · There is a trail of flour to the door. Before we finish, three quick recap questions. One. Who are the three parties around Puttamma's data?
 
 > 1 C: "Memory 1: three roles?" · H: 8 s
 
-N073 · Provider, aggregator, user. Second. What is written in her yes? Two of the things?
+N073 · Provider, aggregator, user. Second. What details are written in her consent? Name any two.
 
 > 1 C: "Memory 2: consent, two things?" · H: 7 s
 

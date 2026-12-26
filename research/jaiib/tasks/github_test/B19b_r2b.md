@@ -46,21 +46,21 @@ We begin with all the loans in India. Every bank reports this to RBI, in its For
 
 Some bills we have passed on, rediscounted, with RBI or another institution. They are not ours any more, so we take them off. What remains is the net bank credit, N-B-C.
 
-Now we adjust it. Three things come in. First, non-S-L-R bonds that we have bought and plan to hold to maturity, until the end.
+Now we adjust it. Three things come in. First, non-S-L-R bonds, bonds outside the S-L-R quota, that we have bought and plan to hold to maturity.
 
 Why? Because a bond is a loan too, only in another form.
 
 Second, the money that we once had to deposit, because we missed the target. It still counts.
 
-Third, certificates. A bank that has too much of these loans can sell its surplus to a bank that has too little. The net balance of such buying and selling comes in.
+Third, Priority Sector Lending Certificates, or P-S-L-Cs. A bank with a surplus of these loans can sell certificates to a bank that has too little. The net balance of such buying and selling comes in.
 
-And three things go out. First, loans that we made with long bonds for roads and for cheap houses.
+And three things go out. First, loans funded through long-term bonds for infrastructure and affordable housing.
 
 Second, loans that came from certain deposits of Indians abroad, for which we need no C-R-R and no S-L-R.
 
 And third, recapitalisation bonds, the special papers the Government used to put fresh capital into its own banks.
 
-Look at three. Bonds that we keep to the end. Recapitalisation bonds. Money that we once had to deposit because of a shortfall. Which one goes out? (pause 8 seconds)
+Consider these three items: non-S-L-R bonds held to maturity, recapitalisation bonds, and past shortfall deposits. Which one is subtracted? (pause 8 seconds)
 
 The recapitalisation bonds.
 
@@ -68,19 +68,19 @@ Mister Inamdar writes. All loans in India, one thousand crore. Bills passed on, 
 
 Nine hundred and fifty.
 
-Now add thirty that we had to deposit, and eighty in bonds that we keep.
+Now add thirty that we had to deposit, and eighty in bonds held to maturity. That makes one thousand and sixty.
 
 And take off forty for the long bonds, and twenty for the deposits from abroad.
 
-What comes out? (pause 12 seconds)
+So one thousand and sixty, minus forty, minus twenty. What comes out? (pause 10 seconds)
 
 One thousand crore again. And forty per cent of it is four hundred.
 
-This sum has been asked seventeen times, always with different numbers. So here is one for you to try on your own.
+This sum has been asked seventeen times, always with different numbers. So here is one for you to try on your own. Take a pen and a calculator, and write with me.
 
-Loans one lakh eighty thousand crore, and no bills passed on. Three thousand crore come in for old shortfalls, and two thousand seven hundred for bonds. Fourteen thousand crore go out, for exempt deposits. What is the A-N-B-C? (pause 16 seconds)
+The loans are one lakh eighty thousand crore, and no bills are passed on. Three thousand crore come in for old shortfalls, and two thousand crore for bonds held to maturity. And fifteen thousand crore go out, for exempt deposits. One lakh eighty thousand, plus three thousand, plus two thousand, minus fifteen thousand. What is the A-N-B-C? (pause 20 seconds)
 
-One lakh seventy-one thousand seven hundred crore.
+One lakh seventy thousand crore.
 
 Write down first what comes in, then what goes out. Most mistakes happen because somebody takes off a bond that belongs in.
 
@@ -92,21 +92,21 @@ Six rupees of every hundred are missing. This money must go to a fund. The best 
 
 It lies with NABARD, the bank for the villages. With this money roads and small bridges are built.
 
-Some of it can go to others too. To the bank for housing, to the bank for small industry, or to MUDRA.
+Some of it can go to other institutions too, the National Housing Bank, SIDBI for small industry, or MUDRA.
 
-And what does the lazy bank get for it? Less than the Bank Rate. The larger the hole, the less it gets.
+And what interest does the lazy bank earn on it? Less than RBI's Bank Rate. The bigger the shortfall, the less it gets.
 
-If less than five points are missing, two per cent less than the Bank Rate.
+If the shortfall is less than five percentage points, the bank gets two per cent below the Bank Rate.
 
 From five up to ten, three per cent less. And for ten or more, four per cent less.
 
-And if the forty is reached, but the farmers got too little? Then also two per cent less, for that part.
+And what if the forty per cent target is reached, but agriculture falls short? Then the bank also earns two per cent below the Bank Rate on that shortfall.
 
 The Bank Rate is six and a quarter per cent. Our lazy bank is six points short. How much interest does it get? (pause 9 seconds)
 
 Three and a quarter per cent.
 
-There is one more price. When the bank wants a new permission from RBI, for branches for instance, RBI remembers it.
+There is one more consequence. When the bank asks RBI for approval, such as opening new branches, RBI remembers this.
 
 In past exams one option says, the bank pays a penalty of ten per cent. Is that right? (pause 4 seconds)
 
@@ -126,7 +126,7 @@ Tehsin's bank reached forty-one per cent. But only sixteen went to agriculture. 
 
 No. Two points of the sub-target are missing, and that costs too.
 
-And a bank reached only twenty-nine. How much under the Bank Rate will its money earn? (pause 7 seconds)
+And a bank reached only twenty-nine per cent. How many percentage points below the Bank Rate will its deposit earn? (pause 7 seconds)
 
 Four per cent. Eleven points are missing.
 
@@ -150,7 +150,7 @@ Five. A bank is three points short. How much less than the Bank Rate does it get
 
 Two per cent.
 
-He hangs the sponge back, and three things. One. What comes in, besides the net bank credit? (pause 9 seconds)
+He hangs the sponge back. Before we finish, three quick recap questions. One. What comes in, besides the net bank credit? (pause 9 seconds)
 
 Bonds held to maturity, shortfall deposits, and certificates. Second. What goes out? Name two. (pause 8 seconds)
 
@@ -158,7 +158,7 @@ Long bonds for roads and houses, exempt deposits from abroad, or recapitalisatio
 
 Two, three and four per cent.
 
-Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me forget. Of that forty. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
+Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me leave out. Forty per cent of that is my target. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
 
 But which loans count at all? A house in Hosapete for forty lakh, does it count? And one for sixty? Is there a number for each group?
 

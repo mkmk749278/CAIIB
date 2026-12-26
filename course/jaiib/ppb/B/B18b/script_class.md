@@ -1,6 +1,6 @@
 # B18b · "A House in Velu's Street" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B18 (home, education, personal and consumer loans)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 8.5 / 9 / 8.5 and 8 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B14.2, B14.3, B14.4 (home loans, personal loans, consumer loans).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Velu and his mother Chellamma, Anasuya (nurse). Case: Morna Commercial Bank, Balapur: Harshada, Mr Deshmukh, Nilofer, the Patils.
@@ -64,7 +64,7 @@ N013 · What is included in the price? The house and the land. The stamp duty an
 
 > 1 C: "STAMP DUTY, registration, documents: NOT part of the value"
 
-N014 · Only for a very cheap house, up to ten lakh, they may be counted in.
+N014 · Only for a low-cost house up to ten lakh rupees can they be included in the cost.
 
 > 1 C: "Exception: house costs up to Rs 10 LAKH"
 
@@ -86,11 +86,11 @@ N018 · And her cousin must sign that he builds only what the plan allows. When 
 
 > 1 C: "Undertaking: no violation of the SANCTIONED PLAN · COMPLETION CERTIFICATE within 3 MONTHS"
 
-N019 · And for how long can Velu pay? Thirty years at the most, with most banks.
+N019 · And how long can Velu get to repay the loan? Thirty years at the most, with most banks.
 
 > 1 C: "Maximum tenure usually 30 YEARS"
 
-N020 · And if he wins a lottery and wants to close the loan tomorrow? If his rate is a floating one, that is, it goes up and down with the market, he may do that, and it costs him nothing.
+N020 · And if he wins a lottery and wants to close the loan tomorrow? If his loan is at a floating rate, which moves up and down with the market, he can prepay it with no penalty.
 
 > 1 C: "FLOATING rate, individual, not for business: NO prepayment / foreclosure charge"
 
@@ -112,7 +112,7 @@ N024 · A home loan weighs the least of all. Thirty-five per cent, if it is up t
 
 > 1 C: "HOME LOAN: 35 % (loan up to Rs 75 lakh, LTV up to 80 %)"
 
-N025 · Fifty per cent, if the loan is above seventy-five lakh, or if a small one has an L-T-V between eighty and ninety.
+N025 · Fifty per cent, if the loan is above seventy-five lakh, or if a loan up to thirty lakh has an L-T-V between eighty and ninety.
 
 > 1 C: "50 %: above Rs 75 lakh · or up to Rs 30 lakh with LTV over 80 up to 90 %"
 
@@ -256,7 +256,7 @@ N058 · Nothing.
 
 > 1 C: "Nil"
 
-N059 · Five. From what does a man pay back a personal loan?
+N059 · Five. What does a borrower repay a personal loan from?
 
 > 1 C: "5. Repayment of a personal loan comes from?" · H: 5 s
 
@@ -266,7 +266,7 @@ N060 · From his salary.
 
 ## From memory
 
-N061 · The tap still drips, so three things over the noise. One. The three steps of the L-T-V?
+N061 · The tap still drips, so let us check three things from memory. One. The three steps of the L-T-V?
 
 > 1 C: "Memory 1: LTV steps?" · H: 9 s
 

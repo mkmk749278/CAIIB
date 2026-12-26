@@ -14,7 +14,7 @@ N001 · Somebody has painted a large circle on the wall of the lunch room of Kad
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Anasuya's daughter gets an education loan, and that counts as priority sector. The wedding of her brother does not. You were asked who decides that, and how much a bank must lend to such people.
+N002 · Anasuya's daughter gets an education loan, and that counts as priority sector. A loan for her brother's wedding does not. You were asked who decides that, and how much a bank must lend to such people.
 
 > 1 C: "Homework: who belongs to the priority sector? how much must a bank lend?"
 
@@ -66,7 +66,7 @@ N013 · Now the large numbers. A commercial bank, forty per cent. A foreign bank
 
 > 1 C: "Domestic COMMERCIAL BANKS, FOREIGN BANKS with 20 or more branches: 40 %"
 
-N014 · Small Finance Banks were made for small people. So they must give more, sixty per cent. In books from before twenty twenty-six it is seventy-five.
+N014 · Small Finance Banks were made for small borrowers. So they must give more, sixty per cent. In books from before twenty twenty-six it is seventy-five.
 
 > 1 C: "SMALL FINANCE BANKS: 60 % (old: 75 %, changed January 2026)"
 
@@ -78,7 +78,7 @@ N016 · And the Regional Rural Banks, which work right in the villages, seventy-
 
 > 1 C: "REGIONAL RURAL BANKS: 75 %, the highest"
 
-N017 · With one small limit. Loans to medium enterprises, to schools and to solar plants count for them only up to fifteen per cent.
+N017 · With one small limit. For Regional Rural Banks, loans to medium enterprises, social infrastructure, and renewable energy together count only up to fifteen per cent.
 
 > 1 C: "RRB: medium enterprises + social infrastructure + renewable energy count only up to 15 %"
 
@@ -112,7 +112,7 @@ N024 · Of these, ten must go to the really small ones, the small and marginal f
 
 > 1 C: "SMALL AND MARGINAL FARMERS: 10 %"
 
-N025 · And fourteen to farmers who are people, and not companies.
+N025 · And fourteen per cent to non-corporate farmers, farmers who are individuals, not companies.
 
 > 1 C: "NON-CORPORATE FARMERS: 14 %"
 
@@ -128,7 +128,7 @@ N028 · And last the weaker sections, twelve. Those are, for example, small farm
 
 > 1 C: "WEAKER SECTIONS: 12 % (small and marginal farmers, artisans, SC / ST, self help groups …)"
 
-N029 · Only for a Regional Rural Bank it is fifteen there.
+N029 · For a Regional Rural Bank alone, the weaker sections sub-target is fifteen per cent.
 
 > 1 C: "RRB: weaker sections 15 %"
 
@@ -140,7 +140,7 @@ N031 · Eighteen, ten, seven and a half, twelve.
 
 > 1 C: "18 · 10 · 7.5 · 12"
 
-N032 · And the small foreign bank with nineteen branches? It has none of these smaller circles.
+N032 · And a foreign bank with fewer than twenty branches, say nineteen? It has none of these smaller circles.
 
 > 1 C: "Foreign bank, fewer than 20 branches: NO agriculture or weaker section sub-target"
 
@@ -180,31 +180,31 @@ N040 · Now help somebody who is new to this. Vikas at Mun Commercial Bank on Ba
 
 > 1 C: "Case: Mun Commercial Bank, Balapur Road · Vikas"
 
-N041 · The first is an Urban Cooperative Bank with an A-N-B-C of five thousand two hundred. How many crore is its whole target?
+N041 · The first is an Urban Cooperative Bank with an A-N-B-C of four thousand crore. Use a calculator for this one. How many crore is its whole target?
 
-> 1 C: "Q1. UCB, ANBC 5,200 → total target?" · H: 10 s
+> 1 C: "Q1. UCB, ANBC 4,000 crore → total target?" · H: 14 s
 
-N042 · Three thousand one hundred and twenty.
+N042 · Sixty per cent, that is two thousand four hundred crore.
 
-> 1 C: "60 % = 3,120"
+> 1 C: "60 % = Rs 2,400 crore"
 
-N043 · And of that five thousand two hundred A-N-B-C, how much must go to the weaker sections?
+N043 · And of the same four thousand crore, how much must go to the weaker sections?
 
-> 1 C: "Q2. Same bank → weaker sections?" · H: 9 s
+> 1 C: "Q2. Same bank, ANBC 4,000 → weaker sections?" · H: 14 s
 
-N044 · Six hundred and twenty-four.
+N044 · Twelve per cent, four hundred and eighty crore.
 
-> 1 C: "12 % = 624"
+> 1 C: "12 % = Rs 480 crore"
 
-N045 · And to micro enterprises?
+N045 · And of the four thousand crore, how much to micro enterprises?
 
-> 1 C: "Q3. Same bank → micro enterprises?" · H: 9 s
+> 1 C: "Q3. Same bank, ANBC 4,000 → micro enterprises?" · H: 15 s
 
-N046 · Three hundred and ninety.
+N046 · Seven and a half per cent, three hundred crore.
 
-> 1 C: "7.5 % = 390"
+> 1 C: "7.5 % = Rs 300 crore"
 
-N047 · The second one is a foreign bank with eleven branches. It has given thirty-two per cent as export credit, and nothing else. Has it done its duty?
+N047 · The second one is a foreign bank with eleven branches. It has given thirty-two per cent as export credit, and nothing else. Has it met its priority sector target?
 
 > 1 C: "Q4. Foreign bank, 11 branches: export 32 %, other 0 → done?" · H: 7 s
 
@@ -256,7 +256,7 @@ N058 · One hundred and forty-four crore.
 
 ## From memory
 
-N059 · Wipe the chalk off your hands, and three things. One. Which eight groups are in the circle?
+N059 · Wipe the chalk off your hands. Before we finish, three quick recap questions. One. Which eight groups are in the circle?
 
 > 1 C: "Memory 1: eight categories?" · H: 15 s
 
@@ -264,7 +264,7 @@ N060 · Agriculture and small enterprises. Export and education. Housing and soc
 
 > 1 C: "Memory 2: 18 · ? · ?" · H: 6 s
 
-N061 · Eighteen, fourteen, ten. And the last. For whom do the weaker sections have fifteen?
+N061 · Eighteen, fourteen, ten. And the last. For which banks is the weaker sections sub-target fifteen per cent?
 
 > 1 C: "18 · 14 · 10 · Memory 3: 15 % for?" · H: 5 s
 
@@ -272,7 +272,7 @@ N062 · For the Regional Rural Banks.
 
 > 1 C: "RRB"
 
-N063 · Anasuya has eaten with us, and she tells it to her daughter on the phone. They must give forty of every hundred to people like us. Eighteen of that to farmers, and ten to those with a little land. So nobody does you a favour. You are in the circle.
+N063 · Anasuya has eaten with us, and she tells it to her daughter on the phone. They must give forty of every hundred to people like us. Eighteen of that hundred goes to farmers, and ten to those with a little land. So nobody does you a favour. You are in the circle.
 
 > 1 M: centre "B19: priority sector" · "8 categories · since 1 April 2025" · "Targets: commercial, foreign 20+ 40 % · SFB, UCB 60 % · RRB 75 %" · "Foreign under 20: 40 = export up to 32 + 8 other" · "Sub-targets: agriculture 18 ⊃ non-corporate 14 ⊃ small 10 · micro 7.5 · weaker 12 (RRB 15)" · "Base: ANBC or CEOBSE, higher" · "CRR 3 %, SLR 18 %"
 

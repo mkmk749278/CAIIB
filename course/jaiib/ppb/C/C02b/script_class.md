@@ -1,6 +1,6 @@
 # C02b · "Eight Children and a Ball of String" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C02 (topologies, internet protocols)
+- Status: **c2.1 LOCKED (26 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 8.5 / 8.5 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1.2, C4.3 (network topologies, OSI and TCP / IP protocols).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; children of a school. Case: Lendi Commercial Bank, Ashti: Namrata, Suhas, Irshad.
@@ -40,7 +40,7 @@ N007 · Why? A boy lets go of his string. What happens? He is out, and all the o
 
 > 1 C: "One cable fails → only that computer is out"
 
-N008 · And you see at once who it was. And if a new child comes, it needs only one more string.
+N008 · You can spot the broken link right away, and if a new child joins, it needs only one more string.
 
 > 1 C: "Easy to find the fault · easy to add a computer"
 
@@ -130,7 +130,7 @@ N028 · So why doesn't everybody use a mesh? Because it uses up all the string, 
 
 > 1 C: "HIGHEST COST, most cable, hard to install"
 
-N029 · We use it where nothing may ever fail. Between the great data centres.
+N029 · We use it where the link must never fail, between major data centres.
 
 > 1 C: "Use: backbone between data centres"
 
@@ -160,7 +160,7 @@ N035 · The first one the bus, the second one the mesh.
 
 ## The string and what runs on it
 
-N036 · One boy has a clever question. In the star, he says, the strings look like a star. But if she calls everything out to all of us, is it not like the rope?
+N036 · One boy has a clever question. In the star, he says, the strings look like a star. But if the girl in the middle calls everything out to all of us, is it not like the rope?
 
 > 1 C: "Shape of the cables ≠ way of the data"
 
@@ -232,7 +232,7 @@ N052 · T-C-P.
 
 ## Ashti, Lendi Commercial Bank
 
-N053 · Now some practice. Give the string back to the children. In Ashti, Namrata opens a new branch of Lendi Commercial Bank, and she has a plan of the rooms before her.
+N053 · Now for some practice. Let us leave the string with the children. In Ashti, Namrata opens a new branch of Lendi Commercial Bank, and she has a plan of the rooms before her.
 
 > 1 C: "Case: Lendi Commercial Bank, Ashti · Namrata"
 
@@ -312,7 +312,7 @@ N071 · Ethernet.
 
 ## From memory
 
-N072 · Before we wrap up, let us revise three quick things. One. The five shapes?
+N072 · Before we wrap up, let us revise three quick things. One. Can you name the five network shapes?
 
 > 1 C: "Memory 1: five topologies?" · H: 10 s
 
