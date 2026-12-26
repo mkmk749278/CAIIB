@@ -28,7 +28,7 @@ N004 · Really he should not need to write at all. The Act wants every office to
 
 > 1 C: "SUO MOTU disclosure: publish without being asked"
 
-N005 · First it must have its papers in order, with a list, so that one can find something. And bit by bit it puts them on computers.
+N005 · First it must keep its papers in order, with a list, so that every file can be found. And step by step it puts them on computers.
 
 > 1 C: "Records CATALOGUED and INDEXED · computerised, networked"
 
@@ -36,11 +36,11 @@ N006 · Then there are seventeen things that it must publish. Who works here, wh
 
 > 1 C: "s. 4(1)(b): 17 categories · organisation, powers, rules, names of information officers"
 
-N007 · For that it had a hundred and twenty days, after the Act was made. And every year it must be renewed.
+N007 · For that it had a hundred and twenty days after the Act was made, and every year it must be updated.
 
 > 1 C: "Within 120 DAYS of enactment · updated EVERY YEAR"
 
-N008 · When it makes an important new rule for all, it must lay the facts on the table. And if it decides something about you alone, it must tell you why, without a letter.
+N008 · When it makes an important new rule for all, it must lay the facts on the table. And if it decides something about you alone, it must tell you why, and you need not write a letter for that.
 
 > 1 C: "Policies: publish the relevant FACTS · decisions: give REASONS to the persons affected"
 
@@ -74,7 +74,7 @@ N015 · All of them had to be named within a hundred days. The papers in a hundr
 
 > 1 C: "PIOs designated within 100 DAYS · (disclosure 120 days)"
 
-N016 · Can the officer hide behind a colleague? I asked him, but he did not send me the file. No. Whoever was asked for help is then treated as if he were the officer himself.
+N016 · Can the officer hide behind a colleague? Suppose he says, I asked him, but he did not send me the file. That does not help. Whoever was asked for help is then treated as if he were the officer himself.
 
 > 1 C: "Officer asked for assistance = DEEMED PIO"
 
@@ -88,7 +88,7 @@ N018 · And if Ningappa could not write? Then the officer must write it down for
 
 > 1 C: "Oral request: the PIO must help to reduce it to WRITING"
 
-N019 · It should not be longer than five hundred words. But only because it is longer they may not throw it away.
+N019 · It should not be longer than five hundred words. Still, they cannot reject it just because it is longer.
 
 > 1 C: "Ordinarily up to 500 WORDS · cannot be rejected only for that"
 
@@ -100,7 +100,7 @@ N021 · If he wants to sit there and read, the first hour is free. After that it
 
 > 1 C: "INSPECTION: first hour FREE · then Rs 5 an hour"
 
-N022 · And who is poor and has a B-P-L paper? He pays nothing at all. Not the ten rupees, and not the copies.
+N022 · And somebody who lives below the poverty line, and has a B-P-L card? He pays nothing at all. Not the ten rupees, and not the copies.
 
 > 1 C: "BPL (with certificate): NO fee, application AND copies"
 
@@ -112,7 +112,7 @@ N024 · One hundred rupees. Ten, and eighty, and ten for the two hours after the
 
 > 1 C: "10 + 80 + 10 = Rs 100"
 
-N025 · And his neighbour Fakira has a B-P-L paper, and he wants the same. What does he pay?
+N025 · And his neighbour Fakira has a B-P-L card, and he wants the same. What does he pay?
 
 > 1 C: "BPL applicant, same request?" · H: 4 s
 
@@ -120,13 +120,13 @@ N026 · Nothing.
 
 > 1 C: "Rs 0"
 
-N027 · And if he has sent it to the wrong office? The road belongs to the district, and he wrote to the State. Then they may not send it back to him. They must send it on, at the latest in five days.
+N027 · And if he has sent it to the wrong office? The road belongs to the district, and he wrote to the State. Then they may not send it back to him. They must transfer it to the right office, within five days.
 
 > 1 C: "Wrong authority → TRANSFER within 5 DAYS"
 
 ## How long may they let him wait?
 
-N028 · Here most of the marks lie, so slowly now. The ordinary time is thirty days.
+N028 · This is where most of the exam questions come from, so let us go slowly. The normal time limit is thirty days.
 
 > 1 C: "Normal: 30 DAYS"
 
@@ -138,7 +138,7 @@ N030 · If he gave his letter to the assistant, it needs time on the way. So fiv
 
 > 1 C: "Through an APIO: +5 → 35 DAYS"
 
-N031 · Then there is the case that the paper is about somebody else. The building company, for example, has written on it, confidential.
+N031 · Then there is a case in which the paper is about somebody else. The building company, for example, has written on it, confidential.
 
 > 1 C: "Confidential THIRD-PARTY information"
 
@@ -146,7 +146,7 @@ N032 · Then the company must be asked. The officer writes to it within five day
 
 > 1 C: "Notice in 5 days · third party replies in 10 days · decision in 40 DAYS"
 
-N033 · And from a security service, about human rights? Forty-five days.
+N033 · And the longest time of all. You remember the secret services from the last class. Normally they need not answer. If it is about human rights, they must, and then the time is forty-five days.
 
 > 1 C: "Human rights, security organisation: 45 DAYS (with the Commission's approval)"
 
@@ -154,25 +154,25 @@ N034 · Let us lay them in a row, from short to long. Forty-eight hours. Thirty 
 
 > 1 C: "48 hours · 30 · 35 · 40 · 45"
 
-N035 · Three letters arrive on the third of March. Ningappa's goes to the officer himself. Mahantesh gives his to the assistant. And Revamma's son has been in a police cell since last night. When must each of them have an answer?
+N035 · Now three letters. They arrive on the first of April. Ningappa's goes to the officer himself. Mahantesh gives his to the assistant. And Revamma's son has been in a police cell since last night. When must each of them have an answer?
 
-> 1 C: "3 March: Ningappa → PIO · Mahantesh → APIO · Revamma: son in custody" · H: 18 s
+> 1 C: "1 April: Ningappa → PIO · Mahantesh → APIO · Revamma: son in custody" · H: 18 s
 
-N036 · Ningappa by the second of April. Mahantesh by the seventh. And Revamma by the fifth of March.
+N036 · Ningappa by the first of May. Mahantesh by the sixth of May. And Revamma by the third of April.
 
-> 1 C: "2 April (30) · 7 April (35) · 5 March (48 hours)"
+> 1 C: "1 May (30) · 6 May (35) · 3 April (48 hours)"
 
-N037 · And if they simply say nothing? With a consumer court silence meant yes. Here it is the other way round. Silence means no.
+N037 · And if they simply say nothing? In the consumer commission silence meant, your complaint is admitted. Here it is the other way round. Silence means no.
 
 > 1 C: "No reply in time = DEEMED REFUSAL"
 
-N038 · But he gets something for it. If they are late, then they must give him the paper for nothing.
+N038 · But he gets something for it. If they are late, then they must give him the information free of cost.
 
 > 1 C: "Late → information FREE OF CHARGE"
 
 ## Suryapet, Musi Commercial Bank
 
-N039 · We are in Suryapet now. Naveen has become the assistant for information at Musi Commercial Bank, and he is a little proud of it.
+N039 · Now the other side of the desk, and you decide. We are in Suryapet. Naveen has become the assistant for information at Musi Commercial Bank, and he is a little proud of it.
 
 > 1 C: "Case: Musi Commercial Bank, Suryapet (public sector) · Naveen, APIO"
 
@@ -184,7 +184,7 @@ N041 · No. Until the sixth. Five days more, because it came through him.
 
 > 1 C: "35 days → 6 July"
 
-N042 · Karim cannot write. He just says what he wants. Naveen sends him to a typist outside. Is that good?
+N042 · Karim cannot write. He just says what he wants. Naveen sends him to a typist outside. Is that allowed?
 
 > 1 C: "Q2. Karim cannot write → ?" · H: 6 s
 
@@ -192,7 +192,7 @@ N043 · No. The officer must help him.
 
 > 1 C: "PIO must help to write it down"
 
-N044 · Philomena wrote to the bank, but the paper lies at the insurance company of the State. When must it be sent on?
+N044 · Philomena wrote to the bank, but the paper lies with the State insurance company. Within how many days must it be transferred?
 
 > 1 C: "Q3. Wrong authority → transfer within?" · H: 5 s
 
@@ -242,7 +242,7 @@ N055 · A.
 
 > 1 C: "Rs 10"
 
-N056 · Five. Until when must a decision fall, if a third party must be heard?
+N056 · Five. Within how many days must a decision be given, if a third party has to be heard?
 
 > 1 C: "5. Third-party information: days?" · H: 5 s
 
@@ -268,11 +268,11 @@ N061 · A refusal. And the last. Who pays nothing at all?
 
 > 1 C: "Deemed refusal · Memory 4: no fee?" · H: 6 s
 
-N062 · Somebody with a B-P-L paper. And everybody, if the office is late.
+N062 · Somebody with a B-P-L card. And everybody, if the office is late.
 
 > 1 C: "BPL · and all, when the reply is late"
 
-N063 · Mahantesh reads the envelope aloud to his father, like a poem. Ten rupees and two a page, and the first hour is free. Two days if it is about my life. Thirty days if I come straight, thirty-five over the assistant, forty if somebody else must be asked. And if you are silent, I take it as a no.
+N063 · Mahantesh reads the envelope aloud to his father, like a poem. Ten rupees and two a page, and the first hour is free. Two days if it is about my life. Thirty days if I go straight to the officer, thirty-five through the assistant, forty if somebody else has to be asked. And if you are silent, I take it as a no.
 
 > 1 M: centre "A24b: asking, paying, waiting" · "Office publishes itself: 17 items, 120 days, yearly · records indexed · reasons" · "PIO at administrative offices · APIO at sub-district level: only forwards · named in 100 days · helper = deemed PIO" · "Letter: English, Hindi, local language · oral: PIO writes · 500 words · no reason" · "Fee Rs 10, Rs 2 a page, first hour free then Rs 5 · BPL nil" · "Transfer in 5 days" · "48 hours · 30 · 35 APIO · 40 third party · 45 human rights · silence = refusal · late = free"
 

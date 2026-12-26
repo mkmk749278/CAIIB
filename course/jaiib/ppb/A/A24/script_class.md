@@ -1,6 +1,6 @@
 # A24 · "The Road That Is Not There" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of the Right to Information Act (who may ask, whom, what, and what stays closed)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A21.1–A21.3 (Act, definitions, right, exemptions).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Ningappa (farmer). Case: Penganga Commercial Bank, Adilabad: Sravani, Mr Collins, Laxman, Tabassum.
@@ -14,7 +14,7 @@ N001 · There is mud on the floor of Kadamba Bank in Hosapete, a long brown line
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · He came on foot, because his bus does not go in the rain. On paper there is a road to his village. It was paid two years ago. You were asked if a farmer may ask where the money went.
+N002 · He came on foot, because his bus does not go in the rain. On paper there is a road to his village. It was paid for two years ago. You were asked if a farmer may ask where the money went.
 
 > 1 C: "Homework: may a farmer ask? must the office answer?"
 
@@ -24,7 +24,7 @@ N003 · He may. And they must. It is one of the strongest rights that a small ma
 
 ## Who may ask?
 
-N004 · In the middle of this Act there is one very short sentence. All citizens have the right to information.
+N004 · In the middle of the Right to Information Act there is one very short sentence. All citizens have the right to information.
 
 > 1 C: "s. 3: ALL CITIZENS shall have the right to information"
 
@@ -32,7 +32,7 @@ N005 · Look at the word citizens. Ningappa is one, and so are you. But a man fr
 
 > 1 C: "UK citizen doing business in India → RTI application?" · H: 6 s
 
-N006 · He may not ask under this Act, even if he has lived here for twenty years. A company cannot ask either, because a company is no citizen.
+N006 · He may not ask under this Act, even if he has lived here for twenty years. A company cannot ask either, because a company is not a citizen.
 
 > 1 C: "Foreigner: NO · company: not a citizen"
 
@@ -50,7 +50,7 @@ N009 · Nothing. He needs no reason. They may only ask how they can reach him.
 
 ## Whom may one ask?
 
-N010 · Not everybody. You cannot ask your neighbour what he paid for his cow. You ask a public authority.
+N010 · And whom may he ask? Not everybody. You cannot ask your neighbour what he paid for his cow. You ask a public authority.
 
 > 1 C: "PUBLIC AUTHORITY"
 
@@ -58,7 +58,7 @@ N011 · How do you recognise one? Ask who gave birth to it. The Constitution, or
 
 > 1 C: "Set up by the CONSTITUTION, by Parliament or State LAW, or by Government NOTIFICATION"
 
-N012 · Or ask who feeds it. If the government owns it, controls it or pays a large part of it, then it is one too. Even a small N-G-O, if it lives from government money.
+N012 · Or ask who feeds it. If the government owns it, controls it or pays a large part of it, then it is one too. Even a small N-G-O, if it runs on government funds.
 
 > 1 C: "or OWNED, CONTROLLED or SUBSTANTIALLY FINANCED by the Government (also an NGO)"
 
@@ -82,7 +82,7 @@ N017 · Then there is a word that looks very much the same, and the exam sets it
 
 > 1 C: "COMPETENT AUTHORITY ≠ public authority"
 
-N018 · That is only the highest person of a house. In the Lok Sabha the Speaker, in the Supreme Court the Chief Justice of India, in a High Court its Chief Justice.
+N018 · That is only the head of an institution. In the Lok Sabha the Speaker, in the Supreme Court the Chief Justice of India, in a High Court its Chief Justice.
 
 > 1 C: "Speaker / Chairman · Chief Justice of India · Chief Justice of the High Court"
 
@@ -100,7 +100,7 @@ N021 · The Governor.
 
 ## What may he see?
 
-N022 · Information is nearly everything that lies there. Letters, contracts, reports, e-mails, even a sample of something.
+N022 · Information is nearly everything that an office holds. Letters, contracts, reports, e-mails, even a sample of something.
 
 > 1 C: "INFORMATION: any material in any form · records, e-mails, contracts, reports, samples"
 
@@ -120,7 +120,7 @@ N026 · He can have the files on a disk as well.
 
 > 1 C: "Electronic copy or printout"
 
-N027 · What he cannot do is to ask the officer, what would you do in my place, should I go to court? That is advice. It does not lie in any cupboard.
+N027 · But he cannot ask the officer for advice. What would you do in my place, should I go to court? That is advice. It does not lie in any cupboard.
 
 > 1 C: "NOT: asking for legal advice or an opinion that is not on record"
 
@@ -142,7 +142,7 @@ N031 · The first are the big ones. What would hurt the safety of the country, o
 
 > 1 C: "Security of the State · breach of PRIVILEGE of Parliament or State Legislature"
 
-N032 · The papers of the ministers, the Cabinet papers, as long as they are still talking about them. When all is decided and done, they are opened.
+N032 · The papers of the ministers, the Cabinet papers, as long as they are still under discussion. When all is decided and done, they are opened.
 
 > 1 C: "CABINET PAPERS: closed · decision and reasons public after the matter is complete"
 
@@ -174,7 +174,7 @@ N039 · And if somebody has a copyright on it, a writer for example? Then they m
 
 > 1 C: "Copyright of a person OTHER THAN THE STATE → may be refused"
 
-N040 · Do the secret services have to answer? In general not. The Act has a list of them. But if it is about corruption or about human rights, then even they must.
+N040 · Do the intelligence and secret services have to answer? In general, no. The Act has a list of them. But if it is about corruption or about human rights, then even they must.
 
 > 1 C: "Second Schedule (intelligence, security): exempt EXCEPT corruption and human-rights violations"
 
@@ -188,7 +188,7 @@ N042 · Mr Collins is British and buys cotton here. He asks for the rules of the
 
 > 1 C: "Q1. Mr Collins, British → under the RTI Act?" · H: 6 s
 
-N043 · Not under this Act. He is no citizen.
+N043 · Not under this Act. He is not a citizen.
 
 > 1 C: "Not a citizen"
 

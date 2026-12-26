@@ -1,6 +1,6 @@
 # A24c · "Two Hundred and Fifty Rupees a Day" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of the Right to Information Act (appeals, commissions, penalty, overriding effect)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 4 of 4 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A21.8–A21.13 (appeals, commissions, penalties, miscellaneous).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Ningappa (farmer), Mahantesh. Case: Manjeera Commercial Bank, Medak: Haritha, Yadagiri, Shabana, Mr Rao.
@@ -24,7 +24,7 @@ N003 · He does feel it. Two hundred and fifty rupees for every day. But before 
 
 ## One chair higher
 
-N004 · Mahantesh wants to go to Delhi at once. No. The first step is in the same house. There sits somebody who is higher than the officer.
+N004 · Mahantesh wants to go to Delhi at once. No. The first step is in the same office. There sits somebody who is senior to the officer.
 
 > 1 C: "FIRST APPEAL: an officer SENIOR IN RANK to the PIO, in the same authority"
 
@@ -66,19 +66,19 @@ N013 · Thirty for the first, ninety for the second. If he comes too late with a
 
 > 1 C: "First 30 · second 90 · delay excused for sufficient cause"
 
-N014 · Ningappa's thirty days for the answer ended on the second of April. Until when can he write to the higher officer? And suppose that this one says no on the tenth of May, and the letter arrives that day. Until when can he go to the Commission?
+N014 · Ningappa's thirty days for the answer ended on the first of May. Until when can he write to the higher officer? And suppose that this one says no on the tenth of June, and the letter arrives that day. Until when can he go to the Commission?
 
-> 1 C: "Time ran out 2 April → first appeal by? · decision received 10 May → second appeal by?" · H: 18 s
+> 1 C: "Time ran out 1 May → first appeal by? · decision received 10 June → second appeal by?" · H: 18 s
 
-N015 · Until the second of May. And until the eighth of August.
+N015 · Until the thirty-first of May. And until the eighth of September.
 
-> 1 C: "30 days = 2 May · 90 days = 8 August"
+> 1 C: "30 days = 31 May · 90 days = 8 September"
 
 N016 · What this Commission says must be done. It is not advice.
 
 > 1 C: "Decision is BINDING"
 
-N017 · It can order that the paper is given. It can order that he gets money for his damage. And this money the office pays, not the officer.
+N017 · It can order that the paper is given. It can order that he gets compensation for his loss. The office pays that, not the officer.
 
 > 1 C: "Can order access · COMPENSATION, paid by the PUBLIC AUTHORITY"
 
@@ -120,7 +120,7 @@ N026 · And for how long do they sit there? In old books five years. An amendmen
 
 > 1 C: "RTI (Amendment) Act, 2019 → term by Central Rules: 3 YEARS · old: 5 years"
 
-N027 · Also for the States Delhi decides it. And at sixty-five it is over, for everybody.
+N027 · The Central Government decides that also for the States. And at sixty-five everybody must retire.
 
 > 1 C: "Central Government prescribes, also for the States · age limit 65 · no reappointment to the same office"
 
@@ -138,7 +138,7 @@ N030 · Not the High Court, and that is so even for a Commissioner of a State.
 
 ## His own pocket
 
-N031 · Now to the officer who has slept. When does he pay? If he did not take the letter, or if he was late without a good reason.
+N031 · Now let us look at the officer who neglected the request. When does he pay a penalty? If he refused to accept the application, or delayed it without a valid reason.
 
 > 1 C: "PENALTY on the PIO (s. 20): refused to receive · late without reasonable cause"
 
@@ -184,13 +184,13 @@ N041 · This one. If the two disagree, the Right to Information wins.
 
 > 1 C: "RTI Act OVERRIDES the Official Secrets Act, 1923"
 
-N042 · And with an order from this Act you cannot run to the civil court in your town. You go the way of the two appeals.
+N042 · And against an order under this Act you cannot go to the civil court in your town. You must take the way of the two appeals.
 
 > 1 C: "No suit in ordinary courts · only appeal under the Act"
 
 ## Medak, Manjeera Commercial Bank
 
-N043 · Now to Medak, under the big church. At Manjeera Commercial Bank Haritha opens the letters about appeals.
+N043 · Now you open the letters. We go to Medak, under the big church. At Manjeera Commercial Bank Haritha opens the letters about appeals.
 
 > 1 C: "Case: Manjeera Commercial Bank, Medak (public sector) · Haritha"
 

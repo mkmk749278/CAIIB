@@ -1,6 +1,6 @@
 # A05 · "Opening Accounts for People" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c5 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 34 of 34 past questions · last two fresh listeners 9/9/9/9 and 9/8/9/9 (clarity, flow, exam, keep watching)
+- Status: **c5.1 LOCKED (26 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8 / 8 / 9.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A4.1 (Competency, Minors, Special Customers, Executors/Administrators), A4.3 (Current Account & OD Discipline eff. Apr 1, 2026), A4.4 (Photographs & Digital KYC), A4.5 (Legal Entity Identifier — LEI).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Asha & 13-year-old Meghna (minor SB), Girish (executor), Bharati (visually impaired teacher), Venkatesh (bedridden pensioner), Daniel (foreign student NRO), Sandeep (steel-rolling mill, CA discipline & LEI). Case: Godavari Commercial Bank, Vijayawada: Naveen, Sujatha & 12-year-old Padma, Narasimha, Kiran (PSU CFO).
@@ -39,7 +39,7 @@ N007 · Sound mind does not mean clever. Section twelve says it simply. At the t
 
 > 1 C: "Contract Act s.12: Sound mind = understand contract + form rational judgment"
 
-N008 · And when is one an adult? For that we need another Act, the Indian Majority Act of eighteen seventy-five. Eighteen years completed, for everybody. An old book gives twenty-one if a court has appointed a guardian. That is gone since nineteen ninety-nine. The name of this Act is a favourite in past exams.
+N008 · And when is one an adult? For that we need another Act, the Indian Majority Act of eighteen seventy-five. Eighteen years completed, for everybody. An old book gives twenty-one if a court has appointed a guardian. That rule was removed in nineteen ninety-nine. The name of this Act is a favourite in past exams.
 
 > 1 C: "Indian Majority Act, 1875 s.3(1): Uniformly 18 years (even with court guardian)"
 
@@ -109,7 +109,7 @@ N023 · And if a husband and wife open one account together? Then both give full
 
 > 1 C: "Joint account: full KYC + specimen signatures for ALL holders + mandate · No senior-citizen KYC relaxation"
 
-N024 · Around eleven, Keerthana has three forms on her table. A music teacher who cannot see. A pensioner who cannot leave his bed. And a trader whom the court has declared insolvent. One of these three we may refuse. Which one?
+N024 · Around eleven, Keerthana has three forms on her table. A music teacher who cannot see. A pensioner who cannot leave his bed. And a trader whom the court has declared insolvent. We can refuse only one of these three. Which one?
 
 > 1 C: "Visually impaired · bedridden pensioner · insolvent — whom can bank reject?"
 
@@ -125,7 +125,7 @@ N027 · Venkatesh, the pensioner, needs money for medicine, but his hands do not
 
 > 1 C: "Old/sick/incapacitated: thumb/toe impression or physical mark + 2 independent witnesses (incl. bank official)"
 
-N028 · Then there is old Hanumavva, who never learned to write. Her nephew can, and she wants him to operate the account for her. The bank takes one letter from her, an authorisation with an indemnity in it. Her thumb impression goes on it, and an independent witness signs beside it.
+N028 · Then there is old Hanumavva, who never learned to write. Her nephew can, and she wants him to operate the account for her. The bank takes one letter from her, an authorisation with an indemnity in it. That means, she makes it good if something goes wrong. Her thumb impression goes on it, and an independent witness signs beside it.
 
 > 1 C: "Illiterate authorising literate operator: witnessed authorisation-cum-indemnity mandate"
 
@@ -187,11 +187,11 @@ N039 · And a bank that does not qualify, can it do nothing for him? It can coll
 
 > 1 C: "Ineligible bank: collection account ONLY · Remit funds within 2 working days"
 
-N040 · Lending changes, so the bank must look again, at least once in every half-year. Suppose we fall under the line. Then we tell the customer within one month. And within three months the account is closed, or turned into a collection account.
+N040 · Lending changes, so the bank must look again, at least once in every half-year. Suppose our share falls below the ten per cent mark. Then we inform the customer within one month. And within three months the account is closed, or turned into a collection account.
 
 > 1 C: "Monitor half-yearly · Notify customer in 1 month · Convert/close in 3 months"
 
-N041 · Some accounts are free from all this: accounts under FEMA, accounts that a law or a regulator demands, and accounts of regulated financial companies. And one thing is forbidden to everybody. A current account may not be used to pass other people's money through.
+N041 · Some accounts are free from all this: accounts under FEMA, accounts that a law or a regulator demands, and accounts of regulated financial companies. And one thing is forbidden to everybody. A current account cannot be used to route other people's money through.
 
 > 1 C: "Exempt: FEMA, statutory/regulator-mandated, regulated entities · No pass-through channels"
 
@@ -247,7 +247,7 @@ N052 · It did not start with five crore. The biggest came first. Above twenty-f
 
 > 1 C: "Phased deadlines (now elapsed): >₹25cr 30 Apr 2023 · >₹10-25cr 30 Apr 2024 · ₹5-10cr 30 Apr 2025"
 
-N053 · And if Sandeep says, I will do it next year? Then no new loan, no renewal, and no higher limit. Is anybody excused? Government departments are, of the Centre and of the States. But a public sector company is not excused. It is a company like any other.
+N053 · And if Sandeep says, I will do it next year? Then no new loan, no renewal, and no higher limit. Is anybody exempt? Government departments are, of the Centre and of the States. But a public sector company is not exempt. It is a company like any other.
 
 > 1 C: "No LEI -> no new/renewed/enhanced credit · Govt depts exempt, PSUs NOT exempt"
 
@@ -255,7 +255,7 @@ N054 · Let us see. A public sector company has borrowed eight crore rupees. Its
 
 > 1 C: "Public sector company, ₹8 crore borrowed: LEI needed? · From whom?" · H: 7 s
 
-N055 · He is not right. Only departments are excused, and eight crore is above five. He gets his twenty characters from LEIL.
+N055 · He is wrong. Only government departments are exempt, and eight crore is above five. He must get his twenty-character code from LEIL.
 
 > 1 C: "LEI needed (≥ ₹5 crore, PSU not exempt) · from LEIL"
 

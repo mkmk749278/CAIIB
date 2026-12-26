@@ -18,7 +18,7 @@ N002 · Forty bills. The hotel pays each of them after ninety days. You had time
 
 > 1 C: "Homework: 40 bills, due in 90 days → money today?"
 
-N003 · He sells them. There are people who buy bills, and it is a trade of its own. So today we look at the ways to money that are not a normal bank loan.
+N003 · He sells them. There are people who buy bills, and it is a trade of its own. So today we look at ways to raise money that are not a normal bank loan.
 
 > 1 C: "Sell the receivables"
 
@@ -48,7 +48,7 @@ N009 · There are two answers, and the contract says which one. In the first, th
 
 > 1 C: "WITH RECOURSE: the seller bears the default"
 
-N010 · In the second the factor has bad luck, and Rudresh sleeps well. Without recourse. Of course he takes more for that.
+N010 · In the second the factor bears the loss, and Rudresh sleeps well. That is without recourse. Of course the factor takes a higher fee for that.
 
 > 1 C: "WITHOUT RECOURSE: the factor bears the default"
 
@@ -60,13 +60,13 @@ N012 · Four lakh, and he keeps it.
 
 > 1 C: "Rs 4 lakh · no"
 
-N013 · Is it a loan that counts in our books? Yes, it is fund based, because money goes out. There is no fixed limit from RBI for the eighty per cent. It is the habit of the trade.
+N013 · Is it a loan that counts in our books? Yes, it is fund based, because money goes out. There is no fixed limit from RBI for the eighty per cent. It is simply the practice of the trade.
 
 > 1 C: "Factoring = FUND BASED · 80–85 % is practice, not an RBI cap"
 
 ## Two factors, two countries
 
-N014 · Meher sells tables of granite to a shop in Hamburg. Her factor sits in Bengaluru. How can he know if a shop in Hamburg is honest?
+N014 · Now what if the buyer is abroad? Meher sells granite tables to a shop in Hamburg, while her factor sits in Bengaluru. How can he know if a shop in Hamburg is honest?
 
 > 1 C: "Export bills: Hamburg buyer"
 
@@ -82,7 +82,7 @@ N017 · The one in the country of the buyer is the import factor. He knows the s
 
 > 1 C: "IMPORT FACTOR (buyer's country): checks the buyer, takes the credit risk, collects"
 
-N018 · Meher wonders who will ring at the shop's door in Hamburg, if it does not pay. Which of the two?
+N018 · Meher wonders who will knock on the shop's door in Hamburg if it does not pay. Which of the two?
 
 > 1 C: "Who collects from the Hamburg shop?" · H: 5 s
 
@@ -134,7 +134,7 @@ N029 · And when the ship has left and the money is not yet here, there is post-
 
 > 1 C: "POST-SHIPMENT CREDIT: from shipment until the money arrives"
 
-N030 · And who helps, if the shop abroad never pays? For that India has a company of the government, E-C-G-C. It insures the exporter, and it gives cover to the bank as well.
+N030 · And who helps, if the shop abroad never pays? For that, India has a government-owned company called E-C-G-C. It insures the exporter, and it gives cover to the bank as well.
 
 > 1 C: "ECGC: insurance for EXPORTERS · cover for BANKS"
 
@@ -142,11 +142,11 @@ N031 · Three sentences. A, E-C-G-C insures exporters. B, it covers banks that l
 
 > 1 C: "ECGC: A insures exporters · B covers banks · C fixes export interest → not its job?" · H: 7 s
 
-N032 · C. The interest is the matter of the bank.
+N032 · C. Setting the interest rate is the bank's job.
 
 > 1 C: "Interest: set by the banks"
 
-## When a company needs no bank
+## When a company borrows from the market
 
 N033 · Rudresh sells his bills, and Meher comes to us. But some companies are so well known that they need neither a factor nor a bank. They borrow straight from the market. They sell a commercial paper. It says, in ninety days we pay you back. No house stands behind it as security, only the name.
 
@@ -176,9 +176,9 @@ N039 · Two. Too small, and too long.
 
 > 1 C: "Minimum Rs 5 lakh · maximum 1 year"
 
-## Three newer things
+## When the rating is too low, and two newer loans
 
-N040 · And the bank itself has learned something new too. Our manager Gowri has a list of three newer kinds of help, and the paper likes them because they are new. The first one is for bonds. A housing company wants to sell bonds, and its credit rating is a little too low.
+N040 · And what if the credit rating is not good enough? Then the bank can still help. A housing company wants to sell bonds, and its rating is a little too low.
 
 > 1 C: "Bond rating too low"
 
@@ -186,15 +186,15 @@ N041 · We can stand behind a part of the bond, and then its credit rating goes 
 
 > 1 C: "PARTIAL CREDIT ENHANCEMENT (PCE): bank backs a PART of a bond issue → better rating"
 
-N042 · For whom may we do it? For bonds of housing companies and of larger finance companies that take no deposits. For the deposits or loans of such a company we may not.
+N042 · Who can get this help? The bonds of housing companies, and of larger finance companies that take no deposits. Only their bonds, not their deposits or loans.
 
 > 1 C: "PCE: BONDS of HFCs and non-deposit-taking NBFCs (Rs 1,000 crore +) · NOT for deposits, inter-corporate deposits, trust loans"
 
-N043 · The second is acquisition finance. One company wants to buy another one, and control it. For a long time banks were not allowed to lend for that. Now they may, if the buyer is an Indian company that is not a finance company.
+N043 · A company may need money for one thing more. Not for a machine, but for another company. It wants to buy it, and control it. That is called acquisition finance. For a long time banks were not allowed to lend for that. Now they may, if the buyer is an Indian company that is not a finance company.
 
 > 1 C: "ACQUISITION FINANCE: now allowed for Indian NON-FINANCIAL companies to gain or raise control"
 
-N044 · And the third you have in your pocket. A digital loan, by an app, in two minutes. And two hours later you are sorry.
+N044 · And the smallest way to money you have in your own pocket. A digital loan, by an app, in two minutes. And two hours later you are sorry.
 
 > 1 C: "DIGITAL LOAN"
 
