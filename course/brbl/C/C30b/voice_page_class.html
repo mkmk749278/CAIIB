@@ -1,0 +1,150 @@
+<title>C30b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C30b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C30b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Six thousand two hundred + Taken at the source + Please don't deduct + A number for the one who deducts + Cash costs something too + Tax before the year is over + What the bank itself may do + The envelope for the mill + If you don't agree + Case: Neelamma's year + On the back of the bill + Sixty-two thousand, once more (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "Rukmini has written it on the back of a bill. Interest on her deposit, sixty-two thousand rupees. What arrived in her account, fifty-five thousand eight hundred. So six thousand two hundred are missing. Who has them? The Government has them, says Savitri. We only took them off and passed them on, in your name. You haven't lost them. It is tax already paid on your behalf. Today we'll see why the bank does this, when it mustn't, and what we do when the tax office itself writes to us. There's an envelope on the desk already, and this time it's for the mill. The State doesn't like to wait until March, until everybody remembers his income. So whoever pays you takes a part off at once, and sends it to the State. That's TDS. What do the three letters stand for? Tax deducted at source. It's taken when the money's paid, or when it's written into your account, whichever comes first. We credited Rukmini's interest on the thirty-first of March, and she drew it out in June. When did we have to deduct? In March. But not every small interest is touched. A bank deducts only if it pays somebody more than fifty thousand interest in a year. For a resident who's sixty or older, more than one lakh. In old books it's forty and fifty. Rukmini is forty-four, with sixty-two thousand. Govindappa is sixty-three, with ninety thousand. From whom do we deduct? Only from Rukmini. And how much? Ten per cent of the entire interest, not just the part above the limit. If somebody doesn't give us a tax number, the PAN, it's double, twenty per cent. That was the letter in Rukmini's envelope. What would it have been then on her sixty-two thousand? Twelve thousand four hundred. And somebody has the clever idea of putting his money into three branches, forty thousand interest in each. Does that help? No. It's counted for the whole bank, one lakh twenty thousand. But my whole income is so small that I pay no tax at all, says a woman at the next counter. Then she may tell us that in writing, at the start of the year. Once there were two papers for that. Fifteen G for younger depositors, and fifteen H for those aged sixty and above. Since April twenty twenty-six there's only one, form one hundred twenty-one. She hands it in on the twenty-eighth of May. For which year does it count, the one that's running, or the one that ended in March? The one that's running. It can only stop what hasn't been deducted yet. Whoever deducts tax needs a number of his own for it. Not the PAN, everybody has that. This one's called TAN. Tax Deduction and Collection Account Number. Ten characters, made up of letters and numbers. Shivappa pays his accountant, and has to deduct. He writes his PAN into the form, because he knows it by heart. Is that enough? No. It has to be his TAN. Without it, ten thousand rupees penalty. In the exam, they asked which form you use to apply for a TAN. The old one was forty-nine B. Now it's one hundred thirty-four for Government offices, and one hundred thirty-five for all others. Shivappa has a rice mill. Which one does he take? One hundred thirty-five. Something else is taken off at our counter, and there it's not about interest. If somebody takes out more than one crore in cash in a year, we keep two per cent of what's above. A co-operative society may take three crore. A rice trader takes out one crore thirty lakh. How much do we deduct? Two per cent of thirty lakh. Sixty thousand rupees. In old exam papers, you may also see a lower limit of twenty lakh for people who never filed a return. That rule is not in the new Act. And if somebody has no employer and no bank that deducts enough? Then he pays in advance himself, if his tax for the year will be ten thousand or more. It goes in four steps, and they're added up. By the fifteenth of June, fifteen per cent. By the fifteenth of September, forty-five per cent. By the fifteenth of December, seventy-five per cent. By the fifteenth of March, everything. ABC Limited was in the paper with four questions. It expects a tax of three crore. How much has to be there by the fifteenth of June? Forty-five lakh. And by the fifteenth of December, everything together? Two crore twenty-five lakh. Not on top of the forty-five, but with them. In the end, the firm earns more than it thought, and the tax is three crore sixty lakh. Three crore are paid in advance. The rest it pays itself, before it files the return. Self-assessment tax. How much? Sixty lakh. And for this, nobody waits for a letter from the tax office. Now the bank itself, for it's a taxpayer too. At two points it's treated differently. First, it may take something off its profit for loans that will probably go bad. Eight and a half per cent of its income, and ten per cent of what its rural branches have lent. For a foreign bank or a finance company, only five per cent of the income. Second, the interest on a bad loan. Krishna Rice Mills owes us interest that we'll perhaps never see. Do we pay tax on it already? No. Only when it really comes in, or when we've written it into our profit. Whichever is first. Now, two income tax rules that affect our customers. A shop with a turnover of over one crore needs a tax audit, where an accountant checks the books. If almost all transactions are non-cash, a tax audit is needed only above ten crore. For a doctor or a lawyer, a tax audit applies from fifty lakh. And now cash. Shivappa's uncle lent him sixty thousand, in notes. Was that allowed? No. Nobody may borrow twenty thousand rupees or more in cash. It must go through an account. Banks themselves are free of this rule. Now the other envelope. The tax office writes to Kumaradhara Bank. Krishna Rice Mills owes nine lakh in tax. Whatever you hold for the mill, pay it to us. It's called an attachment notice. You remember the garnishee order from the court, it takes only what's there on that day. The tax office's paper reaches further. In the account there are two lakh today. Next week three more come in. Does the notice catch them too? Yes. What's due now, and what becomes due later. In the exam, the wrong sentence is that later deposits are left out. And if the account belongs to two people? Then it's presumed that each has the same share, until somebody shows something else. And both get a copy. And if both papers lie on the desk, the one from the court and the one from the tax office? In the exam, the tax office goes first. And if the bank puts the letter into a drawer and does nothing? Then it's called an assessee in default. Does it get away with a small fine, or must it pay the tax of the customer itself? As much as it should have handed over. The law treats the bank as if it owed that tax itself. Shivappa says, the nine lakh are wrong. He can go up a staircase. The first step is the Commissioner of Appeals. The second is a tribunal of its own, the Income Tax Appellate Tribunal. The third step is the High Court. But only if it's about a big question of law. So who's the last one to decide what really happened, the facts? The tribunal. And above everything, the Supreme Court. In the options, they put the Debt Recovery Appellate Tribunal, or DRAT, and the Board of Direct Taxes. Neither hears income tax appeals; the Board only writes circulars. Five marks from Kakkera. Neelamma, sixty-seven, has deposits at Kakkera Bank, with one lakh forty thousand interest a year. Her son Anwar runs a garage, and expects a tax of two lakh for this year. He took one crore ten lakh in cash out of his account. Question one. Does the bank deduct from Neelamma, and how much? Yes. Fourteen thousand. Question two. How much must Anwar have paid by the fifteenth of September? Ninety thousand. Question three. What does the bank keep of his cash? Twenty thousand. Question four. For the men in his garage, he deducts tax too. What does he need? A TAN. Question five. The Commissioner has decided against him. Where to next? To the Income Tax Appellate Tribunal. Six for the back of the bill. One. The T in TAN and the T in TDS, the same word? Yes. Tax. Two. By the fifteenth of December, how much of the advance tax? Seventy-five per cent. Three. A co-operative society. Above how much cash in a year does the bank deduct? Three crore. Four. A paper against the deduction, handed in in May. For last year? No, for this one. Five. A tax notice on an account. Do deposits of next month count? Yes. Six. Who hears an appeal, the Board of Direct Taxes? No. Rukmini would like to explain all this to the nine women in her group. What does the bank take, from how much, and with which paper can you stop it? And what happens if you pay too little during the year? Above fifty thousand of interest, or above one lakh for people of sixty and more. Ten per cent, twenty without a PAN. Form one hundred twenty-one stops it, if you pay no tax at all. And what's still missing in the end, you pay yourself as self-assessment tax. Look at your last deposit statement. Is there a small line with TDS on it? Now you know where it went. Rukmini folds the bill. So it's still mine, she says. Then she takes out another one, from the bank this time. Processing fee, two thousand. And under it, three hundred sixty. What is that extra amount for?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

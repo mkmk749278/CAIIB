@@ -1,6 +1,6 @@
-# D08b · "Five Hundred Rupees for Myself" · CLASS EDITION (r1, with cue sheet)
+# D08b · "Five Hundred Rupees for Myself" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r3: 9 / 9 / 9 / 9 · Gemini 1 r4: 8 / 8 / 9 / 9; their points mended
 - Syllabus: D6.4, D6.6 — agency: duties and rights of agent and principal, personal liability, termination, agency coupled with interest.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Kavya, 16 (she); see `story_D.md` and `D_status.md`.
@@ -99,7 +99,7 @@ N026 · Until he's paid, he may keep your things. You know a word for that. What
 N027 · Lien.
 > 3 C: "LIEN ( section 221 ), PARTICULAR"
 
-N028 · The miller could only keep movable things. An agent can keep more. What else may he keep?
+N028 · Remember the miller from the bailment. He could only keep movable things. An agent can keep more. What else may he keep?
 > 3 C: "AGENT'S lien: MOVABLE and also ?" · H: 4 s
 
 N029 · Immovable things as well.
@@ -147,7 +147,7 @@ N041 · Not bound.
 
 ## When he has to pay himself
 
-N042 · So much for the principal. Now the agent himself. As a rule he's out of it. He signs, and the other one's bound. But in three cases he's liable himself.
+N042 · So much for the principal. Now the agent himself. As a rule he's out of it. He signs, and the principal's bound. But in three cases he's liable himself.
 > 5 C: "agent PERSONALLY liable? normally ✗ · 3 exceptions ( section 230 )"
 
 N043 · He buys for a dealer in Dubai, whom nobody here can reach. He doesn't say for whom he's buying. Or he buys for somebody whom you can't sue at all.
@@ -156,7 +156,7 @@ N043 · He buys for a dealer in Dubai, whom nobody here can reach. He doesn't sa
 N044 · An agent says, I'm buying for a client, and I won't tell you his name. Whom can you make liable?
 > 5 C: ""for a client", name not told → liable = ?" · H: 4 s
 
-N045 · To him.
+N045 · The agent.
 > 5 C: "the AGENT"
 
 N046 · And where the agent's liable himself, you can choose. Him, or the principal, or both.
@@ -180,7 +180,7 @@ N051 · And if the client shows himself before it's finished, and you say, I'd n
 N052 · You may refuse.
 > 5 C: "✓ may REFUSE"
 
-N053 · And then there are two who only pretend. The first says he's somebody's agent, and he's nobody's. If that person doesn't ratify it, he pays your damage himself.
+N053 · And then there are two who only pretend. The first says he's somebody's agent, and he's nobody's. If that person doesn't say yes to it afterwards, the pretender pays your damage himself.
 > 5 C: "PRETENDED agent, no ratification → he pays COMPENSATION ( 235 )"
 
 N054 · The second says, I'm buying for Raghu, and it's really for himself. Can he demand the goods?
@@ -195,7 +195,7 @@ N055 · No.
 N056 · How does it end? Five ways, and you'd guess most of them. The principal takes it back. The agent gives up. The work's done. One of them dies, or loses his mind. Or the principal goes bankrupt.
 > 6 C: "ENDS ( section 201 ): REVOKED · RENOUNCED · work DONE · DEATH or unsound mind of either · principal INSOLVENT"
 
-N057 · Nagaveni wants to take it back while Kavya's already bought. Can she still get out of this purchase?
+N057 · Nagaveni wants to take the power back, but Kavya has already bought. Can she still get out of this purchase?
 > 6 C: "agent has ALREADY bought → revoke that deal?" · H: 4 s
 
 N058 · No. Only for what comes later.
@@ -330,7 +330,7 @@ N097 · Two hundred sixteen.
 
 ## Folded very small
 
-N098 · Nagaveni picks up the note, unfolds it, and gives it back to the girl. This time I'm giving it to you, she says. That's a different matter. Tell me the four duties, whose a secret profit is, the three cases of paying himself, and the power that stays.
+N098 · Nagaveni picks up the note, unfolds it, and gives it back to the girl. This time I'm giving it to you, she says. That's a different matter. Tell me the four duties, who gets a secret profit, the three cases in which the agent pays himself, and the power that stays.
 > 10 C: "4 DUTIES? · SECRET PROFIT? · 3 × PERSONALLY liable? · can't be REVOKED?" · H: 24 s
 
 N099 · Follow, take care, show accounts, ask. The profit's the principal's. Abroad, no name, can't be sued. And the power with an interest in it.

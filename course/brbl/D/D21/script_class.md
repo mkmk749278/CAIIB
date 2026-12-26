@@ -1,6 +1,6 @@
-# D21 · "Mr. Pinto Puts His Feet Up" · CLASS EDITION (r1, with cue sheet)
+# D21 · "Mr. Pinto Puts His Feet Up" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 8 / 9 · Gemini 3 r4: 8 / 8 / 9 / 9; their points mended
 - Syllabus: D20.5 to D20.7 — rights and liabilities of members: inspection, voting, proxy, poll, special resolution, meeting on requisition, class rights.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Mr. Pinto (he); Tengina Foods; see `story_D.md` and `D_status.md`.
@@ -57,7 +57,7 @@ N014 · A tenth.
 
 ## How votes are counted
 
-N015 · In the meeting they vote. First by raising their hands. Nagaveni has six thousand shares, Mr. Pinto a hundred. How many votes has each of them there?
+N015 · Now to the voting. First they raise their hands. Nagaveni has six thousand shares, Mr. Pinto a hundred. How many votes has each of them there?
 > 3 C: "SHOW OF HANDS: 6,000 shares and 100 shares → votes each?" · H: 4 s
 
 N016 · One each. A hand's a hand.
@@ -132,8 +132,8 @@ N039 · Eighty-eight for, thirty-two against?
 N040 · Three times thirty-two is ninety-six, so eighty-eight is not enough. No.
 > 4 B: "88 < 96 ✗ NOT passed"
 
-N041 · And a second condition that people forget. In the invitation there has to be something. What must the invitation say?
-> 4 C: "and the NOTICE must say ?" · H: 4 s
+N041 · And a second condition that people forget. The notice, the letter that calls the members to the meeting, has to say something about this vote. What?
+> 4 C: "and the NOTICE must say ?" · H: 5 s
 
 N042 · That it's to be a special resolution.
 > 4 C: "that it's proposed as a SPECIAL RESOLUTION"
@@ -153,7 +153,7 @@ N046 · It is conclusive evidence—final proof. By contrast, the register of me
 
 ## A few make it move
 
-N047 · Mr. Pinto and two friends want a meeting now, and not next year. How many votes must they have together, a tenth or a quarter?
+N047 · And if the board doesn't call any meeting? Mr. Pinto and two friends want one now, and not next year. How many votes must they have together, a tenth or a quarter?
 > 5 C: "members demand an EXTRA meeting ( section 100 ): at least ? of votes" · H: 4 s
 
 N048 · A tenth.
@@ -174,7 +174,7 @@ N052 · Once more, mixed up. Forty-five days, three months, twenty-one days. Whi
 N053 · Within forty-five days the meeting's held. Within three months they do it themselves. And within twenty-one days the board must call it.
 > 5 C: "45: meeting HELD · 3 MONTHS: members THEMSELVES · 21: board CALLS"
 
-N054 · And if the big ones are really treating the small ones badly? Do they go to the Registrar, or to the Tribunal?
+N054 · And if the big ones are really treating the small ones badly? Do they go to the Registrar of Companies, or to the National Company Law Tribunal?
 > 5 C: "OPPRESSION and mismanagement → complain to ?" · H: 4 s
 
 N055 · The Tribunal.
@@ -213,10 +213,10 @@ N063 · He's sold his shares, and eight months later the company's wound up. The
 N064 · Yes, up to one year. For debts from his time.
 > 7 C: "✓ within 1 YEAR, for debts from HIS time"
 
-N065 · And sometimes the name in the book isn't the real owner. The shares stand in the driver's name, and belong to Mr. Pinto. Must only the driver declare that, or both of them?
+N065 · One last duty. Sometimes the name in the register isn't the real owner. The shares stand in the driver's name, and belong to Mr. Pinto. Must only the driver declare that, or both of them?
 > 7 C: "name in the book ≠ real OWNER = BENEFICIAL interest → both must ?" · H: 4 s
 
-N066 · Both of them, within thirty days. Otherwise he can't claim any right.
+N066 · Both of them, within thirty days. Otherwise Mr. Pinto can't claim any right from these shares.
 > 7 C: "DECLARE within 30 DAYS ( section 89 )"
 
 N067 · And an individual who indirectly holds ten per cent or more has to declare it too. He's called a significant beneficial owner.

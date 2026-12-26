@@ -1,6 +1,6 @@
-# D12 · "Nobody Talked About a Wage" · CLASS EDITION (r1, with cue sheet)
+# D12 · "Nobody Talked About a Wage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r4: 8.5 / 8.5 / 9 / 9 · Gemini 3 r5: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D11.1 to D11.8 — partnership: relations of partners to one another, sections 9 to 17.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); her brother and partner Chandrappa (he); see `story_D.md` and `D_status.md`.
@@ -15,10 +15,10 @@
 N001 · Nagaveni counts the drawer twice. Five thousand's missing. That was me, says Chandrappa. My wage. I'm here from morning till night.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · And I? says Nagaveni. I press the oil, and nobody's paying me a wage.
+N002 · And what about me? says Nagaveni. I press the oil, and nobody's paying me a wage.
 > 1 S: an open cash drawer, a brother and a sister on either side of it
 
-N003 · They've put nothing on paper. Then the Act has an answer lying ready for each of their quarrels, and nearly every one of those answers is an exam question.
+N003 · They've put nothing on paper. Then the Partnership Act has an answer lying ready for each of their quarrels, and nearly every one of those answers is an exam question.
 > 1 C: "no DEED → the ACT's rules: WAGE? · PROFIT? · INTEREST? · who DECIDES? · may he do BUSINESS elsewhere?"
 
 
@@ -30,7 +30,7 @@ N004 · There are two kinds of rules. Most of them only count if the partners ha
 N005 · What do you owe your partner in any case? Work for the common good. Be honest and faithful to each other. And open the books.
 > 2 C: "ALWAYS ( section 9 ): greatest COMMON ADVANTAGE · JUST and FAITHFUL · TRUE ACCOUNTS and full information"
 
-N006 · And if a partner's died, does his daughter still get to see the accounts?
+N006 · And if a partner's died? His daughter comes and wants to see the accounts. May she?
 > 2 C: "LEGAL REPRESENTATIVE of a partner → accounts?" · H: 4 s
 
 N007 · Yes.
@@ -42,7 +42,7 @@ N008 · A partner cheats a customer in the name of the firm, and the firm has to
 N009 · The partner who cheated. Every rupee of it.
 > 2 C: "HE must INDEMNIFY the firm ( section 10 )"
 
-N010 · In the deed it says, for fraud nobody's liable. Does that count?
+N010 · Suppose they write in the deed, for fraud nobody's liable. Does that count?
 > 2 C: "deed: "no liability for FRAUD" → valid?" · H: 4 s
 
 N011 · No. That can't be signed away.
@@ -72,7 +72,7 @@ N017 · Blue. In everyday things the majority decides. But the third one must've
 N018 · Shall we stop with oil, and open a cinema? Two are for it.
 > 3 C: "from oil to a CINEMA, 2 against 1 → enough?" · H: 4 s
 
-N019 · No. That's another business. Here all of them have to want it.
+N019 · No. That's another business. Here all of them have to agree.
 > 3 C: "✗ change in the NATURE of the business: ALL"
 
 N020 · And who may look into the books?
@@ -264,7 +264,7 @@ N077 · No, she cannot. All partners must agree to change the nature of the busi
 N078 · Six short ones. One. Interest on a partner's loan, without a deed?
 > 9 C: "Q1. = ? %" · H: 4 s
 
-N079 · Six.
+N079 · Six per cent.
 > 9 C: "6 %"
 
 N080 · Two. How's the loss shared?

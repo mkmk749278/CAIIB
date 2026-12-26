@@ -47,7 +47,7 @@ N010 · Notice, call and term.
 
 ## Two papers with nearly the same name
 
-N011 · Next month we need more, and for longer. Then we write a paper and sell it. We promise, in three months you get five lakh from me. And today you pay me a little less for it. This is a certificate of deposit. A bank gives it out.
+N011 · Next month we need more, and for longer. Then we write a paper and sell it. We promise, in three months you get five lakh from me. And today you pay me a little less for it. This is a certificate of deposit. And it's a bank that issues it.
 > 3 C: "CERTIFICATE OF DEPOSIT (CD): issued by BANKS · at a discount"
 
 N012 · And when a big company does the same, without going to a bank at all, it is commercial paper. A C-D comes from a bank. A C-P comes from a company.
@@ -68,7 +68,7 @@ N016 · Now the extra rules, only for commercial paper. It needs a net worth of 
 N017 · It is issued through an agent, always a bank, the issuing and paying agent. The buyer's money must be there within four working days. And individuals together may not buy more than a quarter of it.
 > 3 C: "Through an ISSUING AND PAYING AGENT (IPA) · settlement within T+4 · individuals and HUFs together ≤ 25%"
 
-N018 · Now a guess, for I haven't told you this yet. Vikrant has bought a C-D from us, and wants a loan from us against it. Can he have it?
+N018 · Now take a guess, because I haven't told you this yet. Vikrant has bought a C-D from us, and wants a loan from us against it. Can he have it?
 > 3 C: "Loan against a CD → allowed?" · H: 5 s
 
 N019 · No. The RBI would have to allow it specially.
@@ -87,7 +87,7 @@ N023 · So what is a money market instrument? Everything from call money to comm
 > 3 C: "MONEY MARKET INSTRUMENTS: call, notice, term, repo, reverse repo, CD, CP, usance bill … ORIGINAL maturity up to 1 YEAR"
 
 N024 · Four sentences about commercial paper. One, in pieces of five lakh. Two, it runs up to three years. Three, the company needs a net worth of one hundred crore. And four, only finance companies may issue it. Which are right?
-> 3 C: "1. ₹5 lakh multiples · 2. up to 3 years · 3. net worth ₹100 crore · 4. only NBFCs → correct?" · H: 10 s
+> 3 C: "1. ₹5 lakh multiples · 2. up to 3 years · 3. net worth ₹100 crore · 4. only NBFCs → correct?" · H: 13 s
 
 N025 · The first and the third.
 > 3 C: "1 and 3"
@@ -170,7 +170,7 @@ N046 · These ninety have three pieces. The bank makes a list, for that it has f
 N047 · If the RBI is just trying to join the bank with a stronger one, it can take ninety days more. And if the bank recovers before the payment, and may pay everybody again, then the corporation does not have to pay.
 > 7 C: "+ up to 90 days (merger under way) · restrictions lifted before payment → no payment due"
 
-N048 · And if a bank is really closed, or is merged? Then it goes by months. Three months for the list, and two for the money.
+N048 · And if the bank is really closed for good, or merged with another one? Then it goes by months. Three months for the list, and two more for the money.
 > 7 C: "WINDING UP or merger scheme: list within 3 MONTHS + payment within 2 MONTHS"
 
 N049 · The corporation gets this money back from the bank later. Whoever is late with it pays two per cent above the repo rate. So there are two separate penalties—one for paying the premium late, and one for repaying the corporation late. Don't mix them up.
@@ -200,13 +200,13 @@ N055 · A normal bank has tier one capital of seven hundred crore, and a total e
 N056 · Four per cent. That is enough.
 > 8 C: "700 ÷ 17,500 = 4% ≥ 3.5%"
 
-N057 · And if a bank does slip, the RBI takes it by the hand early. This is prompt corrective action. Already on the first step there are two things that it must do. It may pay out less dividend. And the owners must bring money.
+N057 · And if a bank does slip, the RBI takes it by the hand early. This is prompt corrective action. Already on the first step it must do two things. It has to cut the dividend. And its owners have to bring in new capital.
 > 8 C: "PROMPT CORRECTIVE ACTION, Risk Threshold 1: limit on DIVIDEND / remittance · promoters bring in CAPITAL"
 
-N058 · One quick exam point from the reserves side before we move to bank profits: when a bank sorts what it owes, an overdue fixed deposit and an unpaid draft can be claimed any time, so they are demand liabilities, whereas staff security deposits are a time liability.
+N058 · Before we come to the profit, one small trap from the list of what a bank owes. An overdue fixed deposit and an unpaid draft can be claimed at any time, so they're demand liabilities. The security deposits of the staff are time liabilities.
 > 8 C: "NDTL: overdue FD, outstanding DD = DEMAND · staff security deposit = TIME · refinance from NABARD, SIDBI, NHB, EXIM: not in NDTL · securities pledged under repo: not SLR"
 
-N058a · Two small things are left out of the count. Money that a bank gets from NABARD as refinance is not in it. And a bond that it has given away in a repo does not count for its S-L-R.
+N058a · And two things are left out when the bank counts its reserves. Money that a bank gets from NABARD as refinance is not in it. And a bond that it has given away in a repo does not count for its S-L-R.
 > 8 C: "NOT in NDTL: refinance from NABARD, SIDBI, NHB, EXIM · NOT for SLR: securities given in a REPO"
 
 

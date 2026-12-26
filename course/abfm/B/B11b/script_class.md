@@ -1,6 +1,6 @@
 # B11b · "Two Roads to the Same House: The Value of a Project Abroad" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/7.5/8.5/8; r2 Gemini 1 8/7.5/9/8.5; r3 Gemini 1 7/7/8.5/8; r4 Gemini ? 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r4), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r5: 8 / 8 / 9 / 9 · Gemini 1 r7: 8.5 / 8 / 9 / 9; their points mended
 - Syllabus: B4.2, B4.3 — International projects: home and foreign currency approach; blocked funds; discount rates across borders.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Agumbe Rain Instruments, Agumbe (Meghana, Oscar).
@@ -12,7 +12,7 @@
 
 ## Two pencils
 
-N001 · Red for dollars, blue for rupees. Dattatreya has sharpened both pencils, and laid a sheet across the table that hangs down on both sides. Now nobody may say a word, he says, until I've drawn the house.
+N001 · Red for dollars, blue for rupees. Dattatreya has sharpened both pencils, and laid a sheet across the table that hangs down on both sides. Now nobody speaks a word, he says, until I've drawn the house.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · The house is one single number. What is the factory in Kenya worth today, in rupees?
@@ -42,7 +42,7 @@ N007 · Blue first. Change each payment into rupees, at the rate of its own year
 N008 · Today, a million times ninety. Nine crore go out.
 > 3 B: "Today: 10 lakh × 90 = −₹9 crore"
 
-N009 · The first year, six hundred thousand times ninety-three forty-six. How much is that in crores?
+N009 · The first year, six hundred thousand times ninety-three point four six. How much is that in crores?
 > 3 C: "6 lakh × 93.46 = ?" · H: 10 s
 
 N010 · Five point six one crore. And in the second year six point three one.
@@ -162,7 +162,7 @@ N043 · Nine lakh fifty-one thousand.
 N044 · And behind the fence lie two lakh each year. After four years eight lakh. Divided by one point one, four times, that is five lakh forty-six thousand today.
 > 7 B: "2 × 4 = 8 lakh · 8 ÷ 1.4641 = ₹5.46 lakh"
 
-N045 · And the other money was worth nine lakh fifty-one. Together?
+N045 · And the free money was worth nine lakh fifty-one thousand. Together?
 > 7 C: "9.51 + 5.46 = ?" · H: 9 s
 
 N046 · Fourteen lakh ninety-seven thousand.
@@ -225,7 +225,7 @@ N062 · A cheap loan which the government over there gives only for this factory
 
 ## Case: Agumbe Rain Instruments
 
-N063 · A case, five marks. We go to where it rains most. Meghana wants to build in Texas. Two million dollars. The dollar stands at eighty. Oscar has worked out everything in dollars.
+N063 · A case, five marks. We go to where it rains most. Meghana has a firm in Meghalaya, and wants to build a second one in Texas. Two million dollars. The dollar stands at eighty. Oscar has worked out everything in dollars.
 > 10 C: "Case · Agumbe Rain Instruments · outlay USD 20 lakh · spot ₹80 · Meghana, Oscar"
 
 N064 · Question one. In dollars, the net present value is one hundred and fifty thousand. In rupees?
@@ -261,7 +261,7 @@ N073 · From the fifth.
 
 ## Six with two pencils
 
-N074 · Red or blue?
+N074 · Six short ones, about the red road and the blue one.
 > 11 S: a red and a blue pencil
 
 N075 · One. Convert at forward rates, discount at home. Which approach?

@@ -5,13 +5,9 @@
 "ABFM_LISTEN_B09c": [
 "5"
 ],
-"ABFM_LISTEN_B11b": [
-"3"
+"ABFM_LISTEN_C04": [
+"1"
 ],
-"ABFM_LISTEN_B12": [
-"5"
-],
-"ABFM_LISTEN_C04": [],
 "ABFM_LISTEN_C04b": [
 "4"
 ],
@@ -22,26 +18,11 @@
 "ABFM_LISTEN_D09": [
 "3"
 ],
-"ABFM_LISTEN_D12": [
-"5"
-],
-"ABFM_LISTEN_D14b": [
-"5"
-],
 "ABFM_LISTEN_D15": [
-"5"
-],
-"ABFM_LISTEN_D22": [
-"3"
-],
-"ABFM_LISTEN_D26": [
 "5"
 ],
 "BRBL_LISTEN_A02": [
 "3"
-],
-"BRBL_LISTEN_A11": [
-"5"
 ],
 "BRBL_LISTEN_A13": [
 "1"
@@ -55,9 +36,6 @@
 "BRBL_LISTEN_B07": [
 "1"
 ],
-"BRBL_LISTEN_B18": [
-"4"
-],
 "BRBL_LISTEN_C02": [
 "4"
 ],
@@ -67,26 +45,8 @@
 "BRBL_LISTEN_C07": [
 "1"
 ],
-"BRBL_LISTEN_C30b": [
-"5"
-],
-"BRBL_LISTEN_D01b": [
-"5"
-],
 "BRBL_LISTEN_D02": [
 "1"
-],
-"BRBL_LISTEN_D02b": [
-"4"
-],
-"BRBL_LISTEN_D07": [
-"5"
-],
-"BRBL_LISTEN_D08": [
-"5"
-],
-"BRBL_LISTEN_D08b": [
-"5"
 ],
 "BRBL_LISTEN_D10": [
 "3"
@@ -94,24 +54,12 @@
 "BRBL_LISTEN_D11": [
 "5"
 ],
-"BRBL_LISTEN_D12": [
-"5"
-],
 "BRBL_LISTEN_D13": [],
-"BRBL_LISTEN_D16": [
-"5"
-],
 "BRBL_LISTEN_D17": [
 "1"
 ],
 "BRBL_LISTEN_D20": [
 "5"
-],
-"BRBL_LISTEN_D21": [
-"1"
-],
-"BRBL_LISTEN_D23b": [
-"1"
 ],
 "BRBL_LISTEN_D24": [
 "5"

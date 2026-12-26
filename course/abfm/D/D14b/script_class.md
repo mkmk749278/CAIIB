@@ -1,6 +1,6 @@
-# D14b · "The Toolbox With Strange Names" · CLASS EDITION (r1, with cue sheet)
+# D14b · "The Toolbox With Strange Names" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 8 / 9 / 8.5 · Gemini 3 r5: 8 / 8 / 9 / 9; their points mended
 - Syllabus: D4.9 — tools and techniques of AI: machine learning, search, language, probability, pipelines, testing a model.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -87,10 +87,10 @@ N021 · He's angry.
 N022 · And if the letter's only a photo, another tool reads the letters off the picture first. That's optical character recognition, O-C-R. Marking the parts of speech has been asked as a separate exam question—it is called POS tagging. And finding the mood is called sentiment analysis. A bank lets it run over its complaints. What does it want to find?
 > 4 C: "POS TAGGING = noun, verb, adjective · SENTIMENT ANALYSIS on complaints → finds ?" · H: 5 s
 
-N023 · Who's furious, and has to be rung up first.
+N023 · Which customers are furious, and have to be called back first.
 > 4 C: "the ANGRY ones first"
 
-N024 · You know the old doctor with his rules already. An expert system. It has two parts inside: the rules, and a motor that applies them, called the inference engine. This inference engine can run in two directions.
+N024 · You know the old doctor with his rules already. An expert system. It has two parts inside: the rules, and a piece of software that applies them, called the inference engine. This inference engine can run in two directions.
 > 4 C: "EXPERT SYSTEM: KNOWLEDGE BASE ( rules ) + INFERENCE ENGINE"
 
 N025 · Forwards, there's fever and a rash, so what is it? Backwards, the doctor thinks of one illness first, and then looks whether the signs fit. A program suspects a broken fan, and checks one sign after the other. Which direction is that?
@@ -123,7 +123,7 @@ N032 · Thirty-two. Only every third alarm is real. Because mould is rare. The s
 N033 · This way of counting is called Bayes' theorem. With new information, you correct what you believed before. A net of many such guesses is a Bayesian network.
 > 5 C: "BAYES' THEOREM: old belief + new evidence → corrected chance · BAYESIAN NETWORK"
 
-N034 · And something that sounds similar and is different. Is this customer tall? Yes and no don't fit here. He's rather tall, let's say zero point seven. That's fuzzy logic.
+N034 · Now to an idea that sounds like chance, and is something else. Is this customer tall? Yes and no don't fit here. He's rather tall, let's say zero point seven. That's fuzzy logic.
 > 5 C: "FUZZY LOGIC: truth in DEGREES, 0 to 1 ( "rather high risk" = 0.7 )"
 
 N035 · Will it rain tomorrow, with thirty percent? Is the water rather warm, zero point six? Which one is fuzzy?
@@ -150,7 +150,7 @@ N040 · Google has a ready-made one for that. You know TensorFlow, the tool of t
 N041 · It does more, it runs the whole chain, from the data to sending it out.
 > 6 C: "✗ the WHOLE production pipeline"
 
-N042 · The second name. Imagine that every step of the chain sits in its own steel box, like on a ship. In the box is everything it needs. You can put it on any ship, it always works the same. Such a box is called a container.
+N042 · The second tool comes from the harbour. Imagine that every step of the chain sits in its own steel box, like on a ship. In the box is everything it needs. You can put it on any ship, it always works the same. Such a box is called a container.
 > 6 C: "CONTAINER ( DOCKER ): a step packed with all it needs · runs the same everywhere"
 
 N043 · And Kubeflow puts these boxes into the right order. What do you gain by boxes? You can carry them elsewhere, so they're portable. You get the same result every time, so they're reproducible. And if you need more, you put more boxes there, so they're scalable.
@@ -162,7 +162,7 @@ N044 · A year later the auditor runs the same step again. Which of the three wo
 N045 · Reproducible. He must get the same result.
 > 6 C: "REPRODUCIBLE"
 
-N046 · And you still know the shelf, AI Hub. Two advantages of it were asked four times. On the shelf lies good material that Google built itself, open for everybody. And there's a locked drawer in it. For whom?
+N046 · And the third is a shelf, you know it already, AI Hub. Two advantages of it were asked four times. On the shelf lies good material that Google built itself, open for everybody. And there's a locked drawer in it. For whom?
 > 6 C: "AI HUB: 1 good ML parts BUILT BY GOOGLE, public · 2 a PRIVATE, secure place for ?" · H: 5 s
 
 N047 · For your own firm. You can share your parts among yourselves, and nobody else sees them. Free courses, or hardware? No. That's what the wrong options say.
@@ -180,11 +180,11 @@ N049 · The old way is called Apriori. It writes down all possible pairs first, 
 N050 · The clever way packs all the bills into one tree, and reads the pairs off it. It makes no list of candidates. F-P-Growth.
 > 7 C: "FP-GROWTH: packs the data into a FREQUENT PATTERN TREE · NO candidate list"
 
-N051 · Now both ways side by side. One makes a list of candidates, round after round. The other builds a compressed tree, without any candidates. What's each one called?
+N051 · Now both ways side by side, Apriori and F-P-Growth. One makes a list of candidates, round after round. The other builds a compressed tree, without any candidates. Which one is faster when there are millions of bills?
 > 7 C: "compressed tree, no candidate generation = ?" · H: 7 s
 
-N052 · Apriori makes the list. F-P-Growth builds the tree.
-> 7 C: "APRIORI: candidate lists · FP-GROWTH: compressed tree"
+N052 · F-P-Growth. Apriori has to read all the bills again for every new list. The tree only needs two readings.
+> 7 C: "F-P-GROWTH: 2 scans, a TREE, no candidates · APRIORI: many scans, CANDIDATE lists"
 
 
 ## Two honest numbers
@@ -235,7 +235,7 @@ N066 · Supervised, classification.
 > 9 C: "SUPERVISED · CLASSIFICATION"
 
 N067 · Four. Which tool puts the containers in order, and what are the three advantages?
-> 9 C: "Q4. = ? · 3 advantages" · H: 7 s
+> 9 C: "Q4. = ? · 3 advantages" · H: 10 s
 
 N068 · Kubeflow Pipelines. Portable, reproducible, scalable.
 > 9 C: "KUBEFLOW · PORTABLE · REPRODUCIBLE · SCALABLE"

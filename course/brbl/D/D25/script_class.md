@@ -24,22 +24,22 @@ N003 · The board leads the company, that's right. But there are things so large
 
 ## How it meets
 
-N004 · A new company. Within how many days must the board sit together for the first time? Thirty.
+N004 · Before we get to the shed, let's see how a board has to meet at all. A new company's born today. Within how many days must its board sit together for the first time? Thirty.
 > 2 C: "30 DAYS ( section 173 )"
 
-N006 · And after that, how often in the year? Four times.
-> 2 C: "120 DAYS"
+N006 · And after that it meets at least four times a year.
+> 2 C: "at least 4 MEETINGS a year"
 
-N007 · And never more than how many days between two of them? A hundred twenty.
+N007 · And between two meetings there may never be more than a hundred twenty days.
 > 2 C: "120 DAYS"
 
 N009 · Small companies and one-person companies only need two, one in each half of the year.
 > 2 C: "SMALL, ONE PERSON, dormant: 1 in each HALF year"
 
-N010 · How many days before do you invite them? Seven.
+N010 · Every director gets a notice, seven days before.
 > 2 C: "7 DAYS · urgent: shorter, with an INDEPENDENT director present"
 
-N011 · If it's urgent, less, but then an independent one has to be there.
+N011 · If it's urgent, it may be shorter. But then an independent director has to be there, one who has no money and no family in the company. He's the one who can say stop.
 > 2 C: "7 DAYS · urgent: shorter, with an INDEPENDENT director present"
 
 N012 · And how many have to be there so that it counts? A third of them, or two, whichever's more.
@@ -63,16 +63,16 @@ N017 · Mrs. Fernandes joins in by video from Toronto. Does she count?
 N018 · Yes.
 > 2 C: "✓"
 
-N019 · Can the board decide without a meeting, by sending the paper round? That's called a resolution by circulation.
-> 2 C: "decide by CIRCULATING a paper → allowed?" · H: 4 s
+N019 · Can the board decide without a meeting, by sending the paper round? That's called a resolution by circulation. For small things, yes, if more than half say yes. But if some of them want to talk about it, there has to be a meeting. How many are enough for that, a third or a half?
+> 2 C: "by CIRCULATION: ✓ if the majority agrees · who can demand a MEETING: 1/3 or 1/2?" · H: 4 s
 
-N020 · Yes, small ones. If more than half say yes. But if a third want a meeting, then there has to be one.
+N020 · A third.
 > 2 C: "✓ majority agrees · 1/3 may demand a MEETING ( 175 )"
 
-N021 · But the weighty ones only at the table. New shares, borrowing, lending, the accounts.
+N021 · The weighty things go only to the table. New shares, borrowing, investing, lending, and the yearly accounts.
 > 2 C: "only in a MEETING ( 179 ): issue SHARES · BORROW · LEND · INVEST · approve ACCOUNTS"
 
-N022 · Three of these it may delegate to a manager. Borrowing, investing, lending. The accounts, may it hand those on?
+N022 · Three of these the board may hand on to a manager. Borrowing, investing, lending. And the accounts, may it hand those on?
 > 2 C: "may DELEGATE: borrow, invest, lend · ACCOUNTS?" · H: 4 s
 
 N023 · No.
@@ -153,28 +153,28 @@ N046 · The buy-back.
 
 ## Giving away
 
-N047 · A temple asks for a gift, a school, a party. For good causes the board may give a part of the average profit by itself. Up to five per cent, or up to ten?
+N047 · So much for the large things. Now the company wants to give money away. A temple asks for a donation, a school asks, and a political party asks. For a good cause the board may give by itself, up to a part of the average profit of three years. Is that five per cent, or ten?
 > 4 C: "CHARITY: board alone up to ? % of average profit of 3 years" · H: 4 s
 
 N048 · Five.
 > 4 C: "5 % · above: members, ORDINARY resolution"
 
-N049 · For a political party it's seven and a half. But a company that's two years old?
-> 4 C: "POLITICAL PARTY: up to 7.5 % · company 2 YEARS old? · GOVERNMENT company?" · H: 5 s
+N049 · For a political party it's seven and a half. But the company must be at least three years old. So may a Government company that's ten years old give something?
+> 4 C: "POLITICAL PARTY: up to 7.5 % · company at least 3 YEARS old · GOVERNMENT company?" · H: 5 s
 
-N050 · May not. And a Government company may never.
+N050 · No. A Government company may never, however old it is.
 > 4 C: "✗ under 3 YEARS · ✗ GOVERNMENT company"
 
-N051 · And for the soldiers?
+N051 · And for the soldiers, for the National Defence Fund? Is there a limit?
 > 4 C: "NATIONAL DEFENCE FUND → limit?" · H: 4 s
 
-N052 · As much as it wants.
+N052 · No limit. As much as it wants.
 > 4 C: "NO limit"
 
 
 ## Near to their own pocket
 
-N053 · Raghu needs a car. The company could lend him six lakh. May it?
+N053 · Those were gifts to strangers. Now it gets near to the board's own pocket. Raghu's a director, and he needs a car. The company could lend him six lakh. May it?
 > 5 C: "company LENDS to its own DIRECTOR → allowed?" · H: 4 s
 
 N054 · As a rule, no. Not to him, and not to his wife or his firm.
@@ -222,16 +222,16 @@ N067 · Then it needs no special consent.
 
 ## Money for going
 
-N068 · Another company buys Tengina, and Raghu loses his office and is offered compensation. May he simply take it?
+N068 · And the last thing near the pocket is goodbye money. Suppose another company buys Tengina one day. Raghu loses his office, and is offered compensation. May he simply take it?
 > 6 C: "payment for LOSS OF OFFICE when the company is sold → may just take it?" · H: 4 s
 
-N069 · Only if the members know it, and agree. Otherwise he only holds it for them.
+N069 · Only if the members know it, and agree. Otherwise the money isn't his. He holds it in trust for the company, and has to give it back.
 > 6 C: "✗ needs GENERAL MEETING approval · else held in TRUST"
 
 N070 · Can every director get something like that, or only the ones who really run the company?
 > 6 C: "who can get it: EVERY director?" · H: 4 s
 
-N071 · Only the managing director, the whole-time one and the manager.
+N071 · Only the managing director, the whole-time director and the manager.
 > 6 C: "only MD, WHOLE-TIME director, MANAGER ( 202 )"
 
 N072 · The limit is three years, or the rest of his term, whichever is shorter. Raghu had four more years. For how many years can he be paid at the most?
@@ -259,15 +259,15 @@ N078 · Three.
 > 7 B: "3"
 
 N079 · Two. It wants to borrow eighteen crore. Is the board enough?
-> 7 B: "Q2. limit 10 + 6 + 4 = ?" · H: 6 s
+> 7 B: "Q2. limit 10 + 6 + 4 = ?" · H: 10 s
 
-N080 · Twenty. Yes.
+N080 · Ten and six and four are twenty. Eighteen is less. So yes, the board is enough.
 > 7 B: "20 ✓"
 
-N081 · Three. Its first meeting was in January, the next is in June. Is that in time?
-> 7 C: "Q3. = ?" · H: 4 s
+N081 · Three. It sat together in the middle of January, and the next time at the end of June. Is that in time?
+> 7 C: "Q3. = ?" · H: 7 s
 
-N082 · Too late. A hundred twenty days.
+N082 · Too late. That's more than a hundred twenty days.
 > 7 C: "✗ 120 DAYS"
 
 N083 · Four. It wants to lend Meenakshi, a director, ten lakh. May it?
@@ -333,5 +333,5 @@ N100 · Within thirty days, then four times, never more than a hundred twenty ap
 N101 · When did you last have to say, I've got an interest in this myself?
 > 9 C: "Your task: 1 decision in which YOU had an INTEREST"
 
-N102 · Kavya's twenty now, and she's looked at all this very closely. Two books, a board, a notice for everything. I'd like to do graphics with a friend, she says. Isn't there something in between? Not a firm where I lose my house. And not this.
+N102 · Kavya, the girl who once bought the copra, is twenty now, and she's looked at all this very closely. A board, a register, a notice for everything. I'd like to do graphics with a friend, she says. Isn't there something in between? Not a firm where I lose my house. And not this.
 > 9 C: "Next time: the LLP: partners without that fear"

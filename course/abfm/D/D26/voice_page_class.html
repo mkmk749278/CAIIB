@@ -1,0 +1,150 @@
+<title>D26 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D26 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D26/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Seven files + The ticket + The cake after the merger + Money promised beforehand + Boxes made of bamboo + The quick round + Forty thousand kilos of chillies (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "The tea's gone cold. Kabir's reading the warrant file, and his lips are moving. Eleven dollars fifty, he says. That's in here nine times. Write it on your hand, says Swathi. That's what I do. First your homework. A hundred twenty shares, thirty belong to the sponsor. More than sixty are needed. How many from the public in America, and how many in GIFT City? More than thirty in America. More than forty-five in GIFT City. And now the last class of this paper. Eleven dollars fifty came nine times. Today, the ticket with this number, the cake after the merger, and which contract says what. The ticket's called a warrant. With it you may buy a share later at a fixed price. The share cost ten dollars at the listing. The price on the ticket's fifteen percent above that. How much is it? Eleven dollars fifty. Now the exam asks this in every way that there is. What's the price measured by? By the profit of the firm? By the price on the day of the merger? Or by the price at the listing? By the price at the listing, usually with fifteen percent on top. And when's it fixed? Also at the listing, not later. In GIFT City it only says that it may not be below the listing price. You can't use a ticket at once. First the merger has to be done, and thirty days must have passed after it. And a year must have passed since the listing. And it lasts for five years after the merger. If there's no merger? Nothing at all. Not a cent from the box. The share stands at sixteen dollars. What is your warrant worth? Four dollars fifty. And if the share stands at nine? Then you leave it in the drawer. Nobody pays eleven fifty for something that costs nine. If the share rises above eighteen for a while, the company may call the tickets in. Then you have to use them. But the sponsor's own tickets are usually left out of that. There is also a cashless exercise option, where you do not pay any cash. The share's at twenty. Instead of paying eleven fifty, you say, give me the difference in shares. Eight dollars fifty out of twenty. How many shares is that per ticket? Zero point four two five. So for a thousand tickets you get four hundred twenty-five shares, and you pay no cash. Check it. Four hundred twenty-five times twenty is eight thousand five hundred. And a thousand times eight fifty? The same. You divide by the price of the share, not by eleven fifty. Now to the cake. On the day of the listing twenty million shares go to the public. The sponsor gets five million for almost nothing. How many percent does he have? Twenty. That's why everybody says twenty percent. Compared with the public's shares, it'd be twenty-five. Don't mix that up. So after the listing. Sponsor and public, how much each? Twenty and eighty. After the merger the cake has four pieces. The largest goes to those to whom the firm belonged before. Then the public that's stayed. Then the sponsor. And the fourth? The PIPE investors. And above it hang the tickets, like a cloud. If they're used, every piece gets smaller. And now you calculate why so many look sadly at such shares. In the box are two hundred million, twenty million public shares, five belong to the sponsor. Lawyers and banks cost ten million. Nobody leaves. How much money's behind each share? Seven dollars sixty. And you paid ten. Now eighty percent of the public take their money. Four million shares stay, with forty million dollars. The ten million in fees stays the same, and so do the sponsor's five million shares. What's behind each share now? Three dollars thirty-three. Whoever stayed has only a third of his money left behind each share. What's the reason? Two things that don't get smaller when the others leave. The sponsor's shares and the fees. In accounting there's one more trap. Many SPAC warrants have complex terms, so accounting rules book them as a liability rather than equity, and revalue them every three months. When the share price rises, this debt grows. So the firm shows a loss just when its share does well. How do you protect yourself against an empty box? You find a buyer beforehand. Right at the listing, when nobody knows yet which firm it'll be, a large fund signs. If there's a merger, I'll buy shares for twenty million at ten dollars. How is this early agreement different from a PIPE? Think about timing: when does a PIPE investor sign? Late, when the firm's known. The forward purchase is early, and blind. And if you go to one of the public and say, please don't take your money out, I'll give you some of my shares for it? That exists, too. A non-redemption agreement. A fund signs on the day of the listing. A fund signs three weeks before the merger. A fund promises to stay. Give me the three names. Forward purchase, PIPE, non-redemption. Kabir lays the files in a row. In the first is the underwriting agreement with the bank, covering price, fee, and the green shoe. That's the thing I promised you. When demand exceeds the shares on offer, the bank may issue up to fifteen percent more. The issue's a hundred lakh shares. How many more at most? Fifteen lakh. And what for? If the price falls in the first days, the bank buys back and holds it up. In India for thirty days. In the exam one answer said, investors may sell before the listing. Another one said, the listing price is guaranteed. Is either of them right? Both wrong. It's an option to sell more, so that the price stays calm. The second file, the trust agreement, says what may happen with the box. The third, the warrant agreement, is about the tickets, with the eleven fifty. The fourth's a letter. In it the sponsor and his people promise three things. We vote yes. We take nothing out of the box. And we don't sell for a year. And a fourth thing. If a printer wasn't paid, and wants to get at the box, the sponsor pays it himself. The exam asks, with whom does the SPAC sign this letter? With the State? With the target? Or with its sponsor and its directors? With the sponsor, its officers and directors. In the fifth file, the sponsor buys his own private warrants, and that cash pays the SPAC's running costs. The sixth file is an office services agreement that pays a small monthly rent for the sponsor's office. Does he get a salary, too? No. His wages are the cheap shares. And the seventh is the oldest, the birth paper. What the company's for, how long it's got, who may get his money back. You still know its name? Certificate of incorporation. In the exam it's also called the charter. Eleven fifty, the locked box, the promise to vote yes, and the green shoe: can you match each one to its file number from one to four? Three, two, four, one. A case, five marks, the last one. Kamrup Bio Boxes makes packing out of bamboo. Pranjal founded it, Nabanita advises him. The Brahma Valley SPAC wants to join. It's got a hundred million dollars, ten million public shares, two and a half million belong to the sponsor. The fees are six million. One. How many percent belong to the sponsor? Twenty. Two. Three quarters of the public take their money. Two and a half million shares stay, with twenty-five million dollars. How much money's behind each share? Three dollars eighty. Three. At the listing, a fund signed that it'd buy for twenty million. What's that called? Forward purchase agreement. Four. Later the share stands at twenty-three dollars. Nabanita has two hundred tickets, and doesn't want to pay. How many shares does she get? Exactly a half per ticket. A hundred shares. Five. A printer wants a million out of the box. Who pays, and in which file does it say so? The sponsor. In the sponsor letter. Six short ones, the last ones of this paper. One. The usual price on a ticket? Eleven dollars fifty. Two. When's it fixed? At the listing. Three. Up to how many percent more by the green shoe? Fifteen. Four. Signs early, target unknown? Forward purchase agreement. Five. After the listing, how much does the public hold? Eighty percent. Six. Which file is about the locked box? The trust agreement. Tell me the last picture. The ticket, the cake, and the seven files. Eleven fifty, that's fifteen percent above the listing, and nothing without a merger. The cake's for the old owners, the public, the sponsor and the fresh money. And there's a file for the bank, one for the box and one for the ticket. And a letter from the sponsor. You've been through the whole paper now, from the first meeting in a factory to the last contract in New York. Go back to the one class in which you hesitated most, and do its quick round once more. Yazhini deletes the seven files. In the yard a lorry's being loaded, forty dryers for Kochi. She closes the flap herself. And you, she says to Swathi, you came here because a loan didn't fit. Does it fit now? Swathi takes a red chilli out of a crate and breaks it. It snaps. It does, she says. All the best for your exam."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

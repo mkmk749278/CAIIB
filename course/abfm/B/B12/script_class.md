@@ -1,6 +1,6 @@
 # B12 · "Selling to Yourself: Judging Projects Abroad and Transfer Pricing" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/8/9; r2 Gemini 5 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8.5 / 8.5 / 9 / 9 · Gemini 3 r5: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: B4.10 to B4.13 — International capital budgeting: issues, three-stage appraisal, adjusted present value, transfer pricing.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Kumaraparvatha Filters, Subrahmanya (Usha, Naushad).
@@ -73,7 +73,7 @@ N018 · Third stage, one looks from high above, at the whole family. Lost export
 > 3 C: "STAGE 3: the WHOLE GROUP, worldwide · with the project minus without it"
 
 N019 · Twenty-seven point eight, seventy, thirty-seven point eight. I've mixed them up. Which stage does the first number belong to?
-> 3 C: "27.8 · 70 · 37.8 → 27.8 = stage?" · H: 6 s
+> 3 C: "27.8 · 70 · 37.8 → 27.8 = stage?" · H: 9 s
 
 N020 · The third, the whole group.
 > 3 C: "STAGE 3"
@@ -102,13 +102,13 @@ N026 · You don't. You take it apart, and add the financing side effects one by 
 N027 · The first brick is the naked business. As if Shailaja had no debts at all. Here it comes out at minus twenty lakh.
 > 4 B: "1 BASE CASE, all EQUITY: −₹20 lakh"
 
-N028 · A bad business? Wait. The second brick, the tax that is saved because the machines are written off. Twelve. The third, the tax that interest saves. Eight.
+N028 · A bad business? Wait. The second brick is the tax that she saves because the machines are depreciated. Twelve. The third is the tax that the interest saves. Eight.
 > 4 B: "2 DEPRECIATION tax shield +12 · 3 INTEREST tax shield +8"
 
 N029 · The fourth is the cheap loan. A crore for one year, at two per cent. Normally she would pay ten. So how much is this favour worth? After a year she pays back one hundred and two lakh. Discount that at the normal ten per cent. What's that worth today?
 > 4 C: "CONCESSIONARY loan ₹100 lakh, 2%, 1 year · normal rate 10%" · H: 18 s
 
-N030 · Ninety-two point seven three. She got a hundred, and gives back only ninety-two point seven three in today's money. A present of seven point two seven.
+N030 · One hundred two by one point one is ninety-two point seven three. She got a hundred, and gives back only ninety-two point seven three in today's money. A present of seven point two seven.
 > 4 B: "102 ÷ 1.10 = 92.73 · 100 − 92.73 = +7.27"
 
 N031 · And the last brick is taken away. The costs of raising the loan, one lakh.
@@ -126,7 +126,7 @@ N034 · One also sees at once where the value comes from. Not from the pumps, bu
 N035 · The man who made this for projects abroad is called Donald Lessard. Nineteen eighty-five.
 > 4 C: "DONALD LESSARD, 1985: APV for cross-border projects"
 
-N036 · A trap. The outlay already stands in the first brick. Does one subtract it once more at the end?
+N036 · A trap. The cost of the factory is already taken off in the first brick. Does one subtract it once more at the end?
 > 4 C: "Base-case NPV already net of outlay → subtract again?" · H: 5 s
 
 N037 · No.
@@ -225,7 +225,7 @@ N064 · So that nobody pays for the waste of the other.
 
 ## Case: Kumaraparvatha Filters
 
-N065 · Now a five-mark case, from the foot of the mountain. Usha makes filters. Her subsidiary in Oman earns two hundred lakh a year.
+N065 · Now a five-mark case, with both halves of today in it. Usha makes filters. Her subsidiary in Oman earns two hundred lakh a year.
 > 8 C: "Case · Kumaraparvatha Filters, Subrahmanya · Usha, Naushad · subsidiary profit ₹200 lakh"
 
 N066 · In this example the tax there is ten per cent. Three quarters of what's left may be sent home. And on that, the withholding tax is four per cent.
@@ -240,11 +240,11 @@ N068 · A hundred and eighty.
 N069 · Question two. What arrives at Usha's?
 > 8 C: "2. Stage 2?" · H: 18 s
 
-N070 · A hundred twenty-nine point six.
+N070 · Three quarters of a hundred and eighty is a hundred thirty-five. Less four per cent, a hundred twenty-nine point six.
 > 8 B: "180 × 75% = 135 · 135 − 4% (5.4) = ₹129.6 lakh"
 
-N071 · Question three. Naushad has worked out, base case fifteen, tax shields nine, a cheap loan worth four, issue costs two. The A-P-V?
-> 8 C: "3. 15 · +9 · +4 · −2 → APV?" · H: 9 s
+N071 · Question three. For another project, her finance man Naushad has worked out four bricks. base case fifteen, tax shields nine, a cheap loan worth four, issue costs two. The A-P-V?
+> 8 C: "3. 15 · +9 · +4 · −2 → APV?" · H: 13 s
 
 N072 · Twenty-six lakh.
 > 8 B: "15 + 9 + 4 − 2 = ₹26 lakh"

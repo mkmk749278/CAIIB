@@ -1,6 +1,6 @@
-# D26 · "Eleven Dollars Fifty" · CLASS EDITION (r1, with cue sheet)
+# D26 · "Eleven Dollars Fifty" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r3: 9 / 9 / 9.5 / 9.5 · Gemini 1 r5: 8 / 9 / 9 / 9; their points mended
 - Syllabus: D7.8, D7.10, D7.11, D7.12 — SPAC capital structure, warrants, forward purchase agreements, documents.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -12,7 +12,7 @@
 
 ## Seven files
 
-N001 · The tea's gone cold. Kabir's reading file number two, and his lips are moving. Eleven dollars fifty, he says. That's in here nine times.
+N001 · The tea's gone cold. Kabir's reading the warrant file, and his lips are moving. Eleven dollars fifty, he says. That's in here nine times.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Write it on your hand, says Swathi. That's what I do.
@@ -105,7 +105,7 @@ N028 · Seven dollars sixty. And you paid ten.
 N029 · Now eighty percent of the public take their money. Four million shares stay, with forty million dollars. The ten million in fees stays the same, and so do the sponsor's five million shares. What's behind each share now?
 > 3 B: "80% redeem: ( 40 − 10 ) ÷ ( 4 + 5 ) = ?" · H: 16 s
 
-N030 · Three dollars thirty-three. Whoever stayed has a third of his money left behind his share.
+N030 · Three dollars thirty-three. Whoever stayed has only a third of his money left behind each share.
 > 3 B: "30 ÷ 9 = 3.33"
 
 N031 · What's the reason? Two things that don't get smaller when the others leave.
@@ -120,7 +120,7 @@ N033 · In accounting there's one more trap. Many SPAC warrants have complex ter
 
 ## Money promised beforehand
 
-N034 · How do you protect yourself against an empty box? You find somebody before. Right at the listing, when nobody knows yet which firm it'll be, a large fund signs. If there's a merger, I'll buy shares for twenty million at ten dollars.
+N034 · How do you protect yourself against an empty box? You find a buyer beforehand. Right at the listing, when nobody knows yet which firm it'll be, a large fund signs. If there's a merger, I'll buy shares for twenty million at ten dollars.
 > 4 C: "FORWARD PURCHASE AGREEMENT ( FPA ): signed AT or BEFORE the IPO, target unknown · buys at the merger"
 
 N035 · How is this early agreement different from a PIPE? Think about timing: when does a PIPE investor sign?
@@ -156,7 +156,7 @@ N043 · In the exam one answer said, investors may sell before the listing. Anot
 N044 · Both wrong. It's an option to sell more, so that the price stays calm.
 > 5 C: "✗ ✗ · an OVER-ALLOTMENT option for STABILISATION"
 
-N045 · The second file, the trust agreement, says what may happen with the box. The third is about the tickets, with the eleven fifty.
+N045 · The second file, the trust agreement, says what may happen with the box. The third, the warrant agreement, is about the tickets, with the eleven fifty.
 > 5 C: "2 TRUST AGREEMENT: the locked box · 3 WARRANT AGREEMENT: price, dates"
 
 N046 · The fourth's a letter. In it the sponsor and his people promise three things. We vote yes. We take nothing out of the box. And we don't sell for a year.
@@ -226,19 +226,19 @@ N065 · The sponsor. In the sponsor letter.
 ## The quick round
 
 N066 · Six short ones, the last ones of this paper. One. The usual price on a ticket?
-> 7 C: "Q1. = ?" · H: 3 s
+> 7 C: "Q1. = ?" · H: 4 s
 
 N067 · Eleven dollars fifty.
 > 7 C: "11.50 DOLLARS"
 
 N068 · Two. When's it fixed?
-> 7 C: "Q2. = ?" · H: 3 s
+> 7 C: "Q2. = ?" · H: 4 s
 
 N069 · At the listing.
 > 7 C: "AT THE IPO"
 
 N070 · Three. Up to how many percent more by the green shoe?
-> 7 C: "Q3. = ?" · H: 3 s
+> 7 C: "Q3. = ?" · H: 4 s
 
 N071 · Fifteen.
 > 7 C: "15%"
@@ -250,13 +250,13 @@ N073 · Forward purchase agreement.
 > 7 C: "FPA"
 
 N074 · Five. After the listing, how much does the public hold?
-> 7 C: "Q5. = ?" · H: 3 s
+> 7 C: "Q5. = ?" · H: 4 s
 
 N075 · Eighty percent.
 > 7 C: "80%"
 
 N076 · Six. Which file is about the locked box?
-> 7 C: "Q6. = ?" · H: 3 s
+> 7 C: "Q6. = ?" · H: 4 s
 
 N077 · The trust agreement.
 > 7 C: "TRUST AGREEMENT"

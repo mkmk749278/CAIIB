@@ -1,6 +1,6 @@
-# D22 · "The Thousand and First" · CLASS EDITION (r1, with cue sheet)
+# D22 · "The Thousand and First" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r3: 8.5 / 9 / 9 / 9 · Gemini 1 r4: 8 / 8 / 9 / 9; their points mended
 - Syllabus: D6.7, D6.8, D6.9 — regulators on green finance: SEBI, RBI; initiatives in India.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Mandovi Bank and Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi (she); see `story_D.md` and `D_status.md`.
@@ -24,7 +24,7 @@ N003 · Today, what the two watchmen want, SEBI from the listed companies, R-B-I
 
 ## If you sell a green paper
 
-N004 · A listed company sells a green bond in India. SEBI says to it, first name the project. Then write down where every rupee goes. And every year you say what's still in the box, and what it's done for the environment.
+N004 · A listed company sells a green bond in India. SEBI says to it, first name the project. Then write down where every rupee goes. And every year you report how much of the money is still left, and what the rest has done for the environment.
 > 2 C: "GREEN DEBT, SEBI: 1 name the ELIGIBLE PROJECTS · 2 TRACK the money · 3 report UNUSED money and IMPACT, yearly"
 
 N005 · Since February twenty twenty-six somebody independent also has to look at it, before and after. May that be the brother of the finance head?
@@ -39,7 +39,7 @@ N007 · Now the exam likes to offer you something that sounds good. The company 
 N008 · Keep records. SEBI guarantees nothing, it only looks after openness.
 > 2 C: "KEEP RECORDS and DISCLOSE · ✗ no guaranteed return, ✗ no SEBI guarantee"
 
-N009 · And SEBI counts other colours as green, too. Blue is for water, yellow for solar power. And transition bonds are for heavy works, steel for instance, that are getting cleaner step by step.
+N009 · And SEBI counts other colours as green, too. Blue is for water, yellow for solar power. And transition bonds are for heavy industry, steel for instance, that are getting cleaner step by step.
 > 2 C: "SEBI's green debt includes: BLUE · YELLOW · TRANSITION"
 
 
@@ -78,7 +78,7 @@ N019 · Because the report also asks for the suppliers. Whoever supplies two per
 N020 · Is everything in it checked? No, only a core of nine subjects, water, smoke, waste, wages and so on. The hundred fifty largest began with that. The old rule wanted an outside assurance. Now the company may choose a lighter check, an assessment.
 > 3 C: "BRSR CORE: 9 key topics · began with the TOP 150 · old: reasonable assurance · since March 2025: ASSESSMENT or ASSURANCE"
 
-N021 · A thousand, a hundred fifty. A listed company stands at place four hundred. Does it have to write the report? And was it in the checked core at the start?
+N021 · A thousand, a hundred fifty. A listed company is number four hundred by size. Does it have to write the report? And was it in the checked core at the start?
 > 3 C: "rank 400: report? · checked core at the start?" · H: 6 s
 
 N022 · The report, yes. The core, not at the start.
@@ -96,7 +96,7 @@ N024 · A fund says, no tobacco, no weapons, everything else is fine. Which kind
 N025 · Exclusion.
 > 4 C: "EXCLUSION"
 
-N026 · And so that it's not only a name, eighty percent at least must really be invested by this idea.
+N026 · And so that it's not only a label, at least eighty percent of the money must really be invested by this idea.
 > 4 C: "≥ 80% of the fund by its ESG strategy"
 
 N027 · Who gives the marks for that? Rating houses for E-S-G. They have to be registered with SEBI. And whoever owns ten percent of one of them may not own ten percent of another. Why?
@@ -126,7 +126,7 @@ N033 · It makes the old ones larger. Credit, market, liquidity.
 N034 · The second. It belongs on the board's table. It isn't charity. If the bank plants trees, that's nice, but it isn't what R-B-I means.
 > 5 C: "VIEW 2: a matter for the BOARD and for lending decisions · ✗ not merely CSR"
 
-N035 · The third. You can't learn from the past here, because it's never been so hot. So you have to play through stories of the future, for ten to thirty years.
+N035 · The third. You can't learn from the past here, because it's never been so hot. So you have to play through several stories of the future, for the next ten to thirty years.
 > 5 C: "VIEW 3: STRESS TESTS that look FORWARD, 10 to 30 years ( NGFS scenarios )"
 
 N036 · The fourth. Green deposits, but only by a plan, with checks. And are they insured like others?
@@ -159,7 +159,7 @@ N044 · I-F-S-C-A.
 
 ## Started in India
 
-N045 · And now what India has begun with others. In Gurugram there's the International Solar Alliance. More than a hundred countries work together there on the sun.
+N045 · And now what India has begun with others. In Gurugram there's the International Solar Alliance. More than a hundred countries work together there on power from the sun.
 > 6 C: "INTERNATIONAL SOLAR ALLIANCE ( ISA ), GURUGRAM · begun 2015 · aim: 1 TRILLION dollars for solar by 2030"
 
 N046 · And for bridges and hospitals that don't fall down in the next storm there's a second alliance. C-D-R-I. What does the D stand for?
@@ -265,7 +265,7 @@ N076 · Twenty twenty-two to twenty-three.
 ## The fortieth question
 
 N077 · Kabir has filled in thirty-nine. Before you go: what does SEBI want for a green paper, who has to report, and what are R-B-I's five views?
-> 9 C: "GREEN PAPER: 4 duties? · REPORT: who? · RBI: 5 VIEWS?" · H: 24 s
+> 9 C: "GREEN PAPER: 4 duties? · REPORT: who? · RBI: 5 VIEWS?" · H: 30 s
 
 N078 · You name it, follow it, report it and have it checked. The thousand largest must report. And for R-B-I the climate drives old risks, and belongs to the board. You look forward, you take deposits by a plan, and there's no gift on capital.
 > 9 M: "GREEN DEBT ( SEBI ): name projects, track money, disclose unused + impact, independent reviewer · no guarantee | BRSR: TOP 1,000, 31 March, mandatory 2022-23, 9 principles · CORE began with 150 · chain ≥ 2% | ESG FUNDS: 6 kinds, ≥ 80% · social stock exchange: zero coupon, zero principal | RBI: driver not new risk · BOARD · forward stress tests · green deposits · NO lower risk weight · 34 banks | INDIA: ISA Gurugram, CDRI, SECI, green credit v. carbon credit"

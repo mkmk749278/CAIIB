@@ -168,6 +168,9 @@ N045 · Of the risk-weighted assets. One printed key had it wrong, and other opt
 N046 · One hundred fifty crore.
 > 7 B: "₹150 crore of RWA · ✗ 2% · ✗ of Tier 1"
 
+N046a · And if the bank has sold more of these shares than that? Once the minimum is full, they still count in its tier one. And if its tier two capital is below two per cent, the extra ones may fill the gap there.
+> 6 C: "ABOVE 1.5%: counts in TIER 1 once the minimum is met · may fill TIER 2 if it is below 2% of RWA"
+
 
 ## The strange cousins
 
