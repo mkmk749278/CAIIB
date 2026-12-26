@@ -66,12 +66,15 @@ def group(H):
     return '4 same Gemini each time' if len(ears) < 2 else '5 two different heard it, only one of them at 8+'
 
 def audit(a):
-    N = notes(); ids = '--ids' in a
+    N = notes(); ids = '--ids' in a; passed = {}
     for s in [x for x in a if x in ('abfm', 'brbl')]:
         out = collections.defaultdict(list)
         for p in sorted(glob.glob(str(R / f'course/{s}/*/*/script_class.md'))):
             i = p.split('/')[-2]; H = heard(s, i, N); out[group(H) if H else '6 not heard yet'].append(i)
+            if not good(H): passed[f'{s.upper()}_LISTEN_{i}'] = sorted({g for _, g, _, ok in H if ok and g != '?'})
         for k in sorted(out): print(f'{s} {k}: {len(out[k])}' + ('  ' + ' '.join(out[k]) if ids else ''))
+    if ids and {'abfm', 'brbl'} <= set(a):  # for the pool: who already gave a good listen to a class that is still open
+        (R / 'research/listeners_passed.json').write_text(json.dumps(passed, indent=0, sort_keys=True) + '\n')
 
 def models(a):
     """How many reports name which model, for each Gemini."""

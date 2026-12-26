@@ -1,6 +1,6 @@
 # B08b · "June: Full Order Book, Empty Cash Box" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7.5/9/8.5; r2 Gemini 4 7/7/7.5/7; r3 Gemini 4 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 (r3), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r3: 8.5 / 8.5 / 9 / 9 · Gemini 2 r6: 8.5 / 8 / 9.5 / 9; their points mended
 - Syllabus: B3.5 to B3.8 — Financial planning and budgeting; functional budgets; cash forecast; project cost analysis.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Gudibande Stoves, Gudibande (Yashoda, Hanif).
@@ -117,10 +117,10 @@ N030 · Before he approves her new pump-line loan, Tejas needs another paper: th
 N031 · First, preliminary expenses, what you spend beforehand. Then the land. The buildings. The machine. And the small things around it, like pipes and power lines.
 > 5 C: "1 ADVANCE expenditure · 2 LAND, site · 3 BUILDINGS · 4 PLANT and machinery · 5 ANCILLARY assets"
 
-N032 · Then five that you can't see or touch. Know-how and patents. Pre-operative costs before production starts. Overheads. A reserve for rising prices. And the margin money.
+N032 · Then five that you can't see or touch. The know-how and the patents. The costs before production starts, the pre-operative ones. The overheads. A reserve for rising prices. And the margin money.
 > 5 C: "6 INVISIBLE (patents, know-how) · 7 PRE-OPERATIVE · 8 OVERHEADS · 9 ESCALATION, CONTINGENCIES · 10 MARGIN MONEY"
 
-N033 · If a machine comes from abroad, it costs more than on the bill. Freight, insurance, customs, fitting. All that is the landed cost.
+N033 · Back to the machines for a moment. If one comes from abroad, it costs more than on the bill. Freight, insurance, customs, fitting. All that together is the landed cost.
 > 5 C: "LANDED COST = CIF price + duty + spares, handling + erection"
 
 N034 · The last heading is the most important one, margin money. The pumps need four crore for stock and dealers. Suppliers carry two of them. So there's a working capital gap of two.
@@ -132,8 +132,8 @@ N035 · The bank doesn't pay the whole gap. A quarter must come from Shailaja he
 N036 · This half crore is called the margin money for working capital. It's the last of the ten items in the project cost.
 > 5 C: "= the ₹0.50 crore working capital in year 0"
 
-N037 · Now you. Current assets ninety lakh, suppliers thirty. How much is margin, and how much does the bank give?
-> 5 C: "Current assets ₹90 L · suppliers ₹30 L → margin 25%? bank?" · H: 14 s
+N037 · Now you. Current assets are ninety lakh, and the suppliers give thirty of it on credit. How much is margin, and how much does the bank give?
+> 5 C: "Current assets ₹90 L · suppliers ₹30 L → margin 25%? bank?" · H: 18 s
 
 N038 · The gap is sixty lakh. Fifteen is her margin money, and forty-five comes from the bank.
 > 5 B: "60 × 25% = ₹15 L · 60 − 15 = ₹45 L"
@@ -147,13 +147,13 @@ N039 · Now, how accurate is that project cost estimate? In the beginning you on
 N040 · With first drawings it's fifteen. And with every screw on paper it's five. That's the definitive estimate.
 > 6 C: "APPROXIMATE: ± 15% · DEFINITIVE: ± 5% (detailed engineering)"
 
-N041 · Thirty-five, fifteen, five. The more you know, the narrower.
+N041 · Thirty-five, fifteen, five. The more you know, the smaller the error.
 > 6 C: "35 → 15 → 5"
 
 N042 · And when it's built, you ask, did we stay within it? This is cost efficiency. What the budget allowed, divided by what was really spent. Sixty-three lakh allowed, sixty spent. One hundred and five per cent. More than a hundred is good here.
 > 6 B: "COST EFFICIENCY = ALLOWED ÷ ACTUAL × 100 = 63 ÷ 60 × 100 = 105% → under budget"
 
-N043 · Before we wrap up the numbers, here is one last ratio from the profit side, and the exam often puts a small trap in it. Gross profit is net sales minus the cost of goods, and you divide that by net sales. Sales eight lakh forty thousand. Forty thousand came back. The goods cost five lakh twenty thousand. The gross profit ratio?
+N043 · Sales eight lakh forty thousand. Goods for forty thousand came back. And the goods that were sold cost five lakh twenty thousand.
 > 6 C: "Sales ₹8,40,000 · returns ₹40,000 · cost of goods ₹5,20,000 → gross profit ratio?" · H: 28 s
 
 N044 · First take off the returns, eight lakh. Two lakh eighty thousand is left. Thirty-five per cent.
@@ -235,7 +235,7 @@ N067 · Sales.
 > 8 C: "SALES"
 
 N068 · Six. Allowed forty, spent fifty. Cost efficiency?
-> 8 C: "Q6. 40 ÷ 50 × 100 = ?" · H: 6 s
+> 8 C: "Q6. 40 ÷ 50 × 100 = ?" · H: 9 s
 
 N069 · Eighty per cent. Over budget.
 > 8 C: "80%: unfavourable"

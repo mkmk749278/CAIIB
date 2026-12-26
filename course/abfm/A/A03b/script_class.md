@@ -1,6 +1,6 @@
 # A03b · "Which Business Gets the Money: Portfolio Matrices, Porter, Seven-S, and Eleven Business Models" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/6/4/7; r2 Gemini 3 8.5/8.5/9/8.5; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 8.5 / 9 / 8.5 · Gemini 3 r4: 9 / 8 / 9 / 9 · Gemini 5 r5: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: A1.7 (steps 5 to 8) — portfolio matrices (BCG, GE-McKinsey), Porter's generic strategies and Value Chain, McKinsey 7-S Framework, and the 11 ABFM business models.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Kabini Commercial Bank, Tumakuru (Namrata, Mahesh, Farhana).
@@ -84,7 +84,7 @@ N018 · It asks the same two questions, only wider. How attractive is this whole
 
 > 1 C: "GE-McKinsey: Industry Attractiveness (High/Med/Low) × Business Unit Strength (Strong/Avg/Weak)"
 
-N019 · The box where your unit lands gives you the advice. The best corner is high and strong, and its two neighbours belong to it: high with average, and medium with strong. There you invest and grow. The worst corner is low and weak, again with its two neighbours. There you harvest what is left, and leave. The three in between run right through the middle: be selective, and take your earnings.
+N019 · The box where your unit lands gives you the advice. The best corner is high and strong, and its two neighbours belong to it: high with average, and medium with strong. There you invest and grow. The worst corner is low and weak, again with its two neighbours: low with average, and medium with weak. There you harvest what is left, and leave. The three in between run right through the middle: be selective, and take your earnings.
 
 > 1 B: 3 × 3 grid · green: High/Strong + High/Average + Medium/Strong = "Invest and grow" · diagonal = "Selective, earn" · red: Low/Weak + Low/Average + Medium/Weak = "Harvest, leave"
 
@@ -138,7 +138,7 @@ N031 · Now think of a small co-operative bank down the lane, says Ketan. It can
 
 > 1 C: "Serving one narrow customer group or area"
 
-N032 · That is Focus. You choose one narrow group or one place, and there you are either the cheapest or the best. So focus always goes together with one of the first two. The books have an example, Flux, a small company that makes nothing but the straps for snowboards.
+N032 · That is Focus. You choose one narrow group or one place, and there you are either the cheapest or the best. So focus always goes together with one of the first two. The books have an example, Flux, a small company that makes nothing but the foot straps for snowboards.
 
 > 1 C: "Porter Focus: Cost or Differentiation aimed at a narrow niche (e.g., Flux)"
 
@@ -170,7 +170,7 @@ N039 · The people who build the machines and the software: Technology Developme
 
 > 1 C: "Support (3–4 of 4): Technology Development · Procurement"
 
-N040 · That last one catches people. The flour arriving at the gate is inbound logistics, so it is primary. The buying of it is procurement, so it is support. And what is left at the end? The value that the customer pays for, minus what it cost you to make it. Porter calls that the Margin.
+N040 · That last one catches people. The flour arriving at the gate is inbound logistics, so it is primary. Buying that flour from suppliers is procurement, so it is a support activity. And what is left at the end? The value that the customer pays for, minus what it cost you to make it. Porter calls that the Margin.
 
 > 1 C: "Margin = Value Created − Cost of Creating Value"
 
@@ -262,7 +262,7 @@ N061 · Those were four ways to stand between people and money: advise them, mov
 
 > 1 C: "Group 2 (Models 5–7): timing, cost, and star hits"
 
-N062 · File five is in a hurry. It spends heavily on research, is the first in the market, and earns the high early profit before the others copy it. That is the Time Model.
+N062 · The company in file five is in a hurry. It spends heavily on research, is the first in the market, and earns the high early profit before the others copy it. That is the Time Model.
 
 > 1 C: "Model 5: Time Model (first-mover R&D speed → early high margins)"
 
@@ -298,7 +298,7 @@ N070 · File ten is a small firm that makes software for goldsmiths only. The gi
 
 > 1 C: "Model 10: Entrepreneurial (specialized niche unattractive to large rivals)"
 
-N071 · And the last file gives its product away, or nearly so, until every office uses it and nobody can work without it. Now it is the standard. Then it earns, on the better version. That is the De Facto Industry Standard Model. De facto means that no law made it the standard. People simply use it.
+N071 · And the company in the last file gives its product away free, or almost free, until every office uses it and nobody can work without it. Now it is the standard. Then it earns, on the better version. That is the De Facto Industry Standard Model. De facto means that no law made it the standard. People simply use it.
 
 > 1 C: "Model 11: De Facto Industry Standard (free/cheap base → high-margin upgrades)"
 

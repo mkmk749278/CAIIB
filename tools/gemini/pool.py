@@ -137,6 +137,11 @@ def cls(slug):
     m = re.match(r'.+_LISTEN_[A-Z]+\d*[a-z]?(?=_|$)', slug); return m[0] if m else ''
 
 
+try: PASSED = json.loads((Path(__file__).resolve().parents[2] / 'research/listeners_passed.json').read_text())
+except (OSError, ValueError): PASSED = {}
+FRESH = 2 * 3600  # how long a listen waits for a Gemini that never heard the class
+
+
 def heard_by(k, jobs, st):
     """Geminis that already heard this class (an earlier round) or have its other listen in hand: 'two fresh listeners' means two
     Geminis (25 Dec 2026: 31 ABFM / BRBL classes and three JAIIB ones had been heard twice by the same one)."""
@@ -226,7 +231,10 @@ def decide(jobs, st, now):
         same = st['last'].get(k); first = same if j['stage'] and same in G else ''  # only a lesson goes back to its builder
         turn = lambda g: (G[g].get('last_given', 0), g != j['home'], g)  # true rotation: whose last job was longest ago (owner, 2026-12-23)
         old = heard_by(k, jobs, st); new_ears = [g for g in G if G[g].get('signed_in') and g not in old]
-        if not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
+        if cls(j['slug']) in PASSED:  # 26 Dec 2026: 51 listens waited for Gemini 2 and 4, who were asleep, while three others had nothing to do
+            # the class was mended since; one that did not pass it may hear the new words, one that passed it never counts as the second
+            if not new_ears or now - j['asked'] > FRESH: old = set(PASSED[cls(j['slug'])])
+        elif not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
         can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and len(on(g)) < cap(g) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]

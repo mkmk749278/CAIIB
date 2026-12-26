@@ -48,7 +48,7 @@ N009 · Yes.
 N010 · Your exam calculator has no key for it. So you look for it, like for a radio station. Try one rate. If something is still left over, go higher.
 > 3 S: an old radio, a needle on a scale
 
-N011 · At sixteen per cent, the pumps are worth ten point three crore. Thirty lakh over.
+N011 · At sixteen per cent, the pumps are worth ten point three crore. They cost ten. So thirty lakh are left over.
 > 3 B: "16%: 3 × 2.798 + 4 × 0.476 = 10.298 → NPV = +0.30"
 
 N012 · Higher. At eighteen they're worth nine point eight two. Eighteen lakh too little.
@@ -63,7 +63,7 @@ N014 · From plus thirty to minus eighteen it is forty-eight in all. Thirty of t
 N015 · Sixteen plus one point two five. A little over seventeen per cent. This is called interpolation.
 > 3 B: "IRR = LOWER RATE + [NPV₁ ÷ (NPV₁ − NPV₂)] × (difference of rates) = 17.25%"
 
-N016 · Mind the minus. If you take off a negative number, it is added. So you simply add the two numbers.
+N016 · Mind the minus. If you take off a negative number, it is added. So you simply add the two gaps, thirty and eighteen.
 > 3 C: "0.30 − (−0.18) = 0.48"
 
 N017 · Now you. At twelve per cent plus six lakh, at fourteen per cent minus four. Where's the rate between them?
@@ -97,7 +97,7 @@ N024 · Shailaja has one free corner in the hall. A small project costs ten lakh
 > 5 C: "SMALL: −10, +12 → IRR 20% · BIG: −50, +57.5 → IRR 15%"
 
 N025 · The boss on the phone would shout, twenty. But count the rupees, at ten per cent. Which one leaves more?
-> 5 C: "At 10%: NPV small? NPV big?" · H: 18 s
+> 5 C: "At 10%: NPV small? NPV big?" · H: 24 s
 
 N026 · The small one leaves zero point nine lakh over. The big one two point three.
 > 5 B: "12 ÷ 1.10 − 10 = 0.91 · 57.5 ÷ 1.10 − 50 = 2.27"
@@ -117,7 +117,7 @@ N030 · Net present value.
 
 ## What happens to the money in between?
 
-N031 · There's still a hidden sentence, and the exam loves it. In the first year, the pumps bring three crore. What does Shailaja do with them until the fifth year? This is the question of reinvestment.
+N031 · There's one more thing hidden inside these methods, and the exam loves it. In the first year, the pumps bring three crore. What does Shailaja do with them until the fifth year? This is the question of reinvestment.
 > 6 S: a full cash box, four years to go
 
 N032 · N-P-V says, she puts them out again at her cost of capital. Twelve per cent. That can be done.
@@ -138,16 +138,16 @@ N036 · A project of two years. One hundred out, sixty after the first, seventy 
 N037 · The sixty grows for one more year, to sixty-six. Plus seventy, one hundred and thirty-six.
 > 6 B: "60 × 1.10 = 66 · 66 + 70 = 136"
 
-N038 · One hundred and thirty-six by one hundred is one point three six. Two years, so press the root key once. One point one six six. Sixteen point six per cent.
+N038 · One hundred and thirty-six by one hundred is one point three six. Two years, so press the root key once. One point one six six. Take away the one, and what's left is the rate. Sixteen point six per cent.
 > 6 B: "√1.36 = 1.166 → MIRR = 16.6%"
 
 N039 · With four years you press the root twice. So the exam mostly takes two or four.
 > 6 C: "n = 2: √ once · n = 4: √ twice"
 
 N040 · Now you. One hundred out, then forty each year, four times. At the end they've grown to one hundred and eighty-five point six. What is the rate?
-> 6 C: "−100 · terminal value 185.6 · 4 years → MIRR?" · H: 14 s
+> 6 C: "−100 · terminal value 185.6 · 4 years → MIRR?" · H: 22 s
 
-N041 · Root of one point eight five six, and once more the root. Sixteen point seven per cent.
+N041 · Divide by the hundred. One point eight five six. The root of it, and once more the root. Take away the one. Sixteen point seven per cent.
 > 6 B: "√1.856 = 1.3624 · √1.3624 = 1.1672 → 16.7%"
 
 N042 · The ordinary rate would be nearly twenty-two here. And the cost of capital was ten. The modified one lies in between. With a good project it always does.
@@ -156,11 +156,11 @@ N042 · The ordinary rate would be nearly twenty-two here. And the cost of capit
 N043 · And it always gives one single answer, even for the quarry.
 > 6 C: "MIRR: ONE answer, even with several sign changes"
 
-N044 · So why was the modified rate invented? Two faults of the old one. Which?
-> 6 C: "MIRR solves which 2 problems?" · H: 8 s
+N044 · So the modified rate is always a single number. That mends one fault of the old one. Which other fault does it mend?
+> 6 C: "MIRR: ONE answer ✓ · the other fault it mends = ?" · H: 7 s
 
-N045 · The unrealistic reinvestment, and several rates at once.
-> 6 C: "REINVESTMENT assumption · MULTIPLE IRRs"
+N045 · The unrealistic reinvestment. It takes the cost of capital, and not its own high rate.
+> 6 C: "MIRR mends: MULTIPLE IRRs · unrealistic REINVESTMENT assumption"
 
 
 ## The whole family
@@ -168,7 +168,7 @@ N045 · The unrealistic reinvestment, and several rates at once.
 N046 · Now they all sit at one table. Two don't discount at all. Payback, and the accounting rate of return.
 > 7 C: "NON-DISCOUNTED: PAYBACK · ARR"
 
-N047 · The others all discount. Net present value, the profitability index, the internal rate, the modified one, and the discounted payback. It was asked, which list has only these?
+N047 · The others all discount. Net present value, the profitability index, the internal rate, the modified one, and the discounted payback. The exam asked for the list in which every method discounts. Those are the five.
 > 7 C: "DISCOUNTED CASH FLOW: NPV · PI · IRR · MIRR · DISCOUNTED PAYBACK"
 
 N048 · In practice, nobody takes only one. Payback to see the risk, the accounting rate for the bank, and N-P-V for the decision.
@@ -232,7 +232,7 @@ N065 · Reject.
 > 9 C: "REJECT"
 
 N066 · Three. Minus, plus, plus, minus. How many rates at most?
-> 9 C: "Q3. − + + − → max IRRs?" · H: 6 s
+> 9 C: "Q3. − + + − → max IRRs?" · H: 8 s
 
 N067 · Two.
 > 9 C: "2 (sign changes)"
@@ -250,9 +250,9 @@ N071 · No.
 > 9 C: "✗ internal"
 
 N072 · Six. One point four four, two years. The modified rate?
-> 9 C: "Q6. √1.44 − 1 = ?" · H: 7 s
+> 9 C: "Q6. √1.44 − 1 = ?" · H: 12 s
 
-N073 · Twenty per cent.
+N073 · The root is one point two. So twenty per cent.
 > 9 B: "1.2 − 1 = 20%"
 
 

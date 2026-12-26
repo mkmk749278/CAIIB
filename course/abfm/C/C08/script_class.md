@@ -78,6 +78,9 @@ N019 · And if operating profit is given, what's still missing?
 N020 · Only depreciation and amortisation. And no accounting standard knows this number, by the way.
 > 3 C: "EBIT + D&A · EBITDA is NOT a GAAP / IFRS figure"
 
+N020a · So think of an airline, a refinery or a telephone company. Their machines lose so much value each year that the net profit gets very small, or jumps about. There the price-earnings ratio tells you little, and this one suits them. One case question asked which pairing was wrong, and it was price-earnings with a firm full of machines.
+> 3 C: "CAPITAL-INTENSIVE, heavy depreciation: P/E ✗ · EV / EBITDA ✓ (airlines, telecom, refineries)"
+
 
 ## Seven times the cash profit
 
