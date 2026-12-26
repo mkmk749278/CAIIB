@@ -116,7 +116,7 @@ N026 · Your turn at the basic calculator. Five days of cheque-clearing delays a
 
 > 1 C: Learner Sum L1 "5 days: 6, 8, 10, 12, 14 → Find Mean, Population SD (σ), and Sample SD (s)" · H: 15 s
 
-N027 · Let us check your steps. The five values add up to fifty. Divide by five, and the mean is ten. The gaps from ten are four and two on each side, and one zero. Square them: sixteen and four, then zero, then four and sixteen. That is forty in total. Population variance is forty divided by five, which is eight, and its square root is two point eight three minutes. Sample variance is forty divided by four, which is ten, and its square root is three point one six minutes.
+N027 · Let us check your steps. The five values add up to fifty. Divide by five, and the mean is ten. The gaps from ten are four and two on each side, and one zero. Square them. That gives sixteen twice and four twice. Forty in total. Population variance is forty divided by five, which is eight, and its square root is two point eight three minutes. Sample variance is forty divided by four, which is ten, and its square root is three point one six minutes.
 
 > 1 G: "Mean = 10 · SS = 16+4+0+4+16 = 40 · σ = √(40÷5) = √8 = 2.83 · s = √(40÷4) = √10 = 3.16 ✓"
 

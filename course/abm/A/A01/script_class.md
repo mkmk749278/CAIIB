@@ -37,7 +37,7 @@ N006 · Look at the four practical functions statistics performs for Alka that m
 
 > 1 N: "4-bullet card — Four Functions of Statistics (A1.2) | 1. Simplifies raw mass into one readable table | 2. Permits comparison across time or branches | 3. Tests relationships and forecasts trends | 4. Guides policy under uncertainty (Descriptive vs Inferential)"
 
-N006a · One quick note on the word itself, because exams use it in two ways. Statistics can mean the figures themselves, like the deposit statistics of a bank. And it can mean the method: collect, arrange, present, analyse, and then draw a conclusion. Both meanings show up in exam questions, so keep both in mind.
+N006a · One quick note on the word itself, because exams use it in two ways. Statistics can mean the figures themselves, like the deposit statistics of a bank. And it can mean the method. You collect the figures and arrange them. You present and analyse them. And then you draw a conclusion. Both meanings show up in exam questions, so keep both in mind.
 
 > 1 C: "Statistics (plural) = the figures · Statistics (singular) = the method: collect → organise → present → analyse → interpret · always about a group"
 
