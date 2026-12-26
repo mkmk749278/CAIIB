@@ -39,10 +39,10 @@ N007 · All the partners. The majority isn't enough.
 N008 · So what does he get? His agreed share of the profit and the property. And he may look at the accounts, and copy them.
 > 2 C: "RIGHTS: agreed SHARE of profit and property · see and copy the ACCOUNTS"
 
-N009 · A grown-up partner may see all the books. The boy may see what?
+N009 · And a grown-up partner, may he see more than that?
 > 2 C: "full partner: all BOOKS · minor: only ?" · H: 4 s
 
-N010 · Only the accounts. Secret papers stay shut.
+N010 · Yes, all the books. The boy sees only the accounts, and the secret papers stay shut.
 > 2 C: "only the ACCOUNTS"
 
 N011 · And now Priyanka's question. The firm fails, and owes nine lakh. What does Vikas lose? His share in the firm? His moped as well?
@@ -64,7 +64,7 @@ N016 · No. Only if he leaves altogether.
 > 2 C: "✗ only when he SEVERS his connection"
 
 N017 · Say it once in one breath. Partner or benefits, whose consent, what does he lose, what may he see?
-> 2 C: "MINOR: partner? · consent of? · loses? · sees?" · H: 8 s
+> 2 C: "MINOR: partner? · consent of? · loses? · sees?" · H: 11 s
 
 N018 · Only benefits, everybody's consent, only his share, only the accounts.
 > 2 C: "BENEFITS · ALL · SHARE only · ACCOUNTS only"
@@ -72,7 +72,10 @@ N018 · Only benefits, everybody's consent, only his share, only the accounts.
 
 ## Six months to think
 
-N019 · In May Vikas turns eighteen. Now he's got to say what he wants. In or out? He gets a fixed time limit to decide, and this number has been asked more than twenty times. How many months has he got? Six months.
+N019 · In May Vikas turns eighteen. Now he's got to say what he wants. In or out? He gets a fixed time limit to decide, and this number has been asked more than twenty times. How many months has he got?
+> 3 C: "how many MONTHS?" · H: 4 s
+
+N019a · Six months.
 > 3 C: "6 MONTHS"
 
 N021 · Six months from when? From the day on which he's become a major. Or from the day on which he's learnt that he was admitted at all. Whichever's later.
@@ -120,14 +123,14 @@ N033 · As large as before.
 N034 · And if he says, I'm out, by public notice? Until then everything stays as it was. After that his share's not liable for anything new. And now he may sue for it.
 > 4 C: "chooses OUT: old position until the NOTICE · after it, share NOT liable for new acts · may SUE for his share"
 
-N035 · Until which day exactly? His birthday, or the notice?
+N035 · Until which day is his share still liable — his birthday, or the notice?
 > 4 C: "share liable until: BIRTHDAY or PUBLIC NOTICE?" · H: 4 s
 
 N036 · The notice.
 > 4 C: "PUBLIC NOTICE"
 
 N037 · And if afterwards he sits in the shop and lets people call him partner? What's that called, and does he pay?
-> 4 C: "says OUT, but lets himself be called partner → ?" · H: 4 s
+> 4 C: "says OUT, but lets himself be called partner → ?" · H: 7 s
 
 N038 · It's called holding out. And yes, he pays.
 > 4 C: "HOLDING OUT ( 28 )"
@@ -177,7 +180,7 @@ N051 · You stop it. Rule it off, and open a new one for the new firm. Otherwise
 
 ## Throw him out
 
-N052 · Two partners can't stand the third. They're the majority. Can they simply throw him out?
+N052 · Basappa went because he wanted to. Now the other way round. Two partners can't stand the third, and they're the majority. Can they simply throw him out?
 > 6 C: "2 against 1: EXPEL a partner?" · H: 4 s
 
 N053 · No.
@@ -198,7 +201,7 @@ N057 · May the deed stop him from opening a competing shop for two years in thi
 N058 · If it's reasonable, yes.
 > 6 C: "✓ REASONABLE time and area"
 
-N059 · They haven't paid him out his five lakh yet, and go on working with it. He may choose. The profit that was made with it. Or interest. How much?
+N059 · Now somebody has left, and the firm hasn't paid him his five lakh yet. It goes on working with his money. He may choose. The profit that was made with it. Or interest. How much?
 > 6 C: "share not paid, firm uses it → his choice: PROFIT made with it or interest at ? %" · H: 4 s
 
 N060 · Six per cent. You know that number.
@@ -210,7 +213,7 @@ N061 · For a year on five lakh?
 N062 · Thirty thousand.
 > 6 B: "₹30,000"
 
-N063 · Unless the deed lets the others buy his share, and they've done exactly that.
+N063 · There's one exception. The deed gives the others the right to buy his share, and they've done exactly that. Then he can't choose.
 > 6 C: "✗ if they properly used an OPTION to buy his share"
 
 

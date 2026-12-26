@@ -1,6 +1,6 @@
 # B20 · "What Does One Pump Really Cost? And What No Number Says" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 8.5 / 9 / 9 · Gemini 1 r4: 8 / 8 / 9 / 8.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 8.5 / 9 / 9 · Gemini 1 r4: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: B6.3, B6.4 — Activity based costing; ethical and non-financial considerations.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Figures added: hand pump 4,000 pieces a year, solar pump 800; set-ups 120 a year (solar 80, hand 40), set-up cost ₹12 lakh. Case: Hulikal Locks, Hosanagara (Savitha, Elvis).
@@ -244,6 +244,9 @@ N069 · Making as much profit as possible. Is that a pillar?
 
 N070 · No.
 > 9 C: "✗"
+
+N070a · Beside the pillars there are three quick tests. Would I be happy to read about it tomorrow in the newspaper? That's the publicity test. Would the person I look up to do it? The role model test. And would I like it if somebody did it to me? The golden rule.
+> 9 C: "PUBLICITY TEST · ROLE MODEL TEST · GOLDEN RULE"
 
 N071 · And the steps begin with stopping. Stop and think. What do I want? What do I know? What could I do? What comes of it? Then choose. And afterwards look whether it was right.
 > 9 C: "1 STOP and think · 2 clarify GOALS · 3 FACTS · 4 OPTIONS · 5 CONSEQUENCES · 6 CHOOSE · 7 MONITOR and modify"

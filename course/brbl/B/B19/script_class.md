@@ -1,6 +1,6 @@
 # B19 · "The Gold Chain in the Safe: Lien and Set-off" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9.5 / 9.5 · Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 5 r3: 8 / 9 / 9 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9.5 / 9.5 · Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 5 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: B6.5, B6.6 — Lien; right of set-off.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Hattiangadi Hill Bank, Hattiangadi (Betty, Ismail).
@@ -170,7 +170,7 @@ N047 · No. Only sums that are already certain.
 N048 · Most questions want only this. Is it the same person, in the same role? A man has a loan alone. And with his wife he has a joint account. May the bank go to it?
 > 6 C: "Loan: A alone · deposit: A + B JOINT → set-off?" · H: 6 s
 
-N049 · No. Half of that belongs to her. Only when loan and deposit both stand in the same joint names.
+N049 · No. Half of that belongs to her. Only when loan and deposit both stand in the same joint names, or when his wife has clearly agreed to it.
 > 6 C: "✗ unless SAME joint names, or all holders agree"
 
 N050 · A company owes forty lakh. One of its members has ten lakh in his own account. May the bank take that?

@@ -20,6 +20,7 @@ ok('71 min without a start (limit reached): next Gemini', gives(pool.decide(J, s
 J['e'] = job(T + 37 * MIN); ok('the silent one rests, a new job skips it', gives(pool.decide(J, s, T + 38 * MIN)), [('e', '3')])
 J['a']['answered'] = J['e']['answered'] = T + 50 * MIN; pool.decide(J, s, T + 51 * MIN)
 J['f'] = job(T + 160 * MIN); ok('after its rest it works again', gives(pool.decide(J, s, T + 161 * MIN)), [('f', '1')])
+pool.PASSED = {}
 s = state('1'); J = {'a': job(T), 'b': job(T + 1)}; pool.decide(J, s, T + 2); s['geminis']['1']['rest'] = T + 200 * MIN; J['b']['answered'] = T + 9; J['c'] = job(T + 10)
 ok('an answer ends the rest', gives(pool.decide(J, s, T + 5 * MIN)), [('c', '1')])
 s = state('1', '2'); J = {'a': job(T)}; pool.decide(J, s, T); J['a']['working'] = T + 5 * MIN
@@ -85,6 +86,9 @@ g = dict(gives(pool.decide(J, s, T + 3))); ok('two listens of one round: two Gem
 s = state('1', '2'); s['heard'] = {L: ['1']}; s['geminis']['2']['rest'] = T + 9e9; J = {'x': job(T, slug=L)}
 ok('the other one sleeps: wait', gives(pool.decide(J, s, T + 3600)), []); ok('but not for ever: 8 hours', gives(pool.decide(J, s, T + 8.1 * 3600)), [('x', '1')])
 s = state('1', '2'); s['heard'] = {L: ['1', '2']}; ok('all have heard it: anybody', len(gives(pool.decide({'x': job(T, slug=L)}, s, T))), 1)
+pool.PASSED = {L: ['1']}; s = state('1', '2', '3'); s['heard'] = {L: ['1', '3']}; s['geminis']['2']['rest'] = T + 9e9; J = {'x': job(T, slug=L)}
+ok('mended class: fresh ears first', gives(pool.decide(J, s, T + 3600)), []); ok('after two hours one that did not pass it', gives(pool.decide(J, s, T + 2.1 * 3600)), [('x', '3')])
+s = state('1', '2'); s['heard'] = {L: ['1']}; s['geminis']['2']['rest'] = T + 9e9; ok('never the one that passed it', gives(pool.decide(J, s, T + 30 * 3600)), []); pool.PASSED = {}
 ok('A05 is not A05b', pool.cls('JAIIB_PPB_LISTEN_A05_r4a') == pool.cls('JAIIB_PPB_LISTEN_A05b_r1a'), False)
 pool.CFG['hold'] = 4; s = state('1', '2'); J = {f'j{i}': job(T + i) for i in range(9)}; w = [g for _, g in gives(pool.decide(J, s, T + 20))]
 ok('lists of four: eight of nine jobs given, four each', (w.count('1'), w.count('2')), (4, 4)); ok('the real setting is a sane number', 2 <= hold <= 6, True)

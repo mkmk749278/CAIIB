@@ -1,6 +1,6 @@
 # C12 · "A Slip of Paper in a Wallet" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9.5 / 9 · Gemini 5 r4: 8.5 / 8.5 / 9.5 / 9; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9.5 / 9 · Gemini 5 r4: 8.5 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: C4.8, C4.9 — Special cases of valuation: valuing cash and cross holdings; warrants and convertibles (Black-Scholes).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he) and his old warrant slip; Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -188,6 +188,9 @@ N052 · The variance, or volatility.
 
 N053 · What isn't in it? Whether you believe in the firm. That surprises many. And in the exam they usually give you the two hard numbers, called N of d-one and N of d-two. Then only school arithmetic is left.
 > 7 C: "C = S × N(d1) − K × e^(−rt) × N(d2) · d2 = d1 − σ√t"
+
+N053a · And if a paper asks how the two hang together. The second is always the smaller one. You get it from the first by taking off the volatility, times the root of the time. And the strike price is brought back to today with interest that runs every moment, continuously, not once a year.
+> 7 C: "d2 = d1 − σ × √t · strike × e^(−rt): CONTINUOUS discounting"
 
 N054 · In words. The share times the first number. Minus the strike, brought to today, times the second one. The share costs a hundred, and the first number is zero point six four. The strike, brought to today, is ninety-five. And the second number is zero point five six. Take the calculator. What's the option worth?
 > 7 C: "100 × 0.64 − 95 × 0.56 = ?" · H: 25 s
