@@ -126,7 +126,7 @@ N027 · It is a mesh. The children pull at the strings, and Keerthana cuts one. 
 
 > 1 C: "Many paths → HIGHEST FAULT TOLERANCE"
 
-N028 · So why does not everybody use it? Look at the ball of string. It is empty.
+N028 · So why doesn't everybody use it? Look at the ball of string. It is empty.
 
 > 1 C: "HIGHEST COST, most cable, hard to install"
 
@@ -138,7 +138,7 @@ N030 · And the last one is simple. The head teacher tells it to two teachers, a
 
 > 1 C: "TREE: a root, branches, and sub-branches · several STARS on one backbone"
 
-N031 · It is good for a house with many departments. You add a branch to the tree when you need one.
+N031 · It is good for a large office with many departments. You add a branch to the tree when you need one.
 
 > 1 C: "Good for many departments, easy to extend · root fails → branches cut off"
 
@@ -150,7 +150,7 @@ N033 · Yes. They go around it.
 
 > 1 C: "Another path"
 
-N034 · A bank wants the least cable. Another one wants that nothing can ever stop it. Which shape does each one take?
+N034 · One bank wants the least cable. Another one wants a network that never goes down. Which shape does each one take?
 
 > 1 C: "Least cable · never stops → shapes?" · H: 8 s
 
@@ -172,7 +172,7 @@ N038 · And how the data really runs is the logical topology.
 
 > 1 C: "LOGICAL topology: how the DATA FLOWS"
 
-N039 · And one more word that people take for a shape, and it is none. Ethernet. You know it from Praveen. It is a technology.
+N039 · And one more word that people often mistake for a shape. Ethernet. You know it from our technician Praveen. It is a technology.
 
 > 1 C: "ETHERNET: not a topology"
 
@@ -214,7 +214,7 @@ N048 · In the paper there was a list. T-C-P, B-P-P, S-M-T-P, H-T-T-P. One of th
 
 > 1 C: "TCP · BPP · SMTP · HTTP"
 
-N049 · Which of the four is no internet protocol?
+N049 · Which of the four is not an internet protocol?
 
 > 1 C: "Not an internet protocol?" · H: 5 s
 
@@ -236,7 +236,7 @@ N053 · Now some practice. Give the string back to the children. In Ashti, Namra
 
 > 1 C: "Case: Lendi Commercial Bank, Ashti · Namrata"
 
-N054 · She has nine desks. She wants that one broken cable never stops the others, and the cost should be normal. Which shape?
+N054 · She has nine desks. One broken cable must never stop the others, and the cost should stay reasonable. Which shape?
 
 > 1 C: "Q1. 9 desks, one fault must not stop the rest, normal cost → ?" · H: 7 s
 
@@ -302,7 +302,7 @@ N069 · In one direction.
 
 > 1 C: "One direction"
 
-N070 · Five. Which one is no topology: star, Ethernet, or bus?
+N070 · Five. Which one is not a topology: star, Ethernet, or bus?
 
 > 1 C: "5. Not a topology: star · Ethernet · bus?" · H: 5 s
 

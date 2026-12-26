@@ -48,7 +48,7 @@ N009 · A parcel slip from the post office is not one. It only proves that you s
 
 > 1 C: "NOT documents of title: POST PARCEL RECEIPT · AIRWAY BILL → only proof of dispatch"
 
-N010 · A ship's bill of lading, a post parcel slip, a railway receipt. Which one is no document of title?
+N010 · A ship's bill of lading, a post parcel slip, a railway receipt. Which one is not a document of title?
 
 > 1 C: "Bill of lading · post parcel slip · railway receipt → which is NOT one?" · H: 7 s
 

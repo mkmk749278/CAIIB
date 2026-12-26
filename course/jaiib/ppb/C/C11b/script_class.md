@@ -52,13 +52,13 @@ N010 · Two hours is the time, fifteen minutes the point.
 
 > 1 C: "RTO 2 hours · RPO 15 minutes"
 
-## The second house
+## The second centre
 
 N011 · At nine twenty-one Praveen shouts, we are over. The screens are alive again. But now they are connected to another city.
 
 > 1 C: "Switched to the DR site"
 
-N012 · You know this second house, the disaster recovery site. It stands in another seismic zone, so that one earthquake cannot hit both.
+N012 · You know this second centre, the disaster recovery site. It stands in another seismic zone, so that one earthquake cannot hit both.
 
 > 1 C: "DISASTER RECOVERY SITE: another SEISMIC ZONE"
 
@@ -66,7 +66,7 @@ N013 · What is it for? The branches go on working, the phones too, and all data
 
 > 1 C: "Purpose: branches and channels go on, backup processing · NOT marketing"
 
-N014 · How warm is such a house? If everything runs there already, all the time, it is a hot site.
+N014 · How warm is such a site? If everything runs there already, all the time, it is a hot site.
 
 > 1 C: "HOT SITE: machines + live data, ready at once, most expensive"
 
@@ -242,7 +242,7 @@ N055 · The point objective.
 
 > 1 C: "RPO"
 
-N056 · The second house of her bank stands four kilometres away. What does she write into her report?
+N056 · The second centre of her bank stands four kilometres away. What does she write into her report?
 
 > 1 C: "Q2. DR site 4 km away → ?" · H: 6 s
 
@@ -318,7 +318,7 @@ N073 · How long we stand still, and how much data we lose. Second. A breach. Wh
 
 > 1 C: "Memory 2: first step?" · H: 4 s
 
-N074 · Contain it. And the last. How often must one move over to the second house, and for how long?
+N074 · Contain it. And the last. How often must a bank move over to the second site, and for how long?
 
 > 1 C: "Memory 3: drill?" · H: 7 s
 

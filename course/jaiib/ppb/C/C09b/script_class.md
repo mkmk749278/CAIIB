@@ -52,7 +52,7 @@ N010 · He is a company, not a bank, and RBI has given him a certificate.
 
 > 1 C: "AA = NBFC, regulated by RBI (Account Aggregator Directions 2025)"
 
-N011 · He needs two crore of his own funds. You know his place in the house with the four floors, the layers for N-B-F-Cs. He is always on the ground floor, the base layer.
+N011 · He needs two crore of his own funds. You know his place in the building with the four floors, the layers for N-B-F-Cs. He is always on the ground floor, the base layer.
 
 > 1 C: "Net owned fund: Rs 2 CRORE · always in the BASE LAYER"
 

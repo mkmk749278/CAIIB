@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Speak quietly today. There is an inspector in the house. Mister Inamdar from Head Office sits in the back room of Kadamba Bank in Hosapete, and in front of him there are three empty boxes.
+N001 · Speak quietly today. There is an inspector in the branch. Mister Inamdar from Head Office sits in the back room of Kadamba Bank in Hosapete, and in front of him there are three empty boxes.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

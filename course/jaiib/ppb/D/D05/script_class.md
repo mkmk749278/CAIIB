@@ -100,7 +100,7 @@ N021 · That of the second one.
 
 ## Why do good people do wrong?
 
-N022 · Vinayaka is no bad boy. So why? Gowri does not ask, what is wrong with him. She asks, what is wrong with us.
+N022 · Vinayaka is not a bad boy. So why? Gowri does not ask, what is wrong with him. She asks, what is wrong with us.
 
 > 1 C: "Look for the CAUSE"
 

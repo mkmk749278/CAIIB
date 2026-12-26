@@ -190,7 +190,7 @@ N043 · Within seven days, until the next Monday.
 
 > 1 C: "7 days"
 
-## Those who are not in our house
+## Those who do not work for us
 
 N044 · In the afternoon a young man stands before our door and shouts at a borrower. He has a shirt with our sign on it. Is he one of us?
 

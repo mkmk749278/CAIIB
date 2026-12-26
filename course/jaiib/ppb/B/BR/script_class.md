@@ -48,11 +48,11 @@ N009 · Working capital, for example a cash credit.
 
 > 1 C: "WORKING CAPITAL: current assets, CASH CREDIT"
 
-N010 · How much may one single customer get at the most, measured on our best capital?
+N010 · How much may a single customer get at the most, as a share of our tier one capital?
 
 > 1 C: "One borrower: maximum?" · H: 6 s
 
-N011 · Twenty per cent of tier one. A whole group, twenty-five.
+N011 · Twenty per cent. A whole group, twenty-five.
 
 > 1 C: "One customer 20 % of TIER 1 · group 25 %"
 
