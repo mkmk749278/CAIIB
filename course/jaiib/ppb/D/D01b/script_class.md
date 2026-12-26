@@ -1,6 +1,6 @@
 # D01b · "A Broom as a Present" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of D01 (business ethics, code of ethics, code of conduct, ethics committee, governance history)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.4, D1.5 (business ethics, codes, ethical organisation).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Shivamma's broom, Gangadhar from the marketing department. Case: Chaliyar Commercial Bank, Nilambur: Beena, Haris, Unni.
@@ -98,11 +98,11 @@ N021 · They are right as long as only the target of the month counts. But a ban
 
 > 1 C: "Short profit ↔ long TRUST: ethics and long-term profit go together"
 
-N022 · Somebody writes, business ethics looks only at things that the law forbids. Is that right?
+N022 · An exam statement claims that business ethics looks only at things the law forbids. Is that right?
 
 > 1 C: ""Only what the law forbids" → right?" · H: 4 s
 
-N023 · No. Also at the grey ones.
+N023 · No. It also deals with the grey areas.
 
 > 1 C: "Grey areas too"
 
@@ -184,11 +184,11 @@ N041 · Then came the great scandals. And after them came the regulators. In nin
 
 > 1 C: "SEBI ACT, 1992: protects investors"
 
-N042 · Then a rule with a strange name, Clause forty-nine. Listed companies must have independent directors, and must show their books. In its strict form it came into force from the end of two thousand and five.
+N042 · Then came Clause forty-nine of the Listing Agreement, requiring listed companies to have independent directors and show their books clearly. In its strict form it came into force from the end of two thousand and five.
 
 > 1 C: "CLAUSE 49 of the listing agreement (revised 2004, in force by end of 2005): board, independent directors, accountability"
 
-N043 · All that has made business more honest, and not less. The paper likes to turn that round.
+N043 · All that made business more ethical, not less. Watch out, because exam questions like to flip that around.
 
 > 1 C: "SEBI and Clause 49 STRENGTHENED ethics"
 
@@ -286,7 +286,7 @@ N065 · No. It is more.
 
 ## From memory
 
-N066 · The ribbon is off, and three things. One. The two codes, what does each of them give us?
+N066 · The ribbon is off, so let us quickly check three things from memory. One. The two codes, what does each of them give us?
 
 > 1 C: "Memory 1: two codes?" · H: 7 s
 

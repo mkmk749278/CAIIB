@@ -348,7 +348,7 @@ N080 · Kaveri says goodbye, so let us quickly check three things from memory. O
 
 > 1 C: "Memory 1: four parts of AI?" · H: 10 s
 
-N081 · Machine learning, natural language processing, computer vision, and voice recognition, it learns, understands language, sees, and hears. Second. The three service models of the cloud?
+N081 · It learns, that is machine learning. It understands language, natural language processing. It sees, computer vision. And it hears, voice recognition. Second. The three service models of the cloud?
 
 > 1 C: "Memory 2: three service models?" · H: 8 s
 

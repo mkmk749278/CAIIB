@@ -1,6 +1,6 @@
 # D03b · "Halamma's Son" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of D03 (value conflict, dilemma, three ways to think, tests, 4P, crisis)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 8 / 8 / 9 and 8.5 / 8 / 8.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D2.9 to D2.12 (golden rule, ethical reasoning, dilemmas, decision making).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Halamma (cleaner), her son Ningappa. Case: Vaippar Commercial Bank, Sattur: Muthu, Thilaga, Pandian.
@@ -90,7 +90,7 @@ N019 · Sometimes it is not even within us. The group wants the deal, and I want
 
 > 1 C: "INDIVIDUAL ethics ↔ pressure of the GROUP"
 
-N020 · A manager says, forget that small mistake, the deal must be closed today. The young woman thinks that it is wrong. What stands against what?
+N020 · A manager says, forget that small mistake, the deal must be closed today. The young woman thinks that it is wrong. What two forces are in conflict here?
 
 > 1 C: ""Ignore it, close the deal" · she thinks it is wrong → ?" · H: 7 s
 
@@ -112,7 +112,7 @@ N024 · How do we decide now? We can look at the same thing through three pairs 
 
 > 1 C: "THREE WAYS to think"
 
-N025 · Through the first one you count. What helps most people, and hurts the fewest? It looks at the end, the result.
+N025 · Through the first one you count what helps the most people and hurts the fewest. It is ends-based thinking, also called utilitarianism.
 
 > 1 C: "1. ENDS-BASED (utilitarian): greatest good for the greatest number"
 
@@ -220,17 +220,17 @@ N050 · So not only those who own the shares. In a good decision all others are 
 
 > 1 C: "Not only SHAREHOLDERS' profit"
 
-N051 · And if things still go wrong, and everybody shouts? A crisis has three phases. Before, during, and after.
+N051 · And if things still go wrong, and everybody shouts? A crisis has three phases. Pre-crisis, when we prepare. The crisis itself, when we act and tell the truth. And post-crisis, when we repair the trust.
 
 > 1 C: "ETHICAL CRISIS: 1. PRE-CRISIS (prepare) · 2. CRISIS (tell the truth, act) · 3. POST-CRISIS (repair trust)"
 
-N052 · An ethical crisis has a before, a during, and an after. How many phases are there?
+N052 · A bank trains its people today for a scandal that has not happened yet. Which phase is that?
 
-> 1 C: "Phases of a crisis?" · H: 4 s
+> 1 C: "Training before any scandal: which phase?" · H: 4 s
 
-N053 · Three.
+N053 · Pre-crisis, the phase of preparing.
 
-> 1 C: "3"
+> 1 C: "PRE-CRISIS"
 
 ## From the paper: pressure
 
@@ -352,7 +352,7 @@ N081 · Three.
 
 ## From memory
 
-N082 · Somebody turns on the fan, and three things. One. What is the difference between a dilemma and a temptation?
+N082 · Somebody switches on the fan, so let us quickly check three things from memory. One. What is the difference between a dilemma and a temptation?
 
 > 1 C: "Memory 1: dilemma, temptation?" · H: 7 s
 
@@ -360,7 +360,7 @@ N083 · In a dilemma both sides are right, in a temptation one is wrong. Second.
 
 > 1 C: "Memory 2: three ways of thinking?" · H: 8 s
 
-N084 · The end, the rule, and the place of the other one. And the last. The first of the five steps?
+N084 · The ends-based lens, the rule-based lens, and the Golden Rule. And the last. The first of the five steps?
 
 > 1 C: "Memory 3: first step?" · H: 4 s
 

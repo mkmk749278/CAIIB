@@ -1,6 +1,6 @@
 # D01 · "Two Hundred Rupees Too Much" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First class of Module D (ethics, values, dignity, inside and outside, trusteeship, myths)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8 / 8 / 8 / 9 and 9 / 9 / 8.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.1, D1.2, D1.3 (values, ethics, business values, dimensions of ethics).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Shivamma (sells brooms). Case: Pamba Commercial Bank, Ranni: Annamma, Biju, Saritha.
@@ -86,7 +86,7 @@ N018 · Is that right? No. He did not understand it, and we knew that he did not
 
 > 1 C: "LEGAL, but UNETHICAL"
 
-N019 · In the paper someone says ethics means only obeying the law. What do you answer?
+N019 · An exam question claims that ethics means only obeying the law. What do you answer?
 
 > 1 C: ""Ethics = only obeying the law" → ?" · H: 5 s
 
@@ -116,7 +116,7 @@ N025 · Honesty you know. To say what is true, even if it hurts. Trust grows fro
 
 > 1 C: "HONESTY: truthfulness → TRUST"
 
-N026 · A clerk is friendly to rich people, and short with a woman who cannot write. Which principle does he break?
+N026 · A clerk is friendly to rich people, and rude to a woman who cannot write. Which principle does he break?
 
 > 1 C: "Rude to a woman who cannot write → which principle?" · H: 5 s
 
@@ -124,7 +124,7 @@ N027 · Dignity.
 
 > 1 C: "Dignity"
 
-N028 · Someone writes that fairness means giving everyone what he wishes. True or false?
+N028 · A statement says that fairness means giving everyone what he wishes. True or false?
 
 > 1 C: ""Fairness = everyone gets what he wishes" → ?" · H: 4 s
 
@@ -172,7 +172,7 @@ N038 · Now put that beside business ethics. Ethics asks, is it right? Values as
 
 > 1 C: "BUSINESS ETHICS: right or wrong? · BUSINESS VALUES: what matters to us?"
 
-N039 · And there are two kinds of values. Some are the goal, like security for all depositors. Others are the way, like honesty and hard work.
+N039 · And there are two kinds of values: terminal values, which are the goal like security for all depositors, and instrumental values, which are the way like honesty and hard work.
 
 > 1 C: "TERMINAL values = the goal · INSTRUMENTAL values = the way to it"
 
@@ -338,7 +338,7 @@ N077 · No, they last.
 
 ## From memory
 
-N078 · Gowri puts the two hundred rupees into an envelope, and three things. One. What is the difference between values and ethics?
+N078 · Gowri puts the two hundred rupees into an envelope, so let us quickly check three things from memory. One. What is the difference between values and ethics?
 
 > 1 C: "Memory 1: values, ethics?" · H: 7 s
 

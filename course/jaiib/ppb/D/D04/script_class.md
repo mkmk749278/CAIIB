@@ -1,6 +1,6 @@
 # D04 · "Just Cough Once" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of D04 (insider trading, proprietary data, bribes, third parties)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D3.1 to D3.4 (insider trading, proprietary data, bribery, third parties).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Siddharth (Keerthana's school friend). Case: Gundar Commercial Bank, Kovilpatti: Valli, Doss, Vetrivel.
@@ -170,7 +170,7 @@ N038 · And if a firm lets its people pay bribes, the firm pays a fine. Unless i
 
 > 1 C: "Section 9: COMPANY fined, unless it had proper safeguards"
 
-N039 · And one more. An officer who earns forty thousand a month and owns three houses must explain it.
+N039 · And one more rule, called disproportionate assets: an officer who earns forty thousand a month and owns three houses must explain where the wealth came from.
 
 > 1 C: "Section 13: wealth beyond known income = criminal MISCONDUCT"
 
@@ -182,11 +182,11 @@ N041 · No. The taking alone is the offence.
 
 > 1 C: "Accepting is enough"
 
-N042 · A shopkeeper was forced to pay a clerk on Monday. Until when must he report it?
+N042 · A shopkeeper was forced to pay a clerk on Monday. By when must he report it?
 
 > 1 C: "Forced on Monday → report within?" · H: 5 s
 
-N043 · Within seven days, until the next Monday.
+N043 · Within seven days, by the next Monday.
 
 > 1 C: "7 days"
 
@@ -238,7 +238,7 @@ N054 · Doss is leaving the bank, and he sends the list of four hundred gold cus
 
 > 1 C: "Q2. 400 customers to private e-mail → ?" · H: 6 s
 
-N055 · Proprietary data. They belong to the bank.
+N055 · Proprietary data. It belongs to the bank.
 
 > 1 C: "Proprietary data"
 
@@ -302,7 +302,7 @@ N069 · No.
 
 ## From memory
 
-N070 · The flowers smell all over the hall, and three things. One. When is news U-P-S-I?
+N070 · The flowers fill the hall with scent, so let us quickly check three things from memory. One. When is news U-P-S-I?
 
 > 1 C: "Memory 1: UPSI, two signs?" · H: 7 s
 

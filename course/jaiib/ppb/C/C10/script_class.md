@@ -1,6 +1,6 @@
 # C10 · "Dear Customer, Press Here" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of C10 (phishing, smishing, vishing, whaling and other frauds on people)
+- Status: **c1.1 LOCKED (26 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C7.2, C7.7 (social engineering, cyber frauds, customer awareness).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Puttamma (flour mill), Venkoba (retired postman). Case: Rangit Commercial Bank, Namchi: Dawa, Yangchen, Sangay.
@@ -74,7 +74,7 @@ N015 · The call is vishing, the text message is smishing.
 
 > 1 C: "Vishing · smishing"
 
-N016 · Sometimes the message has a number in it: call us. If you call, a machine answers, press one, type your card number. It sounds just like a real bank.
+N016 · Sometimes the message has a number in it: call us. If you call, an automated voice answers, the I-V-R. Press one, type your card number. It sounds just like a real bank.
 
 > 1 C: "Number in the false SMS → false automatic voice (IVR)"
 
@@ -96,7 +96,7 @@ N020 · And if the fish is very large, the chairman or a director? Then it is a 
 
 > 1 C: "WHALING: aimed at TOP people, chairman, directors"
 
-N021 · In a paper somebody called that dolphining. It does not exist. And there is no mishing either.
+N021 · Some exam questions put in fake terms like dolphining or mishing, neither of them exists.
 
 > 1 C: "DOLPHING ✗ · MISHING ✗: no such words"
 
@@ -142,7 +142,7 @@ N031 · From that minute the codes of the bank go to him. If your phone is sudde
 
 > 1 C: "OTP goes to the thief · sign: no network"
 
-N032 · And at the railway station there is a free socket for charging. What if it does not only give, but also takes? That is juice jacking.
+N032 · And at the railway station there is a free public U-S-B port for charging. What if it does not only give power, but also steals data? That is juice jacking.
 
 > 1 C: "JUICE JACKING: public USB charger puts bad software on the phone or steals data"
 
@@ -172,7 +172,7 @@ N038 · Call at once, the bank and one nine three zero. That is the national hel
 
 > 1 C: "HELPLINE 1930 (old: 155260)"
 
-N039 · There is also a page of the government, cybercrime dot gov dot in.
+N039 · There is also the official government portal, cybercrime dot gov dot in.
 
 > 1 C: "cybercrime.gov.in"
 
@@ -188,7 +188,7 @@ N042 · We ourselves have duties too. We must search for fake pages and fake app
 
 > 1 C: "Banks: ANTI-PHISHING service to find and close false sites and apps"
 
-N043 · And our people in the computer room must know how thieves think. If you know the tricks, you see them coming.
+N043 · And our I-T security team must know how fraudsters think. If you know the tricks, you see them coming.
 
 > 1 C: "IT staff must know ATTACK PATTERNS → detect early, respond"
 
@@ -282,7 +282,7 @@ N064 · One nine three zero.
 
 ## From memory
 
-N065 · The scorpion is dead, Puttamma has deleted it, and three things. One. Three ways, three names?
+N065 · The scorpion is gone, Puttamma has deleted the message, so let us quickly check three things from memory. One. Three ways, three names?
 
 > 1 C: "Memory 1: three ways, three names?" · H: 8 s
 
