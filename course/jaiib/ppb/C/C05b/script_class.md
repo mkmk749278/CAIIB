@@ -24,7 +24,7 @@ N003 · It is. But there are limits, because anybody who keeps other people's mo
 
 ## Money that is paid in first
 
-N004 · The card of her brother, the wallet in her phone, they are the same thing. Somebody pays in money first, and spends it later.
+N004 · Her brother's card and the wallet on her phone are the same thing. Somebody puts money in first, and spends it later.
 
 > 1 C: "PAID FIRST, spent later"
 
@@ -82,7 +82,7 @@ N017 · She can buy with it, but she cannot send it to a friend.
 
 > 1 C: "Only for goods and services · no transfer, no cash"
 
-N018 · In the paper somebody writes, twenty thousand a month, and two lakh forty thousand a year. That is just the double, and it is wrong.
+N018 · In the exam paper, one option says twenty thousand a month, and two lakh forty thousand a year. That is double the limit, and it is wrong.
 
 > 1 C: ""Rs 20,000 / Rs 2.4 lakh" ✗"
 
@@ -128,7 +128,7 @@ N028 · Put the three side by side. Gift ten thousand, once. Small, ten thousand
 
 > 1 C: "GIFT 10,000 once · SMALL 10,000, reloadable · FULL 2,00,000"
 
-N029 · Three people have these balances. Nine thousand in a small wallet. Fifteen thousand in a small wallet. One lakh sixty thousand in a full one. Which one cannot be?
+N029 · Three people have these balances. Nine thousand in a small wallet. Fifteen thousand in a small wallet. One lakh sixty thousand in a full one. Which one is not allowed?
 
 > 1 C: "9,000 small · 15,000 small · 1.6 lakh full → impossible?" · H: 8 s
 
@@ -138,11 +138,11 @@ N030 · The fifteen thousand in the small one.
 
 ## The bank in a window
 
-N031 · Shekharappa is eighty, and he has no wallet. But he sits at the computer of the library, and there, in the browser, the window for websites, he looks at his pension. That is internet banking.
+N031 · Now let us move from wallets to banking on a computer or phone. Shekharappa is eighty, and he has no wallet. He sits at the library computer, and there, in the browser, the window for websites, he checks his pension. That is internet banking.
 
 > 1 C: "INTERNET BANKING: through a web BROWSER"
 
-N032 · If Vidya does the same in the app of her phone, it is mobile banking. Also with a code from a simple phone, or by S-M-S.
+N032 · If Vidya does the same in the app on her phone, it is mobile banking. It also works with a code from a simple phone, or by S-M-S.
 
 > 1 C: "MOBILE BANKING: APP, USSD code, SMS"
 
@@ -196,7 +196,7 @@ N044 · And if no card is held to a machine, one of the two must be dynamic. It 
 
 > 1 C: "One factor DYNAMIC, new for each payment (since 1 April 2026)"
 
-N045 · A code by S-M-S is such a one. But it is not the only one any more. The finger can do it too.
+N045 · An S-M-S code is one example. But it is not the only one any more. A fingerprint can do it too.
 
 > 1 C: "SMS OTP = one way, others allowed: app, fingerprint"
 
