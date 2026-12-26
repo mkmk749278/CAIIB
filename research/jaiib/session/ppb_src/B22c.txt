@@ -1,0 +1,75 @@
+# B22c · "Twenty Women and One Blue Book" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B22 (microfinance institutions, co-lending)
+- Syllabus: B17.6, B17.7, B17.8 (NBFC-MFI, microfinance, co-lending).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Lalitamma (leader of a women's group), Mr Joseph. Case: Shahanur Commercial Bank, Anjangaon: Prachi, Meena and Suresh, Zubeida, Satpuda Micro Finance.
+- Greeting / goodbye: fresh for B22c.
+===
+## Opening
+Twenty women sit in a circle under a neem tree, half an hour from Hosapete, and one of them has a blue book on her knees. There is room for you between two babies. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+This is Lalitamma's group. Each of them has borrowed a little, twenty thousand, thirty thousand, and none of them gave any security. At home you had to think whether there is a rule for how poor a family must be. || Homework: loans without security for the poorest → who may get them?
+There is. And there is also a rule for how much they may owe, so that the help does not become a stone around their neck. || Two rules: INCOME + total DEBT
+## A very small loan
+We do not look at the woman alone, but at her household. Husband, wife, and the children who are not married. || HOUSEHOLD = husband, wife, unmarried children
+Together they may earn up to three lakh rupees a year. In the village and in the town it is the same number. || Yearly household income up to Rs 3 LAKH, rural and urban
+In older books you find two other limits, one lakh twenty-five thousand, and two lakh. Do not use them. || Old: Rs 1.25 lakh rural · Rs 2 lakh urban
+And there must be no security for it. Such a loan, for such a household, is a microfinance loan. || MICROFINANCE LOAN: COLLATERAL-FREE, household income up to Rs 3 lakh
+Then the second rule. All that this household pays back each month, for all its loans together, may be half of its income. Not more. || All repayments together: max 50 % of the MONTHLY household income
+That includes the loans from other lenders too, and also those with security. || All lenders, all loans
+A family earns twenty thousand rupees a month, and pays seven thousand for other loans. How large may the new instalment be? || Income Rs 20,000 a month · pays 7,000 already → new instalment max? || 9
+Three thousand. Half is ten thousand, and seven are gone already. || 10,000 − 7,000 = Rs 3,000
+## The company that only does this
+Some finance companies do mostly this kind of lending. They are called N-B-F-C, M-F-I. That is a non-banking financial company, microfinance institution. || NBFC-MFI: NBFC – MICROFINANCE INSTITUTION
+To carry this name, at least sixty per cent of their total assets must be such small loans. || QUALIFYING ASSETS: at least 60 % of total assets
+Until June twenty twenty-five it was seventy-five, and long before that eighty-five. Past questions have used both numbers. || Old: 75 % (until June 2025) · 85 % (2011)
+And they need money of their own, net owned funds. Seven crore since March twenty twenty-five, and ten crore by March twenty twenty-seven. || NET OWNED FUND: Rs 7 CRORE by 31 March 2025 (North East: 5) → Rs 10 CRORE by 31 MARCH 2027
+Lalitamma has a question. The company takes twenty-four per cent interest from us. Is there no upper limit? In the past there was a cap. Today RBI fixes no upper limit. || INTEREST: no fixed cap any more (old: margin cap)
+But the board of the company must fix the interest rate, and it may not be usurious, that is, cruelly high. RBI keeps a watch on it. || BOARD-approved pricing · not USURIOUS · RBI's supervision
+They lend to groups like this one, and also to a single woman. But they take no deposits from the public. || Lend to INDIVIDUALS and groups · NO public deposits
+Besides these companies, there are small banks that serve the poor. A Small Finance Bank lends. A Regional Rural Bank lends. And which kind of small bank may not lend at all? || Who does NOT give small loans: Small Finance Bank · Regional Rural Bank · Payments Bank? || 5
+The Payments Bank. It may not lend at all. || PAYMENTS BANK: no lending
+A company has one hundred crore in assets, and fifty-five crore of them are microfinance loans. May it call itself N-B-F-C, M-F-I? || 55 of 100 crore qualifying → NBFC-MFI? || 6
+No. It needs sixty. || Minimum 60 %
+## Two lenders, one loan
+Mister Joseph from a finance company has come too, on his scooter. I have the people here, he says to our manager Gowri, and you have the cheap money. Let us lend together. || CO-LENDING ARRANGEMENT (CLA)
+This is co-lending. You heard the word with the priority sector. Now the rules. Since January twenty twenty-six they apply to every kind of loan, not only to the priority sector. || Since 1 JANUARY 2026: all loans, not only priority sector
+Each of the two must keep at least ten per cent of every single loan. So nobody can say, it is not my money. || Each lender keeps at least 10 % of EACH LOAN
+The old rule was twenty for the finance company and eighty for the bank. If a paper gives you fifty and fifty as the rule, it was wrong then, and it is not the rule today either. || Old (2020): NBFC at least 20 %, bank up to 80 % · "50 : 50" ✗
+What does Lalitamma pay? One rate. It is mixed from the two, by their shares. We say, the blended rate. || BLENDED INTEREST RATE, weighted by the shares
+We give eighty per cent at ten, and he gives twenty per cent at twenty. What does the borrower pay? || 80 % at 10 % + 20 % at 20 % → blended rate? || 11
+Twelve per cent. Eighty per cent of ten is eight, from us. Twenty per cent of twenty is four, from him. || 8 + 4 = 12 %
+And in the books? He gives the loan first. Within fifteen days our part must be in our books, and his in his. || Shares in both books within 15 CALENDAR DAYS of disbursement
+If she pays late, both of us must classify her loan in the same way. One cannot call it good, and the other one bad. || Same classification (SMA / NPA) in both books, borrower by borrower
+And if borrowers do not pay, he may promise to carry the first losses for us, as a cushion. Up to five per cent. || DEFAULT LOSS GUARANTEE by the originating lender: up to 5 %
+What is the smallest share that the finance company must keep in each loan today? || Minimum share of each lender today? || 4
+Ten per cent. || 10 %
+## Anjangaon, Shahanur Commercial Bank
+Now some practice, under another tree. In Anjangaon, where they grow betel leaves, Prachi of Shahanur Commercial Bank sits on the ground with a notebook. || Case: Shahanur Commercial Bank, Anjangaon · Prachi
+Meena and her husband Suresh earn two lakh eighty thousand a year together. Can they get a microfinance loan? || Q1. Household income Rs 2.8 lakh → microfinance? || 6
+Yes. It is below three lakh. || Up to Rs 3 lakh
+Zubeida's household has fifteen thousand a month, and already pays seven thousand five hundred. Can she get one more? || Q2. Income 15,000 · pays 7,500 → another loan? || 7
+No. That is already half. || 50 % reached
+Satpuda Micro Finance wants to lend together with Prachi's bank, and to keep only five per cent. What does she say? || Q3. NBFC keeps 5 % → ? || 5
+At least ten. || 10 % of each loan
+The bank gives ninety per cent at nine, the company ten per cent at nineteen. What is the rate for the borrower? || Q4. 90 % at 9 % + 10 % at 19 % → ? || 12
+Ten per cent. || 8.1 + 1.9 = 10 %
+## Five questions, the way they come in the paper
+Five from the paper. One. Up to what yearly income can a household get a microfinance loan? || 1. Household income up to? || 5
+Three lakh. || Rs 3 lakh
+Two. What share of its assets must be small loans in an N-B-F-C, M-F-I today? || 2. Qualifying assets today? || 5
+Sixty per cent. || 60 %
+Three. Which one cannot give a microloan: a Payments Bank, or a Regional Rural Bank? || 3. No microcredit from: Payments Bank or RRB? || 5
+A Payments Bank. || Payments Bank
+Four. In co-lending, what does the borrower pay: two rates, or one blended rate? || 4. Two rates or one blended rate? || 5
+One blended rate. || Blended rate
+Five. Within how many days must both lenders have their share in their books? || 5. Shares in both books within? || 5
+Fifteen. || 15 calendar days
+## From memory
+The blue book is closed, and three quick questions. One. The two rules for a microfinance household? || Memory 1: two rules? || 8
+Income up to three lakh a year, and repayments up to half of the income. Second. The own funds of such a company by March twenty twenty-seven? || Memory 2: NOF by 31 March 2027? || 5
+Ten crore. And the last. Three numbers of co-lending: the minimum share, the days, the cushion? || Memory 3: share · days · loss guarantee? || 9
+Ten per cent, fifteen days, five per cent. || 10 % · 15 days · 5 %
+Lalitamma reads aloud what she has written in the blue book for today. If we earn more than three lakh, we are too rich for this. If we owe half of what we earn, it is enough. The interest is high, but somebody looks at it. And if a bank and a company lend together, we pay one rate. || M: centre "B22c: microfinance and co-lending" · "Microfinance: no collateral · household up to Rs 3 lakh · repayments max 50 %" · "NBFC-MFI: qualifying assets 60 % · own funds 7 → 10 crore by March 2027 · no rate cap, not usurious · no deposits" · "Payments Bank: no loans" · "Co-lending since 1 Jan 2026: 10 % each · blended rate · 15 days · same NPA · 5 % guarantee"
+One of the women sells pickles. She has two helpers now, and a machine that closes the jars. Is she still a poor household, or is she already an enterprise? Who decides that? || Homework: when is a small business "micro", when "small", when "medium"?
+At the end the women sing. Our clerk Thimmaiah knows the song, and now he must sing too. || Next: micro, small and medium enterprises

@@ -1,0 +1,107 @@
+# B12 · "The purse in the phone" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Prepaid payment instruments: what they are, closed system, small and full-KYC, limits, cash, sending money, gift cards, payments abroad, old names; first part of the plan of B12
+- Syllabus: B6.3 (prepaid cards).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Master Direction on PPIs 2021, as at 31 December 2026 (new draft not final).
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Harsha (15, bus pass), his aunt Mumtaz (wallet). Case: Kudavanar Commercial Bank, Vedasandur: Dhanush, Mrs Jacob.
+- Greeting / goodbye: fresh for B12.
+===
+## Opening
+On bus number four in Davanagere, a boy holds his card to a grey box, and it beeps. His aunt pays with her phone. And Chethan from Bhadra Bank, who sits behind them, is looking for coins. Sit by the window, this is a short ride. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+The boy is Harsha, fifteen years old. The aunt is Mumtaz. Both of them have paid with money that they had put in before. || Harsha: bus card · aunt Mumtaz: phone wallet
+How much may be in such a purse in the phone? Last time we left this question open. || Homework: how much may be in a phone wallet?
+It depends on how well the owner is known. || It depends on KYC
+## Filled first, spent later
+With a credit card, the bank pays first. With a debit card, the account pays now. With these things, you have paid already, yesterday. || CREDIT: later · DEBIT: now · PREPAID: before
+They are called prepaid payment instruments, P-P-I. || PREPAID PAYMENT INSTRUMENT (PPI)
+It may be a card, or a wallet in the phone. The money in it was stored before, and with it you pay for goods and services. || Card or WALLET · value STORED in advance
+Who works in the background? The one who issues it, the one who holds it, the shop, and the network between them. Four. || FOUR parties: ISSUER · HOLDER · MERCHANT · NETWORK / acquirer
+Metro card, credit card, cheque. Which of these is prepaid? || Metro card · credit card · cheque: prepaid? || 5
+The metro card. || Metro card
+## Only in our own shop
+Harsha has another card in his bag, from the canteen of his school. With it he can buy samosas there, and nowhere else. || School canteen card
+The canteen gives it out, and only the canteen takes it. That is a closed system. || CLOSED SYSTEM: usable only at the ISSUER'S OWN outlets
+No cash withdrawal, and it cannot be used at any other merchant's shop. RBI does not regulate such cards, and nobody needs its permission for them. || No cash · no third party · NOT regulated by RBI
+A coffee chain sells a card with which you can drink coffee in all its own shops. Does it need the approval of RBI? || Coffee chain's own card → RBI approval? || 6
+No. It is a closed system. || Closed system
+But if a card or a wallet is good in the shops of others, RBI watches. And then there are two kinds. || Good in OTHER shops → RBI rules → TWO kinds
+## The small one and the full one
+The small one. Mumtaz gave only her number and her name for it, on a rainy evening. || SMALL PPI: MINIMUM DETAILS (part KYC)
+Since we know so little about her, everything is small. Not more than ten thousand rupees may be in it. || SMALL: balance up to Rs 10,000
+Not more than ten thousand may go in during a month, and not more than ten thousand may go out. || IN: Rs 10,000 a month · OUT: Rs 10,000 a month
+And in a whole year, not more than one lakh twenty thousand in. || IN during a year: Rs 1,20,000
+With it she can only buy. No cash from it, and no sending to others. || Only PURCHASES · no cash · no transfer
+And within twenty-four months she must bring her papers. || To be converted to full KYC within 24 MONTHS
+If she completes full K-Y-C, Know Your Customer, she gets the full-KYC wallet, and up to two lakh may be in it. || FULL-KYC PPI: balance up to Rs 2 LAKH (old: Rs 1 lakh, till May 2021)
+Now she may also draw cash and send money. || Full KYC: CASH and TRANSFERS possible
+A small wallet has nine thousand in it. Today is payday, and she wants to put in three thousand more. Possible? || Small wallet: 9,000 + 3,000 → ? || 7
+No. Only one thousand more. || Max Rs 10,000
+And with a full one? || Full-KYC wallet → ? || 4
+Of course. Up to two lakh. || Up to Rs 2 lakh
+## What the full one can do
+First, cash withdrawal. With a bank-issued prepaid card at a shop's card machine, you can draw two thousand at a time, and ten thousand a month. || CASH at a shop: Rs 2,000 a time · Rs 10,000 a month
+Then sending. If you have registered somebody before, you may send him up to two lakh a month. || To a PRE-REGISTERED person: up to Rs 2 LAKH a month
+To anybody else, only ten thousand in a month. || To OTHERS: Rs 10,000 a month
+In past papers there were false numbers, fifty thousand, five thousand. The right one is ten. || "Rs 50,000" ✗ "Rs 5,000" ✗ → Rs 10,000
+And how do you fill it? By U-P-I, by card, or with cash. But cash only up to fifty thousand a month. || Loading with CASH: up to Rs 50,000 a month, within the limit of the PPI
+And your wallet must work with other wallets too, called interoperability, through U-P-I or the card network. || INTEROPERABLE: through UPI (wallets) or card networks (cards)
+How long is it valid? At least one year, counted from the last time you loaded it. || VALIDITY: at least 1 YEAR from the LAST loading
+Mumtaz has a full wallet. She wants to send twenty-five thousand to a painter whom she never registered. Can she? || Full KYC, Rs 25,000 to someone not registered → ? || 8
+No. To him only ten thousand a month. If she registers him, yes. || Rs 10,000 · register him → up to Rs 2 lakh
+A wallet was opened in January and filled again in June. Until when is it valid at least? || Opened January, last filled June → valid at least until? || 8
+Until June of the next year. || 1 year from last loading
+## A present
+For Harsha's birthday, his aunt buys a gift card. Up to ten thousand rupees may be on it. || GIFT PPI: at most Rs 10,000
+When it is empty, it is empty. You cannot reload it. || NOT reloadable
+And you cannot withdraw cash from it. The issuer must know who bought it, but not who gets it. || No cash · KYC of the BUYER
+Harsha would like to have five hundred rupees of it in notes. Is that possible? || Gift card → Rs 500 in cash? || 5
+No. || No cash
+Somebody asks for a gift card for fifteen thousand. What does the shop tell him? || Gift card for Rs 15,000 → ? || 6
+Ten thousand is the most for one card. || Max Rs 10,000
+## Across the border
+Mumtaz has a brother in Singapore. Can I pay there with my wallet, she asks? || Abroad with a wallet?
+In general no. But with one kind, yes. It must have full K-Y-C, and it must come from a bank that is allowed to deal in foreign exchange. || Only FULL-KYC PPI from a bank with an AD CATEGORY-I licence
+And she must have asked for it expressly. || Only on the holder's EXPLICIT request
+Then she can pay for goods and services abroad. Ten thousand for one payment, and fifty thousand in a month. || Rs 10,000 per payment · Rs 50,000 a MONTH
+But she cannot send him money with it. For that there are other ways. || Goods and services ✓ · sending money, LRS ✗
+And the other way round, if he sends her something by a money transfer service? Then up to fifty thousand may go onto her card, and the rest into her account. || From abroad (MTSS): up to Rs 50,000 into the PPI, the rest to the account
+She wants to buy a book in Singapore for twelve thousand rupees, with her full wallet. What is the obstacle? || Book from Singapore, Rs 12,000 → ? || 7
+One payment may not be more than ten thousand. || Max Rs 10,000 a payment
+## The old names
+In many old papers you find three names. Closed, semi-closed and open. || OLD names: CLOSED · SEMI-CLOSED · OPEN
+Semi-closed, that was a wallet for many shops, but without cash. || SEMI-CLOSED: many shops, NO cash
+Open, that was a card from a bank, for shops and for cash. || OPEN: shops AND CASH, only from banks
+Today RBI only speaks of small and full K-Y-C. But if the question uses the old names, answer in the old language. || Today: SMALL · FULL-KYC
+A question says, with this wallet she pays in many shops, but she can never draw cash. Which old name is it? || Many shops, never cash → old name? || 6
+Semi-closed. || Semi-closed
+And which one gave cash? || Cash → old name? || 5
+Open. || Open system
+## Vedasandur, Kudavanar Commercial Bank
+Now some practice. Next stop, please get off. In Vedasandur, Dhanush looks after wallets for Kudavanar Commercial Bank. || Case: Kudavanar Commercial Bank, Vedasandur · Dhanush
+A labourer has a small wallet. This year he has already put in one lakh fifteen thousand. How much more is possible in this year? || Q1. Small PPI: Rs 1,15,000 loaded this year → how much more? || 9
+Five thousand. The limit is one lakh twenty thousand. || Rs 5,000
+He wants to draw five hundred in cash from it. What does Dhanush say? || Q2. Cash from a small PPI → ? || 5
+Not from a small one. First bring the papers. || Not allowed
+His sister has a full wallet with one lakh ninety thousand. Mrs Jacob, the manager, lets her put in another twenty. What is wrong? || Q3. 1,90,000 + 20,000 → ? || 7
+Then it would be more than two lakh. || Max Rs 2 lakh
+And a hotel wants to sell cards that are only good in its own restaurant. Does it have to ask RBI? || Q4. Card for its own restaurant only → RBI? || 5
+No. || Closed system
+## Five questions, the way they come in the paper
+Five from the paper. One. What does P-P-I mean? || 1. PPI = ? || 5
+Prepaid payment instrument. || Prepaid Payment Instrument
+Two. How much may be in a full K-Y-C instrument at the most? || 2. Full KYC: maximum balance? || 5
+Two lakh rupees. || Rs 2 lakh
+Three. And in a small one? || 3. Small PPI: maximum balance? || 5
+Ten thousand. || Rs 10,000
+Four. Can a gift card be filled again? || 4. Gift PPI: reloadable? || 5
+No. || No
+Five. How much may one payment abroad be, at the most? || 5. Cross-border: per payment? || 5
+Ten thousand. || Rs 10,000
+## From memory
+The bus has reached the last stop, so let us check three things from memory. One. Who are the four parties? || Memory 1: four parties? || 10
+Issuer, holder, merchant, network. Two. For how long is an instrument valid at the least, after the last loading? || Memory 2: validity? || 5
+One year. And the last one. Which instrument is not regulated by RBI? || Memory 3: not regulated by RBI? || 5
+The closed one, for the issuer's own shops. || Closed system
+Harsha gets off first. Chethan has still found no coins, and the conductor looks at him for a long time. Then the grey box beeps once more. Mumtaz has paid for him. || M: centre "B12: prepaid" · "Filled first · issuer, holder, merchant, network" · "Closed: own shops only, no RBI" · "Small: 10,000 balance, 10,000 a month in and out, 1.2 lakh a year, no cash, 24 months" · "Full KYC: Rs 2 lakh, cash, transfer (registered 2 lakh, others 10,000)" · "Gift: Rs 10,000, no refill, no cash" · "Abroad: 10,000 / 50,000, AD-I bank, goods only" · "Old: semi-closed = no cash, open = cash"
+And the last question of the ride. You hold your card to the machine, and it asks for no secret number. Up to how much? || Homework: tap and pay without a PIN: up to how much?
+At home Chethan finds four coins in the lining of his jacket. || Next: debit cards, co-branded cards, tap and pay

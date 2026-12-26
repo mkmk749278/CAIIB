@@ -150,7 +150,7 @@ N033 · Poornima also asks what is left over at the end of each month, and wheth
 
 > 1 C: "Monthly SURPLUS · INSURANCE cover"
 
-N034 · And one thing comes before any investment, an emergency fund. It holds the expenses of three to six months, and she must be able to get at it at once.
+N034 · And one thing comes before any investment, an emergency fund. It holds the expenses of three to six months, and she must be able to take it out at once.
 
 > 1 C: "EMERGENCY money: 3 to 6 MONTHS of expenses, in liquid, safe form"
 
@@ -168,7 +168,7 @@ N037 · Before the plan, Poornima must know one more thing. How much risk can Va
 
 > 1 C: "Risk"
 
-N038 · First, if she loses a quarter of the money, can she still pay for her life? That is her risk capacity. You can calculate it.
+N038 · First, if she loses a quarter of the money, can she still meet her living expenses? That is her risk capacity. You can calculate it.
 
 > 1 C: "RISK CAPACITY: can she AFFORD the loss? (numbers)"
 
@@ -206,7 +206,7 @@ N046 · And what has more than five years can go into shares, and grow.
 
 > 1 C: "Over 5 YEARS: GROWTH, shares"
 
-N047 · Because in ten years a bad year can be made good. In one year it cannot.
+N047 · Because over ten years, a bad year in the market can recover. In one year, it cannot.
 
 > 1 C: "Long time heals a bad year"
 
@@ -262,7 +262,7 @@ N059 · Ask about his situation and his goals.
 
 > 1 C: "Know the client: situation, goals"
 
-N060 · The dentist also has a house worth seventy lakh, and a loan of twenty-five lakh. What is his net worth?
+N060 · Along with his forty-five lakh in savings, the dentist has a house worth seventy lakh, and a loan of twenty-five lakh. What is his net worth?
 
 > 1 C: "Q2. 45 + 70 − 25 = ?" · H: 9 s
 

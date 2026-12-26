@@ -1,0 +1,97 @@
+# C01b · "Seven things about a glass of tea" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · The marketing mix: four Ps and seven Ps, core product, price, place, promotion, people, process, physical evidence; what makes a service different; pricing; second part of the plan of C01
+- Syllabus: C1.2 (marketing mix).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); tea stalls of Govinda and Shakuntala. Case: Lakshmantirtha Commercial Bank, Ponnampet: Harshitha, Mr Rego.
+- Greeting / goodbye: fresh for C01b.
+===
+## Opening
+Chethan of Bhadra Bank has written a list on a paper napkin, and a drop of tea has run through the middle of it. One to seven, it says. Seven things in which the stall of Shakuntala differs from that of Govinda. Hold the napkin by the corner, please, it is wet. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+What did you find? Same tea, same price, and still nineteen in the queue. || Homework: what else is different?
+You may have three or four. Together we shall find all seven. || Seven things
+## The first four
+The first P is the product. What do you get here? The tea. And if you like, with ginger in it. || 1. PRODUCT: what is offered
+What does it cost? Price. || 2. PRICE
+Where do I get it? Right beside the bus stop. Place. || 3. PLACE: where and how one gets it
+And how do I hear of it? Govinda shouts. Promotion. || 4. PROMOTION: how people hear of it
+Four words, all with P. For soap and biscuits they are enough. || The 4 Ps: PRODUCT · PRICE · PLACE · PROMOTION (goods)
+Promotion, place, people, price. Which one does not belong to the first four Ps? || Promotion · place · people · price → not one of the 4? || 7
+People. That comes in a moment. || People
+## In the bank
+Now let us apply this to a bank. The product is the account, the loan, and the card, with all their features. And the policies that we sell for others. || PRODUCT: deposits, loans, cards, third-party insurance and funds
+Inside each product there is a core. In the paper there was a cake of soap, with paper, plastic and print around it. What is the core? || Soap · paper · plastic · printed cover → core product? || 6
+The soap. The rest is only a wrapping. || CORE PRODUCT: the soap itself
+The price of a deposit is the interest that we pay. The price of a loan is the interest that we take. || PRICE: interest on DEPOSITS · interest on LOANS
+And there is more to it. Fees, penal charges, the minimum balance. || + FEES · commission · PENAL charges · MINIMUM BALANCE
+A statement says, price in a bank is only the interest. Is that right? || "Price = interest only" → right? || 5
+No. || Wrong: fees and charges too
+The place, once this was only the building. Today it is also the telephone in your hand. || PLACE: branch, ATM, point of sale, agent · mobile, internet, UPI
+So of all the Ps, place has changed the most. It no longer needs walls. || No physical boundaries today: PLACE
+And promotion? The poster, the talk at the counter, the gift at the opening, the newspaper, the message. || PROMOTION: advertising · personal selling · offers · public relations · direct and digital
+A bank brings out an app, new cash machines, and internet banking. Which P is it working on? || App, ATMs, internet banking → which P? || 5
+Place. || Place
+And another one designs a savings account for young engineers, and gives them half a per cent more. Which two Ps? || Account for young engineers + ½ % more → which two? || 7
+Product and price. || Product and Price
+## And three more
+But a bank is no soap. Nobody can touch a loan. So there are three more. || Services need 3 more Ps
+Who serves me? Shakuntala, who knows about the sugar. People. || 5. PEOPLE: staff, manners, skill
+How does it go? At her stall, you pay after you have drunk. At his, you queue twice. Process. || 6. PROCESS: steps, speed, errors
+And what do I see? She wipes the counter, and the glasses shine. Physical evidence. || 7. PHYSICAL EVIDENCE: what can be seen and touched
+In the bank this is the hall, the card, the app, the receipt. || Branch look · card · app screen · statement · receipt
+Why does it matter? Because the service itself is invisible. The customer wants to see something that he can trust. || Makes an INVISIBLE service visible
+So four and three, that is seven. || 4 + 3 = 7 Ps: PEOPLE · PROCESS · PHYSICAL EVIDENCE added
+A loan takes nineteen days because the file passes through six hands. Which P has a problem? || 19 days, six hands → which P? || 5
+Process. || Process
+And the ceiling of the branch is dripping, on the customers. Which P is that? || Dripping ceiling → which P? || 5
+Physical evidence. || Physical evidence
+Which of the seven matters most, when somebody stands in front of you? The people. || Most emphasised in delivery: PEOPLE
+In the options you will meet strange Ps, such as presence, priority, participants. They do not belong here. || NOT among the 7: Presence · Priority · Participants
+## Why a service is different
+Let us look once more at why tea at a stall is not a cake of soap. || Five traits of a service
+You cannot touch it before you have it. || 1. INTANGIBLE: no physical form
+It is made and used at the same moment, Shakuntala cannot stay at home. That makes a service inseparable. || 2. INSEPARABLE: made and used together
+It is different each time. In the morning she is fresh, and in the evening tired. || 3. VARIABLE: depends on who serves, and when
+You cannot store it, an hour without a customer is gone forever. That is called perishability. || 4. PERISHABLE: cannot be stored
+And with a bank there is one more trait, fiduciary trust, because people hand over their savings to you. || 5. TRUST (fiduciary)
+From two to three nobody came to the counter. Can Chethan save up this hour for Monday? Which trait is this? || Empty hour at the counter → saved for Monday? Which trait? || 7
+No. It is perishable. || Perishability
+## Who makes the price?
+How does a bank arrive at the price of a loan? Shakuntala counts milk, sugar, gas. || How is a price made?
+The bank counts what its own money costs. Then the work. Then the danger that somebody does not pay. || COST OF FUNDS + OPERATING COST + RISK
+Then it looks at what the others take. || + COMPETITORS
+And whether people run away if the price goes up. || + how SENSITIVE the customer is
+In the paper the answer was that it is above all the risk which decides, on the advice of the risk department. || Main driver (asked): RISK PROFILING, advised by the RISK MANAGEMENT team
+A customer who has five products with the same bank may get a better price. This is relationship pricing. || RELATIONSHIP PRICING: better price for the whole relationship
+And whatever it costs, it must be stated openly. || TRANSPARENT: rates and charges shown openly
+Two teachers ask for the same personal loan. One always paid on time, the other was often late, and she pays two per cent more. What has made the difference? || Same loan, 2 % more for the late payer → why? || 7
+The risk. || Risk
+## Ponnampet, Lakshmantirtha Commercial Bank
+Now some practice. In Ponnampet, Harshitha of Lakshmantirtha Commercial Bank walks through her branch, and names what she sees. || Case: Lakshmantirtha Commercial Bank, Ponnampet · Harshitha
+A clerk speaks Kodava with an old lady. Which P? || Q1. Clerk speaks the lady's language → ? || 5
+People. || People
+A poster for gold loans hangs in the window. Which one is this? || Q2. Poster in the window → ? || 5
+Promotion. || Promotion
+The fee for a locker has gone up. Which one now? || Q3. Locker fee up → ? || 5
+Price. || Price
+And Mr Rego, the manager, says, we have four Ps, that must do. What does she answer? || Q4. "Four Ps are enough" → ? || 7
+For soap, yes. A service needs seven. || Services: 7 Ps
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. Which three Ps are added for services? || 1. Three added Ps? || 9
+People, process and physical evidence. || People · Process · Physical Evidence
+Two. Internet banking and cash machines. Which P? || 2. Internet banking, ATMs? || 5
+Place. || Place
+Three. Interest on a deposit. Which P? || 3. Interest on deposits? || 5
+Price. || Price
+Four. What does physical evidence mean? || 4. Physical evidence? || 7
+Everything that a customer can see and touch, although the service itself is invisible. || Tangible surroundings and cues
+Five. Is presence one of the seven? || 5. "Presence" one of the 7? || 5
+No. || No
+## From memory
+The napkin has dried. Before we finish, let us check three things from memory. One. The first four Ps? || Memory 1: the 4 Ps? || 9
+Product, price, place, promotion. Two. What does it mean that a service is inseparable? || Memory 2: inseparable? || 7
+It is made and used at the same moment. And the last one. Which P has lost its walls? || Memory 3: P without walls? || 5
+Place. || Place
+Yes, seven things. But Chethan has added an eighth, quite small, at the bottom. She laughs. || M: centre "C01b: the seven Ps" · "Product (core), price (interest, fees), place (no walls), promotion" · "People, process, physical evidence" · "Service: intangible, inseparable, variable, perishable, trust" · "Price: cost, work, risk, others" · "Not: presence, priority"
+And how does it look in our own house? Is there a ramp at our door, and how big must the notice board be? || Homework: our own branch: a ramp? how big is the notice board?
+Govinda, by the way, has bought a sponge this morning. || Next: the branch

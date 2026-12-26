@@ -1,0 +1,101 @@
+# D06c · "Five boxes" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Five heads of income: salary, house property (with sums), business, capital gains, other sources; gifts, farm income, losses, depreciation, tax audit; third part of the plan of D06
+- Syllabus: D3.7, D3.8 (heads of income).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Ganesh, Mr Srinivas. Case: Kadam Commercial Bank, Khanapur: Varshini, Mr Menezes.
+- Greeting / goodbye: fresh for D06c.
+===
+## Opening
+Five empty mango crates stand in a row on the floor of Bhadra Bank. Mr Srinivas has written a word on each one with chalk, and Ganesh throws his slips of paper into them, one by one. Sometimes he hits the wrong one. Do stand behind the line, please. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+Last time you were asked, the cart, the rent, and the interest from the bank, is all this the same kind of income? || Homework: cart, rent, interest: the same kind of income?
+No. The law puts every income into one of five boxes, the five heads of income. And each head has its own rules. || FIVE HEADS OF INCOME
+## The five
+The first head is salaries. You need an employer for that. || 1. SALARIES
+The second is income from house property, for example the rent of a house. || 2. INCOME FROM HOUSE PROPERTY
+The third is profits and gains of business or profession. || 3. PROFITS AND GAINS OF BUSINESS OR PROFESSION
+The fourth is capital gains. That is the profit when you sell a house, shares or gold. || 4. CAPITAL GAINS
+And the fifth is income from other sources. Everything that fits nowhere else goes here. || 5. INCOME FROM OTHER SOURCES: the rest
+Ganesh sells ice cream, he rents out a room, and he gets interest from the bank. Which head does each of the three belong to? || Ice cream · rent · bank interest → which heads? || 9
+The ice cream is business, the rent is house property, and the interest is other sources. || 3 · 2 · 5
+## The first box
+Let us open the boxes one by one, and begin with salaries. The word salary alone is not enough. There must be an employer. || SALARY: needs an EMPLOYER
+An architect earns fifteen lakh in fees from his clients. He is also a partner in a firm, and the firm pays him a salary of one lakh. Under which head does this one lakh go? || Architect: fees 15 lakh · "salary" as PARTNER 1 lakh → head? || 9
+Under business or profession, like his fees. A partner is not an employee of his own firm. || All Rs 16 lakh: BUSINESS or PROFESSION (asked)
+Some allowances in a salary are tax-free, but only in the old tax regime. For the education of up to two children, it is a hundred rupees a month for each child. || CHILDREN'S EDUCATION allowance: Rs 100 a month per child, 2 children · old regime only
+And for a hostel, three hundred rupees a month for each child. || HOSTEL: Rs 300 a month per child
+## The second box
+Now the second box, house property. The house in which you live yourself counts as zero income. That is true even for two such houses. || OWN use: up to TWO houses → annual value NIL
+And a third house? The law treats it as if it were rented out, even if it is empty. It is called deemed let out. || THIRD house: DEEMED LET OUT, taxed
+And a house that is really rented out? The law does not simply believe the rent that you tell it. Somebody could rent a house to his cousin for one rupee. || LET house: what counts as rent?
+So first we compare two figures. The municipal value, fixed by the town, and the fair rent, which similar houses bring. We take the higher one. || Higher of MUNICIPAL value and FAIR rent
+But it cannot be more than the standard rent, the limit under the rent law. || at most the STANDARD RENT
+Then we look at the rent that the owner really receives. If this actual rent is higher, we take the actual rent. The result is the gross annual value. || and if the ACTUAL rent is higher → actual rent
+Let us do one together. The municipal value is four lakh eighty thousand, the fair rent five lakh twenty thousand. The standard rent is five lakh. And the actual rent is five lakh forty thousand. || Municipal 4.80 · fair 5.20 · standard 5.00 · actual 5.40 (lakh)
+The higher of the first two is five lakh twenty thousand. The standard rent cuts it down to five lakh. And now compare that with the actual rent. || 5.20 → lid 5.00 → actual 5.40
+So what is the gross annual value? || Gross annual value? || 6
+Five lakh forty thousand. || Rs 5,40,000
+Now you. The municipal value is three lakh twenty thousand, the fair rent three lakh fifty thousand, the standard rent three lakh sixty thousand. No actual rent is given. What is the gross annual value? || Municipal 3.20 · fair 3.50 · standard 3.60 → ? || 11
+Three lakh fifty thousand. || Rs 3,50,000
+The owner also pays municipal tax, ten per cent. On which of these figures is it calculated? || Municipal tax 10 % → of which figure? || 7
+On the municipal value. So it is thirty-two thousand rupees. || Of the municipal value: Rs 32,000
+## The third box
+The third box is business. Here we take the receipts, and subtract the expenses. Milk, sugar, the repair of the cart. || BUSINESS: receipts − expenses
+But the cart itself lasts for years. So we subtract only a part of its cost each year. This is depreciation. || DEPRECIATION: a part of the cost each year
+For computers the rate is forty per cent a year. It is always calculated on the value that is left, the written down value. || COMPUTERS: 40 % a year on the WRITTEN DOWN VALUE
+A computer system costs fifty lakh rupees. After the first year, thirty lakh are left. How much is left after the second year? || 50 → 30 → ? (40 % each year) || 9
+Eighteen lakh. Forty per cent of thirty is twelve, and thirty minus twelve is eighteen. || 30 − 12 = Rs 18 lakh
+If the turnover of a business is more than one crore, an accountant must audit the books. That is the tax audit. || TAX AUDIT: turnover above Rs 1 CRORE
+If almost everything is paid through the bank, and at most five per cent in cash, the limit is ten crore. || Rs 10 CRORE, if cash is at most 5 %
+For a profession, like a doctor or a lawyer, it is fifty lakh. || PROFESSION: above Rs 50 LAKH
+## The fifth box
+The fourth box, capital gains, gets a class of its own. So now the fifth, other sources. Interest, dividends, and lottery prizes go here. || OTHER SOURCES: INTEREST · DIVIDEND · LOTTERY
+In the old Act this was section fifty-six. In the new Act it is section ninety-two. || Old: SECTION 56 (asked 6 times) · new: SECTION 92
+And gifts also belong here. Now it becomes interesting. || GIFTS
+A gift from a relative is tax-free, however large it is. || From a RELATIVE: tax-free, any amount
+Gifts from other people are tax-free only up to fifty thousand rupees a year, all of them together. || From others: up to Rs 50,000 a year in all: free (asked 10 times)
+And if they are even one rupee more, the whole amount is taxed, not only that one rupee. || Above Rs 50,000 → the WHOLE sum is taxed
+An old friend gave Ganesh seventy thousand rupees for a new cart. On how much of it must he pay tax? || Rs 70,000 from a friend → taxable? || 8
+On the whole seventy thousand. || Rs 70,000
+And his father gave him three lakh rupees. How much of that is taxed? || Rs 3 lakh from his father → ? || 5
+Nothing. The father is a relative. || Nil
+If a friend gives you a flat, it is taxed too, at its stamp duty value. || Land or house from a non-relative: taxed at STAMP DUTY VALUE
+## Outside all the boxes
+One income goes into no box at all, agricultural income from land in India. It is exempt. || AGRICULTURAL income from land in India: EXEMPT
+It is only used to decide at which rate the other income is taxed. || (may be used to fix the rate for other income)
+## When it goes badly
+So far every box had something in it. But what if there is a loss? || LOSSES
+A loss from house property can be set off against other heads, for example against a salary. But only up to two lakh rupees a year. || HOUSE loss against other heads: up to Rs 2 LAKH a year
+What is left can be carried forward for eight years. An ordinary business loss, too, can be carried forward for eight years. || Carry forward: 8 YEARS (house, capital, business)
+But a loss from speculation can be carried forward only for four years. || SPECULATION loss: 4 YEARS
+A man has a loss of three and a half lakh from his house, and he has a salary. How much of the loss can he set off against his salary this year? || House loss Rs 3.50 lakh → against salary this year? || 8
+Two lakh rupees. || Rs 2 lakh · the rest later
+## Khanapur, Kadam Commercial Bank
+Now some practice. In Khanapur, a customer empties an envelope full of slips in front of Varshini of Kadam Commercial Bank. || Case: Kadam Commercial Bank, Khanapur · Varshini
+He has interest on a deposit, a dividend, a gift of three lakh from his father, and ninety thousand rupees from cotton on his own field. Which two of these are taxed under other sources? || Q1. Deposit interest 85,000 · dividend 12,000 · father's gift 3 lakh · farm 90,000 → other sources? || 11
+The interest and the dividend. || 85,000 + 12,000
+He owns three houses, and he rents out none of them. For how many of them is the value zero? || Q2. 3 houses, none let → nil value for? || 6
+For two. The third is deemed let out. || Two · third deemed let out
+A friend gave him exactly fifty thousand rupees. Is it taxed? || Q3. Exactly Rs 50,000 from a friend → taxed? || 6
+No. Only an amount above fifty thousand is taxed. || No: only above Rs 50,000
+And Mr Menezes, the manager, says, the fees of a doctor are his salary. Is that right? || Q4. A doctor's own fees = salary? || 5
+No. They are income from profession. || No: profession
+## Five questions, the way they come in the paper
+Now five quick questions, the way the exam asks them. One. How many heads of income are there? || 1. Heads of income? || 5
+Five. || 5
+Two. A gift from a friend is taxed. Under which head? || 2. Gift from a stranger: head? || 5
+Income from other sources. || Other sources
+Three. Gifts from friends are taxed above what amount in a year? || 3. Gifts: taxed above? || 5
+Above fifty thousand rupees. || Rs 50,000
+Four. A partner gets a salary from his own firm. Under which head is it taxed? || 4. Partner's salary: head? || 5
+Business or profession. || Business or profession
+Five. In the old Act, which section was for other sources? || 5. Other sources: old section? || 5
+Section fifty-six. || 56, now 92
+## From memory
+The crates are full. Before we finish, let us check three things from memory. One. What are the five heads of income? || Memory 1: five heads? || 11
+Salaries, house property, business or profession, capital gains, other sources. Two. For how many years can you carry forward a business loss? || Memory 2: business loss: years? || 5
+For eight years. And the last one. What is the highest rent called that the rent law allows? || Memory 3: lid on the rent? || 6
+The standard rent. || Standard rent
+The ice cream spoon has ended up under other sources. Ganesh takes it out again. || M: centre "D06c: five boxes" · "Salary · house · business · capital gains · other" · "Partner's salary = business" · "2 own houses nil, third let" · "Gross annual value: municipal or fair, lid, actual" · "Gifts: relative free, others above 50,000 all" · "Farm exempt · loss 2 lakh, 8 years"
+Now we add up all the crates. His total income is five lakh forty thousand rupees. How much tax does he pay on it? || Homework: total income Rs 5.40 lakh: how much tax?
+In the evening the crates go back to the market. On one of them you can still read, salaries. || Next: slabs and regimes

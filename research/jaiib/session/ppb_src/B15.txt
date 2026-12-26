@@ -1,0 +1,83 @@
+# B15 · "The Man Who Paid for His Friend" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B15 (the surety: rights, and when he is free)
+- Syllabus: B10.5 to B10.16 (continuing guarantee, discharge, subrogation, co-sureties).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Gurunath (paid for Prahlad), Manohari (surety for her brother's cash credit). Case: Nag Commercial Bank, Umred: Tushar, Bhagwat, Shirin, three brothers.
+- Greeting / goodbye: fresh for B15.
+===
+## Opening
+Gurunath puts the last notes on the counter of Kadamba Bank in Hosapete, and Keerthana counts them twice. Six lakh, and the interest, in two years. Please move your chair a little, he needs to sit down. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+The friend for whom he paid has never written. But in our safe there is still a gold chain that Prahlad had pledged. You were asked who gets it now. || Homework: surety has paid all → who gets the borrower's security?
+Gurunath does. A surety who has paid has three rights, and this chain belongs to the second one. We saw him as a purse. Today we see him as a person. || The SURETY
+## He steps into our shoes
+The first right. When a surety has paid everything that he owed, he gets all the rights that the bank had against the borrower. It is as if he put on our shoes. The word for it is subrogation. || SUBROGATION, s. 140: surety who has PAID IN FULL gets all the creditor's rights against the borrower
+So he can sue Prahlad, just as the bank could. But only after he has paid the full amount, not after half. || Only after full payment of what he guaranteed
+The second right, the securities. So the chain. He never knew that we had it. Does that matter? No. Every security that we held when he signed is for him too, whether he knew of it or not. || SECURITIES, s. 141: every security held WHEN HE SIGNED, known to him or not
+Now suppose our clerk Thimmaiah had given the chain back to Prahlad last year, by mistake, without asking Gurunath. It was worth one lakh. || Security LOST or returned without his consent
+Then Gurunath would have had to pay one lakh less. He is not freed from the whole debt, only from that one lakh. || Surety is free to the extent of the VALUE of that security
+And the third right, the indemnity. The law says, Prahlad has promised to pay him back, even if no paper says so. So he owes him the six lakh. But Gurunath may ask only for what he really had to pay. If he fought a pointless case in court, he bears those lawyer's fees himself. || INDEMNITY, s. 145: borrower owes him what he RIGHTFULLY paid
+A bank lost a pledged machine worth two lakh. The loan is five lakh, and the surety must pay. How much? || Loan 5 lakh · bank lost a security worth 2 lakh → surety pays? || 7
+Three lakh. || Rs 3 lakh
+## Not alone
+Gurunath was alone. But often there are two or three sureties for one loan. They are called co-sureties. How do they share it among themselves? Equally. || CO-SURETIES, s. 146: share EQUALLY
+Even if they signed different papers. Even if they did not know of each other. || Same or different deeds, known to each other or not
+And if one of them pays more than his part? He gets it back from the others. That is called contribution. || CONTRIBUTION from the others
+Now the exam makes it a little harder. Three men are sureties, one for up to ten thousand, one for up to twenty, one for up to forty. The borrower owes thirty thousand. Do they share it in the same way as their limits, one part, two parts and four parts? || Limits 10,000 · 20,000 · 40,000 · debt 30,000 → shares?
+No. They pay the same, as long as nobody goes over his line. So ten thousand each. || s. 147: EQUALLY, up to each limit → 10,000 each
+Same three men. This time the debt is forty thousand. The first one stops at ten. What do the other two pay? || Same limits · debt 40,000 → second and third? || 9
+Fifteen thousand each. || 10,000 · 15,000 · 15,000
+And if the bank lets one of them go, because he is old? Are the others free too? || Bank RELEASES one co-surety → others free? || 5
+No. They stay, and later they can still ask the old man for his part. || s. 138: others NOT discharged, contribution stays
+## A promise that goes on
+So much for sharing. The next question is how long a surety must answer. Manohari comes in with it. She is the surety for her brother's cash credit, and that account goes up and down every day. || Guarantee for a running account
+A guarantee for one loan ends when this loan is paid. We call it specific. But hers covers one rupee after another, today and next month. That is a continuing guarantee. || SPECIFIC: one transaction · CONTINUING, s. 129: a SERIES of transactions (cash credit, overdraft)
+Can I stop it, she asks? My brother has become careless. With a specific one you cannot, once the money is out. With yours you can, by a letter to us. || CONTINUING guarantee: revoked by NOTICE, for FUTURE transactions (s. 130)
+But only for the future. For all that he owes today, you stay liable. || Existing balance: she stays liable
+What must Keerthana do right away? She stops the account immediately, so no more transactions go through it. You remember why, from the dal mill. || Bank must RULE OFF / stop the account at once (Clayton's rule)
+If the account went on, the money that comes in would pay off the old debt, for which Manohari is liable. And the money that goes out would be a new debt, for which she is not liable. So the bank would lose her. || Otherwise new credits wipe out the guaranteed debt
+And if she dies? Then it ends by itself for the future, without any letter, unless the contract says otherwise. For the old balance her family pays from what she left. || DEATH, s. 131: ends for the future, unless agreed otherwise · her ESTATE pays the old balance
+Her brother owes three lakh today. She writes, I stop. Tomorrow he draws one lakh more. For how much is she liable? || Balance 3 lakh · notice · then 1 lakh more → surety liable for? || 6
+For three lakh. || Rs 3 lakh
+## When the bank makes a mistake
+Now the part where a bank loses its surety. The law calls it the discharge of the surety. There are four doors, and each time the bank itself opens them. || DISCHARGE of the surety by the bank's own act
+Door one. We change the contract without asking her, a higher limit, a higher rate, or changed instalments. From then on she is free for what comes later. || 1. VARIANCE without consent, s. 133: free as to SUBSEQUENT transactions
+And it does not matter whether the change hurts her or not. She is free. || Even if not harmful
+Door two. We tell the borrower, you are free, you owe nothing. Then she is free too. || 2. RELEASE of the borrower, s. 134
+Door three. We sign an agreement with him giving him one more year, or promising not to sue him. And we do not ask her. She is free. || 3. AGREEMENT to give time, not to sue, or a compromise, without her consent, s. 135
+Door four you know already, the chain that Thimmaiah gave back. Here the surety is free only up to the value of that chain. || 4. Security lost, s. 141 (up to its value)
+But here is the trap. Suppose we do nothing. We are lazy, we do not sue him for a year, and we promised him nothing. Is she free then? || Bank simply WAITS, no promise → surety free? || 6
+No. To be slow is not a contract. || s. 137: mere FORBEARANCE does NOT discharge her
+And if the borrower's company cannot pay any more, goes through insolvency, and the law wipes out its debt? The law did that, not the bank. The surety stays liable. || Borrower discharged by LAW (insolvency) → surety NOT free
+Many banks write a sentence into the guarantee paper: I agree now to every later change. It helps. A careful bank still asks for her consent again anyway. || Waiver clause in the deed · better: fresh consent
+Three banks. One raised the limit without a word to the surety. One waited for ten months and did nothing. One signed with the borrower for two years more, and the surety never knew. Which bank still has its surety for the full debt? || Limit raised · bank only waited · signed for more time → surety stays fully liable? || 9
+The lazy one. || Only mere waiting
+## Umred, Nag Commercial Bank
+Now use all this in four cases. Off to Umred, where the coal comes out of the ground. Tushar at Nag Commercial Bank has black dust on his files. || Case: Nag Commercial Bank, Umred · Tushar
+Bhagwat stood surety for the whole loan of his cousin, and so far he has paid half of it. Now he wants the pledged gold. Can he have it? || Q1. Paid half → subrogation? || 5
+Not yet. First he must pay all. || Full payment needed
+Shirin was the surety for a cash credit, and she died in May. The account went on until July, and the debt grew. For what must her family pay? || Q2. Surety died in May · account ran on until July → estate liable for? || 7
+For the balance on the day of her death, not for what came later. || Not for later transactions
+Three brothers are sureties without any limit. The debt is nine lakh, and the eldest paid it all. What can he ask from each of the other two? || Q3. Debt 9 lakh, 3 co-sureties, one paid all → from each? || 7
+Three lakh. || Rs 3 lakh each
+And the bank had let the youngest brother go. Must he still pay his three lakh to the eldest? || Q4. Released by the bank → still contributes? || 5
+Yes. || s. 138
+## Five questions, the way they come in the paper
+Five from the paper. One. The surety pays all and gets the rights of the bank. What is that called? || 1. Surety steps into the creditor's rights = ? || 6
+Subrogation. || Subrogation, s. 140
+Two. A guarantee for a cash credit account: specific, or continuing? || 2. Cash credit: specific or continuing? || 4
+Continuing. || Continuing
+Three. Which one sets a surety free: the bank waits, or the bank changes the terms without asking her? || 3. Discharge by: waiting, or variance without consent? || 6
+The change of the terms. || s. 133
+Four. How do co-sureties share the debt? || 4. Co-sureties share? || 4
+Equally. || Equally
+Five. For which transactions does the death of a surety end a continuing guarantee? || 5. Death of the surety ends it for? || 5
+For the future ones. || Future transactions
+## From memory
+Gurunath has caught his breath, so three quick questions. One. What are his three rights after he has paid? || Memory 1: three rights? || 9
+To stand in the shoes of the bank, the securities, and his money back. Second. The four doors through which a surety walks out? || Subrogation · securities · indemnity · Memory 2: four ways? || 11
+A change without asking, the borrower set free, more time by a contract, and a lost security. And the last. What does the bank do at once, when a continuing guarantee ends? || Memory 3: bank's first step? || 5
+It stops the account. || Rule off the account
+He holds the chain up to the window and sums it up for Manohari. I paid all, so I am now in the place of the bank. If there had been two of us, I would have paid half. They must ask us before they change anything. If they only sleep, that does not help us. And you, write your letter today. || M: centre "B15: the surety" · "Rights: subrogation s. 140 (full payment) · securities s. 141 · indemnity s. 145" · "Co-sureties: equal s. 146–147 · release of one does not free others s. 138" · "Continuing s. 129: notice s. 130, death s. 131, future only → rule off" · "Discharged: variance s. 133 · release s. 134 · time by contract s. 135 · lost security (value)" · "Not: mere waiting s. 137 · insolvency"
+All these sureties were people. But can the bank itself be one? A contractor wants to build a bridge, and the State says, I do not know you. Bring me a promise from your bank. What would you write into that promise, and what never? || Homework: the bank as surety → what must a bank guarantee contain?
+Gurunath does not sell the chain. He hangs it in his paint shop, next to the price list. For the next friend who asks, he says. || Next: the bank guarantee

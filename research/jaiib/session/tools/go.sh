@@ -1,0 +1,4 @@
+# go.sh "CLASS_round:n,n" ... : apply fixes, rebuild, checks, renew the r1b request, mark seen
+one(){ a=${1%%:*}; n=${1#*:}; c=${a%_*}; r=${a#*_}; [ -n "$n" ] && [ "$n" != - ] && python3 .cache/jaiib/ap.py $c $r $n | awk '$3!=1'; [ -f .cache/jaiib/$c.txt ] && python3 research/jaiib/tasks/build_class.py $c .cache/jaiib/$c.txt >/dev/null; f=course/jaiib/ppb/${c:0:1}/$c/script_class.md
+echo "$c $(python3 tools/gemini/script_check.py $f|tail -1) $(python3 research/jaiib/tasks/pause_check.py $f) | $(python3 research/jaiib/tasks/listeners.py PPB $c | tail -1)"; python3 research/jaiib/tasks/listen.py PPB $c r1 "$(python3 -c "import csv;print({r['lesson']:r['title'] for r in csv.DictReader(open('research/jaiib/ppb/course_plan.csv'))}['$c'])")" 2 >/dev/null; touch .cache/jaiib/seen_$a; }
+export -f one; printf '%s\n' "$@" | xargs -P3 -I{} bash -c 'one "{}"'

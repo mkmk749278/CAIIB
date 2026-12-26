@@ -1,0 +1,103 @@
+# B14b · "Eighty envelopes" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Bulk payments: ECS (history), NACH credit and debit, mandates, Aadhaar bridge; AePS at the village agent; bill payment system; second part of the plan of B14
+- Syllabus: B7.4 to B7.7 (ECS; NACH; AePS; BBPS).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Gurumurthy (builder), Lakshman (bank agent in a village), Honnamma. Case: Sagileru Commercial Bank, Porumamilla: Rajitha, Mr Abraham.
+- Greeting / goodbye: fresh for B14b.
+===
+## Opening
+Eighty brown envelopes lie in rows on a wall at the building site, each with a stone on it so that the wind does not take the wages. Gurumurthy the builder calls out the names. Chethan of Bhadra Bank watches him for a while. Take the envelope of Ismail, he is on the roof. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Every month I need a whole day for this, says Gurumurthy. And if I do it by phone, I must send eighty payments. || Eighty envelopes, one day
+Must he? We closed our last class with this question. || Homework: 80 salaries: 80 payments?
+No. One file, one debit, eighty credits. || ONE debit → 80 credits
+## The old way
+This idea is thirty years old. It was called the electronic clearing service, E-C-S. || ELECTRONIC CLEARING SERVICE (ECS): bulk, repeated payments
+There were two directions. One pays many. The wages, the pensions, the dividends of a company. That was E-C-S credit. || ECS CREDIT: ONE → MANY: salary · pension · dividend
+And many pay one. The electricity, the instalments of a loan. That was E-C-S debit. || ECS DEBIT: MANY → ONE: bills · loan instalments
+But each region had its own office. And since January twenty twenty it has been closed. || Regional centres · DISCONTINUED in January 2020
+You still meet it in old questions. If a bank was late, it paid the repo rate plus two per cent. || Late credit: REPO RATE + 2 % (asked 4 times)
+A telephone company collects the bills of two lakh customers on the fifth of each month. Which direction is that, credit or debit? || Phone company collects from 2 lakh customers → credit or debit? || 7
+Debit. Many pay one. || Debit
+## The new way
+What took its place? The National Automated Clearing House, NACH. It is one office for the whole country, run by N-P-C-I. || NATIONAL AUTOMATED CLEARING HOUSE (NACH): run by NPCI, one national platform
+It has the same two directions. Wages for eighty people, NACH credit. Instalments from eighty people, NACH debit. || NACH CREDIT · NACH DEBIT
+Companies may use it, banks, and the government as well. || Users: companies · banks · GOVERNMENT
+Since August twenty twenty-one it works on every day, also on Sundays. Before, no salary came on a holiday. || EVERY day since 1 AUGUST 2021
+If the first of August is a Sunday, do the workers get their wages by NACH? || Payday on a Sunday → NACH credit? || 5
+Yes. || Yes, all days
+If a NACH payment fails to reach the receiver, the money must be reversed within one day after the transaction day, after that, the bank pays a hundred rupees a day as compensation. || Not credited → back within T + 1 · then Rs 100 a DAY
+## The permission
+Now the other direction. Can a finance company simply take the instalment out of my account? || May a company simply take money?
+No. You must have allowed it, once, in writing or in the app. This permission is called a mandate. || MANDATE: the customer's permission for debits
+The mandate goes a small round. The bank of the company that collects sends it off. That one is called the sponsor bank. || 1. SPONSOR bank (of the company) sends it
+N-P-C-I gives it a number, the unique mandate reference number. || 2. NPCI: UNIQUE MANDATE REFERENCE NUMBER (UMRN)
+And the customer's bank looks at it, and says yes or no. || 3. DESTINATION bank (of the customer) accepts or rejects
+Only then can money be taken from the account. || Then the debits begin
+And what if there is not enough in the account on that day? It is an offence, as with a bounced cheque. || No funds → PSS Act, section 25
+Which of the two is called the sponsor bank, the finance company's bank, or the customer's bank? || Sponsor bank = whose bank? || 6
+The finance company's bank, because it collects. || The collecting company's bank
+## Money from the government
+Honnamma in the village gets money from the government for her gas. The office does not know her account. It only knows her Aadhaar number. || Government knows only the AADHAAR number
+The money still arrives. NACH has a bridge for it, the Aadhaar payment bridge. || AADHAAR PAYMENT BRIDGE SYSTEM (APBS), a part of NACH
+It finds the bank account that is linked to the number. This is how the direct benefit transfer works. || Aadhaar number → bank account · for DIRECT BENEFIT TRANSFER (DBT)
+What does the government office need to pay Honnamma by this bridge, her account number, or her Aadhaar number? || APBS: account number or Aadhaar? || 5
+Her Aadhaar number. || Aadhaar
+## A finger on the glass
+And how does she get her money? The nearest branch is nineteen kilometres away. || Nearest branch: 19 km
+In her village there is Lakshman, with a small machine under a tamarind tree. He is an agent of a bank. || Bank's agent with a MICRO-ATM
+She tells him her Aadhaar number and the name of her bank, and puts her finger on the glass. No card, no signature. || AADHAAR number + bank name + FINGERPRINT
+This is the Aadhaar enabled payment system, AePS. Made by N-P-C-I, and led by the banks. || AADHAAR ENABLED PAYMENT SYSTEM (AePS): BANK-LED model, developed by NPCI
+What can she do there? She can draw cash, put cash in, see her balance, get a mini statement, and send money. || Cash OUT · cash IN · BALANCE · mini STATEMENT · TRANSFER · Aadhaar Pay in shops
+Her account must be linked with her Aadhaar. And her account does not have to be with Lakshman's bank. || Account LINKED with Aadhaar · INTEROPERABLE: any bank
+RBI watches agents like Lakshman closely. If he is inactive for three months, his K-Y-C papers must be checked again. || Agents (touchpoint operators): checked · idle for 3 MONTHS → fresh KYC
+If the machine debits her account and gives no cash, the money must be reversed within five days, or the bank pays her a hundred rupees a day as compensation. || Failed: T + 5 days, then Rs 100 a DAY
+And who must correct it? Lakshman's bank, not hers. || By the ACQUIRER (agent's bank)
+Honnamma has forgotten her passbook, and never had a card. Can she still draw five hundred rupees? || No passbook, no card → Rs 500 by AePS? || 5
+Yes. Her number and her finger are enough. || Yes
+## All bills in one place
+Back in town, Gurumurthy sits down in the evening and pays the bills of his house. Water, electricity, gas, the school. Earlier, he stood in four queues. || Four queues
+Today there is one place for all. The Bharat bill payment system. || BHARAT BILL PAYMENT SYSTEM (BBPS)
+In an app, on the web, or at an agent, with cash if he likes. And he gets a receipt at once. || App · web · agent · one receipt
+Above it stands a subsidiary of N-P-C-I, called N-P-C-I Bharat Bill Pay, for bills alone. || Run by NPCI BHARAT BILLPAY LTD (NBBL), subsidiary of NPCI
+It settles between all, and it guarantees that the money arrives. || Central unit: CLEARING and GUARANTEED SETTLEMENT
+Below it are the operating units, banks and others, who bring in the customers and the companies. || OPERATING UNITS (BBPOUs): banks and non-banks
+They no longer need a separate permission from RBI. But one that is not a bank must keep the customers' money in a separate account, only for this. || Banks, payment aggregators: no separate RBI authorisation · non-banks: ESCROW account
+He has paid the electricity bill through one bank, and the electricity company has its account with another. Who makes sure that the money gets there? || Two different units: who guarantees settlement? || 7
+The central unit, N-P-C-I Bharat Bill Pay. || NBBL
+## Which one for what?
+Three long names to keep apart. They become easy if you ask who pays whom. || Who pays whom?
+One pays many, or many pay one, again and again. NACH. || Repeated, in bulk → NACH
+Somebody draws cash with a finger instead of a card. AePS. || Finger, village → AePS
+And a bill to a company. The bill payment system. || One bill → BBPS
+A company pays dividends to nine thousand shareholders. A grandmother draws cash at the agent. A student pays the hostel's electricity. Which names? || Dividends to 9,000 · grandmother's cash · electricity bill → which systems? || 14
+NACH, AePS, and the bill payment system. || NACH · AePS · BBPS
+## Porumamilla, Sagileru Commercial Bank
+Now some practice. More envelopes, in another place. In Porumamilla, Rajitha looks after the payments of companies, for Sagileru Commercial Bank. || Case: Sagileru Commercial Bank, Porumamilla · Rajitha
+A cement plant wants to pay two thousand workers from one account. Which service does she recommend today? || Q1. One account → 2,000 salaries, today? || 6
+NACH credit. || NACH Credit (old answer: ECS Credit)
+A wage was not credited, and came back three days too late. How much does the bank owe to the worker? || Q2. Three days beyond T + 1 → ? || 7
+Three hundred rupees. || 3 × Rs 100
+Mr Abraham, the manager, wants to debit a customer's instalments without a mandate, because he knows him well. What does she say? || Q3. Debit without a mandate → ? || 5
+No. Without permission, nothing. || Mandate needed
+And a village agent was ill for four months. What must happen before he works again? || Q4. Agent idle for 4 months → ? || 7
+His papers must be checked again. || Fresh KYC by the acquiring bank
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. Who runs NACH? || 1. NACH run by? || 5
+N-P-C-I. || NPCI
+Two. Salaries for many, from one account. Is that credit or debit? || 2. Salaries: credit or debit? || 5
+Credit. || Credit
+Three. What number does each mandate get? || 3. Each mandate gets? || 6
+A unique mandate reference number. || UMRN
+Four. With what does a customer identify himself in AePS? || 4. AePS: identification? || 6
+With his Aadhaar number and his fingerprint. || Aadhaar + biometric
+Five. Which company runs the bill payment system? || 5. BBPS run by? || 6
+N-P-C-I Bharat Bill Pay. || NBBL
+## From memory
+The wall is empty. Before we finish, let us check three things from memory. One. When did E-C-S end? || Memory 1: ECS ended? || 6
+In January twenty twenty. Two. Which part of NACH works with Aadhaar numbers? || Memory 2: Aadhaar part of NACH? || 5
+The Aadhaar payment bridge. And the last one. Which bank says yes or no to a mandate, the customer's or the company's? || Memory 3: who accepts the mandate? || 6
+The customer's. || Destination bank
+On the first of the next month, eighty phones beep on the building site, almost in one tone. Gurumurthy stands there with empty hands. And then he takes a day off, the first in eleven years. || M: centre "B14b: many payments" · "ECS (till Jan 2020): credit 1 → many, debit many → 1" · "NACH: NPCI, every day since Aug 2021, T + 1 / Rs 100" · "Mandate: sponsor bank → UMRN → customer's bank" · "APBS: Aadhaar number, DBT" · "AePS: finger, agent, any bank, T + 5" · "BBPS: NBBL, all bills, guaranteed"
+All of this runs on computers. If the one in our branch burns down, are the accounts gone? || Homework: the branch computer burns: are the accounts gone?
+Ismail has kept his last envelope. In it are nails now. || Next: the technology behind the counter

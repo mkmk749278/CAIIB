@@ -1,0 +1,78 @@
+# B14b · "I Only Said He Is a Good Man" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B14 (the contract of guarantee)
+- Syllabus: B10.1, B10.2, B10.3, B10.4 (guarantee: parties, consideration, liability).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Gurunath (signed for his friend), Prahlad (the friend, has run away). Case: Kathani Commercial Bank, Armori: Swati, Mr Uikey, Noor, Ramdas.
+- Greeting / goodbye: fresh for B14b.
+===
+## Opening
+He is here again, the man who shouted in the yard of the court. His name is Gurunath, he sells paint, and he puts both hands on the counter of Kadamba Bank in Hosapete. You had better stay on our side of the glass. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+I only said that Prahlad is a good man, he says, and I wrote my name. Now Prahlad is gone, with six lakh. And you write letters to me? || Friend's loan Rs 6 lakh, friend has run away
+You had to think about that. Must we first look for Prahlad, or may we knock at Gurunath's door today? We may knock today. And he does not like it at all. || Homework: YES, the bank may go straight to the guarantor
+## Three people in it
+What Gurunath signed is a contract of guarantee, under Section one hundred and twenty-six of the Indian Contract Act. If Prahlad does not pay, I pay. || CONTRACT OF GUARANTEE, s. 126: promise to discharge the liability of a THIRD person in case of his DEFAULT
+Count the people. The bank, which has lent. That is the creditor. || 1. CREDITOR = bank
+Prahlad, for whose failure the promise was made. He is the principal debtor. || 2. PRINCIPAL DEBTOR = borrower, whose default is guaranteed
+And Gurunath, who gave the promise. He is the surety, or guarantor. || 3. SURETY = guarantor
+So three. Shantamma with her lost receipt had only two in her paper, herself and us. || GUARANTEE: 3 parties · INDEMNITY: 2 parties
+And how many contracts? Also three. The loan between the bank and Prahlad. The guarantee between the bank and Gurunath. || 3 CONTRACTS: bank – borrower · bank – surety ·
+And one that nobody wrote down. If Gurunath pays for Prahlad, then Prahlad owes it to him. || borrower – surety (implied indemnity, s. 145)
+Put them beside each other. How many parties and how many contracts are there in an indemnity? And in a guarantee? || Indemnity: parties, contracts? · guarantee: parties, contracts? || 9
+Two and one in the indemnity. Three and three in the guarantee. || 2 + 1 · 3 + 3
+Must it be written? In our country the law accepts even a spoken guarantee. But no bank in the world will take one. || ORAL or WRITTEN is valid · banks always take a written, stamped deed
+## How deep is he in it?
+Gurunath takes a breath. Good, I am the second one. So first you must take his furniture, his scooter, his house. And if something is still missing, you come to me. || "First the borrower, then me"?
+No. Section one hundred and twenty-eight has one word for it: co-extensive. As deep as Prahlad is in it, so deep is Gurunath. || s. 128: surety's liability is CO-EXTENSIVE with that of the principal debtor
+From the day on which Prahlad did not pay, we may go to both, or to one of them, whichever we like. Even if there is a mortgage. || On default the bank may proceed DIRECTLY against the surety, without first suing the borrower or selling the security
+But the exam also says, his liability is secondary. Is that not the opposite? No. Secondary means only that it wakes up when Prahlad fails. Before that he owes nothing. || SECONDARY = arises only on the DEFAULT of the borrower
+And then it is as large as Prahlad's. Not larger. If Prahlad owes six lakh with interest, Gurunath cannot owe seven. || Not more than the borrower's liability
+Unless the paper says something else. He could have written, up to two lakh only. Then it would be two. || Contract may LIMIT it, e.g. up to Rs 2 lakh
+A borrower owes ten lakh and does not pay. His uncle has guaranteed all of it, and there is also a mortgage on a shop. The uncle says, sell the shop first. Must the bank do that? || Uncle: "sell the mortgaged shop first" → must the bank? || 6
+No. || Co-extensive: direct action possible
+## And what did he get for it?
+Then Gurunath has an idea, and you can see it in his face. A contract needs a consideration, he says, something for something. What did you give me? Not one cup of tea. So it is no contract. || Consideration for the surety?
+Clever. But the law has thought of it, Section one hundred and twenty-seven. It is enough if something was done for Prahlad. He got the loan. || s. 127: anything done for the BENEFIT OF THE PRINCIPAL DEBTOR is enough
+Money is not the only thing. Suppose Prahlad already owed us, and we wanted to sue him. Gurunath says, wait one year, and I will be his guarantor. We wait. That waiting is enough too. || FORBEARANCE: agreeing not to sue for a time = valid consideration
+But if the loan is old, and we do nothing new for him, no new money, no waiting? Then a guarantee that somebody signs today hangs in the air. It is void. || PAST loan, nothing new → guarantee NOT valid
+There is a sentence in the exam about this. It says, what the bank gave to the borrower does not count for the surety. True or false? || "Benefit to the borrower is no consideration for the surety" → true? || 6
+False. It counts. || FALSE
+Then try these two. A loan was paid out last year, and today, with nothing new, a cousin signs as a surety. And in another case the bank raises the limit today, and an aunt signs. Whose guarantee is good? || Cousin: old loan, nothing new · aunt: limit raised today → valid? || 8
+The aunt's. || Fresh credit = consideration
+## What must be right
+It is still a contract. The surety must be an adult, of sound mind, and he must sign of his own free will. || s. 10: competent surety, free consent
+And we must not play a trick on him. If the bank knows that Prahlad has already failed twice, and says nothing, the guarantee is worth nothing. || Got by MISREPRESENTATION or by SILENCE on an important fact → INVALID (ss. 142, 143)
+One strange case. The borrower is a boy of sixteen. His loan is void. Is the uncle, who signed for him, free? || Borrower is a MINOR, adult surety
+Not always. The courts can treat the uncle as if he himself had borrowed. || The adult surety can still be held liable, as if principal debtor
+The bank knew that the borrower's factory had closed. It said nothing, and the brother signed as surety. Can the bank hold him to it? || Bank hid an important fact → surety bound? || 6
+No. The bank kept silent, and that has made it invalid. || Invalid
+And you have heard now that a surety also has rights. He is not only a purse. That is the whole next class. || Next class: rights of a surety
+## Armori, Kathani Commercial Bank
+Let us try all this at another branch, in Armori, where the forest begins. Swati at Kathani Commercial Bank keeps the guarantees in a green box. || Case: Kathani Commercial Bank, Armori · Swati
+Mister Uikey guaranteed his nephew's loan of five lakh, but his paper says, up to three lakh. The nephew owes everything. What must he pay at the most? || Q1. Loan 5 lakh · guarantee limited to 3 lakh → ? || 6
+Three lakh. || Rs 3 lakh
+Noor says to Swati, my sister's instalments are all paid on time. But I am her surety, so what do I owe you today? || Q2. No default yet → surety owes? || 5
+Nothing. She has not failed. || Liability arises on default
+Ramdas wants the bank to wait six months before it sues him, and his brother signs a guarantee for that. The bank waits. Is there valid consideration? || Q3. Six months' waiting = consideration? || 6
+Yes, the waiting. || Forbearance, s. 127
+And a trainee writes, the person whose failure is guaranteed is called the surety. What does Swati correct? || Q4. "Person whose default is guaranteed = surety"? || 6
+She writes principal debtor. || Principal debtor
+## Five questions, the way they come in the paper
+Five from the paper. One. How many parties does a contract of guarantee have? || 1. Guarantee: parties? || 4
+Three. || 3
+Two. In which Section is the surety's liability called co-extensive? || 2. Co-extensive: Section? || 5
+One hundred and twenty-eight. || s. 128
+Three. Is a spoken guarantee valid under our law? || 3. Oral guarantee valid? || 4
+Yes. || Yes
+Four. Which contract has a secondary liability: indemnity, or guarantee? || 4. Secondary liability: indemnity or guarantee? || 5
+Guarantee. || Guarantee
+Five. For whose benefit must something be done, so that the guarantee has consideration? || 5. Consideration: benefit to whom? || 5
+For the borrower's benefit. || Principal debtor, s. 127
+## From memory
+Gurunath has sat down, and that is already something. One. The three people and what they are called? || Memory 1: three parties? || 8
+Creditor, principal debtor, surety. Second. What does co-extensive mean for the bank? || Memory 2: co-extensive means? || 7
+That it may go to the surety at once, for as much as the borrower owes. And the last. How can a bank make its own guarantee invalid? || Memory 3: what makes it invalid? || 6
+By a lie, or by keeping silent about something important. || Misrepresentation · concealment
+He writes it on one of his own paint tins, with a small brush. I did not say that he is a good man. I said, if he does not pay, I do. All of it, unless I write a lower number. They need not look for him first. And that I got nothing for it is my own problem. || M: centre "B14b: guarantee" · "s. 126: creditor, principal debtor, surety · 3 contracts · oral or written" · "Indemnity: 2 parties, 1 contract, primary · guarantee: 3 parties, 3 contracts, secondary" · "s. 128 co-extensive: straight to the surety, can be limited" · "s. 127 consideration: benefit to the borrower, forbearance · past loan: no" · "ss. 142–143: lie or silence → invalid"
+So he pays the six lakh, slowly, over two years. And in our safe there is still a gold chain that Prahlad had pledged for the loan. Who gets that chain now, Prahlad or Gurunath? || Homework: the surety has paid everything → who gets the borrower's security?
+Keerthana offers him tea. He looks at the cup for a long time. Is that the consideration, he asks. || Next: the rights of a surety

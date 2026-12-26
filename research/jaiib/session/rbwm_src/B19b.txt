@@ -1,0 +1,92 @@
+# B19b · "Under the neem tree" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Lok Adalat; Debts Recovery Tribunal and Appellate Tribunal; limits, times, deposit; the borrower's own suit; second part of B19
+- Syllabus: B10.7, B10.8 (Lok Adalat; DRT).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahantesh (wedding band), a judge at the Lok Adalat. Case: Pinakini Commercial Bank, Hoskote: Meghana, Mr Correa.
+- Greeting / goodbye: fresh for B19b.
+===
+## Opening
+Under a neem tree behind the court of Davanagere there are twelve tables, and four hundred people waiting for their names to be called. At table seven sits a judge, who is eating an orange. Rahmath of Bhadra Bank and Mahantesh share a bench. There is room on it for you. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+At the end of our last class you were asked to find a place where a settlement counts like a judgment, and costs nothing. || Homework: counts like a judgment, and is free?
+It is here. The people's court. The Lok Adalat. || LOK ADALAT: the people's court
+## The people's court
+Here nobody wins, and nobody loses. The two sides agree, and a judge helps them. || Aim: AMICABLE settlement, by conciliation and compromise
+It comes under the Legal Services Authorities Act of nineteen eighty-seven. || LEGAL SERVICES AUTHORITIES ACT, 1987
+There are such courts at every level. For the whole country, the state, the district, and down to the taluk. || Levels: NATIONAL · STATE · DISTRICT · TALUK
+The judge reads out. Mahantesh pays three and a half lakh, the bank gives up the rest. Do both agree? Both nod. || Both agree: Rs 3.50 lakh, the rest is given up
+He writes it down and signs. This is an award. || AWARD
+And now it is as strong as the decree of a civil court. || Deemed a DECREE of a CIVIL COURT
+It is final. Nobody can appeal against it, not even at the high court. || FINAL and binding · NO APPEAL
+And if a case was already in court, the court fee is refunded. || Court fee REFUNDED for a pending case
+Next week Mahantesh regrets it, and wants to appeal. Can he? || Regrets the award a week later → appeal? || 5
+No. || No appeal
+Up to what sum may a bank bring its cases here? Up to twenty lakh. In old questions it was five. || Bank cases: up to Rs 20 LAKH (old: Rs 5 lakh)
+There is also a permanent Lok Adalat for public utility services like water, electricity, and transport. It goes up to one crore, and if the two sides do not agree, it decides on its own. || PERMANENT Lok Adalat: public utility services · up to Rs 1 CRORE · can decide
+Rahmath has a case of fourteen lakh, and one of twenty-six lakh. Which one can she bring here? || Rs 14 lakh · Rs 26 lakh → which to the Lok Adalat? || 6
+The one of fourteen lakh. || Rs 14 lakh
+## Above twenty lakh
+And the one of twenty-six? For that there is a court which does only this, the money owed to banks. The debts recovery tribunal, D-R-T. || DEBTS RECOVERY TRIBUNAL (DRT)
+It begins where the people's court ends. From twenty lakh on. Until twenty eighteen it was ten. || From Rs 20 LAKH (since 6 September 2018; old: Rs 10 lakh)
+It comes under a nineteen ninety-three law, which now has a new name: the Recovery of Debts and Bankruptcy Act. || RECOVERY OF DEBTS AND BANKRUPTCY ACT, 1993 (old name: RDDBFI Act)
+The central government sets these tribunals up. In each one, one person decides. The presiding officer. || Set up by the CENTRAL GOVERNMENT · ONE person: PRESIDING OFFICER
+The tribunal is expected to finish the case quickly, within a hundred and eighty days. || Aim: decide within 180 DAYS
+If the bank is right, it gets a certificate. With this the recovery officer goes and fetches the money. || RECOVERY CERTIFICATE → RECOVERY OFFICER
+He can seize and sell the borrower's assets, close an account, appoint an administrator, and even have someone arrested. || Attach and SELL property · ARREST · appoint a RECEIVER
+A bank wants twenty-two lakh from a dealer. Lok Adalat for banks, or tribunal? || Rs 22 lakh → where? || 5
+The tribunal. || DRT
+## One floor higher
+And if somebody is not content with the tribunal? One floor higher, there is the appellate tribunal, D-R-A-T. || DEBTS RECOVERY APPELLATE TRIBUNAL (DRAT)
+There are only five of them. Allahabad, Chennai, Delhi, Kolkata, Mumbai. || 5: ALLAHABAD · CHENNAI · DELHI · KOLKATA · MUMBAI
+He has thirty days, from the day he gets the order. || Appeal within 30 DAYS
+And if it is the borrower who appeals, he must first put down half of the debt. || BORROWER deposits 50 % of the debt
+The tribunal above can lower this, if it writes down why. But never below a quarter. || May be reduced, with reasons, to not less than 25 %
+And why such a hurdle? So that nobody appeals only to gain time. || Why? No appeal just to gain time
+The tribunal says, you owe forty lakh. He wants to go higher. How much does he put down, and how much at the very least, if he is lucky? || Debt Rs 40 lakh: deposit? · least? || 11
+Twenty lakh. And at least ten. || 50 % = Rs 20 lakh · 25 % = Rs 10 lakh
+And after how many days is it too late? || Appeal: too late after? || 5
+After thirty. || 30 days
+## Whose court is it?
+Now something tricky. Whom is this tribunal for? For the banks. Not for the customer. || DRT is for the claims of BANKS and notified financial institutions
+If a customer says, you served me badly, you broke our agreement, he cannot go there with it. || Customer's claim (bad service, breach of contract) → NOT to the DRT
+Then where? To the civil court, or to the consumer commission. || → CIVIL COURT or CONSUMER COMMISSION
+On the other hand, ordinary civil courts cannot hear the bank's recovery claims. Only the high courts and the supreme court may look in. || Bank's recovery claim: civil courts BARRED · except HIGH COURT, SUPREME COURT (Articles 226, 227)
+Now the case from the paper. A company owes the bank five crore. The bank goes to the tribunal. || Case from the paper: bank claims Rs 5 crore, at the DRT
+And the company goes to the civil court, and wants one crore from the bank, since the loan came too late. || Company sues the bank for Rs 1 crore damages, in the CIVIL COURT
+The bank says, that must be moved to the tribunal too. Is it right? || "Move the company's suit to the DRT" → right? || 7
+No. The company may stay in the civil court. The supreme court said so in twenty twenty-two. || No: its own suit stays in the civil court (Supreme Court, 2022)
+And does the bank's case have to wait for it? No. Both go on side by side. || The bank's case does NOT stop
+## Two houses side by side
+Put them side by side. The people's court, up to twenty lakh, by agreement, no appeal. || LOK ADALAT: up to 20 lakh · agreement · NO appeal
+The tribunal, from twenty lakh, by judgment, with an appeal in thirty days. || DRT: from 20 lakh · judgment · appeal in 30 days
+In which of the two can someone be ordered to pay, although he says no? || Ordered to pay against his will → which? || 6
+In the tribunal. || DRT
+## Hoskote, Pinakini Commercial Bank
+Now some practice. In Hoskote, Meghana of Pinakini Commercial Bank has the bad loans in three heaps. || Case: Pinakini Commercial Bank, Hoskote · Meghana
+A shop owner owes eighteen lakh, and is ready to agree on twelve. Where does she go with him? || Q1. Owes 18 lakh, ready to pay 12 → where? || 7
+To the Lok Adalat. || Lok Adalat
+A dealer owes thirty-one lakh and refuses to open the door. Where does she take his case? || Q2. Owes 31 lakh, does not open the door → where? || 6
+To the tribunal. || DRT
+He loses there on the third of May, and gets the order on the same day. Until when can he appeal? || Q3. Order received 3 May → appeal until? || 9
+Until the second of June. || 30 days: 2 June
+And Mr Correa, the manager, says, then we too must put down half if we lose and appeal. Is that so? || Q4. BANK appeals: deposit 50 %? || 7
+No. Only the borrower. || No: only the borrower
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. An award of the Lok Adalat is like the decree of which court? || 1. Award = decree of? || 5
+Of a civil court. || Civil court
+Two. Up to what sum can it settle cases of banks? || 2. Lok Adalat, bank cases: up to? || 5
+Twenty lakh. || Rs 20 lakh
+Three. What is the smallest claim for the tribunal? || 3. DRT: from? || 5
+Twenty lakh. || Rs 20 lakh
+Four. How many appellate tribunals are there in India? || 4. DRATs in India? || 5
+Five. || 5
+Five. Under which act are Lok Adalats held? || 5. Lok Adalat: Act? || 7
+The Legal Services Authorities Act of nineteen eighty-seven. || Legal Services Authorities Act, 1987
+## From memory
+The judge has finished his orange. Before we finish, let us check three things from memory. One. At what levels are there Lok Adalats? || Memory 1: levels? || 8
+National, state, district, taluk. Two. Within how many days should a tribunal decide? || Memory 2: DRT decides within? || 5
+A hundred and eighty. And the last one. What is the minimum part of the debt a borrower must still deposit when he appeals? || Memory 3: deposit, never below? || 6
+A quarter. || 25 %
+Mahantesh folds the paper, and puts it in his trumpet case. The rest is given up, says Rahmath. And you may play again. || M: centre "B19b: two courts" · "Lok Adalat: 1987, 4 levels, up to 20 lakh, civil court decree, no appeal" · "DRT: 1993, from 20 lakh, one presiding officer, 180 days" · "DRAT: 5, 30 days, deposit 50 %, at least 25 %" · "Customer's suit: civil court"
+But all this takes time. Suppose we have a house as security. Must we go to court at all? || Homework: a house as security: must the bank go to court?
+At table seven the next name is called. Nobody gets up, and then, slowly, two people do. || Next: SARFAESI

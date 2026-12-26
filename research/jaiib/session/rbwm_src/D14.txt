@@ -1,0 +1,105 @@
+# D14 · "The same every month" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · EMI: formula with given factor, interest and principal in the first instalment, total interest, table, loan from the instalment, balance later, change of rate, pre-EMI interest; whole plan of D14
+- Syllabus: D7.4 (EMI and amortisation).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam. Case: Naguleru Commercial Bank, Karempudi: Sushma, Mr D'Costa Rao.
+- Greeting / goodbye: fresh for D14.
+===
+## Opening
+Twenty-five thousand three hundred and thirty-five. Purushottam has written this number on his palm with a ballpoint pen, so that he does not forget it. A hundred and twenty times, says Rahmath of Bhadra Bank. He looks at his other hand. Good day, he has just begun to calculate. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+His loan is twenty lakh, at nine per cent, for ten years. How much of the first instalment is interest? That was the question at the end of our last class. || Homework: Rs 20 lakh, 9 %, 10 years: the interest in the first instalment?
+The rate is nine per cent a year. How much is that for one month? || 9 % a year = ? % a month || 6
+Zero point seven five per cent. And zero point seven five per cent of twenty lakh is fifteen thousand rupees. || 0.75 % of 20,00,000 = Rs 15,000
+So of his twenty-five thousand three hundred and thirty-five rupees, fifteen thousand are only interest. He swallows. || EMI Rs 25,335: interest 15,000
+## Why always the same?
+There would be another way. He could pay back the same part of the loan every month, plus the interest. But then the first months would be the most expensive. || Equal principal: first months heaviest
+So the bank calculates one amount that stays the same every month. This is the equated monthly instalment, the E-M-I. || EQUATED MONTHLY INSTALMENT (EMI): the same every month
+In the beginning, most of it is interest. Towards the end, most of it is principal. || First: mostly INTEREST · later: mostly PRINCIPAL
+The instalment is twenty-five thousand three hundred and thirty-five, and fifteen thousand of it is interest. How much of the principal does he pay back in the first month? || 25,335 − 15,000 = ? || 7
+Ten thousand three hundred and thirty-five. || Principal: Rs 10,335
+So now he owes nineteen lakh eighty-nine thousand six hundred and sixty-five. || Left: 20,00,000 − 10,335 = Rs 19,89,665
+In the second month, will the interest be higher or lower than fifteen thousand? || Second month: interest higher or lower? || 5
+Lower. It is fourteen thousand nine hundred and twenty-two, because he owes a little less. || 0.75 % × 19,89,665 = Rs 14,922
+If you write this down month by month, you get the amortisation table. || AMORTISATION table: month · interest · principal · balance
+## The formula
+And how does the bank find the instalment? With a formula that has been asked sixty-two times. || EMI formula (asked 62 times)
+We need three things. P is the loan amount. The letter r is the interest rate for one month. And n is the number of months. || P = loan · r = rate PER MONTH · n = number of MONTHS
+And we need one helper, F. That is one plus r, multiplied n times. The paper usually gives you this number. || F = (1 + r) to the power n (often given)
+Now the formula. P, multiplied by r, multiplied by F, and all that divided by F minus one. || EMI = P × r × F ÷ (F − 1)
+There are two traps. First, the rate must be for one month. Twelve per cent a year is one per cent a month, so r is zero point zero one. || 12 % a year → 0.01 a month
+Second, n is in months. Ten years are a hundred and twenty months. || 10 years → n = 120
+A loan runs for two years, at six per cent a year. What are r and n? || 6 %, 2 years → r? · n? || 8
+The rate r is zero point zero zero five, and n is twenty-four. || r = 0.005 · n = 24
+## Let us do it
+Let us calculate one together. The loan is one lakh rupees, at twelve per cent, for one year. The paper gives us F, one point one two six eight. || P = 1,00,000 · r = 0.01 · n = 12 · F = 1.126825
+First the upper part. One lakh, multiplied by zero point zero one, multiplied by F. That is about one thousand one hundred and twenty-seven. || Above: 1,00,000 × 0.01 × 1.126825 = 1,126.825
+Then the lower part. F minus one, that is zero point one two six eight. || Below: 1.126825 − 1 = 0.126825
+Now divide the upper part by the lower part. What is the instalment? || 1,126.825 ÷ 0.126825 = ? || 13
+Eight thousand eight hundred and eighty-five rupees. || Rs 8,885
+On your calculator, do the lower part first, and store it in the memory. Then do the upper part, and divide it by the memory. || Keys: 1.126825 − 1 = M+ · then 1,126.825 ÷ MR =
+Another loan has the same rate and the same time, but it is ten lakh rupees. You do not have to start again. What is the instalment? || Same terms, loan Rs 10 lakh → ? || 8
+Ten times as much. Eighty-eight thousand eight hundred and forty-nine rupees. || Rs 88,849
+And for a loan of one lakh twenty thousand, with the same rate and time, what is the instalment? || Same terms, Rs 1,20,000 → 1.2 × 8,885 = ? || 9
+Ten thousand six hundred and sixty-two. || Rs 10,662
+Now a car loan. Seven lakh fifty thousand rupees, at nine per cent, for five years. F is one point five six five seven. || Car: P = 7,50,000 · r = 0.0075 · n = 60 · F = 1.565681
+The monthly rate is zero point zero zero seven five. What is the instalment? || 7,50,000 × 0.0075 × 1.565681 ÷ 0.565681 = ? || 18
+Fifteen thousand five hundred and sixty-nine. || Rs 15,569
+## What does it all cost?
+And how much interest will Purushottam pay in all these years? This is easy. Add up all the instalments, and subtract the loan. || TOTAL INTEREST = EMI × n − loan
+Twenty-five thousand three hundred and thirty-five, multiplied by a hundred and twenty, is about thirty lakh forty thousand. || 25,335 × 120 = 30,40,200
+The loan was twenty lakh. So how much interest does he pay in total? || 30,40,200 − 20,00,000 = ? || 8
+About ten lakh forty thousand. That is half as much as the loan itself. || about Rs 10.40 lakh
+A case from the paper. A man asked for thirty lakh, but the bank sanctioned only twenty-five lakh. The rate is twelve per cent, and he pays for two hundred and forty months. || Applied: 30 lakh · SANCTIONED: 25 lakh · 12 % · 240 months
+Which loan amount do we use for the instalment, thirty lakh or twenty-five lakh? || Reckon with 30 or 25 lakh? || 6
+Twenty-five lakh, the sanctioned amount. || Rs 25 lakh (sanctioned)
+The instalment is about twenty-seven thousand five hundred and thirty rupees. Multiply it by two hundred and forty, and subtract the loan. How much interest does he pay in twenty years? || EMI 27,530 × 240 − 25,00,000 = ? || 14
+About forty-one lakh rupees. That is far more than the loan. || about Rs 41.07 lakh
+And after five years of paying, he still owes almost twenty-three lakh, because the first instalments are mostly interest. || After 60 of 240 instalments: still about Rs 22.94 lakh
+## From the instalment to the loan
+Sometimes the question is turned round. A woman knows how much she can pay every month. How large a loan can she get? || Given: EMI → loan?
+Then we turn the formula round. The instalment, multiplied by F minus one, and divided by r multiplied by F. || P = EMI × (F − 1) ÷ (r × F)
+She can pay eight thousand one hundred and seven rupees a month, for fifty months. The rate is one per cent a month, and F is one point six four four six. || EMI 8,106.80 · r = 0.01 · n = 50 · F = 1.6446
+How large can her loan be? || 8,106.80 × 0.6446 ÷ 0.016446 = ? || 18
+About three lakh seventeen thousand seven hundred rupees. || Rs 3,17,745
+If the interest rate rises, and she pays the same instalment, can she borrow more or less? || Higher rate, same EMI → loan more or less? || 5
+Less. || Less
+The same formula tells us how much somebody still owes. We simply take n as the months that are left. || OUTSTANDING balance = instalment × (F − 1) ÷ (r × F), with n = months LEFT (asked: 60 of 240 paid)
+## If the rate changes
+Purushottam has a floating rate. What happens if it rises? || Floating rate rises
+Then he has a choice. A higher instalment, a longer time, or a bit of both. For the new instalment we use the same formula again. But P is now what he still owes, r is the new rate, and n is only the months that are left. || Borrower's CHOICE: higher EMI · longer TERM · both
+But the time cannot be stretched so far that the instalment does not even cover the interest. Then the debt would grow, and that is not allowed. || NO negative amortisation: EMI must cover the interest
+And while the house is still under construction? The bank has paid out only a part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest. || PRE-EMI INTEREST: only interest, on the part paid out
+Eight lakh of his loan have been paid out, at nine per cent a year. How much interest does he pay for one month? || Rs 8 lakh paid out, 9 % → one month? || 9
+Six thousand rupees. || 8,00,000 × 0.75 % = Rs 6,000
+When he pays only this pre-E-M-I interest, does his debt become smaller? || Pre-EMI: does the debt fall? || 5
+No. He has not paid back any principal. || No
+## Karempudi, Naguleru Commercial Bank
+Now some practice. In Karempudi, Sushma of Naguleru Commercial Bank has a loan for a shoemaker. It is one lakh rupees, at ten per cent, for one year. || Case: Naguleru Commercial Bank, Karempudi · Sushma · loan Rs 1 lakh, 10 %, 12 months
+His instalment is eight thousand seven hundred and ninety-two rupees. How much of the first one is interest? || Q1. EMI 8,792 · interest in month 1 = 1,00,000 × 10 % ÷ 12 = ? || 10
+Eight hundred and thirty-three rupees. || Rs 833
+And how much of the first instalment is principal? || Q2. 8,792 − 833 = ? || 7
+Seven thousand nine hundred and fifty-nine. || Rs 7,959
+He pays twelve such instalments. How much interest does he pay in the whole year? || Q3. 8,792 × 12 − 1,00,000 = ? || 10
+Five thousand five hundred and four. || Rs 5,504
+And Mr D'Costa Rao, the manager, puts ten per cent into the formula for r. What is wrong with that? || Q4. r = 10 % in the EMI formula → ? || 6
+That is the rate for a year. He must use the rate for one month. || Rate per month: 10 ÷ 12
+## Five questions, the way they come in the paper
+Five questions from past papers now. One. What does n stand for in the E-M-I formula? || 1. n = ? || 5
+The number of months. || Number of monthly instalments
+Two. Which part of the instalment becomes smaller every month, the interest or the principal? || 2. Falls every month: interest or principal? || 5
+The interest. || Interest
+Three. While the house is under construction, what does the borrower pay? || 3. During construction: pays? || 6
+Pre-E-M-I interest, on the amount that has been paid out. || Pre-EMI interest
+Four. How do you calculate the total interest on a loan? || 4. Total interest = ? || 7
+The instalment, multiplied by the number of months, minus the loan. || EMI × n − P
+Five. If the loan runs longer, does the instalment become higher or lower? || 5. Longer term → EMI? || 5
+Lower. But the total interest becomes higher. || Falls (total interest rises)
+## From memory
+The ink is still on his palm. Before we finish, let us check three things from memory. One. The rate is twelve per cent a year. What is r in the formula? || Memory 1: 12 % a year → r? || 5
+Zero point zero one. Two. When a floating rate rises, which three choices does the borrower have? || Memory 2: rate rises: three choices? || 7
+A higher instalment, a longer time, or both. And the last one. What is the E-M-I formula? || Memory 3: EMI = ? || 9
+P multiplied by r multiplied by F, divided by F minus one. || P × r × F ÷ (F − 1)
+In ten years, says Purushottam, I shall be seventy-seven, and then the balcony is mine. He washes only the other hand. || M: centre "D14: the instalment" · "EMI = P r F ÷ (F − 1), r per month, n in months" · "First month: interest = P × r" · "Interest falls, principal rises" · "Total interest = EMI × n − P" · "Loan = EMI (F − 1) ÷ (r F)" · "Rate up: EMI, term, both · pre-EMI: interest only"
+But is the flat worth the price that he pays? How does a valuer find that out? || Homework: how does a valuer find out what a house is worth?
+On the soap there is a blue stripe now. || Next: valuing a house

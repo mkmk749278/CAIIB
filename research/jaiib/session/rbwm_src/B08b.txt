@@ -1,0 +1,103 @@
+# B08b · "The goat must move" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Home loans: payment in stages, interest before the first instalment with a sum, moratorium, step-up and step-down, floating rate and reset, closing early, papers back in 30 days, repair and decor loans; part of the plan of B08
+- Syllabus: B5.1, B5.3, B5.4 (home loans; home improvement; home decor).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basavanna and Shobha (building a house). Case: Killi Commercial Bank, Kattakada: Arun, Mrs Beevi.
+- Greeting / goodbye: fresh for B08b.
+===
+## Opening
+A goat is looking at us, and we are standing in a field outside Davanagere, in good shoes. Rahmath from the loan desk has a camera, and Chethan has mud up to his ankles. Walk on the stones, please. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Here the house of Basavanna will stand, with eleven windows. Thirty-two lakh is sanctioned. Do we give him everything today? || Homework: all the money today?
+Look around you. If we did, we would have lent thirty-two lakh on a goat. || Thirty-two lakh on a goat
+## Stone by stone
+So the money comes with the building. The foundation is ready, a part. The walls, a part. The roof, the next one. || DISBURSAL linked to the STAGES of construction
+Rahmath comes each time and takes photographs. || Each stage is checked
+Some builders wanted something else. Pay me eighty per cent now, and the rest when you get the key. RBI has forbidden it, as long as the house is not finished. || "80 : 20", "75 : 25" up front ✗ not for unfinished projects
+An education loan works in the same way. The fees of each year, one after the other. || EDUCATION loan too: in parts, year by year
+For a car we pay everything at once. The car is there. || CAR loan · personal loan: in ONE sum
+And Basavanna signs one more thing. That he builds exactly as in the plan that the town has approved. || AFFIDAVIT: builds only by the SANCTIONED PLAN
+When it is ready, he brings a certificate within three months. If not, the bank may ask the loan back. || COMPLETION CERTIFICATE within 3 MONTHS of completion
+Home loan for a house in construction, car loan, education loan. Which one is paid out in one sum? || House under construction · car · education: which one in ONE sum? || 6
+The car loan. || Car loan
+## Interest before the first instalment
+The foundation is ready. We have paid him six lakh out of thirty-two. Must he now pay the full instalment? || Rs 6 lakh paid out of Rs 32 lakh
+No. For now he pays only the interest, and only on what he really has. This is called pre-E-M-I interest. || PRE-EMI INTEREST: only interest, only on the amount PAID OUT
+Nine per cent a year on six lakh. How much is that for a year? || 6,00,000 × 9 % = ? || 12
+Fifty-four thousand. And for one month? || 54,000 ÷ 12 = ? || 12
+Four thousand five hundred rupees. || Rs 4,500 for the first month
+In the paper, they give you both numbers, sanctioned and paid out. Take only the second. || Sanctioned amount = a distractor
+Another man has a sanctioned loan of twenty lakh, at eight per cent. Three lakh have been paid out. What is his interest for one month? || Sanctioned 20 lakh · paid out 3 lakh · 8 % → one month? || 20
+Two thousand rupees. Twenty-four thousand a year, by twelve. || 3,00,000 × 8 % ÷ 12 = Rs 2,000
+## When does the real instalment begin?
+The time until then has a name, moratorium. A pause for the loan itself, not for the interest. || MORATORIUM: no repayment of principal yet
+For a house that is being built, up to eighteen months from the first payment. This was asked twelve times. || House under construction: up to 18 MONTHS from the first payment (asked 12 times)
+Or a few months after it is ready, whichever comes first. || or 2 to 3 months after completion, whichever is EARLIER
+For a finished flat, about three months are enough. || Ready flat: up to about 3 months
+The first payment was in January. The house was ready in October, so after nine months. Does he still have a pause until the eighteenth month? || Paid January, ready in October → pause till month 18? || 8
+No. What comes first counts. It ends a few months after October. || Whichever is earlier
+## Steps up, steps down
+Chethan asks, he is young, and will earn more later. Can we begin with small instalments? Yes. || Income grows later
+Low at first, and higher every few years. The step-up plan. || STEP-UP: low EMI first, higher later → young salaried people
+And if somebody will retire in eight years? The other way round, high now, low later, called the step-down plan. || STEP-DOWN: high first, lower later → people near RETIREMENT
+A teacher of twenty-six, a clerk of fifty-four. Whom do we offer step-up, and whom step-down? || Age 26 · age 54 → step-up for? step-down for? || 8
+Step-up for the teacher, step-down for the clerk. || 26: up · 54: down
+## The rate that moves
+Basavanna's loan has a floating rate, linked to RBI's repo rate, the rate at which RBI lends to banks. || FLOATING rate, linked to an EXTERNAL benchmark, e.g. the REPO RATE
+If RBI raises it, his rate rises too, within three months at the latest. || Reset at least once in 3 MONTHS
+And then? The bank must let him choose. || Repo up → rate up → the borrower CHOOSES
+A higher instalment, a longer time, both, or he pays back a part. || Higher EMI · longer tenure · both · part or full PREPAYMENT
+Only one thing is not allowed. That the instalment no longer covers the interest, and the debt grows. || NEGATIVE AMORTISATION ✗
+RBI lowers the repo rate by half a per cent. The bank says, wonderful, and does not tell the borrower. After how many months at the latest must his rate follow? || Repo falls → borrower's rate follows within? || 6
+Within three months. || 3 months
+A good customer comes. The bank opposite is cheaper, I am leaving, he says. He has always paid. What should a clever bank do? || Good customer wants to move his loan → ? || 7
+Lower his rate, by its own policy, and keep him. || Reprice to RETAIN him
+Because we cannot even hold him with a prepayment penalty. If a person has a floating loan, not for business, closing it early costs him nothing. || FLOATING loan of an individual, non-business: NO prepayment or foreclosure charge
+No matter where the money comes from, and no matter after how many months. || Any source of funds · no lock-in
+A man pays back his whole home loan after five months, with money from another bank. The rate was floating. How much may the bank charge him? || Floating home loan closed after 5 months → charge? || 6
+Nothing. || Nil
+## The last day
+One day it is paid, all of it. Then he wants his papers back. The sale deed, and everything else that lies in our safe. || Loan closed → documents
+Within thirty days. And the mortgage charge at the registrar's office must be removed as well. || Return ALL original documents and remove the charge within 30 DAYS
+The last instalment was paid on the second of May. On the tenth of June the sale deed is still with the bank. Is that allowed? || Closed 2 May, papers still there on 10 June → in order? || 6
+No. More than thirty days have passed. || Late
+## When the roof leaks
+We are in the future now. Twelve years later, the roof leaks. Can Basavanna get money for the repair? || Twelve years later: repairs
+Yes, a home improvement loan. For the roof, the pipes, the paint, the floor. All that belongs to the house itself. || HOME IMPROVEMENT loan: roof · plumbing · flooring · painting → the STRUCTURE
+If we have financed the house, we may add it, within our limit. || Extra finance within the bank's ceiling, for repairs or additions
+This too can count as priority sector, up to ten lakh in a small town, and up to fifteen in a very large one. || PRIORITY SECTOR, repairs: Rs 15 / 12 / 10 LAKH by size of town
+And Shobha wants something else. A modular kitchen, a sofa, a lamp with crystals. || Kitchen · furniture · lighting
+That is a home decor loan. It makes the house pretty, but not stronger. || HOME DECOR loan: furnishing
+Often it is a top-up on the old home loan. A little more, on top. || Often a TOP-UP on the home loan
+But the rate is higher and the time is shorter. And it does not count as priority sector. || Higher rate, shorter time · NO priority sector, no home-loan tax benefit
+New pipes, a new sofa, a new floor. Which one belongs to home decor? || New pipes · sofa · floor: which is DECOR? || 5
+The sofa. || Sofa
+## Kattakada, Killi Commercial Bank
+Now some practice. Another field, this time without a goat. In Kattakada, Arun looks after building loans for Killi Commercial Bank. || Case: Killi Commercial Bank, Kattakada · Arun
+Twelve lakh are sanctioned at ten per cent, and three lakh have been paid out. How much interest is it in the first month? || Q1. Paid out 3,00,000 × 10 % ÷ 12 = ? || 18
+Two thousand five hundred rupees. || Rs 2,500
+The builder asks for eighty per cent at once, because then the cement is cheaper. What does Arun say? || Q2. 80 % at once, nothing finished → ? || 6
+No. The money follows the building. || Stage-linked
+The borrower, a nurse of twenty-five, expects much more salary in five years. Which plan suits her? || Q3. Salary will rise → which plan? || 6
+Step-up. || Step-up
+And Mrs Beevi, the manager, wants to charge two per cent from someone who closes his floating home loan early. Is that allowed? || Q4. 2 % for closing early (floating) → ? || 5
+No, nothing at all. || Not allowed
+## Five questions, the way they come in the paper
+Five from the paper. One. On which amount is pre-E-M-I interest calculated? || 1. Pre-EMI interest on? || 6
+On the amount that has been paid out. || Disbursed amount
+Two. How long is the usual pause for a house in construction, at the most? || 2. Moratorium, construction: up to? || 5
+Eighteen months. || 18 months
+Three. RBI raises the repo rate. What happens to the EMI or the tenure of a floating loan? || 3. Repo up: EMI or tenure? || 6
+One of them goes up, or both. || EMI and/or tenure rises
+Four. Within how many days must the papers be given back? || 4. Documents back within? || 5
+Within thirty. || 30 days
+Five. A small extra loan for furniture, on top of a home loan. What is it called? || 5. Extra loan on top, for furniture → ? || 6
+A top-up loan. || Top-up
+## From memory
+The shoes are ruined, so let us check three things from memory. One. Which loan, besides one for a house in construction, is paid out in parts? || Memory 1: also paid in parts? || 5
+The education loan. Two. Within how many months after the house is ready must the certificate come? || Memory 2: completion certificate within? || 5
+Three. And the last one. For whom is step-down good? || Memory 3: step-down for? || 5
+For somebody who will soon retire. || Near retirement
+On the way back Rahmath looks at her photographs. On all of them there is the goat. In the file it is now called, stage zero. || M: centre "B08b: paying out, paying back" · "Stages of construction · no 80 : 20 · affidavit, certificate in 3 months" · "Pre-EMI: only on what is paid out" · "Moratorium 18 months, or 2-3 after completion" · "Step-up: young · step-down: near retirement" · "Repo up → choose EMI, time, both, prepay · reset in 3 months" · "Closing floating loan: free · papers in 30 days" · "Improvement = structure · decor = furniture, top-up"
+A driver of ours, says Rahmath, earns two and a half lakh a year. A house of his own? With the government's help, perhaps. What do you think, how much of his interest does it pay? || Homework: how much does the government add for a poor family's house?
+The goat has eaten a corner of the wedding card. The window number eleven is gone. || Next: the housing scheme PMAY

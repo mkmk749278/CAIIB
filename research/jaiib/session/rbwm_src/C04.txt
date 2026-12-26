@@ -1,0 +1,98 @@
+# C04 · "The man with the umbrella stand" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Who sells: own staff, dedicated marketing managers, direct selling agents, business correspondents and facilitators, tie-ups; responsibility, risks; whole plan of C04
+- Syllabus: C3.1 to C3.5 (delivery models).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Vikram (direct selling agent). Case: Yerrakalva Commercial Bank, Tiruvuru: Lasya, Mr Andrade.
+- Greeting / goodbye: fresh for C04.
+===
+## Opening
+In front of the railway station of Davanagere a young man called Vikram is putting up an umbrella and a folding table. Credit card, loan, free pen, he calls. The umbrella says Bhadra Bank. But nobody in Bhadra Bank has ever seen him. Take a pen, and come with me. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+At the end of our last class you were asked, who brings in the customers, our own people, or somebody on commission? || Homework: own staff, or an agent on commission?
+The answer is both. And there is a third way too. Let us take them one by one. || Both, and a third way
+## Three ways to the customer
+The first way is to sell in-house, with the bank's own staff. || 1. IN-HOUSE (direct): branch staff, marketing managers, relationship managers
+The second way is to outsource, to pay somebody from outside. Vikram is one of them. || 2. OUTSOURCED: selling agents, correspondents, recovery agents
+And the third way is a partnership, with somebody who already meets the customers. The car dealer, the builder, the college. || 3. PARTNERSHIP: dealers, builders, colleges, employers
+Why not use only one of them? The bank can guide its own staff well. But it pays their salaries even on a day without a single sale. || Own staff: more CONTROL, closer customer · FIXED cost
+An agent costs money only when he brings business, and he reaches more people. But the bank does not hear what he promises them. || Agents: wider REACH, VARIABLE cost · risk of MIS-SELLING
+A bank wants to offer complex investment products to wealthy families. Should it use its own staff, or agents at the station? || Complex investments for rich families → own staff or agents? || 6
+Its own staff. || In-house specialists
+## Our own
+Let us start in our own house. The first seller is Chethan himself. He pays out cash, he checks papers, he listens to a complaint, and in between he asks, have you thought of insurance? || BRANCH STAFF: service + leads + cross-selling + KYC + complaints
+What does he need for it? He must know the customer, and he must offer what suits the customer, not what brings him a prize. || KNOW the customer · offer the RIGHT product
+And he must be able to feel what the other person feels. That is empathy. || EMPATHY: in the customer's shoes
+The staff themselves are called internal customers. If the bank treats them well, they treat the customer well. || Staff = INTERNAL CUSTOMERS
+But Chethan has only two hands. The queue is long, and he cannot go out to the villages. || Limits: busy counter · little field work · target pressure · uneven training
+An old man has lost his wife, and wants to close her account. The clerk first says, sit down, take your time. Which quality is this? || "Sit down, take your time" → which quality? || 5
+Empathy. || Empathy
+So some banks have employees who do nothing but win customers. They are called dedicated marketing managers. || DEDICATED MARKETING MANAGER: bank's own employee, full time for business
+They know the products better, they visit you at home, and they have clear targets. || Deeper knowledge · doorstep · clear targets
+They are employees, so the bank's rules apply to them. But their salary is a fixed cost. || Bank's rules apply · higher FIXED cost
+And the person who sells a loan should never be the one who approves it. || Selling SEPARATE from sanctioning
+A customer wants somebody to come home and explain a loan. Who is meant for that, the branch clerk or the dedicated marketing manager? || Doorstep: branch clerk or marketing manager? || 5
+The marketing manager. || Dedicated marketing manager
+## Vikram
+Now back to the man with the umbrella. He does not work for the bank, he works for a commission. He is a direct selling agent, a D-S-A. || DIRECT SELLING AGENT (DSA)
+He finds people, explains the card, fills in the form, and collects the papers. || Finds LEADS · markets · collects first documents
+But one thing he may never do, and that is approve a loan. Only the bank does that. || Cannot APPROVE credit
+He is paid by commission. The more business he brings, the more he earns. || Paid by COMMISSION on the business he brings (asked)
+And that is where the danger lies. He says, no fee for life, money in one hour. And neither is true. This is called mis-selling. || Danger: FALSE promises, MIS-SELLING, debt traps
+Who gets the blame? Not Vikram. The name on the umbrella does. So the biggest risk with agents is reputational risk, the damage to the bank's good name. || Biggest risk: REPUTATIONAL RISK (asked)
+A bank checks every loan itself, but its agents promise everything under the sun. Which risk is the biggest here: credit risk, market risk, or reputational risk? || Agents promise too much → credit, market or reputation risk? || 6
+Reputational risk. || Reputation
+## Who pays for it?
+A woman gave Vikram a cheque for the bank, and he took the money for himself. Who must compensate her for the loss? || Agent misuses a customer's cheque → who pays her?
+The bank must. || The BANK
+The bank can outsource the work, but never the responsibility. You will meet this sentence in every module. || Outsourced work, bank stays RESPONSIBLE
+And some work it may not outsource at all. Internal audit, compliance, and decisions like approving a customer's K-Y-C. || NEVER outsource: internal AUDIT · COMPLIANCE · decisions such as KYC approval
+For selling agents there is also a code of conduct. The bank writes its own code, or follows at least the model code of the Indian Banks' Association, and puts it on its website. || CODE OF CONDUCT for DSAs: own, or at least the IBA's · on the WEBSITE
+Here is a case. An agent brought in a machine loan, and it went bad. The papers did not match the machine. The borrower's sister had signed as guarantor. What can the bank do? || Bad loan brought by a DSA, sister gave a guarantee → bank can? || 7
+It can call on the sister's guarantee. And it cannot blame the agent, because the bank itself approved the loan. || Invoke the GUARANTEE
+## Two kinds of helpers in the village
+Agents work in the villages too. You know Lakshman with his machine under the tamarind tree. He takes deposits and pays out cash for the bank. He is a business correspondent. || BUSINESS CORRESPONDENT (BC): small DEPOSITS, small loans paid out and collected, remittances
+There is a second kind, who only helps and never touches money. He finds borrowers, explains the loan, helps with the form, and reminds them to pay. He is the business facilitator. || BUSINESS FACILITATOR (BF): finds, explains, helps, follows up · NO CASH, no transactions
+A farmers' club, a self-help group, a post office or an insurance agent can be a facilitator. || BF: NGOs, self-help groups, farmers' clubs, post offices, insurance agents, panchayats
+Keep them apart like this. C for correspondent, and C for cash. || BC = Cash · BF = no cash
+And the correspondent may not charge the customer any fee. || BC: NO fee from the customer
+In the village of Anaji, a teacher explains loans to women's groups, but takes no money. Is he a facilitator, or a correspondent? || Explains loans, takes no money → BF or BC? || 6
+A facilitator. || Business facilitator
+From April twenty twenty-seven, correspondents will need an advanced certificate from I-I-B-F. The rule has been issued, but it is not in force yet. || From 1 APRIL 2027: Advanced BC certificate of IIBF within 9 months (issued, coming)
+## Where the customer already is
+Now the third way, partnership. A man stands in a showroom, and he has just fallen in love with a car. At this moment the bank stands beside him, with a small table. This is called a tie-up. || TIE-UP: at the moment of purchase
+Banks have tie-ups with car dealers, builders, colleges, and employers. || Car makers, DEALERS · BUILDERS · COLLEGES · EMPLOYERS
+What is the advantage? It costs less to win each customer. And the loan is quicker, because the bank has already checked the building or the college. || Lower cost per customer · faster loans
+The bank may be called the preferred financier, and it may keep a counter in the showroom. It may also lend the dealer money for the cars that he has not sold yet. All of this is allowed. || Preferred financier, counter in the showroom: valid
+But careful. The dealer would like a high price, so the bank must value the car or the flat itself. || Risks: INFLATED value · hidden commission · too dependent on one partner
+And it may never give a loan only because the college has a good name. It must check and appraise every student's loan application on its own merits. || Approving every student without appraisal: WRONG
+A college says, we are in partnership, so please approve all our students without looking. What does the bank do? || "Approve all our students" → ? || 6
+No. It appraises each student separately. || Independent appraisal
+## Tiruvuru, Yerrakalva Commercial Bank
+Now some practice. In Tiruvuru, Lasya of Yerrakalva Commercial Bank has to decide who should sell what. || Case: Yerrakalva Commercial Bank, Tiruvuru · Lasya
+She wants to sell two hundred credit cards a week, in five towns, and she wants to pay no fixed salaries. Whom does she use? || Q1. 200 cards a week, 5 towns, no fixed cost → ? || 6
+Direct selling agents. || DSAs
+She wants to offer tractor loans right in the dealer's showroom. What is such an arrangement called? || Q2. Tractor loans at the dealer's → ? || 6
+A tie-up. || Tie-up / partnership
+One of her agents says that he can approve loans up to fifty thousand himself. Is that right? || Q3. Agent approves loans? || 5
+No. Only the bank approves loans. || No
+And Mr Andrade, the manager, says, if an agent cheats a customer, the customer must sue the agent. Is he right? || Q4. Agent cheats a customer → who pays? || 6
+No. The bank is responsible for its agent. || The bank
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. How is a direct selling agent paid? || 1. DSA paid by? || 5
+By commission. || Commission on business
+Two. What is the biggest risk with such agents? || 2. Biggest risk with DSAs? || 5
+Reputational risk. || Reputational risk
+Three. Who may handle cash, the business correspondent or the business facilitator? || 3. Cash: BC or BF? || 5
+The business correspondent. || BC
+Four. To feel what the customer feels. What is this quality called? || 4. In the customer's shoes? || 5
+Empathy. || Empathy
+Five. An ATM, or a direct selling agent. Which one is a channel with human intervention? || 5. Human intervention: ATM or DSA? || 5
+The direct selling agent. || DSA
+## From memory
+Vikram folds up his table. Before we finish, let us check three things from memory. One. What are the three ways to reach the customer? || Memory 1: three delivery models? || 8
+Own staff, outsourced agents, and partnerships. Two. Which work may a bank never outsource? Can you name one? || Memory 2: never outsourced? || 7
+Internal audit, for example, or compliance. And the last one. Where must the code of conduct for selling agents be published? || Memory 3: code for DSAs is found? || 5
+On the bank's website. || Website
+Vikram was genuine, by the way. Head office had appointed him, and had only forgotten to tell us. || M: centre "C04: who sells" · "Own staff: control, fixed cost, empathy" · "Marketing manager: own, full time" · "DSA: leads, commission, no approval, reputation risk" · "BC: cash · BF: no cash" · "Tie-ups: dealer, builder, college" · "Bank answers for all"
+So now we know who brings the customer in. But how do we keep that customer for twenty years? || Homework: how does one keep a customer for twenty years?
+The free pen does not write. Lokesh repairs it. || Next: customer relationship management

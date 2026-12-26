@@ -1,0 +1,102 @@
+# B19 · "Not after seven" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Recovery: policy and steps, recovery agents, hours and manners, settlement, wilful defaulter, diversion and siphoning, guarantor; first part of B19
+- Syllabus: B10.4, B10.5, B10.9 (recovery policy, wilful default, recovery agents).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahantesh (wedding band), Nataraj (recovery agent). Case: Kanva Commercial Bank, Magadi: Inchara, Mr Lawrence.
+- Greeting / goodbye: fresh for B19.
+===
+## Opening
+Ten minutes to seven in the evening. Nataraj, a man with a brown folder and polished shoes, stands before the house where Mahantesh rehearses with his wedding band. From inside comes a march. Chethan from Bhadra Bank is with him, to learn. Come along, but quietly, it is not our house. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+May he go in, in the evening? That was the question at the end of our last class. || Homework: may a collector go in the evening?
+Until seven, yes. After seven he may not even ring up. He has ten minutes. || Until 7 PM, yes
+## The staircase
+But let us begin further down. The bank does not send somebody at once. There is a staircase. || Recovery is a staircase
+It is written down in the recovery policy. And who approves this? The board. || RECOVERY POLICY: approved by the BOARD
+On the first step you remind. A message, a call, a visit. || 1. REMIND: SMS, call, visit
+On the second you look for a way together. A new plan, or a settlement. || 2. AGREE: rescheduling · settlement
+If nobody answers, you write a formal letter. Pay by this day, or we go to law. || 3. FORMAL written DEMAND NOTICE
+And only then legal action, Lok Adalat, the tribunal, or enforcing the security. || 4. LAW: Lok Adalat · Debts Recovery Tribunal · SARFAESI
+A man has a personal loan, and has not paid for three months. Two letters and one call remained without an answer. What is the next step, the tribunal, or a formal notice? || 3 months unpaid, 2 letters + 1 call, no answer → next? || 8
+The formal notice. || Formal legal / demand notice
+## Who may knock?
+Banks often give this work to others. Recovery agents. And you know this rule by now, the bank is responsible for them. || RECOVERY AGENTS: the BANK is responsible for them
+So it looks at them carefully first. The company, and every single person. || DUE DILIGENCE on the agency AND its people
+The police are asked too, before anyone begins. And after some years, once more. || POLICE verification before employment · checked again PERIODICALLY
+Each agent must complete training and pass an exam held by I-I-B-F, the same institute that examines you. || Certificate for DEBT RECOVERY AGENTS (DRA): from IIBF
+And the bank shows on its website which companies it uses. || List of agencies on the bank's WEBSITE
+A cousin of the manager would be good at it, he is tall and loud. What does he need above all? || Tall, loud cousin as agent → what does he need? || 7
+The certificate, and a clean check by the police. || DRA certificate + police verification
+## At the door
+Mahantesh knew that he was coming. The bank had written it to him, with the name of the company. || Borrower is TOLD beforehand which agency will come
+Nataraj shows three things. The letter to Mahantesh, his authorisation from the bank, and his card. || Carries: copy of the NOTICE · AUTHORISATION letter · ID CARD
+And the clock. Not before eight in the morning, not after seven in the evening. || Calls only from 8 AM to 7 PM
+In the options you find seven to seven, too. Eight to seven is right. || Trap: 7 AM to 7 PM is wrong
+On the telephone each call is recorded, and he must say so. || Calls RECORDED, and the borrower is told
+What may he not do? Shout, threaten, touch. Tell the neighbours. Ring up the aunt. Send ugly messages. || NO threats, force · NO public shaming · NOT family, friends, referees · NO nasty messages
+If the bank has no code of its own for this, the rules of the Indian Banks' Association, I-B-A, apply. || Own code, or at least the code of the INDIAN BANKS' ASSOCIATION (IBA)
+And if Mahantesh has complained, and nobody has answered yet? Then the bank may not send anyone until that is settled. || Complaint OPEN → no agent until it is settled
+From January twenty twenty-seven, RBI has placed these rules in a new consolidated direction, but the hours stay the same. || From 1 January 2027: a new chapter in RBI's conduct rules · same hours
+An agent rings at half past seven in the morning, and tells the neighbour about the debt too. How many faults? || Call at 7.30 AM, neighbour told → how many faults? || 7
+Two. || Two: too early, and told a neighbour
+## Tea with a tambourine
+And what happens inside? They drink tea, among the drums. Mahantesh says, the bus is broken, the season is over. I can raise three and a half lakh, once, from my brother. || Owed: Rs 6 lakh · he offers Rs 3.50 lakh, at once
+Is that worth considering? If the bus brings little, and the court would take four years, yes. || Security weak, court slow → think about it
+This is a one time settlement. The bank gives up a part, and gets the rest now. || ONE TIME SETTLEMENT (OTS): a compromise, one lump sum
+But it follows the policy of the board, not the mood of the manager. || By the BOARD-APPROVED policy
+Three lakh fifty thousand today, or perhaps five lakh in six years. Why might the bank take the first? || 3.50 lakh today, or perhaps 5 lakh in 6 years: why today? || 7
+Because money in six years is worth much less. And it is uncertain. || Higher PRESENT value, certain
+## The one who does not want to
+Mahantesh is poor, but honest. Now to another kind. || Wilful default
+He could pay, and does not. || 1. CAN pay, but does NOT
+Or he has used the money for something else than was agreed. || 2. DIVERSION
+Or he has taken it out of the business altogether. || 3. SIPHONING
+Or he has secretly sold what belonged to the security. || 4. Sold the SECURITY without the lender's knowledge
+This is a wilful defaulter. From twenty-five lakh upwards. || WILFUL DEFAULTER: dues of Rs 25 LAKH and above
+RBI wants to raise this to fifty. That is only a draft, from December twenty twenty-six. For you, twenty-five. || Draft of December 2026: Rs 50 lakh · today: Rs 25 LAKH
+And the bank must have decided within six months after the loan has become N-P-A. || Decide within 6 MONTHS of NPA
+A hotel owner owes forty lakh. The river flooded his cellar, and no guests came for a year. Is he a wilful defaulter? || Hotel, Rs 40 lakh, flood, no guests → wilful? || 6
+No. He cannot pay. That is a real misfortune. || No: genuine
+## Two words that look alike
+Diversion and siphoning are asked very often, together. || DIVERSION and SIPHONING (asked 14 times)
+Diversion. The money stays in the business, but goes to the wrong place. A loan for buying rice for one season, and he builds a wall with it. || DIVERSION: used otherwise than sanctioned · short-term money for LONG-TERM use
+Siphoning. The money leaves the business. He buys his daughter a flat with it. || SIPHONING: used for things UNRELATED to the business
+The wall stays, the flat is gone. || Wall = diverted · flat = siphoned
+And do they need a sum of their own, of fifty lakh, as one option says? No. The same twenty-five. || No separate limit of Rs 50 lakh · Rs 25 lakh
+A mill owner takes working capital, and pays for a new machine with it. And his brother pays for a wedding with his. Which is which? || Working capital → machine · working capital → wedding · which is which? || 9
+The machine is diversion. The wedding is siphoning. || Diversion · siphoning
+## What follows
+What happens to a wilful defaulter? He gets no new loans from any bank or lender. || No new credit
+His name goes to the credit bureaus. And one may bring a criminal case. || Reported to the credit bureaus · criminal action possible
+And if a guarantor has the money and still refuses to pay, he becomes a wilful defaulter too. || GUARANTOR who can pay and refuses → ALSO a wilful defaulter
+Is it right that the bank cannot touch the guarantor? || "The bank cannot act against the guarantor" → ? || 5
+No. It can. || Wrong
+## Magadi, Kanva Commercial Bank
+Now some practice. In Magadi, Inchara of Kanva Commercial Bank is responsible for the recovery agents. || Case: Kanva Commercial Bank, Magadi · Inchara
+A new company offers nine people, two of them without the certificate. How many may work? || Q1. 9 agents, 2 without a certificate → how many may work? || 7
+Seven, if the police check is clean. || 7
+A borrower has complained of wrong interest, two weeks ago, and nobody has answered. Mr Lawrence, the manager, wants to send an agent tomorrow. What does she say? || Q2. Complaint still open → agent tomorrow? || 6
+Not until the complaint is settled. || No
+An agent has written to a borrower's sister. May he? || Q3. Message to the sister → ? || 5
+No, that is forbidden. || Not allowed
+And a trader with a loan of thirty lakh has bought land in Goa with it, for himself. What is this, and is he a wilful defaulter? || Q4. Rs 30 lakh loan → land for himself → ? || 9
+Siphoning. And yes, as it is above twenty-five lakh. || Siphoning · wilful defaulter
+## Five questions, the way they come in the paper
+Five from the paper. One. Between which hours may an agent call? || 1. Agents: hours? || 6
+Between eight and seven. || 8 AM to 7 PM
+Two. Who gives the certificate for recovery agents? || 2. DRA certificate from? || 5
+I-I-B-F. || IIBF
+Three. From what amount onwards is a borrower treated as a wilful defaulter? || 3. Wilful defaulter: from? || 5
+From twenty-five lakh. || Rs 25 lakh
+Four. Short-term money is used for a building. What is this? || 4. Short-term funds for a building? || 5
+Diversion. || Diversion
+Five. Who approves the recovery policy? || 5. Recovery policy approved by? || 5
+The board. || Board of Directors
+## From memory
+The march is beginning again, so let us check three things from memory. One. Which three things does the agent carry? || Memory 1: agent carries? || 9
+The notice, his authorisation and his card. Two. Within how many months must the bank decide whether it was wilful? || Memory 2: wilful: decide within? || 5
+Six. And the last one. When may the bank not send an agent at all? || Memory 3: no agent at all while? || 6
+While a complaint is open. || Complaint pending
+At one minute to seven Nataraj gets up, and thanks them for the tea. At seven he is standing on the road. || M: centre "B19: recovery" · "Remind → agree → notice → law" · "Agents: police check, DRA from IIBF, 8 to 7, no shaming" · "OTS: board policy" · "Wilful: Rs 25 lakh, 6 months" · "Diversion: wrong use inside · siphoning: out of the business" · "Guarantor too"
+Suppose the two agree. Where can one put this down in such a way that it counts like a judgment, and costs nothing? || Homework: a settlement that counts like a judgment, and is free?
+From the house one hears the trumpet. He practises the wedding march, slowly, with the mute in. || Next: Lok Adalat and the tribunal

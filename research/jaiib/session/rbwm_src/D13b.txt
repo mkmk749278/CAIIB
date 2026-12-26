@@ -1,0 +1,106 @@
+# D13b · "Four times a year" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Compounding within the year, effective annual rate, continuous; annuities: ordinary and due, future and present value; net present value, terminal value; second part of the plan of D13
+- Syllabus: D7.2 (compounding, annuities, net present value).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Shalini. Case: Paluru Commercial Bank, Kondapi: Nithya, Mr Vas.
+- Greeting / goodbye: fresh for D13b.
+===
+## Opening
+Shalini has brought two fixed deposit receipts to Bhadra Bank. Both are for one lakh, and both say eight per cent. But one of them pays more at the end than the other. Somebody has miscalculated, she says. Come in, and look over her shoulder. Nobody has miscalculated. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+If the bank adds interest every quarter, and not once a year, is there more at the end? This was the last question of the class before. || Homework: interest every quarter instead of every year: more or less?
+Yes, there is more. The interest is added earlier, so it starts to earn earlier. || More: interest starts earning earlier
+## Four steps instead of one
+Take eight per cent a year. If the interest is added every quarter, it is two per cent each time, but four times a year. || 8 % a year → 2 % each quarter, 4 times
+So we take one lakh, and multiply it by one point zero two, four times. || 1,00,000 × 1.02 × 1.02 × 1.02 × 1.02
+That gives one lakh eight thousand two hundred and forty-three rupees. || = Rs 1,08,243
+With interest once a year, it would have been one lakh eight thousand. || Once a year: Rs 1,08,000
+So here is the rule. Divide the yearly rate by the number of times in a year, and multiply the years by the same number. || RATE ÷ m · YEARS × m
+Half-yearly means two times a year, quarterly means four times, and monthly means twelve. || HALF-YEARLY m = 2 · QUARTERLY m = 4 · MONTHLY m = 12
+Quarterly means every three months. One option in the paper said every six months, and that was wrong. || Quarterly = every 3 MONTHS (not 6)
+A deposit runs for three years at eight per cent, with quarterly compounding. What rate do you use each time, and how many times? || 8 %, 3 years, quarterly → rate each time? · how many times? || 9
+Two per cent, twelve times. || 2 %, 12 times
+The more often the interest is added, the more you get. But the gain becomes smaller and smaller. From monthly to daily it is very little. || More often = more, but the gain gets smaller
+Even if it were added at every moment, there would be an upper limit. This is called continuous compounding. || CONTINUOUS compounding: the upper limit
+Yearly, half-yearly, quarterly, monthly. Which kind of compounding gives the most? || Yearly · half-yearly · quarterly · monthly → most? || 5
+Monthly. || Monthly
+## The true rate
+So how can we compare two deposits fairly? We need the true yearly rate. It is called the effective annual rate, E-A-R. || EFFECTIVE ANNUAL RATE (EAR): the true yearly rate
+For Shalini's quarterly deposit it is eight point two four per cent, although the receipt says eight. || 8 % quarterly → EAR 8.24 %
+How do we find it? One point zero two, multiplied four times, and then we subtract one. || EAR = (1 + r ÷ m) to the power m − 1
+Now you. Twelve per cent a year, compounded quarterly. So one point zero three, multiplied four times, minus one. What is the effective annual rate? || 12 % quarterly: 1.03 × 1.03 × 1.03 × 1.03 − 1 = ? || 13
+Twelve point five five per cent. || 1.1255 − 1 = 12.55 %
+And here is a surprise. A credit card charges four per cent a month. On paper that is forty-eight per cent a year. But the effective annual rate is about sixty. || 4 % a month: nominal 48 % → EAR about 60 %
+Here is a case from the paper. Somebody has three lakh rupees for one year. A fund will grow to three lakh twenty-five thousand. A deposit pays eight per cent, compounded quarterly. || Rs 3 lakh: fund → Rs 3,25,000 · deposit 8 % quarterly → ?
+For the deposit, multiply three lakh by one point zero eight two four. How much is that, and which one is better, the fund or the deposit? || 3,00,000 × 1.0824 = ? → better? || 13
+Three lakh twenty-four thousand seven hundred and thirty. So the fund is a little better. || Rs 3,24,730 → the fund
+## The same, again and again
+So far we had one single deposit. But Shalini's mother wants to put in the same amount every year. || The same sum, again and again
+Equal payments at equal intervals are called an annuity. || ANNUITY: EQUAL payments at EQUAL intervals (asked 28 times)
+A loan instalment is an annuity. So is a pension, and so is an insurance premium. || EMI · pension · premium · rent
+But one thing makes a difference, the time of the payment. || WHEN?
+If you pay at the end of each period, it is an ordinary annuity. || ORDINARY annuity: at the END of each period (EMI)
+If you pay at the beginning of each period, it is an annuity due. || Annuity DUE: at the BEGINNING (rent, insurance premium)
+The rent for June is paid on the first of June. Is this an ordinary annuity, or an annuity due? || Rent paid on the first of the month → which annuity? || 5
+An annuity due. || Annuity due
+## What there will be
+Let us calculate one. Her mother puts in ten thousand rupees at the end of each year, for three years, at ten per cent. How much is there at the end? || Rs 10,000 at the end of each year · 3 years · 10 %
+We do it by hand. The last ten thousand has just arrived, so it is still ten thousand. || Last one: 10,000
+The second one has earned interest for one year. It is eleven thousand. || Middle: 11,000
+And the first one has earned interest for two years. It is twelve thousand one hundred. || First: 12,100
+How much is that all together? || 10,000 + 11,000 + 12,100 = ? || 8
+Thirty-three thousand one hundred. || Rs 33,100
+The formula gives the same result. It takes one plus the rate, multiplied once for each year, minus one, and divides that by the rate. || FUTURE VALUE = A × [(1 + r)ⁿ − 1] ÷ r
+Here that is one point three three one, minus one, divided by zero point one. The result is three point three one. Multiply it by ten thousand. || (1.331 − 1) ÷ 0.1 = 3.31
+And if she pays at the beginning of each year? Then every payment earns interest for one year more. So we multiply the whole result by one point one. || ANNUITY DUE = ordinary × (1 + r)
+How much is thirty-three thousand one hundred, multiplied by one point one? || 33,100 × 1.1 = ? || 8
+Thirty-six thousand four hundred and ten. || Rs 36,410
+So an annuity due is always worth more than an ordinary annuity. || Due > ordinary
+Now one from the paper. Ten thousand rupees at the end of each year, for five years, at eight per cent. The paper gives you the factor for five years, one point four six nine three. || Rs 10,000 · 5 years · 8 % · (1.08)⁵ = 1.4693
+Subtract one, multiply by ten thousand, and divide by zero point zero eight. What is the future value? || 10,000 × (1.4693 − 1) ÷ 0.08 = ? || 15
+About fifty-eight thousand six hundred and sixty rupees. || about Rs 58,660
+## What it is worth today
+Now the other direction. Somebody will receive ten thousand rupees at the end of each year, for three years, at ten per cent. What is all that worth today? || Rs 10,000 a year for 3 years at 10 % → worth today?
+Again by hand. We divide the first payment by one point one, once. The second one twice, and the third one three times. || 9,091 + 8,264 + 7,513
+Together that is twenty-four thousand eight hundred and sixty-nine rupees. This is the present value of the annuity. || = Rs 24,869
+So if somebody offers him twenty-five thousand today instead, he should take it. || PRESENT VALUE = A × [1 − 1 ÷ (1 + r)ⁿ] ÷ r
+With this present value, a bank also calculates its loan instalments. We will do that in the next class. || Used for EMI, pensions, bonds
+Ten thousand rupees a year for three years, or thirty thousand rupees now. Which one is worth more? || 10,000 × 3 years · or 30,000 now → worth more? || 6
+Thirty thousand rupees now. || Rs 30,000 now
+## Is it worth it?
+There is one last tool, for somebody who wants to buy a machine. It compares the present value of what the machine will bring with what it costs today. || NET PRESENT VALUE (NPV)
+The present value of the income, minus the cost, is called the net present value, N-P-V. || NPV = present value of all that comes in − cost today
+If it is above zero, he should buy the machine. If it is below zero, he should not. || NPV above 0: YES · below 0: NO
+A coconut press costs one lakh rupees. After two years it brings in one lakh thirty thousand, one time. The rate is ten per cent. || Cost 1,00,000 · brings 1,30,000 in 2 years · 10 %
+Divide one lakh thirty thousand by one point two one. What is it worth today, and should he buy the press? || 1,30,000 ÷ 1.21 = ? → buy? || 12
+It is worth about one lakh seven thousand. That is seven thousand more than the cost, so he should buy it. || 1,07,438 − 1,00,000 = + Rs 7,438 → yes
+And if the machine can still be sold at the very end, we add that amount too. It is called the terminal value. || TERMINAL VALUE: worth at the end of the period
+## Kondapi, Paluru Commercial Bank
+Now some practice. In Kondapi, four savers have questions for Nithya of Paluru Commercial Bank. || Case: Paluru Commercial Bank, Kondapi · Nithya
+A deposit pays six per cent a year, compounded half-yearly. By what number do you multiply, and how many times in a year? || Q1. 6 % half-yearly → multiply by? · times a year? || 8
+By one point zero three, two times. || × 1.03, twice
+One point zero three, multiplied two times, minus one. What is the effective annual rate of this deposit? || Q2. 1.03 × 1.03 − 1 = ? || 8
+Six point zero nine per cent. || 6.09 %
+A woman puts in one thousand rupees at the end of each year, for two years, at ten per cent. How much does she have at the end? || Q3. 1,000 at each year's end, 2 years, 10 % → ? || 9
+Two thousand one hundred rupees. || 1,000 + 1,100
+And Mr Vas, the manager, says, it makes no difference whether you pay at the beginning or at the end of the year. Is that right? || Q4. Beginning or end: the same? || 5
+No. If you pay at the beginning, you get more. || No: due is worth more
+## Five questions, the way they come in the paper
+Now five quick questions, the way the exam asks them. One. Equal payments at equal intervals. What are they called? || 1. Equal payments at equal intervals? || 5
+An annuity. || Annuity
+Two. In an ordinary annuity, when is the payment made? || 2. Ordinary annuity: paid when? || 5
+At the end of each period. || End of each period
+Three. With quarterly compounding, how many times a year is interest added? || 3. Quarterly: times a year? || 5
+Four times. || 4
+Four. With monthly compounding, which one is higher, the effective rate or the rate on paper? || 4. Monthly: effective or nominal rate higher? || 5
+The effective rate. || Effective
+Five. When should you accept a project by its net present value? || 5. NPV: accept if? || 5
+When it is above zero. || Above 0
+## From memory
+Shalini puts both receipts away. Before we finish, let us check three things from memory. One. With quarterly compounding, what do you do with the yearly rate, and with the number of years? || Memory 1: quarterly: rate? · years? || 7
+Divide the rate by four, and multiply the years by four. Two. How do you get from an ordinary annuity to an annuity due? || Memory 2: ordinary → due: × ? || 6
+Multiply by one plus the rate. And the last one. The rent is paid at the beginning of the month. Which annuity is that? || Memory 3: rent? || 5
+An annuity due. || Annuity due
+From now on, says Shalini, I shall always ask, how often do you add the interest? A good question, says Rahmath. Few people ask it. || M: centre "D13b: how often, and equal sums" · "Rate ÷ m, years × m" · "EAR = true rate" · "Annuity: ordinary = end, due = beginning × (1 + r)" · "Future: add up · present: divide back" · "NPV above 0 = yes"
+And now Purushottam's loan. Twenty lakh rupees, at nine per cent, for ten years. How much of his first monthly instalment is interest? || Homework: Rs 20 lakh, 9 %, 10 years: the interest in the first instalment?
+On the second receipt Shalini writes, four times a year. || Next: the instalment

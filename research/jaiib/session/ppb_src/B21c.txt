@@ -1,0 +1,87 @@
+# B21c · "Hail in the Next Village" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B21 (crop insurance, micro irrigation, support prices)
+- Syllabus: B16.5, B16.6, B16.7 (PMFBY, irrigation, minimum support price).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Shankramma (lost her chilli to hail), Hanumesh. Case: Chandrabhaga Commercial Bank, Achalpur: Rupali, Mr Ingle, Yunus, Kamala.
+- Greeting / goodbye: fresh for B21c.
+===
+## Opening
+A piece of ice as large as a lemon lies on a plate at Kadamba Bank in Hosapete, and it is melting. Shankramma from the next village has carried it here in a cloth. Look at it quickly, before it is gone. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+There were thousands of these in the night. In the morning her field was flat. You were asked who pays for such a crop, and what that costs a farmer. || Homework: hail → who pays? what does it cost?
+If she had insured it, the insurance would pay. And it would have cost her very little, because the Government pays most of the premium. || CROP INSURANCE
+## Two rupees of a hundred
+The scheme is called Pradhan Mantri Fasal Bima Yojana, P-M-F-B-Y. Fasal is the harvest. || PRADHAN MANTRI FASAL BIMA YOJANA (PMFBY)
+Food crops and oilseeds that are sown before the monsoon are kharif crops. For them the farmer pays two per cent of the insured sum. || KHARIF food crops and oilseeds: farmer pays max 2 % of the sum insured
+Those that are sown in winter are rabi crops. One and a half per cent. || RABI food crops and oilseeds: max 1.5 %
+And for commercial crops, grown for the market like cotton, and for annual fruit and vegetables, it is five per cent. || Annual COMMERCIAL and HORTICULTURAL crops: max 5 %
+What does the insurance really cost? Often ten per cent or more. The rest is paid by the Centre and the State, half and half. || Rest of the premium: CENTRE and STATE 50 : 50
+In the North East and in the Himalayan States the Centre pays ninety per cent. || North Eastern and Himalayan States: 90 : 10
+Paddy in July, for fifty thousand rupees. How much premium does the farmer pay? || Kharif paddy, sum insured Rs 50,000 → premium? || 8
+One thousand rupees. || 2 % = Rs 1,000
+Wheat in winter, for forty thousand? || Rabi wheat, Rs 40,000 → premium? || 8
+Six hundred. || 1.5 % = Rs 600
+And chilli for one lakh, which she grows only for the market? || Commercial crop, Rs 1,00,000 → premium? || 7
+Five thousand. || 5 % = Rs 5,000
+## Must one, or may one?
+In older papers a farmer with a loan was forced into it. That is over since the monsoon of twenty twenty. Today it is a free choice for everybody, with a loan or without. || VOLUNTARY for ALL farmers since Kharif 2020 (old: compulsory with a crop loan)
+Tenants and sharecroppers may join as well, if they grow a crop that is on the list, in a place that is on the list. || Also TENANTS and SHARECROPPERS · notified crops in notified areas
+One thing is a must, her Aadhaar. || AADHAAR: compulsory (since Kharif 2017)
+A farmer has a crop loan and does not want the insurance. May the bank force him? || Crop loan, no wish for insurance → force him? || 5
+No. || Voluntary
+## Four moments
+When can something go wrong? The scheme looks at four moments in the life of a crop. || 4 STAGES of cover
+First, the rain does not come, and one cannot even sow. Then up to a quarter of the insured sum is paid. || 1. PREVENTED SOWING: up to 25 % of the sum insured
+Second, the crop stands, and it dries up, or it drowns, or insects eat it. || 2. STANDING CROP: drought, flood, PESTS, disease
+Third, the ice on this plate. A local calamity that hits only a few fields. Hail, a landslide, waterlogging, lightning. || 3. LOCALISED calamities: hail, landslide, inundation, cloudburst, lightning, natural fire
+And fourth, the crop is cut and lies in the field to dry, and then it rains. For fourteen days it is still insured. || 4. POST-HARVEST: cut crop lying in the field, up to 14 DAYS
+Wild boars? A State may add them, for a little more. || Attack by WILD ANIMALS: optional add-on
+And what is never paid? War. Nuclear accidents. Damage that somebody does on purpose. And what the farmer could easily have prevented. || EXCLUDED: WAR · NUCLEAR risks · MALICIOUS damage · PREVENTABLE losses
+The exam loves this one. Insects, war, hail. Which one is not covered? || Pest attack · war · hail → not covered? || 5
+War. || War
+And if her claim is paid too late? Then twelve per cent penalty interest is added automatically, since the monsoon of twenty twenty-four. || Delayed claim: automatic PENALTY of 12 % (since Kharif 2024)
+Every State must also keep its share ready in a special account. || State's share in an ESCROW account (from Kharif 2025)
+## Each drop
+Hanumesh asks about something else. We lose half of our water in the ditch. A pipe with small holes would save it. || DRIP / sprinkler: micro irrigation
+The Government helps with that too. The scheme has a nice name, Per Drop More Crop. || PER DROP MORE CROP (PDMC)
+A small or marginal farmer gets fifty-five per cent of the cost as a subsidy. Other farmers get forty-five. || Subsidy: SMALL and MARGINAL farmers 55 % · others 45 % of the unit cost
+The rest can be a loan. And a pipe lives for years, so it is a term loan, an investment. || Rest: term loan (investment credit), priority sector
+The system costs one lakh, and Nagappa is a small farmer. How much does he get, and how much is left? || Rs 1,00,000 · small farmer → subsidy? rest? || 8
+Fifty-five thousand, and forty-five thousand. || 55,000 · 45,000
+## A floor under the price
+And if everything grows well, for everybody? Then the price falls into a hole. That is bad too. || Good harvest → prices fall
+So the Government says every year, below this price nobody need sell. It is the minimum support price, M-S-P. || MINIMUM SUPPORT PRICE (MSP), announced every year
+For twenty-two crops. A commission calculates it. || For 22 crops · recommended by the COMMISSION FOR AGRICULTURAL COSTS AND PRICES (CACP)
+And it must be at least one and a half times what the crop has cost the farmer, with the work of his family counted in. || At least 50 % above the cost (paid-out costs + family labour)
+If growing a quintal costs one thousand two hundred, what is the lowest support price? || Cost Rs 1,200 per quintal → MSP at least? || 8
+One thousand eight hundred. || + 50 % = Rs 1,800
+For sugarcane it has another name, the fair and remunerative price. || SUGARCANE: FAIR AND REMUNERATIVE PRICE (FRP)
+## Achalpur, Chandrabhaga Commercial Bank
+Now three farmers with three troubles. In Achalpur, Rupali at Chandrabhaga Commercial Bank has the window open, because it smells of oranges. || Case: Chandrabhaga Commercial Bank, Achalpur · Rupali
+Mister Ingle insured his kharif soybean for sixty thousand. What did he pay? || Q1. Kharif oilseed, Rs 60,000 → premium? || 8
+One thousand two hundred. || 2 % = Rs 1,200
+Yunus could not sow at all, because the rain did not come. He insured forty thousand. How much can he get at the most? || Q2. Prevented sowing, Rs 40,000 → up to? || 8
+Ten thousand. || 25 % = Rs 10,000
+Kamala's wheat was cut and lay in the field. After nine days came a storm. Is she still covered? || Q3. Cut crop, storm on day 9 → covered? || 6
+Yes. Until the fourteenth day. || Post-harvest, 14 days
+And a neighbour burned down his own shed with the harvest in it, on purpose. What does the insurance pay? || Q4. Burned on purpose → ? || 5
+Nothing. || Malicious damage
+## Five questions, the way they come in the paper
+Five from the paper. One. What premium does a farmer pay for a rabi food crop? || 1. Rabi food crop: premium? || 5
+One and a half per cent. || 1.5 %
+Two. Is crop insurance compulsory for a farmer with a loan? || 2. Compulsory for borrowers? || 4
+No. || Voluntary
+Three. Which is excluded: a pest, a nuclear accident, or a landslide? || 3. Excluded: pest · nuclear · landslide? || 5
+The nuclear accident. || Nuclear risks
+Four. For how many days after cutting is the crop covered? || 4. Post-harvest cover? || 5
+Fourteen. || 14 days
+Five. How much help does a small farmer get for drip irrigation? || 5. Drip, small farmer: subsidy? || 5
+Fifty-five per cent. || 55 %
+## From memory
+The ice is only water now, so three things. One. Three premiums: kharif, rabi, commercial crops? || Memory 1: three premiums? || 7
+Two, one and a half, and five per cent. Second. The four moments? || Memory 2: four stages? || 9
+Before sowing, on the field, a local hit, and after cutting. And the last. Who shares the rest of the premium? || Memory 3: rest of the premium? || 5
+The Centre and the State. || Centre + State
+Shankramma dries the plate with her sari, and she says it for next year. Two rupees of a hundred in the rain, one and a half in the cold, five for my chilli. Nobody forces me. If hail comes, I am paid. If I set fire to it, I am not. And if all of us have too much, there is a floor under the price. || M: centre "B21c: insurance, water, price" · "PMFBY: kharif 2 · rabi 1.5 · commercial 5 % · rest Centre + State 50:50 (90:10)" · "Voluntary since 2020 · Aadhaar · tenants too" · "4 stages: prevented sowing 25 % · standing crop · localised · post-harvest 14 days" · "Excluded: war, nuclear, malicious, preventable · delay 12 %" · "Drip: 55 / 45 %" · "MSP: 22 crops, CACP, cost + 50 % · sugarcane FRP"
+For the loss of this year she needs money until the next harvest. The bank is far away, but in her lane there is a finance company, with a red sign. It lends quickly. Is that a bank too? What may it not do? || Homework: a finance company → is it a bank? what may it NOT do?
+Keerthana keeps the cloth. It is wet, and there is one chilli in it, quite whole. || Next: finance companies

@@ -1,6 +1,6 @@
 # B03c · "The key on the red ribbon" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Lockers with their numbers and the joint locker after a death; other fee services; selling the products of others: agency, referral, what a bank may not do itself, honest selling; steps 5 to 7 of the plan of B03
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 4 of 4 past questions · last two fresh listeners 9 / 9 / 9.5 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.6, B2.7 (other products and services; third-party products).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Gangamma and Saroja (two sisters with a joint locker). Case: Kadalundi Commercial Bank, Manjeri: Shihab, Mrs Kurien.
@@ -66,7 +66,7 @@ N013 · Now the answer. If there is a fire, or a theft, or a robbery, or if the 
 
 > 1 C: "FIRE · THEFT · BURGLARY · ROBBERY · BUILDING COLLAPSE → the bank pays"
 
-N014 · Also if one of our own people did it.
+N014 · The bank must also pay if one of its own employees commits fraud.
 
 > 1 C: "FRAUD by bank staff → the bank pays"
 
@@ -158,7 +158,7 @@ N035 · And we work for the government. We collect taxes, and we run its savings
 
 > 1 C: "GOVERNMENT business: taxes · PPF · SUKANYA SAMRIDDHI · gold bonds"
 
-N036 · You can even get cash from the grocer. He puts your debit card into his machine and gives you the notes.
+N036 · Another everyday fee-based service is cash withdrawal at a shop's card machine, you can even get cash from the grocer. He puts your debit card into his machine and gives you the notes.
 
 > 1 C: "CASH at a shop's card machine (POS)"
 

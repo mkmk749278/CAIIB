@@ -1,0 +1,113 @@
+# CR · "A Day without Machines" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Revision of Module C, from its finished classes; every figure taken from them
+- Syllabus: C1 to C9 (revision; the points that past papers asked most).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager), Pampapati (retired clerk) and customers of Module C.
+- Greeting / goodbye: fresh for CR.
+===
+## Opening
+Our clerk Thimmaiah has made a vow. For one whole day he will not touch a machine. It is ten past seven in the morning, he has just switched on his phone to see how late it is, and he has already lost. || JAIIB Principles & Practices of Banking · Module C · REVISION · May / June 2027
+Last time you were asked which machines of a bank you used yesterday, without even noticing it. || Homework: which bank systems did you use today?
+You paid for tea. You took money. You got a message. There were at least three. Today we walk through that day, and at each machine I ask you something. || U-P-I, ATM, SMS … · answer ALOUD in the pause
+Old Pampapati comes along. He checks whether we cheat. || Module C in one day
+## The heart
+Every one of these machines asks one big computer in the data centre. So we begin there, at core banking. What does CORE mean in core banking? || CORE = ? || 7
+Centralised Online Real-time Exchange. || CENTRALISED ONLINE REAL-TIME EXCHANGE
+And before that, when each branch had its own server? || One server per branch → ? || 5
+Total Branch Automation. || TBA: Total Branch Automation
+Which committee brought the first machines to the counter, and when? || First machines → committee? year? || 6
+The first Rangarajan Committee, nineteen eighty-three. || RANGARAJAN I, 1983 · II, 1988
+The power fails. Our U-P-S box under the stairs has two main parts. Which ones? || UPS: two parts? || 6
+The rectifier and the inverter. For servers you take the online kind, without any gap. || RECTIFIER + INVERTER · ONLINE = zero gap
+Keerthana makes an entry. Who must look at it, before it counts? || Maker → then? || 4
+The checker. Never the same person. || MAKER-CHECKER
+A new interest rate for the whole bank. Into which file does it go? || Interest rate → which file? || 5
+The parameter file. A new address goes into the master file. || PARAMETER file: rules · MASTER file: customers
+A password proves who I am. What is that called, and what is the word for what I am allowed to do? || Who I am? what I may do? || 7
+Authentication, and authorisation. || AUTHENTICATION · AUTHORISATION
+## The cables
+Her entry is checked. Now it must travel to the data centre, first inside the branch, and then across the country. What are the two networks called? || Inside the house · across the country → networks? || 6
+LAN, and WAN. || LAN · WAN
+On that way it passes three network devices. One sends everything to every computer. One sends it only to the right computer. One finds the way to other networks. What are they called? || To all · to one · to other networks → names? || 8
+Hub, switch, router. They live on the first, second and third layer. || HUB layer 1 · SWITCH layer 2 · ROUTER layer 3
+Which network shape, or topology, do most branches use? || Topology in bank branches? || 4
+The star. || STAR
+And in which topology is every computer connected to every other one? || Every node to every node → ? || 4
+In the mesh. It is the safest, and it costs the most. || MESH: highest fault tolerance, highest cost
+Which cable is not disturbed by electrical noise from motors? || Immune to interference? || 4
+Optical fibre. || OPTICAL FIBRE
+What do we call the network where only RBI and the banks may come in? || Closed user group of banks? || 5
+INFINET. Its hub is in Hyderabad. || INFINET, Hyderabad, June 1999
+And SWIFT, the post office for banks in the whole world. Does it move money too? || SWIFT: moves money? || 4
+No. SWIFT carries only messages. || SWIFT: messages only, Belgium, BIC 8 or 11
+## The small room at the door
+Those cables also end at our front door, in the ATM. It has our name on it, but the machine belongs to a company. Is it a brown label ATM, or a white label ATM? || Our logo, company's machine → ? || 4
+Brown Label. A white one carries no bank's name, and a non-bank company owns it. || BROWN LABEL · WHITE LABEL: non-bank, no logo, Rs 100 crore
+How many free withdrawals do you have at your own bank's machines in a month? And at others in a metro? || Free: own bank? other bank, metro? || 6
+Five, and three. || 5 · 3 (non-metro 5)
+The ATM is out of cash for eleven hours in a month. What is the penalty? || Cash-out over 10 hours → ? || 5
+Ten thousand rupees. || Rs 10,000 per ATM
+One machine only accepts cash, two hundred notes at a time, while the other also dispenses notes. What are the two machines called? || Only takes · takes and gives → names? || 6
+Bulk Note Acceptor, and cash recycler. || BNA (200 notes) · CASH RECYCLER
+And in a shop you can take cash too. How much at once, and with which card is it not allowed? || Cash at a shop: limit? not with? || 7
+Two thousand rupees. And not with a credit card. || Rs 2,000 a time, 10,000 a month · NOT credit card
+## The cards
+Now look at what the customers put into these machines. Among debit, credit, prepaid, and charge cards, which one must be paid in full on the bill date? || Pay in full on the due date → ? || 4
+The charge card. || CHARGE CARD
+What is the golden square, the chip, good for? || Chip: why? || 5
+It makes a new code each time, so nobody can copy it. || EMV CHIP: smart card, no cloning
+Up to which sum can you tap without a PIN? || Contactless without PIN: up to? || 4
+Five thousand rupees. || Rs 5,000 (NFC)
+A small wallet, opened with basic details. What is the monthly limit, and what is the maximum balance? || Small PPI: per month? balance? || 6
+Ten thousand, both times. With full K-Y-C, two lakh. || SMALL PPI 10,000 / 10,000 · FULL-KYC 2 LAKH
+Money is gone, and it was a stranger's fault. Within how many working days must you tell the bank, to lose nothing? || Third-party fraud → zero loss if reported within? || 5
+Three. From January twenty twenty-seven it is five calendar days. || 3 WORKING DAYS (from 1 Jan 2027: 5 calendar days)
+A failed ATM withdrawal. Within how many days must the money be back? || Failed ATM withdrawal → back by? || 4
+Within T plus five. After that one hundred rupees a day. || T + 5, then Rs 100 a day
+## Buses, taxis, and one breath
+A card pays the shop. But how does money go from one bank account to another? By a bus every half hour, by a taxi from two lakh, or in one breath, day and night, up to five lakh. What are the three called? || Every half hour · from 2 lakh, alone · in one breath → names? || 8
+N-E-F-T, R-T-G-S, and I-M-P-S. || NEFT · RTGS · IMPS (5 LAKH)
+Which two of them belong to RBI, and not to the N-P-C-I? || Not NPCI? || 5
+N-E-F-T and R-T-G-S. || RBI runs NEFT, RTGS
+How many settlement rounds does U-P-I have in a day? || UPI cycles a day? || 4
+Twelve. Its limit is one lakh a day, and five lakh for hospitals, fees, taxes and new shares. || 12 CYCLES · Rs 1 LAKH a day · Rs 5 lakh special
+A voucher for one person and one purpose, that needs no bank account? || Person + purpose voucher → ? || 4
+e-RUPI. || e-RUPI (NPCI, August 2021)
+Pensions for eleven thousand people, in one file? || 11,000 pensions in one file → ? || 4
+NACH credit. || NACH
+And one foreign payment system that shows up in the exam: CHAPS belongs to which country? || CHAPS: country? || 4
+In the United Kingdom. || UNITED KINGDOM
+## New things
+All these ways move the money in our accounts. Now to the newer technologies, and first to digital money. The digital rupee. Whose liability is it, and does it earn interest? || e₹: whose liability? interest? || 6
+RBI's liability, and no interest. It is legal tender. Bitcoin is not. || e₹: RBI, LEGAL TENDER, no interest
+Siri, Alexa, and the voice of our bank. What are they? || Siri, Alexa → ? || 4
+Chatbots, virtual assistants. They work with artificial intelligence. || CHATBOTS · AI: machine learning, NLP, vision, voice
+A notebook that all have, and that nobody can change? || Shared, unchangeable ledger → ? || 4
+A blockchain. || BLOCKCHAIN: immutable
+And where does the old data go? Into a data warehouse, clean and sorted. The process that brings it in is called E-T-L. What does it stand for? || ETL = ? || 5
+Extract, transform, load. || EXTRACT, TRANSFORM, LOAD → DATA WAREHOUSE (OLAP)
+Who carries Puttamma's data to another bank, and what does he need for it? || Carries her data → who? needs? || 7
+The account aggregator, and her consent. || ACCOUNT AGGREGATOR + explicit CONSENT
+## Thieves
+So much data, and so much money on the move. Of course the thieves come too. An S-M-S wants your PIN. A voice on the phone wants your PIN. What are the two called? || SMS · voice → names? || 6
+Smishing, and vishing. || SMISHING · VISHING
+And if it is aimed at the chairman? || Aimed at the chairman → ? || 4
+Whaling. || WHALING
+Ten thousand false visitors block the website. What is the attack called? || Flooded website → ? || 5
+A distributed denial of service attack. || DDoS: hits AVAILABILITY
+The bank guards three things in its data, C, I, A. What do the letters stand for? || CIA = ? || 7
+Confidentiality, integrity, availability. || CONFIDENTIALITY · INTEGRITY · AVAILABILITY
+Who audits the I-T systems of the bank, and to whom does he report? || IS auditor reports to? || 8
+The information systems auditor, to the Audit Committee of the Board. || IS AUDIT → AUDIT COMMITTEE OF THE BOARD
+For a digital signature you need a key. Do you sign with the private one, or the public one? || Digital signature: which key signs? || 4
+The private one. The public one checks it. || PRIVATE signs · PUBLIC checks
+Suppose the data centre burns. How long can our systems stay down, and how much data can we afford to lose? What are those two short terms? || How long down? how much lost? || 7
+R-T-O, and R-P-O. || RTO time · RPO data
+And within how many hours must a bank report a cyber incident to RBI? || Cyber incident → RBI within? || 4
+Six. || 6 HOURS
+## Evening
+It is dark. Thimmaiah has counted. Twenty-three machines, and two of them he had never noticed. || Weak at one machine? Go back to those classes only
+Pampapati has kept a list too, with a pencil. In my time, he says, there were three machines in this bank. The clock, the fan, and me. || M: centre "CR: a day of machines" · "Core: CORE, TBA, Rangarajan, UPS, maker-checker, files" · "Networks: hub, switch, router · star, mesh · fibre · INFINET, SWIFT" · "ATM: brown, white, 5 / 3 free, 10 hours · BNA, recycler, PoS 2,000" · "Cards: chip, charge, 5,000 tap, PPI, 3 days, T + 5" · "NEFT, RTGS, IMPS, UPI 12, NACH, e-RUPI" · "e₹, AI, blockchain, ETL, AA" · "Smishing, DDoS, CIA, IS audit, keys, RTO / RPO, 6 hours"
+He has one last question. All that is so quick now, and so clever. If there is a mistake in it, and nobody has seen it, which machine tells you to be honest? || Homework: nobody saw it → which machine tells you what is right?
+Thimmaiah looks at his phone. It says, you have walked nine thousand steps. It does not say where to. || Next: Module D, ethics

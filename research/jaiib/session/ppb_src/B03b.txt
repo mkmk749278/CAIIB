@@ -1,0 +1,84 @@
+# B03b · "One Rule for All Small Shops" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B03 (turnover method, cash budget)
+- Syllabus: B2.4 (assessment of working capital).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Mallikarjun (jaggery maker). Case: Manar Commercial Bank, Deglur: Prajakta, Gangadhar, Shaista, Yeshwant.
+- Greeting / goodbye: fresh for B03b.
+===
+## Opening
+There is a queue at Kadamba Bank in Hosapete, right out to the sugarcane juice man. Fourteen small shops, and each of them wants its limit renewed before Diwali. You take the left side, Keerthana takes the right. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+She could count the days for each shop, how long the goods lie on the shelf and how long the bills stay unpaid. She would still be sitting here at Holi. So somebody found a rule that needs one figure only. || One figure: the YEAR'S SALES
+At home you had to think where the fifth of the sales comes from. Think of a shop whose money goes round four times a year. || Homework: why one fifth?
+Then at any moment a quarter of the year's sales, twenty-five per cent, is tied up in the business. The owner carries five per cent of the sales himself. The rest is twenty per cent, a fifth of the sales, and that is ours. || Money turns 4 times a year → needs 25 % of sales = 5 % owner + 20 % bank
+## Twenty-five, five and twenty
+A committee wrote this down, and Nayak was its chairman. So it is called the Nayak method, or the turnover method. Turnover means sales. || NAYAK COMMITTEE → TURNOVER METHOD
+In the paper they often write Tandon there. That is the wrong name for this one. || NOT the Tandon Committee
+It is for micro and small businesses, with limits of up to five crore rupees. || Micro and small enterprises · limits up to Rs 5 CRORE
+And we do not take last year's sales. We take what he will sell next year, if we believe him. || PROJECTED annual turnover
+Let us work out Rudresh's limit. He expects to sell for one crore sixty lakh. What does he need in all? || Turnover Rs 160 lakh × 25 % → need? || 8
+Forty lakh. || WORKING CAPITAL NEED = Rs 40 lakh
+From his own pocket he brings five per cent of the sales. How much is that? || 160 × 5 % → own margin? || 6
+Eight lakh. And from us come thirty-two. || OWN 5 % = Rs 8 lakh · BANK 20 % = Rs 32 lakh
+Look at the forty now. His eight is a fifth of it, ours is four fifths. So if the paper says eighty per cent of the need, or twenty per cent of the sales, it is the same money. || Bank: 20 % of SALES = 80 % of the NEED · owner: 5 % of sales = 20 % of the need
+The trap is to give the whole twenty-five. A shop sells for one crore. How much extra would the bank then lend by mistake? || Turnover Rs 100 lakh: 25 % given instead of 20 % → too much by? || 9
+Five lakh. That is the part of the owner. || 25 − 20 = Rs 5 lakh
+## With a little growth
+The next lady is honest. Last year I sold for one crore twenty, she says, and this year it will be fifteen per cent more. || Last year Rs 120 lakh · + 15 %
+What will she sell? || 120 × 1.15 → projected sales? || 8
+One crore thirty-eight lakh. Now her own part, five per cent. How much is that? || 138 × 5 % → own contribution? || 9
+Six lakh ninety thousand. And from us twenty-seven lakh sixty thousand. || Own Rs 6.90 lakh · bank Rs 27.60 lakh · need Rs 34.50 lakh
+Watch the words when they say, sales will be one hundred and twenty-five per cent of this year. That is not one hundred and twenty-five more. || "125 % of this year" = × 1.25
+This year's sales are three crore twenty lakh. Next year's will be one hundred and twenty-five per cent of that. The rule sets a minimum. So how much do we give at the least? || 3.20 crore × 1.25 → sales? × 20 % → bank? || 16
+Eighty lakh. The sales are four crore, and a fifth of that is ours. || Rs 4 crore × 20 % = Rs 80 lakh
+## What if his own money does not fit?
+Rudresh should bring eight lakh of his own money. Keerthana looks into his balance sheet, and he has only six in the business. || Need: own 8 lakh · actual NWC 6 lakh
+Can he have the full thirty-two from us? Only if he brings the rest. How much is missing? || 8 − 6 → additional margin? || 5
+Two lakh. He sells his old scooter and leaves a little of the profit in the bakery. || Bring Rs 2 lakh more → bank finance Rs 32 lakh
+Now the other way. Suppose he had twelve lakh of his own in it. The need is still forty. How much do we give then? || Need 40 · own 12 → bank? || 8
+Twenty-eight. We never give more than what is missing. || Own money above 5 % → bank share is LESS: 40 − 12 = Rs 28 lakh
+A small unit needs working capital of three crore. Which method would you take? Counting the days, the sales, or something for giants? || Working capital requirement Rs 3 crore, small enterprise → method? || 6
+The sales. It is under five crore. || Turnover (Nayak) method
+## The man who sells once a year
+And now somebody for whom the rule does not work. Mallikarjun makes jaggery. From November to February his furnace burns day and night. In June there is no smoke at all. || Mallikarjun, jaggery · SEASONAL business
+A quarter of his yearly sales is far too little in January, and in June it is far too much. What would you ask him for? || January: too little · June: too much
+A list, month by month. What will come in, and what will go out? This is the cash budget. || CASH BUDGET METHOD: monthly inflows and outflows
+In November forty lakh come in, and fifty-five go out. How much is missing? || November: in 40 · out 55 → ? || 6
+Fifteen. In December forty-five come in and sixty-five go out. That is twenty more. So how deep is the hole at the end of December? || December: in 45 · out 65 → total gap now? || 9
+Thirty-five lakh. In January the sales begin. Eighty come in, fifty go out. || 15 + 20 = 35 · January: in 80 · out 50 → + 30
+The hole shrinks to five. How big must his limit be? || Gaps: 15 → 35 → 5 → limit? || 9
+Thirty-five lakh, for the worst month. The peak decides, not the last month. || LIMIT = PEAK cumulative cash deficit = Rs 35 lakh
+Who else is like him? Sugar mills and tea gardens. Builders too, and software firms, because they are paid in big lumps, and not day by day. || SUGAR · TEA · COFFEE · CONSTRUCTION · SOFTWARE
+Why not count the days for him, as in the operating cycle method? Because that needs a business that is the same all year. || Operating cycle method: needs even activity all year
+Three customers. A tea garden. A small firm that makes electric fans, with sales of two crore. A builder of bridges. Who gets the rule with the sales? || Tea garden · electric fans, Rs 2 crore · bridge builder → turnover method for? || 8
+The fans. The other two bring a cash budget. || Fans: turnover · tea, bridges: cash budget
+## Deglur, Manar Commercial Bank
+Now some practice. Our road goes east, to Deglur. Prajakta from Manar Commercial Bank has a very small office and a very large fan. || Case: Manar Commercial Bank, Deglur · Prajakta
+Gangadhar sells cloth. He expects three crore. What is his own part? || Q1. Turnover Rs 300 lakh → owner's margin? || 9
+Fifteen lakh. || 5 % = Rs 15 lakh
+Shaista makes soap, and she expects five crore. How much is the limit at the least? || Q2. Turnover Rs 5 crore → bank? || 8
+One crore. || 20 % = Rs 1 crore
+Yeshwant has a sugar mill. His gaps are twenty, fifty, seventy, and then thirty lakh. What is his limit? || Q3. Cumulative gaps 20, 50, 70, 30 → limit? || 7
+Seventy lakh. || Peak = Rs 70 lakh
+And for a turnover of eight crore her chief writes a limit of two crore. What did he do wrong? || Q4. Turnover Rs 8 crore, limit Rs 2 crore → ? || 12
+He gave the whole twenty-five per cent. Ours is one crore sixty. || 25 % = 2 crore is the NEED · bank 20 % = Rs 1.6 crore
+## Five questions, the way they come in the paper
+Five from the paper, and the queue is getting shorter. One. What part of the sales does the bank give under this method? || 1. Turnover method: bank finance? || 4
+Twenty per cent. || 20 %
+Two. And what part of the sales is the whole need? || 2. Total working capital need? || 4
+Twenty-five per cent. || 25 %
+Three. Which committee gave us this rule? || 3. Which committee? || 4
+The Nayak Committee. || Nayak
+Four. Up to which limit is it used? || 4. Used for limits up to? || 5
+Five crore rupees. || Rs 5 crore
+Five. Which method for a tea garden? || 5. Seasonal industry: method? || 5
+The cash budget. || Cash budget
+## From memory
+The juice man has sold out. Four from your head. One. Which sales do we take, last year's or next year's? || Memory 1: which turnover? || 5
+Next year's. Second. The owner has more than five per cent in it. What happens to our part? || Projected · Memory 2: owner's money above 5 % → bank share? || 6
+It gets smaller. Third. In a cash budget, which month decides? || Less · Memory 3: which month sets the limit? || 5
+The one with the deepest gap. And the last. Twenty per cent of the sales. How much of the need is that? || Peak deficit · Memory 4: 20 % of sales = ? of the need || 6
+Eighty per cent. || 80 %
+Rudresh explains it to the man behind him in the queue. Take what you will sell next year. A quarter of it is tied up in the business. You bring five, they bring twenty. But if you sell only in winter, bring a list, and they look for your worst month. || M: centre "B03b: small shops and seasons" · "Nayak / turnover method: MSE, limits to Rs 5 crore" · "Need 25 % of PROJECTED sales = owner 5 % + bank 20 % (bank = 80 % of need)" · "Growth: 120 + 15 % = 138 → 6.90 own, 27.60 bank" · "Own money short: bring it · more: bank gives less" · "Cash budget: seasonal, sugar, tea, builders, software · limit = peak gap"
+The last in the line is not a shop at all. It is a steel mill, with current assets of eighty crore. Neither rule fits. How do you decide the limit for a giant? || Homework: a steel mill, far above Rs 5 crore, busy all year → how do you fix its limit?
+Mallikarjun leaves a lump of jaggery on the counter. By evening it has become much smaller, and nobody has seen anything. || Next: a limit for a giant

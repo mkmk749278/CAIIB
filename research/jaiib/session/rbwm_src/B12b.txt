@@ -1,0 +1,110 @@
+# B12b · "Beep" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Debit cards: who gets one, RuPay, free cash withdrawals, failed transactions, chip, tokens; co-branded cards; tap and pay with NFC; contactless beside virtual; second part of the plan of B12
+- Syllabus: B6.4, B6.5, B6.6 (debit cards; co-branded cards; contactless cards).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Nirmala (fruit stall), Ravikumar (flies a lot). Case: Nanganji Commercial Bank, Oddanchatram: Thenmozhi, Mr Ebenezer.
+- Greeting / goodbye: fresh for B12b.
+===
+## Opening
+Beep, says the little machine on Nirmala's fruit stall outside Bhadra Bank, and four mangoes are paid for. She has had it since this morning. Try it with your own card, she wants to hear it again. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+You held your card to it, and it did not ask for your secret number. Up to how much does it do that? || Homework: without a PIN: up to how much?
+Asked twenty-five times. And before we say it, we begin with the card in your hand. || Asked 25 times
+## The card of the account
+Most people in the queue at Nirmala's stall have a debit card. It is linked to their own account. || DEBIT CARD: linked to one's OWN account
+If there are three hundred rupees in it, you cannot buy for four hundred. The machine says no. || Not enough money → DECLINED
+Who gets such a card? Whoever has a savings or a current account. || For SAVINGS and CURRENT accounts
+Not for a loan account or a cash credit. || Loan account, CASH CREDIT ✗
+Two exceptions you have heard. Jan Dhan accounts with an overdraft, and the Kisan Credit Card. || Exceptions: PMJDY overdraft · KISAN CREDIT CARD
+A bank needs no permission from RBI for debit cards. And it may not force anybody to take one. || No prior RBI approval · may NOT be FORCED on a customer
+In the bank next door, Kiran has opened an account, and five minutes later he has a card in his hand. But his name is not on it. Why? || A card after five minutes, without his name?
+Because it was lying in the drawer. An instant card, the same for all. || INSTANT, non-personalised card (no name)
+On his account there are fifteen thousand rupees. He wants to buy a phone for twenty thousand with his debit card. What happens? || Account Rs 15,000, phone Rs 20,000, debit card → ? || 6
+The payment is refused. || Declined
+Paying in a shop, drawing cash, buying now and paying later. Which of these is not a feature of a debit card? || Shop · cash · buy now pay later: NOT a debit card feature? || 6
+Buy now, pay later. || BNPL
+## Our own network
+Nirmala's machine shows three signs, Visa, Mastercard, RuPay. The third one is ours. || RUPAY: India's own card network
+It was brought in by the National Payments Corporation of India, N-P-C-I, in twenty twelve. || Introduced by NPCI, March 2012
+Who introduced RuPay: RBI, N-P-C-I, or the State Bank? || RuPay by: RBI · NPCI · SBI? || 5
+N-P-C-I. || NPCI
+## Cash from the machine
+Lokesh, our cashier, hears one question every day: how many times can I withdraw cash for free? || How often free?
+At the machines of our own bank, five times a month. || OWN bank's ATM: 5 free transactions a month
+At those of other banks, three times in the large metro cities, and five times elsewhere. || OTHER banks: 3 in METRO cities · 5 elsewhere
+At other banks, metro and non-metro together cannot cross five. Three plus five does not make eight. || Together at most 5 (not 3 + 5)
+Looking at the balance counts too. || Balance enquiry counts too
+After that, each time costs up to twenty-three rupees, plus tax. In old papers it is twenty-one. || Then: up to Rs 23 + tax each (old: Rs 21)
+And at another bank's machine, not more than ten thousand at one time. || OTHER bank's ATM: at most Rs 10,000 at a time
+In a shop, you know, two thousand, and ten thousand in a month. || CASH in a shop: Rs 2,000 · Rs 10,000 a month
+A clerk was in Mumbai this month and drew three times from other banks. Then twice at home, in Davanagere, also from other banks. Now he goes once more. Is it free? || 3 × metro + 2 × elsewhere, other banks → sixth one free? || 9
+No. He has used up his five. || Limit 5 together
+## If the machine keeps the money
+Sometimes the account is debited, and no money comes out. Then the bank must put it right without being asked. || Debited, but NO CASH came out
+Within five days after the day itself. We write T plus five. || AUTO-REVERSAL within T + 5 days
+After that, it pays a hundred rupees for each day. It is the same if a card payment in a shop fails. || Then Rs 100 a DAY · same for failed card payments in shops
+On the first of the month, the machine kept three thousand. They came back on the ninth. How much must the bank pay on top? || Failed on 1st, returned on 9th → compensation? || 13
+Until the sixth it was in time. Three days too late, three hundred rupees. || T + 5 = 6th · 3 × Rs 100 = Rs 300
+Today every card has a chip. Cards that have only the black stripe may not be issued any more. || Only EMV CHIP cards · stripe-only ✗
+And if you save your card in a shop on the internet, the shop does not get your number, but only a stand-in, a token. || TOKENISATION: a token instead of the real card number
+If the shop is robbed, the thieves have a token that works nowhere else. || Useless elsewhere
+## Two names on one card
+Ravikumar buys a pineapple. He flies every week, and on his card there are two names, our bank and an airline. || Two names: bank + airline
+This is a co-branded card. For each trip he gets miles, and next year a free flight. || CO-BRANDED CARD: with an airline, hotel, oil company ...
+What do both win? The airline gets loyal passengers. And the bank gets their purchases. || LOYALTY · brand recall · more use of the partner's services
+But the partner has a limited role, only marketing, distribution, and offering its own goods and discounts. || Partner: only MARKETING, DISTRIBUTION, access to its goods and services
+What Ravikumar buys with it, the airline may never see. || Partner may NOT see the TRANSACTION data
+The name of the bank must be on it, large. And the customer must know that the two share the income. || ISSUER'S name prominent · REVENUE SHARING disclosed
+And it still runs on Visa, Mastercard or RuPay. The partner does not replace the network. || Still needs a NETWORK
+Permission from RBI is not needed for it. But an urban co-operative bank may not issue such cards. || No prior RBI approval · URBAN CO-OPERATIVE banks ✗
+A petrol company would like to have a list of everything that its card holders buy, so that it can plan better. What does the bank say? || Partner wants the list of purchases → ? || 6
+No. The partner may not have these data. || Not allowed
+Which sentence is false? Co-branded cards bring loyalty. They need no network. The bank's name is on them. || Loyalty · need no network · bank's name: which is FALSE? || 7
+They need no network. || They still need one
+## Now the beep
+Back to the mangoes. In the card there is a tiny antenna. If it comes near the machine, both of them talk to each other. || A small antenna
+The technique is called near field communication, N-F-C. It works over a few centimetres. || NEAR FIELD COMMUNICATION (NFC): short range
+And now the number. Up to five thousand rupees, without entering your PIN. || CONTACTLESS without PIN: up to Rs 5,000 a payment
+Before twenty twenty-one, it was two thousand. || Old: Rs 2,000, till 31 December 2020
+Only in shops. Never at the cash machine, and never on the internet. || Only at a SHOP's machine · not ATM · not online
+Nobody can force you to use tap and pay. If you would rather put in the card and type the number, the shop must accept it. || Contactless is a CHOICE
+And when a card is new, tap and pay is switched off. It only works at ATMs and shops in India when you insert the card. || NEW card: only DOMESTIC, CONTACT use at ATMs and shops
+Everything else, tapping, internet, abroad, you switch on yourself. || Contactless · online · international: customer switches ON
+Four mango boxes for five thousand two hundred rupees. Nirmala holds the card to the machine. What does it want now? || Rs 5,200, tapped → ? || 6
+The secret number. It is more than five thousand. || PIN needed
+A new card, fresh from the envelope. Kiran wants to pay with it for a film from abroad, on the internet. Why does it not work? || New card, online, abroad → why not? || 7
+He has not switched it on. || Opt-in needed
+## Tap or number?
+Do not mix up two cards. The contactless one is of plastic. You hold it to the machine in the shop, and it lasts for years. || CONTACTLESS: physical, in the SHOP, long-term
+The virtual one is only a number, for the internet, often only for a short time. || VIRTUAL: number only, ONLINE, often short-lived
+Which of them can you lose in the bus? || Which can be lost in the bus? || 5
+The contactless one. || Contactless (physical)
+## Oddanchatram, Nanganji Commercial Bank
+Now some practice. The next beep comes from a vegetable market. In Oddanchatram, Thenmozhi helps card customers of Nanganji Commercial Bank. || Case: Nanganji Commercial Bank, Oddanchatram · Thenmozhi
+A trader wants a debit card for his cash credit account. What does she say? || Q1. Debit card for a cash credit account → ? || 6
+That is not possible. Only for savings and current accounts. || Not allowed
+A machine debited two thousand on the tenth and gave nothing. It was put right on the fifteenth. Does the bank owe him something more? || Q2. Failed 10th, corrected 15th → compensation? || 8
+No. That is exactly five days after. || Within T + 5
+Mr Ebenezer, the manager, says that a shop may refuse all customers who do not want to tap. Is that right? || Q3. Shop accepts only tapping → ? || 5
+No. The customer chooses. || Customer's choice
+And a cinema wants to make a card together with the bank, and see where its visitors spend their money. Which part is allowed? || Q4. Co-branded card + data on spending → ? || 7
+The card, yes. The data, no. || Card ✓ data ✗
+## Five questions, the way they come in the paper
+Five from the paper. One. Which technique is behind tap and pay? || 1. Tap and pay: technology? || 6
+Near field communication. || NFC
+Two. Up to how much is no secret number needed? || 2. No PIN up to? || 5
+Five thousand rupees. || Rs 5,000
+Three. How many free transactions a month at the bank's own machines? || 3. Own ATMs: free? || 5
+Five. || 5
+Four. What is the role of a co-branding partner? || 4. Role of the co-branding partner? || 6
+Marketing and distribution, and its own goods. || Marketing / distribution
+Five. What takes the place of the card number in online shops? || 5. Instead of the card number? || 5
+A token. || Token
+## From memory
+The mangoes are sold, so let us check three things from memory. One. When did N-P-C-I bring RuPay? || Memory 1: RuPay since? || 5
+In twenty twelve. Two. How much for each day, if a failed withdrawal comes back too late? || Memory 2: late reversal: a day? || 5
+A hundred rupees. And the last one. What is a new card not able to do, before you switch it on? || Memory 3: new card cannot do ? || 7
+Tapping, internet, and payments abroad. || Contactless · online · international
+In the evening Nirmala counts. Sixty-one beeps. And then she holds her own card to the machine, for one banana, just to hear it once more. || M: centre "B12b: debit, co-branded, tap" · "Debit: own savings or current account, no BNPL, no CC" · "RuPay: NPCI 2012" · "Free: own 5 · others 3 metro / 5, together 5 · then ≤ Rs 23" · "Failed: T + 5, then Rs 100 a day · chip, token" · "Co-branded: partner sells, sees no data, network still needed, not UCB" · "NFC: Rs 5,000 without PIN, only in shops, by choice, switch on" · "Contactless = plastic · virtual = number"
+You have paid by card, by phone, and by code. But how does the money get from one bank to the other? And who watches over all these roads? || Homework: who watches over the roads of money?
+Rahmath eats her mango over the sink. That is the only right way, she says. || Next: payment systems

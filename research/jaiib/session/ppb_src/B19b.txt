@@ -1,0 +1,79 @@
+# B19b · "Six Rupees Short" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B19 (ANBC, shortfall, RIDF)
+- Syllabus: B15.2, B15.4 (computation of ANBC, non-achievement of targets).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Mr Inamdar (inspector from Head Office). Case: Utavali Commercial Bank, Paras: Renuka, Mr Gawande, Tehsin, a lazy bank.
+- Greeting / goodbye: fresh for B19b.
+===
+## Opening
+The moustache on the wall has not made him laugh. Mister Inamdar from Head Office stands in the lunch room of Kadamba Bank in Hosapete, his umbrella in one hand and a sponge in the other. Pass him the chalk, please, he wants to draw it properly. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+At the end of our last class you had two questions. What is this corrected number, the A-N-B-C, on which the targets are calculated? And what happens to a lazy bank that reaches thirty-four instead of forty? || Homework: how is ANBC calculated? · 34 % instead of 40 % → what happens?
+There is no fine. It is worse for a banker. The bank must give the missing money away, and gets very little for it. But first the number. || No fine: the missing amount must be DEPOSITED at a low rate
+## Correcting the number
+We begin with all the loans in India. Every bank reports this to RBI, in its Form A. || Start: BANK CREDIT IN INDIA (Form A, item VI)
+Some bills we have passed on, rediscounted, with RBI or another institution. They are not ours any more, so we take them off. What remains is the net bank credit, N-B-C. || − BILLS REDISCOUNTED with RBI / approved institutions = NET BANK CREDIT (NBC)
+Now we adjust it. Three things come in. First, non-S-L-R bonds that we plan to hold to maturity. Those are bonds outside our S-L-R quota, which we keep until they are repaid. || + non-SLR BONDS held to maturity (HTM)
+Why? Because a bond is a loan too, only in another form. || A bond = a kind of loan
+Second, the money that we once had to deposit, because we missed the target. It still counts. || + deposits for past PSL SHORTFALL (RIDF and similar funds)
+Third, Priority Sector Lending Certificates, or P-S-L-Cs. A bank with a surplus of these loans can sell certificates to a bank that has too little. The net balance of such buying and selling comes in. || + net outstanding PRIORITY SECTOR LENDING CERTIFICATES (PSLCs)
+And three things go out. First, loans funded through long-term bonds for infrastructure and affordable housing. || − loans financed by eligible long-term bonds for INFRASTRUCTURE and AFFORDABLE HOUSING
+Second, loans that came from certain deposits of Indians abroad, for which we need no C-R-R and no S-L-R. || − advances against FCNR(B) / NRE deposits EXEMPT from CRR and SLR
+And third, recapitalisation bonds, the special papers the Government used to put fresh capital into its own banks. || − RECAPITALISATION BONDS of the Government in public sector banks
+Consider these three items: non-S-L-R bonds held to maturity, recapitalisation bonds, and past shortfall deposits. Which one is subtracted? || HTM non-SLR bonds · recapitalisation bonds · shortfall deposits → goes out? || 8
+The recapitalisation bonds. || Exempted
+## With numbers
+Mister Inamdar writes. All loans in India, one thousand crore. Bills passed on, fifty. What is the net bank credit? || Bank credit 1,000 − bills rediscounted 50 = NBC? || 6
+Nine hundred and fifty. || NBC = 950
+Now add thirty that we had to deposit, and eighty in bonds held to maturity. That makes one thousand and sixty. || + 30 (shortfall deposits) + 80 (HTM bonds) = 1,060
+And take off forty for the long bonds, and twenty for the deposits from abroad. || − 40 (infrastructure / housing bonds) − 20 (exempt FCNR(B) / NRE)
+So one thousand and sixty, minus forty, minus twenty. What comes out? || 1,060 − 40 − 20 = ? || 10
+One thousand crore again. And forty per cent of it is four hundred. || ANBC = Rs 1,000 crore · 40 % = Rs 400 crore
+This sum has been asked seventeen times, always with different numbers. So here is one for you to try on your own. Take a pen and a calculator, and write with me. || One more, as in the paper
+The loans are one lakh eighty thousand crore, and no bills are passed on. Three thousand crore come in for old shortfalls, and two thousand crore for bonds held to maturity. And fifteen thousand crore go out, for exempt deposits. Decide what you add and what you subtract. What is the A-N-B-C? || 1,80,000 + 3,000 + 2,000 − 15,000 = ? || 20
+One lakh seventy thousand crore. || Rs 1,70,000 crore
+Write down first what comes in, then what goes out. Most mistakes happen because somebody takes off a bond that belongs in. || In: HTM bonds, shortfall deposits, PSLCs · out: infrastructure bonds, exempt NRI deposits, recapitalisation bonds
+## The lazy bank
+Now to the thirty-four. When do we look? Not only on the thirty-first of March. We take the average of the four quarters. || Checked as the AVERAGE of 4 QUARTERS
+So a bank cannot sleep for a year and wake up in the last week. || No year-end trick
+Six rupees of every hundred are missing. This money must go to a fund. The best known is the Rural Infrastructure Development Fund, R-I-D-F. || Shortfall → RURAL INFRASTRUCTURE DEVELOPMENT FUND (RIDF)
+It lies with NABARD, the bank for the villages. With this money roads and small bridges are built. || RIDF: maintained by NABARD
+Some of it can go to other institutions too, the National Housing Bank, SIDBI for small industry, or MUDRA. || and other funds with NHB, SIDBI, MUDRA Ltd
+And what interest does the lazy bank earn on it? Less than RBI's Bank Rate. The bigger the shortfall, the less it gets. || Interest: BANK RATE minus …
+If the shortfall is less than five percentage points, the bank gets two per cent below the Bank Rate. || Shortfall under 5 percentage points: Bank Rate − 2 %
+From five up to ten, three per cent less. And for ten or more, four per cent less. || 5 to under 10 points: − 3 % · 10 points and more: − 4 %
+And what if the forty per cent target is reached, but agriculture falls short? Then the bank also earns two per cent below the Bank Rate on that shortfall. || Total reached, only a SUB-TARGET missed: − 2 %
+The Bank Rate is six and a quarter per cent. Our lazy bank is six points short. How much interest does it get? || Bank Rate 6.25 % · 6 points short → interest? || 9
+Three and a quarter per cent. || 6.25 − 3 = 3.25 %
+There is one more consequence. When the bank asks RBI for approval, such as opening new branches, RBI remembers this. || Also considered when RBI gives APPROVALS
+In past exams one option says, the bank pays a penalty of ten per cent. Is that right? || "Penalty of 10 %" → right? || 4
+No. It deposits the money. || Deposit in RIDF, no 10 % penalty
+## Paras, Utavali Commercial Bank
+Now some practice with both, the number and the shortfall. In Paras, beside the power station, Renuka of Utavali Commercial Bank has the figures of three banks on her blackboard. || Case: Utavali Commercial Bank, Paras · Renuka
+Mister Gawande gives her two figures: loans in India six hundred crore, bills rediscounted twenty. What is the net bank credit? || Q1. 600 − 20 → NBC? || 6
+Five hundred and eighty crore. || Rs 580 crore
+To that we add forty in bonds held to maturity, and subtract twenty for recapitalisation bonds. What is the A-N-B-C, and what is forty per cent of it? || Q2. 580 + 40 − 20 → ANBC? · 40 %? || 13
+Six hundred crore, and two hundred and forty. || 600 · 240 crore
+Tehsin's bank reached forty-one per cent. But only sixteen went to agriculture, and the sub-target there is eighteen. Is everything fine? || Q3. Total 41 % · agriculture 16 % → fine? || 6
+No. Two points of the sub-target are missing, and that costs too. || Sub-target 18 % missed → deposit at Bank Rate − 2 %
+And a bank reached only twenty-nine per cent. How many percentage points below the Bank Rate will its deposit earn? || Q4. 29 % instead of 40 % → Bank Rate minus? || 7
+Four per cent. Eleven points are missing. || − 4 %
+## Five questions, the way they come in the paper
+Five from the paper. One. Bank credit minus rediscounted bills. What do we call it? || 1. Bank credit − bills rediscounted = ? || 5
+Net bank credit. || NBC
+Two. Which one is left out of the A-N-B-C: bonds held to maturity, or recapitalisation bonds? || 2. Not included in ANBC: HTM bonds · recapitalisation bonds? || 6
+Recapitalisation bonds. || Recapitalisation bonds
+Three. Which institution keeps the R-I-D-F? || 3. RIDF is with? || 4
+NABARD. || NABARD
+Four. On which figures is the shortfall calculated: the last day of the year, or the average of four quarters? || 4. Shortfall: last day or average of 4 quarters? || 5
+The average of four quarters. || Average of 4 quarters
+Five. A bank is three points short. How much less than the Bank Rate does it get? || 5. 3 points short → Bank Rate minus? || 6
+Two per cent. || − 2 %
+## From memory
+He hangs the sponge back. Before we finish, three quick recap questions. One. What comes in, besides the net bank credit? || Memory 1: additions? || 9
+Bonds held to maturity, shortfall deposits, and certificates. Second. What goes out? Name two. || Memory 2: two deductions? || 8
+Long bonds for roads and houses, exempt deposits from abroad, or recapitalisation bonds. And the last. The three steps under the Bank Rate? || Memory 3: under 5 · 5 to 10 · 10 and more? || 7
+Two, three and four per cent. || − 2 · − 3 · − 4 %
+Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me leave out. Forty per cent of that is my target. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it. || M: centre "B19b: ANBC and shortfall" · "Bank credit − bills rediscounted = NBC" · "+ HTM non-SLR bonds, shortfall deposits, PSLCs" · "− infrastructure / housing bonds, exempt FCNR(B) / NRE, recapitalisation bonds" · "Average of 4 quarters" · "Shortfall → RIDF (NABARD), NHB, SIDBI, MUDRA" · "Bank Rate − 2 (under 5 points, or sub-target) · − 3 (5–10) · − 4 (10+)"
+But which loans count at all? A house in Hosapete for forty lakh, does it count? And one for sixty? Is there a number for each group? || Homework: does a housing loan of Rs 40 lakh count? of Rs 60 lakh?
+Before he leaves, Mister Inamdar draws a very small moustache back onto the circle. Nobody has seen it, except you. || Next: who counts, and up to how much

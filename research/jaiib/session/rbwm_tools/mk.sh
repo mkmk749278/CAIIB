@@ -1,0 +1,1 @@
+cd /home/user/CAIIB; for c in "$@"; do sed -i '/^RBWM-[0-9]*$/d' .cache/jaiib/rbwm/$c.txt; m=${c:0:1}; P=RBWM python3 research/jaiib/tasks/build_class.py $c .cache/jaiib/rbwm/$c.txt | tail -1; f=course/jaiib/rbwm/$m/$c/script_class.md; python3 tools/gemini/script_check.py $f | tail -8; python3 research/jaiib/tasks/pause_check.py $f 2>&1 | tail -5; done

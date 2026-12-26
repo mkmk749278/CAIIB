@@ -1,0 +1,2 @@
+# bq.sh CLASS... : build, check, refresh the waiting r1 requests (not yet sent)
+for c in "$@"; do python3 research/jaiib/tasks/build_class.py $c .cache/jaiib/$c.txt|tail -1; f=course/jaiib/ppb/${c:0:1}/$c/script_class.md; python3 tools/gemini/script_check.py $f|grep -E "FAIL|FAULT|over 60 words$|^PASS"|grep -v "0 lines over"; python3 research/jaiib/tasks/pause_check.py $f; python3 research/jaiib/tasks/listen.py PPB $c r1 "$(python3 -c "import csv;print({r['lesson']:r['title'] for r in csv.DictReader(open('research/jaiib/ppb/course_plan.csv'))}['$c'])")" 2; done

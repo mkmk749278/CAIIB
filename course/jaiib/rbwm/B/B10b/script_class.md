@@ -1,6 +1,6 @@
 # B10b · "Repo plus two and a half" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · How the rate of a loan is made: MCLR and its four parts, external benchmark, spread and reset; EMI and EPI; lending together with a finance company (co-lending), today's and old rules; second part of the plan of B10
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 23 of 23 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.9 (processing of retail loans: pricing, co-lending).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Co-lending: rules in force since 1 January 2026.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Suresh (borrower), Mr D'Costa (from a finance company). Case: Arjuna Commercial Bank, Srivilliputhur: Jeeva, Mrs Lourdes.
@@ -170,7 +170,7 @@ N038 · What does each side gain? We reach customers whom we would never meet, a
 
 > 1 C: "BANK: new markets, last mile · NBFC: cheaper funds, more capacity"
 
-N039 · And both share the interest, and the risk.
+N039 · And both lenders share the interest earned as well as the credit risk.
 
 > 1 C: "Share INCOME and RISK"
 
@@ -220,7 +220,7 @@ N050 · The partner who found the customer may also agree to bear a small part o
 
 > 1 C: "Default loss guarantee: up to 5 %"
 
-N051 · Who may take part? Banks and finance companies, also those for housing.
+N051 · Which lenders may join a co-lending tie-up? Commercial banks, NBFCs, and housing finance companies.
 
 > 1 C: "Commercial banks · NBFCs, incl. housing finance companies · AIFIs"
 

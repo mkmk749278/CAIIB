@@ -1,0 +1,74 @@
+# B09 · "The Bricks Stay in the Yard" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B09 (pledge and hypothecation)
+- Syllabus: B5.4, B5.5 (pledge, hypothecation, trust receipt).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Somappa and Mailari (brick kiln). Case: Girna Commercial Bank, Jalgaon: Tabassum, Vasant, Hemlata, Yusuf.
+- Greeting / goodbye: fresh for B09.
+===
+## Opening
+Today there is brick dust on your shoes. We are not at the counter, we are out at Somappa's kiln behind Hosapete, with Keerthana and our clerk Thimmaiah, and it is hot in every direction. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Forty thousand bricks lie in the yard. They are our security. But he sells some every day and burns new ones. So they must stay with him. You were asked which charge fits, if the goods stay with the borrower. || Homework: goods stay with the borrower → which charge?
+Hypothecation. We come to it from the other side, because it is easiest to understand next to its elder brother. That is the pledge, and you know it from the bangles. || HYPOTHECATION · compare: PLEDGE
+## The pledge
+What did Kashamma do? She gave us her gold, as security for a debt. The law says it like this. A pledge is the bailment, the handing over, of goods as security for a debt or a promise. That is Section one hundred and seventy-two of the Contract Act. || PLEDGE: Indian Contract Act s. 172: BAILMENT of goods as SECURITY for a debt or a promise
+So every pledge is a bailment. But not every bailment is a pledge. The watch at the watchmaker secures nothing. || Pledge = special kind of bailment
+The one who gives is the pawnor. The one who receives is the pawnee. || PAWNOR = borrower · PAWNEE = bank
+Two questions about the bangles. Who owns them? And who has them? || Pledged goods: owner? possession? || 6
+She owns them, and we have them. || OWNERSHIP: borrower · POSSESSION: bank
+But how do you put four hundred bags of cotton into a safe? You do not. There are three ways to take them without carrying one bag. || CONSTRUCTIVE DELIVERY (s. 149): 3 ways
+One. He gives us the keys of the godown, and we put our own lock on it. || 1. KEYS of the godown
+Two. The goods lie with a warehouse keeper, and he says to us in writing, from today I hold them for you. This is called attornment. || 2. ATTORNMENT: the warehouse keeper now holds for the bank
+Three. He gives us the paper that stands for the goods, like the warehouse receipt. || 3. DOCUMENT OF TITLE transferred
+A borrower hands over the key of his cotton store, and not one bag moves. Is that a valid pledge? || Only the godown key handed over → valid pledge? || 5
+Yes. || Yes: constructive delivery
+Now he does not pay. What may the bank do? It has two roads. It can go to court for the money, and keep the goods all the time. || Default, road 1: SUE for the debt, keep the goods
+Or it can sell the goods, without going to court. But one thing must come first. Do you remember it from the bangles? || Default, road 2: SELL the goods → what first? || 6
+A notice, and a reasonable time. You know it from the bangles. Section one hundred and seventy-six. || REASONABLE NOTICE of sale, s. 176
+There was a painter in Hampi who pledged three pictures with us. And he left an old carved cupboard here too, only to be kept safe. He did not pay. We sold the pictures after giving notice. Can we sell the cupboard too? || Pictures pledged · cupboard only for safe custody → may the bank sell the cupboard? || 8
+No. He gave it to us for another purpose. It never was security. || NO: goods left for a specific purpose, safe custody
+## Out of our hands for a day
+Sometimes the borrower needs the goods back for a short time. The cotton must be pressed, or a buyer wants to see it. If we hand it over, is our pledge gone? || Pledged goods needed for processing or sale
+Not if he signs a paper first. I have these goods only in trust for the bank, and what I get for them belongs to the bank. That is a trust receipt. || TRUST RECEIPT: goods or documents released, held IN TRUST for the bank, with the sale money
+So when do we use it? When pledged goods, or papers for goods, leave our hands before the loan is paid. || When: release before repayment
+## The hypothecation
+And now Somappa's bricks. He owns them. And he has them. We have only a paper. || HYPOTHECATION: OWNERSHIP and POSSESSION both with the borrower
+It is a charge on movable goods, both today's stock and tomorrow's. The bricks that he burns next month are in it too. || Charge on MOVABLE property, existing or FUTURE, without delivery of possession
+Where is it written? Most people say, in the Contract Act, because the pledge is there. No. It is in the SARFAESI Act of two thousand and two, Section two, sub-section one, clause n. || Defined in the SARFAESI ACT 2002, s. 2(1)(n) (exam: "section 2(n)")
+We meet this Act properly later. For now, remember it as the law that lets a bank take its security without going to court. || SARFAESI: enforcing security without a court
+Which goods is it for? For those that a man must use every day, or change every day. Stock, half-finished goods, machines, a car. || Fits: STOCK, WORK IN PROGRESS, MACHINERY, VEHICLES
+Take a rice mill. The paddy in its open yard goes in and out all day. In a second godown there are old bags, and the key is with the bank. Which charge is on which? || Paddy in daily use · bags behind the bank's lock → charge? || 8
+On the paddy, hypothecation. On the bags, a pledge. So for stock both are possible. Ask only, who has it? || With borrower: hypothecation · with bank: pledge
+What if he does not pay? Then we first take the goods into our own hands. And from that moment our hypothecation works like a pledge. || Default: bank TAKES POSSESSION first → then it works like a PLEDGE
+And the SARFAESI Act helps us with it. A common exam statement claims that SARFAESI cannot be used for hypothecated goods. That is false. || SARFAESI applies to hypothecated goods too
+Somappa's son Mailari asks, what if my father sells all the bricks tonight without telling anyone? Somappa looks at the sky. || Borrower secretly sells the hypothecated stock
+Then we can ask for the whole loan at once. We take what is left. And we can go to the police, because he has broken our trust. || RECALL the loan · seize the REST · SARFAESI · criminal complaint (breach of trust, cheating)
+## Jalgaon, Girna Commercial Bank
+Now some practice. Jalgaon has bananas, gold and a very old cotton market. Tabassum at Girna Commercial Bank has four files on her chair, because the desk is full. || Case: Girna Commercial Bank, Jalgaon · Tabassum
+Vasant makes pipes. Raw plastic, half-made pipes, finished pipes, all in his factory, and he works with them. Which charge does she take? || Q1. Raw material, work in progress, finished goods in the factory → charge? || 6
+Hypothecation. || Hypothecation
+Hemlata has pledged cardamom in a warehouse. She has not paid. The clerk has a buyer, and he wants to sell this evening. May he? || Q2. Pledged goods, default, sale tonight? || 6
+No. First the notice. || Reasonable notice, s. 176
+Yusuf wants the pledged cardamom papers back for three days, to clear the goods. What must he sign? || Q3. Documents released for clearance → sign what? || 6
+A trust receipt. || Trust receipt
+And a new officer writes in his notes: in a pledge, the owner is the bank. What do you tell him? || Q4. "In a pledge the bank is the owner"? || 6
+That the borrower stays the owner. The bank only has the goods. || Ownership with the pawnor
+## Five questions, the way they come in the paper
+Five from the paper. One. In which Act is hypothecation defined? A: the Contract Act. B: the SARFAESI Act. C: the Transfer of Property Act. || 1. Hypothecation defined in: A Contract Act · B SARFAESI Act · C Transfer of Property Act || 6
+B. || SARFAESI Act 2002
+Two. The bailment of goods as security for a debt. What is it called? || 2. Bailment of goods as security = ? || 4
+A pledge. || Pledge, s. 172
+Three. Gold loan, car loan, home loan. Which one is a pledge? || 3. Pledge: gold · car · home? || 4
+The gold loan. || Gold loan
+Four. In a hypothecation, who has the goods in his hands? || 4. Hypothecation: possession with? || 4
+The borrower. || Borrower
+Five. Name one way of delivery in which the goods do not move. || 5. One constructive delivery? || 6
+The key, the word of the warehouse keeper, or the paper for the goods. || Keys · attornment · document of title
+## From memory
+Shake the dust off, and answer without looking. One. Pledge: which Section, and what are the two people called? || Memory 1: section + parties? || 8
+One hundred and seventy-two, pawnor and pawnee. Second. What makes a hypothecation behave like a pledge? || s. 172 · Memory 2: hypothecation → pledge, when? || 6
+When the bank takes the goods into its hands. And the last. Which paper does the borrower sign, if he gets pledged goods back for some days? || Possession taken · Memory 3: which paper? || 5
+A trust receipt. || Trust receipt
+Mailari has understood it better than his father. Our bricks are here, and they are promised to the bank. The aunt's bangles are there, and they are promised too. If you have it, it is a pledge. If I have it, it is the long word. || M: centre "B09: pledge and hypothecation" · "Pledge s. 172: bailment as security · pawnor / pawnee · bank has it, borrower owns it" · "Delivery s. 149: actual or keys, attornment, document of title" · "Default: sue, or sell after notice s. 176" · "Trust receipt: goods released, held in trust" · "Hypothecation, SARFAESI s. 2(1)(n): borrower has and owns · stock, machines, vehicles, future goods · possession taken → like a pledge · secret sale: recall, seize, police"
+One thing is still open from last time. He owes us money, and we happen to have his cheque in our hands. May we keep it? Think about it on the way back. || Homework: his cheque is in our hands, and he owes us → may we keep it?
+Somappa gives each of you a brick to take home. It is hot, and it is hypothecated, so please bring it back. || Next: lien and set-off

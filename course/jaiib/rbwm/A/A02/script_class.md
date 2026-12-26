@@ -1,6 +1,6 @@
 # A02 · "The big sheet of paper" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Three ways to organise retail banking (SBU, departmental, integrated) and four ways to organise its data (horizontal to vertical); steps 1 and 2 of the plan of A02
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A2.1 (business models; business process models).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Patil (textile mill owner), Kavya (nurse). Case: Hemagiri Commercial Bank, Krishnarajpet: Sudheer, Mrs Alva.
@@ -280,7 +280,7 @@ N064 · And if most products share the data, about seventy per cent, and only a 
 
 > 1 C: "PREDOMINANTLY VERTICAL: about 70 % shared"
 
-N065 · So the staircase is nothing, thirty, seventy, hundred.
+N065 · So the four steps of the data-sharing staircase are zero, about thirty per cent, about seventy per cent, and one hundred per cent.
 
 > 1 C: "0 % → 30 % → 70 % → 100 %"
 

@@ -1,0 +1,88 @@
+# B06 · "A Key or a Paper?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B06 (security: kinds, good security, land, goods, vehicles, insurance)
+- Syllabus: B4.1–B4.5, B4.14 (security, land and buildings, goods, vehicles).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Mr and Mrs Hegde (first house), Rohini (furniture maker). Case: Bhogavati Commercial Bank, Radhanagari: Sampada, Ganpat, Noorjahan, Mr Shinde.
+- Greeting / goodbye: fresh for B06.
+===
+## Opening
+Mrs Hegde has brought us the key of her new house. She puts it on our manager Gowri's table in Kadamba Bank, Hosapete, very carefully, as if it could break. Have a look at it, it still has the shop's label. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+You will need this for the loan, she says. Gowri smiles and pushes the key back. We do not want to live there. Then what do we want? That was your question before this class. || Homework: the family lives in the house → what does the bank hold?
+We want a right. If you do not pay, we may sell the house and take our money from the price. For land and houses this right is called a mortgage. || LAND and BUILDINGS → MORTGAGE: a right in the property, not the key
+She takes the key back rather quickly. And you and I now look at all the things that a bank can hold. || Today: SECURITIES
+## Two pairs of words
+Banks group securities into two simple pairs. First pair: look at where the asset comes from, did our own loan pay for it? || Pair 1: where does it come from?
+The house that we financed is the primary security. So is the machine that we paid for, and the stock in the shop. || PRIMARY SECURITY: the asset created out of the bank's own loan
+If the borrower gives something more on top, his mother's land or a fixed deposit, that is collateral security. || COLLATERAL SECURITY: additional, over and above the primary one
+Suppose Rohini, who runs a wood workshop, buys a saw with our loan, and her brother puts down his fixed deposit as well. What is the saw, and what is the deposit? || Saw bought with the loan · brother's deposit → primary? collateral? || 7
+The saw is primary. The deposit is collateral. || Saw: primary · deposit: collateral
+The second pair. Is it something that you can touch, or only a promise? || Pair 2: thing or promise?
+Land, goods, a car: these are tangible security. The bank has a right in the thing itself. || TANGIBLE security: land, goods, vehicle, deposit → right in the THING
+If an uncle promises, I will pay when she cannot, that is personal security. We have a right against the uncle, and nothing in our hands. || PERSONAL security: guarantee, indemnity → right against the PERSON
+RBI is strict here. When it says security, it means only the things. The promise does not count, and it does not matter who made it, even a State government. || RBI: "security" = tangible only · guarantees, comfort letters and licences do NOT count
+So when do we call a loan unsecured? Not only when there is nothing at all. If the things are worth ten per cent of the loan or less, it is unsecured. || UNSECURED: tangible security worth NOT MORE THAN 10 % of the loan at the start
+A loan of fifty lakh. The machine behind it is worth four lakh, and a rich uncle has signed. Secured or unsecured? || Loan 50 lakh · machine 4 lakh · guarantee → secured? || 11
+Unsecured. Four lakh is eight per cent, and the uncle does not count. || 8 % → UNSECURED
+## What makes a good one?
+Not everything that is worth a lot makes good security for us. Gowri looks at four things. || GOOD SECURITY
+First, is it clearly his? We call that a clear title. Second, can we find out easily what it is worth? || 1. CLEAR TITLE · 2. EASY TO VALUE
+Third, does it keep its value? And fourth, can we sell it, if we must? || 3. STABLE value · 4. EASY TO SELL
+And one basic check on top of those four: nobody else should have an earlier claim on it before us. || Free from earlier charges (encumbrances)
+A gold coin, or a painting by an unknown cousin, each worth one lakh, they say. Which one do you take? || Gold coin or cousin's painting? || 5
+The coin. Anybody can tell you its price, and you can sell it in an hour. || Gold: easy to value and to sell
+## The house and the land
+Now back to the Hegdes. Why do banks love land so much? In most years it becomes worth more. And nobody can carry it away at night. || LAND and BUILDINGS: value usually RISES · cannot be removed
+But it has two weak sides. It is slow to sell. And the papers can hide a surprise. || Weak: SLOW to sell · title papers complicated
+Against surprises there is a certificate. We ask the office where land is registered, is there already an older loan on it? The answer is called the encumbrance certificate. || (NON-)ENCUMBRANCE CERTIFICATE from the SUB-REGISTRAR: no earlier mortgage or charge
+Usually it covers the last twelve or thirteen years, and for a full search up to thirty. We also check CERSAI, the central register of loan charges. || Period: usually 12–13 years, up to 30 · also check CERSAI
+Who tells us what the house is worth? Not Mr Hegde, and not our own clerk. An expert from outside, who gains nothing from it. || Valuation: qualified INDEPENDENT valuer
+For a really big property, fifty crore and more, one expert is not enough. There we want two. || Property Rs 50 CRORE or more: at least TWO valuation reports
+And if a large loan has gone bad, five crore or more, the land behind it is valued again every three years. || Bad loan of Rs 5 crore +: property revalued every 3 YEARS
+A hotel is worth sixty crore, a flat forty lakh. How many reports for each? || Hotel Rs 60 crore · flat Rs 40 lakh → valuation reports? || 7
+Two for the hotel, one for the flat. || 2 · 1
+## Things that move
+Rohini has tables and wood. That is not land, one can carry it away. So the only question is who has it in his hands. || MOVABLE goods: who has POSSESSION?
+If the goods are with us, under our lock, it is a pledge. That is how a pawnbroker works. || Goods with the BANK → PLEDGE
+If they stay with her, because she needs them to work, it is called hypothecation. A long word. It only means that she keeps it, and we have a right in it. || Goods stay with the BORROWER → HYPOTHECATION
+Her saw stays in her workshop. Which of the two is it? || Saw stays in her workshop → ? || 4
+Hypothecation. || Hypothecation
+And a car? The family drives it, so it is the same. But a car runs away faster than a saw. So our bank's name goes into the vehicle's Registration Certificate, the RC, at the RTO. || CAR LOAN: HYPOTHECATION · noted in the REGISTRATION CERTIFICATE (RTO)
+One reminder about the car loan. If its rate is floating, it follows the repo rate, and the buyer gets the key facts page with the full cost. || Car loan: external benchmark (repo) if floating · Key Facts Statement
+At Rohini's workshop we put up a small board with our name. We look at her stock list, and now and then we count. || Hypothecated stock: bank's NAME BOARD · stock statement (max 3 months old) · INSPECTION
+## If it burns
+Wood burns. If her workshop burns, our security is ash. || Fire destroys the security → ?
+So there must be an insurance policy. She pays for it, and it must cover the full value. || INSURANCE: paid by the borrower · FULL value
+And one sentence must be in it, the bank clause. It says that the money goes to the bank first. || BANK CLAUSE: claim money is paid to the BANK
+Her wood is worth ten lakh. She has insured only five, to save money. A fire burns half of it. Do you think she gets the full five? || Stock 10 lakh, insured 5, loss 5 → full 5 lakh paid? || 7
+No. Because she insured only half the value, the insurer usually pays only half of the loss, two and a half lakh, not five. || Under-insurance: only a proportional part (average clause)
+So the clerk checks three things: the insured amount, the bank clause, and the expiry date. || Check: sum insured · bank clause · renewal date
+## Radhanagari, Bhogavati Commercial Bank
+Now some practice. We go to the rain forest at Radhanagari. Sampada from Bhogavati Commercial Bank has an umbrella for each of us. || Case: Bhogavati Commercial Bank, Radhanagari · Sampada
+Ganpat offers a field. He says there is no other loan on it. How can Sampada be sure? || Q1. Older loan on the field? → which paper? || 7
+She asks for the encumbrance certificate. || Encumbrance certificate, Sub-Registrar
+Noorjahan has a loan of thirty lakh. The security is her brother's promise, and nothing else. Would RBI call this loan secured? || Q2. Only a guarantee → secured? || 6
+No. A promise is not a tangible security. || Unsecured
+Mr Shinde bought a tractor with a loan. Sampada wants to keep it in the bank's yard. Would that be hypothecation? || Q3. Tractor in the bank's yard → which charge? || 7
+No, a pledge. And he could not plough with it. || Pledge
+And his insurance pays to him, not to the bank. What did her clerk forget? || Q4. Insurance money goes to the borrower → what is missing? || 6
+The bank clause. || Bank clause
+## Five questions, the way they come in the paper
+Five from the paper. One. Which charge is there in a home loan? || 1. Home loan: charge? || 4
+A mortgage. || Mortgage
+Two. And in a car loan? || 2. Car loan: charge? || 4
+Hypothecation. || Hypothecation
+Three. What is the greatest advantage of land as security? A: it is easy to sell. B: its value usually rises. || 3. Land as security: A quick sale · B value usually rises || 5
+B. || Value rises
+Four. Up to what percentage of the loan can the security be worth and still count as unsecured? || 4. Unsecured: security up to? || 5
+Ten per cent. || 10 %
+Five. An asset which was bought with the loan itself. What kind of security is that? || 5. Asset created from the loan? || 5
+Primary. || Primary security
+## From memory
+Mrs Hegde has gone home to unlock her door, so let us test three things from memory, without notes. One. Which four things make a security good? || Memory 1: good security, four points? || 12
+A clear title, a value that is easy to find, a value that stays, and it is easy to sell. Second. Starting from what property value do we need two valuation reports? || Title · valuation · stability · saleability · Memory 2: two reports from? || 5
+Fifty crore. And the last. What is the difference between pledge and hypothecation? || Rs 50 crore · Memory 3: pledge or hypothecation? || 8
+In a pledge the bank has the goods. In hypothecation the borrower keeps them. || Possession: bank · borrower
+In the evening she tells it to her neighbour over the wall. They did not want my key. They have a right in my house, that is a mortgage. In Rohini's saw they have a right too, but she keeps it. If they had taken the saw with them, it would be a pledge. And my uncle's promise is kind, but for them it is no security. || M: centre "B06: what does the bank hold?" · "Primary = bought with the loan · collateral = extra" · "Tangible = thing · personal = promise (does not count for RBI)" · "Unsecured: security up to 10 %" · "Good: clear title, easy value, stable, saleable" · "Land: mortgage · value rises, slow to sell · encumbrance certificate, independent valuer, 2 reports from Rs 50 crore" · "Goods: with bank = pledge · with borrower = hypothecation (car too)" · "Insurance: full value + bank clause"
+A farmer comes with a single sheet of paper. My maize is in a store in Gadag, he says, two hundred bags. Here is the receipt. Can the bank lend on a sheet of paper? || Homework: 200 bags of maize in a warehouse, only a receipt in his hand → can the bank lend on the paper?
+At eight o'clock Mrs Hegde rings Gowri once more. The key fits, she says. || Next: a paper that is worth two hundred bags

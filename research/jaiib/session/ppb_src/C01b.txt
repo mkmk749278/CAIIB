@@ -1,0 +1,99 @@
+# C01b · "One Zero Too Many" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C01 (a transaction in CBS, end of day, files, access controls)
+- Syllabus: C2.2 to C2.10 (transactions, EOD / BOD, passwords, files, logical access, security, roles).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Somashekhar (tyre shop), Pampapati (retired clerk). Case: Bakhla Commercial Bank, Kuhi: Yogita, Raghunath, Ashfaq.
+- Greeting / goodbye: fresh for C01b.
+===
+## Opening
+Ten to five. Keerthana's finger is over the last key, and you, who sit beside her, see it at once. She wanted to type fifty thousand. It says five lakh. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+The money is from Somashekhar, who sells tyres. And on the bench sits old Pampapati and smiles. I told you, he says. One zero too many. Who stops it now? || Homework: a wrong zero in the computer → who stops it?
+Three things can stop it. A second person, the evening, and the machine itself. We go through them in this order. || 1. a SECOND PERSON · 2. END OF DAY · 3. the SYSTEM's own controls
+## Four eyes
+She presses the key. Is the money in the account now? No. It has only been entered. The system gives it a number, and it waits. || Stage 1: ENTERED (pending), Transaction ID
+Keerthana is the maker. She makes the entry. But above a certain sum she may not finish it alone. || MAKER: enters · own limit for small sums
+Gowri must look at it, and she is the checker. She holds the slip next to the screen. Fifty thousand here, five lakh there. She sends it back. || CHECKER: compares with the voucher, then AUTHORISES · Stage 2: VERIFIED
+So the zero has been caught, in four seconds. The rule behind it has only one condition. Maker and checker must never be the same person. || MAKER-CHECKER: never the same user ID
+Now it is right, and Gowri agrees. In the same moment it stands in Somashekhar's account and in the books of the bank. It is posted. || Stage 3: POSTED to the account and the GENERAL LEDGER (GL)
+Always on two sides. What comes in here must go out there. The system does not accept a one-sided entry. || DOUBLE ENTRY: debits = credits, or no posting
+And in the evening it is compared once more with the cash. Then it is reconciled. || Stage 4: RECONCILED at the end of the day
+If Somashekhar draws money at a machine at night, is there a Gowri too? No. The system checks the balance and posts it by itself, straight through. || ATM, UPI, net banking: STRAIGHT-THROUGH PROCESSING (STP), no maker-checker
+Thimmaiah is alone at the counter in his lunch hour. He enters a big payment, and wants to authorise it himself, with his own number. What will the system do? || Same person enters and authorises → ? || 6
+It refuses. It needs a second person. || Self-authorisation blocked
+## Which day counts?
+Somashekhar has a second paper. His cheque was cleared yesterday, but we enter it today. From which day does he get interest? || Entered today, money came yesterday
+From yesterday. The day on which we type is the transaction date. The day from which interest counts is the value date. || TRANSACTION DATE = day of entry · VALUE DATE = interest counts from here
+An entry is made on the tenth of June, with value of the seventh. From which day does the interest run? || Entered 10 June, value 7 June → interest from? || 5
+From the seventh. || Value date
+## Closing the day
+The shutter is half down. Now comes the evening, and with it the second guard. It is called End of Day, E-O-D. || END OF DAY (EOD)
+First the branch cleans its own house. Is something still waiting that nobody has authorised? It must be finished or cancelled. || Branch check 1: no pending transactions
+Is the cash in the drawer as much as the screen says? Are the suspense accounts empty, where money only waits for its right place? || Branch check 2: physical cash = system cash · 3: suspense and office accounts reconciled
+Only when all branches are clean, does the data centre begin its night work. One lazy branch can hold up the whole bank. || One pending entry can delay the bank-wide EOD
+At night it calculates the interest of each account. It looks who has become overdue. It takes the charges, and it makes a copy of everything. || Data centre at night: INTEREST · overdue days / NPA · CHARGES · trial balance · BACKUP
+In the morning the bank gets a new date. That is Begin of Day, B-O-D. The standing instructions run, and the counters open. || BEGIN OF DAY (BOD): new date · standing instructions · logins open
+And on Gowri's table lies a list of everything that was unusual yesterday. Very large payments, cancelled entries, late entries. She must look through it each day. || EXCEPTIONAL TRANSACTIONS REPORT (ETR): checked daily
+Now the paper likes this case. The power goes out in the middle of the End of Day. Charges are not taken, reports are missing. What should the manager do the next morning? || Power cut during EOD, jobs incomplete → next morning?
+Open the counters and hope for the best? No. She calls the core banking central helpdesk at once. With them she finds out what is missing, and it is completed before the work begins. || Contact the CBS HELPDESK / Regional Office AT ONCE · complete the checks first
+Keerthana forgot one entry of the morning. It was entered, and never authorised. Can the branch close its day? || Entry pending → EOD possible? || 5
+No. First it must be authorised or cancelled. || Clear all pending entries
+## Three drawers
+Pampapati shakes his head. But how does the machine know that a senior citizen gets half a per cent more? Good question. Think of three drawers. || Where do the rules come from?
+In the first there are things that stay. The customer's name, his address, his accounts. That is the master file. || MASTER FILE: customer data, account master, chart of accounts
+In the second there are the rules. Interest rates, charges, holidays. And also who may do what. That is the parameter file. || PARAMETER FILE: interest rates (deposits, advances) · charges · user types / work classes · who may authorise exceptions
+And in the third there is what happens every day. Fifty thousand came in, two thousand went out. The transaction file. || TRANSACTION FILE: daily debits and credits
+The second drawer is the most dangerous. If somebody types seventy instead of seven there, a million people get seventy per cent. || One wrong rate → wrong in the whole bank
+So nobody in a branch can open it. A rate may only be changed in the central office, by two persons, and after a test. || Rates: PARAMETER ACCESS CONTROL · central office · maker-checker · tested before use
+Somashekhar has a new address. The bank has a new rate for loans. Into which two drawers do they go? || New address · new loan rate → files? || 8
+The address into the master file, the rate into the parameter file. || Master · parameter
+## Who may come in
+Now the third guard, the door itself. In the morning Keerthana tells the system her user number. That is only a claim. Anybody could say it. || IDENTIFICATION: user ID (who I say I am)
+So the system says, prove it. She types her password, or puts her finger on the glass. That is authentication. || AUTHENTICATION: proves WHO you are (password, OTP, fingerprint, card)
+And then it decides what she may do. She may take in cash. She may not change a rate. That is authorisation. || AUTHORISATION: WHAT you may do (by your role)
+The two words sound like twins. Authentication opens the front door. Authorisation says into which rooms you may go. || Authentication = identity · authorisation = rights
+Nobody gets more rooms than he needs for his work. And if he moves to another branch, his keys end on the same day. || LEAST PRIVILEGE · rights end on transfer or exit
+All this is called logical access control. It is a lock made of rules, not of iron. || LOGICAL ACCESS CONTROL
+About the password Pampapati has heard something. My grandson writes his under the keyboard. Then the best lock is useless. || Never write it down, never share
+The first password comes from the bank, and you must change it on the first day. It must be long and mixed, and after some wrong tries the door locks. || PASSWORD: change at FIRST LOGIN · long, mixed · expires · LOCK after repeated wrong tries
+And the system does not keep it in plain letters. It is stored in a secret form, so that even the computer people cannot read it. || Password file ENCRYPTED / hashed
+Does a normal user look after that file? Never. An auditor looks at the rights and the lists from time to time. And one senior officer, the Chief Information Security Officer or C-I-S-O, is responsible for the safety of all information. || User-maintained password file ✗ · periodic review by AUDITOR ✓ · CISO (Chief Information Security Officer) responsible ✓
+Yogesh has logged in with his finger. Now he wants to open the file with the rates, and the system says no. Did the authentication fail, or the authorisation? || Logged in, but may not open → which one said no? || 7
+The authorisation. It knows who he is, but he has no right to that room. || Authorisation
+## The last digit
+Pampapati is not finished. And if she swaps two digits of an account number? Then the machine itself sees it. || Two digits swapped
+The last digit of an account number is a special one. It is calculated from all the others. If one of them is typed wrong, the last one does not match any more. || CHECK DIGIT / CHECKSUM: calculated from the other digits, finds typing and transmission errors
+This is called a check digit, or a checksum. || CHECKSUM
+Old Pampapati had every sum looked at by a head clerk. When the computers came, the banks did not only buy machines. They planned the whole work again from the beginning. Which step do we still need, and which one can go? || Work itself is planned anew
+That is business process re-engineering. New ways of work that fit the new machines, for the good of the customer. It does not mean doing the same old manual work on a computer. || BUSINESS PROCESS RE-ENGINEERING (BPR): processes fitted to new technology, more value for the customer · NOT traditional manual work
+A bank opens accounts by video now, in ten minutes, and has thrown away four old forms. Another one types the old forms into a computer, all of them. Which one has done re-engineering? || Video account, 4 forms gone · old forms typed in → BPR? || 6
+The first. The other one only has a faster typewriter. || New process, not old one on a screen
+## Kuhi, Bakhla Commercial Bank
+Now you are the guard, in another town. In Kuhi, Yogita has been with Bakhla Commercial Bank for eleven days, and it is nearly evening. || Case: Bakhla Commercial Bank, Kuhi · Yogita
+Her colleague Raghunath is on leave from tomorrow. He whispers, take my password, then you can authorise your own entries. What is wrong with it? || Q1. Shared password → which rule is broken? || 7
+Maker and checker would be the same person. And a password is never shared. || Maker = checker ✗ · password sharing ✗
+Ashfaq asks why his deposit of Friday earns interest only from Monday. Which date must she look at? || Q2. Interest starts → which date? || 5
+The value date. || Value date
+The cash in the drawer is two hundred rupees less than on the screen. May she start the End of Day? || Q3. Cash short by Rs 200 → EOD? || 5
+No. The cash must agree first. || Cash must tally
+A mobile number is to be changed. In which file is it? || Q4. Mobile number → which file? || 5
+In the master file. || Master file
+## Five questions, the way they come in the paper
+Five from the paper. One. A row of digits and letters that finds errors in data. What is it called? || 1. Finds data errors? || 5
+A checksum. || Checksum / check digit
+Two. In which file are the interest rates? || 2. Interest rates: which file? || 5
+In the parameter file. || Parameter file
+Three. Password, fingerprint, one-time password. Do they serve authentication, or authorisation? || 3. Password, OTP, fingerprint → ? || 5
+Authentication. || Authentication
+Four. Should each user look after the password file himself? || 4. Password file kept by the user → right? || 4
+No, never. || Wrong statement
+Five. The system stopped in the middle of the End of Day. Whom does the manager call first? || 5. EOD incomplete → first step? || 5
+The central helpdesk. || CBS helpdesk / Regional Office
+## From memory
+The shutter is down, and three things. One. The four stages of an entry? || Memory 1: four stages? || 10
+Entered, authorised, posted, reconciled. Second. The three files? || Memory 2: three files? || 7
+Master, parameter, transaction. And the last. Which of the twins says what you may do? || Memory 3: what you may do? || 5
+Authorisation. || Authorisation
+Pampapati counts on his stick. So the girl types, and the other one looks. In the evening nothing may be left over. The rules lie in a drawer that no branch can open. And at the door you say who you are, prove it, and get only your own rooms. We had all that too. It was called the head clerk. || M: centre "C01b: how one entry travels" · "Maker enters, checker authorises, posted on two sides, reconciled" · "Value date → interest" · "EOD: nothing pending, cash tallies, then interest, NPA, charges, backup · BOD: new date" · "Files: master (who) · parameter (rules) · transaction (daily)" · "Identification, authentication (who), authorisation (what)" · "Checksum · BPR: new process, not old handwork"
+And one thing more, he says. The centre is five hundred kilometres away. How does her zero get there? Is there a cable? || Homework: from the branch to the data centre → by which way?
+Somashekhar leaves with his receipt, fifty thousand. Five lakh would have been fine too, he says. || Next: networks

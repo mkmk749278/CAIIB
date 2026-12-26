@@ -1,0 +1,98 @@
+# C07b · "The Square on the Tea Boiler" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C07 (UPI, UPI 2.0, UPI LITE, BHIM, Bharat QR, feature phones)
+- Syllabus: C5.2 (UPI and related products).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Bheemappa (tea stall) and Rasool (auto driver). Case: Sutlej Commercial Bank, Phillaur: Simran, Harjit, Manpreet.
+- Greeting / goodbye: fresh for C07b.
+===
+## Opening
+Seven rupees. You have just paid seven rupees for a glass of tea, without a coin, without a word, and Bheemappa has not even looked up. A black and white square hangs on his boiler. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+Your bank is not his bank. And still a voice from a small box says, seven rupees received. You were asked how that works. || Homework: one QR code, all banks → how does UPI work?
+Let us stay for a second glass. In past exams this has come more than seventy times. || UPI: asked over 70 times
+## One name for the money
+It is the Unified Payments Interface, U-P-I. The N-P-C-I has made it. || UPI = UNIFIED PAYMENTS INTERFACE, by NPCI
+Unified means, one app for the accounts of all your banks. And from it to every other bank. || One app · many accounts · ALL banks
+Rasool, who drives an auto, says, but nobody has my account number. That is the beauty of it. || No account number shown
+You have a name instead. Rasool at some bank. It is the Virtual Payment Address, the V-P-A. || VPA = VIRTUAL PAYMENT ADDRESS, e.g. name@bank
+Behind the name there is the account, but nobody sees it. || Account number and IFSC stay hidden · no beneficiary registration needed
+And it goes in two directions. You send money. That is push. || PUSH: I send
+Or somebody asks you for it, and you say yes. That is pull. || PULL: I am asked, and I approve
+Only one thing must be clear, and it saves people their savings. To get money, one never types a PIN. || UPI PIN: only for PAYING, never for receiving
+Rasool sells his old phone. The buyer writes, type your PIN, then you get the money. What should Rasool do? || "Enter your PIN to receive" → ? || 5
+Nothing. It is a fraud. || Never a PIN to receive
+Is U-P-I only between two accounts of the same bank? || UPI only inside one bank? || 4
+No. Between all banks that take part. || Interoperable
+## How much?
+How much can you send? On one day, usually up to one lakh rupees. || Normal limit: Rs 1 LAKH a day
+For a few important things more is allowed. Tax. School fees. The hospital. Shares in a new issue, an I-P-O, and government bonds bought directly from RBI. There it is five lakh at one time. || Rs 5 LAKH: tax · education · hospital · IPO · RBI Retail Direct
+And how often? To other people, up to twenty times a day, but many banks stop at ten. In old question papers the answer is ten. || Person to person: up to 20 a day · many banks 10 (recalled answer: 10)
+Rasool must pay a hospital bill of three lakh fifty thousand. And his neighbour wants to lend three lakh fifty thousand to a friend. For whom does U-P-I work in one go? || Hospital Rs 3.5 lakh · friend Rs 3.5 lakh → UPI? || 7
+Only for the hospital. || Hospital up to 5 lakh · friend 1 lakh
+## What happens at night
+The seven rupees were with Bheemappa at once. But the two banks did not pay each other seven rupees at once. That would be crazy. || Customer: at once · banks: later, in rounds
+They count, and settle among themselves in rounds, twelve times a day. Ten rounds for the payments, two for the disputes. || SETTLEMENT between banks: 12 CYCLES a day = 10 payments + 2 disputes
+In older books you see eight, or four. || Old: 8, 4
+An old paper also asks how long the app waits for an answer. There it was one hundred and eighty seconds. || Old paper: time-out 180 seconds
+All on the same day. So the paper calls it T plus zero. || SETTLEMENT CYCLE: T + 0
+And if a U-P-I payment fails after the debit? It must come back by itself. To a friend by T plus one day, to a shop by T plus five. || Failed: person T + 1 · merchant T + 5 · Rs 100 a day
+And the other way round? The app says paid, but in the evening the debit is not yet in his statement. Usually that is only a delay between the computers. || Paid and confirmed, debit not yet in the statement → technical delay
+A question offers T plus zero, T plus one, and T plus two for the settlement of U-P-I. Which one do you take? || UPI settlement: T+0 · T+1 · T+2? || 5
+T plus zero. || T + 0
+## Four new things
+Later the N-P-C-I improved it, and called it U-P-I two point zero. Four things came with it. || UPI 2.0: FOUR features
+The first. Bheemappa may now also pay from his overdraft, not only from what he has. || 1. OVERDRAFT account can be linked
+The second. He books a hall today, and the money is only taken on the day of the feast. Until then it is blocked. That is a one-time mandate. || 2. ONE-TIME MANDATE: approved now, debited later
+The third. Before he pays the milk, he sees the bill in the app. Invoice in the inbox. || 3. INVOICE IN THE INBOX
+And the fourth. For that, he points to his old Q-R code stand. In March someone pasted a fake Q-R code over it at night. For two days all his tea money went to a stranger. || 4. The false sticker
+That is why there is the signed intent and Q-R. The app checks first if the square is genuine, and whose it is. || SIGNED INTENT AND QR: checks that the merchant is GENUINE, protects against tampered codes
+Which of the four helps against a false sticker? || Tampered QR → which feature? || 5
+The signed intent and Q-R. || Signed intent and QR
+A man rents a car for next week. The money should be blocked now, and taken later. Which one is that? || Block now, pay later → ? || 5
+The one-time mandate. || One-time mandate
+## Small money, no PIN
+At six in the evening forty people stand here. If each of them typed a PIN, the tea would get cold. || Many tiny payments
+So there is U-P-I LITE. You put a little money into it, and pay without a PIN. || UPI LITE: small wallet in the app, NO PIN
+Each payment must be below one thousand rupees. And not more than five thousand may be in it. || Each payment below Rs 1,000 · balance up to Rs 5,000
+In old books it is five hundred, and two thousand. || Old: Rs 500 · Rs 2,000
+And the app of the N-P-C-I itself is called BHIM, Bharat Interface for Money. || BHIM = BHARAT INTERFACE FOR MONEY: UPI app by NPCI
+BHIM uses three-factor authentication: your registered phone, your app passcode, and your U-P-I PIN. || BHIM: 3 factors = device + app passcode + UPI PIN
+Back to U-P-I LITE. You want to pay eight hundred and forty rupees from it. Do you need a PIN? || UPI LITE, Rs 840 → PIN? || 5
+No. || Below Rs 1,000
+## One square for all
+Bheemappa's old boiler had four squares, one for each company. Today one is enough. || Many codes → one
+Bharat Q-R is the square that all cards and U-P-I understand. RuPay, Visa, Mastercard and American Express made it together. || BHARAT QR: one common QR · by NPCI with Visa, Mastercard, American Express
+It is made for people who pay shops. Person to merchant. || PERSON TO MERCHANT (P2M)
+And Bheemappa's mother, with her old phone? She can use USSD by dialling star nine nine hash, and remember, RBI regulates it, not TRAI, the telecom regulator. || *99#: run by NPCI, REGULATED BY RBI (not TRAI)
+And since March twenty twenty-two there is something better for her, U-P-I one two three Pay. She calls, or gives a missed call, and pays. Up to ten thousand rupees. || UPI 123PAY: feature phones, no internet · IVR, missed call, app, sound · up to Rs 10,000 · 8 March 2022
+A shop has one Q-R code. Rasool pays on it with a Visa card, and his wife with U-P-I. Which Q-R code is that? || One code for cards and UPI → ? || 4
+Bharat Q-R. || Bharat QR
+## Phillaur, Sutlej Commercial Bank
+Finish your glass. In Phillaur, on the Grand Trunk Road, Simran of Sutlej Commercial Bank teaches a room full of truck drivers. || Case: Sutlej Commercial Bank, Phillaur · Simran
+Harjit wants to send ninety thousand to his brother by U-P-I, and after that thirty thousand more, on the same day. What happens? || Q1. 90,000 + 30,000 on one day → ? || 7
+The second one is refused. One lakh is the limit for the day. || Rs 1 lakh a day
+Manpreet has lost fifty rupees at a tea stall. It failed, but it was debited. How long may the bank take? || Q2. Failed payment to a shop → ? || 5
+Five days. || T + 5
+An old driver has a phone with buttons, and no internet. What does Simran show him? || Q3. Feature phone → ? || 5
+U-P-I one two three Pay, or star nine nine hash. || 123Pay · *99#
+Somebody asks, must I first register the receiver, with his account number? What does she say? || Q4. Register the receiver first? || 5
+No. The name, the number of his phone, or the square is enough. || VPA, mobile number or QR
+## Five questions, the way they come in the paper
+Five from the paper. One. What does V-P-A stand for? || 1. VPA = ? || 5
+Virtual Payment Address. || Virtual Payment Address
+Two. How many settlement rounds has U-P-I on one day? || 2. UPI: settlement cycles a day? || 5
+Twelve. || 12 (10 + 2)
+Three. What is the limit of U-P-I for a new share issue? || 3. UPI for an IPO? || 5
+Five lakh rupees. || Rs 5 lakh
+Four. Which app is from the N-P-C-I itself? || 4. NPCI's own UPI app? || 4
+BHIM. || BHIM
+Five. For which kind of payment was Bharat Q-R made? || 5. Bharat QR: made for? || 5
+From a person to a merchant. || P2M
+## From memory
+The boiler is off, and three things. One. The four new things of two point zero? || Memory 1: UPI 2.0, four? || 11
+Overdraft, one-time mandate, invoice in the inbox, signed Q-R. Second. When do you need no PIN? || Memory 2: no PIN when? || 6
+In U-P-I LITE below one thousand rupees, and never for receiving. And the last. What stays hidden behind your name? || Memory 3: hidden behind the VPA? || 5
+The account number. || Account number
+Rasool repeats it at the traffic light, to a passenger who did not ask. One name, all banks. One lakh a day, but for a hospital five. In the evening the banks count it among themselves. And if somebody wants your PIN so that you get money, drive on. || M: centre "C07b: UPI" · "VPA hides the account · push and pull · PIN only to pay" · "Rs 1 lakh a day · Rs 5 lakh: tax, education, hospital, IPO, Retail Direct" · "Settlement T + 0, 12 cycles · failed T + 1 / T + 5" · "UPI 2.0: overdraft, one-time mandate, invoice in inbox, signed QR" · "LITE: below 1,000, wallet 5,000, no PIN · BHIM 3 factors" · "Bharat QR: P2M · 123Pay and *99# for simple phones"
+And yet all that is only a message about money in a bank. Bheemappa asks, could the money itself live in my phone, like a note in my pocket, without any bank in between? || Homework: a note that lives in the phone → is there such a thing?
+You leave ten rupees for the seven. Keep the change, you say. There is no change, says Bheemappa. || Next: the digital rupee

@@ -1,0 +1,101 @@
+# D04b · "The Manager's Brother" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of D04 (conflict of interest, related parties, fairness at work, harassment, HR ethics)
+- Syllabus: D3.5 to D3.11 (discrimination, harassment, conflict of interest, related party, HR ethics, representation, leaders).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Gowri's brother. Case: Manimuthar Commercial Bank, Ambasamudram: Thilakam, Ganga, Vetri.
+- Greeting / goodbye: fresh for D04b.
+===
+## Opening
+Our manager Gowri has not signed anything for an hour. On the desk lies an application, one crore twenty lakh for a rice mill, and all the papers are in order. You read the name, and you understand. || JAIIB Principles & Practices of Banking · Module D · May / June 2027
+It is her brother. At the end of our last class you were asked what to do if your own family wants a loan. || Homework: my own relative applies for a loan → what do I do?
+Say yes? Then people will talk. Say no? Then she is unjust to him. Both are wrong. || Neither yes nor no
+## Two chairs at once
+Gowri is sitting on two chairs today. On one, she is his sister. On the other, she is the manager. And the two chairs want different things. || Sister ↔ manager
+That is a conflict of interest. What is good for me or my family stands against what is good for the bank or the customer. || CONFLICT OF INTEREST: PERSONAL interest ↔ DUTY to bank or customer
+Is it already something bad? No. It is not her fault that he is her brother. Only hiding it is wrong. || Not wrong in itself · must be DISCLOSED
+The paper has a sentence about it, a conflict of interest always ends badly for the bank. That is wrong. If you disclose it, no harm is done. || "Always harms the bank" ✗
+So what does she do? Two things. She writes to the head office, this is my brother. Disclosure. || 1. DISCLOSE the relationship
+And then she stands up, and does not touch the file any more. Somebody else decides. That is recusal. || 2. RECUSE: take no part in the decision
+A manager says openly, that is my nephew, and then he signs the loan. Is that enough? || Discloses, but signs himself → enough? || 5
+No. He must also stay out of the decision. || Disclose AND recuse
+Between whom can it happen? Between the bank and a customer. Between two customers, if we advise both. Between two employees. And between an employee and a customer. || Bank ↔ client · client ↔ client · employee ↔ employee · employee ↔ client
+And a bank can do much to prevent it. It writes a list of such interests, and it does not give one person two jobs that watch each other. || Bank's tools: identify, register, disclose, SEPARATE duties
+The one who watches over the risks may not also be the head of sales. That would be two hats. || Chief Risk Officer: no second post (no DUAL HATTING)
+## The nephew with the computers
+A loan is not the only place where this happens. The next case from the paper is about a purchase. A director wants the bank to buy computers from a certain firm. There are better ones, and cheaper ones. || Director pushes one supplier
+Then it turns out, the firm belongs to his nephew. What is right? || Right way?
+The bank compares all offers in the same way, by price, quality and service. || Choose by MERIT: cost, quality, clear criteria
+And the director declares that the firm belongs to his nephew, and leaves the room when they decide. || Director DISCLOSES and leaves the decision
+The nephew has the best offer, really. May the bank buy from him? || Nephew's offer is truly the best → may the bank buy? || 6
+Yes. If it was compared fairly, and the uncle did not vote. || Allowed, with disclosure and recusal
+## Family of a company
+A manager has a brother, a director has a nephew. And a company? It too has relatives, so to speak, and for them there is a law. || RELATED PARTIES
+The parent company, its subsidiaries, and the sister companies. The directors, the top managers, and their families. All of them are related parties. || Holding, subsidiary, associate, joint venture · directors, KEY MANAGERIAL PERSONNEL, their relatives
+If a company sells something to one of them, its Board must agree to it. || Companies Act 2013, s. 188: BOARD approval
+There is one exception. The Board need not vote if the deal is in the ordinary course of business, and at the same price as for a stranger. Both must be true. || Exception: ORDINARY business AND ARM'S LENGTH price
+That second condition is called arm's length. You keep the other one as far away as a stranger. || ARM'S LENGTH = as with a stranger
+And everybody must be able to read about such deals in the accounts. The accounting standard for that is Accounting Standard eighteen, or A-S eighteen. || AS 18 = RELATED PARTY DISCLOSURES
+Large companies follow the newer Indian Accounting Standards, called Ind A-S. For them it is Ind A-S twenty-four. || Ind AS 24
+A company sells flour to its director's wife, on a normal day, at the normal price. Must the Board vote on it? || Normal business, normal price, director's wife → Board vote? || 6
+No. || Ordinary course + arm's length
+In the older series, the A-S, which number is about related parties? || Related party disclosures → AS? || 4
+Number eighteen. || AS 18
+## Fair among ourselves
+So far we were fair to customers and to outsiders. A bank must be fair to its own people too. After lunch there is a quarrel in the staff room. Two new guards do the same work. The man gets eighteen thousand, the woman sixteen. || Same work, different pay
+Why, asks Keerthana? Because it was always like that. || "It was always like that"
+Unequal pay for the same work, only because she is a woman, is forbidden. It is in the Code on Wages of twenty nineteen. || CODE ON WAGES, 2019: same work → same pay, no difference by GENDER
+And the same holds when people are chosen for a job. || Also in RECRUITMENT
+That is open, or direct, discrimination. There is a quieter one, called indirect discrimination, a rule that sounds the same for all, but hits only some. || DIRECT (open) · INDIRECT (a neutral rule that shuts some out)
+All meetings are at eight in the evening. Nobody says a word about mothers. But mothers are the ones who can never come. || Meetings at 8 PM → who is shut out?
+A notice says, only unmarried women need apply. Direct, or indirect? || "Only unmarried women" → direct or indirect? || 5
+Direct. || Open bias
+## When somebody goes too far
+And now the most serious kind of unfairness at work, sexual harassment. A senior man makes remarks about the clothes of a trainee, again and again. || Unwelcome remarks
+He says, but I did not touch her. That does not matter. Words are enough, if they are not welcome. || SEXUAL HARASSMENT: also remarks, pictures, requests · POSH Act, 2013
+Each office with ten people or more must have an Internal Committee. A senior woman leads it, and at least half of its members are women. || INTERNAL COMMITTEE: from 10 employees · chaired by a senior WOMAN · at least HALF women
+She can complain there within three months. || Complaint within 3 MONTHS
+And the committee must finish its inquiry within ninety days. || Inquiry finished within 90 DAYS
+Within ten days after finishing the inquiry, its report must be on the employer's desk. || Report within 10 days after that
+It happened on the second of May. Until when can she complain? || Incident 2 May → complaint until? || 7
+Until the second of August. || 3 months
+A bank wants to make its oldest director, a man, the head of that committee. Can he head it? || Chairman of the committee: a man? || 4
+No. It must be a woman. || Woman Presiding Officer
+## A face for the bank
+Whether a bank is fair inside, the customer soon feels it at the counter. Look at Halamma. She cleans our branch, and she is mopping at the door. An old man asks her the way to the pension desk. She puts down her bucket, and she goes with him. || Halamma helps an old man
+At this moment she is the bank. Everybody who wears our bank's logo is our ambassador. || Every employee = AMBASSADOR of the bank's ethics
+So you do not make promises that you cannot keep, like a clerk saying a loan will surely be approved when he has no idea. || No promises without authority
+For the seniors it counts twice. The staff copy what their seniors do, not what they say. || Leaders: TONE AT THE TOP, and in the middle
+And a fair bank looks after its people, from the first day to the last one. How they are chosen, how they are judged, how they leave. || HR ETHICS: fair recruitment, appraisal, pay, safety, privacy, hearing
+And one word about the bonus of the seniors. If the top people get all of it at once, they may take risks for a quick profit. So in private banks a large part of their bonus is paid later, over at least three years. || Top pay in private banks: at least 60 % of variable pay DEFERRED for 3 years or more · cap 300 % of fixed pay
+A salesman brings the most new accounts, and he lies while doing it. The manager gives him the first prize. What do the others learn? || Prize for a liar → others learn? || 5
+That lying pays. || Wrong tone at the top
+## Ambasamudram, Manimuthar Commercial Bank
+Leave the application on the desk, others will decide on it. Now some practice. In Ambasamudram, below the waterfalls, Thilakam of Manimuthar Commercial Bank has a hard day before her. || Case: Manimuthar Commercial Bank, Ambasamudram · Thilakam
+Her husband has a printing shop, and he wants to print the calendars of the bank. What does she do first? || Q1. Husband offers to print the calendars → first? || 5
+She tells the bank who he is. || Disclose
+Ganga has heard remarks from her manager for weeks. Her office has fourteen people. Where can she go? || Q2. Remarks for weeks, 14 employees → go to? || 6
+To the Internal Committee. || Internal Committee
+Vetri says, we have no women in the cash department, because the bags are heavy. Nobody has ever asked a woman. What is that? || Q3. No women in cash, nobody asked them → ? || 5
+Discrimination. || Discrimination in recruitment
+And the bank has rented a hall from the firm of its own director, at a price far above all others, and nobody asked the Board. Which two rules were broken? || Q4. Hall from the director's firm, too dear → missing? || 8
+The price must be at arm's length, like for a stranger, and the Board must agree. || Arm's length · Board approval
+## Five questions, the way they come in the paper
+Five from the paper. One. What do you do first in a conflict of interest? || 1. Conflict of interest: first step? || 4
+You disclose it. || Disclosure
+Two. Does it always harm the bank? || 2. Always harms the bank? || 4
+No. || Not if managed
+Three. What is accounting standard eighteen about? || 3. AS 18? || 5
+About related party disclosures. || Related Party Disclosures
+Four. Can a conflict of interest also arise between two employees? || 4. Only bank ↔ customer, or also employees? || 5
+Yes. || All of these
+Five. What is the minimum number of employees for an office to need an Internal Committee? || 5. Internal Committee from? || 5
+Ten. || 10 employees
+## From memory
+The desk is empty now, so let us close with three quick questions. One. The two words for the manager and the brother? || Memory 1: two steps? || 7
+Disclosure and recusal. She says it, and she stays out. Second. When does the Board not have to vote on a deal with a related party? || Memory 2: no Board vote when? || 8
+If it is ordinary business, and the price is as for a stranger. And the last. Who leads the Internal Committee? || Memory 3: Internal Committee led by? || 4
+A senior woman. || Woman Presiding Officer
+In the evening her brother calls. They have refused it, he says, those people in Ballari. The mill had too little of its own money. Are you angry? No, he says. If you had done it, everybody in town would have known why. || M: centre "D04b: two interests, one person" · "Conflict of interest: not wrong, but disclose + recuse · bank, clients, employees" · "Vendor: merit, disclosure" · "Related parties: s. 188 Board, except ordinary + arm's length · AS 18" · "Code on Wages 2019: equal pay · direct, indirect" · "POSH 2013: Internal Committee from 10, woman chair, half women, 3 months, 90 days" · "Every employee an ambassador · tone at the top"
+On Friday the trainee is late for the fourth time. He sells mobile covers from his bag, during office hours. He is friendly, and he reaches all his targets. || Homework: good targets, but private business in office hours → is that all right?
+The rice mill is still for sale, by the way. Our clerk Thimmaiah asks if he counts as a stranger. || Next: work ethics

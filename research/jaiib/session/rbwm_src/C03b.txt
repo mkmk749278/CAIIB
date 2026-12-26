@@ -1,0 +1,91 @@
+# C03b · "Star, ninety-nine, hash" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Mobile banking: three ways, who may offer, limits, two factors, network independence; internet banking: three levels, who may use it, security; second part of the plan of C03
+- Syllabus: C2.5, C2.6 (mobile banking; internet banking).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Noorjahan (Zubeida's mother). Case: Tammileru Commercial Bank, Chintalapudi: Yamini, Mr Peters.
+- Greeting / goodbye: fresh for C03b.
+===
+## Opening
+The telephone of Noorjahan, Zubeida's mother, is nineteen years old, and is held together by a rubber band. She puts it on Rahmath's desk in Bhadra Bank and says, it has never been ill. Come nearer, it does not bite. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+It has keys, and no internet. Can she see her balance on it? Last time we left this question open. || Homework: keys, no internet: can she see her balance?
+Yes. Rahmath dials star, ninety-nine, hash, and her balance appears right on the screen. || *99# → balance
+## Three roads into the phone
+A bank can come into your phone in three ways. By an app, which needs a smartphone and the internet. || 1. APP: smartphone + internet
+By S-M-S. You write a word, and you get an answer. || 2. SMS banking
+And by star ninety-nine hash, called U-S-S-D, which works on any phone, however old. || 3. USSD, *99#: any GSM phone, NO INTERNET
+It was made by N-P-C-I, the company that also runs U-P-I, and it speaks many Indian languages. || National Unified USSD Platform (NUUP), by NPCI · many languages
+What can she do with it? She can see her balance and her last entries, send money, and set her UPI PIN. || BALANCE · mini STATEMENT · FUND TRANSFER by UPI · UPI PIN
+A fisherman is far out at sea, without internet, with an old phone, but with a signal. Which of the three ways can he use? || Old phone, no internet, signal → which way? || 6
+Star ninety-nine hash. || USSD *99#
+## Which banks may offer it?
+May any company offer mobile banking? No. Only banks that have a licence, are supervised, and are physically present in India. || Only LICENSED, SUPERVISED banks with a PHYSICAL PRESENCE in India
+And they must have core banking. Without a central system, the phone would find nothing. || + CORE BANKING in place
+It must also work on every telephone network, and not only for the customers of one company. || NETWORK INDEPENDENT: all operators
+At the beginning a bank may start with one network, but for six months at most. || Start with one operator: at most 6 MONTHS
+A bank has offered mobile banking for a year now, but only for customers of one telephone company. Is that allowed? || One operator only, for 1 year → allowed? || 5
+No. Six months at most. || No: 6 months at most
+## Two keys
+If money goes out, one factor is not enough. There must be two, and that is called two-factor authentication. One is something you know, the mobile PIN. || Every DEBIT: TWO-FACTOR AUTHENTICATION, one factor = MOBILE PIN (MPIN) or stronger
+The other can be something you have, your registered phone. || Second factor: e.g. the registered phone
+And on its way, the message is encrypted, locked so that nobody can read it. For small sums up to five thousand rupees, it may go without encryption if there is other protection. || Without END-TO-END ENCRYPTION: only up to Rs 5,000
+How much may you spend by phone in a day? RBI has set no daily limit for purchases. The board of each bank decides. || Purchases: NO daily cap by RBI · limits set by the bank's BOARD (asked)
+But if someone gets cash at the other end, without an account, there is a limit. It is ten thousand each time, and twenty-five thousand in a month. || CASH-OUT remittance: Rs 10,000 each time · Rs 25,000 a MONTH per beneficiary
+Who decides how much a customer may pay by phone in a day: RBI, the telephone company, or the board of the bank? || Daily cap: RBI · phone company · bank's Board? || 6
+The board of the bank. || Bank's Board
+Rahmath's cousin sends her uncle in the village cash, ten thousand on Monday and ten thousand on Friday. How much more can she send him this month? || 10,000 + 10,000 this month → still possible? || 7
+Five thousand. || Rs 5,000
+## The bank in the window
+Now let us move to the larger screen, internet banking, the online partner of the brick-and-mortar branch. || INTERNET BANKING: online counterpart of brick-and-mortar branch banking
+There are three levels, and RBI has described them. The first is basic. You can only read, rates, addresses, forms. || 1. BASIC: information only
+The second is simple transactional. You can ask and apply, and see your balance, but no money moves. || 2. SIMPLE TRANSACTIONAL: requests, balance · NO money moves
+And the third is fully transactional. Transfers, bills, tickets, everything. || 3. FULLY TRANSACTIONAL: transfers, bills, purchases
+On a website you can see your balance, and order a cheque book, but not transfer anything. Which level? || Balance yes, cheque book yes, transfer no → level? || 6
+The second, simple transactional. || Simple transactional
+A programmer who is always travelling pays his bills, transfers by NEFT, books his flights, and buys gold bonds, all of it on the bank's website. What is he using? || Bills, NEFT, tickets, gold bonds, on the website → ? || 5
+Internet banking, on the third level. || Fully transactional internet banking
+## Who may use it?
+Who gets internet banking? First, somebody who has the account alone. || Single account: YES
+Then two people who may each act alone, with anyone or survivor. || "ANYONE or SURVIVOR": YES
+A company, a trust or a society gets it too, with a corporate module of its own. || Firm, company, TRUST, SOCIETY: CORPORATE module
+And if two people must always sign together? Then usually they can only look, and not send money. How should two people press one button at the same time? || JOINTLY operated account: NOT for transactions (usually view only)
+And a foreign bank that is not present in India may not offer it to us either. || Only for ACCOUNT HOLDERS, in rupee products, by banks present in India
+A trust, a private company, a couple who must both sign. Who usually cannot transfer money over the internet? || Trust · private company · couple signing jointly → who does not? || 7
+The couple. || Jointly operated account
+## Walls and guards
+How is the bank's system guarded? Between the internet and the bank sits a security wall called a firewall. || FIREWALL (at least a proxy server): no direct link from internet to the bank's system
+Everything that passes is encrypted. In old books you will find a hundred and twenty-eight bit. Today the rule asks for strong encryption, by current international standards. || Old: 128-bit SSL · now: strong, current international ENCRYPTION standards
+And here there is no exception for small sums. Without encryption, not one rupee goes. || Internet banking without end-to-end encryption: Rs 0
+Three people must watch the security, and they must be separate. The security officer makes the rules, the I-T division builds the system, and an auditor checks it. || SECURITY officer · IT division · INFORMATION SYSTEMS AUDITOR: separate
+One last thing, stopping a payment. With a cheque you may have a day. Here the money is gone in seconds, and the bank must tell the customer so. || STOP PAYMENT: very little scope · bank must tell the customer
+Without encryption, how much can a customer transfer over the internet, and how much by phone? || Without encryption: internet banking · mobile banking? || 8
+Nothing over the internet, five thousand by phone. || Rs 0 · Rs 5,000
+## Chintalapudi, Tammileru Commercial Bank
+Now some practice. In Chintalapudi, Yamini of Tammileru Commercial Bank helps at the desk for digital matters. || Case: Tammileru Commercial Bank, Chintalapudi · Yamini
+A shepherd wants to know his balance out on the hill, without internet. What does she write on his hand? || Q1. Balance without internet → dial? || 6
+Star ninety-nine hash. || *99#
+Two partners must sign together. They want to transfer over the internet. What does she say? || Q2. Joint signatures, transfers online? || 6
+Usually it is not possible, because they sign jointly. || Usually not allowed
+Mr Peters, the manager, says, the telephone company decides how much a customer may pay. Is that right? || Q3. Phone company sets the cap? || 5
+No. The board of the bank decides. || Bank's Board
+And an app lets you pay from any phone with only the mobile PIN. What is missing? || Q4. Only the MPIN, any phone → missing? || 6
+The second factor. || Second factor
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. What are the three ways of mobile banking? || 1. Three ways of mobile banking? || 8
+App, S-M-S, and U-S-S-D. || App · SMS · USSD
+Two. Does star ninety-nine hash need the internet? || 2. *99# needs internet? || 5
+No. || No
+Three. What can you do by mobile banking, see the balance, get a statement, transfer money, or all three? || 3. Balance · statement · transfer · all? || 5
+All three. || All
+Four. On which level of internet banking can you transfer money? || 4. Transfers: which level? || 5
+On the third, the fully transactional one. || Fully transactional
+Five. By phone, up to how much may go without encryption? || 5. Mobile banking without encryption: up to? || 5
+Up to five thousand. || Rs 5,000
+## From memory
+The rubber band is back on. Before we finish, let us check three things from memory. One. For how long may a bank serve only one telephone company? || Memory 1: one operator only: how long? || 5
+Six months. Two. What is the monthly limit for sending cash to someone without a bank account? || Memory 2: cash-out: a month? || 5
+Twenty-five thousand. And the last one. Which three roles in security must be separate? || Memory 3: three separate roles? || 9
+The security officer, the I-T division, and the auditor. || Security · IT · auditor
+Noorjahan looks at her balance for a long time. So it knows this, she says, and never told me. || M: centre "C03b: phone and screen" · "App · SMS · *99# without internet" · "Licensed, in India, core banking; all networks" · "Two factors, MPIN · Rs 5,000 without encryption · Board sets limits" · "Internet: basic, simple, full" · "Not: jointly operated" · "Firewall, encryption, 3 roles"
+So many ways into the bank. But who goes out and brings people in? A clerk from the counter, or a stranger on commission? Take this question with you. || Homework: who brings in customers: own staff, or an agent on commission?
+Noorjahan asks whether the phone could also wake her in the morning. It has done that for nineteen years, says Zubeida. || Next: those who sell

@@ -1,0 +1,129 @@
+# A02 · "The big sheet of paper" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Three ways to organise retail banking (SBU, departmental, integrated) and four ways to organise its data (horizontal to vertical); steps 1 and 2 of the plan of A02
+- Syllabus: A2.1 (business models; business process models).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mr Patil (textile mill owner), Kavya (nurse). Case: Hemagiri Commercial Bank, Krishnarajpet: Sudheer, Mrs Alva.
+- Greeting / goodbye: fresh for A02.
+===
+## Opening
+Tuesday morning in Davanagere, and there is a sheet of paper on Poornima's table that is as big as a bedsheet. Welcome in. Please hold down one corner, the fan is on. || JAIIB Retail Banking & Wealth Management · Module A · May / June 2027
+At the end of our last class Poornima asked you a question. Should the branch run its retail business like a separate shop, like one department, or mixed with the factory loans? || Homework: separate shop, department, or mixed?
+Chethan, our new sales officer, has decided. One department, he says, neat and simple. Then the telephone rings. || Chethan: one department
+It is Mr Patil, who owns a textile mill. He wants a loan of fifteen crore for new looms. And he wants salary accounts for his two hundred workers. || Mr Patil: Rs 15 crore loan + 200 salary accounts
+In five minutes, two people in our bank are fighting over him. The one who sells factory loans, and the one who sells accounts. Who owns this customer? || One customer, two teams
+So today we draw two things on this sheet. First, how a bank arranges its people. And then, how it arranges its data. || 1. How to organise PEOPLE · 2. How to organise DATA
+## What decides?
+Before we draw, one word on who decides. The board of the bank looks at three things inside the bank. || What decides the business model?
+What does the bank want to become? Those are the corporate objectives. What does it expect to sell in the coming years? Those are the business projections. || 1. CORPORATE OBJECTIVES · 2. BUSINESS PROJECTIONS
+And how much of its business is retail, how much is companies, how much is farmers? That is the business mix. || 3. BUSINESS MIX
+In the exam paper, a fourth option often appears alongside them: the city where the bank has its registered office. Does that city decide the model? || City of the registered office: does it decide? || 5
+No. A bank from Mangaluru and a bank from Mumbai may use the same model. || Registered office location ✗
+## The first drawing: a shop of its own
+Poornima draws a small house, with its own door and its own cash box. This is the first way. || Model 1
+Here, retail banking lives like a small company inside the big bank. It has its own head and its own people. And at the end of the year it must show its own profit. || Own management · own accounts · own PROFIT
+It is called a strategic business unit, S-B-U. This is the most asked word of the whole unit. || STRATEGIC BUSINESS UNIT (SBU): asked most
+Because it must show its own profit, we call it a profit centre. The opposite is a cost centre, which only spends, like the canteen. || SBU = independent PROFIT CENTRE, not a cost or support centre
+Why would a bank do that? Because the head of retail need not ask five other people. He sees what customers want on Monday, and on Friday the product is out. || PURPOSE: focus, clear responsibility for profit, QUICK decisions
+The book says it nicely. Small enough to be flexible, and large enough to exercise control. || Small enough to be FLEXIBLE, large enough to exercise CONTROL
+And how does the chairman lead such a unit? He does not tell the head what to do each day. They agree on a goal, say, ten thousand new home loans this year. How he reaches that goal is up to him. || Agree on the goal, leave the way free
+That is management by objectives, M-B-O. Please keep these two together: S-B-U and M-B-O. || SBU ↔ MANAGEMENT BY OBJECTIVES (MBO)
+Who uses it? Foreign banks, and the new private banks that came after nineteen ninety-one. || Used by: FOREIGN banks · NEW PRIVATE banks · large corporations
+You need size for this. A tailor's shop with four people cannot be cut into independent units. So an S-B-U is never a unit of a small business. || "SBU = unit of a small business" ✗
+A bank tells the head of its credit card unit, this year two lakh new cards and forty crore profit, how you do it is up to you. Which way of leading is this? || "Two lakh cards, Rs 40 crore profit, your way" → which style? || 6
+Management by objectives. || MBO
+## When two shops want one customer
+Now back to Mr Patil. Suppose we have one unit for large companies, and another for small and medium firms. His mill is right in between. Both units run after him. || Corporate SBU and SME SBU both want the mill
+The customer gets two offers from the same bank, and he laughs. Who should put an end to this? Not the stronger of the two. || Who decides?
+The corporate headquarters, that is, the top office above both. It lays down the borders. These customers are yours, and those are yours. || CORPORATE HEADQUARTERS sets the rules of engagement / boundary conditions
+Those borders are called rules of engagement, or boundary conditions. || Rules of engagement = boundary conditions
+## The second drawing: one room in a big house
+Poornima draws a tall house, with many rooms and one staircase. This is the way that Chethan wanted. || Model 2
+One room is for accounts, one for marketing, one for finance, one for planning. Retail is one more room. It has no profit of its own. || Accounting · marketing · finance · planning · retail
+Every room has its manager, and the manager has a manager above him. Orders come down the staircase, and questions go up. That is a chain of command. || Functional MANAGER and CHAIN OF COMMAND
+This is the departmental approach. || DEPARTMENTAL APPROACH
+And who lives in such houses? By tradition, the public sector banks. || Traditionally: PUBLIC SECTOR BANKS
+A bank divides its work into accounting, marketing, finance and planning, each with a manager. Someone writes, this is an S-B-U. What is wrong? || Divided by functions → "SBU"? || 7
+It is divided by functions, so it is the departmental approach. An S-B-U is divided by business, and it has its own profit. || Functions → departmental · own profit → SBU
+## The third drawing: one roof for all
+For the third way she draws no walls at all, only one large roof. || Model 3
+Under it sit retail, small firms and companies together. When Mr Patil comes, one team looks at him, at his mill, and at his two hundred workers. || Retail + SME + corporate under one roof
+We give the loan, and the salary accounts come along. Nobody fights, because everybody eats from the same pot. || Factory loan + salary accounts = CROSS-SELLING
+This is the integrated approach. || INTEGRATED APPROACH
+The book uses a long phrase for it. A cohesive, unified business through scale. Cohesive means, it holds together. || COHESIVE UNIFIED BUSINESS through SCALE
+Scale means economies of scale. One kitchen for a hundred guests costs less for each guest than ten kitchens for ten. || ECONOMIES OF SCALE: larger volume, lower cost per piece
+And because one team sees the mill, the workers and their families together, it also sees how the people around the bank live. The book calls this the socio-economic side. || Combines SOCIO-ECONOMIC aspects
+Who chooses it? Small banks, because they cannot pay for three separate houses. And many of the old private banks. || Used by: SMALL banks and businesses · old private banks
+In past exams they gave three phrases and three models to match. Management by objectives. Chain of command. Cohesive business through scale. Which model belongs to each of them, in this order? || MBO · chain of command · cohesive through scale → ? || 14
+S-B-U. Departmental. Integrated. || SBU · Departmental · Integrated
+And if they ask, which of the three may a bank use for its retail business? Any one of them. It depends on its size, its history and its aims. || Any one of the three
+Some exam papers ask about the same three kinds of banks with three other words. For the public sector banks the word is segmented. They sort their customers and branches into groups. || SEGMENTED approach: public sector banks
+For many old private banks it is unified, one plan for all. And for the new private banks it is hybrid, a mixture. They sort by groups, and by the risk and the value of each customer. || UNIFIED: old private banks · HYBRID: new private banks (groups + risk + value)
+A retired banker says, an integrated bank is small, so it is a worse bank. Is that the point of the model? || "Integrated = worse"? || 5
+No. It is simply the cheaper way for a small bank to serve the whole customer. || No: it fits a small bank
+## Why could the screen not see it?
+At eleven, Kavya, the nurse, sits down with Rahmath at the loan desk. She wants the car loan. Do you have any savings with us, asks Rahmath? || Kavya's car loan
+Kavya is surprised. I have had a fixed deposit of three lakh here for four years. Rahmath looks at her loan screen. There is nothing. || The loan screen does not show the fixed deposit
+That is not Rahmath's fault. It is the second half of our sheet. How does a bank arrange its data? || BUSINESS PROCESS MODELS: how data and processes are arranged
+Think of four steps of a staircase. At the bottom, nothing is shared. At the top, everything. || Four models: from 0 % to 100 % shared customer data
+At the bottom, each product has its own computer system. Deposits here, home loans there, cards somewhere else. And none of them knows the customer of the other. || Separate system for each PRODUCT
+The systems lie side by side on the same step, and none is connected with the next. So we call it horizontally organised, or modular. || HORIZONTALLY ORGANISED: modular, product by product, NO common customer database (0 %)
+At the top of the staircase there is one single store of customer data, and every product takes from it. Rahmath would type Kavya's name, and see everything, the deposit, the card, the locker. || One CENTRAL customer database (100 %)
+One store goes from the bottom right up through all products, so we call this vertically organised. || VERTICALLY ORGANISED: integrated from end to end, all products
+They call it a three hundred and sixty degree view, once around the whole customer. || 360-DEGREE VIEW of the customer
+And what does the bank get from it? It can offer her the right thing, so cross-selling is easy. And it sees all that she owes, so the risk is under control. || Better CROSS-SELLING · better RISK CONTROL
+A man has a home loan with a bank, and he has not paid it for two months. On the same day, the card department of this bank sends him a new credit card with a high limit. Which of the two models does this bank have? || Home loan unpaid, new card on the same day → which model? || 8
+The horizontal one. The card system did not know about the loan. || Horizontally organised
+## The two steps in between
+Most banks stand somewhere in the middle. || Two mixed models
+If the systems are mostly separate, but some products share some customer data, about thirty per cent, it is called predominantly horizontal, that is, mostly horizontal. || PREDOMINANTLY HORIZONTAL: about 30 % shared
+And if most products share the data, about seventy per cent, and only a few have a block of their own, it is predominantly vertical. || PREDOMINANTLY VERTICAL: about 70 % shared
+So the four steps of the data-sharing staircase are zero, about thirty per cent, about seventy per cent, and one hundred per cent. || 0 % → 30 % → 70 % → 100 %
+In India, the public sector banks are generally placed at the bottom, horizontally organised. This has been asked seven times. || PUBLIC SECTOR BANKS: generally HORIZONTALLY organised (asked 7 times)
+Why? They grew over many years, and with every new product came a new system. || Old systems, one per product
+A bank keeps its card business on a separate system. Accounts, deposits and all loans use one common store of customer data. Which of the four steps is it on? || Only cards separate, the rest common → which model? || 9
+Predominantly vertical. Most is shared, but not all. || Predominantly vertical
+## The same two words, a second time
+Before you answer such a question in the exam, look twice. The same two words, horizontal and vertical, are also used for people. || Horizontal and vertical, now for PEOPLE
+A horizontal structure is a flat one. All have about the same authority and the same responsibility. || HORIZONTAL STRUCTURE: flat, EQUAL authority and responsibility
+A vertical structure is a ladder. The one above gives the order, and the one below carries it out. || VERTICAL STRUCTURE: hierarchy, TOP-DOWN control
+So look at what the question speaks of. If it speaks of data and products, it is the staircase. If it speaks of authority, it is the structure. || Data, products → process model · authority → structure
+In a small office, five officers have equal authority, and nobody is above the others. What kind of structure is this? || Five officers, equal rights → structure? || 5
+A horizontal one. || Horizontal structure
+## The chain of hands
+Common data has one more advantage. The work itself can be shared out. A loan passes through many hands. One team finds the customer, one verifies the application, one maintains the account, and one handles collection. || Find → check → serve → collect
+Each hand should add some value, and none should waste time. A bank that arranges all its work in this way is called value chain oriented. || VALUE CHAIN ORIENTED bank: every step adds value
+Such a bank sends all loan papers to one central office for checking, and the branch keeps its time for the customer. Both must see the same data, so such a bank is on the upper steps of our staircase. || Central processing + scoring · branch sells → vertical or predominantly vertical
+A bank wants to become value chain oriented, but each product still has its own separate data. What must it change first? || Separate data, wants a value chain → what first? || 6
+The data. All teams need one common store. || Common data first
+## Krishnarajpet, Hemagiri Commercial Bank
+Now some practice. Fold up the sheet, and come to another town. Sudheer works for Hemagiri Commercial Bank in Krishnarajpet. It is an old private bank. || Case: Hemagiri Commercial Bank, Krishnarajpet · Sudheer
+Until now it had a manager for accounts, one for marketing, and one for planning, and each reported upwards. Which approach was that? || Q1. Accounts, marketing, planning, each with a manager → ? || 6
+The departmental approach. || Departmental
+Now Mrs Alva, the new chairman, makes retail a unit of its own. It gets a goal and must show its own profit. To which model is the bank changing? || Q2. Own goal, own profit → ? || 6
+To a strategic business unit. || SBU, led by MBO
+And which group of banks is it following here? The public sector banks, or the foreign and new private banks? || Q3. Typical of which banks? || 5
+The foreign and the new private banks. || Foreign and new private banks
+Its savings accounts, home loans and cards run on three systems that do not know each other. She wants one common store of data for all. From which model to which model? || Q4. Three systems → one database: from ? to ? || 10
+From horizontally organised to vertically organised. || Horizontal → vertical
+Two months later the unit for companies and the unit for small firms both visit the same maker of motor parts. Sudheer says, let the two unit heads settle it over tea. What is the better answer? || Q5. Two units, one customer → who decides? || 7
+Corporate headquarters sets clear borders for both. || Corporate headquarters
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. Business mix, business projections, address of the registered office. Which of them does not decide the business model? || 1. Which does NOT decide the model? || 6
+The address of the registered office. || Registered office
+Two. Which approach combines socio-economic aspects with economies of scale? || 2. Socio-economic aspects + scale → ? || 6
+The integrated approach. || Integrated
+Three. In which model does the bank have one customer database across all products? || 3. One database, all products → ? || 6
+In the vertically organised one. || Vertically organised
+Four. Is an S-B-U a cost centre or a profit centre? || 4. SBU: cost or profit centre? || 5
+A profit centre. || Profit centre
+Five. Which group of banks in India is generally horizontally organised? || 5. Horizontally organised: which banks? || 6
+The public sector banks. || Public sector banks
+## From memory
+The table is clear again. Before we finish, let us check three things from memory. One. How large should an S-B-U be? Small enough for what, and large enough for what? || Memory 1: small enough to be ... , large enough to ... ? || 9
+Flexible, and to exercise control. Two. How much customer data is shared in the predominantly horizontal model? || Memory 2: predominantly horizontal: how much shared? || 6
+About thirty per cent. And the last one. Under one roof, or through a chain of command: which of them is the departmental approach? || Memory 3: departmental = ? || 6
+Through a chain of command. || Chain of command
+Mr Patil gets one visit, from two people in one car. On the way, they are still arguing who may drive. || M: centre "A02: how a bank organises retail" · "Decided by: objectives, projections, business mix (not the address)" · "SBU: own profit, MBO, foreign + new private banks" · "Departmental: functions, chain of command, public sector banks" · "Integrated: one roof, scale, small + old private banks" · "Two SBUs, one customer → corporate headquarters" · "Horizontal 0 % → 30 % → 70 % → vertical 100 % shared data" · "PSBs: horizontal" · "Structure: horizontal = equal, vertical = top-down"
+Think about the mill and its workers till we meet again. If you had one crore of your own to lend, would you give it to Mr Patil, or to twenty of his weavers? And why? || Homework: one mill or twenty weavers, and why?
+Rahmath has written Kavya's fixed deposit into the loan file by hand. It is a good system too, she says, as long as I am here. || Next: retail beside corporate banking

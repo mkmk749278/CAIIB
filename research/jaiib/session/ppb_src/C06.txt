@@ -1,0 +1,101 @@
+# C06 · "The Cheque from Mysuru" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of C06 (payment law, cheque clearing, NEFT, RTGS, foreign systems)
+- Syllabus: C4.4, C4.6, C4.7, C5.1 (EFT, clearing, MICR, CTS, NEFT, RTGS, PSS Act).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Vidya (student), Hansa (turmeric trader). Case: Luni Commercial Bank, Balotra: Subhadra, Dharmendra.
+- Greeting / goodbye: fresh for C06.
+===
+## Opening
+Hold the cheque up to the light with me. It has come from Mysuru, Vidya's uncle has signed it, and along the lower edge runs a row of strange square numbers. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+Four hundred kilometres. Must this paper go all the way back by train, before she gets her money? That was your question. || Homework: a cheque from another city → how does it travel today?
+It must not. It will not even leave this room. But its picture will travel, and faster than any train. || The paper stays · the picture travels
+## The strange numbers
+First the row at the bottom. The ink is a little magnetic, so a machine can read it, even with a coffee stain on it. || MICR = MAGNETIC INK CHARACTER RECOGNITION
+It is the M-I-C-R code. Magnetic Ink Character Recognition. It has nine digits. || MICR CODE: 9 DIGITS
+Three and three and three. The first three are the city, the next three the bank, the last three the branch. || CITY (3) + BANK (3) + BRANCH (3)
+Do not mix it up with the I-F-S-C, which you type when you send money. That one has eleven characters, letters too. || IFSC: 11 characters, letters and digits
+And a cheque has the same size everywhere, eight inches wide. Otherwise the machine could not take it. || Standard size 8 × 3 2/3 inches
+Nine digits, or eleven characters. Which one is on the lower edge of a cheque? || On the cheque's lower edge: 9 or 11? || 4
+Nine. || MICR: 9 digits
+## A picture instead of a train
+Keerthana puts the cheque into a small machine, it hums, and a picture is taken from both sides. From now on the paper is asleep. || Cheque image + MICR data are sent
+That is the Cheque Truncation System. To truncate means to cut short. The journey of the paper is cut short, here with us. || CTS = CHEQUE TRUNCATION SYSTEM: the paper stops here
+We are the presenting bank, because we present the picture. So we keep the paper too, for ten years. || PRESENTING bank keeps the paper for 10 YEARS
+Not the uncle's bank. It sees only the picture. || Drawee bank: image only
+In older books there are three centres for that, Delhi, Mumbai and Chennai. Today there is only one, for the whole country. || One NATIONAL GRID since October 2023 (Chennai) · old: 3 grids
+And it does not wait for the evening any more. The pictures go all day long, one after the other. || CONTINUOUS CLEARING (since October 2025)
+The uncle's bank must say yes or no before a fixed hour. If it says nothing, the cheque counts as good. || No answer in time → DEEMED APPROVED
+And for a large cheque, the uncle informs his bank of the cheque number and amount in advance, that safeguard is called Positive Pay. || POSITIVE PAY: offered from Rs 50,000 · may be compulsory from Rs 5 lakh
+Vidya's cheque goes from Hosapete to a bank in Mysuru. In which town will the paper lie for the next ten years? || Paper kept for 10 years in → Hosapete or Mysuru? || 5
+In Hosapete, with us. || Presenting bank
+The uncle's bank forgot to answer. What happens to the cheque? || No reply in time → ? || 5
+It is treated as approved. || Deemed approved
+## Why no paper at all?
+Next to Vidya stands Hansa, who trades in turmeric. I have not written a cheque for five years, she says. I send. || ELECTRONIC FUNDS TRANSFER (EFT)
+Each such system has two halves. One carries the message, who pays whom. The other one moves the money between the banks. || E-PAYMENT = MESSAGING / CLEARING + SETTLEMENT
+For Hansa there are two old friends, the bus and the taxi, and the paper loves to compare them. || NEFT and RTGS, both run by RBI
+The first one is a bus. It collects all payments of half an hour, and then it drives off. N-E-F-T, National Electronic Funds Transfer. || NEFT = NATIONAL ELECTRONIC FUNDS TRANSFER: in BATCHES
+Every thirty minutes, day and night, also on Sundays. So there are forty-eight buses a day. || Every HALF HOUR, 48 batches a day, 24 × 7
+And when the bus arrives, the banks do not pay each other for each passenger. They count what is left over at the end. That is net settlement. || DEFERRED NET SETTLEMENT (DNS): only the difference is paid
+How much may you send? One rupee, or one crore. There is no minimum and no maximum amount. || NO minimum, NO maximum (RBI)
+Only a walk-in customer with cash and no account can send at most fifty thousand rupees. || Walk-in with cash: max Rs 50,000
+And for a savings customer who does it online, it is free. || Online from a savings account: NO CHARGE
+The second one is a taxi. It does not wait for anybody. Each payment drives alone, at once. R-T-G-S, Real Time Gross Settlement. || RTGS = REAL TIME GROSS SETTLEMENT: one by one, at once
+Gross means that each payment is settled in full, nothing is set off against another. || GROSS: no netting
+But the taxi does not come for small sums. Two lakh rupees at the least. And above, no limit. || MINIMUM Rs 2 LAKH · no maximum
+It drives day and night, since December twenty twenty. || 24 × 7 since 14 December 2020
+The one who receives pays nothing. The one who sends pays at most twenty-five rupees up to five lakh, and fifty above. || Inward free · outward max Rs 25 (2 to 5 lakh) · Rs 50 (above 5 lakh), plus tax
+And if the bank at the other end delays the credit? Then it must pay interest at the repo rate plus two per cent. || Delay by the receiving bank: REPO RATE + 2 %
+Hansa must send one lakh fifty thousand to Erode, and three lakh to Nizamabad. The large one is urgent. Bus or taxi for each? || Rs 1.5 lakh · Rs 3 lakh urgent → NEFT or RTGS? || 9
+The first one by bus, N-E-F-T. The taxi would not take it. The second one by taxi, R-T-G-S. || NEFT · RTGS
+At two in the morning, half past two, or three o'clock, when does a bus go? || NEFT at night? || 4
+At all these hours, every thirty minutes. || 24 × 7
+## The law behind it
+Our clerk Thimmaiah is thinking aloud. Could I not start my own payment network? He cannot. || Own payment system?
+Nobody may run a payment system without the permission of RBI. It is in the Payment and Settlement Systems Act of two thousand seven. || PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007: only with RBI's AUTHORISATION (s. 4)
+RBI may also tell each of them what they must do. || RBI may issue DIRECTIONS (s. 18)
+And if an electronic payment bounces, because there is no money in the account? Then it is like a bounced cheque. It is an offence. || Electronic payment dishonoured for lack of funds = OFFENCE (s. 25), like s. 138 for cheques
+Hansa's instalment was to be taken by the computer, and the account was empty. Her brother says, only a cheque can bring you before the judge. Is he right? || Electronic debit bounced → an offence? || 6
+No. It is the same as with a cheque. || PSS Act, s. 25
+## Buses and taxis of other countries
+Hansa has a buyer in London. Do they have such a taxi there? They have. And the paper asks where each of them drives. || Foreign systems: which COUNTRY?
+CHAPS drives in the United Kingdom. The Bank of England runs it. It is asked most. || CHAPS = CLEARING HOUSE AUTOMATED PAYMENT SYSTEM: UNITED KINGDOM, sterling, real-time gross
+Once a payment is made there, it cannot be called back. || Final and IRREVOCABLE
+In America there are two, CHIPS and Fedwire. || CHIPS and FEDWIRE: USA, dollars
+Their law has a definition that was asked once. A funds transfer is a chain of steps. It begins when the sender gives his bank a payment order, and it ends when the receiver's bank accepts it. || USA: UNIFORM COMMERCIAL CODE, Article 4A: funds transfer = series of transactions, begins with the originator's PAYMENT ORDER
+And in Hong Kong there is CHATS. || CHATS: HONG KONG
+Chips you eat in America, a chat you have in Hong Kong. And CHAPS are the gentlemen in London. || CHIPS → USA · CHATS → Hong Kong · CHAPS → UK
+Four names. NEFT, IMPS, cheque truncation, Fedwire. Which one does not work in India? || NEFT · IMPS · CTS · Fedwire → not in India? || 5
+Fedwire. || USA
+Back in India, there is also a back-office system no customer sees, where banks settle interbank clearing balances among themselves: the National Settlement Service. || NATIONAL SETTLEMENT SERVICE (NSS): between banks only, not for customers
+And who settles, when banks buy bonds of the government from each other? The Clearing Corporation of India. Paper and money change hands in the same moment. || CCIL: DELIVERY VERSUS PAYMENT (DVP): security and money at the SAME TIME
+## Balotra, Luni Commercial Bank
+Now some practice, at another branch. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands. || Case: Luni Commercial Bank, Balotra · Subhadra
+A man wants to send one lakh ninety thousand by R-T-G-S. What does she tell him? || Q1. RTGS for Rs 1,90,000 → ? || 5
+That it begins at two lakh. She takes N-E-F-T. || RTGS minimum Rs 2 lakh
+Dharmendra comes on a Sunday evening and wants to send money. He says, on Sundays nothing goes. Is that so? || Q2. NEFT, RTGS on Sunday? || 5
+No. Both run on all days. || 24 × 7
+A cheque from Jaipur was paid in with her. An inspector wants to see the paper after six years. Who must have it? || Q3. CTS cheque, paper after 6 years → who? || 6
+Subhadra's bank. It presented it. || Presenting bank, 10 years
+The buyer in London has paid through CHAPS, and now he wants to call the money back. Can he? || Q4. CHAPS payment, recall → ? || 5
+No. It is final. || Irrevocable
+## Five questions, the way they come in the paper
+Five from the paper. One. What do the first three digits of the M-I-C-R code show? || 1. MICR: first three digits? || 5
+The city. || City
+Two. In which country is CHAPS? || 2. CHAPS: country? || 4
+In the United Kingdom. || United Kingdom
+Three. What is the smallest amount for R-T-G-S? || 3. RTGS minimum? || 4
+Two lakh rupees. || Rs 2 lakh
+Four. How many batches does N-E-F-T have in a day? || 4. NEFT batches a day? || 4
+Forty-eight. || 48
+Five. Which one is not for customers: N-E-F-T, R-T-G-S, or the National Settlement Service? || 5. Not for customers? || 5
+The National Settlement Service. || NSS
+## From memory
+The machine has stopped humming, so let us quickly check three things from memory. One. Bus and taxi. What is the difference? || Memory 1: NEFT and RTGS, difference? || 8
+The bus takes many in one batch, the taxi each one alone and at once. Second. What travels in cheque truncation, and what stays? || Memory 2: CTS, travels? stays? || 6
+The picture travels, the paper stays. And the last. Who alone may allow a payment system in India? || Memory 3: payment system allowed by? || 4
+The Reserve Bank. || RBI
+Vidya sends a message to her uncle. They have photographed your cheque, and your bank must answer today. The paper stays here for ten years, so your signature is safer with them than with you. And next time please take the bus or the taxi. For my fees the bus is enough. || M: centre "C06: how money travels" · "MICR 9 digits: city, bank, branch · IFSC 11" · "CTS: image travels, presenting bank keeps paper 10 years, one national grid, continuous clearing" · "NEFT: half-hourly batches, 48, net, no limit" · "RTGS: one by one, gross, from Rs 2 lakh, 24 × 7" · "PSS Act 2007: RBI authorises · s. 25 bounced e-payment" · "CHAPS UK · CHIPS, Fedwire USA · CHATS Hong Kong"
+At the door she holds it open for a man with a harmonium. He cannot see. He has a very simple telephone, and a message on it that he cannot read. The government gives him something. But how will he use it? || Homework: a benefit by SMS on a simple phone → how is it used?
+Hansa has left yellow fingerprints on the counter. Keerthana calls them the only non-electronic transfer of the day. || Next: payments for everybody

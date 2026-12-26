@@ -1,0 +1,111 @@
+# B13 · "The roads of money" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Law and watcher of payment systems, NPCI, the codes (IFSC, MICR, SWIFT, MMID, LEI, RRN), demand draft, cheque truncation, launch years, who bears the loss; part of the plan of B13
+- Syllabus: B7.1 (electronic payment systems).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Fraud rules in force till 31 Dec 2026; new ones from 1 Jan 2027 named.
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Mallanna (sends money to his son in Pune). Case: Upparu Commercial Bank, Vempalli: Hasini, Mr Reddy.
+- Greeting / goodbye: fresh for B13.
+===
+## Opening
+Mallanna has put a road map of India on the counter of Bhadra Bank in Davanagere. He has drawn a red line on it, from here to Pune. That is how my money must go, he says, and I would like to know who looks after it on the way. Hold the lower corner, please. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+He wants to send eleven thousand rupees to his son. In our last class I asked you at the end, who watches over all these roads? || Homework: who watches over the roads of money?
+One answer first, and then we travel along the line. || One answer first
+## The police of the road
+Nobody in this country may open a road for money, without asking RBI. || Nobody may run a PAYMENT SYSTEM without RBI's AUTHORISATION
+It is in a law of two thousand seven, the Payment and Settlement Systems Act. || PAYMENT AND SETTLEMENT SYSTEMS ACT (PSS Act), 2007, section 4
+RBI may give orders to all who drive on these roads. || RBI may issue DIRECTIONS (section 18)
+And one point in it surprises people. If you have agreed that an instalment is taken from your account, and there is no money, it is a crime, like a bounced cheque. || SECTION 25: electronic debit fails for LACK OF FUNDS → punishable, like a bounced cheque
+But only if the money was missing. If there was enough, and the machine made the mistake, it is the bank's fault. || Enough money, bank's error → NOT the customer's offence
+A man had twelve thousand in his account. An instalment of four thousand failed, because a computer was down. Has he committed an offence? || Enough balance, computer down → offence? || 6
+No. The bank has to answer for it. || Bank's deficiency
+## The builder of the roads
+RBI watches. But who builds? Most of them were built by one company. The National Payments Corporation of India, N-P-C-I. || NATIONAL PAYMENTS CORPORATION OF INDIA (NPCI)
+Who founded it? Two together, RBI and the Indian Banks' Association. This was asked sixteen times. || Set up by RBI + INDIAN BANKS' ASSOCIATION (IBA) · asked 16 times
+In December two thousand eight, with ten large banks as owners. || December 2008 · 10 promoter banks
+And it is not there to make a profit. In the company law, this is a Section eight company. In old books, Section twenty-five. || NOT-FOR-PROFIT: SECTION 8 company (old: section 25)
+What belongs to it? U-P-I, IMPS, RuPay, the bulk payments NACH, the bills, and the network of the cash machines. || UPI · IMPS · RUPAY · NACH · AEPS · bill payment · ATM network (NFS) · cheque images (CTS)
+But two roads belong to RBI itself, NEFT and RTGS. We travel on them in the class after next. || RBI itself runs NEFT and RTGS
+Which of them is not run by N-P-C-I: U-P-I, RuPay, or RTGS? || UPI · RuPay · RTGS: which is NOT run by NPCI? || 6
+RTGS. || RTGS = RBI
+## Names for places
+On the map, every town has a name. On the roads of money, every bank branch has a number. || Every branch has a CODE
+The first is on Mallanna's passbook. The Indian Financial System Code, I-F-S-C. Eleven characters. || INDIAN FINANCIAL SYSTEM CODE (IFSC): 11 characters
+Four letters for the bank, then always a zero, and six for the branch. || 4 letters BANK · fifth is always 0 · 6 for the BRANCH
+We need it for NEFT, RTGS, and IMPS. || For NEFT · RTGS · IMPS
+The second is at the bottom of his cheque, in magnetic ink. Nine digits. That is the M-I-C-R code. || MICR code: 9 DIGITS, in magnetic ink on the cheque
+Three for the city, three for the bank, three for the branch. || 3 CITY · 3 BANK · 3 BRANCH
+And for international banking across the world, there is the SWIFT code. Eight characters, or eleven with the branch. || SWIFT code: 8 or 11 characters
+The word was asked eighteen times. Society for Worldwide Interbank Financial Telecommunication. || SWIFT = SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION (asked 18 times)
+It carries messages between banks, and not the money. || Messages, not money
+Nine digits at the bottom of a cheque, eleven characters in a passbook. Which one is the M-I-C-R, and which the I-F-S-C? || 9 digits on the cheque · 11 characters in the passbook → names? || 8
+Nine is the M-I-C-R, eleven is the I-F-S-C. || 9 = MICR · 11 = IFSC
+In an I-F-S-C, what is always in the fifth place? || IFSC: fifth character? || 5
+A zero. || 0
+## Three more numbers
+For people who send money by phone, there is a small one. Seven digits, the mobile money identifier. || MOBILE MONEY IDENTIFIER (MMID): 7 DIGITS, with the mobile number, for IMPS
+Each payment by U-P-I or IMPS also gets a twelve-digit reference number. If something goes wrong, we need just that. || Each UPI / IMPS payment: 12-digit REFERENCE NUMBER (RRN)
+And large companies have an identity card for the whole world, with twenty characters. The legal entity identifier. || LEGAL ENTITY IDENTIFIER (LEI): 20 characters
+For payments of fifty crore rupees and above, both the sender and the receiver must have it. Private individuals do not need it. || For payments of Rs 50 CRORE and more by NEFT / RTGS, NOT for individuals
+Mallanna's cousin says, a payment to his son is lost. Which number do you ask him for? || UPI payment lost → which number? || 6
+The reference number, twelve digits. || RRN
+## The old roads are still open
+Lokesh, our cashier, says, my father sent money with a paper, and it always arrived. A demand draft. || DEMAND DRAFT (DD)
+One branch of the bank instructs another branch of the same bank to pay this amount. || One office of a bank orders ANOTHER OFFICE of the SAME bank to pay
+It cannot bounce, because it has been paid before. || Prepaid: cannot bounce for lack of funds
+The bank owes the money now. So the bank is the debtor, and the holder is the creditor. || BANK = DEBTOR · holder = CREDITOR
+It is good for three months. And with cash you can only buy it below fifty thousand. || Valid 3 MONTHS · for CASH only BELOW Rs 50,000
+From fifty thousand on, through an account. || Rs 50,000 and above: account or cheque
+Someone puts exactly fifty thousand rupees in notes on the counter, for a draft. What does Lokesh say? || Rs 50,000 in notes for a draft → ? || 5
+Not in cash. Only below fifty thousand. || At most Rs 49,999 in cash
+And the cheque? Earlier, it travelled in a bag through half of India. Now only its picture travels, under the cheque truncation system. || CHEQUE TRUNCATION SYSTEM (CTS): only the IMAGE travels
+The paper stays where it was handed in. By law, this picture is as good as the cheque. || Electronic image = a cheque in law (NI Act, section 6)
+It began in Delhi in February two thousand eight. || Began: NEW DELHI region, FEBRUARY 2008
+Since October twenty twenty-five the pictures no longer wait for a certain hour. They run all day, from nine to three. || Since 4 OCTOBER 2025: CONTINUOUS clearing · cheques sent 9 AM to 3 PM
+What stays behind in this system, the picture or the paper? || CTS: what does not travel? || 5
+The paper. || Paper cheque
+## Birthdays
+In the paper, they like to match roads and years. Four are enough. || Match: system and year
+The cheque picture, two thousand eight. Mobile banking, the same year in October. || CTS: 2008 · MOBILE BANKING rules: October 2008
+IMPS, twenty ten. U-P-I, twenty sixteen. || IMPS: 2010 · UPI: 2016
+Which of the two is older, IMPS or U-P-I? || Older: IMPS or UPI? || 5
+IMPS, by six years. || IMPS 2010, UPI 2016
+## Who pays if it goes wrong?
+Mallanna asks the most important question last. If the money disappears on the way, who pays? || Money gone: who bears the loss?
+Three cases. If it was our mistake, we bear all, even if you never told us. || 1. BANK'S fault → customer: ZERO
+If it was yours, you told somebody your secret number, you bear all, until the moment when you tell us. || 2. CUSTOMER'S negligence → he bears all UNTIL he reports
+What disappears after that, is ours. || After reporting: the bank
+And if it was neither of us, but somewhere on the road, then you have three working days. If you tell us in that time, you bear nothing. || 3. THIRD PARTY's fault: reported within 3 WORKING DAYS → ZERO
+From the fourth to the seventh day, a part, up to a limit. || 4 to 7 working days: limited (e.g. Rs 10,000 for savings)
+And while we look into it, the money comes back to your account, within ten working days. || Bank credits the amount within 10 WORKING DAYS · decides within 90 DAYS
+From January twenty twenty-seven, new and shorter times are in force. || New rules from 1 JANUARY 2027 (issued, coming)
+A shopkeeper told a stranger his secret number at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear? || 5,000 gone, then reported, then 3,000 gone → he bears? || 12
+Five thousand. The three thousand after his call are borne by the bank. || Rs 5,000
+## Vempalli, Upparu Commercial Bank
+Now some practice. Fold up the map, we are in another town. In Vempalli, Hasini sits at the help desk of Upparu Commercial Bank. || Case: Upparu Commercial Bank, Vempalli · Hasini
+A customer reads her an I-F-S-C code, and the fifth character is a five. What does she know at once? || Q1. IFSC with 5 in the fifth place → ? || 6
+There is a mistake in it. It must be a zero. || Always 0
+A company wants to send sixty crore by RTGS, and does not have a legal entity identifier. What happens? || Q2. Company, Rs 60 crore, no LEI → ? || 6
+It is not possible. From fifty crore on, the identifier is needed. || LEI compulsory
+Mr Reddy, the manager, says, N-P-C-I belongs to the finance ministry and earns well. What are the two mistakes? || Q3. "Belongs to the ministry, earns a profit" → two mistakes? || 12
+RBI and the banks' association founded it. And it does not work for a profit. || RBI + IBA · not-for-profit
+And a start-up wants to open its own payment system next week. Whom must it ask first? || Q4. New payment system → whose permission? || 5
+RBI. || RBI authorisation
+## Five questions, the way they come in the paper
+Five questions from past papers now. One. How many characters does an I-F-S-C have? || 1. IFSC: characters? || 5
+Eleven. || 11
+Two. How many digits does a mobile money identifier have? || 2. MMID: digits? || 5
+Seven. || 7
+Three. Who set up N-P-C-I? || 3. NPCI set up by? || 6
+RBI and the Indian Banks' Association. || RBI and IBA
+Four. In a demand draft, who is the debtor? || 4. DD: who is the debtor? || 5
+The bank. || Bank
+Five. In which year did the cheque truncation system begin? || 5. CTS: year? || 5
+In two thousand eight. || 2008
+## From memory
+The map is rolled up. Before we finish, let us check three things from memory. One. Which law is about payment systems? || Memory 1: law on payment systems? || 6
+The Payment and Settlement Systems Act. Two. What are the three parts of the nine digits on a cheque? || Memory 2: MICR: three parts? || 8
+City, bank, branch. And the last one. Which two systems does RBI run itself? || Memory 3: run by RBI itself? || 6
+NEFT and RTGS. || NEFT · RTGS
+While we talked, Mallanna's son has called. The money is here, father. Lokesh had sent it, between two sentences. Mallanna looks at his red line, and does not know what to do with it. || M: centre "B13: roads of money" · "PSS Act 2007: RBI permits, directs; s. 25 no funds = offence" · "NPCI: RBI + IBA, 2008, not-for-profit: UPI, IMPS, RuPay, NACH; NEFT and RTGS = RBI" · "IFSC 11 · MICR 9 · SWIFT 8/11 · MMID 7 · RRN 12 · LEI 20" · "DD: bank = debtor, 3 months, cash < Rs 50,000" · "CTS 2008 image · IMPS 2010 · UPI 2016" · "Loss: bank's fault 0 · own fault till reported · third party 3 working days"
+How did Lokesh do it so fast? Watch yourself the next time you pay with your phone. Which banks take part in it, although you only see one? || Homework: a payment by phone: who takes part, unseen?
+The red line stays on the map. Next to Pune, Mallanna writes the time. || Next: UPI and IMPS

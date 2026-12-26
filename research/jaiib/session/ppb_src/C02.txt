@@ -1,0 +1,96 @@
+# C02 · "The Cupboard with the Blinking Lights" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of C02 (LAN, WAN, hub, switch, router and the other devices)
+- Syllabus: C1.2 (LAN, WAN, networking devices, cables of a LAN).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Praveen (technician). Case: Jamb Commercial Bank, Selu: Komal, Kusum, Aniket.
+- Greeting / goodbye: fresh for C02.
+===
+## Opening
+There is a cupboard in Kadamba Bank that nobody opens. Today it is open, because the technician has come, and you may look in. Forty cables, and little green lights that blink like mad. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+Each time Keerthana presses a key, one of them blinks. You were asked which way her entry travels to the data centre. || Homework: from the branch to the data centre → by which way?
+It begins here, and it has two parts. A short way inside the branch, and a long way outside. || Inside the house · outside the house
+## Inside and outside
+All the computers of our branch are tied together, and to the printer too. That is a network. And because it stays in one building, it is a local one. || LAN = LOCAL AREA NETWORK: one branch, one building
+Local Area Network, L-A-N, LAN. Praveen, the technician, likes it. It is fast, it is cheap, and it belongs to us. || LAN: fast, low cost, private
+And why do we do it at all? Because then one printer is enough for eight people. And one copy of the files. || ADVANTAGE: sharing of printers, files, data · one backup
+It has disadvantages too. It ends at the wall. Somebody must look after it. And in a large building it costs money to keep it running. || LIMITS: small area · needs an administrator · upkeep in large buildings
+Now the long way. Our branch is tied to the data centre, five hundred kilometres away, and to all other branches. That is a Wide Area Network, WAN. || WAN = WIDE AREA NETWORK: cities, countries · branches ↔ data centre
+For that we cannot pull our own cable across the fields. We rent lines, or we use a satellite. || WAN: LEASED LINES · MPLS · satellite (VSAT) · VPN
+Between the two there is one for a city. A Metropolitan Area Network, M-A-N, MAN. || MAN = METROPOLITAN AREA NETWORK: one city or campus
+Two wires. One goes from Keerthana's desk to the printer. The other one goes from our branch to the branch in Ballari. Which one is LAN, and which one is WAN? || Desk → printer · Hosapete → Ballari → LAN? WAN? || 7
+The printer is on the LAN. Ballari is on the WAN. || LAN · WAN
+A manager says, the LAN lets us share data, that is a disadvantage. Is he right? || "Sharing data is a disadvantage of a LAN" → right? || 5
+No. That is its greatest advantage. || Sharing = advantage
+## The card and the cable
+Praveen pulls out a small circuit card from a computer. Without it the computer is alone. It is the network interface card, the N-I-C. || NIC = NETWORK INTERFACE CARD: joins a computer to the network
+It decides which language the computer speaks in the network. And it carries a number that no other card in the world has. || The LAN's protocol depends on the NIC · own hardware number: MAC ADDRESS
+This is the MAC address. MAC stands for Media Access Control. || MAC = MEDIA ACCESS CONTROL
+From the card goes a cable. It looks like a telephone wire, only thicker. Inside there are pairs of copper wires, twisted around each other. That is why it is called twisted pair. The older coaxial cable, a thick one like behind a television, is hardly used in an office network any more. || TWISTED PAIR cable, e.g. Cat 5e: the usual LAN cable
+On it the plug says Cat five e. It is good for one hundred metres, not more. After that the signal becomes weak. || Cat 5e: max 100 METRES for one piece
+And if the store room is one hundred and sixty metres away? Then you put something in the middle that makes the signal strong again. || Longer → something in between
+The common language in a branch network is called Ethernet. It is a technology, a way of speaking. It does not say how the cables are laid. || ETHERNET = LAN technology / standard, not a topology
+Must there be a cable at all? No. A printer, a laptop, a phone, even a smart thermostat can do it by radio. That is Wi-Fi. || WIRELESS: printer, PC, thermostat, all of them
+A new desk stands one hundred and thirty metres from the cupboard. Can a single Cat five e cable reach it? || 130 m, one Cat 5e cable → ? || 5
+No. It ends at one hundred metres. || Max 100 m
+## Three boxes that look the same
+In the cupboard there are flat boxes with rows of sockets for cables, called ports. Three of these boxes look almost alike. In past exams these three have come more than forty times. || HUB · SWITCH · ROUTER (asked over 40 times)
+The oldest one is the hub. You send a letter for our manager Gowri into it, and it copies the letter and throws it to all. || HUB: sends every signal to ALL ports (broadcast)
+All must look, and seven of them throw it away. And if two send at once, the letters crash into each other. || Hub: collisions · only one direction at a time (HALF-DUPLEX)
+It is not clever, it only knows electricity. So we say, it works on layer one, the physical layer. || HUB = LAYER 1, PHYSICAL layer
+Wait, what is a layer? Network engineers divide the work into seven layers, called the OSI model, like seven floors of a building. On the lowest floor there is only wire and current. The higher the floor, the cleverer the work. || OSI MODEL: 7 LAYERS, from the wire (1) up to the program (7)
+You need only the lowest three. || Layers 1, 2, 3
+The second one is the switch. It reads the number of the card, the MAC address, and gives the letter only to Gowri. || SWITCH: reads the MAC ADDRESS, sends ONLY to the right port
+No crash, and both sides can speak at once. With a hub, only one can speak at a time. The switch works on layer two, the data link layer. || SWITCH = LAYER 2, DATA LINK layer · full-duplex
+So today a branch buys switches, and no hubs. || In a branch LAN: SWITCH
+The third one stands at the door to the outside. It does not know Gowri. It knows other networks, and it finds the best way to them. That is the router. || ROUTER: connects DIFFERENT NETWORKS, finds the best path
+It does not look at the number of the card. It looks at another address, the I-P address. It says in which network somebody lives. || Router reads the IP ADDRESS
+It works on layer three, the network layer. || ROUTER = LAYER 3, NETWORK layer · full-duplex
+One throws to all. One gives to the right person. One finds the way to another network. In this order, who are they? || To all · to one · to another network → names? || 9
+Hub, switch, router. || Hub (1) · switch (2) · router (3)
+Somebody has written, a hub is cleverer and faster than a switch. Is that right? || "Hub better than switch" → right? || 4
+No, it is the other way round. || Switch is better
+## Five more helpers
+Besides these three boxes there are some smaller helpers, and Praveen has a few of them in his bag. Each one has only one job. || Five more devices
+This one makes a weak signal strong again. The repeater. || REPEATER: amplifies and sends on a weak signal (layer 1)
+You would need it on the way to the store room. || Beyond 100 m
+The next one joins two pieces of the same network. The bridge. || BRIDGE: joins two parts of ONE network (layer 2)
+Do not confuse it with the router. A bridge joins two parts of one network. The router joins two different networks. || Bridge: same network · router: different networks
+The language of a computer is digital, only ones and zeros. An old telephone line carries analog waves. This one turns the one into the other, and back. The modem. || MODEM = MODULATOR-DEMODULATOR: digital ↔ analog
+If two networks speak different languages, you need an interpreter. That is the gateway. || GATEWAY: translates between different protocols
+And the next one is a guard. It looks at everything that comes in, and throws out what is not allowed. The firewall. || FIREWALL: checks the traffic, blocks what is not allowed
+And one more name hides among them in the exam, and does not belong there. The hardware security module, H-S-M. It is a safe for secret keys, not a network device. || HSM = HARDWARE SECURITY MODULE: keeps secret keys, NOT a network device
+And a V-P-N, a virtual private network? That is not a box at all. It is a secret tunnel through the open internet. || VPN = VIRTUAL PRIVATE NETWORK: encrypted tunnel, amplifies nothing
+A signal gets weak over a long distance. Which device do you use: the modem, the repeater, or the firewall? || Weak signal → modem · repeater · firewall? || 5
+The repeater. || Repeater
+Two networks speak different languages. Which helper now? || Different protocols → ? || 5
+The gateway. || Gateway
+## Selu, Jamb Commercial Bank
+Now some practice. You could open such a cupboard yourself by now. Do it in Selu, where Komal of Jamb Commercial Bank waits for a technician who does not come. || Case: Jamb Commercial Bank, Selu · Komal
+The branch can print, and all its computers can see each other. But the data centre does not answer. Which box does she check first? || Q1. LAN works, no data centre → which box? || 7
+The router. It is the door to the outside. || Router / WAN link
+Her colleague Kusum found an old box in the attic. If one computer sends, the lights of all the others blink too. What is it? || Q2. All ports blink → ? || 6
+A hub. || Hub: broadcast
+Aniket, the clerk, says, the box must know the I-P address, then it is a switch. What does Komal answer? || Q3. "Switch works with the IP address" → ? || 6
+No. A switch reads the MAC address. The I-P address is for the router. || Switch: MAC · router: IP
+And the technician on the phone says, take out the network card, clean it, and put it back. What happens to the computer in the meantime? || Q4. Without the NIC → ? || 6
+It is cut off from the network. || No NIC, no network
+## Five questions, the way they come in the paper
+Five from the paper. One. On which layer does a router work? || 1. Router: OSI layer? || 5
+On layer three, the network layer. || Layer 3, Network
+Two. Which device turns digital into analog, and back? || 2. Digital ↔ analog? || 5
+The modem. || Modem
+Three. Which one is not a network device: switch, hub, gateway, or H-S-M? || 3. Not a network device: switch · hub · gateway · HSM? || 5
+The H-S-M. || HSM
+Four. Which cable is commonly used for a LAN: Cat five e, coaxial, or H-D-M-I? || 4. Usual LAN cable: Cat 5e · coaxial · HDMI? || 5
+Cat five e. || Cat 5e twisted pair
+Five. A hub. Can it send and receive at the same time? || 5. Hub: both directions at once? || 5
+No, only one after the other. || Half-duplex
+## From memory
+Praveen closes the cupboard. Before we finish, three quick recap questions. One. The three brothers, and on which layer each of them works? || Memory 1: three boxes, three layers? || 10
+Hub, one. Switch, two. Router, three. Second. How far does one piece of Cat five e go? || Memory 2: Cat 5e? || 4
+One hundred metres. And the last. Which address does the switch read, and which one the router? || Memory 3: two addresses? || 7
+The switch the MAC address, the router the I-P address. || MAC · IP
+Thimmaiah, our oldest clerk, explains it to our manager Gowri. Inside the branch everything goes to one box. It knows us by our cards. If something must go out, a second box finds the way. The old one shouted to everybody. A little like me, he says, before I had a telephone. || M: centre "C02: the network of a branch" · "LAN: one building · MAN: city · WAN: branches and data centre" · "NIC with MAC address · Cat 5e, 100 m · Ethernet = technology" · "Hub: layer 1, to all, half-duplex · switch: layer 2, MAC, to one · router: layer 3, IP, between networks" · "Repeater strengthens · bridge joins parts · modem digital ↔ analog · gateway translates · firewall guards" · "HSM is not a network device"
+All eight cables of our desks run to one box in the middle. Is that the only way to do it? We could also join them all to one long cable, or link them in a circle. || Homework: other shapes → which one is best for a bank?
+Praveen forgets his screwdriver on Gowri's desk. She puts it into the vault. Found property, she says. || Next: the shapes of a network

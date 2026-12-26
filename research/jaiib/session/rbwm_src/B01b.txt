@@ -1,0 +1,108 @@
+# B01b · "The lady with the umbrella" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · What a customer buys in a service; the five dimensions of SERVQUAL; the gaps; mystery shopping; equal service; money lost by fraud
+- Syllabus: B1.2 (customer expectations and service quality).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Fraud liability: rules in force till 31 Dec 2026; new rules from 1 Jan 2027 named.
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); a lady with a red umbrella; Venkatesh (blind, teaches music). Case: Shiriya Commercial Bank, Kumble: Vineetha, Mr Kamath.
+- Greeting / goodbye: fresh for B01b.
+===
+## Opening
+The lady with the red umbrella has been sitting in the hall of Bhadra Bank for forty minutes. She asks a small question, waits, looks at the clock, and writes something into a notebook. Sit down beside her, and pretend that you know nothing. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+You remembered a day when you were angry in some office. And I am quite sure, it was seldom the thing itself. It was the waiting, or a face, or an answer that nobody could understand. || Homework: the thing, or the treatment?
+That is just as true for a bank. Because what do we really sell? || What do we really sell?
+## You cannot touch it
+A buyer of shoes puts his foot in, walks up and down, and then he pays. Can you try on a fixed deposit? || Shoes: try, then pay
+No. You cannot touch a service, and you cannot try it before buying. The word is intangible. || A banking service is INTANGIBLE
+So the customer buys something else from us. A promise that he will be satisfied when he uses it. || The customer buys a PROMISE OF SATISFACTION
+And if he is not, he has six other banks in this street. That was not so thirty years ago. Then the customer had to be glad if we opened the counter. || Then: a seller's market
+Today it is a buyer's market. The buyer chooses, and the seller must run. || Now: a BUYER'S MARKET: much competition, similar products, easy to change
+And what does he expect? That it is quick, without mistakes, without hidden charges, and open at any hour. || Expects: SPEED · ACCURACY · TRANSPARENCY · any time, any channel · SECURITY
+And that a human being listens when something has gone wrong. || EMPATHY when something goes wrong
+Why is it harder to sell a savings account than a pair of shoes: because it costs more, or because you cannot see and try it before? || Savings account harder to sell than shoes: why? || 7
+Because the customer cannot see and try it before. He has to trust us. || Intangible → trust
+## Five letters
+Three researchers, Parasuraman, Zeithaml and Berry, asked many customers, what is good service? They got five answers. Their yardstick is called SERVQUAL, from service and quality. || SERVQUAL (Parasuraman, Zeithaml, Berry): FIVE dimensions of service quality
+The first letters give an English word, RATER. A rater is one who gives marks. That is just what the customer does. || R · A · T · E · R
+Let us look for the five here in the hall. The lady has asked Lokesh, our cashier, to add up her interest. He did it, and it was right. Yesterday also. || Right today, right yesterday
+You can depend on him. That is the R, reliability. || R = RELIABILITY: correct and dependable, each time
+Now she asks him about a senior citizen deposit. He knows the answer, he says it politely, and she believes him. That is the A, assurance. || A = ASSURANCE: staff who know their work, are polite, and can be trusted
+She looks around. The floor is clean, the board is readable, the app opens at once. All that you can see and touch. That is the T, tangibles. || T = TANGIBLES: rooms, machines, papers, the look of the app
+An old man cannot read the form. Rahmath gets up, sits next to him, and explains it in his own language. That is the E, empathy. || E = EMPATHY: caring attention to each customer
+And the second R. A customer complains that his card has been swallowed by the machine. And Lokesh gets up at once, and in five minutes it is solved. That is responsiveness. || R = RESPONSIVENESS: prompt help, quick solution of complaints
+So there are two Rs. The first asks, is it correct? The second asks, is it quick? || Reliability = CORRECT · responsiveness = QUICK
+A branch never makes a mistake in any account. But a complaint lies there for six weeks before somebody opens it. Which dimension is good, and which is bad? || No mistakes · complaints wait six weeks → good? bad? || 10
+Reliability is good, responsiveness is bad. || Reliability ✓ · responsiveness ✗
+## What is inside assurance?
+The paper likes to look into the A. Assurance has four parts. || ASSURANCE: four parts
+Competence, they know their work. Courtesy, they are polite and show respect. || 1. COMPETENCE · 2. COURTESY
+Credibility, you can believe them. And security, you have no risk and no doubt. || 3. CREDIBILITY · 4. SECURITY
+Three begin with a C. And because of that, there is always a fourth C in the options which does not belong. Communication. || COMMUNICATION ✗ not in assurance
+Communication belongs to empathy, which has three parts: access, being easy to reach, communication, and understanding the customer. || EMPATHY = ACCESS · COMMUNICATION · UNDERSTANDING the customer
+Before that, the three researchers had ten points. Then they packed them into these five. That is why Assurance and Empathy contain those sub-parts inside them. || Ten points became five
+A bank officer is polite, and customers trust what he says. Is that empathy or assurance? || Polite and trustworthy → empathy or assurance? || 6
+Assurance. Courtesy and credibility. || Assurance
+## Where does it break?
+The lady writes, the poster at the door says, account in ten minutes. I have been waiting for forty. || Poster: ten minutes · real: forty
+What she expected, and what she perceived, that is, what she really felt. Between the two there is a gap. In the model it is the fifth gap, and it is the one that the customer feels. || GAP 5 = EXPECTED service − PERCEIVED service
+Where does it come from? From four small gaps inside the bank. || Four gaps inside the bank cause it
+One. We do not know what people want. We think of cheap loans, and they think of short queues. That is the knowledge gap. || GAP 1: KNOWLEDGE (listening): we do not know what customers expect
+Two. We know it, but we made no rule for it. Nobody has written down how long a customer may wait. The standards gap. || GAP 2: STANDARDS (design): no proper standard
+Three. There is a rule, but we do not keep to it, because two people are on leave. The delivery gap. || GAP 3: DELIVERY (performance): the rule is not kept
+Four. The poster promises more than we can do. The communication gap. || GAP 4: COMMUNICATION: we promise too much
+Our poster says ten minutes, and our own rule book says thirty. Which of the four gaps is that? || Poster 10 minutes, own rule 30 → which gap? || 8
+The communication gap. We promise more than we planned to give. || Gap 4: over-promising
+## Who is the lady?
+At five to one she goes to the desk of Poornima, our manager, and shuts the umbrella. Good day, she says, I am not a customer. || "I am not a customer"
+Chethan, our new sales officer, turns pale. She was sent to test us, dressed like anybody. This is called mystery shopping. || MYSTERY SHOPPING: a tester who plays an ordinary customer
+She looks at how long it takes, how the staff behave, and if we tell the truth about charges. || Tests: time · behaviour · fair practice
+For years, an institution did this across the country, the Banking Codes and Standards Board of India, B-C-S-B-I, which existed from two thousand six until two thousand nineteen. || BCSBI (2006 to 2019) used mystery shopping to rate banks
+Chethan asks, but is it fair to come in secret? Poornima says, would you have been so friendly if you had known? || Why in secret?
+A tester tells the staff in the morning, today I am checking your service. Is that still mystery shopping? || Tester announced in the morning → mystery shopping? || 5
+No. The staff must not know it. || Must be incognito
+## The same service for everybody
+There is a line in her notebook with two stars. At eleven, Venkatesh was at the counter. He teaches music, and he is blind. || Venkatesh, music teacher, blind
+He asked for a cheque book. In many offices they tell such a customer, better not, it is dangerous for you. || "Better not"?
+Lokesh gave it to him, and he was right. RBI says, a visually impaired person gets every service that others get. || VISUALLY IMPAIRED customers: ALL facilities, no discrimination
+Cheque book, ATM card, internet banking, locker, loan, credit card. || Cheque book · ATM · internet banking · locker · loan · credit card
+Also cheques for other people, third-party cheques. || Also third-party cheques
+Is the bank allowed to refuse him internet banking for his own safety? || Refuse internet banking "for his safety"? || 5
+No. || Not allowed
+## If money has disappeared
+And one more line. A man came running in. Four thousand rupees are gone from my account, I did not do anything. What does he have to bear? || Rs 4,000 gone, not his fault
+Suppose the fault was neither with him nor with us, but somewhere else in the system. Then the time counts, from the day the bank's message reached him. || THIRD-PARTY BREACH: fault neither of the bank nor of the customer
+If he tells us within three working days, he loses nothing. || Reported within 3 WORKING DAYS → ZERO liability
+If he takes four to seven working days, he bears a part, but never more than a fixed limit. || 4 to 7 working days → limited liability
+For a basic savings account, the kind without a minimum balance, the limit is five thousand rupees. For other savings accounts, ten thousand. || BASIC SAVINGS account: max Rs 5,000 · OTHER SAVINGS: max Rs 10,000
+For large credit cards and ordinary current accounts, twenty-five thousand. || Credit card limit above Rs 5 lakh, other current accounts: max Rs 25,000
+These are the rules until the end of twenty twenty-six. A new one is already printed, and from January twenty twenty-seven it counts five calendar days. We look at it when we come to complaints. || From 1 JANUARY 2027: new rules, 5 CALENDAR days (issued, coming)
+A schoolteacher has an ordinary savings account. By the older rule, she told the bank on the fifth working day that nine thousand rupees were gone, without her fault. A clerk says, then you lose nothing at all. Is he right? || Ordinary savings, 5th working day → nothing to bear? || 9
+No. That holds only up to three working days. After that she can lose up to ten thousand, so here she bears the whole nine thousand. || 4 to 7 days: up to Rs 10,000
+## Kumble, Shiriya Commercial Bank
+Now some practice. This time you carry the umbrella. In Kumble you test a branch of Shiriya Commercial Bank, and Vineetha serves you. || Case: Shiriya Commercial Bank, Kumble · Vineetha
+She smiles, but she cannot tell you the rate for a two year deposit. Which part of assurance is missing? || Q1. Polite, but does not know → which part? || 7
+Competence. || Competence
+The chairs are broken, and the notice board is empty. Which dimension? || Q2. Broken chairs, empty board → ? || 6
+Tangibles. || Tangibles
+You complain, and Mr Kamath, the manager, solves it before your tea is cold. Which dimension? || Q3. Complaint solved at once → ? || 6
+Responsiveness. || Responsiveness
+His own rule says, each complaint gets an answer in two days. But in the drawer there are eleven from last month. Which of the four inner gaps is this? || Q4. Rule: two days · drawer: last month → which gap? || 9
+The delivery gap. The rule is there, and nobody keeps it. || Gap 3: delivery
+## Five questions, the way they come in the paper
+Now five quick questions, the way the exam asks them. One. What does a customer mainly expect when he buys a service that he cannot touch? || 1. Intangible service: main expectation? || 7
+A promise of satisfaction. || Promise of satisfaction
+Two. Competence, courtesy, communication, credibility. Which one is not a part of assurance? || 2. Which is NOT in assurance? || 6
+Communication. || Communication
+Three. Politeness and trustworthiness of the staff. Which dimension? || 3. Polite, trustworthy → ? || 5
+Assurance. || Assurance
+Four. How many dimensions does SERVQUAL have in the final model? || 4. SERVQUAL: how many dimensions? || 4
+Five. || Five
+Five. What do we call the gap between the expected and the perceived service? || 5. Expected − perceived = which gap? || 6
+Gap five, the customer's gap. || Gap 5
+## From memory
+The notebook is shut, so let us check three things from memory. One. Which word is made of the five first letters? || Memory 1: five letters? || 5
+RATER. Two. What are the three parts of empathy? || Memory 2: inside empathy? || 10
+Access, communication, and understanding the customer. And the last one. In which market do banks work today, a buyer's or a seller's? || Memory 3: today's market? || 5
+A buyer's market. || Buyer's market
+The lady stands up and gives us eight out of ten. Two are missing because of the forty minutes. But when it starts to rain, it is Lokesh who holds the door for her. She stops, and changes something in her notebook. || M: centre "B01b: service quality" · "Service = intangible → promise of satisfaction · buyer's market" · "RATER: reliability (correct) · assurance · tangibles · empathy · responsiveness (quick)" · "Assurance: competence, courtesy, credibility, security" · "Empathy: access, communication, understanding" · "Gaps: knowledge, standards, delivery, communication → gap 5" · "Mystery shopping, BCSBI 2006-19" · "Blind customers: all services" · "Fraud, no fault: 3 working days = zero; 4-7 = 5,000 / 10,000 / 25,000; new rule from 1 Jan 2027"
+For the next class, look into your bathroom. There is a bar of soap. What do you really buy with it, the soap, the smell, or the name on the paper? || Homework: a bar of soap: what do you really buy?
+Chethan takes the poster from the door. He writes thirty over the ten, and hangs it up again. || Next: what is a product?

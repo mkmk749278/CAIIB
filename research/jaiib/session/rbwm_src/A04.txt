@@ -1,0 +1,122 @@
+# A04 · "Shanta's paper bag" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · From gross profit to operating and net profit, for a shop and for a bank; margins; spread and burden; other income; steps 1 and 2 of the plan of A04
+- Syllabus: A4.6, A4.7 (operating profit and net profit; profit in banking).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Shanta (sweet shop). Case: Shalmala Commercial Bank, Sirsi: Farida, Mr Bhat.
+- Greeting / goodbye: fresh for A04.
+===
+## Opening
+It smells of cardamom at the loan desk of Bhadra Bank this morning. Shanta from the sweet shop is here, with a paper bag of peda and a paper bag full of bills. Take a peda, and take your calculator. || JAIIB Retail Banking & Wealth Management · Module A · May / June 2027
+At the end of our last class you were left with a question. Our branch has forty-five lakh of net interest income. Salaries, rent, bad loans and tax must still be paid. In which order do we take them away? || Homework: NII Rs 45 lakh → salaries, rent, bad loans, tax: which order?
+Chethan, our new sales officer, says, does the order matter? At the end the same amount is left. || Does the order matter?
+At the end, yes. But on the way down we stop twice, and each stop has a name. Mix up the order, and both names are wrong. First we do it for Shanta's shop, and then for our bank. || First for a SHOP, then for a BANK
+## Shanta's staircase
+Shanta sold sweets for fifty lakh last year. Milk, sugar and gas cost her thirty. What was left on the first step, the gross profit? || Sales 50 · COGS 30 → gross profit? || 9
+Twenty lakh. || GROSS PROFIT = 50 − 30 = Rs 20 lakh
+Now comes the running of the shop. The rent and the salaries, eight lakh. These are operating expenses. In the paper they are also called selling, general and administrative expenses, S-G and A. || OPERATING EXPENSES = rent, salaries, light, office = SG&A
+And there is one more, which nobody sees. Her big freezer cost ten lakh and will live for five years. So each year, two lakh of it are used up. That is depreciation, and it goes in here too. || DEPRECIATION: the freezer loses Rs 2 lakh a year → also an operating expense
+Eight and two are ten. Twenty minus ten? || 20 − 10 = ? || 7
+Ten lakh. That is the operating profit. Gross profit minus operating expenses. || OPERATING PROFIT = GROSS PROFIT − OPERATING EXPENSES = Rs 10 lakh
+It tells you how good the shop is as a shop, before the bank and the tax office take their part. That is why another name for it is E-B-I-T, earnings before interest and tax. || Operating profit = EBIT: earnings BEFORE interest and tax
+Now the bank and the tax office come. Interest on her loan, three lakh. Tax, two lakh. What does she keep? || 10 − 3 − 2 = ? || 9
+Five lakh. That is her net profit, the last line of the paper. || NET PROFIT = OPERATING PROFIT − INTEREST − TAX = Rs 5 lakh
+Because it stands at the very bottom, people call it the bottom line. It is what remains after every expense. || Net profit = the BOTTOM LINE
+A student writes, net profit is what we have before interest and taxes. Which profit has he really described? || "Before interest and taxes" → which profit? || 6
+The operating profit. Net profit always comes after interest and taxes. || Operating profit · net = AFTER interest and tax
+## From rupees to per cent
+Shanta wants to know if five lakh is good. So we turn it into a margin, and you know how, we divide by the sales. || Margin = profit ÷ SALES × 100
+Operating profit ten, sales fifty. What is the operating profit margin? || 10 ÷ 50 % = ? || 10
+Twenty per cent. || OPERATING PROFIT MARGIN = operating profit ÷ net sales × 100 = 20 %
+And the net profit margin, five by fifty? || 5 ÷ 50 % = ? || 9
+Ten per cent. Out of every hundred rupees that come over her counter, ten are hers. || NET PROFIT MARGIN (NPM) = net profit ÷ net sales × 100 = 10 %
+This last formula is the one that comes back most. Net profit, divided by sales, times a hundred. || NPM: asked again and again
+So let us do one whole staircase, step by step. A bakery. Sales eighty lakh, cost of goods fifty lakh. Gross profit? || Sales 80 · COGS 50 → gross profit? || 8
+Thirty. Operating expenses, with depreciation, are fourteen. Operating profit? || 30 − 14 = ? || 8
+Sixteen. Interest is four, and tax is four. Net profit? || 16 − 4 − 4 = ? || 8
+Eight lakh. And now the net profit margin, eight by eighty. How many per cent is that? || 8 ÷ 80 % = ? || 9
+Ten per cent. Four small steps, and none of them is hard. || 10 %
+## Three ways he makes it harder
+The sum itself stays the same. But the paper has three tricks. || Three tricks
+The first one. He gives you a number that you do not need. A firm has an operating profit of thirty thousand. Its cost of goods was one lakh, its sales were six lakh. What is the operating profit margin? || Operating profit 30,000 · COGS 1,00,000 · sales 6,00,000 → margin? || 18
+Thirty thousand by six lakh is five per cent. The cost of goods was only there to confuse you. It has been taken away already. || 30,000 ÷ 6,00,000 = 5 % · COGS: not needed
+The second trick. He writes the running costs one by one. Rent four thousand, office three thousand, others one thousand. You add them first, and then you take them away together. || Rent 4,000 + office 3,000 + others 1,000 = 8,000
+The third is crore and lakh in the same sum. Turn everything into lakh before you begin. Let us do that one. || Crore and lakh mixed → all into LAKH first
+A cement dealer had sales of four crore. The goods cost two and a half crore. In lakh, what is the gross profit? || 400 − 250 = ? || 12
+A hundred and fifty lakh. Operating expenses were ninety lakh. Interest and tax together thirty lakh. What is the net profit? || 150 − 90 − 30 = ? || 14
+Thirty lakh. And thirty by four hundred is seven and a half per cent. || Net profit Rs 30 lakh · NPM = 30 ÷ 400 = 7.5 %
+## Now our own bank
+Shanta has her loan. She closes the bag of bills, and then she asks, and you? Show me your staircase. Poornima, our manager, takes the sheet of the branch. || The branch's own staircase
+We begin with what we know. Interest earned, a hundred and twenty lakh. Interest paid to savers, seventy-five. || Interest earned 120 − interest paid 75
+That left forty-five, our net interest income. For a commercial bank, this interest on loans is the main source of profit. || NII = 45 · INTEREST ON LOANS = main source of a bank's profit
+Do you see the first difference? For Shanta, interest came at the end. For us, interest is the milk and the sugar. It is taken away right at the beginning. || Shop: interest at the END · bank: interest at the START
+Next, we add something that Shanta does not have. The fees from lockers, from insurance, from guarantees. Five lakh. We call it other income, or non-interest income. || + OTHER INCOME (non-interest income) 5
+Then we take away our running costs: salaries, rent, electricity, and computers. Twenty-eight lakh. || − OPERATING EXPENSES 28
+Forty-five plus five minus twenty-eight. What is our operating profit? || 45 + 5 − 28 = ? || 12
+Twenty-two lakh. || BANK: OPERATING PROFIT = NII + OTHER INCOME − OPERATING EXPENSES = Rs 22 lakh
+And now, what about the loans that will never come back? For those we put money aside. The accounts call this provisions and contingencies. And we pay income tax. Both come after the operating profit, never before it. || PROVISIONS (for bad loans) and TAX: AFTER operating profit
+Provisions seven lakh and tax five lakh. What is our net profit? || 22 − 7 − 5 = ? || 9
+Ten lakh. || BANK: NET PROFIT = OPERATING PROFIT − PROVISIONS AND CONTINGENCIES (with tax) = Rs 10 lakh
+Contingencies, by the way, are things that may happen, and that we prepare for. || Contingencies = things that may happen
+So this is the answer to the homework. First salaries and rent, then bad loans, then tax. || Salaries, rent → bad loans → tax
+In a bank, a clerk takes away the provision for bad loans first, and calls the result operating profit. What is his mistake? || NII − provisions = "operating profit"? || 7
+Provisions belong after the operating profit. || Provisions after operating profit
+## The margin of a bank
+For the margin, Shanta divided by her sales. What are the sales of a bank? Everything that comes in. The interest and the other income together. || Bank's "sales" = TOTAL INCOME = interest income + other income
+A hundred and twenty plus five is a hundred and twenty-five. Our net profit is ten. What is our net profit margin? || 10 ÷ 125 % = ? || 14
+Eight per cent. || Bank NPM = net profit after tax ÷ TOTAL INCOME × 100 = 8 %
+Many divide by the forty-five here. No. The whole income, before the savers are paid. || ÷ total income, not ÷ NII
+Now a long one, the longest that has been asked. We go slowly, all in crore. A bank has seven hundred of interest income, a hundred of other income, and it pays four hundred and fifty of interest. || Interest income 700 · other income 100 · interest paid 450
+Its operating expenses are two hundred. What is the operating profit? || 700 + 100 − 450 − 200 = ? || 20
+A hundred and fifty. Now provisions of fifty. What is left before tax? || 150 − 50 = ? || 6
+A hundred. The tax is twenty per cent of that. So what is the net profit? || 100 − 20 % = ? || 8
+Eighty crore. And for the margin, eighty by eight hundred, the total income. How many per cent? || 80 ÷ 800 % = ? || 10
+Ten per cent. The tax came last, on what was left after the provisions. || NPM = 10 % · tax on profit AFTER provisions
+## Spread and burden
+Head office has its own short way to say all this. Only two words. The first is the spread. Here it means an amount in rupees, the interest earned minus the interest paid. || SPREAD = interest income − interest expense (= NII)
+For us, forty-five. || Spread = 45
+The second is the burden. A burden is a load that you carry. We carry our running costs, and the fees help us to carry them. || BURDEN = non-interest EXPENSE − non-interest INCOME
+Running costs twenty-eight, fees five. How heavy is our burden? || 28 − 5 = ? || 8
+Twenty-three. And spread minus burden, forty-five minus twenty-three, is twenty-two. The same operating profit as before. || OPERATING PROFIT = SPREAD − BURDEN = 45 − 23 = 22
+So a manager can do two things about the load. Spend less, or earn more fees. || Lower burden: cut costs or raise fee income
+Another branch has a spread of sixty lakh, running costs of thirty-five, and fees of fifteen. What is its operating profit? || Spread 60 · costs 35 · fees 15 → operating profit? || 18
+The burden is twenty, so sixty minus twenty, forty lakh. || Burden 35 − 15 = 20 · 60 − 20 = Rs 40 lakh
+## What counts as a fee?
+Fees sound small, but the paper likes to sort them. Rahmath, from the loan desk, calls out, and Chethan answers, other income or not. || Other income, or not?
+Commission for selling an insurance policy. Yes. || Commission, brokerage: YES
+The fee for keeping somebody's shares safely, the custodial fee. Yes. || Custodial fees: YES
+And underwriting commission. A company sells new shares, and we promise, what nobody buys, we will take. For that promise we are paid. Also yes. || UNDERWRITING commission: YES
+Our treasury, the department that trades in bonds, sells one at a profit. Yes, that is other income too. || Profit from selling investments (treasury): YES
+Interest on a cash credit account, says Rahmath. And Chethan says, yes. Is he right? || Interest on a cash credit account → other income? || 6
+No. All interest on loans is interest income, including on a cash credit or an overdraft. || Interest on loans = INTEREST INCOME, not other income
+A bank has eight crore of commission, thirty crore of interest on loans, and four crore of treasury profit. How much is its non-interest income? || Commission 8 · loan interest 30 · treasury profit 4 → non-interest income? || 12
+Twelve crore. Eight and four. || 8 + 4 = Rs 12 crore
+## Sirsi, Shalmala Commercial Bank
+Now some practice. Same staircase, but in the hills. In Sirsi, Farida checks the papers of an areca nut trader for Shalmala Commercial Bank. || Case: Shalmala Commercial Bank, Sirsi · Farida
+His sales were two crore, and the nuts cost him one crore forty lakh. Rent, salaries and depreciation came to thirty lakh. What is his operating profit, in lakh? || Q1. 200 − 140 − 30 = ? || 18
+Thirty lakh. || Rs 30 lakh
+He paid six lakh of interest and four lakh of tax. First find the net profit, then divide by two hundred. What is his net profit margin? || Q2. (30 − 6 − 4) ÷ 200 → NPM? || 20
+Net profit twenty lakh, so ten per cent. || 20 ÷ 200 = 10 %
+Mr Bhat, her manager, now shows her the branch. Spread seventy lakh, burden forty. What is the operating profit? || Q3. Spread 70 · burden 40 → ? || 8
+Thirty lakh. || 70 − 40 = Rs 30 lakh
+He wants to reduce the burden without cutting staff. What can he do? || Q4. Lower burden without cutting staff → ? || 7
+Earn more fees, for example from insurance and lockers. || Raise non-interest income
+## Five questions, the way they come in the paper
+Five from the paper. One. Gross profit minus operating expenses. What is that? || 1. Gross profit − operating expenses = ? || 5
+Operating profit. || Operating profit
+Two. For the net profit margin of a bank, what do we divide the net profit by? || 2. Bank NPM: divide by ? || 6
+By the total income, interest and other income together. || Total income
+Three. Does depreciation come before or after the operating profit? || 3. Depreciation: before or after operating profit? || 6
+Before. It is an operating expense. || Before
+Four. Custodial fee, interest on a home loan, insurance commission. Which one is not other income? || 4. Which is NOT other income? || 6
+The interest on the home loan. || Interest on home loan
+Five. What is a bank's operating profit in two words, one minus the other? || 5. Operating profit = ? − ? || 7
+Spread minus burden. || Spread − burden
+## From memory
+The peda box is nearly empty, so let us check three things from memory. One. In a bank, what do we take away from the operating profit to reach the net profit? || Memory 1: operating profit − ? = net profit || 8
+Provisions and contingencies, and tax. Two. Operating profit nine lakh, interest two lakh, tax one lakh. What is a shop's net profit? || Memory 2: 9 − 2 − 1 = ? || 8
+Six lakh. And the last one. Which profit do people call the bottom line? || Memory 3: bottom line? || 5
+The net profit. || Net profit
+Shanta folds her paper bag to use it again. So I earn five lakh, she says, and you in this whole branch only ten. Shall I give you a loan? || M: centre "A04: down the staircase" · "Shop: sales − COGS = gross → − operating expenses, depreciation = operating (EBIT) → − interest, tax = net" · "Margins ÷ sales" · "Bank: NII + other income − operating expenses = operating → − provisions, tax = net" · "Bank NPM ÷ total income" · "Spread − burden = operating profit · burden = expenses − other income" · "Other income: commission, custodial, underwriting, treasury · NOT loan interest" · "Crore → lakh first"
+A thought for the evening. Our branch could earn more if it lent out every rupee of its deposits. Why does no bank in the world do that? || Homework: why does no bank lend out every rupee?
+Chethan finds the last peda, breaks it in two, and gives one half to Rahmath. Net of tax, he says. || Next: the other yardsticks of a bank

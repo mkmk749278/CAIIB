@@ -1,0 +1,84 @@
+# B18b · "A House in Velu's Street" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B18 (home, education, personal and consumer loans)
+- Syllabus: B14.2, B14.3, B14.4 (home loans, personal loans, consumer loans).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Velu and his mother Chellamma, Anasuya (nurse). Case: Morna Commercial Bank, Balapur: Harshada, Mr Deshmukh, Nilofer, the Patils.
+- Greeting / goodbye: fresh for B18b.
+===
+## Opening
+There is a green door, a tap that drips, and a price. Velu's mother Chellamma has come by night bus, only to knock on the walls of this house in Hosapete. Knock too. Thimmaiah, our clerk from Kadamba Bank, is already knocking. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+It costs twenty-three lakh. Velu has three. You were asked if a bank would give him twenty. || Homework: house Rs 23 lakh · own money Rs 3 lakh → loan of Rs 20 lakh?
+It could, as far as the house goes. RBI draws the line at twenty lakh seventy thousand. Where does that number come from? || Yes · the limit here is Rs 20.7 lakh
+## How much of the house?
+A bank never lends the whole price. We divide the loan by the value of the house. That is the loan to value, the L-T-V. || LOAN TO VALUE (LTV) = LOAN ÷ VALUE of the house × 100
+Small loans may be closer to the price. For a loan up to thirty lakh, ninety per cent. So ten per cent must be his own money. || Loan up to Rs 30 LAKH: LTV max 90 % · own margin 10 %
+Above thirty, up to seventy-five lakh, eighty per cent. || Above 30, up to Rs 75 LAKH: max 80 %
+And above seventy-five lakh, seventy-five per cent. || Above Rs 75 LAKH: max 75 %
+Ninety per cent of twenty-three lakh. What is that? || 90 % × Rs 23 lakh = ? || 7
+Twenty lakh seventy thousand. || Rs 20.7 LAKH
+And if Velu asks for twenty-one? Then the L-T-V would be a little over ninety-one per cent, and our manager Gowri has to say no. || 21 ÷ 23 × 100 = 91.30 % → over 90 %, not allowed
+A flat costs fifty lakh, and the buyer wants forty. Which L-T-V is it, and is it allowed? || Loan 40 lakh · flat 50 lakh → LTV? allowed? || 10
+Eighty per cent, and yes. || 80 % → allowed (30 to 75 lakh)
+What is included in the price? The house and the land. The stamp duty and the registration are not included. Velu pays these from his own pocket. || STAMP DUTY, registration, documents: NOT part of the value
+Only for a low-cost house up to ten lakh rupees can they be included in the cost. || Exception: house costs up to Rs 10 LAKH
+We use the same idea for gold and for cars too, only with other numbers. || LTV is used for HOUSING, GOLD and VEHICLE loans
+## A house that is not there yet
+Chellamma whispers, my cousin builds one himself, it would be cheaper. Then the bank pays step by step. When the floor is there, one part. When the roof is there, the next. || House under construction: money in STAGES of construction
+There were builders who wanted most of the loan before the first wall stood, eighty per cent now, twenty later. RBI has stopped that. || Upfront lump sum for unfinished houses (80:20 schemes): PROHIBITED
+And her cousin must sign that he builds only what the plan allows. When construction is finished, he brings the completion certificate within three months. || Undertaking: no violation of the SANCTIONED PLAN · COMPLETION CERTIFICATE within 3 MONTHS
+And how long can Velu get to repay the loan? Thirty years at the most, with most banks. || Maximum tenure usually 30 YEARS
+And if he wins a lottery and wants to close the loan tomorrow? If his loan is at a floating rate, which moves up and down with the market, he can prepay it with no penalty. || FLOATING rate, individual, not for business: NO prepayment / foreclosure charge
+A bank gave a man a home loan at a floating rate. After four years he repays the entire remaining loan from his savings. The bank charges two per cent for that. Is that allowed? || Floating home loan paid back early · 2 % charge → allowed? || 5
+No. || Zero
+## Which loan is the safest?
+Now look at the same home loan from the side of the bank. For every loan it must keep some of its own capital aside, in case it goes wrong. How much, depends on how risky RBI thinks such a loan is. That percentage is the risk weight. || RISK WEIGHT: how much capital a loan needs
+A home loan weighs the least of all. Thirty-five per cent, if it is up to seventy-five lakh and the L-T-V is up to eighty. || HOME LOAN: 35 % (loan up to Rs 75 lakh, LTV up to 80 %)
+Fifty per cent, if the loan is above seventy-five lakh, or if a loan up to thirty lakh has an L-T-V between eighty and ninety. || 50 %: above Rs 75 lakh · or up to Rs 30 lakh with LTV over 80 up to 90 %
+And the heaviest of the usual ones? The unsecured loan, where the bank holds no security, the personal loan. One hundred and twenty-five per cent. || PERSONAL LOAN, unsecured: 125 % (since Nov 2023, before: 100 %)
+Loans for studies and for cars lie between them. || Education, vehicle: in between
+Home, car, studies, personal. Which one has the lowest risk weight, and which one the highest? || Home · car · education · personal → lowest? highest? || 7
+The home loan the lowest, the personal loan the highest. || Home 35–50 % · personal 125 %
+## Loans for a life
+Anasuya, a nurse, has come along because she lives next door. She has three questions of her own. || Other loans for individuals
+My daughter will study in Mysuru. An education loan. Up to twenty-five lakh rupees it even counts for the priority sector. || EDUCATION LOAN: priority sector up to Rs 25 LAKH per person
+And I need a refrigerator. That is a consumer loan, for something like a fridge or a television. The bank mostly wants ten to twenty-five per cent from her own pocket. || CONSUMER LOAN: goods for the household, vehicle · margin usually 10 % to 25 %
+And money for my brother's wedding. There is no security behind it. That is a personal loan. We look only at her salary, and there is no margin, no share that she must bring herself. || PERSONAL LOAN: no security, repaid from SALARY · margin nil
+How long does a personal loan run? Not thirty years, mostly five to seven years. || Other retail loans: usually 5 to 7 YEARS
+A refrigerator, a wedding, a house. For which of the three does the bank ask for no margin? || Refrigerator · wedding · house → no margin? || 5
+For the wedding. || Unsecured personal loan
+## One page before the signature
+Before any of them signs, the bank must give each one a single page with all the costs, the Key Facts Statement. You know it from the lady with the oven. || KEY FACTS STATEMENT (KFS)
+Each statement carries its own unique reference number, and the offer stays valid for at least three working days. For a very short loan, under seven days, it is one working day. || Unique proposal number · valid 3 WORKING DAYS (loan of 7 days or more) · 1 working day (under 7 days)
+And the most important line on it is one single percentage figure. The interest, and all the costs, the fee, the insurance, the lawyer, put together. The annual percentage rate. || ANNUAL PERCENTAGE RATE (APR): interest + ALL charges in one yearly rate
+Two banks. One says nine per cent, and the annual percentage rate is eleven. The other one says ten, and it is ten and a half. Which loan is cheaper? || A: 9 %, APR 11 % · B: 10 %, APR 10.5 % → cheaper? || 7
+The second one. || Compare the APR
+## Balapur, Morna Commercial Bank
+There are houses in other towns too. In Balapur, by an old fort, Harshada at Morna Commercial Bank has a drawing of one on her desk. || Case: Morna Commercial Bank, Balapur · Harshada
+Mister Deshmukh wants to buy a house for one crore rupees. How much may she lend him at the most? || Q1. House Rs 1 crore → maximum loan? || 9
+Seventy-five lakh. Even with eighty per cent it would be eighty, and above seventy-five lakh only seventy-five per cent is allowed. || 75 % → Rs 75 lakh
+Nilofer's flat costs twenty lakh, and stamp duty and registration are one lakh more. On which sum does Harshada calculate? || Q2. Flat 20 lakh + duty 1 lakh → value for LTV? || 6
+On twenty lakh. || Rs 20 lakh
+The Patils are building a house. They have just dug the foundation, and they want all the money today. What does she say? || Q3. Only a hole so far, all the money today? || 5
+That the money comes in steps, as the walls go up. || Stage by stage
+And a young man wants three lakh for a trip to Goa, and has nothing to give as security. Which risk weight does the loan have? || Q4. Unsecured, for a trip → risk weight? || 5
+One hundred and twenty-five per cent. || 125 %
+## Five questions, the way they come in the paper
+Five from the paper. One. What is the highest L-T-V for a home loan of twenty-five lakh? || 1. Home loan Rs 25 lakh: max LTV? || 5
+Ninety per cent. || 90 %
+Two. For how many years at most do banks usually give a home loan? A: fifteen. B: twenty. C: thirty. || 2. Maximum tenure: A 15 · B 20 · C 30 years? || 5
+C. || 30 years
+Three. Which loan has the lowest risk weight: car, home, or personal? || 3. Lowest risk weight: car · home · personal? || 5
+Home. || Home loan
+Four. What does it cost to pay back a floating home loan early? || 4. Foreclosure charge, floating home loan? || 4
+Nothing. || Nil
+Five. What does a borrower repay a personal loan from? || 5. Repayment of a personal loan comes from? || 5
+From his salary. || Salary / cash flow
+## From memory
+The tap still drips, so let us check three things from memory. One. The three steps of the L-T-V? || Memory 1: LTV steps? || 9
+Up to thirty lakh, ninety. Up to seventy-five, eighty. Above, seventy-five. Second. When does the money come, if the house is not built yet? || Memory 2: under construction? || 5
+In stages, with the work. And the last. What is in the annual percentage rate, besides the interest? || Memory 3: APR = interest + ? || 5
+All the costs. || All charges
+Chellamma has understood it, and she explains it to the owner of the house. The bank gives nine parts, and my son gives one. He pays the stamp duty himself. He has thirty years for it, and if he is faster, that is free. A house is the best security, a wedding is the worst. And before he signs, they must show him one page. || M: centre "B18b: loans for people" · "LTV: up to 30 lakh 90 % · 30–75 lakh 80 % · above 75 % · stamp duty not counted (except up to 10 lakh)" · "Construction: in stages · certificate in 3 months · 30 years · floating: no foreclosure charge" · "Risk weight: home 35 / 50 · personal 125" · "Education: priority up to 25 lakh · consumer margin 10–25 % · personal: salary, no margin · 5–7 years" · "KFS 3 working days · APR"
+You heard a word today, priority sector. The daughter's loan counts for it, the wedding does not. Who decides that? And how much of its money must a bank lend to such people? || Homework: priority sector → who belongs to it? how much must a bank lend?
+Thimmaiah has repaired the tap with a rubber band. Now it is worth twenty-three lakh, he says. || Next: the priority sector

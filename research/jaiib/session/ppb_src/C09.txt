@@ -1,0 +1,99 @@
+# C09 · "What the Bank Knows about Puttamma" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of C09 (data warehouse, ETL, data mart, data lake, data mining)
+- Syllabus: C1.5 (data warehousing, data mining, OLTP and OLAP).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Puttamma (flour mill). Case: Teesta Commercial Bank, Rangpo: Pema, Bimala, Passang.
+- Greeting / goodbye: fresh for C09.
+===
+## Opening
+Every Tuesday, forty kilos of wheat. Every Diwali, two thousand rupees for lamps. Each March, a school in Ballari. You are reading a life, line by line, and it is only a bank statement. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+It is Puttamma's. She sits next to you and is a little frightened. You were asked how much a bank knows about its people, and who may see it. || Homework: how much data does a bank have, and who may see it?
+A great deal. Who may see it is the subject of the next lesson. First we go down into the store, and look at how all that is kept. || First: how data is stored and used · next: who may see it
+## The counter and the store
+Our manager Gowri has a question for the core banking system. Did our customers save more before Diwali in the last ten years? She types it in. And at the counter Keerthana's screen freezes. || One system for both → slow
+The bank's computer system has two kinds of work, and they disturb each other. || Two kinds of processing
+The first is what happens at the counter. A deposit, a withdrawal, thousands in one minute, each one tiny. That is O-L-T-P, Online Transaction Processing. || OLTP = ONLINE TRANSACTION PROCESSING: daily entries, real time → CORE BANKING
+The second is a question over many years. It is slow and deep. That is O-L-A-P, Online Analytical Processing. || OLAP = ONLINE ANALYTICAL PROCESSING: questions over old, collected data → trends, decisions
+These two should not share one machine. So the bank takes a copy of the old data, and brings it into a building of its own. The data warehouse. || DATA WAREHOUSE: central store of historical data
+There you may ask as long as you like, and nobody at the counter waits. || Aim: reports, trends, MANAGEMENT DECISIONS
+A withdrawal of five hundred rupees. A study of ten years. Which one is O-L-T-P, and which one is O-L-A-P? || Withdrawal · ten-year study → OLTP? OLAP? || 8
+The withdrawal is O-L-T-P, the study is O-L-A-P. || OLTP · OLAP
+Someone writes, data warehouses are built for O-L-T-P. Is he right? || "Warehouse is made for OLTP" → right? || 4
+No. For O-L-A-P. || Warehouse = OLAP
+## Four things about this store
+So what makes this store different from any other computer? Four properties, and the paper has asked for them more than thirty times. || DATA WAREHOUSE: 4 PROPERTIES
+The shelves are not sorted by counters, but by subjects. Customers here, loans there. It is subject-oriented. || 1. SUBJECT-ORIENTED: by customer, product, loan
+In one branch they write M and F, in the other one male and female. Here everything is brought into one form. It is integrated. || 2. INTEGRATED: one common format from many sources
+Each thing has its date, back over many years. It is time-variant. || 3. TIME-VARIANT: history over time
+And what is in there, stays in there. Nobody writes over it. It is non-volatile. || 4. NON-VOLATILE: not changed, not overwritten
+Volatile means that it disappears easily, like petrol from an open can. So a warehouse is the opposite of that. || VOLATILE ✗
+Subject-oriented, integrated, volatile. Which one does not belong to a warehouse? || Subject-oriented · integrated · volatile → wrong? || 5
+Volatile. || Non-volatile is right
+Puttamma changed her address in twenty nineteen. The core banking knows only the new one. In the warehouse both are there. Which property is that? || Old and new address both kept, with dates → property? || 6
+Time-variant. || Time-variant
+## How it gets there
+But Puttamma's new address was typed at our counter. How did it get into the warehouse? Each night the data travels there from core banking, like a caravan, in three steps. || ETL: three steps
+First, the data is taken out. That is extract. || E = EXTRACT: take data out of core banking, cards, channels
+Second, it is cleaned. Duplicates are thrown out, and M becomes male. That is transform. || T = TRANSFORM: clean, remove doubles, one format
+Third, it is put on the shelf. That is load. || L = LOAD: write into the warehouse
+So E, T, L. Extract, transform, load. || ETL = EXTRACT, TRANSFORM, LOAD
+Some banks do it the other way round. They load everything first, and clean it later, inside. Then the letters are E, L, T. || ELT = EXTRACT, LOAD, TRANSFORM: loaded raw, changed inside the store
+In which step does M become male? || M → male: which step? || 5
+In the second one, transform. || Transform
+E-T-L brings the data in, and O-L-A-P puts questions to it. Which of the two comes first? || ETL or OLAP first? || 4
+E-T-L. || First load, then analyse
+## A shop, a store and a lake
+One big warehouse serves the whole bank. But the loan department says, we need only our own shelf. So it gets a small store of its own, only with loans. That is a data mart. || DATA MART: small part for ONE department
+And then there is a lot of data that does not fit neatly on any shelf. The voice of Puttamma on the telephone, the picture of a cheque, her long message about a wrong entry. || Voice, pictures, messages = UNSTRUCTURED data
+All of that is poured in raw and unfiltered, just like water flowing into a lake. That is a data lake. || DATA LAKE: RAW data, structured AND unstructured, in its original form
+Computer programmes that learn from voices and pictures take their raw data from this lake. || Use: big data, real-time analysis, machine learning
+So a warehouse is clean and sorted. A mart is one small corner of it. And the lake holds everything, raw. || WAREHOUSE clean, whole bank · MART one department · LAKE raw, everything
+The treasury wants only its own figures. Another department wants recorded calls and photos. Which of the two goes to a data mart, and which to the data lake? || Only treasury figures · calls and photos → where? || 8
+The first one in a data mart, the second one in the data lake. || Data mart · data lake
+## Digging for gold
+Now we have the data, clean in the warehouse and raw in the lake. But a full store alone is not enough. Somebody must find something useful in it. Somebody must find something in it. || Data ≠ knowledge
+Gowri lets a machine search in it. It finds something that nobody had asked for. People who buy wheat on Tuesdays and pay a school in March almost always pay back their loans. || Hidden pattern found
+That is data mining. You dig in a great heap of data, and find hidden patterns. || DATA MINING: statistics + machine learning find HIDDEN PATTERNS
+Banks use it for four things. Who is good for a loan? Which payment smells of fraud? || CREDIT SCORING · FRAUD / money-laundering alerts
+Who will leave us soon? And who could need one more product? || CHURN prediction · CROSS-SELLING
+So the warehouse is the mine, and mining is the digging. || Warehouse = storage · mining = analysis
+For the exam, remember one committee name here. Who recommended data warehouses and data mining to our banks? The Vasudevan Committee, in nineteen ninety-nine. || VASUDEVAN COMMITTEE, 1999: data warehousing and data mining in banks
+Do not mix him up with Rangarajan. His committee brought the first computers into the branches. || Rangarajan 1983 / 1988: computers in branches
+A bank's system discovers that customers who call twice in a week often close their account. Is that data warehousing, or data mining? || Hidden pattern in calls → warehousing or mining? || 5
+Data mining. || Data mining
+## Can we trust it?
+All this digging helps only if the numbers are true. What if somebody in the data centre changes one zero? Then a good customer looks like a bad one, and the bank makes the wrong decision. || Wrong data → wrong decisions
+So the data must stay accurate, complete, and consistent, from the first day to the last. That is data integrity. || DATA INTEGRITY: accurate, complete, consistent, not changed without permission
+It does not mean secret. That is confidentiality. Integrity means unspoiled. || Integrity = unspoiled · confidentiality = secret
+A file reached us with two lines missing, even though nobody read it. What was hurt: confidentiality, or integrity? || Two lines missing, nobody read it → what is hurt? || 6
+Integrity. || Data integrity
+## Rangpo, Teesta Commercial Bank
+Now some practice, up in the mountains. In Rangpo, where the lorries wait for the bridge, Pema of Teesta Commercial Bank has four questions on her desk. || Case: Teesta Commercial Bank, Rangpo · Pema
+Bimala, her senior, wants to ask the core banking system itself how loans have grown in the last fifteen years. What does Pema propose? || Q1. 15-year question → where to ask? || 6
+To ask the data warehouse. Otherwise the counters freeze again. || Warehouse (OLAP)
+Passang sends a list of customer names, some in capitals, some with full stops, some repeated twice. In which step is that cleaned up? || Q2. Doubles, different spellings → step? || 5
+In the transform step. || Transform
+The card department wants a small store only for cards. What is that called? || Q3. Store for one department → ? || 5
+A data mart. || Data mart
+And somebody proposes to delete everything in the warehouse that is older than one year. Which property would he break? || Q4. Delete old data → against which property? || 7
+Non-volatile. Nothing that is stored there is deleted or written over. || Non-volatile
+## Five questions, the way they come in the paper
+Five from the paper. One. What does E-T-L stand for? || 1. ETL = ? || 5
+Extract, transform, load. || Extract, Transform, Load
+Two. For which processing is core banking made? || 2. Core banking: OLTP or OLAP? || 4
+For O-L-T-P. || OLTP
+Three. Where is raw data stored, including pictures and voice recordings? || 3. Raw data, also unstructured? || 4
+In the data lake. || Data lake
+Four. Which committee recommended data warehousing? || 4. Data warehousing: committee? || 5
+The Vasudevan Committee. || Vasudevan Committee
+Five. Finding hidden patterns in a large amount of data. What is that called? || 5. Hidden patterns in large data? || 5
+Data mining. || Data mining
+## From memory
+The statement goes back into its envelope, and now three quick things to remember. One. What are the four properties of a data warehouse? || Memory 1: four properties? || 11
+Subject-oriented, integrated, time-variant, non-volatile. Second. Warehouse, mart, lake. Which one is only for one department? || Memory 2: one department? || 4
+The mart. And the last. What does integrity mean? || Memory 3: data integrity? || 6
+That the data is accurate, complete, and unspoiled. || Accurate, complete, consistent
+Puttamma has listened with her mouth open. So each night a caravan takes my wheat out of the shop, she says, washes it, and puts it on a shelf. There it stays. And then somebody digs, and finds out that I am honest. They could have asked me. || M: centre "C09: data of a bank" · "OLTP: counter, core banking · OLAP: questions, warehouse" · "Warehouse: subject-oriented, integrated, time-variant, non-volatile · Vasudevan Committee 1999" · "ETL: extract, transform, load · ELT: load first" · "Mart: one department · lake: raw, also unstructured" · "Mining: hidden patterns, credit, fraud, churn, cross-selling" · "Integrity: accurate, complete, consistent"
+But then she gets up. And now another bank calls me, and it already knows what I earn. Who has told them? May they do that? || Homework: may a bank show my data to another one?
+She leaves a small bag of flour on the table. Extract, says our clerk Thimmaiah, and carries it home. || Next: consent, fintech and open banking

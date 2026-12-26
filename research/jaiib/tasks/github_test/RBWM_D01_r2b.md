@@ -102,7 +102,7 @@ One crore and fifty lakh.
 
 Poornima also asks what is left over at the end of each month, and whether she has enough insurance.
 
-And one thing comes before any investment, an emergency fund. It holds the expenses of three to six months, and she must be able to get at it at once.
+And one thing comes before any investment, an emergency fund. It holds the expenses of three to six months, and she must be able to take it out at once.
 
 She spends forty thousand rupees a month. How much should be in her emergency fund, at least and at most? (pause 9 seconds)
 
@@ -110,7 +110,7 @@ At least one lakh twenty thousand, and at most two lakh forty thousand.
 
 Before the plan, Poornima must know one more thing. How much risk can Vanajakshi take? These are really two questions.
 
-First, if she loses a quarter of the money, can she still pay for her life? That is her risk capacity. You can calculate it.
+First, if she loses a quarter of the money, can she still meet her living expenses? That is her risk capacity. You can calculate it.
 
 Second, if she loses a quarter, can she still sleep? That is her risk tolerance. It is a feeling.
 
@@ -128,7 +128,7 @@ What she needs in three to five years goes into a mix of shares and bonds, a hyb
 
 And what has more than five years can go into shares, and grow.
 
-Because in ten years a bad year can be made good. In one year it cannot.
+Because over ten years, a bad year in the market can recover. In one year, it cannot.
 
 A father needs money for his daughter's wedding in eighteen months. Should it be in shares, or in a deposit? (pause 5 seconds)
 
@@ -154,7 +154,7 @@ Mr Fonseca, the manager, says, offer him our new fund at once. What should she d
 
 Ask about his situation and his goals.
 
-The dentist also has a house worth seventy lakh, and a loan of twenty-five lakh. What is his net worth? (pause 9 seconds)
+Along with his forty-five lakh in savings, the dentist has a house worth seventy lakh, and a loan of twenty-five lakh. What is his net worth? (pause 9 seconds)
 
 Ninety lakh.
 

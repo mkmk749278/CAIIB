@@ -1,0 +1,104 @@
+# C11 · "The Lady with the Torch" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of C11 (IS audit, audit trail, committees, honeypot, biometrics, keys, digital signature)
+- Syllabus: C7.4, C7.5, C7.6, C7.8, C8.1 (information system audit, security governance, cryptography, digital signature).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Bhargavi (information systems auditor). Case: Dihing Commercial Bank, Digboi: Moushumi, Bhupen, Nabin.
+- Greeting / goodbye: fresh for C11.
+===
+## Opening
+She does not say good morning, she says, please touch nothing. Then the lady lights her torch, looks under the desk at our cables, and writes something down. Better lift your feet. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+It is Bhargavi, and she rattles at our doors. Not at the vault door, but at the doors inside the computer. || INFORMATION SYSTEMS AUDITOR
+You were asked who checks the computers of a bank, and to whom that person reports. Now you see her at work. || Homework: who checks the computers of a bank, and to whom does he report?
+## What does she want?
+Before she came, the bank gave her an audit mandate. That is a letter that says what she will check, for how long, and who must help her. Without it she would not be allowed to touch a mouse. || LETTER OF AUDIT (engagement letter): objective, scope, duties, time · BEFORE the audit
+Her work is an information systems audit, an I-S audit. She collects evidence, and then she judges. || IS AUDIT: collects and evaluates EVIDENCE on computer controls
+She has two questions. Is everything safe? And do the systems do their work well, for the money that they cost? || 1. Assets and data SAFE? · 2. Resources used EFFICIENTLY and effectively?
+She does not repair anything, and she builds nothing. The one who builds the wall should not judge the wall. || NOT her work: designing or installing systems
+And is the aim different from the old paper audit? No. The aim stays the same, only the method changes. || Aim of audit is the SAME, manual or computer
+An auditor finds a hole in the system, sits down, and mends it himself. Was that his work? || IS auditor repairs the system → his work? || 5
+No. He reports it, others mend it. || Evaluate, not build
+## Three ways to look
+So how does she collect her evidence? There are three ways. The first is the easiest. You look at what goes in and what comes out, and you do not open the box. That is auditing around the computer. || AROUND the computer: only input and output, black box
+For our core banking that is not enough. So she looks into the box, and checks how it calculates. That is auditing through the computer. || THROUGH the computer: tests the programme and its checks
+And sometimes the computer is her helper. Her own audit software reads all entries of a year in one night, and shows her the strange ones. That is auditing with the computer. || WITH the computer: audit software (CAAT) checks ALL entries
+Bhargavi gives the system a false entry on purpose, and checks whether it refuses. Around, or through the computer? || Test entry to see if it is refused → around or through? || 5
+Through. || Through the computer
+## Footprints
+To look through the computer, she needs to see what happened inside it. So she asks one question. On the ninth of May somebody changed Basappa's address. Who was that? || Who changed it?
+Our officer Keerthana does not remember. But the system does. It has written down each step, who, when, and at which desk. || AUDIT TRAIL
+That is an audit trail. Footprints in the snow, one after the other, from the beginning to the end. || AUDIT TRAIL: record in order of TIME, from start to result
+It records four things: the user, the terminal, the time, and what he did. || USER ID · TERMINAL · TIME STAMP · ACTION
+It does not record how busy the machine was. That interests the technician, not the auditor. || NOT in it: CPU USAGE
+User number, time, load of the processor. Which one is not in an audit trail? || User ID · time · CPU usage → not in the trail? || 5
+The load of the processor. || CPU usage
+And to whom does she report? Not to the head of the computer department. He would be judging himself. She reports to the Audit Committee of the Board. || Reports to: AUDIT COMMITTEE OF THE BOARD (ACB), NOT to the head of IT
+Once a year this committee looks at the rules for her work. || ACB reviews the IS audit policy every YEAR
+## Who sits at the top?
+The audit committee only checks. Who makes the rules for the computers in the first place? On the wall of the head office there is a chart with three names. || GOVERNANCE: three bodies
+On top a committee of directors, the IT Strategy Committee. It has at least three directors, and the chairman must really understand computers. || IT STRATEGY COMMITTEE (Board level): at least 3 directors, independent chairman with 7 years of IT experience, every quarter
+Below it the Information Security Committee. It must be led by somebody from risk management, and not from the computer department. || INFORMATION SECURITY COMMITTEE: headed from RISK MANAGEMENT
+And then one person, the C-I-S-O, whom you know already. The Chief Information Security Officer. || CISO: CHIEF INFORMATION SECURITY OFFICER
+He cannot work under the head of the computer department either, and he cannot have any business targets. A watchman must not get his wages from the man whom he watches, says our clerk Thimmaiah. || CISO does NOT report to the head of IT · no business targets
+Where do such rules come from? From a committee of RBI, led by G. Gopalakrishna. It wrote them in twenty ten. || G. GOPALAKRISHNA COMMITTEE (2010): information security, cyber fraud
+Among other things it said, each bank needs a separate department for information security. And all data should be classified by how secret it is. || Separate security function · CLASSIFY data by how sensitive they are
+One paper gave a list, and asked which advice did not come from this committee. Look for the option that makes the bank less safe. Pen drives for everybody, for example. No committee would write that. || NOT a guideline: access for an INDEFINITE period · unrestricted use of media
+Access rights that never end, data sorted by secrecy, a separate security department. Which one is not from that committee? || Access for ever · classify data · separate function → not a guideline? || 6
+Access rights that never end. || Access must be limited in time
+## A pot of honey
+Rules keep honest people honest. For a thief you need something else, a trap. At ten o'clock Bhargavi laughs for the first time. On our network there is a server with the name, salaries of directors. And it is empty. || An empty server with a tempting name
+It is a trap, a honeypot. A pot of honey for thieves. Anyone who goes there is a thief, because nobody honest has any business there. || HONEYPOT: decoy system to attract attackers
+While he looks around, we watch him. How does he come, what does he do? And our real machines are left alone. || Detects early · turns attacks away · teaches us their tricks
+One trap is not enough, so another programme collects the security alerts from every server and every branch, in one room full of screens. It is called S-I-E-M. || SIEM = SECURITY INFORMATION AND EVENT MANAGEMENT: collects and connects all logs
+Security Information and Event Management. The I is information, not incident. They ask that letter. || I = INFORMATION · E = EVENT
+If someone puts an empty server with a tempting name on the network as a trap, what has he built? || Empty tempting server → ? || 4
+A honeypot. || Honeypot
+## Something that you are
+The trap catches strangers. But at our own desks, how does the computer know who is really sitting there? Next to Keerthana's keyboard there is a fingerprint scanner. Why, asks Bhargavi, is that better than a password? || BIOMETRIC
+A password is something you know. A card is something you have. But your finger is you. || Know: password · have: card · ARE: biometric
+This is biometrics, and there are two types. Physiological, the body itself: finger, eye, face, voice. || PHYSICAL: fingerprint, iris, retina, face, voice
+And behavioural, the habit: how somebody signs, or how fast he types. || BEHAVIOUR: signature movement, typing rhythm
+But there is one disadvantage. If somebody steals your password, you make a new one. You cannot create a new fingerprint. || Cannot be changed if stolen
+How somebody types on a keyboard, is that a biometric too? || Typing rhythm → biometric? || 4
+Yes, a behavioural one, based on habit. || Behavioural
+## Two keys
+A finger works at the desk. But what if the two people are five hundred kilometres apart? Our manager Gowri sends an electronic message to the head office. How do they know that it is really from her? The answer is called public-key cryptography. || Who really sent it?
+Gowri has two keys made as a pair, and what one key locks, only the other key can unlock. || KEY PAIR: PRIVATE + PUBLIC key (asymmetric cryptography)
+One of them she shows to nobody. The private key. The other one everybody may have. The public key. || PRIVATE: secret, only the owner · PUBLIC: for everybody
+She signs with her private key. The head office checks with her public one. If it fits, the letter is from her. || SIGN with the PRIVATE key · CHECK with the PUBLIC key
+That is a digital signature. And it holds before a court, the Information Technology Act of two thousand says so. || DIGITAL SIGNATURE: IT Act, 2000, Section 3
+Can she say next week, that was not me? No. Nobody else has her key. That is called non-repudiation. || NON-REPUDIATION: the sender cannot DENY it later
+And the other way round? If the head office wants to write something secret to her, it locks it with her public key. Only her private one opens it. || SECRET message to her: lock with her PUBLIC key, she opens with her PRIVATE key
+Gowri signs a report. With which key does she sign, and with which one do they check it? || Sign with? check with? || 7
+She signs with the private one, they check with the public one. || Private · public
+A customer orders a payment with his digital signature, and denies it later. Which principle stops him from denying it? || He denies it later → principle? || 5
+Non-repudiation. || Non-repudiation
+## Digboi, Dihing Commercial Bank
+Now some practice. Turn off the torch, and come to Digboi, where they have pumped oil for more than a hundred years. Moushumi audits Dihing Commercial Bank today, and nobody offers her tea. || Case: Dihing Commercial Bank, Digboi · Moushumi
+Bhupen, the head of the computer department, says, give me your report, then I shall decide what goes to the Board. What does she answer? || Q1. Report through the head of IT? || 6
+No. It goes to the Audit Committee of the Board. || ACB, independent
+Nabin wants to know who changed a limit on Sunday at two in the night. Where does Moushumi look? || Q2. Who changed it at 2 AM? → look at? || 5
+In the audit trail. || Audit trail
+The C-I-S-O of this bank also has a target, two hundred new cards a month. Is that allowed? || Q3. CISO with a sales target → ? || 5
+No. He may have no business targets. || No business targets
+And someone signs his electronic messages with his public key. What is wrong? || Q4. Signs with the public key → wrong? || 6
+Everybody has that one. He must use the private key. || Private key signs
+## Five questions, the way they come in the paper
+Five from the paper. One. Does an information systems audit design new systems? || 1. IS audit designs systems? || 4
+No. || Evaluates controls
+Two. A trap server that attracts attackers. What is it called? || 2. Trap server → ? || 4
+A honeypot. || Honeypot
+Three. What does the E in S-I-E-M stand for? || 3. SIEM: E = ? || 5
+For event. || Security Information and EVENT Management
+Four. Which key do you keep secret? || 4. Which key is secret? || 4
+The private one. || Private key
+Five. Which committee wrote about information security and cyber fraud in twenty ten? || 5. Information security, cyber fraud, 2010 → committee? || 6
+The Gopalakrishna Committee. || G. Gopalakrishna Committee
+## From memory
+The torch is off. Before we wrap up, three quick recap questions. One. What is written in an audit trail? || Memory 1: audit trail, four? || 8
+Who, at which terminal, when, and what. Second. The three ways to audit a computer? || Memory 2: three ways? || 7
+Around it, through it, with it. And the last. What does non-repudiation mean? || Memory 3: non-repudiation? || 6
+That the sender cannot deny it afterwards. || Cannot deny
+Bhargavi drinks her tea in the end, and says to Keerthana, you did well. I follow footprints. I report to the Board and to nobody in between. My honey pot is empty, and still it catches flies. And you do not write your password under the keyboard, my dear. || M: centre "C11: who watches the machines" · "IS audit: evidence, safe + efficient, not designing · letter of audit first · around, through, with" · "Audit trail: user, terminal, time, action · not CPU" · "ACB · IT Strategy Committee · Information Security Committee · CISO" · "Gopalakrishna 2010 · honeypot · SIEM" · "Biometric: something you are" · "Private key signs, public key checks · non-repudiation"
+At the door she turns round once more. And if all this burns down today, she asks, the machines, the cables, everything. How many hours until you can pay out money again? || Homework: the data centre burns → how many hours until the bank works again?
+Nobody has an answer. Thimmaiah counts his candles. || Next: disaster, law, and the first six hours

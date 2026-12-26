@@ -1,0 +1,85 @@
+# D03 · "The column that was missing" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Insurance in wealth management: why, term, endowment, money back, unit linked, group, general insurance, riders on the rules (30 days, 60 months, 100 % foreign capital, GST); first part of the plan of D03
+- Syllabus: D1.7 (insurance).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, her daughter Shalini (34, two children), Mr Hegde. Case: Sileru Commercial Bank, Seethampeta: Pranathi, Mr Dantas.
+- Greeting / goodbye: fresh for D03.
+===
+## Opening
+Vanajakshi has not come alone today. Her daughter Shalini sits beside her in Bhadra Bank, and has a boy on her lap, who is trying to eat the pen. On the page with the line there is now a third column, and it is empty. Good morning, just push the toys aside. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+You went home from our last class with a question, what is still missing on her page, if somebody falls ill or dies tomorrow? || Homework: illness or death: what is missing on her page?
+Insurance. But who needs it more, the mother with the money, or the daughter with the children? || Insurance: for whom?
+The daughter, Shalini. Three people live on her income. If it stops, they have nothing. || For the one on whose INCOME others live
+## What is it for?
+Many people buy insurance to save money. That is the wrong reason. || Insurance = saving?
+You buy insurance because you do not know what will happen. You transfer a risk to a company that carries it for many people. || RISK TRANSFER: a loss that is UNCERTAIN, shared by many
+So the reasons for insurance are probability, uncertainty and risk. Saving is not one of them. || Reason: PROBABILITY · UNCERTAINTY · RISK · NOT savings (asked)
+And no single policy covers every risk. || No single policy covers every risk
+Shalini pays the premium for ten years, and nothing happens. Has she lost her money? || Pays for 10 years, nothing happens → money lost? || 6
+No. For ten years she had protection, and that is what she paid for. || No: she bought protection
+## Four kinds for life
+For a family there is life insurance. It comes in four kinds, and at least one of them is in every paper. || Life insurance: four kinds
+The first is term insurance. If she dies within the term, the family gets the full amount. If she lives, she gets nothing back. So it has the lowest premium. || 1. TERM: pays only on DEATH · LOWEST premium · NO maturity benefit
+The second is endowment. It pays the full amount at the end of the term, or earlier if she dies. That costs much more. || 2. ENDOWMENT: sum at the END or on death · protection + saving
+The third is money back. It pays back a part every few years. And if she dies, the family still gets the full amount. || 3. MONEY BACK: part paid every few years · full sum on death (asked 5 times)
+And the fourth is the unit-linked insurance plan, U-L-I-P. A part of the premium goes into a market fund, so it can rise and fall. The money is locked for five years. || 4. UNIT LINKED (ULIP): cover + market fund · locked for 5 YEARS
+So term pays only on death. Endowment pays at the end. Money back pays on the way. And unit-linked moves with the market. || Never · at the end · on the way · with the market
+A policy pays twenty thousand rupees every five years, and on death the family gets the full two lakh. Which kind is it? || Rs 20,000 every 5 years + full sum on death → ? || 6
+Money back. || Money back
+Which kind has the lowest premium for the largest cover? || Smallest premium, largest cover → ? || 5
+Term insurance. || Term insurance
+So what suits Shalini? She is thirty-four, she has two children and a small budget. She needs a large cover at a low price. || Shalini: 34, two children, small budget
+Term insurance, says Mr Hegde. And her savings she can put somewhere else. || Term for protection · saving elsewhere
+## One policy for many
+Her company also does something for her. It has one single policy for all its four hundred employees. This is group insurance. || GROUP INSURANCE: one MASTER POLICY for a defined group
+It is cheap, because the risk is spread over many people. || Cheaper: risk spread over many
+The company holds the policy, which is called the master policy. Shalini gets only a certificate. || Master policy: with the EMPLOYER, bank or society
+But when she leaves the company, the cover usually ends. || Leaves the job → cover usually ends
+A bank covers all its home loan customers with one single policy. What kind of insurance is that? || Bank covers all its home loan borrowers with one policy → ? || 5
+Group insurance. || Group insurance
+## When something happens
+So much for life. For things, and for hospital bills, there is general insurance. Fire, motor, health, marine, theft. || GENERAL INSURANCE: FIRE · MOTOR · HEALTH · MARINE · THEFT
+It pays only if the event happens. So the textbook calls it event-based. || EVENT-BASED: pays only if the event happens
+And for a loss of property it pays only the actual loss, never more. This principle is called indemnity. Nobody should become rich by a fire. || INDEMNITY: actual loss, no profit
+A shop worth three lakh is insured for five lakh, and it burns down completely. How much does the insurer pay? || Shop worth 3 lakh, insured for 5, burnt down → paid? || 7
+Three lakh. || Rs 3 lakh
+An old question gave four dangers for a house: fire, flood, earthquake and riots. It asked which one an ordinary home policy does not cover automatically. || Fire · flood · earthquake · riots → not covered by default?
+The answer there was riots. But for your own house, please read the policy, because many cover them today. || Answer in the paper: RIOTS · in practice read the policy
+## New rules
+Some insurance rules have changed recently, and old books are wrong here. || New rules
+If you buy a policy and regret it, you have thirty days to give it back. This is the free look period. Earlier it was fifteen days. || FREE LOOK: 30 DAYS (policies of 1 year or more; old: 15)
+In health insurance, after five years the company can refuse a claim only for fraud. Earlier it was eight years. || HEALTH: after 60 MONTHS no refusal, except fraud (old: 8 years)
+On individual life and health premiums there is no G-S-T any more, since September twenty twenty-five. || Individual LIFE and HEALTH premiums: NO GST since 22 September 2025 (old: 18 %)
+And foreign investors may now own up to a hundred per cent of an insurance company. || FOREIGN capital: up to 100 % (old: 74 %)
+A man received his policy on the first of May. On the twentieth he regrets it. Can he still give it back? || Bought on 1 May, regrets on 20 May → give it back? || 5
+Yes. He has thirty days. || Yes: 30 days
+## Seethampeta, Sileru Commercial Bank
+Now some practice. In Seethampeta, four people with four worries come to Pranathi of Sileru Commercial Bank. || Case: Sileru Commercial Bank, Seethampeta · Pranathi
+A young father wants the largest cover that he can get for three hundred rupees a month. Which policy suits him? || Q1. Young father, small budget, large cover → ? || 5
+Term insurance. || Term
+A farmer wants life cover, and also some money every five years, to buy seed. Which policy suits him? || Q2. Money every 5 years + cover → ? || 5
+A money back policy. || Money back
+An old man has savings of forty lakh, and nobody depends on his income. Does he need life insurance? || Q3. No dependants → needs life cover? || 6
+Hardly. Life insurance protects those who live on your income. || Little need
+And Mr Dantas, the manager, says, sell them unit-linked plans, they can take the money out after a year. Is that right? || Q4. ULIP: out after 1 year? || 5
+No. The money is locked for five years. || No: 5-year lock-in
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. Which life policy pays nothing if you live to the end of the term? || 1. No maturity benefit? || 5
+Term insurance. || Term insurance
+Two. Risk, uncertainty, saving. Which one is not a reason for insurance? || 2. Not a reason: risk · uncertainty · saving? || 5
+Saving. || Savings
+Three. How many days is the free look period? || 3. Free look? || 5
+Thirty days. || 30 days
+Four. Nobody may make a profit from a loss. What is this principle called? || 4. No profit from a loss: principle? || 5
+Indemnity. || Indemnity
+Five. For how many years is a unit-linked plan locked? || 5. ULIP lock-in? || 5
+Five years. || 5 years
+## From memory
+The boy has got the pen. Before we finish, let us check three things from memory. One. What are the four kinds of life insurance? || Memory 1: four kinds? || 9
+Term, endowment, money back, unit-linked. Two. After how many years can a health insurer refuse a claim only for fraud? || Memory 2: health: only fraud after? || 5
+After five years. And the last one. In group insurance, who holds the master policy? || Memory 3: group: policy held by? || 5
+The employer, or the bank. || Employer / bank (master policy)
+In the third column there is now one word, insurance, and behind it Shalini's name. Vanajakshi breathes out. || M: centre "D03: insurance" · "Hands over risk, not a savings tin" · "Term, endowment, money back, unit linked" · "Group: one master policy" · "General: event, indemnity" · "30 days free look · 60 months health · 100 % foreign · no GST"
+And save somewhere else, Mr Hegde had said. Shalini has two thousand rupees a month for that. Is it enough to invest? || Homework: Rs 2,000 a month: is that enough to invest?
+The pen has a tooth mark now. Only one, because he has only one tooth. || Next: mutual funds

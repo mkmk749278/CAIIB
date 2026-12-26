@@ -1,0 +1,82 @@
+# B12 · "The Cough Before the Fever" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B12 (early signs, CRILC, wilful defaulters, PCA)
+- Syllabus: B7.9, B7.10 (special mention accounts, reporting, defaulters).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siddappa (welding shop), Mrs D'Souza (steel mill). Case: Kanhan Commercial Bank, Ramtek: Pradnya, Moin, Mrs Bawankar, Vidarbha Tiles Limited.
+- Greeting / goodbye: fresh for B12.
+===
+## Opening
+Siddappa coughs. He sits in front of you at Kadamba Bank in Hosapete, welding dust in his throat, and Thimmaiah pushes a glass of water over to him. Did you see a doctor? It is only a cough, he says. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+His instalment coughs too. It was due a month ago. You were asked which signs come before the ninetieth day, and who must be told. || Homework: signs before the 90th day? who must be told?
+Nobody should wait until a loan is dead. So RBI has put three steps before it. || Before NPA: SPECIAL MENTION ACCOUNT (SMA), 3 steps
+## Three steps
+On the first step a term loan is late by up to thirty days. That is a Special Mention Account, S-M-A zero. || SMA-0: overdue up to 30 DAYS
+On the second it is more than thirty, up to sixty. S-M-A one. || SMA-1: more than 30, up to 60 DAYS
+And on the third, more than sixty, up to ninety. S-M-A two. After that comes the N-P-A. || SMA-2: more than 60, up to 90 DAYS → then NPA
+A cash credit or an overdraft has only two of these steps. There is no S-M-A zero for it. || CASH CREDIT / OVERDRAFT: only SMA-1 and SMA-2, NO SMA-0
+Why? An account that goes up and down may be a little above the line for a few days, and nobody need be afraid. || A few days over the limit is normal there
+Siddappa is late by forty-five days with his term loan. On which step is he? || Term loan, 45 days overdue → SMA? || 5
+One. || SMA-1
+And another man is seventy-five days late. On which step is he? || 75 days → SMA? || 4
+Two. || SMA-2
+Now a date, because the exam has asked for it. A man should have paid on the first of April, and he pays nothing. What is he on the twenty-fifth of June? || Due 1 April, unpaid · status on 25 June? || 8
+S-M-A two. And five days later, on the thirtieth of June in the evening, he is an N-P-A, if you count as RBI does. || SMA-2 · NPA at day-end of 30 June (RBI's count: due 31 March → NPA 29 June)
+## A machine that does not forget
+Who does all this counting? Not Keerthana with a pencil. A computer must do it, every evening, for every loan, however small. || AUTOMATED system for classification, upgrade and provisions: ALL loans, any size
+Can somebody change the result by hand? In rare cases. But then the machine writes down who did it, and it keeps that for three years. || Manual change: logged by the system, kept at least 3 YEARS
+And once a year an auditor looks into the machine itself. || System audit: at least once a YEAR
+## The big book for big loans
+Mrs D'Souza's steel mill borrows from five banks. If she is late at one of them, the other four would like to know it. || One borrower, many banks
+So RBI has made a common book for large loans, in twenty fourteen. It is called CRILC. || CRILC: CENTRAL REPOSITORY OF INFORMATION ON LARGE CREDITS · set up by RBI, 2014
+Large means five crore rupees or more, from one bank or from all together, money and guarantees added. In the paper you may also read fifty million. That is the same. || Borrowers with total exposure (fund + non-fund) of Rs 5 CRORE and above = Rs 50 million
+Each bank writes the steps of S-M-A into it. The big report goes out once a month, within fifteen days after the month is over. || CRILC-MAIN: MONTHLY, within 15 days of month-end
+And if a large borrower misses a payment, we do not wait for the month. That report goes out every week, on Friday evening. || DEFAULT report: WEEKLY, every FRIDAY
+Only the urban cooperative banks have more time for theirs. They write every three months, within thirty days. || URBAN CO-OPERATIVE BANKS: QUARTERLY, within 30 days
+Two numbers, please. From which amount is a borrower in this book? And how often does the main report go out? || CRILC: from which amount? how often? || 6
+Five crore. And once a month. || Rs 5 crore · monthly
+## He could pay, but he will not
+Siddappa is late because his customers are late. That happens. But there is another kind of man. || Cannot pay ≠ will not pay
+He has the money, and he does not pay. Or he took our money for a machine and bought a flat. That is a wilful defaulter. || WILFUL DEFAULTER: has the means, or misused the money
+From what amount does this name apply? From twenty-five lakh rupees. || Outstanding of Rs 25 LAKH and above
+And how long may a bank think about it? Six months, after the loan has become an N-P-A. || Identify within 6 MONTHS of the account becoming NPA
+Now there is a second list, and the two are mixed up on purpose in the paper. The large defaulter. There it begins at one crore. And we have sued him, or his loan is already doubtful or lost. || LARGE DEFAULTER: Rs 1 CRORE and above + suit filed, or doubtful / loss
+Where do these lists go? To the credit information companies, like CIBIL. There are four of them, and every bank must be a member. || Lists go to CREDIT INFORMATION COMPANIES (CICs)
+Not only banks. Finance companies, housing finance companies, card companies, and those who buy bad loans. All who lend. || Members: all CREDIT INSTITUTIONS: banks, NBFCs, HFCs, card companies, ARCs
+One man has thirty lakh with us, and he spent the loan on a wedding hall. Another one has two crore, honest, and our case is in court. Who is on which list? || 30 lakh, money misused · 2 crore, honest, suit filed → which list? || 9
+The first is a wilful defaulter. The second is a large defaulter. || Wilful (25 lakh) · large (1 crore)
+## When the bank itself coughs
+And if a whole bank has too many such loans? Then RBI puts the bank to bed. This is called prompt corrective action. It may not open branches or pay a dividend, until it is well again. || PROMPT CORRECTIVE ACTION (PCA)
+RBI looks at three things there. Is there enough capital? How many bad loans are left after the provisions, the net N-P-A? And how much has the bank lent and invested compared with its own capital? That is the leverage. || 3 parameters: CAPITAL · ASSET QUALITY (net NPA) · LEVERAGE
+In old books the third one is the profit. That was changed in twenty twenty-two. || Old: profitability (return on assets) · leverage since 1 Jan 2022
+Which one does not belong here: the net N-P-A, the capital, or the rate of provisions? || Not a PCA parameter: net NPA · capital · provisioning rate? || 6
+The rate of provisions. || Provisioning rate
+## Ramtek, Kanhan Commercial Bank
+Let us try the rules at another branch, up in Ramtek, with the white temples on the hill. At Kanhan Commercial Bank Pradnya listens for coughs. || Case: Kanhan Commercial Bank, Ramtek · Pradnya
+Moin has an overdraft. For twenty days he has been above his limit. Her trainee writes, S-M-A zero. Is that right? || Q1. Overdraft, 20 days over the limit → SMA-0? || 6
+No. An overdraft has no zero. || No SMA-0 for CC / OD
+Mrs Bawankar's car loan is sixty-three days late. And hers? || Q2. Term loan, 63 days → ? || 5
+S-M-A two. || SMA-2
+Vidarbha Tiles has four crore from this bank, and guarantees of two crore. Does it go into the big book? || Q3. Loans 4 crore + guarantees 2 crore → CRILC? || 7
+Yes. Together it is six. || Rs 6 crore ≥ 5
+And the company has missed a payment on Tuesday. By when does that go out? || Q4. Default on Tuesday → reported when? || 5
+On Friday. || Weekly, Friday
+## Five questions, the way they come in the paper
+Five from the paper. One. S-M-A two is: A, up to thirty days. B, thirty-one to sixty. C, sixty-one to ninety. Which one is right? || 1. SMA-2: A up to 30 · B 31–60 · C 61–90 days || 5
+C. || 61 to 90 days
+Two. From which amount is somebody a wilful defaulter? || 2. Wilful defaulter: from? || 5
+Twenty-five lakh. || Rs 25 lakh
+Three. Who set up CRILC? || 3. CRILC: set up by? || 4
+RBI. || RBI
+Four. The third measure of prompt corrective action: profit or leverage? || 4. PCA today: profitability or leverage? || 5
+Leverage. || Leverage
+Five. Which account has no S-M-A zero? || 5. No SMA-0 for? || 5
+A cash credit, or an overdraft. || Cash credit / overdraft
+## From memory
+Take a sip of water, and three things. One. The three steps, in days? || Memory 1: SMA-0 · 1 · 2? || 7
+Up to thirty, up to sixty, up to ninety. Second. Which two reports go into CRILC, and when? || Memory 2: two CRILC reports? || 8
+The main one every month, and the one about missed payments every Friday. And the last. The large defaulter: from which amount? || Monthly · weekly · Memory 3: large defaulter from? || 5
+One crore. || Rs 1 crore
+Siddappa puts it in his own language. Thirty days, a cough. Sixty, a fever. Ninety, the hospital. If I am big, all banks read about it on Friday. And if I can pay and hide the money, my name is on a list that nobody loses. || M: centre "B12: early signs" · "SMA-0 up to 30 · SMA-1 up to 60 · SMA-2 up to 90 · CC / OD: no SMA-0" · "Automated system: all loans, logs 3 years, audit yearly" · "CRILC: RBI 2014, Rs 5 crore+, monthly in 15 days, default weekly Friday · UCB quarterly" · "Wilful: Rs 25 lakh, 6 months · large: Rs 1 crore" · "CICs: all credit institutions" · "PCA: capital, net NPA, leverage"
+We could sue him now. But he is honest, and he has orders for next year. What else could Gowri do for him, before anybody calls a lawyer? || Homework: honest borrower in trouble → what can the bank do without a court?
+He empties the glass, coughs once more, and Thimmaiah writes a doctor's name on a deposit slip. || Next: a second chance, or a sale

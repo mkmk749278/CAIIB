@@ -1,0 +1,112 @@
+# B02 · "A bar of soap" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · What a product is; Levitt's four levels, Kotler's three; the product life cycle; break-even point with sums
+- Syllabus: B2.1, B2.2 (product concepts; product life cycle).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zeenath (sells soap she makes at home). Case: Chandragiri Commercial Bank, Kasaragod: Althaf, Mrs Menon.
+- Greeting / goodbye: fresh for B02.
+===
+## Opening
+It smells of sandalwood at Bhadra Bank, right up to the cash counter. Zeenath has come in with a basket. She makes soap at home, and she would like a loan. Take a piece and smell it. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+You looked at the soap in your own bathroom. What do you really buy with it? The soap, the smell, or the name on the paper? || Homework: what do you really buy?
+Chethan, our young sales officer, says, soap is soap. Zeenath laughs. Then why does one cost ten rupees, and another one a hundred and fifty? || Rs 10 and Rs 150
+If we can answer that, we also understand our own savings account. || And our own savings account?
+## What is a product?
+For a customer, a product is all that satisfies his need. A part of it he can touch, and a part he cannot. || PRODUCT = a mix of TANGIBLE and INTANGIBLE things that satisfies a need (Theodore Levitt)
+Theodore Levitt said it that way, a teacher of marketing. || THEODORE LEVITT
+Take our debit card. The plastic you can touch. The trust that it works in Delhi at midnight, you cannot. || Card: tangible · trust: intangible
+The textbook has two fine sentences for this. A product is the fulcrum of retail banking. A fulcrum is the point on which a seesaw turns. || The product is the FULCRUM of retail banking
+And, a product is a complex cluster of value satisfaction. In plain words, a bundle of many things that please the customer. || A complex CLUSTER OF VALUE SATISFACTION
+Someone writes, a bank product is a purely intangible thing. Is that how Levitt sees it? || "Purely intangible"? || 5
+No. It is both, tangible and intangible. || Both
+## Four boxes, one inside the other
+Zeenath puts four boxes on the table, each a little bigger than the one before. Levitt thought of a product just like that. || Levitt's FOUR LEVELS
+In the smallest box is the bare thing itself. A plain piece of soap without a brand name, just to clean. This is the generic product. The core. || 1. GENERIC product (core): the bare thing, no name
+With us, that is a simple savings account or a plain fixed deposit. Money goes in safely, money comes out. || Savings account · term deposit = GENERIC
+Here all banks are alike, so the generic product is the least differentiated, there is the smallest difference between one bank and the next. || LEAST DIFFERENTIATED product
+The second box. What does everybody take for granted? A soap must have paper around it and must not break. That is the expected product. || 2. EXPECTED product: what everyone takes for granted
+Nobody will praise you for a passbook, a cheque book, an ATM that works, or a message on the phone. But if one is missing, he leaves. || Passbook · cheque book · ATM · SMS alerts · online banking = EXPECTED
+Now the third box. Zeenath puts a small dried flower on each piece. Nobody asked for it. Everybody is happy about it. That is the augmented product. || 3. AUGMENTED product: more than was asked for
+Augmented means, made larger. In the book it says, unsolicited value-added features, that is, a gift that nobody demanded. || AUGMENTED = UNSOLICITED, value-added features
+With us, free doorstep cheque collection, a lounge at the airport, or a dedicated relationship manager. || DOORSTEP cheque collection · airport LOUNGE · relationship manager = AUGMENTED
+And the flexi deposit. It is a savings account from which the extra money goes by itself into a fixed deposit, and comes back when it is needed. Two in one. || FLEXI DEPOSIT (sweep) = savings + term deposit = AUGMENTED
+A bank sends all customers a message for each withdrawal. And it brings cash to old people's homes, without being asked. Which is expected, and which is augmented? || SMS for each withdrawal · cash brought home → which levels? || 10
+The message is expected. The cash at home is augmented. || SMS: expected · doorstep: augmented
+And the fourth box is empty. Zeenath says, for what I do not know yet. All that a product can one day become. That is the potential product. || 4. POTENTIAL product: all that it may BECOME
+Cash from the ATM without a card, using just your fingerprint. Paying by voice. Or a program that knows your need before you do. || Cardless, biometric ATM · voice payment · AI-driven banking = POTENTIAL
+But one thing to remember. The boxes shift over time. Internet banking was a bonus extra twenty years ago. Today everybody expects it. || Yesterday's AUGMENTED = today's EXPECTED (internet banking)
+The paper gives you examples to match with the four levels. Take a fixed deposit, and paying by voice. Which one is generic, and which one is potential? || Fixed deposit · paying by voice → which levels? || 9
+The fixed deposit is generic. Paying by voice is potential. || Generic: fixed deposit · potential: voice payment
+## Another man, three boxes
+Another great name in marketing, Philip Kotler, managed with three. || PHILIP KOTLER: three levels
+The core product, that is the benefit itself. My money is safe. || CORE product = the basic BENEFIT
+The actual product, all that belongs to it, the card, the rate, the app. || ACTUAL (expected) product = features, rate, card, app
+And the augmented product, the extras. You see, it is the same thought. || AUGMENTED product = extras
+So for a famous bath soap, what is the core? The name, the smell, or the soap itself? || Core of a branded soap? || 5
+The soap itself. It makes you clean, and that is what you need. || The soap itself: cleaning
+## A life like ours
+Why do you need the loan now, Rahmath asks from the loan desk? Zeenath says, for one year I sold almost nothing. Since spring I cannot keep up. || One year: almost nothing · since spring: too many orders
+A product lives like a person. It is born, it grows, it stands in the middle of life, and one day it gets old. This is called the product life cycle. || PRODUCT LIFE CYCLE (PLC): INTRODUCTION → GROWTH → MATURITY → DECLINE
+First, the introduction. Nobody knows it. You sell little, and you spend a lot on advertising. So there is no profit, more likely a loss. || 1. INTRODUCTION: low sales · HIGH promotion cost · little or NO profit
+Second is growth: it spreads by word of mouth, and sales shoot up. || 2. GROWTH: sales rise fast
+Here, for the first time, what comes in is as much as what goes out. No loss any more, and no profit yet. This is the break-even point. || BREAK-EVEN is reached in GROWTH
+Third, maturity. Everybody knows it, everybody has it. The sales are at their highest, and so is the profit. || 3. MATURITY: PEAK sales · HIGHEST profit
+But look around you. By now, five others make it as well. So prices are under pressure, and the sales grow no more. They stay flat. || Sales flat · strong COMPETITION · margins begin to shrink
+And the fourth, decline. People want something else. Who still buys a traveller's cheque? || 4. DECLINE: demand falls (traveller's cheques)
+So put these two side by side. Break-even is in the growth. The highest profit is in maturity. || BREAK-EVEN: growth · HIGHEST PROFIT: maturity
+A wallet app was a great success three years ago. Now its income is standing still, and U-P-I takes its customers. The sales are high, but no longer rising. Which stage is it in? || Wallet: peak was 3 years ago, income flat, strong rivals → stage? || 9
+Maturity. It would be decline only if the sales were falling for good. || Maturity (not yet decline)
+## What do we do at each age?
+A mother does different things for a baby and for a grown son. So does a bank. || Each stage needs another treatment
+For the young product we spend money. We make it known. || INTRODUCTION, GROWTH: invest, promote
+A mature one we defend. We add something new, we make a bundle, we watch the costs. || MATURITY: differentiate, bundle, control cost
+Does maturity mean that we must stop at once? No. Most of our products are there, the savings account and the home loan too, and they feed us all. || Maturity ≠ stop it · savings account, home loan: MATURE
+And for the old one there are two ways. A new life with new features, or a quiet goodbye. || DECLINE: relaunch or withdraw
+Loans that you take directly by U-P-I, these are young. || Credit line on UPI: introduction / growth
+Sometimes the book has five stages. Then there is saturation between maturity and decline. The market is full. || Five-stage version: SATURATION between maturity and decline
+Expansion and evolution, though, are not stages at all. They are only there to catch you. || "Expansion", "evolution" ✗
+A sentence says, in the growth stage, the sales stand still. What do you say? || "Sales are stagnant in growth"? || 5
+Wrong. In growth they rise quickly. || Rise fast
+## When does it begin to pay?
+Zeenath wants to know when her business will carry itself. Rahmath takes the calculator. || BREAK-EVEN POINT (BEP): no profit, no loss
+How much do you pay each year, even if you do not sell a single piece? The rent for the shed and the machine, sixty thousand. That is the fixed cost. || FIXED COST = Rs 60,000
+And what does one more box of soap cost you? Oil, scent, paper, eighty rupees. That is the variable cost. || VARIABLE COST = Rs 80 a box
+You sell a box for two hundred. So how much of each box is left to pay the rent? || 200 − 80 = ? || 9
+A hundred and twenty. This is called the contribution. Each box contributes it. || CONTRIBUTION = SELLING PRICE − VARIABLE COST = Rs 120
+And how many boxes do we need until sixty thousand are paid? || 60,000 ÷ 120 = ? || 14
+Five hundred boxes. From box number five hundred and one, she earns. || BEP (units) = FIXED COST ÷ CONTRIBUTION per unit = 500
+Many divide by the price, by two hundred. Then they get three hundred, and wonder why there is no money. || ÷ selling price ✗ · ÷ CONTRIBUTION ✓
+Now a second one, alone. A bank machine for small shops. The fixed cost is eight lakh, each one is sold for five thousand, and costs three thousand to make. How many must be sold? || Fixed 8,00,000 · price 5,000 · variable 3,000 → BEP? || 22
+Four hundred. The contribution is two thousand, and eight lakh by two thousand is four hundred. || 8,00,000 ÷ 2,000 = 400 units
+And if somebody wants it in rupees? The number of pieces times the price. Four hundred times five thousand, twenty lakh. || BEP (value) = units × price = Rs 20,00,000
+At exactly four hundred pieces, how large is the profit? || Profit at the break-even point? || 5
+Zero. || Nil
+## Kasaragod, Chandragiri Commercial Bank
+Now some practice. Take the smell of soap with you to the coast. In Kasaragod, Althaf looks after the accounts of Chandragiri Commercial Bank. || Case: Chandragiri Commercial Bank, Kasaragod · Althaf
+He offers fishermen a savings account, with a weather report on the phone every morning, free, and nobody had asked for it. Which level is this report? || Q1. Free weather report, not asked for → level? || 7
+Augmented. || Augmented
+It has been on the market for four months, costs a lot of advertising, and eighty people have it. Which stage? || Q2. Four months, much advertising, 80 customers → stage? || 6
+Introduction. || Introduction
+The new software costs nine lakh, fixed. Each account brings five hundred a year, and costs two hundred. How many accounts must he win? || Q3. Fixed 9,00,000 · brings 500 · costs 200 → BEP? || 22
+Three thousand. Three hundred remain from each one. || 9,00,000 ÷ 300 = 3,000
+Mrs Menon, the regional manager, says after half a year, no profit, stop it. What can Althaf answer her? || Q4. No profit after half a year → stop? || 8
+In the introduction no product has a profit. The break-even comes with the growth. || Profit comes later: growth
+## Five questions, the way they come in the paper
+Five from the paper. One. Which product is the least differentiated? || 1. Least differentiated? || 5
+The generic product. || Generic
+Two. In which stage is the profit highest? || 2. Highest profit: stage? || 5
+In maturity. || Maturity
+Three. Introduction, growth, evolution, decline. Which one is not a stage? || 3. Which is NOT a stage? || 5
+Evolution. || Evolution
+Four. Airport lounge for card holders. Expected or augmented? || 4. Airport lounge → ? || 5
+Augmented. || Augmented
+Five. Selling price minus variable cost. What is that? || 5. Price − variable cost = ? || 5
+The contribution. || Contribution
+## From memory
+The basket is half empty, so let us check three things from memory. One. Name Levitt's four levels, from the smallest box. || Memory 1: four levels? || 12
+Generic, expected, augmented, potential. Two. In which stage do we first reach the break-even? || Memory 2: break-even first in ? || 5
+In growth. And the last one. Is a savings account young, mature or old? || Memory 3: savings account: which stage? || 5
+Mature. || Maturity
+Zeenath gets her loan. And everybody at the bank gets a piece of soap, with a dried flower on it. Lokesh, our cashier, does not use his. He has put it into the cash drawer, and now the notes smell of sandalwood. || M: centre "B02: product and its life" · "Product = tangible + intangible, satisfies a need (Levitt) · fulcrum of retail banking" · "Generic (savings, FD) → expected (passbook, ATM, SMS) → augmented (doorstep, lounge, flexi) → potential (voice, cardless)" · "Kotler: core · actual · augmented" · "Introduction: loss · growth: break-even · maturity: peak sales and profit · decline" · "BEP = fixed ÷ (price − variable)"
+Until next time, you are an inventor. If you could give our bank one new product, what would it be? And whom would you ask first if it is a good idea? || Homework: invent a bank product: whom would you ask first?
+Chethan has an idea already. He does not tell us, because he is afraid that somebody could copy it. || Next: how a new product is made

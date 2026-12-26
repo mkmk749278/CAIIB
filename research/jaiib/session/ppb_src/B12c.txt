@@ -1,0 +1,85 @@
+# B12c · "Sixty Days on a Shop Door" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B12 (Debts Recovery Tribunal, SARFAESI Act)
+- Syllabus: B8.1, B8.2 (DRT, SARFAESI Act).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Proof: DRT Presiding Officer, five years or age 70: Tribunal Reforms Act 2026 s. 17(1)(a), quoted in the Department of Financial Services corrigendum of 10 Oct 2026 (F. No. 07/09/2026-DRT), read on 25 Dec 2026.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Jagadish (tile showroom, does not pay). Case: Sur Commercial Bank, Katol: Ketan, Mr Dhote, Parveen, Orange Valley Limited.
+- Greeting / goodbye: fresh for B12c.
+===
+## Opening
+Walk with us. Our clerk Thimmaiah has a tube of glue in his bag and Keerthana carries a letter, and we stand in front of a showroom for tiles in Hosapete, two streets from Kadamba Bank. The shutter is down. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Jagadish owes us sixty lakh. He does not pay, he does not call, and he does not open. The showroom is mortgaged to us. You were asked: must we wait for a judge, or may we take it ourselves? || Homework: mortgaged shop, no payment → can the bank take it without a court?
+We may take it ourselves. But not today. First this letter goes on the door, and then we count the days. || Yes, under a special Act · first a NOTICE
+## Without a judge
+For a very long time banks had to wait for the court, ten years, fifteen years. So in two thousand and two Parliament made the SARFAESI Act. || SARFAESI ACT 2002
+Its heart is one sentence. A lender with security may take that security without any court and without any tribunal. || Enforce the security WITHOUT COURT or TRIBUNAL (s. 13(1))
+Who may do that? Banks, the all-India financial institutions, asset reconstruction companies, the A-R-Cs, which buy bad loans, and larger finance companies and housing finance companies that the Government has named. || Who: BANKS, all-India financial institutions, ARCs, notified NBFCs / HFCs
+Jagadish's loan is an N-P-A. The loan must be an N-P-A, otherwise the notice is not valid. || Condition: the account is an NPA
+The letter is a demand notice, Section thirteen, sub-section two. It says, pay everything that you owe, and you have sixty days for it. || DEMAND NOTICE, s. 13(2): 60 DAYS to pay in full
+Sixty. The exam puts thirty and forty-five beside it. In a moment we will see where those two belong. || Options 30 · 45 · 90 ✗
+And on the sixty-first day? Then we may act, sub-section four. We take the showroom. We may sell it, or lease it. We may even run the business, or send a manager. || s. 13(4): take POSSESSION · SELL or LEASE · take over MANAGEMENT · appoint a manager
+And if several banks have lent to him together? Then one of them alone cannot start. Those who hold at least sixty per cent of the money must agree. || CONSORTIUM: lenders with at least 60 % of the amount outstanding must agree (s. 13(9))
+The notice was given to a man on the first of March. On the tenth of April the bank wants to lock his shop. May it? || Notice 1 March · lock on 10 April? || 6
+No. The sixty days are not over. || Not before 60 days
+## His way out
+Is Jagadish without any rights? No. If we lock the shop and he thinks it is wrong, he can go to the Debts Recovery Tribunal, the D-R-T, within forty-five days. || Borrower: application to the DEBTS RECOVERY TRIBUNAL within 45 DAYS (s. 17)
+And if the D-R-T does not help him, he can appeal to the higher one, the appellate tribunal, D-R-A-T. For that he has thirty days. || Appeal to the APPELLATE TRIBUNAL (DRAT) within 30 DAYS (s. 18)
+Now the three numbers have found their homes. Which one is for the bank's letter, which one for his first complaint, and which one for the appeal? || Notice? · DRT? · DRAT? || 8
+Sixty, forty-five, thirty. It goes down like a staircase. || 60 · 45 · 30 days
+## Where the Act does not reach
+Thimmaiah wipes the glue from his fingers. This glue does not stick everywhere, he says, and neither does the Act. || SARFAESI does NOT apply to (s. 31):
+Not to farm land. Nobody may take a farmer's field like that. || 1. AGRICULTURAL LAND
+Not to a pledge, and not to a lien. There the goods are in our hands already, so we do not need this Act. || 2. PLEDGE · LIEN
+Not for small sums, up to one lakh rupees. || 3. Dues up to Rs 1 LAKH
+And not if he has nearly finished. If less than twenty per cent of the loan and its interest is left to pay, the Act stays in the drawer. || 4. Less than 20 % of principal + interest left
+Three borrowers do not pay. One has mortgaged his mango field. One has pledged her gold. And one has mortgaged a flat, and owes thirty lakh of forty. Where can we use the Act? || Mango field · pledged gold · flat, 30 of 40 lakh open → SARFAESI? || 9
+Only for the flat. || Flat
+You also met this Act with the big public book, CERSAI, Section twenty. Whoever is in it, is paid first. || CERSAI: s. 20
+## The tribunal
+But suppose the showroom sells for only forty lakh, and twenty lakh is still unpaid. Then we need somebody who can say, you must pay. That is the same D-R-T, and now we go there ourselves. || DEBTS RECOVERY TRIBUNAL (DRT)
+It is a kind of court, only for the money of banks and financial institutions. The Central Government sets it up, under an Act of nineteen ninety-three. || RECOVERY OF DEBTS AND BANKRUPTCY ACT 1993 · set up by the CENTRAL Government
+It does not write loan papers, it does not lend, and it does not chase thieves. It decides who owes what. || Not its job: loan agreements, giving finance, investigating fraud
+What is the minimum amount required to go to the D-R-T? From twenty lakh rupees. In old books it is ten. || Debt of Rs 20 LAKH and above (old: Rs 10 lakh, until 2018)
+Below that we go to the ordinary civil court, or to a Lok Adalat. And one odd case from a past paper: a bank credited a cheque to the wrong customer, and he spent the money. That is not an unpaid loan, so the answer there is a civil suit. || Below Rs 20 lakh: CIVIL COURT, Lok Adalat · money credited by mistake to a wrong customer: civil suit
+The way is short. We file our application. He is called. He answers in writing. Both are heard. And the tribunal should decide the case within one hundred and eighty days. || 1. application · 2. summons · 3. written statement · 4. hearing + order · target 180 DAYS
+Then it gives a certificate for the sum. And now a man with a hard job comes, the Recovery Officer. || 5. RECOVERY CERTIFICATE → RECOVERY OFFICER
+He can take and sell what Jagadish owns. He can appoint a receiver, a person who takes over the business and runs it. And if all that does not help, he can even have him arrested. || Recovery Officer, s. 25: ATTACH + SELL property · RECEIVER · ARREST and detention
+If Jagadish wants to appeal, he must first deposit half of the amount. The higher tribunal can reduce that deposit, but not below twenty-five per cent. || Appeal to DRAT: deposit 50 %, can be reduced to 25 %
+A bank wants eighteen lakh from a trader. Can it go to the D-R-T? || Claim Rs 18 lakh → DRT? || 5
+No. It is below twenty. || Civil court
+## How old may the judge be?
+One small question has come nine times, so here it is. The head of a D-R-T is called the Presiding Officer. How long may he sit there? || PRESIDING OFFICER of a DRT
+Five years, or until he is seventy, whichever comes first. That is in a new law, the Tribunal Reforms Act of twenty twenty-six. || 5 YEARS or AGE 70, whichever is earlier: TRIBUNAL REFORMS ACT 2026, s. 17
+Older books give different numbers, so be careful if you read an older edition. So if you see the age sixty-five among the options, it is an old rule. || Old: 4 years / 70 (2021 Act) · 5 years / 65 (before 2021)
+A judge is sixty-eight when he becomes Presiding Officer. How many years can he stay? || Appointed at 68 → how long? || 5
+Two. At seventy he must go home. || 2 years
+## Katol, Sur Commercial Bank
+To Katol, where the oranges grow. At Sur Commercial Bank, Ketan has learned to check the rules before he starts counting the days. || Case: Sur Commercial Bank, Katol · Ketan
+Mister Dhote's orange garden is mortgaged, and he does not pay. A colleague says, send him the sixty-day notice. What does Ketan answer? || Q1. Mortgaged orange garden → SARFAESI notice? || 6
+That it is farm land. The Act does not work there. || Agricultural land: excluded
+Parveen got the notice on the first of June, and on the twentieth she still does nothing. From when can Ketan take her shop? || Q2. Notice 1 June → possession from? || 7
+Only after sixty days, which means from early August. || After 60 days (31 July)
+Ketan has taken a warehouse, and its owner thinks that is unfair. How many days has the law given him, and where does he go? || Q3. Against the possession: where, within? || 7
+To the D-R-T, within forty-five days. || DRT · 45 days
+Orange Valley Limited lost its case for two crore, and wants to appeal. How much must it normally pay in first? || Q4. DRT order Rs 2 crore → deposit for the appeal? || 7
+One crore. || 50 % = Rs 1 crore
+## Five questions, the way they come in the paper
+Five from the paper. One. How many days does the notice under Section thirteen, sub-section two, give? || 1. s. 13(2) notice: days? || 5
+Sixty. || 60 days
+Two. What is the minimum amount for a bank to approach the D-R-T? || 2. DRT: from? || 5
+From twenty lakh. || Rs 20 lakh
+Three. Up to what age may its Presiding Officer serve? || 3. Presiding Officer: age limit? || 5
+Seventy. || 70
+Four. In how many days should the tribunal decide? || 4. DRT target? || 5
+One hundred and eighty. || 180 days
+Five. For which security does the SARFAESI Act not work: a shop, a pledge, or a flat? || 5. SARFAESI excluded: shop · pledge · flat? || 5
+For a pledge. || Pledge
+## From memory
+We walk back, and while we walk, let us check three things from memory. One. Sixty, forty-five, thirty: what is each of them? || Memory 1: 60 · 45 · 30? || 10
+The bank's notice, his application to the tribunal, and the appeal. Second. Where does the Act not reach? Give me two. || Memory 2: two exclusions? || 7
+Farm land, a pledge, a lien, small sums, or a loan that is nearly paid. And the last. Who carries out the order of the tribunal? || Memory 3: who executes? || 5
+The Recovery Officer. || Recovery Officer
+Keerthana says it in step with her feet. No judge for the shop, but sixty days on the door. If he does not like it, forty-five. If he still does not like it, thirty. For the rest of the money there is the tribunal, from twenty lakh on. And no glue on a farmer's field. || M: centre "B12c: SARFAESI and DRT" · "SARFAESI 2002: no court · NPA · notice s. 13(2) 60 days · s. 13(4) possession, sale, management" · "Borrower: DRT 45 days, DRAT 30 days" · "Not: farm land, pledge, lien, up to Rs 1 lakh, under 20 % left" · "DRT: Act of 1993, Rs 20 lakh+, 180 days, certificate → Recovery Officer: attach, receiver, arrest · appeal deposit 50 → 25 %" · "Presiding Officer: 5 years or 70 (Act of 2026)"
+Jagadish has a sister, and she runs a company with forty workers. It cannot pay anybody any more, not us, not the workers, not the tax. If each of them pulls at it, nothing is left. Who decides then? || Homework: a company cannot pay anybody → who decides what happens to it?
+When we look back, the shutter is up by the width of a hand. Somebody is reading the letter from inside. || Next: the Insolvency Code

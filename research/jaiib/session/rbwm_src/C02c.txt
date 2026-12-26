@@ -1,0 +1,95 @@
+# C02c · "A machine without a name" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · White label and brown label ATMs; point of sale, cash at the shop, tampering, failed payments; enrolling a merchant; third part of the plan of C02
+- Syllabus: C2.3, C2.4 (white label ATM; point of sale).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeida (tailor), Mylarappa (grocer in her village). Case: Barapole Commercial Bank, Gonikoppal: Muthamma, Mr Baptist.
+- Greeting / goodbye: fresh for C02c.
+===
+## Opening
+In Zubeida's village there is a cash machine between the flour mill and the temple, painted orange. No bank has its name on it. A goat has lain down in its shade, and Chethan of Bhadra Bank climbs over it with care. You had better wait until it gets up. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+Whose machine is this? That was the question you took home from our last class. || Homework: an ATM without a bank's name: whose is it?
+It does not belong to a bank. It belongs to a company that is not a bank, but has permission from RBI. || A NON-BANK company, authorised by RBI
+## White
+Such a machine is called a white label A-T-M. White, because no bank's name is on it. || WHITE LABEL ATM (WLA): no bank's logo
+A non-bank company sets it up, owns it, and operates it. All three. This has been asked nineteen times. || SET UP, OWNED and OPERATED by a NON-BANK (asked 19 times)
+One exam option says, it is owned by a non-bank company and run by a bank. That is wrong. || "Owned by a non-bank, run by a bank" = wrong
+Why does RBI allow this? Because banks like to put their machines where there are many already, in the cities. Nobody thought of the flour mill. || Aim: ATMs in SEMI-URBAN and RURAL places
+So there is a rule for where the company must put its machines. For every one in a big city, two in a small town, and three in a village. || Ratio 1 : 2 : 3 = metro and urban : semi-urban : RURAL
+A company sets up a hundred machines in cities. How many must it set up in villages, at least? || 100 in cities → in villages, at least? || 8
+Three hundred. || 3 × 100 = 300
+And the company must be financially strong, it must maintain a net worth of at least a hundred crore rupees at all times. || Net worth: at least Rs 100 CRORE, always
+The first one was called Indicash. It came in June twenty thirteen, in a small place near Thane, and it belonged to a company of the Tatas. || First WLA: INDICASH, 27 June 2013, Tata Communications Payment Solutions, Chandrapada (Thane)
+## What it can do
+For Zubeida, it works just like another bank's A-T-M. Her visits count among her free monthly transactions. || Counts among the free visits to OTHER banks
+The company may not charge her anything itself. It earns its income from the interchange fee, which her bank pays it, and from advertisements. || NO direct charge to the customer · earns the INTERCHANGE FEE, advertising
+She can take money out, with a card or without one. She can also put money in, and pay her bills. || Cash out, also cardless · cash deposit · bill payment
+There is only one thing it cannot sell: mobile recharge vouchers. || NOT: mobile recharge vouchers
+And if her money is debited but does not come out, the usual rule holds. Five days, and then a hundred rupees a day, from her bank. || Failed: T + 5, Rs 100 a day, by the card bank
+An old man at the flour mill asks, may this company charge me ten rupees directly? || May the operator charge the customer Rs 10? || 5
+No, it may not. || No
+If a bank ties up with the company, the bank's name may appear there too, but the company's name must be bigger. || Co-branding: bank's name allowed, the OPERATOR's name LARGER
+## Brown
+And there is a brown label A-T-M, too. This one looks almost like a bank's own machine. || BROWN LABEL ATM
+The name of the bank is on it, but the machine belongs to somebody else. || BANK's name on it · machine OWNED by a service provider
+The service provider buys the machine and looks after it. The sponsor bank brings the cash and the network. || Provider: machine, upkeep · SPONSOR BANK: CASH and NETWORK
+So the bank gets a machine without having to buy one. || Bank saves the investment
+So, white label means no bank's name at all. Brown label means a bank's name, on a machine that somebody else owns. || White = no bank · brown = bank's name, rented machine
+A machine bears the name of a bank. The bank fills it with cash, but another company has bought it. Is it white label or brown label? || Bank's name, bank's cash, someone else's machine → colour? || 6
+Brown label. || Brown label
+## The box in the shop
+Mylarappa has a grocer's shop next to the machine. On his table lies a small card machine, called a point of sale terminal, P-O-S. || POINT OF SALE (POS) terminal
+You pay with it. But you can also get cash there, and many people do not know that. || Also: CASH at the shop
+You can get up to two thousand rupees each time, and up to ten thousand in a month. || CASH AT POS: Rs 2,000 each time · Rs 10,000 a month
+The limit is the same everywhere, in the city and in the village. || SAME in all places (Tier 1 to 6)
+Older questions have one thousand for the cities, and two thousand for the villages. That was the old rule. || Old: Rs 1,000 a day in big towns, Rs 2,000 in small ones
+Which modes will work? A debit card, a full-K-Y-C prepaid wallet, and UPI. || With DEBIT CARD · full-KYC wallet · UPI
+A credit card is not on this list. || Not in the list: credit card
+And the shop may charge one per cent at the most. || Charge: at most 1 %
+Do you have to buy something for it? No. But if you do, the receipt must show the cash separately. || No purchase needed · if both: cash shown SEPARATELY on the receipt
+Zubeida has already withdrawn two thousand rupees here four times this month. How much more can she get? || 4 × Rs 2,000 this month → still possible? || 9
+Two thousand. || 10,000 − 8,000 = Rs 2,000
+And what may Mylarappa ask for it, at the most? || Highest charge on Rs 2,000? || 7
+Twenty rupees, one per cent. || 1 % = Rs 20
+## A strange sticker
+On his card machine there is a new sticker, right down in the corner. Mylarappa has not put it there. || A new sticker that nobody knows
+Do not laugh about it. Somebody may have changed the machine so that it copies the cards. That is called skimming. || Risk: TAMPERING, card SKIMMING
+He should stop using it, and call the bank at once. || Stop using it · tell the bank at once
+And if a payment fails after money is debited? Five days, then a hundred rupees a day. Always the same rule. || Failed POS or online payment: T + 5, then Rs 100 a day
+A waiter finds a thin strip of plastic over the card slot of his machine. What should he do? || Strip of plastic over the card slot → what to do? || 6
+Stop using it, and tell the bank. || Stop, report: possible skimming
+## Who may have one?
+Before a merchant gets such a machine, or a payment page on the internet, the bank checks who he is. || Before a merchant is enrolled
+This is compulsory. It is the same customer check, K-Y-C, as for an account. || CUSTOMER DUE DILIGENCE / KYC of the merchant: mandatory (asked)
+Why? Because a thief could open a shop which sells nothing, and collect stolen money there. || Why? To stop fake shops
+A new lamp shop wants to accept online payments. What must the bank or payment provider do first? || New online shop → first? || 6
+It must check who the merchant is, by K-Y-C. || KYC / due diligence
+## Gonikoppal, Barapole Commercial Bank
+Now some practice. In Gonikoppal, Muthamma of Barapole Commercial Bank answers questions at the coffee market. || Case: Barapole Commercial Bank, Gonikoppal · Muthamma
+A coffee picker says, there is no bank's name on this machine. Is it a fraud? || Q1. No bank's name → a fraud? || 6
+No. It is a white label A-T-M. || White label ATM
+A grocer wants to give a customer three thousand in cash through his card machine. Is that allowed? || Q2. Rs 3,000 cash at the shop → allowed? || 6
+No. The limit is two thousand each time. || No: Rs 2,000
+Someone wants to draw cash there with his credit card. Is that allowed? || Q3. Cash at POS with a credit card → ? || 5
+No, a credit card is not on the list. || Not on the list
+And Mr Baptist, the manager, wants ten machines without buying any. What does she suggest? || Q4. 10 ATMs without buying them → ? || 7
+Brown label A-T-Ms. || Brown label ATMs
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. Who owns a white label A-T-M? || 1. White label ATM: owner? || 5
+A company that is not a bank. || Non-bank entity
+Two. In what ratio must they be spread over big cities, small towns and villages? || 2. Ratio metro : semi-urban : rural? || 6
+One to two to three. || 1 : 2 : 3
+Three. How much cash can you get at a shop, each time and in a month? || 3. Cash at POS: each time · a month? || 7
+Two thousand each time, and ten thousand in a month. || Rs 2,000 · Rs 10,000
+Four. What was the name of the first white label A-T-M? || 4. First WLA? || 5
+Indicash. || Indicash
+Five. What must a merchant pass before he gets a card machine? || 5. Before enrolling a merchant? || 6
+K-Y-C, the customer check. || KYC / due diligence
+## From memory
+The goat has got up. Before we finish, let us check three things from memory. One. Who brings the cash for a brown label A-T-M? || Memory 1: brown label: cash from? || 6
+The sponsor bank. Two. How much net worth must a white label company have? || Memory 2: WLA company: net worth? || 5
+A hundred crore. And the last one. How much may the shop charge for giving cash? || Memory 3: cash at POS: charge? || 5
+One per cent at most. || 1 %
+Mylarappa scratches off the sticker. It was from his granddaughter, a small blue fish. He calls the bank all the same. || M: centre "C02c: machines without a bank" · "White: non-bank owns and runs, 1 : 2 : 3, Rs 100 crore, Indicash 2013, no charge" · "Brown: bank's name, rented machine" · "POS cash: Rs 2,000 · Rs 10,000 a month · 1 %" · "Strange sticker: stop, report" · "Merchant: KYC"
+And at night Zubeida gets a message, your account is blocked, press here. She presses. Who bears the loss? Think about it until our next class. || Homework: money stolen through a false link: who bears the loss?
+The goat now lies in front of the flour mill. There it is even cooler. || Next: when money is stolen

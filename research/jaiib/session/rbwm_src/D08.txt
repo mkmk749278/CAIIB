@@ -1,0 +1,110 @@
+# D08 · "Bought and sold" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Capital gains: capital asset and what is not, 12 and 24 months, how to reckon, rates for shares and others, before and after 23 July 2024, inflation index, inherited property, conversion into stock; first part of the plan of D08
+- Syllabus: D3.15, D7.3 (capital gains).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam (Vanajakshi's brother, sold a flat), Mr Srinivas. Case: Haldi Commercial Bank, Sangareddy: Tejasvi, Mr Vaz.
+- Greeting / goodbye: fresh for D08.
+===
+## Opening
+Purushottam has sold a flat, and he is in a splendid mood. He has brought a box of sweets to Bhadra Bank, and is sharing them out to people whom he does not know. Only Mr Srinivas does not take one yet. When did you buy it, he asks. You may help yourself, do take one with cashew. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+How much tax does he pay on such a gain? We closed our last class with this question. || Homework: sold a flat at a profit: what does one pay?
+It depends on two things. What did he sell, and how long did he hold it? || 1. WHAT was sold? · 2. HOW LONG was it held?
+## What counts at all?
+First, what did he sell? A capital gain comes only from the sale of a capital asset. || CAPITAL ASSET
+A house, land, shares, a patent, jewellery and paintings are capital assets. || YES: house, LAND, shares, PATENT, JEWELLERY, paintings
+The goods of a trader are not. They are his stock-in-trade, and the profit on them is business income. || NO: STOCK-IN-TRADE, raw materials
+Personal things are not capital assets either. A shirt, a sofa, a scooter. || NO: PERSONAL things: clothes, furniture
+But jewellery and paintings count, even if you wear them or hang them on your wall. || but jewellery, art: YES
+Agricultural land in a village is not a capital asset. Agricultural land in a town is. || NO: RURAL farm land · URBAN farm land: YES
+And cash, or money in the bank, is not one either. || NO: cash, bank balance
+A necklace, a used cupboard, the rice in a grocer's shop. Which one is a capital asset? || Necklace · used cupboard · grocer's rice → capital asset? || 7
+The necklace. || Jewellery
+## Twelve or twenty-four
+Second, how long did he hold it? That decides whether the gain is long-term or short-term. || LONG-TERM or SHORT-TERM? (asked 14 times)
+Today there are only two limits. For listed shares, equity mutual funds and zero coupon bonds, it is twelve months. || 12 MONTHS: LISTED shares, equity FUNDS, ZERO COUPON bonds
+For everything else, a house, land, gold, unlisted shares, it is twenty-four months. || 24 MONTHS: house, land, GOLD, UNLISTED shares, all else
+If you held it for longer than the limit, the gain is long-term. If not, it is short-term. || MORE than that = long-term
+One man held gold for eighteen months. Another held listed shares for eighteen months. Which of the two has a long-term gain? || Gold 18 months · listed shares 18 months → long-term? || 7
+The one with the listed shares. || Listed shares
+And a case from the paper. A flat in Mumbai was bought in June twenty twenty-two, and sold in March twenty twenty-four. || Flat: bought 1 June 2022, sold 15 March 2024
+Is that gain long-term, or short-term? || Long or short? || 7
+Short-term. It is less than twenty-two months. || Short-term: 21½ months
+## How large is the gain?
+Now, how do we calculate the gain? We start with the sale price. || SALE PRICE
+We subtract the costs of selling, like the broker's fee. Then the purchase price, and the cost of any improvements. || − selling costs − COST − IMPROVEMENTS
+Purushottam bought his flat in twenty twenty for forty lakh. He sold it in August twenty twenty-six for sixty-five lakh, and paid one lakh to the broker. || Bought 2020: 40 · sold August 2026: 65 · broker 1 (lakh)
+How much is his capital gain? || 65 − 1 − 40 = ? || 9
+Twenty-four lakh. || Rs 24 lakh
+He held the flat for about six years, so the gain is long-term. || Over 24 months → LONG-TERM
+The rate for a long-term gain is twelve and a half per cent. That is one eighth. || Long-term: 12.5 % = one eighth
+So his tax is three lakh rupees. With the four per cent cess it is three lakh twelve thousand. || Rs 3,00,000 + 4 % = Rs 3,12,000
+On your calculator, type twenty-four lakh, divided by eight. || Keys: 24,00,000 ÷ 8 =
+## The rates
+Let us put all the rates in order. A long-term gain is taxed at twelve and a half per cent. || LONG-TERM: 12.5 %, NO indexation
+For listed shares and equity funds, the first one lakh twenty-five thousand rupees of long-term gain in a year is free. || Listed shares, equity funds: first Rs 1.25 LAKH a year FREE
+A short-term gain on listed shares and equity funds is taxed at twenty per cent. || SHORT-TERM, listed shares, equity funds: 20 %
+And a short-term gain on anything else is added to your income, and taxed at your slab rate. || SHORT-TERM, all else: your SLAB rate
+A man held listed shares for two years, and he gained two lakh rupees. On how much of it does he pay tax? || Listed shares, held 2 years, gain Rs 2 lakh → taxed on? || 8
+On seventy-five thousand. One lakh twenty-five thousand is free. || 2.00 − 1.25 = Rs 75,000
+And at twelve and a half per cent, how much tax is that? || 12.5 % of 75,000 = ? || 8
+Nine thousand three hundred and seventy-five rupees, before the cess. || Rs 9,375 (+ cess)
+A woman sold listed shares after five months, and she gained one lakh rupees. How much tax does she pay? || Listed shares, 5 months, gain Rs 1 lakh → tax? || 7
+Twenty thousand rupees. For a short-term gain there is no free amount. || 20 % = Rs 20,000
+In old books you will find ten per cent for long-term, fifteen per cent for short-term, and one lakh free. That was the rule until July twenty twenty-four. || OLD (before 23 July 2024): 10 % above Rs 1 lakh · short 15 %
+## The index
+And now the word that is asked more often than any other in this chapter, indexation. || INDEXATION (asked 31 times)
+Forty lakh rupees in twenty twenty could buy more than forty lakh today. So the old law allowed you to raise your old cost on paper, because prices had risen. || Raise the OLD COST by inflation
+For that there is an index number for every year, the Cost Inflation Index. It starts with one hundred in the year two thousand one to two. || COST INFLATION INDEX (CII): 2001-02 = 100
+You multiply the old cost, or the cost of an improvement, by the index of the year of sale, and divide by the index of the year of purchase. The result is the indexed cost. || INDEXED COST = cost × index of SALE year ÷ index of PURCHASE year
+A plot was bought for ten lakh, when the index was one hundred and sixty-seven. It was sold when the index was three hundred and forty-eight. What is the indexed cost? || 10,00,000 × 348 ÷ 167 = ? || 14
+About twenty lakh eighty-four thousand rupees. || Rs 20,83,832
+A higher cost means a smaller gain, and less tax. || Smaller gain, less tax
+But since the twenty-third of July twenty twenty-four, indexation is gone. Instead, the rate has come down from twenty per cent to twelve and a half. || Since 23 JULY 2024: indexation GONE, rate 12.5 % (old: 20 % with indexation)
+There is one exception. Land or a building, bought before that day, by a person who is resident in India. || EXCEPTION: LAND, BUILDING bought BEFORE 23 July 2024, RESIDENT person or HUF
+This person may calculate both ways, and pay the lower tax. Twelve and a half per cent without indexation, or twenty per cent with it. || LOWER of: 12.5 % plain · 20 % with indexation
+Purushottam's tax without indexation was three lakh. Suppose that with indexation his gain is only fifteen lakh. How much is twenty per cent of that? || 20 % of 15 lakh = ? · or 3 lakh → which? || 10
+Also three lakh. So for him it makes no difference. || Rs 3 lakh: the same
+And if he had bought the flat in twenty twenty-five, could he use indexation? || Bought in 2025 → choice? || 5
+No. Only for land and buildings bought before the twenty-third of July twenty twenty-four. || No: 12.5 % only
+## An inherited house
+Now a special case. A woman inherits her father's house, and sells it after five months. Is her gain short-term? || Inherited, sold after 5 months → short-term?
+No. Her father's years are added to hers. He owned the house for thirty years, so it is long-term. || Previous owner's years are ADDED → LONG-TERM
+And her cost is the price that her father once paid. || Cost = what the previous owner paid
+On the day when she inherited it, she paid no tax. The tax comes only when she sells. || Inheriting: no tax · selling: tax
+One more case. Somebody turns his own asset into stock for a business. A collector, for example, starts to deal in his paintings. || Asset turned into STOCK of a business
+Then there is a capital gain too, but it is taxed only in the year in which he sells the painting. || Gain taxed in the year of actual SALE
+A mother owned a plot for twenty years. Her son inherits it, and sells it after one month. Is his gain long-term, or short-term? || Mother held 20 years, son 1 month → ? || 6
+Long-term. || Long-term
+And if fire or a flood destroys a house, the money from the insurance also counts as a capital gain. It is taxed in the year in which it comes. || INSURANCE money for a destroyed asset (fire, flood, riot): capital gain in the year of RECEIPT
+## Sangareddy, Haldi Commercial Bank
+Now some practice. In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax. || Case: Haldi Commercial Bank, Sangareddy · Tejasvi
+He sold gold after three years, with a gain of eight lakh. How much tax is that, before the cess? || Q1. Gold, 3 years, gain Rs 8 lakh → tax? || 9
+One lakh rupees. || 12.5 % = Rs 1 lakh
+He sold listed shares after eight months, with a gain of fifty thousand. How much tax is that? || Q2. Listed shares, 8 months, gain Rs 50,000 → tax? || 8
+Ten thousand rupees. || 20 % = Rs 10,000
+He sold a field in a village, far from any town, with a gain of nine lakh. How much tax does he pay on that? || Q3. Rural field, gain Rs 9 lakh → tax? || 6
+Nothing. Such land is not a capital asset. || Nil: not a capital asset
+And Mr Vaz, the manager, says, for gold you can still use indexation. Is that right? || Q4. Gold: indexation today? || 5
+No. Only for land and buildings that were bought before July twenty twenty-four. || No
+His sister can sell her plot today for fifty-seven lakh, or in a year for seventy lakh. A fund would give her eight per cent on the fifty-seven. Tax aside, should she sell now, or wait? || Case: 57 lakh now + fund at 8 % · or 70 lakh in a year? (tax aside) || 7
+Wait. Fifty-seven lakh would grow only to about sixty-one lakh fifty-six thousand. || 57 × 1.08 = Rs 61.56 lakh < 70 lakh
+## Five questions, the way they come in the paper
+Now five quick questions, the way the exam asks them. One. After how many months is the gain on a house long-term? || 1. House: long-term after? || 5
+After more than twenty-four months. || More than 24 months
+Two. And after how many months for listed shares? || 2. Listed shares? || 5
+After more than twelve months. || More than 12 months
+Three. At what rate is a long-term gain on listed shares taxed, and how much of it is free each year? || 3. Long-term, listed shares: rate, above? || 7
+At twelve and a half per cent, and one lakh twenty-five thousand is free. || 12.5 % above Rs 1.25 lakh
+Four. In which year does the Cost Inflation Index start with one hundred? || 4. Index: base year? || 6
+In two thousand one to two. || 2001-02 = 100
+Five. Is stock-in-trade a capital asset? || 5. Stock-in-trade = capital asset? || 5
+No. || No
+## From memory
+The box of sweets is half empty. Before we finish, let us check three things from memory. One. What is the rate for a short-term gain on listed shares? || Memory 1: short-term, listed shares? || 5
+Twenty per cent. Two. When you sell something that you inherited, whose years are counted? || Memory 2: inherited: whose years count? || 6
+Yours, and those of the previous owner. And the last one. For which assets can indexation still be used? || Memory 3: indexation still possible for? || 7
+For land and buildings bought before the twenty-third of July twenty twenty-four. || Land, building bought before 23 July 2024
+Three lakh twelve thousand. Purushottam takes a sweet himself now, and he chews it for a long time. || M: centre "D08: capital gains" · "Asset: not stock, own things, rural field" · "Listed 12 months, all else 24" · "Gain = price − costs" · "Long 12.5 % (shares: 1.25 lakh free) · short: shares 20 %, else slab" · "Index: 2001-02 = 100, only old land, houses" · "Inherited: add the years"
+Is there no way to save this tax, he asks. I would like to buy another flat, a smaller one. || Homework: a new flat with the money: does this save the tax?
+Now Mr Srinivas takes one, too. That, he says, is a much better question. || Next: saving the tax on a gain

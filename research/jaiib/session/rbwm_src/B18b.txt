@@ -1,0 +1,93 @@
+# B18b · "Day ninety-one" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Non-performing assets: when, which kinds, crop seasons, out of order, upgrading, income, net NPA, write-off; second part of B18
+- Syllabus: B10.4 (non-performing assets: meaning and classes).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahantesh (owner of a band for weddings). Case: Jinigi Commercial Bank, Molakalmuru: Kavana, Mr Paul.
+- Greeting / goodbye: fresh for B18b.
+===
+## Opening
+A trumpet, two drums and a set of cymbals are lying on the visitors' bench of Bhadra Bank. Mahantesh leads a wedding band, and he has come straight from work. His loan for the band's bus has not been paid since March. Sit down beside the big drum, but do not lean on it. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+You went home from our last class with a question, what happens on the ninety-first day? || Homework: day 91?
+Nothing that you could hear. But in the books the loan changes its name. || In the books, the loan changes its name
+## The new name
+Until now it was a standard loan. Now it no longer brings anything in. A non-performing asset, N-P-A. || NON-PERFORMING ASSET (NPA)
+When exactly? If interest or an instalment is overdue for more than ninety days. || TERM LOAN: interest or principal overdue for MORE THAN 90 DAYS
+More than. On day ninety it is still a warning. On day ninety-one it is N-P-A. || Day 90: SMA-2 · day 91: NPA
+An instalment was due on the first of April, and is unpaid. Is the loan N-P-A on the fifteenth of June? || Due 1 April, unpaid. 15 June → NPA? || 9
+No. That is only seventy-five days. || No: 75 days
+For an overdraft the bank looks at something else. || Cash credit, overdraft
+Has it stood above its limit for ninety days without a break? Or did so little come in that it did not even cover the interest? Then it is out of order. || OUT OF ORDER for 90 days: above the limit all the time · or credits do not cover the interest
+And out of order for ninety days means N-P-A. || Out of order 90 days → NPA
+## The farmer's clock
+With the farmer, ninety days make no sense. In ninety days, nothing has been harvested yet. || 90 days: no harvest yet
+So the bank counts crop seasons. With a short crop, such as rice, two crop seasons. || SHORT duration crop: overdue for TWO crop seasons
+With a long crop, such as sugar cane, one season is enough. || LONG duration crop: overdue for ONE crop season
+Short crop, two seasons; long crop, one season. Examiners love swapping these two in the options. || Short → 2 · long → 1
+A farmer has not paid his loan for sugar cane. One season after the due date is over. Is it N-P-A? || Sugar cane, one season overdue → NPA? || 6
+Yes. A long crop, one season. || Yes
+## No more music
+What changes now? First, the bank may no longer count money which it has not got. || Income
+Until day ninety, the bank counted the interest of Mahantesh as income, although the money had not come in. || Standard loan: interest counted when DUE (accrual)
+From now on, only what is really paid. This is called the cash basis. || NPA: income only when ACTUALLY RECEIVED (cash basis)
+Mahantesh owes nine thousand rupees of interest for this quarter, and has paid two thousand. The loan is N-P-A. How much is income? || Interest due Rs 9,000 · paid Rs 2,000 · NPA → income? || 7
+Two thousand. || Rs 2,000
+One loan is spared. If someone borrows against his own fixed deposit or his life insurance, and enough of it is left, it does not become N-P-A. || Exception: loans against own TERM DEPOSIT, NSC, KVP, LIFE POLICY with enough margin
+## Three rooms
+Now the bad loan goes through three rooms, three classes of N-P-A. The longer it stays unpaid, the further back it goes. || Three classes
+The first is called substandard. There it stays for up to twelve months. || 1. SUBSTANDARD: NPA for up to 12 MONTHS
+Then it goes on. A loan that has been substandard for twelve months becomes doubtful. || 2. DOUBTFUL: after 12 months as substandard
+This room has three stages, D-one for the first year, D-two for the second and third years, and D-three beyond three years. || D1: up to 1 year · D2: 1 to 3 years · D3: over 3 years
+And the last room is loss. Here somebody has said, nothing will come of it. The bank itself, the auditor, or RBI. || 3. LOSS: loss identified by the BANK, the AUDITORS or RBI, not yet written off
+Some loans jump there at once. That happens if the security is now worth less than a tenth of what the borrower owes. || Security worth less than 10 % of the dues → LOSS straight away
+Let us count for the band. Its loan has been an N-P-A since the first of July twenty twenty-four. In which class is it on the first of October twenty twenty-five? || NPA since 1 July 2024. On 1 October 2025 → class? || 11
+Doubtful, in the first year. Until the end of June it was substandard. || 12 months substandard (to June 2025), then DOUBTFUL, D1
+And in August twenty twenty-seven? || August 2027 → class? || 9
+Still doubtful, but now in D-two. || D2 (doubtful for more than 1 year)
+## The way back
+Is there a way back to a standard loan? Yes, there is one. || Back to STANDARD?
+Mahantesh says, I shall pay one instalment today. Is it then healthy again? || Pays one instalment → standard?
+No. All that is overdue must be paid, the interest and the principal. || ALL arrears of interest AND principal paid → standard
+And a new plan, with smaller instalments? We said it already. By itself, a new plan does not make the loan standard. || New plan alone → not standard
+He is five instalments behind, and pays four. Is the loan standard again? || 5 behind, pays 4 → standard? || 5
+No. One is still missing. || No
+## What the bank shows
+A bank shows two figures. First, Gross N-P-A, all the bad loans together. || GROSS NPA: all bad loans
+Second, Net N-P-A, what remains after subtracting provisions, the money set aside for losses, and any interest parked in a suspense account. || NET NPA = Gross NPA − PROVISIONS (and interest held in suspense, claims received)
+Sixty crore of bad loans, twenty-two crore put aside, two crore of interest parked in suspense. Net? || Gross 60 · provisions 22 · suspense 2 → net? || 10
+Thirty-six crore. || Rs 36 crore
+And someday the bank cleans up its balance sheet. It takes such a loan off its books, though it has not given it up. A technical write-off. || TECHNICAL WRITE-OFF: off the balance sheet, fully provided
+The borrower still owes everything, and the bank continues its recovery efforts against him. || The RIGHT TO RECOVER stays
+That is different from an actual write-off, where the bank really gives up the debt, after a settlement, for example, and the borrower owes nothing more. || ACTUAL WRITE-OFF: the claim is GIVEN UP
+And if the bank writes off only a part, the rest does not become a standard loan. || Partly written off: the rest is NOT standard
+A paper reports, bank writes off three hundred crore. Your uncle says, now they do not have to pay any more. It was a technical one. Is he right? || Technical write-off: borrowers free? || 6
+No. They still owe it. || No
+## Molakalmuru, Jinigi Commercial Bank
+Now some practice. In Molakalmuru, Kavana of Jinigi Commercial Bank is sorting her files into rooms. || Case: Jinigi Commercial Bank, Molakalmuru · Kavana
+A car loan has been N-P-A for eleven months. In which room is it? || Q1. NPA for 11 months → class? || 6
+Substandard. || Substandard
+A shop loan has been doubtful for two and a half years. Is it D-one, D-two or D-three? || Q2. Doubtful for 2½ years → D? || 6
+D-two. || D2
+A groundnut farmer, a short crop, has been overdue for one season. Mr Paul, the manager, says, N-P-A. Is he right? || Q3. Groundnut (short crop), 1 season overdue → NPA? || 7
+No. For a short crop it takes two. || No: two seasons
+And of a loan of ten lakh, only a broken machine is left, worth sixty thousand. Which room is that? || Q4. Dues 10 lakh, security Rs 60,000 → class? || 9
+Loss. It is under a tenth. || Loss: under 10 %
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. For how long is an asset substandard, at most? || 1. Substandard: up to? || 5
+Twelve months. || 12 months
+Two. On what basis is interest on an N-P-A counted as income? || 2. Income on NPA: basis? || 6
+Only when it is received. || Cash / actual receipt
+Three. Net N-P-A is gross N-P-A minus what? || 3. Net NPA = gross minus? || 5
+Provisions. || Provisions
+Four. After how many days out of order is an overdraft N-P-A? || 4. Overdraft out of order: days? || 5
+Ninety. || 90 days
+Five. Who can say that an asset is a loss? || 5. Loss identified by? || 7
+The bank, its auditors, or RBI. || Bank · auditors · RBI
+## From memory
+Two weddings are waiting. Before we finish, let us check three things from memory. One. Short crop and long crop, how many seasons each? || Memory 1: short crop · long crop? || 7
+Two and one. Two. What must be paid so that an N-P-A becomes standard again? || Memory 2: to become standard again? || 6
+Everything that is overdue, interest and principal. And the last one. Which write-off lets the borrower go free? || Memory 3: borrower free after which write-off? || 6
+The actual one. || Actual write-off
+Mahantesh carries out the big drum. At the door he strikes it once, by mistake, and everybody pays attention. || M: centre "B18b: NPA" · "Term loan: over 90 days · OD: out of order 90 days" · "Crop: short 2 seasons, long 1" · "Income: cash basis" · "Substandard 12 months → doubtful D1, D2, D3 → loss" · "Back only with all arrears" · "Net = gross − provisions · technical write-off: right stays"
+We said, the bank puts money aside. How much, if it is his bus loan, with the bus as security? || Homework: how much must the bank set aside for a bad loan?
+The cymbals stay behind on the bench. He will come back for them, and then we shall talk. || Next: provisions

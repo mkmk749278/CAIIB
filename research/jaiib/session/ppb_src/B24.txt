@@ -1,0 +1,99 @@
+# B24 · "Money for a Bill" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B24 (TReDS, credit guarantee CGTMSE)
+- Syllabus: B18.9 to B18.13 (TReDS, credit guarantee, collateral-free loans).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagaveni (pickles), Sumangala (embroidery). Case: Chulband Commercial Bank, Manora: Trilok, Nasreen, Mr Bansode.
+- Greeting / goodbye: fresh for B24.
+===
+## Opening
+Nagaveni is on the phone, and she is almost shouting. The mango lorry is at her gate, the driver wants cash, and her money comes only in forty days. Sit down with us at Keerthana's computer, quickly. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+She has a new bill, two lakh rupees, on a big hotel company. You were asked if she can sell that bill to somebody today. || Homework: turn an unpaid bill into cash today → how?
+She can. There is a market for bills, on the internet. || A market for unpaid bills
+## The market for bills
+It has a long name: Trade Receivables Discounting System. People say TReDS. || TReDS: TRADE RECEIVABLES DISCOUNTING SYSTEM
+A trade receivable is just money that a customer still owes you. And discounting means that you get it today, a little less. || Receivable = unpaid bill · discounting = cash today, minus a charge
+Three kinds of participants meet there. First the sellers, and they must be micro, small or medium enterprises. Nobody else may sell. || 1. SELLERS: ONLY MSMEs
+Second the buyers of the goods. Companies, government departments, public sector units. They may be of any size. || 2. BUYERS: companies, government departments, PSUs
+Third, those who have the money. Banks, and factoring companies. They are the financiers. || 3. FINANCIERS: banks, NBFC-Factors, others permitted by RBI
+A car company with a turnover of nine thousand crore wants to use this market. Can it come as a seller, or as a buyer? || Large car company → seller or buyer? || 6
+Only as a buyer. Sellers must be M-S-M-Es. || Buyer only
+Keerthana puts the bill of the hotel into the system. In there it is called a factoring unit. || FACTORING UNIT (FU) = the bill inside TReDS
+Who may put it in? Nagaveni may. Then it is called factoring. || FU created by the SELLER = FACTORING
+But the hotel may do it too, for all its small suppliers at once. Then it is called reverse factoring. || FU created by the BUYER = REVERSE FACTORING
+Now the hotel must press a button and say, yes, we owe this. From that second on it must pay, whatever happens. It cannot say later, but two jars were broken. || Buyer ACCEPTS → UNCONDITIONAL duty to pay, no set-off
+And now it is like a small auction. One bank offers her one lakh ninety-seven thousand, another one a little more. She takes the best offer, and tomorrow she can pay the driver. || Several financiers BID → she chooses
+## If the hotel cannot pay
+Nagaveni asks what every seller asks. And if the hotel never pays, will they come to me and take the money back? || Buyer never pays → who loses?
+No. She has sold the bill, and the risk went with it. That is called without recourse. Recourse means, I may come back to you. || WITHOUT RECOURSE: financier cannot come back to the seller
+On this market there is only this one way. With recourse does not exist there. || TReDS: ONLY without recourse
+Check two statements. First, buyers on this market must be small firms. Second, bills may be sold with or without recourse. How many of the two are right? || "Buyers must be MSMEs" · "with or without recourse" → how many right? || 8
+None. Only the sellers must be small or medium, and it is always without recourse. || Both false
+And who may open such a market? RBI must allow it, under the Payment and Settlement Systems Act of two thousand seven. || Authorised by RBI: PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007
+The company behind it needs a net worth of twenty-five crore rupees. || Minimum NET WORTH: Rs 25 CRORE
+And because big government companies often pay late, all Central Public Sector Enterprises must join it, by an order of June twenty twenty-six. || Central public sector enterprises: must join (30 June 2026)
+## No house to give
+The second visitor of the day is Sumangala. She does embroidery for wedding blouses, and she wants a machine for eight lakh rupees. || Sumangala: machine loan Rs 8 lakh
+What security can you give us, asks our clerk Thimmaiah? He sees her face, and he bites his tongue. For a loan up to twenty lakh he must not even ask. || Micro and small: no collateral up to Rs 20 LAKH (since 1 April 2026)
+In older papers it is ten lakh. || Old: Rs 10 lakh
+And she should not wait for weeks. Up to twenty-five lakh, a bank must say yes or no within fourteen working days. || Decision up to Rs 25 lakh: within 14 WORKING DAYS
+But if she cannot pay, the bank stands there with nothing. So who takes a part of that fear away? A trust. || Who shares the bank's risk?
+Its name is Credit Guarantee Fund Trust for Micro and Small Enterprises. In short, C-G-T-M-S-E. || CGTMSE: CREDIT GUARANTEE FUND TRUST FOR MICRO AND SMALL ENTERPRISES
+It promises the bank: lend without collateral, and if it goes wrong, I pay you a large part. || Guarantee to the LENDER for COLLATERAL-FREE loans
+Look closely who is protected. The bank gets the guarantee, not Sumangala. She still owes every rupee. || Protected: the bank · the borrower still owes everything
+It can go up to ten crore rupees for one borrower. || Ceiling: Rs 10 CRORE per borrower (since 1 April 2025)
+Before that it was five crore, and earlier two. || Old: Rs 5 crore · Rs 2 crore
+Sumangala cannot pay, and the trust has paid the bank. She says, good, then I am free. Is she? || Trust paid the bank → borrower free? || 5
+No. She still owes the money. || Still liable
+## How much does the trust pay?
+Does the trust pay the full loss? Never everything. The bank must carry a part of the loss itself, or it would lend to anybody. || Cover is always less than 100 %
+The general share is seventy-five per cent of the amount that was not paid. || GENERAL: 75 % of the amount in default
+For the very small ones, micro units with a loan up to five lakh, it is eighty-five. || MICRO, loan up to Rs 5 LAKH: 85 %
+And for women it is the most, ninety per cent. The same for young people who come back from the army as Agniveers. || WOMEN and AGNIVEERS: 90 %
+So Sumangala's loan gets ninety per cent cover. In an old paper you may see eighty for women. || Old: women 80 %
+Eighty-five also for S-C and S-T owners, for persons with a disability, and for transgender owners. || 85 %: SC / ST · persons with disability · transgender · ZED-certified · aspirational districts
+And for the North-East, for Jammu and Kashmir, and for Ladakh it is up to eighty. || NORTH-EAST, J&K, LADAKH: up to 80 %
+In past exams they liked to ask it with rupees. A micro unit has a loan of five lakh. It is lost. How much does the trust pay at most? || Micro, loan 5 lakh, all lost → cover? || 9
+Eighty-five per cent of five lakh, four lakh twenty-five thousand. || 5,00,000 × 85 % = Rs 4,25,000
+Another micro unit has fifty lakh, and all of it is lost. And now? || Micro, loan 50 lakh, all lost → cover? || 10
+Above five lakh it is only seventy-five per cent. So thirty-seven lakh fifty thousand. || 50,00,000 × 75 % = Rs 37,50,000
+## What it costs, and what is left
+The trust does not work free of cost. It takes a fee every year, the annual guarantee fee. || ANNUAL GUARANTEE FEE (AGF)
+The smaller the loan, the lower the fee. Up to ten lakh it is point three seven per cent. || Up to Rs 10 lakh: 0.37 %
+From ten to fifty lakh it is point five five. And it rises up to one point two per cent for the largest loans. || Above 10 to 50 lakh: 0.55 % · above 50 lakh to 1 crore: 0.60 % · … · above 8 to 10 crore: 1.20 %
+In districts where banks lend too little, there is a concession. Ten per cent off the fee, and five per cent more cover. || CREDIT DEFICIENT DISTRICTS: fee − 10 % · cover + 5 %
+A bank has a loan of forty lakh with this guarantee. The fee is point five five per cent. How much is that for the first year? || 40,00,000 × 0.55 % = ? || 12
+Twenty-two thousand rupees. || Rs 22,000 (+ GST)
+And one last thought, for our own books. You know that for a bad loan we must put money aside. If it has been doubtful for more than a year, it is forty per cent of the secured part, and all of the unsecured part. || DOUBTFUL, 1 to 3 years: 40 % of the secured part · 100 % of the unsecured part
+But we do not need to provide for the part the trust will pay us, we deduct that first. || First take off the GUARANTEED part, then provide
+Do it with me. A loan of twenty lakh in the North-East, no security at all, and the trust covers eighty per cent. How much is left without cover? || Doubtful, unsecured, 20 lakh · cover 80 % → uncovered? || 10
+Four lakh. And because it is unsecured, we put aside all four. || 20 − 16 = 4 lakh × 100 % = Rs 4 LAKH
+## Manora, Chulband Commercial Bank
+You have seen both, the market and the trust. In Manora a man called Trilok must use them on the same morning, at Chulband Commercial Bank. || Case: Chulband Commercial Bank, Manora · Trilok
+Mr Bansode sells to a railway workshop. The workshop itself wants to put his bills on TReDS. Is that allowed? || Q1. Buyer creates the factoring unit → allowed? || 6
+Yes. That is reverse factoring. || Reverse factoring
+The bank bought a bill there, and the buyer cannot pay any more. Trilok's colleague wants the money back from Mr Bansode. Can he get it? || Q2. Buyer broke → back to the seller? || 5
+No. The sale was without recourse. || Without recourse
+Nasreen has a loan of ten lakh for a bakery, and six lakh of it is lost. She is a woman entrepreneur. What does the trust pay? || Q3. Woman, 6 lakh in default → cover? || 11
+Five lakh forty thousand. We take ninety per cent of what is lost, not of the whole loan. || 6,00,000 × 90 % = Rs 5,40,000
+A trader wants twelve crore without collateral, all under the guarantee. What does Trilok tell him? || Q4. Rs 12 crore under CGTMSE? || 5
+That the trust stops at ten crore. || Ceiling Rs 10 crore
+## Five questions, the way they come in the paper
+Five from the paper. One. How many kinds of participants are there on TReDS? || 1. TReDS: how many participants? || 4
+Three. || Sellers, buyers, financiers
+Two. Who can create a factoring unit? || 2. Factoring unit created by? || 5
+The seller, or the buyer. || MSME seller or buyer
+Three. What is the minimum net worth a TReDS company must have? || 3. TReDS: minimum net worth? || 5
+Twenty-five crore rupees. || Rs 25 crore
+Four. Which share does the trust pay for a general borrower? || 4. CGTMSE: general cover? || 5
+Seventy-five per cent. || 75 %
+Five. For which loans is this guarantee: with collateral, or without? || 5. CGTMSE: loans with or without collateral? || 4
+Without. || Collateral-free
+## From memory
+The lorry has left the gate, so let us quickly check three things from memory. One. What does without recourse mean? || Memory 1: without recourse? || 7
+That the financier cannot come back to the seller. Second. Three shares of the trust: women, the smallest micro loans, and all others? || Memory 2: three covers? || 9
+Ninety, eighty-five, seventy-five. And the last one. Do we calculate the share on the full loan, or on the amount not paid? || Memory 3: share of what? || 5
+On the amount not paid, the amount in default. || Amount in default
+Nagaveni and Sumangala wait for the same bus, and they compare. I sold a bill, says Nagaveni. The hotel said yes, three banks wanted it, and nobody can come back to me. And I got a machine without a house, says Sumangala. A trust stands behind the bank. But not behind me. I must pay. || M: centre "B24: a bill sold, a loan guaranteed" · "TReDS: sellers only MSMEs · buyers companies, PSUs, government · financiers" · "Factoring unit by seller (factoring) or buyer (reverse) · without recourse · buyer's acceptance is final" · "RBI, PSS Act 2007, net worth 25 crore" · "CGTMSE: up to 10 crore, collateral-free, for the lender" · "Cover: women, Agniveer 90 · micro up to 5 lakh, SC/ST 85 · NE up to 80 · others 75 %" · "Fee 0.37 % to 1.20 % a year"
+On the bus a man asks them, and where do I go? I have only a cart with pani puri, and I need forty thousand rupees. || Homework: a loan of Rs 40,000 for a food cart → which scheme?
+Nagaveni pays the driver in jars, in part. He did not object, and he has accepted. || Next: MUDRA, KVIC and PMEGP

@@ -1,0 +1,87 @@
+# B16 · "Two Thousand Boxes of Dates" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B16 (letter of credit: idea, parties, rules, the limit)
+- Syllabus: B11.1, B11.2, B11.6 (letters of credit, parties, UCP 600).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siraj (imports dates), Hassan in Basra (sells them). Case: Adan Commercial Bank, Karanja: Neelam, Mr Thakare, Zulfikar, a mill.
+- Greeting / goodbye: fresh for B16.
+===
+## Opening
+Try one. Siraj has opened a box of dates on the counter of Kadamba Bank in Hosapete, and he goes from chair to chair with it. They are from Basra, and they are very sweet. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+He wants two thousand such boxes. Hassan in Basra sells them. But the two have never met. Hassan says, first the money, then the ship. Siraj says, first the ship, then the money. So nothing moves. || Seller: first the money · buyer: first the goods
+A bank can go between them. You had a question with that: the papers are right, but the boxes are full of sand. Does the bank pay? || Homework: documents correct, goods bad → does the bank pay?
+It pays. That sounds terrible, and in ten minutes you will see why nobody can do it differently. || Yes, it pays
+## The promise between two strangers
+Siraj goes to us, his bank. We write to Hassan: send the boxes, and bring the papers that we list here. If they are right, we pay you. This letter is a letter of credit, an L-C. || LETTER OF CREDIT (LC): bank's promise to PAY the seller against the stipulated DOCUMENTS
+Now look what has changed for Hassan. He need not trust Siraj any more. He trusts a bank. || Seller's gain: the BANK'S promise replaces the buyer's · no buyer credit risk
+And after the ship has left, he need not wait either. He takes his papers to a bank in Basra, and gets his money there. || After shipment: quick money from a bank in his own country
+On the day of the promise we pay nothing. So it belongs to the same family as the bridge builder's guarantee. || NON-FUND BASED
+For whom do we do that? For a customer who has a loan account with us. For others only in a few cases, for example if he puts the whole sum in cash beside it. || Only for customers with a FUNDED facility · exceptions: full eligible collateral, counter-guarantee, no-objection of his bank
+Who gains from the letter of credit most, if the buyer turns out to be a cheat: the seller, or the buyer? || Buyer does not pay → who is protected? || 5
+The seller. || Seller (beneficiary)
+## Who is who
+Let us give everybody a name. Siraj asks for the letter. He is the applicant. RBI also calls him the obligor. || APPLICANT = buyer / importer (obligor)
+We write it. We are the issuing bank. || ISSUING BANK = buyer's bank
+Hassan will get the money. He is the beneficiary. || BENEFICIARY = seller / exporter
+But Hassan has never seen our stamp. How does he know that the letter is real? A bank in Basra checks it and hands it over to him. That is the advising bank. || ADVISING BANK: checks that the LC is GENUINE, passes it to the beneficiary
+Does the advising bank promise him any money? No. It only says, this letter is genuine. || Advising ≠ paying
+Hassan is careful. I do not know India, he says, I want a promise from my own bank too. If a bank in Basra adds its own promise, it is the confirming bank. || CONFIRMING BANK: adds its OWN undertaking to pay (Article 8)
+Then the bank that takes his papers, checks them, and gives him the money. That is the negotiating bank. || NEGOTIATING BANK: examines the documents, pays or discounts, sends them on
+And it wants its money back from us, sometimes through a third bank, where we keep an account. That is the reimbursing bank. || REIMBURSING BANK: pays back the negotiating bank for the issuing bank
+One bank says only, the letter is genuine. Another one says, I promise too. What are the two called? || "It is genuine" · "I promise too" → which banks? || 7
+Advising, and confirming. || Advising · confirming
+And on whose request is a letter of credit opened? || LC opened at the request of? || 4
+At the request of the buyer, the applicant. || Applicant
+## Papers, not dates
+So, the sand. The boxes arrive, Siraj opens one, and it is full of sand. The papers were perfect. Why do we pay? || Documents perfect, goods bad
+Because we are bankers, not date traders. We cannot fly to Basra and open boxes. We can read papers. If each paper is right, we must pay. || BANKS DEAL WITH DOCUMENTS, NOT WITH GOODS (Article 5)
+But then right means exactly right. If the letter says two thousand boxes, and the paper says two thousand cartons, Keerthana calls Gowri. || STRICT COMPLIANCE: documents must agree with the LC terms
+So these two always go together. We pay only if the papers fit. And if they fit, we do not ask anything else. || COMPLYING PRESENTATION → must honour
+And the sand? For that Siraj must go after Hassan himself, by their contract. || Goods dispute: between buyer and seller
+If the papers arrive and Siraj has no money, does Hassan suffer? No. We promised, not Siraj. We pay the whole sum of the papers, up to the sum of the letter. || Buyer defaults → ISSUING BANK pays all the same, up to the LC amount (Article 7)
+And then it becomes a loan for Siraj, and counts with his others. || Devolved LC → FUND-BASED, NPA rules apply
+A bank in Basra has paid Hassan. Siraj is bankrupt. Who must give that bank its money back? || Negotiating bank paid, buyer bankrupt → who reimburses? || 6
+We, the issuing bank. || Issuing bank
+## One rule book for the world
+How can a bank in Basra and a bank in Hosapete understand each other? They have one book. It is made by the International Chamber of Commerce, and it is called U-C-P six hundred, the Uniform Customs and Practice for Documentary Credits. || UCP 600: Uniform Customs and Practice for Documentary Credits, by the ICC
+It has thirty-nine articles, and it has been in force since the first of July two thousand and seven. || 39 articles · in force since 1 JULY 2007
+For papers that come by computer there is a small extra book, the e-U-C-P. || eUCP (version 2.1): electronic presentation
+In past exams this book has come eight times. So say it once for me. Which rules are for letters of credit? || Rules for LCs = ? || 4
+U-C-P six hundred. || UCP 600
+## How large a letter does he need?
+Siraj does not buy once. He buys for three hundred and sixty lakh a year, always on letters of credit. How large must his limit be? || Yearly credit purchases Rs 360 lakh → LC limit?
+From the day of the order until the ship leaves it is thirty days. Then he has sixty days to pay. So one letter lives for ninety days. || Lead time 30 days + usance 60 days = 90 days
+How often does that go into a year of three hundred and sixty days? Four times. || 360 ÷ 90 = 4 cycles
+So he needs a quarter of his yearly purchases at one time, ninety lakh. || LC LIMIT = 360 ÷ 4 = Rs 90 LAKH
+A cycle mill buys for two hundred and forty lakh a year. Its letters live for sixty days. How large is the limit? || Purchases Rs 240 lakh a year · 60 days → limit? || 12
+Forty lakh. Six rounds in a year. || 360 ÷ 60 = 6 · 240 ÷ 6 = Rs 40 lakh
+One small number more. Another bank may buy the papers that we have promised to pay. How much capital must it keep aside for that? It need not look at Siraj, it looks at us, a bank. So the risk weight is only twenty per cent. || Bills bought under an LC: exposure on the ISSUING BANK → risk weight 20 %
+## Karanja, Adan Commercial Bank
+See how it goes at another desk. In Karanja, where they press cotton, Neelam at Adan Commercial Bank has five papers from Shanghai. || Case: Adan Commercial Bank, Karanja · Neelam
+Mister Thakare imports toys. They are broken. The papers are perfect. He says, stop the money. What does she do? || Q1. Toys broken, documents perfect → ? || 5
+She pays. || Documents, not goods
+Zulfikar's papers say, forty-nine machines. The letter says, fifty. Must she pay? || Q2. LC 50 machines, documents 49 → must pay? || 6
+No. They do not fit. || Discrepancy
+A bank in Shanghai has only passed on Neelam's letter to the seller. Now the seller wants money from it. Must it pay? || Q3. Advising bank only → must it pay? || 6
+No. It only said that the letter is genuine. || No undertaking
+A mill buys for one hundred and eighty lakh a year, with one hundred and twenty days for each letter. Which limit does she write down? || Q4. Rs 180 lakh a year · 120 days → limit? || 12
+Sixty lakh. || 360 ÷ 120 = 3 · 180 ÷ 3 = Rs 60 lakh
+## Five questions, the way they come in the paper
+Five from the paper. One. In a letter of credit, with what does a bank deal: goods, or documents? || 1. Banks deal in: goods or documents? || 4
+Documents. || Documents (Article 5)
+Two. Which bank tells the seller that the letter is genuine? || 2. Which bank authenticates and passes on the LC? || 5
+The advising bank. || Advising bank
+Three. Since which year has U-C-P six hundred been in force? || 3. UCP 600 since? || 5
+Two thousand and seven. || 1 July 2007
+Four. The buyer cannot pay. Who pays the seller? || 4. Applicant defaults → who pays? || 5
+The issuing bank. || Issuing bank
+Five. Bills bought under a letter of credit. Which risk weight: twenty, fifty, or seventy-five per cent? || 5. Risk weight of bills under LC: 20 · 50 · 75 %? || 6
+Twenty. || 20 %
+## From memory
+Wipe your sticky fingers, and three things. One. Four names: who asks, who writes, who gets the money, who only passes it on? || Memory 1: four parties? || 9
+Applicant, issuing bank, beneficiary, advising bank. Second. Why does the bank pay for sand? || Memory 2: why? || 6
+Because it deals with papers, and they were right. And the last. How do you find the limit? || Memory 3: LC limit = ? || 7
+Yearly purchases, divided by how often the letter goes round in a year. || Purchases ÷ cycles
+Siraj sends Hassan a voice message, and we may all listen. My bank promises you the money, not I. Another bank near you will tell you that the letter is real. Bring exact papers. And if you send me sand, my friend, the bank will pay you, and then I will come to Basra. || M: centre "B16: letter of credit" · "Promise of the issuing bank to pay against documents · non-fund" · "Applicant · issuing · beneficiary · advising (genuine) · confirming (promises too) · negotiating · reimbursing" · "Documents, not goods · strict compliance" · "Buyer fails: issuing bank pays, then a loan" · "UCP 600, ICC, 39 articles, 1 July 2007 · eUCP" · "Limit = yearly purchases ÷ cycles" · "Bills under LC: 20 %"
+Hassan answers in the night. He needs money before the harvest, to buy the boxes. And he asks, can I have a letter with a red line in it? What could that be? || Homework: "a letter with a red line" → what is that?
+Keerthana has eaten eleven dates. They were a sample, she says. Strictly in accordance with the documents. || Next: kinds of letters of credit

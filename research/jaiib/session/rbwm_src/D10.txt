@@ -1,0 +1,101 @@
+# D10 · "Shares without paper" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Depository and participant, demat and remat, minor, no minimum balance, pledge; factoring with and without recourse, TReDS again; leasing, government business, pension fund and gold schemes, intermediaries; whole plan of D10
+- Syllabus: D4.6 to D4.9 (depository services; portfolio services by banks; factoring; other para-banking).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Purushottam, Sudeep (tin boxes, Girija's brother). Case: Errupalem Commercial Bank, Wyra: Navya, Mr Lewis.
+- Greeting / goodbye: fresh for D10.
+===
+## Opening
+Lokesh's framed share hangs in the hall of Bhadra Bank today, on loan. Purushottam walks up to it with his nose almost on the glass. So that is what they look like, he says. I have eight hundred, and have never seen a single one. Good morning. Then let us look for them. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+Where are shares kept, if they are not on paper? This was the last question of the class before. || Homework: shares without paper: where are they kept?
+They are kept as electronic entries, in a depository. || As entries in a DEPOSITORY
+## The house for shares
+A bank keeps your money. A depository keeps your shares, in electronic form. || DEPOSITORY: keeps securities in ELECTRONIC form, as a bank keeps money
+India has two depositories, NSDL and CDSL. SEBI regulates both. || Two: NSDL (NSE and others) · CDSL (BSE) · both under SEBI
+They work under the Depositories Act of nineteen ninety-six. || DEPOSITORIES ACT, 1996
+But you cannot go to a depository yourself. You go to its agent, the depository participant, D-P for short. || DEPOSITORY PARTICIPANT (DP): the depository's AGENT, serves you
+A bank or a broker can be a depository participant. || Banks and brokers can be DPs
+So Bhadra Bank does not keep the shares. It is only the agent at the front door. || Bank = DP, not the depository
+CDSL. Is it a depository, or a depository participant? || CDSL: depository or participant? || 5
+A depository. || Depository
+And who is the owner of your shares? In the register of the company, the name of the depository is written. But you are the beneficial owner. You get the dividend, and you have the vote. || Registered owner: depository · BENEFICIAL OWNER: you: dividend, bonus, VOTE
+## Into the book, and out
+Lokesh's share is on paper. Before he can sell it on the exchange, it must be made electronic. This is called dematerialisation. || Paper → electronic = DEMATERIALISATION
+The way back is also possible. Electronic shares can be turned into paper again. That is rematerialisation. || Electronic → paper = REMATERIALISATION (asked)
+Electronic shares have no certificate numbers. Each one is as good as the other, and that is called fungible. || FUNGIBLE: no certificate numbers
+Purushottam would like to have one of his electronic shares on paper, to put on his wall. What is this process called? || Electronic share → paper → ? || 6
+Rematerialisation. || Rematerialisation
+Such a demat account has no minimum balance. It may even be empty. || MINIMUM BALANCE: NONE
+You can have more than one. But you need a PAN, and the bank must do the K-Y-C check. || Several accounts: allowed · PAN and KYC: needed
+Can a minor have one? Yes, but only as the sole holder, not together with somebody else. || MINOR: YES, only as SOLE holder (asked 5 times)
+The guardian operates the account until the child is eighteen. || Run by the GUARDIAN until 18
+And you can also pledge your shares to get a loan. || Shares can be PLEDGED for a loan
+A father wants to open a joint demat account with his son of eleven. Can he? || Joint demat account: father + son of 11 → ? || 6
+No. The account must be in the son's name alone, and the father operates it as guardian. || No: son alone, father operates
+## Managing portfolios
+Another service beside banking is portfolio management. You know already that a bank may offer it only through a group company. || PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval
+Three small rules are asked about it. The money must be taken for at least one year. || Money for at least 1 YEAR
+It may not be lent out in the overnight call money market. || NOT into call money, not lent to companies
+And if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep cash reserve on it. || Unused client money = borrowing → CRR and SLR
+## Selling a bill
+Now Sudeep comes in with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money. || Sudeep: invoices, 90 days to wait
+He could use TReDS. But there is also an older way, factoring. He sells his unpaid bills to a factor. || FACTORING: SELLS his receivables to a factor
+The factor pays him most of the money at once, and later collects the full amount from the buyer. || Money now · the factor COLLECTS from the buyer
+There are three parties. Sudeep, who sells the bills, is the assignor. || ASSIGNOR: the seller
+The buyer, who has to pay, is the debtor. And the third is the factor. || DEBTOR: the buyer · FACTOR: bank or factoring company
+But what if the buyer does not pay? In factoring with recourse, the factor takes the money back from Sudeep. || WITH RECOURSE: buyer fails → SELLER pays back
+In factoring without recourse, the factor bears the loss. || WITHOUT RECOURSE: the FACTOR bears it
+And in limited recourse, the two share it as they have agreed. || LIMITED RECOURSE: in between
+One option in the paper is, factoring with collateral security. There is no such type. || NOT a type: "with collateral security" (asked)
+For a bank, factoring counts as a loan. But a loan to whom? || Counts as a LOAN of the bank
+With recourse, it is a loan to the seller. Without recourse, it is a loan to the buyer. || Exposure: with recourse → SELLER · without → BUYER
+Each sale of bills is registered with CERSAI, the central registry, so that nobody sells the same bills twice. || Registered with CERSAI
+A factor has bought bills without recourse, and the buyer goes bankrupt. Who bears the loss? || Without recourse, buyer bankrupt → loss for? || 6
+The factor. || Factor
+On TReDS, a small seller, a large buyer and the financiers meet. What is the biggest advantage for the small seller? || TReDS: seller, buyer, financiers → main gain for the MSME? || 7
+Quick money, and without recourse. || Quick finance, without recourse
+A bank can also invest in a factoring company, but only up to ten per cent of its own capital and reserves. || Bank's investment in a factoring company: at most 10 % of capital and reserves
+## Other things beside
+Let us go quickly through a few more services beside banking. || Other para-banking
+A bank can lease machines to companies. That is treated as a loan. || EQUIPMENT LEASING, hire purchase: treated as LOANS
+It can sell government bonds to the public. || Retail sale of GOVERNMENT SECURITIES
+It collects taxes and pays pensions for the government. RBI appoints it as an agency bank for that, and pays it a commission. || GOVERNMENT BUSINESS as AGENCY BANK of RBI: commission
+The bank must send its claim for this commission to RBI within sixty days after the end of the quarter. || Claim within 60 DAYS after the quarter (old: 90)
+If the claim is too high, it pays penal interest at two per cent above the Bank Rate. || Wrong claim: BANK RATE + 2 %
+It can run a pension fund through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand. It must have made a profit for three years, and its net bad loans may be at most three per cent. || PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %
+And it can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less. || GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports
+The medium-term and long-term gold deposits ended in March twenty twenty-five. The short-term ones, up to three years, a bank may still offer. || Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice
+Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries. || FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds
+RBI and SEBI are not intermediaries. They are regulators. || NOT intermediaries: RBI, SEBI, IRDAI (regulators)
+A bank, a mutual fund, SEBI. Which one is not a financial intermediary? || Bank · mutual fund · SEBI → not an intermediary? || 6
+SEBI. || SEBI
+## Wyra, Errupalem Commercial Bank
+Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions about services beside banking. || Case: Errupalem Commercial Bank, Wyra · Navya
+A teacher has an empty demat account, and she is afraid of a fine for low balance. Is there one? || Q1. Empty demat account → fine for minimum balance? || 5
+No. A demat account has no minimum balance. || No minimum balance
+A weaver sold his bills to a factor, with recourse. The shop that bought his cloth has not paid. Who bears the loss? || Q2. With recourse, buyer has not paid → ? || 7
+The weaver. He must pay the money back to the factor. || The seller pays back
+An uncle has old share certificates on paper, and he wants to sell them on the exchange. What must he do first? || Q3. Paper shares, wants to sell → first? || 6
+Dematerialise them. || Dematerialise
+And Mr Lewis, the manager, says, our bank is a depository. Is that right? || Q4. The bank is a depository? || 5
+No. It is a depository participant. || No: a depository participant
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. What are the names of the two depositories? || 1. Two depositories? || 6
+NSDL and CDSL. || NSDL · CDSL
+Two. Electronic shares are turned into paper. What is this called? || 2. Electronic → paper? || 5
+Rematerialisation. || Rematerialisation
+Three. Can a minor have a demat account? || 3. Demat account for a minor? || 5
+Yes, as the sole holder, and the guardian operates it. || Yes: sole holder, guardian operates
+Four. In factoring without recourse, who bears the loss if the buyer does not pay? || 4. Without recourse: loss? || 5
+The factor. || Factor
+Five. Who works as the agent of a depository? || 5. Agent of the depository? || 5
+The depository participant. || Depository participant
+## From memory
+The frame hangs straight again. Before we finish, let us check three things from memory. One. Who gets the dividend on electronic shares, the depository or you? || Memory 1: dividend goes to? || 5
+You do. Two. What are the three kinds of factoring? || Memory 2: three kinds of factoring? || 8
+With recourse, without recourse, and with limited recourse. And the last one. Where is the sale of bills registered? || Memory 3: registered with? || 5
+With CERSAI. || CERSAI
+Purushottam has found his shares on his phone. Eight hundred, it says there. He holds the phone up beside the frame, and is a little disappointed. || M: centre "D10: beside the bank" · "Depository NSDL, CDSL · bank = participant" · "Demat, remat · no minimum · minor alone" · "Factoring: with, without, limited recourse · CERSAI" · "Agency for Government: 60 days" · "Gold scheme, pension fund 500 crore"
+Now he wants to buy the smaller flat after all. For a part of the price he needs a loan. What does the bank look at first? || Homework: a home loan: what does the bank look at first?
+Lokesh would not sell it, by the way. Not for eight hundred. || Next: the home loan

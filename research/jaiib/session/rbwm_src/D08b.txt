@@ -1,0 +1,107 @@
+# D08b · "A smaller flat" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Saving tax on capital gains: house to house (54, now 82), bonds (54EC, now 85), farm land (54B, now 83), other asset to house (54F, now 86), three-year rule, the account scheme, 54EE; second part of the plan of D08
+- Syllabus: D3.15, D7.3 (exemptions from capital gains tax).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam, Mr Srinivas. Case: Pillaperu Commercial Bank, Narsapur: Hrithik, Mrs Mathias.
+- Greeting / goodbye: fresh for D08b.
+===
+## Opening
+On the floor of Bhadra Bank a flat is being laid out with chalk. Here is the kitchen, says Purushottam, and steps over a line. And here is the balcony. Lokesh is standing in the bathroom, and does not know it. Welcome, come in through the door, please. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+If he buys a new flat with the money, does he save the tax? Our last class ended with this question. || Homework: a new flat with the money: does this save the tax?
+Yes, he can. Somebody who sells one home and buys another has not become richer. He has only moved. || Yes: from house to house
+## House to house
+The rule is section fifty-four of the old Act. In the new Act it is section eighty-two. || OLD 54 → NEW SECTION 82
+What he sells must be a residential house, held for more than twenty-four months. || Sold: a RESIDENTIAL house, LONG-TERM
+What he buys must also be a residential house. One house, in India. || Bought: ONE house, in INDIA
+And he must do it in time. He can buy it up to one year before the sale, or up to two years after it. || BUY: 1 YEAR before to 2 YEARS after
+If he builds a house, he has three years. || BUILD: within 3 YEARS after
+So remember one, two, three. One year before, two years after, three years to build. || 1 · 2 · 3
+How much of the gain is exempt? As much as he puts into the new house, up to ten crore rupees. || FREE: the GAIN put into the new house · up to Rs 10 CRORE
+Only the gain has to go into the new house, not the whole sale price. || The GAIN, not the sale price
+Purushottam's gain was twenty-four lakh, and the new flat costs thirty lakh. How much of the gain is taxed? || Gain 24 · new flat 30 → taxed? || 8
+Nothing. The whole gain went into the new flat. || Nil
+And if the new flat costs only eighteen lakh, how much of the gain is taxed? || Gain 24 · new flat 18 → taxed? || 8
+Six lakh. || 24 − 18 = Rs 6 lakh
+He sold his old flat in August twenty twenty-six. Until when must he buy the new one? || Sold August 2026 → buy until? || 7
+Until August twenty twenty-eight. || 2 years
+## Not so fast
+But what if he sells the new flat again within three years? Then the law takes the benefit back. || New house sold within 3 YEARS?
+The exempt gain is subtracted from the cost of the new flat. So his next gain becomes larger. || Cost of the new house is REDUCED by the exempt gain
+The new flat cost thirty lakh, and a gain of twenty-four lakh was exempt. He sells it after two years for thirty-five lakh. What does the law take as his cost? || New flat 30 · exempt 24 · sold within 3 years → cost? || 10
+Six lakh. Thirty minus twenty-four. || 30 − 24 = Rs 6 lakh
+So his gain is twenty-nine lakh, and not five. It is better to keep the new flat for three years. || 35 − 6 = Rs 29 lakh gain
+And if he must file his return, but he has not found a flat yet? Then he puts the money into a special account at a bank, under the Capital Gains Account Scheme. || Not yet bought by the return date → CAPITAL GAINS ACCOUNT SCHEME at a bank
+If he dies before he can use this money, it is not taxed for him or for his heirs. || Unused at death: not taxed for him or the heirs
+## Bonds instead
+Maybe somebody does not want a new house at all. Then there is a second way, special bonds. || No new house wanted?
+This is section fifty-four E-C of the old Act, and section eighty-five of the new one. You put the gain into notified bonds. || OLD 54EC → NEW SECTION 85: notified BONDS
+They come, for example, from the National Highways Authority, or from R-E-C, the Rural Electrification Corporation. || NHAI · REC · also HUDCO, IREDA
+You must buy them within six months of the sale. || within 6 MONTHS of the sale
+You can put in at most fifty lakh rupees. || at most Rs 50 LAKH
+And the money is locked for five years. || locked for 5 YEARS
+This works only for a long-term gain from land or a building. It does not work for shares or gold. || Only for LONG-TERM gains from LAND or BUILDING (asked 4 times)
+So remember six months, fifty lakh, five years. || 6 months · 50 lakh · 5 years
+A case from the paper. A house was sold on the first of January with a gain of forty lakh. The bonds were bought on the twenty-fifth of April for forty lakh. Is the gain exempt? || Sold 1 January · bonds 25 April · Rs 40 lakh → exempt? || 8
+Yes. It was within six months, and below fifty lakh. || Yes: within 6 months, within Rs 50 lakh
+A woman sells gold with a gain of ten lakh, and buys these bonds. Is her gain exempt? || Gain from GOLD → these bonds? || 5
+No. The gain must come from land or a building. || No: only land, building
+And the special account at the bank cannot be used for these bonds. It is only for a new house or land. || Account scheme: NOT for these bonds
+## From something else to a house
+But there is a way for the woman with the gold too. It is section fifty-four F of the old Act, and section eighty-six of the new one. || OLD 54F → NEW SECTION 86
+It is for somebody who sells any other long-term asset, like gold, shares or a plot, and buys a house with the money. || Sold: any OTHER long-term asset (gold, shares, plot) → bought: ONE HOUSE
+But here the whole sale money must go into the house, not only the gain. || Here the WHOLE SALE MONEY counts
+If only half of the sale money goes into the house, only half of the gain is exempt. || Part in → same PART of the gain is free
+As a formula. The exempt part is the gain, multiplied by the cost of the house, and divided by the net sale price. || FREE = gain × cost of house ÷ net sale price
+She sold gold for forty lakh, with a gain of ten lakh. She buys a small house for twenty lakh. How much of the gain is exempt? || Gain 10 · sale 40 · house 20 → free? || 11
+Five lakh. || 10 × 20 ÷ 40 = Rs 5 lakh
+So keep the two apart. From house to house, only the gain must be used. From another asset to a house, the whole money. || House → house: the GAIN · other → house: ALL the money
+Somebody sells shares, and he wants the whole gain to be exempt by buying a house. What must he put into the house, the gain or the whole sale money? || Shares → house: gain or whole sum? || 6
+The whole sale money. || Whole sale money
+## Fields
+For farmers near a town there is a rule of their own. It is section fifty-four B of the old Act, and section eighty-three of the new one. || OLD 54B → NEW SECTION 83
+Do you remember? Agricultural land in a village is not a capital asset, so its sale is not taxed anyway. This rule is for agricultural land in a town. || Only URBAN farm land (rural is outside the tax)
+If the farmer buys other agricultural land within two years, the gain is exempt. || New farm land within 2 YEARS
+The new land may be in a town or in a village. || New land: rural or urban
+A farmer sells a field at the edge of a city, and buys another field after eighteen months. Is he in time? || Urban field sold, new field after 18 months → in time? || 5
+Yes. He has two years. || Yes: 2 years
+And one old number still turns up in options, fifty-four E-E. It was for start-up funds, and it is not in the new Act any more. || 54EE: start-up fund units, up to Rs 50 lakh: NOT in the new Act
+## All four side by side
+Now let us put them side by side. Ask yourself two things. What was sold, and what was bought? || Sold → bought
+A house was sold, and a house was bought. That is fifty-four, now eighty-two. || HOME → HOME: 54 / 82
+Land or a building was sold, and bonds were bought. That is fifty-four E-C, now eighty-five. || LAND, BUILDING → BONDS: 54EC / 85
+Agricultural land in a town was sold, and other agricultural land was bought. That is fifty-four B, now eighty-three. || URBAN FIELD → FIELD: 54B / 83
+Another asset was sold, and a house was bought. That is fifty-four F, now eighty-six. || OTHER ASSET → HOME: 54F / 86
+The owner of a shop building sells it after many years, and buys bonds of the National Highways Authority. Which section of the old Act does he use? || Shop sold → NHAI bonds → old section? || 7
+Fifty-four E-C. || 54EC (now 85)
+And somebody sells shares, and builds a house with the money. Which section of the old Act is that? || Shares sold → house built → old section? || 6
+Fifty-four F. || 54F (now 86)
+## Narsapur, Pillaperu Commercial Bank
+Now some practice. In Narsapur, sellers come to Hrithik of Pillaperu Commercial Bank with their questions. || Case: Pillaperu Commercial Bank, Narsapur · Hrithik
+A woman sold a house with a gain of seventy lakh. After two months she puts sixty lakh into the bonds. How much of her gain is exempt? || Q1. Gain 70 lakh, bonds 60 lakh → exempt? || 9
+Fifty lakh. That is the limit for the bonds. || At most Rs 50 lakh
+A man sold his flat in March. He had already bought the new one ten months before the sale. Does this count? || Q2. New flat bought 10 months BEFORE the sale → counts? || 7
+Yes. Up to one year before the sale is allowed. || Yes: up to 1 year before
+Another man wants to buy his new house in Sri Lanka. Can he save the tax with it? || Q3. New house in Sri Lanka → ? || 5
+No. The house must be in India. || No
+And Mrs Mathias, the manager, says, you can sell the new house after one year without any problem. Is that right? || Q4. New house sold after 1 year → ? || 7
+No. If he sells it within three years, the benefit is taken back. || Exemption is clawed back: 3 years
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. Within how many months must you buy the fifty-four E-C bonds? || 1. 54EC bonds: within? || 5
+Within six months. || 6 months
+Two. How much can you put into these bonds at most? || 2. 54EC: at most? || 5
+Fifty lakh rupees. || Rs 50 lakh
+Three. From the sale of which assets must the gain come for these bonds? || 3. 54EC: gain from? || 6
+From land or a building. || Land or building
+Four. Under section fifty-four, how many years do you have to build a house? || 4. Section 54: to build? || 5
+Three years. || 3 years
+Five. After the sale of agricultural land in a town, within how many years must the farmer buy new agricultural land? || 5. 54B: new farm land within? || 5
+Within two years. || 2 years
+## From memory
+Lokesh has left the bathroom. Before we finish, let us check three things from memory. One. For a new house, how many years do you have before the sale, after the sale, and for building? || Memory 1: before · after · build? || 7
+One, two and three years. Two. When must the whole sale money go into the new house, and not only the gain? || Memory 2: whole sale money counts when? || 7
+When you sold something other than a house, like gold or shares. And the last one. For how many years are the bonds locked? || Memory 3: bonds locked for? || 5
+Five years. || 5 years
+Purushottam rubs out the balcony with his shoe. Too expensive, he says. And then he draws it again. || M: centre "D08b: saving the tax" · "54 → 82: home to home, 1, 2, 3 years, the gain, 10 crore" · "54EC → 85: land, building to bonds, 6 months, 50 lakh, 5 years" · "54F → 86: other to home, whole money" · "54B → 83: town field to field, 2 years" · "Hold the new house 3 years"
+Then he wants to know something else. He has an insurance policy from our bank. Did the bank make this product itself? || Homework: insurance and funds sold in a bank: whose products are they?
+In the evening the cleaner comes. She sweeps round the flat. || Next: selling for others

@@ -1,0 +1,91 @@
+# B02c · "Can the Cups Carry the Loan?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B02 (project cost, means of finance, break-even, DSCR, benchmarks)
+- Syllabus: B2.5 (term loan appraisal).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Imtiaz (paper cups). Case: Terna Commercial Bank, Latur: Shraddha, Balaji, Nasreen, Manohar.
+- Greeting / goodbye: fresh for B02c.
+===
+## Opening
+Bring your calculator. The basic one, with the big keys, the same as in the exam hall. On the desk of our manager Gowri at Kadamba Bank there are forty paper cups in a row, and Imtiaz has written a figure on each of them. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+His factory costs fifty-three lakh, he has thirteen, and he wants forty from us. Your question was how to find out if the cups can carry that. || Homework: factory 53 lakh · own 13 · loan 40 → can the cups carry it?
+You look at four things. What does it all cost, who pays which part, how many cups must he sell, and does enough stay in his hand each year? We take them one by one. || 1 COST · 2 WHO PAYS · 3 BREAK-EVEN · 4 DEBT SERVICE
+## What does it all cost?
+The first cups are the costs. Land, five lakh. The building, twelve. The machine, twenty-five. || Land 5 · building 12 · machinery 25 (Rs lakh)
+Together that makes forty-two. This is his fixed capital, the things that stay. || FIXED CAPITAL = land + building + machinery = 42
+In the exam it was easier. A machine for five lakh, and a factory building for three lakh. How much fixed capital is that? || Machinery 5,00,000 + building 3,00,000 → ? || 6
+Eight lakh. || Rs 8,00,000
+Then the costs before the first cup is made. The licence, the wages while he builds. Four lakh. || PRELIMINARY and PRE-OPERATIVE expenses: 4
+Something always goes wrong, so he keeps two lakh for surprises. || CONTINGENCIES: 2
+And there is one part that many people forget. He needs paper for the first weeks. The bank gives him a limit for that, but not all of it. His own share, usually a quarter, belongs to the project. Five lakh. || MARGIN MONEY for working capital (normally 25 %): 5
+Now we add up. Forty-two, four, two and five. What does it come to? || 42 + 4 + 2 + 5 → project cost? || 8
+Fifty-three lakh. That is his project cost, and you see that the paper for the first weeks is in it. || TOTAL PROJECT COST = Rs 53 lakh
+## Who pays for it?
+On the other side we write where the money comes from. Both sides must be the same, to the last rupee. || TOTAL COST = TOTAL MEANS OF FINANCE
+His own thirteen lakh, and our loan of forty. In other projects a subsidy may be there, or a loan from an uncle. || Promoter's money · term loan · subsidy · unsecured loans
+How much must a man put in himself? For the fixed things we ask for a quarter as a rule. Three quarters can be the loan. And such a term loan usually runs for three to ten years. || Usual MARGIN 25 % → term loan up to 75 % of fixed assets
+Here is a sum from the paper. Land twenty lakh, building forty, machinery sixty. And stock for thirty lakh. The margin is a quarter. How big can the term loan be? || Land 20 · building 40 · machinery 60 · stock 30 (Rs lakh) · margin 25 % → term loan? || 18
+Ninety lakh. Only the fixed things count, one hundred and twenty. The stock is working capital, that was the trap. || (20 + 40 + 60) × 75 % = 90 · stock is NOT in it
+And one with two banks. The project costs twenty crore. The owner brings five, and another bank gives five. What is the most that is left for us? || Cost 20 crore · owner 5 · other lender 5 → our maximum? || 10
+Ten crore. || 20 − 5 − 5 = Rs 10 crore
+Then we check the debt-equity ratio. What does he borrow, compared with what he owns? Up to two rupees borrowed for one of his own is healthy. For very heavy industries it may be three. || DEBT–EQUITY: up to 2 : 1 (capital-heavy: 3 : 1)
+For Imtiaz it is forty to thirteen. Is he inside two to one? || 40 ÷ 13 → ? || 8
+No. It is a little over three. So Gowri tells him to find more money of his own. Twenty-two lakh, and thirty-one from us. Then it fits. || 3.08 : 1 too high → own 22, loan 31 → 1.4 : 1
+## How many cups must he sell?
+Now the next cup. The rent, the watchman and the insurance cost six lakh a year, even if he does not make a single cup. Those are the fixed costs. || FIXED COSTS: Rs 6,00,000 a year
+He sells a box of cups for one hundred and fifty rupees. The paper and the glue in it cost ninety. So sixty rupees stay with him from each box. That is called the contribution. || Price 150 − variable cost 90 = CONTRIBUTION 60 a box
+How many boxes must he sell, until the six lakh are covered? || 6,00,000 ÷ 60 → boxes? || 12
+Ten thousand. This is his break-even point. No profit yet, and no loss any more. || BREAK-EVEN POINT = fixed costs ÷ contribution per unit = 10,000 boxes
+He can make thirty thousand boxes in a year. So he starts to earn when his factory is only a third full. We like that. || Capacity 30,000 → break-even at 33 %
+## The ratio that they love
+Here comes the one that is asked every time, the Debt Service Coverage Ratio. D-S-C-R. Each year he owes us an instalment and the interest. Is there enough in his hand for both? || DEBT SERVICE COVERAGE RATIO (DSCR)
+What does he have in his hand? Not only the profit. The depreciation too, because it is a non-cash expense. No money goes out for it. || Profit after tax + DEPRECIATION
+And the interest. It was already taken off before he counted his profit after tax, so we add it back. This is the step that people forget. || + INTEREST on the term loan (added back)
+Under the line we write what he owes in the year: the instalment, and the interest. || ÷ (INSTALMENT + INTEREST)
+Take these figures. Profit fifteen lakh, depreciation ten, interest five. And the instalment is ten. What is the ratio? || PAT 15 · depreciation 10 · interest 5 · instalment 10 → DSCR? || 18
+Thirty above, and fifteen below. The answer is two. || (15 + 10 + 5) ÷ (10 + 5) = 30 ÷ 15 = 2.00
+What does a two mean? For each rupee he owes us, he has two in his hand. || Rs 2 in hand for every Re 1 due
+And one? Then not one paisa may go wrong. Below one he cannot pay. || 1 = no cushion · below 1 = cannot service the loan
+So on average we want one and a half to two, and in no single year less than one. || Benchmark: average 1.5 to 2 · every year above 1
+If he also pays rent for a leased machine, that is added back as well. RBI writes it so. || + LEASE RENTALS, if any (RBI's definition)
+Now you do it for Imtiaz. Profit four lakh, depreciation three, interest three. The instalment is five. What do you get? || PAT 4 · depreciation 3 · interest 3 · instalment 5 → DSCR? || 18
+Ten above and eight below. One point two five. He can pay, but the cushion is thin. || 10 ÷ 8 = 1.25: below 1.5
+What can Gowri do with a good man and a thin cushion? She gives him more years. The instalment falls to three lakh. Try it again. || Instalment 3 instead of 5 → DSCR? || 14
+Ten divided by six. One point six seven. Now it is all right. || 10 ÷ 6 = 1.67
+In the paper somebody will say, this ratio shows if he can pay his bills this month. Is it so? || "DSCR is a short-term liquidity ratio" → true? || 6
+No. It is about the long loan, instalment and interest. || FALSE · it shows capacity to repay the TERM LOAN
+## Three words for the end
+How well is our loan covered by his land and machines? That is the Fixed Assets Coverage Ratio. We divide the value of the fixed assets by the long-term loan. A good value is about one and a quarter or more. || FIXED ASSETS COVERAGE RATIO = net fixed assets ÷ long-term loan · 1.25 or more
+Big projects are also judged by what future money is worth today. The Net Present Value, or N-P-V. If what comes back is worth more today than what goes in, it is above zero, and the project is good. || NET PRESENT VALUE above 0 · INTERNAL RATE OF RETURN above the cost of capital
+And what the factory is still worth at the very end, after all the years that we have counted, is called its terminal value. || TERMINAL VALUE: value left at the end of the forecast period · discounted back
+Then we ask, what if paper costs ten per cent more? We count it all again. This is a sensitivity analysis. || SENSITIVITY ANALYSIS: what if a cost or price changes?
+## Latur, Terna Commercial Bank
+In Latur they grow lentils, and Shraddha at Terna Commercial Bank counts faster than her machine. || Case: Terna Commercial Bank, Latur · Shraddha
+Balaji's oil mill has a profit of six lakh, depreciation four, interest two, and an instalment of four. What is the ratio? || Q1. PAT 6 · dep 4 · interest 2 · instalment 4 → DSCR? || 16
+Two. Twelve divided by six. || 12 ÷ 6 = 2
+Nasreen's fixed costs are nine lakh. From each bag thirty rupees stay with her. How many bags until she breaks even? || Q2. 9,00,000 ÷ 30 → ? || 11
+Thirty thousand. || 30,000 bags
+Manohar needs fixed things for eighty lakh. The margin is a quarter. How much can he borrow? || Q3. Fixed assets 80 lakh, margin 25 % → loan? || 9
+Sixty lakh. || Rs 60 lakh
+Her clerk has left the interest out of the upper line. Is the ratio now too high, or too low? || Q4. Interest forgotten in the numerator → DSCR? || 7
+Too low. || Too low
+## Five questions, the way they come in the paper
+Five from the paper. One. What does the D-S-C-R tell us? A: if he can pay instalment and interest. B: if he has cash today. || 1. DSCR shows: A ability to pay instalment + interest · B cash today || 5
+A. || A
+Two. Which average do banks like to see? || 2. DSCR: usual benchmark? || 5
+One and a half to two. || 1.5 to 2
+Three. How long does a term loan usually run? || 3. Term loan: usual tenure? || 5
+Three to ten years. || 3 to 10 years
+Four. Which part of the working capital goes into the project cost? || 4. Working capital in the project cost? || 6
+His margin, usually a quarter of it. || Margin money, 25 %
+Five. Fixed costs divided by what stays from each piece. What is it? || 5. Fixed costs ÷ contribution per unit? || 5
+The break-even point. || Break-even
+## From memory
+We stack the cups. Four last things. One. Which three things are above the line in the ratio they love? || Memory 1: DSCR numerator? || 8
+Profit after tax, depreciation, and the interest. Second. And below the line? || PAT + depreciation + interest · Memory 2: denominator? || 6
+The instalment and the interest. Third. How much may he borrow for each rupee of his own? || Instalment + interest · Memory 3: debt–equity? || 5
+Two rupees. And the last. Is stock part of the sum for a term loan? || 2 : 1 · Memory 4: stock in the term loan? || 5
+No. Only the fixed things. || No: fixed assets only
+Imtiaz drinks from one of his cups, and it holds. I add up everything, he says, and the paper for the first weeks too. I bring more of my own. Ten thousand boxes, and I lose nothing any more. And each year I need one and a half rupees in my hand for every rupee I owe you. || M: centre "B02c: can the project carry the loan?" · "Project cost = fixed assets + pre-operative + contingencies + margin for working capital = means of finance" · "Term loan about 75 % of FIXED assets · debt–equity up to 2:1" · "Break-even = fixed costs ÷ contribution per unit" · "DSCR = (PAT + depreciation + interest) ÷ (instalment + interest) · 1.5 to 2, never below 1" · "FACR 1.25+ · NPV above 0 · IRR above cost · sensitivity"
+He gets his loan. But his paper lies in the store for a month, and the cups another two weeks, and the tea shops pay after forty days. For how many days is his money away from home? || Homework: 30 days paper in store, 15 days cups in store, 40 days until the shops pay → how long is his money away?
+Gowri keeps the last cup for her pencils. It says forty on it, crossed out, and thirty-one beside it. || Next: how long is the money away?

@@ -1,0 +1,114 @@
+# B11b · "The bill for the shoes" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Billing cycle, free days, total and minimum amount due, interest from the day of purchase, with sums; cash from the machine; late payment; APR and effective rate; second part of the plan of B11
+- Syllabus: B6.1 (credit cards: billing and interest).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vasanthi (24) and her flatmate Deepika. Case: Sirumalai Commercial Bank, Natham: Prabha, Mr Joshua.
+- Greeting / goodbye: fresh for B11b.
+===
+## Opening
+Vasanthi has put her bill on the desk of Bhadra Bank, and she has turned it over, with the numbers down. Next to it is the bill of her flatmate Deepika, and it lies open. Let us begin with the brave one. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Both of them have spent a lot. Deepika has paid the full bill, and Vasanthi only a part. || Deepika paid ALL · Vasanthi paid a PART
+You went home from our last class with a question, what does the rest cost her, and from which day on? || Homework: what does the rest cost, from which day?
+From an earlier day than she believes. || Earlier than she thinks
+## The month of a card
+A card has its own month. With both of them it ends on the tenth. On that day the bill is made. It is called the billing date. || BILLING DATE: here the 10th of each month
+Then the bank gives them time to pay. Here, twenty days, until the thirtieth. The due date. || DUE DATE: here 20 days later, the 30th
+RBI wants the customer to have at least two weeks after the bill, before any interest begins. || At least ONE FORTNIGHT between the bill and interest
+Now see how clever Deepika is. She buys a mixer on the eleventh of June. When does it come onto a bill? || Bought on 11 June → on which bill? || 7
+Only on the tenth of July. And she pays on the thirtieth of July. || Bill 10 July · due 30 July
+So she has had almost fifty days for nothing. This is the interest-free period. || INTEREST-FREE PERIOD: 20 to 50 DAYS
+Vasanthi bought on the ninth of June. One day before the bill. How many days does she have until the thirtieth of June? || Bought 9 June, due 30 June → free days? || 8
+Twenty-one. So the interest-free period usually runs from twenty to fifty days, depending on the day you buy. || 21 days
+And if the tenth does not suit somebody, because his salary comes on the first? Then the bank must let him move the billing date, at least once. || Billing cycle may be CHANGED at least ONCE
+A man wants the longest possible time without interest. Billing date is the fifth. Should he buy on the fourth or on the sixth? || Billing date 5th: buy on the 4th or 6th? || 7
+On the sixth. Then it only comes onto the next bill. || Just AFTER the billing date
+## Two amounts on one bill
+On the bill are two numbers. A large one and a small one. The large one is all that she owes. || TOTAL AMOUNT DUE
+Whoever pays this by the due date, pays no interest at all. || Pay ALL by the due date → NO interest
+The small one is the minimum amount due. Usually five per cent of the bill. || MINIMUM AMOUNT DUE (MAD): usually 5 % of the outstanding
+But with a small bill, five per cent would be too little. So there is a floor, often two hundred and fifty rupees. The higher of the two. || or a fixed floor, often Rs 250, WHICHEVER IS HIGHER
+Vasanthi's bill is forty thousand. What is the smallest amount that she must pay? || 5 % of Rs 40,000 = ? || 10
+Two thousand. || Rs 2,000
+And Lokesh, our cashier, has a bill of three thousand. Five per cent of it would be a hundred and fifty. What must he pay at least? || 5 % of 3,000 = 150 · floor 250 → ? || 9
+Two hundred and fifty. The higher one. || Rs 250
+In a question they add the limit of the card, two lakh. Do not touch it. The minimum is taken from the bill. || MAD on the BILL, not on the card LIMIT
+And what does the minimum do for her? She is not in default. But the interest on the rest begins to run. || MAD paid: not overdue, but INTEREST on the rest
+On each bill there must be a warning, if you only pay the minimum, it will take years. || WARNING on every bill: minimum only → years, with compound interest
+And the minimum must at least cover the interest. Otherwise the debt would grow although she pays. || MAD must prevent NEGATIVE AMORTISATION
+Someone pays only the minimum amount each month. He believes that it costs him nothing. What is wrong? || "Minimum paid, so no cost" → ? || 6
+Interest runs on all the rest. || Interest on the balance
+## From the day of the shoes
+Vasanthi says, all right, I pay interest from the thirtieth on. No, says Rahmath from the loan desk, softly. From the day of the shoes. || From the due date? NO
+If you do not pay everything by the due date, the free days are gone. All of them, also those behind you. || Not all paid → INTEREST-FREE PERIOD is LOST
+Interest, or the finance charge, is counted from the day of the purchase. || INTEREST from the DATE OF PURCHASE
+And the new things that she buys now have no free days either, until all has been paid. || New purchases: no free days until everything is cleared
+But only on what is still open. The part that she has paid is taken off. || On the amount STILL OUTSTANDING, after payments
+How high is this interest, what the bill calls the finance charge? Three per cent a month. That sounds small. || 3 % a MONTH
+Multiply it by twelve. How much is it for a year? || 3 × 12 = ? || 6
+Thirty-six per cent a year. More than any other loan in this bank. || 36 % a YEAR
+And if each month's interest is added, and earns interest itself, it becomes even more. Almost forty-three. || With compounding: about 42.6 % a year
+The first one is the simple yearly rate, and the second is the effective rate. || Monthly × 12 = 36 % · EFFECTIVE rate = (1 + r)^12 − 1
+By today's rule of RBI, the A-P-R must show even more, the rate with all fees. || APR (RBI): interest + ALL fees and charges
+A bank takes three and a half per cent a month. What is that as a simple yearly rate? || 3.5 × 12 = ? || 8
+Forty-two per cent. || 42 %
+## The sum that comes in the paper
+Now slowly, with a pencil. Interest for some days is the amount, times the yearly rate, times the days, by three hundred and sixty-five. || INTEREST = AMOUNT × YEARLY RATE × DAYS ÷ 365
+Take thirty-six thousand five hundred rupees, at thirty-six per cent. For a whole year, that is thirteen thousand one hundred and forty. How much for one day? || 13,140 ÷ 365 = ? || 14
+Thirty-six rupees. Every day. || Rs 36 a day
+Now the story. Somebody bought for this amount on the ninth of June. Bill on the tenth, due on the thirtieth. He paid all of it on the fourth of July. || Bought 9 June · due 30 June · paid 4 July
+Four days too late. For how many days does he pay interest? || 9 June to 4 July → days? || 12
+Not four. Twenty-five. From the ninth of June to the fourth of July. || 25 days
+And at thirty-six rupees a day? || 25 × 36 = ? || 10
+Nine hundred rupees. For four days of forgetting. || Rs 900
+Now the twin of this question. Same card. He buys on the eighteenth of July, and pays everything on the eighteenth of August. How much interest? || Bought 18 July · paid all on 18 August → interest? || 15
+None. The bill comes on the tenth of August, and the due date is the thirtieth. He was in time. || Rs 0 (due 30 August)
+So before you calculate, look for the due date. || FIRST find the due date
+One more, a short one. A bill of twenty thousand, a minimum of one thousand is paid. How much is left? || 20,000 − 1,000 = ? || 6
+Nineteen thousand. And three per cent on it for the next month? || 19,000 × 3 % = ? || 12
+Five hundred and seventy. So on the next bill there are nineteen thousand five hundred and seventy. || Rs 19,570
+In some old answers, the interest is taken on the full twenty thousand. RBI says, only on what is still unpaid. || On the unpaid part only (RBI)
+## Cash from the wall
+On Vasanthi's bill there is another line. Two thousand rupees in cash, from the machine, with the credit card. || Cash with a credit card
+That was the most expensive thing she could do. For cash, there are no free days. Not one. || CASH WITHDRAWAL: NO interest-free period
+The interest begins on the same day. And there is a fee on top. || Interest from day 1 + CASH ADVANCE FEE
+It depends on how much, and for how long. Not on how often. || Depends on AMOUNT and DAYS, not on how often
+Two sisters draw four thousand each for ten days. One goes once, the other goes four times for a thousand, on the same day. Who pays more interest? || Once 4,000 · four times 1,000, same day → more interest? || 9
+Both the same. || Same amount, same days
+## Too late
+And if she pays nothing at all? She gets a three-day grace period when nothing can happen. || Unpaid: 3 days of grace
+After more than three days, the bank may take a late fee, and report her to the credit bureau. || MORE THAN 3 DAYS late → LATE FEE + report to the credit bureau
+The fee is calculated on what is still open after the due date, not on the whole bill. || Late fee on the amount STILL OUTSTANDING, not the total bill
+She had a bill of forty thousand, paid thirty-five, and forgot five. On which amount may the late fee be taken? || Bill 40,000 · paid 35,000 → late fee on? || 7
+On five thousand. || Rs 5,000
+A bill has been unpaid for twenty days. Which two things may the bank do now? || 20 days unpaid → the bank may? || 9
+Take a late fee, and report it to the bureau. || Late fee · bureau
+## Natham, Sirumalai Commercial Bank
+Now some practice. Two more bills, one open, one closed. In Natham, Prabha explains card bills for Sirumalai Commercial Bank. || Case: Sirumalai Commercial Bank, Natham · Prabha
+A baker owes sixty thousand. The minimum is five per cent. How much is it? || Q1. 5 % of 60,000 = ? || 9
+Three thousand. || Rs 3,000
+He pays just that. From which day does the interest on the rest run? || Q2. Pays the minimum: interest from? || 6
+From the day when he bought the things. || Date of purchase
+At thirty-six per cent, how much is it for ten days on the seventy-three thousand of another customer? For one day, it would be seventy-two rupees. || Q3. Rs 72 a day × 10 = ? || 9
+Seven hundred and twenty. || Rs 720
+Mr Joshua, the manager, says, tell him that cash with the card is free until the due date. Is that right? || Q4. Cash free until the due date → ? || 5
+No. Interest from the first day. || No free days for cash
+## Five questions, the way they come in the paper
+Five from the paper. One. How long is the interest-free period, usually? || 1. Interest-free period? || 6
+Twenty to fifty days. || 20 to 50 days
+Two. If you do not pay in full by the due date, what is lost? || 2. Not paid in full by the due date → lost? || 6
+The interest-free period. || Interest-free period
+Three. After how many days may a card be reported as overdue? || 3. Reported as overdue after? || 6
+After more than three. || More than 3 days
+Four. How is the finance charge calculated, once a month or for each day? || 4. Finance charge: monthly or daily? || 5
+For each day, on the balance. || Daily balance
+Five. A purchase of five hundred rupees, floor two hundred and fifty. What is the minimum amount due? || 5. Bill Rs 500: MAD? || 7
+Two hundred and fifty. || Rs 250
+## From memory
+Both bills lie open now, so let us check three things from memory. One. Two per cent a month. How much is it in a year, simply? || Memory 1: 2 % a month = ? a year || 6
+Twenty-four. Two. At least how many times must the bank let you change your billing date? || Memory 2: change of billing date: at least? || 5
+Once. And the last one. On what is the minimum amount calculated, on the bill or on the limit? || Memory 3: MAD on? || 5
+On the bill. || Bill
+Vasanthi pays everything, from her savings. Then she draws a small shoe on the calendar in the kitchen, at the thirtieth. Deepika draws a mixer beside it. || M: centre "B11b: the bill" · "Billing date → due date (≥ 14 days) · free 20-50 days" · "Total = no interest · minimum 5 % or Rs 250, the higher" · "Not all paid: interest from the PURCHASE day, on what is open" · "3 % a month = 36 %, effective 42.6 %" · "Amount × rate × days ÷ 365 · first find the due date" · "Cash: no free days + fee" · "> 3 days late: fee on what is open, bureau"
+By post comes a new card for Vasanthi's father. He never asked for it. And there is a bill of five hundred rupees with it. What must the bank do? || Homework: a card he never asked for, with a bill: what must the bank do?
+Rahmath looks at Vasanthi's feet. Good shoes, she says. They were a little more expensive than you thought. || Next: the rights of the card holder

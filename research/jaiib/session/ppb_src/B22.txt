@@ -1,0 +1,81 @@
+# B22 · "The Red Sign in the Lane" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B22 (NBFCs: what they are, layers, capital)
+- Syllabus: B17.1, B17.2, B17.3 (NBFCs, regulation, layers, capital).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Shankramma (chilli), Mr Joseph (manager of the finance company with the red sign). Case: Sipna Commercial Bank, Dharni: Tejas, Mrs Belsare, Rafique, Melghat Finance.
+- Greeting / goodbye: fresh for B22.
+===
+## Opening
+Today we are not in our bank. We stand in a lane near the bus station of Hosapete, Keerthana, Thimmaiah and you, under a red sign, and we pretend that we are looking at the shoes next door. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Shankramma from the hail village is inside. On the sign it says, loans in twenty minutes. You were asked if that is a bank too, and what it may not do. || Homework: a finance company → a bank? what may it NOT do?
+It is no bank. It is a non-banking financial company, an N-B-F-C. It lends like a bank, but three things are missing. || NON-BANKING FINANCIAL COMPANY (NBFC)
+## Three things are missing
+The manager, Mister Joseph, has seen us through the window and calls us in. Ask me, he says. Can I open a savings account here, asks Keerthana? No. He may not take money that people can ask back on any day, demand deposits. || 1. NO DEMAND DEPOSITS (no savings or current accounts)
+Can you give me a cheque book? No. He is not part of the great payment system. You cannot draw a cheque on a finance company. || 2. NOT part of the PAYMENT AND SETTLEMENT SYSTEM: no cheques drawn on itself
+And if you go broke, asks Thimmaiah? In our bank five lakh rupees of each depositor are insured. Here nothing is. || 3. NO DEPOSIT INSURANCE (DICGC: Rs 5 lakh, only for banks)
+A few of these companies may take money for a fixed time. But only a few, and with a special permission. || Some may take TERM deposits, with RBI's permission
+No cheques, no insurance, no savings accounts. Which one of these three does our own bank have? || Cheques · insurance · savings accounts → a bank has? || 5
+All three. || Bank: all three
+## Why do people go there?
+Shankramma has her money. Forty minutes, not twenty, but still. In a bank it would have been four days. || Faster
+Mister Joseph's man knows her field. He has eaten in her house. He looks at her chilli crop to judge what she earns. || Knows the PLACE and the people
+And he goes where no branch of a bank is. || LAST-MILE reach · flexible products · fast decision · customers without formal papers
+That is their strength. They reach people whom the banks do not reach. The price is a higher interest. || Edge over banks: reach, local knowledge, speed
+Why would a small farmer go to a finance company, although it is more expensive: because it is insured, or because it is near and quick? || Insured, or near and quick? || 5
+Because it is near and quick. || Reach + speed
+## Four floors
+There are thousands of such companies. One has two rooms, another one is larger than many banks. Should RBI look at all of them in the same way? || Very different sizes
+No. It has built a house with four floors. The higher the floor, the stricter the rules. This is called scale-based regulation. || SCALE-BASED REGULATION (SBR): 4 LAYERS
+On the ground floor, the base layer, are the small ones. They take no deposits, and all their assets together are less than one thousand crore. || BASE LAYER: non-deposit taking, assets under Rs 1,000 CRORE
+In old books this limit is five hundred. || Old: Rs 500 crore
+Some always live there, however large they are. The platforms where people lend to people. And the account aggregators, who carry your data from bank to bank. || Always in the base layer: PEER-TO-PEER platforms (P2P), ACCOUNT AGGREGATORS (AA)
+On the first floor, the middle layer, are all who take deposits, no matter how small. And the others from one thousand crore up. || MIDDLE LAYER: ALL deposit-taking NBFCs + others with Rs 1,000 CRORE and more
+Also the housing finance companies. || + housing finance companies, infrastructure finance companies …
+On the second floor, the upper layer, are the giants. Since July twenty twenty-six that means one lakh crore rupees and more. || UPPER LAYER: assets of Rs 1,00,000 CRORE and more (since 1 July 2026)
+Whoever moves in there must stay for five years at least. || Stays at least 5 YEARS
+And the top floor should be empty. RBI sends a company up there only if it sees a great danger for the whole system. || TOP LAYER: ideally EMPTY
+Two companies. One takes deposits and has assets of two hundred crore. The other takes none and has assets of two hundred crore. On which floors do they live? || Deposit-taking, 200 crore · non-deposit, 200 crore → layers? || 9
+The first one in the middle layer, the second one in the base layer. || Middle · base
+## A cushion of their own
+The floor is one thing. The other thing that RBI looks at is his capital. Mister Joseph has a file with a number on it, fifteen per cent. It is his capital adequacy, the cushion. Against all his assets, counted with their risk, he must hold at least fifteen per cent of his own capital. || CAPITAL ADEQUACY (CRAR): at least 15 % (middle layer and above)
+You know the sum from the banks. Tier one plus tier two, divided by the risk-weighted assets, times one hundred. || CRAR = (TIER 1 + TIER 2) ÷ RISK-WEIGHTED ASSETS × 100
+Of these fifteen, ten must be the best kind, tier one. || Tier 1: at least 10 %
+If a company mostly lends on gold, it needs twelve of the best kind. || GOLD LOAN company (half or more of its assets): Tier 1 at least 12 %, CRAR 15 %
+And the giants of the upper floor need nine per cent in the purest form, shares and reserves. That is common equity tier one. || UPPER LAYER: common equity (CET1) at least 9 %
+Here comes the trap in the sum. Tier two may count only as far as tier one goes. || TIER 2 counts at most up to 100 % of TIER 1
+A company has one hundred and twenty crore in tier one, and one hundred and fifty in tier two. How much of the second may it count? || Tier 1 = 120 · Tier 2 = 150 → Tier 2 counted? || 6
+One hundred and twenty. || Rs 120 crore
+Its weighted assets are one thousand two hundred crore. What is its capital adequacy? || (120 + 120) ÷ 1,200 × 100 = ? || 11
+Twenty per cent. || 20 % → above 15 %
+One word on these risk weights. How much does each loan count? A personal loan one hundred and twenty-five per cent, as in a bank. || Retail consumer loans: risk weight 125 %
+A good road or power plant, which already pays back, only seventy-five, or even fifty. || High-quality INFRASTRUCTURE: 75 % or 50 % (from 1 April 2026)
+## Dharni, Sipna Commercial Bank
+Now compare two neighbours in another place. In Dharni, at the edge of the tiger forest, Tejas of Sipna Commercial Bank drinks his tea next door to Melghat Finance. || Case: Sipna Commercial Bank, Dharni · Tejas
+Mrs Belsare has a fixed deposit of three lakh at the finance company. She thinks that it is insured, as in the bank. What does Tejas tell her? || Q1. Deposit at an NBFC → insured? || 5
+That it is not. || No DICGC cover
+Rafique wants to pay his rent with a cheque of Melghat Finance. Can he? || Q2. Cheque drawn on an NBFC? || 5
+No. There are none. || Not in the payment system
+Melghat Finance takes no deposits, and it has grown to one thousand four hundred crore. On which floor is it now? || Q3. Non-deposit, Rs 1,400 crore → layer? || 6
+In the middle layer. || Middle layer
+It has ninety crore tier one, thirty crore tier two, and weighted assets of one thousand crore. Is that enough? || Q4. (90 + 30) ÷ 1,000 → CRAR? enough? || 10
+Twelve per cent. No, it needs fifteen. || 12 % < 15 %
+## Five questions, the way they come in the paper
+Five from the paper. One. Which one may not accept demand deposits: a bank, or a finance company? || 1. No demand deposits: bank or NBFC? || 4
+A finance company. || NBFC
+Two. How many layers does the scale-based regulation have? || 2. SBR: layers? || 4
+Four. || 4
+Three. From which size is a company in the upper layer today? || 3. Upper layer from? || 5
+From one lakh crore rupees. || Rs 1,00,000 crore
+Four. What is the minimum capital adequacy for a gold loan company? || 4. Gold loan NBFC: minimum CRAR? || 5
+Fifteen per cent, with twelve in tier one. || 15 % (Tier 1: 12 %)
+Five. In which layer do the account aggregators always stay? || 5. Account aggregator: layer? || 5
+In the base layer. || Base layer
+## From memory
+We step back into the lane, and three things. One. The three things that such a company cannot give you? || Memory 1: three things missing? || 8
+A savings account, a cheque book, and insurance for your money. Second. The four floors from below? || Memory 2: four layers? || 7
+Base, middle, upper, and top. And the last. How much of tier two counts? || Memory 3: Tier 2 counts up to? || 5
+As much as there is in tier one. || 100 % of Tier 1
+Shankramma counts her notes under the sign, and says it to nobody in particular. He gave it to me quickly, and he takes more for it. I will never put my savings with him. For that I go to the other ones, who need four days. Each for what he is good at. || M: centre "B22: NBFCs" · "Not: demand deposits, payment system, deposit insurance" · "Edge: reach, local knowledge, speed" · "Layers: base under 1,000 crore, P2P, AA · middle: all deposit-taking, 1,000 crore+ · upper: 1 lakh crore+ · top: empty" · "CRAR 15 %, Tier 1 10 % (gold 12 %) · upper: CET1 9 % · Tier 2 up to Tier 1"
+But where does Mister Joseph get the money that he lends her? He takes no savings. Look at the calendar on his wall. It is from our own bank. How much may we lend to such a company, and for what not? || Homework: a bank lends to a finance company → how much? for what NOT?
+Thimmaiah buys the shoes after all. We had been looking at them for so long, he says. || Next: when a bank lends to a finance company

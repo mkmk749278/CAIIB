@@ -1,0 +1,98 @@
+# D05 · "He calls, she nods" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Portfolio management services: three kinds, SEBI rules (Rs 50 lakh, Rs 5 crore, no borrowing, separate, fees, exit load, reports), against mutual funds, good and bad sides, banks; first part of the plan of D05
+- Syllabus: D2.12, D2.13, D2.15 to D2.18 (portfolio management services).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Mr Hegde. Case: Kinnera Commercial Bank, Mannanur: Ruchitha, Mr Fernandez.
+- Greeting / goodbye: fresh for D05.
+===
+## Opening
+Mr Hegde has rung up Vanajakshi while she was in her bath. Now both of them are sitting in Bhadra Bank, and her hair is still wet. I have sold two of your shares, he says. And she says, have I allowed that? Good morning. This is just the question for us. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+When we parted last time, you were asked, may a portfolio manager decide alone? || Homework: may a portfolio manager decide alone?
+The answer is, it depends on the contract that she has signed. || It depends on the contract
+## Three contracts
+There are three kinds of contract, and they differ in one thing only. Who takes the decision? || Who says YES?
+In the first, the manager decides alone. He buys and sells, and he informs her afterwards. This is called discretionary. || 1. DISCRETIONARY: the MANAGER decides alone, within the contract
+In the second, he must ask her each time. He suggests, she says yes, and then he does it. This is called non-discretionary. || 2. NON-DISCRETIONARY: he suggests, the CLIENT decides, he carries it out (asked 9 times)
+And in the third, he only gives advice. She decides, and she buys the shares herself. This is called advisory. || 3. ADVISORY: he only advises, the client decides AND acts
+Vanajakshi looks into her folder. The contract says, discretionary. So he was allowed to sell. || Hers: discretionary → he may
+Now a case from the paper. The contract is non-discretionary. The customer is on a ship for two weeks, and nobody can reach her. Prices are crashing. What must the manager do? || Non-discretionary · client unreachable for 2 weeks · prices crash → manager? || 9
+He must wait. Without her instruction he may not sell, even if it hurts. || WAIT for the client's instruction
+In which contract does the manager have the most freedom? || Freest hand: which contract? || 5
+In the discretionary contract. || Discretionary
+## What is it at all?
+So what is this service? In a portfolio management service, P-M-S for short, one manager handles the investments of one client. It is made to measure, like a suit from a tailor. || PORTFOLIO MANAGEMENT SERVICES (PMS): made for ONE client
+The shares are in her own name, in her own demat account. || Securities in HER OWN demat account
+And the risk is hers too. The manager promises no return. In fact, he is not allowed to promise one. || At the client's RISK · NO guaranteed return
+And it is not for everybody. SEBI has fixed the minimum investment at fifty lakh rupees for each client. || Minimum: Rs 50 LAKH per client (asked 10 times; old: 25)
+SEBI is also the regulator that watches over these managers. || Regulator: SEBI (Portfolio Managers) Regulations, 2020
+A teacher has thirty lakh rupees, and he would like to join such a service. Can he? || Rs 30 lakh → PMS? || 5
+No. The minimum is fifty lakh. || No: Rs 50 lakh
+## What SEBI wants of him
+SEBI does not let just anybody manage such money. The manager must have a net worth of at least five crore rupees, at all times. || Manager's NET WORTH: at least Rs 5 CRORE (old: 2)
+And his duty is fiduciary. That means, he must always act in her interest, never in his own. || FIDUCIARY: acts in the client's interest
+He may not borrow for her, neither money nor shares. || NO BORROWING of money or securities for the client
+He must keep each client's money and shares separate from those of the others, and from his own. || Each client's money and shares SEPARATE
+In a discretionary contract, he may invest only in listed securities, the ones that are traded on an exchange. || DISCRETIONARY: only LISTED or traded securities
+In the other two contracts, up to a quarter of the money may go into unlisted ones. || Non-discretionary, advisory: up to 25 % UNLISTED
+And at least every three months he must send her a report. It also shows the commission that he paid to the distributor, the person who brought her to him. || REPORT at least every 3 MONTHS, with distributor's commission
+Prices are low, so Mr Hegde would like to borrow ten lakh and buy more shares for her. May he do it? || Borrow Rs 10 lakh for the client → allowed? || 5
+No. || No
+How often must he send her a report, at least? || Report: at least every? || 5
+At least every three months. || 3 months
+## What does it cost?
+Now, how does a portfolio manager charge his fees? || Fees
+There is one thing he may never take, and that is an upfront fee, a fee at the start. || NO UPFRONT fee
+He can charge a fixed fee, usually about two per cent a year. || FIXED fee: usually about 2 to 2.5 % a year
+Or he can take a share of the profit, if the profit goes above an agreed line. That line is called the hurdle. || or a share of the PROFIT above a line (hurdle)
+But if the portfolio falls first, he must bring it back to its earlier highest value before he takes a share again. This is the high watermark. || HIGH WATERMARK: no fee on merely winning back a loss
+Other operating costs can be at most half a per cent a year, without counting the brokerage. || Operating costs: at most 0.50 % a year (without brokerage)
+And if she wants to take her money out early? Then there is an exit load, a charge for leaving. At most three per cent in the first year, two in the second, one in the third, and nothing after that. || EXIT LOAD at most: year 1: 3 % · year 2: 2 % · year 3: 1 % · then NIL
+Three, two, one, nothing. But there is no lock-in. She can leave whenever she wants. || 3 · 2 · 1 · 0 · NO lock-in
+Why is there an exit load at all? So that clients do not run away after a month and disturb the plan. || Why? To discourage quick exits
+She takes out sixty lakh in the second year. What is the highest exit load that she may have to pay, in rupees? || Rs 60 lakh out in year 2 → at most? || 9
+One lakh twenty thousand. || 2 % = Rs 1.20 lakh
+## Suit or shirt from the shelf?
+Vanajakshi's daughter Shalini has a mutual fund. How is that different from portfolio management? || PMS or MUTUAL FUND?
+Shalini owns units of a big common pool. Her mother owns the shares themselves. || Fund: UNITS of a pool · PMS: the SHARES themselves
+Shalini can start with a few hundred rupees. Her mother needs fifty lakh. || Fund: small sums · PMS: Rs 50 lakh
+The mutual fund is the same for all its investors. The portfolio is made for one client. || Fund: same for all · PMS: made to MEASURE
+For example, a client can say, I do not want shares of any cigarette company. In a mutual fund you cannot ask for that. || "No tobacco": possible in PMS
+A rich client wants only companies that are good for nature and for people. What kind of portfolio will the manager build for her? || Only firms good for nature and people → ? || 6
+A portfolio by social values, also called an E-S-G portfolio. It stands for environmental, social and governance. || Portfolio by ESG / social values
+Is portfolio management always better? No. The fees are higher, the money sits in only a few shares, and she pays tax on the profit of each sale. || BAD sides: high entry · higher FEES · concentrated · tax at each sale · paperwork
+In a mutual fund, who owns the shares: Shalini, or the fund? || Fund's shares: whose name? || 5
+The fund. Shalini owns only the units. || The fund
+## And the bank?
+May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI. || BANK: only through a GROUP company, with RBI's prior approval
+And there, too, nobody may promise a fixed return. || No guaranteed return
+For very large investors, the ones with ten crore rupees or more, the rules are lighter. SEBI trusts them to look after themselves. || LARGE VALUE accredited investor: from Rs 10 CRORE, fewer limits
+## Mannanur, Kinnera Commercial Bank
+Now some practice. In Mannanur, Ruchitha of Kinnera Commercial Bank has four questions about portfolio management on her desk. || Case: Kinnera Commercial Bank, Mannanur · Ruchitha
+A contractor has seventy-five lakh, and he does not want a phone call before every trade. Which contract suits him? || Q1. Rs 75 lakh, no calls wanted → which kind? || 5
+Discretionary. || Discretionary
+The manager promises him twelve per cent for sure. What does Ruchitha think? || Q2. "12 % guaranteed" → ? || 5
+That is not allowed. No manager may guarantee a return. || Not allowed
+He also wants one per cent at the start, just for joining. Is that allowed? || Q3. 1 % for joining → allowed? || 5
+No. There can be no upfront fee. || No upfront fee
+And Mr Fernandez, the branch manager, asks, can our branch offer this service on its own? || Q4. Branch offers PMS itself? || 6
+No. Only through a group company, and with the approval of RBI. || Group company, RBI approval
+## Five questions, the way they come in the paper
+And now five short ones, as they come in the exam. One. What is the minimum investment for portfolio management? || 1. PMS minimum? || 5
+Fifty lakh rupees. || Rs 50 lakh
+Two. What is the minimum net worth of a portfolio manager? || 2. Manager's net worth? || 5
+Five crore rupees. || Rs 5 crore
+Three. The manager suggests, and the customer decides. Which contract is that? || 3. Suggests, client decides? || 5
+Non-discretionary. || Non-discretionary
+Four. What is the highest exit load in the first year? || 4. Exit load, year 1? || 5
+Three per cent. || 3 %
+Five. Who regulates portfolio managers? || 5. Regulator? || 5
+SEBI. || SEBI
+## From memory
+Her hair is dry now. Before we finish, let us check three things from memory. One. In portfolio management, in whose name are the shares? || Memory 1: PMS: shares in whose name? || 5
+In the name of the client. Two. Can you name one thing that the manager may never do for her? || Memory 2: he may never? || 7
+Borrow, or promise a return. And the last one. What is the difference between non-discretionary and advisory? || Memory 3: non-discretionary · advisory? || 8
+In non-discretionary, the manager does the buying after her yes. In advisory, she does it herself. || He acts · she acts
+Vanajakshi signs once more that he may decide alone. But no phone calls between seven and eight, she writes underneath. || M: centre "D05: portfolio management" · "Discretionary: he decides · non: she decides · advisory: she acts" · "Rs 50 lakh · net worth Rs 5 crore" · "No borrowing, no guarantee, no upfront fee" · "Exit 3, 2, 1, 0 · report every 3 months" · "Own shares, not units" · "Bank: group company"
+But one question stays with her. Those two shares had gone up. Why did he sell exactly those? || Homework: why does a manager sell shares that have gone up?
+Mr Hegde notes it down in his diary, with the time. || Next: how a portfolio is built

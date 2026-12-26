@@ -1,0 +1,140 @@
+# BR · "The Life of One Loan" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Revision of Module B, from its finished classes; every figure taken from them
+- Syllabus: B1 to B20 (revision; the points that past papers asked most).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027 · rules as on 31 December 2026".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Rudresh (baker) and other customers of Module B.
+- Greeting / goodbye: fresh for BR.
+===
+## Opening
+It smells of cardamom again. Rudresh, the baker, has brought a cake with one candle on it, because his loan has a birthday today. Take the big piece, you were there from the first day. || JAIIB Principles & Practices of Banking · Module B · REVISION · May / June 2027
+Before we cut it, we walk once through the whole life of a loan, from the first question to the last rupee. I ask, you answer aloud, and then I say it. || Module B: the life of one loan · answer ALOUD in the pause
+You had a task. A stranger wants a loan. What are your first three questions? || Homework: a stranger wants a loan → first three questions?
+Mine are these. Who are you? What do you need it for? And from what will you pay it back? The security comes only after that. || WHO? · WHAT FOR? · HOW will it be REPAID? → security never replaces repayment
+Now light the candle. || The life of a loan
+## Before the first rupee
+Rudresh wants an oven for eight lakh. It works for ten years. Which kind of loan is that? || Oven, 10 years → kind of loan? || 5
+A term loan. It is paid back out of his profit, in instalments. || TERM LOAN: fixed assets, instalments, from profit
+And for flour and sugar, that he uses up each month? || Flour, sugar → kind of finance? || 5
+Working capital, for example a cash credit. || WORKING CAPITAL: current assets, CASH CREDIT
+How much may a single customer get at the most, as a share of our tier one capital? || One borrower: maximum? || 6
+Twenty per cent. A whole group, twenty-five. || One customer 20 % of TIER 1 · group 25 %
+Our bank only promises to pay, and no money goes out. Is that fund based? || Only a promise → fund based? || 4
+No. Non-fund based. A guarantee, for example, or a letter of credit. || NON-FUND BASED: guarantee, LC
+Now the project. A ratio shows whether he can pay instalment and interest out of what he earns. What is it called? || Can he pay instalment + interest? → ratio? || 6
+The debt service coverage ratio. One and a half to two is good. || DSCR: 1.5 to 2, never below 1
+## The money that turns
+His projected turnover is two hundred lakh. He is small, so we use the Nayak Committee turnover method. How much does the bank give at the least? || Projected sales Rs 200 lakh → bank's minimum? || 14
+Forty lakh, twenty per cent. And he himself must bring five per cent, ten lakh. || TURNOVER METHOD: bank 20 % = 40 · owner 5 % = 10 lakh
+On the sales of last year, or of next year? || Last year's or next year's sales? || 4
+Of next year. || PROJECTED turnover
+And up to which limit do we use it? || Turnover method up to? || 4
+Up to five crore rupees. || Rs 5 CRORE
+For larger firms, we use Tandon. Current assets are one hundred, and other liabilities are twenty. How much does the second method give? || Tandon II: current assets 100, other current liabilities 20 → bank? || 16
+Fifty-five. Seventy-five per cent of one hundred, less twenty. || 75 % × 100 − 20 = 55
+The stock in his shop is worth ten lakh, but he has not paid two of them yet. The margin is a quarter. What is the drawing power? || Stock 10 lakh, unpaid 2, margin 25 % → drawing power? || 16
+Six lakh. Eight lakh is really his, and a quarter of that is kept aside as margin. || (10 − 2) × 75 % = Rs 6 LAKH
+## What does it cost him?
+Next, the price of a loan. A home loan at a floating rate, today. On what is it built: on our own costs, or on something outside, like the repo rate? || Floating home loan: own cost or external benchmark? || 5
+On something outside. || EXTERNAL BENCHMARK (repo, T-bill), reset at least every 3 months
+And before that, from twenty sixteen on? || From April 2016 → rate system? || 5
+The M-C-L-R. Before it the base rate, and before that B-P-L-R. || BPLR → BASE RATE 2010 → MCLR 2016 → EXTERNAL 2019
+He pays late. We take a penal charge. May we add interest on it? || Penal charge: interest on it? || 4
+No. It is never compounded. || PENAL CHARGE, not compounded
+One page tells him all costs. What is it called, and how many working days does he have to think? || One page with all costs → name? days? || 7
+The Key Facts Statement, at least three working days. || KFS: 3 WORKING DAYS
+## What we hold in our hand
+Now the security. Gold lies in our safe. A car stands before his house. Which one is a pledge, which one a hypothecation? || Gold in our safe · car at his house → names? || 7
+The gold is a pledge, the car is a hypothecation. || PLEDGE (we have it) · HYPOTHECATION (he has it)
+And his land? || Land → ? || 4
+A mortgage. The one with the title deeds is the equitable mortgage. || MORTGAGE, TPA s. 58 · title deeds = EQUITABLE
+Gold worth two lakh rupees. What percentage may we lend on it? || Gold loan up to Rs 2.5 lakh: LTV? || 5
+Eighty-five per cent. Above two and a half lakh eighty, above five lakh seventy-five. || LTV 85 · 80 · 75 %
+A life insurance policy, or a bill that somebody owes him. How is it transferred to us? || Life policy, book debt → charge? || 5
+By assignment. For debts it is in the Transfer of Property Act. || ASSIGNMENT: TPA s. 130 · policy: Insurance Act s. 38
+Where do we write down that this house belongs to our loan, so that nobody borrows on it twice? || Central register of charges? || 5
+At CERSAI. A charge of a company also goes to the Registrar, within thirty days. || CERSAI · companies: ROC within 30 DAYS
+## Somebody stands beside him
+Not only things can stand behind a loan, people can too. His uncle says, if he does not pay, I pay. How many people are in this contract, and how many in an indemnity? || Guarantee: parties? indemnity: parties? || 7
+Three, and two. || GUARANTEE 3 (s. 126) · INDEMNITY 2 (s. 124)
+Must we first go to Rudresh? || Must the bank sue the borrower first? || 4
+No. The uncle is liable just as far as he is. Co-extensive. || CO-EXTENSIVE, s. 128
+How many years do we have before our loan documents become time-barred in court? || Limitation for a loan? || 4
+Three. If he signs once more in time, it begins again. || 3 YEARS · acknowledgement in time → fresh period
+## The cough
+So far everybody was honest and quick. Now somebody pays late. Forty days. Which step is that? || Term loan, 40 days late → ? || 5
+S-M-A one. Up to thirty days it is zero, up to sixty one, up to ninety two. || SMA-0 to 30 · SMA-1 to 60 · SMA-2 to 90
+And after more than ninety days? || More than 90 days → ? || 4
+A non-performing asset, N-P-A. No more interest is booked, unless he really pays. || NPA: more than 90 DAYS · income only on cash basis
+For how long is it substandard? || Substandard: up to? || 4
+Up to twelve months. Then it is doubtful. || SUBSTANDARD to 12 months → DOUBTFUL → LOSS
+A substandard loan of ten lakh, with good security. How much do we put aside? || Substandard, secured, Rs 10 lakh → provision? || 8
+One and a half lakh, fifteen per cent. Without security it would be twenty-five. || 15 % secured · 25 % unsecured
+And one that has been doubtful for two years, fully secured. Which percentage? || Doubtful for 2 years, secured part → ? || 6
+Forty. In the first year twenty-five, after the third one hundred. || DOUBTFUL: 25 · 40 · 100 % · unsecured part always 100 %
+Gross bad loans are five crore, advances one hundred crore. What is the gross ratio? || Gross NPA 5 crore ÷ 100 crore → ? || 6
+Five per cent. || 5 %
+## The hospital
+And if the cough does not go away, we turn to recovery laws and tribunals. He does not pay, and his shop is mortgaged to us. We recover without a court. Which Act, and how many days in the notice? || No court → Act? notice? || 7
+The SARFAESI Act, sixty days. || SARFAESI ACT 2002, s. 13(2): 60 DAYS
+Not for farm land. And not below one lakh rupees. || NOT: farm land, up to Rs 1 lakh
+If he thinks that our action is wrong, where does he go, and within how many days? || Borrower's appeal → where? days? || 7
+To the Debts Recovery Tribunal, within forty-five. || DRT, 45 DAYS
+And what about us? From what minimum amount can a bank go there? || Bank's case at the DRT: from? || 4
+From twenty lakh rupees. || Rs 20 LAKH
+A company cannot pay its dues. Which law applies, and from what minimum amount? || Insolvent company → law? minimum default? || 7
+The Insolvency and Bankruptcy Code. One crore. || IBC 2016, NCLT: default of Rs 1 CRORE
+And small cases up to twenty lakh, with a cup of tea and no court fee. Where do they go? || Small cases, no court fee → ? || 5
+The Lok Adalat. What it says, is final. || LOK ADALAT: loans to Rs 20 lakh · award = decree, no appeal
+## Boxes from far away
+Back to healthy customers, and to trade. Siraj buys dates in Basra, which bank document makes two strangers trust each other? || Two strangers trade → bank's paper? || 5
+The letter of credit. The bank deals with papers, not with goods. || LC: documents, not goods · UCP 600
+He buys for three hundred and sixty lakh a year, and one letter runs for ninety days. What should his limit be? || Purchases 360 lakh · 90 days → LC limit? || 18
+Ninety lakh. Four rounds in a year. || 360 ÷ 4 = Rs 90 LAKH
+A letter that gives money before the ship leaves, and also for storage. Red clause, or green clause? || Advance + storage → red or green? || 5
+Green. || GREEN CLAUSE · red: only the advance
+A guarantee, or a letter of credit. Which one pays only if something goes wrong? || Pays only on default → LC or guarantee? || 5
+The guarantee. || BANK GUARANTEE on default · LC when all goes well
+## For whom the country wants us to lend
+Next, the loans that the country wants from us. Of our loans, how much must go to the priority sector? || Commercial bank: priority sector? || 4
+Forty per cent. Regional rural banks seventy-five, small finance banks sixty. || 40 % · RRB 75 % · SFB, UCB 60 %
+And within it, for farming? || Agriculture? || 4
+Eighteen. Ten of these for small and marginal farmers. || AGRICULTURE 18 % · small and marginal 10 % · micro 7.5 % · weaker 12 %
+Forty per cent of what? || 40 % of? || 5
+Of the adjusted net bank credit. Or of the off-balance exposures, if they are higher. || ANBC or CEOBSE, whichever is HIGHER
+Net bank credit is nine hundred crore. The bank holds non-S-L-R bonds till maturity for one hundred, and has issued infrastructure bonds for fifty. What is the A-N-B-C? || NBC 900 + HTM bonds 100 − infrastructure bonds 50 → ANBC? || 16
+Nine hundred and fifty crore. The first is added, the second is taken away. || 900 + 100 − 50 = Rs 950 CRORE
+## In the field
+The farmer comes first there. Nagappa gets a Kisan Credit Card. His crop costs one lakh by the scale of finance. We add ten per cent for the house, and twenty for repairs. What is the limit in the first year, without the insurance? || KCC year 1: 1,00,000 + 10 % + 20 % → ? || 16
+One lakh thirty thousand. || Rs 1,30,000 (+ insurance)
+And how much does it grow each year? || KCC: growth per year? || 4
+By ten per cent. || 10 % a year
+He insures his Kharif paddy crop. What percentage of the sum insured does he pay himself? || PMFBY kharif: farmer's premium? || 4
+Two per cent. For the winter crops, the rabi, one and a half, and for commercial crops five. || KHARIF 2 % · RABI 1.5 % · commercial 5 %
+If he pays back in time, what does his crop loan of three lakh cost him in a year? || Crop loan up to 3 lakh, paid in time → rate? || 5
+Four per cent. || 7 % − 3 % = 4 %
+## Small and poor
+And after the farmer, the small firms and the poor households. Machines for twenty crore, sales of ninety crore. Micro, small or medium? || Investment 20 · turnover 90 crore → ? || 7
+Small. Up to twenty-five and one hundred. || MICRO 2.5 / 10 · SMALL 25 / 100 · MEDIUM 125 / 500 crore
+How many days may a buyer take at the most, before he pays a small firm? || Longest payment period to a small supplier? || 4
+Forty-five. After that he pays three times the Bank Rate. || 45 DAYS · 3 × Bank Rate, compounded monthly
+On TReDS bills are sold. If the buyer fails, may the bank come back to the seller? || TReDS: recourse to the seller? || 4
+No, never. || WITHOUT RECOURSE
+For small collateral-free loans, the C-G-T-M-S-E trust gives a guarantee. How much of the loss does it cover for a woman? || CGTMSE: women? || 5
+Ninety per cent. In general seventy-five. || CGTMSE: women 90 · general 75 % · up to Rs 10 CRORE
+MUDRA. What is the smallest category called, and what is its loan limit? || PMMY: smallest box? limit? || 6
+Shishu, up to fifty thousand rupees. || SHISHU 50,000 · KISHORE 5 lakh · TARUN 10 · TARUN PLUS 20 lakh
+Which body leads the P-M-E-G-P in the whole country? || PMEGP: nodal agency? || 5
+The Khadi and Village Industries Commission. || KVIC
+Women under a tamarind tree. How many may be in one group? || Self help group: members? || 4
+Ten to twenty. In the hills five are enough. || 10 to 20 · difficult areas 5
+And how much comes into their revolving fund? || Revolving fund? || 5
+Twenty to thirty thousand rupees. || Rs 20,000 to 30,000
+And finally, an N-B-F-C, a finance company. Which three things can it not give you that a bank can? || NBFC: three things missing? || 8
+A savings account, its own cheques, and deposit insurance. || No demand deposits · no payment system · no DICGC cover
+## The candle
+Blow out the candle now. If any part of this loan journey felt unclear, go back and revise only that lesson. || Weak part? Go back to those classes only
+First ask, then count, then agree on the price. Hold something in the hand, write it down, and watch. And if it coughs, act early. || Ask → assess → price → secure → document → monitor → act early
+Rudresh has paid his last instalment this morning. He gets his papers back, and a letter that he owes us nothing. He has framed it, next to the picture of the first oven. || M: centre "BR: the life of a loan" · "Before: who, what for, how repaid · 20 % of Tier 1 · DSCR" · "Working capital: 20 % of projected sales, Tandon II, drawing power" · "Price: external benchmark, KFS" · "Security: pledge, hypothecation, mortgage, assignment, CERSAI" · "SMA 30 / 60 / 90 → NPA → 15 / 25, 25 / 40 / 100 %" · "SARFAESI 60 days, DRT 45 days, IBC 1 crore, Lok Adalat" · "LC papers, BG default" · "PSL 40 / 18 / 10, KCC, MSME 45 days, SHG 10–20"
+And then somebody asks something quite simple. All this, every rupee and every signature, where is it really? In the cupboard? In the computer? And if the power fails? || Homework: if the computer is off, where is the customer's money?
+The cake is gone. Our clerk Thimmaiah calls it a loss asset, fully written off. || Next: Module C, the machines

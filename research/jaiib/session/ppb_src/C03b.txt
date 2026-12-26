@@ -1,0 +1,97 @@
+# C03b · "A Message to Rotterdam" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C03 (INFINET, BANKNET, NICNET, SWIFT)
+- Syllabus: C4.5 (networks of Indian banks, SWIFT).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Ruth (her daughter studies in Rotterdam). Case: Mor Commercial Bank, Pathri: Udaykumar, Yamini.
+- Greeting / goodbye: fresh for C03b.
+===
+## Opening
+Ruth has not slept, one can see that. She stands at the desk of our manager Gowri with a letter from a university in Rotterdam, and you move your chair a little, so that she can sit. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+Her daughter must pay the fees by Friday. Can the bank reach a bank in Holland, she asks? You have been asked something smaller. Is there one network, at home, where only banks may come in? || Homework: a network only for banks → its name?
+There is one. And for the world there is another one. We begin at home. || India: INFINET · world: SWIFT
+## A house only for banks
+Its name says it. Indian Financial Network, INFINET. || INFINET = INDIAN FINANCIAL NETWORK
+Not everybody can come in. The Reserve Bank, the banks, and a few financial institutions. They are members, and the door is closed for all others. || Members only: RBI, banks, financial institutions
+Such a closed circle is called a closed user group. The paper asks for this word again and again. || CLOSED USER GROUP (CUG)
+It began in June nineteen ninety-nine, with dishes and a satellite. You have seen such a dish at Hemlatha's. Today it runs on lines. || JUNE 1999 · first satellite (VSAT), today leased lines and MPLS
+And where is its central hub? In Hyderabad. It was built by the I-D-R-B-T, the Institute for Development and Research in Banking Technology. || Central hub: HYDERABAD · set up by IDRBT (Institute for Development and Research in Banking Technology)
+Today a company of the Reserve Bank runs it, IFTAS. || Run by IFTAS (Indian Financial Technology and Allied Services), owned by RBI
+A shopkeeper would like to rent a place on INFINET, for his six shops. Can he? || Shopkeeper on INFINET → ? || 5
+No. It is a closed user group. || Members only
+## Older names, and neighbours
+Before it there was another one, from nineteen ninety-one, BANKNET. Each of its large computers was tied to all the others. Which shape was that? You had it with the children. || BANKNET, 1991: early network of RBI and banks
+A mesh. || BANKNET: MESH topology
+Another name sounds similar, and has nothing to do with banks. NICNET. It connects the offices of the government, from Delhi down to the district. || NICNET = NATIONAL INFORMATICS CENTRE NETWORK: GOVERNMENT offices
+And one more, which you have used without knowing. You take our card to the machine of another bank, and it gives you money. The National Financial Switch makes that possible. || NATIONAL FINANCIAL SWITCH (NFS), run by NPCI: connects the ATMs of all banks
+For letters between Indian banks there is a system of its own, S-F-M-S. The Structured Financial Messaging System. || SFMS = STRUCTURED FINANCIAL MESSAGING SYSTEM (December 2001): messages between banks in India
+Keep it for a moment. It has a big brother in the world. || SFMS (India) ↔ SWIFT (world)
+A district collector's office, a bank's ATM, and the Reserve Bank with its member banks. Which three networks do they use? || Collector's office · ATMs · RBI and banks → networks? || 10
+NICNET, the National Financial Switch, and INFINET. || NICNET · NFS · INFINET
+## The letter that everybody believes
+And now Ruth. Gowri can write an e-mail to the bank in Rotterdam: please pay four thousand euros to the university. Would they do it? || An e-mail between banks? Nobody would trust it
+Never. Anybody could have written it. So the banks of the world have built their own post office. SWIFT. || SWIFT: secure messages between banks worldwide
+You must know its full name once. Society for Worldwide Interbank Financial Telecommunication. || SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION
+It is in Belgium, near Brussels. It belongs to nobody alone. The member banks own it together, as a cooperative, and it is not there for profit. || Headquarters: BELGIUM · COOPERATIVE owned by member banks · not for profit
+Not to the World Bank, although you may read it so. || NOT owned by the World Bank or the IMF
+It is open day and night, all through the year. In Rotterdam it is morning, and here it is noon. || 24 × 7, all days
+And every message has the same form. The amount always in the same place, the name always in the same place. So a machine can read it. || STANDARD message formats · confidential, protected against changes
+Somebody says, SWIFT works in the banking hours of Belgium. Is that right? || "Only in banking hours" → right? || 4
+No. It works around the clock. || 24 × 7
+## A letter is not money
+Ruth breathes again. So SWIFT brings the money to Rotterdam? || SWIFT brings the money?
+No. And here most people fall. SWIFT brings only the message. Not one euro goes through it. || SWIFT = MESSAGING, NOT SETTLEMENT · holds no money
+Then how does the money come there? We have an account with a bank in Holland, in euros. For us it is our nostro, our money with you. || NOSTRO account: our money at the foreign bank
+SWIFT says to that bank, take four thousand from our account and give it to the university. So the money was there all the time. || Settlement: through NOSTRO / VOSTRO accounts
+And if the money gets lost on the way, does SWIFT pay for it? No. It is the postman. || SWIFT takes no financial liability
+What does SWIFT do: does it carry the message, or does it settle the payment? || Message or settlement? || 4
+It carries the message. || Messaging only
+## An address of eleven characters
+But how does the letter find that one bank among eleven thousand? Each bank has a code. || BIC = BANK IDENTIFIER CODE, the SWIFT code
+Ruth has it on her letter. Eight characters, or eleven. Let us read it from the left. || 8 or 11 characters
+The first four are the bank. || Characters 1-4: BANK
+The next two are the country. For Holland N-L, for India I-N. || Characters 5-6: COUNTRY (NL, IN)
+Two more for the place. || Characters 7-8: LOCATION
+That makes eight. And for the exact branch, three more. || Characters 9-11: BRANCH
+If there are three Xs at the end, it means the head office. || XXX = HEAD OFFICE
+Four, two, two, three. And if you see only eight, the branch is missing, nothing else. || 4 + 2 + 2 + 3 = 11
+A code has I and N in the fifth and sixth place. In which country is that bank? || Characters 5-6 = IN → country? || 5
+In India. || India
+And how long is a full code, with the branch? || Full code with branch? || 4
+Eleven characters. || 11
+## The new language
+Gowri types. In old books every letter had a number. The letters for a customer's payment began with a one, for example one zero three. || Old MT messages: MT 1xx CUSTOMER payments (MT 103)
+Between banks they began with a two. For letters of credit with a seven. And for statements of account with a nine. || MT 2xx BANK to bank · MT 7xx LETTERS OF CREDIT · MT 9xx CASH management, statements
+For payments between countries this old language has ended, in November twenty twenty-five. The new one is called I-S-O two zero zero two two. || ISO 20022 (MX messages): since 22 NOVEMBER 2025 the only format for cross-border payments
+It can carry much more, the whole address, and what the payment is for. || Richer data
+An old message began with a seven. What was it about? || MT 7xx → ? || 5
+A letter of credit. || Documentary credits, guarantees
+## Pathri, Mor Commercial Bank
+Now help somebody who has never sent such a letter. In Pathri, Udaykumar of Mor Commercial Bank exports oranges in his free time and answers questions in his working time. || Case: Mor Commercial Bank, Pathri · Udaykumar
+Yamini says, my buyer has sent a SWIFT copy, so I have the money. What does Udaykumar say? || Q1. SWIFT message received = money received? || 6
+Not yet. It is a message. The money comes through the accounts of the banks. || Message is not settlement
+She gives him a code of eight characters. Is it wrong, because three are missing? || Q2. 8 characters → wrong? || 5
+No. The last three, for the branch, may be left out. || 8 or 11
+A bank in Pune wants to send a message only to a bank in Nagpur. Is there something of our own for that? || Q3. Bank to bank inside India → ? || 6
+Yes, S-F-M-S. || SFMS
+Udaykumar's boss thinks that SWIFT belongs to the World Bank. To whom does it belong? || Q4. Owner of SWIFT? || 5
+To its member banks. || Member-owned cooperative
+## Five questions, the way they come in the paper
+Five from the paper. One. Which network is a closed user group for RBI and the banks? || 1. CUG of RBI and banks? || 5
+INFINET. || INFINET
+Two. In which city is its central hub? || 2. INFINET hub? || 4
+In Hyderabad. || Hyderabad
+Three. What does the F in SWIFT stand for: Financial, or Foreign? || 3. SWIFT: F = ? || 4
+Financial. || Interbank Financial Telecommunication
+Four. Which characters of a SWIFT code show the country? || 4. BIC: country? || 6
+The fifth and the sixth. || Characters 5 and 6
+Five. Which network connects the A-T-Ms of all banks? || 5. Connects the ATMs? || 5
+The National Financial Switch. || NFS
+## From memory
+The message has gone, and three things. One. How is the code built, in numbers? || Memory 1: BIC structure? || 8
+Four for the bank, two for the country, two for the place, three for the branch. Second. What does SWIFT not do? || Memory 2: SWIFT does not? || 5
+It does not move or hold money. And the last. Where is SWIFT headquartered? || Memory 3: SWIFT headquarters? || 4
+In Belgium. || Belgium
+Ruth calls her daughter from the bench. They have not sent the money, she says, they have sent a letter. But it is a letter that every bank believes. And your bank takes the money from an account that ours has there. At home they have a house of their own for such things, and I may not come in. || M: centre "C03b: networks of the banks" · "INFINET: June 1999, closed user group, hub Hyderabad (IDRBT, now IFTAS)" · "BANKNET 1991 mesh · NICNET government · NFS for ATMs · SFMS: messages in India" · "SWIFT: Belgium, member cooperative, 24 × 7, standard formats, messages only, no settlement" · "BIC 4 + 2 + 2 + 3 · XXX head office" · "MT 1 customer, 2 bank, 7 LC, 9 cash · now ISO 20022"
+On her way out she takes two thousand rupees from our machine at the door. She takes it for granted. But who owns that machine? It has another name on it. || Homework: whose is the ATM at our door?
+The answer from Rotterdam comes at four. Two words, says Gowri. Thank you. But in the right field. || Next: ATMs

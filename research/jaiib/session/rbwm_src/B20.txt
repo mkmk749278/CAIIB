@@ -1,0 +1,101 @@
+# B20 · "The lock and the poster" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · SARFAESI: idea, conditions, demand notice, objection, possession, publication, sale, surplus, appeal; first part of B20
+- Syllabus: B10.6 (SARFAESI Act).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Veerabhadra (owns a printing press). Case: Suvarnavathi Commercial Bank, Yelandur: Bhoomika, Mr Sequeira.
+- Greeting / goodbye: fresh for B20.
+===
+## Opening
+A pot of glue, a brush and a rolled-up poster. That is what Rahmath of Bhadra Bank has in her basket this morning, and a padlock, too. She is waiting for the rickshaw, and does not look happy. Get in, there is room for two more. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+Last time you were asked whether a bank must go to court, if it has a house as security. || Homework: must the bank go to court?
+No. Since two thousand two it may go by itself. || No, since 2002
+## Without a judge
+Before, it was like this. The bank had the paper on the house in its safe, and still had to wait for a judge. Eight years, sometimes twelve. || Before: security in hand, and years in court
+And the bad loans grew to mountains. So parliament made a law with a very long name. || Bad loans grew
+Everybody calls it SARFAESI. || SARFAESI ACT, 2002
+Behind the letters there are three things. To securitise, to rebuild bad assets, and to enforce the security. || SECURITISATION and RECONSTRUCTION of Financial Assets and ENFORCEMENT of SECURITY INTEREST
+And this is the heart of it. The bank may take the security and sell it, without a court and without a tribunal. || Enforce security WITHOUT the intervention of any COURT or TRIBUNAL
+Who may do this? The secured creditor. A bank, a financial institution, or a group of them. || SECURED CREDITOR: bank · financial institution · a group of them
+Can it do so with a personal loan, for which nothing was given? || Personal loan, no security → SARFAESI? || 5
+No. Without security, there is nothing to take. || No: only SECURED loans
+## The letter
+Veerabhadra has a printing press. He took a loan against the printing press building, and the loan has turned N-P-A. || Loan is an NPA first
+The first step is a letter. The demand notice, under section thirteen two. || DEMAND NOTICE: SECTION 13(2)
+In it stands how much he owes, and what the bank will take. Pay everything, within sixty days. || Pay IN FULL within 60 DAYS (asked again and again)
+In these sixty days nobody may touch his house. || No possession before the 60 days are over
+But he may not run away with it either. He can no longer sell the property or rent it out unless the bank agrees. || Borrower may NOT sell or lease it without the bank's written CONSENT: Section 13(13)
+He may go on selling his printed calendars. That is his daily business. || Except: ordinary course of business
+The letter arrives on the first of March. On the tenth of April the manager would like to lock the door. May he? || Notice 1 March. Lock on 10 April? || 7
+No. Only forty days have passed. || No: 40 days
+## He writes back
+Veerabhadra writes back. You have counted wrongly, two payments are missing. || Objection by the borrower
+He has a right to that. And the bank must read it, and answer. Within fifteen days, with reasons. || Bank answers with reasons within 15 DAYS: Section 13(3A)
+In exam questions, one tempting option says thirty days. Remember, fifteen is right. || Not 30: 15
+And if it says no to him, may he run to the tribunal at once, because of this answer? No. Only when the bank really acts. || A refusal alone gives no right to go to the DRT
+His letter comes on the third of the month. By when must the answer be out? || Objection on the 3rd → answer by? || 6
+By the eighteenth. || 15 days → 18th
+## The lock
+Sixty days are over. Nothing has come. And that is why we are sitting in this rickshaw. || 60 days over, nothing paid
+Now the bank may take possession. Section thirteen four. || POSSESSION: SECTION 13(4)
+Or it takes over the management of the business. || or take over the MANAGEMENT
+And if somebody stands in the door with a stick? Then the bank does not fight. || Resistance?
+It writes to the district magistrate, and in big cities to the chief metropolitan magistrate. He sends help. || Help from the DISTRICT MAGISTRATE or CHIEF METROPOLITAN MAGISTRATE: Section 14
+Now the poster. Rahmath glues it to the door. Possession has been taken. || Possession notice on the property
+And within seven days it must be published in two newspapers, one of them in the local language. || In TWO NEWSPAPERS within 7 DAYS, one in the LOCAL language (asked 13 times)
+Why two? So that nobody buys the property without knowing. || So that nobody buys it unknowingly
+Possession on a Monday, the ninth. By which day must it be printed? || Possession on the 9th → in the papers by? || 7
+By the sixteenth. || 7 days → 16th
+## The sale
+And then it is sold. But not for whatever comes. || Sale
+First somebody values it, who has been approved for that. Then the bank says, not below this. The reserve price. || VALUATION by an approved valuer · RESERVE PRICE
+The borrower owes thirty lakh. The house brings forty-one. Costs, one lakh. || Dues 30 · sale 41 · costs 1
+What happens with the rest? || The rest? || 7
+Ten lakh go back to him. The bank may not keep a rupee of it. || Rs 10 lakh SURPLUS → back to the borrower
+May the bank take a little from his savings account too, for what is owed? It may adjust that balance against the loan, which is called set-off, but it must inform him. || SET-OFF, LIEN: allowed, with notice
+## He defends himself
+Has he no protection, then? He has. || Borrower's protection
+If he thinks that the bank did wrong, he goes to the tribunal. He, or a tenant, or anyone who is hurt by it. || Any AGGRIEVED person → DRT: Section 17
+Within forty-five days from the day on which the bank acted. || Within 45 DAYS of the bank's measure
+And if the tribunal says no? He can appeal one floor higher, to the appellate tribunal, within thirty days. You know that. || Then DRAT: Section 18, within 30 DAYS
+There the borrower normally deposits half the debt, though the appellate tribunal can reduce it, never below a quarter. || Deposit 50 %, not less than 25 %
+So forty-five down below, and thirty above. || DRT 45 · DRAT 30
+The bank locked the press on the second of June. On the tenth of July he goes to the tribunal. Is he in time? || Locked 2 June · DRT on 10 July → in time? || 7
+Yes. That is thirty-eight days. || Yes: 38 of 45
+## The numbers
+There are many numbers. Tell them as a story, and they stay. || One story, six numbers
+He gets sixty days to pay. The bank gets fifteen days to reply. And seven days for the newspaper notice. || 60 to pay · 15 to answer · 7 to print
+Forty-five, he defends himself. Thirty, he goes higher. And half the debt he deposits. || 45 to DRT · 30 to DRAT · 50 % deposit
+For what are the fifteen days? || 15 days: for what? || 6
+For the bank's answer to his objection. || Reply to the objection
+And the seven? || 7 days: for what? || 6
+For the newspapers. || Publication
+## Yelandur, Suvarnavathi Commercial Bank
+Now some practice. In Yelandur, Bhoomika of Suvarnavathi Commercial Bank has a sad case. A house loan, unpaid. || Case: Suvarnavathi Commercial Bank, Yelandur · Bhoomika
+The borrower has vanished, and before that he sold the house secretly, to a man we shall call X. X lives in it and says, I have paid. Is the bank's right gone? || Q1. Mortgaged house sold secretly to X → bank's right? || 9
+No. The mortgage stays on the house, whoever lives in it. || The mortgage remains
+What is the first thing she does? || Q2. First step? || 6
+The notice, with sixty days. || Section 13(2) notice
+Then X does not open. Whom does she ask for help? || Q3. X will not open → help from? || 6
+The district magistrate. || District Magistrate
+The house is sold for more than was owed. Mr Sequeira, the manager, says, we had so much trouble, we shall keep the rest. What does she say? || Q4. Keep the surplus? || 6
+No. It goes to the one who has a right to it. || Surplus is returned
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. Under which section is the demand notice sent? || 1. Demand notice: section? || 5
+Thirteen two. || 13(2)
+Two. How many days does the borrower get? || 2. Days to pay? || 5
+Sixty. || 60
+Three. Within how many days must the possession be in the newspapers? || 3. Possession notice in newspapers? || 5
+Seven. || 7 days
+Four. Within how many days may he go to the tribunal? || 4. To the DRT? || 5
+Forty-five. || 45 days
+Five. What makes this law special, in one phrase? || 5. What is special? || 7
+Security is enforced without a court. || Without court intervention
+## From memory
+The rickshaw is on its way back. Before we finish, let us check three things from memory. One. In how many newspapers, and in what language must one be? || Memory 1: newspapers? language? || 7
+In two, and one in the language of the place. Two. What may the borrower not do after the notice? || Memory 2: after the notice, not allowed? || 7
+Sell or let the security without the bank's consent. And the last one. Who gets what is left over? || Memory 3: surplus goes to? || 5
+The borrower. || Borrower
+Veerabhadra had put the key on the doorstep himself, with a calendar beside it. For next year, he had written on it. || M: centre "B20: SARFAESI" · "2002, no court, secured loans, NPA" · "13(2): 60 days · no sale without consent" · "13(3A): answer in 15" · "13(4): possession · magistrate helps · 2 newspapers in 7 days" · "Valuation, reserve price, surplus back" · "DRT 45 · DRAT 30 · 50 %"
+And if the security had been a paddy field? Would this law have helped as well? || Homework: a paddy field as security: does SARFAESI help?
+Rahmath washes the glue from her fingers. She has hung the calendar up in the kitchen of the bank. || Next: where the law stops, and who buys bad loans

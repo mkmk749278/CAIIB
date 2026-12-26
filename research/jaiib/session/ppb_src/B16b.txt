@@ -1,0 +1,83 @@
+# B16b · "A Letter With a Red Line" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B16 (kinds of letters of credit)
+- Syllabus: B11.3 (types of letters of credit).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siraj (imports dates), Hassan in Basra, Meher (exports granite tables). Case: Bembla Commercial Bank, Babhulgaon: Chetan, Mrs Lokhande, Imtiyaz, Rao Textiles.
+- Greeting / goodbye: fresh for B16b.
+===
+## Opening
+There is an old folder on the floor of Kadamba Bank in Hosapete, and Thimmaiah is on his knees in front of it. Mind your feet. It holds letters of credit of forty years, and one of them has a line in red ink. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Siraj stands beside him with his phone. Hassan in Basra needs money before he ships the dates. And he asked for a letter with a red line. You had to guess what that is. || Homework: a letter with a red line?
+The red line said: give this exporter some money in advance, before he ships the goods. That is a red clause letter of credit. || RED CLAUSE LC: ADVANCE to the exporter BEFORE shipment (written in red ink in old days)
+## Red and green
+Why would we do that? Because Hassan must buy boxes and pay the pickers. The bank in Basra gives him the money, and we answer for it. || PRE-SHIPMENT advance (packing credit) · at the risk of the issuing bank and the applicant
+And then Thimmaiah finds one with a green line. It does the same, and one thing more. The dates may lie in a warehouse at the port, and the rent for that is paid too. || GREEN CLAUSE LC: the same advance + WAREHOUSING / storage at the port
+So red is money before the shipment. Green is money before the shipment, plus storage at the port. This pair has come more than fifteen times. || Red: advance · green: advance + storage
+Both together have one name, because the money comes before the shipment. They are anticipatory letters of credit. || Both = ANTICIPATORY LCs
+An exporter needs an advance, and he must also pay for a store at the harbour. Red, or green? || Advance + storage cost → red or green? || 5
+Green. || Green clause
+And which of the two gives money before the shipment? || Pre-shipment advance: red, green, or both? || 5
+Both. || Both
+## When does the money come?
+Now some pairs. The first is about time. Some letters say, the papers are right, here is the money, at once. That is a sight letter of credit. || SIGHT LC: payment at once against complying documents
+With another kind the papers are right too, but the money comes only after sixty days. That is a usance letter of credit. || USANCE LC: payment after an agreed time, e.g. 30, 60, 90 days
+With a sight letter Siraj gets the papers against his money. With a usance letter he gets them against his signature on a bill, that is, against acceptance. || Sight: documents against PAYMENT (D/P) · usance: documents against ACCEPTANCE (D/A)
+A bill was accepted on the tenth of March, sixty days after sight. When is it due? March has twenty-one days left. || Accepted 10 March · 60 days → due? || 12
+On the ninth of May. Twenty-one in March, thirty in April, and nine in May. || 21 + 30 + 9 = 60 → 9 MAY
+If it is a bill inside India, you add the three days of grace, that you know. || Inland usance bill: + 3 days of grace
+## Can one take it back?
+The second pair. Could we write to Hassan tomorrow, sorry, the letter is not good any more? With an old revocable letter one could. || REVOCABLE: could be cancelled at any time (old)
+Under today's rule book, the U-C-P six hundred, every letter is irrevocable, even if the word is not in it. || IRREVOCABLE: every LC under UCP 600, by default
+To change it or to stop it, all must agree. We, the confirming bank if there is one, and Hassan. || Change or cancel only with the consent of ISSUING bank, CONFIRMING bank (if any) and BENEFICIARY
+The third pair you know already. If a second bank adds its promise, the letter is confirmed. If not, it is unconfirmed. || CONFIRMED · UNCONFIRMED
+And the fourth. Some letters name one bank where Hassan must take his papers. That is a restricted letter. || RESTRICTED: only the named bank may negotiate
+If no bank is named, it is an unrestricted letter, and he may go to any bank that is willing. || UNRESTRICTED / open: ANY bank willing to negotiate
+A letter does not say at all if it can be revoked. Is it revocable or irrevocable? And it names no bank for the papers. Who may take them? || Silent on revocation · no bank named → ? || 8
+Irrevocable. And any bank that is willing. || Irrevocable · any bank
+## For people in the middle
+Meher exports granite tables. She has a letter of credit from Italy. But she does not cut the stone herself, she buys it from a quarry. || Exporter who buys from a supplier
+There are two ways to help her. In the first the letter itself allows that she passes it on. Then a part of it goes to the quarry. That is a transferable letter of credit. || TRANSFERABLE LC (Article 38): can be passed to a second beneficiary, in whole or in part
+But only if the word transferable is in it. And only once. The quarry cannot pass it on to a third man. || Must say "TRANSFERABLE" · only ONCE
+So a letter of credit is not like a cheque, that goes from hand to hand. The exam puts that sentence before you, and it is false. || "LC is freely transferable like a cheque" ✗
+In the second way her letter from Italy stays as it is. She lays it before us, and says, on the strength of this, please open a new one for the quarry. || First LC as SECURITY → bank opens a SECOND LC for the supplier
+Two letters, back to back, like two people leaning against each other. || BACK-TO-BACK LC
+A trader has an export letter. He does not transfer it. He gives it to his bank as security, and the bank opens another one for his supplier. Which kind is the second one? || Export LC as security → new LC for the supplier → ? || 7
+Back-to-back. || Back-to-back
+## The one that fills up again, and the one that sleeps
+Siraj buys every month, the same boxes, from the same man. Must we write twelve letters? No. One is enough, if it fills up again after each payment. || Same goods, every month
+That is a revolving letter of credit. || REVOLVING LC: amount is REINSTATED after each drawing (by time or value)
+And the last one is different from all the others. It is called a standby letter of credit, but it works like a guarantee. Nobody uses it as long as all goes well. || STANDBY LC (SBLC)
+Only if Siraj does not do what he promised, the other side takes it out of the drawer. || Used only on DEFAULT, like a guarantee
+Banks take it, for instance, when they lend gold to a jeweller whom they do not know. || Example: gold metal loan to a jeweller who is not a regular customer
+Give each a name. It fills up again. It wakes up only if somebody fails. It may be passed on once. || Fills up again · only on default · passed on once → names? || 9
+Revolving. Standby. Transferable. || Revolving · standby · transferable
+## Babhulgaon, Bembla Commercial Bank
+Now other people with other letters. We are in Babhulgaon, on the river Bembla, and Chetan at Bembla Commercial Bank has tidied his folder by colour. || Case: Bembla Commercial Bank, Babhulgaon · Chetan
+Mrs Lokhande exports mangoes. Her letter allows her an advance for picking them, and nothing for a store. Which colour does she have? || Q1. Advance only → ? || 5
+Red. || Red clause
+Imtiyaz imports lamps. He writes to Chetan, please cancel my letter, I do not need the lamps. The seller does not agree. Can Chetan cancel it? || Q2. Buyer wants to cancel, seller refuses → ? || 6
+No. Without the seller he cannot. || Irrevocable
+Rao Textiles got a transferable letter, and gave it to a weaver. The weaver wants to pass it on to his dyer. May he? || Q3. Second transfer → allowed? || 5
+No. Only once. || Once only
+And a letter says, payment ninety days after sight. Which pair does that belong to, and what is it called? || Q4. "90 days after sight" → ? || 5
+The pair of sight and usance, and it is a usance letter. || Usance LC
+## Five questions, the way they come in the paper
+Five from the paper. One. Which letter pays for storage at the port too? || 1. Advance + warehousing? || 5
+The green clause. || Green clause LC
+Two. A letter that pays at once against the right papers: sight, or usance? || 2. Pays at once: sight or usance? || 4
+Sight. || Sight LC
+Three. Which letter works like a guarantee? || 3. Works like a guarantee? || 5
+The standby. || Standby LC
+Four. How many times can a transferable letter be transferred? || 4. Transferable: how often? || 4
+Once. || Once
+Five. Under U-C-P six hundred, what is every letter of credit, if nothing is said: revocable or irrevocable? || 5. UCP 600 default: revocable or irrevocable? || 5
+Irrevocable. || Irrevocable
+## From memory
+Help Thimmaiah up from the floor, and three things. One. Red and green: what is the difference? || Memory 1: red vs green? || 6
+Both give money before the shipment. Green also pays for the storage. Second. Two ways to help a trader who buys from somebody else? || Memory 2: two LCs for a middleman? || 7
+A transferable letter, or a back-to-back one. And the last. Which letter would you give to somebody who buys the same thing every month? || Memory 3: same purchase monthly? || 5
+A revolving one. || Revolving LC
+Siraj writes it to Hassan, and Hassan sends back a thumbs up. You get the red one, so buy your boxes. If you need a warehouse at the port, ask for the green one. Nobody can take the letter back without you. The papers bring you the money on the same day, because I signed for sight. And next year we make one that fills up by itself. || M: centre "B16b: kinds of LC" · "Red clause: advance before shipment · green: advance + storage · both anticipatory" · "Sight: at once, D/P · usance: later, D/A" · "Irrevocable by default (UCP 600) · confirmed / unconfirmed · restricted / open" · "Transferable: once, must say so · back-to-back: first LC as security" · "Revolving: fills up again · standby: only on default"
+But which papers must Hassan bring? One of them is worth as much as all the dates together. Whoever holds it can go to the port and take them. Which one is it? || Homework: which document gives the right to the goods?
+The folder goes back on the shelf. The red ink is still red, says Thimmaiah. The man who wrote it is my uncle. || Next: the documents

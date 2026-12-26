@@ -1,0 +1,113 @@
+# A05 · "Half the branch at a loss?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · The profit of one branch with funds transfer pricing; business and profit per employee; layout, total cost of ownership; four ways to make a branch cheaper; steps 1, 2 and 4 of the plan of A05
+- Syllabus: A4.11, A4.12, A4.14 (branch efficiency; efficiency strategies; branch profitability).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Yusuf (manager of the branch in the industrial area). Case: Seetha Commercial Bank, Karkala: Nafisa, Mr Hebbar.
+- Greeting / goodbye: fresh for A05.
+===
+## Opening
+Two managers are quarrelling at Bhadra Bank in Davanagere, but quietly, because the customers can hear them. Come into Poornima's room and shut the door behind you. || JAIIB Retail Banking & Wealth Management · Module A · May / June 2027
+Her visitor is Yusuf. He leads our other branch, out in the industrial area. My branch earns, he says, and yours only collects. || Yusuf, manager of the industrial branch
+At the end of our last class you were given his numbers. A branch with a hundred crore of deposits, and only forty crore of loans. It pays more interest than it earns. Is it making a loss? || Homework: deposits 100, loans 40: at a loss?
+That branch is ours. Chethan, our new sales officer, is pale. Will they close us, he asks? || Will they close us?
+## Where did the sixty crore go?
+Let us look at it calmly. The savers get five per cent on a hundred crore. How much do we pay them? || Deposits Rs 100 crore × 5 % = ? || 9
+Five crore. And the borrowers pay ten per cent on forty crore. How much do we get? || Loans Rs 40 crore × 10 % = ? || 9
+Four crore. So four come in and five go out, minus one crore. Yusuf leans back. || 4 − 5 = minus Rs 1 crore?
+But Rahmath, from our loan desk, asks one thing. We took a hundred and lent forty. Where are the other sixty? || 100 − 40 = 60: where is it?
+They are not sitting in our vault. Head office has taken them. And head office gave them to Yusuf, because he has many loans and few savers. || Surplus of our branch → head office → Yusuf's branch
+We are a deposit surplus branch. We have more deposits than loans. || DEPOSIT-SURPLUS branch: deposits > loans
+He leads an advance surplus branch. He has more loans than deposits. || ADVANCE-SURPLUS branch: loans > deposits
+So he lends out our savers' money, and boasts about it. || He lends OUR savers' money
+A branch in a village of pensioners has eighty crore of deposits and twelve crore of loans. What do we call such a branch? || Deposits 80 · loans 12 → which kind? || 6
+Deposit surplus. || Deposit-surplus
+## The price between two branches
+Now the fair way. Head office pays us for the sixty crore, and it charges Yusuf for what he takes. || Head office pays one and charges the other
+This internal price, set by the head office, is called the transfer price. And the whole system is funds transfer pricing, F-T-P. || FUNDS TRANSFER PRICING (FTP): an internal interest rate set by head office
+Why do we need it? Because only then do we see the true profit of each branch. || WHY: to measure each branch's TRUE profitability fairly
+Our head office pays seven per cent. Seven per cent on sixty crore, how much is that? || 60 × 7 % = ? || 12
+Four crore twenty lakh. || Transfer interest received: Rs 4.2 crore
+Now we count again. Four crore from the borrowers, four point two from head office, minus five for the savers. What is our net interest income? || 4 + 4.2 − 5 = ? || 14
+Three point two crore. Chethan gets his colour back. || NII = Rs 3.2 crore
+And Yusuf? He has loans of a hundred crore at nine per cent, that brings him nine crore. || Yusuf: loans 100 × 9 % = 9
+His own savers have sixty crore with him, and get five per cent. That costs him three. || Deposits 60 × 5 % = 3
+But forty crore came from head office, at seven per cent. How much must he pay for it? || 40 × 7 % = ? || 12
+Two crore eighty lakh. So nine minus three, minus two point eight. What is left for him? || 9 − 3 − 2.8 = ? || 14
+Three point two crore. The same as we have. || NII = Rs 3.2 crore
+The two managers look at each other. Neither says a word. || The same
+With transfer pricing, which of the two branches receives money from head office, and which one pays? || Who receives transfer interest, who pays? || 8
+The deposit surplus branch receives. The advance surplus branch pays. || Surplus of deposits: RECEIVES · surplus of loans: PAYS
+## The profit of one branch
+But net interest income is not yet the profit. You know the staircase. Poornima, our manager, writes the whole line once. || From NII to branch profit
+Everything that comes in. Interest from our loans, transfer interest from head office, and fees. || + interest on advances + transfer interest received + other income
+Everything that goes out. Interest to the savers, transfer interest if we must pay it, running costs, and provisions for bad loans. || − interest on deposits − transfer interest paid − operating expenses − provisions
+What remains is the branch profitability, the profit or loss of each single branch. In the past, exams asked for this again and again. || BRANCH PROFITABILITY = profit or loss of EACH branch, fairly with FTP
+Our net interest income is three point two crore, and fees bring thirty lakh. Running costs are two crore, provisions fifty lakh. What is our profit? || 3.2 + 0.3 − 2.0 − 0.5 = ? || 18
+One crore. || Branch profit = Rs 1 crore
+And today a bank looks deeper still. Do savings accounts earn, or fixed deposits? Home loans, or personal loans? That is profit product by product. || PRODUCT-WISE profitability
+And do the ordinary customers earn for us, or the rich ones? That is profit by customer segment. || CUSTOMER-SEGMENT profitability
+## Fifteen people in one hall
+Yusuf has not given up. Then let us count heads, he says. How much business does each of your people do? || Business per head
+Business means deposits plus loans. We divide it by the number of employees. || BUSINESS PER EMPLOYEE = (DEPOSITS + ADVANCES) ÷ number of EMPLOYEES
+Take a small branch. Deposits of ninety crore, loans of sixty, ten people. How much is it for each? || (90 + 60) ÷ 10 = ? || 14
+Fifteen crore. || Rs 15 crore per employee
+One thing you must leave out. Money that another bank has parked with us, inter-bank deposits. That is one phone call, and not the work of the staff. || INTER-BANK deposits are EXCLUDED
+The other measure is the profit per employee. That small branch made two crore of profit. How many lakh is that for each of the ten? || Rs 2 crore ÷ 10 = ? || 10
+Twenty lakh. || PROFIT PER EMPLOYEE = Rs 20 lakh
+There are other numbers of the same kind. How much of each rupee do we spend, the cost to income ratio. What does one transaction cost us. And how long does the customer wait. || Also: cost to income · operating expense per transaction · turnaround time (TAT)
+All of them ask one question. How much comes out for what we put in? That is operating efficiency. || BRANCH OPERATING EFFICIENCY = output for the input (staff, premises, IT, funds)
+A branch has a hundred crore of customers' deposits, forty crore of deposits from other banks, a hundred crore of loans, and twenty employees. What is its business per employee? || 100 customers' + 40 inter-bank + 100 loans, 20 staff → ? || 20
+Ten crore. A hundred plus a hundred, divided by twenty. The forty crore of other banks stay out. || (100 + 100) ÷ 20 = Rs 10 crore
+## The walk to the printer
+Now Poornima takes both of them out into the hall. Watch Lokesh, our cashier, she says. For every passbook he walks to the printer at the other end. Forty steps. || Forty steps to the printer
+We put the printer next to him, and the queue became half as long. That is layout, how a branch is arranged. || BRANCH LAYOUT
+A good layout lets the customers flow, saves the staff steps, and uses the space. So the costs go down. || GOOD LAYOUT: customer flow · staff productivity · use of space · LOWER costs
+One exam question lists this option: a well-planned layout increases costs because so much planning is needed. Is that an advantage? || "Good layout increases costs"? || 5
+No. It is the wrong sentence in the list. || ✗ It lowers costs
+And the machine itself? Yusuf wants the cheap note counter, for forty thousand. Rahmath shakes her head. || A cheap machine
+We had that one. It ate paper, it ate parts, and the mechanic was here each week. || Buy + run + repair + upgrade
+So we do not ask only for the price. We add everything, from the day we buy it to the day we throw it away. Buying, running, repairing, upgrading. This is the total cost of ownership, T-C-O. || TOTAL COST OF OWNERSHIP (TCO): all direct and indirect costs over the WHOLE LIFE, not only the price
+Counter A costs forty thousand, and twenty thousand a year. Counter B costs seventy thousand, and five thousand a year. Which one is cheaper over four years? || A: 40,000 + 20,000 a year · B: 70,000 + 5,000 a year · 4 years → cheaper? || 20
+Counter B. It costs ninety thousand in all, and the other one a hundred and twenty. || A: 1,20,000 · B: 90,000
+## Four ways to a cheaper branch
+Yusuf has stopped quarrelling. He takes out a notebook. How did you bring your costs down, he asks? Four things, says Poornima. || Four ways to cut costs
+One. The customer who only wants cash or a balance does not have to come to Lokesh. The ATM can do it, a cash recycler, or the phone, and it costs us a fraction. || 1. MIGRATE routine work to ATM · cash recycler · UPI · mobile and internet banking
+A cash recycler, by the way, takes notes in and gives the same notes out again. || Cash recycler: accepts AND pays out
+Two. The paper goes to a central processing office, and we have time to talk with people. || 2. CENTRALISE: KYC checks, account opening, loan checking in central offices
+Three. We looked at each step and asked, who needs this? Then we threw out half of them. That is called business process re-engineering, B-P-R. || 3. BUSINESS PROCESS RE-ENGINEERING (BPR): redesign the steps
+And where a transaction runs through all the computers without anybody touching it, we speak of straight-through processing. || STRAIGHT-THROUGH PROCESSING (STP): no manual step in between
+We also trained everybody for two jobs. When Lokesh is ill, the queue does not stop. || Cross-training of staff
+Four. Not every branch must be large. One big one in the middle, small ones around it, like a wheel. It is called hub and spoke. || 4. FOOTPRINT: HUB AND SPOKE · right size
+And in the villages, instead of a full branch, a business correspondent, a local bank agent with a small handheld machine. || BUSINESS CORRESPONDENTS in villages
+A salary goes from the company's computer to two hundred accounts, and nobody types a single name. What is this called? || 200 salaries, nobody types → ? || 7
+Straight-through processing. || STP
+## Karkala, Seetha Commercial Bank
+Now some practice. We leave both managers to their tea. In Karkala, Nafisa leads a branch of Seetha Commercial Bank. || Case: Seetha Commercial Bank, Karkala · Nafisa
+She has deposits of fifty crore and loans of thirty. Head office pays six per cent for the surplus. How much does she receive? || Q1. (50 − 30) × 6 % = ? || 16
+One crore twenty lakh. Six per cent on twenty crore. || Rs 1.2 crore
+Her loans bring three crore, and her savers cost two and a half. What is her net interest income, with the money from head office? || Q2. 3 + 1.2 − 2.5 = ? || 16
+One crore seventy lakh. || Rs 1.7 crore
+Mr Hebbar, from head office, counts her business per employee, and puts in ten crore that another bank placed with her. What must he do with it? || Q3. Rs 10 crore from another bank → ? || 6
+Leave it out. || Inter-bank deposits excluded
+And for a new ATM he compares only the prices. Which number should he compare? || Q4. Compare what? || 7
+The total cost of ownership, over the whole life of the machine. || TCO
+## Five questions, the way they come in the paper
+Five from the paper. One. Who sets the transfer price? || 1. Who sets the FTP rate? || 5
+The head office. || Head office
+Two. More loans than deposits. Which kind of branch is that? || 2. Loans > deposits → ? || 6
+An advance surplus branch. || Advance-surplus
+Three. Does the total cost of ownership include the repairs of later years? || 3. TCO: later repairs too? || 5
+Yes. || Yes
+Four. Deposits seventy crore, loans fifty crore, eight employees. How much is the business per employee? || 4. (70 + 50) ÷ 8 = ? || 14
+Fifteen crore. || Rs 15 crore
+Five. A large branch with small ones around it. What is this model called? || 5. One large, small ones around → ? || 6
+Hub and spoke. || Hub and spoke
+## From memory
+The door is open again, so let us check three things from memory. One. Why does a bank use funds transfer pricing? || Memory 1: why FTP? || 8
+To measure the true profit of each branch fairly. Two. Name one advantage of a good layout. || Memory 2: advantage of a good layout? || 7
+Customers flow, staff save time, space is used, costs go down. Any one is right. And the last one. What is redesigning the steps of the work called? || Memory 3: redesign of steps = ? || 6
+Business process re-engineering. || BPR
+Yusuf shakes hands with everybody, also with Lokesh. Then he counts the steps to the printer. Two, he says, and writes it down. || M: centre "A05: one branch" · "Deposit-surplus: receives transfer interest · advance-surplus: pays" · "FTP = internal rate of head office, true profit of each branch" · "Profit = loan interest + transfer in + fees − deposit interest − transfer out − costs − provisions" · "Business per employee = (deposits + loans) ÷ staff, no inter-bank" · "Layout: lowers costs · TCO: whole life" · "Cheaper: ATM and phone · central office · BPR, STP · hub and spoke, BC"
+Something to think about until we meet again. Two branches do the very same work, and one year both earn less than before. Nobody made a mistake. What can have happened outside their doors? || Homework: profit falls and nobody made a mistake: what happened outside?
+Poornima's phone rings. It is the head office, asking for the sixty crore. || Next: what moves a bank's profit

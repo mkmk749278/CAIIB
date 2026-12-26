@@ -1,0 +1,80 @@
+# B22b · "Our Calendar on His Wall" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B22 (bank finance to NBFCs, exposure limits, factoring, leasing)
+- Syllabus: B17.4, B17.5 (bank finance to NBFCs, prudential ceilings).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Mr Joseph (finance company). Case: Gadga Commercial Bank, Paratwada: Neha, Vidarbha Gold Loans, Mr Kale, a leasing firm.
+- Greeting / goodbye: fresh for B22b.
+===
+## Opening
+Mister Joseph has come to us this time, with a tie, and he sits exactly where Shankramma sat with her ice. Offer him the good chair at Kadamba Bank in Hosapete, he wants fifty crore. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+His finance company takes no savings. So it borrows from banks, and lends that on in small pieces. You were asked how much a bank may lend to such a company, and for what it may not. || Homework: bank → NBFC: how much? for what NOT?
+There are two fences. One is around the purpose, and one is around the sum. || Fence 1: PURPOSE · fence 2: SUM
+## For what, and for what not
+For most of his work we may lend. He finances lorries, machines, small shops, even second-hand tractors. That is fine. || ALLOWED: working capital and term loans to registered NBFCs for equipment leasing, hire purchase, loans, infrastructure, second-hand assets
+Earlier the loan was tied to his own funds: so many times his own money, and not more. RBI has removed that limit. Now the bank itself decides. || Old ceiling linked to his NET OWNED FUND: WITHDRAWN
+Now here is what we may not finance. He cannot use our money to buy shares, or to lend to people who want to buy shares in an I-P-O. || NOT for: share purchase, IPO finance
+Not to give loans without security to other companies. And not to pass it to his own subsidiary companies. || NOT for: UNSECURED loans / inter-corporate deposits to companies · loans to SUBSIDIARIES and group companies
+And no bridge loan. That is money until he has sold his own bonds or shares. || NOT: BRIDGE LOANS against a coming share or bond issue
+We do not buy his bills either, that is, his customers' written promises to pay. There is one exception: bills from the sale of lorries, and of two- and three-wheelers. || NOT: bills discounted by him, except sale of commercial vehicles and two / three-wheelers
+And as security we do not take shares from him. || Shares and debentures: not accepted as COLLATERAL
+Three wishes. Money for second-hand lorries. Money for his sister company. Money until his bonds are sold. Which one can our manager Gowri fulfil? || Second-hand lorries · sister company · bridge until bond issue → which? || 7
+The lorries. || Second-hand assets: allowed
+## How much?
+Now the second fence. A bank may not put all its eggs into one basket. The limit is measured by its own capital. And first by the best part of it, the shareholders' money and the reserves. That is called tier one. || LARGE EXPOSURES FRAMEWORK: measured on TIER 1 capital
+For one finance company, twenty per cent of it. || SINGLE NBFC: max 20 % of the bank's TIER 1
+In older books you find fifteen. || Old: 15 %
+For a whole family of such companies, twenty-five. || GROUP of connected NBFCs: 25 % of Tier 1
+For a company that mostly gives gold loans, the limit is much lower. Seven and a half per cent. And please notice, here we measure with all the capital of the bank. That is tier one, and also tier two, the second-best part, like long bonds. || GOLD LOAN NBFC: 7.5 % of the bank's CAPITAL FUNDS (Tier 1 + Tier 2)
+It can go up to twelve and a half per cent, if the additional five per cent goes into infrastructure. || up to 12.5 % if the extra 5 % is lent on to infrastructure
+This has come ten times. Twenty for one, twenty-five for the group, seven and a half for gold. || 20 · 25 · 7.5
+Our bank has a tier one of ten thousand crore. How much may it lend to one finance company, and how much to a group? || Tier 1 Rs 10,000 crore → single? group? || 10
+Two thousand, and two thousand five hundred crore. || 2,000 · 2,500 crore
+And all its capital together is twelve thousand crore. How much for a gold loan company? || Capital funds Rs 12,000 crore → gold loan NBFC? || 14
+Nine hundred crore. || 7.5 % = Rs 900 crore
+## Helping without lending
+Mister Joseph has another idea. I sell bonds to rich people. But my name is small, so they want a high interest. Could your bank promise for a part of it? || Bank helps an NBFC's BOND to a better rating
+We could promise to pay a part, if he cannot. Then the rating of the bond goes up. You met that before, it is called partial credit enhancement. || PARTIAL CREDIT ENHANCEMENT (PCE): non-funded promise of the bank
+But only for larger companies, with assets of one thousand crore or more, that take no deposits. And only for bonds of three years or more. || Only NBFCs without deposits, assets Rs 1,000 CRORE or more · bonds of at least 3 YEARS
+And for each company not more than one per cent of the bank's capital. || Max 1 % of the bank's CAPITAL FUNDS per NBFC
+He may use that money only to pay back old debts. || Only to refinance his existing debt
+A bank helps a company to sell its bonds, by a promise. On the first day, does money leave the bank? || PCE: fund-based or non-funded? || 5
+No. || Non-funded
+## Two special kinds
+There are two more kinds of such companies, and the paper asks for both. The first one buys unpaid bills. A factory has sold goods and waits for its money. This company takes over the unpaid bills, and pays the factory at once. It is a factor. || FACTOR (NBFC-Factor): buys RECEIVABLES
+There is an Act for that, from twenty eleven. It can buy them with recourse. Then the factory must pay it back if the buyer does not pay. Or without recourse. Then the factor bears the loss. || FACTORING REGULATION ACT 2011 · WITH or WITHOUT recourse
+May a bank lend to a factor? Yes, if factoring is really its main work. At least half of its income, and at least half of its assets, must come from it. || Bank finance to a factor: at least 50 % of INCOME and 50 % of ASSETS from factoring
+The exam likes to write seventy-five. That is wrong. || "75 %" ✗
+The second one rents things out. A clinic needs a scanner, but does not want to buy it. It takes the machine for five years and pays every month. That is leasing. || LEASING: using an asset without buying it, for a rent
+And how does the clinic write that into its books? The rent is an expense, like the rent for a room. || LESSEE books the LEASE RENT as an EXPENSE (operating lease)
+Somebody uses a machine, pays every month, and never owns it. What do we call it? || Uses it, does not own it → ? || 4
+Leasing. || Leasing
+## Paratwada, Gadga Commercial Bank
+You are at another desk now. In Paratwada, Neha at Gadga Commercial Bank has a ruler with percentages on it. || Case: Gadga Commercial Bank, Paratwada · Neha
+Her bank has four thousand crore in tier one. How much can she lend to one finance company at the most? || Q1. Tier 1 Rs 4,000 crore → single NBFC? || 8
+Eight hundred crore. || 20 % = Rs 800 crore
+Vidarbha Gold Loans asks for more than the others. Why does she have to say no? || Q2. Gold loan NBFC wants 20 % → ? || 6
+Because its limit is seven and a half per cent. || 7.5 % of capital funds
+Mister Kale's factoring company gets forty per cent of its income from factoring. Can she finance it? || Q3. Factor: 40 % income from factoring → bank finance? || 6
+No. It needs fifty. || At least 50 %
+And a leasing firm wants money to buy shares in its parent company. Can she give it? || Q4. NBFC wants money for shares → allowed? || 5
+No. Never for shares. || Not eligible
+## Five questions, the way they come in the paper
+Five from the paper. One. What is the limit for a single finance company, in per cent of tier one? || 1. Single NBFC: % of Tier 1? || 5
+Twenty. || 20 %
+Two. For a group of them? || 2. Group? || 4
+Twenty-five. || 25 %
+Three. For a gold loan company, of the bank's capital funds? || 3. Gold loan NBFC? || 5
+Seven and a half. || 7.5 %
+Four. With which instrument does a bank improve the rating of a finance company's bond? || 4. Improves the rating of an NBFC's bond? || 6
+Partial credit enhancement. || PCE
+Five. How does the user of a leased machine book the rent: as an asset, or as an expense? || 5. Lease rent in the lessee's books? || 5
+As an expense. || Expense
+## From memory
+Mister Joseph loosens his tie, now tell me three things. One. Name three things for which a bank may not lend to him. || Memory 1: three forbidden purposes? || 9
+Shares, his own group companies, and a bridge to a bond issue. Second. Twenty, twenty-five, seven and a half: for whom? || Memory 2: 20 · 25 · 7.5 %? || 8
+One company, a group, and a gold loan company. And the last. Half of what must a factor show? || Memory 3: factor: 50 % of? || 5
+Of its income and of its assets. || Income + assets
+He goes home with thirty crore, and tells his cashier what he has learned. For lorries they gave it to me, for shares they laughed. They measure me by their own capital, not by mine. If I gave only gold loans, my limit would be much smaller. And if I sell bonds, they may promise for a small part of them. || M: centre "B22b: bank finance to NBFCs" · "Allowed: lorries, machines, second-hand, infrastructure · not: shares, IPO, unsecured to companies, group, bridge" · "Limits: single 20 %, group 25 % of Tier 1 · gold 7.5 % of capital funds (12.5)" · "PCE: 1 %, NBFC 1,000 crore+, bonds 3 years+" · "Factor: 50 % income + assets, Act of 2011" · "Leasing: rent = expense"
+At the door he turns round. In the villages, he says, there are women who borrow twenty thousand, in groups, without any security. Is there a rule for how poor one must be for that? || Homework: loans for the poorest, without security → who may get them?
+He asks for a calendar of our bank for his office. Thimmaiah gives him two. || Next: microfinance and co-lending

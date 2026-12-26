@@ -1,0 +1,100 @@
+# B24b · "The Pani Puri Cart" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B24 (MUDRA, KVIC, PMEGP)
+- Syllabus: B19.4, B19.5 (PMMY / MUDRA, KVIC, PMEGP).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Kotresh (pani puri cart), Devamma (paper plates). Case: Asna Commercial Bank, Hingoli: Jyotsna, Rehmat, Mrs Khandare.
+- Greeting / goodbye: fresh for B24b.
+===
+## Opening
+At six in the evening the best table in Hosapete has no chairs. Come and stand with us at Kotresh's cart, near the bus station, and hold out your leaf plate. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+He is the man from the bus. He needs forty thousand rupees for a second cart, and he has no house and no papers from any office. You were asked where such a man can go. || Homework: Rs 40,000 for a food cart → which scheme?
+He can go to every bank, to ours too. The scheme for him is more than ten years old, and people just call it a MUDRA loan. || MUDRA LOAN
+## Four sizes of one loan
+Its full name is Pradhan Mantri Mudra Yojana. It started on the eighth of April twenty fifteen. || PRADHAN MANTRI MUDRA YOJANA (PMMY): 8 APRIL 2015
+It is for micro enterprises, and it needs no collateral. Kotresh stops with the ladle in the air. Nothing at all? Nothing at all. || Micro enterprises · NO COLLATERAL
+The loan has names like a growing child. Shishu, the baby, goes up to fifty thousand rupees. That is his. || SHISHU: up to Rs 50,000
+Kishore, the boy, goes from there up to five lakh. || KISHORE: above 50,000 up to Rs 5 LAKH
+Tarun, the young man, goes up to ten lakh. || TARUN: above 5 lakh up to Rs 10 LAKH
+And since October twenty twenty-four there is a fourth, Tarun Plus. It goes from ten up to twenty lakh. || TARUN PLUS: above 10 up to Rs 20 LAKH (since 24 October 2024)
+But that one is not for everybody. Only somebody who took a Tarun loan and paid it back properly may have it. || Tarun Plus: only after a TARUN loan has been REPAID
+So in an old book the scheme ends at ten lakh. Today it ends at twenty. || Highest loan: old Rs 10 lakh · today Rs 20 lakh
+A tailor wants three lakh for machines, a girl with a tea stall wants thirty thousand. In which two boxes do they go? || 3 lakh · 30,000 → names? || 8
+The tailor into Kishore, the girl into Shishu. || Kishore · Shishu
+A young man wants fifteen lakh for a printing shop. It is his first loan. Can he have Tarun Plus? || First loan, 15 lakh → Tarun Plus? || 6
+No. He has never repaid a Tarun loan. || Not without a repaid Tarun loan
+## For whom, and who carries the risk
+Behind Kotresh stands a farmer, still chewing. Can I have that for my maize? No. It is for work outside the field. For the field there is the Kisan Credit Card. || NOT for crop loans
+But things close to the farm are allowed. Hens, milk cows, bees. || YES: non-farm work + allied activities: poultry, dairy, beekeeping
+And who helps the bank, if the cart is stolen and he cannot pay? You know the credit-guarantee idea from Sumangala. Here it is a separate fund, the Credit Guarantee Fund for Micro Units. || CREDIT GUARANTEE FUND FOR MICRO UNITS (CGFMU): covers PMMY loans up to Rs 20 lakh
+Two people ask for a MUDRA loan. One wants to grow paddy, the other one wants to keep bees. Which one can we help with it? || Paddy · bees → PMMY? || 6
+The one with the bees. || Allied activity
+## An old house with a spinning wheel
+Devamma eats at the next cart. She comes from a village and wants to make paper plates there. She asks for something else. In her village they speak of a gift from the government. || Devamma: paper plates in a village
+There is one, and it is run by a long-standing body, the Khadi and Village Industries Commission. K-V-I-C. || KHADI AND VILLAGE INDUSTRIES COMMISSION (KVIC)
+Khadi is cloth that is spun and woven by hand. The Commission was set up by an Act of Parliament of nineteen fifty-six, so it is a statutory body. || STATUTORY BODY: KVIC Act, 1956
+It helps khadi institutions to borrow cheaply. They pay four per cent, and the rest of the interest comes from the government. || ISEC scheme (Interest Subsidy Eligibility Certificate): khadi institutions pay 4 %
+And for us in the bank, every loan to a khadi or village industry counts as a loan to a micro enterprise in the priority sector. || Loans to khadi and village industries = MICRO, priority sector
+But the most famous thing it does is for people like Devamma. || Next: PMEGP
+## The gift that is not cash
+It is the Prime Minister's Employment Generation Programme, P-M-E-G-P. || PMEGP: PRIME MINISTER'S EMPLOYMENT GENERATION PROGRAMME
+It started in two thousand eight, and two older schemes were joined in it. One was for unemployed youth, the P-M-R-Y, and the other was for rural villages, the R-E-G-P. || 2008-09: merger of PMRY (Prime Minister's Rozgar Yojana) + REGP (Rural Employment Generation Programme)
+Who runs it for the whole country? The paper calls that the national nodal agency, and it has asked for it thirteen times. It is not NABARD and not SIDBI. It is the K-V-I-C. || NATIONAL NODAL AGENCY: KVIC (asked 13 times)
+In the States, the khadi boards and the district industries centres help. And the loans come through banks, including private sector banks. || States: KVIC offices, khadi boards (KVIB), DISTRICT INDUSTRIES CENTRES (DIC) · banks: public, RRB, cooperative and PRIVATE
+How big may Devamma dream? If she makes something, up to fifty lakh. If she only offers a service or a shop, up to twenty lakh. || New unit, project cost: MANUFACTURING up to Rs 50 LAKH · BUSINESS / SERVICE up to Rs 20 LAKH
+In older books those limits were twenty-five lakh and ten lakh. || Old: 25 lakh · 10 lakh
+A paper plate machine for thirty lakh, and a beauty parlour for thirty lakh. Which one fits into the scheme? || Plates 30 lakh · parlour 30 lakh → which fits? || 7
+The paper plates. The parlour is a service, and that ends at twenty. || Manufacturing yes · service no
+## Who pays how much
+Now the gift. It is called margin money, a subsidy on the cost of the project. How much subsidy you get depends on two things: your category, and where you live. || MARGIN MONEY = subsidy, % of the PROJECT COST
+Take a man of the general category first. In a town he gets fifteen per cent. In a village, twenty-five. || GENERAL: urban 15 % · rural 25 %
+And he must bring ten per cent of the project cost from his own pocket. || GENERAL: own contribution 10 %
+Then the special category, all those for whom it is harder to begin. Women, for example, S-C and S-T, and people in the hills. || SPECIAL category: SC, ST, OBC, minorities, women, ex-servicemen, persons with disability, North-East, hill and border areas
+They get ten more in each place, twenty-five in a town, thirty-five in a village. || SPECIAL: urban 25 % · rural 35 %
+And they need to bring only five per cent. || SPECIAL: own contribution 5 %
+Devamma is a woman, and she lives in a village. Her project costs twenty lakh. How much is her gift? || Woman, village, project 20 lakh → subsidy? || 13
+Thirty-five per cent, seven lakh rupees. || 20 × 35 % = Rs 7 LAKH
+And she herself brings five per cent, one lakh. The bank gives the other nineteen. || Own 5 % = 1 lakh · bank 95 % = 19 lakh
+So does she get the seven lakh in her hand? No. The money lies in the bank for three years. If the unit is still running then, it is set off against her loan. || Subsidy is LOCKED IN for 3 YEARS, then adjusted against the loan
+Now you. Her neighbour is a man of the general category, in the same village. His project costs ten lakh. What is his gift, and what must he bring? || General, village, 10 lakh → subsidy? own money? || 18
+His margin money subsidy is two lakh fifty thousand, and he brings one lakh himself. || 25 % = Rs 2.5 lakh · 10 % = Rs 1 lakh
+## Who may have it
+Devamma went to school for only six years. Does that matter? For a small project, no. || Education
+But for making things above ten lakh, or for a service above five lakh, you must have passed the eighth class. || Class VIII pass needed: manufacturing above Rs 10 LAKH · service above Rs 5 LAKH
+Her project costs twenty lakh. She looks at her feet. Then our bank officer Keerthana has an idea: begin with nine lakh. || 20 lakh → class VIII needed · 9 lakh → not
+Then she must complete at least two weeks of training before the subsidy is released. How to keep books, how to sell. || EDP TRAINING (Entrepreneurship Development Programme): at least TWO WEEKS, mandatory
+Does the bank choose the people alone? No. The implementing agencies, K-V-I-C, the khadi boards, or the district industries centres, screen them first and send the papers on to us. || Agencies (KVIC, KVIB, DIC) screen and forward · NOT the banks alone
+And no security is asked for up to twenty lakh, as for all small units. In older papers it is ten. || Collateral-free up to Rs 20 LAKH (old: 10 lakh)
+And when all goes well for years? There is a second loan to grow, up to one crore if she makes things, up to twenty-five lakh for a service. || SECOND LOAN (upgrading): manufacturing up to Rs 1 CRORE · service up to Rs 25 LAKH
+For that, three conditions must be met. The first loan was paid back in time, the unit makes profit, and the three years of the first gift are over. || Second loan: first loan repaid · profit · 3-year lock-in over
+Two units ask for the second loan. One has repaid and earns well, and its gift was set off last year. The other one is in its second year. Which one can have it? || Repaid, subsidy adjusted · only second year → second loan? || 7
+The first one. || Lock-in over
+## Hingoli, Asna Commercial Bank
+Kotresh washes his ladle, and we travel. In Hingoli, Jyotsna of Asna Commercial Bank has a poster of both schemes behind her chair, and nobody reads it. || Case: Asna Commercial Bank, Hingoli · Jyotsna
+Rehmat repairs bicycles, and he wants seven lakh. No subsidy, just a loan. Which MUDRA box is it? || Q1. PMMY, 7 lakh → box? || 6
+Tarun. || TARUN: above 5 up to 10 lakh
+Mrs Khandare wants to make candles in the town. The project costs eight lakh. How much margin money does she get? || Q2. PMEGP, woman, town, 8 lakh → subsidy? || 14
+Two lakh. Women in a town get twenty-five per cent. || 8 × 25 % = Rs 2 lakh
+She left school after the fifth class. Is she ineligible? || Q3. Class V, manufacturing 8 lakh → eligible? || 6
+No, she can have it. The eighth class is needed only above ten lakh. || 8 lakh is below 10 lakh
+Jyotsna's bank is a private one. Her colleague says, then we cannot take part. Is he right? || Q4. Private bank in PMEGP → allowed? || 5
+No. Private banks may take part. || Private scheduled commercial banks: yes
+## Five questions, the way they come in the paper
+Five from the paper. One. Which body is the national nodal agency of the P-M-E-G-P? || 1. PMEGP: national nodal agency? || 5
+The Khadi and Village Industries Commission. || KVIC
+Two. Which two older schemes were joined to make it? || 2. PMEGP = merger of? || 7
+P-M-R-Y and R-E-G-P. || PMRY + REGP
+Three. General category, in a town. How much margin money? || 3. General, urban: subsidy? || 5
+Fifteen per cent. || 15 %
+Four. In which year did the MUDRA scheme begin? || 4. PMMY: launched? || 5
+In twenty fifteen. || 8 April 2015
+Five. What is the highest MUDRA loan today? || 5. PMMY: highest loan today? || 5
+Twenty lakh, as Tarun Plus. || Rs 20 lakh
+## From memory
+The gas lamp is off, so let us quickly revise three things. One. The four names, from the baby up? || Memory 1: four names? || 8
+Shishu, Kishore, Tarun, Tarun Plus. Second. A woman in a village: how much subsidy does she get, and how much must she bring herself? || Memory 2: special, rural? || 7
+Thirty-five per cent, and five per cent. And the last. How long is the gift locked? || Memory 3: lock-in? || 5
+Three years. || 3 years
+Kotresh and Devamma share the last plate. I take a baby loan without security, he says. I pay it back myself. I get a gift, says she. But it is locked away for three years. And first I sit in a class for two weeks. So we both have a loan, but only one of us has a present. || M: centre "B24b: MUDRA and PMEGP" · "PMMY, 8 April 2015, no collateral: Shishu 50,000 · Kishore 5 lakh · Tarun 10 lakh · Tarun Plus 20 lakh (after a repaid Tarun)" · "Not for crops · allied yes · CGFMU cover" · "KVIC: statutory, Act of 1956 · khadi 4 %" · "PMEGP: PMRY + REGP, 2008-09 · KVIC nodal · 50 / 20 lakh" · "Margin money: general 15 / 25, own 10 · special 25 / 35, own 5 % · 3-year lock-in" · "Class VIII above 10 / 5 lakh · two weeks of training · second loan 1 crore / 25 lakh"
+In Devamma's village there are families who have even less than she has. They have no idea for a business, and no bank account. Is there something for them too? || Homework: the poorest families, village and town → which missions? which account?
+Our clerk Thimmaiah has eaten fourteen pani puris. He calls it a field inspection. || Next: missions for the poorest, and an account for everybody

@@ -56,7 +56,7 @@ N011 · And who likes which door? The young, who are quick with the thumb, like 
 
 > 1 C: "Young, tech-savvy → DIGITAL · conservative → BRANCH"
 
-N012 · An exam sentence turned this round, and was wrong.
+N012 · An exam question once flipped this the other way round, and that statement was wrong.
 
 > 1 C: "Swapped in the options = wrong"
 
@@ -176,7 +176,7 @@ N039 · If you want a receipt, you get one at the counter.
 
 > 1 C: "ACKNOWLEDGEMENT at the counter: cannot be refused"
 
-N040 · The passbook, or a sheet each month, costs nothing.
+N040 · The passbook, or a monthly statement, costs nothing.
 
 > 1 C: "PASSBOOK or monthly statement: FREE"
 
@@ -220,7 +220,7 @@ N049 · Now some practice. In Kushalnagar, Prajwal of Harangi Commercial Bank wa
 
 > 1 C: "Case: Harangi Commercial Bank, Kushalnagar · Prajwal"
 
-N050 · The notice board hangs behind a cupboard, and can be read from one metre. How far must it be?
+N050 · The notice board hangs behind a cupboard, and can only be read from one metre away. From how far must it be readable?
 
 > 1 C: "Q1. Notice board: readable from?" · H: 6 s
 

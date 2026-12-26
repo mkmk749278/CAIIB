@@ -1,0 +1,79 @@
+# B11 · "Money for a Rainy Year" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B11 (provisions: the rates and the sums)
+- Syllabus: B7.7 (provisioning norms).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Channappa (borewells), Basamma (sells umbrellas). Case: Khelna Commercial Bank, Sillod: Anuradha, Kishor, Nafisa, Mr Bedekar.
+- Greeting / goodbye: fresh for B11.
+===
+## Opening
+Rain is hammering on the roof of Kadamba Bank in Hosapete, and Basamma, who sells umbrellas, is the only happy person in the hall. Come in under the roof. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+In good weeks she puts some coins into a tin, for the dry months. A bank must do the same. It lends, and it knows that some of it will never come back. So it puts money aside before that. This is a provision. || PROVISION: money set aside from profit for loans that may not come back
+You had to think, how much for a loan in the first box, and how much for one in the last? || Homework: how much for substandard? for loss?
+The last one is easy. If everything is lost, we need everything. One hundred per cent. || LOSS asset: 100 % (or write it off)
+The first one is fifteen per cent, if there is good security. Now let us build the whole staircase. || SUBSTANDARD, secured: 15 %
+Why does RBI force us? If we did not do it, the profit in our books would be a dream. And the depositors would wake up one day. || Why: true picture of the bank's health · protects DEPOSITORS · absorbs losses
+## Even for good loans
+Now something strange. We put money aside even for loans that are quite healthy. Only a little, over all of them, because we do not know which one will turn bad. || STANDARD assets: general provision, on all good loans
+How little? For farm loans, for a family's own house, and for micro and small enterprises, a quarter of one per cent. || 0.25 %: FARM credit · INDIVIDUAL HOUSING · MICRO and SMALL enterprises
+For medium enterprises, and for most others, point four. || 0.40 %: MEDIUM enterprises + most other loans
+Then loans to builders putting up shops, offices, and malls to sell or rent. That is commercial real estate, and it turns bad more often. So one per cent. || 1.00 %: COMMERCIAL REAL ESTATE (CRE)
+If a builder is putting up residential flats for families, point seven five. || 0.75 %: CRE – RESIDENTIAL HOUSING (CRE-RH)
+While the project is still under construction, it is a quarter per cent more in both cases, one point two five and one per cent. || During CONSTRUCTION: CRE 1.25 % · CRE-RH 1.00 %
+And the highest rate is for a teaser home loan, which starts very cheap in the first two years and then jumps. That is two per cent. || 2.00 %: HOUSING loans at TEASER rates
+One year after the jump, if he still pays well, it goes down to point four. || → 0.40 % one year after the rate is reset, if still standard
+Give me the percentage for three healthy loans. A sugarcane farmer. A medium factory. An office tower that is ready. || Farmer · medium enterprise · office building → standard provision? || 11
+A quarter, point four, and one. || 0.25 · 0.40 · 1.00 %
+## The first box
+Channappa's loan lies in the substandard box. He owes twelve lakh, and his drilling machine covers it. How much do we put aside? || Substandard, secured, Rs 12 lakh → 15 % = ? || 8
+One lakh eighty thousand. || Rs 1,80,000
+And if there never was any security? Then we call it unsecured, and it is ten per cent more, so twenty-five. || SUBSTANDARD, UNSECURED from the start: 25 %
+Only for unsecured infrastructure loans, like roads and power lines, where the project's income goes first into a guarded escrow account, the rate sits in between at twenty per cent. || UNSECURED INFRASTRUCTURE with escrow: 20 %
+A personal loan of ten lakh, with no security, has been bad for four months. How much? || Unsecured, substandard, Rs 10 lakh → ? || 7
+Two lakh fifty thousand. || Rs 2,50,000
+## The box with three shelves
+After twelve months it moves into the doubtful box. And here one new idea is important. We cut the loan into two pieces. The piece that the security covers, the secured part. And the piece that hangs in the air, the unsecured part. || DOUBTFUL: split into SECURED part and UNSECURED part
+For the piece in the air we put aside everything, one hundred per cent, from the first day. || UNSECURED part: 100 %, always
+For the secured piece it depends on the doubtful shelf: first year, D-one, twenty-five per cent; second and third year, D-two, forty per cent; after three years, D-three, one hundred per cent. || SECURED part: D1 (up to 1 year) 25 % · D2 (1–3 years) 40 % · D3 (over 3 years) 100 %
+Let us do one together. A loan of ten lakh, and the security is worth six. It has just come to the first shelf. || Loan 10 lakh · security 6 lakh · D1
+The covered piece is six. A quarter of that is one and a half. The other piece is four, and we take all of it. || 25 % × 6 = 1.5 · 100 % × 4 = 4
+So we put aside five and a half lakh. || Provision Rs 5.5 lakh
+A year later it lies on the second shelf. Nothing else has changed. What is it now? || Same loan in D2 → 40 % × 6 + 4 = ? || 9
+Six lakh forty thousand. || 2.4 + 4 = Rs 6.4 lakh
+And after three years on the shelves? Ten lakh, the whole loan. The machine is so old by then that nobody trusts it. || D3 → Rs 10 lakh
+This box is asked again and again. So here is one with other numbers. The loan is forty lakh, the security twenty, first shelf. How much? || Loan 40 lakh · security 20 lakh · D1 → provision? || 13
+Twenty-five lakh. Five for the covered piece, and twenty for the other one. || 25 % × 20 = 5 · + 20 = Rs 25 lakh
+And one with years instead of a shelf. A loan of six lakh, security three. It was doubtful from twenty twenty-one until twenty twenty-three. That is more than one year, and not more than three. Which shelf, and how much? || Loan 6 lakh · security 3 lakh · doubtful 2021 to 2023 → D? provision? || 13
+Second shelf. One lakh twenty thousand, and three lakh. Together four lakh twenty thousand. || D2: 40 % × 3 = 1.2 · + 3 = Rs 4.2 lakh
+## What comes next year
+One more thing from RBI, and the rules are already out. From April twenty twenty-seven banks will not wait until a loan turns bad. They will calculate from the first day how much could be lost. || Issued, in force from 1 APRIL 2027: EXPECTED CREDIT LOSS (ECL)
+It is called expected credit loss, and it has three stages instead of our boxes. For your exam learn the fixed percentages of today, and know the name of what is coming. || ECL: 3 STAGES · today's fixed rates = rules as at 31 Dec 2026
+## Sillod, Khelna Commercial Bank
+Now some practice. Come to Sillod, where the chillies dry on the roofs when it does not rain. Anuradha at Khelna Commercial Bank has sharpened two pencils. || Case: Khelna Commercial Bank, Sillod · Anuradha
+Kishor owes forty lakh. He has been bad for five months, and his land covers it all. How much does she put aside? || Q1. Secured, substandard, Rs 40 lakh → ? || 8
+Six lakh. || 15 % = Rs 6 lakh
+Nafisa's loan of one crore is on the second shelf. The security is worth sixty lakh. And here? || Q2. Loan 100 lakh · security 60 lakh · D2 → ? || 13
+Sixty-four lakh. Twenty-four and forty. || 40 % × 60 = 24 · + 40 = Rs 64 lakh
+Mister Bedekar's mill owes eight hundred crore, first shelf, security five hundred. Do not be afraid of the size. How much? || Q3. Loan 800 crore · security 500 crore · D1 → ? || 13
+Four hundred and twenty-five crore. One hundred and twenty-five, and three hundred. || 125 + 300 = Rs 425 crore
+And a healthy loan of two crore to a medium enterprise. What does she put aside there? || Q4. Standard, medium enterprise, Rs 2 crore → ? || 9
+Eighty thousand rupees. || 0.40 % = Rs 80,000
+## Five questions, the way they come in the paper
+Five from the paper. One. What is the provision for a good loan to commercial real estate? || 1. Standard CRE? || 5
+One per cent. || 1.00 %
+Two. For a substandard loan without any security? || 2. Substandard, unsecured? || 5
+Twenty-five per cent. || 25 %
+Three. The covered part of a loan, doubtful for two years? || 3. D2, secured part? || 5
+Forty per cent. || 40 %
+Four. The part without cover, on any shelf? || 4. Doubtful, unsecured part? || 4
+One hundred. || 100 %
+Five. A home loan at a teaser rate, still healthy? || 5. Teaser housing loan, standard? || 5
+Two per cent. || 2.00 %
+## From memory
+The rain has stopped, so let us quickly check three things from memory. One. The three shelves for the covered part? || Memory 1: D1 · D2 · D3? || 8
+Twenty-five, forty, one hundred. Second. Where is it only a quarter per cent? Name three. || 25 · 40 · 100 % · Memory 2: three at 0.25 %? || 9
+Farmers, a family's own house, micro and small enterprises. And the last. What do we do first with a doubtful loan, before we calculate? || Memory 3: first step? || 6
+We cut it into the covered part and the other part. || Split: secured / unsecured
+Basamma shakes her tin and says it better than the circular. For the good days, a pinch. In the first bad year, fifteen, or twenty-five if you have nothing in your hand. Then the part that hangs in the air is gone, and what you hold is worth less every year. And in the end you keep the tin and forget the man. || M: centre "B11: provisions" · "Standard: 0.25 farm, home, micro + small · 0.40 medium, others · 0.75 CRE-RH · 1.00 CRE · 2.00 teaser" · "Substandard: 15 secured · 25 unsecured · 20 infra with escrow" · "Doubtful: unsecured part 100 · secured part 25 / 40 / 100" · "Loss 100" · "Coming 1 Apr 2027: ECL, 3 stages"
+But what if somebody else has promised to pay a part? An export loan of eight lakh is doubtful. The security is worth three. And E-C-G-C covers seventy-five per cent of the rest. How much must we still put aside? || Homework: loan 8 lakh · security 3 lakh · ECGC 75 % of the rest · D1 → provision?
+Basamma sells one umbrella to our clerk Thimmaiah, just when the sun comes out. For next year, she says. || Next: guaranteed loans, wilful defaulters, write-off

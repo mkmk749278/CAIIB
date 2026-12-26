@@ -1,0 +1,91 @@
+# D06b · "The brother from Dubai" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Residence: 182 days, 60 + 365, exceptions, 120 days, deemed resident, not ordinarily resident, what each pays tax on; second part of the plan of D06
+- Syllabus: D3.6 (residential status).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Ganesh, his brother Naveen (crane driver in Dubai), Mr Srinivas. Case: Taliperu Commercial Bank, Cherla: Anvesh, Mrs Lobo.
+- Greeting / goodbye: fresh for D06b.
+===
+## Opening
+In the passport of Naveen there are forty-one stamps, and Mr Srinivas is counting days with a pencil. In and out, in and out. Naveen drives a crane in Dubai, and is at home for five months this year. Good morning. Please do not speak to him now, or he must begin again. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+At the end of our last class you were asked, does Naveen have to pay tax in India? || Homework: five months in India, lives in Dubai: does he pay tax here?
+The law does not ask where he was born, or which passport he has. It counts the days that he spent in India. This is his residential status. || Not nationality, not birth: DAYS
+## Two doors
+There are two tests to become a resident. Passing one of them is enough. || RESIDENT: one of two tests
+The first test. He was in India for a hundred and eighty-two days or more in this tax year. That is about half a year. || 1. 182 DAYS or more in the tax year
+The second test. He was in India for at least sixty days in this year, and also for at least three hundred and sixty-five days in the four years before it. || 2. 60 DAYS in the year AND 365 DAYS in the 4 years before
+If he passes neither test, he is a non-resident. || Neither → NON-RESIDENT
+A man was in India for a hundred and ninety days this year, and never before. Is he a resident? || 190 days this year, never before → resident? || 6
+Yes, by the first test. || Yes: 182 days
+A woman was here for seventy days this year, and for four hundred days in the four years before. Is she a resident? || 70 days + 400 days in 4 years → resident? || 6
+Yes, by the second test. || Yes: 60 + 365
+## The second door is closed for some
+But the second test would be unfair to some people. Think of a man who leaves India in October for a job in Oman. || Leaves India for a JOB abroad
+In the years before, he was always here. So with only sixty days this year he would already be a resident. That is why, for him, only the hundred and eighty-two days count. || → only 182 days counts
+The same rule holds for the crew of an Indian ship. || Crew of an INDIAN SHIP: also only 182 days
+And what about Naveen? He lives abroad, and he only visits India. For him, too, sixty days would be too strict. || Indian who lives abroad and VISITS
+If his income from India is not more than fifteen lakh rupees, again only the hundred and eighty-two days count. || Indian income up to Rs 15 LAKH → 182 days
+If it is more than fifteen lakh, the second test comes back in a softer form. A hundred and twenty days this year, and three hundred and sixty-five days in the four years before. || Above Rs 15 LAKH → 120 DAYS + 365 in 4 years
+For these fifteen lakh we do not count the income from foreign countries. || (income from foreign sources is not counted)
+Mr Srinivas has finished counting. Naveen was here for a hundred and fifty days this year, and for four hundred days in the four years before. His only income in India is the rent of a shop, two lakh rupees. || Naveen: 150 days · 400 days before · Indian income Rs 2 lakh
+So what is Naveen, a resident or a non-resident? || Naveen → resident or non-resident? || 9
+A non-resident. His Indian income is small, so he would need a hundred and eighty-two days, and he has only a hundred and fifty. || Non-resident: 150 < 182
+And if that rent were twenty lakh, with the same days? The paper has asked this. What would he be? || Same days, Indian income Rs 20 lakh → ? || 8
+A resident. Now a hundred and twenty days are enough, and he has the three hundred and sixty-five days too. || Resident (120 + 365)
+## The man from nowhere
+Some people try to escape both tests. A month here, a month there, never long in one country, and no tax anywhere. || Never long anywhere, taxed nowhere
+For them there is a special rule. An Indian citizen who earns more than fifteen lakh from India, and who is not liable to tax in any other country, is a deemed resident. Even without a single day in India. || DEEMED RESIDENT: Indian CITIZEN · income above Rs 15 LAKH (not foreign) · liable to tax in NO other country
+This rule is used only if he is not already a resident by his days. || Only if not already resident by days · never both
+An Indian citizen lives on a yacht. He earns forty lakh from India, he pays tax in no country, and he was here for eleven days. What is his status? || Yacht, 40 lakh from India, taxed nowhere, 11 days → ? || 7
+A deemed resident. || Deemed resident
+## Two sorts of residents
+Now, not all residents are equal. There are two kinds. The ordinarily resident, and the not ordinarily resident, who has only just come back. || RESIDENT and ORDINARILY RESIDENT (ROR) · RESIDENT but NOT ORDINARILY RESIDENT (RNOR)
+How do we know the second kind? He was a non-resident in nine of the ten years before this one. || RNOR if: NON-RESIDENT in 9 of the 10 years before
+Or he was in India for seven hundred and twenty-nine days or less in the seven years before. One of the two is enough. || or in India for 729 DAYS or less in the 7 years before
+The deemed resident is also not ordinarily resident. And so is the visitor who became a resident by the hundred and twenty days. || Also: the 120-day visitors, and deemed residents
+So there are three statuses. Ordinarily resident, not ordinarily resident, and non-resident. An O-C-I, an Overseas Citizen of India, is not one of them. That is a card for travel, not a tax status. || 3 statuses: ROR · RNOR · NON-RESIDENT · OCI is NOT a tax status (asked)
+A man comes home after eleven years in Muscat, and stays for good. He is here for the whole year. What is his status in this first year? || Back after 11 years abroad, stays for good → first year? || 7
+Resident, but not ordinarily resident. He was away in nine of the ten years before. || RNOR
+A case from the paper. A hundred and eighty-five days this year, four hundred days in the four years before. Is this person a resident? || 185 days · 400 before → resident? || 6
+Yes. But whether ordinarily or not, we can say only if we also know the last ten years and the last seven. || Yes · ROR or RNOR: look at 10 and 7 years
+## What for?
+Why do we do all this counting? Because the status decides which income is taxed in India. || What is taxed?
+An ordinarily resident person pays tax here on the income from the whole world. || ROR: WORLD income
+A non-resident pays only on income that is earned in India, or received in India. || NON-RESIDENT: only income from INDIA, or RECEIVED in India
+The not ordinarily resident is almost like a non-resident. His foreign income is taxed here only if it comes from a business that he controls from India. || RNOR: Indian income + foreign income only from a business controlled from India
+So Naveen pays no tax here on his salary from Dubai. || Naveen's Dubai wage: NOT taxed here
+But on the rent of his shop in Davanagere, he does. || Rent of the shop: Indian income
+And the interest on his N-R-E account, the Non-Resident External account, is exempt. || NRE account interest: EXEMPT
+A nurse lives in Doha, and she is a non-resident. Her salary in Doha is thirty lakh. An ordinary deposit in Kochi gives her forty thousand rupees of interest. On which income does she pay tax in India? || Non-resident: wage in Doha 30 lakh · deposit in Kochi 40,000 → taxed here? || 8
+Only on the forty thousand from Kochi. || Only Rs 40,000
+And if a non-resident works in Pune for a month, is the salary of that month taxed here? || Non-resident works in Pune for a month → that wage taxed? || 5
+Yes, because it was earned in India. || Yes: earned in India
+## Cherla, Taliperu Commercial Bank
+Now some practice. In Cherla, Anvesh of Taliperu Commercial Bank has three passports in front of him. || Case: Taliperu Commercial Bank, Cherla · Anvesh
+A teacher left India for a job in Kuwait on the first of September. This year he was here for a hundred and fifty-three days. What is his status? || Q1. Left for a job after 153 days → ? || 8
+Non-resident. He left for a job, so only the hundred and eighty-two days count. || Non-resident
+An aunt from London spent two hundred days this year with her sister in Cherla. What is her status? || Q2. 200 days here this year → ? || 6
+Resident. Two hundred is more than a hundred and eighty-two. || Resident
+A sailor works on an Indian ship. He spent seventy days on land in India this year, and he lived here in all the years before. What is his status? || Q3. Crew of an Indian ship, 70 days here → ? || 7
+Non-resident. For the crew of an Indian ship, only the hundred and eighty-two days count. || Non-resident: 182-day test
+Mrs Lobo, the manager, says, everybody with an O-C-I card is a non-resident. Is that right? || Q4. OCI card = non-resident? || 5
+No. Only the days decide. || No: days count
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. How many days make a person a resident by the first test? || 1. First test: days? || 5
+A hundred and eighty-two. || 182
+Two. And what does the second test ask for? || 2. Second test? || 6
+Sixty days this year, and three hundred and sixty-five days in the four years before. || 60 + 365
+Three. On which income does a non-resident pay tax in India? || 3. Non-resident pays on? || 6
+On income earned in India, or received in India. || Indian income only
+Four. Above what Indian income can a citizen become a deemed resident? || 4. Deemed resident: income above? || 5
+Above fifteen lakh. || Rs 15 lakh
+Five. What are the three kinds of residential status? || 5. Three statuses? || 8
+Ordinarily resident, not ordinarily resident, and non-resident. || ROR · RNOR · NR
+## From memory
+The pencil is blunt. Before we finish, let us check three things from memory. One. For whom do only the hundred and eighty-two days count? || Memory 1: only the 182-day test: who? || 7
+For somebody who leaves for a job abroad. Two. In how many of the last ten years was he a non-resident, if he is now not ordinarily resident? || Memory 2: non-resident in how many of 10 years? || 5
+In nine. And the last one. Is the interest on an N-R-E account taxed in India? || Memory 3: NRE interest taxed? || 5
+No, it is exempt. || Exempt
+So I may stay for thirty-one days more, says Naveen. Mr Srinivas gives him the pencil. Then you count, he says. || M: centre "D06b: resident or not" · "182 days · or 60 + 365" · "Job abroad, ship's crew: only 182 · visitor above 15 lakh: 120 + 365" · "Deemed: citizen, 15 lakh, taxed nowhere" · "RNOR: 9 of 10 years, 729 days in 7" · "ROR: world · NR: India only"
+And Ganesh, who is here all year? He has the cart, a room which he rents out, and interest from a deposit. Is all this the same kind of income? || Homework: cart, rent, interest: the same kind of income?
+Thirty-one, says Ganesh. That is just enough to repair the roof. || Next: five heads of income

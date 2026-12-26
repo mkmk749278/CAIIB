@@ -1,0 +1,90 @@
+# B01c · "A Drawer Full of Bills" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B01 (factoring, forfaiting, export credit, commercial paper, credit enhancement, acquisition and digital loans)
+- Syllabus: B1.7 (other credit facilities).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Meher (exports granite tables). Case: Panchaganga Commercial Bank, Kolhapur: Ketaki, Dilip, Shabnam, Mr Oswal.
+- Greeting / goodbye: fresh for B01c.
+===
+## Opening
+He has really brought the drawer. Not the bills, the whole wooden drawer. Rudresh puts it between the computer and the calendar of Kadamba Bank, and in Hosapete nobody finds that strange any more. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+Forty bills. The hotel pays each of them after ninety days. At the end of our last class you were asked, how can this baker turn them into money for flour today? || Homework: 40 bills, due in 90 days → money today?
+He sells them. There are people who buy bills, and it is a trade of its own. So today we look at four ways to raise money that are not a normal bank loan. He sells bills. An exporter gets help before and after the ship leaves. A big company borrows from the market. And at the end come two loans that are quite new, one very large and one very small. || Sell the receivables
+## Somebody buys the drawer
+Such a buyer is called a factor. He takes the forty bills, and he gives Rudresh about eighty rupees for every hundred, at once. || FACTORING: a FACTOR buys trade receivables · about 80 % paid at once
+Then he waits instead of Rudresh. After ninety days he collects from the hotel. And then he pays Rudresh the other twenty, minus his fee. || Factor collects from the buyer · pays the balance less his charge
+He writes the reminders too, and he keeps the list of who owes what. The baker can go back to his oven. || Also: collection · sales ledger
+It is meant for short-term bills, up to three or six months. || Short-term: up to 90–180 days
+Now the one question that decides everything. What if the hotel goes bankrupt? Who loses? || The hotel fails → who bears the loss?
+There are two answers, and the contract says which one. In the first, the factor comes back to Rudresh and says, give me my money back. That is with recourse. || WITH RECOURSE: the seller bears the default
+In the second the factor bears the loss, and Rudresh sleeps well. That is without recourse. Of course the factor takes a higher fee for that. || WITHOUT RECOURSE: the factor bears the default
+Rudresh sells bills for five lakh, eighty per cent at once, without recourse. Then the hotel fails. How much did he get on the first day, and must he give it back? || Rs 5 lakh · 80 % · without recourse · hotel fails → received? must he return it? || 12
+Four lakh, and he keeps it. || Rs 4 lakh · no
+Is factoring fund based, or non-fund based? It is fund based, because real money goes out. A guarantee is non-fund based, because there the bank only gives its word. And the eighty per cent? RBI has fixed no limit for it. It is simply the practice of the trade. || Factoring = FUND BASED · 80–85 % is practice, not an RBI cap
+## Two factors, two countries
+Now what if the buyer is abroad? Meher sells granite tables to a shop in Hamburg, while her factor sits in Bengaluru. How can he know if a shop in Hamburg is honest? || Export bills: Hamburg buyer
+He asks a colleague there. So there are two factors who work together. || INTERNATIONAL FACTORING: TWO-FACTOR SYSTEM
+The one in her country is the export factor. He gives her the money. || EXPORT FACTOR (seller's country): finances the exporter, keeps the ledger
+The one in the country of the buyer is the import factor. He knows the shop, he carries the risk, and he collects. || IMPORT FACTOR (buyer's country): checks the buyer, takes the credit risk, collects
+Meher wonders who will knock on the shop's door in Hamburg if it does not pay. Which of the two? || Who collects from the Hamburg shop? || 5
+The import factor. || Import factor
+## The big brother with the French name
+The factor is good for tables, but not for everything. A neighbour of hers builds whole sugar machines for Kenya. They pay him over five years. No factor buys that. || Capital goods, paid over years
+For this there is forfaiting. It comes from a French word for giving something up. He gives up his claim, and nobody ever comes back to him. || FORFAITING: exporter gives up the claim · ALWAYS WITHOUT RECOURSE
+It is only for exports of big machines and other capital goods, and for a long time, from six months to five years or more. || Export of capital goods · medium / long term: 180 days to 5 years +
+And he gets the whole sum at once, only the interest is taken off. Not eighty per cent. || 100 % of the value less discount
+So how do you tell the two apart? Factoring is for a short time, about eighty per cent, with or without recourse. Forfaiting is for a long time, the full amount minus the interest, and always without recourse. || FACTORING: short · about 80 % · with or without recourse // FORFAITING: long · 100 % less discount · always without
+Four years, machines for an export, no way back to the seller. Which of the two am I talking about? || 4 years · export machines · no recourse → ? || 5
+Forfaiting. || Forfaiting
+## Money before the ship, and after it
+All that begins when the goods are sold. But Meher needs money earlier. Before I have a table to sell, I must buy the stone, she says, and polish it, and pack it. || Before shipment
+For this time there is pre-shipment credit. The old name is packing credit. But it covers everything, from the stone to the box. || PRE-SHIPMENT CREDIT (PACKING CREDIT): buy, process, manufacture, pack
+And when the ship has left, the shop in Hamburg still takes two months to pay. The bank lends her the money for these two months too. That is post-shipment credit. || POST-SHIPMENT CREDIT: from shipment until the money arrives
+And who helps, if the shop abroad never pays? For that, India has a government-owned company, the Export Credit Guarantee Corporation, E-C-G-C. It insures the exporter, and it gives cover to the bank as well. || ECGC (Export Credit Guarantee Corporation of India): insurance for EXPORTERS · cover for BANKS
+Three sentences. A, E-C-G-C insures exporters. B, it covers banks that lend to them. C, it fixes the interest for export loans. Which one is not its job? || ECGC: A insures exporters · B covers banks · C fixes export interest → not its job? || 7
+C. Setting the interest rate is the bank's job. || Interest: set by the banks
+## When a company borrows from the market
+So Rudresh sells his bills, and Meher comes to the bank. Now the third way. Some companies are so well known that they need neither a factor nor a bank. They borrow straight from the market. They sell a commercial paper. It says, in ninety days we pay you back. No house stands behind it as security, only the name. || COMMERCIAL PAPER (CP): short-term, UNSECURED promissory paper of a strong company
+One commercial paper has a minimum value of five lakh rupees, and it is sold in multiples of five lakh, so ten, fifteen and so on. || Minimum Rs 5 LAKH and multiples
+It runs for at least seven days and at most one year. || Tenor: 7 DAYS to 1 YEAR
+Not every company may do it. It needs a credit rating from a rating agency. The best is A one, and it must have at least A three. And all its bank loans must be regular, with no default. || Rating at least A3 · all bank facilities STANDARD
+Old books also ask for a net worth of four crore. The rules of twenty twenty-four have dropped that. || Old: net worth Rs 4 crore · 2024 Directions (from 1 Apr 2024): removed
+A firm wants to sell commercial papers of three lakh each, for eighteen months. How many mistakes do you find? || CP of Rs 3 lakh for 18 months → mistakes? || 7
+Two. Too small, and too long. || Minimum Rs 5 lakh · maximum 1 year
+## When the rating is too low, and two newer loans
+So the market looks at one thing, the credit rating. And what if the rating is not good enough? Then the company comes back to a bank after all, and the bank can help. A housing company wants to sell bonds, and its rating is a little too low. || Bond rating too low
+The bank promises to pay a part of the bond, if the company cannot. With this promise the credit rating goes up. This is partial credit enhancement. || PARTIAL CREDIT ENHANCEMENT (PCE): bank backs a PART of a bond issue → better rating
+Who can get this help? Housing finance companies, and larger finance companies that take no deposits from the public. And only for their bonds, not for their other loans. || PCE: BONDS of HFCs and non-deposit-taking NBFCs (Rs 1,000 crore +) · NOT for deposits, inter-corporate deposits, trust loans
+That leaves the two new loans, and both have come to Rudresh's town. The hotel that owes him for the forty bills has a big plan. It does not want to buy a machine, it wants to buy another hotel company, and control it. A loan for that is called acquisition finance. Until lately, banks could not lend for it. Now they may, if the buyer is an Indian company that is not a finance company. || ACQUISITION FINANCE: now allowed for Indian NON-FINANCIAL companies to gain or raise control
+That was the large one. The small one is on Rudresh's own phone. Last night, before he thought of his drawer, he took a digital loan through an app, in two minutes. This morning he regrets it. || DIGITAL LOAN
+He is lucky. The lender must give him at least one day to change his mind. He pays back the principal, and the interest for the days he held it, with no penalty. It is called the cooling-off period. || COOLING-OFF PERIOD: return principal + proportionate APR, NO penalty
+## Kolhapur, Panchaganga Commercial Bank
+Now some practice. In Kolhapur, where it smells of leather and chilli, four customers of Panchaganga Commercial Bank need money, and Ketaki must find the right way for each. || Case: Panchaganga Commercial Bank, Kolhapur · Ketaki
+Dilip makes sandals. He has sold his bills to a factor, with recourse. The shoe shop fails. Who loses? || Q1. With recourse · buyer fails → loss on? || 6
+Dilip does. || The seller
+Shabnam has an order from Dubai, and she must buy the leather now. Which credit does she need? || Q2. Leather for an export order → ? || 6
+Pre-shipment credit. || Packing credit
+Mr Oswal's company sells a commercial paper for five lakh, for ten days. Is it possible? || Q3. CP: Rs 5 lakh, 10 days → allowed? || 6
+Yes, as long as it has the required credit rating. || Yes · 7 days to 1 year · A3
+And someone took a digital loan through an app yesterday and does not want it any more. What does Ketaki say to him? || Q4. App loan regretted within the cooling-off period → ? || 7
+Pay the sum back, with the interest for one day. No penalty. || Exit without penalty
+## Five questions, the way they come in the paper
+Five from the paper. One. Which one is always without recourse? A: factoring. B: forfaiting. || 1. Always without recourse: A factoring · B forfaiting || 5
+B. || Forfaiting
+Two. How much does a factor usually pay at once? || 2. Factor's advance, usually? || 5
+About eighty per cent. || About 80 %
+Three. In the system with two factors, who carries the risk of the foreign buyer? || 3. Two-factor system: buyer's credit risk on? || 6
+The import factor. || Import factor
+Four. What is the smallest amount for a commercial paper? || 4. CP: minimum denomination? || 5
+Five lakh rupees. || Rs 5 lakh
+Five. Is factoring fund based, or non-fund based? || 5. Factoring: fund or non-fund based? || 5
+Fund based. || Fund based
+## From memory
+The drawer is empty now, so let us check four things from memory. One. What is the minimum and maximum tenure of a commercial paper? || Memory 1: CP tenor? || 6
+Seven days, and one year. Second. What is the difference between with and without recourse? || 7 days – 1 year · Memory 2: with or without recourse? || 8
+With it the seller loses, if the buyer does not pay. Without it the factor loses. Third. Name the credit before the ship leaves. || Seller bears · factor bears · Memory 3: credit before shipment? || 5
+Pre-shipment, or packing credit. And the last. What does E-C-G-C not do? || Packing credit · Memory 4: not a task of ECGC? || 6
+Fix the interest. || Interest rates
+Rudresh sums it up for his wife on the phone. I sold the bills, eighty now and the rest later. If the hotel dies, it is not my funeral. For the big machines the brother with the French name does it, and he pays everything. The lady with the tables gets money for the stone before she has polished it. || M: centre "B01c: other ways to money" · "Factoring: short bills, about 80 % now, with or without recourse, fund based" · "Two-factor: export factor pays, import factor takes the risk and collects" · "Forfaiting: exports, long, 100 % less discount, always without recourse" · "Export credit: pre-shipment (packing), post-shipment · ECGC insures, does not fix interest" · "CP: Rs 5 lakh, 7 days – 1 year, A3, no Rs 4 crore rule" · "PCE: part of a bond of HFC / NBFC · acquisition finance: non-financial companies · app loan: cooling-off"
+Now he has an oven loan, a flour limit and an empty drawer. But how did Gowri find out that three lakh was the right limit? Not two, and not five? How would you find it out? || Homework: how does a bank decide the size of a working capital limit?
+He forgets the drawer. For weeks it stays on the shelf, and our clerk Thimmaiah keeps his biscuits in it. || Next: how much is enough?

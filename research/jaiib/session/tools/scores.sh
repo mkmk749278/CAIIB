@@ -1,0 +1,1 @@
+for d in .cache/jaiib/listen_in/*; do x=$(basename $d); [ -f .cache/jaiib/seen_$x ] && continue; echo "== $x"; sed 's/\\//g' $d/from* | grep -iE '(clarity|flow|exam|keep|watch).*[0-9.]+ ?/ ?10' | cut -c1-190; done

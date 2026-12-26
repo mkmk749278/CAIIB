@@ -1,0 +1,80 @@
+# B17 · "Pay Me in Ninety Days" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · First part of B17 (kinds of bills, acceptance, dishonour)
+- Syllabus: B13.1, B13.2 (bills of exchange, types of bills).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Jayaraj (makes umbrella ribs), Basamma's supplier in Hubballi. Case: Adola Commercial Bank, Mangrulpir: Seema, Mr Rathod, Nadeem, Ujwala.
+- Greeting / goodbye: fresh for B17.
+===
+## Opening
+Jayaraj makes the thin steel ribs for umbrellas, and he has brought one to Kadamba Bank in Hosapete to scratch his back with it. Sit down next to him, but not too near. || JAIIB Principles & Practices of Banking · Module B · May / June 2027
+He sells ribs for one lakh to a factory in Hubballi. The factory pays in ninety days. Everybody in his trade does it like that. But his own workers want their money on Saturday. || Sells on 90 days' credit, needs cash now
+You were asked what a bank can do for him. It can buy his bill. But before we buy anything, let us see what kinds of bills lie on this counter. || Homework: seller has a 90-day bill → the bank can buy it (next class) · today: KINDS OF BILLS
+## The paper itself
+You met the bill with Basavaraj and his cotton. One man writes to another: pay so much, on that day. It is an unconditional order, in writing and signed, without any if. || BILL OF EXCHANGE, Negotiable Instruments Act s. 5: written, UNCONDITIONAL ORDER to pay a certain sum
+Jayaraj writes it, he is the drawer. The factory gets the order, it is the drawee. And the one who is to get the money is the payee. || DRAWER = seller · DRAWEE = buyer · PAYEE = gets the money
+And which law stands behind such a paper? There is no special law for bill finance in our country. Four old Acts share the work. The Negotiable Instruments Act for the paper. The Sale of Goods Act for the ribs. || Laws: 1. NEGOTIABLE INSTRUMENTS ACT 1881 · 2. SALE OF GOODS ACT 1930
+The Contract Act for the promises. And the Transfer of Property Act, if he transfers his claim to somebody else, for example to the bank. || 3. CONTRACT ACT 1872 · 4. TRANSFER OF PROPERTY ACT 1882
+Jayaraj writes the bill on the factory, and the money is to go to his steel dealer. Who is the drawer, who the drawee, who the payee? || Drawer? drawee? payee? || 8
+Jayaraj, the factory, the steel dealer. || Drawer Jayaraj · drawee factory · payee dealer
+## When must one pay?
+Our clerk Thimmaiah lays the bills in two heaps. On the left are the sight bills. They must be paid as soon as somebody shows them. || SIGHT / DEMAND bill: payable when presented, or no time is written
+On the right are those with a time. Thirty days, sixty, ninety. These are usance bills. || USANCE / TIME bill: payable after a fixed future period
+And you know the gift of the law, three days of grace. But only for the usance bills, not for the sight bills. || 3 DAYS OF GRACE (s. 22): only for usance bills · sight bills: none
+Now look closely at two of them. One says, ninety days after date. The other says, ninety days after sight. Is that the same? || "after DATE" · "after SIGHT"
+After date, we count from the day on the paper. After sight, we count from the day on which the factory has seen and accepted it. || After date: from the date of the bill · after sight: from ACCEPTANCE
+A bill is dated the first of June, thirty days after sight. The buyer accepts it on the tenth of June. From which day do we count? || Dated 1 June · 30 days after sight · accepted 10 June → count from? || 6
+From the tenth. || 10 June
+And when is it due, with the days of grace? June has twenty days left. || 10 June + 30 days + 3 → ? || 9
+On the thirteenth of July. || 10 July + 3 = 13 JULY
+## Accepted
+When the factory signs across the bill, it has accepted it. Then it must pay, and we call it an acceptance bill. || ACCEPTANCE BILL: drawee has signed → he is bound to pay
+May the factory think about it first? Yes, for forty-eight hours, and holidays do not count. || Time to consider: 48 HOURS, without public holidays (s. 63)
+And what if Jayaraj is kind and gives them a whole week, without asking the others? Sometimes others have signed the bill earlier, when it passed through their hands, and they are liable too. If they did not agree to the extra time, they are free, and need not pay any more. So he should not be too kind. || More than 48 hours without consent → earlier parties who did not agree are DISCHARGED (s. 83)
+A bill is presented to a buyer on Friday at ten. Saturday and Sunday are public holidays for him this week. When are the forty-eight hours over? || Presented Friday 10 AM · Saturday and Sunday are public holidays → over? || 8
+On Tuesday at ten. The Saturday and the Sunday do not count, so Friday to Monday is one day, and Monday to Tuesday the second. || Tuesday 10 AM
+## With papers, or without
+On the counter lies a bill all alone. No invoice, no paper of the railway, nothing. We call it a clean bill. || CLEAN BILL: no trade or transport documents with it
+Another one comes with papers attached to it. The invoice, and the lorry receipt or railway receipt, or the bill of lading of a ship. That is a documentary bill. || DOCUMENTARY BILL: with documents of title / transport documents
+Be careful. In daily life clean sounds better. But for a bank the one with the papers is better, because without those papers the buyer does not get the goods. || Documentary: control over the goods
+How does the buyer get the papers then? If it is a bill at sight, only when he pays. Documents against payment, D-P. || D/P: documents against PAYMENT → sight bill
+If it is a bill with time, when he accepts. Documents against acceptance, D-A. || D/A: documents against ACCEPTANCE → usance bill
+In which of the two can the buyer have the goods and still not pay in the end? || Goods gone, money not yet → D/P or D/A? || 6
+With acceptance. There the bank has given the papers away for a signature. || D/A: CREDIT RISK
+## From here, or from abroad
+The last pair you know from Gokak. A bill must be made in India. And it must also be payable in India, or be drawn on somebody who lives in India. Then it is an inland bill. || INLAND BILL, s. 11: made in India + payable in India OR drawn on a person resident in India
+All others are foreign bills. || FOREIGN BILL, s. 12: every other one
+And one difference matters. If nobody pays, a notary, an officer who certifies papers for the public, can write that down on the bill. This is called noting. || Dishonour: NOTING by a NOTARY PUBLIC (s. 99), with noting charges
+And he can make a full certificate of it, a protest. For an inland bill it is optional. For a foreign bill it is a must, if the law of its country says so. || PROTEST: inland bill optional · FOREIGN bill MUST be protested if the law of the place where it was drawn requires it (s. 104)
+And while the bill stays unpaid, how much interest runs on it? If no rate is written on it, the law fixes eighteen per cent a year. || No rate written: 18 % a year from the due date (s. 80)
+Four bills. One is alone. One has a railway receipt. One is for ninety days. One was written in Dubai on a buyer in Dubai. Give them their names. || Alone · with railway receipt · 90 days · Dubai on Dubai → names? || 11
+Clean. Documentary. Usance. Foreign. || Clean · documentary · usance · foreign
+## Mangrulpir, Adola Commercial Bank
+Now sort the bills of another branch yourself. We are in Mangrulpir, and Seema at Adola Commercial Bank has a box of them, and no lid. || Case: Adola Commercial Bank, Mangrulpir · Seema
+Mister Rathod sold cloth for fifty thousand to a shop. He wrote a bill on the shop, to be paid to his dyer, thirty days after sight. Nothing is pinned to it. Which two names fit this bill? || Q1. No documents · 30 days after sight → two names? || 8
+Clean, and usance. || Clean + usance
+And who is the debtor in it, the one who owes the money: the drawer or the drawee? || Q2. The debtor is? || 4
+The drawee, the shop. || Drawee
+Nadeem got a bill on Monday at noon. He wants to think about it until Friday. Can he? || Q3. Presented Monday noon → until Friday? || 5
+No. Until Wednesday noon, if there is no holiday. || 48 hours
+Ujwala's bill has a lorry receipt, and the buyer must pay as soon as he sees it. How does he get the papers: against his money, or against his signature? || Q4. Lorry receipt + sight → D/P or D/A? || 6
+Against his money. || D/P
+## Five questions, the way they come in the paper
+Five from the paper. One. How many days of grace does a usance bill have? || 1. Usance bill: days of grace? || 4
+Three. || 3 days
+Two. A bill with a bill of lading: clean, or documentary? || 2. Bill + bill of lading: clean or documentary? || 5
+Documentary. || Documentary
+Three. In which bill can no grace be claimed: sight, or usance? || 3. No days of grace: sight or usance? || 4
+Sight. || Sight bill
+Four. For how many hours may the drawee think about it? || 4. Time for acceptance? || 4
+Forty-eight. || 48 hours
+Five. Which bill must be protested, if its law says so: inland, or foreign? || 5. Compulsory protest: inland or foreign? || 5
+Foreign. || Foreign bill
+## From memory
+Jayaraj has stopped scratching, so three quick questions. One. After date, after sight: from when do we count? || Memory 1: after date · after sight? || 7
+From the day on the bill, and from the acceptance. Second. D-P and D-A: for what does the buyer get the papers? || Memory 2: D/P · D/A? || 6
+For his payment, and for his acceptance. And the last. When is a bill an inland bill? || Memory 3: inland bill? || 7
+When it is made in India, and is payable here, or written on somebody who lives here. || Made in India + payable in India or on a resident
+Jayaraj draws four umbrellas on the back of a form, and writes under them. The bare one is the clean bill, without papers. The one with a handle is the documentary bill. Its papers are with it. The open one is the sight bill. It must be paid now. The folded one is the usance bill. It can wait, and three days longer. And if it comes from abroad and nobody pays, I need a notary. || M: centre "B17: kinds of bills" · "Order, s. 5: drawer, drawee, payee · 4 Acts" · "Time: sight (no grace) · usance (3 days) · after date / after sight" · "Accepted: 48 hours, s. 63" · "Papers: clean · documentary · D/P sight · D/A usance, credit risk" · "Place: inland s. 11 · foreign s. 12, protest s. 104" · "Noting s. 99 · 18 % s. 80"
+Now we buy one. The bill says one lakh, in seventy-three days. Do we give him one lakh today? If not, how much less? || Homework: bill Rs 1 lakh, due in 73 days, 12 % → how much does he get today?
+He leaves the steel rib here. For the back of Thimmaiah, he says, who has looked at it for an hour. || Next: bill finance

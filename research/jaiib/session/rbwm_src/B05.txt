@@ -1,0 +1,92 @@
+# B05 · "Forty times a day" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (26 Dec 2026)** · Demand deposits; bank as debtor; CASA; the current account beside the savings account; interest after a death, with a sum; deposit insurance; part of the plan of B05
+- Syllabus: B4.1 to B4.4 (deposit products; demand deposits; current accounts).
+- Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
+- Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Ismail (vegetable wholesaler), his wife Shabnam. Case: Cheruthoni Commercial Bank, Thodupuzha: Anila, Mr Paulose.
+- Greeting / goodbye: fresh for B05.
+===
+## Opening
+At six in the morning Ismail has already sold four tonnes of onions. At ten he comes to Bhadra Bank for the first time, and by five he will have been here nine times. Stand aside a little, he has a sack with him. || JAIIB Retail Banking & Wealth Management · Module B · May / June 2027
+In the sack is money. And he gets no interest for it, not one rupee, and still he wants no other account. || No interest, and still he wants it
+Last time we left this question open. Why? || Homework: why?
+Ask him yourself, and he says, because nobody here counts how often I come. || "Nobody counts how often I come"
+## Money that you may take back at any minute
+We begin with the family to which his account belongs. The demand deposits. || DEMAND DEPOSITS
+On demand means, I ask, and I get it. I need not announce it, and I need not wait for a date. || Withdrawable ANY TIME, WITHOUT NOTICE
+There are two kinds. The current account and the savings account. Together, CASA. || CURRENT account + SAVINGS account = CASA
+Fixed and recurring deposits do not belong here. They have a date. They are term deposits. || Fixed · recurring ✗ = TERM (time) deposits
+Two of these are not demand deposits: savings, recurring, current, fixed. Which two? || Savings · recurring · current · fixed: which two are NOT demand deposits? || 8
+Recurring and fixed. || Recurring · fixed
+And why does each bank run after CASA? Because it is the cheapest money there is. On current accounts we pay nothing, and on savings accounts very little. || CASA = LOW-COST deposits: least cost of funds
+## Who owes whom?
+Ismail pours the notes onto the counter. Lokesh, our cashier, counts them. At this moment something turns around. || Money changes hands
+A minute ago it was his money. Now it is ours, and we owe it to him. || Now the bank OWES him
+The one who owes is the debtor. The one to whom it is owed is the creditor. So the bank is the debtor, and Ismail is the creditor. This was asked seven times. || DEPOSIT: BANK = DEBTOR · CUSTOMER = CREDITOR (asked 7 times)
+If he takes a loan, everything turns around again. || LOAN: bank = creditor · customer = debtor
+A widow has two lakh in savings with us, and a gold loan of fifty thousand. In which of the two is she the debtor? || Savings Rs 2 lakh · gold loan Rs 50,000 → where is she the DEBTOR? || 6
+In the gold loan. || Gold loan
+## His account and her account
+At eleven his wife Shabnam comes. She has a savings account. They stand side by side, and so we can compare. || Current account · savings account
+His is for business, hers is for saving. || CURRENT: business · SAVINGS: to save
+He may put in and take out as often as he likes. With her, the bank may set a limit. || CURRENT: NO LIMIT on number or amount · SAVINGS: limits possible
+He gets no interest. She gets some. || CURRENT: NO interest · SAVINGS: interest
+He must keep a larger minimum balance. || CURRENT: higher minimum balance
+And there is one thing that she usually does not have. If his money is not enough on some day, he may go a little below zero, up to an agreed limit. That is an overdraft. || OVERDRAFT: typical of a current account, up to an agreed limit
+So it bridges a few days, until the hotels have paid him. || For short gaps in working capital
+This daily money that a business needs to keep running is called working capital. || Working capital = money for the daily business
+Then there are services for busy businesses. We collect his cheques in other towns, and pay two hundred suppliers in one go. That is cash management. || CASH MANAGEMENT services · bulk payments · cheques from many cities
+Suppose an exam statement says a current account brings interest, limits withdrawals, and teaches people to save. How much of it is true? || "Interest · limited withdrawals · teaches saving": how much is true? || 7
+Nothing. All three belong to a savings account. || None: that is a savings account
+## No interest, with one exception
+Shabnam asks something that nobody likes to ask. If something happens to him, will the money simply lie there? || And if he dies?
+No. When the owner of such an account dies, the balance begins to earn. The rate is that of a savings account. || Death of an individual or sole proprietor → SAVINGS RATE
+From the day of his death, until the day on which we pay the family. || From the DATE OF DEATH to the DATE OF REPAYMENT
+A sole proprietor, by the way, is somebody who owns his business all by himself, like Ismail. || SOLE PROPRIETOR = one owner
+Why this exception? The family can do nothing with the money during these weeks. It would be unfair if only the bank had a profit. || Why: it would be unfair to the family
+Now we calculate. A trader has died and left five lakh in his current account. The savings rate is three per cent. How much is that for a whole year? || 5,00,000 × 3 % = ? || 12
+Fifteen thousand. But the family got the money after seventy-three days. So we take seventy-three out of three hundred and sixty-five. || × 73 ÷ 365
+Fifteen thousand, times seventy-three, divided by three hundred and sixty-five, and remember, seventy-three is exactly one-fifth of three hundred and sixty-five. How much is it? || 15,000 × 73 ÷ 365 = ? || 20
+Three thousand rupees. || INTEREST = BALANCE × RATE × DAYS ÷ 365 = Rs 3,000
+Now without me. Two lakh, three per cent, a hundred and forty-six days. First one year, then the days. How much interest is it? || 2,00,000 × 3 % × 146 ÷ 365 = ? || 26
+Two thousand four hundred. The whole year would be six thousand. || 6,000 × 146 ÷ 365 = Rs 2,400
+A company has a current account. One of its directors dies. Does the balance earn interest from that day? || Company's account, a director dies → interest? || 7
+No. The company is still alive. The exception is for a person, and for a business with a single owner. || Only individual / sole proprietor
+## And if the bank dies?
+Ismail laughs. And if you die? If the bank breaks down? || And if the BANK fails?
+Then somebody else pays. The Deposit Insurance and Credit Guarantee Corporation, D-I-C-G-C, belongs to RBI. || DICGC = Deposit Insurance and Credit Guarantee Corporation
+It pays each depositor up to five lakh rupees, principal and interest together. || Up to Rs 5 LAKH per depositor, PRINCIPAL + INTEREST (old: Rs 1 lakh, till Feb 2020)
+Per depositor and per bank. If he has three accounts in his own name with us, they are added up. || Per BANK · all accounts in the SAME RIGHT AND CAPACITY are added
+But an account in his own name, and one that he runs as the guardian of his son, are two different capacities. Each one is insured separately. || Own account · as guardian of a child → insured SEPARATELY
+And he does not even have to wait until the bank is finally closed down. If RBI stops all its business, the insurance must pay within ninety days. || RBI stops the bank (all-inclusive directions) → payment within 90 DAYS
+In one bank, Shabnam has four lakh in savings, and a fixed deposit of three lakh, both in her own name. The bank fails. How much does she get from the insurance? || Savings Rs 4 lakh + FD Rs 3 lakh, one name, one bank → ? || 9
+Five lakh. Both are added up, and five is the limit. || Rs 5 lakh
+## Thodupuzha, Cheruthoni Commercial Bank
+Now some practice. Other vegetables, another counter. In Thodupuzha, Anila opens accounts for Cheruthoni Commercial Bank. || Case: Cheruthoni Commercial Bank, Thodupuzha · Anila
+A pepper dealer needs sixty payments a day, and sometimes a little more than he has. Which account do you give him? || Q1. 60 payments a day, sometimes short → which account? || 6
+A current account with an overdraft. || Current account + overdraft
+He asks for four per cent interest on it, because he always leaves so much there. What does Anila say? || Q2. 4 % interest on a current account → ? || 5
+That is not possible. No interest on a current account. || No interest
+Another dealer has died. His balance was one lakh, the savings rate is three per cent, and his son is paid after seventy-three days. How much interest does the son get? || Q3. 1,00,000 × 3 % × 73 ÷ 365 = ? || 22
+Six hundred rupees. || 3,000 × 73 ÷ 365 = Rs 600
+Mr Paulose, the manager, has six lakh in one deposit in his own bank. If it fails, he says, I get everything back. Is he right? || Q4. Rs 6 lakh in one deposit, bank fails → all back from the insurance? || 7
+No. The insurance pays five lakh at the most. || Rs 5 lakh
+## Five questions, the way they come in the paper
+Let us take five questions of the kind that comes in the paper. One. Savings bank deposit. Who is the debtor? || 1. Deposit: who is the debtor? || 5
+The bank. || Bank
+Two. Which deposits have the lowest cost for a bank? || 2. Lowest cost of funds? || 5
+Current and savings, CASA. || CASA
+Three. In which account may you withdraw money without any limit on the number of withdrawals? || 3. No limit on withdrawals? || 5
+In the current account. || Current account
+Four. At which rate does the current account of a deceased trader earn interest? || 4. After a trader's death: which rate? || 5
+At the savings rate. || Savings rate
+Five. Up to how much is a deposit insured? || 5. Deposit insurance: limit? || 5
+Five lakh. || Rs 5 lakh
+## From memory
+The sack is empty, so let us check three things from memory. One. What does on demand mean? || Memory 1: on demand = ? || 6
+At any time, without notice. Two. Within how many days must the insurance pay, if RBI has stopped a bank? || Memory 2: insurance pays within ? || 5
+Ninety. And the last one. Which two things does a current account offer, but a savings account usually does not have? || Memory 3: only the current account has ? || 8
+No limit on withdrawals, and an overdraft. || Unlimited withdrawals · overdraft
+At five in the evening Ismail comes for the ninth time. This time he has no money with him, only a bag of onions for Lokesh. For counting, he says. || M: centre "B05: current account" · "Demand deposits = current + savings = CASA, cheap" · "Deposit: bank = debtor · loan: bank = creditor" · "Current: business, no limit, no interest, overdraft" · "After death (one owner): savings rate, death → payment · balance × rate × days ÷ 365" · "DICGC: Rs 5 lakh, principal + interest, per depositor and bank · 90 days"
+For next time, look into your own purse. Which papers in there prove who you are, and where you live? And which one does everybody believe is a proof, although it is not? || Homework: which paper is NOT a proof for a bank?
+Lokesh counts the onions too. Eleven, he says. He has a habit. || Next: KYC

@@ -1,0 +1,91 @@
+# C06b · "The Harmonium Player's Voucher" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C06 (NACH, EDI, USSD, e-RUPI, DigiLocker, MANI)
+- Syllabus: C4.8, C5.3, C9.1 (NACH, mobile payments, e-RUPI, citizen apps).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nanjundappa (harmonium player, blind). Case: Mahi Commercial Bank, Kushalgarh: Kamini, Jivan, Iliyas.
+- Greeting / goodbye: fresh for C06b.
+===
+## Opening
+He plays two notes before he sits down, to hear how large the room is. Then Nanjundappa puts his harmonium on your knees, because he needs both hands for his phone. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+It is a phone with real buttons. There is a message on it, a row of letters that make no word. You were asked how he can use a benefit that comes like that. || Homework: a benefit by SMS on a simple phone → how is it used?
+We shall read it to him in a few minutes. In this class we look at four things that people like him need from a bank today. Thousands must be paid on one morning. A simple phone must be enough. Help from the government must reach the right person. And papers must be there without paper. We begin with the first, because today is the first of the month, and the machine is paying half the town. || First: payments in thousands
+## The first of the month
+Eleven thousand pensions. Four hundred salaries of the sugar mill. The gas subsidy. All on one morning. Does somebody type that? || Thousands of payments at once
+Nobody. One file goes in, and everything comes out by itself. That is the National Automated Clearing House. || NACH = NATIONAL AUTOMATED CLEARING HOUSE
+N-A-C-H. It is made for bulk payments that come again and again. The N-P-C-I runs it. || Many, repeated payments · run by NPCI
+It has two directions. From one to many, salaries, pensions, dividends, subsidies. That is NACH credit. || NACH CREDIT: one pays MANY (salary, pension, dividend, subsidy)
+And from many to one. All pay their instalment to the same bank, or their electricity bill. That is NACH debit. || NACH DEBIT: MANY pay one (loan instalments, SIP, bills)
+For that each one must have agreed once, in writing or on the phone. || Mandate of the customer
+Before NACH there was an older system, the Electronic Clearing Service, E-C-S, and it was different in each region. || Replaced: ELECTRONIC CLEARING SERVICE (ECS), regional
+And if a payment gets stuck on the way, and does not reach the customer's account? Then the bank must return the money by the next day. For every day after that it pays him one hundred rupees. || Failed: T + 1, then Rs 100 a day
+A mill pays four hundred wages on one day. A bank collects two thousand instalments on one day. Which one is NACH credit, and which one is debit? || Wages · instalments → credit? debit? || 8
+The wages are credit, the instalments are debit. || Credit · debit
+NACH sends money from computer to computer. Business papers can travel in the same way. When the sugar mill needs new sacks, nobody writes an order. Its computer sends the order straight to the computer of the sack factory. || Computer to computer
+That is E-D-I, Electronic Data Interchange. Orders and bills in a fixed form, from machine to machine, without paper. || EDI = ELECTRONIC DATA INTERCHANGE: standard business documents, no paper, fewer errors
+## A bank behind five signs
+That was the first need. The second one is Nanjundappa's own, a bank on a simple phone. Can I see my balance with this old thing, he asks? Yes, he can. || Simple phone, no internet
+He dials star, nine, nine, hash, and a menu opens. It works on every phone, without internet. The service behind it is called Unstructured Supplementary Service Data, U-S-S-D. || *99# : banking on simple phones (USSD), by NPCI
+He can check his balance, and send small sums, up to five thousand rupees at a time. || Balance · small transfers up to Rs 5,000
+So you do not need a smartphone to use a bank by phone. || UPI without internet
+But he has another trouble with money. I do not see well, he says, and people give me currency notes for my songs. Some tell me it is a hundred, and it is ten. || Which note is it?
+RBI has made an app for people who cannot see well, or not at all. Its name is MANI, Mobile Aided Note Identifier. This one does need a smartphone, so his grandson keeps it on his own phone. You hold the note in front of the camera, and a voice says, one hundred. || MANI = MOBILE AIDED NOTE IDENTIFIER, by RBI, January 2020
+It says how much the note is worth. It does not say if it is genuine. || Tells the DENOMINATION, not whether it is real
+A stall keeper uses MANI to find false notes. Will it help him? || MANI to detect fake notes → ? || 5
+No. It only says the value. || Denomination only
+## The row of letters
+Now the third need, help from the government, and so the message on his phone. Our manager Gowri reads it. It is from the health department. For one hearing test, at the clinic on Station Road, eight hundred rupees. || A voucher for one purpose
+It is an e-RUPI. A voucher for one person and for one purpose. It is only for him, and only for this one test. || e-RUPI: PERSON-specific and PURPOSE-specific digital VOUCHER
+He cannot buy sweets with it. And nobody else can use it. So the money really arrives where the government wants it. || Money used only for its purpose
+It came as a message, a row of letters. On a better phone it would be a picture, a Q-R code. || Delivered by SMS string or QR CODE
+And what does he need for it? No card. No app. No internet. He does not even need a bank account. || NEEDS: no card · no app · no internet banking · NO BANK ACCOUNT
+The clinic enters the letters, he confirms the payment, and it is paid. || Shown at the clinic, confirmed, paid
+Who made it? The N-P-C-I, in August twenty twenty-one. It runs on the rails of U-P-I. || Launched by NPCI, AUGUST 2021, on the UPI platform
+Not everybody may issue it. Only banks. || Issued by: BANKS only (authorised for PPIs, in UPI), not other companies
+What is the highest value of one voucher? Ten thousand rupees. If a government gives it, one lakh. || Up to Rs 10,000 · GOVERNMENT vouchers up to Rs 1,00,000
+In older exam papers you find ten thousand for everybody. || Old: Rs 10,000 for all
+And it is valid for one year at most. || Valid up to 1 YEAR
+Nanjundappa's sister has no bank account and an old phone. Can she get an e-RUPI for a vaccination, and use it? || No account, simple phone → e-RUPI possible? || 5
+Yes. || Yes, by SMS
+Nanjundappa wants to pay for the repair of his harmonium with this voucher. Can he? || Hearing-test voucher for a harmonium repair → ? || 5
+No. It is only for the hearing test. || Purpose-specific
+## Papers without paper
+And the fourth need, papers without paper. The clinic wants to see his certificate of disability. It is at home, in a tin. But it is also somewhere else, says Keerthana, our officer at the counter. || Certificate at home?
+In the DigiLocker. That is an online cupboard from the government, for each citizen. || DIGILOCKER: documents of a citizen, stored online
+Three kinds of people are involved in DigiLocker. The citizen whose documents are stored there is called the resident. || 1. RESIDENT: owns the documents
+The office that puts the document into DigiLocker is called the issuer. || 2. ISSUER: puts the genuine document in
+And the clinic, that wants to see it, is the requestor. || 3. REQUESTOR: asks to see it, e.g. a bank
+And under the law, a document from DigiLocker is just as valid as the original paper copy. || Legally equal to the original (IT Act)
+Gowri opens an account for a student, and looks into the student's DigiLocker for the address. Which of the three is Gowri? || Bank looks at a document → resident · issuer · requestor? || 6
+The requestor. || Requestor
+And what if he needs to sign something? For that there is e-Sign, an electronic signature done online. You can use it for taxes, for a passport, or for a new phone connection. || e-SIGN: online electronic signature · tax, passport, telecom, banks, DigiLocker
+So a certificate needs no paper any more, and a signature does not need it either. Even money exists without paper now, the digital rupee of the Reserve Bank. It is real money, but it does not replace the notes. It stands next to them, and it has a class of its own. || CBDC / DIGITAL RUPEE (e₹): legal tender issued by RBI · COMPLEMENTS cash, does not replace it
+## Kushalgarh, Mahi Commercial Bank
+Those were the four needs. Now some practice, and you answer the customers yourself. In Kushalgarh, in the hills, Kamini works at Mahi Commercial Bank. || Case: Mahi Commercial Bank, Kushalgarh · Kamini
+The State government sends seed vouchers as e-RUPI, forty thousand rupees each. Kamini's colleague says, the limit is ten thousand. Is he right? || Q1. Government e-RUPI of Rs 40,000 → allowed? || 6
+No. For a government it is one lakh. || Government: up to Rs 1,00,000
+Jivan got one, and he wants to change it into cash at her counter. What does she say? || Q2. e-RUPI into cash → ? || 5
+That it is only for seeds. || Purpose-specific
+A finance company wants to issue e-RUPI on its own. Is that allowed? || Q3. Non-bank issues e-RUPI → ? || 5
+No. Only banks may. || Banks only
+Iliyas has not had to think of his instalment for eleven months, because it is paid by itself on the fifth. How does it go? || Q4. Instalment every month by itself → system? || 6
+By NACH debit. || NACH debit
+## Five questions, the way they come in the paper
+Five from the paper. One. Which organisation launched e-RUPI? || 1. e-RUPI launched by? || 4
+The N-P-C-I. || NPCI
+Two. Does one need a bank account to use it? || 2. e-RUPI: bank account needed? || 4
+No. || No account, card or app
+Three. What is NACH for: single urgent payments, or many repeated ones? || 3. NACH for? || 5
+Many repeated ones. || Bulk, repetitive
+Four. Which short code opens banking on a simple phone? || 4. Short code on simple phones? || 5
+Star, nine, nine, hash. || *99#
+Five. Whom does the app MANI help? || 5. MANI helps? || 5
+People who cannot see well, or not at all. || Visually impaired persons
+## From memory
+The harmonium is back in its bag, so let us check three things from memory. One. For how many people, and for how many purposes, is one e-RUPI voucher? || Memory 1: e-RUPI specific to? || 6
+For one person, and for one purpose. Second. The three people around the DigiLocker? || Memory 2: DigiLocker, three? || 8
+Resident, issuer, requestor. And the last. NACH took the place of which older service? || Memory 3: NACH replaced? || 5
+The E-C-S. || ECS
+Nanjundappa makes a verse out of it, and he sings it at the door. One file pays eleven thousand on the first of the month. Four keys, and my old phone tells me what I have. A voice reads me my notes. And a row of letters pays for my ears, but not for my songs. || M: centre "C06b: payments for everybody" · "NACH (NPCI): credit = one to many · debit = many to one · replaced ECS" · "EDI: computer to computer documents" · "*99#: simple phones, Rs 5,000" · "MANI (RBI): says the denomination, not genuineness" · "e-RUPI (NPCI, Aug 2021): person + purpose, SMS / QR, no account, 10,000 · government 1 lakh, 1 year, banks issue" · "DigiLocker: resident, issuer, requestor · e-Sign"
+Again and again there was one name today. NEFT and RTGS belong to the Reserve Bank. But NACH, e-RUPI, RuPay, and the ATM network? Who is this N-P-C-I, and to whom does it belong? || Homework: who is NPCI, and what else has it made?
+You hear him long after he has gone. He takes Station Road. || Next: NPCI and its products

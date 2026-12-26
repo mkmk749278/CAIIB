@@ -1,0 +1,96 @@
+# C02b · "Eight Children and a Ball of String" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C02 (topologies, internet protocols)
+- Syllabus: C1.2, C4.3 (network topologies, OSI and TCP / IP protocols).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; children of a school. Case: Lendi Commercial Bank, Ashti: Namrata, Suhas, Irshad.
+- Greeting / goodbye: fresh for C02b.
+===
+## Opening
+Hold this end of the string, please, and do not let go. We are in a schoolyard in Hosapete, it is Bank Day, and Keerthana has to explain a computer network to eight children who would rather play cricket. || JAIIB Principles & Practices of Banking · Module C · May / June 2027
+You had to think of other shapes. In our branch every cable runs to one box in the middle. Could it be done differently? || Homework: other shapes → which one is best for a bank?
+Yes, in five ways. And because each child is a computer today, we shall see at once what is good and what is bad. || 5 shapes, children = computers
+The shape of a network is called its topology. || TOPOLOGY = the arrangement of computers and links in a network
+## The star
+Keerthana puts the smallest girl into the middle. Seven children stand around her, and each one holds his own string to her. If a child wants to say something, he tells her, and she passes it on. || STAR: each computer has its OWN link to ONE CENTRAL switch or hub
+That is just like the central box in our branch. This shape is called the star, and most banks use it in their branches. || STAR = most used in BANK branches
+Why? A boy lets go of his string. What happens? He is out, and all the others go on playing. || One cable fails → only that computer is out
+You can spot the broken link right away, and if a new child joins, it needs only one more string. || Easy to find the fault · easy to add a computer
+But now the small girl in the middle has to go to the toilet. And all are silent. || Central switch fails → ALL are out (single point of failure)
+In a branch one desk has lost the connection, the other seven work. What is broken: the cable of the desk, or the box in the middle? || One desk out, seven work → cable or central box? || 6
+The cable of that desk. || Star: one link, one desk
+## The bus
+Next game. One long rope from wall to wall, and all eight hold on to it. It is their backbone. If one shakes it, all feel it. || BUS: all computers on ONE COMMON cable, the BACKBONE
+That is the bus. It needs very little cable, so it is cheap. || Cheap, little cable
+But everybody hears what anybody says. A spy needs only to touch the rope. || Least SECURE: everybody can listen in
+And if two shake it at once, nobody understands anything. || Collisions
+And now Keerthana takes the scissors and cuts it in the middle. The game is over for all. || Backbone breaks → the WHOLE network fails · LEAST FAULT-TOLERANT
+A shop has all its computers on one long cable. A rat bites through it at night. How many of them work in the morning? || One backbone cable cut → how many work? || 5
+None. || Bus: all down
+## The ring
+Now they make a circle. Each one gives his right hand to one neighbour, and his left hand to the other. || RING: each computer is linked to exactly TWO neighbours, a closed loop
+Who may speak? Keerthana gives them a red ball. Only the one who has the ball may speak. Then he passes it to the right. So no two of them speak at once. || TOKEN PASSING: only the holder of the token may send → no collisions
+The ball is called the token. In the ring it goes round, always in the same direction. || TOKEN · data flows in ONE DIRECTION only
+An exam question may claim that in a ring, data runs in both directions at once. That is wrong. || "Both directions at the same time" ✗
+And if one child leaves the circle? Then the ball falls down, and all stop. || One computer fails → the ring is broken
+In which game was the red ball: in the star, in the bus, or in the ring? || Token passing: star · bus · ring? || 4
+In the ring. || Ring
+## The net and the tree
+And now the wild one. Each child ties a string to each other child. It takes ten minutes, and nobody can walk any more. || MESH: EVERY computer linked to EVERY other computer
+It is a mesh. The children pull at the strings, and Keerthana cuts one. Nothing happens. She cuts three more. Nothing happens, there is always another way. || Many paths → HIGHEST FAULT TOLERANCE
+So why doesn't everybody use a mesh? Because it uses up all the string, it needs the most cable and has the highest cost. || HIGHEST COST, most cable, hard to install
+We use it where the link must never fail, between major data centres. || Use: backbone between data centres
+And the last one is simple. The head teacher passes a message to two teachers, and each teacher passes it to four children. That is a tree. || TREE: a root, branches, and sub-branches · several STARS on one backbone
+It is good for a large office with many departments. You add a branch to the tree when you need one. || Good for many departments, easy to extend · root fails → branches cut off
+Four children all hold a string to each of the others. One string is cut. Can all still talk to each other? || Mesh, one link cut → all connected? || 5
+Yes. They go around it. || Another path
+One bank wants the least cable. Another one wants a network that never goes down. Which shape does each one take? || Least cable · never stops → shapes? || 8
+The first one the bus, the second one the mesh. || Bus · mesh
+## The string and what runs on it
+One boy has a clever question. In the star, he says, the strings look like a star. But if the girl in the middle calls everything out to all of us, is it not like the rope? || Shape of the cables ≠ way of the data
+He is right, and there are two words for it. How the cables lie is the physical topology. || PHYSICAL topology: how cables and computers are laid out
+And how the data really runs is the logical topology. || LOGICAL topology: how the DATA FLOWS
+And one more word that people often mistake for a shape is Ethernet. It is not a topology; it is a wired networking technology. || ETHERNET: not a topology
+A question asks, which kind of topology shows how the data moves? Physical, logical, or mechanical? || Data flow: physical · logical · mechanical? || 5
+Logical. || Logical topology
+## The rules of talking
+Now the string lies there, and nobody has said a word yet. The shape alone is not enough. The children must also agree how to speak. Such an agreement between computers is a protocol. || PROTOCOL = agreed rules of communication
+For the whole internet there are a few great ones. The first is I-P, the Internet Protocol. || IP = INTERNET PROTOCOL
+It works like a post office. It cuts a long message into small parcels, writes the address on each, and sends them off. Each one may take another road. || IP: addressing + routing · PACKET SWITCHING: data in small packets, each finds its way
+It works on the third layer of the network model, called the network layer, where the router operates. || IP = network layer (layer 3), used by the ROUTER
+But if a parcel is lost? For that there is a second one, T-C-P, the Transmission Control Protocol. It counts them, asks for the lost one again, and puts them into order. || TCP = TRANSMISSION CONTROL PROTOCOL: complete, in the right order
+And two that you use every day. H-T-T-P, the Hypertext Transfer Protocol, brings you a web page. S-M-T-P, the Simple Mail Transfer Protocol, carries your e-mail. || HTTP: web pages · SMTP: e-mail
+In the paper there was a list. T-C-P, B-P-P, S-M-T-P, H-T-T-P. One of them does not exist. || TCP · BPP · SMTP · HTTP
+Which of the four is not an internet protocol? || Not an internet protocol? || 5
+B-P-P. || BPP
+Which one looks after lost parcels: I-P, or T-C-P? || Lost packets: IP or TCP? || 4
+T-C-P. || TCP
+## Ashti, Lendi Commercial Bank
+Now for some practice. Let us leave the string with the children. In Ashti, Namrata opens a new branch of Lendi Commercial Bank, and she has a plan of the rooms before her. || Case: Lendi Commercial Bank, Ashti · Namrata
+She has nine desks. One broken cable must never stop the others, and the cost should stay reasonable. Which shape? || Q1. 9 desks, one fault must not stop the rest, normal cost → ? || 7
+The star. || Star
+Suhas, the builder, says, one cable along the wall is cheaper. What is the danger? || Q2. One cable along the wall → danger? || 7
+If it breaks, all nine desks are dead. || Bus: whole network fails
+The old branch had a circle with a token. One computer was switched off for repair. What happened to the others? || Q3. Ring, one computer off → others? || 6
+They stopped too. || Ring broken
+Irshad from the head office says, the data centre in Pune and the one in Nagpur must always find a way to each other. Which shape does he want? || Q4. Data centres, always a way → ? || 6
+A mesh. || Mesh
+## Five questions, the way they come in the paper
+Five from the paper. One. Which topology is used most in banks? || 1. Most used in banks? || 4
+The star. || Star
+Two. In which one is every computer connected to every other computer? || 2. Every node to every node? || 4
+In the mesh. || Mesh
+Three. Which one fails completely if the backbone breaks? || 3. Backbone breaks, all fail? || 4
+The bus. || Bus
+Four. In a simple ring, how does the data run: in one direction, or in both at once? || 4. Ring: one direction or both? || 5
+In one direction. || One direction
+Five. Which one is not a topology: star, Ethernet, or bus? || 5. Not a topology: star · Ethernet · bus? || 5
+Ethernet. || Ethernet
+## From memory
+Before we wrap up, let us revise three quick things. One. Can you name the five network shapes? || Memory 1: five topologies? || 10
+Star, bus, ring, mesh, tree. Second. What is the weak point of the star? || Memory 2: star, weak point? || 5
+The box in the middle. And the last. What is the disadvantage of the mesh? || Memory 3: mesh, drawback? || 5
+The most cable, and the highest cost. || Cost
+The smallest girl explains it to her mother at the gate. I was the middle, and all hung on me. On the rope one cut was enough. In the circle you need the ball. And when everybody was tied to everybody, nothing could stop us, but nobody could move. || M: centre "C02b: shapes of a network" · "Star: central switch, most used in banks, one cable = one desk" · "Bus: one backbone, cheap, least secure, all fail" · "Ring: two neighbours, token, one direction" · "Mesh: each to each, highest fault tolerance, highest cost" · "Tree: stars on a backbone" · "Physical = layout · logical = data flow" · "IP packets · TCP order · HTTP web · SMTP mail · BPP ✗"
+On the way back Keerthana looks at the hills. There, behind them, is our smallest branch. No cable goes there. And yet they are on core banking. How? || Homework: a branch without any cable → how is it connected?
+Our clerk Thimmaiah has kept the red ball. As long as he holds it, he says, nobody else may speak. || Next: cables, waves and satellites
