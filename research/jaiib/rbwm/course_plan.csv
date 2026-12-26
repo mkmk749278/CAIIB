@@ -28,9 +28,14 @@ B06c,"The sleeping account, nominees and claims",B4.9 B4.17
 B07,"Fixed and recurring deposits, interest and the 2-in-1 account",B4.18 B4.19 B4.21 B4.22 B4.30 B4.31
 B07b,"Breaking, renewing and borrowing against a deposit",B4.20 B4.23 B4.24 B4.25 B4.26 B4.27
 B07c,"Tax on deposit interest",B4.28 B4.29
-B08,Home loans and the PM's housing scheme,B5.1 B5.2 B5.3 B5.4
-B09,"Car, personal, education and other loans",B5.5 B5.6 B5.7 B5.8
-B10,From application to cheque: processing a retail loan,B5.9
+B08,"Home loans: how much, and what they cost the bank",B5.1
+B08b,"Home loans: paying out, paying back, repairing and decorating",B5.1 B5.3 B5.4
+B08c,"The housing scheme of the Prime Minister (PMAY)",B5.2
+B09,Car loans and personal loans,B5.5 B5.6
+B09b,Education loans,B5.7
+B09c,"Loans against gold, shares and bonds; cash credit",B5.8
+B10,"From application to cheque: processing a retail loan",B5.9
+B10b,"The rate of a loan, and lending together: MCLR, external benchmark, co-lending",B5.9
 B11,Credit cards and charge cards,B6.1 B6.2
 B12,"Prepaid, debit, co-branded and contactless cards",B6.3 B6.4 B6.5 B6.6
 B13,Payment systems in one view,B7.1 B7.8
