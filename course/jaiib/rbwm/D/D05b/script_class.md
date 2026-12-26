@@ -136,7 +136,7 @@ N030 · And the fourth is tax-loss harvesting. He sells something at a loss, bec
 
 > 1 C: "4. TAX-LOSS HARVESTING"
 
-N031 · Accounting is not one of these tools. The paper likes to hide it among the options.
+N031 · Accounting is not one of these tools. Exam questions like to hide it among the tools.
 
 > 1 C: "NOT an element: ACCOUNTING service (asked 8 times)"
 

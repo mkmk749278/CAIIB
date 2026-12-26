@@ -18,7 +18,7 @@ In a case from the paper, a card pays in Delhi at half past ten in the morning, 
 Block the card. || Block
 ## How they fish
 The message on Zubeida's phone was bait. If it comes by email, this is called phishing. || PHISHING: by e-mail
-By telephone call, vishing. With a V, for voice. || VISHING: by VOICE call
+By a phone call, vishing. With a V, for voice. || VISHING: by VOICE call
 And by S-M-S, as with her, smishing. || SMISHING: by SMS
 The trick is always the same. Fear, or a gift, and hurry. || Fear or prize + hurry → link, OTP, PIN
 Your parcel is waiting, pay two rupees here. This arrives in a text message. What is it called? || Text: "Pay Rs 2 for your parcel" → ? || 5
@@ -104,5 +104,5 @@ Five, ten and twenty-five thousand. Two. When does the customer bear nothing, ev
 If the bank is to blame. And the last one. What is the difference between vishing and smishing? || Memory 3: vishing · smishing? || 7
 The one comes by voice, the other by text message. || Voice · SMS
 And Zubeida? She had pressed, but when it asked for her PIN, she became angry, and threw the phone into the cotton. || M: centre "C03: stolen money" · "First: block" · "Bank's fault 0 · customer's fault all, until reported · third party: days" · "3 working days 0 · 4 to 7: 5, 10, 25 thousand · then policy" · "Back in 10 working days · decided in 90" · "From 1 Jan 2027: 5 calendar days, 45 days" · "Fraud: RBI 14 days, police"
-So nothing had gone. But her mother has a telephone with keys, and no internet. Can she look at her balance at all? || Homework: a phone with keys, no internet: can she see her balance?
+So nothing had gone. But her mother has an old phone with keys, and no internet. Can she look at her balance at all? || Homework: a phone with keys, no internet: can she see her balance?
 Chethan has blocked it nevertheless, and opened it again. One never knows, he says. || Next: mobile and internet banking

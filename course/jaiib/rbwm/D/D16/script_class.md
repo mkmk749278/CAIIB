@@ -40,7 +40,7 @@ N007 · You remain the owner, and you sleep in your own bed.
 
 > 1 C: "You remain the OWNER, and live there"
 
-N008 · One option in the paper says, the house goes over to the bank at once. That is wrong.
+N008 · A past exam question offered this: the house goes over to the bank at once. That is wrong.
 
 > 1 C: ""Ownership passes to the bank" = wrong (asked)"
 

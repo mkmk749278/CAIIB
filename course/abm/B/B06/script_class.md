@@ -60,7 +60,7 @@ N013 · Organisational factors come from the bank itself — structure, leadersh
 > 1 N: "Organisational: structure, pay, leadership, nature of the job · Environmental: economy, family, culture" · C: "Exam note: 'Nature of the job' = Organisational when paired with structure, pay, leadership (some older texts list it under Environmental)"
 
 N014 · Quick check on the four buckets. A bank officer snaps at a borrower because her regional office just doubled her daily target and cut one clerk from her counter. Which bucket is driving that pressure: personal, psychological, organisational, or environmental?
-> 1 N: "Check: doubled target + cut clerk → which factor?" · H: 4 s
+> 1 N: "Check: doubled target + cut clerk → which factor?" · H: 6 s
 
 N015 · Organisational. Targets and staffing come straight from the bank's own structure and management.
 > 1 N: "Organisational ✓ (inside the bank's control)"
@@ -116,7 +116,7 @@ N028a · How do we know this at all? From Roger Sperry. He studied patients whos
 
 
 
-N028b · He showed a strange thing. The halves work crosswise. The left half moves the right hand, and the right half moves the left hand. And speaking sits mostly on the left.
+N028b · He showed a strange thing. The two halves work crosswise. The left half moves the right hand, and the right half moves the left hand. Speech is handled mostly on the left.
 
 > 1 S: a head from above, two crossing arrows to the hands
 
@@ -178,7 +178,7 @@ N041 · A cardinal trait is one rare ruling passion that defines an entire life 
 N042 · Next came Raymond Cattell. He defined personality as the pattern that lets us predict what a person will do in a given situation, and used a statistical tool called factor analysis to distil thousands of words down to sixteen basic personality factors, known as sixteen P-F.
 > 1 N: "Cattell: predicts behaviour · 16 Personality Factors (16PF) via factor analysis" [F6]
 
-N042a · Take one of his sixteen, dominant or submissive. Somebody who always lets the others go first and gives way easily, he stands on the submissive side.
+N042a · Take one of his sixteen, dominant or submissive. Someone who always lets others go first and gives way easily falls on the submissive side.
 
 > 1 C: "Cattell, one of 16: dominant ↔ submissive · submissive = lets others take the lead"
 
@@ -189,7 +189,7 @@ N043a · Eysenck did not begin with three. First he had only two, Extraversion a
 
 > 1 C: "Eysenck first: 2 dimensions = Extraversion + Neuroticism · later + Psychoticism = PEN"
 
-N044 · Here is a twist papers have used. P, E and N: that is all Eysenck has. So Openness is not in his model. It belongs to the next one.
+N044 · Here is a twist that past exams have used. P, E and N are all that Eysenck has. So Openness is not in his model. It belongs to the model that comes next.
 > 1 C: "Trap guard: Eysenck PEN = P, E, N only (NO Openness!)" [F7]
 
 N045 · Quick check on those three pioneers first. Which theorist used factor analysis to produce sixteen basic traits to predict behaviour: Allport, Cattell, or Eysenck?
@@ -270,10 +270,10 @@ N062 · Second, Erik Erikson, who trained in Freud's circle in Vienna, looked be
 N062a · At every stage there is one struggle that must be settled. Erikson calls it a psychosocial crisis, and the books also call it a period of creative tension. A paper gave both, and the answer was both.
 > 1 C: "Each Erikson stage = a definite psychosocial crisis = a period of creative tension (both)"
 
-N063 · Four of the eight belong to childhood. A baby learns to trust. A small child learns to do things alone. Then he starts things on his own, and at school he learns to work. Trust, Autonomy, Initiative, Industry.
+N063 · Four of the eight belong to childhood, and each one can go well or go wrong. A baby whose mother comes when he cries learns Trust. If he can't rely on anybody, he learns Mistrust. A small child who may try things alone gains Autonomy. If he is always laughed at, he feels Shame and Doubt.
 > 1 N: "1 Trust vs Mistrust · 2 Autonomy vs Shame · 3 Initiative vs Guilt · 4 Industry vs Inferiority" [F11]
 
-N063a · And what if one of these four goes wrong? The baby who can't rely on anybody learns mistrust. The small child who is always laughed at feels shame and doubt. The one who hears stop it all day feels guilt. And at school, the one who never manages feels inferior.
+N063a · Then the child starts things on his own, and that is Initiative. If he hears stop it all day, he feels Guilt. And at school he learns to work, which Erikson calls Industry. If he never manages, he feels Inferiority.
 
 > 1 C: "Trust ↔ mistrust · Autonomy ↔ shame and doubt · Initiative ↔ guilt · Industry ↔ inferiority"
 
@@ -302,7 +302,7 @@ N067 · And stage eight is Maturity, or late adulthood: Ego Integrity versus Des
 > 1 G: "8. Maturity: Ego Integrity vs Despair" [F11]
 
 N068 · Quick check with two new people. First, a nineteen-year-old college fresher changes her subjects twice because she still cannot figure out who she wants to be. Second, a forty-eight-year-old branch head feels empty because he has only chased his own transfers and never guided a younger officer. Which Erikson stage is each one facing?
-> 1 N: "Check: (1) 19-year-old unsure who to be · (2) 48-year-old feeling stuck, never mentoring" · H: 9 s
+> 1 N: "Check: (1) 19-year-old unsure who to be · (2) 48-year-old feeling stuck, never mentoring" · H: 12 s
 
 N069 · First, Identity versus Role Confusion, in Adolescence. Second, Generativity versus Stagnation, in Middle Adulthood.
 > 1 N: "(1) Identity vs Role Confusion ✓ · (2) Generativity vs Stagnation ✓" [F11]
@@ -331,7 +331,7 @@ N076 · E is Enterprising — persuasive, ambitious leaders who enjoy influencin
 N077 · And C is Conventional — structured, rule-following people who thrive on clean ledgers, compliance, and orderly records. Picture Sunita, the clearing and reconciliation officer whose books tally to the last paisa every evening.
 > 1 G: "C · Conventional (orderly, rules, records) → Sunita" [F13]
 
-N078 · Say all six in one rhythm. Hands fix and minds probe. Art creates and hearts help. Leaders sell and clerks order. And in the exam's own words: Realistic and Investigative, Artistic and Social, Enterprising and Conventional.
+N078 · Say all six in one rhythm. Hands fix and minds probe. Art creates and hearts help. Leaders sell, and clerks keep things in order. And in the exam's own words: Realistic and Investigative, Artistic and Social, Enterprising and Conventional.
 > 1 C: "Memory hook: Hands fix (R) · Minds probe (I) · Art creates (A) · Hearts help (S) · Leaders sell (E) · Clerks order (C)"
 
 N079 · Mixed check on Holland. One officer loves troubleshooting branch server racks and backup power panels, while his colleague prefers designing fresh visual posters and customer onboarding stories. Name each one's Holland type.
@@ -357,7 +357,7 @@ N082b · Chetan is in marketing. He loves pitching home loans to builders, barga
 N082c · Divya is forty-two. Every Friday afternoon she sits with the new clerks and teaches them what she knows, so that the branch stays strong when she is gone.
 > 1 N: "Divya, 42: teaches new clerks every Friday"
 
-N082d · And Farhan is a new teller. He is worried, and quietly so. The banker he wants to be is sure of himself. The man he sees in the mirror is not.
+N082d · And Farhan is a new teller. He worries, but he does not show it. The banker he wants to be is sure of himself, and the man he sees in the mirror is not.
 > 1 N: "Farhan: the banker he wants to be ≠ the man he sees"
 
 N083 · Question one. Which of Davis and Newstrom's four organisational behaviour models is Arvind running at Shivamogga?
@@ -393,7 +393,7 @@ N092 · Carl Rogers's Self-Concept theory — the gap between his real self and 
 ## Quick Round · Six Past-Exam Style Questions
 
 N093 · Six short questions now on points the case did not touch. One: in Kurt Lewin's formula B equals f of P and E, what does the letter f stand for?
-> 1 N: "R1: In B = f(P, E), what does f mean?" · H: 4 s
+> 1 N: "R1: In B = f(P, E), what does f mean?" · H: 6 s
 
 N094 · A function of — meaning behaviour depends on both the person and the environment, not simple multiplication.
 > 1 N: "R1: Function of (depends on both) ✓" [F1]

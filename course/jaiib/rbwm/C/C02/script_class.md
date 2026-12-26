@@ -104,7 +104,7 @@ N022 · On the wall hangs the notice board. Two feet by two, at least.
 
 > 1 C: "NOTICE BOARD: at least 2 FEET × 2 FEET"
 
-N023 · One must be able to read it from three to five metres.
+N023 · You must be able to read it from three to five metres.
 
 > 1 C: "Readable from 3 to 5 METRES"
 

@@ -40,7 +40,7 @@ The first is asset allocation. How much goes into shares, how much into bonds, h
 The second you know from Ganesh, diversification. || 2. DIVERSIFICATION
 The third is rebalancing. He sells what has grown too large, buys what has fallen behind, and goes back to the plan. || 3. REBALANCING: sell the high, buy the low
 And the fourth is tax-loss harvesting. He sells something at a loss, because this loss can lower the tax on a gain. || 4. TAX-LOSS HARVESTING
-Accounting is not one of these tools. The paper likes to hide it among the options. || NOT an element: ACCOUNTING service (asked 8 times)
+Accounting is not one of these tools. Exam questions like to hide it among the tools. || NOT an element: ACCOUNTING service (asked 8 times)
 Asset allocation, diversification, accounting, rebalancing. Which one is not a tool of the portfolio manager? || Allocation · diversification · accounting · rebalancing → not one? || 6
 Accounting. || Accounting
 ## Three steps

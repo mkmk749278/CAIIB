@@ -50,7 +50,7 @@ N009 · The message on Zubeida's phone was bait. If it comes by email, this is c
 
 > 1 C: "PHISHING: by e-mail"
 
-N010 · By telephone call, vishing. With a V, for voice.
+N010 · By a phone call, vishing. With a V, for voice.
 
 > 1 C: "VISHING: by VOICE call"
 
@@ -376,7 +376,7 @@ N086 · And Zubeida? She had pressed, but when it asked for her PIN, she became 
 
 > 1 M: centre "C03: stolen money" · "First: block" · "Bank's fault 0 · customer's fault all, until reported · third party: days" · "3 working days 0 · 4 to 7: 5, 10, 25 thousand · then policy" · "Back in 10 working days · decided in 90" · "From 1 Jan 2027: 5 calendar days, 45 days" · "Fraud: RBI 14 days, police"
 
-N087 · So nothing had gone. But her mother has a telephone with keys, and no internet. Can she look at her balance at all?
+N087 · So nothing had gone. But her mother has an old phone with keys, and no internet. Can she look at her balance at all?
 
 > 1 C: "Homework: a phone with keys, no internet: can she see her balance?"
 

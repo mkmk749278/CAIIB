@@ -48,7 +48,7 @@ N009 · Half-yearly means two times a year, quarterly means four times, and mont
 
 > 1 C: "HALF-YEARLY m = 2 · QUARTERLY m = 4 · MONTHLY m = 12"
 
-N010 · Quarterly means every three months. One option in the paper said every six months, and that was wrong.
+N010 · Quarterly means every three months. A past exam question offered every six months, and that was wrong.
 
 > 1 C: "Quarterly = every 3 MONTHS (not 6)"
 

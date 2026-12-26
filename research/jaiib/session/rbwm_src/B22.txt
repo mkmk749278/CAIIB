@@ -72,7 +72,7 @@ The second is the minimum retention requirement, or M-R-R. The bank must keep a 
 A house loan was fully paid out on the third of March, and registered on the ninth of April. From when does the time count? || Paid out 3 March · registered 9 April → counts from? || 7
 From the ninth of April. || 9 April
 ## Five or ten?
-How big must the bank's share be? Five or ten per cent. This is what comes in the paper, again and again. || MRR: 5 % or 10 % of the book value
+How big must the bank's share be? Five or ten per cent. This has come up in past exams, again and again. || MRR: 5 % or 10 % of the book value
 If the loans were made for two years or less, it is five per cent. || Original term up to 24 MONTHS → 5 %
 For longer than two years, it is ten per cent. || Over 24 MONTHS → 10 %
 Because over a long time, more can go wrong. || Longer = more can go wrong

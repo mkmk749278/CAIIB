@@ -77,7 +77,7 @@ N011b · It never sees the person. It counts only the work. That he is tired, or
 
 > 1 C: "Time and motion study: only work activities · misses fatigue and informal relations"
 
-N011c · Before we leave that classical era, keep one more name beside Taylor: Henri Fayol. While Taylor studied the worker's task, Fayol studied how a manager runs the office. He gave five functions. Plan and organise. Command, coordinate and control. He also gave fourteen principles. One of them is unity of command. One person, one boss.
+N011c · Before we leave that classical era, one more name, because exams like to pair him with Taylor: Henri Fayol. While Taylor studied the worker's task, Fayol studied how a manager runs the office. He gave five functions. Plan and organise. Command, coordinate and control. He also gave fourteen principles. One of them is unity of command. One person, one boss.
 
 > 1 C: "Fayol: 5 functions of a manager · 14 principles · unity of command"
 
@@ -129,7 +129,7 @@ N026 · Treat a capable officer like a Theory X shirker, and she soon acts like 
 N027 · Notice also that Theory X leans on tight external control and lower-level rewards like pay and job safety, while Theory Y taps higher-level drives like pride, creativity, and growth.
 > 1 N: "Theory X → external control · Theory Y → self-control & higher needs"
 
-N027a · While we are on how a manager shapes the branch floor, clear up one pair that papers like to mix up: motivation and morale. Motivation is inside one person: why I want to do this work. Morale is the mood of the whole team.
+N027a · McGregor has shown how a manager shapes the mood of a branch. That mood has its own name, morale, and exams like to mix it up with motivation. Motivation is inside one person: why I want to do this work. Morale is the mood of the whole team.
 
 > 1 C: "Motivation: one person's drive · Morale: the mood of the team"
 
@@ -280,10 +280,10 @@ N071 · Before we move to our next thinker, one Herzberg rule trips up many cand
 N071i · Herzberg was not alone in saying meaningful responsibility matters; one more thinker stood beside him, Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
 > 1 C: "Chris Argyris: Immaturity–Maturity theory · passive → active · dependent → independent · short view → long view"
 
-N071k · And here is a question from past papers. Is motivation the same as performance appraisal? No. Motivation is the wish to work. Appraisal looks at what came out of it. Keep these two levels of motivation in mind. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
+N071k · And do not mix motivation with performance appraisal, as a past exam question tried to. Motivation is the wish to work. Appraisal looks at what came out of it. So motivation works on two levels. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
 > 1 C: "Motivation = the wish to work · Appraisal = measuring the result · Individual level: needs, goals · Organisation level: rewards, leadership, job design"
 
-N072 · And for Herzberg, our fourth memory line: Hygiene stops the ache, Motivators light the spark.
+N072 · Now back to Herzberg himself, and to our fourth memory line: Hygiene stops the ache, Motivators light the spark.
 > 1 C: Hook 4 — "Hygiene stops the ache, Motivators light the spark"
 
 N073 · Now Ramesh looks across the Coimbatore hall at three different officers: Padma, Shalini, and Karim. All three work under the same manager and the same rules, yet each one lights up for a completely different reason.
@@ -361,7 +361,7 @@ N096 · Reema, a senior cashier, is supervised by a deputy manager who believes 
 > 1 N: "Reema's deputy manager: believes staff shirk unless tightly policed"
 
 N097 · Question one. Why did upgrading the air-conditioning, canteen, and conveyance allowance stop complaints at Vindhya Bank without lifting loan-processing speed? Identify the theory and the exact category of factors.
-> 1 N: "Case Q1: AC, canteen & allowance stopped complaints but did not lift speed — Theory & factor?" · H: 6 s
+> 1 N: "Case Q1: AC, canteen & allowance stopped complaints but did not lift speed — Theory & factor?" · H: 9 s
 
 N098 · Herzberg's Two-Factor Theory — those upgrades are Hygiene (maintenance) factors. Fixing them removed dissatisfaction and brought staff to neutral, without adding motivators. A common trap is calling the conveyance allowance a motivator; under Herzberg, pay and working conditions are hygiene factors.
 > 1 N: "Q1 Answer: Herzberg's Two-Factor · Hygiene / Maintenance factors ✓ (not Motivators)" [F6]
@@ -426,7 +426,7 @@ N117 · No dissatisfaction — not satisfaction. They sit on two separate scales
 > 1 N: "Q5: No dissatisfaction (not satisfaction) ✓" [F6]
 
 N118 · Six. What is the one-word difference between Content theories and Process theories of motivation?
-> 1 N: "Q6: Content theories ask ___ · Process theories ask ___?" · H: 4 s
+> 1 N: "Q6: Content theories ask ___ · Process theories ask ___?" · H: 7 s
 
 N119 · Content theories ask what motivates people; Process theories ask how motivation works.
 > 1 N: "Q6: Content = WHAT · Process = HOW ✓" [F7] [F9]
