@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · At Gomti Bank's Lucknow branch, Dheeraj closes his notebook on last class's cash van: out at thirty kilometres per hour, back over the same road at sixty. Two times thirty times sixty is three thousand six hundred; divided by ninety, that is forty kilometres per hour, not forty-five.
+N001 · At Gomti Bank's Lucknow branch, Dheeraj closes his notebook on last class's cash van: out at thirty kilometres per hour, back over the same road at sixty. He checks that sum once more. Two times thirty times sixty is three thousand six hundred; divided by ninety, that is forty kilometres per hour, not forty-five.
 
 > 1 N: "Homework from last class: 30 out, 60 back, same distance → HM = 2 × 30 × 60 ÷ 90 = 40 km/h ✓ (not 45)"
 
@@ -112,7 +112,7 @@ N025 · Three cuts make four slices — three quartiles divide a dataset into fo
 
 > 25 N: "Three cuts make four slices → 3 quartiles"
 
-N025a · When the data is a plain list, not a table, count a position. Arrange it from small to large, and the first quartile stands at the place n plus one, divided by four. The third quartile is at three times that place.
+N025a · When your data is just a plain list of numbers rather than a grouped table, you find quartiles by counting their position in the sorted list. Arrange it from small to large, and the first quartile stands at the place n plus one, divided by four. The third quartile is at three times that place.
 
 
 > 1 C: "Plain list: Q1 at (n + 1) ÷ 4 · Q3 at 3(n + 1) ÷ 4"
@@ -120,7 +120,7 @@ N025a · When the data is a plain list, not a table, count a position. Arrange i
 N025b · Here are eleven customer waiting times, already sorted. First two, three and five. Then six, eight and nine. Then ten, twelve and fifteen. And last eighteen and twenty. What are the first and third quartiles?
 
 
-> 1 B: "2, 3, 5, 6, 8, 9, 10, 12, 15, 18, 20 · n = 11 · Q1 = ? · Q3 = ?" · H: 15 s
+> 1 B: "2, 3, 5, 6, 8, 9, 10, 12, 15, 18, 20 · n = 11 · Q1 = ? · Q3 = ?" · H: 25 s
 
 N025c · Eleven plus one is twelve, and a quarter of that is three, so the third value is five minutes. Three times three is nine, so the ninth value is fifteen minutes.
 
@@ -221,7 +221,7 @@ N048 · For the third quartile, replace total divided by four with three times t
 
 > 48 C: "Q3 = L + [(3N/4 − cf) ÷ f] × h · 3N/4 = 60"
 
-N049 · Now your turn on the eighty-loan Lucknow table standing on the board: find the third quartile in lakh rupees. Stop the video if you need longer.
+N049 · Now your turn on that same eighty-loan Lucknow table: find the third quartile in lakh rupees. Stop the video if you need longer.
 
 > 49 B: Lucknow 5-row table visible — "0–10:5 (5) | 10–20:13 (18) | 20–30:27 (45) | 30–40:20 (65) | 40–50:15 (80) · Find Q3 (3N/4 = 60)" · H: 15 s
 
@@ -295,7 +295,7 @@ N066 · That means our fraction equals zero point six. On top we have f-one minu
 
 > 66 B: "(f1 − 12) ÷ (2f1 − 28) = 0.6"
 
-N067 · Now cross-multiply one side at a time, keeping f-one minus twelve on the left. On the right, zero point six times two f-one gives one point two f-one, and zero point six times twenty-eight gives sixteen point eight, so the right side is one point two f-one minus sixteen point eight.
+N067 · Now cross-multiply one side at a time, keeping f-one minus twelve on the left. Multiply zero point six into both terms on the right: zero point six times two f-one is one point two f-one, and zero point six times twenty-eight is sixteen point eight, giving one point two f-one minus sixteen point eight.
 
 > 67 B: "f1 − 12 = 1.2 f1 − 16.8"
 
@@ -309,7 +309,7 @@ N069 · On the basic calculator, four point eight divided by zero point two equa
 
 N070 · Now you try the partner version — where the succeeding frequency f-two is the smudged number. The figures stand on the board: printed mode is twenty-four, modal class is twenty to thirty with width ten, modal frequency f-one is twenty, and preceding frequency f-zero is twelve. Find the missing succeeding frequency f-two. Stop the video if you want a full minute for it.
 
-> 70 B: "Mode = 24 · Class 20–30 (L = 20, h = 10) · f1 = 20 · f0 = 12 · Find f2" · H: 15 s
+> 70 B: "Mode = 24 · Class 20–30 (L = 20, h = 10) · f1 = 20 · f0 = 12 · Find f2" · H: 25 s
 
 N071 · Peel off the boundary and width first: twenty-four minus twenty is four, divided by ten is zero point four.
 
@@ -339,7 +339,7 @@ N077 · Plug twenty back in: twelve divided by twenty is zero point six, times t
 
 > 77 N: "Peel off L first, then solve for the missing piece"
 
-N078 · Let us run one quick learner check on a smudged median table standing on the board: total count is eighty, printed median is thirty-five in the thirty to forty bracket of width ten, and the median class frequency is twenty-four. Find the missing preceding cumulative frequency, and stop the video if you need longer.
+N078 · Now try one quick check on a smudged median table: total count is eighty, printed median is thirty-five in the thirty to forty bracket of width ten, and the median class frequency is twenty-four. Find the missing preceding cumulative frequency, and stop the video if you need longer.
 
 > 78 B: "N = 80 (N/2 = 40) · Median = 35 · Class 30–40 (L = 30, h = 10) · f = 24 · Find cf" · H: 25 s
 
@@ -407,7 +407,7 @@ N093 · Twenty point five lakh. Because Kota's brackets are inclusive with a gap
 
 > 93 C: "Q1 Ans: L = 20.5 (not 21 — inclusive gap adjustment)"
 
-N094 · Question two: using Kota's sixty-account table on the board and that true lower boundary of twenty point five with width ten, calculate the grouped median overdraft limit in lakh rupees.
+N094 · Question two: using that same sixty-account Kota table with the true lower boundary of twenty point five and width ten, calculate the grouped median overdraft limit in lakh rupees.
 
 > 94 B: "Q2: Kota Table on board (L = 20.5, N/2 = 30, cf = 16, f = 20, h = 10) → Find Median" · H: 25 s
 
@@ -497,7 +497,7 @@ N114 · Two mean equals three median minus mode: three times twenty is sixty, mi
 
 N115 · Before we close today's notebook, name the four tools we built today.
 
-> 115 M: Four-item closing recall prompt · H: 8 s
+> 115 M: Four-item closing recall prompt · H: 12 s
 
 N116 · They are the raw and grouped median, the three quartiles, the raw and grouped mode — including solving a smudged missing frequency — and the empirical estimate linking mode, median, and mean.
 

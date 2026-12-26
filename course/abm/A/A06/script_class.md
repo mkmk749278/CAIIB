@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · At Gomti Bank's Lucknow branch, Dheeraj finishes last class's homework note using three median minus two mean. With a mean of forty-two thousand rupees and a median of thirty-nine thousand, three times thirty-nine thousand is one lakh seventeen thousand, minus two times forty-two thousand which is eighty-four thousand, giving an estimated mode of thirty-three thousand rupees.
+N001 · At Gomti Bank's Lucknow branch, Dheeraj finishes last class's homework note using three median minus two mean. Take a mean of forty-two thousand rupees and a median of thirty-nine thousand. Three times thirty-nine thousand is one lakh seventeen thousand, and two times forty-two thousand is eighty-four thousand; subtract them, and you get an estimated mode of thirty-three thousand rupees.
 
 > 1 S: Lucknow credit desk; Dheeraj closes A05 notebook · N: "Mode ≈ 3(39,000) − 2(42,000) = ₹33,000"
 
@@ -96,7 +96,7 @@ N021 · Why do bankers still glance at range on a treasury screen? Because for d
 
 > 21 S: Farooq glancing at treasury high-low ticker
 
-N022 · Yet range has two serious flaws that exam questions test often: first, it uses only the two extreme values, so a single outlier wrecks it completely; second, it cannot be calculated at all if a table has an open-ended top or bottom bracket such as above fifty lakh.
+N022 · Yet range has two serious flaws that exam questions test often: first, it uses only the two extreme values, so a single outlier — one extreme figure far from the rest — wrecks it completely; second, it cannot be calculated at all if a table has an open-ended top or bottom bracket such as above fifty lakh.
 
 > 22 G: Two red flags — "1. Wrecked by 1 outlier · 2. Impossible on open-ended tables"
 
@@ -248,7 +248,7 @@ N058 · The class midpoints are fifteen, twenty-five, thirty-five, and forty-fiv
 
 > 58 B: "Σfm = 60 + 150 + 210 + 180 = 600 → Mean = 600 ÷ 20 = 30"
 
-N059 · Multiply each class frequency by its midpoint's positive gap from thirty: four times fifteen equals sixty, six times five equals thirty, six times five equals thirty, and four times fifteen equals sixty — total one hundred eighty.
+N059 · First take each midpoint's positive gap from thirty — fifteen, five, five, and fifteen — then multiply each gap by its class frequency. Four times fifteen equals sixty, and that comes twice. Six times five equals thirty, and that comes twice as well. So we get a total of one hundred eighty.
 
 > 59 B: "f|m − 30|: 4×15=60 · 6×5=30 · 6×5=30 · 4×15=60 → Σf|m − 30| = 180"
 
@@ -276,7 +276,7 @@ N064 · The Jhansi summary stands on the board: the retail desk clears loans in 
 
 N065 · Question one for Priyanka: using strictly the absolute range, compute the range for both desks and state which desk appears more widely scattered.
 
-> 65 B: "Q1: Compare Range of Retail (5–45) vs MSME (8–32)" · H: 7 s
+> 65 B: "Q1: Compare Range of Retail (5–45) vs MSME (8–32)" · H: 10 s
 
 N066 · Retail range is forty-five minus five, which is forty days, while the small-enterprise range is thirty-two minus eight, which is twenty-four days — so by range alone, the retail desk looks far more scattered. The near miss is picking the small-enterprise desk by glancing only at its higher starting figure of eight instead of subtracting largest minus smallest.
 
@@ -300,9 +300,9 @@ N070 · For retail, eight divided by twenty-eight equals zero point two eight fi
 
 N071 · Question four: Nilesh checks four small gold-loan processing times in hours — four, six, eight, and fourteen — whose median is seven hours. Compute the mean deviation from the median in hours.
 
-> 71 B: "Q4: 4, 6, 8, 14 (Median = 7) → Find MD from Median" · H: 10 s
+> 71 B: "Q4: 4, 6, 8, 14 (Median = 7) → Find MD from Median" · H: 15 s
 
-N072 · Take the positive gaps from seven: three, one, one, and seven. Add them — three plus one plus one plus seven equals twelve; divide twelve by four to get a mean deviation of three hours. Watch out for dividing by the median seven instead of the count four, which would give the wrong step too early, or forgetting to drop the minus signs on four and six, which would drag the total down to four.
+N072 · Take the positive gaps from seven: three, one, one, and seven. Add them — three plus one plus one plus seven equals twelve; divide twelve by four to get a mean deviation of three hours. Watch out for dividing by the median seven instead of the count four — dividing by the median belongs to the coefficient step, not mean deviation — or forgetting to drop the minus signs on four and six, which would drag the total down to four.
 
 > 72 C: "Q4 Ans: |x − 7| = 3, 1, 1, 7 → Sum = 12 ÷ 4 = 3 hours"
 
@@ -328,7 +328,7 @@ N077 · The range, because it relies exclusively on the single highest and singl
 
 > 77 C: "Ans 1: Range (uses only L and S)"
 
-N077a · The papers have asked it another way too, with no range in the options. Then choose variance. It squares every distance, so one far value becomes very large.
+N077a · Before we move to question two, note one quick exam twist: if range is not in the options, choose variance — which we will cover next class — because it squares every distance, making one far value very large.
 
 
 > 1 C: "Most affected by extremes: range · not in the options? → variance"
@@ -379,7 +379,7 @@ N083 · Quartile deviation, because it needs only the twenty-fifth and seventy-f
 
 N084 · Question five: a closed continuous branch table runs from the lowest bracket ten to twenty up to the highest bracket seventy to eighty. Find its approximate range and coefficient of range.
 
-> 84 B: "Q5: Closed classes 10–20 up to 70–80 → Range & Coeff. of Range" · H: 10 s
+> 84 B: "Q5: Closed classes 10–20 up to 70–80 → Range & Coeff. of Range" · H: 15 s
 
 N085 · Upper limit eighty minus lower limit ten gives a range of seventy; eighty plus ten equals ninety, and seventy divided by ninety gives a coefficient of range of zero point seven eight.
 

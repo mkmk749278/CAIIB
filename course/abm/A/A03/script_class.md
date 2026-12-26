@@ -15,7 +15,7 @@ N001 · Back at Gomti Bank's Lucknow branch, Regional Credit Head Kalpana holds 
 
 > 0 C: edition card "CAIIB ABM · Arithmetic Mean: Simple, Grouped & Combined · May / June 2027" · 1 S: Lucknow branch desk; Kalpana holding the printed loan table, Alka, Dheeraj and Farooq listening
 
-N002 · Before Alka answers, Dheeraj checks last class's fifty-account practice slip — fourteen under ten lakh and thirty-eight under thirty lakh — confirming twenty-four accounts in the ten-to-thirty lakh slab, relative frequency zero point four eight and frequency density one point two.
+N002 · Before Alka answers, Dheeraj quickly confirms last class's fifty-account practice slip: twenty-four accounts sit in the ten-to-thirty lakh slab, giving a relative frequency of zero point four eight and a frequency density of one point two.
 
 > 1 N: "Previous homework check: f = 38 − 14 = 24 · RF = 24 ÷ 50 = 0.48 · FD = 24 ÷ 20 = 1.2 ✓"
 
@@ -147,7 +147,7 @@ N028a · Sometimes a table has gaps between rows, like ten to nineteen and twent
 
 > 1 B: "(10 + 19) ÷ 2 = 14.5 = (9.5 + 19.5) ÷ 2"
 
-N029 · Dheeraj puts a five-row table of forty days of Lucknow's NEFT — National Electronic Funds Transfer — daily voucher totals in lakh rupees on the board. Because there are five rows, read them right from the board with me.
+N029 · Dheeraj puts a five-row table of forty days of Lucknow's NEFT — National Electronic Funds Transfer — daily voucher totals in lakh rupees on the board. There are five rows, so follow along with me row by row.
 
 > 1 S: Lucknow 5-Row NEFT Table on board: 10–20 (f=4) · 20–30 (f=8) · 30–40 (f=14) · 40–50 (f=10) · 50–60 (f=4) · Total N = 40
 
@@ -287,7 +287,7 @@ N061a · Farooq drops his tea on the next sheet, and now two frequencies are gon
 
 
 
-N061b · The classes have the midpoints ten, twenty, thirty and forty. The frequencies are five, a stain, ten and another stain. Altogether there are thirty accounts, and their mean is twenty-five.
+N061b · The four classes have midpoint ten with five accounts, midpoint twenty with a stain, midpoint thirty with ten accounts, and midpoint forty with another stain. Altogether there are thirty accounts, and their mean is twenty-five.
 
 > 1 B: "midpoint 10 · 20 · 30 · 40 | f: 5 · x · 10 · y | N = 30, mean = 25"
 
@@ -315,7 +315,7 @@ N061f · One hundred divided by twenty is five, so five accounts must move up to
 
 > 1 B: "y = 5 · x = 10 · check: 50 + 200 + 300 + 200 = 750"
 
-N061p · While we are on missing numbers, past papers also test a quick non-table puzzle: finding missing terms in an equally spaced number series. Look at eleven, blank, blank, twenty-six. The gap between the numbers is always the same. Find the two in the middle.
+N061p · Before we leave missing numbers, past papers also ask one quick number series with equal gaps. Four numbers in a row. Eleven, blank, blank, twenty-six. The gap between the numbers is always the same. Find the two in the middle.
 
 > 1 B: "11 · ? · ? · 26 (equal gaps)" · H: 12 s
 
@@ -411,7 +411,7 @@ N078c · One hundred eighty, and one hundred fifty, and ninety. Together four hu
 
 > 1 B: "(180 + 150 + 90) ÷ 6 = 70"
 
-N079 · Now back to combined mean on salary sheets, and watch one trap that catches many officers: mixed units. If one staff group is given in rupees lakh — say seven lakh — and another group is given in rupees thousand — say fifty thousand — never plug seven and fifty into the same formula. Convert every group to the same unit first, all in thousands or all in rupees, before multiplying.
+N079 · That same weighting rule shows up on salary sheets, where one trap catches many officers: mixed units. If one staff group is given in rupees lakh — say seven lakh — and another group is given in rupees thousand — say fifty thousand — never plug seven and fifty into the same formula. Convert every group to the same unit first, all in thousands or all in rupees, before multiplying.
 
 > 1 C: "Mixed-Units Trap: Convert ALL groups to one unit (all ₹k or all ₹ lakh) BEFORE multiplying!"
 
@@ -551,7 +551,7 @@ N111 · Nine hundred and fifty rupees. Six times five hundred is three thousand;
 
 N112 · Before we close today's notebook, four big tools carried this whole lesson. Pull all four names back from memory first.
 
-> 1 S: 4-branch Mind Map with "Arithmetic Mean" at centre · H: 8 s
+> 1 S: 4-branch Mind Map with "Arithmetic Mean" at centre · H: 12 s
 
 N113 · First, simple and grouped arithmetic mean using class marks and the step-deviation short-cut. Second, solving for a missing frequency when the mean is given. Third, finding the corrected mean after a wrong entry. Fourth, combined arithmetic mean and reverse-solving the other group's mean.
 

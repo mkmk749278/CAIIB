@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Pull listener answers and lock classes.
-  lock_class.py pull                               new answers of ABFM_LISTEN_* and BRBL_LISTEN_* into research/<s>/inbox, marked read; prints the scores
+  lock_class.py pull                               new answers of ABFM_, BRBL_ and ABM_LISTEN_* into research/<s>/inbox, marked read; prints the scores
   lock_class.py lock abfm C12 "9 / 9 / 9 (r2)" …   LOCKED head line (only when two different Geminis gave 8+, listeners.py), voice text and page, a row in greetings.md; refuses a script that fails script_check.py"""
 import concurrent.futures as cf, json, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -16,9 +16,9 @@ def score(t):
 def pull():
     F = {}
     for x in json.loads(rc('lsjson', '-R', '--files-only', '--no-mimetype', '--max-age', '30h', 'gd:_gemini/handoff') or '[]'):
-        m = re.match(r'((ABFM|BRBL)_LISTEN_\w+)/from_gemini_\w+?_(r\d+)(?:\.|_|$)', x['Path'])
+        m = re.match(r'((ABFM|BRBL|ABM)_LISTEN_\w+)/from_gemini_\w+?_(r\d+)(?:\.|_|$)', x['Path'])
         if m: F[(m[1], m[3])] = x['Path']
-    new = [(n, r) for n, r in F if not (R / f'research/{n[:4].lower()}/inbox/gemini_{n}_{r}.md').exists()]
+    new = [(n, r) for n, r in F if not (R / f'research/{n.split('_')[0].lower()}/inbox/gemini_{n}_{r}.md').exists()]
     def one(j):
         n, r = j
         with tempfile.TemporaryDirectory() as t:
@@ -27,8 +27,8 @@ def pull():
             if not g: return f'{n} {r} not downloaded'
             s = '\n'.join(l.rstrip() for l in g[0].read_text(encoding='utf-8-sig', errors='replace').splitlines())
         if len(s) < 1500: return f'{n} {r} only {len(s)} characters, not saved'
-        (R / f'research/{n[:4].lower()}/inbox/gemini_{n}_{r}.md').write_text(s + '\n'); rc('touch', f'gd:_gemini/handoff/{n}/claude_read')
-        return f'{n[:4].lower()} {n[12:]} {r}   {score(s)}'
+        (R / f'research/{n.split('_')[0].lower()}/inbox/gemini_{n}_{r}.md').write_text(s + '\n'); rc('touch', f'gd:_gemini/handoff/{n}/claude_read')
+        return f'{n.split('_')[0].lower()} {n.split('_', 2)[2]} {r}   {score(s)}'
     with cf.ThreadPoolExecutor(8) as ex: print('\n'.join(sorted(ex.map(one, new))) or 'nothing new')
 def lock(a):
     import listeners; N = listeners.notes()

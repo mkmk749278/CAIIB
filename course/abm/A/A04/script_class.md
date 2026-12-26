@@ -139,7 +139,7 @@ N031 · Now let us use the twelve-press method on a real three-year CAGR from Lu
 
 > 1 C: Teacher Sum T2b "3-Year Housing-Loan Growth: +10%, +20%, +15% → Find CAGR"
 
-N032 · First build the product of growth factors: one point one zero times one point two zero times one point one five equals one point five one eight. Now run the five calculator steps shown on the card for n equals three, starting with twelve square roots and ending with twelve multiply-equals presses. Your screen lands on one point one four nine two eight. Drop one and multiply by one hundred to get fourteen point nine three per cent, which matches the true cube root to two decimal places.
+N032 · First build the product of growth factors: one point one zero times one point two zero times one point one five equals one point five one eight. Now run the five calculator steps for n equals three: twelve square roots, minus one, divide by three, plus one, and twelve multiply-equals presses. Your screen lands on one point one four nine two eight. Drop one and multiply by one hundred to get fourteen point nine three per cent, which matches the true cube root to two decimal places.
 
 > 1 B: "1.10 × 1.20 × 1.15 = 1.518 → √ ×12 → − 1 → ÷ 3 → + 1 → ×= ×12 → 1.14928 → CAGR = 14.93% (exact 14.93%) ✓"
 
@@ -169,7 +169,7 @@ N038 · In textbooks with large numbers, you take logarithms, sum f times log x,
 
 > 1 N: "Textbook form: GM = Antilog(Σf·log x ÷ N) · Basic-calculator form: multiply x (to the power f) terms, then Nth root"
 
-N039 · Let us work a grouped geometric mean together. Let us read a small three-row table off the board: value two appears twice, value four appears three times, and value eight appears once. Find the geometric mean.
+N039 · Let us work a grouped geometric mean together. Take a small three-row table: value two appears twice, value four appears three times, and value eight appears once. Find the geometric mean.
 
 > 1 C: Teacher Sum T3 table "x: 2, 4, 8 | f: 2, 3, 1 · N = 6 → Find Grouped GM"
 
@@ -335,7 +335,7 @@ N068c · Now divide four by zero point two seven five, which gives about fourtee
 
 
 
-N068d · One last quick rule before we put all three averages side by side: if every number doubles, the geometric mean and harmonic mean double too. But if you add ten to every number, they do not simply rise by ten — that shift works only for the arithmetic mean.
+N068d · One last quick rule before we put all three averages side by side: under a change of scale, if every number doubles, the geometric mean and harmonic mean double too. But under a change of origin, if you add ten to every number, they do not simply rise by ten — that shift works only for the arithmetic mean.
 
 > 1 C: "Multiply all by k: AM, GM, HM × k · Add a constant: only the AM moves by the same amount"
 
@@ -459,7 +459,7 @@ N096 · False. That equation belongs to two numbers only. For three or more, onl
 
 N097 · Question two: a branch data sheet lists four figures — ten, zero, twenty-five, and forty. Can you compute the geometric mean and the harmonic mean of this series? Explain why or why not in one line each.
 
-> 1 C: Exam Q2 "Data: 10, 0, 25, 40 → Can GM and HM be computed?" · H: 7 s
+> 1 C: Exam Q2 "Data: 10, 0, 25, 40 → Can GM and HM be computed?" · H: 10 s
 
 N098 · Neither works meaningfully. Geometric mean collapses to zero because multiplying by zero wipes out the product, and harmonic mean is undefined because one divided by zero cannot be computed.
 
@@ -485,13 +485,13 @@ N103 · Question five — a quick sanity check that saves marks in multiple-choi
 
 > 1 C: Exam Q5 "Data: 12, 16, 20, 24 · Student claims HM = 25 → Why impossible?" · H: 5 s
 
-N104 · Two reasons. First, every average must lie inside the data range, and twenty-five sits above the highest value of twenty-four. Second, the arithmetic mean of the four numbers on the card is eighteen, and the harmonic mean can never exceed the arithmetic mean. The true harmonic mean is sixteen point eight four.
+N104 · Two reasons. First, every average must lie inside the data range, and twenty-five sits above the highest value of twenty-four. Second, the arithmetic mean of those four numbers is eighteen, and the harmonic mean can never exceed the arithmetic mean. The true harmonic mean is sixteen point eight four.
 
 > 1 G: "Impossible: HM must lie within [12, 24] and HM ≤ AM (18) · True HM = 16.84 ✓"
 
 ## Close
 
-N105 · Before we close the Lucknow desk, four big tools carried this whole class. Pull all four names back from memory first.
+N105 · Before we close today's desk, four big tools carried this whole class. Pull all four names back from memory first.
 
 > 1 S: 4-branch Mind Map with "GM & HM" at centre · H: 12 s
 

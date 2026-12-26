@@ -94,7 +94,7 @@ N020 · Now your turn on Farooq's gold-loan desk, with three clean numbers: arit
 
 > 1 C: learner check "Mean = 40L · Mode = 46L · SD = 12L → Find Sk₁ & direction" · H: 10 s
 
-N021 · On your calculator: type forty, minus, forty-six, equals — minus six. Divide by twelve, equals — minus zero point five zero. The minus sign confirms negative skew: most gold loans sit higher on the right, with a small left tail of tiny tickets pulling the average down. Double-check: forty-six plus minus zero point five zero times twelve is forty-six minus six, which equals forty.
+N021 · On your calculator: type forty, minus, forty-six, equals — minus six. Divide by twelve, equals — minus zero point five zero. The minus sign confirms negative skew: most gold loans sit higher on the right, with a small left tail of tiny tickets pulling the average down. Double-check: forty-six plus negative zero point five zero times twelve gives forty-six minus six, which equals forty.
 
 > 1 M: solution "40 − 46 = −6 → −6 ÷ 12 = −0.50 (Negatively skewed) · Check: 46 − 6 = 40 ✓"
 
@@ -102,7 +102,7 @@ N022 · Now Alka raises a real branch problem: what if a deposit table has two t
 
 > 1 C: formula card "Karl Pearson's Skewness (Median): Sk₂ = 3(Mean − Median) ÷ SD · Bounds: −3 to +3"
 
-N023 · Notice the bounds of this median formula: it always lies between minus three and plus three. On a basic left-to-right calculator, never press three times mean minus median without clearing the gap first — always subtract median from mean first, hit equals, then multiply by three, and divide by standard deviation.
+N023 · Notice the bounds of this median formula: it always lies between minus three and plus three. On a basic left-to-right calculator, never press three times mean minus median straight through — always subtract median from mean first, hit equals, then multiply by three, and divide by standard deviation.
 
 > 1 C: calculator order warning "Always compute (Mean − Median) = first, then × 3 =, then ÷ SD ="
 
@@ -126,7 +126,7 @@ N028 · Now you solve a backwards sum on your own calculator: a branch's credit-
 
 > 1 C: learner check "Sk₂ = −0.6 · Median = 50 · SD = 10 → Find Mean" · H: 12 s
 
-N029 · Undo it step by step: zero point six times ten equals six, and with the minus sign that is minus six. Divide by three equals minus two. Since mean minus fifty equals minus two, add fifty to minus two — which is fifty minus two — giving a mean of forty-eight. Quick sanity check: negative skewness means the average must sit below the median of fifty, and three times forty-eight minus fifty divided by ten is minus six over ten, or minus zero point six.
+N029 · Undo it step by step: zero point six times ten equals six, and with the minus sign that is minus six. Divide by three equals minus two. Since mean minus fifty equals minus two, add fifty to minus two — which is fifty minus two — giving a mean of forty-eight. Quick sanity check: negative skewness means the average must sit below the median of fifty, and three times the gap, forty-eight minus fifty, divided by ten is minus six over ten, or minus zero point six.
 
 > 1 M: solution "−0.6 × 10 = −6 → ÷ 3 = −2 → 50 − 2 = 48 (Mean) · Check: 3(48 − 50) ÷ 10 = −0.6 ✓"
 
@@ -232,7 +232,7 @@ N053 · Now let us place the three pictures of peak on the board, one at a time,
 
 > 1 S: Picture 1 — Mesokurtic Curve "β₂ = 3 · Excess = 0 · Normal benchmark (Lucknow daily ATM cash)"
 
-N054 · Clear Picture one and bring up Picture two: a leptokurtic curve. Remember lepto like leaping tall and thin. Its peak rises sharper and taller than the normal bell, and for bankers it carries heavier and fatter tails. Here beta-two is greater than three and excess kurtosis is positive. At the branch and treasury desk, daily bond-yield swings and crisis credit losses are leptokurtic: quiet near the centre on most days, yet carrying rare extreme tail shocks.
+N054 · Now let us move from the normal curve to the second shape: a leptokurtic curve. Remember lepto like leaping tall and thin. Its peak rises sharper and taller than the normal bell, and for bankers it carries heavier and fatter tails. Here beta-two is greater than three and excess kurtosis is positive. At the branch and treasury desk, daily bond-yield swings and crisis credit losses are leptokurtic: quiet near the centre on most days, yet carrying rare extreme tail shocks.
 
 > 1 S: Picture 2 — Leptokurtic Curve "β₂ > 3 · Excess > 0 · Tall peak & FAT tails (Treasury shocks / crisis losses)"
 
@@ -266,7 +266,7 @@ N061 · Let us step out of Lucknow for a five-question treasury case at Brahmapu
 
 > 1 S: Guwahati Case Title "Brahmaputra Bank, Guwahati · Bimal, Anwesha & Tapan · Two-Fund Shape Audit"
 
-N062 · Look at the compact five-row summary table standing on the board, in basis points of daily yield change. Both funds share the same standard deviation of six basis points, which means second central moment mu-two equals thirty-six for both. Fund Alpha has mean twenty, median eighteen, and fourth central moment mu-four equal to four thousand five hundred thirty-six. Fund Beta has mean eighteen, median twenty, and fourth central moment mu-four equal to three thousand two hundred forty.
+N062 · Here is the compact five-row summary for both funds, measured in basis points of daily yield change. Both funds share the same standard deviation of six basis points, which means second central moment mu-two equals thirty-six for both. Fund Alpha has mean twenty, median eighteen, and fourth central moment mu-four equal to four thousand five hundred thirty-six. Fund Beta has mean eighteen, median twenty, and fourth central moment mu-four equal to three thousand two hundred forty.
 
 > 1 S: board table (5 rows × 3 cols) "Metric | Fund Alpha | Fund Beta || Mean | 20 bps | 18 bps || Median | 18 bps | 20 bps || SD (σ) | 6 bps | 6 bps || μ₂ (σ²) | 36 | 36 || μ₄ | 4,536 | 3,240"
 
@@ -314,7 +314,7 @@ N072 · Fund Alpha. Its leptokurtic beta-two of three point five zero signals fa
 
 N073 · Before we close the notebook, six quick checks in the style of past papers. Question one: a test prints three statements — first, distortion from a symmetrical bell curve is kurtosis; second, kurtosis measures only flatness; third, skewness measures peakedness. Which of those three statements is correct?
 
-> 1 C: Quick Q1 "3 swapped statements: (1) Asymmetry = kurtosis · (2) Kurtosis = flatness only · (3) Skewness = peakedness → Which is correct?" · H: 12 s
+> 1 C: Quick Q1 "3 swapped statements: (1) Asymmetry = kurtosis · (2) Kurtosis = flatness only · (3) Skewness = peakedness → Which is correct?" · H: 15 s
 
 N074 · None of them. Statement one and statement three swap skewness and kurtosis, and statement two wrongly restricts kurtosis to flatness when kurtosis measures both peakedness and flatness relative to a normal bell. Always check for the definition-swap trap.
 
@@ -354,7 +354,7 @@ N082 · Negatively skewed. Beta-one is a squared ratio so it is always positive;
 
 N083 · Question six: why can Bowley's coefficient of skewness still be calculated on an open-ended income table where Karl Pearson's skewness fails?
 
-> 1 C: Quick Q6 "Why does Bowley work on open-ended tables where Pearson fails?" · H: 8 s
+> 1 C: Quick Q6 "Why does Bowley work on open-ended tables where Pearson fails?" · H: 11 s
 
 N084 · Because Bowley uses only the three quartiles — Q-one, median, and Q-three — which never need the finite midpoints of the first or last open brackets, whereas Karl Pearson needs the arithmetic mean and standard deviation.
 
@@ -362,7 +362,7 @@ N084 · Because Bowley uses only the three quartiles — Q-one, median, and Q-th
 
 ## Close
 
-N085 · Now put your pen down for a moment and pull the four tools we built today back from memory.
+N085 · Now put your pen down for a moment and recall the four shape measures we built today — three for skewness and one for kurtosis.
 
 > 1 S: 4-branch Mind Map with "Shape: Skewness & Kurtosis" at centre · H: 12 s
 

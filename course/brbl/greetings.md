@@ -161,3 +161,4 @@
 | D29 | Twelve lakh, says old Rangappa. He's sitting under the tamarind tree that… | Priyanka feels herself getting hot. | Chikkaballapur vineyard ( Pushpa, Aslam ) |
 | D13 | The one with the moustache. The salesman describes him exactly. That's Somanna,… | He's a minor. | Chikkamagaluru fruit (Rahul, Teresa), XYZ and Co |
 | D24b | Mrs. Fernandes is back from Toronto, and the first thing she does… | Fernandes asks, may we do that at all, just the five of us? | Hosanagara mats ( Suma, Dev ) |
+| D36 | It's hot today, isn't it, says the officer, Mr. Bhat, and looks… | Raghu takes out his phone. | Shahapur water ( Renuka ) |
