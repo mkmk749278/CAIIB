@@ -1,0 +1,150 @@
+<title>D25 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D25 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D25/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Ten minutes + How it meets + Things that are too large + Giving away + Near to their own pocket + Money for going + Steel in Bhadravati + The quick round + Once more, slowly (N001–N102)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N102", "text": "Five hands go up. The shed with the ovens is to be sold, and five crore are to be borrowed. It took ten minutes. That was quick, says Mrs. Fernandes. I don't like it when it's quick. The board leads the company, that's right. But there are things so large that it has to ask the owners. And things so near to its own pocket that it had better keep its fingers off. Before we get to the shed, let's see how a board has to meet at all. A new company's born today. Within how many days must its board sit together for the first time? Thirty. And after that it meets at least four times a year. And between two meetings there may never be more than a hundred twenty days. Small companies and one-person companies only need two, one in each half of the year. Every director gets a notice, seven days before. If it's urgent, it may be shorter. But then an independent director has to be there, one who has no money and no family in the company. He's the one who can say stop. And how many have to be there so that it counts? A third of them, or two, whichever's more. Tengina has five directors. A third of that's one and two thirds. How many? Two. And with thirteen? Five. A fraction's rounded up. Mrs. Fernandes joins in by video from Toronto. Does she count? Yes. Can the board decide without a meeting, by sending the paper round? That's called a resolution by circulation. For small things, yes, if more than half say yes. But if some of them want to talk about it, there has to be a meeting. How many are enough for that, a third or a half? A third. The big things can only be decided in a meeting. New shares, borrowing, investing, lending, and the yearly accounts. Three of these the board may hand on to a manager. Borrowing, investing, lending. And the accounts, may it hand those on? No. And who signs the accounts in the end? The chairman, if the board has authorised him. Otherwise two directors must sign. Can it be any two? No. One of the two has to be the managing director. And your bank takes deposits every day. Is that borrowing, for which the board has to meet each time? No. That's its daily business. Now to the shed. Tengina's whole baking happens in it. If the whole business, or nearly the whole, is to be sold, who has to agree? The members, by a special resolution. How big must a business unit be to count as an undertaking? From twenty per cent of the company's net worth, or of its whole income. And now the five crore. How much may the board borrow by itself? Up to the company's own money. Capital, free reserves, and the premium on the shares. Tengina's got two crore of capital, one and a half of reserves, and half a crore of premium. How much may the board borrow by itself? Four crore. Five's too much. So? A special resolution. Does a short loan from its own bank count, for three months? No. So what does the bank want to see before it pays out the five crore? The special resolution, and the sum's in it. A private company. Does it need all this? No, it's exempt. A director owes the company two lakh, and asks for more time. May the board simply give it to him? No. That's for the members, too. And the company wants to buy back its own shares. Up to ten per cent of its own money, who decides, the board or the members? The board. Above that, up to twenty-five, a special resolution. Three things. Sell the whole factory. Buy back eight per cent. Borrow more than its own money. Which one needs no members? The buy-back. So much for the large things. Now the company wants to give money away. A temple asks for a donation, a school asks, and a political party asks. For a good cause the board may give by itself, up to a part of the average profit of three years. Is that five per cent, or ten? Five. For a political party it's seven and a half. But the company must be at least three years old. So may a Government company that's ten years old give something? No. A Government company may never, however old it is. And for the soldiers, for the National Defence Fund? Is there a limit? No limit. As much as it wants. Those were gifts to strangers. Now it gets near to the board's own pocket. Raghu's a director, and he needs a car. The company could lend him six lakh. May it? As a rule, no. Not to him, and not to his wife or his firm. And if every employee gets a car loan? Then he may have one as well. And to another company in which he's got a share? With a special resolution, and only for its real business. And lending to other companies in general has a limit. Sixty per cent of its own money, or all of its free reserves, whichever's higher. Now the flour. Tengina buys it from the mill of Raghu's cousin. What does Raghu have to do, before they talk about it? Say it openly, and stay out of the vote. He keeps silent, and they sign. Is the contract void? Voidable. The company can choose to cancel it. How large must his share in the other company be, for it to count? More than two per cent, or more than ten? Two per cent. And if it's an ordinary purchase, at the price that everybody pays? Then it needs no special consent. And the last thing near the pocket is goodbye money. Suppose another company buys Tengina one day. Raghu loses his office, and is offered compensation. May he simply take it? Only if the members know it, and agree. Otherwise the money isn't his. He holds it in trust for the company, and has to give it back. Can every director get something like that, or only the ones who really run the company? Only the managing director, the whole-time director and the manager. The limit is three years, or the rest of his term, whichever is shorter. Raghu had four more years. For how many years can he be paid at the most? Three years. And if he resigns by himself? Nothing. A case, five marks. In Bhadravati there's a public company for steel, with eight directors. Capital ten crore, reserves six, premium four. One. How many must be there at a board meeting? Three. Two. It wants to borrow eighteen crore. Is the board enough? Ten and six and four are twenty. Eighteen is less. So yes, the board is enough. Three. The board met in the middle of January, and the next time at the end of June. Is that in time? Too late. That's more than a hundred twenty days. Four. It wants to lend Meenakshi, a director, ten lakh. May it? No. Five. She buys its scrap for her own workshop. What must she do? Disclose it. Six short ones. One. Notice for a board meeting? Seven days. Two. How many directors sign the accounts, if the chairman doesn't? Two. Three. Selling the whole undertaking? Special resolution. Four. Charity without asking, up to? Five per cent. Five. A contract with a hidden interest is? Voidable. Six. How many board meetings a year? Four. They sit down again. The shed goes to the members, the five crore, too. And Raghu says, before we get to the flour, there's something I have to tell you. Mrs. Fernandes nods for the first time. Tell me how the board meets, which decisions need the members, and the rules on loans and personal interest. Within thirty days, then four times, never more than a hundred twenty apart. Selling it all and borrowing beyond its own money go to the members. No loan to directors, and every interest on the table. When did you last have to say, I've got an interest in this myself? Kavya, the girl who once bought the copra, is twenty now, and she's looked at all this very closely. A board, a register, a notice for everything. I'd like to do graphics with a friend, she says. Isn't there something in between? Not a firm where I lose my house. And not this."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

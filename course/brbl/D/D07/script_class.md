@@ -1,6 +1,6 @@
-# D07 · "Two Gold Bangles" · CLASS EDITION (r1, with cue sheet)
+# D07 · "Two Gold Bangles" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 9 / 9 / 9 · Gemini 1 r4: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D5.1 to D5.4 — pledge: definition, rights of pawnee and pawnor, hypothecation, pledge by non-owners.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -39,7 +39,7 @@ N008 · They still belong to her. The bank only has them.
 N009 · So what do you need for a pledge? Things that can be moved. That exist already. And that are really handed over. And all of it as security.
 > 2 C: "needs: MOVABLE goods, existing · DELIVERY of possession · as SECURITY"
 
-N010 · Her forty sacks are too heavy for the bank. They stand in a godown in the market. How can she hand them over all the same?
+N010 · Suppose Nagaveni wants to pledge forty sacks of copra. They're too heavy for the bank. They stand in a godown in the market. How can she hand them over all the same?
 > 2 C: "40 sacks in a godown → how to DELIVER?" · H: 5 s
 
 N011 · She gives Priyanka the key. That's enough.
@@ -168,7 +168,7 @@ N047 · May the bank sell the van without having it, as with the bangles?
 N048 · No. It first has to take it.
 > 6 C: "✗ must first take POSSESSION"
 
-N049 · And when it has taken it, what's it become now?
+N049 · And once the bank has taken the van, what does its right turn into?
 > 6 C: "bank TAKES possession → becomes a ?" · H: 4 s
 
 N050 · A pledge.
@@ -195,7 +195,7 @@ N055 · Now something unpleasant. What if the bangles belonged to her sister? As
 N056 · The first one's a dealer who sells for others, the mercantile agent. The owner gave him the goods himself, and he pledges them in his ordinary business.
 > 7 C: "1. MERCANTILE AGENT, has goods or papers with the owner's CONSENT ( section 178 )"
 
-N057 · What a mercantile agent is, stands in another Act, the one on the sale of goods.
+N057 · What a mercantile agent is, you find in another law, the Sale of Goods Act.
 > 7 C: "defined in the SALE OF GOODS ACT, 1930"
 
 N058 · The second exception is someone who got the goods by a trick, under a voidable contract that can be cancelled, but nobody has cancelled it yet.
@@ -216,7 +216,7 @@ N062 · Forty thousand. B couldn't give more than he had.
 N063 · What about a finder of lost goods, like Raghu with the ring he found on the bus? May he pledge it? One exam paper even printed yes.
 > 7 C: "a FINDER → may he pledge?" · H: 6 s
 
-N064 · No. He may only keep it till he gets his money.
+N064 · No. He may only keep it till he gets back what it cost him.
 > 7 C: "✗ FINDER can't pledge"
 
 
@@ -231,7 +231,7 @@ N066 · One. Pledge or hypothecation?
 N067 · Pledge.
 > 8 C: "PLEDGE, constructive delivery"
 
-N068 · Two. A lorry knocks in the godown wall and ruins ten bales. May the bank sue the driver?
+N068 · Two. A lorry knocks down the godown wall and ruins ten bales. May the bank sue the driver?
 > 8 C: "Q2. = ?" · H: 4 s
 
 N069 · Yes, the bank or she.
@@ -300,7 +300,7 @@ N087 · Yes.
 N088 · Priyanka writes out the receipt, two bangles, forty-one grams. Nagaveni reads it and lets go. Tell me now the pledge in one sentence, its difference from the van, and what the bank must do before it sells.
 > 10 C: "PLEDGE = ? · v. HYPOTHECATION? · before SALE? · until when can she REDEEM?" · H: 22 s
 
-N089 · Goods handed over as security for a debt. The van stays with him, the bangles with the bank. Before the sale comes the notice, and until the sale she can fetch them.
+N089 · Goods handed over as security for a debt. The van stays with him, the bangles with the bank. Before the sale comes the notice, and until the sale she can still pay and get them back.
 > 10 M: "PLEDGE ( 172 ): movable goods DELIVERED as security · pawnor owns, pawnee holds · key, document of title | KEEP for: debt, interest, necessary costs ( 173 ) · later loans ( 174 ) · extraordinary: only SUE ( 175 ) | DEFAULT ( 176 ): sue, or sell after NOTICE, no waiver · surplus back, shortfall owed · redeem till sale ( 177 ) | HYPOTHECATION: borrower keeps, SARFAESI · possession taken → pledge | NON-OWNER: mercantile agent · voidable · limited interest · ✗ thief, finder"
 
 N090 · In your family there's surely some gold in a bank. Who's the pawnor there, and what would the bank have to send before it could sell it?

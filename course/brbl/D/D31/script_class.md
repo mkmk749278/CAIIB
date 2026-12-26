@@ -1,6 +1,6 @@
-# D31 · "You Can't Simply Drive There" · CLASS EDITION (r1, with cue sheet)
+# D31 · "You Can't Simply Drive There" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 8.5 / 9 / 9 · Gemini 2 r4: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D24.4, D24.5 — mortgage: sale without court, receiver, foreclosure and sale suits, personal claim, limitation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Priyanka (she); Mr. Sadashiva (he); her colleague Ashok (he); see `story_D.md` and `D_status.md`.
@@ -45,10 +45,10 @@ N010 · Here it's the place of the property that counts. And when title deeds ar
 N011 · The place of the deposit.
 > 2 C: "the DEPOSIT"
 
-N012 · And even then not at once. Either a written notice, and then how long a wait? Three months.
+N012 · And even then you can't sell at once. One of two things must be there. Either you've sent a written notice and waited three months.
 > 2 C: "3 MONTHS"
 
-N014 · Or interest has been unpaid for three months, of at least how much? The sum's from eighteen eighty-two. Five hundred rupees.
+N014 · Or interest has been unpaid for three months, and it's at least five hundred rupees. This sum is from eighteen eighty-two.
 > 2 C: "₹500"
 
 N016 · Your bank has another way without the court, a stronger one. You know it from Module C. Which Act?
@@ -60,7 +60,7 @@ N017 · The SARFAESI Act.
 
 ## Sold for ten lakh
 
-N018 · Now suppose the shop has been lawfully sold under section sixty-nine for ten lakh. Who gets what, one after the other? First whoever had an older mortgage. Two lakh. Then the costs of the sale, fifty thousand.
+N018 · Now suppose the shop has been lawfully sold under section sixty-nine for ten lakh. Who gets what, one after the other? First comes the lender with an older mortgage. He's owed two lakh. Then come the costs of the sale, fifty thousand.
 > 3 C: "PROCEEDS in order: 1. OLDER mortgage · 2. COSTS · 3. own MORTGAGE money · 4. REST to the owner"
 
 N019 · Then your own six lakh. What's left for the shopkeeper?
@@ -144,13 +144,13 @@ N042 · No. The public needs it.
 N043 · You could also leave the mortgaged shop aside and simply sue the borrower personally for the money. Is that always possible, or only in certain cases?
 > 6 C: "sue him PERSONALLY for the money ( section 68 ): when?" · H: 5 s
 
-N044 · Only in certain cases. The first is, he promised to pay it himself.
+N044 · Only in certain cases, four of them. First, when he promised to pay it himself.
 > 6 C: "1. PERSONAL promise"
 
-N045 · When the shop burnt down, and it was nobody's fault.
+N045 · Second, when the shop burnt down, and it was nobody's fault.
 > 6 C: "2. property DESTROYED or too little, nobody's fault, no more security given"
 
-N046 · When he spoilt your security himself. And when he was to hand it over to you, and didn't.
+N046 · Third, when he spoilt your security himself. And fourth, when he was to hand it over to you, and didn't.
 > 6 C: "3. his own WRONGFUL act · 4. didn't DELIVER possession"
 
 N047 · With which of the six did he promise it himself?
@@ -180,7 +180,7 @@ N052 · And now the clock. The bank wants the property sold. How many years does
 N054 · And for a foreclosure? Thirty.
 > 8 C: "30 YEARS"
 
-N056 · And how long can the debtor get his land back? Thirty as well.
+N056 · And for how many years can the borrower get his land back? Thirty as well.
 > 8 C: "30 YEARS"
 
 N058 · An ordinary loan without security, you know this one. How many years?
@@ -220,7 +220,7 @@ N068 · Sale.
 > 9 C: "SALE"
 
 N069 · Three. Meena's shop brings eight lakh. Costs are fifty thousand, the loan's six. What does she get?
-> 9 B: "Q3. 8 − 0.5 − 6 = ?" · H: 6 s
+> 9 B: "Q3. 8 − 0.5 − 6 = ?" · H: 8 s
 
 N070 · One and a half.
 > 9 B: "₹1.5 LAKH"
@@ -258,7 +258,7 @@ N079 · Three. The highest pay for a receiver?
 N080 · Five per cent.
 > 10 C: "5 %"
 
-N081 · Four. For ever shut out from redeeming. What's this?
+N081 · Four. The borrower is shut out from redeeming for ever. What's this called?
 > 10 C: "Q4. = ?" · H: 4 s
 
 N082 · Foreclosure.

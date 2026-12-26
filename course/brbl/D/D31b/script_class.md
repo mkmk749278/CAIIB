@@ -1,6 +1,6 @@
-# D31b · "The Shed and the Unpaid Bill" · CLASS EDITION (r1, with cue sheet)
+# D31b · "The Shed and the Unpaid Bill" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 9 / 9 / 9.5 / 9.5 · Gemini 3 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D24.6, D24.7 — lease; transfer of actionable claims.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); the mechanic Farooq (he); see `story_D.md` and `D_status.md`.
@@ -30,7 +30,7 @@ N004 · What did Farooq get with the handshake? The shed?
 N005 · Only the right to use it, for a while or for ever. That's a lease.
 > 2 C: "LEASE ( section 105 ): right to ENJOY immovable property, for a TIME or for EVER"
 
-N006 · Who gives is the lessor. Who takes, the lessee. She's what?
+N006 · Whoever gives the property on lease is the lessor. The tenant who takes it is the lessee. Nagaveni lets her shop. She's what?
 > 2 C: "gives = LESSOR · takes = LESSEE → Nagaveni = ?" · H: 4 s
 
 N007 · Lessor.
@@ -132,7 +132,7 @@ N035 · Not without her consent.
 N036 · Earlier we mentioned fields for six months' notice when this chapter applies—so by default, does this whole chapter apply to agricultural farm fields as well?
 > 5 C: "chapter on LEASES applies to FARM land?" · H: 4 s
 
-N037 · No, unless the State's said so.
+N037 · No, unless the State Government has said so in the Gazette.
 > 5 C: "✗ only if the STATE notifies it"
 
 
@@ -150,7 +150,7 @@ N040 · What else is one? A fixed deposit receipt. The money due under an insura
 N041 · No. Only unsecured ones.
 > 6 C: "✗ only UNSECURED"
 
-N042 · In which Act does it stand?
+N042 · Which Act is this rule in?
 > 6 C: "ACTIONABLE CLAIM → which ACT?" · H: 4 s
 
 N043 · In the Transfer of Property Act.
@@ -192,13 +192,13 @@ N053 · Yes.
 N054 · Now a sum. The hotel owes fifty thousand. But Tengina owed the hotel eight thousand, for a feast. The dealer comes and wants fifty. How much must it pay?
 > 7 B: "50,000 − 8,000 = ?" · H: 7 s
 
-N055 · Forty-two thousand. He gets the debt just as it was, with everything that hangs on it.
+N055 · Forty-two thousand. He gets the debt just as it was, with every claim against it.
 > 7 B: "₹42,000 · buyer takes it with all EQUITIES ( section 132 )"
 
 N056 · The dealer paid forty-five for it. Does Raghu guarantee that the hotel is able to pay?
 > 7 C: "seller answers that the DEBTOR can pay?" · H: 4 s
 
-N057 · Only if he promised it, and only for the day of the sale.
+N057 · Only if he promised it. And then only for the day of the transfer, not for later.
 > 7 C: "only if WARRANTED, only at the DATE of transfer ( section 133 )"
 
 
@@ -246,7 +246,7 @@ N069 · Six months.
 N070 · Two. She'd like to let it for five years now. What's needed?
 > 9 C: "Q2. = ?" · H: 4 s
 
-N071 · A registered paper.
+N071 · A registered lease deed.
 > 9 C: "REGISTERED"
 
 N072 · Three. A shop owes Xavier thirty thousand. He sells the debt to Yusuf by a signed letter. The shop never agreed. Is the sale good?

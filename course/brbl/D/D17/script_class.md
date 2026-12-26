@@ -1,6 +1,6 @@
-# D17 · "How Many Kinds of This Fellow?" · CLASS EDITION (r1, with cue sheet)
+# D17 · "How Many Kinds of This Fellow?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 8 / 9 / 8 · Gemini 3 r5: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D17.1 to D17.3 — kinds of companies by incorporation, liability and public interest; registration; private, public and section 8 companies.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Tengina Foods; see `story_D.md` and `D_status.md`.
@@ -54,7 +54,7 @@ N011 · Its own.
 N012 · What does the Registrar want from Raghu? First, two core documents: the memorandum, which states what the company is for, and the articles, which state how it is run inside. Everybody who's founding it signs both.
 > 3 C: "to the REGISTRAR: 1. MEMORANDUM + ARTICLES, signed by ALL subscribers"
 
-N013 · Next, somebody has to swear that everything's been done by the law. An expert, that's a lawyer, a chartered accountant, a cost accountant or a company secretary. Is this expert enough, or must somebody from the company sign as well?
+N013 · Next, somebody has to declare that every legal step was done. An expert, that's a lawyer, a chartered accountant, a cost accountant or a company secretary. Is this expert enough, or must somebody from the company sign as well?
 > 3 C: "2. COMPLIANCE declaration by an EXPERT ( advocate, CA, cost accountant, CS ) → enough alone?" · H: 4 s
 
 N014 · Somebody from the company as well. A director, a manager or the secretary. Both sign.
@@ -78,7 +78,7 @@ N019 · How long must the company keep these first papers, eight years, or as lo
 N020 · As long as it lives.
 > 3 C: "until DISSOLUTION"
 
-N021 · Now it's born. May Raghu bake tomorrow, or come to you for a loan? Not yet. First a director has to declare, everybody's really paid in what he promised.
+N021 · Now it's born. May Raghu bake tomorrow, or come to you for a loan? Not yet. First a director has to declare that everybody's really paid in what he promised. That's the declaration of commencement of business.
 > 3 C: "before BUSINESS or a LOAN: director declares every subscriber has PAID for his shares"
 
 N022 · He has a hundred eighty days for it. If he misses them, does it cost the company five thousand, or fifty thousand?
@@ -174,7 +174,7 @@ N049 · You already know the minimum member limits from last time. What is the m
 N050 · Two, seven.
 > 5 C: "2 · 7"
 
-N051 · A public company buys a private one, and it stays private in its own papers. For the law, does it count as private now, or as public?
+N051 · A public company buys a private one. In its own papers the small one still calls itself private. For the law, does it count as private now, or as public?
 > 5 C: "PRIVATE company becomes a SUBSIDIARY of a PUBLIC one → counts as ?" · H: 5 s
 
 N052 · Public.
@@ -195,7 +195,7 @@ N056 · A listed company.
 
 ## One that wants no profit
 
-N057 · Nagaveni's got an idea. A company that teaches girls to read, and nobody earns anything from it. That exists, too. It's named after its section—a section eight company.
+N057 · Not every company wants a profit. Nagaveni's got an idea. A company that teaches girls to read, and nobody earns anything from it. That exists, too. It's named after its section—a section eight company.
 > 6 C: "SECTION 8 company: CHARITY, education, sports, art, science, research, welfare"
 
 N058 · It may earn something. But may it pay it out to its members?
@@ -219,13 +219,13 @@ N063 · No. That's the exception. In a section eight company, a firm may be a me
 N064 · And if it's shut one day and there's money left? Do the members share it, or does it go on to another good cause?
 > 6 C: "closed, money LEFT → goes to ?" · H: 4 s
 
-N065 · The members get nothing. It goes to another one of its kind, or into the insolvency fund.
+N065 · The members get nothing. It goes to another section eight company with a similar aim, or into the Insolvency and Bankruptcy Fund.
 > 6 C: "another SECTION 8 company · or the INSOLVENCY fund · ✗ members"
 
 N066 · Before we test ourselves, two quick special rules. First, if a company is only waiting for a future project with no real business yet, it can be registered as dormant, which means sleeping, and after five years of sleep the Registrar strikes it off.
 > 6 C: "DORMANT company: no real business yet · struck off after 5 YEARS"
 
-N067 · And can you change from one kind into another later?
+N067 · Second, can a company change from one kind into another later, say from private to public?
 > 6 C: "convert from one KIND to another → allowed?" · H: 4 s
 
 N068 · You can. You get a new certificate, and the old debts stay.

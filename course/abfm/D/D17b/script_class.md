@@ -1,6 +1,6 @@
 # D17b · "A Hundred Small Machines" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r3: 9 / 9 / 9.5 / 9.5 · Gemini 3 r4: 8 / 8 / 9 / 8.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r3: 9 / 9 / 9.5 / 9.5 · Gemini 3 r4: 8 / 8 / 9 / 8.5 · Gemini 2 r5: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D5.4 — big data: the five Vs, Hadoop, Spark, NoSQL, data lake, cloud, uses and challenges.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers and Mandovi Bank, Coimbatore: Kabir (he); Swathi (she); Yazhini (she); Mr. Ponnappa (he); see `story_D.md` and `D_status.md`.
@@ -66,10 +66,10 @@ N015 · Semi-structured.
 N016 · Now to the cooks. The most famous kitchen is called Hadoop. You take a hundred cheap, ordinary computers, and cut the data into blocks. Each one gets a few.
 > 3 C: "HADOOP: many cheap machines together ( a CLUSTER ) · data cut into BLOCKS"
 
-N017 · What if one of the hundred breaks? So every block is lying on several machines, usually three. If one dies, nobody notices.
+N017 · What if one of the hundred breaks? So every block is copied onto several machines, usually three. If one dies, nobody notices.
 > 3 C: "each block kept in COPIES, usually 3 → one machine fails, no loss"
 
-N018 · In this kitchen there are two kinds of helpers. One, the NameNode, has a book in which it says which block's lying where. She doesn't cook at all. The others, the DataNodes, have the blocks, and hand them out when somebody asks.
+N018 · In this kitchen there are two kinds of helpers. One, the NameNode, keeps a list that says which block is on which machine. She doesn't cook at all. The others, the DataNodes, have the blocks, and hand them out when somebody asks.
 > 3 C: "NAMENODE: the BOOK, which block is where · DATANODES: hold the BLOCKS, serve reading and writing"
 
 N019 · Now test this—it's a favourite exam question. A customer's photo has to be read. Who gives the block out, the NameNode or a DataNode?
@@ -117,7 +117,7 @@ N031 · You know E-T-L, extract, transform, load. That's the way of the bottle. 
 N032 · E-L-T.
 > 4 C: "ELT: LOAD raw, TRANSFORM later"
 
-N033 · All the camera pictures of the dryers, nobody knows yet for what. The yearly figures for R-B-I. Lake or bottle?
+N033 · All the camera pictures of the dryers, and nobody knows yet what they'll be good for. The yearly figures for R-B-I. Lake or bottle?
 > 4 C: "raw camera pictures = ? · yearly figures for RBI = ?" · H: 6 s
 
 N034 · Lake, bottle.
@@ -135,7 +135,7 @@ N037 · A catalogue. They really say swamp.
 
 ## May the bank go into the cloud?
 
-N038 · A hundred machines of your own are expensive, and most days they'd stand around. You can rent them. By the hour, from a large supplier. That's the cloud.
+N038 · A hundred machines of your own are expensive, and on most days they'd have nothing to do. You can rent them. By the hour, from a large supplier. That's the cloud.
 > 5 C: "CLOUD: rented computing · more when needed, pay for what you USE"
 
 N039 · Swathi's boss is afraid. Our customers' accounts in somebody else's house? Never. And the new fraud program needs a hundred machines, but only on festival days. What would you do?
@@ -187,7 +187,7 @@ N052 · Velocity and variety.
 > 7 C: "VELOCITY · VARIETY"
 
 N053 · Two. Everything goes unsorted into one store, and is only put in order when somebody needs it. What's that called, and is it E-T-L or E-L-T?
-> 7 C: "Q2. = ? · ETL or ELT?" · H: 6 s
+> 7 C: "Q2. = ? · ETL or ELT?" · H: 8 s
 
 N054 · A data lake, E-L-T.
 > 7 C: "DATA LAKE · ELT"

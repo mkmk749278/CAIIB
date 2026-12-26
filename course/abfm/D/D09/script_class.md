@@ -1,6 +1,6 @@
-# D09 · "Whose Money Is It?" · CLASS EDITION (r1, with cue sheet)
+# D09 · "Whose Money Is It?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r4: 8.5 / 8 / 9 / 9 · Gemini 5 r5: 9 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: D3.1 — venture capital: features, fund structure, hurdle rate, roles in the firm, SEBI rules.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); Charulata, investor (she); see `story_D.md` and `D_status.md`.
@@ -42,7 +42,7 @@ N008 · So venture capital means: experts put money into young, unlisted firms w
 N009 · One. High risk and high return. Out of ten firms many die, and one or two must bring back everything.
 > 2 C: "1 HIGH RISK, HIGH RETURN: a few big winners pay for the losses"
 
-N010 · Two. She helps along. She sits on the board, finds a head of sales, rings up customers. An investor who doesn't just pay, but wants to have a say in the product too, what does the exam call that? Active involvement, or silent partnership?
+N010 · Two. She helps the firm. She sits on the board, finds a head of sales, rings up customers. An investor who doesn't just pay, but wants to have a say in the product too, what does the exam call that? Active involvement, or silent partnership?
 > 2 C: "2 board seat, say in strategy, finds people and customers = ?" · H: 5 s
 
 N011 · Active involvement. In the office they say, smart money.
@@ -75,7 +75,7 @@ N018 · On Charulata's wall hangs a list with nine names. A pension fund, an ins
 N019 · Limited, because their risk is limited. They can lose what they promised, and no more. And in return they keep out of it. They don't choose any firms and don't sign any contracts.
 > 3 C: "LP: PASSIVE · loses at most what it COMMITTED"
 
-N020 · And who chooses? That's the general partner. That's Charulata's firm. It puts in a little itself, manages the fund, and is responsible for it.
+N020 · And who chooses? That's the general partner. That's Charulata's firm. It puts in a little itself, one to five per cent, and the nine on the list put in the rest. It manages the fund, and by the book its liability is unlimited.
 > 3 C: "GENERAL PARTNER ( GP ): manages, decides, puts in 1% to 5% · unlimited liability"
 
 N021 · In India the form is different, mostly a trust or an L-L-P. But the two roles are the same, and the exam asks for the roles.
@@ -144,7 +144,7 @@ N039 · The European. And in the American, what if he's already been paid, and t
 N040 · Now to the four desks. Yazhini has had four mails in a week, from four people, and she doesn't know whom she has to convince.
 > 5 C: "4 ROLES in a VC firm → who decides?"
 
-N041 · At the first desk sits a young woman straight from college. She reads two hundred presentations a month, calculates, and sorts out. Analyst.
+N041 · At the first desk sits a young woman straight from college. She reads two hundred presentations a month, checks the numbers, and throws out the weak ones. Analyst.
 > 5 C: "ANALYST: researches the sector, screens pitches, builds models"
 
 N042 · At the second one a man who worked in a bank for two years before. He goes out and finds firms himself, and he checks everything that you say. That's due diligence. Associate.
@@ -153,7 +153,7 @@ N042 · At the second one a man who worked in a bank for two years before. He go
 N043 · The third one leads the deal. She negotiates the term sheet with you, line by line. That's the principal.
 > 5 C: "PRINCIPAL: leads the deal, NEGOTIATES the term sheet, board observer"
 
-N044 · And behind the plant sits Charulata. She's a partner. She fetches the money from the pension funds, she decides in the committee, and she sits on the board later.
+N044 · And behind the plant sits Charulata. She's a partner. She raises the money from the pension funds, she decides in the investment committee, and she sits on the board later.
 > 5 C: "PARTNER: RAISES money from LPs · final DECISION in the INVESTMENT COMMITTEE · board seat"
 
 N045 · I say what three people do, you say the desk for each. He checks the accounts of Thulir and visits two farmers. She argues about the price. She says yes or no.
@@ -162,7 +162,7 @@ N045 · I say what three people do, you say the desk for each. He checks the acc
 N046 · Associate, principal, partner.
 > 5 C: "ASSOCIATE · PRINCIPAL · PARTNER"
 
-N047 · And there's a guest at the window with a laptop, the entrepreneur in residence, E-I-R. He once founded two firms himself. The house gives him a desk, he advises the others, and thinks about his third firm. When he founds it, Charulata may look at it first.
+N047 · And there's a guest at the window with a laptop, the entrepreneur in residence, E-I-R. He once founded two firms himself. The firm gives him a desk, he advises the others, and thinks about his third firm. When he founds it, Charulata may look at it first.
 > 5 C: "ENTREPRENEUR IN RESIDENCE ( EIR ): experienced founder, hosted by the fund · advises · house gets the FIRST LOOK at the next firm"
 
 N048 · What does the letter R in E-I-R stand for?
@@ -190,7 +190,7 @@ N054 · Kabir says, she gained three hundred percent, divided by four, that's se
 > 6 C: "300% ÷ 4 = 75% a year?" · H: 5 s
 
 N055 · No. Money earns on money, too. For four years you need the fourth root of four, and then you take away one. On your calculator, type four and press the root key twice. How much a year?
-> 6 B: "4 → √ → √ → − 1 = ?" · H: 12 s
+> 6 B: "4 → √ → √ → − 1 = ?" · H: 15 s
 
 N056 · Forty-one point four percent. Check it. One point four one four, multiplied by itself four times, gives four again.
 > 6 B: "√4 = 2 · √2 = 1.4142 · IRR = 41.4% · 1.4142⁴ = 4 ✓"
@@ -210,7 +210,7 @@ N059 · Fourteen.
 N060 · In India SEBI stands at the door of such funds. They're alternative investment funds, category one. A scheme needs at least twenty crore. And an investor puts in at least one crore, unless he's accredited.
 > 7 C: "SEBI, CATEGORY I AIF: scheme ≥ ₹20 CRORE · per investor ≥ ₹1 CRORE ( accredited: no minimum; staff ₹25 lakh ) · closed for ≥ 3 YEARS"
 
-N061 · And the manager must be in it with his own money. Two and a half percent of the fund, or five crore. Whichever is less.
+N061 · And the manager must be in it with his own money, that's called the continuing interest. Two and a half percent of the fund, or five crore, whichever is less.
 > 7 C: "MANAGER'S OWN MONEY: 2.5% of the fund or ₹5 CRORE, the LOWER ( Category III: 5% or ₹10 crore )"
 
 N062 · Charulata's fund has three hundred crore. How much must her house put in?
@@ -231,10 +231,13 @@ N066 · Three more things about angel funds. They may only put money into start-
 N067 · Older angel funds that still have non-accredited investors have time until the end of March twenty twenty-seven to comply. And since July twenty twenty-six they can file their offer document without a merchant banker.
 > 7 C: "funds registered up to 10 Sept 2025: time to 31 MARCH 2027 · placement memorandum: no MERCHANT BANKER needed since 14 July 2026"
 
+N067a · And many old papers still ask what an angel had to own. For a person it was two crore, without counting the house he lives in. For a company, ten crore of net worth. And each put in at least twenty-five lakh. That was the rule until September twenty twenty-five. Today an angel fund takes only accredited investors, and there's no minimum any more. If the options give only the old numbers, tick the old number.
+> 7 C: "OLD (to Sep 2025): person ₹2 CRORE net tangible assets, without the home · company ₹10 CRORE net worth · minimum ₹25 LAKH → TODAY: ACCREDITED investors only, no minimum"
+
 
 ## Water for Vellar
 
-N068 · A case, five marks. Anitha builds pumps that run on sunlight, for three years now. She needs five crore, and has no collateral. A fund with a hundred crore looks at her. Senthilnathan comes from it, he was in a bank for two years, and he checks her books.
+N068 · A case, five marks. Anitha has been building solar pumps for three years. She needs five crore, and has no collateral. A fund with a hundred crore looks at her. Senthilnathan comes from it, he was in a bank for two years, and he checks her books.
 > 8 C: "VELLAR PUMPS: 3 years, ₹5 crore, no collateral · fund ₹100 crore · Senthilnathan checks the books"
 
 N069 · One. Loan or venture capital, which one fits, and why?

@@ -1,0 +1,150 @@
+<title>D12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Three strangers with laptops + Why now? + What they look for + Four answers to a skeleton + Why she thinks of the end already + The two great doors + Four side doors + What's left at the door + Cold fish in Thoothukudi (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "On Monday at half past eight three strangers are standing at the gate. One wants to see the wages. One wants to see the contracts. And the third wants to talk to the cook. Why the cook? asks Yazhini. We pay her in cash, says Kabir quietly, and turns red. Before we let them in, your flat from last time. Forty lakh, ten of your own. Later sold for forty again, with twenty still owed. How many times your own money? Twice. The bank loan got smaller, and you got richer. Today, how an investor looks into a firm, and how he gets out of it again. The second half was asked more than twenty times. Charulata has signed, hasn't she? Nine pages. Yes, but that was the term sheet. It's an agreement about what you'd do if everything's true. Now they check whether it's true. The order is asked, too. First a non-disclosure agreement, a paper that both will keep quiet. Then you present your firm, and talk about the price. Then the term sheet. Then the check, due diligence. And after that? The final contracts, and then the money. The day on which the money comes is called closing. All papers go into a locked room on the internet, the data room. It takes thirty to ninety days. And in that time Yazhini may not talk to any other investor. Kabir is offended. We've got an auditor. He's signed everything. What more do they want? What's the difference? The auditor looks back. Were the books kept by the rules? The investor looks forward. Will this firm still earn that next year, when I'm in it? The first of the three opens the accounts. She doesn't ask how much you've earned. She asks, will you earn it again? Take a firm that shows twenty-five crore of yearly earnings. Three crore of it came from selling a piece of land. Does that come again next year? No. A piece of land is sold only once. So she strikes it out. They'd agreed on eight times the yearly earnings. What was the price before, and what is it now? Two hundred before, a hundred seventy-six now. Three crore less in the books, and twenty-four crore less in the price. And then she finds a letter. Four crore of GST that nobody has paid, from earlier years. That's not a loan. But somebody has to pay it. What does she do with the price? She takes it off as well, like a debt. So altogether, the price comes down by twenty-eight crore. The second one opens the contracts. Who owns how many shares? Is anyone suing you? Are there customers who may leave if the owner changes? And above all, to whom do your ideas belong? Who wrote the program in your camera? he asks. Yazhini smiles. A friend from college, for a weekend and two biryanis. And where's the paper in which he hands it over to Thulir? Quiet. Who owns the program, then? The friend, as long as there's no paper. It's one of the most frequent finds of all. The person who writes it needs to sign it over. The third one rings up customers, without saying who sent him. Would you buy again? How many big customers are there? Suppose two buyers take more than forty percent of everything. Is that good? Dangerous. If one goes, the firm falters. And he talks to the cook, because he also looks at people, wages and safety. Is the provident fund paid? Which of the people mustn't leave? And he checks the program for security gaps. In every firm there's a skeleton somewhere. The question is only what you do then. There are four answers. You pay less. That was the land. Or you say, first put it in order, and only then the money comes. That's a condition precedent, a condition that must be met before. Which one fits the friend with the biryanis? The condition. He signs, then the money flows. Or you buy the firm, and the old owner promises to pay if a hidden claim or penalty comes up later. And so that he really does, a part of the price stays locked with a third party for a year. That's called escrow. And the fourth answer? You walk away from the deal. A court case about a wall is running. It can cost two crore, or nothing at all. Everybody wants the deal all the same. Which answer? The promise, with money locked away. If nothing happens, he gets it back. On the third day Charulata comes herself, and asks Yazhini something odd. She hasn't even paid in, and she says, how do I get rid of you again? She means it seriously. Her fund has an end, after eight or ten years. By then the pension funds want cash and not shares. So she plans the way out before she goes in. An exit strategy, in the exam's words: the last step, in which the investor turns his stake into money. And a pair of sentences from the exam. Such investors have an exit plan from the beginning. The reason: they want to realise their gain by a listing or a sale. Is the second true, but not the reason? Or is it the reason for the first? It is the reason. Both are true. The first door is the famous one, with a bell. The firm goes to the stock exchange, and Charulata sells her shares there. You know the letters. IPO. When everything goes well, the price there is the highest of all. But it's expensive, and the firm must be large and in order. Does she get all her money on that day? No. A part she can sell in the issue itself, offer for sale. The rest is locked for six months, because she isn't a promoter. The second door is quieter. A large maker of farm machines buys Thulir, because its farmers want such a dryer. That's a strategic sale, or trade sale. Why does it often pay more than others? Because the two together are worth more. It has shops in twenty States. And it pays everything at once, on one day. Now the exam's favourite question. Which door is used most? Not, which is the finest. The strategic sale. Some old notes say IPO. Remember, the sale is the most frequent, the exchange brings the highest price. What if nobody rings the bell and no large firm comes? Then there are side doors. The first, another fund buys. One that's larger and has more time. That's a secondary buyout. Who buys decides what it's called. A tractor maker buys Thulir. A larger fund buys Thulir. Which is which? Strategic sale, secondary buyout. The second side door, the shares go back home. The firm itself buys them, that's a buyback. But the Companies Act has a limit. At most a quarter of the paid-up capital and the free reserves. Or Yazhini has to buy them. If I want, says Charulata, you take my shares back. That's a put option, a right to sell. And here's a trap that's only for India. Suppose the investor sits in Singapore. He wants it in writing: in five years you buy my shares, and I get fifteen percent a year, for certain. May he? No. For foreign investors, FEMA says: no assured return. He may get the fair value on that day at most. Otherwise it'd be a loan dressed up as a share. The third side door opens only halfway. It's called dividend recapitalisation. The firm takes a loan and pays it out to its owners as a large dividend. The investor has cash, and still has all her shares. Is she out? No. Only a part of the money is out. And the firm now has the debt. And the last door nobody wants to go through. The firm is finished. You sell the machines, the desks, the name. The investors with preferred shares are paid before the founders. Of one rupee there are perhaps thirty paise left, perhaps none. Sometimes a large company comes at this door and says, I don't want your product, I want your eleven engineers. It buys the firm because of the people. Acquire and hire, mixed into one word, acqui-hire. Six doors. Say them. The exchange, the large firm, the other fund. Back home, the dividend, and the end. The exam often asks which of these a private equity house uses, and the last option is, all of the above. Then you know what to do. One more sum, because many go wrong here. A fund went in with fifty crore of its own. Now the firm earns thirty crore before interest, tax and depreciation, its EBITDA. Somebody pays eight times that. How much is the firm worth? Two hundred forty. Does the fund get that? First the debt. Sixty crore. But the firm still has ten crore of cash of its own. So how much debt is it really, and what's left for the owners? Fifty net debt. A hundred ninety for the owners. And compared to the fifty crore the fund put in, how many times its money is that? Three point eight times. Check it backwards. Three point eight times fifty is a hundred ninety, and fifty of debt, that's two hundred forty again. A case, five marks. Janaki has cold stores for fish in Thoothukudi, Vaigai Cold Chain. A foreign fund wants to come in. The books say, fifteen crore a year, and the price is ten times that. Murali checks. He finds two crore from an insurance that paid only once. And three crore of old GST. One. How much is the firm worth now, by its yearly earnings? A hundred thirty crore, instead of a hundred fifty. Two. How much less do the owners get altogether? Two crore less a year, times ten, is twenty. And the old GST on top. Twenty-three crore less. Three. The program for the temperature was written by an outsider, without a signature. What's the right answer? A condition before closing. First his signature, then the money. Four. The fund wants the right to give the shares back to Janaki, with fifteen percent a year guaranteed. May it have that? Not allowed. Fair value at most. Five. Years later, twenty-five crore a year, ten times, forty crore of net debt. The fund had put in seventy. How many times its money? Two hundred fifty, less forty of debt, two hundred ten crore. By seventy, that's three times."}]}, {"file": "part_2.mp3", "section": "The quick round + The friend signs (N073–N088)", "turns": [{"speaker": "Teacher", "first": "N073", "last": "N088", "text": "Six short ones. One. In which stage do you check, before or after the term sheet? After. Two. Instead of locking money away in escrow for the seller's promises, the parties can buy a special policy called representation and warranty insurance. Who would like that more, the seller or the taxman? The seller. He gets his whole price at once. Three. How long are shares locked after a listing, for those who aren't promoters? Six months. Four. An investment house sells the firm to its own new fund, which door is that? That is still the third door, a secondary sale from one fund to another. Five. A buyback, up to how much? Twenty-five percent of capital and free reserves. Six. Who's paid first when a firm is wound up, preferred investors or founders? The preferred investors. The friend came on Thursday. He signed, and for that he got a third biryani. Before you go: what did they look for, what do you do with a skeleton, and which doors lead out? They look whether it lasts, whose it is and whether everything's been paid. Then you pay less, or it's repaired first. Or the seller promises, or you go. And there are six doors, of which the sale is used most. Open one drawer at home today. Which paper would a stranger ask you for, and you don't have it? The money came on the Friday after that. Ten crore. Charulata was the last to leave the workshop, and she stopped in front of the dryer. This little camera, she said. You say that it learns. How does it do that, actually? Yazhini opened her mouth and shut it again."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

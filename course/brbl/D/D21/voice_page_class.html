@@ -1,0 +1,150 @@
+<title>D21 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D21 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D21/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Feet on the chair + What he may see + How votes are counted + Three to one + A few make it move + Rights of one class + What he owes + Pepper in Sirsi + The quick round + Feet on the floor (N001–N095)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N095", "text": "So, says Mr. Pinto, with his feet on Raghu's best chair. Now a part of this belongs to me. Show me everything. The recipe, the bank book, your wage. Raghu looks at Mr. Sadashiva for help. A member's not the boss. The board leads the company. But a member isn't nobody either. Today it's about what he may see, what he may decide, and how a few small ones can make a big one move. May he read the register of members, and take notes? And does he have to pay for it? He may, and it's free of charge, during working hours. A stranger may see it, too. But he pays, at the most fifty rupees. And the minutes of the general meetings, may he read them too? Also for nothing, at least two hours on each working day. And the recipe? And what the board said to each other? No. That's for the management. He gets the accounts, checked by an auditor. They must reach him twenty-one days before the annual general meeting, the AGM. All those books lie at the registered office. Half the members live in Mangaluru, and they'd like to have the register there. That's allowed, by a special resolution, if enough of the members live there. Must it be more than a half, or is more than a tenth enough? A tenth. Now to the voting. First they raise their hands. Nagaveni has six thousand shares, Mr. Pinto a hundred. How many votes has each of them there? One each. A hand's a hand. Nagaveni doesn't like that. So she demands a poll. There it goes by shares. Who may demand one? The chairman, or members with a tenth of the votes. Or with shares worth how much? Five lakh. Mr. Pinto can't come on Sunday. He sends his driver, with a paper. What's he called? A proxy. Does the driver have to be a member? No. And now the trap. May the proxy speak? May he raise his hand? He can't speak, and he can't raise his hand. He can only vote on a poll. And one driver can't come for everybody. For how many members at the most, fifty or a hundred? Fifty. And how early can the company ask for that proxy paper? At most forty-eight hours before the meeting. A company's a member as well. It doesn't send a proxy. It sends a representative, by a board resolution. May that one speak? Yes. He counts as if he were the member. Whoever has preference shares normally doesn't vote. But if his dividend has stayed unpaid for long enough, he votes on everything. How long is that, one year or two? Two years. And somebody who still owes money on his shares? The articles may take his vote away. An ordinary resolution needs more than half. And for a special resolution, under section one hundred fourteen, how many times the votes against must be in favour? Three times. So with a hundred twenty votes, ninety are for it, and thirty against. Enough? Ninety. Exactly enough. Eighty-eight for, thirty-two against? Three times thirty-two is ninety-six, so eighty-eight is not enough. No. And a second condition that people forget. The notice, the letter that calls the members to the meeting, has to say something about this vote. What? That it's to be a special resolution. Do those who stay at home count? No, only votes that were given. The chairman says, passed, and it's put in the minutes. Is that final? It is conclusive evidence: final proof. By contrast, the register of members is only prima facie evidence, meaning accepted until proved otherwise. And if the board doesn't call any meeting? Mr. Pinto and two friends want one now, and not next year. How many votes must they have together, a tenth or a quarter? A tenth. Then the board has twenty-one days to call it, and it must take place within forty-five. And if the board does nothing? They call it themselves, within three months. And the company pays. Once more, mixed up. Forty-five days, three months, twenty-one days. Which one's for what? Within forty-five days the meeting's held. Within three months they do it themselves. And within twenty-one days the board must call it. And if the big ones are really treating the small ones badly? Do they go to the Registrar of Companies, or to the National Company Law Tribunal? The Tribunal. Tengina has equity and preference shares. The board wants to vary the rights of the preference shareholders. How many of that class must agree, a half or three quarters? Three quarters of that class. And if some still say no? If they've got a tenth, they may go to the Tribunal, in twenty-one days. And now the other side. What does Mr. Pinto owe the company? Only what's unpaid on his shares. If it's all paid, nothing. He pays in advance, more than's been called. Does he get more votes for that? Not until it's called. He's sold his shares, and eight months later the company's wound up. The buyer can't pay. Can they come back to him? Yes, up to one year. For debts from his time. One last duty. Sometimes the name in the register isn't the real owner. The shares stand in the driver's name, and belong to Mr. Pinto. Must only the driver declare that, or both of them? Both of them, within thirty days. Otherwise Mr. Pinto can't claim any right from these shares. And an individual who indirectly holds ten per cent or more has to declare it too. He's called a significant beneficial owner. And whoever pretends to be the owner of somebody else's shares goes to prison. For one year at least, and up to three. A case, five marks. In Sirsi, a company deals in pepper. Ganapathi has twelve per cent of the votes. One. Can he demand a meeting alone? Yes. Two. The board's silent for twenty-one days. What can he do? He calls it himself. Three. A special resolution. Two hundred ten for it, seventy against. Has it passed? Two hundred ten. Passed. Four. His son comes as a proxy, and wants to make a speech. May he? He cannot. Five. He'd like to see the register. What does it cost him? Nothing. Six short ones. One. The section for the special resolution? A hundred fourteen. Two. A proxy votes only on? A poll. Three. On a show of hands, how many votes per member? One. Four. Accounts, how many days before? Twenty-one. Five. Who runs the daily business, the members or the board? The board. Six. How long's a past member liable? One year. Mr. Pinto takes his feet down. I may ask, he says, but I cannot command. Raghu passes him the biscuits. Tell me what he may see, and how votes are counted. Then the special resolution, and how a few get a meeting. He may see the register and the accounts. One hand's one vote. On a poll it goes by shares. Special means three to one. And a tenth can call a meeting. Take a housing society or a club you belong to. Would the last decision there have got three to one? The biscuits sell. In Bengaluru, in Chennai, in Pune. We need two crore, says Raghu, for a real factory. And no bank gives us that. No offence, Priyanka. Mr. Sadashiva says slowly, then you'll have to ask the whole country."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

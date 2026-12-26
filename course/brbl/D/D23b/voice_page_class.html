@@ -1,0 +1,150 @@
+<title>D23b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D23b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D23b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Mrs. Fernandes wants to know + The very first ones + How old? + The big meeting + Who stands up? + Somebody from outside + Tiles in Karkala + The quick round + Standing up (N001–N098)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N098", "text": "For ever? asks Mrs. Fernandes again. She was a headmistress for thirty years, and she doesn't let go of a question. Nobody's there for ever, says Mr. Sadashiva. Every year some of you have to stand up. Who chooses them? How old may they be? And who stands up when? There's a sum in it that the examiner likes, and a big yearly meeting that he asks about with five questions at once. On the first day there's been no meeting yet. Are the first directors the ones whose names are in the articles, or does the biggest shareholder pick them? Those whose names are in the articles. And if there are no names in there? Then it's the people who signed a certain paper on the day of the birth. Which paper? The memorandum. So whoever signed the memorandum is a director at first. And after that, who normally chooses them, the board or the members? The members, in the general meeting. They'd like to choose Raghu and Kavya in one go, with a single vote. May they? Only if nobody at all is against doing it like that. Before that each one needs a number of his own, for life. It's called DIN, Director Identification Number. And his written yes has to be with the Registrar within thirty days. Kavya's nineteen. May she sit on the board? For ordinary directors the Act has no age at all. But she makes a contract, so how old at least? Eighteen. But for the one who runs it all day, the managing director, the whole-time director, the manager, there are two numbers. From what age, and up to what age? Twenty-one, and seventy. Is seventy a wall? No. With a special resolution, and reasons for it. And one that doesn't work there daily, in a listed company, may sit there up to what age without this resolution? Seventy-five. Once more. Seventy-five and seventy. Which one's for the whole-time director, and which for the non-executive one? Seventy for the whole-time director, seventy-five for the non-executive director in a listed company. The members choose in the annual general meeting, the AGM. The financial year ends on the thirty-first of March. How many months later at the most must it be held? Six. So by the end of September. And the very first one of a new company? It gets a little longer than six months. Nine, or twelve? Nine. And from one to the next, at the most? Fifteen months. Last year's was on the tenth of May. This year they want the twentieth of September. All right? In the six months, yes. But it's more than fifteen months. So no. By the tenth of August. The Registrar may give them more time. How much? Three months. But not for the first one. Which kind of company doesn't need this meeting? The one-person company. How many days before the meeting must the notice go out, fourteen or twenty-one? Twenty-one days. And how many must be there, so that the meeting counts? That's the quorum. In a private one two. In a public one it goes by the number of members. Up to a thousand members, is it five or fifteen? Five. Up to five thousand members fifteen, and above that thirty. Do people with a proxy count? No. Only whoever's there in person. Tengina has three thousand members. How many then? Fifteen. After half an hour there are only nine. Does the meeting go on with nine, or is it put off? The meeting's put off to the same day of the next week. Four routine items are always on the table as ordinary business: the accounts, the dividend, appointing directors in place of those retiring, and the auditor. Everything else is special business. Now the sum. In a public company, at least two thirds of the directors must be liable to retire by rotation. Before you count, you take away the independent ones. Twelve directors, three of them independent. How many are left? Of them two thirds? Nine, and of those six. And each year a third of these six stands up. How many? Two. And if it's seven that take turns? Or eight? You take the nearest number. Two, and three. Which two of the six? Those who've been there longest. And if two came on the same day, they draw lots. May they be chosen again? They may. They didn't fill Raghu's seat at the meeting. The meeting's put off for a week. They forget it again. Is he out, or does he stay? Then he counts as chosen again. But not if they'd voted against him, or he doesn't want to, or isn't allowed to any more. Now somebody new. Mr. Pinto stands up and says, I'd like to be a director, too. He isn't one of those who are retiring. How many days before the meeting does he have to say it in writing? Fourteen. And he must put down a deposit with it, so that not everybody stands just for fun. Ten thousand rupees, or a lakh? One lakh. He gets it back if he's chosen. And also if he loses, but got more than how much of the votes? Twenty-five per cent. Two thousand votes were given, and he has five hundred ten. Does he get his lakh back? Twenty-five and a half per cent. Yes. And then the company must tell all the others, at least seven days before the meeting. Say the meeting's on the fifteenth. By which day must they know? By the eighth. And note one exception on that deposit: a candidate for independent director does not have to pay the one lakh. A case, five marks, about one meeting. In Karkala, a public company makes tiles. The year ends in March. It has eight hundred members. One. The last day for the yearly meeting? The thirtieth of September. Two. How many have to be present? Five. Three. Fifteen directors, three of them independent. How many take turns, at least? Eight. Four. How many of these stand up? Three. Five. A new candidate wrote ten days before. Is he in time? Too late. Fourteen. Six short ones. One. The first yearly meeting within? Nine months. Two. How old must a managing director be at least? Twenty-one. Three. Who are the first directors if the articles are silent? The subscribers to the memorandum. Four. The deposit of a new candidate? One lakh. Five. Do independent directors go by rotation? No. Six. The longest gap between two yearly meetings? Fifteen months. So one day I'll have to stand up, too, says Raghu. And they'll choose you again, says Nagaveni. If you're good. Tell me who chooses, the ages, the three times for the meeting, and the sum with the thirds. The members choose. Twenty-one to seventy for whoever runs it, seventy-five for the non-executive ones in a listed company. Six months, the first time nine, and never more than fifteen. Two thirds take turns, and of them a third goes. When does your own bank have its yearly meeting? Count, is it inside the six months? In August Mrs. Fernandes flies to her daughter in Canada, for five months. And in the same week a director resigns. Two empty chairs, says Raghu. And the next annual general meeting is a whole year away."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

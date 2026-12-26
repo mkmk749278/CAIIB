@@ -1,0 +1,150 @@
+<title>D10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "It's quiet on the line + The big and the small promise + The buyer may be kind + What's promised though nobody says it + The words on the sack + Let the buyer beware + Now the other side: who doesn't get his money + Stop the lorry + Sold a second time + Pumps in Bidar + The quick round + Best ball, this time (N001–N111)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N111", "text": "You should've looked, says the trader. Kavya bites her lip. She'd seen the top layer, and that was beautiful. He's even got an old rule on his side, a Latin one, caveat emptor. Let the buyer beware. It stands in section sixteen. But on the sack it says best ball copra, and there's a sticker on it as well, weight guaranteed. What's worth more, the rule or the words on the sack? Today it's about promises. Some are so big that you may send everything back. Some are small, and there you only get money. And after that we change sides, and ask what a seller can do who isn't paid. You order a white van for deliveries. What comes is a white motorcycle. You order a van with a radio, and the radio's dead. Do you send both back? The motorcycle, yes. For the van you'd be told, we'll repair the radio. A promise on which the whole contract hangs is a condition. A promise that only stands beside it is a warranty. Collateral, that means, standing at the side. Your exam loves this word. A condition's broken. You may cancel the contract, send the goods back, and claim damages on top. And if a warranty's broken? Only damages. No sending back. Now a trick. In the contract it says, warranty: the engine's from this year. But for you the whole purchase hung on it. Does the name decide? It's still a condition. The name doesn't decide. And the day of payment? He pays on the fifth instead of the first. May the seller cancel the whole contract? As a rule, no, unless it was agreed so. Best ball copra was promised, and Nagaveni can sell the broken stuff to the soap factory. She'd rather keep it, and pay less. May she? She may. She makes a warranty out of a condition. And the other way round, a condition out of a warranty? Never. And sometimes she's got no choice. It was all one lot, she's taken it, and has already pressed some of it. May she still give the rest back? No. Now only money's left. So what should Kavya do before she takes something in? Open the sack. When a buyer keeps the goods, she may deduct the damages straight from the price. And if it's larger than the price? Then she can sue for the rest on top. There are promises that come along by themselves, in every sale. First. The seller has the right to sell the goods at all. If the pump's stolen, do you get your whole money back? Yes. For that's a condition. Second. You've bought a cow, and every week somebody's standing at the gate and wants to take her away. You were supposed to have her in peace. Third. You buy a used van, and then it turns out the bank's still got a charge on it, and nobody told you. The first was a condition. And these two? Quiet possession, and no hidden charge. Warranties. That's exactly what's asked. Once more from memory. Right to sell, quiet possession, hidden charge. Which are conditions, and which are warranties? Condition, warranty, warranty. Best ball copra. That's a description. And what's described has to be what's inside. And if there was also a sample, a handful on the table? The sacks are exactly like the handful. But neither of them's best ball. Is that enough? No. It has to match both. With a sample three things are promised. The heap's like the sample. You're given time to compare. And there's no fault hidden that nobody could see. So who's right on the telephone, the trader or Kavya? Kavya. She may send it back. And yet the trader hasn't invented his rule. You walk through a market and buy a horse. The seller doesn't tell you that it bites. Does he have to? No. The seller needn't tell you unpleasant truths. You've got eyes. But then come the exceptions. You say, I need a rope for a well of forty metres. You trust his knowledge, and he deals in ropes. It breaks at twenty, so the seller is responsible because you relied on his judgment. And if you say, give me that brand there, Hercules, no other? Then no. You've chosen for yourself. Second. You buy from a dealer, by description. Then it has to be of merchantable quality, good enough to be sold as such. Suppose you looked at a bowl before you bought it, and overlooked a crack as long as a finger. Can you still complain? Not about that. You ought to have seen it. And third, an implied promise can come from the usual custom of that trade. There's a guarantee card with it, for one year. Does that wipe out what the Act promises? No, only where the card and the Act contradict each other. May buyer and seller agree that none of these silent promises count? They may. Nagaveni's a seller, too. She's sent soap copra to a factory in Mysuru, and they've paid ninety-nine rupees out of a hundred. Is she an unpaid seller? Yes. As long as anything's missing. And if the cheque comes back from the bank? Unpaid as well. Suppose the ownership's already gone over to the factory. She still has three weapons, and which one she may take depends on where the sacks are. In her shed? On the lorry? In her shed she simply keeps them. That's the lien. For the price, and for storage as well? Only for the price. When? If no credit was given. If the credit's run out. Or if the buyer's become insolvent. She's delivered half of the sacks. Does she keep the lien on the other half? As a rule, yes. And when's it lost? When she hands the goods to a carrier without reserving any right for herself. When the buyer lawfully gets them. Or when she gives it up. She goes to court and gets a judgment for the price. Is it lost then? No. That's the trap. Now the sacks are on the lorry to Mysuru. She hears, the factory's bankrupt. May she turn the lorry round? Yes. Stoppage in transit. And if the factory isn't bankrupt, but only pays slowly? Then no. That's the difference from the lien. How does she do it? She rings the carrier, or takes them back herself. And who pays for the return transport? She does, the seller. How long does the journey last? Until the buyer has them. He refuses them at his gate. Is the journey over? No, they're still on the way. And now you, Priyanka. The factory's got the railway receipt from her, and has pledged it with your bank. You lent in good faith. Can she still stop the goods, although you hold the paper? No. The bank comes first. But she may ask you, take your money first out of his other securities. And if the factory had only sold them on, without a paper, and without asking her? Her right to stop the goods stays. The third weapon. She sells them to somebody else. With goods that spoil she can do it at once. And with all the others, what must she do first? Give notice. A lakh was agreed. She gives notice, and gets only eighty thousand. Who bears the twenty? The first buyer. And if she gets a lakh and fifteen thousand? Hers. Now the same thing, and she forgot the notice. The loss of twenty? The gain of fifteen? She bears the loss. And the gain she has to give to the first buyer. And does the second buyer get to keep the goods? Yes, in any case. Besides rights against the goods, she can also sue the buyer personally. For the price, for damages, for interest. A case, five marks. In Bidar, Zubeda sells ten pumps to Anand for two lakh, on a month's credit. One. They're still in her shop. On the third day he's solvent and wants them. May she keep them? No. She's given credit. Two. She sends them off. Then he's insolvent. What can she do? Stop them on the way. Stoppage in transit. Three. He'd already pledged the railway receipt to a bank. Who comes first? The bank. Four. One pump has a scratch, though it was promised, no scratches. Is that a condition? Rather a warranty. Money, no sending back. Five. He asked for a pump for salt water, and she recommended this one. It rusts away. What was wrong with it, in the words of the Act? Not of good quality, or not fit for the purpose? Not fit for the purpose. Six short ones. One. Which section's caveat emptor? Sixteen. Two. The promise beside the main purpose, or in the words of the exam, the collateral stipulation? Warranty. Three. Which year is the Sale of Goods Act from, nineteen thirty or nineteen thirty-two? Nineteen thirty. Four. The lien secures which money? The price. Five. Is quiet possession a condition? No, a warranty. Six. Can you treat a broken condition like a warranty? Yes. On Friday a lorry stops in the yard, with new sacks. Kavya opens every one, right down to the bottom. Tell me the big and the small promise, the three that nobody says, and the three weapons of the seller. At the big one you may send it back, at the small one you only get money. Right to sell, peace, no hidden charge. And the seller keeps, stops, or sells again. Which guarantee card's lying in your drawer? Read what it promises you. Is the promise big or small? Kavya's worth her weight in gold, says Nagaveni. And I can't do it alone any more, the oil, the soap, the shop in town. What about my brother? He'd put in money. We'd share. She looks at Mr. Sadashiva. Do I need a company for this?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

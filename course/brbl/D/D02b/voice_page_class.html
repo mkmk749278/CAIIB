@@ -1,0 +1,150 @@
+<title>D02b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D02b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D02b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Four thousand on the counter + First him, then you, then the calendar + A new promise for the old one + Money that isn't yours + What does a broken word cost? + Prison for debts? + Coconuts in Bantwal + The quick round + On the old one (N001–N078)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N078", "text": "Forty notes of a hundred, with a rubber band round them. Raghu's long gone. He's got two loans here. One's old, so old that the bank can't even sue him for it any more. And one's new. Priyanka would love to put it on the old one. May I? she asks. Who decides what a payment's for? There are three steps, and every bank runs into them every day. After that we'll see who has to give something back without ever having promised anything, and what a broken promise costs. The first word belongs to the one who pays. If Raghu says, that's for the new loan, what does Priyanka do? What he says. Even if she'd like it differently. He can also show it without words. If the new instalment's exactly four thousand and it's due today, then it's clear. But here, Raghu has said nothing: as good as telling the bank, put it wherever you like. Now the second word belongs to the bank. May it take the old one, for which it can't sue any more? Yes. It just must not be an unlawful debt, that is all. And if nobody says anything, neither he nor the bank? Does the oldest debt go first, or the biggest? Then the calendar decides. The oldest debt first. This third step has a famous name in banks. In a running account there's money going out and coming in every day. Every payment in wipes out the oldest payment out. Clayton's rule. Say on the first of the month twenty thousand goes out, and on the fifth thirty thousand goes out. On the tenth, twenty-five thousand comes in. How much of the first one's still open, and how much of the second? Nothing of the first. Of the second, twenty-five thousand. Two debts of the same day, six thousand and three thousand. Three thousand comes in, and nobody says anything. Is it divided half and half, or by their size? And how much goes to each? By their size. Two to one. Two thousand and one thousand. So, whose word comes first, second and third? The payer, the bank, the calendar. Now, what if instead of paying off an old loan, both sides want to replace it? Raghu and the bank sit down, tear up the old loan, and sign a new one with a longer time. Both sign. Does the old one still count? No. That's called novation. And if only the bank writes a letter, from today your interest is higher? Does that count? No. It takes everybody who's in it. A creditor may also be generous. He may waive part of the debt, give you more time, or accept a cow in place of money. Does he have to get something in return, or may he simply do it? In India he may simply do it. One more quick rule on ending contracts: anybody who cancels a contract because he was cheated must give back whatever he got from it. But you remember for whom that didn't apply. Who was it? The minor. Now to people who owe something, and never promised anything. On Monday there are fifty thousand rupees in the milkman's account that nobody sent him. The bank was mistaken. He's promised nobody anything. May he keep it? No. He has to give it back, as if he'd promised to. The law makes a contract here by itself, so that nobody gets rich for nothing. Contract comes from promise, and here nobody promised. So is it a real contract, or only something like one? Only something like one. It's called a quasi-contract. The agreement is missing, but the duty is there all the same. There are a few more of them. Somebody gives rice and medicine to a child whom nobody looks after. Does he get his money from the child in person, or only from what belongs to the child? From what belongs to the child, a field or an account. Never from the child in person. Nagaveni carries her neighbour's sacks indoors out of the rain. He's glad that they're dry, and takes them. She hadn't meant it as a present. Does he owe her something? Yes. And if she'd said, never mind, neighbour? Then no. The tenant pays the owner's land tax, because otherwise the house would be sold. The owner has to give it back. Compare two situations: buying a cow, and sweets delivered to the wrong house. Which one is a quasi-contract? The sweets. Now to the broken promises. A miller sends a broken shaft to be repaired. The carrier's five days late. The mill stands still. The miller wants the profit of these five days from the carrier. But he'd never told him that he's got only this one shaft. Does the carrier have to pay the lost profit? No. He only pays for what usually follows from it, and what both knew. For a loss that nobody could see coming, he pays nothing. And the one who has the loss can't just sit there with folded arms. If he can get a shaft in the next street, he has to. Nagaveni's written into a contract, whoever doesn't deliver pays fifty thousand. The other one doesn't deliver. She's really lost eighteen thousand. Does the court give her the whole fifty, because it's written there, or a reasonable sum? A reasonable sum, and never more than the fifty. The number's a ceiling, not a price. The same for the extra interest that you write in for late payers. There's an exception. Somebody stands bail for a prisoner, and the man runs away. A part, or the whole sum? The whole. There, the bond is for a public duty, so the whole amount can be taken. And the last question. A man owes the bank money, and even the court has said so. He still doesn't pay. Can he go to prison for it? A bank in Cochin wanted that, and in nineteen eighty the case went up to the Supreme Court. Jolly George Verghese. He'd once been rich. Now he had nothing. May he go to prison for his debt? No. Being poor's no crime. Only somebody who could pay and doesn't want to, or who cheats, can be sent to prison. A trader has eight lakh in the bank, and laughs at the judgment. A tailor's shop has burnt down. For whom's prison possible? For the trader. A case, five marks. In Bantwal, Shantala owes the bank three separate debts: twelve thousand from January, ten thousand from March, and eight thousand from May. In June she sends fifteen thousand, without a word. Lokesh at the bank forgets to write down anything. One. What's still open of the January and March debts? January's paid. Of March, seven thousand is still open. Two. Suppose she'd written, for May. Which instalment would've been paid? Then May would've been paid, whatever Lokesh wanted. Three. In July the bank pays her twenty thousand of somebody else's by mistake. What's her duty to return it called? Quasi-contract. Four. A dealer doesn't deliver coconuts. In the contract it says, thirty thousand for a breach. Her loss is nine thousand. What does she get? A reasonable sum, thirty at most. Five. Bank and Shantala make a new contract with a new date, both sign. The old one? It's over. Novation. Six short ones. One. In a running account a payment in wipes out what? The oldest debit. Two. Whose rule's that? Clayton's. Three. The payer says nothing. Who's next to decide? The bank. Four. Food for a child without parents, who pays? The child's property. Five. Loss that nobody could think of. Is it paid? No. Too remote. Six. May you go to prison only because you're poor? No. Priyanka writes the four thousand onto the old loan, as she's allowed to. Before you go: the three steps, one contract that isn't one, and the ceiling in a clause. The payer, the bank, the calendar. A quasi-contract. And the clause's a ceiling, the court gives what's reasonable. Look at your last three transfers. Did you say each time what it's for? On Saturday Raghu's back, with a cousin from Gubbi. He'd like to have a loan. And Raghu puts his hand on the cousin's shoulder and says a sentence that's ruined whole families. If there's a loss, I'll stand for it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

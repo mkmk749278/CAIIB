@@ -1,0 +1,150 @@
+<title>D35b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D35b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D35b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "An inspector with a notebook + Three years, nearly always + One that's gone, and one for life + Things only a few may touch + Prison became money + The one with the notebook + The cheque that became a picture + A hostel in Hosadurga + The quick round + Paper after all (N001–N085)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N085", "text": "On Tuesday Inspector Bano comes, with a notebook made of paper. That can't be hacked, she says. She's got a name already. The man sits in a room in the next town, twenty-two years old, and he's locked eleven shops. How many years does he get? Today it's about penalties and prison terms under the Information Technology Act. Only a few of them are really different, and one is for life. And at the end you'll see why your cheques, Priyanka, don't travel any more, though they still arrive. You know section forty-three, for damages. If he does the very same things dishonestly or in order to cheat, it becomes a crime. That's sixty-six. How many years at the most? Three. Or a fine of up to five lakh, or both. Somebody changes the program itself, the source code. Sixty-five. Also three years, and up to two lakh. Now three little letters, that you see in the bank. Somebody uses your customer's password. That's stealing an identity, sixty-six C. Somebody uses a phone or a computer and says, I'm from your bank. That's cheating by pretending to be somebody, sixty-six D. How much for both? Three years again, and up to one lakh. Somebody buys a phone that he knows was stolen. That's sixty-six B. So now all three. Pretending to be the bank. A stolen phone. A stolen password. Which letter for each? D for the false bank, B for the phone, C for the password. And secret pictures of somebody's body, without consent? Three years as well, and up to two lakh. Spreading indecent things is punished too, three years the first time, and more if it's about children. And section sixty-six A, for offensive messages. May the police still use it today? No, it's gone. The Supreme Court struck it down in twenty fifteen, and in twenty twenty-three it was taken out. And the letter F. Somebody attacks the power stations of the country by computer, to spread terror. How long for that? For life. It's the only one in this Act. Some computers are so important that the country would stand still without them. Electricity. Payments. The Government can declare them protected. Who may go in there? Only somebody whom the Government has allowed in writing. And somebody who only tries to go in without permission? Even for that there's up to ten years of prison. There's a team for the whole country that looks after attacks. It's called CERT-In. Your bank's been attacked. Is it enough to tell the police, or must this team know as well? This team as well. Every attack is reported to CERT-In. And whoever refuses to give CERT-In the information it asks for? Up to a year of prison, or a fine of up to one crore. The Government may have messages read, or a website blocked, for the safety of the country. Whoever doesn't help there? Seven years. Now match each one to its prison term. Password theft. Protected system. Terror. Refusing to help read a message or block a site. How many years each? Three, ten, life, seven. And here again the old books are dangerous. For some things there was prison, and since November twenty twenty-three there's only a penalty. A company gives out customers' data against the contract. What does that cost today? Up to twenty-five lakh. And an officer who tells others what he's read in secret under this Act? He pays up to five lakh. No prison any more. May Mrs. Bano investigate this at all? Must one be a deputy superintendent for that, or is inspector enough? Inspector's enough. In old books it says deputy superintendent. In a public place like a cyber cafe, she may even search and arrest without a warrant. Remember one line, three years of prison. From three years on, the police may arrest without a warrant. That's called cognizable. And up to three years, there's a right to bail, that's bailable. Now an offence with exactly three years. May she arrest without a warrant? And does he get bail? Yes, and yes. Can they settle it in court, with a sum of money, or is that never allowed? They can. But not the second time, and not if it's against a woman or a child. And the computer that he did it with? Does he get it back, or is it taken away? It's taken away. And if a company did it? Then whoever's in charge is liable, unless he didn't know it or was careful. Now let us see how the I-T Act works at your branch counter. Nagaveni hands in a cheque from Bengaluru. Does the paper travel there? No. The cheque's stopped here, that's called truncation, and only a picture of it goes on its way. Is the picture a cheque before the law, or only a copy of one? It's a cheque. And so is an electronic cheque created on a computer screen. The bank in Bengaluru finds the picture strange. What may it ask for? The paper itself. And who keeps the paper after it's paid, the bank in Bengaluru or yours? Yours. The collecting one. So who has to check first whether it's forged? Your bank again, the collecting one. And if the picture says fifty thousand and the paper says five? Is that a slip of the pen, or a material alteration? It counts as a material alteration. How the I-T Act applies to cheques is laid down by the Government. After asking whom, the Reserve Bank or SEBI? The Reserve Bank. And when this Act came, it changed four other Acts. The Evidence Act, the Penal Code, the Bankers' Books Evidence Act. And the RBI Act. A case, five marks. In Hosadurga, Vinay uses the password of Rosy, who lives in the same hostel, and shops with it. One. Which section? Sixty-six C. Two. How many years at the most? Three. Three. Which rank must the police officer have at least, who investigates it? An inspector. Four. Then he tries to get into the computer of the power grid, which is protected. How many years can that bring? Up to ten years. Five. Rosy's cheque from Chennai comes as a picture. Who keeps the paper? The bank that collected it. Six short ones. One. Cyber terrorism? Up to life. Two. Hacking under section sixty-six, how many years? Three. Three. Is sixty-six A in force? No. Four. Who names those who may enter a protected system? The Government. Five. Cheating by pretending to be somebody. Which section? Sixty-six D. Six. Is the picture of a cheque a cheque? Yes. Mrs. Bano shuts her notebook. They got him because of a pizza, she says. He'd ordered it with a stolen password. Tell me the years, the letters, who may investigate, and what happens to a cheque. Three years for nearly everything. Seven for not helping, ten for a protected system, life for terror. An inspector may investigate. And the picture's a cheque, and the paper stays with the bank that collects. Which of your passwords do you use in more than one place? Change one of them. Raghu wants to open a second bakery, and for this he needs a stamp from an office. The papers are all right. The officer lays them on one side, looks out of the window and says, it's hot today, isn't it. And beside the file there's an empty envelope."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

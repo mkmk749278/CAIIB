@@ -51,13 +51,13 @@ N011 · No, he may claim them. What he's earned is his. What he would have earne
 N012 · And if the whole debt's been paid back one day?
 > 2 C: "Debt fully realised → management ?" · H: 5 s
 
-N013 · Then the bank gives back the management. There's one exception. If the bank or the reconstruction company turned debt into shares in the meantime, and now owns the controlling part of the firm. Then it keeps the management.
+N013 · Then the bank gives back the management. There's one exception. If the bank or the reconstruction company turned debt into shares in the meantime, and now holds the controlling shares, it keeps the management.
 > 2 C: "RESTORED to the borrower · except: debt → shares, CONTROLLING INTEREST"
 
 
 ## A paper from the tax office
 
-N014 · Before we move to Shivappa's complaint against the bank, remember one quick CERSAI check that Fathima always does before taking action on a property. It protects a bank from surprise claims on a property. The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
+N014 · And before the bank puts its glue on any property, Fathima looks into the CERSAI register. Is there perhaps somebody else who has a claim on it? The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
 > 3 C: "ATTACHMENT → CENTRAL REGISTRY, Form I · TAX OFFICE: nil · COURT decree-holder: ₹50, from ₹5 lakh ₹100 · claim ₹3 lakh → ?" · H: 6 s
 
 N015 · Fifty rupees.
@@ -66,7 +66,7 @@ N015 · Fifty rupees.
 
 ## Two rooms, one old law
 
-N016 · Back to the letter. The room in which one complains is called the Debts Recovery Tribunal, D-R-T. One floor higher there's the Appellate Tribunal, D-R-A-T. These rooms have been there since a law of nineteen ninety-three. So can SARFAESI have built them?
+N016 · So much for the bank's side. Now to Shivappa's letter, and where he can go with it. The room in which one complains is called the Debts Recovery Tribunal, D-R-T. One floor higher there's the Appellate Tribunal, D-R-A-T. These rooms have been there since a law of nineteen ninety-three. So can SARFAESI have built them?
 > 4 C: "DRT and DRAT: created by SARFAESI?" · H: 5 s
 
 N017 · No, that one's from two thousand two. The law that built them is called the Recovery of Debts Act. In it, the first room is in section three, the upper one in section eight.
@@ -93,7 +93,7 @@ N022 · And now the number that was asked eight times. The door stays open for f
 N024 · The twenty-fifth of July.
 > 5 B: "25 JULY"
 
-N025 · And money for the first room? Think of Mardia Chemicals. The old rule wanted seventy-five per cent of the debt before anybody listened. What became of it?
+N025 · And must he deposit money before the tribunal listens? Think of Mardia Chemicals. The old rule wanted seventy-five per cent of the debt first. What became of it?
 > 5 C: "Deposit at the DRT: old 75% → ?" · H: 6 s
 
 N026 · It was struck down. So today he pays only the fee, and deposits nothing.
@@ -108,14 +108,14 @@ N028 · There's no limit at all—no minimum amount, and no maximum amount. The 
 N029 · And not only the borrower may come. Who else is hurt, when the bank takes over a house? Name two.
 > 5 C: "ANY PERSON aggrieved: borrower, …" · H: 8 s
 
-N030 · Anyone who's hurt by the step. A tenant, or a guarantor like the aunt who gave her house as security. Only the fee may be a different one for them.
+N030 · Anyone who's hurt by the step. A tenant, or a guarantor like the aunt who gave her house as security.
 > 5 C: "ANY PERSON aggrieved · different fee possible"
 
 
 ## Which city?
 
-N031 · There's such a tribunal in Bengaluru, and in Hyderabad there's one too. The mill's in Raichur. Where may he go? Where the bank's action happened, or where the property is located. And a third one's possible as well. Think of his account. Which place is the third?
-> 6 C: "DRT of: 1 cause of action · 2 the secured ASSET · 3 the ? that keeps the account" · H: 6 s
+N031 · There's a Debts Recovery Tribunal in Bengaluru, and one in Hyderabad. The mill's in Raichur. The law gives him three places to choose from. The tribunal for the place where the bank took its step. The one for the place where the property is. And the third one? Think of his account.
+> 6 C: "DRT of: 1 cause of action · 2 the secured ASSET · 3 the ? that keeps the account" · H: 7 s
 
 N032 · Where his branch is.
 > 6 C: "3 the BRANCH"
@@ -123,13 +123,13 @@ N032 · Where his branch is.
 N033 · And if somebody lives in Srinagar? Older books say he has to go to the district judge. Where does he go today?
 > 6 C: "JAMMU AND KASHMIR: old: DISTRICT JUDGE → today ?" · H: 5 s
 
-N034 · Just as everywhere, the Debts Recovery Tribunal. The special rule has been gone since twenty twenty.
+N034 · Just as everywhere, the Debts Recovery Tribunal. The special rule ended in twenty twenty.
 > 6 C: "DRT, then DRAT ( since 18 March 2020 )"
 
 
 ## Case: Yadgir Fort Bank
 
-N035 · Five marks from Yadgir. Chandrakala bakes bread, her loan is three lakh. On the fifth of August, Yadgir Fort Bank took possession of her bakery. She's got a tenant upstairs, Devaraj. In the newspaper an adviser says, below twenty lakh, nobody may go to the tribunal, and you must first deposit three quarters.
+N035 · Five marks from Yadgir. Chandrakala bakes bread, her loan is three lakh. On the fifth of August, Yadgir Fort Bank took possession of her bakery. She's got a tenant upstairs, Devaraj. In the newspaper an adviser says, below twenty lakh, nobody may go to the tribunal, and you must first deposit seventy-five per cent.
 > 7 C: "Case · Yadgir Fort Bank · loan ₹3 lakh · possession 5 August · Chandrakala; tenant Devaraj · an adviser: 'not below ₹20 lakh, first deposit 75%'"
 
 N036 · Question one. May she go to the tribunal with three lakh?
@@ -207,13 +207,13 @@ N058 · The secured creditor.
 
 ## Now you answer him
 
-N059 · Write Shivappa his answer, in your head. Where does he go, until when, what does it cost, and what can he complain about?
+N059 · Now answer Shivappa's letter in your head. Where does he go, until when, what does it cost, and what can he complain about?
 > 9 C: "WHERE · UNTIL WHEN · HOW MUCH · AGAINST WHAT → ?" · H: 20 s
 
 N060 · To the Debts Recovery Tribunal. Within forty-five days from the bank's step. Without a deposit, and whatever the size of the debt. And only against the step, not against the letters before it.
 > 9 M: "MANAGEMENT TAKEOVER: 2 newspapers ( 1 English ) · old directors out · creditor appoints · shareholders need its approval · no compensation for office, earned salary yes · restored when paid, except controlling shares | REGISTER: tax attachment Form I, no fee | ROOMS: Act of 1993 · DRT s. 3 = application s. 17 · DRAT s. 8 = appeal s. 18 | 45 DAYS from the measure · deposit nil · no money limit · any person aggrieved | WHERE: cause, asset, branch · J&K too since 2020"
 
-N061 · Next time an angry customer asks you how he can complain about you, tell him. It's the shortest way to being believed.
+N061 · Next time an angry customer asks you how he can complain about you, tell him. He'll trust you more after that, not less.
 > 9 C: "Your task: tell one customer how to complain"
 
 N062 · Savitri writes it all to him, on one page, with the address and the date. Imran reads it and says, you're helping him against us. Yes, she says, and puts the stamp on it.

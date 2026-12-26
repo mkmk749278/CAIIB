@@ -1,0 +1,150 @@
+<title>D07 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D07 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D07/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "On the glass + The same thing, with a purpose + Bailment and pledge side by side + What the bank may keep it for + When she doesn't pay + The van that stays outside + If they weren't hers + Cotton in Davanagere + The quick round + The receipt (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Two gold bangles lie on the glass of Priyanka's desk. They come from Nagaveni's grandmother. She pushes them across, and her hand stays on them a little longer than it has to. Will they still be mine? she asks quietly. You could answer that today. Who owns, who holds? But this time she isn't giving them to be polished. She's giving them so that the bank has something in its hand if she doesn't pay. That's a pledge. In the Contract Act it's one line, section a hundred seventy-two. Pledge is the bailment of goods as security, for the payment of a debt or for a promise. Whoever gives is called the pawnor. Whoever receives is the pawnee. So Nagaveni's the pawnor, and the bank's the pawnee. And now tell her. The bangles are lying in the strong room. Who owns them, who has the possession? They still belong to her. The bank only has them. So what do you need for a pledge? Things that can be moved. That exist already. And that are really handed over. And all of it as security. Suppose Nagaveni wants to pledge forty sacks of copra. They're too heavy for the bank. They stand in a godown in the market. How can she hand them over all the same? She gives Priyanka the key. That's enough. Or a paper that stands for the goods, like the bill of lading for a ship's cargo. That's called a document of title. She only says, the sacks are yours if I don't pay, and she keeps the key. Is that a pledge? No. Without handing over there's no pledge. You leave your watch with the watchmaker. You leave your watch with the bank for a loan. Which one's which? Bailment, pledge. Bailment can have any purpose. Pledge has only one. And there's a second difference. If you never come back, may the watchmaker simply sell your watch? May the bank? The ordinary bailee normally can't. The bank may. Every pledge is a bailment. And is every bailment a pledge? No. One more everyday bank case. A customer takes a loan against his own fixed deposit. In the exam, one option asks: is that an indemnity? No. It's a secured loan, with a lien or pledge on the deposit, and the bank can set off the unpaid loan against the deposit. Nagaveni gets one lakh for the bangles. After a year she brings one lakh, exactly. And where's the interest? May the bank keep the bangles until that's there, too? Yes. For the debt, for the interest, and for what it necessarily cost to look after them. Then there's a flood, and the bank has to have the strong room pumped out for a lot of money, so that the things are saved. That's not an ordinary expense. May it keep the bangles for this as well? No. For that it can't keep the gold. But it did save her bangles. How does it get this money, then? It asks for it, and if she doesn't pay, it sues her. Two months later she borrows another fifty thousand, and nobody says anything about the bangles. Do they cover the second loan, too? Yes. The Act presumes it. And for an old debt from three years ago? Not by the pledge, unless it was agreed. Suppose the day comes, and she can't pay. What can the bank do? It has two ways. It can sue, and it keeps the gold in the meantime. Or it sells. But before it sells it has to do one thing, and this was asked again and again. What? A reasonable notice. And if she signed at the beginning, the bank may sell without telling me? That doesn't help the bank. The notice can't be signed away. Now it's sold. She owed one lakh, and nine thousand of interest. The gold brings one lakh thirty thousand. How much is left over, and whose is it? Twenty-one thousand, and it's hers. If it had brought only ninety thousand? She still owes the rest. On Monday the notice runs out. On Wednesday's the auction. On Tuesday evening she's standing there, out of breath, with all the money. Is it too late? No. Until it's really sold she may redeem it, with the costs that her delay caused. Now, what if the bank finances something the borrower must keep using? Raghu's delivery van is financed by the bank as well. But he drives it every day. Is that a pledge? No. Nobody's handed over anything. It's hypothecation. You won't find this word in the Contract Act. It's defined in the SARFAESI Act of two thousand two, the law on bad loans. May the bank sell the van without having it, as with the bangles? No. It first has to take it. And once the bank has taken the van, what does its right turn into? A pledge. Why doesn't the bank just always take a pledge? A baker needs his flour every day. If you had the key, he couldn't bake. The bank can have a right in it all the same. That's hypothecation again. Who holds the goods there, the bank or the baker? The baker. And tomatoes? Would you like to lock up ten tonnes of them as security? Rather not. Now something unpleasant. What if the bangles belonged to her sister? As a rule nobody can pledge what isn't his. But in three exceptions the law still protects the bank, if it acted honestly and knew nothing. The first one's a dealer who sells for others, the mercantile agent. The owner gave him the goods himself, and he pledges them in his ordinary business. What a mercantile agent is, you find in another law, the Sale of Goods Act. The second exception is someone who got the goods by a trick, under a voidable contract that can be cancelled, but nobody has cancelled it yet. And if it's stolen? Can the thief pledge it to the bank? No. With a thief there never was a contract. The third one only has a small right in it. A pledges gold worth one lakh with B, for forty thousand. B goes on to C with it, and takes sixty thousand. For how much is C secured? Forty thousand. B couldn't give more than he had. What about a finder of lost goods, like Raghu with the ring he found on the bus? May he pledge it? One exam paper even printed yes. No. He may only keep it till he gets back what it cost him. A case, five marks. In Davanagere, Sumithra takes five lakh on ninety bales of cotton. The bank locks the godown and takes the key. One. Pledge or hypothecation? Pledge. Two. A lorry knocks down the godown wall and ruins ten bales. May the bank sue the driver? Yes, the bank or she. Three. She doesn't pay. The bank sells next morning, without a word. Was that right? That was wrong. Four. Take a fresh case. Notice is given, the debt is five lakh forty thousand, and the cotton sells for five lakh ninety thousand. How much is left over, and whose is it? Fifty thousand, hers. Five. The day before the sale she comes with everything. Does she still get it back? She gets it back. Six short ones. One. Which Act and which section? The Contract Act, a hundred seventy-two. Two. A car loan is? Hypothecation. Three. What's the bailee called in a pledge? Pawnee. Four. Can land be pledged? No, only movable things. Five. Ramesh gives gold for two lakh to Bharat Bank. Who's the pawnor? Ramesh. Six. Sue or sell. May the bank keep the gold while it sues? Yes. Priyanka writes out the receipt, two bangles, forty-one grams. Nagaveni reads it and lets go. Tell me now the pledge in one sentence, its difference from the van, and what the bank must do before it sells. Goods handed over as security for a debt. The van stays with him, the bangles with the bank. Before the sale comes the notice, and until the sale she can still pay and get them back. In your family there's surely some gold in a bank. Who's the pawnor there, and what would the bank have to send before it could sell it? Four lakh she still needs, and Nagaveni can't go to every market herself any more. There's a girl in the village, Kavya, sixteen, who can bargain like a grown man. Can she buy for me? asks Nagaveni. She isn't even grown up."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -78,22 +78,22 @@ N018 · Yes, if she can't easily see it for herself.
 N019 · And he shows her all the papers, answers her questions, and pays the taxes up to the day of the sale.
 > 4 C: "also: shows TITLE DEEDS · answers questions · pays TAXES up to the sale"
 
-N020 · And the other way round. She knows that a road's going to be built there, and he doesn't. Because of it the land will be worth double. But that's not about his title. But say she knew that he owns more than he thinks. Must she say that, or may she keep quiet?
+N020 · And the other way round. She knows that a road's going to be built there, and he doesn't. The land will be worth double. She needn't tell him that, for it has nothing to do with his title. But suppose she knows that he owns more land than he thinks. Must she tell him, or may she keep quiet?
 > 4 C: "buyer knows the seller's RIGHT is larger than he thinks → must say it?" · H: 5 s
 
-N021 · That she must say. It's about his title.
+N021 · She must tell him. That's about his title.
 > 4 C: "✓ must DISCLOSE"
 
 N022 · Now to the money. The paper's registered, and she still owes four lakh. The land's hers. Has Rangappa got only her promise, or a right on the land as well?
 > 4 C: "land passed, ₹4 LAKH unpaid → seller has ?" · H: 4 s
 
-N023 · A right on the land. It's called a charge. The law gives it to him by itself.
+N023 · A right on the land. It's called a charge. The law gives it to him, nobody has to write it down.
 > 4 C: "a CHARGE on the land for the unpaid price"
 
-N024 · And the other way round. She's paid eight in advance, and he won't hand over. What has she got for her eight lakh?
+N024 · And turn it round. She's paid eight lakh in advance, and he won't hand over the land. What has she got for her eight lakh?
 > 4 C: "paid in ADVANCE, seller won't deliver → buyer has ?" · H: 4 s
 
-N025 · She's got one, too.
+N025 · Also a charge on the land.
 > 4 C: "a CHARGE on the land for what she PAID"
 
 N026 · Suppose he sells only half of his land and keeps the rest. Who keeps the original title deed covering the whole land?
@@ -117,13 +117,13 @@ N030 · And now she comes to your branch for the missing four lakh. As a securit
 N031 · A right in it. An interest. That's the whole trick.
 > 5 C: "an INTEREST in the land"
 
-N032 · Mortgage is, by section fifty-eight, clause a, somebody passes over an interest in a certain piece of immovable property, so that a loan's secured.
+N032 · So here is the mortgage in the words of section fifty-eight, clause a. Somebody transfers an interest in a specific piece of immovable property, to secure a loan.
 > 5 C: "MORTGAGE ( section 58 ( a ) ): TRANSFER of an INTEREST in SPECIFIC IMMOVABLE property to secure a LOAN or debt"
 
 N033 · Specific. She writes, I pledge you all my land wherever it is. Is that enough?
 > 5 C: ""all my land, wherever it is" → mortgage?" · H: 4 s
 
-N034 · No. It has to be a certain one.
+N034 · No. It has to be a specific one.
 > 5 C: "✗ must be SPECIFIC"
 
 N035 · May it only be for a loan that's paid out today? Or also for one that's still coming, and for an old debt?
@@ -138,16 +138,16 @@ N037 · Whoever gives is the mortgagor. Whoever receives, the mortgagee. Nagaven
 N038 · Mortgagor, mortgagee.
 > 5 C: "MORTGAGOR · MORTGAGEE"
 
-N039 · Gold, a van, and land. For each one, what's the security called?
-> 5 C: "GOLD = ? · VAN = ? · LAND = ?" · H: 5 s
+N039 · You know three words for a security by now. Gold is handed over, that's a pledge. A van stays with the owner, that's hypothecation. And land?
+> 5 C: "GOLD = pledge · VAN = hypothecation · LAND = ?" · H: 4 s
 
-N040 · Pledge, hypothecation, mortgage.
-> 5 C: "PLEDGE · HYPOTHECATION · MORTGAGE"
+N040 · Mortgage.
+> 5 C: "LAND: MORTGAGE"
 
 
 ## The paper for it
 
-N041 · For a mortgage of a hundred rupees or more, what does it need? You already know the first requirement—and how many witnesses, one or two?
+N041 · Now the form. For a mortgage of a hundred rupees or more there must be a registered deed, as for the sale. And witnesses have to sign it. One, or two?
 > 6 C: "MORTGAGE from ₹100: registered, signed by MORTGAGOR, + ? WITNESSES" · H: 4 s
 
 N042 · At least two.
@@ -162,7 +162,7 @@ N044 · Do the two witnesses have to be there at the same time, or may they come
 N045 · One after the other is enough. Each of them must've seen her sign, or heard from her that it's her signature.
 > 6 C: "✗ each saw the signing, or she acknowledged it"
 
-N046 · And if you could've known something, and didn't want to look? Then the law says you knew it. That's constructive notice.
+N046 · And before you take the land, look into the register at the Sub-Registrar's office. Suppose another bank's mortgage stands there, and you never looked. Then you can't say, I didn't know. The law treats you as if you'd read it. That's called constructive notice.
 > 6 C: "could've known, didn't LOOK → NOTICE all the same ( section 3 )"
 
 
@@ -195,13 +195,13 @@ N054 · She has two mortgages with you, on the grove and on the shop. May she re
 N055 · Yes, unless something else was agreed.
 > 7 C: "✓ separately or together ( section 61 )"
 
-N056 · In the exam, a wrong option says section sixty-one abolishes mortgages—in fact, section sixty-one only abolishes consolidation, letting her redeem one mortgage alone.
+N056 · That she can take them one by one is what section sixty-one says. Earlier the lender could insist, pay both or none. This was called consolidation, and the section ended it. A wrong option in the exam says that it abolished mortgages.
 > 7 C: "✗ "section 61 abolishes mortgages""
 
-N057 · And if three brothers own the land together? May one of them redeem only his third?
+N057 · Now the opposite. One mortgage, but three brothers own the land together. Is it enough for the bank if one of them pays a third and takes his third back, or must the whole debt be paid?
 > 7 C: "co-owner redeems only HIS share → allowed?" · H: 4 s
 
-N058 · No.
+N058 · The whole. A mortgage isn't redeemed in pieces.
 > 7 C: "✗ all or nothing"
 
 N059 · May she look at her deeds in the meantime, and copy them?
@@ -210,7 +210,7 @@ N059 · May she look at her deeds in the meantime, and copy them?
 N060 · She may, at her own cost.
 > 7 C: "✓ at her COST"
 
-N061 · And can a neighbour file a Right to Information request asking to see Nagaveni's mortgage papers?
+N061 · And what about strangers? A neighbour sends your bank a Right to Information request, and wants to see Nagaveni's papers. Must you show them?
 > 7 C: "neighbour asks under RTI for her MORTGAGE file → bank gives it?" · H: 4 s
 
 N062 · No. You hold them in trust for her.
@@ -297,11 +297,11 @@ N085 · Eighteen eighty-two.
 N086 · On Monday they sit side by side in the registrar's office, and Rangappa puts his thumb on it. Now it's hers. Tell me how land changes its owner, what a mortgage is, and the right that nobody can take from her.
 > 10 C: "SALE of land: how? · MORTGAGE = ? · paper + witnesses? · REDEMPTION?" · H: 22 s
 
-N087 · By a registered paper, from a hundred rupees on. A mortgage passes over an interest in a certain piece of land, for a loan. Two witnesses. And when it's paid it comes back, whatever's written there.
+N087 · By a registered paper, from a hundred rupees on. A mortgage transfers an interest in a specific piece of land, for a loan. Two witnesses. And when it's paid it comes back, whatever's written there.
 > 10 M: "IMMOVABLE: ✗ timber, crops, grass | SALE ( 54 ): registered from ₹100 · contract gives no right · unpaid seller, prepaid buyer have a CHARGE | MORTGAGE ( 58a ): interest in specific land for a loan · registered + 2 witnesses ( 59 ) except title deeds | REDEMPTION ( 60 ): can't be clogged · once a mortgage, always a mortgage · one by one ( 61 )"
 
 N088 · Who's got the deeds of the house you're living in at the moment? You, or a bank?
 > 10 C: "Your task: the DEEDS of your house → where? any MORTGAGE?"
 
-N089 · A week later Priyanka's colleague lays a paper on the desk. This grove, he says, isn't it already mortgaged? To the co-operative bank in Tiptur? Priyanka feels herself getting hot.
+N089 · A week later, at the bank. Priyanka is the officer who's giving Nagaveni the loan. A colleague lays a paper on her desk. This grove, he says, isn't it already mortgaged? To the co-operative bank in Tiptur? Priyanka feels herself getting hot.
 > 10 C: "Next time: TWO lenders on ONE piece of land: who's FIRST?"

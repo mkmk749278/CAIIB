@@ -99,6 +99,9 @@ N025 · In GIFT City, though, it's allowed. The authority there is a different o
 N026 · Has an Indian firm ever done it? Yes, in America. A company for wind and sun, in August twenty twenty-one. ReNew Power.
 > 4 C: "RENEW POWER → NASDAQ through a SPAC, AUGUST 2021"
 
+N026a · And why does a firm choose this road? The paper asks for the advantages, and usually all of them are right. It's quicker, three to six months. The price is agreed beforehand, between two people at a table. An experienced sponsor comes with it. And large investors can bring extra money at the same time, that's called a PIPE.
+> 3 C: "SPAC ADVANTAGES: FASTER, 3 to 6 months · PRICE agreed upfront · experienced SPONSOR · extra money by PIPE → "all of the above""
+
 N027 · And because the letters look alike, two others get mixed in. An S-P-V is a box, too, but it's not listed, and nobody votes in it. You ring-fence one single project inside a Special Purpose Vehicle—say, a highway—so if it fails it doesn't pull the parent company down with it.
 > 4 C: "SPV = SPECIAL PURPOSE VEHICLE: separate box for ONE project · protects both sides if one fails · NOT a listed shell"
 

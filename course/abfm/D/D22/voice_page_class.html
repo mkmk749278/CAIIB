@@ -1,0 +1,150 @@
+<title>D22 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D22 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D22/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Rank eight hundred seventy + If you sell a green paper + The report of the thousand + Funds with a conscience + What does R-B-I think? + Started in India + Forty questions + The quick round + The fortieth question (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "The buyer from Kochi has sent a list with forty questions. How much water do your dryers use? How many women work for you? Has anybody had an accident? Kabir turns the pages. We're a small firm, he says. Why does he want to know that? Because he's on the stock exchange, says Swathi. Rank eight hundred seventy. And his report doesn't stop at his own gate. Today, what the two watchmen want, SEBI from the listed companies, RBI from the banks. And at the end, green work that India does together with the world. A listed company sells a green bond in India. SEBI says to it, first name the project. Then write down where every rupee goes. And every year you report how much of the money is still left, and what the rest has done for the environment. Since February twenty twenty-six somebody independent also has to look at it, before and after. May that be the brother of the finance head? No. No ties, no other business with the firm. Now the exam likes to offer you something that sounds good. The company must keep records on what the money's used for. The company must guarantee a fixed return, approved by SEBI. SEBI pays if it goes wrong. Which one's right? Keep records. SEBI guarantees nothing, it only looks after openness. And SEBI counts other colours as green, too. Blue is for water, yellow for solar power. And transition bonds are for heavy industry, steel for instance, that are getting cleaner step by step. Now to rank eight hundred seventy. Every large listed company has to file an annual report on people, nature and governance: BRSR, Business Responsibility and Sustainability Reporting. Who has to? The largest listed companies, by the market value of their shares. The first hundred fifty, the first five hundred, or the first thousand? A thousand. By which day do they count? The last day of the financial year. SEBI ordered it in May twenty twenty-one. In the first year you could still do it voluntarily. Since when's it been a duty? Since twenty twenty-two to twenty-three. The report has three parts. Who are you? How do you manage it? And then, principle by principle, what have you really done? For that there are nine principles. And Yazhini's question. The thousand and first? It doesn't have to: it's voluntary if it wants to. But there's a trap in the other direction. Thulir isn't listed at all, and still gets forty questions. Because the report also asks for the suppliers. Whoever supplies two percent or more of a company's purchases is in the chain. Is everything in it checked? No, only a core of nine subjects, water, smoke, waste, wages and so on. The hundred fifty largest began with that. The old rule wanted an outside assurance. Now the company may choose a lighter check, an assessment. A thousand, a hundred fifty. A listed company is number four hundred by size. Does it have to write the report? And was it in the checked core at the start? The report, yes. The core, not at the start. A teacher wants to put money into shares, but not into tobacco. For people like her there are ESG funds. SEBI allows six kinds: for example, exclusion leaves out what's bad, best-in-class picks the top performers in each sector, and impact funds aim to create measurable change. A fund says, no tobacco, no weapons, everything else is fine. Which kind? Exclusion. And so that it's not only a label, at least eighty percent of the money must really be invested by this idea. Who gives the marks for that? Rating houses for ESG. They have to be registered with SEBI. And whoever owns ten percent of one of them may not own ten percent of another. Why? So that nobody holds all the strings. Now something quite different, the social stock exchange. A school for the blind can sell a paper there that pays no interest, and the money doesn't come back either. Who buys something like that? Somebody who wants to give. It's a donation with a receipt and a report. Now the other watchman. In twenty twenty-two RBI asked thirty-four banks, are you ready for the climate? They all said, very important. And hardly anybody had a plan. From this came five views, and they're a good answer in every case study. The first. The climate isn't a new risk of its own. What did it do again? It makes the old ones larger. Credit, market, liquidity. The second. It belongs on the board's table. It isn't charity. If the bank plants trees, that's nice, but it isn't what RBI means. The third. You can't learn from the past here, because it's never been so hot. So you have to play through several stories of the future, for the next ten to thirty years. The fourth. Green deposits, but only by a plan, with checks. And are they insured like others? Yes, just like any deposit. And the fifth is a trap. Many say, for green loans, banks should need less capital. Has RBI done that? No. A green loan can go bad, too. Capital goes by the risk, and not by the colour. Where may a bank lend the money from green deposits, then? Solar power, clean transport, clean water, forests, green buildings. There are nine such fields. And what's forbidden? Coal and oil, of course. And one kind of power that makes no smoke at all. Which one? Nuclear power. Everybody forgets that one. It's the same in the Government's green bonds. In twenty twenty-four RBI also wrote a draft. Banks are to report on the climate, by the four pillars that you know. It's a draft. In the exam, look whether it says draft. And so that the watchmen don't contradict each other, all five are to sit at one table. RBI, SEBI, IRDAI for insurance, PFRDA for pensions. And the one in GIFT City? IFSCA. And now what India has begun with others. In Gurugram there's the International Solar Alliance. More than a hundred countries work together there on power from the sun. And for bridges and hospitals that don't fall down in the next storm there's a second alliance. CDRI. What does the D stand for? Disaster. And the exam asks about COP, the big global climate conference held every year. What's its main message? Money for the climate has to come from many, from states and from private firms, and it has to flow faster. SECI you know. The Solar Energy Corporation buys power from the solar parks and sells it on to the States. So both have a safe contract. And two kinds of credits. If you make less smoke, that's a carbon credit. If you plant trees or save water, voluntarily? A green credit. A cement works makes less smoke. A village cleans its pond. Which credit's for which? Carbon, green. A case, five marks. Kochi Spice Exports is on the stock exchange, rank eight hundred seventy on the thirty-first of March. Annie writes the report, Sreejith wants to sell a green bond for sixty crore. One. Does it have to write a BRSR? Yes. It's among the thousand. Two. Is its core checked from the very first round on? No. That began with the first hundred fifty. Three. Sreejith wants to have the bond checked by the firm's own auditor's son. May he? No. Independent. Four. Of the sixty crore, nine haven't been used at the end of the year. What does he do? Report it. Five. A dryer firm supplies three percent of all that Kochi buys. Why does it get questions? It's part of the value chain, from two percent on. Six short ones. One. BRSR, which watchman? SEBI. Two. How many principles does the third part have? Nine. Three. How many banks did RBI ask in twenty twenty-two? Thirty-four. Four. Where is the International Solar Alliance headquartered? Gurugram. Five. Less capital for green loans, yes or no? No. Six. From which year on has the report been a duty? Twenty twenty-two to twenty-three. Kabir has filled in thirty-nine. Before you go: what does SEBI want for a green paper, who has to report, and what are RBI's five views? You name it, follow it, report it and have it checked. The thousand largest must report. And for RBI the climate drives old risks, and belongs to the board. You look forward, you take deposits by a plan, and there's no gift on capital. Open the yearly report of any large company. Look for the four letters. What does it say about water? The fortieth question is, have you ever been offered money from America? Kabir laughs, and writes no. Then he gets a mail. We're a company without a product, it says. We've got two hundred million dollars, and we're looking for one like you."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

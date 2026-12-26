@@ -1,6 +1,6 @@
 # A02 · "Who Is the RBI? Birth, Board, and Business" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 8/7/9/8.5; r2 Gemini 1 8/7/9/8; r3 Gemini 4 7/7/9/8; r4 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): fourth listen 9 / 9 / 9 / 9
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r4: 9 / 9 / 9 / 9 · Gemini 3 r5: 9 / 9 / 9 / 9 · Gemini 3 r6: 8.5 / 8.5 / 9 / 9 · Gemini 5 r7: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: A1.3 Reserve Bank of India Act, 1934 (Steps 1–3: establishment, ownership, Preamble, surplus and tax, Central Board, Local Boards, meetings and removal, permitted and prohibited business, SDF, WMA, banker to Governments, Bank Rate).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank (working name), Puttur, Karnataka: Anasuya, Mubina, Vikrant; case: Kapila Commercial Bank, Karkala.
@@ -126,7 +126,7 @@ N028 · The last of these three groups has changed, Mubina adds. At first there 
 
 > 1 C: "Govt officials on Central Board: raised from 1 to 2 in 2012"
 
-N029 · And how long do they stay? The Governor and the Deputy Governors, up to five years. The ten nominated Directors, four years, and at most two terms in a whole life, so eight years in all.
+N029 · And how long do they stay? The Governor and the Deputy Governors, up to five years. The ten nominated Directors, four years, and at most two terms in a lifetime, so eight years in all.
 
 > 1 C: "Gov / DG: up to 5 yrs · 10 nominated Directors [s. 8(1)(c)]: 4 yrs, max 2 terms (8 yrs, continuous or with a break)"
 
@@ -167,7 +167,7 @@ N038 · The Central Government can remove anybody at that table: the Governor, a
 
 > 1 C: "s. 11(1): Central Govt may remove Gov, DG, Director, or Local Board member"
 
-N039 · And the one who simply does not come? If a nominated Director, or one from a Local Board, misses three meetings in a row without leave, the seat falls empty. No order is needed.
+N039 · And the one who simply does not come? If a nominated Director, or one from a Local Board, misses three meetings in a row without leave, the seat falls vacant. No order is needed.
 
 > 1 C: "s. 11(2): absent without leave from 3 consecutive Central Board meetings → vacates office"
 
@@ -196,7 +196,7 @@ N044a · So much for the RBI's own board, says Vikrant. Can it also touch the bo
 
 > 1 C: "Quick check: bank chairmen? · NBFC boards?"
 
-N044b · Two questions, two answers. Appointing the chairman of a bank belongs to the other law, the Banking Regulation Act. Replacing the board of a troubled finance company, however, is in this Act—since twenty nineteen, the RBI Act lets the RBI do that.
+N044b · Two questions, two answers. Appointing the chairman of a bank belongs to the other law, the Banking Regulation Act. Replacing the board of a troubled non-banking finance company is in this Act. Since twenty nineteen the RBI may do that.
 
 > 1 C: "Scheduled bank chairman → BR Act (NOT RBI Act) · NBFC board supersession → s. 45-IE RBI Act (2019)"
 
@@ -231,7 +231,7 @@ N051 · And interest on your parked cash? You saw that the green list says depos
 
 > 1 C: "s. 19(6): NO interest on deposits or current accounts (except where s. 17 allows)"
 
-N052 · Vikrant catches the last four words. Except where section seventeen specifically allows it, he repeats, looking up for the catch.
+N052 · Vikrant looks up. Except where section seventeen allows it, he repeats, and looks for the catch.
 
 > 1 C: "Carve-out in s. 17: is there an interest-bearing deposit?"
 
@@ -298,7 +298,7 @@ N069 · Point three. Srinath writes about a nominated Director who has served tw
 
 > 1 C: "3. 8 years done, 3-year gap, a third term?" · H: 8 s
 
-N070 · No. Eight years is the limit for a whole life, with or without a gap. Two terms are over, so the chair must go to somebody else.
+N070 · No. Eight years is the limit for a lifetime, with or without a gap. Two terms are over, so the chair must go to somebody else.
 
 > 1 C: "Max 2 terms / 8 years, continuous or with a break [s. 8(1)(c)] → no third term"
 
@@ -362,7 +362,7 @@ N084 · Only the first, since twenty nineteen. Bank chairmen belong to the Banki
 
 ## From memory
 
-N085 · Put the pen down and picture the whole class on one page. Picture the RBI Act of nineteen thirty-four in the centre, with three branches running out of it: birth and purpose, the Board, and business with banks and Governments. If you can say three clear facts on each road, you hold this class steady.
+N085 · Put the pen down and picture the whole class on one page. Picture the RBI Act of nineteen thirty-four in the centre, with three branches running out of it: birth and purpose, the Board, and business with banks and Governments. If you can say three clear facts on each branch, you have this class in your head.
 
 > 1 M: centre "RBI Act, 1934 (Part 1)" · "Birth: s.3 body corp, ₹5Cr Govt, Preamble + 2016, s.47/48" · "Board: Official 1+4, Non-Off 10+4+2, no vote DGs/Govt, 4 LBs, 6/yr, 3 absences" · "Business: s.17 (+SDF, 3m WMA) vs s.19, Central ss.20-21 vs State s.21A, s.49 Bank Rate"
 

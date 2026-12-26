@@ -1,0 +1,150 @@
+<title>D12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Five thousand from the drawer + What nobody can sign away + Who decides + The wage + Six per cent + Who pays for the cold night + Whose shed is that? + Printers in Hubballi + The quick round + A sheet of paper (N001–N093)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N093", "text": "Nagaveni counts the drawer twice. Five thousand's missing. That was me, says Chandrappa. My wage. I'm here from morning till night. And what about me? says Nagaveni. I press the oil, and nobody's paying me a wage. They've put nothing on paper. Then the Partnership Act has an answer lying ready for each of their quarrels, and nearly every one of those answers is an exam question. There are two kinds of rules. Most of them only count if the partners haven't agreed something else. But a few count always. What do you owe your partner in any case? Work for the common good. Be honest and faithful to each other. And open the books. And if a partner's died? His daughter comes and wants to see the accounts. May she? Yes. A partner cheats a customer in the name of the firm, and the firm has to pay. Who has to make that good to the firm? The partner who cheated. Every rupee of it. Suppose they write in the deed, for fraud nobody's liable. Does that count? No. That can't be signed away. All the remaining rules can be settled by agreement, in writing or by regular practice. And if they later want to change those terms, is a majority enough? No. All of them must agree. They've got a third partner now, a cousin, who's put in the least. He'd like to have a say as well. May he? Yes. Every partner may take part. And must work with care, too. Shall we buy blue bottles, or green ones? Two want blue, and one green. Blue. In everyday things the majority decides. But the third one must've been heard. Shall we stop with oil, and open a cinema? Two are for it. No. That's another business. Here all of them have to agree. And who may look into the books? Every partner, and he may copy, too. Somebody hires a boy for the shop, and there's nothing about it in the deed. Under what right can he do that? Because every partner has the right to take part in conducting the business, and hiring staff is part of that. Now to the five thousand. He's really there from morning till night. Does he get a wage by the Act? No. Without an agreement there's no wage for a partner. Chandrappa puts the notes back. But then the profit, he says. I put in four lakh, and you put in six. So you'd get more? This year there are two lakh forty thousand. How much does each of them get, if they've agreed nothing? One lakh twenty thousand each. Equally. The capital doesn't matter. And if it's a loss? Equally as well. Then Nagaveni says, but at least interest for my six lakh. For that they must've agreed it. And even if they have. It's a bad year, only a loss. Does she get her interest? No. Interest on capital only comes out of the profit. In June the boiler breaks. Chandrappa puts in fifty thousand on top, beyond what they'd agreed. That is not capital. That's as if he'd lent it to the firm. For this he gets interest, even if nobody's talked about it, six per cent a year. How much is that on his fifty thousand? Three thousand a year. And in a year with a loss? Does he still get his three thousand? Yes. It's a loan, so the interest is due, profit or no profit. So now both of them. Capital, advance. When's there interest, and how much? On the capital only if it's agreed, and only out of profit. On the advance six per cent, always. One night the electricity fails, and the oil goes solid in the pipes. Chandrappa rents a generator for eight thousand, without asking anybody. Does he get it back? Yes. There are two such cases. What he spends in the ordinary, proper course of the business. And what he spends in an emergency to protect the firm, as a sensible person would. In a past exam paper, four options were given: ordinary conduct, an emergency, earning a personal profit, or always. Which two are right? Ordinary conduct, and emergency. A partner orders in good faith, and it brings a loss. Does the order still bind the firm? Yes. A loss doesn't change anything about it. And what if a partner shows wilful neglect: say, he leaves the oil tank tap open for the third time and simply doesn't care? He pays for that himself. Is an honest mistake enough for this? No. Now let's look at what counts as the firm's property. With the firm's money, Chandrappa buys a small shed and puts it in his own name. Whose is it? The firm's. And there's something belonging to the firm that you can't touch. The goodwill, the good name for which people come from three villages. He'd like to park his own tractor in the shed. May he? Only if the others agree. It's for the business alone. Now what about personal profits made on the side? Suppose a bottle dealer slips Chandrappa two thousand rupees because he always orders from him. It's like an agent who takes a secret commission. Whose is the money? It belongs to the firm. Next he opens his own oil shop two streets away. What happens to the profit there? It has to go to the firm. All of it. And if he sells umbrellas there? That's his. Unless they'd forbidden each other any other business. May the partners forbid that at all, when the general rule says nobody can be stopped from carrying on a trade or business? They may, as long as he's a partner. That's an exception. One last rule on rights and duties. Suppose they fixed the partnership for three years, those three years are over, and they simply continue without a new deed. Which rights hold then? The same as before. A case, five marks. In Hubballi, Asma and Vinod have a printing press. She's put in nine lakh, he one lakh. There's no deed. One. The profit's three lakh. How much does Vinod get? One lakh fifty thousand. Two. He wants a salary, because he works there every day. Does he get one? No. Three. Asma's put in one lakh on top, as an advance. Interest for a year? Six thousand. Four. Vinod prints for himself at night, on the firm's machine, and earns twenty thousand. Whose twenty thousand is it? The firm's. Five. Asma wants to turn it into a bookshop. Vinod doesn't. May she? No, she cannot. All partners must agree to change the nature of the business. Six short ones. One. Interest on a partner's loan, without a deed? Six per cent. Two. How's the loss shared? Equally. Three. The colour of the signboard, who decides? The majority. Four. Can liability for fraud be waived? No. Five. Interest on capital in a year with a loss? None. Six. Is goodwill property of the firm? Yes. In the evening the two of them take a sheet of paper after all. Wage, eight thousand a month. That's what they agree now, and so it counts. What would've counted without the sheet? Wage, profit, interest on capital, interest on the advance? No wage. Profit and loss equally. Nothing on the capital. Six per cent on the advance. Small things by the majority, big things by all. If you shared a flat with somebody, what would you two put on paper? Write three lines, and think which one the Act would decide otherwise. And while the ink's still wet, a man comes in with a bill for forty thousand. New machine, he says, ordered by your partner. Which partner? asks Nagaveni. The one with the moustache. That's my cousin's driver, says Chandrappa."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
 # A11 · "A Truck for the Brother-in-Law: Loans, and What They May Cost" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9/9; r2 Gemini 5 8.5/9/9.5/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · fresh listener r2 8.5 / 9 / 9.5 / 9, fixes applied
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8.5 / 9 / 9.5 / 9 · Gemini 3 r5: 8 / 8 / 9 / 9; their points mended
 - Syllabus: A3.4, A3.5 — Loans and advances; regulation of interest rates.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Arkavathi Commercial Bank, Ramanagara (Pallavi, Nagesh).
@@ -26,7 +26,7 @@ N003 · Perhaps he will. But whose money is it? It belongs to Seethamma. So toda
 N004 · With the deposit, the bank was the debtor. Now we turn the table round. Dinesh gets the money and must give it back. So the bank is the creditor, and he is the debtor.
 > 2 C: "LOAN or OVERDRAFT: bank = CREDITOR, customer = DEBTOR"
 
-N005 · The law has one section for the sin which bankers have always liked best, to help themselves. Section twenty. The first thing in it sounds strange. A bank may not lend money against its own shares.
+N005 · For bankers there has always been one great temptation, to help themselves. Against it the Banking Regulation Act has section twenty. The first thing in it sounds strange. A bank may not lend money against its own shares.
 > 2 C: "s. 20, BR Act: NO loan on the security of the bank's OWN SHARES"
 
 N006 · Think about it for a moment. If the bank does badly, its shares fall. Exactly on the day when it needs the security, it is worth nothing.
@@ -134,13 +134,13 @@ N037 · And all this from a stock list that is not older than three months.
 
 ## He could, but he does not want to
 
-N038 · Some people cannot pay. And some could, and they do not want to. The second kind has a name, wilful defaulter. From twenty-five lakh on, the bank must look into it.
+N038 · And now he stops paying. Some people really cannot. And some could, and don't want to. The second kind has a name, wilful defaulter. From twenty-five lakh on, the bank must look into it.
 > 5 C: "WILFUL DEFAULTER: can pay but does not, or misuses the money · outstanding ₹25 LAKH and above"
 
 N039 · There is a second word beside it, large defaulter. That begins at one crore, and it only says how much. It does not say why.
 > 5 C: "LARGE DEFAULTER: ₹1 CRORE and above"
 
-N040 · You do not simply write somebody on such a list. He gets a letter, and he has twenty-one days to answer. One committee looks at it. If it says yes, he can write to a second committee, within fifteen days. And this entire process must be completed within six months of the loan becoming an NPA.
+N040 · A bank can't simply put somebody on such a list overnight. He gets a letter, and he has twenty-one days to answer. One committee looks at it. If it says yes, he can write to a second committee, within fifteen days. And this entire process must be completed within six months of the loan becoming an NPA.
 > 5 C: "Show cause: 21 DAYS → IDENTIFICATION committee → representation 15 DAYS → REVIEW committee · within 6 MONTHS of becoming NPA"
 
 N041 · And if he is on it? No bank gives him anything more. Not even for one year after his name is removed from the list. And for a new business he waits five years.
@@ -158,7 +158,7 @@ N043 · Wilful. For large it is too little.
 N044 · Now the price. Dinesh asks, and everybody asks, why do I pay eleven per cent, and my neighbour nine? Can I go to a judge and say, this is too much?
 > 6 S: Dinesh at the counter
 
-N045 · No. A court may not open a bank loan again only because the interest is too high. Section twenty-one A. It stands above the old laws against usury, and above those of the states.
+N045 · No. A court may not reopen a bank loan only because the interest is too high. Section twenty-one A. It stands above the old laws against usury, and above those of the states.
 > 6 C: "s. 21A, BR Act: NO COURT may reopen a bank loan because the interest is EXCESSIVE"
 
 N046 · But there is a famous case, Corporation Bank against Gowda, from nineteen ninety-four. The bank had charged farmers interest on interest every quarter, against the rules of the RBI. There the court said, section twenty-one A protects only those who keep to the rules.
@@ -167,7 +167,7 @@ N046 · But there is a famous case, Corporation Bank against Gowda, from ninetee
 N047 · And how does a bank get to its price? Since April twenty sixteen it had to calculate what new money costs it today. Not the old deposits from five years ago. This is the MCLR, the marginal cost of funds based lending rate.
 > 6 C: "MCLR: Marginal Cost of funds based Lending Rate, since 1 APRIL 2016"
 
-N048 · It has four parts, and one paper asked which one does not belong there. What the new money costs. What the bank loses because it must leave cash with the RBI. What the bank itself costs to run. And a bit more for a longer time.
+N048 · It has four parts, and one paper asked which one does not belong there. What the new money costs, the marginal cost of funds. What the bank loses because it must keep cash with the RBI, the negative carry on CRR. What the bank itself costs to run, the operating cost. And a bit more for a longer time, the tenor premium.
 > 6 C: "MCLR = 1. MARGINAL COST OF FUNDS · 2. negative carry on CRR · 3. OPERATING COSTS · 4. TENOR PREMIUM"
 
 N049 · And what is not in it? The risk of the customer himself. That comes on top, in the spread. So your neighbour with nine per cent is simply the smaller risk.
@@ -200,7 +200,7 @@ N057 · Three months for the first. For the second one, up to a year.
 
 ## And what do we pay ourselves?
 
-N058 · One last look at the other side, the depositors. A bank may choose the rate on savings accounts freely. Only up to one lakh it must be the same for everybody. Above that, it can make steps, and within a step all are equal.
+N058 · One last look at the other side, the depositors. A bank may choose the rate on savings accounts freely. Up to one lakh there's only one rate for everybody. Above that it can make steps, and within one step everybody gets the same.
 > 7 C: "SAVINGS interest: free, but UNIFORM up to ₹1 LAKH · above: slabs, same for all in a slab"
 
 N059 · And on bulk deposits, the threshold is three crore for commercial banks and small finance banks, while for regional rural banks and local area banks it begins at one crore.
@@ -282,7 +282,7 @@ N081 · Twenty-five lakh.
 ## The truck, from memory
 
 N082 · Suppose the light goes out, and the screen is black. To whom can we not lend, and against what?
-> 10 C: "Section 20: not to ? · not against ?" · H: 8 s
+> 10 C: "Section 20: not to ? · not against ?" · H: 11 s
 
 N083 · Not to directors and their firms, and not to people for whom they sign. Not against our own shares.
 > 10 C: "s. 20"

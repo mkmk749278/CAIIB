@@ -1,6 +1,6 @@
-# D01b · "Seventeen, and Strong as an Ox" · CLASS EDITION (r1, with cue sheet)
+# D01b · "Seventeen, and Strong as an Ox" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 8 / 8 / 9 · Gemini 1 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: D1.2 — competent parties, minors, free consent, consideration, unlawful and void agreements.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
@@ -39,7 +39,7 @@ N007 · It never existed. An agreement with a minor is void from the beginning. 
 N008 · Then the moneylender wanted at least his twenty thousand back. The Act says, whoever's got something out of a void agreement gives it back. Did the court give it to him?
 > 2 C: "lender: "then give me my money BACK" → ?" · H: 6 s
 
-N009 · No. This rule is only for people who can make a contract. A child can't.
+N009 · No. This rule is only for people who can make a contract. A minor can't.
 > 2 C: "✗ NO REFUND · sections 64 and 65 don't apply to a minor"
 
 N010 · And the boy with the moped lied. I'm twenty, he told the dealer. Can the dealer say, you lied, so you're bound?
@@ -87,10 +87,10 @@ N022 · And if he loses the money on the way, can she hold him to the contract?
 N023 · No. So think about whom you send.
 > 3 C: "✗ not responsible to the principal"
 
-N024 · Who else can't sign? Somebody who doesn't understand what he's doing at that moment. A man whose mind is usually ill may sign in his clear hours. And a man who's usually clear, but has just emptied a bottle of arrack?
+N024 · Who else can't sign? Somebody who doesn't understand what he's doing at that moment. A man of unsound mind, as the Act calls it, may sign in his clear hours. And a man who's usually clear, but has just emptied a bottle of arrack?
 > 3 C: "SOUND MIND at the time of signing · usually ill, clear hour ✓ · usually well, but DRUNK → ?" · H: 5 s
 
-N025 · He may not. What counts is the minute, not the person.
+N025 · He may not. What counts is the moment of signing, not how he usually is.
 > 3 C: "✗ not while drunk or delirious"
 
 N026 · And then there's the question, who can make a contract in his own name? A person of age. A company, because by law it's a person. And a partnership firm, or a trust?
@@ -204,7 +204,7 @@ N058 · No. A bet's void, but nobody goes to prison for it.
 N059 · And that matters for the bank. Somebody borrows money from you for the tiger skins, and you know it. What's your loan worth?
 > 6 C: "bank KNOWINGLY lends for an illegal deal → loan = ?" · H: 5 s
 
-N060 · Nothing, either. What's illegal stains everything beside it.
+N060 · Nothing, either. An illegal deal spoils everything that hangs on it, your loan too.
 > 6 C: "void too: ILLEGAL taints side agreements"
 
 N061 · Beyond illegal deals, the Contract Act also lists a few promises that are void: a promise never to marry, a promise never to do your trade or open an oil press again, a promise never to go to court, and bets.
@@ -222,7 +222,7 @@ N063 · Yes. If you've sold your goodwill, you may promise that, within reasonab
 N064 · A case, five marks. In Gobichettipalayam, Anbarasi has three papers on her desk at the bank. The first. Kathir's seventeen, and he's signed for yarn worth one lakh twenty thousand. I'm nineteen, he wrote.
 > 7 C: "GOBICHETTIPALAYAM, 3 papers · 1: KATHIR, 17, wrote "19", yarn on credit ₹1,20,000"
 
-N065 · One. Can the dealer get his money by this paper?
+N065 · One. Can the dealer get his money with this paper?
 > 7 C: "Q1. dealer v. KATHIR → ?" · H: 5 s
 
 N066 · No. Void from the beginning, even though he lied.
@@ -294,8 +294,8 @@ N086 · Voidable.
 
 ## The moped goes back
 
-N087 · The dealer fetched the moped, cursing. Before you go: what does the Calcutta case say, in four points, what makes a yes unfree, and which old debt can come alive again?
-> 9 C: "MOHORI BIBEE: 4 points? · UNFREE yes: 5? · OLD DEBT?" · H: 24 s
+N087 · The dealer came and took his moped back, cursing. Before you go: what does the Calcutta case say, in four points, what makes a yes unfree, and which old debt can come alive again?
+> 9 C: "MOHORI BIBEE: 4 points? · UNFREE yes: 5? · OLD DEBT?" · H: 30 s
 
 N088 · Void from the start, no money back, no matter that he lied, and no confirming later. Threat, pressure, lie and honest error are voidable, both mistaken is void. And the debt with a new signature.
 > 9 M: "MINOR: under 18 · MOHORI BIBEE 1903: void ab initio, no refund, no estoppel, no ratification · may be AGENT · guardian may act | SOUND MIND at that moment | OWN NAME: adult, company ✓ · firm, trust ✗ | CONSENT: coercion, undue influence, fraud, misrepresentation = voidable · both mistaken = void | NOTHING for nothing · except love, thanks, TIME-BARRED DEBT | FORBIDDEN: tiger skin, ivory, section 23 · no marriage, trade, court, bets"

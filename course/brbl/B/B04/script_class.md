@@ -41,7 +41,7 @@ N008 · Yes. Sixty thousand together.
 N009 · And what you've found out goes into a big cupboard for all the banks. The Central K-Y-C Registry. Within ten days.
 > 2 C: "Upload to CENTRAL KYC RECORDS REGISTRY (CKYCR): within 10 DAYS of starting the relationship"
 
-N010 · If the next bank fetches the papers from there, it needn't check them again. Whoever put them in last is responsible for them.
+N010 · If the next bank takes the K-Y-C record from there, it doesn't have to check the papers again. Whoever put them in last is responsible for them.
 > 2 C: "Responsible: the entity that LAST uploaded or updated the record"
 
 
@@ -92,7 +92,7 @@ N023 · If the customer is a non-profit association, the bank must check that it
 N024 · Now let's move to customers who don't have standard papers — imagine a boat boy, nineteen, with no passport, no licence, and no Aadhaar. Only his hands, and his pay for the month. Must he go back without an account?
 > 4 S: a young man with empty hands
 
-N025 · No. There's a small account for him. A self-signed photo is enough to begin with. But it has narrow walls.
+N025 · No. There's a small account for him. A self-attested photo is enough to begin with. But it has narrow walls.
 > 4 C: "SMALL ACCOUNT: no officially valid document yet"
 
 N026 · In a whole year, not more than one lakh may come in. In a month, not more than ten thousand may go out. And never more than fifty thousand may lie in it.
@@ -119,7 +119,7 @@ N031 · And within three months he must bring the proper paper with the new addr
 N032 · And somebody who sits on a ship and opens the account with an O-T-P on the phone? It is possible, with Aadhaar. But the bank has never seen him. So there are walls again.
 > 5 C: "AADHAAR OTP e-KYC: opened without a face"
 
-N033 · Not more than one lakh in it. Not more than two lakh coming in within a year. And total loans of not more than sixty thousand rupees in a year. And after one year at the latest, he must be properly identified.
+N033 · There may never be more than one lakh in it. In a year, not more than two lakh may come in. And his loans in a year may not be more than sixty thousand rupees. And after one year at the latest, he must be properly identified.
 > 5 C: "Balance ₹1 LAKH · credits ₹2 LAKH a year · term loans ₹60,000 a year · full CDD within 1 YEAR"
 
 N034 · It can be done by video too, the video-based customer identification process. The officer sees him live, on the screen. V-C-I-P.
@@ -155,7 +155,7 @@ N041 · Two, eight, ten. A customer with medium risk was checked in May twenty t
 N042 · In May twenty twenty-eight.
 > 7 B: "2020 + 8 = MAY 2028"
 
-N043 · And the bank must not simply freeze someone's account overnight. It must tell him three times before the day, and three times after it. And one of them each time must be a real letter.
+N043 · And the bank must not simply freeze someone's account overnight. It must tell him three times before the day, and three times after it. And each time at least one of the three must be a letter on paper.
 > 7 C: "3 INTIMATIONS before the due date + 3 REMINDERS after · at least 1 LETTER in each set"
 
 N044 · And what if the bank finds an old account with no papers at all? It asks for them. If they don't come, it closes the account. But not without notice.
@@ -242,7 +242,7 @@ N067 · Three. The highest balance in a small account?
 N068 · Fifty thousand.
 > 10 C: "₹50,000"
 
-N069 · Four. A walk-in customer without an account, from what amount on?
+N069 · Four. A walk-in customer without an account. From what amount on does he need K-Y-C?
 > 10 C: "Q4. Occasional transaction: CDD from?" · H: 5 s
 
 N070 · Fifty thousand.

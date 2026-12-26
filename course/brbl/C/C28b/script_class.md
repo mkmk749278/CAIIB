@@ -1,6 +1,6 @@
 # C28b · "The Postcard in the Button Tin" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 8 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9.5; their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 8 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C20.3, C20.4 — Limitation Act, 1963: computing the period, exclusions, fraud; acknowledgment and part payment; time-barred debts; easements.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri (she); Imran (he); Fathima, the bank's lawyer (she); Shivappa (he) and his uncle's postcard; see `story_C.md` and `C_status.md`.
@@ -27,7 +27,7 @@ N003 · The loan was from July twenty twenty-two. When the uncle wrote the card,
 N004 · No, they weren't over. And that's exactly the first condition. The second one, it's in writing. And the third, it is signed by him or by his authorised agent. Somebody sends a voice message, yes, I owe you sixty thousand. Is that enough?
 > 2 C: "ACKNOWLEDGMENT, s. 18: 1 BEFORE the time is over · 2 IN WRITING · 3 SIGNED · voice message → ?" · H: 6 s
 
-N005 · No. Not in writing, not signed. But if all three fit, the clock begins again, from the day of the signature. So until when does Shivappa have now?
+N005 · No. Not in writing, not signed. But if all three fit, section eighteen of the Limitation Act starts the clock again, from the day of the signature. So until when does Shivappa have now?
 > 2 C: "20 MARCH 2024 + 3 YEARS = ?" · H: 7 s
 
 N006 · Until the twentieth of March twenty twenty-seven. Five months more.

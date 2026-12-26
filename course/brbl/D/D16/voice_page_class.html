@@ -1,0 +1,150 @@
+<title>D16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Without his glasses + The shoemaker + What it can do + Whom the Act covers + How many? + The mask + Firm and company + Who pulls the strings? + Boats in Karwar + The quick round + Its first name (N001–N093)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N093", "text": "You need somebody who doesn't exist, says Mr. Sadashiva, and rubs his glasses. Somebody who has no hands, never sleeps, never dies, and who takes the debts on himself. Raghu laughs. And where do I find him? On a sheet of paper, says Mr. Sadashiva. He really exists, before the law. He can own a factory, he can sue you, and be sued. Today you'll meet this person. How he's born, what he can do, and when the judge pulls off his mask. A true story, from London, eighteen ninety-seven. A shoemaker, Mister Salomon, makes a company out of his shop. Nearly all the shares are his. The rest belong to his wife and children. And he lends his own company money, with security. It goes bankrupt. The other creditors are furious. But that's all the same man. He's to pay. What did the highest court say? No. The company's another person. He has nothing to do with its debts. This name, Salomon, was asked again and again. Which principle belongs to it? The separate legal entity. And now back to Raghu. If his biscuit company goes under, may the bank take Amma's house? No. Unless she's signed as a guarantor. A guarantee is a separate contract, where she has bound herself personally. Since when does the person live? Since the first biscuit was sold? Or since the day on the certificate of incorporation? Since the day on the certificate. If the exam asks, which paper proves that the company exists, then take this one. And from that day on it's got four gifts. It's its own person. It lives on, whoever dies. It owns things. It can sue, and be sued. All three shareholders are killed in one accident. The company? It lives. The shares go to the heirs. Raghu has all the shares. The company's shed burns down, and he had it insured in his own name. Does he get anything? No. The shed isn't his. May he be the owner of the shares, and be employed by it as a driver at the same time? Yes. Two different persons can make a contract. Is it a citizen of India, with a vote? No. A person, but no citizen. And one question comes back again and again. Unlimited liability of the members, perpetual succession, separate entity. Which isn't a usual feature of a company? Unlimited liability. How does somebody without a hand sign? Earlier it had a common seal, a stamp with its name. Since twenty fifteen it's only for those who want one. Without it two directors sign, or a director and the company secretary. How does the Companies Act explain what a company is? Only one dry sentence, in section two, clause twenty. A company that's been formed under this Act, or under an earlier one. Your bank's a company, too. Now the Companies Act says one thing and the Banking Regulation Act another. Which one counts? The banking one. It's the same with insurance and electricity. Their special Act prevails. There's a wider word, body corporate. It takes in foreign companies as well. One's expressly left out. Your old friend, the co-operative society. Now, who counts as a member of a company? Whoever signed the memorandum at the start. Whoever agreed in writing and has his name entered in the register. And whoever has his shares in the depository, in electronic form. How many people does it take? For a private company, for a public company, and for a one-person company? Two, seven, and one. And at the most? Private, two hundred. Public, as many as you like. Now count with me. A private company has two hundred and four names in its register. Six of them are its own employees. Is it too many? A hundred ninety-eight. It's all right. Employees don't count. And also those who've left, if they got their shares while they worked there. A husband and wife hold a share together. One or two? One. And what about an unregistered association of people doing business together? It has a limit, too, and old books say twenty. How many people may it have at the most today, twenty or fifty? Fifty. The Act itself would allow up to a hundred, but the rule under it says fifty. A public company needs seven members. Say two leave, and only five are left. They know it, and they go on for more than six months. Does only the company pay the new debts, or do those five have to pay as well? Then those who know it are liable themselves for the debts after those six months. So a man can hide behind the company. And if he does it so as to cheat? Then the judge pulls the mask off and looks at who's behind it. That's called lifting the corporate veil. An example. A man had signed that he'd never take his old boss's customers. So he founds a company, and lets the company take them. Somebody hides his taxes behind five companies. And in wartime, the court lifts the veil if a company's owners all belong to an enemy country. And if the company was simply unlucky and has lost everything? No. That's just what it's there for. And if it was founded with false papers, the National Company Law Tribunal may even order that the members are liable without a limit. Now put the two side by side, Nagaveni's partnership firm and Raghu's company. I'll name a thing, and you say firm or company. A person of its own. Firm, or company? Company. Each one can bind the others. Which one's that? Firm. A shareholder binds nobody. An auditor from the very first year, whatever the turnover. Which one? Company. You may sell your share to anybody, without asking. Where's that possible? A public company. In a firm all have to say yes. You can be made to pay with your own house. Where? Firm. One last topic before our case: the people who start a company and hold the strings are called promoters. Does the Companies Act set a minimum percentage that promoters must hold? No. It gives no number at all. But others have a number. If a company goes to the stock market for the first time, SEBI wants the promoters to hold at least twenty per cent afterwards. And for a new private universal bank, the RBI wants more. Forty per cent, for the first five years. Market, and bank? Twenty, and forty. A case, five marks. In Karwar, Vimala has a private company that builds boats. She holds ninety-nine per cent. One. The company owes a timber merchant eight lakh. He sues Vimala. Does she have to pay? No. Two. Which old case would she quote? Salomon. Three. She dies. What about the company? It lives on. Four. She'd used it to hide money from the timber merchant that she'd already collected. What does the court do? The veil's lifted. Five. It has two hundred and three members, and four of them work there. Is that still allowed for a private company? Yes. A hundred ninety-nine count. Six short ones. One. The year of the Salomon case? Eighteen ninety-seven. Two. The minimum for a public company? Seven. Three. Is a co-operative society a body corporate under this Act? No. Four. Is a common seal compulsory? No, since twenty fifteen. Five. Can a shareholder sign contracts for the company, just because he's a shareholder? No. Six. Which section has the definition of a company? Two, clause twenty. Raghu writes a name on the sheet. Tengina Foods. And whose is the factory then? asks Nagaveni. Not mine, says Raghu slowly. His. Tell me the shoemaker, the four gifts, how many members it takes, and when the mask comes off. The company's another person. It lives on, it owns, it sues. Two to two hundred, or seven and more. And the mask comes off for fraud. Look at a biscuit packet in your kitchen. Whose name's on it at the bottom, a human being's or a paper person's? Private or public? asks Mr. Sadashiva. With shares or without? Small, or for one person only? Raghu puts his pen down. How many kinds of this fellow are there, then?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

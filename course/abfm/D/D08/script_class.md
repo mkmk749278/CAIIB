@@ -171,7 +171,7 @@ N047 · And the loan to the firm comes on easy terms. No collateral. Interest at
 N048 · The fourth window is in Swathi's own branch. Stand-Up India. Mind the first word, stand, not start. This one is really only for some. Every bank branch should give a loan to at least one woman, and to at least one person from a Scheduled Caste or Tribe.
 > 6 C: "STAND-UP INDIA ( 5 April 2016 ): each BRANCH → at least 1 WOMAN + 1 SC / ST borrower"
 
-N049 · From ten lakh to one crore. And only for something that's completely new, a first business. It's called greenfield, like a green meadow on which nothing stands yet.
+N049 · From ten lakh to one crore. And only for something that's completely new, a first business. It's called greenfield, like a green meadow on which nothing stands yet. SIDBI looks after the scheme and runs its portal.
 > 6 C: "₹10 LAKH to ₹1 CRORE · GREENFIELD = first venture · up to 7 years, pause up to 18 months"
 
 N050 · The Cabinet has extended it in November twenty twenty-six, until the end of March twenty thirty-one, with a guarantee of eighty-five percent.
@@ -212,6 +212,9 @@ N060 · SAMRIDH, BIG, NIDHI.
 
 N061 · And while we're on farming, one more name that the exam asks only for its full form. S-F-A-C. It belongs to the ministry of agriculture, and runs the electronic market for farmers, e-NAM. Small Farmers' Agri-Business Consortium. It once gave venture money too, but that's closed.
 > 7 C: "SFAC = SMALL FARMERS' AGRI-BUSINESS CONSORTIUM · runs e-NAM · its venture capital assistance: closed"
+
+N061a · And one for women who found a firm, asked for its full form too. WING. It's the Women Capacity Development Program. It comes from the D-P-I-I-T, not from SIDBI, and it gives workshops and mentors, no money.
+> 6 C: "WING = WOMEN CAPACITY DEVELOPMENT PROGRAM · DPIIT, not SIDBI · workshops, mentoring"
 
 
 ## Eighteen months old

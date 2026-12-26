@@ -1,6 +1,6 @@
-# D16 · "Somebody Who Doesn't Exist" · CLASS EDITION (r1, with cue sheet)
+# D16 · "Somebody Who Doesn't Exist" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 8 / 9 / 9 · Gemini 3 r4: 8 / 8 / 9 / 9; their points mended
 - Syllabus: D16.1 to D16.3 — Companies Act, 2013: company, corporate personality, veil, company and partnership.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); see `story_D.md` and `D_status.md`. Raghu's future company: Tengina Foods.
@@ -84,7 +84,7 @@ N021 · Is it a citizen of India, with a vote?
 N022 · No. A person, but no citizen.
 > 3 C: "✗ not a citizen"
 
-N023 · And one thing's on every list of the wrong answers. Unlimited liability of the members, perpetual succession, separate entity. Which isn't a usual feature of a company?
+N023 · And one question comes back again and again. Unlimited liability of the members, perpetual succession, separate entity. Which isn't a usual feature of a company?
 > 3 C: "not a usual feature: UNLIMITED liability / PERPETUAL succession / separate ENTITY → ?" · H: 5 s
 
 N024 · Unlimited liability.
@@ -96,7 +96,7 @@ N025 · How does somebody without a hand sign? Earlier it had a common seal, a s
 
 ## Whom the Act covers
 
-N026 · What does the Act say about what a company is? Only one dry sentence, in section two, clause twenty. A company that's been formed under this Act, or under an earlier one.
+N026 · How does the Companies Act explain what a company is? Only one dry sentence, in section two, clause twenty. A company that's been formed under this Act, or under an earlier one.
 > 4 C: "COMPANY ( section 2 ( 20 ) ) = incorporated under the Companies Act, 2013 or an EARLIER company law"
 
 N027 · Your bank's a company, too. Now the Companies Act says one thing and the Banking Regulation Act another. Which one counts?
@@ -111,7 +111,7 @@ N029 · It's the same with insurance and electricity. Their special Act prevails
 N030 · There's a wider word, body corporate. It takes in foreign companies as well. One's expressly left out. Your old friend, the co-operative society.
 > 4 C: "BODY CORPORATE: + FOREIGN companies · ✗ registered CO-OPERATIVE SOCIETY"
 
-N031 · Now, who counts as a member of a company? Whoever signed at the start. Whoever agreed in writing and has his name entered in the register. And whoever has his shares in the depository, in electronic form.
+N031 · Now, who counts as a member of a company? Whoever signed the memorandum at the start. Whoever agreed in writing and has his name entered in the register. And whoever has his shares in the depository, in electronic form.
 > 4 C: "MEMBER = signed the MEMORANDUM · or agreed in writing + in the REGISTER · or beneficial owner in a DEPOSITORY"
 
 
@@ -159,7 +159,7 @@ N044 · So a man can hide behind the company. And if he does it so as to cheat?
 N045 · Then the judge pulls the mask off and looks at who's behind it. That's called lifting the corporate veil.
 > 6 C: "LIFTING ( piercing ) the CORPORATE VEIL"
 
-N046 · He'd signed that he'd never take his old boss's customers. So he founds a company, and lets the company do it.
+N046 · An example. A man had signed that he'd never take his old boss's customers. So he founds a company, and lets the company take them.
 > 6 C: "promised not to compete → does it through a COMPANY → veil lifted ✓ FRAUD"
 
 N047 · Somebody hides his taxes behind five companies. And in wartime, the court lifts the veil if a company's owners all belong to an enemy country.
@@ -177,7 +177,7 @@ N050 · And if it was founded with false papers, the National Company Law Tribun
 
 ## Firm and company
 
-N051 · Put the two side by side. Nagaveni's firm, Raghu's company. I'll name a thing, and you say firm or company. A person of its own. Firm, or company?
+N051 · Now put the two side by side, Nagaveni's partnership firm and Raghu's company. I'll name a thing, and you say firm or company. A person of its own. Firm, or company?
 > 7 C: "separate PERSON = FIRM / COMPANY?" · H: 4 s
 
 N052 · Company.
@@ -306,7 +306,7 @@ N089 · Two, clause twenty.
 
 ## Its first name
 
-N090 · Raghu writes a name on the sheet. Tengina Foods. And whose is the factory then? asks Nagaveni. Not mine, says Raghu slowly. His. Tell me the shoemaker, the four gifts, the three numbers, and when the mask comes off.
+N090 · Raghu writes a name on the sheet. Tengina Foods. And whose is the factory then? asks Nagaveni. Not mine, says Raghu slowly. His. Tell me the shoemaker, the four gifts, how many members it takes, and when the mask comes off.
 > 11 C: "SALOMON? · 4 GIFTS? · 2 / 200 / 7? · VEIL?" · H: 22 s
 
 N091 · The company's another person. It lives on, it owns, it sues. Two to two hundred, or seven and more. And the mask comes off for fraud.
