@@ -40,93 +40,93 @@ The telephone of Noorjahan, Zubeida's mother, is nineteen years old, and is held
 
 It has keys, and no internet. Can she see her balance on it? Last time we left this question open.
 
-Yes. Rahmath presses star, nine, nine, hash. And there it stands.
+Yes. Rahmath presses star, ninety-nine, hash, and there it stands.
 
-A bank can come into your phone by three roads. By an app. This needs a clever phone and the internet.
+A bank can come into your phone in three ways. By an app, which needs a smartphone and the internet.
 
-By S-M-S. You write a word, and get an answer.
+By S-M-S. You write a word, and you get an answer.
 
-And by star ninety-nine hash. It works on any phone, however old.
+And by star ninety-nine hash, called U-S-S-D, which works on any phone, however old.
 
-It was made by N-P-C-I, and it speaks many Indian languages.
+It was made by N-P-C-I, the company that also runs U-P-I, and it speaks many Indian languages.
 
-What can she do with it? See the balance, see the last entries, send money, and set her UPI PIN.
+What can she do with it? She can see her balance and her last entries, send money, and set her UPI PIN.
 
-A fisherman is far out, without internet, with an old phone, but with a signal. Which of the three roads does he take? (pause 6 seconds)
+A fisherman is far out at sea, without internet, with an old phone, but with a signal. Which of the three ways can he use? (pause 6 seconds)
 
 Star ninety-nine hash.
 
-May any company offer a mobile bank? No. Only banks with a licence, which are supervised, and are really here in India.
+May any company offer mobile banking? No. Only banks that have a licence, are supervised, and are physically present in India.
 
-And they must have core banking. Without a central store, the phone would find nothing.
+And they must have core banking. Without a central system, the phone would find nothing.
 
-It must run on every network. Not only for the customers of one telephone company.
+It must also work on every telephone network, and not only for the customers of one company.
 
-At the beginning a bank may start with one. But for six months at most.
+At the beginning a bank may start with one network, but for six months at most.
 
-A bank has offered its mobile banking for a year now, only for customers of one telephone company. Is that in order? (pause 5 seconds)
+A bank has offered mobile banking for a year now, but only for customers of one telephone company. Is that allowed? (pause 5 seconds)
 
-No.
+No. Six months at most.
 
-If money goes out, one key is not enough. Two are needed. One is what you know, the mobile PIN.
+If money goes out, one factor is not enough. There must be two, and that is called two-factor authentication. One is something you know, the mobile PIN.
 
-The other can be your phone itself.
+The other can be something you have, your registered phone.
 
-And on its way, the message is locked, so that nobody can read it. For small sums up to five thousand, it may also go without this lock, if there is other protection.
+And on its way, the message is encrypted, locked so that nobody can read it. For small sums up to five thousand rupees, it may go without encryption if there is other protection.
 
 How much may you spend by phone in a day? RBI has set no daily limit for purchases. The board of each bank decides.
 
-But if someone gets cash at the other end, without an account, there is a limit. Ten thousand each time, twenty-five thousand in a month.
+But if someone gets cash at the other end, without an account, there is a limit. It is ten thousand each time, and twenty-five thousand in a month.
 
 Who decides how much a customer may pay by phone in a day: RBI, the telephone company, or the board of the bank? (pause 6 seconds)
 
 The board of the bank.
 
-Rahmath's cousin sends her uncle in the village cash, ten thousand on Monday and ten thousand on Friday. How much is still possible this month? (pause 7 seconds)
+Rahmath's cousin sends her uncle in the village cash, ten thousand on Monday and ten thousand on Friday. How much more can she send him this month? (pause 7 seconds)
 
 Five thousand.
 
-Now to the large screen. Internet banking. That is the sister of the house with bricks and mortar.
+Now let us move to the larger screen, internet banking, the online partner of the brick-and-mortar branch.
 
-There are three levels, and RBI has described them. On the first, you can only read. Rates, addresses, forms.
+There are three levels, and RBI has described them. The first is basic. You can only read, rates, addresses, forms.
 
-On the second you can ask and apply, and see your balance. But no money moves.
+The second is simple transactional. You can ask and apply, and see your balance, but no money moves.
 
-On the third, all of it. Transfers, bills, tickets.
+And the third is fully transactional. Transfers, bills, tickets, everything.
 
 On a website you can see your balance, and order a cheque book, but not transfer anything. Which level? (pause 6 seconds)
 
-The second.
+The second, simple transactional.
 
 A programmer who is always travelling pays his bills, transfers by NEFT, books his flights, and buys gold bonds, all of it on the bank's website. What is he using? (pause 5 seconds)
 
 Internet banking, on the third level.
 
-Who may use it? Somebody who has the account alone.
+Who gets internet banking? First, somebody who has the account alone.
 
-Or two who may each act alone. Anyone or survivor.
+Then two people who may each act alone, with anyone or survivor.
 
-A company, a trust or a society, too. For them there is a window of their own.
+A company, a trust or a society gets it too, with a corporate module of its own.
 
-And if two must always sign together? Then not so easily. How should two people press the button at the same time?
+And if two people must always sign together? Then usually they can only look, and not send money. How should two people press one button at the same time?
 
-And foreigners who have no bank here, may not offer it to us either.
+And a foreign bank that is not present in India may not offer it to us either.
 
-A trust, a private company, a couple who must both sign. Who does not get the full key? (pause 7 seconds)
+A trust, a private company, a couple who must both sign. Who usually cannot transfer money over the internet? (pause 7 seconds)
 
 The couple.
 
-How is this house guarded? Between the internet and the bank there stands a wall.
+How is the bank's system guarded? Between the internet and the bank there stands a wall, the firewall.
 
-Everything that passes is locked. In old books you will find a hundred and twenty-eight bit. Today it says, strong, as the world does it now.
+Everything that passes is encrypted. In old books you will find a hundred and twenty-eight bit. Today the rule asks for strong encryption, by current international standards.
 
-And here there is no exception for small sums. Without a lock, not one rupee goes.
+And here there is no exception for small sums. Without encryption, not one rupee goes.
 
-Three people must watch, and may not be the same. One makes the rules, one builds, and one checks.
+Three people must watch the security, and they must be separate. The security officer makes the rules, the I-T division builds the system, and an auditor checks it.
 
-A last thing. Stopping a payment. With a cheque you have a day. Here it is gone in seconds.
+One last thing, stopping a payment. With a cheque you may have a day. Here the money is gone in seconds, and the bank must tell the customer so.
 
-Without this lock, how much can a customer transfer over the internet, and how much by phone? (pause 8 seconds)
+Without encryption, how much can a customer transfer over the internet, and how much by phone? (pause 8 seconds)
 
 Nothing over the internet, five thousand by phone.
 
@@ -138,17 +138,17 @@ Star ninety-nine hash.
 
 Two partners must sign together. They want to transfer over the internet. What does she say? (pause 6 seconds)
 
-Not in the ordinary way.
+Usually it is not possible, because they sign jointly.
 
 Mr Peters, the manager, says, the telephone company decides how much a customer may pay. Is that right? (pause 5 seconds)
 
-No. The board of the bank.
+No. The board of the bank decides.
 
-And an app lets one pay with only the mobile PIN, from any phone. What is missing? (pause 6 seconds)
+And an app lets you pay from any phone with only the mobile PIN. What is missing? (pause 6 seconds)
 
 The second factor.
 
-Five from the paper. One. Through which three ways does mobile banking come? (pause 8 seconds)
+Five from the paper. One. What are the three ways of mobile banking? (pause 8 seconds)
 
 App, S-M-S, and U-S-S-D.
 
@@ -156,28 +156,28 @@ Two. Does star ninety-nine hash need the internet? (pause 5 seconds)
 
 No.
 
-Three. What can you do by mobile banking: balance, statement, transfer, or all three? (pause 5 seconds)
+Three. What can you do by mobile banking, see the balance, get a statement, transfer money, or all three? (pause 5 seconds)
 
-All of it.
+All three.
 
-Four. On which level of a bank's website can you transfer money? (pause 5 seconds)
+Four. On which level of internet banking can you transfer money? (pause 5 seconds)
 
-On the third, fully transactional.
+On the third, the fully transactional one.
 
-Five. How much without encryption by phone? (pause 5 seconds)
+Five. By phone, up to how much may go without encryption? (pause 5 seconds)
 
 Up to five thousand.
 
 The rubber band is back on, so let us check three things from memory. One. For how long may a bank serve only one telephone company? (pause 5 seconds)
 
-Six months. Two. The ceiling for cash at the other end, in a month? (pause 5 seconds)
+Six months. Two. What is the monthly limit for cash at the other end? (pause 5 seconds)
 
-Twenty-five thousand. And the last one. Which three must be different people in security? (pause 9 seconds)
+Twenty-five thousand. And the last one. Which three roles in security must be separate? (pause 9 seconds)
 
-The one who makes the rules, the one who builds, and the one who checks.
+The security officer, the I-T division, and the auditor.
 
 Noorjahan looks at her balance for a long time. So it knows this, she says, and never told me.
 
-So many doors. But who goes out and brings people in? The clerk at the counter, or a stranger on commission?
+So many ways into the bank. But who goes out and brings people in? A clerk from the counter, or a stranger on commission? Take this question with you.
 
-She asks whether it could also wake her in the morning. It has done that for nineteen years, says Zubeida.
+Noorjahan asks whether the phone could also wake her in the morning. It has done that for nineteen years, says Zubeida.

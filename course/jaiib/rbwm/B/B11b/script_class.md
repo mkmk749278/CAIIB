@@ -1,6 +1,6 @@
 # B11b · "The bill for the shoes" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Billing cycle, free days, total and minimum amount due, interest from the day of purchase, with sums; cash from the machine; late payment; APR and effective rate; second part of the plan of B11
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1 (credit cards: billing and interest).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vasanthi (24) and her flatmate Deepika. Case: Sirumalai Commercial Bank, Natham: Prabha, Mr Joshua.
@@ -14,7 +14,7 @@ N001 · Vasanthi has put her bill on the desk of Bhadra Bank, and she has turned
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
-N002 · Both have bought much. Deepika has paid everything, and Vasanthi only a part.
+N002 · Both of them have spent a lot. Deepika has paid the full bill, and Vasanthi only a part.
 
 > 1 C: "Deepika paid ALL · Vasanthi paid a PART"
 
@@ -152,7 +152,7 @@ N034 · But only on what is still open. The part that she has paid is taken off.
 
 > 1 C: "On the amount STILL OUTSTANDING, after payments"
 
-N035 · How high is it? Three per cent a month. That sounds small.
+N035 · How high is this interest, what the bill calls the finance charge? Three per cent a month. That sounds small.
 
 > 1 C: "3 % a MONTH"
 
@@ -160,7 +160,7 @@ N036 · Multiply it by twelve. How much is it for a year?
 
 > 1 C: "3 × 12 = ?" · H: 6 s
 
-N037 · Thirty-six per cent a year. More than any other loan in this house.
+N037 · Thirty-six per cent a year. More than any other loan in this bank.
 
 > 1 C: "36 % a YEAR"
 
@@ -274,7 +274,7 @@ N063 · Both the same.
 
 ## Too late
 
-N064 · And if she pays nothing at all? For three days, nothing may happen.
+N064 · And if she pays nothing at all? She gets a three-day grace period when nothing can happen.
 
 > 1 C: "Unpaid: 3 days of grace"
 
@@ -350,7 +350,7 @@ N081 · Twenty to fifty days.
 
 > 1 C: "20 to 50 days"
 
-N082 · Two. After the due date, what is lost?
+N082 · Two. If you do not pay in full by the due date, what is lost?
 
 > 1 C: "2. Not paid in full by the due date → lost?" · H: 6 s
 

@@ -32,7 +32,7 @@ N005 · The first thing is simple. A bank may not send anybody a card for which 
 
 > 1 C: "UNSOLICITED card ✗ may not be sent"
 
-N006 · And if it does so all the same, makes it active, and sends a bill? Then it must take back the whole bill.
+N006 · And if it still sends the card, activates it, and sends a bill? Then it must cancel the whole bill.
 
 > 1 C: "Bill sent → REVERSE all charges"
 
@@ -94,7 +94,7 @@ N020 · There is one exception, taxes of the government.
 
 > 1 C: "Exception: government TAXES"
 
-N021 · Which fee can the bank give up, if it likes? The yearly fee.
+N021 · Which fee can the bank waive, if it likes? The yearly fee.
 
 > 1 C: "Can be WAIVED: joining and YEARLY fee"
 
@@ -112,11 +112,11 @@ N024 · No. Interest does not count.
 
 ## I want to go
 
-N025 · If somebody wants to give his card back, the bank must let him go. Within seven working days. This was asked eight times.
+N025 · If somebody wants to close his card and has no pending dues, the bank must close it within seven working days. This was asked eight times.
 
 > 1 C: "CLOSURE: within 7 WORKING DAYS, if nothing is due (asked 8 times)"
 
-N026 · If it takes longer, it pays him five hundred rupees for each day.
+N026 · If it takes longer, it pays him five hundred rupees for each calendar day of delay, including Sundays.
 
 > 1 C: "Delay → Rs 500 a DAY to the customer"
 
@@ -142,7 +142,7 @@ N031 · Two thousand rupees. Four days, and here every day of the calendar count
 
 ## The strict brother
 
-N032 · At noon an old gentleman takes out a card that looks like all the others. But mine is strict, he says.
+N032 · Now let us look at three special types of cards. At noon an old gentleman takes out a card that looks like all the others, but mine is strict, he says.
 
 > 1 C: "A strict card"
 
@@ -214,7 +214,7 @@ N048 · Now it is a secured card. If she does not pay, we have the deposit.
 
 > 1 C: "SECURED credit card"
 
-N049 · As long as the card lives, she cannot break the deposit.
+N049 · As long as the card stays active, she cannot break the deposit.
 
 > 1 C: "Deposit cannot be broken meanwhile"
 

@@ -46,7 +46,7 @@ More than he hopes for.
 
 The first thing is simple. A bank may not send anybody a card for which he has not asked.
 
-And if it does so all the same, makes it active, and sends a bill? Then it must take back the whole bill.
+And if it still sends the card, activates it, and sends a bill? Then it must cancel the whole bill.
 
 And it pays him a penalty. Twice the amount.
 
@@ -76,7 +76,7 @@ And everything that costs money must be told on the first day. Later, no new cha
 
 There is one exception, taxes of the government.
 
-Which fee can the bank give up, if it likes? The yearly fee.
+Which fee can the bank waive, if it likes? The yearly fee.
 
 Many do it, if you spend enough in a year, or are a very good customer. The tax on it, nobody can give up.
 
@@ -84,9 +84,9 @@ Vasanthi spends fifty-nine thousand five hundred. Then interest of nine hundred 
 
 No. Interest does not count.
 
-If somebody wants to give his card back, the bank must let him go. Within seven working days. This was asked eight times.
+If somebody wants to close his card and has no pending dues, the bank must close it within seven working days. This was asked eight times.
 
-If it takes longer, it pays him five hundred rupees for each day.
+If it takes longer, it pays him five hundred rupees for each calendar day of delay, including Sundays.
 
 And a card that sleeps for more than a year? The bank writes to him. If he does not answer in thirty days, it closes the card.
 
@@ -98,7 +98,7 @@ The seven working days of a customer ended on the tenth. He owes nothing. His ca
 
 Two thousand rupees. Four days, and here every day of the calendar counts, also a Sunday.
 
-At noon an old gentleman takes out a card that looks like all the others. But mine is strict, he says.
+Now let us look at three special types of cards. At noon an old gentleman takes out a card that looks like all the others, but mine is strict, he says.
 
 It is a charge card. Each month he must pay all of it. There is no minimum, and nothing can be carried over.
 
@@ -132,7 +132,7 @@ A card against the deposit. We put our mark on it, a lien, and give her a limit 
 
 Now it is a secured card. If she does not pay, we have the deposit.
 
-As long as the card lives, she cannot break the deposit.
+As long as the card stays active, she cannot break the deposit.
 
 And if she pays on time, she builds up a good name. In a year she may not need the fixed deposit as a safety net any more.
 

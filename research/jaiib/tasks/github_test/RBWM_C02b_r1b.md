@@ -46,7 +46,7 @@ T is the day on which it happened. Then five days by the calendar, Sundays inclu
 
 The bank must put the money back by itself.
 
-And the hundred rupees, too, come by themselves. She need not write, need not ask, need not complain.
+And the hundred rupees a day is credited automatically, she does not need to write, ask, or complain.
 
 In the options there are periods, fifteen days, thirty days. Leave them.
 
@@ -82,7 +82,7 @@ At the machines of other banks, it depends on the town. In the six big cities th
 
 Which six? Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad.
 
-Now the trick. If you go to both, do you have eight? No. Five altogether, at the most.
+Now the trick: if you use other banks' machines in both a big city and a smaller town, do you get eight free? No, five altogether at other banks, at the most.
 
 And after that it costs. Twenty-three rupees at most, plus tax. In older books you find twenty, or twenty-one.
 
@@ -102,7 +102,7 @@ The network.
 
 Zubeida had her card with her. Her daughter never has.
 
-She taps on, withdraw with UPI. A square appears on the screen, she photographs it, and types her UPI PIN.
+She taps on, withdraw with UPI. A Q-R code appears on the screen, she scans it, and enters her UPI PIN.
 
 Out comes the money. This is the interoperable cardless withdrawal.
 
@@ -112,7 +112,7 @@ You say yes through UPI, and the banks settle it among themselves through the sw
 
 You can also put money in that way, without a card. Less than fifty thousand.
 
-With what does one identify oneself in a cardless withdrawal, with the PIN of the card, or with UPI? (pause 5 seconds)
+How do you authenticate a cardless withdrawal, with the card PIN, or with UPI? (pause 5 seconds)
 
 With UPI.
 
@@ -122,7 +122,7 @@ More than ten hours without cash in a month, ten thousand rupees, for each machi
 
 This money goes to RBI, not to you. Yours is the hundred a day. Do not mix them up.
 
-And if a machine gives out a false note, that costs ten thousand, too.
+And if a machine dispenses a fake note, that carries a ten thousand rupee fine too.
 
 A machine was empty for six hours in May, and another one for fourteen. For which one is there a fine? (pause 6 seconds)
 

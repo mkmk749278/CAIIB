@@ -28,7 +28,7 @@ N004 · But before anyone asks about fault, Chethan does one thing. He blocks. T
 
 > 1 C: "FIRST STEP: BLOCK the account, card, channel"
 
-N005 · So that not still more goes out while we are talking.
+N005 · So that no more money goes out while we are talking.
 
 > 1 C: "Stop further loss"
 
@@ -74,7 +74,7 @@ N015 · There is also an attack which steals nothing, but blocks everything. Tho
 
 > 1 C: "DISTRIBUTED DENIAL OF SERVICE (DDoS): thousands of machines flood the server"
 
-N016 · There it is about the open door, not about the secret.
+N016 · This is a denial-of-service attack, it blocks access rather than stealing secrets.
 
 > 1 C: "Hits AVAILABILITY, not secrecy"
 
@@ -104,7 +104,7 @@ N022 · And what is lost after that, the bank bears. That is why it is worth rin
 
 > 1 C: "AFTER reporting: the BANK bears it"
 
-N023 · And in the third, nobody of the two is to blame. Somebody outside broke in.
+N023 · And in the third case, neither of the two is to blame, an outsider broke in.
 
 > 1 C: "3. THIRD-PARTY breach: fault of neither"
 
@@ -242,7 +242,7 @@ N054 · Three working days.
 
 ## Quarrels that are none
 
-N055 · Not every quarrel is a theft. A man pays a dealer for a fridge, and no fridge comes. Must the bank pay?
+N055 · Not every dispute is a fraud. A man pays a dealer for a fridge, and no fridge arrives. Must the bank pay?
 
 > 1 C: "Paid the dealer, no fridge came → bank liable?"
 
@@ -308,7 +308,7 @@ N070 · And Mr Gonsalves, the manager, says, we shall first inquire for two mont
 
 > 1 C: "Q4. Money back after a 2-month inquiry → ?" · H: 7 s
 
-N071 · Ten working days, and only then the rest.
+N071 · The shadow credit must come within ten working days, while the inquiry can take up to ninety days.
 
 > 1 C: "Shadow reversal in 10 working days"
 

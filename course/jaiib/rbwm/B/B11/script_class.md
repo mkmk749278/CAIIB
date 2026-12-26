@@ -32,7 +32,7 @@ N005 · In Vasanthi's account there are nine hundred rupees, and the shoes cost 
 
 > 1 C: "Rs 900 in the account · shoes Rs 2,400"
 
-N006 · The bank had told her before, up to sixty thousand, you may. That is the limit, agreed in advance.
+N006 · The bank had already told her she may spend up to sixty thousand rupees. That is her pre-approved limit.
 
 > 1 C: "LIMIT approved in advance: Rs 60,000"
 
@@ -108,7 +108,7 @@ N023 · Then comes her own number. And the last digit is a check digit. If someb
 
 > 1 C: "Middle: the ACCOUNT · LAST digit: CHECK digit"
 
-N024 · And the small gold square? That makes it a smart card, a chip, like a tiny computer. It has a processor and its own memory.
+N024 · And the small gold square? That is a chip, and it makes the plastic a smart card. It is a tiny computer, with a processor and its own memory.
 
 > 1 C: "CHIP (smart card): MICROPROCESSOR + MEMORY (ROM, RAM)"
 
@@ -172,7 +172,7 @@ N038 · Diners Club in the world, the Central Bank of India here.
 
 ## Who may give out such cards?
 
-N039 · Imran laughs. Then I shall found a card too. The Imran card.
+N039 · Imran laughs and says, then I will launch my own card too, the Imran card.
 
 > 1 C: ""The Imran card""
 
@@ -226,7 +226,7 @@ N051 · And for the bank? It is the most dangerous loan that we have. No house, 
 
 > 1 C: "For the bank: UNSECURED"
 
-N052 · The unpaid bills of all card holders are called card receivables. For them RBI has set a risk weight of a hundred and fifty per cent.
+N052 · The unpaid bills of all card holders are called card receivables, and RBI sets a risk weight of a hundred and fifty per cent on them, meaning the bank must hold more capital against them.
 
 > 1 C: "CARD RECEIVABLES: RISK WEIGHT 150 %"
 
@@ -244,7 +244,7 @@ N055 · For the credit card.
 
 ## A case from the textbook
 
-N056 · One more thing, because they ask about it. In the textbook there is a bank, X-Y-Z, that comes late into the card business.
+N056 · Before we move to practice, let us look at one famous textbook case they often ask about: a bank called X-Y-Z that entered the credit card business late.
 
 > 1 C: "Textbook case: XYZ BANK enters the card market"
 

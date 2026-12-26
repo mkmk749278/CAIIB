@@ -1,6 +1,6 @@
 # B12 · "The purse in the phone" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Prepaid payment instruments: what they are, closed system, small and full-KYC, limits, cash, sending money, gift cards, payments abroad, old names; first part of the plan of B12
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B6.3 (prepaid cards).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Master Direction on PPIs 2021, as at 31 December 2026 (new draft not final).
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Harsha (15, bus pass), his aunt Mumtaz (wallet). Case: Kudavanar Commercial Bank, Vedasandur: Dhanush, Mrs Jacob.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · On bus number four in Davanagere, a boy holds his card to a grey box, and it beeps. His aunt pays with her telephone. And Chethan from Bhadra Bank, who sits behind them, is looking for coins. Sit by the window, this is a short ride.
+N001 · On bus number four in Davanagere, a boy holds his card to a grey box, and it beeps. His aunt pays with her phone. And Chethan from Bhadra Bank, who sits behind them, is looking for coins. Sit by the window, this is a short ride.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -62,7 +62,7 @@ N012 · The canteen gives it out, and only the canteen takes it. That is a close
 
 > 1 C: "CLOSED SYSTEM: usable only at the ISSUER'S OWN outlets"
 
-N013 · No cash back, and nothing of anybody else. RBI does not regulate such cards, and nobody needs its permission for them.
+N013 · No cash withdrawal, and it cannot be used at any other merchant's shop. RBI does not regulate such cards, and nobody needs its permission for them.
 
 > 1 C: "No cash · no third party · NOT regulated by RBI"
 
@@ -104,7 +104,7 @@ N022 · And within twenty-four months she must bring her papers.
 
 > 1 C: "To be converted to full KYC within 24 MONTHS"
 
-N023 · If she shows them, she gets the full one. Then up to two lakh may be in it.
+N023 · If she completes full K-Y-C, Know Your Customer, she gets the full-KYC wallet, and up to two lakh may be in it.
 
 > 1 C: "FULL-KYC PPI: balance up to Rs 2 LAKH (old: Rs 1 lakh, till May 2021)"
 
@@ -130,7 +130,7 @@ N028 · Of course. Up to two lakh.
 
 ## What the full one can do
 
-N029 · Cash first. From a bank's card, in a shop, two thousand at a time, and ten thousand a month.
+N029 · First, cash withdrawal. With a bank-issued prepaid card at a shop's card machine, you can draw two thousand at a time, and ten thousand a month.
 
 > 1 C: "CASH at a shop: Rs 2,000 a time · Rs 10,000 a month"
 
@@ -154,7 +154,7 @@ N034 · And your wallet must work with other wallets too, called interoperabilit
 
 > 1 C: "INTEROPERABLE: through UPI (wallets) or card networks (cards)"
 
-N035 · How long does it live? At least one year. We count from the last time that you filled it.
+N035 · How long is it valid? At least one year, counted from the last time you loaded it.
 
 > 1 C: "VALIDITY: at least 1 YEAR from the LAST loading"
 

@@ -22,7 +22,7 @@ N003 · When we parted last time, you were asked, how much of their value may we
 
 > 1 C: "Homework: how much of the value?"
 
-N004 · Little gold, more. Much gold, less. Let us weigh.
+N004 · For a smaller gold loan, we lend a higher share of the value; for a larger loan, a smaller share. Let us weigh the bangles.
 
 > 1 C: "Little gold: more · much gold: less"
 
@@ -178,7 +178,7 @@ N040 · In both, he pays interest only on what he really uses, and only for thos
 
 > 1 C: "INTEREST only on the amount USED, for the days used"
 
-N041 · For cash credit no bank is excluded, however large his loans are. For an overdraft or a current account, the ten crore rule holds, which you know.
+N041 · For cash credit, no bank is barred no matter how large the borrower's total loans are. For an overdraft or a current account, however, the ten crore rule applies, restricting which banks can open it when exposure crosses that mark.
 
 > 1 C: "CC: no restriction · OD, current account: the Rs 10 crore rule"
 
@@ -212,7 +212,7 @@ N048 · And for old people who have a house, but no money. The bank pays them ea
 
 > 1 C: "REVERSE MORTGAGE for senior citizens (own class later)"
 
-N049 · So which one shall Chethan, our sales officer, offer to whom? He asks two things. Is there a thing behind it? And for how long is the money needed?
+N049 · So which loan should Chethan, our sales officer, offer to each customer? He asks two simple questions: is there any security behind it, and for how long is the money needed?
 
 > 1 C: "Which loan? 1. Is there a SECURITY? 2. For HOW LONG?"
 
@@ -246,7 +246,7 @@ N056 · Yes, exactly. The loan is between two and a half and five lakh, so eight
 
 > 1 C: "80 % of 5 lakh = 4 lakh"
 
-N057 · A man has printed shares in a drawer, and a clerk says, on these ten lakh, with a margin of half. From which rule is that?
+N057 · A man has printed shares in a drawer, and a clerk says, on these we can lend up to ten lakh. From which rule is that?
 
 > 1 C: "Q2. "Physical shares: Rs 10 lakh, 50 %" → which rule?" · H: 6 s
 

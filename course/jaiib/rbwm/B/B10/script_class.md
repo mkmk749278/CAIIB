@@ -1,6 +1,6 @@
 # B10 · "The journey of a file" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · The six stages of a retail loan, stand-alone and centralised processing, due diligence, FOIR and DSCR with sums, key facts statement, APR, penal charges, papers back; first part of the plan of B10
+- Status: **c1.2 LOCKED (26 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B5.9 (processing of retail loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Suresh and Nagesh (two borrowers), Usha (at the central loan office). Case: Uppodai Commercial Bank, Ettayapuram: Sumathi, Mr Arulraj.
@@ -24,7 +24,7 @@ N003 · Who of them is better off? You calculated it at home. We come to it at t
 
 ## Six stops
 
-N004 · The road of a loan has six stops, always in the same order. It has been asked for the order.
+N004 · The road of a loan has six stops, always in the same order, and the exam has asked for this exact order.
 
 > 1 C: "SIX STAGES, asked for the ORDER"
 
@@ -40,7 +40,7 @@ N007 · Third, we say yes or no. The sanction.
 
 > 1 C: "3. SANCTION"
 
-N008 · Fourth, the papers are signed, and the security is put in place.
+N008 · Fourth, the papers are signed and the security is put in place, that is documentation.
 
 > 1 C: "4. DOCUMENTATION and creation of SECURITY"
 
@@ -66,7 +66,7 @@ N013 · Appraisal, sanction, documentation, disbursement.
 
 ## Who decides, and where?
 
-N014 · In former times the file never left the branch. The manager knew the man, and decided. It is called the stand-alone model.
+N014 · Earlier, the file never left the branch. The manager knew the man, and decided. It is called the stand-alone model.
 
 > 1 C: "STAND-ALONE model: branch level, manager's judgement, relationship"
 
@@ -232,7 +232,7 @@ N053 · With the yes, he also gets a copy of the contract.
 
 > 1 C: "Copy of the LOAN AGREEMENT to the borrower"
 
-N054 · Shortly before Deepavali, he does not even pay the processing fee. Banks want to win customers in those weeks.
+N054 · And during festive seasons like Deepavali, banks often waive the processing fee altogether to win new customers.
 
 > 1 C: "FESTIVE offer: no processing fee → new customers, more loans, loyalty"
 
@@ -242,7 +242,7 @@ N055 · One year later Suresh pays a week too late. We may charge something. But
 
 > 1 C: "Late by a week"
 
-N056 · In former times, banks simply put two per cent on top of the interest, and then took interest on that too.
+N056 · Earlier, banks simply put two per cent on top of the interest, and then took interest on that too.
 
 > 1 C: "Old: penal INTEREST added to the rate"
 
@@ -268,7 +268,7 @@ N061 · Many years later, the loan is paid. What do we owe him now? His papers, 
 
 > 1 C: "Loan repaid → documents within 30 DAYS"
 
-N062 · If we need longer, it costs us five thousand rupees for each day.
+N062 · If we take longer, it costs the bank five thousand rupees for each day of delay.
 
 > 1 C: "Delay → Rs 5,000 for each DAY"
 

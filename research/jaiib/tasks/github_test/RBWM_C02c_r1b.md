@@ -38,75 +38,75 @@ C02c narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 In Zubeida's village there is a cash machine between the flour mill and the temple, painted orange. No bank has its name on it. A goat has lain down in its shade, and Chethan of Bhadra Bank climbs over it with care. You had better wait until it gets up.
 
-To whom does this machine belong? You have thought about it since yesterday.
+Whose machine is this? That was the question you took home from our last class.
 
-Not to a bank. To a company, which has permission from RBI for it.
+It does not belong to a bank. It belongs to a company that is not a bank, but has permission from RBI.
 
-Such a machine is called white label. White, because no bank's name is on it.
+Such a machine is called a white label A-T-M. White, because no bank's name is on it.
 
-The company has set it up, it belongs to it, and it runs it. All three.
+A non-bank company sets it up, owns it, and operates it. All three. This has been asked nineteen times.
 
-In the options it says, belongs to a company, and is run by a bank. Wrong.
+One exam option says, it is owned by a non-bank company and run by a bank. That is wrong.
 
-Why does RBI allow this? Because banks like to put their machines where there are many already. And nobody thought of the flour mill.
+Why does RBI allow this? Because banks like to put their machines where there are many already, in the cities. Nobody thought of the flour mill.
 
-So there is a rule for where they must stand. One in the city, two in a small town, three in the village.
+So there is a rule for where the company must put its machines. For every one in a big city, two in a small town, and three in a village.
 
-A company sets up a hundred in cities. How many must it set up in villages, at least? (pause 8 seconds)
+A company sets up a hundred machines in cities. How many must it set up in villages, at least? (pause 8 seconds)
 
 Three hundred.
 
-And the company must not be a dwarf. A hundred crore of its own, at all times.
+And the company must be financially strong, it must maintain a net worth of at least a hundred crore rupees at all times.
 
-The first one was called Indicash, in June twenty thirteen, in a small place near Thane. It belonged to a company of the Tatas.
+The first one was called Indicash. It came in June twenty thirteen, in a small place near Thane, and it belonged to a company of the Tatas.
 
-For Zubeida, it is like the machine of a foreign bank. Her visits count among the free ones.
+For Zubeida, it works just like another bank's A-T-M. Her visits count among her free monthly transactions.
 
-The company may not ask her for money itself. It lives on what her bank pays it, and on advertisements.
+The company may not charge her anything itself. It lives on the interchange fee, which her bank pays it, and on advertisements.
 
-Money out, with a card or without. Money in, and paying bills.
+She can take money out, with a card or without one. She can also put money in, and pay her bills.
 
-Only top-up vouchers for the phone it may not sell.
+Only one thing it may not sell, recharge vouchers for the phone.
 
-And if it swallows her money, the same holds. Five days, and then a hundred a day, from her bank.
+And if her money is debited but does not come out, the usual rule holds. Five days, and then a hundred rupees a day, from her bank.
 
-An old man at the flour mill asks, may the company take ten rupees from me for itself? (pause 5 seconds)
+An old man at the flour mill asks, may this company charge me ten rupees directly? (pause 5 seconds)
 
-No.
+No, it may not.
 
-Has a bank bound itself to it, its name may stand there as well. But the name of the company must be bigger.
+If a bank ties up with the company, the bank's name may appear there too, but the company's name must be bigger.
 
-And there is brown, too. This is the one which looks quite like a bank.
+And there is a brown label A-T-M, too. This one looks almost like a bank's own machine.
 
 The name of the bank is on it, but the machine belongs to somebody else.
 
-The provider buys it and looks after it. The bank brings the money and the line.
+The service provider buys the machine and looks after it. The sponsor bank brings the cash and the network.
 
-So the bank has a machine, without having to buy it.
+So the bank gets a machine without having to buy one.
 
-White, no bank stands on it. Brown, a bank stands on it, but it has only rented it.
+So, white label means no bank's name at all. Brown label means a bank's name, on a machine that somebody else owns.
 
-A machine bears the name of a bank. The bank fills it, and another company has bought it. Which colour? (pause 6 seconds)
+A machine bears the name of a bank. The bank fills it with cash, but another company has bought it. Is it white label or brown label? (pause 6 seconds)
 
-Brown.
+Brown label.
 
-Mylarappa has a grocer's shop beside it. On his table lies a small box, for cards. Point of sale.
+Mylarappa has a grocer's shop next to the machine. On his table lies a small card machine, called a point of sale terminal, P-O-S.
 
-You pay with it. But you can also get cash there, and that is not well known.
+You pay with it. But you can also get cash there, and many people do not know that.
 
-Up to two thousand each time, and ten thousand in a month.
+You can get up to two thousand rupees each time, and up to ten thousand in a month.
 
-The same everywhere, in the city and in the village.
+The limit is the same everywhere, in the city and in the village.
 
-In older questions there is one thousand for the cities, and two for the villages. That was so until lately.
+Older questions have one thousand for the cities, and two thousand for the villages. That was the old rule.
 
-Which cards will do? A debit card, a wallet which is fully checked, and UPI.
+Which modes will work? A debit card, a full-K-Y-C prepaid wallet, and UPI.
 
-Not the credit card.
+A credit card is not on this list.
 
-And it costs at most one per cent.
+And the shop may charge one per cent at the most.
 
-Do you have to buy something for it? No. But if you do, both must stand on the slip, one under the other.
+Do you have to buy something for it? No. But if you do, the receipt must show the cash separately.
 
 Zubeida has already fetched two thousand here four times this month. How much can she still get? (pause 9 seconds)
 
@@ -114,78 +114,78 @@ Two thousand.
 
 And what may Mylarappa ask for it, at the most? (pause 7 seconds)
 
-Twenty rupees.
+Twenty rupees, one per cent.
 
-On his box there is a new sticker, right down in the corner. Mylarappa has not put it there.
+On his card machine there is a new sticker, right down in the corner. Mylarappa has not put it there.
 
-Do not laugh about it. Somebody may have changed the box, so that it copies the cards.
+Do not laugh about it. Somebody may have changed the machine so that it copies the cards. That is called skimming.
 
-He should not touch it any more, and ring up the bank at once.
+He should stop using it, and call the bank at once.
 
-And if a payment fails, but the money has gone? Five days, a hundred rupees. Always the same melody.
+And if a payment fails after money is debited? Five days, then a hundred rupees a day. Always the same rule.
 
-A waiter finds a thin strip of plastic over the slot of his box. What does he do? (pause 6 seconds)
+A waiter finds a thin strip of plastic over the card slot of his machine. What should he do? (pause 6 seconds)
 
-Stop, and tell the bank.
+Stop using it, and tell the bank.
 
-Before a merchant gets such a box, or a payment page on the internet, one looks at who he is.
+Before a merchant gets such a machine, or a payment page on the internet, the bank checks who he is.
 
-This is a must. The customer check, just as with an account.
+This is compulsory. It is the same customer check, K-Y-C, as for an account.
 
-Why? Otherwise a thief opens a shop which sells nothing, and collects stolen money.
+Why? Because a thief could open a shop which sells nothing, and collect stolen money there.
 
 A new shop for lamps wants to take payments on the internet. What must the company do first? (pause 6 seconds)
 
-Check who the merchant is.
+It must check who the merchant is, by K-Y-C.
 
-Now some practice. In Gonikoppal, Muthamma of Barapole Commercial Bank answers what the people ask at the coffee market.
+Now some practice. In Gonikoppal, Muthamma of Barapole Commercial Bank answers questions at the coffee market.
 
-A picker asks, on this machine there is no bank, is it a swindle? (pause 6 seconds)
+A coffee picker says, there is no bank's name on this machine. Is it a fraud? (pause 6 seconds)
 
-No. It is a white label machine.
+No. It is a white label A-T-M.
 
-A grocer wants to give a customer three thousand in cash through his box. May he? (pause 6 seconds)
+A grocer wants to give a customer three thousand in cash through his card machine. Is that allowed? (pause 6 seconds)
 
-No. Two thousand each time.
+No. The limit is two thousand each time.
 
-Someone wants to draw cash there with his credit card. Is that on the list? (pause 5 seconds)
+Someone wants to draw cash there with his credit card. Is that allowed? (pause 5 seconds)
 
-No.
+No, a credit card is not on the list.
 
-And Mr Baptist, the manager, would like to have ten machines without buying any. What does she suggest? (pause 7 seconds)
+And Mr Baptist, the manager, wants ten machines without buying any. What does she suggest? (pause 7 seconds)
 
-Brown label.
+Brown label A-T-Ms.
 
-Five from the paper. One. Who owns a white label machine? (pause 5 seconds)
+Five from the paper. One. Who owns a white label A-T-M? (pause 5 seconds)
 
-A company which is not a bank.
+A company that is not a bank.
 
-Two. In what ratio must they be spread? (pause 6 seconds)
+Two. In what ratio must they be spread over big cities, small towns and villages? (pause 6 seconds)
 
 One to two to three.
 
-Three. How much cash can one get in a shop, each time and in a month? (pause 7 seconds)
+Three. How much cash can you get at a shop, each time and in a month? (pause 7 seconds)
 
-Two thousand, and ten thousand.
+Two thousand each time, and ten thousand in a month.
 
-Four. What was the name of the first white label machine? (pause 5 seconds)
+Four. What was the name of the first white label A-T-M? (pause 5 seconds)
 
 Indicash.
 
-Five. What must a merchant pass, before he is enrolled? (pause 6 seconds)
+Five. What must a merchant pass before he gets a card machine? (pause 6 seconds)
 
-The customer check, K-Y-C.
+K-Y-C, the customer check.
 
-The goat has got up, so let us check three things from memory. One. Who brings the cash for a brown label machine? (pause 6 seconds)
+The goat has got up, so let us check three things from memory. One. Who brings the cash for a brown label A-T-M? (pause 6 seconds)
 
-The bank. Two. How much net worth must a white label company have? (pause 5 seconds)
+The sponsor bank. Two. How much net worth must a white label company have? (pause 5 seconds)
 
-A hundred crore. And the last one. How much may the shop charge for cash? (pause 5 seconds)
+A hundred crore. And the last one. How much may the shop charge for giving cash? (pause 5 seconds)
 
 One per cent at most.
 
-Mylarappa scratches off the sticker. It was from his granddaughter, a small blue fish. He rings the bank all the same.
+Mylarappa scratches off the sticker. It was from his granddaughter, a small blue fish. He calls the bank all the same.
 
-And at night somebody writes to Zubeida, your account is blocked, press here. She presses. Who bears the loss?
+And at night Zubeida gets a message, your account is blocked, press here. She presses. Who bears the loss? Think about it until our next class.
 
 The goat now lies in front of the flour mill. There it is even cooler.
