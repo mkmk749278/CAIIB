@@ -14,7 +14,7 @@ N001 · Somebody has painted a large circle on the wall of the lunch room of Kad
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Anasuya's daughter gets an education loan, and that counts as priority sector. The wedding of her brother does not. You were asked who decides that, and how much a bank must lend to such people.
+N002 · Anasuya's daughter gets an education loan, and that counts as priority sector. A loan for her brother's wedding does not. You were asked who decides that, and how much a bank must lend to such people.
 
 > 1 C: "Homework: who belongs to the priority sector? how much must a bank lend?"
 
@@ -66,7 +66,7 @@ N013 · Now the large numbers. A commercial bank, forty per cent. A foreign bank
 
 > 1 C: "Domestic COMMERCIAL BANKS, FOREIGN BANKS with 20 or more branches: 40 %"
 
-N014 · Small Finance Banks were made for small people. So they must give more, sixty per cent. In books from before twenty twenty-six it is seventy-five.
+N014 · Small Finance Banks were made for small borrowers. So they must give more, sixty per cent. In books from before twenty twenty-six it is seventy-five.
 
 > 1 C: "SMALL FINANCE BANKS: 60 % (old: 75 %, changed January 2026)"
 
@@ -78,7 +78,7 @@ N016 · And the Regional Rural Banks, which work right in the villages, seventy-
 
 > 1 C: "REGIONAL RURAL BANKS: 75 %, the highest"
 
-N017 · With one small limit. Loans to medium enterprises, social infrastructure, and renewable energy count for them only up to fifteen per cent.
+N017 · With one small limit. For Regional Rural Banks, loans to medium enterprises, social infrastructure, and renewable energy together count only up to fifteen per cent.
 
 > 1 C: "RRB: medium enterprises + social infrastructure + renewable energy count only up to 15 %"
 
@@ -128,7 +128,7 @@ N028 · And last the weaker sections, twelve. Those are, for example, small farm
 
 > 1 C: "WEAKER SECTIONS: 12 % (small and marginal farmers, artisans, SC / ST, self help groups …)"
 
-N029 · Only for a Regional Rural Bank is the weaker sections sub-target fifteen per cent.
+N029 · For a Regional Rural Bank alone, the weaker sections sub-target is fifteen per cent.
 
 > 1 C: "RRB: weaker sections 15 %"
 
@@ -204,7 +204,7 @@ N046 · Seven and a half per cent, three hundred crore.
 
 > 1 C: "7.5 % = Rs 300 crore"
 
-N047 · The second one is a foreign bank with eleven branches. It has given thirty-two per cent as export credit, and nothing else. Has it done its duty?
+N047 · The second one is a foreign bank with eleven branches. It has given thirty-two per cent as export credit, and nothing else. Has it met its priority sector target?
 
 > 1 C: "Q4. Foreign bank, 11 branches: export 32 %, other 0 → done?" · H: 7 s
 
@@ -272,7 +272,7 @@ N062 · For the Regional Rural Banks.
 
 > 1 C: "RRB"
 
-N063 · Anasuya has eaten with us, and she tells it to her daughter on the phone. They must give forty of every hundred to people like us. Eighteen of that to farmers, and ten to those with a little land. So nobody does you a favour. You are in the circle.
+N063 · Anasuya has eaten with us, and she tells it to her daughter on the phone. They must give forty of every hundred to people like us. Eighteen of that hundred goes to farmers, and ten to those with a little land. So nobody does you a favour. You are in the circle.
 
 > 1 M: centre "B19: priority sector" · "8 categories · since 1 April 2025" · "Targets: commercial, foreign 20+ 40 % · SFB, UCB 60 % · RRB 75 %" · "Foreign under 20: 40 = export up to 32 + 8 other" · "Sub-targets: agriculture 18 ⊃ non-corporate 14 ⊃ small 10 · micro 7.5 · weaker 12 (RRB 15)" · "Base: ANBC or CEOBSE, higher" · "CRR 3 %, SLR 18 %"
 

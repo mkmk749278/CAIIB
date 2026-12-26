@@ -7,6 +7,10 @@ This file wins over the plans. The proven answer of each question is in `recalls
 | RBWM-0042 | B03 | its facts (Section 6, insurance) stand there |
 | RBWM-0136 | B14 | the cash limit for a demand draft stands there |
 | RBWM-0143 | B03 | compares the loan products of B03 |
+| RBWM-0162 | B12 | prepaid instruments: F2-185 to F2-188 |
+| RBWM-0179, 0180 | B06 | minors and visually impaired customers: F2-50, F2-51, N2-13, F1-108 |
+| RBWM-0225 | B03 | lockers: F1-143 to F1-148 |
+| RBWM-0255 | B07 | one line: insurance commission has its own TDS line; a fire claim is not income. Garbled recall |
 | RBWM-1177, 1182 | B04 | one line each: the rating agencies, the control number on a credit report. Count of agencies: check SEBI's list again before the script |
 | RBWM-0456, 0458 | B17 | blockchain facts F3-64, F3-70 stand there |
 | RBWM-0457 | B12 | tap-and-pay facts F2-210, F2-212 stand there |
@@ -22,4 +26,10 @@ This file wins over the plans. The proven answer of each question is in `recalls
 | RBWM-1579 | C06 | principal nodal officer, appellate authority, CRPC: open the 2026 scheme for the officer's name |
 | RBWM-1590, 1591 | C07 | one line each (CSO is a government office; SWOT) |
 
-Machine check (`make_plan.py RBWM --check`): A01 to A05 345 of 345 facts and questions placed, B01 to B04 289, B15 to B17 216, C05 to C07 181.
+Machine check (`make_plan.py RBWM --check`): A01 to A05 345 of 345 facts and questions placed, B01 to B04 289, B05 to B07 306, B08 to B10 198, B11 to B14 370, B15 to B17 216, C05 to C07 181.
+
+Points Gemini raised about old and new figures, followed in the scripts:
+- current accounts: ₹10 crore line from 1 April 2026 (F2-21, F2-22); the ₹5 to 50 crore band is the old rule (trap card).
+- RBWM-1321: card balance after a part payment: RBI charges interest on what is really unpaid (N3-25); the old exam key used the full sum. Work the sum again from the Directions before the script.
+- RBWM-1351: cash loading of a prepaid instrument: check the paragraph again in the Directions before the script.
+- F2-221: the new rule on complaint times starts on 1 January 2027: year-end check.
