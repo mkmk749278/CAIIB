@@ -114,3 +114,9 @@
 | D33b | The eleventh of July's over. No letter. Mr. Sadashiva lays a new… | Where's the signature here? | Sindhanur school ( Sandeep ) |
 | D34b | Anybody can hang a key on his door and write Lydia on… | Or only a very bad joke? | Sagara spices ( Deepak, Ayesha ) |
 | D04 | His name's Manjunath, he's twenty-six, and he'd like two lakh for a… | Am I free now? | Karkala tiles (Jayalakshmi, Sudhakar) ₹8 lakh, cap ₹5 lakh |
+| D06b | Pressing charge eleven thousand. No money, no oil. It's written on the… | She puts the bangles on Priyanka's desk. | Chitradurga tractors (Rathna, Basavaraj) |
+| D05 | Half a year's rest they gave him, says the barber, and holds… | Now he stands in front of her and says, and what do I get… | Udupi boats (Vasanti, Keshava) |
+| D03 | A man from Gubbi has lost a paper. A demand draft for… | If he doesn't pay, I will. | Kundapura fire (Savithri, Ganapayya) ₹6 lakh, ₹20,000 |
+| D01 | In the branch near the market there's a board on the counter.… | The boy has just turned seventeen. | Hassan, coffee dryer (Chandrakala, Umesh) |
+| D06 | The miller nodded, and rolled the fifty sacks into his shed. Nagaveni's… | And on the door there's a note, chalked on: pressing charge eleven thousand, no… | Mysuru silk looms (Bhargavi, Shankar) |
+| C30 | Rukmini puts the brown envelope on Imran's desk and takes her hand… | Why did your bank keep a part of my interest? | Mudbal Cotton Bank (Channamma, Yusuf Ali), pension ₹10 lakh old = ₹1,04,000 |

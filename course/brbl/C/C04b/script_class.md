@@ -1,6 +1,6 @@
 # C04b · "Two Chairs in Front of the Council" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/8.5/8.5; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8.5 / 8.5 / 9.5 / 9 · Gemini 5 r4: 8.5 / 8 / 9.5 / 9; their points mended
 - Syllabus: C2.3, C2.4, C2.8, C2.9 (second half) — conciliation, award, appeal; penalties; National Board and Advisory Committee.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". MSMED (Amendment) Act, 2026: from 15 October 2026 (the council's new composition from 15 December 2026); new section 18 not yet in force; old rules as traps only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Rukmini, jute bags (she); see `story_C.md` and `C_status.md`.
@@ -36,7 +36,7 @@ N006 · Conciliation. Two chairs, close together. Only if that fails, it becomes
 N007 · Yes. An interim payment, to help while the case is still going on. One statement in the paper said that it can't, and it was wrong.
 > 2 C: "✓ INTERIM MEASURES by the council · not by the RBI"
 
-N008 · All of this runs by a law that you'll meet more often. The Arbitration and Conciliation Act of nineteen ninety-six. And how do you send in the reference today? Online. The old portal was called Samadhaan.
+N008 · All of this runs by a law that you'll meet more often. The Arbitration and Conciliation Act of nineteen ninety-six. And how do you file a reference with the council today? Online — the old portal for this was called Samadhaan.
 > 2 C: "ARBITRATION AND CONCILIATION ACT, 1996 · filing: MSME ODR PORTAL ( old: Samadhaan )"
 
 N009 · And so it goes in Raichur. The chairman asks Shivappa, how many bags were torn? Eight. Of how many? Of four thousand. Then it's quiet for a while. I'll pay, says Shivappa. But in two parts.
@@ -123,13 +123,13 @@ N032 · No. And who may remove a member, the Supreme Court or the Central Govern
 N033 · The Central Government. But first it must listen to him.
 > 5 C: "CENTRAL GOVERNMENT, after a hearing"
 
-N034 · The second group is smaller, and it was asked four times. The Advisory Committee. Before the government changes the size limits, it has to ask this committee. In its chair there isn't the Minister. Who, then?
+N034 · The second group is smaller, and it was asked four times. The Advisory Committee. Before the government changes the size limits, it has to ask this committee. Here, the Minister is not in the chair. Who chairs it instead?
 > 5 C: "ADVISORY COMMITTEE, s. 7: Chair = ? · advises before the size limits are changed" · H: 6 s
 
-N035 · The Secretary of the ministry. So the Board has the Minister, the Committee has the Secretary. Say it once yourself. Board?
+N035 · The Secretary of the ministry. So the Board has the Minister, the Committee has the Secretary. Say it once yourself, the other way round. Who sits in the Committee's chair, and who in the Board's?
 > 5 C: "BOARD → ? · COMMITTEE → ?" · H: 6 s
 
-N036 · Minister. Committee, Secretary.
+N036 · The Secretary in the Committee's, the Minister in the Board's.
 > 5 C: "BOARD = MINISTER · COMMITTEE = SECRETARY"
 
 N037 · And who writes the minutes for both, the Member-Secretary? Since October it's that same new officer. What's the title?
@@ -183,7 +183,7 @@ N051 · From the civil court, by execution, just like a decree.
 
 ## Six torn bags
 
-N052 · Six of the torn bags are lying there as proof. One question for each.
+N052 · Now six quick revision questions — six of the torn bags are lying there as proof, one question for each.
 > 7 S: torn jute bags on a table
 
 N053 · One. In how many days must the council decide?
@@ -210,7 +210,7 @@ N059 · Four. The Board has to meet how many times a year, at least?
 N060 · Four times. Once every three months.
 > 7 C: "4, one each quarter"
 
-N061 · Five. Which Act stands behind the talking and the judging?
+N061 · Five. Which Act governs the council's process of bringing parties together and deciding the dispute?
 > 7 C: "Q5. Act of 1996 = ?" · H: 5 s
 
 N062 · The Arbitration and Conciliation Act.
@@ -225,7 +225,7 @@ N064 · No. It only advises.
 
 ## From Raichur to Delhi
 
-N065 · Travel the way once in your head. From the two chairs to the court. Then to Delhi, to two doors. What's written on them?
+N065 · Walk through the whole journey once in your head — from the two chairs to the court, and then to the two doors in Delhi. What's written on them?
 > 8 C: "COUNCIL → COURT · DELHI: two doors → ?" · H: 20 s
 
 N066 · Ninety days, first conciliation, then arbitration. The award is as good as a decree, and the buyer lays down three quarters. On the one door there's Board, with the Minister. On the other, Committee, with the Secretary.

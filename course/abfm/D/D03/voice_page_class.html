@@ -1,0 +1,150 @@
+<title>D03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The man from Mumbai + What's on the slip + The other slip that looks the same + The debenture that turns + A quarter now + What's the slip worth? + Fifty rupees that move two hundred fifty + New shares thin the soup + Two professors and six levers + Case: windmill parts (N001–N074)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N074", "text": "I don't want any shares today, says the voice on the telephone. I only want the right to buy some later, at today's price. For the next year and a half. And I'll pay you something for that now. Yazhini has put her hand over the phone and looks at the others. Is that a trick? No, says Mr. Ponnappa. I do that every April with my mangoes. The dealer comes when the trees are in flower. He pays a small sum, and for that he may have a whole basket in June, for four hundred rupees. If mangoes cost six hundred in June, will he come? He'll come. And if they cost three hundred? Then he stays at home. He may, but he needn't. The small sum he's lost. Such a right to buy shares, given by the firm itself, is called a warrant. More than fifty questions came from this. What a warrant is, how it differs from two things that look like it, and what it's worth. On each warrant there are three things. How many shares you get for it, that's the ratio. Until when it runs. And the price that you'll pay then. This price was fixed on the first day, and it has a name of its own. The exercise price, or strike price. If you may come on any day until the end, it's the American kind. If only on the last day, the European. And what does he get until then, the man from Mumbai? The firm pays a dividend in March. Does he get some? There's a meeting in September. Does he vote? Neither. He isn't a shareholder yet. No dividend, no interest, no vote. Which of these two sentences is right? A warrant gives the right to buy shares in the future at a fixed price. Or, it gives the duty to do so. The right. In some form or other, this was asked nine times. Often a warrant isn't sold alone. A firm hangs it on a bond, so that people buy the bond even with less interest. As a sweetener. If you can take it off the bond and sell it by itself, it's detachable. And if it always goes with the bond? Non-detachable. Now the first twin. On the stock exchange, people trade call options. That's also a right to buy a share later at a fixed price. So what's the difference? Ask yourself, who gives me the share in the end? With the option, another investor. He gives one that already exists. With the warrant the company itself, and it prints a new one. Everything else follows from that. After the use of a warrant, are there more shares than before? And after an option? More after the warrant, so everybody's part gets smaller. That's called dilution. After an option, exactly as many as before. And whose money box gets the price? With the option the other investor's. With the warrant? The company's. Fresh cash. The second twin is the convertible debenture, which is a bond that turns into shares. It also makes a shareholder out of somebody. So put the two side by side. Somebody has a bond with a warrant. Somebody else has a bond that turns into shares. Both now want shares. The first one pays the strike price, and keeps his bond. The second gives his bond away for the shares. Into which firm does new money come? Only with the warrant. In the other case nobody pays anything, only a debt becomes shares. And in which case does the firm have less debt afterwards? This is the favourite trap. With the conversion. The warrant leaves the bond just as it was. Here are three more quick differences between a warrant and a convertible debenture, just so you know them. You can take a warrant off and sell it, the convertible's right you can't. A warrant can be sold quite alone, without any bond. And a firm can often force the holder of a convertible to convert early, but with a warrant it hardly ever can. And SEBI has one rule only for warrants. Pay a quarter of the price at once, and lose it if you don't come back. That's how the caller from Mumbai would have to do it, if Yazhini's company were listed. Swathi has done this once, for a listed firm, Palani Spices. It gave warrants to its founders, one lakh of them, for two hundred twenty rupees a share. When a listed firm gives warrants to chosen people, SEBI wants at least a quarter of the price at once. How much was that for each? Fifty-five rupees. And the rest, a hundred sixty-five, within eighteen months. One founder paid his fifty-five and then couldn't get the rest together. After eighteen months, does he get the fifty-five back? No. It's forfeited. The firm keeps it. In all, if everybody pays, one lakh times two hundred twenty. How much new money comes in? Two crore twenty lakh. And may the firm simply choose the price? Then the founders would give themselves a present. So there's a lowest price. Today you take the average over the last ninety trading days, and that over the last ten, and the higher of the two counts. In three old answer keys it's six months and two weeks, or two months. That's the rule from before twenty twenty-two. The ninety days give two hundred five, the ten days two hundred eighteen. What's the least the founders must pay? Two hundred eighteen. Now to the numbers. A share of Palani Spices costs two hundred fifty today. The warrant lets you buy it for two hundred twenty. If you did it at once, what would you win? Thirty rupees. This is called the intrinsic value. And if the share only cost two hundred? Is it minus twenty? No. Nobody forces you to buy. So it's zero, never less. From a paper. Somebody has five hundred warrants. For each, he may buy a share at one hundred ten. The share's at one hundred fifty. What's the intrinsic value of all together? Forty each, so twenty thousand. But look in the newspaper. Palani's warrant isn't sold for thirty, but for fifty. Are people mad? They pay twenty more than it would bring today. For what? For the hope. There's still time, and the share may go up. That's the time value. And on the last day, how much of it is left? Nothing. So a warrant's never worth less than its intrinsic value. And can it ever cost more than the share itself? No. Who'd pay three hundred for the right to a thing that costs two hundred fifty? Ignore one old exam key that claimed strike price equals share price minus maximum warrant value: that would give zero, and it is simply wrong. Now, why do investors like buying warrants instead of shares directly? With fifty rupees you hold on to a share for two hundred fifty. How many times is that? Five times. This is called gearing, or leverage. Suppose the share goes up by a fifth, to three hundred. He pays two hundred twenty for it, so on the last day the slip's worth eighty. You'd paid fifty. What per cent have you won? Sixty per cent, where the share brought twenty. And if the share falls to two hundred, how much is left of your fifty? Nothing at all. The lever works in both directions. And there's something that people like to forget. With a warrant, new shares are born. Palani has ten lakh shares at two hundred fifty. Now one lakh come on top, and bring only two hundred twenty each. What's one share worth afterwards? Take it in lakhs. Ten times two hundred fifty, plus one times two hundred twenty. Two thousand seven hundred twenty, divided by eleven. Two hundred forty-seven rupees and twenty-seven paise. So the slip doesn't bring thirty, but a little less. How much? Twenty-seven twenty-seven. If a question gives you the number of shares and the number of warrants, it wants this. And how do you get to the fifty rupees, with the hope in it? For this there's the famous Black-Scholes formula, which you may remember from earlier. What do you use it for? For a term loan, for commercial paper, or for options and warrants? For European options, call and put, and for warrants. That was asked more than fifteen times. You feed it with six things. The price of the share, the strike, the time, the interest rate, the dividends. And one that tells it how wildly the share jumps. The word? Volatility. Now think like the mango dealer. More time, is his slip worth more or less? And more jumping about? Both times more. He can only win by it, because he needn't come. A higher interest rate helps him too, since he pays later. And what makes it worth less? One you know, a higher strike. The other's odd. The firm pays a fat dividend. Why's that bad for him? Because the money leaves the firm, the share falls, and he doesn't get any of it. One last step for warrants. The formula forgets that new shares are printed, and the cake is cut into more pieces. Say it gives fifty rupees, and Palani has ten old shares for each new one. Fifty times ten, divided by eleven. How much is it? Forty-five and a half, roughly. Five marks from Udumalai. Udumalai Windmill Parts Limited is listed, and has forty lakh shares at one hundred eighty. It gives its managing director Kalpana ten lakh warrants, at one hundred sixty each. Yasin does the sums for her. Question one. What must she pay at once for each warrant? Forty rupees. Question two. What's the intrinsic value of one? Twenty rupees. Question three. She uses them all. How much money does the firm get in the end? Sixteen crore. Question four. And what's a share worth then? Forty times one hundred eighty, plus ten times one hundred sixty, by fifty. One hundred seventy-six. Question five. Her neighbour says, your firm's debts will go down by it. Right? No. Cash comes in, and no debt goes."}]}, {"file": "part_2.mp3", "section": "Six mangoes + In June (N075–N091)", "turns": [{"speaker": "Teacher", "first": "N075", "last": "N091", "text": "Six mangoes from the basket. One. An option on the exchange is used. Are there more shares now? No. Two. The warrant holder and the September meeting. Vote? No. Three. How many months at most, if a listed firm gives warrants to chosen people? Eighteen. Four. The share's below the strike price. Intrinsic value? Zero. Five. The formula of Black and Scholes. European or American, which kind is it made for? European. Six. The share gets calmer, it hardly moves any more. Is the warrant worth more? Less. Say it to the man from Mumbai, as if you were Yazhini. What may he do, and what needn't he do? What happens to the number of shares, to the cash, to the debt? And which two parts make up the price of his slip? He may buy, but he needn't. New shares are born, fresh cash comes in, and the debt stays as it was. And his slip's worth what it would bring today, plus the hope. If somebody offers you anything this week, with the words, you can still decide later, ask yourself what this right is worth. It's never worth nothing. Yazhini takes her hand off the phone. We aren't listed, she says to Mumbai, so these rules don't bind us. But my partner has learnt them by now. Call again when the mangoes are ripe. Kabir has already started on the next sheet. A loan, it says there, that wakes up one day and is a share."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

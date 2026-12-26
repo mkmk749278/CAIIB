@@ -1,6 +1,6 @@
 # A21 · "What Does One Account Cost? The Money Tools of Control" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/9/9; r2 Gemini 1 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r2: 8.5 / 8.5 / 9 / 9 · Gemini 5 r4: 9 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: A6.8 (part 1) — Techniques of controlling: traditional and modern; break-even, budgets, ratios, EVA, responsibility accounting.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Ganapati); see `story_A.md`. Case: Mullayanagiri Commercial Bank, Birur (Pramila, Nagesh).
@@ -47,7 +47,7 @@ N010 · Each new account brings us about five hundred rupees in a year. And it c
 N011 · So what is left of each one? Three hundred. This is the contribution. It helps to pay for the tent.
 > 2 B: "CONTRIBUTION = 500 − 200 = ₹300 per account"
 
-N012 · And now, how many times three hundred do we need for sixty thousand? Sixty thousand divided by three hundred. Two hundred accounts. There we stand at zero, no loss and no profit. This is the break-even point.
+N012 · And now, how many times three hundred do we need for sixty thousand? Sixty thousand divided by three hundred. Two hundred accounts. At two hundred accounts we are at zero — no loss and no profit. This is the break-even point.
 > 2 B: "BREAK-EVEN = fixed cost ÷ contribution = 60,000 ÷ 300 = 200 accounts"
 
 N013 · The usual slip is to divide by five hundred, the income. That gives a hundred and twenty, and Harsha would celebrate too early.
@@ -83,10 +83,10 @@ N021 · Second, a measure which every bank loves. What do we spend, to earn a hu
 N022 · Our salaries, rent, and electricity cost forty-five crore. The net interest income is seventy, and fees bring twenty. Forty-five of ninety. That is fifty per cent.
 > 3 B: "45 ÷ (70 + 20) = 45 ÷ 90 = 50%"
 
-N023 · And here less is better. It isn't like marks in school. And the interest that we pay on deposits isn't among the costs up there, because it has already been taken off in the net interest income.
+N023 · And here less is better. It isn't like marks in school. And the interest that we pay on deposits isn't included in operating costs, because it has already been deducted while calculating net interest income.
 > 3 C: "LOWER is better · do NOT add deposit interest to the expenses"
 
-N024 · And if it is too high? Then somebody says, everybody saves ten per cent. The good branch and the bad one, the tent and the tea. It is called the bludgeon approach. A bludgeon is a thick club. It was asked in one paper. It's better to use a small knife and look closely at where you cut.
+N024 · And if that ratio is too high? Somebody orders a flat ten per cent cost cut across the board. The good branch and the bad one, the tent and the tea. It is called the bludgeon approach. A bludgeon is a thick club. It was asked in one paper. It's better to use a small knife and look closely at where you cut.
 > 3 C: "BLUDGEON approach: SAME percentage cut for every unit · opposite: SELECTIVE, targeted cut"
 
 
@@ -113,7 +113,7 @@ N029 · Now the bigger numbers, the ones for the head office. A ratio by itself 
 N030 · The owners ask one question. We gave you a hundred rupees, what did you earn with it? Return on equity. And a company called DuPont took this number apart, into three.
 > 5 C: "ROE (return on equity) → DUPONT: 3 parts"
 
-N031 · First, what is left of every hundred rupees of sales? The net profit margin. Second, how often do your assets turn over into sales? The asset turnover. And third, how much of it all stands on borrowed money? The equity multiplier.
+N031 · First, what is left of every hundred rupees of sales? The net profit margin. Second, how often do your assets turn over into sales? The asset turnover. And third, how much of the business is funded by borrowed money? The equity multiplier.
 > 5 C: "ROE = NET PROFIT MARGIN × TOTAL ASSET TURNOVER × EQUITY MULTIPLIER"
 
 N032 · Eight per cent margin, one and a half times turned over, and the multiplier is two. Eight times one and a half is twelve. Times two is twenty-four. So twenty-four per cent.
@@ -185,7 +185,7 @@ N051 · And who looks at the managers themselves? A management audit. It asks ho
 
 ## Case: Mullayanagiri Commercial Bank, Birur
 
-N052 · Five marks from Birur, where the trains to Shivamogga turn off. Pramila leads the region for the Mullayanagiri Commercial Bank. A van with a loan desk costs one lakh twenty thousand a month.
+N052 · Now let's test five marks with a case study from Birur, where the trains to Shivamogga turn off. Pramila leads the region for the Mullayanagiri Commercial Bank. A van with a loan desk costs one lakh twenty thousand a month.
 > 8 C: "Case · Mullayanagiri Commercial Bank, Birur · Pramila, regional head · loan van: ₹1,20,000 a month"
 
 N053 · Each loan brings a thousand rupees and costs four hundred. Two hundred and thirty loans were given. Nagesh, who runs the van, says, we are swimming in profit.
@@ -261,7 +261,7 @@ N074 · The investment centre.
 ## Without the bill in your hand
 
 N075 · Suppose the light goes out, and the screen is black. The four old tools?
-> 10 C: "4 traditional tools?" · H: 9 s
+> 10 C: "4 traditional tools?" · H: 13 s
 
 N076 · Personal observation, statistical reports, break-even analysis, budgetary control.
 > 10 C: "Observation · reports · break-even · budget"

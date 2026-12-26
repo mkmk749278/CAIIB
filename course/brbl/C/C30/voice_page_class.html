@@ -1,0 +1,150 @@
+<title>C30 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C30 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C30/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A brown envelope + The new book + Two roads + The friend on the new road + Govindappa on the old road + A little above twelve + Do I still have to write? + Lunch at the mill + Case: Channamma's pension + Five drawers and a lunch box + The bench outside (N001–N083)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N083", "text": "Rukmini puts the brown envelope on Imran's desk and takes her hand away quickly, as if it was hot. It's only a reminder, says Imran. You haven't given them your PAN, your Permanent Account Number. She breathes out. Behind her, a man with a white moustache is waiting, Govindappa. He was supervisor at the mill for thirty years. My friend and I have the same pension, he says. Twelve lakh a year, both of us. He pays nothing. And my man at the tax shop says, one lakh sixty-one thousand. One of the two is a thief. Neither, says Savitri. Both sums are right. This question was asked in one form or another more than fifteen times. Today we do it slowly, until you can do it for your own father. First, which law? For sixty years it was the Income-tax Act of nineteen sixty-one. Since the first of April twenty twenty-six there's a new one, the Income-tax Act, twenty twenty-five. But the rates don't come out of this book for ever. Every February, Parliament passes a law that sets them again. Which Act is that? The Finance Act. So the Income-tax Act is the house, and the Finance Act changes the price on the door. In the old book there were two years that confused everybody, the previous year and the assessment year. The new book has one, the tax year. From the first of April to the thirty-first of March. Rukmini starts a tailoring shop on the first of October. How long is her first tax year for it? Six months. So it doesn't always have twelve. That was asked, true or false. Now, whose money may India tax? Somebody who's resident here pays on everything, wherever it was earned. Govindappa's brother lives in Muscat. He has a salary there, and rent from a house in Raichur. On which of the two does he pay here? Only on the rent. A non-resident pays only for what comes from India. And every rupee must go into one of five drawers. Salary, and a pension from the old employer lies in there too. Rent from a house. Profit from a business. The gain when you sell something big, a capital gain. And the fifth drawer is for what fits nowhere else. What's written on it? Income from other sources. The interest on your savings, for example. In the paper they put agriculture beside these five, as if it was a sixth. Now to the two friends. There are two tax regimes, two roads, and you can choose. The new regime has lower rates, but almost no deductions; the old regime has higher rates, but lets you deduct your eligible savings. If you don't say anything, which one are you on? On the new one. It's the default now, section two hundred two. Take the new road first. It goes up in steps of four lakh. The first four lakh are free. The next four cost five per cent. The next four, ten. And so it goes on, five percent more on each step, until thirty percent. And this road doesn't ask your age. Sixty-three, or eighty-three, or twenty-three. How much is free for each of them? Four lakh. For all of them. The old road does ask your age. Two and a half lakh are free if you're young. Three from sixty. And five lakh from eighty. After that, five per cent up to five lakh, twenty per cent up to ten, and thirty above. But this extra for age is only for residents. The brother in Muscat is sixty-five. How much is free for him on the old road? Two and a half. Before the steps begin, everybody with a salary or a pension may take something off, without any bill. On the new road seventy-five thousand, on the old one fifty. It's called the standard deduction. A pensioner of sixty-three, old road. What's free for him, the first step and the standard deduction together? Three lakh fifty thousand. This came twice, exactly like that. And at the end two small things. If a resident has a taxable income of up to twelve lakh on the new road, the Government lets him off the whole tax. That's the rebate. On the old road it does this only up to five lakh. And whatever tax is left, four per cent of it comes on top, the cess for health and education. If nothing's left, how much is the cess? Nothing. Now the friend. Pension twelve lakh, new road. What's taxable? Eleven lakh twenty-five thousand. That's below twelve lakh. So? The rebate takes everything away. He pays nothing. The friend isn't a thief. And now you, Govindappa, sixty-three years old and on the old road, with nothing saved that could be taken off. Twelve lakh, less fifty thousand. Eleven and a half lakh. Go up the steps with me. The first three lakh are free. From three to five, that's two lakh, at five per cent. How much? Ten thousand. From five to ten, that's five lakh at twenty per cent? One lakh. And what lies above ten lakh is one and a half lakh, at thirty per cent. How much is that? Forty-five thousand. Now all three together, ten thousand, one lakh and forty-five thousand. How much altogether? One lakh fifty-five thousand. And four per cent on that. Take the calculator, times one point zero four. What comes out? One lakh sixty-one thousand two hundred. So your man at the tax shop can calculate. He only forgot to ask you which road you'd like. And now watch for one word. In the best-known version of this question, Mister Harish Kumar is sixty-three as well, and he has a taxable income of twelve lakh. Taxable means that the fifty thousand has already been taken off. So above ten lakh lie two lakh. What's his whole tax, with the cess? One lakh seventy-six thousand eight hundred. This number was asked five times. So before you calculate, two questions. Which road? And is it the pension, or already the taxable income? The woman from the post office has twelve lakh ninety thousand. New road. What's taxable? Twelve lakh fifteen thousand. Fifteen thousand too much for the rebate. By the steps she'd now pay over sixty-two thousand. For fifteen thousand more pension. That'd be mad, so there's marginal relief. Nobody should pay more tax than the piece above twelve lakh. How much is that piece? Fifteen thousand. And with four per cent? Fifteen thousand six hundred. This only helps just above the line. Of fourteen lakh, thirteen and a quarter lakh is taxable. The steps give seventy-eight thousand seven hundred fifty, and the piece above twelve lakh is one lakh twenty-five thousand. Which one does she pay? The smaller one, the steps. With the cess, eighty-one thousand nine hundred. Then I pay nothing next year, says Govindappa. So I don't have to file a return? Many pensioners think that. Only a small group don't have to file a return at all. They must be seventy-five or older, and have only a pension and interest, both from the same bank. He's sixty-three. So must he file one, even with zero tax? Yes. And how does he tell them which road he wants? A pensioner simply picks their regime in the return, fresh every year. Only somebody with a business needs a form for it, ten IEA, before the last day. Rukmini wants the old road. What does she need? The form. She has a business. Shivappa has been listening the whole time. Since we're talking about tax anyway, he says, my workers at the mill get free lunch at noon. Do they have to pay tax on it? What an employer gives beside the salary is called a perquisite. Some of it's free of tax. Food during work, up to two hundred rupees a meal. It used to be fifty. Treatment in the firm's own hospital. The premium for health insurance. And my machine master, says Shivappa. If he dies, the mill stands still. The insurance man wants to sell me something for that. That's a keyman policy. The firm insures the life of somebody it can't do without. Who pays the premium, and who gets the money? The firm, both times. Not the family. And this money isn't free of tax, unlike an ordinary life insurance policy. Five marks from Mudbal. Channamma was a headmistress, she's sixty-six, and she has a pension of ten lakh a year. Her son in Dubai is sending her nothing. Yusuf Ali at Mudbal Cotton Bank does the sum with her, on the old road, because she likes the old road. She has no savings to take off. Question one. What's taxable? Nine and a half lakh. Question two. Three to five lakh, and then five to nine and a half. What's the tax before the cess? Ten thousand and ninety thousand. One lakh. Question three. And with the cess? One lakh four thousand. Question four. And if she takes the new road? Nothing. It's below twelve lakh. Question five. Her son earns his salary in Dubai and lives there. Does he pay tax here on it? No. Six quick ones. One. Agriculture. Is it one of the five heads? No. Two. New road. Does somebody of eighty-one get a bigger free step? No. Three. A pension on the old road. Standard deduction? Fifty thousand. Four. A company. Does it get the rebate? No. Only a resident individual. Five. Aged seventy-seven, a pension at one bank, and rent from a shop. Must a return be filed? Yes. The rent spoils the exemption. Six. A keyman dies. Does his widow get the money? No. The firm. Say it to Govindappa once more, in your own words. Which two questions do you ask first? What comes off, where do the steps begin, and what comes at the end? Which road, and is it the pension or already the taxable income. Then seventy-five thousand off or fifty. The new steps begin at four lakh, the old ones at three from sixty. At the end the rebate, up to twelve lakh, and four per cent. Ask somebody in your family who gets a pension, how old are you, and which road are you on? Then do the sum with them. Govindappa goes out and sits down beside his friend. He explains it to him with his finger in the air. Rukmini is still standing at the desk. You still haven't told me something, she says. Why did your bank keep a part of my interest?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

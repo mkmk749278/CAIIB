@@ -30,7 +30,7 @@ N004 · The Act has only one sentence for it. Partnership is the relation betwee
 N005 · Take it to pieces with me. They've agreed. Is it enough to be born into the same family?
 > 2 C: "AGREED: is being BORN into one family enough?" · H: 4 s
 
-N006 · No. It comes out of a contract, not out of birth.
+N006 · No. It comes out of a contract, not out of birth or family status.
 > 2 C: "✗ from CONTRACT, not from STATUS ( section 5 )"
 
 N007 · So is a Hindu Undivided Family that has a shop a partnership?
@@ -93,7 +93,7 @@ N024 · No. They only own it together.
 N025 · And four more people get a share of the profit and still aren't partners. The first is somebody who's lent money, and takes a share of the profit instead of interest.
 > 3 C: "✗ 1. LENDER paid by a share of profit"
 
-N026 · The other three. The salesman who gets ten per cent of the profit as his wage. The widow of a dead partner, who gets a yearly sum. And the one who's sold them the goodwill, his good name.
+N026 · The other three are a salesman who gets ten per cent of the profit as his wage, the widow of a dead partner who gets a yearly share of the profit, and the person who sold them the firm's goodwill.
 > 3 C: "✗ 2. EMPLOYEE or agent · 3. WIDOW or CHILD of a dead partner · 4. seller of GOODWILL"
 
 N027 · Your bank lends to a firm, and gets a share of the profit as well. Is it a partner now?
@@ -120,7 +120,7 @@ N032 · And for the whole debt, or only for half?
 N033 · The whole. All of them together, and each one by himself.
 > 4 C: "the WHOLE · JOINTLY and SEVERALLY ( section 25 )"
 
-N034 · And why do people do it? The exam offers, to help the poor, to get a fixed salary, or to put money and skill together for a profit. Which one?
+N034 · With all that personal risk, why do people still form a partnership? In one exam question, the options are: to help the poor, to get a fixed salary, or to put money and skill together for a profit. Which one?
 > 4 C: "aim: help the POOR / fixed SALARY / join MONEY and SKILL for PROFIT → ?" · H: 4 s
 
 N035 · The last one.
@@ -129,7 +129,7 @@ N035 · The last one.
 
 ## A few dates
 
-N036 · Earlier, partnership was only a chapter in another Act, just like the sale of goods. Which Act was that?
+N036 · Now let's look at the law behind it. Earlier, partnership was only a chapter in another Act, just like the sale of goods. Which Act was that?
 > 5 C: "before 1932: a chapter of ?" · H: 4 s
 
 N037 · The Contract Act.
@@ -144,7 +144,7 @@ N039 · And if the Partnership Act says nothing about a question, you look in th
 
 ## How many chairs?
 
-N040 · How few partners can there be?
+N040 · Now, how many people can be in a firm? First, what is the minimum number of partners?
 > 6 C: "MINIMUM partners = ?" · H: 4 s
 
 N041 · Two.
@@ -183,7 +183,7 @@ N051 · And if the sixty do it all the same, without registering a company? Each
 
 ## How long?
 
-N052 · Nagaveni and Chandrappa say nothing about how long it's to last, and nothing about how it ends. That's a partnership at will. Can one of them simply end it by a notice?
+N052 · Next, how long does a partnership last? Suppose Nagaveni and Chandrappa say nothing about how long it's to last, and nothing about how it ends. That's a partnership at will. Can one of them simply end it by a notice?
 > 7 C: "PARTNERSHIP AT WILL ( section 7 ): no DURATION, no way of ENDING fixed → end it by notice?" · H: 4 s
 
 N053 · Yes. That's what at will means.
@@ -238,7 +238,7 @@ N068 · No. Then he's personally liable.
 > 8 C: "he's PERSONALLY liable"
 
 N069 · Firm, or LLP? One is a person of its own. One has fifty at the most. In one your loss is limited. In one each binds the others. Take your time. Which is which?
-> 8 C: "own person = ? · 50 at most = ? · LIMITED = ? · binds the others = ?" · H: 11 s
+> 8 C: "own person = ? · 50 at most = ? · LIMITED = ? · binds the others = ?" · H: 15 s
 
 N070 · LLP, firm, LLP, firm.
 > 8 C: "LLP · FIRM · LLP · FIRM"

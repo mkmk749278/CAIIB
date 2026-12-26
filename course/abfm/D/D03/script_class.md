@@ -1,6 +1,6 @@
-# D03 · "The Right to a Mango" · CLASS EDITION (r1, with cue sheet)
+# D03 · "The Right to a Mango" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r4: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: D1.4, D1.6, D1.7 — Warrants: features, compared with call options and convertible debentures; valuation (intrinsic value, time value, dilution, Black-Scholes).
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa and his mango garden (he); Swathi of Mandovi Bank and a listed company she once handled, Palani Spices Limited (she); see `story_D.md` and `D_status.md`.
@@ -78,7 +78,7 @@ N019 · The company's. Fresh cash.
 
 ## The debenture that turns
 
-N020 · The second twin is the convertible debenture. You've seen it standing in the row of glasses. It also makes a shareholder out of somebody. So put the two side by side. Somebody has a bond with a warrant. Somebody else has a bond that turns into shares.
+N020 · The second twin is the convertible debenture, which is a bond that turns into shares. It also makes a shareholder out of somebody. So put the two side by side. Somebody has a bond with a warrant. Somebody else has a bond that turns into shares.
 > 4 C: "BOND + WARRANT || CONVERTIBLE DEBENTURE"
 
 N021 · Both now want shares. The first one pays the strike price, and keeps his bond. The second gives his bond away for the shares. Into which firm does new money come?
@@ -93,10 +93,10 @@ N023 · And in which case does the firm have less debt afterwards? This is the f
 N024 · With the conversion. The warrant leaves the bond just as it was.
 > 4 C: "CONVERSION ✓ · WARRANT ✗ the debt lives on"
 
-N025 · Three more, only so you've heard them. You can take a warrant off and sell it, the convertible's right you can't. A warrant can be sold quite alone, without any bond. And a firm can often force the holder of a convertible to convert early, but with a warrant it hardly ever can.
+N025 · Here are three more quick differences between a warrant and a convertible debenture, just so you know them. You can take a warrant off and sell it, the convertible's right you can't. A warrant can be sold quite alone, without any bond. And a firm can often force the holder of a convertible to convert early, but with a warrant it hardly ever can.
 > 4 C: "WARRANT: detachable, can stand alone, rarely callable · CONVERTIBLE: one single paper, often FORCED by a call"
 
-N026 · And SEBI has one rule only for warrants. Pay a quarter of the price at once, and lose it if you don't come back. That's how the man from Mumbai would have to do it, if Thulir were listed.
+N026 · And SEBI has one rule only for warrants. Pay a quarter of the price at once, and lose it if you don't come back. That's how the caller from Mumbai would have to do it, if Yazhini's company were listed.
 > 4 C: "25% UPFRONT rule → belongs to WARRANTS"
 
 
@@ -162,13 +162,13 @@ N044 · So a warrant's never worth less than its intrinsic value. And can it eve
 N045 · No. Who'd pay three hundred for the right to a thing that costs two hundred fifty?
 > 6 C: "INTRINSIC VALUE ≤ WARRANT ≤ price of the SHARE"
 
-N046 · One old key had an odd formula. Strike price is the share price less the highest value of the warrant. That'd give two hundred fifty minus two hundred fifty, nothing at all. Leave it alone.
+N046 · Ignore one old exam key that claimed strike price equals share price minus maximum warrant value — that would give zero, and it is simply wrong.
 > 6 C: "✗ 'strike = share price − maximum value of warrant'"
 
 
 ## Fifty rupees that move two hundred fifty
 
-N047 · Why do people like such slips? With fifty rupees you hold on to a share for two hundred fifty. How many times is that?
+N047 · Now, why do investors like buying warrants instead of shares directly? With fifty rupees you hold on to a share for two hundred fifty. How many times is that?
 > 7 C: "250 ÷ 50 = ?" · H: 6 s
 
 N048 · Five times. This is called gearing, or leverage. Suppose the share goes up by a fifth, to three hundred. He pays two hundred twenty for it, so on the last day the slip's worth eighty. You'd paid fifty. What per cent have you won?
@@ -184,7 +184,7 @@ N050 · Nothing at all. The lever works in both directions.
 ## New shares thin the soup
 
 N051 · And there's something that people like to forget. With a warrant, new shares are born. Palani has ten lakh shares at two hundred fifty. Now one lakh come on top, and bring only two hundred twenty each. What's one share worth afterwards? Take it in lakhs. Ten times two hundred fifty, plus one times two hundred twenty.
-> 8 C: "( 10 × 250 + 1 × 220 ) ÷ 11 = ?" · H: 14 s
+> 8 C: "( 10 × 250 + 1 × 220 ) ÷ 11 = ?" · H: 18 s
 
 N052 · Two thousand seven hundred twenty, divided by eleven. Two hundred forty-seven rupees and twenty-seven paise.
 > 8 B: "2,720 ÷ 11 = ₹247.27"
@@ -198,7 +198,7 @@ N054 · Twenty-seven twenty-seven. If a question gives you the number of shares 
 
 ## Two professors and six levers
 
-N055 · And how do you get to the fifty rupees, with the hope in it? For this there's the formula of Black and Scholes. You met it with an old slip of paper from a wallet. What do you use it for? For a term loan, for commercial paper, or for options and warrants?
+N055 · And how do you get to the fifty rupees, with the hope in it? For this there's the famous Black-Scholes formula, which you may remember from earlier. What do you use it for? For a term loan, for commercial paper, or for options and warrants?
 > 9 C: "BLACK-SCHOLES values: DEBT / COMMERCIAL PAPER / OPTIONS and WARRANTS?" · H: 5 s
 
 N056 · For European options, call and put, and for warrants. That was asked more than fifteen times.

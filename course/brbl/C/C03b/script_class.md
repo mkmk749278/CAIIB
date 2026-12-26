@@ -1,6 +1,6 @@
 # C03b · "A Number for Life" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/8.5; r2 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (26 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini ? r2: 9 / 9 / 9 / 9 · Gemini 5 r3: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: C2.2, C2.5 (second half) — promotion of MSMEs; targets for banks; Udyam registration.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". MSME limits from 1 April 2025; MSMED (Amendment) Act, 2026 from 15 October 2026; old figures as traps only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Rukmini, jute bags, nine women (she); see `story_C.md` and `C_status.md`.
@@ -54,7 +54,7 @@ N011 · From the income tax and the G-S-T. So nobody can make himself smaller th
 N012 · With Rukmini it's her own Aadhaar, because the shed belongs to her alone. A case asked about a partnership. Whose Aadhaar is it there, that of any partner?
 > 3 C: "PARTNERSHIP → whose Aadhaar?" · H: 6 s
 
-N013 · The managing partner's. In a joint family it's the karta's, and in a company somebody whom it's authorised.
+N013 · The managing partner's. In a joint family it's the karta's, and in a company it's the authorised signatory's.
 > 3 C: "MANAGING PARTNER · joint family: KARTA · company: AUTHORISED SIGNATORY"
 
 N014 · She also wants to sew school bags next year. Does she need a second number for that?
@@ -78,7 +78,7 @@ N018 · Imran says, then everybody has to do it. Think of the fifteenth of Octob
 N019 · Voluntary. For all three sizes. Before that day it was compulsory for one group, the medium ones that manufacture something. If you see that in an option, it's the old law.
 > 4 C: "VOLUNTARY for micro, small, medium · old: compulsory for MEDIUM MANUFACTURING"
 
-N020 · But voluntary doesn't mean that it doesn't matter. Whoever wants the shield of chapter five has to have it before. No number, no supplier.
+N020 · But voluntary doesn't mean that it doesn't matter. Whoever wants the late-payment protection of chapter five must have an Udyam number beforehand. Without that number, the law does not treat you as a protected supplier.
 > 4 C: "but: no registration → no SUPPLIER protection"
 
 
@@ -138,7 +138,7 @@ N036 · And how much of that for the micro ones?
 N037 · Thirty-six crore. Imran looks at Rukmini, then at the number. She's nine lakh and sixty thousand of it, he says. It has to start somewhere.
 > 6 B: "MICRO: ₹36 crore"
 
-N038 · She's got no land, and nobody to stand surety for her. May the bank ask for a pledge? Up to twenty lakh, no. That's been so since April twenty twenty-six. What was it before? Ten lakh.
+N038 · She's got no land, and nobody to stand surety for her. May the bank ask for collateral security? Up to twenty lakh, no. That's been so since April twenty twenty-six. What was it before? Ten lakh.
 > 6 C: "old: ₹10 LAKH"
 
 
@@ -147,10 +147,10 @@ N038 · She's got no land, and nobody to stand surety for her. May the bank ask 
 N040 · Last, two small hints at what comes next time. Shivappa has a contract with her in which it says, payment when the season allows it. Chapter five says something else. Which one wins?
 > 7 C: "CONTRACT / other law against CHAPTER V → ?" · H: 6 s
 
-N041 · The chapter. It goes over everything that says otherwise.
+N041 · The chapter. It overrides everything that says otherwise.
 > 7 C: "CHAPTER V OVERRIDES ( ss. 15 to 23 )"
 
-N042 · And if a council decides that he must pay, and he wants to go to court against it? Then he has to put money on the table first. Three quarters of the sum. How much is it, with a decision over four lakh?
+N042 · And if a council decides that he must pay, and he wants to go to court against it? Then he has to put money on the table first. Three quarters of the sum. How much is it, if the council's award is for four lakh?
 > 7 C: "BUYER challenges the award: deposit 75% · 4 lakh × 75% = ?" · H: 7 s
 
 N043 · Three lakh. And if it's Rukmini who isn't satisfied?
@@ -202,7 +202,7 @@ N056 · Six stitches in a new bag. One answer to each.
 > 9 S: a needle and red thread in jute
 
 N057 · One. Udyam, or Udyog Aadhaar, which one is valid today?
-> 9 C: "Q1. Valid today: UDYAM / UDYOG AADHAAR?" · H: 4 s
+> 9 C: "Q1. Valid today: UDYAM / UDYOG AADHAAR?" · H: 5 s
 
 N058 · Udyam.
 > 9 C: "UDYAM"
@@ -214,25 +214,25 @@ N060 · No.
 > 9 C: "✗ voluntary"
 
 N061 · Three. By how much should the loans to micro and small firms grow each year?
-> 9 C: "Q3. Credit growth = ? %" · H: 4 s
+> 9 C: "Q3. Credit growth = ? %" · H: 5 s
 
 N062 · Twenty per cent.
 > 9 C: "20%"
 
 N063 · Four. What share goes to micro?
-> 9 C: "Q4. MICRO share = ? %" · H: 4 s
+> 9 C: "Q4. MICRO share = ? %" · H: 5 s
 
 N064 · Sixty.
 > 9 C: "60%"
 
 N065 · Five. Who sets up the funds for small firms?
-> 9 C: "Q5. FUNDS set up by ?" · H: 4 s
+> 9 C: "Q5. FUNDS set up by ?" · H: 5 s
 
 N066 · The Central Government.
 > 9 C: "CENTRAL GOVERNMENT"
 
 N067 · Six. What does the buyer have to deposit before he goes to court?
-> 9 C: "Q6. Buyer's deposit = ? %" · H: 4 s
+> 9 C: "Q6. Buyer's deposit = ? %" · H: 5 s
 
 N068 · Seventy-five per cent.
 > 9 C: "75%"
