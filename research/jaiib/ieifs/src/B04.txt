@@ -1,0 +1,117 @@
+# B04 · "I promise to pay the bearer" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B3.1, B3.2 (functions of money, notes and coins, legal tender, M0 to M4, liquidity aggregates, sources).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Pannalal (temple coins). Case: Brahmaputra Mercantile Bank, Tezpur: Nirmali, Hafiz.
+- Greeting / goodbye: fresh for B04.
+===
+## Opening
+Hold it against the light. Do you see the thread? Good, then it is real. We begin today with a five hundred rupee note, and I want you to read what is printed on it. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026
+I promise to pay the bearer the sum of five hundred rupees. Ratan wondered at this in the vegetable market. He has the money in his hand already, so what does he still get for it? || "I promise to pay the bearer the sum of five hundred rupees"
+Nothing else. If you take this note to the Reserve Bank, you get other notes or coins for it, but no gold and no silver. || The promise: other notes and coins. No gold.
+So why does everybody take a piece of paper? And how much of it is there in the country? First we talk about the paper, then we count it. || 1. What money is 2. Notes and coins 3. Counting it: M0 to M4
+## What money does
+Imagine Itarsi without money. A barber wants rice. He must find a farmer who has rice, and who needs a haircut on the same day. || Without money: barter
+With money he cuts anybody's hair, and buys his rice from somebody else. So money is a means to exchange things. That is its first work. || 1. MEDIUM OF EXCHANGE
+Second, it measures. A goat, a shirt, a bus ticket, we can compare them all because each has a price. || 2. UNIT OF ACCOUNT = measure of value
+Third, it keeps. You earn today, and you buy in March. A tomato does not last so long. || 3. STORE OF VALUE
+And with it you can also promise to pay later, as in every loan. || 4. STANDARD OF DEFERRED PAYMENT
+And what it does not do? It does not produce anything by itself. Money lying in a cupboard bakes no bread. || NOT a function: raising production directly
+Long ago money was worth something by itself, a silver coin for example. That is commodity money. || COMMODITY MONEY: gold and silver coins, worth something themselves
+Our note is paper that cost a few rupees to print. It is money because the law says so. This is called fiat money. || FIAT MONEY: no value of its own, money by order of the State
+And then there is something that is almost money. You cannot pay the barber with a Treasury bill, but you can turn it into cash very fast. Near money. || NEAR MONEY: Treasury bills, time deposits
+A credit card is none of these. With it you do not pay with your money, you borrow somebody else's. || CREDIT CARD = a loan, NOT money
+A thing measures value, a thing stores value, a thing directly raises the output of a factory. Which of these three is not the work of money? || Measures value · stores value · directly raises output: which is NOT a function? || 8
+The output of the factory. || RAISING OUTPUT
+## Who makes the note, who makes the coin?
+Mythili has a one rupee note in the drawer, an old one. She turns it round. The governor's signature is missing. Somebody else has signed. || The Re 1 note: whose signature?
+The Finance Secretary, for the government. The one rupee note and all coins come from the government of India. || GOVERNMENT OF INDIA: all COINS and the RE 1 NOTE
+From two rupees upwards the notes come from the Reserve Bank. It also carries the government's coins to the people. || RBI: notes of Rs 2 and above · puts the coins into circulation too
+This right to issue money, given by law, is sometimes called the chartering of currency. || CHARTERING OF CURRENCY: the legal right to issue money
+And a note must be easy to recognise as real, by the thread and the watermark. Identifiability is the word for it. || IDENTIFIABILITY: genuine notes are easy to recognise
+What is the highest note that the law allows? You will say five hundred, because it is the highest in your purse. But the law goes up to ten thousand. || HIGHEST NOTE ALLOWED BY LAW: Rs 10,000 (Section 24, RBI Act) · not in use today
+Now Pannalal comes in, with a bag. The temple box was opened, and he wants to pay with coins. || Pannalal and the temple coins
+Must everybody take them? The law draws a line here. Coins of one rupee and more must be accepted up to a thousand rupees in one payment. || Coins of Re 1 and above: legal tender up to Rs 1,000 in one payment (Coinage Act, 2011)
+And the small fifty paise coin only up to ten rupees. That is twenty coins. || 50 paise: up to Rs 10 = 20 coins
+Beyond that a shopkeeper may say no. || Above the limit: he may refuse
+And can a note die? Yes. We had that with the big notes in twenty sixteen. The Reserve Bank's board recommends it, but the central government decides, and puts it in the Gazette. || To end legal tender: CENTRAL GOVERNMENT, on the recommendation of the RBI CENTRAL BOARD, by Gazette notification · Section 26(2), RBI Act
+Somebody wants to pay a tailor fifteen hundred rupees, all in five rupee coins. Must the tailor take them? || Rs 1,500 in Rs 5 coins: must he accept? || 8
+Not all. Up to a thousand he must, in one payment. || Only up to Rs 1,000
+And who can take away the legal force of a note series, the Reserve Bank alone, or the central government? || Who can end legal tender? || 7
+The central government. || CENTRAL GOVERNMENT
+## Counting it, from the inside out
+How much money is there? For that you must say what you count. We go in circles, from small to large. || How much money is there?
+In the middle is the money that the Reserve Bank itself has made. All notes and coins, wherever they are, in your purse or in our vault. || CURRENCY IN CIRCULATION: with the public AND in bank vaults
+And the money that the banks keep in their accounts at the Reserve Bank. And a few small other deposits there. || + BANKERS' DEPOSITS with RBI + OTHER DEPOSITS with RBI
+This is M zero, reserve money. It is called base money too, or high-powered money. || M0 = RESERVE MONEY = BASE MONEY = HIGH-POWERED MONEY
+Now the next circle. It asks, what can people spend at once? The notes in your purse, yes. And the money in your savings or current account that you can take out any day. || M1: what can people spend AT ONCE?
+Those are demand deposits. So M one is the currency with the public, plus demand deposits, plus the other deposits with the Reserve Bank. || M1 = CURRENCY WITH THE PUBLIC + DEMAND DEPOSITS + OTHER DEPOSITS WITH RBI
+It is called narrow money, because it counts only what is quickly at hand. || M1 = NARROW MONEY
+Look closely, one word has changed. In M zero it was currency in circulation. Here it is currency with the public. The notes in our vault are missing now. || M0: currency IN CIRCULATION (with vault cash) · M1: currency WITH THE PUBLIC (without it)
+And that is right so. If you bring me five hundred rupees, your account goes up by five hundred. If we counted the note in my vault as well, we would count it twice. || Why? The deposit is counted already. No double counting.
+Next, the fixed deposits. They are money too, only slower. Add them, and you have M three. || M3 = M1 + TIME DEPOSITS with banks
+That is broad money, and when the newspaper says that the money supply has grown, this is the number they mean. || M3 = BROAD MONEY: the main measure in India
+And two and four? They belong to the post office. If you add the post office savings accounts to M one, you have M two. || M2 = M1 + POST OFFICE SAVINGS deposits
+And if you add all post office deposits to M three, you have M four. || M4 = M3 + ALL POST OFFICE deposits
+But without the National Savings Certificates. || WITHOUT National Savings Certificates (NSC)
+So the odd ones are the banks, one and three. The even ones carry the post office on top. || 1 and 3 = banks · 2 and 4 = plus the POST OFFICE
+One more thing is left out everywhere. If our bank keeps a deposit with another bank, this is not counted. Money between banks belongs to no customer. || INTER-BANK deposits: never counted
+Ten lakh rupees are lying in the vault of Tawa Bank. Do they count in M zero, or in M one? || Rs 10 lakh in our vault: M0 or M1? || 7
+In M zero. For M one, only the currency with the public counts. || M0
+What must you add to narrow money to get broad money? || M1 → M3: add what? || 6
+The time deposits with banks. || TIME DEPOSITS
+And which M is called base money? || Base money? || 6
+M zero. || M0
+## A sum with false friends
+In the exam they give you six figures, and you need only three. Take paper. || Six figures, you need three
+Currency with the public, ten thousand crore. Currency in circulation, twelve thousand. || Currency with the PUBLIC: 10,000 cr · Currency in CIRCULATION: 12,000 cr
+All deposits with banks, eighteen thousand. Of these, demand deposits, ten thousand. || TOTAL deposits with banks: 18,000 cr · of these DEMAND deposits: 10,000 cr
+Other deposits with the Reserve Bank, five thousand. Post office savings, eight thousand. || OTHER deposits with RBI: 5,000 cr · POST OFFICE savings: 8,000 cr
+We want broad money, M three. First the currency with the public, ten thousand. We leave the circulation aside, that belongs to M zero. || M3: 10,000 ...
+Then all bank deposits, eighteen thousand. The demand deposits are already in there, so do not add them again. || + 18,000 (demand deposits are inside)
+And the other deposits with the Reserve Bank, five thousand. The post office stays outside. || + 5,000 · post office stays outside
+Ten and eighteen and five is thirty-three. Thirty-three thousand crore. || M3 = Rs 33,000 crore
+Now you, with the same figures. How large is narrow money, M one? || Same figures: M1? || 20
+Ten thousand with the public, ten thousand demand deposits, and five thousand other deposits. Twenty-five thousand crore. || M1 = 10,000 + 10,000 + 5,000 = Rs 25,000 crore
+## Where does it come from?
+You can look at the same money from the other side, too. So far we asked who holds it. Now we ask how it came into the world. || Same money, other side: its SOURCES
+It came when a bank gave credit. To the government. To shops and factories. || M3 SOURCES: 1. net bank credit to the GOVERNMENT + 2. bank credit to the COMMERCIAL SECTOR
+It came when dollars were bought, and paid for in rupees. And the government's coins are money too. || + 3. net FOREIGN ASSETS of banks + 4. government's CURRENCY liabilities (coins)
+And one thing is taken away. A part of what banks owe is not money, their capital and reserves for example. || − 5. net NON-MONETARY LIABILITIES
+Four with plus, one with minus. It is the last one that the paper turns round. || 1 + 2 + 3 + 4 − 5
+For M zero it is the same, only that the Reserve Bank stands there instead of all banks. || M0 sources: the same idea, with RBI's own credit and foreign assets
+And how often do we get these numbers? M zero every week, and M three every second week. || M0: WEEKLY · M3: FORTNIGHTLY
+There are also three circles named with an L, for liquidity. They go further out, over the post office to the finance companies. || LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)
+The second one adds the term money of big financial institutions, and the third one the public deposits of finance companies. || L2 = L1 + term money of financial institutions · L3 = L2 + public deposits of NBFCs
+Credit to the government, credit to business, foreign assets, non-monetary liabilities. Which of them do you subtract? || Which source item is SUBTRACTED? || 9
+The non-monetary liabilities. || NET NON-MONETARY LIABILITIES
+## Tezpur, Brahmaputra Mercantile Bank
+In Tezpur there is trouble at the counter, and it is only nine in the morning. Hafiz calls Nirmali, and she comes with her tea. || Brahmaputra Mercantile Bank, Tezpur
+A man wants to buy a form for twenty-five rupees, and puts fifty coins of fifty paise on the counter. Must it be accepted as legal tender? || Rs 25 in 50-paise coins: legal tender? || 8
+Only up to ten rupees. || No: limit Rs 10
+Hafiz fills in the return for the Reserve Bank. A deposit that another bank keeps with them, does it go into M three? || Deposit of another bank: in M3? || 7
+No. Money between banks is left out. || NO: inter-bank
+A customer moves two lakh rupees from the savings account to a fixed deposit. What happens to M one, and what to M three? || Rs 2 lakh from savings to FD: M1? M3? || 10
+M one falls by two lakh. M three stays the same, because both kinds are in it. || M1 DOWN · M3 UNCHANGED
+And the customer asks which note he can never get, though the law allows it. What does Nirmali say? || The highest note allowed by law? || 6
+Ten thousand rupees. || Rs 10,000
+## Five questions, the way the paper asks them
+Pannalal's coins are counted. On each heap Deshraj puts a slip with a question. First. What is M three also called? || 1. M3 is also called? || 6
+Broad money. || BROAD MONEY
+Second. M one plus post office savings. What is this? || 2. M1 + post office savings = ? || 6
+M two. || M2
+Third. Who issues the one rupee note? || 3. Who issues the Re 1 note? || 6
+The government of India. || GOVERNMENT OF INDIA
+Fourth. Fifty thousand crore with the public, four lakh crore demand deposits, ten thousand crore other deposits. How much is M one? || 4. Public 50,000 · demand 4,00,000 · other 10,000: M1? || 14
+Four lakh sixty thousand crore. || Rs 4,60,000 crore
+Fifth. Up to what amount must a fifty paise coin be accepted? || 5. 50 paise: legal tender up to? || 6
+Ten rupees. || Rs 10
+## From memory
+Put the note back in your purse. Now draw the circles from the inside out. What do you write into each of them? || M: A PROMISE ON PAPER → FIAT money · medium, measure, store → WHO: coins and Re 1 = government · notes = RBI · coins up to Rs 1,000, 50 paise up to Rs 10 → CIRCLES: M0 base · M1 narrow (public + demand + other) · M3 broad (+ time deposits) · M2, M4 = + post office → SOURCES: credit + foreign assets + coins − non-monetary || 12
+What belongs to M zero? || M0? || 9
+All currency in circulation, the banks' deposits with the Reserve Bank, and other deposits there. || CIRCULATION + BANKERS' DEPOSITS + OTHER DEPOSITS
+What belongs to M one? || M1? || 8
+Currency with the public, demand deposits, other deposits. || PUBLIC + DEMAND + OTHER
+Now something strange. The Reserve Bank has made about forty-five lakh crore of base money, let us say. And the people have broad money of more than two hundred lakh crore. Nobody else may print. So where does the rest come from? || Base money 45, broad money over 200 (lakh crore, example). Who made the rest?
+And keep the one rupee note. It is worth more than a rupee, if somebody asks you who signed it. || Who signed the Re 1 note?

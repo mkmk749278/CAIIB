@@ -1,0 +1,108 @@
+# B03 · "Where both sides meet" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B2.4 to B2.9 (supply, shifts, equilibrium, shortage and surplus, price controls, who bears a tax).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Ratan (soya, tomatoes), Phool Singh (dal mill). Case: Wardha Bank, Amravati: Sulabha, Irfan.
+- Greeting / goodbye: fresh for B03.
+===
+## Opening
+Quiet now, the auction is beginning. We are in the vegetable market of Itarsi, it is ten past four in the morning, and a man on a wooden box is calling out numbers for tomatoes. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027
+Yesterday we stood with the buyers. Today we stand behind the carts, with the farmers. What do they do when the price goes up? And where do the two sides meet? || Price up: what do the farmers do? Where do both sides meet?
+Mythili from Tawa Bank has a customer here, Ratan. He has forty crates of tomatoes on his cart, and he is listening very closely. || Ratan: 40 crates
+First his side, the supply. Then the meeting point, with a sum. And then we see what happens when a government sets the price, or puts a tax on it. || 1. Supply 2. Meeting point, with a sum 3. When the State sets a price
+## Ratan's side
+The man calls eight rupees a kilo. Ratan does not lift his hand. At this price he does not even get back his diesel. At fifteen he sells ten crates, and at twenty-five he sells all of them. || Rs 8 → 0 crates · Rs 15 → 10 · Rs 25 → 40
+You see, it is just the other way round than with the buyers. The higher the price, the more is offered. This is the law of supply. || LAW OF SUPPLY: price up → quantity supplied UP, other things equal
+A table of this is a supply schedule. And the line that you draw from it goes up, from the bottom left to the top right. || SUPPLY SCHEDULE: table · SUPPLY CURVE: slopes UP
+Why up? One kilo more costs him more. He has to hire people, and he must take the far field too. Only a better price makes that worth it. || Producing more costs more → needs a better price
+And do not mix up two things. He has forty crates on the cart. That is his stock. At fifteen rupees he offers ten of them, and that is his supply. || STOCK = what he has · SUPPLY = what he offers at a price
+A trader has a hundred sacks in the store, and at today's price he offers twenty. How large is his supply? || 100 sacks in store, 20 offered: supply? || 6
+Twenty. A hundred is his stock. || SUPPLY = 20
+## What moves the farmer's line
+With the price alone he walks along his line, just as the buyer did. But what moves the whole line? || Own price → movement ALONG the supply curve
+Last year Ratan got pipes that water the plants drop by drop. Now he harvests more with the same work. At every price he can offer more. His line moves to the right. || Better TECHNOLOGY → supply curve shifts RIGHT
+Diesel gets dearer, or wages go up. Now each crate costs him more, and he offers less at every price. To the left. || Higher COSTS (diesel, wages) → shifts LEFT
+A tax works like a cost, so it moves the line to the left. A subsidy from the State works like a present, to the right. || TAX → left · SUBSIDY → right
+And if ten new farmers begin with tomatoes, there are simply more on the market. Right again. || More SELLERS → right
+And the wishes of the buyers? They do not belong here. If people suddenly love tomatoes, that moves the other line, the demand. The paper puts this trap into almost every list. || TASTE of buyers → moves DEMAND, not supply
+New machines, higher wages, the taste of the customers, a new tax. Which of these has nothing to do with supply? || Machines · wages · customers' taste · tax: which does NOT affect supply? || 7
+The taste of the customers. || TASTE
+How strongly does he react? Count it as before, the change of the quantity by the change of the price. The price goes up by twenty per cent, and he offers thirty per cent more. || ELASTICITY OF SUPPLY = % quantity ÷ % price · price +20%, quantity +30%
+How much is that, and is it elastic? || Elasticity? || 9
+Thirty by twenty is one and a half. More than one, so elastic. || 30 ÷ 20 = 1.5 → ELASTIC
+Tomorrow morning he can hardly react, because the plants need three months. In a year he can plant a second field. So supply becomes more elastic with time. || LONG RUN: supply is more elastic than in the short run
+## The man on the box
+Now both sides are here. The man on the box calls thirty rupees. All the farmers raise their hands, but hardly a buyer. The crates remain standing. || Price Rs 30: much offered, little wanted
+Too much is offered. This is a surplus, and the price must go down. || Price ABOVE the meeting point → SURPLUS (excess supply) → price falls
+He calls ten. Now all the buyers shout, and the farmers look at the sky. Too little is there. A shortage, and the price goes up. || Price BELOW → SHORTAGE (excess demand) → price rises
+At eighteen it becomes quiet. Just as many crates are offered as are wanted. He knocks on the wood, sold. || Rs 18: offered = wanted
+This is the equilibrium price. There is nothing left over, and nothing is missing. So it is also called the market clearing price. || EQUILIBRIUM PRICE = MARKET CLEARING PRICE: quantity demanded = quantity supplied
+On paper it is the point where the two lines cross. || The point where the two curves CROSS
+A statement says, above the equilibrium price there is a shortage. Is it right? || "Above the equilibrium price there is a shortage": right? || 7
+No. Above it there is a surplus. The price is high, so many want to sell and few want to buy. || ABOVE → SURPLUS
+And how much shortage is there exactly at the equilibrium? || Shortage at the equilibrium? || 6
+None. And no surplus either. || Zero shortage, zero surplus
+## The sum
+The exam gives you the two lines as two small sentences. The buyers want a hundred, less four times the price. || DEMAND: Q = 100 − 4P
+The farmers offer twenty-eight, plus two times the price. || SUPPLY: Q = 28 + 2P
+At the meeting point both are the same. So put one equal to the other. || 100 − 4P = 28 + 2P
+Now bring all prices to one side, and all plain numbers to the other. A hundred less twenty-eight is seventy-two. Two times the price and four times the price are six times the price. || 100 − 28 = 72 · 2P + 4P = 6P
+Seventy-two by six is twelve. The price is twelve rupees. || 72 ÷ 6 = 12 → P = 12
+But watch out, what does the paper want? The quantity. So put twelve into one of the two sentences. Four times twelve is forty-eight, and a hundred less forty-eight is fifty-two. || Q = 100 − 48 = 52
+And test it with the other one. Twenty-eight plus twenty-four is fifty-two as well. Good. || Check: 28 + 24 = 52 ✓
+Twelve stands among the options too, and it waits for those who stop too early. || Trap: 12 is the PRICE, 52 the QUANTITY
+Now you, and take paper. The buyers want eighty, less two times the price. The farmers offer twenty, plus the price. || DEMAND: Q = 80 − 2P · SUPPLY: Q = 20 + P
+What are the price and the quantity? || Price? Quantity? || 30
+Eighty less twenty is sixty. Three times the price is sixty, so the price is twenty. The quantity is twenty plus twenty, forty. || 60 = 3P → P = 20 · Q = 40
+## When a line moves
+Last July hail fell on the tomato fields. The next morning only half of the carts came. The farmers' line had moved to the left, and the buyers were the same as always. || Hail: SUPPLY shifts LEFT, demand unchanged
+What happened? The price went up, and less was sold. || Price UP · quantity DOWN
+In a good year it is the reverse. Tomatoes everywhere, the price falls, and more are sold. || Supply shifts RIGHT → price DOWN, quantity UP
+And if the buyers' line moves? In the wedding months everybody wants tomatoes. The price goes up, and still more is sold. || Demand shifts RIGHT → price UP, quantity UP
+So you can work like a detective. You only see the price and the quantity. If both go in the same direction, it was the buyers. || Price and quantity move the SAME way → DEMAND moved
+If they go in opposite directions, it was the farmers. || OPPOSITE ways → SUPPLY moved
+And if both lines move at the same time, you can say only one of the two for sure. More buyers and more farmers, then more is sold in any case. But the price may go up or down. || BOTH shift right → quantity UP for sure, price: not certain
+Onions cost more than last month, and fewer are sold. Who moved, the buyers or the farmers? || Onions dearer, fewer sold: demand or supply? || 8
+The farmers. The price up and the quantity down, those are opposite ways, so the supply has shrunk. || SUPPLY shifted LEFT
+## A price by order
+Sometimes a government does not like the price that comes out. Bread is too dear, so it orders, nobody may take more than ten rupees. This is a price ceiling. || PRICE CEILING: a legal MAXIMUM price
+If the market price was fifteen, many want to buy at ten, but few want to bake. There is a shortage, with long queues. || Ceiling BELOW equilibrium → SHORTAGE
+And if the ceiling is at twenty, but the market price is fifteen? Then nothing happens. It is as if I forbade you to jump higher than the house. || Ceiling ABOVE equilibrium → no effect
+The other way is a floor. The State wants to protect the farmer, and says, nobody may pay less than this for wheat. || PRICE FLOOR: a legal MINIMUM price, e.g. a support price
+If it is above the market price, much is offered and little is bought. The sacks pile up, and the State has to buy them. || Floor ABOVE equilibrium → SURPLUS
+You read in the newspaper that rice is dearer because the government has limited its export. Is that so? If less goes abroad, more stays at home, and at home the price rather falls. Abroad it rises. || EXPORT LIMITS: more rice at home → home price tends to fall, world price rises
+And a tax? One rupee on each kilo. Who really bears it, the buyer or the farmer? The one who cannot get out of the way. || TAX: who bears it? The side that reacts LESS (the more INELASTIC side)
+Everybody needs salt, and so the buyer pays the tax on salt, although the shop sends it to the State. || Salt: buyers bear most of the tax
+A city orders that a room may cost at most five thousand a month, though the market price is eight thousand. What will come of it? || Rent ceiling Rs 5,000, market price Rs 8,000: result? || 7
+A shortage of rooms. || SHORTAGE
+## Amravati, Wardha Bank
+At Wardha Bank in Amravati there is a loan file for a dal mill, and in it are four remarks about the market. Irfan has collected them, and Sulabha wants to know what each one does to the price. || Wardha Bank, Amravati: a dal mill
+Diesel has become dearer. Which line moves, and in which direction? || Diesel dearer: which curve, which way? || 8
+The supply, to the left. || SUPPLY · LEFT
+Three new mills are opening in the region. What will that do to the price of dal, if everything else stays the same? || Three new mills: the price of dal? || 7
+It goes down, because more is offered. || Supply RIGHT → price DOWN
+Last month dal became dearer, and still more was sold. Who moved, the buyers or the mills? || Dearer AND more sold: who moved? || 7
+The buyers. Both went the same way. || DEMAND shifted RIGHT
+And a tax on packed dal is planned. The buyers need their dal every day. Who will bear most of it? || Tax on dal, buyers cannot do without: who bears it? || 7
+The buyers. || BUYERS: the inelastic side
+## Five questions, the way the paper asks them
+The sun is up, and the man climbs down from his box. Five questions before the tea. First. What relation is there between price and supply, direct or inverse? || 1. Price and supply: direct or inverse? || 6
+Direct. Both go up together. || DIRECT
+Second. What do we call the price at which the two curves cross? || 2. The price where both curves cross? || 6
+The equilibrium price, or market clearing price. || EQUILIBRIUM = MARKET CLEARING
+Third. Supply moves to the left, and demand stays. What happens to the price? || 3. Supply shifts left: price? || 6
+It rises. || PRICE RISES
+Fourth. The price is above the equilibrium. Is there too much or too little on the market? || 4. Price above equilibrium: too much or too little? || 6
+Too much, a surplus. || SURPLUS
+Fifth. Is supply more elastic in the short run or in the long run? || 5. Supply is more elastic in the short run or the long run? || 6
+In the long run. || LONG RUN
+## From memory
+Ratan has sold all his crates, at eighteen. Tell him what he has done this morning. What does his line look like, what does the buyers' line look like, and where do they meet? || M: THE AUCTION → SUPPLY: price up, more offered · curve goes up · shifts: technology, cost, tax, sellers → MEETING POINT: equilibrium, nothing left, nothing missing → ABOVE: surplus · BELOW: shortage → DETECTIVE: same way = demand · opposite = supply → ORDER: ceiling = shortage · floor = surplus → TAX: the inelastic side pays || 12
+His goes up, that of the buyers goes down, and they cross at the equilibrium. || UP · DOWN · CROSS
+What does a price ceiling lead to, if it is below the market price? || Ceiling below equilibrium? || 6
+To a shortage. || SHORTAGE
+And the detective's rule, when price and quantity go the same way? || Same way? || 6
+Then demand has moved. || DEMAND
+Ratan counts his notes. On each of them there is a promise, with a signature. I promise to pay the bearer. Pay him what? He has the money in his hand already. What is this paper really, and how much of it is there in the whole country? || "I promise to pay the bearer ...": what is money really, and how much is there?
+There is one tomato left in the crate, a crooked one. You can have it for your breakfast. || One crooked tomato

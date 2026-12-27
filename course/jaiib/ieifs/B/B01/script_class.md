@@ -1,0 +1,367 @@
+# B01 · "One plate, five children" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B1.1 to B1.5 (definitions of economics, scarcity, micro and macro, types of economy, market forms).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Usha Devi (school kitchen), Halke (wheat farmer). Case: Penganga Bank, Nanded: Vaishali, Osman.
+- Greeting / goodbye: fresh for B01.
+
+---
+
+## Opening
+
+N001 · You did well with the spoon. Five small portions, and nobody got a full plate. Usha Devi nods, and scrapes out the pot.
+
+> 1 C: "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027"
+
+N002 · The question was, who shall get the last plate, and who decides that? You divided it. Somebody else would have given it to the smallest child, or to the one who can pay.
+
+> 1 C: "One plate, five children: who gets it, who decides?"
+
+N003 · There is too little for everybody, so you have to choose. This is the whole beginning of economics.
+
+> 1 C: "Too little for all → we must CHOOSE"
+
+N004 · Mythili has studied plants and has never opened a book on economics. So this class needs no knowledge at all. We go from the plate to the definitions, then to the small and the large view, and at the end to the kinds of economy.
+
+> 1 C: "1. Scarcity 2. Four definitions 3. Micro and macro 4. Kinds of economy 5. Kinds of market"
+
+## Never enough
+
+N005 · Halke, our wheat farmer, has five acres. He can grow wheat on them, or he can grow sugar cane. Not both on the same piece.
+
+> 1 C: "5 acres: wheat OR sugar cane"
+
+N006 · And his wishes? A tractor, a wedding for his son, a second cow, a new roof. The list never ends.
+
+> 1 C: "Wants: UNLIMITED · means: LIMITED"
+
+N007 · Many wishes, few means. This is scarcity. It is not the same as poverty, because even a very rich person has only twenty-four hours in a day.
+
+> 1 C: "SCARCITY: limited means for unlimited wants"
+
+N008 · And one thing more. The field can be used for this or for that. If it could grow only wheat, Halke would not have to choose. So the means have alternative uses.
+
+> 1 C: "Means have ALTERNATIVE USES: land for paddy or for sugar cane"
+
+N009 · From this come three questions, and every country in the world must answer them. What do we produce? Wheat or cane, buses or tanks.
+
+> 1 C: "3 CENTRAL PROBLEMS: 1. WHAT to produce"
+
+N010 · How do we produce it? With many hands, or with one machine.
+
+> 1 C: "2. HOW to produce: with labour or with machines"
+
+N011 · And for whom? Who gets it in the end? You have just answered this one with a spoon.
+
+> 1 C: "3. FOR WHOM to produce"
+
+N012 · You can draw it, too. Suppose that a town uses everything it has. It can make a hundred bicycles and no bread, or a thousand loaves and no bicycle, or something in between. The line through all these points is its limit.
+
+> 1 C: "PRODUCTION POSSIBILITY FRONTIER (PPF): the most that is possible with given means"
+
+N013 · On the line, everything is in use. Inside it, somebody is without work, or a machine stands still. And outside? This cannot be reached today.
+
+> 1 C: "ON the line: full use · INSIDE: idle resources · OUTSIDE: not possible"
+
+N014 · A town has two hundred people without work and a closed factory. Is it on the line, or inside it?
+
+> 1 C: "People without work, a closed factory: on the line or inside?" · H: 7 s
+
+N015 · Inside. It could make more than it does.
+
+> 1 C: "INSIDE the PPF"
+
+## Four people explain it
+
+N016 · People have tried to say in one sentence what economics is. Four such sentences are in every book, and past papers asked for them more than fifty times. Imagine the four at one table.
+
+> 1 C: "Four definitions, asked over 50 times"
+
+N017 · At the head sits the oldest, Adam Smith, a Scot. He looks at a purse. How does a nation become rich? His book has the answer already in its title, The Wealth of Nations.
+
+> 1 C: "ADAM SMITH, 1776: WEALTH definition · "An Inquiry into the Nature and Causes of the WEALTH OF NATIONS""
+
+N018 · Next to him sits Alfred Marshall, more than a hundred years younger. He shakes his head. It is not about money, it is about people, and how they live well in their ordinary days.
+
+> 1 C: "ALFRED MARSHALL, 1890: WELFARE definition · "mankind in the ordinary business of life""
+
+N019 · Then Lionel Robbins, and he looks at the plate. It is about choosing, he says. Endless wishes, few means, and each of them can be used in different ways.
+
+> 1 C: "LIONEL ROBBINS, 1932: SCARCITY definition · unlimited ENDS, scarce MEANS with alternative uses"
+
+N020 · And the last is Paul Samuelson from America. He says, yes, but tomorrow counts too. We choose today so that there is more for all later.
+
+> 1 C: "PAUL SAMUELSON: GROWTH definition · choices OVER TIME"
+
+N021 · So one has the purse, one the people, one the plate, and one tomorrow. Smith, Marshall, Robbins, Samuelson.
+
+> 1 C: "PURSE = Smith · PEOPLE = Marshall · PLATE = Robbins · TOMORROW = Samuelson"
+
+N022 · If the paper says ends and means, whom do you choose?
+
+> 1 C: ""Ends and means": who?" · H: 6 s
+
+N023 · Robbins.
+
+> 1 C: "LIONEL ROBBINS"
+
+N024 · And if it says welfare?
+
+> 1 C: ""Welfare": who?" · H: 6 s
+
+N025 · Marshall.
+
+> 1 C: "ALFRED MARSHALL"
+
+## The ant and the aeroplane
+
+N026 · Now you can look at a town in two ways. As an ant, or from an aeroplane.
+
+> 1 C: "Two views"
+
+N027 · The ant sees one shop. What does the wheat cost here? How many people does this mill employ? This is microeconomics.
+
+> 1 C: "MICROECONOMICS: one household, one firm, one price · also called PRICE THEORY"
+
+N028 · From the aeroplane you see no shop any more. You see the whole. How much does India produce? How high is unemployment? Do prices rise everywhere? This is macroeconomics.
+
+> 1 C: "MACROECONOMICS: the whole economy: GDP, inflation, unemployment, money supply, balance of payments"
+
+N029 · Adam Smith is called the father of the small view. For the large one it is John Maynard Keynes, a man from England.
+
+> 1 C: "Father of MICRO: ADAM SMITH · father of MACRO: JOHN MAYNARD KEYNES"
+
+N030 · Keynes wrote his great book in nineteen thirty-six, when half the world had no work. The General Theory of Employment, Interest and Money.
+
+> 1 C: "KEYNES, 1936: "THE GENERAL THEORY OF EMPLOYMENT, INTEREST AND MONEY""
+
+N031 · The two words themselves come from somebody else, Ragnar Frisch from Norway.
+
+> 1 C: "The words micro and macro: RAGNAR FRISCH, 1933"
+
+N032 · What can the ant not see? If one family saves, it gets richer. If all families save at the same time, nobody buys anything, the shops close, and all become poorer.
+
+> 1 C: "PARADOX OF THRIFT: good for one, bad if all do it"
+
+N033 · So what is right for one need not be right for all. That is the limit of the small view.
+
+> 1 C: "Limitation of MICRO: it cannot explain the whole · it often assumes perfect competition and rational people"
+
+N034 · And the plane does not see that one village has no water, though the average is fine. We need both.
+
+> 1 C: "MACRO misses the single case → both views are needed"
+
+N035 · The rent of one shop, the price level of the whole country, the wage in one mill. Which of them is macro?
+
+> 1 C: "Rent of one shop · price level of the country · wage in one mill: which is MACRO?" · H: 8 s
+
+N036 · The price level of the whole country.
+
+> 1 C: "PRICE LEVEL of the country = macro"
+
+N037 · And here is a small thing that belongs to the ant. Who gets paid for what? The owner of the land gets rent, the worker wages.
+
+> 1 C: "FACTORS: LAND → RENT · LABOUR → WAGES"
+
+N038 · The one who gives the capital gets interest. And the one who dares it all gets the profit.
+
+> 1 C: "CAPITAL → INTEREST · ENTREPRENEUR → PROFIT"
+
+N039 · Rent, wages, capital, profit. Which one is not an income?
+
+> 1 C: "Rent · wages · capital · profit: which is NOT an income?" · H: 7 s
+
+N040 · Capital. It is what you put in, and interest is what you get for it.
+
+> 1 C: "CAPITAL is a factor, its income is INTEREST"
+
+## Who decides?
+
+N041 · Back to the spoon. Who decides in a whole country what is made, how, and for whom? There are three answers.
+
+> 1 C: "Who holds the spoon in a country?"
+
+N042 · The first. Nobody. Each one owns what he owns, and does what brings him a profit. The price decides.
+
+> 1 C: "MARKET (capitalist) economy: private ownership · prices · PROFIT"
+
+N043 · Adam Smith called it an invisible hand. The French have a phrase for a State that keeps out of everything. Laissez-faire, let them do it.
+
+> 1 C: "INVISIBLE HAND · LAISSEZ-FAIRE: no government interference"
+
+N044 · It is quick and full of ideas. But who has no money gets no plate.
+
+> 1 C: "+ efficiency, new ideas · − inequality"
+
+N045 · The second. The State decides. It owns the factories and the fields, and an office makes a plan.
+
+> 1 C: "COMMAND (socialist) economy: State ownership · central PLAN · social welfare"
+
+N046 · Everybody gets something. But the office does not know that in Itarsi nobody wants grey shoes.
+
+> 1 C: "+ equality · − waste, little choice"
+
+N047 · And the third is a mixture. Private shops, and beside them a government railway, ration cards, and rules for all. Which country do you think of?
+
+> 1 C: "MIXED economy: private AND public together" · H: 6 s
+
+N048 · India. Tawa Bank is private, the State Bank belongs to the government, and both stand in the same street.
+
+> 1 C: "INDIA = MIXED economy"
+
+N049 · You may also read fair economy in the paper. It means that wealth is shared out justly.
+
+> 1 C: "FAIR economy: just sharing of wealth and income"
+
+N050 · In a country the government owns all factories and plans every pair of shoes. What kind of economy is this?
+
+> 1 C: "The State owns the factories and plans everything: which economy?" · H: 6 s
+
+N051 · A command economy, or socialist.
+
+> 1 C: "COMMAND economy"
+
+## How many sellers?
+
+N052 · And one last thing. Go through the market of Itarsi, and count the sellers.
+
+> 1 C: "Count the sellers"
+
+N053 · In the wheat market there are a hundred farmers, and the wheat is the same everywhere. If one asks for a rupee more, nobody comes. This is perfect competition. He must take the price as it is.
+
+> 1 C: "PERFECT COMPETITION: many sellers, same product, free entry · seller is a PRICE TAKER"
+
+N054 · For the railway to Bhopal there is one seller only. That is a monopoly.
+
+> 1 C: "MONOPOLY: ONE seller, no close substitute, entry blocked"
+
+N055 · For mobile phones there are three or four. When one lowers his price, the others look up at once. This is an oligopoly.
+
+> 1 C: "OLIGOPOLY: a FEW sellers, each watches the others"
+
+N056 · And hair cutters? There are many, but each does it a little differently, and I always go to mine. This is monopolistic competition.
+
+> 1 C: "MONOPOLISTIC COMPETITION: many sellers, slightly DIFFERENT products, advertising"
+
+N057 · Four companies sell all the cement in a region. When one raises the price, the others follow. Which form is it?
+
+> 1 C: "Four cement companies, watching each other: which form?" · H: 6 s
+
+N058 · An oligopoly.
+
+> 1 C: "OLIGOPOLY"
+
+## Nanded, Penganga Bank
+
+N059 · In Nanded a new officer has to write about a customer, and Vaishali asks him to use the right words. Osman is not sure about four of them. You are, by now.
+
+> 1 C: "Penganga Bank, Nanded"
+
+N060 · The customer has five acres, and can plant turmeric or maize. Whose definition does this remind you of?
+
+> 1 C: "Turmeric or maize on 5 acres: whose definition?" · H: 6 s
+
+N061 · Robbins. Scarce land, with different uses.
+
+> 1 C: "LIONEL ROBBINS"
+
+N062 · He is thinking whether to hire ten women for the harvest, or to rent a machine. Which of the three central questions is it?
+
+> 1 C: "Ten workers or one machine: which central problem?" · H: 6 s
+
+N063 · How to produce.
+
+> 1 C: "HOW TO PRODUCE"
+
+N064 · His turmeric is the same as that of two hundred others, and he sells at the market price. Which market form?
+
+> 1 C: "Same product, 200 sellers, one price: which form?" · H: 6 s
+
+N065 · Perfect competition.
+
+> 1 C: "PERFECT COMPETITION"
+
+N066 · And at the end Osman writes, inflation in India was high this year. Does this sentence belong to micro or macro?
+
+> 1 C: "Inflation in India: micro or macro?" · H: 6 s
+
+N067 · Macro.
+
+> 1 C: "MACRO"
+
+## Five questions, the way the paper asks them
+
+N068 · Usha Devi has a sieve in her hand now, and sorts out stones from the rice. For each stone, one question. First. Which book did Adam Smith write?
+
+> 1 C: "1. Adam Smith's book?" · H: 6 s
+
+N069 · The Wealth of Nations.
+
+> 1 C: "THE WEALTH OF NATIONS, 1776"
+
+N070 · Second. Who is the father of macroeconomics?
+
+> 1 C: "2. Father of macroeconomics?" · H: 6 s
+
+N071 · Keynes.
+
+> 1 C: "J.M. KEYNES"
+
+N072 · Third. What does laissez-faire mean?
+
+> 1 C: "3. Laissez-faire?" · H: 6 s
+
+N073 · The government does not interfere.
+
+> 1 C: "NO GOVERNMENT INTERFERENCE"
+
+N074 · Fourth. Land can be used for paddy or for cane. Which idea does this show?
+
+> 1 C: "4. Paddy or cane on one field: which idea?" · H: 7 s
+
+N075 · Scarce means with alternative uses.
+
+> 1 C: "ALTERNATIVE USES of scarce means"
+
+N076 · Fifth. Private and public firms side by side. Which economy?
+
+> 1 C: "5. Private and public side by side?" · H: 6 s
+
+N077 · A mixed one.
+
+> 1 C: "MIXED"
+
+## From memory
+
+N078 · Close your eyes, and look at the table with the four people. Purse, people, plate, tomorrow. Who sits where?
+
+> 1 M: ONE PLATE → SCARCITY → what, how, for whom · PPF → FOUR DEFINITIONS: Smith wealth · Marshall welfare · Robbins scarcity · Samuelson growth → TWO VIEWS: micro (Smith) one shop · macro (Keynes) whole country → WHO DECIDES: market · command · mixed (India) → SELLERS: many, one, few, many but different · H: 12 s
+
+N079 · Smith, Marshall, Robbins, Samuelson.
+
+> 1 C: "SMITH · MARSHALL · ROBBINS · SAMUELSON"
+
+N080 · Which three questions must each country answer?
+
+> 1 C: "Three central problems?" · H: 8 s
+
+N081 · What, how, and for whom.
+
+> 1 C: "WHAT · HOW · FOR WHOM"
+
+N082 · And what does the plane see, that the ant does not?
+
+> 1 C: "Macro sees?" · H: 7 s
+
+N083 · The whole. Output, prices and work of the whole country.
+
+> 1 C: "GDP · price level · unemployment"
+
+N084 · On your way home you pass the fruit seller. Guddi asks sixty rupees for the first kilo of mangoes. You take it. For a second kilo you would pay forty at the most, and a third one you would not even want as a gift. It is the same fruit from the same basket. Why?
+
+> 1 C: "First kilo Rs 60, second Rs 40, third: no, thank you. Why?"
+
+N085 · And do not forget to wash the spoon.
+
+> 1 C: "The spoon"
