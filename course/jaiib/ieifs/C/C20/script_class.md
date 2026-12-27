@@ -164,7 +164,7 @@ N037 · The first insurer keeps a part, and passes on the rest with a part of th
 
 > 1 C: "CEDING INSURER → REINSURER: part of the risk + part of the premium"
 
-N038 · What does it bring? It can take larger risks, its losses are more even, and a disaster is spread over many shoulders.
+N038 · What are the benefits? The insurer can take larger risks, its losses are more even, and a disaster is spread over many shoulders.
 
 > 1 C: "Larger capacity · steadier results · disasters SPREAD"
 
@@ -184,7 +184,7 @@ N042 · India has one national reinsurer, GIC, now called GIC Re. Every general 
 
 > 1 C: "NATIONAL REINSURER: GENERAL INSURANCE CORPORATION OF INDIA (GIC Re) · OBLIGATORY CESSION"
 
-N043 · But it is not alone. Foreign reinsurers have branches here. To open one, they needed five thousand crore of own funds. Now a thousand is enough.
+N043 · But it is not alone. Foreign reinsurers have branches here. To open one, they needed a net owned fund of five thousand crore. Now a thousand is enough.
 
 > 1 C: "FOREIGN REINSURANCE BRANCHES: net owned fund Rs 1,000 CRORE (old: 5,000)"
 

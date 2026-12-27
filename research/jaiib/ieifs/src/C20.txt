@@ -47,12 +47,12 @@ The policyholder. || POLICYHOLDER
 Think of the flood in the south. One night, and forty thousand houses under water. Can one insurer pay for all of them? || One night, 40,000 houses
 It would break. So it has given away a part of the risk before, to another insurer. This is reinsurance, insurance for insurers. || REINSURANCE = INSURANCE FOR INSURERS
 The first insurer keeps a part, and passes on the rest with a part of the premium. It is called the ceding insurer. || CEDING INSURER → REINSURER: part of the risk + part of the premium
-What does it bring? It can take larger risks, its losses are more even, and a disaster is spread over many shoulders. || Larger capacity · steadier results · disasters SPREAD
+What are the benefits? The insurer can take larger risks, its losses are more even, and a disaster is spread over many shoulders. || Larger capacity · steadier results · disasters SPREAD
 What does it not bring? The risk does not disappear. In the options you read, it removes all risk, and that is false. || FALSE: "it eliminates all risk"
 There are two ways to do it. By a treaty for a whole class of policies, or one by one for a single large risk. That second way is called facultative. || TREATY: a whole class · FACULTATIVE: one single risk
 Do not mix it with co-insurance. There, several insurers share one policy, side by side, and the customer sees them all. || CO-INSURANCE: several insurers share ONE policy
 India has one national reinsurer, GIC, now called GIC Re. Every general insurer must pass a part to it. || NATIONAL REINSURER: GENERAL INSURANCE CORPORATION OF INDIA (GIC Re) · OBLIGATORY CESSION
-But it is not alone. Foreign reinsurers have branches here. To open one, they needed five thousand crore of own funds. Now a thousand is enough. || FOREIGN REINSURANCE BRANCHES: net owned fund Rs 1,000 CRORE (old: 5,000)
+But it is not alone. Foreign reinsurers have branches here. To open one, they needed a net owned fund of five thousand crore. Now a thousand is enough. || FOREIGN REINSURANCE BRANCHES: net owned fund Rs 1,000 CRORE (old: 5,000)
 An Indian firm that wants to do only this needs two hundred crore, that you know from the last class. || INDIAN REINSURER: Rs 200 CRORE
 Which is the national reinsurer of India? || National reinsurer? || 6
 GIC Re, the General Insurance Corporation. || GIC Re

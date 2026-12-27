@@ -258,7 +258,7 @@ N059 · Each company must have a fair practices code. It hangs in every office, 
 
 > 1 C: "FAIR PRACTICES CODE: board-approved, displayed, in the BORROWER'S LANGUAGE"
 
-N060 · Sukhwati must also get a loan card. On it stand the price in simple words, the conditions, every payment that she has made, and whom she can call when something is wrong.
+N060 · Sukhwati must also get a loan card. It shows the price in simple words, the conditions, every payment that she has made, and whom she can call when something is wrong.
 
 > 1 C: "LOAN CARD: price sheet · terms · receipts · contact for complaints"
 
@@ -304,7 +304,7 @@ N070 · No.
 
 > 1 C: "NO LIEN"
 
-N071 · The company has nine crore of own funds, and it is an old one. Until when must it have ten?
+N071 · The company has a net owned fund of nine crore, and it is an old one. Until when must it have ten?
 
 > 1 C: "NOF 9 crore, old company: 10 crore by?" · H: 7 s
 

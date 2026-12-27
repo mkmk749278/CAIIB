@@ -9,7 +9,7 @@
 ## Opening
 Duck your heads, the shutter is only half up. We are in Nisar's workshop today, and he has drawn his factory on the wall with chalk. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 He asked for money that he never has to pay back. I asked you what he gives away for it. || Money never paid back: what does he give?
-He gives away a part of the workshop. Who buys a share is an owner, not a lender. The owner gets a part of the profit, if there is one, and may vote. || SHARE = a part of the OWNERSHIP: profit if there is one, and a VOTE
+He gives away a part of the workshop. Anyone who buys a share is an owner, not a lender. The owner gets a part of the profit, if there is one, and may vote. || SHARE = a part of the OWNERSHIP: profit if there is one, and a VOTE
 So he must think well. A loan costs interest, a share costs a piece of himself. || LOAN: interest · SHARE: a part of the company
 Today we see how such shares come into the world. There are six ways, and one red book. || 1. Primary and secondary 2. Offers to the public 3. Offers to the old owners 4. Offers to a few 5. The red herring prospectus
 ## Where shares are born
@@ -28,11 +28,11 @@ That is the initial public offer, I-P-O. The company was not listed on any excha
 Second way. A company is on the exchange already, and needs more money from everybody. This is a further public offer, F-P-O. || FURTHER PUBLIC OFFER (FPO): by a LISTED company to the PUBLIC
 So one word decides. Listed or not listed. || UNLISTED → IPO · LISTED → FPO
 In an IPO a small investor may ask for shares up to two lakh rupees. Then he is a retail individual investor. || RETAIL INDIVIDUAL INVESTOR: up to Rs 2 LAKH
-Who asks for more is in another group, the non-institutional investors. || Over Rs 2 lakh: NON-INSTITUTIONAL INVESTOR
+Anyone who asks for more is in another group, the non-institutional investors. || Over Rs 2 lakh: NON-INSTITUTIONAL INVESTOR
 And the smallest piece costs between ten and fifteen thousand rupees. || Smallest application: Rs 10,000 to 15,000
 Every issue must stay open for at least three working days, and not more than ten. || Open 3 to 10 WORKING DAYS
 And ninety per cent must be ordered, or all the money goes back. || MINIMUM SUBSCRIPTION: 90%
-A steel company is on the exchange since long, and offers new shares to everybody. IPO or FPO? || Listed, offers to the public: IPO or FPO? || 7
+A steel company has been listed for many years, and offers new shares to everybody. IPO or FPO? || Listed, offers to the public: IPO or FPO? || 7
 FPO. || FPO
 Up to how much may a retail investor apply in an IPO? || Retail investor: up to? || 6
 Up to two lakh rupees. || Rs 2 LAKH
@@ -41,7 +41,7 @@ Ninety per cent. || 90%
 ## To those who are inside already
 Third way. Nisar has a cousin who bought shares early. If new shares go to strangers, the cousin's part becomes smaller. That is not fair. || New shares for strangers → the old owner's part SHRINKS
 So the company asks its owners first. For four that you have you may buy one more, and you pay for it. That is the rights issue. || RIGHTS ISSUE: to EXISTING shareholders, in proportion, they PAY
-Who counts as an owner? Whoever stands in the book on one fixed day, the record date. || RECORD DATE: who is in the register on this day
+Who counts as an owner? Whoever is in the register on one fixed day, the record date. || RECORD DATE: who is in the register on this day
 Fourth way. The company has saved profits for years. It gives its owners new shares as a present. That is a bonus issue. || BONUS ISSUE: to existing shareholders, FREE
 But is it really a present? The cake is cut into more pieces, but it does not become larger. || More shares, the same company
 And no new money comes in. The company only moves its own savings into its capital. || NO new money: reserves become capital
@@ -64,9 +64,9 @@ Shares for one chosen investor, in private? || Shares for one chosen investor: c
 A preferential issue. || PREFERENTIAL ISSUE
 ## The red book
 Now imagine that Nisar goes to the public. People ask, what do you do, how much do you earn, what can go wrong, and what do you want to do with my money? || Business · accounts · RISKS · use of the money
-All this must stand in a book, the prospectus. || PROSPECTUS
+All this must be written in a document, the prospectus. || PROSPECTUS
 But what does a share cost? He does not know it yet. First he must hear what people would give. This is called book building. || BOOK BUILDING: collect bids first, then fix the price
-So he brings out a book in which everything stands except the price, or how many shares there will be. This is the red herring prospectus, R-H-P. || RED HERRING PROSPECTUS (RHP): WITHOUT the final PRICE or QUANTITY
+So he brings out a document that shows everything except the price, or how many shares there will be. This is the red herring prospectus, R-H-P. || RED HERRING PROSPECTUS (RHP): WITHOUT the final PRICE or QUANTITY
 It gives only a band, from a lowest price to a highest price. || PRICE BAND: floor to cap
 The highest must be at least five per cent above the lowest, and at most twenty per cent. || CAP: 105% to 120% of the FLOOR
 If the floor is a hundred rupees, the top may be anything from a hundred and five to a hundred and twenty. || Floor 100 → cap 105 to 120

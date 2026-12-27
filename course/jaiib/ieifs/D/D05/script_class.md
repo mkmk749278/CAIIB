@@ -68,7 +68,7 @@ N014 · If both are the same, it costs just a hundred.
 
 > 1 C: "YTM = coupon rate → 100 (PAR)"
 
-N015 · And what does not change? The coupon, and the hundred at the end. Who keeps the bond to the end loses nothing of it.
+N015 · And what does not change? The coupon, and the hundred at the end. Anyone who keeps the bond to the end gets all of it.
 
 > 1 C: "COUPON and FACE VALUE do not change"
 
@@ -200,7 +200,7 @@ N046 · The third looks to the end. You get the coupons, and also the four rupee
 
 > 1 C: "YIELD TO MATURITY: coupons + gain or loss up to the end"
 
-N047 · So for a cheap bond the three stand like steps. Coupon lowest, current yield above it, yield to maturity on top.
+N047 · So for a cheap bond the three are like steps. Coupon lowest, current yield above it, yield to maturity on top.
 
 > 1 C: "DISCOUNT bond: coupon rate < current yield < YTM"
 

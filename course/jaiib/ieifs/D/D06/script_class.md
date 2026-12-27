@@ -56,7 +56,7 @@ N011 · And some are a department in a bank.
 
 > 1 C: "BANK primary dealer: a DEPARTMENT of a bank"
 
-N012 · A company of its own needs a hundred and fifty crore of own funds. If it does other business too, such as company bonds, it needs two hundred and fifty.
+N012 · A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty.
 
 > 1 C: "SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)"
 
@@ -68,7 +68,7 @@ N014 · And at least half of all that it invests must be in government bonds, on
 
 > 1 C: "At least 50% of investments in GOVERNMENT SECURITIES, at any time"
 
-N015 · A bank needs more. A thousand crore of own funds, a capital ratio of nine per cent, net bad loans under three per cent, and three years of profit.
+N015 · A bank needs more. A net owned fund of a thousand crore, a capital ratio of nine per cent, net bad loans under three per cent, and three years of profit.
 
 > 1 C: "BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS"
 
@@ -80,7 +80,7 @@ N017 · What may such a dealer not do? Take deposits from the public.
 
 > 1 C: "NOT allowed: PUBLIC DEPOSITS"
 
-N018 · You remember how much it may borrow in call money, two hundred and twenty-five per cent of its own funds.
+N018 · You remember how much it may borrow in call money, two hundred and twenty-five per cent of its net owned fund.
 
 > 1 C: "Call and notice money: up to 225% of net owned fund"
 
@@ -92,7 +92,7 @@ N020 · Since nineteen ninety-five.
 
 > 1 C: "1995"
 
-N021 · How much own money does a standalone dealer need, if it does only the core business?
+N021 · How much net owned fund does a standalone dealer need, if it does only the core business?
 
 > 1 C: "SPD, core business only: own funds?" · H: 7 s
 
@@ -122,7 +122,7 @@ N027 · It is a club of banks, dealers, insurers and public institutions. It sta
 
 > 1 C: "Since 3 JUNE 1998 · banks, primary dealers, insurers, financial institutions"
 
-N028 · It makes standard papers and good habits. But it is no office of the State, it cannot punish by law.
+N028 · It makes standard papers and good habits. But it is not a government body, and it cannot punish by law.
 
 > 1 C: "Voluntary, SELF-REGULATORY · NOT a statutory regulator"
 
@@ -250,7 +250,7 @@ N058 · Foreign funds buy here as well. For them there was a door for the patien
 
 > 1 C: "VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits"
 
-N059 · In December twenty twenty-six the Reserve Bank closed this door for new money. Who is inside may stay to the end of the promise.
+N059 · In December twenty twenty-six the Reserve Bank closed this door for new money. Those who are already inside may stay until their promise ends.
 
 > 1 C: "WITHDRAWN on 4 DECEMBER 2026 · old commitments run on"
 
@@ -308,7 +308,7 @@ N072 · A primary dealer may take such money, for at least seven days.
 
 > 1 C: "SPD may BORROW: at least 7 DAYS"
 
-N073 · How much? A hundred and fifty per cent of its own funds, those of last March.
+N073 · How much? Up to a hundred and fifty per cent of its net owned fund as on last March.
 
 > 1 C: "Up to 150% of NET OWNED FUND (last March)"
 
@@ -320,7 +320,7 @@ N075 · And who may take deposits from you and me? Certain companies under the C
 
 > 1 C: "Deposits from the PUBLIC: eligible companies (Companies Act, 2013), deposit-taking NBFCs"
 
-N076 · A dealer has own funds of eight hundred crore. How much may it borrow from companies?
+N076 · A dealer has a net owned fund of eight hundred crore. How much may it borrow from companies?
 
 > 1 C: "Own funds 800 crore: ICD up to?" · H: 14 s
 
@@ -358,7 +358,7 @@ N084 · Two.
 
 > 1 C: "2"
 
-N085 · Dipankar's dealer has own funds of three hundred crore. How much may it borrow from companies?
+N085 · Dipankar's dealer has a net owned fund of three hundred crore. How much may it borrow from companies?
 
 > 1 C: "Own funds 300 crore: ICD up to?" · H: 12 s
 
@@ -384,7 +384,7 @@ N090 · To underwrite the auctions, and to name two prices all the time.
 
 > 1 C: "UNDERWRITER · MARKET MAKER"
 
-N091 · Second. How much own money does a bank need to become one?
+N091 · Second. How much net owned fund does a bank need to become one?
 
 > 1 C: "2. Bank as primary dealer: own funds?" · H: 7 s
 

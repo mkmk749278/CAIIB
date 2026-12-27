@@ -322,7 +322,7 @@ N075 · IDRCL.
 
 ## Five questions, the way the paper asks them
 
-N076 · Laxman has brought water for all of us. First. Which committee stands behind the asset reconstruction companies?
+N076 · Laxman has brought water for all of us. First. Which committee recommended the asset reconstruction companies?
 
 > 1 C: "1. ARCs: which committee?" · H: 7 s
 

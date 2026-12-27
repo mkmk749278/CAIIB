@@ -366,7 +366,7 @@ N085 · By one year.
 
 > 1 C: "1 YEAR"
 
-N086 · Second. Which system stands today where CBLO was?
+N086 · Second. Which system replaced CBLO?
 
 > 1 C: "2. CBLO → today?" · H: 6 s
 

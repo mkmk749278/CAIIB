@@ -18,7 +18,7 @@ IRDAI watches insurance, by the law of ninety-nine. || IRDAI: insurance · 1999
 PFRDA watches pensions. It began in two thousand three, and got its law in twenty thirteen. || PFRDA: pensions · 2003, law 2013
 These four in the order of their birth are a favourite question. Bank, shares, insurance, pension. || ORDER: RBI → SEBI → IRDAI → PFRDA
 There are two smaller ones too. IBBI is for firms that cannot pay any more, and IFSCA is for GIFT City. || IBBI: insolvency · IFSCA: international centres (GIFT City)
-RERA is for flats and builders. It stands in the options, but it is no watchman of money. || RERA: real estate, NOT a financial regulator
+RERA is for flats and builders. It appears in the options, but it does not regulate money. || RERA: real estate, NOT a financial regulator
 Below the big table there is a smaller one that meets more often, the sub-committee. There the Governor of the Reserve Bank sits at the head. || FSDC SUB-COMMITTEE · Chair: RBI GOVERNOR
 It looks at the stability of the whole system, it helps the regulators to work together, and it cares for financial literacy and inclusion. || Stability · coordination · FINANCIAL LITERACY · INCLUSION
 And twice a year a report is published about how healthy everything is, the Financial Stability Report. The Reserve Bank publishes it. || FINANCIAL STABILITY REPORT: twice a year, by RBI
@@ -53,7 +53,7 @@ And its computer has a name, e-Kuber, after the god of treasure. All accounts an
 It also watches how money travels, by cheque and by wire, under the Payment and Settlement Systems Act of two thousand seven. If one bank there does not pay, others could fall with it. That is systemic risk. || PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007 → against SYSTEMIC RISK
 One such road you use every month. NACH takes instalments and pays salaries for many people at once. NPCI runs it, and the Reserve Bank watches. || NACH = NATIONAL AUTOMATED CLEARING HOUSE: instalments, salaries · run by NPCI · overseen by RBI
 And inside the Reserve Bank there is a board that looks at how the banks are supervised, since ninety-four, the Board for Financial Supervision. || BOARD FOR FINANCIAL SUPERVISION (BFS), 1994
-How is the computer system of the Reserve Bank called, what is its name? || RBI's core banking system? || 6
+What is the name of the Reserve Bank's computer system? || RBI's core banking system? || 6
 e-Kuber. || e-KUBER
 A sound bank needs cash for one night, and the Reserve Bank lends. What do we call this role? || Cash for a sound bank, when nobody lends: role? || 7
 Lender of last resort. || LENDER OF LAST RESORT
@@ -112,4 +112,4 @@ The Reserve Bank, SEBI, IRDAI, PFRDA. || RBI → SEBI → IRDAI → PFRDA
 And up to how much is a deposit insured in one bank? || Deposit insurance? || 6
 Up to five lakh rupees. || Rs 5 LAKH
 There, the light is back. Look at the broker's board across the road, he is counting his chairs. SEBI has a board as well, and so has IRDAI. || SEBI's board? IRDAI's board?
-How many chairs stand there? And who watches the pension of Mythili's father, who was in a factory, and who watches hers? They are not the same. Blow out the candle, please. || Father's pension, Mythili's pension: who watches?
+How many chairs are there? And who watches the pension of Mythili's father, who was in a factory, and who watches hers? They are not the same. Blow out the candle, please. || Father's pension, Mythili's pension: who watches?

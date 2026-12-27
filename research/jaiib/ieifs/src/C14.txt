@@ -16,14 +16,14 @@ Roads, railways, power, water. All of this together is infrastructure. || INFRAS
 The largest payer is the government itself. In its budget for the year twenty twenty-six to twenty-seven it wants to spend twelve point two lakh crore on such things. Twelve years earlier it was two. || Public capital spending: Rs 2 lakh crore (2014-15) → Rs 12.2 LAKH CRORE (budget 2026-27)
 Then come the banks, the finance companies, the insurers, the pension funds and the mutual funds. Money also comes from abroad. || Banks · NBFCs · insurance · pension funds · mutual funds · foreign loans · World Bank and others
 If the paper lists them and asks who brings money for infrastructure, the answer is all of them. || "Which channels?" ALL
-Behind all of them stands the family that saves. India saves about twenty-nine rupees out of every hundred it earns, most of it comes from homes, and about half of their financial savings lies in bank deposits. || Domestic savings about 29% of GDP · HOUSEHOLDS save most · about half of their financial savings: bank deposits
+Behind all of them is the family that saves. India saves about twenty-nine rupees out of every hundred it earns, most of it comes from homes, and about half of their financial savings lies in bank deposits. || Domestic savings about 29% of GDP · HOUSEHOLDS save most · about half of their financial savings: bank deposits
 And exactly this makes the banks careful. A deposit can be taken out tomorrow, and the bridge pays back in twenty years. The two sides do not fit, and we call it asset-liability mismatch. || ASSET-LIABILITY MISMATCH (ALM)
 Why should a bank not pay for the whole bridge alone? || Why not the bank alone? || 8
 Its deposits are short, and the bridge needs money for twenty years. || SHORT deposits, LONG asset
 ## Three helpers with short names
 The first helper is a fund with the government behind it, for investors from India and abroad. It is the National Investment and Infrastructure Fund, NIIF, since twenty fifteen. || NIIF = NATIONAL INVESTMENT AND INFRASTRUCTURE FUND · 2015 · about USD 4.9 billion
 It looks after nearly five billion dollars, and it takes part in projects as an investor. || NIIF: a FUND, not a bank
-The second helper needs a bridge that already stands and takes toll. The builder wants his money back, to begin the next one. So he sells the finished road to many investors, and the toll goes to them. || Finished road + toll → sold to many investors
+The second helper needs a bridge that is already built and collects toll. The builder wants his money back, to begin the next one. So he sells the finished road to many investors, and the toll goes to them. || Finished road + toll → sold to many investors
 That is an infrastructure investment trust, an InvIT. SEBI made the rules for it in twenty fourteen. || InvIT = INFRASTRUCTURE INVESTMENT TRUST · rules by SEBI, 2014
 Its cousin for offices and malls is called REIT. || REIT: the same for OFFICES and MALLS
 The third helper is a debt fund, IDF, the infrastructure debt fund. When a road is ready, it takes over the bank's loan, so the bank has money again for a new road. || IDF = INFRASTRUCTURE DEBT FUND: refinances READY projects, frees the banks
@@ -57,7 +57,7 @@ Three numbers, and they are mixed up in the options. Think of a tank. || Think o
 How large may the tank be? One lakh crore. That is the authorised capital, the most that it may ever have in shares. || AUTHORISED CAPITAL: Rs 1,00,000 CRORE
 How much water did the government pour in at the start? Twenty thousand crore, for shares. || GOVERNMENT'S SHARES: Rs 20,000 CRORE
 And one bucket was a present. Five thousand crore, for which the government got no shares. || GRANT: Rs 5,000 CRORE, no shares
-The government helps in one more way. When NaBFID borrows from the World Bank, or from a foreign fund, the government may stand guarantee. || Government GUARANTEE for foreign borrowing
+The government helps in one more way. When NaBFID borrows from the World Bank, or from a foreign fund, the government may give a guarantee. || Government GUARANTEE for foreign borrowing
 For this it takes a small fee, at most zero point one per cent. That is one rupee in a thousand. || Guarantee fee: at most 0.1%
 It may also pay back what the house loses when the dollar goes up. || + may reimburse the cost of hedging against currency moves
 What has it done with this money? By December twenty twenty-five it had agreed to loans of about three lakh crore, and had paid out a little more than one. || By December 2025: approved about Rs 3.03 lakh crore · paid out about Rs 1.09 lakh crore

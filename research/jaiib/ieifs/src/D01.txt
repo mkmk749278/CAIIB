@@ -100,7 +100,7 @@ No, it must be reported and it is regulated. || REPORTED and REGULATED
 ## Five questions, the way the paper asks them
 Buy yourself some guavas, and answer with your mouth full. First. By what time do we divide money market and capital market? || 1. Dividing line: money and capital market? || 6
 By one year. || 1 YEAR
-Second. Which system stands today where CBLO was? || 2. CBLO → today? || 6
+Second. Which system replaced CBLO? || 2. CBLO → today? || 6
 TREPS, the tri-party repo. || TREPS
 Third. An old investor sells to a new one. Which market is this? || 3. Investor sells to investor: which market? || 6
 The secondary market. || SECONDARY MARKET

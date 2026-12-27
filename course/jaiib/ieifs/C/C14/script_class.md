@@ -44,7 +44,7 @@ N008 · If the paper lists them and asks who brings money for infrastructure, th
 
 > 1 C: ""Which channels?" ALL"
 
-N009 · Behind all of them stands the family that saves. India saves about twenty-nine rupees out of every hundred it earns, most of it comes from homes, and about half of their financial savings lies in bank deposits.
+N009 · Behind all of them is the family that saves. India saves about twenty-nine rupees out of every hundred it earns, most of it comes from homes, and about half of their financial savings lies in bank deposits.
 
 > 1 C: "Domestic savings about 29% of GDP · HOUSEHOLDS save most · about half of their financial savings: bank deposits"
 
@@ -70,7 +70,7 @@ N014 · It looks after nearly five billion dollars, and it takes part in project
 
 > 1 C: "NIIF: a FUND, not a bank"
 
-N015 · The second helper needs a bridge that already stands and takes toll. The builder wants his money back, to begin the next one. So he sells the finished road to many investors, and the toll goes to them.
+N015 · The second helper needs a bridge that is already built and collects toll. The builder wants his money back, to begin the next one. So he sells the finished road to many investors, and the toll goes to them.
 
 > 1 C: "Finished road + toll → sold to many investors"
 
@@ -202,7 +202,7 @@ N046 · And one bucket was a present. Five thousand crore, for which the governm
 
 > 1 C: "GRANT: Rs 5,000 CRORE, no shares"
 
-N047 · The government helps in one more way. When NaBFID borrows from the World Bank, or from a foreign fund, the government may stand guarantee.
+N047 · The government helps in one more way. When NaBFID borrows from the World Bank, or from a foreign fund, the government may give a guarantee.
 
 > 1 C: "Government GUARANTEE for foreign borrowing"
 

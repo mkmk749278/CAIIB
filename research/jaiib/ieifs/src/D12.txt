@@ -1,0 +1,115 @@
+# D12 · "Forty thousand dollars to Leeds" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D5.7, D5.8 (FEMA, LRS, enforcement and appeals; FX-Retail).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customers Dr Bhavna and Halke. Case: Tons Mercantile Bank, Rewa: Deepak, Padma.
+- Greeting / goodbye: fresh for D12.
+===
+## Opening
+Dr Bhavna has left her clinic full of patients to be here, so we will start with her letter right away. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+The university in Leeds wants forty thousand dollars for her son's fees. I asked you whether she may send it, whom she must ask, and where she gets a good price. || 40,000 dollars for university fees
+She may. She does not have to ask the Reserve Bank, only her own bank. And for the price there is now a screen that shows her what the market pays. || YES · through her bank · price: FX-RETAIL
+Today we cover the law behind it, the yearly limit for each person, what happens when somebody breaks the law, and that screen. || 1. FEMA 2. Two accounts 3. The limit, LRS 4. When the law is broken 5. FX-Retail
+## From FERA to FEMA
+When India became free, dollars were so rare that every one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act. || FERA, 1947: to CONSERVE scarce foreign exchange
+In seventy-three it became even stricter. Anyone who broke it was treated as a criminal. || FERA, 1973: strict, CRIMINAL law
+Then the country opened up. The new law is the Foreign Exchange Management Act of nineteen ninety-nine, FEMA. It has been in force since the first of June, two thousand. || FEMA = FOREIGN EXCHANGE MANAGEMENT ACT, 1999 · in force 1 JUNE 2000
+One word changed in the name, regulation became management. And the aim changed too. It wants to make trade easy. || REGULATION → MANAGEMENT: to FACILITATE trade and payments
+The Reserve Bank looks after it. It also decides who may deal in foreign money. Such a bank or firm is called an authorised person. || Administered by RBI · RBI licenses AUTHORISED PERSONS, section 10
+Which law came first, FERA or FEMA? || Earlier: FERA or FEMA? || 6
+FERA. || FERA
+Who gives a bank the licence to deal in dollars, SEBI or the Reserve Bank? || Licence for foreign exchange: SEBI or RBI? || 6
+The Reserve Bank. || RBI
+Since when has FEMA been in force? || FEMA in force since? || 6
+Since the first of June, two thousand. || 1 JUNE 2000
+## Two kinds of payment
+FEMA divides all payments into two kinds. The question is, does something remain afterwards? || CURRENT or CAPITAL account?
+Dr Bhavna pays the fees. The money is spent, and she owns nothing abroad afterwards. This is a current account transaction. || Fees, travel, imports, interest: CURRENT ACCOUNT
+But if she buys a flat in Leeds, she owns something there. If a company borrows in dollars, it owes something there. These are capital account transactions. || Flat, shares, loans abroad: CAPITAL ACCOUNT
+The law says it like this. A capital account transaction changes what you own or what you owe across the border. || CAPITAL: changes ASSETS or LIABILITIES across the border, section 2(e)
+And everything else is current. || CURRENT: everything else, section 2(j)
+Now the rule that is asked. Current account payments are free, unless something is forbidden. || CURRENT: FREE unless restricted, section 5
+Capital account payments are the other way round. They are restricted, unless they are allowed. || CAPITAL: RESTRICTED unless permitted
+Mr Bakshi imports a kiln from Italy. He pays through his bank, for example with a letter of credit. That is a current account payment. || IMPORT of goods: current account · pay by LETTER OF CREDIT through an authorised bank
+A tourist pays for a hotel in Rome. Current or capital? || Hotel in Rome: current or capital? || 6
+Current. || CURRENT
+A man in Itarsi buys shares of an American company. Current or capital? || US shares: current or capital? || 6
+Capital. He owns something abroad. || CAPITAL
+Payments on the capital account are free unless forbidden. Is that right? || Capital account free unless forbidden: right? || 7
+No, that is the rule for the current account. || NO: RESTRICTED unless permitted
+## How much each person may send
+For ordinary people there is one simple limit for both kinds together. It is the Liberalised Remittance Scheme, L-R-S. || LRS = LIBERALISED REMITTANCE SCHEME
+Two and a half lakh dollars for each person in each financial year. || Up to USD 2,50,000 per person per FINANCIAL YEAR
+It covers studies, travel, gifts and hospital bills, and also foreign shares and a flat. || Studies, travel, gifts, treatment · foreign shares, property
+A child has this limit too. The parent signs for it. || MINORS too
+But a company, a partnership firm, a trust and a Hindu undivided family cannot use it. It is only for individuals. || ONLY RESIDENT INDIVIDUALS · not companies, firms, trusts, HUFs
+What does Dr Bhavna have to bring? Her PAN, and the form for sending money abroad, Form A two. || NEEDED: PAN and FORM A2
+One paper in the options is wrong. The certificate for money that came in from abroad, the foreign inward remittance certificate. She is sending money out, so she does not need it. || NOT needed: FOREIGN INWARD REMITTANCE CERTIFICATE (that is for money coming IN)
+How much may Dr Bhavna send in one financial year? || LRS: per person per year? || 6
+Two lakh fifty thousand dollars. || USD 2,50,000
+She sends forty thousand for the fees. How much could she still send this year? || 2,50,000 − 40,000 = ? || 8
+Two lakh ten thousand dollars. || USD 2,10,000
+Nisar's partnership firm wants to use this scheme. Can it? || Partnership firm: LRS? || 6
+No, only individuals. || NO
+## When somebody breaks the law
+What if somebody does not follow FEMA? He pays money, a penalty. It is a civil law, not a criminal one. || CIVIL penalty
+If the amount is known, the penalty is up to three times that amount. || Up to 3 TIMES the amount, section 13
+If the amount cannot be counted, it is up to two lakh rupees. || Amount not known: up to Rs 2 LAKH
+And if he goes on breaking it, up to five thousand rupees more for every day. || Continuing: up to Rs 5,000 a DAY
+Who investigates such a case? The Directorate of Enforcement, the ED. || INVESTIGATES: DIRECTORATE OF ENFORCEMENT (ED), section 36
+The case is then decided by an officer who is called the adjudicating authority. || DECIDES: ADJUDICATING AUTHORITY
+If you do not agree, you can appeal. When a junior officer decided, you go to the Special Director for appeals. || APPEAL 1: SPECIAL DIRECTOR (APPEALS), section 17
+Above that is the Appellate Tribunal. It hears appeals against the Special Director, and also against the senior officers directly. || APPEAL 2: APPELLATE TRIBUNAL
+So the ladder has three steps. The officer, the Special Director, the tribunal. || ADJUDICATING AUTHORITY → SPECIAL DIRECTOR → TRIBUNAL
+Somebody sent ten lakh rupees abroad against the rules. How high can the penalty be? || Amount 10 lakh: penalty up to? || 9
+Three times ten, thirty lakh. || 3 × 10 = Rs 30 LAKH
+Who investigates cases under FEMA? || FEMA cases: investigated by? || 6
+The Directorate of Enforcement. || ENFORCEMENT DIRECTORATE
+Where do you go if you do not agree with the Special Director? || Appeal against the Special Director: to? || 7
+To the Appellate Tribunal. || APPELLATE TRIBUNAL
+## The screen with the real price
+In the past, a small customer never knew the real price of a dollar. The bank named one, and he paid it. || Small customers did not see the market price
+Since August twenty nineteen there is a platform for them, FX-Retail. || FX-RETAIL, since 5 AUGUST 2019
+The Clearing Corporation of India, CCIL, runs it. More than fifty past questions are about this platform. || Run by CCIL, CLEARING CORPORATION OF INDIA
+The customer sees the market price of the dollar in rupees and can place an order himself. He needs no licence, but his bank must approve him first. || Any BANK CUSTOMER · approval by his RELATIONSHIP BANK · no licence needed
+He can choose the day. Cash, tom, spot, and also a forward for up to thirteen months. || CASH · TOM · SPOT · FORWARD up to 13 MONTHS
+What he cannot get there is a future. Futures are only on an exchange. || NOT available: FUTURES
+One single deal may be up to five million dollars. || One deal: up to USD 5 MILLION
+But there is no limit on how many deals he makes in a day. The options often invent one. || NO limit on the NUMBER of deals a day
+And the charge? Nothing up to fifty thousand dollars a day. Above this it is a tiny charge, four ten-thousandths of one per cent. || CHARGE: ZERO up to USD 50,000 a day · above: 0.0004%
+Since October twenty twenty-five it is also connected with Bharat Connect. So people can reach it from a payment app. || Linked with BHARAT CONNECT, October 2025
+Dr Bhavna buys forty thousand dollars there today. What does the platform charge her? || 40,000 dollars on FX-Retail: charge? || 7
+Nothing. || ZERO: under USD 50,000 a day
+Who runs FX-Retail? || FX-Retail: run by? || 6
+CCIL. || CCIL
+Halke wants a forward for fifteen months there. Is that possible? || Forward for 15 months on FX-Retail? || 7
+No, at most thirteen months. || NO: up to 13 MONTHS
+## Rewa, Tons Mercantile Bank
+Now let us try all of this at another counter. In Rewa, Padma has come to Tons Mercantile Bank with a list, and Deepak answers. || Tons Mercantile Bank, Rewa
+She wants to send one lakh eighty thousand dollars this year, for American shares and for her daughter's fees. Is that allowed? || 1,80,000 dollars, shares and fees: allowed? || 9
+Yes, it is under two lakh fifty thousand. || YES: LRS
+Which part of it is a capital account transaction? || Which part is CAPITAL account? || 7
+The shares. || SHARES
+She also wants to buy dollar futures on FX-Retail. What does Deepak tell her? || Futures on FX-Retail? || 7
+They are not available there. || NOT AVAILABLE
+And her brother's company would like to send money under the same scheme. Can it? || Company: LRS? || 6
+No. The scheme is only for individuals. || NO
+## Five questions, the way the paper asks them
+Dr Bhavna has ten minutes left, and so do we. First. What does the letter M in FEMA mean? || 1. FEMA: the M? || 6
+Management. || MANAGEMENT
+Second. What is the largest single deal on FX-Retail? || 2. FX-Retail: largest deal? || 6
+Five million dollars. || USD 5 MILLION
+Third. Under FEMA, what is the penalty if the amount is not known? || 3. Amount not known: penalty up to? || 7
+Up to two lakh rupees. || Rs 2 LAKH
+Fourth. Spot, forward, futures. Which one is not on FX-Retail? || 4. Spot · forward · futures: NOT on FX-Retail? || 7
+Futures. || FUTURES
+Fifth. A resident buys a house in London. Is it a current or a capital account transaction? || 5. House in London: current or capital? || 6
+A capital account transaction. || CAPITAL ACCOUNT
+## From memory
+Now fold the letter and put it away. What is free under FEMA, and what is restricted? || M: FERA 1947, 1973 → FEMA 1999, in force 1 June 2000, RBI → CURRENT: free unless restricted · CAPITAL: restricted unless permitted → LRS: 2,50,000 dollars, individuals, minors, PAN, Form A2 → PENALTY: 3 times, 2 lakh, 5,000 a day · ED → Special Director → Tribunal → FX-RETAIL: CCIL, 5 million a deal, free to 50,000, 13 months, no futures || 14
+Current account payments are free unless they are restricted. Capital account payments are restricted unless they are permitted. || CURRENT: FREE · CAPITAL: RESTRICTED
+And what are the three numbers of FX-Retail? || FX-Retail: three numbers? || 9
+Five million dollars for one deal, free up to fifty thousand a day, and thirteen months. || 5 MILLION · 50,000 · 13 MONTHS
+Doctor, your patients are waiting, and so is Halke. He gets his dollars from Spain only in three months, and he is worried. || Dollars in 3 months
+If the dollar falls until then, he gets fewer rupees. Can he fix the price today? And what does it cost him? Hold the door for the doctor. || Can Halke fix the price today?

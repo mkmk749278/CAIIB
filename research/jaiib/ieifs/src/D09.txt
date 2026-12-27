@@ -32,15 +32,15 @@ You buy today. The share is yours on the next working day, and the seller has hi
 For the five hundred largest companies you can also choose the same day, T plus zero. You can, you need not. || T+0: OPTIONAL, top 500 companies
 Before, it took two days. || Old: T+2
 And where does the share lie? Not in a cupboard. It is an entry in a demat account, at one of two depositories. || DEMAT ACCOUNT at a DEPOSITORY
-The older one is NSDL, from ninety-six. Behind it stood IDBI, UTI and NSE. || NSDL, 1996: promoted by IDBI, UTI and NSE
-The other is CDSL, and behind it stood BSE. || CDSL: promoted by BSE
+The older one is NSDL, from ninety-six. It was promoted by IDBI, UTI and NSE. || NSDL, 1996: promoted by IDBI, UTI and NSE
+The other is CDSL, promoted by BSE. || CDSL: promoted by BSE
 How do you see which one yours is? Look at the number. With CDSL it has sixteen digits, only digits. || CDSL number: 16 DIGITS (8 for the participant + 8 for you)
 With NSDL it begins with two letters, I and N. || NSDL number: begins with IN
 Rukhmini buys on a Thursday, and Friday is a holiday. When does she get her shares? || Bought on Thursday, Friday is a holiday: settled on? || 9
 On Monday. || MONDAY, next working day
 How many digits has a CDSL account number? || CDSL: digits? || 6
 Sixteen. || 16
-Which exchange stands behind NSDL, NSE or BSE? || NSDL: NSE or BSE? || 6
+Which exchange promoted NSDL, NSE or BSE? || NSDL: NSE or BSE? || 6
 NSE, together with IDBI and UTI. || NSE, IDBI, UTI
 ## The switch
 Now the door. One morning there is bad news, and everybody sells. Prices fall because they fall. || Panic
@@ -75,7 +75,7 @@ The cost is eighteen thousand two hundred, the sale twenty thousand. A gain of o
 You had the green shoe in the last class. Up to fifteen per cent of extra shares, to keep the price steady after listing. Twenty past questions, so once more. || GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION
 A new word is the anchor investor. It is a large institution that buys one working day before the public offer opens. || ANCHOR INVESTOR: a qualified institution, buys 1 WORKING DAY BEFORE the issue opens
 As an anchor holds a ship, it gives others courage. It must take at least ten crore, or two crore in an issue of a small company. || At least Rs 10 CRORE · small-company issue: Rs 2 CRORE
-When you buy or sell a share on the exchange, a small tax goes off, the securities transaction tax. It is a direct tax. || SECURITIES TRANSACTION TAX (STT): DIRECT tax on trades on an exchange
+When you buy or sell a share on the exchange, a small tax is charged, the securities transaction tax. It is a direct tax. || SECURITIES TRANSACTION TAX (STT): DIRECT tax on trades on an exchange
 The spot price is the price for delivery now. || SPOT PRICE: price for immediate delivery
 A share costs a hundred in Mumbai and a hundred and two elsewhere at the same second. Somebody buys here and sells there. This is arbitrage, a gain without risk, and it brings the prices together. || ARBITRAGE: buy and sell at the same time in two markets, no risk, prices come TOGETHER
 A speculator is different. He takes a risk and hopes. || SPECULATION: takes a RISK
@@ -95,7 +95,7 @@ She bought shares on Tuesday. When are they hers? || Bought on Tuesday: settled 
 On Wednesday. || WEDNESDAY
 Her account number has sixteen digits and no letters. Which depository is it? || 16 digits, no letters: which depository? || 6
 CDSL. || CDSL
-She sells some on the exchange. Which tax goes off? || Selling on the exchange: which tax? || 6
+She sells some on the exchange. Which tax does she pay? || Selling on the exchange: which tax? || 6
 The securities transaction tax. || STT
 And she holds a debenture, and wants to vote at the meeting. Can she? || Debenture holder: vote? || 6
 No, she is a creditor. || NO: CREDITOR
@@ -104,7 +104,7 @@ The advertisement is on, so we have two minutes. First. Which was the first exch
 India INX. || INDIA INX, promoted by BSE
 Second. By how much must the index move, so that the market closes for the day? || 2. Closed for the rest of the day at? || 7
 By twenty per cent. || 20%
-Third. Which exchange stood behind CDSL? || 3. CDSL: which exchange? || 6
+Third. Which exchange promoted CDSL? || 3. CDSL: which exchange? || 6
 BSE. || BSE
 Fourth. How many extra shares can be given out by a green shoe? || 4. Green shoe: up to? || 6
 Fifteen per cent of the issue. || 15%
