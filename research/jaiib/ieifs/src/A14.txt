@@ -42,9 +42,9 @@ It makes no difference. From seventy onwards, nobody asks about income, and nobo
 The second part is a clinic, not a card. It is the small health centre near your home, where a nurse checks your blood pressure for free, the Ayushman Arogya Mandir. || 2. AYUSHMAN AROGYA MANDIR = the HEALTH CENTRE near you, free basic care · over 1.86 lakh
 In books you still find its old name, health and wellness centre. A past paper also asked how much the government gave for building one in a smaller town. Twenty lakh rupees. || Old name: Health and Wellness Centre · recalled figure for one centre: Rs 20 lakh
 The third part is a number. All your reports and prescriptions are linked to it, so a doctor in another city can see them, the ABHA number. || 3. ABHA = a NUMBER for your health RECORDS
-This number pays for nothing. That is the most common mistake of all. || ABHA does not pay. The PM-JAY card pays
+This number does not pay any hospital bill. That is the most common mistake students make. || ABHA does not pay. The PM-JAY card pays
 And the fourth is called PM-ABHIM. It is building work, new laboratories and beds, with sixty-four thousand crore rupees. || 4. PM-ABHIM = BUILDING hospitals and laboratories · Rs 64,180 crore, 2021-26
-A young man shows his ABHA number at a hospital, and wants to be treated for nothing. What must they tell him? || "I have an ABHA number, so it is free" || 6
+A young man shows his ABHA number at a hospital, and wants to be treated for free. What must they tell him? || "I have an ABHA number, so it is free" || 6
 That the number only holds his records. For the money he needs the PM-JAY card. || ABHA = records · PM-JAY = money
 How much should the government aim to spend on health? The health policy of twenty seventeen set a target of two and a half per cent of GDP. || NATIONAL HEALTH POLICY 2017: goal 2.5% of GDP
 ## The school
@@ -54,9 +54,9 @@ Why begin with five? Because it now starts at the age of three, with playing. Th
 Then come three years for the basics, three in the middle, and four up to the last examination. || 5 foundation · 3 preparatory · 3 middle · 4 secondary
 And it stands on five words. The school must be near, and that is access. It must be fair, equity. It must be good, quality. It must not ruin the family, affordability. And somebody must answer for it, accountability. || 5 PILLARS: ACCESS · EQUITY · QUALITY · AFFORDABILITY · ACCOUNTABILITY
 There are two goals in it with a figure. By twenty thirty-five, half of all young people should study after school. And the State should spend six per cent of GDP on education. || Higher education: 50% enrolment by 2035 · public spending: 6% OF GDP
-Six for education, and two and a half for health. Do not exchange them. || Education 6% · health 2.5%
-In the lockdown, by the way, the lessons came through the television and the phone. PM eVidya was made for that. || PM E-VIDYA: DIGITAL education: internet, television, radio
-And if a paper says Radhakrishnan Committee, do not think of a bank. He was a professor, and later President of India. In nineteen forty-eight he led the first commission on universities. || RADHAKRISHNAN COMMISSION, 1948-49: UNIVERSITY education
+Six per cent for education, and two and a half per cent for health. Do not mix them up in the exam. || Education 6% · health 2.5%
+One more education initiative came during the lockdown, when classes moved to television and phones. That is PM eVidya. || PM E-VIDYA: DIGITAL education: internet, television, radio
+Before we leave education, if a question mentions the Radhakrishnan Committee, do not think of a bank. He was a professor and later President of India, and in nineteen forty-eight he led the first commission on universities. || RADHAKRISHNAN COMMISSION, 1948-49: UNIVERSITY education
 A politician says, the new policy has ten years of school plus two. What is it really? || "Ten plus two" under the new policy? || 6
 Five plus three plus three plus four. || 5 + 3 + 3 + 4
 ## The small family
@@ -73,7 +73,7 @@ It grows very fast. This is the second stage. || Stage 2: population explosion
 In Rewa, in a school yard, Baghel Gramin Bank holds a camp. Nirmala answers questions under a neem tree, and Akbar writes down the answers. Take her place for four of them. || Baghel Gramin Bank, Rewa: questions under a neem tree
 A retired engineer is seventy-three and has a private insurance and a good pension. Does he get the health card? || Aged 73, a good pension, private insurance: the card? || 6
 Yes. From seventy on, it is for everybody. || Yes: 70 and above, regardless of income
-A family of six. The grandfather was in hospital for three lakh rupees, and now the mother falls ill in the same year. How much is left on the PM-JAY card? || Family card Rs 5 lakh, Rs 3 lakh used: left? || 9
+A family of six. The grandfather had a hospital bill of three lakh rupees, and now the mother falls ill in the same year. How much cover is left on the PM-JAY card? || Family card Rs 5 lakh, Rs 3 lakh used: left? || 9
 Two lakh. The five lakh is for the whole family together, not for each person. || 5 − 3 = Rs 2 lakh for the family
 A father has a daughter of twelve in the government school. Must he pay fees for her? || A girl of 12 in a government school: fees? || 6
 No. From six to fourteen it is free by law. || Free: Article 21A
@@ -84,7 +84,7 @@ Mrs D'Souza now gives us a test, with her watch in her hand. First. Airport, por
 Health care. || HEALTH CARE
 Second. The credit linked subsidy scheme belonged to which mission? || 2. CLSS belonged to? || 6
 To PM Awas Yojana, the urban part. || PMAY-URBAN
-Third. Which are the five pillars of the education policy? Three of them are enough for me. || 3. Pillars of NEP 2020: name three? || 10
+Third. The education policy has five pillars. Can you name three of them? || 3. Pillars of NEP 2020: name three? || 10
 Access, equity, quality, affordability and accountability. || ACCESS · EQUITY · QUALITY · AFFORDABILITY · ACCOUNTABILITY
 Fourth. What does PM eVidya deal with? || 4. PM eVidya? || 6
 With digital education. || DIGITAL EDUCATION
@@ -96,6 +96,6 @@ PM-JAY is the card. Ayushman Arogya Mandir is the house. ABHA is the number. And
 When did AMRUT begin, and in how many towns? || AMRUT: when, how many towns? || 8
 In twenty fifteen, in five hundred. || 2015 · 500
 And why is a school a quasi-public good, and not a pure one? || Why only "quasi"? || 8
-Because its places can be full, and somebody can be shut out. || Places are limited, and people can be excluded
+Because its seats can fill up, and a school can deny entry to someone. || Places are limited, and people can be excluded
 While you were busy here, the owner of the soya mill came in, very angry. A buyer in Europe has cancelled his order, because of a rule about smoke from chimneys. For thirty years we were told that the world is opening. Is it closing again? || A rule about smoke stops an export order: is the world closing again?
 Phulmati takes her son back, very carefully. The form is complete. On the line for occupation she has written, in slow letters, mother. || Occupation: mother

@@ -426,7 +426,7 @@ N099 · Cash, gold and government bonds.
 
 > 1 C: "CASH · GOLD · APPROVED SECURITIES"
 
-N100 · A last thought at the gate. All these rules are of no use if nobody looks. Who gives a bank its licence, and who may take it away? What happens when a bank breaks down on a Monday morning?
+N100 · A last thought at the gate. All these rules are of no use if nobody looks. Who gives a bank its licence, and who may take it away? What happens when a bank fails on a Monday morning?
 
 > 1 C: "Who licenses, who checks, who saves a bank?"
 

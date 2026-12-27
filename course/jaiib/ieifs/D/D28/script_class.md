@@ -386,7 +386,7 @@ N090 · For debts of up to one year.
 
 ## From memory
 
-N091 · Look away from the ladder. Say the rungs from above.
+N091 · Look away from the ladder. What are the rungs, from above?
 
 > 1 M: LOOK AT: business, finance (debt service coverage), management → COMMITTEE decides → AAA · AA · A · BBB | BB · B · C | D → SHORT: A1 to A4, D → OUTLOOK 1 to 2 years · WATCH 90 days → SEBI: 25 crore, 26% → ISSUER PAYS · H: 13 s
 
@@ -406,6 +406,6 @@ N095 · Nisar is through. But his brother Asif stands here with a red face. The 
 
 > 1 C: "Asif: 610, refused"
 
-N096 · From how much to how much does this number go? Who keeps it, and can he see it for nothing? Let go of the ladder now, slowly.
+N096 · From how much to how much does this number go? Who keeps it, and can he see it for free? Let go of the ladder now, slowly.
 
 > 1 C: "Range of the score? Who keeps it? Is it free?"

@@ -28,19 +28,19 @@ N004 · Tonight we go round this table by candlelight. First all the watchmen, a
 
 ## Round the table
 
-N005 · The Reserve Bank watches banks, finance companies and the money market. It began on the first of April, nineteen thirty-five.
+N005 · The Reserve Bank regulates banks, finance companies and the money market. It began on the first of April, nineteen thirty-five.
 
 > 1 C: "RBI: banks, NBFCs, money market · since 1 APRIL 1935"
 
-N006 · SEBI watches shares, and also the mutual funds. It has had its own law since ninety-two.
+N006 · SEBI regulates shares, and also the mutual funds. It has had its own law since ninety-two.
 
 > 1 C: "SEBI: securities, MUTUAL FUNDS · 1988, law 1992"
 
-N007 · IRDAI watches insurance, by the law of ninety-nine.
+N007 · IRDAI regulates insurance, by the law of ninety-nine.
 
 > 1 C: "IRDAI: insurance · 1999"
 
-N008 · PFRDA watches pensions. It began in two thousand three, and got its law in twenty thirteen.
+N008 · PFRDA regulates pensions. It began in two thousand three, and got its law in twenty thirteen.
 
 > 1 C: "PFRDA: pensions · 2003, law 2013"
 
@@ -84,7 +84,7 @@ N018 · RERA.
 
 > 1 C: "RERA"
 
-N019 · Who watches mutual funds?
+N019 · Who regulates mutual funds?
 
 > 1 C: "Mutual funds: regulator?" · H: 6 s
 

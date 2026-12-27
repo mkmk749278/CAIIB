@@ -60,7 +60,7 @@ The buyer uploads the bill. What is this called? || Buyer uploads: called? || 6
 Reverse factoring. || REVERSE FACTORING
 When does the seller get the money, after choosing a bid? || Money after choosing the bid? || 6
 On the next working day. || T+1
-How high is the discount on four lakh for ninety days at nine per cent? || 4 lakh · 9% · 90 days: discount? || 12
+What is the discount on four lakh for ninety days at nine per cent? || 4 lakh · 9% · 90 days: discount? || 12
 Nine thousand rupees. || 4,00,000 × 9% ÷ 4 = Rs 9,000
 ## Who may run such a place?
 Deshraj asks, can I open one in my garage? Not quite. || Who may OPERATE a platform?

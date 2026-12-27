@@ -12,7 +12,7 @@ Sankari asked, does the value of my stock depend on which jar I sold first? Yes,
 Today we take three standards for everyday business. A-S two for the stock. A-S nine for the moment when a sale counts. And A-S seven for a builder who needs three years for one job. || AS 2: STOCK · AS 9: SALES · AS 7: CONSTRUCTION
 There is one sum in it that has been in the exam many times, and we do it with real jars. || One sum: FIFO and LIFO
 ## What counts as stock?
-First, what do we call stock, or inventory? Three things. Jars ready for sale. Pickle that is still in the barrel. And limes, oil and salt that wait to be used. || INVENTORY: FINISHED goods · WORK IN PROGRESS · RAW MATERIALS and supplies
+First, what do we call stock, or inventory? Three things: finished goods like jars ready for sale, work in progress like pickle still in the barrel, and raw materials like limes, oil and salt waiting to be used. || INVENTORY: FINISHED goods · WORK IN PROGRESS · RAW MATERIALS and supplies
 And now four things that A-S two does not touch, because other rules exist for them. || AS 2 does NOT apply to:
 A half-built bridge of a contractor. The unfinished work of a service firm, say a lawyer. Shares and bonds that a dealer holds. And animals, crops and forest produce with the farmer. || CONSTRUCTION work in progress · SERVICE providers' work · SHARES, DEBENTURES · LIVESTOCK, farm and forest produce
 So ask, is this a thing that somebody makes and sells in his normal trade? Then A-S two. || Goods made or held for normal SALE → AS 2
@@ -43,12 +43,12 @@ And what did the sold ones cost? A hundred at ten, and twenty at twelve. One tho
 Now let us turn it round. The last ones come out first. Last in, first out, LIFO. || LAST IN, FIRST OUT (LIFO): the NEWEST go first
 Then the eighty that are left are from January. Eighty times ten is eight hundred. || LIFO: 80 left × Rs 10 = Rs 800
 And the cost of the sold ones is a hundred at twelve, and twenty at ten. One thousand four hundred. || LIFO cost of sales: 100 × 12 + 20 × 10 = Rs 1,400
-You see it. The same jars, but the stock is nine hundred and sixty or eight hundred. When prices rise, LIFO makes the stock and the profit small. || PRICES RISE: LIFO → LOWER stock, LOWER profit
+You see it. The same jars, but the stock is nine hundred and sixty or eight hundred. When prices rise, LIFO makes the cost of goods sold higher, so both closing stock and profit look lower. || PRICES RISE: LIFO → LOWER stock, LOWER profit
 That is why it is not allowed in India. A-S two allows only two ways, FIFO and the weighted average. || AS 2 allows: FIFO · WEIGHTED AVERAGE · LIFO NOT allowed
 America still allows LIFO. That is where the trap comes from. || US rules: LIFO allowed
 And the weighted average? Mix all jars. Two thousand two hundred rupees for two hundred jars, that is eleven for each. || WEIGHTED AVERAGE: 2,200 ÷ 200 = Rs 11
 Eighty times eleven is eight hundred and eighty. It lies in the middle. || 80 × 11 = Rs 880
-And a large shop may use a standard cost, or work backwards from the selling price. That is allowed if the result is close to the real cost. || STANDARD COST and RETAIL METHOD: allowed if CLOSE to actual cost
+And a large shop may use standard cost, or the retail method, working backwards from the selling price, if the result is close to the real cost. || STANDARD COST and RETAIL METHOD: allowed if CLOSE to actual cost
 Which method is forbidden under A-S two? || Not allowed under AS 2? || 6
 LIFO. || LIFO
 With FIFO, are the goods left in the store the oldest or the newest? || FIFO: goods left in the store: oldest or newest? || 7
@@ -60,7 +60,7 @@ The jars are counted. Now somebody orders fifty of them. When may Sankari write 
 Not when he orders. Not when he pays an advance. Only when the jars are really his, with all the risk. If one breaks then, it is his loss. || GOODS: when OWNERSHIP, with its RISKS and REWARDS, passes to the buyer
 And she must be reasonably sure that he will pay. || and payment is REASONABLY CERTAIN
 That is A-S nine, revenue recognition. For other income it gives three short rules. || AS 9: REVENUE RECOGNITION
-Interest counts with time, day by day. A royalty, as the contract says. A dividend, when the right to it is there. || INTEREST: by TIME · ROYALTY: as per AGREEMENT · DIVIDEND: when the RIGHT is established
+Interest counts with time, day by day. A royalty, as the contract says. A dividend, when the right to receive it is established. || INTEREST: by TIME · ROYALTY: as per AGREEMENT · DIVIDEND: when the RIGHT is established
 And what does A-S nine leave out? Construction contracts, leases and hire purchase, government grants, and insurance contracts. || AS 9 does NOT cover: CONSTRUCTION contracts · LEASE and hire purchase · GRANTS · INSURANCE contracts
 A customer pays an advance for goods that he gets next month. Is it a sale today? || Advance today, goods next month: a sale today? || 7
 No. || NO
@@ -81,14 +81,14 @@ Two crore. || Rs 2 CRORE
 Now let us test this with a shoe factory. In Ambur, Suresh checks its stock list at Uppodai Commercial Bank, and Anitha has the calculator. || Uppodai Commercial Bank, Ambur
 Two hundred pairs at three hundred rupees, then two hundred at three hundred and fifty. Three hundred are sold. What is the stock under FIFO? || 200 × 300 · 200 × 350 · sold 300 · FIFO stock? || 16
 A hundred pairs at three hundred and fifty. Thirty-five thousand. || 100 × 350 = Rs 35,000
-Old sandals cost two hundred. Nobody pays more than one hundred and twenty now. At which value do they stand? || Cost 200, can be sold for 120: value? || 7
+Old sandals cost two hundred rupees, and nobody will pay more than one hundred and twenty now. At what value should they be shown? || Cost 200, can be sold for 120: value? || 7
 One hundred and twenty. || Rs 120
 The factory writes in its report, we use LIFO. What does Anitha say? || "We use LIFO": what does the bank say? || 6
 That is not allowed in India. || NOT ALLOWED under AS 2
 And an order for a thousand pairs came on the thirty-first of March, to be sent in April. Is it revenue of the old year? || Order on 31 March, sent in April: old year's revenue? || 8
 No, the shoes still belong to the factory. || NO
 ## Five questions, the way the paper asks them
-Put the jars back on the shelf while we go on, please, and softly. First. In which standard do you find FIFO and the weighted average? || 1. FIFO and weighted average: AS? || 6
+Put the jars back on the shelf gently while we go on, please. First. In which standard do you find FIFO and the weighted average? || 1. FIFO and weighted average: AS? || 6
 A-S two. || AS 2
 Second. What does LIFO stand for? || 2. LIFO? || 6
 Last in, first out. || LAST IN, FIRST OUT
@@ -99,7 +99,7 @@ When the right to receive it is established. || when the RIGHT is established
 Fifth. The builder expects a loss on the whole job. How much of it does he show now? || 5. Builder expects a loss: how much now? || 6
 All of it. || the WHOLE LOSS
 ## From memory
-Look at the full shelf and not at the board. At which of two values do we show the stock? || M: AS 2: LOWER of cost and NRV · FIFO, WEIGHTED AVERAGE · not LIFO · not construction, services, shares, livestock → AS 9: ownership and risk pass + payment certain · interest time, royalty agreement, dividend right → AS 7: percentage of completion · whole loss at once || 13
+Look at the full shelf and not at the board. At which value do we show the stock? || M: AS 2: LOWER of cost and NRV · FIFO, WEIGHTED AVERAGE · not LIFO · not construction, services, shares, livestock → AS 9: ownership and risk pass + payment certain · interest time, royalty agreement, dividend right → AS 7: percentage of completion · whole loss at once || 13
 The lower of cost and net realisable value. || LOWER of COST and NRV
 And when prices rise, which method shows more stock, FIFO or LIFO? || Prices rise: more stock with FIFO or LIFO? || 8
 FIFO. || FIFO

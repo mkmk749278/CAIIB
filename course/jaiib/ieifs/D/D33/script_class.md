@@ -44,7 +44,7 @@ N008 · Betting, or buying shares in the hope of a gain, is a speculative risk. 
 
 > 1 C: "SPECULATIVE RISK: loss or PROFIT → not insurable"
 
-N009 · Who watches over the companies? The Insurance Regulatory and Development Authority of India, IRDAI.
+N009 · Who regulates the companies? The Insurance Regulatory and Development Authority of India, IRDAI.
 
 > 1 C: "REGULATOR: INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA (IRDAI), Act of 1999"
 
@@ -390,7 +390,7 @@ N091 · Third-party cover.
 
 ## From memory
 
-N092 · Cups down. Say the principles, and take your fingers for it.
+N092 · Cups down, and take your fingers for it. What are the principles?
 
 > 1 M: RISK → premium · only PURE → IRDAI, MALHOTRA → GOOD FAITH · INTEREST · INDEMNITY · SUBROGATION · CONTRIBUTION · PROXIMATE CAUSE → AVERAGE CLAUSE: loss × insured ÷ value → LIFE: term, endowment, ULIP 5 years · GENERAL · HEALTH → MASTER POLICY → MICRO 2 lakh · H: 14 s
 

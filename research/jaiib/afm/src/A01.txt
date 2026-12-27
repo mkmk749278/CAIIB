@@ -34,18 +34,18 @@ Now the limits. Her customers love her, and her helper is honest. You will not f
 Her grinder cost nine thousand rupees ten years ago, and it still stands there at the old price. || LIMIT 2: OLD COST, rising prices are ignored
 And some figures are a guess. How long will the grinder last? Two honest people give two answers. || LIMIT 3: ESTIMATES and personal judgement
 So accounts do not show the exact value of a business. And they do not promise that every fraud is found. || NOT the exact value · NO guarantee against fraud
-What makes a statement useful? Four qualities. One can understand it. It is relevant, that means it matters for the decision. One can rely on it. And one can compare it with last year. || FOUR QUALITIES: UNDERSTANDABLE · RELEVANT · RELIABLE · COMPARABLE
+What makes a statement useful? Four qualities: it is understandable, it is relevant, meaning it matters for the decision, it is reliable, and it is comparable with last year. || FOUR QUALITIES: UNDERSTANDABLE · RELEVANT · RELIABLE · COMPARABLE
 And a last rule that sounds like Sankari's grandmother. A business lives on only if it brings in more than it costs. || A business survives only if RETURNS are more than COSTS
-A strike makes all the workers unhappy. Is their mood written in the accounts? || Workers' mood: in the accounts? || 6
+A strike makes all the workers unhappy. Is their mood recorded in the accounts? || Workers' mood: in the accounts? || 6
 No. It cannot be measured in money. || NO: money only
 Which four qualities make a financial statement useful? || Four qualities? || 10
 Understandable, relevant, reliable, comparable. || UNDERSTANDABLE · RELEVANT · RELIABLE · COMPARABLE
 ## Three branches
-So far we had one kind of accounting. In fact there are three, because three people ask three different questions. || THREE people, THREE questions
+So far we spoke as if there were only one kind of accounting. In fact there are three, because three different questions get asked. || THREE people, THREE questions
 The bank asks, how did the whole business do last year? That is financial accounting. It looks back, and it is for people outside. || FINANCIAL ACCOUNTING: whole business · looks BACK · for OUTSIDERS
 Sankari asks, what does one jar cost me? That is cost accounting. || COST ACCOUNTING: cost of ONE unit, and how to control it
 And she asks, shall I open a second stall next year? That is management accounting. It looks ahead, and only she sees it. || MANAGEMENT ACCOUNTING: decisions · looks AHEAD · for INSIDERS
-There is also the question of when to write. If you write only when cash moves, that is the cash basis. If you write as soon as you have earned or owe it, that is the accrual basis. || CASH BASIS: when cash moves ↔ ACCRUAL BASIS: when earned or owed
+There is also the question of when to write. If you write only when cash moves, that is the cash basis. If you record an income as soon as you earn it, or an expense as soon as you owe it, that is the accrual basis. || CASH BASIS: when cash moves ↔ ACCRUAL BASIS: when earned or owed
 Some mix the two, and that is called hybrid. A company has no choice. It must use accrual. || HYBRID: a mixture · COMPANIES: ACCRUAL is compulsory
 Which branch finds out the cost of one jar? || Cost of one jar: which branch? || 6
 Cost accounting. || COST ACCOUNTING
@@ -60,7 +60,7 @@ We call him the father of accounting. But he did not invent it. The merchants of
 His book is called Summa de Arithmetica. || Book: SUMMA DE ARITHMETICA
 For a long time accounts were kept by a steward, a man who looked after his master's money. He only had to show that nothing was missing. This is stewardship accounting. || STEWARDSHIP ACCOUNTING: the manager shows that the owner's money is safe
 Then came the factories and the big companies. The owners were now thousands of shareholders who never saw the factory. They needed proper reports and an auditor. || INDUSTRIAL REVOLUTION: owners ≠ managers → REPORTS and AUDIT
-In India the Institute of Chartered Accountants was founded in forty-nine. In seventy-seven it set up the board that writes our accounting standards. || ICAI, 1949 · ACCOUNTING STANDARDS BOARD, 1977
+In India, the Institute of Chartered Accountants was founded in nineteen forty-nine. In nineteen seventy-seven it set up the board that writes our accounting standards. || ICAI, 1949 · ACCOUNTING STANDARDS BOARD, 1977
 Who is called the father of accounting? || Father of accounting? || 6
 Luca Pacioli. || LUCA PACIOLI
 In which kind of accounting does a manager only show that the owner's money is safe? || Owner's money is safe: which accounting? || 6
@@ -79,12 +79,12 @@ Value accounting. || VALUE ACCOUNTING
 ## Shengottai, Chittar Commercial Bank
 Now let us test all of this at another counter. In Shengottai, Jerald at Chittar Commercial Bank has a rice mill owner before him, and Bhuvana helps. || Chittar Commercial Bank, Shengottai
 The owner says, my brand is famous, write that in the accounts. Can he? || "My brand is famous": in the accounts? || 7
-No, his good name has no measured price. || NO: not measured in money
+No, his reputation cannot be measured in money. || NO: not measured in money
 He asks, what does it cost me to mill one bag? Which branch answers him? || Cost of milling one bag: which branch? || 6
 Cost accounting. || COST ACCOUNTING
 He says, an auditor has checked my accounts, so there is certainly no fraud. Is he right? || "Audited, so no fraud": right? || 6
 No. Accounts do not guarantee that. || NO GUARANTEE
-And he shows a profit, but he has no cash. Now he wants to know which department really creates value over the years. Which accounting is this? || Profit but no cash; which department creates long-term value? || 9
+Now he wants to know which department of his mill really creates value over the years. Which accounting is this? || Profit but no cash; which department creates long-term value? || 9
 Value accounting. || VALUE ACCOUNTING
 ## Five questions, the way the paper asks them
 Sankari is getting nervous, so we do five questions quickly. First. In which year did Pacioli's book appear? || 1. Pacioli's book: year? || 6

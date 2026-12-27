@@ -90,7 +90,7 @@ N019 · Six lakh eighty thousand. Training stays out.
 
 ## A-S sixteen: the interest
 
-N020 · Now to the loan. Sankari pays us interest. Usually interest is a cost of the year, and that is all.
+N020 · Now to the loan, under A-S sixteen, borrowing costs. Sankari pays us interest. Usually interest is a cost of the year, and that is all.
 
 > 1 C: "BORROWING COSTS: normally a cost of the YEAR"
 
@@ -140,7 +140,7 @@ N031 · No.
 
 ## A-S twenty-six: things you cannot touch
 
-N032 · You can knock on this machine. You cannot knock on a patent. But both can be worth money. A-S twenty-six is for assets without a body.
+N032 · You can knock on this machine. You cannot knock on a patent. But both can be worth money. A-S twenty-six is for intangible assets, assets without a body.
 
 > 1 C: "TANGIBLE: land, machine ↔ INTANGIBLE: PATENT · COPYRIGHT · SOFTWARE · TRADEMARK"
 
@@ -194,7 +194,7 @@ N044 · Five.
 
 ## A-S eleven: the euros
 
-N045 · The box came from Germany, and the seller wants five thousand euros. How do we write euros in a book of rupees?
+N045 · The box came from Germany, and the seller wants five thousand euros, this is A-S eleven, foreign exchange rates. How do we write euros in a book of rupees?
 
 > 1 C: "Euros in a RUPEE book"
 
@@ -202,7 +202,7 @@ N046 · On the day of the deal you take the rate of that day. Ninety rupees, so 
 
 > 1 C: "DAY OF THE DEAL: rate of that day · 5,000 × 90 = Rs 4,50,000"
 
-N047 · On the thirty-first of March she has not paid yet, and the euro costs ninety-two. Now look at what is still open. The debt is money, so it is counted anew. Four lakh sixty thousand.
+N047 · On the thirty-first of March she has not paid yet, and the euro costs ninety-two. Now look at what is still open. The debt is a monetary item, so it is revalued at the closing rate to four lakh sixty thousand.
 
 > 1 C: "YEAR END: MONEY items at the CLOSING RATE · debt 5,000 × 92 = Rs 4,60,000"
 
@@ -252,7 +252,7 @@ N058 · She may write it only when she is sure of two things. She will fulfil th
 
 > 1 C: "Record when: CONDITIONS will be met + money will be RECEIVED"
 
-N059 · And if she buys shares or bonds with spare money, that is A-S thirteen, investments.
+N059 · One quick extra note: if she buys shares or bonds with spare money, that falls under A-S thirteen, investments.
 
 > 1 C: "AS 13: INVESTMENTS"
 
@@ -354,7 +354,7 @@ N082 · Everything that brings it to its place and makes it ready to work.
 
 > 1 C: "PLACE + READY TO WORK"
 
-N083 · And at the end of the year, which is counted anew, the debt in euros or the machine?
+N083 · And at the end of the year, which one is restated at the closing rate, the debt in euros or the machine?
 
 > 1 C: "Counted anew at year end: euro debt or machine?" · H: 8 s
 

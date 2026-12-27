@@ -116,7 +116,7 @@ N025 · Here vegetables are on the left and grain on the right. What spoils soon
 
 > 1 C: "Sorted by TIME"
 
-N026 · Up to one year it is the money market. The Reserve Bank watches it.
+N026 · Up to one year it is the money market. The Reserve Bank regulates it.
 
 > 1 C: "MONEY MARKET: up to 1 YEAR · RBI"
 

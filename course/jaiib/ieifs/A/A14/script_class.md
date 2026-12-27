@@ -144,7 +144,7 @@ N032 · The third part is a number. All your reports and prescriptions are linke
 
 > 1 C: "3. ABHA = a NUMBER for your health RECORDS"
 
-N033 · This number pays for nothing. That is the most common mistake of all.
+N033 · This number does not pay any hospital bill. That is the most common mistake students make.
 
 > 1 C: "ABHA does not pay. The PM-JAY card pays"
 
@@ -152,7 +152,7 @@ N034 · And the fourth is called PM-ABHIM. It is building work, new laboratories
 
 > 1 C: "4. PM-ABHIM = BUILDING hospitals and laboratories · Rs 64,180 crore, 2021-26"
 
-N035 · A young man shows his ABHA number at a hospital, and wants to be treated for nothing. What must they tell him?
+N035 · A young man shows his ABHA number at a hospital, and wants to be treated for free. What must they tell him?
 
 > 1 C: ""I have an ABHA number, so it is free"" · H: 6 s
 
@@ -190,15 +190,15 @@ N043 · There are two goals in it with a figure. By twenty thirty-five, half of 
 
 > 1 C: "Higher education: 50% enrolment by 2035 · public spending: 6% OF GDP"
 
-N044 · Six for education, and two and a half for health. Do not exchange them.
+N044 · Six per cent for education, and two and a half per cent for health. Do not mix them up in the exam.
 
 > 1 C: "Education 6% · health 2.5%"
 
-N045 · In the lockdown, by the way, the lessons came through the television and the phone. PM eVidya was made for that.
+N045 · One more education initiative came during the lockdown, when classes moved to television and phones. That is PM eVidya.
 
 > 1 C: "PM E-VIDYA: DIGITAL education: internet, television, radio"
 
-N046 · And if a paper says Radhakrishnan Committee, do not think of a bank. He was a professor, and later President of India. In nineteen forty-eight he led the first commission on universities.
+N046 · Before we leave education, if a question mentions the Radhakrishnan Committee, do not think of a bank. He was a professor and later President of India, and in nineteen forty-eight he led the first commission on universities.
 
 > 1 C: "RADHAKRISHNAN COMMISSION, 1948-49: UNIVERSITY education"
 
@@ -262,7 +262,7 @@ N060 · Yes. From seventy on, it is for everybody.
 
 > 1 C: "Yes: 70 and above, regardless of income"
 
-N061 · A family of six. The grandfather was in hospital for three lakh rupees, and now the mother falls ill in the same year. How much is left on the PM-JAY card?
+N061 · A family of six. The grandfather had a hospital bill of three lakh rupees, and now the mother falls ill in the same year. How much cover is left on the PM-JAY card?
 
 > 1 C: "Family card Rs 5 lakh, Rs 3 lakh used: left?" · H: 9 s
 
@@ -304,7 +304,7 @@ N070 · To PM Awas Yojana, the urban part.
 
 > 1 C: "PMAY-URBAN"
 
-N071 · Third. Which are the five pillars of the education policy? Three of them are enough for me.
+N071 · Third. The education policy has five pillars. Can you name three of them?
 
 > 1 C: "3. Pillars of NEP 2020: name three?" · H: 10 s
 
@@ -350,7 +350,7 @@ N081 · And why is a school a quasi-public good, and not a pure one?
 
 > 1 C: "Why only "quasi"?" · H: 8 s
 
-N082 · Because its places can be full, and somebody can be shut out.
+N082 · Because its seats can fill up, and a school can deny entry to someone.
 
 > 1 C: "Places are limited, and people can be excluded"
 

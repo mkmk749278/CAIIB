@@ -8,7 +8,7 @@
 ===
 ## Opening
 Six files lie in a row on the floor of Tawa Bank in Itarsi, because the desk is too small for them. Step over them carefully, and stand next to Mythili. || JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026
-All six want the green slip. All six are standing in front of the right door, two from farming, a student, a family, a doctor, and a company with solar panels. But Anusuya has a ruler in her hand today. || The right door is not enough
+All six want the green slip. All six are standing in front of the right door, two from farming, a student, a family, a doctor, and a retired man with solar panels. But Anusuya has a ruler in her hand today. || The right door is not enough
 Because each door also has a height. If the loan is too tall, it does not go through, however good the purpose is. || Each category has a LIMIT
 The bank may still give such a loan. It only does not count as priority. So today you learn the limit for each kind of loan, and what a bank does when at the end of the year too few loans have gone through. || Above the limit: a normal loan, not priority
 ## Two files from the field
@@ -26,7 +26,7 @@ And it does not have to be a college. A course to become a welder or a nurse is 
 Now it gets interesting. The next one is Mr Ekka, who works for the railway. He wants thirty-four lakh for a house in Itarsi. || Housing: Rs 34 lakh in Itarsi
 A house in Mumbai costs more than one in Itarsi. So one height for all of India would not be fair. RBI looks at the size of the town. || The limit depends on the size of the town
 The largest cities, with fifty lakh people or more. Fifty lakh rupees. That one is easy, fifty and fifty. || 50 lakh people or more: loan up to Rs 50 LAKH
-The middle ones, from ten lakh people up. Forty-five lakh. And everywhere else, thirty-five. || 10 to below 50 lakh people: Rs 45 LAKH · below 10 lakh: Rs 35 LAKH
+In middle-sized towns, from ten to fifty lakh people, the limit is forty-five lakh. And everywhere else, thirty-five lakh. || 10 to below 50 lakh people: Rs 45 LAKH · below 10 lakh: Rs 35 LAKH
 Mr Ekka wants thirty-four, and Itarsi is small. So he is through? Mythili already has the green slip in her hand. Anusuya holds her wrist. || 34 is less than 35. Is he through?
 There is a second height, and that is where most people hit their head. The house itself must not be too expensive. In a small town, no more than forty-four lakh. || SECOND TEST: the cost of the house · small town: up to Rs 44 lakh
 Why that? Otherwise a rich man could build a palace for two crore, borrow only thirty-five lakh for it, and take the green slip away from somebody who needs it. || A small loan for a palace is not priority
@@ -51,7 +51,7 @@ Lakh for the family, crore for the company. Listen for these two words, and you 
 And you do not need a farm for it. Some options say that it is only for farmers. That is an invention. || Not only for farmers · no separate target of its own
 A temple trust, a hotel or a town council wants street lamps that run on sunlight. The loan is twenty crore rupees for one borrower. Is it within the height? || Solar street lighting, Rs 20 crore, one borrower || 6
 Yes, up to thirty-five crore, also for public purposes such as street lighting. || Yes: up to Rs 35 crore
-All limits are now on one card. Pause here and copy it, twenty-five lakh for education, fifty, forty-five and thirty-five for houses, eight and twelve crore for schools and hospitals, thirty-five crore for clean power. || EDUCATION 25 lakh · HOUSING 50 / 45 / 35 lakh (cost 63 / 57 / 44) · SCHOOLS, WATER 8 crore · HEALTH 12 crore · RENEWABLE 35 crore, household 10 lakh
+Let us put all the limits together once, and you can pause here to note them: twenty-five lakh for education, fifty, forty-five and thirty-five lakh for houses, eight and twelve crore for schools and hospitals, and ten lakh or thirty-five crore for clean power. || EDUCATION 25 lakh · HOUSING 50 / 45 / 35 lakh (cost 63 / 57 / 44) · SCHOOLS, WATER 8 crore · HEALTH 12 crore · RENEWABLE 35 crore, household 10 lakh
 ## Buying what you do not have
 It is March. Anusuya adds up all green slips, and the bank is short. It is still a few crore short of its forty per cent target, and only nine days are left. || March, and the target is not reached
 Somewhere in Tamil Nadu a small bank has the opposite problem. It has lent far more to farmers than it had to. || Another bank has lent more than its target
@@ -68,7 +68,7 @@ From banks that have lent more than their own target. Nobody can sell rounds tha
 ## And if it is still not enough?
 Suppose nobody sells. Then comes the part that no bank likes. The missing money itself has to go away, into a fund at NABARD that builds roads and bridges in villages. || Still short? The missing amount goes into a fund
 Its name is Rural Infrastructure Development Fund, RIDF. RBI can also name other funds, with the National Housing Bank or with SIDBI. || RIDF = RURAL INFRASTRUCTURE DEVELOPMENT FUND, with NABARD · or other funds (NHB, SIDBI, MUDRA)
-The bank gets interest on it, but very little. RBI has an official rate, the bank rate, and from that something is taken away. The more is missing, the more is taken. || Interest = BANK RATE minus a cut
+The bank gets interest on it, but very little. RBI has an official rate, the bank rate, and a cut is taken off it. The bigger the shortfall, the bigger the cut. || Interest = BANK RATE minus a cut
 If the bank is short by less than five percentage points, two are taken off the Bank Rate. From five to under ten, three. Ten or more, four. || Short by under 5 points: −2 · 5 to under 10: −3 · 10 or more: −4 (percentage points)
 Do it once with me. The bank rate is six and a quarter per cent, and a bank is short by seven points. How much interest does it get on that money? || Bank Rate 6.25% · short by 7 points: the interest? || 12
 Three and a quarter per cent. Seven lies between five and ten, so three points are taken off. || 6.25 − 3 = 3.25%
@@ -93,11 +93,11 @@ Twelve crore rupees. || Rs 12 CRORE
 Third. A family wants solar panels at home. The highest amount? || 3. Solar at home: the limit? || 6
 Ten lakh rupees. || Rs 10 LAKH
 Fourth. Which statement about the certificates is wrong? They are traded on e-Kuber. There are four kinds. The buyer takes over the risk of the loans. || 4. PSLC: which statement is wrong? || 8
-The last. The risk stays with the seller. || Wrong: "the buyer takes the risk"
+The last one is wrong. The risk stays with the seller. || Wrong: "the buyer takes the risk"
 Fifth. A small finance bank misses its target. What does RBI do? || 5. The target is missed: what follows? || 7
 The bank must put the missing amount into the rural fund or another one that RBI names, at an interest below the bank rate. || Deposit in RIDF or other specified funds, below the Bank Rate
 ## From memory
-The files go back on the shelf. Say the three heights for a house once more, from the largest city down to the small town, only the loans. || M: HOW LARGE? → AGRICULTURE: farm credit · infrastructure · ancillary → EDUCATION 25 lakh → HOUSING: loan 50, 45, 35 · cost 63, 57, 44 → SOCIAL: 8 crore, health 12 · Tier II to VI → RENEWABLE: 35 crore, household 10 lakh → SHORT? PSLC (4 types, e-Kuber, 31 March, no risk) · RIDF: Bank Rate −2, −3, −4 || 10
+The files go back on the shelf. Say the three heights for a house once more, from the largest city down to the small town, only the loans. What are they? || M: HOW LARGE? → AGRICULTURE: farm credit · infrastructure · ancillary → EDUCATION 25 lakh → HOUSING: loan 50, 45, 35 · cost 63, 57, 44 → SOCIAL: 8 crore, health 12 · Tier II to VI → RENEWABLE: 35 crore, household 10 lakh → SHORT? PSLC (4 types, e-Kuber, 31 March, no risk) · RIDF: Bank Rate −2, −3, −4 || 10
 Fifty, forty-five and thirty-five lakh. || Rs 50 / 45 / 35 lakh
 A bank buys a certificate in November. How long is it good for? || Bought in November: valid until? || 6
 Until the thirty-first of March. || 31 MARCH

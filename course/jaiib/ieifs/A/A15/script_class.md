@@ -262,7 +262,7 @@ N060 · And if someone breaks the law? It is a civil matter, about money. The pe
 
 > 1 C: "PENALTY: up to 3 TIMES the amount · if it cannot be measured: up to Rs 2 lakh · up to Rs 5,000 a day if it goes on"
 
-N061 · A man sent ten lakh rupees abroad in a forbidden way. How high can the penalty be?
+N061 · A man sent ten lakh rupees abroad in a forbidden way. What is the maximum penalty?
 
 > 1 C: "Rs 10 lakh sent against the rules: the highest penalty?" · H: 8 s
 

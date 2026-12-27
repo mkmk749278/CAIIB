@@ -22,11 +22,11 @@ N003 · Yesterday she asked there for a savings account and a cheque book as wel
 
 > 1 C: "Savings account, cheque book: NOT allowed there"
 
-N004 · So what is such a company? It lends like a bank, but it is none. The name says it, non-banking financial company, NBFC.
+N004 · So what is such a company? It lends like a bank, but it is not a bank. The name itself says it: non-banking financial company, or NBFC.
 
 > 1 C: "NON-BANKING FINANCIAL COMPANY (NBFC)"
 
-N005 · We look at what makes a company an NBFC, who watches it, how large and small ones are sorted, and which kinds there are.
+N005 · We look at what makes a company an NBFC, who regulates it, how large and small ones are sorted, and which kinds there are.
 
 > 1 C: "1. What it is 2. Its history 3. Who regulates whom 4. Four layers 5. Kinds"
 
@@ -52,7 +52,7 @@ N010 · More than half of its assets must be financial, loans and shares. And mo
 
 > 1 C: "FINANCIAL ASSETS over 50% of total assets AND their INCOME over 50% of gross income"
 
-N011 · Total assets here means without things that you cannot touch, such as goodwill.
+N011 · Total assets here leaves out what you cannot touch, such as goodwill, that is, the worth of a good name.
 
 > 1 C: "Total assets WITHOUT intangible assets (goodwill)"
 
@@ -78,7 +78,7 @@ N016 · It is not part of the payment system, and it cannot give you a cheque dr
 
 > 1 C: "Not in the PAYMENT SYSTEM · no cheques drawn on itself"
 
-N017 · And if you put a fixed deposit there, and the company breaks, the deposit insurance pays nothing. With a bank it pays up to five lakh.
+N017 · And if you put a fixed deposit there and the company fails, deposit insurance pays nothing. With a bank, it covers up to five lakh rupees.
 
 > 1 C: "Deposits there: NO DEPOSIT INSURANCE (DICGC) · bank: up to Rs 5 lakh"
 
@@ -102,7 +102,7 @@ N022 · The cheque book.
 
 > 1 C: "CHEQUE BOOK"
 
-N023 · Someone has two lakh rupees in deposit with a finance company, and it breaks down. How much does the deposit insurance pay?
+N023 · Someone has two lakh rupees in deposit with a finance company, and it fails. How much does the deposit insurance pay?
 
 > 1 C: "NBFC deposit 2 lakh, company fails: insurance pays?" · H: 7 s
 
@@ -112,7 +112,7 @@ N024 · Nothing.
 
 ## How they grew up
 
-N025 · In the sixties they were small family firms, which sold a scooter or a sewing machine on instalments. In sixty-three the Reserve Bank got its first powers over them.
+N025 · Now, how did these companies grow and come under regulation? In the sixties they were small family firms financing a scooter or a sewing machine on instalments, and in sixty-three the Reserve Bank got its first powers over them.
 
 > 1 C: "1963: first powers for RBI, Chapter III-B of the RBI Act"
 
@@ -124,7 +124,7 @@ N027 · And look at their loans, not only at their deposits.
 
 > 1 C: "Watch the ASSETS too, not only the deposits"
 
-N028 · Then a large firm broke down, and thousands of families lost their savings. So in ninety-seven the law was changed. Since then every one must register and must have enough money of its own.
+N028 · Then a large firm collapsed, and thousands of families lost their savings. So in ninety-seven the law was changed. Since then every one must register and must have enough money of its own.
 
 > 1 C: "1997: COMPULSORY REGISTRATION + minimum NET OWNED FUND"
 
@@ -136,11 +136,11 @@ N030 · There is a darker word that you must know, shadow banking. It means work
 
 > 1 C: "SHADOW BANKING: bank-like lending OUTSIDE banking regulation"
 
-N031 · It is not a crime. Finance companies, money market funds, hedge funds, all of this is counted there. But if it breaks, it can pull the banks down too.
+N031 · It is not a crime. Finance companies, money market funds, hedge funds, all of this is counted there. But if it fails, it can pull the banks down too.
 
 > 1 C: "NBFCs · money market funds · hedge funds · securitisation: not illegal, but RISKY for the whole system"
 
-N032 · And the opposite of a risky house is narrow banking. That means the money is put only into very safe things, such as government bonds.
+N032 · And the opposite of risky lending is narrow banking, where funds are put only into very safe assets such as government bonds.
 
 > 1 C: "NARROW BANKING: only very safe assets, like government securities"
 
@@ -160,9 +160,9 @@ N036 · Shadow banking.
 
 > 1 C: "SHADOW BANKING"
 
-## Who watches whom?
+## Who regulates whom?
 
-N037 · Not everyone who handles money is under the Reserve Bank. If two offices watched the same house, there would be a quarrel. So some are left to others.
+N037 · Not every financial firm is regulated by the Reserve Bank. If two regulators oversaw the same institution, there would be overlap and confusion, so some are left to other regulators.
 
 > 1 C: "One house, one regulator"
 
@@ -178,7 +178,7 @@ N040 · And the chit fund? Deshraj was in one for years. Twenty people pay every
 
 > 1 C: "CHIT FUND: 20 pay, one gets the pot"
 
-N041 · Chit funds are watched by the State governments, under the Chit Funds Act of nineteen eighty-two. More than ten past questions ask this.
+N041 · Chit funds are regulated by the State governments, under the Chit Funds Act of nineteen eighty-two. More than ten past questions ask this.
 
 > 1 C: "CHIT FUNDS: STATE GOVERNMENTS, Chit Funds Act, 1982"
 
@@ -194,7 +194,7 @@ N044 · And one more kind has its own law, the factor. It buys unpaid bills from
 
 > 1 C: "NBFC-FACTOR: RBI, under the FACTORING REGULATION ACT, 2011"
 
-N045 · Who watches chit funds?
+N045 · Who regulates chit funds?
 
 > 1 C: "Chit funds: regulator?" · H: 6 s
 
@@ -232,11 +232,11 @@ N053 · And the top layer should stay empty. It is for one that has become too d
 
 > 1 C: "TOP LAYER: normally empty"
 
-N054 · In old papers you read systemically important, from five hundred crore. That was before the layers. Today the line is a thousand.
+N054 · In old papers you will see the term systemically important, meaning large enough to affect the whole system, starting at five hundred crore. That was before the layers; today the line is one thousand crore.
 
 > 1 C: "Old: "systemically important" from Rs 500 crore · today Rs 1,000 crore"
 
-N055 · And very small ones without public money and without customers? Since July twenty twenty-six they need no registration at all, below a thousand crore.
+N055 · And what about smaller ones below a thousand crore that neither take public money nor deal directly with customers? Since July twenty twenty-six they need no registration at all.
 
 > 1 C: "Since 1 JULY 2026: no public funds + no customers + under 1,000 crore → NO registration"
 
@@ -274,11 +274,11 @@ N063 · The factor needs half and half. Half of the assets and half of the incom
 
 > 1 C: "NBFC-FACTOR: 50% of assets + 50% of income from factoring"
 
-N064 · The infrastructure finance company needs more. Three quarters of its assets must be loans for roads and power, and it needs three hundred crore of its own.
+N064 · The infrastructure finance company needs more: three quarters of its assets must be infrastructure loans like roads and power, and it needs three hundred crore of its own net owned funds.
 
 > 1 C: "INFRASTRUCTURE FINANCE COMPANY (NBFC-IFC): at least 75% in infrastructure · NOF Rs 300 CRORE"
 
-N065 · It also needs a good rating, at least A, and a capital ratio of fifteen per cent.
+N065 · It also needs a good rating, at least A, and a capital ratio of fifteen per cent, that is, its own money against its risky loans.
 
 > 1 C: "Rating at least A · capital ratio 15%"
 
@@ -298,7 +298,7 @@ N069 · Then there is the core investment company. It holds shares of its own gr
 
 > 1 C: "CORE INVESTMENT COMPANY (CIC): 90% in its own GROUP"
 
-N070 · What you will not find is a wholesale deposit company. That name is invented.
+N070 · Watch out for two exam traps on names: you will not find a wholesale deposit company because that name is invented, and do not mix up an infrastructure finance company with the International Finance Corporation, which belongs to the World Bank Group.
 
 > 1 C: "NOT a kind: "wholesale deposit-taking NBFC""
 
@@ -320,7 +320,7 @@ N074 · Asset finance, loan, and investment company.
 
 ## Guwahati, Kulsi Commercial Bank
 
-N075 · The papers of a firm called Kamrup Finance lie on the table at Kulsi Commercial Bank in Guwahati. Himani has the calculator, and Partha reads.
+N075 · Now let us test these rules with a real-style branch case. At Kulsi Commercial Bank in Guwahati, the papers of a firm called Kamrup Finance lie on the table, with Himani holding the calculator and Partha reading out the figures.
 
 > 1 C: "Kulsi Commercial Bank, Guwahati"
 
@@ -374,7 +374,7 @@ N087 · The Reserve Bank.
 
 > 1 C: "RBI (not NHB)"
 
-N088 · Third. From how much on does a company without deposits live in the middle layer?
+N088 · Third. From what asset size onwards does a company without deposits sit in the middle layer?
 
 > 1 C: "3. Middle layer without deposits: from?" · H: 6 s
 
@@ -382,7 +382,7 @@ N089 · From a thousand crore.
 
 > 1 C: "Rs 1,000 CRORE"
 
-N090 · Fourth. The International Finance Corporation is a daughter of the Reserve Bank. True or false?
+N090 · Fourth. The International Finance Corporation is a subsidiary of the Reserve Bank. True or false?
 
 > 1 C: "4. "IFC is an RBI subsidiary": true?" · H: 7 s
 

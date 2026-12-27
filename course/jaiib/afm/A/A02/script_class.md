@@ -40,7 +40,7 @@ N007 · Three bodies are at work. The first is the Accounting Standards Board in
 
 > 1 C: "1. ACCOUNTING STANDARDS BOARD of ICAI: WRITES the draft"
 
-N008 · The second checks it, and also watches that companies obey. It is the National Financial Reporting Authority, N-F-R-A.
+N008 · The second reviews the draft and monitors whether companies follow it. That is the National Financial Reporting Authority, N-F-R-A.
 
 > 1 C: "2. NATIONAL FINANCIAL REPORTING AUTHORITY (NFRA): examines, RECOMMENDS, and ENFORCES"
 
@@ -136,7 +136,7 @@ N030 · Five. She finds a mistake from last year. Net profit, prior period items
 
 > 1 C: "AS 5: NET PROFIT OR LOSS, PRIOR PERIOD ITEMS, CHANGES IN POLICIES"
 
-N031 · So one to five is policy, stock, cash, after, mistakes.
+N031 · So one to five is policy, stock, cash, events after, and mistakes.
 
 > 1 C: "1 policy · 2 stock · 3 cash · 4 after the date · 5 last year's mistakes"
 
@@ -226,7 +226,7 @@ N052 · Sixteen. She pays interest to us. Borrowing costs.
 
 > 1 C: "AS 16: BORROWING COSTS"
 
-N053 · Seventeen. Pickles here, papad there, she shows them apart. Segment reporting.
+N053 · Seventeen. Pickles here, papad there, she reports each line separately. Segment reporting.
 
 > 1 C: "AS 17: SEGMENT REPORTING"
 
@@ -238,7 +238,7 @@ N055 · Nineteen. She rents a van for five years. Leases.
 
 > 1 C: "AS 19: LEASES"
 
-N056 · Twenty. How much profit falls on one share? Earnings per share.
+N056 · Twenty. How much profit is earned on each share? Earnings per share.
 
 > 1 C: "AS 20: EARNINGS PER SHARE"
 
@@ -284,11 +284,11 @@ N066 · The bell is already near. The last nine are for a large group of compani
 
 > 1 C: "AS 21 to AS 29"
 
-N067 · Twenty-one. A mother company and its subsidiaries in one statement. Consolidated financial statements.
+N067 · Twenty-one. A parent company and its subsidiaries in one statement. Consolidated financial statements.
 
 > 1 C: "AS 21: CONSOLIDATED FINANCIAL STATEMENTS"
 
-N068 · Twenty-two. Taxes on income.
+N068 · Twenty-two. She calculates her income tax for the year. Taxes on income.
 
 > 1 C: "AS 22: TAXES ON INCOME"
 
@@ -320,7 +320,7 @@ N075 · Twenty-nine. A customer goes to court against her, and perhaps she must 
 
 > 1 C: "AS 29: PROVISIONS, CONTINGENT LIABILITIES, CONTINGENT ASSETS"
 
-N076 · Is there a standard for the debt-equity ratio? No. Ratios have no standard of their own.
+N076 · Watch one common exam trap: is there a standard for the debt-equity ratio? No, financial ratios have no standard of their own.
 
 > 1 C: "NO standard for RATIOS such as debt-equity"
 
@@ -420,7 +420,7 @@ N099 · Into A-S ten.
 
 > 1 C: "AS 10"
 
-N100 · Fifth. A firm follows the notified rules even though the manager would like it otherwise. What do we call these rules?
+N100 · Fifth. A firm must follow the notified rules even if the manager prefers another way. What do we call these rules?
 
 > 1 C: "5. Notified rules above the manager's wish: called?" · H: 8 s
 

@@ -1,0 +1,114 @@
+# B01 · "Two sides that always agree" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B1.1 and B1.2 (balance sheet equation, computation).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". General accounting principles. Calculator: basic, 12 digits.
+- Story: Upstairs in Porunai Bank, Tenkasi: Thenmozhi, Zakira, Ponnusamy, Sankari. Case: Kallayi Bank, Ramanattukara: Subaida, Jacob.
+- Greeting / goodbye: fresh for B01.
+===
+## Opening
+Lay the thick report on the window sill and leave it closed. Before we read a big balance sheet, we make a small one, and we need nothing for it but a pair of scales. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
+Sankari is here again. She wants a loan of ten lakh for a bigger workshop, and Zakira asks her one question. What do you own, and who has given you the money for it? || What do you OWN? · Who GAVE the money?
+These two answers are always equal, down to the last rupee. Always. From this one line, the exam makes at least two questions every time, and you will need no formula sheet for them. || two answers, always EQUAL
+## The scales
+On the left scale we put what she owns. Machines, the car, limes and oil, customers who still have to pay, cash. Assets. || LEFT: ASSETS: machines · car · stock · debtors · cash
+On the right scale, where the money for it came from. A part came from others, from the bank and the salt merchant. Liabilities. || RIGHT 1: LIABILITIES: money from OTHERS
+The rest came from her own pocket. Capital. || RIGHT 2: CAPITAL: money of the OWNER
+Nothing can stand on the left without somebody having paid for it. So both sides have the same weight. || ASSETS = LIABILITIES + CAPITAL
+That is the balance sheet equation. You met the thought behind it at the beginning. Every event has two sides, the dual aspect. || BALANCE SHEET EQUATION, from the DUAL ASPECT concept
+You can also read it like this. The right side shows where money came from. The left side shows what became of it. || right: SOURCES of funds · left: APPLICATION of funds
+And it is a photograph. It shows one single day, not a year. || a BALANCE SHEET: position ON ONE DATE
+Capital one lakh eighty thousand, liabilities one lakh. How big are the total assets? || Capital 1,80,000 · liabilities 1,00,000: total assets? || 9
+Two lakh eighty thousand. || Rs 2,80,000
+## What is really hers
+Now turn it round. Suppose she sells everything today and pays back everybody. What stays in her hand? || sell all, pay all: what stays?
+Assets minus liabilities. This is the net worth. For her it is the same as capital. || NET WORTH = ASSETS − OUTSIDE LIABILITIES
+In a company, there is a second way to the same number. The share capital, plus the reserves, that is, profits that were kept. || NET WORTH = SHARE CAPITAL + RESERVES & SURPLUS
+Does a loan belong to the net worth? No. She has to give it back. || a LOAN is NOT net worth
+Total assets five lakh, liabilities three lakh. Net worth? || Assets 5,00,000 · liabilities 3,00,000: net worth? || 8
+Two lakh. || Rs 2,00,000
+If only the assets are given one by one, add them first. Machinery one lakh twenty thousand, debtors thirty-five thousand, cash forty-five thousand. The capital is one lakh. || Machinery 1,20,000 · debtors 35,000 · cash 45,000 · capital 1,00,000
+How much are the outside liabilities? || OUTSIDE LIABILITIES? || 14
+One lakh. The assets are two lakh together. || 2,00,000 − 1,00,000 = Rs 1,00,000
+Bankers are more careful still. They take out what they cannot sell, such as goodwill. This is the tangible net worth. || TANGIBLE NET WORTH = net worth − INTANGIBLE and fictitious assets
+## Four ways to move
+Now let things happen, and watch the scales. Whatever you do, they never tip. There are only four movements. || FOUR movements, always in balance
+First, she buys a table for two thousand in cash. The table goes up, the cash goes down. All on the left. || 1. asset + , asset − (table for cash): totals UNCHANGED
+Did the total of the balance sheet change? || Total changed? || 6
+No. Only the mix. || NO, only the composition
+Second, she buys oil on credit. Oil comes in on the left, and on the right the debt grows. Both sides go up. || 2. asset + , liability + (credit purchase, loan taken)
+Third, she pays the oil dealer. Cash goes down, debt goes down. Both sides fall. || 3. asset − , liability − (creditor or loan paid)
+The same thing happens if she takes money home. Cash falls, and capital falls. || drawings: asset − , capital −
+And fourth, only the right side moves. The bank is ready to become a part-owner instead of a lender. The loan falls, the capital grows. || 4. liability − , capital + (loan becomes capital)
+In a past paper it was the other way. A company turns share capital into a loan. What happens to the total of the balance sheet? || EQUITY converted into a LOAN: total of the balance sheet? || 9
+Nothing. Only the mix on the right side changes. || NO CHANGE in total
+Buying goods on credit reduces the liabilities, says a statement. Right or wrong? || "Credit purchase DECREASES liabilities": right or wrong? || 7
+Wrong. It increases them. || WRONG: increases
+## What moves her own part
+Keep your eye on capital now, for here the paper sets traps. Sankari takes a loan of one lakh. Is she richer? || Loan of 1,00,000: is she RICHER? || 7
+No. She has more cash and more debt. Her own part is the same. || NO: assets + , liabilities + , capital SAME
+A loan can never make you richer. And neither can buying a machine. || borrowing, buying: capital unchanged
+Only two things make her part grow. New money from her own pocket, and profit. || CAPITAL + : fresh capital · PROFIT
+And two make it smaller. Losses, and what she takes out for herself. || CAPITAL − : LOSS · DRAWINGS
+So the long form of the equation is this. Assets are liabilities, plus the old capital, plus new capital, plus income, minus expenses, minus drawings. || EXTENDED: Assets = Liabilities + opening Capital + additional Capital + Revenues − Expenses − Drawings
+You will find this long form in the balance sheet, too. || used in the BALANCE SHEET
+That also explains something strange. Why does profit stand on the right side, with the debts? Because the business owes it to its owner. || PROFIT on the liabilities side: the business owes it to the OWNER
+A loan of five thousand is taken, and the owner brings twenty thousand of new capital. By how much does the net worth grow? || Loan 5,000 + new capital 20,000: NET WORTH grows by? || 9
+By twenty thousand. The loan does not count. || Rs 20,000
+Liabilities and assets rise by the same amount. What happens to capital? || Assets and liabilities + the SAME amount: capital? || 7
+It stays the same. || UNCHANGED
+## With numbers
+Now the machine questions. A company buys a machine for fifty lakh. Sixty per cent it pays in cash, the rest comes from a bank loan. || Machine 50 lakh · 60% cash · 40% bank loan
+How big is the loan? || The loan? || 7
+Twenty lakh. || 40% of 50 lakh = 20 lakh
+So the machine is plus fifty, the cash minus thirty. By how much do the total assets rise? || Assets: + 50 − 30 = ? || 8
+By twenty lakh. And on the right side the loan rises by twenty as well. || + 20 lakh = loan + 20 lakh
+Another one. Assets ten lakh, liabilities two, capital eight. The company borrows one lakh fifty thousand, and from this it buys equipment for fifty thousand. || Assets 10 lakh = 2 + 8 · borrows 1,50,000 · buys equipment 50,000 from it
+How big are the assets now? || Total assets now? || 11
+Eleven lakh fifty thousand. The equipment only took the place of cash. || Rs 11,50,000 · liabilities 3,50,000 · capital 8,00,000
+And now selling. She sells pickles that cost her one lakh twenty thousand, for one lakh fifty-five thousand in cash. || Goods costing 1,20,000 sold for 1,55,000 cash
+The stock falls, the cash rises. By how much does her capital grow? || Capital + ? || 9
+By thirty-five thousand. Only the profit, not the whole sale. || only the PROFIT: Rs 35,000
+Remember a machine that is sold above its book value. The same. The cash comes, the machine goes, and the gain goes to capital. || asset sold: cash + , asset − book value, GAIN → capital
+Five hundred of salary are paid in advance. What changes? || Salary 500 paid in ADVANCE: what changes? || 10
+Only the mix of assets. Cash falls, and prepaid salary rises. || cash − 500 · PREPAID SALARY + 500 · totals same
+## Finding the profit without a single bill
+Here is my favourite. A customer brings no books at all, only two photographs of his business. You can still find his profit. || no books, only TWO balance sheets: profit?
+On the first of April he had assets of eight lakh fifty thousand, and liabilities of three lakh. How much was his capital? || 1 April: 8,50,000 − 3,00,000 = ? || 8
+Five lakh fifty thousand. || Rs 5,50,000
+On the thirty-first of March, assets ten lakh eighty thousand, liabilities three lakh forty thousand. The capital now? || 31 March: 10,80,000 − 3,40,000 = ? || 9
+Seven lakh forty thousand. || Rs 7,40,000
+So it grew by one lakh ninety thousand. Is this all profit? Careful. He put in one lakh of new money himself. That is not profit, so take it off. || + 1,90,000 · but NEW capital 1,00,000: subtract
+And he took sixty thousand home. That was profit too, he has only spent it. So add it. || DRAWINGS 60,000: add back
+How big is the profit? || PROFIT? || 11
+One lakh fifty thousand. || 1,90,000 − 1,00,000 + 60,000 = Rs 1,50,000
+Closing capital, minus opening capital, plus drawings, minus new capital. || PROFIT = CLOSING − OPENING + DRAWINGS − NEW CAPITAL
+## Ramanattukara, Kallayi Bank
+Now let us test you at a furniture town. At Kallayi Bank in Ramanattukara, Subaida puts the weights on the scales, and Jacob asks. || Kallayi Bank, Ramanattukara
+A carpenter began with fifteen thousand, made a profit of three thousand, and owes four thousand five hundred. How big are his assets? || Capital 15,000 + profit 3,000 · creditors 4,500: total assets? || 11
+Twenty-two thousand five hundred. || 18,000 + 4,500 = Rs 22,500
+He buys a saw for fifty thousand. He gives forty-five thousand in cash and his old saw, worth five thousand. How do his total assets change? || New saw 50,000 = cash 45,000 + old saw 5,000: total assets? || 9
+They do not change. || NO CHANGE
+Opening capital thirty thousand. At the end, assets fifty thousand and debts ten thousand. No drawings, no new money. How much is the profit? || Opening capital 30,000 · closing assets 50,000 · liabilities 10,000: profit? || 11
+Ten thousand. || 40,000 − 30,000 = Rs 10,000
+## Five questions, the way the paper asks them
+Sankari takes a lime out of her pocket and puts it on the left scale. Five questions while it rolls. First. The creditors have claims of fifty thousand, the owners of one lakh fifty thousand. How big are the total assets? || 1. Creditors' claims 50,000 · owners' claims 1,50,000: assets? || 8
+Two lakh. || Rs 2,00,000
+Second. A part of a loan is paid back in cash. What happens to capital? || 2. Loan part PAID in cash: capital? || 6
+Nothing. || UNCHANGED (assets − , liabilities −)
+Third. Is a loan a part of the net worth? || 3. LOAN part of net worth? || 6
+No. || NO
+Fourth. Debtors pay in cash. Do the total assets change? || 4. DEBTORS pay cash: total assets? || 6
+No. || UNCHANGED
+Fifth. Assets twenty lakh, owners' equity eight lakh. The outside liabilities? || 5. Assets 20 lakh · equity 8 lakh: outside liabilities? || 7
+Twelve lakh. || Rs 12 lakh
+## From memory
+Take the lime off again. What is on the left, and what are the two parts on the right? || M: ASSETS = LIABILITIES + CAPITAL → NET WORTH = assets − outside liabilities = share capital + reserves → 4 moves: asset ↔ asset · both + · both − · right side only → capital + : new money, PROFIT · capital − : LOSS, drawings → loans never change it → PROFIT = closing − opening + drawings − new capital || 11
+Assets on the left. Liabilities and capital on the right. || ASSETS = LIABILITIES + CAPITAL
+Which two things make capital grow? || What makes CAPITAL grow? || 6
+New money from the owner, and profit. || FRESH CAPITAL · PROFIT
+Do we add drawings or take them off, when we look for the profit? || Finding profit: DRAWINGS add or subtract? || 6
+We add them. || ADD
+Good, says Zakira, then please bring me the accounts of the year. Sankari opens her book. But on the last page something is wrong. || the accounts of the year, please
+She has written down everything that was paid. She has not written the electricity of March, because the bill has not come yet. || not paid yet = not written?
+Mind the lime, it is under your chair. || What is missing in a book of cash?

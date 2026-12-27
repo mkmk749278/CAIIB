@@ -1,0 +1,104 @@
+# B02 · "What the book forgot" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B2.1 and B2.2 (trial balance to final accounts, adjustment entries).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". AS 1, AS 2. Calculator: basic, 12 digits.
+- Story: Porunai Bank, Tenkasi: Sankari, Ponnusamy, Thenmozhi. Case: Muvattupuzha Commercial Bank, Koothattukulam: Aleyamma, Nizar.
+- Greeting / goodbye: fresh for B02.
+===
+## Opening
+Turn to the last page of Sankari's book and put your finger on the thirty-first of March. Everything above is right. And still, the profit that you read from it would be wrong. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
+The electricity of March is missing. The insurance is there, but half of it is for next year. The limes in the store are nowhere. || electricity of March · insurance for next year · limes in the store
+Before we make the final accounts, we repair such things. They are called adjustments. In the exam you get a list of them under the trial balance, and each one goes to two places. || ADJUSTMENTS: each goes to TWO places
+## From the trial balance
+The starting point is the trial balance. You know it, a list of all balances, debits in one column, credits in the other. || TRIAL BALANCE: a LIST of all balances, not an account
+On the debit side stand assets, expenses, losses, purchases, and what customers returned. And drawings. || DEBIT: assets · expenses · losses · purchases · SALES RETURNS (return inward) · DRAWINGS
+On the credit side, liabilities, capital, income, sales, and what we sent back to suppliers. And provisions. || CREDIT: liabilities · capital · income · sales · PURCHASE RETURNS (return outward) · PROVISIONS
+A small test. Return inward. Which side? || RETURN INWARD: which side? || 7
+The debit side. Goods come back from the customer, so it is the reverse of a sale. || DEBIT
+Do both columns agree? Then the sums are right. But it does not prove that nothing is missing. If a bill was forgotten completely, both sides miss it. || agrees ≠ no errors: a forgotten bill is not seen
+And if they do not agree on the last day, the difference is parked in a suspense account, until the mistake is found. || difference → SUSPENSE ACCOUNT until found
+When do we make the final accounts? At any time? || FINAL ACCOUNTS: made when? || 7
+At the end of the accounting period. For our banks and companies, on the thirty-first of March. || END of the accounting period: 31 March
+## Why every adjustment lands twice
+Think of the electricity. Sankari used it in March. So it belongs to this year, no matter when she pays. You know this idea. Income and expense in the year to which they belong. || ACCRUAL + MATCHING: the year to which it BELONGS
+So we make an entry, although no money moves. And an entry has two sides. That is why each adjustment lands in two places. || one in the PROFIT & LOSS, one in the BALANCE SHEET
+Only one kind lands in one place. If the item already stands inside the trial balance, the first half is done, and you use it once. || INSIDE the trial balance → ONE place · OUTSIDE → TWO places
+## Four small words
+Four words come again and again. We go through them with four papers from her drawer. || OUTSTANDING · PREPAID · ACCRUED · IN ADVANCE
+First paper. Electricity for March, three thousand, not paid. An outstanding expense. The expense goes up by three thousand. And she owes it. || OUTSTANDING expense: + EXPENSE · LIABILITY
+The entry is, debit electricity, credit outstanding electricity. The same with a salary or a rent that is not paid yet. || Electricity Dr → To OUTSTANDING Electricity
+Second paper. Insurance for the car, twelve thousand for a year, paid on the first of January. How many months of it belong to the next year? || Insurance 12,000 for 12 months from 1 JANUARY: months in the NEXT year? || 9
+Nine. January, February and March belong to this year. || 9 months
+So only three thousand are this year's expense. Nine thousand are prepaid. Take them out of the expense, and show them as an asset. || PREPAID 9,000: − EXPENSE · ASSET
+Debit prepaid insurance, credit insurance. So in the insurance account, the prepaid part stands on the credit side. || PREPAID Insurance Dr 9,000 → To Insurance 9,000
+Old rules call it a personal account, because it stands for a person who owes us something. || PREPAID EXPENSE = (representative) PERSONAL account
+Third paper. A cousin rents a corner of her yard. The rent for March, one thousand, has not come yet. She has earned it all the same. || ACCRUED income (rent receivable): + INCOME · ASSET
+Debit accrued rent, credit rent. || Accrued Income Dr → To Income
+Fourth paper. A hotel has already paid two thousand for April. She has the money, but not earned it. || Income received IN ADVANCE (unearned): − INCOME · ?
+It comes out of the income. And on which side of the balance sheet does it stand? || … on which side of the BALANCE SHEET? || 8
+With the liabilities. She still owes pickles for it. || LIABILITY
+A simple test for all four. Do I still have to get something? Asset. Do I still have to give something? Liability. || still to GET → ASSET · still to GIVE → LIABILITY
+Accrued interest on a deposit. Asset or liability for the person who saves? || ACCRUED INTEREST on my deposit: for me? || 7
+Asset. || ASSET
+What is the entry for salaries that are not paid at the year end? || SALARIES outstanding: entry? || 9
+Debit salaries, credit outstanding salaries. || Salaries Dr → To Outstanding Salaries
+## The limes in the store
+Now to the store. On the last evening Thenmozhi counts limes, oil and full jars. What is left over is the closing stock. || CLOSING STOCK: counted on the last day
+Its cost has already gone into the purchases. But it was not used up. So it comes back out. Credit the trading account, and show it as an asset. || CLOSING STOCK: Cr TRADING A/c · ASSET
+At which value? You remember, the lower one of cost and net realisable value, that is, what it still brings when sold. || value: LOWER of COST and NET REALISABLE VALUE
+But she bought limes in October at forty rupees a kilo, and in March at fifty. Which of them are still there? || October Rs 40 · March Rs 50: which ones are LEFT?
+The usual thought is, the old ones went first. First in, first out. So the new, dear ones are left. || FIFO = FIRST IN, FIRST OUT: old ones sold first, stock at the LATEST prices
+Or you mix them. All costs together, divided by all kilos. The weighted average. || WEIGHTED AVERAGE COST: total cost ÷ total quantity
+A third way says, the last ones went first. Last in, first out. This is not allowed in India. || LIFO = LAST IN, FIRST OUT ✗ not allowed (AS 2, Ind AS 2)
+Now think. Prices rise all year. Which way gives the higher closing stock, first in first out, or last in first out? || prices RISE: higher closing stock with FIFO or LIFO? || 10
+First in, first out. The dear ones are left. || FIFO
+May a company use last in, first out? || Company using LIFO: allowed? || 6
+No. || NO
+And why does the counting matter so much? If she forgets limes for eight thousand seven hundred, her costs look higher than they were. What happens to the profit? || closing stock too LOW by 8,700: PROFIT? || 10
+It is too low, by eight thousand seven hundred. || PROFIT too LOW by 8,700
+## Customers who will not pay
+A last pile. Her debtors owe her two lakh five thousand. One hotel has closed for good and owes five thousand of it. This money is gone. || Debtors 2,05,000 · hotel closed: 5,000 is LOST
+This is a further bad debt. Add it to the bad debts in the profit and loss account, and take it off the debtors. || FURTHER BAD DEBTS: + bad debts in P&L · − DEBTORS
+Two lakh are left. From experience, five per cent of them will not come. She sets that aside. || PROVISION for DOUBTFUL DEBTS 5%
+Five per cent of which amount, of two lakh five thousand or of two lakh? || 5% of which amount? || 8
+Of two lakh. Take away the lost ones first. || of 2,00,000: FIRST deduct further bad debts
+So the provision is ten thousand. And how much stands in the balance sheet for debtors? || Debtors in the BALANCE SHEET? || 8
+One lakh ninety thousand. || 2,00,000 − 10,000 = Rs 1,90,000
+Now the profit and loss account. In the trial balance there were already four thousand of bad debts, and an old provision of six thousand from last year. || bad debts in the trial balance 4,000 · OLD provision 6,000
+Bad debts, four and five thousand. New provision, ten thousand. And the old provision helps, so take it off. || 4,000 + 5,000 + 10,000 − 6,000
+How much is the charge? || Charge to P&L? || 11
+Thirteen thousand. || Rs 13,000
+And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered. Not the hotel, it has no page any more. || BAD DEBT RECOVERED: Cash Dr → To BAD DEBTS RECOVERED (never the debtor) → income in P&L
+## Koothattukulam, Muvattupuzha Commercial Bank
+Now let us test you with a rubber dealer. At Muvattupuzha Commercial Bank in Koothattukulam, Aleyamma reads his list, and Nizar has the calculator. || Muvattupuzha Commercial Bank, Koothattukulam
+Debtors fifty thousand, five thousand of them lost, and on the rest a provision of eight per cent. What does the balance sheet show? || Debtors 50,000 · bad 5,000 · provision 8% on the rest: net debtors? || 14
+Forty-one thousand four hundred. || 45,000 − 3,600 = Rs 41,400
+Bad debts stand inside his trial balance. Does Nizar take them off the debtors again? || Bad debts INSIDE the trial balance: deduct from debtors again? || 9
+No. That was already done. || NO: only P&L
+A tenant paid the rent for April and May already in March. Where does it go? || Rent for April, May received in March: where? || 9
+Out of the income, and to the liabilities. || − INCOME · LIABILITY (income in advance)
+He pays his manager ten per cent of the profit that is left after this commission. The profit before it is two lakh twenty thousand. || Profit 2,20,000 before commission · 10% of the profit AFTER commission
+So the profit after it is one hundred parts, the commission ten, together one hundred and ten. How much is the commission? || 2,20,000 × 10 ÷ 110 = ? || 12
+Twenty thousand. || Rs 20,000 (10% of 2,00,000)
+## Five questions, the way the paper asks them
+The drawer is empty, only a rubber band is left in it. Five questions. First. What is the entry for accrued income? || 1. ACCRUED INCOME: entry? || 8
+Debit accrued income, credit income. || Accrued Income Dr → To Income
+Second. Prepaid expenses. Asset or liability? || 2. PREPAID expense? || 6
+Asset. || ASSET
+Third. What does FIFO stand for? || 3. FIFO = ? || 6
+First in, first out. || FIRST IN, FIRST OUT
+Fourth. Outstanding wages outside the trial balance. Which two places? || 4. OUTSTANDING WAGES outside the trial balance: which two places? || 9
+Added to wages, and shown as a liability. || + WAGES · LIABILITY
+Fifth. A bad debt from last year is recovered. Which account do you credit? || 5. Old bad debt RECOVERED: credit? || 7
+Bad debts recovered. || BAD DEBTS RECOVERED A/c
+## From memory
+Put the rubber band around the four papers. What were they called? || M: TRIAL BALANCE = list → ADJUSTMENT: outside = 2 places, inside = 1 → outstanding: + expense, liability · prepaid: − expense, asset · accrued: + income, asset · in advance: − income, liability → CLOSING STOCK: Trading Cr, asset, FIFO or average, no LIFO → BAD DEBTS first, then provision → recovered = income || 11
+Outstanding, prepaid, accrued, and received in advance. || OUTSTANDING · PREPAID · ACCRUED · IN ADVANCE
+Which ones are liabilities? || Which are LIABILITIES? || 7
+Outstanding expenses, and income in advance. || OUTSTANDING · IN ADVANCE
+What do you take off first, the lost debts or the provision? || FIRST off the debtors? || 6
+The lost debts. || BAD DEBTS
+Now the list is complete, thirty lines long. Sankari sighs. And how does this become a profit? || 30 lines: how do they become a PROFIT?
+Ponnusamy puts three empty boxes on the table. Every line goes into exactly one, he says. || three boxes: ?, ?, ?
+Take the first line, carriage inward. || Into which box?

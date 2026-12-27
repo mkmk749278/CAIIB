@@ -124,7 +124,7 @@ N027 · The ant sees one shop. What does the wheat cost here? How many people do
 
 > 1 C: "MICROECONOMICS: one household, one firm, one price · also called PRICE THEORY"
 
-N028 · From the aeroplane you see no shop any more. You see the whole. How much does India produce? How high is unemployment? Do prices rise everywhere? This is macroeconomics.
+N028 · From the aeroplane you see no shop any more. You see the whole. How much does India produce? What is the unemployment? Do prices rise everywhere? This is macroeconomics.
 
 > 1 C: "MACROECONOMICS: the whole economy: GDP, inflation, unemployment, money supply, balance of payments"
 

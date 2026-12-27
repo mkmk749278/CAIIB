@@ -300,7 +300,7 @@ N069 · Twelve by three is four crore. Two per cent of it, eight lakh. He took o
 
 > 1 C: "12 ÷ 3 = 4 crore · 2% = Rs 8 LAKH"
 
-N070 · And a third company has not given thirty lakh that it owed, and has not paid it into a fund either. How high is the penalty for the company?
+N070 · And a third company has not given thirty lakh that it owed, and has not paid it into a fund either. What is the penalty for the company?
 
 > 1 C: "Rs 30 lakh not given: penalty for the company?" · H: 9 s
 
@@ -368,7 +368,7 @@ N085 · Add up the last three years, divide by three, and take two per cent of i
 
 > 1 C: "ADD → ÷ 3 → 2%"
 
-N086 · Which companies must do it? Say the three figures.
+N086 · Which companies must do it, and what are the three figures?
 
 > 1 C: "Who must? Three figures?" · H: 9 s
 

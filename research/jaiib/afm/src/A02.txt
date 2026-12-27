@@ -15,7 +15,7 @@ So first we see who makes a standard into law, and who must follow it. Then we c
 Our auditor, Mr Ganapathy, is climbing with us. He explains it like this. A standard is a rule for writing one kind of thing, for example stock, or a building. || ACCOUNTING STANDARD: the rule for recording and showing ONE kind of item
 So all firms do it in the same way, and nobody can choose what looks nice. || Purpose: COMPARABLE and TRANSPARENT, not what the manager likes
 Three bodies are at work. The first is the Accounting Standards Board inside the institute. It writes the draft. || 1. ACCOUNTING STANDARDS BOARD of ICAI: WRITES the draft
-The second checks it, and also watches that companies obey. It is the National Financial Reporting Authority, N-F-R-A. || 2. NATIONAL FINANCIAL REPORTING AUTHORITY (NFRA): examines, RECOMMENDS, and ENFORCES
+The second reviews the draft and monitors whether companies follow it. That is the National Financial Reporting Authority, N-F-R-A. || 2. NATIONAL FINANCIAL REPORTING AUTHORITY (NFRA): examines, RECOMMENDS, and ENFORCES
 The third makes it law. That is the central government, under section one hundred and thirty-three of the Companies Act. || 3. CENTRAL GOVERNMENT: NOTIFIES, section 133 of the Companies Act, 2013
 So write, check, notify. The institute alone cannot bind a company. || WRITE (ICAI) → CHECK (NFRA) → NOTIFY (government)
 Who writes the draft of an accounting standard? || Writes the draft? || 6
@@ -40,7 +40,7 @@ Two. She counts the jars on the shelf. Inventories, that is stock. || AS 2: VALU
 Three. She looks into the cash box. Cash flow statements. || AS 3: CASH FLOW STATEMENTS
 Four. The year is over, and next week the store burns. Events after the balance sheet date. || AS 4: CONTINGENCIES AND EVENTS AFTER THE BALANCE SHEET DATE
 Five. She finds a mistake from last year. Net profit, prior period items, and changes in policies. || AS 5: NET PROFIT OR LOSS, PRIOR PERIOD ITEMS, CHANGES IN POLICIES
-So one to five is policy, stock, cash, after, mistakes. || 1 policy · 2 stock · 3 cash · 4 after the date · 5 last year's mistakes
+So one to five is policy, stock, cash, events after, and mistakes. || 1 policy · 2 stock · 3 cash · 4 after the date · 5 last year's mistakes
 Six is empty. It was depreciation, and it has moved into ten. || AS 6: WITHDRAWN, moved into AS 10
 Seven. A builder builds her a shed. Construction contracts. || AS 7: CONSTRUCTION CONTRACTS
 Eight is empty as well. It was research, and it has moved into twenty-six. || AS 8: WITHDRAWN, moved into AS 26
@@ -63,10 +63,10 @@ Thirteen. She puts spare money into bonds. Investments. || AS 13: INVESTMENTS
 Fourteen. She joins with another firm. Amalgamations. || AS 14: AMALGAMATIONS
 Fifteen. She pays gratuity to her helper. Employee benefits. || AS 15: EMPLOYEE BENEFITS
 Sixteen. She pays interest to us. Borrowing costs. || AS 16: BORROWING COSTS
-Seventeen. Pickles here, papad there, she shows them apart. Segment reporting. || AS 17: SEGMENT REPORTING
+Seventeen. Pickles here, papad there, she reports each line separately. Segment reporting. || AS 17: SEGMENT REPORTING
 Eighteen. She buys the limes from her own brother. Related party disclosures. || AS 18: RELATED PARTY DISCLOSURES
 Nineteen. She rents a van for five years. Leases. || AS 19: LEASES
-Twenty. How much profit falls on one share? Earnings per share. || AS 20: EARNINGS PER SHARE
+Twenty. How much profit is earned on each share? Earnings per share. || AS 20: EARNINGS PER SHARE
 The trap here is twelve and eighteen. Twelve is the government, eighteen is the relatives. || TRAP: 12 = GOVERNMENT GRANTS · 18 = RELATED PARTIES
 Which number is for leases? || Leases: AS? || 6
 Nineteen. || AS 19
@@ -78,8 +78,8 @@ Which number is for employee benefits? || Employee benefits: AS? || 6
 Fifteen. || AS 15
 ## Steps twenty-one to twenty-nine
 The bell is already near. The last nine are for a large group of companies. || AS 21 to AS 29
-Twenty-one. A mother company and its subsidiaries in one statement. Consolidated financial statements. || AS 21: CONSOLIDATED FINANCIAL STATEMENTS
-Twenty-two. Taxes on income. || AS 22: TAXES ON INCOME
+Twenty-one. A parent company and its subsidiaries in one statement. Consolidated financial statements. || AS 21: CONSOLIDATED FINANCIAL STATEMENTS
+Twenty-two. She calculates her income tax for the year. Taxes on income. || AS 22: TAXES ON INCOME
 Twenty-three. A firm in which she has a large say, but no control. Associates. || AS 23: INVESTMENTS IN ASSOCIATES
 Twenty-four. She closes the papad business. Discontinuing operations. || AS 24: DISCONTINUING OPERATIONS
 Twenty-five. A report in the middle of the year. Interim financial reporting. || AS 25: INTERIM FINANCIAL REPORTING
@@ -87,7 +87,7 @@ Twenty-six. Things that you cannot touch, a patent or software. Intangible asset
 Twenty-seven. A business together with a partner. Joint ventures. || AS 27: JOINT VENTURES
 Twenty-eight. The machine is worth much less than the books say. Impairment of assets. || AS 28: IMPAIRMENT OF ASSETS
 Twenty-nine. A customer goes to court against her, and perhaps she must pay. Provisions and contingent liabilities. || AS 29: PROVISIONS, CONTINGENT LIABILITIES, CONTINGENT ASSETS
-Is there a standard for the debt-equity ratio? No. Ratios have no standard of their own. || NO standard for RATIOS such as debt-equity
+Watch one common exam trap: is there a standard for the debt-equity ratio? No, financial ratios have no standard of their own. || NO standard for RATIOS such as debt-equity
 Which number is for intangible assets? || Intangible assets: AS? || 6
 Twenty-six. || AS 26
 A-S twenty-nine. What is it about? || AS 29? || 6
@@ -113,7 +113,7 @@ Third. A-S seven, twelve, twenty-six. What are they? || 3. AS 7 · 12 · 26? || 
 Construction contracts, government grants, intangible assets. || CONSTRUCTION · GRANTS · INTANGIBLES
 Fourth. Where has the old standard for depreciation gone? || 4. Depreciation, old AS 6: now in? || 6
 Into A-S ten. || AS 10
-Fifth. A firm follows the notified rules even though the manager would like it otherwise. What do we call these rules? || 5. Notified rules above the manager's wish: called? || 8
+Fifth. A firm must follow the notified rules even if the manager prefers another way. What do we call these rules? || 5. Notified rules above the manager's wish: called? || 8
 Accounting standards. || ACCOUNTING STANDARDS
 ## From memory
 Now we walk down, and you say the names while I say the numbers. One, two, three, four, five? || M: WRITE ICAI → CHECK NFRA → NOTIFY government, s. 133 · 27 in force → 1 policies 2 stock 3 cash flow 4 after date 5 prior period 7 construction 9 revenue 10 property → 11 forex 12 grants 13 investments 14 amalgamation 15 staff 16 borrowing 17 segment 18 related 19 leases 20 per share → 21 group 22 tax 23 associates 24 closing 25 interim 26 intangible 27 joint 28 impairment 29 provisions || 15

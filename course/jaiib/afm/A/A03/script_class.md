@@ -32,7 +32,7 @@ N005 · We begin with the easiest. Two shops can value their stock in two ways, 
 
 > 1 C: "AS 1: DISCLOSURE OF ACCOUNTING POLICIES"
 
-N006 · All important policies must be told, all in one place, as a part of the statements.
+N006 · All significant accounting policies must be disclosed together in one place, as part of the financial statements.
 
 > 1 C: "ALL SIGNIFICANT policies · in ONE PLACE · PART of the statements"
 
@@ -78,7 +78,7 @@ N016 · No.
 
 ## A-S four: after the date
 
-N017 · Now back to the fire. A-S four is about the days between the end of the year and the day on which the accounts are approved.
+N017 · Now back to the fire. A-S four, formally contingencies and events after the balance sheet date, is about the days between the end of the year and the day the accounts are approved.
 
 > 1 C: "AS 4: events between the BALANCE SHEET DATE and the APPROVAL of the accounts"
 
@@ -102,7 +102,7 @@ N022 · And the fire? On the thirty-first of March there was no fire. So the old
 
 > 1 C: "NON-ADJUSTING EVENT: the condition arose AFTER the date → figures stay"
 
-N023 · But a big fire matters to a lender like us. So it is told in the report of the board.
+N023 · But a major fire matters to a lender like us, so it is disclosed in the board's report.
 
 > 1 C: "Important → DISCLOSED in the report of the approving authority"
 
@@ -110,7 +110,7 @@ N024 · There is one hard exception. If the damage is so great that the business
 
 > 1 C: "EXCEPTION: business cannot go on → accounts must be CHANGED"
 
-N025 · So ask yourself one question. Was it already so on the last day? If yes, adjust. If no, only tell.
+N025 · So ask yourself one question: did that condition already exist on the balance sheet date? If yes, adjust. If no, only disclose.
 
 > 1 C: "Was it already so on the last day? YES → ADJUST · NO → only DISCLOSE"
 
@@ -140,7 +140,7 @@ N031 · Non-adjusting.
 
 ## A-S five: mistakes and changes
 
-N032 · From things after the year we go to things from the year before. Mr Ganapathy turns a page and finds something. Last year Sankari forgot to write a power bill of three thousand rupees.
+N032 · From events after the year, we move to A-S five, for things from the year before. Mr Ganapathy turns a page and finds something. Last year Sankari forgot to write a power bill of three thousand rupees.
 
 > 1 C: "A bill of last year was FORGOTTEN"
 
@@ -160,7 +160,7 @@ N036 · Then there are extraordinary items. Things that are clearly outside her 
 
 > 1 C: "EXTRAORDINARY ITEM: clearly OUTSIDE ordinary business, rare"
 
-N037 · A very large sale of an old investment is not extraordinary. It is ordinary, only big. So it is shown apart, but not as extraordinary.
+N037 · A very large sale of an old investment is not extraordinary. It is ordinary, only big, so it is shown separately, not as extraordinary.
 
 > 1 C: "BIG but ORDINARY (such as sale of a long-term investment): shown SEPARATELY, not extraordinary"
 
@@ -206,7 +206,7 @@ N047 · A-S twenty-nine sorts this by asking how likely it is. If she will proba
 
 > 1 C: "PROVISION: obligation from a PAST event + payment PROBABLE + amount can be ESTIMATED → IN THE BOOKS"
 
-N048 · If it is only possible, then it is a contingent liability. It does not go into the books. It is told in the notes.
+N048 · If it is only possible, then it is a contingent liability. It does not go into the books; it is disclosed in the notes.
 
 > 1 C: "CONTINGENT LIABILITY: only POSSIBLE → NOT in the books, only in the NOTES"
 
@@ -302,7 +302,7 @@ N070 · False, that is twenty-nine.
 
 > 1 C: "FALSE: AS 29"
 
-N071 · Third. A change of policy with a real effect need not be told. True or false?
+N071 · Third. A change of policy with a material effect need not be disclosed. True or false?
 
 > 1 C: "3. "A material change of policy need not be disclosed": true or false?" · H: 7 s
 

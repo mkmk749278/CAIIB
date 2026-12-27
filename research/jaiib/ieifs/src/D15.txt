@@ -55,7 +55,7 @@ The Controller of Capital Issues. || CONTROLLER OF CAPITAL ISSUES
 ## Two kinds of bank
 Now put our own bank beside it. Exam papers love this comparison. They give you five sentences, and you must say which bank each one is about. || COMMERCIAL BANK or MERCHANT BANK?
 We take deposits from everybody, and we give loans. A merchant bank takes no deposits from the public. || COMMERCIAL: DEPOSITS and LOANS · MERCHANT: NO public deposits
-We are watched by the Reserve Bank. They are watched by SEBI. || COMMERCIAL: RBI · MERCHANT: SEBI
+We are regulated by the Reserve Bank. They are regulated by SEBI. || COMMERCIAL: RBI · MERCHANT: SEBI
 We earn interest. They earn fees. The books say fund-based and fee-based. || FUND-BASED ↔ FEE-BASED
 We deal mainly in debt. They help companies raise mostly shares, that is equity, and sometimes bonds too. || DEBT ↔ mainly EQUITY
 Our customers are Jamna Bai and Nisar. Theirs are companies, funds and governments. || EVERYBODY ↔ COMPANIES, institutions

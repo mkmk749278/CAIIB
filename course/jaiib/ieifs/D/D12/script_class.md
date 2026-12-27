@@ -222,7 +222,7 @@ N051 · So the ladder has three steps. The officer, the Special Director, the tr
 
 > 1 C: "ADJUDICATING AUTHORITY → SPECIAL DIRECTOR → TRIBUNAL"
 
-N052 · Somebody sent ten lakh rupees abroad against the rules. How high can the penalty be?
+N052 · Somebody sent ten lakh rupees abroad against the rules. What is the maximum penalty?
 
 > 1 C: "Amount 10 lakh: penalty up to?" · H: 9 s
 

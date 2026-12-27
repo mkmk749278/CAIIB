@@ -16,7 +16,7 @@ Asif gives his risk away. The company takes it, and he pays for that. The price 
 Nobody knows whose hand it will be. But out of ten thousand hands the company knows quite well how many. This is the law of large numbers. || LAW OF LARGE NUMBERS
 It takes only pure risks. A fire brings a loss or it brings nothing. It never brings a profit. || PURE RISK: loss or no loss → insurable
 Betting, or buying shares in the hope of a gain, is a speculative risk. That cannot be insured. || SPECULATIVE RISK: loss or PROFIT → not insurable
-Who watches over the companies? The Insurance Regulatory and Development Authority of India, IRDAI. || REGULATOR: INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA (IRDAI), Act of 1999
+Who regulates the companies? The Insurance Regulatory and Development Authority of India, IRDAI. || REGULATOR: INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA (IRDAI), Act of 1999
 A committee under Malhotra had asked for it in ninety-three, and also for private companies. || MALHOTRA COMMITTEE, 1993
 Can the risk of losing money on shares be insured? || Loss on shares: insurable? || 6
 No, that is a speculative risk. || SPECULATIVE → NO
@@ -106,7 +106,7 @@ GIC Re. || GIC Re
 Fifth. Which cover does a car need by law? || 5. Compulsory for a car? || 6
 Third-party cover. || THIRD-PARTY
 ## From memory
-Cups down. Say the principles, and take your fingers for it. || M: RISK → premium · only PURE → IRDAI, MALHOTRA → GOOD FAITH · INTEREST · INDEMNITY · SUBROGATION · CONTRIBUTION · PROXIMATE CAUSE → AVERAGE CLAUSE: loss × insured ÷ value → LIFE: term, endowment, ULIP 5 years · GENERAL · HEALTH → MASTER POLICY → MICRO 2 lakh || 14
+Cups down, and take your fingers for it. What are the principles? || M: RISK → premium · only PURE → IRDAI, MALHOTRA → GOOD FAITH · INTEREST · INDEMNITY · SUBROGATION · CONTRIBUTION · PROXIMATE CAUSE → AVERAGE CLAUSE: loss × insured ÷ value → LIFE: term, endowment, ULIP 5 years · GENERAL · HEALTH → MASTER POLICY → MICRO 2 lakh || 14
 Good faith, insurable interest, indemnity, subrogation, contribution, and proximate cause. || SIX PRINCIPLES
 And how do you calculate when somebody insured too little? || Insured too little: how to calculate? || 9
 Loss times sum insured, divided by the value. || LOSS × INSURED ÷ VALUE

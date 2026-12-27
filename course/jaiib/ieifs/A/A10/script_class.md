@@ -36,7 +36,7 @@ N006 · The register is called Udyam. The owner does it on the internet, without
 
 > 1 C: "UDYAM REGISTRATION: online, paperless, SELF-DECLARATION (since 1 July 2020)"
 
-N007 · And for the very small ones, who have no tax number and no computer, there is a helper beside it, the Udyam Assist Platform. A bank fills it in for them.
+N007 · And for the very small units that have no tax number and no computer, there is a companion portal beside it, the Udyam Assist Platform. A bank fills it in for them.
 
 > 1 C: "UDYAM ASSIST PLATFORM: for INFORMAL MICRO enterprises"
 
@@ -120,7 +120,7 @@ N026 · A small airline and a bakery both need such a loan. With which of the tw
 
 > 1 C: "Who is covered only 90%?" · H: 6 s
 
-N027 · For the ones that are not MSMEs. Ninety is covered, and ten stay with the bank.
+N027 · The small airline, because it is not an MSME. Ninety per cent is covered, and ten per cent stays with the bank.
 
 > 1 C: "Non-MSME borrowers"
 
@@ -214,7 +214,7 @@ N048 · Badri pays only five per cent interest. The real interest is higher, and
 
 > 1 C: "Borrower pays 5% · Government pays 8%"
 
-N049 · The two figures are often exchanged in papers. Just ask yourself who needs the help. The poor man pays the smaller number.
+N049 · The two figures are often swapped in exam papers. Just ask yourself who needs the help. The borrower pays the smaller number.
 
 > 1 C: "Smaller number = Badri"
 
@@ -240,7 +240,7 @@ N054 · For them there is Mudra. It is a loan without security for very small bu
 
 > 1 C: "PM MUDRA YOJANA: very small businesses outside farming, no collateral"
 
-N055 · And here the names are children growing up. Shishu is the baby, up to fifty thousand. Kishore is the boy, up to five lakh. Tarun is the young man, up to ten.
+N055 · And here the names are children growing up. Shishu is the baby, up to fifty thousand. Kishore is the boy, up to five lakh. Tarun is the young man, up to ten lakh.
 
 > 1 C: "SHISHU up to Rs 50,000 · KISHORE up to Rs 5 lakh · TARUN up to Rs 10 lakh"
 
@@ -332,7 +332,7 @@ N076 · Fourth. PM Vishwakarma. It has eighteen trades. It gives up to three lak
 
 > 1 C: "4. PM Vishwakarma: which is wrong?" · H: 8 s
 
-N077 · The last. He pays five, and eight is the government's part.
+N077 · The last statement is wrong. He pays five per cent, and eight per cent is the government's part.
 
 > 1 C: "Borrower 5% · Government 8%"
 

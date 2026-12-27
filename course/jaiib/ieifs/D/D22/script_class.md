@@ -216,7 +216,7 @@ N050 · On the next working day.
 
 > 1 C: "T+1"
 
-N051 · How high is the discount on four lakh for ninety days at nine per cent?
+N051 · What is the discount on four lakh for ninety days at nine per cent?
 
 > 1 C: "4 lakh · 9% · 90 days: discount?" · H: 12 s
 

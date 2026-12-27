@@ -52,7 +52,7 @@ N010 · She may also write an opinion on whether a price is fair, and be a marke
 
 > 1 C: "FAIRNESS OPINION · MARKET MAKING"
 
-N011 · What if she also does work that SEBI does not watch? Then it must be in a separate unit, with its own people and books.
+N011 · What if she also does work that SEBI does not regulate? Then it must be in a separate unit, with its own people and books.
 
 > 1 C: "Work outside SEBI: SEPARATE BUSINESS UNIT, at ARM'S LENGTH"
 
@@ -68,7 +68,7 @@ N014 · The personal loan.
 
 > 1 C: "PERSONAL LOAN"
 
-N015 · Who registers and watches merchant bankers?
+N015 · Who registers and regulates merchant bankers?
 
 > 1 C: "Merchant bankers: registered by?" · H: 6 s
 

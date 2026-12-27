@@ -300,7 +300,7 @@ N070 · Now let us test it with a small invented country. In Nadiad, Heena and M
 
 > 1 C: "Wagh River Commercial Bank, Nadiad"
 
-N071 · The country spends a thousand crore. Taxes and fees bring seven hundred. It sells an old factory for fifty. How high is the fiscal deficit?
+N071 · The country spends a thousand crore. Taxes and fees bring seven hundred. It sells an old factory for fifty. What is the fiscal deficit?
 
 > 1 C: "Spends 1,000 · taxes and fees 700 · sale 50: fiscal deficit = ?" · H: 16 s
 
@@ -308,7 +308,7 @@ N072 · Two hundred and fifty crore.
 
 > 1 C: "1,000 − 700 − 50 = Rs 250 CRORE"
 
-N073 · A hundred and fifty of the spending is interest. How high is the primary deficit?
+N073 · A hundred and fifty of the spending is interest. What is the primary deficit?
 
 > 1 C: "Interest 150: primary deficit = ?" · H: 11 s
 
@@ -316,7 +316,7 @@ N074 · A hundred crore.
 
 > 1 C: "250 − 150 = Rs 100 CRORE"
 
-N075 · Eight hundred of the thousand are daily costs. How high is the revenue deficit?
+N075 · Eight hundred of the thousand are daily costs. What is the revenue deficit?
 
 > 1 C: "Daily costs 800, taxes and fees 700: revenue deficit = ?" · H: 12 s
 
