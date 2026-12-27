@@ -22,8 +22,8 @@ Twenty. A hundred is his stock. || SUPPLY = 20
 ## What moves the farmer's line
 With the price alone he walks along his line, just as the buyer did. But what moves the whole line? || Own price → movement ALONG the supply curve
 Last year Ratan got pipes that water the plants drop by drop. Now he harvests more with the same work. At every price he can offer more. His line moves to the right. || Better TECHNOLOGY → supply curve shifts RIGHT
-Diesel gets dearer, or wages go up. Now each crate costs him more, and he offers less at every price. To the left. || Higher COSTS (diesel, wages) → shifts LEFT
-A tax works like a cost, so it moves the line to the left. A subsidy from the State works like a present, to the right. || TAX → left · SUBSIDY → right
+Diesel gets costlier, or wages go up. Now each crate costs him more, and he offers less at every price. To the left. || Higher COSTS (diesel, wages) → shifts LEFT
+A tax works like a cost, so it moves the line to the left. A subsidy from the State lowers his cost, so it moves the line to the right. || TAX → left · SUBSIDY → right
 And if ten new farmers begin with tomatoes, there are simply more on the market. Right again. || More SELLERS → right
 And the wishes of the buyers? They do not belong here. If people suddenly love tomatoes, that moves the other line, the demand. The paper puts this trap into almost every list. || TASTE of buyers → moves DEMAND, not supply
 New machines, higher wages, the taste of the customers, a new tax. Which of these has nothing to do with supply? || Machines · wages · customers' taste · tax: which does NOT affect supply? || 7
@@ -35,7 +35,7 @@ Tomorrow morning he can hardly react, because the plants need three months. In a
 ## The man on the box
 Now both sides are here. The man on the box calls thirty rupees. All the farmers raise their hands, but hardly a buyer. The crates remain standing. || Price Rs 30: much offered, little wanted
 Too much is offered. This is a surplus, and the price must go down. || Price ABOVE the meeting point → SURPLUS (excess supply) → price falls
-He calls ten. Now all the buyers shout, and the farmers look at the sky. Too little is there. A shortage, and the price goes up. || Price BELOW → SHORTAGE (excess demand) → price rises
+He calls ten. Now all the buyers shout, and the farmers look at the sky. Too little is offered. A shortage, and the price goes up. || Price BELOW → SHORTAGE (excess demand) → price rises
 At eighteen it becomes quiet. Just as many crates are offered as are wanted. He knocks on the wood, sold. || Rs 18: offered = wanted
 This is the equilibrium price. There is nothing left over, and nothing is missing. So it is also called the market clearing price. || EQUILIBRIUM PRICE = MARKET CLEARING PRICE: quantity demanded = quantity supplied
 On paper it is the point where the two lines cross. || The point where the two curves CROSS
@@ -66,7 +66,7 @@ And if both lines move at the same time, you can say only one of the two for sur
 Onions cost more than last month, and fewer are sold. Who moved, the buyers or the farmers? || Onions dearer, fewer sold: demand or supply? || 8
 The farmers. The price up and the quantity down, those are opposite ways, so the supply has shrunk. || SUPPLY shifted LEFT
 ## A price by order
-Sometimes a government does not like the price that comes out. Bread is too dear, so it orders, nobody may take more than ten rupees. This is a price ceiling. || PRICE CEILING: a legal MAXIMUM price
+Sometimes a government does not like the price that comes out. Bread is too expensive, so it orders that nobody may charge more than ten rupees. This is a price ceiling. || PRICE CEILING: a legal MAXIMUM price
 If the market price was fifteen, many want to buy at ten, but few want to bake. There is a shortage, with long queues. || Ceiling BELOW equilibrium → SHORTAGE
 And if the ceiling is at twenty, but the market price is fifteen? Then nothing happens. It is as if I forbade you to jump higher than the house. || Ceiling ABOVE equilibrium → no effect
 The other way is a floor. The State wants to protect the farmer, and says, nobody may pay less than this for wheat. || PRICE FLOOR: a legal MINIMUM price, e.g. a support price
@@ -99,7 +99,7 @@ Fifth. Is supply more elastic in the short run or in the long run? || 5. Supply 
 In the long run. || LONG RUN
 ## From memory
 Ratan has sold all his crates, at eighteen. Tell him what he has done this morning. What does his line look like, what does the buyers' line look like, and where do they meet? || M: THE AUCTION → SUPPLY: price up, more offered · curve goes up · shifts: technology, cost, tax, sellers → MEETING POINT: equilibrium, nothing left, nothing missing → ABOVE: surplus · BELOW: shortage → DETECTIVE: same way = demand · opposite = supply → ORDER: ceiling = shortage · floor = surplus → TAX: the inelastic side pays || 12
-His goes up, that of the buyers goes down, and they cross at the equilibrium. || UP · DOWN · CROSS
+His line goes up, the buyers' line goes down, and they cross at the equilibrium. || UP · DOWN · CROSS
 What does a price ceiling lead to, if it is below the market price? || Ceiling below equilibrium? || 6
 To a shortage. || SHORTAGE
 And the detective's rule, when price and quantity go the same way? || Same way? || 6

@@ -40,7 +40,7 @@ N007 · Second, it measures. A goat, a shirt, a bus ticket, we can compare them 
 
 > 1 C: "2. UNIT OF ACCOUNT = measure of value"
 
-N008 · Third, it keeps. You earn today, and you buy in March. A tomato does not last so long.
+N008 · Third, it stores value. You earn today, and you buy in March. A tomato does not last so long.
 
 > 1 C: "3. STORE OF VALUE"
 
@@ -106,7 +106,7 @@ N023 · Now Pannalal comes in, with a bag. The temple box was opened, and he wan
 
 > 1 C: "Pannalal and the temple coins"
 
-N024 · Must everybody take them? The law draws a line here. Coins of one rupee and more must be accepted up to a thousand rupees in one payment.
+N024 · Must everybody take them? The law draws a line on coins as legal tender. Coins of one rupee and more must be accepted up to a thousand rupees in one payment.
 
 > 1 C: "Coins of Re 1 and above: legal tender up to Rs 1,000 in one payment (Coinage Act, 2011)"
 
@@ -300,7 +300,7 @@ N070 · And how often do we get these numbers? M zero every week, and M three ev
 
 > 1 C: "M0: WEEKLY · M3: FORTNIGHTLY"
 
-N071 · There are also three circles named with an L, for liquidity. They go further out, over the post office to the finance companies.
+N071 · There are also three circles named with an L, for liquidity. The first matches M four, going over the post office, and the next two reach the finance companies.
 
 > 1 C: "LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)"
 
@@ -346,7 +346,7 @@ N081 · M one falls by two lakh. M three stays the same, because both kinds are 
 
 > 1 C: "M1 DOWN · M3 UNCHANGED"
 
-N082 · And the customer asks which note he can never get, though the law allows it. What does Nirmali say?
+N082 · And the customer asks which highest note is not printed today, though the law allows it. What does Nirmali say?
 
 > 1 C: "The highest note allowed by law?" · H: 6 s
 
