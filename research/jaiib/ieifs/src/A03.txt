@@ -35,7 +35,7 @@ The colour here is easy. Blue, like the overall of a mechanic. || BLUE COLLAR: s
 Now, how do we actually track whether factories are doing well? Gendalal asks Anusuya at our branch whether this is a good year for industry, and she checks one monthly number. || Is industry busy? One number a month
 It is called the index of industrial production, the IIP. It tells us if the factories, mines and power stations made more this month than in the same month a year ago. || IIP = INDEX OF INDUSTRIAL PRODUCTION, monthly
 Who works it out? Not RBI, though many people tick that. The National Statistical Office does it, under the ministry of statistics. The same office works out the GDP. || Compiled by the NATIONAL STATISTICAL OFFICE (NSO), under MoSPI
-Eight industries count so much that they are watched separately. Think of what a building site needs before the first brick. Steel, cement and electricity. || EIGHT CORE INDUSTRIES: steel · cement · electricity
+Eight industries count so much that they are watched separately as the eight core industries. Think of what a building site needs before the first brick. Steel, cement and electricity. || EIGHT CORE INDUSTRIES: steel · cement · electricity
 What the engines need. Coal, crude oil, natural gas, and refinery products, that means petrol and diesel. || coal · crude oil · natural gas · refinery products
 And one for the farmer. Fertiliser. That makes eight. || and fertilisers = 8
 Together these eight make up about forty per cent of the whole index. Refinery products carry the highest weight, and fertiliser carries the lowest. || The eight = 40.27% of the IIP · heaviest: refinery products (28.04%) · lightest: fertilisers (2.63%)
@@ -47,7 +47,7 @@ Nothing. The reward follows the additional sales, not the building. || No additi
 Now the tea is ready. The shop has sold the milk to our boy, and here is something odd. The shopkeeper did not make the milk, and did not change it either. Still he earns, and rightly so. || The shopkeeper: did not make it, did not change it
 He brought it near to us, early, on a rainy morning. That is a service. You cannot touch it and you cannot store it. The tertiary sector. || TERTIARY = SERVICES: you cannot touch or store them
 What do we find on this floor? People who carry, sell or host. People who handle money or computers. And people who look after the public, such as the army, the school and the hospital. || Trade, hotels, transport, communication · finance, real estate, IT · public administration, defence, other
-And in which sector is a bank? Ten candidates have reported exactly this question. Finance, so services. Tertiary. || BANKING = TERTIARY sector
+And where does a bank sit? Candidates get this exact question again and again: finance is a service, so it is in the tertiary sector. || BANKING = TERTIARY sector
 Services together are the largest floor of the house, by output. And the calmest one too. A bad monsoon hurts the farmer, and a strike hurts the factory, but people still phone, travel and go to the doctor. || Largest share of output, and the steadiest growth: 7 to 8% a year
 The collar here is white. || WHITE COLLAR: tertiary
 India also exports services worth more than four hundred billion dollars in one year. Almost half of that is computers and telecommunication. || Services exports 2025-26: 421.3 billion dollars · telecom, computer and information services 49%
@@ -60,7 +60,7 @@ Now the scientist. Her name is Doctor Shabnam, she keeps her account with us, an
 What does she sell? Not a thing, and not really a service at the counter either. She sells what she knows. Work that creates or handles knowledge is the quaternary sector. || QUATERNARY: the KNOWLEDGE SECTOR
 Quater is Latin and means four. This floor covers research, computer science, data analysis, business advice, and higher education. || R&D · IT · data analytics · consulting · education · financial planning
 But she does not leave the services floor completely. It is more like a gallery built above it. So if a paper asks where the quaternary sector belongs, say it is a part of the tertiary sector. || Quaternary = a SUB-SECTOR of the TERTIARY sector
-Research costs money for years before it earns any. So there is now a government fund for research, development and innovation, of one lakh crore rupees over six years. || RDI FUND: Rs 1 lakh crore over 6 years
+Labs like Doctor Shabnam's spend money for years before research earns a rupee, so the government now has a research, development and innovation fund of one lakh crore rupees over six years. || RDI FUND: Rs 1 lakh crore over 6 years
 Tell me about two people at the telephone company. One repairs the line to your house. The other studies ten crore calls, to find out why they break off. Which of the two is quaternary? || Repairs the line, or studies ten crore calls? || 8
 The second one. The first one provides an ordinary service, and the second one works on knowledge. || The analyst = quaternary · the repair man = tertiary
 ## The roof
@@ -79,7 +79,7 @@ Now we know the floors. But how many Indians really work on them? For that the g
 Take a hundred people who are fifteen or older. Fifty-nine of them work or are looking for work. They are the labour force. || LABOUR FORCE PARTICIPATION: 59.3% (men 79.1%, women 40.0%) in 2025
 Fifty-seven really have work. The other two are looking for it. So the labour force also contains the unemployed, and that is the whole difference. || WORKER POPULATION RATIO: 57.4% · unemployment rate 3.1% of the labour force
 And more than half of those who work are their own boss, like Halke or a tea seller. A monthly salary, like yours, comes to fewer than one in four. || Self-employed 56.2% · regular salary 23.6% · casual labour 20.2%
-On the floor with the machines only about twelve in a hundred find work in a factory. That is why everybody talks about new factories. || Manufacturing: 12.1% of workers (2025)
+Among all those who work, only about twelve in a hundred work in a factory. That is why everybody talks about new factories. || Manufacturing: 12.1% of workers (2025)
 A young woman in Bhopal has finished college, and is writing one application after another. Is she inside the labour force, or outside? || Looking for work: in the labour force, or outside? || 6
 Inside. She has no work yet, but she is looking for it. Someone who does not look for work is outside. || Inside: she is looking for work
 ## Vidisha, Betwa Bank

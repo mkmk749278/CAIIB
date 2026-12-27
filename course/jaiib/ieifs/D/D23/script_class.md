@@ -1,6 +1,6 @@
 # D23 · "A dryer that runs on the sun" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 8 / 8 / 8 / 9 and 8 / 8 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D10.1 to D10.5 (venture capital: concept, origin, features, stages, process).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: a college yard in Itarsi: Mythili, Anusuya, Deshraj; founders Meghna and Farhan (engineers). Case: Satluj Vikas Bank, Jalandhar: Gurpreet, Simran.

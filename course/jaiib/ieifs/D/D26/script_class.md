@@ -1,6 +1,6 @@
 # D26 · "The last instalment" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D11.9 to D11.13 (hire purchase: meaning, history, law, parties, lease and hire purchase compared).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". Hire-Purchase Act, 1972: never in force, repealed 2005.
 - Story: a tractor yard on the Hoshangabad road, Itarsi: Mythili, Deshraj, Anusuya; Halke; dealer Mr Tomar. Case: Tunga Commercial Bank, Shivamogga: Prema, Nagesh.

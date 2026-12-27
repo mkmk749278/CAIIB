@@ -1,6 +1,6 @@
 # C12 · "Trees need twenty years" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 29 of 29 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 8 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C4.1 to C4.9 (Development Financial Institutions: need, objects, kinds, universal banking, IFCI, ICICI, IDBI).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Bakshi (tile factory). Case: Warna Commercial Bank, Ichalkaranji: Rohan, Sameena.

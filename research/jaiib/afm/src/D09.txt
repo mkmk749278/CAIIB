@@ -9,7 +9,7 @@
 ## Opening
 Sankari has books that are in perfect order. Mr Ganapathy signs them every year. The profit is there, down to the last rupee. And yet she cannot say what one jar costs her. || PROFIT of the YEAR: known · COST of ONE JAR: ?
 How can that be? The books answer another question. They look back at the whole year, and not at the single jar. || the BOOKS see the YEAR, not the JAR
-From today we look into the workshop. First, why somebody invented a second kind of accounting, and then a third. Then what each of them is for, and how you keep them apart. And at the end a neighbour who only thinks of money. || FINANCIAL → COST → MANAGEMENT ACCOUNTING → FINANCIAL MANAGEMENT
+From today we look into the workshop. First, why somebody invented a second kind of accounting, and then a third. Then what each of them is for, and how you keep them apart. And at the end, we meet the finance manager working next door, who focuses on raising and investing money. || FINANCIAL → COST → MANAGEMENT ACCOUNTING → FINANCIAL MANAGEMENT
 ## Why the first one was not enough
 The first kind you have learned for weeks. Financial accounting. It records what has happened, in money, and makes the profit and loss account and the balance sheet from it. || FINANCIAL ACCOUNTING: records the PAST, in MONEY
 For whom? For people outside the firm. Owners, banks, the tax office, the authorities. || for OUTSIDERS: shareholders, lenders, regulators, tax office
@@ -66,7 +66,7 @@ And responsibility accounting asks who is answerable for which number. || RESPON
 Then there is one tool from mathematics, and the paper asks for it again and again. Linear programming. || LINEAR PROGRAMMING, LP
 Sankari has only forty hours of the machine, and only eighty kilos of oil. Mango pickle needs much oil, lemon pickle needs much time. How many of each should she make? || 40 HOURS, 80 KG OIL: how many MANGO, how many LEMON?
 For that you use linear programming. It shares out things that are scarce, so that the profit is highest or the cost is lowest. || LP: share SCARCE things → highest PROFIT or lowest COST
-It is a mathematical tool, and with two products you can even draw it. || MATHEMATICAL, GRAPHICAL technique
+It is a mathematical tool, and with two products you can draw it on a graph, alongside other statistical tools like correlation and regression that management accounting uses. || MATHEMATICAL, GRAPHICAL technique
 If only one thing is scarce, you do not need it. Then you take the product that earns most per kilo or per hour. || only ONE scarce thing: rank by CONTRIBUTION per unit of it
 Linear programming, a tool of what kind? || LP: which KIND of tool? || 7
 A mathematical one. || MATHEMATICAL
@@ -77,10 +77,10 @@ Now the comparison, and with it nine past questions. Cost accounting against fin
 For whom? The one for managers inside, the other for people outside. || INSIDE ↔ OUTSIDE
 How often? The one all the time, the other every quarter and every year. || CONTINUOUS ↔ PERIODIC
 About what? The one about the single product, the other about the whole firm. || PRODUCT ↔ WHOLE FIRM
-And must it be? The one mostly not, the other always. || mostly VOLUNTARY ↔ COMPULSORY
-So the two may even show different profits, for example because interest received is not in the cost books at all. Then somebody must explain the difference, in a reconciliation. || DIFFERENT PROFIT → RECONCILIATION
+And is it compulsory by law? Cost accounting mostly is not, while financial accounting always is. || mostly VOLUNTARY ↔ COMPULSORY
+So the two may even show different profits, for example because interest received is pure financial income and is not in the cost books at all. Then somebody must explain the difference, in a reconciliation. || DIFFERENT PROFIT → RECONCILIATION
 If the firm keeps only one set of books for both, there is nothing to explain. This is an integrated system. || INTEGRATED system: ONE set of books, no reconciliation
-And the third to the second? Cost accounting delivers the numbers, and management accounting uses them. It is the wider of the two. || COST ACCOUNTING feeds → MANAGEMENT ACCOUNTING, wider
+Now how does management accounting relate to cost accounting? Cost accounting delivers the numbers, and management accounting uses them across the whole business. || COST ACCOUNTING feeds → MANAGEMENT ACCOUNTING, wider
 Which one is wider, cost accounting or management accounting? || WIDER: COST or MANAGEMENT ACCOUNTING? || 6
 Management accounting. || MANAGEMENT ACCOUNTING
 ## The neighbour

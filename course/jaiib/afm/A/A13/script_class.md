@@ -1,6 +1,6 @@
 # A13 · "One tin, two purses" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A3.4 (cash book, contra entries, petty cash).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice.
 - Story: Sankari's stall at Kuttalam on a busy evening: Thenmozhi, Ponnusamy, Sankari, helper Esakkiammal. Case: Pachaiyar Commercial Bank, Tiruchendur: Nirosha, Fernandez.
@@ -202,124 +202,128 @@ N046 · When Sankari fills the tin, petty cash is debited, and cash is credited.
 
 > 1 C: "PETTY CASH Dr, CASH Cr · balance = CURRENT ASSET, debit"
 
-N047 · Two thousand is the fixed sum. Seventeen hundred and fifty were spent. How much is given at the end of the week?
+N047 · And at the end of the week the small bills are booked. Each expense is debited, tea, stamps, bus, and cash is credited with the same sum.
+
+> 1 C: "REFILL: EXPENSE accounts Dr → To CASH / BANK"
+
+N048 · Two thousand is the fixed sum. Seventeen hundred and fifty were spent. How much is given at the end of the week?
 
 > 1 C: "Float 2,000 · spent 1,750: refill?" · H: 9 s
 
-N048 · Seventeen hundred and fifty.
+N049 · Seventeen hundred and fifty.
 
 > 1 C: "Rs 1,750"
 
-N049 · Money is paid to the petty cashier. Which account is debited?
+N050 · Money is paid to the petty cashier. Which account is debited?
 
 > 1 C: "Money to the petty cashier: debit?" · H: 7 s
 
-N050 · Petty cash.
+N051 · Petty cash.
 
 > 1 C: "PETTY CASH"
 
 ## Tiruchendur, Pachaiyar Commercial Bank
 
-N051 · Now let us test this at a busier place. In Tiruchendur by the sea, a shell shop shows its cash book to Fernandez at Pachaiyar Commercial Bank, and Nirosha has the calculator.
+N052 · Now let us test this at a busier place. In Tiruchendur by the sea, a shell shop shows its cash book to Fernandez at Pachaiyar Commercial Bank, and Nirosha has the calculator.
 
 > 1 C: "Pachaiyar Commercial Bank, Tiruchendur"
 
-N052 · It started with fifty thousand, received two lakh fifty thousand, and paid one lakh eighty thousand for costs and forty thousand for a machine. How much cash is left?
+N053 · It started with fifty thousand, received two lakh fifty thousand, and paid one lakh eighty thousand for costs and forty thousand for a machine. How much cash is left?
 
 > 1 C: "50,000 + 2,50,000 − 1,80,000 − 40,000?" · H: 16 s
 
-N053 · Eighty thousand.
+N054 · Eighty thousand.
 
 > 1 C: "Rs 80,000"
 
-N054 · Goods sold on credit for twenty thousand. Do they go into the cash book?
+N055 · Goods sold on credit for twenty thousand. Do they go into the cash book?
 
 > 1 C: "Credit sale Rs 20,000: in the cash book?" · H: 7 s
 
-N055 · No, no cash has moved.
+N056 · No, no cash has moved.
 
 > 1 C: "NO"
 
-N056 · The owner paid his son's college fees by a cheque from the shop. Contra?
+N057 · The owner paid his son's college fees by a cheque from the shop. Contra?
 
 > 1 C: "College fees by the shop's cheque: contra?" · H: 7 s
 
-N057 · No, drawings.
+N058 · No, drawings.
 
 > 1 C: "NO: DRAWINGS"
 
-N058 · And just to revise last class, shells that were broken go back to the seller. Which book do they go into?
+N059 · And just to revise last class, shells that were broken go back to the seller. Which book do they go into?
 
 > 1 C: "Goods returned to the seller: which book?" · H: 8 s
 
-N059 · In the purchases return book.
+N060 · In the purchases return book.
 
 > 1 C: "PURCHASES RETURN BOOK"
 
 ## Five questions, the way the paper asks them
 
-N060 · Esakkiammal rolls up the mats, and we do five questions. First. What is the normal closing balance of the cash account?
+N061 · Esakkiammal rolls up the mats, and we do five questions. First. What is the normal closing balance of the cash account?
 
 > 1 C: "1. Cash account: normal balance?" · H: 6 s
 
-N061 · Debit.
+N062 · Debit.
 
 > 1 C: "DEBIT"
 
-N062 · Second. Cash, bank, discount, purchases. Which one is not a column of a cash book?
+N063 · Second. Cash, bank, discount, purchases. Which one is not a column of a cash book?
 
 > 1 C: "2. NOT a column: cash · bank · discount · purchases?" · H: 7 s
 
-N063 · Purchases.
+N064 · Purchases.
 
 > 1 C: "PURCHASES"
 
-N064 · Third. In the imprest system the same sum is paid every week, whatever was spent. True or false?
+N065 · Third. In the imprest system the same sum is paid every week, whatever was spent. True or false?
 
 > 1 C: "3. "Imprest: the same sum every week": true or false?" · H: 8 s
 
-N065 · False. Only what was spent is given back.
+N066 · False. Only what was spent is given back.
 
 > 1 C: "FALSE: only what was SPENT"
 
-N066 · Fourth. Under which heading is the money left in the petty cash tin shown?
+N067 · Fourth. Under which heading is the money left in the petty cash tin shown?
 
 > 1 C: "4. Money left in petty cash: shown as?" · H: 7 s
 
-N067 · As a current asset.
+N068 · As a current asset.
 
 > 1 C: "CURRENT ASSET"
 
-N068 · Fifth. Which two kinds of petty cash book are there?
+N069 · Fifth. Which two kinds of petty cash book are there?
 
 > 1 C: "5. Petty cash book: two kinds?" · H: 8 s
 
-N069 · Simple and columnar.
+N070 · Simple and columnar.
 
 > 1 C: "SIMPLE · COLUMNAR"
 
 ## From memory
 
-N070 · Close the big tin and hold the small one. Why is the cash book two books at the same time?
+N071 · Close the big tin and hold the small one. Why is the cash book two books at the same time?
 
 > 1 M: CASH BOOK = journal + ledger → 1 column cash · 2 cash, bank · 3 cash, bank, discount → CONTRA (C): cash ↔ bank, not for the family → CASH never credit · BANK credit = overdraft → PETTY CASH: imprest = refill what was spent · simple, columnar · H: 12 s
 
-N071 · You write in it day by day, and it has the balance as well.
+N072 · You write in it day by day, and it has the balance as well.
 
 > 1 C: "JOURNAL + LEDGER"
 
-N072 · And what makes an entry a contra entry?
+N073 · And what makes an entry a contra entry?
 
 > 1 C: "Contra entry: when?" · H: 8 s
 
-N073 · When money moves between the cash box and the bank account in the same transaction.
+N074 · When money moves between the cash box and the bank account in the same transaction.
 
 > 1 C: "CASH and BANK both move"
 
-N074 · Sankari wants to learn more. Tomorrow it will rain, and nobody will come to buy, she says. Bring your journal, and I will tell you every deal of this month.
+N075 · Sankari wants to learn more. Tomorrow it will rain, and nobody will come to buy, she says. Bring your journal, and I will tell you every deal of this month.
 
 > 1 C: "Tomorrow: every deal of the month, one by one"
 
-N075 · Then we will write real entries, line by line, with debit and with credit. Esakkiammal, the bus ticket is under your foot.
+N076 · Then we will write real entries, line by line, with debit and with credit. Esakkiammal, the bus ticket is under your foot.
 
 > 1 C: "Real journal entries: next"

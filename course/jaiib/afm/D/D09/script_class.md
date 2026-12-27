@@ -18,7 +18,7 @@ N002 · How can that be? The books answer another question. They look back at th
 
 > 1 C: "the BOOKS see the YEAR, not the JAR"
 
-N003 · From today we look into the workshop. First, why somebody invented a second kind of accounting, and then a third. Then what each of them is for, and how you keep them apart. And at the end a neighbour who only thinks of money.
+N003 · From today we look into the workshop. First, why somebody invented a second kind of accounting, and then a third. Then what each of them is for, and how you keep them apart. And at the end, we meet the finance manager working next door, who focuses on raising and investing money.
 
 > 1 C: "FINANCIAL → COST → MANAGEMENT ACCOUNTING → FINANCIAL MANAGEMENT"
 
@@ -236,7 +236,7 @@ N054 · For that you use linear programming. It shares out things that are scarc
 
 > 1 C: "LP: share SCARCE things → highest PROFIT or lowest COST"
 
-N055 · It is a mathematical tool, and with two products you can even draw it.
+N055 · It is a mathematical tool, and with two products you can draw it on a graph, alongside other statistical tools like correlation and regression that management accounting uses.
 
 > 1 C: "MATHEMATICAL, GRAPHICAL technique"
 
@@ -278,11 +278,11 @@ N064 · About what? The one about the single product, the other about the whole 
 
 > 1 C: "PRODUCT ↔ WHOLE FIRM"
 
-N065 · And must it be? The one mostly not, the other always.
+N065 · And is it compulsory by law? Cost accounting mostly is not, while financial accounting always is.
 
 > 1 C: "mostly VOLUNTARY ↔ COMPULSORY"
 
-N066 · So the two may even show different profits, for example because interest received is not in the cost books at all. Then somebody must explain the difference, in a reconciliation.
+N066 · So the two may even show different profits, for example because interest received is pure financial income and is not in the cost books at all. Then somebody must explain the difference, in a reconciliation.
 
 > 1 C: "DIFFERENT PROFIT → RECONCILIATION"
 
@@ -290,7 +290,7 @@ N067 · If the firm keeps only one set of books for both, there is nothing to ex
 
 > 1 C: "INTEGRATED system: ONE set of books, no reconciliation"
 
-N068 · And the third to the second? Cost accounting delivers the numbers, and management accounting uses them. It is the wider of the two.
+N068 · Now how does management accounting relate to cost accounting? Cost accounting delivers the numbers, and management accounting uses them across the whole business.
 
 > 1 C: "COST ACCOUNTING feeds → MANAGEMENT ACCOUNTING, wider"
 

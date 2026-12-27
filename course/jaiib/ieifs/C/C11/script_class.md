@@ -1,6 +1,6 @@
 # C11 · "The visitor with the thin file" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 4 of 4 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 8.5 and 8 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C3.5 (licence, branches, unclaimed deposits, returns, inspection, directions, supersession, moratorium, co-operative banks).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Visitor: Mr Raghuvanshi (inspector). Case: Sindh River Co-operative Bank, Datia: Ritu, Balwant.
