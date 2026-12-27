@@ -31,7 +31,7 @@ So in two thousand CIBIL was founded, the first in India. Today its name is Tran
 There are four now. TransUnion CIBIL, Equifax, Experian and CRIF High Mark. || FOUR: TRANSUNION CIBIL · EQUIFAX · EXPERIAN · CRIF HIGH MARK
 Learn these four, for more than forty past questions ask which name does not belong. || Asked again and again: which one is NOT among them?
 ICRA does not belong because it rates bonds, and neither do CRISIL or CARE. SEBI is a regulator. || NOT: ICRA · CRISIL · CARE (rating agencies) · SEBI (regulator)
-They are called credit information companies. The Reserve Bank registers them, under a law of two thousand five. || CREDIT INFORMATION COMPANIES: registered by RBI · CREDIT INFORMATION COMPANIES (REGULATION) ACT, 2005
+They are called credit information companies. The Reserve Bank registers them under the Credit Information Companies Act of two thousand five. || CREDIT INFORMATION COMPANIES: registered by RBI · CREDIT INFORMATION COMPANIES (REGULATION) ACT, 2005
 And they keep reports on people and on companies, both. || Reports on INDIVIDUALS and COMPANIES
 Equifax, ICRA, Experian. Which one is not a credit information company? || Equifax · ICRA · Experian: NOT a credit information company? || 7
 ICRA. || ICRA
@@ -40,7 +40,7 @@ The Reserve Bank. || RBI
 On whose advice was CIBIL founded? || CIBIL: which committee? || 6
 Siddiqui's. || SIDDIQUI, 1999
 ## What must a bank do?
-At first a bank was a member of one company, and another bank of another. So each knew only half. || OLD: each bank with one company → half a picture
+Next, what must banks report and to whom? At first a bank was a member of one company, and another bank of another. So each knew only half. || OLD: each bank with one company → half a picture
 In twenty fourteen a committee under Aditya Puri said, every lender must be a member of all of them. || ADITYA PURI COMMITTEE, 2014: member of ALL FOUR
 Banks, finance companies, housing companies, co-operative banks. All. || Every credit institution
 And it must be cheap. At most ten thousand rupees to join each company, and five thousand every year. || FEES per company: joining up to Rs 10,000 · yearly up to Rs 5,000
@@ -55,7 +55,7 @@ Ten thousand, and five thousand rupees. || Rs 10,000 · Rs 5,000
 What does U-C-R-F stand for? || UCRF? || 8
 Uniform credit reporting format. || UNIFORM CREDIT REPORTING FORMAT
 ## What can Asif do?
-First, look. Each of the four must give him one full report every year free of charge. || FREE FULL CREDIT REPORT: once a calendar year from EACH company
+Now, what can Asif do if his credit report has a mistake? First, look. Each of the four must give him one full report every year free of charge. || FREE FULL CREDIT REPORT: once a calendar year from EACH company
 Looking at your own number does not make it worse. || Your own check does NOT lower the score
 And there it is. A card fee that he never owed, and beside it the word, settled. || Entry: "SETTLED"
 Settled means, he could not pay, and the bank gave up a part. That hurts for years. But he only had a disagreement over the bill. That must be marked as disputed. || SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill
@@ -68,7 +68,7 @@ Thirty. || 30 DAYS
 What does he get for each day of delay? || Each day of delay? || 6
 A hundred rupees. || Rs 100
 ## Score or rating?
-Nisar has letters, Asif has a number. Two brothers, and the exam loves to mix them. || NISAR: letters ↔ ASIF: number
+Finally, let us compare credit rating and credit score side by side. Nisar has letters from a credit rating, while Asif has a number from a credit score, and the exam loves to mix them. || NISAR: letters ↔ ASIF: number
 The rating is for bonds and companies. The score is mostly for people and small firms. || BONDS, COMPANIES ↔ PEOPLE, small firms
 The rating comes from an agency under SEBI. The score from a company under the Reserve Bank. || RATING AGENCY, SEBI ↔ CREDIT INFORMATION COMPANY, RBI
 The rating is made by people who look forward. The score by a program that looks back. || People, looking AHEAD ↔ program, looking BACK

@@ -124,7 +124,7 @@ N027 · Customs. It is a tax.
 
 > 1 C: "CUSTOMS = tax"
 
-N028 · Now the other way round. Corporation tax, GST cess, excise, receipts of the Union Territories. Which is not a tax?
+N028 · Now try it the other way round: corporation tax, GST cess, excise, and non-tax receipts of the Union Territories, which one is not a tax?
 
 > 1 C: "Corporation tax · GST cess · excise · receipts of Union Territories: which is NOT tax?" · H: 9 s
 
@@ -132,7 +132,7 @@ N029 · The receipts of the Union Territories.
 
 > 1 C: "UNION TERRITORIES' receipts"
 
-N030 · One quick exam check on GST compensation, paid to cover GST revenue loss: is it counted as an income for the Centre or for the States?
+N030 · One quick exam point you should know: GST compensation is paid to cover GST revenue loss, is it counted as an income for the Centre or for the States?
 
 > 1 C: "GST COMPENSATION: whose income?" · H: 6 s
 
@@ -140,7 +140,7 @@ N031 · For the States, not for the Centre.
 
 > 1 C: "STATES, not the Centre"
 
-N032 · Before we move on from taxes, remember one key constitutional rule: the government cannot collect any tax without a law, which is Article two hundred and sixty-five.
+N032 · One constitutional rule closes our tax section: under Article two hundred and sixty-five, the government cannot collect any tax without the authority of a law.
 
 > 1 C: "No tax without law: ARTICLE 265"
 
@@ -178,7 +178,7 @@ N040 · Eight hundred.
 
 > 1 C: "800 cr"
 
-N041 · In our budget, borrowing is the largest single receipt line overall at nearly seventeen lakh crore, while among taxes, income tax is the largest.
+N041 · To keep the two biggest receipt lines clear, borrowing is the largest single receipt overall at nearly seventeen lakh crore, while among taxes, income tax is the largest.
 
 > 1 C: "Largest single source: BORROWINGS 16.96 lakh crore · largest TAX: income tax"
 
@@ -224,7 +224,7 @@ N051 · With rounded figures of twelve point two lakh crore in capital spending 
 
 > 1 C: "12.22 + 4.93 = ?" · H: 12 s
 
-N052 · Seventeen point one five lakh crore.
+N052 · Roughly seventeen point one lakh crore, and with the exact unrounded figures, seventeen point one five lakh crore.
 
 > 1 C: "17.15 lakh crore"
 

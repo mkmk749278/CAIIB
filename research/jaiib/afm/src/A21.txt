@@ -24,7 +24,7 @@ In place of bottles you may also count the hours that the machine runs. The rest
 Where does this fit? Where use wears a thing out, and not time. Factory machines, the engine of an aircraft, a mine. || FITS: factory machines · aircraft engines · mines
 Does it fit an office building? || OFFICE BUILDING: does it fit? || 6
 No. A building gets old with time. || NO
-Now you, with a bigger one. Twelve lakh, residual value two lakh, capacity one lakh units. In the fourth year it makes eighteen thousand units. || 12,00,000 · residual 2,00,000 · 1,00,000 units · year 4: 18,000 units
+Now you try a bigger one. A machine costs twelve lakh, its residual or scrap value is two lakh, and its total capacity is one lakh units. In the fourth year it makes eighteen thousand units. || 12,00,000 · residual 2,00,000 · 1,00,000 units · year 4: 18,000 units
 What is the depreciation of the fourth year? || Year 4? || 13
 One lakh eighty thousand. Ten rupees a unit, and the years before do not matter. || 10,00,000 ÷ 1,00,000 = Rs 10 × 18,000 = Rs 1,80,000
 A bolt machine costs one lakh, scrap ten thousand, capacity ten lakh bolts. In the first year it makes four lakh bolts. || 1,00,000 · scrap 10,000 · 10,00,000 bolts · year 1: 4,00,000
@@ -62,7 +62,7 @@ And one that looks frightening. A building for ten lakh, residual value one lakh
 The sum is twenty times twenty-one, divided by two, two hundred and ten. How many years are ahead at the beginning of the fifth? || 20 × 21 ÷ 2 = 210 · years ahead at the start of year 5? || 9
 Sixteen. Four are over. || 20 − 4 = 16
 So nine lakh times sixteen, divided by two hundred and ten. Sixty-eight thousand five hundred and seventy-one. || 9,00,000 × 16 ÷ 210 = Rs 68,571.43
-Sometimes they ask what is gone in all after three years. Then you add the slices. For ten years, ten plus nine plus eight, twenty-seven out of fifty-five. || Total after 3 of 10 years: (10 + 9 + 8)/55 = 27/55
+Sometimes the exam asks for the total depreciation after three years. Then you simply add those slices: for a ten-year life, ten plus nine plus eight gives twenty-seven out of fifty-five. || Total after 3 of 10 years: (10 + 9 + 8)/55 = 27/55
 If one lakh ten thousand is to be spread, how much is gone after three years? || 1,10,000 to spread: total after 3 years? || 12
 Fifty-four thousand. One slice is two thousand. || 1,10,000 ÷ 55 = 2,000 × 27 = Rs 54,000
 ## Where will the next machine come from?
@@ -74,7 +74,7 @@ The interest is not spent. It goes back into the fund and is invested again. So 
 Sankari wants one lakh in three years, and the securities bring ten per cent. A table tells her how much to put in each year. Thirty thousand two hundred and eleven rupees and fifty paise. || Goal 1,00,000 in 3 years at 10% → Rs 30,211.50 a year (from the TABLE)
 Three times that is only about ninety thousand six hundred. Who pays the rest? The interest. || 3 × 30,211.50 = 90,634.50 · the rest = INTEREST
 Let us see how it grows. After the first year, thirty thousand two hundred and eleven. || End of year 1: 30,211.50
-In the second year it earns three thousand and twenty-one, and she adds the same amount again. Sixty-three thousand four hundred and forty-four. || + 3,021.15 + 30,211.50 = 63,444.15
+In the second year it earns about three thousand and twenty-one, and when she adds the same yearly amount again, rounding the paise brings the total to sixty-three thousand four hundred and forty-four. || + 3,021.15 + 30,211.50 = 63,444.15
 In the third year it earns six thousand three hundred and forty-four, and the last amount comes. One lakh. || + 6,344.42 + 30,211.50 = 1,00,000 (about)
 And now a trap. Does she buy new securities at the end of the last year? || LAST year: buy securities again?
 No. She sells all of them on that day and buys the machine. So in the last year nothing is invested. || LAST year: NO investment; SELL all → buy the new asset
@@ -82,11 +82,11 @@ The interest of a sinking fund goes to the profit and loss account. True or fals
 False. It goes to the fund. || FALSE: to the SINKING FUND account
 Investments that are tied to one purpose like this have a name in the paper. Earmarked investments. || EARMARKED investments: held for ONE purpose
 ## Not only for machines
-A sinking fund also serves for debts. Suppose a company has borrowed on debentures and must pay back everything on one day. || also to REPAY a debt on one day (debentures)
+A sinking fund also helps repay debts. Suppose a company has borrowed through debentures, long-term company bonds, and must pay back everything on one day. || also to REPAY a debt on one day (debentures)
 A loan that is paid back in one single sum at the end is called a bullet repayment, the whole amount hits in one shot. || BULLET repayment: the whole principal in ONE sum at the end
-And if you pay small instalments and then a big rest at the end, that is a balloon repayment. || BALLOON repayment: small instalments + a BIG last one
+And if you pay small instalments along the way and then one big lump sum at the end, that is a balloon repayment. || BALLOON repayment: small instalments + a BIG last one
 For both, a sinking fund makes the last day easy. || SINKING FUND prepares for that day
-And if the paper wants the formula, write C for each year's payment, r for the rate, and n for the years: take one plus r to the power n, subtract one, divide that whole result by r, and multiply by C. || A = C × [(1 + r)ⁿ − 1] ÷ r
+If the paper asks for the formula for the final fund value, write C for each year's payment, r for the interest rate, and n for the number of years: take one plus r to the power n, subtract one, divide that by r, and multiply by C. || A = C × [(1 + r)ⁿ − 1] ÷ r
 In words, it is what equal yearly payments grow to with compound interest. You meet it again in module B. || = future value of equal yearly payments (Module B)
 Unexpected expenses, a bonus for the staff, or repayment of a debt, for which of these do you build a sinking fund? || Unexpected expenses · staff bonus · repaying a DEBT: sinking fund for which? || 8
 The repayment of a debt, or a new asset. || DEBT repayment or asset REPLACEMENT

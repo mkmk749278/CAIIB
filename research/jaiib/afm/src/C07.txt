@@ -14,7 +14,7 @@ At each stop there is a ratio. And after that we ask the harder question, is thi
 Sankari sells for fifteen lakh. The goods have cost nine lakh. What is the gross profit? || SALES 15,00,000 − COST 9,00,000 = ? || 7
 Six lakh. || GROSS PROFIT 6,00,000
 Divided by the sales, forty per cent. || GROSS PROFIT RATIO = GROSS PROFIT ÷ NET SALES × 100 = 40%
-So of the rupee forty paise are still there. This is also called the sales margin. || = SALES MARGIN = MARGIN ON SALES
+So out of every rupee, forty paise is still left. This is also called the sales margin. || = SALES MARGIN = MARGIN ON SALES
 But a trader often says, I add so much to the cost. That is the markup, and it has another bottom. Six divided by nine, sixty-seven per cent. || MARKUP ON COST = 6 ÷ 9 = 67% · bottom: COST
 The same six lakh, forty per cent of sales, sixty-seven per cent of cost. Which one does the gross profit ratio use? || GROSS PROFIT RATIO: divided by SALES or COST? || 6
 Sales. || NET SALES
@@ -40,7 +40,7 @@ Eighty per cent. || 80%
 Now our bank takes its interest, sixty thousand. And the tax office thirty thousand. What is left of two lakh forty thousand? || 2,40,000 − 60,000 − 30,000 = ? || 8
 One lakh fifty thousand. The net profit, profit after tax. || NET PROFIT (PAT) 1,50,000
 And per rupee of sales? || NET PROFIT RATIO = 1,50,000 ÷ 15,00,000 = ? || 8
-Ten per cent. Ten paise of the coin belong to Sankari. || 10%
+Ten per cent. Ten paise of the coin belongs to Sankari. || 10%
 Marimuthu stares at the coin. Ten? Yes, ten. || of Rs 1: 10 paise
 A piece of land was sold once, and the net profit jumps to thirty per cent. Should we be glad? || a ONE-TIME sale of land: net profit jumps: a good sign? || 8
 No. Next year there is no land to sell. || NO: not from the business
@@ -60,16 +60,16 @@ And only for Sankari? Then we take what is left after us and after the tax, and 
 One lakh fifty thousand divided by five lakh? || 1,50,000 ÷ 5,00,000 = ? || 8
 Thirty per cent. || 30%
 Why is thirty more than twenty-six? Because our money costs her less than it earns for her. The difference goes to her. || borrowed money costs LESS than 26.67% → more for the OWNER
-That is good leverage. If the business earned only ten, the loan would eat her own part. || return ABOVE the cost of debt: ROE rises · BELOW: ROE falls
+Our loan costs fifteen per cent, and the business earns more than twenty-six, that is good leverage. If the business earned only ten, the loan would eat into her own return. || return ABOVE the cost of debt: ROE rises · BELOW: ROE falls
 Ten lakh put into a project, and one lakh fifty thousand of profit. The return on investment? || PROFIT 1,50,000 ÷ INVESTMENT 10,00,000 = ? || 8
 Fifteen per cent. || 15%
-Which papers do you need for it? || RETURN ON INVESTMENT: which statements? || 7
+Which financial statements do you need for it? || RETURN ON INVESTMENT: which statements? || 7
 Both. The profit from one, the capital from the other. || PROFIT AND LOSS + BALANCE SHEET
 ## Three small levers
 A company called DuPont once asked, why is our return on equity good, and why is it bad in another year? And it took the ratio apart into three. || DUPONT: ROE = 3 levers
 First the margin. How much of each rupee stays? Ten per cent. || 1. NET PROFIT MARGIN = PAT ÷ SALES = 10%
-Second the speed. How much does each rupee of assets sell? One point two five. || 2. ASSET TURNOVER = SALES ÷ TOTAL ASSETS = 1.25
-Third the borrowed part. How many assets stand on each rupee of her own? Twelve divided by five, two point four. || 3. EQUITY MULTIPLIER = TOTAL ASSETS ÷ EQUITY = 2.4
+Second, the speed, called asset turnover: how much does each rupee of assets sell? One point two five. || 2. ASSET TURNOVER = SALES ÷ TOTAL ASSETS = 1.25
+Third, the borrowed part, called the equity multiplier: how many rupees of assets stand on each rupee of her own? Twelve divided by five, two point four. || 3. EQUITY MULTIPLIER = TOTAL ASSETS ÷ EQUITY = 2.4
 Ten per cent, times one point two five, times two point four. How much is it? || 10% × 1.25 × 2.4 = ? || 11
 Thirty per cent, the same as before. || 30% ✓
 So a jeweller earns with the margin, a vegetable shop with the speed, and a bank with the third lever. || jeweller: MARGIN · vegetable shop: SPEED · bank: LEVERAGE

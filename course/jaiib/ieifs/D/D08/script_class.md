@@ -106,7 +106,7 @@ N023 · At least fifteen for the rich ones, and at most fifty for the institutio
 
 > 1 C: "NON-INSTITUTIONAL at least 15% · INSTITUTIONS at most 50%"
 
-N024 · On the second road it is turned round. At least seventy-five for the institutions, at most fifteen for the rich, and at most ten for the small.
+N024 · On the second road, those shares are reversed. At least seventy-five for the institutions, at most fifteen for the rich, and at most ten for the small.
 
 > 1 C: "SECOND ROAD: QIB at least 75% · NII at most 15% · RETAIL at most 10%"
 
@@ -172,7 +172,7 @@ N039 · Soft underwriting comes later, when the price is known, and it is a smal
 
 > 1 C: "SOFT: after the price is known"
 
-N040 · And after that, who looks whether Nisar really builds a hall, and does not buy a car?
+N040 · And after the issue closes, who checks whether Nisar really builds a hall instead of buying a car?
 
 > 1 C: "Who checks the use of the money?"
 
@@ -214,7 +214,7 @@ N049 · An agent.
 
 ## Rukhmini's blocked money
 
-N050 · Before, people sent a cheque and the money was gone for weeks. If they got nothing, they waited for it to come back.
+N050 · Now let us return to Rukhmini's blocked money: earlier, people sent a cheque and their money was gone for weeks. If they got nothing, they waited for it to come back.
 
 > 1 C: "Before: cheque sent, money gone"
 

@@ -28,7 +28,7 @@ N004 · We begin with them, and then Mr Wadhwa shows us his account. After that 
 
 ## The firms that have promised
 
-N005 · Think of a village doctor. He has to come when he is called, also at night. For this he has some rights that others do not have.
+N005 · Think of a village doctor. He has to come whenever he is called, even at night. For this he has some rights that others do not have.
 
 > 1 C: "A duty and some rights"
 
@@ -110,7 +110,7 @@ N024 · The Reserve Bank.
 
 ## The club of the traders
 
-N025 · If two traders in Mumbai say, we do it as always, somebody must have written down what that means.
+N025 · Now, when two bond traders in Mumbai say, we do it as always, somebody must have written down what that means.
 
 > 1 C: "Who writes the customs of the market?"
 
@@ -262,11 +262,11 @@ N061 · And one bond has a colour. A green bond brings money only for clean thin
 
 > 1 C: "GREEN BOND: money ONLY for climate-friendly projects"
 
-N062 · The Government of India writes them too, the sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two.
+N062 · The Government of India issues them too, called sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two.
 
 > 1 C: "SOVEREIGN GREEN BONDS: framework of 9 NOVEMBER 2022"
 
-N063 · The money must be kept apart, and one must be able to show what was built with it.
+N063 · The money must be kept in a separate account, and the issuer must be able to show what was built with it.
 
 > 1 C: "Use of the money: ring-fenced and reported"
 

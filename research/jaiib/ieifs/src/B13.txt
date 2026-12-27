@@ -27,6 +27,7 @@ Then why do banks keep it? Because the law says so, section forty-two of the Res
 A few small banks are not on the list of scheduled banks. For them it is section eighteen of the Banking Regulation Act. || NON-SCHEDULED banks: SECTION 18, BANKING REGULATION ACT
 And what is the use of it? If the Reserve Bank asks for more, banks can lend less. So there is less money in the market. It is also a cushion that protects the depositors. || PURPOSE: controls LIQUIDITY and money supply · safety
 In June twenty twenty-five the ratio was four per cent. Then it was cut in four steps of a quarter per cent each, so since the end of November twenty twenty-five it stands at three per cent. || June 2025: 4% → 3.75 → 3.5 → 3.25 → 3% (29 Nov 2025)
+And in October twenty twenty-four it was still four and a half. Older papers use that. || OLD PAPERS, October 2024: 4.5%
 How low or how high may it go? There is no limit in the law, neither below nor above. || LIMITS in the law: NO minimum · NO maximum
 Until two thousand six there were limits, three and fifteen per cent. Old books still print them. || OLD, until June 2006: 3% to 15%
 And must the money be there every day? On average over the fortnight, one hundred per cent. On a single day at least ninety per cent of it. || AVERAGE over the fortnight: 100% · EACH DAY: at least 90%
@@ -40,11 +41,14 @@ There is no limit. || NO LIMIT
 ## The eighteen rupees
 Now let us move to the second twin, the statutory liquidity ratio, SLR. Look inside, a few packets of gold can count, though most of it is kept in something else. || SLR: what counts?
 Three things count. Cash, gold, and government bonds that are not pledged to anybody. || CASH · GOLD · unencumbered GOVERNMENT SECURITIES
+Money that a bank parks with the Reserve Bank overnight in the standing deposit facility, SDF, counts as well. But only here, never for the cash reserve. || SDF balance: counts for SLR, not for CRR
+And they look at the deposits of an earlier day, the last Friday of the fortnight before the last one. || counted on NDTL of the LAST FRIDAY of the 2nd PRECEDING FORTNIGHT · section 24(2-A)
 In law, a bond that is not pledged anywhere is called unencumbered. If it is already pledged as security, it cannot help us in an emergency. || UNENCUMBERED = not pledged
 The bank keeps this itself. And it earns something, because bonds pay interest. || Kept by the BANK ITSELF · bonds EARN interest
 Why the law wants it is easy to see. If many people come for their money, bonds are sold the same day. And the government always has a buyer for its bonds. || PURPOSE: safety for depositors · buyers for government bonds
 The section is twenty-four, in the Banking Regulation Act. || SECTION 24, BANKING REGULATION ACT, 1949
 Here there is an upper limit, forty per cent. And no lower one. || MAXIMUM 40% · NO minimum
+Until two thousand seven the law had a lowest line as well, twenty-five per cent. It was struck out. || OLD: minimum 25%, removed in 2007
 So if an option says, eighteen is the highest that the law allows, it is false. Eighteen is only today's rate. || TRAP: 18% is TODAY'S rate, 40% is the LIMIT
 In which three things can the statutory liquidity ratio be kept? || SLR: which three things? || 8
 Cash, gold, and unpledged government securities. || CASH · GOLD · GOVERNMENT SECURITIES
@@ -61,6 +65,10 @@ Which act? For CRR, the Reserve Bank of India Act for scheduled banks; for SLR, 
 Statutory limits? For CRR, none; for SLR, an upper limit of forty per cent and no lower limit. || NO limit ↔ MAXIMUM 40%
 And who fixes both of them? The Reserve Bank, not the government. || Both fixed by: the RESERVE BANK
 If both go up, banks can lend less, and prices calm down. If they go down, more money comes to the people. || RATIO UP → less lending · DOWN → more lending
+And if the Reserve Bank lowers the cash ratio and the repo rate at the same time? Then loans become cheaper, and there is more money to lend. || CRR ↓ + REPO ↓ → CHEAPER loans, MORE money
+Put today's rates beside them, you know them from the last class. Repo six per cent. The floor, SDF, five point seven five. The marginal standing facility and the Bank Rate, six point two five. And the old fixed reverse repo rate, three point three five. || REPO 6.00 · SDF 5.75 · MSF = BANK RATE 6.25 · fixed REVERSE REPO 3.35
+Two of them touch today's ratio. In the marginal standing facility a scheduled commercial bank borrows overnight, and for that it may dip into its liquid bonds, up to two per cent of its deposits. || MSF: overnight, SCHEDULED COMMERCIAL BANKS, dips into the SLR portfolio, up to 2% of NDTL
+And in the standing deposit facility, which came in April twenty twenty-two, the bank gets no bonds as security. In a reverse repo it does. || SDF: since 8 APRIL 2022, NO COLLATERAL · REVERSE REPO: with bonds
 SLR must be kept only in cash. Is that true? || "SLR only in cash": true? || 6
 No, gold and government securities count too. || NOT TRUE
 Banks earn interest on their CRR money. Is that true? || "Banks earn interest on CRR": true? || 6

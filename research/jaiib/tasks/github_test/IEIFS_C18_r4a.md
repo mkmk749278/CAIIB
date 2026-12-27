@@ -94,7 +94,7 @@ And what is the minimum? Ten crore for an investment and credit company, a micro
 
 Two crore for a company that only brings lenders and borrowers together on a screen. That is peer to peer lending. And for the account aggregator, which only carries data.
 
-And three hundred crore for the two infrastructure finance NBFCs, IFC and IDF, that fund roads and power.
+And three hundred crore for the two infrastructure finance NBFCs, the Infrastructure Finance Company or IFC, and the Infrastructure Debt Fund or IDF, that fund roads and power.
 
 The profit is fifty crore. How much must go into the reserve fund at least? (pause 9 seconds)
 
@@ -142,13 +142,13 @@ When she has paid everything, she gets her papers back within thirty days. After
 
 And they may call her between eight in the morning and seven in the evening. For microfinance it was nine to six.
 
-Such a code should make the business open and fair, and the customers content.
+All of these rules form the Fair Practices Code, which is meant to keep the business open and fair and keep customers satisfied.
 
 Salma has paid the last instalment. The papers come after thirty-six days. How much must they pay her? (pause 14 seconds)
 
 Six days late, five thousand each. Thirty thousand rupees.
 
-First she complains to the company itself. If it does not answer in thirty days, or says no, she can go to the Reserve Bank's ombudsman, and this costs nothing.
+And if the company still refuses to listen, first she complains to the company itself, and if it does not answer in thirty days or says no, she can go to the Reserve Bank's ombudsman free of cost.
 
 She has ninety days for this step.
 

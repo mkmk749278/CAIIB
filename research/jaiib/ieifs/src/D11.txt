@@ -59,7 +59,7 @@ If it is at a hundred and four, the dollar is four per cent stronger than at the
 The six are not equal. More than half of the weight is the euro, fifty-seven point six per cent. || EURO: 57.6%
 Then the Japanese yen, about fourteen, and the British pound, about twelve. || JAPANESE YEN 13.6% · BRITISH POUND 11.9%
 The Canadian dollar has nine. The Swedish krona and the Swiss franc have about four each. || CANADIAN DOLLAR 9.1% · SWEDISH KRONA 4.2% · SWISS FRANC 3.6%
-Remember the order with their places. Europe, Japan, Britain, Canada, Sweden, Switzerland. || ORDER: EUR → JPY → GBP → CAD → SEK → CHF
+Remember the order from biggest to smallest: Europe, Japan, Britain, Canada, Sweden, Switzerland. || ORDER: EUR → JPY → GBP → CAD → SEK → CHF
 Who is missing? The Chinese yuan, the Indian rupee, and the Australian dollar. || NOT in it: CHINESE YUAN, INDIAN RUPEE, AUSTRALIAN DOLLAR
 The basket changed only once, in nineteen ninety-nine, when the euro replaced the old European currencies. || Changed ONCE: 1999, the EURO came in
 People also trade forward-looking futures contracts on this index, and when those contracts end, the six currencies are actually delivered rather than simply paying the cash difference. || USDX FUTURES: PHYSICALLY settled in the 6 currencies
@@ -75,7 +75,7 @@ So a bank in America takes the Indian shares into safe keeping, and issues certi
 It can be bought and sold in New York like any American share. || Traded on US exchanges (NYSE, NASDAQ) or over the counter
 There are three levels. Level one trades privately between dealers, not on an exchange, with no new money. Level two is listed on an exchange, still with no new money. Level three is listed on an exchange and raises new money for the company. || LEVEL I: over the counter, NO new money · LEVEL III: listed, raises NEW money
 If the same is done for the rest of the world, it is a global depository receipt, G-D-R. Usually it is listed in London or Luxembourg. || GLOBAL DEPOSITORY RECEIPT (GDR): outside the USA, LONDON or LUXEMBOURG
-And turn it round. A foreign company wants money from Indian investors. Then it is an Indian depository receipt, I-D-R. || INDIAN DEPOSITORY RECEIPT (IDR): a FOREIGN company raises money in INDIA
+Now flip it the other way round: when a foreign company wants money from Indian investors, it issues an Indian depository receipt, I-D-R. || INDIAN DEPOSITORY RECEIPT (IDR): a FOREIGN company raises money in INDIA
 In India the rules for receipts abroad are in the Depository Receipts Scheme of twenty fourteen. || DEPOSITORY RECEIPTS SCHEME, 2014
 An Indian company wants to raise new money in New York and be listed there. Which level of ADR does it need? || New money, listed in New York: ADR level? || 7
 Level three. || LEVEL III

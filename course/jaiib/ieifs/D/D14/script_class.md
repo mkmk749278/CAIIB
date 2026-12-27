@@ -22,7 +22,7 @@ N003 · No, it need not. Nine countries of Asia have a club for this. They add u
 
 > 1 C: "A club of 9 COUNTRIES: only the DIFFERENCE is paid"
 
-N004 · We begin with this club. Then we follow money from the overnight market into loans and shares. And at the end we see how this room protects itself.
+N004 · We begin with this club, then follow money from the overnight market into loans and shares, see how this room protects itself, and end with how a crisis spreads across markets.
 
 > 1 C: "1. The club, ACU 2. Money, loans, shares 3. Two limits 4. Three offices 5. How a crisis spreads"
 
@@ -60,7 +60,7 @@ N012 · This saves dollars, because less has to move.
 
 > 1 C: "SAVES foreign exchange"
 
-N013 · They count in Asian Monetary Units. One unit is worth one dollar, one euro or one yen.
+N013 · They count in Asian Monetary Units, which come in three forms: one ACU dollar equals one US dollar, one ACU euro equals one euro, and one ACU yen equals one yen.
 
 > 1 C: "ASIAN MONETARY UNIT (AMU): ACU DOLLAR · ACU EURO · ACU YEN, each worth 1 dollar, 1 euro, 1 yen"
 
@@ -118,11 +118,11 @@ N026 · A large company looks at all three. Is a bank loan cheaper, or a commerc
 
 > 1 C: "COMPANIES choose: bank LOAN · CP · BOND"
 
-N027 · A company bond is priced on top of a government bond. If the government pays seven, a good company pays perhaps seven and three quarters. This extra is the spread.
+N027 · A company bond is priced on top of a government bond. If the government pays seven per cent, a good company pays perhaps seven and three quarters per cent, and this extra amount is called the spread.
 
 > 1 C: "CORPORATE BOND yield = G-SEC yield + SPREAD: 7% + 0.75% = 7.75%"
 
-N028 · Finance companies are part of this chain. They live on bank money. When they get into trouble, the banks feel it.
+N028 · Finance companies are also part of this chain because they borrow heavily from banks, so when they get into trouble, the banks feel it right away.
 
 > 1 C: "BANKS ↔ NBFCs: loans, co-lending, securitisation"
 
@@ -292,7 +292,7 @@ N068 · In two thousand and eight it was houses in America, bought with loans th
 
 > 1 C: "2008: GLOBAL FINANCIAL CRISIS, US SUBPRIME home loans"
 
-N069 · And from twenty ten the debts of some euro countries.
+N069 · And from twenty ten came the crisis over the heavy debts of some euro countries.
 
 > 1 C: "2010 to 2012: EUROZONE DEBT CRISIS"
 

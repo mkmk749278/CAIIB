@@ -28,7 +28,7 @@ N004 · Today we cover the law behind it, the yearly limit for each person, what
 
 ## From FERA to FEMA
 
-N005 · When India became free, dollars were so rare that every one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act, or FERA.
+N005 · When India became independent, dollars were so scarce that every single one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act, or FERA.
 
 > 1 C: "FERA, 1947: to CONSERVE scarce foreign exchange"
 
@@ -214,7 +214,7 @@ N049 · If you do not agree, you can appeal. If a junior officer decides the cas
 
 > 1 C: "APPEAL 1: SPECIAL DIRECTOR (APPEALS), section 17"
 
-N050 · Above that is the Appellate Tribunal. It hears appeals against the Special Director, and also against the senior officers directly.
+N050 · Above that is the Appellate Tribunal. It hears appeals against the Special Director, and also directly against orders of senior officers.
 
 > 1 C: "APPEAL 2: APPELLATE TRIBUNAL"
 
@@ -280,7 +280,7 @@ N065 · But there is no limit on how many deals he makes in a day, even though e
 
 > 1 C: "NO limit on the NUMBER of deals a day"
 
-N066 · And the charge? Nothing up to fifty thousand dollars a day. Above that, it is a tiny fee of zero point zero zero zero four per cent.
+N066 · And the charge? Nothing up to fifty thousand dollars a day. Above that, it is a tiny fee of zero point zero zero zero four per cent, that is three zeros and a four after the decimal.
 
 > 1 C: "CHARGE: ZERO up to USD 50,000 a day · above: 0.0004%"
 

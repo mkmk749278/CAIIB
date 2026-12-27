@@ -22,7 +22,7 @@ N003 · For a bank this is the first question on every loan form. Who owes us th
 
 > 1 C: "the bank asks: WHO owes, and HOW FAR?"
 
-N004 · The painter has seven boards with him. We look at them one by one, and each time we ask three things. How many people? Who pays the debts? And is the business a person of its own before the law?
+N004 · The painter has seven boards with him, from a single owner all the way to companies and a cooperative. We will look at each board and ask three things: how many people, who pays the debts, and whether the business is a separate person before the law.
 
 > 1 C: "each form: 1 how MANY? 2 who PAYS the debts? 3 a separate LEGAL PERSON?"
 
@@ -36,7 +36,7 @@ N006 · The shop and she are one person. If the shop cannot pay, her house and h
 
 > 1 C: "no separate LEGAL PERSON · liability UNLIMITED"
 
-N007 · A trick of the paper is a list with a sole banker in it. Does this form of business exist?
+N007 · Sometimes the exam paper lists a sole banker alongside sole trader and partnership. Does a sole banker exist as a form of business?
 
 > 1 C: ""SOLE BANKER": a form of business?" · H: 6 s
 
@@ -70,7 +70,7 @@ N014 · The act says, persons have agreed to share the profits of a business, an
 
 > 1 C: "AGREED to SHARE PROFITS of a business carried on by ALL, or any of them ACTING FOR ALL"
 
-N015 · Remember the last three words, acting for all. That is the real test of a partner. A manager may get a part of the profit too, and he is still no partner.
+N015 · Remember the last three words, acting for all, in exam terms, mutual agency. That is the real test of a partner, because a manager may also get a share of the profit and still not be a partner.
 
 > 1 C: "the true test: MUTUAL AGENCY, not only a share of profit"
 
@@ -128,7 +128,7 @@ N028 · Resident means here, one hundred and twenty days in the financial year. 
 
 > 1 C: "resident = at least 120 DAYS in the financial year (old: 182)"
 
-N029 · What if one partner goes and only one is left? For six months nothing happens. After that he pays himself for the new debts, if he knows that he is alone.
+N029 · What if one partner goes and only one is left? For six months nothing happens. After six months, if he knows he is the only partner left, he becomes personally liable for any new debts the LLP takes on.
 
 > 1 C: "only ONE partner left for more than 6 MONTHS → personally liable for debts after that"
 
@@ -170,7 +170,7 @@ N038 · And beware. If a public company owns a private one, the law treats the s
 
 > 1 C: "subsidiary of a PUBLIC company = deemed PUBLIC"
 
-N039 · Can Sankari have a company all by herself?
+N039 · Now, what if Sankari wants a company all by herself without a second member? Can the law allow that?
 
 > 1 C: "a company with ONE member?" · H: 6 s
 
@@ -296,7 +296,7 @@ N068 · No. The company is a person of its own.
 
 > 1 C: "NO: separate legal person"
 
-N069 · Honey collectors found a society with eight adults.
+N069 · Some honey collectors want to form a cooperative society with eight adults.
 
 > 1 C: "CO-OPERATIVE with 8 adults"
 

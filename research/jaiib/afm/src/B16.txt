@@ -9,7 +9,7 @@
 ## Opening
 Here is your salary slip, Isakki, and here is the place where it lies in the accounts of the bank. Sixteen. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
 Four numbers carry the whole profit of a bank, thirteen to sixteen. Two for what comes in, two for what goes out. || FORM B: 13 and 14 IN · 15 and 16 OUT
-And then comes something without a number, and there most of the marks are hidden. The money that we put aside for bad loans. || + PROVISIONS AND CONTINGENCIES: no number
+And then comes one line without a schedule number, called provisions and contingencies, and there most of the marks are hidden: the money we put aside for bad loans and taxes. || + PROVISIONS AND CONTINGENCIES: no number
 ## Thirteen to sixteen
 What does a bank live from? Interest. Thirteen, interest earned. On loans, on bills, on bonds, on money at other banks. || 13. INTEREST EARNED: advances and bills · investments · RBI and inter-bank balances · others
 But a bank also earns when it does something for you. It sends money, gives a guarantee, sells dollars. Fourteen, other income. || 14. OTHER INCOME: commission, exchange, brokerage · forex profit
@@ -33,16 +33,16 @@ From last year another fifty have come over. How much is there to be divided? ||
 Three hundred and thirty. || Rs 330 LAKH
 A quarter goes into the statutory reserve. Now stop. A quarter of three hundred and thirty, or of two hundred and eighty? || STATUTORY RESERVE 25%: of 330 or of 280? || 8
 Of two hundred and eighty. Only this year's profit counts. || 25% × 280 = Rs 70 LAKH
-So two hundred and sixty go on into the balance sheet. || 330 − 70 = Rs 260 LAKH carried forward
+A quarter of two hundred and eighty is seventy lakh, so subtracting seventy from three hundred and thirty leaves two hundred and sixty lakh to carry into the balance sheet. || 330 − 70 = Rs 260 LAKH carried forward
 A bank wants to take something out of its reserves later. May the board decide this alone? || taking money OUT of reserves: the Board alone? || 7
 No. It needs the permission of the Reserve Bank. || prior RBI APPROVAL
 And there is a line that nobody may cross. All costs and all provisions stand above it, before the profit is shown. You cannot hide a bad loan by paying for it out of the reserve. || ABOVE THE LINE: all expenses and provisions, before net profit · reserves: only BELOW the line
 ## A bill that sleeps over the year end
-A trader brought us a bill in March. We took our discount at once, for ninety days. But thirty of these days lie in April. || BILL DISCOUNTED for 90 days · 30 days after 31 March
+Now look at a special year-end adjustment in a bank's income. Suppose a trader brought us a bill in March, and we deducted our ninety-day discount fee up front, but thirty of those days fall in April. || BILL DISCOUNTED for 90 days · 30 days after 31 March
 Has the bank already earned the part for April? || discount for APRIL: earned by 31 March? || 6
 No. It is income received too early. So we take it out of this year's income. Rebate on bills discounted, or unexpired discount. || REBATE ON BILLS DISCOUNTED = UNEXPIRED DISCOUNT
 It is a liability, for we owe the trader thirty days. Schedule five. And from interest earned it is deducted. || Dr INTEREST AND DISCOUNT (less in 13) · Cr REBATE ON BILLS DISCOUNTED (in 5)
-On the first of April it is turned back. || reversed on 1 April
+Then on the first of April, that entry is reversed so the amount counts as income in the new financial year. || reversed on 1 April
 Now the sum. Three lakh sixty-five thousand, twelve per cent, thirty days left. || Rs 3,65,000 · 12% · 30 days left
 One year is forty-three thousand eight hundred. Divide by three hundred and sixty-five, times thirty. How much is it? || 3,65,000 × 12% × 30 ÷ 365 = ? || 14
 Three thousand six hundred rupees. || Rs 3,600
@@ -60,7 +60,7 @@ Interest on a bad loan. Accrual or cash? || interest on an NPA: accrual or cash?
 Cash. || CASH
 ## How much do we put aside?
 Even for good loans we put a little aside. Farm loans, small firms and home loans, a quarter per cent. || STANDARD: 0.25%: agriculture, micro and small, individual housing
-Medium firms and all others, zero point four. Commercial real estate one per cent, and zero point seven five if it is housing. || 0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part
+Medium firms and all others, zero point four. Loans to commercial real estate builders carry one per cent, or zero point seven five per cent if the builder's project is residential housing. || 0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part
 Substandard, fifteen per cent of the whole loan. And if there was no security from the beginning, twenty-five. || SUBSTANDARD: 15% of the total · UNSECURED: 25% (infrastructure with escrow: 20%)
 We have a mortgage, says Thenmozhi. Can I deduct it, before I take the fifteen per cent? || deduct the SECURITY before taking 15%? || 7
 No. Fifteen per cent of everything that is owed. || NO: on the TOTAL outstanding
@@ -78,7 +78,7 @@ No. Only when an instalment is missed on its day. || NO: only on default on the 
 ## The investments
 One more special item, schedule eight again. Since April twenty twenty-four a bank sorts its investments into three groups. || INVESTMENTS since 1 April 2024: three categories
 Held to maturity. It waits until the end, so the price of today does not matter. It stays at amortised cost. || HELD TO MATURITY (HTM): AMORTISED COST, not marked to market
-Available for sale. And fair value through profit and loss, and inside it, held for trading. || AVAILABLE FOR SALE (AFS) · FAIR VALUE THROUGH PROFIT AND LOSS (FVTPL), with HELD FOR TRADING (HFT)
+The second group is available for sale, and the third is fair value through profit and loss, which includes held for trading, where today's market price directly affects the books. || AVAILABLE FOR SALE (AFS) · FAIR VALUE THROUGH PROFIT AND LOSS (FVTPL), with HELD FOR TRADING (HFT)
 Two old numbers have gone. The limit of twenty-five per cent for held to maturity, and the ninety days for held for trading. || gone: HTM limit 25% ✗ · HFT 90 days ✗
 Units of a mutual fund. Are they SLR investments? || MUTUAL FUND units: SLR or non-SLR? || 6
 No, non-SLR. || NON-SLR

@@ -40,6 +40,7 @@ Fifty thousand, at delivery. || Rs 50,000 at DELIVERY
 Now let us look at the law, which has a strange story. In nineteen seventy-two, Parliament passed the Hire-Purchase Act. || HIRE-PURCHASE ACT, 1972
 And yet it was never brought into force. For thirty-three years it stayed only on paper, until Parliament repealed it in two thousand five. || NEVER in force → REPEALED in 2005
 So what counts today? The Contract Act, just like for a lease. Until the end Halke is somebody who keeps another man's thing. He is a bailee. || Until the end: BAILMENT, INDIAN CONTRACT ACT, 1872 · Halke = BAILEE
+That is the act of eighteen seventy-two. And when he has paid the last instalment and buys it, the Sale of Goods Act of nineteen thirty counts. || CONTRACT ACT, 1872 → after the last instalment: SALE OF GOODS ACT, 1930
 Only when he buys, it becomes a sale, under the Sale of Goods Act. || At the end: SALE, SALE OF GOODS ACT, 1930
 From this follows what he may not do. He may not sell the tractor, and he may not pledge it. How could he, it is not his. || May NOT sell, pledge or mortgage it
 And if he does not pay, the owner may end the contract and take the tractor back. But decently, no shouting at the door. || DEFAULT: owner may end the contract and REPOSSESS (fair practices code)
@@ -68,7 +69,10 @@ Second, depreciation. In a lease the lessor counts it. In hire purchase the hire
 Third, what may the user count as a cost? In a lease the whole rent. In hire purchase only the interest. || 3. COST for tax: whole RENT ↔ only the INTEREST
 Fourth, the first day. A lease usually wants nothing. Hire purchase wants a down payment. || 4. DOWN PAYMENT: usually none ↔ 15 to 25%
 And fifth, repairs. In an operating lease the lessor does them. In hire purchase the hirer. || 5. REPAIRS: lessor (operating lease) ↔ HIRER
+An operating lease is short, and can be ended early. A finance lease is long, cannot be ended, and pays for the whole thing. || OPERATING: short, CANCELLABLE · FINANCE: long, NON-CANCELLABLE, full payout
+And in the books? Today a lease also stands in the balance sheet of the user, as a right to use and as a debt. So it no longer hides anything. || Ind AS 116: RIGHT-OF-USE ASSET + LEASE LIABILITY
 So an airline that wants new aircraft every few years takes a lease. One that wants to keep them for their full working life can take hire purchase. || Wants to CHANGE often → LEASE · wants to KEEP → HIRE PURCHASE
+With the lease, the risk that the aircraft becomes old and worth little stays with the lessor, who often sits in another country. || RESIDUAL VALUE and OBSOLESCENCE risk: LESSOR · CROSS-BORDER lease
 Who claims depreciation in hire purchase? || Hire purchase: depreciation? || 6
 The hirer. || HIRER
 In a lease, may the user count the whole rent as a cost? || Lease: whole rent as a cost? || 6

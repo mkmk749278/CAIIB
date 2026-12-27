@@ -40,7 +40,7 @@ N007 · This is what interconnectedness means. The markets for money, bonds, loa
 
 > 1 C: "INTERCONNECTEDNESS: money, debt, credit, equity and forex markets move each other"
 
-N008 · Four things link them. The same banks and funds work in all of them. They use the same benchmark rates. Money moves to wherever it earns more. And they share the same payment systems.
+N008 · Four things link them: the same banks and funds work in all of them, they use the same benchmark rates, money moves to wherever it earns more, which is called arbitrage, and they share the same payment systems.
 
 > 1 C: "LINKS: same PARTICIPANTS · same BENCHMARKS · ARBITRAGE · same PAYMENT SYSTEMS"
 
@@ -240,7 +240,7 @@ N055 · Moving money costs something, not everybody has the same information, an
 
 > 1 C: "TRANSACTION COSTS · unequal INFORMATION · CAPITAL CONTROLS"
 
-N056 · In India you see it too. Government bonds are traded all day. Company bonds are often not traded for weeks.
+N056 · In India you see it too: government bonds are traded all day, so they are more liquid, while company bonds are often not traded for weeks.
 
 > 1 C: "INDIA: G-Secs LIQUID · corporate bonds less liquid"
 
@@ -266,7 +266,7 @@ N061 · Taxes, laws, costs, or limits on capital.
 
 ## How far does it go?
 
-N062 · Market integration happens at three levels. The first is one market linked across many places, for instance, call money costing the same in Mumbai and Kolkata. This is horizontal integration.
+N062 · Even with these differences, markets still tie together at three levels. The first is one market linked across many places, for instance, call money costing the same in Mumbai and Kolkata, which is horizontal integration.
 
 > 1 C: "1. HORIZONTAL: SAME market, different places"
 

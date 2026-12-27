@@ -18,7 +18,7 @@ N002 · Four numbers carry the whole profit of a bank, thirteen to sixteen. Two 
 
 > 1 C: "FORM B: 13 and 14 IN · 15 and 16 OUT"
 
-N003 · And then comes something without a number, and there most of the marks are hidden. The money that we put aside for bad loans.
+N003 · And then comes one line without a schedule number, called provisions and contingencies, and there most of the marks are hidden: the money we put aside for bad loans and taxes.
 
 > 1 C: "+ PROVISIONS AND CONTINGENCIES: no number"
 
@@ -110,7 +110,7 @@ N024 · Of two hundred and eighty. Only this year's profit counts.
 
 > 1 C: "25% × 280 = Rs 70 LAKH"
 
-N025 · So two hundred and sixty go on into the balance sheet.
+N025 · A quarter of two hundred and eighty is seventy lakh, so subtracting seventy from three hundred and thirty leaves two hundred and sixty lakh to carry into the balance sheet.
 
 > 1 C: "330 − 70 = Rs 260 LAKH carried forward"
 
@@ -128,7 +128,7 @@ N028 · And there is a line that nobody may cross. All costs and all provisions 
 
 ## A bill that sleeps over the year end
 
-N029 · A trader brought us a bill in March. We took our discount at once, for ninety days. But thirty of these days lie in April.
+N029 · Now look at a special year-end adjustment in a bank's income. Suppose a trader brought us a bill in March, and we deducted our ninety-day discount fee up front, but thirty of those days fall in April.
 
 > 1 C: "BILL DISCOUNTED for 90 days · 30 days after 31 March"
 
@@ -144,7 +144,7 @@ N032 · It is a liability, for we owe the trader thirty days. Schedule five. And
 
 > 1 C: "Dr INTEREST AND DISCOUNT (less in 13) · Cr REBATE ON BILLS DISCOUNTED (in 5)"
 
-N033 · On the first of April it is turned back.
+N033 · Then on the first of April, that entry is reversed so the amount counts as income in the new financial year.
 
 > 1 C: "reversed on 1 April"
 
@@ -212,7 +212,7 @@ N048 · Even for good loans we put a little aside. Farm loans, small firms and h
 
 > 1 C: "STANDARD: 0.25%: agriculture, micro and small, individual housing"
 
-N049 · Medium firms and all others, zero point four. Commercial real estate one per cent, and zero point seven five if it is housing.
+N049 · Medium firms and all others, zero point four. Loans to commercial real estate builders carry one per cent, or zero point seven five per cent if the builder's project is residential housing.
 
 > 1 C: "0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part"
 
@@ -282,7 +282,7 @@ N065 · Held to maturity. It waits until the end, so the price of today does not
 
 > 1 C: "HELD TO MATURITY (HTM): AMORTISED COST, not marked to market"
 
-N066 · Available for sale. And fair value through profit and loss, and inside it, held for trading.
+N066 · The second group is available for sale, and the third is fair value through profit and loss, which includes held for trading, where today's market price directly affects the books.
 
 > 1 C: "AVAILABLE FOR SALE (AFS) · FAIR VALUE THROUGH PROFIT AND LOSS (FVTPL), with HELD FOR TRADING (HFT)"
 

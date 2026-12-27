@@ -18,7 +18,7 @@ N002 · This jar has cost garlic, oil, salt and work in March, and it has not br
 
 > 1 C: "STOCK = money that stands still"
 
-N003 · Today we measure speed. How quickly does stock become a sale, a sale become cash, and when do we have to pay ourselves? Three speeds, and one way to count them all.
+N003 · Today we measure speed. How quickly does stock become a sale, a sale become cash, and how soon do we have to pay our suppliers? Three speeds, and one way to count them all.
 
 > 1 C: "SPEED: 1 STOCK · 2 DEBTORS · 3 CREDITORS → turnover in TIMES, period in DAYS"
 
@@ -28,7 +28,7 @@ N004 · We want to know how many times in the year the shed was sold empty. Take
 
 > 1 C: "COST OF GOODS SOLD: 9,00,000"
 
-N005 · And how much stock is there usually? In April it was one lakh twenty thousand, now one lakh eighty thousand. The middle of it?
+N005 · And how much stock is there usually? In April it was one lakh twenty thousand, and now one lakh eighty thousand. What is the average?
 
 > 1 C: "opening 1,20,000 · closing 1,80,000: AVERAGE?" · H: 9 s
 
@@ -114,7 +114,7 @@ N025 · Eight times.
 
 > 1 C: "8 times"
 
-N026 · Who divides the sales instead, gets ten, and ten stands among the options.
+N026 · Anyone who divides sales instead gets ten, and ten will be waiting among the options.
 
 > 1 C: "SALES ÷ stock = 10: the TRAP"
 
@@ -124,7 +124,7 @@ N027 · The jar is sold. But the hotels write it down and pay later. How quickly
 
 > 1 C: "DEBTORS: customers who owe us"
 
-N028 · Only credit sales count here, for who pays at once is no debtor. Twelve lakh.
+N028 · Only credit sales count here, because someone who pays cash at once is not a debtor. Twelve lakh.
 
 > 1 C: "NET CREDIT SALES: 12,00,000 (no cash sales, no returns)"
 
@@ -248,7 +248,7 @@ N057 · And her working capital is three lakh. Fifteen divided by three is five 
 
 > 1 C: "WORKING CAPITAL TURNOVER = SALES ÷ NET WORKING CAPITAL = 5 times"
 
-N058 · Here you use sales on top, for sales are the work of all assets together. Only the stock wants the cost.
+N058 · Here you use sales on top, because sales come from all assets working together. Only stock turnover uses cost.
 
 > 1 C: "SALES on top · STOCK: COST on top"
 
@@ -336,7 +336,7 @@ N078 · Four times.
 
 > 1 C: "4 times"
 
-N079 · Fifth. Credit sales thirty-six lakh, debtors three lakh. How many days?
+N079 · Fifth. Credit sales thirty-six lakh, debtors three lakh. Taking a year of three hundred and sixty days, how many days?
 
 > 1 C: "5. CREDIT SALES 36,00,000 · DEBTORS 3,00,000 · 360 days: DAYS?" · H: 11 s
 

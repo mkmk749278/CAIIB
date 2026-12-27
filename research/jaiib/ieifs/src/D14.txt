@@ -10,7 +10,7 @@
 Careful with the glass door, it swings. Behind it nobody runs and nobody shouts, although a few hundred crore move here every day. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 We are in the treasury in Bhopal again, because Badri's wheat goes to Dhaka. I asked whether every bill between neighbours must go through New York. || Wheat to Dhaka: through New York?
 No, it need not. Nine countries of Asia have a club for this. They add up what each owes the others, and only pay the difference. || A club of 9 COUNTRIES: only the DIFFERENCE is paid
-We begin with this club. Then we follow money from the overnight market into loans and shares. And at the end we see how this room protects itself. || 1. The club, ACU 2. Money, loans, shares 3. Two limits 4. Three offices 5. How a crisis spreads
+We begin with this club, then follow money from the overnight market into loans and shares, see how this room protects itself, and end with how a crisis spreads across markets. || 1. The club, ACU 2. Money, loans, shares 3. Two limits 4. Three offices 5. How a crisis spreads
 ## The club of nine
 It is the Asian Clearing Union, A-C-U. It was founded in nineteen seventy-four, and its office is in Tehran. || ACU = ASIAN CLEARING UNION, December 1974, TEHRAN
 Its members are central banks. So for India it is the Reserve Bank, not our Tawa Bank. || Members: CENTRAL BANKS
@@ -20,7 +20,7 @@ Nine in all. Many past questions ask who is not a member. || 9 MEMBERS
 Afghanistan is not in it, although it is close by. Japan is not, China is not, and Indonesia and Iraq are not. || NOT members: AFGHANISTAN · JAPAN · CHINA · INDONESIA · IRAQ
 How does it work? Suppose we owe Bangladesh ninety, and Bangladesh owes us seventy. Then only twenty has to be paid. || 90 − 70 = 20 is paid
 This saves dollars, because less has to move. || SAVES foreign exchange
-They count in Asian Monetary Units. One unit is worth one dollar, one euro or one yen. || ASIAN MONETARY UNIT (AMU): ACU DOLLAR · ACU EURO · ACU YEN, each worth 1 dollar, 1 euro, 1 yen
+They count in Asian Monetary Units, which come in three forms: one ACU dollar equals one US dollar, one ACU euro equals one euro, and one ACU yen equals one yen. || ASIAN MONETARY UNIT (AMU): ACU DOLLAR · ACU EURO · ACU YEN, each worth 1 dollar, 1 euro, 1 yen
 But the euro has been suspended since the first of July twenty sixteen. || ACU EURO: SUSPENDED since 1 JULY 2016
 What is the full form of A-C-U? || ACU? || 6
 Asian Clearing Union. || ASIAN CLEARING UNION
@@ -35,8 +35,8 @@ That covers cross-border clearing between Asian central banks. Now let us move i
 Money becomes scarce this evening. Banks pay more for one night. Then certificates of deposit and commercial papers become costlier too. || CALL, REPO up → CD, CP rates up
 Now the bank itself pays more for its money, so it asks more for loans. The higher cost has now reached the credit market. || → LOAN rates up
 A large company looks at all three. Is a bank loan cheaper, or a commercial paper, or a bond? It takes the cheapest one. So the three prices stay close. || COMPANIES choose: bank LOAN · CP · BOND
-A company bond is priced on top of a government bond. If the government pays seven, a good company pays perhaps seven and three quarters. This extra is the spread. || CORPORATE BOND yield = G-SEC yield + SPREAD: 7% + 0.75% = 7.75%
-Finance companies are part of this chain. They live on bank money. When they get into trouble, the banks feel it. || BANKS ↔ NBFCs: loans, co-lending, securitisation
+A company bond is priced on top of a government bond. If the government pays seven per cent, a good company pays perhaps seven and three quarters per cent, and this extra amount is called the spread. || CORPORATE BOND yield = G-SEC yield + SPREAD: 7% + 0.75% = 7.75%
+Finance companies are also part of this chain because they borrow heavily from banks, so when they get into trouble, the banks feel it right away. || BANKS ↔ NBFCs: loans, co-lending, securitisation
 The same chain reaches land and houses: when prices rise, people can borrow more against the same house as security, pushing prices higher still, and when prices fall, the reverse happens. || ASSET PRICES up → more COLLATERAL → more LOANS, and the reverse
 Finally, this reaches foreign exchange. When American interest rates go up, foreign funds sell Indian shares and buy dollars. The share market and the rupee fall on the same day. || US rates up → foreign funds SELL shares → RUPEE weaker
 Government bonds of ten years pay six and a half per cent. A company's spread is one and a quarter. What does the company pay? || G-Sec 6.5% + spread 1.25% = ? || 9
@@ -80,7 +80,7 @@ Three. A bank fails, and those who lent to it are in trouble too. || 3. COUNTERP
 Four. Pure fear, herd panic, where everyone rushes for safety in gold and dollars just because others are running. || 4. HERD behaviour, FLIGHT TO SAFETY
 The world has seen it often. In nineteen ninety-seven it began in Thailand, the Asian crisis. Fixed rates, and debts in dollars. || 1997: ASIAN FINANCIAL CRISIS, fixed rates + short-term dollar debt
 In two thousand and eight it was houses in America, bought with loans that could not be paid back. || 2008: GLOBAL FINANCIAL CRISIS, US SUBPRIME home loans
-And from twenty ten the debts of some euro countries. || 2010 to 2012: EUROZONE DEBT CRISIS
+And from twenty ten came the crisis over the heavy debts of some euro countries. || 2010 to 2012: EUROZONE DEBT CRISIS
 Which crisis began with American home loans? || US home loans: which crisis? || 6
 The one of two thousand and eight. || 2008
 In a panic, do people sell only bad papers? || Panic: only bad papers sold? || 7

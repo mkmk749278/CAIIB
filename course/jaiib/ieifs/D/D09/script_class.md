@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Wait, do not switch off the television, Rukhmini's company is on it. That small green number at the bottom, that is her.
+N001 · Wait, do not switch off the television, Rukhmini's company is on it. That small green number at the bottom is her company's share price.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -98,7 +98,7 @@ N021 · For the five hundred largest companies you can also choose the same day,
 
 > 1 C: "T+0: OPTIONAL, top 500 companies"
 
-N022 · Before, it took two days.
+N022 · Earlier, settlement took two working days.
 
 > 1 C: "Old: T+2"
 
@@ -202,11 +202,11 @@ N046 · Then the preference share. It has a fixed dividend, and it is paid befor
 
 > 1 C: "PREFERENCE SHARE: FIXED dividend, paid BEFORE equity, normally NO vote"
 
-N047 · There is one exception, and it is asked. If it has got no dividend for two years, it may vote on everything.
+N047 · There is one exception, and it is asked. If no dividend is paid for two years, the preference shareholder may vote on everything.
 
 > 1 C: "Dividend unpaid for 2 YEARS → VOTE on all matters"
 
-N048 · Some of them collect. What was not paid this year must be paid later. These are cumulative.
+N048 · In some preference shares, unpaid dividends add up, so what was not paid this year must be paid later; these are cumulative.
 
 > 1 C: "CUMULATIVE: unpaid dividend is carried forward"
 
@@ -268,7 +268,7 @@ N062 · A new word is the anchor investor. It is a large institution that buys o
 
 > 1 C: "ANCHOR INVESTOR: a qualified institution, buys 1 WORKING DAY BEFORE the issue opens"
 
-N063 · As an anchor holds a ship, it gives others courage. It must take at least ten crore, or two crore in an issue of a small company.
+N063 · Just as an anchor steadies a ship, an anchor investor gives other investors confidence. It must take at least ten crore, or two crore in an issue of a small company.
 
 > 1 C: "At least Rs 10 CRORE · small-company issue: Rs 2 CRORE"
 
@@ -410,7 +410,7 @@ N096 · Arbitrage.
 
 ## From memory
 
-N097 · Now the sound off, and only you. In which order did the exchanges come?
+N097 · Now mute the television, and let us see what you remember. In which order did the exchanges come?
 
 > 1 M: EXCHANGES: BSE 1875 → Calcutta 1908 → OTCEI 1990 → NSE 1992 → GIFT City → SETTLEMENT T+1, T+0 optional → DEMAT: CDSL 16 digits (BSE), NSDL starts with IN (NSE, IDBI, UTI) → BREAKER 10, 15, 20%, both ways → PAPERS: equity votes, preference fixed, 2 years unpaid = vote → WORDS: green shoe 15%, anchor, STT, arbitrage, CAGR · H: 14 s
 

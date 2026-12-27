@@ -38,7 +38,7 @@ Then look at what the company has lent to its sister companies and to other fina
 Let us do one example. Suppose the owned fund is a hundred crore, and eighteen crore is lent to a sister firm. Ten crore stays, the extra eight crore is deducted, so ninety-two crore is left. || 100 − (18 − 10) = Rs 92 CRORE
 And what is the minimum? Ten crore for an investment and credit company, a microfinance company, and a factor, which is a firm that buys unpaid trade bills. || Rs 10 CRORE: ICC, MFI, FACTOR (old ones by 31 March 2027)
 Two crore for a company that only brings lenders and borrowers together on a screen. That is peer to peer lending. And for the account aggregator, which only carries data. || Rs 2 CRORE: P2P (peer-to-peer lending) · ACCOUNT AGGREGATOR
-And three hundred crore for the two infrastructure finance NBFCs, IFC and IDF, that fund roads and power. || Rs 300 CRORE: INFRASTRUCTURE FINANCE COMPANY, INFRASTRUCTURE DEBT FUND
+And three hundred crore for the two infrastructure finance NBFCs, the Infrastructure Finance Company or IFC, and the Infrastructure Debt Fund or IDF, that fund roads and power. || Rs 300 CRORE: INFRASTRUCTURE FINANCE COMPANY, INFRASTRUCTURE DEBT FUND
 The profit is fifty crore. How much must go into the reserve fund at least? || Net profit 50 crore: reserve fund? || 9
 Twenty per cent, so ten crore. || 20% = Rs 10 CRORE
 Owned fund two hundred crore, thirty-five with a sister firm. How much is the net owned fund? || Owned fund 200 · sister firm 35 crore: net? || 16
@@ -64,11 +64,11 @@ The papers must be in a language that she understands. The penalty for late paym
 If she wants to move the loan to another lender, they must answer within twenty-one days. || TRANSFER of the loan: answer in 21 DAYS
 When she has paid everything, she gets her papers back within thirty days. After that every day costs them five thousand rupees. || All paid → papers back in 30 DAYS · then Rs 5,000 A DAY
 And they may call her between eight in the morning and seven in the evening. For microfinance it was nine to six. || CALLS: 8 A.M. to 7 P.M. · microfinance 9 to 6
-Such a code should make the business open and fair, and the customers content. || AIMS: fairness, openness, satisfied customers
+All of these rules form the Fair Practices Code, which is meant to keep the business open and fair and keep customers satisfied. || AIMS: fairness, openness, satisfied customers
 Salma has paid the last instalment. The papers come after thirty-six days. How much must they pay her? || Papers after 36 days: compensation? || 14
 Six days late, five thousand each. Thirty thousand rupees. || 6 × 5,000 = Rs 30,000
 ## When they do not listen
-First she complains to the company itself. If it does not answer in thirty days, or says no, she can go to the Reserve Bank's ombudsman, and this costs nothing. || 1. Complain to the NBFC · 30 DAYS → 2. RBI OMBUDSMAN
+And if the company still refuses to listen, first she complains to the company itself, and if it does not answer in thirty days or says no, she can go to the Reserve Bank's ombudsman free of cost. || 1. Complain to the NBFC · 30 DAYS → 2. RBI OMBUDSMAN
 She has ninety days for this step. || within 90 DAYS after that
 The scheme is new since July twenty twenty-six. || RESERVE BANK - INTEGRATED OMBUDSMAN SCHEME, 2026, from 1 July 2026
 It holds for companies that take deposits, and for those with customers and at least a hundred crore of assets. || NBFCs covered: DEPOSIT-TAKING, or with customers and assets of Rs 100 CRORE and more

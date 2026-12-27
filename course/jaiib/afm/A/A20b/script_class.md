@@ -92,7 +92,7 @@ N019 · Let us be fair to both. What speaks for equal parts? A child can calcula
 
 > 1 C: "STRAIGHT LINE + : simple · reaches ZERO or residual value"
 
-N020 · What speaks against it? The rising burden, and the tax.
+N020 · What goes against straight line? The total yearly cost keeps rising, and income tax law does not accept it for ordinary businesses.
 
 > 1 C: "STRAIGHT LINE − : burden rises with repairs · not for tax"
 
@@ -122,7 +122,7 @@ N026 · Now we go through the street and choose. A lease of ten years. It gives 
 
 > 1 C: "LEASE for fixed years → STRAIGHT LINE"
 
-N027 · A building, a cupboard, a patent. Little repair, even service. Equal parts again.
+N027 · Now take a building, a cupboard, or a patent, a legal right with a fixed life. All three need little repair and give steady use, so use straight line again.
 
 > 1 C: "BUILDING · FURNITURE · PATENT → STRAIGHT LINE"
 
@@ -156,7 +156,7 @@ N034 · Are these two the only methods? No. The accounting standard for fixed as
 
 > 1 C: "AS 10: a VARIETY of methods is allowed"
 
-N035 · It wants only that the method follows the way in which the asset is used up. And it names three. Straight line, diminishing balance, and units of production, where you count what the machine makes.
+N035 · It only asks that the method match how the asset is used up, and it names three: straight line, diminishing balance, which is just another name for written down value, and units of production, where you count what the machine makes.
 
 > 1 C: "AS 10 names: STRAIGHT LINE · DIMINISHING BALANCE · UNITS OF PRODUCTION"
 
@@ -168,7 +168,7 @@ N037 · Three of these get a class of their own next, so do not learn them now.
 
 > 1 C: "(three of them: next class)"
 
-N038 · But one idea is forbidden for machines. This year I sold for ten lakh, so I take more depreciation. Sales depend on prices and on luck, not on the wear of a machine.
+N038 · But one idea is forbidden for machines: revenue-based depreciation, where you say, this year I sold for ten lakh, so I will take more depreciation. Sales depend on prices and luck, not on the wear of a machine.
 
 > 1 C: "NOT allowed by AS 10: depreciation based on REVENUE"
 
@@ -180,7 +180,7 @@ N040 · The revenue-based one.
 
 > 1 C: "REVENUE-based"
 
-N041 · And FIFO, is that a method of depreciation?
+N041 · One quick trap from past papers: you may see the word FIFO in the options, is FIFO a method of depreciation?
 
 > 1 C: "FIFO: a method of depreciation?" · H: 6 s
 
@@ -240,7 +240,7 @@ N054 · Double declining balance.
 
 ## Part of a year
 
-N055 · One quick timing reminder before we finish: Marimuthu's car came on the first of October. How much of the first year does it carry in the accounts?
+N055 · Before our last rule, one quick timing check: Marimuthu's car came on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year does it carry in the accounts?
 
 > 1 C: "Car, 1 OCTOBER, books close 31 MARCH"
 
@@ -266,7 +266,7 @@ N060 · Three.
 
 ## Changing your mind
 
-N061 · After three years Sankari wants to change from one method to the other. May she?
+N061 · One last rule before we practise: after three years, Sankari wants to change from one method to the other. Is she allowed to do that?
 
 > 1 C: "Change of METHOD: allowed?"
 

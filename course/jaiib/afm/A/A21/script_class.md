@@ -76,7 +76,7 @@ N016 · No. A building gets old with time.
 
 > 1 C: "NO"
 
-N017 · Now you, with a bigger one. Twelve lakh, residual value two lakh, capacity one lakh units. In the fourth year it makes eighteen thousand units.
+N017 · Now you try a bigger one. A machine costs twelve lakh, its residual or scrap value is two lakh, and its total capacity is one lakh units. In the fourth year it makes eighteen thousand units.
 
 > 1 C: "12,00,000 · residual 2,00,000 · 1,00,000 units · year 4: 18,000 units"
 
@@ -224,7 +224,7 @@ N052 · So nine lakh times sixteen, divided by two hundred and ten. Sixty-eight 
 
 > 1 C: "9,00,000 × 16 ÷ 210 = Rs 68,571.43"
 
-N053 · Sometimes they ask what is gone in all after three years. Then you add the slices. For ten years, ten plus nine plus eight, twenty-seven out of fifty-five.
+N053 · Sometimes the exam asks for the total depreciation after three years. Then you simply add those slices: for a ten-year life, ten plus nine plus eight gives twenty-seven out of fifty-five.
 
 > 1 C: "Total after 3 of 10 years: (10 + 9 + 8)/55 = 27/55"
 
@@ -270,7 +270,7 @@ N063 · Let us see how it grows. After the first year, thirty thousand two hundr
 
 > 1 C: "End of year 1: 30,211.50"
 
-N064 · In the second year it earns three thousand and twenty-one, and she adds the same amount again. Sixty-three thousand four hundred and forty-four.
+N064 · In the second year it earns about three thousand and twenty-one, and when she adds the same yearly amount again, rounding the paise brings the total to sixty-three thousand four hundred and forty-four.
 
 > 1 C: "+ 3,021.15 + 30,211.50 = 63,444.15"
 
@@ -300,7 +300,7 @@ N070 · Investments that are tied to one purpose like this have a name in the pa
 
 ## Not only for machines
 
-N071 · A sinking fund also serves for debts. Suppose a company has borrowed on debentures and must pay back everything on one day.
+N071 · A sinking fund also helps repay debts. Suppose a company has borrowed through debentures, long-term company bonds, and must pay back everything on one day.
 
 > 1 C: "also to REPAY a debt on one day (debentures)"
 
@@ -308,7 +308,7 @@ N072 · A loan that is paid back in one single sum at the end is called a bullet
 
 > 1 C: "BULLET repayment: the whole principal in ONE sum at the end"
 
-N073 · And if you pay small instalments and then a big rest at the end, that is a balloon repayment.
+N073 · And if you pay small instalments along the way and then one big lump sum at the end, that is a balloon repayment.
 
 > 1 C: "BALLOON repayment: small instalments + a BIG last one"
 
@@ -316,7 +316,7 @@ N074 · For both, a sinking fund makes the last day easy.
 
 > 1 C: "SINKING FUND prepares for that day"
 
-N075 · And if the paper wants the formula, write C for each year's payment, r for the rate, and n for the years: take one plus r to the power n, subtract one, divide that whole result by r, and multiply by C.
+N075 · If the paper asks for the formula for the final fund value, write C for each year's payment, r for the interest rate, and n for the number of years: take one plus r to the power n, subtract one, divide that by r, and multiply by C.
 
 > 1 C: "A = C × [(1 + r)ⁿ − 1] ÷ r"
 

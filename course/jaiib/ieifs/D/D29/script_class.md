@@ -102,7 +102,7 @@ N022 · ICRA does not belong because it rates bonds, and neither do CRISIL or CA
 
 > 1 C: "NOT: ICRA · CRISIL · CARE (rating agencies) · SEBI (regulator)"
 
-N023 · They are called credit information companies. The Reserve Bank registers them, under a law of two thousand five.
+N023 · They are called credit information companies. The Reserve Bank registers them under the Credit Information Companies Act of two thousand five.
 
 > 1 C: "CREDIT INFORMATION COMPANIES: registered by RBI · CREDIT INFORMATION COMPANIES (REGULATION) ACT, 2005"
 
@@ -136,7 +136,7 @@ N030 · Siddiqui's.
 
 ## What must a bank do?
 
-N031 · At first a bank was a member of one company, and another bank of another. So each knew only half.
+N031 · Next, what must banks report and to whom? At first a bank was a member of one company, and another bank of another. So each knew only half.
 
 > 1 C: "OLD: each bank with one company → half a picture"
 
@@ -194,7 +194,7 @@ N044 · Uniform credit reporting format.
 
 ## What can Asif do?
 
-N045 · First, look. Each of the four must give him one full report every year free of charge.
+N045 · Now, what can Asif do if his credit report has a mistake? First, look. Each of the four must give him one full report every year free of charge.
 
 > 1 C: "FREE FULL CREDIT REPORT: once a calendar year from EACH company"
 
@@ -244,7 +244,7 @@ N056 · A hundred rupees.
 
 ## Score or rating?
 
-N057 · Nisar has letters, Asif has a number. Two brothers, and the exam loves to mix them.
+N057 · Finally, let us compare credit rating and credit score side by side. Nisar has letters from a credit rating, while Asif has a number from a credit score, and the exam loves to mix them.
 
 > 1 C: "NISAR: letters ↔ ASIF: number"
 

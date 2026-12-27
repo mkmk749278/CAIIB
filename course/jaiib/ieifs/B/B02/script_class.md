@@ -180,194 +180,198 @@ N040 · Is it so with everything? No. The coarse rice of the poor family. If the
 
 > 1 C: "NORMAL good: income up → demand up · INFERIOR good: income up → demand DOWN"
 
-N041 · Second, the price of other things. If bananas get dearer, people come to Guddi. Bananas and mangoes replace each other, they are substitutes.
+N041 · So every Giffen good is inferior. But not every inferior good is a Giffen good.
+
+> 1 C: "every GIFFEN good is INFERIOR · not every INFERIOR good is GIFFEN"
+
+N042 · Second, the price of other things. If bananas get dearer, people come to Guddi. Bananas and mangoes replace each other, they are substitutes.
 
 > 1 C: "2. RELATED GOODS · SUBSTITUTES: banana dearer → mango demand UP"
 
-N042 · And if petrol gets costlier, fewer cars are sold, because they are used together. Those are complements.
+N043 · And if petrol gets costlier, fewer cars are sold, because they are used together. Those are complements.
 
 > 1 C: "COMPLEMENTS: petrol dearer → car demand DOWN"
 
-N043 · Next come changes in taste, like after the doctor's advice on television, the number of buyers, and what people expect prices to be tomorrow.
+N044 · Next come changes in taste, like after the doctor's advice on television, the number of buyers, and what people expect prices to be tomorrow.
 
 > 1 C: "3. TASTE · 4. POPULATION · 5. EXPECTATIONS"
 
-N044 · Three things happen. Guddi lowers her price. A college opens beside her with two thousand students. And apples become dearer. Which of these does not move the line?
+N045 · Three things happen. Guddi lowers her price. A college opens beside her with two thousand students. And apples become dearer. Which of these does not move the line?
 
 > 1 C: "Own price falls · a college opens · apples dearer: which does NOT shift the curve?" · H: 9 s
 
-N045 · Her own price. With this she only walks along the line.
+N046 · Her own price. With this she only walks along the line.
 
 > 1 C: "OWN PRICE = movement along the curve"
 
-N046 · A clerk is promoted and gets a higher salary. What happens to his demand for inferior rice?
+N047 · A clerk is promoted and gets a higher salary. What happens to his demand for inferior rice?
 
 > 1 C: "Higher salary: demand for an inferior good?" · H: 6 s
 
-N047 · It falls. The line moves to the left.
+N048 · It falls. The line moves to the left.
 
 > 1 C: "Shifts LEFT"
 
 ## How strongly do they react?
 
-N048 · Guddi asks a very sensible question. If I raise my price, how many customers will I lose?
+N049 · Guddi asks a very sensible question. If I raise my price, how many customers will I lose?
 
 > 1 C: "How strongly do buyers react?"
 
-N049 · The answer is a number, the elasticity. You ask, by how many per cent did the quantity change, and by how many per cent the price? And divide the first by the second.
+N050 · The answer is a number, the elasticity. You ask, by how many per cent did the quantity change, and by how many per cent the price? And divide the first by the second.
 
 > 1 C: "PRICE ELASTICITY = % change in QUANTITY ÷ % change in PRICE"
 
-N050 · Yesterday the price went up by ten per cent, from a hundred to a hundred and ten, and the quantity fell by twenty per cent, from fifty kilos to forty. For price elasticity we ignore the minus sign, so twenty divided by ten is two.
+N051 · Yesterday the price went up by ten per cent, from a hundred to a hundred and ten, and the quantity fell by twenty per cent, from fifty kilos to forty. For price elasticity we ignore the minus sign, so twenty divided by ten is two.
 
 > 1 C: "Price 100 → 110 = +10% · quantity 50 → 40 = −20% · 20 ÷ 10 = 2"
 
-N051 · Two is more than one. The customers react strongly, the demand is elastic, like a rubber band.
+N052 · Two is more than one. The customers react strongly, the demand is elastic, like a rubber band.
 
 > 1 C: "More than 1 = ELASTIC (strong reaction)"
 
-N052 · And salt? If salt doubles in price, you still put it into the dal. The quantity hardly moves. This is less than one, inelastic.
+N053 · And salt? If salt doubles in price, you still put it into the dal. The quantity hardly moves. This is less than one, inelastic.
 
 > 1 C: "Less than 1 = INELASTIC, e.g. salt"
 
-N053 · What does that mean for the cash in Guddi's box? When demand is elastic, cutting the price sells so much more that total revenue rises; when demand is inelastic like salt, cutting the price only reduces total revenue.
+N054 · What does that mean for the cash in Guddi's box? When demand is elastic, cutting the price sells so much more that total revenue rises; when demand is inelastic like salt, cutting the price only reduces total revenue.
 
 > 1 C: "ELASTIC: price down → total income UP · INELASTIC: price up → total income UP"
 
-N054 · Now you. The price of umbrellas falls by ten per cent, and four per cent more are sold. How large is the elasticity, and what kind is it?
+N055 · Now you. The price of umbrellas falls by ten per cent, and four per cent more are sold. How large is the elasticity, and what kind is it?
 
 > 1 C: "Price −10%, quantity +4%: elasticity? Which kind?" · H: 12 s
 
-N055 · Four divided by ten is zero point four. Less than one, so it is inelastic.
+N056 · Four divided by ten is zero point four. Less than one, so it is inelastic.
 
 > 1 C: "4 ÷ 10 = 0.4 → INELASTIC"
 
-N056 · Price elasticity has two close cousins. First, income elasticity, where you use income instead of price: above zero means a normal good, and below zero means an inferior good.
+N057 · Price elasticity has two close cousins. First, income elasticity, where you use income instead of price: above zero means a normal good, and below zero means an inferior good.
 
 > 1 C: "INCOME ELASTICITY: positive = NORMAL · above 1 = luxury · negative = INFERIOR"
 
-N057 · Or you take the price of another good, which is called cross elasticity. Tea gets costlier, and more coffee is sold. Plus, so they are substitutes. Petrol gets costlier, and fewer cars are sold. Minus, so they are complements.
+N058 · Or you take the price of another good, which is called cross elasticity. Tea gets costlier, and more coffee is sold. Plus, so they are substitutes. Petrol gets costlier, and fewer cars are sold. Minus, so they are complements.
 
 > 1 C: "CROSS ELASTICITY: PLUS = substitutes · MINUS = complements"
 
-N058 · Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and how are these two goods related?
+N059 · Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and how are these two goods related?
 
 > 1 C: "Petrol +10%, cars −5%: cross elasticity?" · H: 12 s
 
-N059 · Minus zero point five. They are complements.
+N060 · Minus zero point five. They are complements.
 
 > 1 C: "−5 ÷ 10 = −0.5 → COMPLEMENTS"
 
 ## Rourkela, Brahmani Bank
 
-N060 · Now let us step away from Guddi's cart for a quick practice case in Rourkela, where Brahmani Bank is reviewing a shopkeeper's business before raising his limit, Joseph has watched the shop for a week, and Swati wants to know what it means.
+N061 · Now let us step away from Guddi's cart for a quick practice case in Rourkela, where Brahmani Bank is reviewing a shopkeeper's business before raising his limit, Joseph has watched the shop for a week, and Swati wants to know what it means.
 
 > 1 C: "Brahmani Bank, Rourkela"
 
-N061 · When the shop next door raised the price of coffee, our customer sold more tea. How are tea and coffee related?
+N062 · When the shop next door raised the price of coffee, our customer sold more tea. How are tea and coffee related?
 
 > 1 C: "Coffee dearer, more tea sold: they are ...?" · H: 6 s
 
-N062 · Substitutes.
+N063 · Substitutes.
 
 > 1 C: "SUBSTITUTES"
 
-N063 · Since the steel plant pays more, he sells less of the cheapest millet. What kind of good is it?
+N064 · Since the steel plant pays more, he sells less of the cheapest millet. What kind of good is it?
 
 > 1 C: "Wages up, less cheap millet sold: which kind of good?" · H: 6 s
 
-N064 · An inferior one.
+N065 · An inferior one.
 
 > 1 C: "INFERIOR"
 
-N065 · He lowered the price of umbrellas, and sold a few more. Did the line move, or did he walk along it?
+N066 · He lowered the price of umbrellas, and sold a few more. Did the line move, or did he walk along it?
 
 > 1 C: "Own price down, more sold: shift or movement?" · H: 6 s
 
-N066 · He walked along it.
+N067 · He walked along it.
 
 > 1 C: "MOVEMENT along the curve"
 
-N067 · And he wants to sell salt more cheaply, to earn more. What does Swati advise?
+N068 · And he wants to sell salt more cheaply, to earn more. What does Swati advise?
 
 > 1 C: "Cheaper salt, to earn more: good idea?" · H: 8 s
 
-N068 · Not to do it. Salt is inelastic. He would sell hardly any more, and earn less.
+N069 · Not to do it. Salt is inelastic. He would sell hardly any more, and earn less.
 
 > 1 C: "INELASTIC: a lower price means less income"
 
 ## Five questions, the way the paper asks them
 
-N069 · Guddi weighs out five kilos, and with each comes one question. First. What goes on the Y axis of a demand curve, price or quantity?
+N070 · Guddi weighs out five kilos, and with each comes one question. First. What goes on the Y axis of a demand curve, price or quantity?
 
 > 1 C: "1. The Y axis: price or quantity?" · H: 6 s
 
-N070 · The price.
+N071 · The price.
 
 > 1 C: "PRICE"
 
-N071 · Second. What does a demand schedule show?
+N072 · Second. What does a demand schedule show?
 
 > 1 C: "2. A demand schedule shows?" · H: 7 s
 
-N072 · How much is wanted at each price.
+N073 · How much is wanted at each price.
 
 > 1 C: "QUANTITY demanded at each PRICE"
 
-N073 · Third. Who spoke of conspicuous consumption?
+N074 · Third. Who spoke of conspicuous consumption?
 
 > 1 C: "3. Conspicuous consumption: who?" · H: 6 s
 
-N074 · Veblen.
+N075 · Veblen.
 
 > 1 C: "THORSTEIN VEBLEN"
 
-N075 · Fourth. A person buys fewer things at a higher price for two reasons. What are the two effects called?
+N076 · Fourth. A person buys fewer things at a higher price for two reasons. What are the two effects called?
 
 > 1 C: "4. The two effects?" · H: 7 s
 
-N076 · Substitution effect and income effect.
+N077 · Substitution effect and income effect.
 
 > 1 C: "SUBSTITUTION · INCOME"
 
-N077 · Fifth. Income goes up, taste changes, the price of the good itself falls. Which of these is only a movement along the curve?
+N078 · Fifth. Income goes up, taste changes, the price of the good itself falls. Which of these is only a movement along the curve?
 
 > 1 C: "5. Income up · taste changes · own price falls: which is only a MOVEMENT?" · H: 7 s
 
-N078 · The good's own price.
+N079 · The good's own price.
 
 > 1 C: "OWN PRICE"
 
 ## From memory
 
-N079 · The basket is almost empty. Say it with the mango. Why is the second one worth less, and what does the line look like that comes from it?
+N080 · The basket is almost empty. Say it with the mango. Why is the second one worth less, and what does the line look like that comes from it?
 
 > 1 M: THE SECOND MANGO → less joy each time → DEMAND: schedule, curve goes down · price on Y → WHY: substitution + income effect → EXCEPTIONS: Giffen (poor) · Veblen (show) · expectations → MOVE on the line: own price · SHIFT: income, related goods, taste, population, expectations → ELASTICITY: % quantity ÷ % price · H: 12 s
 
-N080 · Each further one gives less joy. So people buy more only at a lower price, and the line goes down.
+N081 · Each further one gives less joy. So people buy more only at a lower price, and the line goes down.
 
 > 1 C: "DIMINISHING UTILITY → DOWNWARD curve"
 
-N081 · Who is Giffen, and who is Veblen?
+N082 · Who is Giffen, and who is Veblen?
 
 > 1 C: "Giffen? Veblen?" · H: 8 s
 
-N082 · Giffen is the cheap staple of the poor. Veblen is the luxury that is bought for show.
+N083 · Giffen is the cheap staple of the poor. Veblen is the luxury that is bought for show.
 
 > 1 C: "GIFFEN: poor · VEBLEN: show"
 
-N083 · And how do you calculate the price elasticity?
+N084 · And how do you calculate the price elasticity?
 
 > 1 C: "Price elasticity?" · H: 8 s
 
-N084 · Per cent of the quantity, divided by per cent of the price.
+N085 · Per cent of the quantity, divided by per cent of the price.
 
 > 1 C: "% quantity ÷ % price"
 
-N085 · So far we have looked only at the buyers. But when mangoes cost more, somebody else gets busy at four in the morning. What do the farmers do when the price goes up? And at which price do the two sides meet in the end?
+N086 · So far we have looked only at the buyers. But when mangoes cost more, somebody else gets busy at four in the morning. What do the farmers do when the price goes up? And at which price do the two sides meet in the end?
 
 > 1 C: "Price up: what do the FARMERS do? Where do both sides meet?"
 
-N086 · Guddi gives you the last mango for free. You know what it is worth to you now.
+N087 · Guddi gives you the last mango for free. You know what it is worth to you now.
 
 > 1 C: "The last mango"

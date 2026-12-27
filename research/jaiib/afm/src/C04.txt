@@ -20,7 +20,7 @@ And the difference, three lakh, is her net working capital. || NET WORKING CAPIT
 Keep these two apart. The ratio divides, the working capital subtracts. || ÷ ratio · − working capital
 Current assets fifty thousand, current liabilities twenty thousand. The current ratio? || 50,000 ÷ 20,000 = ? || 8
 Two point five. || 2.5 : 1
-Another question gives you a stock as well. Assets one lakh fifty thousand, liabilities seventy-five thousand, inventory thirty-five thousand. The current ratio? || 1,50,000 · 75,000 · inventory 35,000: CURRENT ratio? || 9
+Another question gives you the stock figure as well. Current assets one lakh fifty thousand, current liabilities seventy-five thousand, inventory thirty-five thousand. The current ratio? || 1,50,000 · 75,000 · inventory 35,000: CURRENT ratio? || 9
 Two. The stock is already inside, so you do not touch it. || 1,50,000 ÷ 75,000 = 2 : 1
 ## The acid test
 Now Zakira takes the jars out. Stock one lakh eighty thousand. And also what Sankari has paid ahead, the insurance, twenty thousand. You cannot get that back by Monday either. || − STOCK 1,80,000 − PREPAID EXPENSES 20,000
@@ -30,7 +30,7 @@ One point three three. || QUICK RATIO = 1.33 : 1
 This is the quick ratio. It has two more names, liquid ratio and acid test ratio. || QUICK = LIQUID = ACID TEST ratio
 Goldsmiths drop acid on a ring to see if it is real. This is the drop of acid on a balance sheet. || the drop of ACID
 And here one to one is enough. For each rupee of debt one rupee that comes quickly. || norm 1 : 1
-What is another name of the acid test ratio? || ACID TEST ratio: another name? || 6
+What is another name for the acid test ratio? || ACID TEST ratio: another name? || 6
 Quick ratio. || QUICK (LIQUID) RATIO
 Which two things do you take out? || current assets minus WHAT? || 7
 Stock and prepaid expenses. || STOCK · PREPAID EXPENSES
@@ -38,19 +38,19 @@ Try this one. Current assets two lakh fifty thousand, stock seventy thousand, pr
 One point seven. || 1,70,000 ÷ 1,00,000 = 1.7 : 1
 And if the question names advance tax as well, take that out too. One lakh twenty thousand, minus stock twenty thousand, minus advance tax five thousand, minus prepaid five thousand. Liabilities ninety thousand. What is the quick ratio? || 1,20,000 − 20,000 − 5,000 − 5,000 · liabilities 90,000: QUICK? || 13
 One to one. || 90,000 ÷ 90,000 = 1 : 1
-With no stock at all, two lakh and eighty thousand. What is the quick ratio? || assets 2,00,000 · liabilities 80,000 · NO stock: QUICK? || 9
+With no stock at all, current assets are two lakh, and current liabilities are eighty thousand. What is the quick ratio? || assets 2,00,000 · liabilities 80,000 · NO stock: QUICK? || 9
 Two point five, the same as the current ratio. || 2.5 : 1
 ## What the two tell each other
 Put the two side by side, and a story comes out. Current two point five, quick only zero point six. What is wrong in this shop? || CURRENT 2.5 · QUICK 0.6: what is wrong? || 9
 Too much stock. The shed is full, and the drawer is empty. || STOCK piled up
-A question from the paper. Last year three and two, this year three and one. The current assets have not changed. What has grown? || CURRENT 3 → 3 · QUICK 2 → 1: what has GROWN? || 9
+A question from the paper. Last year the current ratio was three and the quick ratio was two; this year they are three and one. The current assets have not changed. What has grown? || CURRENT 3 → 3 · QUICK 2 → 1: what has GROWN? || 9
 The stock. || STOCK (or prepaid expenses)
 So a high current ratio is not always good news. It can be old jars that nobody wants. || a HIGH current ratio may hide SLOW stock or OLD debtors
 Which of the two is the stricter test? || which is STRICTER? || 6
 The quick ratio. || QUICK
 ## The gap is the stock
 Now the trick that solves half of all the sums. Take the current ratio and subtract the quick ratio. What lies between them? || CURRENT − QUICK = ? || 7
-Only the stock. So the gap, times the liabilities, gives you the stock. || (CURRENT − QUICK) × CURRENT LIABILITIES = STOCK
+Only the stock, when there are no prepaid expenses. So the gap, times the current liabilities, gives you the stock. || (CURRENT − QUICK) × CURRENT LIABILITIES = STOCK
 Try it. Current three point five, quick two, stock twenty-four thousand. The gap is one point five. || CURRENT 3.5 · QUICK 2 · STOCK 24,000 → gap 1.5
 Then the liabilities are twenty-four thousand divided by one point five. How much? || LIABILITIES = 24,000 ÷ 1.5 = ? || 10
 Sixteen thousand. || Rs 16,000
@@ -73,14 +73,14 @@ And the assets? || CURRENT ASSETS = 2.5 × 40,000 = ? || 8
 One lakh. || Rs 1,00,000
 And the last form. Ratio one point three three, liabilities fifteen thousand. One point three three is four thirds. What is the working capital? || CURRENT RATIO 1.33 (= 4/3) · LIABILITIES 15,000: WORKING CAPITAL? || 13
 Five thousand. The assets are twenty thousand. || 20,000 − 15,000 = Rs 5,000
-If you type one point three three, you get four thousand nine hundred and fifty. Take the option that lies next to it. || with 1.33: 4,950 → choose the nearest option
+If you type one point three three, you get four thousand nine hundred and fifty. Pick the option closest to it. || with 1.33: 4,950 → choose the nearest option
 ## How can she make it better?
 Sankari looks at her figures and asks, what can I do? The paper asks the same, and very often. || how to IMPROVE the current ratio?
 Bring long-term money in. A new share, or a loan for seven years. The cash rises, and the short debts stay. || + LONG-TERM funds: equity, long-term loan
 Sell a machine that you do not need. Leave the profit in the business. || sell idle FIXED ASSETS · RETAIN profit
-And there is a third way that surprises people. Pay a debt. || pay off CREDITORS?
+And there is another way that surprises people. Pay a short-term debt. || pay off CREDITORS?
 Say she has two lakh of assets and one lakh of debts, two to one. She pays fifty thousand to the dealer. || 2,00,000 : 1,00,000 = 2 → pays 50,000
-Now one lakh fifty thousand stand against fifty thousand. What is the ratio? || 1,50,000 ÷ 50,000 = ? || 8
+Now one lakh fifty thousand stands against fifty thousand. What is the ratio? || 1,50,000 ÷ 50,000 = ? || 8
 Three. It went up. || 3 : 1 ↑
 And the working capital? Before one lakh, afterwards one lakh. Unchanged. || WORKING CAPITAL: 1,00,000 → 1,00,000: unchanged
 But this works only if the ratio was above one. If it was below, paying makes it worse. || ratio above 1: rises · below 1: FALLS · exactly 1: stays

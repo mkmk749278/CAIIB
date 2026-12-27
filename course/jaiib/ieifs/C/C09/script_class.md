@@ -60,7 +60,7 @@ N012 · It also looks after the debt of the government, and sells its bonds.
 
 > 1 C: "Manages the PUBLIC DEBT"
 
-N013 · A bank opens a branch in a village. Has that anything to do with section seventeen? One old paper made it sound so. It has not. A branch comes from the other law, the Banking Regulation Act.
+N013 · Suppose a bank opens a branch in a village. Does that come under section seventeen? One old paper made it sound like it does, but no, branch permission comes under the other law, the Banking Regulation Act.
 
 > 1 C: "New branch of a bank: Section 23 of the BANKING REGULATION ACT, not Section 17"
 
@@ -94,7 +94,7 @@ N020 · It may not lend against land and houses. A central bank must get its mon
 
 > 1 C: "NO loans on IMMOVABLE PROPERTY"
 
-N021 · It may not sign a trade bill that is payable after three months; if the Reserve Bank promises to pay, it must be payable at once.
+N021 · It may not accept or sign a trade bill that is payable later, like after three months; if the Reserve Bank promises to pay a bill, it must be payable immediately on demand.
 
 > 1 C: "NO drawing or accepting BILLS payable otherwise than ON DEMAND"
 
@@ -220,7 +220,7 @@ N050 · A for aim, B for board, and N for not reached. That is my little memory 
 
 > 1 C: "A = aim · B = board · N = not reached"
 
-N051 · Just before the MPC chapter, the same act also lets the Reserve Bank regulate derivatives, contracts whose value depends on something else, like next month's dollar price.
+N051 · One quick note on this same part of the act: just before the MPC chapter, the law also gives the Reserve Bank power to regulate derivatives, which are contracts whose value depends on something else, like next month's dollar price.
 
 > 1 C: "CHAPTER III-D: DERIVATIVES (45U), directions (45W)"
 
@@ -292,7 +292,7 @@ N067 · The western.
 
 ## The two rooms once more
 
-N068 · Now let us look at the Reserve Bank's balance sheet. You already know the Issue Department holds gold and securities, let us see what it owes on the other side.
+N068 · That covers the sections and schedules of the act. Now let us look at the Reserve Bank's balance sheet: you already know the Issue Department holds gold and securities, so let us see what it owes on the other side.
 
 > 1 C: "RBI's balance sheet: two departments"
 
@@ -300,7 +300,7 @@ N069 · What it owes are the notes themselves, because every currency note is a 
 
 > 1 C: "ISSUE DEPARTMENT owes: NOTES"
 
-N070 · In the other room, the Banking Department, it owes the deposits of the banks and the governments, and there is its small capital.
+N070 · In the other room, the Banking Department, it owes the deposits kept by banks and governments, along with its small capital owed to the government as owner.
 
 > 1 C: "BANKING DEPARTMENT owes: DEPOSITS of banks and governments, capital, reserves"
 

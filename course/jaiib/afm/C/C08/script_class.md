@@ -94,7 +94,7 @@ N020 · Some questions begin with the profit before interest and tax. Then you w
 
 > 1 C: "EBIT → − INTEREST → − TAX → − PREFERENCE DIVIDEND"
 
-N021 · Five lakh. A loan of one lakh at twenty per cent.
+N021 · Suppose profit before interest and tax is five lakh, and the company has a loan of one lakh at twenty per cent interest.
 
 > 1 C: "EBIT 5,00,000 · LOAN 1,00,000 at 20%"
 
@@ -152,7 +152,7 @@ N034 · Two lakh twenty-five thousand. The weighted average.
 
 > 1 C: "2,25,000"
 
-N035 · Net income twenty lakh, preference dividend one lakh. Nineteen lakh divided by that?
+N035 · Suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. Take a moment to divide nineteen lakh by two lakh twenty-five thousand.
 
 > 1 C: "19,00,000 ÷ 2,25,000 = ?" · H: 12 s
 
@@ -182,7 +182,7 @@ N041 · That gives four rupees forty-five.
 
 > 1 C: "A: EPS Rs 4.45"
 
-N042 · B comes out at three rupees thirteen on the same way. So which one is better for the shareholder?
+N042 · Working through the same steps, company B comes out at three rupees thirteen per share. So which one is better for the shareholder?
 
 > 1 C: "B: EPS Rs 3.13 → better per SHARE?" · H: 7 s
 
@@ -278,7 +278,7 @@ N064 · Two point five per cent. The dividend yield.
 
 > 1 C: "2.5%"
 
-N065 · Below stands the market price, and not the ten rupees that are printed on the share.
+N065 · In the denominator you always use the market price, not the ten-rupee face value printed on the share.
 
 > 1 C: "÷ MARKET PRICE, not FACE VALUE"
 
@@ -308,7 +308,7 @@ N071 · Nothing. It stays the same.
 
 > 1 C: "UNCHANGED"
 
-N072 · But the earnings must now be shared among three times as many shares. So they fall.
+N072 · The company's total profit is unchanged, but it must now be shared among three times as many shares, so earnings per share falls.
 
 > 1 C: "EPS: falls, more shares"
 

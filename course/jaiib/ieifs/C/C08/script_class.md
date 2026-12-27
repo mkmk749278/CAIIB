@@ -100,7 +100,7 @@ N021 · It begins with the two rupee note. A note of a thousand would be allowed
 
 > 1 C: "2 · 5 · 10 · 20 · 50 · 100 · 500 · 1,000 · 5,000 · 10,000"
 
-N022 · Three sections of the Reserve Bank of India Act are often mixed up in exam tables: section twenty makes it RBI's duty to do the Central Government's banking, section twenty-one gives it the exclusive right to do it, and section twenty-two covers issuing notes.
+N022 · Do not mix up three nearby sections of the RBI Act. Section twenty makes Central Government banking RBI's duty, section twenty-one gives RBI the exclusive right to do it, and section twenty-two covers issuing notes.
 
 > 1 C: "SECTION 20: duty to do Government business · 21: right to do it · 22: NOTES"
 
@@ -212,7 +212,7 @@ N047 · The Central Government, when the board of the Reserve Bank recommends it
 
 ## Rules that our branch lives by
 
-N048 · The box is empty, so let us quickly run through a few everyday branch rules from this same chapter, starting from our counter and working outward.
+N048 · The box is empty, so before we finish, here is a quick checklist of other branch rules from this chapter, do not try to swallow all of them at once, just listen for the key numbers.
 
 > 1 C: "Rules for the branch"
 
@@ -244,7 +244,7 @@ N055 · Out of that nine per cent, seven per cent must be core capital called Ti
 
 > 1 C: "TIER 1: 7% · COMMON EQUITY TIER 1 (CET1): 5.5%"
 
-N056 · Then, not all eggs in one basket. One borrower may get at most a fifth of the bank's Tier one capital, and a group that belongs together a quarter.
+N056 · Next, do not put all eggs in one basket. A single borrower can get at most twenty per cent, one-fifth, of the bank's Tier one capital, and a connected group of borrowers can get at most twenty-five per cent, one-quarter.
 
 > 1 C: "LARGE EXPOSURES: one borrower 20% · connected group 25% of TIER 1 CAPITAL"
 
@@ -264,7 +264,7 @@ N060 · How does the Reserve Bank see if banks reach everybody? It counts, once 
 
 > 1 C: "FINANCIAL INCLUSION INDEX (FI-Index): RBI, every July, 0 to 100, no base year"
 
-N061 · And who sits on our own board? At least fifty-one per cent of the directors must have learned something that a bank needs, law, farming, accounts.
+N061 · And who sits on our own board? At least fifty-one per cent of the directors must have special knowledge useful to a bank, such as law, farming, or accounts.
 
 > 1 C: "BANK'S BOARD: at least 51% with special knowledge or experience"
 

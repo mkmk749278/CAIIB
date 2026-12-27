@@ -52,6 +52,7 @@ Only one thing makes her walk on the line, the price of the mango itself. If the
 But then a doctor says on television that mangoes are good for the heart. The price is the same, and still she sells twice as much. The whole line has moved to the right. || Something ELSE changes → the whole curve SHIFTS
 What can move the line? Income first. If people earn more, they buy more fruit. || SHIFT: 1. INCOME
 Is it so with everything? No. The coarse rice of the poor family. If they earn more, they buy less of it, and take a better one. Such a thing is called inferior. || NORMAL good: income up → demand up · INFERIOR good: income up → demand DOWN
+So every Giffen good is inferior. But not every inferior good is a Giffen good. || every GIFFEN good is INFERIOR · not every INFERIOR good is GIFFEN
 Second, the price of other things. If bananas get dearer, people come to Guddi. Bananas and mangoes replace each other, they are substitutes. || 2. RELATED GOODS · SUBSTITUTES: banana dearer → mango demand UP
 And if petrol gets costlier, fewer cars are sold, because they are used together. Those are complements. || COMPLEMENTS: petrol dearer → car demand DOWN
 Next come changes in taste, like after the doctor's advice on television, the number of buyers, and what people expect prices to be tomorrow. || 3. TASTE · 4. POPULATION · 5. EXPECTATIONS

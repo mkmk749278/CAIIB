@@ -20,7 +20,7 @@ If the question says total debt, then you take the short debts too. Read it twic
 What stands on the top of this fraction? || DEBT-EQUITY: the NUMERATOR? || 6
 Long-term debt. || LONG-TERM DEBT
 And what does a high ratio tell you? || a HIGH debt-equity ratio means? || 7
-Much borrowed money, and more risk. || HIGH LEVERAGE, higher financial RISK
+Heavy borrowing, and higher risk. || HIGH LEVERAGE, higher financial RISK
 The paper often hides the long-term debt. Total assets ten lakh, current liabilities five lakh, equity two lakh. What is left is the long-term debt. || TOTAL 10,00,000 − current liabilities 5,00,000 − equity 2,00,000 = ?
 What is the debt-equity ratio? || DEBT-EQUITY? || 13
 One point five. Three lakh divided by two lakh. || 3,00,000 ÷ 2,00,000 = 1.5 : 1
@@ -29,7 +29,7 @@ The debt ratio takes another bottom. Total debt, divided by all assets. For Sank
 Debts five lakh, assets ten lakh. What is the debt ratio? || 5,00,000 ÷ 10,00,000 = ? || 7
 Zero point five, or fifty per cent. || 0.5 = 50%
 And see what happens here. Half is borrowed, half is her own. So debt to equity is one to one, but the debt ratio is one half. The same house, two numbers. || DEBT-EQUITY 1 : 1 = DEBT RATIO 50%
-The bank likes a third one, and it has an ugly name. T-O-L by T-N-W. All that you owe to others, divided by the tangible net worth. || TOL / TNW = TOTAL OUTSIDE LIABILITIES ÷ TANGIBLE NET WORTH
+The bank likes a third one, and it has an ugly name. T-O-L by T-N-W, Total Outside Liabilities divided by Tangible Net Worth, meaning all that you owe to others divided by tangible net worth. || TOL / TNW = TOTAL OUTSIDE LIABILITIES ÷ TANGIBLE NET WORTH
 Net worth you know, the share capital plus the reserves, minus the old losses. || NET WORTH = CAPITAL + RESERVES − accumulated LOSSES, fictitious assets
 Tangible means, what you can touch. So goodwill and patents go out too. || TANGIBLE: also − GOODWILL, PATENTS, TRADEMARKS
 Capital five hundred, reserves two hundred and fifty, old losses fifty. The net worth? || 500 + 250 − 50 = ? || 8
@@ -48,7 +48,7 @@ Up. || ↑
 And if she puts in two lakh of her own? || brings in own EQUITY: DEBT RATIO up or down? || 6
 Down. || ↓
 ## Long things, long money
-One more picture from the same page. Sankari's shed and machine, six lakh. Her long money is five plus four, nine lakh. || FIXED ASSETS 6 · LONG-TERM FUNDS 5 + 4 = 9 lakh
+One more ratio from the same balance sheet: the fixed assets to long-term funds ratio. Sankari's shed and machine are six lakh, and her long-term funds are five plus four, nine lakh. || FIXED ASSETS 6 · LONG-TERM FUNDS 5 + 4 = 9 lakh
 Fixed assets divided by long-term funds. || FIXED ASSETS RATIO = NET FIXED ASSETS ÷ LONG-TERM FUNDS
 Six divided by nine? || 6 ÷ 9 = ? || 8
 Zero point six seven. || 0.67
@@ -58,18 +58,18 @@ Then he has bought walls with money that he must give back in ninety days. || sh
 What is his net working capital then, positive or negative? || his NET WORKING CAPITAL: + or −? || 8
 Negative. || NEGATIVE
 ## Can she carry it?
-Now the second question. How much there is, that we know. But how heavy is it in a year? || each YEAR: interest and instalment
+Now for the second question. We know how much debt she has, but how heavy is the yearly repayment? || each YEAR: interest and instalment
 First only the interest. Sankari earns two lakh forty thousand before interest and tax. The interest is sixty thousand. || EBIT 2,40,000 · INTEREST 60,000
 How many times can she pay it? || 2,40,000 ÷ 60,000 = ? || 8
 Four times. || INTEREST COVERAGE RATIO = 4 times
 Interest coverage. Take the profit before interest and tax, never the one after tax. For interest is paid before the tax comes. || INTEREST COVERAGE = EBIT ÷ INTEREST · not PAT
-But we also want the loan itself back. Seventy thousand a year. For this there is the ratio that a term lender loves best. || + PRINCIPAL 70,000 a year
+But we also want the loan principal itself back, seventy thousand a year. For this there is the ratio that a term lender loves best. || + PRINCIPAL 70,000 a year
 Debt service coverage, DSCR. On top, all the cash that is there for us. What is left after tax, one lakh fifty thousand. || DSCR: top: PROFIT AFTER TAX 1,50,000
 Plus the depreciation, fifty thousand, for that never left the house. Plus the interest, sixty thousand, for that is just what we are asking about. || + DEPRECIATION 50,000 + INTEREST 60,000 = 2,60,000
 Below, what she has to pay. Interest and principal. Sixty and seventy thousand. || bottom: INTEREST 60,000 + PRINCIPAL 70,000 = 1,30,000
 Now divide. How much? || DSCR = 2,60,000 ÷ 1,30,000 = ? || 9
 Two. She has two rupees for each one that is due. || DSCR = 2.0
-Under one, the money does not reach. Just over one is thin. Banks usually like to see one and a quarter to one and a half, or more. || below 1: NOT enough · banks usually want 1.25 to 1.5 and more
+Below one, the cash is not enough. Just over one is thin. Banks usually like to see one and a quarter to one and a half, or more. || below 1: NOT enough · banks usually want 1.25 to 1.5 and more
 What do you add to the profit after tax on the top? || DSCR numerator = PAT + ? + ? || 10
 Depreciation and interest. || + DEPRECIATION + INTEREST
 And what must never be missing below? || DSCR denominator = INTEREST + ? || 7
@@ -77,11 +77,11 @@ The instalment of the principal. || + PRINCIPAL
 A road company. Profit after tax four point five crore, depreciation one point five, interest one point two, principal one point eight. || PAT 4.5 · depreciation 1.5 · interest 1.2 · principal 1.8 crore
 The debt service coverage? || DSCR? || 15
 Two point four. Seven point two divided by three. || 7.2 ÷ 3.0 = 2.4
-Sometimes they give you the profit before interest and tax. Then take the tax off and add the depreciation. || given EBIT: EBIT − TAX + DEPRECIATION
-Twelve lakh, minus three lakh tax, plus two lakh depreciation. The instalments of a year are seven lakh. || 12 − 3 + 2 = 11 lakh · yearly EMIs 7 lakh
+Sometimes they give you the profit before interest and tax. Since interest is already inside it, just take the tax off and add the depreciation. || given EBIT: EBIT − TAX + DEPRECIATION
+Twelve lakh, minus three lakh tax, plus two lakh depreciation. The total debt service for the year is seven lakh. || 12 − 3 + 2 = 11 lakh · yearly EMIs 7 lakh
 The ratio? || 11 ÷ 7 = ? || 10
 One point five seven. || 1.57
-And if the question gives nothing but five lakh and four lakh, then divide just those. One point two five. || only EBIT 5,00,000 and repayment 4,00,000 → 1.25: satisfactory
+And if the question simply gives cash available of five lakh and total debt service of four lakh, then divide just those. One point two five. || only EBIT 5,00,000 and repayment 4,00,000 → 1.25: satisfactory
 ## Uthukottai, Kortalaiyar Bank
 Now let us test you near the border of Andhra, where the mango trucks change their drivers. At Kortalaiyar Bank in Uthukottai, Glory decides, and Imran prepares the figures. || Kortalaiyar Bank, Uthukottai
 A juice factory. Profit after tax eight lakh, depreciation four, interest three, principal seven. || PAT 8 · depreciation 4 · interest 3 · principal 7 lakh

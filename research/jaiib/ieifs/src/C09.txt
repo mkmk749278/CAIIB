@@ -20,7 +20,7 @@ It may buy and sell foreign money and government paper. It may lend to banks and
 And on a bad day, when no bank wants to lend and trade stands still, it may even buy the bills of the merchants directly. That is section eighteen, for emergencies. || SECTION 18: emergency, DIRECT DISCOUNT
 Then it is the banker of the government. The Central Government must bring all its money there, and it gets no interest for it. For the States it is by agreement, but in fact they do it too. || BANKER to the CENTRAL GOVERNMENT (Sections 20, 21) · STATES by AGREEMENT (21A)
 It also looks after the debt of the government, and sells its bonds. || Manages the PUBLIC DEBT
-A bank opens a branch in a village. Has that anything to do with section seventeen? One old paper made it sound so. It has not. A branch comes from the other law, the Banking Regulation Act. || New branch of a bank: Section 23 of the BANKING REGULATION ACT, not Section 17
+Suppose a bank opens a branch in a village. Does that come under section seventeen? One old paper made it sound like it does, but no, branch permission comes under the other law, the Banking Regulation Act. || New branch of a bank: Section 23 of the BANKING REGULATION ACT, not Section 17
 What does section seventeen cover? || Section 17 is about? || 7
 The business that the Reserve Bank may do. || BUSINESS RBI MAY TRANSACT
 Does it pay interest on the money that the government keeps there? || Interest on government deposits? || 6
@@ -29,7 +29,7 @@ No. || NO
 Section nineteen is the other list, and here is the umpire again. No trade. No share in a factory, a shop or any firm. || SECTION 19: PROHIBITED business · NO TRADE, no interest in any commercial or industrial undertaking
 It may not buy the shares of a bank or a company. || NO buying of SHARES of banks or companies
 It may not lend against land and houses. A central bank must get its money back quickly, and a house does not sell in a day. || NO loans on IMMOVABLE PROPERTY
-It may not sign a trade bill that is payable after three months; if the Reserve Bank promises to pay, it must be payable at once. || NO drawing or accepting BILLS payable otherwise than ON DEMAND
+It may not accept or sign a trade bill that is payable later, like after three months; if the Reserve Bank promises to pay a bill, it must be payable immediately on demand. || NO drawing or accepting BILLS payable otherwise than ON DEMAND
 And no interest on current accounts. || NO interest on current accounts and ordinary deposits
 What do all these have in common? Its money must never be stuck, and it must never have a favourite. || Why? Never stuck, never with a favourite
 Taking deposits, buying a merchant's bill, lending on a house, selling dollars. Which one may the Reserve Bank not do? || Taking deposits · rediscounting bills · lending on a house · selling dollars: which is PROHIBITED? || 9
@@ -62,7 +62,7 @@ The certificate of registration, and its own funds. || CERTIFICATE OF REGISTRATI
 The Monetary Policy Committee, with its six chairs, is in this law too, under chapter three F. Three sections of it are asked in the exam. || CHAPTER III-F: monetary policy
 Forty-five ZA, the inflation target, which the government sets every five years. Forty-five ZB, the committee. And forty-five ZN, the letter, if the target was missed. || 45ZA: TARGET · 45ZB: COMMITTEE · 45ZN: FAILURE, the report
 A for aim, B for board, and N for not reached. That is my little memory trick, use it if it helps. || A = aim · B = board · N = not reached
-Just before the MPC chapter, the same act also lets the Reserve Bank regulate derivatives, contracts whose value depends on something else, like next month's dollar price. || CHAPTER III-D: DERIVATIVES (45U), directions (45W)
+One quick note on this same part of the act: just before the MPC chapter, the law also gives the Reserve Bank power to regulate derivatives, which are contracts whose value depends on something else, like next month's dollar price. || CHAPTER III-D: DERIVATIVES (45U), directions (45W)
 Under which section must the Reserve Bank explain why it has missed the target? || Missed target, report to the government: Section? || 8
 Forty-five ZN. || 45ZN
 Before we move to the end of the act, watch out for two common exam traps: this law does not contain the Banking Regulation Act, because they are two separate laws. || RBI ACT and BANKING REGULATION ACT: TWO separate laws
@@ -81,9 +81,9 @@ The banks. || SCHEDULED BANKS
 Which area does Madhya Pradesh belong to? || Madhya Pradesh: which area? || 6
 The western. || WESTERN
 ## The two rooms once more
-Now let us look at the Reserve Bank's balance sheet. You already know the Issue Department holds gold and securities, let us see what it owes on the other side. || RBI's balance sheet: two departments
+That covers the sections and schedules of the act. Now let us look at the Reserve Bank's balance sheet: you already know the Issue Department holds gold and securities, so let us see what it owes on the other side. || RBI's balance sheet: two departments
 What it owes are the notes themselves, because every currency note is a written promise by the Reserve Bank to pay the bearer. || ISSUE DEPARTMENT owes: NOTES
-In the other room, the Banking Department, it owes the deposits of the banks and the governments, and there is its small capital. || BANKING DEPARTMENT owes: DEPOSITS of banks and governments, capital, reserves
+In the other room, the Banking Department, it owes the deposits kept by banks and governments, along with its small capital owed to the government as owner. || BANKING DEPARTMENT owes: DEPOSITS of banks and governments, capital, reserves
 And what does it own there? Its loans, its investments and the bills it has bought. || BANKING DEPARTMENT owns: LOANS, INVESTMENTS, BILLS
 The money that our bank keeps with the Reserve Bank for the CRR. Does the Reserve Bank own it, or owe it? || Our CRR money: does RBI own it or owe it? || 8
 It owes it to us. || LIABILITY of RBI

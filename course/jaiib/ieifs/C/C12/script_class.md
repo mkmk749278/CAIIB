@@ -116,284 +116,312 @@ N025 · It also helped set up the Management Development Institute near Delhi, t
 
 > 1 C: "IFCI founded: MDI · ICRA · TFCI · RGVN"
 
-N026 · In nineteen ninety-three it was turned into an ordinary company, so that it could collect money in the market by itself.
+N026 · A fourth one belongs to this list, Rashtriya Gramin Vikas Nidhi, for poor villages.
+
+> 1 C: "also RGVN, RASHTRIYA GRAMIN VIKAS NIDHI, 1990"
+
+N027 · And if somebody builds a new plant, for example a solar park, what does it offer him? Long loans for equipment. In the paper, equipment finance.
+
+> 1 C: "NEW PROJECT, RENEWABLE ENERGY: EQUIPMENT FINANCE, EQUIPMENT CREDIT"
+
+N028 · In nineteen ninety-three it was turned into an ordinary company, so that it could collect money in the market by itself.
 
 > 1 C: "1993: a COMPANY under the Companies Act, to raise money freely"
 
-N027 · Later it was in trouble, and the government bought more than half of it. So since twenty fifteen it is a government company.
+N029 · Later it was in trouble, and the government bought more than half of it. So since twenty fifteen it is a government company.
 
 > 1 C: "2015: GOVERNMENT COMPANY (51%)"
 
-N028 · Which was the first DFI in India, and in which year?
+N030 · Which was the first DFI in India, and in which year?
 
 > 1 C: "First DFI? Year?" · H: 6 s
 
-N029 · IFCI, nineteen forty-eight.
+N031 · IFCI, nineteen forty-eight.
 
 > 1 C: "IFCI · 1948"
 
 ## The one from Washington
 
-N030 · The second one had a godmother. In nineteen fifty-five the World Bank said, India also needs a house for private industry. Together with the government and Indian firms, ICICI, the Industrial Credit and Investment Corporation of India, was born.
+N032 · The second one had a godmother. In nineteen fifty-five the World Bank said, India also needs a house for private industry. Together with the government and Indian firms, ICICI, the Industrial Credit and Investment Corporation of India, was born.
 
 > 1 C: "1955: ICICI, INDUSTRIAL CREDIT AND INVESTMENT CORPORATION OF INDIA · WORLD BANK + Government + industry"
 
-N031 · Its work was to finance private factories.
+N033 · Its work was to finance private factories.
 
 > 1 C: "For PRIVATE industry"
 
-N032 · In nineteen ninety-nine it did something that no Indian house of this kind had done. It was listed on the New York Stock Exchange. No other finance house in Asia had done so before, outside Japan.
+N034 · In nineteen ninety-nine it did something that no Indian house of this kind had done. It was listed on the New York Stock Exchange. No other finance house in Asia had done so before, outside Japan.
 
 > 1 C: "1999: first Indian DFI on the NEW YORK STOCK EXCHANGE (first Asian outside Japan)"
 
-N033 · And in two thousand two it did something that sounds unusual: the parent company merged into its own subsidiary: ICICI became part of ICICI Bank.
+N035 · And in two thousand two it did something that sounds unusual: the parent company merged into its own subsidiary: ICICI became part of ICICI Bank.
 
 > 1 C: "2002: ICICI merged INTO ICICI BANK"
 
-N034 · Usually the large one swallows the small one. When the parent goes into the child, it is a reverse merger.
+N036 · Usually the large one swallows the small one. When the parent goes into the child, it is a reverse merger.
 
 > 1 C: "REVERSE MERGER: the parent merges into its subsidiary"
 
-N035 · Who stood behind the birth of ICICI, the Reserve Bank, the World Bank or the IMF?
+N037 · Who stood behind the birth of ICICI, the Reserve Bank, the World Bank or the IMF?
 
 > 1 C: "Behind ICICI: RBI, World Bank or IMF?" · H: 7 s
 
-N036 · The World Bank.
+N038 · The World Bank.
 
 > 1 C: "WORLD BANK"
 
 ## The big brother
 
-N037 · The third came in nineteen sixty-four. IDBI, the Industrial Development Bank of India. At first it belonged to the Reserve Bank.
+N039 · The third came in nineteen sixty-four. IDBI, the Industrial Development Bank of India. At first it belonged to the Reserve Bank.
 
 > 1 C: "1964: IDBI, INDUSTRIAL DEVELOPMENT BANK OF INDIA · owned by RBI"
 
-N038 · It was meant to lead all the others. It brought them to one table, it refinanced them and the banks, and it gave technical advice.
+N040 · It was meant to lead all the others. It brought them to one table, it refinanced them and the banks, and it gave technical advice.
 
 > 1 C: "APEX: coordinated other DFIs · refinance · technical help"
 
-N039 · In nineteen seventy-six it went over to the government.
+N041 · In nineteen seventy-six it went over to the government.
 
 > 1 C: "1976: from RBI to the GOVERNMENT"
 
-N040 · In the same year it began the soft loan scheme for five old industries, so that they could buy new machines. Cement, cotton, jute, sugar and engineering.
+N042 · In the same year it began the soft loan scheme for five old industries, so that they could buy new machines. Cement, cotton, jute, sugar and engineering.
 
 > 1 C: "SOFT LOAN SCHEME, 1976: CEMENT · COTTON TEXTILES · JUTE · SUGAR · ENGINEERING"
 
-N041 · Then it became a bank as well. The old act ended in October two thousand four.
+N043 · Then it became a bank as well. The old act ended in October two thousand four.
 
 > 1 C: "IDBI Act repealed from 1 OCTOBER 2004 → IDBI BANK"
 
-N042 · And today? LIC bought fifty-one per cent of it. So since January twenty nineteen the Reserve Bank counts it as a private sector bank.
+N044 · And today? LIC bought fifty-one per cent of it. So since January twenty nineteen the Reserve Bank counts it as a private sector bank.
 
 > 1 C: "Since 21 January 2019: PRIVATE SECTOR BANK (LIC took 51%)"
 
-N043 · Many officers still say, IDBI is a government bank. In the exam that costs you the mark.
+N045 · Many officers still say, IDBI is a government bank. In the exam that costs you the mark.
 
 > 1 C: "Old: public sector bank"
 
-N044 · Put them in order. IDBI, IFCI, ICICI. Who was first, second and third?
+N046 · Put them in order. IDBI, IFCI, ICICI. Who was first, second and third?
 
 > 1 C: "IDBI · IFCI · ICICI: in order of birth?" · H: 8 s
 
-N045 · IFCI in forty-eight, ICICI in fifty-five, IDBI in sixty-four.
+N047 · IFCI in forty-eight, ICICI in fifty-five, IDBI in sixty-four.
 
 > 1 C: "IFCI 1948 → ICICI 1955 → IDBI 1964"
 
-N046 · Coffee, cotton, jute, sugar. Which one was not in the soft loan scheme?
+N048 · And after them the others. EXIM Bank and NABARD in eighty-two, and SIDBI in nineteen ninety.
+
+> 1 C: "then: EXIM BANK and NABARD 1982 → SIDBI 1990"
+
+N049 · Coffee, cotton, jute, sugar. Which one was not in the soft loan scheme?
 
 > 1 C: "Coffee · cotton · jute · sugar: which is NOT in the Soft Loan Scheme?" · H: 7 s
 
-N047 · Coffee.
+N050 · Coffee.
 
 > 1 C: "COFFEE"
 
 ## Why did they become banks?
 
-N048 · For forty years this worked well. Then in the nineties the ground shifted.
+N051 · For forty years this worked well. Then in the nineties the ground shifted.
 
 > 1 C: "The 1990s"
 
-N049 · Until then the government had given them cheap money. Now it stopped. Many of their loans went bad. And the banks began to give long loans too, with cheap deposits behind them.
+N052 · Until then the government had given them cheap money. Now it stopped. Many of their loans went bad. And the banks began to give long loans too, with cheap deposits behind them.
 
 > 1 C: "Cheap money STOPPED · BAD LOANS rose · BANKS competed"
 
-N050 · A house without cheap money cannot lend cheaply. So the question came up, why two kinds of houses?
+N053 · A house without cheap money cannot lend cheaply. So the question came up, why two kinds of houses?
 
 > 1 C: "Why two kinds?"
 
-N051 · In nineteen ninety-eight a working group under Mr Khan answered. Bring them together, step by step, into one house that does everything. That is a universal bank.
+N054 · In nineteen ninety-eight a working group under Mr Khan answered. Bring them together, step by step, into one house that does everything. That is a universal bank.
 
 > 1 C: "KHAN WORKING GROUP, 1998 → UNIVERSAL BANKING: DFIs and banks move together"
 
-N052 · ICICI was the first that did it, and IDBI came after.
+N055 · Its long name speaks of harmonising the role of these institutions and the banks. And whoever changes over must then also keep the cash and liquidity ratios, step by step.
+
+> 1 C: ""HARMONISING THE ROLE AND OPERATIONS OF DFIs AND BANKS" · then CRR and SLR too"
+
+N056 · ICICI was the first that did it, and IDBI came after.
 
 > 1 C: "1st: ICICI (2002) · then IDBI (2004)"
 
-N053 · Watch out for one trap here: Raghuram Rajan also led a committee ten years later, in two thousand eight, on broader financial sector reforms, not on turning DFIs into universal banks.
+N057 · Whoever wants to open a new universal bank today needs one thousand crore of capital.
+
+> 1 C: "NEW UNIVERSAL BANK: Rs 1,000 CRORE"
+
+N058 · Watch out for one trap here: Raghuram Rajan also led a committee ten years later, in two thousand eight, on broader financial sector reforms, not on turning DFIs into universal banks.
 
 > 1 C: "NOT the Raghuram Rajan Committee (2008)"
 
-N054 · Which group brought the idea of universal banks?
+N059 · Which group brought the idea of universal banks?
 
 > 1 C: "Universal banking: which group?" · H: 6 s
 
-N055 · The Khan working group.
+N060 · The Khan working group.
 
 > 1 C: "KHAN WORKING GROUP"
 
-N056 · And which DFI became a universal bank first?
+N061 · And which DFI became a universal bank first?
 
 > 1 C: "First DFI to become a universal bank?" · H: 6 s
 
-N057 · ICICI.
+N062 · ICICI.
 
 > 1 C: "ICICI"
 
 ## Who is left?
 
-N058 · So were they all gone? No. The big factories have found their banks. But farms, small firms, houses, exports and roads still need long money.
+N063 · So were they all gone? No. The big factories have found their banks. But farms, small firms, houses, exports and roads still need long money.
 
 > 1 C: "Long money is still needed"
 
-N059 · Today five of them stand under the Reserve Bank. They are called all India financial institutions.
+N064 · Today five of them stand under the Reserve Bank. They are called all India financial institutions.
 
 > 1 C: "5 ALL INDIA FINANCIAL INSTITUTIONS (AIFIs), regulated by RBI"
 
-N060 · Listen carefully to all five names: NABARD for villages, SIDBI for small firms, NHB for housing, EXIM Bank for foreign trade, and the youngest, set up in twenty twenty-one, NaBFID for roads and power.
+N065 · Listen carefully to all five names: NABARD for villages, SIDBI for small firms, NHB for housing, EXIM Bank for foreign trade, and the youngest, set up in twenty twenty-one, NaBFID for roads and power.
 
 > 1 C: "NABARD · SIDBI · NHB · EXIM BANK · NaBFID (2021)"
 
-N061 · Three of them, NABARD, SIDBI, and NHB, mostly give refinance, while EXIM Bank and NaBFID mostly lend directly.
+N066 · Three of them, NABARD, SIDBI, and NHB, mostly give refinance, while EXIM Bank and NaBFID mostly lend directly.
 
 > 1 C: "REFINANCE: NABARD, SIDBI, NHB · DIRECT: EXIM Bank, NaBFID"
 
-N062 · IFCI, ICICI, and IDBI are no longer among those five, and watch out for UTI too, it is a mutual fund that exams often drop in as a trap.
+N067 · In their time IDBI and ICICI gave refinance for industry too, before they became banks.
+
+> 1 C: "earlier also: IDBI, ICICI: refinance for INDUSTRY"
+
+N068 · And in the States there are smaller houses, the State financial corporations and the State industrial development corporations.
+
+> 1 C: "STATE LEVEL: SFCs, SIDCs"
+
+N069 · IFCI, ICICI, and IDBI are no longer among those five, and watch out for UTI too, it is a mutual fund that exams often drop in as a trap.
 
 > 1 C: "NOT AIFIs today: IFCI, ICICI, IDBI, UTI"
 
-N063 · At the state level, State Financial Corporations have been funding smaller state industries since nineteen fifty-one.
+N070 · At the state level, State Financial Corporations have been funding smaller state industries since nineteen fifty-one.
 
 > 1 C: "STATES: STATE FINANCIAL CORPORATIONS (SFCs), 1951"
 
-N064 · State Bank, SEBI, SIDBI, a regional rural bank. Which one is a DFI?
+N071 · State Bank, SEBI, SIDBI, a regional rural bank. Which one is a DFI?
 
 > 1 C: "SBI · SEBI · SIDBI · RRB: which is a DFI?" · H: 7 s
 
-N065 · SIDBI.
+N072 · SIDBI.
 
 > 1 C: "SIDBI"
 
-N066 · How many all India financial institutions are there today?
+N073 · How many all India financial institutions are there today?
 
 > 1 C: "AIFIs today?" · H: 6 s
 
-N067 · Five.
+N074 · Five.
 
 > 1 C: "5"
 
 ## Ichalkaranji, Warna Commercial Bank
 
-N068 · Now let us test what we learned with four branch questions: in Ichalkaranji, where they weave cotton, Warna Commercial Bank serves the looms, and Sameena brings four papers to Rohan right after his tea.
+N075 · Now let us test what we learned with four branch questions: in Ichalkaranji, where they weave cotton, Warna Commercial Bank serves the looms, and Sameena brings four papers to Rohan right after his tea.
 
 > 1 C: "Warna Commercial Bank, Ichalkaranji"
 
-N069 · A mill needs forty crore for new looms, over fifteen years, and at first it will earn little. What is better about a DFI than about us?
+N076 · A mill needs forty crore for new looms, over fifteen years, and at first it will earn little. What is better about a DFI than about us?
 
 > 1 C: "40 crore, 15 years, little income at first: why a DFI?" · H: 9 s
 
-N070 · It gives long money, and it can wait.
+N077 · It gives long money, and it can wait.
 
 > 1 C: "LONG-TERM money that can wait"
 
-N071 · The old owner says, in seventy-six we got a cheap loan for cotton mills. From which institution was that?
+N078 · The old owner says, in seventy-six we got a cheap loan for cotton mills. From which institution was that?
 
 > 1 C: "Cheap loan for cotton mills, 1976: from?" · H: 7 s
 
-N072 · From IDBI, by the soft loan scheme.
+N079 · From IDBI, by the soft loan scheme.
 
 > 1 C: "IDBI, SOFT LOAN SCHEME"
 
-N073 · Our own bank has lent too little to farmers this year. Where must the missing part go?
+N080 · Our own bank has lent too little to farmers this year. Where must the missing part go?
 
 > 1 C: "Too little lent to farmers: the missing part goes?" · H: 8 s
 
-N074 · Into the rural infrastructure fund, RIDF, with NABARD.
+N081 · Into the rural infrastructure fund, RIDF, with NABARD.
 
 > 1 C: "RIDF, with NABARD"
 
-N075 · Suppose an exam question lists IFCI, IDBI, UTI and SIDBI. Which one of them is still one of the five?
+N082 · Suppose an exam question lists IFCI, IDBI, UTI and SIDBI. Which one of them is still one of the five?
 
 > 1 C: "IFCI · IDBI · UTI · SIDBI: which is an AIFI today?" · H: 7 s
 
-N076 · Only SIDBI.
+N083 · Only SIDBI.
 
 > 1 C: "SIDBI"
 
 ## Five questions, the way the paper asks them
 
-N077 · Put the mango plant by the window, it needs light. And here are five quick questions. First. Which DFI was not founded by the Reserve Bank, IDBI or IFCI?
+N084 · Put the mango plant by the window, it needs light. And here are five quick questions. First. Which DFI was not founded by the Reserve Bank, IDBI or IFCI?
 
 > 1 C: "1. NOT founded by RBI: IDBI or IFCI?" · H: 6 s
 
-N078 · IFCI.
+N085 · IFCI.
 
 > 1 C: "IFCI"
 
-N079 · Second. A parent company merges into its own subsidiary. What is this called?
+N086 · Second. A parent company merges into its own subsidiary. What is this called?
 
 > 1 C: "2. Parent merges into its subsidiary?" · H: 6 s
 
-N080 · A reverse merger.
+N087 · A reverse merger.
 
 > 1 C: "REVERSE MERGER"
 
-N081 · Third. Which Indian DFI was the first on the stock exchange of New York?
+N088 · Third. Which Indian DFI was the first on the stock exchange of New York?
 
 > 1 C: "3. First on the New York Stock Exchange?" · H: 6 s
 
-N082 · ICICI.
+N089 · ICICI.
 
 > 1 C: "ICICI, 1999"
 
-N083 · Fourth. What kind of bank is IDBI Bank today, public or private?
+N090 · Fourth. What kind of bank is IDBI Bank today, public or private?
 
 > 1 C: "4. IDBI Bank today: public or private?" · H: 6 s
 
-N084 · Private.
+N091 · Private.
 
 > 1 C: "PRIVATE SECTOR, since 2019"
 
-N085 · Fifth. World Bank, bonds, savings accounts. Where does a DFI not get its money?
+N092 · Fifth. World Bank, bonds, savings accounts. Where does a DFI not get its money?
 
 > 1 C: "5. World Bank · bonds · savings accounts: NOT a source for a DFI?" · H: 7 s
 
-N086 · From savings accounts.
+N093 · From savings accounts.
 
 > 1 C: "SAVINGS ACCOUNTS"
 
 ## From memory
 
-N087 · On the pot you can write the years with chalk. Which three old houses belong to which years?
+N094 · On the pot you can write the years with chalk. Which three old houses belong to which years?
 
 > 1 M: LONG MONEY → WHY: banks short, market weak → DOES: long loans, refinance, advice, backward areas → OLD: IFCI 1948 · ICICI 1955, World Bank · IDBI 1964 → 1990s: cheap money gone → Khan, universal banks: ICICI 2002, IDBI 2004 → TODAY 5: NABARD, SIDBI, NHB, EXIM, NaBFID · H: 12 s
 
-N088 · IFCI in forty-eight, ICICI in fifty-five, IDBI in sixty-four.
+N095 · IFCI in forty-eight, ICICI in fifty-five, IDBI in sixty-four.
 
 > 1 C: "1948 · 1955 · 1964"
 
-N089 · And the five of today?
+N096 · And the five of today?
 
 > 1 C: "Today's five?" · H: 9 s
 
-N090 · NABARD, SIDBI, NHB, EXIM Bank and NaBFID.
+N097 · NABARD, SIDBI, NHB, EXIM Bank and NaBFID.
 
 > 1 C: "NABARD · SIDBI · NHB · EXIM BANK · NaBFID"
 
-N091 · Four crates stand on platform two. A welding machine for a workshop, soya oil for Dubai, seed for a village, and doors for a new house. Behind each crate stands one of these houses.
+N098 · Four crates stand on platform two. A welding machine for a workshop, soya oil for Dubai, seed for a village, and doors for a new house. Behind each crate stands one of these houses.
 
 > 1 C: "Welding machine · oil for Dubai · seed · doors: which house stands behind each?"
 
-N092 · Which one is it, and who owns them? Go now, and water the plant when you come in. I always forget it.
+N099 · Which one is it, and who owns them? Go now, and water the plant when you come in. I always forget it.
 
 > 1 C: "Which one? Who owns it?"

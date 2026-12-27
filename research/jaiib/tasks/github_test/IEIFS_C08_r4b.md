@@ -78,7 +78,7 @@ The largest one in your purse today is five hundred. But how large could it be? 
 
 It begins with the two rupee note. A note of a thousand would be allowed too, and one of five thousand, even if you never see them.
 
-Three sections of the Reserve Bank of India Act are often mixed up in exam tables: section twenty makes it RBI's duty to do the Central Government's banking, section twenty-one gives it the exclusive right to do it, and section twenty-two covers issuing notes.
+Do not mix up three nearby sections of the RBI Act. Section twenty makes Central Government banking RBI's duty, section twenty-one gives RBI the exclusive right to do it, and section twenty-two covers issuing notes.
 
 What is the largest note that the law allows? (pause 6 seconds)
 
@@ -130,7 +130,7 @@ Who can declare that a note is no longer money? (pause 7 seconds)
 
 The Central Government, when the board of the Reserve Bank recommends it.
 
-The box is empty, so let us quickly run through a few everyday branch rules from this same chapter, starting from our counter and working outward.
+The box is empty, so before we finish, here is a quick checklist of other branch rules from this chapter, do not try to swallow all of them at once, just listen for the key numbers.
 
 First the door itself. Next month there is a fair, and we want to stand there with a table for ten days. Must we ask the Reserve Bank?
 
@@ -146,7 +146,7 @@ On top comes a cushion of two and a half. So eleven and a half in all.
 
 Out of that nine per cent, seven per cent must be core capital called Tier one, and within Tier one, five and a half per cent must be pure equity shares.
 
-Then, not all eggs in one basket. One borrower may get at most a fifth of the bank's Tier one capital, and a group that belongs together a quarter.
+Next, do not put all eggs in one basket. A single borrower can get at most twenty per cent, one-fifth, of the bank's Tier one capital, and a connected group of borrowers can get at most twenty-five per cent, one-quarter.
 
 Then a loan on which nothing has come in for ninety days. It is a non-performing asset.
 
@@ -156,7 +156,7 @@ Buying shares in another company is limited too. Thirty per cent of that company
 
 How does the Reserve Bank see if banks reach everybody? It counts, once a year in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred.
 
-And who sits on our own board? At least fifty-one per cent of the directors must have learned something that a bank needs, law, farming, accounts.
+And who sits on our own board? At least fifty-one per cent of the directors must have special knowledge useful to a bank, such as law, farming, or accounts.
 
 A non-executive director, who is not a whole-time employee, may serve for eight years in a row, and in a co-operative bank for ten.
 

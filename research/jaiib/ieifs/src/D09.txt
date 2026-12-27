@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for D09.
 ===
 ## Opening
-Wait, do not switch off the television, Rukhmini's company is on it. That small green number at the bottom, that is her. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Wait, do not switch off the television, Rukhmini's company is on it. That small green number at the bottom is her company's share price. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 She bought ten more on Friday, and asked whether they were hers on the same evening. No. They came on Monday, the next working day. || Bought on FRIDAY → hers on MONDAY
 And her second question was, what stops the market when everybody runs to the door? There is a switch for it. You will see it today. || Everybody sells: what stops it? CIRCUIT BREAKER
 First the old houses in which this happens, then the clock, the switch, the papers that hang in the shop window, and some words that the exam loves. || 1. The exchanges 2. Settlement and demat 3. Circuit breakers 4. The papers 5. Words of the market
@@ -30,7 +30,7 @@ Calcutta. || CALCUTTA, 1908
 ## The clock and the account
 You buy today. The share is yours on the next working day, and the seller has his money. This is T plus one. || SETTLEMENT: T+1, next WORKING day
 For the five hundred largest companies you can also choose the same day, T plus zero. You can, you need not. || T+0: OPTIONAL, top 500 companies
-Before, it took two days. || Old: T+2
+Earlier, settlement took two working days. || Old: T+2
 And where does the share lie? Not in a cupboard. It is an entry in a demat account, at one of two depositories. || DEMAT ACCOUNT at a DEPOSITORY
 The older one is NSDL, National Securities Depository Limited, started in nineteen ninety-six. It was promoted by IDBI, UTI and NSE. || NSDL, 1996: promoted by IDBI, UTI and NSE
 The other is CDSL, promoted by BSE. || CDSL: promoted by BSE
@@ -57,8 +57,8 @@ Not before the next trading day. || NEXT TRADING DAY
 Which papers can you buy on the exchange? First the equity share. You are an owner, you vote, and you get a dividend if there is one. || EQUITY SHARE: OWNER, VOTE, dividend not fixed
 If the company is closed, you are the last one to get something. || Paid LAST on winding up
 Then the preference share. It has a fixed dividend, and it is paid before the equity shares. But normally it has no vote. || PREFERENCE SHARE: FIXED dividend, paid BEFORE equity, normally NO vote
-There is one exception, and it is asked. If it has got no dividend for two years, it may vote on everything. || Dividend unpaid for 2 YEARS → VOTE on all matters
-Some of them collect. What was not paid this year must be paid later. These are cumulative. || CUMULATIVE: unpaid dividend is carried forward
+There is one exception, and it is asked. If no dividend is paid for two years, the preference shareholder may vote on everything. || Dividend unpaid for 2 YEARS → VOTE on all matters
+In some preference shares, unpaid dividends add up, so what was not paid this year must be paid later; these are cumulative. || CUMULATIVE: unpaid dividend is carried forward
 The debenture you know. A lender, not an owner. || DEBENTURE: CREDITOR, fixed interest
 And there are baskets. An ETF is an Exchange Traded Fund, a basket of shares that you buy like one share. A REIT is a Real Estate Investment Trust, a basket of office buildings. And an InvIT is an Infrastructure Investment Trust, a basket of roads and power lines. || ETF = EXCHANGE TRADED FUND · REIT = REAL ESTATE INVESTMENT TRUST · InvIT = INFRASTRUCTURE INVESTMENT TRUST
 You can also buy bonus shares, given free to owners, and rights shares, offered first to existing owners, once they are listed, but not a treasury bill, because that belongs to the money market. || Rights and bonus shares: tradable · T-bill, CP, CD: MONEY market
@@ -74,7 +74,7 @@ The cost is eighteen thousand two hundred, the sale twenty thousand. A gain of o
 ## Words that the exam loves
 You had the green shoe in the last class. Up to fifteen per cent of extra shares, to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more. || GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION
 A new word is the anchor investor. It is a large institution that buys one working day before the public offer opens. || ANCHOR INVESTOR: a qualified institution, buys 1 WORKING DAY BEFORE the issue opens
-As an anchor holds a ship, it gives others courage. It must take at least ten crore, or two crore in an issue of a small company. || At least Rs 10 CRORE · small-company issue: Rs 2 CRORE
+Just as an anchor steadies a ship, an anchor investor gives other investors confidence. It must take at least ten crore, or two crore in an issue of a small company. || At least Rs 10 CRORE · small-company issue: Rs 2 CRORE
 When you buy or sell a share on the exchange, a small tax is charged, the securities transaction tax. It is a direct tax. || SECURITIES TRANSACTION TAX (STT): DIRECT tax on trades on an exchange
 The spot price is the price for delivery now. || SPOT PRICE: price for immediate delivery
 A share costs a hundred in Mumbai and a hundred and two elsewhere at the same second. Somebody buys here and sells there. This is arbitrage, a gain without risk, and it brings the prices together. || ARBITRAGE: buy and sell at the same time in two markets, no risk, prices come TOGETHER
@@ -111,7 +111,7 @@ Fifteen per cent of the issue. || 15%
 Fifth. What do we call a gain without risk from two prices at the same time? || 5. Riskless gain from two prices? || 7
 Arbitrage. || ARBITRAGE
 ## From memory
-Now the sound off, and only you. In which order did the exchanges come? || M: EXCHANGES: BSE 1875 → Calcutta 1908 → OTCEI 1990 → NSE 1992 → GIFT City → SETTLEMENT T+1, T+0 optional → DEMAT: CDSL 16 digits (BSE), NSDL starts with IN (NSE, IDBI, UTI) → BREAKER 10, 15, 20%, both ways → PAPERS: equity votes, preference fixed, 2 years unpaid = vote → WORDS: green shoe 15%, anchor, STT, arbitrage, CAGR || 14
+Now mute the television, and let us see what you remember. In which order did the exchanges come? || M: EXCHANGES: BSE 1875 → Calcutta 1908 → OTCEI 1990 → NSE 1992 → GIFT City → SETTLEMENT T+1, T+0 optional → DEMAT: CDSL 16 digits (BSE), NSDL starts with IN (NSE, IDBI, UTI) → BREAKER 10, 15, 20%, both ways → PAPERS: equity votes, preference fixed, 2 years unpaid = vote → WORDS: green shoe 15%, anchor, STT, arbitrage, CAGR || 14
 BSE, Calcutta, the Over the Counter Exchange, NSE, GIFT City. || 1875 · 1908 · 1990 · 1992 · 2016 and 2017
 And the three steps of the circuit breaker? || Circuit breaker? || 6
 Ten, fifteen and twenty per cent. || 10 · 15 · 20
