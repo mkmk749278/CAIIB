@@ -1,6 +1,6 @@
 # A07 · "How Wide Is the Wobble: Standard Deviation, Variance, and Coefficient of Variation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7 / 9 / 8, mended, heard again · 27 Dec 2026, r9: 7 / 8 / 9 / 9, mended, heard again · second listen before recording, 27 Dec 2026, r10: 7 / 7 / 9 / 8, mended, heard again · r11: 7 / 7 / 9 / 8, combined spread and standard error now worked before they are asked, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7 / 9 / 8, mended, heard again · 27 Dec 2026, r9: 7 / 8 / 9 / 9, mended, heard again · second listen before recording, 27 Dec 2026, r10: 7 / 7 / 9 / 8, mended, heard again · r11: 7 / 7 / 9 / 8, combined spread and standard error now worked before they are asked, heard again · second listen before recording, 27 Dec 2026, r12 (Gemini 1): 9 / 9 / 9 / 9, passed; four small edits in: ready to record
 - Syllabus: A3.10. Facts with opened sources: `gemini_ABM_SCRIPT_A07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vedavati Bank, Kadapa: Prakash, Meenakshi, Arvind, Jyoti.
@@ -104,7 +104,7 @@ N023 · One quick exam-hall habit: check whether the question says population, c
 
 > 1 N: "Exam check: 'population / census' → ÷ N · 'sample' → ÷ (n − 1)"
 
-N024 · Also watch a fast one-tap question that has appeared in a past exam: if the question already hands you the variance — say population variance equals sixty-four — do not re-square anything. Standard deviation is simply the square root of variance, so press the square-root key once on sixty-four, you have eight, and you are done.
+N024 · Also watch a fast one-tap question that has appeared in a past exam: if the question already hands you the variance — say population variance equals sixty-four — do not re-square anything. Standard deviation is simply the square root of variance, so press the square-root key once on sixty-four, and you get eight.
 
 > 1 N: "Given Variance → press √ once to get SD · Given SD → multiply SD × SD to get Variance"
 
@@ -176,7 +176,7 @@ N040 · Let us check row by row. Total frequency N is ten. The mean is two hundr
 
 ## Part 3: Zero Spread, Shifting Every Number, and Scaling Every Number
 
-N041 · Before Alka settles Kalpana's Lucknow-versus-Kanpur puzzle, let us see how spread reacts when a bank gives a flat bonus or scales up every branch target — three fast rules that earn easy exam marks.
+N041 · Before Alka returns to Kalpana's Lucknow-versus-Kanpur puzzle, we have three quick spread tools to add, starting with how spread reacts when a bank gives a flat bonus or scales up every branch target.
 
 > 1 S: Origin-Shift & Scale-Stretch Bar diagram
 
@@ -286,7 +286,7 @@ N056 · Remember what CV measures: it measures variation, or wobble. So a lower 
 
 > 1 G: "Lower CV = more consistent → Kanpur (10%) is steadier than Lucknow (15%) ✓"
 
-N056a · Watch one change of wording. Some papers ask for the coefficient of standard deviation, and not the coefficient of variation. It is the same division, only without the hundred. For Lucknow it is zero point one five.
+N056a · Watch one change of wording. Some papers ask for the coefficient of standard deviation, and not the coefficient of variation. It is the same division, just without multiplying by one hundred. For Lucknow it is zero point one five.
 
 > 1 B: "Coefficient of SD = SD ÷ mean = 0.15 · CV = 0.15 × 100 = 15 %"
 
@@ -332,7 +332,7 @@ N066 · Question one comes from Meenakshi's recovery comparison. Kadapa's North 
 
 > 1 C: Case Q1 "North: Mean ₹50L, SD ₹9L · South: Mean ₹75L, SD ₹12L → Find both CVs & steadier wing" · H: 30 s
 
-N067 · For North Wing: nine divided by fifty equals zero point one eight, times one hundred gives eighteen per cent. For South Wing: twelve divided by seventy-five equals zero point one six, times one hundred gives sixteen per cent. Because sixteen per cent is lower than eighteen per cent, South Wing is more consistent. The near miss is picking North Wing merely because its raw standard deviation of nine lakh is smaller than twelve lakh.
+N067 · For North Wing: nine divided by fifty equals zero point one eight, times one hundred gives eighteen per cent. For South Wing: twelve divided by seventy-five equals zero point one six, times one hundred gives sixteen per cent. Because sixteen per cent is lower than eighteen per cent, South Wing is more consistent. The common trap is picking North Wing merely because its raw standard deviation of nine lakh is smaller than twelve lakh.
 
 > 1 G: "North CV = 18% · South CV = 16% → South Wing is more consistent (lower CV) ✓"
 
