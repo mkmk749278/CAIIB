@@ -213,4 +213,12 @@ const CARDS = [
   ['B01', 'Same reset day, two different benchmarks. Same day, two different maturities. Which risks?', 'Basis risk. Yield curve risk.'],
   ['B01', 'Legal, strategic and reputational risk: which one is inside Basel’s operational risk?', 'Only legal risk.'],
   ['B01', 'Which investments make up the trading book for capital today?', 'Only HFT. AFS is in the banking book.'],
+
+  ['B02', 'Capacity, appetite and tolerance: one line each?', 'Capacity: what the bank can carry. Appetite: what it chooses. Tolerance: how far it may drift.'],
+  ['B02', 'RMCB and RMC: who sits in each?', 'RMCB: the Board’s committee, mostly non-executive directors, at least once a quarter. RMC: executives, led by the CEO.'],
+  ['B02', 'The CRO reports to the MD and CEO. Who still meets the CRO alone, and how often?', 'The RMCB, at least once a quarter, without the MD.'],
+  ['B02', 'Can a CRO also be the chief financial officer, or carry a deposit target?', 'No to both. No dual hatting and no business targets.'],
+  ['B02', 'The three lines of defence: who stands on each?', 'The business owns the risk. The risk function and compliance challenge. Audit assures the Board.'],
+  ['B02', 'COSO 2004 and COSO 2017: the counts?', '2004: four objectives, eight components. 2017: five components, twenty principles.'],
+  ['B02', 'Only the exchange rate moves in a test. Then many things move in one story. Names?', 'Sensitivity test. Scenario test.'],
 ];
