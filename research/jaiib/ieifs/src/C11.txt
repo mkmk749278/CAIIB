@@ -1,0 +1,100 @@
+# C11 · "The visitor with the thin file" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C3.5 (licence, branches, unclaimed deposits, returns, inspection, directions, supersession, moratorium, co-operative banks).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Visitor: Mr Raghuvanshi (inspector). Case: Sindh River Co-operative Bank, Datia: Ritu, Balwant.
+- Greeting / goodbye: fresh for C11.
+===
+## Opening
+Straighten the chairs, he is already at the door. The gentleman with the thin file is Mr Raghuvanshi from the Reserve Bank, and he has not told us that he is coming. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+May he do that? Yes. The Reserve Bank gives a bank its licence, it may look into every book, and it may take the licence away. || RBI: gives the LICENCE · INSPECTS · may CANCEL
+And the first thing he asks for are my three old accounts. So today we follow a bank through its life. Its birth, its yearly duties, a visit, an illness, and the operation. || 1. Licence 2. Yearly duties 3. Inspection 4. When a bank falls ill 5. Co-operative banks
+## The licence
+Nobody may do banking in India without a licence from the Reserve Bank. This is section twenty-two, and fifteen past questions come from it. || SECTION 22: NO BANKING WITHOUT A LICENCE from RBI
+What does the Reserve Bank ask before it gives one? The first question is the most important. Can you pay back every depositor, today's and tomorrow's, in full, when he comes? || 1. Able to PAY ALL DEPOSITORS in full, present and future
+Then, are you doing nothing that harms them? Are the people at the top honest? || 2. Affairs NOT HARMFUL to depositors · 3. MANAGEMENT of good character
+Do you have enough capital, and can you earn enough? And is the bank good for the public? || 4. ADEQUATE CAPITAL and earning prospects · 5. PUBLIC INTEREST
+And when can it be taken away? If the bank stops banking in India. Or if it breaks a condition of the licence. Or if one of those first questions can no longer be answered with yes. || CANCELLED, if it STOPS banking in India · BREAKS a condition · no longer MEETS the licensing conditions
+Is a year with a loss a reason? By itself, no. The paper likes to put it among the reasons. || A loss in one year alone: NOT a ground
+A bank also needs permission for each new branch. And for moving a branch to another town. Across the street in the same town, it may move without asking. || SECTION 23: permission for a NEW BRANCH, or moving it to ANOTHER town
+Stopping the business, breaking a condition, a smaller profit than last year. For which one is the licence not cancelled? || Stops business · breaks a condition · smaller profit: which is NOT a ground? || 9
+For the smaller profit. || SMALLER PROFIT
+What is the first thing the Reserve Bank wants to be sure of? || First licensing condition? || 7
+That the depositors can be paid in full. || DEPOSITORS CAN BE PAID IN FULL
+## The accounts that nobody touches
+Mr Raghuvanshi has found my three books. One belonged to a railway guard, and since eleven years nobody has written a line in it. || Untouched for 11 years
+After ten years an account counts as unclaimed. Each year, within thirty days after the end of December, we must send the Reserve Bank a list of them. || SECTION 26: UNCLAIMED after 10 YEARS · RETURN within 30 DAYS after the year ends
+And the money itself does not stay with us. It goes into a fund at the Reserve Bank, the Depositor Education and Awareness Fund. || SECTION 26A: money goes to the DEPOSITOR EDUCATION AND AWARENESS FUND (DEA Fund)
+Is it lost for the family? No. If the guard's daughter comes with her papers, we pay her, and get it back from the fund. || The family can still CLAIM it
+After how many years is an account unclaimed? || Unclaimed after? || 6
+After ten. || 10 YEARS
+And by when must the list be sent? || Return: within? || 6
+Within thirty days after the end of the year. || 30 DAYS after 31 December
+## The yearly duties
+He goes on turning pages. Once a year a bank makes its accounts and its balance sheet, and an auditor checks them. || SECTION 29: ACCOUNTS · SECTION 30: AUDIT
+Then it sends three copies to the Reserve Bank, and it has three months for that. If it asks nicely, it can get three more. || SECTION 31: 3 COPIES to RBI within 3 MONTHS (+ up to 3 more)
+And there is a rule against running away. Of all that a bank owes in India, it must hold at least seventy-five per cent as assets here in India. It is measured on the last Friday of each quarter. || SECTION 25: ASSETS IN INDIA at least 75% of demand and time liabilities, last Friday of every QUARTER
+A foreign bank cannot collect money in Itarsi and take it all to London. || So deposits stay in the country
+How many copies go to the Reserve Bank, and in how many months? || Copies? Months? || 7
+Three copies in three months. || 3 COPIES · 3 MONTHS
+## The visit
+And now the visit itself. Section thirty-five. The Reserve Bank may inspect any bank, at any time. The government can also tell it to go. || SECTION 35: INSPECTION at any time, or when the Central Government directs
+If it finds something, it need not only talk. By section thirty-five A it gives directions, and the bank must follow them. || SECTION 35A: binding DIRECTIONS, for the public, for banking policy, for depositors
+Two letters more, and we are at the bad loans. If the government allows it, the Reserve Bank can say to a bank, take this borrower to the insolvency court. || SECTION 35AA: RBI, authorised by the Central Government, directs a bank to start INSOLVENCY against a defaulter
+And thirty-five AB is for all other stressed loans. || SECTION 35AB: directions on STRESSED ASSETS
+And if somebody hides a book from the inspector, or writes a false number, there is punishment. || SECTION 46: PENALTIES for false statements, hiding documents
+By the way, there is one place where the law stands before us like a wall. A borrower cannot go to a court and say, my bank takes too much interest, make it less. || SECTION 21A: a court cannot REOPEN a loan because the bank's interest is too high
+Which section lets the Reserve Bank look into our books? || Inspection: Section? || 6
+Section thirty-five. || 35
+And give orders? || Directions: Section? || 6
+Thirty-five A. || 35A
+## When a bank falls ill
+Suppose Mr Raghuvanshi comes to a bank and finds holes in the books. What can be done? There are three steps, and each one is harder than the last. || Three steps
+First, a watchman. The Reserve Bank puts one or two people of its own on the board. || 1. SECTION 36AB: ADDITIONAL DIRECTORS
+If this does not help, it sends the whole board home, after talking to the government. Somebody else leads the bank for the time, for six months at first, and for a year at most. || 2. SECTION 36ACA: SUPERSEDE THE BOARD, first 6 MONTHS, at most 12 in all
+And if even that is not enough, the bank is put to sleep. For some time nobody can take out his money as he likes. This is a moratorium. || 3. SECTION 45: MORATORIUM = business suspended
+The Reserve Bank asks for it, and the Central Government orders it. || RBI APPLIES · the CENTRAL GOVERNMENT orders
+While the bank sleeps, the Reserve Bank makes a plan. Give it new money, or marry it to a healthy bank. || Then a scheme: RECONSTRUCTION or AMALGAMATION
+You may remember March twenty twenty. Yes Bank slept for less than two weeks, and State Bank came with fresh money. || YES BANK, March 2020
+The board is sent home. For how long at first, and for how long at most? || Superseding a board: first? At most? || 8
+Six months, and at most twelve. || 6 · 12 MONTHS
+Who orders the moratorium, the Reserve Bank or the government? || Moratorium: ordered by? || 6
+The government, when the Reserve Bank asks for it. || CENTRAL GOVERNMENT, on RBI's application
+## The co-operative banks
+Behind Mr Raghuvanshi stands a man from the co-operative bank next door. He hopes that all this is not for him. || And co-operative banks?
+But it is. Since the first of March, nineteen sixty-six, this law holds for co-operative banks as well, with some changes. It is section fifty-six. || SECTION 56: CO-OPERATIVE BANKS, since 1 MARCH 1966
+For a long time the States had half of the reins. When a co-operative bank in Mumbai broke down in twenty nineteen, Parliament pulled them tighter. || After the failure of PMC Bank in 2019
+Since twenty twenty the Reserve Bank can also rebuild or merge a co-operative bank, and it need not even put it to sleep before. || AMENDMENT ACT, 2020: stronger supervision · scheme possible WITHOUT a moratorium
+And since August twenty twenty-five their directors may stay for ten years in a row, not only eight. The other banks still have eight. || Directors of co-operative banks: 10 YEARS since 1 August 2025
+But a small credit society in the village, and the farm credit society, are outside. If it is no bank, it has no licence. || Village credit societies, PACS: OUTSIDE, no RBI licence
+A statement says, all co-operative societies in India are under the Reserve Bank. Is it right? || "ALL co-operative societies are regulated by RBI": right? || 7
+No. Only the co-operative banks. || WRONG: only co-operative BANKS
+## Datia, Sindh River Co-operative Bank
+In Datia, Ritu prepares her bank for exactly such a visit. Balwant plays the inspector, and he enjoys it. || Sindh River Co-operative Bank, Datia
+I see forty-five savings accounts here, untouched for twelve years. Where should their money be? || 45 accounts, untouched for 12 years: money belongs in? || 7
+In the Depositor Education and Awareness Fund. || DEA FUND
+Here is a letter from a borrower. Fourteen per cent is too much, he will go to court. Can the judge bring it down for this reason? || "14% is too much": can a court reopen it? || 7
+No. || NO: Section 21A
+Your chairman's friend is a director since nine years. Must he go today? || Director for 9 years, co-operative bank: must he go? || 8
+No. In a co-operative bank he has ten. || NO: 10 YEARS
+You want to open a branch in Gwalior next week. What do you need first? || New branch in another town: first? || 6
+The permission of the Reserve Bank. || RBI'S PERMISSION
+## Five questions, the way the paper asks them
+Our visitor drinks his tea, and that is a good sign. First. No banking without a licence. Which section? || 1. Licence: Section? || 6
+Twenty-two. || 22
+Second. How much of its liabilities must a bank hold as assets in India? || 2. Assets in India: at least? || 6
+Seventy-five per cent. || 75%
+Third. What is the fund for unclaimed deposits called? || 3. Fund for unclaimed deposits? || 7
+Depositor Education and Awareness Fund. || DEPOSITOR EDUCATION AND AWARENESS FUND
+Fourth. Since when does this law hold for co-operative banks? || 4. Extended to co-operative banks from? || 7
+Since March nineteen sixty-six. || 1 MARCH 1966
+Fifth. The Reserve Bank wants to send a borrower to the insolvency court. Who must have authorised it? || 5. Directing insolvency (35AA): authorised by? || 7
+The Central Government. || CENTRAL GOVERNMENT
+## From memory
+He has closed the file, and he has even smiled. What does a bank go through, from its birth to the operation? || M: THE LIFE OF A BANK → BORN: licence 22, branch 23 → EVERY YEAR: accounts, 3 copies in 3 months, unclaimed list 30 days, 75% assets in India → VISIT: 35 inspection, 35A directions, 35AA insolvency → ILL: additional directors → board superseded 6 to 12 months → moratorium 45, merger → CO-OPERATIVE BANKS: 56 || 12
+A licence, its yearly duties, a visit, and if it falls ill, directors, a new board, and the moratorium. || LICENCE → DUTIES → INSPECTION → RESCUE
+What becomes of an account after ten years? || After 10 years? || 6
+It goes on the list, and its money into the fund. || RETURN + DEA FUND
+Now that he is gone, Mr Bakshi comes in. He wants a loan for a new kiln, and he wants to pay it back over twenty years. But most of our deposits come back after one year. || A loan for 20 YEARS from deposits of ONE year?
+Can we give it? And who gave such money, when India was young and had no factories? Take a biscuit, he has left some. || Who lent for 20 years when India was young?
