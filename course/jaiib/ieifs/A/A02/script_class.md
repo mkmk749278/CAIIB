@@ -258,7 +258,7 @@ N059 · India is in the second box from below. A lower middle income country.
 
 N060 · Here is something to think about. India is the fourth largest economy in the world, and Switzerland is far behind. Still, Switzerland is in the top box, and India is not. How is that possible?
 
-> 1 C: "4th largest, but not in the top box: why?" · H: 7 s
+> 1 C: "4th largest, but not in the top box: why?" · H: 8 s
 
 N061 · Because the boxes ask about one person, not about the total. Few Swiss share a small pot, but each of them gets a full plate.
 
@@ -274,7 +274,7 @@ N063 · Unemployment that is built into the way a country works is called struct
 
 N064 · A paper gives four signs. Low income per person. Most workers on the land. Many different industries with the newest technology. Structural unemployment. Which one does not belong to a developing country?
 
-> 1 C: "Which sign does not belong?" · H: 7 s
+> 1 C: "Which sign does not belong?" · H: 8 s
 
 N065 · The newest technology in many industries. That is what a developed country looks like.
 
@@ -350,7 +350,7 @@ N081 · No. Two of them are in disguised unemployment. If they left, the harvest
 
 N082 · And the last note. India is rich, so the World Bank has it in the group upper middle income. Farida puts her pen down. Which group is right?
 
-> 1 C: "Note 4: "upper-middle income"?" · H: 5 s
+> 1 C: "Note 4: "upper-middle income"?" · H: 6 s
 
 N083 · Lower middle income. The upper one is the next box, and India is not there yet.
 
@@ -368,7 +368,7 @@ N085 · Twenty-five to thirty. Fifty to sixty is the piece that belongs to servi
 
 N086 · Second. Which sector's share in the output has gone down, decade after decade?
 
-> 1 C: "2. Whose share keeps falling?" · H: 5 s
+> 1 C: "2. Whose share keeps falling?" · H: 6 s
 
 N087 · Agriculture, the primary sector.
 
@@ -384,7 +384,7 @@ N089 · Gross national income per capita, the income for one person.
 
 N090 · Fourth. By which year does India want to be a developed nation?
 
-> 1 C: "4. Viksit Bharat: the year?" · H: 5 s
+> 1 C: "4. Viksit Bharat: the year?" · H: 6 s
 
 N091 · Twenty forty-seven.
 
@@ -392,7 +392,7 @@ N091 · Twenty forty-seven.
 
 N092 · Fifth. India has government steel plants and private steel plants at the same time. What is the name for such an economy?
 
-> 1 C: "5. Public and private together?" · H: 5 s
+> 1 C: "5. Public and private together?" · H: 6 s
 
 N093 · A mixed economy.
 
