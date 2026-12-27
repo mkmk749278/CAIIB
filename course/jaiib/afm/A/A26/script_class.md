@@ -108,7 +108,7 @@ N023 · Today it has been replaced by standard number five hundred and twenty, s
 
 > 1 C: "replaced by SIA 520"
 
-N024 · And if a loan is big, somebody has to look again at the papers of the house or land behind it. The legal audit. From what loan amount onwards does that apply, do you think?
+N024 · And if a loan is big, somebody has to re-verify the property ownership papers, called title deeds, behind it. That is the legal audit. From what loan amount onwards does that apply, do you think?
 
 > 1 C: "LEGAL AUDIT of title deeds: credit of Rs ? and above"
 
@@ -130,7 +130,7 @@ N028 · Mr Ganapathy stirs his tea. Even a careful auditor can say, everything i
 
 > 1 C: "AUDIT RISK = a wrong opinion"
 
-N029 · First, some businesses are difficult by nature. Dollars, big loans, a lot of cash. That is inherent risk.
+N029 · First, some banking activities are risky by nature, such as foreign exchange dealings, big loans, and heavy cash handling. That is inherent risk.
 
 > 1 C: "INHERENT RISK: in the business itself"
 
@@ -160,7 +160,7 @@ N035 · Now to the lady from head office. She has nine hundred branches and fort
 
 > 1 C: "earlier: every branch, every VOUCHER"
 
-N036 · But where should you look first, at a quiet branch in a village, or where they deal in dollars and three officers have just left?
+N036 · But where should you look first: at a quiet rural branch, or at a busy branch handling foreign exchange where three officers have just resigned?
 
 > 1 C: "look first where the RISK is"
 
@@ -222,7 +222,7 @@ N050 · May the bank give this whole work to a firm outside? No. It may hire a s
 
 > 1 C: "INTERNAL AUDIT cannot be OUTSOURCED · experts on contract allowed · report belongs to the bank's staff"
 
-N051 · A retired officer of the bank can also help, for three years at most.
+N051 · A retired officer of the bank can also be engaged to help with internal audit, for three years at most.
 
 > 1 C: "retired staff: maximum 3 YEARS"
 
@@ -234,7 +234,7 @@ N053 · And for the internal audit staff, the Board sets a minimum posting perio
 
 > 1 C: "BOARD sets a minimum period for audit staff"
 
-N054 · Now the point that they turn around in the exam. The head of internal audit may report to the managing director. Then the Audit Committee must meet this person alone, without the managing director.
+N054 · Now here is a point that they often twist in the exam. Even if the head of internal audit reports to the managing director, the Audit Committee must still meet the head of internal audit alone, without the managing director.
 
 > 1 C: "reports to the MD & CEO → AUDIT COMMITTEE meets the head ALONE"
 

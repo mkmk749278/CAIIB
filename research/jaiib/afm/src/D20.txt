@@ -27,7 +27,7 @@ Budgetary control. || BUDGETARY CONTROL
 ## Who makes it?
 With Sankari one sheet is enough. In Arul's works two hundred people take part, and there it needs order. || SMALL: 1 SHEET · LARGE: ORDER
 First every department, shop or branch gets a budget of its own, and one person who answers for it. That is a budget centre. || BUDGET CENTRE: own BUDGET + 1 RESPONSIBLE person
-Do not mix it up with the cost centre. There costs are only collected. Here somebody is held to a target. || COST CENTRE: COLLECTS costs ↔ BUDGET CENTRE: has a TARGET
+Do not mix a budget centre up with a cost centre. A cost centre only collects costs, whereas in a budget centre somebody is held to a target. || COST CENTRE: COLLECTS costs ↔ BUDGET CENTRE: has a TARGET
 The heads of the departments write their own budgets, because they know their work best. A committee brings them together, and a budget officer keeps the dates. || DEPARTMENT HEADS write · BUDGET COMMITTEE coordinates · BUDGET OFFICER runs it
 And how it all goes is written down in a book. Who does what, by which day, on which form. This is the budget manual. || BUDGET MANUAL: WHO, WHEN, on which FORM
 In it lies also the organisation chart. It shows which person is responsible for which task. || ORGANISATION CHART: who is RESPONSIBLE for what
@@ -45,7 +45,7 @@ Twelve thousand. So they did not save anything. They spent one thousand too much
 The mistake lies in the plan. It was made for one single number of jars, and it does not move. That is a fixed budget, also called a static one. || FIXED, STATIC BUDGET: for ONE level of ACTIVITY
 A flexible budget moves with the number that was really made. || FLEXIBLE BUDGET: adjusts to the ACTUAL ACTIVITY
 In some books it is called a variable, or a floating budget. And also a budget according to the capacity. || = VARIABLE, FLOATING BUDGET · by CAPACITY
-To make one you must know how each cost behaves. The fixed ones stay. The variable ones grow with the number. The mixed ones are cut in two. || FIXED: same · VARIABLE: × UNITS · SEMI-VARIABLE: SPLIT
+To make one you must know how each cost behaves. The fixed ones stay. The variable ones grow with the number. And the mixed ones are split into their fixed part and their variable part. || FIXED: same · VARIABLE: × UNITS · SEMI-VARIABLE: SPLIT
 When is a fixed budget good enough? If the work is always the same, for example in an office. || FIXED BUDGET: ok for STABLE work, OFFICE
 Which budget changes when the output changes? || changes with OUTPUT: ? || 6
 The flexible budget. || FLEXIBLE BUDGET
@@ -60,7 +60,7 @@ Thirty thousand. || Rs 30,000
 And the rent? || RENT? || 6
 It stays at forty thousand. || Rs 40,000
 Together that is one lakh seventy thousand. || TOTAL: Rs 1,70,000
-Whoever simply multiplies the old total of one lakh forty-six thousand by one hundred over eighty gets one lakh eighty-two thousand five hundred. That is the trap, because fixed costs like rent and fixed electricity wrongly grow with it. || 1,46,000 × 100 ÷ 80 = 1,82,500 ✗
+At eighty per cent, those three costs added up to one lakh forty-six thousand. Whoever simply multiplies that old total by one hundred over eighty gets one lakh eighty-two thousand five hundred, and that is the trap, because fixed costs like rent and fixed electricity wrongly grow with it. || 1,46,000 × 100 ÷ 80 = 1,82,500 ✗
 But sales do grow in proportion. At sixty per cent of capacity a firm sells for forty-five thousand rupees. How much at seventy per cent? || SALES at 60% = 45,000 · at 70% = ? || 12
 Fifty-two thousand five hundred. Divide by sixty, then times seventy. || 45,000 ÷ 60 × 70 = Rs 52,500
 Rent of twenty thousand at half capacity. How much is it at full capacity? || RENT 20,000 at 50% → at 100%? || 7
@@ -69,7 +69,7 @@ Twenty thousand. || Rs 20,000
 Zakira has seen both, firms with a budget and firms without. What does she like about it? || GOOD
 They think before they spend. Sales and production talk to each other. Everybody knows for what he answers. || LOOK AHEAD · COORDINATION · RESPONSIBILITY
 And they see early in which month the money will run short. || CASH shortage seen EARLY
-Large differences catch the eye, and the small ones can be left alone. || MANAGEMENT BY EXCEPTION
+When actuals come in, large differences catch the eye so managers focus on them, and the small ones can be left alone. || MANAGEMENT BY EXCEPTION
 And if the people from the shop floor help to write it, they stand behind it. That is participative budgeting, from below upwards. || PARTICIPATIVE, BOTTOM-UP: people SUPPORT it
 Only take care that nobody builds himself a cushion. Whoever says he can sell four hundred, and knows that it will be six hundred. That is budgetary slack. || BUDGETARY SLACK: low TARGETS, padded COSTS
 Now an exam trap. Four advantages are named, and one of them is no advantage. That all power comes together at the top. || "CENTRALISATION OF AUTHORITY": NOT an advantage
@@ -89,7 +89,7 @@ Or a rolling budget. When one quarter is over, a new one is added at the other e
 A budget which always has the next twelve months before it. What is it called? || always 12 MONTHS ahead: ? || 7
 A rolling budget. || ROLLING BUDGET
 ## Nanguneri, Alagar Bank
-Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri, where windmills turn over the dry land, Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions. || Alagar Bank, Nanguneri
+Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri, where windmills turn over the dry land. Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions. || Alagar Bank, Nanguneri
 He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved? || PLAN: 100 DOORS, WOOD 2,00,000 · ACTUAL: 70, 1,45,000: SAVED? || 16
 No. Seventy doors should have cost one lakh forty thousand. He spent five thousand too much. || 70 × 2,000 = 1,40,000: 5,000 TOO MUCH
 Which kind of budget did you use for that? || which BUDGET? || 6

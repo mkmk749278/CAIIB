@@ -13,9 +13,10 @@ Two hundred jars. This distance has a name, and every banker likes it, because i
 First we look at the profit from all sides. Then at what happens with two products. And then at this safety. || PROFIT → 2 PRODUCTS → MARGIN OF SAFETY
 ## Cost, volume, profit
 You have already used it for two classes without its name. How do cost, volume, and profit affect each other? This is cost-volume-profit analysis, or CVP. || COST-VOLUME-PROFIT ANALYSIS, CVP
-You turn one wheel, the price, the number, the cost of a jar, the rent, or the mixture, and look what happens to the profit. || PRICE · VOLUME · VARIABLE COST · FIXED COST · MIX → PROFIT
+You change one variable, the selling price, sales volume, variable cost per jar, fixed rent, or product mix, and see what happens to profit. || PRICE · VOLUME · VARIABLE COST · FIXED COST · MIX → PROFIT
 Break-even analysis is a part of it. So is the P/V ratio, and also the margin of safety of today. || parts: BREAK-EVEN · P/V RATIO · MARGIN OF SAFETY
 It rests on the same assumptions: costs split cleanly into fixed and variable, selling price and unit cost stay constant, and everything made is sold. || ASSUMPTIONS: as at BREAK-EVEN
+And the mixture of products does not change either. || SALES MIX: constant
 Demand, price, cost of the goods, satisfied staff. Which of these does not act directly on the profit? || DEMAND · PRICE · COST · STAFF SATISFACTION: not DIRECTLY? || 9
 Satisfied staff. They act only indirectly. || STAFF SATISFACTION: only INDIRECT
 Which analysis is a part of CVP, break-even analysis or trend analysis? || part of CVP: ? || 6
@@ -38,9 +39,9 @@ And after tax? || × 70% = ? || 7
 Seventy thousand. || PROFIT AFTER TAX = Rs 70,000
 Now the hard direction: to go from after-tax profit to before-tax profit, you divide by one minus the tax rate. Somebody wants thirty-five thousand after tax, and the tax is thirty per cent. How much must he earn before tax? || AFTER TAX 35,000, TAX 30%: BEFORE? || 14
 Fifty thousand. You divide by seventy per cent. || 35,000 ÷ 0.70 = Rs 50,000
-And then this fifty thousand goes on top of the fixed cost, as you already know. || → (FIXED COST + 50,000) ÷ P/V
+And then this fifty thousand of before-tax target profit is added to fixed cost in the target-sales formula, as you already know. || → (FIXED COST + 50,000) ÷ P/V
 ## How many for a wish?
-You can already do that. Fixed cost plus wanted profit, divided by the contribution of one piece. || TARGET: (FIXED COST + PROFIT) ÷ CONTRIBUTION per UNIT
+To find the units needed for a target profit, you divide fixed cost plus target profit by the contribution per unit. || TARGET: (FIXED COST + PROFIT) ÷ CONTRIBUTION per UNIT
 Price twenty-five, twelve rupees for making and three for selling. The fixed cost is eight lakh, the wanted profit eighty thousand. How many pieces? || 25 − 12 − 3 = 10 · FIXED 8,00,000 · PROFIT 80,000: UNITS? || 17
 Eighty-eight thousand. || 8,80,000 ÷ 10 = 88,000
 And now read carefully. The total variable cost is eighty thousand, the fixed cost forty thousand, the wanted profit twenty thousand, and the price one hundred. How many pieces? || TOTAL VARIABLE 80,000 · FIXED 40,000 · PROFIT 20,000 · PRICE 100: UNITS? || 18
@@ -76,7 +77,7 @@ Actual sales with break-even sales. || ACTUAL ↔ BREAK-EVEN SALES
 There is a second route. Every rupee of sales beyond the break-even point turns its whole contribution into profit. || behind BREAK-EVEN: CONTRIBUTION = PROFIT
 So margin of safety times ratio gives the profit. Ten thousand, times forty per cent? || 10,000 × 40% = ? || 8
 Four thousand. Just what we had at the beginning. || Rs 4,000 ✓
-And backwards. Profit divided by ratio gives the margin of safety. || MARGIN OF SAFETY = PROFIT ÷ P/V RATIO
+And working backwards, profit divided by the P/V ratio gives the margin of safety in rupees. || MARGIN OF SAFETY = PROFIT ÷ P/V RATIO
 In pieces, you divide by the contribution of one piece. || in UNITS: PROFIT ÷ CONTRIBUTION per UNIT
 A profit of sixty thousand, and a ratio of forty per cent. The margin of safety? || PROFIT 60,000 · P/V 40%: ? || 11
 One lakh fifty thousand. || 60,000 ÷ 0.4 = Rs 1,50,000
@@ -86,8 +87,8 @@ And break-even plus safety is always the whole. If the margin of safety is thirt
 Seventy per cent. || BREAK-EVEN % + SAFETY % = 100%
 ## How she sleeps better
 How can Sankari make her margin larger? Everything that lifts the profit helps. || LARGER MARGIN: how?
-Sell more. Raise the price. Lower the cost of a jar. Pay less rent. Or sell more of the better product. || VOLUME ↑ · PRICE ↑ · VARIABLE COST ↓ · FIXED COST ↓ · better MIX
-Do you remember the ratio? The rent did not help there. Here it does, because the break-even point falls. || FIXED COST ↓: P/V same, SAFETY ↑
+She can sell more units, raise the selling price, cut variable cost per jar, reduce fixed rent, or shift sales toward the higher-margin product. || VOLUME ↑ · PRICE ↑ · VARIABLE COST ↓ · FIXED COST ↓ · better MIX
+Remember the P/V ratio from earlier? Lowering fixed rent did not change the P/V ratio, but it does improve the margin of safety because it lowers the break-even point. || FIXED COST ↓: P/V same, SAFETY ↑
 For Zakira this is the first number she looks at with a loan. A small margin means that the next bad season reaches the bank. || BANK: small MARGIN = RISK
 Does a lower rent improve the margin of safety? || lower RENT: SAFETY? || 6
 Yes. || YES

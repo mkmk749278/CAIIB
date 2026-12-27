@@ -86,7 +86,7 @@ N018 · First every department, shop or branch gets a budget of its own, and one
 
 > 1 C: "BUDGET CENTRE: own BUDGET + 1 RESPONSIBLE person"
 
-N019 · Do not mix it up with the cost centre. There costs are only collected. Here somebody is held to a target.
+N019 · Do not mix a budget centre up with a cost centre. A cost centre only collects costs, whereas in a budget centre somebody is held to a target.
 
 > 1 C: "COST CENTRE: COLLECTS costs ↔ BUDGET CENTRE: has a TARGET"
 
@@ -156,7 +156,7 @@ N035 · In some books it is called a variable, or a floating budget. And also a 
 
 > 1 C: "= VARIABLE, FLOATING BUDGET · by CAPACITY"
 
-N036 · To make one you must know how each cost behaves. The fixed ones stay. The variable ones grow with the number. The mixed ones are cut in two.
+N036 · To make one you must know how each cost behaves. The fixed ones stay. The variable ones grow with the number. And the mixed ones are split into their fixed part and their variable part.
 
 > 1 C: "FIXED: same · VARIABLE: × UNITS · SEMI-VARIABLE: SPLIT"
 
@@ -214,7 +214,7 @@ N049 · Together that is one lakh seventy thousand.
 
 > 1 C: "TOTAL: Rs 1,70,000"
 
-N050 · Whoever simply multiplies the old total of one lakh forty-six thousand by one hundred over eighty gets one lakh eighty-two thousand five hundred. That is the trap, because fixed costs like rent and fixed electricity wrongly grow with it.
+N050 · At eighty per cent, those three costs added up to one lakh forty-six thousand. Whoever simply multiplies that old total by one hundred over eighty gets one lakh eighty-two thousand five hundred, and that is the trap, because fixed costs like rent and fixed electricity wrongly grow with it.
 
 > 1 C: "1,46,000 × 100 ÷ 80 = 1,82,500 ✗"
 
@@ -248,7 +248,7 @@ N057 · And they see early in which month the money will run short.
 
 > 1 C: "CASH shortage seen EARLY"
 
-N058 · Large differences catch the eye, and the small ones can be left alone.
+N058 · When actuals come in, large differences catch the eye so managers focus on them, and the small ones can be left alone.
 
 > 1 C: "MANAGEMENT BY EXCEPTION"
 
@@ -324,7 +324,7 @@ N075 · A rolling budget.
 
 ## Nanguneri, Alagar Bank
 
-N076 · Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri, where windmills turn over the dry land, Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions.
+N076 · Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri, where windmills turn over the dry land. Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions.
 
 > 1 C: "Alagar Bank, Nanguneri"
 

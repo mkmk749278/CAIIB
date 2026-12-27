@@ -78,7 +78,7 @@ N016 · No. The whole firm is out.
 
 > 1 C: "NO: the whole FIRM is barred"
 
-N017 · And if the firm does its work very badly, the bank gives it a chance to explain and then ends the contract. It tells its Audit Committee, the Reserve Bank and the Institute of Chartered Accountants.
+N017 · And if the firm's performance is unsatisfactory, the bank gives it a chance to explain before ending the contract, and then reports this to its Audit Committee, the Reserve Bank, and the Institute of Chartered Accountants.
 
 > 1 C: "serious failure → CANCELLED, reported to AUDIT COMMITTEE · RBI · ICAI"
 
@@ -116,7 +116,7 @@ N025 · His opinion is whether they give a true and fair view, and whether laws 
 
 > 1 C: "TRUE AND FAIR VIEW · laws, standards · controls"
 
-N026 · In a bank he looks above all at the loans. And at priority sector lending, CRR, SLR and the capital, and whether the rules of the Reserve Bank were followed.
+N026 · In a bank he looks closely at the loans and advances, along with priority sector lending, C-R-R, S-L-R, capital adequacy, and whether Reserve Bank guidelines were followed.
 
 > 1 C: "LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules"
 
@@ -204,7 +204,7 @@ N046 · Can the concurrent auditor of a bank also be its statutory auditor? No. 
 
 > 1 C: "CONCURRENT auditor ≠ STATUTORY auditor of the same bank"
 
-N047 · And between other work for the bank and the audit there has to be a gap of one year.
+N047 · And if a firm has done any other non-audit work for the bank, there must be a cooling-off gap of one year before it can become statutory auditor.
 
 > 1 C: "other work for the bank ↔ audit: 1 YEAR gap"
 
@@ -230,7 +230,7 @@ N052 · Where does big begin? At assets of fifteen thousand crore.
 
 > 1 C: "assets of Rs 15,000 CRORE and above → at least 2 FIRMS"
 
-N053 · There is also a maximum limit, set in four slabs by asset size. Up to five lakh crore, four firms; up to ten lakh crore, six firms.
+N053 · There is also a maximum limit on joint audit firms, set in four slabs by the bank's asset size: up to five lakh crore, four firms; up to ten lakh crore, six firms.
 
 > 1 C: "up to 5 LAKH CRORE: 4 firms · up to 10: 6"
 
@@ -284,11 +284,11 @@ N065 · The accounts themselves also go to the Reserve Bank, with the auditor's 
 
 > 1 C: "ACCOUNTS + audit report: 3 COPIES to RBI within 3 MONTHS (can be extended by 3 more)"
 
-N066 · And if the auditor himself worked badly, the bank tells the Reserve Bank within two months after the audit.
+N066 · And if the statutory auditor's work is found unsatisfactory, the bank must report this to the Reserve Bank within two months after the audit.
 
 > 1 C: "serious lapse by the AUDITOR → bank reports to RBI within 2 MONTHS"
 
-N067 · Sometimes the Reserve Bank is not satisfied. Then it can order a special audit, of a single transaction or of a whole period, in the interest of the public or the depositors.
+N067 · Sometimes the Reserve Bank is not satisfied with the audit, so it can order a special audit of a single transaction or of a whole period, in the interest of the public or the depositors.
 
 > 1 C: "SPECIAL AUDIT: ordered by the RBI · section 30(1B) · any transaction or period"
 

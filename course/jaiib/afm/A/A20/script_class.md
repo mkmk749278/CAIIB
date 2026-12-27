@@ -1,6 +1,6 @@
 # A20 · "Equal parts, or smaller each year" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 44 of 44 past questions · last two fresh listeners 7 / 7 / 7 / 7 and 8 / 8 / 9 / 8 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.7 and A6.8 (straight line method, written down value method: sums).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 10. Calculator: basic, 12 digits.
 - Story: Sankari's pickle workshop, Kuttalam: Sankari, Marimuthu, Thenmozhi, Ponnusamy. Case: Siruvani Bank, Mettupalayam: Deepa, Yakub.

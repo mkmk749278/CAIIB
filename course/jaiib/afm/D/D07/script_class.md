@@ -24,7 +24,7 @@ N003 · At the end of this class you can read every line of that bill. We begin 
 
 ## Two families
 
-N004 · You need two words for this. Impact and incidence. The impact is on the one who must hand the tax to the State. The incidence is on the one whose purse becomes lighter in the end.
+N004 · You need two words for this. Impact and incidence. Impact falls on the person who pays the tax to the government. Incidence falls on the person who actually bears the cost in the end.
 
 > 1 C: "IMPACT: who must PAY it to the State · INCIDENCE: who BEARS it"
 
@@ -44,7 +44,7 @@ N008 · This group includes GST, the old value added tax, and customs duty at th
 
 > 1 C: "GST · VAT · CUSTOMS DUTY"
 
-N009 · There is a third direct tax that you meet only in the exam, the wealth tax. One per cent on certain wealth above thirty lakh. It was abolished from April twenty sixteen.
+N009 · Before we move on, there is one more direct tax you still see in exam papers: wealth tax, charged at one per cent on certain wealth above thirty lakh, though it was abolished from April twenty sixteen.
 
 > 1 C: "WEALTH TAX: DIRECT, 1% above Rs 30 LAKH, ABOLISHED from 1 April 2016"
 
@@ -154,7 +154,7 @@ N034 · The service tax.
 
 ## Four names
 
-N035 · Now back to the bill. Buyer and seller are both in Tamil Nadu. Then two of them share the tax, half and half.
+N035 · Now back to the bill. When buyer and seller are both in Tamil Nadu, the Centre and the State share the tax, half and half.
 
 > 1 C: "same STATE: two HALVES"
 
@@ -272,7 +272,7 @@ N062 · The packaged food.
 
 ## Kundadam, Peranai Bank
 
-N063 · Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where wind turbines stand between the goats, Edison has a pile of bills, and Meenatchi holds one after the other against the light.
+N063 · Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where wind turbines stand between the goats. Edison has a pile of bills, and Meenatchi holds them up one by one.
 
 > 1 C: "Peranai Bank, Kundadam"
 
@@ -300,7 +300,7 @@ N069 · No. The consumer bears it, so it is indirect.
 
 > 1 C: "NO: INDIRECT"
 
-N070 · And V-T GST, does that exist?
+N070 · And what if an exam option mentions V-T GST, does any such tax exist?
 
 > 1 C: "VTGST?" · H: 6 s
 

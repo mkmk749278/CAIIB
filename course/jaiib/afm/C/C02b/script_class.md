@@ -1,6 +1,6 @@
 # C02b · "Whose money is it?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8 / 8 / 8.5 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1.7 to C1.11 (agency problem, business ethics and social responsibility, treasurer and controller, finance and its neighbours, the manager in India today).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Companies Act 2013, section 135 and Schedule VII (CSR). The Corporate Laws (Amendment) Bill 2026 would raise the profit test; not found passed: check at the fact freeze.
 - Story: Kuttalam and Chennai: Arul's cement company, Sankari, Zakira, Thenmozhi. Case: Cumbum (Mullaiyar Bank): Sekar, Nadhiya.
@@ -104,7 +104,7 @@ N022 · Now what would you do about the pool? There are several ways.
 
 > 1 C: "CURES"
 
-N023 · Give the managers a share in the result, for example shares of the company after some years. Then they think like owners.
+N023 · Give managers a stake in long-term performance, for example employee stock options that vest after some years, so they begin to think like owners.
 
 > 1 C: "1. PAY linked to PERFORMANCE, STOCK OPTIONS"
 
@@ -116,7 +116,7 @@ N025 · Show everything openly, and let an outsider check it.
 
 > 1 C: "3. TRANSPARENCY, EXTERNAL AUDIT"
 
-N026 · The bank writes strict conditions, called loan covenants, into the loan agreement. And a badly run company may simply be bought by another firm, which keeps managers alert.
+N026 · The bank writes strict conditions, called loan covenants, into the loan agreement. And a badly run company faces the threat of a hostile takeover by another firm, which keeps managers alert.
 
 > 1 C: "4. LOAN COVENANTS · 5. THREAT of a TAKEOVER"
 
@@ -158,7 +158,7 @@ N035 · This is where business ethics begins. Honesty, openness, fair dealing. I
 
 > 1 C: "BUSINESS ETHICS: HONEST · OPEN · FAIR, MORE than the LAW"
 
-N036 · And it forbids practices like dressing up accounts to look better than they are, or insider trading using secret company information.
+N036 · And it forbids practices like window dressing, which means making accounts look better than they really are, or insider trading using unpublished company information.
 
 > 1 C: "NO: false ACCOUNTS, INSIDER TRADING"
 
@@ -200,7 +200,7 @@ N045 · For large companies section one hundred and thirty-five of the Companies
 
 > 1 C: "SECTION 135, COMPANIES ACT 2013: any 1 of 3"
 
-N046 · A net worth of five hundred crore, sales of one thousand crore, or a net profit of five crore, in the year just before.
+N046 · A net worth of five hundred crore or more, turnover of one thousand crore or more, or a net profit of five crore or more, in the immediately preceding financial year.
 
 > 1 C: "NET WORTH Rs 500 CRORE · TURNOVER Rs 1,000 CRORE · NET PROFIT Rs 5 CRORE"
 
@@ -304,7 +304,7 @@ N070 · From macroeconomics, the large view, it reads the economic climate: inte
 
 > 1 C: "MACROECONOMICS: INTEREST · INFLATION · GROWTH · POLICY"
 
-N071 · From the small view of microeconomics, it takes a simple rule: check whether one extra unit brings in more benefit than it costs.
+N071 · From microeconomics, the smaller firm-level view, finance borrows marginal analysis: check whether one extra unit brings in more benefit than it costs.
 
 > 1 C: "MICROECONOMICS: MARGINAL REVENUE ↔ MARGINAL COST"
 

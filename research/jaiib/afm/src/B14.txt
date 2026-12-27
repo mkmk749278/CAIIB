@@ -16,7 +16,7 @@ Then he is not. Banking means accepting deposits from the public for the purpose
 And you give them back, on demand or at a fixed time, by cheque, draft or order. || repayable on DEMAND or otherwise · withdrawable by CHEQUE, draft, order
 So what is missing in the tin? || the TIN: what is missing? || 7
 He does not lend it or invest it. || LENDING or INVESTMENT
-Beside this a bank may do what section six allows, bills, for example, or lockers. Everything else is forbidden. || SECTION 6: permitted business · all else FORBIDDEN
+Besides deposits and lending, a bank may do only the other activities that section six allows, such as handling bills or offering lockers. Everything else is forbidden. || SECTION 6: permitted business · all else FORBIDDEN
 Above all it may not trade in goods. It may sell rice only if a borrower has pledged it and does not pay. || SECTION 8: no TRADING in goods, except to realise a security
 ## Twenty-nine, thirty, thirty-one
 Three sections stand in a row, and they are a small story. First you write the accounts, then somebody checks them, then you send them away. || 29 WRITE → 30 CHECK → 31 SEND
@@ -29,7 +29,7 @@ Section thirty, the audit. Any qualified auditor may do it, but may the bank cho
 No. The Reserve Bank has to give prior approval. || prior RBI APPROVAL of the auditor
 Section thirty-one. Three copies go to the Reserve Bank, within three months after the year has ended. || SECTION 31: 3 COPIES to the RBI within 3 MONTHS
 And the Reserve Bank may come and look for itself. Section thirty-five, inspection. || SECTION 35: INSPECTION by the RBI
-Three and three, that is easy. The Reserve Bank may add three months more, if it wants. || RBI may extend by up to 3 MONTHS
+Remember section thirty-one as three and three: three copies in three months, and the Reserve Bank may add three months more, if it wants. || RBI may extend by up to 3 MONTHS
 And the public? It reads the accounts in a newspaper, within six months. || NEWSPAPER: within 6 MONTHS (Rule 15)
 An option says, six copies to the Reserve Bank within six months. What is right? || "6 copies in 6 months to the RBI": right is? || 8
 Three copies, three months. || 3 COPIES · 3 MONTHS
@@ -46,7 +46,7 @@ Twenty crore. || 25% × 80 = Rs 20 CRORE
 Now a new bank says, our headquarters has become more valuable, we write that up and call it statutory reserve. Can it? || REVALUATION of the building as statutory reserve? || 7
 No. The reserve comes out of profit. || NO: only from NET PROFIT
 Two more rules from this act, and then we go to the slips. Each month a bank submits a return of its liquid assets and deposits to the Reserve Bank within twenty days after the month ends. || SECTION 24(3): monthly return of LIQUID ASSETS, within 20 DAYS
-And if two banks want a voluntary merger, that is section forty-four A. The shareholders of each bank must approve it by a majority in number representing two-thirds in value, and then the Reserve Bank gives its sanction. || SECTION 44A: majority in NUMBER + 2/3 in VALUE of each bank's shareholders + RBI SANCTION
+And if two banks want a voluntary merger, that falls under section forty-four A. More than half of each bank's shareholders by headcount, holding at least two-thirds of the share value, must approve it, and then the Reserve Bank gives its sanction. || SECTION 44A: majority in NUMBER + 2/3 in VALUE of each bank's shareholders + RBI SANCTION
 The return of liquid assets, by when? || LIQUID ASSETS return: how many days after the month? || 6
 Within twenty days. || 20 DAYS
 ## A slip goes for a walk
@@ -76,7 +76,7 @@ And the thin books must add up to the thick one. If the savings pages come to on
 Today we are three hundred rupees apart, says Ponnusamy. Isakki sits down again. || a difference of Rs 300
 What can it be? A posting mistake, or something worse. With other branches it is the same. What we wrote for them, they must have written for us, and old open entries are a red light. || INTER-BRANCH reconciliation: old OPEN entries = a warning of error or fraud
 Then the totals of the general ledger go into form A and form B. That is where the slip of Muthammal ends. || GENERAL LEDGER → FORM A · FORM B
-One word from the outside, before the case. A bank also has people who watch that all rules are kept, for example know your customer, and the rules against money laundering. This work is called compliance. || COMPLIANCE: KYC and ANTI-MONEY LAUNDERING norms
+Before our case study, one quick term linked to keeping the bank's books clean: a bank also has staff who check that all rules are followed, such as know your customer and anti-money-laundering rules, and this work is called compliance. || COMPLIANCE: KYC and ANTI-MONEY LAUNDERING norms
 ## Attur, Swetanadhi Bank
 Now let us test you in a town of tapioca mills. At Swetanadhi Bank in Attur it is also evening, Parvathi closes, and Jaffer learns. || Swetanadhi Bank, Attur
 The accounts of the year are audited. It is the twentieth of June. How many days are left for the Reserve Bank? || year end 31 March · today 20 June: days left for the 3 copies? || 9

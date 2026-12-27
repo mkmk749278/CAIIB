@@ -1,6 +1,6 @@
 # D15 · "What should a jar cost?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D5.1 to D5.5, D5.8, D5.9 (standard cost, use and limits, kinds of standard, setting standards for material, labour and overheads, benchmarking, variance reports).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost accounting terminology of ICMAI and CIMA on standard costing.
 - Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Thenmozhi, Arul. Case: Paramakudi (Thamirai Bank): Ezhumalai, Panchavarnam.

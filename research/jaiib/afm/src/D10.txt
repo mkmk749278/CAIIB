@@ -19,7 +19,7 @@ And there is the trap. Many write, prime cost is material, labour and overheads.
 In one week Sankari needs six thousand rupees of material, two thousand four hundred of wages for filling, six hundred for the stamp of an order, and one thousand eight hundred for rent and light. What is the prime cost? || MATERIAL 6,000 · FILLING 2,400 · STAMP 600 · RENT, LIGHT 1,800: PRIME COST? || 16
 Nine thousand rupees. Rent and light stay outside. || 6,000 + 2,400 + 600 = Rs 9,000
 And if you leave out the direct material, and add the direct labour, direct expenses, and workshop overheads together, you get another number, what you pay to turn mangoes into pickle. || CONVERSION COST = DIRECT LABOUR + DIRECT EXPENSES + FACTORY OVERHEADS
-This is the conversion cost. With the same numbers, how much? || 2,400 + 600 + 1,800 = ? || 11
+This is called conversion cost. Using the same numbers, two thousand four hundred for wages, six hundred for the stamp, and one thousand eight hundred for rent and light, how much is it? || 2,400 + 600 + 1,800 = ? || 11
 Four thousand eight hundred. || Rs 4,800
 The wages of the watchman at the gate, direct or indirect? || WATCHMAN: DIRECT or INDIRECT? || 7
 Indirect. || INDIRECT
@@ -39,10 +39,10 @@ But the rent is shared by more and more jars. So the fixed cost per piece falls.
 Rent of six thousand a month. With three hundred jars, how much rent is in one jar? And with six hundred? || RENT 6,000: per JAR with 300? with 600? || 12
 Twenty rupees, and then only ten. || Rs 20 → Rs 10
 And some costs are both. A part stays, and a part grows with the work. The telephone, or the electricity with its basic charge. || SEMI-VARIABLE: a fixed part + a part that grows
-A factory has electricity of two lakh, whatever happens, and fifty rupees more for each piece. How much is it with ten thousand pieces? || ELECTRICITY 2,00,000 + 50 per piece, 10,000 pieces: ? || 13
+A factory pays a fixed electricity charge of two lakh rupees, plus fifty rupees for every piece made. What is the total cost for ten thousand pieces? || ELECTRICITY 2,00,000 + 50 per piece, 10,000 pieces: ? || 13
 Seven lakh rupees. And the kind of cost is semi-variable. || 2,00,000 + 5,00,000 = Rs 7,00,000
 One more word. The cost of one additional piece is the marginal cost. And as a rule it is simply the variable cost. || MARGINAL COST: one MORE unit = VARIABLE cost
-And a standard cost is something else again. It is fixed in advance, as a measure. || STANDARD COST: set in ADVANCE, a benchmark
+And a standard cost is different: it is a pre-determined cost fixed in advance as a benchmark to compare actual costs against. || STANDARD COST: set in ADVANCE, a benchmark
 Output rises. What happens to the fixed cost per piece? || OUTPUT ↑: FIXED COST per unit? || 7
 It falls. || it FALLS
 And the variable cost per piece? || VARIABLE COST per unit? || 6
@@ -52,7 +52,7 @@ Now Marimuthu comes with a proposal. Two years ago they bought a slicing machine
 What would you say to him? The forty thousand are gone, whatever he does now. Such a cost is called sunk, and it must not count in a decision. || SUNK COST: gone, does NOT count
 Another word. The back room stands empty. Sankari could let it for two thousand rupees, or store her jars there. If she stores jars, she gives up the two thousand. || BACK ROOM: STORE jars or LET for 2,000
 That is the opportunity cost. What the next best choice would have brought. And it does count. || OPPORTUNITY COST: what the next best CHOICE would bring: COUNTS
-A few more, quickly. If a cost really leaves the purse in cash, it is called out-of-pocket. || OUT-OF-POCKET: paid in CASH
+A few more, quickly. If a cost actually involves a cash payment, it is called an out-of-pocket cost. || OUT-OF-POCKET: paid in CASH
 If you only imagine it, for example a rent for your own house, it is imputed. || IMPUTED, NOTIONAL: no cash, e.g. rent of your OWN house
 The difference in cost between two choices is the differential cost. || DIFFERENTIAL, INCREMENTAL: difference between 2 CHOICES
 And if the workshop is closed for a month, the watchman still wants his pay. That is a shut-down cost. || SHUT-DOWN COST: runs on while closed
@@ -79,7 +79,7 @@ Is it one huge order on a site, for months or years? A bridge, or a ship? Contra
 Is it only one product, always the same, like bricks or coal? Unit costing. || BRICKS, COAL: UNIT, OUTPUT COSTING
 Does the material flow from one stage to the next, as in sugar, cement or oil? Process costing. || SUGAR, CEMENT, OIL REFINERY: PROCESS COSTING
 Is nothing made, but a service given? Bus, hospital, hotel. Service costing, also called operating costing. || BUS, HOSPITAL, HOTEL: SERVICE, OPERATING COSTING
-And is a thing put together from many parts, like a bicycle? Then you need several methods at once. Multiple costing. || BICYCLE, CAR: MULTIPLE, COMPOSITE COSTING
+And when a product is assembled from many different parts, like a bicycle, you combine several methods at once. That is multiple costing. || BICYCLE, CAR: MULTIPLE, COMPOSITE COSTING
 A shirt factory. Which method? || SHIRT FACTORY: ? || 6
 Batch costing. || BATCH COSTING
 A shipyard? || SHIPYARD: ? || 6
@@ -105,8 +105,8 @@ A technique. || TECHNIQUE
 ## The standards of the cost accountants
 Like the other accountants, the cost accountants too have standards. They come from their own institute, I-C-M-A-I, and are called C-A-S. || COST ACCOUNTING STANDARDS, CAS: issued by ICMAI
 Today there are twenty-five. Older papers say twenty-four. || CAS-1 to CAS-25 (old: 24)
-The first is about sorting costs. The second about capacity, and the third about the overheads of production. || CAS-1: CLASSIFICATION · CAS-2: CAPACITY · CAS-3: PRODUCTION OVERHEADS
-For the exam, just remember a few key numbers: number four is cost of production, number six is material, and number seven is employees. || CAS-4: COST OF PRODUCTION · CAS-6: MATERIAL · CAS-7: EMPLOYEES
+C-A-S one is about classification of costs, C-A-S two is about capacity, and C-A-S three is about production overheads. || CAS-1: CLASSIFICATION · CAS-2: CAPACITY · CAS-3: PRODUCTION OVERHEADS
+For the exam, remember three more key numbers: C-A-S four is cost of production, six is material cost, and seven is employee cost. || CAS-4: COST OF PRODUCTION · CAS-6: MATERIAL · CAS-7: EMPLOYEES
 At the end of the list, number twenty-four is about revenue in the cost statements, and the newest one, number twenty-five, is about the value of stock. || CAS-24: REVENUE in cost statements · CAS-25: INVENTORY
 Which standard is about the classification of costs? || CLASSIFICATION OF COST: CAS-? || 6
 Number one. || CAS-1

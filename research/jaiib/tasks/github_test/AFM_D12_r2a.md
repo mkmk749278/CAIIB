@@ -46,7 +46,7 @@ A school is an order for one customer, like a wedding card. So it is related to 
 
 It is large and expensive. It is made at the customer's place, and not in the workshop. And it takes long, often more than one year.
 
-Bridges, dams, roads, houses, ships.
+Typical examples are bridges, dams, roads, buildings, and ships.
 
 If an order for a machine takes less than a year, job costing is usual. If it takes more, contract costing.
 
@@ -76,7 +76,7 @@ Does the customer now pay all that was certified? No, he holds back a part of it
 
 It is a security for him. If a wall cracks, or the builder runs away, he has something in his hand.
 
-It is not lost. When everything is finished and the time for repairs is over, Arockiam gets it.
+That retention money is not lost: once the building is finished and the defect-liability period for repairs is over, Arockiam gets it back.
 
 The architect certifies thirty lakh, and the customer keeps ten per cent back. How much cash comes in? (pause 11 seconds)
 
@@ -114,11 +114,11 @@ Now we open the contract account. On the left, the debit side, goes everything t
 
 On the right, the credit side, goes what still has a value. Material that lies unused at the site, or went back to the store. The machines at their value today. And the work itself, certified and uncertified.
 
-And what about the cash the customer has paid? Nearly everyone gets this wrong: because the contract account tracks only costs and work value, cash received never goes here, it goes to the customer's own account.
+And what about the cash the customer has paid? Nearly everyone gets this wrong: because the contract account tracks only costs and work value, cash received never goes into it; it goes to the customer's, or contractee's, account.
 
 If thieves take cement, that is not a cost of the school. It leaves this account and goes to the profit and loss account.
 
-And if he sells spare material at a small gain, that gain is not a profit of the school either.
+And if he sells spare material at a small gain, that gain also goes to the profit and loss account, not as profit on the school.
 
 For the machines there are two ways. If a mixer stays long, you put its full value on the left, and at the end of the year the lower value on the right. The difference is the depreciation.
 
@@ -164,7 +164,7 @@ And if there is a loss? Then nothing is divided. The whole loss is written down 
 
 Accounting Standard seven deals with construction contracts, and it works on the percentage of completion method.
 
-In the balance sheet the school then stands as work in progress. Certified plus uncertified, less the reserve, less the cash received.
+In the balance sheet, the unfinished school is shown as work in progress: work certified plus work uncertified, minus the profit reserve, and minus the cash received.
 
 Twenty per cent of the work is certified. How much of the profit may be taken? (pause 7 seconds)
 

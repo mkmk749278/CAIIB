@@ -16,12 +16,12 @@ This is called unit costing, or output costing, you see it in bricks, coal, ceme
 But you do not want to see only the sum at the end. You want to see how it grows, step by step. For this there is a list, the cost sheet. || COST SHEET
 Let us fill one for a month. Clay and coal eighty thousand. Wages sixty thousand. Hire of a mould ten thousand. Which cost is this together, and how much? || MATERIAL 80,000 + LABOUR 60,000 + DIRECT EXPENSES 10,000 = ? || 13
 The prime cost, one lakh fifty thousand. || PRIME COST Rs 1,50,000
-Now the overheads of the factory come on top, thirty thousand. That gives the works cost. || + FACTORY OVERHEADS 30,000 = WORKS COST 1,80,000
+Now factory overheads of thirty thousand are added on top, bringing the works cost to one lakh eighty thousand. || + FACTORY OVERHEADS 30,000 = WORKS COST 1,80,000
 Then office and administration overheads, twenty thousand, bringing the cost of production to two lakh. || + ADMINISTRATION 20,000 = COST OF PRODUCTION 2,00,000
 And then selling and delivery, ten thousand, bringing the total cost of sales to two lakh ten thousand. || + SELLING, DISTRIBUTION 10,000 = COST OF SALES 2,10,000
 He burned and sold forty thousand bricks. What does one brick cost? || 2,10,000 ÷ 40,000 = ? || 12
 Five rupees and twenty-five paise. || Rs 5.25
-And if a stock is left? Bricks that are only half made are adjusted at the works cost. Finished bricks are adjusted after the cost of production. || HALF-MADE stock: at WORKS COST · FINISHED stock: after COST OF PRODUCTION
+And what if some stock is left over? Half-made bricks, called work-in-progress, are adjusted at works cost, while finished bricks are adjusted after cost of production. || HALF-MADE stock: at WORKS COST · FINISHED stock: after COST OF PRODUCTION
 You add what was there at the beginning, and take away what is left at the end. The result after the finished stock is the cost of goods sold. || + OPENING − CLOSING → COST OF GOODS SOLD
 He sold the bricks for two lakh fifty-two thousand. How much profit is that? || SALES 2,52,000 − COST 2,10,000 = ? || 10
 Forty-two thousand. || PROFIT Rs 42,000
@@ -34,7 +34,7 @@ The works cost. || WORKS COST, FACTORY COST
 In a press or a car workshop no order is like the other. There you cannot divide by the number of pieces. Each order gets a number and a sheet of its own. || JOB COSTING: each ORDER on its OWN
 This sheet is called the job cost card. It stays open until the order is finished, even if a month ends in between. || JOB COST CARD: own JOB NUMBER, open until DONE
 What is written on it? First, the material, taken from the store against a requisition slip. || MATERIAL: MATERIAL REQUISITION NOTE
-If something is left and goes back to the store, a second slip is written, and the amount is taken off the card. || left over → MATERIAL RETURN NOTE: subtract
+If unused material goes back to the store, a material return note is written, and that amount is deducted from the job cost card. || left over → MATERIAL RETURN NOTE: subtract
 If it goes to another order, a transfer note. || to another JOB → MATERIAL TRANSFER NOTE
 Then the work. Everybody writes down how many hours went into which order. That is the time card. || LABOUR: JOB TIME CARD
 And bills that belong only to this order, for example a special tool. || DIRECT EXPENSES: INVOICE with the JOB NUMBER
@@ -47,7 +47,7 @@ Job costing. || JOB COSTING
 Material and wages you can write down. But how much of the rent belongs to one order? For this there are three steps, and their names sound alike. || RENT in ONE order: 3 STEPS
 First, a cost that clearly belongs to one department goes there whole. That is allocation. || 1. ALLOCATION: WHOLE cost → ONE cost centre
 Second, a cost that several departments share is divided fairly. That is apportionment. || 2. APPORTIONMENT: SHARED cost → divided
-What is fair? The rent by floor space, the canteen by the number of people, and the power by the horsepower of the machines. || RENT: FLOOR AREA · CANTEEN: HEADS · POWER: HORSEPOWER
+What is a fair basis? Rent is shared by floor area, canteen expenses by the number of employees, and power by the horsepower of the machines. || RENT: FLOOR AREA · CANTEEN: HEADS · POWER: HORSEPOWER
 And third, from the department into the single piece. That is absorption. || 3. ABSORPTION: cost centre → each UNIT
 Usually that is done by the hour. Where machines do the work, by the machine hour. Where hands do it, by the labour hour. || MACHINE HOUR RATE · LABOUR HOUR RATE
 A department has sixty thousand rupees of overheads and three thousand machine hours. How much is one hour? || 60,000 ÷ 3,000 HOURS = ? || 10
@@ -77,9 +77,9 @@ Batch costing. || BATCH COSTING
 ## How large should the lot be?
 One question is left. The hotel is happy and wants small jars every month. Should Sankari make many at once, or a few again and again? || MANY at once or FEW often?
 Each new lot costs her two hours of cleaning and setting up. So large lots would be good. || SET-UP COST per lot: large LOTS are good
-But jars that stand on the shelf cost money too, for space and interest, that is called holding or shelf cost, so small lots would be good. || CARRYING COST: small LOTS are good
+But jars sitting on the shelf also cost money for storage space and tied-up capital, which is called holding or carrying cost, so smaller lots help reduce it. || CARRYING COST: small LOTS are good
 In between there is a size where both together cost the least. That is the economic batch quantity. || ECONOMIC BATCH QUANTITY, EBQ
-The formula goes like this. Two, times the need of the year, times the set-up cost of one lot. Divide by the cost of keeping one piece for a year, known as the carrying cost. And from that the square root. || EBQ = √( 2 × A × S ÷ C )
+The formula is the square root of two times annual demand, times the set-up cost per batch, divided by the annual carrying cost per unit. || EBQ = √( 2 × A × S ÷ C )
 She needs three thousand six hundred jars a year. Setting up costs fifty rupees, and keeping one jar for a year costs one rupee. What is under the root? || 2 × 3,600 × 50 ÷ 1 = ? || 14
 Three lakh sixty thousand. || 3,60,000
 Now press the root key. What do you see? || √3,60,000 = ? || 8

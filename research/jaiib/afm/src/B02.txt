@@ -60,6 +60,7 @@ It is too low, by eight thousand seven hundred. || PROFIT too LOW by 8,700
 ## Customers who will not pay
 Now for the last adjustment: bad debts. Her debtors owe her two lakh five thousand, and one hotel that owes five thousand has closed for good. This money is gone. || Debtors 2,05,000 · hotel closed: 5,000 is LOST
 This is a further bad debt. Add it to the bad debts in the profit and loss account, and take it off the debtors. || FURTHER BAD DEBTS: + bad debts in P&L · − DEBTORS
+The entry is, debit bad debts, credit the debtor. || Bad Debts Dr → To DEBTOR
 Two lakh is left. From experience, five per cent of this amount will not be recovered. She sets that aside. || PROVISION for DOUBTFUL DEBTS 5%
 Five per cent of which amount, of two lakh five thousand or of two lakh? || 5% of which amount? || 8
 Of two lakh. Take away the lost ones first. || of 2,00,000: FIRST deduct further bad debts

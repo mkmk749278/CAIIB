@@ -44,7 +44,7 @@ N008 · He does not lend it or invest it.
 
 > 1 C: "LENDING or INVESTMENT"
 
-N009 · Beside this a bank may do what section six allows, bills, for example, or lockers. Everything else is forbidden.
+N009 · Besides deposits and lending, a bank may do only the other activities that section six allows, such as handling bills or offering lockers. Everything else is forbidden.
 
 > 1 C: "SECTION 6: permitted business · all else FORBIDDEN"
 
@@ -94,7 +94,7 @@ N020 · And the Reserve Bank may come and look for itself. Section thirty-five, 
 
 > 1 C: "SECTION 35: INSPECTION by the RBI"
 
-N021 · Three and three, that is easy. The Reserve Bank may add three months more, if it wants.
+N021 · Remember section thirty-one as three and three: three copies in three months, and the Reserve Bank may add three months more, if it wants.
 
 > 1 C: "RBI may extend by up to 3 MONTHS"
 
@@ -160,7 +160,7 @@ N036 · Two more rules from this act, and then we go to the slips. Each month a 
 
 > 1 C: "SECTION 24(3): monthly return of LIQUID ASSETS, within 20 DAYS"
 
-N037 · And if two banks want a voluntary merger, that is section forty-four A. The shareholders of each bank must approve it by a majority in number representing two-thirds in value, and then the Reserve Bank gives its sanction.
+N037 · And if two banks want a voluntary merger, that falls under section forty-four A. More than half of each bank's shareholders by headcount, holding at least two-thirds of the share value, must approve it, and then the Reserve Bank gives its sanction.
 
 > 1 C: "SECTION 44A: majority in NUMBER + 2/3 in VALUE of each bank's shareholders + RBI SANCTION"
 
@@ -276,7 +276,7 @@ N064 · Then the totals of the general ledger go into form A and form B. That is
 
 > 1 C: "GENERAL LEDGER → FORM A · FORM B"
 
-N065 · One word from the outside, before the case. A bank also has people who watch that all rules are kept, for example know your customer, and the rules against money laundering. This work is called compliance.
+N065 · Before our case study, one quick term linked to keeping the bank's books clean: a bank also has staff who check that all rules are followed, such as know your customer and anti-money-laundering rules, and this work is called compliance.
 
 > 1 C: "COMPLIANCE: KYC and ANTI-MONEY LAUNDERING norms"
 
