@@ -1,6 +1,6 @@
 # C21 · "Watching the Loan: Monitoring, Supervision, and Loan Review" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C21_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C21_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r7: 9 / 8.5 / 9 / 9, mended
 - Syllabus: C6.1, C6.2 monitoring, supervision and loan review. Facts with opened sources: `gemini_ABM_SCRIPT_C21_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Ghataprabha Commercial Bank, Gokak: Ningappa, Shantala, loan review officer Nagendra; borrower Gokak Weaves.
@@ -126,7 +126,7 @@ N030 · Go and see. Are the machines running? Are the workers there? Is the stoc
 
 > 1 C: "Tool 1 — Unit & Godown Inspection: Physical check of operations, machinery, and security"
 
-N031 · The second tool comes every month: the statement of stock and book debts. You know it from drawing power. It shows how much stands behind the cash credit.
+N031 · The second tool comes every month: the statement of stock and book debts, the same statement used to work out drawing power, showing how much stock stands behind the cash credit.
 
 > 1 C: "Tool 2 — Monthly Stock & Book-Debt Statement: Tracks current assets & sets monthly Drawing Power (DP)"
 
@@ -146,7 +146,7 @@ N034a · An older name also comes in the options: Monthly Select Operational Dat
 
 > 1 C: "Post-sanction follow-up · MSOD (monthly) · QIS (quarterly) · audited balance sheet (yearly)"
 
-N034b · And once a year, the bank reviews the whole limit with the audited accounts. No limit should run on for years without this.
+N034b · As part of this same business check, once a year the bank also reviews the whole limit with the audited accounts. No limit should run on for years without this.
 
 > 1 C: "Tool 4B — Annual Review / Renewal: Yearly assessment on audited balance sheet"
 
@@ -170,7 +170,7 @@ N039 · Every borrower with five crore rupees or more from a bank is reported to
 
 > 1 C: "CRILC Monthly Reporting (RBI Stressed Assets Directions, 2025): Aggregate fund-based + non-fund-based exposure ≥ ₹5 crore · includes SMA status · crop-season farm loans excluded from SMA norms"
 
-N040 · Count everything he has: loans and cash credit, and also guarantees and letters of credit. And if such a borrower defaults, that goes in a weekly report, every Friday.
+N040 · Count everything he has: loans and cash credit, and also guarantees and letters of credit. And if a borrower at that five-crore level defaults, the bank reports it to CRILC in a weekly report, every Friday.
 
 > 1 C: "CRILC Weekly Default Report: Every Friday (or preceding working day) for borrowers with aggregate exposure ≥ ₹5 crore"
 
@@ -202,7 +202,7 @@ N047 · Yes. Three and two make five, and the guarantees count too.
 
 > 1 G: reveal "YES — ₹3 cr (fund) + ₹2 cr (non-fund) = ₹5 cr aggregate exposure"
 
-N047a · One kind of loan is never on this list: crop loans. They are exempt from CRILC. Other farm loans are not.
+N047a · Keep one quick exception in mind before the next question: crop loans are never on this CRILC list, though other farm loans still are.
 
 > 1 C: "CRILC exempt: crop loans · other agricultural loans of ₹5 crore and above are reported"
 
@@ -294,7 +294,7 @@ N068 · It has nine crore rupees of cash credit and three crore of letters of cr
 
 > 1 C: "Gokak Weaves Pvt Ltd (Gokak): ₹9 cr Cash Credit + ₹3 cr Letters of Credit = ₹12 cr aggregate · Status: Standard (₹0 overdue)"
 
-N069 · But look at the last three months. The stock statement came forty-five days late. The bank had to pay two letters of credit from its own pocket. Most of the sales now go through another bank. And on a surprise visit, half the looms were standing still.
+N069 · But look at the last three months. The stock statement came forty-five days late. The bank had to pay two letters of credit from its own pocket because the company could not honour them. Most of the sales now go through another bank. And on a surprise visit, half the looms were standing still.
 
 > 1 C: "Facts on file: Stock statement 45 days late · 2 devolved LCs · Sales routed to outside bank · Half of looms idle"
 

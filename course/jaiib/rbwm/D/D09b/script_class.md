@@ -1,6 +1,6 @@
 # D09b · "Twenty rupees" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · PMSBY, PMJJBY, Atal Pension Yojana, PMVVY: ages, premiums, cover, 30 days, consent, who runs them; second part of the plan of D09
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 16 of 16 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D4.4 (government schemes sold by banks).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Jayamma (62), her sons Manju (28, painter) and Raju (45, driver). Case: Budameru Commercial Bank, Nuzvid: Deepthi, Mr Rodrigues.
@@ -14,7 +14,7 @@ N001 · Jayamma has a twenty-rupee note in her fist, and two grown-up sons besid
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
-N002 · Is there really an insurance for twenty rupees a year? Last time we left this question open.
+N002 · Is there really an insurance plan for twenty rupees a year? Last time we left this question open.
 
 > 1 C: "Homework: insurance for Rs 20 a year: does it exist?"
 
@@ -114,7 +114,7 @@ N025 · No. She is above fifty.
 
 > 1 C: "No"
 
-N026 · If you join later in the year, you pay less. From December, for example, it is two hundred and twenty-eight rupees.
+N026 · If you join Jeevan Jyoti later in the insurance year, you pay less, from December, for example, it is two hundred and twenty-eight rupees.
 
 > 1 C: "Joining later: June to August 436 · September 342 · December 228 · March 114"
 
@@ -166,7 +166,7 @@ N037 · Each person can have each policy only once, even with four bank accounts
 
 > 1 C: "ONE policy per person · joint holders: each one separately"
 
-N038 · And somebody who lives abroad? If he has an account here, he can join. But the claim is paid in rupees.
+N038 · What about someone who lives abroad? If they have a bank account in India, they can join, and any claim is paid in rupees.
 
 > 1 C: "NRI with an Indian account: YES · claim paid in RUPEES"
 
@@ -178,7 +178,7 @@ N040 · For Suraksha Bima it is a general insurance company, not LIC.
 
 > 1 C: "PMSBY: public and other GENERAL insurers, NOT LIC"
 
-N041 · Of Jeevan Jyoti's four hundred and thirty-six rupees, three hundred and ninety-five go to the insurer, thirty to the agent, and eleven to the bank.
+N041 · Out of Jeevan Jyoti's four hundred and thirty-six rupees, three hundred and ninety-five rupees goes to the insurer, thirty to the agent, and eleven to the bank.
 
 > 1 C: "436 = 395 insurer + 30 agent + 11 bank"
 
@@ -262,7 +262,7 @@ N060 · Suraksha Bima, the accident insurance.
 
 > 1 C: "PMSBY: 70"
 
-N061 · Raju takes both insurances, for twenty rupees and for four hundred and thirty-six. How much does he pay in a year?
+N061 · Raju takes both insurance schemes, for twenty rupees and four hundred and thirty-six rupees. How much does he pay in a year?
 
 > 1 C: "Both together for Raju = ?" · H: 7 s
 
@@ -300,7 +300,7 @@ N069 · No. Each customer must give consent first.
 
 > 1 C: "Consent first"
 
-N070 · And a clerk of thirty, who pays income tax, wants to join the Atal Pension Yojana. Can he?
+N070 · And a thirty-year-old clerk who pays income tax wants to join the Atal Pension Yojana. Can he?
 
 > 1 C: "Q4. Pays income tax, 30 → Atal pension?" · H: 5 s
 

@@ -18,7 +18,7 @@ What belongs here? The provident fund, life insurance premiums, and the Equity L
 The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan. || 5-year tax-saving DEPOSIT · SUKANYA · ULIP
 Tuition fees for two children. And the principal of a home loan, the part of the instalment that repays the loan itself. || TUITION fees, 2 children · home loan PRINCIPAL
 What does not belong here? The interest on the home loan, and health insurance. They have sections of their own. || NOT here: home loan INTEREST · HEALTH insurance
-Only individuals and Hindu undivided families can use this section, no companies. || For INDIVIDUALS and HUFs
+Only individuals and Hindu undivided families can use this section, companies cannot. || For INDIVIDUALS and HUFs
 Shalini pays ninety thousand into the provident fund, and one lakh into an Equity Linked Savings Scheme. How much can she deduct? || EPF 90,000 + ELSS 1,00,000 → deduction? || 9
 One and a half lakh. That is the limit. || Rs 1.50 lakh (limit)
 Does a unit-linked plan have a separate limit of one lakh? || ULIP: own limit of Rs 1 lakh? || 5
@@ -30,8 +30,8 @@ The first is the Public Provident Fund, P-P-F. You can put in five hundred rupee
 The second is the Sukanya Samriddhi account, for a girl. You must open it before she is ten years old. || SUKANYA SAMRIDDHI: girl BELOW 10 YEARS
 It runs for twenty-one years. A family can open it for two girls. || 21 YEARS · at most 2 girls in a family (more only for twins, triplets)
 And if she wants to study? When she is eighteen, or has passed the tenth class, half of the money can be withdrawn. || At 18, or after class 10: up to 50 % for studies
-A man in Vanajakshi's village has three daughters, and there are no twins among them. For how many can he open this account? || 3 daughters, no twins → accounts? || 5
-For two. || 2
+A man in Vanajakshi's village has a daughter of eleven. Can he open this account for her? || Girl of 11 → Sukanya account? || 6
+No. It must be opened before she is ten. || No: BELOW 10 years
 ## The drawer for health
 The next one is section eighty D, for health insurance. In the new Act it is section one hundred and twenty-six. || OLD 80D → NEW SECTION 126: HEALTH insurance
 For yourself, your husband or wife, and your children, you can deduct up to twenty-five thousand rupees. || SELF and family: Rs 25,000
@@ -58,37 +58,37 @@ All of it. Forty-seven thousand. || Rs 47,000
 Shalini is thirty-four, and she has nine thousand of interest from a fixed deposit. How much can she deduct? || Aged 34: fixed deposit interest 9,000 → ? || 6
 Nothing. Below sixty, only the interest from a savings account counts. || Nil: only savings interest
 ## When somebody dies
-Then Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on the house? || Tax and the will
+The receipts are sorted. Only one paper is left, the deed of the house. Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on this house? || Tax and the will
 When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. Nothing was sold. || Property passing by WILL or GIFT: NO capital gains tax then
 Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well. || On later sale: the previous owner's YEARS are added
-And a father who worries about a disabled son can create a trust in his will, only for him. || TRUST made by WILL, only for a DEPENDENT relative
-The income of such a trust is taxed at the normal slab rates, and not at the maximum rate. Past exam papers have tested this exact point. || → taxed at NORMAL SLAB rates, not the maximum rate (asked)
+A will can also take care of somebody who cannot take care of himself. A father who worries about a disabled son can create a trust in his will, only for him. || TRUST made by WILL, only for a DEPENDENT relative
+The income of such a trust is taxed at the normal slab rates, and not at the maximum rate, the highest one there is. Past exam papers have tested this exact point. || → taxed at NORMAL SLAB rates, not the maximum rate (asked)
 A will works only after death, and can be changed until then. A trust can also begin during a person's life. || WILL: after death, can be changed · TRUST: can start in life
-Shalini inherits the house in March. Does she pay capital gains tax in that month? || Inherits a house in March → capital gains tax now? || 5
-No. Only when she sells it. || No
+Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax? || Inherits in March · sells in October → tax on which? || 6
+The sale in October. || Only the SALE
 ## Mulugu, Akeru Commercial Bank
 Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. He is in the old regime. || Case: Akeru Commercial Bank, Mulugu · Srinidhi (old regime)
 He paid one lakh into the Public Provident Fund, and seventy thousand in school fees for two children. How much can he deduct under eighty C? || Q1. PPF 1,00,000 + school fees 70,000 → ? || 8
 One and a half lakh. || Rs 1.50 lakh
 Is the interest on his home loan also deducted under eighty C? || Q2. Home loan interest: in 80C? || 5
 No. Only the principal is. || No
-A widow of seventy has sixty-two thousand of interest from deposits. How much can she deduct? || Q3. Aged 70: deposit interest Rs 62,000 → ? || 7
+A seventy-year-old widow earns sixty-two thousand rupees of interest from deposits. How much can she deduct? || Q3. Aged 70: deposit interest Rs 62,000 → ? || 7
 Fifty thousand. || Rs 50,000
 Finally, the branch manager, Mr Dsouza, says she can claim that deduction in the new regime as well. Is that right? || Q4. Same deduction in the new regime? || 5
 No. Only in the old regime. || No
 ## Five questions, the way they come in the paper
-Let us take five questions of the kind that comes in the paper. One. What is the limit of section eighty C? || 1. 80C limit? || 5
+Now let us try five exam-style questions. One. What is the limit of section eighty C? || 1. 80C limit? || 5
 One and a half lakh. || Rs 1.5 lakh
 Two. How much can a family below sixty deduct for its own health insurance? || 2. 80D: self and family, under 60? || 5
 Twenty-five thousand. || Rs 25,000
 Three. How much of that limit can be used for a preventive check-up? || 3. Preventive check-up? || 5
 Five thousand. || Rs 5,000
-Four. For what is the deduction under section eighty E? || 4. 80E? || 6
+Four. What is the deduction under section eighty E for? || 4. 80E? || 6
 The interest on an education loan. || Interest on education loan
 Five. For how many years does the Public Provident Fund run? || 5. PPF: years? || 5
 Fifteen years. || 15 years
 ## From memory
-All the clips are back in place. Before we finish, let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D? || Memory 1: new sections: 80C · 80D? || 8
+All the clips are back in place. Before we finish, let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D? || Memory 1: new sections: 80C · 80D? || 10
 One hundred and twenty-three, and one hundred and twenty-six. Two. Which part of a home loan instalment belongs to eighty C? || Memory 2: home loan in 80C: which part? || 6
 The principal. And the last one. Before what age must the Sukanya account be opened? || Memory 3: Sukanya: girl below? || 5
 Before the girl is ten years old. || 10 years

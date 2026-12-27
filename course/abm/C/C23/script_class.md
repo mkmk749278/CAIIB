@@ -1,6 +1,6 @@
 # C23 · "Credit Ratings: Inside the Bank and Outside It" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C23_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C23_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 8 / 8.5 / 9 / 9, mended
 - Syllabus: C7.4 credit rating: internal and external, models, migration. Facts with opened sources: `gemini_ABM_SCRIPT_C23_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pachora Mercantile Bank, Chalisgaon: Charulata, Murlidhar; Amalner Textiles, Girish.
@@ -94,7 +94,7 @@ N021 · The sheet does not look only at profit. A company can make good profit t
 
 > 1 S: Four pillars light up — Financial · Business/Industry · Management · Facility/Security
 
-N022 · The first is financial risk: the debt, the DSCR, the interest cover, the profit. This usually carries the most weight.
+N022 · The first is financial risk: the debt, the debt service coverage ratio or DSCR, the interest cover, and the profit. This usually carries the most weight.
 
 > 1 N: "Pillar 1 · Financial Risk: leverage, DSCR, interest cover, liquidity, profitability" [F4]
 
@@ -102,7 +102,7 @@ N023 · The second is business risk. Is the demand steady? Is there too much com
 
 > 1 N: "Pillar 2 · Business / Industry Risk: cyclicality, competition, buyer concentration" [F4]
 
-N024 · The third is management risk. Is the owner honest and experienced? And who will run it after him? Here Tejal is already learning the work.
+N024 · The third is management risk. Is the owner honest and experienced? And who will run it after him? Here Tejal is already being trained to take over the business.
 
 > 1 N: "Pillar 3 · Management Risk: integrity, track record, succession" [F4]
 
@@ -162,7 +162,7 @@ N038a · Before we leave the rating sheet, two famous scoring models. One is for
 
 > 1 N: "Altman Z-score: < 1.81 Distress · 1.81–2.99 Grey · > 2.99 Safe" [F14]
 
-N038c · One paper gave the five ratios and the five weights, and asked for the score. Multiply each pair and add. Working capital to total assets has one point two. Retained earnings, one point four. Earnings before interest and tax, three point three. Market value of equity to liabilities, zero point six. And sales, one.
+N038c · One paper gave the five ratios and the five weights, and asked for the score. Multiply each pair and add. Working capital to total assets has a weight of one point two, retained earnings to total assets one point four, earnings before interest and tax to total assets three point three, market value of equity to liabilities zero point six, and sales to total assets one.
 
 
 > 1 B: "Z = 1.2 × WC/TA + 1.4 × RE/TA + 3.3 × EBIT/TA + 0.6 × equity value/liabilities + 1.0 × sales/TA"
@@ -298,7 +298,7 @@ N067 · The bank's own rating usually looks at today: this month's late payments
 
 > 1 N: "Internal Rating = Point-in-Time (PiT) · reacts quickly to current stress" [F13]
 
-N068 · Banks also count how many borrowers move from one rating to another in a year. How many A's became triple B? How many defaulted? The table is called a Rating Migration Matrix. From it the bank can estimate the Probability of Default for each rating. That is where a default probability like, say, three per cent comes from.
+N068 · Because ratings shift over time, banks also count how many borrowers move from one rating to another in a year, how many A's became triple B, and how many defaulted. That table is called a Rating Migration Matrix. From it the bank can estimate the Probability of Default for each rating. That is where a default probability like, say, three per cent comes from.
 
 > 1 N: "Rating Migration / Transition Matrix tracks upgrades, downgrades, and default shifts over time" [F13]
 
@@ -334,7 +334,7 @@ N075 · Girish has two requests. I pay ten per cent interest, a good rate, so gi
 
 N076 · Question one: what is the score?
 
-> 1 H: 30 s · C: "Case Q1: Financial 65 (40%) · Business 80 (35%) · Management 80 (25%) · Compute score"
+> 1 H: 38 s · C: "Case Q1: Financial 65 (40%) · Business 80 (35%) · Management 80 (25%) · Compute score"
 
 N077 · Sixty-five times zero point four is twenty-six. Eighty times zero point three five is twenty-eight. Eighty times zero point two five is twenty. Total, seventy-four.
 
@@ -380,7 +380,7 @@ N086 · The agency looks through the whole cycle. The bank looks at today.
 
 N097 · Close your notes. Name the four things in a bank's own rating sheet. Which rating is for the borrower, and which one for the loan? And what is the lowest investment grade?
 
-> 1 H: 20 s · C: "Closing recall: Name the 4 pillars of an internal credit rating model"
+> 1 H: 28 s · C: "Closing recall: Name the 4 pillars of an internal credit rating model"
 
 N098 · Financial, business, management and facility. Obligor for the borrower, facility for the loan. And triple B minus.
 

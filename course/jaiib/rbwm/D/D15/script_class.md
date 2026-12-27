@@ -58,13 +58,13 @@ N011 · The third method needs a calculation. A shop brings in three lakh rupees
 
 > 1 C: "Net rent Rs 3 lakh a year · expected return 6 %"
 
-N012 · We divide the net yearly rent by this rate. It is called the capitalisation rate.
+N012 · We divide the net yearly rent by this rate, that means multiplying by one hundred and dividing by the percentage number. It is called the capitalisation rate.
 
 > 1 C: "VALUE = net yearly rent ÷ rate (CAPITALISATION rate)"
 
 N013 · What is the value of the shop?
 
-> 1 C: "3,00,000 ÷ 0.06 = ?" · H: 9 s
+> 1 C: "3,00,000 ÷ 0.06 = ?" · H: 16 s
 
 N014 · Fifty lakh.
 
@@ -78,9 +78,9 @@ N016 · A plot costs forty-five lakh, and the house on it thirty-five lakh. The 
 
 > 1 C: "Plot 45 + building 35 = 80 lakh · rent Rs 48,000 a month"
 
-N017 · For a whole year, the rent is five lakh seventy-six thousand. What is the gross rental yield on eighty lakh?
+N017 · For a whole year, the rent is five lakh seventy-six thousand. Adding the plot and the house gives eighty lakh in all, so what is the gross rental yield on eighty lakh?
 
-> 1 C: "5,76,000 ÷ 80,00,000 = ?" · H: 11 s
+> 1 C: "5,76,000 ÷ 80,00,000 = ?" · H: 18 s
 
 N018 · Seven point two per cent.
 
@@ -94,7 +94,7 @@ N020 · That was the gross yield. If we first subtract tax and repairs from the 
 
 > 1 C: "NET yield: after tax, repairs"
 
-N021 · A running business is valued in a similar way. We take all the money that it will bring in later, and calculate its present value. This is the discounted cash flow method. It also belongs to the income approach.
+N021 · A running business is valued in a similar way. We take all the money that it will bring in later, and calculate its present value, meaning what that future money is worth in today's rupees. This is the discounted cash flow method. It also belongs to the income approach.
 
 > 1 C: "Running BUSINESS: DISCOUNTED CASH FLOW: future cash, worth today"
 
@@ -222,17 +222,17 @@ N050 · And for a property of fifty crore rupees or more, the bank needs at leas
 
 > 1 C: "Property of Rs 50 CRORE or more: at least TWO valuations"
 
-N051 · A shopping mall is worth seventy crore. How many valuation reports does the bank need at least?
+N051 · A factory is worth forty crore, and a shopping mall seventy. For which of them does the bank need two valuations?
 
-> 1 C: "Mall worth Rs 70 crore → reports?" · H: 5 s
+> 1 C: "Factory Rs 40 crore · mall Rs 70 crore → two reports for?" · H: 6 s
 
-N052 · Two.
+N052 · For the mall. Forty crore is still below the limit.
 
-> 1 C: "At least 2"
+> 1 C: "The MALL (Rs 50 crore or more)"
 
 ## What a buyer should see
 
-N053 · The bank is protected now. But who protects a buyer like Purushottam from a pretty brochure? The real estate law, RERA.
+N053 · The bank is protected now. But who protects a buyer like Purushottam from a pretty brochure? The real estate law, RERA, the Real Estate Regulation and Development Act.
 
 > 1 C: "For the BUYER"
 
@@ -244,7 +244,7 @@ N055 · And every three months the builder must update the web page of the autho
 
 > 1 C: "Web page of the authority, updated every QUARTER"
 
-N056 · Before we practise, the textbook also mentions two foreign rules for home buyers. In England and Wales, a seller once had to prepare a folder with all the papers of the house, called the home information pack.
+N056 · Before we practise, two quick exam facts from abroad. The textbook compares our protection for home buyers with two foreign rules. In England and Wales, a seller once had to prepare a folder with all the papers of the house, called the home information pack.
 
 > 1 C: "HOME INFORMATION PACK (HIP): England and Wales, seller's papers, stopped in 2010"
 
@@ -268,7 +268,7 @@ N060 · Now some practice. In Rapur, Aparna of Kandaleru Commercial Bank checks 
 
 N061 · A house brings in a net rent of four lakh rupees a year, and the rate is eight per cent. What is its value?
 
-> 1 C: "Q1. 4,00,000 ÷ 0.08 = ?" · H: 8 s
+> 1 C: "Q1. 4,00,000 ÷ 0.08 = ?" · H: 14 s
 
 N062 · Fifty lakh.
 
@@ -284,7 +284,7 @@ N064 · She must ask an independent valuer.
 
 N065 · A deep plot has two belts of five hundred square feet each. At the front, one square foot costs six thousand rupees. What is the plot worth?
 
-> 1 C: "Q3. 2 belts of 500 sq ft, front Rs 6,000 → ?" · H: 12 s
+> 1 C: "Q3. 2 belts of 500 sq ft, front Rs 6,000 → ?" · H: 22 s
 
 N066 · Fifty lakh. Thirty lakh for the first belt, and twenty lakh for the second.
 
@@ -316,7 +316,7 @@ N072 · The belting method.
 
 > 1 C: "Belting method"
 
-N073 · Three. Which method calculates the present value of future income?
+N073 · Three. Under which of the three main approaches do we calculate the present value of future income?
 
 > 1 C: "3. Present value of future income?" · H: 5 s
 

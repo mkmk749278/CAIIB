@@ -56,7 +56,7 @@ N011 · Then she signs. She gets a copy of the loan agreement, with every docume
 
 > 1 C: "Copy of the LOAN AGREEMENT and all enclosures: always"
 
-N012 · We enter our claim on her machine with the central registry, and our bank's name goes on the insurance.
+N012 · We enter our claim on her machine with the central registry so no other lender can claim it, and our bank's name goes on the insurance.
 
 > 1 C: "Charge: CERSAI (and Registrar of Companies for a company) · insurance with bank clause"
 
@@ -120,7 +120,7 @@ N026 · So much for every month. Once a year comes the limit review. We look at 
 
 > 1 C: "Review / renewal: within 3 MONTHS of the due date"
 
-N027 · The second check is a different one, and it does not look at the customer, but at us. Somebody in the bank who never gave a loan himself takes out the file. Did we do what the sanction letter says, are the papers right, and is there a first sign of trouble? This is the loan review mechanism.
+N027 · The next check is a different one, and it does not look at the customer, but at us. Somebody in the bank who had no part in sanctioning this loan takes out the file. Did we do what the sanction letter says, are the papers right, and is there a first sign of trouble? This is the loan review mechanism.
 
 > 1 C: "LOAN REVIEW MECHANISM (LRM): independent check after sanction · compliance, documents, early warning"
 
@@ -140,13 +140,13 @@ N031 · Yes. Together it is five and a half.
 
 > 1 C: "Fund + non-fund = Rs 5.5 crore"
 
-N032 · And the same five crore counts for one more check. If a loan of this size has already gone bad, an outside auditor must count the stock once a year.
+N032 · And the same five crore counts for one more check. If a loan of this size has already gone bad, an outside auditor must carry out a stock audit once a year.
 
 > 1 C: "Bad loans Rs 5 crore +: yearly STOCK AUDIT by an external agency"
 
 ## How it looks in our own books
 
-N033 · All these checks tell us whether Rohini's loan is healthy. And that matters for the bank's own books too. A healthy loan brings income, a bad one does not. Who makes the rules for that? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
+N033 · All these checks tell us whether Rohini's loan is healthy. And that matters for the bank's own books too, because a healthy loan and a bad one are counted differently in our profit. Who makes the rules for that? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
 
 > 1 C: "ACCOUNTING STANDARDS: made by ICAI · notified by the Central Government (Companies Act, 2013, s. 133)"
 
@@ -154,7 +154,7 @@ N034 · For a healthy loan we may count the interest as income before it has bee
 
 > 1 C: "STANDARD loan: interest on ACCRUAL · bad loan: only on RECEIPT"
 
-N035 · Even for healthy loans we put a little money aside, a provision. Where do we show it? A bank's balance sheet has numbered lists, called Schedules. The loans stay in their own list at the full amount, and the provision stands separately, in Schedule five.
+N035 · Even for healthy loans we put a little money aside, a provision. Where do we show it? A bank's balance sheet has numbered lists, called Schedules. The loans stay in their own list at the full amount, and the provision stands separately, in Schedule five for other liabilities and provisions.
 
 > 1 C: "Provision on standard assets: SCHEDULE 5 · NOT netted from advances"
 

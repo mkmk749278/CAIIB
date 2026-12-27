@@ -52,7 +52,7 @@ N010 · What does not belong here? The interest on the home loan, and health ins
 
 > 1 C: "NOT here: home loan INTEREST · HEALTH insurance"
 
-N011 · Only individuals and Hindu undivided families can use this section, no companies.
+N011 · Only individuals and Hindu undivided families can use this section, companies cannot.
 
 > 1 C: "For INDIVIDUALS and HUFs"
 
@@ -98,13 +98,13 @@ N021 · And if she wants to study? When she is eighteen, or has passed the tenth
 
 > 1 C: "At 18, or after class 10: up to 50 % for studies"
 
-N022 · A man in Vanajakshi's village has three daughters, and there are no twins among them. For how many can he open this account?
+N022 · A man in Vanajakshi's village has a daughter of eleven. Can he open this account for her?
 
-> 1 C: "3 daughters, no twins → accounts?" · H: 5 s
+> 1 C: "Girl of 11 → Sukanya account?" · H: 6 s
 
-N023 · For two.
+N023 · No. It must be opened before she is ten.
 
-> 1 C: "2"
+> 1 C: "No: BELOW 10 years"
 
 ## The drawer for health
 
@@ -202,7 +202,7 @@ N045 · Nothing. Below sixty, only the interest from a savings account counts.
 
 ## When somebody dies
 
-N046 · Then Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on the house?
+N046 · The receipts are sorted. Only one paper is left, the deed of the house. Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on this house?
 
 > 1 C: "Tax and the will"
 
@@ -214,11 +214,11 @@ N048 · Only if Shalini sells it later, the gain is taxed. And when calculating 
 
 > 1 C: "On later sale: the previous owner's YEARS are added"
 
-N049 · And a father who worries about a disabled son can create a trust in his will, only for him.
+N049 · A will can also take care of somebody who cannot take care of himself. A father who worries about a disabled son can create a trust in his will, only for him.
 
 > 1 C: "TRUST made by WILL, only for a DEPENDENT relative"
 
-N050 · The income of such a trust is taxed at the normal slab rates, and not at the maximum rate. Past exam papers have tested this exact point.
+N050 · The income of such a trust is taxed at the normal slab rates, and not at the maximum rate, the highest one there is. Past exam papers have tested this exact point.
 
 > 1 C: "→ taxed at NORMAL SLAB rates, not the maximum rate (asked)"
 
@@ -226,13 +226,13 @@ N051 · A will works only after death, and can be changed until then. A trust ca
 
 > 1 C: "WILL: after death, can be changed · TRUST: can start in life"
 
-N052 · Shalini inherits the house in March. Does she pay capital gains tax in that month?
+N052 · Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax?
 
-> 1 C: "Inherits a house in March → capital gains tax now?" · H: 5 s
+> 1 C: "Inherits in March · sells in October → tax on which?" · H: 6 s
 
-N053 · No. Only when she sells it.
+N053 · The sale in October.
 
-> 1 C: "No"
+> 1 C: "Only the SALE"
 
 ## Mulugu, Akeru Commercial Bank
 
@@ -256,7 +256,7 @@ N058 · No. Only the principal is.
 
 > 1 C: "No"
 
-N059 · A widow of seventy has sixty-two thousand of interest from deposits. How much can she deduct?
+N059 · A seventy-year-old widow earns sixty-two thousand rupees of interest from deposits. How much can she deduct?
 
 > 1 C: "Q3. Aged 70: deposit interest Rs 62,000 → ?" · H: 7 s
 
@@ -274,7 +274,7 @@ N062 · No. Only in the old regime.
 
 ## Five questions, the way they come in the paper
 
-N063 · Let us take five questions of the kind that comes in the paper. One. What is the limit of section eighty C?
+N063 · Now let us try five exam-style questions. One. What is the limit of section eighty C?
 
 > 1 C: "1. 80C limit?" · H: 5 s
 
@@ -298,7 +298,7 @@ N068 · Five thousand.
 
 > 1 C: "Rs 5,000"
 
-N069 · Four. For what is the deduction under section eighty E?
+N069 · Four. What is the deduction under section eighty E for?
 
 > 1 C: "4. 80E?" · H: 6 s
 
@@ -318,7 +318,7 @@ N072 · Fifteen years.
 
 N073 · All the clips are back in place. Before we finish, let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D?
 
-> 1 C: "Memory 1: new sections: 80C · 80D?" · H: 8 s
+> 1 C: "Memory 1: new sections: 80C · 80D?" · H: 10 s
 
 N074 · One hundred and twenty-three, and one hundred and twenty-six. Two. Which part of a home loan instalment belongs to eighty C?
 

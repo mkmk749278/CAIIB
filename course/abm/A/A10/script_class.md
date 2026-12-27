@@ -1,6 +1,6 @@
 # A10 · "From Single Odds to Expected Rupees: Random Variables, Expectation, and Standard Deviation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A10_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A10_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked · second listen before recording, 27 Dec 2026, r10: 9 / 8 / 9.5 / 9, mended
 - Syllabus: A6.3, A6.4, A6.5. Facts with opened sources: `gemini_ABM_SCRIPT_A10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Subarnarekha Bank, Jamshedpur: Dipankar, Barnali, Pranjal.
@@ -36,7 +36,7 @@ N006 · By the time we finish, you will classify random variables, verify any pr
 
 ## Discrete and Continuous Random Variables
 
-N007 · Before touching a calculator, Alka names what we are measuring. Whenever a random outcome is turned into a real number — like rupees earned or number of cash-outs at an Automated Teller Machine, or ATM — statistics calls that numerical outcome a random variable, usually written as capital X.
+N007 · Before touching a calculator, Alka names what we are measuring. Whenever a random outcome is turned into a real number, like rupees earned or number of ATM cash-outs, statistics calls that numerical outcome a random variable, usually written as capital X.
 
 > 1 C: "Random Variable (X): Maps each random outcome to a real number"
 
@@ -130,7 +130,7 @@ N022f · The CDF. With the PDF, you still have to find an area.
 
 > 1 G: "CDF ✓"
 
-N022g · Before we return to Lucknow's discrete profit table, let us take one quick minute for a continuous curve that shows up in past papers: the exponential distribution. It is used for how long you wait or how long a machine lasts, and you need only the mean.
+N022g · Since we just looked at continuous curves, take one quick minute for a continuous distribution that shows up in past papers before we return to Lucknow's profit table: the exponential distribution. It is used for how long you wait or how long a machine lasts, and you need only the mean.
 
 
 > 1 S: a curve that starts high and falls away · "exponential: waiting time, lifetime"
@@ -278,7 +278,7 @@ N053 · Finally, press the square-root key on one point four eight seven five: y
 
 > 1 B: "SD(X) = √1.4875 ≈ 1.22 outages"
 
-N053x · One quick exam extension on this same standard deviation: if a paper asks for the standard error of a forty-day average — meaning how much the sample mean itself can vary — divide the standard deviation by the square root of forty, so one point two one nine six divided by six point three two four six gives zero point one nine two eight.
+N053x · One quick exam extension on this same standard deviation: if a paper asks for the standard error of a forty-day average, meaning how much the sample mean itself can vary, simply divide the standard deviation by the square root of forty. Here, one point two one nine six divided by six point three two four six gives zero point one nine two eight.
 
 > 1 B: "n = 40: SE = 1.2196 ÷ √40 = 1.2196 ÷ 6.3246 = 0.1928 · (÷ 40 ✗)"
 
@@ -329,7 +329,7 @@ N058b · One quick visual note before we finish Lucknow's cost spread: how does 
 
 > 1 C: "Probability chart: bar height = P(X = x) · heights add to 1"
 
-N059 · Keep our fourth memory hook close: Shift moves the mean alone; scale stretches the spread, and squares the variance.
+N059 · Keep this last memory hook close: Shift moves the mean alone; scale stretches the spread, and squares the variance.
 
 > 1 C: "Hook: Shift moves the mean alone; scale stretches the spread, and squares the variance"
 
@@ -445,7 +445,7 @@ N086 · Zero — continuous probability is always measured over an interval, nev
 
 > 1 B: "RF 4 Answer: Zero (intervals only)"
 
-N087 · Five. In a single loan trial, a borrower either pays the Equated Monthly Instalment, or EMI, on time with probability zero point nine zero, or defaults with probability zero point one zero. What is the variance of this single trial?
+N087 · Five. In a single loan trial, a borrower either pays the EMI on time with probability zero point nine zero, or defaults with probability zero point one zero. What is the variance of this single trial?
 
 > 1 C: "RF 5: Single trial · p = 0.90, q = 0.10 · Variance?" · H: 7 s
 

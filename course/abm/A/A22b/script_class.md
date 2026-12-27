@@ -1,6 +1,6 @@
 # A22b · "Table by Table to the Best Mix: The Simplex Method" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r9: 7.5 / 9 / 9.5 / 9, mended, heard again
 - Syllabus: A8.2. Facts with opened sources: `gemini_ABM_SCRIPT_A22b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Nagavali Bank, Srikakulam: Srinivas, Kavitha, Ramesh.
@@ -63,7 +63,7 @@ N012 · Step two is setting up the first table. Where does simplex always start?
 
 > 1 C: "Table 0 (Origin corner: x = 0, y = 0, Z = 0). Highlight Basic column: s1 = 100, s2 = 110."
 
-N013 · When X is zero and Y is zero, all one hundred credit hours sit in S one, all one hundred ten audit hours sit in S two, and total profit Z is zero. So S one and S two are our starting basic variables, the ones that are active in the plan now.
+N013 · When X is zero and Y is zero, all one hundred credit hours sit in S one, all one hundred ten audit hours sit in S two, and total profit Z is zero. So S one and S two are our starting basic variables, the ones active in the plan now, which we call the basis.
 
 > 1 C: "Keep ONLY Basic & RHS columns lit: s1 = 100, s2 = 110, Z = 0."
 
@@ -167,7 +167,7 @@ N038 · Forty is smaller than one hundred, so row S two leaves the basis, and on
 
 > 1 G: "Box pivot element 1.5 at (row s2, col y)."
 
-N039 · Build the new Y row by dividing every entry of row S two by one point five: zero stays zero; one point five divided by one point five is one; minus zero point five divided by one point five is minus one third; one divided by one point five is two thirds; and sixty divided by one point five is forty.
+N039 · Build the new Y row by dividing every entry of row S two by one point five. Under X, zero stays zero. Under Y, one point five becomes one. Under S one, minus zero point five becomes minus one third. Under S two, one becomes two thirds. And on the right hand side, sixty becomes forty.
 
 > 1 B: "New y-row: [0, 1, -1/3, 2/3 | 40]."
 
@@ -179,7 +179,7 @@ N041 · Now check the final bottom row Z minus C with basic profits fifty for X 
 
 > 1 B: "Spotlight ONLY slack columns s1 [2/3, -1/3] and s2 [-1/3, 2/3]."
 
-N042 · Under S one, multiply each row's profit by its fraction and add: fifty times two thirds is one hundred thirds, minus forty thirds leaves sixty thirds, which simplifies cleanly to plus twenty.
+N042 · Under S one, multiply each row's profit by its fraction and add: fifty times two thirds is one hundred thirds, and forty times minus one third is minus forty thirds; together that leaves sixty thirds, which simplifies cleanly to plus twenty.
 
 > 1 B: "s1: 50(2/3) + 40(-1/3) = (100 - 40) ÷ 3 = +20."
 
@@ -191,7 +191,7 @@ N044 · Look at the entire bottom row: zero, zero, plus twenty, plus ten. Not a 
 
 > 1 G: "Optimal Table 2 bottom row: [0, 0, +20, +10] >= 0 -> OPTIMAL!"
 
-N045 · Read Alka's final answer straight off the right hand side: X equals thirty housing loans, Y equals forty MSME loans, and both S one and S two are zero. Total profit Z is fifty times thirty — one thousand five hundred — plus forty times forty — one thousand six hundred — which equals three thousand one hundred thousand, or thirty one lakh rupees, matching our graph to the exact rupee.
+N045 · Read Alka's final answer straight off the right hand side: X equals thirty housing loans, Y equals forty MSME loans, and both S one and S two are zero. Now the total profit Z. Fifty times thirty is one thousand five hundred. Forty times forty is one thousand six hundred. Together that is three thousand one hundred. We count in thousand rupees, so that is thirty one lakh, matching our graph to the exact rupee.
 
 > 1 B: "Final answer: x = 30, y = 40, s1 = 0, s2 = 0, Z = 3,100 (₹31.00 lakh)."
 
@@ -207,7 +207,7 @@ N048 · Check it on your calculator: twenty times one hundred credit hours is tw
 
 > 1 G: "Green tick on 3,100 duality match."
 
-N048a · This cross-check has a name, duality. Every problem has a partner problem. If the first one looks for the most profit, the partner looks for the least cost. Limits become variables, and variables become limits. And both give the same final figure.
+N048a · This cross-check has a name, duality. Every problem has a partner problem. If the first one looks for the most profit, the partner looks for the least cost. Our hour limits become the partner's shadow-price variables, and our loan variables become its limits. And both give the same final figure.
 
 
 > 1 C: "Duality: max profit ↔ min cost · limits ↔ variables · same final value"
@@ -246,7 +246,7 @@ N054b · One. An artificial variable is still in the basis, with a value above z
 
 > 1 C: "Artificial variable still there → infeasible"
 
-N054c · Two. A variable outside the basis shows zero in the last row. Then another plan gives the same profit. More than one best answer.
+N054c · Two. A variable outside the basis shows zero in the last row. Then another plan gives the same profit. We have more than one best answer, or multiple optimal solutions.
 
 
 > 1 C: "Zero under a non-basic variable → multiple optimal solutions"

@@ -1,6 +1,6 @@
 # A11 · "Ten Loans in a Row, or Three Outages a Day? Binomial and Poisson Distributions" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A11_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 8.5
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A11_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 8.5 · second listen before recording, 27 Dec 2026, r9: 7 / 8 / 9.5 / 8.5, mended, heard again
 - Syllabus: A6.6 and A6.7. Facts with opened sources: `gemini_ABM_SCRIPT_A11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Mahakoshal Bank, Jabalpur: Sudhakar, Nidhi, Arjun.
@@ -69,7 +69,7 @@ N014 · Suppose Dheeraj checks a fixed batch of five independent retail loans, w
 
 > 1 B: "Given: n = 5, p = 0.10, q = 0.90"
 
-N015 · First, what is the probability that exactly two loans out of five default?
+N015 · Try the first one on your calculator, and pause the video if you need longer. What is the probability that exactly two loans out of five default?
 
 > 1 B: "Find P(X = 2) = 5C2 × (0.10)² × (0.90)³" · H: 25 s
 
@@ -91,7 +91,7 @@ N019 · Step four: multiply zero point one by zero point seven two nine—your d
 
 N020 · Now watch how fast the complement rule handles the follow-up question often paired with this: what is the probability that at least one loan defaults?
 
-> 1 B: "Find P(X ≥ 1) = 1 − P(X = 0)" · H: 15 s
+> 1 B: "Find P(X ≥ 1) = 1 − P(X = 0)" · H: 25 s
 
 N021 · Instead of adding every positive default count from one up to five separately, compute zero defaults first: five C zero is one and zero point one to the zero is one, so P of zero is simply zero point nine to the fifth power.
 
@@ -107,7 +107,7 @@ N023 · Subtract from one: press one, minus, zero point five nine zero four nine
 
 N024 · One more slice from the same five-loan batch: what is the probability of at most one default, meaning X less than or equal to one?
 
-> 1 B: "Find P(X ≤ 1) = P(0) + P(1)" · H: 20 s
+> 1 B: "Find P(X ≤ 1) = P(0) + P(1)" · H: 30 s
 
 N025 · Never forget zero. At most one always means zero defaults plus one default.
 
@@ -125,9 +125,9 @@ N028 · Now pick up your basic calculator and try a four-loan batch yourself.
 
 > 1 S: "Learner Practice 1: n = 4 loans, p = 0.20, q = 0.80"
 
-N029 · Out of four independent loans, each has a zero point two zero chance of late payment and a zero point eight zero chance of timely payment. Pause the video for a minute and find four probabilities in order: zero late loans, exactly one, at least one, and at most one.
+N029 · Out of four independent loans, each has a zero point two zero chance of late payment and a zero point eight zero chance of timely payment. Pause the video for a minute and find four probabilities in order: zero late loans, at least one, exactly one, and at most one.
 
-> 1 B: "Given: n = 4, p = 0.20, q = 0.80 | Find: P(0), P(1), P(≥1), P(≤1)" · H: 15 s
+> 1 B: "Given: n = 4, p = 0.20, q = 0.80 | Find: P(0), P(≥1), P(1), P(≤1)" · H: 30 s
 
 N030 · Check your display step by step: P of zero is zero point eight to the fourth power—zero point eight times zero point eight is zero point six four, times zero point six four gives zero point four zero nine six; so P of at least one is one minus zero point four zero nine six, equal to zero point five nine zero four.
 
@@ -253,7 +253,7 @@ N059 · One quick warning about the letter e in this formula: e is not an error 
 
 > 1 G: "e ≈ 2.718 (mathematical constant, NEVER 'error'!)"
 
-N060 · Usually the exam prints e to the minus lambda right inside the question. If it is ever missing, multiply two point seven one eight by itself lambda times, jot that down, and divide one by that number.
+N060 · Usually the exam prints e to the minus lambda right inside the question. If it is ever missing and lambda is a whole number, multiply two point seven one eight by itself lambda times, jot that down, and divide one by that number.
 
 > 1 B: "If omitted: e to the power −λ = 1 ÷ (2.718 × 2.718 × ... λ times)"
 
@@ -365,7 +365,7 @@ N087 · With lambda equal to one, P of zero is simply e to the minus one, which 
 
 > 1 G: "P(0) = e to the power −1 = 0.3679"
 
-N087a · One unusual Poisson question also came up in a past paper when lambda is very large: a restaurant gets one hundred visitors a day on average, and the question asks for the chance of getting exactly one hundred. Your calculator cannot work out the factorial of one hundred.
+N087a · Before we wrap up Poisson, watch out for one unusual past-paper twist when lambda is very large: a restaurant gets one hundred visitors a day on average, and the question asks for the chance of getting exactly one hundred. Your calculator cannot work out the factorial of one hundred.
 
 
 > 1 B: "λ = 100 · P(X = 100) = ?" · 2 N: "100! → calculator error"
@@ -395,11 +395,11 @@ N088 · Past exams also ask how the Binomial and Poisson curves are shaped, star
 
 > 1 C: "Shape Card: Binomial vs Poisson Skewness & Kurtosis"
 
-N089 · For a Binomial distribution, skewness is q minus p divided by the square root of n p q — so whenever p equals zero point five, skewness is zero and the curve is perfectly symmetrical. Its kurtosis, written beta-two, is three plus the fraction one minus six p q divided by n p q.
+N089 · For a Binomial distribution, skewness is q minus p divided by the square root of n p q — so whenever p equals zero point five, skewness is zero and the curve is perfectly symmetrical. Its kurtosis, written beta-two, starts from the bell-curve benchmark of three and adds a fraction: one minus six p q on top, divided by n p q at the bottom.
 
 > 1 B: "Binomial: Skewness = (q − p) ÷ √(npq) | Kurtosis β₂ = 3 + (1 − 6pq) ÷ (npq)"
 
-N090 · For a Poisson distribution, skewness is one divided by the square root of lambda — so Poisson is always positively skewed and grows more symmetrical as lambda increases. Its kurtosis, beta-two, is simply three plus one divided by lambda.
+N090 · For a Poisson distribution, skewness is one divided by the square root of lambda. That number is always above zero, so Poisson always leans to the right. It is positively skewed, and it grows more symmetrical as lambda increases. Its kurtosis, beta-two, is simply three plus one divided by lambda.
 
 > 1 B: "Poisson: Skewness = 1 ÷ √λ (always > 0) | Kurtosis β₂ = 3 + (1 ÷ λ)"
 
@@ -415,7 +415,7 @@ N092 · Now let us test every tool together at another branch: Mahakoshal Bank i
 
 N093 · Question one: Nidhi tracks one hundred independent microloans where forty per cent—zero point four zero—are repeat borrowers and sixty per cent—zero point six zero—are first-timers; calculate the Binomial Variance and Standard Deviation of repeat borrowers.
 
-> 1 B: "Case Q1: n = 100, p = 0.40, q = 0.60 | Find: Variance & SD" · H: 15 s
+> 1 B: "Case Q1: n = 100, p = 0.40, q = 0.60 | Find: Variance & SD" · H: 20 s
 
 N094 · Variance is one hundred times zero point four zero times zero point six zero, equal to twenty-four; press square root on twenty-four, and the display shows four point eight nine nine zero.
 

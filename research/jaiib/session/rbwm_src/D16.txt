@@ -30,7 +30,7 @@ Three people apply. One lives in a rented flat. One owns a house, but has rented
 The one who lives in his own house. || Own, self-occupied
 Banks and housing finance companies offer it. || By BANKS and HOUSING FINANCE COMPANIES
 The scheme was introduced by the National Housing Bank in two thousand seven. || Scheme by the NATIONAL HOUSING BANK (NHB), 2007
-If an option says that only housing finance companies offer it, it is wrong. || "Only housing finance companies" = wrong
+So if an exam option claims that only housing finance companies offer it, mark it wrong. || "Only housing finance companies" = wrong
 ## How is it paid?
 How is the money paid? Every month, every quarter, or every year, as they like. || Paid MONTHLY · quarterly · yearly
 For medical treatment, a part can also be paid at once, as a lump sum. || or a LUMP SUM, only for MEDICAL treatment
@@ -61,7 +61,7 @@ Now one from the paper. A house is worth forty lakh, and the bank goes up to six
 We need three numbers. What is the amount at the end, what is the rate for one quarter, and how many quarters are there? || S = ? · r = ? · n = ? || 11
 Twenty-four lakh rupees, three per cent, and sixty quarters. || S = 24,00,000 · r = 0.03 · n = 60
 The paper gives us F, five point eight nine one six. || F = 5.8916
-Multiply twenty-four lakh by zero point zero three, and divide by F minus one. How much is paid each quarter? || 24,00,000 × 0.03 ÷ 4.8916 = ? || 14
+Multiply twenty-four lakh by zero point zero three, and divide by F minus one, pause the video if you need a few extra seconds on your calculator. How much is paid each quarter? || 24,00,000 × 0.03 ÷ 4.8916 = ? || 24
 About fourteen thousand seven hundred and twenty rupees. || about Rs 14,720
 ## And at the end?
 And when must this loan be paid back? When the last borrower has died. || Due when: the LAST borrower DIES
@@ -75,11 +75,11 @@ No. She can stay as long as she lives. || No
 In another family, the debt is eighteen lakh, and the house is sold for forty lakh. How much do the heirs get? || Debt 18 lakh, sold for 40 lakh → heirs get? || 7
 Twenty-two lakh. || Rs 22 lakh
 One more advantage is the tax. The monthly payments are a loan, and not an income. So there is no income tax on them. || Monthly money: LOAN, not income → NO income tax
-And there is no capital gains tax when the house is mortgaged, because nothing was sold. || Mortgaging: no capital gains tax
+And there is no capital gains tax, the tax you pay on profit from selling a property, when the house is mortgaged, because nothing was sold. || Mortgaging: no capital gains tax
 Must Venkoba pay income tax on his monthly payments from the bank? || Monthly payment: taxable income? || 5
 No. They are a loan. || No
 ## Udayagiri, Boggeru Commercial Bank
-Now some practice. In Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank. || Case: Boggeru Commercial Bank, Udayagiri · Sahithi · widow, 68
+Now some practice. Let us step into another branch for practice: in Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank. || Case: Boggeru Commercial Bank, Udayagiri · Sahithi · widow, 68
 Her building has only fourteen years of life left. Can she get a reverse mortgage on it? || Q1. House has 14 years left → possible? || 6
 No. It needs at least twenty years. || No: 20 years needed
 Her sister's house is worth fifty lakh, and the bank goes up to half of the value. How large can the debt be at the end? || Q2. 50 lakh × 50 % = ? || 7
@@ -107,5 +107,5 @@ The heirs. || Heirs
 They sign, both of them, slowly. Then Lokesh counts out the first five thousand rupees, and gives the notes to Venkoba. Count them, he says. You taught me that. || M: centre "D16: reverse mortgage" · "Bank pays you, debt grows, you stay owner" · "60 + · couple 60 and 55 · house 20 years" · "NHB 2007 · up to 20 years" · "S × r ÷ (F − 1), not EMI" · "Due: last one dies, sells, leaves · heirs first" · "No tax"
 Venkoba counts. It is correct. || Rs 5,000: correct
 And with this, our course comes to an end too. From the first deposit to the last house. You know Chethan, Rahmath, Poornima and Lokesh now, and you know much more than on the first day. || From the first deposit to the last house
-What is left for you to do? Take one map a day, and say aloud what is on it. Then practise with the questions. || One map a day, aloud · then the questions
+What is left for you to do? Take one revision map a day, and say aloud what is on it. Then practise with the questions. || One map a day, aloud · then the questions
 At half past five Poornima pulls down the shutter. Halfway, she stops, and looks out. You can still come in, she says. || Retail Banking & Wealth Management: complete

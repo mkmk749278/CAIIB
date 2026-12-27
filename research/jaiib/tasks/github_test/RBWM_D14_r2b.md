@@ -74,7 +74,7 @@ Now the formula. P, multiplied by r, multiplied by F, and all that divided by F 
 
 There are two traps. First, the rate must be for one month. Twelve per cent a year is one per cent a month, so r is zero point zero one.
 
-Second, n is in months. Ten years are a hundred and twenty months.
+Second, n must be in months, so ten years is a hundred and twenty months.
 
 A loan runs for two years, at six per cent a year. What are r and n? (pause 8 seconds)
 
@@ -96,7 +96,7 @@ Another loan has the same rate and the same time, but it is ten lakh rupees. You
 
 Ten times as much, about eighty-eight thousand eight hundred and fifty rupees.
 
-And for a loan of one lakh twenty thousand, with the same rate and time, what is the instalment? (pause 9 seconds)
+And for a loan of one lakh twenty thousand, with the same rate and time, what is the instalment? (pause 13 seconds)
 
 Ten thousand six hundred and sixty-two.
 
@@ -126,9 +126,9 @@ About forty-one lakh rupees. That is far more than the loan.
 
 And after five years of paying, he still owes almost twenty-three lakh, because the first instalments are mostly interest.
 
-Sometimes the question is turned round. A woman knows how much she can pay every month. How large a loan can she get?
+Sometimes the exam turns the question around: a woman knows how much she can pay every month, and asks how large a loan she can get.
 
-Then we turn the formula round. The instalment, multiplied by F minus one, and divided by r multiplied by F.
+Then we flip the formula around: take the instalment, multiply by F minus one, and divide by r times F.
 
 She can pay eight thousand one hundred and seven rupees a month, for fifty months. The rate is one per cent a month, and F is one point six four four six.
 
@@ -140,7 +140,7 @@ If the interest rate rises, and she pays the same instalment, can she borrow mor
 
 Less.
 
-That same reverse formula also tells us how much somebody still owes, we simply take n as the months that are left.
+That same reverse formula also tells us how much somebody still owes, we simply take n as the number of months left.
 
 Purushottam has a floating rate. That means, the bank may change it during the loan, up or down. What happens if it rises?
 
@@ -148,9 +148,9 @@ Then he has a choice. A higher instalment, a longer time, or a bit of both. For 
 
 But the time cannot be stretched so far that the instalment does not even cover the interest. Then the debt would grow, and that is not allowed.
 
-One more moment in the life of a loan. The house is still being built, and the bank has paid out only a part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
+Now look at one more stage in a home loan: while the house is still being built, the bank pays out only part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
 
-Eight lakh of his loan have been paid out, at nine per cent a year. How much interest does he pay for one month? (pause 9 seconds)
+Eight lakh of his loan has been paid out at nine per cent a year. How much interest does he pay for one month? (pause 9 seconds)
 
 Six thousand rupees.
 
@@ -164,11 +164,11 @@ His instalment is eight thousand seven hundred and ninety-two rupees. How much o
 
 Eight hundred and thirty-three rupees.
 
-And how much of the first instalment is principal? (pause 7 seconds)
+And how much of the first instalment is principal? (pause 10 seconds)
 
 Seven thousand nine hundred and fifty-nine.
 
-He pays twelve such instalments. How much interest does he pay in the whole year? (pause 10 seconds)
+He pays twelve such instalments. How much interest does he pay in the whole year? (pause 18 seconds)
 
 Five thousand five hundred and four.
 

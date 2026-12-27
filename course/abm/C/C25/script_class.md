@@ -1,6 +1,6 @@
 # C25 · "Evening of the Thirty-First: Warning Buckets, NPA Classes, and Provisions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C25_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C25_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 8.5 / 8 / 9.5 / 9, mended
 - Syllabus: C8.1 SMA, NPA, asset classes, provisioning. Facts with opened sources: `gemini_ABM_SCRIPT_C25_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Dudhganga Commercial Bank, Balapur: Sulochana, Bajirao; Gajanan Spinning Mills.
@@ -59,7 +59,7 @@ N012 · Thirty more, and it is twenty-ninth June. That night, it becomes a Non-P
 
 N015 · Now you. Another instalment was due on thirty-first December and was not paid. February has twenty-eight days this year. On which date is it SMA one, SMA two, and NPA?
 
-> 1 C: "Due 31 December · February has 28 days · SMA-1? SMA-2? NPA?" · H: 30 s
+> 1 C: "Due 31 December · February has 28 days · SMA-1? SMA-2? NPA?" · H: 40 s
 
 N016 · Thirtieth January. Then one day of January, twenty-eight of February and one of March: first March. And thirty days more is thirty-first March.
 
@@ -91,7 +91,7 @@ N026 · Farm loans follow the crop, not the ninety days. For a short crop, it is
 
 > 1 C: "Farm loans: short-duration crops 2 crop seasons · long-duration crops 1 crop season"
 
-N026a · Two more go into this list. A bill that is more than ninety days late. And a limit that nobody has renewed for one hundred eighty days after its due date.
+N026a · Two more go into this list: a bill purchased or discounted by the bank that stays unpaid for more than ninety days, and a limit that nobody has renewed for one hundred eighty days after its due date.
 > 1 C: "Bill overdue over 90 days → NPA · limit not renewed within 180 days of the due date → NPA"
 
 N026b · The computer checks these signs every day. But the management sits down with the list of bad loans every quarter. Papers have asked how often, and they want quarterly.
@@ -157,7 +157,7 @@ N040 · If the loan had no real security from the first day, it is ten per cent 
 
 > 1 C: "Unsecured from the start: 25 % · infrastructure with escrow: 20 %"
 
-N040a · No real security means ten per cent of the loan or less, on the first day. Now, fifteen lakh of security behind a sub-standard loan of one hundred. Do we split it, and take twenty-five per cent on the open part?
+N040a · No real security means ten per cent of the loan or less, on the first day. Now suppose there is fifteen lakh of security behind a sub-standard loan of one hundred lakh. Do we split it, and take twenty-five per cent on the open part?
 
 
 > 1 C: "Unsecured = security ≤ 10 % from the first day · loan 100, security 15, sub-standard · split it?" · H: 6 s
@@ -204,9 +204,9 @@ N047b · There is a faster table too, accelerated provisioning. It is for compan
 
 > 1 C: "Accelerated, 6 months to 1 year as NPA: secured 15 → 25 % · unsecured 25 → 40 % (infrastructure 20 %)"
 
-N047c · In the second year, forty on the covered part. From the third year, one hundred on everything. Now such a loan, eighty crore, without security, seven months bad. How much?
+N047c · In the second year, which is the first doubtful year, forty on the covered part. From the third year, one hundred on everything. Now such a loan, eighty crore, without security, seven months bad. How much?
 
-> 1 B: "Accelerated · unsecured · ₹80 crore · 7 months as NPA = ?" · H: 12 s
+> 1 B: "Accelerated · unsecured · ₹80 crore · 7 months as NPA = ?" · H: 18 s
 
 N047d · Forty per cent of eighty, thirty-two crore. And even a good loan to such a company needs five per cent.
 
@@ -285,7 +285,7 @@ N066 · Sixty minus twenty is forty. ECGC takes twenty, and twenty is left. Then
 
 > 1 C: "60 − 20 = 40 · cover 20 · left 20 · 20 × 40 % = 8 · ₹28 lakh"
 
-N066a · CGTMSE works in the same order. Security first, then the cover, on what is left. RBI's own example gives a limit: seventy-five per cent of the loan, or seventy-five per cent of the uncovered part, or a fixed amount, whichever is the least.
+N066a · CGTMSE works in the same order. Security first, then the cover, on what is left. RBI's own example sets a cap: seventy-five per cent of the loan, seventy-five per cent of the uncovered part, or a fixed rupee cap if one is given, whichever is the least.
 
 
 > 1 C: "CGTMSE cover in RBI's example: least of 75 % of the loan · 75 % of the uncovered part · the fixed limit (₹37.50 lakh)" [IRACP para 111, Illustration III]
@@ -305,7 +305,7 @@ N066d · Now step away from loans for one special provision that still shows up 
 
 > 1 C: "Nostro: unmatched debit, more than 2 years → 100 % provision"
 
-N066e · And an unmatched credit? After three years, it goes into a Blocked Account, and counts for the cash reserve ratio, CRR, and the statutory liquidity ratio, SLR.
+N066e · And an unmatched credit? After three years, it goes into a Blocked Account as a bank liability, so it counts for the cash reserve ratio, CRR, and the statutory liquidity ratio, SLR.
 
 
 > 1 C: "Nostro: unmatched credit, more than 3 years → Blocked Account, counted for CRR and SLR"

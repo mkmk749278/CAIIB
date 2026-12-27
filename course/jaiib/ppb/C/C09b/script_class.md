@@ -1,6 +1,6 @@
 # C09b · "Who Told Them?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C09 (account aggregators, open banking, fintech, regtech, suptech, social media banking)
+- Status: **c1.6 LOCKED (27 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: C9.2 to C9.6 (fintech, regtech, account aggregator, open banking, hashtag banking).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Puttamma (flour mill), Tanvi from a young company. Case: Kosi Commercial Bank, Supaul: Sarita, Lakhan, Mannan.
@@ -52,11 +52,11 @@ N010 · He is not a bank. He is a Non-Banking Financial Company, an N-B-F-C, and
 
 > 1 C: "AA = NBFC, regulated by RBI (Account Aggregator Directions 2025)"
 
-N011 · He needs at least two crore of his own funds. RBI sorts all N-B-F-Cs into four layers, by size and by risk. He lends no money himself, and he is always in the lowest one, the base layer.
+N011 · He needs at least two crore rupees of his own funds. RBI sorts all N-B-F-Cs into four layers by size and risk, and because he lends no money himself, he is always in the lowest one, the base layer.
 
 > 1 C: "Net owned fund: Rs 2 CRORE · always in the BASE LAYER"
 
-N012 · One paper said he may keep the data for ninety days. How long may he really keep it?
+N012 · One past paper claimed an account aggregator can keep the data for ninety days. How long can it actually keep the data?
 
 > 1 C: ""AA may store data for 90 days" → really?" · H: 5 s
 
@@ -220,7 +220,7 @@ N050 · A mini statement.
 
 > 1 C: "Mini statement"
 
-N051 · Before that you must register the account with the bank. And for a payment you must confirm once more, on a secure page of the bank.
+N051 · Before using hashtag banking, you must register your account with the bank. And for any payment you must confirm once more, on a secure page of the bank.
 
 > 1 C: "Register first · payments only with OTP / PIN on a secure page"
 
@@ -228,7 +228,7 @@ N052 · Now a case from the paper. A bank lets customers pay by voice on social 
 
 > 1 C: "Voice payments on social media, security worries → close it?" · H: 7 s
 
-N053 · No. It should make it safer, for example by checking the voice, and with a second proof.
+N053 · No. It should make it safer, for example by verifying the voice and adding a second check.
 
 > 1 C: "Keep it, add VOICE BIOMETRICS + two factors"
 
@@ -250,7 +250,7 @@ N057 · The company that brings them says, we have looked at them too, he spends
 
 > 1 C: "Q2. AA has read the data → ?" · H: 6 s
 
-N058 · It may not read them at all.
+N058 · It is not allowed to read them at all.
 
 > 1 C: "Data-blind"
 
@@ -266,7 +266,7 @@ N061 · A customer asks openly under a photo how much balance is in his account,
 
 > 1 C: "Q4. Account number in a public post → ?" · H: 6 s
 
-N062 · She does not answer there. She asks him to write to her in the safe channel, and to delete the number.
+N062 · She does not reply publicly there; instead, she asks him to delete his account number and message the bank through a secure channel.
 
 > 1 C: "No private data in public"
 
@@ -280,7 +280,7 @@ N064 · Consent.
 
 > 1 C: "Explicit consent"
 
-N065 · Two. Who regulates it?
+N065 · Two. Who regulates account aggregators?
 
 > 1 C: "2. AA regulated by?" · H: 4 s
 

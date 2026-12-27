@@ -18,8 +18,8 @@ There are three parties in this. We hold the data and give it, so we are the fin
 The other bank, which wants to use it, is the financial information user, or F-I-U. || FIU = FINANCIAL INFORMATION USER: uses the data (the other bank)
 And the account aggregator is the postman between them. || AA: the carrier in between
 He is not a bank. He is a Non-Banking Financial Company, an N-B-F-C, and RBI has given him a certificate. || AA = NBFC, regulated by RBI (Account Aggregator Directions 2025)
-He needs at least two crore of his own funds. RBI sorts all N-B-F-Cs into four layers, by size and by risk. He lends no money himself, and he is always in the lowest one, the base layer. || Net owned fund: Rs 2 CRORE · always in the BASE LAYER
-One paper said he may keep the data for ninety days. How long may he really keep it? || "AA may store data for 90 days" → really? || 5
+He needs at least two crore rupees of his own funds. RBI sorts all N-B-F-Cs into four layers by size and risk, and because he lends no money himself, he is always in the lowest one, the base layer. || Net owned fund: Rs 2 CRORE · always in the BASE LAYER
+One past paper claimed an account aggregator can keep the data for ninety days. How long can it actually keep the data? || "AA may store data for 90 days" → really? || 5
 Not for one minute. || No storage
 Our bank gives Puttamma's data. The other bank uses it. Which one is the provider, and which one is the user? || Gives · looks at → FIP? FIU? || 7
 We are the provider, the other one is the user. || FIP · FIU
@@ -62,23 +62,23 @@ So the bank has one verified page. It asks for a security code for each payment.
 Some banks let you send a short word with a hash before it, type hash bal, and your balance comes back as a reply. That is hashtag banking. || HASHTAG BANKING: commands with #, e.g. #bal, #mini
 And if a customer types hash mini, what does he want? || #mini → ? || 4
 A mini statement. || Mini statement
-Before that you must register the account with the bank. And for a payment you must confirm once more, on a secure page of the bank. || Register first · payments only with OTP / PIN on a secure page
+Before using hashtag banking, you must register your account with the bank. And for any payment you must confirm once more, on a secure page of the bank. || Register first · payments only with OTP / PIN on a secure page
 Now a case from the paper. A bank lets customers pay by voice on social media, and security concerns come up. Should it shut down the service? || Voice payments on social media, security worries → close it? || 7
-No. It should make it safer, for example by checking the voice, and with a second proof. || Keep it, add VOICE BIOMETRICS + two factors
+No. It should make it safer, for example by verifying the voice and adding a second check. || Keep it, add VOICE BIOMETRICS + two factors
 ## Supaul, Kosi Commercial Bank
 Puttamma has taken off her shoes at last, so now some practice. In Supaul, Sarita of Kosi Commercial Bank has four customers today, and each of them asks about one of these new things. || Case: Kosi Commercial Bank, Supaul · Sarita
 Lakhan wants a loan. She would like to see his statements of another bank, without paper. Who may bring them? || Q1. Statements from another bank, no paper → ? || 5
 An account aggregator, if Lakhan says yes. || AA + consent
 The company that brings them says, we have looked at them too, he spends a lot. What is wrong with that? || Q2. AA has read the data → ? || 6
-It may not read them at all. || Data-blind
+It is not allowed to read them at all. || Data-blind
 Mannan talks about the software with which the bank checks new customers' papers, and he calls it suptech. What is it really? || Q3. Bank's KYC tool → ? || 5
 Regtech. || RegTech
 A customer asks openly under a photo how much balance is in his account, and writes his account number too. What does she do? || Q4. Account number in a public post → ? || 6
-She does not answer there. She asks him to write to her in the safe channel, and to delete the number. || No private data in public
+She does not reply publicly there; instead, she asks him to delete his account number and message the bank through a secure channel. || No private data in public
 ## Five questions, the way they come in the paper
 Five from the paper. One. What must the customer give before an account aggregator may move any data? || 1. AA: nothing without? || 4
 Consent. || Explicit consent
-Two. Who regulates it? || 2. AA regulated by? || 4
+Two. Who regulates account aggregators? || 2. AA regulated by? || 4
 The Reserve Bank. || RBI
 Three. Small sums from many people, collected online. What is that? || 3. Small sums from many people? || 5
 Crowdfunding. || Crowdfunding

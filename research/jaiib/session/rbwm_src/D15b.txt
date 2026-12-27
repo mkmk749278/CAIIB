@@ -14,7 +14,7 @@ Let us begin with the first half of the question. || First: how much a year?
 Every building has two lives. How long it can stand is its physical life. || PHYSICAL life: how long it stands
 With a concrete frame that is sixty to eighty years. With brick walls only, it is forty to sixty. || CONCRETE FRAME: 60 to 80 years · BRICK walls: 40 to 60
 How long it is worth using is its economic life. This one is shorter. || ECONOMIC life: how long it PAYS: shorter
-Because one day the repairs cost more than the building brings in, although it is still standing. || Costs more than it brings
+It is shorter because one day the repairs cost more than the building brings in, even though the walls are still standing. || Costs more than it brings
 The remaining life is the economic life, minus the present age. || REMAINING life = economic life − present age
 And the bank wants this remaining life to be longer than the loan. || Must be longer than the LOAN
 A house has an economic life of sixty years, and it is forty-five years old. A customer wants a loan for twenty years. Will the bank agree? || Life 60, age 45, loan 20 years → ? || 8
@@ -36,14 +36,14 @@ If there is no scrap value, the book value reaches zero at the end. || No scrap:
 The second is the written down value method. Here the percentage is the same every year, but it is taken from the value that is left. || 2. WRITTEN DOWN VALUE (WDV): same PERCENTAGE of what is LEFT (asked 28 times)
 So the depreciation is high at first, and then it becomes smaller every year. || Amount falls every year · book value falls
 A building is worth forty lakh, and the rate is twenty per cent. In the first year it loses eight lakh, and thirty-two lakh are left. || 40 lakh · 20 % · year 1: − 8 → 32
-In the second year it loses twenty per cent of thirty-two lakh. How much is that, and how much is left? || Year 2: 20 % of 32 = ? · left? || 10
+In the second year it loses twenty per cent of thirty-two lakh. How much is that, and how much is left? || Year 2: 20 % of 32 = ? · left? || 14
 Six lakh forty thousand. And twenty-five lakh sixty thousand are left. || 6.40 · left 25.60 lakh
 In the third year it loses five lakh twelve thousand, and twenty lakh forty-eight thousand are left. || Year 3: − 5.12 → Rs 20.48 lakh
 There is a quicker way on the calculator: if twenty per cent goes each year, eighty per cent stays, so just multiply forty lakh by zero point eight, three times. || QUICK: × 0.8 for each year: 40 × 0.8 × 0.8 × 0.8 = 20.48
 Now you. One lakh rupees, a rate of ten per cent, and three years. What is the written down value? || 1,00,000 × 0.9 × 0.9 × 0.9 = ? || 11
 Seventy-two thousand nine hundred. || Rs 72,900
-Sixty lakh rupees, a rate of twenty-five per cent, and three years. What is the written down value here? || 60 lakh × 0.75 × 0.75 × 0.75 = ? || 13
-Twenty-five lakh thirty-one thousand. || Rs 25,31,250
+Sixty lakh rupees, a rate of twenty-five per cent, and three years. What is the written down value here? || 60 lakh × 0.75 × 0.75 × 0.75 = ? || 22
+Twenty-five lakh thirty-one thousand, rounded to the nearest thousand. || Rs 25,31,250
 And what if the exam does not give you the rate, and asks you to find it? In one year, the value has fallen from five lakh to four lakh. What is the rate of depreciation? || 5 lakh → 4 lakh in 1 year → rate? || 8
 Twenty per cent. || 1 ÷ 5 = 20 %
 Can the value ever become zero with this method? No, because a part of something is always left. || WDV: NEVER reaches zero · SLM: can
@@ -56,33 +56,33 @@ A careful owner builds a sinking fund. Every year he puts in the same amount, an
 At the end there is enough in it to replace the building. || Aim: the REPLACEMENT cost (or the capital) at the end of life (asked 10 times)
 Is it meant for daily repairs, like paint or a new tap? No. Those are paid from the rent. || NOT for daily repairs or running costs (asked)
 And it does not make the building last longer. || It does NOT make the house last longer
-What is a sinking fund for, a new tap or a new building? || Sinking fund: for a new tap or a new house? || 5
-A new building. || Replacement
+A pipe bursts, and the owner pays the plumber out of his sinking fund. Is that what the fund is for? || Burst pipe → sinking fund? || 5
+No. It is there for the day when the building must be replaced. || No: only for REPLACEMENT
 ## How much into the tin?
 How much must he put in every year? You know this calculation already. It is the annuity, only backwards. || How much each year?
 In the annuity we knew the yearly payment, and we looked for the amount at the end. Here we know the amount at the end, and we look for the yearly payment. || Annuity turned round
-The formula is the target amount, multiplied by the rate, and divided by F minus one. F is again one plus the rate, multiplied once for each year. || YEARLY SUM = S × r ÷ (F − 1) · F = (1 + r) to the power n
+The formula is the target amount, multiplied by the rate, and divided by F minus one. F is again the compound factor, one plus the rate, multiplied by itself once for each year. || YEARLY SUM = S × r ÷ (F − 1) · F = (1 + r) to the power n
 He needs five lakh rupees in five years, at eight per cent. F is one point four six nine three. || S = 5,00,000 · r = 0.08 · n = 5 · F = 1.4693
 The upper part is five lakh multiplied by zero point zero eight, forty thousand. The lower part is zero point four six nine three. || 40,000 ÷ 0.4693
-Divide the two. How much must he put in every year? || 40,000 ÷ 0.4693 = ? || 11
+Divide the two. How much must he put in every year? || 40,000 ÷ 0.4693 = ? || 16
 About eighty-five thousand two hundred and thirty rupees. || about Rs 85,230
 In five years he puts in about four lakh twenty-six thousand himself, and the interest does the rest. || 5 × 85,230 = 4.26 lakh, rest = interest
 Now you. He needs five lakh rupees in five years, at six per cent. F is one point three three eight two. || S = 5,00,000 · r = 0.06 · F = 1.3382
-How much must he put in every year? || 30,000 ÷ 0.3382 = ? || 12
+How much must he put in every year? || 30,000 ÷ 0.3382 = ? || 22
 About eighty-eight thousand seven hundred rupees. || about Rs 88,700
 Often the paper gives you the ready sinking fund factor. Then you only multiply the target amount by it. || SINKING FUND FACTOR = r ÷ (F − 1) → yearly sum = S × factor
 He needs thirty lakh rupees in twenty-five years, and the factor is zero point zero two zero nine five. || S = 30,00,000 · factor 0.02095
-How much must he put in every year? || 30,00,000 × 0.02095 = ? || 11
+How much must he put in every year? || 30,00,000 × 0.02095 = ? || 18
 Sixty-two thousand eight hundred and fifty. || Rs 62,850
 If the interest rate is higher, must he put in more or less every year? || Higher rate → yearly sum more or less? || 5
 Less, because the interest does more of the work. || Less
 Sinking funds are not only for buildings. A town that has borrowed money with bonds for ten years also builds one, to repay them. || Towns and companies: to REPAY BONDS
-In the balance sheet it is shown as sinking fund investment. || Balance sheet: SINKING FUND INVESTMENT (asset), with a reserve
+Because that money is set aside and invested outside, in the balance sheet it is shown as sinking fund investment. || Balance sheet: SINKING FUND INVESTMENT (asset), with a reserve
 ## Narasaraopet, Ongeru Commercial Bank
-Now some practice. In Narasaraopet, Jahnavi of Ongeru Commercial Bank looks at an oil press that costs fifteen lakh rupees. || Case: Ongeru Commercial Bank, Narasaraopet · Jahnavi · press Rs 15 lakh
+Now some practice. Let us step out of Bhadra Bank for a quick branch drill: in Narasaraopet, Jahnavi of Ongeru Commercial Bank looks at an oil press that costs fifteen lakh rupees. || Case: Ongeru Commercial Bank, Narasaraopet · Jahnavi · press Rs 15 lakh
 Its scrap value is three lakh, and its life is eight years. By the straight line method, how much is the depreciation for one year? || Q1. (15 − 3) ÷ 8 = ? || 9
 One lakh fifty thousand rupees. || Rs 1,50,000
-Now the written down value method for the same press, at twenty per cent. What is its value after two years? || Q2. 15 lakh × 0.8 × 0.8 = ? || 10
+Now use the written down value method on the same press's full cost, without subtracting scrap value, at twenty per cent. What is its value after two years? || Q2. 15 lakh × 0.8 × 0.8 = ? || 15
 Nine lakh sixty thousand. || Rs 9.60 lakh
 The owner wants to have twelve lakh for a new press. The sinking fund factor is zero point one. How much must he put in every year? || Q3. 12,00,000 × 0.1 = ? || 8
 One lakh twenty thousand. || Rs 1,20,000

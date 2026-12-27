@@ -1,6 +1,6 @@
 # A05 · "When One Giant Loan Spoils the Average: Median, Quartiles, and Mode" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/7/8/7, every point fixed, r2 asked
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/7/8/7, every point fixed, r2 asked · second listen before recording, 27 Dec 2026, r9: 7 / 8.5 / 9 / 8.5, mended, heard again
 - Syllabus: A3.5, A3.6. Facts with opened sources: `gemini_ABM_SCRIPT_A05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Chambal Bank, Kota: Sangeeta, Pankaj, Manish.
@@ -30,7 +30,7 @@ N005 · Remember that single corporate trust account in our very first class tha
 
 > 5 G: Link arrow from ₹4 crore bungalow loan to the inflated ₹56L mean
 
-N006 · By the end of this class, you will be able to find the typical value of any raw or grouped banking table using the median, the quartiles, and the mode — even when a smudge wipes out one frequency — and estimate a missing average from the other two.
+N006 · By the end of this class, you will be able to find the typical value of any raw or grouped banking table using the median, the quartiles, and the mode, even when one frequency is missing from the table, and estimate a missing average from the other two.
 
 > 6 M: Lesson compass — "Median · Quartiles · Mode · Missing Frequency · Empirical Estimate"
 
@@ -112,7 +112,7 @@ N025 · Three cuts make four slices — three quartiles divide a dataset into fo
 
 > 25 N: "Three cuts make four slices → 3 quartiles"
 
-N025a · When your data is just a plain list of numbers rather than a grouped table, you find quartiles by counting their position in the sorted list. Arrange it from small to large, and the first quartile stands at the place n plus one, divided by four. The third quartile is at three times that place.
+N025a · When your data is just a plain list of numbers rather than a grouped table, you find quartiles by counting their position in the sorted list. Arrange it from small to large, count how many items you have, call that total n, and the first quartile stands at the place n plus one, divided by four. The third quartile is at three times that place.
 
 
 > 1 C: "Plain list: Q1 at (n + 1) ÷ 4 · Q3 at 3(n + 1) ÷ 4"
@@ -169,7 +169,7 @@ N035 · Follow the cumulative column for the first running total that reaches or
 
 > 35 G: Highlight row "20–30 | f = 27 | CF = 45" as Median Class
 
-N036 · Here is the grouped median formula in two clean parts: start at the lower boundary of the median class, then add a fraction — total divided by two minus the preceding cumulative frequency, divided by the median class frequency — and multiply that fraction by the class width.
+N036 · Here is the grouped median formula in two clean parts: start at the lower boundary of the median class, then add a fraction multiplied by the class width. The top of that fraction is half the total count, minus the preceding cumulative frequency. The bottom is the median class frequency.
 
 > 36 C: "Median = L + [(N/2 − cf) ÷ f] × h"
 
@@ -223,7 +223,7 @@ N048 · For the third quartile, replace total divided by four with three times t
 
 N049 · Now your turn on that same eighty-loan Lucknow table: find the third quartile in lakh rupees. Stop the video if you need longer.
 
-> 49 B: Lucknow 5-row table visible — "0–10:5 (5) | 10–20:13 (18) | 20–30:27 (45) | 30–40:20 (65) | 40–50:15 (80) · Find Q3 (3N/4 = 60)" · H: 15 s
+> 49 B: Lucknow 5-row table visible — "0–10:5 (5) | 10–20:13 (18) | 20–30:27 (45) | 30–40:20 (65) | 40–50:15 (80) · Find Q3 (3N/4 = 60)" · H: 30 s
 
 N050 · The first cumulative frequency crossing sixty is sixty-five, which puts us in the thirty to forty bracket: lower boundary thirty, preceding cumulative frequency forty-five, frequency twenty, width ten.
 
@@ -299,7 +299,7 @@ N067 · Now cross-multiply one side at a time, keeping f-one minus twelve on the
 
 > 67 B: "f1 − 12 = 1.2 f1 − 16.8"
 
-N068 · Now move the plain numbers to one side and the f-one terms to the other: sixteen point eight minus twelve gives four point eight, and one point two f-one minus one f-one leaves zero point two f-one.
+N068 · Now bring minus sixteen point eight to the left, where it becomes plus. Sixteen point eight minus twelve gives four point eight. Then move the one f-one to the right. One point two f-one minus one f-one leaves zero point two f-one.
 
 > 68 B: "16.8 − 12 = 1.2 f1 − f1 → 4.8 = 0.2 f1"
 
@@ -331,7 +331,7 @@ N075 · What if the rain smudge hits a median table instead of a mode table? Sup
 
 > 75 B: "N = 60 (N/2 = 30) · Median = 26 · Class 20–30 (L = 20, h = 10) · cf = 18 · Find f"
 
-N076 · Use that same peel-off habit. Twenty-six minus twenty is six. Total divided by two is thirty, minus eighteen is twelve. Twelve times width ten is one hundred twenty, and dividing by six gives a median class frequency of twenty.
+N076 · Use that same peel-off habit. Twenty-six minus twenty is six. Total divided by two is thirty, minus eighteen is twelve. So twelve divided by the missing frequency, times width ten, must equal six. Multiply twelve by ten to get one hundred twenty, divide by six, and the median class frequency is twenty.
 
 > 76 C: "Calc: 30 − 18 = × 10 = ÷ 6 = 20 · Verify: 20 + (12 ÷ 20) × 10 = 26"
 
@@ -365,7 +365,7 @@ N083 · Hear this warning plainly and keep it with you: mode equals three median
 
 > 83 G: Stamp "ESTIMATE, NOT A LAW" across the empirical formula
 
-N084 · Recall our own eighty-loan Lucknow table: its arithmetic mean is twenty-eight point three eight lakh and its median is twenty-eight point one five lakh, so three median minus two mean gives twenty-seven point six nine lakh, while the true grouped mode we worked was twenty-six point six seven lakh — close, useful, and not identical.
+N084 · Take our own eighty-loan Lucknow table: if you compute its arithmetic mean, it comes to twenty-eight point three eight lakh, and we already found its median as twenty-eight point one five lakh, so three median minus two mean gives twenty-seven point six nine lakh, while the true grouped mode we worked was twenty-six point six seven lakh. Close, useful, and not identical.
 
 > 84 B: "Lucknow check: Empirical = 27.69L vs Actual Mode = 26.67L (close estimate, not exact)"
 
@@ -409,7 +409,7 @@ N093 · Twenty point five lakh. Because Kota's brackets are inclusive with a gap
 
 N094 · Question two: using that same sixty-account Kota table with the true lower boundary of twenty point five and width ten, calculate the grouped median overdraft limit in lakh rupees.
 
-> 94 B: "Q2: Kota Table on board (L = 20.5, N/2 = 30, cf = 16, f = 20, h = 10) → Find Median" · H: 25 s
+> 94 B: "Q2: Kota Table on board (L = 20.5, N/2 = 30, cf = 16, f = 20, h = 10) → Find Median" · H: 40 s
 
 N095 · Thirty minus preceding cumulative frequency sixteen equals fourteen; fourteen divided by twenty equals zero point seven; multiply by width ten equals seven; plus twenty point five gives twenty-seven point five lakh rupees. Do not mix it up with twenty-eight point zero, which comes from plugging raw twenty-one instead of twenty point five, or with a negative number from using thirty-six as the preceding cumulative frequency.
 
@@ -417,7 +417,7 @@ N095 · Thirty minus preceding cumulative frequency sixteen equals fourteen; fou
 
 N096 · Question three: on that same Kota table standing on the board, the twenty-one to thirty bracket also holds the highest count of twenty accounts. Find the grouped mode in lakh rupees.
 
-> 96 B: "Q3: Modal class 21–30 (L = 20.5, f1 = 20, f0 = 12, f2 = 18, h = 10) → Find Mode" · H: 25 s
+> 96 B: "Q3: Modal class 21–30 (L = 20.5, f1 = 20, f0 = 12, f2 = 18, h = 10) → Find Mode" · H: 40 s
 
 N097 · Numerator twenty minus twelve equals eight; denominator two times twenty minus twelve minus eighteen equals ten; eight divided by ten times ten equals eight; plus twenty point five gives twenty-eight point five lakh rupees. Many pick twenty-nine point zero by forgetting the true lower boundary, or misread the denominator by adding twelve and eighteen instead of subtracting both from forty.
 
@@ -487,7 +487,7 @@ N112 · Twenty-five lakh rupees: sort them first as twelve, eighteen, twenty-fiv
 
 N113 · Question six: in a moderately skewed distribution, the median is twenty and the mode is fourteen. Using the empirical relation, find the estimated arithmetic mean.
 
-> 113 B: "Q6: Median = 20 · Mode = 14 → Find estimated Mean" · H: 15 s
+> 113 B: "Q6: Median = 20 · Mode = 14 → Find estimated Mean" · H: 25 s
 
 N114 · Two mean equals three median minus mode: three times twenty is sixty, minus fourteen equals forty-six, divided by two gives an estimated mean of twenty-three.
 
@@ -509,6 +509,6 @@ N117 · One quick homework sum for your own notebook before next class: in a mod
 
 > 117 N: "Homework: Mean = ₹42,000, Median = ₹39,000 → Estimate Mode"
 
-N118 · Next time, two branches post the same average loan size, yet one branch stays steady while the other swings wildly from month to month, so we turn to dispersion. Fold away Lucknow's loan ladder, and I will meet you back at the desk when we measure spread.
+N118 · Next time, two branches post the same average loan size, yet one branch stays steady while the other swings wildly from month to month, so we turn to dispersion. Close your Lucknow notebook for today, and I will meet you back at the desk when we measure spread.
 
 > 118 S: Alka folds the Lucknow sanction sheet; next class preview on spread
