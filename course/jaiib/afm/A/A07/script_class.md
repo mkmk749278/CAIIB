@@ -22,7 +22,7 @@ N003 · He says, small companies use A-S, the big ones use Ind A-S. That means I
 
 > 1 C: "AS: smaller companies ↔ INDIAN ACCOUNTING STANDARDS (Ind AS): large companies"
 
-N004 · Three stops tonight. Who must use them, and since when?
+N004 · Three stops tonight: who must use them and since when, the older Ind A-S numbers, and the eight newer ones above one hundred.
 
 > 1 C: "1. WHO and WHEN 2. The NUMBERS 3. The ones the exam asks"
 
@@ -40,11 +40,11 @@ N007 · The first step was in April twenty sixteen. All companies with a net wor
 
 > 1 C: "PHASE 1: 1 APRIL 2016 · net worth Rs 500 CRORE or more, listed OR unlisted"
 
-N008 · The second step was on the first of April, twenty seventeen: all other listed companies, however small, and unlisted ones from two hundred and fifty crore, and once a company moves to Ind A-S, it can never go back to A-S even if its net worth falls.
+N008 · The second step was on the first of April, twenty seventeen: all other listed companies, however small, and unlisted ones from two hundred and fifty crore. And once a company moves to Ind A-S, it can never go back to A-S even if its net worth falls.
 
 > 1 C: "PHASE 2: 1 APRIL 2017 · ALL other listed + unlisted from Rs 250 CRORE"
 
-N009 · And with each of them its family. The holding company, the subsidiaries, associates and joint ventures.
+N009 · Each such company brings its whole family along: the holding company, the subsidiaries, associates, and joint ventures.
 
 > 1 C: "plus HOLDING, SUBSIDIARY, ASSOCIATE, JOINT VENTURE"
 
@@ -90,7 +90,7 @@ N019 · No.
 
 ## Why the numbers are so strange
 
-N020 · Now to the numbers. We need Arul's pen here. The world's rules have two kinds of names. The old ones are called I-A-S, with numbers up to forty-one. The newer ones are called I-F-R-S, and they start again from one.
+N020 · Now to the numbers. We need Arul's pen here. The world's rules have two kinds of names. The older international ones are called I-A-S, International Accounting Standards, with numbers up to forty-one. The newer ones are called I-F-R-S, International Financial Reporting Standards, and they start again from one.
 
 > 1 C: "World: IAS 1 to 41 (old) · IFRS 1, 2, 3 … (new)"
 
@@ -144,7 +144,7 @@ N032 · Ind A-S twenty-one is foreign exchange rates. It has a word of its own, 
 
 > 1 C: "Ind AS 21: FOREIGN EXCHANGE RATES"
 
-N033 · That is the money of the place in which the company really lives and works. For Arul's company, the rupee.
+N033 · That is the money of its primary economic environment, the place where the company really lives and works. For Arul's company, the rupee.
 
 > 1 C: "FUNCTIONAL CURRENCY: money of the main economic surroundings"
 

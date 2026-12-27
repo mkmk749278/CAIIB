@@ -52,7 +52,7 @@ N010 · And it is a photograph. It shows one single day, not a year.
 
 > 1 C: "a BALANCE SHEET: position ON ONE DATE"
 
-N011 · Capital one lakh eighty thousand, liabilities one lakh. How big are the total assets?
+N011 · Capital is one lakh eighty thousand, and liabilities are one lakh. What are the total assets?
 
 > 1 C: "Capital 1,80,000 · liabilities 1,00,000: total assets?" · H: 9 s
 
@@ -98,7 +98,7 @@ N021 · One lakh. The assets are two lakh together.
 
 > 1 C: "2,00,000 − 1,00,000 = Rs 1,00,000"
 
-N022 · Bankers are more careful still. They take out what they cannot sell, such as goodwill. This is the tangible net worth.
+N022 · Bankers are more careful still. They subtract items you cannot sell separately, like goodwill, the value of a business's reputation. What remains is called tangible net worth.
 
 > 1 C: "TANGIBLE NET WORTH = net worth − INTANGIBLE and fictitious assets"
 
@@ -136,7 +136,7 @@ N030 · And fourth, only the right side moves. The bank is ready to become a par
 
 > 1 C: "4. liability − , capital + (loan becomes capital)"
 
-N031 · In a past paper it was the other way. A company turns share capital into a loan. What happens to the total of the balance sheet?
+N031 · In a past paper it was the other way round: a company converts share capital into a loan. What happens to the total of the balance sheet?
 
 > 1 C: "EQUITY converted into a LOAN: total of the balance sheet?" · H: 9 s
 
@@ -174,7 +174,7 @@ N039 · And two make it smaller. Losses, and what she takes out for herself.
 
 > 1 C: "CAPITAL − : LOSS · DRAWINGS"
 
-N040 · So the long form of the equation is this. Assets are liabilities, plus the old capital, plus new capital, plus income, minus expenses, minus drawings.
+N040 · So the long form of the equation is this. Assets equal liabilities, plus the old capital, plus new capital, plus income, minus expenses, minus drawings.
 
 > 1 C: "EXTENDED: Assets = Liabilities + opening Capital + additional Capital + Revenues − Expenses − Drawings"
 
@@ -224,7 +224,7 @@ N051 · By twenty lakh. And on the right side the loan rises by twenty as well.
 
 > 1 C: "+ 20 lakh = loan + 20 lakh"
 
-N052 · Another one. Assets ten lakh, liabilities two, capital eight. The company borrows one lakh fifty thousand, and from this it buys equipment for fifty thousand.
+N052 · Let us try one more. Start with assets of ten lakh, liabilities of two lakh, and capital of eight lakh. The company borrows one lakh fifty thousand, and from this it buys equipment for fifty thousand.
 
 > 1 C: "Assets 10 lakh = 2 + 8 · borrows 1,50,000 · buys equipment 50,000 from it"
 
@@ -248,11 +248,11 @@ N057 · By thirty-five thousand. Only the profit, not the whole sale.
 
 > 1 C: "only the PROFIT: Rs 35,000"
 
-N058 · Remember a machine that is sold above its book value. The same. The cash comes, the machine goes, and the gain goes to capital.
+N058 · Remember a machine that is sold above its book value. It works the same way. Cash comes in, the machine goes out, and the profit on the sale increases capital.
 
 > 1 C: "asset sold: cash + , asset − book value, GAIN → capital"
 
-N059 · Five hundred of salary are paid in advance. What changes?
+N059 · Now suppose five hundred rupees of salary is paid in advance. What changes?
 
 > 1 C: "Salary 500 paid in ADVANCE: what changes?" · H: 10 s
 
@@ -286,7 +286,7 @@ N066 · So it grew by one lakh ninety thousand. Is this all profit? Careful. He 
 
 > 1 C: "+ 1,90,000 · but NEW capital 1,00,000: subtract"
 
-N067 · And he took sixty thousand home. That was profit too, he has only spent it. So add it.
+N067 · And he took sixty thousand home as drawings. That also came out of his earnings, so add it back.
 
 > 1 C: "DRAWINGS 60,000: add back"
 

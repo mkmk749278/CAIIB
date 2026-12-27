@@ -13,7 +13,7 @@ Such things are intangible assets. Today you learn which ones may enter the book
 ## What it is
 There is an accounting standard only for this, AS Twenty-six. It gives a definition that the paper quotes word for word, so we take it apart. || AS 26: INTANGIBLE ASSETS
 Without physical substance. You cannot touch it. || WITHOUT PHYSICAL SUBSTANCE
-Identifiable. You can separate it from the rest and say, this here is it. This software, this patent. || IDENTIFIABLE
+Identifiable. That means you can separate it from the rest of the business and point to it, this software, this patent. || IDENTIFIABLE
 And non-monetary. It is not money, and not a claim to money. || NON-MONETARY
 Here is the trap. A customer owes Sankari five thousand. You cannot touch this claim either. Is it an intangible asset? || Debtors Rs 5,000: also not touchable. Intangible asset? || 9
 No. It is a claim to money, a financial asset. || NO: monetary, a FINANCIAL asset
@@ -46,9 +46,9 @@ Twenty lakh. Research is always an expense. || Rs 20 lakh
 Sankari's software is in the book now with twenty thousand. It does not rust. Does it stay there for ever? || Software 20,000: for ever?
 No. In a few years a new version comes, or the licence ends. So its cost is spread over the useful life, too. You know the word. Amortisation. || spread over the USEFUL LIFE = AMORTISATION
 How long is this life? You estimate it. But the standard gives you a limit to think about. It presumes that no intangible asset lives longer than ten years. || AS 26 presumes: NOT more than 10 YEARS
-Presumes, that is not a wall. If you have strong proof for a longer life, you may take it. The books say, a rebuttable presumption. To rebut means to disprove. || REBUTTABLE presumption: strong proof can change it
+Presumes does not mean a hard wall. If you have strong proof for a longer life, you may take it. The books call this a rebuttable presumption. To rebut means to disprove. || REBUTTABLE presumption: strong proof can change it
 Now the law gives some rights a life of their own. A patent in India lasts twenty years from the day of filing. || PATENT in India: 20 YEARS from the date of FILING
-But if in eight years everybody uses something better, the patent is worthless in the market. Then you take eight. The shorter of the two. || LEGAL life or ECONOMIC life → the SHORTER
+But if in eight years everybody uses something better, the patent is worthless in the market. Then you take eight, the shorter of the legal life and the economic life. || LEGAL life or ECONOMIC life → the SHORTER
 A software licence runs five years and cannot be renewed. The company thinks the program will be useful for eight. Over how many years does it amortise? || Licence 5 years, not renewable · useful 8 years: amortise over? || 10
 Five. After that it has no right to use it. || 5 YEARS
 And a program with a licence of six years, but after four years it will be out of date? || Licence 6 years · useful 4 years? || 7

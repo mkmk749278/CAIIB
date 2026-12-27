@@ -15,7 +15,7 @@ With this one question you can solve four kinds of sums today. From her book to 
 We start with her book, so the other book is the passbook. Fifty thousand. || START: cash book Rs 50,000
 The cheque to the jar maker, twelve thousand, has not been presented. The passbook is higher. Add. Sixty-two thousand. || cheque ISSUED, not presented: + 12,000 = 62,000
 The hotel's cheque, eight thousand, is not collected yet. The passbook is lower. Take away. Fifty-four thousand. || cheque DEPOSITED, not collected: − 8,000 = 54,000
-The tourist from Pune sent six thousand two hundred. Add. Sixty thousand two hundred. || DIRECT transfer: + 6,200 = 60,200
+The tourist from Pune transferred six thousand two hundred directly into the bank account. The passbook is higher, so add. Sixty thousand two hundred. || DIRECT transfer: + 6,200 = 60,200
 Charges of two hundred, and the electricity bill of one thousand. Take both away. Fifty-nine thousand. || charges − 200 · bill − 1,000 = Rs 59,000
 Sankari looks into the passbook. Fifty-nine thousand. She takes a peanut and gives me one too. || PASSBOOK: Rs 59,000
 Now you. Cash book forty thousand. A cheque of twelve thousand is issued and not presented. The charges are one thousand. What does the passbook show? || Cash book 40,000 · issued 12,000 · charges 1,000: passbook? || 15
@@ -51,7 +51,7 @@ An overdraft of twelve thousand. She has already taken the cheque off. || −10,
 Now, some exam questions do not list the reasons for you. Instead, they give you a printed page of the cash book and a page of the passbook, and you have to spot the differences yourself. || Extracts of BOTH books
 If both pages are for March, you tick every item that appears in both. What is left without a tick is the reason for the difference. || SAME month: tick the common items → the UNTICKED ones go into the statement
 But read the heading. Perhaps the cash book is for March and the passbook is for April. || DIFFERENT months: cash book MARCH, passbook APRIL
-Because if a cheque appears in March's cash book and only clears in April's passbook, it was still on its way on the thirty-first of March. So now the common items are the ones that count. || DIFFERENT months: the COMMON items go into the statement of 31 MARCH
+If a cheque appears in March's cash book and only clears in April's passbook, it was still on its way on the thirty-first of March. So in that case, the common items are the ones that count. || DIFFERENT months: the COMMON items go into the statement of 31 MARCH
 Also check the opening balances at the top of both pages. If they already differ, it means an old cheque from last month is still pending. || Opening balances differ: an OLD cheque from last month
 Both pages are for March. Which items count, the ticked or the unticked ones? || Same month: ticked or unticked? || 7
 The unticked ones. || UNTICKED
@@ -63,7 +63,7 @@ This is the figure in her balance sheet, cash at bank. || BALANCE SHEET, cash at
 Into this adjusted book go the things that the bank knew first, and her own mistakes. || IN: bank-first items + her OWN errors
 What stays outside? Cheques on their way, in both directions, and mistakes of the bank. They stand only in the statement. || OUT: cheques ISSUED, not presented · DEPOSITED, not collected · BANK's errors
 So let us check. Fifty-five plus the twelve on the way, minus the eight. Fifty-nine. It fits again. || 55,000 + 12,000 − 8,000 = 59,000
-Which figure goes into the balance sheet, that of the passbook or that of the adjusted cash book? || Balance sheet: passbook or adjusted cash book? || 7
+Which figure goes into the balance sheet, the passbook balance or the adjusted cash book balance? || Balance sheet: passbook or adjusted cash book? || 7
 The adjusted cash book. || ADJUSTED CASH BOOK
 Bank charges, a cheque that is not presented, a bounced cheque. Which one does not go into the adjusted cash book? || Charges · not presented · bounced: NOT in the adjusted cash book? || 10
 The cheque that is not presented. || NOT PRESENTED
@@ -80,14 +80,14 @@ Only a few peanuts are left, one for each question. First. You start with the ca
 Add. || ADD
 Second. You start with the cash book. The bank paid the rent. Add or take away? || 2. From the cash book · rent paid by the bank: add or subtract? || 7
 Take away. || SUBTRACT
-Third. The receipts side of the cash book was overcast by one thousand. You start with the cash book. Add or take away? || 3. From the cash book · receipts overcast by 1,000: add or subtract? || 9
+Third. The receipts side of the cash book was overcast, meaning added up too high, by one thousand. You start with the cash book. Add or take away? || 3. From the cash book · receipts overcast by 1,000: add or subtract? || 9
 Take away. The other book is lower. || SUBTRACT
 Fourth. Cash book, an overdraft of two lakh thirty thousand. Cheques for forty-three thousand are not presented. What is the overdraft in the passbook? || 4. Overdraft 2,30,000 · issued 43,000: passbook? || 16
 One lakh eighty-seven thousand. || −230 + 43 = −187 → Rs 1,87,000
 Fifth. Should her own mistake be corrected in the cash book, or only shown in the reconciliation statement? || 5. Own error: in the cash book, or only in the statement? || 8
 In the cash book. || in the CASH BOOK
 ## From memory
-Put the calculator down now. You start with the cash book. What do you do with a cheque that was issued, and with one that was deposited? || M: OTHER book higher → ADD · lower → SUBTRACT → from CASH BOOK: issued +, deposited −, charges −, interest + → from PASSBOOK: all turned round → OVERDRAFT: minus sign, same rule → pages: same month UNTICKED, different months COMMON → ADJUSTED CASH BOOK → balance sheet || 14
+Put the calculator down now. You start with the cash book. What do you do with a cheque issued and not presented, and with one deposited and not collected? || M: OTHER book higher → ADD · lower → SUBTRACT → from CASH BOOK: issued +, deposited −, charges −, interest + → from PASSBOOK: all turned round → OVERDRAFT: minus sign, same rule → pages: same month UNTICKED, different months COMMON → ADJUSTED CASH BOOK → balance sheet || 14
 Issued, add. Deposited, take away. || ISSUED + · DEPOSITED −
 And if you start with the passbook? || From the passbook? || 8
 The other way round. || TURNED ROUND

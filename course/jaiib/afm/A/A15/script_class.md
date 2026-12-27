@@ -40,7 +40,7 @@ N007 · The hotel's cheque, eight thousand, is not collected yet. The passbook i
 
 > 1 C: "cheque DEPOSITED, not collected: − 8,000 = 54,000"
 
-N008 · The tourist from Pune sent six thousand two hundred. Add. Sixty thousand two hundred.
+N008 · The tourist from Pune transferred six thousand two hundred directly into the bank account. The passbook is higher, so add. Sixty thousand two hundred.
 
 > 1 C: "DIRECT transfer: + 6,200 = 60,200"
 
@@ -178,7 +178,7 @@ N040 · But read the heading. Perhaps the cash book is for March and the passboo
 
 > 1 C: "DIFFERENT months: cash book MARCH, passbook APRIL"
 
-N041 · Because if a cheque appears in March's cash book and only clears in April's passbook, it was still on its way on the thirty-first of March. So now the common items are the ones that count.
+N041 · If a cheque appears in March's cash book and only clears in April's passbook, it was still on its way on the thirty-first of March. So in that case, the common items are the ones that count.
 
 > 1 C: "DIFFERENT months: the COMMON items go into the statement of 31 MARCH"
 
@@ -224,7 +224,7 @@ N051 · So let us check. Fifty-five plus the twelve on the way, minus the eight.
 
 > 1 C: "55,000 + 12,000 − 8,000 = 59,000"
 
-N052 · Which figure goes into the balance sheet, that of the passbook or that of the adjusted cash book?
+N052 · Which figure goes into the balance sheet, the passbook balance or the adjusted cash book balance?
 
 > 1 C: "Balance sheet: passbook or adjusted cash book?" · H: 7 s
 
@@ -288,7 +288,7 @@ N066 · Take away.
 
 > 1 C: "SUBTRACT"
 
-N067 · Third. The receipts side of the cash book was overcast by one thousand. You start with the cash book. Add or take away?
+N067 · Third. The receipts side of the cash book was overcast, meaning added up too high, by one thousand. You start with the cash book. Add or take away?
 
 > 1 C: "3. From the cash book · receipts overcast by 1,000: add or subtract?" · H: 9 s
 
@@ -314,7 +314,7 @@ N072 · In the cash book.
 
 ## From memory
 
-N073 · Put the calculator down now. You start with the cash book. What do you do with a cheque that was issued, and with one that was deposited?
+N073 · Put the calculator down now. You start with the cash book. What do you do with a cheque issued and not presented, and with one deposited and not collected?
 
 > 1 M: OTHER book higher → ADD · lower → SUBTRACT → from CASH BOOK: issued +, deposited −, charges −, interest + → from PASSBOOK: all turned round → OVERDRAFT: minus sign, same rule → pages: same month UNTICKED, different months COMMON → ADJUSTED CASH BOOK → balance sheet · H: 14 s
 

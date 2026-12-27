@@ -31,9 +31,9 @@ No. Its purpose is an opinion on the accounts. || NO
 ## Two more for the list
 Computers need a check too. Who may enter the system, are the data right, does the bank go on when the power fails? That is the information systems audit, or IS audit. || INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity
 It is planned by risk as well, like the internal audit that we come to in a moment. || risk based too
-The Institute of Chartered Accountants has a standard for internal audit where computers do the work. Older papers ask its number, fourteen. || ICAI: Standard on Internal Audit, SIA 14 = Internal Audit in an INFORMATION TECHNOLOGY environment
+For internal audit in a computerised setting, the Institute of Chartered Accountants has a specific standard. Older exam papers call it standard fourteen. || ICAI: Standard on Internal Audit, SIA 14 = Internal Audit in an INFORMATION TECHNOLOGY environment
 Today it has been replaced by number five hundred and twenty, with the same title. || replaced by SIA 520
-And if a loan is big, somebody has to look again at the papers of the house or land behind it. The legal audit. From which amount on, do you think? || LEGAL AUDIT of title deeds: credit of Rs ? and above
+And if a loan is big, somebody has to look again at the papers of the house or land behind it. The legal audit. From what loan amount onwards does that apply, do you think? || LEGAL AUDIT of title deeds: credit of Rs ? and above
 Five crore and above. And again and again, until the loan is paid back. || Rs 5 CRORE and above · repeated until fully REPAID
 A loan of seven crore on a hotel. Is one look at the title deeds enough? || Loan 7 crore: title deeds checked ONCE, enough? || 8
 No. They are checked again from time to time until it is repaid. || NO: PERIODIC legal audit
@@ -48,7 +48,7 @@ Detection risk. If he looks at more, he misses less. || DETECTION RISK
 ## Which branch first?
 Now to the lady from head office. She has nine hundred branches and forty people. In former times her people went to every branch and looked at every voucher. || earlier: every branch, every VOUCHER
 But where should you look first, at a quiet branch in a village, or where they deal in dollars and three officers have just left? || look first where the RISK is
-This is risk based internal audit. The more can go wrong, the sooner and the deeper the check. || RISK BASED INTERNAL AUDIT (RBIA)
+This is risk based internal audit. The more that can go wrong in a branch, the sooner and the deeper head office checks it. || RISK BASED INTERNAL AUDIT (RBIA)
 She asks two questions about each branch. How risky is the business? And how weak are the controls? Each answer is low, medium or high. || 1. INHERENT BUSINESS RISK: low · medium · high | 2. CONTROL RISK: low · medium · high
 Three answers here, three answers there. How many boxes does that make on her sheet? || 3 × 3 = ? boxes || 6
 Nine. The risk matrix with nine cells. || RISK MATRIX: 9 CELLS
@@ -61,11 +61,11 @@ The risk in the business, and the risk in the controls. || INHERENT BUSINESS RIS
 ## Free from everybody
 The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would like our loans too much. || pay NOT linked to the business she audits
 Her department does no daily work that it later has to check. It even checks the risk management department. || independent · no operating work · audits even RISK MANAGEMENT
-First the branch itself takes care. Then risk management. Then she. Three lines of defence, and she is the third. || 1st the business · 2nd RISK MANAGEMENT · 3rd INTERNAL AUDIT
+First the branch itself takes care. Second is the risk management department. And third is internal audit. Together they are called the three lines of defence. || 1st the business · 2nd RISK MANAGEMENT · 3rd INTERNAL AUDIT
 May the bank give this whole work to a firm outside? No. It may hire a specialist for something that it cannot do itself. But the report stays with its own people. || INTERNAL AUDIT cannot be OUTSOURCED · experts on contract allowed · report belongs to the bank's staff
 A retired officer of the bank can also help, for three years at most. || retired staff: maximum 3 YEARS
 At the top stands the head of internal audit, a senior executive. He or she stays for at least three years, if possible. || HEAD OF INTERNAL AUDIT: SENIOR EXECUTIVE · preferably at least 3 YEARS
-And for the staff, the Board sets a minimum time as well. || BOARD sets a minimum period for audit staff
+And for the internal audit staff, the Board sets a minimum posting period as well. || BOARD sets a minimum period for audit staff
 Now the point that they turn around in the exam. The head of internal audit may report to the managing director. Then the Audit Committee must meet this person alone, without the managing director. || reports to the MD & CEO → AUDIT COMMITTEE meets the head ALONE
 How often? || How often? || 6
 At least once in every quarter. || at least once a QUARTER

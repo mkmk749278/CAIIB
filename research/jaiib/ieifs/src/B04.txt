@@ -20,7 +20,7 @@ And with it you can also promise to pay later, as in every loan. || 4. STANDARD 
 And what does it not do? It does not produce anything by itself. Money lying in a cupboard bakes no bread. || NOT a function: raising production directly
 Long ago money was worth something by itself, a silver coin for example. That is commodity money. || COMMODITY MONEY: gold and silver coins, worth something themselves
 Our note is paper that cost a few rupees to print. It is money because the law says so. This is called fiat money. || FIAT MONEY: no value of its own, money by order of the State
-And then there is something that is almost money. You cannot pay the barber with a Treasury bill, but you can turn it into cash very fast. Near money. || NEAR MONEY: Treasury bills, time deposits
+And then there is something that is almost money. You cannot pay the barber with a short-term government bond like a Treasury bill, but you can turn it into cash very fast. Near money. || NEAR MONEY: Treasury bills, time deposits
 A credit card is none of these. With it you do not pay with your money, you borrow somebody else's. || CREDIT CARD = a loan, NOT money
 Measuring value, storing value, or directly raising the output of a factory. Which of these three is not a function of money? || Measures value · stores value · directly raises output: which is NOT a function? || 8
 The output of the factory. || RAISING OUTPUT
@@ -28,7 +28,7 @@ The output of the factory. || RAISING OUTPUT
 Mythili has a one rupee note in the drawer, an old one. She turns it round. The governor's signature is missing. Somebody else has signed. || The Re 1 note: whose signature?
 The Finance Secretary, for the government. The one rupee note and all coins come from the government of India. || GOVERNMENT OF INDIA: all COINS and the RE 1 NOTE
 From two rupees upwards the notes come from the Reserve Bank. It also carries the government's coins to the people. || RBI: notes of Rs 2 and above · puts the coins into circulation too
-This right to issue money, given by law, is sometimes called the chartering of currency. || CHARTERING OF CURRENCY: the legal right to issue money
+This legal right given to the Reserve Bank to issue currency notes is sometimes called the chartering of currency. || CHARTERING OF CURRENCY: the legal right to issue money
 And a note must be easy to recognise as real, by the thread and the watermark. Identifiability is the word for it. || IDENTIFIABILITY: genuine notes are easy to recognise
 What is the highest note that the law allows? You will say five hundred, because it is the highest in your purse. But the law goes up to ten thousand. || HIGHEST NOTE ALLOWED BY LAW: Rs 10,000 (Section 24, RBI Act) · not in use today
 Now Pannalal comes in, with a bag. The temple box was opened, and he wants to pay with coins. || Pannalal and the temple coins
@@ -64,7 +64,7 @@ The time deposits with banks. || TIME DEPOSITS
 And which M is called base money? || Base money? || 6
 M zero. || M0
 ## A sum with false friends
-In the exam they give you six figures, and you need only three. Take paper. || Six figures, you need three
+In the exam they give you six figures, and you need only three. Listen closely to the six figures, and we will pick the three together. || Six figures, you need three
 Currency with the public, ten thousand crore. Currency in circulation, twelve thousand. || Currency with the PUBLIC: 10,000 cr · Currency in CIRCULATION: 12,000 cr
 All deposits with banks, eighteen thousand. Of these, demand deposits, ten thousand. || TOTAL deposits with banks: 18,000 cr · of these DEMAND deposits: 10,000 cr
 Other deposits with the Reserve Bank, five thousand. Post office savings, eight thousand. || OTHER deposits with RBI: 5,000 cr · POST OFFICE savings: 8,000 cr
@@ -83,7 +83,7 @@ Four with a plus, one with a minus. In the exam, trick options often flip that l
 For M zero it is the same, only that the Reserve Bank stands there instead of all banks. || M0 sources: the same idea, with RBI's own credit and foreign assets
 And how often do we get these numbers? M zero every week, and M three every second week. || M0: WEEKLY · M3: FORTNIGHTLY
 There are also three circles named with an L, for liquidity. L one matches M four by covering the post office, while L two and L three reach out to financial institutions and finance companies. || LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)
-The second one adds the term money of big financial institutions, and the third one the public deposits of finance companies. || L2 = L1 + term money of financial institutions · L3 = L2 + public deposits of NBFCs
+Specifically, L two adds the term money of big financial institutions, and L three adds the public deposits of finance companies. || L2 = L1 + term money of financial institutions · L3 = L2 + public deposits of NBFCs
 Credit to the government, credit to business, foreign assets, non-monetary liabilities. Which of them do you subtract? || Which source item is SUBTRACTED? || 9
 The non-monetary liabilities. || NET NON-MONETARY LIABILITIES
 ## Tezpur, Brahmaputra Mercantile Bank
@@ -108,7 +108,7 @@ Four lakh sixty thousand crore. || Rs 4,60,000 crore
 Fifth. Up to what amount must a fifty paise coin be accepted? || 5. 50 paise: legal tender up to? || 6
 Ten rupees. || Rs 10
 ## From memory
-Put the note back in your purse. Now draw the circles from the inside out. What do you write into each of them? || M: A PROMISE ON PAPER → FIAT money · medium, measure, store → WHO: coins and Re 1 = government · notes = RBI · coins up to Rs 1,000, 50 paise up to Rs 10 → CIRCLES: M0 base · M1 narrow (public + demand + other) · M3 broad (+ time deposits) · M2, M4 = + post office → SOURCES: credit + foreign assets + coins − non-monetary || 12
+Put the note back in your purse, and picture the circles, from M zero out to M four. What is in each of them? || M: A PROMISE ON PAPER → FIAT money · medium, measure, store → WHO: coins and Re 1 = government · notes = RBI · coins up to Rs 1,000, 50 paise up to Rs 10 → CIRCLES: M0 base · M1 narrow (public + demand + other) · M3 broad (+ time deposits) · M2, M4 = + post office → SOURCES: credit + foreign assets + coins − non-monetary || 12
 What belongs to M zero? || M0? || 9
 All currency in circulation, the banks' deposits with the Reserve Bank, and other deposits there. || CIRCULATION + BANKERS' DEPOSITS + OTHER DEPOSITS
 What belongs to M one? || M1? || 8

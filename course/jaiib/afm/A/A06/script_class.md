@@ -14,7 +14,7 @@ N001 · Move up a little on the mat, more people are coming. This is Sunday lunc
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Marimuthu sells her the limes. Aunt Valliammai leases out her van to her. And last time he asked us a good question. Can the bank trust a price between brother and sister?
+N002 · Marimuthu sells her the limes, and Aunt Valliammai leases out her van to her. Last time, Marimuthu asked us a good question. Can the bank trust a price between brother and sister?
 
 > 1 C: "Limes from the brother · van from the aunt"
 
@@ -40,7 +40,7 @@ N007 · Now here is where many students go wrong. What if one controls the other
 
 > 1 C: "CONTROL exists: NAME and RELATIONSHIP are disclosed EVEN WITHOUT any transaction"
 
-N008 · And it counts for the accounts of one company and for the accounts of the whole group.
+N008 · And this rule applies both to one company's own accounts and to the whole group's accounts.
 
 > 1 C: "for SEPARATE and CONSOLIDATED statements"
 
@@ -100,7 +100,7 @@ N021 · Operating lease.
 
 ## A-S twenty: one share
 
-N022 · Now suppose Sankari turns her business into a company with ten thousand shares, earning fifty thousand rupees for shareholders, that brings us to A-S twenty, earnings per share. How much falls on one share?
+N022 · Now suppose Sankari turns her business into a company with ten thousand shares and earns fifty thousand rupees for her shareholders. That brings us to A-S twenty, earnings per share. How much falls on one share?
 
 > 1 C: "Profit Rs 50,000 · 10,000 equity shares"
 
@@ -108,7 +108,7 @@ N023 · Five rupees. This is earnings per share, or E-P-S.
 
 > 1 C: "EARNINGS PER SHARE (EPS) = 50,000 ÷ 10,000 = Rs 5"
 
-N024 · Two small things. You take only the profit left for ordinary equity shareholders after paying the fixed preference dividend, and if new shares came in mid-year, you average them based on how long they were in place.
+N024 · Two small things. First, pay the fixed dividend owed to priority preference shareholders, and take only the profit left for ordinary equity shareholders. If new shares came in mid-year, you take a time-weighted average based on how many months they existed.
 
 > 1 C: "Profit AFTER preference dividend ÷ WEIGHTED AVERAGE number of equity shares"
 
@@ -184,7 +184,7 @@ N041 · The rice is coming, so let us build a big family of firms, like the peop
 
 > 1 C: "How strong is the tie?"
 
-N042 · A company controls another one. Then parent and subsidiary make one common statement, as if they were one. That is A-S twenty-one.
+N042 · When one company controls another, the parent and subsidiary prepare one consolidated financial statement, as if they were a single firm. That is A-S twenty-one.
 
 > 1 C: "CONTROL → SUBSIDIARY → AS 21, CONSOLIDATED statements"
 
@@ -196,7 +196,7 @@ N044 · A company has twenty per cent or more of the votes in another. It has a 
 
 > 1 C: "SIGNIFICANT INFLUENCE, usually 20% or more → ASSOCIATE → AS 23"
 
-N045 · And instead of adding every item, it is shown in one single line as the investor's share, called the equity method.
+N045 · Instead of adding all of the associate's sales and expenses, the investor shows just its share of profit in one single line. That is called the equity method.
 
 > 1 C: "shown by the EQUITY METHOD"
 
@@ -246,7 +246,7 @@ N056 · First, A-S seventeen, segment reporting: a large firm shows its results 
 
 > 1 C: "AS 17, SEGMENT REPORTING: by business and by region"
 
-N057 · Next, A-S twenty-two. The tax office counts the profit in one way, and the books in another. Some differences go away again with time, so the tax delayed or adjusted to a later year is called deferred tax.
+N057 · Next, A-S twenty-two. The tax office calculates profit in one way, and the company's books in another. When those timing differences even out in later years, the tax shifted to a future year is called deferred tax.
 
 > 1 C: "AS 22, TAXES ON INCOME: TIMING differences → DEFERRED TAX"
 
@@ -254,7 +254,7 @@ N058 · Next, A-S twenty-four, discontinuing operations. When a part of the busi
 
 > 1 C: "AS 24, DISCONTINUING OPERATIONS: the closing part is shown separately"
 
-N059 · Then A-S twenty-five, interim financial reporting. That means a report in between the annual ones, for example every quarter. Who must give one is said by the law or by the market regulator, not by this standard.
+N059 · Then A-S twenty-five, interim financial reporting. That means a report in between the annual ones, for example every quarter. The law or the market regulator decides who must publish an interim report, not this standard.
 
 > 1 C: "AS 25, INTERIM REPORTING: what it must contain · WHO must publish: law or SEBI"
 
@@ -262,7 +262,7 @@ N060 · Finally, A-S twenty-eight, impairment of assets. Suppose a machine stand
 
 > 1 C: "AS 28, IMPAIRMENT: book value > RECOVERABLE amount"
 
-N061 · And what is it really worth? You look at two figures, what you get if you sell it, and what it still earns for you. You take the higher one.
+N061 · And what is it really worth? You compare two figures: what you would get if you sold it today, and the total money it can still earn over its remaining use. You take whichever is higher.
 
 > 1 C: "RECOVERABLE AMOUNT = HIGHER of net selling price and VALUE IN USE"
 
@@ -392,6 +392,6 @@ N091 · On our way out a cousin from Chennai calls after us. In my company we do
 
 > 1 C: ""We use Ind AS 116""
 
-N092 · The same van, but another number and another rule? Take a banana leaf with you, Thenmozhi, aunt Valliammai insists.
+N092 · The same van, but another number and another rule? Take a banana leaf with you before you go, aunt Valliammai insists.
 
 > 1 C: "Another set of rules for large companies: next"

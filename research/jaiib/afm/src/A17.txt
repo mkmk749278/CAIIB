@@ -27,7 +27,7 @@ In the paper, this is an error of commission. To commit means to do. So in an om
 Look at what the red pencil finds. A purchase for five hundred and ninety was written as nine hundred and fifty. Two digits changed places. || 590 written as 950: a TRANSPOSITION → commission
 Or the sales book was added up five hundred too high. In the exam, adding too high is called overcast, and adding too low is called undercast. || Total too high = OVERCAST · too low = UNDERCAST → commission
 Fifteen thousand of rice for Mr Arjun was posted to the page of Mr Arvind. || Arjun's 15,000 on ARVIND's page → commission
-And six thousand that came from Mr Kumaran stands on the wrong side of his own page. || Kumaran's 6,000 on the WRONG SIDE → commission
+And six thousand received from Mr Kumaran was posted to the wrong side of his account. || Kumaran's 6,000 on the WRONG SIDE → commission
 Does an error of commission always disturb the trial balance? Be careful here, the paper likes this trap. || Always a difference? CAREFUL
 A wrong total or a wrong side touches one side only, so the two sides differ. But Arvind in place of Arjun is a debit for a debit. The list agrees. || wrong total, wrong side → DIFFERS · wrong PERSON, same side → AGREES
 And for Kumaran's six thousand you know the clue. The wrong side counts double. || Wrong side: difference = 2 × amount
@@ -70,7 +70,7 @@ Zakira wants more than a name. She wants to know what a mistake does to the prof
 In Sankari's old notebook, a salary of five hundred was debited to drawings. She took it for her own spending. || Salary Rs 500 debited to DRAWINGS
 So salaries are five hundred too low. A smaller expense means a bigger profit. The profit is five hundred too high. || Salaries −500 → PROFIT +500 (overstated)
 And drawings are five hundred too high. Drawings are taken away from the capital, so this line makes the capital five hundred too small. || Drawings +500 → reduce CAPITAL by 500
-The higher profit goes into the capital too, so at the end the total capital is again the same. But both lines are wrong, and the bank reads the profit. || End capital: +500 − 500 = same, but BOTH lines wrong
+Because that higher profit gets added back to capital, total capital ends up unchanged, yet both profit and drawings are wrong, and the bank looks closely at the profit figure. || End capital: +500 − 500 = same, but BOTH lines wrong
 Now one with returns, and you calculate. Sales returns of fifty thousand were posted as forty-eight thousand two hundred. How much is missing? || Sales returns 50,000 posted as 48,200: short by? || 9
 One thousand eight hundred. Returns make the sales smaller, so with too little of them the profit is too high. || −1,800 → PROFIT +1,800
 Purchases returns of forty-six thousand were posted as forty-seven thousand eight hundred. That is one thousand eight hundred too much. Purchases look smaller, so the profit is too high again. || Purchases returns 46,000 posted as 47,800: +1,800 → PROFIT +1,800
@@ -85,7 +85,7 @@ Step two. Look at the difference itself. Is there one ledger balance of exactly 
 Step three. Halve the difference. Look for that amount on the wrong side. || 3. ÷ 2: an amount on the WRONG SIDE
 Step four. Divide it by nine. If it goes evenly, look for changed digits or a lost zero. || 4. ÷ 9: TRANSPOSITION or SLIDE
 Step five. Only now go back into the books. Check the balances of the accounts, the totals of the day books such as the sales and purchases books, and at last each posting. || 5. Ledger BALANCES → TOTALS of the day books → POSTINGS
-And one more hint. A round difference, like one hundred or one thousand, smells of a wrong addition. || ROUND difference (100, 1,000) → WRONG ADDITION
+And one more hint. A round difference, like one hundred or one thousand, usually points to a totalling mistake. || ROUND difference (100, 1,000) → WRONG ADDITION
 The difference is exactly one thousand. Do you first suspect changed digits, or a wrong total? || Difference 1,000: digits or total? || 9
 A wrong total. One thousand does not divide by nine. || WRONG TOTAL: 1,000 ÷ 9 does not go
 The difference is seven hundred and forty. You see a balance for rent of three hundred and seventy. What do you suspect? || Difference 740 · rent 370: suspect? || 10
@@ -94,7 +94,7 @@ The rent stands on the wrong side. || 740 ÷ 2 = 370 → WRONG SIDE
 Now let us test you with four slips from another desk. At Nandalar Bank in Theni, Yamuna and Rafiq go through the books of a cardamom dealer. || Nandalar Bank, Theni
 The sales book shows fifty thousand, and the bills say five thousand. What kind of error is it? || Sales book 50,000, bill 5,000: kind? || 8
 Commission. A wrong amount was written. || COMMISSION
-Goods were bought, and the bill was found later behind the scales. It stands nowhere in the books. Kind? || Purchase entered nowhere: kind? || 6
+Goods were bought, and the bill was found later behind the scales, never entered in the books. Which kind of error is this? || Purchase entered nowhere: kind? || 6
 Omission. || OMISSION
 A new weighing machine was debited to purchases. Kind, and does the trial balance agree? || Weighing machine in PURCHASES: kind? agrees? || 10
 Principle, and it agrees. || PRINCIPLE · AGREES

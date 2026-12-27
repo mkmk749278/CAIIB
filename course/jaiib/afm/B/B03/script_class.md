@@ -156,11 +156,11 @@ N035 · Nominal.
 
 > 1 C: "NOMINAL"
 
-N036 · The order of the assets is not free. A bank begins with cash and ends with buildings. What is money soonest comes first. The order of liquidity.
+N036 · The order of assets is not random. A bank begins with cash and ends with buildings, whatever turns into cash soonest comes first. That is the order of liquidity.
 
 > 1 C: "ORDER OF LIQUIDITY: cash first → BANKS"
 
-N037 · A company turns it round. What stays longest comes first. The order of permanence.
+N037 · A company reverses this order. Whatever stays longest comes first, the order of permanence.
 
 > 1 C: "ORDER OF PERMANENCE: fixed assets first → COMPANIES"
 
@@ -220,7 +220,7 @@ N050 · To appropriate means to share out. On the credit side stands what can be
 
 > 1 C: "CREDIT: net profit · balance from last year · amount withdrawn from RESERVES"
 
-N051 · On the debit side stands who gets it. The reserves, the shareholders as dividend, and what is kept for next year.
+N051 · On the debit side we show how it is distributed: transfers to reserves, dividends to shareholders, and the balance carried forward to next year.
 
 > 1 C: "DEBIT: transfer to RESERVES · DIVIDEND · balance carried forward"
 
@@ -270,21 +270,21 @@ N062 · And a last pair of words. Above the line and below the line. The line is
 
 > 1 C: "the LINE = net profit"
 
-N063 · Every provision and every write-off must stand above it, so that everybody sees how it presses the profit.
+N063 · Every provision and every write-off must appear above the line, so that everyone sees how it reduces the profit.
 
 > 1 C: "PROVISIONS, WRITE-OFFS → ABOVE the line"
 
-N064 · If a bank takes money out of a reserve, which it may only do when the Reserve Bank agrees, this stands below it.
+N064 · If a bank withdraws money from a reserve, which needs the Reserve Bank's permission, that stands below the line.
 
 > 1 C: "taken from RESERVES (with RBI approval) → BELOW the line"
 
 ## Mala, Vazhachal Bank
 
-N065 · Now let us test you with the boxes of a coir mill. At Vazhachal Bank in Mala, Thresiamma reads out, and Kunjali throws.
+N065 · Now let us test you with the boxes of a coir mill. At Vazhachal Bank in Mala, Thresiamma reads out each item, and Kunjali sorts it into the right box.
 
 > 1 C: "Vazhachal Bank, Mala"
 
-N066 · Octroi on the coconut husks that came to the mill.
+N066 · Octroi, the entry tax paid on the coconut husks brought into town for the mill.
 
 > 1 C: "OCTROI (city tax) on raw material: which box?"
 

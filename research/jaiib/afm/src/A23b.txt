@@ -7,14 +7,14 @@
 - Greeting / goodbye: fresh for A23b.
 ===
 ## Opening
-Take the calendar down from the nail and lay it next to the bill. Marimuthu wants to collect the money three months from today, on the very day, and Zakira says that this is too early. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Take the calendar down from the nail and lay it next to the bill of exchange. Marimuthu wants to collect the money three months from today, on the very day, and Zakira says that this is too early. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
 The law gives the payer a few days more. And then there are Sundays, and Independence Day, and a February with twenty-eight days. || extra days · holidays · short months
 One question on this comes in nearly every exam. It is a gift, if you go through it in the same four steps each time. || FOUR steps, always the same
 ## Which bills get extra days
 First you have to see whether the bill runs for some time at all. If it says, pay on demand, or at sight, or on presentment, he pays when you show it. || ON DEMAND = AT SIGHT = ON PRESENTMENT → pays at once
 Such a bill gets no extra days. And a cheque gets none either. || NO extra days
 If it says, three months after date, or sixty days after sight, it has a time to run. And then the law adds three days. || a bill or note with a TERM → + 3 DAYS
-These are the days of grace. So the bill matures on the third day after the day that is written in it. || DAYS OF GRACE: 3
+These are the days of grace. So the bill matures on the third day after its stated period ends. || DAYS OF GRACE: 3
 How many days of grace has a bill payable at sight? || Bill payable AT SIGHT: days of grace? || 7
 None. || NONE
 And a promissory note payable after two months? || PROMISSORY NOTE, 2 months: days of grace? || 6
@@ -23,7 +23,7 @@ Three. || 3
 Second step. After date, and after sight. These two words decide where you begin. || AFTER DATE ↔ AFTER SIGHT
 After date is easy. You count from the date on the bill, the day when it was drawn. || AFTER DATE → from the date of DRAWING
 After sight means, after he has seen it and accepted it. So you count from the day of acceptance. || AFTER SIGHT → from the date of ACCEPTANCE
-And if he refuses to accept? Then from the day on which the notary recorded the refusal. || not accepted → from NOTING or PROTEST
+And if he refuses to accept? Then from the day on which the notary public, an official witness, recorded the refusal. || not accepted → from NOTING or PROTEST
 A bill is drawn on the first of June and accepted on the fifth. It is payable thirty days after sight. From which day do you count? || Drawn 1 June · accepted 5 June · 30 days AFTER SIGHT: count from? || 9
 From the fifth of June. || 5 JUNE: acceptance
 ## Months
@@ -53,7 +53,7 @@ Thirteen. || 90 − 77 = 13 → 13 August
 Three days more, and it is due on? || + 3? || 7
 The sixteenth of August. || 16 AUGUST
 Do you see the trap? In between lies the fifteenth of August, a holiday. Does that matter? No. Only the due day itself counts, and that is the sixteenth. || 15 August lies BEFORE the due date → does not matter
-Ninety days and three months are not the same. How many days have May, June and July together, counted from the fifteenth to the fifteenth of August? Ninety-two. || 90 DAYS ≠ 3 MONTHS (15 May → 15 August = 92 days)
+Ninety days and three months are not the same. How many days are there from the fifteenth of May to the fifteenth of August? Ninety-two. || 90 DAYS ≠ 3 MONTHS (15 May → 15 August = 92 days)
 So never change days into months. || never turn DAYS into MONTHS
 ## When the day is a holiday
 The fourth step. You have the due day, and it is a Sunday or a public holiday. The bank is closed. Does he pay one day earlier, or one day later? || Due day = SUNDAY or PUBLIC HOLIDAY: earlier or later?
@@ -69,7 +69,7 @@ The fourteenth. || 14 AUGUST
 And if the government declares a holiday the night before the due day, because of a storm? || Holiday declared the NIGHT BEFORE: which day? || 8
 The next business day. || the NEXT business day
 ## Days, for the interest
-The due day also tells you for how many days the bank takes its charge. And for this there are two habits of counting. || How many DAYS of interest?
+Now, one extra point about bank charges. The due day also tells you for how many days the bank calculates its discount or interest charge, and there are two ways of counting days. || How many DAYS of interest?
 In one habit, every month has thirty days and the year three hundred and sixty. It is easy to calculate. || 30 / 360: every month 30 days, year 360
 In the other you take the real days, and the year has three hundred and sixty-five. For bills in rupees in India, this is the usual one. || ACTUAL / 365: real days ÷ 365 → usual for RUPEE bills
 A bill of seventy-three thousand has twenty days to run, at ten per cent, hint, seventy-three divides neatly into three hundred and sixty-five. || Rs 73,000 · 20 days · 10% · ÷ 365

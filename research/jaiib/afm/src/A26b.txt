@@ -25,7 +25,7 @@ Often it is a firm from outside. In one branch it may stay for three years, in t
 It can also be a retired officer of the bank, but not above the age of seventy. || RETIRED staff: up to 70 years of age
 Suppose a partner of an audit firm sits on the Board of the bank. Can another partner of the same firm be concurrent auditor there? || Partner A on the bank's BOARD: can partner B audit? || 8
 No. The whole firm is out. || NO: the whole FIRM is barred
-And if the firm does its work very badly, the bank hears it and then ends the contract. It tells its Audit Committee, the Reserve Bank and the Institute of Chartered Accountants. || serious failure → CANCELLED, reported to AUDIT COMMITTEE · RBI · ICAI
+And if the firm does its work very badly, the bank gives it a chance to explain and then ends the contract. It tells its Audit Committee, the Reserve Bank and the Institute of Chartered Accountants. || serious failure → CANCELLED, reported to AUDIT COMMITTEE · RBI · ICAI
 Who makes these rules for concurrent auditors in banks? || Rules for CONCURRENT AUDITORS: from whom? || 6
 The Reserve Bank. || RBI
 How long may such a firm stay in one branch? And in the bank? || One branch? the bank? || 7
@@ -48,8 +48,8 @@ A shop owner simply calls an accountant. A bank cannot. Before it appoints him, 
 The Reserve Bank. Always before, never after. || PRIOR APPROVAL of the RBI
 And who takes the decision in the bank? In a private bank, the owners. The shareholders, at their yearly meeting. || PRIVATE bank: SHAREHOLDERS at the ANNUAL GENERAL MEETING (AGM)
 In a public sector bank, the Board chooses, together with its Audit Committee, from a list of the Reserve Bank. || PUBLIC SECTOR bank: BOARD / Audit Committee, from the RBI's list
-In any other company it is again the shareholders. That stands in the Companies Act, section one hundred and thirty-nine. || other COMPANIES: SHAREHOLDERS at the AGM (Companies Act, section 139)
-For every free place the bank sends the Reserve Bank at least two names, in the order of its wish. || at least 2 FIRMS for every vacancy, in order of preference
+In any other company, it is again the shareholders. That is under section one hundred and thirty-nine of the Companies Act. || other COMPANIES: SHAREHOLDERS at the AGM (Companies Act, section 139)
+For every vacancy, the bank sends the Reserve Bank at least two names, in order of preference. || at least 2 FIRMS for every vacancy, in order of preference
 Who appoints the statutory auditor of a private sector bank? || PRIVATE bank: statutory auditor appointed by? || 8
 The shareholders, at the annual general meeting. || SHAREHOLDERS at the AGM
 ## Three years in, six years out
@@ -65,7 +65,7 @@ In twenty thirty-three. || 2027 + 6 = 2033
 ## How many of them
 A small bank needs one firm. A big one needs at least two, who work together. Joint audit. || JOINT AUDIT: at least 2 firms
 Where does big begin? At assets of fifteen thousand crore. || assets of Rs 15,000 CRORE and above → at least 2 FIRMS
-And there is also a highest number, four steps. Up to five lakh crore, four firms. Up to ten lakh crore, six. || up to 5 LAKH CRORE: 4 firms · up to 10: 6
+There is also a maximum limit, set in four slabs by asset size. Up to five lakh crore, four firms; up to ten lakh crore, six firms. || up to 5 LAKH CRORE: 4 firms · up to 10: 6
 Up to twenty, eight firms. And above that, twelve. || up to 20: 8 · above 20: 12
 Our bank has assets of forty thousand crore. How many firms does it need at least? || Assets 40,000 crore: at least how many firms? || 7
 Two. || 2
@@ -73,10 +73,10 @@ And how many can it have at most? || At most? || 6
 Four. || 4
 They cannot visit every branch. So they take the twenty branches with the biggest loans. Together these must hold at least fifteen per cent of all loans. || TOP 20 BRANCHES by advances, covering at least 15% of all advances
 ## What he leaves behind
-In spring he hands in two papers. The short one is the opinion that everybody can read. || 1. the AUDIT REPORT: the opinion
-Then there is a long one. In it stands every weak place he has found. In loans, in the controls, in the internal audit. It is called the long form audit report. || 2. LONG FORM AUDIT REPORT (LFAR): gaps and WEAK AREAS in operations, risk, controls
+After the financial year ends, he hands in two reports. The short one is the opinion that everybody can read. || 1. the AUDIT REPORT: the opinion
+Then there is a long one. It lists every weakness he has found, in loans, in controls, and in internal audit. It is called the long form audit report. || 2. LONG FORM AUDIT REPORT (LFAR): gaps and WEAK AREAS in operations, risk, controls
 Does the long one replace the short one? || Does the LFAR REPLACE the audit report? || 7
-No. It comes on top. || NO: in ADDITION
+No. It is submitted in addition to the short report. || NO: in ADDITION
 The Board reads it, writes its view, and sends it to the Reserve Bank. Within how many days? Sixty. || LFAR + views of the Board → RBI within 60 DAYS
 The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies. Within three months of the end of the year. || ACCOUNTS + audit report: 3 COPIES to RBI within 3 MONTHS (can be extended by 3 more)
 And if the auditor himself worked badly, the bank tells the Reserve Bank within two months after the audit. || serious lapse by the AUDITOR → bank reports to RBI within 2 MONTHS

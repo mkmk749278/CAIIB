@@ -44,7 +44,7 @@ N008 · This is revenue expenditure. It keeps the business running, and it goes 
 
 > 1 C: "REVENUE EXPENDITURE → TRADING or PROFIT & LOSS"
 
-N009 · So ask three questions. Does it bring something for more than one year? Does it make us able to do more than before? Is it a thing that does not come back every month?
+N009 · So ask three questions. Does it bring something for more than one year? Does it increase our capacity, letting us produce more than before? Is it a thing that does not come back every month?
 
 > 1 C: "1. use for MORE than one year? 2. MORE capacity, longer life, lower cost? 3. NOT recurring?"
 
@@ -98,7 +98,7 @@ N021 · No. It only keeps the hall as it is. Revenue expenditure.
 
 > 1 C: "NO: it only MAINTAINS → REVENUE"
 
-N022 · Zakira wins. The eight thousand go to the right of the line.
+N022 · Zakira wins. The eight thousand rupees goes to the right of the line.
 
 > 1 C: "Paint Rs 8,000 → REVENUE"
 
@@ -272,7 +272,7 @@ N062 · It is too high, by two lakh. And the assets are too high as well.
 
 > 1 C: "PROFIT too high · ASSETS too high"
 
-N063 · He looks richer than he is, to get a loan. In the paper this is called window dressing.
+N063 · He looks richer than he is, to get a loan. In the exam, this is called window dressing.
 
 > 1 C: "REVENUE treated as CAPITAL → WINDOW DRESSING"
 
@@ -302,11 +302,11 @@ N069 · This is a capital receipt. It creates a debt or capital, or it makes a f
 
 > 1 C: "CAPITAL RECEIPT: creates a LIABILITY or CAPITAL, or REDUCES a FIXED ASSET → loans · shares · debentures · sale of fixed assets"
 
-N070 · And a grant of the government for buying a machine counts here too.
+N070 · And a government grant for buying a machine counts here too.
 
 > 1 C: "+ government GRANT for a fixed asset"
 
-N071 · A revenue receipt comes from the daily business, again and again. Sales, rent, interest, commission. And a bad debt that somebody pays after all.
+N071 · A revenue receipt comes from the daily business, again and again. Sales, rent, interest, commission. And a bad debt that gets recovered later.
 
 > 1 C: "REVENUE RECEIPT: SALES · RENT · INTEREST · COMMISSION · BAD DEBT RECOVERED → Trading or P&L"
 

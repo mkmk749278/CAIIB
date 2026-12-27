@@ -16,7 +16,7 @@ On the left stands the new filling machine. It was bought once, it works for fiv
 This is capital expenditure. It buys something lasting, or it makes a lasting thing better. It goes into the balance sheet as an asset. || CAPITAL EXPENDITURE → ASSET in the BALANCE SHEET
 On the right stand the wages, the rent, the electricity. They come again every month, and after the month their use is over. || Wages · rent · electricity: AGAIN and AGAIN, used up in the year
 This is revenue expenditure. It keeps the business running, and it goes into the trading or the profit and loss account. || REVENUE EXPENDITURE → TRADING or PROFIT & LOSS
-So ask three questions. Does it bring something for more than one year? Does it make us able to do more than before? Is it a thing that does not come back every month? || 1. use for MORE than one year? 2. MORE capacity, longer life, lower cost? 3. NOT recurring?
+So ask three questions. Does it bring something for more than one year? Does it increase our capacity, letting us produce more than before? Is it a thing that does not come back every month? || 1. use for MORE than one year? 2. MORE capacity, longer life, lower cost? 3. NOT recurring?
 Yes means left. No means right. || YES → capital · NO → revenue
 Regular costs that come again and again. Are they a feature of capital expenditure? || Regular, recurring costs: a feature of CAPITAL expenditure? || 7
 No, of revenue expenditure. || NO: REVENUE
@@ -30,7 +30,7 @@ So what does paint do? It keeps the wall as it was. Sankari does not fill one ja
 Even if it lasts three years? A factory paints and repairs its hall every three years for five lakh, and wants to show it as an asset. || Factory: painting and repairs every 3 years, Rs 5,00,000, as an ASSET?
 Is that correct? || Correct? || 9
 No. It only keeps the hall as it is. Revenue expenditure. || NO: it only MAINTAINS → REVENUE
-Zakira wins. The eight thousand go to the right of the line. || Paint Rs 8,000 → REVENUE
+Zakira wins. The eight thousand rupees goes to the right of the line. || Paint Rs 8,000 → REVENUE
 ## Everything until it is ready
 Now throw the bills of the filling machine. The price, ninety thousand. Left, of course. || Machine 90,000 → LEFT
 The lorry that brought it from Coimbatore. The men who fitted it. The oil for the first test. Marimuthu wants to throw them to the right, transport, wages, oil. || Transport · installation wages · testing: right?
@@ -76,7 +76,7 @@ Revenue. || REVENUE (old books: deferred revenue)
 Is this only a quarrel between clerks? Zakira wipes the chalk from her hands. For a bank it is one of the most important things in a balance sheet, she says. || Why does a BANK care?
 Suppose the owner puts repairs of two lakh on the left. Then the expense is missing on the right. What happens to the profit? || Repairs 2 lakh shown as an ASSET: profit? || 9
 It is too high, by two lakh. And the assets are too high as well. || PROFIT too high · ASSETS too high
-He looks richer than he is, to get a loan. In the paper this is called window dressing. || REVENUE treated as CAPITAL → WINDOW DRESSING
+He looks richer than he is, to get a loan. In the exam, this is called window dressing. || REVENUE treated as CAPITAL → WINDOW DRESSING
 And the other way round. He throws a machine to the right, as an expense. Then profit and assets are too low. A part of his wealth is hidden. || CAPITAL treated as REVENUE → profit and assets too LOW → SECRET RESERVE
 A computer is written off as office expense. Is the profit of the year too high or too low? || Computer as OFFICE EXPENSE: profit? || 8
 Too low. || TOO LOW
@@ -84,8 +84,8 @@ Too low. || TOO LOW
 We have sorted money going out; now draw the same line for money coming in. Sankari got a bank loan of two lakh, is that income? || Bank LOAN 2,00,000 received: income?
 Of course not. She has to give it back. So it goes to the left, into the balance sheet, as a liability. || NO: must be repaid → LIABILITY
 This is a capital receipt. It creates a debt or capital, or it makes a fixed asset disappear. Loans, shares, debentures, and the money for an old machine. || CAPITAL RECEIPT: creates a LIABILITY or CAPITAL, or REDUCES a FIXED ASSET → loans · shares · debentures · sale of fixed assets
-And a grant of the government for buying a machine counts here too. || + government GRANT for a fixed asset
-A revenue receipt comes from the daily business, again and again. Sales, rent, interest, commission. And a bad debt that somebody pays after all. || REVENUE RECEIPT: SALES · RENT · INTEREST · COMMISSION · BAD DEBT RECOVERED → Trading or P&L
+And a government grant for buying a machine counts here too. || + government GRANT for a fixed asset
+A revenue receipt comes from the daily business, again and again. Sales, rent, interest, commission. And a bad debt that gets recovered later. || REVENUE RECEIPT: SALES · RENT · INTEREST · COMMISSION · BAD DEBT RECOVERED → Trading or P&L
 It creates no debt, and it takes away no asset. || no liability, no asset reduced
 Why is money from debentures a capital receipt? || Money from DEBENTURES: why capital? || 9
 Because the company must pay it back. It creates a liability. || creates a LIABILITY to repay

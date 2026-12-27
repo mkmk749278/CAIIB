@@ -32,8 +32,8 @@ Purchases, eighty thousand. Salaries, twelve thousand. Electricity, one thousand
 Now the other side. The members' capital, forty thousand. The suppliers, whom we still have to pay, nine thousand. Credit. || Cr: Capital 40,000 · Suppliers (creditors) 9,000
 And sales, one lakh. Income is credit. || Cr: Sales 1,00,000
 Two are left, and here many officers slip in the exam. Goods came back from a member, two thousand. Goods went back to a supplier, one thousand. || Two left: SALES RETURNS 2,000 · PURCHASES RETURNS 1,000
-Think of what each one makes smaller. Sales are credit. Goods that come back make the sales smaller, so sales returns are debit. || SALES RETURNS (return inwards) → reduce sales → DEBIT
-Purchases are debit. Goods that go back make the purchases smaller, so purchases returns are credit. || PURCHASES RETURNS (return outwards) → reduce purchases → CREDIT
+Think of what each one makes smaller. Sales are credit. Goods that come back make the sales smaller, so sales returns, also called return inwards, are debit. || SALES RETURNS (return inwards) → reduce sales → DEBIT
+Purchases are debit. Goods that go back make the purchases smaller, so purchases returns, also called return outwards, are credit. || PURCHASES RETURNS (return outwards) → reduce purchases → CREDIT
 Add both columns. One lakh fifty thousand on the left, and one lakh fifty thousand on the right. That is how it should look. || Dr 1,50,000 = Cr 1,50,000
 Some more names that the paper likes. Drawings, what the owner takes home, debit. Losses, debit. A provision, that is, money kept aside for a likely loss, credit. || DRAWINGS Dr · LOSSES Dr · PROVISION Cr
 And the bank? Money in the bank is debit. But a bank overdraft is a debt, so credit. || Bank balance Dr · bank OVERDRAFT Cr
@@ -55,7 +55,7 @@ Only to the balance sheet. || only to the BALANCE SHEET
 ## What it is good for
  || Why make it? THREE uses
 It checks the arithmetic of the ledger. It gives you all balances on one sheet, which an auditor loves. And the final accounts are built straight from it. || 1 checks ARITHMETIC · 2 all balances on ONE sheet · 3 base for the FINAL ACCOUNTS
-There are three ways to prepare it. The usual one lists only the balance of each account. This is the balance method. || BALANCE method: net balance of each account (most common)
+Next, let us look at the three ways to prepare a trial balance. The usual one lists only the balance of each account. This is the balance method. || BALANCE method: net balance of each account (most common)
 The total method lists the full debit total and the full credit total of each account. And the compound method shows both, totals and balances. || TOTAL method: both totals · COMPOUND method: totals + balances
 You also meet it at three moments of the year end. First before the last corrections, unadjusted. || Three moments: 1 UNADJUSTED
 Then again after entries for wear and tear, or for rent that is still unpaid. Now it is adjusted. || 2 ADJUSTED: after depreciation, unpaid rent …
@@ -78,7 +78,7 @@ False. || FALSE: only prima facie
 ## When it does not agree
 Back to the ninety rupees. When do the two sides differ? Only when the mistake touched one side alone. || They differ only when ONE SIDE went wrong
 Somebody added up a page wrongly. Somebody posted the debit and forgot the credit. Somebody wrote a wrong amount on one page. Or he left one account out of the list. || wrong TOTAL · one side NOT posted · wrong AMOUNT in one account · account LEFT OUT
-In the paper, wrong posting, wrong adding and wrong balancing carry one name. Error of commission. Of the four well-known kinds, this is the one that a trial balance can show. || ERROR OF COMMISSION (wrong posting, adding, balancing): the kind it can SHOW
+In the paper, wrong posting, wrong adding and wrong balancing carry one name. Error of commission. Of the four well-known kinds, this is the main one that a trial balance can show, whenever it hits one side only. || ERROR OF COMMISSION (wrong posting, adding, balancing): the kind it can SHOW
 Now two clues from Ponnusamy, and each takes just one quick division on your calculator. || Two clues: ÷ 2 and ÷ 9
 First clue, two. An amount of five hundred belongs on the credit side, and somebody puts it on the debit side. One side has five hundred too much, and the other has five hundred too little. || Rs 500 on the WRONG SIDE: Dr +500, Cr −500
 The difference is a thousand, double the amount. So halve your difference, and look for that figure. || Difference = 2 × amount = 1,000 → HALVE it

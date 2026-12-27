@@ -11,7 +11,7 @@ Your calculator, please, and one deep breath. Sankari sits across from you and f
 The words you have sorted already. Now come the numbers. The exam gives such a sum in nearly every paper, and nearly all of them are built from only three lines. || THREE lines are enough
 Goods sold, what did they cost? What did we earn on them? What is left after everything else? || 1 COST OF GOODS SOLD · 2 GROSS PROFIT · 3 NET PROFIT
 ## The cost of what was sold
-Think of her store. In the morning of the first of April there are pickles and limes for eighty thousand. During the year she buys for five lakh twenty thousand. || opening stock 80,000 · purchases 5,20,000
+Think of her store. On the morning of the first of April, she has pickles and limes worth eighty thousand. During the year she buys goods worth five lakh twenty thousand. || opening stock 80,000 · purchases 5,20,000
 She sent back rotten limes for twenty thousand. And the lorry that brought everything cost fifteen thousand. || purchase returns 20,000 · carriage inward 15,000
 So how much went into the store in all? || 80,000 + 5,20,000 − 20,000 + 15,000 = ? || 13
 Five lakh ninety-five thousand. || Rs 5,95,000
@@ -21,7 +21,7 @@ Opening stock, plus net purchases, plus direct expenses, minus closing stock. ||
 Do it with a wholesaler. Opening stock one lakh twenty thousand, purchases five lakh, closing stock two lakh. || Opening 1,20,000 · purchases 5,00,000 · closing 2,00,000
 The cost of goods sold? || COGS? || 11
 Four lakh twenty thousand. || Rs 4,20,000
-In the next one there is a number too much. Opening stock ten thousand, purchases forty thousand, direct expenses five thousand, sales fifty-six thousand, closing stock eighteen thousand. || Opening 10,000 · purchases 40,000 · direct expenses 5,000 · sales 56,000 · closing 18,000: COGS?
+In the next sum, there is one extra number you do not need. Opening stock ten thousand, purchases forty thousand, direct expenses five thousand, sales fifty-six thousand, closing stock eighteen thousand. || Opening 10,000 · purchases 40,000 · direct expenses 5,000 · sales 56,000 · closing 18,000: COGS?
 How much is the cost? And which number do you not need? || COGS? Which number is not needed? || 15
 Thirty-seven thousand. You do not need the sales. || 10,000 + 40,000 + 5,000 − 18,000 = Rs 37,000
 ## Gross profit
@@ -63,7 +63,7 @@ Thenmozhi says twenty-five. Sankari says twenty. Both are right. || 25%? 20%? BO
 Twenty-five on one hundred, on the cost, is twenty-five per cent. Twenty-five on one hundred and twenty-five, on the sales, is twenty. || 25 ÷ 100 = 25% ON COST · 25 ÷ 125 = 20% ON SALES
 So in the exam, underline the little words, on cost, or on sales. || "ON COST" or "ON SALES"?
 A trader earns ten per cent on cost. His sales are six lakh sixty thousand. What did the goods cost? || Sales 6,60,000 · profit 10% ON COST
-Cost is one hundred, sales are one hundred and ten. Divide the sales by one hundred and ten, times one hundred. What do you get? || 6,60,000 ÷ 110 × 100 = ? || 12
+Cost is one hundred, so sales are one hundred and ten. Divide the sales by one hundred and ten, and multiply by one hundred. What do you get? || 6,60,000 ÷ 110 × 100 = ? || 12
 Six lakh. || Rs 6,00,000
 And if it says, on sales? Eight thousand pieces at six rupees cost forty-eight thousand. The gross profit is twenty-five per cent on sales. || COGS 48,000 · gross profit 25% ON SALES
 Now sales are one hundred, so the cost is seventy-five. What are the sales? || 48,000 ÷ 75 × 100 = ? || 13
@@ -72,7 +72,7 @@ One line that turns one into the other. A profit of one fifth on sales. If sales
 So on cost, it is which part? || … on COST? || 8
 One quarter. || 1/4 on COST
 ## Backwards
-Sometimes the closing stock is missing. A shop had a fire, and nobody has counted. Opening stock forty thousand, purchases two lakh sixty thousand, direct expenses twenty thousand. The goods sold had cost two lakh seventy thousand. || Opening 40,000 · purchases 2,60,000 · direct expenses 20,000 · COGS 2,70,000 · closing stock = ?
+Sometimes the closing stock is missing. A shop had a fire before anyone could count the closing stock. Opening stock forty thousand, purchases two lakh sixty thousand, direct expenses twenty thousand. The goods sold had cost two lakh seventy thousand. || Opening 40,000 · purchases 2,60,000 · direct expenses 20,000 · COGS 2,70,000 · closing stock = ?
 What was still in the shop? || CLOSING STOCK? || 14
 Goods for fifty thousand. || 3,20,000 − 2,70,000 = Rs 50,000
 ## Irinjalakuda, Karuvannur Bank
@@ -81,7 +81,7 @@ Sales fifteen lakh, returned chairs twenty thousand, cost of goods six lakh. The
 Eight lakh eighty thousand. || 14,80,000 − 6,00,000 = Rs 8,80,000
 Selling and office expenses two lakh, other expenses thirty thousand. The net profit? || − 2,00,000 − 30,000: net profit? || 9
 Six lakh fifty thousand. || Rs 6,50,000
-Hamza has forgotten to count chairs for forty thousand in the closing stock. How big is the true net profit? || Closing stock was 40,000 TOO LOW: true net profit? || 11
+Hamza forgot to count chairs worth forty thousand in the closing stock. What is the true net profit? || Closing stock was 40,000 TOO LOW: true net profit? || 11
 Six lakh ninety thousand. || + 40,000 = Rs 6,90,000
 The owner takes sixty thousand home from the shop. Does Hamza take it off the profit? || DRAWINGS 60,000: deduct from profit? || 8
 No. Drawings reduce the capital, not the profit. || NO: from CAPITAL
@@ -94,7 +94,7 @@ Third. Which of these does not change the profit directly, the selling price, th
 The satisfaction of the staff. || EMPLOYEE SATISFACTION
 Fourth. Gross profit one lakh, commission received ten thousand, expenses forty thousand. The net profit? || 4. 1,00,000 + 10,000 − 40,000: net profit? || 8
 Seventy thousand. || Rs 70,000
-Fifth. Opening stock forty thousand, purchases two lakh sixty thousand, direct expenses twenty thousand, closing stock fifty thousand, sales four lakh. The gross profit? || 5. 40,000 + 2,60,000 + 20,000 − 50,000 · sales 4,00,000: gross profit? || 17
+Fifth and last, take it slowly. Opening stock forty thousand, purchases two lakh sixty thousand, direct expenses twenty thousand, closing stock fifty thousand, and sales four lakh. What is the gross profit? || 5. 40,000 + 2,60,000 + 20,000 − 50,000 · sales 4,00,000: gross profit? || 17
 One lakh thirty thousand. || 4,00,000 − 2,70,000 = Rs 1,30,000
 ## From memory
 Lay the calculator face down. Which three lines did you use? || M: COGS = opening + net purchases + direct expenses − closing → GROSS PROFIT = net sales − COGS → NET PROFIT = + other income − indirect expenses, tax last → ON COST: cost 100 · ON SALES: sales 100 → 1/5 on sales = 1/4 on cost → closing stock too low = profit too low || 12

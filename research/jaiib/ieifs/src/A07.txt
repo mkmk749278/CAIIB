@@ -48,6 +48,7 @@ Four thousand crore. Forty per cent of ten thousand, because ten thousand is the
 Now let us see what happens inside the forty. Forty per cent, that is the target for every Indian commercial bank, and for a foreign bank with twenty or more branches. || 40%: domestic commercial banks · foreign banks with 20 or more branches
 But a clever bank could give all forty to exporters, and Ratan would stand outside again. So there are smaller targets inside. Eighteen of the hundred for agriculture. || AGRICULTURE: 18%
 Inside that eighteen per cent, fourteen per cent must go to non-corporate farmers, meaning individual farmers, not companies. || inside it: NON-CORPORATE FARMERS 14%
+Farm credit is more than the loan for seed. It also covers agriculture infrastructure, like a godown, and ancillary services, like a small food factory. || AGRICULTURE = FARM CREDIT + AGRICULTURE INFRASTRUCTURE + ANCILLARY SERVICES
 And inside the fourteen, ten for the small and marginal farmers, who have only a little land. || inside that: SMALL AND MARGINAL FARMERS 10%
 Think of three steel boxes that fit into each other. You never put them side by side. Eighteen, with fourteen in it, with ten in it. The bank gives eighteen in all, and not forty-two. || 18 ⊃ 14 ⊃ 10: never add them
 Then, seven and a half for micro enterprises, the smallest businesses. And twelve for the weaker sections. The twelve were ten in older books. || MICRO ENTERPRISES 7.5% · WEAKER SECTIONS 12% (old: 10%)
@@ -61,6 +62,7 @@ Now the figure that has caught more people than any other. The small finance ban
 Why did RBI lower it? So that these young banks can spread their risk a little more. Forty go to the fixed targets, and for twenty the bank chooses the field in which it is good. || 40% by the usual rules + 20% where the bank is strong
 But they stay banks for small people. At least half of their loans must be of twenty-five lakh rupees or less. || SFB: at least 50% of loans up to Rs 25 lakh
 Urban co-operative banks have sixty as well. And both of them have the same smaller targets that we know, seven and a half for micro, and twelve for the weaker sections. || URBAN CO-OPERATIVE BANKS (UCB): 60% · micro 7.5% · weaker sections 12%
+One kind of urban co-operative bank is free from all this, the salary earners' bank. Its members all have a salary, and it lends only to them. || SALARY EARNERS' BANKS: priority sector targets do not apply
 The last one is the foreign bank with only a few branches, fewer than twenty. It also has forty. But how should a bank with one office in Mumbai find a small farmer? || FOREIGN BANKS, fewer than 20 branches: 40%
 So up to thirty-two may be export credit, and at least eight must be something else. It has no target for farmers at all. || up to 32% export credit · at least 8% other priority sectors · no sub-targets
 Your turn, three banks. A regional rural bank, a small finance bank, and an Indian private bank. The total target of each? || RRB? · SFB? · private bank? || 12
@@ -73,6 +75,7 @@ For small shops she has a loan that looks at the money going in and out each day
 And for the poorest you need people who go to them. Somebody who explains a passbook. A simple account form. A local helper with a small machine, the business correspondent. || Weaker sections: financial literacy · simple KYC · SHGs · business correspondents
 Alongside them, women's self-help groups have been linked with banks since nineteen ninety-two under a programme started by NABARD. || SHG-BANK LINKAGE: NABARD, 1992
 What happens if a bank does not reach its target? It has to put the shortfall into a rural development fund, where it earns very low interest. We will look at that closely in a later class. || Shortfall → money into funds such as RIDF, at low interest
+And the Reserve Bank does not wait until March to look. It checks the numbers every three months. || RBI monitors PSL every QUARTER · average of 4 quarters at year end
 ## Jaisalmer, Maharani Gramin Bank
 Out of the green, into the sand. In Jaisalmer stands Maharani Gramin Bank, a regional rural bank. Kamla checks a yearly report there, and Altaf has written it. || Maharani Gramin Bank, Jaisalmer: a REGIONAL RURAL BANK
 He starts with the sentence, our target is sixty per cent. What must stand there? || "Our target is 60%" || 6

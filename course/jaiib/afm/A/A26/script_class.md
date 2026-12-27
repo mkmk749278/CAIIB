@@ -100,7 +100,7 @@ N021 · It is planned by risk as well, like the internal audit that we come to i
 
 > 1 C: "risk based too"
 
-N022 · The Institute of Chartered Accountants has a standard for internal audit where computers do the work. Older papers ask its number, fourteen.
+N022 · For internal audit in a computerised setting, the Institute of Chartered Accountants has a specific standard. Older exam papers call it standard fourteen.
 
 > 1 C: "ICAI: Standard on Internal Audit, SIA 14 = Internal Audit in an INFORMATION TECHNOLOGY environment"
 
@@ -108,7 +108,7 @@ N023 · Today it has been replaced by number five hundred and twenty, with the s
 
 > 1 C: "replaced by SIA 520"
 
-N024 · And if a loan is big, somebody has to look again at the papers of the house or land behind it. The legal audit. From which amount on, do you think?
+N024 · And if a loan is big, somebody has to look again at the papers of the house or land behind it. The legal audit. From what loan amount onwards does that apply, do you think?
 
 > 1 C: "LEGAL AUDIT of title deeds: credit of Rs ? and above"
 
@@ -164,7 +164,7 @@ N036 · But where should you look first, at a quiet branch in a village, or wher
 
 > 1 C: "look first where the RISK is"
 
-N037 · This is risk based internal audit. The more can go wrong, the sooner and the deeper the check.
+N037 · This is risk based internal audit. The more that can go wrong in a branch, the sooner and the deeper head office checks it.
 
 > 1 C: "RISK BASED INTERNAL AUDIT (RBIA)"
 
@@ -214,7 +214,7 @@ N048 · Her department does no daily work that it later has to check. It even ch
 
 > 1 C: "independent · no operating work · audits even RISK MANAGEMENT"
 
-N049 · First the branch itself takes care. Then risk management. Then she. Three lines of defence, and she is the third.
+N049 · First the branch itself takes care. Second is the risk management department. And third is internal audit. Together they are called the three lines of defence.
 
 > 1 C: "1st the business · 2nd RISK MANAGEMENT · 3rd INTERNAL AUDIT"
 
@@ -230,7 +230,7 @@ N052 · At the top stands the head of internal audit, a senior executive. He or 
 
 > 1 C: "HEAD OF INTERNAL AUDIT: SENIOR EXECUTIVE · preferably at least 3 YEARS"
 
-N053 · And for the staff, the Board sets a minimum time as well.
+N053 · And for the internal audit staff, the Board sets a minimum posting period as well.
 
 > 1 C: "BOARD sets a minimum period for audit staff"
 

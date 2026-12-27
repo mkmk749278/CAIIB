@@ -20,7 +20,7 @@ A real sale of goods. || a real SALE
 Some people call a bill between two friends a mutual bill, is that the right name in the exam paper? || "MUTUAL BILL": right name? || 7
 No. Accommodation bill. || NO: ACCOMMODATION BILL
 ## What the law says
-Now suppose the two friends quarrel. Can Kabir go to court and say, Marimuthu, you accepted, so pay me ninety thousand? || Can Kabir claim the money from Marimuthu?
+Now suppose the two friends fall out. Can Kabir go to court and say, Marimuthu, you accepted, so pay me ninety thousand? || Can Kabir claim the money from Marimuthu?
 No. He gave him nothing for it. Between the two friends, the bill creates no duty to pay. || between the two friends: NO obligation
 But the bank gave real money for this bill. Does Marimuthu's favour help him against the bank? Not at all. The bank can take the full amount from him. || a HOLDER FOR VALUE (the bank) → can recover from every earlier party
 Marimuthu had to pay the bank out of his own pocket. Can he get it back from Kabir? Yes. Kabir had the money. || MARIMUTHU paid → can recover from KABIR
@@ -31,7 +31,7 @@ No. The bank gave value for the bill. || NO: holder for value
 ## Sharing the money
 Often both friends need money. Then they share what the bank pays, and here comes a sum that you must be able to do. || both use the money → SHARE
 Ninety thousand, three months, twelve per cent. How much is the discount? || 90,000 · 3 months · 12%: discount? || 10
-Two thousand seven hundred. So eighty-seven thousand three hundred come in. || 90,000 × 12% × 3 ÷ 12 = 2,700 → net 87,300
+Two thousand seven hundred. So eighty-seven thousand three hundred comes in. || 90,000 × 12% × 3 ÷ 12 = 2,700 → net 87,300
 From the eighty-seven thousand three hundred that came in, Kabir takes two thirds and Marimuthu takes one third. How much does Marimuthu get? || Kabir 2/3 · Marimuthu 1/3 of 87,300: Marimuthu gets? || 11
 Twenty-nine thousand one hundred. Kabir keeps fifty-eight thousand two hundred. || 29,100 · Kabir 58,200
 And the cost, the two thousand seven hundred, who carries it? Both, in the same proportion. || the DISCOUNT is shared in the SAME ratio
@@ -57,7 +57,7 @@ You remember day books, like the sales book. These two work the same way. They a
 In the bills receivable book, each customer is credited on his own page at once. And at the month end, the total goes in one line to the debit of bills receivable. || B/R BOOK: each debtor Cr at once · periodic TOTAL → Dr of BILLS RECEIVABLE A/c
 In the bills payable book, each supplier is debited at once. Where does the total go? || B/P BOOK: each creditor Dr at once · TOTAL → ? || 9
 To the credit of bills payable. || → Cr of BILLS PAYABLE A/c
-What stands in the columns? The date, the names, the term, the due day with the days of grace, the amount. And a last column, what became of it. || COLUMNS: date · names · term · DUE DATE (with 3 days of grace) · amount · REMARKS: honoured, discounted, endorsed, dishonoured
+What goes into the columns? The date, the names, the term, the due date with days of grace, the amount, and a final remarks column showing what happened to it. || COLUMNS: date · names · term · DUE DATE (with 3 days of grace) · amount · REMARKS: honoured, discounted, endorsed, dishonoured
 The due day is the most important one. Whoever forgets it does not present the bill in time. || forget the due date → bill not PRESENTED in time
 A buyer accepted your bill. In which of your two books do you write it? || Bill received from a BUYER: which book? || 6
 In the bills receivable book. || BILLS RECEIVABLE BOOK
@@ -73,7 +73,7 @@ We take it out of this year's income. Debit interest and discount, credit an acc
 Do not mix it up with the rebate for a customer who pays early. This one is discount that we have already taken, but not yet earned. || ≠ rebate for early payment · = UNEARNED DISCOUNT
 You know such a case. Income received in advance. So where does it stand in the balance sheet, with the assets or with the liabilities? || REBATE ON BILLS DISCOUNTED: asset or liability? || 8
 With the liabilities. || LIABILITY: Schedule 5, Other Liabilities and Provisions
-And on the first of April, the entry is turned round, and the one thousand two hundred become income of the new year. || 1 April: Rebate on Bills Discounted Dr → To Interest & Discount
+And on the first of April, the entry is reversed, and that one thousand two hundred becomes income for the new year. || 1 April: Rebate on Bills Discounted Dr → To Interest & Discount
 A bank discounted a bill on the first of February for four months, and took two thousand. How much is unearned on the thirty-first of March? || 1 February · 4 months · discount 2,000: unearned on 31 March? || 12
 One thousand. Two of the four months are still to come. || 2,000 × 2 ÷ 4 = Rs 1,000
 ## Pandalur, Pandiyar Bank

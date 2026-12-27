@@ -36,7 +36,7 @@ N006 · How many people are in it? The one who makes it and has to pay, called t
 
 > 1 C: "2 parties: MAKER (pays) · PAYEE (gets the money)"
 
-N007 · The promise must have no condition. I will pay when the season was good, that is no promissory note.
+N007 · The promise must have no condition. I will pay if the season is good, that is not a promissory note.
 
 > 1 C: "UNCONDITIONAL promise · in WRITING · SIGNED · a CERTAIN sum"
 
@@ -188,7 +188,7 @@ N042 · Also remember a one-line term from history: Indian traders used such pap
 
 > 1 C: "HUNDI: old Indian credit paper"
 
-N043 · And the paper knows two homes. If a bill is drawn in India, and it is payable in India or drawn on a person who lives in India, it is an inland bill.
+N043 · Bills are also divided by where they belong: inland and foreign. If a bill is drawn in India, and it is payable in India or drawn on a person who lives in India, it is an inland bill.
 
 > 1 C: "INLAND: drawn in INDIA + payable in India or drawn on a person resident in India"
 
@@ -214,7 +214,7 @@ N048 · This signature is an endorsement. The person who signs is the endorser, 
 
 > 1 C: "ENDORSEMENT · ENDORSER → ENDORSEE"
 
-N049 · On the back is usual. The front is allowed too, or a slip that is attached, if there is no more space.
+N049 · Usually it is signed on the back, though the front is allowed too, or an attached slip if there is no more space.
 
 > 1 C: "back, face, or an attached slip (ALLONGE)"
 
@@ -290,7 +290,7 @@ N066 · On the first day, when he refuses to accept. Dishonour by non-acceptance
 
 > 1 C: "by NON-ACCEPTANCE (at the start) · by NON-PAYMENT (at maturity)"
 
-N067 · Now Sankari needs a proof. She goes to a notary public. He presents the bill once more, and writes on it the date, the reason and his fee. This is called noting.
+N067 · Now Sankari needs official proof. She goes to a notary public. He presents the bill once more, and writes on it the date, the reason and his fee. This is called noting.
 
 > 1 C: "NOTING: NOTARY PUBLIC records the dishonour on the bill"
 
@@ -374,7 +374,7 @@ N086 · On a bank.
 
 > 1 C: "a specified BANKER"
 
-N087 · Third. A bill of exchange needs no stamp, says one statement. Is this right for a usance bill?
+N087 · Third. Suppose an exam statement says a bill of exchange needs no stamp. Is that right for a usance bill?
 
 > 1 C: "3. "A usance bill needs NO stamp": right?" · H: 7 s
 

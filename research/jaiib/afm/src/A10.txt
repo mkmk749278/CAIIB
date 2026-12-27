@@ -33,21 +33,21 @@ The year is over, and now we want to know what came out. For this we need other 
 Now Arockiam's question. Sankari paid an insurance of nine thousand rupees for three years. How much of it belongs to this year? || Insurance Rs 9,000 for 3 years: cost of this year?
 Three thousand. The cost must stand in the same year as the income that it helped to earn. This is the matching concept. || MATCHING: costs with the revenue of the SAME period → Rs 3,000
 That is why we have prepaid expenses, outstanding expenses and depreciation. || → PREPAID · OUTSTANDING · DEPRECIATION
-When does a sale count? You know that from the jars. When the goods have become the buyer's, not when the order comes. This is realisation. || REALISATION: revenue when EARNED, not when ordered or paid
+When does a sale count? You know that from the jars. When ownership of the goods passes to the buyer, not when the order comes in. This is realisation. || REALISATION: revenue when EARNED, not when ordered or paid
 And accrual says, write it when it is earned or owed, even if no cash has moved. || ACCRUAL: when EARNED or OWED
-A firm counts its prepaid and its outstanding expenses at the end of the year. Which concept? || Prepaid, outstanding expenses: which concept? || 7
+A firm adjusts for its prepaid and outstanding expenses at the end of the year. Which concept? || Prepaid, outstanding expenses: which concept? || 7
 Matching. || MATCHING
 A machine lasts ten years, and its cost is spread over ten years. First we cut the life of the firm into years, and this makes it possible. Which concept is that? || Life of the firm cut into years: which concept? || 9
 Accounting period. || ACCOUNTING PERIOD
 ## When you report: the good habits
 Four more habits help the reader. We call them conventions. The first is consistency, the same method every year. Otherwise nobody can compare. || CONSISTENCY: the SAME method every year → comparable
-If you change, for a good reason, you tell it and show what it changes. || Change: DISCLOSE the effect
+If you change the method for a good reason, you must disclose the change and show its effect on the accounts. || Change: DISCLOSE the effect
 The second is prudence, also called conservatism. Losses early, gains late. || PRUDENCE (conservatism): expected losses YES, expected gains NO
 The third is full disclosure. The bank must hear everything important, even if it stands only in a footnote. For example, what the investments would bring in the market today. || FULL DISCLOSURE: footnotes, for example MARKET VALUE of investments
 The fourth is materiality. A wall clock for four hundred rupees will hang here for ten years. Do we spread that over ten years? No. It is too small, and we write it off at once. || MATERIALITY: only what could CHANGE a reader's decision · wall clock → cost at once
 There is no fixed amount for it. Four hundred is nothing for a mill, but much for a tea stall. || No fixed amount: depends on the size
 Alongside those four, there is one more useful idea called substance over form. Look at what really happens, not only at the paper. In a finance lease the paper says rent, but in truth it is a purchase. || SUBSTANCE OVER FORM: the reality, not only the paper
-So now two groups of three that the exam likes to mix. The assumptions are going concern, consistency, accrual. || 3 ASSUMPTIONS: GOING CONCERN · CONSISTENCY · ACCRUAL
+So now two groups of three that the exam likes to mix. The three fundamental assumptions are going concern, which we will look at next, consistency, and accrual. || 3 ASSUMPTIONS: GOING CONCERN · CONSISTENCY · ACCRUAL
 And when you choose a policy you think of prudence, substance over form, and materiality. || 3 CONSIDERATIONS for choosing a policy: PRUDENCE · SUBSTANCE OVER FORM · MATERIALITY
 A stapler that lasts many years is written off at once. Which concept? || Stapler written off at once: which concept? || 7
 Materiality. || MATERIALITY
@@ -62,7 +62,7 @@ The profit belongs to her too, so it is also added on the liability side. And dr
 What belongs to her in the end is called the net worth. All assets minus all debts to others. || NET WORTH = TOTAL ASSETS − OUTSIDE LIABILITIES
 And now the going concern. We assume that this workshop will go on, and nobody plans to close it. That is why we may write the floor at its cost, a little less each year. || GOING CONCERN: goes on for the FORESEEABLE future → COST minus depreciation
 If she had to close next month, this floor would be worth nothing. Nobody can carry it away. Then other values count. || Closing down → SALE values, and it must be DISCLOSED
-Does it mean that the business makes a profit? No. A firm can lose money for three years and still be a going concern if the lenders stay, and because it is a default assumption, a company has to disclose it only when it is no longer a going concern. || Losses for some years: can STILL be a going concern
+Does it mean the business must make a profit? No. A firm can lose money for three years and still be a going concern if the lenders stay. And because it is a default assumption, a company has to disclose it only when it is no longer a going concern. || Losses for some years: can STILL be a going concern
 Under which concept is the owner a creditor of the business? || Owner = creditor: which concept? || 7
 Business entity. || BUSINESS ENTITY
 A firm has made losses for three years, but it goes on, and its machines stand at cost minus depreciation. Which concept? || 3 years of losses, machines at cost less depreciation: which concept? || 9

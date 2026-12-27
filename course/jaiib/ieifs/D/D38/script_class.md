@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Sign the visitors' book, and then into the lift, all of you. Twelfth floor. Ramdin has a right to be here, for a very small part of this house is his.
+N001 · Sign the visitors' book, and then into the lift, all of you. Twelfth floor. Ramdin has a right to be here, because a very small part of this building is his.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -48,7 +48,7 @@ N009 · So Ramdin gets his share of the rent, two or four times a year.
 
 > 1 C: "Ramdin gets his part of the RENT"
 
-N010 · A large REIT has buildings of at least five hundred crore. Since twenty twenty-four there are small ones too, from fifty to five hundred crore.
+N010 · A large REIT has buildings of at least five hundred crore. Since twenty twenty-four there are Small and Medium REITs, called S-M REITs, from fifty to five hundred crore.
 
 > 1 C: "LARGE: from Rs 500 crore · SMALL AND MEDIUM REIT (2024): Rs 50 to 500 crore"
 
@@ -86,7 +86,7 @@ N018 · SEBI.
 
 ## Who does what?
 
-N019 · You know the roles from the kitchen of the mutual fund. There is a sponsor, who founds it and puts in the first buildings.
+N019 · Let us look at the people who run a REIT. There is a sponsor, who founds it and puts in the first buildings.
 
 > 1 C: "SPONSOR: founds it, brings the first buildings"
 
@@ -114,7 +114,7 @@ N025 · Between them there can be one more company, the holding company. All tha
 
 > 1 C: "HOLDING COMPANY: passes 100% of the SPVs' cash upwards"
 
-N026 · And the REIT may borrow, but not more than forty-nine per cent of its value. From twenty-five per cent it needs a credit rating.
+N026 · And the REIT may borrow, but not more than forty-nine per cent of its value. Above twenty-five per cent, it needs a credit rating.
 
 > 1 C: "LOANS: at most 49% · above 25%: CREDIT RATING needed"
 
@@ -144,7 +144,7 @@ N032 · Twenty-five per cent.
 
 ## Which kinds are there?
 
-N033 · The question comes in two forms, and they must not be mixed. First, how does it earn?
+N033 · The question comes in three forms, and they must not be mixed. First, how does it earn?
 
 > 1 C: "1. HOW DOES IT EARN?"
 
@@ -160,7 +160,7 @@ N036 · And a hybrid REIT does both.
 
 > 1 C: "HYBRID REIT: both"
 
-N037 · The second way asks, for whom are the buildings? Then we have retail, that is shops. And residential, office, and healthcare. Books add mortgage to this list too.
+N037 · The second way asks, what kind of buildings are inside the REIT? Then we have retail, that is shops, along with residential, office, and healthcare. Textbooks also add mortgage to this list.
 
 > 1 C: "2. WHICH BUILDINGS? RETAIL · RESIDENTIAL · OFFICE · HEALTHCARE (books add MORTGAGE)"
 
@@ -202,7 +202,7 @@ N046 · Equity.
 
 ## Good or bad for Ramdin?
 
-N047 · Suppose he bought a real shop. He would need twenty lakh, stamp duty, and a tenant who pays. And selling takes months.
+N047 · Now, is a REIT actually good for Ramdin compared to buying property directly? Suppose he bought a real shop. He would need twenty lakh, stamp duty, and a tenant who pays. And selling takes months.
 
 > 1 C: "REAL SHOP: large sum · stamp duty · slow to sell"
 
@@ -252,7 +252,7 @@ N058 · Bad.
 
 ## What does the tax man take?
 
-N059 · In the income tax law a REIT has a name of its own, business trust.
+N059 · Finally, let us look at how a REIT is taxed. In the income tax law a REIT has a name of its own, business trust.
 
 > 1 C: "INCOME-TAX ACT, 2025: REIT = BUSINESS TRUST"
 
@@ -272,7 +272,7 @@ N063 · If he held it for twelve months or less, he pays twenty per cent.
 
 > 1 C: "SHORT-TERM: up to 12 MONTHS → 20%"
 
-N064 · The old figures were fifteen and ten per cent, and before that three years. They still stand in many options.
+N064 · Earlier, short-term tax was fifteen per cent and long-term was ten per cent, with a three-year holding period. Those old figures still appear in many exam options.
 
 > 1 C: "OLD: 15% short · 10% long above Rs 1 lakh · 36 months"
 

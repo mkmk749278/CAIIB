@@ -78,7 +78,7 @@ N016 · No. The whole firm is out.
 
 > 1 C: "NO: the whole FIRM is barred"
 
-N017 · And if the firm does its work very badly, the bank hears it and then ends the contract. It tells its Audit Committee, the Reserve Bank and the Institute of Chartered Accountants.
+N017 · And if the firm does its work very badly, the bank gives it a chance to explain and then ends the contract. It tells its Audit Committee, the Reserve Bank and the Institute of Chartered Accountants.
 
 > 1 C: "serious failure → CANCELLED, reported to AUDIT COMMITTEE · RBI · ICAI"
 
@@ -166,11 +166,11 @@ N037 · In a public sector bank, the Board chooses, together with its Audit Comm
 
 > 1 C: "PUBLIC SECTOR bank: BOARD / Audit Committee, from the RBI's list"
 
-N038 · In any other company it is again the shareholders. That stands in the Companies Act, section one hundred and thirty-nine.
+N038 · In any other company, it is again the shareholders. That is under section one hundred and thirty-nine of the Companies Act.
 
 > 1 C: "other COMPANIES: SHAREHOLDERS at the AGM (Companies Act, section 139)"
 
-N039 · For every free place the bank sends the Reserve Bank at least two names, in the order of its wish.
+N039 · For every vacancy, the bank sends the Reserve Bank at least two names, in order of preference.
 
 > 1 C: "at least 2 FIRMS for every vacancy, in order of preference"
 
@@ -230,7 +230,7 @@ N052 · Where does big begin? At assets of fifteen thousand crore.
 
 > 1 C: "assets of Rs 15,000 CRORE and above → at least 2 FIRMS"
 
-N053 · And there is also a highest number, four steps. Up to five lakh crore, four firms. Up to ten lakh crore, six.
+N053 · There is also a maximum limit, set in four slabs by asset size. Up to five lakh crore, four firms; up to ten lakh crore, six firms.
 
 > 1 C: "up to 5 LAKH CRORE: 4 firms · up to 10: 6"
 
@@ -260,11 +260,11 @@ N059 · They cannot visit every branch. So they take the twenty branches with th
 
 ## What he leaves behind
 
-N060 · In spring he hands in two papers. The short one is the opinion that everybody can read.
+N060 · After the financial year ends, he hands in two reports. The short one is the opinion that everybody can read.
 
 > 1 C: "1. the AUDIT REPORT: the opinion"
 
-N061 · Then there is a long one. In it stands every weak place he has found. In loans, in the controls, in the internal audit. It is called the long form audit report.
+N061 · Then there is a long one. It lists every weakness he has found, in loans, in controls, and in internal audit. It is called the long form audit report.
 
 > 1 C: "2. LONG FORM AUDIT REPORT (LFAR): gaps and WEAK AREAS in operations, risk, controls"
 
@@ -272,7 +272,7 @@ N062 · Does the long one replace the short one?
 
 > 1 C: "Does the LFAR REPLACE the audit report?" · H: 7 s
 
-N063 · No. It comes on top.
+N063 · No. It is submitted in addition to the short report.
 
 > 1 C: "NO: in ADDITION"
 

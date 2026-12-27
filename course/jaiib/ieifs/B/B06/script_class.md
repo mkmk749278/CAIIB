@@ -1,6 +1,6 @@
 # B06 · "Fifty rupees more, and nothing more in the bag" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 8 / 8 / 8.5 / 8.5 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.3, B3.4 (inflation: meaning, kinds, effects, causes, cures).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Guddi (fruit cart), Kashibai (pension), Vikas (borrower). Case: Kshipra Gramin Bank, Shajapur: Aparna, Yusuf.
