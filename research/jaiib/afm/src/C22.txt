@@ -36,6 +36,7 @@ What does the payback period not consider? Name both. || PAYBACK ignores ? and ?
 The time value of money, and the cash after the payback. || TIME VALUE · later CASH
 ## Profit by investment
 The second way comes from the bookkeeper. The accounting rate of return, ARR. It does not look at cash, but at the profit in the books, after depreciation and tax. || ARR = ACCOUNTING RATE OF RETURN · uses ACCOUNTING PROFIT, not cash
+You accept the project if it reaches the rate that you have set. || ACCEPT if ARR ≥ TARGET rate
 Over four years, the three-lakh machine loses seventy-five thousand a year in depreciation, so one lakh twenty thousand minus seventy-five thousand leaves an accounting profit of forty-five thousand. || DEPRECIATION 3,00,000 ÷ 4 = 75,000 · PROFIT 1,20,000 − 75,000 = 45,000
 Divide this by the investment. But which one? At the start it is three lakh, and at the end nothing. On average, one lakh fifty thousand. || AVERAGE INVESTMENT = 3,00,000 ÷ 2 = 1,50,000
 Forty-five thousand by one lakh fifty thousand is thirty per cent. || ARR = 45,000 ÷ 1,50,000 = 30%
@@ -48,6 +49,7 @@ And on the average investment? || on AVERAGE investment? || 10
 Forty per cent. || 20,000 ÷ 50,000 = 40%
 Does the ARR consider the time value of money? || ARR: TIME VALUE? || 6
 No. Payback and ARR, both do not. || NO: PAYBACK and ARR are not discounted
+They are the traditional methods. NPV, IRR, and the profitability index do count time, and together they are called discounted cash flow methods. || TRADITIONAL: PAYBACK, ARR ↔ DISCOUNTED CASH FLOW (DCF): NPV, IRR, PI
 ## Brought down to today
 Now for the better way. We take each amount and ask, what is it worth today? You did this in the chapter on interest. || each amount → PRESENT VALUE
 The rate for it is the cost of the money. For Sankari that is thirteen per cent, her WACC. || DISCOUNT RATE = COST OF CAPITAL = 13%

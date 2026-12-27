@@ -46,7 +46,7 @@ Here the principal really moves. They exchange it at the start, and give it back
 So this is the point that the paper wants. Same currency, no principal. Two currencies, with principal. || IRS: no principal · CURRENCY SWAP: with PRINCIPAL
 And one contract has the name swap, but it is more like an insurance. The credit default swap, CDS. || CDS = CREDIT DEFAULT SWAP
 A bank holds the bond of a company and is afraid that it will fail. It pays a premium each quarter to somebody else. || PROTECTION BUYER pays a PREMIUM regularly
-If the company fails, the other one pays for the loss. If not, he keeps the premiums. || PROTECTION SELLER pays only if a CREDIT EVENT happens
+If the company fails, the other party pays for the loss. If not, they keep the premiums. || PROTECTION SELLER pays only if a CREDIT EVENT happens
 The bank keeps its bond. Only the danger has moved. || the BOND stays · the CREDIT RISK moves
 In which swap is the principal exchanged? || PRINCIPAL exchanged: which SWAP? || 7
 In the currency swap. || CURRENCY SWAP
@@ -77,7 +77,7 @@ Long call, the right to buy. Long put, the right to sell. || LONG CALL: right to
 And now carefully, a short put. You sold somebody the right to sell to you. So you must buy, if he wants. || SHORT PUT: OBLIGATION to BUY
 And a short call? You sold someone the right to buy, so you must sell and deliver if they ask. || SHORT CALL: OBLIGATION to SELL
 What does a short put mean? || SHORT PUT = ? || 9
-You received a premium, and you must buy if the other one wants to sell. || PREMIUM received, must BUY if exercised
+You received a premium, and you must buy if the option buyer wants to sell. || PREMIUM received, must BUY if exercised
 ## In the money
 An option can be worth something today, or nothing. For this there are three expressions, and they are not hard. || MONEYNESS
 If you would gain by using it now, it is in the money. If you would lose, it is out of the money. And if it makes no difference, at the money. || IN THE MONEY, ITM · OUT OF THE MONEY, OTM · AT THE MONEY, ATM

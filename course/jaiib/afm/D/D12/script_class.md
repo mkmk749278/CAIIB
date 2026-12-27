@@ -1,6 +1,6 @@
 # D12 · "Arockiam builds a school" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D4.6 to D4.14 (contract costing: job and contract compared, progress payments, retention money, escalation clause, contract account, materials, plant, profit on incomplete contracts).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". AS 7, Construction Contracts; cost accounting practice for contract accounts.
 - Story: Kuttalam: the mason Arockiam, Sankari, Thenmozhi, auditor Mr Ganapathy. Case: Kulithalai (Ponnani Bank): Pushpam, Rajamani.
@@ -82,7 +82,7 @@ N017 · But only for what is really standing. An architect comes, measures, and 
 
 > 1 C: "WORK CERTIFIED: by the ARCHITECT, at CONTRACT PRICE"
 
-N018 · And what was built since then, and nobody has measured yet? That is the work uncertified. It is counted only at cost.
+N018 · And what about the work done since the last certificate that the architect has not measured yet? That is work uncertified, and it is valued only at cost.
 
 > 1 C: "WORK UNCERTIFIED: at COST"
 
@@ -120,7 +120,7 @@ N026 · The price is fixed, fifty lakh. But what if cement goes up by a third ne
 
 > 1 C: "FIXED PRICE · CEMENT ↑: who pays?"
 
-N027 · For that there is a sentence in the contract, the escalation clause. Ten past questions want to know what it protects the builder from.
+N027 · For that, there is a clause in the contract called the escalation clause. Ten past exam questions ask what it protects the builder from.
 
 > 1 C: "ESCALATION CLAUSE: protects the CONTRACTOR"
 
@@ -240,7 +240,7 @@ N055 · And in both cases you multiply once more, by the cash received over the 
 
 > 1 C: "× CASH RECEIVED ÷ WORK CERTIFIED"
 
-N056 · Now for Arockiam. Certified thirty lakh, contract fifty lakh. Which part does he get?
+N056 · Now try Arockiam's school: thirty lakh of work is certified out of a fifty lakh contract. Which fraction of the notional profit may he take?
 
 > 1 C: "30 ÷ 50 = 60%: which PART?" · H: 11 s
 
@@ -288,7 +288,7 @@ N067 · Nothing.
 
 > 1 C: "NIL"
 
-N068 · And with a loss at forty per cent? How much of it is written down?
+N068 · And what if there is a loss when forty per cent of the work is certified? How much of that loss must be written off?
 
 > 1 C: "LOSS at 40%: how much?" · H: 7 s
 

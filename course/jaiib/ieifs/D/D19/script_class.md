@@ -1,6 +1,6 @@
 # D19 · "Ten contracts in one" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 7 / 8.5 / 9 / 8.5 and 8.5 / 9 / 9 / 8.5 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D8.12 to D8.15 (interest rate and currency swaps, credit default swaps, ISDA documentation).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". RBI (Credit Derivatives) Directions, 2026, in force since 25 June 2026.
 - Story: Tawa Bank, treasury, Bhopal: Mythili, Anusuya, Tarini; customer Mr Bakshi (tiles). Case: Banjar Commercial Bank, Jabalpur: Vivek, Shalini.
@@ -218,7 +218,7 @@ N050 · Individuals may not be offered a credit default swap at all.
 
 > 1 C: "Not for INDIVIDUALS"
 
-N051 · A company counts as non-retail if its net worth is five hundred crore, or its turnover is a thousand crore, the same two thresholds used in the dollar market.
+N051 · A company counts as non-retail if its net worth is five hundred crore, or its turnover is a thousand crore, the same two thresholds used in the foreign exchange market.
 
 > 1 C: "NON-RETAIL: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE"
 
@@ -226,7 +226,7 @@ N052 · A smaller company may only insure what it really has. If it sells the bo
 
 > 1 C: "RETAIL USER: only for a real exposure · exit within 1 MONTH"
 
-N053 · All foreign investors together may sell protection for at most five per cent of all corporate bonds.
+N053 · There is also a cap on foreign investors: taken together, they may sell protection on at most five per cent of all corporate bonds.
 
 > 1 C: "FOREIGN PORTFOLIO INVESTORS: sell protection up to 5% of all corporate bonds"
 

@@ -1,6 +1,6 @@
 # D11 · "Five hundred small jars for a wedding" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D4.1 to D4.5 (unit costing and the cost sheet, job costing and the job card, collecting costs, absorbing overheads, batch costing and the economic batch quantity).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost accounting terminology of ICMAI; CAS-3 for overheads.
 - Story: Kuttalam: Sankari, Marimuthu, Esakkiammal, the brick maker Madhav. Case: Musiri (Kallanai Bank): Thilagam, Gunasekar.
@@ -184,7 +184,7 @@ N042 · Twenty rupees.
 
 > 1 C: "Rs 20 an HOUR"
 
-N043 · And an order that takes four machine hours?
+N043 · So how much overhead is charged to an order that takes four machine hours?
 
 > 1 C: "4 HOURS: ?" · H: 7 s
 

@@ -120,378 +120,386 @@ N026 · The second way comes from the bookkeeper. The accounting rate of return,
 
 > 1 C: "ARR = ACCOUNTING RATE OF RETURN · uses ACCOUNTING PROFIT, not cash"
 
-N027 · Over four years, the three-lakh machine loses seventy-five thousand a year in depreciation, so one lakh twenty thousand minus seventy-five thousand leaves an accounting profit of forty-five thousand.
+N027 · You accept the project if it reaches the rate that you have set.
+
+> 1 C: "ACCEPT if ARR ≥ TARGET rate"
+
+N028 · Over four years, the three-lakh machine loses seventy-five thousand a year in depreciation, so one lakh twenty thousand minus seventy-five thousand leaves an accounting profit of forty-five thousand.
 
 > 1 C: "DEPRECIATION 3,00,000 ÷ 4 = 75,000 · PROFIT 1,20,000 − 75,000 = 45,000"
 
-N028 · Divide this by the investment. But which one? At the start it is three lakh, and at the end nothing. On average, one lakh fifty thousand.
+N029 · Divide this by the investment. But which one? At the start it is three lakh, and at the end nothing. On average, one lakh fifty thousand.
 
 > 1 C: "AVERAGE INVESTMENT = 3,00,000 ÷ 2 = 1,50,000"
 
-N029 · Forty-five thousand by one lakh fifty thousand is thirty per cent.
+N030 · Forty-five thousand by one lakh fifty thousand is thirty per cent.
 
 > 1 C: "ARR = 45,000 ÷ 1,50,000 = 30%"
 
-N030 · On the first investment it would be only fifteen. So always read which one the question wants.
+N031 · On the first investment it would be only fifteen. So always read which one the question wants.
 
 > 1 C: "on INITIAL investment: 45,000 ÷ 3,00,000 = 15%"
 
-N031 · If the profits differ, take the average first. In one sum there were five years, with two lakh three thousand together.
+N032 · If the profits differ, take the average first. In one sum there were five years, with two lakh three thousand together.
 
 > 1 C: "five years, total PROFIT 2,03,000"
 
-N032 · That is forty thousand six hundred a year. The investment was five lakh, so on average two and a half lakh. Sixteen point two four per cent.
+N033 · That is forty thousand six hundred a year. The investment was five lakh, so on average two and a half lakh. Sixteen point two four per cent.
 
 > 1 C: "2,03,000 ÷ 5 = 40,600 · ÷ 2,50,000 = 16.24%"
 
-N033 · A project costs one lakh and brings a profit of twenty thousand a year. What is the ARR on the initial investment?
+N034 · A project costs one lakh and brings a profit of twenty thousand a year. What is the ARR on the initial investment?
 
 > 1 C: "COST 1,00,000 · PROFIT 20,000: ARR on INITIAL investment?" · H: 11 s
 
-N034 · Twenty per cent.
+N035 · Twenty per cent.
 
 > 1 C: "20%"
 
-N035 · And on the average investment?
+N036 · And on the average investment?
 
 > 1 C: "on AVERAGE investment?" · H: 10 s
 
-N036 · Forty per cent.
+N037 · Forty per cent.
 
 > 1 C: "20,000 ÷ 50,000 = 40%"
 
-N037 · Does the ARR consider the time value of money?
+N038 · Does the ARR consider the time value of money?
 
 > 1 C: "ARR: TIME VALUE?" · H: 6 s
 
-N038 · No. Payback and ARR, both do not.
+N039 · No. Payback and ARR, both do not.
 
 > 1 C: "NO: PAYBACK and ARR are not discounted"
 
+N040 · They are the traditional methods. NPV, IRR, and the profitability index do count time, and together they are called discounted cash flow methods.
+
+> 1 C: "TRADITIONAL: PAYBACK, ARR ↔ DISCOUNTED CASH FLOW (DCF): NPV, IRR, PI"
+
 ## Brought down to today
 
-N039 · Now for the better way. We take each amount and ask, what is it worth today? You did this in the chapter on interest.
+N041 · Now for the better way. We take each amount and ask, what is it worth today? You did this in the chapter on interest.
 
 > 1 C: "each amount → PRESENT VALUE"
 
-N040 · The rate for it is the cost of the money. For Sankari that is thirteen per cent, her WACC.
+N042 · The rate for it is the cost of the money. For Sankari that is thirteen per cent, her WACC.
 
 > 1 C: "DISCOUNT RATE = COST OF CAPITAL = 13%"
 
-N041 · On the calculator you type one, divided by one point one three. And press equals again and again. Each press is one year.
+N043 · On the calculator you type one, divided by one point one three. And press equals again and again. Each press is one year.
 
 > 1 C: "keys: 1 ÷ 1.13 = = = = → 0.8850 · 0.7831 · 0.6931 · 0.6133"
 
-N042 · Add up these four numbers. Two point nine seven four five. Times one lakh twenty thousand, that is three lakh fifty-six thousand nine hundred and forty.
+N044 · Add up these four numbers. Two point nine seven four five. Times one lakh twenty thousand, that is three lakh fifty-six thousand nine hundred and forty.
 
 > 1 C: "SUM 2.9745 × 1,20,000 = Rs 3,56,940"
 
-N043 · That is what all four years are worth today. Now subtract what the machine costs. Fifty-six thousand nine hundred and forty is left.
+N045 · That is what all four years are worth today. Now subtract what the machine costs. Fifty-six thousand nine hundred and forty is left.
 
 > 1 C: "− 3,00,000 = + Rs 56,940"
 
-N044 · This is the net present value, NPV. Not one lakh eighty thousand, as the salesman says. But still a gain.
+N046 · This is the net present value, NPV. Not one lakh eighty thousand, as the salesman says. But still a gain.
 
 > 1 C: "NPV = NET PRESENT VALUE = PRESENT VALUE of inflows − INITIAL OUTLAY"
 
-N045 · The rule is short. NPV above zero, accept. NPV below zero, reject.
+N047 · The rule is short. NPV above zero, accept. NPV below zero, reject.
 
 > 1 C: "NPV > 0 → ACCEPT · NPV < 0 → REJECT"
 
-N046 · And exactly zero? Then the project earns just what the money costs. That is no loss.
+N048 · And exactly zero? Then the project earns just what the money costs. That is no loss.
 
 > 1 C: "NPV = 0 → earns exactly the COST OF CAPITAL"
 
-N047 · Now one with uneven years, as the paper likes it. It costs one lakh. The first year brings thirty thousand, then forty, then fifty, at ten per cent.
+N049 · Now one with uneven years, as the paper likes it. It costs one lakh. The first year brings thirty thousand, then forty, then fifty, at ten per cent.
 
 > 1 C: "COST 1,00,000 · 30,000 · 40,000 · 50,000 · 10%"
 
-N048 · The factors are zero point nine zero nine, zero point eight two six, and zero point seven five one.
+N050 · The factors are zero point nine zero nine, zero point eight two six, and zero point seven five one.
 
 > 1 C: "0.909 · 0.826 · 0.751"
 
-N049 · Twenty-seven thousand two hundred and seventy. Thirty-three thousand and forty. Thirty-seven thousand five hundred and fifty.
+N051 · Twenty-seven thousand two hundred and seventy. Thirty-three thousand and forty. Thirty-seven thousand five hundred and fifty.
 
 > 1 C: "27,270 · 33,040 · 37,550 = 97,860"
 
-N050 · Is that enough for one lakh? Accept or reject?
+N052 · Is that enough for one lakh? Accept or reject?
 
 > 1 C: "97,860 against 1,00,000: ACCEPT or REJECT?" · H: 8 s
 
-N051 · Reject. The NPV is minus two thousand one hundred and forty.
+N053 · Reject. The NPV is minus two thousand one hundred and forty.
 
 > 1 C: "NPV = −2,140 → REJECT"
 
-N052 · Although a hundred and twenty thousand came back for one hundred. You see what time does.
+N054 · Although a hundred and twenty thousand came back for one hundred. You see what time does.
 
 > 1 C: "time costs money"
 
-N053 · Your turn. A machine costs fifty thousand, and brings sixty thousand five hundred, but only after two years. The rate is ten per cent. What is the NPV?
+N055 · Your turn. A machine costs fifty thousand, and brings sixty thousand five hundred, but only after two years. The rate is ten per cent. What is the NPV?
 
 > 1 C: "COST 50,000 · after 2 YEARS 60,500 · 10%: NPV?" · H: 25 s
 
-N054 · Zero. Sixty thousand five hundred by one point one, and once more by one point one, is fifty thousand.
+N056 · Zero. Sixty thousand five hundred by one point one, and once more by one point one, is fifty thousand.
 
 > 1 C: "60,500 ÷ 1.1 ÷ 1.1 = 50,000 → NPV 0"
 
-N055 · And which step does not belong to the NPV? Estimate the cash, discount it, take off the cost, or calculate the IRR?
+N057 · And which step does not belong to the NPV? Estimate the cash, discount it, take off the cost, or calculate the IRR?
 
 > 1 C: "NOT an NPV step: ESTIMATE, DISCOUNT, SUBTRACT, calculate IRR?" · H: 9 s
 
-N056 · Calculating the IRR.
+N058 · Calculating the IRR.
 
 > 1 C: "IRR"
 
-N057 · One more remark. The simple NPV of the textbook does not count inflation separately.
+N059 · One more remark. The simple NPV of the textbook does not count inflation separately.
 
 > 1 C: "basic NPV: INFLATION not directly included"
 
 ## The rate of the machine itself
 
-N058 · Now let us turn the question round. At which rate would the gain be exactly zero? That is the rate that the machine itself earns.
+N060 · Now let us turn the question round. At which rate would the gain be exactly zero? That is the rate that the machine itself earns.
 
 > 1 C: "at which RATE is NPV = 0?"
 
-N059 · We call it the internal rate of return, IRR.
+N061 · We call it the internal rate of return, IRR.
 
 > 1 C: "IRR = INTERNAL RATE OF RETURN = the rate at which NPV = 0"
 
-N060 · For Sankari's machine it is almost twenty-two per cent. Her money costs thirteen. So accept.
+N062 · For Sankari's machine it is almost twenty-two per cent. Her money costs thirteen. So accept.
 
 > 1 C: "IRR about 21.9% > COST 13% → ACCEPT"
 
-N061 · The rule again. IRR above the cost of capital, accept. Below, reject.
+N063 · The rule again. IRR above the cost of capital, accept. Below, reject.
 
 > 1 C: "IRR > COST OF CAPITAL → ACCEPT · below → REJECT"
 
-N062 · How do you find it without a computer? You try. One rate that is a little too low, and one that is a little too high.
+N064 · How do you find it without a computer? You try. One rate that is a little too low, and one that is a little too high.
 
 > 1 C: "try TWO rates"
 
-N063 · One lakh is spent, and forty thousand comes in every year for three years. At nine per cent the NPV is plus one thousand two hundred and fifty-two.
+N065 · One lakh is spent, and forty thousand comes in every year for three years. At nine per cent the NPV is plus one thousand two hundred and fifty-two.
 
 > 1 C: "at 9%: NPV +1,252"
 
-N064 · At ten per cent it is minus five hundred and twenty-eight. So the answer lies in between, a little closer to ten.
+N066 · At ten per cent it is minus five hundred and twenty-eight. So the answer lies in between, a little closer to ten.
 
 > 1 C: "at 10%: NPV −528"
 
-N065 · From plus one thousand two hundred and fifty-two to minus five hundred and twenty-eight is a total gap of one thousand seven hundred and eighty, and one thousand two hundred and fifty-two divided by one thousand seven hundred and eighty is zero point seven.
+N067 · From plus one thousand two hundred and fifty-two to minus five hundred and twenty-eight is a total gap of one thousand seven hundred and eighty, and one thousand two hundred and fifty-two divided by one thousand seven hundred and eighty is zero point seven.
 
 > 1 C: "1,252 + 528 = 1,780 · 1,252 ÷ 1,780 = 0.70"
 
-N066 · So nine point seven per cent.
+N068 · So nine point seven per cent.
 
 > 1 C: "IRR = 9 + 0.70 × 1 = 9.7%"
 
-N067 · The trap is the minus. You add the two amounts, you do not take one off the other.
+N069 · The trap is the minus. You add the two amounts, you do not take one off the other.
 
 > 1 C: "trap: −(−528) = +528 → ADD"
 
-N068 · A project has an IRR of fourteen per cent, and the money costs twelve. Accept or reject?
+N070 · A project has an IRR of fourteen per cent, and the money costs twelve. Accept or reject?
 
 > 1 C: "IRR 14% · COST 12%: ACCEPT or REJECT?" · H: 7 s
 
-N069 · Accept.
+N071 · Accept.
 
 > 1 C: "ACCEPT"
 
-N070 · At eleven per cent the NPV is plus three thousand, and at twelve per cent minus one thousand. What is the IRR?
+N072 · At eleven per cent the NPV is plus three thousand, and at twelve per cent minus one thousand. What is the IRR?
 
 > 1 C: "at 11%: +3,000 · at 12%: −1,000: IRR?" · H: 18 s
 
-N071 · Eleven point seven five per cent.
+N073 · Eleven point seven five per cent.
 
 > 1 C: "3,000 ÷ 4,000 = 0.75 → 11.75%"
 
 ## A sum that looks impossible
 
-N072 · One past exam sum does not even give you the initial outlay. Fifty-five thousand a year for five years, an IRR of fifteen per cent, and a cost of capital of eleven. What is the NPV?
+N074 · One past exam sum does not even give you the initial outlay. Fifty-five thousand a year for five years, an IRR of fifteen per cent, and a cost of capital of eleven. What is the NPV?
 
 > 1 C: "55,000 a year · 5 YEARS · IRR 15% · COST 11% · price: ?"
 
-N073 · But the IRR tells you the price. At fifteen per cent everything together is worth exactly what the project costs.
+N075 · But the IRR tells you the price. At fifteen per cent everything together is worth exactly what the project costs.
 
 > 1 C: "at the IRR: PRESENT VALUE = PRICE"
 
-N074 · The project gives fifty-five thousand times the eleven per cent factor, and it costs fifty-five thousand times the fifteen per cent factor. So take the two sums of factors. At eleven per cent three point six nine five nine, and at fifteen three point three five two two. The difference is zero point three four three seven.
+N076 · The project gives fifty-five thousand times the eleven per cent factor, and it costs fifty-five thousand times the fifteen per cent factor. So take the two sums of factors. At eleven per cent three point six nine five nine, and at fifteen three point three five two two. The difference is zero point three four three seven.
 
 > 1 C: "3.6959 − 3.3522 = 0.3437"
 
-N075 · Times fifty-five thousand is about eighteen thousand nine hundred. That is the NPV.
+N077 · Times fifty-five thousand is about eighteen thousand nine hundred. That is the NPV.
 
 > 1 C: "0.3437 × 55,000 ≈ Rs 18,900"
 
 ## How much for one rupee?
 
-N076 · There is a close cousin of NPV called the profitability index. Instead of subtracting, you divide: how much present value do I get for each rupee I spend?
+N078 · There is a close cousin of NPV called the profitability index. Instead of subtracting, you divide: how much present value do I get for each rupee I spend?
 
 > 1 C: "PROFITABILITY INDEX, PI = PRESENT VALUE of inflows ÷ OUTLAY"
 
-N077 · Six lakh by five lakh is one point two. Above one means, accept.
+N079 · Six lakh by five lakh is one point two. Above one means, accept.
 
 > 1 C: "6,00,000 ÷ 5,00,000 = 1.2 > 1 → ACCEPT"
 
-N078 · So three signs say the same thing. NPV above zero, IRR above the cost, index above one.
+N080 · So three signs say the same thing. NPV above zero, IRR above the cost, index above one.
 
 > 1 C: "NPV > 0 · IRR > COST · PI > 1 → ACCEPT"
 
-N079 · The present value is four lakh fifty thousand, and the outlay five lakh. What is the index, and what do you do?
+N081 · The present value is four lakh fifty thousand, and the outlay five lakh. What is the index, and what do you do?
 
 > 1 C: "PRESENT VALUE 4,50,000 · OUTLAY 5,00,000: PI?" · H: 12 s
 
-N080 · Zero point nine. Reject.
+N082 · Zero point nine. Reject.
 
 > 1 C: "0.9 < 1 → REJECT"
 
 ## When they quarrel
 
-N081 · NPV and IRR mostly agree. But sometimes you may only take one of two projects, a small one or a large one. Then they can quarrel.
+N083 · NPV and IRR mostly agree. But sometimes you may only take one of two projects, a small one or a large one. Then they can quarrel.
 
 > 1 C: "MUTUALLY EXCLUSIVE: only ONE of two"
 
-N082 · The small one has a high rate, and the large one brings more rupees. What does the owner want at the end of the day? Rupees. So the NPV decides.
+N084 · The small one has a high rate, and the large one brings more rupees. What does the owner want at the end of the day? Rupees. So the NPV decides.
 
 > 1 C: "conflict → NPV wins · it measures the WEALTH added in rupees"
 
-N083 · And of two good projects, you take the one with the higher NPV. Five lakh is better than four lakh fifty thousand.
+N085 · And of two good projects, you take the one with the higher NPV. Five lakh is better than four lakh fifty thousand.
 
 > 1 C: "the HIGHER NPV"
 
-N084 · There is a reason in the theory too. The NPV assumes that the money that comes back is invested at the cost of capital. The IRR assumes that it earns the IRR again, and that is often too hopeful.
+N086 · There is a reason in the theory too. The NPV assumes that the money that comes back is invested at the cost of capital. The IRR assumes that it earns the IRR again, and that is often too hopeful.
 
 > 1 C: "REINVESTMENT: NPV at COST OF CAPITAL · IRR at the IRR itself"
 
-N085 · And if the cash flow turns negative again in later years, say for a big repair or shutdown cost, there can even be more than one IRR.
+N087 · And if the cash flow turns negative again in later years, say for a big repair or shutdown cost, there can even be more than one IRR.
 
 > 1 C: "unusual cash flows → several IRRs"
 
-N086 · What if two mutually exclusive machines have unequal lives, say three years versus five years? Then you convert each NPV into a yearly figure to compare them, called the equivalent annual annuity.
+N088 · What if two mutually exclusive machines have unequal lives, say three years versus five years? Then you convert each NPV into a yearly figure to compare them, called the equivalent annual annuity.
 
 > 1 C: "UNEQUAL LIVES → EQUIVALENT ANNUAL ANNUITY, or replacement chain"
 
-N087 · A proposal has a positive NPV, but the IRR is below a target that the company has set for itself. What does the owner's wealth say?
+N089 · A proposal has a positive NPV, but the IRR is below a target that the company has set for itself. What does the owner's wealth say?
 
 > 1 C: "NPV positive · IRR below the own target: decide?" · H: 9 s
 
-N088 · Accept. The NPV counts.
+N090 · Accept. The NPV counts.
 
 > 1 C: "ACCEPT"
 
-N089 · Project A has an NPV of five lakh, and project B four lakh fifty thousand. You may take only one. Which one?
+N091 · Project A has an NPV of five lakh, and project B four lakh fifty thousand. You may take only one. Which one?
 
 > 1 C: "A: 5,00,000 · B: 4,50,000 · only ONE: which?" · H: 7 s
 
-N090 · Project A.
+N092 · Project A.
 
 > 1 C: "A"
 
 ## Manapparai, Ponnaniyar Bank
 
-N091 · Now let us test you in Manapparai, where the murukku comes from. At Ponnaniyar Bank, a snack maker wants a new frying line, and Anbarasi and Rafeek are checking the numbers over a plate of murukku.
+N093 · Now let us test you in Manapparai, where the murukku comes from. At Ponnaniyar Bank, a snack maker wants a new frying line, and Anbarasi and Rafeek are checking the numbers over a plate of murukku.
 
 > 1 C: "Ponnaniyar Bank, Manapparai · frying line"
 
-N092 · The line costs six lakh, and brings two lakh in cash each year. How long is the payback?
+N094 · The line costs six lakh, and brings two lakh in cash each year. How long is the payback?
 
 > 1 C: "COST 6,00,000 · 2,00,000 a year: PAYBACK?" · H: 9 s
 
-N093 · Three years.
+N095 · Three years.
 
 > 1 C: "3 YEARS"
 
-N094 · It runs for four years. All together it brings today's value of six lakh thirty-four thousand at ten per cent. What is the NPV?
+N096 · It runs for four years. All together it brings today's value of six lakh thirty-four thousand at ten per cent. What is the NPV?
 
 > 1 C: "PRESENT VALUE 6,34,000 · COST 6,00,000: NPV?" · H: 10 s
 
-N095 · Plus thirty-four thousand.
+N097 · Plus thirty-four thousand.
 
 > 1 C: "+ Rs 34,000"
 
-N096 · The bank's rate goes up to thirteen per cent. Does the NPV rise or fall?
+N098 · The bank's rate goes up to thirteen per cent. Does the NPV rise or fall?
 
 > 1 C: "RATE 10% → 13%: NPV?" · H: 7 s
 
-N097 · It falls. A higher rate makes later money smaller.
+N099 · It falls. A higher rate makes later money smaller.
 
 > 1 C: "FALLS"
 
-N098 · Rafeek says, with a higher rate the IRR falls too. Is he right?
+N100 · Rafeek says, with a higher rate the IRR falls too. Is he right?
 
 > 1 C: "IRR falls too?" · H: 9 s
 
-N099 · No. The IRR belongs to the machine, not to the bank. It stays.
+N101 · No. The IRR belongs to the machine, not to the bank. It stays.
 
 > 1 C: "NO: IRR does not depend on the COST OF CAPITAL"
 
 ## Five questions, the way the paper asks them
 
-N100 · Brush the crumbs off, and here are five questions, the way the paper asks them. First. Which two methods ignore the time value of money?
+N102 · Brush the crumbs off, and here are five questions, the way the paper asks them. First. Which two methods ignore the time value of money?
 
 > 1 C: "1. no TIME VALUE: which two?" · H: 9 s
 
-N101 · Payback period and accounting rate of return.
+N103 · Payback period and accounting rate of return.
 
 > 1 C: "PAYBACK · ARR"
 
-N102 · Second. At the IRR, how high is the NPV?
+N104 · Second. At the IRR, how high is the NPV?
 
 > 1 C: "2. at the IRR: NPV = ?" · H: 6 s
 
-N103 · Zero.
+N105 · Zero.
 
 > 1 C: "0"
 
-N104 · Third. Ten lakh is invested, and the net profit after one year is one lakh fifty thousand. What is the return on investment?
+N106 · Third. Ten lakh is invested, and the net profit after one year is one lakh fifty thousand. What is the return on investment?
 
 > 1 C: "3. INVESTED 10,00,000 · PROFIT 1,50,000: ROI?" · H: 9 s
 
-N105 · Fifteen per cent.
+N107 · Fifteen per cent.
 
 > 1 C: "15%"
 
-N106 · Fourth. The NPV assumes that inflows are reinvested at which rate?
+N108 · Fourth. The NPV assumes that inflows are reinvested at which rate?
 
 > 1 C: "4. NPV: REINVESTED at ?" · H: 7 s
 
-N107 · At the cost of capital.
+N109 · At the cost of capital.
 
 > 1 C: "COST OF CAPITAL"
 
-N108 · Fifth. To which kind of budget does capital budgeting belong?
+N110 · Fifth. To which kind of budget does capital budgeting belong?
 
 > 1 C: "5. CAPITAL BUDGETING: which budget?" · H: 8 s
 
-N109 · To the long-term budget for capital expenditure.
+N111 · To the long-term budget for capital expenditure.
 
 > 1 C: "LONG-TERM CAPITAL EXPENDITURE"
 
 ## From memory
 
-N110 · The salesman packs up his picture. You close your eyes.
+N112 · The salesman packs up his picture. You close your eyes.
 
 > 1 M: PAYBACK: cost ÷ yearly cash, blind for time → ARR: profit ÷ investment → NPV: present value − outlay, > 0 accept → IRR: NPV = 0, > cost accept → PI: ÷, > 1 accept → conflict: NPV wins → unequal lives: per year
 
-N111 · NPV and IRR quarrel over two projects. Who wins?
+N113 · NPV and IRR quarrel over two projects. Who wins?
 
 > 1 C: "conflict: who WINS?" · H: 6 s
 
-N112 · The NPV.
+N114 · The NPV.
 
 > 1 C: "NPV"
 
-N113 · And at ten per cent, how do you get the present value of one rupee after three years on the calculator?
+N115 · And at ten per cent, how do you get the present value of one rupee after three years on the calculator?
 
 > 1 C: "1 rupee after 3 YEARS at 10%: keys?" · H: 9 s
 
-N114 · One, divided by one point one, and three times equals.
+N116 · One, divided by one point one, and three times equals.
 
 > 1 C: "1 ÷ 1.1 = = ="
 
-N115 · Sankari buys the machine. The salesman bows so deeply that his pen falls into the brine.
+N117 · Sankari buys the machine. The salesman bows so deeply that his pen falls into the brine.
 
 > 1 C: "ACCEPTED"
 
-N116 · But three lakh do not lie in her drawer. She goes to Zakira again. For a machine, says Zakira, we do not need your old account. We need another kind of loan.
+N118 · But three lakh do not lie in her drawer. She goes to Zakira again. For a machine, says Zakira, we do not need your old account. We need another kind of loan.
 
 > 1 C: "next: the TERM LOAN"

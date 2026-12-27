@@ -26,7 +26,7 @@ Direct. || DIRECT
 ## Money on the way
 Arockiam cannot buy cement for two years out of his own pocket. So the customer pays on the way, in stages, through what are called progress payments. || PROGRESS PAYMENTS, RUNNING BILLS
 But only for what is really standing. An architect comes, measures, and signs. That is the work certified. || WORK CERTIFIED: by the ARCHITECT, at CONTRACT PRICE
-And what was built since then, and nobody has measured yet? That is the work uncertified. It is counted only at cost. || WORK UNCERTIFIED: at COST
+And what about the work done since the last certificate that the architect has not measured yet? That is work uncertified, and it is valued only at cost. || WORK UNCERTIFIED: at COST
 Does the customer now pay all that was certified? No, he holds back a part of it, usually ten to twenty per cent, as security. This is the retention money. || RETENTION MONEY: usually 10 to 20% kept back
 It is a security for him. If a wall cracks, or the builder runs away, he has something in his hand. || SECURITY against BAD WORK, DELAY
 That retention money is not lost: once the building is finished and the defect-liability period for repairs is over, Arockiam gets it back. || REFUNDED after the DEFECT period
@@ -36,7 +36,7 @@ Work that was done but not yet certified. At cost or at contract price? || UNCER
 At cost. || COST
 ## If cement becomes more expensive
 The price is fixed, fifty lakh. But what if cement goes up by a third next year? || FIXED PRICE · CEMENT ↑: who pays?
-For that there is a sentence in the contract, the escalation clause. Ten past questions want to know what it protects the builder from. || ESCALATION CLAUSE: protects the CONTRACTOR
+For that, there is a clause in the contract called the escalation clause. Ten past exam questions ask what it protects the builder from. || ESCALATION CLAUSE: protects the CONTRACTOR
 From rising prices of material and rising wages. Not from his own waste. || against RISING PRICES of MATERIAL, LABOUR · not against WASTE
 And a contract with such a clause is still a fixed-price contract. || still a FIXED PRICE CONTRACT, AS 7
 The opposite kind is cost plus. There the customer pays what it cost, and an agreed profit on top. || COST-PLUS CONTRACT: COST + agreed PROFIT
@@ -67,7 +67,7 @@ Below a quarter, nothing at all. || under 25%: NIL
 From a quarter to below a half, one third of the notional profit. || 25% to under 50%: 1/3
 From a half to below ninety per cent, two thirds. || 50% to under 90%: 2/3
 And in both cases you multiply once more, by the cash received over the work certified. Because the builder has not actually received the money the customer is still holding back. || × CASH RECEIVED ÷ WORK CERTIFIED
-Now for Arockiam. Certified thirty lakh, contract fifty lakh. Which part does he get? || 30 ÷ 50 = 60%: which PART? || 11
+Now try Arockiam's school: thirty lakh of work is certified out of a fifty lakh contract. Which fraction of the notional profit may he take? || 30 ÷ 50 = 60%: which PART? || 11
 Two thirds. || 2/3
 Two thirds of six lakh, that is four lakh. And now times twenty-seven over thirty. What comes out? || 4,00,000 × 27 ÷ 30 = ? || 13
 Three lakh sixty thousand. || PROFIT now Rs 3,60,000
@@ -79,7 +79,7 @@ Accounting Standard seven deals with construction contracts, and it works on the
 In the balance sheet, the unfinished school is shown as work in progress: work certified plus work uncertified, minus the profit reserve, and minus the cash received. || WORK IN PROGRESS = CERTIFIED + UNCERTIFIED − RESERVE − CASH
 Twenty per cent of the work is certified. How much of the profit may be taken? || STAGE 20%: PROFIT? || 7
 Nothing. || NIL
-And with a loss at forty per cent? How much of it is written down? || LOSS at 40%: how much? || 7
+And what if there is a loss when forty per cent of the work is certified? How much of that loss must be written off? || LOSS at 40%: how much? || 7
 All of it. || the WHOLE LOSS
 ## Kulithalai, Ponnani Bank
 Now let us test you in Kulithalai, where a new bus stand is being built. At Ponnani Bank, Rajamani has the contractor's papers, and Pushpam has already drawn a line under the last figure. || Ponnani Bank, Kulithalai

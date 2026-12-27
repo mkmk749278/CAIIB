@@ -14,7 +14,7 @@ N001 · Move the lunch box a little, Nirmala needs space for her files. She does
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Eighteen thousand a year in equal parts, or twenty thousand first and then less. Which one should Sankari take?
+N002 · Eighteen thousand a year in equal parts, or twenty thousand in the first year and then less, which depreciation method should Sankari take?
 
 > 1 C: "Equal parts, or more at first: which one?"
 
@@ -118,7 +118,7 @@ N025 · Of written down value.
 
 ## Which thing, which method
 
-N026 · Now we go through the street and choose. A lease of ten years. It gives the same use every year and ends on a fixed day. Equal parts.
+N026 · Now let us pick the right method for everyday assets. Take a lease of ten years: it gives the same use every year and ends on a fixed day, so use straight line, in equal parts.
 
 > 1 C: "LEASE for fixed years → STRAIGHT LINE"
 
@@ -126,7 +126,7 @@ N027 · Now take a building, a cupboard, or a patent, a legal right with a fixed
 
 > 1 C: "BUILDING · FURNITURE · PATENT → STRAIGHT LINE"
 
-N028 · A machine, a lorry, a computer. Many repairs later, or old after three years. Written down value.
+N028 · Now take a machine, a lorry, or a computer. They need heavier repairs later, or become outdated after three years, so use written down value.
 
 > 1 C: "PLANT & MACHINERY · VEHICLES · COMPUTERS → WDV"
 
@@ -194,7 +194,7 @@ N043 · One relative of written down value is in a great hurry. It is called dou
 
 > 1 C: "DOUBLE DECLINING BALANCE"
 
-N044 · You take the straight line rate and double it. With a life of five years, one fifth is twenty per cent a year. Double is forty.
+N044 · You take the straight line rate and double it, simply two divided by the useful life. With a life of five years, one fifth is twenty per cent a year, so double is forty per cent.
 
 > 1 C: "Life 5 years: 1 ÷ 5 = 20% → DOUBLE = 40%"
 
@@ -244,7 +244,7 @@ N055 · Before our last rule, one quick timing check: Marimuthu's car came on th
 
 > 1 C: "Car, 1 OCTOBER, books close 31 MARCH"
 
-N056 · In your own books you count the months. October to March, six months, so half of the yearly amount.
+N056 · In accounting, you simply count the months the asset was used. October to March is six months, so you charge half of the yearly depreciation.
 
 > 1 C: "ACCOUNTS: by the months (or days) → 6 ÷ 12 = HALF"
 

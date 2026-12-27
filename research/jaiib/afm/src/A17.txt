@@ -52,7 +52,7 @@ Wages are normally an expense of the year. But suppose you pay a man to set up a
 Debit them to the wages account, and the principle is broken. || in WAGES A/c → ERROR OF PRINCIPLE
 In the same way, an old table is sold, and somebody credits sales. A store sells soap, not its own table. Principle again. || Old furniture sold → credited to SALES → PRINCIPLE
 If a computer is debited to office expenses, or a big overhaul that gives a machine five more years is debited to repairs, both are errors of principle. || Computer in OFFICE EXPENSES · overhaul that adds years in REPAIRS → PRINCIPLE
-In all these cases a debit stands for a debit, so the trial balance agrees, always. || PRINCIPLE → trial balance always AGREES
+In all these cases, one debit simply replaces another debit, so the trial balance always agrees. || PRINCIPLE → trial balance always AGREES
 So how do you tell commission from principle? Ask one question. Is it only the wrong page of the same kind, or the wrong kind of account? || Same kind of account, wrong page → COMMISSION · wrong KIND of account → PRINCIPLE
 Arvind and Arjun are both customers. The same kind. But furniture and purchases are an asset and an expense. A different kind. || Arjun / Arvind: same kind · furniture / purchases: different kind
 Wages for building a store room are debited to wages. Which error? || Wages for a new building in WAGES A/c: which error? || 8
@@ -73,7 +73,7 @@ And drawings are five hundred too high. Drawings are taken away from the capital
 Because that higher profit gets added back to capital, total capital ends up unchanged, yet both profit and drawings are wrong, and the bank looks closely at the profit figure. || End capital: +500 − 500 = same, but BOTH lines wrong
 Now one with returns, and you calculate. Sales returns of fifty thousand were posted as forty-eight thousand two hundred. How much is missing? || Sales returns 50,000 posted as 48,200: short by? || 9
 One thousand eight hundred. Returns make the sales smaller, so with too little of them the profit is too high. || −1,800 → PROFIT +1,800
-Purchases returns of forty-six thousand were posted as forty-seven thousand eight hundred. That is one thousand eight hundred too much. Purchases look smaller, so the profit is too high again. || Purchases returns 46,000 posted as 47,800: +1,800 → PROFIT +1,800
+Purchases returns of forty-six thousand were posted as forty-seven thousand eight hundred, which is one thousand eight hundred too much. Because we showed extra goods returned to suppliers, purchases look smaller, so the profit is too high again. || Purchases returns 46,000 posted as 47,800: +1,800 → PROFIT +1,800
 By how much is the profit wrong in all? || Total effect on profit? || 10
 Three thousand six hundred too high. || 1,800 + 1,800 = Rs 3,600 OVERSTATED
 A computer for thirty thousand was debited to office expenses. Is the profit of this year too high or too low? || Computer in OFFICE EXPENSES: profit too high or too low? || 9
@@ -89,7 +89,7 @@ And one more hint. A clean round figure in the difference usually points to a to
 The difference is exactly one thousand. Do you first suspect changed digits, or a wrong total? || Difference 1,000: digits or total? || 9
 A wrong total. One thousand does not divide by nine. || WRONG TOTAL: 1,000 ÷ 9 does not go
 The difference is seven hundred and forty. You see a balance for rent of three hundred and seventy. What do you suspect? || Difference 740 · rent 370: suspect? || 10
-The rent stands on the wrong side. || 740 ÷ 2 = 370 → WRONG SIDE
+The rent has been posted on the wrong side. || 740 ÷ 2 = 370 → WRONG SIDE
 ## Theni, Nandalar Bank
 Now let us test you with four slips from another desk. At Nandalar Bank in Theni, Yamuna and Rafiq go through the books of a cardamom dealer. || Nandalar Bank, Theni
 The sales book shows fifty thousand, and the bills say five thousand. What kind of error is it? || Sales book 50,000, bill 5,000: kind? || 8

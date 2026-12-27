@@ -61,9 +61,9 @@ They replace the older rules of twenty twenty-two. || OLD: Directions of 2022
 First, who may offer such contracts? That is a market-maker. Large commercial banks, primary dealers, and the large development institutions. || MARKET-MAKERS: commercial BANKS · STANDALONE PRIMARY DEALERS · ALL-INDIA FINANCIAL INSTITUTIONS
 Four kinds of banks may not. Payments banks, small finance banks, local area banks, and regional rural banks. || NOT: PAYMENTS BANKS · SMALL FINANCE BANKS · LOCAL AREA BANKS · REGIONAL RURAL BANKS
 Individuals may not be offered a credit default swap at all. || Not for INDIVIDUALS
-A company counts as non-retail if its net worth is five hundred crore, or its turnover is a thousand crore, the same two thresholds used in the dollar market. || NON-RETAIL: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE
+A company counts as non-retail if its net worth is five hundred crore, or its turnover is a thousand crore, the same two thresholds used in the foreign exchange market. || NON-RETAIL: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE
 A smaller company may only insure what it really has. If it sells the bond, it must end the contract within a month. || RETAIL USER: only for a real exposure · exit within 1 MONTH
-All foreign investors together may sell protection for at most five per cent of all corporate bonds. || FOREIGN PORTFOLIO INVESTORS: sell protection up to 5% of all corporate bonds
+There is also a cap on foreign investors: taken together, they may sell protection on at most five per cent of all corporate bonds. || FOREIGN PORTFOLIO INVESTORS: sell protection up to 5% of all corporate bonds
 And every deal must be reported to CCIL within thirty minutes. || REPORT to CCIL within 30 MINUTES
 Primary dealer, payments bank, large commercial bank. Which one may not be a market-maker? || Primary dealer · payments bank · commercial bank: NOT a market-maker? || 7
 The payments bank. || PAYMENTS BANK

@@ -1,6 +1,6 @@
 # A21 · "The board of flags" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 7 / 8 / 9 / 8 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A9.2 to A9.4 (WTO, regional banks and groups, current international economic questions).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Gauri runs the school quiz; Imran (bicycle maker). Case: Mahi Bank, Ratlam: Savita, Jerome.
@@ -56,19 +56,19 @@ N011 · Does it lend money? No loans, no rescue funds, and no guarantees. That i
 
 > 1 C: "It gives NO loans, no rescue, no guarantees"
 
-N012 · The agreements have names, and you need four of them. GATT is for goods. GATS has an S at the end, so it is for services.
+N012 · The WTO agreements have short names, and you need four of them. GATT is the General Agreement on Tariffs and Trade for goods, while GATS has an S at the end for trade in services.
 
 > 1 C: "GATT = goods · GATS = SERVICES"
 
-N013 · TRIPS is about ideas, patents and brands. And TRIMS is about conditions for investors.
+N013 · TRIPS stands for Trade-Related Aspects of Intellectual Property Rights, covering ideas, patents and brands. And TRIMS stands for Trade-Related Investment Measures, covering conditions for investors.
 
 > 1 C: "TRIPS = INTELLECTUAL PROPERTY · TRIMS = INVESTMENT measures"
 
-N014 · There is also one for farming, one for the health of plants and animals, and formerly one for cloth. India has signed them all.
+N014 · There is also an agreement on agriculture, one on plant and animal health, and formerly one on textiles and clothing. India has signed them all.
 
 > 1 C: "AGRICULTURE · SPS (health of plants, animals, food) · textiles (Multi-Fibre) · India signed all"
 
-N015 · Every two years or so, trade ministers from all member countries hold a big meeting. One meeting that has come up in the exam was held in Nairobi, in Africa, in twenty fifteen.
+N015 · Every two years or so, trade ministers from all member countries hold a Ministerial Conference. One meeting that has come up in the exam was held in Nairobi, in Africa, in twenty fifteen.
 
 > 1 C: "Tenth Ministerial Conference: NAIROBI, December 2015"
 
@@ -194,7 +194,7 @@ N044 · India looks more to the east for this. In nineteen ninety-two it was cal
 
 > 1 C: "LOOK EAST, 1992 → ACT EAST, November 2014"
 
-N045 · When these global clubs meet today, three big worries keep coming up on their table. As you heard earlier, import duties are rising again, and companies are looking for a second country beside China to make their goods.
+N045 · When these global clubs meet today, three big worries keep coming up on their table. First, import duties are rising again, and companies are looking for a second country beside China to make their goods.
 
 > 1 C: "Today's issues: PROTECTIONISM · China plus one"
 

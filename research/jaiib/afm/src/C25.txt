@@ -13,7 +13,7 @@ We go along on this journey and count the days. Then we see who can help until t
 ## Two ways to count
 Everything that becomes cash within a year is a current asset. Stock, debtors, cash itself. All of it together is the gross working capital. || GROSS WORKING CAPITAL = all CURRENT ASSETS
 But a part of it is paid by others. By the lime seller, who waits, and by the bank. Take off these short debts. What is left is the net working capital. || NET WORKING CAPITAL = CURRENT ASSETS − CURRENT LIABILITIES
-That part stands on long money. It is the cushion on which the business sits. || paid by LONG-TERM funds = the cushion
+That part is funded by long-term money. It is the cushion on which the business sits. || paid by LONG-TERM funds = the cushion
 Do not mix it up with net worth. Net worth is all assets minus all debts, what really belongs to the owners. || NET WORTH = ALL assets − ALL liabilities = owners' money · long-term SOLVENCY
 Current assets ten lakh, current liabilities five lakh. What is the net working capital? || CURRENT ASSETS 10,00,000 · LIABILITIES 5,00,000: NET? || 8
 Five lakh. || Rs 5,00,000
@@ -67,14 +67,14 @@ But do not stretch them. Whoever pays provident fund or tax too late, pays inter
 The second helper is the supplier, who lets her pay later. This is trade credit. For most firms it is the largest source of all. || TRADE CREDIT = the supplier waits
 Is it free? Look at his bill. Two, ten, net thirty. If you pay within ten days, you get two per cent off. Otherwise the full price is due on day thirty. || "2/10 NET 30": 2% off within 10 days, else full price by day 30
 Suppose you do not take the discount. For twenty more days, you pay two rupees on ninety-eight. That sounds small. || 20 extra days cost Rs 2 on Rs 98
-But a year has more than eighteen times twenty days. Two by ninety-eight, times three hundred and sixty-five by twenty. Thirty-seven per cent a year. || 2 ÷ 98 × 365 ÷ 20 = 37.24% a year
+There are more than eighteen such twenty-day periods in a year. Two divided by ninety-eight, times three hundred and sixty-five divided by twenty, comes to thirty-seven per cent a year. || 2 ÷ 98 × 365 ÷ 20 = 37.24% a year
 So it is better to take a loan at twelve per cent, and pay the supplier on day ten. || loan at 12% → pay on DAY 10
 In this sum, two traps wait. Divide by ninety-eight, not by a hundred. And count twenty days, not thirty. || traps: 98, not 100 · 20 days, not 30
 Trade credit, accruals, deposits from other companies, certificate of deposit. Which one is not a source of working capital for a company? || NOT for a company: TRADE CREDIT, ACCRUALS, INTER-CORPORATE DEPOSITS, CERTIFICATE OF DEPOSIT? || 10
 The certificate of deposit. Banks issue it, not companies. || CERTIFICATE OF DEPOSIT = issued by BANKS
 ## The bank steps in
 Now let us go to the bank. Its help comes in two forms: fund-based facilities, cash credit, overdraft, bill discounting, and non-fund-based facilities, letters of credit and guarantees. || FUND BASED: cash credit, overdraft, bills · NON-FUND BASED: LC, guarantee
-In a cash credit, Sankari gives stock and debtors as security by hypothecation, and may draw up to a limit. She draws, pays back, and draws again. Interest is charged only on what she uses, day by day. || CASH CREDIT: against STOCK and DEBTORS · drawing power · REVOLVING · interest on the daily balance
+In a cash credit, Sankari gives stock and debtors as security by hypothecation, meaning she keeps using them in her shop while the bank has a charge on them. She may draw up to a limit. She draws, pays back, and draws again. Interest is charged only on what she uses, day by day. || CASH CREDIT: against STOCK and DEBTORS · drawing power · REVOLVING · interest on the daily balance
 An overdraft is a similar thing in a current account, often against a fixed deposit. || OVERDRAFT: in a CURRENT ACCOUNT, often against a deposit
 Such limits are given for one year, and then looked at again. But on paper the bank may ask for the money at any time. || sanctioned for 1 YEAR · repayable ON DEMAND
 For how long is a cash credit limit normally sanctioned? || CASH CREDIT: for how long? || 7
@@ -88,7 +88,7 @@ Current assets four hundred lakh, other short debts a hundred. The gap is three 
 First method, three quarters of three hundred. Two hundred and twenty-five lakh. || METHOD I: 0.75 × 300 = 225 LAKH
 Second method. Three hundred, minus a quarter of four hundred. Two hundred lakh. || METHOD II: 300 − 100 = 200 LAKH
 The second one is stricter for the owner. With it, the current ratio is at least one point three three. || METHOD II → CURRENT RATIO at least 1.33 : 1
-Current assets five lakh, current liabilities two lakh. What does the bank give by the first method? || ASSETS 5,00,000 · OTHERS 2,00,000: METHOD I? || 15
+Current assets five lakh, other current liabilities two lakh. What does the bank give by the first method? || ASSETS 5,00,000 · OTHERS 2,00,000: METHOD I? || 15
 Two lakh twenty-five thousand. || 0.75 × 3,00,000 = Rs 2,25,000
 And by the second one? || METHOD II? || 15
 One lakh seventy-five thousand. || 3,00,000 − 1,25,000 = Rs 1,75,000
@@ -117,7 +117,7 @@ The paper likes to ask the names. Here they are, in the order of time. || four C
 Dehejia, nineteen sixty-nine. He saw that firms used short money for long things. || DEHEJIA, 1969: short credit used for FIXED ASSETS
 Tandon, nineteen seventy-four, with his methods and the norms for stock. || TANDON, 1974: norms for stock and debtors, three METHODS
 Chore, nineteen seventy-nine. He wanted the second method, and a part of the limit as a fixed loan. || CHORE, 1979: METHOD II, split into LOAN + CASH CREDIT
-And Nayak, nineteen ninety-one, for the small ones. || NAYAK, 1991: 20% of TURNOVER
+And Nayak, nineteen ninety-one, for small enterprises. || NAYAK, 1991: 20% of TURNOVER
 Must a bank still follow Tandon today? No. Since nineteen ninety-seven, each bank may make its own policy. || since 1997: banks choose their own METHOD
 Which committee brought the maximum permissible bank finance? || MPBF: which COMMITTEE? || 7
 The Tandon Committee. || TANDON

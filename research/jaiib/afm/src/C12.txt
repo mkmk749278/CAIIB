@@ -14,7 +14,7 @@ Such a row of equal payments is an annuity. You will learn what it grows to, and
 An annuity is a series of equal payments, made at equal intervals, for a fixed time. Five thousand, every year, four times. || ANNUITY = EQUAL payments · REGULAR intervals · FIXED number
 If the amounts differ, it is not an annuity, and you have to calculate each payment separately. || unequal amounts ✗ → one by one
 The rate has to stay the same, too. If each year has another rate, you also go one by one. || changing rates → one by one
-By the way, in later classes we will also see a related term called a forward rate, which is a rate for a future period built into today's rates. || FORWARD RATE: rate for a FUTURE period, implied in today's rates
+Keep one small note for later classes: when interest rates differ across future periods, you will meet the term forward rate, which is a rate for a future period built into today's rates. || FORWARD RATE: rate for a FUTURE period, implied in today's rates
 Now the one question that decides everything. When do you pay, at the end of the year or at the beginning? || WHEN: END or BEGINNING?
 If the payment comes at the end of each period, it is an ordinary annuity. The instalment of a loan is like that. You get the loan today, and pay for the first time after a month. || ORDINARY ANNUITY: at the END · loan INSTALMENTS, bond INTEREST
 If it comes at the beginning, it is an annuity due. The rent is like that, or an insurance premium. First you pay, then you may live there. || ANNUITY DUE: at the BEGINNING · RENT, LEASE, INSURANCE PREMIUM
@@ -43,7 +43,7 @@ Sixty-six thousand two hundred rupees. One point three three one, minus one, by 
 How much interest does the last payment earn in an ordinary annuity? || ORDINARY ANNUITY: interest on the LAST payment? || 7
 None. It comes on the last day. || NONE
 ## Backwards: the sinking fund
-Sankari thinks it over again, and turns the question round. The new machine costs five lakh rupees, in four years. How much must she put aside each year? || goal: Rs 5,00,000 in 4 years
+Sankari thinks it over again and flips the question around. The new machine costs five lakh rupees in four years. How much must she put aside each year? || goal: Rs 5,00,000 in 4 years
 Money that you put aside in equal parts for a certain day is called a sinking fund. Companies do it, to pay back their debentures or to buy a new machine, without a shock at the end. || SINKING FUND: equal deposits to reach a TARGET: repay DEBENTURES, replace an ASSET
 At ten per cent, the factor for four years is four point six four one. || 10% · 4 years: (1.4641 − 1) ÷ 0.1 = 4.641
 And because you go backwards, you divide. Five lakh by four point six four one, one lakh seven thousand seven hundred and thirty-five rupees a year. || DEPOSIT = TARGET ÷ FACTOR = 5,00,000 ÷ 4.641 = Rs 1,07,735
@@ -58,7 +58,7 @@ One minus this number, zero point two four eight seven. Divided by zero point on
 Times ten thousand, twenty-four thousand eight hundred and sixty-nine rupees. That is a fair amount for today. || step 3: × 10,000 = Rs 24,868.52
 This factor, two point four eight seven, is the present value factor of an annuity. It is always smaller than the number of years. || PRESENT VALUE = C × [1 − 1 ÷ (1 + r)ⁿ] ÷ r · FACTOR (PVIFA) < number of payments
 For a single sum arriving in a specific year, you use just that single year's discounting factor. For a series of equal payments, you use this annuity factor, which adds all those individual factors up. || SINGLE SUM: PVIF · ROW of payments: PVIFA = the PVIFs added
-And if the rate goes up, it gets smaller. Money that comes later is then worth less. || RATE up → FACTOR down
+And if the interest rate goes up, the present value factor gets smaller, because money that comes later is worth less today. || RATE up → FACTOR down
 Often the paper gives you the factor. Then it is only one multiplication. || factor GIVEN: just multiply
 Eight thousand rupees every year for five years, at eight per cent, and the factor is three point nine nine two seven. What is it worth today? || Rs 8,000 a year · 5 years · FACTOR 3.9927: TODAY? || 15
 Thirty-one thousand nine hundred and forty-two rupees. || 8,000 × 3.9927 = Rs 31,941.60
@@ -102,5 +102,5 @@ Rent and insurance premium, which kind? || RENT, PREMIUM: which kind? || 6
 Annuity due. || ANNUITY DUE
 The future value factor for ten years, is it more or less than ten? || FUTURE VALUE FACTOR, 10 years: more or less than 10? || 7
 More. The present value factor is less. || MORE · PRESENT VALUE factor: LESS
-Sankari has hung the tin on a nail. Then Zakira gives her a sheet with sixty lines on it, one for every month, and in each line stands the same amount. || 60 months, the same INSTALMENT
+Sankari has hung the tin on a nail. Then Zakira gives her a sheet with sixty lines on it, one for every month, and every line shows the same amount. || 60 months, the same INSTALMENT
 It is an annuity, says Sankari. I give it, and the bank gets it. She has understood it. So next time we work out her E-M-I. || next: the EMI
