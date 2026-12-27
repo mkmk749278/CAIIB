@@ -244,222 +244,226 @@ N056 · Nobody ever asked. And this is where zero-based budgeting begins. Every 
 
 > 1 C: "ZERO-BASED BUDGETING, ZBB: every EXPENSE JUSTIFIED from ZERO"
 
-N057 · It was developed by Peter Pyhrr, in nineteen sixty-nine, at Texas Instruments in America.
+N057 · Some papers call it the premium budget.
+
+> 1 C: "other name: PREMIUM BUDGET"
+
+N058 · It was developed by Peter Pyhrr, in nineteen sixty-nine, at Texas Instruments in America.
 
 > 1 C: "PETER PYHRR · 1969 · TEXAS INSTRUMENTS"
 
-N058 · Does zero mean that everybody gets nothing?
+N059 · Does zero mean that everybody gets nothing?
 
 > 1 C: "ZERO = no MONEY?" · H: 6 s
 
-N059 · No. You only start your reasons at zero.
+N060 · No. You only start your reasons at zero.
 
 > 1 C: "NO: the REASONS start at ZERO"
 
-N060 · It has four steps. You divide the work into units about which one can decide.
+N061 · It has four steps. You divide the work into units about which one can decide.
 
 > 1 C: "1. DECISION UNITS"
 
-N061 · For each one you write a package. What it costs, what it gives, and what would happen with less or more.
+N062 · For each one you write a package. What it costs, what it gives, and what would happen with less or more.
 
 > 1 C: "2. DECISION PACKAGES: MINIMUM · CURRENT · HIGHER level"
 
-N062 · Then you rank these packages. And from the top down they get money, until it is used up.
+N063 · Then you rank these packages. And from the top down they get money, until it is used up.
 
 > 1 C: "3. RANK · 4. ALLOCATE until the MONEY is used up"
 
-N063 · It suits best where nobody sees the use directly. Training, advertising, research, public offices.
+N064 · It suits best where nobody sees the use directly. Training, advertising, research, public offices.
 
 > 1 C: "best for TRAINING, ADVERTISING, RESEARCH, GOVERNMENT"
 
-N064 · For the mangoes she does not need it. There the standard card is enough. And as it means much paper, one does not do it everywhere every year.
+N065 · For the mangoes she does not need it. There the standard card is enough. And as it means much paper, one does not do it everywhere every year.
 
 > 1 C: "much PAPERWORK · not for DIRECT MATERIAL"
 
-N065 · There is also the priority-based budget. There scarce money goes first to what matters most.
+N066 · There is also the priority-based budget. There scarce money goes first to what matters most.
 
 > 1 C: "PRIORITY-BASED, "PREMIUM" BUDGET: MONEY to TOP PRIORITIES"
 
-N066 · A public company has raised its budgets by five per cent each year. Now all heads must justify everything anew, without looking at the past. Which method is that?
+N067 · A public company has raised its budgets by five per cent each year. Now all heads must justify everything anew, without looking at the past. Which method is that?
 
 > 1 C: "no look at the PAST, all JUSTIFIED: ?" · H: 9 s
 
-N067 · Zero-based budgeting.
+N068 · Zero-based budgeting.
 
 > 1 C: "ZERO-BASED BUDGETING"
 
-N068 · What are the four steps, in the right order?
+N069 · What are the four steps, in the right order?
 
 > 1 C: "4 STEPS of ZBB = ?" · H: 11 s
 
-N069 · Units, packages, ranking, allocation.
+N070 · Units, packages, ranking, allocation.
 
 > 1 C: "UNITS → PACKAGES → RANK → ALLOCATE"
 
 ## What did we get for it?
 
-N070 · A town has spent two crore rupees on water. Is that good? You cannot say. You only know what went out.
+N071 · A town has spent two crore rupees on water. Is that good? You cannot say. You only know what went out.
 
 > 1 C: "WATER: Rs 2 CRORE: GOOD?"
 
-N071 · Performance budgeting asks for more. What did we get for it? How many homes with clean water, and what did one cost?
+N072 · Performance budgeting asks for more. What did we get for it? How many homes with clean water, and what did one cost?
 
 > 1 C: "PERFORMANCE BUDGETING: MONEY ↔ measurable OUTPUT, COST per UNIT"
 
-N072 · So it is built on the aim of the spending, not only on the list of expenses.
+N073 · So it is built on the aim of the spending, not only on the list of expenses.
 
 > 1 C: "based on the OBJECTIVE of the EXPENDITURE"
 
-N073 · It does not forget the money, it ties it to the result.
+N074 · It does not forget the money, it ties it to the result.
 
 > 1 C: "links MONEY and RESULT"
 
-N074 · And programme budgeting looks further. It takes a large programme, for example health in the villages, and puts all the expenses for it together, whichever department they come from.
+N075 · And programme budgeting looks further. It takes a large programme, for example health in the villages, and puts all the expenses for it together, whichever department they come from.
 
 > 1 C: "PROGRAMME BUDGETING, PPBS: by PROGRAMME, across DEPARTMENTS"
 
-N075 · You read in it what is being carried out, what it costs, and what is expected from it.
+N076 · You read in it what is being carried out, what it costs, and what is expected from it.
 
 > 1 C: "shows: WHAT is carried out · its COST · expected RESULTS"
 
-N076 · But not what is left undone. That has been asked five times.
+N077 · But not what is left undone. That has been asked five times.
 
 > 1 C: "NOT: what is NOT carried out"
 
-N077 · Both are at home in government, in public companies, and in charities, where profit is not the measure.
+N078 · Both are at home in government, in public companies, and in charities, where profit is not the measure.
 
 > 1 C: "GOVERNMENT · PUBLIC SECTOR · NON-PROFIT"
 
-N078 · The head of a town wants better water for the people. Which method do you recommend?
+N079 · The head of a town wants better water for the people. Which method do you recommend?
 
 > 1 C: "better WATER for a TOWN: which METHOD?" · H: 8 s
 
-N079 · Performance budgeting.
+N080 · Performance budgeting.
 
 > 1 C: "PERFORMANCE BUDGETING"
 
-N080 · And if expenses are sorted by large programmes, not by departments?
+N081 · And if expenses are sorted by large programmes, not by departments?
 
 > 1 C: "by PROGRAMMES, not DEPARTMENTS: ?" · H: 6 s
 
-N081 · Programme budgeting.
+N082 · Programme budgeting.
 
 > 1 C: "PROGRAMME BUDGETING"
 
 ## Radhapuram, Melagiri Bank
 
-N082 · Now let us test you in Radhapuram, near the southern sea. At Melagiri Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets.
+N083 · Now let us test you in Radhapuram, near the southern sea. At Melagiri Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets.
 
 > 1 C: "Melagiri Bank, Radhapuram"
 
-N083 · He wants to sell two thousand packets, has three hundred, and wants to keep two hundred. How many must he produce?
+N084 · He wants to sell two thousand packets, has three hundred, and wants to keep two hundred. How many must he produce?
 
 > 1 C: "SELL 2,000 · OPENING 300 · CLOSING 200: PRODUCE?" · H: 12 s
 
-N084 · One thousand nine hundred.
+N085 · One thousand nine hundred.
 
 > 1 C: "2,000 + 200 − 300 = 1,900"
 
-N085 · He has fifteen thousand rupees, receives sixty thousand, and pays eighty-two thousand. The end of the month?
+N086 · He has fifteen thousand rupees, receives sixty thousand, and pays eighty-two thousand. The end of the month?
 
 > 1 C: "15,000 + 60,000 − 82,000 = ?" · H: 11 s
 
-N086 · Seven thousand rupees short.
+N087 · Seven thousand rupees short.
 
 > 1 C: "− Rs 7,000"
 
-N087 · In his eighty-two thousand stand four thousand for the wear of his boat. What do you do with them?
+N088 · In his eighty-two thousand stand four thousand for the wear of his boat. What do you do with them?
 
 > 1 C: "incl. WEAR of the BOAT 4,000: ?" · H: 10 s
 
-N088 · Take them out, that is depreciation. So only three thousand are missing.
+N089 · Take them out, that is depreciation. So only three thousand are missing.
 
 > 1 C: "DEPRECIATION out → − Rs 3,000"
 
-N089 · He asks for fifty thousand. What does Jothi say to him?
+N090 · He asks for fifty thousand. What does Jothi say to him?
 
 > 1 C: "asks for 50,000: ?" · H: 9 s
 
-N090 · That his own sheet shows a need of three thousand for this month, and she looks at the next months with him first.
+N091 · That his own sheet shows a need of three thousand for this month, and she looks at the next months with him first.
 
 > 1 C: "NEED per his SHEET: 3,000 · check the next MONTHS"
 
 ## Five questions, the way the paper asks them
 
-N091 · It smells of salt and sun in the branch, and we take five questions, the way the paper asks them. First. Which budget looks like a balance sheet and a profit and loss account?
+N092 · It smells of salt and sun in the branch, and we take five questions, the way the paper asks them. First. Which budget looks like a balance sheet and a profit and loss account?
 
 > 1 C: "1. BALANCE SHEET + PROFIT AND LOSS: which BUDGET?" · H: 8 s
 
-N092 · The master budget.
+N093 · The master budget.
 
 > 1 C: "MASTER BUDGET"
 
-N093 · Second. Who developed zero-based budgeting?
+N094 · Second. Who developed zero-based budgeting?
 
 > 1 C: "2. ZERO-BASED BUDGETING: WHO?" · H: 6 s
 
-N094 · Peter Pyhrr.
+N095 · Peter Pyhrr.
 
 > 1 C: "PETER PYHRR"
 
-N095 · Third. The capital expenditure budget is a kind of which budget?
+N096 · Third. The capital expenditure budget is a kind of which budget?
 
 > 1 C: "3. CAPITAL EXPENDITURE BUDGET: a ? BUDGET" · H: 7 s
 
-N096 · A functional budget.
+N097 · A functional budget.
 
 > 1 C: "FUNCTIONAL"
 
-N097 · Fourth. What is not in a cash budget?
+N098 · Fourth. What is not in a cash budget?
 
 > 1 C: "4. NOT in a CASH BUDGET: ?" · H: 7 s
 
-N098 · Depreciation and other items without cash.
+N099 · Depreciation and other items without cash.
 
 > 1 C: "NON-CASH ITEMS"
 
-N099 · Fifth. On what is performance budgeting based?
+N100 · Fifth. On what is performance budgeting based?
 
 > 1 C: "5. PERFORMANCE BUDGETING based on ?" · H: 9 s
 
-N100 · On the objective of the expenditure and its measurable result.
+N101 · On the objective of the expenditure and its measurable result.
 
 > 1 C: "OBJECTIVE, OUTPUT"
 
 ## From memory
 
-N101 · All the sheets lie side by side on Sankari's floor.
+N102 · All the sheets lie side by side on Sankari's floor.
 
 > 1 M: LIMIT first, mostly SALES → PRODUCTION = SALES + CLOSING − OPENING → CASH: only real MONEY → MASTER: P&L + BALANCE SHEET → ZERO BASED: UNITS, PACKAGES, RANK, ALLOCATE → PERFORMANCE: RESULT per RUPEE · PROGRAMME: across DEPARTMENTS
 
-N102 · How do you find the number of pieces to produce?
+N103 · How do you find the number of pieces to produce?
 
 > 1 C: "PRODUCTION = ?" · H: 11 s
 
-N103 · Sales plus closing stock minus opening stock.
+N104 · Sales plus closing stock minus opening stock.
 
 > 1 C: "SALES + CLOSING − OPENING"
 
-N104 · And how do zero-based and incremental budgeting differ?
+N105 · And how do zero-based and incremental budgeting differ?
 
 > 1 C: "ZERO-BASED ↔ INCREMENTAL: ?" · H: 12 s
 
-N105 · Incremental takes last year and adds something. Zero-based justifies everything anew.
+N106 · Incremental takes last year and adds something. Zero-based justifies everything anew.
 
 > 1 C: "LAST YEAR + % ↔ from ZERO"
 
-N106 · Here our last sheet ends. When we began, Thenmozhi could not tell a debit from a credit, and Sankari kept her money in a biscuit tin.
+N107 · Here our last sheet ends. When we began, Thenmozhi could not tell a debit from a credit, and Sankari kept her money in a biscuit tin.
 
 > 1 C: "from the FIRST class to HERE"
 
-N107 · Now Thenmozhi reads a balance sheet, and Sankari knows what a jar costs, where her profit begins, and when the box will be empty.
+N108 · Now Thenmozhi reads a balance sheet, and Sankari knows what a jar costs, where her profit begins, and when the box will be empty.
 
 > 1 C: "BALANCE SHEET · COST · BREAK-EVEN · CASH"
 
-N108 · And you can do it too. Take past questions now, a calculator and a quiet hour, and when a sum does not work, come back to the class that belongs to it.
+N109 · And you can do it too. Take past questions now, a calculator and a quiet hour, and when a sum does not work, come back to the class that belongs to it.
 
 > 1 C: "PRACTISE: PAST QUESTIONS + CALCULATOR"
 
-N109 · Ponnusamy, who never praises anybody, has written something under her last page. It balances.
+N110 · Ponnusamy, who never praises anybody, has written something under her last page. It balances.
 
 > 1 C: ""IT BALANCES." · good luck in the EXAM"

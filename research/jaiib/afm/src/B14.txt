@@ -28,6 +28,7 @@ The profit and loss account. || PROFIT AND LOSS ACCOUNT
 Section thirty, the audit. Any qualified auditor may do it, but may the bank choose him alone? || SECTION 30: AUDIT · auditor chosen by the bank alone?
 No. The Reserve Bank has to give prior approval. || prior RBI APPROVAL of the auditor
 Section thirty-one. Three copies go to the Reserve Bank, within three months after the year has ended. || SECTION 31: 3 COPIES to the RBI within 3 MONTHS
+And the Reserve Bank may come and look for itself. Section thirty-five, inspection. || SECTION 35: INSPECTION by the RBI
 Three and three, that is easy. The Reserve Bank may add three months more, if it wants. || RBI may extend by up to 3 MONTHS
 And the public? It reads the accounts in a newspaper, within six months. || NEWSPAPER: within 6 MONTHS (Rule 15)
 An option says, six copies to the Reserve Bank within six months. What is right? || "6 copies in 6 months to the RBI": right is? || 8
@@ -36,7 +37,7 @@ Which section says that the accounts must be audited? || AUDIT of a bank: which 
 Section thirty. || SECTION 30
 ## Before the dividend
 The year was good, and the shareholders want a dividend. Two gates stand on the way. || two gates before a DIVIDEND
-The first gate is section fifteen. If the bank still carries old costs in its books as if they were an asset, for example the cost of being founded, they must all be written off first. || SECTION 15: all CAPITALISED EXPENSES written off first
+The first gate is section fifteen. If the bank still carries preliminary expenses in its books as an asset, like the cost of setting up the bank, they must all be written off first. || SECTION 15: all CAPITALISED EXPENSES written off first
 The second gate is section seventeen. A part of the profit has to go into a reserve fund, before anybody gets a rupee. || SECTION 17: transfer to the RESERVE FUND first
 How large is it? The Act states twenty per cent. But the Reserve Bank requires commercial banks to transfer twenty-five per cent. || Act: not less than 20% · RBI for COMMERCIAL BANKS: 25% of net profit
 So read the question. If it says, under section seventeen, take twenty. If it is a sum about a bank today, take twenty-five. || "under section 17" → 20% · a sum today → 25%
@@ -55,6 +56,7 @@ So the slip itself is the entry. It is posted straight into Muthammal's account.
 It has one more beauty. The customer has written it, so there is proof in her own hand. || written by the CUSTOMER = evidence
 There are three kinds of vouchers. A credit voucher puts something into an account. The pay-in slip is one, the application for a draft too. || 1. CREDIT VOUCHER: pay-in slip, draft application, credit advice
 A debit voucher takes something out. A cheque, a withdrawal form, a deposit receipt that is paid. || 2. DEBIT VOUCHER: cheque, withdrawal form, fixed deposit receipt, debit advice
+A pay order or a draft from another branch, when we pay it, is one too. || also: PAY ORDER, DRAFT paid
 And a composite voucher carries both sides on one paper, debit and credit. We use it when we issue a guarantee, or correct a mistake. || 3. COMPOSITE VOUCHER: debit AND credit: letters of credit, guarantees, bills for collection, corrections
 A cheque that a customer has written. Which voucher is it? || CHEQUE written by a customer: which voucher? || 6
 A debit voucher. || DEBIT VOUCHER
@@ -63,10 +65,10 @@ A composite voucher. || COMPOSITE VOUCHER
 ## Into the books
 Now it is half past five, and Ponnusamy pulls out the thick book. Muthammal's account stands in a thin one. || subsidiary ↔ general
 The thin ones are the subsidiary ledgers. One for savings, one for current accounts, for deposits, for loans, for bills, for clearing. Every customer has a page. || SUBSIDIARY LEDGERS: savings · current · term deposits · loans · bills · clearing · inter-branch
-The thick one is the general ledger. It does not know Muthammal. It knows only, savings accounts, all together, so many lakh. || GENERAL LEDGER: control accounts: only TOTALS
+The thick one is the general ledger, which holds the control accounts for all the subsidiary ledgers. It does not know Muthammal; it only tracks the combined total of all savings accounts. || GENERAL LEDGER: control accounts: only TOTALS
 It holds the control accounts for all the subsidiary ledgers, and together with the cash book it is a principal book of the bank. || PRINCIPAL BOOKS: GENERAL LEDGER · CASH BOOK (cash scroll)
 And between them there is a messenger, the day book. It adds up all slips of the day, for each head, and carries only the totals over. || DAY BOOK: the day's TOTALS per head
-So the way is slip, customer's ledger and cash scroll, day book, general ledger. || VOUCHER → SUBSIDIARY LEDGER / CASH SCROLL → DAY BOOK → GENERAL LEDGER
+So the route of an entry is: the slip, then the customer's ledger and daily cash register, then the day book, and finally the general ledger. || VOUCHER → SUBSIDIARY LEDGER / CASH SCROLL → DAY BOOK → GENERAL LEDGER
 Savings ledger, bills ledger, general ledger, loan ledger. Which one is not a subsidiary book? || Savings · bills · GENERAL · loans: which is NOT subsidiary? || 7
 The general ledger. || GENERAL LEDGER
 At the end of the day we do something that a shop does once a year. A trial balance. All debits, all credits. || DAILY TRIAL BALANCE = GENERAL LEDGER BALANCE

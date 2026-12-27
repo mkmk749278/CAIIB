@@ -148,6 +148,8 @@ Ponnusamy knows an office that has paid for ink ribbons for years, and the typew
 
 Nobody ever asked. And this is where zero-based budgeting begins. Every expense must be justified again, as if there had been no last year.
 
+Some papers call it the premium budget.
+
 It was developed by Peter Pyhrr, in nineteen sixty-nine, at Texas Instruments in America.
 
 Does zero mean that everybody gets nothing? (pause 6 seconds)

@@ -96,6 +96,8 @@ No tricks with old loans. Some banks gave a sick borrower a new loan, only so th
 
 Strong banks should merge with strong banks. Not a strong one with a weak one.
 
+And government bonds are not without risk either. So a bank should keep two and a half per cent of capital against their price as well.
+
 And the weak ones? They should lend little, and put new money only into safe things like government bonds. This is narrow banking, and it is asked.
 
 And the government should own less. Only thirty-three per cent of its banks.

@@ -118,6 +118,8 @@ One more name that often pops up in this module is economist Raj Krishna, not a 
 
 And he measured unemployment by four things. By time, by income, by willingness and by productivity.
 
+By time means, whoever works less than twenty-eight hours a week is badly short of work. From twenty-eight to forty-eight hours, a little less so.
+
 Which committee was about the boards of banks? (pause 6 seconds)
 
 The P J Nayak Committee.

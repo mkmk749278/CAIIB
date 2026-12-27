@@ -136,258 +136,262 @@ N030 · Strong banks should merge with strong banks. Not a strong one with a wea
 
 > 1 C: "MERGE STRONG with STRONG"
 
-N031 · And the weak ones? They should lend little, and put new money only into safe things like government bonds. This is narrow banking, and it is asked.
+N031 · And government bonds are not without risk either. So a bank should keep two and a half per cent of capital against their price as well.
+
+> 1 C: "MARKET RISK on GOVERNMENT BONDS: 2.5% weight"
+
+N032 · And the weak ones? They should lend little, and put new money only into safe things like government bonds. This is narrow banking, and it is asked.
 
 > 1 C: "NARROW BANKING: weak banks invest only in SAFE, short-term assets"
 
-N032 · And the government should own less. Only thirty-three per cent of its banks.
+N033 · And the government should own less. Only thirty-three per cent of its banks.
 
 > 1 C: "GOVERNMENT'S SHARE → 33%"
 
-N033 · This too was not done. The law wants at least fifty-one per cent even today.
+N034 · This too was not done. The law wants at least fifty-one per cent even today.
 
 > 1 C: "Not done: the law keeps 51%"
 
-N034 · And in that same reform wave, to manage daily cash in the banking system, the Liquidity Adjustment Facility with repo and reverse repo started in June two thousand.
+N035 · And in that same reform wave, to manage daily cash in the banking system, the Liquidity Adjustment Facility with repo and reverse repo started in June two thousand.
 
 > 1 C: "LIQUIDITY ADJUSTMENT FACILITY: June 2000"
 
-N035 · How much capital did he want at the second visit, at the end?
+N036 · How much capital did he want at the second visit, at the end?
 
 > 1 C: "1998: capital, finally?" · H: 7 s
 
-N036 · Ten per cent.
+N037 · Ten per cent.
 
 > 1 C: "10% by 2002"
 
-N037 · What does narrow banking mean?
+N038 · What does narrow banking mean?
 
 > 1 C: "Narrow banking?" · H: 9 s
 
-N038 · Weak banks put their new money only into safe assets.
+N039 · Weak banks put their new money only into safe assets.
 
 > 1 C: "WEAK banks → only SAFE assets"
 
-N039 · To which share should the government go down?
+N040 · To which share should the government go down?
 
 > 1 C: "1998: government's share → ?" · H: 6 s
 
-N040 · Thirty-three per cent.
+N041 · Thirty-three per cent.
 
 > 1 C: "33%"
 
 ## The mix-ups
 
-N041 · Here is where marks are lost. The two visits are mixed in the options. So let us put them side by side.
+N042 · Here is where marks are lost. The two visits are mixed in the options. So let us put them side by side.
 
 > 1 C: "1991 ↔ 1998"
 
-N042 · Eight per cent belongs to the first. Nine and ten belong to the second.
+N043 · Eight per cent belongs to the first. Nine and ten belong to the second.
 
 > 1 C: "8% ↔ 9% and 10%"
 
-N043 · A fund for bad loans, first. Companies for bad loans, second.
+N044 · A fund for bad loans, first. Companies for bad loans, second.
 
 > 1 C: "Reconstruction FUND ↔ Reconstruction COMPANIES"
 
-N044 · Debt recovery tribunals come from the first visit, not the second.
+N045 · Debt recovery tribunals come from the first visit, not the second.
 
 > 1 C: "TRIBUNALS ← 1991"
 
-N045 · Four tiers and private banks, first. Merging the strong, narrow banking and thirty-three per cent, second.
+N046 · Four tiers and private banks, first. Merging the strong, narrow banking and thirty-three per cent, second.
 
 > 1 C: "4 TIERS, private banks ↔ STRONG mergers, NARROW BANKING, 33%"
 
-N046 · And neither of them wanted more orders from above. If an option says more directed lending or more government control, it is false.
+N047 · And neither of them wanted more orders from above. If an option says more directed lending or more government control, it is false.
 
 > 1 C: "TRAP: "more directed lending", "more government control" are WRONG"
 
-N047 · Thirty-three per cent for the government. First or second visit?
+N048 · Thirty-three per cent for the government. First or second visit?
 
 > 1 C: "33%: 1991 or 1998?" · H: 6 s
 
-N048 · The second.
+N049 · The second.
 
 > 1 C: "1998"
 
-N049 · Phased cuts of C-R-R and S-L-R. First or second?
+N050 · Phased cuts of C-R-R and S-L-R. First or second?
 
 > 1 C: "Cuts in CRR and SLR: 1991 or 1998?" · H: 6 s
 
-N050 · The first.
+N051 · The first.
 
 > 1 C: "1991"
 
-N051 · Debt recovery tribunals. First or second?
+N052 · Debt recovery tribunals. First or second?
 
 > 1 C: "Debt Recovery Tribunals: 1991 or 1998?" · H: 6 s
 
-N052 · The first.
+N053 · The first.
 
 > 1 C: "1991"
 
 ## Who else examined the banks?
 
-N053 · In match-the-following exam questions, Narasimham often appears alongside five other committee names, and each has one clear subject.
+N054 · In match-the-following exam questions, Narasimham often appears alongside five other committee names, and each has one clear subject.
 
 > 1 C: "MATCH: name ↔ subject"
 
-N054 · Chakravarty in eighty-five looked at the money system, that is at monetary policy.
+N055 · Chakravarty in eighty-five looked at the money system, that is at monetary policy.
 
 > 1 C: "CHAKRAVARTY, 1985: MONETARY SYSTEM"
 
-N055 · Padmanabhan in ninety-five looked at how banks are inspected. We meet him next time.
+N056 · Padmanabhan in ninety-five looked at how banks are inspected. We meet him next time.
 
 > 1 C: "PADMANABHAN, 1995: BANK SUPERVISION"
 
-N056 · The Khan committee in ninety-eight looked at how regular banks and development banks could merge into all-in-one universal banks.
+N057 · The Khan committee in ninety-eight looked at how regular banks and development banks could merge into all-in-one universal banks.
 
 > 1 C: "KHAN, 1998: BANKS + DEVELOPMENT BANKS → universal banking"
 
-N057 · And two more names to remember: the Malhotra committee looked at insurance, and the Bhatt committee looked at venture capital.
+N058 · And two more names to remember: the Malhotra committee looked at insurance, and the Bhatt committee looked at venture capital.
 
 > 1 C: "MALHOTRA: INSURANCE · BHATT: VENTURE CAPITAL"
 
-N058 · Which committee looked at the monetary system?
+N059 · Which committee looked at the monetary system?
 
 > 1 C: "Monetary system: committee?" · H: 6 s
 
-N059 · Chakravarty.
+N060 · Chakravarty.
 
 > 1 C: "CHAKRAVARTY"
 
-N060 · And which at bank inspection?
+N061 · And which at bank inspection?
 
 > 1 C: "Bank supervision: committee?" · H: 6 s
 
-N061 · Padmanabhan.
+N062 · Padmanabhan.
 
 > 1 C: "PADMANABHAN"
 
 ## And how is the patient today?
 
-N062 · Now coming back to Narasimham's prescriptions, did the doctor help? Of twenty-seven government banks there are twelve today.
+N063 · Now coming back to Narasimham's prescriptions, did the doctor help? Of twenty-seven government banks there are twelve today.
 
 > 1 C: "PUBLIC SECTOR BANKS: 27 → 12"
 
-N063 · And three banks are named domestic systemically important banks, so large the country cannot let them fall: State Bank, HDFC Bank, and ICICI Bank.
+N064 · And three banks are named domestic systemically important banks, so large the country cannot let them fall: State Bank, HDFC Bank, and ICICI Bank.
 
 > 1 C: "DOMESTIC SYSTEMICALLY IMPORTANT: SBI · HDFC BANK · ICICI BANK"
 
-N064 · So they must keep some more capital than the others. State Bank zero point eight per cent more. HDFC Bank zero point four, and ICICI Bank zero point two.
+N065 · So they must keep some more capital than the others. State Bank zero point eight per cent more. HDFC Bank zero point four, and ICICI Bank zero point two.
 
 > 1 C: "EXTRA CAPITAL: SBI 0.80% · HDFC 0.40% · ICICI 0.20%"
 
-N065 · Which three banks are too important to fall?
+N066 · Which three banks are too important to fall?
 
 > 1 C: "Systemically important: which three?" · H: 8 s
 
-N066 · State Bank, HDFC Bank and ICICI Bank.
+N067 · State Bank, HDFC Bank and ICICI Bank.
 
 > 1 C: "SBI · HDFC · ICICI"
 
 ## Jalpaiguri, Teesta Mercantile Bank
 
-N067 · Now let us test this with some old newspaper cuttings. In Jalpaiguri, Pritha reads them out at Teesta Mercantile Bank, and Dorji says the year. You are Dorji.
+N068 · Now let us test this with some old newspaper cuttings. In Jalpaiguri, Pritha reads them out at Teesta Mercantile Bank, and Dorji says the year. You are Dorji.
 
 > 1 C: "Teesta Mercantile Bank, Jalpaiguri"
 
-N068 · Banks shall hold eight per cent capital. Which report?
+N069 · Banks shall hold eight per cent capital. Which report?
 
 > 1 C: ""8% capital": 1991 or 1998?" · H: 6 s
 
-N069 · Ninety-one.
+N070 · Ninety-one.
 
 > 1 C: "1991"
 
-N070 · Weak banks shall buy only safe bonds. Which report?
+N071 · Weak banks shall buy only safe bonds. Which report?
 
 > 1 C: ""Weak banks: only safe bonds": which?" · H: 6 s
 
-N071 · Ninety-eight.
+N072 · Ninety-eight.
 
 > 1 C: "1998"
 
-N072 · Banks may open branches without a licence for each. Which report?
+N073 · Banks may open branches without a licence for each. Which report?
 
 > 1 C: ""No branch licensing": which?" · H: 6 s
 
-N073 · Ninety-one.
+N074 · Ninety-one.
 
 > 1 C: "1991"
 
-N074 · Give the sick mill a new loan, so that it can pay the old one. What is this called, and who wanted to stop it?
+N075 · Give the sick mill a new loan, so that it can pay the old one. What is this called, and who wanted to stop it?
 
 > 1 C: "New loan to pay the old one: called?" · H: 9 s
 
-N075 · Evergreening, and it is the report of ninety-eight.
+N076 · Evergreening, and it is the report of ninety-eight.
 
 > 1 C: "EVERGREENING · 1998"
 
 ## Five questions, the way the paper asks them
 
-N076 · The doctor's scooter is at the gate, so quickly. First. Who was the chairman of the Committee on the Financial System?
+N077 · The doctor's scooter is at the gate, so quickly. First. Who was the chairman of the Committee on the Financial System?
 
 > 1 C: "1. Committee on the Financial System: chairman?" · H: 6 s
 
-N077 · M Narasimham.
+N078 · M Narasimham.
 
 > 1 C: "M NARASIMHAM"
 
-N078 · Second. What was the committee of ninety-eight called?
+N079 · Second. What was the committee of ninety-eight called?
 
 > 1 C: "2. 1998: name of the committee?" · H: 8 s
 
-N079 · Committee on Banking Sector Reforms.
+N080 · Committee on Banking Sector Reforms.
 
 > 1 C: "COMMITTEE ON BANKING SECTOR REFORMS"
 
-N080 · Third. Which law came from the idea of reconstruction companies?
+N081 · Third. Which law came from the idea of reconstruction companies?
 
 > 1 C: "3. Reconstruction companies → which act?" · H: 7 s
 
-N081 · The SARFAESI Act.
+N082 · The SARFAESI Act.
 
 > 1 C: "SARFAESI ACT, 2002"
 
-N082 · Fourth. Ten per cent capital was a recommendation of ninety-one. Is that true?
+N083 · Fourth. Ten per cent capital was a recommendation of ninety-one. Is that true?
 
 > 1 C: "4. "10% capital, 1991": true?" · H: 7 s
 
-N083 · No, it was eight.
+N084 · No, it was eight.
 
 > 1 C: "NOT TRUE: 8%"
 
-N084 · Fifth. Who recommended new private banks?
+N085 · Fifth. Who recommended new private banks?
 
 > 1 C: "5. New private banks: who?" · H: 7 s
 
-N085 · The first Narasimham Committee.
+N086 · The first Narasimham Committee.
 
 > 1 C: "NARASIMHAM I, 1991"
 
 ## From memory
 
-N086 · Put the magazine down. What did he want in ninety-one, and what in ninety-eight?
+N087 · Put the magazine down. What did he want in ninety-one, and what in ninety-eight?
 
 > 1 M: 1991, FINANCIAL SYSTEM: SLR 25%, CRR 3 to 5%, free rates, 8% capital, tribunals, private banks, 4 tiers, no dual control → 1998, BANKING SECTOR REFORMS: 9% and 10%, reconstruction companies, strong mergers, narrow banking, 33%, no evergreening · H: 16 s
 
-N087 · First freedom and honest books, with eight per cent. Then strength, with ten per cent, and a way out for bad loans.
+N088 · First freedom and honest books, with eight per cent. Then strength, with ten per cent, and a way out for bad loans.
 
 > 1 C: "1991 FREE · 1998 STRONG"
 
-N088 · And which two wishes were not fulfilled?
+N089 · And which two wishes were not fulfilled?
 
 > 1 C: "Not fulfilled: which two?" · H: 8 s
 
-N089 · Ten per cent for the priority sectors, and thirty-three per cent for the government.
+N090 · Ten per cent for the priority sectors, and thirty-three per cent for the government.
 
 > 1 C: "PRIORITY 10% · GOVERNMENT 33%"
 
-N090 · A prescription is only paper. What did the banks really swallow between ninety-two and two thousand eight?
+N091 · A prescription is only paper. What did the banks really swallow between ninety-two and two thousand eight?
 
 > 1 C: "1992 to 2008: what really happened?"
 
-N091 · And there are six letters by which an inspector marks a bank even today. Which six? Go in, Mythili, he is calling you.
+N092 · And there are six letters by which an inspector marks a bank even today. Which six? Go in, Mythili, he is calling you.
 
 > 1 C: "Six letters to mark a bank: which?"

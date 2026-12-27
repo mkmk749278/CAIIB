@@ -120,6 +120,8 @@ One more banking case: leasing versus hire purchase. A machine that is only rent
 
 The same applies to a shop or an office that is rented out.
 
+But a flat that a person rents to live in is free.
+
 But if the machine will belong to the user after the last payment, as in hire purchase, it is a sale of goods.
 
 Renting out an office. Goods or services? (pause 7 seconds)
@@ -149,6 +151,8 @@ The government office.
 And now the unpleasant part. Somebody has paid too little. Was it a mistake, or did he do it on purpose?
 
 For a mistake the penalty is ten per cent of the tax, but at least ten thousand rupees.
+
+And whoever only pays late pays the interest that you know from the last class, eighteen per cent a year, on the part that he owes in cash.
 
 For fraud it is the whole tax once again.
 

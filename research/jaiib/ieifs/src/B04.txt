@@ -36,6 +36,7 @@ Must everybody take them? The law draws a line on coins as legal tender. Coins o
 And the small fifty paise coin only up to ten rupees. That is twenty coins. || 50 paise: up to Rs 10 = 20 coins
 Beyond that a shopkeeper may say no. || Above the limit: he may refuse
 And can a note die? Yes. We had that with the big notes in twenty sixteen. The Reserve Bank's board recommends it, but the central government decides and publishes the order in the official Gazette. || To end legal tender: CENTRAL GOVERNMENT, on the recommendation of the RBI CENTRAL BOARD, by Gazette notification · Section 26(2), RBI Act
+That stands in section twenty-six of the Reserve Bank of India Act. || SECTION 26(2), RBI ACT, 1934
 Somebody wants to pay a tailor fifteen hundred rupees, all in five rupee coins. Must the tailor take them? || Rs 1,500 in Rs 5 coins: must he accept? || 8
 Not all. Up to a thousand he must, in one payment. || Only up to Rs 1,000
 And who can take away the legal force of a note series, the Reserve Bank alone, or the central government? || Who can end legal tender? || 7
@@ -45,6 +46,7 @@ How much money is there? For that you must say what you count. We go in circles,
 In the middle is the money that the Reserve Bank itself has made: all notes and coins, wherever they are, in your purse or in our vault, which we call currency in circulation. || CURRENCY IN CIRCULATION: with the public AND in bank vaults
 And the money that the banks keep in their accounts at the Reserve Bank. And a few small other deposits there. || + BANKERS' DEPOSITS with RBI + OTHER DEPOSITS with RBI
 This is M zero, reserve money. It is called base money too, or high-powered money. || M0 = RESERVE MONEY = BASE MONEY = HIGH-POWERED MONEY
+How does it come into the world? The Reserve Bank lends to the government and to the banks, and it buys foreign currency. || SOURCES of M0: RBI's credit to GOVERNMENT and to BANKS · net FOREIGN assets
 Now the next circle. It asks, what can people spend at once? The notes in your purse, yes. And the money in your savings or current account that you can take out any day. || M1: what can people spend AT ONCE?
 Those are demand deposits. So M one is the currency with the public, plus demand deposits, plus the other deposits with the Reserve Bank. || M1 = CURRENCY WITH THE PUBLIC + DEMAND DEPOSITS + OTHER DEPOSITS WITH RBI
 It is called narrow money, because it counts only what is quickly at hand. || M1 = NARROW MONEY
@@ -84,6 +86,7 @@ For M zero it is the same, only that the Reserve Bank stands there instead of al
 And how often do we get these numbers? M zero every week, and M three every second week. || M0: WEEKLY · M3: FORTNIGHTLY
 There are also three circles named with an L, for liquidity. L one matches M four by covering the post office, while L two and L three reach out to financial institutions and finance companies. || LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)
 L two adds the longer-term funds of big financial institutions, and L three adds the public deposits of finance companies. || L2 = L1 + term money of financial institutions · L3 = L2 + public deposits of NBFCs
+L one and L two are published every month, L three only every quarter. || L1, L2: MONTHLY · L3: QUARTERLY
 Credit to the government, credit to business, foreign assets, non-monetary liabilities. Which of them do you subtract? || Which source item is SUBTRACTED? || 9
 The non-monetary liabilities. || NET NON-MONETARY LIABILITIES
 ## Tezpur, Brahmaputra Mercantile Bank

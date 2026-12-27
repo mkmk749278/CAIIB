@@ -68,6 +68,7 @@ The approval. || APPROVAL
 Now the favourite of the examiners. In many offices next year's budget is easy to make. You take last year's and add five per cent. || LAST YEAR + 5%: INCREMENTAL BUDGETING
 Ponnusamy knows an office that has paid for ink ribbons for years, and the typewriters went long ago. || INK RIBBONS, no TYPEWRITERS
 Nobody ever asked. And this is where zero-based budgeting begins. Every expense must be justified again, as if there had been no last year. || ZERO-BASED BUDGETING, ZBB: every EXPENSE JUSTIFIED from ZERO
+Some papers call it the premium budget. || other name: PREMIUM BUDGET
 It was developed by Peter Pyhrr, in nineteen sixty-nine, at Texas Instruments in America. || PETER PYHRR · 1969 · TEXAS INSTRUMENTS
 Does zero mean that everybody gets nothing? || ZERO = no MONEY? || 6
 No. You only start your reasons at zero. || NO: the REASONS start at ZERO

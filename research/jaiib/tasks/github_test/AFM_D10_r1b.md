@@ -190,7 +190,11 @@ A method says how you find the cost. A technique says how you look at it.
 
 You can put marginal costing, standard costing, absorption costing or budgets on top of any method. They come one by one in the next classes.
 
+And if many firms of one trade all calculate in the same way, so that they can compare, that is uniform costing.
+
 One of them has been asked thirteen times, so here it is. Activity-based costing, A-B-C.
+
+The costs of each kind of work are first collected in one pot, the activity cost pool.
 
 Sankari makes mango pickle in one large lot, and lemon pickle in ten small ones. For each lot the machine must be cleaned. Who causes the cleaning cost?
 

@@ -52,6 +52,10 @@ Now the counter, with the long queue. Everything that these people have brought 
 
 There are three boxes in it. Demand deposits, savings deposits, term deposits.
 
+And below them it is written once more, how much was collected in India, and how much in our branches abroad.
+
+If a customer has put more into his overdraft account than he owes, that is a deposit too, a demand deposit.
+
 Here is a trap. Muthammal's fixed deposit ended last week, and she has not come. Is it still a term deposit? (pause 7 seconds)
 
 No. She can take it any time now, so it is a demand deposit.
@@ -78,6 +82,8 @@ Now turn to the back. The order is simple. What is cash comes first, what is har
 
 Strongroom. The notes here, foreign ones too, and our money at the Reserve Bank. Six.
 
+In the schedule they stand on two lines, the cash, and the money at the Reserve Bank, in the current account and in others.
+
 Money that lies with other banks is not in there. It has its own number, seven.
 
 Call and short notice, that is money lent to other banks for up to fourteen days.
@@ -87,6 +93,8 @@ Eight, investments. Government securities, shares, bonds, our subsidiaries.
 Nine is the largest door in the house, advances. What we have lent.
 
 Ten, the house itself, the land, the chairs, the van. Fixed assets.
+
+For each there are four figures. What it cost, what came new, what went, and the depreciation up to today.
 
 And eleven, other assets. Stamps, tax paid in advance, interest that is on its way to us.
 
@@ -118,6 +126,8 @@ Third, a rice mill that we took over from a borrower who did not pay. It is a bu
 
 No. So it does not belong to ten, but to eleven. And the law gives us seven years at most to sell it.
 
+The Reserve Bank can add up to five years.
+
 Fourth is inter-office adjustments, the open account between our branches. It can lean to either side: if we owe in the end, it is a liability; if we are to receive, it is an asset.
 
 Net credit, schedule five. Net debit, schedule eleven. Never both.
@@ -140,6 +150,8 @@ What goes in there? Guarantees, claims that we do not accept, and forward contra
 
 And acceptances and endorsements, for example under a letter of credit.
 
+And shares that we hold and have not fully paid. Below the schedule stands one more line by itself, bills for collection.
+
 Now think carefully. We have discounted a bill for a trader. Is it a contingent liability? (pause 7 seconds)
 
 No. It is a loan, schedule nine.
@@ -151,6 +163,8 @@ Which schedule has acceptances and endorsements? (pause 6 seconds)
 Twelve.
 
 Four more numbers belong to the profit and loss account. They come next time.
+
+Interest earned, other income, interest paid, and operating expenses.
 
 And two are only text. Seventeen explains which accounting rules we followed: the significant accounting policies.
 

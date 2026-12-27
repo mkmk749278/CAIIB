@@ -59,6 +59,7 @@ Reporting to the shareholders as the law wants it, planning, control. Which one 
 The reporting to the shareholders. || STATUTORY REPORTING
 ## Its toolbox
 You know many of its tools already, and the others come in the next classes. Four you must be able to match. || TOOLS: match 4
+Ratios, cash flow and fund flow, and the choice of investments belong to it too. || also: RATIO ANALYSIS · CASH and FUND FLOW · CAPITAL BUDGETING
 Budgetary control compares the plan with what really happened. || BUDGETARY CONTROL: BUDGET ↔ ACTUAL
 Standard costing compares the cost that a thing should have with the cost that it had. || STANDARD COSTING: STANDARD COST ↔ ACTUAL COST
 Marginal costing asks how cost, volume and profit hang together. || MARGINAL COSTING: COST, VOLUME, PROFIT
@@ -67,6 +68,7 @@ Then there is one tool from mathematics, and the paper asks for it again and aga
 Sankari has only forty hours of the machine, and only eighty kilos of oil. Mango pickle needs much oil, lemon pickle needs much time. How many of each should she make? || 40 HOURS, 80 KG OIL: how many MANGO, how many LEMON?
 For that you use linear programming. It shares out things that are scarce, so that the profit is highest or the cost is lowest. || LP: share SCARCE things → highest PROFIT or lowest COST
 It is a mathematical tool, and with two products you can draw it on a graph, alongside other statistical tools like correlation and regression that management accounting uses. || MATHEMATICAL, GRAPHICAL technique
+It has four parts. What you decide, what you want to be as large or small as possible, the limits, and the rule that nothing can be less than zero. || DECISION VARIABLES · OBJECTIVE FUNCTION · CONSTRAINTS · NON-NEGATIVITY
 If only one thing is scarce, you do not need it. Then you take the product that earns most per kilo or per hour. || only ONE scarce thing: rank by CONTRIBUTION per unit of it
 Linear programming, a tool of what kind? || LP: which KIND of tool? || 7
 A mathematical one. || MATHEMATICAL

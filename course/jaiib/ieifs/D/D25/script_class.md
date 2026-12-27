@@ -1,6 +1,6 @@
 # D25 · "Five years with somebody else's scanner" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D11.1 to D11.8 (equipment leasing: meaning, history, types, advantages, accounts, law, banks).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". Income-tax: lessor claims depreciation; Ind AS 116; RBI (Undertaking of Financial Services) Directions, 2025.
 - Story: Dr Shabnam's laboratory, Itarsi: Mythili, Anusuya, Deshraj; Dr Shabnam. Case: Mandovi Commercial Bank, Ponda: Agnes, Suhas.
@@ -168,262 +168,266 @@ N038 · He puts in about twenty per cent, and a lender gives eighty. So there ar
 
 > 1 C: "About 20% lessor + 80% LENDER → THREE PARTIES"
 
-N039 · And if the lessor and the lessee live in different countries, it is a cross-border lease.
+N039 · If the user stops paying, the lender can take only the machine and the rent, not the rest of the owner's property. That is called non-recourse. And the depreciation on the whole machine belongs to the owner.
+
+> 1 C: "LENDER: NON-RECOURSE · LESSOR claims DEPRECIATION on the full cost"
+
+N040 · And if the lessor and the lessee live in different countries, it is a cross-border lease.
 
 > 1 C: "CROSS-BORDER LEASE: two countries"
 
-N040 · Our airlines use many aircraft like this, both by operating and by finance lease.
+N041 · Our airlines use many aircraft like this, both by operating and by finance lease.
 
 > 1 C: "AIRLINES: operating AND finance leases"
 
-N041 · The lessor borrows a part of the price from a bank. What kind of lease is this?
+N042 · The lessor borrows a part of the price from a bank. What kind of lease is this?
 
 > 1 C: "Lessor borrows part of the price: which lease?" · H: 7 s
 
-N042 · A leveraged lease.
+N043 · A leveraged lease.
 
 > 1 C: "LEVERAGED LEASE"
 
-N043 · How many parties does it have?
+N044 · How many parties does it have?
 
 > 1 C: "Leveraged lease: how many parties?" · H: 6 s
 
-N044 · Three.
+N045 · Three.
 
 > 1 C: "THREE"
 
-N045 · You sell your own machine and rent it from the buyer. What is it called?
+N046 · You sell your own machine and rent it from the buyer. What is it called?
 
 > 1 C: "Sell it and rent it back: called?" · H: 6 s
 
-N046 · Sale and leaseback.
+N047 · Sale and leaseback.
 
 > 1 C: "SALE AND LEASEBACK"
 
 ## Good and bad
 
-N047 · Now, what are the advantages and disadvantages of leasing? Dr Shabnam counts on her fingers: she needs no large sum on the first day, so her cash stays free for medicines and wages.
+N048 · Now, what are the advantages and disadvantages of leasing? Dr Shabnam counts on her fingers: she needs no large sum on the first day, so her cash stays free for medicines and wages.
 
 > 1 C: "GOOD: no large payment on the first day · cash is kept"
 
-N048 · And in an operating lease she always gets a modern machine.
+N049 · And in an operating lease she always gets a modern machine.
 
 > 1 C: "GOOD: always a modern machine (operating lease)"
 
-N049 · But at the end she owns nothing. Over the years she pays more than with a bank loan. And she may not change the machine, or give it to somebody else.
+N050 · But at the end she owns nothing. Over the years she pays more than with a bank loan. And she may not change the machine, or give it to somebody else.
 
 > 1 C: "BAD: owns nothing at the end · costs more than a loan · no changes, no sub-lease"
 
-N050 · Which one is a disadvantage of leasing, a large first payment, or no ownership at the end?
+N051 · Which one is a disadvantage of leasing, a large first payment, or no ownership at the end?
 
 > 1 C: "Disadvantage: large first payment, or no ownership?" · H: 7 s
 
-N051 · No ownership at the end.
+N052 · No ownership at the end.
 
 > 1 C: "NO OWNERSHIP"
 
 ## Tax and accounts
 
-N052 · Next, let us see how tax works in a lease. A machine loses value every year, and the tax law lets the owner count this loss as a cost, that is depreciation.
+N053 · Next, let us see how tax works in a lease. A machine loses value every year, and the tax law lets the owner count this loss as a cost, that is depreciation.
 
 > 1 C: "DEPRECIATION: the yearly loss of value, a cost for tax"
 
-N053 · In a lease the lessor claims depreciation, because he owns the machine.
+N054 · In a lease the lessor claims depreciation, because he owns the machine.
 
 > 1 C: "LEASE: the LESSOR claims depreciation"
 
-N054 · Dr Shabnam does not. She counts the whole rent as her cost.
+N055 · Dr Shabnam does not. She counts the whole rent as her cost.
 
 > 1 C: "The LESSEE deducts the RENTALS"
 
-N055 · Now the accounts, and here an old answer and a new one live side by side. Listen closely, for it is asked often.
+N056 · Now the accounts, and here an old answer and a new one live side by side. Listen closely, for it is asked often.
 
 > 1 C: "Accounts: OLD rule and NEW rule"
 
-N056 · Two firms need the same machine. Firm A borrows and buys it, while Firm B rents it by an operating lease.
+N057 · Two firms need the same machine. Firm A borrows and buys it, while Firm B rents it by an operating lease.
 
 > 1 C: "Firm A borrows · Firm B leases"
 
-N057 · Firm A now has a debt in its books. In the old way, firm B has nothing in its books, only the rent.
+N058 · Firm A now has a debt in its books. In the old way, firm B has nothing in its books, only the rent.
 
 > 1 C: "OLD: A shows DEBT · B shows NO debt"
 
-N058 · So its debt to equity ratio, that is debt divided by the owners' money, looks better. This is the answer in the past questions.
+N059 · So its debt to equity ratio, that is debt divided by the owners' money, looks better. This is the answer in the past questions.
 
 > 1 C: "DEBT TO EQUITY = debt ÷ owners' money → B looks BETTER (lower)"
 
-N059 · The new accounting standard for companies, Ind AS one sixteen, says a lease is a debt too. So the right to use the machine goes into the books as an asset, and the future rents as a liability.
+N060 · The new accounting standard for companies, Ind AS one sixteen, says a lease is a debt too. So the right to use the machine goes into the books as an asset, and the future rents as a liability.
 
 > 1 C: "NEW: IND AS 116 → RIGHT-OF-USE ASSET + LEASE LIABILITY"
 
-N060 · Then the ratio goes up. Only short leases, up to twelve months, and low-value items stay outside.
+N061 · Then the ratio goes up. Only short leases, up to twelve months, and low-value items stay outside.
 
 > 1 C: "Ratio goes UP · outside: leases up to 12 MONTHS, low value"
 
-N061 · So read the question. If it says, the lease is capitalised, or brought into the books, the ratio rises. If it stays outside, the firm with the lease looks better.
+N062 · So read the question. If it says, the lease is capitalised, or brought into the books, the ratio rises. If it stays outside, the firm with the lease looks better.
 
 > 1 C: "IN the books → ratio UP · OUTSIDE → ratio lower"
 
-N062 · Who claims depreciation in a lease?
+N063 · Who claims depreciation in a lease?
 
 > 1 C: "Lease: who claims depreciation?" · H: 6 s
 
-N063 · The lessor.
+N064 · The lessor.
 
 > 1 C: "LESSOR"
 
-N064 · A lease is brought into the books as a liability. Does the debt to equity ratio go up or down?
+N065 · A lease is brought into the books as a liability. Does the debt to equity ratio go up or down?
 
 > 1 C: "Lease in the books: debt to equity?" · H: 8 s
 
-N065 · Up.
+N066 · Up.
 
 > 1 C: "UP"
 
-N066 · One firm borrows and one has a lease outside its books. Which one shows the lower ratio?
+N067 · One firm borrows and one has a lease outside its books. Which one shows the lower ratio?
 
 > 1 C: "Borrower or lease outside the books: lower ratio?" · H: 8 s
 
-N067 · The one with the lease.
+N068 · The one with the lease.
 
 > 1 C: "THE LEASE"
 
 ## Law and banks
 
-N068 · Now for the law behind a lease. There is no special leasing act in India. A leased machine is treated as bailment under the Indian Contract Act, something you are trusted with and must return.
+N069 · Now for the law behind a lease. There is no special leasing act in India. A leased machine is treated as bailment under the Indian Contract Act, something you are trusted with and must return.
 
 > 1 C: "No leasing act: INDIAN CONTRACT ACT, 1872 → BAILMENT"
 
-N069 · For land and houses it is another law, the Transfer of Property Act.
+N070 · For land and houses it is another law, the Transfer of Property Act.
 
 > 1 C: "LAND and HOUSES: TRANSFER OF PROPERTY ACT, 1882"
 
-N070 · A bank may lease machines too. The Reserve Bank treats this like a loan, with the same rules for bad debts.
+N071 · A bank may lease machines too. The Reserve Bank treats this like a loan, with the same rules for bad debts.
 
 > 1 C: "BANK leasing = treated like LOANS AND ADVANCES"
 
-N071 · And a bank may lend money to a leasing company, but it may not lease a machine to a leasing company.
+N072 · And a bank may lend money to a leasing company, but it may not lease a machine to a leasing company.
 
 > 1 C: "Bank → leasing company: LOAN yes · LEASE of equipment NO"
 
-N072 · Which law governs the lease of a machine?
+N073 · Which law governs the lease of a machine?
 
 > 1 C: "Lease of a machine: which law?" · H: 7 s
 
-N073 · The Indian Contract Act.
+N074 · The Indian Contract Act.
 
 > 1 C: "INDIAN CONTRACT ACT"
 
-N074 · May a bank lease equipment to a leasing company?
+N075 · May a bank lease equipment to a leasing company?
 
 > 1 C: "Bank leases equipment to a leasing company: allowed?" · H: 6 s
 
-N075 · No.
+N076 · No.
 
 > 1 C: "NO"
 
 ## Ponda, Mandovi Commercial Bank
 
-N076 · Now let us test this in a harbour town. In Ponda, a boat company sits before Agnes at Mandovi Commercial Bank, and Suhas reads from its file.
+N077 · Now let us test this in a harbour town. In Ponda, a boat company sits before Agnes at Mandovi Commercial Bank, and Suhas reads from its file.
 
 > 1 C: "Mandovi Commercial Bank, Ponda"
 
-N077 · It takes a boat engine for two years. The engine lasts for sixteen, and the owner repairs it. Which lease?
+N078 · It takes a boat engine for two years. The engine lasts for sixteen, and the owner repairs it. Which lease?
 
 > 1 C: "Lease 2 years, life 16 years, owner repairs: which?" · H: 9 s
 
-N078 · An operating lease.
+N079 · An operating lease.
 
 > 1 C: "OPERATING LEASE"
 
-N079 · It sells its own crane to a leasing company and keeps using it. What is this?
+N080 · It sells its own crane to a leasing company and keeps using it. What is this?
 
 > 1 C: "Sells its crane and keeps using it: called?" · H: 7 s
 
-N080 · Sale and leaseback.
+N081 · Sale and leaseback.
 
 > 1 C: "SALE AND LEASEBACK"
 
-N081 · The boatman wants to count depreciation on the leased engine. May he?
+N082 · The boatman wants to count depreciation on the leased engine. May he?
 
 > 1 C: "Lessee claims depreciation?" · H: 6 s
 
-N082 · No, the lessor does.
+N083 · No, the lessor does.
 
 > 1 C: "NO: the LESSOR"
 
-N083 · The engine costs one crore. The lessor pays twenty lakh himself and borrows the rest. How much does he borrow, and what is this lease called?
+N084 · The engine costs one crore. The lessor pays twenty lakh himself and borrows the rest. How much does he borrow, and what is this lease called?
 
 > 1 C: "Price 1 crore, own money 20 lakh: borrows? Name?" · H: 11 s
 
-N084 · Eighty lakh, and it is a leveraged lease.
+N085 · Eighty lakh, and it is a leveraged lease.
 
 > 1 C: "Rs 80 LAKH · LEVERAGED LEASE"
 
 ## Five questions, the way the paper asks them
 
-N085 · The scanner is humming, and we have a moment. First. Who is the legal owner in a lease?
+N086 · The scanner is humming, and we have a moment. First. Who is the legal owner in a lease?
 
 > 1 C: "1. Legal owner?" · H: 6 s
 
-N086 · The lessor.
+N087 · The lessor.
 
 > 1 C: "LESSOR"
 
-N087 · Second. Which lease can be cancelled?
+N088 · Second. Which lease can be cancelled?
 
 > 1 C: "2. Can be cancelled?" · H: 6 s
 
-N088 · The operating lease.
+N089 · The operating lease.
 
 > 1 C: "OPERATING"
 
-N089 · Third. Which lease passes the risks and rewards to the user?
+N090 · Third. Which lease passes the risks and rewards to the user?
 
 > 1 C: "3. Risks and rewards to the user?" · H: 6 s
 
-N090 · The finance lease.
+N091 · The finance lease.
 
 > 1 C: "FINANCE LEASE"
 
-N091 · Fourth. How large is the lender's part in a leveraged lease, roughly?
+N092 · Fourth. How large is the lender's part in a leveraged lease, roughly?
 
 > 1 C: "4. Leveraged lease: lender's part?" · H: 6 s
 
-N092 · Eighty per cent.
+N093 · Eighty per cent.
 
 > 1 C: "about 80%"
 
-N093 · Fifth. Where did leasing begin in India, and in which year?
+N094 · Fifth. Where did leasing begin in India, and in which year?
 
 > 1 C: "5. First leasing company: city and year?" · H: 7 s
 
-N094 · In Chennai, in seventy-three.
+N095 · In Chennai, in seventy-three.
 
 > 1 C: "CHENNAI, 1973"
 
 ## From memory
 
-N095 · Take your coins back, and tell me something while you count them. How do you know an operating lease?
+N096 · Take your coins back, and tell me something while you count them. How do you know an operating lease?
 
 > 1 M: LEASE: lessor owns, lessee uses → OPERATING: short, cancellable, lessor repairs → FINANCE: whole life, not cancellable, lessee's risk → SPECIAL: sale and leaseback, leveraged 20 / 80, cross-border → TAX: lessor's depreciation → BOOKS: Ind AS 116, ratio up → LAW: bailment · bank may not lease to a leasing company · H: 14 s
 
-N096 · It is short, you can cancel it, and the owner repairs the machine and carries the risk.
+N097 · It is short, you can cancel it, and the owner repairs the machine and carries the risk.
 
 > 1 C: "OPERATING LEASE"
 
-N097 · And a finance lease?
+N098 · And a finance lease?
 
 > 1 C: "Finance lease?" · H: 7 s
 
-N098 · Almost the whole life, no way out, and the risk is yours.
+N099 · Almost the whole life, no way out, and the risk is yours.
 
 > 1 C: "FINANCE LEASE"
 
-N099 · At the gate Halke is waiting. He needs a tractor. But he does not want to give it back after five years. It should be his.
+N100 · At the gate Halke is waiting. He needs a tractor. But he does not want to give it back after five years. It should be his.
 
 > 1 C: "Halke: a tractor, in instalments, his own at the end"
 
-N100 · When does it become his, on the first day or with the last rupee? And who counts the depreciation there? The nurse wants to close, so out with us.
+N101 · When does it become his, on the first day or with the last rupee? And who counts the depreciation there? The nurse wants to close, so out with us.
 
 > 1 C: "When does it become his? Who claims depreciation?"

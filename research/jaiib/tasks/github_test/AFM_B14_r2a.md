@@ -74,6 +74,8 @@ No. The Reserve Bank has to give prior approval.
 
 Section thirty-one. Three copies go to the Reserve Bank, within three months after the year has ended.
 
+And the Reserve Bank may come and look for itself. Section thirty-five, inspection.
+
 Three and three, that is easy. The Reserve Bank may add three months more, if it wants.
 
 And the public? It reads the accounts in a newspaper, within six months.
@@ -88,7 +90,7 @@ Section thirty.
 
 The year was good, and the shareholders want a dividend. Two gates stand on the way.
 
-The first gate is section fifteen. If the bank still carries old costs in its books as if they were an asset, for example the cost of being founded, they must all be written off first.
+The first gate is section fifteen. If the bank still carries preliminary expenses in its books as an asset, like the cost of setting up the bank, they must all be written off first.
 
 The second gate is section seventeen. A part of the profit has to go into a reserve fund, before anybody gets a rupee.
 
@@ -124,6 +126,8 @@ There are three kinds of vouchers. A credit voucher puts something into an accou
 
 A debit voucher takes something out. A cheque, a withdrawal form, a deposit receipt that is paid.
 
+A pay order or a draft from another branch, when we pay it, is one too.
+
 And a composite voucher carries both sides on one paper, debit and credit. We use it when we issue a guarantee, or correct a mistake.
 
 A cheque that a customer has written. Which voucher is it? (pause 6 seconds)
@@ -138,13 +142,13 @@ Now it is half past five, and Ponnusamy pulls out the thick book. Muthammal's ac
 
 The thin ones are the subsidiary ledgers. One for savings, one for current accounts, for deposits, for loans, for bills, for clearing. Every customer has a page.
 
-The thick one is the general ledger. It does not know Muthammal. It knows only, savings accounts, all together, so many lakh.
+The thick one is the general ledger, which holds the control accounts for all the subsidiary ledgers. It does not know Muthammal; it only tracks the combined total of all savings accounts.
 
 It holds the control accounts for all the subsidiary ledgers, and together with the cash book it is a principal book of the bank.
 
 And between them there is a messenger, the day book. It adds up all slips of the day, for each head, and carries only the totals over.
 
-So the way is slip, customer's ledger and cash scroll, day book, general ledger.
+So the route of an entry is: the slip, then the customer's ledger and daily cash register, then the day book, and finally the general ledger.
 
 Savings ledger, bills ledger, general ledger, loan ledger. Which one is not a subsidiary book? (pause 7 seconds)
 

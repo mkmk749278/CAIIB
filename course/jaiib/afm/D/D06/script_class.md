@@ -94,280 +94,284 @@ N020 · And there is a group that need not file at all. Seventy-five or older, o
 
 > 1 C: "NO RETURN: AGE 75+, only PENSION + INTEREST, in the SAME BANK"
 
-N021 · Then the bank calculates the tax, deducts it, and it is done. The old papers call it one hundred and ninety-four P.
+N021 · They must also live in India, so be resident.
+
+> 1 C: "RESIDENT senior citizens only"
+
+N022 · Then the bank calculates the tax, deducts it, and it is done. The old papers call it one hundred and ninety-four P.
 
 > 1 C: "the BANK deducts the tax (old: 194P)"
 
-N022 · If the interest comes from a second bank, the relief is gone.
+N023 · If the interest comes from a second bank, the relief is gone.
 
 > 1 C: "two BANKS: must FILE"
 
-N023 · A man of seventy-eight has his pension in one bank and his deposits in another. Must he file?
+N024 · A man of seventy-eight has his pension in one bank and his deposits in another. Must he file?
 
 > 1 C: "AGE 78, PENSION bank A, FD bank B: FILE?" · H: 9 s
 
-N024 · Yes.
+N025 · Yes.
 
 > 1 C: "YES"
 
-N025 · And the lady of eighty-two with a pension, may she file on paper?
+N026 · And the lady of eighty-two with a pension, may she file on paper?
 
 > 1 C: "AGE 82, ITR-1: on PAPER?" · H: 7 s
 
-N026 · Yes.
+N027 · Yes.
 
 > 1 C: "YES"
 
 ## Late and wrong
 
-N027 · By when must it be filed? For salaried people and pensioners, by the thirty-first of July. For small businesses without an audit, and for trusts, now a month later, the thirty-first of August.
+N028 · By when must it be filed? For salaried people and pensioners, by the thirty-first of July. For small businesses without an audit, and for trusts, now a month later, the thirty-first of August.
 
 > 1 C: "31 JULY: salary, pension · 31 AUGUST: business without AUDIT, trusts (new)"
 
-N028 · And if you miss the day? You can still send it, as a belated return. But it costs a fee.
+N029 · And if you miss the day? You can still send it, as a belated return. But it costs a fee.
 
 > 1 C: "LATE = BELATED RETURN + FEE"
 
-N029 · One thousand rupees if the total income is not above five lakh. Five thousand if it is.
+N030 · One thousand rupees if the total income is not above five lakh. Five thousand if it is.
 
 > 1 C: "FEE: Rs 1,000 up to 5 LAKH · Rs 5,000 above, section 428 (old: 234F)"
 
-N030 · In the options there is often ten thousand. That was once so, and it is over.
+N031 · In the options there is often ten thousand. That was once so, and it is over.
 
 > 1 C: "not 10,000"
 
-N031 · Now, imagine that you have forgotten a deposit. You notice it yourself, in October. Then you send a revised return.
+N032 · Now, imagine that you have forgotten a deposit. You notice it yourself, in October. Then you send a revised return.
 
 > 1 C: "MISTAKE noticed: REVISED RETURN"
 
-N032 · For nine months after the end of the tax year that costs nothing. After that there is a fee, again one thousand or five thousand.
+N033 · For nine months after the end of the tax year that costs nothing. After that there is a fee, again one thousand or five thousand.
 
 > 1 C: "within 9 MONTHS: free · later: FEE Rs 1,000 or 5,000 (Finance Act, 2026)"
 
-N033 · A belated return can be corrected as well.
+N034 · A belated return can be corrected as well.
 
 > 1 C: "a BELATED RETURN can be REVISED too"
 
-N034 · And if you wake up only after years? Then there is the updated return, with extra tax on top.
+N035 · And if you wake up only after years? Then there is the updated return, with extra tax on top.
 
 > 1 C: "UPDATED RETURN: with ADDITIONAL TAX"
 
-N035 · For that you have forty-eight months, counted from the end of the year that follows the tax year. In the old law it began with twenty-four.
+N036 · For that you have forty-eight months, counted from the end of the year that follows the tax year. In the old law it began with twenty-four.
 
 > 1 C: "48 MONTHS from the end of the NEXT financial year, section 263(6) (old: 139(8A), first 24)"
 
-N036 · Somebody with four lakh of income files late. What is the fee?
+N037 · Somebody with four lakh of income files late. What is the fee?
 
 > 1 C: "INCOME 4 LAKH, LATE: FEE?" · H: 8 s
 
-N037 · One thousand rupees.
+N038 · One thousand rupees.
 
 > 1 C: "Rs 1,000"
 
-N038 · Which return do you send when you have found a mistake of your own, belated or revised?
+N039 · Which return do you send when you have found a mistake of your own, belated or revised?
 
 > 1 C: "own MISTAKE: BELATED or REVISED?" · H: 8 s
 
-N039 · Revised.
+N040 · Revised.
 
 > 1 C: "REVISED"
 
-N040 · How many months does the updated return have?
+N041 · How many months does the updated return have?
 
 > 1 C: "UPDATED RETURN: months?" · H: 6 s
 
-N041 · Forty-eight.
+N042 · Forty-eight.
 
 > 1 C: "48"
 
 ## Before you send it
 
-N042 · Before you write, look at what the State already knows. There is a statement with your salary, your interest and the tax that was deducted.
+N043 · Before you write, look at what the State already knows. There is a statement with your salary, your interest and the tax that was deducted.
 
 > 1 C: "ANNUAL STATEMENT: what the STATE already knows"
 
-N043 · It used to be form twenty-six A-S, and later the annual information statement, A-I-S. Now it is form one hundred and sixty-eight.
+N044 · It used to be form twenty-six A-S, and later the annual information statement, A-I-S. Now it is form one hundred and sixty-eight.
 
 > 1 C: "OLD: 26AS, AIS → now FORM 168"
 
-N044 · And here a warning about three letters. I-T-R is this return. S-T-R is something quite different, the report about a suspicious transaction.
+N045 · And here a warning about three letters. I-T-R is this return. S-T-R is something quite different, the report about a suspicious transaction.
 
 > 1 C: "ITR = income tax RETURN · STR = SUSPICIOUS TRANSACTION REPORT"
 
-N045 · A bank sends that to the Financial Intelligence Unit, within seven days after the suspicion is firm.
+N046 · A bank sends that to the Financial Intelligence Unit, within seven days after the suspicion is firm.
 
 > 1 C: "STR: BANK → FIU-IND, within 7 DAYS"
 
-N046 · Where is an S-T-R sent, to the income-tax department or to the Financial Intelligence Unit?
+N047 · Where is an S-T-R sent, to the income-tax department or to the Financial Intelligence Unit?
 
 > 1 C: "STR goes to ?" · H: 7 s
 
-N047 · To the Financial Intelligence Unit.
+N048 · To the Financial Intelligence Unit.
 
 > 1 C: "FIU-IND"
 
 ## Money that comes back
 
-N048 · The aunt's return is in, and now she waits for her twelve thousand. When may the office keep it?
+N049 · The aunt's return is in, and now she waits for her twelve thousand. When may the office keep it?
 
 > 1 C: "REFUND: when is it HELD BACK?"
 
-N049 · First, if she still owes tax from an earlier year. The office may set the one against the other. But it must tell her in writing before.
+N050 · First, if she still owes tax from an earlier year. The office may set the one against the other. But it must tell her in writing before.
 
 > 1 C: "OLD TAX due: SET-OFF, only after WRITTEN INTIMATION, section 438 (old: 245)"
 
-N050 · Second, if her case is still being examined. Then it can wait for up to sixty days after the examination. For that the officer needs reasons in writing, and the consent of the Commissioner.
+N051 · Second, if her case is still being examined. Then it can wait for up to sixty days after the examination. For that the officer needs reasons in writing, and the consent of the Commissioner.
 
 > 1 C: "CASE open: WITHHOLD up to 60 DAYS · REASONS in writing + approval of the PRINCIPAL COMMISSIONER or COMMISSIONER"
 
-N051 · Third, if the PAN is inoperative, for example because it was never linked to Aadhaar. Then there is no refund, and no interest for waiting either.
+N052 · Third, if the PAN is inoperative, for example because it was never linked to Aadhaar. Then there is no refund, and no interest for waiting either.
 
 > 1 C: "PAN INOPERATIVE: no REFUND, no INTEREST"
 
-N052 · What must the office do before it uses a refund for an old debt?
+N053 · What must the office do before it uses a refund for an old debt?
 
 > 1 C: "SET-OFF: what first?" · H: 8 s
 
-N053 · Tell the taxpayer in writing.
+N054 · Tell the taxpayer in writing.
 
 > 1 C: "WRITTEN INTIMATION"
 
 ## Money that the State fetches
 
-N054 · And if somebody owes tax and simply does not pay? Then the Tax Recovery Officer comes.
+N055 · And if somebody owes tax and simply does not pay? Then the Tax Recovery Officer comes.
 
 > 1 C: "TAX not paid: TAX RECOVERY OFFICER"
 
-N055 · He draws up a statement of what is owed. It is form one hundred and fifty-three.
+N056 · He draws up a statement of what is owed. It is form one hundred and fifty-three.
 
 > 1 C: "RECOVERY STATEMENT: FORM 153 (old: 57)"
 
-N056 · With it he may sell movable property. He may sell immovable property, like land and houses. And he may appoint a receiver who manages the property and collects its income.
+N057 · With it he may sell movable property. He may sell immovable property, like land and houses. And he may appoint a receiver who manages the property and collects its income.
 
 > 1 C: "1. MOVABLE property · 2. IMMOVABLE property · 3. a RECEIVER who manages it"
 
-N057 · In the old law there was a fourth way, prison. That was struck out by the Finance Act of twenty twenty-six.
+N058 · In the old law there was a fourth way, prison. That was struck out by the Finance Act of twenty twenty-six.
 
 > 1 C: "OLD 4th: ARREST and PRISON: omitted from 1 April 2026"
 
-N058 · Careful with old answer keys then. Today it is three ways, not four.
+N059 · Careful with old answer keys then. Today it is three ways, not four.
 
 > 1 C: "section 413 (old: 222): 3 WAYS"
 
-N059 · Selling the car, selling the house, arrest. Which one is no longer possible for old tax?
+N060 · Selling the car, selling the house, arrest. Which one is no longer possible for old tax?
 
 > 1 C: "CAR · HOUSE · ARREST: which is gone?" · H: 8 s
 
-N060 · Arrest.
+N061 · Arrest.
 
 > 1 C: "ARREST"
 
 ## Mettupalayam, Pillur Bank
 
-N061 · Now let us test you in Mettupalayam, where the little train to the mountains starts. At Pillur Bank, Jaffar helps pensioners with their returns, and Pandiammal sits beside him with a kettle.
+N062 · Now let us test you in Mettupalayam, where the little train to the mountains starts. At Pillur Bank, Jaffar helps pensioners with their returns, and Pandiammal sits beside him with a kettle.
 
 > 1 C: "Pillur Bank, Mettupalayam"
 
-N062 · A teacher has only a salary, nine lakh. Which form?
+N063 · A teacher has only a salary, nine lakh. Which form?
 
 > 1 C: "SALARY 9 LAKH: FORM?" · H: 7 s
 
-N063 · Form one, Sahaj.
+N064 · Form one, Sahaj.
 
 > 1 C: "ITR-1"
 
-N064 · Her husband has a small shop and uses the presumptive way. Which form?
+N065 · Her husband has a small shop and uses the presumptive way. Which form?
 
 > 1 C: "SHOP, PRESUMPTIVE: FORM?" · H: 7 s
 
-N065 · Form four, Sugam.
+N066 · Form four, Sugam.
 
 > 1 C: "ITR-4"
 
-N066 · He sends his return two months late, with a total income of seven lakh. What does he pay?
+N067 · He sends his return two months late, with a total income of seven lakh. What does he pay?
 
 > 1 C: "INCOME 7 LAKH, LATE: FEE?" · H: 8 s
 
-N067 · Five thousand rupees.
+N068 · Five thousand rupees.
 
 > 1 C: "Rs 5,000"
 
-N068 · A pensioner of seventy-six has his pension and his only deposit in this bank. Must he file?
+N069 · A pensioner of seventy-six has his pension and his only deposit in this bank. Must he file?
 
 > 1 C: "AGE 76, ONE bank, PENSION + INTEREST: FILE?" · H: 8 s
 
-N069 · No. The bank deducts the tax, and that is enough.
+N070 · No. The bank deducts the tax, and that is enough.
 
 > 1 C: "NO"
 
 ## Five questions, the way the paper asks them
 
-N070 · The little train whistles, and we take five questions, the way the paper asks them. First. Who files form two?
+N071 · The little train whistles, and we take five questions, the way the paper asks them. First. Who files form two?
 
 > 1 C: "1. ITR-2: WHO?" · H: 8 s
 
-N071 · Individuals and Hindu undivided families without a business.
+N072 · Individuals and Hindu undivided families without a business.
 
 > 1 C: "INDIVIDUALS, HUF, no BUSINESS"
 
-N072 · Second. Which form is for a partnership firm?
+N073 · Second. Which form is for a partnership firm?
 
 > 1 C: "2. FIRM: FORM?" · H: 6 s
 
-N073 · Form five.
+N074 · Form five.
 
 > 1 C: "ITR-5"
 
-N074 · Third. From which age may a return be sent on paper?
+N075 · Third. From which age may a return be sent on paper?
 
 > 1 C: "3. PAPER: from AGE?" · H: 6 s
 
-N075 · From eighty.
+N076 · From eighty.
 
 > 1 C: "80"
 
-N076 · Fourth. The late fee when the income does not cross five lakh?
+N077 · Fourth. The late fee when the income does not cross five lakh?
 
 > 1 C: "4. LATE FEE up to 5 LAKH?" · H: 6 s
 
-N077 · One thousand rupees.
+N078 · One thousand rupees.
 
 > 1 C: "Rs 1,000"
 
-N078 · Fifth. Which section holds the return today, and which one did before?
+N079 · Fifth. Which section holds the return today, and which one did before?
 
 > 1 C: "5. RETURN: SECTION now? before?" · H: 8 s
 
-N079 · Two hundred and sixty-three, and before that one hundred and thirty-nine.
+N080 · Two hundred and sixty-three, and before that one hundred and thirty-nine.
 
 > 1 C: "263 (old: 139)"
 
 ## From memory
 
-N080 · The aunt's return is on its way, and you hold the forms in your hand.
+N081 · The aunt's return is on its way, and you hold the forms in your hand.
 
 > 1 M: ITR-1 simple → 2 no business → 3 business → 4 presumptive → 5 firms → 6 companies → 7 trusts → LATE: 1,000 or 5,000 → REVISED: 9 months free → UPDATED: 48 months → REFUND: set-off in writing → RECOVERY: 3 ways, no prison
 
-N081 · Which three returns come after the first one, if something went wrong?
+N082 · Which three returns come after the first one, if something went wrong?
 
 > 1 C: "after the DATE, after a MISTAKE, after YEARS = ?" · H: 11 s
 
-N082 · The belated, the revised, and the updated return.
+N083 · The belated, the revised, and the updated return.
 
 > 1 C: "BELATED · REVISED · UPDATED"
 
-N083 · What are the three ways of recovery today?
+N084 · What are the three ways of recovery today?
 
 > 1 C: "RECOVERY: 3 WAYS = ?" · H: 10 s
 
-N084 · Movable property, immovable property, and a receiver.
+N085 · Movable property, immovable property, and a receiver.
 
 > 1 C: "MOVABLE · IMMOVABLE · RECEIVER"
 
-N085 · Three weeks later the money is there. The aunt buys an electric mixer with it. And on the bill she finds eighteen per cent that nobody has explained to her.
+N086 · Three weeks later the money is there. The aunt buys an electric mixer with it. And on the bill she finds eighteen per cent that nobody has explained to her.
 
 > 1 C: "ELECTRIC MIXER: + 18% on the BILL"
 
-N086 · I have paid my tax, she says. Why once more?
+N087 · I have paid my tax, she says. Why once more?
 
 > 1 C: "next: DIRECT and INDIRECT tax"

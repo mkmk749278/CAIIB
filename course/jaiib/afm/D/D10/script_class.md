@@ -332,178 +332,186 @@ N077 · You can put marginal costing, standard costing, absorption costing or bu
 
 > 1 C: "TECHNIQUES: MARGINAL · STANDARD · ABSORPTION · BUDGETARY CONTROL · UNIFORM"
 
-N078 · One of them has been asked thirteen times, so here it is. Activity-based costing, A-B-C.
+N078 · And if many firms of one trade all calculate in the same way, so that they can compare, that is uniform costing.
+
+> 1 C: "UNIFORM COSTING: same principles in many firms"
+
+N079 · One of them has been asked thirteen times, so here it is. Activity-based costing, A-B-C.
 
 > 1 C: "ACTIVITY-BASED COSTING, ABC"
 
-N079 · Sankari makes mango pickle in one large lot, and lemon pickle in ten small ones. For each lot the machine must be cleaned. Who causes the cleaning cost?
+N080 · The costs of each kind of work are first collected in one pot, the activity cost pool.
+
+> 1 C: "ACTIVITY COST POOL"
+
+N081 · Sankari makes mango pickle in one large lot, and lemon pickle in ten small ones. For each lot the machine must be cleaned. Who causes the cleaning cost?
 
 > 1 C: "CLEANING: 1 LARGE lot MANGO, 10 SMALL lots LEMON: who CAUSES it?"
 
-N080 · The lemon pickle, ten times out of eleven. But if you share the cost by the number of jars, the mango pays most of it. That is unfair, and it leads to wrong prices.
+N082 · The lemon pickle, ten times out of eleven. But if you share the cost by the number of jars, the mango pays most of it. That is unfair, and it leads to wrong prices.
 
 > 1 C: "by JARS: MANGO pays: WRONG"
 
-N081 · So this technique first asks what was done, cleaning, ordering, checking. And then it charges each product by how often it needed that.
+N083 · So this technique first asks what was done, cleaning, ordering, checking. And then it charges each product by how often it needed that.
 
 > 1 C: "COST by ACTIVITY actually USED"
 
-N082 · What sets the cost in motion, here the number of cleanings, is called the cost driver.
+N084 · What sets the cost in motion, here the number of cleanings, is called the cost driver.
 
 > 1 C: "COST DRIVER: what CAUSES the cost: set-ups, orders, inspections"
 
-N083 · On what basis does activity-based costing share out the overheads?
+N085 · On what basis does activity-based costing share out the overheads?
 
 > 1 C: "ABC shares OVERHEADS by ?" · H: 8 s
 
-N084 · By the activities that each product really uses.
+N086 · By the activities that each product really uses.
 
 > 1 C: "ACTIVITIES used, COST DRIVERS"
 
-N085 · Is it a method or a technique?
+N087 · Is it a method or a technique?
 
 > 1 C: "ABC: METHOD or TECHNIQUE?" · H: 6 s
 
-N086 · A technique.
+N088 · A technique.
 
 > 1 C: "TECHNIQUE"
 
 ## The standards of the cost accountants
 
-N087 · Like the other accountants, the cost accountants too have standards. They come from their own institute, I-C-M-A-I, and are called C-A-S.
+N089 · Like the other accountants, the cost accountants too have standards. They come from their own institute, I-C-M-A-I, and are called C-A-S.
 
 > 1 C: "COST ACCOUNTING STANDARDS, CAS: issued by ICMAI"
 
-N088 · Today there are twenty-five. Older papers say twenty-four.
+N090 · Today there are twenty-five. Older papers say twenty-four.
 
 > 1 C: "CAS-1 to CAS-25 (old: 24)"
 
-N089 · The first is about sorting costs. The second about capacity, and the third about the overheads of production.
+N091 · The first is about sorting costs. The second about capacity, and the third about the overheads of production.
 
 > 1 C: "CAS-1: CLASSIFICATION · CAS-2: CAPACITY · CAS-3: PRODUCTION OVERHEADS"
 
-N090 · The fourth is about the cost of production, the sixth about material, and the seventh about employees.
+N092 · The fourth is about the cost of production, the sixth about material, and the seventh about employees.
 
 > 1 C: "CAS-4: COST OF PRODUCTION · CAS-6: MATERIAL · CAS-7: EMPLOYEES"
 
-N091 · Number twenty-four is about revenue in the cost statements, and the newest about the value of the stock.
+N093 · Number twenty-four is about revenue in the cost statements, and the newest about the value of the stock.
 
 > 1 C: "CAS-24: REVENUE in cost statements · CAS-25: INVENTORY"
 
-N092 · Which standard is about the classification of costs?
+N094 · Which standard is about the classification of costs?
 
 > 1 C: "CLASSIFICATION OF COST: CAS-?" · H: 6 s
 
-N093 · Number one.
+N095 · Number one.
 
 > 1 C: "CAS-1"
 
 ## Lalgudi, Korayar Bank
 
-N094 · Now let us test you in Lalgudi, among the banana fields. At Korayar Bank, Kaleel has the papers of three borrowers, and Karpagam asks him, faster and faster.
+N096 · Now let us test you in Lalgudi, among the banana fields. At Korayar Bank, Kaleel has the papers of three borrowers, and Karpagam asks him, faster and faster.
 
 > 1 C: "Korayar Bank, Lalgudi"
 
-N095 · A maker of banana chips has bananas for eighty thousand, wages for frying of thirty thousand, and rent of ten thousand. The prime cost?
+N097 · A maker of banana chips has bananas for eighty thousand, wages for frying of thirty thousand, and rent of ten thousand. The prime cost?
 
 > 1 C: "BANANAS 80,000 · FRYING WAGES 30,000 · RENT 10,000: PRIME COST?" · H: 13 s
 
-N096 · One lakh ten thousand.
+N098 · One lakh ten thousand.
 
 > 1 C: "Rs 1,10,000"
 
-N097 · A press prints wedding cards, each time different. Which method?
+N099 · A press prints wedding cards, each time different. Which method?
 
 > 1 C: "WEDDING CARDS: METHOD?" · H: 7 s
 
-N098 · Job costing.
+N100 · Job costing.
 
 > 1 C: "JOB COSTING"
 
-N099 · His rent is twelve thousand a month. In May he printed four thousand cards, in June six thousand. The rent per card?
+N101 · His rent is twelve thousand a month. In May he printed four thousand cards, in June six thousand. The rent per card?
 
 > 1 C: "RENT 12,000: 4,000 cards, 6,000 cards: per CARD?" · H: 13 s
 
-N100 · Three rupees in May, two rupees in June.
+N102 · Three rupees in May, two rupees in June.
 
 > 1 C: "Rs 3 → Rs 2"
 
-N101 · And a bus owner wants to know his cost. Per what?
+N103 · And a bus owner wants to know his cost. Per what?
 
 > 1 C: "BUS: COST UNIT?" · H: 8 s
 
-N102 · Per passenger-kilometre.
+N104 · Per passenger-kilometre.
 
 > 1 C: "PASSENGER-KILOMETRE"
 
 ## Five questions, the way the paper asks them
 
-N103 · Karpagam lets him breathe, and we take five questions, the way the paper asks them. First. What makes up the prime cost?
+N105 · Karpagam lets him breathe, and we take five questions, the way the paper asks them. First. What makes up the prime cost?
 
 > 1 C: "1. PRIME COST = ?" · H: 9 s
 
-N104 · Direct material, direct labour and direct expenses.
+N106 · Direct material, direct labour and direct expenses.
 
 > 1 C: "DIRECT MATERIAL + LABOUR + EXPENSES"
 
-N105 · Second. A place, person or machine for which costs are collected. What is it?
+N107 · Second. A place, person or machine for which costs are collected. What is it?
 
 > 1 C: "2. PLACE, PERSON, MACHINE for costs: ?" · H: 7 s
 
-N106 · A cost centre.
+N108 · A cost centre.
 
 > 1 C: "COST CENTRE"
 
-N107 · Third. Which method suits an oil refinery?
+N109 · Third. Which method suits an oil refinery?
 
 > 1 C: "3. OIL REFINERY: ?" · H: 6 s
 
-N108 · Process costing.
+N110 · Process costing.
 
 > 1 C: "PROCESS COSTING"
 
-N109 · Fourth. The benefit that you give up. Which cost?
+N111 · Fourth. The benefit that you give up. Which cost?
 
 > 1 C: "4. BENEFIT given up: ?" · H: 6 s
 
-N110 · Opportunity cost.
+N112 · Opportunity cost.
 
 > 1 C: "OPPORTUNITY COST"
 
-N111 · Fifth. Who issues the cost accounting standards?
+N113 · Fifth. Who issues the cost accounting standards?
 
 > 1 C: "5. CAS: issued by ?" · H: 6 s
 
-N112 · I-C-M-A-I.
+N114 · I-C-M-A-I.
 
 > 1 C: "ICMAI"
 
 ## From memory
 
-N113 · The jar stands before you again.
+N115 · The jar stands before you again.
 
 > 1 M: DIRECT → PRIME COST · INDIRECT → OVERHEADS: factory, office, selling → FIXED: per unit falls · VARIABLE: per unit same → SUNK no, OPPORTUNITY yes → COST CENTRE, COST UNIT → METHODS: JOB · BATCH · CONTRACT · UNIT · PROCESS · SERVICE · MULTIPLE → ABC: cost drivers
 
-N114 · Name the method for a printer, for tablets, for a bridge, and for sugar. What are they?
+N116 · Name the method for a printer, for tablets, for a bridge, and for sugar. What are they?
 
 > 1 C: "PRINTER · TABLETS · BRIDGE · SUGAR = ?" · H: 14 s
 
-N115 · Job, batch, contract, process.
+N117 · Job, batch, contract, process.
 
 > 1 C: "JOB · BATCH · CONTRACT · PROCESS"
 
-N116 · What happens to fixed and to variable cost per piece when more is made?
+N118 · What happens to fixed and to variable cost per piece when more is made?
 
 > 1 C: "more OUTPUT: FIXED per unit? VARIABLE per unit?" · H: 10 s
 
-N117 · The fixed one falls, and the variable one stays.
+N119 · The fixed one falls, and the variable one stays.
 
 > 1 C: "FALLS · STAYS"
 
-N118 · A letter lies on Sankari's table. A hotel wants five hundred small jars with its own label, for a wedding. What should she ask for one?
+N120 · A letter lies on Sankari's table. A hotel wants five hundred small jars with its own label, for a wedding. What should she ask for one?
 
 > 1 C: "HOTEL: 500 small JARS: PRICE?"
 
-N119 · Now she can count it.
+N121 · Now she can count it.
 
 > 1 C: "next: UNIT, JOB and BATCH costing"

@@ -18,7 +18,9 @@ Watching the stock market is not among them. That is the job of SEBI. || TRAP: r
 The man behind this idea is Keynes. An option says Pigou. That is false. || JOHN MAYNARD KEYNES (not Pigou)
 Suppose business is weak, and shops are empty. The government builds a road, or takes less tax. So people have money and buy. || WEAK BUSINESS → spend MORE, tax LESS
 This is an expansionary policy, and on the investment-saving graph, the I-S curve shifts to the right. || EXPANSIONARY · IS line → RIGHT
+Output goes up, and with it the interest rate, because the government borrows too. || → OUTPUT ↑ · INTEREST RATE ↑
 If everything is too hot and prices run, it does the opposite. It spends less or takes more tax. This is contractionary, and the line moves to the left. || PRICES TOO HIGH → spend LESS, tax MORE: CONTRACTIONARY · IS line ← LEFT
+Then output and the interest rate both go down. || → OUTPUT ↓ · INTEREST RATE ↓
 Some things work without any new law. If you earn more, you pay a higher rate of tax. In a bad year you pay less. || PROGRESSIVE INCOME TAX: works by itself
 These are automatic stabilisers. They soften the ups and downs. || AUTOMATIC STABILISERS
 There are two kinds of tax. Income tax is direct. You pay it yourself, and you cannot pass it on. || DIRECT TAX: income tax, company tax · cannot be passed on
@@ -73,6 +75,7 @@ First, look not only at one year, but at the whole mountain of debt. Forty per c
 Second, in a war or a disaster the government may go off the path, but only by half a per cent. This is the escape clause. || 2. ESCAPE CLAUSE: up to 0.5% of GDP
 And third, independent experts should watch it, a fiscal council. This one has not been set up until today. || 3. FISCAL COUNCIL: recommended, NOT created
 In twenty eighteen the debt goal and the escape clause came into the law. || 2018: debt goal and escape clause in the ACT
+The law itself is from August two thousand three, and it works since July two thousand four. || FRBM ACT: August 2003, in force 5 JULY 2004
 And where are we today? The centre's debt is planned at fifty-five point six per cent of the GDP this year, so the goal of forty per cent is still far away. || TODAY: centre's debt 55.6% of GDP
 Which fiscal deficit does the law want? || FRBM: fiscal deficit target? || 6
 Three per cent of the GDP. || 3% of GDP

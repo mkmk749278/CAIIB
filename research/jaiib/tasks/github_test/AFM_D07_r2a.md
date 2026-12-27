@@ -130,6 +130,8 @@ And a special rate of forty per cent, for luxury and for things that harm people
 
 Tobacco and pan masala did not change on that day. They were left for a later date.
 
+Cigarettes and bidis belong to them.
+
 Bank charges, for a transfer or for a loan file, have the standard rate.
 
 Which two rates have disappeared? (pause 8 seconds)

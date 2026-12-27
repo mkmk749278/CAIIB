@@ -124,6 +124,8 @@ The second is for companies with Ind A-S. There the assets come first. And the t
 
 All of them vertical. A balance sheet with a left and a right side is not allowed for a company.
 
+And all assets fall under two heads only, non-current and current.
+
 At the bottom of the profit and loss there is one part more in Ind A-S. Gains that nobody has cashed yet, for example land that was valued higher. Other comprehensive income.
 
 It goes into the owners' money, but it does not count for the earnings per share.
@@ -148,6 +150,8 @@ One hundred and ten is the family again, consolidation. The test is control, and
 
 You have power over the other firm. Your gain depends on how it does. And you can use the power to change that gain.
 
+The old A-S twenty-one was simpler. More than half of the votes, or control of the board.
+
 One hundred and three is buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year. It is tested.
 
 In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill was written off within five years.
@@ -159,6 +163,12 @@ And every year the company looks again at useful life and method.
 Forty is investment property, a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes.
 
 One hundred and thirteen says what fair value is. The price that you would get if you sold it, today, in the market.
+
+The costs of selling are not taken off. And there are three levels. A price from the market, a price drawn from similar things, and, if nothing else is there, the company's own estimate.
+
+It is used for things and for papers alike, whenever another standard asks for fair value.
+
+And its neighbour one hundred and seven wants to know about the papers. How important are loans and shares for this company, and what can go wrong with them? The borrower, the cash, the market.
 
 Seven has the cash flow. Twenty-nine is for countries where prices run wild, hyperinflation.
 

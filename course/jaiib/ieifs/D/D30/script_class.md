@@ -98,7 +98,7 @@ N021 · The trustees choose the cook, and they look over her shoulder all the ti
 
 > 1 C: "Trustees APPOINT and SUPERVISE the AMC"
 
-N022 · And there are two helpers. The papers do not lie with the cook, but with the custodian.
+N022 · And there are two helpers. The actual securities, the shares and bonds, do not stay with the cook, they stay with the custodian.
 
 > 1 C: "CUSTODIAN: keeps the securities safe"
 
@@ -156,7 +156,7 @@ N035 · In ninety-three the private ones, first Kothari Pioneer. And SEBI wrote 
 
 > 1 C: "PHASE 3, from 1993: PRIVATE funds · KOTHARI PIONEER · SEBI rules"
 
-N036 · In two thousand three UTI was cut in two.
+N036 · In two thousand three, UTI was split into two separate parts.
 
 > 1 C: "PHASE 4, from 2003: UTI split in two"
 
@@ -206,7 +206,7 @@ N047 · Two more things protect Asif. If he wants his money back, he must have i
 
 > 1 C: "MONEY BACK: within 3 WORKING DAYS"
 
-N048 · And if the fund changes its whole nature, he may leave within thirty days.
+N048 · And if the fund changes its basic nature or rules, he is given thirty days to exit.
 
 > 1 C: "FUND CHANGES its basic nature: 30 DAYS to leave free"
 
@@ -248,7 +248,7 @@ N057 · If a bank wants to run its own mutual fund, it cannot do so inside a ban
 
 > 1 C: "OWN fund: only through a SUBSIDIARY or JOINT VENTURE"
 
-N058 · And what does it bring the country? Small savings go into companies. Funds buy when foreigners sell. And they vote at the meetings of the companies.
+N058 · And how do mutual funds help the country? They channel small savings into companies, buy in the market when foreign investors sell, and vote at company meetings.
 
 > 1 C: "FOR THE COUNTRY: savings → companies · steadier market · better governance"
 
@@ -298,7 +298,7 @@ N069 · A registration number from AMFI.
 
 > 1 C: "ARN"
 
-N070 · On Monday he asks for his money back. There is no holiday. When is it there at the latest?
+N070 · On Monday he asks for his money back, and there is no holiday that week. By which day must the money reach him at the latest?
 
 > 1 C: "Asks on Monday: money at the latest?" · H: 9 s
 

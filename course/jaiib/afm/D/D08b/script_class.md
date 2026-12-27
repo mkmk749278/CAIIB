@@ -188,204 +188,212 @@ N042 · The same applies to a shop or an office that is rented out.
 
 > 1 C: "LEASE of LAND, BUILDING: SERVICE"
 
-N043 · But if the machine will belong to the user after the last payment, as in hire purchase, it is a sale of goods.
+N043 · But a flat that a person rents to live in is free.
+
+> 1 C: "RESIDENTIAL flat for own living: EXEMPT"
+
+N044 · But if the machine will belong to the user after the last payment, as in hire purchase, it is a sale of goods.
 
 > 1 C: "title passes at the END: HIRE PURCHASE: supply of GOODS"
 
-N044 · Renting out an office. Goods or services?
+N045 · Renting out an office. Goods or services?
 
 > 1 C: "OFFICE on RENT: GOODS or SERVICES?" · H: 7 s
 
-N045 · Services.
+N046 · Services.
 
 > 1 C: "SERVICES"
 
 ## Two old friends
 
-N046 · You know both of them from the income tax. Tax deducted by the payer, and tax collected by the seller. In GST there are both once more, but with other numbers.
+N047 · You know both of them from the income tax. Tax deducted by the payer, and tax collected by the seller. In GST there are both once more, but with other numbers.
 
 > 1 C: "TDS and TCS in GST too"
 
-N047 · The TDS is deducted by government offices, when they pay for a contract above two lakh fifty thousand rupees.
+N048 · The TDS is deducted by government offices, when they pay for a contract above two lakh fifty thousand rupees.
 
 > 1 C: "GST TDS: GOVERNMENT offices · CONTRACT above Rs 2,50,000 (without GST)"
 
-N048 · Two per cent in all. One for the Centre, and one for the State.
+N049 · Two per cent in all. One for the Centre, and one for the State.
 
 > 1 C: "2% = 1% CGST + 1% SGST"
 
-N049 · And TCS is collected by large online marketplaces, called e-commerce operators. They keep it back from the sellers on their platform.
+N050 · And TCS is collected by large online marketplaces, called e-commerce operators. They keep it back from the sellers on their platform.
 
 > 1 C: "GST TCS: E-COMMERCE OPERATORS"
 
-N050 · Today that is half a per cent. Until July twenty twenty-four it was one.
+N051 · Today that is half a per cent. Until July twenty twenty-four it was one.
 
 > 1 C: "0.5% (old: 1%, until 9 July 2024)"
 
-N051 · Its form is G-S-T-R eight, by the tenth of the next month.
+N052 · Its form is G-S-T-R eight, by the tenth of the next month.
 
 > 1 C: "GSTR-8, 10th of the next MONTH"
 
-N052 · Sankari sells pickle for eighty thousand rupees on such a platform in one month. How much does it keep back?
+N053 · Sankari sells pickle for eighty thousand rupees on such a platform in one month. How much does it keep back?
 
 > 1 C: "SALES on a PLATFORM 80,000: TCS?" · H: 9 s
 
-N053 · Four hundred rupees.
+N054 · Four hundred rupees.
 
 > 1 C: "0.5% = Rs 400"
 
-N054 · Who deducts TDS in GST, a government office or an online market place?
+N055 · Who deducts TDS in GST, a government office or an online market place?
 
 > 1 C: "GST TDS: who?" · H: 6 s
 
-N055 · The government office.
+N056 · The government office.
 
 > 1 C: "GOVERNMENT OFFICE"
 
 ## Mistakes and crimes
 
-N056 · And now the unpleasant part. Somebody has paid too little. Was it a mistake, or did he do it on purpose?
+N057 · And now the unpleasant part. Somebody has paid too little. Was it a mistake, or did he do it on purpose?
 
 > 1 C: "too LITTLE paid: MISTAKE or FRAUD?"
 
-N057 · For a mistake the penalty is ten per cent of the tax, but at least ten thousand rupees.
+N058 · For a mistake the penalty is ten per cent of the tax, but at least ten thousand rupees.
 
 > 1 C: "no FRAUD: 10% of the TAX or Rs 10,000, whichever is HIGHER"
 
-N058 · For fraud it is the whole tax once again.
+N059 · And whoever only pays late pays the interest that you know from the last class, eighteen per cent a year, on the part that he owes in cash.
+
+> 1 C: "LATE PAYMENT of GST: INTEREST 18% a year on the net cash tax, section 50"
+
+N060 · For fraud it is the whole tax once again.
 
 > 1 C: "FRAUD: 100% of the TAX"
 
-N059 · And with really large sums there is prison. Above one crore up to one year. Above two crore up to three. Above five crore up to five years.
+N061 · And with really large sums there is prison. Above one crore up to one year. Above two crore up to three. Above five crore up to five years.
 
 > 1 C: "PRISON: > 1 CRORE: 1 YEAR · > 2: 3 YEARS · > 5: 5 YEARS"
 
-N060 · And for a breach that no other rule names, up to twenty-five thousand rupees.
+N062 · And for a breach that no other rule names, up to twenty-five thousand rupees.
 
 > 1 C: "no special rule: up to Rs 25,000"
 
-N061 · An honest shop has paid sixty thousand too little. How much penalty?
+N063 · An honest shop has paid sixty thousand too little. How much penalty?
 
 > 1 C: "MISTAKE, TAX 60,000: PENALTY?" · H: 11 s
 
-N062 · Ten thousand rupees. Ten per cent would only be six thousand.
+N064 · Ten thousand rupees. Ten per cent would only be six thousand.
 
 > 1 C: "6,000 < Rs 10,000"
 
-N063 · And the same sixty thousand with false bills?
+N065 · And the same sixty thousand with false bills?
 
 > 1 C: "FRAUD, TAX 60,000: ?" · H: 7 s
 
-N064 · Sixty thousand.
+N066 · Sixty thousand.
 
 > 1 C: "Rs 60,000"
 
 ## Annur, Walajah Bank
 
-N065 · Now let us test you in Annur, north of Coimbatore. At Walajah Bank the auditor is visiting the branch, and Udayar and Rosalind answer in turns.
+N067 · Now let us test you in Annur, north of Coimbatore. At Walajah Bank the auditor is visiting the branch, and Udayar and Rosalind answer in turns.
 
 > 1 C: "Walajah Bank, Annur"
 
-N066 · The bank has taken a locker rent of three thousand rupees. How much GST?
+N068 · The bank has taken a locker rent of three thousand rupees. How much GST?
 
 > 1 C: "LOCKER 3,000: GST?" · H: 8 s
 
-N067 · Five hundred and forty rupees.
+N069 · Five hundred and forty rupees.
 
 > 1 C: "18% = Rs 540"
 
-N068 · A spinning mill buys cotton from a farmer. Who sends the GST?
+N070 · A spinning mill buys cotton from a farmer. Who sends the GST?
 
 > 1 C: "COTTON from a FARMER: who pays GST?" · H: 7 s
 
-N069 · The mill.
+N071 · The mill.
 
 > 1 C: "the MILL"
 
-N070 · The bank has bought computers with forty thousand rupees of GST. How much credit, with the simple rule?
+N072 · The bank has bought computers with forty thousand rupees of GST. How much credit, with the simple rule?
 
 > 1 C: "ITC 40,000, 50% OPTION: ?" · H: 8 s
 
-N071 · Twenty thousand.
+N073 · Twenty thousand.
 
 > 1 C: "Rs 20,000"
 
-N072 · Somebody has cheated the State of six crore. How long may he go to prison?
+N074 · Somebody has cheated the State of six crore. How long may he go to prison?
 
 > 1 C: "FRAUD Rs 6 CRORE: PRISON up to ?" · H: 8 s
 
-N073 · Up to five years.
+N075 · Up to five years.
 
 > 1 C: "5 YEARS"
 
 ## Five questions, the way the paper asks them
 
-N074 · The auditor closes his bag, and we take five questions, the way the paper asks them. First. The GST rate on a loan processing fee?
+N076 · The auditor closes his bag, and we take five questions, the way the paper asks them. First. The GST rate on a loan processing fee?
 
 > 1 C: "1. PROCESSING FEE: RATE?" · H: 6 s
 
-N075 · Eighteen per cent.
+N077 · Eighteen per cent.
 
 > 1 C: "18%"
 
-N076 · Second. Who pays under reverse charge?
+N078 · Second. Who pays under reverse charge?
 
 > 1 C: "2. REVERSE CHARGE: who?" · H: 6 s
 
-N077 · The one who receives the goods or the service.
+N079 · The one who receives the goods or the service.
 
 > 1 C: "the RECIPIENT"
 
-N078 · Third. Who collects TCS under GST?
+N080 · Third. Who collects TCS under GST?
 
 > 1 C: "3. GST TCS: who?" · H: 6 s
 
-N079 · E-commerce operators.
+N081 · E-commerce operators.
 
 > 1 C: "E-COMMERCE OPERATORS"
 
-N080 · Fourth. How is the place of supply of a banking service decided?
+N082 · Fourth. How is the place of supply of a banking service decided?
 
 > 1 C: "4. BANK: PLACE OF SUPPLY?" · H: 8 s
 
-N081 · By the customer's address in the records of the bank.
+N083 · By the customer's address in the records of the bank.
 
 > 1 C: "CUSTOMER'S ADDRESS on record"
 
-N082 · Fifth. The penalty for fraud?
+N084 · Fifth. The penalty for fraud?
 
 > 1 C: "5. FRAUD: PENALTY?" · H: 6 s
 
-N083 · One hundred per cent of the tax.
+N085 · One hundred per cent of the tax.
 
 > 1 C: "100%"
 
 ## From memory
 
-N084 · Put the loan statement beside the penalty list.
+N086 · Put the loan statement beside the penalty list.
 
 > 1 M: BANK: INTEREST free · FEES and CARD interest 18% → PLACE: customer's address → REVERSE CHARGE: buyer pays, in cash → ITC: 50%, own branches 100% → LEASE: service · HIRE PURCHASE: goods → TDS: government, 2% · TCS: platforms, 0.5% → 10% or 100%, PRISON up to 5 years
 
-N085 · Why does a bank get only half of its credit?
+N087 · Why does a bank get only half of its credit?
 
 > 1 C: "why only 50% ITC?" · H: 11 s
 
-N086 · Because most of its income is interest, and interest is free of GST.
+N088 · Because most of its income is interest, and interest is free of GST.
 
 > 1 C: "INTEREST is EXEMPT"
 
-N087 · What does reverse charge mean, and how must it be paid?
+N089 · What does reverse charge mean, and how must it be paid?
 
 > 1 C: "REVERSE CHARGE = ?" · H: 11 s
 
-N088 · The buyer pays the tax instead of the seller, and in cash.
+N090 · The buyer pays the tax instead of the seller, and in cash.
 
 > 1 C: "BUYER pays, in CASH"
 
-N089 · Sankari has her taxes in order now. She counts her jars, one hundred and twenty a week. And then Thenmozhi asks a harmless question. What does one jar really cost you?
+N091 · Sankari has her taxes in order now. She counts her jars, one hundred and twenty a week. And then Thenmozhi asks a harmless question. What does one jar really cost you?
 
 > 1 C: "1 JAR: what does it COST?"
 
-N090 · Sankari opens her mouth, and shuts it again.
+N092 · Sankari opens her mouth, and shuts it again.
 
 > 1 C: "next: COSTING"

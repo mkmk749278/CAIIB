@@ -18,7 +18,7 @@ N002 · The first bank in India was the Bank of Hindustan, in seventeen seventy.
 
 > 1 C: "FIRST BANK: BANK OF HINDUSTAN, 1770"
 
-N003 · And the government took fourteen banks in sixty-nine and six more in eighty, so that they lend to farmers and small people too.
+N003 · And the government took over fourteen banks in sixty-nine and six more in eighty, so that they would lend to farmers and small borrowers too.
 
 > 1 C: "NATIONALISED: 14 in 1969 · 6 in 1980"
 
@@ -56,7 +56,7 @@ N011 · Bank of Hindustan.
 
 > 1 C: "BANK OF HINDUSTAN, 1770"
 
-N012 · Which old bank was the first that belonged to Indians?
+N012 · Which old bank was the first that belonged fully to Indians?
 
 > 1 C: "First Indian-owned bank?" · H: 6 s
 
@@ -394,6 +394,6 @@ N092 · Twelve banks belong to the government. But there are private banks, fore
 
 > 1 C: "Which other kinds of bank are there?"
 
-N093 · Who owns a village bank, a regional rural bank? Three owners it has, and the shares are asked every time. Leave the empty glasses on the table, or he will be offended.
+N093 · Who owns a village bank, a regional rural bank? It has three owners, and their exact shares are asked every time. Leave the empty glasses on the table, or he will be offended.
 
 > 1 C: "Regional rural bank: which three owners? How much each?"

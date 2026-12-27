@@ -48,6 +48,8 @@ The notes in the box, of course, and the money in the current account.
 
 But companies also park money for a few weeks, in a treasury bill for example. It is as good as cash. A cash equivalent.
 
+The report must say what is inside, so much cash, so much in such papers, and it must agree with the balance sheet. Under Ind A-S seven even a bank overdraft that can be called back any day may count here.
+
 It must quickly turn into a known amount, and its value may hardly change. And it runs three months or less.
 
 Three months counted from when? From the day on which you bought it, not from the balance sheet.

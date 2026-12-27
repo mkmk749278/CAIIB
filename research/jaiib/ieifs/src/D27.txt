@@ -14,11 +14,11 @@ Mr Lakhera wants to put in his pension money. Can he trust the letters? To say t
 ## What is a rating?
 A rating is an opinion. Somebody independent says how safe it is that you get your interest and your money back in time. || CREDIT RATING: an independent OPINION on timely payment of INTEREST and PRINCIPAL
 The words in the exam are degree of safety. They mean just this, repayment in time. || DEGREE OF SAFETY = timely repayment
-And now what it is not. It is no advice to buy. || NOT advice to buy, sell or hold
+And now what it is not. It is not advice to buy. || NOT advice to buy, sell or hold
 It does not say whether the price of the bond will fall. And nobody has audited the books for it. || NOT about price · NOT an audit
 So Mr Lakhera must still think for himself. Does it suit me, and do I need the money earlier? || The investor must still DECIDE for himself
 What is rated? Bonds, debentures, commercial paper, certificates of deposit. And also companies, cities, and whole countries. || RATED: bonds · debentures · commercial paper · certificates of deposit · companies · cities · countries
-Not rated is your savings account. Nor a loan from one company to another, the inter-corporate deposit. || NOT RATED: savings account · INTER-CORPORATE DEPOSIT
+What is not rated? Your savings account, and a loan from one company to another, called an inter-corporate deposit. || NOT RATED: savings account · INTER-CORPORATE DEPOSIT
 And the bonds of our own government in rupees are not rated either. The State itself stands behind them. || Government of India bonds in rupees: NOT rated
 If the letters are for one bond, it is an instrument rating. If they are for the whole company, it is an issuer rating. || INSTRUMENT RATING: one bond · ISSUER RATING: the whole company
 A rating saves the investor all work of his own. Is that true? || "With a rating, no analysis is needed": true? || 7
@@ -64,7 +64,7 @@ Until it is repaid. || until MATURITY
 ## For whom is it good?
 Now, who benefits from credit ratings? First, investors like Mr Lakhera, he cannot read a two-hundred-page balance sheet, yet he can read three letters. || INVESTOR: easy to read · saves research · compares
 For the company. Good letters mean lower interest, and buyers who have never heard of it. || COMPANY: LOWER interest · more buyers · good name
-And for banks, a good rating lowers the risk weight of the loan, so the bank has to keep less capital. || BANK: rating decides the RISK WEIGHT → capital
+And for banks, a good rating lowers the loan's risk weight, how risky it counts as, so the bank has to keep less capital aside. || BANK: rating decides the RISK WEIGHT → capital
 Pension funds and insurers may buy only what is at least of investment grade. What that is, we see tomorrow. || PENSION FUNDS, INSURERS: only good ratings
 All of this makes the market more open. One side knew everything, and the other nothing. The rating stands between them. || Bridges the gap: company KNOWS ↔ investor does NOT
 A company improves from single A to double A. Does it pay more or less interest on its next bond? || Better rating: interest up or down? || 7
@@ -82,7 +82,7 @@ No. || NO
 A company pays ten per cent. With better letters it would pay nine and a half on two hundred crore. How much does it save in a year? || Rs 200 crore × 0.5% = ? || 14
 One crore. || Rs 1 CRORE a year
 ## Five questions, the way the paper asks them
-The goods train is passing, so I speak up. First. In which year was CRISIL founded? || 1. CRISIL: year? || 6
+The goods train is passing, so I will speak up. First. In which year was CRISIL founded? || 1. CRISIL: year? || 6
 Nineteen eighty-seven. || 1987
 Second. Which institution founded CARE? || 2. CARE: founded by? || 6
 IDBI. || IDBI
@@ -97,5 +97,5 @@ Turn your back to the poster. What is a rating, in one sentence? || M: RATING = 
 An independent opinion whether interest and principal will be paid in time. || OPINION on TIMELY PAYMENT
 And which three agencies come from which three institutions? || CRISIL · ICRA · CARE: founders? || 11
 CRISIL from ICICI and UTI, ICRA from IFCI, CARE from IDBI. || ICICI, UTI · IFCI · IDBI
-Mr Lakhera asks a very good thing. Double A plus is good, he understands. But is there something above it? And from which letter on should he keep away? || What is above AA+? Where does it become dangerous?
+Mr Lakhera asks a very good question. Double A plus is good, he understands, but is there something above it, and from which letter should he stay away? || What is above AA+? Where does it become dangerous?
 And how do they find these letters, does somebody throw dice? His train is here, so hold his bag, Deshraj. || How are the letters found?
