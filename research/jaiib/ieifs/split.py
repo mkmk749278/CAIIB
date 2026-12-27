@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""split.py: writes course_plan.csv (103 classes) and plan_split.csv (fact and question ids of the oversized sub-topics, each given to one class by its words). Run again after new questions or facts."""
+"""split.py: writes course_plan.csv (104 classes) and plan_split.csv (fact and question ids of the oversized sub-topics, each given to one class by its words). Run again after new questions or facts."""
 import collections, csv, re
 from pathlib import Path
 D = Path(__file__).parent; rd = lambda p: list(csv.DictReader((D / p).open()))
@@ -65,8 +65,9 @@ C17|What an NBFC is, and its many kinds|C6.1 C6.2 C6.3 C6.4 C6.5 C6.7
 C18|How RBI watches NBFCs: owned funds, four layers, fair practice|C6.6 C6.8 C6.9 C6.10 C6.11 C6.12
 C19|How insurance grew in India|C7.1 C7.2 C7.3 C7.4 C7.5
 C20|Insurance laws, agents, reinsurance and the e-account|C7.6 C7.7 C7.8 C7.9
-C21|RBI, SEBI, IRDAI, PFRDA: who watches whom|C8.1 C8.2 C8.3 C8.4 C8.5
-C22|Bad banks and the EASE reforms|C9.1 C9.5
+C21|Why money needs a watchman, and RBI's many jobs|C8.1 C8.2
+C22|SEBI, IRDAI and PFRDA: who watches whom|C8.3 C8.4 C8.5
+C23|Bad banks and the EASE reforms|C9.1 C9.5
 D01|What a financial market is for|D1.1 D1.2 D1.3 D1.4 D1.5
 D02|Call, notice, term, repo and TREPS|D2.1 D2.2 D2.6 D2.7 D2.9
 D03|Treasury bills, CDs, commercial paper and bill rediscounting|D2.3 D2.4 D2.5 D2.8
