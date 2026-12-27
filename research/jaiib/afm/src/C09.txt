@@ -31,6 +31,7 @@ If the time is in days, you divide by three hundred and sixty-five. || DAYS ÷ 3
 You try one. Twenty-four thousand rupees, at eight per cent simple interest, for nine months. How much interest? || Rs 24,000 · 8% · 9 months: INTEREST? || 15
 One thousand four hundred and forty rupees. A whole year would be one thousand nine hundred and twenty, and nine months are three quarters of it. || 1,920 × 9 ÷ 12 = Rs 1,440
 You can also turn the formula round. If the rate is missing, take the interest times a hundred, and divide by principal times years. || RATE = INTEREST × 100 ÷ (P × T)
+And if the principal or the years are missing, it is the same. Interest times a hundred, divided by the two that you know. || P = INTEREST × 100 ÷ (R × T) · T = INTEREST × 100 ÷ (P × R)
 Isakki's sister put twenty thousand rupees away, and after three years she had got four thousand eight hundred as simple interest. That is one thousand six hundred a year on twenty thousand. || 4,800 ÷ 3 = 1,600 a year ÷ 20,000 = 8%
 So the rate was eight per cent. || RATE = 8%
 Sometimes one account has two rates. A bank may pay one rate on the first lakh of a savings account, and a higher one on the rest. That is differential interest. || DIFFERENTIAL INTEREST: different rates for different SLABS
@@ -44,6 +45,8 @@ Zakira shows it to Sankari with a small amount. Ten thousand rupees at ten per c
 After one year eleven thousand. After two years twelve thousand one hundred. After three years thirteen thousand three hundred and ten. || 11,000 → 12,100 → 13,310
 With simple interest it would be thirteen thousand. The three hundred and ten more is interest on interest. || SIMPLE: 13,000 · COMPOUND: 13,310 → + 310
 So the two are equal for the first year, and after that compound interest runs ahead. || year 1: EQUAL · after that COMPOUND is higher
+How far ahead after two years? Principal, times the rate, times the rate again. For ten thousand at ten per cent that is one hundred rupees. || 2 YEARS: CI − SI = P × r × r = 10,000 × 0.1 × 0.1 = Rs 100
+Some papers give you the simple interest for four years and the compound interest for another time. Then begin with the simple one. Divide it by four, and you have the interest of one year. || simple interest of 4 YEARS ÷ 4 = interest of YEAR 1 → principal × rate
 On your calculator it is quick. Ten per cent means times one point one. Three years, so one point one times one point one times one point one. That is one point three three one. || 1.1 × 1.1 × 1.1 = 1.331
 Multiply it by the principal, and you have the amount. The formula says, principal times one plus r, to the power of n, where r is the rate written as a decimal, like zero point one for ten per cent. || AMOUNT = P × (1 + r)ⁿ
 Now you. Twelve thousand rupees at ten per cent, compounded every year, for three years. What is the amount? || Rs 12,000 · 10% · 3 years, compound: AMOUNT? || 20

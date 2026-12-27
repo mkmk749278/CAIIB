@@ -8,7 +8,7 @@ For Gemini 1. The owner asked for this: requests and answers in GitHub, no Drive
    Gemini, not the scripts. Skip a job whose answer is already on your branch. Commit after every job, not at the end. After every ten jobs, and after the last one, read this page on
    `main` again: new jobs are added all the time, often at the front. Go on by yourself, without asking, until every job on the page has an answer.
 
-   `AFM_COVER_X16`, `AFM_COVER_X20`, `AFM_COVER_X23`, `AFM_COVER_X25`, `AFM_COVER_X27`, `AFM_COVER_X29`, `AFM_COVER_X31`, `AFM_COVER_Y03`,
+   `AFM_COVER_X11`, `AFM_COVER_X18`, `AFM_COVER_X22`, `AFM_COVER_X25`, `AFM_COVER_X27`, `AFM_COVER_X29`, `AFM_COVER_X31`, `AFM_COVER_Y03`,
    `IEIFS_COVER_X51`, `IEIFS_COVER_X53`, `IEIFS_COVER_X55`, `IEIFS_COVER_X57`, `IEIFS_COVER_X59`, `IEIFS_COVER_Y07`, `IEIFS_B18_r5a`, `IEIFS_C08_r5a`,
    `IEIFS_A03_r4a`, `IEIFS_A21_r4a`, `IEIFS_C01_r4a`, `IEIFS_C03_r4a`, `IEIFS_C09_r4a`, `IEIFS_C18_r4a`, `IEIFS_A14_r3a`, `IEIFS_A20_r3a`,
    `IEIFS_C02_r3a`, `IEIFS_C17_r3a`, `IEIFS_C19_r3a`, `IEIFS_C20_r3a`, `IEIFS_C22_r3a`, `IEIFS_D06_r3a`, `IEIFS_D09_r3a`, `IEIFS_D13_r3a`,

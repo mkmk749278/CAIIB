@@ -128,6 +128,8 @@ Times ten thousand, twenty-four thousand eight hundred and sixty-nine rupees. Th
 
 This factor, two point four eight seven, is the present value factor of an annuity. It is always smaller than the number of years.
 
+For a single sum you use the small factor of one year only. For a row of equal payments, you use this one, which is all the small factors added up.
+
 And if the rate goes up, it gets smaller. Money that comes later is then worth less.
 
 Often the paper gives you the factor. Then it is only one multiplication.

@@ -61,6 +61,7 @@ Divide. How many times the earnings has he paid? || 80 ÷ 5 = ? || 7
 Sixteen times. The price-earnings ratio. || PRICE-EARNINGS RATIO (P/E) = MARKET PRICE ÷ EPS = 16
 If nothing changes, he waits sixteen years until the share has earned its price. People pay so much only if they believe that it will grow. || a HIGH P/E: hope of GROWTH
 Or the earnings are very low just this year. Then the ratio is high too, and it is no good news. || … or the EPS is very LOW this year
+Turn the ratio over, earnings divided by price, and you have the earnings yield. || EARNINGS YIELD = EPS ÷ PRICE, the P/E turned over
 Price seventy, earnings eight. The ratio? || 70 ÷ 8 = ? || 8
 Eight point seven five. || 8.75 times
 Now let us work backwards. The ratio is fifteen, and the earnings are twenty rupees. What does the share cost? || P/E 15 · EPS Rs 20: PRICE? || 8

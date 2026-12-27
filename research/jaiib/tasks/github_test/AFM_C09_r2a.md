@@ -80,6 +80,8 @@ One thousand four hundred and forty rupees. A whole year would be one thousand n
 
 You can also turn the formula round. If the rate is missing, take the interest times a hundred, and divide by principal times years.
 
+And if the principal or the years are missing, it is the same. Interest times a hundred, divided by the two that you know.
+
 Isakki's sister put twenty thousand rupees away, and after three years she had got four thousand eight hundred as simple interest. That is one thousand six hundred a year on twenty thousand.
 
 So the rate was eight per cent.
@@ -103,6 +105,10 @@ After one year eleven thousand. After two years twelve thousand one hundred. Aft
 With simple interest it would be thirteen thousand. The three hundred and ten more is interest on interest.
 
 So the two are equal for the first year, and after that compound interest runs ahead.
+
+How far ahead after two years? Principal, times the rate, times the rate again. For ten thousand at ten per cent that is one hundred rupees.
+
+Some papers give you the simple interest for four years and the compound interest for another time. Then begin with the simple one. Divide it by four, and you have the interest of one year.
 
 On your calculator it is quick. Ten per cent means times one point one. Three years, so one point one times one point one times one point one. That is one point three three one.
 
