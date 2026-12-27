@@ -36,7 +36,7 @@ N006 · On that day he brings the dollars and gets eighty-four sixty, whatever t
 
 > 1 C: "FORWARD: price fixed TODAY, exchange LATER, BOTH are bound"
 
-N007 · It is made between him and the bank, to measure. Any amount, any date.
+N007 · It is customised between him and the bank, tailor-made for any amount and any date.
 
 > 1 C: "OVER THE COUNTER · any AMOUNT, any DATE"
 
@@ -148,7 +148,7 @@ N033 · Two, a buyer and a seller.
 
 ## The future
 
-N034 · Now the brother of the forward, who lives on the exchange.
+N034 · Now meet the future, the brother of the forward, who lives on the exchange.
 
 > 1 C: "FUTURE: on an EXCHANGE"
 
@@ -184,7 +184,7 @@ N042 · For half a year this is three and a half per cent here, and two and a ha
 
 > 1 C: "Half a year: 3.5% and 2.5%"
 
-N043 · Eighty-four, multiply by one point zero three five, divide by one point zero two five. The answer is eighty-four rupees eighty-two.
+N043 · Multiply spot eighty-four by one plus the Indian rate, one point zero three five, and divide by one plus the American rate, one point zero two five. The answer is eighty-four rupees eighty-two.
 
 > 1 C: "84 × 1.035 ÷ 1.025 = Rs 84.82"
 
@@ -218,7 +218,7 @@ N050 · Twelve.
 
 ## The option
 
-N051 · Forward and future bind you. What if you want protection, but also the chance? Then you buy an option.
+N051 · Forward and future bind you. What if you want protection from a loss, but still want the chance to gain if prices move in your favour? Then you buy an option.
 
 > 1 C: "OPTION: protection AND a chance"
 
@@ -312,7 +312,7 @@ N073 · Until the last day you pay a little more than that, because something ca
 
 > 1 C: "PREMIUM = INTRINSIC VALUE + TIME VALUE"
 
-N074 · Now a full sum. You buy a hundred units at one thousand eight hundred, and pay a premium of one hundred for each. Then you sell at two thousand one hundred and fifty.
+N074 · Now a full sum. You buy a call option for a hundred units at a strike price of one thousand eight hundred, paying a premium of one hundred per unit. At expiry the market price is two thousand one hundred and fifty.
 
 > 1 C: "100 units · buy 1,800 · premium 100 · sell 2,150"
 

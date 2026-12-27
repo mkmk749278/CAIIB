@@ -102,7 +102,7 @@ N022 · IDBI followed with a fund in eighty-six.
 
 > 1 C: "1986: IDBI fund"
 
-N023 · And in eighty-eight ICICI and UTI founded a company for technology, T-D-I-C-I. Today it is ICICI Venture.
+N023 · And in nineteen eighty-eight, ICICI and UTI founded T-D-I-C-I, the Technology Development and Information Company of India. Today it is called ICICI Venture.
 
 > 1 C: "1988: TDICI, by ICICI and UTI → today ICICI VENTURE"
 
@@ -144,7 +144,7 @@ N032 · ICICI.
 
 ## How do you recognise it?
 
-N033 · There are five signs. The first is high risk and high return, together.
+N033 · Now, how do you recognise venture capital? There are five clear signs. The first is high risk and high return, together.
 
 > 1 C: "1. HIGH RISK and HIGH RETURN"
 
@@ -206,7 +206,7 @@ N047 · High and high.
 
 ## Step by step
 
-N048 · Nobody gives all the money on the first day. It comes in rounds, and each round has a goal.
+N048 · Now let us see how the money flows in stages. Nobody gives all the money on the first day; it comes in rounds, and each round has a goal.
 
 > 1 C: "Money in ROUNDS, each with a goal"
 
@@ -238,7 +238,7 @@ N055 · And the last months before the public issue are covered by bridge financ
 
 > 1 C: "6. BRIDGE: the last months before the IPO"
 
-N056 · There is a special case. The managers of a firm buy it themselves. That is a management buyout. If managers from outside buy it, it is a buy-in.
+N056 · There is also a special case. When the existing managers of a firm buy it themselves, that is a management buyout. When managers from outside buy it, that is a management buy-in.
 
 > 1 C: "MANAGEMENT BUYOUT: own managers · BUY-IN: managers from outside"
 
@@ -280,7 +280,7 @@ N065 · And how do most deals come in? Somebody recommends them. A lawyer, a pro
 
 > 1 C: "Most common: REFERRAL SYSTEM"
 
-N066 · Second, a quick look. Is it our field, is it our size? Most letters end here.
+N066 · Second is screening, which is a quick first look. Is it our sector, is it our size? Most proposals end here.
 
 > 1 C: "2. SCREENING"
 

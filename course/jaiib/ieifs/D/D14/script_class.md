@@ -160,7 +160,7 @@ N036 · They rise.
 
 ## Two limits for foreign money
 
-N037 · The bank buys and sells dollars all day. In the evening something is always left over, too many dollars or too few. This is an open position.
+N037 · Now let us see how the treasury room protects itself from forex risk. The bank buys and sells dollars all day, and in the evening something is always left over, too many dollars or too few. This is an open position.
 
 > 1 C: "OPEN POSITION: foreign money not yet matched"
 
@@ -168,7 +168,7 @@ N038 · And an open position overnight is a risk. While we sleep, the price can 
 
 > 1 C: "Overnight: the price can move"
 
-N039 · The net overnight open position limit may be at most a quarter of the bank's total capital. Total means tier one and tier two together.
+N039 · The net overnight open position limit, or NOOP, may be at most a quarter of the bank's total capital, that is, core tier one and supplementary tier two capital together.
 
 > 1 C: "NET OVERNIGHT OPEN POSITION LIMIT: at most 25% of TOTAL CAPITAL (Tier 1 + Tier 2)"
 
@@ -184,7 +184,7 @@ N042 · Do not mix them. The open position is a quarter. The gaps are six times.
 
 > 1 C: "25% ↔ 6 TIMES"
 
-N043 · And since March twenty twenty-six there is one more. The open position in rupees against foreign money may be at most a hundred million dollars at the end of the day.
+N043 · And since March twenty twenty-six there is one more cap on top of this: the end-of-day open position in rupees against foreign currencies may be at most a hundred million dollars.
 
 > 1 C: "Open position in RUPEE: at most USD 100 MILLION at day end, since March 2026"
 
@@ -264,7 +264,7 @@ N061 · No, never.
 
 ## How a crisis spreads
 
-N062 · You know the word contagion. But how does the illness really move? There are four ways.
+N062 · Before we wrap up, one last link across markets. You know the word contagion, but how does a crisis actually travel from one market to another? There are four ways.
 
 > 1 C: "CONTAGION: 4 channels"
 
@@ -280,7 +280,7 @@ N065 · Three. A bank fails, and those who lent to it are in trouble too.
 
 > 1 C: "3. COUNTERPARTY fails"
 
-N066 · Four. Fear. Everybody runs because everybody runs, towards gold and dollars.
+N066 · Four. Pure fear, herd panic, where everyone rushes for safety in gold and dollars just because others are running.
 
 > 1 C: "4. HERD behaviour, FLIGHT TO SAFETY"
 

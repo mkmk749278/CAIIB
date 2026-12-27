@@ -1,0 +1,91 @@
+# A13 · "One tin, two purses" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A3.4 (cash book, contra entries, petty cash).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice.
+- Story: Sankari's stall at Kuttalam on a busy evening: Thenmozhi, Ponnusamy, Sankari, helper Esakkiammal. Case: Pachaiyar Commercial Bank, Tiruchendur: Nirosha, Fernandez.
+- Greeting / goodbye: fresh for A13.
+===
+## Opening
+Sit down between the baskets, and mind the tin, please, everything is in it. Notes, coins, two cheques, and a bus ticket. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+It is nine in the evening. Sankari sold a lot, and she does not know any more what was cash and what was cheque. Her helper Esakkiammal has tried to sort it, and now nobody knows. || Cash, cheques, tickets: all in one tin
+We give her one book tonight, the cash book. I said that it is two books at the same time, and you will see why. Then we see one deal that stands on both sides of it. And at the end we put the small money into a tin of its own. || 1. CASH BOOK 2. CONTRA ENTRY 3. PETTY CASH
+## One book that is two books
+In the cash book you write every rupee on the day when it moves. So it is a journal, a book of original entry. || Written day by day → BOOK OF ORIGINAL ENTRY
+But it also has a left side for what comes in, and a right side for what goes out, and a balance at the end. So it is a ledger as well. || Left RECEIPTS, right PAYMENTS, a balance → also a LEDGER
+That is why you need no other page for cash in the ledger. || No separate CASH account in the ledger
+There are three sizes. With one column, it has only cash. || SINGLE column: CASH
+With two, cash and bank. Or cash and discount. || DOUBLE column: CASH + BANK (or CASH + DISCOUNT)
+With three, cash, bank and discount. A column for purchases does not exist in it. || TRIPLE column: CASH + BANK + DISCOUNT · NO purchase column
+The discount here is the one for quick payment. A customer owes five hundred, he pays today, and Sankari lets him off ten rupees. This is a cash discount. || CASH DISCOUNT: for PROMPT payment
+The cash book is a journal, a ledger, or both? || Cash book: journal, ledger, or both? || 6
+Both. || BOTH
+Which three columns does the largest cash book have? || Triple column: which three? || 8
+Cash, bank, discount. || CASH · BANK · DISCOUNT
+What do we call the reward for quick payment? || Reward for prompt payment: called? || 6
+Cash discount. || CASH DISCOUNT
+## How much must be in the tin?
+Now let us count. In the morning there were five thousand rupees. During the day twenty-five thousand came in. || Opening 5,000 + receipts 25,000 = 30,000
+She paid eighteen thousand for goods and wages, and four thousand for a new stove. || Paid 18,000 + stove 4,000 = 22,000
+Thirty minus twenty-two. So eight thousand must be in the tin. || 30,000 − 22,000 = Rs 8,000
+Esakkiammal counts, and it is right. The stove is an asset and no cost, but the cash is gone all the same. || Stove = asset, but the CASH has gone
+Can the tin ever have less than nothing? No, you cannot pay out what you do not have. So cash has a debit balance or none at all. || CASH: DEBIT balance or ZERO, never credit
+With the bank it is different. The bank may let you go below zero, and that is an overdraft. Then the bank column has a credit balance. || BANK column: can be CREDIT = OVERDRAFT
+Karan starts with sixty thousand in cash. He buys a machine for twelve, and goods for ten. He receives eight. He pays Amit ten, and then five for salaries and rent. How much is left, in thousands? || 60 − 12 − 10 + 8 − 10 − 5 (thousands): cash left? || 20
+Sixty and eight are sixty-eight. Out go thirty-seven. Thirty-one thousand are left. || 68 − 37 = Rs 31,000
+Which column can never have a credit balance? || Never a credit balance: which column? || 6
+Cash. || CASH
+## One deal on both sides
+The two cheques have crossed lines on them. Such a cheque can only go through a bank. So where do we write it? Into the bank column. || CROSSED CHEQUE received → BANK column, receipts side
+Tomorrow morning Sankari takes six thousand from the tin and brings it to us. Now look what happens in her book. The cash goes out, the bank gets more. || Rs 6,000 from the tin to the bank: cash OUT, bank IN
+Both are in the same book, one on the left and one on the right. This is called a contra entry, and there is a small C beside it. || CONTRA ENTRY: BOTH cash and bank columns, marked C
+You post it nowhere else, because both sides are already here. || NO further posting
+It is the same if she takes money out of the bank for the shop. || Cash from the bank for the OFFICE: CONTRA
+But if she takes it out for a saree? Then the money never reaches the tin. That is drawings, and it is not contra. || Cash from the bank for PERSONAL use: DRAWINGS, NOT contra
+What is an entry called that touches cash and bank at the same time? || Cash AND bank in one deal: called? || 6
+A contra entry. || CONTRA ENTRY
+Cash paid into the bank, cash taken out for the office, cash taken out for the family. Which one is not contra? || Into the bank · out for the office · out for the family: NOT contra? || 9
+The one for the family. || for the FAMILY: DRAWINGS
+A crossed cheque comes in. Cash column or bank column? || Crossed cheque: which column? || 6
+Bank. || BANK
+## A small tin for small money
+And now the bus ticket. Tea, stamps, bus, string. If we write all this into the big book, nobody finds the important things. || PETTY EXPENSES: tea, postage, bus, stationery
+So Esakkiammal gets a small tin and a small book, the petty cash book. She is the petty cashier. || PETTY CASH BOOK · kept by the PETTY CASHIER
+Sankari gives her one thousand rupees for the week. On Saturday she shows her slips, together six hundred and forty. || Float Rs 1,000 · spent Rs 640
+How much does Sankari give her now? Not one thousand again. Only six hundred and forty, and then the tin is full again. || Given back: Rs 640, exactly what was SPENT → again Rs 1,000
+This is the imprest system. A fixed sum, and you fill it up by what was spent. || IMPREST SYSTEM: fixed float, refilled by the AMOUNT SPENT
+If you just give some money whenever she asks, that is the ordinary system. || ORDINARY system: money as needed
+The book can be simple, with one column for everything. Or it has a column for each kind, one for tea, one for bus. That is the columnar one, and it is also called analytical. || SIMPLE book: one column ↔ COLUMNAR (ANALYTICAL) book: one column for each kind
+When Sankari fills the tin, petty cash is debited, and cash is credited. What is left in it is an asset, with a debit balance. || PETTY CASH Dr, CASH Cr · balance = CURRENT ASSET, debit
+Two thousand is the fixed sum. Seventeen hundred and fifty were spent. How much is given at the end of the week? || Float 2,000 · spent 1,750: refill? || 9
+Seventeen hundred and fifty. || Rs 1,750
+Money is paid to the petty cashier. Which account is debited? || Money to the petty cashier: debit? || 7
+Petty cash. || PETTY CASH
+## Tiruchendur, Pachaiyar Commercial Bank
+Now let us test this at a busier place. In Tiruchendur by the sea, a shell shop shows its cash book to Fernandez at Pachaiyar Commercial Bank, and Nirosha has the calculator. || Pachaiyar Commercial Bank, Tiruchendur
+It started with fifty thousand, received two lakh fifty thousand, and paid one lakh eighty thousand for costs and forty thousand for a machine. How much cash is left? || 50,000 + 2,50,000 − 1,80,000 − 40,000? || 16
+Eighty thousand. || Rs 80,000
+Goods sold on credit for twenty thousand. Do they stand in the cash book? || Credit sale Rs 20,000: in the cash book? || 7
+No, no cash has moved. || NO
+The owner paid his son's college fees by a cheque from the shop. Contra? || College fees by the shop's cheque: contra? || 7
+No, drawings. || NO: DRAWINGS
+And shells that were broken go back to the seller. In which book do they stand? || Goods returned to the seller: which book? || 8
+In the purchases return book. || PURCHASES RETURN BOOK
+## Five questions, the way the paper asks them
+Esakkiammal rolls up the mats, and we do five questions. First. What is the normal closing balance of the cash account? || 1. Cash account: normal balance? || 6
+Debit. || DEBIT
+Second. Cash, bank, discount, purchases. Which one is no column of a cash book? || 2. NOT a column: cash · bank · discount · purchases? || 7
+Purchases. || PURCHASES
+Third. In the imprest system the same sum is paid every week, whatever was spent. True or false? || 3. "Imprest: the same sum every week": true or false? || 8
+False. Only what was spent is given back. || FALSE: only what was SPENT
+Fourth. Under which heading is the money left in the petty cash tin shown? || 4. Money left in petty cash: shown as? || 7
+As a current asset. || CURRENT ASSET
+Fifth. Which two kinds of petty cash book are there? || 5. Petty cash book: two kinds? || 8
+Simple and columnar. || SIMPLE · COLUMNAR
+## From memory
+Close the big tin and hold the small one. Why is the cash book two books at the same time? || M: CASH BOOK = journal + ledger → 1 column cash · 2 cash, bank · 3 cash, bank, discount → CONTRA (C): cash ↔ bank, not for the family → CASH never credit · BANK credit = overdraft → PETTY CASH: imprest = refill what was spent · simple, columnar || 12
+You write in it day by day, and it has the balance as well. || JOURNAL + LEDGER
+And what makes an entry a contra entry? || Contra entry: when? || 8
+When cash and bank both move in one deal. || CASH and BANK both move
+Sankari wants to learn more. Tomorrow it will rain, and nobody will come to buy, she says. Bring your journal, and I tell you every deal of this month. || Tomorrow: every deal of the month, one by one
+Then we will write real entries, line by line, with debit and with credit. Esakkiammal, the bus ticket is under your foot. || Real journal entries: next

@@ -1,0 +1,106 @@
+# A01 · "A school notebook with a tiger on it" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A1.1 to A1.3 (accounting: purposes, branches, history, newer approaches).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013.
+- Story: Porunai Bank, Tenkasi: Thenmozhi (new officer, studied Tamil literature), Ponnusamy (31 years with ledgers), Zakira (manager); Sankari (sells pickles at Kuttalam). Case: Chittar Commercial Bank, Shengottai: Bhuvana, Jerald.
+- Greeting / goodbye: fresh for A01.
+===
+## Opening
+Pull your chairs up to the counter, there is a smell of lime pickle in here, and it comes from a school notebook. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+The notebook has a tiger on the cover. Sankari sells pickles near the waterfall at Kuttalam, and in this book she writes every rupee. || Sankari's notebook: every rupee is written down
+She wants a loan. Our manager Zakira asks her only one question. Did you make a profit last year? Sankari opens the book, turns the pages, and does not know. || "Did you make a PROFIT?" She does not know
+Thenmozhi has just joined us. She studied Tamil literature, and she is afraid of numbers. If you are afraid too, sit next to her. You need no commerce degree for this course. || No commerce background needed
+Today we see what accounting is and what is missing in this notebook. Then its three branches, then its history, and at the end some newer ideas that the exam likes to match. || 1. What is accounting? 2. What it can and cannot do 3. Three branches 4. History 5. Newer ideas
+## What is missing in the notebook?
+Let us read one page. Sold ten jars, one thousand rupees. Bought limes, four hundred. This is recording, and Sankari does it well. || Step 1: RECORDING
+But all entries stand one below the other. How much did she spend on limes in the whole year? To see that, she must put all limes together, all jars together. This is classifying. || Step 2: CLASSIFYING: the same kind together
+Then she adds up and puts the totals into two short statements. This is summarising. || Step 3: SUMMARISING: statements
+And last, somebody looks at them and says what they mean. The sales grew, but the profit fell. This is interpreting. || Step 4: INTERPRETING: what does it mean?
+So accounting is the art of recording, classifying, summarising, and interpreting. And it does this in money. || ACCOUNTING = RECORDING + CLASSIFYING + SUMMARISING + INTERPRETING, in MONEY
+Only the first two steps, writing and sorting, are called bookkeeping. Accounting starts where bookkeeping ends. || BOOKKEEPING: record and classify · ACCOUNTING goes further
+The paper also speaks of two stages. In the recording stage you write in the journal and the ledger. In the reporting stage you make the profit and loss account and the balance sheet. || RECORDING STAGE: journal, ledger ↔ REPORTING STAGE: profit and loss account, balance sheet
+Ponnusamy, who has kept ledgers for thirty-one years, says it more simply. First you write, then you tell. || First WRITE, then TELL
+What are the four steps of accounting? || The four steps? || 10
+Recording, classifying, summarising, interpreting. || RECORD · CLASSIFY · SUMMARISE · INTERPRET
+Somebody only writes entries and posts them to the ledger. Is this bookkeeping or accounting? || Only journal and ledger: bookkeeping or accounting? || 7
+Bookkeeping. || BOOKKEEPING
+## What it can do, and what it cannot
+Now that we know the steps, why does anybody take this trouble? For Sankari there are four reasons. She has a record, so she need not remember everything. || PURPOSE 1: a RECORD, instead of memory
+She learns whether she made a profit or a loss. She learns what she owns and what she owes. || PURPOSE 2: PROFIT or LOSS · 3: FINANCIAL POSITION
+And she can tell others, for example us, the bank, or the tax office. || PURPOSE 4: COMMUNICATE to owners, lenders, government
+A company must do it by law as well. Its statements must give a true and fair view. || COMPANIES ACT, 2013: TRUE AND FAIR VIEW · financial accounting is compulsory
+Now the limits. Her customers love her, and her helper is honest. You will not find this in any book, because nobody can write it in rupees. || LIMIT 1: only what can be measured in MONEY
+Her grinder cost nine thousand rupees ten years ago, and it still stands there at the old price. || LIMIT 2: OLD COST, rising prices are ignored
+And some figures are a guess. How long will the grinder last? Two honest people give two answers. || LIMIT 3: ESTIMATES and personal judgement
+So accounts do not show the exact value of a business. And they do not promise that every fraud is found. || NOT the exact value · NO guarantee against fraud
+What makes a statement useful? Four qualities. One can understand it. It is relevant, that means it matters for the decision. One can rely on it. And one can compare it with last year. || FOUR QUALITIES: UNDERSTANDABLE · RELEVANT · RELIABLE · COMPARABLE
+And a last rule that sounds like Sankari's grandmother. A business lives on only if it brings in more than it costs. || A business survives only if RETURNS are more than COSTS
+A strike makes all the workers unhappy. Is their mood written in the accounts? || Workers' mood: in the accounts? || 6
+No. It cannot be measured in money. || NO: money only
+Which four qualities make a financial statement useful? || Four qualities? || 10
+Understandable, relevant, reliable, comparable. || UNDERSTANDABLE · RELEVANT · RELIABLE · COMPARABLE
+## Three branches
+So far we had one kind of accounting. In fact there are three, because three people ask three different questions. || THREE people, THREE questions
+The bank asks, how did the whole business do last year? That is financial accounting. It looks back, and it is for people outside. || FINANCIAL ACCOUNTING: whole business · looks BACK · for OUTSIDERS
+Sankari asks, what does one jar cost me? That is cost accounting. || COST ACCOUNTING: cost of ONE unit, and how to control it
+And she asks, shall I open a second stall next year? That is management accounting. It looks ahead, and only she sees it. || MANAGEMENT ACCOUNTING: decisions · looks AHEAD · for INSIDERS
+There is also the question of when to write. If you write only when cash moves, that is the cash basis. If you write as soon as you have earned or owe it, that is the accrual basis. || CASH BASIS: when cash moves ↔ ACCRUAL BASIS: when earned or owed
+Some mix the two, and that is called hybrid. A company has no choice. It must use accrual. || HYBRID: a mixture · COMPANIES: ACCRUAL is compulsory
+Which branch finds out the cost of one jar? || Cost of one jar: which branch? || 6
+Cost accounting. || COST ACCOUNTING
+Which branch prepares the balance sheet for the bank? || Balance sheet for the bank: which branch? || 6
+Financial accounting. || FINANCIAL ACCOUNTING
+Which basis must a company use? || Company: which basis? || 6
+Accrual. || ACCRUAL
+## Where does it come from?
+You now know what accounting is. So who thought of it? In India, Kautilya. More than two thousand years ago, in the Arthashastra, he wrote about the king's treasury, about audits, and about officers who steal. || KAUTILYA, ARTHASHASTRA: treasury accounts and audit
+In Europe it was a monk, Luca Pacioli. In fourteen ninety-four, in Venice, he printed the first book on double entry. || LUCA PACIOLI, 1494, VENICE: first printed book on DOUBLE ENTRY
+We call him the father of accounting. But he did not invent it. The merchants of Venice worked like this already, and he wrote it down. || FATHER of accounting · he wrote down what merchants already did
+His book is called Summa de Arithmetica. || Book: SUMMA DE ARITHMETICA
+For a long time accounts were kept by a steward, a man who looked after his master's money. He only had to show that nothing was missing. This is stewardship accounting. || STEWARDSHIP ACCOUNTING: the manager shows that the owner's money is safe
+Then came the factories and the big companies. The owners were now thousands of shareholders who never saw the factory. They needed proper reports and an auditor. || INDUSTRIAL REVOLUTION: owners ≠ managers → REPORTS and AUDIT
+In India the Institute of Chartered Accountants was founded in forty-nine. In seventy-seven it set up the board that writes our accounting standards. || ICAI, 1949 · ACCOUNTING STANDARDS BOARD, 1977
+Who is called the father of accounting? || Father of accounting? || 6
+Luca Pacioli. || LUCA PACIOLI
+In which kind of accounting does a manager only show that the owner's money is safe? || Owner's money is safe: which accounting? || 6
+In stewardship accounting. || STEWARDSHIP
+## Newer ideas
+One last group of names, and the exam asks you to match them. We start from Sankari's old grinder. || MATCH these names
+Prices have doubled since she bought it. Inflation accounting corrects the old figures for rising prices. || INFLATION ACCOUNTING: corrects for RISING PRICES
+Fair value accounting asks, what would I get for it in the market today? || FAIR VALUE ACCOUNTING: today's MARKET value
+Value accounting asks something else. What did each department add to the worth of the firm in the long run? || VALUE ACCOUNTING: what EACH DEPARTMENT contributes, long-term value
+Human resource accounting treats training and hiring as an investment in people. But the people themselves do not appear in the balance sheet as an asset. || HUMAN RESOURCE ACCOUNTING: staff as an investment · NOT an asset in the balance sheet
+And green accounting counts what the firm does to water and air. || ENVIRONMENTAL ACCOUNTING · SOCIAL ACCOUNTING
+Which one corrects old figures for rising prices? || Corrects for rising prices? || 6
+Inflation accounting. || INFLATION ACCOUNTING
+Which one measures the contribution of each department? || Contribution of each department? || 6
+Value accounting. || VALUE ACCOUNTING
+## Shengottai, Chittar Commercial Bank
+Now let us test all of this at another counter. In Shengottai, Jerald at Chittar Commercial Bank has a rice mill owner before him, and Bhuvana helps. || Chittar Commercial Bank, Shengottai
+The owner says, my brand is famous, write that in the accounts. Can he? || "My brand is famous": in the accounts? || 7
+No, his good name has no measured price. || NO: not measured in money
+He asks, what does it cost me to mill one bag? Which branch answers him? || Cost of milling one bag: which branch? || 6
+Cost accounting. || COST ACCOUNTING
+He says, an auditor has checked my accounts, so there is certainly no fraud. Is he right? || "Audited, so no fraud": right? || 6
+No. Accounts do not guarantee that. || NO GUARANTEE
+And he shows a profit, but he has no cash. Now he wants to know which department really creates value over the years. Which accounting is this? || Profit but no cash; which department creates long-term value? || 9
+Value accounting. || VALUE ACCOUNTING
+## Five questions, the way the paper asks them
+Sankari is getting nervous, so we do five questions quickly. First. In which year did Pacioli's book appear? || 1. Pacioli's book: year? || 6
+Fourteen ninety-four. || 1494
+Second. Accounting replaces memory, it helps to prepare statements, it records things that have no money value. Which of these three is wrong? || 2. NOT an advantage: replaces memory · prepares statements · records non-money events? || 8
+It records things that have no money value. It does not. || NON-MONEY EVENTS are not recorded
+Third. In which stage is the balance sheet made, recording or reporting? || 3. Balance sheet: which stage? || 6
+Reporting. || REPORTING
+Fourth. Who wrote the Arthashastra? || 4. Arthashastra: who? || 6
+Kautilya. || KAUTILYA
+Fifth. Is a firm safe in the long run if its costs are higher than its returns? || 5. Costs higher than returns: safe? || 6
+No. || NO
+## From memory
+Close the notebook with the tiger. Which three branches are there, and what does each one ask? || M: ACCOUNTING: record, classify, summarise, interpret → LIMITS: money only, old cost, estimates → 4 QUALITIES → BRANCHES: financial (back, outside) · cost (one unit) · management (ahead, inside) → KAUTILYA · PACIOLI 1494 · ICAI 1949, board 1977 → INFLATION · FAIR VALUE · VALUE · HUMAN RESOURCE || 14
+Financial, how did the whole business do? Cost, what does one unit cost? Management, what shall we do next? || FINANCIAL · COST · MANAGEMENT
+And where does bookkeeping end? || Bookkeeping ends where? || 6
+After recording and classifying. || after CLASSIFYING
+Now Sankari has a good question. If I write my book in my way, and the rice mill in its way, how will the bank compare us? || How can the bank compare two books?
+There must be rules that are the same for everybody. But who writes them, and who must obey? Take the pickle with you, Ponnusamy, before it eats through the paper. || Who writes the rules? Who must follow them?

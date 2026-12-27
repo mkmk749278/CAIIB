@@ -48,7 +48,7 @@ Who loses in inflation, the one who has lent money at a fixed rate, or the one w
 The lender. The money that he gets back buys less. || The LENDER
 ## Pulled or pushed?
 Now to the causes. Prices are either pulled up from above, or pushed up from below. Go back to Guddi. || Two causes
-Her first reason was, too many people with too much money before too little fruit. The buyers pull the price up. This is demand-pull inflation. || DEMAND-PULL: "too much money chasing too few goods"
+Her first reason was too many buyers with too much money chasing too little fruit. The buyers pull the price up, and this is called demand-pull inflation. || DEMAND-PULL: "too much money chasing too few goods"
 Where does the money come from? The government spends more than it takes in. Banks lend quickly and cheaply. Taxes are cut. Or the world abroad suddenly wants our goods. || Causes: government spending, deficits · fast credit, low rates · tax cuts · export boom
 The next week she has another reason. The lorry from Ratnagiri now costs more, because of the diesel. She has to pass it on. || Diesel dearer → transport dearer → price up
 This is cost-push inflation. It comes from the side of those who make things. Wages, crude oil, raw materials, taxes on goods. || COST-PUSH: wages · crude oil · raw materials · indirect taxes
@@ -63,14 +63,14 @@ Demand-pull. More money is in the hands of the people. || DEMAND-PULL
 The monsoon fails, and the harvest is small. Did people suddenly get more money? || Monsoon fails, small harvest: demand-pull? || 7
 No. There is less supply, so it comes from the cost side. || NO: supply shock, COST-PUSH
 ## What can you do against it?
-If too much money is about, you make it scarcer. The Reserve Bank raises its interest rate, loans get dearer, and people buy less. || Against DEMAND-PULL: higher interest rates, less credit
+Now, how do we cure inflation? If too much money is chasing goods, you make money scarcer: the Reserve Bank raises its interest rate, loans get costlier, and people buy less. || Against DEMAND-PULL: higher interest rates, less credit
 The government can help by spending less, or by taking more tax. || ... and less government spending
-But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to lower the tax on fuel, import more, or release buffer stocks. || Against COST-PUSH: cut taxes on goods, import, release stocks
+But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to cut fuel taxes, import more, or release buffer stocks, the government's stored reserves of food and essentials. || Against COST-PUSH: cut taxes on goods, import, release stocks
 And against the rotting onions there are only cold stores and good roads. || Against STRUCTURAL: storage, roads
 The Reserve Bank raises its rate. Which kind of inflation is it fighting, the pulled or the pushed one? || Higher interest rate: mainly against which? || 6
 The pulled one. || DEMAND-PULL
 ## Shajapur, Kshipra Gramin Bank
-In Shajapur, Aparna has to speak before the farmers' club on Saturday, about why everything is so dear. Yusuf asks what the farmers will ask. || Kshipra Gramin Bank, Shajapur
+Now let us test these ideas with a quick practice round. In Shajapur, Aparna has to speak to the farmers' club on Saturday about why everything is so costly, and Yusuf asks her the questions the farmers will raise. || Kshipra Gramin Bank, Shajapur
 Their basket cost two hundred last year, and now it costs two hundred and twenty-four. How much per cent is that? || 200 → 224: inflation? || 14
 Twenty-four by two hundred is twelve per cent. || 12%
 Without food and fuel it was only four. What do you call this second number? || 4% without food and fuel: which name? || 6
@@ -80,7 +80,7 @@ Cost-push. || COST-PUSH
 And a farmer says, my loan has a fixed instalment, so inflation helps me. Is he right? || Fixed instalment: does inflation help him? || 8
 With this loan, yes, if his own prices rise as well. || YES: the debt becomes lighter
 ## Five questions, the way the paper asks them
-Guddi packs up. Five mangoes are left, and there is a question on each of them. First. Too much money chasing too few goods. Which inflation is it? || 1. "Too much money chasing too few goods"? || 6
+Back at Guddi's cart, she is packing up with five mangoes left, so let us do five quick revision questions. First. Too much money chasing too few goods. Which inflation is it? || 1. "Too much money chasing too few goods"? || 6
 Demand-pull. || DEMAND-PULL
 Second. Wages and raw materials become dearer. Which one? || 2. Wages and raw materials dearer? || 6
 Cost-push. || COST-PUSH

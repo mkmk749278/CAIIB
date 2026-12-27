@@ -52,7 +52,7 @@ N010 · It does not matter whether the money comes over the counter or by an app
 
 > 1 C: "Counter or app: the same rules"
 
-N011 · In India this grew in three steps. First the co-operatives and the village branches. Then, in the nineties, the groups. And after two thousand came companies that live from it.
+N011 · In India this grew in three steps: first the co-operatives and rural branches, then in the nineties the self-help groups, and after two thousand came companies set up specifically for microfinance.
 
 > 1 C: "1. CO-OPERATIVES, social banking → 2. SHGs in the 1990s → 3. Companies, then apps"
 
@@ -60,7 +60,7 @@ N012 · Those companies are the NBFC-MFI, the non-banking finance companies for 
 
 > 1 C: "NBFC-MFI = finance company for microfinance, FOR PROFIT"
 
-N013 · Beside them there are trusts, societies, co-operatives, and so-called section eight companies. They do not work for profit.
+N013 · Beside them there are trusts, societies, co-operatives, and Section eight companies under company law, all of which work not for profit.
 
 > 1 C: "TRUSTS · SOCIETIES · SECTION 8 COMPANIES · CO-OPERATIVES: not for profit"
 
@@ -202,7 +202,7 @@ N046 · Many of these groups belong to a government programme, the National Rura
 
 > 1 C: "DAY-NRLM: NATIONAL RURAL LIVELIHOODS MISSION, Centre + State"
 
-N047 · In a normal State it is sixty to forty. In the north-east and in the Himalaya, Delhi pays ninety and the State ten. In a union territory Delhi pays all.
+N047 · In a normal State the share is sixty to forty. In the north-eastern and Himalayan States, Delhi pays ninety and the State ten. In a union territory Delhi pays all.
 
 > 1 C: "CENTRE : STATE = 60 : 40 · north-east and Himalaya 90 : 10 · union territories 100%"
 
@@ -264,7 +264,7 @@ N061 · And when may the loan come? The group must have worked for six months. Y
 
 > 1 C: "LOAN after 6 MONTHS of active life, BY ITS OWN BOOKS, not from the account's date"
 
-N062 · This is a real trap. Parvati's group has an account since last week, and it can have a loan today, because the book shows eight months.
+N062 · This is a real exam trap. Parvati's group opened its account only last week, yet it can get a loan today because its own register shows eight months of activity.
 
 > 1 C: "Account: 1 week · book: 8 months → YES"
 
@@ -348,7 +348,7 @@ N081 · No. They need none.
 
 ## Hinganghat, Wana Gramin Bank
 
-N082 · Among the cotton fields of Hinganghat, at Wana Gramin Bank, two groups come on the same morning. Charu has the pen, and Moreshwar has the rule book.
+N082 · Now let us test these rules with a quick branch case. Among the cotton fields of Hinganghat, at Wana Gramin Bank, two groups come in on the same morning; Charu has the pen, and Moreshwar has the rule book.
 
 > 1 C: "Wana Gramin Bank, Hinganghat"
 
@@ -386,7 +386,7 @@ N090 · A joint liability group.
 
 ## Five questions, the way the paper asks them
 
-N091 · The box is locked again, all three keys are back in three blouses. Now yours. First. In which year did NABARD start with linking groups to banks?
+N091 · The box is locked again, and all three keys are safely put away. Now it is your turn. First. In which year did NABARD start with linking groups to banks?
 
 > 1 C: "1. SHG-Bank Linkage: year?" · H: 6 s
 

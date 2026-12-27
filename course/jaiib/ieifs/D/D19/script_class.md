@@ -214,7 +214,7 @@ N049 · Four kinds of banks may not. Payments banks, small finance banks, local 
 
 > 1 C: "NOT: PAYMENTS BANKS · SMALL FINANCE BANKS · LOCAL AREA BANKS · REGIONAL RURAL BANKS"
 
-N050 · Private persons may not be offered such a contract at all.
+N050 · Individuals may not be offered a credit default swap at all.
 
 > 1 C: "Not for INDIVIDUALS"
 
@@ -252,7 +252,7 @@ N058 · Thirty.
 
 ## One paper for all
 
-N059 · Tarini has made fifty swaps with the same bank in London. Does she write a new contract of eighty pages each time?
+N059 · Now, what legal agreement holds all these swaps together? Tarini has made fifty swaps with the same bank in London. Does she write a new eighty-page contract each time?
 
 > 1 C: "50 swaps with one bank: 50 long contracts?"
 
@@ -264,11 +264,11 @@ N061 · It has four parts. The first is the master agreement. It is printed, and
 
 > 1 C: "1. MASTER AGREEMENT: standard text for everybody"
 
-N062 · The second is the schedule. There the two banks write what they want to have differently.
+N062 · The second is the schedule, where the two banks write any custom changes they agree on.
 
 > 1 C: "2. SCHEDULE: what the two sides CHANGE or ADD"
 
-N063 · The third is about security, that is who has to deposit how much when the value moves.
+N063 · The third is the credit support annex, which sets the rules on security, who has to deposit how much collateral when values move.
 
 > 1 C: "3. CREDIT SUPPORT ANNEX: COLLATERAL"
 
@@ -284,7 +284,7 @@ N066 · Without this contract, somebody could demand our one and a half and neve
 
 > 1 C: "Danger: only the good deals are picked"
 
-N067 · With it, everything is closed on the same day and counted together. Four minus one and a half. We are owed two and a half crore.
+N067 · With it, everything is closed on the same day and netted together, called close-out netting. Four minus one and a half means we are owed two and a half crore.
 
 > 1 C: "CLOSE-OUT NETTING: 4 − 1.5 = Rs 2.5 CRORE, ONE amount"
 

@@ -104,7 +104,7 @@ N022 · This year, individuals actually pay more than companies: income tax is f
 
 > 1 C: "Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19"
 
-N023 · The Centre may not keep all of it. Forty-one per cent of the common pool goes to the States. So says the Sixteenth Finance Commission.
+N023 · The Centre cannot keep all the tax it collects. Forty-one per cent of the shared tax pool goes to the States, as recommended by the Sixteenth Finance Commission.
 
 > 1 C: "STATES get 41% of the divisible pool · 16th FINANCE COMMISSION"
 
@@ -140,7 +140,7 @@ N031 · For the States, not for the Centre.
 
 > 1 C: "STATES, not the Centre"
 
-N032 · No tax without a law, by the way. That is Article two hundred and sixty-five.
+N032 · Before we move on from taxes, remember one key constitutional rule: the government cannot collect any tax without a law, which is Article two hundred and sixty-five.
 
 > 1 C: "No tax without law: ARTICLE 265"
 
@@ -212,7 +212,7 @@ N048 · Put them together. Forty-one lakh crore is revenue, and twelve lakh cror
 
 > 1 C: "Budget 2026-27: revenue 41.25 + capital 12.22 = 53.47 lakh crore, 13.6% of GDP"
 
-N049 · Now something fine. The Centre gives a State a grant to build a road. For the Centre the money is gone, so it is revenue. But the road stands there.
+N049 · Now look at one subtle case. The Centre gives a State a grant to build a road. For the Centre the money is gone, so it counts as revenue expenditure, yet the road stands there.
 
 > 1 C: "GRANT to a State for a ROAD: revenue in the books, but an asset exists"
 
@@ -238,11 +238,11 @@ N054 · The interest.
 
 ## How it becomes law
 
-N055 · The ministries first ask for their money. That is called the Demands for Grants, and the Lok Sabha votes on them.
+N055 · Now that you know how spending is classified, how does Parliament approve it? First, the ministries ask for their money through Demands for Grants, and the Lok Sabha votes on them.
 
 > 1 C: "DEMANDS FOR GRANTS (Article 113): VOTED"
 
-N056 · Some things may be talked about, but not voted. They are charged on the Fund, the pay of the President for example.
+N056 · Some expenses can be discussed in Parliament, but not voted on. They are charged on the Consolidated Fund, meaning they are paid automatically, like the pay of the President.
 
 > 1 C: "CHARGED expenditure: discussed, NOT voted"
 
@@ -268,7 +268,7 @@ N061 · The Appropriation Bill.
 
 ## What is gone
 
-N062 · Nathu's father sold tea at the station for forty years, and he still asks when the railway budget comes. It does not come any more.
+N062 · Before we practise, two old budget practices are now gone. Nathu's father sold tea at the station for forty years, and he still asks when the railway budget comes, because it does not come separately any more.
 
 > 1 C: "The old RAILWAY BUDGET"
 

@@ -106,7 +106,7 @@ N023 · Third, large investors. A fund from Singapore buys shares in the morning
 
 > 1 C: "3. INVESTORS and capital flows across markets"
 
-N024 · And one change you see at our own counter. Nisar's loan follows the repo rate directly. This is the external benchmark lending rate.
+N024 · And one change you see at our own counter. Nisar's loan follows the repo rate directly. This is the external benchmark lending rate, or E-B-L-R.
 
 > 1 C: "EXTERNAL BENCHMARK LENDING RATE (EBLR): loan linked to the REPO RATE"
 
@@ -132,7 +132,7 @@ N029 · Ways and Means Advances.
 
 ## What is good about it?
 
-N030 · First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission.
+N030 · Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission.
 
 > 1 C: "BETTER MONETARY TRANSMISSION"
 
@@ -182,7 +182,7 @@ N041 · And a central bank loses a little of its freedom. This idea is called th
 
 > 1 C: "IMPOSSIBLE TRINITY"
 
-N042 · Think of three wishes. A fixed exchange rate, free movement of capital, and an interest rate that we choose ourselves. A country can have only two of them.
+N042 · Think of three wishes: a fixed exchange rate, free movement of capital, and an independent monetary policy, an interest rate we choose ourselves. A country can have only two of them.
 
 > 1 C: "Only 2 of 3: FIXED EXCHANGE RATE · FREE CAPITAL MOVEMENT · INDEPENDENT MONETARY POLICY"
 
@@ -266,7 +266,7 @@ N061 · Taxes, laws, costs, or limits on capital.
 
 ## How far does it go?
 
-N062 · There are three levels. The first is one market in many places. Call money costs the same in Mumbai and Kolkata. This is horizontal.
+N062 · Market integration happens at three levels. The first is one market linked across many places, for instance, call money costing the same in Mumbai and Kolkata. This is horizontal integration.
 
 > 1 C: "1. HORIZONTAL: SAME market, different places"
 
@@ -294,7 +294,7 @@ N068 · And if it holds even after inflation is taken out, it is real interest p
 
 > 1 C: "REAL INTEREST PARITY: after inflation"
 
-N069 · Two economists, Feldstein and Horioka, found something strange. Countries that save much also invest much at home. So money does not travel as freely as we think.
+N069 · Two economists, Feldstein and Horioka, found something strange. Countries that save a lot also invest a lot at home. So money does not travel across borders as freely as we think.
 
 > 1 C: "FELDSTEIN-HORIOKA: domestic SAVING and INVESTMENT move together"
 

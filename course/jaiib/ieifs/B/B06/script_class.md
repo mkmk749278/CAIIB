@@ -166,7 +166,7 @@ N037 · Now to the causes. Prices are either pulled up from above, or pushed up 
 
 > 1 C: "Two causes"
 
-N038 · Her first reason was, too many people with too much money before too little fruit. The buyers pull the price up. This is demand-pull inflation.
+N038 · Her first reason was too many buyers with too much money chasing too little fruit. The buyers pull the price up, and this is called demand-pull inflation.
 
 > 1 C: "DEMAND-PULL: "too much money chasing too few goods""
 
@@ -224,7 +224,7 @@ N051 · No. There is less supply, so it comes from the cost side.
 
 ## What can you do against it?
 
-N052 · If too much money is about, you make it scarcer. The Reserve Bank raises its interest rate, loans get dearer, and people buy less.
+N052 · Now, how do we cure inflation? If too much money is chasing goods, you make money scarcer: the Reserve Bank raises its interest rate, loans get costlier, and people buy less.
 
 > 1 C: "Against DEMAND-PULL: higher interest rates, less credit"
 
@@ -232,7 +232,7 @@ N053 · The government can help by spending less, or by taking more tax.
 
 > 1 C: "... and less government spending"
 
-N054 · But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to lower the tax on fuel, import more, or release buffer stocks.
+N054 · But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to cut fuel taxes, import more, or release buffer stocks, the government's stored reserves of food and essentials.
 
 > 1 C: "Against COST-PUSH: cut taxes on goods, import, release stocks"
 
@@ -250,7 +250,7 @@ N057 · The pulled one.
 
 ## Shajapur, Kshipra Gramin Bank
 
-N058 · In Shajapur, Aparna has to speak before the farmers' club on Saturday, about why everything is so dear. Yusuf asks what the farmers will ask.
+N058 · Now let us test these ideas with a quick practice round. In Shajapur, Aparna has to speak to the farmers' club on Saturday about why everything is so costly, and Yusuf asks her the questions the farmers will raise.
 
 > 1 C: "Kshipra Gramin Bank, Shajapur"
 
@@ -288,7 +288,7 @@ N066 · With this loan, yes, if his own prices rise as well.
 
 ## Five questions, the way the paper asks them
 
-N067 · Guddi packs up. Five mangoes are left, and there is a question on each of them. First. Too much money chasing too few goods. Which inflation is it?
+N067 · Back at Guddi's cart, she is packing up with five mangoes left, so let us do five quick revision questions. First. Too much money chasing too few goods. Which inflation is it?
 
 > 1 C: "1. "Too much money chasing too few goods"?" · H: 6 s
 

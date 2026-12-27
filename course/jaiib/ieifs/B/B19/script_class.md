@@ -48,7 +48,7 @@ N009 · Twelve hundred crore.
 
 > 1 C: "Rs 1,200 cr"
 
-N010 · But wait, you remember the grant for the road. It is counted under running costs, even though a road came out of it. That is not fair to the government.
+N010 · But wait, some grants given to States go toward building real things like a road. Even though a road came out of it, that grant is counted under running costs, which is not fair to the government.
 
 > 1 C: "Grants for roads sit in revenue expenditure"
 
@@ -60,7 +60,7 @@ N012 · It is in our budget since twenty eleven to twelve.
 
 > 1 C: "First used in Budget 2011-12"
 
-N013 · Five point nine two lakh crore, minus four point nine three. Only about one lakh crore is really borrowed for rice, zero point three per cent of the GDP.
+N013 · Our revenue deficit is five point nine two lakh crore, and grants for building assets are four point nine three lakh crore. Subtract them, and only about one lakh crore is really borrowed for rice, zero point three per cent of the GDP.
 
 > 1 C: "5.92 − 4.93 = about 1.0 lakh crore = 0.3% of GDP"
 
@@ -168,7 +168,7 @@ N038 · Now the harder kind. The primary deficit is below zero. What does that t
 
 > 1 C: "Primary deficit NEGATIVE: what does it mean?" · H: 12 s
 
-N039 · The interest is larger than the whole fiscal deficit. Without the old loans there would even be something left over. The entity carries heavy interest.
+N039 · The interest is larger than the whole fiscal deficit. Without the old loans there would even be something left over, which shows the borrower is carrying a heavy interest burden.
 
 > 1 C: "INTEREST is larger than the fiscal deficit = heavy interest burden (primary surplus)"
 
@@ -184,7 +184,7 @@ N042 · An old key says that it has risen. You have worked it out yourself, so t
 
 > 1 C: "An old answer key says "rose": the sum shows it FELL"
 
-N043 · Once they even asked it about a bank. What can bring a bank a primary deficit? More provisions for bad loans, because this is a cost that is not interest.
+N043 · In one past paper, they even applied this idea to a bank. What can cause a primary deficit for a bank? Setting aside more money as provisions for bad loans, because that is a cost other than interest.
 
 > 1 C: "Asked about a bank: more PROVISIONS for bad loans → primary deficit"
 
@@ -266,7 +266,7 @@ N061 · A loan for a railway line can earn its own interest. But if the State bo
 
 > 1 C: "Too high a fiscal deficit"
 
-N062 · It asks the same banks for money as Mr Bakshi does. So loans get costlier, and he does not build his second kiln. This is crowding out.
+N062 · When the government borrows heavily from the same banks as a private businessman like Mr Bakshi, loans become costlier, so he drops his plan to build a second brick kiln. This is called crowding out.
 
 > 1 C: "Higher interest → CROWDING OUT private investment"
 
@@ -292,7 +292,7 @@ N067 · Crowding out.
 
 ## Dindigul, Vaigai Bank
 
-N068 · In Dindigul, Kavya has a class of trainees, and Prakash keeps the time. He is strict.
+N068 · Now let us test all of this with a quick timed drill. In Dindigul, Kavya is quizzing a class of trainees, and Prakash is keeping the time strictly.
 
 > 1 C: "Vaigai Bank, Dindigul"
 
@@ -392,7 +392,7 @@ N091 · With this the second module is done. You know now how the country earns,
 
 > 1 C: "Module B: done"
 
-N092 · And one thing you will have asked yourself. The government sells bonds for eleven lakh crore in one year. Who buys them? Where is this market, and who watches over it?
+N092 · And one thing you will have asked yourself. Out of its total borrowing, the government raises eleven lakh crore in one year just by selling bonds in the market. Who buys them? Where is this market, and who watches over it?
 
 > 1 C: "11.73 lakh crore of bonds: who buys, where, and who watches?"
 

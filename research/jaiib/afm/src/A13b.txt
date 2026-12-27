@@ -1,0 +1,99 @@
+# A13b · "A rainy day and a journal" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A3.5 (journal entries and ledger posting).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice; Companies (Accounting Standards) Rules, 2021 (AS 10).
+- Story: Sankari's workshop on a rainy day: Thenmozhi writes, Ponnusamy checks, Sankari and Marimuthu tell the deals. Case: Nambiyar Commercial Bank, Thoothukudi: Reena, Hussain.
+- Greeting / goodbye: fresh for A13b.
+===
+## Opening
+Push the table away from the window, or the journal gets wet. It is raining on Tenkasi, no customer will come today, and that suits us. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Sankari tells us every deal of the month, Thenmozhi writes, and Ponnusamy looks over her shoulder. || Sankari tells · Thenmozhi writes · Ponnusamy checks
+You write too. Take a sheet of paper now, because this is the class in which your hand learns. I tell you a deal, I stop, and you write debit and credit before I say it. || Take a sheet: YOU write debit and credit
+Do you still have the three rules? Receiver and giver. Comes in, goes out. Expenses and incomes. We need nothing else. || RECEIVER, giver · COMES IN, goes out · EXPENSES, incomes
+## What an entry looks like
+First the form. One entry has the date, then the debit line, and below it the credit line, a little to the right, with the word to. || DATE · debit line "Dr" · below it "To" credit line
+Below that you write in a few words what happened. This is the narration, and it often begins with the word being. || NARRATION: a short explanation in brackets, "Being …"
+Beside it is the number of the page in the ledger, the folio. || LEDGER FOLIO (L.F.): page number in the ledger
+The journal goes by date. The ledger goes by account. In the exam someone will turn this round. || JOURNAL: by DATE ↔ LEDGER: by ACCOUNT (final entry)
+And at the end of the month you find the difference between the two sides of each account. If the left is larger, you write the balance on the right, so that both are equal. This is balancing. || BALANCING: debit larger → "By balance c/d" on the CREDIT side
+We say, record in the journal, and post in the ledger. || RECORDED in the journal · POSTED in the ledger
+What is the short explanation below an entry called? || Short explanation below an entry: called? || 6
+Narration. || NARRATION
+Which of the two books goes by date? || By date: which book? || 6
+The journal. || JOURNAL
+## Buying and selling
+Now let us start with the everyday deals. On the first, says Sankari, I bought limes for two thousand in cash. Write it. What is debited, what is credited? || 1. Limes for Rs 2,000 cash: Dr? Cr? || 12
+Purchases is debited, cash is credited. || PURCHASES Dr 2,000 · To CASH 2,000
+We say purchases for goods that she sells again, not limes. || Goods for resale = PURCHASES
+On the second, oil from Ram for three thousand, on credit. What is debited, what is credited? || 2. Oil from Ram, Rs 3,000, credit: Dr? Cr? || 11
+Purchases is debited, Ram is credited. He gives. || PURCHASES Dr 3,000 · To RAM 3,000
+On the third, I sold jars to Mr Mani for four thousand. That is all she says, no word about cash. So it was on credit. What do you write? || 3. Jars sold to Mani, Rs 4,000: Dr? Cr? || 11
+Mani is debited, sales is credited. || MANI Dr 4,000 · To SALES 4,000
+If a name is said and no word about cash, it is credit. || NAME, no "cash" = CREDIT sale
+On the fourth Mani brings two jars back, two hundred rupees. And now? || 4. Mani returns jars, Rs 200: Dr? Cr? || 10
+Sales return is debited, Mani is credited. || SALES RETURN Dr 200 · To MANI 200
+And then he sends a cheque for the rest. Where does it go? || 5. Mani's cheque Rs 3,800: Dr? Cr? || 10
+Bank is debited, Mani is credited. || BANK Dr 3,800 · To MANI 3,800
+## The costs
+Now costs. On the tenth she paid the helper ten thousand, and five thousand for an advertisement, both in cash. We can write this as one entry. || Salary 10,000 + advertisement 5,000, cash
+Two debits, one credit. This is a compound entry. || COMPOUND ENTRY: SALARY Dr 10,000 · ADVERTISEMENT Dr 5,000 · To CASH 15,000
+The paper for it, with several debits or credits, is a composite voucher. || COMPOSITE VOUCHER: several debits or credits
+On the thirty-first of March the rent of March, six thousand, is not paid yet. Think of the landlord who waits. What do you write? || 6. Rent of March Rs 6,000 not paid: Dr? Cr? || 13
+Rent is debited, outstanding rent is credited. || RENT Dr 6,000 · To OUTSTANDING RENT 6,000
+And the other way round. On the twenty-eighth of March she already paid the shed's rent for April, one thousand. At the year end it must leave this year's costs. What do you write? || 7. April's rent paid on 28 March, Rs 1,000, at year end: Dr? Cr? || 13
+Prepaid rent is debited, rent is credited. || PREPAID RENT Dr 1,000 · To RENT 1,000
+Then she puts another twenty thousand of her own into the business. What is credited? || 8. Owner brings Rs 20,000: Cr? || 7
+Capital. Cash is debited. || CASH Dr 20,000 · To CAPITAL 20,000
+## Discounts
+The rain gets louder, so I speak up. Now two discounts, and they are not the same. || TWO discounts
+When you buy a hundred jars, the seller takes ten per cent off on the bill. That is trade discount. It is taken off before anything is written, so it stands in no book. || TRADE DISCOUNT: off on the invoice · NOT in the books
+If you then pay quickly, he takes off a little more. That is cash discount, and it is written. || CASH DISCOUNT: for quick payment · IN the books
+Goods for three thousand, trade discount ten per cent. That leaves two thousand seven hundred, and that is what we write. || 3,000 − 10% = Rs 2,700 → written in the books
+Then five per cent cash discount on it. That is one hundred and thirty-five. She pays two thousand five hundred and sixty-five. || 5% of 2,700 = 135 → pays Rs 2,565
+Now you. A customer owes one lakh. He pays at once and gets one per cent off. How much cash comes, and what are the three lines? || Owes Rs 1,00,000 · 1% cash discount: the entry? || 16
+Cash ninety-nine thousand and discount allowed one thousand are debited. The customer is credited with one lakh. || CASH Dr 99,000 · DISCOUNT ALLOWED Dr 1,000 · To CUSTOMER 1,00,000
+And if the seller gives us a cash discount, it is income. So discount received is on the right side. || DISCOUNT RECEIVED: CREDIT
+Trade discount. Is there an entry for it? || Trade discount: an entry? || 6
+No. || NO
+## Bad customers and new things
+One name makes Sankari sad. Madhav owed her five thousand, and he is bankrupt. She gets only half. What do you write? || Madhav owes 5,000, half comes: the entry? || 15
+Cash two thousand five hundred and bad debts two thousand five hundred are debited. Madhav is credited with five thousand. || CASH Dr 2,500 · BAD DEBTS Dr 2,500 · To MADHAV 5,000
+A year later he suddenly brings five hundred. His account is long closed, so we do not touch it. This is a small gain. || BAD DEBT RECOVERED: CASH Dr 500 · To BAD DEBTS RECOVERED 500
+Now a new cupboard. It cost two lakh. She paid fifty thousand in cash, eighty thousand by cheque, and for the rest she signed a bill. The man who set it up took twenty thousand. || Furniture 2,00,000 · cash 50,000 · cheque 80,000 · rest by bill · setting up 20,000
+Remember, everything that makes it ready counts. With which amount is furniture debited? || Furniture is debited with? || 12
+Two lakh twenty thousand. How she paid does not matter for this. || 2,00,000 + 20,000 = Rs 2,20,000
+A cupboard bought on credit does not go into the purchases book, because she does not trade in cupboards. It goes into the journal proper. || Asset on CREDIT: JOURNAL PROPER, not the purchases book
+The journal proper is the place for everything that has no book of its own. Opening, closing, corrections. || JOURNAL PROPER: opening, closing, adjusting, correcting entries
+A new year begins with an opening entry. She has assets of seventy-five thousand, a loan of twenty, and owes ten to suppliers. How much is her capital in it? || Assets 75,000 · loan 20,000 · suppliers 10,000: capital? || 14
+Forty-five thousand. || 75,000 − 30,000 = Rs 45,000
+Raw material on credit from a mill, two lakh. Which book? || Raw material on credit: which book? || 7
+The purchases book. || PURCHASES BOOK
+## Thoothukudi, Nambiyar Commercial Bank
+Now let us test your hand with other people's deals. In Thoothukudi, Hussain at Nambiyar Commercial Bank reads out the month of a salt trader, and Reena writes. || Nambiyar Commercial Bank, Thoothukudi
+Salaries forty thousand, rent fifteen, electricity five, all in cash. How much is credited, and to which account? || 40,000 + 15,000 + 5,000 cash: Cr? || 12
+Sixty thousand, to cash. || CASH Cr Rs 60,000
+Rent paid by cheque. What is debited, and what is credited? || Rent by cheque: Dr? Cr? || 9
+Rent is debited, bank is credited. || RENT Dr · To BANK
+Goods for twenty-five thousand came from Arul on credit. Who is credited? || Goods from Arul on credit: Cr? || 7
+Arul. || ARUL Rs 25,000
+A scale for three lakh sixty thousand, installation twenty-four thousand, paid partly in cash, partly by cheque, partly by bill. How much is debited to equipment? || Scale 3,60,000 + installation 24,000: Dr? || 11
+Three lakh eighty-four thousand. || Rs 3,84,000
+## Five questions, the way the paper asks them
+Rest your hand, and answer five with your mouth only. First. In a ledger, are deals recorded or posted? || 1. Ledger: recorded or posted? || 6
+Posted. || POSTED
+Second. Commission comes in cash. Which account is debited? || 2. Commission received in cash: Dr? || 7
+Cash. || CASH
+Third. The journal is analytical and the ledger is by date. True or false? || 3. "Journal by account, ledger by date": true or false? || 7
+False, it is the other way round. || FALSE
+Fourth. Goods are sold to Mr Prakash, and nothing else is said. Which account is debited? || 4. Goods sold to Mr Prakash: Dr? || 7
+Prakash. || PRAKASH
+Fifth. A crossed cheque comes from a customer. What is debited, cash or bank? || 5. Crossed cheque: cash or bank Dr? || 6
+Bank. || BANK
+## From memory
+Turn your sheet over and look at the rain. Which two discounts are there, and which one is written? || M: ENTRY: date · Dr · To Cr · narration → credit sale: customer Dr, sales Cr → outstanding: expense Dr, outstanding Cr → prepaid: prepaid Dr, expense Cr → TRADE discount no entry · CASH discount yes → BAD DEBT: cash Dr, bad debts Dr, customer Cr → ASSET with installation · JOURNAL PROPER || 13
+Trade discount and cash discount. Only the cash discount is written. || CASH DISCOUNT only
+A cost of this year is not paid yet. What are the two accounts? || Cost not yet paid: Dr? Cr? || 9
+The cost is debited, the outstanding cost is credited. || EXPENSE Dr · To OUTSTANDING EXPENSE
+Sankari looks at our pages and nods. Then she pulls a passbook out of the drawer. By my book I have fifty thousand in the bank, she says. By your book it is fifty-nine. || Her book: Rs 50,000 · our passbook: about Rs 59,000
+Who is wrong? Perhaps nobody. Hang your umbrella by the door, it is dripping on the prepaid rent. || Two books, two numbers: who is wrong?

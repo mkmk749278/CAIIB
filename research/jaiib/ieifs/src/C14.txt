@@ -9,7 +9,7 @@
 ## Opening
 You must speak louder today, the pile driver is working behind me. Since Monday they have been hitting iron into the river bed, and there are eleven years to go. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 The contractor, Mr Solanki, asked Deshraj whether Tawa Bank would lend for the whole bridge. Deshraj looked at the river, then at his tiffin, and said, my customers want their money back before the second pillar stands. || Bridge: 20 years · deposits: a few months
-In the last class I said that there is a fifth house, young and very large, and it was made for bridges. It is called NaBFID. We speak it nab-fid. || NaBFID
+In the last class I told you about a fifth institution, young and very large, built for big projects like bridges. It is called NaBFID, and we pronounce it nab-fid. || NaBFID
 But a bridge has more helpers than one. So first we look at all who pay, and then we go into this house, room by room. || 1. Who pays for roads and power? 2. NaBFID: work, money, owners, board
 ## Who pays for a bridge?
 Roads, railways, power, water. All of this together is infrastructure. || INFRASTRUCTURE: roads, rail, power, water
@@ -29,20 +29,20 @@ Its cousin for offices and malls is called REIT. || REIT: the same for OFFICES a
 The third helper is a debt fund, IDF, the infrastructure debt fund. When a road is ready, it takes over the bank's loan, so the bank has money again for a new road. || IDF = INFRASTRUCTURE DEBT FUND: refinances READY projects, frees the banks
 It can be a trust under SEBI, or a company under the Reserve Bank. || Trust form: SEBI · company form: RBI
 And for money from abroad there is a whole town, GIFT City in Gandhinagar in Gujarat. It is India's first international financial services centre. || GIFT CITY, GANDHINAGAR, GUJARAT: first INTERNATIONAL FINANCIAL SERVICES CENTRE (IFSC)
-The options offer Ahmedabad and Mumbai too. || NOT Ahmedabad, NOT Mumbai
+In the exam, the wrong options often list Ahmedabad and Mumbai to confuse you, so remember Gandhinagar. || NOT Ahmedabad, NOT Mumbai
 And if a project goes wrong while it is still being built? For that the budget of twenty twenty-six announced a fund that carries a part of the lender's risk, the infrastructure risk guarantee fund. || INFRASTRUCTURE RISK GUARANTEE FUND: part of the lender's risk during construction
 A road takes toll for three years already. What does the builder use, to sell it to many investors? || Finished toll road, sold to many investors: by? || 7
 An InvIT. || InvIT
 What does the letter D stand for in IDF? || IDF: the D? || 6
 Debt. Infrastructure debt fund. || INFRASTRUCTURE DEBT FUND
-In which town stands GIFT City? || GIFT City: town? || 6
+In which city is GIFT City located? || GIFT City: town? || 6
 In Gandhinagar. || GANDHINAGAR
 ## What NaBFID is
 Now to our young house. The full name is National Bank for Financing Infrastructure and Development. || NaBFID = NATIONAL BANK FOR FINANCING INFRASTRUCTURE AND DEVELOPMENT
 It has its own law from twenty twenty-one. The President signed in March, and in April it began. || NaBFID ACT, 2021 · signed 28 March · in force 19 APRIL 2021
 It sits in Mumbai. It is the fifth all India financial institution, and the Reserve Bank regulates it. || Head office: MUMBAI · 5th AIFI · regulated by RBI
 In the government it belongs to the Ministry of Finance, not to the ministry for roads. || Ministry of FINANCE
-Why was it built? Because in India there was nobody who gives enough money for so long a time. || Problem: too little LONG-TERM money for infrastructure
+Why was it built? Because nobody in India could lend enough money for such a long time. || Problem: too little LONG-TERM money for infrastructure
 It has two tasks, and the exam loves to take one away. The financial task is to lend, to invest, and to bring other investors in. || 1. FINANCIAL: lend, invest, attract investors
 The development task is to help a real market to grow, where bonds and loans for bridges are bought and sold. || 2. DEVELOPMENTAL: a deep market for bonds, loans and derivatives
 Someone says, it has only the development task. That is wrong, it has both. || "Only developmental": WRONG
@@ -59,7 +59,7 @@ How much water did the government pour in at the start? Twenty thousand crore, f
 And one bucket was a present. Five thousand crore, for which the government got no shares. || GRANT: Rs 5,000 CRORE, no shares
 The government helps in one more way. When NaBFID borrows from the World Bank, or from a foreign fund, the government may give a guarantee. || Government GUARANTEE for foreign borrowing
 For this it takes a small fee, at most zero point one per cent. That is one rupee in a thousand. || Guarantee fee: at most 0.1%
-It may also pay back what the house loses when the dollar goes up. || + may reimburse the cost of hedging against currency moves
+The government may also cover any loss NaBFID faces if the dollar becomes costlier. || + may reimburse the cost of hedging against currency moves
 What has it done with this money? By December twenty twenty-five it had agreed to loans of about three lakh crore, and had paid out a little more than one. || By December 2025: approved about Rs 3.03 lakh crore · paid out about Rs 1.09 lakh crore
 Twenty thousand crore, five thousand crore, one lakh crore. Which one is the authorised capital? || 20,000 · 5,000 · 1,00,000 crore: authorised capital? || 7
 One lakh crore. || Rs 1 LAKH CRORE
@@ -79,16 +79,16 @@ The dentist. || INDIVIDUALS
 The board is asked surprisingly often, so go round the table once. At the head sits the chairperson. The government chooses that person, after asking the Reserve Bank. || CHAIRPERSON: by the GOVERNMENT, after consulting RBI
 Next to them are two officers of the government. || 2 directors from the GOVERNMENT
 The managing director does the daily work. This one is appointed by the board, and so are up to three deputies. || MANAGING DIRECTOR + up to 3 deputies: by the BOARD
-The shareholders may choose up to three. || Up to 3 elected by SHAREHOLDERS
+The shareholders may choose up to three directors. || Up to 3 elected by SHAREHOLDERS
 And then the independent directors, who have no business with the house. Remember at most three for them. || INDEPENDENT DIRECTORS: up to 3
 Who appoints these independent ones? Many say the government. No, the board does it, after a small committee has suggested the names. || Appointed by the BOARD, on advice of its Nomination and Remuneration Committee
-Do the banking laws hold here? Only those parts that the government has named for it. || Banking Regulation Act, RBI Act: as far as the GOVERNMENT NOTIFIES
+One more governance point: regular banking laws do not apply to NaBFID automatically, only the specific provisions that the government notifies for it. || Banking Regulation Act, RBI Act: as far as the GOVERNMENT NOTIFIES
 How many independent directors may there be? || Independent directors: at most? || 6
 Three. || 3
 And who appoints them? || Appointed by? || 6
 The board. || The BOARD
 ## Bhandara, Kanhan Commercial Bank
-Far from the noise, in Bhandara, a sun power firm has a plan for eighteen years. At Kanhan Commercial Bank Shirin reads it aloud, and Raghav stops her four times. || Kanhan Commercial Bank, Bhandara: solar plant, 18 years
+Far from the noise, in Bhandara, a solar power firm has a plan for eighteen years. At Kanhan Commercial Bank Shirin reads it aloud, and Raghav stops her four times. || Kanhan Commercial Bank, Bhandara: solar plant, 18 years
 We have mostly deposits for one year. What do we call the danger, if we lend for eighteen? || Deposits 1 year, loan 18 years: the danger? || 7
 Asset-liability mismatch. || ASSET-LIABILITY MISMATCH
 The firm is private. Can it still go to NaBFID? || Private firm: may NaBFID lend? || 6
@@ -98,7 +98,7 @@ No. They are not for private persons. || NO: not for individuals
 And in five years the plant runs, and our loan should go to someone else, so that we can lend again. Which fund takes over such loans? || Plant is ready: who takes over the bank's loan? || 8
 An infrastructure debt fund. || INFRASTRUCTURE DEBT FUND
 ## Five questions, the way the paper asks them
-The men have a tea break, so it is quiet, and I ask quickly. First. In which year was NaBFID set up? || 1. NaBFID: year? || 6
+Back at the bridge, the workers have a tea break, so let us do five quick revision questions while it is quiet. First. In which year was NaBFID set up? || 1. NaBFID: year? || 6
 In twenty twenty-one. || 2021
 Second. Which statement is wrong? It has both tasks. It takes public deposits. The Reserve Bank regulates it. || 2. Both tasks · takes public deposits · regulated by RBI: which is WRONG? || 8
 It takes public deposits. || Takes public deposits: WRONG

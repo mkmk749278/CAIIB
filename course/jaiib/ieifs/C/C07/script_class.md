@@ -48,7 +48,7 @@ N009 · But the doors opened only a year later, on the first of April, nineteen 
 
 > 1 C: "RBI STARTED WORK: 1 APRIL 1935"
 
-N010 · At first it belonged to private people who had bought shares. After independence the government took it over, on the first of January, nineteen forty-nine.
+N010 · At first it belonged to private shareholders. After independence, the government took it over, nationalised it, on the first of January, nineteen forty-nine.
 
 > 1 C: "NATIONALISED: 1 JANUARY 1949"
 
@@ -98,7 +98,7 @@ N021 · So in March nineteen forty-nine they got their own law. At first it was 
 
 > 1 C: "BANKING REGULATION ACT, 1949 · in force 16 March 1949 · old name: Banking Companies Act (until 1 March 1966)"
 
-N022 · In twenty twenty-five Parliament changed both of them, and the laws of the State banks too, with one single act.
+N022 · In twenty twenty-five, Parliament updated both of these laws, along with the laws governing public sector banks like State Bank of India, through one single amendment act.
 
 > 1 C: "BANKING LAWS (AMENDMENT) ACT, 2025: 19 changes in 5 laws"
 
@@ -198,7 +198,7 @@ N045 · The ten others stay for four years, and may come back once. So eight yea
 
 > 1 C: "The 10 DIRECTORS: 4 YEARS, at most 2 terms"
 
-N046 · And those from the four local boards sit here only as long as they sit there.
+N046 · And the four directors from the local boards stay on the Central Board only for as long as they remain members of their local board.
 
 > 1 C: "Local Board directors: as long as they are on the Local Board"
 
@@ -296,7 +296,7 @@ N068 · Section seven.
 
 ## Sambalpur, Mahanadi Commercial Bank
 
-N069 · In Sambalpur, Sujata has painted a large sheet about the Reserve Bank for the training room. Bikram has the bad habit of reading everything twice.
+N069 · Now let us test these rules with a quick mistake-spotting drill. In Sambalpur, Sujata has painted a chart on the Reserve Bank for the training room, and Bikram has the habit of reading everything twice.
 
 > 1 C: "Mahanadi Commercial Bank, Sambalpur"
 
@@ -320,7 +320,7 @@ N074 · Then, the governor is appointed for more than ten years.
 
 > 1 C: ""Governor's term: more than 10 years""
 
-N075 · What should stand there?
+N075 · What is the correct limit?
 
 > 1 C: "Right?" · H: 6 s
 
@@ -338,7 +338,7 @@ N078 · No. It can, after it has talked to the governor.
 
 ## Five questions, the way the paper asks them
 
-N079 · Deshraj wants his ten rupees back for tea, so let us be quick. First. The act was passed in thirty-four. When did the Reserve Bank start its work?
+N079 · Now let us do five quick revision questions before Deshraj takes his ten-rupee note back for tea. First. The act was passed in thirty-four. When did the Reserve Bank start its work?
 
 > 1 C: "1. RBI began work in?" · H: 6 s
 

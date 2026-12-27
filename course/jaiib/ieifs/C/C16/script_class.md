@@ -56,7 +56,7 @@ N011 · One question in the paper stretches this to any loan officer. What do yo
 
 > 1 C: "First check: CREDIT REPORT and existing loans"
 
-N012 · And another asks how a bank should set money aside for bad loans. Early, by looking at the risk, not only after somebody has stopped paying.
+N012 · And on that same risk theme, another exam question asks how a bank should set money aside for bad loans: early, by assessing risk in advance, not only after somebody stops paying.
 
 > 1 C: "Provisions: look at the RISK early, do not wait for default"
 
@@ -144,7 +144,7 @@ N032 · Earlier the rule counted the lenders. Not more than two companies for on
 
 > 1 C: "Old: at most 2 companies per borrower · today: the 50% wall"
 
-N033 · And how much interest may they take? The Reserve Bank had a cap for these companies once. It is gone since twenty twenty-two. Every lender's own board must fix a fair price, and show it.
+N033 · And how much interest can they charge? The Reserve Bank used to set a cap for these companies, but it was removed in twenty twenty-two. Now each lender's own board must fix a fair rate and display it clearly.
 
 > 1 C: "INTEREST: no RBI cap since 2022 · BOARD-APPROVED PRICING POLICY"
 
@@ -152,7 +152,7 @@ N034 · A family earns twenty thousand in a month, and pays six thousand for loa
 
 > 1 C: "Income 20,000 a month · already pays 6,000: room for how much?" · H: 14 s
 
-N035 · Half is ten thousand, so four thousand are left.
+N035 · Half is ten thousand, so four thousand is left.
 
 > 1 C: "10,000 − 6,000 = Rs 4,000"
 
@@ -220,7 +220,7 @@ N050 · An SRO is a club of the companies, which watches over its own members. T
 
 > 1 C: "SROs: MFIN and SA-DHAN"
 
-N051 · Small finance banks have one more limit. For them the company may have lent out five hundred crore at most.
+N051 · Small finance banks have one extra limit: for their loan to qualify, the microfinance company's total loan book can be at most five hundred crore.
 
 > 1 C: "SMALL FINANCE BANKS: only if the MFI's loans are up to Rs 500 CRORE"
 
@@ -228,7 +228,7 @@ N052 · Loans to self-help groups and joint liability groups count too, and they
 
 > 1 C: "SHG and JLG loans → WEAKER SECTIONS"
 
-N053 · For weaker sections a normal bank must lend twelve per cent of its adjusted credit, and a regional rural bank fifteen.
+N053 · Under weaker sections, a normal commercial bank must lend twelve per cent of its adjusted net bank credit, and a regional rural bank fifteen per cent.
 
 > 1 C: "WEAKER SECTIONS: 12% of ANBC (Regional Rural Banks 15%)"
 
@@ -258,7 +258,7 @@ N059 · Each company must have a fair practices code. It hangs in every office, 
 
 > 1 C: "FAIR PRACTICES CODE: board-approved, displayed, in the BORROWER'S LANGUAGE"
 
-N060 · Sukhwati must also get a loan card. It shows the price in simple words, the conditions, every payment that she has made, and whom she can call when something is wrong.
+N060 · Sukhwati must also get a loan card. It clearly shows the interest and charges in simple words, the conditions, every payment that she has made, and whom she can call when something is wrong.
 
 > 1 C: "LOAN CARD: price sheet · terms · receipts · contact for complaints"
 
@@ -266,7 +266,7 @@ N061 · The company may not ask for a deposit first. And its code says, one borr
 
 > 1 C: "NO SECURITY DEPOSIT · a borrower in only ONE group"
 
-N062 · The men themselves must be trained to be polite, and there is a minimum of schooling that they need. In the options you find a maximum, and that is wrong.
+N062 · The recovery staff must be trained to be polite, and they need a minimum level of schooling. In exam options you may see a maximum instead, and that is wrong.
 
 > 1 C: "FIELD STAFF: training, MINIMUM qualification (not maximum)"
 
@@ -284,7 +284,7 @@ N065 · No. From nine o'clock.
 
 ## Erode, Amaravati Gramin Bank
 
-N066 · A family of weavers comes to Amaravati Gramin Bank in Erode, and in the next room waits a microfinance company. Selvi takes the weavers, and Dilip the company.
+N066 · Now let us test these rules with a quick branch case. A family of weavers comes to Amaravati Gramin Bank in Erode, while a microfinance company waits in the next room; Selvi handles the weavers, and Dilip handles the company.
 
 > 1 C: "Amaravati Gramin Bank, Erode"
 
@@ -322,7 +322,7 @@ N074 · Yes.
 
 ## Five questions, the way the paper asks them
 
-N075 · Sukhwati pours tea, so I have both hands free. First. Up to which yearly income is a household right for microfinance?
+N075 · Back in Sukhwati's kitchen, she pours tea, so let us do five quick revision questions. First: up to what yearly income is a household eligible for microfinance?
 
 > 1 C: "1. Household income up to?" · H: 6 s
 

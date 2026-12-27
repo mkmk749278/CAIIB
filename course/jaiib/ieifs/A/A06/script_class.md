@@ -168,7 +168,7 @@ N037 · The second, the fifth, the first, and the twelfth.
 
 ## Did it help?
 
-N038 · Mythili holds the first and the last photograph next to each other. Did all this help? Anusuya does not answer with an opinion. She asks, how old did people become?
+N038 · Mythili holds the first and the last photograph next to each other. Did all this help? Anusuya does not answer with an opinion. She asks, how long did people live?
 
 > 1 C: "Did it help? Look at how long people lived"
 
@@ -260,7 +260,7 @@ N059 · Another brings a room with tools and small computers into schools, so th
 
 > 1 C: "ATAL INNOVATION MISSION (AIM): innovation and entrepreneurship"
 
-N060 · And it compares the states with each other, in health and in many other things. If your neighbour is better than you, you run faster.
+N060 · And it compares the states with each other in health and many other things, called competitive federalism. If your neighbour is better than you, you run faster.
 
 > 1 C: "Indices that compare the States · National Multidimensional Poverty Index · Women Entrepreneurship Platform"
 
@@ -336,7 +336,7 @@ N077 · National Institution for Transforming India.
 
 > 1 C: "NATIONAL INSTITUTION FOR TRANSFORMING INDIA"
 
-N078 · Third. Three times the row of five-year plans had a gap, because the country had to wait. In which decade was each of them?
+N078 · Third. Three times the sequence of five-year plans had a gap, because the country had to wait. In which decade was each of them?
 
 > 1 C: "3. Three gaps: which decades?" · H: 9 s
 

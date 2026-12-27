@@ -54,7 +54,7 @@ N010 · In the year two thousand the world wrote itself a list for the first tim
 
 > 1 C: "MILLENNIUM DEVELOPMENT GOALS (MDGs): 8 goals, 2000-2015"
 
-N011 · When those fifteen years ended, it made a larger list: seventeen goals, broken into a hundred and sixty-nine targets, up to the year twenty thirty. The United Nations adopted them in twenty fifteen.
+N011 · When those fifteen years ended, it made a larger list, the Sustainable Development Goals, or SDGs: seventeen goals, broken into a hundred and sixty-nine targets, up to the year twenty thirty. The United Nations adopted them in twenty fifteen.
 
 > 1 C: "SUSTAINABLE DEVELOPMENT GOALS (SDGs): UNITED NATIONS, 2015 · 17 GOALS · 169 TARGETS · until 2030"
 
@@ -132,7 +132,7 @@ N029 · In nineteen ninety-two the countries met in Rio, and founded a club agai
 
 > 1 C: "RIO, 1992: UNITED NATIONS FRAMEWORK CONVENTION ON CLIMATE CHANGE (UNFCCC)"
 
-N030 · Since then they have met nearly each year. This meeting is called COP, the Conference of the Parties. A party here is a member, and not a feast.
+N030 · Since then they have met nearly each year. This meeting is called COP, the Conference of the Parties. A party here is a member country, not a celebration.
 
 > 1 C: "COP = CONFERENCE OF THE PARTIES"
 
@@ -158,7 +158,7 @@ N035 · In Kyoto.
 
 ## What Paris says
 
-N036 · Paris has three figures, and then you have it. The earth shall not become two degrees warmer than in the time before the factories. Better only one and a half.
+N036 · Paris has three figures, and then you have it. The earth must not warm by two degrees compared to the time before factories. Better only one and a half.
 
 > 1 C: "PARIS: well below 2°C, trying for 1.5°C (against pre-industrial times)"
 
@@ -186,7 +186,7 @@ N042 · And in Glasgow, India and Britain also started the solar grid that you k
 
 > 1 C: "OSOWOG = ONE SUN ONE WORLD ONE GRID · with the UK at COP26 · solar power across borders"
 
-N043 · A country made its Paris promise in twenty twenty. Until when must it make a new one, and may it promise less?
+N043 · A country made its Paris promise in twenty twenty. By when must it make a new one, and may it promise less?
 
 > 1 C: "A promise from 2020: when is the next? May it be weaker?" · H: 8 s
 

@@ -210,11 +210,11 @@ N048 · Of ten lakh he has eight on Friday. Saturday is saved.
 
 > 1 C: "10 lakh × 80% = Rs 8 LAKH"
 
-N049 · The other twenty stay with the factor until the customer has paid. They cover returned goods and disputes.
+N049 · The remaining twenty per cent stays with the factor until the customer pays, to cover returned goods or disputes.
 
 > 1 C: "20% kept as MARGIN, paid later"
 
-N050 · He pays two things for it. Interest on the money that he had early. And a fee for the work.
+N050 · He pays two things for it: a discount charge, which is interest on the money he got early, and a service fee for the collection and ledger work.
 
 > 1 C: "COST: 1. DISCOUNT CHARGE (interest) 2. SERVICE FEE"
 
@@ -230,7 +230,7 @@ N053 · And the fee, say one per cent of the invoice, ten thousand. Together thi
 
 > 1 C: "Fee 1% of 10 lakh = 10,000 · total Rs 34,000"
 
-N054 · Without recourse the fee is higher, because the factor carries the danger.
+N054 · Without recourse the fee is higher, because the factor carries the risk of default.
 
 > 1 C: "WITHOUT RECOURSE: HIGHER fee"
 
@@ -292,7 +292,7 @@ N068 · And if the import factor himself does not pay? Then the export factor ha
 
 > 1 C: "Import factor fails → EXPORT FACTOR bears it"
 
-N069 · There are simpler ways. In the single-factor system the export factor does nearly all the work. The import factor comes in only when the customer does not pay.
+N069 · There are simpler ways. In the single-factor system, one factor, the export factor, handles almost everything day to day, and an import factor steps in only if the customer defaults.
 
 > 1 C: "SINGLE-FACTOR SYSTEM: import factor only if the buyer DEFAULTS"
 
@@ -338,7 +338,7 @@ N079 · Factoring goes on and on, for all bills of a seller. And it gives about 
 
 > 1 C: "FACTORING: CONTINUOUS · about 80%"
 
-N080 · In discounting we only give money. The factor also keeps the books and collects.
+N080 · In bill discounting we only lend money. The factor also maintains the sales ledger and collects from customers.
 
 > 1 C: "DISCOUNTING: only FINANCE · FACTORING: + LEDGER + COLLECTION"
 

@@ -86,7 +86,7 @@ N018 · No.
 
 ## Who is in it?
 
-N019 · First the sellers. Only micro, small and medium enterprises. That is what it was built for.
+N019 · Now, who are the participants on TReDS? First, the sellers: only micro, small and medium enterprises, because that is what it was built for.
 
 > 1 C: "SELLERS: only MICRO, SMALL and MEDIUM ENTERPRISES"
 
@@ -110,7 +110,7 @@ N024 · And with the new rules a fifth one came, the government's guarantee fund
 
 > 1 C: "FIFTH, since 2026: CREDIT GUARANTEE FUND TRUST (CGTMSE)"
 
-N025 · Its guarantee goes up to ten crore if the buyer is a small firm, and up to two crore for a small seller.
+N025 · Where a small firm participates as a buyer, this guarantee goes up to ten crore, and up to two crore for a small seller.
 
 > 1 C: "GUARANTEE: up to Rs 10 CRORE for an MSE buyer · Rs 2 CRORE for an MSE seller · covers 75%"
 
@@ -176,7 +176,7 @@ N040 · Step four. Rehana chooses the best bid. The next working day the money i
 
 > 1 C: "4. SELLER CHOOSES → money on T+1"
 
-N041 · For eight lakh at eight per cent and ninety days, the discount is sixteen thousand.
+N041 · For eight lakh at eight per cent, a full year is sixty-four thousand, so for ninety days, one quarter, the discount is sixteen thousand.
 
 > 1 C: "8,00,000 × 8% ÷ 4 = Rs 16,000 → she gets Rs 7,84,000"
 
@@ -262,7 +262,7 @@ N061 · And the platform itself takes no risk. It brings people together, it doe
 
 > 1 C: "The platform takes NO credit risk"
 
-N062 · If the applicant is already under another regulator, it needs a letter that says no objection. After that it has forty-five days to apply.
+N062 · If the applicant is already under another regulator, it needs a No Objection Certificate, or NOC, and then has forty-five days to apply.
 
 > 1 C: "Under another regulator: NO OBJECTION CERTIFICATE, then apply within 45 DAYS"
 
@@ -364,7 +364,7 @@ N085 · Twenty-five crore.
 
 ## From memory
 
-N086 · The floor is clean, now your head. Which five steps does a bill take?
+N086 · The floor is clean; now let us test what is in your head. Which five steps does a bill take?
 
 > 1 M: TReDS: RBI, 2014, Directions 2026, PSS Act, without recourse → SELLERS: MSMEs · BUYERS: companies, PSUs, government · FINANCIERS: banks, NBFC-Factors · INSURERS 2023 · CGTMSE → WAY: upload (factoring unit) → accept → bid → choose, T+1 → buyer pays → buyer uploads = reverse factoring → OPERATOR: Rs 25 crore, no credit risk · RXIL = SIDBI + NSE · H: 14 s
 

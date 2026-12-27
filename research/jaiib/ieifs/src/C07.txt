@@ -17,7 +17,7 @@ In nineteen twenty-six a commission from London looked at the Indian rupee, and 
 It had a long name, but everybody calls it after its chairman. The Hilton Young Commission. || = HILTON YOUNG COMMISSION → "India needs a Reserve Bank"
 Eight years later there was a law. The Reserve Bank of India Act was passed on the sixth of March, nineteen thirty-four. || RBI ACT, 1934: passed 6 March 1934
 But the doors opened only a year later, on the first of April, nineteen thirty-five. In the exam these two dates stand side by side, so do not mix them. || RBI STARTED WORK: 1 APRIL 1935
-At first it belonged to private people who had bought shares. After independence the government took it over, on the first of January, nineteen forty-nine. || NATIONALISED: 1 JANUARY 1949
+At first it belonged to private shareholders. After independence, the government took it over, nationalised it, on the first of January, nineteen forty-nine. || NATIONALISED: 1 JANUARY 1949
 So put them in a row. A commission in twenty-six, a law in thirty-four, an open door in thirty-five, and a new owner in forty-nine. || 1926 → 1934 → 1935 → 1949
 Which commission wanted the Reserve Bank? || Which commission? || 6
 The Hilton Young Commission. || HILTON YOUNG
@@ -30,7 +30,7 @@ Section three is its birth certificate. There shall be a bank, it says, and it s
 And what about the other banks? Until then they were covered under the companies law, just like a cloth mill. The Indian Companies Act of nineteen thirteen had a small part for them. || Banks before 1949: INDIAN COMPANIES ACT, 1913 (Part XA, since 1936)
 That was not enough. When a cloth mill fails, its owners lose. When a bank fails, a whole town loses. || Not enough for banks
 So in March nineteen forty-nine they got their own law. At first it was called the Banking Companies Act, and since nineteen sixty-six it has been the Banking Regulation Act. || BANKING REGULATION ACT, 1949 · in force 16 March 1949 · old name: Banking Companies Act (until 1 March 1966)
-In twenty twenty-five Parliament changed both of them, and the laws of the State banks too, with one single act. || BANKING LAWS (AMENDMENT) ACT, 2025: 19 changes in 5 laws
+In twenty twenty-five, Parliament updated both of these laws, along with the laws governing public sector banks like State Bank of India, through one single amendment act. || BANKING LAWS (AMENDMENT) ACT, 2025: 19 changes in 5 laws
 Which law stood over the banks before nineteen forty-nine? || Law for banks before 1949? || 8
 The Indian Companies Act of nineteen thirteen. || INDIAN COMPANIES ACT, 1913
 Which section sets up the Reserve Bank? || RBI is set up by Section? || 6
@@ -56,7 +56,7 @@ And two of its own officers. In old books there is only one, but today it is two
 Five, four, ten and two. That makes twenty-one. || 5 + 4 + 10 + 2 = 21
 How long can they stay? The governor and his deputies can hold office for not more than five years at a time, and they can be appointed again. || GOVERNOR and DEPUTY GOVERNORS: up to 5 YEARS
 The ten others stay for four years, and may come back once. So eight years at most. || The 10 DIRECTORS: 4 YEARS, at most 2 terms
-And those from the four local boards sit here only as long as they sit there. || Local Board directors: as long as they are on the Local Board
+And the four directors from the local boards stay on the Central Board only for as long as they remain members of their local board. || Local Board directors: as long as they are on the Local Board
 There is one title that sounds as if it belonged here, executive director. He is an officer of the Reserve Bank, but he has no chair on this board. The head of the bankers' association has none either. || NOT on the board: EXECUTIVE DIRECTORS of RBI · CEO of the Indian Banks' Association
 How many deputy governors may there be? || Deputy Governors: at most? || 6
 Four. || 4
@@ -82,18 +82,18 @@ With the governor. || THE GOVERNOR
 And under which section? || Which Section? || 6
 Section seven. || 7
 ## Sambalpur, Mahanadi Commercial Bank
-In Sambalpur, Sujata has painted a large sheet about the Reserve Bank for the training room. Bikram has the bad habit of reading everything twice. || Mahanadi Commercial Bank, Sambalpur
+Now let us test these rules with a quick mistake-spotting drill. In Sambalpur, Sujata has painted a chart on the Reserve Bank for the training room, and Bikram has the habit of reading everything twice. || Mahanadi Commercial Bank, Sambalpur
 She has written, capital five crore, and it pays income tax like any company. What must go? || "Capital Rs 5 crore, pays income tax": what is wrong? || 8
 The tax. The Reserve Bank pays no income tax. || NO INCOME TAX: Section 48
 Then, governor, four deputies, four from the local boards, ten directors, one government officer. Bikram counts twenty. Where is the mistake? || 1 + 4 + 4 + 10 + 1 = 20: what is wrong? || 10
 There are two government officers, so twenty-one. || 2 officials → 21
 Then, the governor is appointed for more than ten years. || "Governor's term: more than 10 years"
-What should stand there? || Right? || 6
+What is the correct limit? || Right? || 6
 Not more than five. || UP TO 5 YEARS
 And at the bottom, the Central Government can never give directions to the Reserve Bank. Is it so? || "Government can never give directions": right? || 7
 No. It can, after it has talked to the governor. || WRONG: Section 7
 ## Five questions, the way the paper asks them
-Deshraj wants his ten rupees back for tea, so let us be quick. First. The act was passed in thirty-four. When did the Reserve Bank start its work? || 1. RBI began work in? || 6
+Now let us do five quick revision questions before Deshraj takes his ten-rupee note back for tea. First. The act was passed in thirty-four. When did the Reserve Bank start its work? || 1. RBI began work in? || 6
 In April nineteen thirty-five. || APRIL 1935
 Second. When was it nationalised? || 2. Nationalised? || 6
 On the first of January, nineteen forty-nine. || 1 JANUARY 1949

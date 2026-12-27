@@ -202,7 +202,7 @@ N046 · We earn interest. They earn fees. The books say fund-based and fee-based
 
 > 1 C: "FUND-BASED ↔ FEE-BASED"
 
-N047 · We have to do with debt. They bring companies mostly shares, that is equity, and sometimes bonds too.
+N047 · We deal mainly in debt. They help companies raise mostly shares, that is equity, and sometimes bonds too.
 
 > 1 C: "DEBT ↔ mainly EQUITY"
 
@@ -256,7 +256,7 @@ N059 · SEBI.
 
 ## The new licence
 
-N060 · For many years the licence was cheap. Then SEBI looked again, and since the third of January twenty twenty-six there are new rules.
+N060 · Now, how does a firm get a merchant banker licence? For many years the licence was cheap. Then SEBI revised the framework, and since the third of January twenty twenty-six there are new rules.
 
 > 1 C: "NEW RULES since 3 JANUARY 2026"
 
@@ -268,7 +268,7 @@ N062 · Category two may do everything except one thing. It may not manage a sha
 
 > 1 C: "CATEGORY II: all EXCEPT equity issues on the MAIN BOARD"
 
-N063 · A small company on the S-M-E platform, or a bond issue, that it may do.
+N063 · It may still manage a small company's issue on the S-M-E platform, or a bond issue.
 
 > 1 C: "Category II may: SME issues, debt issues"
 
@@ -304,7 +304,7 @@ N071 · Category one did everything, issue management too. Two could advise, und
 
 > 1 C: "OLD: I = all · II = co-manager, underwriter, adviser · III = underwriter, adviser · IV = ADVISER only, NIL capital"
 
-N072 · Two, three and four were abolished in nineteen ninety-seven. If a question says today, the answer is two categories.
+N072 · Two, three and four were abolished in nineteen ninety-seven, leaving only category one, until SEBI brought in the new two-category system in January twenty twenty-six. So if a question asks about today, the answer is two categories.
 
 > 1 C: "TODAY: only CATEGORY I and CATEGORY II"
 
@@ -422,7 +422,7 @@ N099 · Savings banker.
 
 ## From memory
 
-N100 · Look at the wall, not at your notes. In what do the two kinds of bank differ?
+N100 · Look at the wall, not at your notes. How do commercial banks and merchant banks differ?
 
 > 1 M: MERCHANT BANK: issue management, underwriting, advice, FEES, SEBI ↔ COMMERCIAL: deposits, loans, INTEREST, RBI, CRR and SLR → HISTORY: Italy, London, Glass-Steagall 1933, repeal 1999 → INDIA: Grindlays 1967, Citibank 1970, SBI 1972, SEBI 1992 → TODAY: Category I 50 crore, liquid 12.5 · Category II 10 crore, liquid 2.5, no main board · permanent · H: 14 s
 

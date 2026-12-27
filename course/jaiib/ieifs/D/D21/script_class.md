@@ -210,11 +210,11 @@ N048 · Forty-five lakh.
 
 ## Why does she do it?
 
-N049 · First, a sale on credit becomes a sale for cash.
+N049 · Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash.
 
 > 1 C: "CREDIT SALE → CASH SALE"
 
-N050 · Second, she has no fear any more. Not of a bad customer, not of a war, not of a falling currency. Others carry this.
+N050 · Second, she no longer carries the risk of a bad customer, a war, or a falling currency. All three risks move off her shoulders.
 
 > 1 C: "No COMMERCIAL, POLITICAL or CURRENCY risk"
 
@@ -264,7 +264,7 @@ N061 · In his case it may be with or without recourse. In hers never with.
 
 > 1 C: "WITH or WITHOUT recourse ↔ always WITHOUT"
 
-N062 · His factor keeps the books and collects from many customers. Her forfaiter does not.
+N062 · His factor looks after the sales ledger and collects from many customers. Her forfaiter does not.
 
 > 1 C: "LEDGER, COLLECTION ↔ only finance"
 
@@ -334,7 +334,7 @@ N078 · No, never.
 
 > 1 C: "NO: WITHOUT RECOURSE"
 
-N079 · And he asks, is my factory rate safe if interest rises next year?
+N079 · And he asks, is my discount rate safe if interest rises next year?
 
 > 1 C: "Interest rises next year: his cost changes?" · H: 8 s
 
@@ -376,7 +376,7 @@ N088 · The EXIM Bank.
 
 > 1 C: "EXIM BANK"
 
-N089 · Fifth. A bonus share is a free share for owners. What is forfaiting, a share, a loan, or the sale of an export claim?
+N089 · Fifth. What is forfaiting, a share, a loan, or the sale of an export claim?
 
 > 1 C: "5. Forfaiting is: share, loan, or sale of an export claim?" · H: 7 s
 
@@ -386,7 +386,7 @@ N090 · The sale of an export claim.
 
 ## From memory
 
-N091 · Switch off the lamp, please. Answer in the dark. How does a paper travel, and how does forfaiting differ from factoring?
+N091 · Switch off the lamp, please. Answer in the dark. First, how does a bill travel in forfaiting, and second, name two ways forfaiting differs from factoring?
 
 > 1 M: FORFAITING: export, capital goods, 180 days to 7 years, up to 100%, always WITHOUT recourse → WAY: contract → bills → AVAL by the importer's bank → endorsed → cash → bank pays on each date, or sold on → COST: fixed discount, commitment fee, documentation → FACTORING: short, 80%, home and abroad, ledger, with or without recourse · H: 14 s
 

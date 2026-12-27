@@ -20,8 +20,8 @@ Add up the value that all have added, the farmer, the miller, the factory, the b
 A mill buys wheat for two hundred, and sells the flour for five hundred. How much is its value added? || Wheat 200 → flour 500: value added? || 8
 Three hundred. || 300
 ## With taxes, or without?
-Take one tile. In the shop it costs a hundred and twelve rupees. Mr Bakshi gets only a hundred. Twelve go to the State as tax. || Shop price 112 · maker gets 100 · tax 12
-So there are two prices for the same tile. What the buyer pays is the market price. What those get who made it, is the factor cost. || MARKET PRICE: what the buyer pays · FACTOR COST: what the makers earn
+Now for our first question: with taxes or without? Take one tile. In the shop it costs a hundred and twelve rupees, but Mr Bakshi gets only a hundred, because twelve go to the State as tax. || Shop price 112 · maker gets 100 · tax 12
+So there are two prices for the same tile. What the buyer pays is the market price, and what the makers actually receive is the factor cost. || MARKET PRICE: what the buyer pays · FACTOR COST: what the makers earn
 And sometimes the State does not take, it gives. Fertiliser costs the farmer less than it costs the maker, because of the subsidy. || SUBSIDY: the buyer pays LESS than it costs
 So to go down from the market price to the factor cost, you take the tax away, and add the subsidy again. || FACTOR COST = MARKET PRICE − INDIRECT TAXES + SUBSIDIES
 Many turn this round. Think of the tile. The maker does not get the tax, so it goes out. || Tax goes OUT, subsidy comes IN
@@ -29,7 +29,7 @@ GDP at market price twelve hundred crore. Indirect taxes one hundred and fifty, 
 Twelve hundred less one hundred and fifty, plus fifty, is eleven hundred crore. || Rs 1,100 cr
 There is one thing in the middle, and the paper likes it. It is called basic prices. The taxes on making are in it, for example the tax on the factory land. The taxes on the product, like GST, are not. || GVA AT BASIC PRICES = GVA at factor cost + PRODUCTION taxes − production subsidies
 So it is a staircase with three steps. Below is the factor cost. With the taxes on production you come to basic prices. With the taxes on the product you come to the market price. || FACTOR COST → (+ production taxes) → BASIC PRICES → (+ product taxes) → MARKET PRICE
-In all three, take away the subsidy of the same kind. || each time minus the subsidy of that kind
+At each upward step, you also subtract the matching subsidy, production subsidies at the first step, and product subsidies at the second. || each time minus the subsidy of that kind
 India shows its sectors at basic prices, and the big headline number at market prices. || India: GVA at BASIC PRICES · GDP at MARKET PRICES
 GVA at basic prices is one thousand, taxes on products one hundred and fifty, and subsidies on products thirty. How large is the GDP? || GVA 1,000 + product taxes 150 − product subsidies 30: GDP? || 14
 Eleven hundred and twenty. || 1,120
@@ -64,7 +64,7 @@ From abroad come five hundred, and eight hundred go out. Indirect taxes eighteen
 How large is the national income? || National income? || 45
 Three hundred more go out, so fourteen thousand seven hundred. Less twelve hundred, thirteen thousand five hundred. || 15,000 − 300 = 14,700 · − 1,200 = 13,500
 Less eighteen hundred, plus six hundred. Twelve thousand three hundred crore. || − 1,800 + 600 = Rs 12,300 cr
-If the paper also gives you exports and imports, let them lie. They are already in the GDP. || Exports and imports: already INSIDE the GDP
+If the exam question also gives you exports and imports, simply ignore them, because they are already counted in the GDP. || Exports and imports: already INSIDE the GDP
 ## Down to your own purse
 National income is not yet in your purse. A company keeps a part of its profit, and it pays its own tax. That never reaches you. || − profit kept by companies − corporation tax
 And some money reaches you that you did not earn by work, Kashibai's pension for example. That is added. || + TRANSFER PAYMENTS: pensions, scholarships
@@ -75,10 +75,10 @@ Eight hundred and thirty. || 830 cr
 And after eighty of income tax? || − income tax 80? || 7
 Seven hundred and fifty. That is the disposable income. || 750 cr
 ## Kottayam, Sabari Mercantile Bank
-In Kottayam every second family has somebody in the Gulf, and so they know this subject from the kitchen. Annamma asks, and Vishnu has the chalk. || Sabari Mercantile Bank, Kottayam
+Now let us test all of this with a quick practice round. In Kottayam, every second family has somebody in the Gulf, so they know this subject well; Annamma asks the questions, and Vishnu holds the chalk. || Sabari Mercantile Bank, Kottayam
 A nurse from Kottayam works in Kuwait. Is her salary in India's GDP, or in India's GNP? || A nurse in Kuwait, resident of India: in GDP or GNP? || 8
 In the GNP. She is one of ours, but she earns outside. || GNP
-GDP one thousand billion. Taxes five, subsidies three, and depreciation is only nought point nought five. What is the net domestic product at factor cost? || GDP 1,000 · depreciation 0.05 · taxes 5 · subsidies 3: NDP at factor cost? || 25
+GDP is one thousand billion, taxes are five, subsidies are three, and depreciation is only zero point zero five. What is the net domestic product at factor cost? || GDP 1,000 · depreciation 0.05 · taxes 5 · subsidies 3: NDP at factor cost? || 25
 One thousand less nought point nought five, less five, plus three. Nine hundred and ninety-seven point nine five. || 997.95
 Vishnu writes, basic prices are the factor cost plus the taxes on products. What is wrong? || "Basic prices = factor cost + PRODUCT taxes": what is wrong? || 9
 It must be the taxes on production. || PRODUCTION taxes

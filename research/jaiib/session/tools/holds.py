@@ -1,7 +1,7 @@
 # holds.py CLASS... : longer pauses where several statements or a reason must be kept in the head
 import re,sys
 for c in sys.argv[1:]:
-    p=f'/home/user/CAIIB/.cache/script_ie/{c}.txt'; o=[];n=0
+    p=f"/home/user/CAIIB/.cache/{'script_ie' if __import__('os').environ.get('P','IEIFS')=='IEIFS' else 'script_afm'}/{c}.txt"; o=[];n=0
     for l in open(p).read().split('\n'):
         q=[x.strip() for x in l.split('||')]
         if len(q)==3 and q[2].isdigit():

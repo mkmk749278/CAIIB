@@ -1,0 +1,98 @@
+# A03 · "The night the store burned" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A1.4 (AS 1, AS 4, AS 5 and AS 29).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies (Accounting Standards) Rules, 2021.
+- Story: Porunai Bank, Tenkasi: Sankari's burnt pickle store at Kuttalam: Thenmozhi, Ponnusamy, Zakira; Sankari, brother Marimuthu, auditor Mr Ganapathy. Case: Karuppanadhi Commercial Bank, Kadayanallur: Sharmila, Vincent.
+- Greeting / goodbye: fresh for A03.
+===
+## Opening
+Careful where you put your feet, there is broken glass everywhere, and it smells of burnt oil. Nobody was hurt, and that is the main thing. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Sankari's store burned on the tenth of April. The year had closed ten days before, on the thirty-first of March. And the accounts for that year are not signed yet. || Year closed: 31 MARCH · fire: 10 APRIL · accounts not yet signed
+Yesterday, on the temple steps, I asked, old year or new year? Here it is the new year. On the thirty-first of March the store was still standing. || On 31 March the store still stood → NEW year
+How do we decide such a thing? There is a rule for it, and we look at it closely today. We take four standards that belong together. One, how you keep your books. Four, what happens after the date. Five, last year's mistakes. And twenty-nine, things that you may have to pay. || AS 1 policies · AS 4 after the date · AS 5 mistakes and changes · AS 29 provisions
+## A-S one: say how you do it
+We begin with the easiest. Two shops can value their stock in two ways, and both may be allowed. So each must say which way it chose. That is A-S one, disclosure of accounting policies. || AS 1: DISCLOSURE OF ACCOUNTING POLICIES
+All important policies must be told, all in one place, as a part of the statements. || ALL SIGNIFICANT policies · in ONE PLACE · PART of the statements
+Then there are three things that everybody takes for granted. They are called fundamental assumptions. || THREE FUNDAMENTAL ASSUMPTIONS
+The business will go on. That is going concern. You do it the same way each year. That is consistency. And you write what is earned and owed, not only cash. That is accrual. || GOING CONCERN · CONSISTENCY · ACCRUAL
+If you follow these three, you say nothing. Only if you do not follow one, you must say so. || Followed: say NOTHING · not followed: DISCLOSE
+And if you change a policy and it makes a real difference, you must tell that too. Even if the difference comes only in later years. || CHANGE with a material effect: DISCLOSE, also if the effect comes LATER
+What does A-S one deal with? || AS 1? || 6
+The disclosure of accounting policies. || DISCLOSURE OF ACCOUNTING POLICIES
+Which are the three fundamental assumptions? || Three assumptions? || 9
+Going concern, consistency, and accrual. || GOING CONCERN · CONSISTENCY · ACCRUAL
+Sankari follows all three. Must she write this in her accounts? || All three followed: disclose? || 6
+No. || NO
+## A-S four: after the date
+Now back to the fire. A-S four is about the days between the end of the year and the day on which the accounts are approved. || AS 4: events between the BALANCE SHEET DATE and the APPROVAL of the accounts
+In a company the board of directors approves them. So the window closes with the board, not with the auditor. || APPROVED by the BOARD OF DIRECTORS
+In this window two kinds of things can happen. Marimuthu, Sankari's brother, brings us the first. A hotel owed her forty thousand rupees at the end of March. In April the hotel goes bankrupt. || Hotel owed Rs 40,000 on 31 March · bankrupt in APRIL
+But the hotel was already weak in March. We only learnt it in April. So the April news shows what was true in March, and we correct the old year. || April news shows how it WAS in March → CORRECT the old year
+This is called an adjusting event. || ADJUSTING EVENT: the condition EXISTED on the date
+And the fire? On the thirty-first of March there was no fire. So the old figures stay. This is a non-adjusting event. || NON-ADJUSTING EVENT: the condition arose AFTER the date → figures stay
+But a big fire matters to a lender like us. So it is told in the report of the board. || Important → DISCLOSED in the report of the approving authority
+There is one hard exception. If the damage is so great that the business cannot go on, the assumption of a going concern has fallen, and the accounts must be changed. || EXCEPTION: business cannot go on → accounts must be CHANGED
+So ask yourself one question. Was it already so on the last day? If yes, adjust. If no, only tell. || Was it already so on the last day? YES → ADJUST · NO → only DISCLOSE
+What does A-S four deal with? || AS 4? || 6
+Contingencies and events after the balance sheet date. || CONTINGENCIES and EVENTS AFTER THE BALANCE SHEET DATE
+A customer was already in trouble in March and is declared bankrupt in April. Adjusting or non-adjusting? || Weak in March, bankrupt in April: which kind? || 8
+Adjusting. || ADJUSTING
+An earthquake on the fifth of April. Adjusting or non-adjusting? || Earthquake on 5 April: which kind? || 6
+Non-adjusting. || NON-ADJUSTING
+## A-S five: mistakes and changes
+From things after the year we go to things from the year before. Mr Ganapathy turns a page and finds something. Last year Sankari forgot to write a power bill of three thousand rupees. || A bill of last year was FORGOTTEN
+She writes it this year. It comes only from a mistake in the past, so it is a prior period item, and she shows it separately. || PRIOR PERIOD ITEM: this year's income or cost, only from ERRORS or OMISSIONS of earlier years · shown SEPARATELY
+Now something that looks similar. She thought the grinder would last ten years. Now she sees, only six. Is this a mistake? No. She guessed as well as she could. || Grinder: 10 years → now 6 years
+This is a change in an accounting estimate. You go on with the new number, and the past stays as it is. || CHANGE IN ESTIMATE: NOT a prior period item · only for the FUTURE
+Then there are extraordinary items. Things that are clearly outside her normal business, and that nobody expects often. The fire is one. || EXTRAORDINARY ITEM: clearly OUTSIDE ordinary business, rare
+A very large sale of an old investment is not extraordinary. It is ordinary, only big. So it is shown apart, but not as extraordinary. || BIG but ORDINARY (such as sale of a long-term investment): shown SEPARATELY, not extraordinary
+And when may you change a policy? You may not do it every year to make the profit pretty. There are only three reasons. || CHANGE OF POLICY: only 3 reasons
+The law demands it. An accounting standard demands it. Or the statements become more appropriate, that means they show things better. || 1. LAW · 2. ACCOUNTING STANDARD · 3. MORE APPROPRIATE presentation
+A forgotten bill from last year. What do we call it? || Last year's forgotten bill: called? || 7
+A prior period item. || PRIOR PERIOD ITEM
+The grinder will last six years instead of ten. Is this a prior period item? || New life of a machine: prior period item? || 7
+No, it is a change in an estimate. || NO: CHANGE IN ESTIMATE
+For which three reasons may a policy be changed? || Change of policy: three reasons? || 10
+Law, standard, and better presentation. || LAW · STANDARD · BETTER PRESENTATION
+## A-S twenty-nine: perhaps she must pay
+One more worry for Sankari. A tourist says that her pickle made him ill, and he goes to court. Will she have to pay? || A tourist goes to court
+A-S twenty-nine sorts this by asking how likely it is. If she will probably have to pay, and she can guess the amount well, she makes a provision. The amount goes into the books. || PROVISION: obligation from a PAST event + payment PROBABLE + amount can be ESTIMATED → IN THE BOOKS
+If it is only possible, then it is a contingent liability. It does not go into the books. It is told in the notes. || CONTINGENT LIABILITY: only POSSIBLE → NOT in the books, only in the NOTES
+And if it is very unlikely, the word is remote, she writes nothing at all. || REMOTE → nothing at all
+Now the other way round. Sankari sues the electrician and hopes for money. That is a contingent asset. She may not write it down as income, for hope is no income. || CONTINGENT ASSET (possible gain): NOT recognised
+So losses early, gains late. This careful way comes back again and again in this course. || LOSSES early, GAINS late
+Probable, possible, remote. In which case do you make a provision? || Provision: when? || 7
+When payment is probable. || PROBABLE
+Where does a contingent liability appear? || Contingent liability: where? || 6
+In the notes. || only in the NOTES
+Which standard deals with it, four, five or twenty-nine? || Contingent liability: AS 4, 5 or 29? || 6
+Twenty-nine. || AS 29
+## Kadayanallur, Karuppanadhi Commercial Bank
+Now let us test the four standards with one company. In Kadayanallur, Vincent at Karuppanadhi Commercial Bank reads the report of a match factory, and Sharmila decides. || Karuppanadhi Commercial Bank, Kadayanallur · year ends 31 March, board meets in June
+In May a flood destroyed the old store. The factory goes on. Do the figures of March change? || Flood in May, factory goes on: March figures change? || 8
+No, it is only disclosed. || NO: disclose
+The company values its stock in another way this year, because the profit then looks higher. Allowed? || New stock method for a higher profit: allowed? || 7
+No, that is not one of the three reasons. || NO
+A worker claims two lakh, and the lawyer says, you will probably lose. What does the company do? || Claim Rs 2 lakh, probable: what to do? || 8
+It makes a provision of two lakh. || PROVISION Rs 2 LAKH
+And another claim of five lakh is possible, but not probable. What now? || Claim Rs 5 lakh, only possible: what to do? || 7
+A note, and nothing in the books. || only a NOTE
+## Five questions, the way the paper asks them
+Marimuthu has made tea on what is left of the stove, so let us do five questions. First. Which standard deals with prior period items? || 1. Prior period items: AS? || 6
+A-S five. || AS 5
+Second. A-S five also covers provisions. True or false? || 2. "AS 5 covers provisions": true or false? || 6
+False, that is twenty-nine. || FALSE: AS 29
+Third. A change of policy with a real effect need not be told. True or false? || 3. "A material change of policy need not be disclosed": true or false? || 7
+False. || FALSE
+Fourth. A contingent liability is written as a liability in the balance sheet. True or false? || 4. "A contingent liability is recognised in the balance sheet": true or false? || 7
+False. It is only disclosed. || FALSE: NOTES only
+Fifth. Which standard asks what happened after the end of the year? || 5. Events after the year end: AS? || 6
+A-S four. || AS 4
+## From memory
+Hold the cup in both hands, and look at the black wall. Which question decides about an event after the date? || M: AS 1: policies in one place · assumptions: going concern, consistency, accrual → AS 4: was it so on the last day? YES adjust, NO disclose → AS 5: prior period = error · estimate = future · policy: law, standard, better → AS 29: probable PROVISION · possible NOTE · remote nothing || 14
+Was it already so on the last day? || Already so on the LAST DAY?
+Probable, possible, remote. What do you do in each case? || Probable · possible · remote? || 11
+Provision, note, nothing. || PROVISION · NOTE · NOTHING
+Sankari stands before the few jars that are still good. Some were filled in January, when limes were cheap, and some in March, when they were costly. || Jars from January (cheap limes) and March (costly limes)
+The insurance man asks, what is this stock worth? And she says, it depends on which jar I sold first, doesn't it? She is right. Do not sit on that beam, it is still hot. || What is the stock worth? Which jar was sold first?

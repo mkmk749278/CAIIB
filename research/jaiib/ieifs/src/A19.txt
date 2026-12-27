@@ -19,7 +19,7 @@ And what makes growth possible? Machines, roads, trained people. In one word, ca
 Someone says that a country has developed because its GDP rose by eight per cent. Do you agree? || "GDP rose by 8%, so the country has developed" || 6
 No. It has grown. If people live better, we do not know yet. || That is GROWTH only
 ## How to measure a good life
-Then what do we measure, if not only money? The United Nations take three things. How long do people live? How long do they go to school? And what do they earn? || Three questions: how long, how learned, how much
+Then what do we measure, if not only money? The United Nations takes three things. How long do people live? How long do they go to school? And what do they earn? || Three questions: how long, how learned, how much
 Together this is the Human Development Index. Life, school, income. || HUMAN DEVELOPMENT INDEX (HDI): LIFE EXPECTANCY · EDUCATION · INCOME per head (GNI, PPP)
 In India we also have a measure for the opposite, the Multidimensional Poverty Index. And it does not ask for your salary at all. It asks, what are you lacking? || NATIONAL MULTIDIMENSIONAL POVERTY INDEX (MPI), NITI Aayog
 There are three fields again. Health, education, and how one lives, with water, a toilet, a cooking stove, power. In all there are twelve points. || HEALTH · EDUCATION · STANDARD OF LIVING · equal weight · 12 indicators
@@ -53,7 +53,7 @@ More equal. Down is towards zero. || MORE EQUAL
 ## Why Dinesh left home
 Dinesh is not from here. He is from a village near Balaghat, three hundred kilometres to the east. Why did he go? || From Balaghat to Itarsi
 Two things did it. At home there was one harvest, and too many hands. That pushed him. In town there are walls to build. That pulled him. || MIGRATION: PUSH (low farm income, too little work, drought) · PULL (wages, jobs, schools)
-Can you say, it was only the drought? The drought was one reason, but there were debts too, and a brother who had already gone. You cannot separate them cleanly. An option that says it is easy is wrong. || Environment, economy and family act TOGETHER: not easy to separate
+Can you say, it was only the drought? The drought was one reason, but there were debts too, and a brother who had already gone. You cannot separate them cleanly. An option that says it is easy to separate them is wrong. || Environment, economy and family act TOGETHER: not easy to separate
 For the town, it means more people on the same land. How many people live on one square kilometre? This is population density, and you only have to divide. || POPULATION DENSITY = people ÷ area
 Fifteen lakh people in a district of three thousand square kilometres. How many live on one square kilometre? || 15,00,000 people · 3,000 sq km: density? || 10
 Five hundred. || 15,00,000 ÷ 3,000 = 500 per sq km
@@ -65,7 +65,7 @@ Someone who has a provident fund from his firm does not belong in it. It is mean
 Anusuya asks Mythili to say what she would do, if she were the government for one day. || What reduces poverty and unemployment?
 Mythili counts slowly on Rani's bricks. Factories that need many hands. Training. Roads in the villages. A bank account for each one. || Labour-intensive industry · skills · rural infrastructure · financial inclusion
 Guaranteed work in the villages in the lean months. Money that goes straight into the account. And loans for women's groups, now up to twenty lakh rupees without security. || Guaranteed rural work · DIRECT BENEFIT TRANSFER · self-help groups: up to Rs 20 LAKH without collateral
-For these women's groups there is a mission of its own, for the villages, the National Rural Livelihoods Mission. A group must have lived for six months, by its own books. || DAY-NRLM = Deendayal Antyodaya Yojana, NATIONAL RURAL LIVELIHOODS MISSION · groups of women · at least 6 months active
+For these women's groups there is a mission of its own, for the villages, the National Rural Livelihoods Mission. A group must have been active for six months, keeping its own books. || DAY-NRLM = Deendayal Antyodaya Yojana, NATIONAL RURAL LIVELIHOODS MISSION · groups of women · at least 6 months active
 You see that it is not only gifts. A gift helps today. Training helps when I am no longer there, says Anusuya. || Not only cash: skills and work
 Four troubles stand in the paper. Poverty, growth without jobs, inequality, and migration that strains the towns. Which of them are challenges for India? || Poverty · jobless growth · inequality · migration: which are India's challenges? || 7
 All four. || ALL FOUR
@@ -104,7 +104,7 @@ At health, education, poverty and fairness. || HEALTH · EDUCATION · POVERTY ·
 ## From memory
 Put three bricks on top of each other. On the first stands poor, on the second work, on the third unequal. Which measure belongs to each of them? || M: A GOOD LIFE → GROWTH (GDP) or DEVELOPMENT (HDI: life, school, income) → POOR: MPI, 12 points, one third · Rangarajan 972 / 1,407 → WORK: 365 days or 7 days, 1 hour · jobless growth → UNEQUAL: Lorenz, Gini 0 to 1 → MIGRATION: push and pull · ration card · e-Shram → 2020: 1.70 and 20 lakh crore || 14
 For poor, the multidimensional index. For work, the labour survey. For unequal, the Gini. || MPI · PLFS · GINI
-From what score on is a family poor? || MPI: poor from? || 6
+From what score onwards is a family poor? || MPI: poor from? || 6
 From one third. || 33.33%
 And what do push and pull mean, when somebody leaves home? || Push and pull? || 8
 Push is what drives him away, like a bad harvest. Pull is what draws him, like a wage. || PUSH: away from home · PULL: to the town

@@ -31,7 +31,7 @@ Nisar asks, why does it take so long? Can you not give it to some office that wr
 Ms Farida shakes her head. Two things she must do herself. She must check the company, and she must write the offer document. || NEVER OUTSOURCE: DUE DILIGENCE · OFFER DOCUMENTS
 To check the company, that is due diligence. She has read every contract, counted the machines, and visited the workshop twice. || DUE DILIGENCE: checks whether everything is true
 Before she underwrites, she looks at three things. Can the project work? Is the place right? And what do the rules of the government say? || Before underwriting: PROJECT FEASIBILITY · LOCATION · GOVERNMENT RULES and policy
-The second thing that is forbidden, she may not manage the issue of her own firm. || NOT its OWN issue
+So outsourcing due diligence or the offer document is forbidden. Next, she may not manage the issue of her own firm. || NOT its OWN issue
 And not the issue of an associate. An associate is a company that is tied to her firm. || NOT an ASSOCIATE's issue
 From when is it tied? From ten per cent of the votes. Before twenty twenty-six it was fifteen. || ASSOCIATE: from 10% of VOTING RIGHTS (old: 15%)
 And she must not work together with a merchant banker who has no registration. || NOT with UNREGISTERED merchant bankers
@@ -54,10 +54,10 @@ No, it was deleted. || DELETED
 How much of a small company's issue must the merchant banker take himself? || SME issue: his own part? || 7
 At least fifteen per cent. || 15%
 ## Books, complaints and one officer
-How long must she keep her books and papers? Eight financial years. The old books say five. || RECORDS: 8 FINANCIAL YEARS (old: 5)
+Now let us look at her compliance rules. How long must she keep her books and papers? Eight financial years, though old textbooks still say five. || RECORDS: 8 FINANCIAL YEARS (old: 5)
 And if an investor complains, he must be helped within twenty-one days. Before it was a month. || COMPLAINT: within 21 CALENDAR DAYS (old: 30 days)
 Every firm must have a compliance officer. That is a person who sees that the rules are kept. || COMPLIANCE OFFICER: compulsory
-And twice a year she sends SEBI her results, even before the auditor has checked them. || HALF-YEARLY UNAUDITED results to SEBI
+And twice a year she sends SEBI her unaudited half-yearly financial results, even before the auditor has checked them. || HALF-YEARLY UNAUDITED results to SEBI
 You may find a sentence that says, only once a year and audited. This is wrong. || TRAP: "only yearly, audited"
 One old number belongs to debentures. A trustee is somebody who watches for the lenders. The old rule said, he is needed if the debenture runs longer than eighteen months. || DEBENTURE TRUSTEE · OLD: if longer than 18 MONTHS
 Today every public issue of debentures needs one, for any time. || TODAY: every PUBLIC issue of debentures
@@ -72,7 +72,7 @@ At the end of the rules there is a schedule, the third one, with a code of condu
 Who pays her? Nisar. And whom must she protect? The investor. This is the heart of it. || Paid by the COMPANY · must protect the INVESTOR
 So she must be careful, and form her own opinion, even if her client does not like it. || DUE CARE · INDEPENDENT judgment
 If she has an interest of her own, she must avoid it or say it openly. || CONFLICT OF INTEREST: avoid, disclose
-She may never help to move a price by trick. || NO false market, NO price manipulation
+She may never help manipulate a share price. || NO false market, NO price manipulation
 And what she knows before others know it, she keeps to herself. Whoever buys shares with such secret knowledge commits insider trading. || NO INSIDER TRADING · no passing on of PRICE-SENSITIVE information
 Nisar whispers to her that a large order will come next week. May she tell her brother? || Secret order: may she tell her brother? || 7
 No. That would be passing on inside information. || NO
@@ -89,7 +89,7 @@ It must be within twenty-one days. || 21 DAYS
 It will destroy all papers after five years. Is that right? || Papers destroyed after 5 years: right? || 8
 Wrong again. It must be eight financial years. || 8 FINANCIAL YEARS
 ## Five questions, the way the paper asks them
-Ms Farida looks at the clock, so quickly. First. What is the limit for all underwriting? || 1. Total underwriting: up to? || 7
+Ms Farida looks at the clock, so let us do five quick questions. First. What is the limit for all underwriting? || 1. Total underwriting: up to? || 7
 Twenty times the liquid net worth. || 20 TIMES LIQUID NET WORTH
 Second. For how long is the registration valid? || 2. Registration: valid for? || 6
 It is permanent, unless SEBI suspends or cancels it. || PERMANENT

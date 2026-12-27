@@ -1,0 +1,94 @@
+# A12b · "Under the waterfall" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A3.3 (golden rules, debit and credit, normal balances).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice.
+- Story: Kuttalam waterfall, near Sankari's stall: Thenmozhi, Ponnusamy, Isakki, Sankari. Case: Jambunadhi Commercial Bank, Courtallam road, Nagercoil: Sheeba, Rajan.
+- Greeting / goodbye: fresh for A12b.
+===
+## Opening
+Hold your glasses tight, the spray comes all the way over here. Everybody stands under the water at Kuttalam, and we sit on the rock beside it. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Look at the pool. On one side the water comes in, on the other it goes out. For accounts it is the same, there are two sides. || Water comes IN · water goes OUT
+The left side is called debit, the right side is called credit. Nothing more. Debit is not bad, and credit is not good. They are only left and right. || DEBIT = LEFT side · CREDIT = RIGHT side
+Yesterday we had three cupboards, for persons, things and costs. Today each one gets a rule. These three rules are asked more often than nearly anything else in this paper, and you will need them in every class from now on. || Three kinds, THREE GOLDEN RULES
+## Persons: who receives, who gives
+We begin with persons. Sankari pays one thousand rupees to Ram, who brings her the oil. Ram gets something. So Ram is on the left. || Rs 1,000 paid to Ram: Ram RECEIVES
+The next day her customer Fathima gives her five hundred. Fathima gives. So Fathima is on the right. || Rs 500 from Fathima: Fathima GIVES
+Debit the receiver, credit the giver. That is the rule for persons. || PERSONAL: DEBIT the RECEIVER, CREDIT the GIVER
+And when Sankari puts her own money into the business, she is the giver. So her capital is on the right. || Owner brings money: CAPITAL = CREDIT
+Say it from memory. What is the rule for personal accounts? || Rule for PERSONAL accounts? || 8
+Debit the receiver, credit the giver. || DEBIT the RECEIVER, CREDIT the GIVER
+We pay the rent by cheque. The money comes from the bank. Is the bank debited or credited? || Paid by cheque: bank debited or credited? || 7
+Credited. The bank gives. || CREDIT: the bank GIVES
+## Things: what comes in, what goes out
+Now things, and for this you only need to look at the water. A table is carried into the shop. It comes in, so left. || Table comes IN: DEBIT
+Cash goes out for it, so right. || Cash goes OUT: CREDIT
+Debit what comes in, credit what goes out. || REAL: DEBIT what COMES IN, CREDIT what GOES OUT
+It is the same for goodwill and for a patent, even though you cannot see them. || also for GOODWILL, PATENT
+What is the rule for real accounts? || Rule for REAL accounts? || 8
+Debit what comes in, credit what goes out. || DEBIT what COMES IN, CREDIT what GOES OUT
+Which rule belongs to the cash account? || Cash account: which rule? || 7
+The same one, because cash is a thing. || REAL: comes in, goes out
+Sankari buys a chair and pays cash. What is debited, and what is credited? || Chair for cash: debit? credit? || 9
+Furniture is debited, cash is credited. || FURNITURE Dr · CASH Cr
+## Costs and incomes
+Third, costs and incomes. She pays wages to her helper. Something is gone, a cost. Left. || Wages: EXPENSE = DEBIT
+She gets a commission. That is income. Right. || Commission: INCOME = CREDIT
+Debit all expenses and losses, credit all incomes and gains. || NOMINAL: DEBIT all EXPENSES and LOSSES, CREDIT all INCOMES and GAINS
+Now the place where most people slip. She pays the salary in cash. Which rule do you take? Two, because there are two accounts. || SALARY paid in CASH: two accounts, two rules
+Salary is a cost, so left. Cash goes out, so right. || SALARY Dr (expense) · CASH Cr (goes out)
+So never ask, which rule is for this deal? Ask, which two accounts are there, and which kind is each? || 1. Which TWO accounts? 2. Which KIND is each? 3. Then the rule
+What is the rule for nominal accounts? || Rule for NOMINAL accounts? || 9
+Debit all expenses and losses, credit all incomes and gains. || DEBIT EXPENSES, LOSSES · CREDIT INCOMES, GAINS
+A shopkeeper receives rent for his upper room, in cash. What is debited, and what is credited? || Rent received in cash: debit? credit? || 9
+Cash is debited, rent is credited. || CASH Dr · RENT RECEIVED Cr
+## The modern way
+Ponnusamy learnt it with three rules. In your computer there are five boxes, and the rule there is only, does it grow or shrink? || MODERN way: does it GROW or SHRINK?
+Assets and expenses grow on the left. Liabilities, capital and income grow on the right. || GROW on DEBIT: ASSETS, EXPENSES (and drawings) · GROW on CREDIT: LIABILITIES, CAPITAL, INCOME
+If they shrink, it is the other way round. She pays back a loan, the debt gets smaller, so debit. || LOAN repaid: liability SHRINKS = DEBIT
+From this you also see on which side the balance usually lies. An asset has a debit balance. A debt has a credit balance. || NORMAL BALANCE: assets, expenses, drawings = DEBIT · liabilities, capital, income = CREDIT
+A debtor has a debit balance, and a creditor a credit balance. The words tell you. || DEBTOR: debit balance · CREDITOR: credit balance
+And at the end of the year the profit goes to the owner. The profit and loss account is debited, and the capital is credited. || PROFIT to the owner: PROFIT AND LOSS Dr · CAPITAL Cr
+Which balance does an asset normally have? || Asset: normal balance? || 6
+Debit. || DEBIT
+An income grows. Debit or credit? || Income grows: debit or credit? || 6
+Credit. || CREDIT
+Sankari pays back five thousand of her loan. Is the loan account debited or credited? || Loan repaid: loan account? || 7
+Debited. || DEBIT
+## Why is it the other way round in the bank?
+Now Isakki, our peon, asks something that every customer asks. Sir, I put in ten thousand, and in my passbook it says credit. But cash came in. Shouldn't it be debit? || Rs 10,000 deposited, the passbook says CREDIT. Why?
+It depends on whose book it is. A passbook is a page from the bank's book. For the bank, Isakki is a person who gives. So credit. || The passbook is the BANK's book: the customer GIVES = CREDIT
+The debit is there as well, but in the bank's cash. || BANK: CASH Dr 10,000 · ISAKKI Cr 10,000
+When he takes out two thousand, he receives. So debit. || Withdrawal Rs 2,000: ISAKKI Dr · CASH Cr
+A customer deposits three thousand. In the bank's books, is his account debited or credited? || Deposit Rs 3,000: customer's account in the bank? || 7
+Credited. || CREDIT
+And when he withdraws? || Withdrawal: customer's account? || 6
+Debited. || DEBIT
+## Nagercoil, Jambunadhi Commercial Bank
+Dry your hands, now let us test the rules on a new shop. In Nagercoil, Rajan reads out the deals of a banana trader at Jambunadhi Commercial Bank, and Sheeba says which side. || Jambunadhi Commercial Bank, Nagercoil
+He takes a delivery van and gives a bill of exchange for it, so a written promise to pay later. What is debited, what is credited? || Van against a bill: debit? credit? || 11
+The van is debited, bills payable is credited. || DELIVERY VAN Dr · BILLS PAYABLE Cr
+He sells goods to a hotel on credit. Who is debited? || Goods sold to a hotel on credit: debit? || 7
+The hotel, for it receives. || the HOTEL
+He takes eight hundred from the box for his family. What is debited? || Rs 800 for his family: debit? || 7
+Drawings. || DRAWINGS
+And his electricity bill, paid in cash. What is debited, what is credited? || Electricity in cash: debit? credit? || 9
+Electricity is debited, cash is credited. || ELECTRICITY Dr · CASH Cr
+## Five questions, the way the paper asks them
+The sun is warm on the rock, and we do five quick ones. First. On which side of an account does a debit stand? || 1. Debit: which side? || 6
+Left. || LEFT
+Second. Debit the receiver, credit the giver. For which accounts? || 2. "Debit the receiver": which accounts? || 6
+Personal accounts. || PERSONAL
+Third. Which rule is used for the rent account? || 3. Rent account: which rule? || 8
+Debit all expenses and losses, credit all incomes and gains. || NOMINAL rule
+Fourth. A debt gets smaller. Debit or credit? || 4. A liability falls: debit or credit? || 6
+Debit. || DEBIT
+Fifth. Why is capital credited, because the owner gives, or because he receives? || 5. Capital is credited because the owner …? || 8
+Because the owner gives. The business owes it to him. || he GIVES: the business OWES it
+## From memory
+Put your feet in the water and look at nobody. What are the three rules? || M: PERSONAL: receiver Dr, giver Cr → REAL: comes in Dr, goes out Cr → NOMINAL: expenses, losses Dr · incomes, gains Cr → MODERN: assets, expenses grow Dr · liabilities, capital, income grow Cr → BANK's book: customer's deposit = CREDIT || 16
+Debit the receiver, credit the giver. Debit what comes in, credit what goes out. Debit all expenses and losses, credit all incomes and gains. || RECEIVER / GIVER · IN / OUT · EXPENSES / INCOMES
+And which question do you ask before any rule? || Before the rule: which question? || 8
+Which two accounts are there, and which kind is each? || TWO accounts, which KIND?
+Sankari calls from her stall. She sold so much today that she does not know any more what was cash and what was cheque. || What was CASH, what was CHEQUE?
+For this there is one book that is two books at the same time. Dry your feet first, or the pages stick together. || One book that is TWO books: next

@@ -102,7 +102,7 @@ N022 · Before she underwrites, she looks at three things. Can the project work?
 
 > 1 C: "Before underwriting: PROJECT FEASIBILITY · LOCATION · GOVERNMENT RULES and policy"
 
-N023 · The second thing that is forbidden, she may not manage the issue of her own firm.
+N023 · So outsourcing due diligence or the offer document is forbidden. Next, she may not manage the issue of her own firm.
 
 > 1 C: "NOT its OWN issue"
 
@@ -190,7 +190,7 @@ N043 · At least fifteen per cent.
 
 ## Books, complaints and one officer
 
-N044 · How long must she keep her books and papers? Eight financial years. The old books say five.
+N044 · Now let us look at her compliance rules. How long must she keep her books and papers? Eight financial years, though old textbooks still say five.
 
 > 1 C: "RECORDS: 8 FINANCIAL YEARS (old: 5)"
 
@@ -202,7 +202,7 @@ N046 · Every firm must have a compliance officer. That is a person who sees tha
 
 > 1 C: "COMPLIANCE OFFICER: compulsory"
 
-N047 · And twice a year she sends SEBI her results, even before the auditor has checked them.
+N047 · And twice a year she sends SEBI her unaudited half-yearly financial results, even before the auditor has checked them.
 
 > 1 C: "HALF-YEARLY UNAUDITED results to SEBI"
 
@@ -260,7 +260,7 @@ N060 · If she has an interest of her own, she must avoid it or say it openly.
 
 > 1 C: "CONFLICT OF INTEREST: avoid, disclose"
 
-N061 · She may never help to move a price by trick.
+N061 · She may never help manipulate a share price.
 
 > 1 C: "NO false market, NO price manipulation"
 
@@ -324,7 +324,7 @@ N075 · Wrong again. It must be eight financial years.
 
 ## Five questions, the way the paper asks them
 
-N076 · Ms Farida looks at the clock, so quickly. First. What is the limit for all underwriting?
+N076 · Ms Farida looks at the clock, so let us do five quick questions. First. What is the limit for all underwriting?
 
 > 1 C: "1. Total underwriting: up to?" · H: 7 s
 

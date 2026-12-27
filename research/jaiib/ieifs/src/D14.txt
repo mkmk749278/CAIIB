@@ -46,13 +46,13 @@ It becomes weaker. || WEAKER
 Overnight money becomes costlier. Will the rates on commercial paper rise or fall? || Overnight rate up: CP rates? || 6
 They rise. || RISE
 ## Two limits for foreign money
-The bank buys and sells dollars all day. In the evening something is always left over, too many dollars or too few. This is an open position. || OPEN POSITION: foreign money not yet matched
+Now let us see how the treasury room protects itself from forex risk. The bank buys and sells dollars all day, and in the evening something is always left over, too many dollars or too few. This is an open position. || OPEN POSITION: foreign money not yet matched
 And an open position overnight is a risk. While we sleep, the price can move. So there is a limit. || Overnight: the price can move
-The net overnight open position limit may be at most a quarter of the bank's total capital. Total means tier one and tier two together. || NET OVERNIGHT OPEN POSITION LIMIT: at most 25% of TOTAL CAPITAL (Tier 1 + Tier 2)
+The net overnight open position limit, or NOOP, may be at most a quarter of the bank's total capital, that is, core tier one and supplementary tier two capital together. || NET OVERNIGHT OPEN POSITION LIMIT: at most 25% of TOTAL CAPITAL (Tier 1 + Tier 2)
 The second danger is time. Dollars come in March, but we must pay in May. Such differences are gaps. || GAP: money in and money out on different dates
 All gaps together may be at most six times the total capital. This is the aggregate gap limit. || AGGREGATE GAP LIMIT: at most 6 TIMES total capital
 Do not mix them. The open position is a quarter. The gaps are six times. || 25% ↔ 6 TIMES
-And since March twenty twenty-six there is one more. The open position in rupees against foreign money may be at most a hundred million dollars at the end of the day. || Open position in RUPEE: at most USD 100 MILLION at day end, since March 2026
+And since March twenty twenty-six there is one more cap on top of this: the end-of-day open position in rupees against foreign currencies may be at most a hundred million dollars. || Open position in RUPEE: at most USD 100 MILLION at day end, since March 2026
 Our tier one is eight hundred crore, and tier two is two hundred. How high may the overnight open position be? || Tier 1: 800 · Tier 2: 200 → 25% = ? || 12
 A quarter of a thousand. Two hundred and fifty crore. || 25% × 1,000 = Rs 250 CRORE
 And how high may all the gaps be? || 6 × 1,000 = ? || 8
@@ -73,11 +73,11 @@ The back office. || BACK OFFICE
 Tarini wants to confirm her own trade quickly, because the clerk is ill. Is that allowed? || Dealer confirms her own trade: allowed? || 7
 No, never. || NO
 ## How a crisis spreads
-You know the word contagion. But how does the illness really move? There are four ways. || CONTAGION: 4 channels
+Before we wrap up, one last link across markets. You know the word contagion, but how does a crisis actually travel from one market to another? There are four ways. || CONTAGION: 4 channels
 One. A lender loses money in one country, and calls back its loans in another. || 1. COMMON LENDER calls back loans
 Two. Somebody needs cash at once, and sells whatever can be sold. That is often a good paper, and so even good things fall. || 2. FIRE SALES of good, liquid assets
 Three. A bank fails, and those who lent to it are in trouble too. || 3. COUNTERPARTY fails
-Four. Fear. Everybody runs because everybody runs, towards gold and dollars. || 4. HERD behaviour, FLIGHT TO SAFETY
+Four. Pure fear, herd panic, where everyone rushes for safety in gold and dollars just because others are running. || 4. HERD behaviour, FLIGHT TO SAFETY
 The world has seen it often. In nineteen ninety-seven it began in Thailand, the Asian crisis. Fixed rates, and debts in dollars. || 1997: ASIAN FINANCIAL CRISIS, fixed rates + short-term dollar debt
 In two thousand and eight it was houses in America, bought with loans that could not be paid back. || 2008: GLOBAL FINANCIAL CRISIS, US SUBPRIME home loans
 And from twenty ten the debts of some euro countries. || 2010 to 2012: EUROZONE DEBT CRISIS

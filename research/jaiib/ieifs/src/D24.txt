@@ -32,7 +32,7 @@ The fund does not simply give a bag of money. What does it get for it? || What d
 Often ordinary equity shares. || 1. EQUITY SHARES
 Most often it takes preference shares that must become equity later. So it is paid first if the company fails, and it is an owner if it succeeds. || 2. COMPULSORILY CONVERTIBLE PREFERENCE SHARES: most used
 There are also debentures that must be converted. || 3. COMPULSORILY CONVERTIBLE DEBENTURES
-Then an unusual thing, a conditional loan. It has no fixed interest. The company pays a part of its sales, as soon as it sells something. || 4. CONDITIONAL LOAN: no interest, a ROYALTY on sales
+Then an unusual instrument, a conditional loan. It has no fixed interest; instead, the company pays a royalty on its sales as soon as it starts selling. || 4. CONDITIONAL LOAN: no interest, a ROYALTY on sales
 And an income note is a mixture. A small interest, and a small part of the sales. || 5. INCOME NOTE: LOW interest + royalty
 The first three count as equity, also for the Reserve Bank. A debenture that is never converted does not. || EQUITY INSTRUMENTS: the first three · a non-convertible debenture is NOT
 In a conditional loan, what does the company pay instead of interest? || Conditional loan: instead of interest? || 7
@@ -51,12 +51,12 @@ Loss of control. || LOSS OF CONTROL
 A venture capitalist is a guest. He comes, he helps, and he goes. The going is called exit, and it is asked again and again. || EXIT: how the investor leaves
 The most beautiful way is the public issue. The company is listed, and the fund sells its shares on the exchange. || 1. PUBLIC ISSUE (IPO): usually the best price
 The second is that a large company buys the whole firm. || 2. SALE to a company, MERGER
-The third is that another fund buys his part. || 3. SECONDARY SALE: to another fund
+The third exit is a secondary sale, where another fund buys the investor's stake. || 3. SECONDARY SALE: to another fund
 In the fourth way the founders buy back his shares themselves. || 4. BUYBACK by the PROMOTERS
-And the sad way, the company is closed, and he writes his money off. || 5. LIQUIDATION, write-off
+And the fifth is the sad way, liquidation, where the company is closed and the investor writes the money off. || 5. LIQUIDATION, write-off
 If the options are public issue, merger and buyback, then all of them are right. || TRAP: "all of these" is often RIGHT
-Two rights belong here. Suppose the fund has a buyer for the whole firm, but a small owner refuses. The fund may drag him along. || DRAG-ALONG: the small owner MUST sell too
-And the other way round. If the founders sell, the fund may say, take me along at the same price. || TAG-ALONG: the investor MAY sell too, same price
+Two exit rights belong here. Suppose the fund has a buyer for the whole firm, but a small shareholder refuses; the fund uses its drag-along right to bring him along. || DRAG-ALONG: the small owner MUST sell too
+And the other way round is the tag-along right. If the founders sell, the fund can say, take me along at the same price. || TAG-ALONG: the investor MAY sell too, same price
 Another fund takes over the shares. What is this exit called? || Sold to another fund: called? || 7
 Secondary sale. || SECONDARY SALE
 Which right forces a small owner to sell with the others? || Small owner is forced to sell: which right? || 7
@@ -66,7 +66,7 @@ Yes, a sad one. || YES
 ## Three categories
 Venture capital is only one room in a larger house. The house is called alternative investment funds. Private money is collected and invested by a plan. || ALTERNATIVE INVESTMENT FUNDS (AIF): privately pooled money
 Category one has funds that are useful for the country. Venture capital, small firms, infrastructure, social funds, and angels. || CATEGORY I: VENTURE CAPITAL · SME · INFRASTRUCTURE · SOCIAL · ANGEL
-Category two is what is left between. Private equity and debt funds. || CATEGORY II: PRIVATE EQUITY · DEBT FUNDS
+Category two covers funds that do not fall into category one or three, such as private equity funds and debt funds. || CATEGORY II: PRIVATE EQUITY · DEBT FUNDS
 Category three may borrow in order to bet more, and trade with derivatives. Hedge funds belong here. || CATEGORY III: HEDGE FUNDS, may use LEVERAGE and derivatives
 One and two may not borrow, only for a short time when money is late. || I and II: no leverage, except temporary
 A scheme may have a thousand investors at most. || At most 1,000 INVESTORS in a scheme
