@@ -8,12 +8,12 @@
 ===
 ## Opening
 Do not lean on the glass, Gopal has just polished it. Behind it are forty kinds of sweet, and yet there are only five trays. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
-With funds it is the same. Hundreds of names, and five trays. Asif has only to know the trays. || Hundreds of funds, FIVE groups
+With open-ended mutual funds it is the same: SEBI sorts hundreds of schemes into just five trays, and Asif only has to know those trays. || Hundreds of funds, FIVE groups
 And the new fund for ten rupees a unit? It is not cheap. A small sweet for ten rupees or a large one for a hundred, what counts is how it grows. || Rs 10 a unit is NOT cheap: only GROWTH counts
 First we ask when you can get in and out. Then we go along the five trays. And at the end we look at the new fund. || 1. When in, when out? 2. Shares 3. Bonds 4. The other trays 5. New fund offer
 ## When in, when out?
 This is the first way to sort them, by their structure. || BY STRUCTURE
-In an open-ended fund Asif can buy and give back on any working day. It has no last day. || OPEN-ENDED: buy and sell any day at the unit value · no end date
+In an open-ended fund, Asif can buy units or sell them back on any working day; it has no fixed maturity date. || OPEN-ENDED: buy and sell any day at the unit value · no end date
 A close-ended fund has a fixed last day. He can get in only at the beginning. || CLOSE-ENDED: FIXED maturity date · entry only at the start
 And if he needs money before? Then he sells his units on the stock exchange. That is why it must be listed there. || Must be LISTED on a stock exchange
 The third opens its door only at certain times. An interval scheme. || INTERVAL SCHEME: open only at certain times
@@ -59,7 +59,7 @@ The fourth tray is solution-oriented funds, built for one goal like retirement o
 And the fifth is called others, but it is asked most. An index fund simply buys what is in an index, for example all fifty companies of the Nifty. || INDEX FUND: copies an INDEX, at least 95%
 Nobody has to choose there, so it is cheap. || PASSIVE → low cost
 A fund of funds does not buy shares. It buys units of another fund, at least ninety-five per cent. || FUND OF FUNDS: buys OTHER FUNDS, at least 95%
-And with gold or silver it is a commodity fund. || COMMODITY FUND: gold, silver, commodity contracts
+And if it invests in gold, silver, or commodity contracts, it is a commodity fund. || COMMODITY FUND: gold, silver, commodity contracts
 Which fund copies an index? || Copies an index? || 6
 An index fund. || INDEX FUND
 How much of its money must a fund of funds have in other funds? || Fund of funds: at least? || 6

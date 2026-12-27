@@ -1,6 +1,6 @@
 # A24b · "A bill with nothing behind it" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 5 of 5 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 7 / 9 / 8 and 8 / 8 / 8 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: A8.5 and A8.6 (accommodation bills; bills receivable and bills payable books; rebate on bills discounted).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Negotiable Instruments Act, 1881, section 43. Calculator: basic, 12 digits.
 - Story: Porunai Bank, Tenkasi: Kabir the tailor, Marimuthu, Zakira, Ponnusamy, Thenmozhi. Case: Pandiyar Bank, Pandalur: Rosamma, Ilyas.

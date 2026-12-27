@@ -9,7 +9,7 @@
 ## Opening
 Hop in, all of you, but do not start it, the jeep has no brakes today. We only need its dashboard. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 Asif's fund has a dial like this too, and its needle is on red. It says how dangerous the fund is, and not how good. That is the risk-o-meter. || RISK-O-METER: how much RISK, not how good
-And the number that changes every morning is the net asset value. What is in the pot, minus what it owes, divided by the units. || NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units
+And the number that changes every morning is the net asset value, the fund's assets minus its liabilities, divided by the number of units. || NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units
 We begin with this number, because it is a sum in the exam. Then costs, then the needle, then the ways to pay in, and at last, what did it bring me? || 1. NAV 2. Costs 3. The needle 4. Paying in 5. Return
 ## The number of the morning
 The fund has shares worth ninety-eight lakh, and four lakh in cash. It owes two lakh. And there are five lakh units. || Shares 98 lakh + cash 4 lakh − owes 2 lakh · 5 lakh units
@@ -17,14 +17,14 @@ Ninety-eight plus four is a hundred and two. Minus two is a hundred. A hundred l
 So one unit is worth twenty rupees today. || NAV = Rs 20
 It must be on the website by eleven at night on every working day. || PUBLISHED: by 11 PM every business day (old: 9 PM)
 For equity funds it is rounded to two decimal places; for debt funds and index funds, to four. || DECIMALS: share funds 2 · debt and index funds 4
-And at which value does Asif buy? At that of the day on which his money has really reached the fund. The clock stops at three in the afternoon. || Value of the day the MONEY ARRIVES, before 3 PM
+And at which NAV does Asif buy? At the NAV of the day his money actually reaches the fund, with the cut-off time at three in the afternoon. || Value of the day the MONEY ARRIVES, before 3 PM
 A fund has forty-nine lakh in shares, three lakh in cash, and owes two lakh. There are two lakh units. What is the net asset value? || (49 + 3 − 2) ÷ 2 = ? || 16
 Twenty-five rupees. || 50 ÷ 2 = Rs 25
 To how many decimal places for a debt fund? || Debt fund: decimals? || 6
 Four. || 4
 ## What does it cost?
 The cook wants to be paid. Every day a small piece is taken from the pot. This is the expense ratio. || EXPENSE RATIO: yearly cost in % of the pot
-There is an upper limit for it, and the new rules have made it cleaner. It is now called base expense ratio, and taxes are counted apart. || Since April 2026: BASE EXPENSE RATIO, taxes counted apart
+There is an upper limit for it, and the new rules have made it cleaner. It is now called base expense ratio, and taxes are charged separately. || Since April 2026: BASE EXPENSE RATIO, taxes counted apart
 For an index fund it is at most zero point nine per cent. || INDEX FUND: at most 0.90%
 Then there was a fee for coming in, the entry load. It is forbidden since two thousand nine. || ENTRY LOAD: abolished, AUGUST 2009
 A fee for going out is allowed, the exit load. Often one per cent, if you leave within a year. || EXIT LOAD: allowed, often 1% within a year
@@ -39,12 +39,12 @@ Now the dial. It has six fields. It begins with low, and then low to moderate. |
 Then moderate, and moderately high. Then high, and at the end very high. || 3. MODERATE · 4. MODERATELY HIGH · 5. HIGH · 6. VERY HIGH
 Until twenty twenty there were five. Very high is new since January twenty twenty-one. || SIX levels since JANUARY 2021 (old: five)
 It is checked every month, with what is really in the pot, and shown within ten days. || Checked every MONTH, shown within 10 days
-And beside it is a second dial, that of the benchmark. So Asif sees whether his fund is wilder than the market. || Two dials: SCHEME and BENCHMARK
+And beside it is a second dial for the benchmark, the market index the fund is measured against, so Asif can see whether his fund is wilder than the market. || Two dials: SCHEME and BENCHMARK
 What are these dangers? Share prices fall, that is market risk. Interest rates rise and bonds lose value, that is interest rate risk. || MARKET RISK · INTEREST RATE RISK
 A company does not pay, that is credit risk. And nobody wants to buy my bond today, that is liquidity risk. || CREDIT RISK · LIQUIDITY RISK
 Many shares help against the bad luck of one company. They do not help if the whole market falls. || DIVERSIFICATION: helps against ONE company's risk, not the MARKET'S
 And if one bond in the pot goes bad, the fund may put it into a separate small pot. This is called side pocketing. || SIDE POCKETING: the bad bond in a SEGREGATED portfolio
-How many levels has the risk-o-meter? || Risk-o-meter: levels? || 6
+How many levels does the risk-o-meter have? || Risk-o-meter: levels? || 6
 Six. || SIX
 Which is the highest? || Highest level? || 6
 Very high. || VERY HIGH

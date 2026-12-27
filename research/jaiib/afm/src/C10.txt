@@ -19,7 +19,7 @@ The rule is short. Divide the rate, and multiply the periods. || RATE ÷ m · YE
 Every half-year, the rate by two and the periods times two. Every quarter, by four and times four. Every month, by twelve and times twelve. || HALF-YEARLY: 2 · QUARTERLY: 4 · MONTHLY: 12
 A deposit is compounded quarterly for one year. How many periods do you count, and what do you do with the rate? || QUARTERLY · 1 year: how many periods? the rate? || 9
 Four periods, and the rate is divided by four. || 4 periods · r ÷ 4
-As a formula, the amount is P times one plus r by four, to the power of four. The paper has asked for exactly this line. || AMOUNT = P × (1 + r/4)⁴ for 1 year
+As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four, the paper has asked for this exact line. || AMOUNT = P × (1 + r/4)⁴ for 1 year
 ## The effective rate
 The ten per cent on the paper is the nominal rate. The ten point three eight is the effective annual rate. It tells you what you really pay or earn in a year. || NOMINAL 10% → EFFECTIVE ANNUAL RATE 10.38%
 You find it like this. One plus the rate of one period, multiplied by itself for each period in the year. Then take away one. || EFFECTIVE ANNUAL RATE = (1 + r/m)ᵐ − 1
@@ -97,7 +97,7 @@ Aslam may put the calculator down. Five questions, the way the paper asks them. 
 The true rate for a year, after you have counted how often interest is added. || true yearly rate after compounding: (1 + r/m)ᵐ − 1
 Second. Interest is added every half-year for seven years. How many periods? || 2. HALF-YEARLY · 7 years: PERIODS? || 7
 Fourteen. || 14
-Third. Money shall double in six years. Which rate, by the rule of seventy-two? || 3. DOUBLE in 6 years: RATE? || 8
+Third. You want your money to double in six years. Which rate do you need, by the rule of seventy-two? || 3. DOUBLE in 6 years: RATE? || 8
 Twelve per cent. || 12%
 Fourth. The difference between compound and simple interest for two years. What is the short formula? || 4. DIFFERENCE, 2 years: formula? || 9
 Principal times r squared. || P × r²

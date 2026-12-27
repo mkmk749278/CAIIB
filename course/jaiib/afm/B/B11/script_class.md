@@ -210,7 +210,7 @@ N047 · It goes into the owners' money, but it does not count for the earnings p
 
 > 1 C: "OCI → OTHER EQUITY · not in EPS"
 
-N048 · And do you remember aunt Valliammai's preference share? It has to be paid back one day. For Ind A-S that is a debt, not equity.
+N048 · And do you remember aunt Valliammai's preference share? It has to be paid back one day. Under Ind A-S, that is a financial liability, a debt, not equity.
 
 > 1 C: "REDEEMABLE PREFERENCE SHARES in Ind AS = a LIABILITY"
 
@@ -240,7 +240,7 @@ N054 · It names the full set, and it allows no extraordinary items. It gives no
 
 > 1 C: "Ind AS 1: complete set · NO extraordinary items · no rigid FORMAT"
 
-N055 · And if a company changes its policy backwards, it must show a third balance sheet, that of the beginning.
+N055 · And if a company changes its accounting policy retrospectively, it must show a third balance sheet from the start of the comparative period.
 
 > 1 C: "policy changed RETROSPECTIVELY → + OPENING balance sheet"
 

@@ -14,7 +14,7 @@ N001 · Your calculator, please, and one deep breath. Sankari sits across from y
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · The words you have sorted already. Now come the numbers. The exam gives such a sum in nearly every paper, and nearly all of them are built from only three lines.
+N002 · You have already sorted out the terms. Now come the numbers. The exam gives a sum like this in nearly every paper, and nearly all of them are built from only three lines.
 
 > 1 C: "THREE lines are enough"
 
@@ -40,7 +40,7 @@ N007 · Five lakh ninety-five thousand.
 
 > 1 C: "Rs 5,95,000"
 
-N008 · On the last evening, goods for ninety-five thousand are still there. So what has left the store cost her how much?
+N008 · On the last evening, goods worth ninety-five thousand are still in the store. So how much did the goods that left the store cost her?
 
 > 1 C: "− closing stock 95,000 = ?" · H: 8 s
 
@@ -250,7 +250,7 @@ N058 · One line that turns one into the other. A profit of one fifth on sales. 
 
 > 1 C: "1/5 ON SALES: sales 5 · profit 1 · cost 4"
 
-N059 · So on cost, it is which part?
+N059 · So on cost, what fraction is it?
 
 > 1 C: "… on COST?" · H: 8 s
 
@@ -362,7 +362,7 @@ N084 · Cost of goods sold, gross profit, net profit.
 
 > 1 C: "COGS · GROSS · NET"
 
-N085 · Twenty per cent on sales. Which number is one hundred?
+N085 · Twenty per cent on sales. Which figure do you take as one hundred?
 
 > 1 C: "20% ON SALES: what is 100?" · H: 6 s
 

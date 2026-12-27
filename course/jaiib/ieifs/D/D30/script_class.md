@@ -190,7 +190,7 @@ N043 · But there is another name, and the exam likes to put it beside SEBI. AMF
 
 > 1 C: "ASSOCIATION OF MUTUAL FUNDS IN INDIA (AMFI), 1995"
 
-N044 · It is the club of the asset management companies. It wants the whole trade to grow and to be honest.
+N044 · It is the industry body of the asset management companies, working to grow the mutual fund industry and keep it honest.
 
 > 1 C: "The industry's own body: develops the trade, CODE OF CONDUCT"
 
@@ -236,7 +236,7 @@ N054 · Within three working days.
 
 ## And what may a bank do?
 
-N055 · Our bank sells funds too, and there are three things it may not do. It may not promise a return.
+N055 · Our bank sells mutual funds too, and there are three strict rules for it. First, it may not promise a return.
 
 > 1 C: "BANK as a seller: NO promise of a return"
 

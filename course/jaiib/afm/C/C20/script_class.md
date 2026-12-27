@@ -184,7 +184,7 @@ N041 · The trap is the small word next. If the question gives you the dividend 
 
 > 1 C: "given D0, just paid → D1 = D0 × (1 + g)"
 
-N042 · Ten rupees were just paid, and the growth is five per cent. So next year ten rupees fifty. The price is a hundred and five. Ten plus five, fifteen per cent.
+N042 · Ten rupees was just paid, and growth is five per cent, so next year is ten rupees fifty. Divided by the price of a hundred and five, that is ten per cent, plus five gives fifteen per cent.
 
 > 1 C: "10 × 1.05 = 10.50 · 10.50 ÷ 105 = 10% + 5% = 15%"
 
@@ -272,7 +272,7 @@ N062 · Safe six per cent, market twelve, beta one point five. Twelve minus six 
 
 > 1 C: "6 + 1.5 × (12 − 6) = 6 + 9 = 15%"
 
-N063 · On the basic calculator do the bracket first. Twelve minus six, times one point five, plus six. Then it is right by itself.
+N063 · On a basic calculator, do the bracket first: twelve minus six, times one point five, plus six. That way you get the right answer every time.
 
 > 1 C: "keys: 12 − 6 × 1.5 + 6 ="
 
@@ -326,7 +326,7 @@ N075 · Safe five per cent, market twelve, beta one point two five. It should br
 
 > 1 C: "should: 5 + 1.25 × 7 = 13.75%"
 
-N076 · It brings sixteen. That is more than you may ask for. So the share is too cheap, underpriced, and you buy.
+N076 · It brings sixteen per cent. That is more than the return you require. So the share is too cheap, underpriced, and you buy.
 
 > 1 C: "brings 16% > 13.75% → UNDERPRICED → buy"
 
@@ -356,7 +356,7 @@ N082 · Only a little less, because you need no agents, no printing, and no adve
 
 > 1 C: "NEW shares: + FLOTATION COST → a little more expensive than RETAINED EARNINGS"
 
-N083 · What do retained earnings cost? Zero, or as much as equity without the issue costs?
+N083 · Do retained earnings cost zero, or roughly the same as equity?
 
 > 1 C: "RETAINED EARNINGS: zero, or like EQUITY?" · H: 7 s
 

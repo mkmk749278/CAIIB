@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C21_r1a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C21_r1a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -44,7 +44,7 @@ So the average must lie nearer to fifteen. Today we find it, and it is one of th
 
 After that we see which weights you may use, what the next rupee costs, and three beliefs that are wrong.
 
-Six of ten lakh are her own. So its weight is sixty per cent. The bank's part is forty.
+Six lakh out of ten lakh is her own, so its weight is sixty per cent. The bank's share is forty per cent.
 
 Now each weight times its cost. Sixty per cent of fifteen is nine. Forty per cent of ten is four. Together thirteen per cent.
 
@@ -142,7 +142,7 @@ What the next rupee costs is the marginal cost of capital. And for a new project
 
 At which amount does the tree run empty? This is the breaking point.
 
-A firm has thirty lakh of kept profit, and it wants sixty per cent equity in its mix. Thirty by zero point six is fifty lakh.
+A firm has thirty lakh of retained earnings, its kept profit, and wants sixty per cent equity in its mix. Thirty divided by zero point six is fifty lakh.
 
 Why fifty, and not thirty? Because to each thirty lakh of its own, twenty lakh of debt is added.
 
@@ -152,7 +152,7 @@ A firm has twenty lakh of kept profit, and equity is to be fifty per cent. What 
 
 Forty lakh.
 
-Now put two lines on one sheet. On the first one stand the projects, the best on the left. It falls.
+Now picture two lines on one sheet. The first plots the return of each project, highest on the left, so the line slopes down.
 
 On the second one stands the cost of the next rupee. It climbs.
 
@@ -182,13 +182,13 @@ So less money comes in, and each rupee that does come in costs more.
 
 Next year's dividend is ten rupees, the price a hundred, the growth five per cent. Without issue costs that would be fifteen.
 
-But five per cent goes to the agents. Only ninety-five come in. Ten by ninety-five, plus five, is fifteen point five three.
+But five per cent goes to the agents. Only ninety-five rupees comes in. Ten divided by ninety-five, plus five, is fifteen point five three per cent.
 
 In the formula, you multiply the price by one minus the flotation cost.
 
 Kept profit has no issue costs. Only new money from outside has them.
 
-There is a short sum that comes for the WACC too. The WACC is fifteen per cent, the flotation cost five. Fifteen by zero point nine five is fifteen point seven nine.
+There is also a short exam sum for flotation cost on WACC. If WACC is fifteen per cent and flotation cost is five per cent, fifteen divided by zero point nine five gives fifteen point seven nine per cent.
 
 Now you. The WACC is eighteen per cent, and the flotation cost ten. What is it after the adjustment? (pause 13 seconds)
 

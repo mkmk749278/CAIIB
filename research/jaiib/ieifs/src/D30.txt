@@ -54,7 +54,7 @@ Kothari Pioneer. || KOTHARI PIONEER, 1993
 ## Who watches?
 Next, who watches over mutual funds? SEBI regulates them, not the Reserve Bank. || REGULATOR: SEBI
 But there is another name, and the exam likes to put it beside SEBI. AMFI, the Association of Mutual Funds in India, founded in ninety-five. || ASSOCIATION OF MUTUAL FUNDS IN INDIA (AMFI), 1995
-It is the club of the asset management companies. It wants the whole trade to grow and to be honest. || The industry's own body: develops the trade, CODE OF CONDUCT
+It is the industry body of the asset management companies, working to grow the mutual fund industry and keep it honest. || The industry's own body: develops the trade, CODE OF CONDUCT
 So, who regulates? SEBI. Who fosters and develops? AMFI. || REGULATES → SEBI · DEVELOPS → AMFI
 Whoever wants to sell mutual funds must hold an AMFI Registration Number, called an A-R-N. || SELLERS need an AMFI REGISTRATION NUMBER (ARN)
 Two more things protect Asif. If he wants his money back, he must have it within three working days. || MONEY BACK: within 3 WORKING DAYS
@@ -66,7 +66,7 @@ AMFI. || AMFI
 How soon must a fund pay out? || Pays out within? || 6
 Within three working days. || 3 WORKING DAYS
 ## And what may a bank do?
-Our bank sells funds too, and there are three things it may not do. It may not promise a return. || BANK as a seller: NO promise of a return
+Our bank sells mutual funds too, and there are three strict rules for it. First, it may not promise a return. || BANK as a seller: NO promise of a return
 It may not buy units back from one customer and give them to another. And it must say clearly that it is not liable for a loss. || NOT buy back units · must say: the bank is NOT liable
 If a bank wants to run its own mutual fund, it cannot do so inside a bank department; it must set up a separate subsidiary or a joint venture. || OWN fund: only through a SUBSIDIARY or JOINT VENTURE
 And how do mutual funds help the country? They channel small savings into companies, buy in the market when foreign investors sell, and vote at company meetings. || FOR THE COUNTRY: savings → companies · steadier market · better governance

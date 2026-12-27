@@ -130,7 +130,7 @@ At the bottom of the profit and loss there is one part more in Ind A-S. Gains th
 
 It goes into the owners' money, but it does not count for the earnings per share.
 
-And do you remember aunt Valliammai's preference share? It has to be paid back one day. For Ind A-S that is a debt, not equity.
+And do you remember aunt Valliammai's preference share? It has to be paid back one day. Under Ind A-S, that is a financial liability, a debt, not equity.
 
 So the dividend on it stands with the interest, as a finance cost. What happens to the debt to equity ratio? (pause 7 seconds)
 
@@ -144,7 +144,7 @@ Before the case, let us walk through the Ind A-S numbers that the paper asks in 
 
 It names the full set, and it allows no extraordinary items. It gives no fixed form, that comes from the schedule.
 
-And if a company changes its policy backwards, it must show a third balance sheet, that of the beginning.
+And if a company changes its accounting policy retrospectively, it must show a third balance sheet from the start of the comparative period.
 
 One hundred and ten is the family again, consolidation. The test is control, and control has three parts.
 

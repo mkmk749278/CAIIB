@@ -9,7 +9,7 @@
 ## Opening
 Lower your head, the door behind the counter is small. In the shelf lie leather books with dust on them, and next to them hums a computer. Both are the books of our bank. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
 Thenmozhi has learnt journal, ledger, trial balance. Now Ponnusamy says something that upsets her. A bank turns this round. We go to the customer's account first. || a shop: JOURNAL → LEDGER → TRIAL BALANCE · a bank: turned round
-Why, how, and which slip is a debit and which a credit, you see in the next minutes. Then you close the cash of a whole day with your own calculator. || 1 SLIP SYSTEM · 2 VOUCHERS · 3 ENTRIES of a day
+ || 1 SLIP SYSTEM · 2 VOUCHERS · 3 ENTRIES of a day
 ## Slips instead of a journal
 Imagine our counter at eleven o'clock. Thirty people wait, and each one wants to see the right balance at once. If we first wrote a journal, the last one would go home at night. || 30 people, each wants the right balance NOW
 But every customer brings a paper anyway. A pay-in slip, a cheque, a withdrawal form. This paper is our first entry. || the customer's own slip = the first record
@@ -46,7 +46,7 @@ Does a bank guarantee raise the total of the balance sheet on the day when we gi
 No. It stands below, as a contra item. || NO
 ## From leather to the computer
 Blow the dust off this one. In it Ponnusamy wrote every customer by hand. That was the first stage. || STAGE 1: MANUAL ledgers, bound books
-Then came machines that printed the ledger cards, and later a computer in each branch, on its own. The second stage. || STAGE 2: LEDGER POSTING MACHINES · branch computer = TOTAL BRANCH AUTOMATION
+Then came Advanced Ledger Posting Machines, ALPMs, that printed ledger cards, and later a standalone computer in each branch. That was the second stage. || STAGE 2: LEDGER POSTING MACHINES · branch computer = TOTAL BRANCH AUTOMATION
 And today all branches work in one common system, at the same moment. Core banking. || STAGE 3: CORE BANKING SOLUTION: all branches, one database, real time
 Now one click makes all the entries. The customer's account, the general ledger, the entry between branches. And at night the system closes the day. || one entry → customer + general ledger + inter-branch, at once · DAY END in the evening
 But the kinds of books stayed. The principal books are the cash book and the general ledger. All the detailed ones are subsidiary books, for savings, current accounts, deposits, loans, bills. || PRINCIPAL books: CASH BOOK · GENERAL LEDGER | SUBSIDIARY books: savings, current, deposit, loan ledgers, bills registers
@@ -57,12 +57,12 @@ The cash book and the general ledger. || CASH BOOK · GENERAL LEDGER
 It is nearly ten, and the grille goes up. For every entry, think from our side. The money of a customer is our debt. Cash is our property. || customer's deposit = our LIABILITY · cash, loans = our ASSET
 Somebody brings cash for his savings account. Debit cash, credit his account. If he takes cash, just the reverse. || DEPOSIT: Cash Dr → Customer · WITHDRAWAL: Customer Dr → Cash
 He sends money to another customer in our branch. Debit the sender, credit the receiver. || TRANSFER in the branch: Sender Dr → Receiver
-But if the receiver has his account in Madurai, our branch cannot credit him itself. It credits an account between the branches. And Madurai debits this account and credits the receiver. || other branch: Sender Dr → INTER-BRANCH A/c · MADURAI: INTER-BRANCH A/c Dr → Receiver
-Somebody buys a draft for forty thousand and pays forty thousand two hundred in cash. Two hundred are our commission. And that forty thousand rupees, who will get it? || DEMAND DRAFT 40,000 + commission 200, in cash
+But if the receiver has his account in Madurai, our branch cannot credit him itself. It credits the inter-branch account. And Madurai debits this inter-branch account and credits the receiver. || other branch: Sender Dr → INTER-BRANCH A/c · MADURAI: INTER-BRANCH A/c Dr → Receiver
+Somebody buys a draft for forty thousand and pays forty thousand two hundred in cash. Two hundred is our commission. And that forty thousand rupees, who will get it? || DEMAND DRAFT 40,000 + commission 200, in cash
 The person named in the draft. Until then it is our debt. The account is called drafts payable. || Cash Dr 40,200 → To DRAFTS PAYABLE 40,000 → To COMMISSION 200
 A draft is sold. Which account is credited with the amount of the draft? || Draft sold: its amount is credited to? || 8
 Drafts payable. || DRAFTS PAYABLE
-A customer gives us a cheque on another bank. We send it to the clearing. Debit clearing, credit the customer. But he can use the money only when it has really come. || CHEQUE on another bank: CLEARING Dr → Customer (usable after it is paid)
+A customer gives us a cheque on another bank. We send it for clearing. Debit clearing, credit the customer. But he can use the money only once the cheque actually clears. || CHEQUE on another bank: CLEARING Dr → Customer (usable after it is paid)
 A company pays back two lakh fifty thousand of its loan, from its current account. The loan is our asset, and it becomes smaller. What is the entry? || Loan repaid 2,50,000 from the current account: entry? || 11
 Debit the current account, credit the loan account. || Current A/c Dr 2,50,000 → To LOAN A/c 2,50,000
 ## A deposit that ends too early

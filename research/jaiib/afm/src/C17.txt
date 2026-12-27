@@ -42,13 +42,13 @@ Nostro. || NOSTRO
 Whoever deals with foreign money in India meets one law. The Foreign Exchange Management Act of nineteen ninety-nine, FEMA. || FEMA = FOREIGN EXCHANGE MANAGEMENT ACT, 1999
 Foreign exchange there means more than notes. A deposit in dollars, a draft, a traveller's cheque, a letter of credit in foreign money, all of this belongs to it. || FOREIGN EXCHANGE: currency, deposits, drafts, traveller's cheques, letters of credit, bills
 You may only deal with an authorised person. That is somebody to whom the Reserve Bank has given permission in writing. A bank, for example, or a money changer. || AUTHORISED PERSON: authorised by RBI · authorised dealer, money changer, offshore banking unit
-For everyday payments, like a bill for goods, you may as a rule buy dollars. Limits come from the central government, which asks the Reserve Bank first. || CURRENT ACCOUNT: allowed · restrictions by the CENTRAL GOVERNMENT, consulting RBI
+For everyday current account payments, like a bill for goods, you may as a rule buy dollars. Any limits come from the central government, in consultation with the Reserve Bank. || CURRENT ACCOUNT: allowed · restrictions by the CENTRAL GOVERNMENT, consulting RBI
 For loans and bonds across the border, the Reserve Bank lays down what is allowed, and asks the government. || CAPITAL ACCOUNT, debt: RBI, consulting the GOVERNMENT
 And whoever breaks the law pays up to three times the amount. If nobody can say how much it was, up to two lakh rupees. || PENALTY: up to 3 TIMES the amount · not measurable: up to Rs 2 LAKH
 If the person goes on with it, five thousand rupees more for each day. || continuing: up to Rs 5,000 a DAY
 The banks that deal in foreign money have also formed a club of their own, since nineteen fifty-eight. It is called FEDAI, and it makes the common rules of the trade. It is not a regulator like the Reserve Bank. || FEDAI, 1958 = FOREIGN EXCHANGE DEALERS' ASSOCIATION OF INDIA · self-regulatory
 Two clock times complete this. Banks trade the dollar against the rupee from nine in the morning until half past three. And at about one o'clock the company FBIL publishes the reference rate of the day. || OTC market: 9:00 AM to 3:30 PM · FBIL REFERENCE RATE: about 1:00 PM (earlier 1:30)
-Somebody buys ten lakh rupees' worth of dollars in a wrong way. How high can the penalty be? || wrong deal of Rs 10 LAKH: PENALTY up to? || 8
+Somebody buys ten lakh rupees' worth of dollars in violation of FEMA. How high can the penalty be? || wrong deal of Rs 10 LAKH: PENALTY up to? || 8
 Thirty lakh, three times the amount. || 3 × 10 = Rs 30 LAKH
 ## Buy low, sell high
 Now to the two prices. Eighty-four, and eighty-four twenty. The first one is the bid. For this price the bank buys the dollar. || 84.00 = BID: the bank BUYS
@@ -65,8 +65,8 @@ Ninety-two thousand and forty. || 1,000 × 92.04 = Rs 92,040
 ## The margin on top
 These two prices are for deals between banks. The branch has work too, so it takes a little for itself, the exchange margin. || INTERBANK rate + EXCHANGE MARGIN = rate for the CUSTOMER
 When the bank buys, it takes the margin off. When it sells, it puts the margin on. || BUYING: − MARGIN · SELLING: + MARGIN
-Take a margin of one tenth of a per cent. For buying, eighty-four minus eight point four paise. That is eighty-three ninety-one point six. || BUYING: 84.00 × 0.999 = Rs 83.916
-For selling, let us say the margin is fifteen hundredths of a per cent. Eighty-four twenty, plus twelve point six paise. || SELLING: 84.20 × 1.0015 = Rs 84.3263
+Take a margin of zero point one per cent. For buying, eighty-four rupees minus eight point four paise gives eighty-three point nine one six rupees. || BUYING: 84.00 × 0.999 = Rs 83.916
+For selling, let us say the margin is zero point one five per cent. Eighty-four rupees twenty paise, plus twelve point six paise. || SELLING: 84.20 × 1.0015 = Rs 84.3263
 The price when the money has already arrived by wire is called the TT rate. TT stands for telegraphic transfer. || TT BUYING, TT SELLING = TELEGRAPHIC TRANSFER, clean, no waiting
 If the bank must first wait until a bill is paid abroad, it gives a little less. That is the bill buying rate. || BILL BUYING RATE: lower, the bank waits for the money
 An exporter sells dollars to the bank. Is the margin added or taken off? || bank BUYS: MARGIN + or − ? || 7
@@ -76,7 +76,7 @@ So far we asked, how many rupees for one dollar? That is a direct quote. Home mo
 You can turn it round, and ask how many dollars you get for a hundred rupees. That is an indirect quote. || INDIRECT QUOTE: Rs 100 = 1.19 DOLLARS
 India used the indirect one until nineteen ninety-three. Since the second of August of that year we use the direct one. || INDIA: DIRECT quotes since 2 AUGUST 1993
 One is the reciprocal of the other. One divided by eighty-four is zero point zero one one nine dollars for a rupee. || 1 ÷ 84 = 0.0119 dollar per rupee
-With two prices you must also change their places. The new bid comes from the old ask. || INDIRECT BID = 1 ÷ DIRECT ASK · INDIRECT ASK = 1 ÷ DIRECT BID
+With two prices you must also swap their places, because dividing by the larger number gives the smaller rate, the new bid comes from the old ask. || INDIRECT BID = 1 ÷ DIRECT ASK · INDIRECT ASK = 1 ÷ DIRECT BID
 And the rule turns round as well. With an indirect quote the bank buys high, and sells low. || INDIRECT: BUY HIGH, SELL LOW
 One rupee is zero point zero one two dollars. Direct or indirect, for us in India? || Rs 1 = 0.012 DOLLAR: DIRECT or INDIRECT? || 8
 Indirect. || INDIRECT
@@ -94,7 +94,7 @@ Ninety-eight rupees forty. || 1.2 × 82 = Rs 98.40
 An exporter has a bill for a lakh of euros. The euro is at zero point nine nine two seven dollars, and Mumbai gives two prices for the dollar. Do you take the lower or the higher one? || EXPORTER, 1,00,000 EUR · 0.9927 · Mumbai: BID or ASK? || 9
 The lower one, the bid, because the bank buys. In the paper it was seventy-eight point eight four five, and that made about seventy-eight lakh twenty-seven thousand rupees. || 0.9927 × 78.845 = 78.2694 → about Rs 78,26,940
 ## Money without risk?
-There are people who look at such prices all day and search for a mistake. If the euro is cheaper by the direct way than over the dollar, they buy here and sell there, in the same second. || the same thing at two PRICES → buy cheap, sell dear
+There are people who look at such prices all day and search for a mistake. If the euro is cheaper by the direct way than over the dollar, they buy here and sell there, in the same second. || the same thing at two PRICES → buy low, sell high
 This is arbitrage. A profit without risk, from a difference in prices. With three currencies it is called triangular arbitrage. || ARBITRAGE = riskless profit from a price difference · TRIANGULAR: three currencies
 Because so many people do it, the difference disappears within seconds. || the difference soon DISAPPEARS
 Somebody borrows at five per cent in one country, and invests at nine in another. How large is the gain, before the exchange rate moves? || BORROW 5% · INVEST 9%: rough gain? || 8

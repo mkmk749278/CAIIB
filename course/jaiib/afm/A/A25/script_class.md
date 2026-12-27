@@ -18,7 +18,7 @@ N002 · Thenmozhi has learnt journal, ledger, trial balance. Now Ponnusamy says 
 
 > 1 C: "a shop: JOURNAL → LEDGER → TRIAL BALANCE · a bank: turned round"
 
-N003 · Why, how, and which slip is a debit and which a credit, you see in the next minutes. Then you close the cash of a whole day with your own calculator.
+N003 · 
 
 > 1 C: "1 SLIP SYSTEM · 2 VOUCHERS · 3 ENTRIES of a day"
 
@@ -158,7 +158,7 @@ N035 · Blow the dust off this one. In it Ponnusamy wrote every customer by hand
 
 > 1 C: "STAGE 1: MANUAL ledgers, bound books"
 
-N036 · Then came machines that printed the ledger cards, and later a computer in each branch, on its own. The second stage.
+N036 · Then came Advanced Ledger Posting Machines, ALPMs, that printed ledger cards, and later a standalone computer in each branch. That was the second stage.
 
 > 1 C: "STAGE 2: LEDGER POSTING MACHINES · branch computer = TOTAL BRANCH AUTOMATION"
 
@@ -200,11 +200,11 @@ N045 · He sends money to another customer in our branch. Debit the sender, cred
 
 > 1 C: "TRANSFER in the branch: Sender Dr → Receiver"
 
-N046 · But if the receiver has his account in Madurai, our branch cannot credit him itself. It credits an account between the branches. And Madurai debits this account and credits the receiver.
+N046 · But if the receiver has his account in Madurai, our branch cannot credit him itself. It credits the inter-branch account. And Madurai debits this inter-branch account and credits the receiver.
 
 > 1 C: "other branch: Sender Dr → INTER-BRANCH A/c · MADURAI: INTER-BRANCH A/c Dr → Receiver"
 
-N047 · Somebody buys a draft for forty thousand and pays forty thousand two hundred in cash. Two hundred are our commission. And that forty thousand rupees, who will get it?
+N047 · Somebody buys a draft for forty thousand and pays forty thousand two hundred in cash. Two hundred is our commission. And that forty thousand rupees, who will get it?
 
 > 1 C: "DEMAND DRAFT 40,000 + commission 200, in cash"
 
@@ -220,7 +220,7 @@ N050 · Drafts payable.
 
 > 1 C: "DRAFTS PAYABLE"
 
-N051 · A customer gives us a cheque on another bank. We send it to the clearing. Debit clearing, credit the customer. But he can use the money only when it has really come.
+N051 · A customer gives us a cheque on another bank. We send it for clearing. Debit clearing, credit the customer. But he can use the money only once the cheque actually clears.
 
 > 1 C: "CHEQUE on another bank: CLEARING Dr → Customer (usable after it is paid)"
 

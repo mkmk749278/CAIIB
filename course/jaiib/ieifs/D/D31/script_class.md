@@ -14,7 +14,7 @@ N001 · Do not lean on the glass, Gopal has just polished it. Behind it are fort
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · With funds it is the same. Hundreds of names, and five trays. Asif has only to know the trays.
+N002 · With open-ended mutual funds it is the same: SEBI sorts hundreds of schemes into just five trays, and Asif only has to know those trays.
 
 > 1 C: "Hundreds of funds, FIVE groups"
 
@@ -32,7 +32,7 @@ N005 · This is the first way to sort them, by their structure.
 
 > 1 C: "BY STRUCTURE"
 
-N006 · In an open-ended fund Asif can buy and give back on any working day. It has no last day.
+N006 · In an open-ended fund, Asif can buy units or sell them back on any working day; it has no fixed maturity date.
 
 > 1 C: "OPEN-ENDED: buy and sell any day at the unit value · no end date"
 
@@ -210,7 +210,7 @@ N048 · A fund of funds does not buy shares. It buys units of another fund, at l
 
 > 1 C: "FUND OF FUNDS: buys OTHER FUNDS, at least 95%"
 
-N049 · And with gold or silver it is a commodity fund.
+N049 · And if it invests in gold, silver, or commodity contracts, it is a commodity fund.
 
 > 1 C: "COMMODITY FUND: gold, silver, commodity contracts"
 

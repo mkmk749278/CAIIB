@@ -28,7 +28,7 @@ N004 · Out there at the counter sits the front office. It meets the customers, 
 
 > 1 C: "FRONT OFFICE: customers · deposits · loans · dealing"
 
-N005 · In here sits the back office. It settles, it books, it compares, it reports, and it checks the papers.
+N005 · In here sits the back office. It settles transactions, posts entries, reconciles accounts, files reports, and verifies documents.
 
 > 1 C: "BACK OFFICE: settlement · accounting · reconciliation · reporting · checking documents · clearing"
 
@@ -162,7 +162,7 @@ N036 · Clearing, debits eighteen, credits ten. That makes a net debit of eight.
 
 > 1 C: "Clearing: Dr 18 · Cr 10 → net debit 8"
 
-N037 · Now somebody says, we have thirty too much on the credit side in transfers, so let us use them against the others. Is this allowed?
+N037 · Now somebody says, we have a net credit of thirty lakh in transfers, so let us adjust it against the other categories. Is this allowed?
 
 > 1 C: "use the 30 credit against the others?" · H: 8 s
 
@@ -208,7 +208,7 @@ N047 · After five years it is moved into a separate account that is locked. The
 
 > 1 C: "credit older than 5 YEARS → BLOCKED ACCOUNT · Other Liabilities and Provisions"
 
-N048 · And the bank must keep CRR and SLR for it, the shares of deposits that lie with the Reserve Bank and in safe securities, as if it were a deposit.
+N048 · And the bank must maintain CRR and SLR on it, the mandatory reserves held with the Reserve Bank and in safe government securities, just as if it were a deposit.
 
 > 1 C: "counts for CRR and SLR"
 
@@ -234,7 +234,7 @@ N053 · There, too, two books must agree, ours and that of the bank in New York.
 
 > 1 C: "reconciled in REAL TIME · differences reported to top management at once"
 
-N054 · And for Nostro accounts, the time limits are different. Listen carefully to this pair. A debit that is open for more than two years needs full provision.
+N054 · For Nostro accounts, the time limits are different, listen carefully to this pair. Any debit open for more than two years needs a hundred per cent provision.
 
 > 1 C: "NOSTRO DEBIT > 2 YEARS → 100% PROVISION"
 
@@ -292,7 +292,7 @@ N067 · No. It goes to the blocked account.
 
 > 1 C: "NO: BLOCKED ACCOUNT"
 
-N068 · Two lakh rupees has to be paid out of the blocked account between branches. Shihab and Philomina both sign. Is that enough?
+N068 · Two lakh rupees has to be paid out of the inter-branch blocked account. Shihab and Philomina both sign. Is that enough?
 
 > 1 C: "2 lakh out of the blocked account, two signatures from the BRANCH: enough?" · H: 10 s
 

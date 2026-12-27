@@ -1,6 +1,6 @@
 # B06 · "Two, three, seven" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 7 / 9 / 8 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.1 (company numbers: members, directors, capital, small company; amalgamation and acquisition).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013; Rules as amended to 1 December 2025.
 - Story: Porunai Bank, Tenkasi: Arul, Marimuthu, Sankari, Zakira, Thenmozhi. Case: Keecheri Bank, Wadakkanchery: Rosy, Ashraf.
@@ -14,7 +14,7 @@ N001 · Dry the table first. Then Arul draws three columns on a sheet: One Perso
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Members, directors, capital. They are only small numbers. But the exam swaps them, and whoever has not said them aloud once will swap them too.
+N002 · Members, directors, capital. They are simple numbers, yet the exam loves to swap them, and anyone who has not said them aloud once will swap them too.
 
 > 1 C: "MEMBERS · DIRECTORS · CAPITAL"
 
@@ -36,7 +36,7 @@ N006 · And the upper end is two hundred.
 
 > 1 C: "PRIVATE: maximum 200"
 
-N007 · Those who work there and hold shares are not counted. Even if they have left, as long as they got the shares while they worked there.
+N007 · Present employees who hold shares are not counted, and neither are former employees, as long as they got their shares while working there.
 
 > 1 C: "not counted: present and former EMPLOYEES"
 
@@ -142,7 +142,7 @@ N031 · These are new limits, in force since the first of December, twenty twent
 
 > 1 C: "since 1 DECEMBER 2025 · old: 4 crore and 40 crore ✗"
 
-N032 · And some can never be small, whatever their numbers are. A public company. A holding company or a subsidiary. A section eight company, and one with its own act.
+N032 · And some can never be small, whatever their numbers are: a public company, a holding or subsidiary company, a non-profit section eight company, and a company governed by its own special Act.
 
 > 1 C: "NEVER small: PUBLIC · HOLDING · SUBSIDIARY · SECTION 8 · own Act"
 
@@ -180,7 +180,7 @@ N040 · Or both disappear, and there is a new one, C. That is an amalgamation to
 
 > 1 C: "or A + B → a NEW company C"
 
-N041 · In the law, the two sides have names that sound almost the same. The one that gives itself up is the transferor. The one that takes it in is the transferee.
+N041 · In the law, the two sides have names that sound almost the same. The one that transfers its business and merges away is the transferor. The one that takes it in is the transferee.
 
 > 1 C: "TRANSFEROR = gives itself up, is merged · TRANSFEREE = receives, survives"
 
@@ -304,7 +304,7 @@ N070 · There is none.
 
 > 1 C: "NONE"
 
-N071 · Fifth. A company takes over another one and lives on. Is it the transferor or the transferee?
+N071 · Fifth. In a merger, a company absorbs another company and lives on. Is it the transferor or the transferee?
 
 > 1 C: "5. The company that RECEIVES and lives on?" · H: 7 s
 

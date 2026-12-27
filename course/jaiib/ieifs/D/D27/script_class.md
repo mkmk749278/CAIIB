@@ -148,7 +148,7 @@ N033 · So ICICI and UTI founded CRISIL, our first.
 
 > 1 C: "CRISIL, 1987: ICICI + UTI, India's FIRST"
 
-N034 · Then came ICRA in nineteen ninety-one, founded by IFCI, and CARE in nineteen ninety-three, founded by IDBI.
+N034 · Then came ICRA in nineteen ninety-one, founded by IFCI. Two years later, in nineteen ninety-three, came CARE, founded by IDBI.
 
 > 1 C: "ICRA, 1991: IFCI · CARE, 1993: IDBI"
 
@@ -248,7 +248,7 @@ N057 · Less.
 
 > 1 C: "LESS"
 
-N058 · What does a bank use the rating for in its own capital?
+N058 · How does a good rating help a bank with its capital requirement?
 
 > 1 C: "Bank: rating is used for?" · H: 7 s
 
@@ -346,7 +346,7 @@ N080 · An independent opinion whether interest and principal will be paid in ti
 
 > 1 C: "OPINION on TIMELY PAYMENT"
 
-N081 · And which three agencies come from which three institutions?
+N081 · And which institutions founded our first three Indian rating agencies, CRISIL, ICRA, and CARE?
 
 > 1 C: "CRISIL · ICRA · CARE: founders?" · H: 11 s
 
