@@ -60,7 +60,7 @@ All of them vertical. A balance sheet with a left and a right side is not allowe
 And all assets fall under two heads only, non-current and current. || ASSETS: NON-CURRENT + CURRENT
 At the bottom of the profit and loss there is one part more in Ind A-S. Gains that nobody has cashed yet, for example land that was valued higher. Other comprehensive income. || P&L + OTHER COMPREHENSIVE INCOME (OCI)
 It goes into the owners' money, but it does not count for the earnings per share. || OCI → OTHER EQUITY · not in EPS
-And do you remember aunt Valliammai's preference share? It has to be paid back one day. For Ind A-S that is a debt, not equity. || REDEEMABLE PREFERENCE SHARES in Ind AS = a LIABILITY
+And do you remember aunt Valliammai's preference share? It has to be paid back one day. Under Ind A-S, that is a financial liability, a debt, not equity. || REDEEMABLE PREFERENCE SHARES in Ind AS = a LIABILITY
 So the dividend on it stands with the interest, as a finance cost. What happens to the debt to equity ratio? || their dividend = FINANCE COST · DEBT-EQUITY ratio: up or down? || 7
 It goes up. || UP
 In a Division two balance sheet, what comes first? || DIVISION II: what comes FIRST? || 6
@@ -68,7 +68,7 @@ Assets. || ASSETS
 ## The numbers with a story
 Before the case, let us walk through the Ind A-S numbers that the paper asks in this chapter. Most of them you have met. Ind A-S one is the presentation itself. || Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS
 It names the full set, and it allows no extraordinary items. It gives no fixed form, that comes from the schedule. || Ind AS 1: complete set · NO extraordinary items · no rigid FORMAT
-And if a company changes its policy backwards, it must show a third balance sheet, that of the beginning. || policy changed RETROSPECTIVELY → + OPENING balance sheet
+And if a company changes its accounting policy retrospectively, it must show a third balance sheet from the start of the comparative period. || policy changed RETROSPECTIVELY → + OPENING balance sheet
 One hundred and ten is the family again, consolidation. The test is control, and control has three parts. || Ind AS 110: CONSOLIDATED STATEMENTS: CONTROL = 3 parts
 You have power over the other firm. Your gain depends on how it does. And you can use the power to change that gain. || 1. POWER 2. VARIABLE RETURNS 3. the ability to USE the power
 The old A-S twenty-one was simpler. More than half of the votes, or control of the board. || AS 21: over 50% of VOTES, or control of the BOARD

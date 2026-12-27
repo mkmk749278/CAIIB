@@ -53,7 +53,7 @@ The first way is Gordon's model. The shareholder gets a dividend, and he hopes t
 So divide the dividend of next year by today's price, and add the growth. || Ke = D1 ÷ P0 + g · D1 = NEXT year's dividend, P0 = price today, g = growth
 Next year's dividend is five rupees, the price fifty, the growth four per cent. Ten plus four is fourteen per cent. || 5 ÷ 50 + 4% = 10% + 4% = 14%
 The trap is the small word next. If the question gives you the dividend that was just paid, you must first let it grow by one year. || given D0, just paid → D1 = D0 × (1 + g)
-Ten rupees were just paid, and the growth is five per cent. So next year ten rupees fifty. The price is a hundred and five. Ten plus five, fifteen per cent. || 10 × 1.05 = 10.50 · 10.50 ÷ 105 = 10% + 5% = 15%
+Ten rupees was just paid, and growth is five per cent, so next year is ten rupees fifty. Divided by the price of a hundred and five, that is ten per cent, plus five gives fifteen per cent. || 10 × 1.05 = 10.50 · 10.50 ÷ 105 = 10% + 5% = 15%
 And if the dividend is given in per cent, it is per cent of the face value, not of the price. Twelve per cent of a face value of ten rupees is one rupee twenty. || DIVIDEND 12% of FACE VALUE 10 = Rs 1.20
 The price was ninety-eight, and the growth four per cent. So the answer was only five point two two per cent. || 1.20 ÷ 98 + 4% = 1.22% + 4% = 5.22%
 You can turn the formula round, and ask for the price. Dividend by the difference between cost and growth. || P0 = D1 ÷ (Ke − g)
@@ -76,7 +76,7 @@ Beta one means, the share moves like the market. Above one, it jumps more. Below
 Beta measures only the risk of the whole market. Nobody can escape it, not even with many different shares. We call it systematic risk. || BETA = SYSTEMATIC RISK, cannot be diversified away
 So the formula is easy to say. The safe return, plus beta times the reward for the bumps. || Ke = Rf + BETA × (Rm − Rf)
 Safe six per cent, market twelve, beta one point five. Twelve minus six is six. Times one point five is nine. Plus six is fifteen per cent. || 6 + 1.5 × (12 − 6) = 6 + 9 = 15%
-On the basic calculator do the bracket first. Twelve minus six, times one point five, plus six. Then it is right by itself. || keys: 12 − 6 × 1.5 + 6 =
+On a basic calculator, do the bracket first: twelve minus six, times one point five, plus six. That way you get the right answer every time. || keys: 12 − 6 × 1.5 + 6 =
 Your turn. Safe seven per cent, market thirteen, beta one point four. What does equity cost? || Rf 7% · Rm 13% · BETA 1.4: Ke = ? || 16
 Fifteen point four per cent. || 7 + 1.4 × 6 = 7 + 8.4 = 15.4%
 And one with a half. Safe five and a half per cent, market thirteen and a half, beta one point two five. What does equity cost? || Rf 5.5% · Rm 13.5% · BETA 1.25: Ke = ? || 17
@@ -90,7 +90,7 @@ And it can be turned round, to find beta. Cost of equity sixteen, safe six, mark
 ## Is the share cheap?
 With CAPM you can also judge a price. It tells you what a share should bring for its risk. Compare this with what it really brings. || CAPM = what it SHOULD bring · compare with what it BRINGS
 Safe five per cent, market twelve, beta one point two five. It should bring thirteen point seven five. || should: 5 + 1.25 × 7 = 13.75%
-It brings sixteen. That is more than you may ask for. So the share is too cheap, underpriced, and you buy. || brings 16% > 13.75% → UNDERPRICED → buy
+It brings sixteen per cent. That is more than the return you require. So the share is too cheap, underpriced, and you buy. || brings 16% > 13.75% → UNDERPRICED → buy
 If it brings less than it should, it is too expensive. Overpriced. Many turn this round under stress. More return, lower price. || brings LESS → OVERPRICED → sell · trap: they are not reversed
 A share should bring twelve per cent and brings ten. Underpriced or overpriced? || should 12% · brings 10%: = ? || 9
 Overpriced. || OVERPRICED
@@ -98,7 +98,7 @@ Overpriced. || OVERPRICED
 One kind of money is left, the profit that a firm keeps. Sankari thought that it is free. Now you know better. || RETAINED EARNINGS = kept profit
 It belongs to the shareholders. They could have had it as a dividend. So it costs about the same as equity. || cost of RETAINED EARNINGS ≈ cost of EQUITY, never zero
 Only a little less, because you need no agents, no printing, and no advertisement for it. New shares have these issue costs. They are called flotation costs. || NEW shares: + FLOTATION COST → a little more expensive than RETAINED EARNINGS
-What do retained earnings cost? Zero, or as much as equity without the issue costs? || RETAINED EARNINGS: zero, or like EQUITY? || 7
+Do retained earnings cost zero, or roughly the same as equity? || RETAINED EARNINGS: zero, or like EQUITY? || 7
 Like equity. || like EQUITY, without FLOTATION COST
 ## Sattur, Tirumani Bank
 Now let us test you with a match factory in Sattur. At Tirumani Bank, Subbulakshmi reads the file, and Ezhil is not allowed to light the lamp. || Tirumani Bank, Sattur · match factory

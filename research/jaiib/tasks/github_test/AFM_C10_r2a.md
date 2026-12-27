@@ -58,7 +58,7 @@ A deposit is compounded quarterly for one year. How many periods do you count, a
 
 Four periods, and the rate is divided by four.
 
-As a formula, the amount is P times one plus r by four, to the power of four. The paper has asked for exactly this line.
+As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four, the paper has asked for this exact line.
 
 The ten per cent on the paper is the nominal rate. The ten point three eight is the effective annual rate. It tells you what you really pay or earn in a year.
 
@@ -200,7 +200,7 @@ Second. Interest is added every half-year for seven years. How many periods? (pa
 
 Fourteen.
 
-Third. Money shall double in six years. Which rate, by the rule of seventy-two? (pause 8 seconds)
+Third. You want your money to double in six years. Which rate do you need, by the rule of seventy-two? (pause 8 seconds)
 
 Twelve per cent.
 

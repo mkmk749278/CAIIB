@@ -9,7 +9,7 @@
 ## Opening
 Turn to the last page of Sankari's book and put your finger on the thirty-first of March. Everything above is right. And still, the profit that you read from it would be wrong. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
 The electricity of March is missing. The insurance is there, but half of it is for next year. And the limes still left in the store have not been counted in the books yet. || electricity of March · insurance for next year · limes in the store
-Before we make the final accounts, we repair such things. They are called adjustments. In the exam you get a list of them under the trial balance, and each one goes to two places. || ADJUSTMENTS: each goes to TWO places
+Before we prepare the final accounts, we correct these items. They are called adjustments. In the exam you get a list of them below the trial balance, and each one goes to two places. || ADJUSTMENTS: each goes to TWO places
 ## From the trial balance
 The starting point is the trial balance. You know it, a list of all balances, debits in one column, credits in the other. || TRIAL BALANCE: a LIST of all balances, not an account
 On the debit side stand assets, expenses, losses, purchases, what customers returned, called return inward, and drawings. || DEBIT: assets · expenses · losses · purchases · SALES RETURNS (return inward) · DRAWINGS
@@ -30,7 +30,7 @@ First paper. Electricity for March, three thousand, not paid. An outstanding exp
 The entry is, debit electricity, credit outstanding electricity. The same with a salary or a rent that is not paid yet. || Electricity Dr → To OUTSTANDING Electricity
 Second paper. Insurance for the car, twelve thousand for a year, paid on the first of January. How many months of it belong to the next year? || Insurance 12,000 for 12 months from 1 JANUARY: months in the NEXT year? || 9
 Nine. January, February and March belong to this year. || 9 months
-So only three thousand are this year's expense. Nine thousand are prepaid. Take them out of the expense, and show them as an asset. || PREPAID 9,000: − EXPENSE · ASSET
+So only three thousand is this year's expense. Nine thousand is prepaid. Deduct it from the expense, and show it as an asset. || PREPAID 9,000: − EXPENSE · ASSET
 Debit prepaid insurance, credit insurance. So in the insurance account, the prepaid part stands on the credit side. || PREPAID Insurance Dr 9,000 → To Insurance 9,000
 Traditional accounting rules call it a personal account, because it stands for a person who owes us something. || PREPAID EXPENSE = (representative) PERSONAL account
 Third paper. A cousin rents a corner of her yard. The rent for March, one thousand, has not come yet. She has earned it all the same. || ACCRUED income (rent receivable): + INCOME · ASSET
@@ -60,7 +60,7 @@ It is too low, by eight thousand seven hundred. || PROFIT too LOW by 8,700
 ## Customers who will not pay
 A last pile. Her debtors owe her two lakh five thousand. One hotel has closed for good and owes five thousand of it. This money is gone. || Debtors 2,05,000 · hotel closed: 5,000 is LOST
 This is a further bad debt. Add it to the bad debts in the profit and loss account, and take it off the debtors. || FURTHER BAD DEBTS: + bad debts in P&L · − DEBTORS
-Two lakh are left. From experience, five per cent of them will not come. She sets that aside. || PROVISION for DOUBTFUL DEBTS 5%
+Two lakh is left. From experience, five per cent of this amount will not be recovered. She sets that aside. || PROVISION for DOUBTFUL DEBTS 5%
 Five per cent of which amount, of two lakh five thousand or of two lakh? || 5% of which amount? || 8
 Of two lakh. Take away the lost ones first. || of 2,00,000: FIRST deduct further bad debts
 So the provision is ten thousand. And how much stands in the balance sheet for debtors? || Debtors in the BALANCE SHEET? || 8
@@ -69,7 +69,7 @@ Now the profit and loss account. In the trial balance there were already four th
 Add the old bad debts of four thousand, the further bad debts of five thousand, and the new provision of ten thousand. Then subtract last year's old provision of six thousand, because it already reduces the burden. || 4,000 + 5,000 + 10,000 − 6,000
 How much is the charge? || Charge to P&L? || 11
 Thirteen thousand. || Rs 13,000
-And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered. Not the hotel, it has no page any more. || BAD DEBT RECOVERED: Cash Dr → To BAD DEBTS RECOVERED (never the debtor) → income in P&L
+And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered, not the hotel, because its account is already closed. || BAD DEBT RECOVERED: Cash Dr → To BAD DEBTS RECOVERED (never the debtor) → income in P&L
 ## Koothattukulam, Muvattupuzha Commercial Bank
 Now let us test you with a rubber dealer. At Muvattupuzha Commercial Bank in Koothattukulam, Aleyamma reads his list, and Nizar has the calculator. || Muvattupuzha Commercial Bank, Koothattukulam
 Debtors fifty thousand, five thousand of them lost, and on the rest a provision of eight per cent. What does the balance sheet show? || Debtors 50,000 · bad 5,000 · provision 8% on the rest: net debtors? || 14

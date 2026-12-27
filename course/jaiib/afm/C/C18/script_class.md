@@ -48,7 +48,7 @@ N009 · And now listen well. This promise binds both. Say the price is eighty-th
 
 > 1 C: "forward Rs 83 · market on the day Rs 88"
 
-N010 · May she say, no thank you, I sell in the market? She may not. She must deliver her dollars at eighty-three.
+N010 · Can she say, no thank you, I will sell in the market instead? She cannot. She must deliver her dollars at eighty-three.
 
 > 1 C: "BINDING on BOTH sides, whatever the market does"
 
@@ -142,7 +142,7 @@ N032 · Ninety twenty, to ninety forty-five. The points go down, so you take the
 
 > 1 C: "90.20 / 90.45"
 
-N033 · In one exam sum spot was eighty-two fifty, and the points stood there as one hundred, one hundred and fifty. There the paper meant ten and fifteen paise. So the answer was eighty-two sixty, to eighty-two sixty-five.
+N033 · In one exam sum, spot was eighty-two fifty, and the points were given as one hundred and one hundred and fifty. Because forex quotes go to four decimal places, those meant ten and fifteen paise, so the answer was eighty-two sixty to eighty-two sixty-five.
 
 > 1 C: "points 100 / 150 = 0.100 / 0.150 → Rs 82.60 / 82.65"
 
@@ -226,7 +226,7 @@ N052 · On the calculator type them in this order. All three with times, and at 
 
 > 1 C: "keys: 1.5 × 3 × 90 ÷ 36000"
 
-N053 · Now you. Spot eighty, a difference of four per cent, one hundred and eighty days. How many are the points?
+N053 · Now you try. Spot eighty, a difference of four per cent, one hundred and eighty days. What are the forward points?
 
 > 1 C: "SPOT 80 · 4% · 180 days: POINTS?" · H: 20 s
 
@@ -294,7 +294,7 @@ N068 · And on the first day he has already sold these dollars forward at eighty
 
 > 1 C: "4. SOLD FORWARD at 86 → 1.05 × 86 = Rs 90.30"
 
-N069 · Ninety-two paise are left for him, on each dollar, and without any risk. This is called covered interest arbitrage. Covered, because the way back is fixed from the first day.
+N069 · Ninety-two paise is left for him on each dollar, without any risk. This is called covered interest arbitrage, covered, because the rate back to rupees is fixed from day one.
 
 > 1 C: "profit: 90.30 − 89.38 = Rs 0.92 = COVERED INTEREST ARBITRAGE"
 
@@ -356,7 +356,7 @@ N083 · No. The contract binds him.
 
 > 1 C: "NO"
 
-N084 · How high is the premium of thirty paise on ninety rupees, per cent and year?
+N084 · What is the annualised premium of thirty paise on ninety rupees, in per cent per year?
 
 > 1 C: "0.30 on 90 for 2 MONTHS: per cent a YEAR?" · H: 18 s
 

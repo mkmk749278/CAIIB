@@ -38,7 +38,7 @@ And the combined one? || COMBINED? || 9
 Three. || 6 ÷ 2 = 3
 ## When borrowing pays
 Now back to Sankari and her loan. Suppose each hundred rupees in her business earns twenty. The bank takes only ten for a hundred. || business earns 20% · bank takes 10%
-The other ten stay with her. She earns on money that is not even hers. This is called trading on equity. || TRADING ON EQUITY = borrow below what you earn → more for the OWNER
+The other ten stays with her. She earns on money that is not even hers. This is called trading on equity. || TRADING ON EQUITY = borrow below what you earn → more for the OWNER
 But one bad season comes, and the business earns only six per cent. The bank still wants its ten. Now she pays the rest from her own pocket. || business earns 6% → the bank still takes 10% → the owner LOSES
 A firm with a lot of debt compared with its own money is called highly geared, or highly leveraged. Good years are better there, and bad years are worse. || HIGHLY GEARED = high DEBT to EQUITY → gains AND losses larger
 Little debt means low leverage. It is a quiet life, with less risk, but also without the extra gain. || LOW debt = LOW financial leverage, low risk
@@ -50,18 +50,18 @@ One with a lot of debt compared with its equity. || high DEBT to EQUITY
 So how much debt may a firm carry? Some reasons lie inside the firm. Does the money come in steadily? Does it have land that it can pledge? Do the owners want to stay in control? || INSIDE: steady cash, growth, assets to pledge, CONTROL, profit, flexibility
 And some lie outside. The interest rate, the tax, the mood of the market, and the rating. || OUTSIDE: INTEREST RATES, TAX, market, credit RATING, rules
 A firm with high rent and salaries already has one lever. It should be careful with a second one. || high OPERATING leverage → keep FINANCIAL leverage low
-The banker looks at two numbers here. How many times does the profit cover the interest? And does the cash cover interest and instalments together? || INTEREST COVERAGE = EBIT ÷ INTEREST · DSCR = DEBT SERVICE COVERAGE RATIO
+The banker looks at two coverage ratios here: how many times profit covers interest, the interest coverage ratio, and whether cash covers interest and instalments together, the debt service coverage ratio. || INTEREST COVERAGE = EBIT ÷ INTEREST · DSCR = DEBT SERVICE COVERAGE RATIO
 A question asks what influences the capital structure. The demand for the product, the cost of debt, and taxes. The key said, only the last two. They act directly on the financing. || DEMAND · COST OF DEBT · TAX → key: COST OF DEBT and TAX
 ## Does the mix change the value?
 Now we come to the part that students fear, and it is only one question. If a firm takes more debt, does the whole firm become more valuable? || does more DEBT change the VALUE of the firm?
-Four letters first. K d is the cost of debt. K e is the cost of equity, that is what shareholders expect. And K o is the average of all, the overall cost of capital. || Kd = cost of DEBT · Ke = cost of EQUITY · Ko = OVERALL cost
+Three symbols first. K d is the cost of debt. K e is the cost of equity, what shareholders expect. And K o is the average of all, the overall cost of capital. || Kd = cost of DEBT · Ke = cost of EQUITY · Ko = OVERALL cost
 Debt is cheaper than equity. The bank is satisfied with ten per cent. The shareholder carries more risk, so he wants perhaps twenty. || Kd < Ke
 And one sum you need for every theory. The value of the firm is the value of its shares plus its debt. || V = S + D · value of FIRM = SHARES + DEBT
 ## The first answer, yes, always
 David Durand said, let us think it through. Suppose the shareholders stay calm, however much you borrow. K e does not move, and K d does not move. || NET INCOME APPROACH, DAVID DURAND: Kd constant, Ke constant
 Then each rupee of cheap debt pulls the average down. And the firm becomes more and more valuable. This is the Net Income approach. || more DEBT → Ko FALLS → VALUE RISES · best: as much debt as possible
 Let us see it with a company from an old paper. It earns four crore a year, and has only shares. They expect twenty per cent. So it is worth twenty crore. || EBIT 4 crore ÷ 20% = V 20 CRORE
-Now it takes eight crore of debt at ten per cent, and buys back shares for it. Interest is eighty lakh. For the shareholders three crore twenty lakh are left. || DEBT 8 crore at 10% → INTEREST 0.8 → left 3.2 CRORE
+Now it takes eight crore of debt at ten per cent, and uses it to buy back shares. Interest is eighty lakh. For the shareholders, three crore twenty lakh is left. || DEBT 8 crore at 10% → INTEREST 0.8 → left 3.2 CRORE
 They still expect only twenty per cent. So the shares are worth sixteen crore. || S = 3.2 ÷ 20% = 16 CRORE
 Plus eight crore of debt. The firm is worth twenty-four crore, four crore more than before. || V = 16 + 8 = 24 CRORE
 And the average cost is four by twenty-four, sixteen point six seven per cent. It was twenty. || Ko = 4 ÷ 24 = 16.67%
@@ -124,7 +124,7 @@ Second. Operating leverage three, financial leverage two. The combined leverage?
 Six. || 3 × 2 = 6
 Third. In which approach does the cost of equity rise, while the overall cost stays the same? || 3. Ke RISES, Ko CONSTANT: which approach? || 8
 In the Net Operating Income approach. || NET OPERATING INCOME
-Fourth. Who stands behind the Net Income approach? || 4. NET INCOME APPROACH: who? || 7
+Fourth. Who proposed the Net Income approach? || 4. NET INCOME APPROACH: who? || 7
 David Durand. || DAVID DURAND
 Fifth. A loan at twelve per cent, and a tax rate of twenty-five per cent. What does the loan cost after tax? || 5. LOAN 12% · TAX 25%: cost after tax? || 10
 Nine per cent. || 12 × 0.75 = 9%

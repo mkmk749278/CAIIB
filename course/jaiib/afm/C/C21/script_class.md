@@ -28,7 +28,7 @@ N004 · After that we see which weights you may use, what the next rupee costs, 
 
 ## The sum
 
-N005 · Six of ten lakh are her own. So its weight is sixty per cent. The bank's part is forty.
+N005 · Six lakh out of ten lakh is her own, so its weight is sixty per cent. The bank's share is forty per cent.
 
 > 1 C: "WEIGHTS: 6 ÷ 10 = 60% · 4 ÷ 10 = 40%"
 
@@ -234,7 +234,7 @@ N053 · At which amount does the tree run empty? This is the breaking point.
 
 > 1 C: "BREAKING POINT = RETAINED EARNINGS ÷ WEIGHT of equity"
 
-N054 · A firm has thirty lakh of kept profit, and it wants sixty per cent equity in its mix. Thirty by zero point six is fifty lakh.
+N054 · A firm has thirty lakh of retained earnings, its kept profit, and wants sixty per cent equity in its mix. Thirty divided by zero point six is fifty lakh.
 
 > 1 C: "30 lakh ÷ 0.60 = 50 LAKH"
 
@@ -256,7 +256,7 @@ N058 · Forty lakh.
 
 ## How much should a firm invest?
 
-N059 · Now put two lines on one sheet. On the first one stand the projects, the best on the left. It falls.
+N059 · Now picture two lines on one sheet. The first plots the return of each project, highest on the left, so the line slopes down.
 
 > 1 C: "INVESTMENT OPPORTUNITY SCHEDULE: projects by return, FALLING"
 
@@ -320,7 +320,7 @@ N073 · Next year's dividend is ten rupees, the price a hundred, the growth five
 
 > 1 C: "D1 10 · P0 100 · g 5% → 15%"
 
-N074 · But five per cent goes to the agents. Only ninety-five come in. Ten by ninety-five, plus five, is fifteen point five three.
+N074 · But five per cent goes to the agents. Only ninety-five rupees comes in. Ten divided by ninety-five, plus five, is fifteen point five three per cent.
 
 > 1 C: "10 ÷ (100 × 0.95) + 5% = 10.53 + 5 = 15.53%"
 
@@ -332,7 +332,7 @@ N076 · Kept profit has no issue costs. Only new money from outside has them.
 
 > 1 C: "RETAINED EARNINGS: no FLOTATION COST"
 
-N077 · There is a short sum that comes for the WACC too. The WACC is fifteen per cent, the flotation cost five. Fifteen by zero point nine five is fifteen point seven nine.
+N077 · There is also a short exam sum for flotation cost on WACC. If WACC is fifteen per cent and flotation cost is five per cent, fifteen divided by zero point nine five gives fifteen point seven nine per cent.
 
 > 1 C: "ADJUSTED WACC = 15 ÷ (1 − 0.05) = 15.79%"
 

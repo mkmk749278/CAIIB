@@ -17,7 +17,7 @@ Everything that is settled later than two working days is a forward. Cash, TOM a
 It is made only between the two of them, over the counter, not on an exchange. So the amount and the day can be tailor-made for her. || OTC, over the counter · amount and date TAILOR-MADE
 What does she gain? Certainty. She gives away the risk that the rate moves. In the paper this is called hedging. || purpose: HEDGING against EXCHANGE RISK
 And now listen well. This promise binds both. Say the price is eighty-three, and on the day the market pays eighty-eight. || forward Rs 83 · market on the day Rs 88
-May she say, no thank you, I sell in the market? She may not. She must deliver her dollars at eighty-three. || BINDING on BOTH sides, whatever the market does
+Can she say, no thank you, I will sell in the market instead? She cannot. She must deliver her dollars at eighty-three. || BINDING on BOTH sides, whatever the market does
 It works in both directions. If the market pays only seventy-eight, the bank must still give her eighty-three. || market Rs 78 → the bank still pays Rs 83
 If she really has to get out before the day, she can cancel. Then the bank turns the deal round at the rate of that day, and the difference is paid by the one who loses. || CANCELLED early: reversed at the MARKET rate, difference settled
 An exporter has sold dollars forward at eighty-three. The market is now at eighty-six. What must the exporter do? || FORWARD Rs 83 · MARKET Rs 86: the exporter must …? || 9
@@ -41,7 +41,7 @@ Spot is eighty-three, and the dollar has a premium of seventy-five paise for thr
 Eighty-three seventy-five. || Rs 83.75
 And now a hard one. Spot is ninety fifty, to ninety seventy. The points are thirty, twenty-five. What is the forward rate? || SPOT 90.50 / 90.70 · points 0.30 / 0.25: FORWARD? || 20
 Ninety twenty, to ninety forty-five. The points go down, so you take them off. || 90.20 / 90.45
-In one exam sum spot was eighty-two fifty, and the points stood there as one hundred, one hundred and fifty. There the paper meant ten and fifteen paise. So the answer was eighty-two sixty, to eighty-two sixty-five. || points 100 / 150 = 0.100 / 0.150 → Rs 82.60 / 82.65
+In one exam sum, spot was eighty-two fifty, and the points were given as one hundred and one hundred and fifty. Because forex quotes go to four decimal places, those meant ten and fifteen paise, so the answer was eighty-two sixty to eighty-two sixty-five. || points 100 / 150 = 0.100 / 0.150 → Rs 82.60 / 82.65
 ## Where the points come from
 Isakki asks, how does the bank know what the dollar will cost in March? Can it look into the future? No, it cannot. And it need not. || does the bank know the FUTURE? no
 It only looks at two interest rates. That of India, and that of America. || the difference between two INTEREST RATES
@@ -63,7 +63,7 @@ You see three hundred and sixty days, not three hundred and sixty-five. In the m
 Let us do one. Spot one point five, a difference of three per cent, ninety days. || SPOT 1.5 · 3% · 90 days
 One point five times three times ninety is four hundred and five. Divided by thirty-six thousand, zero point zero one one two five. || 405 ÷ 36,000 = 0.01125
 On the calculator type them in this order. All three with times, and at the end by thirty-six thousand. || keys: 1.5 × 3 × 90 ÷ 36000
-Now you. Spot eighty, a difference of four per cent, one hundred and eighty days. How many are the points? || SPOT 80 · 4% · 180 days: POINTS? || 20
+Now you try. Spot eighty, a difference of four per cent, one hundred and eighty days. What are the forward points? || SPOT 80 · 4% · 180 days: POINTS? || 20
 One rupee sixty. || 57,600 ÷ 36,000 = Rs 1.60
 And another one. Spot eighty-two, four per cent, ninety days? || SPOT 82 · 4% · 90 days: POINTS? || 18
 Eighty-two paise. || 29,520 ÷ 36,000 = Rs 0.82
@@ -81,7 +81,7 @@ Rupee interest nine per cent, dollar five, spot eighty-two. The fair price in on
 So somebody borrows eighty-two rupees, and must give back eighty-nine thirty-eight after a year. || 1. BORROW Rs 82 at 9% → repay Rs 89.38
 He changes them into one dollar and puts it into a deposit. After a year it is one dollar and five cents. || 2. CHANGE into 1 dollar · 3. DEPOSIT at 5% → 1.05 dollars
 And on the first day he has already sold these dollars forward at eighty-six. He gets ninety thirty. || 4. SOLD FORWARD at 86 → 1.05 × 86 = Rs 90.30
-Ninety-two paise are left for him, on each dollar, and without any risk. This is called covered interest arbitrage. Covered, because the way back is fixed from the first day. || profit: 90.30 − 89.38 = Rs 0.92 = COVERED INTEREST ARBITRAGE
+Ninety-two paise is left for him on each dollar, without any risk. This is called covered interest arbitrage, covered, because the rate back to rupees is fixed from day one. || profit: 90.30 − 89.38 = Rs 0.92 = COVERED INTEREST ARBITRAGE
 Do that with ten million dollars, and the price will not stay wrong for long. So many do it that the gap closes. || the deals push the price back to PARITY
 The forward rate is above the fair price. In which money do you borrow, in rupees or in dollars? || FORWARD too HIGH: borrow RUPEES or DOLLARS? || 9
 In rupees. Then you change them, invest the dollars, and sell them forward. || borrow RUPEES → dollars → sell FORWARD
@@ -97,7 +97,7 @@ How many rupees will he get? || 10,000 dollars = Rs ? || 10
 Nine lakh three thousand. || Rs 9,03,000
 After two months the dollar is at ninety-two in the market. He is angry, and wants to sell there. May he? || MARKET Rs 92: may he walk away? || 8
 No. The contract binds him. || NO
-How high is the premium of thirty paise on ninety rupees, per cent and year? || 0.30 on 90 for 2 MONTHS: per cent a YEAR? || 18
+What is the annualised premium of thirty paise on ninety rupees, in per cent per year? || 0.30 on 90 for 2 MONTHS: per cent a YEAR? || 18
 Two per cent. One third of a per cent, times six. || 0.333% × 6 = 2%
 ## Five questions, the way the paper asks them
 Kathiravan has washed his face, and you get five questions, the way the paper asks them. First. A deal that is settled after more than two working days. What is its rate called? || 1. settled later than T + 2 = ? || 6

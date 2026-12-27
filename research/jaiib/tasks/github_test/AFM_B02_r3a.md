@@ -40,7 +40,7 @@ Turn to the last page of Sankari's book and put your finger on the thirty-first 
 
 The electricity of March is missing. The insurance is there, but half of it is for next year. And the limes still left in the store have not been counted in the books yet.
 
-Before we make the final accounts, we repair such things. They are called adjustments. In the exam you get a list of them under the trial balance, and each one goes to two places.
+Before we prepare the final accounts, we correct these items. They are called adjustments. In the exam you get a list of them below the trial balance, and each one goes to two places.
 
 The starting point is the trial balance. You know it, a list of all balances, debits in one column, credits in the other.
 
@@ -76,7 +76,7 @@ Second paper. Insurance for the car, twelve thousand for a year, paid on the fir
 
 Nine. January, February and March belong to this year.
 
-So only three thousand are this year's expense. Nine thousand are prepaid. Take them out of the expense, and show them as an asset.
+So only three thousand is this year's expense. Nine thousand is prepaid. Deduct it from the expense, and show it as an asset.
 
 Debit prepaid insurance, credit insurance. So in the insurance account, the prepaid part stands on the credit side.
 
@@ -132,7 +132,7 @@ A last pile. Her debtors owe her two lakh five thousand. One hotel has closed fo
 
 This is a further bad debt. Add it to the bad debts in the profit and loss account, and take it off the debtors.
 
-Two lakh are left. From experience, five per cent of them will not come. She sets that aside.
+Two lakh is left. From experience, five per cent of this amount will not be recovered. She sets that aside.
 
 Five per cent of which amount, of two lakh five thousand or of two lakh? (pause 8 seconds)
 
@@ -150,7 +150,7 @@ How much is the charge? (pause 11 seconds)
 
 Thirteen thousand.
 
-And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered. Not the hotel, it has no page any more.
+And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered, not the hotel, because its account is already closed.
 
 Now let us test you with a rubber dealer. At Muvattupuzha Commercial Bank in Koothattukulam, Aleyamma reads his list, and Nizar has the calculator.
 

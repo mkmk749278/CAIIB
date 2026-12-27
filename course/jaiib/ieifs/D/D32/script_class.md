@@ -18,7 +18,7 @@ N002 · Asif's fund has a dial like this too, and its needle is on red. It says 
 
 > 1 C: "RISK-O-METER: how much RISK, not how good"
 
-N003 · And the number that changes every morning is the net asset value. What is in the pot, minus what it owes, divided by the units.
+N003 · And the number that changes every morning is the net asset value, the fund's assets minus its liabilities, divided by the number of units.
 
 > 1 C: "NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units"
 
@@ -48,7 +48,7 @@ N009 · For equity funds it is rounded to two decimal places; for debt funds and
 
 > 1 C: "DECIMALS: share funds 2 · debt and index funds 4"
 
-N010 · And at which value does Asif buy? At that of the day on which his money has really reached the fund. The clock stops at three in the afternoon.
+N010 · And at which NAV does Asif buy? At the NAV of the day his money actually reaches the fund, with the cut-off time at three in the afternoon.
 
 > 1 C: "Value of the day the MONEY ARRIVES, before 3 PM"
 
@@ -74,7 +74,7 @@ N015 · The cook wants to be paid. Every day a small piece is taken from the pot
 
 > 1 C: "EXPENSE RATIO: yearly cost in % of the pot"
 
-N016 · There is an upper limit for it, and the new rules have made it cleaner. It is now called base expense ratio, and taxes are counted apart.
+N016 · There is an upper limit for it, and the new rules have made it cleaner. It is now called base expense ratio, and taxes are charged separately.
 
 > 1 C: "Since April 2026: BASE EXPENSE RATIO, taxes counted apart"
 
@@ -132,7 +132,7 @@ N029 · It is checked every month, with what is really in the pot, and shown wit
 
 > 1 C: "Checked every MONTH, shown within 10 days"
 
-N030 · And beside it is a second dial, that of the benchmark. So Asif sees whether his fund is wilder than the market.
+N030 · And beside it is a second dial for the benchmark, the market index the fund is measured against, so Asif can see whether his fund is wilder than the market.
 
 > 1 C: "Two dials: SCHEME and BENCHMARK"
 
@@ -152,7 +152,7 @@ N034 · And if one bond in the pot goes bad, the fund may put it into a separate
 
 > 1 C: "SIDE POCKETING: the bad bond in a SEGREGATED portfolio"
 
-N035 · How many levels has the risk-o-meter?
+N035 · How many levels does the risk-o-meter have?
 
 > 1 C: "Risk-o-meter: levels?" · H: 6 s
 

@@ -8,13 +8,13 @@
 ===
 ## Opening
 Dry the table first. Then Arul draws three columns on a sheet: One Person Company, Private Company, and Public Company. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
-Members, directors, capital. They are only small numbers. But the exam swaps them, and whoever has not said them aloud once will swap them too. || MEMBERS · DIRECTORS · CAPITAL
+Members, directors, capital. They are simple numbers, yet the exam loves to swap them, and anyone who has not said them aloud once will swap them too. || MEMBERS · DIRECTORS · CAPITAL
 So today we speak in numbers. At the end you also see what happens when one company swallows another. || then: MERGER and ACQUISITION
 ## How many members
 Members are the owners, the shareholders. Marimuthu holds up two fingers, himself and Sankari. Is that enough for a private company? || PRIVATE company: 2 members, enough? || 7
 Yes. Two are enough. || PRIVATE: minimum 2
 And the upper end is two hundred. || PRIVATE: maximum 200
-Those who work there and hold shares are not counted. Even if they have left, as long as they got the shares while they worked there. || not counted: present and former EMPLOYEES
+Present employees who hold shares are not counted, and neither are former employees, as long as they got their shares while working there. || not counted: present and former EMPLOYEES
 A one person company is easy, just one member, and only one. || OPC: 1
 And a public company? It needs more people to begin. Seven. || PUBLIC: minimum 7
 And at the top? || PUBLIC: maximum members? || 6
@@ -42,7 +42,7 @@ There is a word that sounds like small talk, small company. But the law has give
 A small company faces fewer filings and simpler rules under the law. So who counts as small? Two conditions, and both must be met. || BOTH conditions
 The paid-up capital is not above ten crore. And the turnover is not above one hundred crore. || PAID-UP CAPITAL ≤ Rs 10 CRORE and TURNOVER ≤ Rs 100 CRORE
 These are new limits, in force since the first of December, twenty twenty-five. Before that, it was four crore and forty crore. || since 1 DECEMBER 2025 · old: 4 crore and 40 crore ✗
-And some can never be small, whatever their numbers are. A public company. A holding company or a subsidiary. A section eight company, and one with its own act. || NEVER small: PUBLIC · HOLDING · SUBSIDIARY · SECTION 8 · own Act
+And some can never be small, whatever their numbers are: a public company, a holding or subsidiary company, a non-profit section eight company, and a company governed by its own special Act. || NEVER small: PUBLIC · HOLDING · SUBSIDIARY · SECTION 8 · own Act
 Capital six crore, turnover ninety crore, private, on its own. Is it small? || Private · capital 6 crore · turnover 90 crore: small? || 9
 Yes. || YES
 Capital three crore, turnover twenty crore, but a subsidiary of the cement company. Small? || capital 3 · turnover 20 crore · SUBSIDIARY: small? || 8
@@ -52,7 +52,7 @@ That finishes the numbers for one company. Now Thenmozhi asks what happens when 
 Imagine two drops of water on this table. If they touch, only one drop is left. This is an amalgamation. Two or more companies become one. || AMALGAMATION: two or more companies → ONE
 If the small drop runs into the big one, and the big one keeps its name, people say merger. A goes into B, and B lives on. || MERGER: A goes into B, B lives on
 Or both disappear, and there is a new one, C. That is an amalgamation too. || or A + B → a NEW company C
-In the law, the two sides have names that sound almost the same. The one that gives itself up is the transferor. The one that takes it in is the transferee. || TRANSFEROR = gives itself up, is merged · TRANSFEREE = receives, survives
+In the law, the two sides have names that sound almost the same. The one that transfers its business and merges away is the transferor. The one that takes it in is the transferee. || TRANSFEROR = gives itself up, is merged · TRANSFEREE = receives, survives
 A memory hook. Transferor, with O-R, like donor. The donor gives. Transferee, with double E, like payee. The payee receives. || transferOR ~ donOR gives · transferEE ~ payEE receives
 Bank A is merged into Bank B. Which one is the transferor? || Bank A merges INTO Bank B: TRANSFEROR? || 7
 Bank A. || BANK A
@@ -84,7 +84,7 @@ Third. What allows a company to have more than fifteen directors? || 3. MORE tha
 A special resolution. || SPECIAL RESOLUTION
 Fourth. The minimum paid-up capital of a public company? || 4. PUBLIC: minimum paid-up capital? || 6
 There is none. || NONE
-Fifth. A company takes over another one and lives on. Is it the transferor or the transferee? || 5. The company that RECEIVES and lives on? || 7
+Fifth. In a merger, a company absorbs another company and lives on. Is it the transferor or the transferee? || 5. The company that RECEIVES and lives on? || 7
 The transferee. || TRANSFEREE
 ## From memory
 Turn Arul's sheet over. The three columns, members first. || M: MEMBERS: OPC 1 · PRIVATE 2 to 200 · PUBLIC 7, no limit → DIRECTORS: 1 · 2 · 3, maximum 15, more by special resolution → CAPITAL: no minimum → SMALL: capital ≤ 10 crore and turnover ≤ 100 crore, never public, holding, subsidiary → TRANSFEROR gives, TRANSFEREE receives → ACQUISITION: control

@@ -142,7 +142,7 @@ N031 · You may only deal with an authorised person. That is somebody to whom th
 
 > 1 C: "AUTHORISED PERSON: authorised by RBI · authorised dealer, money changer, offshore banking unit"
 
-N032 · For everyday payments, like a bill for goods, you may as a rule buy dollars. Limits come from the central government, which asks the Reserve Bank first.
+N032 · For everyday current account payments, like a bill for goods, you may as a rule buy dollars. Any limits come from the central government, in consultation with the Reserve Bank.
 
 > 1 C: "CURRENT ACCOUNT: allowed · restrictions by the CENTRAL GOVERNMENT, consulting RBI"
 
@@ -166,7 +166,7 @@ N037 · Two clock times complete this. Banks trade the dollar against the rupee 
 
 > 1 C: "OTC market: 9:00 AM to 3:30 PM · FBIL REFERENCE RATE: about 1:00 PM (earlier 1:30)"
 
-N038 · Somebody buys ten lakh rupees' worth of dollars in a wrong way. How high can the penalty be?
+N038 · Somebody buys ten lakh rupees' worth of dollars in violation of FEMA. How high can the penalty be?
 
 > 1 C: "wrong deal of Rs 10 LAKH: PENALTY up to?" · H: 8 s
 
@@ -230,11 +230,11 @@ N052 · When the bank buys, it takes the margin off. When it sells, it puts the 
 
 > 1 C: "BUYING: − MARGIN · SELLING: + MARGIN"
 
-N053 · Take a margin of one tenth of a per cent. For buying, eighty-four minus eight point four paise. That is eighty-three ninety-one point six.
+N053 · Take a margin of zero point one per cent. For buying, eighty-four rupees minus eight point four paise gives eighty-three point nine one six rupees.
 
 > 1 C: "BUYING: 84.00 × 0.999 = Rs 83.916"
 
-N054 · For selling, let us say the margin is fifteen hundredths of a per cent. Eighty-four twenty, plus twelve point six paise.
+N054 · For selling, let us say the margin is zero point one five per cent. Eighty-four rupees twenty paise, plus twelve point six paise.
 
 > 1 C: "SELLING: 84.20 × 1.0015 = Rs 84.3263"
 
@@ -272,7 +272,7 @@ N062 · One is the reciprocal of the other. One divided by eighty-four is zero p
 
 > 1 C: "1 ÷ 84 = 0.0119 dollar per rupee"
 
-N063 · With two prices you must also change their places. The new bid comes from the old ask.
+N063 · With two prices you must also swap their places, because dividing by the larger number gives the smaller rate, the new bid comes from the old ask.
 
 > 1 C: "INDIRECT BID = 1 ÷ DIRECT ASK · INDIRECT ASK = 1 ÷ DIRECT BID"
 
@@ -342,7 +342,7 @@ N078 · The lower one, the bid, because the bank buys. In the paper it was seven
 
 N079 · There are people who look at such prices all day and search for a mistake. If the euro is cheaper by the direct way than over the dollar, they buy here and sell there, in the same second.
 
-> 1 C: "the same thing at two PRICES → buy cheap, sell dear"
+> 1 C: "the same thing at two PRICES → buy low, sell high"
 
 N080 · This is arbitrage. A profit without risk, from a difference in prices. With three currencies it is called triangular arbitrage.
 

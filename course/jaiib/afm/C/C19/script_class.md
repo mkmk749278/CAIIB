@@ -128,7 +128,7 @@ N028 · Now back to Sankari and her loan. Suppose each hundred rupees in her bus
 
 > 1 C: "business earns 20% · bank takes 10%"
 
-N029 · The other ten stay with her. She earns on money that is not even hers. This is called trading on equity.
+N029 · The other ten stays with her. She earns on money that is not even hers. This is called trading on equity.
 
 > 1 C: "TRADING ON EQUITY = borrow below what you earn → more for the OWNER"
 
@@ -174,7 +174,7 @@ N039 · A firm with high rent and salaries already has one lever. It should be c
 
 > 1 C: "high OPERATING leverage → keep FINANCIAL leverage low"
 
-N040 · The banker looks at two numbers here. How many times does the profit cover the interest? And does the cash cover interest and instalments together?
+N040 · The banker looks at two coverage ratios here: how many times profit covers interest, the interest coverage ratio, and whether cash covers interest and instalments together, the debt service coverage ratio.
 
 > 1 C: "INTEREST COVERAGE = EBIT ÷ INTEREST · DSCR = DEBT SERVICE COVERAGE RATIO"
 
@@ -188,7 +188,7 @@ N042 · Now we come to the part that students fear, and it is only one question.
 
 > 1 C: "does more DEBT change the VALUE of the firm?"
 
-N043 · Four letters first. K d is the cost of debt. K e is the cost of equity, that is what shareholders expect. And K o is the average of all, the overall cost of capital.
+N043 · Three symbols first. K d is the cost of debt. K e is the cost of equity, what shareholders expect. And K o is the average of all, the overall cost of capital.
 
 > 1 C: "Kd = cost of DEBT · Ke = cost of EQUITY · Ko = OVERALL cost"
 
@@ -214,7 +214,7 @@ N048 · Let us see it with a company from an old paper. It earns four crore a ye
 
 > 1 C: "EBIT 4 crore ÷ 20% = V 20 CRORE"
 
-N049 · Now it takes eight crore of debt at ten per cent, and buys back shares for it. Interest is eighty lakh. For the shareholders three crore twenty lakh are left.
+N049 · Now it takes eight crore of debt at ten per cent, and uses it to buy back shares. Interest is eighty lakh. For the shareholders, three crore twenty lakh is left.
 
 > 1 C: "DEBT 8 crore at 10% → INTEREST 0.8 → left 3.2 CRORE"
 
@@ -454,7 +454,7 @@ N105 · In the Net Operating Income approach.
 
 > 1 C: "NET OPERATING INCOME"
 
-N106 · Fourth. Who stands behind the Net Income approach?
+N106 · Fourth. Who proposed the Net Income approach?
 
 > 1 C: "4. NET INCOME APPROACH: who?" · H: 7 s
 

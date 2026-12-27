@@ -18,7 +18,7 @@ N002 · The electricity of March is missing. The insurance is there, but half of
 
 > 1 C: "electricity of March · insurance for next year · limes in the store"
 
-N003 · Before we make the final accounts, we repair such things. They are called adjustments. In the exam you get a list of them under the trial balance, and each one goes to two places.
+N003 · Before we prepare the final accounts, we correct these items. They are called adjustments. In the exam you get a list of them below the trial balance, and each one goes to two places.
 
 > 1 C: "ADJUSTMENTS: each goes to TWO places"
 
@@ -96,7 +96,7 @@ N020 · Nine. January, February and March belong to this year.
 
 > 1 C: "9 months"
 
-N021 · So only three thousand are this year's expense. Nine thousand are prepaid. Take them out of the expense, and show them as an asset.
+N021 · So only three thousand is this year's expense. Nine thousand is prepaid. Deduct it from the expense, and show it as an asset.
 
 > 1 C: "PREPAID 9,000: − EXPENSE · ASSET"
 
@@ -212,7 +212,7 @@ N048 · This is a further bad debt. Add it to the bad debts in the profit and lo
 
 > 1 C: "FURTHER BAD DEBTS: + bad debts in P&L · − DEBTORS"
 
-N049 · Two lakh are left. From experience, five per cent of them will not come. She sets that aside.
+N049 · Two lakh is left. From experience, five per cent of this amount will not be recovered. She sets that aside.
 
 > 1 C: "PROVISION for DOUBTFUL DEBTS 5%"
 
@@ -248,7 +248,7 @@ N057 · Thirteen thousand.
 
 > 1 C: "Rs 13,000"
 
-N058 · And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered. Not the hotel, it has no page any more.
+N058 · And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered, not the hotel, because its account is already closed.
 
 > 1 C: "BAD DEBT RECOVERED: Cash Dr → To BAD DEBTS RECOVERED (never the debtor) → income in P&L"
 

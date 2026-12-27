@@ -56,7 +56,7 @@ N011 · Four periods, and the rate is divided by four.
 
 > 1 C: "4 periods · r ÷ 4"
 
-N012 · As a formula, the amount is P times one plus r by four, to the power of four. The paper has asked for exactly this line.
+N012 · As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four, the paper has asked for this exact line.
 
 > 1 C: "AMOUNT = P × (1 + r/4)⁴ for 1 year"
 
@@ -354,7 +354,7 @@ N082 · Fourteen.
 
 > 1 C: "14"
 
-N083 · Third. Money shall double in six years. Which rate, by the rule of seventy-two?
+N083 · Third. You want your money to double in six years. Which rate do you need, by the rule of seventy-two?
 
 > 1 C: "3. DOUBLE in 6 years: RATE?" · H: 8 s
 

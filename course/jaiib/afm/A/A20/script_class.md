@@ -86,7 +86,7 @@ N018 · Forty thousand.
 
 ## Two traps in easy sums
 
-N019 · The paper sometimes hides an easy sum behind extra words. Seven lakh twenty thousand, residual value ninety thousand, nine years. Find the depreciation of the fifth year.
+N019 · The paper sometimes hides an easy sum behind extra words. Suppose an asset costs seven lakh twenty thousand, has a residual value of ninety thousand, and lasts nine years. Find the depreciation for the fifth year.
 
 > 1 C: "7,20,000 · residual 90,000 · 9 years: FIFTH year?"
 
@@ -116,7 +116,7 @@ N025 · Twenty-eight thousand. The old machine has nothing left to give.
 
 ## Bought in the middle of the year
 
-N026 · Marimuthu bought a car on the first of October, for ten lakh. Ten years, no scrap value. One lakh a year.
+N026 · Marimuthu bought a car on the first of October twenty twenty, for ten lakh, with a ten-year life and no scrap value, so depreciation is one lakh a year.
 
 > 1 C: "Car 10,00,000 · 1 October 2020 · 10 years → 1,00,000 a year"
 
@@ -158,7 +158,7 @@ N035 · Now the exam gives you the answer and asks for the beginning. Depreciati
 
 > 1 C: "10,000 a year · 5 years · salvage 5,000: COST?"
 
-N036 · Go back along the same road. Ten thousand times five is fifty thousand. That is what was spread. Now add what was kept back.
+N036 · Go back along the same road. Ten thousand times five is fifty thousand, that is the amount spread over five years. Now add back the salvage value.
 
 > 1 C: "10,000 × 5 = 50,000 (spread) · then ADD the salvage value"
 
@@ -336,7 +336,7 @@ N078 · Two lakh eighty-nine thousand.
 
 > 1 C: "4,00,000 × 0.85 × 0.85 = Rs 2,89,000"
 
-N079 · Last kind, still on the reducing balance method: a motor car cost fifty-eight thousand, and eleven thousand six hundred of depreciation has been collected so far. The rate is twenty per cent.
+N079 · One last type on the reducing balance method: a motor car cost fifty-eight thousand, and accumulated depreciation so far is eleven thousand six hundred. The rate is twenty per cent.
 
 > 1 C: "Car 58,000 · accumulated depreciation 11,600 · 20%"
 
