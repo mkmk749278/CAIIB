@@ -1,0 +1,115 @@
+# D34 · "Four rupees left over" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D14.7 to D14.10 (social insurance, bancassurance, Insurance Ombudsman, PMJJBY and PMSBY).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". RBI (Commercial Banks – Undertaking of Financial Services) Directions, 2025; Insurance Ombudsman Rules, 2017.
+- Story: the enrolment camp under the neem tree at Kesla: Mythili, Deshraj, Anusuya; Nagma. Case: Bhavani River Commercial Bank, Mettupalayam: Kavitha, Joseph.
+- Greeting / goodbye: fresh for D34.
+===
+## Opening
+Move the bench a little, a branch of the neem is loose. So, Nagma, open your purse. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Four hundred and thirty-six rupees, and twenty rupees. Together four hundred and fifty-six for one year, and four are left over. || Rs 436 + Rs 20 = Rs 456 a year
+For that Asif gets a life cover and an accident cover, two lakh each. || LIFE cover Rs 2 lakh · ACCIDENT cover Rs 2 lakh
+These two schemes bring more questions than all the rest of insurance. So we learn them so well that nobody can trick us. Then come two other schemes, the bank as a seller, and the ombudsman. || 1. The life scheme 2. The accident scheme 3. Health and crops 4. The bank as seller 5. The ombudsman
+## The life scheme
+Its name is Pradhan Mantri Jeevan Jyoti Bima Yojana. Jeevan is life. || PRADHAN MANTRI JEEVAN JYOTI BIMA YOJANA (PMJJBY)
+It pays two lakh when the member dies. From illness, from old age, from an accident, the cause does not matter. || Rs 2 LAKH on death from ANY cause
+It costs four hundred and thirty-six rupees a year, and the bank takes them from the account. Before it was three hundred and thirty. || PREMIUM: Rs 436 a year, auto-debit (old: Rs 330)
+You can join from eighteen to fifty. If you are in, you can stay until fifty-five. || JOIN: 18 to 50 · STAY: up to 55
+The year runs from the first of June to the thirty-first of May. || YEAR: 1 JUNE to 31 MAY
+There is a small wait. In the first thirty days it does not pay, except for an accident. || First 30 DAYS: only accidental death (old: 45 days)
+Whoever joins later in the year pays less. In December, for example, two hundred and twenty-eight. || LATE JOINING: Sep to Nov 342 · Dec to Feb 228 · Mar to May 114
+What does the life scheme pay? || PMJJBY pays? || 6
+Two lakh. || Rs 2 LAKH
+Up to which age can you join? || PMJJBY: join up to? || 6
+Fifty. || 50
+And up to which age does the cover run? || PMJJBY: cover up to? || 6
+Fifty-five. || 55
+How much is the premium? || PMJJBY: premium? || 6
+Four hundred and thirty-six rupees a year. || Rs 436
+## The accident scheme
+The sister has one other word, Suraksha, safety. Pradhan Mantri Suraksha Bima Yojana. || PRADHAN MANTRI SURAKSHA BIMA YOJANA (PMSBY)
+It costs twenty rupees a year. Earlier twelve. || PREMIUM: Rs 20 a year (old: Rs 12)
+It pays two lakh if an accident kills him, or if he can never work again. That is death or permanent total disability. || Rs 2 LAKH: accidental DEATH or permanent TOTAL disability
+If he loses one hand, or one eye, that is a permanent partial disability. Then it pays one lakh. || Rs 1 LAKH: permanent PARTIAL disability
+You can join from eighteen to seventy. || AGE: 18 to 70
+Suicide is not covered here. Murder is. || SUICIDE: not covered · MURDER: covered
+Both schemes began on the ninth of May twenty fifteen. And both need an account at a bank or a post office. || BOTH: since 9 MAY 2015 · bank or post office ACCOUNT
+Even an Indian abroad may join, if he has his account here. || NRI with an account in India: allowed
+And what is it worth to remember side by side? Life, fifty, four thirty-six. Accident, seventy, twenty. || LIFE: 50 · Rs 436 ↔ ACCIDENT: 70 · Rs 20
+What does the accident scheme pay if somebody loses one eye? || PMSBY: loss of one eye? || 7
+One lakh. || Rs 1 LAKH
+Up to which age can you join the accident scheme? || PMSBY: up to which age? || 6
+Seventy. || 70
+What does it cost? || PMSBY: premium? || 6
+Twenty rupees. || Rs 20
+A man of sixty wants to join. Which of the two can he take? || Age 60: which scheme? || 7
+The accident scheme only. || PMSBY only
+## Health and crops
+Nagma's mother is seventy-two. For her there is Ayushman Bharat, P-M JAY. The hospital costs nothing, up to five lakh for a family in a year. || AYUSHMAN BHARAT, PRADHAN MANTRI JAN AROGYA YOJANA (PM-JAY): Rs 5 LAKH per FAMILY per year
+It is for poor families, and for everybody from seventy on. Old illnesses are covered from the first day. || Poor families + everyone aged 70 and above
+And for the fields there is Pradhan Mantri Fasal Bima Yojana. The farmer pays only a small part. || PRADHAN MANTRI FASAL BIMA YOJANA (PMFBY): crop insurance
+For crops of the rainy season, kharif, two per cent of the sum insured. For winter crops, rabi, one and a half. For fruit, vegetables and commercial crops, five. || KHARIF 2% · RABI 1.5% · COMMERCIAL and HORTICULTURE 5%
+The government pays the rest, the centre half and the states half. || Rest: CENTRE + STATE, half each
+How much cover does Ayushman Bharat give a family in a year? || PM-JAY: per family? || 6
+Five lakh. || Rs 5 LAKH
+How much does a farmer pay at most for a rabi crop? || PMFBY, rabi: at most? || 6
+One and a half per cent. || 1.5%
+## The bank as a seller
+Our bank stands here with a table and sells policies of an insurance company. This is bancassurance. || BANCASSURANCE: a bank sells the policies of an insurer
+The word and the idea come from France, from the eighties. || Origin: FRANCE, 1980s
+The bank only sells. It gets a fee, and it carries no risk. || CORPORATE AGENT: fee, NO risk
+And it must not press anybody. No loan may depend on a policy. Buying is voluntary, and that must stand in every advertisement. || VOLUNTARY · NO linking with a loan
+And our own staff may not take a gift from the insurance company. No money, no trip to Goa. || STAFF: no cash or gifts from the insurer
+If a bank wants its own insurance company, it needs a net worth of one thousand crore. And after paying for it, five hundred must still be there. || OWN INSURANCE COMPANY: net worth Rs 1,000 CRORE · at least Rs 500 crore left after investing
+Between the bank and this company there must be arm's length. They deal like two strangers, at fair prices. || ARM'S LENGTH: deal like strangers, at fair terms
+From which country does bancassurance come? || Bancassurance: from which country? || 6
+From France. || FRANCE
+Which net worth does a bank need for its own insurance company? || Own insurance company: net worth? || 7
+One thousand crore. || Rs 1,000 CRORE
+Your loan is passed if you buy this policy. May the bank say that? || "Loan only with this policy": allowed? || 6
+No. || NO
+## The ombudsman
+Now Nagma's last question. The company does not pay. Where does she go? || Company does not pay: where to go?
+First she writes to the company. If there is no answer after one month, or a bad one, she goes to the Insurance Ombudsman. || 1. Write to the INSURER · 2. After 1 MONTH without reply → INSURANCE OMBUDSMAN
+After a refusal she has one year for it. || Within 1 YEAR of the refusal
+It costs nothing, and she needs no lawyer. || NO fee · NO lawyer
+He can award up to fifty lakh. Earlier it was thirty. || AWARD: up to Rs 50 LAKH (old: Rs 30 lakh)
+First he tries to bring both together, and makes a recommendation within one month. If that fails, he gives an award within three months. || RECOMMENDATION: 1 MONTH · AWARD: 3 MONTHS
+The company must obey the award. Nagma need not, she can still go to court. || Award binds the INSURER, not the customer
+But if the case is already in court, he does not touch it. || Already in COURT: not accepted
+And the member of a group policy may come too. || Member of a GROUP policy: allowed
+Up to what sum can the Insurance Ombudsman award? || Ombudsman: up to? || 6
+Fifty lakh. || Rs 50 LAKH
+After how long without an answer may she go to him? || No answer: after how long? || 6
+After one month. || 1 MONTH
+Whom does the award bind? || Award binds? || 6
+The insurance company. || THE INSURER
+## Mettupalayam, Bhavani River Commercial Bank
+Now let us test it at another camp. In Mettupalayam, Joseph has four cases for Kavitha at the table of Bhavani River Commercial Bank. || Bhavani River Commercial Bank, Mettupalayam
+A woman of fifty-two wants the life scheme. She was never in it. Possible? || Age 52, new to PMJJBY: possible? || 7
+No, only up to fifty. || NO: join up to 50
+A man was in both schemes and died in a bus accident. How much does his family get? || Both schemes, bus accident: total? || 9
+Four lakh. || 2 + 2 = Rs 4 LAKH
+A man joined the life scheme for the first time and died of fever after twelve days. Does it pay? || Joined 12 days ago, died of fever: paid? || 8
+No, not within the first thirty days. || NO: 30 DAYS
+A farmer insures cotton, a commercial crop, for two lakh. How much does he pay at most? || Commercial crop, Rs 2 lakh × 5% = ? || 11
+Ten thousand rupees. || Rs 10,000
+## Five questions, the way the paper asks them
+The queue is short now, so five quick ones. First. Under the accident scheme, a partial disability brings one and a half lakh. True? || 1. PMSBY partial disability: Rs 1.5 lakh? True? || 7
+False, it is one lakh. || FALSE: Rs 1 LAKH
+Second. On which date do both schemes start their year? || 2. Year starts on? || 6
+On the first of June. || 1 JUNE
+Third. How long has the ombudsman for an award? || 3. Award within? || 6
+Three months. || 3 MONTHS
+Fourth. What is it called when a bank sells insurance for a company? || 4. Bank sells insurance: called? || 6
+Bancassurance. || BANCASSURANCE
+Fifth. A kharif crop. What does the farmer pay at most? || 5. Kharif: at most? || 6
+Two per cent. || 2%
+## From memory
+Close your eyes, the wind does not mind. Which three numbers belong to the life scheme? || M: LIFE (PMJJBY): 436 · join 50, stay 55 · 2 lakh any cause · 30 days → ACCIDENT (PMSBY): 20 · 70 · 2 lakh / 1 lakh → PM-JAY 5 lakh · CROP 2, 1.5, 5% → BANCASSURANCE: France, voluntary, 1,000 crore → OMBUDSMAN: 1 month, 1 year, 50 lakh, 3 months || 13
+Four hundred and thirty-six rupees, up to fifty to join, two lakh. || Rs 436 · 50 · Rs 2 LAKH
+And the accident scheme? || PMSBY: three numbers? || 9
+Twenty rupees, up to seventy, two lakh. || Rs 20 · 70 · Rs 2 LAKH
+Nagma signs, and she smiles for the first time today. And then Asif says, and if I do not die at all? If I simply grow old? || And if he grows old?
+That is a good trouble to have, but it costs money every month. His helper in the workshop asks the same, and he has a paper with twelve digits on it. Mind the loose branch when you go. || Living long costs money · a number with 12 digits

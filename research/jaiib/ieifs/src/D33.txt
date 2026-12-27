@@ -1,0 +1,114 @@
+# D33 · "What if the hand is gone?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D14.1 to D14.6 (insurance: idea, principles, kinds, segments, group, micro).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". Insurance Act, 1938; IRDA Act, 1999; IRDAI (Insurance Products) Regulations, 2024.
+- Story: chemist's bench opposite Asif's workshop, Itarsi: Mythili, Deshraj, Anusuya; Asif, his wife Nagma. Case: Kundalika Commercial Bank, Roha: Vaishali, Altaf.
+- Greeting / goodbye: fresh for D33.
+===
+## Opening
+Asif, hold the bandage tight, and the rest of you please stand in the shade. Nagma has a question, and it is a serious one. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+If something happens to him, who pays? A fund only grows what he has saved. For the big misfortune there is insurance. || FUND: grows savings ↔ INSURANCE: pays after a misfortune
+Ten thousand families each pay a small sum. A few of them are hit every year, and these get a large one. || Many pay a little → few receive much
+We look at how this works, at the principles, which bring the most marks, at two small sums, and at the kinds of insurance. || 1. The idea 2. The principles 3. Two sums 4. The kinds 5. Groups and small policies
+## The idea
+Asif gives his risk away. The company takes it, and he pays for that. The price is called the premium. || INSURANCE = transfer of RISK · price = PREMIUM
+Nobody knows whose hand it will be. But out of ten thousand hands the company knows quite well how many. This is the law of large numbers. || LAW OF LARGE NUMBERS
+It takes only pure risks. A fire brings a loss or it brings nothing. It never brings a profit. || PURE RISK: loss or no loss → insurable
+Betting, or buying shares in the hope of a gain, is a speculative risk. That cannot be insured. || SPECULATIVE RISK: loss or PROFIT → not insurable
+Who watches over the companies? The Insurance Regulatory and Development Authority of India, IRDAI. || REGULATOR: INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA (IRDAI), Act of 1999
+A committee under Malhotra had asked for it in ninety-three, and also for private companies. || MALHOTRA COMMITTEE, 1993
+Can the risk of losing money on shares be insured? || Loss on shares: insurable? || 6
+No, that is a speculative risk. || SPECULATIVE → NO
+Which committee wanted insurance to be opened to private companies? || Opened insurance: which committee? || 6
+Malhotra's. || MALHOTRA, 1993
+Who regulates insurance? || Regulator? || 6
+IRDAI. || IRDAI
+## The principles
+Asif smokes forty cigarettes a day, and he does not write this in the form. What happens? The company may refuse to pay. || Hidden fact → claim refused
+Both sides must tell everything that matters. That is utmost good faith. The paper likes the Latin name, uberrimae fidei. || UTMOST GOOD FAITH = UBERRIMAE FIDEI: disclose all material facts
+May I insure Asif's workshop? No, for I lose nothing if it burns. You need an insurable interest. || INSURABLE INTEREST: you must suffer the loss
+With a life policy this interest must be there at the start. With goods at sea, at the time of the loss. With fire, both times. || LIFE: at the START · MARINE: at the LOSS · FIRE: BOTH
+Then indemnity. After the claim you are where you were before. Not better. || INDEMNITY: back to the same position, NO profit
+It does not hold for life, because nobody can put a price on Asif. There a fixed sum is paid. || NOT for LIFE insurance: a fixed sum
+Two principles help indemnity. A truck rams the shop, and the company pays Asif. Now the company may go after the truck owner itself. It steps into his shoes. This is subrogation. || SUBROGATION: the insurer steps into your shoes against the guilty third party
+Otherwise Asif would collect twice, once from the company and once from the truck owner. || prevents being paid TWICE
+And if he has insured the shop with two companies? Then they share the loss. This is contribution. || CONTRIBUTION: two insurers SHARE the loss
+Last, the proximate cause. Look for the nearest strong cause of the loss. If that is covered, the company pays. || PROXIMATE CAUSE: the nearest effective cause must be insured
+And while it burns, Asif may not sit and watch. He must try to keep the loss small. || MITIGATION: keep the loss small
+What does uberrimae fidei mean? || Uberrimae fidei? || 6
+Utmost good faith. || UTMOST GOOD FAITH
+The insurer pays and then sues the careless driver. Which principle? || Insurer pays, then sues the driver: which principle? || 7
+Subrogation. || SUBROGATION
+Two insurers share one loss. Which principle? || Two insurers share: which principle? || 6
+Contribution. || CONTRIBUTION
+When must the insurable interest exist in life insurance? || Life insurance: interest needed when? || 6
+At the start. || AT INCEPTION
+## Two sums
+Stock is worth fifty lakh and insured for forty. Everything burns. What does the company pay? || Worth 50 lakh · insured 40 lakh · all lost
+The lower one, always. The loss is fifty, the cover is forty, so forty lakh. || LOWER of loss and sum insured = Rs 40 LAKH
+Now only a part burns, twenty lakh. Many people still say, twenty. But he insured only four fifths of his stock. || Loss only Rs 20 lakh · insured 40 ÷ 50 = 80%
+So he gets only four fifths of the loss. Twenty lakh times zero point eight is sixteen lakh. || 20 × 0.8 = Rs 16 LAKH
+This is the average clause. Who insures too little carries a part himself. || AVERAGE CLAUSE: loss × insured ÷ value
+And one for life. Asif takes a policy of five lakh with twenty premiums, and after twelve he cannot pay any more. || Rs 5 lakh · 12 of 20 premiums paid
+He keeps twelve twentieths of it. That is three lakh, the paid-up value. || PAID-UP VALUE = 5 lakh × 12 ÷ 20 = Rs 3 LAKH
+A restaurant is worth ten lakh and insured for eight. The fire costs six lakh. What is paid? || Worth 10 · insured 8 · loss 6: paid? || 16
+Four lakh eighty thousand. || 6 × 0.8 = Rs 4.8 LAKH
+Goods worth sixty lakh are insured for forty-five and completely lost. What is paid? || Worth 60 · insured 45 · all lost: paid? || 9
+Forty-five lakh. || Rs 45 LAKH
+## The kinds
+There are three businesses, life, general, and health. || LIFE · GENERAL · HEALTH
+One company may not do life and general together. || One insurer: NOT life and general together
+In life, the simplest is the term plan. It pays only if he dies. If he lives, he gets nothing back, and so it is cheap. || TERM PLAN: only on DEATH, cheap
+The endowment policy pays in both cases. If he dies, or if he reaches the last day. It is protection and saving in one. || ENDOWMENT: on death OR at maturity = protection + saving
+A money-back policy pays pieces on the way. And a whole life policy runs as long as he lives. || MONEY-BACK: in pieces · WHOLE LIFE
+In a unit linked plan, ULIP, a part goes to the market like in a fund. The money is locked for five years. || UNIT LINKED INSURANCE PLAN (ULIP): insurance + market · locked 5 YEARS
+General is everything that you can damage. Fire, sea, travel, crops, cars. || GENERAL: fire · marine · motor · travel · crop · liability
+For a car, one part is a must by law. The harm that you do to others, third party. || MOTOR: THIRD-PARTY cover is compulsory
+Health pays for the hospital. And what you pay for it lowers your income tax. That was section eighty-D, and now it is section one hundred and twenty-six, under the old tax system. || HEALTH: hospital costs · tax deduction: section 80D → section 126 of the 2025 Act (old tax regime)
+And who insures the insurers? That is reinsurance. In India it is GIC Re. || REINSURANCE: insurer of insurers = GIC Re
+Which policy pays on death and also at maturity? || Pays on death AND at maturity: which? || 6
+An endowment policy. || ENDOWMENT
+Under which old section is the health premium deducted? || Health premium: old section? || 6
+Eighty-D. || 80D (now section 126)
+For how many years is the money locked in a ULIP? || ULIP: locked? || 6
+Five. || 5 YEARS
+## Groups and small policies
+Asif's trade union wants to insure all its members at once. Then there is one single policy for all. The master policy. || GROUP INSURANCE: one MASTER POLICY for all
+It is cheaper for each. But nobody may found a group only to get insurance. || Cheaper · the group must exist for ANOTHER purpose
+Banks do it as well. The borrowers are insured together, and if one dies, the company pays the loan. || GROUP CREDIT LIFE: pays the loan on death
+And for poor families there is microinsurance, up to two lakh. The old limit was fifty thousand. || MICRO-INSURANCE: up to Rs 2 LAKH (old: Rs 50,000)
+Self-help groups and voluntary bodies sell it, close to the people. || sold by SELF-HELP GROUPS, NGOs, MICROFINANCE
+And Nagma asks, will I really get it? If he names his wife, his children or his parents, the money truly belongs to them. || NOMINEE wife, children, parents = BENEFICIAL nominee: the money is theirs
+What do we call the one policy for a whole group? || One policy for the group: called? || 6
+A master policy. || MASTER POLICY
+Up to what sum does microinsurance go? || Micro-insurance: up to? || 6
+Two lakh. || Rs 2 LAKH
+## Roha, Kundalika Commercial Bank
+Now let us test the principles with four claims. In Roha, Altaf reads them out at Kundalika Commercial Bank, and Vaishali names the principle. || Kundalika Commercial Bank, Roha
+A warehouse kept chemicals that burn easily, and told nobody. Which principle did it break? || Dangerous chemicals hidden: which principle? || 7
+Utmost good faith. || UTMOST GOOD FAITH
+A man wants to insure his neighbour's cow. What is missing? || Neighbour's cow: what is missing? || 6
+The insurable interest. || INSURABLE INTEREST
+Goods worth ten lakh are insured for ten, and goods for four lakh burn. The owner asks for ten. What does he get? || Worth 10 · insured 10 · loss 4: paid? || 8
+Four lakh. Indemnity means no profit. || Rs 4 LAKH: INDEMNITY
+A policy of ten lakh, twenty-five premiums, ten paid. What is the paid-up value? || 10 lakh × 10 ÷ 25 = ? || 12
+Four lakh. || Rs 4 LAKH
+## Five questions, the way the paper asks them
+The chemist brings tea, so five more with the cup in the hand. First. Which kind of risk can be insured, pure or speculative? || 1. Insurable: pure or speculative? || 6
+Pure. || PURE
+Second. The insurer steps into the shoes of the insured. What is it called? || 2. Steps into the shoes: called? || 6
+Subrogation. || SUBROGATION
+Third. Does indemnity hold for life insurance? || 3. Indemnity in life insurance? || 6
+No. || NO
+Fourth. Which company is the reinsurer of India? || 4. India's reinsurer? || 6
+GIC Re. || GIC Re
+Fifth. Which cover does a car need by law? || 5. Compulsory for a car? || 6
+Third-party cover. || THIRD-PARTY
+## From memory
+Cups down. Say the principles, and take your fingers for it. || M: RISK → premium · only PURE → IRDAI, MALHOTRA → GOOD FAITH · INTEREST · INDEMNITY · SUBROGATION · CONTRIBUTION · PROXIMATE CAUSE → AVERAGE CLAUSE: loss × insured ÷ value → LIFE: term, endowment, ULIP 5 years · GENERAL · HEALTH → MASTER POLICY → MICRO 2 lakh || 14
+Good faith, insurable interest, indemnity, subrogation, contribution, and proximate cause. || SIX PRINCIPLES
+And how do you calculate when somebody insured too little? || Insured too little: how to calculate? || 9
+Loss times sum insured, divided by the value. || LOSS × INSURED ÷ VALUE
+Nagma counts the notes in her purse. Four hundred and sixty. Is there something for that, for a whole year? || Rs 460 for a year of cover?
+There is, and you will still have four rupees over. Who gives it, and where does she go if the company does not pay? Asif, keep that hand up. || Which two schemes cost Rs 456 together? Whom to complain to?

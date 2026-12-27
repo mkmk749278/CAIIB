@@ -52,7 +52,7 @@ N010 · In nearly nine of ten deals the dollar is on one side.
 
 > 1 C: "DOLLAR on one side: about 89%"
 
-N011 · And the thing that is traded most is not the plain purchase. It is the swap, four trillion a day.
+N011 · And the thing that is traded most is not a plain purchase, but a forex swap, exchanging two currencies now and reversing the deal later, worth four trillion dollars a day.
 
 > 1 C: "MOST TRADED: FX SWAPS, 4 trillion a day (42%)"
 
@@ -94,7 +94,7 @@ N020 · For many years the government simply said what a dollar costs. First tie
 
 > 1 C: "FIXED RATE: after 1947 · 1975: BASKET of currencies"
 
-N021 · Then came the crisis of ninety-one. And in March ninety-two India tried a thing with two prices.
+N021 · Then came the crisis of nineteen ninety-one. And in March nineteen ninety-two, India tried a dual exchange rate system with two prices.
 
 > 1 C: "MARCH 1992: TWO rates"
 
@@ -234,11 +234,11 @@ N054 · One divided by seventy-five, zero point zero one three three.
 
 ## Who sits in this market?
 
-N055 · On top the Reserve Bank, which keeps our reserves. Then the banks with a licence, the authorised dealers of the first category.
+N055 · Now, who are the players in this market? On top sits the Reserve Bank, which keeps our reserves. Next come the licensed banks, called authorised dealers of the first category.
 
 > 1 C: "RBI · AUTHORISED DEALERS CATEGORY I: banks"
 
-N056 · The primary dealers also have a small licence, category three. And for currency futures the exchanges and their clearing houses are allowed too.
+N056 · category two covers smaller dealers, such as some co-operative banks and money changers, while primary dealers hold a limited category three licence. And for currency futures, the exchanges and their clearing houses are allowed too.
 
 > 1 C: "PRIMARY DEALERS: category III · exchanges, clearing corporations: currency derivatives"
 
@@ -276,7 +276,7 @@ N064 · No, he only brings the two sides together.
 
 ## The club of the dealers
 
-N065 · You remember FIMMDA, the club for bonds. For foreign exchange there is an older one, FEDAI.
+N065 · You remember FIMMDA, the club for bonds. For foreign exchange there is an older one, FEDAI, the Foreign Exchange Dealers' Association of India.
 
 > 1 C: "FEDAI = FOREIGN EXCHANGE DEALERS' ASSOCIATION OF INDIA"
 

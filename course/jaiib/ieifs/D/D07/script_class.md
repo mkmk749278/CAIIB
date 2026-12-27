@@ -40,7 +40,7 @@ N007 · It has two rooms. In the first room new papers are born, and the money g
 
 > 1 C: "PRIMARY MARKET = NEW ISSUE MARKET: money goes to the COMPANY → capital formation"
 
-N008 · In the second room old papers change hands. There the company gets nothing, but the owner can get out again.
+N008 · In the second room old papers change hands. That is the secondary market. There the company gets nothing, but the owner can sell and get out again.
 
 > 1 C: "SECONDARY MARKET: between investors → LIQUIDITY"
 
@@ -94,7 +94,7 @@ N020 · Anyone who asks for more is in another group, the non-institutional inve
 
 > 1 C: "Over Rs 2 lakh: NON-INSTITUTIONAL INVESTOR"
 
-N021 · And the smallest piece costs between ten and fifteen thousand rupees.
+N021 · You cannot buy just one share; the smallest bundle, called a lot, costs between ten and fifteen thousand rupees.
 
 > 1 C: "Smallest application: Rs 10,000 to 15,000"
 
@@ -102,7 +102,7 @@ N022 · Every issue must stay open for at least three working days, and not more
 
 > 1 C: "Open 3 to 10 WORKING DAYS"
 
-N023 · And ninety per cent must be ordered, or all the money goes back.
+N023 · And at least ninety per cent of the issue must be subscribed, or all the money goes back.
 
 > 1 C: "MINIMUM SUBSCRIPTION: 90%"
 
@@ -156,7 +156,7 @@ N035 · And no new money comes in. The company only moves its own savings into i
 
 > 1 C: "NO new money: reserves become capital"
 
-N036 · It may use three pots for this. The free reserves, the securities premium, and the capital redemption reserve.
+N036 · It may use three reserve accounts for this: free reserves, the securities premium account, and the capital redemption reserve.
 
 > 1 C: "FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE"
 
@@ -378,7 +378,7 @@ N088 · IPO, FPO, rights, bonus, preferential, composite.
 
 > 1 C: "IPO · FPO · RIGHTS · BONUS · PREFERENTIAL · COMPOSITE"
 
-N089 · And the one thing that the red book leaves open?
+N089 · And what does the red book leave open?
 
 > 1 C: "RHP leaves open?" · H: 6 s
 

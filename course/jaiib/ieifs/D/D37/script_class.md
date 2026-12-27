@@ -1,0 +1,345 @@
+# D37 · "Is this still banking?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D16.1 to D16.4 (para-banking: scope, how, conditions, disclosure).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". RBI (Commercial Banks – Undertaking of Financial Services) Directions, 2025, updated 7 December 2026.
+- Story: walk back along the dam road by torchlight: Mythili, Deshraj, Anusuya; Savitri Bai. Case: Bhavnath Commercial Bank, Junagadh: Hetal, Salim.
+- Greeting / goodbye: fresh for D37.
+
+---
+
+## Opening
+
+N001 · Torch to the ground, Deshraj, not into my face. We have a long road and one short question.
+
+> 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
+
+N002 · Savitri Bai asked, you sell pensions, insurance and funds, when do you do banking?
+
+> 1 C: "Pensions, insurance, funds: is it banking?"
+
+N003 · Taking deposits and giving loans, that is the core. What a bank does beside it is called para-banking. Para means beside.
+
+> 1 C: "CORE BANKING: deposits + loans · PARA-BANKING: financial services BESIDE it"
+
+N004 · And I asked, what may it do itself, and what only through another company? We sort it into two bags. Then we look at the limits, and at what must be shown in the accounts.
+
+> 1 C: "1. Two bags 2. Limits 3. Conditions 4. The accounts"
+
+## Two bags
+
+N005 · First the core. Deposits and loans must stay in the bank itself. It may never give them to another company.
+
+> 1 C: "CORE: only in the BANK ITSELF (section 5(b) of the Banking Regulation Act)"
+
+N006 · Section five b describes the core. And section six is the list of what a bank may do besides.
+
+> 1 C: "SECTION 5(b): core · SECTION 6(1): other permitted business"
+
+N007 · Now the first bag. This the bank may do under its own roof. Leasing, hire purchase, factoring.
+
+> 1 C: "BANK ITSELF MAY: LEASING · HIRE PURCHASE · FACTORING"
+
+N008 · It may be a primary dealer. It may underwrite an issue. And it may sell what others make, funds and policies, for a fee.
+
+> 1 C: "PRIMARY DEALER · UNDERWRITING · SELLING funds and insurance for a FEE"
+
+N009 · The second bag it may only open through another company of its group. That is where its own customers' money would hang on the market.
+
+> 1 C: "ONLY THROUGH A GROUP COMPANY"
+
+N010 · Its own mutual fund. Its own insurance company. Managing a pension fund.
+
+> 1 C: "own MUTUAL FUND · own INSURANCE company · PENSION FUND management"
+
+N011 · Managing the shares of rich people, giving investment advice, and buying shares for customers as a broker.
+
+> 1 C: "PORTFOLIO MANAGEMENT · INVESTMENT ADVICE · BROKING"
+
+N012 · Do you hear the difference? Selling another company's fund, yes, at our counter. Making our own fund, only outside.
+
+> 1 C: "SELLING a fund: at the counter ↔ MAKING a fund: group company"
+
+N013 · And in old question papers these rules have another name, the Master Direction on financial services of twenty sixteen. Today they are the Directions of twenty twenty-five.
+
+> 1 C: "OLD: Master Direction 2016 → NOW: UNDERTAKING OF FINANCIAL SERVICES DIRECTIONS, 2025"
+
+N014 · A depository like NSDL is no para-banking of a bank. It stands for itself.
+
+> 1 C: "NOT para-banking: running a DEPOSITORY such as NSDL, CDSL"
+
+N015 · Deposits and loans. May a bank give them to a subsidiary?
+
+> 1 C: "Deposits and loans through a subsidiary?" · H: 6 s
+
+N016 · No.
+
+> 1 C: "NO: only the bank itself"
+
+N017 · May a bank do leasing itself?
+
+> 1 C: "Leasing in the bank itself?" · H: 6 s
+
+N018 · Yes.
+
+> 1 C: "YES"
+
+N019 · Broking for customers. In the bank or through a group company?
+
+> 1 C: "Broking: bank or group company?" · H: 6 s
+
+N020 · Through a group company.
+
+> 1 C: "GROUP COMPANY"
+
+## How much money?
+
+N021 · A bank may not hang its heart on one company. Into any one company it may put at most ten per cent of its capital and reserves.
+
+> 1 C: "ONE COMPANY: at most 10% of the bank's paid-up CAPITAL and RESERVES"
+
+N022 · Into all of them together at most twenty per cent.
+
+> 1 C: "ALL together: at most 20%"
+
+N023 · Take a bank with eight thousand crore. One company, eight hundred. All together, one thousand six hundred.
+
+> 1 C: "Rs 8,000 crore → Rs 800 crore · Rs 1,600 crore"
+
+N024 · Now look from the other side. How much of the company may the bank own? Below twenty per cent it need not ask. From twenty per cent on it must ask the Reserve Bank first.
+
+> 1 C: "SHARE IN THE COMPANY: under 20% without RBI's approval · 20% or more: PRIOR APPROVAL"
+
+N025 · So there are two twenties. One is of the bank's own capital. The other is of the other company's shares.
+
+> 1 C: "TWO × 20%: of the bank's capital ↔ of the company's shares"
+
+N026 · And if a bank owns a company completely, all hundred per cent, that is a wholly owned subsidiary.
+
+> 1 C: "WHOLLY OWNED SUBSIDIARY: 100%"
+
+N027 · If it owns it with a partner, it is a joint venture. The bank brings customers and trust, the partner brings technology.
+
+> 1 C: "JOINT VENTURE: with a partner, shared strengths and shared risk"
+
+N028 · That goes well only if both know exactly who does what.
+
+> 1 C: "success: CLEAR ROLES + a common goal"
+
+N029 · How much of its capital may a bank put into one company?
+
+> 1 C: "Into one company: at most?" · H: 6 s
+
+N030 · Ten per cent.
+
+> 1 C: "10%"
+
+N031 · Into all together?
+
+> 1 C: "Into all: at most?" · H: 6 s
+
+N032 · Twenty per cent.
+
+> 1 C: "20%"
+
+N033 · A bank has five thousand crore of capital and reserves. How much may go into one company?
+
+> 1 C: "Rs 5,000 crore × 10% = ?" · H: 10 s
+
+N034 · Five hundred crore.
+
+> 1 C: "Rs 500 CRORE"
+
+## On which conditions?
+
+N035 · One business, one place. Two companies in the same group should not do the same thing.
+
+> 1 C: "ONE business → only ONE entity in the group"
+
+N036 · And something that is not in the rules at all needs the approval of the Reserve Bank first.
+
+> 1 C: "NEW kind of business: RBI's PRIOR APPROVAL"
+
+N037 · For the bigger steps the bank must be healthy. Profit in the last three years, and bad loans, net, of not more than three per cent.
+
+> 1 C: "HEALTHY: PROFIT in 3 years · NET NPA at most 3%"
+
+N038 · And it needs weight. For an insurance company that carries risk, one thousand crore of net worth. We know this from Nagma's bench under the neem.
+
+> 1 C: "INSURANCE WITH RISK: net worth Rs 1,000 CRORE"
+
+N039 · For selling insurance through a subsidiary, without risk, five hundred. For managing pensions, five hundred must be left.
+
+> 1 C: "WITHOUT risk: Rs 500 crore · PENSION FUND: Rs 500 crore left after investing"
+
+N040 · For trading in currency futures on an exchange, five hundred as well.
+
+> 1 C: "CURRENCY FUTURES member: Rs 500 crore"
+
+N041 · Whoever sells for others, sells only for a fee. No promise and no risk.
+
+> 1 C: "AGENCY: only FEE, NO risk"
+
+N042 · And there is one service I must explain, because it is asked. Two strangers do business. The buyer is afraid to pay, and the seller is afraid to deliver.
+
+> 1 C: "Two strangers: who goes first?"
+
+N043 · So the buyer pays into a special account at the bank. The bank gives the money out only when the goods are there. That is an escrow account.
+
+> 1 C: "ESCROW ACCOUNT: a third party holds the money until the CONDITIONS are met"
+
+N044 · What net worth does an insurance company with risk need from its bank?
+
+> 1 C: "Insurance with risk: net worth?" · H: 6 s
+
+N045 · One thousand crore.
+
+> 1 C: "Rs 1,000 CRORE"
+
+N046 · In which account does the bank hold money until a condition is met?
+
+> 1 C: "Money held until a condition is met: which account?" · H: 7 s
+
+N047 · In an escrow account.
+
+> 1 C: "ESCROW"
+
+## What must be shown?
+
+N048 · The bank earns well by selling. Is this honest business or pressure? To see it, everybody must be able to read it.
+
+> 1 C: "Fee income must be VISIBLE"
+
+N049 · So the fees from insurance are written down in the notes to accounts.
+
+> 1 C: "BANCASSURANCE fees → NOTES TO ACCOUNTS"
+
+N050 · And in the profit and loss account they are part of other income, schedule fourteen.
+
+> 1 C: "Commission and fees → OTHER INCOME, SCHEDULE 14"
+
+N051 · And our staff takes nothing from an insurer, neither cash nor gifts.
+
+> 1 C: "STAFF: nothing from the insurer"
+
+N052 · Where are the fees from selling insurance disclosed?
+
+> 1 C: "Insurance fees: disclosed where?" · H: 7 s
+
+N053 · In the notes to accounts.
+
+> 1 C: "NOTES TO ACCOUNTS"
+
+N054 · And in which schedule of the profit and loss account are they?
+
+> 1 C: "Commission: which schedule?" · H: 7 s
+
+N055 · Fourteen, other income.
+
+> 1 C: "SCHEDULE 14"
+
+## Junagadh, Bhavnath Commercial Bank
+
+N056 · Now let us test the two bags with a board paper. In Junagadh, the board of Bhavnath Commercial Bank has four ideas, and Hetal and Salim must answer.
+
+> 1 C: "Bhavnath Commercial Bank, Junagadh · capital and reserves Rs 6,000 crore"
+
+N057 · They want to manage the shares of rich customers in a department of the bank. Allowed?
+
+> 1 C: "Portfolio management in a department: allowed?" · H: 8 s
+
+N058 · No, only through a group company.
+
+> 1 C: "NO: GROUP COMPANY"
+
+N059 · They want to put seven hundred crore into one finance company. The bank has six thousand. Allowed?
+
+> 1 C: "Rs 700 crore of Rs 6,000 crore: allowed?" · H: 10 s
+
+N060 · No, at most six hundred.
+
+> 1 C: "NO: 10% = Rs 600 CRORE"
+
+N061 · They want to buy twenty-five per cent of a payment company. What do they need?
+
+> 1 C: "25% of a company: what is needed?" · H: 8 s
+
+N062 · The approval of the Reserve Bank, before they buy.
+
+> 1 C: "RBI's PRIOR APPROVAL"
+
+N063 · They want to sell the policies of an insurer at all branches for a fee. Allowed in the bank itself?
+
+> 1 C: "Selling policies for a fee: in the bank?" · H: 7 s
+
+N064 · Yes.
+
+> 1 C: "YES"
+
+## Five questions, the way the paper asks them
+
+N065 · I can see our lights already, so five more until the gate. First. Which services are called para-banking, those in the core or those beside it?
+
+> 1 C: "1. Para-banking: core or beside it?" · H: 7 s
+
+N066 · Those beside it.
+
+> 1 C: "BESIDE CORE BANKING"
+
+N067 · Second. Which section of the Banking Regulation Act lists what a bank may do besides?
+
+> 1 C: "2. Which section lists other business?" · H: 7 s
+
+N068 · Section six.
+
+> 1 C: "SECTION 6(1)"
+
+N069 · Third. Factoring, lending, pension fund management. Which one needs a group company?
+
+> 1 C: "3. Factoring · lending · pension fund management: group company?" · H: 8 s
+
+N070 · Pension fund management.
+
+> 1 C: "PENSION FUND MANAGEMENT"
+
+N071 · Fourth. What is a subsidiary called that belongs to the bank completely?
+
+> 1 C: "4. Owned 100%: called?" · H: 6 s
+
+N072 · A wholly owned subsidiary.
+
+> 1 C: "WHOLLY OWNED SUBSIDIARY"
+
+N073 · Fifth. How much net non-performing assets may a bank have for the bigger steps?
+
+> 1 C: "5. Net NPA: at most?" · H: 7 s
+
+N074 · Three per cent.
+
+> 1 C: "3%"
+
+## From memory
+
+N075 · Switch off the torch, we are there. Which three things may the bank do under its own roof, and which three not?
+
+> 1 M: PARA = beside → BANK ITSELF: leasing, hire purchase, factoring, primary dealer, underwriting, selling for a fee → GROUP COMPANY: mutual fund, insurance, pension fund, portfolio, advice, broking → 10% one, 20% all · 20% share: RBI → 3 years' profit, 3% NPA, Rs 1,000 crore → NOTES, SCHEDULE 14 · H: 14 s
+
+N076 · Itself, leasing, hire purchase and factoring. Through a company, mutual funds, insurance and pension funds.
+
+> 1 C: "ITSELF ↔ GROUP COMPANY"
+
+N077 · And which two limits for its own money?
+
+> 1 C: "One company? all together?" · H: 7 s
+
+N078 · Ten per cent into one, twenty into all.
+
+> 1 C: "10% · 20%"
+
+N079 · Look up there, at the top of the hill. That glass office belongs to four thousand people, and one of them is a peon of our bank.
+
+> 1 C: "A glass office with 4,000 owners"
+
+N080 · He put in three hundred and eighty rupees. How can a man own a piece of an office tower? Good night, and wipe your shoes at the door.
+
+> 1 C: "How can one own a piece of an office tower?"

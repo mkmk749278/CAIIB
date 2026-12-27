@@ -106,7 +106,7 @@ N023 · And where does the share lie? Not in a cupboard. It is an entry in a dem
 
 > 1 C: "DEMAT ACCOUNT at a DEPOSITORY"
 
-N024 · The older one is NSDL, from ninety-six. It was promoted by IDBI, UTI and NSE.
+N024 · The older one is NSDL, National Securities Depository Limited, started in nineteen ninety-six. It was promoted by IDBI, UTI and NSE.
 
 > 1 C: "NSDL, 1996: promoted by IDBI, UTI and NSE"
 
@@ -130,7 +130,7 @@ N029 · On Monday.
 
 > 1 C: "MONDAY, next working day"
 
-N030 · How many digits has a CDSL account number?
+N030 · How many digits does a CDSL account number have?
 
 > 1 C: "CDSL: digits?" · H: 6 s
 
@@ -148,7 +148,7 @@ N033 · NSE, together with IDBI and UTI.
 
 ## The switch
 
-N034 · Now the door. One morning there is bad news, and everybody sells. Prices fall because they fall.
+N034 · Now for that panic switch. One morning there is bad news, and everybody rushes to sell. Falling prices trigger even more selling.
 
 > 1 C: "Panic"
 
@@ -214,7 +214,7 @@ N049 · The debenture you know. A lender, not an owner.
 
 > 1 C: "DEBENTURE: CREDITOR, fixed interest"
 
-N050 · And there are baskets. An ETF is a basket of shares that you buy like one share. A REIT is a basket of office buildings, and an InvIT of roads and power lines.
+N050 · And there are baskets. An ETF, Exchange Traded Fund, is a basket of shares that you buy like one share. A REIT, Real Estate Investment Trust, is a basket of office buildings, and an InvIT, Infrastructure Investment Trust, is a basket of roads and power lines.
 
 > 1 C: "ETF = EXCHANGE TRADED FUND · REIT = REAL ESTATE INVESTMENT TRUST · InvIT = INFRASTRUCTURE INVESTMENT TRUST"
 
@@ -296,7 +296,7 @@ N069 · And how do you say how fast a share has grown over some years? With the 
 
 > 1 C: "CAGR = COMPOUND ANNUAL GROWTH RATE"
 
-N070 · From a hundred to a hundred and forty-four in two years. Divide, one point four four. Press the root key. One point two. So twenty per cent a year.
+N070 · From a hundred to a hundred and forty-four in two years. Divide end by start to get one point four four. Press the square root key to get one point two, subtract one, and that is twenty per cent a year.
 
 > 1 C: "144 ÷ 100 = 1.44 → √ = 1.2 → 20% a year"
 
@@ -320,7 +320,7 @@ N075 · Direct.
 
 > 1 C: "DIRECT TAX"
 
-N076 · A share grew from four hundred to four hundred and eighty-four in two years. How much is this for each year?
+N076 · A share grew from four hundred to four hundred and eighty-four in two years. What is its compound annual growth rate, or CAGR?
 
 > 1 C: "400 → 484 in 2 years: CAGR?" · H: 18 s
 

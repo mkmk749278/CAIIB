@@ -1,0 +1,106 @@
+# D39 · "Every car pays" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D17.9 to D17.16 (InvITs: meaning, structure, need, growth, kinds, merits, income, tax). Last class of Module D.
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Infrastructure Investment Trusts) Regulations, 2014.
+- Story: tea terrace beside the toll gate on the Indore highway: Mythili, Deshraj, Anusuya; Ramdin; Gauri's wedding card. Case: Bhima Valley Commercial Bank, Pandharpur: Rukaiya, Tanaji.
+- Greeting / goodbye: fresh for D39.
+===
+## Opening
+Choose a chair away from the road, the lorries throw dust. Listen, there goes another one through the gate, and it has paid. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Can Ramdin own a piece of this road? Yes, through an infrastructure investment trust, InvIT. || INFRASTRUCTURE INVESTMENT TRUST (InvIT)
+A REIT has offices and takes rent. An InvIT has roads, power lines, telephone towers or pipelines, and takes tolls and fees. || REIT: OFFICES, rent ↔ INVIT: ROADS · POWER LINES · TOWERS · PIPELINES, tolls and fees
+And because you know the REIT, half of today is a present. We only look at what is the same, what is different, why the country needs it, and what can go wrong. || 1. Same and different 2. Who does what 3. Why? 4. Two kinds 5. Good and bad 6. Tax
+## The same, and different
+First, what is the same? Both are trusts, both are under SEBI, and both have rules of twenty fourteen. || SAME: TRUST · SEBI · 2014
+Both must give out at least ninety per cent of their cash. || SAME: at least 90% PAID OUT
+Both are business trusts for the tax. And in both a new issue starts at ten to fifteen thousand rupees, and later you can buy one single unit. || SAME: BUSINESS TRUST · Rs 10,000 to Rs 15,000 · 1 unit
+In old papers it says one lakh for an InvIT, and before that ten lakh. || OLD InvIT minimum: Rs 1 lakh, Rs 10 lakh
+And what is different? The thing that they own. Buildings here, infrastructure there. || DIFFERENT: REAL ESTATE ↔ INFRASTRUCTURE
+What must both pay out at least? || REIT and InvIT: pay out? || 6
+Ninety per cent. || 90%
+A trust owns power lines. REIT or InvIT? || Power lines: REIT or InvIT? || 6
+An InvIT. || INVIT
+Who regulates InvITs? || InvIT: regulator? || 6
+SEBI. || SEBI
+## Who does what?
+The sponsor founds it and brings the first roads. Often it is a building company, or a government body. || SPONSOR: brings the first projects (builder or government body)
+The highways authority did it, NHAI. And PowerGrid did it with power lines. || NHAI · POWERGRID
+The sponsor must stay in with at least fifteen per cent for three years. The old figure is twenty-five. || SPONSOR: at least 15% for 3 YEARS after listing (old: 25%)
+The trustee holds everything for the investors. The investment manager decides about the money. || TRUSTEE: holds · INVESTMENT MANAGER: decides
+And there is a fourth one, which a REIT does not have. Somebody must build and repair the road. The project manager. || PROJECT MANAGER: builds and runs, ONLY in an InvIT
+Here too there are special purpose vehicles below. In an InvIT at least ninety per cent of such a company must be infrastructure. In a REIT it was eighty. || SPV: InvIT 90% ↔ REIT 80%
+Who exists only in an InvIT and not in a REIT? || Only in an InvIT: who? || 7
+The project manager. || PROJECT MANAGER
+How much must the sponsor keep, and for how long? || Sponsor: how much, how long? || 8
+Fifteen per cent for three years. || 15% · 3 YEARS
+Who decides about the investments? || Decides on investments? || 6
+The investment manager. || INVESTMENT MANAGER
+## Why does the country need it?
+A road needs money for twenty years. Our depositors give us money for two or three. If a bank lends to too many roads, it gets into trouble. || BANKS: short deposits ↔ ROADS: 20-year loans = MISMATCH
+So when the road is finished, the InvIT buys it, with money from pension funds and insurers, who can wait. || InvIT brings LONG money: pension funds · insurers · foreign funds
+The builder gets his money back, the bank gets its loan back, and both can start the next road. || BUILDER and BANK free again → NEXT road
+The government does the same with its old roads. It gives them away for some years and gets money at once. This is monetisation. || NATIONAL MONETISATION PIPELINE: old roads → money for new ones
+The road is not sold for ever. It comes back. || NOT sold for ever: it comes BACK
+The first public InvIT in India was IRB in twenty seventeen, with toll roads. || FIRST: IRB INVIT FUND, 2017
+And a report of the government in twenty twenty-three counted one lakh forty thousand crore in all InvITs. || Government report, 2023: Rs 1.4 LAKH CRORE under management
+Which problem of the banks does an InvIT solve? || Which bank problem does it solve? || 8
+Short deposits against long loans. || ASSET-LIABILITY MISMATCH
+## Two kinds
+There are only two kinds, public and private. If an option says hybrid InvIT, it is wrong. || PUBLIC · PRIVATE (no "hybrid InvIT")
+The public one is for everybody, for Ramdin too. So at least eighty per cent must be finished roads that already earn. || PUBLIC: for all · at least 80% COMPLETED and earning · pays every 6 months
+The private one is only for large investors. It may also have roads that are still being built. || PRIVATE: large investors only · may hold projects UNDER CONSTRUCTION
+And by branch there are energy, transport and logistics, and communication. All three are allowed. || BRANCHES: ENERGY · TRANSPORT and LOGISTICS · COMMUNICATION
+An InvIT may borrow up to forty-nine per cent, and with the very best rating up to seventy. || LOANS: 49% · up to 70% with AAA and a good record
+Public, private, hybrid. Which one does not exist? || Public · private · hybrid InvIT: which does not exist? || 7
+Hybrid. || HYBRID
+How much of a public InvIT must be finished and earning? || Public InvIT: finished and earning? || 6
+Eighty per cent. || 80%
+Up to which share may an InvIT borrow with the best rating? || With AAA: loans up to? || 6
+Seventy per cent. || 70%
+## Good and bad
+What is good? The money comes in steadily, for fifteen or thirty years. Tolls often rise with prices. || GOOD: steady income 15 to 30 years · tolls rise with prices
+A power line is even calmer than a road. It is paid for being ready, not for each unit. || POWER LINE: paid for being AVAILABLE → calmer
+What is bad? One day the road goes back to the government. An office stays yours, a road does not. So the InvIT must always buy new ones. || BAD: the right to collect ENDS → always new projects needed
+If a new road opens beside it, fewer cars come. And if interest rates rise, its loans cost more. || fewer CARS · higher INTEREST · the government may change the FEE
+And a part of what Ramdin gets is not a gain at all. It is his own money coming back, because loans are being repaid. || PAYOUT = interest + dividend + REPAYMENT of loan (your own money back)
+What happens to the road at the end of the period? || End of the period: the road? || 6
+It goes back to the government. || BACK to the GOVERNMENT
+Which has the calmer income, a toll road or a power line? || Calmer income: toll road or power line? || 6
+The power line. || POWER LINE
+## And the tax?
+Here again you have it already. A business trust, the income passes through, and Ramdin pays. || BUSINESS TRUST · PASS-THROUGH
+Gains on listed units. More than twelve months, twelve and a half per cent above one lakh twenty-five thousand. Up to twelve months, twenty per cent. || LONG, over 12 months: 12.5% above Rs 1.25 lakh · SHORT: 20%
+In the old rule it was three years, not one. And short-term was fifteen. || OLD: 36 months · short-term 15%
+Ramdin sells InvIT units after two years. Long-term or short-term? || Sold after 2 years: long or short? || 6
+Long-term. || LONG-TERM
+At which rate is it taxed above the free sum? || Long-term rate? || 6
+Twelve and a half per cent. || 12.5%
+## Pandharpur, Bhima Valley Commercial Bank
+Now let us test both trusts side by side. In Pandharpur, Rukaiya has four slips at Bhima Valley Commercial Bank, and Tanaji says REIT or InvIT, or he does the sum. || Bhima Valley Commercial Bank, Pandharpur
+On the first slip there is a mall, and two warehouses with tenants. Is this for a REIT or an InvIT? || Mall + warehouses with tenants: REIT or InvIT? || 7
+A REIT. || REIT
+An InvIT has two hundred crore to give out. How much must it be at least? || Rs 200 crore × 90% = ? || 9
+One hundred and eighty crore. || Rs 180 CRORE
+An InvIT has issued forty crore units. How many must the sponsor keep? || 40 crore units × 15% = ? || 10
+Six crore. || 6 CRORE UNITS
+A widow sold units after three years with a gain of two lakh twenty-five thousand. On how much does she pay? || Gain Rs 2,25,000 − 1,25,000 = ? || 11
+On one lakh. So the tax is twelve thousand five hundred. || Rs 1,00,000 × 12.5% = Rs 12,500
+## Five questions, the way the paper asks them
+Another bus at the gate, and I must shout. First. What is the key difference between a REIT and an InvIT? || 1. REIT ↔ InvIT: key difference? || 9
+A REIT owns real estate, an InvIT infrastructure. || REAL ESTATE ↔ INFRASTRUCTURE
+Second. Which was the first public InvIT in India? || 2. First public InvIT? || 6
+IRB. || IRB INVIT FUND, 2017
+Third. Who may invest in a private InvIT? || 3. Private InvIT: who may invest? || 6
+Only large investors. || LARGE INVESTORS
+Fourth. How much of an InvIT's special purpose vehicle must be infrastructure? || 4. SPV of an InvIT: at least? || 7
+Ninety per cent. || 90%
+Fifth. Under which regulator are both? || 5. Both under? || 6
+SEBI. || SEBI
+## From memory
+Turn your chair away from the road. What do both have in common, three things? || M: InvIT = roads, power lines, towers → SAME as REIT: trust, SEBI, 90%, business trust → DIFFERENT: project manager, SPV 90% → SPONSOR 15%, 3 years → WHY: long money, banks free → PUBLIC 80% finished · PRIVATE → the road GOES BACK → loans 49% / 70% → 12 months: 12.5% / 20% || 13
+Both are trusts, both under SEBI, and both pay out ninety per cent. || TRUST · SEBI · 90%
+And what can an InvIT lose that a REIT keeps? || What does an InvIT lose one day? || 8
+Its property. The road goes back. || THE ROAD goes back
+With this we have been through the whole house of finance, from the Reserve Bank down to a toll gate. || MODULE D is complete
+Deshraj has put something beside every glass. A red card, with Gauri's name in gold. Before we go there and dance, let us see in the revision class what is still in your heads. Pay for the tea, Ramdin, you are the landlord here. || Next: the revision class

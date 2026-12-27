@@ -59,7 +59,7 @@ If the amount cannot be counted, it is up to two lakh rupees. || Amount not know
 And if he goes on breaking it, up to five thousand rupees more for every day. || Continuing: up to Rs 5,000 a DAY
 Who investigates such a case? The Directorate of Enforcement, the ED. || INVESTIGATES: DIRECTORATE OF ENFORCEMENT (ED), section 36
 The case is then decided by an officer who is called the adjudicating authority. || DECIDES: ADJUDICATING AUTHORITY
-If you do not agree, you can appeal. When a junior officer decided, you go to the Special Director for appeals. || APPEAL 1: SPECIAL DIRECTOR (APPEALS), section 17
+If you do not agree, you can appeal. If a junior officer decides the case, your appeal goes to the Special Director for appeals. || APPEAL 1: SPECIAL DIRECTOR (APPEALS), section 17
 Above that is the Appellate Tribunal. It hears appeals against the Special Director, and also against the senior officers directly. || APPEAL 2: APPELLATE TRIBUNAL
 So the ladder has three steps. The officer, the Special Director, the tribunal. || ADJUDICATING AUTHORITY → SPECIAL DIRECTOR → TRIBUNAL
 Somebody sent ten lakh rupees abroad against the rules. How high can the penalty be? || Amount 10 lakh: penalty up to? || 9
@@ -69,7 +69,7 @@ The Directorate of Enforcement. || ENFORCEMENT DIRECTORATE
 Where do you go if you do not agree with the Special Director? || Appeal against the Special Director: to? || 7
 To the Appellate Tribunal. || APPELLATE TRIBUNAL
 ## The screen with the real price
-In the past, a small customer never knew the real price of a dollar. The bank named one, and he paid it. || Small customers did not see the market price
+Now for Dr Bhavna's last question: how does she get a fair price? In the past, a small customer never knew the real market price of a dollar. The bank named one, and he paid it. || Small customers did not see the market price
 Since August twenty nineteen there is a platform for them, FX-Retail. || FX-RETAIL, since 5 AUGUST 2019
 The Clearing Corporation of India, CCIL, runs it. More than fifty past questions are about this platform. || Run by CCIL, CLEARING CORPORATION OF INDIA
 The customer sees the market price of the dollar in rupees and can place an order himself. He needs no licence, but his bank must approve him first. || Any BANK CUSTOMER · approval by his RELATIONSHIP BANK · no licence needed
@@ -77,7 +77,7 @@ He can choose the day. Cash, tom, spot, and also a forward for up to thirteen mo
 What he cannot get there is a future. Futures are only on an exchange. || NOT available: FUTURES
 One single deal may be up to five million dollars. || One deal: up to USD 5 MILLION
 But there is no limit on how many deals he makes in a day. The options often invent one. || NO limit on the NUMBER of deals a day
-And the charge? Nothing up to fifty thousand dollars a day. Above this it is a tiny charge, four ten-thousandths of one per cent. || CHARGE: ZERO up to USD 50,000 a day · above: 0.0004%
+And the charge? Nothing up to fifty thousand dollars a day. Above that, it is a tiny fee of zero point zero zero zero four per cent. || CHARGE: ZERO up to USD 50,000 a day · above: 0.0004%
 Since October twenty twenty-five it is also connected with Bharat Connect. So people can reach it from a payment app. || Linked with BHARAT CONNECT, October 2025
 Dr Bhavna buys forty thousand dollars there today. What does the platform charge her? || 40,000 dollars on FX-Retail: charge? || 7
 Nothing. || ZERO: under USD 50,000 a day
@@ -109,7 +109,7 @@ A capital account transaction. || CAPITAL ACCOUNT
 ## From memory
 Now fold the letter and put it away. What is free under FEMA, and what is restricted? || M: FERA 1947, 1973 → FEMA 1999, in force 1 June 2000, RBI → CURRENT: free unless restricted · CAPITAL: restricted unless permitted → LRS: 2,50,000 dollars, individuals, minors, PAN, Form A2 → PENALTY: 3 times, 2 lakh, 5,000 a day · ED → Special Director → Tribunal → FX-RETAIL: CCIL, 5 million a deal, free to 50,000, 13 months, no futures || 14
 Current account payments are free unless they are restricted. Capital account payments are restricted unless they are permitted. || CURRENT: FREE · CAPITAL: RESTRICTED
-And what are the three numbers of FX-Retail? || FX-Retail: three numbers? || 9
+And on FX-Retail, what are the single-deal limit, the daily free limit, and the longest forward period? || FX-Retail: three numbers? || 9
 Five million dollars for one deal, free up to fifty thousand a day, and thirteen months. || 5 MILLION · 50,000 · 13 MONTHS
 Doctor, your patients are waiting, and so is Halke. He gets his dollars from Spain only in three months, and he is worried. || Dollars in 3 months
 If the dollar falls until then, he gets fewer rupees. Can he fix the price today? And what does it cost him? Hold the door for the doctor. || Can Halke fix the price today?
