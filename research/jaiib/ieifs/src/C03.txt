@@ -9,7 +9,7 @@
 ## Opening
 We may use this classroom until four, and Golu's school report is on the bench. Six subjects, six marks. Exactly what we need. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 An inspector marks a bank in the same way, by six letters. CAMELS, like the animals. They came from Padmanabhan in ninety-five. || CAMELS: six marks for a bank · PADMANABHAN, 1995
-And I asked what the banks really swallowed between ninety-two and two thousand eight. Almost everything, one spoon after the other. || 1992 to 2008: the reforms, step by step
+Last time I asked how much of the reform medicine the banks really swallowed between ninety-two and two thousand eight. Almost all of it, one step after another. || 1992 to 2008: the reforms, step by step
 So first the six letters, then the reforms in their order, then the key names that came after, and at the end the new digital terms of today. || 1. CAMELS 2. The reforms 3. Later committees 4. Fintech and techfin
 ## Six letters
 C is capital adequacy. Has the bank enough of its owners' money for its risks? || C = CAPITAL ADEQUACY
@@ -28,12 +28,12 @@ Padmanabhan's. || PADMANABHAN
 ## One spoon after the other
 Now let us trace the reforms in order from nineteen ninety-two. They began with rules for honest books, what counts as income, what is a bad loan, setting aside money for losses called provisioning, and capital, together called prudential norms. || FROM 1992: PRUDENTIAL NORMS = income recognition · asset classification · provisions · capital
 In ninety-three come the special courts for bank debts, the debt recovery tribunals. || 1993: DEBT RECOVERY TRIBUNALS
-In the same years new private banks open. HDFC Bank, ICICI Bank, and the one that is called Axis today. That is a reform by competition. || NEW PRIVATE BANKS: HDFC · ICICI · AXIS → a COMPETITIVE reform
+In the same years new private banks opened. HDFC Bank, ICICI Bank, and the one that is called Axis today. That is a reform by competition. || NEW PRIVATE BANKS: HDFC · ICICI · AXIS → a COMPETITIVE reform
 From two thousand on there is an office that remembers who pays his loans. CIBIL. || 2000: CIBIL, credit information
 In two thousand two the SARFAESI Act. A bank can take the security of a bad borrower without going to court. || 2002: SARFAESI ACT, security WITHOUT a court
 The legal groundwork on bundling loans into tradable securities, called securitisation, and seizing collateral was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law. || ANDHYARUJINA COMMITTEE: legal side of it
 Since March two thousand four a loan is bad if nothing is paid for ninety days. Before it was a hundred and eighty. || MARCH 2004: bad loan after 90 DAYS (old: 180)
-And the machines come. One computer for all branches, core banking. In two thousand four RTGS for large payments, a year later NEFT for small ones. || CORE BANKING · RTGS 2004 · NEFT 2005
+And the machines come. One central computer system linking all branches, called core banking. In two thousand four RTGS for large payments, a year later NEFT for small ones. || CORE BANKING · RTGS 2004 · NEFT 2005
 What none of these reforms wanted was less competition. An option that says fewer market forces is false. || TRAP: "reduce market forces" is WRONG
 And the Insolvency and Bankruptcy Code came later, in twenty sixteen, covering companies as well, not just individuals. || INSOLVENCY AND BANKRUPTCY CODE, 2016: companies too, not only individuals
 After how many days without payment is a loan bad since two thousand four? || Bad loan after how many days? || 6
@@ -72,7 +72,7 @@ A neo bank. || NEO BANK
 Now let us give marks to a bank ourselves. In Jamshedpur, Joba prepares for the inspector at Subarnarekha Commercial Bank, and Tapan has the list. || Subarnarekha Commercial Bank, Jamshedpur
 Its capital is fourteen per cent. That is good. Under which letter does it go? || Capital 14%: which letter? || 6
 C. || C, CAPITAL ADEQUACY
-Two clerks can release a payment without a second check. Which letter is weak? || No second check: which letter? || 8
+A single clerk can release a payment without a second check. Which letter is weak? || No second check: which letter? || 8
 S, systems and controls. || S, SYSTEMS AND CONTROLS
 On Friday the bank could hardly pay its depositors. Which letter? || Hardly able to pay depositors: which letter? || 6
 L. || L, LIQUIDITY
@@ -85,7 +85,7 @@ Second. What was the subject of the Andhyarujina Committee? || 2. Andhyarujina: 
 The legal side of securitisation and of taking security. || SECURITISATION law → SARFAESI
 Third. In CAMELS in India, what is S? || 3. S in CAMELS, India? || 6
 Systems and controls. || SYSTEMS AND CONTROLS
-Fourth. What did Nayak want for the government's part in banks? || 4. Nayak: government's part? || 7
+Fourth. What did Nayak want for the government's stake in public banks? || 4. Nayak: government's part? || 7
 Less than fifty per cent. || BELOW 50%
 Fifth. Which one is techfin, a small insurance app or a search engine that offers payments? || 5. TECHFIN: insurance app, or search engine with payments? || 8
 The search engine. || SEARCH ENGINE

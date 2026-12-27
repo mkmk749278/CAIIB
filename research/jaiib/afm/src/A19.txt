@@ -17,6 +17,8 @@ That would be unfair. The scale helps to sell rice in every one of the ten years
 This is depreciation. You spread the cost of a tangible asset over its useful life, by a fixed system. The books say, systematic allocation. || DEPRECIATION = systematic ALLOCATION of the depreciable amount over the USEFUL LIFE
 Allocation means sharing out. Notice what it is not. It does not tell you what the scale would bring in the market today. || NOT a valuation, NOT the market price
 And no money leaves the box. The money went out on the day when the scale was bought. So depreciation is a non-cash expense. || NON-CASH expense: no money goes out this year
+It has relatives. An amount set aside for bad debts does not leave the box either. So in the cash flow statement both are added back to the profit. || NON-CASH: DEPRECIATION, PROVISION for bad debts → ADDED BACK in the cash flow statement
+And it is a cost, not a share-out of profit. Even in a year with a loss it must be written. || CHARGE against profit, not an APPROPRIATION: also in a LOSS year
 It makes the profit smaller and the book value smaller. But the cash stays where it is. || Profit ↓ · book value ↓ · cash: no change
 Wages, depreciation, interest, the electricity bill. Which one is a non-cash expense? || Wages paid · depreciation · interest paid · electricity paid: NON-CASH? || 7
 Depreciation. || DEPRECIATION
@@ -56,11 +58,14 @@ To spread the cost. || SPREAD the cost over the useful life
 ## Three figures you need
 To calculate it, you need three figures, and the exam loves to add a fourth that is false. Here are the three. || Three figures
 First, the cost. That is more than the price on the bill. Add the duty, the transport, the fitting and the testing. Everything that brings the machine to its place, ready to work. || 1. COST = price + import duty + non-refundable tax + transport + installation + testing − trade discount
+But if the seller gives you a trade discount, take it off. || COST: less TRADE DISCOUNT
+And in the balance sheet such a machine belongs to the non-current assets. In a bank it is schedule ten. || FIXED ASSET = NON-CURRENT · bank: SCHEDULE 10
 What is not in it? A tax that you get back, such as input credit of GST. The training of the staff. The party on the opening day. || NOT in the cost: refundable GST · staff TRAINING · INAUGURATION
 Second, the useful life. For how many years do you expect to use it? || 2. USEFUL LIFE
 Third, what you will still get for it at the end, when you sell it as old iron. This is the residual value. Salvage value and scrap value mean the same. || 3. RESIDUAL value = SALVAGE = SCRAP value
 Two of those three, useful life and residual value, are estimates; only the cost is a fact. || cost = fact · life and scrap = ESTIMATES
 Take the residual value from the cost, and you have the amount that must be spread. The depreciable amount. || COST − RESIDUAL VALUE = DEPRECIABLE AMOUNT
+The residual value is what you will get when you sell it at the end, less what the sale itself costs. || RESIDUAL, SALVAGE VALUE = sale price at the end − cost of selling
 A machine costs five lakh, it will bring fifty thousand at the end, and it lives ten years. What is the depreciable amount? || Cost 5,00,000 · residual 50,000 · life 10 years: depreciable amount? || 10
 Four lakh fifty thousand. || 5,00,000 − 50,000 = Rs 4,50,000
 Did you need the ten years for this? No. You need them only for the yearly part. || the life comes only with the yearly part
@@ -72,6 +77,7 @@ A few of its numbers are worth keeping, group them in your head from longest to 
 Furniture, ten. A car, eight. Office equipment, five. || FURNITURE 10 · CAR 8 (6 if hired out) · OFFICE EQUIPMENT 5
 And computers, there you must look twice. Servers and networks, six years. But your own desktop or laptop, only three. || SERVERS, networks 6 · DESKTOP, LAPTOP 3
 The residual value normally should not be more than five per cent of the cost. A company that wants something different must explain it, with technical advice. || RESIDUAL value: not more than 5% of cost · other life or value → disclose and justify
+And for something you cannot touch, like software, it is normally zero. || INTANGIBLE asset: residual value normally ZERO
 And if a factory runs two shifts, the machine wears out faster. For the days it runs two shifts, depreciation goes up by fifty per cent; for three shifts, by one hundred per cent. || DOUBLE shift +50% · TRIPLE shift +100%
 A last point. An aircraft has engines, seats and a body, and they do not live equally long. So each big part gets its own depreciation. This is component accounting. || COMPONENT accounting: each significant part on its own
 And every year end, the company looks again at the life, the residual value and the method. If something changes, only the coming years change. The past is left alone. || REVIEW each year end · a change = change in ESTIMATE → only the FUTURE

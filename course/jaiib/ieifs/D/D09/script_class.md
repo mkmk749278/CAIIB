@@ -44,7 +44,7 @@ N008 · Two years later the National Stock Exchange, NSE.
 
 > 1 C: "NSE (NATIONAL STOCK EXCHANGE), 1992"
 
-N009 · And in GIFT City there are two more. The first one there was India INX, and it belongs to BSE.
+N009 · And in Gujarat's GIFT City, India's international financial hub, there are two more exchanges; the first one there was India INX, and it belongs to BSE.
 
 > 1 C: "GIFT CITY: INDIA INX (promoted by BSE), the FIRST international exchange · NSE IX"
 
@@ -218,7 +218,7 @@ N050 · And there are baskets. An ETF is an Exchange Traded Fund, a basket of sh
 
 > 1 C: "ETF = EXCHANGE TRADED FUND · REIT = REAL ESTATE INVESTMENT TRUST · InvIT = INFRASTRUCTURE INVESTMENT TRUST"
 
-N051 · You can buy bonus shares and rights shares there as well, once they are listed. But not a treasury bill, that is money market.
+N051 · You can also buy bonus shares, given free to owners, and rights shares, offered first to existing owners, once they are listed, but not a treasury bill, because that belongs to the money market.
 
 > 1 C: "Rights and bonus shares: tradable · T-bill, CP, CD: MONEY market"
 
@@ -260,7 +260,7 @@ N060 · The cost is eighteen thousand two hundred, the sale twenty thousand. A g
 
 ## Words that the exam loves
 
-N061 · You had the green shoe in the last class. Up to fifteen per cent of extra shares, to keep the price steady after listing. Twenty past questions, so once more.
+N061 · You had the green shoe in the last class. Up to fifteen per cent of extra shares, to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more.
 
 > 1 C: "GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION"
 
@@ -288,7 +288,7 @@ N067 · A speculator is different. He takes a risk and hopes.
 
 > 1 C: "SPECULATION: takes a RISK"
 
-N068 · Large-cap are the hundred largest listed companies. They move more calmly than the small ones.
+N068 · Another term you will hear often is large-cap, which means the hundred largest listed companies; their prices usually move more calmly than small ones.
 
 > 1 C: "LARGE-CAP: top 100 by market value, steadier"
 
@@ -330,7 +330,7 @@ N077 · One point two one, and the root of it is one point one. Ten per cent.
 
 ## Sagar, Bewas Commercial Bank
 
-N078 · At the lake in Sagar Shruti has brought her whole folder to Bewas Commercial Bank, and Nikhil goes through it with her.
+N078 · Now let us test these rules with a quick branch case. By the lake in Sagar, Shruti has brought her whole folder to Bewas Commercial Bank, and Nikhil goes through it with her.
 
 > 1 C: "Bewas Commercial Bank, Sagar"
 

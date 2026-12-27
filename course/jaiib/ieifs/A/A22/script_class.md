@@ -94,262 +94,302 @@ N020 · If you cannot keep all of them, keep three. One is poverty, thirteen is 
 
 > 1 C: "Most asked: 1 · 13 · 17"
 
-N021 · Once there was a question about a competition for students, to replace plastic that is used only once. It belongs to twelve.
+N021 · In India, NITI Aayog keeps the score for the seventeen goals, with its own index.
+
+> 1 C: "SDG INDIA INDEX: by NITI AAYOG"
+
+N022 · And if an option offers you financial inclusion for all, or wealth creation, as a goal of its own, it is not on the list.
+
+> 1 C: "NOT an SDG: "financial inclusion and wealth creation", "monopoly in industry""
+
+N023 · Once there was a question about a competition for students, to replace plastic that is used only once. It belongs to twelve.
 
 > 1 C: "PLASTIC HACKATHON 2021: India free of single-use plastic → goal 12"
 
-N022 · Which number does climate action have, and which one do partnerships have?
+N024 · It was called the Plastic Hackathon, in twenty twenty-one. In the next year India forbade many such plastic things.
+
+> 1 C: "PLASTIC HACKATHON 2021 → goal 12 · SINGLE-USE PLASTIC banned 2022"
+
+N025 · Which number does climate action have, and which one do partnerships have?
 
 > 1 C: "Climate action? Partnerships?" · H: 7 s
 
-N023 · Thirteen, and seventeen.
+N026 · Thirteen, and seventeen.
 
 > 1 C: "13 · 17"
 
-N024 · And how many goals and targets are there in all?
+N027 · And how many goals and targets are there in all?
 
 > 1 C: "How many goals and targets?" · H: 6 s
 
-N025 · Seventeen goals, and a hundred and sixty-nine targets.
+N028 · Seventeen goals, and a hundred and sixty-nine targets.
 
 > 1 C: "17 · 169"
 
 ## The blanket
 
-N026 · Let us go back to the brown stripe. You can see that one. The gas that does the harm, you cannot see.
+N029 · Let us go back to the brown stripe. You can see that one. The gas that does the harm, you cannot see.
 
 > 1 C: "Carbon dioxide: you cannot see it"
 
-N027 · Coal burns, and carbon dioxide goes up. It lies around the earth like a blanket, and every year we put one more on it. So it gets warmer beneath.
+N030 · Coal burns, and carbon dioxide goes up. It lies around the earth like a blanket, and every year we put one more on it. So it gets warmer beneath.
 
 > 1 C: "Greenhouse gases = a blanket around the earth"
 
-N028 · In summer it is hotter, storms are heavier, and the rain comes when nobody needs it. Bhuri Bai's bricks were washed away twice last June.
+N031 · In summer it is hotter, storms are heavier, and the rain comes when nobody needs it. Bhuri Bai's bricks were washed away twice last June.
 
 > 1 C: "Effects: heat · heavier STORMS and floods · droughts"
 
-N029 · In nineteen ninety-two the countries met in Rio, and founded a club against it. Its short name is UNFCCC.
+N032 · In nineteen ninety-two the countries met in Rio, and founded a club against it. Its short name is UNFCCC.
 
 > 1 C: "RIO, 1992: UNITED NATIONS FRAMEWORK CONVENTION ON CLIMATE CHANGE (UNFCCC)"
 
-N030 · Since then they have met nearly each year. This meeting is called COP, the Conference of the Parties. A party here is a member country, not a celebration.
+N033 · Since then they have met nearly each year. This meeting is called COP, the Conference of the Parties. A party here is a member country, not a celebration.
 
 > 1 C: "COP = CONFERENCE OF THE PARTIES"
 
-N031 · In Kyoto, in nineteen ninety-seven, only the rich countries promised to burn less. And in Paris, in twenty fifteen, all of them promised something.
+N034 · In Kyoto, in nineteen ninety-seven, only the rich countries promised to burn less. And in Paris, in twenty fifteen, all of them promised something.
 
 > 1 C: "KYOTO, 1997: targets for RICH countries · PARIS, 2015 (COP21): ALL countries"
 
-N032 · Is that fair, that India must do the same as America? India said, no. We all have the duty, but not all the same part of it. The one who laid most of the blankets must lift more.
+N035 · Is that fair, that India must do the same as America? India said, no. We all have the duty, but not all the same part of it. The one who laid most of the blankets must lift more.
 
 > 1 C: "COMMON BUT DIFFERENTIATED RESPONSIBILITIES (CBDR)"
 
-N033 · This stands in the agreement. So a statement that all countries have the same limit is wrong.
+N036 · This stands in the agreement. So a statement that all countries have the same limit is wrong.
 
 > 1 C: "NOT the same limit for all"
 
-N034 · Kyoto and Paris. In which of them did only the rich countries make a promise?
+N037 · In the paper it is called common but differentiated responsibilities.
+
+> 1 C: "COMMON BUT DIFFERENTIATED RESPONSIBILITIES, CBDR"
+
+N038 · Kyoto and Paris. In which of them did only the rich countries make a promise?
 
 > 1 C: "Only rich countries: Kyoto or Paris?" · H: 6 s
 
-N035 · In Kyoto.
+N039 · In Kyoto.
 
 > 1 C: "KYOTO"
 
 ## What Paris says
 
-N036 · Paris has three figures, and then you have it. The earth must not warm by two degrees compared to the time before factories. Better only one and a half.
+N040 · Paris has three figures, and then you have it. The earth must not warm by two degrees compared to the time before factories. Better only one and a half.
 
 > 1 C: "PARIS: well below 2°C, trying for 1.5°C (against pre-industrial times)"
 
-N037 · Each country writes its own promise. After five years it writes a new one, and this must be stronger than the old one.
+N041 · Each country writes its own promise. After five years it writes a new one, and this must be stronger than the old one.
 
 > 1 C: "NATIONALLY DETERMINED CONTRIBUTIONS (NDCs): new every 5 YEARS, each stronger than the last"
 
-N038 · If a country has saved more than it promised, it can sell the rest to another one. This is carbon trading, and it is written in article six.
+N042 · If a country has saved more than it promised, it can sell the rest to another one. This is carbon trading, and it is written in article six.
 
 > 1 C: "ARTICLE 6: countries may trade carbon savings"
 
-N039 · And how much is needed for one and a half degrees? By twenty thirty, the world would have to cut its carbon output by almost half compared to twenty ten.
+N043 · And how much is needed for one and a half degrees? By twenty thirty, the world would have to cut its carbon output by almost half compared to twenty ten.
 
 > 1 C: "For 1.5°C: CO2 down 45% by 2030, against 2010"
 
-N040 · After that came the meeting in Glasgow, in twenty twenty-one. The goal there was that in the middle of the century, nothing more is added to the blanket.
+N044 · To be exact, forty-five per cent.
+
+> 1 C: "−45% by 2030, compared to 2010"
+
+N045 · After that came the meeting in Glasgow, in twenty twenty-one. The goal there was that in the middle of the century, nothing more is added to the blanket.
 
 > 1 C: "COP26, GLASGOW, 2021: net zero for the world by mid-century (2050) · protect people · finance · work together"
 
-N041 · Net zero for the world by twenty fifty. India said for itself, by twenty seventy.
+N046 · Net zero for the world by twenty fifty. India said for itself, by twenty seventy.
 
 > 1 C: "India: NET ZERO by 2070"
 
-N042 · And in Glasgow, India and Britain also started the solar grid that you know from the bridge. It is called One Sun, One World, One Grid, or OSOWOG for short.
+N047 · That was one of five promises, which India called Panchamrit.
+
+> 1 C: "INDIA: PANCHAMRIT, 5 promises · net zero 2070"
+
+N048 · Glasgow had three more goals. Protect people and their homes from storms and floods. Bring money for the climate. And work together.
+
+> 1 C: "COP26: net zero 2050 · ADAPT, protect communities from storms · CLIMATE FINANCE · work TOGETHER"
+
+N049 · Which part of the economy must change most for net zero? Energy, because most of the smoke comes from there.
+
+> 1 C: "net zero: first the ENERGY sector"
+
+N050 · And in Glasgow, India and Britain also started the solar grid that you know from the bridge. It is called One Sun, One World, One Grid, or OSOWOG for short.
 
 > 1 C: "OSOWOG = ONE SUN ONE WORLD ONE GRID · with the UK at COP26 · solar power across borders"
 
-N043 · A country made its Paris promise in twenty twenty. By when must it make a new one, and may it promise less?
+N051 · The idea is simple. The sun always shines somewhere. So the power lines of many countries are joined, and solar power flows day and night.
+
+> 1 C: "OSOWOG: join the GRIDS of many countries → SOLAR power round the clock"
+
+N052 · A country made its Paris promise in twenty twenty. By when must it make a new one, and may it promise less?
 
 > 1 C: "A promise from 2020: when is the next? May it be weaker?" · H: 8 s
 
-N044 · By twenty twenty-five, and it must be stronger.
+N053 · By twenty twenty-five, and it must be stronger.
 
 > 1 C: "Every 5 years · always stronger"
 
 ## Money that looks at the smoke
 
-N045 · And what has a bank to do with all this? Bhuri Bai asks that too. She thinks that she only has to pay on time.
+N054 · And what has a bank to do with all this? Bhuri Bai asks that too. She thinks that she only has to pay on time.
 
 > 1 C: "Why does the bank care?"
 
-N046 · But there are people who do not want to put their money into every company. They ask, what does it do to nature? How does it treat its people? And who controls the boss?
+N055 · But there are people who do not want to put their money into every company. They ask, what does it do to nature? How does it treat its people? And who controls the boss?
 
 > 1 C: "Three questions before investing"
 
-N047 · Nature is the E, environmental. People are the S, social. And the third one is G. What might the G stand for?
+N056 · Nature is the E, environmental. People are the S, social. And the third one is G. What might the G stand for?
 
 > 1 C: "E = ENVIRONMENTAL · S = SOCIAL · G = ?" · H: 6 s
 
-N048 · Governance. How a company is led, honestly or not.
+N057 · Governance. How a company is led, honestly or not.
 
 > 1 C: "G = GOVERNANCE"
 
-N049 · ESG, then. In the exam, green and growth often appear as trick options. Neither of them is right.
+N058 · ESG, then. In the exam, green and growth often appear as trick options. Neither of them is right.
 
 > 1 C: "ESG: NOT "green", NOT "growth""
 
-N050 · And anyone who picks companies using these ESG checks is called a socially responsible investor.
+N059 · And anyone who picks companies using these ESG checks is called a socially responsible investor.
 
 > 1 C: "SOCIALLY RESPONSIBLE INVESTORS use ESG to choose"
 
-N051 · A company that needs money for something clean can issue a green bond. Investors lend it money just like in a normal bond, but the company may spend that money only on green projects.
+N060 · And good governance thinks of the owners in the long run, not only of the profit of this quarter.
+
+> 1 C: "GOVERNANCE: LONG-TERM shareholders, not short-term"
+
+N061 · A company that needs money for something clean can issue a green bond. Investors lend it money just like in a normal bond, but the company may spend that money only on green projects.
 
 > 1 C: "GREEN DEBT SECURITIES (SEBI): money only for green projects"
 
-N052 · And green is not only sun and wind. Clean water belongs to it, waste, forest, farming that protects the soil, and protection against floods.
+N062 · And green is not only sun and wind. Clean water belongs to it, waste, forest, farming that protects the soil, and protection against floods.
 
 > 1 C: "Renewable energy · WATER and WASTE · FORESTRY, land use, farming · ADAPTATION · biodiversity"
 
-N053 · Mythili thinks about the new kiln. Half the coal, half the smoke. She writes in the margin, seven, and thirteen. Do you know why?
+N063 · Mythili thinks about the new kiln. Half the coal, half the smoke. She writes in the margin, seven, and thirteen. Do you know why?
 
 > 1 C: "The new kiln: goals 7 and 13. Why?" · H: 8 s
 
-N054 · Seven is clean energy, and thirteen is the climate.
+N064 · Seven is clean energy, and thirteen is the climate.
 
 > 1 C: "7 CLEAN ENERGY · 13 CLIMATE ACTION"
 
 ## Hubballi, Malaprabha Bank
 
-N055 · Now let us check a quick real-world case from Hubballi. A company that makes solar pumps wants to issue green bonds, and Malaprabha Bank is helping them. Prakash Rao has read its brochure, and Nikhat has put a question mark at four places. Tell her why.
+N065 · Now let us check a quick real-world case from Hubballi. A company that makes solar pumps wants to issue green bonds, and Malaprabha Bank is helping them. Prakash Rao has read its brochure, and Nikhat has put a question mark at four places. Tell her why.
 
 > 1 C: "Malaprabha Bank, Hubballi"
 
-N056 · It says, only sun and wind count as green, so we leave out our water project. Must they?
+N066 · It says, only sun and wind count as green, so we leave out our water project. Must they?
 
 > 1 C: ""Only sun and wind are green": leave out the water project?" · H: 7 s
 
-N057 · No, water counts too.
+N067 · No, water counts too.
 
 > 1 C: "Sustainable WATER management is eligible"
 
-N058 · It says, the promise of Paris is renewed every ten years. How often is it?
+N068 · It says, the promise of Paris is renewed every ten years. How often is it?
 
 > 1 C: ""Every ten years"?" · H: 6 s
 
-N059 · Every five.
+N069 · Every five.
 
 > 1 C: "EVERY 5 YEARS"
 
-N060 · It says, the world has eight goals until twenty thirty. What did they mix up?
+N070 · It says, the world has eight goals until twenty thirty. What did they mix up?
 
 > 1 C: ""Eight goals until 2030": what did they mix up?" · H: 7 s
 
-N061 · The old list with the new one. Now there are seventeen.
+N071 · The old list with the new one. Now there are seventeen.
 
 > 1 C: "8 = MDGs (until 2015) · 17 = SDGs"
 
-N062 · And on the last page, ESG, environment, social, growth.
+N072 · And on the last page, ESG, environment, social, growth.
 
 > 1 C: ""Environment, Social, Growth""
 
-N063 · What must be changed?
+N073 · What must be changed?
 
 > 1 C: "What is wrong?" · H: 6 s
 
-N064 · The last word. Governance.
+N074 · The last word. Governance.
 
 > 1 C: "GOVERNANCE"
 
 ## Five questions, the way the paper asks them
 
-N065 · Bhuri Bai has made tea on the edge of the kiln. While it is hot, five questions. First. Which organisation adopted the seventeen goals, and in which year?
+N075 · Bhuri Bai has made tea on the edge of the kiln. While it is hot, five questions. First. Which organisation adopted the seventeen goals, and in which year?
 
 > 1 C: "1. The 17 goals: adopted by, year?" · H: 7 s
 
-N066 · The United Nations, in twenty fifteen.
+N076 · The United Nations, in twenty fifteen.
 
 > 1 C: "UNITED NATIONS, 2015"
 
-N067 · Second. What does COP stand for?
+N077 · Second. What does COP stand for?
 
 > 1 C: "2. COP?" · H: 6 s
 
-N068 · Conference of the Parties.
+N078 · Conference of the Parties.
 
 > 1 C: "CONFERENCE OF THE PARTIES"
 
-N069 · Third. What does the last G in OSOWOG stand for? Green, or grid?
+N079 · Third. What does the last G in OSOWOG stand for? Green, or grid?
 
 > 1 C: "3. OSOWOG: the G?" · H: 6 s
 
-N070 · Grid.
+N080 · Grid.
 
 > 1 C: "GRID"
 
-N071 · Fourth. What temperature did Paris agree on?
+N081 · Fourth. What temperature did Paris agree on?
 
 > 1 C: "4. Paris: temperature?" · H: 6 s
 
-N072 · Well below two degrees, and one and a half if possible.
+N082 · Well below two degrees, and one and a half if possible.
 
 > 1 C: "BELOW 2°C, trying for 1.5°C"
 
-N073 · Fifth. What is a major cause for dirty water in the ground?
+N083 · Fifth. What is a major cause for dirty water in the ground?
 
 > 1 C: "5. Groundwater: a major cause of pollution?" · H: 6 s
 
-N074 · Sewage that is not treated.
+N084 · Sewage that is not treated.
 
 > 1 C: "UNTREATED SEWAGE"
 
 ## From memory
 
-N075 · Breathe out, we are going back to the road. On the way, tell me about the three cities. What was in Rio, what was in Kyoto, and what was in Paris?
+N085 · Breathe out, we are going back to the road. On the way, tell me about the three cities. What was in Rio, what was in Kyoto, and what was in Paris?
 
 > 1 M: ENOUGH FOR THE GRANDDAUGHTER → SUSTAINABLE: economy + society + nature → GOALS: 8 (to 2015) → 17 goals, 169 targets (to 2030) · 1 poverty, 13 climate, 17 partnerships → CLIMATE: Rio 1992 · Kyoto 1997 rich · Paris 2015 all, 2°C / 1.5°C, every 5 years · Glasgow 2021 → INDIA: net zero 2070 · OSOWOG → MONEY: ESG, green bonds · H: 12 s
 
-N076 · Rio, the club against climate change. Kyoto, promises of the rich. Paris, promises of all.
+N086 · Rio, the club against climate change. Kyoto, promises of the rich. Paris, promises of all.
 
 > 1 C: "Rio: UNFCCC · Kyoto: rich · Paris: all"
 
-N077 · What are the three parts of sustainable development?
+N087 · What are the three parts of sustainable development?
 
 > 1 C: "Sustainable: three parts?" · H: 7 s
 
-N078 · Economy, society and nature.
+N088 · Economy, society and nature.
 
 > 1 C: "ECONOMIC · SOCIAL · ENVIRONMENTAL"
 
-N079 · And by which year does India want to reach net zero?
+N089 · And by which year does India want to reach net zero?
 
 > 1 C: "India's net zero?" · H: 6 s
 
-N080 · By twenty seventy.
+N090 · By twenty seventy.
 
 > 1 C: "2070"
 
-N081 · A list with seventeen goals is quickly written. But who counts in India how far we have come? And there is something else that I would like to know from you. A company makes a large profit. Does it have to give some of it away for good things, by law?
+N091 · A list with seventeen goals is quickly written. But who counts in India how far we have come? And there is something else that I would like to know from you. A company makes a large profit. Does it have to give some of it away for good things, by law?
 
 > 1 C: "Who counts India's progress on the goals? Must a company give away part of its profit?"
 
-N082 · At home, please, hang your shirt outside the window. It smells of bricks.
+N092 · At home, please, hang your shirt outside the window. It smells of bricks.
 
 > 1 C: "The shirt smells of bricks"

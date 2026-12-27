@@ -21,8 +21,8 @@ The market wants nine per cent. So divide a hundred and eight by one point zero 
 It gives ninety-nine rupees and eight paise. Less than a hundred. || = Rs 99.08
 That is called a discount. It happens always when the market wants more than the bond pays. || YTM above the coupon rate → DISCOUNT, below 100
 And if the market wants only seven? Then you divide by one point zero seven, and it is a hundred rupees and ninety-three paise. That is a premium. || 108 ÷ 1.07 = 100.93 · YTM below the coupon rate → PREMIUM, above 100
-If both are the same, it costs just a hundred. || YTM = coupon rate → 100 (PAR)
-And what does not change? The fixed yearly interest, called the coupon, and the hundred rupees paid back at the end, called the face value. Anyone who keeps the bond to the end gets all of it. || COUPON and FACE VALUE do not change
+If the market rate and the bond rate are the same, it costs just a hundred, trading at par. || YTM = coupon rate → 100 (PAR)
+Even as the market price moves up and down, two things never change: the fixed yearly interest, called the coupon, and the hundred rupees paid back at the end, called the face value. Anyone who keeps the bond to the end gets all of it. || COUPON and FACE VALUE do not change
 So when the Reserve Bank lowers its rate to help the economy, what do the prices of old bonds do? || RBI lowers rates: old bonds' prices? || 7
 They rise. || PRICES RISE
 A bond pays eight and a quarter per cent, and the market now wants eight and three quarters. Is its price above a hundred or below? || Coupon 8.25%, market 8.75%: above or below 100? || 8
@@ -58,14 +58,14 @@ The second looks at what it costs. Eight rupees, but you paid only ninety-six. T
 Eight divided by ninety-six, times a hundred. Eight point three three per cent. || 8 ÷ 96 × 100 = 8.33%
 The third person looks all the way to maturity, counting both the yearly coupons and the four-rupee gain you make because you bought it cheaper. That is the yield to maturity. || YIELD TO MATURITY: coupons + gain or loss up to the end
 So for a cheap bond the three are like steps. Coupon lowest, current yield above it, yield to maturity on top. || DISCOUNT bond: coupon rate < current yield < YTM
-A bond of a thousand rupees pays eighty a year and costs nine hundred and fifty. What is the coupon rate? || Face 1,000, coupon 80, price 950: coupon rate? || 8
+Take a bond with a face value of a thousand rupees that pays eighty a year and costs nine hundred and fifty. What is the coupon rate? || Face 1,000, coupon 80, price 950: coupon rate? || 8
 Eight per cent. || 80 ÷ 1,000 = 8%
 And the current yield? || Current yield? || 14
 Eighty divided by nine hundred and fifty. Eight point four two per cent. || 80 ÷ 950 × 100 = 8.42%
 ## How far does it swing?
 A trader wants to know in one number how nervous a bond is. The number is the duration. || DURATION = how sensitive a bond is
 Macaulay asked, after how many years on average do I have my money back? That is a time, in years. || MACAULAY DURATION: average time to get the money back, in YEARS
-To make it a number for the price, one more small step is needed. Divide it by one plus the yield for each payment period. That is the modified duration. || MODIFIED DURATION = Macaulay ÷ (1 + YTM ÷ k), k = payments a year
+To turn that time into a price-change number, take one small step: divide Macaulay duration by one plus the yield per payment period. That is the modified duration. || MODIFIED DURATION = Macaulay ÷ (1 + YTM ÷ k), k = payments a year
 Say Macaulay is five point two years. The yield is eight per cent, and it pays twice a year. || Macaulay 5.2 · YTM 8% · k = 2
 Eight divided by two is four per cent, or zero point zero four, so add one and divide five point two by one point zero four, which gives five. || 5.2 ÷ 1.04 = 5.0
 And now it speaks. If interest rises by one per cent, the price falls by about five per cent. || Yield +1% → price about −5%
@@ -90,7 +90,7 @@ Shankar believes that interest will rise. Which one would hurt him most? || Inte
 The first, long and with a small coupon. || A
 Which one is the calmest? || Calmest? || 7
 The third, it has only three years. || C
-The second costs a hundred and eight today. What is its current yield? || B: coupon 9, price 108: current yield? || 14
+The second bond, which pays nine, costs a hundred and eight today. What is its current yield? || B: coupon 9, price 108: current yield? || 14
 Nine divided by a hundred and eight. Eight point three three per cent. || 9 ÷ 108 × 100 = 8.33%
 And he asks, if I keep it to the end, how much do I get back, a hundred or a hundred and eight? || At maturity: 100 or 108? || 7
 A hundred. The face value. || Rs 100

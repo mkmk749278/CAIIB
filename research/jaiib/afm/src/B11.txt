@@ -13,7 +13,7 @@ It is a class of many small facts. I give each of them a place in Arul's report,
 ## Who and by when
 The accounts are not made by the auditor. They are the work of the board of directors, and the board is responsible. || BOARD OF DIRECTORS prepares and is responsible
 It lays them before the shareholders at every annual general meeting. || laid at every ANNUAL GENERAL MEETING (AGM): section 129(2)
-And until when? The meeting must be held within six months after the year has ended. So for March, by the end of September. || AGM within 6 MONTHS of the year end: 31 March → 30 SEPTEMBER
+And by when? The meeting must be held within six months after the year has ended. So for March, by the end of September. || AGM within 6 MONTHS of the year end: 31 March → 30 SEPTEMBER
 Who signs? The chairperson, if the board has authorised him. Or two directors, and one of them is the managing director, if there is one. || SIGNED by: CHAIRPERSON authorised by the Board, or TWO DIRECTORS (one the MD)
 Also the chief executive, the chief financial officer and the company secretary, where the company has them. || + CEO · CFO · COMPANY SECRETARY, where appointed
 And the checking is done by the auditor. He writes whether the accounts are true and fair. || AUDITOR: TRUE AND FAIR VIEW?
@@ -33,7 +33,7 @@ And the way of writing is prescribed too. Double entry, and accrual basis. You r
 ## Crore, lakh, or rupee?
 Look at the top right corner of the page. Rupees in crore, it says. A company may round off its figures. || top right: "Rs in CRORE"
 But the size decides. If its total income is below one hundred crore, it rounds to hundreds, thousands, lakhs or millions. || TOTAL INCOME below Rs 100 CRORE: HUNDREDS · THOUSANDS · LAKHS · MILLIONS
-From one hundred crore on, it may use lakhs, millions or crores. || Rs 100 crore and more: LAKHS · MILLIONS · CRORES
+From one hundred crore onwards, it may use lakhs, millions or crores. || Rs 100 crore and more: LAKHS · MILLIONS · CRORES
 Older questions say turnover. Since twenty twenty-one it is total income. || since 1 April 2021: TOTAL INCOME, not turnover
 Sankari's company of the future, income of two crore. May it write its balance sheet in crores? || total income 2 crore: figures in CRORES? || 7
 No. In hundreds, thousands, lakhs or millions. || NO
@@ -49,7 +49,7 @@ In the middle of the report everything comes a second time, but with larger numb
 Arul laughs. We have a subsidiary that makes ready-mix concrete. First you see us alone, then the whole family together. || 1st: the company ALONE · 2nd: the GROUP
 These are the consolidated financial statements. Every company with a subsidiary has to make them, and lay them at the meeting too. || CONSOLIDATED FINANCIAL STATEMENTS: section 129(3), if one or more SUBSIDIARIES
 Associates and joint ventures count here as well. || also for ASSOCIATES and JOINT VENTURES
-The two sections stand close together, so keep them apart. Subsection three is the family. Subsection five is the broken rule. || 129(3) = GROUP · 129(5) = DEVIATION
+Both rules sit in section one hundred and twenty-nine, so keep the subsections apart. Subsection three is the family. Subsection five is the broken rule. || 129(3) = GROUP · 129(5) = DEVIATION
 Which section deals with consolidated financial statements? || CONSOLIDATED statements: which section? || 7
 Section one hundred and twenty-nine, subsection three. || 129(3)
 ## When the assets come first
@@ -71,10 +71,10 @@ And if a company changes its policy backwards, it must show a third balance shee
 One hundred and ten is the family again, consolidation. The test is control, and control has three parts. || Ind AS 110: CONSOLIDATED STATEMENTS: CONTROL = 3 parts
 You have power over the other firm. Your gain depends on how it does. And you can use the power to change that gain. || 1. POWER 2. VARIABLE RETURNS 3. the ability to USE the power
 One hundred and three is buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year. It is tested. || Ind AS 103: BUSINESS COMBINATIONS: ACQUISITION method · goodwill: yearly IMPAIRMENT test
-In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill went away within five years. || AS 14: POOLING OF INTERESTS or PURCHASE · goodwill amortised ≤ 5 years
-Sixteen is property, plant and equipment, like the new A-S ten. A plane is written off in parts, the engine for itself, the seats for themselves. || Ind AS 16 (≈ AS 10): COMPONENT accounting · COST or REVALUATION model
+In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill was written off within five years. || AS 14: POOLING OF INTERESTS or PURCHASE · goodwill amortised ≤ 5 years
+Sixteen is property, plant and equipment, like the new A-S ten. A plane is written off in parts, the engine separately, the seats separately. || Ind AS 16 (≈ AS 10): COMPONENT accounting · COST or REVALUATION model
 And every year the company looks again at useful life and method. || useful life, residual value, method: REVIEWED every year
-Forty is investment property, a house held for rent. In India only at cost, and the fair value is told in the notes. || Ind AS 40: INVESTMENT PROPERTY: COST model only, fair value in notes
+Forty is investment property, a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes. || Ind AS 40: INVESTMENT PROPERTY: COST model only, fair value in notes
 One hundred and thirteen says what fair value is. The price that you would get if you sold it, today, in the market. || Ind AS 113: FAIR VALUE = EXIT price between market participants
 Seven has the cash flow. Twenty-nine is for countries where prices run wild, hyperinflation. || Ind AS 7: CASH FLOWS · Ind AS 29: HYPERINFLATIONARY ECONOMIES
 One hundred and three, one hundred and ten, one hundred and thirteen. Which one is about control? || Ind AS 103 · 110 · 113: CONTROL? || 8

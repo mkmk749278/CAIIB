@@ -40,7 +40,7 @@ N007 · No. For a public issue at least ninety per cent must be taken. This is c
 
 > 1 C: "MINIMUM SUBSCRIPTION: 90% of the public offer"
 
-N008 · If it does not come together within thirty days, the money goes back.
+N008 · If minimum subscription is not received within thirty days, the money must be refunded.
 
 > 1 C: "not reached in 30 days → REFUND"
 
@@ -96,7 +96,7 @@ N020 · In the share application account.
 
 ## Too many hands
 
-N021 · Now for the forty thousand. On our slate, one thousand shares, and people apply for two thousand. This is over-subscription.
+N021 · Now let us see what happens when too many people apply. On our slate, the company offers one thousand shares, and people apply for two thousand. This is over-subscription.
 
 > 1 C: "OVER-SUBSCRIPTION: applied > offered: 2,000 for 1,000"
 
@@ -116,7 +116,7 @@ N025 · Five thousand. The other five thousand is too much.
 
 > 1 C: "Rs 5,000 capital · Rs 5,000 EXCESS"
 
-N026 · Now the company has two ways. Half of the people get everything, and the other half get their money back.
+N026 · Now the company has two options. It can allot full shares to half the applicants and refund the other half.
 
 > 1 C: "way 1: some get all, others a REFUND"
 
@@ -132,7 +132,7 @@ N029 · Twenty. Forty times one thousand, divided by two thousand.
 
 > 1 C: "40 × 1,000 ÷ 2,000 = 20"
 
-N030 · And her extra money does not go home yet. It is used for the next part, the allotment money.
+N030 · And her extra money is not refunded yet. It is adjusted towards the next part, the allotment money.
 
 > 1 C: "EXCESS → adjusted against ALLOTMENT"
 
@@ -158,7 +158,7 @@ N035 · No. The company owes it to him for the moment. It stands under current l
 
 > 1 C: "NO: a CURRENT LIABILITY"
 
-N036 · And some do not pay, although the day is over. That is calls in arrears. You know it from the staircase. It is taken off the capital.
+N036 · And some shareholders do not pay even after the due date has passed. That is calls in arrears. It is deducted from share capital.
 
 > 1 C: "CALLS IN ARREARS: deducted from called-up capital"
 
@@ -278,7 +278,7 @@ N064 · And the other four hundred stays in forfeited shares until those are sol
 
 > 1 C: "other 50 shares: Rs 400 stays in FORFEITED SHARES, added to share capital"
 
-N065 · One name along the way. If a reserve is not only written down, but its money is put aside in special investments, it is called a fund.
+N065 · Before we practise, remember one related term about reserves: if a reserve is not just kept in the books, and its money is invested in special outside investments, it is called a fund.
 
 > 1 C: "RESERVE + earmarked INVESTMENTS outside the business = a FUND"
 
@@ -316,7 +316,7 @@ N073 · Is anything missing on the reissue?
 
 > 1 C: "missing?" · H: 7 s
 
-N074 · No. He even pays one rupee more. So the whole five rupees on fifteen shares are a gain.
+N074 · No. He actually pays one rupee more. So the entire five rupees on fifteen shares is a gain.
 
 > 1 C: "no discount: all of 15 × 5"
 
@@ -328,7 +328,7 @@ N076 · Seventy-five rupees.
 
 > 1 C: "Rs 75"
 
-N077 · Rafi writes calls in arrears on the side of the assets. What does Hema say?
+N077 · Rafi writes calls in arrears on the asset side. What does Hema say?
 
 > 1 C: "CALLS IN ARREARS as an asset?" · H: 7 s
 

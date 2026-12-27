@@ -36,7 +36,7 @@ It may give this order to anybody, not only to a registered broker. It also hold
 It is not a punishment. A long penalty case need not come before it. || No formal penalty case needed first
 Anyone who does not agree can go to a special court, the Securities Appellate Tribunal, SAT, within forty-five days. || APPEAL 1: SECURITIES APPELLATE TRIBUNAL (SAT), 45 DAYS
 And from there to the Supreme Court, within sixty days. || APPEAL 2: SUPREME COURT, 60 DAYS
-The higher the court, the longer the time. So forty-five first, then sixty. || 45 → 60
+Remember it simply: the higher the court, the longer the appeal window, forty-five days first, then sixty. || 45 → 60
 Someone has gained ten crore rupees through insider trading. What is the maximum penalty SEBI can impose? || Profit 10 crore: penalty up to? || 12
 Three times ten is thirty, and this is more than twenty-five. Thirty crore. || 3 × 10 = Rs 30 CRORE
 How many days are there for an appeal to SAT? || SAT: days? || 6
@@ -49,7 +49,7 @@ It was the Malhotra committee that wanted it, in ninety-three. The act is from n
 The government chooses all ten. One chairperson, up to five who work full time, and up to four who come only for meetings. || 1 CHAIRPERSON + up to 5 WHOLE-TIME + up to 4 PART-TIME = 10
 One, five, four. More than twenty past questions want only these three numbers. || 1 + 5 + 4
 What is their tenure? Five years, or until they turn sixty-five, whichever is earlier. || TERM: 5 YEARS or up to age 65, whichever is earlier
-Before February twenty twenty-six it was different. The full-time members had to go at sixty-two. Now the age is the same for all who work there full time. || Old: whole-time members up to 62 · new since 5 February 2026: 65
+Before February twenty twenty-six it was different. The full-time members had to go at sixty-two. Now the age of sixty-five is the same for both the chairperson and all full-time members. || Old: whole-time members up to 62 · new since 5 February 2026: 65
 There is also a council that gives advice, the Insurance Advisory Committee, with twenty-five members at most. || INSURANCE ADVISORY COMMITTEE: up to 25 members
 As we speak of committees, let us put the three names side by side. Malhotra is insurance. || MALHOTRA (1993): INSURANCE
 Narasimham is banks, twice, in ninety-one and in ninety-eight. And A. C. Shah is finance companies. || NARASIMHAM (1991, 1998): BANKS · A. C. SHAH (1992): NBFCs
@@ -65,11 +65,11 @@ One chairperson, three full time, three part time. Seven. || 1 CHAIRPERSON + 3 W
 It began in two thousand three as an interim body without its own law. Its act was passed in September twenty thirteen, and came into force on the first of February, twenty fourteen. || 2003: interim · PFRDA ACT passed 19 SEPTEMBER 2013 · in force 1 FEBRUARY 2014
 In the government it belongs to the Department of Financial Services in the Ministry of Finance. || DEPARTMENT OF FINANCIAL SERVICES, MINISTRY OF FINANCE
 It regulates the National Pension System, NPS, and the Atal Pension Yojana for people with small incomes. || NATIONAL PENSION SYSTEM (NPS) · ATAL PENSION YOJANA (APY)
-It is also there for NPS Vatsalya, the account for a child, and for the Unified Pension Scheme for government staff, since twenty twenty-five. || NPS VATSALYA (children) · UNIFIED PENSION SCHEME (UPS), 2025
+PFRDA also regulates NPS Vatsalya, a pension account for children, and the Unified Pension Scheme for government staff, since twenty twenty-five. || NPS VATSALYA (children) · UNIFIED PENSION SCHEME (UPS), 2025
 More than two crore people are in the NPS. Since October twenty twenty-five there is also a door for those who bring your dinner on a scooter, NPS e-Shramik. || NPS: about 2.1 crore subscribers · NPS e-SHRAMIK: gig workers, October 2025
 Follow Mythili's money now. She pays it in at a bank or an office. That is the point of presence. || POINT OF PRESENCE (PoP): collects the money
 Somebody must write down that it is hers. That is the central recordkeeping agency. || CENTRAL RECORDKEEPING AGENCY (CRA): keeps the records
-The pension fund invests it, and the trustee bank moves the money. || PENSION FUND: invests · TRUSTEE BANK: moves the money
+Then the pension fund invests the money, while the trustee bank handles the cash flows. || PENSION FUND: invests · TRUSTEE BANK: moves the money
 The custodian keeps the shares and bonds safe. And the NPS Trust owns everything, but for the members, not for itself. || CUSTODIAN: keeps the securities · NPS TRUST: holds the assets for the members
 Which one invests the money, the recordkeeping agency or the pension fund? || Invests the money: recordkeeping agency or pension fund? || 7
 The pension fund. || PENSION FUND
@@ -78,7 +78,7 @@ The provident fund. || EPF: Ministry of Labour
 Under which ministry does PFRDA work? || PFRDA: ministry? || 6
 The Ministry of Finance. || MINISTRY OF FINANCE
 ## Nellore, Pennar Commercial Bank
-Lavanya is alone at the counter of Pennar Commercial Bank in Nellore, when a young engineer comes with a list. Srinivas listens from the back and helps only once. || Pennar Commercial Bank, Nellore
+Lavanya is at the counter of Pennar Commercial Bank in Nellore, with Srinivas listening from the back, when a young engineer comes in with a list. || Pennar Commercial Bank, Nellore
 The engineer writes: a man in a chat group gained eleven crore through share-market fraud. What is the maximum penalty? || Fraud, profit 11 crore: penalty up to? || 14
 Three times eleven, thirty-three crore. || 3 × 11 = Rs 33 CRORE
 SAT has decided against that man. Within how many days can he go to the Supreme Court? || From SAT to the Supreme Court: days? || 7

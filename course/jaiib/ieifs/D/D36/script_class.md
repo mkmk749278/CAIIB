@@ -36,7 +36,7 @@ N006 · Not five hundred and not ten thousand. These two stand in wrong options.
 
 > 1 C: "WRONG options: Rs 500 · Rs 10,000"
 
-N007 · The government guarantees it. The scheme is made for people without an employer, for tea sellers, drivers and maids.
+N007 · The government guarantees it. The scheme is built for the unorganised sector, people without a formal employer, like tea sellers, drivers, and domestic helpers.
 
 > 1 C: "GUARANTEED by the government · for the UNORGANISED sector"
 
@@ -48,7 +48,7 @@ N009 · You pay until sixty. So everybody pays for at least twenty years.
 
 > 1 C: "Pay until 60 → at least 20 YEARS"
 
-N010 · Who starts at eighteen pays forty-two rupees a month for the smallest pension, and two hundred and ten for the largest.
+N010 · Someone who starts at eighteen pays forty-two rupees a month for the smallest pension, and two hundred and ten for the largest.
 
 > 1 C: "START AT 18: Rs 42 (for 1,000) to Rs 210 (for 5,000) a month"
 
@@ -98,7 +98,7 @@ N021 · No.
 
 ## Three tricky cases
 
-N022 · The first is asked again and again. An Indian of forty-five lives in London. Can he join? No. But why? Not because of London.
+N022 · Now, three common exam traps on Atal Pension Yojana. The first is asked again and again: an Indian of forty-five lives in London, can he join? No, and not because of London.
 
 > 1 C: "Age 45, London: NO, because of AGE"
 
@@ -148,7 +148,7 @@ N033 · Thirty-two.
 
 ## The doctor's pension
 
-N034 · Dr Shabnam, you have more choice, but nobody guarantees you the sum. It depends on the market.
+N034 · Now let us move to the National Pension System, N-P-S. Dr Shabnam, you get more choice here, though nobody guarantees the pension, it depends on the market.
 
 > 1 C: "NATIONAL PENSION SYSTEM: depends on the MARKET"
 
@@ -160,7 +160,7 @@ N036 · Indians abroad may join too, and overseas citizens. But no Hindu undivid
 
 > 1 C: "NRI and OVERSEAS CITIZENS of India: allowed · HINDU UNDIVIDED FAMILY: not allowed"
 
-N037 · You get a number for life, the permanent retirement account number, PRAN. It has twelve digits, just like Lakhan's.
+N037 · You get a twelve-digit number for life, the permanent retirement account number, PRAN, just like the twelve-digit U-A-N in provident fund.
 
 > 1 C: "PERMANENT RETIREMENT ACCOUNT NUMBER (PRAN): 12 DIGITS"
 
@@ -204,7 +204,7 @@ N047 · Tier one.
 
 > 1 C: "TIER 1"
 
-N048 · How many digits has a PRAN?
+N048 · How many digits does a PRAN have?
 
 > 1 C: "PRAN: digits?" · H: 6 s
 
@@ -234,7 +234,7 @@ N054 · For government staff the old split holds, sixty and forty.
 
 > 1 C: "GOVERNMENT staff: up to 60% cash · at least 40% ANNUITY"
 
-N055 · In older questions you find sixty and forty for everybody. And of the cash, sixty per cent of the whole pot is free of tax.
+N055 · In older questions you will still see sixty and forty for everybody. And on tax, out of the lump sum you withdraw, up to sixty per cent of the total corpus is tax-free.
 
 > 1 C: "OLD: 60 : 40 for all · TAX-FREE: 60% of the pot"
 
@@ -246,7 +246,7 @@ N057 · And children? For them there is N-P-S Vatsalya. The parents pay at least
 
 > 1 C: "NPS VATSALYA: under 18 · at least Rs 250 a YEAR, run by a guardian"
 
-N058 · A teacher at a private school retires. How much must go into an annuity at least?
+N058 · A teacher at a private school retires. At least what share of his pot must go into an annuity?
 
 > 1 C: "Private teacher at 60: annuity at least?" · H: 8 s
 
@@ -292,7 +292,7 @@ N068 · Two hundred and ten rupees a month.
 
 > 1 C: "Rs 210"
 
-N069 · An engineer from a private company has fifty lakh at sixty. How much can he take in cash at most?
+N069 · An engineer from a private company has fifty lakh at sixty. At most, how much can he take in cash?
 
 > 1 C: "Private, Rs 50 lakh × 80% = ?" · H: 11 s
 

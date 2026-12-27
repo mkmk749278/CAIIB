@@ -14,11 +14,11 @@ We stay on this line today. First the forward, then this contract for interest, 
 ## The forward
 Halke will get forty thousand dollars in three months. Today he agrees with our bank on eighty-four rupees sixty. || Halke: 40,000 dollars in 3 months at 84.60
 On that day he brings the dollars and gets eighty-four sixty, whatever the market says. Both sides are bound. || FORWARD: price fixed TODAY, exchange LATER, BOTH are bound
-It is customised between him and the bank, tailor-made for any amount and any date. || OVER THE COUNTER · any AMOUNT, any DATE
+It is customised directly between him and the bank, over the counter, not on an exchange, tailor-made for any amount and any date. || OVER THE COUNTER · any AMOUNT, any DATE
 A forward for currency means later than two working days. Up to two days it is still spot. || Later than T+2
 If the paper says that a forward has a fixed standard maturity, that is wrong. || TRAP: "standard maturity" is WRONG for a forward
 How long may it run? As long as the business behind it. The hedge must not be larger or longer than the real bill. || HEDGE: not LARGER and not LONGER than the real exposure
-And the papers? Up to five million dollars in all, a customer need not show the bills. The limit was changed in October twenty twenty-six. || Without showing papers: up to USD 5 MILLION in all (since October 2026)
+What about submitting trade documents? Up to five million dollars in all, a customer need not show the bills. The limit was changed in October twenty twenty-six. || Without showing papers: up to USD 5 MILLION in all (since October 2026)
 One more new rule. When an importer buys dollars forward to pay for goods, the bank must keep twenty per cent of the amount as a reserve with the Reserve Bank. || FOREIGN EXCHANGE RISK RESERVE: 20% of the rupee amount, kept with RBI
 Halke is not touched by it, because he sells dollars. And small enterprises are exempt. || NOT for those who SELL dollars · micro and small enterprises exempt
 Is a forward traded on an exchange? || Forward: on an exchange? || 6
@@ -48,7 +48,7 @@ Everything is standard there. The amount and the last day are fixed. You take it
 Before you begin, you put down a deposit, the initial margin. || INITIAL MARGIN
 And every evening it is settled. If the price went against you today, you pay today. This is called mark to market. || DAILY settlement: MARK TO MARKET
 So nobody can hide a big loss until the end. And the clearing corporation guarantees the rest. || CLEARING CORPORATION guarantees: hardly any default risk
-Currency futures run for twelve months at most, and only for the seven pairs that you know. || CURRENCY FUTURES: up to 12 MONTHS · 7 PAIRS · settled in RUPEES
+Currency futures run for twelve months at most, and only for seven permitted currency pairs. || CURRENCY FUTURES: up to 12 MONTHS · 7 PAIRS · settled in RUPEES
 The exchange has opening hours. Forwards between banks go on all night. || FUTURES: exchange hours · FORWARDS: 24 hours
 Now, how is the price of a future found? From today's price and the two interest rates. Take spot eighty-four rupees, India seven per cent, America five, for six months. || Spot 84 · India 7% · America 5% · 6 months
 For half a year this is three and a half per cent here, and two and a half there. || Half a year: 3.5% and 2.5%
@@ -63,7 +63,7 @@ Twelve. || 12 MONTHS
 ## The option
 Forward and future bind you. What if you want protection from a loss, but still want the chance to gain if prices move in your favour? Then you buy an option. || OPTION: protection AND a chance
 It is like booking a hall for a wedding. You pay a deposit. If you find a better hall, you do not come, and only the deposit is lost. || You pay a PREMIUM · you MAY, you need not
-There are two. A call is the right to buy. A put is the right to sell. || CALL = right to BUY · PUT = right to SELL
+There are two types of options. A call is the right to buy. A put is the right to sell. || CALL = right to BUY · PUT = right to SELL
 The price in the contract is the strike price. || STRIKE PRICE: the price fixed in the option
 Who buys a call? Someone who thinks the price will rise. And a put helps you when the price falls. || CALL buyer: expects a RISE · PUT buyer: expects a FALL
 Badri has wheat in his store, and he is afraid of a lower price. He buys a put. || Afraid of a LOWER price: PUT
@@ -88,7 +88,7 @@ Until the last day you pay a little more than that, because something can still 
 Now a full sum. You buy a call option for a hundred units at a strike price of one thousand eight hundred, paying a premium of one hundred per unit. At expiry the market price is two thousand one hundred and fifty. || 100 units · buy 1,800 · premium 100 · sell 2,150
 The gain for one unit is three hundred and fifty. Subtract the premium, two hundred and fifty remain. || 2,150 − 1,800 = 350 · 350 − 100 = 250
 Times a hundred is twenty-five thousand rupees. || 250 × 100 = Rs 25,000
-And a word for the newspaper. All contracts that are still open, not closed and not expired, are the open interest. || OPEN INTEREST: contracts still OPEN
+One last term from the futures and options market: all contracts that are still open, not closed and not expired, are called open interest. || OPEN INTEREST: contracts still OPEN
 A put has a strike of three hundred, and the share costs two hundred and sixty. What is the intrinsic value? || PUT: strike 300, share 260: intrinsic value? || 9
 Forty rupees. || 300 − 260 = Rs 40
 A call has a strike of eighty-five, and the dollar is at eighty-four. Is it in the money or out of the money? || CALL: strike 85, dollar 84: in or out? || 9
@@ -101,7 +101,7 @@ A silk exporter wants to hedge four million dollars, and has not brought the bil
 Yes, up to five million. || YES: up to USD 5 MILLION
 A factory will borrow in six months, for six months. Which agreement does Leela write? || Starts in 6 months, lasts 6: ? || 9
 Six by twelve. || 6 × 12
-A shareholder has a put with a strike of nine hundred. He paid forty for it, for a hundred shares. On the last day the share is at eight hundred and ten. How much does he gain in all? || PUT: strike 900 · share 810 · premium 40 · 100 shares: gain? || 20
+A shareholder has a put with a strike of nine hundred. He paid a premium of forty rupees per share, for a hundred shares. On the last day the share is at eight hundred and ten. How much does he gain in all? || PUT: strike 900 · share 810 · premium 40 · 100 shares: gain? || 20
 Nine hundred minus eight hundred and ten is ninety. Minus forty is fifty. Times a hundred, five thousand rupees. || (90 − 40) × 100 = Rs 5,000
 He could use it only on that last day. What style is it? || Only on the last day: which style? || 7
 European. || EUROPEAN

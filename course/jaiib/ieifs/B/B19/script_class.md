@@ -282,120 +282,124 @@ N065 · Because yearly borrowing piles up, policymakers also track the Centre's 
 
 > 1 C: "CENTRE'S DEBT: 55.6% of GDP (budget 2026-27), falling"
 
-N066 · The government borrows much, and firms get no cheap loans any more. What is this called?
+N066 · The law for this is the Fiscal Responsibility and Budget Management Act, FRBM. It sets targets for the deficit and the debt.
+
+> 1 C: "FRBM ACT, 2003: targets for DEFICIT and DEBT"
+
+N067 · The government borrows much, and firms get no cheap loans any more. What is this called?
 
 > 1 C: "Heavy government borrowing, firms get no cheap loans: name?" · H: 6 s
 
-N067 · Crowding out.
+N068 · Crowding out.
 
 > 1 C: "CROWDING OUT"
 
 ## Dindigul, Vaigai Bank
 
-N068 · Now let us test all of this with a quick timed drill. In Dindigul, Kavya is quizzing a class of trainees, and Prakash is keeping the time strictly.
+N069 · Now let us test all of this with a quick timed drill. In Dindigul, Kavya is quizzing a class of trainees, and Prakash is keeping the time strictly.
 
 > 1 C: "Vaigai Bank, Dindigul"
 
-N069 · A State spends one thousand two hundred crore. Its revenue is nine hundred, and it has sold shares for forty. What is the fiscal deficit?
+N070 · A State spends one thousand two hundred crore. Its revenue is nine hundred, and it has sold shares for forty. What is the fiscal deficit?
 
 > 1 C: "Total expenditure 1,200 · revenue 900 · shares sold 40: fiscal deficit?" · H: 15 s
 
-N070 · Two hundred and sixty crore.
+N071 · Two hundred and sixty crore.
 
 > 1 C: "260 cr"
 
-N071 · It pays one hundred and ninety in interest. And the primary deficit?
+N072 · It pays one hundred and ninety in interest. And the primary deficit?
 
 > 1 C: "Interest 190: primary deficit?" · H: 9 s
 
-N072 · Seventy.
+N073 · Seventy.
 
 > 1 C: "70 cr"
 
-N073 · Next year, the fiscal deficit is two hundred and fifty and the primary deficit is ninety. How much interest is that, and has it risen from one hundred and ninety?
+N074 · Next year, the fiscal deficit is two hundred and fifty and the primary deficit is ninety. How much interest is that, and has it risen from one hundred and ninety?
 
 > 1 C: "Next year: fiscal 250 · primary 90: interest? Up or down?" · H: 14 s
 
-N074 · One hundred and sixty. It has fallen.
+N075 · One hundred and sixty. It has fallen.
 
 > 1 C: "160, DOWN"
 
-N075 · In June the salaries are due, and the tax comes only in July. What does the State use, a new bond or the advance of the Reserve Bank?
+N076 · In June the salaries are due, and the tax comes only in July. What does the State use, a new bond or the advance of the Reserve Bank?
 
 > 1 C: "One month's gap: bond or WMA?" · H: 8 s
 
-N076 · The ways and means advance.
+N077 · The ways and means advance.
 
 > 1 C: "WAYS AND MEANS ADVANCE"
 
 ## Five questions, the way the paper asks them
 
-N077 · Give me back the red pen, now you are the ones who strike out. First. Revenue deficit less grants for assets. What is it called?
+N078 · Give me back the red pen, now you are the ones who strike out. First. Revenue deficit less grants for assets. What is it called?
 
 > 1 C: "1. Revenue deficit − grants for capital assets = ?" · H: 6 s
 
-N078 · Effective revenue deficit.
+N079 · Effective revenue deficit.
 
 > 1 C: "EFFECTIVE REVENUE DEFICIT"
 
-N079 · Second. Which deficit shows the whole borrowing?
+N080 · Second. Which deficit shows the whole borrowing?
 
 > 1 C: "2. Which deficit = total borrowing?" · H: 6 s
 
-N080 · The fiscal deficit.
+N081 · The fiscal deficit.
 
 > 1 C: "FISCAL DEFICIT"
 
-N081 · Third. How do you get from there to the primary deficit?
+N082 · Third. How do you get from there to the primary deficit?
 
 > 1 C: "3. Fiscal → primary deficit?" · H: 6 s
 
-N082 · Less the interest payments.
+N083 · Less the interest payments.
 
 > 1 C: "− INTEREST PAYMENTS"
 
-N083 · Fourth. True or false: in a growing country, the fiscal deficit must always be zero by law?
+N084 · Fourth. True or false: in a growing country, the fiscal deficit must always be zero by law?
 
 > 1 C: "4. "In emerging economies fiscal deficit is legally always zero": true?" · H: 6 s
 
-N084 · No.
+N085 · No.
 
 > 1 C: "FALSE"
 
-N085 · Fifth. In which year was the concept of budgetary deficit discontinued?
+N086 · Fifth. In which year was the concept of budgetary deficit discontinued?
 
 > 1 C: "5. Budgetary deficit given up in?" · H: 7 s
 
-N086 · Nineteen ninety-seven.
+N087 · Nineteen ninety-seven.
 
 > 1 C: "1997"
 
 ## From memory
 
-N087 · Write four lines on your page, one below the other, and beside each its question. Which are they?
+N088 · Write four lines on your page, one below the other, and beside each its question. Which are they?
 
 > 1 M: HOW MUCH IS MISSING? → RICE: revenue deficit = revenue expenditure − revenue receipts → RICE WITHOUT ROADS: effective = − grants for assets → ALL: fiscal deficit = total expenditure − non-debt receipts = borrowing → WITHOUT OLD BURDEN: primary = − interest → FROM WHERE? market, small savings, abroad, cash, RBI → BRIDGE: ways and means advances · H: 14 s
 
-N088 · For daily life, the revenue deficit. Without the road grants, the effective one. For all borrowing, the fiscal deficit. And without old interest, the primary deficit.
+N089 · For daily life, the revenue deficit. Without the road grants, the effective one. For all borrowing, the fiscal deficit. And without old interest, the primary deficit.
 
 > 1 C: "REVENUE · EFFECTIVE REVENUE · FISCAL · PRIMARY"
 
-N089 · From where does the money come? Which three can you name?
+N090 · From where does the money come? Which three can you name?
 
 > 1 C: "Three sources?" · H: 9 s
 
-N090 · The market, small savings, and loans from abroad, for example.
+N091 · The market, small savings, and loans from abroad, for example.
 
 > 1 C: "MARKET · SMALL SAVINGS · EXTERNAL"
 
-N091 · With this the second module is done. You know now how the country earns, spends and borrows.
+N092 · With this the second module is done. You know now how the country earns, spends and borrows.
 
 > 1 C: "Module B: done"
 
-N092 · And one thing you will have asked yourself. Out of its total borrowing, the government raises eleven lakh crore in one year just by selling bonds in the market. Who buys them? Where is this market, and who watches over it?
+N093 · And one thing you will have asked yourself. Out of its total borrowing, the government raises eleven lakh crore in one year just by selling bonds in the market. Who buys them? Where is this market, and who watches over it?
 
 > 1 C: "11.73 lakh crore of bonds: who buys, where, and who watches?"
 
-N093 · That is the next module, the financial system, and we ourselves are in it. Now go and sleep, the red pen stays with me.
+N094 · That is the next module, the financial system, and we ourselves are in it. Now go and sleep, the red pen stays with me.
 
 > 1 C: "Next: Module C, the Indian Financial System"

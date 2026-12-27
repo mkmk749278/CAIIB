@@ -37,7 +37,7 @@ Lending on a house. || LOAN ON IMMOVABLE PROPERTY
 And in which section do you find that? || Prohibited business: Section? || 6
 Section nineteen. || 19
 ## The rope round the banks
-Now whom does it hold? First the banks. A part of the deposits must lie with the Reserve Bank all the time, in cash. You know it, the Cash Reserve Ratio. || CASH RESERVE RATIO (CRR)
+Now, whom does the Reserve Bank regulate? First, the banks. A part of the deposits must lie with the Reserve Bank all the time, in cash. You know it, the Cash Reserve Ratio. || CASH RESERVE RATIO (CRR)
 For scheduled banks it is in section forty-two, and this number has been asked more than fifteen times. || SECTION 42(1) of the RBI ACT: CRR
 And its sister, the SLR, gold and government bonds in the bank's own hands? That is in the other law, section twenty-four of the Banking Regulation Act. || SLR: SECTION 24 of the BANKING REGULATION ACT
 So cash lies with the Reserve Bank, and stands in the Reserve Bank's law. The bonds lie with us, and stand in our law. || CRR → RBI Act 42 · SLR → BR Act 24
@@ -51,7 +51,7 @@ From the sixteenth to the last day. || 16th to the LAST DAY
 ## The company in the window
 Now to the small finance company. It is not a bank, but it lends money, so it is a non-banking financial company, an NBFC. || NBFC = NON-BANKING FINANCIAL COMPANY
 In the nineties many of these took the savings of the people and vanished. So in nineteen ninety-seven a whole chapter was made sharper. It is chapter three B. || CHAPTER III-B, sharpened in 1997: NBFCs
-Before it does its first business, such a company needs two things. A paper from the Reserve Bank, the certificate of registration, and enough money of its own. || SECTION 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND
+Before it does its first business, such a company needs two things. A certificate of registration from the Reserve Bank, and enough money of its own, called net owned fund. || SECTION 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND
 Then, under section forty-five MA, an auditor must check its books and see whether it has sent the Reserve Bank everything it wants. If not, he must report it. || SECTION 45MA: duties of the AUDITOR of an NBFC
 And if a big NBFC runs into trouble? Under section forty-five MBA, the Reserve Bank can resolve or split it, letting the healthy part continue while separating the bad part, and no, it has nothing to do with a college degree. || SECTION 45MBA: RBI can RESOLVE or SPLIT an NBFC in the public interest
 Registration, auditors, splitting. Which of the three is section forty-five MA? || Registration · auditors · splitting: which is Section 45MA? || 8
@@ -70,13 +70,13 @@ Trade policy with foreign countries does not come from the Reserve Bank either. 
 ## The two lists at the back
 At the very end of the act are two lists, called schedules. Our own bank is listed in the second schedule, and that is why we are called a scheduled bank. || SECOND SCHEDULE = the list of SCHEDULED BANKS
 What must a bank show to get on it? At least five lakh rupees of capital and reserves. And the Reserve Bank must be satisfied that it does not harm its depositors. || Needed: capital + reserves of at least Rs 5 LAKH · business not harmful to DEPOSITORS (Section 42(6))
-Five lakh is a joke today. But so it stands in the law. || Rs 5 lakh, since 1934
+Five lakh is a joke today, yet that is still what the law says. || Rs 5 lakh, since 1934
 Must it earn a profit every year? No. That is not a condition, and the paper offers it as the wrong one. || NOT a condition: income above expenditure every year
 Who is not on the list? The few local area banks, for example, and some small co-operative banks. || NOT scheduled: LOCAL AREA BANKS, some co-operative banks
 The first list is a map. It cuts India into four pieces, for the four local boards. || FIRST SCHEDULE = the 4 AREAS of the Local Boards
 Where do you think we are, in Madhya Pradesh? We belong to the west, with Mumbai, Gujarat and Goa. || WESTERN AREA: Maharashtra, Gujarat, Goa, MADHYA PRADESH
 The south has its five States with Chennai. The east goes from Bihar to Arunachal, with Kolkata. And Delhi, Punjab, Uttar Pradesh and Rajasthan are the north. || SOUTHERN · EASTERN (Bihar, Bengal, Odisha, North-East) · NORTHERN (Delhi, Punjab, UP, Rajasthan)
-Scheduled banks, or the areas of the local boards. What stands in the second schedule? || Second Schedule: areas or banks? || 6
+Scheduled banks, or the areas of the local boards. Which one is listed in the second schedule? || Second Schedule: areas or banks? || 6
 The banks. || SCHEDULED BANKS
 Which area does Madhya Pradesh belong to? || Madhya Pradesh: which area? || 6
 The western. || WESTERN
@@ -95,7 +95,7 @@ On which days in March do our two fortnights end? || March: the two fortnights e
 On the fifteenth and on the thirty-first. || 15 MARCH · 31 MARCH
 A friend wants to start a finance company, and says, I begin now, and ask the Reserve Bank later. What do we tell him? || "Start now, register later": allowed? || 6
 No. First the certificate. || NO: certificate FIRST
-And in which list do we stand as a scheduled bank? || Scheduled banks: which Schedule? || 6
+And in which schedule are we listed as a scheduled bank? || Scheduled banks: which Schedule? || 6
 In the second. || SECOND SCHEDULE
 ## Five questions, the way the paper asks them
 Imran is batting again, so we must watch the ball too. First. Seventeen or nineteen. Which is the forbidden business? || 1. Prohibited business: Section 17 or 19? || 6

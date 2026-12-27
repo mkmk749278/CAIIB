@@ -98,11 +98,11 @@ N021 · So in March nineteen forty-nine they got their own law. At first it was 
 
 > 1 C: "BANKING REGULATION ACT, 1949 · in force 16 March 1949 · old name: Banking Companies Act (until 1 March 1966)"
 
-N022 · In twenty twenty-five, Parliament updated both of these laws, along with the laws governing public sector banks like State Bank of India, through one single amendment act.
+N022 · In twenty twenty-five, Parliament updated both of these laws, along with public sector bank laws like the State Bank of India Act, through the Banking Laws Amendment Act.
 
 > 1 C: "BANKING LAWS (AMENDMENT) ACT, 2025: 19 changes in 5 laws"
 
-N023 · Which law stood over the banks before nineteen forty-nine?
+N023 · Which law governed the banks before nineteen forty-nine?
 
 > 1 C: "Law for banks before 1949?" · H: 8 s
 
@@ -222,7 +222,7 @@ N051 · Four, one from each.
 
 > 1 C: "4"
 
-N052 · A governor, a deputy governor, an executive governor. Which of them does not exist on the board?
+N052 · A governor, a deputy governor, an executive director. Which of them has no seat on the board?
 
 > 1 C: "Governor · Deputy Governor · "Executive Governor": who is NOT a member?" · H: 7 s
 
@@ -244,7 +244,7 @@ N056 · The governor takes the chair. If the votes are equal, he votes a second 
 
 > 1 C: "TIE: the Governor's second, CASTING vote"
 
-N057 · At that other table one of the deputy governors sits too, but he never leads it. The chair is always for the governor.
+N057 · On the Monetary Policy Committee too, one deputy governor sits beside the governor, but the governor always holds the chair.
 
 > 1 C: "Deputy Governor: member of the MPC, never its chairperson"
 
@@ -316,7 +316,7 @@ N073 · There are two government officers, so twenty-one.
 
 > 1 C: "2 officials → 21"
 
-N074 · Then, the governor is appointed for more than ten years.
+N074 · Then, she has written that the governor is appointed for ten years.
 
 > 1 C: ""Governor's term: more than 10 years""
 

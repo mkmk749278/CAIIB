@@ -26,7 +26,7 @@ N004 · It is called forfaiting. The word is French, and it means to give up a r
 
 > 1 C: "FORFAITING, from French "à forfait": to GIVE UP a right"
 
-N005 · We see what it is, walk the way of the paper, count what it costs, and then put it beside factoring. More than forty past questions live from this difference.
+N005 · We see what it is, walk the way of the paper, count what it costs, and then put it beside factoring. More than forty past exam questions come from this difference.
 
 > 1 C: "1. What it is 2. The way of the paper 3. Cost 4. Benefits 5. Beside factoring"
 
@@ -44,11 +44,11 @@ N008 · If the buyer in Kenya does not pay, and his bank does not pay either, th
 
 > 1 C: "Buyer and his bank fail → loss of the FORFAITER"
 
-N009 · It is only for exports. Inside the country you do not find it.
+N009 · It is only for exports. You do not use it for domestic trade inside the country.
 
 > 1 C: "Only for EXPORTS"
 
-N010 · And it is for large things that take years to pay. Machines, turbines, a whole factory. The books say capital goods.
+N010 · And it is for large equipment that buyers take years to pay for, machines, turbines, or a whole factory. The books call these capital goods.
 
 > 1 C: "CAPITAL GOODS, turnkey projects"
 
@@ -180,7 +180,7 @@ N041 · Let us calculate roughly for one paper. One crore, due in two years, at 
 
 > 1 C: "1 paper: Rs 1 crore · 2 years · 8% straight discount"
 
-N042 · Eight per cent for two years is sixteen. So sixteen lakh are taken off, and she gets eighty-four lakh now.
+N042 · Eight per cent for two years is sixteen per cent. So sixteen lakh is deducted, and she gets eighty-four lakh now.
 
 > 1 C: "1 crore × 8% × 2 = 16 lakh → she gets Rs 84 LAKH"
 
@@ -260,7 +260,7 @@ N060 · He gets about eighty per cent. She gets up to a hundred.
 
 > 1 C: "up to 80% ↔ up to 100%"
 
-N061 · In his case it may be with or without recourse. In hers never with.
+N061 · In his case it may be with or without recourse. In hers it is always without recourse.
 
 > 1 C: "WITH or WITHOUT recourse ↔ always WITHOUT"
 

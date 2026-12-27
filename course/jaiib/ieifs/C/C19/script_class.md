@@ -22,7 +22,7 @@ N003 · I asked you to find out at home since when we can choose our insurer. Th
 
 > 1 C: "Open → closed (1956, 1972) → open again (2000)"
 
-N004 · So we go through this door three times. Then we look at who may own an insurer, and at two numbers with which one measures how well a country is insured.
+N004 · So we trace those three turns of the door, open, closed, and open again. Then we look at who may own an insurer, and at two numbers with which one measures how well a country is insured.
 
 > 1 C: "1. History 2. Who may own it 3. How large 4. Penetration and density"
 
@@ -76,7 +76,7 @@ N016 · From that day LIC and GIC were not alone any more. New firms came, and t
 
 > 1 C: "End of the MONOPOLY → competition, choice"
 
-N017 · LIC did not become small. In two thousand eight, when foreigners sold Indian shares in panic, LIC bought. That held the market.
+N017 · Even with private competition, LIC stayed huge, in two thousand eight, when foreigners sold Indian shares in panic, LIC bought and held the market steady.
 
 > 1 C: "2008 crisis: LIC BOUGHT shares when foreigners sold"
 
@@ -122,7 +122,7 @@ N027 · Older question papers have seventy-four as the answer. If a hundred is t
 
 > 1 C: "Old answer: 74%"
 
-N028 · Brokers and corporate agents' firms got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route.
+N028 · Brokers and corporate agents' firms got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval.
 
 > 1 C: "INTERMEDIARIES (brokers, surveyors): 100%, AUTOMATIC ROUTE, since 2019"
 
@@ -180,7 +180,7 @@ N041 · Seventy-four insurers work here in April twenty twenty-six, and about ei
 
 > 1 C: "74 INSURERS (April 2026) · 83 LAKH agents and other sellers · 22,076 offices"
 
-N042 · Among those that sell directly are twenty-six for life, twenty-six general, and seven only for health. Two have a special task, ECGC for exporters and AIC for crops.
+N042 · Alongside the reinsurers, those that sell directly to the public include twenty-six life insurers, twenty-six general insurers, and seven standalone health insurers. Two have a special task, ECGC for exporters and AIC for crops.
 
 > 1 C: "26 LIFE · 26 GENERAL · 7 HEALTH only · 2 SPECIAL: ECGC (exports), AIC (agriculture)"
 
@@ -296,7 +296,7 @@ N069 · Yes, one hundred per cent, since December twenty twenty-five.
 
 > 1 C: "YES: 100%"
 
-N070 · For his talk, Raghuvir has the figures for a State: total premiums are twenty-four thousand crore, and its State GDP is eight lakh crore. What is the penetration?
+N070 · For his talk, Raghuvir has the figures for a State: total premiums are twenty-four thousand crore, and its State GDP is eight lakh crore, or eight hundred thousand crore. What is the penetration?
 
 > 1 C: "Premium 24,000 · product 8,00,000 crore: penetration?" · H: 18 s
 

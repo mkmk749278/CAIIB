@@ -28,7 +28,7 @@ It is not part of the payment system, and it cannot give you a cheque drawn on i
 And if you put a fixed deposit there and the company fails, deposit insurance pays nothing. With a bank, it covers up to five lakh rupees. || Deposits there: NO DEPOSIT INSURANCE (DICGC) · bank: up to Rs 5 lakh
 Then why do people go there? Because it is fast, it does not ask for so many papers, and it goes where no bank branch is. || STRONG: fast, flexible, close to small borrowers
 Lorries, two-wheelers, gold loans, small shops. It helps people who come to a bank too early, and so it adds to the banks, it does not replace them. || For small firms, vehicles, gold, first borrowers: COMPLEMENTS the banks
-But it has fewer things to offer than a bank. || Narrower range of products than a bank
+Still, because it cannot take demand deposits or issue cheques, it has fewer services to offer than a bank. || Narrower range of products than a bank
 Three things. A lorry loan, a cheque book, a gold loan. Which one can a finance company not give? || Lorry loan · cheque book · gold loan: NOT from an NBFC? || 7
 The cheque book. || CHEQUE BOOK
 Someone has two lakh rupees in deposit with a finance company, and it fails. How much does the deposit insurance pay? || NBFC deposit 2 lakh, company fails: insurance pays? || 7
@@ -41,7 +41,7 @@ Then a large firm collapsed, and thousands of families lost their savings. So in
 Twenty years later, two giants fell, IL and FS, and a housing company. This brought us the layers of today, and we climb them in a minute. || 2018: IL&FS, DHFL → SCALE BASED REGULATION
 There is a darker word that you must know, shadow banking. It means work like that of a bank, but outside the rules for banks. || SHADOW BANKING: bank-like lending OUTSIDE banking regulation
 It is not a crime. Finance companies, money market funds, hedge funds, all of this is counted there. But if it fails, it can pull the banks down too. || NBFCs · money market funds · hedge funds · securitisation: not illegal, but RISKY for the whole system
-And the opposite of risky lending is narrow banking, where funds are put only into very safe assets such as government bonds. || NARROW BANKING: only very safe assets, like government securities
+Exam papers also pair shadow banking with its opposite, narrow banking, where funds are put only into very safe assets such as government bonds. || NARROW BANKING: only very safe assets, like government securities
 Which committee looked into these companies in ninety-two? || NBFCs, 1992: which committee? || 6
 The A. C. Shah working group. || A. C. SHAH
 What do we call bank-like work outside the bank rules? || Bank-like work outside the rules? || 6
@@ -76,12 +76,12 @@ Last, the names on the doors. The most common is the investment and credit compa
 Three old kinds were melted into it, the asset finance company, the loan company and the investment company. || = Asset Finance Company + Loan Company + Investment Company
 An old question asks about the asset finance company. It had to have sixty per cent in real things like lorries and machines. Today this kind no longer exists by itself. || Old: ASSET FINANCE COMPANY, 60% in physical assets
 The factor needs half and half. Half of the assets and half of the income must come from buying bills. || NBFC-FACTOR: 50% of assets + 50% of income from factoring
-The infrastructure finance company needs more: three quarters of its assets must be infrastructure loans like roads and power, and it needs three hundred crore of its own net owned funds. || INFRASTRUCTURE FINANCE COMPANY (NBFC-IFC): at least 75% in infrastructure · NOF Rs 300 CRORE
+The infrastructure finance company needs more: three quarters of its assets must be infrastructure loans like roads and power, and it needs three hundred crore of its own money, called net owned funds. || INFRASTRUCTURE FINANCE COMPANY (NBFC-IFC): at least 75% in infrastructure · NOF Rs 300 CRORE
 It also needs a good rating, at least A, and a capital ratio of fifteen per cent, that is, its own money against its risky loans. || Rating at least A · capital ratio 15%
 The infrastructure debt fund comes later. It takes over the loan when the road is ready and has worked for a year. || INFRASTRUCTURE DEBT FUND (IDF-NBFC): projects READY and running for 1 YEAR · NOF Rs 300 crore
 Earlier it needed a parent, a sponsor, and if this was a bank, it could hold up to forty-nine per cent. Since August twenty twenty-three no sponsor is needed. || SPONSOR: no longer needed since August 2023 · old: bank 30% to 49%
-And the microfinance company you know from Sukhwati's kitchen. || NBFC-MFI: small loans to poor households
-Then there is the core investment company. It holds shares of its own group, at least ninety per cent. || CORE INVESTMENT COMPANY (CIC): 90% in its own GROUP
+And the microfinance company, which gives small loans to low-income families, you already know from Sukhwati's kitchen. || NBFC-MFI: small loans to poor households
+Then there is the core investment company, which puts at least ninety per cent of its assets into shares and securities of its own group. || CORE INVESTMENT COMPANY (CIC): 90% in its own GROUP
 Watch out for two exam traps on names: you will not find a wholesale deposit company because that name is invented, and do not mix up an infrastructure finance company with the International Finance Corporation, which belongs to the World Bank Group. || NOT a kind: "wholesale deposit-taking NBFC"
 How much of its assets must an infrastructure finance company have in infrastructure? || Infrastructure Finance Company: at least? || 6
 Seventy-five per cent. || 75%

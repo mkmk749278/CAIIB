@@ -32,7 +32,7 @@ New shares, long loans, the sale of land, and the profit from the business. All 
 Machines, repaid loans, dividend, tax. Uses. || USES: fixed assets · loans repaid · DIVIDEND · tax
 Buying a machine, paying a dividend, more current liabilities. Which one gives the firm money? || Machine bought · dividend paid · current liabilities UP: which one brings money? || 9
 More current liabilities. || CURRENT LIABILITIES up
-And here the cinema appears. Short money belongs into short things, limes, seed, stock. Long money belongs into long things. || SHORT sources → SHORT uses · LONG sources → LONG uses
+And here the cinema appears. Short-term money belongs in short-term needs, limes, seed, stock. Long-term money belongs in long-term assets. || SHORT sources → SHORT uses · LONG sources → LONG uses
 On the farmer's sheet stood a source, crop loan, for eight months. And a use, building and projector. Long. || source: CROP LOAN, short · use: BUILDING, long
 Short money in a long thing. This is diversion of funds. After eight months he had to pay, and a cinema cannot be harvested. || DIVERSION: short-term funds in LONG-TERM use
 A shop buys a delivery van out of its cash credit limit. What do you call that? || VAN bought from the CASH CREDIT limit: called? || 7
@@ -44,15 +44,15 @@ Take last year. Stock sixty thousand, customers ninety, cash thirty. That is one
 One lakh ten thousand. || Rs 1,10,000
 This year stock eighty-five, customers seventy-five, cash forty-five. Two lakh five. Suppliers forty and bills thirty-five. Seventy-five. And now? || YEAR 2: 85 + 75 + 45 = 2,05,000 · 40 + 35 = 75,000 · WC? || 10
 One lakh thirty thousand. Twenty thousand more. || Rs 1,30,000 → + Rs 20,000
-Where do these twenty thousand go on the sheet, to the sources or to the uses? || WC UP by 20,000: source or use? || 8
-To the uses. The money is bound in the shop. || INCREASE in WC = APPLICATION · decrease = SOURCE
+Where does this twenty thousand go on the sheet, to the sources or to the uses? || WC UP by 20,000: source or use? || 8
+To the uses. The money is tied up in the shop. || INCREASE in WC = APPLICATION · decrease = SOURCE
 ## Second sum, funds from operations
 The second question is, how much did the business itself bring? Again we repair the profit. || FUNDS FROM OPERATIONS
-Profit one lakh forty thousand. In it four things were deducted that left no money. || NET PROFIT 1,40,000
+Profit one lakh forty thousand. In it, four non-cash items were deducted where no actual money left the business. || NET PROFIT 1,40,000
 Depreciation thirty-five thousand. Goodwill written off, twelve. Loss on a machine, eight. And twenty that were only put into the reserve. All four come back. || + 35,000 + 12,000 + 8,000 + 20,000 (transfer to reserve) = + 75,000
 And two things came in that have nothing to do with the business. A gain on an investment, fifteen, and a dividend, ten. They go out. || − 15,000 gain on investment − 10,000 dividend received = − 25,000
 How much did the business bring? || 1,40,000 + 75,000 − 25,000 = ? || 12
-One lakh ninety thousand. || Rs 1,90,000
+One lakh ninety thousand. This is called funds from operations. || Rs 1,90,000
 In this repair, what about stock and customers? Do we touch them here, as in the cash flow? || STOCK and DEBTORS: adjusted here? || 7
 No. They are already in the working capital. || NO: they are inside the WORKING CAPITAL
 Now everything together. A trader buys a machine for two lakh and sells the old one for fifty thousand. He brings in one lakh, and he pays back sixty thousand of a term loan. || machine − 2,00,000 · old one + 50,000 · capital + 1,00,000 · term loan − 60,000

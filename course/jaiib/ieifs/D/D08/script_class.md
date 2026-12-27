@@ -40,7 +40,7 @@ N007 · The second. An operating profit, that is profit from the real business, 
 
 > 1 C: "AVERAGE OPERATING PROFIT: at least Rs 15 CRORE over 3 years"
 
-N008 · The third. A net worth of one crore in each of the three years.
+N008 · The third. A net worth, that is, assets minus all debts, of one crore in each of the three years.
 
 > 1 C: "NET WORTH: at least Rs 1 CRORE in each of 3 years"
 
@@ -156,7 +156,7 @@ N035 · Nisar cannot do this alone. First he needs a merchant banker, who leads 
 
 > 1 C: "MERCHANT BANKER = LEAD MANAGER, registered with SEBI"
 
-N036 · Then somebody who writes down who ordered, and who gets what. That is the registrar to the issue. It must be connected with both depositories.
+N036 · Then somebody who writes down who ordered, and who gets what. That is the registrar to the issue, and it must be connected with both of India's electronic share depositories.
 
 > 1 C: "REGISTRAR TO THE ISSUE: connected with ALL depositories"
 
@@ -296,11 +296,11 @@ N069 · Anyone who holds a non-convertible one is a creditor and has no vote.
 
 > 1 C: "NCD holder: CREDITOR, no vote"
 
-N070 · If a company sells convertible ones to the public, it needs three things. A rating. A debenture trustee, who fights for the holders. And a reserve for the day when it must pay back, where the law asks for it.
+N070 · If a company sells convertible debentures to the public, it needs three things: a credit rating, a debenture trustee who protects the holders, and a repayment reserve wherever the law requires one.
 
 > 1 C: "PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)"
 
-N071 · One last exchange term that shows up in exams is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting.
+N071 · Before we leave the market, one exchange term that helps settle trades, and shows up often in exams, is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting.
 
 > 1 C: "BILATERAL NETTING: two parties pay only the DIFFERENCE"
 
@@ -326,7 +326,7 @@ N076 · The debenture trustee.
 
 ## Vidisha, Bina Commercial Bank
 
-N077 · Kavita puts two files on the table at Bina Commercial Bank in Vidisha, and Pranav must find the mistakes.
+N077 · Now let us test these rules with a quick branch case. At Bina Commercial Bank in Vidisha, Kavita puts two files on the table, and Pranav must find the mistakes.
 
 > 1 C: "Bina Commercial Bank, Vidisha"
 

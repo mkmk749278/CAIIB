@@ -9,38 +9,42 @@
 ## Opening
 Walk slowly, the path along the dam is wet. And Lakhan, give me that slip, before the wind takes it. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 Twelve digits. This is his universal account number, U-A-N. It belongs to his provident fund, and it stays with him in every job. || UNIVERSAL ACCOUNT NUMBER (UAN): 12 DIGITS, one for life
+He gets it through his employer. Or he makes it himself on the phone, in the app UMANG, with a photo of his face and his Aadhaar. || UAN: through the EMPLOYER, or UMANG app with AADHAAR face check
 Asif asked who feeds him if he grows old. That is what pensions are for. You save while you work, and you are paid when you no longer work. || PENSION: save while working → be paid in old age
 We see first who promises what. Then Lakhan's provident fund, which brings the most marks. Then a fund that anybody can open, and the annuity. || 1. Who promises what? 2. The provident fund 3. The public provident fund 4. The annuity
 ## Two kinds of promise
 Deshraj, what will your pension be? He knows it. A fixed part of his last pay, whatever the market does. This is a defined benefit. || DEFINED BENEFIT: the PENSION is fixed (from last pay and years)
 For Mythili only the payment is fixed. So much from her, so much from the bank. What comes out, the market decides. This is a defined contribution. || DEFINED CONTRIBUTION: the PAYMENT is fixed, the pension depends on the market
-So who carries the risk? In the first the employer, in the second she. || RISK: employer ↔ employee
+So who carries the market risk? In the first one, the employer carries it; in the second one, Mythili does. || RISK: employer ↔ employee
 The old pension scheme of the government was a defined benefit. The National Pension System is a defined contribution. || OLD PENSION SCHEME = benefit · NATIONAL PENSION SYSTEM = contribution
 And since April twenty twenty-five there is something between, for officers of the central government. The Unified Pension Scheme. || UNIFIED PENSION SCHEME (UPS): since 1 APRIL 2025, central government staff
 After twenty-five years it promises half of the average basic pay of the last twelve months. || 25 years → 50% of the average basic pay of the last 12 MONTHS
 After ten years it is at least ten thousand rupees a month. And after a death the family gets sixty per cent of the pension. || 10 years → at least Rs 10,000 a month · FAMILY: 60%
 Who makes the rules? For government pensions there is a department of its own, the Department of Pension and Pensioners' Welfare. || Government pensions: DEPARTMENT OF PENSION AND PENSIONERS' WELFARE
 For the National Pension System it is the Pension Fund Regulatory and Development Authority, PFRDA. || NPS: PENSION FUND REGULATORY AND DEVELOPMENT AUTHORITY (PFRDA)
+Its law is the PFRDA Act of twenty thirteen. || PFRDA ACT, 2013
 In which kind does the employee carry the risk of the market? || Employee carries the risk: which kind? || 7
 In the defined contribution. || DEFINED CONTRIBUTION
 How much does the Unified Pension Scheme promise after twenty-five years? || UPS after 25 years? || 7
 Half of the average basic pay. || 50%
 ## Lakhan's provident fund
 Lakhan works in a factory with a hundred men. There the provident fund is a must. || EMPLOYEES' PROVIDENT FUND (EPF)
-It is run by the Employees' Provident Fund Organisation, EPFO, founded in fifty-two. Its ministry is labour and employment. Not finance. || EPFO, 1952 · MINISTRY OF LABOUR AND EMPLOYMENT
+It is run by the Employees' Provident Fund Organisation, EPFO, founded in nineteen fifty-two, and it comes under the Ministry of Labour and Employment, not Finance. || EPFO, 1952 · MINISTRY OF LABOUR AND EMPLOYMENT
 Government, employers and workers sit together on its board, the Central Board of Trustees. || CENTRAL BOARD OF TRUSTEES: government + employers + employees
 Who must join? Everybody who earns up to twenty-five thousand a month. For years it was fifteen thousand. It changed on the seventeenth of September twenty twenty-six. || MUST JOIN: wages up to Rs 25,000 (old: Rs 15,000, until 16 September 2026)
 Now the split, and please look closely. Lakhan gives twelve per cent, and all of it goes into the provident fund. || EMPLOYEE: 12% → all into EPF
-His employer gives twelve per cent too. But this is cut in two. Eight point three three goes into the pension scheme. Only three point six seven goes into the provident fund. || EMPLOYER: 12% = 8.33% PENSION (EPS) + 3.67% EPF
+His employer gives twelve per cent too, split into two parts: eight point three three per cent goes into the pension scheme, and only three point six seven per cent goes into the provident fund. || EMPLOYER: 12% = 8.33% PENSION (EPS) + 3.67% EPF
 The paper loves to swap them. So remember, the large piece is for old age, the pension. || TRAP: swapped numbers · LARGE piece = PENSION
-On top, the employer pays half a per cent for a small life insurance, E-D-L-I. Lakhan pays nothing for it. || EDLI, life insurance: 0.5%, only the EMPLOYER
+On top of that, the employer pays half a per cent for a life insurance cover called Employees' Deposit Linked Insurance, E-D-L-I; Lakhan pays nothing for it. || EDLI, life insurance: 0.5%, only the EMPLOYER
 Let us count with a pay of twenty thousand. Eight point three three per cent is one thousand six hundred and sixty-six. || Rs 20,000 × 8.33% = Rs 1,666 → pension
 Twelve per cent is two thousand four hundred. So the rest, seven hundred and thirty-four, goes into the fund. || Rs 2,400 − 1,666 = Rs 734 → EPF
 And the pension itself is at least one thousand rupees a month. || EMPLOYEES' PENSION SCHEME, 1995: at least Rs 1,000 a month
-Some big companies keep the fund in a trust of their own. For that they need the permission of EPFO, and it may not be worse for the workers. || EXEMPTED TRUST: with EPFO's permission, benefits not lower
+Two smaller payments complete it. The employer pays another half per cent for the administration. And the central government adds one point one six per cent to the pension, counted on fifteen thousand rupees at most. || + 0.50% ADMINISTRATION · CENTRAL GOVERNMENT 1.16% to the pension, on up to Rs 15,000
+Some big companies keep the fund in their own trust. For that they need EPFO's permission, and the terms cannot be worse for the workers than EPFO's. || EXEMPTED TRUST: with EPFO's permission, benefits not lower
+Trustees from both sides run it, and it may invest only as EPFO's list allows. || EXEMPTED TRUST: trustees of EMPLOYER and WORKERS · INVESTMENT PATTERN set by EPFO
 How many digits has the universal account number? || UAN: how many digits? || 6
 Twelve. || 12
-Which ministry stands above EPFO? || EPFO: which ministry? || 6
+Which ministry does EPFO come under? || EPFO: which ministry? || 6
 Labour and employment. || LABOUR AND EMPLOYMENT
 How much of the employer's twelve per cent goes into the pension? || Employer's 12%: into pension? || 7
 Eight point three three per cent. || 8.33%
@@ -50,8 +54,8 @@ Twenty-five thousand rupees. || Rs 25,000
 Asif has no employer. But there is something for him as well, the Public Provident Fund, P-P-F. || PUBLIC PROVIDENT FUND (PPF): for every resident
 He puts in at least five hundred rupees a year, and at most one lakh fifty thousand. || PER YEAR: Rs 500 to Rs 1,50,000
 It runs for fifteen years. This one number was asked almost forty times. || MATURITY: 15 YEARS
-It is counted from the end of the year in which he opened it. And then he can go on, five years at a time. || Counted from the END of the opening year · extension: 5 YEARS at a time
-The government stands behind it. And no tax is taken, when he pays in, while it grows, or when he takes it out. || Government guarantee · EXEMPT · EXEMPT · EXEMPT
+The fifteen years are counted from the end of the financial year in which he opened it, and after that he can extend it in blocks of five years. || Counted from the END of the opening year · extension: 5 YEARS at a time
+The government stands behind it, and it enjoys exempt-exempt-exempt status, no tax when he pays in, while it grows, or when he takes it out. || Government guarantee · EXEMPT · EXEMPT · EXEMPT
 And a trick for life. Pay in by the fifth of the month. Interest is counted on the lowest balance between the fifth and the last day. || Pay by the 5TH: lowest balance from the 5th to month-end
 He can borrow from it from the third year, and take a part out from the seventh. || LOAN: from year 3 · PARTIAL WITHDRAWAL: from year 7
 Two people cannot open one together, and an Indian abroad cannot open a new one. || NO joint account · NO new account for an NRI
@@ -67,7 +71,7 @@ He gives it to a life insurer, and the insurer pays him every month as long as h
 Life insurance helps if you die too early. An annuity helps if you live very long. This is the longevity risk. || LIFE INSURANCE: dying too early ↔ ANNUITY: living long = LONGEVITY RISK
 If it starts at once, it is immediate. If it starts years later, deferred. || IMMEDIATE ↔ DEFERRED
 In a deferred one there are two stages. While he pays in, that is accumulation. When he is paid, that is vesting, the pension begins. || ACCUMULATION: paying in → VESTING: pension begins
-He can choose. Only for himself, or also for his wife after him, or with the heap given back to the children. || For life · JOINT with spouse · RETURN of purchase price · rising 3% a year
+He can choose an annuity only for himself, or one that continues for his wife after him, or one where the lump sum is returned to his children. || For life · JOINT with spouse · RETURN of purchase price · rising 3% a year
 And what he receives every month is taxed like income. || Annuity income: TAXABLE
 Which risk does an annuity cover? || Annuity covers which risk? || 6
 Living longer than the money lasts. || LONGEVITY RISK
@@ -97,7 +101,7 @@ A defined benefit. || DEFINED BENEFIT
 ## From memory
 Look at the water and not at the slip. How is the employer's twelve per cent cut? || M: DEFINED BENEFIT ↔ DEFINED CONTRIBUTION → UPS: 25 years 50%, 10 years Rs 10,000 → EPF: EPFO 1952, labour ministry, Rs 25,000 · 12% + (8.33% pension + 3.67% fund) · EDLI 0.5% · UAN 12 digits → PPF: 15 years + 5, Rs 500 to 1.5 lakh → ANNUITY: long life || 13
 Eight point three three for the pension, three point six seven for the fund. || 8.33% PENSION · 3.67% EPF
-And what are the three numbers of the public provident fund? || PPF: years, least, most? || 9
+And for the public provident fund, what are the maturity period, the minimum yearly deposit, and the maximum yearly deposit? || PPF: years, least, most? || 9
 Fifteen years, five hundred rupees, and one lakh fifty thousand. || 15 · 500 · 1,50,000
 Now Lakhan's mother sells tea at the gate of the dam. She is thirty-eight and has no employer. She can spare a little every month. || Lakhan's mother: 38, tea seller, no employer
 Is there a pension that the government itself guarantees for her? And up to which age may one begin? Let us hurry, she closes at six. || A guaranteed pension for her? Up to which age?

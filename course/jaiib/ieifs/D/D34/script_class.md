@@ -14,7 +14,7 @@ N001 · Move the bench a little, a branch of the neem is loose. So, Nagma, open 
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Four hundred and thirty-six rupees, and twenty rupees. Together four hundred and fifty-six for one year, and four are left over.
+N002 · Four hundred and thirty-six rupees, and twenty rupees. Together four hundred and fifty-six for one year, leaving four rupees out of four hundred and sixty.
 
 > 1 C: "Rs 436 + Rs 20 = Rs 456 a year"
 
@@ -36,7 +36,7 @@ N006 · It pays two lakh when the member dies. From illness, from old age, from 
 
 > 1 C: "Rs 2 LAKH on death from ANY cause"
 
-N007 · It costs four hundred and thirty-six rupees a year, and the bank takes them from the account. Before it was three hundred and thirty.
+N007 · It costs four hundred and thirty-six rupees a year, and the bank debits it automatically from the account. Before it was three hundred and thirty.
 
 > 1 C: "PREMIUM: Rs 436 a year, auto-debit (old: Rs 330)"
 
@@ -114,7 +114,7 @@ N025 · Suicide is not covered here. Murder is.
 
 > 1 C: "SUICIDE: not covered · MURDER: covered"
 
-N026 · Both schemes began on the ninth of May twenty fifteen. And both need an account at a bank or a post office.
+N026 · Both schemes began on the ninth of May twenty fifteen, and in both the year starts on the first of June. And both need an account at a bank or a post office.
 
 > 1 C: "BOTH: since 9 MAY 2015 · bank or post office ACCOUNT"
 
@@ -160,7 +160,7 @@ N036 · The accident scheme only.
 
 ## Health and crops
 
-N037 · Nagma's mother is seventy-two. For her there is Ayushman Bharat, P-M JAY. The hospital costs nothing, up to five lakh for a family in a year.
+N037 · Now let us look at two other government insurance schemes. Nagma's mother is seventy-two. For her there is Ayushman Bharat, P-M JAY. The hospital costs nothing, up to five lakh for a family in a year.
 
 > 1 C: "AYUSHMAN BHARAT, PRADHAN MANTRI JAN AROGYA YOJANA (PM-JAY): Rs 5 LAKH per FAMILY per year"
 
@@ -198,11 +198,11 @@ N045 · One and a half per cent.
 
 ## The bank as a seller
 
-N046 · Our bank stands here with a table and sells policies of an insurance company. This is bancassurance.
+N046 · Now let us look at the bank as an insurance seller. Our bank stands here with a table and sells policies of an insurance company. This is bancassurance.
 
 > 1 C: "BANCASSURANCE: a bank sells the policies of an insurer"
 
-N047 · The word and the idea come from France, from the eighties.
+N047 · The word and the idea come from France, from the nineteen eighties.
 
 > 1 C: "Origin: FRANCE, 1980s"
 
@@ -210,7 +210,7 @@ N048 · The bank only sells. It gets a fee, and it carries no risk.
 
 > 1 C: "CORPORATE AGENT: fee, NO risk"
 
-N049 · And it must not press anybody. No loan may depend on a policy. Buying is voluntary, and that must stand in every advertisement.
+N049 · And it must not press anybody. No loan may depend on a policy. Buying is voluntary, and that must be stated in every advertisement.
 
 > 1 C: "VOLUNTARY · NO linking with a loan"
 
@@ -234,7 +234,7 @@ N054 · From France.
 
 > 1 C: "FRANCE"
 
-N055 · Which net worth does a bank need for its own insurance company?
+N055 · What net worth does a bank need for its own insurance company?
 
 > 1 C: "Own insurance company: net worth?" · H: 7 s
 
@@ -368,7 +368,7 @@ N086 · On the first of June.
 
 > 1 C: "1 JUNE"
 
-N087 · Third. How long has the ombudsman for an award?
+N087 · Third. How long does the ombudsman have to pass an award?
 
 > 1 C: "3. Award within?" · H: 6 s
 

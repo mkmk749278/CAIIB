@@ -28,7 +28,7 @@ N004 · An audit is a check by somebody who did not do the work himself. That is
 
 > 1 C: "AUDIT = a check by someone INDEPENDENT"
 
-N005 · The first at the table is Mr Ganapathy. He comes from outside, a chartered accountant, once a year. A law demands it, and a law is also called a statute.
+N005 · The first at the table is Mr Ganapathy. He comes from outside, a chartered accountant, once a year. A law demands it, and a law is also called a statute, so this is the statutory audit.
 
 > 1 C: "STATUTE = LAW → STATUTORY AUDIT: outside auditor, once a year"
 
@@ -44,7 +44,7 @@ N008 · The third one is hardly a guest any more. He sits with us every day and 
 
 > 1 C: "CONCURRENT AUDIT: along with the daily work"
 
-N009 · And the fourth one has only a calculator with her. Did we charge the right interest? The locker rent, the commission, the fees? She looks for income that has leaked away.
+N009 · And the fourth one has only a calculator with her. Did we charge the right interest? The locker rent, the commission, the fees? She looks for income that has leaked away, that is the revenue audit.
 
 > 1 C: "REVENUE AUDIT = INCOME LEAKAGE AUDIT: interest · commission · locker rent · charges"
 
@@ -70,7 +70,7 @@ N014 · And he collects it so carefully that a court can use it as evidence. Thi
 
 > 1 C: "→ EVIDENCE for a COURT"
 
-N015 · One past question had four statements on him. He gathers evidence for a court. He only checks whether the sums are right. He finds out where a picture is false. He avoids naming the person who did it.
+N015 · One past question had four statements on him. He gathers evidence for a court. He only checks whether the sums are right. He finds out where accounts have been falsified. He avoids naming the person who did it.
 
 > 1 C: "1 evidence for a court · 2 only arithmetic · 3 finds a false picture, fraud · 4 avoids naming the person"
 
@@ -338,7 +338,7 @@ N078 · Is bank audit done only to see whether rules are kept? Naushad says yes.
 
 > 1 C: ""Bank audit is ONLY to check compliance": right?" · H: 8 s
 
-N079 · No. It also looks at the truth of the accounts, at controls and at weak work.
+N079 · No. It also looks at the truth of the accounts, at controls, and at operational lapses.
 
 > 1 C: "NO: also true and fair view, controls, efficiency"
 

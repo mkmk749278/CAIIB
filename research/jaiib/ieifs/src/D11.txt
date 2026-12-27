@@ -25,13 +25,13 @@ After the thirtieth of June, twenty twenty-three. || 30 JUNE 2023
 Now the five new names. More than eighty past questions are about them, and most only ask, which country? || 5 rates, 5 places
 America has SOFR, the Secured Overnight Financing Rate. || USA: SOFR = SECURED OVERNIGHT FINANCING RATE
 Secured means that the lender gets security, and here it is the bonds of the American government. || Based on overnight loans against US TREASURY securities
-A committee with a similar name recommended it, the Alternative Reference Rates Committee. || Recommended by the ALTERNATIVE REFERENCE RATES COMMITTEE (ARRC)
+It was recommended by the Alternative Reference Rates Committee. || Recommended by the ALTERNATIVE REFERENCE RATES COMMITTEE (ARRC)
 Britain has SONIA, the Sterling Overnight Index Average. The letter S is for sterling, the British pound. || UNITED KINGDOM: SONIA = STERLING OVERNIGHT INDEX AVERAGE
 The euro countries have the euro short-term rate, called ESTR, and the European Central Bank publishes it. || EURO AREA: €STR = EURO SHORT-TERM RATE, by the EUROPEAN CENTRAL BANK
 Switzerland has SARON, the Swiss Average Rate Overnight. || SWITZERLAND: SARON = SWISS AVERAGE RATE OVERNIGHT
 And Japan has TONAR, the Tokyo Overnight Average Rate, T for Tokyo. || JAPAN: TONAR (Tokyo)
 Two of the five are secured, the American and the Swiss one. In the other three nobody gives security. || SECURED: SOFR, SARON · UNSECURED: SONIA, €STR, TONAR
-And between these two there is one difference. The Swiss rate comes only from deals among banks. || SARON: secured AND only between BANKS
+And between these two secured rates there is one difference: while the American rate covers broader market deals, the Swiss rate comes only from deals among banks. || SARON: secured AND only between BANKS
 Now a trap that made me laugh. The exam options once included SOFIA. That is a city, not an interest rate. || SOFIA: NOT a reference rate
 To which country does SONIA belong? || SONIA: which country? || 6
 To the United Kingdom. || UNITED KINGDOM
@@ -53,7 +53,7 @@ Modified MIFOR. || MODIFIED MIFOR (MMIFOR)
 Who publishes the reference rates in India? || Reference rates in India: published by? || 6
 FBIL. || FBIL
 ## How strong is the dollar?
-That covers interest rates. Now, on the news they often say the dollar index rose today, what is that? What is that? || US DOLLAR INDEX (USDX)
+That covers interest rates. Now, on the news they often say the dollar index rose today, what is that? || US DOLLAR INDEX (USDX)
 It compares the dollar with six other currencies at the same time. It began in nineteen seventy-three, at a hundred. || Dollar against 6 CURRENCIES · since 1973, base 100
 If it is at a hundred and four, the dollar is four per cent stronger than at the start. || 104 = 4% stronger than at the start
 The six are not equal. More than half of the weight is the euro, fifty-seven point six per cent. || EURO: 57.6%
@@ -62,7 +62,7 @@ The Canadian dollar has nine. The Swedish krona and the Swiss franc have about f
 Remember the order with their places. Europe, Japan, Britain, Canada, Sweden, Switzerland. || ORDER: EUR → JPY → GBP → CAD → SEK → CHF
 Who is missing? The Chinese yuan, the Indian rupee, and the Australian dollar. || NOT in it: CHINESE YUAN, INDIAN RUPEE, AUSTRALIAN DOLLAR
 The basket changed only once, in nineteen ninety-nine, when the euro replaced the old European currencies. || Changed ONCE: 1999, the EURO came in
-There are also future contracts on this index, and when they end, the six currencies are actually delivered, not just settled by paying the cash difference. || USDX FUTURES: PHYSICALLY settled in the 6 currencies
+People also trade forward-looking futures contracts on this index, and when those contracts end, the six currencies are actually delivered rather than simply paying the cash difference. || USDX FUTURES: PHYSICALLY settled in the 6 currencies
 Which currency has the largest weight in the dollar index? || Largest weight? || 6
 The euro. || EURO: 57.6%
 Yen, yuan, pound. Which one is not in the basket? || Yen · yuan · pound: NOT in the basket? || 6
@@ -73,7 +73,7 @@ Six. || 6
 Now for our last topic, how Indian companies raise money from foreign share investors. Imagine a software company from Bengaluru that wants money from American investors. But Americans do not want to open an account in Mumbai and pay in rupees. || American investors, Indian shares
 So a bank in America takes the Indian shares into safe keeping, and issues certificates for them, in dollars. This is an American depository receipt, A-D-R. || AMERICAN DEPOSITORY RECEIPT (ADR): certificate in DOLLARS, issued by a US BANK against foreign shares
 It can be bought and sold in New York like any American share. || Traded on US exchanges (NYSE, NASDAQ) or over the counter
-There are three levels. There are three levels. Level one trades privately between dealers, not on an exchange, with no new money. Level two is listed on an exchange, still with no new money. Level three is listed on an exchange and raises new money for the company. || LEVEL I: over the counter, NO new money · LEVEL III: listed, raises NEW money
+There are three levels. Level one trades privately between dealers, not on an exchange, with no new money. Level two is listed on an exchange, still with no new money. Level three is listed on an exchange and raises new money for the company. || LEVEL I: over the counter, NO new money · LEVEL III: listed, raises NEW money
 If the same is done for the rest of the world, it is a global depository receipt, G-D-R. Usually it is listed in London or Luxembourg. || GLOBAL DEPOSITORY RECEIPT (GDR): outside the USA, LONDON or LUXEMBOURG
 And turn it round. A foreign company wants money from Indian investors. Then it is an Indian depository receipt, I-D-R. || INDIAN DEPOSITORY RECEIPT (IDR): a FOREIGN company raises money in INDIA
 In India the rules for receipts abroad are in the Depository Receipts Scheme of twenty fourteen. || DEPOSITORY RECEIPTS SCHEME, 2014

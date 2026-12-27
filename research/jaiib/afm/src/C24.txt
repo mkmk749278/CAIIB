@@ -1,0 +1,143 @@
+# C24 · "Use it without owning it" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C8.1 to C8.10 (leasing: types, agreement, law, finance and operating lease, accounting, lease or buy).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Transfer of Property Act 1882, section 105; Indian Contract Act 1872, sections 148 to 171; CGST Act 2017, Schedule II; AS 19; Ind AS 116.
+- Story: Kuttalam and Tenkasi: Sankari, Stella, Kabir, Zakira, Ponnusamy, Thenmozhi, aunt Valliammai. Case: Nanganjiyar Bank, Vedasandur: Farook, Yamini.
+- Greeting / goodbye: fresh for C24.
+===
+## Opening
+Stella has three new sewing machines in her shop, and none of them is hers. Each month she pays two thousand rupees, and in return she may sew on them. || STELLA: 3 sewing machines · Rs 2,000 a month · not hers
+Sankari's aunt finds this strange. You pay, and in the end you have nothing? Stella laughs. I have the dresses, she says. || what counts: the USE
+This is leasing. Today we learn the two names that everybody mixes up, then the kinds of leases, above all the two that decide everything, and at the end we calculate. Lease or buy? || 1. WHO is who · 2. KINDS · 3. FINANCE or OPERATING · 4. BOOKS and LAW · 5. LEASE or BUY
+## Who is who
+The owner of the machine gives it to somebody else to use, for an agreed time, and gets rent for it. That is a lease. || LEASE = the right to USE an asset, for an agreed time, for RENT
+The owner is the lessor. The user is the lessee. || LESSOR = OWNER · LESSEE = USER
+How do you keep them apart? Lessee has a double e at the end, like employee. The employee works with the machine. || LESSEE, like EMPLOYEE: works with it
+The machine remains the property of the lessor. So Stella may not sell it or pledge it. || TITLE stays with the LESSOR · no selling, no pledging
+In a hire purchase that is different. There the machine becomes yours with the last instalment. || HIRE PURCHASE: OWNERSHIP passes with the last instalment
+The rent need not be the same each month. It may start small and grow, or rest in the months without work. || RENTALS: equal, stepped up, stepped down, seasonal
+Stella pays two thousand a month and sews. What is she, the lessor or the lessee? || STELLA uses and pays: LESSOR or LESSEE? || 7
+The lessee. || LESSEE
+And who is the owner? || OWNER = ? || 6
+The lessor. || LESSOR
+## Why not simply buy?
+Stella has a small till. If she buys, she must bring a part of the price from her own pocket. In a lease she brings nothing at the start. || 100% FINANCING, no margin money
+So her money stays free for cloth and thread, and her limit at the bank too. || WORKING CAPITAL and credit limits stay free
+And sewing machines grow old quickly. In three years there is a better one. Then she gives this one back. || protection against OBSOLESCENCE
+There is also a reason with tax. Somebody who makes no profit cannot use the depreciation. The owner can, and gives a part of the advantage back through a lower rent. || TAX: the LESSOR claims depreciation → lower RENT
+But do not believe that a lease is always cheap. Often it costs more than a loan. || not always CHEAPER than a loan
+A lessee need not bring money of his own for the machine. What do we call this advantage? || no margin money = ? % FINANCING || 7
+Hundred per cent financing. || 100% FINANCING
+## The two that decide everything
+Now to the most important pair. Imagine two people with a van. || two ways to use a VAN
+The first one rents it for eight years, and it will hardly live longer than that. He pays its whole price in the rents, he repairs it, and he cannot simply give it back. || 8 years, whole price, own repairs, no way out
+On paper he is not the owner. But in truth all risks and all joys of an owner are his. This is a finance lease. || FINANCE LEASE: substantially all RISKS and REWARDS → LESSEE
+The second one takes the van for six months, for the season. The rental firm repairs it, and afterwards it goes to the next customer. || 6 months, repairs by the owner, then the next customer
+Here the risks stay with the owner. This is an operating lease. || OPERATING LEASE: RISKS and REWARDS stay with the LESSOR
+So the paper looks at the substance, not at the paper of the title. Who carries the risks and rewards? || SUBSTANCE over FORM
+In a finance lease the lessor gets his full price back from this one customer. It is a full payout lease. || FINANCE LEASE = FULL PAYOUT, normally NOT cancellable, also called CAPITAL LEASE
+In an operating lease he does not. He needs several customers, one after the other. || OPERATING LEASE = NON-PAYOUT, often CANCELLABLE, several lessees
+How do you recognise a finance lease? The lease covers most of the life of the machine. Or the rents together are worth about its full price today. || signs: most of the ECONOMIC LIFE · PRESENT VALUE of rents ≈ FAIR VALUE
+Or it becomes yours at the end, or you may buy it for a song. Or it was built only for you. || or: OWNERSHIP passes · bargain purchase OPTION · specialised asset
+A laptop is rented for six months, and can be returned at any time. Finance or operating? || LAPTOP, 6 months, returnable: = ? || 8
+Operating. || OPERATING LEASE
+Who carries the risk that the machine becomes outdated, in a finance lease? || FINANCE LEASE: OBSOLESCENCE risk with ? || 7
+The lessee. || LESSEE
+And in one sentence, by what do we tell a finance lease from an operating lease? || FINANCE or OPERATING: what decides? || 9
+By who carries the risks and rewards of ownership. || RISKS and REWARDS of ownership
+## Wet, dry, and with three people
+Now let us look at the other kinds. The nicest pair comes from aeroplanes. Dry and wet. || AVIATION, SHIPPING: DRY and WET
+Dry means, you get only the aircraft. The crew, the repairs and the insurance are your business. || DRY LEASE: only the bare asset
+Wet means, the crew sits in it already. The owner also repairs it and insures it. So it costs more. || WET LEASE: + CREW, MAINTENANCE, INSURANCE by the LESSOR → costs more
+An aircraft costs so much that even the owner cannot pay it alone. He puts in twenty to forty per cent, and a lender gives the rest. || LEVERAGED LEASE: LESSOR 20 to 40% · LENDER 60 to 80%
+Then there are three people in the contract. The lessor, the lessee, and the lender. This is a leveraged lease. || THREE parties: LESSOR, LESSEE, LENDER
+The lender has the aircraft and the rents as security. If they are not enough, he cannot ask the lessor for more. || non-recourse, secured by ASSET and RENTALS
+And what if a company already owns a building, and needs cash? It sells the building, and rents it back on the same day. Sale and leaseback. || SALE AND LEASEBACK: sell your own asset, then rent it
+If both live in India, it is a domestic lease. If one sits abroad, a cross-border lease. || DOMESTIC · CROSS-BORDER
+Who bears the repairs in a wet lease? || WET LEASE: MAINTENANCE by ? || 6
+The lessor. || LESSOR
+How many parties are there in a leveraged lease? || LEVERAGED LEASE: how many PARTIES? || 6
+Three. || 3
+A statement says, in a dry lease the lessor runs the machine and insures it. Right or wrong? || DRY LEASE: lessor operates and insures: right? || 7
+Wrong. That is a wet lease. || WRONG: that is WET
+## What stands in the contract
+Now let us read Stella's sheet. Who the two are. Which machines exactly, with their numbers. How long, and how much rent. || PARTIES · ASSET with serial numbers · TERM · RENT
+Who repairs, who insures, who pays the tax. Whether she may pass them on. || MAINTENANCE, INSURANCE, TAXES, SUB-LEASING
+And what happens in the end. Return them, go on renting, or buy them. || at the END: RETURN · RENEW · PURCHASE
+Many contracts have two parts. A main time, in which the price is earned. And then a second one, with a small rent. || PRIMARY period · SECONDARY period
+If she leaves a finance lease early, she must normally pay the rest of the rents, at today's value. || early exit from a FINANCE LEASE → present value of the remaining RENTALS
+Such a contract binds both. It can be for a flat, a shop or a machine, and it is not only for companies. || legally BINDING · residential, commercial, equipment · NOT only for companies
+## The law
+Many look for an equipment leasing act. India has none. || no "Equipment Leasing Act" in India
+For machines, the Contract Act of eighteen seventy-two applies, with its rules on bailment. Bailment means, I give you a thing, and you give it back. || MOVABLE: INDIAN CONTRACT ACT, 1872 · BAILMENT, sections 148 to 171
+For land and houses, it is the Transfer of Property Act of eighteen eighty-two, section one hundred and five. || IMMOVABLE: TRANSFER OF PROPERTY ACT, 1882 · section 105
+If a house is leased for more than one year, the lease must be registered. || house, land over 1 YEAR → must be REGISTERED
+And the GST? Renting out a machine counts as a service. The rate is the same as if you had sold the thing. || GST: lease of goods = supply of SERVICES · same rate as the goods
+A business that rents may normally take this tax back as input tax credit. || INPUT TAX CREDIT for the business lessee
+Which act applies to the lease of a machine? || lease of a MACHINE: which ACT? || 8
+The Indian Contract Act. || INDIAN CONTRACT ACT, 1872
+## In whose books?
+Now we come to a question where two answers seem to fight. Take your time here. || in whose BOOKS is the asset?
+First the income tax. There the legal owner counts. So the lessor claims the depreciation, and the rents are his taxable income. || INCOME TAX: LESSOR claims DEPRECIATION · RENTALS are his income
+The lessee takes off the rent as an expense. || LESSEE: RENT is a deductible expense
+But in the accounts the substance counts. For small and unlisted companies, the old Accounting Standard nineteen applies. || AS 19: for companies without Ind AS
+With a finance lease, the lessee writes the machine into his own books as an asset, and what he owes as a liability. And he depreciates it. || AS 19, FINANCE LEASE: LESSEE books ASSET + LIABILITY, depreciates
+At which amount? At the fair value, or at the present value of the rents, whichever is lower. || at the LOWER of FAIR VALUE and PRESENT VALUE of minimum lease payments
+The lessor then has no machine in his books, only a claim to money. || LESSOR: a RECEIVABLE
+With an operating lease it is simple. The lessee only books the rent, and the machine stays in the books of the lessor. || AS 19, OPERATING LEASE: LESSEE only RENT · asset with the LESSOR
+Large and listed companies follow Ind AS one hundred and sixteen. For the lessee, it knows no two kinds any more. || IND AS 116: one model for the LESSEE
+He always books a right to use, called the right-of-use asset, and a lease liability. || RIGHT-OF-USE ASSET, ROU + LEASE LIABILITY
+There are two exceptions. Leases of up to twelve months, and things of low value. || EXCEPT: up to 12 MONTHS · LOW VALUE
+Only the lessor still divides them into finance and operating. || LESSOR: still FINANCE and OPERATING
+Under Ind AS one hundred and sixteen, a lessee's profit statement shows two costs in place of the rent. Which ones? || IND AS 116, LESSEE: rent becomes ? + ? || 10
+Depreciation, and interest. || DEPRECIATION + INTEREST
+In a finance lease, in whose books does the machine stand? || FINANCE LEASE: ASSET in the books of ? || 7
+In those of the lessee. || LESSEE
+And who claims the depreciation for income tax? || INCOME TAX: DEPRECIATION claimed by ? || 7
+The lessor. || LESSOR
+Which standard divides leases into finance and operating for both sides? || FINANCE and OPERATING for BOTH: which standard? || 8
+Accounting Standard nineteen. || AS 19
+## Lease or buy?
+Sankari's nephew needs a computer system for one lakh. He has already decided that he needs it. Now he only asks, how do I pay for it? || LEASE or BUY = a FINANCING decision
+So we compare what each way costs him, after tax, in today's money. || compare PRESENT VALUE of costs AFTER TAX
+Which rate do we use? A lease is as firm as a debt. So we take what debt costs after tax. || RATE = COST OF DEBT AFTER TAX, not WACC
+A loan costs ten per cent, and the tax is thirty per cent. So seven per cent. || 10 × 0.70 = 7%
+First way, lease. Sixty thousand of rent, at the end of each of two years. After tax that is forty-two thousand. || LEASE: 60,000 × 0.70 = Rs 42,000 a year
+Two years at seven per cent have together a factor of one point eight zero eight. Forty-two thousand times that is seventy-five thousand nine hundred and thirty-six. || 0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936
+Second way, buy. One lakh goes out. But fifty thousand of depreciation a year save tax, fifteen thousand each year. || BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year
+In today's money, twenty-seven thousand one hundred and twenty are saved. So buying costs him seventy-two thousand eight hundred and eighty. || 15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880
+Seventy-five thousand nine hundred and thirty-six for the lease, seventy-two thousand eight hundred and eighty for buying. What do you advise? || LEASE 75,936 · BUY 72,880: which? || 8
+Buy. It is about three thousand cheaper. || BUY: 3,056 less
+If the thing is still worth something at the end, that speaks for buying as well. The lessee gives it back, and gets nothing. || SALVAGE VALUE → a plus for BUYING
+The rent is thirty thousand a year, and the tax is twenty-five per cent. What does it cost after tax? || RENT 30,000 · TAX 25%: after TAX? || 10
+Twenty-two thousand five hundred. || 30,000 × 0.75 = Rs 22,500
+## Vedasandur, Nanganjiyar Bank
+Now let us test you in Vedasandur, among the spinning mills. At Nanganjiyar Bank, Yamini reads out leases, and Farook says what they are. || Nanganjiyar Bank, Vedasandur
+A mill takes a spinning frame for nine years. It lives for ten. The mill repairs it, and cannot give it back. Finance or operating? || FRAME: 9 of 10 years, own repairs, no return: = ? || 9
+A finance lease. || FINANCE LEASE
+The mill is small and follows Accounting Standard nineteen. Does it show the frame in its balance sheet? || AS 19: FRAME in the mill's BALANCE SHEET? || 8
+Yes, as an asset, with a liability against it. || YES: ASSET + LIABILITY
+Another mill sells its warehouse to a company, and rents it at once. What is this called? || sells its WAREHOUSE and rents it: = ? || 7
+Sale and leaseback. || SALE AND LEASEBACK
+A flower exporter hires a freight plane for a week, with two pilots. Which lease? || PLANE with 2 PILOTS: = ? || 6
+A wet lease. || WET LEASE
+## Five questions, the way the paper asks them
+Farook brushes cotton off his shirt, and here are five questions, the way the paper asks them. First. Who receives the lease rent? || 1. who RECEIVES the rent? || 6
+The lessor. || LESSOR
+Second. Finance lease. Can it normally be cancelled? || 2. FINANCE LEASE: cancellable? || 7
+No. || NO
+Third. In which lease does the lender give sixty to eighty per cent of the money? || 3. LENDER 60 to 80%: which LEASE? || 7
+In the leveraged lease. || LEVERAGED LEASE
+Fourth. Under Ind AS one hundred and sixteen, what does the lessee write down as an asset? || 4. IND AS 116: LESSEE's ASSET = ? || 8
+The right-of-use asset. || RIGHT-OF-USE ASSET
+Fifth. Lease or buy. At which rate do you discount? || 5. LEASE or BUY: RATE = ? || 8
+At the cost of debt after tax. || COST OF DEBT AFTER TAX
+## From memory
+Listen to Stella's machines for a moment, and then answer. || M: LESSOR owns · LESSEE uses → FINANCE: risks with the LESSEE, full payout, not cancellable · OPERATING: risks with the LESSOR → DRY bare · WET with crew · LEVERAGED 3 parties · SALE AND LEASEBACK → CONTRACT ACT / TRANSFER OF PROPERTY ACT → AS 19: two kinds · IND AS 116: right-of-use → LEASE or BUY: cost of debt after tax
+Three parties, crew on board, sold and rented back. Name the three leases. || 3 PARTIES · CREW on board · SOLD and rented back = ? || 11
+Leveraged lease, wet lease, sale and leaseback. || LEVERAGED · WET · SALE AND LEASEBACK
+And for whom did Ind AS one hundred and sixteen abolish the two kinds? || IND AS 116: one model for ? || 7
+Only for the lessee. || LESSEE
+Sankari walks home with two boxes of thread for Stella under her arm. Her machine is on its way, and the loan is signed. Yet in the evening she opens the drawer, and there are three hundred rupees in it. || in the drawer: Rs 300
+Full of jars, full of orders, and no cash. How can that be? || next: WORKING CAPITAL

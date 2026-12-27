@@ -18,7 +18,7 @@ On the second line, the entry that was made. Debit purchases, credit cash. || 2.
 Now compare the two. Is cash wrong? No, it was credited both times. So leave cash alone. || Compare: CASH is right → do not touch it
 Furniture is missing on the debit side, so debit it. Purchases have a debit too much, so credit them. || 3. MEND: Furniture Dr 3,000 → To Purchases 3,000
 That is the whole art. What should be, what is, and then the difference between them. || SHOULD BE → IS → MEND the difference
-Try it with a bigger one. Five thousand was paid for setting up a machine, and it was debited to wages. What is the entry that mends it? || Rs 5,000 for installing a machine, debited to WAGES: mend it? || 13
+Try it with a bigger one. Five thousand was paid for setting up a machine, and it was debited to wages. What is the rectifying entry? || Rs 5,000 for installing a machine, debited to WAGES: mend it? || 13
 Debit machinery, credit wages, five thousand. || Machinery Dr 5,000 → To Wages 5,000
 And why not credit cash? || Why not CASH? || 8
 Cash went out once, and it was credited once. || cash was already credited correctly
@@ -74,7 +74,7 @@ Look at the suspense account. Debit five hundred and forty, credit five hundred 
 A sale of ten thousand to Ashok and Sons was posted on their page as one thousand. What do you debit, what do you credit, and how much? || Ashok & Sons: 10,000 posted as 1,000: entry after the trial balance? || 13
 Debit Ashok and Sons nine thousand, credit suspense nine thousand. || Ashok & Sons Dr 9,000 → To Suspense 9,000
 ## Suspense, four quick ones
-Let us do the ones that come again and again. The sales book was overcast by two thousand. Sales have too much credit, so debit them. || Sales overcast 2,000 → Sales Dr 2,000 → To Suspense
+Let us do the ones that come again and again. The sales book was overcast by two thousand. Sales have too much credit, so debit sales and credit suspense for two thousand. || Sales overcast 2,000 → Sales Dr 2,000 → To Suspense
 And undercast by two thousand? Then it turns around. Debit suspense, credit sales. || Sales UNDERCAST 2,000 → Suspense Dr 2,000 → To Sales
 Purchases of two thousand five hundred were posted as five thousand two hundred, in the purchases account only. || Purchases 2,500 posted as 5,200, one side only
 What is the entry? || Entry? || 13
@@ -95,10 +95,10 @@ One more, and it is full of traps. The suspense account shows a debit of nine th
 Furniture for twelve thousand was debited to purchases. A sales return of four thousand eight hundred was never entered. And a discount of two thousand four hundred that we allowed to a customer is on his page, but not in the discount account. || Furniture 12,000 in PURCHASES · sales return 4,800 never entered · discount allowed 2,400 not in the DISCOUNT account
 Which of the three touches the suspense account? || Which one touches SUSPENSE? || 13
 Only the discount. The other two left the list in agreement. || only the DISCOUNT: one side missing
-So debit discount allowed, credit suspense, two thousand four hundred. How much is still in suspense? || Discount Allowed Dr 2,400 → To Suspense · left in suspense? || 9
+So debit discount allowed, credit suspense, two thousand four hundred. From the nine thousand six hundred debit balance, how much is still in suspense? || Discount Allowed Dr 2,400 → To Suspense · left in suspense? || 9
 Seven thousand two hundred, debit. More mistakes are still waiting. || 9,600 − 2,400 = Rs 7,200 Dr
 ## Where it stands
-If the year ends and the account is still open, it must stand somewhere. A debit balance goes to the assets, a credit balance to the liabilities. || Still open at year end: Dr → ASSETS side · Cr → LIABILITIES side
+If the year ends and the suspense account is still open, it must be shown in the balance sheet. A debit balance goes to the assets, a credit balance to the liabilities. || Still open at year end: Dr → ASSETS side · Cr → LIABILITIES side
 In a bank's balance sheet, each heading has a fixed schedule number. A suspense account with a debit balance goes under other assets, Schedule eleven. || BANK: Dr balance → Schedule 11, OTHER ASSETS
 With a credit balance, it is under other liabilities and provisions, Schedule five. || Cr balance → Schedule 5, OTHER LIABILITIES AND PROVISIONS
 Under which heading does a bank show a suspense account with a debit balance? || BANK, suspense Dr balance: heading? || 8
@@ -109,7 +109,7 @@ Twelve hundred of locks were sold to Rajesh, and Rakesh got the debit. Does Irfa
 No. Two accounts are wrong. Debit Rajesh, credit Rakesh. || NO: Rajesh Dr 1,200 → To Rakesh 1,200
 The trial balance is already made. Then he sees that the purchases book was undercast by eight hundred. What is the entry? || Purchases undercast 800, after the trial balance: entry? || 12
 Debit purchases, credit suspense. || Purchases Dr 800 → To Suspense 800
-The wages for a new drilling machine, nine hundred, are in the wages account. Entry? || Wages for installing a machine 900 in WAGES: entry? || 10
+The wages for a new drilling machine, nine hundred, are in the wages account. What is the rectifying entry? || Wages for installing a machine 900 in WAGES: entry? || 10
 Debit machinery, credit wages. || Machinery Dr 900 → To Wages 900
 Selvi's suspense account is now at zero. Does this prove that no error is left? || Suspense at ZERO: no error left? || 10
 No. Errors that never disturbed the list can still be there. || NO: two-sided errors may remain

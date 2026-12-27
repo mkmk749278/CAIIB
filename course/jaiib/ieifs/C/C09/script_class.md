@@ -124,7 +124,7 @@ N027 · Section nineteen.
 
 ## The rope round the banks
 
-N028 · Now whom does it hold? First the banks. A part of the deposits must lie with the Reserve Bank all the time, in cash. You know it, the Cash Reserve Ratio.
+N028 · Now, whom does the Reserve Bank regulate? First, the banks. A part of the deposits must lie with the Reserve Bank all the time, in cash. You know it, the Cash Reserve Ratio.
 
 > 1 C: "CASH RESERVE RATIO (CRR)"
 
@@ -178,7 +178,7 @@ N040 · In the nineties many of these took the savings of the people and vanishe
 
 > 1 C: "CHAPTER III-B, sharpened in 1997: NBFCs"
 
-N041 · Before it does its first business, such a company needs two things. A paper from the Reserve Bank, the certificate of registration, and enough money of its own.
+N041 · Before it does its first business, such a company needs two things. A certificate of registration from the Reserve Bank, and enough money of its own, called net owned fund.
 
 > 1 C: "SECTION 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND"
 
@@ -250,7 +250,7 @@ N057 · What must a bank show to get on it? At least five lakh rupees of capital
 
 > 1 C: "Needed: capital + reserves of at least Rs 5 LAKH · business not harmful to DEPOSITORS (Section 42(6))"
 
-N058 · Five lakh is a joke today. But so it stands in the law.
+N058 · Five lakh is a joke today, yet that is still what the law says.
 
 > 1 C: "Rs 5 lakh, since 1934"
 
@@ -274,7 +274,7 @@ N063 · The south has its five States with Chennai. The east goes from Bihar to 
 
 > 1 C: "SOUTHERN · EASTERN (Bihar, Bengal, Odisha, North-East) · NORTHERN (Delhi, Punjab, UP, Rajasthan)"
 
-N064 · Scheduled banks, or the areas of the local boards. What stands in the second schedule?
+N064 · Scheduled banks, or the areas of the local boards. Which one is listed in the second schedule?
 
 > 1 C: "Second Schedule: areas or banks?" · H: 6 s
 
@@ -346,7 +346,7 @@ N080 · No. First the certificate.
 
 > 1 C: "NO: certificate FIRST"
 
-N081 · And in which list do we stand as a scheduled bank?
+N081 · And in which schedule are we listed as a scheduled bank?
 
 > 1 C: "Scheduled banks: which Schedule?" · H: 6 s
 

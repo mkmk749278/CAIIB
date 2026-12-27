@@ -64,11 +64,11 @@ N013 · And if the market wants only seven? Then you divide by one point zero se
 
 > 1 C: "108 ÷ 1.07 = 100.93 · YTM below the coupon rate → PREMIUM, above 100"
 
-N014 · If both are the same, it costs just a hundred.
+N014 · If the market rate and the bond rate are the same, it costs just a hundred, trading at par.
 
 > 1 C: "YTM = coupon rate → 100 (PAR)"
 
-N015 · And what does not change? The fixed yearly interest, called the coupon, and the hundred rupees paid back at the end, called the face value. Anyone who keeps the bond to the end gets all of it.
+N015 · Even as the market price moves up and down, two things never change: the fixed yearly interest, called the coupon, and the hundred rupees paid back at the end, called the face value. Anyone who keeps the bond to the end gets all of it.
 
 > 1 C: "COUPON and FACE VALUE do not change"
 
@@ -208,7 +208,7 @@ N048 · So for a cheap bond the three are like steps. Coupon lowest, current yie
 
 > 1 C: "DISCOUNT bond: coupon rate < current yield < YTM"
 
-N049 · A bond of a thousand rupees pays eighty a year and costs nine hundred and fifty. What is the coupon rate?
+N049 · Take a bond with a face value of a thousand rupees that pays eighty a year and costs nine hundred and fifty. What is the coupon rate?
 
 > 1 C: "Face 1,000, coupon 80, price 950: coupon rate?" · H: 8 s
 
@@ -234,7 +234,7 @@ N054 · Macaulay asked, after how many years on average do I have my money back?
 
 > 1 C: "MACAULAY DURATION: average time to get the money back, in YEARS"
 
-N055 · To make it a number for the price, one more small step is needed. Divide it by one plus the yield for each payment period. That is the modified duration.
+N055 · To turn that time into a price-change number, take one small step: divide Macaulay duration by one plus the yield per payment period. That is the modified duration.
 
 > 1 C: "MODIFIED DURATION = Macaulay ÷ (1 + YTM ÷ k), k = payments a year"
 
@@ -330,7 +330,7 @@ N077 · The third, it has only three years.
 
 > 1 C: "C"
 
-N078 · The second costs a hundred and eight today. What is its current yield?
+N078 · The second bond, which pays nine, costs a hundred and eight today. What is its current yield?
 
 > 1 C: "B: coupon 9, price 108: current yield?" · H: 14 s
 

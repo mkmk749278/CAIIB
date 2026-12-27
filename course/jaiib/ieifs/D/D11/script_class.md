@@ -78,7 +78,7 @@ N016 · Secured means that the lender gets security, and here it is the bonds of
 
 > 1 C: "Based on overnight loans against US TREASURY securities"
 
-N017 · A committee with a similar name recommended it, the Alternative Reference Rates Committee.
+N017 · It was recommended by the Alternative Reference Rates Committee.
 
 > 1 C: "Recommended by the ALTERNATIVE REFERENCE RATES COMMITTEE (ARRC)"
 
@@ -102,7 +102,7 @@ N022 · Two of the five are secured, the American and the Swiss one. In the othe
 
 > 1 C: "SECURED: SOFR, SARON · UNSECURED: SONIA, €STR, TONAR"
 
-N023 · And between these two there is one difference. The Swiss rate comes only from deals among banks.
+N023 · And between these two secured rates there is one difference: while the American rate covers broader market deals, the Swiss rate comes only from deals among banks.
 
 > 1 C: "SARON: secured AND only between BANKS"
 
@@ -186,7 +186,7 @@ N042 · FBIL.
 
 ## How strong is the dollar?
 
-N043 · That covers interest rates. Now, on the news they often say the dollar index rose today, what is that? What is that?
+N043 · That covers interest rates. Now, on the news they often say the dollar index rose today, what is that?
 
 > 1 C: "US DOLLAR INDEX (USDX)"
 
@@ -222,7 +222,7 @@ N051 · The basket changed only once, in nineteen ninety-nine, when the euro rep
 
 > 1 C: "Changed ONCE: 1999, the EURO came in"
 
-N052 · There are also future contracts on this index, and when they end, the six currencies are actually delivered, not just settled by paying the cash difference.
+N052 · People also trade forward-looking futures contracts on this index, and when those contracts end, the six currencies are actually delivered rather than simply paying the cash difference.
 
 > 1 C: "USDX FUTURES: PHYSICALLY settled in the 6 currencies"
 
@@ -264,7 +264,7 @@ N061 · It can be bought and sold in New York like any American share.
 
 > 1 C: "Traded on US exchanges (NYSE, NASDAQ) or over the counter"
 
-N062 · There are three levels. There are three levels. Level one trades privately between dealers, not on an exchange, with no new money. Level two is listed on an exchange, still with no new money. Level three is listed on an exchange and raises new money for the company.
+N062 · There are three levels. Level one trades privately between dealers, not on an exchange, with no new money. Level two is listed on an exchange, still with no new money. Level three is listed on an exchange and raises new money for the company.
 
 > 1 C: "LEVEL I: over the counter, NO new money · LEVEL III: listed, raises NEW money"
 

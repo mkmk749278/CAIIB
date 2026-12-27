@@ -10,7 +10,7 @@
 Back again, and the bench is still warm. Ballu, five glasses, please, and one without sugar. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 His bank takes two lakh and not a rupee more, and it never lends. That is a payments bank. || BALLU: PAYMENTS BANK · up to Rs 2 LAKH · no loans
 And Saroj's bank belongs to its customers, because it is a co-operative bank. She has a share in it, and one vote. || SAROJ: CO-OPERATIVE BANK · members own it
-Between the two there is a third one, which lends mostly to small people. The small finance bank. Three banks, three rules, and at the end three strange words. || 1. Payments bank 2. Small finance bank 3. Co-operative bank 4. Strange words
+Between the two there is a third one, which lends mostly to small borrowers. The small finance bank. Three banks, three rules, and at the end three strange words. || 1. Payments bank 2. Small finance bank 3. Co-operative bank 4. Strange words
 ## Ballu's bank
 Ballu wants to send money home and pay by telephone. For that he does not need a large bank. So the payments bank was made. || PAYMENTS BANK: small savings and PAYMENTS
 It may take deposits that you can withdraw at any time. At the end of the day at most two lakh for one person. Before, it was one lakh. || DEMAND deposits only · at most Rs 2 LAKH per person at day end (old: 1 lakh)
@@ -46,7 +46,7 @@ Which of the two may lend, the payments bank or the small finance bank? || Payme
 The small finance bank. || SMALL FINANCE BANK
 ## Saroj's bank
 A co-operative bank is a society of people who help one another. Saroj has a share of a hundred rupees, and she votes like everybody else. || CO-OPERATIVE BANK: members · ONE MEMBER, ONE VOTE
-There are two families. In the city the urban co-operative banks. They know their quarter, the small shops and the savers. || URBAN CO-OPERATIVE BANKS: small borrowers, local
+There are two families. In the city the urban co-operative banks. They know their neighbourhood, the small shops and the savers. || URBAN CO-OPERATIVE BANKS: small borrowers, local
 Large business, foreign exchange and guarantees are rare there. That is a past question. || Rarely: wholesale banking · foreign exchange · non-fund business
 In the village, short-term credit uses a staircase of three steps. At the bottom is the village society, the primary agricultural credit society. || VILLAGE, short loans: 3 STEPS
 Above it sits the District Central Co-operative Bank, and at the top sits the State Co-operative Bank. || PRIMARY SOCIETY → DISTRICT CENTRAL → STATE CO-OPERATIVE BANK
@@ -55,11 +55,11 @@ Who regulates them? For everything that is banking, the Reserve Bank. It got mor
 This is true even if the bank works in several States. || MULTI-STATE bank: RBI too
 But the small society in the village is not a bank, and the Reserve Bank does not regulate it. || VILLAGE SOCIETY: NOT under the RBI
 Also, a director on a co-operative bank's board may now serve for ten years, up from eight earlier. || DIRECTORS: up to 10 YEARS (old: 8)
-And one surprise. Of all kinds of bank in India this is the most numerous. More than a thousand four hundred in the cities alone. || MOST NUMEROUS: co-operative banks, more than 1,400 urban ones
+And one surprise. Of all kinds of banks in India, this is the most numerous. More than a thousand four hundred in the cities alone. || MOST NUMEROUS: co-operative banks, more than 1,400 urban ones
 Can such a bank be a scheduled bank? Yes, if it is large. Deposits of more than a thousand crore for two years, and a good cushion of capital. || SCHEDULED: deposits above Rs 1,000 CRORE for 2 years (old: Rs 200 crore)
 Who supervises the banking of a co-operative bank that works in several States? || Multi-State co-operative bank: who supervises banking? || 7
 The Reserve Bank. || RBI
-How many steps has the short-term staircase in the village? || Short loans in the village: how many steps? || 6
+How many steps does the short-term staircase in the village have? || Short loans in the village: how many steps? || 6
 Three. || THREE
 Which kind of bank is the most numerous in India? || Most numerous kind of bank? || 6
 Co-operative banks. || CO-OPERATIVE BANKS
@@ -91,7 +91,7 @@ Third. Seventy-five per cent to the priority sectors. Is this still right for a 
 No, it is sixty. || NO: 60%
 Fourth. Which bank is at the top of the village staircase? || 4. Top of the 3 steps? || 7
 The State co-operative bank. || STATE CO-OPERATIVE BANK
-Fifth. How many votes has a member of a co-operative bank? || 5. Member: how many votes? || 6
+Fifth. How many votes does a member of a co-operative bank have? || 5. Member: how many votes? || 6
 One. || ONE
 ## From memory
 The lamp over the stall is on, and the bench must go in. What may a payments bank not do? || M: PAYMENTS BANK: 100 crore, 2 lakh per person, no loans, no credit card, 75% government securities → SMALL FINANCE BANK: 200 crore, 60% priority, 50% up to 25 lakh, 10% / 15% → CO-OPERATIVE: urban; village 3 steps, RBI supervises → SHADOW · NEO · FREE BANKING || 14

@@ -60,7 +60,7 @@ N012 · A company of its own needs a net owned fund of a hundred and fifty crore
 
 > 1 C: "SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)"
 
-N013 · Its capital must be at least fifteen per cent of its risk-weighted assets.
+N013 · Its capital must be at least fifteen per cent of its risk-weighted assets, that is, its holdings adjusted for how risky they are.
 
 > 1 C: "Capital ratio (CRAR): 15%"
 
@@ -134,7 +134,7 @@ N030 · And FEDAI, which sounds similar, is the association for foreign exchange
 
 > 1 C: "FEDAI: foreign exchange, 1958"
 
-N031 · Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin on company bonds.
+N031 · Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin, the credit spread, on company bonds.
 
 > 1 C: "Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA"
 
@@ -230,11 +230,11 @@ N053 · It must pay more than the government, because it can fail. This extra is
 
 > 1 C: "Yield = government yield + CREDIT SPREAD"
 
-N054 · So both move together. If the government must pay more, the company must pay more too.
+N054 · So both move together. If the government's interest rate, or yield, goes up, the company's yield goes up too.
 
 > 1 C: "Government and corporate yields: POSITIVE correlation"
 
-N055 · And if two traders deal in such a bond, they must report it to the exchange within fifteen minutes.
+N055 · To keep the market transparent, whenever two traders deal in such a corporate bond, they must report the trade to the stock exchange within fifteen minutes.
 
 > 1 C: "Trades reported within 15 MINUTES, to stock exchanges"
 
@@ -338,7 +338,7 @@ N079 · No.
 
 ## Silchar, Barak Valley Bank
 
-N080 · In Silchar it rains on the tea. A retired doctor wants to know everything at once, and at Barak Valley Bank Ananya sorts his questions. Dipankar reads the balance sheet of a dealer beside her.
+N080 · Now let us test these rules with a quick branch case. In Silchar it rains on the tea, and at Barak Valley Bank Ananya sorts a retired doctor's questions while Dipankar reads the balance sheet of a primary dealer beside her.
 
 > 1 C: "Barak Valley Bank, Silchar"
 

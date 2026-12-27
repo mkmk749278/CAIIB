@@ -176,7 +176,7 @@ N039 · Does a customer have a legal right to a new note for a burnt one?
 
 > 1 C: "Burnt note: a legal RIGHT to payment?" · H: 6 s
 
-N040 · No. It is a grace.
+N040 · No. It is only a matter of grace.
 
 > 1 C: "NO, only grace"
 
@@ -228,7 +228,7 @@ N051 · But an extension counter, for example in a college, is something else. I
 
 > 1 C: "EXTENSION COUNTER = an independent BANKING OUTLET"
 
-N052 · Then, whom do we serve? A branch looks first at its own streets and the villages just around it. That is its primary territory. What lies behind is the secondary one.
+N052 · Then, whom do we serve? A branch looks first at its own streets and the villages just around it. That is its primary territory. The wider area beyond that is its secondary territory.
 
 > 1 C: "PRIMARY territory: the branch's area and its immediate surroundings · SECONDARY: beyond"
 
@@ -240,7 +240,7 @@ N054 · On top comes a cushion of two and a half. So eleven and a half in all.
 
 > 1 C: "+ CAPITAL CONSERVATION BUFFER 2.5% = 11.5%"
 
-N055 · Of the nine, seven must be of the good kind, called Tier one, and in it five and a half of the best, the shares.
+N055 · Out of that nine per cent, seven per cent must be core capital called Tier one, and within Tier one, five and a half per cent must be pure equity shares.
 
 > 1 C: "TIER 1: 7% · COMMON EQUITY TIER 1 (CET1): 5.5%"
 
@@ -268,7 +268,7 @@ N061 · And who sits on our own board? At least fifty-one per cent of the direct
 
 > 1 C: "BANK'S BOARD: at least 51% with special knowledge or experience"
 
-N062 · A director who does not work there the whole day may stay for eight years in a row, and in a co-operative bank for ten.
+N062 · A non-executive director, who is not a whole-time employee, may serve for eight years in a row, and in a co-operative bank for ten.
 
 > 1 C: "Non-executive directors: 8 YEARS · co-operative banks 10"
 
@@ -310,7 +310,7 @@ N071 · A woman has burnt a note in the oven, and says, the law gives me a new o
 
 > 1 C: ""The law gives me a new note": right?" · H: 6 s
 
-N072 · No. She may get it, but only as a grace.
+N072 · No. She may get a new note, but only as a matter of grace.
 
 > 1 C: "NO, grace"
 

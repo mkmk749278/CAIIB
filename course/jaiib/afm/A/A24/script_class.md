@@ -100,7 +100,7 @@ N021 · One thousand eight hundred.
 
 > 1 C: "Rs 1,800"
 
-N022 · So fifty-eight thousand two hundred go to her account. The one thousand eight hundred are her cost. And the bill has left her.
+N022 · So fifty-eight thousand two hundred goes to her account. The one thousand eight hundred is her cost. And the bill has left her.
 
 > 1 C: "net: 60,000 − 1,800 = 58,200"
 
@@ -132,7 +132,7 @@ N029 · One lakh ninety-four thousand.
 
 > 1 C: "2,00,000 − 6,000 = Rs 1,94,000"
 
-N030 · A bill of ten thousand is discounted, and nine thousand eight hundred come in. What is the entry of the drawer?
+N030 · A bill of ten thousand is discounted, and nine thousand eight hundred comes in. What entry does the drawer pass?
 
 > 1 C: "Bill 10,000 · proceeds 9,800: drawer's entry?" · H: 12 s
 
@@ -154,7 +154,7 @@ N034 · And he, who receives it, debits bills receivable and credits Sankari.
 
 > 1 C: "ENDORSEE: Bills Receivable Dr → To Endorser"
 
-N035 · Or she gives it to the bank only for collection. She gets no money yet, and the bill is still hers. She only writes that it is no longer in the house.
+N035 · Or she gives it to the bank only for collection. She gets no money yet, and the bill is still hers. She only records that the bill is no longer with her.
 
 > 1 C: "SENT FOR COLLECTION: still hers, no money yet"
 
@@ -200,7 +200,7 @@ N045 · Only the credit changes. Ask, where was the bill, and who has lost the m
 
 > 1 C: "CREDIT: who has the bill, who lost the money?"
 
-N046 · Was it in her own drawer? Then credit bills receivable sixty thousand, and cash one hundred, because she paid the notary.
+N046 · Did she still hold it herself? Then credit bills receivable sixty thousand, and cash one hundred, because she paid the notary.
 
 > 1 C: "kept: To Bills Receivable 60,000 → To Cash 100"
 
@@ -208,7 +208,7 @@ N047 · Had she sold it to the bank? Then the bank takes everything back from he
 
 > 1 C: "discounted: To BANK 60,100"
 
-N048 · Had she given it to the salt merchant? Then she owes him again. Credit the salt merchant.
+N048 · Had she given it to the salt merchant? Then she owes him again. Credit the salt merchant with sixty thousand one hundred.
 
 > 1 C: "endorsed: To ENDORSEE 60,100"
 

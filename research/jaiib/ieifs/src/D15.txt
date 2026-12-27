@@ -60,8 +60,8 @@ We earn interest. They earn fees. The books say fund-based and fee-based. || FUN
 We deal mainly in debt. They help companies raise mostly shares, that is equity, and sometimes bonds too. || DEBT ↔ mainly EQUITY
 Our customers are Jamna Bai and Nisar. Theirs are companies, funds and governments. || EVERYBODY ↔ COMPANIES, institutions
 We must keep a part of our deposits with the Reserve Bank and in bonds. They have no deposits, so no C-R-R and no S-L-R. || CRR, SLR: only COMMERCIAL banks
-And our danger is that a loan is not repaid. Their danger is a false word in a prospectus. || Risk: BAD LOANS ↔ bad DUE DILIGENCE, lost name
-In short, we are asset-oriented, and they are management-oriented. || ASSET-ORIENTED ↔ MANAGEMENT-ORIENTED
+And our main risk is that a loan is not repaid. Their main risk is a false statement in a prospectus. || Risk: BAD LOANS ↔ bad DUE DILIGENCE, lost name
+In short, exam books say we are asset-oriented, focused on loans, while they are management-oriented, focused on managing issues and advice. || ASSET-ORIENTED ↔ MANAGEMENT-ORIENTED
 Now you. Somebody gives a personal loan for a wedding. Which kind of bank? || Personal loan: which bank? || 6
 A commercial bank. || COMMERCIAL
 Which kind of bank arranges a merger of two cement companies? || Arranges a merger: which bank? || 6
@@ -76,11 +76,11 @@ Now there are two categories. Category one may do everything. || CATEGORY I: ALL
 Category two may do everything except one thing. It may not manage a share issue on the main board, that is the large market for the big companies. || CATEGORY II: all EXCEPT equity issues on the MAIN BOARD
 It may still manage a small company's issue on the S-M-E platform, or a bond issue. || Category II may: SME issues, debt issues
 How much capital do they need? Category one, a net worth of fifty crore. Category two, ten crore. || NET WORTH: Category I Rs 50 CRORE · Category II Rs 10 CRORE
-A part of it must be quickly at hand. This is the liquid net worth, and it is a quarter each time. Twelve and a half crore, and two and a half. || LIQUID NET WORTH: Rs 12.5 CRORE · Rs 2.5 CRORE
+A part of it must be readily available as liquid net worth, and it is a quarter in each category: twelve and a half crore, and two and a half crore. || LIQUID NET WORTH: Rs 12.5 CRORE · Rs 2.5 CRORE
 The old figure was five crore. Many books still print it. || OLD: Rs 5 crore
 And firms that already had the licence get time to grow. For the first step, until the end of March twenty twenty-seven. || Existing firms: first step by 31 MARCH 2027
 They also need people. At least two with a professional degree, in finance, law, accounts or management. || At least 2 PROFESSIONALLY QUALIFIED people
-And the registration does not run out. It stays until SEBI suspends or cancels it. || REGISTRATION: PERMANENT, unless suspended or cancelled
+And the registration does not expire. It stays valid until SEBI suspends or cancels it. || REGISTRATION: PERMANENT, unless suspended or cancelled
 Some old questions speak of four categories. So here they are, once. || OLD RULES: 4 categories, until 1997
 Category one did everything, issue management too. Two could advise, underwrite and co-manage. Three could underwrite and advise. And four could only give advice, and needed no capital. || OLD: I = all · II = co-manager, underwriter, adviser · III = underwriter, adviser · IV = ADVISER only, NIL capital
 Two, three and four were abolished in nineteen ninety-seven, leaving only category one, until SEBI brought in the new two-category system in January twenty twenty-six. So if a question asks about today, the answer is two categories. || TODAY: only CATEGORY I and CATEGORY II
@@ -98,7 +98,7 @@ Her company wants to list on the main board. A firm called Delta offers to manag
 No. For the main board it must be category one. || NO: CATEGORY I
 Delta wants to move up to category one, and has a net worth of eighteen crore. How much is missing? || Net worth 18 crore: missing for Category I? || 9
 Thirty-two crore. || 50 − 18 = Rs 32 CRORE
-Of the eighteen, four crore are liquid. Is this enough for category two, where it is now? || Liquid 4 crore: enough for Category II? || 9
+Of the eighteen crore, four crore is liquid. Is this enough for category two, where it is now? || Liquid 4 crore: enough for Category II? || 9
 Yes, there two and a half are enough. || 2.5 crore needed: YES
 And whom does Nandini ask whether Delta is really registered? || Is Delta registered? Ask whom? || 7
 SEBI. || SEBI

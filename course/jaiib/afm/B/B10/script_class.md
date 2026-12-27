@@ -48,7 +48,7 @@ N009 · In the lower block there are only two. Non-current assets, and current a
 
 > 1 C: "II. ASSETS: (1) NON-CURRENT · (2) CURRENT"
 
-N010 · Do you see the order? What stays longest comes first. That is the order of permanence. We bankers turn it round, cash first, by liquidity.
+N010 · Do you see the order? What stays longest comes first. That is the order of permanence. We bankers reverse this order and put cash first, by liquidity.
 
 > 1 C: "COMPANY: order of PERMANENCE ↔ BANK: order of LIQUIDITY, cash first"
 
@@ -128,7 +128,7 @@ N028 · Ponnusamy pulls out the first drawer. Things that you can touch and that
 
 > 1 C: "PROPERTY, PLANT AND EQUIPMENT: land · buildings · machines · vehicles · furniture"
 
-N029 · Until twenty twenty-one this line was called tangible assets.
+N029 · Today this line is called property, plant and equipment; until twenty twenty-one it was called tangible assets.
 
 > 1 C: "old name, until 2021: TANGIBLE ASSETS"
 
@@ -160,7 +160,7 @@ N036 · Now the lower drawer. Goods, that is inventories. Customers who have not
 
 > 1 C: "CURRENT ASSETS: INVENTORIES · TRADE RECEIVABLES (with bills receivable)"
 
-N037 · Short investments, short loans that we gave. And cash.
+N037 · Short-term investments, short-term loans that we gave, and cash and cash equivalents.
 
 > 1 C: "CURRENT INVESTMENTS · CASH AND CASH EQUIVALENTS · SHORT-TERM LOANS AND ADVANCES"
 
@@ -232,7 +232,7 @@ N053 · Some things stay outside. A customer sues the company for ten lakh, and 
 
 > 1 C: "a CLAIM not accepted as a debt"
 
-N054 · It is not added up anywhere. It is told in the notes. A contingent liability.
+N054 · It is not added to the balance sheet total. It is shown in the notes as a contingent liability.
 
 > 1 C: "CONTINGENT LIABILITY → NOTES TO ACCOUNTS only"
 
@@ -240,7 +240,7 @@ N055 · A funny one belongs here. The company holds shares of another company, a
 
 > 1 C: "PARTLY PAID INVESTMENT: paid 7 of 10"
 
-N056 · The seven are an investment. And the other three?
+N056 · The seven rupees is an investment. And what about the other three rupees?
 
 > 1 C: "paid 7 → INVESTMENTS · unpaid 3 → ?" · H: 8 s
 
@@ -270,7 +270,7 @@ N062 · But a finance company lives from interest. For it, interest is revenue f
 
 > 1 C: "FINANCE COMPANY: interest = REVENUE FROM OPERATIONS"
 
-N063 · Then the costs. Wages, provident fund, stock options for the staff, their canteen. All of that is one line.
+N063 · Then come the expenses. Wages, provident fund, staff stock options, and canteen costs all sit under one line called employee benefit expenses.
 
 > 1 C: "EMPLOYEE BENEFITS EXPENSE: wages · provident fund · ESOP · staff welfare"
 

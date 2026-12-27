@@ -15,6 +15,7 @@ Zubeda also wants to know whom she must ask for permission. She thinks, RBI. She
 RBI looks after the money when it comes in from Hamburg. But what may be sold abroad and what may not, and who gets help, is decided somewhere else. || RBI: the foreign MONEY
 Trade belongs to the Ministry of Commerce and Industry. And in this ministry there is one office for foreign trade, with a long name, the Directorate General of Foreign Trade. DGFT. || TRADE: MINISTRY OF COMMERCE AND INDUSTRY → DGFT = DIRECTORATE GENERAL OF FOREIGN TRADE
 This office gives Zubeda her importer-exporter code, the IEC, and it also writes the rule book, the Foreign Trade Policy. || DGFT runs the FOREIGN TRADE POLICY (FTP)
+It also runs the help for new exporters, which we meet at the end. || DGFT, Ministry of COMMERCE: IEC, Foreign Trade Policy, Niryat Bandhu
 So remember the turmeric goes through DGFT, and the euro goes through the bank under RBI's rules. || Goods: DGFT · money: bank, RBI
 Who runs the Foreign Trade Policy, the finance ministry, RBI, or the commerce ministry through DGFT? || Finance ministry, RBI, or commerce ministry? || 6
 The Ministry of Commerce, through DGFT. || MINISTRY OF COMMERCE AND INDUSTRY, through DGFT
@@ -33,6 +34,7 @@ Now to Zubeda's leaflet. It comes from the policy for the years twenty fifteen t
 Before that there were many small rewards for exporters, and nobody understood them any more. They were put together into two. One for goods, and one for services. || Many small schemes → TWO
 MEIS is for goods, because M stands for merchandise. And SEIS, with an S, is for services. || MEIS = MERCHANDISE EXPORTS FROM INDIA SCHEME · SEIS = SERVICES EXPORTS FROM INDIA SCHEME
 How did it work? If Zubeda had sold turmeric for one lakh rupees at that time, she would have got a paper worth perhaps three thousand. No cash. A paper called a duty credit scrip, with which you can pay customs duty. || MEIS: a DUTY CREDIT SCRIP, usually 2% to 5% of the export value (FOB)
+As a rule it was two to five per cent of the value of the goods, and only for money that had really come in. || MEIS: 2 to 5% of the REALISED export value (FOB)
 But Zubeda does not import anything, so what does she do with it? She sells it to someone who does. That was allowed. || The scrip could be SOLD to another importer
 For services the reward was counted on what is left in foreign money. A hotel earns dollars from its guests, but it also spends dollars for wine from France. Only the difference counts, net, not gross. || SEIS: 3% or 5% of NET foreign exchange earned
 To cut down paperwork during those same years, the rules reduced the required documents to just three for an exporter and three for an importer. || Compulsory documents: 3 for EXPORT and 3 for IMPORT
@@ -62,6 +64,7 @@ Remission. Collaboration. Ease of doing business. Emerging areas. || 1. REMISSIO
 ## Someone who holds her hand
 Zubeda says, that is all very well. But I do not even know what a bill of lading is. Who tells me such things? || Who teaches a beginner?
 For this there is Niryat Bandhu. Niryat is export, and bandhu is a brother, a friend. It is for people who send something abroad for the first time. || NIRYAT BANDHU = "friend of exports", by DGFT
+The office for foreign trade, DGFT, runs it. And it fits the pillar of collaboration, with the districts as export hubs. || NIRYAT BANDHU: run by DGFT · pillar COLLABORATION, districts as EXPORT HUBS
 They explain the papers to her, they train her, they answer her questions, and show her how to sell on the internet. || Mentoring · counselling · training · help with documents and e-commerce
 What it does not do is asked most of all. It gives no money. Not for the ship, not for the lorry, not for anything. || It gives NO money: no subsidy for freight or logistics
 Mythili writes on a yellow bag, a friend gives advice, not money. She is a little proud of that. || A friend gives ADVICE, not money

@@ -20,7 +20,7 @@ Who regulates them? The Reserve Bank, not SEBI. || REGULATOR: RBI, not SEBI
 There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's size-and-risk grouping called the layer rules, they always sit in the middle layer. || STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER
 And some are a department in a bank. || BANK primary dealer: a DEPARTMENT of a bank
 A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)
-Its capital must be at least fifteen per cent of its risk-weighted assets. || Capital ratio (CRAR): 15%
+Its capital must be at least fifteen per cent of its risk-weighted assets, that is, its holdings adjusted for how risky they are. || Capital ratio (CRAR): 15%
 And at least half of all that it invests must be in government bonds, on every single day. || At least 50% of investments in GOVERNMENT SECURITIES, at any time
 A bank needs more. A net owned fund of a thousand crore, a capital ratio of nine per cent, net bad loans under three per cent, and three years of profit. || BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS
 The final approval comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank. || Final permission: INTERNAL DEBT MANAGEMENT DEPARTMENT (IDMD), RBI
@@ -39,7 +39,7 @@ It is a club of banks, dealers, insurers and public institutions. It started on 
 It prepares standard contract formats and market practices that members agree to follow. But it is not a government body, and it cannot punish by law. || Voluntary, SELF-REGULATORY · NOT a statutory regulator
 Two questions about dates. FIMMDA is older than FEMA, the foreign exchange act, by one year. || FIMMDA 1998 → FEMA 1999
 And FEDAI, which sounds similar, is the association for foreign exchange dealers, and it is forty years older than FIMMDA. || FEDAI: foreign exchange, 1958
-Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin on company bonds. || Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA
+Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin, the credit spread, on company bonds. || Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA
 Is FIMMDA a regulator by law, like SEBI? || FIMMDA: regulator by law? || 6
 No, it is an association. || NO: SELF-REGULATORY ASSOCIATION
 Which one is older, FIMMDA or FEMA? || Older: FIMMDA or FEMA? || 6
@@ -64,8 +64,8 @@ The company bond. || CORPORATE BOND
 ## Bonds from companies
 A company can borrow from a bank. But it can also write a bond, and an insurer or a pension fund buys it. That is a corporate bond, or a debenture. || CORPORATE BOND / DEBENTURE: long-term loan straight from investors
 It must pay more than the government, because it can fail. This extra is the credit spread. || Yield = government yield + CREDIT SPREAD
-So both move together. If the government must pay more, the company must pay more too. || Government and corporate yields: POSITIVE correlation
-And if two traders deal in such a bond, they must report it to the exchange within fifteen minutes. || Trades reported within 15 MINUTES, to stock exchanges
+So both move together. If the government's interest rate, or yield, goes up, the company's yield goes up too. || Government and corporate yields: POSITIVE correlation
+To keep the market transparent, whenever two traders deal in such a corporate bond, they must report the trade to the stock exchange within fifteen minutes. || Trades reported within 15 MINUTES, to stock exchanges
 May a primary dealer buy them? Yes, with two conditions. First, the bond must have a credit rating. || PRIMARY DEALER: only RATED bonds
 And out of its non-government bond holdings, at most ten per cent may be in bonds that are not listed. || UNLISTED: up to 10% of its non-government bonds
 Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to stay for three years, and some limits did not count for them. || VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits
@@ -92,7 +92,7 @@ A hundred and fifty per cent, one thousand two hundred crore. || 150% × 800 = R
 May it lend to another company in this way? || SPD lends by ICD? || 6
 No. || NO
 ## Silchar, Barak Valley Bank
-In Silchar it rains on the tea. A retired doctor wants to know everything at once, and at Barak Valley Bank Ananya sorts his questions. Dipankar reads the balance sheet of a dealer beside her. || Barak Valley Bank, Silchar
+Now let us test these rules with a quick branch case. In Silchar it rains on the tea, and at Barak Valley Bank Ananya sorts a retired doctor's questions while Dipankar reads the balance sheet of a primary dealer beside her. || Barak Valley Bank, Silchar
 The doctor asks, can I buy the bond of a tea company in my new account at the Reserve Bank? || Retail Direct: bond of a tea company? || 7
 No. Only government papers and gold bonds. || NO
 And how many people can he name to get it after him? || Nominees: up to? || 6

@@ -29,7 +29,10 @@ Ten, that the gap between rich and poor gets smaller. Eleven, a good town. Twelv
 Now she looks out of the window. Climate in the sky is thirteen, life in the water is fourteen, and life on land is fifteen. || 13 CLIMATE ACTION · 14 LIFE BELOW WATER · 15 LIFE ON LAND
 And in the evening she wants to sleep in peace. Sixteen, peace and justice. And because nobody can do all this alone, seventeen, partnerships. || 16 PEACE, JUSTICE · 17 PARTNERSHIPS
 If you cannot keep all of them, keep three. One is poverty, thirteen is climate, seventeen is partnership. These are asked most. || Most asked: 1 · 13 · 17
+In India, NITI Aayog keeps the score for the seventeen goals, with its own index. || SDG INDIA INDEX: by NITI AAYOG
+And if an option offers you financial inclusion for all, or wealth creation, as a goal of its own, it is not on the list. || NOT an SDG: "financial inclusion and wealth creation", "monopoly in industry"
 Once there was a question about a competition for students, to replace plastic that is used only once. It belongs to twelve. || PLASTIC HACKATHON 2021: India free of single-use plastic → goal 12
+It was called the Plastic Hackathon, in twenty twenty-one. In the next year India forbade many such plastic things. || PLASTIC HACKATHON 2021 → goal 12 · SINGLE-USE PLASTIC banned 2022
 Which number does climate action have, and which one do partnerships have? || Climate action? Partnerships? || 7
 Thirteen, and seventeen. || 13 · 17
 And how many goals and targets are there in all? || How many goals and targets? || 6
@@ -43,6 +46,7 @@ Since then they have met nearly each year. This meeting is called COP, the Confe
 In Kyoto, in nineteen ninety-seven, only the rich countries promised to burn less. And in Paris, in twenty fifteen, all of them promised something. || KYOTO, 1997: targets for RICH countries · PARIS, 2015 (COP21): ALL countries
 Is that fair, that India must do the same as America? India said, no. We all have the duty, but not all the same part of it. The one who laid most of the blankets must lift more. || COMMON BUT DIFFERENTIATED RESPONSIBILITIES (CBDR)
 This stands in the agreement. So a statement that all countries have the same limit is wrong. || NOT the same limit for all
+In the paper it is called common but differentiated responsibilities. || COMMON BUT DIFFERENTIATED RESPONSIBILITIES, CBDR
 Kyoto and Paris. In which of them did only the rich countries make a promise? || Only rich countries: Kyoto or Paris? || 6
 In Kyoto. || KYOTO
 ## What Paris says
@@ -50,9 +54,14 @@ Paris has three figures, and then you have it. The earth must not warm by two de
 Each country writes its own promise. After five years it writes a new one, and this must be stronger than the old one. || NATIONALLY DETERMINED CONTRIBUTIONS (NDCs): new every 5 YEARS, each stronger than the last
 If a country has saved more than it promised, it can sell the rest to another one. This is carbon trading, and it is written in article six. || ARTICLE 6: countries may trade carbon savings
 And how much is needed for one and a half degrees? By twenty thirty, the world would have to cut its carbon output by almost half compared to twenty ten. || For 1.5°C: CO2 down 45% by 2030, against 2010
+To be exact, forty-five per cent. || −45% by 2030, compared to 2010
 After that came the meeting in Glasgow, in twenty twenty-one. The goal there was that in the middle of the century, nothing more is added to the blanket. || COP26, GLASGOW, 2021: net zero for the world by mid-century (2050) · protect people · finance · work together
 Net zero for the world by twenty fifty. India said for itself, by twenty seventy. || India: NET ZERO by 2070
+That was one of five promises, which India called Panchamrit. || INDIA: PANCHAMRIT, 5 promises · net zero 2070
+Glasgow had three more goals. Protect people and their homes from storms and floods. Bring money for the climate. And work together. || COP26: net zero 2050 · ADAPT, protect communities from storms · CLIMATE FINANCE · work TOGETHER
+Which part of the economy must change most for net zero? Energy, because most of the smoke comes from there. || net zero: first the ENERGY sector
 And in Glasgow, India and Britain also started the solar grid that you know from the bridge. It is called One Sun, One World, One Grid, or OSOWOG for short. || OSOWOG = ONE SUN ONE WORLD ONE GRID · with the UK at COP26 · solar power across borders
+The idea is simple. The sun always shines somewhere. So the power lines of many countries are joined, and solar power flows day and night. || OSOWOG: join the GRIDS of many countries → SOLAR power round the clock
 A country made its Paris promise in twenty twenty. By when must it make a new one, and may it promise less? || A promise from 2020: when is the next? May it be weaker? || 8
 By twenty twenty-five, and it must be stronger. || Every 5 years · always stronger
 ## Money that looks at the smoke
@@ -62,6 +71,7 @@ Nature is the E, environmental. People are the S, social. And the third one is G
 Governance. How a company is led, honestly or not. || G = GOVERNANCE
 ESG, then. In the exam, green and growth often appear as trick options. Neither of them is right. || ESG: NOT "green", NOT "growth"
 And anyone who picks companies using these ESG checks is called a socially responsible investor. || SOCIALLY RESPONSIBLE INVESTORS use ESG to choose
+And good governance thinks of the owners in the long run, not only of the profit of this quarter. || GOVERNANCE: LONG-TERM shareholders, not short-term
 A company that needs money for something clean can issue a green bond. Investors lend it money just like in a normal bond, but the company may spend that money only on green projects. || GREEN DEBT SECURITIES (SEBI): money only for green projects
 And green is not only sun and wind. Clean water belongs to it, waste, forest, farming that protects the soil, and protection against floods. || Renewable energy · WATER and WASTE · FORESTRY, land use, farming · ADAPTATION · biodiversity
 Mythili thinks about the new kiln. Half the coal, half the smoke. She writes in the margin, seven, and thirteen. Do you know why? || The new kiln: goals 7 and 13. Why? || 8

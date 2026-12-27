@@ -29,8 +29,10 @@ Fourteen. || 14 DAYS
 ## Who may, and how much
 Now who may play? Banks of nearly every kind, small finance banks, rural banks, co-operative banks, and the primary dealers, who trade in government bonds. || CALL and NOTICE: banks, small finance banks, RRBs, payments banks, CO-OPERATIVE BANKS, PRIMARY DEALERS: borrow and lend
 A finance company may not, for one night or fourteen days. Nor a mutual fund, nor a factory. || NOT in call and notice: NBFCs · mutual funds · companies
+Nor a local area bank. It is left out of call and notice money. || CALL and NOTICE: no NBFC, no mutual fund, no company, no LOCAL AREA BANK
 But since the thirtieth of November, twenty twenty-six, there are new directions. In term money the larger finance companies may now borrow and lend. || NEW, 30 November 2026: TERM MONEY open to larger NBFCs and to all India financial institutions
 In term money, regular companies may lend but not borrow, and payments banks may only borrow. || TERM MONEY: COMPANIES only LEND · PAYMENTS BANKS only BORROW
+And the big all-India institutions, such as NABARD and SIDBI, may now do both in term money. || TERM MONEY: ALL-INDIA FINANCIAL INSTITUTIONS borrow and lend
 In an old paper the answer is, finance companies are not allowed at all. Read whether it says call or term. || Read the question: CALL or TERM?
 Once a term money deal is made, it can be exited only after fourteen days. || Term deal: may end only after 14 DAYS
 Because all this is without security, there are limits. Think, what could a bank lose? So the limit depends on its own capital. || LIMITS on borrowing
@@ -39,6 +41,7 @@ A co-operative bank gets much less, two per cent of its deposits of last March. 
 A primary dealer may borrow up to two hundred and twenty-five per cent of its net owned fund. || PRIMARY DEALER: 225% of NET OWNED FUND
 And a finance company in term money, up to two hundred per cent of its net owned fund. || NBFC in term money: 200% of NET OWNED FUND
 For banks in term money their own board sets the limit. || BANKS in term money: limit by their own BOARD
+The interest itself nobody fixes. The market makes it. || MONEY MARKET rates: decided by the MARKET
 A co-operative bank has deposits of eight hundred crore. How much may it borrow here? || Co-operative bank, deposits 800 crore: borrow up to? || 12
 Two per cent, sixteen crore. || 2% × 800 = Rs 16 CRORE
 Our bank has capital funds of four hundred crore. How much on one single day at most? || Capital funds 400 crore: on one day? || 14
@@ -53,6 +56,7 @@ For the other side, which buys first and gives back later, it is a reverse repo.
 An outright sale is permanent, whereas a repo is not. || NOT an outright sale
 How long may it run? From one day to one year. || 1 DAY to 1 YEAR
 And with which papers? Government bonds, listed company bonds, commercial paper and certificates of deposit. Since last November the bonds of cities, too. || GOVERNMENT SECURITIES · LISTED CORPORATE BONDS · CP, CD · DEBT ETFs · MUNICIPAL BONDS (new)
+Units of debt funds that are traded on the exchange, the debt E-T-Fs, may be used too. || also DEBT ETFs
 The lender is careful. For a bond worth a hundred it does not give a hundred. What it holds back is the haircut. || HAIRCUT: the lender gives less than the paper is worth
 At least two per cent for company bonds, and one and a half for commercial paper and certificates of deposit. || At least 2%: listed CORPORATE BONDS · 1.5%: CP and CD
 With government bonds she can trade till four o'clock, with the others till five. || GOVERNMENT SECURITIES: 9 to 4 · others: 9 to 5
@@ -84,8 +88,10 @@ The rate was the repo rate, and it stayed fixed to the end. The interest was add
 The smallest offer was one crore. || Smallest bid: Rs 1 CRORE
 The pledged bonds had to mature on or after the loan's end date. Still, a bank could swap them for other eligible bonds in between as often as it liked. || Security: at least as long as the loan · may be EXCHANGED any number of times
 And their value was checked every three months. || Valued QUARTERLY
+For that the prices of FBIL were used, the company that publishes the benchmark prices. || valued QUARTERLY at FBIL prices
 Then came the pandemic, and companies got no money. In March the Reserve Bank lent again, but with a condition. Use it for company bonds and commercial paper. || MARCH 2020: money ONLY for company bonds, CP
 That is the targeted long-term repo operation, TLTRO. The first letter says it, targeted. || TLTRO = TARGETED LONG-TERM REPO OPERATION
+The company bonds had to have a good rating, investment grade. And here too the smallest bid was one crore. || TLTRO: INVESTMENT-GRADE bonds, CP, debentures · minimum bid Rs 1 CRORE
 One lakh crore in four parts, for up to three years. Its rate moved with the repo rate. || Rs 1 LAKH CRORE in 4 parts · up to 3 YEARS · rate linked to the repo rate
 In April there was a second round for finance companies. At least half of it had to go to the small and middle ones, and to microfinance. || TLTRO 2.0 (April 2020): for NBFCs · at least 50% to SMALL and MID-SIZED ones and MFIs
 Around the same time, State governments also received help through larger ways and means advances. || + higher WAYS AND MEANS ADVANCES for States

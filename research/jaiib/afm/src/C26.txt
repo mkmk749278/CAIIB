@@ -1,0 +1,124 @@
+# C26 · "Short money without a bank" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C9.8 to C9.13 (public deposits, inter-corporate deposits, loans of institutions, rights debentures, commercial paper, factoring, forfaiting, TReDS).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Companies Act 2013, sections 73 to 76 and 186; Companies (Acceptance of Deposits) Rules 2014; RBI Commercial Paper and Non-Convertible Debentures Directions 2024 (in force 1 April 2024); TReDS under the Payment and Settlement Systems Act 2007.
+- Story: Tenkasi and Kuttalam: Arul, Sankari, Ponnusamy, Thenmozhi, aunt Valliammai, Isakki. Case: Marudaiyar Bank, Perambalur: Selvanayaki, George.
+- Greeting / goodbye: fresh for C26.
+===
+## Opening
+Arul puts a photo of a paper on the table. It says only that his cement company will pay five crore in ninety days. No house as security, no machine, only a promise. || "We will pay Rs 5 CRORE in 90 DAYS"
+And for this paper somebody gave the company four crore and ninety lakh. Sankari's aunt shakes her head. For a mere paper? || received: Rs 4.90 CRORE
+For a mere paper, but not for everybody. Today we see six ways to get short money without a cash credit. The paper asks mostly about this one, and about factoring. || 1. PUBLIC DEPOSITS · 2. INTER-CORPORATE DEPOSITS · 3. INSTITUTIONS, DEBENTURES · 4. COMMERCIAL PAPER · 5. FACTORING · 6. FORFAITING, TREDS
+## Deposits from the public
+Aunt Valliammai once put twenty thousand into a company, not into a bank. It paid one per cent more. This is a public deposit. || PUBLIC DEPOSIT: a COMPANY takes money from the public
+For the company it is simple. It pledges nothing, and nobody gets a vote. || for the company: no MORTGAGE, no new VOTES
+For the aunt it is a risk. If the company fails, no deposit insurance pays. That covers only banks. || usually UNSECURED · no DEPOSIT INSURANCE (DICGC covers banks only)
+So there are rules, in the Companies Act of twenty thirteen, sections seventy-three to seventy-six. Such a deposit runs from six months to thirty-six months. || COMPANIES ACT, 2013, sections 73 to 76 · 6 to 36 MONTHS
+A small part may be shorter, from three months. || exception: from 3 MONTHS, up to 10% of capital and free reserves
+What is the longest time for a public deposit with a company? || PUBLIC DEPOSIT: at most ? || 7
+Thirty-six months. || 36 MONTHS
+## From company to company
+Sometimes a company has too much cash, and another one too little. So the first one lends to the second, directly, without a bank. This is an inter-corporate deposit, ICD. || ICD = INTER-CORPORATE DEPOSIT: COMPANY lends to COMPANY
+It is quick, with little paper. The rate is a matter of talking. And there is no market for it that has fixed rules. || simple · RATE negotiable · no organised market
+But it is unsecured. So it costs more than a commercial paper. || UNSECURED → a higher RATE
+There are three kinds. Call deposits, which can be called back with one day's notice. Three months, the most common. And six months. || CALL (1 day's notice) · 3 MONTHS, most common · 6 MONTHS
+How much may a company lend like this? There is a ceiling in section one hundred and eighty-six. Above it, the shareholders must agree by a special resolution. || COMPANIES ACT, section 186: ceiling · above it → SPECIAL RESOLUTION
+The ceiling is sixty per cent of capital, free reserves and premium together. Or all of the free reserves and premium. Whichever is higher. || 60% of (CAPITAL + FREE RESERVES + PREMIUM) or 100% of (FREE RESERVES + PREMIUM), the HIGHER
+Simple to get, flexible rate, unstructured market, secured. Which of these is wrong for an inter-corporate deposit? || ICD: SIMPLE, FLEXIBLE rate, UNSTRUCTURED, SECURED: which is wrong? || 9
+Secured. It is unsecured. || "SECURED" is wrong
+## Two more sources
+Now let us look at the special institutions of the country, such as SIDBI for the small firms and EXIM Bank for exports. They do not only give long loans. || SIDBI, EXIM BANK, NABARD and NBFCs: also SHORT-TERM loans
+They also bridge six or twelve months. But they have no account with a cheque book, as a bank has. It is a loan with a fixed time. || 6 to 12 MONTHS, a FIXED loan, no running account
+And a company can ask its own shareholders. It offers them debentures first, in proportion to their shares. These are rights debentures. || RIGHTS DEBENTURES: offered first to EXISTING SHAREHOLDERS
+That is long money for the permanent part of the working capital. The current ratio gets better, and the votes stay as they are. || long-term money → NET WORKING CAPITAL up, no loss of CONTROL
+And the interest lowers the tax, unlike a dividend. || INTEREST is tax-deductible
+To whom are rights debentures offered first? || RIGHTS DEBENTURES: first to whom? || 7
+To the existing shareholders. || EXISTING SHAREHOLDERS
+## The paper of the strong
+Back to Arul's photo. A commercial paper, CP, is a promise to pay, a promissory note. It is unsecured, and it runs for a short time. || COMMERCIAL PAPER, CP = UNSECURED PROMISSORY NOTE, money market
+Whoever has only a good name to pledge must really have a good name. So it needs a rating, at least A three. || RATING: at least A3
+The smallest amount is five lakh, and then in steps of five lakh. So no pickle maker buys it by the way. || at least Rs 5 LAKH, in multiples of Rs 5 LAKH
+It runs from seven days up to one year. || 7 DAYS to 1 YEAR
+There is no real paper any more. It lives only in a demat account. || only in DEMAT form
+It is sold below its value, and paid back in full. The difference is the interest. || sold at a DISCOUNT, repaid at FACE VALUE
+May the company buy it back earlier? Yes, but not before seven days have passed. The old rule said thirty, and some old questions still have it. || BUYBACK: only after 7 DAYS (old rule: 30 days)
+And when the day has come, the money must be there. No days of grace. || no DAYS OF GRACE
+What is not allowed? Nobody may guarantee the sale, no bank may stand behind it, and there is no right to end it early. || not allowed: UNDERWRITING, CO-ACCEPTANCE, CALL or PUT OPTION
+What is the shortest time for a commercial paper? || CP: at least ? || 6
+Seven days. || 7 DAYS
+And its smallest amount? || CP: smallest AMOUNT? || 6
+Five lakh rupees. || Rs 5 LAKH
+Is it secured or unsecured? || CP: SECURED or UNSECURED? || 6
+Unsecured. || UNSECURED
+## Who may write one?
+Companies may, and finance companies, and the big institutions of the country. || COMPANIES, NBFCs, housing finance companies, all-India institutions, REITs, InvITs
+A cooperative society or a partnership with limited liability may too. But only with a net worth of at least a hundred crore. || COOPERATIVE SOCIETY, LLP, other bodies: NET WORTH at least Rs 100 CRORE
+And their loans must be in order, standard, not bad. || all their loans must be STANDARD
+A cooperative society has a net worth of twenty-five crore. May it issue a commercial paper? || COOPERATIVE SOCIETY, NET WORTH 25 CRORE: may it? || 8
+No. It needs a hundred. || NO: below 100 CRORE
+Private persons may buy some of it, together at most a quarter of an issue. || INDIVIDUALS and HUFs: at most 25% of an issue
+## What does it cost?
+Let us take the smallest size. The face value is five lakh, the price four lakh ninety thousand, for ninety days. || FACE VALUE 5,00,000 · PRICE 4,90,000 · 90 days
+The buyer earns ten thousand. But on what? On the money that he gave, four lakh ninety thousand. Not on five lakh. || GAIN 10,000 on the PRICE 4,90,000
+And that in ninety days. So times three hundred and sixty-five by ninety. || × 365 ÷ 90
+Eight point two eight per cent a year. || 10,000 ÷ 4,90,000 × 365 ÷ 90 = 8.28%
+On the calculator, one after the other. Ten thousand by four lakh ninety thousand, times three hundred and sixty-five, by ninety, times a hundred. || keys: 10000 ÷ 490000 × 365 ÷ 90 × 100
+A paper of five lakh is sold at four lakh eighty thousand, for one year. What is the yield? || FACE 5,00,000 · PRICE 4,80,000 · 1 YEAR: YIELD? || 15
+Four point one seven per cent. || 20,000 ÷ 4,80,000 = 4.17%
+## Money for unpaid bills
+Now let us look at Sankari again. She has no rating, but she has a drawer full of bills that shops have not paid yet. Somebody buys these bills from her. He is a factor. || FACTOR buys unpaid BILLS = TRADE RECEIVABLES
+This business is called factoring. He pays about eighty per cent at once, and the rest when the shop has paid. || FACTORING: 75 to 85% at once, the rest later
+He also keeps the book of debtors, sends the reminders, and collects the money. It is much more than a loan. || + keeps the SALES LEDGER, COLLECTS
+Three people belong to it. Sankari, who sells the bill, is the assignor. The factor. And the shop, the debtor. || ASSIGNOR = seller · FACTOR · DEBTOR = buyer
+And if the shop never pays? That depends on the contract. With recourse, the factor comes back to Sankari. || WITH RECOURSE: the SELLER bears the loss
+Without recourse, he bears it himself. || WITHOUT RECOURSE: the FACTOR bears it
+This is the difference to the discounting of a bill. There the bank normally comes back to the seller, and it keeps no books for him. || BILL DISCOUNTING: normally with recourse, only FINANCE
+With what does a factor deal? || a FACTOR deals with ? || 7
+With trade receivables, that is, unpaid bills. || TRADE RECEIVABLES
+In factoring without recourse, who bears the loss if the debtor does not pay? || WITHOUT RECOURSE: loss with ? || 7
+The factor. || FACTOR
+## The same, for exports
+If Herr Vogel wanted to pay only in two years, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. Forfaiting. || FORFAITING: EXPORT receivables, medium and long term
+It is only for exports, it is always without recourse, and it runs from about half a year to five years or more. || only EXPORTS · always WITHOUT RECOURSE · 180 DAYS to 5 YEARS and more
+The bill is paid in full, less the discount, not only eighty per cent. || 100%, less DISCOUNT
+A bill of exchange or a promissory note is needed, and mostly the bank of the buyer stands behind it. || BILL OF EXCHANGE or PROMISSORY NOTE, backed by the importer's bank
+So compare. Factoring is short, and forfaiting is long. || FACTORING: 30 to 180 days · FORFAITING: longer
+Similar to factoring, but only for exports, with bills of exchange or promissory notes. What is it? || like FACTORING, only EXPORTS = ? || 7
+Forfaiting. || FORFAITING
+## A market for bills
+Small firms often wait very long for their money, above all from large companies. For them there is a market place on the internet, TReDS. || TREDS = TRADE RECEIVABLES DISCOUNTING SYSTEM
+The small firm puts its bill there. The large buyer confirms it. And then several banks bid for it, and the cheapest one wins. || MSME uploads the bill → BUYER accepts → FINANCIERS bid
+The Reserve Bank gives the licence for it, under the Payment and Settlement Systems Act of two thousand and seven. || authorised by RBI · PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007
+Only micro, small and medium enterprises can sell there. And if the buyer fails, nobody comes back to them. || SELLERS: only MSMEs · WITHOUT RECOURSE to the seller
+On TReDS, who can be the seller of a bill? || TREDS: SELLER = ? || 7
+Only a micro, small or medium enterprise. || MSME
+## Perambalur, Marudaiyar Bank
+Now let us test you in Perambalur, in the maize country. At Marudaiyar Bank, George sorts requests, and Selvanayaki asks him, which way fits? || Marudaiyar Bank, Perambalur
+A listed company with a very good rating needs twenty crore for sixty days, without security. || LISTED, top RATING, 20 crore, 60 days, unsecured: = ? || 8
+A commercial paper. || COMMERCIAL PAPER
+A maize mill has bills on forty shops. It wants money now, and nobody has time to run after the shops. || BILLS on 40 shops, wants COLLECTION too: = ? || 8
+Factoring. || FACTORING
+A small bolt maker has a bill on a government company, and several banks are to bid for it. || MSME, bill on a big buyer, banks BID: = ? || 7
+TReDS. || TREDS
+A machine goes to Kenya, and the buyer pays over four years with promissory notes. || EXPORT, 4 YEARS, PROMISSORY NOTES: = ? || 7
+Forfaiting. || FORFAITING
+## Five questions, the way the paper asks them
+George closes the last file, and now five questions, the way the paper asks them. First. After how many days may a commercial paper be bought back at the earliest? || 1. CP BUYBACK: after ? || 7
+After seven days. || 7 DAYS
+Second. What is the lowest rating for it? || 2. CP: lowest RATING? || 6
+A three. || A3
+Third. An inter-corporate deposit. Is it secured? || 3. ICD: SECURED? || 6
+No. || UNSECURED
+Fourth. In factoring, what do we call the one who sells the bill? || 4. FACTORING: SELLER of the bill = ? || 7
+The assignor. || ASSIGNOR
+Fifth. A limited liability partnership has a net worth of fifty crore. Can it issue a commercial paper? || 5. LLP, NET WORTH 50 CRORE: CP? || 8
+No. A hundred crore are needed. || NO: 100 CRORE
+## From memory
+Six ways, and you walk through them once more. || M: PUBLIC DEPOSIT: 6 to 36 months → ICD: company to company, unsecured → RIGHTS DEBENTURES: own shareholders → COMMERCIAL PAPER: 5 lakh, 7 days to 1 year, A3, unsecured → FACTORING: 80%, collects · FORFAITING: exports, 100%, no recourse → TREDS: MSMEs
+Four facts about the commercial paper. Amount, time, rating, security. || CP: AMOUNT · TIME · RATING · SECURITY = ? || 13
+Five lakh. Seven days to one year. A three. And none. || Rs 5 LAKH · 7 DAYS to 1 YEAR · A3 · UNSECURED
+And factoring or forfaiting, which one is always without recourse? || always WITHOUT RECOURSE: which? || 7
+Forfaiting. || FORFAITING
+The aunt gives Arul his photo back. And you sit there all day and buy paper, she asks? Not only paper, says Arul. Also the price of the dollar for next March, because we buy our coal abroad. || the PRICE of next March?
+You cannot buy a price, says the aunt. But you can. || next: DERIVATIVES and FUTURES

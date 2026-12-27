@@ -240,206 +240,210 @@ N055 · Take a bill that nobody ever entered. No debit, and no credit. Both side
 
 > 1 C: "Bill never entered: no Dr, no Cr → STILL AGREES (complete omission)"
 
-N056 · Or a cupboard was bought, and somebody debited purchases in place of furniture. The amount stands on the debit side, only on the wrong page. The list agrees. This breaks a principle.
+N056 · Whoever finds it writes the missing entry now, in the journal.
+
+> 1 C: "correction: write the MISSING ENTRY in the JOURNAL"
+
+N057 · Or a cupboard was bought, and somebody debited purchases in place of furniture. The amount stands on the debit side, only on the wrong page. The list agrees. This breaks a principle.
 
 > 1 C: "Cupboard in PURCHASES, not FURNITURE → STILL AGREES (error of principle)"
 
-N057 · Or two mistakes of equal size cancel each other. One side too much by a hundred here, too little by a hundred there. The paper calls them compensating errors.
+N058 · Or two mistakes of equal size cancel each other. One side too much by a hundred here, too little by a hundred there. The paper calls them compensating errors.
 
 > 1 C: "Two mistakes cancel → STILL AGREES (compensating errors)"
 
-N058 · Or the amount went to the wrong person's account, but on the right side. It still agrees, even though it is a posting error.
+N059 · Or the amount went to the wrong person's account, but on the right side. It still agrees, even though it is a posting error.
 
 > 1 C: "Wrong PERSON, right side → STILL AGREES"
 
-N059 · So agreement is a good sign, but not a proof. The exam says it in Latin. Prima facie, at first sight. Not conclusive.
+N060 · So agreement is a good sign, but not a proof. The exam says it in Latin. Prima facie, at first sight. Not conclusive.
 
 > 1 C: "PRIMA FACIE evidence of accuracy, NOT CONCLUSIVE"
 
-N060 · A question from past papers makes this very clear. Ten thousand for a machine was debited to repairs. The total of the trial balance is one lakh ninety-nine thousand. What is the total after you mend it?
+N061 · A question from past papers makes this very clear. Ten thousand for a machine was debited to repairs. The total of the trial balance is one lakh ninety-nine thousand. What is the total after you mend it?
 
 > 1 C: "Rs 10,000: REPAIRS in place of MACHINERY · total 1,99,000 → after correction?" · H: 12 s
 
-N061 · Still one lakh ninety-nine thousand. Ten thousand leaves one debit account and enters another.
+N062 · Still one lakh ninety-nine thousand. Ten thousand leaves one debit account and enters another.
 
 > 1 C: "Still Rs 1,99,000: Dr −10,000, Dr +10,000"
 
-N062 · Equal totals are conclusive proof that no error exists. True or false?
+N063 · Equal totals are conclusive proof that no error exists. True or false?
 
 > 1 C: "Equal totals = conclusive proof of no error: true or false?" · H: 7 s
 
-N063 · False.
+N064 · False.
 
 > 1 C: "FALSE: only prima facie"
 
 ## When it does not agree
 
-N064 · Back to the ninety rupees. When do the two sides differ? Only when the mistake touched one side alone.
+N065 · Back to the ninety rupees. When do the two sides differ? Only when the mistake touched one side alone.
 
 > 1 C: "They differ only when ONE SIDE went wrong"
 
-N065 · Somebody added up a page wrongly. Somebody posted the debit and forgot the credit. Somebody wrote a wrong amount on one page. Or he left one account out of the list.
+N066 · Somebody added up a page wrongly. Somebody posted the debit and forgot the credit. Somebody wrote a wrong amount on one page. Or he left one account out of the list.
 
 > 1 C: "wrong TOTAL · one side NOT posted · wrong AMOUNT in one account · account LEFT OUT"
 
-N066 · In the paper, wrong posting, wrong adding and wrong balancing carry one name. Error of commission. Of the four well-known kinds, this is the main one that a trial balance can show, whenever it hits one side only.
+N067 · In the paper, wrong posting, wrong adding and wrong balancing carry one name. Error of commission. Of the four well-known kinds, this is the main one that a trial balance can show, whenever it hits one side only.
 
 > 1 C: "ERROR OF COMMISSION (wrong posting, adding, balancing): the kind it can SHOW"
 
-N067 · Now two clues from Ponnusamy, and each takes just one quick division on your calculator.
+N068 · Now two clues from Ponnusamy, and each takes just one quick division on your calculator.
 
 > 1 C: "Two clues: ÷ 2 and ÷ 9"
 
-N068 · First clue, two. An amount of five hundred belongs on the credit side, and somebody puts it on the debit side. One side has five hundred too much, and the other has five hundred too little.
+N069 · First clue, two. An amount of five hundred belongs on the credit side, and somebody puts it on the debit side. One side has five hundred too much, and the other has five hundred too little.
 
 > 1 C: "Rs 500 on the WRONG SIDE: Dr +500, Cr −500"
 
-N069 · The difference is a thousand, double the amount. So halve your difference, and look for that figure.
+N070 · The difference is a thousand, double the amount. So halve your difference, and look for that figure.
 
 > 1 C: "Difference = 2 × amount = 1,000 → HALVE it"
 
-N070 · Second clue, nine. Somebody writes seventy-four as forty-seven. The digits changed places. The difference is twenty-seven, and you can divide it by nine.
+N071 · Second clue, nine. Somebody writes seventy-four as forty-seven. The digits changed places. The difference is twenty-seven, and you can divide it by nine.
 
 > 1 C: "74 written as 47: difference 27 = 9 × 3 (TRANSPOSITION)"
 
-N071 · Or he loses a zero. Four hundred and fifty becomes forty-five. The difference is four hundred and five, and again it divides by nine. A zero was dropped, so the digits shifted one place.
+N072 · Or he loses a zero. Four hundred and fifty becomes forty-five. The difference is four hundred and five, and again it divides by nine. A zero was dropped, so the digits shifted one place.
 
 > 1 C: "450 written as 45: difference 405 = 9 × 45 (SLIDE)"
 
-N072 · A credit of three hundred was posted as a debit. By how much does the trial balance differ?
+N073 · A credit of three hundred was posted as a debit. By how much does the trial balance differ?
 
 > 1 C: "Rs 300 credit posted as debit: difference?" · H: 9 s
 
-N073 · By six hundred.
+N074 · By six hundred.
 
 > 1 C: "2 × 300 = Rs 600"
 
-N074 · Now try the ninety yourself. His debit side shows one lakh forty-nine thousand nine hundred and ten, and his credit side one lakh fifty thousand. Which clue fits, if no balance of forty-five stands in the ledger?
+N075 · Now try the ninety yourself. His debit side shows one lakh forty-nine thousand nine hundred and ten, and his credit side one lakh fifty thousand. Which clue fits, if no balance of forty-five stands in the ledger?
 
 > 1 C: "Dr 1,49,910 · Cr 1,50,000 · no 45 anywhere: ÷ 2 or ÷ 9?" · H: 12 s
 
-N075 · Nine. Ninety divided by nine is ten. So he looks for two digits that changed places.
+N076 · Nine. Ninety divided by nine is ten. So he looks for two digits that changed places.
 
 > 1 C: "90 ÷ 9 = 10 → digits changed places"
 
-N076 · And there it is, on the electricity page. One thousand six hundred and fifty, and on the list he wrote one thousand five hundred and sixty.
+N077 · And there it is, on the electricity page. One thousand six hundred and fifty, and on the list he wrote one thousand five hundred and sixty.
 
 > 1 C: "Electricity: 1,650 in the ledger, 1,560 on the list"
 
-N077 · He corrects it, and both sides read one lakh fifty thousand.
+N078 · He corrects it, and both sides read one lakh fifty thousand.
 
 > 1 C: "Dr 1,50,000 = Cr 1,50,000"
 
 ## Sankarankovil, Shanmuganadhi Bank
 
-N078 · Now let us test you in another town. At Shanmuganadhi Bank in Sankarankovil, Kanagavalli checks the papers of a cloth shop that wants a loan. Prabhu holds the shop's trial balance.
+N079 · Now let us test you in another town. At Shanmuganadhi Bank in Sankarankovil, Kanagavalli checks the papers of a cloth shop that wants a loan. Prabhu holds the shop's trial balance.
 
 > 1 C: "Shanmuganadhi Bank, Sankarankovil"
 
-N079 · The list shows the overdraft of the shop on the debit side. Is that right?
+N080 · The list shows the overdraft of the shop on the debit side. Is that right?
 
 > 1 C: "Bank OVERDRAFT on the debit side: right?" · H: 8 s
 
-N080 · No. An overdraft is a debt, so credit.
+N081 · No. An overdraft is a debt, so credit.
 
 > 1 C: "NO: CREDIT"
 
-N081 · Prabhu reads return inwards, four thousand, on the credit side. Which side is right?
+N082 · Prabhu reads return inwards, four thousand, on the credit side. Which side is right?
 
 > 1 C: "RETURN INWARDS 4,000: which side?" · H: 8 s
 
-N082 · Debit. These are goods that customers brought back.
+N083 · Debit. These are goods that customers brought back.
 
 > 1 C: "DEBIT"
 
-N083 · The shop mended both, and now the two sides differ by one hundred and eighty. In the ledger, ninety rupees stand for tea, and nobody can find them on the right side. What happened?
+N084 · The shop mended both, and now the two sides differ by one hundred and eighty. In the ledger, ninety rupees stand for tea, and nobody can find them on the right side. What happened?
 
 > 1 C: "Difference 180 · tea Rs 90: what happened?" · H: 13 s
 
-N084 · The ninety was put on the wrong side. Twice ninety is one hundred and eighty.
+N085 · The ninety was put on the wrong side. Twice ninety is one hundred and eighty.
 
 > 1 C: "90 on the WRONG SIDE: 2 × 90 = 180"
 
-N085 · At last the list agrees. Then the shop owner remembers a purchase bill that he never entered. Did the list show it?
+N086 · At last the list agrees. Then the shop owner remembers a purchase bill that he never entered. Did the list show it?
 
 > 1 C: "Purchase bill never entered: did the list show it?" · H: 9 s
 
-N086 · No. A complete omission leaves both sides equal.
+N087 · No. A complete omission leaves both sides equal.
 
 > 1 C: "NO: complete omission"
 
 ## Five questions, the way the paper asks them
 
-N087 · Isakki puts the kettle on. Until it boils, five questions. First. Is a trial balance part of the double entry system?
+N088 · Isakki puts the kettle on. Until it boils, five questions. First. Is a trial balance part of the double entry system?
 
 > 1 C: "1. Part of the double entry system?" · H: 6 s
 
-N088 · No. It is a list.
+N089 · No. It is a list.
 
 > 1 C: "NO"
 
-N089 · Second. Which of these shows up as a difference in the trial balance, an error of principle or an error of commission?
+N090 · Second. Which of these shows up as a difference in the trial balance, an error of principle or an error of commission?
 
 > 1 C: "2. Shown by a difference: PRINCIPLE or COMMISSION?" · H: 9 s
 
-N090 · Commission, when one side is wrong.
+N091 · Commission, when one side is wrong.
 
 > 1 C: "COMMISSION"
 
-N091 · Third. What do compensating errors do to the agreement of the trial balance?
+N092 · Third. What do compensating errors do to the agreement of the trial balance?
 
 > 1 C: "3. Compensating errors: effect on agreement?" · H: 8 s
 
-N092 · Nothing. They cancel each other.
+N093 · Nothing. They cancel each other.
 
 > 1 C: "NO EFFECT"
 
-N093 · Fourth. The difference is six hundred and thirty. Can it be a figure with changed digits?
+N094 · Fourth. The difference is six hundred and thirty. Can it be a figure with changed digits?
 
 > 1 C: "4. Difference 630: changed digits possible?" · H: 11 s
 
-N094 · Yes. Six hundred and thirty divided by nine is seventy.
+N095 · Yes. Six hundred and thirty divided by nine is seventy.
 
 > 1 C: "YES: 630 ÷ 9 = 70"
 
-N095 · Fifth. Why does an auditor like the trial balance?
+N096 · Fifth. Why does an auditor like the trial balance?
 
 > 1 C: "5. Use for an AUDITOR?" · H: 9 s
 
-N096 · It checks the arithmetic, and it shows all balances on one sheet.
+N097 · It checks the arithmetic, and it shows all balances on one sheet.
 
 > 1 C: "arithmetic checked + all balances in ONE statement"
 
 ## From memory
 
-N097 · The water boils. Look away from the board. What is a trial balance, and with which two words do you write its date?
+N098 · The water boils. Look away from the board. What is a trial balance, and with which two words do you write its date?
 
 > 1 M: LIST of all balances, AS ON a date → Dr: assets, expenses, drawings, purchases, sales returns · Cr: liabilities, capital, incomes, purchases returns, overdraft → closing stock OUTSIDE → balance / total / compound → unadjusted / adjusted / post-closing → agrees = PRIMA FACIE → hides: omission, principle, compensating → differs: ÷ 2 wrong side, ÷ 9 digits · H: 12 s
 
-N098 · A list of all ledger balances, as on a date.
+N099 · A list of all ledger balances, as on a date.
 
 > 1 C: "LIST · AS ON"
 
-N099 · Which three kinds of errors does it hide?
+N100 · Which three kinds of errors does it hide?
 
 > 1 C: "It hides THREE kinds?" · H: 11 s
 
-N100 · Complete omission, principle, and compensating.
+N101 · Complete omission, principle, and compensating.
 
 > 1 C: "OMISSION · PRINCIPLE · COMPENSATING"
 
-N101 · And which two numbers do you divide by when it differs?
+N102 · And which two numbers do you divide by when it differs?
 
 > 1 C: "Divide by?" · H: 7 s
 
-N102 · Two and nine.
+N103 · Two and nine.
 
 > 1 C: "2 and 9"
 
-N103 · Ponnusamy folds the sheet. Both sides agree, and he reaches for his umbrella. Then Zakira puts a bill on his table, from the carpenter, for the new counter of the store.
+N104 · Ponnusamy folds the sheet. Both sides agree, and he reaches for his umbrella. Then Zakira puts a bill on his table, from the carpenter, for the new counter of the store.
 
 > 1 C: "Zakira brings a bill: the new counter"
 
-N104 · He turns the pages. The counter stands under purchases, between rice and soap, as if they wanted to sell it tomorrow. The list never said a word. Drink your tea, we need another hour.
+N105 · He turns the pages. The counter stands under purchases, between rice and soap, as if they wanted to sell it tomorrow. The list never said a word. Drink your tea, we need another hour.
 
 > 1 C: "The list agreed, and still a mistake: which kind?"

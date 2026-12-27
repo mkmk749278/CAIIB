@@ -48,7 +48,7 @@ N009 · Who regulates the companies? The Insurance Regulatory and Development Au
 
 > 1 C: "REGULATOR: INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA (IRDAI), Act of 1999"
 
-N010 · A committee under Malhotra had asked for it in ninety-three, and also for private companies.
+N010 · The Malhotra Committee had recommended it in nineteen ninety-three, along with opening insurance to private companies.
 
 > 1 C: "MALHOTRA COMMITTEE, 1993"
 
@@ -168,11 +168,11 @@ N038 · Now only a part burns, twenty lakh. Many people still say, twenty. But h
 
 > 1 C: "Loss only Rs 20 lakh · insured 40 ÷ 50 = 80%"
 
-N039 · So he gets only four fifths of the loss. Twenty lakh times zero point eight is sixteen lakh.
+N039 · So he gets only four fifths of the loss, loss times sum insured, divided by the value. Twenty lakh times zero point eight is sixteen lakh.
 
 > 1 C: "20 × 0.8 = Rs 16 LAKH"
 
-N040 · This is the average clause. Who insures too little carries a part himself.
+N040 · This is the average clause. Anyone who under-insures has to bear a part of the loss himself.
 
 > 1 C: "AVERAGE CLAUSE: loss × insured ÷ value"
 
@@ -218,7 +218,7 @@ N050 · The endowment policy pays in both cases. If he dies, or if he reaches th
 
 > 1 C: "ENDOWMENT: on death OR at maturity = protection + saving"
 
-N051 · A money-back policy pays pieces on the way. And a whole life policy runs as long as he lives.
+N051 · A money-back policy pays back small parts of the amount at regular intervals. And a whole life policy runs as long as he lives.
 
 > 1 C: "MONEY-BACK: in pieces · WHOLE LIFE"
 
@@ -226,7 +226,7 @@ N052 · In a unit linked plan, ULIP, a part goes to the market like in a fund. T
 
 > 1 C: "UNIT LINKED INSURANCE PLAN (ULIP): insurance + market · locked 5 YEARS"
 
-N053 · General is everything that you can damage. Fire, sea, travel, crops, cars.
+N053 · General insurance covers property and other non-life risks, fire, marine, travel, crops, and cars.
 
 > 1 C: "GENERAL: fire · marine · motor · travel · crop · liability"
 
@@ -234,7 +234,7 @@ N054 · For a car, one part is a must by law. The harm that you do to others, th
 
 > 1 C: "MOTOR: THIRD-PARTY cover is compulsory"
 
-N055 · Health pays for the hospital. And what you pay for it lowers your income tax. That was section eighty-D, and now it is section one hundred and twenty-six, under the old tax system.
+N055 · Health pays for the hospital. And what you pay for it lowers your income tax. That was section eighty-D, and now it is section one hundred and twenty-six, under the old tax regime.
 
 > 1 C: "HEALTH: hospital costs · tax deduction: section 80D → section 126 of the 2025 Act (old tax regime)"
 
@@ -272,7 +272,7 @@ N063 · Asif's trade union wants to insure all its members at once. Then there i
 
 > 1 C: "GROUP INSURANCE: one MASTER POLICY for all"
 
-N064 · It is cheaper for each. But nobody may found a group only to get insurance.
+N064 · It is cheaper for each member. But nobody is allowed to form a group just to get insurance.
 
 > 1 C: "Cheaper · the group must exist for ANOTHER purpose"
 
@@ -310,7 +310,7 @@ N072 · Two lakh.
 
 ## Roha, Kundalika Commercial Bank
 
-N073 · Now let us test the principles with four claims. In Roha, Altaf reads them out at Kundalika Commercial Bank, and Vaishali names the principle.
+N073 · Now let us test what we just learnt with four quick cases. In Roha, Altaf reads them out at Kundalika Commercial Bank, and Vaishali answers them.
 
 > 1 C: "Kundalika Commercial Bank, Roha"
 

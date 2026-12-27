@@ -10,7 +10,7 @@
 Smell this. That is how a paper smells that has been in a steel cupboard since nineteen eighty-eight. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 It is Rafiq's life policy, and Mythili's father has the same one in Salem. Both are from LIC, because nobody else was allowed to sell one. || Two towns, one company: LIC
 I asked you to find out at home since when we can choose our insurer. The door opened in the year two thousand. Before that the government had closed it, and even earlier it had been wide open. || Open → closed (1956, 1972) → open again (2000)
-So we go through this door three times. Then we look at who may own an insurer, and at two numbers with which one measures how well a country is insured. || 1. History 2. Who may own it 3. How large 4. Penetration and density
+So we trace those three turns of the door, open, closed, and open again. Then we look at who may own an insurer, and at two numbers with which one measures how well a country is insured. || 1. History 2. Who may own it 3. How large 4. Penetration and density
 ## Open, closed, open
 Insurance came by ship. In eighteen eighteen the British in Calcutta set up the Oriental Life Insurance Company. Life insurance, the first. || 1818: ORIENTAL LIFE INSURANCE COMPANY, Calcutta = first LIFE insurer
 In eighteen fifty came the first one for ships, fire and goods. Triton, also in Calcutta. Everything that is not life is called general insurance. || 1850: TRITON INSURANCE COMPANY, Calcutta = first GENERAL insurer
@@ -24,7 +24,7 @@ The post office may sell life insurance in the villages. And GIC should not hold
 In the exam, these numbers are often twisted, fifty per cent becomes eighty, a hundred crore becomes two hundred, and five per cent becomes ten. || Wrong options: 80% · 200 crore · 10%
 And he recommended setting up an independent regulator. It was created by law in nineteen ninety-nine, and began work in April two thousand. Today we call it IRDAI, the Insurance Regulatory and Development Authority of India. || IRDA ACT, 1999 · in force 19 APRIL 2000 → IRDAI, INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA
 From that day LIC and GIC were not alone any more. New firms came, and the customer could choose. || End of the MONOPOLY → competition, choice
-LIC did not become small. In two thousand eight, when foreigners sold Indian shares in panic, LIC bought. That held the market. || 2008 crisis: LIC BOUGHT shares when foreigners sold
+Even with private competition, LIC stayed huge, in two thousand eight, when foreigners sold Indian shares in panic, LIC bought and held the market steady. || 2008 crisis: LIC BOUGHT shares when foreigners sold
 Which company began general insurance in India? || First general insurer in India? || 6
 Triton, in eighteen fifty. || TRITON, 1850
 How much capital did the government give to LIC? || LIC: first capital? || 6
@@ -36,7 +36,7 @@ Now to the most asked number of this class, twenty-seven past questions. How muc
 It went up like a staircase. Twenty-six per cent, then forty-nine, then seventy-four. || 26% (2000) → 49% (2015) → 74% (2021)
 And in December twenty twenty-five a new law made it one hundred. The law is called Sabka Bima Sabki Raksha. Insurance for all, protection for all. || 100% since December 2025: SABKA BIMA SABKI RAKSHA ACT, 2025
 Older question papers have seventy-four as the answer. If a hundred is there, take a hundred. || Old answer: 74%
-Brokers and corporate agents' firms got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route. || INTERMEDIARIES (brokers, surveyors): 100%, AUTOMATIC ROUTE, since 2019
+Brokers and corporate agents' firms got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval. || INTERMEDIARIES (brokers, surveyors): 100%, AUTOMATIC ROUTE, since 2019
 When a large part of an insurer's shares changes hands, IRDAI must agree. The line was one per cent, and the new law made it five. || Transfer of shares: IRDAI's approval above 5% (old: 1%)
 And how much capital must an insurer have? A hundred crore, for life, for general and for health. || CAPITAL: Rs 100 CRORE: life, general, health
 Two hundred crore, if it insures only other insurers. That is a reinsurer. || Rs 200 CRORE: REINSURER (insures the insurers)
@@ -51,7 +51,7 @@ Now let us look at how big India's insurance market is today. Of all the money t
 Rafiq says, but everybody insures the motorbike. True, and for long motor insurance was the largest among the others. Now health is larger, about forty-one per cent. || GENERAL INSURANCE: HEALTH is largest, 41% (ahead of MOTOR)
 In the world we are number ten, with not even two per cent of all premiums. || India: 10TH largest market · 1.8% of the world
 Seventy-four insurers work here in April twenty twenty-six, and about eighty-three lakh people sell for them. || 74 INSURERS (April 2026) · 83 LAKH agents and other sellers · 22,076 offices
-Among those that sell directly are twenty-six for life, twenty-six general, and seven only for health. Two have a special task, ECGC for exporters and AIC for crops. || 26 LIFE · 26 GENERAL · 7 HEALTH only · 2 SPECIAL: ECGC (exports), AIC (agriculture)
+Alongside the reinsurers, those that sell directly to the public include twenty-six life insurers, twenty-six general insurers, and seven standalone health insurers. Two have a special task, ECGC for exporters and AIC for crops. || 26 LIFE · 26 GENERAL · 7 HEALTH only · 2 SPECIAL: ECGC (exports), AIC (agriculture)
 And where should it go? IRDAI wants every Indian insured by twenty forty-seven, when the country completes a hundred years of independence. || INSURANCE FOR ALL BY 2047
 For this, life policies and personal health policies are free of GST since September twenty twenty-five. || NO GST on life and individual health policies, since 22 September 2025
 The plan has three initiatives with Bima in their names: Bima Sugam is an online marketplace, Bima Vistaar is a simple policy for rural areas, and Bima Vahak is the woman agent who brings it to the village. || BIMA SUGAM (online market) · BIMA VISTAAR (simple village policy) · BIMA VAHAK (women who sell it)
@@ -81,7 +81,7 @@ Sixty divided by one point two is fifty dollars. || 60 ÷ 1.2 = 50 DOLLARS
 Now let us test these ideas with four quick branch questions. At Gomti Mercantile Bank in Sitapur, a retired teacher and a visitor from abroad sit side by side while Shalini explains and Raghuvir takes notes for a talk. || Gomti Mercantile Bank, Sitapur
 The visitor's firm wants to own a whole Indian life insurer. Is this possible now? || A foreign firm owns the whole insurer: possible? || 7
 Yes, one hundred per cent, since December twenty twenty-five. || YES: 100%
-For his talk, Raghuvir has the figures for a State: total premiums are twenty-four thousand crore, and its State GDP is eight lakh crore. What is the penetration? || Premium 24,000 · product 8,00,000 crore: penetration? || 18
+For his talk, Raghuvir has the figures for a State: total premiums are twenty-four thousand crore, and its State GDP is eight lakh crore, or eight hundred thousand crore. What is the penetration? || Premium 24,000 · product 8,00,000 crore: penetration? || 18
 Twenty-four thousand divided by eight lakh, times a hundred. Three per cent. || 24,000 ÷ 8,00,000 × 100 = 3%
 In the State live six crore people. What is the density? || 6 crore people: density? || 15
 Twenty-four thousand crore divided by six crore. Four thousand rupees. || 24,000 ÷ 6 = Rs 4,000

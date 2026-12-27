@@ -19,18 +19,18 @@ How much of his limit does he use? If the card allows one lakh and he always use
 How long has he had loans? Which kinds? And how often has he asked for new ones lately? || 3. LENGTH of history · 4. MIX of loans · 5. RECENT ENQUIRIES
 If a person never had a loan, there is no number. The report shows minus one, or no history. || −1 or NH = NO HISTORY
 That is not bad. The machine simply knows nothing about him. || Not bad, only unknown
-From which number to which goes the score? || Score: from … to …? || 6
+What is the range of the credit score? || Score: from … to …? || 6
 From three hundred to nine hundred. || 300 to 900
 A hundred to nine hundred, says an option. True? || "100 to 900": true? || 6
 False. || FALSE
 Which of the five things weighs most? || Most important factor? || 6
 Whether he paid in time. || PAYMENT HISTORY
 ## Who keeps it?
-In ninety-nine a group under Siddiqui said, banks must tell each other who does not pay. || SIDDIQUI WORKING GROUP, 1999
+In nineteen ninety-nine, a working group under Siddiqui said banks must share information on borrowers who default. || SIDDIQUI WORKING GROUP, 1999
 So in two thousand CIBIL was founded, the first in India. Today its name is TransUnion CIBIL. || CIBIL, 2000 → TRANSUNION CIBIL, India's FIRST
 There are four now. TransUnion CIBIL, Equifax, Experian and CRIF High Mark. || FOUR: TRANSUNION CIBIL · EQUIFAX · EXPERIAN · CRIF HIGH MARK
 Learn these four, for more than forty past questions ask which name does not belong. || Asked again and again: which one is NOT among them?
-ICRA does not belong, it rates bonds. CRISIL and CARE neither. And SEBI is a regulator. || NOT: ICRA · CRISIL · CARE (rating agencies) · SEBI (regulator)
+ICRA does not belong because it rates bonds, and neither do CRISIL or CARE. SEBI is a regulator. || NOT: ICRA · CRISIL · CARE (rating agencies) · SEBI (regulator)
 They are called credit information companies. The Reserve Bank registers them, under a law of two thousand five. || CREDIT INFORMATION COMPANIES: registered by RBI · CREDIT INFORMATION COMPANIES (REGULATION) ACT, 2005
 And they keep reports on people and on companies, both. || Reports on INDIVIDUALS and COMPANIES
 Equifax, ICRA, Experian. Which one is not a credit information company? || Equifax · ICRA · Experian: NOT a credit information company? || 7
@@ -58,7 +58,7 @@ Uniform credit reporting format. || UNIFORM CREDIT REPORTING FORMAT
 First, look. Each of the four must give him one full report every year free of charge. || FREE FULL CREDIT REPORT: once a calendar year from EACH company
 Looking at your own number does not make it worse. || Your own check does NOT lower the score
 And there it is. A card fee that he never owed, and beside it the word, settled. || Entry: "SETTLED"
-Settled means, he could not pay, and the bank gave up a part. That hurts for years. But he had only a quarrel about the bill. That must be written as disputed. || SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill
+Settled means, he could not pay, and the bank gave up a part. That hurts for years. But he only had a disagreement over the bill. That must be marked as disputed. || SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill
 So he writes to the bank. It has twenty-one days, and the company nine more. || CORRECTION: bank 21 DAYS + company 9 DAYS = 30 DAYS
 After thirty days without an answer he gets a hundred rupees for every further day. || Later than 30 days: Rs 100 A DAY to the customer
 How often can he see his report free of charge? || Free report: how often? || 6
@@ -73,7 +73,7 @@ The rating is for bonds and companies. The score is mostly for people and small 
 The rating comes from an agency under SEBI. The score from a company under the Reserve Bank. || RATING AGENCY, SEBI ↔ CREDIT INFORMATION COMPANY, RBI
 The rating is made by people who look forward. The score by a program that looks back. || People, looking AHEAD ↔ program, looking BACK
 For the rating Nisar pays. For the score Asif pays nothing. || ISSUER PAYS ↔ borrower pays nothing
-And the rating hangs on every wall. The score is secret between him and those who lend. || PUBLIC ↔ CONFIDENTIAL
+And the rating is public for everyone to see. The score is confidential between him and the lenders. || PUBLIC ↔ CONFIDENTIAL
 Which one is public, the rating or the score? || Public: rating or score? || 6
 The rating. || RATING
 Letters from triple A to D. Rating or score? || AAA to D: which? || 6

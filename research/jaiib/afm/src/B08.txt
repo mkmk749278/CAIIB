@@ -15,7 +15,7 @@ If a company asks everybody in the country, that is a public issue. It must publ
 If it asks only a few chosen people, that is a private placement. Then it writes them an offer letter, and it may not advertise. || PRIVATE PLACEMENT → OFFER LETTER, NO advertisement
 And suppose hardly anybody wants the shares. May the company keep the little money and start? || PUBLIC ISSUE: too few buyers: may it start? || 8
 No. For a public issue at least ninety per cent must be taken. This is called minimum subscription. || MINIMUM SUBSCRIPTION: 90% of the public offer
-If it does not come together within thirty days, the money goes back. || not reached in 30 days → REFUND
+If minimum subscription is not received within thirty days, the money must be refunded. || not reached in 30 days → REFUND
 A company offers ten lakh shares to the public. How many must be taken at least? || Public offer 10 LAKH shares: minimum subscription? || 8
 Nine lakh. || 9 LAKH
 ## The money comes in parts
@@ -30,23 +30,23 @@ So each time there are two steps. First due, then received. || each stage: 1 DUE
 In which account does the money wait before the shares are allotted? || Money before allotment waits in? || 7
 In the share application account. || SHARE APPLICATION A/c
 ## Too many hands
-Now for the forty thousand. On our slate, one thousand shares, and people apply for two thousand. This is over-subscription. || OVER-SUBSCRIPTION: applied > offered: 2,000 for 1,000
+Now let us see what happens when too many people apply. On our slate, the company offers one thousand shares, and people apply for two thousand. This is over-subscription. || OVER-SUBSCRIPTION: applied > offered: 2,000 for 1,000
 How much money has come in, at five rupees for each application? || 2,000 applications × Rs 5 = ? || 9
 Ten thousand rupees. || Rs 10,000
 How much of it is really share capital? || for 1,000 shares × Rs 5 = share capital? || 8
 Five thousand. The other five thousand is too much. || Rs 5,000 capital · Rs 5,000 EXCESS
-Now the company has two ways. Half of the people get everything, and the other half get their money back. || way 1: some get all, others a REFUND
+Now the company has two options. It can allot full shares to half the applicants and refund the other half. || way 1: some get all, others a REFUND
 Or everybody gets half of what he wanted. In proportion. The paper calls it pro-rata. || way 2: PRO-RATA: everybody in proportion
 Aunt Valliammai applied for forty shares. How many does she get? || applied 40 · offered 1,000 · applied in all 2,000: gets? || 9
 Twenty. Forty times one thousand, divided by two thousand. || 40 × 1,000 ÷ 2,000 = 20
-And her extra money does not go home yet. It is used for the next part, the allotment money. || EXCESS → adjusted against ALLOTMENT
+And her extra money is not refunded yet. It is adjusted towards the next part, the allotment money. || EXCESS → adjusted against ALLOTMENT
 For all together we have five thousand too much. The allotment needs three rupees on a thousand shares, three thousand. What goes back? || excess 5,000 · allotment due 3,000: refund? || 10
 Two thousand. || 5,000 − 3,000 = Rs 2,000 refund
 ## Too early, too late
 Some people pay before they are asked. Marimuthu does it, he hates letters. He pays the final call half a year early. || paid BEFORE the call
 This is calls in advance. Is that already share capital? || CALLS IN ADVANCE: part of share capital? || 7
 No. The company owes it to him for the moment. It stands under current liabilities. || NO: a CURRENT LIABILITY
-And some do not pay, although the day is over. That is calls in arrears. You know it from the staircase. It is taken off the capital. || CALLS IN ARREARS: deducted from called-up capital
+And some shareholders do not pay even after the due date has passed. That is calls in arrears. It is deducted from share capital. || CALLS IN ARREARS: deducted from called-up capital
 Its entry is easy. Debit calls in arrears and credit share call. When he pays later, debit bank and credit calls in arrears. || not paid: Dr CALLS IN ARREARS · Cr SHARE CALL; paid later: Dr BANK · Cr CALLS IN ARREARS
 Which of the two is a liability, calls in advance or calls in arrears? || a LIABILITY: advance or arrears? || 7
 Calls in advance. || CALLS IN ADVANCE
@@ -77,7 +77,7 @@ Take only what belongs to these fifty. Forfeited on them, fifty times eight, fou
 So how much? || CAPITAL RESERVE = ? || 9
 Three hundred and fifty. || 400 − 50 = Rs 350
 And the other four hundred stays in forfeited shares until those are sold too. In the balance sheet it is added to the share capital. || other 50 shares: Rs 400 stays in FORFEITED SHARES, added to share capital
-One name along the way. If a reserve is not only written down, but its money is put aside in special investments, it is called a fund. || RESERVE + earmarked INVESTMENTS outside the business = a FUND
+Before we practise, remember one related term about reserves: if a reserve is not just kept in the books, and its money is invested in special outside investments, it is called a fund. || RESERVE + earmarked INVESTMENTS outside the business = a FUND
 ## Panruti, Gadilam Bank
 Now let us test you with a company that packs jackfruit chips. At Gadilam Bank in Panruti, Hema reads the numbers, and Rafi writes the entries. || Gadilam Bank, Panruti
 Two hundred shares of twenty rupees. The holder paid five on application, and he did not pay eight on allotment. The shares are forfeited. || 200 shares of Rs 20 · application 5 paid · allotment 8 unpaid
@@ -87,10 +87,10 @@ And by how much is share capital debited? || Dr SHARE CAPITAL = ? || 11
 By two thousand six hundred. Thirteen rupees were called up. || 200 × 13 = Rs 2,600
 Twenty other shares, seven rupees called up, five paid, forfeited. Fifteen of them are sold again as seven paid-up, for eight rupees. || 20 shares · called 7 · paid 5 · 15 reissued as Rs 7 paid-up for Rs 8
 Is anything missing on the reissue? || missing? || 7
-No. He even pays one rupee more. So the whole five rupees on fifteen shares are a gain. || no discount: all of 15 × 5
+No. He actually pays one rupee more. So the entire five rupees on fifteen shares is a gain. || no discount: all of 15 × 5
 How much goes to capital reserve? || CAPITAL RESERVE = ? || 9
 Seventy-five rupees. || Rs 75
-Rafi writes calls in arrears on the side of the assets. What does Hema say? || CALLS IN ARREARS as an asset? || 7
+Rafi writes calls in arrears on the asset side. What does Hema say? || CALLS IN ARREARS as an asset? || 7
 No, it is deducted from the capital. || DEDUCTED from share capital
 ## Five questions, the way the paper asks them
 Leave the slate as it is, you may look at it. First. What is over-subscription? || 1. OVER-SUBSCRIPTION? || 7
