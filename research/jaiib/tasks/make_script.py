@@ -28,7 +28,9 @@ name = f'JAIIB_{P}_SCRIPT_{les}'; d = ROOT / f'.cache/jaiib/scripts/{name}'; shu
 def save(n, H, R):
     with (d / n).open('w', newline='') as o: w = csv.DictWriter(o, H, extrasaction='ignore'); w.writeheader(); w.writerows(R)
 save('facts.csv', 'fid,syllabus_id,point,document,section,trap,check,today'.split(','), [F[i] for i in f]); save('questions.csv', 'qid,form,question,numbers,times,cycles,answer,fids,extra'.split(','), [Q[i] for i in q])
-H = list(re.finditer(r'(?m)^#{1,2} (?:\W|Class|Plan)*([A-D]\d\d)\b[^\n]*$', plan))
+near = [i for i in dict.fromkeys(x for k in q for x in re.findall(r'[FN]\d+-\d+', Q[k]['fids'] or '')) if i in F and i not in f and F[i]['check'] != 'drop']
+if near: save('facts_near.csv', 'fid,syllabus_id,point,trap,today'.split(','), [F[i] for i in near])  # taught in another class, but a question of this class leans on them
+H = list(re.finditer(r'(?m)^#{1,2} (?:\W|Class|Plan)*([A-D]\d\d[a-z]?)\b[^\n]*$', plan))
 i = next(k for k, m in enumerate(H) if m[1] == src); j = next((m.start() for m in H[i + 1:] if m[1] != src), len(plan)); (d / 'plan.md').write_text(plan[H[i].start():j])
 model = ROOT / f'course/jaiib/{P.lower()}/A/A01/script_class.md'; model = model if model.exists() and les != 'A01' else ROOT / 'course/abm/D/D01/script_class.md'; own = ROOT / 'course/jaiib/greetings.md'
 story = (D / 'tasks_plan_extra.md').read_text()
@@ -36,5 +38,6 @@ story = (D / 'tasks_plan_extra.md').read_text()
 for a, b in ((D / f'plans/{les[0]}_status.md', 'status.md'), (T / 'SCRIPT_RULES.md', 'SCRIPT_RULES.md'), (T / 'BEFORE_AFTER.md', 'BEFORE_AFTER.md'), (model, 'model_script.md'), (own if own.exists() else ROOT / 'course/abm/greetings.md', 'greetings.md'), (ROOT / 'tools/gemini/script_check.py', 'script_check.py')): shutil.copy(a, d / b)
 t = (ROOT / 'tools/research/script_task.md').read_text().replace(' Where it says ABM, read this paper; its Sarang Pumps and Vaishali belong to another module.', '')
 for a, b in dict(NAME=name, RND=rnd, LES=les, TITLE=title, PAPER=f'JAIIB {NAME}', NF=len(f), NQ=len(q), STEPS=f'**Only steps {', '.join(map(str, steps))}**: the other steps are the neighbour class.' if steps else '').items(): t = t.replace('{' + a + '}', str(b))
+if near: t += f'\n\n**`facts_near.csv` ({len(near)} rows)**: facts that belong to another class but that a question of this class needs. Say what the question needs of them in one plain clause, so the learner can answer it here; no line is owed for the rest.\n'
 (d.parent / f'{name}_{rnd}.md').write_text(t); subprocess.run([str(ROOT / 'tools/drive/drive.sh'), 'rclone', 'copy', str(d), f'gd:_gemini/handoff/{name}'], check=True) if '--dry' not in sys.argv else 0
 w = [i for i in f if F[i]['check'] == 'web']; print(name, len(f), 'facts', len(q), 'questions', 'plan', (d / 'plan.md').stat().st_size, 'unproved', w, re.findall(r'\{[A-Z]+\}', t))

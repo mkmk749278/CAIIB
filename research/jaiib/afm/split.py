@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""split.py: writes course_plan.csv (97 classes) and plan_split.csv (ids of the oversized sub-topics, each given to one class by its words). Run again after new questions or facts."""
+"""split.py: writes course_plan.csv (98 classes) and plan_split.csv (ids of the oversized sub-topics, each given to one class by its words). Run again after new questions or facts."""
 import collections, csv, re
 from pathlib import Path
 D = Path(__file__).parent; rd = lambda p: list(csv.DictReader((D / p).open()))
@@ -16,7 +16,8 @@ A10|The concepts behind every entry: entity, money, cost, matching|A2.1 A2.2
 A11|Double entry, prudence, realisation, cash or accrual|A2.3 A2.4 A2.5 A2.6
 A12|What a record is, and the kinds of account|A3.1 A3.2
 A12b|Debit and credit: the golden rules|A3.3
-A13|From voucher to journal to ledger|A3.4 A3.5
+A13|From voucher to journal to ledger: how the books work|A3.4
+A13b|Journal entries, one deal at a time|A3.5
 A14|Why the cash book and the pass book do not agree|A4.1 A4.2 A4.3 A4.4 A4.5 A4.7 A4.10
 A15|Bank reconciliation: the sums, both ways|A4.6 A4.8 A4.9
 A16|The trial balance: what it proves and what it hides|A5.1 A5.2 A5.3 A5.4

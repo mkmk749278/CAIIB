@@ -9,7 +9,7 @@ for f in glob.glob(os.path.dirname(os.path.abspath(__file__))+'/../../../.cache/
             if u: urls.add(re.sub(r'\)$','',u[0]).replace(' ','%20'))
             elif i: urls.add('https://www.rbi.org.in/Scripts/'+(f'BS_PressReleaseDisplay.aspx?prid={i[2]}' if i[1]=='prid' else f'NotificationUser.aspx?Id={i[2]}'))
 H=collections.defaultdict(list)
-for u in sorted(urls):
+for u in sorted({re.sub(r'(?i)^https?://m\.rbi\.org\.in/scripts/', 'https://www.rbi.org.in/Scripts/', x) for x in urls}):  # m.rbi.org.in answers with an empty shell page
     h=urlparse(u).netloc.replace('m.rbi','www.rbi')
     if 'indiankanoon' in h or 'iccwbo' in h: continue
     H[h].append(u)
