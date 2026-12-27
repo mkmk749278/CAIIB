@@ -1,0 +1,105 @@
+# D26 · "The last instalment" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D11.9 to D11.13 (hire purchase: meaning, history, law, parties, lease and hire purchase compared).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". Hire-Purchase Act, 1972: never in force, repealed 2005.
+- Story: a tractor yard on the Hoshangabad road, Itarsi: Mythili, Deshraj, Anusuya; Halke; dealer Mr Tomar. Case: Tunga Commercial Bank, Shivamogga: Prema, Nagesh.
+- Greeting / goodbye: fresh for D26.
+===
+## Opening
+Climb up, all of you, there is room on the trailer. Halke has been sitting on this tractor since nine and will not come down. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+He pays in instalments, and in the end it should be his. When exactly? Not today, when he drives home, but with the last rupee. || His with the LAST INSTALMENT
+And who counts the depreciation? In a lease it was the owner. Here it is Halke, the user, and he counts it from the first day. || DEPRECIATION: the USER, from the first day
+This is called hire purchase. Hire, and then purchase. The name says it already. || HIRE PURCHASE: first hire, then purchase
+We look at how it works, what the law says about it, who sits at the table, and then we put it beside the lease. || 1. How it works 2. History 3. Law 4. Parties 5. Lease or hire purchase
+## How does it work?
+On the first day Halke pays a part, between fifteen and twenty-five per cent. This is the down payment. || DOWN PAYMENT: usually 15 to 25%
+Then he takes the tractor home. He has it, and he works with it. We say, he has the possession. || POSSESSION: at once
+But he is not the owner. Until the last instalment it belongs to the seller, or to the finance company. || OWNERSHIP: only after the LAST INSTALMENT
+And even then it is his choice. He has the right to buy, not the duty. || An OPTION to buy
+Before that he may also give it back, and he pays no further instalments. || May RETURN it and stop paying
+In every instalment there are two parts. A piece of the price, and the interest. || INSTALMENT = part of the PRICE + INTEREST
+There is a brother that looks alike. In an instalment sale the thing is yours on the first day, and you only pay slowly. || INSTALMENT SALE: ownership on the FIRST day
+Halke drives home today. What does he have now, possession or ownership? || Today: possession or ownership? || 6
+Possession. || POSSESSION
+When does he become the owner? || Owner: when? || 6
+With the last instalment, when he uses his option to buy. || LAST INSTALMENT + OPTION
+In an instalment sale, when does the thing become yours? || Instalment sale: yours when? || 6
+On the first day. || FIRST DAY
+## What fits, and what does the seller write?
+A tractor, a truck, a fridge, a television. That fits. Something you can touch, and that can be taken back. || FITS: vehicles · machines · household goods
+A copyright, a patent, the good name of a shop, these cannot be taken back. So they do not fit. || DOES NOT FIT: COPYRIGHT · PATENT · GOODWILL
+And one question about the seller's books. A shop sells a television for fifty thousand, ten thousand at once and the rest in twelve instalments. || TV: cash price Rs 50,000 · down payment 10,000 · 12 instalments
+When does the shop write down the sale? At once, the full cash price, fifty thousand. || SALE: full CASH PRICE at DELIVERY = Rs 50,000
+Only the interest is written month by month, as it is earned. || INTEREST: over the period
+Which of these cannot be bought on hire purchase, a truck or a patent? || NOT for hire purchase: truck or patent? || 6
+A patent. || PATENT
+The shop writes down the sale of the television. How much, and when? || TV, cash price 50,000: how much, when? || 9
+Fifty thousand, at delivery. || Rs 50,000 at DELIVERY
+## A law that was never used
+This is a strange story. In seventy-two Parliament made a law for hire purchase. || HIRE-PURCHASE ACT, 1972
+And then it was never switched on. For thirty-three years it was only paper, until Parliament repealed it in two thousand five. || NEVER in force → REPEALED in 2005
+So what counts today? The Contract Act, just like for a lease. Until the end Halke is somebody who keeps another man's thing. He is a bailee. || Until the end: BAILMENT, INDIAN CONTRACT ACT, 1872 · Halke = BAILEE
+Only when he buys, it becomes a sale, under the Sale of Goods Act. || At the end: SALE, SALE OF GOODS ACT, 1930
+From this follows what he may not do. He may not sell the tractor, and he may not pledge it. How could he, it is not his. || May NOT sell, pledge or mortgage it
+And if he does not pay, the owner may end the contract and take the tractor back. But decently, no shouting at the door. || DEFAULT: owner may end the contract and REPOSSESS (fair practices code)
+Is the Hire-Purchase Act of seventy-two in force today? || Hire-Purchase Act, 1972: in force? || 6
+No, it was repealed in two thousand five. || NO: REPEALED 2005
+What kind of contract is hire purchase until the last instalment? || Until the last instalment: which kind of contract? || 7
+A contract of bailment. || BAILMENT
+Halke stops paying. What may the owner do? || Default: what may the owner do? || 6
+End the contract and take the tractor back. || REPOSSESS
+## Who sits at the table?
+If the dealer himself waits for the money, there are two. He is called the hire vendor, and Halke is the hirer. || TWO PARTIES: HIRE VENDOR (owner) + HIRER (user)
+But Mr Tomar wants his money today. So a finance company buys the tractor from him, and gives it to Halke. Now there are three. || THREE PARTIES: DEALER · FINANCIER · HIRER
+Who is the owner now? Not Mr Tomar any more. The finance company. || OWNER: the FINANCIER
+Often there is a fourth, somebody who promises to pay if Halke does not. He is the guarantor, and he is liable for the same sum. || GUARANTOR: liable for the SAME amount (Contract Act, section 128)
+And who repairs the tractor and insures it? Always Halke. || REPAIRS and INSURANCE: the HIRER
+Finance companies of this kind have had many names. Today the Reserve Bank calls them investment and credit companies. || Today: NBFC - INVESTMENT AND CREDIT COMPANY, since 2019
+The old names of the trade you may still hear in the south. Sundaram Finance began in Chennai in fifty-four. || SUNDARAM FINANCE, 1954 · hire purchase in India since the 1920s
+In a contract with three parties, who owns the tractor before the last instalment? || Three parties: who is the owner? || 7
+The financier. || FINANCIER
+Who pays for repairs in hire purchase? || Repairs: who pays? || 6
+The hirer. || HIRER
+## Lease and hire purchase, side by side
+Now both on one page. This comparison has been asked more than twenty times. || LEASE ↔ HIRE PURCHASE
+First, whose is it in the end? In a lease it stays with the lessor. In hire purchase it goes to the user. || 1. OWNERSHIP: lease → LESSOR · hire purchase → HIRER at the end
+Second, depreciation. In a lease the lessor counts it. In hire purchase the hirer. || 2. DEPRECIATION: LESSOR ↔ HIRER
+Third, what may the user count as a cost? In a lease the whole rent. In hire purchase only the interest. || 3. COST for tax: whole RENT ↔ only the INTEREST
+Fourth, the first day. A lease usually wants nothing. Hire purchase wants a down payment. || 4. DOWN PAYMENT: usually none ↔ 15 to 25%
+And fifth, repairs. In an operating lease the lessor does them. In hire purchase the hirer. || 5. REPAIRS: lessor (operating lease) ↔ HIRER
+So an airline that wants new aircraft every few years takes a lease. One that wants to keep them for ever can take hire purchase. || Wants to CHANGE often → LEASE · wants to KEEP → HIRE PURCHASE
+Who claims depreciation in hire purchase? || Hire purchase: depreciation? || 6
+The hirer. || HIRER
+In a lease, may the user count the whole rent as a cost? || Lease: whole rent as a cost? || 6
+Yes. || YES
+And in hire purchase, the whole instalment? || Hire purchase: whole instalment as a cost? || 7
+No, only the interest in it. || ONLY the INTEREST
+## Shivamogga, Tunga Commercial Bank
+Now let us test this on a bigger machine. In Shivamogga, Nagesh has bought an earth mover for twenty lakh on hire purchase, and Prema at Tunga Commercial Bank reads his papers. || Tunga Commercial Bank, Shivamogga
+He paid twenty per cent on the first day. How much was that? || 20% of Rs 20 lakh = ? || 9
+Four lakh. || 20 × 20% = Rs 4 LAKH
+Sixteen lakh is left, in thirty-two equal parts without the interest. How much is one part? || Rs 16 lakh ÷ 32 = ? || 11
+Fifty thousand. || Rs 50,000 + interest
+Half of it is paid. Nagesh wants to pledge the machine to the bank for another loan. May he? || Half paid: may he PLEDGE the machine? || 7
+No, he is only a bailee. || NO: a BAILEE
+His brother signed as guarantor. If Nagesh stops paying, can the brother say, ask for half only? || Guarantor: liable only for half? || 7
+No, he is liable for the full amount. || NO: the FULL amount
+## Five questions, the way the paper asks them
+Halke has found the horn, so I will speak louder. First. What passes to the hirer on the first day? || 1. First day: what passes? || 6
+Possession. || POSSESSION
+Second. Which two parts are in every instalment? || 2. Two parts of an instalment? || 6
+Price and interest. || PRICE + INTEREST
+Third. A very large first payment is a must in hire purchase. Is that true? || 3. "A very large first payment is a must": true? || 7
+No. Fifteen to twenty-five per cent is usual. || NOT TRUE
+Fourth. In which year was the Hire-Purchase Act repealed? || 4. Act repealed: year? || 6
+Two thousand five. || 2005
+Fifth. Ownership stays with the financing company for ever. Is this a lease or hire purchase? || 5. Ownership never passes: which one? || 6
+A lease. || LEASE
+## From memory
+Hold on to the side, the road is bad here, and think. In which three points do a lease and hire purchase differ? || M: HIRE PURCHASE: possession at once, ownership with the last instalment, instalment = price + interest → LAW: 1972 Act never in force, repealed 2005 → bailment, then sale → PARTIES: vendor or financier, hirer, guarantor → LEASE ↔ HIRE PURCHASE: ownership, depreciation, cost, down payment, repairs || 15
+Whose it is in the end, who counts the depreciation, and what the user may count as a cost. || OWNERSHIP · DEPRECIATION · COST FOR TAX
+And when does the tractor become Halke's? || Halke is the owner: when? || 6
+With the last instalment. || LAST INSTALMENT
+Mr Tomar's finance company has looked at a number on its screen before it said yes. Seven hundred and forty, it says beside Halke's name. || Halke: 740
+Where does this number come from? Is it a rating or a score, and who may give it? Deshraj, take the horn away from him, please. || A RATING or a SCORE? Who gives it?

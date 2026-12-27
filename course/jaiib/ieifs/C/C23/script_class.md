@@ -18,7 +18,7 @@ N002 · Six hundred crore, five banks, and a chain. I asked what you would do, i
 
 > 1 C: "600 crore · 5 banks · 1 chain"
 
-N003 · One of you wrote, let them sell the loan to somebody who does only this. That is the answer. One house buys the bad loans from all the banks, and then one hand decides, not five.
+N003 · One of you wrote: let them sell the loan to a specialist company that does only this. That is the answer. One institution buys the bad loans from all the banks, so one hand decides instead of five.
 
 > 1 C: "Sell the loan to ONE house that does only this"
 
@@ -102,7 +102,7 @@ N022 · Now the money. Say NARCL and the five banks agree that this mill is wort
 
 > 1 C: "Loan 600 crore · agreed price 200 crore"
 
-N023 · Does it pay two hundred in cash? No, it has not so much. It pays fifteen per cent in cash. That is thirty crore.
+N023 · Does it pay two hundred in cash? No, it does not have that much cash. It pays fifteen per cent in cash, which is thirty crore.
 
 > 1 C: "15% CASH = Rs 30 CRORE"
 
@@ -168,7 +168,7 @@ N038 · Two words say what it wants. Clean banking and smart banking.
 
 > 1 C: "CLEAN and SMART BANKING"
 
-N039 · Clean means careful loans and good control. Smart means that machines do the dull work and the customer need not wait.
+N039 · Clean means careful lending and strong controls. Smart means digital systems handle the routine work so the customer does not have to wait.
 
 > 1 C: "CLEAN: sound lending, governance · SMART: technology, quick service"
 
@@ -250,7 +250,7 @@ N058 · R for risk and resilience, I for innovation, S for social and economic i
 
 > 1 C: "R: RISK AND RESILIENCE · I: INNOVATION · S: SOCIO-ECONOMIC IMPACT · E: EXCELLENCE"
 
-N059 · Has it helped? In December twenty twenty-five the bad loans of the public sector banks were at two point one per cent, as low as never before.
+N059 · Has it helped? In December twenty twenty-five the bad loans of the public sector banks were at two point one per cent, lower than ever before.
 
 > 1 C: "Gross bad loans: 2.10% (December 2025)"
 
@@ -354,7 +354,7 @@ N083 · At PSB Manthan, in twenty seventeen.
 
 > 1 C: "PSB MANTHAN, 2017"
 
-N084 · Fifth. Which four themes has EASERise?
+N084 · Fifth. What are the four themes of EASERise?
 
 > 1 C: "5. EASERise: four themes?" · H: 10 s
 

@@ -54,7 +54,7 @@ N010 · All of it.
 
 ## Who makes the money?
 
-N011 · The Reserve Bank, you say. That is nearly right. It alone may issue the bank notes of India. This is section twenty-two, and it has been asked many times.
+N011 · Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It alone may issue the bank notes of India, under section twenty-two, which has been asked many times.
 
 > 1 C: "SECTION 22: RBI has the SOLE RIGHT to issue BANK NOTES"
 
@@ -66,7 +66,7 @@ N013 · They only go through the Reserve Bank's hands on their way to you.
 
 > 1 C: "Put into circulation through RBI"
 
-N014 · Can you see it? On a one rupee note there stands the signature of the finance secretary, and not of the governor.
+N014 · Look closely at a one rupee note. It carries the signature of the finance secretary, and not the governor.
 
 > 1 C: "Re 1 note: signed by the FINANCE SECRETARY"
 
@@ -100,7 +100,7 @@ N021 · It begins with the two rupee note. A note of a thousand would be allowed
 
 > 1 C: "2 · 5 · 10 · 20 · 50 · 100 · 500 · 1,000 · 5,000 · 10,000"
 
-N022 · Three sections of this law are often mixed in a table, so look at them once. Twenty, the Reserve Bank must do the banking of the Central Government. Twenty-one, it has the right to do it. Twenty-two, notes.
+N022 · Three sections of the Reserve Bank of India Act are often mixed up in exam tables, so remember them together: twenty, RBI must do the Central Government's banking; twenty-one, it has the right to do it; twenty-two, issuing notes.
 
 > 1 C: "SECTION 20: duty to do Government business · 21: right to do it · 22: NOTES"
 
@@ -114,7 +114,7 @@ N024 · Ten thousand rupees.
 
 ## What stands behind it?
 
-N025 · Now to the goat. The note is only paper, so what makes it worth five hundred?
+N025 · Now let us look at that five hundred rupee note. It is only a piece of paper, so what makes it worth five hundred?
 
 > 1 C: "What makes paper worth Rs 500?"
 
@@ -172,7 +172,7 @@ N038 · The goat has left more than two thirds. So we lay it flat, we measure it
 
 > 1 C: "Ratan's note: measured, and paid"
 
-N039 · Has a customer a legal right to a new note for a burnt one?
+N039 · Does a customer have a legal right to a new note for a burnt one?
 
 > 1 C: "Burnt note: a legal RIGHT to payment?" · H: 6 s
 
@@ -220,7 +220,7 @@ N049 · First the door itself. Next month there is a fair, and we want to stand 
 
 > 1 C: "A table at the fair for 10 days?"
 
-N050 · No. A temporary place in the same town is free, if it stays for not more than one month.
+N050 · No. A bank needs no prior permission for a temporary counter in the same town, if it stays for not more than one month.
 
 > 1 C: "TEMPORARY OFFICE up to 1 MONTH, same town: NO PERMISSION needed"
 
@@ -260,7 +260,7 @@ N059 · Buying shares in another company is limited too. Thirty per cent of that
 
 > 1 C: "SHARES in a company: 30% of its capital or 30% of ours, the LESSER"
 
-N060 · How does the Reserve Bank see if banks reach everybody? It counts, once a year in July. The number is called the Financial Inclusion Index, and it goes from nought to a hundred.
+N060 · How does the Reserve Bank see if banks reach everybody? It counts, once a year in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred.
 
 > 1 C: "FINANCIAL INCLUSION INDEX (FI-Index): RBI, every July, 0 to 100, no base year"
 
@@ -314,7 +314,7 @@ N072 · No. She may get it, but only as a grace.
 
 > 1 C: "NO, grace"
 
-N073 · Head office wants a counter at the fair of Gwalior for twenty days, and the bank already has a branch there. Must it ask before?
+N073 · Head office wants a counter at the Gwalior fair for twenty days, and the bank already has a branch there. Must it ask the Reserve Bank first?
 
 > 1 C: "Fair counter, same city, 20 days: permission?" · H: 7 s
 

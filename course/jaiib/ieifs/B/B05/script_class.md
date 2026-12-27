@@ -86,7 +86,7 @@ N018 · In real life it is always smaller. Some people keep their notes at home 
 
 > 1 C: "In real life less: cash kept at home, extra reserves"
 
-N019 · So for a whole country we do it differently. We look at what came out in the end. We take the broad money, and divide it by the base money.
+N019 · So for a whole country we do it differently. We look at what came out in the end: we take broad money and divide it by base money, also called reserve money.
 
 > 1 C: "MONEY MULTIPLIER = BROAD MONEY ÷ RESERVE MONEY = M3 ÷ M0"
 
@@ -98,7 +98,7 @@ N021 · In words, each rupee of the Reserve Bank has become five and a half rupe
 
 > 1 C: "Each rupee of base money → Rs 5.50 of broad money"
 
-N022 · Which two do you need? The small one in the middle and the big one, M zero and M three. Not M one.
+N022 · Which two measures do you need? The smallest base, M zero, and the broadest measure, M three, not M one.
 
 > 1 C: "M3 and M0. Not M1."
 
@@ -174,7 +174,7 @@ N039 · Twenty-five.
 
 ## How fast does it run?
 
-N040 · Deshraj takes one hundred rupee note, and makes a small cross on it with a pencil. Then he buys tea leaves with it.
+N040 · Now let us move to our second idea, how fast money moves. Deshraj takes a hundred-rupee note, makes a small cross on it with a pencil, and buys tea leaves with it.
 
 > 1 C: "One marked note"
 
@@ -232,7 +232,7 @@ N053 · The multiplier.
 
 ## Rajkot, Bhadar Bank
 
-N054 · In Rajkot, Falguni is preparing a talk for new officers, with one small invented country. Jignesh plays the student. He has a calculator, and so do you.
+N054 · Now let us put both formulas together with four quick sums. In Rajkot, Falguni is preparing a talk for new officers using a small invented country, and Jignesh plays the student with his calculator ready.
 
 > 1 C: "Bhadar Bank, Rajkot: an invented country"
 
@@ -270,7 +270,7 @@ N062 · One hundred and sixty-five times one and a half is two hundred and forty
 
 ## Five questions, the way the paper asks them
 
-N063 · The marked note has come back to Deshraj, with a tea stain. For each hand that it went through, one question. First. How is the money multiplier defined?
+N063 · The marked note has come back to Deshraj with a tea stain, and here are five quick questions to wrap up. First: how is the money multiplier defined?
 
 > 1 C: "1. Money multiplier = ?" · H: 7 s
 
@@ -320,7 +320,7 @@ N074 · Because each loan lands in another account, and is a new deposit there.
 
 > 1 C: "LOAN → NEW DEPOSIT"
 
-N075 · Which two formulas have we had?
+N075 · Which two country-level formulas did we learn, one for the money multiplier and one for velocity?
 
 > 1 C: "Multiplier? Velocity?" · H: 10 s
 

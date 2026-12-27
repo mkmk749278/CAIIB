@@ -22,7 +22,7 @@ N003 · They meet in a market too. Only it has no roof, no lamp and no soya. It 
 
 > 1 C: "THE MONEY MARKET: no building, only a network"
 
-N004 · Here you see people calling prices, so today we use the grain market to understand all the others. What a market of money is, which kinds there are, what it is good for, and how a price is born.
+N004 · Here you see people calling out prices, so today we use the grain market to understand all financial markets: what a financial market is, what kinds exist, what it is good for, and how prices are discovered.
 
 > 1 C: "1. What it is 2. How it grew 3. The kinds 4. What it is good for 5. How a price is found"
 
@@ -194,7 +194,7 @@ N044 · Without the second nobody would like the first. You buy more gladly when
 
 > 1 C: "Secondary market gives LIQUIDITY"
 
-N045 · And a third way. On the exchange everything is standard, same size, same day, and a house in the middle guarantees.
+N045 · And a third way to sort them: on an exchange everything is standardised, same lot size, same settlement day, and a clearing house in the middle guarantees the trade.
 
 > 1 C: "EXCHANGE-TRADED: standard contracts, central counterparty"
 
@@ -240,7 +240,7 @@ N055 · And his sacks go where they are needed. With money it is the same, savin
 
 > 1 C: "4. SAVINGS → INVESTMENT"
 
-N056 · A money market can do two things more. It can pass on a risk to somebody who wants to carry it.
+N056 · A financial market can do two things more: it can pass on risk to somebody willing to carry it.
 
 > 1 C: "5. RISK TRANSFER"
 
@@ -290,7 +290,7 @@ N067 · On what does it depend? On supply and demand, on the news, on how much r
 
 > 1 C: "DEPENDS ON: supply and demand · information · attitude to risk · volatility · the market's rules"
 
-N068 · It works well only if many are there, if everybody sees the prices, and if it costs little. With three buyers it does not work.
+N068 · It works well only when many participants are present, everyone can see the prices, and trading costs are low. With just three buyers it does not work.
 
 > 1 C: "NEEDS: many participants, OPEN prices, low cost"
 

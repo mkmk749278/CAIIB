@@ -22,13 +22,13 @@ N003 · A part, perhaps. But if a bank gives all its money for twenty years, and
 
 > 1 C: "MATURITY MISMATCH: short deposits, long loans"
 
-N004 · In nineteen forty-seven the whole country stood where Mr Bakshi stands now. So today we hear how India built houses for long money, why they came, and why most of them became banks.
+N004 · In nineteen forty-seven the whole country stood where Mr Bakshi stands now. So today we see how India built special institutions for long-term money, why they came, and why most of them later became banks.
 
 > 1 C: "1. Why 2. What they do 3. IFCI, ICICI, IDBI 4. How they became banks 5. The five of today"
 
 ## Why the banks could not do it
 
-N005 · Imagine the first years after independence. The country needs steel, cement and power. Such a factory costs very much, and for years it earns nothing.
+N005 · Imagine the first years after independence. The country needs steel, cement and power. Such a factory costs a huge amount of money, and for years it earns nothing.
 
 > 1 C: "A steel plant: costs much, earns late"
 
@@ -70,7 +70,7 @@ N014 · Then it helps the other lenders. A bank gives a farmer a loan, and the D
 
 > 1 C: "REFINANCE: the DFI lends to the lender"
 
-N015 · And here is something you will need in the branch. If a bank does not lend enough to farmers and small firms, it must pay the missing part into a fund with one of these houses.
+N015 · And here is something you will need in the branch. If a bank does not lend enough to farmers and small firms, it must put the shortfall into a fund with one of these institutions, for farmers, that is the rural infrastructure fund, RIDF, with NABARD.
 
 > 1 C: "SHORTFALL in PRIORITY SECTOR lending → funds such as RIDF, with NABARD, SIDBI, NHB"
 
@@ -112,7 +112,7 @@ N024 · It was made by the government, by an act of its own, and not by the Rese
 
 > 1 C: "Set up by the GOVERNMENT, not by RBI"
 
-N025 · It also founded others. A management school near Delhi, a company that gives ratings, one for tourism, and one for villages.
+N025 · It also founded others. The Management Development Institute near Delhi, the rating company ICRA, a finance company for tourism, and an organisation for village development in the north-east.
 
 > 1 C: "IFCI founded: MDI · ICRA · TFCI · RGVN"
 
@@ -146,7 +146,7 @@ N032 · In nineteen ninety-nine it did something that no Indian house of this ki
 
 > 1 C: "1999: first Indian DFI on the NEW YORK STOCK EXCHANGE (first Asian outside Japan)"
 
-N033 · And in two thousand two it did something that sounds strange. The mother went into her own daughter. ICICI became a part of ICICI Bank.
+N033 · And in two thousand two it did something that sounds unusual: the parent company merged into its own daughter company, ICICI became part of ICICI Bank.
 
 > 1 C: "2002: ICICI merged INTO ICICI BANK"
 
@@ -168,7 +168,7 @@ N037 · The third came in nineteen sixty-four. IDBI, the Industrial Development 
 
 > 1 C: "1964: IDBI, INDUSTRIAL DEVELOPMENT BANK OF INDIA · owned by RBI"
 
-N038 · It should lead all the others. It brought them to one table, it refinanced them and the banks, and it gave technical advice.
+N038 · It was meant to lead all the others. It brought them to one table, it refinanced them and the banks, and it gave technical advice.
 
 > 1 C: "APEX: coordinated other DFIs · refinance · technical help"
 
@@ -210,7 +210,7 @@ N047 · Coffee.
 
 ## Why did they become banks?
 
-N048 · For forty years this went well. Then in the nineties the ground moved.
+N048 · For forty years this worked well. Then in the nineties the ground shifted.
 
 > 1 C: "The 1990s"
 
@@ -260,7 +260,7 @@ N059 · Today five of them stand under the Reserve Bank. They are called all Ind
 
 > 1 C: "5 ALL INDIA FINANCIAL INSTITUTIONS (AIFIs), regulated by RBI"
 
-N060 · NABARD for the village, SIDBI for small firms, NHB for houses. EXIM Bank for foreign trade. And the youngest, from twenty twenty-one, NaBFID for roads and power.
+N060 · Listen carefully to all five names: NABARD for villages, SIDBI for small firms, NHB for housing, EXIM Bank for foreign trade, and the youngest, set up in twenty twenty-one, NaBFID for roads and power.
 
 > 1 C: "NABARD · SIDBI · NHB · EXIM BANK · NaBFID (2021)"
 
@@ -268,7 +268,7 @@ N061 · Three of them mostly give refinance, those for village, small firms and 
 
 > 1 C: "REFINANCE: NABARD, SIDBI, NHB · DIRECT: EXIM Bank, NaBFID"
 
-N062 · IFCI, ICICI, IDBI and UTI are not among the five any more. UTI is a mutual fund, and in the options it stands there very often.
+N062 · IFCI, ICICI, IDBI and UTI are not among those five any more. Watch out for UTI in particular, it is a mutual fund, and exam questions often put it among the options as a trap.
 
 > 1 C: "NOT AIFIs today: IFCI, ICICI, IDBI, UTI"
 
@@ -294,7 +294,7 @@ N067 · Five.
 
 ## Ichalkaranji, Warna Commercial Bank
 
-N068 · In Ichalkaranji they weave cotton, and Warna Commercial Bank lives from the looms. Sameena brings four papers, and Rohan has just finished his tea.
+N068 · Now let us test what we learned with four branch questions: in Ichalkaranji, where they weave cotton, Warna Commercial Bank serves the looms, and Sameena brings four papers to Rohan right after his tea.
 
 > 1 C: "Warna Commercial Bank, Ichalkaranji"
 
@@ -306,7 +306,7 @@ N070 · It gives long money, and it can wait.
 
 > 1 C: "LONG-TERM money that can wait"
 
-N071 · The old owner says, in seventy-six we got a cheap loan for cotton mills. From which house was that?
+N071 · The old owner says, in seventy-six we got a cheap loan for cotton mills. From which institution was that?
 
 > 1 C: "Cheap loan for cotton mills, 1976: from?" · H: 7 s
 
@@ -322,7 +322,7 @@ N074 · Into the rural infrastructure fund, RIDF, with NABARD.
 
 > 1 C: "RIDF, with NABARD"
 
-N075 · And on a list there stand IFCI, IDBI, UTI and SIDBI. Which one of them is still one of the five?
+N075 · Suppose an exam question lists IFCI, IDBI, UTI and SIDBI. Which one of them is still one of the five?
 
 > 1 C: "IFCI · IDBI · UTI · SIDBI: which is an AIFI today?" · H: 7 s
 
@@ -340,7 +340,7 @@ N078 · IFCI.
 
 > 1 C: "IFCI"
 
-N079 · Second. The parent goes into the daughter. What is this called?
+N079 · Second. A parent company merges into its own subsidiary. What is this called?
 
 > 1 C: "2. Parent merges into its subsidiary?" · H: 6 s
 

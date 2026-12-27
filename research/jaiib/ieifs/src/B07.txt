@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for B07.
 ===
 ## Opening
-It rained in the night, and Guddi has wiped her slate. Sixty again. Good for us. But in the newspaper on the tea table there is another number, and it is the one that moves the whole country. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026
+It rained in the night, and Guddi has wiped her shop slate, back down to sixty, which is good for us. But in the newspaper on the tea table there is another price number, and it is the one that moves the whole country. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026
 Prices rise by so many per cent, it says. For whom? Kashibai buys rice and medicine, Badri buys wheat by the wagon. Whose bag was weighed there, and who has packed it? || Whose bag? Who packs it?
 There are two bags. One is a shopping bag, and the other one is a wagon. And there is a third measure that has no bag at all. || 1. The shopping bag: CPI 2. The wagon: WPI 3. No bag: GDP DEFLATOR
 At the end we look at the number that the Reserve Bank must defend. || 4. The target
@@ -34,7 +34,7 @@ And in the wagon there are three heaps. The smallest is fuel and power, about fo
 And the largest by far is manufactured products, what the factories make, at about sixty-three per cent. || MANUFACTURED PRODUCTS 63.13%: the highest weight (old: 64.23%)
 The wagon also has a new base year. It was twenty eleven to twelve. Since June twenty twenty-six it is twenty twenty-two to twenty-three. || WPI base: 2022-23, since June 2026 (old: 2011-12)
 This one comes out every month, too. || WPI: MONTHLY
-Together with it, something new was born, the Producer Price Index. It follows what the makers get, and what they pay for their materials. There is even one for seven services. || PRODUCER PRICE INDEX (PPI), new in 2026: output · input · 7 services
+Alongside the new WPI, something new was also introduced: the Producer Price Index. It tracks what producers receive and what they pay for their materials, and there is even a separate index covering seven services. || PRODUCER PRICE INDEX (PPI), new in 2026: output · input · 7 services
 What the makers pay is measured with taxes and transport, because they really pay that. || INPUT PPI: at PURCHASER'S PRICE
 What weighs most in the family's bag, and what weighs most in the wagon? || Heaviest in CPI? In WPI? || 9
 Food in the bag. Factory goods in the wagon. || CPI: FOOD · WPI: MANUFACTURED PRODUCTS
@@ -56,19 +56,19 @@ Prices are ten per cent higher than in the base year. || +10% since the base yea
 Nominal GDP six hundred, real GDP three hundred. How large is the deflator? || Nominal 600, real 300: deflator? || 9
 Two hundred. || 200
 ## Three small sums
-At the end of one year the CPI stood at one hundred and eighteen. A year later it was one hundred and twenty-four point six. How high was inflation? || CPI 118 → 124.6
+Now let us see how exam questions ask you to calculate inflation from index numbers. Suppose at the end of one year the CPI stood at one hundred and eighteen, and a year later it was one hundred and twenty-four point six. How high was inflation? || CPI 118 → 124.6
 The difference is six point six. Divide it by the old number, one hundred and eighteen. That is zero point zero five five nine, so about five point six per cent. || 6.6 ÷ 118 = 0.0559 → 5.59%
 Now try one alone. The index goes from two hundred to two hundred and ten. || Index 200 → 210
 What is the inflation? || Inflation? || 12
 Ten by two hundred, five per cent. || 5%
 The second kind goes backwards. In December the index was one hundred and eighty-nine. That was nought point one per cent less than in November. What was it in November? || December 189 = 0.1% LESS than November. November?
-Many take a little from one hundred and eighty-nine. But November was the larger one. December is ninety-nine point nine per cent of November. || 189 = 99.9% of November
+Many students wrongly subtract from one hundred and eighty-nine, but remember, November was the larger number. Since December is zero point one per cent lower, December is ninety-nine point nine per cent of November. || 189 = 99.9% of November
 So divide one hundred and eighty-nine by zero point nine nine nine, and you get one hundred and eighty-nine point one nine. || 189 ÷ 0.999 = 189.19
 ## The number to defend
 Which of the three does the Reserve Bank look at? It has chosen the family's bag, the CPI, in twenty fourteen. || RBI uses the CPI (headline), adopted in 2014
 Why not the wagon? Because people buy bread, and not wagons, and because the wagon has no services. || Families pay retail prices, and services too
 And how much may prices rise? The aim is four per cent. Two above and two below are allowed. So everything between two and six is all right. || TARGET: CPI 4%, tolerance ±2% → 2% to 6%
-The central government sets this for five years, after talking to the Reserve Bank. In March twenty twenty-six it said the same again, up to March twenty thirty-one. || Set by the CENTRAL GOVERNMENT for 5 years: 1 April 2026 to 31 March 2031 (before: 2021 to 2026)
+The central government sets this target for five years in consultation with the Reserve Bank, and in March twenty twenty-six it retained the same target up to March twenty thirty-one. || Set by the CENTRAL GOVERNMENT for 5 years: 1 April 2026 to 31 March 2031 (before: 2021 to 2026)
 And what if it goes wrong? One bad month is not enough. If the average is outside for three quarters, one after the other, the Reserve Bank has failed. || FAILURE: average outside 2% to 6% for THREE quarters in a row
 Then it must write a letter to the government explaining why it happened, what it will do, and by when inflation will be back inside the band. || RBI's written REPORT to the Central Government: reasons, remedies, time (Section 45ZN)
 Inflation is at six and a half per cent for two months, and then at five. Has the Reserve Bank failed? || 6.5% for two months, then 5%: failed? || 8
@@ -76,7 +76,7 @@ No. It takes three quarters, not two months. || NO
 What is the highest inflation that is still allowed? || Upper limit? || 6
 Six per cent. || 6%
 ## Bhusawal, Tapti Commercial Bank
-In Bhusawal, Rohini reads the note that Farooq has written for the head office. She has a red pencil behind her ear, and the note is short. || Tapti Commercial Bank, Bhusawal
+Now let us check your understanding with four quick office examples. In Bhusawal, Rohini is checking a short note that Farooq has written for the head office, with a red pencil behind her ear. || Tapti Commercial Bank, Bhusawal
 He writes, the wholesale index is published by the National Statistical Office. Does she need the red pencil? || "WPI is published by the NSO": right? || 7
 Yes. It is the Office of the Economic Adviser. || WRONG: OFFICE OF ECONOMIC ADVISER
 Nominal GDP is nine hundred and ninety, and real GDP is eight hundred and twenty-five. He writes that the deflator is one hundred and twenty. Is he right? || 990 ÷ 825 × 100 = 120? || 14

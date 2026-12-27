@@ -41,7 +41,7 @@ And now with your calculator. What is the yield for a whole year? || × 365 ÷ 1
 Seven point two seven per cent. || YIELD = 7.27% a year
 ## The bank's paper
 The second paper is from a bank. The certificate of deposit, C-D. It is like a fixed deposit that you can sell to somebody else. || CERTIFICATE OF DEPOSIT (CD): a deposit that can be SOLD (negotiable), UNSECURED
-It is a promise to pay on a fixed day, and it exists only in the computer. || USANCE PROMISSORY NOTE · only in DEMAT form
+It is a promise to pay on a fixed day, and it exists only in electronic, or demat, form. || USANCE PROMISSORY NOTE · only in DEMAT form
 Who may issue it? Commercial banks, regional rural banks and small finance banks. Co-operative banks may not. || ISSUED BY: commercial banks, RRBs, SMALL FINANCE BANKS · NOT co-operative banks
 The smallest piece is five lakh rupees, and then it goes on in steps of five lakh. Before twenty twenty-one it was one lakh. || Minimum Rs 5 LAKH and multiples (old: Rs 1 lakh)
 It runs from seven days to one year. || 7 DAYS to 1 YEAR
@@ -62,10 +62,10 @@ The size and the time are the same as with the bank's paper, five lakh, and seve
 But because it has no security, somebody must check the company first. A rating agency gives it marks, and it needs at least A three. || CREDIT RATING: at least A3
 Old notes speak of two agencies for those who borrow over a thousand crore. This rule is gone since April twenty twenty-four. || Old: two ratings above Rs 1,000 crore a year → DROPPED, 1 April 2024
 Its loans with the banks must be in order, that is, standard. || Bank loans classified STANDARD
-A company need not show a fixed wealth any more. But other bodies, such as a limited liability partnership, need a net worth of a hundred crore. || OTHER BODIES (for example an LLP): net worth Rs 100 CRORE · companies: no fixed amount now
+A company no longer needs to show a minimum net worth, though other bodies such as a limited liability partnership still need a net worth of a hundred crore. || OTHER BODIES (for example an LLP): net worth Rs 100 CRORE · companies: no fixed amount now
 And there must be a bank in between, the issuing and paying agent. On the last day the money must be there by three in the afternoon. || ISSUING AND PAYING AGENT (IPA) compulsory · repayment money by 3 P.M.
 There are no days of grace. And no bank may promise to pay in its place. || NO grace days · NO underwriting or co-acceptance · NO call or put option
-How much may private people buy, all of them together? A quarter of the issue, twenty-five per cent. || INDIVIDUALS (with HUFs) together: up to 25% of the issue
+How much may individual investors buy, all of them together? A quarter of the issue, twenty-five per cent. || INDIVIDUALS (with HUFs) together: up to 25% of the issue
 And who does not pay back may not issue again until all is paid, or for six months, whichever comes first. || DEFAULT: barred until repaid or 6 MONTHS, whichever is earlier
 Which rating does a commercial paper need at least? || CP: lowest rating? || 6
 A three. || A3
@@ -78,7 +78,7 @@ The fourth paper has the coffee ring. Halke sold sacks to a mill, and the mill w
 Now our bank needs money too. It goes to another bank with this bill, and gets money for it. The bill is discounted a second time. || BILLS REDISCOUNTING SCHEME (BRDS): a bill discounted a SECOND time, bank to bank
 It does not send all the little bills. It writes one paper over all of them, the derivative usance promissory note. || DERIVATIVE USANCE PROMISSORY NOTE: one paper for many bills
 This goes for at least fifteen days, and up to ninety. || 15 to 90 DAYS
-Which bills may be used? Real trade bills with a date in the future. A bill that is due at sight cannot. || Genuine USANCE bills · NOT demand bills
+Which bills may be used? Genuine trade bills payable at a future date. A bill that is due at sight cannot be used. || Genuine USANCE bills · NOT demand bills
 Nor bills for services, such as an I-T firm writes. || NOT bills for SERVICES
 And if a finance company has discounted the bill before? Only if it was for a small truck, or a vehicle with two or three wheels. || Bills discounted by NBFCs: only light trucks, two- and three-wheelers
 Mutual funds may take part too, but only on the side that gives the money. || MUTUAL FUNDS: only as LENDERS
@@ -105,7 +105,7 @@ Third. How much was the smallest certificate of deposit before twenty twenty-one
 One lakh then, five lakh now. || Rs 1 LAKH → Rs 5 LAKH
 Fourth. What is the shortest time for a commercial paper? || 4. CP: shortest time? || 6
 Seven days. || 7 DAYS
-Fifth. Has a commercial paper a longer life than a certificate of deposit? || 5. CP longer than CD? || 7
+Fifth. Does a commercial paper have a longer maximum tenure than a certificate of deposit? || 5. CP longer than CD? || 7
 No. Both end after one year at most. || NO: both up to 1 YEAR
 ## From memory
 Turn all four face down. Who signs each of them? || M: FOUR PAPERS → T-BILL: Government of India, 91, 182, 364, Rs 10,000, Wednesday, T+1 → CD: banks not co-operative, 5 lakh, 7 days to 1 year, no loan → CP: company, A3, 5 lakh, individuals 25%, 3 p.m. → BILLS: rediscounted, 15 to 90 days, no services → YIELD = gain ÷ price × 365 ÷ days || 12

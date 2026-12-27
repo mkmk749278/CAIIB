@@ -32,7 +32,7 @@ N005 · Badri lends money too. Is he a bank?
 
 > 1 C: "Badri lends money. Is he a bank?"
 
-N006 · No, because he lends his own money. A bank takes deposits from the public, and uses them to lend or to invest.
+N006 · No, because he lends his own money. Under section five b, a bank takes deposits from the public and uses them to lend or to invest.
 
 > 1 C: "SECTION 5(b): BANKING = accepting DEPOSITS from the PUBLIC, for LENDING or INVESTMENT"
 
@@ -128,11 +128,11 @@ N028 · No.
 
 ## Who sits at the top?
 
-N029 · A bank is led by its directors, and not by an outside firm that is paid for it. Such a firm was called a managing agent, and section ten forbids it.
+N029 · That settles what a bank may trade and hold; now let us look at who runs the bank. A bank must be led by its directors, not by a paid outside firm called a managing agent, which section ten forbids.
 
 > 1 C: "SECTION 10: NO MANAGING AGENT"
 
-N030 · You know the next one from the coins. At least fifty-one per cent of the board must have learned something useful.
+N030 · You already heard the next rule in our last class. At least fifty-one per cent of the board must have special knowledge in fields useful to a bank.
 
 > 1 C: "SECTION 10A: at least 51% with special knowledge or experience"
 
@@ -170,7 +170,7 @@ N038 · Now a word to the owners, because they always want their money first.
 
 > 1 C: "The owners"
 
-N039 · Before it opens, a bank must have a minimum of capital. That is section eleven. A minimum, mind you. The law never says how rich a bank may be.
+N039 · Before it opens, a bank must have a minimum amount of capital. That is section eleven. Only a minimum, mind you, the law never sets a ceiling on how much capital a bank can have.
 
 > 1 C: "SECTION 11: MINIMUM paid-up capital and reserves"
 
@@ -178,7 +178,7 @@ N040 · However many shares somebody has, he may not vote with more than twenty-
 
 > 1 C: "SECTION 12: VOTING RIGHTS at most 26% (old: 10%)"
 
-N041 · And when may they have a dividend? First all the old costs of starting must be off the books, the costs of founding, for example.
+N041 · And when may they have a dividend? First, all the old starting expenses, like the cost of setting up the bank, must be written off the books.
 
 > 1 C: "SECTION 15: NO DIVIDEND until capitalised expenses are written off"
 
@@ -198,7 +198,7 @@ N045 · And if a bank takes something out of this fund, it must tell the Reserve
 
 > 1 C: "Taking money OUT: report to RBI within 21 DAYS"
 
-N046 · Our profit is fifty crore. How much goes into the reserve fund at least?
+N046 · Our profit is fifty crore. By law, how much goes into the reserve fund at least?
 
 > 1 C: "Profit 50 crore: to the Reserve Fund at least?" · H: 9 s
 
@@ -216,11 +216,11 @@ N049 · Twenty-six per cent.
 
 ## Shares and friends
 
-N050 · May a bank own another company? A daughter company, yes, if she does something that belongs to banking.
+N050 · May a bank own another company? Yes, it may own a subsidiary company, as long as that company does work related to banking.
 
 > 1 C: "SECTION 19(1): SUBSIDIARY only for PERMITTED business"
 
-N051 · But a daughter that makes shoes, no.
+N051 · But a subsidiary that makes shoes, no.
 
 > 1 C: "No subsidiary for other business"
 
@@ -248,7 +248,7 @@ N057 · And in section twenty-one the Reserve Bank may say to whom banks shall l
 
 > 1 C: "SECTION 21: RBI may control ADVANCES"
 
-N058 · Which section holds the rule for daughter companies and for shares?
+N058 · Which section holds the rule for subsidiaries and for shares?
 
 > 1 C: "Subsidiaries and shares: Section?" · H: 6 s
 
@@ -292,7 +292,7 @@ N067 · Forty per cent.
 
 ## Who gets it after me?
 
-N068 · And one that every customer asks, since November twenty twenty-five. You may name four people who get your money.
+N068 · Now one last rule that every customer asks about at the counter, since November twenty twenty-five: you may name up to four nominees to receive your money.
 
 > 1 C: "NOMINATION: up to FOUR persons, since 1 November 2025 (old: one)"
 
@@ -322,7 +322,7 @@ N074 · For the loan.
 
 ## Durg, Shivnath Bank
 
-N075 · In Durg the directors meet tomorrow, and Ananya looks through their wishes. Farooq keeps the book of the law on his knees.
+N075 · Now let us test these rules with four quick cases: in Durg, the directors of Shivnath Bank meet tomorrow, and Ananya looks through their wishes while Farooq keeps the book of the law on his knees.
 
 > 1 C: "Shivnath Bank, Durg"
 
@@ -342,7 +342,7 @@ N079 · No. Twenty per cent of eighty is sixteen.
 
 > 1 C: "NO: 16 CRORE"
 
-N080 · A large customer asks for a loan, and brings shares of Shivnath Bank as security. May they?
+N080 · A large customer asks for a loan, and brings shares of their own bank, Shivnath Bank, as security. May they accept it?
 
 > 1 C: "Loan against the bank's OWN shares?" · H: 6 s
 

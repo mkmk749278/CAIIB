@@ -106,7 +106,7 @@ N023 · In an old paper the answer is, finance companies are not allowed at all.
 
 > 1 C: "Read the question: CALL or TERM?"
 
-N024 · And who has made a term deal can end it only after fourteen days.
+N024 · Once a term money deal is made, it can be exited only after fourteen days.
 
 > 1 C: "Term deal: may end only after 14 DAYS"
 
@@ -176,7 +176,7 @@ N040 · For the other side, which buys first and gives back later, it is a rever
 
 > 1 C: "REVERSE REPO: the same deal seen by the LENDER"
 
-N041 · A real sale is for ever. A repo is not.
+N041 · An outright sale is permanent, whereas a repo is not.
 
 > 1 C: "NOT an outright sale"
 
@@ -300,11 +300,11 @@ N070 · The smallest offer was one crore.
 
 > 1 C: "Smallest bid: Rs 1 CRORE"
 
-N071 · The bonds that a bank gave had to live at least as long as the loan. It could change them for others in between, as often as it liked.
+N071 · The bonds that a bank pledged had to have a maturity at least as long as the loan, though it could substitute them with other bonds in between as often as it liked.
 
 > 1 C: "Security: at least as long as the loan · may be EXCHANGED any number of times"
 
-N072 · And every three months it was checked what they were worth.
+N072 · And their value was checked every three months.
 
 > 1 C: "Valued QUARTERLY"
 
@@ -344,7 +344,7 @@ N081 · For company bonds and commercial paper.
 
 > 1 C: "CORPORATE BONDS, CP, debentures"
 
-N082 · How much of the second round had to go to small finance companies?
+N082 · How much of the second round had to go to small and mid-sized NBFCs and microfinance firms?
 
 > 1 C: "TLTRO 2.0: share for small NBFCs and MFIs?" · H: 6 s
 
