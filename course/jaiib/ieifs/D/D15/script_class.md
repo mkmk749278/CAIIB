@@ -230,7 +230,7 @@ N053 · A commercial bank.
 
 > 1 C: "COMMERCIAL"
 
-N054 · Somebody arranges a merger of two cement companies.
+N054 · Which kind of bank arranges a merger of two cement companies?
 
 > 1 C: "Arranges a merger: which bank?" · H: 6 s
 
@@ -238,7 +238,7 @@ N055 · A merchant bank.
 
 > 1 C: "MERCHANT"
 
-N056 · Somebody must keep a cash reserve ratio.
+N056 · And which kind must keep a cash reserve ratio?
 
 > 1 C: "Keeps CRR: which bank?" · H: 6 s
 

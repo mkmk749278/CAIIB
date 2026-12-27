@@ -64,9 +64,9 @@ And our danger is that a loan is not repaid. Their danger is a false word in a p
 In short, we are asset-oriented, and they are management-oriented. || ASSET-ORIENTED ↔ MANAGEMENT-ORIENTED
 Now you. Somebody gives a personal loan for a wedding. Which kind of bank? || Personal loan: which bank? || 6
 A commercial bank. || COMMERCIAL
-Somebody arranges a merger of two cement companies. || Arranges a merger: which bank? || 6
+Which kind of bank arranges a merger of two cement companies? || Arranges a merger: which bank? || 6
 A merchant bank. || MERCHANT
-Somebody must keep a cash reserve ratio. || Keeps CRR: which bank? || 6
+And which kind must keep a cash reserve ratio? || Keeps CRR: which bank? || 6
 A commercial bank. || COMMERCIAL
 Who is the regulator of merchant banks, the Reserve Bank or SEBI? || Merchant banks: RBI or SEBI? || 6
 SEBI. || SEBI

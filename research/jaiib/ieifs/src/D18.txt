@@ -1,0 +1,125 @@
+# D18 · "Three by nine" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D8.9 to D8.11 (forwards, forward rate agreements, futures, options).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". Risk Management Directions as changed in October and December 2026.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customers Mr Bakshi (tiles), Halke, Badri. Case: Kabini Commercial Bank, Mysuru: Prakash, Leela.
+- Greeting / goodbye: fresh for D18.
+===
+## Opening
+Take a chalk, Mythili, and draw a long line on the floor. Yes, on the floor. At one end write today, at the other end twelve months. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Mr Bakshi needs a loan that begins in three months and runs for six. Please stand where it begins. That is three. And now walk six months. Where are you? || Starts at 3 · + 6 months · ends at 9
+At nine. So the contract is three by nine, and not three by six. The second number is where it ends, and not how long it lasts. || 3 × 9
+We stay on this line today. First the forward, then this contract for interest, then the future, and then the option, where you may say no. || 1. Forward 2. FRA 3. Future 4. Option 5. What an option is worth
+## The forward
+Halke will get forty thousand dollars in three months. Today he agrees with our bank on eighty-four rupees sixty. || Halke: 40,000 dollars in 3 months at 84.60
+On that day he brings the dollars and gets eighty-four sixty, whatever the market says. Both sides are bound. || FORWARD: price fixed TODAY, exchange LATER, BOTH are bound
+It is made between him and the bank, to measure. Any amount, any date. || OVER THE COUNTER · any AMOUNT, any DATE
+A forward for currency means later than two working days. Up to two days it is still spot. || Later than T+2
+If the paper says that a forward has a fixed standard maturity, that is wrong. || TRAP: "standard maturity" is WRONG for a forward
+How long may it run? As long as the business behind it. The hedge must not be larger or longer than the real bill. || HEDGE: not LARGER and not LONGER than the real exposure
+And the papers? Up to five million dollars in all, a customer need not show the bills. The limit was changed in October twenty twenty-six. || Without showing papers: up to USD 5 MILLION in all (since October 2026)
+One more new rule. When an importer buys dollars forward to pay for goods, the bank must keep twenty per cent of the amount as a reserve with the Reserve Bank. || FOREIGN EXCHANGE RISK RESERVE: 20% of the rupee amount, kept with RBI
+Halke is not touched by it, because he sells dollars. And small enterprises are exempt. || NOT for those who SELL dollars · micro and small enterprises exempt
+Is a forward traded on an exchange? || Forward: on an exchange? || 6
+No, it is over the counter. || NO: OTC
+An importer must pay in fifteen months. Can he take a forward for fifteen months? || Bill in 15 months: forward for 15 months? || 8
+Yes, as long as the bill itself. || YES: up to the exposure
+Flexible date, standard date. Which one belongs to a forward? || Forward: flexible or standard date? || 6
+Flexible. || FLEXIBLE
+## The contract for interest
+What Mr Bakshi needs is a forward on interest. Its name is forward rate agreement, F-R-A. || FRA = FORWARD RATE AGREEMENT
+Nobody lends money in it. Two parties only fix an interest rate for one period in the future. Later the difference is paid in cash. || Fixes an INTEREST RATE for ONE future period · only the DIFFERENCE is paid
+It protects against a change in short-term interest rates. || Hedges SHORT-TERM INTEREST RATE risk
+More than twenty past questions ask only about the two numbers. The first says when it starts, the second when it ends. || M × N: M = START, N = END
+And the time of the loan is the second minus the first. Nine minus three is six months. || LENGTH = N − M: 9 − 3 = 6 months
+Suppose he fixed eight per cent, and in three months the market asks nine. The loan would be fifty lakh. || Fixed 8% · market 9% · Rs 50 lakh · 6 months
+One per cent of fifty lakh is fifty thousand for a year. For half a year it is twenty-five thousand. He gets this from the other side, roughly. || 50,00,000 × 1% × 6 ÷ 12 = Rs 25,000 (before discounting)
+So his loan costs nine, but he gets one back. He pays eight, as he wished. || 9 − 1 = 8%
+How do you write a loan that starts in six months and lasts three? || Starts in 6 months, lasts 3: ? || 8
+Six by nine. || 6 × 9
+In a three by six agreement, how long is the loan? || 3 × 6: how long? || 6
+Three months. || 6 − 3 = 3 MONTHS
+How many parties are there in such an agreement? || FRA: how many parties? || 6
+Two, a buyer and a seller. || 2: BUYER and SELLER
+## The future
+Now the brother of the forward, who lives on the exchange. || FUTURE: on an EXCHANGE
+Everything is standard there. The amount and the last day are fixed. You take it as it is, or you leave it. || STANDARD amount, STANDARD date
+Before you begin, you put down a deposit, the initial margin. || INITIAL MARGIN
+And every evening it is settled. If the price went against you today, you pay today. This is called mark to market. || DAILY settlement: MARK TO MARKET
+So nobody can hide a big loss until the end. And the clearing corporation guarantees the rest. || CLEARING CORPORATION guarantees: hardly any default risk
+Currency futures run for twelve months at most, and only for the seven pairs that you know. || CURRENCY FUTURES: up to 12 MONTHS · 7 PAIRS · settled in RUPEES
+The exchange has opening hours. Forwards between banks go on all night. || FUTURES: exchange hours · FORWARDS: 24 hours
+Now, how is the price of a future found? From today's price and the two interest rates. Take spot eighty-four rupees, India seven per cent, America five, for six months. || Spot 84 · India 7% · America 5% · 6 months
+For half a year this is three and a half per cent here, and two and a half there. || Half a year: 3.5% and 2.5%
+Eighty-four, multiply by one point zero three five, divide by one point zero two five. The answer is eighty-four rupees eighty-two. || 84 × 1.035 ÷ 1.025 = Rs 84.82
+The dollar is costlier later, because our interest is higher. || HIGHER interest in India → dollar at a PREMIUM
+Forward or future, where is there a daily settlement? || Daily settlement: forward or future? || 6
+In a future. || FUTURE
+What do you put down before you may trade a future? || Before you trade a future you pay? || 6
+The initial margin. || INITIAL MARGIN
+For how many months can a currency future run at most? || Currency future: at most? || 6
+Twelve. || 12 MONTHS
+## The option
+Forward and future bind you. What if you want protection, but also the chance? Then you buy an option. || OPTION: protection AND a chance
+It is like booking a hall for a wedding. You pay a deposit. If you find a better hall, you do not come, and only the deposit is lost. || You pay a PREMIUM · you MAY, you need not
+There are two. A call is the right to buy. A put is the right to sell. || CALL = right to BUY · PUT = right to SELL
+The price in the contract is the strike price. || STRIKE PRICE: the price fixed in the option
+Who buys a call? Someone who thinks the price will rise. And a put helps you when the price falls. || CALL buyer: expects a RISE · PUT buyer: expects a FALL
+Badri has wheat in his store, and he is afraid of a lower price. He buys a put. || Afraid of a LOWER price: PUT
+The buyer has a right and no duty. The seller, called the writer, has the duty, and gets the premium for it. || BUYER: RIGHT · SELLER (WRITER): DUTY, receives the premium
+So the buyer can lose only the premium. The seller of a call can lose without limit. || BUYER loses at most the PREMIUM · CALL SELLER: unlimited
+And when may you use it? A European option only on the last day. An American one on any day until then. || EUROPEAN: only on the LAST day · AMERICAN: ANY day until then
+This has nothing to do with the place. Both are traded all over the world. || Names, not places
+What right does the buyer of a put have? || PUT buyer: right to? || 6
+The right to sell. || SELL
+Which option can you use on any day before the end? || Any day before the end: which option? || 6
+The American one. || AMERICAN
+Does the buyer of a put have a duty? || PUT buyer: a duty? || 6
+No. || NO: only the SELLER
+Somebody buys a call. Does he hope that the price goes up or down? || CALL buyer hopes: up or down? || 6
+Up. || UP
+## What an option is worth
+A call has a strike of five hundred, and the share costs six hundred and fifty. You can buy for five hundred what is worth six hundred and fifty. || CALL: strike 500, share 650
+So the option is worth a hundred and fifty. This is the intrinsic value. || INTRINSIC VALUE = 650 − 500 = Rs 150
+For a call, market price minus strike. For a put, strike minus market price. And it is never below zero. || CALL: SPOT − STRIKE · PUT: STRIKE − SPOT · never below 0
+If it is worth something, it is in the money. If both prices are equal, it is at the money. If it is worth nothing, it is out of the money. || IN the money · AT the money · OUT of the money
+Until the last day you pay a little more than that, because something can still happen. This part is the time value. || PREMIUM = INTRINSIC VALUE + TIME VALUE
+Now a full sum. You buy a hundred units at one thousand eight hundred, and pay a premium of one hundred for each. Then you sell at two thousand one hundred and fifty. || 100 units · buy 1,800 · premium 100 · sell 2,150
+The gain for one unit is three hundred and fifty. Subtract the premium, two hundred and fifty remain. || 2,150 − 1,800 = 350 · 350 − 100 = 250
+Times a hundred is twenty-five thousand rupees. || 250 × 100 = Rs 25,000
+And a word for the newspaper. All contracts that are still open, not closed and not expired, are the open interest. || OPEN INTEREST: contracts still OPEN
+A put has a strike of three hundred, and the share costs two hundred and sixty. What is the intrinsic value? || PUT: strike 300, share 260: intrinsic value? || 9
+Forty rupees. || 300 − 260 = Rs 40
+A call has a strike of eighty-five, and the dollar is at eighty-four. Is it in the money or out of the money? || CALL: strike 85, dollar 84: in or out? || 9
+Out of the money. || OUT OF THE MONEY
+What is the number of all open contracts called? || All open contracts: called? || 6
+Open interest. || OPEN INTEREST
+## Mysuru, Kabini Commercial Bank
+Now let us test all of this at one desk in Mysuru. At Kabini Commercial Bank, Prakash has three customers before lunch, and Leela sits beside him with the calculator. || Kabini Commercial Bank, Mysuru
+A silk exporter wants to hedge four million dollars, and has not brought the bills. He has no other hedges. Is that possible? || 4 million dollars, no papers shown: possible? || 9
+Yes, up to five million. || YES: up to USD 5 MILLION
+A factory will borrow in six months, for six months. Which agreement does Leela write? || Starts in 6 months, lasts 6: ? || 9
+Six by twelve. || 6 × 12
+A shareholder has a put with a strike of nine hundred. He paid forty for it, for a hundred shares. On the last day the share is at eight hundred and ten. How much does he gain in all? || PUT: strike 900 · share 810 · premium 40 · 100 shares: gain? || 20
+Nine hundred minus eight hundred and ten is ninety. Minus forty is fifty. Times a hundred, five thousand rupees. || (90 − 40) × 100 = Rs 5,000
+He could use it only on that last day. What style is it? || Only on the last day: which style? || 7
+European. || EUROPEAN
+## Five questions, the way the paper asks them
+Do not step on the line, we still need it. First. What does F-R-A mean? || 1. FRA? || 6
+Forward rate agreement. || FORWARD RATE AGREEMENT
+Second. Which one has a standard size, a forward or a future? || 2. Standard size: forward or future? || 6
+A future. || FUTURE
+Third. Three by nine. In how many months does it start? || 3. 3 × 9: starts in? || 6
+In three months. || 3 MONTHS
+Fourth. Which option gives the right to buy? || 4. Right to buy? || 6
+A call. || CALL
+Fifth. What is the most that the buyer of an option can lose? || 5. Buyer of an option: largest loss? || 6
+The premium. || PREMIUM
+## From memory
+Stand at today, and walk to the end of the line without looking down. What binds you, and what does not? || M: FORWARD: OTC, any size, any date, both bound, as long as the bill → FRA: M start, N end, N − M length, difference in cash → FUTURE: exchange, standard, margin, daily settlement, 12 months → OPTION: call = buy, put = sell, buyer a right, seller a duty · European last day, American any day → VALUE: call spot − strike, put strike − spot, premium = intrinsic + time || 14
+A forward and a future bind both sides. An option binds only the seller. || FORWARD, FUTURE: BOTH · OPTION: only the SELLER
+And how long is a loan that is written two by eight? || 2 × 8: how long? || 7
+Six months. || 8 − 2 = 6 MONTHS
+But Mr Bakshi thinks further. The new factory needs a loan for five years, and the interest changes every six months. That is ten periods, and not one. || 5 years, interest changes every 6 months: 10 periods
+Does he now need ten of these small contracts? Or is there one that does it all? Deshraj, fetch a wet cloth, before the manager sees the floor. Ah, that is me. || Ten contracts, or one?
