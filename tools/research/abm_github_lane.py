@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """ABM listening through GitHub, for the times a Gemini chat is open (owner, 27 Dec 2026: Drive saves stall; GitHub works only while the chat is open).
-abm_github_lane.py give A05:r10 B11:r8 …   writes research/abm/tasks/github/GEMINI3.md and GEMINI4.md (never the Gemini that heard the class last)
-abm_github_lane.py pull                    copies new answers from gemini/abm-listen-3 / -4 into research/abm/inbox/ (then the usual round)"""
+abm_github_lane.py give A05:r10 B11:r8 …   writes research/abm/tasks/github/GEMINI2.md (without the classes this Gemini heard last). More Geminis: add them to LANES
+abm_github_lane.py pull                    copies new answers from gemini/abm-listen-2 into research/abm/inbox/ (then the usual round)"""
 import re, subprocess, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; D = R / 'research/abm/tasks/github'; I = R / 'research/abm/inbox'
+LANES = '2'  # the Geminis with a GitHub connection that are free for ABM (27 Dec 2026: only 1 and 2 are connected; 1 works in Drive)
 def last(c):
     n = [(int(re.search(r'_r(\d+)', f.name)[1]), f) for f in I.glob(f'gemini_ABM_LISTEN_{c}_r*.md')]
     m = re.search(r'Gemini (\d)', max(n)[1].read_text()[:300]) if n else None
@@ -27,15 +28,17 @@ For Gemini {g}. The owner asked for this: requests and answers in GitHub, no Dri
 5. In the chat write one line per job: saved or not saved. If GitHub refuses something, write the exact message.
 """
 if sys.argv[1] == 'give':
-    L = {'3': [], '4': []}
+    L = {g: [] for g in LANES}
     for x in sys.argv[2:]:
         c, r = x.split(':'); assert (R / f'research/abm/tasks/task_ABM_LISTEN_{c}_{r}.md').exists(), x
-        g = min((k for k in L if k != last(c)), key=lambda k: len(L[k])); L[g].append(f'`{c}_{r}`')
+        k = [k for k in L if k != last(c)]
+        if k: L[min(k, key=lambda k: len(L[k]))].append(f'`{c}_{r}`')
+        else: print('left for Drive:', x)
     (D / 'answers').mkdir(parents=True, exist_ok=True); (D / 'answers/README.md').write_text('Answers of the ABM listening jobs, one file per job.\n')
     for g, j in L.items(): (D / f'GEMINI{g}.md').write_text(PAGE.format(g=g, jobs=', '.join(j))); print(g, len(j), *j)
 else:
     git = lambda *a: subprocess.run(['git', *a], cwd=R, capture_output=True, text=True)
-    for g in '34':
+    for g in LANES:
         b = f'origin/gemini/abm-listen-{g}'
         if git('fetch', '-q', 'origin', f'gemini/abm-listen-{g}:refs/remotes/{b}', '-f').returncode: print(g, 'no branch yet'); continue
         for f in git('ls-tree', '--name-only', b, 'research/abm/tasks/github/answers/').stdout.split():
