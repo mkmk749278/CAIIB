@@ -198,7 +198,7 @@ N045 · And from fifteen days up to one year it is term money.
 
 > 1 C: "TERM MONEY: more than 14 days, up to 1 YEAR"
 
-N046 · A bank lends another one money for ten days, without security. Which market is that?
+N046 · One bank lends money to another bank for ten days, without security. Which market is that?
 
 > 1 C: "10 DAYS, unsecured: = ?" · H: 7 s
 
@@ -392,11 +392,11 @@ N091 · The method suits seasonal trades, sugar and tea, builders, and software 
 
 > 1 C: "SEASONAL: sugar, tea · CONSTRUCTION · SOFTWARE, services"
 
-N092 · Depreciation has no place in it, because it is no cash.
+N092 · Depreciation has no place in it, because it is not a cash expense.
 
 > 1 C: "no DEPRECIATION"
 
-N093 · The holes in four months are three, eight, five and two lakh. How high is the limit?
+N093 · The cash deficits in four months are three, eight, five and two lakh. What is the limit?
 
 > 1 C: "DEFICITS 3 · 8 · 5 · 2 lakh: LIMIT?" · H: 8 s
 

@@ -25,11 +25,11 @@ Who is the assignee, Asif or the factor? || Assignee: seller or factor? || 6
 The factor. || FACTOR
 What is sold in factoring? || Sold in factoring? || 6
 Receivables, that is unpaid invoices. || RECEIVABLES
-How many parties are there inside the country? || Domestic factoring: parties? || 6
+How many parties are there in domestic factoring? || Domestic factoring: parties? || 6
 Three. || 3: SELLER · FACTOR · BUYER
 ## Where it came from
 In nineteen eighty-eight a study group looked at late payments, because small firms were suffering from them. It was led by Kalyanasundaram. || KALYANASUNDARAM STUDY GROUP, 1988
-It said, India needs factors. In ninety-one the State Bank and Canara Bank each founded a company for it. || 1991: SBI FACTORS · CANBANK FACTORS
+It said, India needs factors. In nineteen ninety-one, the State Bank and Canara Bank each founded a factoring company. || 1991: SBI FACTORS · CANBANK FACTORS
 Much later came the law, the Factoring Regulation Act of twenty eleven. || FACTORING REGULATION ACT, 2011
 Who may be a factor? A bank may, without registering for it. And a finance company may, if factoring is its main business. || BANKS: no separate registration · NBFC-FACTOR: registered with RBI
 Main business means half. At least half of its assets and half of its income must come from factoring. || NBFC-FACTOR: at least 50% of ASSETS and 50% of INCOME from factoring
@@ -43,7 +43,7 @@ This is the question that is asked most. There are two main kinds, and the word 
 With recourse he can. If the customer does not pay, Asif must give the money back. So Asif bears the loss. || WITH RECOURSE: the SELLER bears the loss
 Without recourse he cannot. The factor bears the loss himself. || WITHOUT RECOURSE: the FACTOR bears the loss
 Exams also call it non-recourse. And there is a middle option called limited recourse, where the seller shares only part of the loss. || also: NON-RECOURSE · LIMITED RECOURSE
-All of them are allowed in India. If a sentence says only one is, it is false. || ALL are allowed
+All of them are allowed in India. If an exam statement says only one kind is allowed, it is false. || ALL are allowed
 So whom does the bank look at before it signs? With recourse, at Asif. Without recourse, at the customer. || Bank's EXPOSURE: with recourse = SELLER · without = BUYER
 Now some smaller kinds. If the customer is told about it, it is disclosed. If he is not told, it is undisclosed. || DISCLOSED ↔ UNDISCLOSED
 Asif does not want his customer to know. For him undisclosed is right. || Customer relations undisturbed: UNDISCLOSED
@@ -79,7 +79,7 @@ So there are often two factors. One in Asif's country, the export factor. He pay
 And one in Kenya, the import factor. He knows the customer, vouches for him, and collects. || IMPORT FACTOR: in the BUYER's country, covers and collects
 This is the two-factor system, or dual factoring. Now there are four parties. || TWO-FACTOR SYSTEM (DUAL FACTORING): 4 PARTIES
 The bank's risk is then the import factor, no longer the customer. || Exposure: on the IMPORT FACTOR
-And if the import factor himself does not pay? Then the export factor has the loss. || Import factor fails → EXPORT FACTOR bears it
+And if the import factor himself does not pay? Then the export factor bears the loss. || Import factor fails → EXPORT FACTOR bears it
 There are simpler ways. In the single-factor system, one factor, the export factor, handles almost everything day to day, and an import factor steps in only if the customer defaults. || SINGLE-FACTOR SYSTEM: import factor only if the buyer DEFAULTS
 And in direct import factoring Asif deals straight with the factor in Kenya. There is no export factor. || DIRECT IMPORT FACTORING: only the factor in the BUYER's country
 How many parties are there in the two-factor system? || Two-factor system: parties? || 6
@@ -110,7 +110,7 @@ Thirty-two lakh. || 80% = Rs 32 LAKH
 He also exports to Britain, with two factors and without recourse. On whom does the bank's risk fall? || Two factors, without recourse: risk on? || 9
 On the import factor in Britain. || IMPORT FACTOR
 ## Five questions, the way the paper asks them
-Asif is loading, and we have the time of ten boxes. First. In which kind must the seller give the money back when the customer does not pay? || 1. Seller must repay: which kind? || 7
+Asif is loading ten boxes, so we have time for five quick questions. First. In which kind must the seller give the money back when the customer does not pay? || 1. Seller must repay: which kind? || 7
 In factoring with recourse. || WITH RECOURSE
 Second. What is the seller of the bill called in the law? || 2. Seller: the law's word? || 6
 Assignor. || ASSIGNOR
@@ -121,7 +121,7 @@ In maturity factoring. || MATURITY FACTORING
 Fifth. What is another name for the two-factor system? || 5. Two-factor system: also called? || 7
 Dual factoring. || DUAL FACTORING
 ## From memory
-Lean on a box if you like. Who are the three, and who bears the loss? || M: SELLER = assignor · FACTOR = assignee · BUYER = debtor → KALYANASUNDARAM 1988, Act 2011 → WITH recourse: seller's loss · WITHOUT: factor's loss → undisclosed, spot, maturity, reverse → 80% advance, discount charge + fee, 90 days NPA, CERSAI → ABROAD: export factor + import factor, 4 parties → DISCOUNTING: one bill, only finance, with recourse || 14
+Lean on a box if you like. Who are the three parties in domestic factoring, and who bears the loss? || M: SELLER = assignor · FACTOR = assignee · BUYER = debtor → KALYANASUNDARAM 1988, Act 2011 → WITH recourse: seller's loss · WITHOUT: factor's loss → undisclosed, spot, maturity, reverse → 80% advance, discount charge + fee, 90 days NPA, CERSAI → ABROAD: export factor + import factor, 4 parties → DISCOUNTING: one bill, only finance, with recourse || 14
 Seller, factor and buyer. With recourse the seller bears it, without recourse the factor. || WITH: SELLER · WITHOUT: FACTOR
 And how much is usually paid in advance? || Advance? || 6
 Up to eighty per cent. || 80%

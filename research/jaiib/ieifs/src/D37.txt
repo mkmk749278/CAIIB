@@ -15,6 +15,7 @@ And I asked, what may it do itself, and what only through another company? We so
 First the core. Deposits and loans must stay in the bank itself. It may never give them to another company. || CORE: only in the BANK ITSELF (section 5(b) of the Banking Regulation Act)
 Section five b of the Banking Regulation Act describes the core. And section six is the list of what a bank may do besides. || SECTION 5(b): core · SECTION 6(1): other permitted business
 Now the first bag. This the bank may do under its own roof. Leasing, hire purchase, factoring. || BANK ITSELF MAY: LEASING · HIRE PURCHASE · FACTORING
+It may also sell government securities to small customers. || + RETAILING of GOVERNMENT SECURITIES
 It may be a primary dealer. It may underwrite an issue. And it may sell what others make, funds and policies, for a fee. || PRIMARY DEALER · UNDERWRITING · SELLING funds and insurance for a FEE
 The second bag can only be opened through a group company, because that is where customers' money is exposed to market risk. || ONLY THROUGH A GROUP COMPANY
 Its own mutual fund. Its own insurance company. Managing a pension fund. || own MUTUAL FUND · own INSURANCE company · PENSION FUND management

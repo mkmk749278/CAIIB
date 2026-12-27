@@ -1,6 +1,6 @@
 # D01 · "Who pays income tax, and on what?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.1 (Income-tax Act: tax year, person, assessee, residence, five heads of income, exempt income).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Income-tax Act, 2025 (in force 1 April 2026), sections 1(3), 2, 3(1), 5, 6(2), 13, 22, 133, 153, 197, 198, 262, 536; old numbers of the 1961 Act on the cards. Constitution of India, Seventh Schedule.
 - Story: Kuttalam: Sankari, aunt Valliammai, Isakki, auditor Mr Ganapathy, Yusuf (Dubai). Case: Kundah Bank, Coonoor: Yuvarani, Ibrahim.
@@ -204,254 +204,262 @@ N046 · The second is house property. That is the rent. And if somebody lives in
 
 > 1 C: "2. HOUSE PROPERTY: rent · less HOME LOAN INTEREST, section 22 (old: 24(b))"
 
-N047 · For your own house, up to two lakh rupees a year, if it is finished within five years and the lender certifies it, that is under the old tax regime, which many still choose.
+N047 · Today that is section twenty-two, and in old papers twenty-four b.
+
+> 1 C: "SECTION 22 · old: 24(b)"
+
+N048 · For your own house, up to two lakh rupees a year, if it is finished within five years and the lender certifies it, that is under the old tax regime, which many still choose.
 
 > 1 C: "own house: up to Rs 2 LAKH, old regime · otherwise Rs 30,000"
 
-N048 · The third is business or profession. The jars of Sankari, and the fees of a doctor or of a freelancer.
+N049 · The third is business or profession. The jars of Sankari, and the fees of a doctor or of a freelancer.
 
 > 1 C: "3. PROFITS AND GAINS OF BUSINESS OR PROFESSION"
 
-N049 · The fourth is capital gains. You sell shares, a fund or a plot for more than you paid.
+N050 · The fourth is capital gains. You sell shares, a fund or a plot for more than you paid.
 
 > 1 C: "4. CAPITAL GAINS: sale of shares, funds, property"
 
-N050 · And the fifth is income from other sources, for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example.
+N051 · And the fifth is income from other sources, for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example.
 
 > 1 C: "5. OTHER SOURCES: bank interest"
 
-N051 · A doctor gets a salary from a hospital, and has a clinic of her own in the evening. In which boxes does her money go? This has been asked twelve times.
+N052 · A doctor gets a salary from a hospital, and has a clinic of her own in the evening. In which boxes does her money go? This has been asked twelve times.
 
 > 1 C: "DOCTOR: hospital SALARY + own CLINIC: which HEADS?" · H: 11 s
 
-N052 · Into two. The salary into salaries, and the clinic into business or profession.
+N053 · Into two. The salary into salaries, and the clinic into business or profession.
 
 > 1 C: "SALARIES + BUSINESS OR PROFESSION"
 
-N053 · Where does the pension go?
+N054 · Where does the pension go?
 
 > 1 C: "PENSION: which head?" · H: 6 s
 
-N054 · Into salaries.
+N055 · Into salaries.
 
 > 1 C: "SALARIES"
 
-N055 · And interest from the savings account?
+N056 · And interest from the savings account?
 
 > 1 C: "SAVINGS INTEREST: which head?" · H: 6 s
 
-N056 · Other sources.
+N057 · Other sources.
 
 > 1 C: "OTHER SOURCES"
 
 ## When you have held it for long
 
-N057 · We stay one minute longer with the fourth jar, because it has its own rates. The question is, how long did you hold it?
+N058 · We stay one minute longer with the fourth jar, because it has its own rates. The question is, how long did you hold it?
 
 > 1 C: "CAPITAL GAINS: how LONG held?"
 
-N058 · Listed shares and share funds become long-term after twelve months. Land, houses and unlisted shares after twenty-four.
+N059 · Listed shares and share funds become long-term after twelve months. Land, houses and unlisted shares after twenty-four.
 
 > 1 C: "LONG TERM: listed shares, equity funds 12 MONTHS · property, unlisted shares 24 MONTHS"
 
-N059 · The rate on a long-term gain is twelve and a half per cent. Without indexation, which means the old price is not adjusted for inflation.
+N060 · The rate on a long-term gain is twelve and a half per cent. Without indexation, which means the old price is not adjusted for inflation.
 
 > 1 C: "LONG-TERM GAIN: 12.5%, no INDEXATION"
 
-N060 · With listed shares, the first one lakh twenty-five thousand rupees of gain in a year is tax-free.
+N061 · With listed shares, the first one lakh twenty-five thousand rupees of gain in a year is tax-free.
 
 > 1 C: "LISTED SHARES: first Rs 1.25 LAKH a year free, section 198 (old: 112A) · others: section 197 (old: 112)"
 
-N061 · Old papers say ten per cent above one lakh, and twenty per cent with indexation. That is over.
+N062 · Old papers say ten per cent above one lakh, and twenty per cent with indexation. That is over.
 
 > 1 C: "OLD: 10% above Rs 1 lakh · 20% with indexation"
 
-N062 · Arul has gained two lakh twenty-five thousand on listed shares, after three years. How much of it is taxed, and at what rate?
+N063 · Arul has gained two lakh twenty-five thousand on listed shares, after three years. How much of it is taxed, and at what rate?
 
 > 1 C: "LISTED SHARES, 3 years: GAIN Rs 2,25,000: taxed? rate?" · H: 14 s
 
-N063 · One lakh, at twelve and a half per cent. That is twelve thousand five hundred.
+N064 · One lakh, at twelve and a half per cent. That is twelve thousand five hundred.
 
 > 1 C: "2,25,000 − 1,25,000 = 1,00,000 × 12.5% = Rs 12,500"
 
 ## What nobody taxes
 
-N064 · Some money does not go into any jar. It is called exempt income. In the old law it all stood in section ten, and this section has been asked again and again.
+N065 · Some money does not go into any jar. It is called exempt income. In the old law it all stood in section ten, and this section has been asked again and again.
 
 > 1 C: "EXEMPT INCOME: not counted at all · old: SECTION 10 · now SCHEDULES II to VI"
 
-N065 · The best known is farm income. Then the share that a partner gets from the profit of his firm, because the firm has paid already.
+N066 · The best known is farm income. Then the share that a partner gets from the profit of his firm, because the firm has paid already.
 
 > 1 C: "AGRICULTURAL INCOME · PARTNER'S SHARE of the firm's profit"
 
-N066 · The interest on a public provident fund. Gratuity up to its limits. The maturity amount from a life insurance policy, subject to conditions. And the travel allowance for a journey home on leave.
+N067 · The interest on a public provident fund. Gratuity up to its limits. The maturity amount from a life insurance policy, subject to conditions. And the travel allowance for a journey home on leave.
 
 > 1 C: "PPF INTEREST · GRATUITY within limits · LIFE INSURANCE maturity, old 10(10D) · LEAVE TRAVEL CONCESSION"
 
-N067 · Careful, there is a difference between exempt and deduction. Exempt is never counted. A deduction is counted first, and then taken off.
+N068 · Careful, there is a difference between exempt and deduction. Exempt is never counted. A deduction is counted first, and then taken off.
 
 > 1 C: "EXEMPT ≠ DEDUCTION"
 
-N068 · The premium for a life insurance policy is a deduction, while the maturity money that comes out of it can be exempt.
+N069 · The premium for a life insurance policy is a deduction, while the maturity money that comes out of it can be exempt.
 
 > 1 C: "PREMIUM paid: DEDUCTION · MONEY received: EXEMPT"
 
-N069 · Interest on the savings account is not exempt. It is counted, and in the old way of paying tax up to ten thousand rupees is taken off again. For people over sixty, up to fifty thousand, with fixed deposits as well.
+N070 · Interest on the savings account is not exempt. It is counted, and in the old way of paying tax up to ten thousand rupees is taken off again. For people over sixty, up to fifty thousand, with fixed deposits as well.
 
 > 1 C: "SAVINGS INTEREST: taxable · deduction Rs 10,000, SENIOR CITIZENS Rs 50,000, section 153 (old: 80TTA, 80TTB)"
 
-N070 · And the temple trust up the hill? A charitable trust is exempt from tax if it is registered and uses its money for its purpose.
+N071 · And the temple trust up the hill? A charitable trust is exempt from tax if it is registered and uses its money for its purpose.
 
 > 1 C: "CHARITABLE or RELIGIOUS TRUST: exempt if REGISTERED and money used for the purpose (old: sections 11, 12)"
 
-N071 · Whoever gives money to such a charity gets a deduction himself, section one hundred and thirty-three. In the old law it was the famous eighty G.
+N072 · In old papers it is section eleven.
+
+> 1 C: "old: SECTION 11"
+
+N073 · Whoever gives money to such a charity gets a deduction himself, section one hundred and thirty-three. In the old law it was the famous eighty G.
 
 > 1 C: "DONOR: DEDUCTION, section 133 (old: 80G) · cash gift above Rs 2,000: none"
 
-N072 · Farm income, gratuity, interest on savings. Which one is not exempt?
+N074 · Farm income, gratuity, interest on savings. Which one is not exempt?
 
 > 1 C: "NOT EXEMPT: FARM INCOME, GRATUITY, SAVINGS INTEREST?" · H: 9 s
 
-N073 · The interest on savings.
+N075 · The interest on savings.
 
 > 1 C: "SAVINGS INTEREST"
 
-N074 · Which old section was for exempt income?
+N076 · Which old section was for exempt income?
 
 > 1 C: "EXEMPT INCOME: old SECTION ?" · H: 6 s
 
-N075 · Section ten.
+N077 · Section ten.
 
 > 1 C: "SECTION 10"
 
 ## The number with ten characters
 
-N076 · Last, the long number in the letter. That is the PAN, the permanent account number. Ten characters, letters and digits.
+N078 · Last, the long number in the letter. That is the PAN, the permanent account number. Ten characters, letters and digits.
 
 > 1 C: "PAN = PERMANENT ACCOUNT NUMBER: 10 characters, section 262 (old: 139A)"
 
-N077 · It stays with you all your life, even if you move. And it must be linked with your Aadhaar.
+N079 · It stays with you all your life, even if you move. And it must be linked with your Aadhaar.
 
 > 1 C: "for LIFE · linked with AADHAAR"
 
-N078 · Whoever must have one and does not, can be fined ten thousand rupees.
+N080 · Whoever must have one and does not, can be fined ten thousand rupees.
 
 > 1 C: "PENALTY: Rs 10,000"
 
-N079 · Does one need a new PAN after moving to another town?
+N081 · Does one need a new PAN after moving to another town?
 
 > 1 C: "moved to another TOWN: new PAN?" · H: 6 s
 
-N080 · No.
+N082 · No.
 
 > 1 C: "NO"
 
 ## Coonoor, Kundah Bank
 
-N081 · Now let us test you in Coonoor, between tea bushes and mist. At Kundah Bank, Ibrahim reads four slips from customers, and Yuvarani has the jars.
+N083 · Now let us test you in Coonoor, between tea bushes and mist. At Kundah Bank, Ibrahim reads four slips from customers, and Yuvarani has the jars.
 
 > 1 C: "Kundah Bank, Coonoor"
 
-N082 · Slip one. An estate owner lets out a house, and gets rent. Which head?
+N084 · Slip one. An estate owner lets out a house, and gets rent. Which head?
 
 > 1 C: "RENT: which head?" · H: 6 s
 
-N083 · House property.
+N085 · House property.
 
 > 1 C: "HOUSE PROPERTY"
 
-N084 · Slip two. He grows vegetables on his own field and sells them. Is that income taxed?
+N086 · Slip two. He grows vegetables on his own field and sells them. Is that income taxed?
 
 > 1 C: "VEGETABLES from his own FIELD: TAX?" · H: 8 s
 
-N085 · No. It is farm income.
+N087 · No. It is farm income.
 
 > 1 C: "AGRICULTURAL INCOME: EXEMPT"
 
-N086 · Slip three. His daughter works in London, and was here for ninety days. In the four years before, for a hundred days in all. Is she a resident?
+N088 · Slip three. His daughter works in London, and was here for ninety days. In the four years before, for a hundred days in all. Is she a resident?
 
 > 1 C: "90 DAYS · 4 years before: 100 DAYS: RESIDENT?" · H: 12 s
 
-N087 · No. Ninety is less than one hundred and eighty-two. And for the second way, the three hundred and sixty-five days are missing.
+N089 · No. Ninety is less than one hundred and eighty-two. And for the second way, the three hundred and sixty-five days are missing.
 
 > 1 C: "90 < 182 · 100 < 365 → NON-RESIDENT"
 
-N088 · Slip four. He sold unlisted shares after eighteen months. Is that a long-term gain?
+N090 · Slip four. He sold unlisted shares after eighteen months. Is that a long-term gain?
 
 > 1 C: "UNLISTED SHARES, 18 MONTHS: LONG TERM?" · H: 9 s
 
-N089 · No. It takes twenty-four.
+N091 · No. It takes twenty-four.
 
 > 1 C: "NO: 24 MONTHS"
 
 ## Five questions, the way the paper asks them
 
-N090 · The mist comes in through the door, and here are five questions, the way the paper asks them. First. How many heads of income are there?
+N092 · The mist comes in through the door, and here are five questions, the way the paper asks them. First. How many heads of income are there?
 
 > 1 C: "1. HEADS OF INCOME: how many?" · H: 6 s
 
-N091 · Five.
+N093 · Five.
 
 > 1 C: "5"
 
-N092 · Second. Who has the right to a tax on income other than farm income, and by which entry?
+N094 · Second. Who has the right to a tax on income other than farm income, and by which entry?
 
 > 1 C: "2. INCOME TAX: which ENTRY, which LIST?" · H: 8 s
 
-N093 · The Union, by entry eighty-two.
+N095 · The Union, by entry eighty-two.
 
 > 1 C: "UNION LIST, ENTRY 82"
 
-N094 · Third. Is a sole proprietorship a person of its own for the tax?
+N096 · Third. Is a sole proprietorship a person of its own for the tax?
 
 > 1 C: "3. SOLE PROPRIETORSHIP: a PERSON?" · H: 7 s
 
-N095 · No. The owner is taxed.
+N097 · No. The owner is taxed.
 
 > 1 C: "NO: the INDIVIDUAL"
 
-N096 · Fourth. Which year does the tax law use today?
+N098 · Fourth. Which year does the tax law use today?
 
 > 1 C: "4. today's YEAR = ?" · H: 6 s
 
-N097 · The tax year.
+N099 · The tax year.
 
 > 1 C: "TAX YEAR"
 
-N098 · Fifth. How many days in one year make you a resident?
+N100 · Fifth. How many days in one year make you a resident?
 
 > 1 C: "5. RESIDENT: how many DAYS?" · H: 6 s
 
-N099 · One hundred and eighty-two.
+N101 · One hundred and eighty-two.
 
 > 1 C: "182"
 
 ## From memory
 
-N100 · Think of the five jars on the table.
+N102 · Think of the five jars on the table.
 
 > 1 M: ACT of 2025, from 1 April 2026 → TAX YEAR → PERSON: 7 kinds → RESIDENT: 182 days or 60 + 365 → HEADS: SALARIES · HOUSE PROPERTY · BUSINESS · CAPITAL GAINS · OTHER SOURCES → EXEMPT: farm, partner's share, PPF
 
-N101 · What are the five heads?
+N103 · What are the five heads?
 
 > 1 C: "FIVE HEADS = ?" · H: 14 s
 
-N102 · Salaries, house property, business or profession, capital gains, other sources.
+N104 · Salaries, house property, business or profession, capital gains, other sources.
 
 > 1 C: "SALARIES · HOUSE PROPERTY · BUSINESS · CAPITAL GAINS · OTHER SOURCES"
 
-N103 · What is the difference between exempt income and a deduction?
+N105 · What is the difference between exempt income and a deduction?
 
 > 1 C: "EXEMPT or DEDUCTION: difference?" · H: 10 s
 
-N104 · Exempt income is never counted. A deduction is counted first, and then taken off.
+N106 · Exempt income is never counted. A deduction is counted first, and then taken off.
 
 > 1 C: "never counted | counted, then taken off"
 
-N105 · Thenmozhi has been listening with her pay slip in her hand. Seven lakh twenty-five thousand a year, she says. How much of that do I have to pay?
+N107 · Thenmozhi has been listening with her pay slip in her hand. Seven lakh twenty-five thousand a year, she says. How much of that do I have to pay?
 
 > 1 C: "SALARY Rs 7,25,000: how much TAX?"
 
-N106 · Mr Ganapathy smiles. You will like the answer. Bring your calculator tomorrow.
+N108 · Mr Ganapathy smiles. You will like the answer. Bring your calculator tomorrow.
 
 > 1 C: "next: SLABS, REBATE, and the TAX on a salary"

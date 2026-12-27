@@ -14,7 +14,7 @@ N001 · Five hundred jars sold this month, two hundred more than she needs for t
 
 > 1 C: "SOLD 500 · BREAK-EVEN 300 · RAIN coming"
 
-N002 · How bad may the month be, asks Sankari, before I must pay from my savings?
+N002 · How much can sales drop this month, asks Sankari, before I have to pay from my savings?
 
 > 1 C: "how BAD may it get?"
 
@@ -28,7 +28,7 @@ N004 · First we look at the profit from all sides. Then at what happens with tw
 
 ## Cost, volume, profit
 
-N005 · You have already used it for two classes without its name. How do cost, volume and profit hang together? This is cost-volume-profit analysis, in short CVP.
+N005 · You have already used it for two classes without its name. How do cost, volume, and profit affect each other? This is cost-volume-profit analysis, or CVP.
 
 > 1 C: "COST-VOLUME-PROFIT ANALYSIS, CVP"
 
@@ -40,7 +40,7 @@ N007 · Break-even analysis is a part of it. So is the P/V ratio, and also the m
 
 > 1 C: "parts: BREAK-EVEN · P/V RATIO · MARGIN OF SAFETY"
 
-N008 · It stands on the same assumptions. Costs are cut clean into fixed and variable, price and cost per piece stay, and what is made is sold.
+N008 · It rests on the same assumptions: costs split cleanly into fixed and variable, selling price and unit cost stay constant, and everything made is sold.
 
 > 1 C: "ASSUMPTIONS: as at BREAK-EVEN"
 
@@ -90,7 +90,7 @@ N019 · The trap is to forget the fixed cost and to answer one lakh forty thousa
 
 > 1 C: "1,40,000 = only CONTRIBUTION"
 
-N020 · And with the ratio it is even shorter. Sales five lakh, ratio thirty per cent, fixed cost ninety thousand. The profit?
+N020 · And with the P/V ratio it is even shorter. Sales five lakh, P/V ratio thirty per cent, fixed cost ninety thousand. What is the profit?
 
 > 1 C: "SALES × P/V − FIXED COST: 5,00,000 × 30% − 90,000 = ?" · H: 14 s
 
@@ -120,7 +120,7 @@ N026 · Seventy thousand.
 
 > 1 C: "PROFIT AFTER TAX = Rs 70,000"
 
-N027 · Now the hard direction. Somebody wants thirty-five thousand after tax, and the tax is thirty per cent. How much must he earn before tax?
+N027 · Now the hard direction: to go from after-tax profit to before-tax profit, you divide by one minus the tax rate. Somebody wants thirty-five thousand after tax, and the tax is thirty per cent. How much must he earn before tax?
 
 > 1 C: "AFTER TAX 35,000, TAX 30%: BEFORE?" · H: 14 s
 
@@ -160,7 +160,7 @@ N035 · So look first. Is the variable cost per piece, or in total?
 
 ## Two products in one kitchen
 
-N036 · Sankari also makes lemon pickle. It has a ratio of thirty per cent, and the mango pickle one of forty.
+N036 · Now what happens when a business has two products? Sankari also makes lemon pickle with a P/V ratio of thirty per cent, while mango pickle has a P/V ratio of forty per cent.
 
 > 1 C: "MANGO P/V 40% · LEMON 30%"
 
@@ -172,7 +172,7 @@ N038 · Twenty thousand rupees of mango and ten thousand of lemon. What is the c
 
 > 1 C: "20,000 × 40% + 10,000 × 30% = ?" · H: 13 s
 
-N039 · Eleven thousand rupees.
+N039 · Eleven thousand rupees, eight thousand from mango and three thousand from lemon.
 
 > 1 C: "8,000 + 3,000 = Rs 11,000"
 
@@ -226,7 +226,7 @@ N051 · Two hundred and fifty. One third, so thirty-three point three three per 
 
 > 1 C: "250 · 33.33%"
 
-N052 · Sales two hundred and ten lakh, break-even ninety lakh. How many per cent?
+N052 · Sales are two hundred and ten lakh, and break-even sales are ninety lakh. What is the margin of safety percentage?
 
 > 1 C: "SALES 210 · BREAK-EVEN 90: %?" · H: 14 s
 
@@ -234,7 +234,7 @@ N053 · Fifty-seven point one four.
 
 > 1 C: "120 ÷ 210 = 57.14%"
 
-N054 · And one hundred and ten lakh, with seventy lakh?
+N054 · And with sales of one hundred and ten lakh and break-even sales of seventy lakh, what is the margin of safety percentage?
 
 > 1 C: "SALES 110 · BREAK-EVEN 70: %?" · H: 13 s
 
@@ -260,7 +260,7 @@ N059 · Actual sales with break-even sales.
 
 ## The short road through the profit
 
-N060 · There is a second road. Every rupee behind the break-even point leaves its whole contribution as profit.
+N060 · There is a second route. Every rupee of sales beyond the break-even point turns its whole contribution into profit.
 
 > 1 C: "behind BREAK-EVEN: CONTRIBUTION = PROFIT"
 

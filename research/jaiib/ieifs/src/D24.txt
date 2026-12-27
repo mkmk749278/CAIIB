@@ -10,7 +10,7 @@
 No, Mr Siddiqui, please take the good chair, you came with a cheque book, and we have to disappoint you. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 Farhan's uncle wants to put twenty-five lakh into the fund from Pune. I asked whether that is enough. It is not. He needs one crore. || Uncle's Rs 25 lakh: NOT ENOUGH · minimum Rs 1 CRORE
 Why so much? Because in such a fund you can lose everything, and the law wants only people in it who can bear that. || Only for those who can bear the loss
-Today we see the rules for the fund, with what paper it invests, what is good and bad about it for Meghna and Farhan, and how it gets out again. || 1. The fund 2. The papers 3. Good and bad 4. The way out 5. Three categories 6. Banks as investors
+Today we see the rules for the fund, what instruments it invests through, what is good and bad about it for Meghna and Farhan, and how it exits. || 1. The fund 2. The papers 3. Good and bad 4. The way out 5. Three categories 6. Banks as investors
 ## The rules for the fund
 SEBI regulates it. The rules are the Alternative Investment Funds Regulations of twenty twelve. || SEBI (ALTERNATIVE INVESTMENT FUNDS) REGULATIONS, 2012
 A venture capital fund must have at least twenty crore in each scheme. This sum is called the corpus. || CORPUS: at least Rs 20 CRORE per scheme
@@ -21,7 +21,7 @@ Now a warning, because old questions still print old numbers. The rules of ninet
 The rules of ninety-six are gone. Today it is twenty crore, and one crore. || TODAY: Rs 20 CRORE · Rs 1 CRORE
 And the old rules had a list of what was forbidden. Real estate, finance companies, and lending against gold. || OLD NEGATIVE LIST: REAL ESTATE · finance companies · GOLD financing
 For angel funds there is a special rule. Only accredited investors may join, that is people whose wealth has been checked and certified. || ANGEL FUNDS: only ACCREDITED INVESTORS
-How large must a scheme be at least? || Corpus of a scheme? || 6
+What is the minimum corpus for a scheme? || Corpus of a scheme? || 6
 Twenty crore. || Rs 20 CRORE
 And how much must a normal investor bring? || Investor: at least? || 6
 One crore. || Rs 1 CRORE
@@ -52,7 +52,7 @@ A venture capitalist is a guest. He comes, he helps, and he goes. The going is c
 The most beautiful way is the public issue. The company is listed, and the fund sells its shares on the exchange. || 1. PUBLIC ISSUE (IPO): usually the best price
 The second is that a large company buys the whole firm. || 2. SALE to a company, MERGER
 The third exit is a secondary sale, where another fund buys the investor's stake. || 3. SECONDARY SALE: to another fund
-In the fourth way the founders buy back his shares themselves. || 4. BUYBACK by the PROMOTERS
+In the fourth way, the founders buy back the fund's shares themselves. || 4. BUYBACK by the PROMOTERS
 And the fifth is the sad way, liquidation, where the company is closed and the investor writes the money off. || 5. LIQUIDATION, write-off
 If an exam question lists public issue, merger and buyback as exit routes, all of them are right. || TRAP: "all of these" is often RIGHT
 Two exit rights belong here. Suppose the fund has a buyer for the whole firm, but a small shareholder refuses; the fund uses its drag-along right to bring him along. || DRAG-ALONG: the small owner MUST sell too
@@ -67,7 +67,7 @@ Yes, a sad one. || YES
 Venture capital is only one room in a larger house. The house is called alternative investment funds. Private money is collected and invested by a plan. || ALTERNATIVE INVESTMENT FUNDS (AIF): privately pooled money
 Category one has funds that are useful for the country. Venture capital, small firms, infrastructure, social funds, and angels. || CATEGORY I: VENTURE CAPITAL · SME · INFRASTRUCTURE · SOCIAL · ANGEL
 Category two covers funds that do not fall into category one or three, such as private equity funds and debt funds. || CATEGORY II: PRIVATE EQUITY · DEBT FUNDS
-Category three may borrow in order to bet more, and trade with derivatives. Hedge funds belong here. || CATEGORY III: HEDGE FUNDS, may use LEVERAGE and derivatives
+Category three may borrow to take larger positions, and may trade in derivatives. Hedge funds belong here. || CATEGORY III: HEDGE FUNDS, may use LEVERAGE and derivatives
 Categories one and two may not borrow, except for a short time to meet temporary funding gaps. || I and II: no leverage, except temporary
 A scheme may have a thousand investors at most. || At most 1,000 INVESTORS in a scheme
 And whoever manages the fund must put in his own money too. Two and a half per cent of the corpus or five crore, whichever is lower. || MANAGER'S OWN MONEY: 2.5% or Rs 5 CRORE, whichever is LOWER
@@ -112,7 +112,7 @@ Five crore. || Rs 5 CRORE
 ## From memory
 Turn your envelope over, there is nothing on the other side. How does an investor get out? || M: FUND: SEBI 2012, corpus 20 crore (social 5), investor 1 crore, 75% unlisted → PAPERS: equity, convertible preference, convertible debentures, conditional loan, income note → EXIT: IPO, sale or merger, secondary sale, buyback, liquidation → CATEGORY I: venture, II: private equity, III: hedge → BANK: 10% alone, 20% together || 14
 Public issue, sale or merger, sale to another fund, buyback, or liquidation. || 5 EXITS
-And the two numbers, for the fund and for the investor? || Corpus and investor? || 7
+And the two minimum numbers, for the fund corpus and for each investor? || Corpus and investor? || 7
 Twenty crore and one crore. || Rs 20 CRORE · Rs 1 CRORE
 Meghna and Farhan have their two crore. And now Dr Shabnam calls. She wants a new scanner for her clinic, for five years, but she does not want to buy it. || A scanner for 5 years, without buying it
 Is that possible? Who is the owner then, and who writes it off in the tax papers? Mr Siddiqui, shall Deshraj call you a rickshaw? || Who is the owner? Who claims depreciation?

@@ -36,7 +36,7 @@ N006 · And where in the sum are they taken off? First you add up the five heads
 
 > 1 C: "GROSS TOTAL INCOME − DEDUCTIONS = TOTAL INCOME"
 
-N007 · More than the gross total income you cannot take off. A deduction never makes a loss.
+N007 · You cannot deduct more than your gross total income, because a deduction can never create a loss.
 
 > 1 C: "DEDUCTIONS ≤ GROSS TOTAL INCOME"
 
@@ -66,7 +66,7 @@ N013 · What is in it? Life insurance premium. Employee provident fund and publi
 
 > 1 C: "LIFE INSURANCE premium · EPF, PPF · NSC"
 
-N014 · A tax saving fund with shares, which is locked for three years. A tax saving deposit for five years. The school fees of the children.
+N014 · A tax-saving equity fund called ELSS, locked for three years. A five-year tax-saving fixed deposit. And children's school tuition fees.
 
 > 1 C: "ELSS FUND, 3 years · TAX-SAVING FD, 5 years · TUITION FEES"
 
@@ -82,7 +82,7 @@ N017 · An insurance company's pension plan, old eighty C-C-C, belongs to it as 
 
 > 1 C: "80C + 80CCC + 80CCD(1) = together Rs 1,50,000 (old: 80CCE)"
 
-N018 · But on top of that there is a little more room. If you pay into the National Pension System yourself, another fifty thousand can be taken off.
+N018 · But on top of that, under old section eighty C-C-D one-B, you can deduct another fifty thousand rupees if you contribute to the National Pension System yourself.
 
 > 1 C: "EXTRA for NPS: Rs 50,000, section 124 (old: 80CCD(1B))"
 
@@ -178,7 +178,7 @@ N040 · And in cash, at most two thousand rupees. If you give more than two thou
 
 > 1 C: "CASH: at most Rs 2,000"
 
-N041 · There was also an extra deduction for first-time house buyers, another fifty thousand rupees of home loan interest. But only for loans that were given between April twenty sixteen and March twenty seventeen.
+N041 · One older rule that still comes up in papers, old section eighty E-E, gave first-time home buyers an extra fifty thousand rupees of home loan interest, but only for loans sanctioned between April twenty sixteen and March twenty seventeen.
 
 > 1 C: "FIRST HOUSE: 80EE → now 130 · Rs 50,000 extra INTEREST · LOAN from 1 April 2016 to 31 March 2017"
 
@@ -410,7 +410,7 @@ N095 · The box is empty, and the heaps lie on the table.
 
 > 1 M: OLD REGIME only → 80C (123): 1.5 lakh · NPS + 50,000 → 80D (126): 25,000, 50,000 → 80E (129): interest, no limit · 80G (133): cash 2,000 → 80QQB, 80RRB: 3 lakh → 80TTA 10,000, 80TTB 50,000 → 80U (154): 75,000, 1,25,000
 
-N096 · Which heaps have no roof, and which have the roof of three lakh?
+N096 · Which deductions have no upper limit, and which ones have a limit of three lakh?
 
 > 1 C: "NO LIMIT = ? · Rs 3 LAKH = ?" · H: 12 s
 

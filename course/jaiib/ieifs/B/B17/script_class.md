@@ -1,6 +1,6 @@
 # B17 · "Three ways to one number" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 32 of 32 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.1 (three methods, nominal and real GDP, deflator, base year, per capita income), B7.2 (uses and limits of GDP).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Guddi (fruit cart), Mr Ekka. Case: Kaveri Delta Bank, Kumbakonam: Selvam, Devaki.

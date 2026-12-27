@@ -126,7 +126,7 @@ Banks also park money with each other, without security. For one night it is cal
 
 And from fifteen days up to one year it is term money.
 
-A bank lends another one money for ten days, without security. Which market is that? (pause 7 seconds)
+One bank lends money to another bank for ten days, without security. Which market is that? (pause 7 seconds)
 
 Notice money.
 
@@ -218,9 +218,9 @@ This deepest hole is the limit. Not the hole at the end of the year.
 
 The method suits seasonal trades, sugar and tea, builders, and software firms. All whose money does not flow evenly.
 
-Depreciation has no place in it, because it is no cash.
+Depreciation has no place in it, because it is not a cash expense.
 
-The holes in four months are three, eight, five and two lakh. How high is the limit? (pause 8 seconds)
+The cash deficits in four months are three, eight, five and two lakh. What is the limit? (pause 8 seconds)
 
 Eight lakh.
 

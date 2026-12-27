@@ -1,6 +1,6 @@
 # B16 · "What counts, and what does not" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.1 (GDP, GVA, NDP, GNP, NNP, factor cost and market price, personal and disposable income).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Mr Bakshi (tile factory), Reva's nephew abroad. Case: Sabari Mercantile Bank, Kottayam: Annamma, Vishnu.

@@ -15,12 +15,12 @@ We stay on this line today. First the forward, then this contract for interest, 
 Halke will get forty thousand dollars in three months. Today he agrees with our bank on eighty-four rupees sixty. || Halke: 40,000 dollars in 3 months at 84.60
 On that day he brings the dollars and gets eighty-four sixty, whatever the market says. Both sides are bound. || FORWARD: price fixed TODAY, exchange LATER, BOTH are bound
 It is customised directly between him and the bank, over the counter, not on an exchange, tailor-made for any amount and any date. || OVER THE COUNTER · any AMOUNT, any DATE
-A forward for currency means later than two working days. Up to two days it is still spot. || Later than T+2
+A currency forward means settlement later than two working days. Up to two working days, it is still spot. || Later than T+2
 If the paper says that a forward has a fixed standard maturity, that is wrong. || TRAP: "standard maturity" is WRONG for a forward
 How long may it run? As long as the business behind it. The hedge must not be larger or longer than the real bill. || HEDGE: not LARGER and not LONGER than the real exposure
 What about submitting trade documents? Up to five million dollars in all, a customer need not show the bills. The limit was changed in October twenty twenty-six. || Without showing papers: up to USD 5 MILLION in all (since October 2026)
 One more new rule. When an importer buys dollars forward to pay for goods, the bank must keep twenty per cent of the amount as a reserve with the Reserve Bank. || FOREIGN EXCHANGE RISK RESERVE: 20% of the rupee amount, kept with RBI
-Halke is not touched by it, because he sells dollars. And small enterprises are exempt. || NOT for those who SELL dollars · micro and small enterprises exempt
+Halke is not affected by this rule because he sells dollars, and small enterprises are exempt. || NOT for those who SELL dollars · micro and small enterprises exempt
 Is a forward traded on an exchange? || Forward: on an exchange? || 6
 No, it is over the counter. || NO: OTC
 An importer must pay in fifteen months. Can he take a forward for fifteen months? || Bill in 15 months: forward for 15 months? || 8
@@ -35,7 +35,7 @@ More than twenty past questions ask only about the two numbers. The first says w
 And the time of the loan is the second minus the first. Nine minus three is six months. || LENGTH = N − M: 9 − 3 = 6 months
 Suppose he fixed eight per cent, and in three months the market asks nine. The loan would be fifty lakh. || Fixed 8% · market 9% · Rs 50 lakh · 6 months
 One per cent of fifty lakh is fifty thousand for a year. For half a year it is twenty-five thousand. He gets this from the other side, roughly. || 50,00,000 × 1% × 6 ÷ 12 = Rs 25,000 (before discounting)
-So his loan costs nine, but he gets one back. He pays eight, as he wished. || 9 − 1 = 8%
+So his loan costs nine per cent, but he gets one per cent back. He ends up paying eight, just as he locked in. || 9 − 1 = 8%
 How do you write a loan that starts in six months and lasts three? || Starts in 6 months, lasts 3: ? || 8
 Six by nine. || 6 × 9
 In a three by six agreement, how long is the loan? || 3 × 6: how long? || 6
@@ -67,7 +67,7 @@ There are two types of options. A call is the right to buy. A put is the right t
 The price in the contract is the strike price. || STRIKE PRICE: the price fixed in the option
 Who buys a call? Someone who thinks the price will rise. And a put helps you when the price falls. || CALL buyer: expects a RISE · PUT buyer: expects a FALL
 Badri has wheat in his store, and he is afraid of a lower price. He buys a put. || Afraid of a LOWER price: PUT
-The buyer has a right and no duty. The seller, called the writer, has the duty, and gets the premium for it. || BUYER: RIGHT · SELLER (WRITER): DUTY, receives the premium
+The buyer has a right and no obligation. The seller, called the writer, has the obligation and gets the premium for it. || BUYER: RIGHT · SELLER (WRITER): DUTY, receives the premium
 So the buyer can lose only the premium. The seller of a call can lose without limit. || BUYER loses at most the PREMIUM · CALL SELLER: unlimited
 And when may you use it? A European option only on the last day. An American one on any day until then. || EUROPEAN: only on the LAST day · AMERICAN: ANY day until then
 This has nothing to do with the place. Both are traded all over the world. || Names, not places
@@ -75,7 +75,7 @@ What right does the buyer of a put have? || PUT buyer: right to? || 6
 The right to sell. || SELL
 Which option can you use on any day before the end? || Any day before the end: which option? || 6
 The American one. || AMERICAN
-Does the buyer of a put have a duty? || PUT buyer: a duty? || 6
+Does the buyer of a put have an obligation? || PUT buyer: a duty? || 6
 No. || NO: only the SELLER
 Somebody buys a call. Does he hope that the price goes up or down? || CALL buyer hopes: up or down? || 6
 Up. || UP
@@ -106,7 +106,7 @@ Nine hundred minus eight hundred and ten is ninety. Minus forty is fifty. Times 
 He could use it only on that last day. What style is it? || Only on the last day: which style? || 7
 European. || EUROPEAN
 ## Five questions, the way the paper asks them
-Do not step on the line, we still need it. First. What does F-R-A mean? || 1. FRA? || 6
+Do not step on the line, we still need it for five quick questions. First. What does F-R-A mean? || 1. FRA? || 6
 Forward rate agreement. || FORWARD RATE AGREEMENT
 Second. Which one has a standard size, a forward or a future? || 2. Standard size: forward or future? || 6
 A future. || FUTURE

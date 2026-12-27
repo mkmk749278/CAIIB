@@ -74,7 +74,7 @@ An FRA is for one time. But a loan runs for years. For that there is the swap.
 
 Take two firms. The first one has a loan with a floating rate, and sleeps badly. The second one has a fixed rate, and believes that rates will fall.
 
-They change their interest payments. The first now pays fixed, and the second pays floating. The loans themselves stay where they are.
+They exchange their interest payments. The first now pays fixed, and the second pays floating. The loans themselves stay where they are.
 
 Again there is only a notional principal. It is never exchanged. Both are in the same currency, and only the difference is paid.
 
@@ -86,7 +86,7 @@ Let us calculate one half-year. Ten crore, fixed eight per cent, floating nine. 
 
 That is five lakh.
 
-Swaps are allowed in India, and the Reserve Bank regulates them. It sets no upper limit on the amount.
+Swaps are customised contracts traded over the counter; they are allowed in India, and the Reserve Bank regulates them, with no upper limit on the amount.
 
 Small users may use swaps only to hedge their risk. Larger companies may go beyond simple hedging if they have a net worth of five hundred crore or a turnover of one thousand crore.
 
@@ -132,7 +132,7 @@ There are two kinds. The right to buy is a call. The right to sell is a put.
 
 How do you remember it? You call a thing to you. And you put it away.
 
-In May mangoes cost a hundred. Isakki buys at eighty. He is twenty ahead, minus his ten. Ten rupees gain.
+In May mangoes cost a hundred. Isakki buys at eighty, gains twenty rupees on the mangoes, minus his ten-rupee premium, ten rupees net gain.
 
 Or they cost sixty. Then he says, no, thank you. He has lost his ten rupees, and not one more.
 

@@ -54,7 +54,7 @@ No. A sole trader does, a sole banker does not.
 
 Next to it is the family's board. A Hindu undivided family can run a business too. Nobody signs a contract for it, you are born into it. Hindu law governs it.
 
-The oldest leads it, the karta. He answers with everything that he has. The others, the coparceners, only with their share in the family business.
+The oldest member leads it, the karta, and he is personally liable with everything he owns. The others, the coparceners, are liable only up to their share in the family business.
 
 There is no contract behind it, only the family law of the Hindus, with its two schools, Mitakshara and Dayabhaga.
 
@@ -64,7 +64,7 @@ The house of the karta.
 
 Sankari and Brother, reads Marimuthu, and he likes it. A partnership.
 
-The act says, persons have agreed to share the profits of a business, and it is run by all, or by one of them for all.
+The act says persons have agreed to share the profits of a business carried on by all, or any of them acting for all.
 
 Remember the last three words, acting for all, in exam terms, mutual agency. That is the real test of a partner, because a manager may also get a share of the profit and still not be a partner.
 
@@ -120,7 +120,7 @@ Now, what if Sankari wants a company all by herself without a second member? Can
 
 Yes, a one person company, which sits on the same private-company board because in law it is a private company.
 
-Somebody must stand ready if she dies, so she names a person in writing, a nominee, and that person agrees.
+Someone must step in if she dies, so she names a nominee in writing, with that person's consent.
 
 Isn't that the same as her shop today? No. Her shop is Sankari herself. The one person company is somebody else, even if she alone owns it.
 
@@ -182,7 +182,7 @@ Enough? (pause 6 seconds)
 
 No. At least ten.
 
-The paint is drying, and we use the time. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company? (pause 7 seconds)
+While the paint dries, let us do five quick questions. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company? (pause 7 seconds)
 
 The sole banker.
 
@@ -204,7 +204,7 @@ When its return is higher than its cost of capital.
 
 Look at the seven boards once more, with half-closed eyes.
 
-Partnership at most, private company at most, public company at least, cooperative at least. What are the four numbers? (pause 13 seconds)
+Maximum partners in a partnership, maximum members in a private company, minimum in a public company, and minimum in a cooperative. What are the four numbers? (pause 13 seconds)
 
 Fifty, two hundred, seven, ten.
 

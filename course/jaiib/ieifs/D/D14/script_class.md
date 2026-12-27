@@ -1,6 +1,6 @@
 # D14 · "The shorter road to Dhaka" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 4 of 4 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 7.5 / 8.5 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D6.7, D6.9 to D6.14 (ACU; money, credit and capital market links; exposure limits; integrated treasury; contagion).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, treasury, Bhopal: Mythili, Anusuya, Tarini, Mr Venugopal of the mid office; customers Badri, Nisar. Case: Kathajodi Commercial Bank, Cuttack: Subhasis, Priyadarshini.

@@ -23,6 +23,7 @@ Two lakh eighty thousand. || Rs 2,80,000
 ## What is really hers
 Now let us turn the equation around. Suppose she sells everything today and pays back everybody. What stays in her hand? || sell all, pay all: what stays?
 Assets minus liabilities. This is the net worth. For her it is the same as capital. || NET WORTH = ASSETS − OUTSIDE LIABILITIES
+And if only the long-term loans are missing, take the total assets, minus the capital, minus the current liabilities. || LONG-TERM LIABILITIES = TOTAL ASSETS − CAPITAL − CURRENT LIABILITIES
 In a company, there is a second way to the same number. The share capital, plus the reserves, that is, profits that were kept. || NET WORTH = SHARE CAPITAL + RESERVES & SURPLUS
 Does a loan belong to the net worth? No. She has to give it back. || a LOAN is NOT net worth
 Total assets five lakh, liabilities three lakh. Net worth? || Assets 5,00,000 · liabilities 3,00,000: net worth? || 8
@@ -70,6 +71,8 @@ And now selling. She sells pickles that cost her one lakh twenty thousand, for o
 The stock falls, the cash rises. By how much does her capital grow? || Capital + ? || 9
 By thirty-five thousand. Only the profit, not the whole sale. || only the PROFIT: Rs 35,000
 Remember a machine that is sold above its book value. It works the same way. Cash comes in, the machine goes out, and the profit on the sale increases capital. || asset sold: cash + , asset − book value, GAIN → capital
+And if she sells goods on credit at exactly the price they cost her? The stock goes out, a debtor comes in, and the total stays the same. || CREDIT SALE AT COST: stock −, debtors + · TOTAL UNCHANGED
+One rare case has been asked too. She passes on a customer's bill to pay a supplier, and the customer does not pay it. The bill brings her nothing, and she owes the supplier again. || ENDORSED BILL DISHONOURED: LIABILITY comes back
 Now suppose five hundred rupees of salary is paid in advance. What changes? || Salary 500 paid in ADVANCE: what changes? || 10
 Only the mix of assets. Cash falls, and prepaid salary rises. || cash − 500 · PREPAID SALARY + 500 · totals same
 ## Finding the profit without a single bill

@@ -122,7 +122,7 @@ N027 · Up to two lakh rupees.
 
 > 1 C: "Rs 2 LAKH"
 
-N028 · How much of an issue must be ordered at least?
+N028 · At least what percentage of an issue must be subscribed?
 
 > 1 C: "Minimum subscription?" · H: 6 s
 
@@ -156,11 +156,11 @@ N035 · And no new money comes in. The company only moves its own savings into i
 
 > 1 C: "NO new money: reserves become capital"
 
-N036 · It may use three saved accounts for this: free reserves, meaning extra profits kept aside, the securities premium account from earlier share sales above face value, and the capital redemption reserve.
+N036 · It may use three saved accounts for this: free reserves, meaning extra profits kept aside, the securities premium account from earlier share sales above face value, and the capital redemption reserve, set aside when earlier shares were redeemed.
 
 > 1 C: "FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE"
 
-N037 · So rights you pay for, a bonus is free. The examiner likes to change the two.
+N037 · So rights you pay for, and a bonus is free. The examiner likes to mix up the two.
 
 > 1 C: "RIGHTS = pay · BONUS = free"
 
@@ -302,7 +302,7 @@ N070 · An IPO.
 
 > 1 C: "IPO"
 
-N071 · It wants to file its red book one day before the start. Is this in time?
+N071 · It wants to file its red herring prospectus one day before the offer opens. Is this in time?
 
 > 1 C: "RHP filed 1 day before: in time?" · H: 7 s
 
@@ -386,7 +386,7 @@ N090 · The final price, or the number of shares.
 
 > 1 C: "FINAL PRICE / QUANTITY"
 
-N091 · Nisar puts the chalk down and asks, may I do it next month? He has earned four crore last year.
+N091 · Nisar puts the chalk down and asks, may I do it next month? He earned four crore last year.
 
 > 1 C: "Profit 4 crore last year: may he do an IPO?"
 

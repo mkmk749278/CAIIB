@@ -80,7 +80,7 @@ N017 · Receivables, that is unpaid invoices.
 
 > 1 C: "RECEIVABLES"
 
-N018 · How many parties are there inside the country?
+N018 · How many parties are there in domestic factoring?
 
 > 1 C: "Domestic factoring: parties?" · H: 6 s
 
@@ -94,7 +94,7 @@ N020 · In nineteen eighty-eight a study group looked at late payments, because 
 
 > 1 C: "KALYANASUNDARAM STUDY GROUP, 1988"
 
-N021 · It said, India needs factors. In ninety-one the State Bank and Canara Bank each founded a company for it.
+N021 · It said, India needs factors. In nineteen ninety-one, the State Bank and Canara Bank each founded a factoring company.
 
 > 1 C: "1991: SBI FACTORS · CANBANK FACTORS"
 
@@ -148,7 +148,7 @@ N033 · Exams also call it non-recourse. And there is a middle option called lim
 
 > 1 C: "also: NON-RECOURSE · LIMITED RECOURSE"
 
-N034 · All of them are allowed in India. If a sentence says only one is, it is false.
+N034 · All of them are allowed in India. If an exam statement says only one kind is allowed, it is false.
 
 > 1 C: "ALL are allowed"
 
@@ -288,7 +288,7 @@ N067 · The bank's risk is then the import factor, no longer the customer.
 
 > 1 C: "Exposure: on the IMPORT FACTOR"
 
-N068 · And if the import factor himself does not pay? Then the export factor has the loss.
+N068 · And if the import factor himself does not pay? Then the export factor bears the loss.
 
 > 1 C: "Import factor fails → EXPORT FACTOR bears it"
 
@@ -406,7 +406,7 @@ N095 · On the import factor in Britain.
 
 ## Five questions, the way the paper asks them
 
-N096 · Asif is loading, and we have the time of ten boxes. First. In which kind must the seller give the money back when the customer does not pay?
+N096 · Asif is loading ten boxes, so we have time for five quick questions. First. In which kind must the seller give the money back when the customer does not pay?
 
 > 1 C: "1. Seller must repay: which kind?" · H: 7 s
 
@@ -448,7 +448,7 @@ N105 · Dual factoring.
 
 ## From memory
 
-N106 · Lean on a box if you like. Who are the three, and who bears the loss?
+N106 · Lean on a box if you like. Who are the three parties in domestic factoring, and who bears the loss?
 
 > 1 M: SELLER = assignor · FACTOR = assignee · BUYER = debtor → KALYANASUNDARAM 1988, Act 2011 → WITH recourse: seller's loss · WITHOUT: factor's loss → undisclosed, spot, maturity, reverse → 80% advance, discount charge + fee, 90 days NPA, CERSAI → ABROAD: export factor + import factor, 4 parties → DISCOUNTING: one bill, only finance, with recourse · H: 14 s
 

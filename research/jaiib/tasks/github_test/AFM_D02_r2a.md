@@ -36,11 +36,11 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 D02 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Seven lakh twenty-five thousand a year. That is on Thenmozhi's pay slip, and she asked how much the State takes of it. What do you guess? (pause 7 seconds)
+Seven lakh twenty-five thousand a year. That is on Thenmozhi's pay slip, and she asked how much income tax the government takes from it. What do you guess? (pause 7 seconds)
 
 Nothing at all. And today you will see why, step by step, with the calculator.
 
-We need four things for it. What is taken off first. The steps of the rates. The rebate at the end. And the choice between a new and an old way of paying.
+We need four things for it: what is deducted first, the tax slabs, the rebate at the end, and the choice between the new and old tax regimes.
 
 There are two ways, and we call them regimes. The new one is the default regime. If you say nothing, you are automatically in it.
 
@@ -80,7 +80,7 @@ Now Thenmozhi. Six lakh fifty thousand. Four lakh is free. Two lakh fifty thousa
 
 Twelve thousand five hundred.
 
-A taxable income of ten lakh. The tax by the staircase? (pause 15 seconds)
+A taxable income of ten lakh. What is the tax under these slabs? (pause 15 seconds)
 
 Forty thousand. Twenty for the step to eight lakh, and twenty for the two lakh above it.
 
@@ -176,11 +176,11 @@ Forty per cent of the salary is one lakh ninety-two thousand. So which of the th
 
 Ninety-six thousand, the smallest.
 
-Whoever pays rent but gets no such allowance can take off something too, by another section. But again only in the old regime.
+Anyone who pays rent without receiving HRA can still claim a deduction under another section, but again only in the old regime.
 
 In the old regime there is also the professional tax, which may be taken off the salary.
 
-Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him four pay slips.
+Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him three pay slips.
 
 A doctor gets a salary of seven lakh from the hospital, and nothing else. New regime. How much tax? (pause 11 seconds)
 

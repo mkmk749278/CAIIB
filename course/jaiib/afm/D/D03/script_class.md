@@ -68,7 +68,7 @@ N014 · Now a case from the paper. A company owes ten lakh in all. By June it pa
 
 > 1 C: "COMPANY: TAX 10 LAKH · paid 1 + 2 + 2 LAKH: enough?" · H: 16 s
 
-N015 · No, on none of the three days.
+N015 · No, on none of the three days, it paid only ten per cent by June, thirty by September, and fifty by December.
 
 > 1 C: "1 < 1.5 · 3 < 4.5 · 5 < 7.5 LAKH"
 
@@ -98,7 +98,7 @@ N021 · Now let us look at taxpayers who are not individuals. If Sankari and her
 
 > 1 C: "FIRM: pays its OWN tax"
 
-N022 · For it there is no staircase and no free first step. Thirty per cent, from the first rupee.
+N022 · For a partnership firm there are no tax slabs and no basic exemption limit. It pays thirty per cent from the very first rupee.
 
 > 1 C: "PARTNERSHIP FIRM, LLP: FLAT 30%, no BASIC EXEMPTION"
 
@@ -148,11 +148,11 @@ N033 · But under section two hundred, called one hundred and fifteen B-A-A in o
 
 > 1 C: "OPTION: 22%, section 200 (old: 115BAA)"
 
-N034 · In return it is free from the minimum tax that other companies must pay. And once it has chosen, it cannot go back.
+N034 · In return it is exempt from Minimum Alternate Tax, or MAT, that other companies must pay. And once it has chosen, it cannot go back.
 
 > 1 C: "no MINIMUM ALTERNATE TAX · choice cannot be REVERSED"
 
-N035 · A new company that makes things pays fifteen per cent, if it began in the time that the law allowed.
+N035 · A new manufacturing company pays fifteen per cent, if it began within the time that the law allowed.
 
 > 1 C: "NEW MANUFACTURING company: 15%, section 201 (old: 115BAB)"
 
@@ -264,7 +264,7 @@ N061 · This rule is given in accounting standard twenty-two. It looks at the pr
 
 > 1 C: "AS 22: PROFIT AND LOSS approach, TIMING differences"
 
-N062 · The larger companies use Ind A-S twelve. It looks at the balance sheet, and compares the value in the books with the value for the tax. There they are called temporary differences.
+N062 · The larger companies use Ind A-S twelve. It uses the balance sheet approach, comparing the book value with the tax value, and calls them temporary differences.
 
 > 1 C: "Ind AS 12: BALANCE SHEET approach, TEMPORARY differences"
 

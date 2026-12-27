@@ -9,7 +9,7 @@
 ## Opening
 Sankari has two kinds of wishes in her bag. Limes for the next two months. And a filling machine for the next four years. || LIMES: 2 months · MACHINE: 4 years
 Both cost money. But if she buys the machine with the money for the limes, there will be no limes in March. || short money for a long thing → trouble
-So today we look at money for long things. First the loan for a machine. Then a promise of the bank, which costs it no money. And then projects as large as a bridge, with quite new rules. || 1. TERM LOAN · 2. GUARANTEE · 3. PROJECT FINANCE · 4. APPRAISAL
+So today we look at long-term finance. First, a loan for a machine. Then a promise from the bank that costs it no money upfront. And finally, projects as large as a bridge, with brand-new rules. || 1. TERM LOAN · 2. GUARANTEE · 3. PROJECT FINANCE · 4. APPRAISAL
 ## The term loan
 A term loan is given for a fixed asset, and it is paid back in instalments, over three to ten years. For a road or a power plant it can be longer. || TERM LOAN: for FIXED ASSETS, 3 to 10 years, in INSTALMENTS
 Land, a building, a machine, the furniture of an office. For such things a bank gives a term loan. || land, building, machinery, office equipment
@@ -72,7 +72,7 @@ One bank alone does not want to carry this. So several join together under one c
 Careful with the wording in the paper. Not one or more banks. Two or more. || always MULTIPLE lenders
 And each must hold a real share. At least ten per cent, if the loans together are up to fifteen hundred crore. || up to Rs 1,500 crore: each lender at least 10%
 Above that, five per cent, or a hundred and fifty crore, whichever is higher. || above: 5% or Rs 150 crore, whichever is HIGHER
-Infrastructure takes long to build, and long until it earns. It lives on a lot of debt. So is the risk for the lender lower? || INFRASTRUCTURE: long building, high DEBT … risk for lender LOWER? || 8
+Infrastructure takes a long time to build and a long time to start earning, and it relies heavily on debt. So is the risk for the lender lower? || INFRASTRUCTURE: long building, high DEBT … risk for lender LOWER? || 8
 No, it is higher. || NO: HIGHER
 Energy, transport, water, communication, and retail trade. Which one is not infrastructure? || NOT INFRASTRUCTURE: ENERGY, TRANSPORT, WATER, COMMUNICATION, RETAIL TRADE? || 8
 Retail trade. || RETAIL TRADE
@@ -83,7 +83,7 @@ Then the land. Before the first rupee goes out, at least half of it must be ther
 PPP means public private partnership. || PPP = PUBLIC PRIVATE PARTNERSHIP
 Now it is built. The day on which it starts to work has a long name, the date of commencement of commercial operations. Short, DCCO. || DCCO = DATE OF COMMENCEMENT OF COMMERCIAL OPERATIONS
 Everybody knows that building takes longer than planned. So the bank may move this day, and the loan is still standard. Up to three years for infrastructure, up to two for the others. || DCCO may move: INFRASTRUCTURE up to 3 YEARS · others up to 2 YEARS → still STANDARD
-And if it becomes more expensive, the bank may lend up to ten per cent of the first cost on top. || COST OVERRUN: up to 10% of the original cost
+And if the project becomes more expensive, the bank may lend up to ten per cent over the original cost. || COST OVERRUN: up to 10% of the original cost
 During the building the bank puts aside one per cent of the loan as a provision. For commercial real estate, one and a quarter. || PROVISION in construction: 1% · commercial real estate 1.25%
 As soon as it runs, it is less. Forty paise for a hundred rupees, as with normal loans. || operational: 0.40% · commercial real estate 1%
 And how long may such a loan run? With the pause at the start, at most eighty-five per cent of the life of the project. || TENOR incl. MORATORIUM: at most 85% of the ECONOMIC LIFE
@@ -97,7 +97,7 @@ Fifty-one per cent. || 51%
 When an old firm takes a loan, the bank looks back. At its balance sheets, its profits, and its security. || CORPORATE LOAN: looks BACK · balance sheet, profit, security
 A new project has no past. So the bank must look forward. || PROJECT: looks FORWARD · future cash, DSCR, IRR
 And if it goes wrong, the bank can often take only the project, not the houses of the founders. This is called limited recourse. || LIMITED RECOURSE: only the project stands for the loan
-So it asks five questions. Does it work technically? Will somebody buy it? Does the money add up? Is it good for the country? And are the people capable? || TECHNICAL · COMMERCIAL · FINANCIAL · ECONOMIC · MANAGERIAL
+So the bank does five appraisals, technical, commercial, financial, economic, and managerial. Does it work technically? Will somebody buy it? Does the money add up? Is it good for the country? And are the people running it capable? || TECHNICAL · COMMERCIAL · FINANCIAL · ECONOMIC · MANAGERIAL
 A fine IRR is of no use if the river shifts its course. All five must be right. || all FIVE must hold
 Is there somebody who has built such a thing before? To which kind of appraisal does this question belong? || has the promoter done it before? → which appraisal? || 9
 To the managerial one. || MANAGERIAL
@@ -124,7 +124,7 @@ Fifth. By how many years at most may the start of an infrastructure project be m
 By three years. || 3 YEARS
 ## From memory
 Put the bridge and the machine next to each other in your mind. || M: TERM LOAN: fixed assets, instalments → BULLET once, BALLOON swells → DSCR = (profit + depreciation + interest) ÷ (interest + principal) → GUARANTEE, LC: a promise → PROJECT FINANCE: 51% own cash · 90% closure · land 50 / 75% · delay 3 / 2 years · tenor 85%
-Four numbers of the big project. Own cash, closure, land without government, and life. Say them. || OWN CASH · CLOSURE · LAND · LIFE = ? || 13
+Now say four key numbers for project finance: minimum repayment from project cash, financial closure, land for non-government projects, and maximum loan tenure as a share of project life. || OWN CASH · CLOSURE · LAND · LIFE = ? || 13
 Fifty-one, ninety, seventy-five, and eighty-five. || 51% · 90% · 75% · 85%
 And what stands on top in the DSCR? || DSCR, top line = ? || 9
 Profit after tax, depreciation, and interest. || PROFIT AFTER TAX + DEPRECIATION + INTEREST

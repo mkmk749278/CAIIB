@@ -12,7 +12,7 @@ I asked what belongs to the cost of this machine. The freight, yes. The interest
 Why yes, and why no? Everything that brings the machine to its place and makes it ready to work belongs to its cost. That sentence decides nearly every question today. || Cost = everything that brings it to its PLACE and makes it READY to work
 Five things wait for us. The machine itself. The interest on the loan. Things that you cannot touch, like a brand. Foreign money. And the money that the government gives. || AS 10 · AS 16 · AS 26 · AS 11 · AS 12, and two short ones, AS 13 and AS 14
 ## A-S ten: the machine
-A-S ten is property, plant and equipment, so land, buildings, machines. Its old name was fixed assets. || AS 10: PROPERTY, PLANT AND EQUIPMENT (old: fixed assets)
+A-S ten is property, plant and equipment, things like land, buildings, and machines. Its old name was fixed assets. || AS 10: PROPERTY, PLANT AND EQUIPMENT (old: fixed assets)
 When is an item an asset and not simply an expense of the year? When it helps Sankari's business for more than one year, and we can measure what it cost. || ASSET if: FUTURE BENEFIT is probable + COST can be measured
 Suppose Marimuthu writes the whole machine, say, five lakh, as a cost of this single year. That is wrong; he has broken A-S ten. || Machine written off as an expense → AS 10 VIOLATED
 Now let us add up. The price is four lakh. The customs duty is forty thousand. Freight and setting it up, thirty thousand. The floor that had to be made strong, ten thousand. || Price 4,00,000 · duty 40,000 · freight and installation 30,000 · site preparation 10,000
@@ -29,11 +29,11 @@ A machine costs six lakh, the duty is sixty thousand, setting it up twenty thous
 Six lakh eighty thousand. Training stays out. || Rs 6,80,000
 ## A-S sixteen: the interest
 Now to the loan, under A-S sixteen, borrowing costs. Sankari pays interest to the bank on this loan. Usually interest is a cost of the year, and that is all. || BORROWING COSTS: normally a cost of the YEAR
-But there is one case where it goes into the asset. If the asset needs a long time until it is ready, for example a factory hall. This is called a qualifying asset. || QUALIFYING ASSET: needs a LONG time to get ready → interest goes INTO its cost
+But there is one case where it goes into the asset. If the asset takes a long time to get ready, for example a factory hall, it is called a qualifying asset. || QUALIFYING ASSET: needs a LONG time to get ready → interest goes INTO its cost
 Her filling machine works tomorrow. So its interest is simply a cost. For a hall that takes a year to build, the interest goes into the hall. || MACHINE ready at once: cost · HALL, one year: into the asset
 From which day? Not from the day of the loan. Three things must be there together. Money is being spent on the hall. Interest is running. And the building work is going on. || START: money is SPENT + interest RUNS + WORK goes on, all three
 If the building work stops for a long period, we also stop adding interest to the asset's cost. || Work STOPS for long → capitalising STOPS
-And if part of the loan lies in a deposit for a while and earns interest, you take that off. || minus INCOME from parking the loan
+And if part of the loan sits in a deposit for a while and earns interest, you deduct that income from the interest added to the asset. || minus INCOME from parking the loan
 A loan of two crore at twelve per cent, only for a new factory. The building starts on the first day, and takes the whole year. How much interest goes into the factory? || Rs 2 crore × 12%, building all year: into the asset? || 13
 Twenty-four lakh. || Rs 24 LAKH
 What do we call an asset that needs a long time to get ready? || Needs a long time to get ready: called? || 7
@@ -95,7 +95,7 @@ Administration. || ADMINISTRATION
 Fifth. Two companies join. Which standard? || 5. Two companies join: AS? || 6
 A-S fourteen. || AS 14
 ## From memory
-The box is empty, so sit on it and close your eyes. Which sentence decides what belongs to the cost? || M: AS 10: price + duty + freight + site · NOT training, feast, adverts, office → AS 16: long time = qualifying asset · spent + interest + work → AS 26: bought yes, own goodwill no · research cost, development asset → AS 11: money at closing rate, machine at old rate → AS 12 grants · AS 13 investments · AS 14: goodwill 5 years · AS 21 group || 14
+The box is empty, so sit on it and close your eyes. What is the main rule that decides what belongs to the cost of a machine? || M: AS 10: price + duty + freight + site · NOT training, feast, adverts, office → AS 16: long time = qualifying asset · spent + interest + work → AS 26: bought yes, own goodwill no · research cost, development asset → AS 11: money at closing rate, machine at old rate → AS 12 grants · AS 13 investments · AS 14: goodwill 5 years · AS 21 group || 14
 Everything that brings it to its place and makes it ready to work. || PLACE + READY TO WORK
 And at the end of the year, which one is restated at the closing rate, the debt in euros or the machine? || Counted anew at year end: euro debt or machine? || 8
 The debt. || the DEBT

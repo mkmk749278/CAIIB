@@ -7,9 +7,9 @@
 - Greeting / goodbye: fresh for D02.
 ===
 ## Opening
-Seven lakh twenty-five thousand a year. That is on Thenmozhi's pay slip, and she asked how much the State takes of it. What do you guess? || SALARY Rs 7,25,000: TAX = ? || 7
+Seven lakh twenty-five thousand a year. That is on Thenmozhi's pay slip, and she asked how much income tax the government takes from it. What do you guess? || SALARY Rs 7,25,000: TAX = ? || 7
 Nothing at all. And today you will see why, step by step, with the calculator. || TAX = 0
-We need four things for it. What is taken off first. The steps of the rates. The rebate at the end. And the choice between a new and an old way of paying. || 1. STANDARD DEDUCTION · 2. SLABS · 3. REBATE, CESS · 4. NEW or OLD REGIME
+We need four things for it: what is deducted first, the tax slabs, the rebate at the end, and the choice between the new and old tax regimes. || 1. STANDARD DEDUCTION · 2. SLABS · 3. REBATE, CESS · 4. NEW or OLD REGIME
 ## Two ways of paying
 There are two ways, and we call them regimes. The new one is the default regime. If you say nothing, you are automatically in it. || NEW REGIME = DEFAULT, section 202(1) (old: 115BAC)
 It has low rates, but hardly anything may be taken off. || NEW: LOW rates, few DEDUCTIONS
@@ -32,7 +32,7 @@ Sixteen to twenty lakh, twenty per cent. Twenty to twenty-four, twenty-five. And
 Many are afraid of the next step. If I get more pay, they say, then I pay ten per cent on everything. No. The ten per cent is only for the money that lies on that step. || the RATE is only for the money ON that step
 Now Thenmozhi. Six lakh fifty thousand. Four lakh is free. Two lakh fifty thousand is left, at five per cent. How much is that? || 6,50,000 − 4,00,000 = 2,50,000 × 5% = ? || 11
 Twelve thousand five hundred. || Rs 12,500
-A taxable income of ten lakh. The tax by the staircase? || TAXABLE Rs 10 LAKH: ? || 15
+A taxable income of ten lakh. What is the tax under these slabs? || TAXABLE Rs 10 LAKH: ? || 15
 Forty thousand. Twenty for the step to eight lakh, and twenty for the two lakh above it. || 4 LAKH × 5% = 20,000 · 2 LAKH × 10% = 20,000 → Rs 40,000
 ## The rebate
 But I said, she pays nothing. The reason is the rebate. If your taxable income is not more than twelve lakh, the State gives the tax back. || REBATE, section 156 (old: 87A)
@@ -84,10 +84,10 @@ The second number first. Rent less ten per cent of the salary. How much? || 1,44
 Ninety-six thousand. || Rs 96,000
 Forty per cent of the salary is one lakh ninety-two thousand. So which of the three is free? || 1,80,000 · 96,000 · 1,92,000: which? || 8
 Ninety-six thousand, the smallest. || EXEMPT Rs 96,000
-Whoever pays rent but gets no such allowance can take off something too, by another section. But again only in the old regime. || no HRA: deduction for RENT (old: 80GG), OLD regime
+Anyone who pays rent without receiving HRA can still claim a deduction under another section, but again only in the old regime. || no HRA: deduction for RENT (old: 80GG), OLD regime
 In the old regime there is also the professional tax, which may be taken off the salary. || PROFESSIONAL TAX paid: deduction, OLD regime
 ## Vilathikulam, Vaippar Bank
-Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him four pay slips. || Vaippar Bank, Vilathikulam
+Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him three pay slips. || Vaippar Bank, Vilathikulam
 A doctor gets a salary of seven lakh from the hospital, and nothing else. New regime. How much tax? || DOCTOR: SALARY Rs 7 LAKH, NEW regime: TAX? || 11
 None. Six lakh twenty-five thousand is taxable, and the rebate wipes out the tax. || 6,25,000 → 11,250 − REBATE = 0
 A teacher has a taxable income of five lakh, in the old regime. Rebate? || TAXABLE Rs 5 LAKH, OLD regime: REBATE? || 9

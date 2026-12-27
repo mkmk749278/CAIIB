@@ -68,7 +68,7 @@ Profits that were kept, the retained earnings, lie in the same drawer.
 
 There is a third, small one. Somebody has paid for a paper that lets him buy shares later, a share warrant.
 
-Shareholders' funds too, then.
+So share warrants also go under shareholders' funds.
 
 Now the most important word on the page. Current. What does it mean? It turns into cash soon, or it must be paid soon.
 
@@ -94,7 +94,7 @@ Ponnusamy pulls out the first drawer. Things that you can touch and that stay. L
 
 Today this line is called property, plant and equipment; until twenty twenty-one it was called tangible assets.
 
-Next, what you cannot touch, but it is worth money. Goodwill, patents, trademarks, software.
+Next are intangible assets, things you cannot touch, but that are worth money. Goodwill, patents, trademarks, software.
 
 Cash, a machine, furniture, goodwill. Which one can you not touch? (pause 6 seconds)
 
@@ -156,7 +156,7 @@ Products, services, and other operating income. Below it stands other income.
 
 The cement company gets interest on a deposit. Does it live from that? (pause 7 seconds)
 
-No. So that is other income. A dividend that it receives is, too.
+No. So that is other income. A dividend that it receives is other income too.
 
 But a finance company lives from interest. For it, interest is revenue from operations.
 
@@ -222,6 +222,6 @@ When is an asset current? (pause 8 seconds)
 
 Within twelve months, or within the operating cycle, whichever is longer.
 
-Thenmozhi now finds the cash, at the bottom. But she also finds a small letter behind a name. Limited, it says, and three signatures under it.
+Thenmozhi now finds the cash, at the bottom. But she also notices a small word after the name. Limited, it says, with three signatures under it.
 
 Who has to sign such a thing, she asks. And who checks it, before forty thousand people believe it?

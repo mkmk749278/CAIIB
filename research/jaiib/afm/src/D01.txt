@@ -58,6 +58,7 @@ No. The line is one hundred and eighty-two. || NO: 182
 Now to the second question of the letter, the income. Mr Ganapathy puts five empty jars on the table. Every rupee goes into one of them. || FIVE HEADS OF INCOME, section 13 (old: 14)
 The first is salaries. The pay of Thenmozhi, and later her pension too. || 1. SALARIES: pay, PENSION
 The second is house property. That is the rent. And if somebody lives in his own house with a loan on it, the interest is taken off here. || 2. HOUSE PROPERTY: rent · less HOME LOAN INTEREST, section 22 (old: 24(b))
+Today that is section twenty-two, and in old papers twenty-four b. || SECTION 22 · old: 24(b)
 For your own house, up to two lakh rupees a year, if it is finished within five years and the lender certifies it, that is under the old tax regime, which many still choose. || own house: up to Rs 2 LAKH, old regime · otherwise Rs 30,000
 The third is business or profession. The jars of Sankari, and the fees of a doctor or of a freelancer. || 3. PROFITS AND GAINS OF BUSINESS OR PROFESSION
 The fourth is capital gains. You sell shares, a fund or a plot for more than you paid. || 4. CAPITAL GAINS: sale of shares, funds, property
@@ -84,6 +85,7 @@ Careful, there is a difference between exempt and deduction. Exempt is never cou
 The premium for a life insurance policy is a deduction, while the maturity money that comes out of it can be exempt. || PREMIUM paid: DEDUCTION · MONEY received: EXEMPT
 Interest on the savings account is not exempt. It is counted, and in the old way of paying tax up to ten thousand rupees is taken off again. For people over sixty, up to fifty thousand, with fixed deposits as well. || SAVINGS INTEREST: taxable · deduction Rs 10,000, SENIOR CITIZENS Rs 50,000, section 153 (old: 80TTA, 80TTB)
 And the temple trust up the hill? A charitable trust is exempt from tax if it is registered and uses its money for its purpose. || CHARITABLE or RELIGIOUS TRUST: exempt if REGISTERED and money used for the purpose (old: sections 11, 12)
+In old papers it is section eleven. || old: SECTION 11
 Whoever gives money to such a charity gets a deduction himself, section one hundred and thirty-three. In the old law it was the famous eighty G. || DONOR: DEDUCTION, section 133 (old: 80G) · cash gift above Rs 2,000: none
 Farm income, gratuity, interest on savings. Which one is not exempt? || NOT EXEMPT: FARM INCOME, GRATUITY, SAVINGS INTEREST? || 9
 The interest on savings. || SAVINGS INTEREST

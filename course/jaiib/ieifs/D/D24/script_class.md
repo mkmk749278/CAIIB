@@ -22,7 +22,7 @@ N003 · Why so much? Because in such a fund you can lose everything, and the law
 
 > 1 C: "Only for those who can bear the loss"
 
-N004 · Today we see the rules for the fund, with what paper it invests, what is good and bad about it for Meghna and Farhan, and how it gets out again.
+N004 · Today we see the rules for the fund, what instruments it invests through, what is good and bad about it for Meghna and Farhan, and how it exits.
 
 > 1 C: "1. The fund 2. The papers 3. Good and bad 4. The way out 5. Three categories 6. Banks as investors"
 
@@ -64,7 +64,7 @@ N013 · For angel funds there is a special rule. Only accredited investors may j
 
 > 1 C: "ANGEL FUNDS: only ACCREDITED INVESTORS"
 
-N014 · How large must a scheme be at least?
+N014 · What is the minimum corpus for a scheme?
 
 > 1 C: "Corpus of a scheme?" · H: 6 s
 
@@ -182,7 +182,7 @@ N041 · The third exit is a secondary sale, where another fund buys the investor
 
 > 1 C: "3. SECONDARY SALE: to another fund"
 
-N042 · In the fourth way the founders buy back his shares themselves.
+N042 · In the fourth way, the founders buy back the fund's shares themselves.
 
 > 1 C: "4. BUYBACK by the PROMOTERS"
 
@@ -240,7 +240,7 @@ N055 · Category two covers funds that do not fall into category one or three, s
 
 > 1 C: "CATEGORY II: PRIVATE EQUITY · DEBT FUNDS"
 
-N056 · Category three may borrow in order to bet more, and trade with derivatives. Hedge funds belong here.
+N056 · Category three may borrow to take larger positions, and may trade in derivatives. Hedge funds belong here.
 
 > 1 C: "CATEGORY III: HEDGE FUNDS, may use LEVERAGE and derivatives"
 
@@ -412,7 +412,7 @@ N096 · Public issue, sale or merger, sale to another fund, buyback, or liquidat
 
 > 1 C: "5 EXITS"
 
-N097 · And the two numbers, for the fund and for the investor?
+N097 · And the two minimum numbers, for the fund corpus and for each investor?
 
 > 1 C: "Corpus and investor?" · H: 7 s
 

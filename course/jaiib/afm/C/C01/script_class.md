@@ -48,7 +48,7 @@ N009 · Next to it is the family's board. A Hindu undivided family can run a bus
 
 > 1 C: "2. HINDU UNDIVIDED FAMILY (HUF): by HINDU LAW, not by contract"
 
-N010 · The oldest leads it, the karta. He answers with everything that he has. The others, the coparceners, only with their share in the family business.
+N010 · The oldest member leads it, the karta, and he is personally liable with everything he owns. The others, the coparceners, are liable only up to their share in the family business.
 
 > 1 C: "KARTA: UNLIMITED liability · COPARCENERS: limited to their SHARE"
 
@@ -70,7 +70,7 @@ N014 · Sankari and Brother, reads Marimuthu, and he likes it. A partnership.
 
 > 1 C: "3. PARTNERSHIP: Act of 1932"
 
-N015 · The act says, persons have agreed to share the profits of a business, and it is run by all, or by one of them for all.
+N015 · The act says persons have agreed to share the profits of a business carried on by all, or any of them acting for all.
 
 > 1 C: "AGREED to SHARE PROFITS of a business carried on by ALL, or any of them ACTING FOR ALL"
 
@@ -186,7 +186,7 @@ N042 · Yes, a one person company, which sits on the same private-company board 
 
 > 1 C: "6. ONE PERSON COMPANY (OPC) = a PRIVATE company"
 
-N043 · Somebody must stand ready if she dies, so she names a person in writing, a nominee, and that person agrees.
+N043 · Someone must step in if she dies, so she names a nominee in writing, with that person's consent.
 
 > 1 C: "NOMINEE with written consent"
 
@@ -318,7 +318,7 @@ N073 · No. At least ten.
 
 ## Five questions, the way the paper asks them
 
-N074 · The paint is drying, and we use the time. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company?
+N074 · While the paint dries, let us do five quick questions. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company?
 
 > 1 C: "1. Firm · LLP · SOLE BANKER · private company: which is NOT a form?" · H: 7 s
 
@@ -364,7 +364,7 @@ N084 · Look at the seven boards once more, with half-closed eyes.
 
 > 1 M: NOT separate persons: SOLE TRADER · HUF (karta unlimited) · PARTNERSHIP (max 50, joint and several, state registrar) → SEPARATE persons: LLP (min 2, no max, 120 days, MCA) · PRIVATE 2 to 200 · PUBLIC from 7 · OPC (nominee) · CO-OPERATIVE (10 adults, one vote each) → lasts: return > cost of capital
 
-N085 · Partnership at most, private company at most, public company at least, cooperative at least. What are the four numbers?
+N085 · Maximum partners in a partnership, maximum members in a private company, minimum in a public company, and minimum in a cooperative. What are the four numbers?
 
 > 1 C: "PARTNERSHIP max · PRIVATE max · PUBLIC min · CO-OPERATIVE min?" · H: 13 s
 

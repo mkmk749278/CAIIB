@@ -44,7 +44,7 @@ One lakh ninety thousand. || 1,00,000 + 90,000 = Rs 1,90,000
 Profit plus fixed cost. What is that called? || PROFIT + FIXED COST = ? || 6
 Contribution. || CONTRIBUTION
 ## Costs that are half and half
-An electricity bill has a fixed charge, and then so much for each unit. It is neither fixed nor variable. || ELECTRICITY: FIXED CHARGE + per UNIT
+An electricity bill has a fixed charge, and then a charge for each unit. It is neither fixed nor variable; it is a semi-variable cost. || ELECTRICITY: FIXED CHARGE + per UNIT
 Before you can count in this way, you must cut such a cost in two. || SEMI-VARIABLE: SPLIT it first
 The simplest way takes the best month and the weakest month. In the printing shop next door, the best had one thousand posters and a bill of eight thousand. The weakest had six hundred posters and six thousand. || HIGH: 1,000 POSTERS, Rs 8,000 · LOW: 600 POSTERS, Rs 6,000
 Four hundred posters more cost two thousand rupees more. So how much is it per poster? || 2,000 ÷ 400 = ? || 8
@@ -60,7 +60,7 @@ The rent does not count here, unless something can be saved by buying. || + OPPO
 The third case comes often in the paper. Something is scarce, for example Esakkiammal's hours. Which product do you make first? || KEY FACTOR, LIMITING FACTOR: something is SCARCE
 Mango pickle gives twenty rupees a jar and takes twelve minutes. Lemon gives twenty-four rupees and takes twenty minutes. Which one first? || MANGO: Rs 20, 12 MIN · LEMON: Rs 24, 20 MIN: which first? || 14
 The mango. In one hour it brings one hundred rupees, and the lemon only seventy-two. || per HOUR: MANGO 5 × 20 = 100 · LEMON 3 × 24 = 72
-So not the contribution per jar counts, but the contribution per scarce hour. || CONTRIBUTION per unit of the KEY FACTOR
+So it is not the contribution per jar that counts, but the contribution per scarce hour. || CONTRIBUTION per unit of the KEY FACTOR
 And in a bad year it also helps to decide whether to close for some months. As long as something is left over the variable cost, going on is often better. || SHUT DOWN or CONTINUE · price in a RECESSION
 Dealer's price against variable cost. Which decision is that? || DEALER'S PRICE ↔ VARIABLE COST: ? || 6
 Make or buy. || MAKE or BUY
@@ -81,7 +81,7 @@ Forty per cent. || 40%
 This is the profit-volume ratio, in short P/V ratio. It says how much of each rupee of sales is left for the rent and the profit. || P/V RATIO = CONTRIBUTION ÷ SALES × 100
 In some books it is called the contribution margin ratio. || = CONTRIBUTION MARGIN RATIO
 Fixed cost twelve thousand, price twelve rupees, variable cost nine. The P/V ratio? || FIXED 12,000 · PRICE 12 · VARIABLE 9: P/V? || 12
-Twenty-five per cent. And the twelve thousand were only there to confuse you. || 3 ÷ 12 = 25% · FIXED COST plays NO part
+Twenty-five per cent. And the twelve thousand was only there to confuse you. || 3 ÷ 12 = 25% · FIXED COST plays NO part
 Sales fifty lakh, variable cost thirty lakh. The ratio? || SALES 50 LAKH · VARIABLE 30 LAKH: P/V? || 10
 Forty per cent. || 20 ÷ 50 = 40%
 And now with two years. You are not told the variable cost, only the sales and the profit. In the first year, sales of forty-two lakh and a profit of three. In the next, seventy-seven lakh and a profit of ten. || YEAR 1: SALES 42, PROFIT 3 · YEAR 2: SALES 77, PROFIT 10

@@ -52,6 +52,7 @@ The public one is for everybody, for Ramdin too. So at least eighty per cent mus
 The private one is only for large investors. It may also have roads that are still being built. || PRIVATE: large investors only · may hold projects UNDER CONSTRUCTION
 And by sector, an InvIT can be in energy, transport and logistics, or communication, all three are allowed. || BRANCHES: ENERGY · TRANSPORT and LOGISTICS · COMMUNICATION
 An InvIT may borrow up to forty-nine per cent of its asset value, and with the very best rating up to seventy. || LOANS: 49% · up to 70% with AAA and a good record
+And above twenty-five per cent it needs a credit rating, just like a REIT. || above 25%: CREDIT RATING
 Public, private, hybrid. Which one does not exist? || Public · private · hybrid InvIT: which does not exist? || 7
 Hybrid. || HYBRID
 How much of a public InvIT must be finished and earning? || Public InvIT: finished and earning? || 6

@@ -154,7 +154,7 @@ Net worth one hundred crore, sales three hundred crore, and a profit of seven cr
 
 Yes, because of the profit. One test is enough.
 
-Now we go up to the seventh floor, to the chief financial officer. Below this chair there are two doors.
+Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Below this chair there are two doors.
 
 Behind the first sits the treasurer, who handles everything to do with money and banks, raising funds, keeping cash safe, paying it out, and protecting against currency or rate risks.
 
@@ -174,7 +174,7 @@ The controller.
 
 Finance lives next door to two others. One is economics.
 
-From the large view it takes the weather. Interest rates, rising prices, growth, taxes.
+From macroeconomics, the large view, it reads the economic climate: interest rates, rising prices, growth, and taxes.
 
 From the small view of microeconomics, it takes a simple rule: check whether one extra unit brings in more benefit than it costs.
 

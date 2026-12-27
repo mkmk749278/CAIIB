@@ -70,7 +70,7 @@ N014 · Nobody may take a rupee from it unless Parliament has allowed it by a la
 
 > 1 C: "Out only with a LAW passed by Parliament"
 
-N015 · In the second box lies money that does not belong to the government. It only keeps it, like the provident fund of its staff. This is the Public Account.
+N015 · The second box holds money that does not belong to the government, it only keeps it in trust, like the provident fund of its staff. This is the Public Account.
 
 > 1 C: "2. PUBLIC ACCOUNT (Article 266): money held in trust, provident funds"
 
@@ -158,7 +158,7 @@ N035 · Two others are capital, and still no debt. A State pays back an old loan
 
 > 1 C: "NON-DEBT capital receipts: RECOVERY OF LOANS · DISINVESTMENT"
 
-N036 · Why capital? Because something has left the house, the loan paper or the shares. Why no debt? Because nobody can ask for it back.
+N036 · 
 
 > 1 C: "Asset gone, but nothing to repay"
 
@@ -272,7 +272,7 @@ N062 · Before we practise, two old budget practices are now gone. Nathu's fathe
 
 > 1 C: "The old RAILWAY BUDGET"
 
-N063 · From nineteen twenty-four the railway had its own budget. It was only a custom, no law asked for it. Since twenty seventeen it is one part of the big one.
+N063 · From nineteen twenty-four, the railways had their own budget. It was only a custom, not required by law, and since twenty seventeen it has been merged into the main Union Budget.
 
 > 1 C: "Separate since 1924 (a convention) → MERGED from 2017-18"
 
@@ -372,7 +372,7 @@ N086 · The new airport.
 
 > 1 C: "NEW AIRPORT = capital"
 
-N087 · Fifth. Which two capital receipts are no debt?
+N087 · Fifth. Which two capital receipts are non-debt?
 
 > 1 C: "5. Two NON-DEBT capital receipts?" · H: 8 s
 

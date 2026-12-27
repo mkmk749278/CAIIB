@@ -1,6 +1,6 @@
 # D38 · "A piece of a glass tower" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D17.1 to D17.8 (REITs: meaning, history, structure, kinds, comparison, merits, tax).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Real Estate Investment Trusts) Regulations, 2014.
 - Story: lobby and terrace of an office tower, day trip to Indore: Mythili, Deshraj, Anusuya; peon Ramdin. Case: Zuari Commercial Bank, Margao: Lourdes, Vinayak.
@@ -94,314 +94,322 @@ N020 · The sponsor must hold at least fifteen per cent of the REIT himself. In 
 
 > 1 C: "SPONSOR keeps at least 15% (old: 25%)"
 
-N021 · There is a trustee, who holds the buildings for the investors.
+N021 · If there are several sponsors, each of them holds at least five.
+
+> 1 C: "several sponsors: each at least 5%"
+
+N022 · There is a trustee, who holds the buildings for the investors.
 
 > 1 C: "TRUSTEE: holds the assets for the unit holders"
 
-N022 · And the manager decides. He buys, he sells, he looks for tenants.
+N023 · And the manager decides. He buys, he sells, he looks for tenants.
 
 > 1 C: "MANAGER: decides, day by day"
 
-N023 · Often the building belongs to a small company, and the REIT owns this company. It is a special purpose vehicle, S-P-V.
+N024 · Often the building belongs to a small company, and the REIT owns this company. It is a special purpose vehicle, S-P-V.
 
 > 1 C: "SPECIAL PURPOSE VEHICLE (SPV): a company that holds the building"
 
-N024 · At least eighty per cent of what it has must be buildings.
+N025 · At least eighty per cent of what it has must be buildings.
 
 > 1 C: "SPV: at least 80% in PROPERTY"
 
-N025 · Between them there can be one more company, the holding company. All that it gets from below it must pass up.
+N026 · Between them there can be one more company, the holding company. All that it gets from below it must pass up.
 
 > 1 C: "HOLDING COMPANY: passes 100% of the SPVs' cash upwards"
 
-N026 · And the REIT may borrow, but not more than forty-nine per cent of its value. Above twenty-five per cent, it needs a credit rating.
+N027 · And the REIT may borrow, but not more than forty-nine per cent of its value. Above twenty-five per cent, it needs a credit rating.
 
 > 1 C: "LOANS: at most 49% · above 25%: CREDIT RATING needed"
 
-N027 · Who holds the assets for the investors?
+N028 · What such a loan costs in a year, with the interest and all fees, is called the annual percentage rate. It is not the repo rate of the Reserve Bank.
+
+> 1 C: "ANNUAL PERCENTAGE RATE (APR): yearly cost of a loan, interest + FEES · not the repo rate"
+
+N029 · Who holds the assets for the investors?
 
 > 1 C: "Holds the assets?" · H: 6 s
 
-N028 · The trustee.
+N030 · The trustee.
 
 > 1 C: "TRUSTEE"
 
-N029 · Who decides every day?
+N031 · Who decides every day?
 
 > 1 C: "Decides every day?" · H: 6 s
 
-N030 · The manager.
+N032 · The manager.
 
 > 1 C: "MANAGER"
 
-N031 · Above what level of borrowing is a credit rating needed?
+N033 · Above what level of borrowing is a credit rating needed?
 
 > 1 C: "Loans above what per cent: rating needed?" · H: 7 s
 
-N032 · Twenty-five per cent.
+N034 · Twenty-five per cent.
 
 > 1 C: "25%"
 
 ## Which kinds are there?
 
-N033 · Now, types of REITs. The exam asks about them in three ways, and you must not mix them up. First, how does it earn?
+N035 · Now, types of REITs. The exam asks about them in three ways, and you must not mix them up. First, how does it earn?
 
 > 1 C: "1. HOW DOES IT EARN?"
 
-N034 · An equity REIT owns buildings and earns rent. Ours are nearly all like this.
+N036 · An equity REIT owns buildings and earns rent. Ours are nearly all like this.
 
 > 1 C: "EQUITY REIT: OWNS → RENT"
 
-N035 · A mortgage REIT owns nothing. It lends money on buildings, and earns interest.
+N037 · A mortgage REIT owns nothing. It lends money on buildings, and earns interest.
 
 > 1 C: "MORTGAGE REIT: LENDS → INTEREST"
 
-N036 · And a hybrid REIT does both.
+N038 · And a hybrid REIT does both.
 
 > 1 C: "HYBRID REIT: both"
 
-N037 · The second way asks, what kind of buildings are inside the REIT? Then we have retail, that is shops, along with residential, office, and healthcare. Textbooks also add mortgage to this list.
+N039 · The second way asks, what kind of buildings are inside the REIT? Then we have retail, that is shops, along with residential, office, and healthcare. Textbooks also add mortgage to this list.
 
 > 1 C: "2. WHICH BUILDINGS? RETAIL · RESIDENTIAL · OFFICE · HEALTHCARE (books add MORTGAGE)"
 
-N038 · So in a list with shops, homes, offices and hospitals, the word equity is the one that does not fit.
+N040 · So in a list with shops, homes, offices and hospitals, the word equity is the one that does not fit.
 
 > 1 C: "Odd one out among these: EQUITY REIT"
 
-N039 · A third way asks, can one buy it on the exchange? Listed, not listed, or private. In India a REIT must be listed.
+N041 · A third way asks, can one buy it on the exchange? Listed, not listed, or private. In India a REIT must be listed.
 
 > 1 C: "3. LISTED · NOT LISTED · PRIVATE · in India: must be LISTED"
 
-N040 · And roads or power lines do not belong in a REIT. That is infrastructure.
+N042 · And roads or power lines do not belong in a REIT. That is infrastructure.
 
 > 1 C: "INFRASTRUCTURE → not in a REIT"
 
-N041 · A REIT lends money on houses and earns interest. Which kind?
+N043 · A REIT lends money on houses and earns interest. Which kind?
 
 > 1 C: "Lends, earns interest: which kind?" · H: 6 s
 
-N042 · A mortgage REIT.
+N044 · A mortgage REIT.
 
 > 1 C: "MORTGAGE"
 
-N043 · Somebody wants rent from flats. Which kind suits him?
+N045 · Somebody wants rent from flats. Which kind suits him?
 
 > 1 C: "Wants rent from flats: which kind?" · H: 6 s
 
-N044 · An equity REIT.
+N046 · An equity REIT.
 
 > 1 C: "EQUITY"
 
-N045 · Retail, residential, equity. Which word does not belong to the kinds of buildings?
+N047 · Retail, residential, equity. Which word does not belong to the kinds of buildings?
 
 > 1 C: "Retail · residential · equity: odd one out?" · H: 8 s
 
-N046 · Equity.
+N048 · Equity.
 
 > 1 C: "EQUITY"
 
 ## Good or bad for Ramdin?
 
-N047 · Now, is a REIT actually good for Ramdin compared to buying property directly? Suppose he bought a real shop. He would need twenty lakh, stamp duty, and a tenant who pays. And selling takes months.
+N049 · Now, is a REIT actually good for Ramdin compared to buying property directly? Suppose he bought a real shop. He would need twenty lakh, stamp duty, and a tenant who pays. And selling takes months.
 
 > 1 C: "REAL SHOP: large sum · stamp duty · slow to sell"
 
-N048 · Here he needs a few hundred rupees, and he can sell in a minute.
+N050 · Here he needs a few hundred rupees, and he can sell in a minute.
 
 > 1 C: "REIT: small sum · sold in a minute · professional manager"
 
-N049 · And the shares of a builder? A builder may have half a tower and no money. He need not pay anything out. A REIT has finished towers, and must.
+N051 · And the shares of a builder? A builder may have half a tower and no money. He need not pay anything out. A REIT has finished towers, and must.
 
 > 1 C: "BUILDER'S SHARE: building risk, no duty to pay ↔ REIT: finished, must pay 90%"
 
-N050 · There are also mutual funds for real estate. They buy securities of many firms, so they spread more. But they have no duty to give out ninety per cent.
+N052 · There are also mutual funds for real estate. They buy securities of many firms, so they spread more. But they have no duty to give out ninety per cent.
 
 > 1 C: "REAL ESTATE MUTUAL FUND: spreads wider, NO 90% duty"
 
-N051 · But it is not a fixed deposit, Ramdin. The price goes up and down, and if a big tenant leaves, the rent falls.
+N053 · But it is not a fixed deposit, Ramdin. The price goes up and down, and if a big tenant leaves, the rent falls.
 
 > 1 C: "RISKS: price moves · empty floors · NO guarantee"
 
-N052 · When interest rates rise, REITs suffer. Loans cost more, and people prefer deposits.
+N054 · When interest rates rise, REITs suffer. Loans cost more, and people prefer deposits.
 
 > 1 C: "RATES UP → REIT price down"
 
-N053 · And because it gives out nearly everything, it cannot save much for new buildings.
+N055 · And because it gives out nearly everything, it cannot save much for new buildings.
 
 > 1 C: "pays out 90% → little left to GROW"
 
-N054 · For the builder it is good too. He sells the finished tower to the REIT, and builds the next one with the money.
+N056 · For the builder it is good too. He sells the finished tower to the REIT, and builds the next one with the money.
 
 > 1 C: "BUILDER: gets his money out → builds again"
 
-N055 · Which must pay out ninety per cent, a REIT or a real estate mutual fund?
+N057 · Which must pay out ninety per cent, a REIT or a real estate mutual fund?
 
 > 1 C: "90% payout: REIT or mutual fund?" · H: 6 s
 
-N056 · The REIT.
+N058 · The REIT.
 
 > 1 C: "REIT"
 
-N057 · Interest rates rise. Is this good or bad for a REIT?
+N059 · Interest rates rise. Is this good or bad for a REIT?
 
 > 1 C: "Rates rise: good or bad for a REIT?" · H: 6 s
 
-N058 · Bad.
+N060 · Bad.
 
 > 1 C: "BAD"
 
 ## What does the tax man take?
 
-N059 · Finally, let us look at how a REIT is taxed. In the income tax law a REIT has a name of its own, business trust.
+N061 · Finally, let us look at how a REIT is taxed. In the income tax law a REIT has a name of its own, business trust.
 
 > 1 C: "INCOME-TAX ACT, 2025: REIT = BUSINESS TRUST"
 
-N060 · The rent passes through the trust, and is taxed only in the hands of the investor, Ramdin. This is pass-through.
+N062 · The rent passes through the trust, and is taxed only in the hands of the investor, Ramdin. This is pass-through.
 
 > 1 C: "PASS-THROUGH: taxed at the INVESTOR, not twice"
 
-N061 · And if he sells his unit with a gain? If he held it for more than twelve months, the gain is long-term, and he pays twelve and a half per cent.
+N063 · And if he sells his unit with a gain? If he held it for more than twelve months, the gain is long-term, and he pays twelve and a half per cent.
 
 > 1 C: "LONG-TERM: more than 12 MONTHS → 12.5% above Rs 1.25 lakh"
 
-N062 · But only on what is above one lakh twenty-five thousand in a year. Below this it is free.
+N064 · But only on what is above one lakh twenty-five thousand in a year. Below this it is free.
 
 > 1 C: "first Rs 1.25 LAKH a year: free"
 
-N063 · If he held it for twelve months or less, he pays twenty per cent.
+N065 · If he held it for twelve months or less, he pays twenty per cent.
 
 > 1 C: "SHORT-TERM: up to 12 MONTHS → 20%"
 
-N064 · Earlier, short-term tax was fifteen per cent and long-term was ten per cent, with a three-year holding period. Those old figures still appear in many exam options.
+N066 · Earlier, short-term tax was fifteen per cent and long-term was ten per cent, with a three-year holding period. Those old figures still appear in many exam options.
 
 > 1 C: "OLD: 15% short · 10% long above Rs 1 lakh · 36 months"
 
-N065 · What is a REIT called in the income tax law?
+N067 · What is a REIT called in the income tax law?
 
 > 1 C: "REIT in tax law: called?" · H: 6 s
 
-N066 · A business trust.
+N068 · A business trust.
 
 > 1 C: "BUSINESS TRUST"
 
-N067 · After how many months is the gain long-term?
+N069 · After how many months is the gain long-term?
 
 > 1 C: "Long-term after?" · H: 6 s
 
-N068 · After twelve.
+N070 · After twelve.
 
 > 1 C: "12 MONTHS"
 
-N069 · And at which rate is a short-term gain taxed?
+N071 · And at which rate is a short-term gain taxed?
 
 > 1 C: "Short-term gain: rate?" · H: 6 s
 
-N070 · Twenty per cent.
+N072 · Twenty per cent.
 
 > 1 C: "20%"
 
 ## Margao, Zuari Commercial Bank
 
-N071 · Now let us test it with a retired sailor. In Margao, he asks Lourdes at Zuari Commercial Bank about four REITs, and Vinayak does the sums.
+N073 · Now let us test it with a retired sailor. In Margao, he asks Lourdes at Zuari Commercial Bank about four REITs, and Vinayak does the sums.
 
 > 1 C: "Zuari Commercial Bank, Margao"
 
-N072 · The first can give out forty crore this year. How much must it give at least?
+N074 · The first can give out forty crore this year. How much must it give at least?
 
 > 1 C: "Rs 40 crore × 90% = ?" · H: 10 s
 
-N073 · Thirty-six crore.
+N075 · Thirty-six crore.
 
 > 1 C: "Rs 36 CRORE"
 
-N074 · The second has buildings of one thousand crore. Seven hundred crore are finished and rented. Is that enough?
+N076 · The second has buildings of one thousand crore. Seven hundred crore are finished and rented. Is that enough?
 
 > 1 C: "Rs 1,000 crore, 700 rented: enough?" · H: 9 s
 
-N075 · No, it must be eight hundred.
+N077 · No, it must be eight hundred.
 
 > 1 C: "NO: 80% = Rs 800 crore"
 
-N076 · The third has loans of thirty per cent. What does it need?
+N078 · The third has loans of thirty per cent. What does it need?
 
 > 1 C: "Loans 30%: what does it need?" · H: 7 s
 
-N077 · A credit rating.
+N079 · A credit rating.
 
 > 1 C: "CREDIT RATING"
 
-N078 · He sold units after eight months with a gain of fifty thousand. What is the tax?
+N080 · He sold units after eight months with a gain of fifty thousand. What is the tax?
 
 > 1 C: "8 months, gain Rs 50,000 × 20% = ?" · H: 11 s
 
-N079 · Ten thousand rupees.
+N081 · Ten thousand rupees.
 
 > 1 C: "Rs 10,000"
 
 ## Five questions, the way the paper asks them
 
-N080 · Nobody touches the glass, it is newly cleaned. First. What is the minimum number of investors a REIT must collect money from?
+N082 · Nobody touches the glass, it is newly cleaned. First. What is the minimum number of investors a REIT must collect money from?
 
 > 1 C: "1. REIT: at least how many investors?" · H: 7 s
 
-N081 · Two hundred.
+N083 · Two hundred.
 
 > 1 C: "200"
 
-N082 · Second. Which was the first listed REIT in India?
+N084 · Second. Which was the first listed REIT in India?
 
 > 1 C: "2. India's first listed REIT?" · H: 6 s
 
-N083 · Embassy Office Parks.
+N085 · Embassy Office Parks.
 
 > 1 C: "EMBASSY OFFICE PARKS"
 
-N084 · Third. Which three kinds are there, sorted by how they earn?
+N086 · Third. Which three kinds are there, sorted by how they earn?
 
 > 1 C: "3. By how they earn: three kinds?" · H: 9 s
 
-N085 · Equity, mortgage and hybrid.
+N087 · Equity, mortgage and hybrid.
 
 > 1 C: "EQUITY · MORTGAGE · HYBRID"
 
-N086 · Fourth. How much may be under construction?
+N088 · Fourth. How much may be under construction?
 
 > 1 C: "4. Under construction: at most?" · H: 6 s
 
-N087 · Ten per cent.
+N089 · Ten per cent.
 
 > 1 C: "10%"
 
-N088 · Fifth. A finance company must also pay out ninety per cent. True?
+N090 · Fifth. A finance company must also pay out ninety per cent. True?
 
 > 1 C: "5. "A finance company must pay out 90%": true?" · H: 7 s
 
-N089 · False. Only the trusts must.
+N091 · False. Only the trusts must.
 
 > 1 C: "FALSE: only REITs and INVITS"
 
 ## From memory
 
-N090 · Face the wall and not the view. Which three numbers make a REIT?
+N092 · Face the wall and not the view. Which three numbers make a REIT?
 
 > 1 M: REIT: 200 investors · 80% rented · 90% paid out · 10% under construction → SPONSOR 15% · TRUSTEE · MANAGER · SPV 80% → loans 49%, rating above 25% → EQUITY · MORTGAGE · HYBRID → no guarantee, rates up = bad → BUSINESS TRUST · 12 months: 12.5% / 20% · H: 13 s
 
-N091 · Two hundred investors, eighty per cent rented, ninety per cent paid out.
+N093 · Two hundred investors, eighty per cent rented, ninety per cent paid out.
 
 > 1 C: "200 · 80% · 90%"
 
-N092 · And what is the difference between an equity and a mortgage REIT?
+N094 · And what is the difference between an equity and a mortgage REIT?
 
 > 1 C: "Equity ↔ mortgage REIT?" · H: 8 s
 
-N093 · An equity REIT owns buildings and earns rent, while a mortgage REIT lends money and earns interest.
+N095 · An equity REIT owns buildings and earns rent, while a mortgage REIT lends money and earns interest.
 
 > 1 C: "OWNS, RENT ↔ LENDS, INTEREST"
 
-N094 · Look down there, Ramdin, the highway with the toll gate. Every car pays there, day and night. Can one own a piece of that as well?
+N096 · Look down there, Ramdin, the highway with the toll gate. Every car pays there, day and night. Can one own a piece of that as well?
 
 > 1 C: "A toll road: can one own a piece?"
 
-N095 · One can. But it has another name, and one day the road goes back to the government. The lift takes only six, so Deshraj, please walk.
+N097 · One can. But it has another name, and one day the road goes back to the government. The lift takes only six, so Deshraj, please walk.
 
 > 1 C: "Another name · and it goes back to the government"

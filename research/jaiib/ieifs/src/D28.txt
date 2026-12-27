@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for D28.
 ===
 ## Opening
-That ladder has nine rungs, I have counted them, and please nobody climbs it. We only need it to look at. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Picture a rating ladder with nine rungs in front of you. Nobody has to climb it; we only use it to see how safe a bond is. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 Is there something above double A plus? Yes, one step, triple A. And from double B downwards, a careful investor like Mr Lakhera should keep away. || Above AA+: AAA · from BB on: keep away
 And nobody throws dice. Four or five people work for weeks, and then a committee votes. || Not dice: analysts + a RATING COMMITTEE
 Nisar needs forty crore for his factory, and he will sell bonds. So the agency comes to him. We go with it, and look at what it asks, how it decides, what the letters mean, and what the law wants of the agency. || 1. What they look at 2. The steps 3. The ladder 4. Outlook and watch 5. Rules and fees
@@ -35,7 +35,7 @@ The rating committee. || RATING COMMITTEE
 What comes first, the management meeting or the publication? || First: management meeting or publication? || 6
 The management meeting. || MANAGEMENT MEETING
 ## The ladder
-Now look up. This ladder is for long debts, more than one year. || LONG-TERM scale: more than 1 YEAR
+Now let us go through the long-term rating ladder, which is used for debts of more than one year. || LONG-TERM scale: more than 1 YEAR
 On top, triple A. The highest degree of safety. || AAA: HIGHEST safety
 Then double A, high safety. Then single A, adequate. || AA: HIGH · A: ADEQUATE
 Then triple B, moderate. This is a border. Everything from triple A down to triple B is investment grade. || BBB: MODERATE · AAA to BBB = INVESTMENT GRADE
@@ -46,7 +46,7 @@ So there are three broad grades. Investment, non-investment, and default. || 3 G
 A plus or a minus shows a little higher or lower on the same rung. || + and −: small steps, from AA to C
 For debts of up to one year there is a shorter ladder. A one is the best, then two, three, four, and D. || SHORT-TERM, up to 1 year: A1 · A2 · A3 · A4 · D
 So A one is not a long-term rating. And on this short-term scale, you only get a plus, never a minus. || A1 = SHORT-TERM only · only "+"
-Two endings in brackets. S-O is for structured finance, where many loans were tied into one packet. || (SO): STRUCTURED finance
+Sometimes you also see two letters in brackets after a rating. S-O is used for structured finance, where many loans are bundled together into one packet. || (SO): STRUCTURED finance
 And C-E means that somebody else guarantees the payment. || (CE): CREDIT ENHANCEMENT, a guarantee from outside
 Which is the lowest letter of investment grade? || Lowest investment grade? || 6
 Triple B. || BBB
@@ -62,14 +62,14 @@ Moderate risk of default. || MODERATE RISK
 A rating is like a photograph of today. To show where the company is heading next, agencies use two more terms. || OUTLOOK ↔ WATCH
 The outlook looks one or two years ahead. Positive, stable or negative. || RATING OUTLOOK: 1 to 2 years · POSITIVE · STABLE · NEGATIVE
 It does not promise a change. It shows only the direction. || A direction, NOT a promise
-The watch is a bell. Something has just happened, a merger or a court order, and within about ninety days they will decide. || RATING WATCH: an EVENT · decision in about 90 days
+A rating watch is like an alert bell. Something sudden has just happened, such as a merger or a court order, and the agency will decide within about ninety days. || RATING WATCH: an EVENT · decision in about 90 days
 Short-term letters have no outlook. Their life is too short for it. || SHORT-TERM ratings: no outlook
 A company announces a large merger tomorrow. Outlook or watch? || Sudden merger: outlook or watch? || 6
 Watch. || RATING WATCH
 Which one looks one or two years ahead? || 1 to 2 years ahead: which? || 6
 The outlook. || OUTLOOK
 ## Rules and fees
-SEBI requires every rating agency to be strong and clean. It needs a net worth of twenty-five crore, though old books still say five. || NET WORTH: Rs 25 CRORE (old: Rs 5 crore)
+Now let us look at the rules. SEBI requires every rating agency to be financially strong and clean, with a net worth of twenty-five crore, though old books still say five. || NET WORTH: Rs 25 CRORE (old: Rs 5 crore)
 The promoter, that is the founder behind it, must hold at least twenty-six per cent. || PROMOTER: at least 26%
 And an agency cannot simply take a rating away while the bond is still running. || NO withdrawal while the bond is outstanding
 The records are kept for five years after the bond is repaid. || RECORDS: 5 YEARS after maturity
@@ -94,7 +94,7 @@ One and a half. || 1.5
 Beside a hotel chain it says, single A, outlook negative. Will it surely be downgraded? || A, outlook negative: downgrade certain? || 7
 No, it only may be. || NOT certain
 ## Five questions, the way the paper asks them
-Nisar has closed the gate against the dust. First. Single A, triple A, triple B. What is the right order, the safest first? || 1. Order: A · AAA · BBB? || 9
+Now let us do a quick five-question revision. First: single A, triple A, triple B. What is the right order, with the safest first? || 1. Order: A · AAA · BBB? || 9
 Triple A, single A, triple B. || AAA > A > BBB
 Second. Into how many broad grades are ratings divided? || 2. How many broad grades? || 6
 Three. || THREE

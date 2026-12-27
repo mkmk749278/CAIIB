@@ -78,7 +78,7 @@ N016 · If the company offers debentures to the public, or to more than five hun
 
 > 1 C: "DEBENTURE TRUSTEE: before a PUBLIC offer, or to MORE than 500 members"
 
-N017 · It must put a part of its profits aside for the day of repayment. The debenture redemption reserve, D-R-R. For nothing else may it be used.
+N017 · It must put a part of its profits aside for the day of repayment. The debenture redemption reserve, D-R-R. It cannot be used for anything else.
 
 > 1 C: "DEBENTURE REDEMPTION RESERVE: from PROFITS, only to REDEEM debentures"
 
@@ -174,7 +174,7 @@ N039 · The price without it is the clean price. The price with it is the dirty 
 
 > 1 C: "CLEAN PRICE + ACCRUED INTEREST = DIRTY PRICE"
 
-N040 · In the market you read the clean one. From your account goes the dirty one.
+N040 · In the market you see the clean price quoted, but the dirty price is what goes out of your account.
 
 > 1 C: "QUOTED: CLEAN · PAID: DIRTY"
 
@@ -240,11 +240,11 @@ N055 · That makes it different from asset-backed securities, where the loans le
 
 > 1 C: "ASSET-BACKED securities: assets LEAVE the balance sheet · COVERED bond is not one of them"
 
-N056 · And with a sinking fund bond the company must save for the repayment on the way.
+N056 · And with a sinking fund bond, the company must set aside money regularly over the years for repayment.
 
 > 1 C: "SINKING FUND bond: issuer sets money aside regularly"
 
-N057 · Last, whose name is printed on it? Nobody's, on a bearer bond. Whoever holds it in hand gets the money, so if it is stolen, it is bad luck.
+N057 · Last, whose name is printed on it? Nobody's, on a bearer bond. Whoever physically holds the bond gets the money, so if it is stolen, the original owner loses out.
 
 > 1 C: "BEARER bond: no OWNER'S NAME · whoever holds it"
 
@@ -406,7 +406,7 @@ N095 · Plain vanilla bond.
 
 > 1 C: "PLAIN VANILLA"
 
-N096 · Second. The amount repaid at maturity, what is it called?
+N096 · Second. The stated amount printed on the bond, usually repaid at maturity, what is it called?
 
 > 1 C: "2. repaid at MATURITY = ?" · H: 6 s
 
@@ -448,7 +448,7 @@ N105 · Above how many members must a company appoint a debenture trustee?
 
 > 1 C: "TRUSTEE: more than ? members" · H: 7 s
 
-N106 · From more than five hundred.
+N106 · More than five hundred.
 
 > 1 C: "> 500"
 

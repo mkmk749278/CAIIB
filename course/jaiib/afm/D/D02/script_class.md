@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Seven lakh twenty-five thousand a year. That is on Thenmozhi's pay slip, and she asked how much the State takes of it. What do you guess?
+N001 · Seven lakh twenty-five thousand a year. That is on Thenmozhi's pay slip, and she asked how much income tax the government takes from it. What do you guess?
 
 > 1 C: "SALARY Rs 7,25,000: TAX = ?" · H: 7 s
 
@@ -18,7 +18,7 @@ N002 · Nothing at all. And today you will see why, step by step, with the calcu
 
 > 1 C: "TAX = 0"
 
-N003 · We need four things for it. What is taken off first. The steps of the rates. The rebate at the end. And the choice between a new and an old way of paying.
+N003 · We need four things for it: what is deducted first, the tax slabs, the rebate at the end, and the choice between the new and old tax regimes.
 
 > 1 C: "1. STANDARD DEDUCTION · 2. SLABS · 3. REBATE, CESS · 4. NEW or OLD REGIME"
 
@@ -104,7 +104,7 @@ N022 · Twelve thousand five hundred.
 
 > 1 C: "Rs 12,500"
 
-N023 · A taxable income of ten lakh. The tax by the staircase?
+N023 · A taxable income of ten lakh. What is the tax under these slabs?
 
 > 1 C: "TAXABLE Rs 10 LAKH: ?" · H: 15 s
 
@@ -304,7 +304,7 @@ N070 · Ninety-six thousand, the smallest.
 
 > 1 C: "EXEMPT Rs 96,000"
 
-N071 · Whoever pays rent but gets no such allowance can take off something too, by another section. But again only in the old regime.
+N071 · Anyone who pays rent without receiving HRA can still claim a deduction under another section, but again only in the old regime.
 
 > 1 C: "no HRA: deduction for RENT (old: 80GG), OLD regime"
 
@@ -314,7 +314,7 @@ N072 · In the old regime there is also the professional tax, which may be taken
 
 ## Vilathikulam, Vaippar Bank
 
-N073 · Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him four pay slips.
+N073 · Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him three pay slips.
 
 > 1 C: "Vaippar Bank, Vilathikulam"
 

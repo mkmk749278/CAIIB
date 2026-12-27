@@ -23,7 +23,7 @@ Absorption costing. || ABSORPTION COSTING
 Does the salesman's commission go into the value of the stock? || COMMISSION in the STOCK? || 6
 No. || NO
 ## Two sums from the paper
-A factory makes twenty thousand lamps a year. Material and direct work are forty-five rupees a lamp. The variable overheads are seventy-five thousand in all, and the fixed ones two lakh twenty thousand. || 20,000 LAMPS · DIRECT 45 · VARIABLE OVERHEADS 75,000 · FIXED 2,20,000
+A factory makes twenty thousand lamps a year. Material and direct labour cost forty-five rupees a lamp. The variable overheads are seventy-five thousand in all, and the fixed ones two lakh twenty thousand. || 20,000 LAMPS · DIRECT 45 · VARIABLE OVERHEADS 75,000 · FIXED 2,20,000
 The trap is that the first number is per lamp, and the other two are for the whole year. So divide those first. How much is fixed cost per lamp, and how much variable? || PER LAMP: FIXED? VARIABLE? || 17
 Eleven rupees, and three rupees seventy-five. || 11.00 · 3.75
 And the whole lamp? || 45 + 3.75 + 11 = ? || 8
@@ -34,11 +34,11 @@ Eighty rupees. So fifty thousand pieces. || 280 − 200 = 80 → 40,00,000 ÷ 80
 Second. With twenty per cent safety, where is the break-even point? || 2. BREAK-EVEN = 80% of 50,000 = ? || 10
 At forty thousand pieces. || 40,000
 And there the contribution must pay the whole forty lakh. How much is that for each piece? || 3. 40,00,000 ÷ 40,000 = ? || 10
-One hundred rupees. So the price is three hundred. || CONTRIBUTION 100 → PRICE 200 + 100 = Rs 300
-Do not take two hundred and eighty plus something. The way goes over the break-even point. || via BREAK-EVEN, not via FULL COST
+One hundred rupees of contribution per piece. Add the two hundred rupees of variable cost, and the selling price is three hundred. || CONTRIBUTION 100 → PRICE 200 + 100 = Rs 300
+Do not try to add a profit onto two hundred and eighty; always find the selling price through the break-even point. || via BREAK-EVEN, not via FULL COST
 Sometimes only a profit on the cost is given. Full cost one hundred and fifty, and a profit of twenty per cent on it. The price? || FULL COST 150 + 20% on COST = ? || 9
 One hundred and eighty. || Rs 180
-And if the paper says twenty per cent on the selling price, you divide by point eight. || 20% on the PRICE: COST ÷ 0.8
+And if the paper says twenty per cent profit on the selling price, then cost is eighty per cent of that price, so you divide the cost by point eight. || 20% on the PRICE: COST ÷ 0.8
 ## A rate that is fixed before
 Mr Ganapathy does not wait until the end of the month. He fixes the ten rupees in advance, from the budget and the normal number of jars. || FIXED RATE = BUDGETED FIXED COST ÷ NORMAL CAPACITY
 So if she makes only five hundred and fifty jars, how much rent have they absorbed? || 550 × 10 = ? || 7
@@ -49,14 +49,14 @@ With marginal costing there is no such thing. The rent is never put into the jar
 Ten thousand rupees were absorbed, and nine thousand spent. Under or over? || ABSORBED 10,000 · SPENT 9,000: ? || 7
 Over-absorption. || OVER-ABSORBED by 1,000
 ## Side by side
-Now put the two next to each other. For what is the paper asking? Mostly for five differences. || 5 DIFFERENCES
-The fixed cost of production. In marginal costing it belongs to the month, in absorption costing to the product. || 1. FIXED PRODUCTION COST: PERIOD ↔ PRODUCT
-The stock. Without the fixed part it is worth less, with it more. || 2. STOCK: LOWER ↔ HIGHER
-The word that stands in the middle. Here the contribution, there the gross profit. || 3. CONTRIBUTION ↔ GROSS PROFIT
-The purpose. One is for decisions in the house and for break-even, the other for the published accounts. || 4. DECISIONS, BREAK-EVEN ↔ PUBLISHED ACCOUNTS, AS 2, Ind AS 2
+Now put the two methods side by side. What does the exam mostly ask here? Five clear differences. || 5 DIFFERENCES
+First, the fixed cost of production. In marginal costing it belongs to the month, in absorption costing to the product. || 1. FIXED PRODUCTION COST: PERIOD ↔ PRODUCT
+Second, the stock. Without the fixed part it is worth less, with it more. || 2. STOCK: LOWER ↔ HIGHER
+Third, the middle line of the profit statement: marginal costing shows contribution, while absorption costing shows gross profit. || 3. CONTRIBUTION ↔ GROSS PROFIT
+Fourth, the purpose: marginal costing is for internal management decisions and break-even analysis, while absorption costing is required by accounting standards for published accounts. || 4. DECISIONS, BREAK-EVEN ↔ PUBLISHED ACCOUNTS, AS 2, Ind AS 2
 And the last one, under- and over-absorption, exists only on one side. || 5. UNDER-, OVER-ABSORPTION: only ABSORPTION COSTING
 But one thing is common to both. The fixed cost is paid in both, the question is only when. || BOTH deduct FIXED COST: only the TIME differs
-Now a pair of sentences. First, absorption costing takes the fixed production cost into the product. Second, that is why you need it for the break-even point. Are they right? || 1. FIXED cost INTO the PRODUCT · 2. so needed for BREAK-EVEN: ? || 13
+Now two statements. First, absorption costing puts the fixed production cost into the product. Second, that is why you need it for the break-even point. Are they right? || 1. FIXED cost INTO the PRODUCT · 2. so needed for BREAK-EVEN: ? || 13
 The first is right, the second is wrong. For the break-even point you need marginal costing. || 1 TRUE · 2 FALSE
 Which of the two do the accounting standards demand for the stock? || AS 2, Ind AS 2: which COSTING? || 6
 Absorption costing. || ABSORPTION
@@ -65,7 +65,7 @@ In marginal costing. || MARGINAL
 And which one is used for cost-volume-profit analysis? || CVP ANALYSIS: ? || 6
 Marginal costing. || MARGINAL
 ## Where the thousand rupees went
-Now both months in full. Five hundred jars at fifty rupees are twenty-five thousand of sales, for both. || SALES 25,000
+Now both methods in full. Five hundred jars at fifty rupees give twenty-five thousand of sales, for both. || SALES 25,000
 Sankari takes off fifteen thousand for the jars sold, and the whole rent of six thousand. Four thousand. || MARGINAL: 25,000 − 500 × 30 − 6,000 = 4,000
 Mr Ganapathy takes off five hundred jars at forty rupees. How much is left for him? || ABSORPTION: 25,000 − 500 × 40 = ? || 11
 Five thousand. || Rs 5,000

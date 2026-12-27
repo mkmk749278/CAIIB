@@ -24,7 +24,7 @@ Under shareholders' funds you find the share capital, and then reserves and surp
 In reserves and surplus. || RESERVES AND SURPLUS
 Profits that were kept, the retained earnings, lie in the same drawer. || + RETAINED EARNINGS
 There is a third, small one. Somebody has paid for a paper that lets him buy shares later, a share warrant. || + MONEY RECEIVED AGAINST SHARE WARRANTS
-Shareholders' funds too, then. || → SHAREHOLDERS' FUNDS
+So share warrants also go under shareholders' funds. || → SHAREHOLDERS' FUNDS
 ## What is current?
 Now the most important word on the page. Current. What does it mean? It turns into cash soon, or it must be paid soon. || CURRENT = soon CASH, or soon to be PAID
 And how soon is soon? Twelve months from the day of the balance sheet. || within 12 MONTHS of the reporting date
@@ -39,7 +39,7 @@ The goods for sale. || INVENTORY
 ## The assets, drawer by drawer
 Ponnusamy pulls out the first drawer. Things that you can touch and that stay. Land, buildings, machines, vehicles, furniture. || PROPERTY, PLANT AND EQUIPMENT: land · buildings · machines · vehicles · furniture
 Today this line is called property, plant and equipment; until twenty twenty-one it was called tangible assets. || old name, until 2021: TANGIBLE ASSETS
-Next, what you cannot touch, but it is worth money. Goodwill, patents, trademarks, software. || INTANGIBLE ASSETS: goodwill · patents · trademarks · software
+Next are intangible assets, things you cannot touch, but that are worth money. Goodwill, patents, trademarks, software. || INTANGIBLE ASSETS: goodwill · patents · trademarks · software
 Cash, a machine, furniture, goodwill. Which one can you not touch? || Cash · machine · furniture · goodwill: INTANGIBLE? || 6
 Goodwill. || GOODWILL
 A new kiln stands half finished in the yard. It does not work yet. Where do you put it? || half-finished kiln: where? || 7
@@ -73,7 +73,7 @@ A contingent liability. They have to be paid only if there is a call. || CONTING
 The second page is the statement of profit and loss. It begins with what the company lives from, revenue from operations. || STATEMENT OF PROFIT AND LOSS: REVENUE FROM OPERATIONS
 Products, services, and other operating income. Below it stands other income. || sale of PRODUCTS · sale of SERVICES · OTHER OPERATING REVENUE ↔ OTHER INCOME
 The cement company gets interest on a deposit. Does it live from that? || cement company, INTEREST received: which line? || 7
-No. So that is other income. A dividend that it receives is, too. || OTHER INCOME (interest, dividend)
+No. So that is other income. A dividend that it receives is other income too. || OTHER INCOME (interest, dividend)
 But a finance company lives from interest. For it, interest is revenue from operations. || FINANCE COMPANY: interest = REVENUE FROM OPERATIONS
 Then come the expenses. Wages, provident fund, staff stock options, and canteen costs all sit under one line called employee benefit expenses. || EMPLOYEE BENEFITS EXPENSE: wages · provident fund · ESOP · staff welfare
 Revenue, material used, interest paid, retained earnings. Which one is not in the profit and loss, but in the balance sheet? || Revenue · material consumed · interest paid · retained earnings: in the BALANCE SHEET? || 9
@@ -109,5 +109,5 @@ Name the four heads of the upper block. || Four heads of EQUITY AND LIABILITIES?
 Shareholders' funds, application money, non-current liabilities, current liabilities. || SHAREHOLDERS' FUNDS · APPLICATION MONEY · NON-CURRENT · CURRENT LIABILITIES
 When is an asset current? || CURRENT ASSET: when? || 8
 Within twelve months, or within the operating cycle, whichever is longer. || 12 MONTHS or OPERATING CYCLE, the LONGER
-Thenmozhi now finds the cash, at the bottom. But she also finds a small letter behind a name. Limited, it says, and three signatures under it. || three SIGNATURES under the balance sheet
+Thenmozhi now finds the cash, at the bottom. But she also notices a small word after the name. Limited, it says, with three signatures under it. || three SIGNATURES under the balance sheet
 Who has to sign such a thing, she asks. And who checks it, before forty thousand people believe it? || Who SIGNS? Who CHECKS?

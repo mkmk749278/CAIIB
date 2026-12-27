@@ -18,7 +18,7 @@ N002 · You cannot feed the cow only for the cream. The grass was for both. That
 
 > 1 C: "one COST for BOTH"
 
-N003 · First we share such a cost fairly. Then we look at things that just fall off at the side. Then we count a bus, where nothing is made at all. And at the end you choose the right way for every trade.
+N003 · First we share such a cost fairly. Then we look at things that just fall off at the side. Then we work out the cost of running a bus, where nothing is made at all. And at the end you choose the right way for every trade.
 
 > 1 C: "JOINT → BY-PRODUCTS → SERVICES → CHOOSE"
 
@@ -74,7 +74,7 @@ N015 · Yes. One hundred and fifty more comes in, and only ninety goes out.
 
 > 1 C: "+ 150 > 90 → YES"
 
-N016 · And the two hundred and forty rupees of joint cost? They play no part here. They are spent, whatever she does.
+N016 · And the two hundred and forty rupees of joint cost? They play no part here. They are already spent, a sunk cost, whatever she does.
 
 > 1 C: "JOINT COST: SUNK, does NOT count"
 
@@ -100,7 +100,7 @@ N021 · Sawdust in the saw mill, glycerine in the soap factory.
 
 > 1 C: "SAWDUST · GLYCERINE · BAGASSE"
 
-N022 · What makes the difference to a joint product? The value.
+N022 · What separates a by-product from a joint product? The value.
 
 > 1 C: "JOINT: similar VALUE ↔ BY-PRODUCT: small VALUE"
 
@@ -316,7 +316,7 @@ N073 · Sixty thousand rupees. Three quarters.
 
 > 1 C: "80,000 × 90 ÷ 120 = Rs 60,000"
 
-N074 · A man who puts together electric scooters from bought and own parts. Which costing?
+N074 · A man who assembles electric scooters from bought parts and parts he makes himself. Which costing?
 
 > 1 C: "SCOOTERS, assembled: ?" · H: 7 s
 

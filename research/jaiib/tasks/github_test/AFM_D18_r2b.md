@@ -106,7 +106,7 @@ Price sixty, variable cost forty, fixed cost two lakh. This time, how much are t
 
 Six lakh rupees. Ten thousand pieces, times sixty.
 
-Do it here by way of the pieces. The ratio would be thirty-three point three three, and then you only get a crooked number.
+Find the units first here. The P/V ratio would be thirty-three point three three per cent, which gives an awkward decimal.
 
 Now one with four costs. Factory overheads ten thousand and selling overheads fifteen thousand, both fixed. For each piece fifteen rupees for making and five for selling. The price is twenty-five.
 
@@ -180,7 +180,7 @@ Ponnusamy has listened and shakes his head. In real life it is not so smooth.
 
 He is right. We have assumed that every cost is either fixed or variable.
 
-That the price and the cost per piece do not change. That the mixture of products stays the same. And that everything that is made is also sold.
+That the price and the cost per piece do not change. That the product mix stays the same. And that everything that is made is also sold.
 
 Still, it helps very much, for setting prices, planning the year's budget, and deciding staff bonuses.
 
