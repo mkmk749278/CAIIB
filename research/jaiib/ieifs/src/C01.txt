@@ -30,7 +30,7 @@ Instruments are the papers. A share, a bond, a deposit. || INSTRUMENTS: share ·
 And services are the support around it: moving payments, giving financial advice, and standing as a guarantor. || SERVICES: payment · advice · guarantee
 Over all of this there are four regulators. The Reserve Bank for banks and finance companies. SEBI for shares and mutual funds. || RBI: banks, NBFCs · SEBI: securities, mutual funds
 IRDAI for insurance. And PFRDA for pensions. || IRDAI: insurance · PFRDA: pensions
-Some institutions do not collect public deposits at all. These are non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
+Inside the system, you will also hear two technical terms. First, some institutions do not collect public deposits at all; these are called non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
 Alongside them sit non-bank financial intermediaries, such as finance companies, mutual funds, and funds that buy bad loans. They pool and channel money without being banks, and all of them are regulated. || NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund
 Share, bond, bank. Which of the three is an institution? || Share · bond · bank: which is an institution? || 6
 The bank. || BANK
@@ -42,7 +42,7 @@ That is the informal system. Moneylenders, old family bankers, and chit funds, w
 It is cheap to run, and it has no fixed structure. Often the interest it charges is very high. || Low cost to run · no fixed structure · often high interest
 The formal system is all that has a licence and a regulator. Our bank, the insurer, the pension fund. || FORMAL: licence + REGULATOR
 Suppose an exam question gives you four names: chit fund, finance company, pension fund, and mutual fund. The one that is not a recognised financial institution is the chit fund. || CHIT FUND: NOT a recognised financial institution
-How do you bring Munni Bai from the tree to the counter? With an account that needs no balance. That was the Jan Dhan plan, in August twenty fourteen. || PRADHAN MANTRI JAN DHAN YOJANA: 28 August 2014, ZERO BALANCE
+How do you bring Munni Bai from the neem tree to the bank counter? With a bank account that needs no minimum balance, launched under the Jan Dhan plan in August twenty fourteen. || PRADHAN MANTRI JAN DHAN YOJANA: 28 August 2014, ZERO BALANCE
 With it comes a RuPay card with accident cover of two lakh, and an overdraft of up to ten thousand. || RuPay card · accident cover Rs 2 LAKH · overdraft up to Rs 10,000
 And the account, the Aadhaar number and the mobile together are called JAM. So help from the government reaches her directly. || JAM: JAN DHAN · AADHAAR · MOBILE
 What is the difference between the formal and the informal system? || Formal ↔ informal: difference? || 8
@@ -62,7 +62,7 @@ And the development banks come up: ICICI, IDBI, EXIM Bank, and NABARD. || DEVELO
 The third drawer opens with the crisis of ninety-one, and the doors open up. SEBI becomes strong, the National Stock Exchange comes, and new private banks. || PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks
 Banks may fix their own interest rates. And they must keep capital for their risks. || Free interest rates · CAPITAL rules
 The fourth drawer begins with the world crisis of two thousand eight. Now the word is safety. More capital, a joint council of regulators that watches over the whole system, and then UPI in your hand. || PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI
-Books call them pre-independence, post-independence, after liberalisation, and after the global crisis. A phase before or after Covid is not among them. || TRAP: "before / after COVID" is NOT a phase
+Books call these four phases pre-independence, counting up to nineteen fifty-one, post-independence, after liberalisation, and after the global crisis. A phase before or after Covid is not among them. || TRAP: "before / after COVID" is NOT a phase
 In which phase was the life insurance corporation founded? || LIC, 1956: which phase? || 7
 In the second. || PHASE 2
 And new private banks? || New private banks: which phase? || 6
@@ -72,7 +72,7 @@ No. That is the second. || WRONG: Phase 2
 In which phase did development banks come up? || Development banks: which phase? || 6
 In the second. || PHASE 2
 ## Srinagar in Garhwal, Mandakini Commercial Bank
-Now let us test the drawers in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them. || Mandakini Commercial Bank, Srinagar (Garhwal)
+Now let us step away from this road and test the drawers in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them. || Mandakini Commercial Bank, Srinagar (Garhwal)
 The first paper is the licence that the bank had to get under the Act of forty-nine. Who gives such a licence? || Banking licence: from whom? || 7
 The Reserve Bank. || RBI
 The second is a receipt from a chit fund. Formal or informal? || Chit fund receipt: formal or informal? || 6
@@ -82,7 +82,7 @@ The third, after ninety-one. || PHASE 3
 And the last is a poster for UPI. Which phase? || UPI poster: which phase? || 6
 The fourth. || PHASE 4
 ## Five questions, the way the paper asks them
-Munni Bai has packed up, so we may use her stool. First. What are the four parts of the financial system? || 1. Four parts? || 9
+Now let us do a quick five-question revision. First: what are the four parts of the financial system? || 1. Four parts? || 9
 Institutions, markets, instruments and services. || INSTITUTIONS · MARKETS · INSTRUMENTS · SERVICES
 Second. Who regulates pensions? || 2. Pensions: regulator? || 6
 PFRDA. || PFRDA

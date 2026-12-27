@@ -1,6 +1,6 @@
 # D20 · "Wages on Saturday" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 7 / 8.5 / 9 / 9 and 8.5 / 9 / 9 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D9.1 to D9.8 (factoring: parties, law, types, process, international factoring, bill discounting, cost, benefits).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Asif (brake parts, Nisar's brother). Case: Swarnamukhi Commercial Bank, Tirupati: Kavitha, Mohan.

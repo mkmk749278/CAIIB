@@ -59,8 +59,8 @@ You see, one ratio praises B, the other one praises A. Therefore always read whi
 In the hall somebody shouts, it earns five rupees, and I have paid eighty. Is that too much? || PRICE Rs 80 · EPS Rs 5
 Divide. How many times the earnings has he paid? || 80 ÷ 5 = ? || 7
 Sixteen times. The price-earnings ratio. || PRICE-EARNINGS RATIO (P/E) = MARKET PRICE ÷ EPS = 16
-If nothing changes, he waits sixteen years until the share has earned its price. People pay so much only if they believe that it will grow. || a HIGH P/E: hope of GROWTH
-Or the earnings are very low just this year. Then the ratio is high too, and it is no good news. || … or the EPS is very LOW this year
+If nothing changes, he waits sixteen years for the share to earn back its price. People pay so much only if they believe that it will grow. || a HIGH P/E: hope of GROWTH
+Or earnings are very low just this year. Then the ratio is high too, and that is not good news. || … or the EPS is very LOW this year
 Turn the ratio over, earnings divided by price, and you have the earnings yield. || EARNINGS YIELD = EPS ÷ PRICE, the P/E turned over
 Price seventy, earnings eight. The ratio? || 70 ÷ 8 = ? || 8
 Eight point seven five. || 8.75 times
@@ -76,7 +76,7 @@ What per cent of the earnings goes out? || DIVIDEND PAYOUT RATIO = 2 ÷ 5 = ? ||
 Forty per cent. The payout ratio. || 40%
 And the rest, sixty per cent, is the retention ratio. Together always one hundred. || RETENTION RATIO = 60% · together 100%
 The man in the hall asks something else. I have paid eighty rupees, and I get two. || DIVIDEND 2 · PRICE 80
-How many per cent is that? || DIVIDEND YIELD = 2 ÷ 80 = ? || 8
+What percentage is that? || DIVIDEND YIELD = 2 ÷ 80 = ? || 8
 Two point five per cent. The dividend yield. || 2.5%
 In the denominator you always use the market price, not the ten-rupee face value printed on the share. || ÷ MARKET PRICE, not FACE VALUE
 Dividend six rupees, price one hundred and fifty. The yield? || 6 ÷ 150 = ? || 8
@@ -89,7 +89,7 @@ Nothing. It stays the same. || UNCHANGED
 The company's total profit is unchanged, but it must now be shared among three times as many shares, so earnings per share falls. || EPS: falls, more shares
 ## Vandavasi, Cheyyar Bank
 Now let us test you in the town of the mat weavers. At Cheyyar Bank in Vandavasi, Shobana advises savers, and Iliyas reads the newspaper with the share prices. || Cheyyar Bank, Vandavasi
-A company, profit after tax six lakh, ten per cent preference shares of ten lakh, two lakh fifty thousand equity shares. || PAT 6,00,000 · 10% on 10,00,000 · 2,50,000 shares
+Here is a company with a profit after tax of six lakh, ten per cent preference shares of ten lakh, and two lakh fifty thousand equity shares. || PAT 6,00,000 · 10% on 10,00,000 · 2,50,000 shares
 The earnings per share? || EPS? || 12
 Two rupees. || 5,00,000 ÷ 2,50,000 = Rs 2
 The share costs thirty rupees. The price-earnings ratio? || PRICE Rs 30: P/E? || 7
@@ -101,7 +101,7 @@ Five per cent. || 5%
 Iliyas divides the dividend by the face value of ten rupees and gets fifteen per cent. What is his mistake? || 1.50 ÷ 10 = 15%: the MISTAKE? || 7
 He must take the market price. || MARKET PRICE
 ## Five questions, the way the paper asks them
-The snacks have come, so quickly before they are cold. First. The formula of earnings per share? || 1. EPS = ? || 9
+The snacks have come, so let us do five quick questions before they get cold. First. The formula of earnings per share? || 1. EPS = ? || 9
 Profit after tax minus preference dividend, divided by the equity shares. || (PAT − PREFERENCE DIVIDEND) ÷ EQUITY SHARES
 Second. Price fifty, earnings five. The price-earnings ratio? || 2. PRICE 50 · EPS 5: P/E? || 6
 Ten. || 10
@@ -117,5 +117,5 @@ Which two ratios use the market price? || with the MARKET PRICE: which two? || 9
 The price-earnings ratio and the dividend yield. || P/E · DIVIDEND YIELD
 And which two use the earnings per share? || with the EPS: which two? || 9
 Price-earnings and payout. || P/E · PAYOUT
-In Tenkasi Sankari has got her answer meanwhile. The loan is approved. Four lakh, at ten per cent. || LOAN approved: Rs 4,00,000 at 10%
+Meanwhile, in Tenkasi, Sankari has got her answer. Her loan is approved, four lakh, at ten per cent. || LOAN approved: Rs 4,00,000 at 10%
 Ten per cent of what, she asks, and how often? Zakira smiles. That, Sankari, is worth a lesson of its own. || next: SIMPLE and COMPOUND interest

@@ -52,7 +52,7 @@ N010 · Sales.
 
 > 1 C: "NET SALES"
 
-N011 · Sales one lakh thirty thousand two hundred, cost seventy thousand eight hundred. The gross profit ratio?
+N011 · Now pick up your calculator for an exam-style sum: sales are one lakh thirty thousand two hundred, and cost is seventy thousand eight hundred. What is the gross profit ratio?
 
 > 1 C: "SALES 1,30,200 · COST 70,800: GROSS PROFIT RATIO?" · H: 15 s
 
@@ -152,7 +152,7 @@ N034 · No. Next year there is no land to sell.
 
 > 1 C: "NO: not from the business"
 
-N035 · Now the long form that the paper likes. Gross profit seventy-five thousand. The office costs fifteen thousand and selling twenty-six thousand. The interest is ten thousand, and an accident cost nine thousand.
+N035 · Now try a longer exam-style sum, jot these down if you can. Gross profit is seventy-five thousand, office costs are fifteen thousand, selling costs are twenty-six thousand, interest is ten thousand, and an accident cost nine thousand.
 
 > 1 C: "75,000 − 15,000 − 26,000 − 10,000 − 9,000"
 
@@ -198,7 +198,7 @@ N045 · Twenty-six point six seven per cent. Return on capital employed, or retu
 
 > 1 C: "RETURN ON CAPITAL EMPLOYED (ROCE) = RETURN ON INVESTMENT (ROI) = EBIT ÷ CAPITAL EMPLOYED = 26.67%"
 
-N046 · And only for Sankari? Then we take what is left after us and after the tax, and only her five lakh.
+N046 · Now what about return on equity, the return for Sankari alone? For that we take what is left after interest and tax, and divide by only her five lakh.
 
 > 1 C: "RETURN ON EQUITY (ROE) = PAT ÷ EQUITY"
 

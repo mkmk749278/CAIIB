@@ -38,7 +38,7 @@ C06 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Esakkiammal pulls a jar from the back row and blows the dust off. Lemon, she reads, made in March. It is December.
 
-This jar has cost garlic, oil, salt and work in March, and it has not brought a rupee since then. Money that stands still.
+Esakkiammal spent money on garlic, oil, salt and labour for this jar in March, and it has not brought in a rupee since then. That is money sitting idle.
 
 Today we measure speed. How quickly does stock become a sale, a sale become cash, and how soon do we have to pay our suppliers? Three speeds, and one way to count them all.
 
@@ -92,7 +92,7 @@ The jar is sold. But the hotels write it down and pay later. How quickly does th
 
 Only credit sales count here, because someone who pays cash at once is not a debtor. Twelve lakh.
 
-And below, what the hotels usually owe. Two lakh on average. If they have signed bills, add those too.
+And in the denominator, put what the hotels usually owe us, two lakh on average. If they have given signed bills promising to pay later, called bills receivable, add those too.
 
 Twelve divided by two? (pause 6 seconds)
 
@@ -138,17 +138,17 @@ So for how many days must somebody else bridge the gap? (pause 9 seconds)
 
 Sixty. And this somebody is the bank.
 
-You can ask the whole business the same question. Sankari's sales are fifteen lakh.
+Now we can ask the same speed question for the whole business. Sankari, who runs this pickle unit, has sales of fifteen lakh.
 
 For the fixed assets turnover ratio, her shed and machine are worth six lakh. Fifteen divided by six? (pause 8 seconds)
 
 Two point five. Each rupee in the machine makes two and a half rupees of sales.
 
-All her assets are twelve lakh. Fifteen divided by twelve? (pause 8 seconds)
+Next, total assets turnover: all her assets are twelve lakh. Fifteen divided by twelve? (pause 8 seconds)
 
 One point two five.
 
-And her working capital is three lakh. Fifteen divided by three is five times.
+And her working capital, the day-to-day money tied up in running the business, is three lakh. Fifteen divided by three is five times, which is the working capital turnover.
 
 Here you use sales on top, because sales come from all assets working together. Only stock turnover uses cost.
 
@@ -176,7 +176,7 @@ How many days does he wait for his money? (pause 14 seconds)
 
 Fifty-eight point four. Ten lakh by one lakh sixty thousand is six point two five.
 
-Put the dusty jar on the table, it shall watch you. First. Which ratio shows whether the stock is used well? (pause 6 seconds)
+Let us do a quick five-question revision while that dusty jar sits on the table. First. Which ratio shows whether the stock is used well? (pause 6 seconds)
 
 The stock turnover ratio.
 

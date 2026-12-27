@@ -18,7 +18,7 @@ N002 · No, the computer is right. And today you learn to explain it to him.
 
 > 1 C: "the COMPUTER is right"
 
-N003 · Four things await us. What is free in a bank. When the buyer pays the tax instead of the seller. Why a bank loses half of its credit. And what happens to those who cheat.
+N003 · Four main parts await us: what is free and taxed in a bank, when the buyer pays the tax instead of the seller, why a bank loses half of its credit along with leasing and TDS rules, and what happens to those who cheat.
 
 > 1 C: "FREE → REVERSE CHARGE → HALF CREDIT → CHEATING"
 
@@ -36,7 +36,7 @@ N006 · And now the exception that everybody forgets. The interest on a credit c
 
 > 1 C: "CREDIT CARD INTEREST: TAXABLE, 18%"
 
-N007 · Two more things are free. The services of a pension fund, and the sale of a claim to money, for example a debt. The book calls it an actionable claim.
+N007 · Two more things are free of GST: the services of a pension fund, and the sale of a claim to money, like a debt, what the book calls an actionable claim.
 
 > 1 C: "EXEMPT: PENSION FUND services · ACTIONABLE CLAIMS (not betting, lottery)"
 
@@ -206,7 +206,7 @@ N046 · Services.
 
 ## Two old friends
 
-N047 · You know both of them from the income tax. Tax deducted by the payer, and tax collected by the seller. In GST there are both once more, but with other numbers.
+N047 · Next, TDS and TCS, you already know both of them from income tax: tax deducted by the payer, and tax collected by the seller. In GST there are both once more, just with different numbers.
 
 > 1 C: "TDS and TCS in GST too"
 
@@ -290,7 +290,7 @@ N066 · Sixty thousand.
 
 ## Annur, Walajah Bank
 
-N067 · Now let us test you in Annur, north of Coimbatore. At Walajah Bank the auditor is visiting the branch, and Udayar and Rosalind answer in turns.
+N067 · Now let us take a quick break from our counter and test all of this at Walajah Bank in Annur, north of Coimbatore, where the auditor is visiting the branch and Udayar and Rosalind answer in turns.
 
 > 1 C: "Walajah Bank, Annur"
 

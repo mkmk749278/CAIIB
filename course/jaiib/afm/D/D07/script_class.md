@@ -82,7 +82,7 @@ N017 · The income tax works the other way round. The rate rises with the income
 
 > 1 C: "DIRECT: PROGRESSIVE"
 
-N018 · And yet the books praise the indirect tax for one thing, and the paper asks for it. It makes spending more expensive, so people save more. And from savings come new factories.
+N018 · And yet the books praise one of these two families for a surprising reason, and the paper asks for it. Taxing goods makes spending more expensive, so people save more, and from savings come new factories.
 
 > 1 C: "INDIRECT: discourages CONSUMPTION, encourages SAVING"
 
@@ -170,7 +170,7 @@ N038 · And if the thing crosses a State border, or is imported from abroad? The
 
 > 1 C: "another STATE, or IMPORT: IGST, INTEGRATED"
 
-N039 · So the rate stays the same. Eighteen is either nine and nine, or eighteen at once.
+N039 · So the total rate stays the same, just like the aunt's mixer at eighteen per cent, which is either nine and nine inside the State, or eighteen at once across States.
 
 > 1 C: "18% = 9% + 9% or 18%"
 
@@ -212,7 +212,7 @@ N048 · Cigarettes and bidis belong to them.
 
 > 1 C: "GUTKHA, CIGARETTES, BIDIS too"
 
-N049 · Bank charges, for a transfer or for a loan file, have the standard rate.
+N049 · Bank charges, for a transfer or for a loan file, attract that standard eighteen per cent rate.
 
 > 1 C: "BANK CHARGES: 18%"
 
@@ -246,7 +246,7 @@ N056 · And a decision needs three quarters of the weight. So neither side can p
 
 > 1 C: "DECISION: at least 3/4 of the weighted votes"
 
-N057 · A few things have stayed outside. Alcohol for drinking is outside for good.
+N057 · Even with the Council deciding rates, a few things have stayed outside GST altogether. Alcohol for drinking is outside for good.
 
 > 1 C: "OUTSIDE for good: ALCOHOLIC LIQUOR for drinking"
 
@@ -272,7 +272,7 @@ N062 · The packaged food.
 
 ## Kundadam, Peranai Bank
 
-N063 · Now let us test you in Kundadam, where the wind turbines stand between the goats. At Peranai Bank, Edison has a pile of bills, and Meenatchi holds one after the other against the light.
+N063 · Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where wind turbines stand between the goats, Edison has a pile of bills, and Meenatchi holds one after the other against the light.
 
 > 1 C: "Peranai Bank, Kundadam"
 

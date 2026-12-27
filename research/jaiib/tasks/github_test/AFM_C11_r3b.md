@@ -52,7 +52,7 @@ For example the repo rate of the Reserve Bank, or the yield of treasury bills fo
 
 Who must be linked to it? Floating loans to persons and families, and floating loans to micro, small and medium enterprises. Sankari's pickle workshop is one of them.
 
-And how often must the bank look at the water again? At least once in three months.
+And how often must the bank check the benchmark and reset the rate? At least once in three months.
 
 On top of the benchmark the bank puts its own part, the spread. It is also called the margin.
 
@@ -110,7 +110,7 @@ Interest that is taken off at the beginning is called front-end interest, or dis
 
 Interest that you pay at the end of each period, on money that you really received, is back-end interest.
 
-With the same rate on the paper, front-end always costs more.
+For the same stated interest rate, front-end interest always costs the borrower more than back-end interest.
 
 There is a formula as well: the rate as a decimal, divided by one minus the rate. Zero point one divided by zero point nine is again eleven point one per cent.
 
@@ -130,7 +130,7 @@ Twenty per cent, front-end, for one year. What does it really cost? (pause 15 se
 
 Twenty-five per cent. Twenty by eighty.
 
-Now to savings accounts. The balance goes up and down the whole month. On which balance should the bank count its interest?
+Now let us move to our third topic, savings account interest. Because your balance goes up and down through the whole month, on which balance should the bank calculate interest?
 
 On each daily balance, for as many days as it stood there. You multiply the balance by its days, and this is called a product.
 

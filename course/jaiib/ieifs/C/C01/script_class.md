@@ -98,7 +98,7 @@ N021 · IRDAI for insurance. And PFRDA for pensions.
 
 > 1 C: "IRDAI: insurance · PFRDA: pensions"
 
-N022 · Some institutions do not collect public deposits at all. These are non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds.
+N022 · Inside the system, you will also hear two technical terms. First, some institutions do not collect public deposits at all; these are called non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds.
 
 > 1 C: "NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits"
 
@@ -144,7 +144,7 @@ N032 · Suppose an exam question gives you four names: chit fund, finance compan
 
 > 1 C: "CHIT FUND: NOT a recognised financial institution"
 
-N033 · How do you bring Munni Bai from the tree to the counter? With an account that needs no balance. That was the Jan Dhan plan, in August twenty fourteen.
+N033 · How do you bring Munni Bai from the neem tree to the bank counter? With a bank account that needs no minimum balance, launched under the Jan Dhan plan in August twenty fourteen.
 
 > 1 C: "PRADHAN MANTRI JAN DHAN YOJANA: 28 August 2014, ZERO BALANCE"
 
@@ -222,7 +222,7 @@ N051 · The fourth drawer begins with the world crisis of two thousand eight. No
 
 > 1 C: "PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI"
 
-N052 · Books call them pre-independence, post-independence, after liberalisation, and after the global crisis. A phase before or after Covid is not among them.
+N052 · Books call these four phases pre-independence, counting up to nineteen fifty-one, post-independence, after liberalisation, and after the global crisis. A phase before or after Covid is not among them.
 
 > 1 C: "TRAP: "before / after COVID" is NOT a phase"
 
@@ -260,7 +260,7 @@ N060 · In the second.
 
 ## Srinagar in Garhwal, Mandakini Commercial Bank
 
-N061 · Now let us test the drawers in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them.
+N061 · Now let us step away from this road and test the drawers in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them.
 
 > 1 C: "Mandakini Commercial Bank, Srinagar (Garhwal)"
 
@@ -298,7 +298,7 @@ N069 · The fourth.
 
 ## Five questions, the way the paper asks them
 
-N070 · Munni Bai has packed up, so we may use her stool. First. What are the four parts of the financial system?
+N070 · Now let us do a quick five-question revision. First: what are the four parts of the financial system?
 
 > 1 C: "1. Four parts?" · H: 9 s
 

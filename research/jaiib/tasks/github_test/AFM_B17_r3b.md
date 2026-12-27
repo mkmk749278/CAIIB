@@ -80,7 +80,7 @@ And for the year that ends in March? (pause 7 seconds)
 
 The thirtieth of May.
 
-Arul's company uses Ind A-S. Thenmozhi asks, why not our bank? It was planned. The Reserve Bank has put it off, until further notice.
+Next is accounting standards. Arul's company uses Ind A-S, the newer Indian accounting rules, so Thenmozhi asks, why not our bank? It was planned, but the Reserve Bank has put it off until further notice.
 
 But we have to write each year how far we have prepared ourselves.
 
@@ -112,7 +112,7 @@ Somebody has changed a balance in the system, but copied nothing. Which of the t
 
 Integrity.
 
-How do we protect? One password is not enough, there must be a second proof. Data travels locked. That is encryption.
+Now, how do we protect these systems? One password is not enough, so we add a second proof to log in, and we lock data while it travels, which is called encryption.
 
 A firewall stands at the gate. Behind it sit two watchdogs: an intrusion detection system, which only barks and warns you, and an intrusion prevention system, which bites and blocks the attack.
 
@@ -132,7 +132,7 @@ Penetration testing, how often at least? (pause 6 seconds)
 
 Once in twelve months.
 
-At last the customer. She comes through five doors now, branch, cash machine, computer, telephone, app. If each door knows nothing of the other, that is multi-channel.
+Finally, let us look at how the customer reaches the bank. She comes through five doors now: branch, cash machine, computer, telephone, and app. If each door works separately and knows nothing of the other, that is multi-channel.
 
 Muthammal starts a loan form on her nephew's phone, and finishes it here at the counter, and we see everything. That is omni-channel.
 
@@ -146,7 +146,7 @@ In India it cannot have a licence of its own. So behind every neo bank stands a 
 
 What it is good at is speed. You open the account in minutes, without a branch, and every payment is on your screen at once.
 
-And how does money travel electronically? You need three names. NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day.
+Next, how does money move electronically across these channels? You need three names. First, NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day.
 
 RTGS goes at once, one by one, for large sums from two lakh. Day and night since December twenty twenty.
 
@@ -156,7 +156,7 @@ A customer wants to send twelve lakh, and it must be there in a minute. Which on
 
 RTGS.
 
-Beware of two thieves. One writes, with a false link, that is phishing. The other one calls, that is vishing.
+With electronic banking, customers must also beware of two common scams. When a fraudster writes to you with a false link, that is phishing; when they call you on the phone, that is vishing.
 
 And the little lock on a web page, HTTPS, only says that the line is encrypted. Does it prove that the page is honest? (pause 7 seconds)
 

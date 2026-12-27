@@ -1,6 +1,6 @@
 # D22 · "Five bids before lunch" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 7.5 / 8.5 / 9.5 / 9 and 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D9.14 to D9.17 (TReDS: meaning, participants, process, eligibility of the operator).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". RBI (Trade Receivables Discounting System) Directions, 2026, of 23 June 2026.
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Rehana (sews uniforms). Case: Gundar Commercial Bank, Madurai: Karthik, Meena.

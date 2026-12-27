@@ -146,7 +146,7 @@ Now three statements. CSR is purely voluntary for a company of this size. It has
 
 Only the third.
 
-How many per cent, and of how many years? (pause 7 seconds)
+What percentage of profit, and averaged over how many years? (pause 7 seconds)
 
 Two per cent, three years.
 
@@ -154,7 +154,7 @@ Net worth one hundred crore, sales three hundred crore, and a profit of seven cr
 
 Yes, because of the profit. One test is enough.
 
-Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Below this chair there are two doors.
+Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Directly under the CFO sit two key roles.
 
 Behind the first sits the treasurer, who handles everything to do with money and banks, raising funds, keeping cash safe, paying it out, and protecting against currency or rate risks.
 
@@ -200,9 +200,9 @@ Then the capital markets grew. Then came the goods and services tax, the new acc
 
 So today he sits at the table where the plans are made. He looks after risk, after good governance, after the digital systems, and after what the company does to nature.
 
-The last one has even become a matter of price. A clean firm gets some money more cheaply.
+That last part even affects borrowing costs. A clean firm can raise funding more cheaply.
 
-The passive writer of the past, or the active creator of value. Which one describes the finance manager of today? (pause 7 seconds)
+The passive record-keeper of the past, or the active creator of value. Which one describes the finance manager of today? (pause 7 seconds)
 
 The creator of value.
 
@@ -216,7 +216,7 @@ Sekar writes into the loan, no new loans and no dividend without our consent. Wh
 
 A loan covenant.
 
-The company had profits of four crore, six crore and eight crore. How much must it give for society? (pause 14 seconds)
+The company had profits of four crore, six crore, and eight crore. How much must it spend on CSR? (pause 14 seconds)
 
 Twelve lakh rupees.
 

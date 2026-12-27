@@ -23,15 +23,15 @@ And whether half of it should be borrowed? || how much of it to BORROW? || 6
 The financing decision. || FINANCING
 ## Money from inside, money from outside
 For the second decision you need a map of the sources. Some money is in the house already, some must come through the door. || sources of finance: INTERNAL · EXTERNAL
-Inside is the profit that nobody took out. Retained earnings. And what is written off as depreciation, for no cash leaves the house for it. || INTERNAL: RETAINED EARNINGS · DEPRECIATION
-Outside is everything else. Shares, debentures, loans, public deposits, an overdraft, the credit of the garlic dealer, factoring. || EXTERNAL: shares · DEBENTURES · term loans · public deposits · overdraft · TRADE CREDIT · FACTORING
+Inside the business is the profit that nobody took out, called retained earnings, plus the amount set aside as depreciation, because depreciation is only a book entry and no cash actually leaves the business. || INTERNAL: RETAINED EARNINGS · DEPRECIATION
+Outside the business is everything else. Shares, debentures and loans. Public deposits, an overdraft and factoring. And the credit that the garlic dealer gives, called trade credit. || EXTERNAL: shares · DEBENTURES · term loans · public deposits · overdraft · TRADE CREDIT · FACTORING
 Debentures, trade credit, factoring, retained earnings. Which one comes from inside? || Debentures · trade credit · factoring · RETAINED EARNINGS: which is INTERNAL? || 7
 Retained earnings. || RETAINED EARNINGS
 Now a simple rule for the match. Long things need long money, short things need short money. || LONG-TERM asset ← LONG-TERM money
 A firm needs one hundred crore for land, a building and heavy machines. Trade credit, public deposits, or long-term debentures? || Rs 100 crore for LAND, BUILDING, MACHINES: trade credit, public deposits or long-term DEBENTURES? || 8
 Long-term debentures. Or shares. || LONG-TERM DEBENTURES or EQUITY
 ## What is it all for?
-Marimuthu knows what it is for. Profit, he says, as much as possible, this year. || aim 1: PROFIT MAXIMISATION
+Now, what should be the main goal of all these financial decisions? Marimuthu thinks he knows: profit, he says, as much as possible, this year. || aim 1: PROFIT MAXIMISATION
 And I can give you a higher profit this year, says Arul. Do not repair the boiler. || more profit this year: do not repair the boiler
 Marimuthu is silent. That is the weakness of profit. It looks at a short time, it does not see the risk, and it does not ask when the money comes. || weakness: SHORT term · ignores RISK · ignores TIMING
 So the better aim is wealth. What is the whole business worth, with all the money that it will still bring in? For a company you can read it in the price of the share. || aim 2: WEALTH MAXIMISATION = present value of future cash flows = SHARE PRICE
@@ -53,7 +53,7 @@ But depreciation makes the tax smaller, and so it saves cash after all. || DEPRE
 Which one is worth more, a thousand rupees today or a thousand in one year? || Rs 1,000 TODAY or in 1 YEAR: worth more? || 6
 Today's. || TODAY
 ## The price of fear
-Now to the fear. The bank pays Sankari seven per cent on a deposit, and she sleeps well. If the pickles brought only seven too, would she get up at four? || deposit 7% · pickles 7%?
+Now let us look at risk. The bank pays Sankari seven per cent on a deposit, and she sleeps well. If the pickles brought only seven too, would she get up at four? || deposit 7% · pickles 7%?
 Of course not. For more uncertainty she wants more return. The trade-off between risk and return. || RISK-RETURN TRADE-OFF: higher risk → higher EXPECTED return
 But listen to the word expected. It is not promised. If it were promised, there would be no risk. || EXPECTED, never GUARANTEED
 So what she demands has two parts. What she gets without any risk, and something on top for each fear. || REQUIRED RETURN = RISK-FREE RATE + RISK PREMIUM
@@ -76,7 +76,7 @@ Let us try one together. The risk-free rate is seven per cent, the market return
 Thirteen per cent. Twelve minus seven is five, times one point two is six, plus seven. || 7 + 1.2 × (12 − 7) = 13%
 And which risk does this model pay you for? Only the systematic one. For the other one you could have protected yourself. || CAPM pays only for SYSTEMATIC risk
 The third theory is the efficient market hypothesis: share prices already reflect all news. If they reflect only past prices, it is weak form; if all public news, semi-strong; and if inside secrets too, strong form. || EFFICIENT MARKET HYPOTHESIS: WEAK: past prices · SEMI-STRONG: all PUBLIC information · STRONG: public and PRIVATE
-And two gentlemen called Modigliani and Miller said, a cake does not grow if you cut it differently. In a perfect world without tax it does not matter for the value of a firm how much of it is borrowed. || MODIGLIANI-MILLER: no tax, perfect market → firm value does NOT depend on DEBT / EQUITY
+On the mix of debt and equity, two economists called Modigliani and Miller said a cake does not grow if you cut it differently: in a perfect world without tax, it does not matter for the value of a firm how much of it is borrowed. || MODIGLIANI-MILLER: no tax, perfect market → firm value does NOT depend on DEBT / EQUITY
 Which form of the market knows all public news, but no secrets? || prices know all PUBLIC news: which form? || 6
 The semi-strong form. || SEMI-STRONG
 ## Colachel, Valliyar Bank
@@ -102,7 +102,7 @@ A higher risk goes with a higher expected return. || higher RISK ↔ higher EXPE
 Fifth. What is the money called that is already spent, and that you must not count? || 5. Already SPENT, never counted: called? || 6
 Sunk cost. || SUNK COST
 ## From memory
-Leave the letter where it is, and collect it all. || M: INVEST · FINANCE · DIVIDEND · LIQUIDITY → INTERNAL: retained earnings, depreciation · EXTERNAL: the rest → aims: PROFIT < WEALTH → time value · incremental (sunk ✗, opportunity ✓) · cash, not profit → RISK-RETURN: risk-free + premium → UNSYSTEMATIC: diversify · SYSTEMATIC: beta → MARKOWITZ · CAPM · EFFICIENT MARKET · MM
+Leave the letter where it is, and let us wrap up two final points. || M: INVEST · FINANCE · DIVIDEND · LIQUIDITY → INTERNAL: retained earnings, depreciation · EXTERNAL: the rest → aims: PROFIT < WEALTH → time value · incremental (sunk ✗, opportunity ✓) · cash, not profit → RISK-RETURN: risk-free + premium → UNSYSTEMATIC: diversify · SYSTEMATIC: beta → MARKOWITZ · CAPM · EFFICIENT MARKET · MM
 Two reasons are enough. Why is wealth a better aim than profit? || WEALTH better than PROFIT: two reasons? || 11
 It counts the risk, and it counts the time. || RISK · TIME (and the LONG term)
 And how do you calculate the return with beta? || CAPM = ? || 11

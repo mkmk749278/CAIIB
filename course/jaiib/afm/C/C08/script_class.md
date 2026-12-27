@@ -208,11 +208,11 @@ N047 · Sixteen times. The price-earnings ratio.
 
 > 1 C: "PRICE-EARNINGS RATIO (P/E) = MARKET PRICE ÷ EPS = 16"
 
-N048 · If nothing changes, he waits sixteen years until the share has earned its price. People pay so much only if they believe that it will grow.
+N048 · If nothing changes, he waits sixteen years for the share to earn back its price. People pay so much only if they believe that it will grow.
 
 > 1 C: "a HIGH P/E: hope of GROWTH"
 
-N049 · Or the earnings are very low just this year. Then the ratio is high too, and it is no good news.
+N049 · Or earnings are very low just this year. Then the ratio is high too, and that is not good news.
 
 > 1 C: "… or the EPS is very LOW this year"
 
@@ -274,7 +274,7 @@ N063 · The man in the hall asks something else. I have paid eighty rupees, and 
 
 > 1 C: "DIVIDEND 2 · PRICE 80"
 
-N064 · How many per cent is that?
+N064 · What percentage is that?
 
 > 1 C: "DIVIDEND YIELD = 2 ÷ 80 = ?" · H: 8 s
 
@@ -322,7 +322,7 @@ N074 · Now let us test you in the town of the mat weavers. At Cheyyar Bank in V
 
 > 1 C: "Cheyyar Bank, Vandavasi"
 
-N075 · A company, profit after tax six lakh, ten per cent preference shares of ten lakh, two lakh fifty thousand equity shares.
+N075 · Here is a company with a profit after tax of six lakh, ten per cent preference shares of ten lakh, and two lakh fifty thousand equity shares.
 
 > 1 C: "PAT 6,00,000 · 10% on 10,00,000 · 2,50,000 shares"
 
@@ -368,7 +368,7 @@ N085 · He must take the market price.
 
 ## Five questions, the way the paper asks them
 
-N086 · The snacks have come, so quickly before they are cold. First. The formula of earnings per share?
+N086 · The snacks have come, so let us do five quick questions before they get cold. First. The formula of earnings per share?
 
 > 1 C: "1. EPS = ?" · H: 9 s
 
@@ -430,7 +430,7 @@ N100 · Price-earnings and payout.
 
 > 1 C: "P/E · PAYOUT"
 
-N101 · In Tenkasi Sankari has got her answer meanwhile. The loan is approved. Four lakh, at ten per cent.
+N101 · Meanwhile, in Tenkasi, Sankari has got her answer. Her loan is approved, four lakh, at ten per cent.
 
 > 1 C: "LOAN approved: Rs 4,00,000 at 10%"
 

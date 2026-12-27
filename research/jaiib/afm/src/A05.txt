@@ -16,6 +16,7 @@ A-S ten is property, plant and equipment, things like land, buildings, and machi
 When is an item an asset and not simply an expense of the year? When it helps Sankari's business for more than one year, and we can measure what it cost. || ASSET if: FUTURE BENEFIT is probable + COST can be measured
 Suppose Marimuthu writes the whole machine, say, five lakh, as a cost of this single year. That is wrong; he has broken A-S ten. || Machine written off as an expense → AS 10 VIOLATED
 Now let us add up. The price is four lakh. The customs duty is forty thousand. Freight and setting it up, thirty thousand. The floor that had to be made strong, ten thousand. || Price 4,00,000 · duty 40,000 · freight and installation 30,000 · site preparation 10,000
+If she must one day take the machine down and clear the place, the expected cost of that belongs to the price too. || + expected cost of DISMANTLING and SITE RESTORATION
 Together four lakh eighty thousand. That is the cost of the machine. || COST = Rs 4,80,000
 And what stays out? The small feast on the first day. The advertisement. The training of the helper. And a share of the office expenses. || NOT in the cost: INAUGURATION · ADVERTISING · STAFF TRAINING · GENERAL OFFICE overheads
 A discount from the seller is taken off. And a tax that she gets back, such as the G-S-T credit, does not count either. || minus TRADE DISCOUNT · REFUNDABLE tax does not count
@@ -33,6 +34,7 @@ But there is one case where it goes into the asset. If the asset takes a long ti
 Her filling machine works tomorrow. So its interest is simply a cost. For a hall that takes a year to build, the interest goes into the hall. || MACHINE ready at once: cost · HALL, one year: into the asset
 From which day? Not from the day of the loan. Three things must be there together. Money is being spent on the hall. Interest is running. And the building work is going on. || START: money is SPENT + interest RUNS + WORK goes on, all three
 If the building work stops for a long period, we also stop adding interest to the asset's cost. || Work STOPS for long → capitalising STOPS
+And once the asset is ready for use, it is over. From that day on the interest is an ordinary expense. || ASSET READY → capitalising ENDS → interest = EXPENSE
 And if part of the loan sits in a deposit for a while and earns interest, you deduct that income from the interest added to the asset. || minus INCOME from parking the loan
 A loan of two crore at twelve per cent, only for a new factory. The building starts on the first day, and takes the whole year. How much interest goes into the factory? || Rs 2 crore × 12%, building all year: into the asset? || 13
 Twenty-four lakh. || Rs 24 LAKH
@@ -42,6 +44,7 @@ The work has stopped for eight months. Does the interest still go into the asset
 No. || NO
 ## A-S twenty-six: things you cannot touch
 You can knock on this machine. You cannot knock on a patent. But both can be worth money. A-S twenty-six is for intangible assets like patents, brands, and software, meaning assets that you cannot physically touch. || TANGIBLE: land, machine ↔ INTANGIBLE: PATENT · COPYRIGHT · SOFTWARE · TRADEMARK
+Normally such an asset is written off within ten years at most. || useful life: normally up to 10 YEARS
 Everybody here says that Sankari's pickle is the best in the district. She has a good name, and that is called goodwill. May she write it in her books as an asset? No. She made it herself. || GOODWILL made by yourself: NOT an asset
 Only if you buy a business and pay more than its assets are worth, goodwill appears. || GOODWILL appears only when you BUY a business
 That purchased goodwill comes up in two exam standards: first, when two companies join, which is A-S fourteen, amalgamation, where the goodwill is written off step by step, normally within five years. || AS 14, AMALGAMATION: goodwill written off, normally within 5 YEARS

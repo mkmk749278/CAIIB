@@ -23,7 +23,7 @@ A creditor. || CREDITOR
 Can a company issue debentures that carry a vote? || DEBENTURES with VOTING rights: allowed? || 6
 No, never. || NO
 ## Rules that protect her
-Because so many small people lend, the law takes care of them. Three rules, all from section seventy-one of the Companies Act. || COMPANIES ACT, section 71
+Because many small investors lend money through debentures, the law protects them with three rules from section seventy-one of the Companies Act. || COMPANIES ACT, section 71
 If the company offers debentures to the public, or to more than five hundred members, it must first appoint a debenture trustee. That is somebody who watches for all of them. || DEBENTURE TRUSTEE: before a PUBLIC offer, or to MORE than 500 members
 It must put a part of its profits aside for the day of repayment. The debenture redemption reserve, D-R-R. It cannot be used for anything else. || DEBENTURE REDEMPTION RESERVE: from PROFITS, only to REDEEM debentures
 And if the debentures can later be turned into shares, the general meeting has to agree by a special resolution. That needs three quarters of the votes. || CONVERTIBLE into shares: SPECIAL RESOLUTION (75%)
@@ -66,7 +66,7 @@ On the other side stands the high yield bond, also called junk bond. Its rating 
 And a subordinated bond stands further back in the queue, if the company closes. || SUBORDINATED: paid after other debts
 Then, what secures it? A mortgage bond has land or buildings behind it. || MORTGAGE bond: secured on REAL ESTATE, physical assets
 A covered bond is issued by a bank, with a pool of good loans behind it. The loans stay in the bank's own books. So the holder can go to the bank, and to the pool. || COVERED bond: a POOL of assets, stays ON the bank's BALANCE SHEET · double claim
-That makes it different from asset-backed securities, where the loans leave the bank's books. || ASSET-BACKED securities: assets LEAVE the balance sheet · COVERED bond is not one of them
+That makes it different from asset-backed securities, which are bonds backed by loans that leave the bank's books. || ASSET-BACKED securities: assets LEAVE the balance sheet · COVERED bond is not one of them
 And with a sinking fund bond, the company must set aside money regularly over the years for repayment. || SINKING FUND bond: issuer sets money aside regularly
 Last, whose name is printed on it? Nobody's, on a bearer bond. Whoever physically holds the bond gets the money, so if it is stolen, the original owner loses out. || BEARER bond: no OWNER'S NAME · whoever holds it
 On a registered bond, the owner's name is recorded in a register. || REGISTERED bond: owner RECORDED
@@ -86,7 +86,7 @@ And Aunt Valliammai sits there with her thousand rupees, and gets only six per c
 So she wants something for this danger. A callable bond is cheaper, and it pays a higher yield. || CALLABLE: lower PRICE, higher YIELD
 There is also the other way round. If the holder may give the paper back early, it is a puttable bond. || PUTTABLE: the INVESTOR may give it back EARLY
 She will do it when rates rise, because then she gets more somewhere else. She has the advantage, so she pays for it. The price is higher, the yield lower. || used when rates RISE · higher PRICE, lower YIELD
-As a formula: the value of a callable bond is a straight bond minus the call option, and a puttable bond is a straight bond plus the put option. || CALLABLE = STRAIGHT − CALL · PUTTABLE = STRAIGHT + PUT
+Put it as a formula: the value of a callable bond is an ordinary straight bond minus the call option, while a puttable bond is a straight bond plus the put option. || CALLABLE = STRAIGHT − CALL · PUTTABLE = STRAIGHT + PUT
 And the third right is to change the paper into shares, the convertible bond. It is a hybrid, half debt and half share. || CONVERTIBLE: HYBRID, may be changed into SHARES
 Mostly into equity shares. If the terms say so, also into preference shares. || into EQUITY, or PREFERENCE shares, as the terms say
 How many shares does she get? Face value divided by the conversion price. A thousand by fifty is twenty shares. || CONVERSION RATIO = FACE VALUE ÷ CONVERSION PRICE = 1,000 ÷ 50 = 20 shares
@@ -98,7 +98,7 @@ The investor. || INVESTOR
 Rates are falling. Which of the two will be used now, the call or the put? || rates FALL: CALL or PUT used? || 8
 The call. || CALL
 ## Dharapuram, Nallathangal Bank
-Now let us test your eye with a new pile. In Dharapuram, at Nallathangal Bank, Thilaga pulls four papers out of an old tin trunk, and Nazir names them. || Nallathangal Bank, Dharapuram
+Now let us test what you have learned with four examples. In Dharapuram, at Nallathangal Bank, Thilaga pulls four bond papers out of an old tin trunk, and Nazir names them. || Nallathangal Bank, Dharapuram
 On the first there is no name, only small tickets at the edge. What is it? || no NAME · paper tickets: which bond? || 7
 A bearer bond. || BEARER bond
 The second is worth ten thousand in ten years, and pays nothing until then. What is it? || pays nothing for 10 years, then Rs 10,000: = ? || 7

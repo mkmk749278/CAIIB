@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C08_r3b.md` on the branch `gemini/listen-2`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C08_r3b.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -130,9 +130,11 @@ Divide. How many times the earnings has he paid? (pause 7 seconds)
 
 Sixteen times. The price-earnings ratio.
 
-If nothing changes, he waits sixteen years until the share has earned its price. People pay so much only if they believe that it will grow.
+If nothing changes, he waits sixteen years for the share to earn back its price. People pay so much only if they believe that it will grow.
 
-Or the earnings are very low just this year. Then the ratio is high too, and it is no good news.
+Or earnings are very low just this year. Then the ratio is high too, and that is not good news.
+
+Turn the ratio over, earnings divided by price, and you have the earnings yield.
 
 Price seventy, earnings eight. The ratio? (pause 8 seconds)
 
@@ -160,7 +162,7 @@ And the rest, sixty per cent, is the retention ratio. Together always one hundre
 
 The man in the hall asks something else. I have paid eighty rupees, and I get two.
 
-How many per cent is that? (pause 8 seconds)
+What percentage is that? (pause 8 seconds)
 
 Two point five per cent. The dividend yield.
 
@@ -182,7 +184,7 @@ The company's total profit is unchanged, but it must now be shared among three t
 
 Now let us test you in the town of the mat weavers. At Cheyyar Bank in Vandavasi, Shobana advises savers, and Iliyas reads the newspaper with the share prices.
 
-A company, profit after tax six lakh, ten per cent preference shares of ten lakh, two lakh fifty thousand equity shares.
+Here is a company with a profit after tax of six lakh, ten per cent preference shares of ten lakh, and two lakh fifty thousand equity shares.
 
 The earnings per share? (pause 12 seconds)
 
@@ -204,7 +206,7 @@ Iliyas divides the dividend by the face value of ten rupees and gets fifteen per
 
 He must take the market price.
 
-The snacks have come, so quickly before they are cold. First. The formula of earnings per share? (pause 9 seconds)
+The snacks have come, so let us do five quick questions before they get cold. First. The formula of earnings per share? (pause 9 seconds)
 
 Profit after tax minus preference dividend, divided by the equity shares.
 
@@ -234,6 +236,6 @@ And which two use the earnings per share? (pause 9 seconds)
 
 Price-earnings and payout.
 
-In Tenkasi Sankari has got her answer meanwhile. The loan is approved. Four lakh, at ten per cent.
+Meanwhile, in Tenkasi, Sankari has got her answer. Her loan is approved, four lakh, at ten per cent.
 
 Ten per cent of what, she asks, and how often? Zakira smiles. That, Sankari, is worth a lesson of its own.

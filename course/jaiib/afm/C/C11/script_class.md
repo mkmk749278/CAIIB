@@ -44,7 +44,7 @@ N008 · Who must be linked to it? Floating loans to persons and families, and fl
 
 > 1 C: "for floating RETAIL loans and floating MSME loans"
 
-N009 · And how often must the bank look at the water again? At least once in three months.
+N009 · And how often must the bank check the benchmark and reset the rate? At least once in three months.
 
 > 1 C: "RESET: at least once in 3 MONTHS"
 
@@ -166,7 +166,7 @@ N037 · Interest that you pay at the end of each period, on money that you reall
 
 > 1 C: "BACK-END interest (normal): paid at the END of the period"
 
-N038 · With the same rate on the paper, front-end always costs more.
+N038 · For the same stated interest rate, front-end interest always costs the borrower more than back-end interest.
 
 > 1 C: "same nominal rate: FRONT-END costs MORE"
 
@@ -208,7 +208,7 @@ N047 · Twenty-five per cent. Twenty by eighty.
 
 ## Day by day
 
-N048 · Now to savings accounts. The balance goes up and down the whole month. On which balance should the bank count its interest?
+N048 · Now let us move to our third topic, savings account interest. Because your balance goes up and down through the whole month, on which balance should the bank calculate interest?
 
 > 1 C: "SAVINGS: the balance changes every day"
 

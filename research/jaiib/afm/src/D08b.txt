@@ -9,12 +9,12 @@
 ## Opening
 A borrower stands at the counter with his loan statement. On the interest there is no GST. On the file charge there is eighteen per cent. Did the computer make a mistake? || INTEREST: no GST · FILE CHARGE: 18%: a MISTAKE?
 No, the computer is right. And today you learn to explain it to him. || the COMPUTER is right
-Four things await us. What is free in a bank. When the buyer pays the tax instead of the seller. Why a bank loses half of its credit. And what happens to those who cheat. || FREE → REVERSE CHARGE → HALF CREDIT → CHEATING
+Four main parts await us: what is free and taxed in a bank, when the buyer pays the tax instead of the seller, why a bank loses half of its credit along with leasing and TDS rules, and what happens to those who cheat. || FREE → REVERSE CHARGE → HALF CREDIT → CHEATING
 ## What is free, and what is not
 The rule is short. What the bank earns as interest is free. On loans, on deposits, and on discounted bills. || INTEREST, DISCOUNT: EXEMPT
 What the bank earns as a fee is taxed. For the loan file, for the locker, for a demand draft, for a transfer. || FEES: 18%: PROCESSING FEE · LOCKER · DD · TRANSFER
 And now the exception that everybody forgets. The interest on a credit card is taxed too, like a fee. || CREDIT CARD INTEREST: TAXABLE, 18%
-Two more things are free. The services of a pension fund, and the sale of a claim to money, for example a debt. The book calls it an actionable claim. || EXEMPT: PENSION FUND services · ACTIONABLE CLAIMS (not betting, lottery)
+Two more things are free of GST: the services of a pension fund, and the sale of a claim to money, like a debt, what the book calls an actionable claim. || EXEMPT: PENSION FUND services · ACTIONABLE CLAIMS (not betting, lottery)
 A loan of one lakh. The interest is nine thousand, and the file charge one thousand. How much GST? || INTEREST 9,000 · FILE CHARGE 1,000: GST? || 10
 One hundred and eighty rupees. Only on the file charge. || 1,000 × 18% = Rs 180
 Interest on a fixed deposit, interest on a credit card. Which one is taxed? || FD INTEREST or CREDIT CARD INTEREST: taxed? || 7
@@ -59,7 +59,7 @@ But if the machine will belong to the user after the last payment, as in hire pu
 Renting out an office. Goods or services? || OFFICE on RENT: GOODS or SERVICES? || 7
 Services. || SERVICES
 ## Two old friends
-You know both of them from the income tax. Tax deducted by the payer, and tax collected by the seller. In GST there are both once more, but with other numbers. || TDS and TCS in GST too
+Next, TDS and TCS, you already know both of them from income tax: tax deducted by the payer, and tax collected by the seller. In GST there are both once more, just with different numbers. || TDS and TCS in GST too
 The TDS is deducted by government offices, when they pay for a contract above two lakh fifty thousand rupees. || GST TDS: GOVERNMENT offices · CONTRACT above Rs 2,50,000 (without GST)
 Two per cent in all. One for the Centre, and one for the State. || 2% = 1% CGST + 1% SGST
 And TCS is collected by large online marketplaces, called e-commerce operators. They keep it back from the sellers on their platform. || GST TCS: E-COMMERCE OPERATORS
@@ -81,7 +81,7 @@ Ten thousand rupees. Ten per cent would only be six thousand. || 6,000 < Rs 10,0
 And the same sixty thousand with false bills? || FRAUD, TAX 60,000: ? || 7
 Sixty thousand. || Rs 60,000
 ## Annur, Walajah Bank
-Now let us test you in Annur, north of Coimbatore. At Walajah Bank the auditor is visiting the branch, and Udayar and Rosalind answer in turns. || Walajah Bank, Annur
+Now let us take a quick break from our counter and test all of this at Walajah Bank in Annur, north of Coimbatore, where the auditor is visiting the branch and Udayar and Rosalind answer in turns. || Walajah Bank, Annur
 The bank has taken a locker rent of three thousand rupees. How much GST? || LOCKER 3,000: GST? || 8
 Five hundred and forty rupees. || 18% = Rs 540
 A spinning mill buys cotton from a farmer. Who sends the GST? || COTTON from a FARMER: who pays GST? || 7

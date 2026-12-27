@@ -31,6 +31,7 @@ Current deposits are thirteen point six five lakh, savings are seventeen point t
 Thirty-nine lakh sixty thousand. || Rs 39.60 LAKH
 ## Six to eleven, what we have
 Now turn to the back. The order is simple. What is cash comes first, what is hard to sell comes last. The order of liquidity. || order of LIQUIDITY
+The form for it stands in the Banking Regulation Act, section twenty-nine, third schedule. Form A is the balance sheet, and Form B is the profit and loss account. || BR ACT, SECTION 29, THIRD SCHEDULE: FORM A = BALANCE SHEET · FORM B = PROFIT and LOSS
 Strongroom. The notes here, foreign ones too, and our money at the Reserve Bank. Six. || 6. CASH and BALANCES WITH THE RESERVE BANK
 In the schedule they stand on two lines, the cash, and the money at the Reserve Bank, in the current account and in others. || I. CASH IN HAND · II. BALANCES WITH RBI: CURRENT, OTHER accounts
 Money that lies with other banks is not in there. It has its own number, seven. || 7. BALANCES WITH BANKS and MONEY AT CALL AND SHORT NOTICE
@@ -57,7 +58,7 @@ Third, a rice mill that we took over from a borrower who did not pay. It is a bu
 No. So it does not belong to ten, but to eleven. And the law gives us seven years at most to sell it. || NON-BANKING ASSET → 11. OTHER ASSETS · sell within 7 YEARS
 The Reserve Bank can add up to five years. || SECTION 9: 7 years, RBI may extend by up to 5
 Fourth is inter-office adjustments, the open account between our branches. It can lean to either side: if we owe in the end, it is a liability; if we are to receive, it is an asset. || INTER-OFFICE ADJUSTMENTS: only the NET figure
-Net credit, schedule five. Net debit, schedule eleven. Never both. || net CREDIT → 5 · net DEBIT → 11
+If the net balance is a credit, meaning we owe, it goes to schedule five. If it is a net debit, meaning we have to receive, it goes to schedule eleven. Never both. || net CREDIT → 5 · net DEBIT → 11
 Inter-office adjustments, net debit. Which schedule? || INTER-OFFICE, net DEBIT: Schedule? || 6
 Eleven. || 11
 And silver? || SILVER: Schedule? || 6
@@ -65,7 +66,7 @@ Eleven too. || 11
 ## Door twelve
 At the end of the corridor there is a door that is painted on the wall. Behind it there is nothing, yet. || Schedule 12
 We gave a guarantee for a contractor. If he does his work, we never pay a rupee. If not, we pay it all. || a GUARANTEE: perhaps we pay, perhaps not
-This is a contingent liability. It is written under the balance sheet, and it is not added to the total. || 12. CONTINGENT LIABILITIES: a FOOTNOTE, never added to the total
+This is schedule twelve, contingent liabilities. It is written under the balance sheet, and it is not added to the total. || 12. CONTINGENT LIABILITIES: a FOOTNOTE, never added to the total
 What goes in there? Guarantees, claims that we do not accept, and forward contracts in foreign exchange. || GUARANTEES · CLAIMS not acknowledged as debts · FORWARD EXCHANGE CONTRACTS
 And acceptances and endorsements, for example under a letter of credit. || ACCEPTANCES, ENDORSEMENTS and other obligations
 And shares that we hold and have not fully paid. Below the schedule stands one more line by itself, bills for collection. || PARTLY PAID INVESTMENTS · below it: BILLS FOR COLLECTION
@@ -75,19 +76,19 @@ But if we sell this bill on to another bank, and the trader does not pay, that b
 Which schedule has acceptances and endorsements? || ACCEPTANCES, ENDORSEMENTS: Schedule? || 6
 Twelve. || 12
 ## Behind the twelve
-Four more numbers belong to the profit and loss account. They come next time. || 13 to 16: PROFIT AND LOSS (Form B)
+Four more numbers, schedules thirteen to sixteen, belong to the profit and loss account. They come next time. || 13 to 16: PROFIT AND LOSS (Form B)
 Interest earned, other income, interest paid, and operating expenses. || 13 INTEREST EARNED · 14 OTHER INCOME · 15 INTEREST EXPENDED · 16 OPERATING EXPENSES
 And two are only text. Seventeen explains which accounting rules we followed: the significant accounting policies. || 17. SIGNIFICANT ACCOUNTING POLICIES
 Eighteen, notes to accounts. This is where a careful reader begins. || 18. NOTES TO ACCOUNTS
 How strong is the capital? How are the investments divided? How many loans are bad, and how did they grow or shrink? || CAPITAL ratio (CRAR) · INVESTMENTS · GROSS and NET NPA, movement
 Did the Reserve Bank find more bad loans than the bank had told? If the difference is large, it must be written here. Divergence. || DIVERGENCE: RBI's NPA figure > the bank's own
 How many customers complained? Did we write letters of comfort for somebody? || CUSTOMER COMPLAINTS · LETTERS OF COMFORT
-And every penalty of the Reserve Bank, even a small one. Is a penalty of ten thousand rupees too small to be told? || RBI PENALTY Rs 10,000: disclose? || 7
+And penalties from the Reserve Bank also come up here. Tell me, is a penalty of ten thousand rupees too small to be told? || RBI PENALTY Rs 10,000: disclose? || 7
 No. Each one has to be disclosed. || YES: every penalty, whatever the amount
 Where do you read about the bad loans of a bank? || NPA figures: Schedule? || 6
 In schedule eighteen. || 18
 ## Papanasam, Kudamurutti Bank
-Now let us test you between rice fields. At Kudamurutti Bank in Papanasam, Vasantha calls out, and Iqbal runs to the doors. || Kudamurutti Bank, Papanasam
+Now let us step out of our branch for a quick drill between the rice fields at Kudamurutti Bank in Papanasam, where Vasantha calls out an item and Iqbal runs to the right door. || Kudamurutti Bank, Papanasam
 Demand drafts issued, not yet paid. || DRAFTS issued, not yet paid
 Which schedule? || Schedule? || 7
 Five, bills payable. || 5

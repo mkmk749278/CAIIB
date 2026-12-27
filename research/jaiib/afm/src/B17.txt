@@ -32,7 +32,7 @@ The fourteenth of November. || 45 days → 14 NOVEMBER
 And for the year that ends in March? || year ends 31 MARCH: last day? || 7
 The thirtieth of May. || 60 days → 30 MAY
 ## Why we still count the old way
-Arul's company uses Ind A-S. Thenmozhi asks, why not our bank? It was planned. The Reserve Bank has put it off, until further notice. || Ind AS for COMMERCIAL BANKS: DEFERRED till further notice
+Next is accounting standards. Arul's company uses Ind A-S, the newer Indian accounting rules, so Thenmozhi asks, why not our bank? It was planned, but the Reserve Bank has put it off until further notice. || Ind AS for COMMERCIAL BANKS: DEFERRED till further notice
 But we have to write each year how far we have prepared ourselves. || still: disclose the Ind AS STRATEGY and PROGRESS
 Is Ind A-S in force for a commercial bank today? || Ind AS in force for commercial banks today? || 6
 No. || NO
@@ -49,7 +49,7 @@ Integrity, nobody changes a figure in secret. And availability, the system is th
 Their first letters are C, I, A, and the three together are called the CIA triad. || the CIA TRIAD
 Somebody has changed a balance in the system, but copied nothing. Which of the three is hurt? || a balance secretly CHANGED: which of the three? || 7
 Integrity. || INTEGRITY
-How do we protect? One password is not enough, there must be a second proof. Data travels locked. That is encryption. || TWO-FACTOR / MULTI-FACTOR authentication · ENCRYPTION · digital certificates (PKI)
+Now, how do we protect these systems? One password is not enough, so we add a second proof to log in, and we lock data while it travels, which is called encryption. || TWO-FACTOR / MULTI-FACTOR authentication · ENCRYPTION · digital certificates (PKI)
 A firewall stands at the gate. Behind it sit two watchdogs: an intrusion detection system, which only barks and warns you, and an intrusion prevention system, which bites and blocks the attack. || FIREWALL · IDS = detects, ALERTS · IPS = BLOCKS
 And the cheapest protection of all? You leave your desk for two minutes. What do you do with the screen? || leaving the desk for 2 minutes: the screen? || 7
 Lock it. A screen saver with a password. || SCREEN SAVER with PASSWORD
@@ -60,19 +60,19 @@ And every bank has an incident response plan for a bad day: detect the breach, c
 Penetration testing, how often at least? || PENETRATION TESTING: how often? || 6
 Once in twelve months. || 12 MONTHS
 ## The digital doors
-At last the customer. She comes through five doors now, branch, cash machine, computer, telephone, app. If each door knows nothing of the other, that is multi-channel. || MULTI-CHANNEL: many doors, each for itself
+Finally, let us look at how the customer reaches the bank. She comes through five doors now: branch, cash machine, computer, telephone, and app. If each door works separately and knows nothing of the other, that is multi-channel. || MULTI-CHANNEL: many doors, each for itself
 Muthammal starts a loan form on her nephew's phone, and finishes it here at the counter, and we see everything. That is omni-channel. || OMNI-CHANNEL: all channels JOINED, one view of the customer
 It works because all these channels read from the same central computer. || all channels ↔ one CORE BANKING SYSTEM
 And what do we call a bank with no branch door at all, only an app? Take a guess. || only an APP, no branch: called? || 6
 A neo bank. || NEO BANK
 In India it cannot have a licence of its own. So behind every neo bank stands a real bank with a licence. || no separate digital-only LICENCE in India → works with a LICENSED bank
 What it is good at is speed. You open the account in minutes, without a branch, and every payment is on your screen at once. || fast ONBOARDING · no BRANCHES, low cost · REAL-TIME view
-And how does money travel electronically? You need three names. NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day. || NEFT: 24 × 7, 48 half-hourly BATCHES, net settlement
+Next, how does money move electronically across these channels? You need three names. First, NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day. || NEFT: 24 × 7, 48 half-hourly BATCHES, net settlement
 RTGS goes at once, one by one, for large sums from two lakh. Day and night since December twenty twenty. || RTGS: REAL TIME, gross, from Rs 2 LAKH, 24 × 7 since 14 Dec 2020
 And IMPS, at once too, for up to five lakh. || IMPS: at once, up to Rs 5 LAKH
 A customer wants to send twelve lakh, and it must be there in a minute. Which one? || Rs 12 LAKH, at once: which? || 7
 RTGS. || RTGS
-Beware of two thieves. One writes, with a false link, that is phishing. The other one calls, that is vishing. || PHISHING: false mail or link · VISHING: false phone CALL
+With electronic banking, customers must also beware of two common scams. When a fraudster writes to you with a false link, that is phishing; when they call you on the phone, that is vishing. || PHISHING: false mail or link · VISHING: false phone CALL
 And the little lock on a web page, HTTPS, only says that the line is encrypted. Does it prove that the page is honest? || HTTPS: proves an honest page? || 7
 No. A thief can buy a lock too. || NO: only the LINE is encrypted
 ## Mannargudi, Vennar Bank

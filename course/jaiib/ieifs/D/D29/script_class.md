@@ -14,7 +14,7 @@ N001 · Asif, put the hammer down for half an hour, we want to talk about your s
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · The number goes from three hundred to nine hundred. It is kept by a credit information company. And once a year he may see it for free. Those were my questions.
+N002 · From last time, here are the answers to those three questions: the number goes from three hundred to nine hundred, a credit information company keeps it, and once a year he may see it for free.
 
 > 1 C: "SCORE: 300 to 900 · kept by a CREDIT INFORMATION COMPANY · FREE once a year"
 
@@ -44,7 +44,7 @@ N008 · How much of his limit does he use? If the card allows one lakh and he al
 
 > 1 C: "2. CREDIT UTILISATION"
 
-N009 · How long has he had loans? Which kinds? And how often has he asked for new ones lately?
+N009 · How long has he held loans? Does he have a healthy mix of loan types? And has he applied for too many new loans lately, which looks risky?
 
 > 1 C: "3. LENGTH of history · 4. MIX of loans · 5. RECENT ENQUIRIES"
 
@@ -156,7 +156,7 @@ N035 · The data goes in one form, the same for all. The uniform credit reportin
 
 > 1 C: "UNIFORM CREDIT REPORTING FORMAT (UCRF), prescribed by RBI"
 
-N036 · There are three. One for people, two for firms, three for microfinance.
+N036 · This format has three versions: form one for people, form two for firms, and form three for microfinance.
 
 > 1 C: "FORM 1: consumer · FORM 2: commercial · FORM 3: microfinance"
 
@@ -210,7 +210,7 @@ N048 · Settled means, he could not pay, and the bank gave up a part. That hurts
 
 > 1 C: "SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill"
 
-N049 · So he writes to the bank. It has twenty-one days, and the company nine more.
+N049 · So he writes to the bank. The bank has twenty-one days to check, and the credit information company has nine more days to fix it.
 
 > 1 C: "CORRECTION: bank 21 DAYS + company 9 DAYS = 30 DAYS"
 
@@ -286,7 +286,7 @@ N066 · Rating.
 
 ## Kalyan, Ulhas Commercial Bank
 
-N067 · Now let us test it at a loan desk. In Kalyan, Smita has four files at Ulhas Commercial Bank, and Parvez opens the first.
+N067 · Now let us step away from Asif's shop and test this at a loan desk in Kalyan, where Smita has four files at Ulhas Commercial Bank and Parvez opens the first.
 
 > 1 C: "Ulhas Commercial Bank, Kalyan"
 

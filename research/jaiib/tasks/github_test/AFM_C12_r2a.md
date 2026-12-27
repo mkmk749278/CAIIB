@@ -42,7 +42,7 @@ How much will it be after four years, at eight per cent? You could count each pa
 
 Such a row of equal payments is an annuity. You will learn what it grows to, and what it is worth today. And you will see why it matters whether you pay on the first day or on the last.
 
-An annuity is a row of equal payments, at equal distances, for a fixed time. Five thousand, every year, four times.
+An annuity is a series of equal payments, made at equal intervals, for a fixed time. Five thousand, every year, four times.
 
 If the amounts differ, it is not an annuity, and you have to calculate each payment separately.
 
@@ -86,7 +86,7 @@ And times five thousand, you are at the same amount.
 
 So remember the order: compound one plus the rate, minus one, divided by the rate, times the payment.
 
-The number in the middle, four point five, is the future value factor of an annuity. It is always larger than the number of years.
+That middle number, four point five zero six, is the future value factor of an annuity. It is always larger than the number of years.
 
 Many papers give you exactly this sum with two lakh rupees at the end of every year, for ten years, at nine per cent. One point zero nine, multiplied by itself ten times, is two point three six seven four.
 
@@ -94,7 +94,7 @@ Minus one, by zero point zero nine, fifteen point one nine three. Times two lakh
 
 The same deposits at ten per cent would grow to about thirty-one lakh eighty-seven thousand.
 
-Now you, a short one. Twenty thousand rupees at the end of each year, for three years, at ten per cent. What is there in the end? (pause 25 seconds)
+Now you try a short one. Twenty thousand rupees at the end of each year, for three years, at ten per cent. What is the final amount? (pause 25 seconds)
 
 Sixty-six thousand two hundred rupees. One point three three one, minus one, by zero point one, is three point three one.
 
@@ -128,7 +128,7 @@ Times ten thousand, twenty-four thousand eight hundred and sixty-nine rupees. Th
 
 This factor, two point four eight seven, is the present value factor of an annuity. It is always smaller than the number of years.
 
-For a single sum you use the small factor of one year only. For a row of equal payments, you use this one, which is all the small factors added up.
+For a single sum arriving in a specific year, you use just that single year's discounting factor. For a series of equal payments, you use this annuity factor, which adds all those individual factors up.
 
 And if the rate goes up, it gets smaller. Money that comes later is then worth less.
 
@@ -168,7 +168,7 @@ A weaver will put ten thousand rupees away at the end of each year, for three ye
 
 Thirty-three thousand one hundred rupees.
 
-His wife does the same, but always on the first day of the year. And she? (pause 15 seconds)
+His wife does the same, but always on the first day of the year. How much does she get? (pause 15 seconds)
 
 Thirty-six thousand four hundred and ten. Ten per cent more.
 

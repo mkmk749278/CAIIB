@@ -8,7 +8,7 @@
 ===
 ## Opening
 Esakkiammal pulls a jar from the back row and blows the dust off. Lemon, she reads, made in March. It is December. || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
-This jar has cost garlic, oil, salt and work in March, and it has not brought a rupee since then. Money that stands still. || STOCK = money that stands still
+Esakkiammal spent money on garlic, oil, salt and labour for this jar in March, and it has not brought in a rupee since then. That is money sitting idle. || STOCK = money that stands still
 Today we measure speed. How quickly does stock become a sale, a sale become cash, and how soon do we have to pay our suppliers? Three speeds, and one way to count them all. || SPEED: 1 STOCK · 2 DEBTORS · 3 CREDITORS → turnover in TIMES, period in DAYS
 ## The jar
 We want to know how many times in a year the whole stock in the shed is sold and replaced. Take what the sold goods have cost. Nine lakh. || COST OF GOODS SOLD: 9,00,000
@@ -38,7 +38,7 @@ Anyone who divides sales instead gets ten, and ten will be waiting among the opt
 ## The hotels
 The jar is sold. But the hotels write it down and pay later. How quickly does the money come? || DEBTORS: customers who owe us
 Only credit sales count here, because someone who pays cash at once is not a debtor. Twelve lakh. || NET CREDIT SALES: 12,00,000 (no cash sales, no returns)
-And below, what the hotels usually owe. Two lakh on average. If they have signed bills, add those too. || AVERAGE DEBTORS + BILLS RECEIVABLE: 2,00,000
+And in the denominator, put what the hotels usually owe us, two lakh on average. If they have given signed bills promising to pay later, called bills receivable, add those too. || AVERAGE DEBTORS + BILLS RECEIVABLE: 2,00,000
 Twelve divided by two? || DEBTORS TURNOVER = 12 ÷ 2 = ? || 6
 Six times. || 6 times
 And in days, three hundred and sixty divided by six, sixty days. This is the average collection period. Some call it debtors velocity. || AVERAGE COLLECTION PERIOD = 360 ÷ 6 = 60 days (debt collection period, debtors velocity)
@@ -63,12 +63,12 @@ And now put the three speeds in one line. A jar stands sixty days, the hotel pay
 So for how many days must somebody else bridge the gap? || the GAP: how many days? || 9
 Sixty. And this somebody is the bank. || 60 days = WORKING CAPITAL loan
 ## The large wheels
-You can ask the whole business the same question. Sankari's sales are fifteen lakh. || SALES 15,00,000
+Now we can ask the same speed question for the whole business. Sankari, who runs this pickle unit, has sales of fifteen lakh. || SALES 15,00,000
 For the fixed assets turnover ratio, her shed and machine are worth six lakh. Fifteen divided by six? || FIXED ASSETS TURNOVER = 15 ÷ 6 = ? || 8
 Two point five. Each rupee in the machine makes two and a half rupees of sales. || 2.5 times
-All her assets are twelve lakh. Fifteen divided by twelve? || TOTAL ASSETS TURNOVER = 15 ÷ 12 = ? || 8
+Next, total assets turnover: all her assets are twelve lakh. Fifteen divided by twelve? || TOTAL ASSETS TURNOVER = 15 ÷ 12 = ? || 8
 One point two five. || 1.25 times
-And her working capital is three lakh. Fifteen divided by three is five times. || WORKING CAPITAL TURNOVER = SALES ÷ NET WORKING CAPITAL = 5 times
+And her working capital, the day-to-day money tied up in running the business, is three lakh. Fifteen divided by three is five times, which is the working capital turnover. || WORKING CAPITAL TURNOVER = SALES ÷ NET WORKING CAPITAL = 5 times
 Here you use sales on top, because sales come from all assets working together. Only stock turnover uses cost. || SALES on top · STOCK: COST on top
 Which figure is on top for the working capital turnover? || WORKING CAPITAL TURNOVER: on top? || 6
 The net sales. || NET SALES
@@ -84,7 +84,7 @@ A second trader. Credit sales ten lakh, average debtors one lakh sixty thousand,
 How many days does he wait for his money? || COLLECTION PERIOD? || 14
 Fifty-eight point four. Ten lakh by one lakh sixty thousand is six point two five. || 365 ÷ 6.25 = 58.4 days
 ## Five questions, the way the paper asks them
-Put the dusty jar on the table, it shall watch you. First. Which ratio shows whether the stock is used well? || 1. Is the STOCK used well: which ratio? || 6
+Let us do a quick five-question revision while that dusty jar sits on the table. First. Which ratio shows whether the stock is used well? || 1. Is the STOCK used well: which ratio? || 6
 The stock turnover ratio. || INVENTORY TURNOVER
 Second. What is on top in the debtors turnover? || 2. DEBTORS TURNOVER: the NUMERATOR? || 6
 Net credit sales. || NET CREDIT SALES

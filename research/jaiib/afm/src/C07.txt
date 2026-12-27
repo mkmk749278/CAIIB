@@ -18,7 +18,7 @@ So out of every rupee, forty paise is still left. This is also called the sales 
 But a trader often says, I add so much on top of my cost. That is called markup, and it uses cost as the denominator instead of sales. Six divided by nine, sixty-seven per cent. || MARKUP ON COST = 6 ÷ 9 = 67% · bottom: COST
 The same six lakh, forty per cent of sales, sixty-seven per cent of cost. Which one does the gross profit ratio use? || GROSS PROFIT RATIO: divided by SALES or COST? || 6
 Sales. || NET SALES
-Sales one lakh thirty thousand two hundred, cost seventy thousand eight hundred. The gross profit ratio? || SALES 1,30,200 · COST 70,800: GROSS PROFIT RATIO? || 15
+Now pick up your calculator for an exam-style sum: sales are one lakh thirty thousand two hundred, and cost is seventy thousand eight hundred. What is the gross profit ratio? || SALES 1,30,200 · COST 70,800: GROSS PROFIT RATIO? || 15
 Forty-five point six two per cent. || 59,400 ÷ 1,30,200 × 100 = 45.62%
 ## The second stop
 Now wages, rent, light and van. Three lakh sixty thousand. These are operating expenses. || OPERATING EXPENSES: 3,60,000
@@ -44,7 +44,7 @@ Ten per cent. Ten paise of the coin belongs to Sankari. || 10%
 Marimuthu stares at the coin. Ten? Yes, ten. || of Rs 1: 10 paise
 A piece of land was sold once, and the net profit jumps to thirty per cent. Should we be glad? || a ONE-TIME sale of land: net profit jumps: a good sign? || 8
 No. Next year there is no land to sell. || NO: not from the business
-Now the long form that the paper likes. Gross profit seventy-five thousand. The office costs fifteen thousand and selling twenty-six thousand. The interest is ten thousand, and an accident cost nine thousand. || 75,000 − 15,000 − 26,000 − 10,000 − 9,000
+Now try a longer exam-style sum, jot these down if you can. Gross profit is seventy-five thousand, office costs are fifteen thousand, selling costs are twenty-six thousand, interest is ten thousand, and an accident cost nine thousand. || 75,000 − 15,000 − 26,000 − 10,000 − 9,000
 And rent of fifteen thousand comes in. What is the net profit? || + RENT received 15,000 = ? || 13
 Thirty thousand. || Rs 30,000
 And on sales of three lakh? || 30,000 ÷ 3,00,000 = ? || 6
@@ -56,7 +56,7 @@ You can also find capital employed from the assets side of the balance sheet: to
 This money belongs to two people, her and us. So we take the profit before the interest, two lakh forty thousand. || EBIT 2,40,000
 Divided by nine lakh? || 2,40,000 ÷ 9,00,000 = ? || 10
 Twenty-six point six seven per cent. Return on capital employed, or return on investment. || RETURN ON CAPITAL EMPLOYED (ROCE) = RETURN ON INVESTMENT (ROI) = EBIT ÷ CAPITAL EMPLOYED = 26.67%
-And only for Sankari? Then we take what is left after us and after the tax, and only her five lakh. || RETURN ON EQUITY (ROE) = PAT ÷ EQUITY
+Now what about return on equity, the return for Sankari alone? For that we take what is left after interest and tax, and divide by only her five lakh. || RETURN ON EQUITY (ROE) = PAT ÷ EQUITY
 One lakh fifty thousand divided by five lakh? || 1,50,000 ÷ 5,00,000 = ? || 8
 Thirty per cent. That is Sankari's return on equity, or ROE. || 30%
 Why is thirty more than twenty-six? Because our money costs her less than it earns for her. The difference goes to her. || borrowed money costs LESS than 26.67% → more for the OWNER

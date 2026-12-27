@@ -67,12 +67,12 @@ If the amount is fifty lakh or less, this committee is not needed, and the board
 The names of the committee members must be disclosed in the board's report. If the money was not spent, the reason must be stated there too. || in the BOARD'S REPORT: MEMBERS, and the REASON if UNSPENT
 Now three statements. CSR is purely voluntary for a company of this size. It has nothing to do with its reputation. It helps the trust of the people. Which one is right? || 1. VOLUNTARY · 2. no link to REPUTATION · 3. builds TRUST: RIGHT? || 12
 Only the third. || ONLY 3
-How many per cent, and of how many years? || ? % of ? YEARS || 7
+What percentage of profit, and averaged over how many years? || ? % of ? YEARS || 7
 Two per cent, three years. || 2% · 3 YEARS
 Net worth one hundred crore, sales three hundred crore, and a profit of seven crore. Does section one hundred and thirty-five apply? || NET WORTH 100 · SALES 300 · PROFIT 7 CRORE: CSR? || 10
 Yes, because of the profit. One test is enough. || YES: PROFIT over Rs 5 CRORE
 ## Two keys in the finance department
-Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Below this chair there are two doors. || CHIEF FINANCIAL OFFICER, CFO → 2 DOORS
+Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Directly under the CFO sit two key roles. || CHIEF FINANCIAL OFFICER, CFO → 2 DOORS
 Behind the first sits the treasurer, who handles everything to do with money and banks, raising funds, keeping cash safe, paying it out, and protecting against currency or rate risks. || TREASURER: RAISE FUNDS · CASH · BANKS · CREDIT POLICY · DIVIDEND · HEDGING
 Behind the second sits the controller. Everything that has to do with numbers. The accounts, the budget, the costs, the tax. || CONTROLLER: ACCOUNTS · BUDGETS · COSTING · TAX · INTERNAL AUDIT
 Why two people? Because whoever pays out the money should not write it into the book himself. || who PAYS does not RECORD: INTERNAL CHECK
@@ -97,8 +97,8 @@ At cash flows. || CASH FLOWS
 Thirty years ago such a manager in India kept the books and brought the loans. || EARLIER: BOOKS + LOANS
 Then the capital markets grew. Then came the goods and services tax, the new accounting standards, payments by phone, and rates that move every day. || CAPITAL MARKETS · GST · Ind AS · DIGITAL PAYMENTS · moving RATES
 So today he sits at the table where the plans are made. He looks after risk, after good governance, after the digital systems, and after what the company does to nature. || TODAY: STRATEGIC PARTNER · GOVERNANCE · RISK · DIGITAL · ESG
-The last one has even become a matter of price. A clean firm gets some money more cheaply. || SUSTAINABILITY → COST OF CAPITAL
-The passive writer of the past, or the active creator of value. Which one describes the finance manager of today? || RECORD KEEPER or VALUE CREATOR: today? || 7
+That last part even affects borrowing costs. A clean firm can raise funding more cheaply. || SUSTAINABILITY → COST OF CAPITAL
+The passive record-keeper of the past, or the active creator of value. Which one describes the finance manager of today? || RECORD KEEPER or VALUE CREATOR: today? || 7
 The creator of value. || VALUE CREATOR
 ## Cumbum, Mullaiyar Bank
 Now let us test you in Cumbum, where the grapes grow. At Mullaiyar Bank, Sekar has a grape juice company before him that wants a large loan, and Nadhiya asks the questions. || Mullaiyar Bank, Cumbum
@@ -106,7 +106,7 @@ The managing director owns no share himself. In this year of losses he has bough
 The agency problem. || AGENCY PROBLEM
 Sekar writes into the loan, no new loans and no dividend without our consent. Which kind of cure is that? || "no DIVIDEND without CONSENT": ? || 8
 A loan covenant. || COVENANT
-The company had profits of four crore, six crore and eight crore. How much must it give for society? || 4 · 6 · 8 CRORE: CSR? || 14
+The company had profits of four crore, six crore, and eight crore. How much must it spend on CSR? || 4 · 6 · 8 CRORE: CSR? || 14
 Twelve lakh rupees. || AVERAGE 6 CRORE × 2% = Rs 12 LAKH
 And one clerk both pays the bills and writes the cash book. What do you recommend? || 1 CLERK PAYS and RECORDS: ? || 9
 To divide the two tasks. || SEPARATE the DUTIES

@@ -8,13 +8,13 @@
 ===
 ## Opening
 Three buckets stand at the well in Sankari's yard, and today you may get wet. For Ponnusamy says that money moves like water, and most people look only at one bucket. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
-Where did the money go, was the question. The profit cannot tell us, because it is made on the accrual basis. It counts a sale before the customer has paid. || PROFIT: accrual basis ≠ CASH
+How can a company show a profit and still run out of cash? The profit figure cannot tell us, because it is made on the accrual basis, it counts a sale even before the customer has paid. || PROFIT: accrual basis ≠ CASH
 There is one statement that looks only at real money. The cash flow statement, A-S three. || CASH FLOW STATEMENT: AS 3 (Ind AS 7): CASH basis
 We ask first what cash is. Then we sort every payment into one of three buckets. And then you calculate one, in two ways. || 1 what is CASH? 2 THREE buckets 3 bank or not? 4 the SUM, two ways
 ## What is cash?
 The notes in the box, of course, and the money in the current account. || CASH: in hand + DEMAND DEPOSITS with banks
 But companies also park money for a few weeks, in a treasury bill for example. It is as good as cash. A cash equivalent. || CASH EQUIVALENTS: short-term, highly liquid
-The report must say what is inside, so much cash, so much in such papers, and it must agree with the balance sheet. Under Ind A-S seven even a bank overdraft that can be called back any day may count here. || DISCLOSE the COMPONENTS, reconciled with the BALANCE SHEET · Ind AS 7: bank OVERDRAFT repayable on demand
+The report must say what is inside, so much cash, so much in such papers, and it must agree with the balance sheet. Under the newer standard, Ind A-S seven, even a bank overdraft that can be called back any day may count here. || DISCLOSE the COMPONENTS, reconciled with the BALANCE SHEET · Ind AS 7: bank OVERDRAFT repayable on demand
 It must quickly turn into a known amount, and its value may hardly change. And it runs three months or less. || known AMOUNT · little RISK of change · 3 MONTHS or less
 Three months counted from when? From the day on which you bought it, not from the balance sheet. || counted from the date of ACQUISITION
 A treasury bill had ten months to run when the company bought it. On the day of the balance sheet only one month is left. Is it a cash equivalent now? || T-Bill bought with 10 months to run · 1 month left now: cash equivalent? || 9
@@ -29,6 +29,7 @@ Money from customers, from fees and royalties. Money to suppliers, to workers, a
 Second bucket. She buys a boiler, or she sells the old van. Things that stay for years. Investing activities. || 2. INVESTING: buying and selling LONG-TERM ASSETS, and investments
 It does not matter if she buys the shed or builds it herself. || also SELF-CONSTRUCTED property
 Third bucket. Who gave her the money? Owners and lenders. It comes in, and it goes back. Financing activities. || 3. FINANCING: OWNERS' capital and BORROWINGS
+And one payment can fall into two buckets. If she pays a loan instalment, the principal is financing, but the interest may stand elsewhere. || ONE payment, TWO buckets possible: PRINCIPAL ↔ INTEREST
 Issue of shares, debentures, a loan. Paying back the loan, buying back shares, and the dividend. || issue / redemption of SHARES, DEBENTURES · loans · BUY-BACK · DIVIDEND PAID
 There is no fourth bucket. If the paper offers you speculative activities, you know what to do. || ✗ "SPECULATIVE activities"
 Now quickly, one after the other. The wages of the women in the yard? || WAGES: which activity? || 6
@@ -54,18 +55,19 @@ And the bank buys a building for a new branch? || Bank buys a BRANCH building? |
 Investing. That is not its daily business. || INVESTING
 ## The sum
 Now the first bucket in figures. There are two ways. The direct one looks at every payment, what came in from customers, what went out. || DIRECT method: gross RECEIPTS and PAYMENTS
+Do not mix this statement with a cash budget. A budget looks ahead, and this statement looks back. || CASH BUDGET = forecast · CASH FLOW STATEMENT = the past
 The indirect one starts with the profit and repairs it. Both give the same answer. Does the choice change the other two buckets? || INDIRECT method: start from PROFIT and adjust · other two buckets change? || 6
 No. || NO: only OPERATING has two methods
 Let us repair a profit. One lakh fifty thousand before tax. || PROFIT before tax 1,50,000
 In it there is depreciation, thirty thousand. That was a cost, but did anybody pay it to someone? No. So we add it back. || + DEPRECIATION 30,000 (no cash went out)
-Everything of that kind comes back. Patents written off, or a loss when a machine was sold. A gain on such a sale is taken off, for the money stands in the second bucket. || add back: AMORTISATION, LOSS on sale · subtract: GAIN on sale
+Everything of that kind comes back. Patents written off, or a loss when a machine was sold. A gain on such a sale is subtracted from profit here, because the full sale money already stands in the second bucket, investing. || add back: AMORTISATION, LOSS on sale · subtract: GAIN on sale
 Then we look at the yard. Customers owe her twenty-five thousand more than last year. Is that good for her cash? || DEBTORS up 25,000: cash better or worse? || 7
 Worse. She has sold, but the money is not there. Minus. || − 25,000
 There are fewer jars on the shelf, fifteen thousand less. So she turned stock into money. Plus. || STOCK down 15,000: + 15,000
 And she owes her suppliers ten thousand more than last year. Plus or minus? || CREDITORS up 10,000: plus or minus? || 7
 Plus. || + 10,000
 At last the income tax, thirty-five thousand, paid. || − INCOME TAX paid 35,000
-Type along with me. One lakh fifty thousand, plus thirty, minus twenty-five, plus fifteen, plus ten, minus thirty-five. What do you get? || 1,50,000 + 30,000 − 25,000 + 15,000 + 10,000 − 35,000 = ? || 16
+Add it up with me, step by step. One lakh fifty thousand, plus thirty, minus twenty-five, plus fifteen, plus ten, minus thirty-five. What do you get? || 1,50,000 + 30,000 − 25,000 + 15,000 + 10,000 − 35,000 = ? || 16
 One lakh forty-five thousand. || Rs 1,45,000 OPERATING CASH FLOW
 If you ever forget the signs, one sentence helps. More money in stock and customers, less in the box. || current ASSET up = cash DOWN · current LIABILITY up = cash UP
 In the end, the three buckets together must explain the change in cash from last year to this year. If they do not, look for a mistake. || OPERATING + INVESTING + FINANCING = change in cash = reconciled with the BALANCE SHEET
@@ -74,10 +76,10 @@ All companies must prepare a cash flow statement, says the law, except four kind
 The one person company, the small company, the dormant one, and a young private company that counts as a start-up. || ONE PERSON · SMALL · DORMANT · private START-UP
 A listed company with a loss. Must it make one? || LISTED company, with a loss: must it? || 6
 Yes. || YES
-And now the answer for the ready-mix company. Four crore of profit. Six crore stand with builders who have not paid. So it borrows for the wages. || profit 4 crore · customers owe 6 crore MORE → negative operating cash
+And remember that puzzle of a ready-mix concrete company with strong profits but no cash? Four crore of profit, yet six crore stand with builders who have not paid, so it has to borrow just for the wages. || profit 4 crore · customers owe 6 crore MORE → negative operating cash
 A bank reads that before it reads the profit. || for a LENDER: cash first
 ## Pennagaram, Chinnar Bank
-Now let us test you beside another waterfall. At Chinnar Bank in Pennagaram, Rekha reads the figures of a ready-made garments company, and Farook sorts them. || Chinnar Bank, Pennagaram
+Now let us leave Sankari's yard for a minute and practise at Chinnar Bank in Pennagaram, beside another waterfall, where Rekha reads the figures of a ready-made garments company and Farook sorts them. || Chinnar Bank, Pennagaram
 Profit four lakh, depreciation sixty thousand. Creditors up by thirty thousand, stock up by seventy thousand. The operating cash flow? || profit 4,00,000 · depreciation 60,000 · creditors + 30,000 · stock + 70,000: OPERATING? || 16
 Four lakh twenty thousand. || 4,00,000 + 60,000 + 30,000 − 70,000 = Rs 4,20,000
 It sold an old machine for fifty thousand and bought a new one for one lakh. Investing? || sold 50,000 · bought 1,00,000: INVESTING? || 9

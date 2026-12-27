@@ -40,7 +40,7 @@ N007 · For this work the payer needs a number of his own, the TAN. It has ten c
 
 > 1 C: "TAN: TAX DEDUCTION AND COLLECTION ACCOUNT NUMBER, 10 characters"
 
-N008 · The PAN says who the taxpayer is. The TAN says who collects for the State.
+N008 · The PAN identifies the taxpayer. The TAN identifies who deducts or collects tax for the government.
 
 > 1 C: "PAN: who PAYS tax · TAN: who DEDUCTS or COLLECTS"
 
@@ -100,7 +100,7 @@ N021 · Old papers have forty and fifty thousand. That changed in April twenty t
 
 > 1 C: "OLD: 40,000 · senior 50,000, until 31 March 2025"
 
-N022 · And now the trap in which very many fall. If the line is crossed, the tax is taken from the whole interest, not only from the part above.
+N022 · Now watch out for a trap that catches many students. Once the interest crosses the limit, tax is deducted on the whole interest, not just the part above.
 
 > 1 C: "above the line: 10% of the WHOLE INTEREST"
 
@@ -260,7 +260,7 @@ N060 · Also a factory that needs the goods for its own production and signs a d
 
 > 1 C: "and a MANUFACTURER, with a DECLARATION"
 
-N061 · Once there was also a tax on every large sale of goods, above fifty lakh. It was struck out in April twenty twenty-five.
+N061 · Earlier, there was also a tax on large sales of goods above fifty lakh rupees. That was removed in April twenty twenty-five.
 
 > 1 C: "OLD: GOODS above Rs 50 LAKH, 206C(1H), 0.1%: gone since 1 April 2025"
 
@@ -350,7 +350,7 @@ N081 · Twenty thousand. Two per cent of the ten lakh above the line.
 
 ## Five questions, the way the paper asks them
 
-N082 · Rajathi signs the list, and we take five questions, the way the paper asks them. First. From which bank interest is TDS deducted for a senior citizen?
+N082 · Rajathi signs the list, and we take five questions, the way the paper asks them. First. Above what bank interest amount is TDS deducted for a senior citizen?
 
 > 1 C: "1. SENIOR CITIZEN, BANK INTEREST: above ?" · H: 7 s
 
@@ -392,7 +392,7 @@ N091 · Income from other sources.
 
 ## From memory
 
-N092 · The slip lies on the counter again, and the aunt nods already.
+N092 · The deposit slip is back on the counter, and the aunt nods with relief.
 
 > 1 M: TDS: PAYER keeps back → SALARY 392, average rate → FD 10% above 50,000, senior 1 lakh, on ALL → RENT 50,000 a month · PROPERTY 50 lakh, 1% · CASH 1 crore, 2% → no PAN 20% → TCS: SELLER collects, 394: scrap, liquor, timber 2% · car 1%
 

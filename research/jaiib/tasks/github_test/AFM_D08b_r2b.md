@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D08b_r2b.md` on the branch `gemini/listen-2`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D08b_r2b.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -40,7 +40,7 @@ A borrower stands at the counter with his loan statement. On the interest there 
 
 No, the computer is right. And today you learn to explain it to him.
 
-Four things await us. What is free in a bank. When the buyer pays the tax instead of the seller. Why a bank loses half of its credit. And what happens to those who cheat.
+Four main parts await us: what is free and taxed in a bank, when the buyer pays the tax instead of the seller, why a bank loses half of its credit along with leasing and TDS rules, and what happens to those who cheat.
 
 The rule is short. What the bank earns as interest is free. On loans, on deposits, and on discounted bills.
 
@@ -48,7 +48,7 @@ What the bank earns as a fee is taxed. For the loan file, for the locker, for a 
 
 And now the exception that everybody forgets. The interest on a credit card is taxed too, like a fee.
 
-Two more things are free. The services of a pension fund, and the sale of a claim to money, for example a debt. The book calls it an actionable claim.
+Two more things are free of GST: the services of a pension fund, and the sale of a claim to money, like a debt, what the book calls an actionable claim.
 
 A loan of one lakh. The interest is nine thousand, and the file charge one thousand. How much GST? (pause 10 seconds)
 
@@ -128,7 +128,7 @@ Renting out an office. Goods or services? (pause 7 seconds)
 
 Services.
 
-You know both of them from the income tax. Tax deducted by the payer, and tax collected by the seller. In GST there are both once more, but with other numbers.
+Next, TDS and TCS, you already know both of them from income tax: tax deducted by the payer, and tax collected by the seller. In GST there are both once more, just with different numbers.
 
 The TDS is deducted by government offices, when they pay for a contract above two lakh fifty thousand rupees.
 
@@ -168,7 +168,7 @@ And the same sixty thousand with false bills? (pause 7 seconds)
 
 Sixty thousand.
 
-Now let us test you in Annur, north of Coimbatore. At Walajah Bank the auditor is visiting the branch, and Udayar and Rosalind answer in turns.
+Now let us take a quick break from our counter and test all of this at Walajah Bank in Annur, north of Coimbatore, where the auditor is visiting the branch and Udayar and Rosalind answer in turns.
 
 The bank has taken a locker rent of three thousand rupees. How much GST? (pause 8 seconds)
 

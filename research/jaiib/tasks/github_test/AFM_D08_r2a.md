@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 D08 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Every month Sankari pays GST to the State. But she pays only a small part of what stands on her bills. Is that allowed?
+Every month Sankari pays GST to the government. Yet she pays only a small part of what is printed on her sales bills. Is that allowed?
 
 It is, and this is the clever thing about this tax. Today she shows you her own month, from the jars she buys to the pickle she sells.
 
@@ -44,7 +44,7 @@ First, who must register for GST. Then when the tax falls due, and how you get y
 
 Small sellers are left in peace. Whoever sells only goods, and only inside the State, must register above forty lakh of turnover a year.
 
-Whoever sells services, or goods and services together, already above twenty lakh.
+Anyone who supplies services, or goods and services together, must register once turnover crosses twenty lakh.
 
 In some States, mostly in the hills, both lines are lower. Twenty for goods, and ten for services. Fourteen past questions asked for these four numbers.
 
@@ -94,7 +94,7 @@ The sixteenth. The invoice should have been there by then.
 
 For services it is a little different. There the money counts as well. Invoice or payment, whichever comes first.
 
-And if the invoice for a service comes too late, the day counts on which the work was done.
+And if the invoice for a service is issued late, the date on which the service was completed counts.
 
 Does an advance bring forward the tax for goods, or for services? (pause 8 seconds)
 
@@ -152,7 +152,7 @@ Whoever has a turnover up to five crore may choose to send both only once a quar
 
 And between these two are two read-only statements. G-S-T-R two A changes every day as suppliers file their bills. G-S-T-R two B is a fixed monthly snapshot, and from it you take your credit.
 
-For the whole year there is G-S-T-R nine, until the thirty-first of December.
+For the whole year, there is G-S-T-R nine, due by the thirty-first of December.
 
 And our composition dealer? He pays on a form C-M-P eight, by the eighteenth after the quarter. His yearly return is G-S-T-R four, by the thirtieth of April.
 
@@ -160,7 +160,7 @@ And if you pay late? Then it costs interest, eighteen per cent a year. Seventeen
 
 Careful, a year, and not a month. And whoever only sends the return late pays a late fee for every day. That is something else.
 
-Now a sum of dates. An invoice for goods is dated the sixteenth of June. The goods arrive only in July. By which day must the GST be paid? (pause 12 seconds)
+Now a quick question on due dates. An invoice for goods is dated the sixteenth of June. The goods arrive only in July. By which day must the GST be paid? (pause 12 seconds)
 
 By the twentieth of July. The invoice is from June, so it belongs to June.
 
@@ -220,6 +220,6 @@ What are the two monthly returns called, and on which days are they due? (pause 
 
 G-S-T-R one on the eleventh. G-S-T-R three B on the twentieth.
 
-Thenmozhi has listened to all this with big eyes. We are a business too, she says. So why is there no GST on the interest of a loan?
+Thenmozhi has listened to all this in surprise. We are a business too, she says. So why is there no GST on loan interest?
 
 And who pays when the seller has never heard of GST?

@@ -32,7 +32,7 @@ Second is Section forty-five I B, which covers the safe liquid part of the depos
 Third is Section forty-five I C, which deals with the savings of the company itself. Each year, before the owners get a dividend, twenty per cent of the net profit goes into a reserve fund. || Section 45-IC: RESERVE FUND, at least 20% of NET PROFIT, before any dividend
 Exam options often try to trap you with ten per cent, so remember twenty. If the company takes something out of this fund, it must tell the Reserve Bank within twenty-one days. || NOT 10% · use of the fund: report in 21 DAYS
 And if a company breaks the rules? The Reserve Bank can forbid it to take any deposit, and to sell anything it owns. || Breaks the rules → RBI can stop DEPOSITS and the SALE of its assets
-Now net owned fund. We need to know how to count it. Take the shares that the owners have paid, and the free reserves. || OWNED FUND = paid-up equity + free reserves
+Now net owned fund. We need to know how to count it. Take the shares that the owners have paid for, and the free reserves, meaning past profits kept aside with no restriction. || OWNED FUND = paid-up equity + free reserves
 From this take away old losses, and things that are only on paper, like goodwill. || − accumulated losses − deferred expenses − intangible assets
 Then look at what the company has lent to its sister companies and to other finance companies. What is more than ten per cent of the owned fund is deducted as well. || − money in GROUP COMPANIES and other NBFCs above 10% of owned fund = NET OWNED FUND
 Let us do one example. Suppose the owned fund is a hundred crore, and eighteen crore is lent to a sister firm. Ten crore stays, the extra eight crore is deducted, so ninety-two crore is left. || 100 − (18 − 10) = Rs 92 CRORE
@@ -52,7 +52,7 @@ But one limit stays. A bank may not put too much of its capital into one borrowe
 What a bank is not allowed to do has been asked nine times in past exams. First, a bridge loan, money given until other funds arrive, such as until their bonds are sold, is forbidden. || NO BRIDGE LOANS
 Taking shares and debentures as security from them. Forbidden. || NO loans against SHARES and DEBENTURES
 Paying for the shares that they buy. Forbidden too. || NO finance for their INVESTMENT in shares
-And banks may not take over trade bills that finance companies have already discounted, except when a maker of lorries or scooters has sold to its dealer. || NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES
+And banks may not buy over trade bills that finance companies have already paid early at a discount, except when a maker of lorries or scooters has sold to its dealer. || NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES
 On the other hand, if a finance company giving solar loans sees rising bad loans, a safer way to work with a bank, and a common exam answer, is co-lending, where both lend together to share the risk. || Rising defaults → CO-LENDING with a bank, share the risk
 A finance company wants five crore until its bonds are sold next month. May we lend? || 5 crore until its bonds are sold: may we? || 7
 No. It is a bridge loan. || NO: BRIDGE LOAN
@@ -74,7 +74,7 @@ The scheme is new since July twenty twenty-six. || RESERVE BANK - INTEGRATED OMB
 It covers companies that take deposits, and also non-deposit companies that deal directly with customers and have at least a hundred crore of assets. || NBFCs covered: DEPOSIT-TAKING, or with customers and assets of Rs 100 CRORE and more
 It does not cover housing finance companies, core investment companies that only hold group shares, or the two infrastructure finance companies. || NOT covered: HOUSING FINANCE · CORE INVESTMENT · INFRASTRUCTURE FINANCE and DEBT FUND · primary dealers
 How much can the ombudsman give? Up to thirty lakh rupees for the loss, and up to three lakh for trouble and worry. || UP TO Rs 30 LAKH for loss + UP TO Rs 3 LAKH for harassment
-Older books say twenty lakh and one lakh. || Old (2021): 20 lakh and 1 lakh
+Do not get confused if older books still say twenty lakh and one lakh. || Old (2021): 20 lakh and 1 lakh
 If she does not like the decision, she has thirty days for an appeal. It goes to an Executive Director of the Reserve Bank, not to a Deputy Governor. || APPEAL: 30 DAYS → EXECUTIVE DIRECTOR of RBI (not Deputy Governor)
 And large companies need an Internal Ombudsman of their own: deposit-taking ones with ten or more branches, and non-deposit ones with five thousand crore or more in assets. || INTERNAL OMBUDSMAN: deposit-taking with 10 branches · others from Rs 5,000 CRORE
 How much can the ombudsman give for a loss today? || Ombudsman: for loss, up to? || 6
@@ -102,7 +102,7 @@ No. || NO
 A customer waited forty days for his papers after the last payment. How much must Sundaram pay? || Papers after 40 days: pay? || 12
 Ten days, five thousand each. Fifty thousand rupees. || 10 × 5,000 = Rs 50,000
 ## Five questions, the way the paper asks them
-Rafiq cleans his glasses, he wants to hear this too. First. How much of the profit goes into the reserve fund every year? || 1. Reserve fund: share of net profit? || 6
+Rafiq cleans his glasses, he wants to hear five quick questions too. First. How much of the profit goes into the reserve fund every year? || 1. Reserve fund: share of net profit? || 6
 At least twenty per cent. || 20%
 Second. Under which section does the Reserve Bank register finance companies? || 2. Registration: section of the RBI Act? || 6
 Section forty-five I A. || 45-IA

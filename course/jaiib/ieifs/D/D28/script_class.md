@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Picture a rating ladder with nine rungs in front of you. Nobody has to climb it; we only use it to see how safe a bond is.
+N001 · Picture a rating ladder with eight rungs in front of you. Nobody has to climb it; we only use it to see how safe a bond is.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -164,7 +164,7 @@ N037 · Sometimes you also see two letters in brackets after a rating. S-O is us
 
 > 1 C: "(SO): STRUCTURED finance"
 
-N038 · And C-E means that somebody else guarantees the payment.
+N038 · And C-E, or credit enhancement, means that somebody else guarantees the payment.
 
 > 1 C: "(CE): CREDIT ENHANCEMENT, a guarantee from outside"
 
@@ -306,7 +306,7 @@ N071 · No.
 
 ## Chandrapur, Pranhita Commercial Bank
 
-N072 · Now let us read four real looking lines. In Chandrapur, Mangala has a list of bonds at Pranhita Commercial Bank, and Sudhir may buy only investment grade.
+N072 · Now let us test this on four real-world bond entries at a bank desk. In Chandrapur, Mangala has a list of bonds at Pranhita Commercial Bank, and Sudhir may buy only investment grade.
 
 > 1 C: "Pranhita Commercial Bank, Chandrapur · only investment grade"
 

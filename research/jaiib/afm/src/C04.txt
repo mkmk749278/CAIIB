@@ -23,7 +23,7 @@ Two point five. || 2.5 : 1
 Another question gives you the stock figure as well. Current assets one lakh fifty thousand, current liabilities seventy-five thousand, inventory thirty-five thousand. The current ratio? || 1,50,000 · 75,000 · inventory 35,000: CURRENT ratio? || 9
 Two. The stock is already inside, so you do not touch it. || 1,50,000 ÷ 75,000 = 2 : 1
 ## The acid test
-Now Zakira takes the jars out. Stock one lakh eighty thousand. And also what Sankari has paid ahead, the insurance, twenty thousand. You cannot get that back by Monday either. || − STOCK 1,80,000 − PREPAID EXPENSES 20,000
+Now Zakira, the bank officer, takes the jars out. Stock is one lakh eighty thousand. She also removes prepaid expenses, like the insurance of twenty thousand that Sankari has paid ahead, because you cannot get that back by Monday either. || − STOCK 1,80,000 − PREPAID EXPENSES 20,000
 What is left are the quick assets. Six lakh, minus one lakh eighty thousand, minus twenty thousand. That is four lakh. || 6,00,000 − 1,80,000 − 20,000 = 4,00,000 = QUICK ASSETS
 Divide four lakh by three lakh. What do you get? || 4,00,000 ÷ 3,00,000 = ? || 8
 One point three three. || QUICK RATIO = 1.33 : 1
@@ -49,7 +49,7 @@ So a high current ratio is not always good news. It can be old jars that nobody 
 Which of the two is the stricter test? || which is STRICTER? || 6
 The quick ratio. || QUICK
 ## The gap is the stock
-Now the trick that solves half of all the sums. Take the current ratio and subtract the quick ratio. What lies between them? || CURRENT − QUICK = ? || 7
+Now let us learn a trick that solves half of all the sums. Both ratios divide by current liabilities, so if you take the current ratio and subtract the quick ratio, what lies between them? || CURRENT − QUICK = ? || 7
 Only the stock, when there are no prepaid expenses. So the gap, times the current liabilities, gives you the stock. || (CURRENT − QUICK) × CURRENT LIABILITIES = STOCK
 Try it. Current three point five, quick two, stock twenty-four thousand. The gap is one point five. || CURRENT 3.5 · QUICK 2 · STOCK 24,000 → gap 1.5
 Then the liabilities are twenty-four thousand divided by one point five. How much? || LIABILITIES = 24,000 ÷ 1.5 = ? || 10
@@ -75,9 +75,9 @@ And the last form. Ratio one point three three, liabilities fifteen thousand. On
 Five thousand. The assets are twenty thousand. || 20,000 − 15,000 = Rs 5,000
 If you type one point three three, you get four thousand nine hundred and fifty. Pick the option closest to it. || with 1.33: 4,950 → choose the nearest option
 ## How can she make it better?
-Sankari looks at her figures and asks, what can I do? The paper asks the same, and very often. || how to IMPROVE the current ratio?
-Bring long-term money in. A new share, or a loan for seven years. The cash rises, and the short debts stay. || + LONG-TERM funds: equity, long-term loan
-Sell a machine that you do not need. Leave the profit in the business. || sell idle FIXED ASSETS · RETAIN profit
+Now Sankari looks at her figures and asks, how can I improve my current ratio? The exam asks this exact question very often. || how to IMPROVE the current ratio?
+First, bring long-term money into the business, such as issuing new shares or taking a loan for seven years. Cash rises, while the short-term debts stay the same. || + LONG-TERM funds: equity, long-term loan
+You can also sell a machine that you do not need for cash, or leave the profit in the business instead of taking it out. || sell idle FIXED ASSETS · RETAIN profit
 And there is another way that surprises people. Pay a short-term debt. || pay off CREDITORS?
 Say she has two lakh of assets and one lakh of debts, two to one. She pays fifty thousand to the dealer. || 2,00,000 : 1,00,000 = 2 → pays 50,000
 Now one lakh fifty thousand stands against fifty thousand. What is the ratio? || 1,50,000 ÷ 50,000 = ? || 8
@@ -113,7 +113,7 @@ Two point four. || 2 + 0.4 = 2.4 : 1
 Fifth. The ratio is two to one, and the firm pays a creditor in cash. Up or down? || 5. RATIO 2 : 1, pays a CREDITOR: up or down? || 7
 Up. || ↑
 ## From memory
-Cover the figures with your hand, and say what stays. || M: CURRENT = assets ÷ liabilities, norm 2 : 1 → QUICK = assets − STOCK − PREPAID ÷ liabilities, norm 1 : 1 (liquid, acid test) → gap × liabilities = STOCK → WORKING CAPITAL = (ratio − 1) × liabilities → improve: long-term money, sell idle assets, pay creditors if above 1
+Now pause without looking at any figures, and recall the two main shortcuts. || M: CURRENT = assets ÷ liabilities, norm 2 : 1 → QUICK = assets − STOCK − PREPAID ÷ liabilities, norm 1 : 1 (liquid, acid test) → gap × liabilities = STOCK → WORKING CAPITAL = (ratio − 1) × liabilities → improve: long-term money, sell idle assets, pay creditors if above 1
 How do you find the stock from the two ratios? || STOCK = ? || 10
 The current ratio minus the quick ratio, times the current liabilities. || (CURRENT − QUICK) × LIABILITIES
 And how do you find the liabilities from the working capital? || LIABILITIES from WORKING CAPITAL and ratio? || 11

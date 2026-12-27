@@ -24,7 +24,7 @@ N003 · Such a row of equal payments is an annuity. You will learn what it grows
 
 ## What an annuity is
 
-N004 · An annuity is a row of equal payments, at equal distances, for a fixed time. Five thousand, every year, four times.
+N004 · An annuity is a series of equal payments, made at equal intervals, for a fixed time. Five thousand, every year, four times.
 
 > 1 C: "ANNUITY = EQUAL payments · REGULAR intervals · FIXED number"
 
@@ -114,7 +114,7 @@ N025 · So remember the order: compound one plus the rate, minus one, divided by
 
 > 1 C: "FUTURE VALUE = C × [(1 + r)ⁿ − 1] ÷ r"
 
-N026 · The number in the middle, four point five, is the future value factor of an annuity. It is always larger than the number of years.
+N026 · That middle number, four point five zero six, is the future value factor of an annuity. It is always larger than the number of years.
 
 > 1 C: "FACTOR (FVIFA) > number of payments"
 
@@ -130,7 +130,7 @@ N029 · The same deposits at ten per cent would grow to about thirty-one lakh ei
 
 > 1 C: "at 10%: 15.937425 × 2,00,000 = Rs 31,87,485"
 
-N030 · Now you, a short one. Twenty thousand rupees at the end of each year, for three years, at ten per cent. What is there in the end?
+N030 · Now you try a short one. Twenty thousand rupees at the end of each year, for three years, at ten per cent. What is the final amount?
 
 > 1 C: "Rs 20,000 at the END of the year · 3 years · 10%?" · H: 25 s
 
@@ -202,7 +202,7 @@ N046 · This factor, two point four eight seven, is the present value factor of 
 
 > 1 C: "PRESENT VALUE = C × [1 − 1 ÷ (1 + r)ⁿ] ÷ r · FACTOR (PVIFA) < number of payments"
 
-N047 · For a single sum you use the small factor of one year only. For a row of equal payments, you use this one, which is all the small factors added up.
+N047 · For a single sum arriving in a specific year, you use just that single year's discounting factor. For a series of equal payments, you use this annuity factor, which adds all those individual factors up.
 
 > 1 C: "SINGLE SUM: PVIF · ROW of payments: PVIFA = the PVIFs added"
 
@@ -286,7 +286,7 @@ N066 · Thirty-three thousand one hundred rupees.
 
 > 1 C: "ORDINARY: 3.31 × 10,000 = Rs 33,100"
 
-N067 · His wife does the same, but always on the first day of the year. And she?
+N067 · His wife does the same, but always on the first day of the year. How much does she get?
 
 > 1 C: "same, at the BEGINNING?" · H: 15 s
 

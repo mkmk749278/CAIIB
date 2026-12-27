@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Every month Sankari pays GST to the State. But she pays only a small part of what stands on her bills. Is that allowed?
+N001 · Every month Sankari pays GST to the government. Yet she pays only a small part of what is printed on her sales bills. Is that allowed?
 
 > 1 C: "SANKARI pays only a PART: allowed?"
 
@@ -28,7 +28,7 @@ N004 · Small sellers are left in peace. Whoever sells only goods, and only insi
 
 > 1 C: "only GOODS: above Rs 40 LAKH"
 
-N005 · Whoever sells services, or goods and services together, already above twenty lakh.
+N005 · Anyone who supplies services, or goods and services together, must register once turnover crosses twenty lakh.
 
 > 1 C: "SERVICES or MIXED: above Rs 20 LAKH"
 
@@ -132,7 +132,7 @@ N029 · For services it is a little different. There the money counts as well. I
 
 > 1 C: "SERVICES: INVOICE or PAYMENT, the EARLIER"
 
-N030 · And if the invoice for a service comes too late, the day counts on which the work was done.
+N030 · And if the invoice for a service is issued late, the date on which the service was completed counts.
 
 > 1 C: "INVOICE too late: the day of the SERVICE"
 
@@ -254,7 +254,7 @@ N058 · And between these two are two read-only statements. G-S-T-R two A change
 
 > 1 C: "GSTR-2A: changes daily · GSTR-2B: fixed, monthly, for ITC · only to READ"
 
-N059 · For the whole year there is G-S-T-R nine, until the thirty-first of December.
+N059 · For the whole year, there is G-S-T-R nine, due by the thirty-first of December.
 
 > 1 C: "GSTR-9: ANNUAL RETURN, 31 DECEMBER"
 
@@ -270,7 +270,7 @@ N062 · Careful, a year, and not a month. And whoever only sends the return late
 
 > 1 C: "LATE RETURN: LATE FEE per DAY, section 47"
 
-N063 · Now a sum of dates. An invoice for goods is dated the sixteenth of June. The goods arrive only in July. By which day must the GST be paid?
+N063 · Now a quick question on due dates. An invoice for goods is dated the sixteenth of June. The goods arrive only in July. By which day must the GST be paid?
 
 > 1 C: "INVOICE 16 JUNE, goods in JULY: PAY by ?" · H: 12 s
 
@@ -396,7 +396,7 @@ N092 · G-S-T-R one on the eleventh. G-S-T-R three B on the twentieth.
 
 > 1 C: "GSTR-1: 11th · GSTR-3B: 20th"
 
-N093 · Thenmozhi has listened to all this with big eyes. We are a business too, she says. So why is there no GST on the interest of a loan?
+N093 · Thenmozhi has listened to all this in surprise. We are a business too, she says. So why is there no GST on loan interest?
 
 > 1 C: "is there GST on LOAN INTEREST?"
 

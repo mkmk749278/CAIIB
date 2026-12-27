@@ -21,7 +21,7 @@ What is rated? Bonds, debentures, commercial paper, certificates of deposit. And
 What is not rated? Your savings account, and a loan from one company to another, called an inter-corporate deposit. || NOT RATED: savings account · INTER-CORPORATE DEPOSIT
 And the bonds of our own government in rupees are not rated either. The State itself stands behind them. || Government of India bonds in rupees: NOT rated
 If the letters are for one bond, it is an instrument rating. If they are for the whole company, it is an issuer rating. || INSTRUMENT RATING: one bond · ISSUER RATING: the whole company
-A rating saves the investor all work of his own. Is that true? || "With a rating, no analysis is needed": true? || 7
+A rating saves the investor from doing any research of his own. Is that true? || "With a rating, no analysis is needed": true? || 7
 No. || NOT TRUE
 Commercial paper, savings account, debenture. Which one is not rated? || Commercial paper · savings account · debenture: NOT rated? || 7
 The savings account. || SAVINGS ACCOUNT
@@ -41,7 +41,7 @@ With whom must a rating agency register? || Registered with? || 6
 With SEBI. || SEBI
 ## How did it begin?
 Now, how did credit rating begin? In America, people bought railway bonds without knowing which railway might fail, so in nineteen oh nine John Moody printed a book with letter ratings. || 1909: JOHN MOODY rates RAILWAY bonds, USA
-India waited till eighty-seven. A committee under Vaghul wrote about the money market, and it said, we need such an agency. || VAGHUL COMMITTEE, 1987
+India waited until nineteen eighty-seven. A committee under Vaghul studied the money market and recommended setting up a credit rating agency. || VAGHUL COMMITTEE, 1987
 So ICICI and UTI founded CRISIL, our first. || CRISIL, 1987: ICICI + UTI, India's FIRST
 Then came ICRA in nineteen ninety-one, founded by IFCI. Two years later, in nineteen ninety-three, came CARE, founded by IDBI. || ICRA, 1991: IFCI · CARE, 1993: IDBI
 In ninety-nine SEBI wrote rules for all of them. || SEBI REGULATIONS, 1999
@@ -53,8 +53,8 @@ And whose committee had recommended it? || CRISIL: which committee? || 6
 Vaghul's. || VAGHUL
 ## A rating lives
 Next, what happens after a rating is given? Double A plus today does not stay double A plus for ever, the agency watches the bond until repayment, and this is called surveillance. || SURVEILLANCE: until the bond is repaid
-If things go better, there is an upgrade. If they go worse, a downgrade. || UPGRADE · DOWNGRADE
-Suppose the company is angry and does not answer any more. Then the agency goes on, and writes beside the rating, issuer not cooperating. || ISSUER NOT COOPERATING: the rating continues
+If the company's position improves, there is an upgrade. If it weakens, there is a downgrade. || UPGRADE · DOWNGRADE
+Suppose the company is unhappy and stops sharing information. The agency still continues and marks the rating as issuer not cooperating. || ISSUER NOT COOPERATING: the rating continues
 And suppose the company does not like its letters. May it hide them? No. The agency must publish them even then. || The rating is PUBLISHED, even if the company does not accept it
 Otherwise companies would do rating shopping, going from agency to agency until somebody gives them nice letters. || Prevents RATING SHOPPING
 The company does not accept its rating. Must the agency publish it? || Company refuses its rating: published? || 6

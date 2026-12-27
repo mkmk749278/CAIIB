@@ -14,7 +14,7 @@ N001 · Esakkiammal pulls a jar from the back row and blows the dust off. Lemon,
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · This jar has cost garlic, oil, salt and work in March, and it has not brought a rupee since then. Money that stands still.
+N002 · Esakkiammal spent money on garlic, oil, salt and labour for this jar in March, and it has not brought in a rupee since then. That is money sitting idle.
 
 > 1 C: "STOCK = money that stands still"
 
@@ -128,7 +128,7 @@ N028 · Only credit sales count here, because someone who pays cash at once is n
 
 > 1 C: "NET CREDIT SALES: 12,00,000 (no cash sales, no returns)"
 
-N029 · And below, what the hotels usually owe. Two lakh on average. If they have signed bills, add those too.
+N029 · And in the denominator, put what the hotels usually owe us, two lakh on average. If they have given signed bills promising to pay later, called bills receivable, add those too.
 
 > 1 C: "AVERAGE DEBTORS + BILLS RECEIVABLE: 2,00,000"
 
@@ -224,7 +224,7 @@ N051 · Sixty. And this somebody is the bank.
 
 ## The large wheels
 
-N052 · You can ask the whole business the same question. Sankari's sales are fifteen lakh.
+N052 · Now we can ask the same speed question for the whole business. Sankari, who runs this pickle unit, has sales of fifteen lakh.
 
 > 1 C: "SALES 15,00,000"
 
@@ -236,7 +236,7 @@ N054 · Two point five. Each rupee in the machine makes two and a half rupees of
 
 > 1 C: "2.5 times"
 
-N055 · All her assets are twelve lakh. Fifteen divided by twelve?
+N055 · Next, total assets turnover: all her assets are twelve lakh. Fifteen divided by twelve?
 
 > 1 C: "TOTAL ASSETS TURNOVER = 15 ÷ 12 = ?" · H: 8 s
 
@@ -244,7 +244,7 @@ N056 · One point two five.
 
 > 1 C: "1.25 times"
 
-N057 · And her working capital is three lakh. Fifteen divided by three is five times.
+N057 · And her working capital, the day-to-day money tied up in running the business, is three lakh. Fifteen divided by three is five times, which is the working capital turnover.
 
 > 1 C: "WORKING CAPITAL TURNOVER = SALES ÷ NET WORKING CAPITAL = 5 times"
 
@@ -304,7 +304,7 @@ N070 · Fifty-eight point four. Ten lakh by one lakh sixty thousand is six point
 
 ## Five questions, the way the paper asks them
 
-N071 · Put the dusty jar on the table, it shall watch you. First. Which ratio shows whether the stock is used well?
+N071 · Let us do a quick five-question revision while that dusty jar sits on the table. First. Which ratio shows whether the stock is used well?
 
 > 1 C: "1. Is the STOCK used well: which ratio?" · H: 6 s
 
