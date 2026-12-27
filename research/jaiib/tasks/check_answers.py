@@ -15,7 +15,7 @@ def blocks(t, h):
 for q in sorted(Path(qdir).glob('questions_*.csv')):
     k = q.stem[10:]; want = [r['qid'] for r in csv.DictReader(q.open())]; a, n, bad = [], [], []
     for f in sorted((C / f'answers/JAIIB_{paper}_ANSWERS_{k}').glob('from_gemini*')):
-        t = f.read_text(encoding='utf-8-sig', errors='replace').replace('\r', ''); t = re.sub(r'(?m) +$', '', re.sub(r'\\([-\\`*_{}\[\]()#+.!|>~=<:$&@%/"])', r'\1', t))
+        t = f.read_text(encoding='utf-8-sig', errors='replace').replace('\r', ''); t = re.sub(r'[\ue000-\uf8ff\u200b\ufeff\u2060]', '', t); t = re.sub(r'(?m) +$', '', re.sub(r'\\([-\\`*_{}\[\]()#+.!|>~=<:$&@%/"])', r'\1', t))
         for r in blocks(t, AH): (a if len(r) == 6 else bad).append(r)
         for r in blocks(t, FH): (n if len(r) == 7 else bad).append(r)
     a = [dict(zip(AH, r)) for r in a]; n = [dict(zip(FH, r)) for r in n]
