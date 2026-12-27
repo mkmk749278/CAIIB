@@ -1,0 +1,1682 @@
+[
+  {
+    "t": 0.5,
+    "band": 3,
+    "line_id": "N001",
+    "word": "Picture",
+    "what": "RISK ARCHITECTURE: Year-Start Board Meeting"
+  },
+  {
+    "t": 9.64,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Who",
+    "what": "YOUR TURN: Who Should Answer?"
+  },
+  {
+    "t": 25.645,
+    "band": 3,
+    "line_id": "N003",
+    "word": "Today",
+    "what": "TODAY'S ROADMAP: Full Risk Management Framework"
+  },
+  {
+    "t": 38.8,
+    "band": 3,
+    "line_id": "N004",
+    "word": "Committees,",
+    "what": "EXAM WEIGHTAGE: Why This Class Matters"
+  },
+  {
+    "t": 51.48,
+    "band": 3,
+    "line_id": "N005",
+    "word": "I'll",
+    "what": "CLASS FORMAT: Active Recall Pauses"
+  },
+  {
+    "t": 59.77,
+    "band": 3,
+    "line_id": "N006",
+    "word": "First,",
+    "what": "WARM-UP 1 / 3: Benchmark Mismatch"
+  },
+  {
+    "t": 72.86,
+    "band": 3,
+    "line_id": "N007",
+    "word": "Basis",
+    "what": "WARM-UP 1 ANSWER: Benchmark Mismatch"
+  },
+  {
+    "t": 74.08,
+    "band": 3,
+    "line_id": "N007",
+    "word": "Two.",
+    "what": "WARM-UP 2 / 3: Basel Operational Risk"
+  },
+  {
+    "t": 84.54,
+    "band": 3,
+    "line_id": "N008",
+    "word": "No.",
+    "what": "WARM-UP 2 ANSWER: Operational Risk Scope"
+  },
+  {
+    "t": 88.84,
+    "band": 3,
+    "line_id": "N008",
+    "word": "Three.",
+    "what": "WARM-UP 3 / 3: Trading Book Capital"
+  },
+  {
+    "t": 98.9,
+    "band": 3,
+    "line_id": "N009",
+    "word": "HFT,",
+    "what": "WARM-UP 3 ANSWER: Trading Book"
+  },
+  {
+    "t": 101.78,
+    "band": 3,
+    "line_id": "N009",
+    "word": "And",
+    "what": "BRANCH CHECK: Big Loan Sanction"
+  },
+  {
+    "t": 114.08,
+    "band": 3,
+    "line_id": "N010",
+    "word": "Above",
+    "what": "THE RISK HOUSE: You Live Inside a Framework"
+  },
+  {
+    "t": 128.84,
+    "band": 3,
+    "line_id": "N014",
+    "word": "Start",
+    "what": "PROCESS CHECK: RBI's Four Verbs"
+  },
+  {
+    "t": 141.74,
+    "band": 3,
+    "line_id": "N015",
+    "word": "Identify,",
+    "what": "RISK PROCESS: RBI's Full Five-Step Chain"
+  },
+  {
+    "t": 156.68,
+    "band": 3,
+    "line_id": "N016",
+    "word": "Mitigate",
+    "what": "STEP 4: What Does Mitigate Mean?"
+  },
+  {
+    "t": 159.6,
+    "band": 3,
+    "line_id": "N016a",
+    "word": "Measurement",
+    "what": "RISK-BASED PRICING: Measurement Feeds Loan Price"
+  },
+  {
+    "t": 172.98,
+    "band": 3,
+    "line_id": "N017",
+    "word": "Now",
+    "what": "RBI 1999 GUIDANCE: Strong Risk Set-Up"
+  },
+  {
+    "t": 192.52,
+    "band": 3,
+    "line_id": "N018",
+    "word": "For",
+    "what": "RBI 2002 CREDIT NOTE: Three Credit Building Blocks"
+  },
+  {
+    "t": 207.24,
+    "band": 3,
+    "line_id": "N019",
+    "word": "And",
+    "what": "ROLE SPLIT: Credit Policy & Strategy"
+  },
+  {
+    "t": 214.82,
+    "band": 3,
+    "line_id": "N019a",
+    "word": "Quick",
+    "what": "QUICK CHECK: The Process Chain"
+  },
+  {
+    "t": 223.78,
+    "band": 3,
+    "line_id": "N019b",
+    "word": "Mitigate,",
+    "what": "ANSWER: Mitigate, Then Report to Board"
+  },
+  {
+    "t": 228.7,
+    "band": 3,
+    "line_id": "N020",
+    "word": "Now,",
+    "what": "RISK RESPONSES: Four Ways a Bank Responds"
+  },
+  {
+    "t": 235.44,
+    "band": 3,
+    "line_id": "N021",
+    "word": "Avoid.",
+    "what": "RESPONSE 1 / 4: Avoid the Risk"
+  },
+  {
+    "t": 241.76,
+    "band": 3,
+    "line_id": "N022",
+    "word": "Reduce.",
+    "what": "RESPONSE 2 / 4: Reduce the Risk"
+  },
+  {
+    "t": 247.92,
+    "band": 3,
+    "line_id": "N023",
+    "word": "Share,",
+    "what": "RESPONSE 3 / 4: Share (Transfer) the Risk"
+  },
+  {
+    "t": 256.5,
+    "band": 3,
+    "line_id": "N024",
+    "word": "Accept.",
+    "what": "RESPONSE 4 / 4: Accept the Risk"
+  },
+  {
+    "t": 262.3,
+    "band": 3,
+    "line_id": "N024a",
+    "word": "Accept",
+    "what": "RISK RETENTION: Accept = Risk Retention"
+  },
+  {
+    "t": 272.82,
+    "band": 3,
+    "line_id": "N024b",
+    "word": "For",
+    "what": "BRANCH EXAMPLE: Routine ATM Cash Shortages"
+  },
+  {
+    "t": 280.16,
+    "band": 3,
+    "line_id": "N025",
+    "word": "Quick",
+    "what": "QUICK CHECK: Cash in Transit Insurance"
+  },
+  {
+    "t": 291.1,
+    "band": 3,
+    "line_id": "N026",
+    "word": "Share.",
+    "what": "ANSWER: Cash in Transit"
+  },
+  {
+    "t": 293.74,
+    "band": 3,
+    "line_id": "N027",
+    "word": "Now",
+    "what": "THE DIAL ON THE DOOR: How Much Risk?"
+  },
+  {
+    "t": 302.56,
+    "band": 3,
+    "line_id": "N028",
+    "word": "Risk",
+    "what": "DIAL · PART 1: Risk Appetite"
+  },
+  {
+    "t": 313.32,
+    "band": 3,
+    "line_id": "N029",
+    "word": "Risk",
+    "what": "DIAL · PART 2: Risk Tolerance"
+  },
+  {
+    "t": 320.16,
+    "band": 3,
+    "line_id": "N030",
+    "word": "And",
+    "what": "DIAL · PART 3: Risk Capacity"
+  },
+  {
+    "t": 331.62,
+    "band": 3,
+    "line_id": "N031",
+    "word": "Keep",
+    "what": "ONE CLEAN LINE: Capacity · Appetite · Tolerance"
+  },
+  {
+    "t": 341.34,
+    "band": 3,
+    "line_id": "N032",
+    "word": "Test",
+    "what": "TEST THAT LINE: Capital Limit"
+  },
+  {
+    "t": 352.34,
+    "band": 3,
+    "line_id": "N033",
+    "word": "Capacity.",
+    "what": "ANSWER · CAPACITY: From Appetite to Limits"
+  },
+  {
+    "t": 363.3,
+    "band": 3,
+    "line_id": "N034",
+    "word": "The",
+    "what": "OWNERSHIP: Risk Appetite Statement"
+  },
+  {
+    "t": 374.88,
+    "band": 3,
+    "line_id": "N035",
+    "word": "Three",
+    "what": "DIAL CHECK 1 / 3: Exiting a Risky Sector"
+  },
+  {
+    "t": 385.915,
+    "band": 3,
+    "line_id": "N036",
+    "word": "Avoid.",
+    "what": "CHECK 1 ANSWER: Exiting a Sector"
+  },
+  {
+    "t": 386.42,
+    "band": 3,
+    "line_id": "N036",
+    "word": "Second.",
+    "what": "DIAL CHECK 2 / 3: Allowed Variation"
+  },
+  {
+    "t": 396.79,
+    "band": 3,
+    "line_id": "N037",
+    "word": "Risk",
+    "what": "CHECK 2 ANSWER: Allowed Variation"
+  },
+  {
+    "t": 398.0,
+    "band": 3,
+    "line_id": "N037",
+    "word": "Third.",
+    "what": "DIAL CHECK 3 / 3: Who Sets Appetite?"
+  },
+  {
+    "t": 407.03,
+    "band": 3,
+    "line_id": "N038",
+    "word": "The",
+    "what": "CHECK 3 ANSWER: Who Sets Appetite?"
+  },
+  {
+    "t": 414.36,
+    "band": 3,
+    "line_id": "N039",
+    "word": "The",
+    "what": "CHAPTER 1 RECAP: The Dial in One Breath"
+  },
+  {
+    "t": 424.53,
+    "band": 3,
+    "line_id": "N040",
+    "word": "Stretch",
+    "what": "BREATHER: Chapter 1 Complete"
+  },
+  {
+    "t": 428.59,
+    "band": 3,
+    "line_id": "N041",
+    "word": "Now",
+    "what": "CHAPTER 2 WARM-UP: Four Risk Responses"
+  },
+  {
+    "t": 438.705,
+    "band": 3,
+    "line_id": "N042",
+    "word": "Avoid,",
+    "what": "RECAP: Avoid · Reduce · Share · Accept"
+  },
+  {
+    "t": 442.44,
+    "band": 3,
+    "line_id": "N042",
+    "word": "Now",
+    "what": "YOUR GUESS: Board's Risk Committee"
+  },
+  {
+    "t": 454.385,
+    "band": 3,
+    "line_id": "N043",
+    "word": "The",
+    "what": "HOLD THAT GUESS: Executives vs Outsiders"
+  },
+  {
+    "t": 458.98,
+    "band": 3,
+    "line_id": "N044",
+    "word": "Let's",
+    "what": "TOP OF THE TREE: Board of Directors"
+  },
+  {
+    "t": 471.84,
+    "band": 3,
+    "line_id": "N044c",
+    "word": "Examiners",
+    "what": "EXAM FAVOURITE: Policy Approval Question"
+  },
+  {
+    "t": 479.74,
+    "band": 3,
+    "line_id": "N044d",
+    "word": "Watch",
+    "what": "EXAM TRAP: Who Approves Risk Policy?"
+  },
+  {
+    "t": 494.22,
+    "band": 3,
+    "line_id": "N044a",
+    "word": "A",
+    "what": "DIRECTOR REFRESHER: Executive Directors (ED)"
+  },
+  {
+    "t": 506.92,
+    "band": 3,
+    "line_id": "N044b",
+    "word": "Non-executive",
+    "what": "DIRECTOR REFRESHER: NED vs Independent"
+  },
+  {
+    "t": 520.84,
+    "band": 3,
+    "line_id": "N045",
+    "word": "Under",
+    "what": "TIER 2: RMCB · Board Risk Committee"
+  },
+  {
+    "t": 526.8,
+    "band": 3,
+    "line_id": "N046",
+    "word": "Now",
+    "what": "CHECK YOUR GUESS: RMCB Composition"
+  },
+  {
+    "t": 537.22,
+    "band": 3,
+    "line_id": "N047",
+    "word": "A",
+    "what": "RMCB RULES: Exam Numbers to Know"
+  },
+  {
+    "t": 549.84,
+    "band": 3,
+    "line_id": "N048",
+    "word": "It's",
+    "what": "RMCB CHAIR: Independence Rules"
+  },
+  {
+    "t": 564.5,
+    "band": 3,
+    "line_id": "N049",
+    "word": "Quick",
+    "what": "QUICK CHECK: RMCB Frequency"
+  },
+  {
+    "t": 573.385,
+    "band": 3,
+    "line_id": "N050",
+    "word": "Once",
+    "what": "ANSWER · QUARTERLY: RMC · Executives Led by CEO"
+  },
+  {
+    "t": 590.62,
+    "band": 3,
+    "line_id": "N051",
+    "word": "Under",
+    "what": "EXECUTIVE LAYER: RMC + Specialist Committees"
+  },
+  {
+    "t": 609.62,
+    "band": 3,
+    "line_id": "N051c",
+    "word": "Take",
+    "what": "SHORT NAMES: Specialist Risk Committees"
+  },
+  {
+    "t": 624.3,
+    "band": 3,
+    "line_id": "N051a",
+    "word": "Watch",
+    "what": "ONE-LETTER TRAP: RMCB vs RMC"
+  },
+  {
+    "t": 638.245,
+    "band": 3,
+    "line_id": "N051b",
+    "word": "The",
+    "what": "ANSWER · RMC: Never Confuse the Two"
+  },
+  {
+    "t": 650.86,
+    "band": 3,
+    "line_id": "N052",
+    "word": "The",
+    "what": "CREDIT RISK: CRMC · Credit Risk Committee"
+  },
+  {
+    "t": 665.12,
+    "band": 3,
+    "line_id": "N053",
+    "word": "It",
+    "what": "CRMC & CRMD: Sanction & Independence"
+  },
+  {
+    "t": 676.96,
+    "band": 3,
+    "line_id": "N054",
+    "word": "Now",
+    "what": "BALANCE SHEET: ALCO · Asset Liability Committee"
+  },
+  {
+    "t": 686.374,
+    "band": 3,
+    "line_id": "N055",
+    "word": "Its",
+    "what": "ALCO ROLE: Balance Sheet Mix"
+  },
+  {
+    "t": 700.014,
+    "band": 3,
+    "line_id": "N055a",
+    "word": "When",
+    "what": "TREASURY IRR PLAN: Three Things on the Table"
+  },
+  {
+    "t": 715.174,
+    "band": 3,
+    "line_id": "N056",
+    "word": "And",
+    "what": "OPERATING STAFF: ALM Support Group"
+  },
+  {
+    "t": 726.334,
+    "band": 3,
+    "line_id": "N057",
+    "word": "In",
+    "what": "TREASURY CONTROL: Three-Way Separation"
+  },
+  {
+    "t": 742.814,
+    "band": 3,
+    "line_id": "N057d",
+    "word": "RBI's",
+    "what": "WHY THREE OFFICES?: Independent Middle Office"
+  },
+  {
+    "t": 753.494,
+    "band": 3,
+    "line_id": "N057a",
+    "word": "That's",
+    "what": "TREE CHECK 1 / 2: Credit Risk Committee"
+  },
+  {
+    "t": 764.119,
+    "band": 3,
+    "line_id": "N057b",
+    "word": "The",
+    "what": "CHECK 1 ANSWER: CRMC Head"
+  },
+  {
+    "t": 767.474,
+    "band": 3,
+    "line_id": "N057b",
+    "word": "And",
+    "what": "TREE CHECK 2 / 2: Majority Non-Executives"
+  },
+  {
+    "t": 777.984,
+    "band": 3,
+    "line_id": "N057c",
+    "word": "The",
+    "what": "CHECK 2 ANSWER: Majority Non-Executives"
+  },
+  {
+    "t": 779.854,
+    "band": 3,
+    "line_id": "N058",
+    "word": "Now",
+    "what": "CHIEF RISK OFFICER: CRO Reporting Line"
+  },
+  {
+    "t": 801.314,
+    "band": 3,
+    "line_id": "N059",
+    "word": "The",
+    "what": "ANSWER · THE TOP: CRO Reporting Line"
+  },
+  {
+    "t": 815.434,
+    "band": 3,
+    "line_id": "N060",
+    "word": "The",
+    "what": "CRO INDEPENDENCE: Three Guardrails"
+  },
+  {
+    "t": 834.054,
+    "band": 3,
+    "line_id": "N061",
+    "word": "The",
+    "what": "CRO TENURE: Protected Appointment"
+  },
+  {
+    "t": 845.094,
+    "band": 3,
+    "line_id": "N062",
+    "word": "One",
+    "what": "CLASSIC CRO RULE: Credit Sanction Committee"
+  },
+  {
+    "t": 858.354,
+    "band": 3,
+    "line_id": "N063",
+    "word": "Yes,",
+    "what": "ANSWER · YES: Two Allowed CRO Roles"
+  },
+  {
+    "t": 870.734,
+    "band": 3,
+    "line_id": "N064",
+    "word": "And",
+    "what": "NON-COMMITTEE SANCTION: When Loans Aren't by Committee"
+  },
+  {
+    "t": 879.234,
+    "band": 3,
+    "line_id": "N064s",
+    "word": "Now",
+    "what": "RBI UPDATE: 22 Dec 2026 Circular"
+  },
+  {
+    "t": 890.654,
+    "band": 3,
+    "line_id": "N064r",
+    "word": "Three",
+    "what": "CRO CHANGE 1 / 3: Reporting Line (From 1 Apr 2027)"
+  },
+  {
+    "t": 903.414,
+    "band": 3,
+    "line_id": "N064t",
+    "word": "Second,",
+    "what": "CRO CHANGES 2 & 3: From 1 April 2027"
+  },
+  {
+    "t": 920.034,
+    "band": 3,
+    "line_id": "N065",
+    "word": "Let's",
+    "what": "FAMILY TREE CHECK 1 / 3: ALCO Head"
+  },
+  {
+    "t": 928.339,
+    "band": 3,
+    "line_id": "N066",
+    "word": "The",
+    "what": "CHECK 1 ANSWER: ALCO Head"
+  },
+  {
+    "t": 933.414,
+    "band": 3,
+    "line_id": "N066",
+    "word": "Second.",
+    "what": "FAMILY TREE CHECK 2 / 3: CRO Targets"
+  },
+  {
+    "t": 941.909,
+    "band": 3,
+    "line_id": "N067",
+    "word": "No,",
+    "what": "CHECK 2 ANSWER: CRO Targets"
+  },
+  {
+    "t": 943.874,
+    "band": 3,
+    "line_id": "N067",
+    "word": "Third.",
+    "what": "FAMILY TREE CHECK 3 / 3: CRO Reports to MD"
+  },
+  {
+    "t": 956.114,
+    "band": 3,
+    "line_id": "N068",
+    "word": "The",
+    "what": "CHECK 3 ANSWER: Quarterly Solo Meeting"
+  },
+  {
+    "t": 959.934,
+    "band": 3,
+    "line_id": "N069",
+    "word": "Hold",
+    "what": "CHAPTER 2 RECAP: Board Sets · Committees Run · CRO Independent"
+  },
+  {
+    "t": 969.189,
+    "band": 3,
+    "line_id": "N070",
+    "word": "Next",
+    "what": "UP NEXT: Chapter 3 · Three Walls"
+  },
+  {
+    "t": 971.734,
+    "band": 3,
+    "line_id": "N071",
+    "word": "Now",
+    "what": "CHAPTER 3 WARM-UP: RMCB Majority"
+  },
+  {
+    "t": 985.469,
+    "band": 3,
+    "line_id": "N072",
+    "word": "Non-executives.",
+    "what": "WARM-UP 1 ANSWER: RMCB Composition"
+  },
+  {
+    "t": 986.434,
+    "band": 3,
+    "line_id": "N072",
+    "word": "And",
+    "what": "WARM-UP 2: The Risk Dial"
+  },
+  {
+    "t": 994.949,
+    "band": 3,
+    "line_id": "N073",
+    "word": "Risk",
+    "what": "THREE WALLS: Three Lines of Defence"
+  },
+  {
+    "t": 1003.994,
+    "band": 3,
+    "line_id": "N074",
+    "word": "The",
+    "what": "1ST LINE: Business Unit Management"
+  },
+  {
+    "t": 1015.194,
+    "band": 3,
+    "line_id": "N075",
+    "word": "The",
+    "what": "2ND LINE: Independent Risk & Compliance"
+  },
+  {
+    "t": 1029.374,
+    "band": 3,
+    "line_id": "N076",
+    "word": "The",
+    "what": "3RD LINE: Audit · Independent Assurance"
+  },
+  {
+    "t": 1045.074,
+    "band": 3,
+    "line_id": "N076a",
+    "word": "Audit",
+    "what": "THIRD LINE & BEYOND: Audit Layers"
+  },
+  {
+    "t": 1063.554,
+    "band": 3,
+    "line_id": "N076b",
+    "word": "And",
+    "what": "RBI OPERATIONAL RISK: Principle-Based & Proportionate"
+  },
+  {
+    "t": 1075.734,
+    "band": 3,
+    "line_id": "N077",
+    "word": "Say",
+    "what": "SAY THEM ALOUD: Business · Risk & Compliance · Audit"
+  },
+  {
+    "t": 1080.574,
+    "band": 3,
+    "line_id": "N078",
+    "word": "Now",
+    "what": "CHAIRMAN'S QUESTION: Year-Start Board Meeting"
+  },
+  {
+    "t": 1091.194,
+    "band": 3,
+    "line_id": "N079",
+    "word": "The",
+    "what": "THE ANSWER: The Business Owns Risk"
+  },
+  {
+    "t": 1101.194,
+    "band": 3,
+    "line_id": "N080",
+    "word": "So",
+    "what": "WHY THE CONFUSION?: Risk Department = 2nd Line"
+  },
+  {
+    "t": 1109.774,
+    "band": 3,
+    "line_id": "N081",
+    "word": "Quick",
+    "what": "QUICK CHECK: Branch Fraud Control"
+  },
+  {
+    "t": 1121.304,
+    "band": 3,
+    "line_id": "N082",
+    "word": "The",
+    "what": "ANSWER · 1ST LINE: Business Managing Its Own Risk"
+  },
+  {
+    "t": 1132.974,
+    "band": 3,
+    "line_id": "N083",
+    "word": "And",
+    "what": "QUICK CHECK: Compliance Function"
+  },
+  {
+    "t": 1141.079,
+    "band": 3,
+    "line_id": "N084",
+    "word": "The",
+    "what": "ANSWER · 2ND LINE: Compliance Placement"
+  },
+  {
+    "t": 1143.334,
+    "band": 3,
+    "line_id": "N085",
+    "word": "Two",
+    "what": "WALLS CHECK 1 / 2: Board Assurance"
+  },
+  {
+    "t": 1152.044,
+    "band": 3,
+    "line_id": "N086",
+    "word": "The",
+    "what": "CHECK 1 ANSWER: Independent Assurance"
+  },
+  {
+    "t": 1153.694,
+    "band": 3,
+    "line_id": "N086",
+    "word": "Second.",
+    "what": "WALLS CHECK 2 / 2: Auditor Independence"
+  },
+  {
+    "t": 1163.014,
+    "band": 3,
+    "line_id": "N087",
+    "word": "No.",
+    "what": "CHECK 2 ANSWER: Auditor Independence"
+  },
+  {
+    "t": 1168.634,
+    "band": 3,
+    "line_id": "N088",
+    "word": "Keep",
+    "what": "CHAPTER 3 RECAP: Business Owns · Risk Challenges · Audit Assures"
+  },
+  {
+    "t": 1177.344,
+    "band": 3,
+    "line_id": "N089",
+    "word": "From",
+    "what": "CHAPTER 4 WARM-UP: Three Lines"
+  },
+  {
+    "t": 1186.649,
+    "band": 3,
+    "line_id": "N090",
+    "word": "The",
+    "what": "WARM-UP 1 ANSWER: Business Line"
+  },
+  {
+    "t": 1186.994,
+    "band": 3,
+    "line_id": "N090",
+    "word": "And",
+    "what": "WARM-UP 2: CRO Voting Rule"
+  },
+  {
+    "t": 1195.489,
+    "band": 3,
+    "line_id": "N091",
+    "word": "Only",
+    "what": "WARM-UP 2 ANSWER: CRO Committee Role"
+  },
+  {
+    "t": 1201.534,
+    "band": 3,
+    "line_id": "N091",
+    "word": "Now",
+    "what": "BIG QUESTION: Silos vs Integrated"
+  },
+  {
+    "t": 1210.139,
+    "band": 3,
+    "line_id": "N092",
+    "word": "Because,",
+    "what": "INTERDEPENDENCE: Risks Spill Into Each Other"
+  },
+  {
+    "t": 1220.334,
+    "band": 3,
+    "line_id": "N093",
+    "word": "So",
+    "what": "INTEGRATED RISK: ERM / EWRM"
+  },
+  {
+    "t": 1240.154,
+    "band": 3,
+    "line_id": "N094",
+    "word": "The",
+    "what": "WHY CENTRALISE ERM?: Three Clear Gains"
+  },
+  {
+    "t": 1249.994,
+    "band": 3,
+    "line_id": "N094a",
+    "word": "Banks",
+    "what": "FOUR ERM PILLARS: How Banks Build ERM"
+  },
+  {
+    "t": 1268.014,
+    "band": 3,
+    "line_id": "N094b",
+    "word": "Keep",
+    "what": "TOP TO BOTTOM: Strategy · Organisation · Process · Systems"
+  },
+  {
+    "t": 1274.874,
+    "band": 3,
+    "line_id": "N095",
+    "word": "That",
+    "what": "REAL-WORLD HURDLES: Three ERM Challenges"
+  },
+  {
+    "t": 1289.094,
+    "band": 3,
+    "line_id": "N096",
+    "word": "RBI",
+    "what": "RBI 1999 NOTE: Data Is the Bottleneck"
+  },
+  {
+    "t": 1299.354,
+    "band": 3,
+    "line_id": "N097",
+    "word": "Now,",
+    "what": "COSO FRAMEWORK: Who Is COSO?"
+  },
+  {
+    "t": 1310.794,
+    "band": 3,
+    "line_id": "N098",
+    "word": "COSO",
+    "what": "COSO 2004 DEFINITION: Enterprise Risk Management"
+  },
+  {
+    "t": 1325.514,
+    "band": 3,
+    "line_id": "N098c",
+    "word": "And",
+    "what": "COSO'S MISSION: Why COSO Exists"
+  },
+  {
+    "t": 1335.194,
+    "band": 3,
+    "line_id": "N098a",
+    "word": "Notice",
+    "what": "KEY WORD: PROCESS: ERM Runs All Year"
+  },
+  {
+    "t": 1340.414,
+    "band": 3,
+    "line_id": "N098b",
+    "word": "So",
+    "what": "MID-YEAR EXAMPLE: Live Limit Updates"
+  },
+  {
+    "t": 1348.774,
+    "band": 3,
+    "line_id": "N099",
+    "word": "Before",
+    "what": "YOUR GUESS: COSO 2004 Structure"
+  },
+  {
+    "t": 1357.994,
+    "band": 3,
+    "line_id": "N100",
+    "word": "There",
+    "what": "TWO DIFFERENT LISTS: COSO 2004 Objectives"
+  },
+  {
+    "t": 1373.86,
+    "band": 3,
+    "line_id": "N100a",
+    "word": "Say",
+    "what": "SAY THEM ALOUD: COSO's Four Objectives"
+  },
+  {
+    "t": 1379.68,
+    "band": 3,
+    "line_id": "N101",
+    "word": "Then",
+    "what": "COSO 2004 COMPONENTS: Steps 1 & 2"
+  },
+  {
+    "t": 1393.82,
+    "band": 3,
+    "line_id": "N102",
+    "word": "Three,",
+    "what": "COSO 2004 COMPONENTS: Steps 3 & 4"
+  },
+  {
+    "t": 1402.56,
+    "band": 3,
+    "line_id": "N103",
+    "word": "Five,",
+    "what": "COSO 2004 COMPONENTS: Steps 5 & 6"
+  },
+  {
+    "t": 1416.3,
+    "band": 3,
+    "line_id": "N104",
+    "word": "Seven,",
+    "what": "COSO 2004 COMPONENTS: Steps 7 & 8"
+  },
+  {
+    "t": 1420.78,
+    "band": 3,
+    "line_id": "N105",
+    "word": "Write",
+    "what": "NOTEBOOK PAUSE (10s): COSO 2004 · Eight Components"
+  },
+  {
+    "t": 1444.985,
+    "band": 3,
+    "line_id": "N105a",
+    "word": "COSO's",
+    "what": "EXAM HOTSPOT: COSO 2004 Lists"
+  },
+  {
+    "t": 1453.66,
+    "band": 3,
+    "line_id": "N106",
+    "word": "Pause",
+    "what": "COSO REFRESH: 2004 vs 2017 Framework"
+  },
+  {
+    "t": 1464.06,
+    "band": 3,
+    "line_id": "N107",
+    "word": "The",
+    "what": "COSO 2017: The Five Components"
+  },
+  {
+    "t": 1473.66,
+    "band": 3,
+    "line_id": "N108",
+    "word": "So",
+    "what": "THE EXAM TRAP: 8 vs 5 Components"
+  },
+  {
+    "t": 1483.5,
+    "band": 3,
+    "line_id": "N108a",
+    "word": "A",
+    "what": "EXAM FORMAT ALERT: 'NOT' or 'EXCEPT' Questions"
+  },
+  {
+    "t": 1497.18,
+    "band": 3,
+    "line_id": "N109",
+    "word": "Three",
+    "what": "COSO CHECK 1 / 3: Reporting in COSO 2004"
+  },
+  {
+    "t": 1510.03,
+    "band": 3,
+    "line_id": "N110",
+    "word": "An",
+    "what": "CHECK 1 ANSWER: Reporting = Objective"
+  },
+  {
+    "t": 1519.86,
+    "band": 3,
+    "line_id": "N110",
+    "word": "Second.",
+    "what": "COSO CHECK 2 / 3: COSO 2017 Count"
+  },
+  {
+    "t": 1527.706,
+    "band": 3,
+    "line_id": "N111",
+    "word": "Five,",
+    "what": "CHECK 2 ANSWER: COSO 2017"
+  },
+  {
+    "t": 1529.78,
+    "band": 3,
+    "line_id": "N111",
+    "word": "Third.",
+    "what": "COSO CHECK 3 / 3: Four ERM Pillars"
+  },
+  {
+    "t": 1539.62,
+    "band": 3,
+    "line_id": "N112",
+    "word": "Strategy",
+    "what": "CHECK 3 ANSWER: Strategy · Organisation · Process · Systems"
+  },
+  {
+    "t": 1549.7,
+    "band": 3,
+    "line_id": "N113",
+    "word": "So",
+    "what": "CHAPTER 4 RECAP: ERM & COSO in One Breath"
+  },
+  {
+    "t": 1558.495,
+    "band": 3,
+    "line_id": "N114",
+    "word": "Now",
+    "what": "CHAPTER 5 WARM-UP: COSO Objectives"
+  },
+  {
+    "t": 1569.44,
+    "band": 3,
+    "line_id": "N115",
+    "word": "Strategic,",
+    "what": "WARM-UP 1 ANSWER: COSO's 4 Objectives"
+  },
+  {
+    "t": 1572.72,
+    "band": 3,
+    "line_id": "N115",
+    "word": "And",
+    "what": "WARM-UP 2: The Risk Dial"
+  },
+  {
+    "t": 1580.445,
+    "band": 3,
+    "line_id": "N116",
+    "word": "The",
+    "what": "PREVIEW FOR NEXT CLASSES: Three Risk Measures"
+  },
+  {
+    "t": 1596.42,
+    "band": 3,
+    "line_id": "N117",
+    "word": "Sensitivity",
+    "what": "PLAIN MEANINGS: Sensitivity · Volatility · VaR"
+  },
+  {
+    "t": 1610.9,
+    "band": 3,
+    "line_id": "N118",
+    "word": "Now",
+    "what": "WHAT-IF TESTS: Stress Test vs Scenario"
+  },
+  {
+    "t": 1623.445,
+    "band": 3,
+    "line_id": "N119",
+    "word": "Here",
+    "what": "RBI'S SPLIT: Two Kinds of Stress Tests"
+  },
+  {
+    "t": 1636.5,
+    "band": 3,
+    "line_id": "N119a",
+    "word": "Put",
+    "what": "EXAM LANGUAGE: What Stress Testing Does"
+  },
+  {
+    "t": 1648.92,
+    "band": 3,
+    "line_id": "N119b",
+    "word": "And",
+    "what": "NOT BOX-TICKING: Action-Driven"
+  },
+  {
+    "t": 1655.84,
+    "band": 3,
+    "line_id": "N120",
+    "word": "So",
+    "what": "FAMILY RELATIONSHIP: One Family, Two Members"
+  },
+  {
+    "t": 1669.12,
+    "band": 3,
+    "line_id": "N121",
+    "word": "A",
+    "what": "KIND 1 · SENSITIVITY: One Variable Moves"
+  },
+  {
+    "t": 1681.1,
+    "band": 3,
+    "line_id": "N121a",
+    "word": "It's",
+    "what": "MEASURE vs STRESS: Same Idea, Bigger Shock"
+  },
+  {
+    "t": 1690.24,
+    "band": 3,
+    "line_id": "N122",
+    "word": "Picture",
+    "what": "SENSITIVITY PICTURE: Overnight +2% Rate Jump"
+  },
+  {
+    "t": 1700.68,
+    "band": 3,
+    "line_id": "N123",
+    "word": "A",
+    "what": "KIND 2 · SCENARIO: Many Variables Together"
+  },
+  {
+    "t": 1710.02,
+    "band": 3,
+    "line_id": "N124",
+    "word": "And",
+    "what": "TWO SCENARIO KINDS: Historical vs Hypothetical"
+  },
+  {
+    "t": 1722.5,
+    "band": 3,
+    "line_id": "N125",
+    "word": "Keep",
+    "what": "ONE CLEAN LINE: All Four Terms"
+  },
+  {
+    "t": 1735.16,
+    "band": 3,
+    "line_id": "N125a",
+    "word": "Examiners",
+    "what": "EXAM FREQUENCY: Stress Testing Hotspot"
+  },
+  {
+    "t": 1745.3,
+    "band": 3,
+    "line_id": "N125b",
+    "word": "In",
+    "what": "STATEMENT TRAPS: Watch for False Lines"
+  },
+  {
+    "t": 1758.42,
+    "band": 3,
+    "line_id": "N126",
+    "word": "Quick",
+    "what": "QUICK CHECK: Past Stock Crash Replay"
+  },
+  {
+    "t": 1774.995,
+    "band": 3,
+    "line_id": "N127",
+    "word": "Scenario,",
+    "what": "ANSWER: Past Crash Replay"
+  },
+  {
+    "t": 1779.4,
+    "band": 3,
+    "line_id": "N128",
+    "word": "And",
+    "what": "RBI ALM DIRECTIONS: Weakness Goes to the Board"
+  },
+  {
+    "t": 1789.88,
+    "band": 3,
+    "line_id": "N129",
+    "word": "RBI",
+    "what": "RBI 2013 GUIDELINES: Aligned with Basel"
+  },
+  {
+    "t": 1800.04,
+    "band": 3,
+    "line_id": "N130",
+    "word": "One",
+    "what": "RBI SUPERVISION: Inspection Frequency"
+  },
+  {
+    "t": 1811.96,
+    "band": 3,
+    "line_id": "N131",
+    "word": "Not",
+    "what": "SUPERVISION SHIFT: Compliance vs Risk-Based (2012)"
+  },
+  {
+    "t": 1828.04,
+    "band": 3,
+    "line_id": "N132",
+    "word": "The",
+    "what": "STOCK vs FLOW: Snapshot vs Forward View"
+  },
+  {
+    "t": 1841.88,
+    "band": 3,
+    "line_id": "N133",
+    "word": "Under",
+    "what": "RBS DRIVER: Not Volume of Business"
+  },
+  {
+    "t": 1853.48,
+    "band": 3,
+    "line_id": "N134",
+    "word": "So",
+    "what": "LOW RISK BANK: Proportionate Inspection"
+  },
+  {
+    "t": 1859.7,
+    "band": 3,
+    "line_id": "N135",
+    "word": "The",
+    "what": "RBS PROCESS: Inherent Risk to RMP"
+  },
+  {
+    "t": 1875.74,
+    "band": 3,
+    "line_id": "N135a",
+    "word": "Catching",
+    "what": "EARLY INTERVENTION: PCA · Prompt Corrective Action"
+  },
+  {
+    "t": 1886.02,
+    "band": 3,
+    "line_id": "N135b",
+    "word": "Prompt",
+    "what": "EXAM NAME: PCA Framework"
+  },
+  {
+    "t": 1893.88,
+    "band": 3,
+    "line_id": "N135c",
+    "word": "So",
+    "what": "PCA PARAMETERS: Three Metrics (No Profit Since Jan 2022)"
+  },
+  {
+    "t": 1908.72,
+    "band": 3,
+    "line_id": "N135d",
+    "word": "For",
+    "what": "NET NPA STAIRCASE: Three PCA Steps"
+  },
+  {
+    "t": 1922.98,
+    "band": 3,
+    "line_id": "N135i",
+    "word": "For",
+    "what": "CAPITAL STAIRCASE: Below 11.5% Min (With Buffer)"
+  },
+  {
+    "t": 1936.56,
+    "band": 3,
+    "line_id": "N135j",
+    "word": "So",
+    "what": "CAPITAL & LEVERAGE: Worked Example & CET1"
+  },
+  {
+    "t": 1956.3,
+    "band": 3,
+    "line_id": "N135e",
+    "word": "And",
+    "what": "PCA CURBS: Three Escalating Thresholds"
+  },
+  {
+    "t": 1970.16,
+    "band": 3,
+    "line_id": "N135f",
+    "word": "How",
+    "what": "EXITING PCA: How a Bank Comes Down"
+  },
+  {
+    "t": 1980.98,
+    "band": 3,
+    "line_id": "N135g",
+    "word": "Try",
+    "what": "PCA CHECK: Net NPA = 9.5%"
+  },
+  {
+    "t": 1993.82,
+    "band": 3,
+    "line_id": "N135h",
+    "word": "Step",
+    "what": "ANSWER · STEP 2: Net NPA 9.5% (≥ 9%)"
+  },
+  {
+    "t": 1998.0,
+    "band": 3,
+    "line_id": "N136",
+    "word": "It",
+    "what": "OFF-SITE CHECKS: Data Reliability"
+  },
+  {
+    "t": 2005.5,
+    "band": 3,
+    "line_id": "N137",
+    "word": "Three",
+    "what": "CH 5 CHECK 1 / 3: FX-Only Shock"
+  },
+  {
+    "t": 2018.885,
+    "band": 3,
+    "line_id": "N138",
+    "word": "Sensitivity,",
+    "what": "CHECK 1 ANSWER: FX-Only Shock"
+  },
+  {
+    "t": 2021.18,
+    "band": 3,
+    "line_id": "N138",
+    "word": "Second.",
+    "what": "CH 5 CHECK 2 / 3: RBS Inspection Driver"
+  },
+  {
+    "t": 2030.89,
+    "band": 3,
+    "line_id": "N139",
+    "word": "Its",
+    "what": "CHECK 2 ANSWER: RBS Driver"
+  },
+  {
+    "t": 2035.64,
+    "band": 3,
+    "line_id": "N139",
+    "word": "Third.",
+    "what": "CH 5 CHECK 3 / 3: Compliance-Based View"
+  },
+  {
+    "t": 2044.525,
+    "band": 3,
+    "line_id": "N140",
+    "word": "A",
+    "what": "CHECK 3 ANSWER: Stock vs Flow"
+  },
+  {
+    "t": 2049.1,
+    "band": 3,
+    "line_id": "N141",
+    "word": "Sensitivity",
+    "what": "CHAPTER 5 RECAP: Stress Tests & Supervision"
+  },
+  {
+    "t": 2058.608,
+    "band": 3,
+    "line_id": "N141a",
+    "word": "Now",
+    "what": "WORKED CASE: Apex Bank Stress Test"
+  },
+  {
+    "t": 2068.928,
+    "band": 3,
+    "line_id": "N141b",
+    "word": "Start",
+    "what": "APEX BANK · GIVEN: Capital Base"
+  },
+  {
+    "t": 2079.808,
+    "band": 3,
+    "line_id": "N141l",
+    "word": "Next,",
+    "what": "APEX BANK · DIAL: Three Dial Markers"
+  },
+  {
+    "t": 2094.708,
+    "band": 3,
+    "line_id": "N141c",
+    "word": "Now",
+    "what": "APEX BANK · SHOCK: Single-Variable Sensitivity Test"
+  },
+  {
+    "t": 2113.428,
+    "band": 3,
+    "line_id": "N141d",
+    "word": "Step",
+    "what": "STEP 1 · YOUR TURN: Current Ratio & Alarm"
+  },
+  {
+    "t": 2129.658,
+    "band": 3,
+    "line_id": "N141e",
+    "word": "One",
+    "what": "STEP 1 SOLUTION: Current Ratio & Alarm"
+  },
+  {
+    "t": 2141.028,
+    "band": 3,
+    "line_id": "N141f",
+    "word": "Step",
+    "what": "STEP 2 · YOUR TURN: Bond Portfolio Stress Loss"
+  },
+  {
+    "t": 2157.553,
+    "band": 3,
+    "line_id": "N141g",
+    "word": "First",
+    "what": "STEP 2 SOLUTION: ₹200 Crore Stress Loss"
+  },
+  {
+    "t": 2172.528,
+    "band": 3,
+    "line_id": "N141h",
+    "word": "Step",
+    "what": "STEP 3 · YOUR TURN: Stressed Capital & Ratio"
+  },
+  {
+    "t": 2190.538,
+    "band": 3,
+    "line_id": "N141i",
+    "word": "One",
+    "what": "STEP 3 SOLUTION: 12.5% Stressed Ratio"
+  },
+  {
+    "t": 2203.248,
+    "band": 3,
+    "line_id": "N141j",
+    "word": "Step",
+    "what": "STEP 4 · YOUR TURN: Capacity or Tolerance?"
+  },
+  {
+    "t": 2217.413,
+    "band": 3,
+    "line_id": "N141k",
+    "word": "At",
+    "what": "STEP 4 SOLUTION: Tolerance Breached · Capacity Safe"
+  },
+  {
+    "t": 2232.948,
+    "band": 3,
+    "line_id": "N147a",
+    "word": "Now",
+    "what": "EXAM Q1 / 6 · STATEMENTS: Which Statements Are Correct?"
+  },
+  {
+    "t": 2261.918,
+    "band": 3,
+    "line_id": "N147b",
+    "word": "Statement",
+    "what": "Q1 ANSWER: Statement 1 Only"
+  },
+  {
+    "t": 2272.868,
+    "band": 3,
+    "line_id": "N147c",
+    "word": "Question",
+    "what": "EXAM Q2 / 6 · EXCEPT: COSO 2004 Objectives"
+  },
+  {
+    "t": 2291.048,
+    "band": 3,
+    "line_id": "N147d",
+    "word": "Monitoring.",
+    "what": "Q2 ANSWER: Monitoring Is a Component"
+  },
+  {
+    "t": 2296.468,
+    "band": 3,
+    "line_id": "N147e",
+    "word": "Question",
+    "what": "EXAM Q3 / 6 · TREASURY CASE: Same Desk Deals, Values & Settles"
+  },
+  {
+    "t": 2316.913,
+    "band": 3,
+    "line_id": "N147f",
+    "word": "Front,",
+    "what": "Q3 ANSWER: Front / Middle / Back Split Broken"
+  },
+  {
+    "t": 2326.548,
+    "band": 3,
+    "line_id": "N147g",
+    "word": "Question",
+    "what": "EXAM Q4 / 6 · STATEMENTS: Which Statements Are Correct?"
+  },
+  {
+    "t": 2355.363,
+    "band": 3,
+    "line_id": "N147h",
+    "word": "Statements",
+    "what": "Q4 ANSWER: Statements 1 and 3 Only"
+  },
+  {
+    "t": 2363.968,
+    "band": 3,
+    "line_id": "N147i",
+    "word": "Question",
+    "what": "EXAM Q5 / 6 · BRANCH CASE: Counterfeit Note Provisions"
+  },
+  {
+    "t": 2382.188,
+    "band": 3,
+    "line_id": "N147j",
+    "word": "Accept,",
+    "what": "Q5 ANSWER: Accept / Risk Retention"
+  },
+  {
+    "t": 2391.168,
+    "band": 3,
+    "line_id": "N147k",
+    "word": "Question",
+    "what": "EXAM Q6 / 6 · NO OPTIONS: Two Quick Recall Terms"
+  },
+  {
+    "t": 2406.688,
+    "band": 3,
+    "line_id": "N147l",
+    "word": "Prompt",
+    "what": "Q6 ANSWER: PCA & Concurrent Audit"
+  },
+  {
+    "t": 2411.588,
+    "band": 3,
+    "line_id": "N148",
+    "word": "Now",
+    "what": "CLOSING MAP · 1 / 5: Branch 1: Capacity · Appetite · Tolerance?"
+  },
+  {
+    "t": 2426.788,
+    "band": 3,
+    "line_id": "N149",
+    "word": "Capacity",
+    "what": "BRANCH 1 LIT: Dial + Avoid · Reduce · Share · Accept"
+  },
+  {
+    "t": 2439.008,
+    "band": 3,
+    "line_id": "N149",
+    "word": "Branch",
+    "what": "CLOSING MAP · 2 / 5: Branch 2: The Committee Tree?"
+  },
+  {
+    "t": 2447.463,
+    "band": 3,
+    "line_id": "N150",
+    "word": "Board,",
+    "what": "BRANCH 2 LIT: Board -> RMCB -> RMC -> CRO"
+  },
+  {
+    "t": 2462.848,
+    "band": 3,
+    "line_id": "N150",
+    "word": "Branch",
+    "what": "CLOSING MAP · 3 / 5: Branch 3: The Three Lines?"
+  },
+  {
+    "t": 2470.228,
+    "band": 3,
+    "line_id": "N151",
+    "word": "The",
+    "what": "BRANCH 3 LIT: Business Owns · Risk Challenges · Audit Assures"
+  },
+  {
+    "t": 2476.228,
+    "band": 3,
+    "line_id": "N151",
+    "word": "Branch",
+    "what": "CLOSING MAP · 4 / 5: Branch 4: All Risks Together?"
+  },
+  {
+    "t": 2484.428,
+    "band": 3,
+    "line_id": "N152",
+    "word": "ERM,",
+    "what": "BRANCH 4 LIT: ERM (4 Pillars) · COSO 2004 & 2017"
+  },
+  {
+    "t": 2499.328,
+    "band": 3,
+    "line_id": "N152",
+    "word": "Branch",
+    "what": "CLOSING MAP · 5 / 5: Branch 5: What-If & RBI Supervision?"
+  },
+  {
+    "t": 2508.873,
+    "band": 3,
+    "line_id": "N153",
+    "word": "Sensitivity",
+    "what": "COMPLETE MAP · 5 / 5: Risk Management Architecture"
+  },
+  {
+    "t": 2522.468,
+    "band": 3,
+    "line_id": "N154",
+    "word": "So",
+    "what": "WHAT YOU MASTERED: Part 1 of the Framework"
+  },
+  {
+    "t": 2532.428,
+    "band": 3,
+    "line_id": "N155",
+    "word": "You",
+    "what": "WHAT YOU MASTERED: Part 2 of the Framework"
+  },
+  {
+    "t": 2545.948,
+    "band": 3,
+    "line_id": "N156",
+    "word": "If",
+    "what": "TONIGHT'S 2-MINUTE TASK: Lock It In"
+  },
+  {
+    "t": 2554.25,
+    "band": 3,
+    "line_id": "N157",
+    "word": "Next",
+    "what": "NEXT CLASS: Risk Numbers & Calculator"
+  },
+  {
+    "t": 2565.148,
+    "band": 3,
+    "line_id": "N158",
+    "word": "That's",
+    "what": "OFFICEROS: See you in the next class"
+  }
+]
