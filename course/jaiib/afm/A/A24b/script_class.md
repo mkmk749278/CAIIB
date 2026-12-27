@@ -136,7 +136,7 @@ N030 · Check it. Kabir had fifty-eight thousand two hundred and gives sixty tho
 
 > 1 C: "60,000 − 58,200 = 1,800 = his discount"
 
-N031 · And what about the accounting entries? They are the exact same as a trade bill, using bills receivable, bills payable, and discount accounts.
+N031 · And what about the accounting entries? They are exactly the same as for a trade bill, using bills receivable, bills payable, and discount accounts.
 
 > 1 C: "ENTRIES: the SAME as for a trade bill"
 
